@@ -1,8 +1,8 @@
 # Relitree
 
-**Versión 1.7.87**
+**Versión 1.7.88**
 
-[Entregas 22.1 a 22.3](enciclopedia/PLAN.md#fase-e22--cristianismo--tradiciones-99). Seis fichas ilustradas de la fase E22, con fuentes y revisión de sus filiaciones.
+[Fase E22 completa](enciclopedia/PLAN.md#fase-e22--cristianismo--tradiciones-99). Doce fichas ilustradas en las entregas 22.1 a 22.6. La última entrega amplía la ortodoxia bizantina, las Iglesias católicas orientales y el cisma de los viejos creyentes.
 
 [Revisión de orígenes](enciclopedia/origenes-sin-filiacion.md). El atlas incorpora el cabañismo chileno y el millerismo. La enciclopedia documenta la relación entre Alfredo Loje y Ezequiel Ataucusi.
 

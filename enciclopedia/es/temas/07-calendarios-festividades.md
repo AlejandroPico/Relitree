@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 3050
+palabras: 3176
 fuentes:
   - "https://aa.usno.navy.mil/faq/calendars"
   - "https://digitallibrary.un.org/record/4085431/files/A_AC.172_2025_L.2-EN.pdf"
@@ -153,6 +153,12 @@ fuentes:
   - "https://www.dgma.ph/about-us/ifi-history.html"
   - "https://www.vatican.va/content/benedict-xvi/es/motu_proprio/documents/hf_ben-xvi_motu-proprio_20070707_summorum-pontificum.html"
   - "https://www.diva-portal.org/smash/get/diva2%3A1441386/FULLTEXT01.pdf"
+  - "https://www.oca.org/orthodoxy/the-orthodox-faith"
+  - "https://www.oca.org/orthodoxy/the-orthodox-faith/church-history/fourteenth-century/saint-gregory-palamas"
+  - "https://ich.unesco.org/en/RL/slava-celebration-of-family-patron-saints-day-01010"
+  - "https://www.vatican.va/content/dam/wss/archive/hist_councils/ii_vatican_council/documents/vat-ii_decree_19641121_orientalium-ecclesiarum_sp.html"
+  - "https://www.vatican.va/archive/aas/documents/AAS-82-1990-ocr.pdf"
+  - "https://pdf.ugcc.ua/en/data/historical-decision-the-ugcc-in-ukraine-switches-to-a-new-calendar-232/"
 ---
 
 # Calendarios y festividades del mundo
@@ -485,6 +491,16 @@ La Fiesta de las Cabañas o de los Tabernáculos dio nombre a las iglesias del [
 
 La [[aglipayana|Iglesia Filipina Independiente]] conmemora su fundación de 1902 el 3 de agosto. El misal de 1962 que emplean parte de las corrientes del [[lefebvristas|tradicionalismo católico]] conserva la Septuagésima en relación con el ciclo pascual. Para la [[palmariana|Iglesia palmariana]], Lundberg señala cambios fechados, como la decisión bajo Gregorio XVIII de celebrar Corpus Christi el 13 de octubre. La aplicación posterior requiere consultar el calendario vigente. [136, 137, 138]
 
+## Ortodoxia bizantina y catolicismo oriental
+
+### Fiestas móviles y fechas fijas
+
+En las Iglesias de tradición [[ortodoxa|ortodoxa bizantina]], el cálculo de la Pascua y el calendario seguido para fiestas de fecha fija son elecciones separadas. Hay calendarios julianos y julianos revisados, con disposiciones locales. En el segundo domingo de la Gran Cuaresma se conmemora a Gregorio Palamás, ligado al [[hesicasmo|hesicasmo]]. La [[ortodoxa-serbia|slava]] serbia conmemora al patrono familiar y tiene formas que dependen del hogar y la localidad. [139, 140, 141]
+
+### Calendario en las Iglesias católicas orientales
+
+Las [[uniatas|Iglesias católicas orientales]] regulan la observancia de fiestas y ayunos según su propio patrimonio y decisiones competentes. El calendario utilizado para una comunidad debe documentarse con su fecha, lugar y jurisdicción. En Ucrania, la Iglesia greco-católica ucraniana anunció que adoptaría un nuevo cómputo para las fiestas fijas desde septiembre de 2023 y mantendría el cómputo pascual que empleaba entonces. [142, 143, 144]
+
 ## Fuentes
 
 - U.S. Naval Observatory. [Introduction to Calendars](https://aa.usno.navy.mil/faq/calendars).
@@ -637,3 +653,9 @@ La [[aglipayana|Iglesia Filipina Independiente]] conmemora su fundación de 1902
 136. [Diócesis de Gran Manila, historia institucional de la Iglesia Filipina Independiente](https://www.dgma.ph/about-us/ifi-history.html).
 137. [Benedicto XVI, Summorum Pontificum y el uso del misal de 1962](https://www.vatican.va/content/benedict-xvi/es/motu_proprio/documents/hf_ben-xvi_motu-proprio_20070707_summorum-pontificum.html).
 138. [Magnus Lundberg, A Pope of Their Own. El Palmar de Troya and the Palmarian Church, segunda edición, Universidad de Uppsala, 2020](https://www.diva-portal.org/smash/get/diva2%3A1441386/FULLTEXT01.pdf).
+139. [Orthodox Church in America, The Orthodox Faith](https://www.oca.org/orthodoxy/the-orthodox-faith).
+140. [Orthodox Church in America, Saint Gregory Palamas](https://www.oca.org/orthodoxy/the-orthodox-faith/church-history/fourteenth-century/saint-gregory-palamas).
+141. [UNESCO, Slava, celebración del patrono familiar](https://ich.unesco.org/en/RL/slava-celebration-of-family-patron-saints-day-01010).
+142. [Concilio Vaticano II, decreto Orientalium Ecclesiarum](https://www.vatican.va/content/dam/wss/archive/hist_councils/ii_vatican_council/documents/vat-ii_decree_19641121_orientalium-ecclesiarum_sp.html).
+143. [Santa Sede, Código de Cánones de las Iglesias Orientales, edición oficial](https://www.vatican.va/archive/aas/documents/AAS-82-1990-ocr.pdf).
+144. [Iglesia greco-católica ucraniana, anuncio del cambio de calendario de 2023](https://pdf.ugcc.ua/en/data/historical-decision-the-ugcc-in-ukraine-switches-to-a-new-calendar-232/).

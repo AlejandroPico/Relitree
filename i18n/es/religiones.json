@@ -1092,7 +1092,7 @@
  "ortodoxa": {
   "nombre": "Iglesia ortodoxa",
   "alias": [],
-  "resumen": "Comunión de iglesias de tradición bizantina, fiel a los siete primeros concilios y separada de Roma desde el cisma de 1054."
+  "resumen": "Comunión de Iglesias cristianas de tradición bizantina y gobierno sinodal. El atlas señala el cisma de 1054, un hito en la larga separación entre Roma y Constantinopla."
  },
  "paleoesquimal": {
   "nombre": "Tradiciones paleoesquimales",
@@ -1562,7 +1562,7 @@
  "viejos-creyentes": {
   "nombre": "Viejos creyentes",
   "alias": [],
-  "resumen": "Fieles rusos que rechazaron las reformas litúrgicas del patriarca Nikon."
+  "resumen": "Comunidades del rito antiguo ruso que se separaron de la Iglesia ortodoxa rusa al rechazar las reformas litúrgicas de Nikon, confirmadas por el concilio de Moscú de 1666–1667."
  },
  "visnuismo": {
   "nombre": "Vaishnavismo",
@@ -1742,12 +1742,12 @@
  "ortodoxa-serbia": {
   "nombre": "Iglesia ortodoxa serbia",
   "alias": [],
-  "resumen": "Iglesia nacional serbia, autocéfala desde san Sava."
+  "resumen": "Iglesia autocéfala de tradición bizantina. Sava fue consagrado arzobispo en Nicea en 1219. Integra el legado de Žiča, Peć, Belgrado y Karlovci."
  },
  "hesicasmo": {
   "nombre": "Hesicasmo",
   "alias": [],
-  "resumen": "Tradición mística ortodoxa de la oración del corazón y la contemplación de la luz divina."
+  "resumen": "Corriente de oración y teología de la Iglesia ortodoxa. Tiene antecedentes monásticos antiguos y fue objeto de debates en el siglo XIV sobre la oración y la participación en la gracia divina."
  },
  "lolardos": {
   "nombre": "Lolardos",
@@ -1757,7 +1757,7 @@
  "ortodoxa-rusa": {
   "nombre": "Iglesia ortodoxa rusa",
   "alias": [],
-  "resumen": "La mayor iglesia ortodoxa, independiente de Constantinopla desde 1448 y patriarcado desde 1589."
+  "resumen": "Iglesia autocéfala de tradición bizantina. Su historia remite a la cristianización de la Rus, el autogobierno de Moscú desde 1448 y el establecimiento del patriarcado en 1589."
  },
  "moravos": {
   "nombre": "Hermanos moravos",
@@ -1787,7 +1787,7 @@
  "uniatas": {
   "nombre": "Iglesias católicas orientales",
   "alias": [],
-  "resumen": "Iglesias de rito oriental que entraron en comunión con Roma conservando su liturgia."
+  "resumen": "Veintitrés Iglesias orientales sui iuris en comunión con Roma. Tienen orígenes diversos. El atlas señala la Unión de Brest de 1596 como hito de una de sus ramas bizantinas."
  },
  "arminianismo": {
   "nombre": "Arminianismo",

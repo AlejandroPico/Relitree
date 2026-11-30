@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 3277
+palabras: 3391
 fuentes:
   - "https://www.press.jhu.edu/books/title/1644/genealogies-religion"
   - "https://plato.stanford.edu/entries/concept-religion/"
@@ -200,6 +200,13 @@ fuentes:
   - "https://www.osservatoreromano.va/en/news/2026-07/ing-007/decree-and-note-from-dicastery-for-the-doctrine-of-the-faith.html"
   - "https://sspx.org/en/news/a-timeline-of-the-society-of-saint-pius-x-s-july-1-2026-episcopal-consecrations"
   - "https://www.diva-portal.org/smash/get/diva2%3A1441386/FULLTEXT01.pdf"
+  - "https://www.christianunity.va/content/unitacristiani/en/dialoghi/sezione-orientale/chiese-ortodosse-di-tradizione-bizantina/commissione-mista-internazionale-per-il-dialogo-teologico-tra-la/documenti-di-dialogo/document-d-alexandrie---synodalite-et-primaute-au-deuxieme-mille.html"
+  - "https://www.oikoumene.org/es/member-churches/serbian-orthodox-church"
+  - "https://www.encyclopediaofukraine.com/display.asp?linkpath=pages%5CR%5CU%5CRussianOrthodoxchurch.htm"
+  - "https://www.encyclopediaofukraine.com/display.asp?linkpath=pages%5CH%5CI%5CHistoryoftheUkrainianchurch.htm"
+  - "https://www.encyclopediaofukraine.com/display.asp?AddButton=pages%5CU%5CZ%5CUzhhorodUnionof1646.htm"
+  - "https://www.cambridge.org/core/books/abs/cambridge-history-of-christianity/rise-of-hesychasm/3B4E920029EBD0F92FA27C94216F03A8"
+  - "https://old.mospat.ru/ru/komissiya-po-delam-staroobryadnyh-prihodov/dokumenty/deyanie-osvyashhennogo-pomestnogo-sobora-russkojj-pravoslavnojj-cerkvi-ob-otmene-klyatv-na-starye-obryady-i-na-priderzhivayushhikhsya-ikh-2-6-1971/"
 ---
 
 # Historia del estudio de las religiones
@@ -550,6 +557,16 @@ Jan Visser reconstruye la formación de las [[veterocatolicos|iglesias de Utrech
 
 Los documentos de Medellín y Puebla permiten datar fases de recepción episcopal de la [[teologia-liberacion|teología de la liberación]]. El decreto romano y la cronología de la Fraternidad San Pío X documentan posiciones diferentes tras las consagraciones de 2026 en el [[lefebvristas|tradicionalismo católico]]. Magnus Lundberg combina ediciones, prensa y testimonios para la cronología de la [[palmariana|Iglesia palmariana]]. [174, 175, 176, 177, 178]
 
+## Ortodoxia bizantina y catolicismo oriental
+
+### Fechas de formación y rupturas eclesiales
+
+El año 1054 sitúa un intercambio de condenas en la historia de la separación entre Roma y la [[ortodoxa|Iglesia ortodoxa]]. El año 1219 identifica la organización del arzobispado de Sava en la historia de la [[ortodoxa-serbia|Iglesia ortodoxa serbia]]. El año 1448 señala el autogobierno de Moscú en la historia de la [[ortodoxa-rusa|Iglesia ortodoxa rusa]]. Sus antecedentes se estudian mediante fuentes de otros siglos y escalas. [179, 180, 181]
+
+### Diversidad de acuerdos y recepción litúrgica
+
+Brest en 1596 y Uzhhorod en 1646 pertenecen a historias distintas de las [[uniatas|Iglesias católicas orientales]]. La controversia del [[hesicasmo|hesicasmo]] se estudia cotejando escritos teológicos y decisiones sinodales. Para los [[viejos-creyentes|viejos creyentes]], la reforma moscovita se documenta con ediciones litúrgicas, testimonios de quienes la resistieron y decisiones conciliares posteriores. [182, 183, 184, 185]
+
 ## Fuentes
 
 - Talal Asad. [Genealogies of Religion](https://www.press.jhu.edu/books/title/1644/genealogies-religion). Johns Hopkins University Press, 1993.
@@ -749,3 +766,10 @@ Los documentos de Medellín y Puebla permiten datar fases de recepción episcopa
 176. [Dicasterio para la Doctrina de la Fe, decreto y nota de julio de 2026, L’Osservatore Romano](https://www.osservatoreromano.va/en/news/2026-07/ing-007/decree-and-note-from-dicastery-for-the-doctrine-of-the-faith.html).
 177. [Fraternidad Sacerdotal San Pío X, cronología institucional de las consagraciones de 2026](https://sspx.org/en/news/a-timeline-of-the-society-of-saint-pius-x-s-july-1-2026-episcopal-consecrations).
 178. [Magnus Lundberg, A Pope of Their Own. El Palmar de Troya and the Palmarian Church, segunda edición, Universidad de Uppsala, 2020](https://www.diva-portal.org/smash/get/diva2%3A1441386/FULLTEXT01.pdf).
+179. [Comisión Mixta Internacional católico-ortodoxa, documento de Alejandría sobre sinodalidad y primacía](https://www.christianunity.va/content/unitacristiani/en/dialoghi/sezione-orientale/chiese-ortodosse-di-tradizione-bizantina/commissione-mista-internazionale-per-il-dialogo-teologico-tra-la/documenti-di-dialogo/document-d-alexandrie---synodalite-et-primaute-au-deuxieme-mille.html).
+180. [Consejo Mundial de Iglesias, Iglesia ortodoxa serbia](https://www.oikoumene.org/es/member-churches/serbian-orthodox-church).
+181. [Canadian Institute of Ukrainian Studies, Russian Orthodox Church](https://www.encyclopediaofukraine.com/display.asp?linkpath=pages%5CR%5CU%5CRussianOrthodoxchurch.htm).
+182. [Canadian Institute of Ukrainian Studies, History of the Ukrainian Church](https://www.encyclopediaofukraine.com/display.asp?linkpath=pages%5CH%5CI%5CHistoryoftheUkrainianchurch.htm).
+183. [Canadian Institute of Ukrainian Studies, Unión de Uzhhorod de 1646](https://www.encyclopediaofukraine.com/display.asp?AddButton=pages%5CU%5CZ%5CUzhhorodUnionof1646.htm).
+184. [Kallistos Ware, The Rise of Hesychasm, Cambridge History of Christianity](https://www.cambridge.org/core/books/abs/cambridge-history-of-christianity/rise-of-hesychasm/3B4E920029EBD0F92FA27C94216F03A8).
+185. [Iglesia ortodoxa rusa, decisión del concilio de 1971 sobre el rito antiguo](https://old.mospat.ru/ru/komissiya-po-delam-staroobryadnyh-prihodov/dokumenty/deyanie-osvyashhennogo-pomestnogo-sobora-russkojj-pravoslavnojj-cerkvi-ob-otmene-klyatv-na-starye-obryady-i-na-priderzhivayushhikhsya-ikh-2-6-1971/).

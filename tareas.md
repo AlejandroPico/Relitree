@@ -4,6 +4,14 @@ El registro de entregas recoge el trabajo incorporado. Las fases pendientes deta
 
 ## Registro de entregas
 
+- [x] Relitree 1.7.88. Fase E22 completa en la versión 1.7.88. Revisión de los seis temas de E01, vínculos de origen y símbolos. Se registra la precisión del cisma de los viejos creyentes desde la Iglesia ortodoxa rusa.
+  - 22.4. [Iglesia ortodoxa](enciclopedia/es/religiones/ortodoxa.md). 10.071 palabras de cuerpo y 10 figuras. Estado completo.
+  - 22.4. [Iglesia ortodoxa serbia](enciclopedia/es/religiones/ortodoxa-serbia.md). 10.075 palabras de cuerpo y 12 figuras. Estado completo.
+  - 22.5. [Hesicasmo](enciclopedia/es/religiones/hesicasmo.md). 10.034 palabras de cuerpo y 11 figuras. Estado completo.
+  - 22.5. [Iglesia ortodoxa rusa](enciclopedia/es/religiones/ortodoxa-rusa.md). 10.042 palabras de cuerpo y 11 figuras. Estado completo.
+  - 22.6. [Iglesias católicas orientales](enciclopedia/es/religiones/uniatas.md). 10.038 palabras de cuerpo y 10 figuras. Estado completo.
+  - 22.6. [Viejos creyentes](enciclopedia/es/religiones/viejos-creyentes.md). 10.050 palabras de cuerpo y 10 figuras. Estado completo.
+
 - [x] E22 · 22.1. [Iglesias veterocatólicas](enciclopedia/es/religiones/veterocatolicos.md). 10.080 palabras de cuerpo y 11 figuras. Versión 1.7.87.
 - [x] E22 · 22.1. [Iglesia Filipina Independiente](enciclopedia/es/religiones/aglipayana.md). 10.010 palabras de cuerpo y 12 figuras. Versión 1.7.87.
 - [x] E22 · 22.2. [Legio Maria](enciclopedia/es/religiones/legio-maria.md). 10.027 palabras de cuerpo y 11 figuras. Versión 1.7.87.

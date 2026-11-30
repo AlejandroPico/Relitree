@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 3580
+palabras: 3699
 fuentes:
   - "https://ich.unesco.org/en/RL/vedic-chanting-00062"
   - "https://suttacentral.net/about"
@@ -173,6 +173,11 @@ fuentes:
   - "https://dash.harvard.edu/server/api/core/bitstreams/7312037c-6800-6bd4-e053-0100007fdf3b/content"
   - "https://cep.com.pe/publicaciones/teologia-de-la-liberacion-perspectivas/"
   - "https://www.vatican.va/content/benedict-xvi/es/motu_proprio/documents/hf_ben-xvi_motu-proprio_20070707_summorum-pontificum.html"
+  - "https://media.unesco.org/sites/default/files/webform/mow001/russian_federation_ostromir_gospel.pdf"
+  - "https://www.rastko.rs/kosovo/delo/11617"
+  - "https://academic.oup.com/edited-volume/57515/chapter-abstract/467900060"
+  - "https://theoldbelievers.com/old-believer-work/history-of-old-believer-literature/"
+  - "https://cnewa.org/eastern-christian-churches/the-catholic-eastern-churches/"
 ---
 
 # Textos sagrados del mundo comparados
@@ -533,6 +538,16 @@ La [[veterocatolicos|Declaración de Utrecht]] de 1889 enuncia la fe y la compre
 
 En [[legio-maria|Legio Maria]], los misales latinos, la predicación y las oraciones de sanación son transmisiones con funciones distintas. En la [[teologia-liberacion|teología de la liberación]] se documentan lecturas comunitarias del Éxodo y los evangelios orientadas por preguntas pastorales. El [[lefebvristas|tradicionalismo católico]] conserva en parte el orden de lecturas del misal romano de 1962. [154, 155, 156]
 
+## Ortodoxia bizantina y catolicismo oriental
+
+### La Escritura en el culto bizantino
+
+El Evangelio de Ostromir, copiado en el siglo XI, testimonia la lectura litúrgica en la Rus medieval. Su cronología precede a la autocefalía efectiva de la [[ortodoxa-rusa|Iglesia ortodoxa rusa]]. En la [[ortodoxa-serbia|Iglesia ortodoxa serbia]], la transmisión eslava del Octoeco se reconoce en manuscritos y en libros impresos, entre ellos los de Cetinje de finales del siglo XV. [157, 158]
+
+### Antologías, variantes y libros de altar
+
+La Filocalia de 1782 reúne textos sobre vigilancia y oración de la tradición del [[hesicasmo|hesicasmo]]. Los [[viejos-creyentes|viejos creyentes]] conservaron redacciones litúrgicas anteriores a las reformas de Nikon y reunieron testimonios en las Respuestas pomorianas. En las [[uniatas|Iglesias católicas orientales]], la tradición siríaca oriental transmite la anáfora de Addai y Mari, mientras las Iglesias bizantinas usan principalmente la liturgia de san Juan Crisóstomo. [159, 160, 161]
+
 ## Fuentes
 
 - UNESCO. [Tradition of Vedic chanting](https://ich.unesco.org/en/RL/vedic-chanting-00062).
@@ -705,3 +720,8 @@ En [[legio-maria|Legio Maria]], los misales latinos, la predicación y las oraci
 154. [Matthew Kustenbauder, Believing in the Black Messiah, Nova Religio 13, 2009, Universidad de California](https://dash.harvard.edu/server/api/core/bitstreams/7312037c-6800-6bd4-e053-0100007fdf3b/content).
 155. [Gustavo Gutiérrez, Teología de la liberación. Perspectivas, Centro de Estudios y Publicaciones](https://cep.com.pe/publicaciones/teologia-de-la-liberacion-perspectivas/).
 156. [Benedicto XVI, Summorum Pontificum y el uso del misal de 1962](https://www.vatican.va/content/benedict-xvi/es/motu_proprio/documents/hf_ben-xvi_motu-proprio_20070707_summorum-pontificum.html).
+157. [UNESCO y Biblioteca Nacional de Rusia, expediente del Evangelio de Ostromir](https://media.unesco.org/sites/default/files/webform/mow001/russian_federation_ostromir_gospel.pdf).
+158. [Radomir Popović, Serbian Church in History](https://www.rastko.rs/kosovo/delo/11617).
+159. [Oxford Handbook, St. Nikodimos of the Holy Mountain, St. Makarios of Corinth, and the Philokalia](https://academic.oup.com/edited-volume/57515/chapter-abstract/467900060).
+160. [The Old Believers, historia de la literatura de los viejos creyentes](https://theoldbelievers.com/old-believer-work/history-of-old-believer-literature/).
+161. [Ronald Roberson, The Catholic Eastern Churches, Catholic Near East Welfare Association](https://cnewa.org/eastern-christian-churches/the-catholic-eastern-churches/).

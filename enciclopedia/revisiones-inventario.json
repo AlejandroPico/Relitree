@@ -4,5 +4,11 @@
     "clave": "relacion:cisma:catolica:lefebvristas:principal",
     "motivo": "La ficha abarca corrientes con distintas relaciones respecto de Roma. La rama principal sigue desde la Iglesia católica como derivación y el artículo documenta los actos cismáticos de la Fraternidad San Pío X y el desarrollo de otros grupos.",
     "fuente": "https://academic.oup.com/edited-volume/45497/chapter-abstract/392449760"
+  },
+  {
+    "base": "998a212e3031f4f36c473c155929adf1b41bbb6c",
+    "clave": "relacion:cisma:ortodoxa:viejos-creyentes:principal",
+    "motivo": "La rama parte ahora de la Iglesia ortodoxa rusa, que promulgó las reformas de Nikon y de cuyos concilios de 1666–1667 procede el cisma. La Iglesia ortodoxa sigue en el linaje ascendente a través de la Iglesia rusa.",
+    "fuente": "https://onlinelibrary.wiley.com/doi/abs/10.1002/9780470670606.wbecc1013"
   }
 ]

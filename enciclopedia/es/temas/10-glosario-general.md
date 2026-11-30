@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 3400
+palabras: 3491
 fuentes:
   - "https://github.com/AlejandroPico/Relitree/blob/main/agentes.md"
   - "https://plato.stanford.edu/entries/concept-religion/"
@@ -174,6 +174,12 @@ fuentes:
   - "https://cep.com.pe/publicaciones/teologia-de-la-liberacion-perspectivas/"
   - "https://www.vatican.va/content/benedict-xvi/es/motu_proprio/documents/hf_ben-xvi_motu-proprio_20070707_summorum-pontificum.html"
   - "https://www.diva-portal.org/smash/get/diva2%3A1441386/FULLTEXT01.pdf"
+  - "https://press.vatican.va/content/salastampa/es/bollettino/pubblico/2020/12/04/doc.html"
+  - "https://www.spc.rs/en/news/patriarch/12418.encyclical-on-the-occasion-of-the-centennial-celebration-of-the-re-establishment-of-the-serbian-patriarchate.html"
+  - "https://ec-patr.org/en/06/01/15/32/patriarchal-and-synodal-tomos-for-the-bestowal-of-the-ecclesiastical-status-of-autocephaly-to-the-orthodox-church-in-ukraine/"
+  - "https://www.vatican.va/archive/aas/documents/AAS-82-1990-ocr.pdf"
+  - "https://www.tandfonline.com/doi/full/10.1080/14742250701841699"
+  - "https://www.cambridge.org/core/journals/journal-of-ecclesiastical-history/article/abs/clerical-outsiders-the-edinoverie-priesthood-in-imperial-russia-18001917/5468281FF90412D255E876DC976F1157"
 ---
 
 # Glosario general
@@ -630,6 +636,16 @@ Avivamiento norteamericano de predicación sobre la segunda venida de Cristo sur
 
 **Praxis** designa la acción histórica como lugar de la reflexión en la [[teologia-liberacion|teología de la liberación]]. **Misal de 1962** precisa la edición romana que varios grupos del [[lefebvristas|tradicionalismo católico]] conservaron. **Santa Faz**, la imagen devocional del rostro de Cristo, da nombre a la orden vinculada a la [[palmariana|Iglesia palmariana]]. [148, 149, 150]
 
+## Ortodoxia bizantina y catolicismo oriental
+
+### Autocefalía, eparquía y tomos
+
+Una Iglesia autocéfala gobierna su propia jerarquía. Una eparquía es la circunscripción pastoral de un obispo. Un tomos o documento solemne puede establecer condiciones y reconocimiento. Véanse los casos de la [[ortodoxa-serbia|Iglesia serbia]] y la [[ortodoxa-rusa|Iglesia rusa]]. [151, 152, 153]
+
+### Iglesia sui iuris, hesicasmo y rito antiguo
+
+Una [[uniatas|Iglesia sui iuris]] reúne a fieles bajo una jerarquía reconocida según el derecho católico. El [[hesicasmo|hesicasmo]] reúne tradiciones de quietud, vigilancia y oración de Jesús. La edinoverie permite observar el rito antiguo ruso dentro de la Iglesia ortodoxa rusa. Otras comunidades del mismo patrimonio pertenecen a las jurisdicciones independientes de los [[viejos-creyentes|viejos creyentes]]. [154, 155, 156]
+
 ## Fuentes
 
 - Relitree. [Guía para agentes y colaboradores](https://github.com/AlejandroPico/Relitree/blob/main/agentes.md).
@@ -803,3 +819,9 @@ Avivamiento norteamericano de predicación sobre la segunda venida de Cristo sur
 148. [Gustavo Gutiérrez, Teología de la liberación. Perspectivas, Centro de Estudios y Publicaciones](https://cep.com.pe/publicaciones/teologia-de-la-liberacion-perspectivas/).
 149. [Benedicto XVI, Summorum Pontificum y el uso del misal de 1962](https://www.vatican.va/content/benedict-xvi/es/motu_proprio/documents/hf_ben-xvi_motu-proprio_20070707_summorum-pontificum.html).
 150. [Magnus Lundberg, A Pope of Their Own. El Palmar de Troya and the Palmarian Church, segunda edición, Universidad de Uppsala, 2020](https://www.diva-portal.org/smash/get/diva2%3A1441386/FULLTEXT01.pdf).
+151. [Dicasterio para la Promoción de la Unidad de los Cristianos, vademécum ecuménico](https://press.vatican.va/content/salastampa/es/bollettino/pubblico/2020/12/04/doc.html).
+152. [Iglesia ortodoxa serbia, encíclica del centenario del restablecimiento del patriarcado](https://www.spc.rs/en/news/patriarch/12418.encyclical-on-the-occasion-of-the-centennial-celebration-of-the-re-establishment-of-the-serbian-patriarchate.html).
+153. [Patriarcado Ecuménico, tomos de autocefalía de la Iglesia ortodoxa de Ucrania](https://ec-patr.org/en/06/01/15/32/patriarchal-and-synodal-tomos-for-the-bestowal-of-the-ecclesiastical-status-of-autocephaly-to-the-orthodox-church-in-ukraine/).
+154. [Santa Sede, Código de Cánones de las Iglesias Orientales, edición oficial](https://www.vatican.va/archive/aas/documents/AAS-82-1990-ocr.pdf).
+155. [Kallistos Ware, The Hesychast Method of Prayer, its Anthropological and Symbolic Significance](https://www.tandfonline.com/doi/full/10.1080/14742250701841699).
+156. [Clerical Outsiders, The Edinoverie Priesthood in Imperial Russia, 1800–1917](https://www.cambridge.org/core/journals/journal-of-ecclesiastical-history/article/abs/clerical-outsiders-the-edinoverie-priesthood-in-imperial-russia-18001917/5468281FF90412D255E876DC976F1157).

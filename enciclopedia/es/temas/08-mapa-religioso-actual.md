@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 3266
+palabras: 3390
 fuentes:
   - "https://www.pewresearch.org/religion/2025/06/09/how-the-global-religious-landscape-changed-from-2010-to-2020/"
   - "https://www.pewresearch.org/religion/feature/religious-composition-by-country-2010-2020/"
@@ -175,6 +175,12 @@ fuentes:
   - "https://www.knbs.or.ke/wp-content/uploads/2023/09/2019-Kenya-population-and-Housing-Census-Volume-4-Distribution-of-Population-by-Socio-Economic-Characteristics.pdf"
   - "https://academic.oup.com/edited-volume/45497/chapter-abstract/392449760"
   - "https://discovery.ucl.ac.uk/id/eprint/10205263/"
+  - "https://www.holycouncil.org/diaspora"
+  - "https://www.oikoumene.org/es/member-churches/serbian-orthodox-church"
+  - "https://www.rocorstudies.org/2020/04/25/the-russian-orthodox-church-outside-russia-a-history-and-chronology-introduction-chronology/"
+  - "https://cnewa.org/eastern-christian-churches/the-catholic-eastern-churches/"
+  - "https://international.ucla.edu/nhlrc/article/166943"
+  - "https://christusliberat.org/journal/wp-content/uploads/2018/08/Modern-Orthodox-Thinkers_-From-the-Philoka-Andrew-Louth.pdf"
 ---
 
 # Mapa religioso actual: demografía y tendencias
@@ -517,6 +523,16 @@ Los estudios sobre el [[cabanismo|cabañismo chileno]] y los [[israelitas|Israel
 
 El censo de Filipinas de 2020 registró 818.916 personas en hogares con afiliación declarada a la categoría Aglipay/Aglipayan, vinculada a la [[aglipayana|Iglesia Filipina Independiente]]. Los directorios de las [[veterocatolicos|iglesias veterocatólicas]] identifican jurisdicciones y los estudios de [[legio-maria|Legio Maria]] permiten situar comunidades de Kenia aunque la tabla censal nacional consultada las agrupe. El [[lefebvristas|tradicionalismo católico]] y la [[teologia-liberacion|teología de la liberación]] abarcan redes cuya extensión exige indicar qué organización o población se estudia. [151, 152, 153, 154, 155, 156]
 
+## Ortodoxia bizantina y catolicismo oriental
+
+### Eparquías y diáspora
+
+Las jurisdicciones de la [[ortodoxa-serbia|Iglesia ortodoxa serbia]] se extienden por los Balcanes y comunidades de emigración. También hay eparquías de la [[ortodoxa-rusa|Iglesia ortodoxa rusa]] y otras jurisdicciones de tradición eslava fuera de los territorios donde se formaron. En la diáspora ortodoxa se documentan asambleas de obispos de varias jurisdicciones. Las cifras deben identificar el criterio censal, la población de referencia o la unidad eclesiástica. [157, 158, 159]
+
+### Patrimonios orientales más allá del lugar de origen
+
+Las 23 [[uniatas|Iglesias católicas orientales]] tienen estructuras diferenciadas también en la diáspora. Los [[viejos-creyentes|viejos creyentes]] cuentan con comunidades en Rusia, territorios del Báltico y el Danubio y América del Norte, entre otros lugares. El [[hesicasmo|hesicasmo]] se observa a través de sus centros monásticos y su difusión en parroquias y comunidades. Su extensión no se mide por un censo confesional propio. [160, 161, 162]
+
 ## Fuentes
 
 - Conrad Hackett y colaboradores. [How the Global Religious Landscape Changed From 2010 to 2020](https://www.pewresearch.org/religion/2025/06/09/how-the-global-religious-landscape-changed-from-2010-to-2020/). Pew Research Center, 2025.
@@ -691,3 +707,9 @@ El censo de Filipinas de 2020 registró 818.916 personas en hogares con afiliaci
 154. [Kenya National Bureau of Statistics, Censo de 2019, volumen IV, tabla 2.30](https://www.knbs.or.ke/wp-content/uploads/2023/09/2019-Kenya-population-and-Housing-Census-Volume-4-Distribution-of-Population-by-Socio-Economic-Characteristics.pdf).
 155. [The Reception of the Second Vatican Council by Traditionalist Catholics, Oxford Academic](https://academic.oup.com/edited-volume/45497/chapter-abstract/392449760).
 156. [Pablo Bradbury y Niall H. D. Geraghty, Liberation Theology and Praxis in Contemporary Latin America, UCL](https://discovery.ucl.ac.uk/id/eprint/10205263/).
+157. [Santo y Gran Concilio de Creta, La diáspora ortodoxa](https://www.holycouncil.org/diaspora).
+158. [Consejo Mundial de Iglesias, Iglesia ortodoxa serbia](https://www.oikoumene.org/es/member-churches/serbian-orthodox-church).
+159. [Andrei Psarev, historia y cronología de la Iglesia ortodoxa rusa fuera de Rusia](https://www.rocorstudies.org/2020/04/25/the-russian-orthodox-church-outside-russia-a-history-and-chronology-introduction-chronology/).
+160. [Ronald Roberson, The Catholic Eastern Churches, Catholic Near East Welfare Association](https://cnewa.org/eastern-christian-churches/the-catholic-eastern-churches/).
+161. [Universidad de California en Los Ángeles, Russian Old Believers in the USA](https://international.ucla.edu/nhlrc/article/166943).
+162. [Andrew Louth, Modern Orthodox Thinkers, From the Philokalia to the Present Day](https://christusliberat.org/journal/wp-content/uploads/2018/08/Modern-Orthodox-Thinkers_-From-the-Philoka-Andrew-Louth.pdf).

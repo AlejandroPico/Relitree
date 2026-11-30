@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 3154
+palabras: 3276
 fuentes:
   - "https://resources.metmuseum.org/resources/metpublications/pdf/The_Art_of_South_and_Southeast_Asia_A_Resource_for_Educators.pdf"
   - "https://github.com/AlejandroPico/Relitree/blob/main/agentes.md"
@@ -142,6 +142,12 @@ fuentes:
   - "https://dash.harvard.edu/server/api/core/bitstreams/7312037c-6800-6bd4-e053-0100007fdf3b/content"
   - "https://www.diva-portal.org/smash/get/diva2%3A1441386/FULLTEXT01.pdf"
   - "https://www.dgma.ph/about-us/ifi-history.html"
+  - "https://www.cambridge.org/core/books/abs/new-cambridge-history-of-the-bible/icons-of-the-eastern-church/B7395C1376B8A0FBEFC0996E770FC1E8"
+  - "https://srpskaheraldika.rs/en/sakralna/spc/"
+  - "https://www.tandfonline.com/doi/full/10.1080/14742250701841699"
+  - "https://ar.culture.ru/en/subject/lestovka"
+  - "https://www.vatican.va/content/dam/wss/archive/hist_councils/ii_vatican_council/documents/vat-ii_decree_19641121_orientalium-ecclesiarum_sp.html"
+  - "https://www.vatican.va/archive/aas/documents/AAS-82-1990-ocr.pdf"
 ---
 
 # Simbología religiosa comparada
@@ -468,6 +474,16 @@ En la [[romana|religión romana antigua]], algunos lararios pompeyanos conservan
 
 Las fotografías de [[legio-maria|Legio Maria]] permiten estudiar la catena, un rosario de grandes cuentas ligado a devoción y protección, y el lugar de las representaciones de Mama Maria. En la [[palmariana|Iglesia palmariana]] el rostro de Cristo en el altar y en el paso procesional identifica la devoción a la Santa Faz. El Santo Niño designa una advocación de la catedral nacional de la [[aglipayana|Iglesia Filipina Independiente]]. [125, 126, 127]
 
+## Ortodoxia bizantina y catolicismo oriental
+
+### Cruces, imágenes y rosarios
+
+La [[ortodoxa|ortodoxia bizantina]] emplea una variedad de cruces e iconos. La cruz de tres travesaños distingue tradiciones eslavas y aparece en el atlas para la [[ortodoxa-rusa|Iglesia ortodoxa rusa]]. Los cuatro ocila en torno a una cruz pertenecen a la tradición heráldica que identifica la ficha de la [[ortodoxa-serbia|Iglesia ortodoxa serbia]]. El cordón de nudos se emplea en la oración de tradición [[hesicasmo|hesicasta]]. En el rito antiguo de los [[viejos-creyentes|viejos creyentes]], la lestovka también sirve para contar oraciones, con escalones hechos habitualmente de cuero. [128, 129, 130, 131]
+
+### Cinco tradiciones orientales
+
+Los símbolos y los elementos del altar de las [[uniatas|Iglesias católicas orientales]] varían por tradición y sede. Un iconostasio bizantino y una cruz armenia pueden observarse dentro de una misma comunión papal y pertenecen a patrimonios de origen distinto. [132, 133]
+
 ## Fuentes
 
 - The Metropolitan Museum of Art. [The Art of South and Southeast Asia: A Resource for Educators](https://resources.metmuseum.org/resources/metpublications/pdf/The_Art_of_South_and_Southeast_Asia_A_Resource_for_Educators.pdf). Apartados de iconografía budista.
@@ -610,3 +626,9 @@ Las fotografías de [[legio-maria|Legio Maria]] permiten estudiar la catena, un 
 125. [Matthew Kustenbauder, Believing in the Black Messiah, Nova Religio 13, 2009, Universidad de California](https://dash.harvard.edu/server/api/core/bitstreams/7312037c-6800-6bd4-e053-0100007fdf3b/content).
 126. [Magnus Lundberg, A Pope of Their Own. El Palmar de Troya and the Palmarian Church, segunda edición, Universidad de Uppsala, 2020](https://www.diva-portal.org/smash/get/diva2%3A1441386/FULLTEXT01.pdf).
 127. [Diócesis de Gran Manila, historia institucional de la Iglesia Filipina Independiente](https://www.dgma.ph/about-us/ifi-history.html).
+128. [Cambridge University Press, The New Cambridge History of the Bible, Icons of the Eastern Church](https://www.cambridge.org/core/books/abs/new-cambridge-history-of-the-bible/icons-of-the-eastern-church/B7395C1376B8A0FBEFC0996E770FC1E8).
+129. [Serbian Heraldry, escudo e insignias de la Iglesia ortodoxa serbia](https://srpskaheraldika.rs/en/sakralna/spc/).
+130. [Kallistos Ware, The Hesychast Method of Prayer, its Anthropological and Symbolic Significance](https://www.tandfonline.com/doi/full/10.1080/14742250701841699).
+131. [Museo Ruso de Etnografía, lestovka de la segunda mitad del siglo XIX](https://ar.culture.ru/en/subject/lestovka).
+132. [Concilio Vaticano II, decreto Orientalium Ecclesiarum](https://www.vatican.va/content/dam/wss/archive/hist_councils/ii_vatican_council/documents/vat-ii_decree_19641121_orientalium-ecclesiarum_sp.html).
+133. [Santa Sede, Código de Cánones de las Iglesias Orientales, edición oficial](https://www.vatican.va/archive/aas/documents/AAS-82-1990-ocr.pdf).
