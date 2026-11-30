@@ -4,6 +4,9 @@ El registro de entregas recoge el trabajo incorporado. Las fases pendientes deta
 
 ## Registro de entregas
 
+- [x] Relitree 1.7.85. La [Religión romana antigua](enciclopedia/es/religiones/romana.md) aparece al buscar «paganismo romano» y tiene una ficha introductoria ilustrada. Recuperado [Abangan](enciclopedia/es/religiones/abangan.md) y restituida la influencia cristiana sobre el maniqueísmo. Revisados los seis temas de E01. Corregidos los títulos de Antroposofía, Teosofía y otras seis fichas que empezaban con un encabezado de sección.
+  - [Cotejo completo del atlas histórico](enciclopedia/cotejo-atlas-historico.md) y validación del inventario final de SQLite antes de publicar.
+
 - [x] Relitree 1.7.84. [Dianética](enciclopedia/es/religiones/dianetica.md) tiene ficha documental propia y figura como antecedente directo de Cienciología. Se revisaron los seis temas de E01 y se añadieron referencias en Textos, Historiografía y Glosario.
   - [Auditoría del inventario](enciclopedia/auditoria-inventario.md). Se añade al despliegue la comprobación de bajas y reclasificaciones frente a la revisión anterior.
 

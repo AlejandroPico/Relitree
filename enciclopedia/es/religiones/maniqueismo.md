@@ -1,7 +1,7 @@
 ---
 estado: completo
 fase: E14
-palabras: 10061
+palabras: 10096
 ficha_resumen: {"Fundador": "Mani, siglo III", "Origen": "Mesopotamia sasánida", "Enseñanza": "Separación originaria, mezcla y separación final de Luz y Tinieblas", "Organización": "Elegidos y oyentes", "Documentación": "Fuentes propias y externas desde el Mediterráneo hasta China"}
 fuentes:
   - "https://www.iranicaonline.org/articles/mani-founder-manicheism/"
@@ -41,6 +41,8 @@ fuentes:
 ---
 
 # Maniqueísmo
+
+En el atlas, el [[cristianismo|cristianismo antiguo]] figura entre las influencias del maniqueísmo. La formación de Mani en una comunidad bautista judeocristiana de Babilonia y la presencia de Jesús en sus enseñanzas permiten documentar esa relación. [1-3]
 
 El maniqueísmo fue una religión de misión fundada por Mani en el siglo III en el ámbito mesopotámico del Imperio sasánida. Conservó libros atribuidos a su fundador, desarrolló comunidades con distintas formas de compromiso y transmitió sus enseñanzas en lenguas del Mediterráneo, Irán, Asia central y China. Su relato sobre la Luz y las Tinieblas relaciona el origen del mundo, la situación de los seres humanos y el sentido de sus prácticas. Es posible estudiar estas conexiones en distintas tradiciones textuales. Una exposición de Mani en persa medio, una enseñanza conservada en copto y un texto chino pueden recurrir a vocabularios con historias diferentes. Compararlos requiere atender al género, los destinatarios y la fecha de cada obra. [1–7]
 

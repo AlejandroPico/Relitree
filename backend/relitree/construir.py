@@ -10,6 +10,7 @@ from html.parser import HTMLParser
 from pathlib import Path
 import markdown
 from . import modelo, trazado, escala
+from .integridad import verificar_sqlite
 from .modelo import RAIZ, REGIONES, TIPOS, DIR_I18N, DIR_ENCICLOPEDIA, normalizar, leer_json
 
 SALIDA = RAIZ / "public" / "datos"
@@ -105,7 +106,7 @@ def a_html(md: str, nombres: dict[str, str]) -> str:
 
 def titulo_de(texto: str, reserva: str) -> str:
     primera = texto.lstrip().splitlines()[0] if texto.strip() else ""
-    return primera.lstrip("# ").strip() if primera.startswith("#") else reserva
+    return primera.lstrip("# ").strip() if primera.startswith("# ") else reserva
 
 
 def separar_cabecera(texto: str) -> tuple[str, str]:
@@ -360,6 +361,7 @@ def main() -> int:
     """).fetchall()
     if invalidos:
         raise ValueError(f"Enlaces de índice sin un artículo de destino: {invalidos}")
+    verificar_sqlite(bd, religiones, DIR_ENCICLOPEDIA)
     bd.commit(); bd.execute("VACUUM"); bd.close()
     tmp.replace(bd_ruta)
     print(f"{len(religiones)} religiones, {n_articulos} articulos; lienzo {plano['ancho_total']:.0f}x{escala.ALTO_TOTAL:.0f}; {bd_ruta.relative_to(RAIZ)}")

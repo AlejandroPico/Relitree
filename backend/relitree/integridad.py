@@ -4,11 +4,13 @@ from __future__ import annotations
 
 import json
 import re
+import sqlite3
+from collections import Counter
 import subprocess
 import sys
 from pathlib import Path
 
-from relitree.modelo import RAIZ
+from relitree.modelo import IDIOMA_BASE, RAIZ, Religion
 
 REGISTRO = "enciclopedia/revisiones-inventario.json"
 
@@ -77,6 +79,48 @@ def perdidas_sin_registrar(raiz: Path, base: str) -> set[str]:
                    for campo in ("motivo", "fuente")):
                 perdidas.remove(revision["clave"])
     return perdidas
+
+
+def verificar_sqlite(bd: sqlite3.Connection, fichas: dict[str, Religion], enciclopedia: Path) -> None:
+    """Compara el inventario compilado con las fichas y el Markdown."""
+    idioma = IDIOMA_BASE
+    entidades = Counter((identidad,) for identidad in fichas)
+    relaciones = Counter(
+        (padre["id"], ficha.id, padre.get("relacion", "derivacion"), int(indice == 0))
+        for ficha in fichas.values()
+        for indice, padre in enumerate(ficha.padres)
+    )
+    relaciones.update(
+        (origen, ficha.id, "influencia", 0)
+        for ficha in fichas.values()
+        for origen in ficha.influencias
+    )
+    idioma_enc = enciclopedia / idioma
+    carpeta_fichas = idioma_enc / "religiones"
+    articulos = Counter(
+        (ruta.relative_to(carpeta_fichas).with_suffix("").as_posix(),)
+        for ruta in carpeta_fichas.rglob("*.md")
+        if ruta.name != "_indice.md"
+    )
+    for ruta in (idioma_enc / "temas").glob("*.md"):
+        slug = re.sub(r"^\d+-", "", ruta.stem)
+        articulos[(f"tema:{slug}",)] += 1
+
+    casos = (
+        ("entidades", entidades, "SELECT id FROM religiones", ()),
+        ("relaciones", relaciones, "SELECT origen, destino, clase, principal FROM relaciones", ()),
+        ("textos", entidades, "SELECT id FROM textos WHERE idioma = ?", (idioma,)),
+        ("artículos", articulos, "SELECT id FROM articulos WHERE idioma = ? AND (html IS NOT NULL OR destino_indice IS NOT NULL)", (idioma,)),
+    )
+    errores = []
+    for clave, fuentes, consulta, parametros in casos:
+        publicados = Counter(bd.execute(consulta, parametros))
+        if fuentes != publicados:
+            faltan = sorted((fuentes - publicados).elements())
+            sobran = sorted((publicados - fuentes).elements())
+            errores.append(f"{clave}: faltan {faltan}, sobran {sobran}")
+    if errores:
+        raise ValueError("El inventario compilado difiere de las fuentes. " + " | ".join(errores))
 
 
 def main() -> int:

@@ -1,6 +1,8 @@
 # Relitree
 
-**Versión 1.7.84**
+**Versión 1.7.85**
+
+La religión romana se encuentra también por «paganismo romano». Se reincorpora Abangan y se verifica el inventario de la base publicada.
 
 Añade Dianética al árbol y a la enciclopedia, y comprueba la continuidad del inventario antes de publicar.
 

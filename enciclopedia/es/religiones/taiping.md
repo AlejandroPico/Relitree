@@ -36,6 +36,8 @@ fuentes:
   - "https://commons.wikimedia.org/wiki/File:Lifting_the_Siege_of_the_Army_near_Jinling.jpg"
 ---
 
+# Reino Celestial Taiping
+
 ## De una comunidad religiosa a un reino en guerra
 
 Entre 1851 y 1864, el Reino Celestial Taiping disputó a la dinastía Qing el gobierno de China. Su promotor, Hong Xiuquan, interpretó unas visiones personales a partir de escritos cristianos en chino y llegó a afirmar que el Padre Celestial le había encomendado una misión junto a Jesús, a quien reconocía como su hermano mayor. Sus seguidores construyeron una comunidad de culto en el sur del imperio, proclamaron un reino y establecieron en Nankín la Capital Celestial. La guerra que siguió se libró también por la soberanía, el abastecimiento, la autoridad sobre los hogares y la legitimidad religiosa. La dinastía que recuperó la capital en 1864 salió de la contienda con una relación distinta con las élites provinciales y sus ejércitos. [1] [2] [3] [4]

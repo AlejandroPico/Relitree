@@ -43,3 +43,7 @@ El último atlas anterior tenía 195 entradas sin el mismo esquema de identifica
 
 GitHub Actions compara la revisión que va a publicar con la que estaba en `main` antes del envío. Distingue la pérdida de una entidad, la eliminación o reclasificación de una relación, la retirada de una ruta de la enciclopedia y el paso de artículo completo a borrador. Si la revisión es intencionada, se documenta su clave, el commit base, el motivo y la fuente en `enciclopedia/revisiones-inventario.json`. El informe del control enumera las claves concretas. La comprobación se ejecuta antes de construir y publicar el sitio.
 
+
+## Segunda revisión
+
+El [cotejo del atlas histórico](cotejo-atlas-historico.md) documenta las 195 entidades, 179 filiaciones y 12 relaciones explícitas de la versión anterior a Angular. Detalla las recuperaciones publicadas en la 1.7.85 y la comprobación de los datos que llegan a SQLite.

@@ -41,6 +41,8 @@ fuentes:
   - "https://commons.wikimedia.org/wiki/File:Sabbathday_Lake_Shaker_Village_barns.jpg"
 ---
 
+# Shakers
+
 ## Una iglesia organizada para vivir en común
 
 La United Society of Believers in Christ’s Second Appearing, Sociedad Unida de Creyentes en la Segunda Aparición de Cristo, es el nombre histórico de la iglesia conocida como shakers. Sus comunidades asumieron que la segunda venida requería una transformación de la vida presente. Organizaron casas de creyentes célibes que compartían bienes, trabajo y culto. Desde finales del siglo XVIII establecieron pueblos en el nordeste de Estados Unidos y llevaron su misión más al oeste a comienzos del XIX. Sus archivos registran miles de trayectorias. Sus pueblos conservan viviendas, talleres, graneros, escuelas y casas de reunión que permiten recorrer la historia de aquella forma de vida. [1] [2] [6] [13]

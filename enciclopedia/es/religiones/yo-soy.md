@@ -38,6 +38,8 @@ fuentes:
   - "https://www.govinfo.gov/app/details/USREPORTS-329/USREPORTS-329-187"
 ---
 
+# Actividad «Yo Soy»
+
 ## Una actividad religiosa estadounidense del siglo XX
 
 La Actividad «Yo Soy», I AM Activity en inglés, se organizó en Estados Unidos alrededor de Guy Warren Ballard y Edna Anne Wheeler Ballard en la década de 1930. Guy escribió con el seudónimo Godfre Ray King y atribuyó enseñanzas a Saint Germain y a otros seres que el movimiento denomina maestros ascendidos. Las publicaciones y las reuniones dieron forma a un programa de invocación, disciplina y estudio centrado en la «Presencia Yo Soy». Los seguidores establecieron una organización y una editorial con medios para sostener esa práctica más allá de la vida de los fundadores. El juicio federal relacionado con parte de sus actividades produjo, además, dos decisiones distintas del Tribunal Supremo de Estados Unidos. [1] [2] [3] [6] [8] [9]

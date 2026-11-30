@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 3063
+palabras: 3121
 fuentes:
   - "https://www.press.jhu.edu/books/title/1644/genealogies-religion"
   - "https://plato.stanford.edu/entries/concept-religion/"
@@ -184,6 +184,11 @@ fuentes:
   - "https://academic.oup.com/book/6885/chapter-abstract/151101978"
   - "https://skent.ualberta.ca/wp-content/uploads/2020/07/Creation-of-Religious-Scientology-1999.pdf"
   - "https://digital.library.ucla.edu/catalog/ark:/21198/zz0002pcjq"
+  - "https://www.cambridge.org/core/books/empires-of-faith-in-late-antiquity/writing-the-art-archaeology-and-religion-of-the-roman-mediterranean/9A395B1960913AE234FA093253E3481F"
+  - "https://www.saet.ac.uk/Christianity/Christianity/ChristianityandGraecoRomanPaganism"
+  - "https://academic.oup.com/book/3814/chapter-abstract/145290616"
+  - "https://ari.nus.edu.sg/publications/polarising-javanese-society-islamic-and-other-visions-c-1830-1930/"
+  - "https://www.cambridge.org/core/journals/journal-of-asian-studies/article/abs/islamizing-java-religion-and-politics-in-rural-east-java/BD949F221AF4AD02CFADFBB391E32CCF"
 ---
 
 # Historia del estudio de las religiones
@@ -508,6 +513,16 @@ Para estudiar el [[jansenismo|jansenismo]] conviene cotejar el Augustinus, las c
 
 El seminario de [[dianetica|dianética]] fotografiado en Los Ángeles en 1950 documenta una actividad pública anterior a las primeras iglesias de [[cienciologia|Cienciología]]. La prensa, la historia de las asociaciones y los registros de incorporación permiten distinguir las dos etapas. [160, 161, 162]
 
+## Religión romana y revisión del inventario
+
+### Pluralidad religiosa y cristianización en Roma
+
+Los estudios sobre la [[romana|religión romana antigua]] contrastan legislación, inscripciones y arqueología. La fecha de un decreto permite situar un cambio jurídico y la secuencia material documenta su aplicación local. [163, 164, 165]
+
+### Abangan en la historia religiosa de Java
+
+Ricklefs sitúa la distinción [[abangan|abangan]] en la historia de la polarización religiosa javanesa del siglo XIX. La investigación permite interpretar el uso del término en una época definida. [166, 167]
+
 ## Fuentes
 
 - Talal Asad. [Genealogies of Religion](https://www.press.jhu.edu/books/title/1644/genealogies-religion). Johns Hopkins University Press, 1993.
@@ -691,3 +706,8 @@ El seminario de [[dianetica|dianética]] fotografiado en Los Ángeles en 1950 do
 160. [Donald A. Westbrook. Before the Religion: Episodes from the Advent of Dianetics and Scientology, Oxford University Press](https://academic.oup.com/book/6885/chapter-abstract/151101978).
 161. [Stephen A. Kent. The Creation of ‘Religious’ Scientology, Religious Studies and Theology](https://skent.ualberta.ca/wp-content/uploads/2020/07/Creation-of-Religious-Scientology-1999.pdf).
 162. [UCLA Library Special Collections. Seminario de dianética en Los Ángeles, 1950](https://digital.library.ucla.edu/catalog/ark:/21198/zz0002pcjq).
+163. [Cambridge University Press. Writing the Art, Archaeology and Religion of the Roman Mediterranean](https://www.cambridge.org/core/books/empires-of-faith-in-late-antiquity/writing-the-art-archaeology-and-religion-of-the-roman-mediterranean/9A395B1960913AE234FA093253E3481F).
+164. [St Andrews Encyclopaedia of Theology. Christianity and Graeco-Roman Paganism](https://www.saet.ac.uk/Christianity/Christianity/ChristianityandGraecoRomanPaganism).
+165. [Oxford University Press. The Legal Standing of the Ancient Cults of Rome](https://academic.oup.com/book/3814/chapter-abstract/145290616).
+166. [M. C. Ricklefs. Polarising Javanese Society: Islamic and Other Visions, c. 1830–1930. NUS Press](https://ari.nus.edu.sg/publications/polarising-javanese-society-islamic-and-other-visions-c-1830-1930/).
+167. [Robert W. Hefner. Islamizing Java? Religion and Politics in Rural East Java. The Journal of Asian Studies](https://www.cambridge.org/core/journals/journal-of-asian-studies/article/abs/islamizing-java-religion-and-politics-in-rural-east-java/BD949F221AF4AD02CFADFBB391E32CCF).

@@ -46,6 +46,8 @@ fuentes:
   - "https://commons.wikimedia.org/wiki/File:The_Entrance_to_the_Assembly_Grounds,_Lily_Dale_NY_A.jpg"
 ---
 
+# Espiritualismo
+
 ## La formación de un movimiento transatlántico
 
 El Espiritualismo moderno creció alrededor de la creencia de que las personas fallecidas podían comunicarse con los vivos y de que la comunicación podía darse en reuniones a las que otras personas tenían acceso. Se desarrolló primero como red de familias, médiums, conferenciantes, editoriales y visitantes. A partir de esas relaciones se establecieron iglesias, asociaciones y centros de residencia o de reunión estival. En Relitree, la fecha de 1848 remite al episodio de Hydesville, Nueva York, que los propios participantes elevaron a relato de origen. El episodio se entiende mejor dentro de una historia que también incluye el magnetismo animal, diversas doctrinas sobre el más allá y cambios en la manera de reunir al público en Estados Unidos y Gran Bretaña. [1] [3] [4] [5] [12]

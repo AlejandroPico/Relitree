@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 3061
+palabras: 3088
 fuentes:
   - "https://resources.metmuseum.org/resources/metpublications/pdf/The_Art_of_South_and_Southeast_Asia_A_Resource_for_Educators.pdf"
   - "https://github.com/AlejandroPico/Relitree/blob/main/agentes.md"
@@ -137,6 +137,8 @@ fuentes:
   - "https://doi.org/10.1163/9789004498228_002"
   - "https://www.rijksmuseum.nl/en/collection/object/H-Augustinus-met-brandend-hart--6e3d2b4985732f642fb257a670af3b15"
   - "https://www.cuapress.org/9780813238364/jansenism/"
+  - "https://resources.metmuseum.org/resources/metpublications/pdf/Roman_Art_A_Resource_for_Educators.pdf"
+  - "https://commons.wikimedia.org/wiki/File:Casa_dei_Vettii_-_Larario.jpg"
 ---
 
 # Simbología religiosa comparada
@@ -451,6 +453,12 @@ La [[jesuitas|Compañía de Jesús]] adoptó el monograma del nombre de Jesús, 
 
 El icono del atlas para el [[jansenismo|jansenismo]] combina un libro con el corazón en llamas que lleva Agustín en el frontispicio lovaniense de 1640. Es una alusión documental a la obra de Jansenius. [121, 122]
 
+## Religión romana y revisión del inventario
+
+### El larario y las imágenes domésticas de Roma
+
+En la [[romana|religión romana antigua]], algunos lararios pompeyanos conservan figuras protectoras pintadas y espacios para ofrendas. Documentan un ámbito doméstico distinto del que representan los altares públicos. [123, 124]
+
 ## Fuentes
 
 - The Metropolitan Museum of Art. [The Art of South and Southeast Asia: A Resource for Educators](https://resources.metmuseum.org/resources/metpublications/pdf/The_Art_of_South_and_Southeast_Asia_A_Resource_for_Educators.pdf). Apartados de iconografía budista.
@@ -588,3 +596,5 @@ El icono del atlas para el [[jansenismo|jansenismo]] combina un libro con el cor
 120. [Brill. Jesuit Art](https://doi.org/10.1163/9789004498228_002).
 121. [Rijksmuseum. Frontispicio del Augustinus de 1640](https://www.rijksmuseum.nl/en/collection/object/H-Augustinus-met-brandend-hart--6e3d2b4985732f642fb257a670af3b15).
 122. [Shaun Blanchard y Richard T. Yoder, eds. Jansenism: An International Anthology](https://www.cuapress.org/9780813238364/jansenism/).
+123. [The Metropolitan Museum of Art. Roman Art. Religion and Communal Ritual in Ancient Rome](https://resources.metmuseum.org/resources/metpublications/pdf/Roman_Art_A_Resource_for_Educators.pdf).
+124. [Procedencia de la imagen de Larario pintado de la casa de los Vettii en Pompeya](https://commons.wikimedia.org/wiki/File:Casa_dei_Vettii_-_Larario.jpg).

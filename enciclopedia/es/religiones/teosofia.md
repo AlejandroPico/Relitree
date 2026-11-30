@@ -50,6 +50,8 @@ fuentes:
   - "https://commons.wikimedia.org/wiki/File:Library_building_at_Theosophical_Society,_Adyar_from_Grandhalaya_Sarvasvamu.jpg"
 ---
 
+# Teosofía
+
 ## La Sociedad Teosófica, sus orígenes y sus interlocutores
 
 La Teosofía moderna tomó forma en organizaciones que se dedicaron al estudio de la religión, la filosofía y el ocultismo. La Sociedad Teosófica nació en Nueva York en 1875. Helena Petrovna Blavatsky, Henry Steel Olcott y William Quan Judge participaron en su fundación. Más adelante, Blavatsky y Olcott se trasladaron a la India y establecieron una sede en Adyar. Sus publicaciones presentaron como restos de una sabiduría antigua materiales de procedencias muy diversas. Para explicar el movimiento es necesario examinar qué fuentes emplearon, cómo las tradujeron y qué papel dieron a las personas y organizaciones que les permitían acceder a ellas. [1] [2] [4] [14]

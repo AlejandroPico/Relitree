@@ -48,6 +48,8 @@ fuentes:
   - "https://commons.wikimedia.org/wiki/File:Memorial-chico-xavier.jpg"
 ---
 
+# Espiritismo
+
 ## Un corpus de enseñanzas para una práctica de mediación
 
 El Espiritismo kardecista se formó en Francia a mediados del siglo XIX cuando Allan Kardec ordenó y publicó materiales que atribuía a comunicaciones de espíritus. La fecha de 1857 corresponde a la primera edición de El libro de los espíritus. Los lectores se encontraron con preguntas y respuestas acerca de la naturaleza espiritual, la encarnación, la muerte, la pluralidad de existencias y las obligaciones morales. Kardec revisó la obra, publicó otros libros y sostuvo una revista que puso en relación a lectores de ciudades diferentes. La organización de un corpus distingue esta historia dentro del ámbito más amplio de la mediumnidad decimonónica. [1] [2] [3] [4] [5]

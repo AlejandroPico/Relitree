@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 3108
+palabras: 3139
 fuentes:
   - "https://www.pewresearch.org/religion/2025/06/09/how-the-global-religious-landscape-changed-from-2010-to-2020/"
   - "https://www.pewresearch.org/religion/feature/religious-composition-by-country-2010-2020/"
@@ -165,6 +165,8 @@ fuentes:
   - "https://port-royal-des-champs.fr/lhistoire/de-la-destruction-a-la-memoire/"
   - "https://oudkatholiek.nl/achtergrond/geschiedenis-2/kerkgeschiedenis/"
   - "https://llo.uvt.nl/dossieritem/oud-katholieke-kerk/oud-katholieke-kerk"
+  - "https://www.cambridge.org/core/books/empires-of-faith-in-late-antiquity/writing-the-art-archaeology-and-religion-of-the-roman-mediterranean/9A395B1960913AE234FA093253E3481F"
+  - "https://www.saet.ac.uk/Christianity/Christianity/ChristianityandGraecoRomanPaganism"
 ---
 
 # Mapa religioso actual: demografía y tendencias
@@ -489,6 +491,12 @@ El mapa de la [[jesuitas|Compañía de Jesús]] comprende provincias, comunidade
 
 La memoria del [[jansenismo|jansenismo]] conserva lugares de referencia como Port-Royal-des-Champs. La continuidad episcopal documentada en Utrecht desde el siglo XVIII pertenece a la historia propia de la Iglesia veterocatólica de los Países Bajos. [144, 145, 146]
 
+## Religión romana y revisión del inventario
+
+### Distribución histórica de los cultos romanos
+
+La [[romana|religión romana antigua]] comprendió prácticas de Roma, Italia y provincias con una marcada diversidad local. El [[nova-roma|Cultus deorum moderno]] pertenece a la historia contemporánea de la reconstrucción de esos cultos. [147, 148]
+
 ## Fuentes
 
 - Conrad Hackett y colaboradores. [How the Global Religious Landscape Changed From 2010 to 2020](https://www.pewresearch.org/religion/2025/06/09/how-the-global-religious-landscape-changed-from-2010-to-2020/). Pew Research Center, 2025.
@@ -653,3 +661,5 @@ La memoria del [[jansenismo|jansenismo]] conserva lugares de referencia como Por
 144. [Musée national de Port-Royal des Champs. De la destruction à la mémoire](https://port-royal-des-champs.fr/lhistoire/de-la-destruction-a-la-memoire/).
 145. [Iglesia Veterocatólica de los Países Bajos. Historia eclesiástica](https://oudkatholiek.nl/achtergrond/geschiedenis-2/kerkgeschiedenis/).
 146. [Tilburg University, Lucepedia. Iglesia veterocatólica neerlandesa](https://llo.uvt.nl/dossieritem/oud-katholieke-kerk/oud-katholieke-kerk).
+147. [Cambridge University Press. Writing the Art, Archaeology and Religion of the Roman Mediterranean](https://www.cambridge.org/core/books/empires-of-faith-in-late-antiquity/writing-the-art-archaeology-and-religion-of-the-roman-mediterranean/9A395B1960913AE234FA093253E3481F).
+148. [St Andrews Encyclopaedia of Theology. Christianity and Graeco-Roman Paganism](https://www.saet.ac.uk/Christianity/Christianity/ChristianityandGraecoRomanPaganism).

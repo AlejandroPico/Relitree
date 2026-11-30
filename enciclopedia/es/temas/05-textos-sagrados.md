@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 3368
+palabras: 3398
 fuentes:
   - "https://ich.unesco.org/en/RL/vedic-chanting-00062"
   - "https://suttacentral.net/about"
@@ -162,6 +162,8 @@ fuentes:
   - "https://catalogue.bnf.fr/ark:/12148/cb361184536"
   - "https://academic.oup.com/book/6885/chapter-abstract/151101978"
   - "https://doi.org/10.1177/2158244018807572"
+  - "https://www.cambridge.org/core/books/abs/handbook-of-ancient-religions/religions-in-the-roman-empire/7446F8408F566C92336CBFC50F355E00"
+  - "https://assets.cambridge.org/97805214/56463/frontmatter/9780521456463_frontmatter.pdf"
 ---
 
 # Textos sagrados del mundo comparados
@@ -496,6 +498,12 @@ El entorno del [[jansenismo|jansenismo de Port-Royal]] preparó la traducción f
 
 La [[dianetica|Dianética]] se difundió en 1950 mediante un libro y textos en la prensa de ciencia ficción. Sus primeras publicaciones se presentaron como una explicación de la mente y una propuesta de práctica. Después, parte de su terminología se integró en la [[cienciologia|Cienciología]]. [144, 145]
 
+## Religión romana y revisión del inventario
+
+### Fuentes de la religión romana
+
+Los cultos de la [[romana|religión romana antigua]] se estudian con calendarios, literatura, inscripciones, imágenes y restos de santuarios. Estos documentos describen o regulan prácticas situadas en épocas y lugares distintos. [146, 147]
+
 ## Fuentes
 
 - UNESCO. [Tradition of Vedic chanting](https://ich.unesco.org/en/RL/vedic-chanting-00062).
@@ -657,3 +665,5 @@ La [[dianetica|Dianética]] se difundió en 1950 mediante un libro y textos en l
 143. [Bibliothèque nationale de France. Biblia traducida por Lemaistre de Sacy](https://catalogue.bnf.fr/ark:/12148/cb361184536).
 144. [Donald A. Westbrook. Before the Religion: Episodes from the Advent of Dianetics and Scientology, Oxford University Press](https://academic.oup.com/book/6885/chapter-abstract/151101978).
 145. [Christopher Benjamin Menadue. Dianetics and Scientology in Science Fiction Magazines, SAGE Open](https://doi.org/10.1177/2158244018807572).
+146. [John North. Religions in the Roman Empire. Cambridge University Press](https://www.cambridge.org/core/books/abs/handbook-of-ancient-religions/religions-in-the-roman-empire/7446F8408F566C92336CBFC50F355E00).
+147. [Mary Beard, John North y Simon Price. Religions of Rome. Cambridge University Press](https://assets.cambridge.org/97805214/56463/frontmatter/9780521456463_frontmatter.pdf).

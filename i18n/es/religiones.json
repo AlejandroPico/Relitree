@@ -1,4 +1,9 @@
 {
+ "abangan": {
+  "nombre": "Abangan",
+  "alias": ["Islam abangan", "Abangan de Java"],
+  "resumen": "Categoría histórica y social del islam javanés, documentada especialmente desde el siglo XIX."
+ },
  "aborigen": {
   "nombre": "El Sueño (religiones aborígenes australianas)",
   "alias": [],
@@ -1220,9 +1225,9 @@
   "resumen": "Fe nativa eslava reconstruida en Rusia, Ucrania y Polonia."
  },
  "romana": {
-  "nombre": "Religión romana",
-  "alias": [],
-  "resumen": "Culto público de Roma: observancia escrupulosa de los ritos, dioses del Estado y del hogar, y más tarde culto imperial."
+  "nombre": "Religión romana antigua",
+  "alias": ["Religión romana", "Paganismo romano", "Paganismo de Roma", "Politeísmo romano", "Religión romana precristiana"],
+  "resumen": "Cultos tradicionales de Roma y su Imperio, conocidos también como paganismo romano. Incluye los ritos cívicos y domésticos, y enlaza con el culto imperial y otros cultos del mundo romano."
  },
  "romuva": {
   "nombre": "Romuva",

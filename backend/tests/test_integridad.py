@@ -1,7 +1,12 @@
 import json
 import subprocess
+import sqlite3
 
-from relitree.integridad import REGISTRO, perdidas_sin_registrar
+import pytest
+
+from relitree.construir import ESQUEMA
+from relitree.integridad import REGISTRO, perdidas_sin_registrar, verificar_sqlite
+from relitree.modelo import Religion
 
 
 def test_detecta_perdidas_y_exige_revision_para_esa_base(tmp_path):
@@ -53,3 +58,28 @@ def test_detecta_perdidas_y_exige_revision_para_esa_base(tmp_path):
     }]))
     assert perdidas_sin_registrar(tmp_path, base) == esperadas - {"relacion:influencia:tradicion:iglesia"}
 
+
+
+def test_sqlite_detecta_desapariciones_en_el_resultado(tmp_path):
+    modelo = {
+        "origen": Religion("origen", "Origen", "eur", 0, None, "pol", 1, ""),
+        "rama": Religion("rama", "Rama", "eur", 1, None, "pol", 1, "",
+                         padres=[{"id": "origen", "relacion": "derivacion"}]),
+    }
+    ruta = tmp_path / "es/religiones"
+    ruta.mkdir(parents=True)
+    (ruta / "rama.md").write_text("# Rama", encoding="utf-8")
+    (ruta / "entrada.md").write_text("# Entrada", encoding="utf-8")
+    with sqlite3.connect(":memory:") as bd:
+        bd.executescript(ESQUEMA)
+        for identidad in modelo:
+            bd.execute("INSERT INTO religiones(id) VALUES (?)", (identidad,))
+            bd.execute("INSERT INTO textos(idioma,id) VALUES ('es',?)", (identidad,))
+        bd.execute("INSERT INTO relaciones VALUES ('origen','rama','derivacion',1)")
+        bd.execute("INSERT INTO articulos(idioma,id,html) VALUES ('es','rama','<p>Rama</p>')")
+        bd.execute("INSERT INTO articulos(idioma,id,destino_indice) VALUES ('es','entrada','rama')")
+        verificar_sqlite(bd, modelo, tmp_path)
+        bd.execute("DELETE FROM relaciones")
+        bd.execute("DELETE FROM articulos")
+        with pytest.raises(ValueError, match=r"relaciones:.*artículos:"):
+            verificar_sqlite(bd, modelo, tmp_path)

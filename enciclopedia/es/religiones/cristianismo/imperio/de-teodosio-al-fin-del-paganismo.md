@@ -2,7 +2,7 @@
 estado: completo
 fase: E03
 orden: 20
-palabras: 10090
+palabras: 10112
 fuentes:
   - "https://www.saet.ac.uk/Christianity/Christianity/ChristianityandGraecoRomanPaganism"
   - "https://www.fourthcentury.com/imperial-laws-chart/"
@@ -43,6 +43,8 @@ fuentes:
 ---
 
 # De Teodosio al fin del paganismo
+
+La ficha de [[romana|Religión romana antigua (paganismo romano)]] reúne los antecedentes cívicos, domésticos e imperiales a los que se refiere este estudio.
 
 En las últimas décadas del siglo IV la corte romana otorgó privilegios a ciertas iglesias, restringió el sacrificio tradicional y dio nuevas funciones a los gobernadores que tenían que aplicar sus órdenes. Aun entre quienes compartían la fe cristiana había desacuerdos acerca de qué doctrina debía recibir respaldo público. En las religiones tradicionales, los cambios tampoco tuvieron el mismo efecto en un santuario de Alejandría, en una ceremonia del Senado de Roma y en una ofrenda hecha en una casa. El paso de un orden religioso a otro tuvo lugar durante varios siglos y se conoce por documentos de naturaleza diferente. Las leyes informan de los actos que se querían ordenar o prohibir. Las cartas permiten reconocer peticiones y resistencias. Un edificio examinado en sus distintas fases conserva huellas del uso de un espacio que pueden sobrevivir a ambas clases de escrito. [1-5]
 

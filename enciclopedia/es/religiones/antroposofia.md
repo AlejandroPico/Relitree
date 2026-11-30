@@ -46,6 +46,8 @@ fuentes:
   - "https://commons.wikimedia.org/wiki/File:Landappbw_95261_1819_Waldorfschule_Uhlandsh%C3%B6he_Stuttgart.jpg"
 ---
 
+# Antroposofía
+
 ## De Steiner a un movimiento con instituciones propias
 
 La Antroposofía se formó alrededor de los escritos y conferencias de Rudolf Steiner y se organizó de manera independiente entre 1912 y 1913. Steiner había trabajado como editor, escritor y conferenciante antes de dirigir la sección alemana de la Sociedad Teosófica. Durante su etapa teosófica elaboró explicaciones propias sobre la persona, el cristianismo y el conocimiento espiritual. Tras la separación, sus colaboradores impulsaron una sociedad, construyeron en Dornach dos edificios conocidos sucesivamente como Goetheanum y desarrollaron iniciativas de educación, artes, agricultura y vida social. La trayectoria combina una doctrina con proyectos que adquirieron alcances y formas de organización distintos. [1] [2] [3] [8] [14]

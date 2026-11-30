@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 3204
+palabras: 3250
 fuentes:
   - "https://github.com/AlejandroPico/Relitree/blob/main/agentes.md"
   - "https://plato.stanford.edu/entries/concept-religion/"
@@ -161,6 +161,10 @@ fuentes:
   - "https://www.newadvent.org/cathen/08285a.htm"
   - "https://www.jstor.org/stable/j.ctt7rx0v"
   - "https://academic.oup.com/book/6885/chapter-abstract/151101978"
+  - "https://www.cambridge.org/core/books/empires-of-faith-in-late-antiquity/writing-the-art-archaeology-and-religion-of-the-roman-mediterranean/9A395B1960913AE234FA093253E3481F"
+  - "https://www.saet.ac.uk/Christianity/Christianity/ChristianityandGraecoRomanPaganism"
+  - "https://ari.nus.edu.sg/publications/polarising-javanese-society-islamic-and-other-visions-c-1830-1930/"
+  - "https://press.uchicago.edu/ucp/books/book/chicago/R/bo3627129.html"
 ---
 
 # Glosario general
@@ -587,6 +591,16 @@ En el conflicto del [[jansenismo|jansenismo]], distinción entre condenar una pr
 
 Sistema de ideas y prácticas de L. Ron Hubbard difundido a partir de 1950. La ficha de [[dianetica|Dianética]] identifica su vocabulario y los grupos iniciales. De ese proyecto se desarrolló la [[cienciologia|Cienciología]]. [136, 137]
 
+## Religión romana y revisión del inventario
+
+### Paganismo romano
+
+Denominación colectiva de los cultos tradicionales de la [[romana|religión romana antigua]], en particular cuando se estudian en relación con la cristianización del Imperio. [138, 139]
+
+### Abangan
+
+Categoría histórica y social de Java. La ficha [[abangan|Abangan]] sitúa su uso y lo relaciona con el islam javanés y sus repertorios rituales. [140, 141]
+
 ## Fuentes
 
 - Relitree. [Guía para agentes y colaboradores](https://github.com/AlejandroPico/Relitree/blob/main/agentes.md).
@@ -747,3 +761,7 @@ Sistema de ideas y prácticas de L. Ron Hubbard difundido a partir de 1950. La f
 135. [Catholic Encyclopedia. Jansenius and Jansenism](https://www.newadvent.org/cathen/08285a.htm).
 136. [Hugh B. Urban. The Church of Scientology: A History of a New Religion, University of California Press](https://www.jstor.org/stable/j.ctt7rx0v).
 137. [Donald A. Westbrook. Before the Religion: Episodes from the Advent of Dianetics and Scientology, Oxford University Press](https://academic.oup.com/book/6885/chapter-abstract/151101978).
+138. [Cambridge University Press. Writing the Art, Archaeology and Religion of the Roman Mediterranean](https://www.cambridge.org/core/books/empires-of-faith-in-late-antiquity/writing-the-art-archaeology-and-religion-of-the-roman-mediterranean/9A395B1960913AE234FA093253E3481F).
+139. [St Andrews Encyclopaedia of Theology. Christianity and Graeco-Roman Paganism](https://www.saet.ac.uk/Christianity/Christianity/ChristianityandGraecoRomanPaganism).
+140. [M. C. Ricklefs. Polarising Javanese Society: Islamic and Other Visions, c. 1830–1930. NUS Press](https://ari.nus.edu.sg/publications/polarising-javanese-society-islamic-and-other-visions-c-1830-1930/).
+141. [Clifford Geertz. The Religion of Java. University of Chicago Press](https://press.uchicago.edu/ucp/books/book/chicago/R/bo3627129.html).

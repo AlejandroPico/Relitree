@@ -555,6 +555,7 @@ Estado editorial. Completos 12 de 12 artículos en las entregas 11.0–11.6. La 
 - Asharismo (`ashari`)
 - Islam del archipiélago malayo (`islam-nusantara`)
 - Kejawèn (`kejawen`)
+- [ ] [Abangan](es/religiones/abangan.md). Ficha documental introductoria publicada.
 - Subud (`subud`)
 
 ## Fase E32 · Islam · tradiciones (3/4)
@@ -979,7 +980,7 @@ Estado editorial. Completos 12 de 12 artículos en las entregas 11.0–11.6. La 
 
 - Religión etrusca (`etrusca`)
 - Religión griega antigua (`griega`)
-- Religión romana (`romana`)
+- [ ] [Religión romana antigua (paganismo romano)](es/religiones/romana.md). Ficha introductoria publicada, pendiente de desarrollo en E62.
 - Misterios dionisíacos (`dionisismo`)
 - Religión íbera (`ibera`)
 - Orfismo (`orfismo`)

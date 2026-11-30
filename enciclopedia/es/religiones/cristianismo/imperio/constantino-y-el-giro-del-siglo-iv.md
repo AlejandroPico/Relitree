@@ -2,7 +2,7 @@
 estado: completo
 fase: E03
 orden: 10
-palabras: 10106
+palabras: 10128
 fuentes:
   - "https://sourcebooks.web.fordham.edu/source/persec1.asp"
   - "https://adfonteslibrary.org/eusebius"
@@ -34,6 +34,8 @@ fuentes:
 ---
 
 # Constantino y el giro del siglo IV
+
+La ficha de [[romana|Religión romana antigua (paganismo romano)]] reúne los antecedentes cívicos, domésticos e imperiales a los que se refiere este estudio.
 
 A comienzos del siglo IV algunas autoridades romanas ordenaban destruir lugares de reunión cristianos y entregar libros. Al terminar el reinado de Constantino, obispos de varias provincias podían recurrir al emperador en un conflicto, reunirse con apoyo público y celebrar en edificios financiados por la corte. El cambio dependió de guerras entre emperadores, decisiones de restitución, iniciativas locales y prácticas de patronazgo. Sus efectos se produjeron en fechas diferentes según el territorio. Los cultos tradicionales conservaron durante el reinado lugares y participantes, y los propios cristianos permanecieron divididos acerca de cuestiones doctrinales y disciplinarias. El interés del periodo reside en seguir cómo un reconocimiento legal se convierte en capacidad de actuar y cómo esa capacidad plantea una relación nueva con el poder imperial. [1-5]
 

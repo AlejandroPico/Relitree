@@ -52,6 +52,8 @@ fuentes:
   - "https://commons.wikimedia.org/wiki/File:Vortex_People,_Sunset_Scenes,_Sedona,_AZ_7-30-13j_(9590384517).jpg"
 ---
 
+# Nueva Era
+
 ## Una constelación de redes en el siglo XX
 
 «Nueva Era» o New Age designa un conjunto de corrientes espirituales que se hicieron visibles en la segunda mitad del siglo XX. Sus participantes desarrollaron comunidades, centros de talleres, publicaciones y redes comerciales. Parte de ellos esperaba una transformación colectiva vinculada a un cambio de época. Otros dieron prioridad al crecimiento personal, la conciencia y formas de relación con el entorno. Algunas personas utilizaron la etiqueta para identificarse. Otras la encontraron en una librería, en la prensa o en la clasificación de un investigador. Para comprender el movimiento hay que distinguir esas situaciones, fechar su aparición y examinar qué conexiones pueden documentarse. [1] [2] [3] [4]

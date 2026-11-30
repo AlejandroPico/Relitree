@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 2924
+palabras: 2950
 fuentes:
   - "https://aa.usno.navy.mil/faq/calendars"
   - "https://digitallibrary.un.org/record/4085431/files/A_AC.172_2025_L.2-EN.pdf"
@@ -146,6 +146,8 @@ fuentes:
   - "https://plato.stanford.edu/entries/arnauld/index.html"
   - "https://www.cuapress.org/9780813238364/jansenism/"
   - "https://www.newadvent.org/cathen/08285a.htm"
+  - "https://www.cambridge.org/core/books/abs/handbook-of-ancient-religions/religions-in-the-roman-empire/7446F8408F566C92336CBFC50F355E00"
+  - "https://assets.cambridge.org/97805214/56463/frontmatter/9780521456463_frontmatter.pdf"
 ---
 
 # Calendarios y festividades del mundo
@@ -460,6 +462,12 @@ La [[jesuitas|Compañía de Jesús]] participa en el calendario litúrgico cató
 
 Las controversias del [[jansenismo|jansenismo]] sobre penitencia y comunión afectaron a formas de participación en el calendario católico. Las disputas concernían a la preparación para comulgar y al papel del confesor dentro de la vida sacramental compartida. [129, 130, 131]
 
+## Religión romana y revisión del inventario
+
+### Calendarios y ritos públicos romanos
+
+En la [[romana|religión romana antigua]], los calendarios cívicos ordenaban ritos y festividades. Los calendarios republicanos y los del Imperio documentan cambios de celebración y de autoridades. [132, 133]
+
 ## Fuentes
 
 - U.S. Naval Observatory. [Introduction to Calendars](https://aa.usno.navy.mil/faq/calendars).
@@ -605,3 +613,5 @@ Las controversias del [[jansenismo|jansenismo]] sobre penitencia y comunión afe
 129. [Stanford Encyclopedia of Philosophy. Antoine Arnauld](https://plato.stanford.edu/entries/arnauld/index.html).
 130. [Shaun Blanchard y Richard T. Yoder, eds. Jansenism: An International Anthology](https://www.cuapress.org/9780813238364/jansenism/).
 131. [Catholic Encyclopedia. Jansenius and Jansenism](https://www.newadvent.org/cathen/08285a.htm).
+132. [John North. Religions in the Roman Empire. Cambridge University Press](https://www.cambridge.org/core/books/abs/handbook-of-ancient-religions/religions-in-the-roman-empire/7446F8408F566C92336CBFC50F355E00).
+133. [Mary Beard, John North y Simon Price. Religions of Rome. Cambridge University Press](https://assets.cambridge.org/97805214/56463/frontmatter/9780521456463_frontmatter.pdf).

@@ -1,0 +1,16 @@
+{
+  "id": "abangan",
+  "region": "sea",
+  "inicio": 1850,
+  "fin": null,
+  "tipo": "mon",
+  "importancia": 1,
+  "padres": [
+    {
+      "id": "islam-nusantara",
+      "relacion": "derivacion"
+    }
+  ],
+  "influencias": [],
+  "icono": null
+}
