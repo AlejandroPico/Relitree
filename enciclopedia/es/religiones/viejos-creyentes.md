@@ -1,7 +1,7 @@
 ---
 estado: completo
 fase: E22
-palabras: 10050
+palabras: 10090
 ficha_resumen: {"Origen directo": "Iglesia ortodoxa rusa, cisma del siglo XVII", "Hito del atlas": "1666–1667, concilio de Moscú", "Figura": "Arcipreste Avvakum", "Organización": "Varias comunidades, con sacerdotes o sin ellos", "Patrimonio": "Libros anteriores a la reforma, canto, iconos del rito antiguo y lestovka"}
 fuentes:
   - "https://onlinelibrary.wiley.com/doi/abs/10.1002/9780470670606.wbecc1013"
@@ -325,6 +325,8 @@ Durante la etapa norteamericana hubo nuevos desplazamientos, entre ellos los que
 ### La lestovka y la medida de las plegarias
 
 La *lestovka* es una banda cerrada y escalonada utilizada para contar oraciones y movimientos rituales. Puede trabajarse con cuero y otros materiales. Los escalones, separadores y piezas triangulares reciben interpretaciones que se transmiten en cada ambiente. Las descripciones museísticas permiten examinar un ejemplar con dimensiones, técnica y fecha propias. Una explicación de la Iglesia del rito antiguo aclara, por su parte, cómo se interpreta el instrumento en la oración. Cada fuente ayuda a saber qué parte de la pieza procede del taller, qué elementos orientan el uso y qué significados se enseñan a quienes la solicitan. [11, 23, 25]
+
+El atlas usa como motivo propio una lestovka con escalones y remates triangulares. El dibujo se basa en los rasgos descritos por la Iglesia ortodoxa rusa del rito antiguo y en una pieza conservada en el Museo Ruso de Etnografía. [23, 25]
 
 Los ejemplares se fabrican y decoran de formas distintas. Un artesano puede elegir el tipo de material, la manera de bordar las piezas o el modo de unirlas. La denominación se relaciona con la imagen de la escalera orientada hacia Dios. La sucesión de relieves permite seguir un número de oraciones con la mano, de manera que la atención pueda mantenerse en las palabras. La fabricación y el uso constituyen aprendizajes diferentes. En una exposición, la descripción debe señalar si el objeto fue utilizado en casa, adquirido en un lugar de peregrinación o preparado para custodia pública. [11, 23, 25]
 

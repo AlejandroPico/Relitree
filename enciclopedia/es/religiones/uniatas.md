@@ -1,7 +1,7 @@
 ---
 estado: completo
 fase: E22
-palabras: 10038
+palabras: 10049
 ficha_resumen: {"Alcance": "23 Iglesias sui iuris en comunión con Roma", "Tradiciones": "Alejandrina, antioquena, armenia, caldea y bizantina", "Fecha del atlas": "1596, Unión de Brest, hito de parte de la tradición bizantina", "Gobierno": "Patriarcados, arzobispados mayores, Iglesias metropolitanas y otros estatutos", "Derecho común": "Código de Cánones de las Iglesias Orientales de 1990"}
 fuentes:
   - "https://www.vatican.va/content/dam/wss/archive/hist_councils/ii_vatican_council/documents/vat-ii_decree_19641121_orientalium-ecclesiarum_sp.html"
@@ -336,7 +336,7 @@ En el ámbito bizantino, el iconostasio ordena el acceso al santuario y asocia l
 
 A escala de la enciclopedia, una cruz de tradición armenia, un icono bizantino y una representación maronita funcionan como testimonios de usos específicos. La cruz de piedra armenia combina incisión, vegetación y figuras en un marco que tiene usos funerarios y conmemorativos. En la India, las llamadas cruces de santo Tomás se relacionan con la memoria de las comunidades cristianas locales y con el patrimonio siríaco. Su presencia en un templo debe documentarse por la historia del objeto. La atribución devocional y la datación de la pieza se transmiten en registros de tipo diferente. [3, 5, 11, 15, 18]
 
-Las representaciones de santos y patronos pueden variar de una Iglesia a otra aun cuando compartan técnica y soporte. Un icono de Josafat y un retrato de un fundador maronita pertenecen a procesos de memoria propios. La estampa impresa, el mosaico y la imagen digital tuvieron audiencias y formas de reproducción diferentes. La documentación de una figura requiere indicar templo o colección, procedencia de la fotografía, autor y licencia. Un motivo usado para representar el conjunto de Iglesias orientales en el atlas tiene una función de orientación. Los escudos y sellos de patriarcas concretos identifican a sus titulares. [2, 3, 5, 11]
+Las representaciones de santos y patronos pueden variar de una Iglesia a otra aun cuando compartan técnica y soporte. Un icono de Josafat y un retrato de un fundador maronita pertenecen a procesos de memoria propios. La estampa impresa, el mosaico y la imagen digital tuvieron audiencias y formas de reproducción diferentes. La documentación de una figura requiere indicar templo o colección, procedencia de la fotografía, autor y licencia. El atlas representa el conjunto mediante un evangeliario abierto bajo un arco. El dibujo se inspira en la proclamación litúrgica de la Escritura, compartida por estas Iglesias en diversos ritos y lenguas. Cada Iglesia tiene sus propios sellos e imágenes. [2, 3, 5, 11]
 
 ### Los edificios como registro de migración y patronazgo
 

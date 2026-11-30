@@ -12,5 +12,11 @@
     }
   ],
   "influencias": [],
-  "icono": null
+  "icono": {
+    "archivo": "icono.svg",
+    "fuente": "propio",
+    "motivo": "Cordón de nudos para la oración de Jesús",
+    "licencia": "Dibujo original de Relitree",
+    "autor": "Relitree"
+  }
 }

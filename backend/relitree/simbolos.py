@@ -1225,7 +1225,35 @@ def _():
     letra = P("M47 36H54Q68 36 68 48Q68 60 54 60H47Z")
     return libro + letra
 
+@motivo("cordon_oracion_hesicasta", "Cordón de nudos para la oración de Jesús")
+def _():
+    cordon = '<circle cx="50" cy="39" r="27" stroke-width="3"/>'
+    nudos = anillo(12, 27, 4.8, 50, 39)
+    remate = P("M50 66V90M41 79H59", 'stroke-width="5.5"')
+    return cordon + nudos + remate
+
+
+@motivo("lestovka_rito_antiguo", "Lestovka de escalones y remates triangulares, usada en el rito antiguo ruso")
+def _():
+    banda = P("M48 69C25 63 17 48 23 28C30 7 68 7 77 27C86 49 75 63 52 69Z")
+    escalones = P("M24 24L33 29M20 36L30 38M21 47L31 45M28 57L36 52M36 64L42 58M45 68L48 62", 'stroke-width="4"')
+    remates = P("M49 71L30 88H48ZM51 71L70 88H52Z")
+    return banda + escalones + remates
+
+
+@motivo("evangeliario_oriental", "Evangeliario abierto bajo un arco, alusivo al uso litúrgico de la Escritura en los ritos orientales")
+def _():
+    arco = P("M27 38V31a23 23 0 0 1 46 0v7M50 19V35M43 26H57", 'stroke-width="4.5"')
+    libro = P("M13 47Q32 41 50 51Q68 41 87 47V79Q68 73 50 84Q32 73 13 79ZM50 51V84")
+    lineas = P("M23 57Q32 56 41 61M23 66Q32 65 41 70M59 61Q68 56 77 57M59 70Q68 65 77 66", 'stroke-width="3"')
+    return arco + libro + lineas
+
+
+
 ASIGNACION = {
+    'hesicasmo': 'cordon_oracion_hesicasta',
+    'viejos-creyentes': 'lestovka_rito_antiguo',
+    'uniatas': 'evangeliario_oriental',
     'dianetica': 'libro_dianetics',
     'jansenismo': 'corazon_libro_augustinus',
     'mormonismo': 'trompeta_moroni',

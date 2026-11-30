@@ -4,6 +4,8 @@ El registro de entregas recoge el trabajo incorporado. Las fases pendientes deta
 
 ## Registro de entregas
 
+- [x] Relitree 1.7.89. Añadidos tres iconos propios en el cierre de E22: cordón de oración de Hesicasmo, lestovka de Viejos creyentes y evangeliario de las Iglesias católicas orientales. Las tres fichas explican su procedencia y se revisó el tema de simbología de E01.
+
 - [x] Relitree 1.7.88. Fase E22 completa en la versión 1.7.88. Revisión de los seis temas de E01, vínculos de origen y símbolos. Se registra la precisión del cisma de los viejos creyentes desde la Iglesia ortodoxa rusa.
   - 22.4. [Iglesia ortodoxa](enciclopedia/es/religiones/ortodoxa.md). 10.071 palabras de cuerpo y 10 figuras. Estado completo.
   - 22.4. [Iglesia ortodoxa serbia](enciclopedia/es/religiones/ortodoxa-serbia.md). 10.075 palabras de cuerpo y 12 figuras. Estado completo.

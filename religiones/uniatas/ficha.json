@@ -14,7 +14,13 @@
   "influencias": [
     "catolica"
   ],
-  "icono": null,
+  "icono": {
+    "archivo": "icono.svg",
+    "fuente": "propio",
+    "motivo": "Evangeliario abierto bajo un arco, alusivo al uso litúrgico de la Escritura en los ritos orientales",
+    "licencia": "Dibujo original de Relitree",
+    "autor": "Relitree"
+  },
   "fieles": 19000000,
   "fieles_fuente": "Wikipedia, List of Christian denominations by number of members (suma de los ritos orientales)"
 }

@@ -1,7 +1,7 @@
 ---
 estado: completo
 fase: E22
-palabras: 10034
+palabras: 10037
 ficha_resumen: {"Origen": "Tradición monástica cristiana oriental", "Hito del atlas": "Hacia 1340, controversia bizantina de Gregorio Palamás", "Prácticas": "Recogimiento, vigilancia y oración de Jesús", "Antología": "Filocalia griega, Venecia, 1782", "Ámbito": "Monasterios y comunidades de varias Iglesias de tradición bizantina"}
 fuentes:
   - "https://www.oca.org/orthodoxy/the-orthodox-faith/church-history/fourteenth-century/saint-gregory-palamas"
@@ -339,7 +339,7 @@ El aniversario de un santo en un monasterio puede dar lugar a vigilias, acogida 
 
 En las imágenes de la Transfiguración, Cristo puede figurar en una aureola de forma almendrada, o mandorla, con rayos dirigidos hacia los testigos. El paisaje y los gestos de los discípulos organizan el paso entre dos zonas de la composición. Los profetas Moisés y Elías ponen en relación la escena con memorias de las Escrituras. Los estudios históricos de pintura investigan si un taller tomó modelos existentes y cómo varió su modo de representar la gloria. El problema de ligar una elección formal a una doctrina particular requiere cronología y signos de contacto contextual. La similitud de una forma geométrica en dos épocas permite iniciar la investigación. [6, 7, 14]
 
-Un rosario de nudos puede aparecer en la mano de un monje representado en un icono. La obra remite a una práctica compartida por otros ascetas y laicos. Cada rosario real tiene materiales y procedencia propios, y la disposición de sus nudos y separadores puede variar. Los relatos que explican un nudo mediante cruces entrelazadas pertenecen a la memoria de quienes enseñan a fabricarlo y usarlo. En el atlas, un motivo asociado con Palamás o con una práctica debe explicarse con su fuente. La corriente completa se identifica por una historia de prácticas y textos mucho más amplia que esa señal. [2, 3, 8]
+Un rosario de nudos puede aparecer en la mano de un monje representado en un icono. La obra remite a una práctica compartida por otros ascetas y laicos. Cada rosario real tiene materiales y procedencia propios, y la disposición de sus nudos y separadores puede variar. Los relatos que explican un nudo mediante cruces entrelazadas pertenecen a la memoria de quienes enseñan a fabricarlo y usarlo. El atlas emplea un cordón de nudos como motivo propio del hesicasmo. El dibujo hace referencia a la cuenta de las invocaciones durante la oración de Jesús. La práctica también se conoce en otras corrientes y comunidades ortodoxas. [2, 3, 8]
 
 ## Tres escalas para estudiar una misma tradición
 

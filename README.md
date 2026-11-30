@@ -1,6 +1,6 @@
 # Relitree
 
-**Versión 1.7.88**
+**Versión 1.7.89**
 
 [Fase E22 completa](enciclopedia/PLAN.md#fase-e22--cristianismo--tradiciones-99). Doce fichas ilustradas en las entregas 22.1 a 22.6. La última entrega amplía la ortodoxia bizantina, las Iglesias católicas orientales y el cisma de los viejos creyentes.
 

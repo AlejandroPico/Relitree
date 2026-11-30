@@ -411,7 +411,7 @@ Estado editorial. Completos 12 de 12 artículos en las entregas 11.0–11.6. La 
 
 ## Fase E22 · Cristianismo · tradiciones (9/9)
 
-**Estado.** Fase completa. Entregas 22.1–22.6 publicadas.
+**Estado.** Fase completa. Entregas 22.1–22.6 publicadas. Los símbolos propios de las seis fichas finales están disponibles desde la versión 1.7.89.
 
 - [x] 22.1 · [Iglesias veterocatólicas](es/religiones/veterocatolicos.md). 10.080 palabras de cuerpo y 11 figuras.
 - [x] 22.1 · [Iglesia Filipina Independiente](es/religiones/aglipayana.md). 10.010 palabras de cuerpo y 12 figuras.
@@ -421,10 +421,10 @@ Estado editorial. Completos 12 de 12 artículos en las entregas 11.0–11.6. La 
 - [x] 22.3 · [Iglesia palmariana](es/religiones/palmariana.md). 10.009 palabras de cuerpo y 10 figuras.
 - [x] 22.4 · [Iglesia ortodoxa](es/religiones/ortodoxa.md). 10.071 palabras de cuerpo y 10 figuras.
 - [x] 22.4 · [Iglesia ortodoxa serbia](es/religiones/ortodoxa-serbia.md). 10.075 palabras de cuerpo y 12 figuras.
-- [x] 22.5 · [Hesicasmo](es/religiones/hesicasmo.md). 10.034 palabras de cuerpo y 11 figuras.
+- [x] 22.5 · [Hesicasmo](es/religiones/hesicasmo.md). 10.037 palabras de cuerpo y 11 figuras.
 - [x] 22.5 · [Iglesia ortodoxa rusa](es/religiones/ortodoxa-rusa.md). 10.042 palabras de cuerpo y 11 figuras.
-- [x] 22.6 · [Iglesias católicas orientales](es/religiones/uniatas.md). 10.038 palabras de cuerpo y 10 figuras.
-- [x] 22.6 · [Viejos creyentes](es/religiones/viejos-creyentes.md). 10.050 palabras de cuerpo y 10 figuras.
+- [x] 22.6 · [Iglesias católicas orientales](es/religiones/uniatas.md). 10.049 palabras de cuerpo y 10 figuras.
+- [x] 22.6 · [Viejos creyentes](es/religiones/viejos-creyentes.md). 10.090 palabras de cuerpo y 10 figuras.
 
 ## Fase E23 · Judaísmo · Fundamentos
 

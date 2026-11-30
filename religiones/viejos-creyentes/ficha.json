@@ -12,7 +12,13 @@
     }
   ],
   "influencias": [],
-  "icono": null,
+  "icono": {
+    "archivo": "icono.svg",
+    "fuente": "propio",
+    "motivo": "Lestovka de escalones y remates triangulares, usada en el rito antiguo ruso",
+    "licencia": "Dibujo original de Relitree",
+    "autor": "Relitree"
+  },
   "fieles": 2000000,
   "fieles_max": 2500000,
   "fieles_fuente": "Wikipedia, List of Christian denominations by number of members"

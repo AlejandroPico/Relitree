@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 3276
+palabras: 3304
 fuentes:
   - "https://resources.metmuseum.org/resources/metpublications/pdf/The_Art_of_South_and_Southeast_Asia_A_Resource_for_Educators.pdf"
   - "https://github.com/AlejandroPico/Relitree/blob/main/agentes.md"
@@ -478,11 +478,11 @@ Las fotografías de [[legio-maria|Legio Maria]] permiten estudiar la catena, un 
 
 ### Cruces, imágenes y rosarios
 
-La [[ortodoxa|ortodoxia bizantina]] emplea una variedad de cruces e iconos. La cruz de tres travesaños distingue tradiciones eslavas y aparece en el atlas para la [[ortodoxa-rusa|Iglesia ortodoxa rusa]]. Los cuatro ocila en torno a una cruz pertenecen a la tradición heráldica que identifica la ficha de la [[ortodoxa-serbia|Iglesia ortodoxa serbia]]. El cordón de nudos se emplea en la oración de tradición [[hesicasmo|hesicasta]]. En el rito antiguo de los [[viejos-creyentes|viejos creyentes]], la lestovka también sirve para contar oraciones, con escalones hechos habitualmente de cuero. [128, 129, 130, 131]
+La [[ortodoxa|ortodoxia bizantina]] emplea una variedad de cruces e iconos. La cruz de tres travesaños distingue tradiciones eslavas y aparece en el atlas para la [[ortodoxa-rusa|Iglesia ortodoxa rusa]]. Los cuatro ocila en torno a una cruz pertenecen a la tradición heráldica que identifica la ficha de la [[ortodoxa-serbia|Iglesia ortodoxa serbia]]. El atlas identifica el [[hesicasmo|hesicasmo]] con un cordón de nudos destinado a contar las invocaciones de la oración de Jesús. El motivo de los [[viejos-creyentes|viejos creyentes]] es la lestovka, banda de oración con escalones de cuero y remates triangulares. [128, 129, 130, 131]
 
 ### Cinco tradiciones orientales
 
-Los símbolos y los elementos del altar de las [[uniatas|Iglesias católicas orientales]] varían por tradición y sede. Un iconostasio bizantino y una cruz armenia pueden observarse dentro de una misma comunión papal y pertenecen a patrimonios de origen distinto. [132, 133]
+Los símbolos y los elementos del altar de las [[uniatas|Iglesias católicas orientales]] varían por tradición y sede. Un iconostasio bizantino y una cruz armenia pueden observarse dentro de una misma comunión papal y pertenecen a patrimonios de origen distinto. El evangeliario abierto bajo un arco representa en el atlas la proclamación litúrgica de la Escritura en las distintas Iglesias orientales católicas. [132, 133]
 
 ## Fuentes
 
