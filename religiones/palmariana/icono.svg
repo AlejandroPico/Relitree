@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Motivo de la Santa Faz">
+  <path d="M32 4v8m-20 0 6 6m34-6-6 6M7 28h9m41 0h-9" fill="none" stroke="#9a6426" stroke-width="3" stroke-linecap="round"/>
+  <path d="M32 15c-11 0-16 8-16 18 0 12 6 19 16 24 10-5 16-12 16-24 0-10-5-18-16-18Z" fill="#fbedd4" stroke="#593716" stroke-width="3"/>
+  <path d="M17 30c7-2 12-7 15-11 3 4 8 9 15 11m-25 4h5m10 0h5m-10 1-2 6h4m-7 5c3 2 7 2 10 0" fill="none" stroke="#593716" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

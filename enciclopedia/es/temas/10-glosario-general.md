@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 3313
+palabras: 3400
 fuentes:
   - "https://github.com/AlejandroPico/Relitree/blob/main/agentes.md"
   - "https://plato.stanford.edu/entries/concept-religion/"
@@ -168,6 +168,12 @@ fuentes:
   - "https://publicaciones.banrepcultural.org/index.php/boletin_cultural/article/download/7529/7907/15387"
   - "https://www.ranchocolibri.net/prolades/cra/regions/sam/bol/israelitas-scott.pdf"
   - "https://encyclopedia.adventist.org/article?id=C9SQ"
+  - "https://www.utrechter-union.org/en/about-us/what-is-the-ibc/history/"
+  - "https://www.dgma.ph/about-us/ifi-history.html"
+  - "https://dash.harvard.edu/server/api/core/bitstreams/7312037c-6800-6bd4-e053-0100007fdf3b/content"
+  - "https://cep.com.pe/publicaciones/teologia-de-la-liberacion-perspectivas/"
+  - "https://www.vatican.va/content/benedict-xvi/es/motu_proprio/documents/hf_ben-xvi_motu-proprio_20070707_summorum-pontificum.html"
+  - "https://www.diva-portal.org/smash/get/diva2%3A1441386/FULLTEXT01.pdf"
 ---
 
 # Glosario general
@@ -614,6 +620,16 @@ Denominación aplicada a iglesias sabatarias chilenas que celebran la Fiesta de 
 
 Avivamiento norteamericano de predicación sobre la segunda venida de Cristo surgido en torno a William Miller. De su reorganización después de 1844 surgieron varias ramas del [[adventismo]]. Véase [[millerismo|Millerismo]]. [144]
 
+## E22.1–22.3 · Iglesias católicas independientes y corrientes contemporáneas
+
+### Utrecht, Obispo Máximo y catena
+
+**Unión de Utrecht** designa la organización de las [[veterocatolicos|iglesias veterocatólicas]] constituidas en unión en 1889. **Obispo Máximo** es el título del dirigente de la [[aglipayana|Iglesia Filipina Independiente]]. **Catena** identifica en [[legio-maria|Legio Maria]] un rosario grande de uso devocional. [145, 146, 147]
+
+### Praxis, misal y Santa Faz
+
+**Praxis** designa la acción histórica como lugar de la reflexión en la [[teologia-liberacion|teología de la liberación]]. **Misal de 1962** precisa la edición romana que varios grupos del [[lefebvristas|tradicionalismo católico]] conservaron. **Santa Faz**, la imagen devocional del rostro de Cristo, da nombre a la orden vinculada a la [[palmariana|Iglesia palmariana]]. [148, 149, 150]
+
 ## Fuentes
 
 - Relitree. [Guía para agentes y colaboradores](https://github.com/AlejandroPico/Relitree/blob/main/agentes.md).
@@ -781,3 +797,9 @@ Avivamiento norteamericano de predicación sobre la segunda venida de Cristo sur
 142. [Lucía Eufemia Meneses Lucumí, «Tras la tierra prometida en la Amazonia», Boletín Cultural y Bibliográfico](https://publicaciones.banrepcultural.org/index.php/boletin_cultural/article/download/7529/7907/15387).
 143. [Ken Scott, estudio histórico sobre el movimiento israelita, capítulo sobre la influencia chilena](https://www.ranchocolibri.net/prolades/cra/regions/sam/bol/israelitas-scott.pdf).
 144. [Michael W. Campbell, «Millerite Movement», Encyclopedia of Seventh-day Adventists](https://encyclopedia.adventist.org/article?id=C9SQ).
+145. [Unión de Utrecht, historia de la Conferencia Internacional de Obispos](https://www.utrechter-union.org/en/about-us/what-is-the-ibc/history/).
+146. [Diócesis de Gran Manila, historia institucional de la Iglesia Filipina Independiente](https://www.dgma.ph/about-us/ifi-history.html).
+147. [Matthew Kustenbauder, Believing in the Black Messiah, Nova Religio 13, 2009, Universidad de California](https://dash.harvard.edu/server/api/core/bitstreams/7312037c-6800-6bd4-e053-0100007fdf3b/content).
+148. [Gustavo Gutiérrez, Teología de la liberación. Perspectivas, Centro de Estudios y Publicaciones](https://cep.com.pe/publicaciones/teologia-de-la-liberacion-perspectivas/).
+149. [Benedicto XVI, Summorum Pontificum y el uso del misal de 1962](https://www.vatican.va/content/benedict-xvi/es/motu_proprio/documents/hf_ben-xvi_motu-proprio_20070707_summorum-pontificum.html).
+150. [Magnus Lundberg, A Pope of Their Own. El Palmar de Troya and the Palmarian Church, segunda edición, Universidad de Uppsala, 2020](https://www.diva-portal.org/smash/get/diva2%3A1441386/FULLTEXT01.pdf).

@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 2985
+palabras: 3050
 fuentes:
   - "https://aa.usno.navy.mil/faq/calendars"
   - "https://digitallibrary.un.org/record/4085431/files/A_AC.172_2025_L.2-EN.pdf"
@@ -150,6 +150,9 @@ fuentes:
   - "https://assets.cambridge.org/97805214/56463/frontmatter/9780521456463_frontmatter.pdf"
   - "https://publicaciones.banrepcultural.org/index.php/boletin_cultural/article/download/7529/7907/15387"
   - "https://www.ranchocolibri.net/prolades/cra/regions/sam/bol/israelitas-scott.pdf"
+  - "https://www.dgma.ph/about-us/ifi-history.html"
+  - "https://www.vatican.va/content/benedict-xvi/es/motu_proprio/documents/hf_ben-xvi_motu-proprio_20070707_summorum-pontificum.html"
+  - "https://www.diva-portal.org/smash/get/diva2%3A1441386/FULLTEXT01.pdf"
 ---
 
 # Calendarios y festividades del mundo
@@ -476,6 +479,12 @@ En la [[romana|religión romana antigua]], los calendarios cívicos ordenaban ri
 
 La Fiesta de las Cabañas o de los Tabernáculos dio nombre a las iglesias del [[cabanismo|cabañismo chileno]]. La celebración figura en la historia de los [[israelitas|Israelitas del Nuevo Pacto Universal]], con una organización ritual propia. [134, 135]
 
+## E22.1–22.3 · Iglesias católicas independientes y corrientes contemporáneas
+
+### Fundación y calendarios de liturgia occidental
+
+La [[aglipayana|Iglesia Filipina Independiente]] conmemora su fundación de 1902 el 3 de agosto. El misal de 1962 que emplean parte de las corrientes del [[lefebvristas|tradicionalismo católico]] conserva la Septuagésima en relación con el ciclo pascual. Para la [[palmariana|Iglesia palmariana]], Lundberg señala cambios fechados, como la decisión bajo Gregorio XVIII de celebrar Corpus Christi el 13 de octubre. La aplicación posterior requiere consultar el calendario vigente. [136, 137, 138]
+
 ## Fuentes
 
 - U.S. Naval Observatory. [Introduction to Calendars](https://aa.usno.navy.mil/faq/calendars).
@@ -625,3 +634,6 @@ La Fiesta de las Cabañas o de los Tabernáculos dio nombre a las iglesias del [
 133. [Mary Beard, John North y Simon Price. Religions of Rome. Cambridge University Press](https://assets.cambridge.org/97805214/56463/frontmatter/9780521456463_frontmatter.pdf).
 134. [Lucía Eufemia Meneses Lucumí, «Tras la tierra prometida en la Amazonia», Boletín Cultural y Bibliográfico](https://publicaciones.banrepcultural.org/index.php/boletin_cultural/article/download/7529/7907/15387).
 135. [Ken Scott, estudio histórico sobre el movimiento israelita, capítulo sobre la influencia chilena](https://www.ranchocolibri.net/prolades/cra/regions/sam/bol/israelitas-scott.pdf).
+136. [Diócesis de Gran Manila, historia institucional de la Iglesia Filipina Independiente](https://www.dgma.ph/about-us/ifi-history.html).
+137. [Benedicto XVI, Summorum Pontificum y el uso del misal de 1962](https://www.vatican.va/content/benedict-xvi/es/motu_proprio/documents/hf_ben-xvi_motu-proprio_20070707_summorum-pontificum.html).
+138. [Magnus Lundberg, A Pope of Their Own. El Palmar de Troya and the Palmarian Church, segunda edición, Universidad de Uppsala, 2020](https://www.diva-portal.org/smash/get/diva2%3A1441386/FULLTEXT01.pdf).

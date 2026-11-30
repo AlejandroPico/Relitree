@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+<svg
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:cc="http://web.resource.org/cc/"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:svg="http://www.w3.org/2000/svg"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:xlink="http://www.w3.org/1999/xlink"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   width="756" height="728" viewBox="-2 293 756 728"
+   sodipodi:version="0.32"
+   inkscape:version="0.44"
+   sodipodi:docbase="/home/stefano/Desktop"
+   sodipodi:docname="Ichthys_symbol_old_cath.svg">
+  <defs
+     id="defs9167">
+    <pattern
+       patternUnits="userSpaceOnUse"
+       width="240"
+       height="237.42004"
+       patternTransform="translate(5,-147)"
+       id="pattern9153">
+      <g
+         id="g9175"
+         transform="translate(-5,147)">
+        <path
+           style="fill:black;fill-opacity:1"
+           id="path2396"
+           d="M 177.20016,54.573831 C 146.53788,69.955581 112.74748,81.740701 78.01263,80.721501 C 50.00056,80.099231 22.179774,67.354271 5,44.939213 C 20.83724,20.711003 50.74251,8.8874129 78.98641,9.6112829 C 113.4167,10.327073 147.30378,24.666253 177.16826,40.783953 C 183.57948,38.134033 190.63175,33.891713 197.9227,30.979183 C 209.13911,24.440333 221.63282,19.727633 231.40621,10.970343 C 235.22515,14.705123 239.76456,18.002303 242.90637,22.187493 C 225.68293,30.339493 205.77879,38.255693 189.55664,48.333343 C 206.88681,60.333401 225.6032,69.668291 245,77.851711 L 232.07197,90.420041 C 214.50026,77.336851 196.57505,64.857371 177.20016,54.573831 z M 95.66433,68.594301 C 118.07574,65.502991 142.08815,57.612271 161.98882,46.871423 C 153.88098,41.216693 144.61577,38.839583 138.17698,34.576203 C 111.94902,23.158243 82.06538,16.463283 53.81656,23.928193 C 41.60052,27.453013 29.211489,33.263923 20.997571,43.216683 C 35.299976,62.906781 61.1135,71.008101 84.70732,69.342821 C 88.36538,69.212091 92.02952,69.045411 95.66433,68.594301 z " />
+        <path
+           id="path1871"
+           d="M 76,10 C 76,-140 76,-142 76,-142 L 76,-140"
+           style="fill:none;fill-rule:evenodd;stroke:black;stroke-width:10;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
+        <path
+           id="path1873"
+           d="M 25,-95 C 125,-96 125,-96 125,-96"
+           style="fill:none;fill-rule:evenodd;stroke:black;stroke-width:10;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
+      </g>
+    </pattern>
+    <pattern
+       inkscape:collect="always"
+       xlink:href="#pattern9153"
+       id="pattern9163"
+       patternTransform="matrix(3.107143,0,0,3.081905,5.714404,285.0806)" />
+  </defs>
+  <sodipodi:namedview
+     id="base"
+     pagecolor="#ffffff"
+     bordercolor="#666666"
+     borderopacity="1.0"
+     inkscape:pageopacity="0.0"
+     inkscape:pageshadow="2"
+     inkscape:zoom="0.35"
+     inkscape:cx="375"
+     inkscape:cy="520"
+     inkscape:document-units="px"
+     inkscape:current-layer="layer1"
+     inkscape:window-width="1041"
+     inkscape:window-height="685"
+     inkscape:window-x="0"
+     inkscape:window-y="0" />
+  <metadata
+     id="metadata9170">
+    <rdf:RDF>
+      <cc:Work
+         rdf:about="">
+        <dc:format>image/svg+xml</dc:format>
+        <dc:type
+           rdf:resource="http://purl.org/dc/dcmitype/StillImage" />
+      </cc:Work>
+    </rdf:RDF>
+  </metadata>
+  <g
+     inkscape:label="Livello 1"
+     inkscape:groupmode="layer"
+     id="layer1">
+    <rect
+       style="fill:url(#pattern9163);stroke:none"
+       width="745.71429"
+       height="731.70575"
+       x="5.7142711"
+       y="285.08075"
+       id="rect9161" />
+  </g>
+</svg>

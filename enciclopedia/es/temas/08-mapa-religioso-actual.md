@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 3192
+palabras: 3266
 fuentes:
   - "https://www.pewresearch.org/religion/2025/06/09/how-the-global-religious-landscape-changed-from-2010-to-2020/"
   - "https://www.pewresearch.org/religion/feature/religious-composition-by-country-2010-2020/"
@@ -169,6 +169,12 @@ fuentes:
   - "https://www.saet.ac.uk/Christianity/Christianity/ChristianityandGraecoRomanPaganism"
   - "https://publicaciones.banrepcultural.org/index.php/boletin_cultural/article/download/7529/7907/15387"
   - "https://repositorio.ulisboa.pt/bitstream/10451/29859/1/ulsd731032_td_Carmen_Gonzalez_Hacha.pdf"
+  - "https://psa.gov.ph/system/files/psy/2023-Philippine-Statistical-Yearbook.pdf"
+  - "https://www.oikoumene.org/church-families/old-catholic-churches"
+  - "https://www.jhia.ac.ke/newsletter/the-spirit-and-structure-of-legio-maria-a-profile-from-kibera-slums-nairobi-kenya/"
+  - "https://www.knbs.or.ke/wp-content/uploads/2023/09/2019-Kenya-population-and-Housing-Census-Volume-4-Distribution-of-Population-by-Socio-Economic-Characteristics.pdf"
+  - "https://academic.oup.com/edited-volume/45497/chapter-abstract/392449760"
+  - "https://discovery.ucl.ac.uk/id/eprint/10205263/"
 ---
 
 # Mapa religioso actual: demografía y tendencias
@@ -505,6 +511,12 @@ La [[romana|religión romana antigua]] comprendió prácticas de Roma, Italia y 
 
 Los estudios sobre el [[cabanismo|cabañismo chileno]] y los [[israelitas|Israelitas del Nuevo Pacto Universal]] documentan el recorrido a través de la [[cabanismo/alfredo-loje|asociación peruana de Alfredo Loje]] y la formación posterior de la AEMINPU. Las comunidades chilenas y las peruanas pertenecen a organizaciones distintas. Las fuentes históricas de ese recorrido no constituyen un censo contemporáneo. [149, 150]
 
+## E22.1–22.3 · Iglesias católicas independientes y corrientes contemporáneas
+
+### Afiliación, jurisdicciones y corrientes
+
+El censo de Filipinas de 2020 registró 818.916 personas en hogares con afiliación declarada a la categoría Aglipay/Aglipayan, vinculada a la [[aglipayana|Iglesia Filipina Independiente]]. Los directorios de las [[veterocatolicos|iglesias veterocatólicas]] identifican jurisdicciones y los estudios de [[legio-maria|Legio Maria]] permiten situar comunidades de Kenia aunque la tabla censal nacional consultada las agrupe. El [[lefebvristas|tradicionalismo católico]] y la [[teologia-liberacion|teología de la liberación]] abarcan redes cuya extensión exige indicar qué organización o población se estudia. [151, 152, 153, 154, 155, 156]
+
 ## Fuentes
 
 - Conrad Hackett y colaboradores. [How the Global Religious Landscape Changed From 2010 to 2020](https://www.pewresearch.org/religion/2025/06/09/how-the-global-religious-landscape-changed-from-2010-to-2020/). Pew Research Center, 2025.
@@ -673,3 +685,9 @@ Los estudios sobre el [[cabanismo|cabañismo chileno]] y los [[israelitas|Israel
 148. [St Andrews Encyclopaedia of Theology. Christianity and Graeco-Roman Paganism](https://www.saet.ac.uk/Christianity/Christianity/ChristianityandGraecoRomanPaganism).
 149. [Lucía Eufemia Meneses Lucumí, «Tras la tierra prometida en la Amazonia», Boletín Cultural y Bibliográfico](https://publicaciones.banrepcultural.org/index.php/boletin_cultural/article/download/7529/7907/15387).
 150. [Carmen González Hacha, El misterio de Dios en el Perú, tesis doctoral, Universidade de Lisboa](https://repositorio.ulisboa.pt/bitstream/10451/29859/1/ulsd731032_td_Carmen_Gonzalez_Hacha.pdf).
+151. [Philippine Statistics Authority, 2023 Philippine Statistical Yearbook, tabla 1.10, afiliación en hogares](https://psa.gov.ph/system/files/psy/2023-Philippine-Statistical-Yearbook.pdf).
+152. [Consejo Mundial de Iglesias, perfil de las iglesias veterocatólicas](https://www.oikoumene.org/church-families/old-catholic-churches).
+153. [Kelvin Ong’ayo Ouma y equipo editorial JHIA, estudio de la comunidad de Kibera, 2025](https://www.jhia.ac.ke/newsletter/the-spirit-and-structure-of-legio-maria-a-profile-from-kibera-slums-nairobi-kenya/).
+154. [Kenya National Bureau of Statistics, Censo de 2019, volumen IV, tabla 2.30](https://www.knbs.or.ke/wp-content/uploads/2023/09/2019-Kenya-population-and-Housing-Census-Volume-4-Distribution-of-Population-by-Socio-Economic-Characteristics.pdf).
+155. [The Reception of the Second Vatican Council by Traditionalist Catholics, Oxford Academic](https://academic.oup.com/edited-volume/45497/chapter-abstract/392449760).
+156. [Pablo Bradbury y Niall H. D. Geraghty, Liberation Theology and Praxis in Contemporary Latin America, UCL](https://discovery.ucl.ac.uk/id/eprint/10205263/).

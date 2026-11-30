@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Catena devocional de Legio Maria">
+  <path d="M32 44v14m-6-8h12" fill="none" stroke="#35291e" stroke-width="4" stroke-linecap="round"/>
+  <g fill="#573c24" stroke="#fbefe0" stroke-width="1.25">
+    <circle cx="32" cy="9" r="4.6"/><circle cx="23" cy="11" r="4.6"/><circle cx="15" cy="17" r="4.6"/>
+    <circle cx="13" cy="26" r="4.6"/><circle cx="16" cy="35" r="4.6"/><circle cx="23" cy="41" r="4.6"/>
+    <circle cx="32" cy="44" r="4.6"/><circle cx="41" cy="41" r="4.6"/><circle cx="48" cy="35" r="4.6"/>
+    <circle cx="51" cy="26" r="4.6"/><circle cx="49" cy="17" r="4.6"/><circle cx="41" cy="11" r="4.6"/>
+  </g>
+</svg>

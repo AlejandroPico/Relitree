@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 3088
+palabras: 3154
 fuentes:
   - "https://resources.metmuseum.org/resources/metpublications/pdf/The_Art_of_South_and_Southeast_Asia_A_Resource_for_Educators.pdf"
   - "https://github.com/AlejandroPico/Relitree/blob/main/agentes.md"
@@ -139,6 +139,9 @@ fuentes:
   - "https://www.cuapress.org/9780813238364/jansenism/"
   - "https://resources.metmuseum.org/resources/metpublications/pdf/Roman_Art_A_Resource_for_Educators.pdf"
   - "https://commons.wikimedia.org/wiki/File:Casa_dei_Vettii_-_Larario.jpg"
+  - "https://dash.harvard.edu/server/api/core/bitstreams/7312037c-6800-6bd4-e053-0100007fdf3b/content"
+  - "https://www.diva-portal.org/smash/get/diva2%3A1441386/FULLTEXT01.pdf"
+  - "https://www.dgma.ph/about-us/ifi-history.html"
 ---
 
 # Simbología religiosa comparada
@@ -459,6 +462,12 @@ El icono del atlas para el [[jansenismo|jansenismo]] combina un libro con el cor
 
 En la [[romana|religión romana antigua]], algunos lararios pompeyanos conservan figuras protectoras pintadas y espacios para ofrendas. Documentan un ámbito doméstico distinto del que representan los altares públicos. [123, 124]
 
+## E22.1–22.3 · Iglesias católicas independientes y corrientes contemporáneas
+
+### Imágenes, cuentas y advocaciones
+
+Las fotografías de [[legio-maria|Legio Maria]] permiten estudiar la catena, un rosario de grandes cuentas ligado a devoción y protección, y el lugar de las representaciones de Mama Maria. En la [[palmariana|Iglesia palmariana]] el rostro de Cristo en el altar y en el paso procesional identifica la devoción a la Santa Faz. El Santo Niño designa una advocación de la catedral nacional de la [[aglipayana|Iglesia Filipina Independiente]]. [125, 126, 127]
+
 ## Fuentes
 
 - The Metropolitan Museum of Art. [The Art of South and Southeast Asia: A Resource for Educators](https://resources.metmuseum.org/resources/metpublications/pdf/The_Art_of_South_and_Southeast_Asia_A_Resource_for_Educators.pdf). Apartados de iconografía budista.
@@ -598,3 +607,6 @@ En la [[romana|religión romana antigua]], algunos lararios pompeyanos conservan
 122. [Shaun Blanchard y Richard T. Yoder, eds. Jansenism: An International Anthology](https://www.cuapress.org/9780813238364/jansenism/).
 123. [The Metropolitan Museum of Art. Roman Art. Religion and Communal Ritual in Ancient Rome](https://resources.metmuseum.org/resources/metpublications/pdf/Roman_Art_A_Resource_for_Educators.pdf).
 124. [Procedencia de la imagen de Larario pintado de la casa de los Vettii en Pompeya](https://commons.wikimedia.org/wiki/File:Casa_dei_Vettii_-_Larario.jpg).
+125. [Matthew Kustenbauder, Believing in the Black Messiah, Nova Religio 13, 2009, Universidad de California](https://dash.harvard.edu/server/api/core/bitstreams/7312037c-6800-6bd4-e053-0100007fdf3b/content).
+126. [Magnus Lundberg, A Pope of Their Own. El Palmar de Troya and the Palmarian Church, segunda edición, Universidad de Uppsala, 2020](https://www.diva-portal.org/smash/get/diva2%3A1441386/FULLTEXT01.pdf).
+127. [Diócesis de Gran Manila, historia institucional de la Iglesia Filipina Independiente](https://www.dgma.ph/about-us/ifi-history.html).

@@ -8,11 +8,9 @@
   "padres": [
     {
       "id": "catolica",
-      "relacion": "cisma"
+      "relacion": "derivacion"
     }
   ],
   "influencias": [],
-  "icono": null,
-  "fieles": 1000000,
-  "fieles_fuente": "Wikipedia, List of Christian denominations by number of members (Fraternidad San Pío X)"
+  "icono": null
 }

@@ -12,7 +12,12 @@
     }
   ],
   "influencias": [],
-  "icono": null,
-  "fieles": 2000,
-  "fieles_fuente": "Wikipedia, List of Christian denominations by number of members"
+  "icono": {
+    "archivo": "icono.svg",
+    "fuente": "propio",
+    "motivo": "Santa Faz, devoción recogida en el nombre de la orden palmariana",
+    "motivo_fuente": "https://commons.wikimedia.org/wiki/File:Altar_de_la_Santa_Faz,_Catedral_del_Palmar_de_Troya.jpg",
+    "licencia": "Dibujo original de Relitree",
+    "autor": "Relitree"
+  }
 }

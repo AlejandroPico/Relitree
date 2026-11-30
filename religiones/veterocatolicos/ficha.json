@@ -12,7 +12,11 @@
     }
   ],
   "influencias": [],
-  "icono": null,
-  "fieles": 100000,
-  "fieles_fuente": "Wikipedia, List of Christian denominations by number of members (Unión de Utrecht)"
+  "icono": {
+    "archivo": "icono.svg",
+    "fuente": "https://commons.wikimedia.org/wiki/File:Ichthys_symbol_old_cath.svg",
+    "motivo": "Versión veterocatólica del ichthys cristiano",
+    "licencia": "Dominio público, según Wikimedia Commons",
+    "autor": "Benjo"
+  }
 }

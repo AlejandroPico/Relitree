@@ -4,6 +4,14 @@ El registro de entregas recoge el trabajo incorporado. Las fases pendientes deta
 
 ## Registro de entregas
 
+- [x] E22 · 22.1. [Iglesias veterocatólicas](enciclopedia/es/religiones/veterocatolicos.md). 10.080 palabras de cuerpo y 11 figuras. Versión 1.7.87.
+- [x] E22 · 22.1. [Iglesia Filipina Independiente](enciclopedia/es/religiones/aglipayana.md). 10.010 palabras de cuerpo y 12 figuras. Versión 1.7.87.
+- [x] E22 · 22.2. [Legio Maria](enciclopedia/es/religiones/legio-maria.md). 10.027 palabras de cuerpo y 11 figuras. Versión 1.7.87.
+- [x] E22 · 22.2. [Teología de la liberación](enciclopedia/es/religiones/teologia-liberacion.md). 10.006 palabras de cuerpo y 11 figuras. Versión 1.7.87.
+- [x] E22 · 22.3. [Tradicionalismo católico](enciclopedia/es/religiones/lefebvristas.md). 10.034 palabras de cuerpo y 10 figuras. Versión 1.7.87.
+- [x] E22 · 22.3. [Iglesia palmariana](enciclopedia/es/religiones/palmariana.md). 10.009 palabras de cuerpo y 10 figuras. Versión 1.7.87.
+  - Revisados los seis temas de E01. Corregidos el dato de afiliación censal aglipayana y la filiación de la ficha general de tradicionalismo, de acuerdo con el registro de continuidad. Incorporados el pez veterocatólico, la catena de Legio Maria y el motivo de la Santa Faz para la Iglesia palmariana.
+
 - [x] Relitree 1.7.86. [Revisión de las 18 entradas sin filiación](enciclopedia/origenes-sin-filiacion.md). Incorporados [Cabañismo chileno](enciclopedia/es/religiones/cabanismo.md) y [Millerismo](enciclopedia/es/religiones/millerismo.md). Documentada la colaboración y ruptura entre [Alfredo Loje](enciclopedia/es/religiones/cabanismo/alfredo-loje.md) y Ataucusi, y conservada la influencia adventista en los Israelitas del Nuevo Pacto Universal. Actualizados cinco temas de E01. Simbología revisada: el trabajo documenta prácticas e instituciones y no aporta atribuciones nuevas de emblemas.
 - [x] Relitree 1.7.85. La [Religión romana antigua](enciclopedia/es/religiones/romana.md) aparece al buscar «paganismo romano» y tiene una ficha introductoria ilustrada. Recuperado [Abangan](enciclopedia/es/religiones/abangan.md) y restituida la influencia cristiana sobre el maniqueísmo. Revisados los seis temas de E01. Corregidos los títulos de Antroposofía, Teosofía y otras seis fichas que empezaban con un encabezado de sección.
   - [Cotejo completo del atlas histórico](enciclopedia/cotejo-atlas-historico.md) y validación del inventario final de SQLite antes de publicar.

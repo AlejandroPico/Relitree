@@ -11,8 +11,10 @@
       "relacion": "cisma"
     }
   ],
-  "influencias": [],
+  "influencias": [
+    "anglicanismo"
+  ],
   "icono": null,
-  "fieles": 6000000,
-  "fieles_fuente": "Wikipedia, List of Christian denominations by number of members"
+  "fieles": 818916,
+  "fieles_fuente": "Philippine Statistics Authority, censo de 2020, afiliación Aglipay/Aglipayan en la población de hogares. 2023 Philippine Statistical Yearbook, tabla 1.10."
 }

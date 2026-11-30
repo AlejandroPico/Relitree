@@ -130,6 +130,8 @@ En la versión 1.7.53 está completa la fase **E15**, con 12 fichas publicadas. 
 
 En la versión 1.7.83 se publicó la entrega **21.6** de E21. Queda completa la fase E21. La siguiente fase es E22.
 
+En la versión 1.7.87 se publicaron las entregas **22.1–22.3** de E22. Las seis fichas están completas y suman 65 figuras acreditadas. La siguiente entrega del plan es la **22.4**, Iglesia ortodoxa e Iglesia ortodoxa serbia.
+
 ## Mantenimiento acumulativo de E01
 
 **Aplicación obligatoria en la misma entrega.** Quien añada una tradición a la enciclopedia o revise de manera sustancial una tradición existente, aunque el cambio se haga en un subartículo, debe revisar los seis temas comparativos de E01. Se considera sustancial un cambio que aporta información nueva, corrige una interpretación o sustituye un dato o una fuente relevante. Aplicar también el procedimiento al corregir, renombrar, fusionar o retirar una tradición si ello afecta a sus referencias en E01. Los ajustes de ortografía o presentación se benefician de una corrección directa cuando también afectan a una entrada comparativa.

@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 3468
+palabras: 3580
 fuentes:
   - "https://ich.unesco.org/en/RL/vedic-chanting-00062"
   - "https://suttacentral.net/about"
@@ -167,6 +167,12 @@ fuentes:
   - "https://encyclopedia.adventist.org/article?id=C9SQ"
   - "https://publicaciones.banrepcultural.org/index.php/boletin_cultural/article/download/7529/7907/15387"
   - "https://www.ranchocolibri.net/prolades/cra/regions/sam/bol/israelitas-scott.pdf"
+  - "https://www.utrechter-union.org/en/about-us/what-is-the-union-of-utrecht/the-declaration-of-utrecht/"
+  - "https://www.dgma.ph/kurashi/category/14-0-0-0-0-0-0-0-0-0.html"
+  - "https://www.diva-portal.org/smash/get/diva2%3A1441386/FULLTEXT01.pdf"
+  - "https://dash.harvard.edu/server/api/core/bitstreams/7312037c-6800-6bd4-e053-0100007fdf3b/content"
+  - "https://cep.com.pe/publicaciones/teologia-de-la-liberacion-perspectivas/"
+  - "https://www.vatican.va/content/benedict-xvi/es/motu_proprio/documents/hf_ben-xvi_motu-proprio_20070707_summorum-pontificum.html"
 ---
 
 # Textos sagrados del mundo comparados
@@ -517,6 +523,16 @@ El [[millerismo]] aplicó a los periodos proféticos de Daniel el criterio de d�
 
 El [[cabanismo|cabañismo chileno]] toma de Levítico 23 la referencia para la Fiesta de las Cabañas. La [[cabanismo/alfredo-loje|asociación de Alfredo Loje]] fue una vía de transmisión de prácticas de raíz bíblica hacia el movimiento de Ataucusi. [149, 150]
 
+## E22.1–22.3 · Iglesias católicas independientes y corrientes contemporáneas
+
+### Declaraciones, catecismos y Biblia palmariana
+
+La [[veterocatolicos|Declaración de Utrecht]] de 1889 enuncia la fe y la comprensión eucarística de los obispos firmantes. La [[aglipayana|Iglesia Filipina Independiente]] formuló sus Artículos de Religión en 1947. Ambos son textos eclesiales de referencia. La [[palmariana|Sagrada Historia o Santa Biblia Palmariana]], publicada por primera vez en 2001 en edición superior, reorganiza y amplía episodios bíblicos según su propia autoridad doctrinal. [151, 152, 153]
+
+### Escritura, misal y lectura comunitaria
+
+En [[legio-maria|Legio Maria]], los misales latinos, la predicación y las oraciones de sanación son transmisiones con funciones distintas. En la [[teologia-liberacion|teología de la liberación]] se documentan lecturas comunitarias del Éxodo y los evangelios orientadas por preguntas pastorales. El [[lefebvristas|tradicionalismo católico]] conserva en parte el orden de lecturas del misal romano de 1962. [154, 155, 156]
+
 ## Fuentes
 
 - UNESCO. [Tradition of Vedic chanting](https://ich.unesco.org/en/RL/vedic-chanting-00062).
@@ -683,3 +699,9 @@ El [[cabanismo|cabañismo chileno]] toma de Levítico 23 la referencia para la F
 148. [Michael W. Campbell, «Millerite Movement», Encyclopedia of Seventh-day Adventists](https://encyclopedia.adventist.org/article?id=C9SQ).
 149. [Lucía Eufemia Meneses Lucumí, «Tras la tierra prometida en la Amazonia», Boletín Cultural y Bibliográfico](https://publicaciones.banrepcultural.org/index.php/boletin_cultural/article/download/7529/7907/15387).
 150. [Ken Scott, estudio histórico sobre el movimiento israelita, capítulo sobre la influencia chilena](https://www.ranchocolibri.net/prolades/cra/regions/sam/bol/israelitas-scott.pdf).
+151. [Unión de Utrecht, Declaración de Utrecht de 1889](https://www.utrechter-union.org/en/about-us/what-is-the-union-of-utrecht/the-declaration-of-utrecht/).
+152. [Iglesia Filipina Independiente, Declaration of Faith and Articles of Religion](https://www.dgma.ph/kurashi/category/14-0-0-0-0-0-0-0-0-0.html).
+153. [Magnus Lundberg, A Pope of Their Own. El Palmar de Troya and the Palmarian Church, segunda edición, Universidad de Uppsala, 2020](https://www.diva-portal.org/smash/get/diva2%3A1441386/FULLTEXT01.pdf).
+154. [Matthew Kustenbauder, Believing in the Black Messiah, Nova Religio 13, 2009, Universidad de California](https://dash.harvard.edu/server/api/core/bitstreams/7312037c-6800-6bd4-e053-0100007fdf3b/content).
+155. [Gustavo Gutiérrez, Teología de la liberación. Perspectivas, Centro de Estudios y Publicaciones](https://cep.com.pe/publicaciones/teologia-de-la-liberacion-perspectivas/).
+156. [Benedicto XVI, Summorum Pontificum y el uso del misal de 1962](https://www.vatican.va/content/benedict-xvi/es/motu_proprio/documents/hf_ben-xvi_motu-proprio_20070707_summorum-pontificum.html).

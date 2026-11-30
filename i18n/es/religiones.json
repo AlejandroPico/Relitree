@@ -36,8 +36,13 @@
  },
  "aglipayana": {
   "nombre": "Iglesia Filipina Independiente",
-  "alias": [],
-  "resumen": "Iglesia nacional surgida de la revolución filipina."
+  "alias": [
+   "Iglesia aglipayana",
+   "Aglipayan Church",
+   "Philippine Independent Church",
+   "IFI"
+  ],
+  "resumen": "Iglesia episcopal filipina proclamada en 1902 por Isabelo de los Reyes, con Gregorio Aglipay como primer Obispo Máximo. Surgió del clero y el laicado católicos en el contexto de la revolución filipina."
  },
  "ahmadia": {
   "nombre": "Ahmadía",
@@ -1546,8 +1551,13 @@
  },
  "veterocatolicos": {
   "nombre": "Iglesias veterocatólicas",
-  "alias": [],
-  "resumen": "Iglesias separadas de Roma tras rechazar la infalibilidad papal."
+  "alias": [
+   "Veterocatolicismo",
+   "Unión de Utrecht",
+   "Old Catholic Churches",
+   "Alt-Katholisch"
+  ],
+  "resumen": "Iglesias de tradición católica y gobierno episcopal. Su origen reúne la sede independiente de Utrecht del siglo XVIII y las comunidades europeas organizadas tras el Concilio Vaticano I."
  },
  "viejos-creyentes": {
   "nombre": "Viejos creyentes",
@@ -1841,13 +1851,21 @@
  },
  "legio-maria": {
   "nombre": "Legio Maria",
-  "alias": [],
-  "resumen": "La mayor iglesia africana escindida del catolicismo, nacida en Kenia."
+  "alias": [
+   "Lejo Maria",
+   "Legio Maria of African Church Mission",
+   "Legio Maria Kenia"
+  ],
+  "resumen": "Iglesia independiente surgida hacia 1963 del medio católico y de los ministerios proféticos de Simeo Ondeto y Gaudencia Aoko en el occidente de Kenia."
  },
  "teologia-liberacion": {
   "nombre": "Teología de la liberación",
-  "alias": [],
-  "resumen": "Corriente latinoamericana que lee el Evangelio desde la opción por los pobres."
+  "alias": [
+   "Teología latinoamericana de la liberación",
+   "Liberation theology",
+   "Opción por los pobres"
+  ],
+  "resumen": "Corriente teológica del cristianismo latinoamericano, vinculada al ámbito católico y a las comunidades de base. Lee la Biblia y la vida eclesial desde la opción preferencial por los pobres."
  },
  "israelitas": {
   "nombre": "Israelitas del Nuevo Pacto Universal",
@@ -1856,13 +1874,24 @@
  },
  "lefebvristas": {
   "nombre": "Tradicionalismo católico",
-  "alias": [],
-  "resumen": "Grupos que rechazan las reformas del Concilio Vaticano II y conservan la misa tridentina."
+  "alias": [
+   "Lefebvrismo",
+   "Fraternidad Sacerdotal San Pío X",
+   "FSSPX",
+   "SSPX",
+   "Misa tridentina"
+  ],
+  "resumen": "Corrientes católicas vinculadas a usos y debates anteriores a Vaticano II. El atlas toma como referencia la fundación de la Fraternidad San Pío X en 1970 y recoge su historia junto a otras corrientes."
  },
  "palmariana": {
   "nombre": "Iglesia palmariana",
-  "alias": [],
-  "resumen": "Iglesia cismática de El Palmar de Troya, en Sevilla, con sus propios papas."
+  "alias": [
+   "Iglesia católica palmariana",
+   "Carmelitas de la Santa Faz",
+   "Palmar de Troya",
+   "Gregorio XVII"
+  ],
+  "resumen": "Iglesia independiente constituida en 1978 en El Palmar de Troya a partir de un movimiento de apariciones. Clemente Domínguez asumió un papado propio como Gregorio XVII."
  },
  "judaismo-helenistico": {
   "nombre": "Judaísmo helenístico",

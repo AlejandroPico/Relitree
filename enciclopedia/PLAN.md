@@ -411,12 +411,14 @@ Estado editorial. Completos 12 de 12 artículos en las entregas 11.0–11.6. La 
 
 ## Fase E22 · Cristianismo · tradiciones (9/9)
 
-- Iglesias veterocatólicas (`veterocatolicos`)
-- Iglesia Filipina Independiente (`aglipayana`)
-- Legio Maria (`legio-maria`)
-- Teología de la liberación (`teologia-liberacion`)
-- Tradicionalismo católico (`lefebvristas`)
-- Iglesia palmariana (`palmariana`)
+**Estado.** Publicadas las entregas 22.1–22.3.
+
+- [x] 22.1 · [Iglesias veterocatólicas](es/religiones/veterocatolicos.md). 10.080 palabras de cuerpo y 11 figuras.
+- [x] 22.1 · [Iglesia Filipina Independiente](es/religiones/aglipayana.md). 10.010 palabras de cuerpo y 12 figuras.
+- [x] 22.2 · [Legio Maria](es/religiones/legio-maria.md). 10.027 palabras de cuerpo y 11 figuras.
+- [x] 22.2 · [Teología de la liberación](es/religiones/teologia-liberacion.md). 10.006 palabras de cuerpo y 11 figuras.
+- [x] 22.3 · [Tradicionalismo católico](es/religiones/lefebvristas.md). 10.034 palabras de cuerpo y 10 figuras.
+- [x] 22.3 · [Iglesia palmariana](es/religiones/palmariana.md). 10.009 palabras de cuerpo y 10 figuras.
 - Iglesia ortodoxa (`ortodoxa`)
 - Iglesia ortodoxa serbia (`ortodoxa-serbia`)
 - Hesicasmo (`hesicasmo`)

@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 3175
+palabras: 3277
 fuentes:
   - "https://www.press.jhu.edu/books/title/1644/genealogies-religion"
   - "https://plato.stanford.edu/entries/concept-religion/"
@@ -192,6 +192,14 @@ fuentes:
   - "https://publicaciones.banrepcultural.org/index.php/boletin_cultural/article/download/7529/7907/15387"
   - "https://repositorio.ulisboa.pt/bitstream/10451/29859/1/ulsd731032_td_Carmen_Gonzalez_Hacha.pdf"
   - "https://www.ranchocolibri.net/prolades/cra/regions/sam/bol/israelitas-scott.pdf"
+  - "https://oldcatholicsse.org/uploads/5/6/6/0/5660565/visser_jan._the_old_catholic_churches_of_the_union_of_utrecht.pdf"
+  - "https://philsacra.ust.edu.ph/admin/downloadarticle?id=9B3C980BCB7B14C5F19DE98776D9194A"
+  - "https://dash.harvard.edu/server/api/core/bitstreams/7312037c-6800-6bd4-e053-0100007fdf3b/content"
+  - "https://pjmp.org/subsidios_arquivos/cnbb/Medellin-1968-2CELAM-ESPANHOL.pdf"
+  - "https://repositorio.celam.org/s/repositorio/item/3209"
+  - "https://www.osservatoreromano.va/en/news/2026-07/ing-007/decree-and-note-from-dicastery-for-the-doctrine-of-the-faith.html"
+  - "https://sspx.org/en/news/a-timeline-of-the-society-of-saint-pius-x-s-july-1-2026-episcopal-consecrations"
+  - "https://www.diva-portal.org/smash/get/diva2%3A1441386/FULLTEXT01.pdf"
 ---
 
 # Historia del estudio de las religiones
@@ -532,6 +540,16 @@ Ricklefs sitúa la distinción [[abangan|abangan]] en la historia de la polariza
 
 Meneses Lucumí y González Hacha estudian la colaboración y la separación entre Ezequiel Ataucusi y [[cabanismo/alfredo-loje|Alfredo Loje]]. El episodio conecta al [[cabanismo|cabañismo chileno]] con la formación de los [[israelitas|Israelitas del Nuevo Pacto Universal]]. Los autores sitúan el contacto en cronologías distintas y permiten distinguir al grupo de Loje de la AEMINPU, constituida en 1968. [168, 169, 170]
 
+## E22.1–22.3 · Iglesias católicas independientes y corrientes contemporáneas
+
+### Tres estudios de historia eclesial comparada
+
+Jan Visser reconstruye la formación de las [[veterocatolicos|iglesias de Utrecht]]. Peter-Ben Smit estudia la historia del reconocimiento episcopal e internacional de la [[aglipayana|Iglesia Filipina Independiente]]. Matthew Kustenbauder emplea trabajo de campo y bibliografía para examinar las tradiciones sobre la fundación y la cristología de [[legio-maria|Legio Maria]]. [171, 172, 173]
+
+### Actas, expedientes doctrinales y monografías
+
+Los documentos de Medellín y Puebla permiten datar fases de recepción episcopal de la [[teologia-liberacion|teología de la liberación]]. El decreto romano y la cronología de la Fraternidad San Pío X documentan posiciones diferentes tras las consagraciones de 2026 en el [[lefebvristas|tradicionalismo católico]]. Magnus Lundberg combina ediciones, prensa y testimonios para la cronología de la [[palmariana|Iglesia palmariana]]. [174, 175, 176, 177, 178]
+
 ## Fuentes
 
 - Talal Asad. [Genealogies of Religion](https://www.press.jhu.edu/books/title/1644/genealogies-religion). Johns Hopkins University Press, 1993.
@@ -723,3 +741,11 @@ Meneses Lucumí y González Hacha estudian la colaboración y la separación ent
 168. [Lucía Eufemia Meneses Lucumí, «Tras la tierra prometida en la Amazonia», Boletín Cultural y Bibliográfico](https://publicaciones.banrepcultural.org/index.php/boletin_cultural/article/download/7529/7907/15387).
 169. [Carmen González Hacha, El misterio de Dios en el Perú, tesis doctoral, Universidade de Lisboa](https://repositorio.ulisboa.pt/bitstream/10451/29859/1/ulsd731032_td_Carmen_Gonzalez_Hacha.pdf).
 170. [Ken Scott, estudio histórico sobre el movimiento israelita, capítulo sobre la influencia chilena](https://www.ranchocolibri.net/prolades/cra/regions/sam/bol/israelitas-scott.pdf).
+171. [Jan Visser, The Old Catholic Churches of the Union of Utrecht](https://oldcatholicsse.org/uploads/5/6/6/0/5660565/visser_jan._the_old_catholic_churches_of_the_union_of_utrecht.pdf).
+172. [Peter-Ben Smit, National, Catholic, and Ecumenical, en Philippiniana Sacra](https://philsacra.ust.edu.ph/admin/downloadarticle?id=9B3C980BCB7B14C5F19DE98776D9194A).
+173. [Matthew Kustenbauder, Believing in the Black Messiah, Nova Religio 13, 2009, Universidad de California](https://dash.harvard.edu/server/api/core/bitstreams/7312037c-6800-6bd4-e053-0100007fdf3b/content).
+174. [II Conferencia General del Episcopado Latinoamericano, conclusiones de Medellín, 1968](https://pjmp.org/subsidios_arquivos/cnbb/Medellin-1968-2CELAM-ESPANHOL.pdf).
+175. [CELAM, documento de Puebla de 1979](https://repositorio.celam.org/s/repositorio/item/3209).
+176. [Dicasterio para la Doctrina de la Fe, decreto y nota de julio de 2026, L’Osservatore Romano](https://www.osservatoreromano.va/en/news/2026-07/ing-007/decree-and-note-from-dicastery-for-the-doctrine-of-the-faith.html).
+177. [Fraternidad Sacerdotal San Pío X, cronología institucional de las consagraciones de 2026](https://sspx.org/en/news/a-timeline-of-the-society-of-saint-pius-x-s-july-1-2026-episcopal-consecrations).
+178. [Magnus Lundberg, A Pope of Their Own. El Palmar de Troya and the Palmarian Church, segunda edición, Universidad de Uppsala, 2020](https://www.diva-portal.org/smash/get/diva2%3A1441386/FULLTEXT01.pdf).
