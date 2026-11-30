@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 2950
+palabras: 2985
 fuentes:
   - "https://aa.usno.navy.mil/faq/calendars"
   - "https://digitallibrary.un.org/record/4085431/files/A_AC.172_2025_L.2-EN.pdf"
@@ -148,6 +148,8 @@ fuentes:
   - "https://www.newadvent.org/cathen/08285a.htm"
   - "https://www.cambridge.org/core/books/abs/handbook-of-ancient-religions/religions-in-the-roman-empire/7446F8408F566C92336CBFC50F355E00"
   - "https://assets.cambridge.org/97805214/56463/frontmatter/9780521456463_frontmatter.pdf"
+  - "https://publicaciones.banrepcultural.org/index.php/boletin_cultural/article/download/7529/7907/15387"
+  - "https://www.ranchocolibri.net/prolades/cra/regions/sam/bol/israelitas-scott.pdf"
 ---
 
 # Calendarios y festividades del mundo
@@ -468,6 +470,12 @@ Las controversias del [[jansenismo|jansenismo]] sobre penitencia y comunión afe
 
 En la [[romana|religión romana antigua]], los calendarios cívicos ordenaban ritos y festividades. Los calendarios republicanos y los del Imperio documentan cambios de celebración y de autoridades. [132, 133]
 
+## Orígenes del adventismo y de los Israelitas del Nuevo Pacto Universal
+
+### La Fiesta de las Cabañas en Chile y Perú
+
+La Fiesta de las Cabañas o de los Tabernáculos dio nombre a las iglesias del [[cabanismo|cabañismo chileno]]. La celebración figura en la historia de los [[israelitas|Israelitas del Nuevo Pacto Universal]], con una organización ritual propia. [134, 135]
+
 ## Fuentes
 
 - U.S. Naval Observatory. [Introduction to Calendars](https://aa.usno.navy.mil/faq/calendars).
@@ -615,3 +623,5 @@ En la [[romana|religión romana antigua]], los calendarios cívicos ordenaban ri
 131. [Catholic Encyclopedia. Jansenius and Jansenism](https://www.newadvent.org/cathen/08285a.htm).
 132. [John North. Religions in the Roman Empire. Cambridge University Press](https://www.cambridge.org/core/books/abs/handbook-of-ancient-religions/religions-in-the-roman-empire/7446F8408F566C92336CBFC50F355E00).
 133. [Mary Beard, John North y Simon Price. Religions of Rome. Cambridge University Press](https://assets.cambridge.org/97805214/56463/frontmatter/9780521456463_frontmatter.pdf).
+134. [Lucía Eufemia Meneses Lucumí, «Tras la tierra prometida en la Amazonia», Boletín Cultural y Bibliográfico](https://publicaciones.banrepcultural.org/index.php/boletin_cultural/article/download/7529/7907/15387).
+135. [Ken Scott, estudio histórico sobre el movimiento israelita, capítulo sobre la influencia chilena](https://www.ranchocolibri.net/prolades/cra/regions/sam/bol/israelitas-scott.pdf).

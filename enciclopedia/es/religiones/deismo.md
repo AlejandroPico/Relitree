@@ -1,7 +1,7 @@
 ---
 estado: completo
 fase: E19
-palabras: 10064
+palabras: 10118
 ficha_resumen: {"Marco": "Europa y Atlántico norte, siglos XVII a XIX", "Autores": "Herbert de Cherbury, Toland, Collins, Tindal, Voltaire y Paine, con posiciones diversas", "Cuestión central": "Hasta dónde llega una religión accesible por la razón natural", "Textos": "Ensayos, diálogos, tratados y controversias impresas", "Culto": "Sin liturgia ni organización histórica común", "Icono": "Reloj, motivo editorial tomado de la teología natural"}
 fuentes:
   - "https://plato.stanford.edu/entries/enlightenment/"
@@ -44,6 +44,7 @@ fuentes:
   - "https://commons.wikimedia.org/wiki/File:Thomas%20Jefferson%20by%20Rembrandt%20Peale,%201800.jpg"
   - "https://commons.wikimedia.org/wiki/File:David%20Hume.jpg"
   - "https://commons.wikimedia.org/wiki/File:William%20Paley%20Natural%20Theology%20or%20Evidences%20of%20the%20Existence%20and%20Attributes%20of%20the%20Deity%20Title%20Page%201802.jpg"
+  - "https://plato.stanford.edu/archives/spr2024/entries/enlightenment/"
 ---
 
 # Deísmo
@@ -51,6 +52,10 @@ fuentes:
 El deísmo surgió de una pregunta que atravesó las controversias europeas sobre la fe. ¿Qué puede llegar a saberse de Dios y de los deberes humanos con las facultades ordinarias que se atribuyen a toda persona? Autores de los siglos XVII y XVIII hicieron distintos usos de esa pregunta. Algunos propusieron grandes principios morales comunes a todos los pueblos. Otros se concentraron en los límites del testimonio, la interpretación de las Escrituras o el poder de las iglesias. Sus libros circularon por redes que conectaban Inglaterra, el continente europeo y América del Norte. La familia intelectual que se reconoce en ellos careció de una confesión y una organización comunes. [1, 2, 15]
 
 La imagen del Dios relojero resume la inferencia de una inteligencia a partir del orden del mundo. La cuestión de si esa inteligencia gobierna acontecimientos particulares, juzga a las personas o admite comunicación con ellas tuvo respuestas de diverso alcance. Herbert de Cherbury incluyó el arrepentimiento y una retribución futura entre sus principios generales. Thomas Paine sometió a crítica la afirmación de que la Biblia transmitiera un mensaje divino y vinculó el conocimiento de Dios con la observación de la creación. David Hume examinó hasta dónde llegaba el argumento del diseño. Estas posiciones pueden estudiarse juntas porque debatieron problemas comunes a través de un intercambio de libros y réplicas. [2, 3, 14, 18, 19]
+
+## Origen histórico
+
+El deísmo moderno se formó en los debates europeos sobre religión natural y revelación, especialmente en Gran Bretaña. Herbert de Cherbury es un antecedente en la discusión de principios religiosos comunes. Autores posteriores como John Toland debatieron la relación entre el cristianismo y la razón. Las formulaciones británicas, francesas y atlánticas siguieron trayectorias diferentes. [41]
 
 ## Religión natural, razón y revelación
 
@@ -427,3 +432,4 @@ En conjunto, los escritos aquí estudiados permiten recorrer tres problemas rela
 38. [Procedencia visual de Retrato de Thomas Jefferson pintado por Rembrandt Peale](https://commons.wikimedia.org/wiki/File:Thomas%20Jefferson%20by%20Rembrandt%20Peale,%201800.jpg).
 39. [Procedencia visual de Retrato de David Hume](https://commons.wikimedia.org/wiki/File:David%20Hume.jpg).
 40. [Procedencia visual de Portada de Natural Theology de William Paley](https://commons.wikimedia.org/wiki/File:William%20Paley%20Natural%20Theology%20or%20Evidences%20of%20the%20Existence%20and%20Attributes%20of%20the%20Deity%20Title%20Page%201802.jpg).
+41. [William Bristow, «Enlightenment», Stanford Encyclopedia of Philosophy, apartado «Religion»](https://plato.stanford.edu/archives/spr2024/entries/enlightenment/).

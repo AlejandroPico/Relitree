@@ -1,0 +1,16 @@
+{
+  "id": "millerismo",
+  "region": "nam",
+  "inicio": 1831,
+  "fin": 1845,
+  "tipo": "mon",
+  "importancia": 1,
+  "padres": [
+    {
+      "id": "evangelicalismo",
+      "relacion": "derivacion"
+    }
+  ],
+  "influencias": [],
+  "icono": null
+}

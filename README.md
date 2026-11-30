@@ -1,6 +1,8 @@
 # Relitree
 
-**Versión 1.7.85**
+**Versión 1.7.86**
+
+[Revisión de orígenes](enciclopedia/origenes-sin-filiacion.md). El atlas incorpora el cabañismo chileno y el millerismo. La enciclopedia documenta la relación entre Alfredo Loje y Ezequiel Ataucusi.
 
 La religión romana se encuentra también por «paganismo romano». Se reincorpora Abangan y se verifica el inventario de la base publicada.
 

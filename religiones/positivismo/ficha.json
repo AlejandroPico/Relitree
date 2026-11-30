@@ -6,7 +6,9 @@
   "tipo": "fil",
   "importancia": 1,
   "padres": [],
-  "influencias": [],
+  "influencias": [
+    "catolica"
+  ],
   "icono": {
     "archivo": "icono.svg",
     "fuente": "propio",

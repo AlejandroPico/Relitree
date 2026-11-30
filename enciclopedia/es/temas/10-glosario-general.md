@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 3250
+palabras: 3313
 fuentes:
   - "https://github.com/AlejandroPico/Relitree/blob/main/agentes.md"
   - "https://plato.stanford.edu/entries/concept-religion/"
@@ -165,6 +165,9 @@ fuentes:
   - "https://www.saet.ac.uk/Christianity/Christianity/ChristianityandGraecoRomanPaganism"
   - "https://ari.nus.edu.sg/publications/polarising-javanese-society-islamic-and-other-visions-c-1830-1930/"
   - "https://press.uchicago.edu/ucp/books/book/chicago/R/bo3627129.html"
+  - "https://publicaciones.banrepcultural.org/index.php/boletin_cultural/article/download/7529/7907/15387"
+  - "https://www.ranchocolibri.net/prolades/cra/regions/sam/bol/israelitas-scott.pdf"
+  - "https://encyclopedia.adventist.org/article?id=C9SQ"
 ---
 
 # Glosario general
@@ -601,6 +604,16 @@ Denominación colectiva de los cultos tradicionales de la [[romana|religión rom
 
 Categoría histórica y social de Java. La ficha [[abangan|Abangan]] sitúa su uso y lo relaciona con el islam javanés y sus repertorios rituales. [140, 141]
 
+## Orígenes del adventismo y de los Israelitas del Nuevo Pacto Universal
+
+### Cabañismo
+
+Denominación aplicada a iglesias sabatarias chilenas que celebran la Fiesta de las Cabañas. Su transmisión a Perú incluye la [[cabanismo/alfredo-loje|asociación de Alfredo Loje]], antecedente de los [[israelitas|Israelitas del Nuevo Pacto Universal]]. Véase [[cabanismo|Cabañismo chileno]]. [142, 143]
+
+### Millerismo
+
+Avivamiento norteamericano de predicación sobre la segunda venida de Cristo surgido en torno a William Miller. De su reorganización después de 1844 surgieron varias ramas del [[adventismo]]. Véase [[millerismo|Millerismo]]. [144]
+
 ## Fuentes
 
 - Relitree. [Guía para agentes y colaboradores](https://github.com/AlejandroPico/Relitree/blob/main/agentes.md).
@@ -765,3 +778,6 @@ Categoría histórica y social de Java. La ficha [[abangan|Abangan]] sitúa su u
 139. [St Andrews Encyclopaedia of Theology. Christianity and Graeco-Roman Paganism](https://www.saet.ac.uk/Christianity/Christianity/ChristianityandGraecoRomanPaganism).
 140. [M. C. Ricklefs. Polarising Javanese Society: Islamic and Other Visions, c. 1830–1930. NUS Press](https://ari.nus.edu.sg/publications/polarising-javanese-society-islamic-and-other-visions-c-1830-1930/).
 141. [Clifford Geertz. The Religion of Java. University of Chicago Press](https://press.uchicago.edu/ucp/books/book/chicago/R/bo3627129.html).
+142. [Lucía Eufemia Meneses Lucumí, «Tras la tierra prometida en la Amazonia», Boletín Cultural y Bibliográfico](https://publicaciones.banrepcultural.org/index.php/boletin_cultural/article/download/7529/7907/15387).
+143. [Ken Scott, estudio histórico sobre el movimiento israelita, capítulo sobre la influencia chilena](https://www.ranchocolibri.net/prolades/cra/regions/sam/bol/israelitas-scott.pdf).
+144. [Michael W. Campbell, «Millerite Movement», Encyclopedia of Seventh-day Adventists](https://encyclopedia.adventist.org/article?id=C9SQ).

@@ -1,7 +1,7 @@
 ---
 estado: completo
 fase: E17
-palabras: 5012
+palabras: 5074
 ficha_resumen: {"Origen": "Redes norteamericanas de cura mental y enseñanza del siglo XIX.", "Referentes": "Quimby, Warren Felt Evans, Emma Curtis Hopkins y los Fillmore.", "Corrientes": "Unity, Ciencia Divina, Ciencia Religiosa y otras iniciativas independientes.", "Prácticas": "Oración, afirmaciones, enseñanza y lectura devocional, según la organización."}
 fuentes:
   - "https://cswr.hds.harvard.edu/news/2026/08/03/new-thought"
@@ -28,6 +28,10 @@ fuentes:
 El Nuevo Pensamiento reúne movimientos religiosos y filosóficos que se formaron en Estados Unidos en la segunda mitad del siglo XIX. Sus autores atribuyeron a la mente, la oración y las convicciones personales una función decisiva al interpretar el bienestar, la conducta y la relación con lo divino. Trabajaron en redes de consulta, enseñanza, conferencias y publicación. Parte de esas redes se transformó en iglesias, entre ellas Unity, Ciencia Divina y Ciencia Religiosa. Otras circularon como libros y cursos entre lectores que nunca adoptaron una afiliación religiosa concreta. [1, 2, 3]
 
 El rótulo abarca interpretaciones que deben atribuirse a sus autores. Describir lo que Phineas Parkhurst Quimby o Myrtle Fillmore afirmaron haber experimentado permite estudiar cómo se formaron sus doctrinas y comunidades. La atención histórica se fija también en los medios por los que sus testimonios se convirtieron en argumentos para otras personas. Una cosa es que un escrito declare una recuperación y otra es que exista una evaluación clínica capaz de probar su causa. [1, 2, 4]
+
+## Origen histórico
+
+El Nuevo Pensamiento se formó en redes de sanación mental, docencia y publicación. Las prácticas de Phineas Parkhurst Quimby fueron un antecedente. Warren Felt Evans desarrolló una interpretación que incorporaba la lectura de Swedenborg y Emma Curtis Hopkins formó a docentes que impulsaron sus propios centros e iglesias. La pluralidad de redes explica el desarrollo de Unity, Ciencia Divina y otras ramas. [3]
 
 ## De las consultas de Quimby a las primeras publicaciones
 

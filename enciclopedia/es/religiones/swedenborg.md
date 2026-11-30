@@ -1,7 +1,7 @@
 ---
 estado: completo
 fase: E17
-palabras: 5017
+palabras: 5081
 ficha_resumen: {"Origen": "Lectores de Emanuel Swedenborg organizados en Londres a finales del siglo XVIII.", "Textos": "Biblia y obras de Swedenborg, entre ellas Arcana Coelestia.", "Enseñanzas": "Correspondencias, regeneración y Trinidad en una sola persona divina.", "Organización": "Congregaciones y cuerpos eclesiales con su propia historia en Europa y Norteamérica."}
 fuentes:
   - "https://swedenborg.com/emanuel-swedenborg/about-life/"
@@ -28,6 +28,10 @@ fuentes:
 La Nueva Iglesia se formó a partir de las obras de Emanuel Swedenborg, un autor sueco del siglo XVIII que publicó sobre minería, anatomía y filosofía natural antes de dedicarse a la interpretación bíblica. En sus últimos libros sostuvo que había accedido a una percepción consciente del mundo espiritual y que podía explicar un sentido interior de las Escrituras. Después de su muerte, algunos lectores organizaron congregaciones propias. Otros tradujeron sus escritos y mantuvieron su pertenencia a iglesias anteriores. El swedenborgianismo abarca esa historia de lectura, traducción y fundación de comunidades. [1, 2, 3]
 
 La fecha de 1787 del árbol señala la organización de un grupo separado en Londres. Durante aquellos años también hay reuniones de estudio anteriores, actos de culto documentados en 1788 y una conferencia general en 1789. El nodo designa la tradición surgida de esas iniciativas. El [[luteranismo|luteranismo]] sueco fue el marco de la formación de Swedenborg, hijo de un obispo. Las congregaciones swedenborgianas se constituyeron por iniciativa de lectores de diversas iglesias y lugares. Su génesis fue distinta de la separación formal de un órgano de la Iglesia de Suecia. [1, 3, 4, 5]
+
+## Origen histórico
+
+El autor de referencia, Emanuel Swedenborg, creció en un hogar luterano sueco. Sus escritos teológicos y su lectura de las correspondencias bíblicas circularon también en Gran Bretaña, donde lectores y traductores de su obra se organizaron en Londres al final de la década de 1780. El medio luterano pertenece a la formación del autor; la Nueva Iglesia tuvo su propia implantación en Gran Bretaña. [3]
 
 ## Un autor entre Uppsala, Estocolmo y Londres
 

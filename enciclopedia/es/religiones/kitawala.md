@@ -1,7 +1,7 @@
 ---
 estado: completo
 fase: E18
-palabras: 10033
+palabras: 10093
 ficha_resumen: {"Origen": "Redes Watch Tower en África centro-meridional y formación congoleña desde la década de 1920.", "Organización": "Comunidades con diferentes liderazgos y formas de reunión.", "Historia": "Predicación, movilidad laboral, curación y represión colonial.", "Presencia": "Documentación histórica regional y testimonios del este de la RDC."}
 fuentes:
   - "https://ohioopen.library.ohio.edu/oupress/25/"
@@ -43,6 +43,10 @@ Kitawala designa una familia de movimientos religiosos que se desarrolló en el 
 La circulación de predicadores y textos ayuda a explicar algunos de los primeros contactos. La relación con Watch Tower no otorga a los [[testigos|Testigos de Jehová]] contemporáneos autoridad sobre Kitawala ni permite trasladar automáticamente sus doctrinas a grupos congoleños. Las comunidades se formaron en territorios sometidos a la administración belga, en relación con trabajadores móviles, autoridades locales y conocimientos religiosos que los participantes podían discutir o transformar. El historial británico del movimiento Watch Tower en el centro y sur de África resulta relevante para explicar la llegada de ciertas referencias, y el historial congoleño explica qué usos encontraron una vez introducidas. [1, 3–5]
 
 Kitawala también permite estudiar respuestas al dominio colonial que sobrepasan la historia de los levantamientos. Hubo prácticas de curación, formación de comunidades, discusiones sobre autoridad y concepciones distintas de la libertad. Algunas de ellas implicaron enfrentamientos abiertos con el Estado, mientras que otras se entienden al considerar cómo se administraba un poblado o por qué una persona buscaba ayuda. La investigación de Nicole Eggers combina archivos coloniales, trabajo oral y observación para reconstruir esas diferencias. [1, 2, 4]
+
+## Origen histórico
+
+El Kitawala se formó al circular escritos, predicadores y expectativas milenaristas asociados a las redes Watch Tower por África centro-meridional. Su implantación congoleña tuvo protagonistas locales y formas diversas de organización. El estudio histórico de Nicole Eggers reconstruye cómo esas redes se transformaron en contextos coloniales específicos. La relación del atlas refleja la transmisión de ideas que precedió al movimiento. [15]
 
 ## Congo bajo dominio belga
 

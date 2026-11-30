@@ -334,8 +334,8 @@ Estado editorial. Completos 12 de 12 artículos en las entregas 11.0–11.6. La 
 - [x] 17.4 · [Huteritas](es/religiones/huteritas.md). 5.100 palabras de cuerpo y 3 figuras.
 - [x] 17.5 · [Menonitas](es/religiones/menonitas.md). 5.050 palabras de cuerpo y 3 figuras.
 - [x] 17.5 · [Amish](es/religiones/amish.md). 5.038 palabras de cuerpo y 3 figuras.
-- [x] 17.6 · [Nueva Iglesia o swedenborgianismo](es/religiones/swedenborg.md). 5.017 palabras de cuerpo y 3 figuras.
-- [x] 17.6 · [Nuevo Pensamiento](es/religiones/nuevo-pensamiento.md). 5.012 palabras de cuerpo y 4 figuras.
+- [x] 17.6 · [Nueva Iglesia o swedenborgianismo](es/religiones/swedenborg.md). 5.081 palabras de cuerpo y 3 figuras.
+- [x] 17.6 · [Nuevo Pensamiento](es/religiones/nuevo-pensamiento.md). 5.074 palabras de cuerpo y 4 figuras.
 - [x] 17.7 · [Cienciología](es/religiones/cienciologia.md). 5.145 palabras de cuerpo y 3 figuras.
 - [ ] Anexo de 17.7. [Dianética](es/religiones/dianetica.md). Ficha documental publicada con 795 palabras de cuerpo. Pendiente de ampliación editorial.
 
@@ -347,37 +347,39 @@ Estado editorial. Completos 12 de 12 artículos en las entregas 11.0–11.6. La 
 - [x] 18.1 · [Congregacionalismo](es/religiones/congregacionalismo.md). 10.001 palabras de cuerpo y 6 figuras.
 - [x] 18.2 · [Iglesias bautistas](es/religiones/bautistas.md). 10.065 palabras de cuerpo y 6 figuras.
 - [x] 18.2 · [Cuáqueros](es/religiones/cuaqueros.md). 10.026 palabras de cuerpo y 6 figuras.
-- [x] 18.3 · [Adventismo](es/religiones/adventismo.md). 10.046 palabras de cuerpo y 6 figuras.
-- [x] 18.3 · [Testigos de Jehová](es/religiones/testigos.md). 10.076 palabras de cuerpo y 6 figuras.
-- [x] 18.4 · [Kitawala](es/religiones/kitawala.md). 10.033 palabras de cuerpo y 6 figuras.
+- [x] 18.3 · [Adventismo](es/religiones/adventismo.md). 10.115 palabras de cuerpo y 6 figuras.
+  - [ ] [Millerismo](es/religiones/millerismo.md), antecedente ya incorporado al atlas y con ficha en desarrollo.
+- [x] 18.3 · [Testigos de Jehová](es/religiones/testigos.md). 10.136 palabras de cuerpo y 6 figuras.
+- [x] 18.4 · [Kitawala](es/religiones/kitawala.md). 10.093 palabras de cuerpo y 6 figuras.
 - [x] 18.4 · [Kimbanguismo](es/religiones/kimbangu.md). 10.027 palabras de cuerpo y 6 figuras.
 - [x] 18.4 · [Iglesia Nazaret Bautista de Shembe](es/religiones/shembe.md). 10.032 palabras de cuerpo y 6 figuras.
-- [x] 18.5 · [Iglesia ni Cristo](es/religiones/inc.md). 10.003 palabras de cuerpo y 6 figuras.
-- [x] 18.5 · [Israelitas del Nuevo Pacto Universal](es/religiones/israelitas.md). 10.053 palabras de cuerpo y 6 figuras.
-- [x] 18.6 · [Reino Celestial Taiping](es/religiones/taiping.md). 10.015 palabras de cuerpo y 6 figuras.
+- [x] 18.5 · [Iglesia ni Cristo](es/religiones/inc.md). 10.062 palabras de cuerpo y 6 figuras.
+- [x] 18.5 · [Israelitas del Nuevo Pacto Universal](es/religiones/israelitas.md). 10.221 palabras de cuerpo y 6 figuras.
+  - [ ] [Cabañismo chileno](es/religiones/cabanismo.md), antecedente ya incorporado al atlas y con ficha en desarrollo. Incluye [Alfredo Loje y la asociación israelita del Perú](es/religiones/cabanismo/alfredo-loje.md).
+- [x] 18.6 · [Reino Celestial Taiping](es/religiones/taiping.md). 10.082 palabras de cuerpo y 6 figuras.
 
 ## Fase E19 · Cristianismo · tradiciones (6/9)
 
 **Estado.** Fase completa. Publicadas las entregas 19.1–19.8. Última versión: 1.7.71. Cada ficha incluye al menos 10.000 palabras de cuerpo y diez figuras acreditadas.
 
 - [x] 19.1 · [Shakers](es/religiones/shakers.md). 10.019 palabras de cuerpo y 11 figuras.
-- [x] 19.2 · [Espiritualismo](es/religiones/espiritualismo.md). 10.034 palabras de cuerpo y 10 figuras.
+- [x] 19.2 · [Espiritualismo](es/religiones/espiritualismo.md). 10.093 palabras de cuerpo y 10 figuras.
 - [x] 19.2 · [Espiritismo](es/religiones/espiritismo.md). 10.022 palabras de cuerpo y 10 figuras.
 - [x] 19.3 · [Teosofía](es/religiones/teosofia.md). 10.031 palabras de cuerpo y 10 figuras.
 - [x] 19.3 · [Antroposofía](es/religiones/antroposofia.md). 10.023 palabras de cuerpo y 10 figuras.
 - [x] 19.4 · [Actividad «Yo Soy»](es/religiones/yo-soy.md). 10.004 palabras de cuerpo y 10 figuras.
-- [x] 19.4 · [Nueva Era](es/religiones/new-age.md). 10.021 palabras de cuerpo y 11 figuras.
-- [x] 19.5 · [Movimiento raeliano](es/religiones/raelismo.md). 10.127 palabras de cuerpo y 11 figuras.
-- [x] 19.6 · [Neochamanismo](es/religiones/neochamanismo.md). 10.029 palabras de cuerpo y 11 figuras.
-- [x] 19.7 · [Deísmo](es/religiones/deismo.md). 10.064 palabras de cuerpo y 10 figuras.
-- [x] 19.7 · [Culto del Ser Supremo](es/religiones/ser-supremo.md). 10.046 palabras de cuerpo y 11 figuras.
-- [x] 19.8 · [Religión de la Humanidad](es/religiones/positivismo.md). 10.125 palabras de cuerpo y 11 figuras.
+- [x] 19.4 · [Nueva Era](es/religiones/new-age.md). 10.079 palabras de cuerpo y 11 figuras.
+- [x] 19.5 · [Movimiento raeliano](es/religiones/raelismo.md). 10.193 palabras de cuerpo y 11 figuras.
+- [x] 19.6 · [Neochamanismo](es/religiones/neochamanismo.md). 10.085 palabras de cuerpo y 11 figuras.
+- [x] 19.7 · [Deísmo](es/religiones/deismo.md). 10.118 palabras de cuerpo y 10 figuras.
+- [x] 19.7 · [Culto del Ser Supremo](es/religiones/ser-supremo.md). 10.106 palabras de cuerpo y 11 figuras.
+- [x] 19.8 · [Religión de la Humanidad](es/religiones/positivismo.md). 10.183 palabras de cuerpo y 11 figuras.
 
 ## Fase E20 · Cristianismo · tradiciones (7/9)
 
 **Estado.** Fase completa. Publicadas las entregas 20.1–20.6. Última versión: 1.7.77. Cada ficha incluye al menos 10.000 palabras de cuerpo y diez figuras acreditadas.
 
-- [x] 20.1 · [Evangelicalismo](es/religiones/evangelicalismo.md). 10.034 palabras de cuerpo y 10 figuras.
+- [x] 20.1 · [Evangelicalismo](es/religiones/evangelicalismo.md). 10.095 palabras de cuerpo y 10 figuras.
 - [x] 20.1 · [Fundamentalismo cristiano](es/religiones/fundamentalismo.md). 10.018 palabras de cuerpo y 10 figuras.
 - [x] 20.2 · [Metodismo](es/religiones/metodismo.md). 10.032 palabras de cuerpo y 10 figuras.
 - [x] 20.2 · [Movimiento de santidad](es/religiones/santidad.md). 10.017 palabras de cuerpo y 10 figuras.

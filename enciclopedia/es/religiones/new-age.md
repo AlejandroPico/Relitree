@@ -1,7 +1,7 @@
 ---
 estado: completo
 fase: E19
-palabras: 10021
+palabras: 10079
 ficha_resumen: {"Periodo": "Redes visibles en la segunda mitad del siglo XX", "Organización": "Comunidades, centros de talleres, publicaciones y prácticas con trayectorias propias", "Lugares documentados": "Findhorn, Esalen, Glastonbury y Sedona", "Motivo": "Ondas de Acuario, adaptación editorial de un motivo asociado al cambio de era"}
 fuentes:
   - "https://www.jstor.org/stable/jj.18255037"
@@ -53,6 +53,10 @@ fuentes:
 ---
 
 # Nueva Era
+
+## Origen histórico
+
+La Nueva Era se difundió mediante redes de editores, talleres, centros y comunidades, especialmente desde los años sesenta y setenta. Integró enseñanzas de la [[teosofia|Teosofía]], prácticas de sanación de raíz metafísica y corrientes del potencial humano. Las distintas combinaciones de esos materiales son parte del origen de la red y explican la diversidad de sus grupos y prácticas. [1]
 
 ## Una constelación de redes en el siglo XX
 

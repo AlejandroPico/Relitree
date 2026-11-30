@@ -1,7 +1,7 @@
 ---
 estado: completo
 fase: E19
-palabras: 10034
+palabras: 10093
 ficha_resumen: {"Orígenes": "Hydesville y Rochester, Nueva York, desde 1848", "Creencia central": "Continuidad del alma y posibilidad de comunicación por mediación", "Organización": "Círculos, iglesias, asociaciones y centros estivales", "Emblema": "Girasol en la tradición organizada de Estados Unidos"}
 fuentes:
   - "https://iupress.org/9780253333155/spiritualism-in-antebellum-america/"
@@ -44,9 +44,14 @@ fuentes:
   - "https://commons.wikimedia.org/wiki/File:Portrait_of_Arthur_Conan_Doyle.jpg"
   - "https://commons.wikimedia.org/wiki/File:Houdini_and_Lincoln.jpg"
   - "https://commons.wikimedia.org/wiki/File:The_Entrance_to_the_Assembly_Grounds,_Lily_Dale_NY_A.jpg"
+  - "https://academic.oup.com/american-national-biography/reference/63042/reference-article-abstract/570381803"
 ---
 
 # Espiritualismo
+
+## Origen histórico
+
+El movimiento tomó forma a partir de los sucesos de Hydesville en 1848, interpretados por la familia Fox y sus visitantes como comunicación con un difunto. Las demostraciones de las hermanas Fox en el entorno de Rochester convirtieron un episodio local en una práctica pública. Su difusión encontró públicos en redes reformistas y religiosas preexistentes, entre ellas sectores cuáqueros. [41]
 
 ## La formación de un movimiento transatlántico
 
@@ -447,3 +452,4 @@ Un catálogo también registra la forma actual del objeto. El retrato que se con
 38. [Procedencia visual de Retrato de Arthur Conan Doyle](https://commons.wikimedia.org/wiki/File:Portrait_of_Arthur_Conan_Doyle.jpg).
 39. [Procedencia visual de Harry Houdini y una figura superpuesta de Abraham Lincoln](https://commons.wikimedia.org/wiki/File:Houdini_and_Lincoln.jpg).
 40. [Procedencia visual de Entrada histórica al recinto de Lily Dale](https://commons.wikimedia.org/wiki/File:The_Entrance_to_the_Assembly_Grounds,_Lily_Dale_NY_A.jpg).
+41. [«Fox Sisters», American National Biography, Oxford University Press](https://academic.oup.com/american-national-biography/reference/63042/reference-article-abstract/570381803).

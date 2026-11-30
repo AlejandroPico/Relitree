@@ -1,7 +1,7 @@
 ---
 estado: completo
 fase: E18
-palabras: 10003
+palabras: 10062
 ficha_resumen: {"Origen": "Félix Y. Manalo. Registro en Filipinas en 1914.", "Enseñanza": "Iglesia cristiana restauracionista de doctrina no trinitaria.", "Organización": "Congregaciones locales, distritos y ministro ejecutivo.", "Presencia": "Filipinas y diáspora."}
 fuentes:
   - "https://iglesianicristo.net/about-us/history/"
@@ -33,6 +33,7 @@ fuentes:
   - "https://commons.wikimedia.org/wiki/File:Templo_Central.jpg"
   - "https://commons.wikimedia.org/wiki/File:FvfIglesiaArena_01.jpg"
   - "https://commons.wikimedia.org/wiki/File:Duterte_Manalo_meet_Iglesia_Ni_Cristo.jpg"
+  - "https://ldr.senate.gov.ph/sites/default/files/2023-01/112339552%21.pdf"
 ---
 
 # Iglesia ni Cristo
@@ -40,6 +41,10 @@ fuentes:
 Iglesia ni Cristo es una iglesia cristiana nacida en Filipinas a comienzos del siglo XX. Félix Y. Manalo inició su actividad evangelizadora en la zona de Manila y registró la organización en 1914. Durante el siglo XX se extendió por el archipiélago y estableció comunidades fuera de él. El nombre tagalo se puede traducir como «Iglesia de Cristo». En esta ficha identifica a la confesión filipina y a las congregaciones que mantienen su gobierno. La expresión «Iglesias de Cristo» también se utiliza en otras tradiciones cristianas, con historias distintas. [1–4]
 
 La Iglesia proclama la unidad de Dios el Padre, reconoce a Jesús como Hijo de Dios, Señor y Salvador y entiende que la Iglesia de Cristo se manifestó de nuevo en Filipinas. Su teología se estudia a partir de cómo interpreta los textos bíblicos y de su concepción de la pertenencia eclesial. El culto, la formación de ministros, los edificios y el nombramiento de responsables muestran cómo se sostiene esa pertenencia en comunidades de países diferentes. La investigación sobre la política filipina presta atención a sus orientaciones electorales y al alcance que tienen en la decisión de los votantes. [1–3, 5–9]
+
+## Origen histórico
+
+La iniciativa de Félix Manalo en Manila se formó en un entorno de misiones protestantes y lecturas restauracionistas. Una propuesta de resolución del Senado filipino documenta su paso por instituciones de formación bíblica y su pertenencia a la Iglesia Metodista Episcopal y a los adventistas del séptimo día. Su iglesia independiente quedó registrada el 27 de julio de 1914. [30]
 
 ## Filipinas en la época de su fundación
 
@@ -464,3 +469,4 @@ Estas referencias sirven también para orientar la lectura de los lugares que ap
 27. [Procedencia visual de Exterior del Templo Central de Iglesia ni Cristo](https://commons.wikimedia.org/wiki/File:Templo_Central.jpg).
 28. [Procedencia visual de Exterior de la Philippine Arena](https://commons.wikimedia.org/wiki/File:FvfIglesiaArena_01.jpg).
 29. [Procedencia visual de Encuentro de Rodrigo Duterte con Eduardo V. Manalo](https://commons.wikimedia.org/wiki/File:Duterte_Manalo_meet_Iglesia_Ni_Cristo.jpg).
+30. [Senado de Filipinas, propuesta de resolución n.º 471, trayectoria religiosa de Félix Manalo](https://ldr.senate.gov.ph/sites/default/files/2023-01/112339552%21.pdf).

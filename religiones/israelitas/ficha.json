@@ -5,9 +5,15 @@
   "fin": null,
   "tipo": "sin",
   "importancia": 1,
-  "padres": [],
+  "padres": [
+    {
+      "id": "cabanismo",
+      "relacion": "derivacion"
+    }
+  ],
   "influencias": [
-    "adventismo"
+    "adventismo",
+    "andina"
   ],
   "icono": null,
   "heredar_icono": false

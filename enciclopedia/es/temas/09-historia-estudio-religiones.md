@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 3121
+palabras: 3175
 fuentes:
   - "https://www.press.jhu.edu/books/title/1644/genealogies-religion"
   - "https://plato.stanford.edu/entries/concept-religion/"
@@ -189,6 +189,9 @@ fuentes:
   - "https://academic.oup.com/book/3814/chapter-abstract/145290616"
   - "https://ari.nus.edu.sg/publications/polarising-javanese-society-islamic-and-other-visions-c-1830-1930/"
   - "https://www.cambridge.org/core/journals/journal-of-asian-studies/article/abs/islamizing-java-religion-and-politics-in-rural-east-java/BD949F221AF4AD02CFADFBB391E32CCF"
+  - "https://publicaciones.banrepcultural.org/index.php/boletin_cultural/article/download/7529/7907/15387"
+  - "https://repositorio.ulisboa.pt/bitstream/10451/29859/1/ulsd731032_td_Carmen_Gonzalez_Hacha.pdf"
+  - "https://www.ranchocolibri.net/prolades/cra/regions/sam/bol/israelitas-scott.pdf"
 ---
 
 # Historia del estudio de las religiones
@@ -523,6 +526,12 @@ Los estudios sobre la [[romana|religión romana antigua]] contrastan legislació
 
 Ricklefs sitúa la distinción [[abangan|abangan]] en la historia de la polarización religiosa javanesa del siglo XIX. La investigación permite interpretar el uso del término en una época definida. [166, 167]
 
+## Orígenes del adventismo y de los Israelitas del Nuevo Pacto Universal
+
+### La transmisión cabañista a Perú
+
+Meneses Lucumí y González Hacha estudian la colaboración y la separación entre Ezequiel Ataucusi y [[cabanismo/alfredo-loje|Alfredo Loje]]. El episodio conecta al [[cabanismo|cabañismo chileno]] con la formación de los [[israelitas|Israelitas del Nuevo Pacto Universal]]. Los autores sitúan el contacto en cronologías distintas y permiten distinguir al grupo de Loje de la AEMINPU, constituida en 1968. [168, 169, 170]
+
 ## Fuentes
 
 - Talal Asad. [Genealogies of Religion](https://www.press.jhu.edu/books/title/1644/genealogies-religion). Johns Hopkins University Press, 1993.
@@ -711,3 +720,6 @@ Ricklefs sitúa la distinción [[abangan|abangan]] en la historia de la polariza
 165. [Oxford University Press. The Legal Standing of the Ancient Cults of Rome](https://academic.oup.com/book/3814/chapter-abstract/145290616).
 166. [M. C. Ricklefs. Polarising Javanese Society: Islamic and Other Visions, c. 1830–1930. NUS Press](https://ari.nus.edu.sg/publications/polarising-javanese-society-islamic-and-other-visions-c-1830-1930/).
 167. [Robert W. Hefner. Islamizing Java? Religion and Politics in Rural East Java. The Journal of Asian Studies](https://www.cambridge.org/core/journals/journal-of-asian-studies/article/abs/islamizing-java-religion-and-politics-in-rural-east-java/BD949F221AF4AD02CFADFBB391E32CCF).
+168. [Lucía Eufemia Meneses Lucumí, «Tras la tierra prometida en la Amazonia», Boletín Cultural y Bibliográfico](https://publicaciones.banrepcultural.org/index.php/boletin_cultural/article/download/7529/7907/15387).
+169. [Carmen González Hacha, El misterio de Dios en el Perú, tesis doctoral, Universidade de Lisboa](https://repositorio.ulisboa.pt/bitstream/10451/29859/1/ulsd731032_td_Carmen_Gonzalez_Hacha.pdf).
+170. [Ken Scott, estudio histórico sobre el movimiento israelita, capítulo sobre la influencia chilena](https://www.ranchocolibri.net/prolades/cra/regions/sam/bol/israelitas-scott.pdf).

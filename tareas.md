@@ -4,6 +4,7 @@ El registro de entregas recoge el trabajo incorporado. Las fases pendientes deta
 
 ## Registro de entregas
 
+- [x] Relitree 1.7.86. [Revisión de las 18 entradas sin filiación](enciclopedia/origenes-sin-filiacion.md). Incorporados [Cabañismo chileno](enciclopedia/es/religiones/cabanismo.md) y [Millerismo](enciclopedia/es/religiones/millerismo.md). Documentada la colaboración y ruptura entre [Alfredo Loje](enciclopedia/es/religiones/cabanismo/alfredo-loje.md) y Ataucusi, y conservada la influencia adventista en los Israelitas del Nuevo Pacto Universal. Actualizados cinco temas de E01. Simbología revisada: el trabajo documenta prácticas e instituciones y no aporta atribuciones nuevas de emblemas.
 - [x] Relitree 1.7.85. La [Religión romana antigua](enciclopedia/es/religiones/romana.md) aparece al buscar «paganismo romano» y tiene una ficha introductoria ilustrada. Recuperado [Abangan](enciclopedia/es/religiones/abangan.md) y restituida la influencia cristiana sobre el maniqueísmo. Revisados los seis temas de E01. Corregidos los títulos de Antroposofía, Teosofía y otras seis fichas que empezaban con un encabezado de sección.
   - [Cotejo completo del atlas histórico](enciclopedia/cotejo-atlas-historico.md) y validación del inventario final de SQLite antes de publicar.
 
@@ -56,32 +57,32 @@ El registro de entregas recoge el trabajo incorporado. Las fases pendientes deta
 - [x] E20 · 20.2. [Movimiento de santidad](enciclopedia/es/religiones/santidad.md). 10.017 palabras de cuerpo y 10 figuras. Versión 1.7.73.
   - Actualizados los seis temas de E01. Verificados recuentos, atribución visual, enlaces e iconos de la tanda.
 
-- [x] E20 · 20.1. [Evangelicalismo](enciclopedia/es/religiones/evangelicalismo.md). 10.034 palabras de cuerpo y 10 figuras. Versión 1.7.72.
+- [x] E20 · 20.1. [Evangelicalismo](enciclopedia/es/religiones/evangelicalismo.md). 10.095 palabras de cuerpo y 10 figuras. Versión 1.7.72.
 - [x] E20 · 20.1. [Fundamentalismo cristiano](enciclopedia/es/religiones/fundamentalismo.md). 10.018 palabras de cuerpo y 10 figuras. Versión 1.7.72.
   - Actualizados los seis temas de E01. Verificados recuentos, atribución visual, enlaces e iconos de la tanda.
 
-- [x] E19 · 19.8. [Religión de la Humanidad](enciclopedia/es/religiones/positivismo.md). 10.125 palabras de cuerpo y 11 figuras. Versión 1.7.71.
+- [x] E19 · 19.8. [Religión de la Humanidad](enciclopedia/es/religiones/positivismo.md). 10.183 palabras de cuerpo y 11 figuras. Versión 1.7.71.
   - Actualizados los seis temas de E01. Verificados recuentos, atribución visual, enlaces e iconos de la tanda.
 
-- [x] E19 · 19.7. [Deísmo](enciclopedia/es/religiones/deismo.md). 10.064 palabras de cuerpo y 10 figuras. Versión 1.7.70.
-- [x] E19 · 19.7. [Culto del Ser Supremo](enciclopedia/es/religiones/ser-supremo.md). 10.046 palabras de cuerpo y 11 figuras. Versión 1.7.70.
+- [x] E19 · 19.7. [Deísmo](enciclopedia/es/religiones/deismo.md). 10.118 palabras de cuerpo y 10 figuras. Versión 1.7.70.
+- [x] E19 · 19.7. [Culto del Ser Supremo](enciclopedia/es/religiones/ser-supremo.md). 10.106 palabras de cuerpo y 11 figuras. Versión 1.7.70.
   - Actualizados los seis temas de E01. Verificados recuentos, atribución visual, enlaces e iconos de la tanda.
 
-- [x] E19 · 19.6. [Neochamanismo](enciclopedia/es/religiones/neochamanismo.md). 10.029 palabras de cuerpo y 11 figuras. Versión 1.7.69.
+- [x] E19 · 19.6. [Neochamanismo](enciclopedia/es/religiones/neochamanismo.md). 10.085 palabras de cuerpo y 11 figuras. Versión 1.7.69.
   - Actualizados los seis temas de E01. Verificados recuentos, atribución visual, enlaces e iconos de la tanda.
 
-- [x] E19 · 19.5. [Movimiento raeliano](enciclopedia/es/religiones/raelismo.md). 10.127 palabras de cuerpo y 11 figuras. Versión 1.7.68.
+- [x] E19 · 19.5. [Movimiento raeliano](enciclopedia/es/religiones/raelismo.md). 10.193 palabras de cuerpo y 11 figuras. Versión 1.7.68.
   - Actualizados los seis temas de E01. Verificados recuentos, atribución visual, enlaces e iconos de la tanda.
 
 - [x] E19 · 19.4. [Actividad «Yo Soy»](enciclopedia/es/religiones/yo-soy.md). 10.004 palabras de cuerpo y 10 figuras. Versión 1.7.67.
-- [x] E19 · 19.4. [Nueva Era](enciclopedia/es/religiones/new-age.md). 10.021 palabras de cuerpo y 11 figuras. Versión 1.7.67.
+- [x] E19 · 19.4. [Nueva Era](enciclopedia/es/religiones/new-age.md). 10.079 palabras de cuerpo y 11 figuras. Versión 1.7.67.
   - Actualizados los seis temas de E01. Verificados recuentos, atribución visual, enlaces e iconos de la tanda.
 
 - [x] E19 · 19.3. [Teosofía](enciclopedia/es/religiones/teosofia.md). 10.031 palabras de cuerpo y 10 figuras. Versión 1.7.66.
 - [x] E19 · 19.3. [Antroposofía](enciclopedia/es/religiones/antroposofia.md). 10.023 palabras de cuerpo y 10 figuras. Versión 1.7.66.
   - Actualizados los seis temas de E01. Verificados recuentos, atribución visual, enlaces e iconos de la tanda.
 
-- [x] E19 · 19.2. [Espiritualismo](enciclopedia/es/religiones/espiritualismo.md). 10.034 palabras de cuerpo y 10 figuras. Versión 1.7.65.
+- [x] E19 · 19.2. [Espiritualismo](enciclopedia/es/religiones/espiritualismo.md). 10.093 palabras de cuerpo y 10 figuras. Versión 1.7.65.
 - [x] E19 · 19.2. [Espiritismo](enciclopedia/es/religiones/espiritismo.md). 10.022 palabras de cuerpo y 10 figuras. Versión 1.7.65.
   - Actualizados los seis temas de E01. Verificados recuentos, atribución visual, enlaces e iconos de la tanda.
 

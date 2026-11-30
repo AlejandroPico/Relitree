@@ -1,7 +1,7 @@
 ---
 estado: completo
 fase: E19
-palabras: 10127
+palabras: 10193
 ficha_resumen: {"Origen documentado": "Francia, primera publicación en 1974", "Fundador": "Claude Vorilhon, conocido como Raël", "Relato central": "Creación de la vida terrestre por los Elohim", "Prácticas": "Transmisión del plan celular, meditación y reuniones", "Proyecto colectivo": "Embajada para los Elohim", "Símbolo": "Hexagrama con dos variantes históricas del motivo interior"}
 fuentes:
   - "https://www.cdamm.org/articles/international-raelian-movement"
@@ -39,9 +39,14 @@ fuentes:
   - "https://commons.wikimedia.org/wiki/File:Pendentif%20ra%C3%A9lien.jpg"
   - "https://commons.wikimedia.org/wiki/File:Raelians-Japan-Nov2012.jpg"
   - "https://commons.wikimedia.org/wiki/File:Raelian%20war%20protest.JPG"
+  - "https://doi.org/10.1017/CCOL9780521196505.012"
 ---
 
 # Movimiento raeliano
+
+## Origen histórico
+
+Claude Vorilhon, conocido como Raël, inició en Francia un movimiento en torno a su relato de un encuentro en 1973 y su publicación al año siguiente. La cultura ovni y la lectura de relatos bíblicos como huellas de intervención extraterrestre proporcionaron parte del lenguaje de la nueva comunidad. La publicación y la fundación del movimiento son hechos históricos; el encuentro se recoge como relato del fundador. [36]
 
 ## Una religión de la era espacial
 
@@ -373,3 +378,4 @@ Al final del recorrido, la estructura más duradera del movimiento se reconoce e
 33. [Procedencia visual de Colgante con un emblema del movimiento raeliano](https://commons.wikimedia.org/wiki/File:Pendentif%20ra%C3%A9lien.jpg).
 34. [Procedencia visual de Participantes raelianos en Japón en 2012](https://commons.wikimedia.org/wiki/File:Raelians-Japan-Nov2012.jpg).
 35. [Procedencia visual de Intervención pública raeliana contra la guerra](https://commons.wikimedia.org/wiki/File:Raelian%20war%20protest.JPG).
+36. [Susan J. Palmer y Bryan Sentes, «The International Raëlian Movement», Cambridge University Press](https://doi.org/10.1017/CCOL9780521196505.012).

@@ -70,6 +70,8 @@ El idioma base es `es`. Para traducir: copiar `i18n/es/` a `i18n/<idioma>/` y `e
 
 Nombre, alias y resumen NO van en la ficha: van en `i18n/es/religiones.json`.
 
+Cuando una ficha carezca de `padres`, investigar primero su formación y las tradiciones que intervinieron. Exponer los antecedentes documentados en el resumen visible del atlas y en el artículo. Registrar como rama una filiación demostrada y como influencia los contactos o préstamos; conservar las reconstrucciones debatidas con su grado de certeza.
+
 **Símbolos**, por orden de preferencia:
 1. Emblema libre de Wikimedia Commons (`iconos.py`), con autor y licencia en la ficha.
 2. Dibujo propio (`simbolos.py`): motivo característico de la cultura (pilar en T de Göbekli Tepe, kanaga dogón, tambor de Dong Son…). `ficha.icono.fuente = "propio"` y `motivo` describe lo dibujado. Para añadir uno: definir el motivo con `@motivo`, asignarlo en `ASIGNACION` y ejecutar `python -m relitree.simbolos <id>` (`--forzar` para redibujar los propios).

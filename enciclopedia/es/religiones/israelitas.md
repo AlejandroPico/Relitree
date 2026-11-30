@@ -1,7 +1,7 @@
 ---
 estado: completo
 fase: E18
-palabras: 10053
+palabras: 10221
 ficha_resumen: {"Nombre": "Asociación Evangélica de la Misión Israelita del Nuevo Pacto Universal.", "Origen": "Ministerio de Ezequiel Ataucusi Gamonal en Perú.", "Prácticas": "Lectura bíblica, observancia del sábado y conmemoraciones.", "Organización": "La misión religiosa y el partido FREPAP tienen trayectorias propias."}
 fuentes:
   - "https://aeminpu.org.pe/"
@@ -36,6 +36,7 @@ fuentes:
   - "https://commons.wikimedia.org/wiki/File:Puente_Paucartambo,_l%C3%ADmite_entre_Pasco_y_Jun%C3%ADn.jpg"
   - "https://commons.wikimedia.org/wiki/File:Huaycan_de_Cieneguilla_vista_del_mirador.jpg"
   - "https://commons.wikimedia.org/wiki/File:Desembocadura_del_r%C3%ADo_Yavar%C3%AD.jpg"
+  - "https://publicaciones.banrepcultural.org/index.php/boletin_cultural/article/download/7529/7907/15387"
 ---
 
 # Israelitas del Nuevo Pacto Universal
@@ -43,6 +44,12 @@ fuentes:
 Los Israelitas del Nuevo Pacto Universal constituyen un movimiento religioso que se formó en Perú en torno a Ezequiel Ataucusi Gamonal. Su institución principal se conoce como Asociación Evangélica de la Misión Israelita del Nuevo Pacto Universal, AEMINPU. La Biblia, la observancia del sábado y la lectura religiosa de un pacto renovado desempeñan un papel central. El movimiento desarrolló congregaciones, lugares de reunión y proyectos comunitarios en varias regiones del país. Algunas de sus redes se extendieron a otros países amazónicos. El Frente Popular Agrícola Fía del Perú, FREPAP, tiene una estrecha relación histórica con el movimiento y constituye un actor electoral con cometidos propios. [1–7]
 
 El nombre «israelita» se utiliza aquí en el sentido que le dieron los participantes de la misión peruana. Su identificación con el pueblo elegido se apoya en interpretaciones bíblicas y en el valor que atribuyen a los mandamientos. Puede compararse con el [[judaismo|judaísmo]] a partir de temas concretos como el sábado y las fiestas. La historia de la misión, su autoridad religiosa y sus lecturas pertenecen a la trayectoria peruana contemporánea. La denominación por sí sola no revela qué papel ocupan los textos del Nuevo Testamento o qué relación se atribuye a los acontecimientos de Perú con la historia sagrada. [1–5, 8]
+
+## Origen histórico
+
+La trayectoria de Ezequiel Ataucusi Gamonal pasó por la Iglesia Adventista del Séptimo Día. En Lima colaboró con Alfredo Loje, organizador de la [[cabanismo/alfredo-loje|Asociación Evangélica de los Israelitas del Nuevo Pacto]], vinculada al [[cabanismo|cabañismo chileno]] y a su lectura de la Biblia y del calendario ritual. Meneses Lucumí describe una ruptura entre ambos. La tradición que se organizó en torno a Ataucusi desarrolló una identidad religiosa peruana propia y se constituyó en 1968 como Asociación Evangélica de la Misión Israelita del Nuevo Pacto Universal. Las fuentes discrepan sobre el año del primer contacto entre Ataucusi y Loje; 1968 se refiere a la constitución de la AEMINPU, tras varios años de actividad. [11, 16, 33]
+
+El movimiento también reelaboró motivos del [[andina|mesianismo andino]], como el retorno del inca en los relatos de Inkarrí. González Hacha estudia su recepción en testimonios de los propios israelitas. Esta influencia procede de la memoria andina posterior a la conquista y se refleja en la lectura de Ataucusi sobre el lugar de Perú en la historia sagrada. [2, 16]
 
 ## Los Andes y la selva central
 
@@ -469,3 +476,4 @@ Hay una consecuencia para la representación cartográfica del movimiento. El lu
 30. [Procedencia visual de Puente sobre el Paucartambo entre Pasco y Junín](https://commons.wikimedia.org/wiki/File:Puente_Paucartambo,_l%C3%ADmite_entre_Pasco_y_Jun%C3%ADn.jpg).
 31. [Procedencia visual de Panorama del valle en Huaycán de Cieneguilla](https://commons.wikimedia.org/wiki/File:Huaycan_de_Cieneguilla_vista_del_mirador.jpg).
 32. [Procedencia visual de Desembocadura del río Yavarí en la Amazonía](https://commons.wikimedia.org/wiki/File:Desembocadura_del_r%C3%ADo_Yavar%C3%AD.jpg).
+33. [Lucía Eufemia Meneses Lucumí, «Tras la tierra prometida en la Amazonia», Boletín Cultural y Bibliográfico 49 (89), 2015, pp. 86–102](https://publicaciones.banrepcultural.org/index.php/boletin_cultural/article/download/7529/7907/15387).

@@ -6,7 +6,9 @@
   "tipo": "mon",
   "importancia": 1,
   "padres": [],
-  "influencias": [],
+  "influencias": [
+    "luteranismo"
+  ],
   "icono": null,
   "heredar_icono": false
 }

@@ -1,7 +1,7 @@
 ---
 estado: completo
 fase: E18
-palabras: 10046
+palabras: 10115
 ficha_resumen: {"Origen": "Reorganización de la expectativa millerita tras 1844.", "Enseñanza": "Esperanza en la segunda venida de Cristo y desarrollos propios según la iglesia.", "Variantes": "Iglesia Adventista del Séptimo Día, Advent Christian Church y otras trayectorias.", "Fuentes": "Textos doctrinales, archivos de imprenta y series denominacionales."}
 fuentes:
   - "https://doi.org/10.1093/oxfordhb/9780197502297.001.0001"
@@ -45,6 +45,10 @@ fuentes:
 El adventismo surgió en el ámbito protestante norteamericano del siglo XIX. Su historia reúne congregaciones y denominaciones que heredaron la expectativa de la vuelta de Cristo divulgada por William Miller y respondieron de maneras diferentes a la crisis de 1844. La Iglesia Adventista del Séptimo Día, organizada en 1863, es la mayor de esas denominaciones. Conserva una combinación particular de enseñanzas sobre el sábado, el santuario celestial y el estado de los muertos. Otras iglesias de la familia millerita conservan la espera del advenimiento con reglas y doctrinas propias. Esta ficha utiliza «adventismo» para el conjunto histórico y especifica cuándo una práctica corresponde a la Iglesia del Séptimo Día. [1, 2, 5, 10]
 
 La distinción también da sentido a los enlaces del árbol. Miller predicó desde un entorno bautista, pero su red reunió a personas que procedían de congregaciones distintas y participaron con diferentes grados de compromiso. En las décadas que siguieron se crearon instituciones con sus propios acuerdos de afiliación. La formación de las ramas pertenece a esa historia de redes y reorganizaciones. Para seguir el desarrollo doctrinal conviene empezar por los modos de leer la Biblia y por los medios mediante los que un cálculo privado llegó a convertirse en una expectativa compartida. [1–5]
+
+## Origen histórico
+
+El origen común está en el [[millerismo]], el avivamiento de William Miller que reunió a personas de varias confesiones en torno a la expectativa del retorno de Cristo. Después de octubre de 1844, varias redes se reorganizaron de maneras diferentes. El año 1844 marca esa transición en el atlas. La Iglesia Adventista del Séptimo Día se organizó formalmente en 1863 y constituyó una de las ramas del adventismo resultante. [2, 4]
 
 ## Estados Unidos y la cultura de los avivamientos
 

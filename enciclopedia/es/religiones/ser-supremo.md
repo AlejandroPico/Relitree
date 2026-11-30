@@ -1,7 +1,7 @@
 ---
 estado: completo
 fase: E19
-palabras: 10046
+palabras: 10106
 ficha_resumen: {"Lugar": "Primera República francesa", "Institución": "Convención Nacional, 18 de floréal del año II (7 de mayo de 1794)", "Principios": "Ser Supremo, inmortalidad del alma y deberes cívicos", "Fiesta principal": "20 de prairial del año II (8 de junio de 1794)", "Figuras": "Maximilien Robespierre y Jacques-Louis David", "Icono": "Montaña y árbol de la fiesta parisina"}
 fuentes:
   - "https://archives-parlementaires.persee.fr/prt/ac04b560-29b8-4ac7-857c-1d255b96b4f8"
@@ -39,6 +39,7 @@ fuentes:
   - "https://commons.wikimedia.org/wiki/File:R%C3%A9volution%20fran%C3%A7aise%20Pri%C3%A8re%20%C3%A0%20l%27Etre-Supr%C3%AAme,%20texte%20orn%C3%A9%20d%27un%20embl%C3%AAme%20avec%20un%20encadrement%20peint%20%C3%A0%20la%20main.%20G.27119.jpg"
   - "https://commons.wikimedia.org/wiki/File:Vue%20du%20char%20qui%20a%20servi%20%C3%A0%20la%20c%C3%A9r%C3%A9monie%20de%20la%20f%C3%AAte%20d%C3%A9di%C3%A9e%20%C3%A0%20l%27Etre%20supr%C3%AAme%20le%2020%20prairial%20l%27an%20deuxi%C3%A8me%20de%20la%20R%C3%A9publique%20et%20expos%C3%A9e%20au%20jardin%20national%20(1794).jpg"
   - "https://commons.wikimedia.org/wiki/File:Monument%20destin%C3%A9%20aux%20hommages%20dus%20%C3%A0%20l%27%C3%8Atre%20Supr%C3%A8me%20-%20projet%20n%C2%B0%2013%20-%20planche%20n%C2%B0%2025%20-%20dessin%20-%20%C3%89tienne-Louis%20Boull%C3%A9e%20-%20btv1b525126749.jpg"
+  - "https://www.persee.fr/doc/arcpa_0000-0000_1972_num_90_1_26351_t1_0140_0000_3?pageId=T1_141"
 ---
 
 # Culto del Ser Supremo
@@ -46,6 +47,10 @@ fuentes:
 El 7 de mayo de 1794, 18 de floréal del año II, la Convención Nacional francesa declaró que el pueblo francés reconocía la existencia del Ser Supremo y la inmortalidad del alma. La disposición presentó el cumplimiento de los deberes humanos como culto digno de esa divinidad. Un mes después, el 8 de junio, el centro de París acogió una fiesta que empezó en las Tullerías y culminó en el antiguo Campo de Marte. Las autoridades de otras ciudades dieron forma local a la conmemoración. El decreto, el proyecto de la celebración y las imágenes conservadas permiten estudiar cómo la República trató de hacer visibles afirmaciones acerca de Dios, la moral y la ciudadanía. [1, 2, 3, 6, 8]
 
 El culto nació en la Revolución y en unas circunstancias de gobierno excepcionales. Sus fuentes pertenecen a instituciones, artistas, impresores y autoridades locales con propósitos diferentes. Un acto votado da noticia de lo que quiso establecer la Convención. Una estampa, incluso si procede del mismo año, ofrece una representación que puede simplificar el espacio, reunir momentos y asignar protagonismo a ciertas figuras. El hecho de que la fiesta reuniera una multitud tampoco permite atribuir una convicción religiosa determinada a cada asistente. El estudio exige distinguir la norma, la realización material y la recepción. [1, 3, 5, 6, 11]
+
+## Origen histórico
+
+Su origen institucional es el decreto del 7 de mayo de 1794, aprobado por la Convención Nacional francesa a propuesta de Maximilien Robespierre. La afirmación de una divinidad y de la inmortalidad del alma entroncaba con debates de religión natural, representados en el atlas por el [[deismo|deísmo]]. La Convención les dio una función cívica mediante un programa de fiestas republicanas. [36]
 
 ## Un problema religioso de la República
 
@@ -448,3 +453,4 @@ El caso abre preguntas que se pueden comparar con las planteadas en [[tema:simbo
 33. [Procedencia visual de Texto de una plegaria al Ser Supremo con orla pintada](https://commons.wikimedia.org/wiki/File:R%C3%A9volution%20fran%C3%A7aise%20Pri%C3%A8re%20%C3%A0%20l%27Etre-Supr%C3%AAme,%20texte%20orn%C3%A9%20d%27un%20embl%C3%AAme%20avec%20un%20encadrement%20peint%20%C3%A0%20la%20main.%20G.27119.jpg).
 34. [Procedencia visual de Grabado del carro ceremonial de la Fiesta del Ser Supremo](https://commons.wikimedia.org/wiki/File:Vue%20du%20char%20qui%20a%20servi%20%C3%A0%20la%20c%C3%A9r%C3%A9monie%20de%20la%20f%C3%AAte%20d%C3%A9di%C3%A9e%20%C3%A0%20l%27Etre%20supr%C3%AAme%20le%2020%20prairial%20l%27an%20deuxi%C3%A8me%20de%20la%20R%C3%A9publique%20et%20expos%C3%A9e%20au%20jardin%20national%20(1794).jpg).
 35. [Procedencia visual de Proyecto arquitectónico de Étienne-Louis Boullée](https://commons.wikimedia.org/wiki/File:Monument%20destin%C3%A9%20aux%20hommages%20dus%20%C3%A0%20l%27%C3%8Atre%20Supr%C3%A8me%20-%20projet%20n%C2%B0%2013%20-%20planche%20n%C2%B0%2025%20-%20dessin%20-%20%C3%89tienne-Louis%20Boull%C3%A9e%20-%20btv1b525126749.jpg).
+36. [Convención Nacional, decreto de 7 de mayo de 1794 sobre el Ser Supremo, Archives parlementaires](https://www.persee.fr/doc/arcpa_0000-0000_1972_num_90_1_26351_t1_0140_0000_3?pageId=T1_141).

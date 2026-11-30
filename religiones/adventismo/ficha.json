@@ -5,7 +5,12 @@
   "fin": null,
   "tipo": "mon",
   "importancia": 2,
-  "padres": [],
+  "padres": [
+    {
+      "id": "millerismo",
+      "relacion": "derivacion"
+    }
+  ],
   "influencias": [],
   "icono": null,
   "heredar_icono": false

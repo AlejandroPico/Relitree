@@ -1,7 +1,7 @@
 ---
 estado: completo
 fase: E19
-palabras: 10029
+palabras: 10085
 ficha_resumen: {"Consolidación": "Décadas de 1970 y 1980, con redes en Norteamérica y Europa", "Autor de referencia": "Michael Harner, una figura influyente entre diversas corrientes", "Formas de transmisión": "Libros de práctica, talleres, encuentros y redes de enseñanza", "Prácticas documentadas": "Viaje chamánico, uso de percusión y círculos de práctica", "Variedades": "Chamanismo esencial, corrientes neopaganas y experiencias transnacionales", "Icono": "Tambor y pulsos, motivo editorial del uso contemporáneo de la percusión"}
 fuentes:
   - "https://www.routledge.com/ShamansNeo-Shamans-Ecstasies-Alternative-Archaeologies-and-Contempor/Wallis/p/book/9780415302036"
@@ -42,9 +42,14 @@ fuentes:
   - "https://commons.wikimedia.org/wiki/File:Chakapa.jpg"
   - "https://commons.wikimedia.org/wiki/File:Stonehenge2007%2007%2030.jpg"
   - "https://commons.wikimedia.org/wiki/File:Khanty%20shaman%20drum%20(SU6155-1)%20-%20back.jpg"
+  - "https://academic.oup.com/book/27616/chapter-abstract/197689606"
 ---
 
 # Neochamanismo
+
+## Origen histórico
+
+En Norteamérica y Europa se formaron redes de talleres que reelaboraron prácticas descritas en la antropología y en publicaciones de la contracultura. Una corriente destacada fue el chamanismo esencial de Michael Harner, difundido a partir de *The Way of the Shaman* de 1980. Las tradiciones indígenas que inspiraron estas adaptaciones tienen historias y marcos sociales propios. [39]
 
 ## Un conjunto de prácticas modernas
 
@@ -395,3 +400,4 @@ Las investigaciones reunidas ofrecen vías distintas para seguir estudiando el t
 36. [Procedencia visual de Chakapa, instrumento de hojas usado en contextos amazónicos](https://commons.wikimedia.org/wiki/File:Chakapa.jpg).
 37. [Procedencia visual de Vista del monumento de Stonehenge](https://commons.wikimedia.org/wiki/File:Stonehenge2007%2007%2030.jpg).
 38. [Procedencia visual de Reverso de un tambor janti conservado en el Museo Nacional de Finlandia](https://commons.wikimedia.org/wiki/File:Khanty%20shaman%20drum%20(SU6155-1)%20-%20back.jpg).
+39. [«Toward the Ancient Future: Shamanism in the Modern West», Oxford University Press](https://academic.oup.com/book/27616/chapter-abstract/197689606).

@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 3139
+palabras: 3192
 fuentes:
   - "https://www.pewresearch.org/religion/2025/06/09/how-the-global-religious-landscape-changed-from-2010-to-2020/"
   - "https://www.pewresearch.org/religion/feature/religious-composition-by-country-2010-2020/"
@@ -167,6 +167,8 @@ fuentes:
   - "https://llo.uvt.nl/dossieritem/oud-katholieke-kerk/oud-katholieke-kerk"
   - "https://www.cambridge.org/core/books/empires-of-faith-in-late-antiquity/writing-the-art-archaeology-and-religion-of-the-roman-mediterranean/9A395B1960913AE234FA093253E3481F"
   - "https://www.saet.ac.uk/Christianity/Christianity/ChristianityandGraecoRomanPaganism"
+  - "https://publicaciones.banrepcultural.org/index.php/boletin_cultural/article/download/7529/7907/15387"
+  - "https://repositorio.ulisboa.pt/bitstream/10451/29859/1/ulsd731032_td_Carmen_Gonzalez_Hacha.pdf"
 ---
 
 # Mapa religioso actual: demografía y tendencias
@@ -497,6 +499,12 @@ La memoria del [[jansenismo|jansenismo]] conserva lugares de referencia como Por
 
 La [[romana|religión romana antigua]] comprendió prácticas de Roma, Italia y provincias con una marcada diversidad local. El [[nova-roma|Cultus deorum moderno]] pertenece a la historia contemporánea de la reconstrucción de esos cultos. [147, 148]
 
+## Orígenes del adventismo y de los Israelitas del Nuevo Pacto Universal
+
+### Trayectorias entre Chile y Perú
+
+Los estudios sobre el [[cabanismo|cabañismo chileno]] y los [[israelitas|Israelitas del Nuevo Pacto Universal]] documentan el recorrido a través de la [[cabanismo/alfredo-loje|asociación peruana de Alfredo Loje]] y la formación posterior de la AEMINPU. Las comunidades chilenas y las peruanas pertenecen a organizaciones distintas. Las fuentes históricas de ese recorrido no constituyen un censo contemporáneo. [149, 150]
+
 ## Fuentes
 
 - Conrad Hackett y colaboradores. [How the Global Religious Landscape Changed From 2010 to 2020](https://www.pewresearch.org/religion/2025/06/09/how-the-global-religious-landscape-changed-from-2010-to-2020/). Pew Research Center, 2025.
@@ -663,3 +671,5 @@ La [[romana|religión romana antigua]] comprendió prácticas de Roma, Italia y 
 146. [Tilburg University, Lucepedia. Iglesia veterocatólica neerlandesa](https://llo.uvt.nl/dossieritem/oud-katholieke-kerk/oud-katholieke-kerk).
 147. [Cambridge University Press. Writing the Art, Archaeology and Religion of the Roman Mediterranean](https://www.cambridge.org/core/books/empires-of-faith-in-late-antiquity/writing-the-art-archaeology-and-religion-of-the-roman-mediterranean/9A395B1960913AE234FA093253E3481F).
 148. [St Andrews Encyclopaedia of Theology. Christianity and Graeco-Roman Paganism](https://www.saet.ac.uk/Christianity/Christianity/ChristianityandGraecoRomanPaganism).
+149. [Lucía Eufemia Meneses Lucumí, «Tras la tierra prometida en la Amazonia», Boletín Cultural y Bibliográfico](https://publicaciones.banrepcultural.org/index.php/boletin_cultural/article/download/7529/7907/15387).
+150. [Carmen González Hacha, El misterio de Dios en el Perú, tesis doctoral, Universidade de Lisboa](https://repositorio.ulisboa.pt/bitstream/10451/29859/1/ulsd731032_td_Carmen_Gonzalez_Hacha.pdf).

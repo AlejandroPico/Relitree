@@ -1,7 +1,7 @@
 ---
 estado: completo
 fase: E19
-palabras: 10125
+palabras: 10183
 ficha_resumen: {"Fundador": "Auguste Comte (1798–1857)", "Origen": "Francia, finales de la década de 1840", "Objeto del culto": "La Humanidad como Gran Ser, comunidad a través de las generaciones", "Textos": "Catecismo positivista y Sistema de política positiva", "Prácticas": "Oración, sacramentos sociales y calendario conmemorativo", "Implantación histórica": "Francia, Gran Bretaña y Brasil", "Icono": "Figura materna del Gran Ser, adaptación editorial inspirada en la capilla parisina"}
 fuentes:
   - "https://plato.stanford.edu/entries/comte/"
@@ -48,6 +48,10 @@ fuentes:
 La Religión de la Humanidad fue el proyecto de culto que Auguste Comte formuló en la última etapa de su trabajo. Su objeto central de veneración, al que llamó el Gran Ser, es la humanidad entendida como una comunidad que se prolonga a través de generaciones. Las personas dependen de conocimientos, prácticas e instituciones elaboradas antes de su nacimiento. Pueden contribuir a ellas y transmitirlas. Comte quiso dar a esa dependencia una experiencia afectiva y ritual mediante oración, ceremonias de paso, un calendario y lugares de reunión. [1, 2, 4]
 
 El proyecto se desarrolló en Francia a mediados del siglo XIX y recibió formas institucionales distintas en Gran Bretaña y Brasil. Sus promotores emplearon libros, correspondencias, suscripciones, reuniones, capillas y ceremonias. Parte de lo que suele llamarse positivismo corresponde a otras recepciones de la filosofía de Comte. Una persona podía aceptar su concepción de las ciencias y rechazar su propuesta religiosa. Por ello, la ficha sigue a quienes desarrollaron la Religión de la Humanidad y señala por separado cómo circularon algunas de sus ideas en la enseñanza y la política. [1, 7, 8, 9, 14, 16]
+
+## Origen histórico
+
+La Religión de la Humanidad nació del desarrollo tardío del positivismo filosófico de Auguste Comte. Su interés por reorganizar la sociedad se había formado, en parte, durante su colaboración juvenil con Saint-Simon. Comte llevó su proyecto a un terreno explícitamente religioso en la década de 1840 y adaptó formas rituales reconocibles del [[catolica|catolicismo]], como sacramentos, oraciones y calendario. [1]
 
 ## Auguste Comte y sus dos itinerarios
 

@@ -1,7 +1,7 @@
 ---
 estado: completo
 fase: E18
-palabras: 10015
+palabras: 10082
 ficha_resumen: {"Periodo": "1851–1864, sur de China y cuenca del Yangtsé.", "Origen": "Visiones e interpretación bíblica de Hong Xiuquan y organización de la Sociedad de los Adoradores de Dios.", "Capital": "Nankín, denominada Tianjing por los Taiping desde 1853.", "Fuentes": "Proclamas, ediciones bíblicas, objetos y registros de la guerra civil."}
 fuentes:
   - "https://academic.oup.com/reference/62338/reference-article-abstract/554177750"
@@ -37,6 +37,10 @@ fuentes:
 ---
 
 # Reino Celestial Taiping
+
+## Origen histórico
+
+La Sociedad de los Adoradores de Dios, organizada en Guangxi en los años cuarenta del siglo XIX, proporcionó las comunidades con las que se proclamó el reino en 1851. Las visiones de Hong Xiuquan adquirieron un nuevo sentido para él al leer el impreso cristiano de Liang Afa. Feng Yunshan desempeñó un papel central en la organización de los grupos de creyentes que precedieron al Estado Taiping. [4]
 
 ## De una comunidad religiosa a un reino en guerra
 

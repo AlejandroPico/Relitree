@@ -1,7 +1,7 @@
 ---
 estado: completo
 fase: E18
-palabras: 10076
+palabras: 10136
 ficha_resumen: {"Origen": "Estudiantes de la Biblia y publicación de Zion’s Watch Tower en 1879.", "Organización": "Congregaciones coordinadas internacionalmente por un Cuerpo Gobernante.", "Prácticas": "Predicación, reunión congregacional, bautismo y Conmemoración.", "Demografía": "Sus informes cuentan publicadores según su propia definición."}
 fuentes:
   - "https://www.cambridge.org/core/elements/jehovahs-witnesses/605AED05C9FA13DC68BB74FE3D2C651D"
@@ -49,6 +49,10 @@ fuentes:
 Los Testigos de Jehová son una comunidad religiosa cristiana surgida de las redes de Estudiantes de la Biblia que se formaron en Estados Unidos en el siglo XIX. Entre los hitos que definen esa trayectoria se encuentran la publicación de *Zion’s Watch Tower* desde 1879 y la adopción del nombre actual en 1931 por el grupo dirigido desde la Sociedad Watch Tower. Su organización contemporánea reúne congregaciones coordinadas internacionalmente, difunde traducciones y materiales de estudio y atribuye un lugar central a la predicación. La comunidad se reconoce cristiana. Su concepción de Jehová, de Jesucristo y del espíritu santo la sitúa fuera del cristianismo trinitario. [1–5]
 
 El estudio de sus orígenes exige combinar el trabajo sobre la historia religiosa estadounidense con el de la imprenta y las asociaciones. A lo largo del siglo XX se añadieron registros judiciales, estatales y diplomáticos relacionados con la libertad religiosa, la neutralidad política y la objeción de conciencia. Las fuentes internas documentan cómo se entienden y se enseñan determinadas prácticas. Las investigaciones y resoluciones externas permiten conocer qué consecuencias han tenido algunas de ellas y cómo las han evaluado autoridades y personas en lugares y momentos concretos. [1–4, 9–14]
+
+## Origen histórico
+
+La organización procede de los Estudiantes de la Biblia agrupados en torno a Charles Taze Russell. En su formación confluyeron ambientes de estudio profético afines al [[adventismo]] y el trabajo editorial que dio lugar en 1879 a *Zion’s Watch Tower*. Tras la muerte de Russell, la organización dirigida por Joseph F. Rutherford adoptó en 1931 el nombre Testigos de Jehová. [1]
 
 ## Del protestantismo estadounidense a los Estudiantes de la Biblia
 

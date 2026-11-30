@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 3398
+palabras: 3468
 fuentes:
   - "https://ich.unesco.org/en/RL/vedic-chanting-00062"
   - "https://suttacentral.net/about"
@@ -164,6 +164,9 @@ fuentes:
   - "https://doi.org/10.1177/2158244018807572"
   - "https://www.cambridge.org/core/books/abs/handbook-of-ancient-religions/religions-in-the-roman-empire/7446F8408F566C92336CBFC50F355E00"
   - "https://assets.cambridge.org/97805214/56463/frontmatter/9780521456463_frontmatter.pdf"
+  - "https://encyclopedia.adventist.org/article?id=C9SQ"
+  - "https://publicaciones.banrepcultural.org/index.php/boletin_cultural/article/download/7529/7907/15387"
+  - "https://www.ranchocolibri.net/prolades/cra/regions/sam/bol/israelitas-scott.pdf"
 ---
 
 # Textos sagrados del mundo comparados
@@ -504,6 +507,16 @@ La [[dianetica|Dianética]] se difundió en 1950 mediante un libro y textos en l
 
 Los cultos de la [[romana|religión romana antigua]] se estudian con calendarios, literatura, inscripciones, imágenes y restos de santuarios. Estos documentos describen o regulan prácticas situadas en épocas y lugares distintos. [146, 147]
 
+## Orígenes del adventismo y de los Israelitas del Nuevo Pacto Universal
+
+### Daniel en el millerismo
+
+El [[millerismo]] aplicó a los periodos proféticos de Daniel el criterio de día por año. Esa lectura sustentó sus cálculos sobre el retorno de Cristo y es un antecedente de debates ulteriores en el [[adventismo]]. [148]
+
+### Levítico y el cabañismo
+
+El [[cabanismo|cabañismo chileno]] toma de Levítico 23 la referencia para la Fiesta de las Cabañas. La [[cabanismo/alfredo-loje|asociación de Alfredo Loje]] fue una vía de transmisión de prácticas de raíz bíblica hacia el movimiento de Ataucusi. [149, 150]
+
 ## Fuentes
 
 - UNESCO. [Tradition of Vedic chanting](https://ich.unesco.org/en/RL/vedic-chanting-00062).
@@ -667,3 +680,6 @@ Los cultos de la [[romana|religión romana antigua]] se estudian con calendarios
 145. [Christopher Benjamin Menadue. Dianetics and Scientology in Science Fiction Magazines, SAGE Open](https://doi.org/10.1177/2158244018807572).
 146. [John North. Religions in the Roman Empire. Cambridge University Press](https://www.cambridge.org/core/books/abs/handbook-of-ancient-religions/religions-in-the-roman-empire/7446F8408F566C92336CBFC50F355E00).
 147. [Mary Beard, John North y Simon Price. Religions of Rome. Cambridge University Press](https://assets.cambridge.org/97805214/56463/frontmatter/9780521456463_frontmatter.pdf).
+148. [Michael W. Campbell, «Millerite Movement», Encyclopedia of Seventh-day Adventists](https://encyclopedia.adventist.org/article?id=C9SQ).
+149. [Lucía Eufemia Meneses Lucumí, «Tras la tierra prometida en la Amazonia», Boletín Cultural y Bibliográfico](https://publicaciones.banrepcultural.org/index.php/boletin_cultural/article/download/7529/7907/15387).
+150. [Ken Scott, estudio histórico sobre el movimiento israelita, capítulo sobre la influencia chilena](https://www.ranchocolibri.net/prolades/cra/regions/sam/bol/israelitas-scott.pdf).

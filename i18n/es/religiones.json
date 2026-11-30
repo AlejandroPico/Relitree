@@ -22,7 +22,7 @@
  "adventismo": {
   "nombre": "Adventismo",
   "alias": [],
-  "resumen": "Movimiento que espera el inminente regreso de Cristo; su rama mayor guarda el sábado."
+  "resumen": "Corrientes cristianas surgidas del millerismo norteamericano tras las expectativas de la segunda venida de Cristo en 1843–1844. Una de sus ramas dio lugar a la Iglesia Adventista del Séptimo Día."
  },
  "afr-msa": {
   "nombre": "Simbolismo de la Edad de Piedra Media",
@@ -412,7 +412,7 @@
  "dianetica": {
   "nombre": "Dianética",
   "alias": ["Dianetics", "Dianética de Hubbard"],
-  "resumen": "Sistema de ideas y prácticas publicado por L. Ron Hubbard en 1950. Fue el antecedente directo de la Cienciología."
+  "resumen": "Sistema de ideas y prácticas presentado por L. Ron Hubbard en 1950 en el medio editorial estadounidense de la ciencia ficción y la autoayuda. Fue el antecedente directo de la Cienciología."
  },
  "dievturiba": {
   "nombre": "Dievturība",
@@ -497,7 +497,7 @@
  "espiritualismo": {
   "nombre": "Espiritualismo",
   "alias": [],
-  "resumen": "Movimiento nacido en Nueva York en torno a la comunicación con los muertos mediante médiums."
+  "resumen": "Movimiento mediúmnico organizado a partir de los sucesos atribuidos a las hermanas Fox en 1848, en el estado de Nueva York. Se expandió a través de sesiones y redes de conferencias."
  },
  "estoicismo": {
   "nombre": "Estoicismo",
@@ -642,7 +642,7 @@
  "inc": {
   "nombre": "Iglesia ni Cristo",
   "alias": [],
-  "resumen": "Iglesia filipina no trinitaria fundada por Felix Manalo."
+  "resumen": "Iglesia restauracionista registrada en Filipinas en 1914 por Félix Manalo tras su paso por varios ambientes protestantes, entre ellos el metodismo y el adventismo. Su doctrina es no trinitaria."
  },
  "inca": {
   "nombre": "Religión inca",
@@ -1037,7 +1037,7 @@
  "new-age": {
   "nombre": "Nueva Era",
   "alias": [],
-  "resumen": "Red difusa de espiritualidades alternativas: holismo, energías, canalización y crecimiento personal."
+  "resumen": "Red de espiritualidades formada en la segunda mitad del siglo XX a partir del esoterismo occidental, la contracultura y los movimientos de potencial humano, con aportaciones de la Teosofía y el Nuevo Pensamiento."
  },
  "nichiren": {
   "nombre": "Budismo nichiren",
@@ -1057,7 +1057,7 @@
  "nuevo-pensamiento": {
   "nombre": "Nuevo Pensamiento",
   "alias": ["New Thought"],
-  "resumen": "Corrientes norteamericanas de metafísica religiosa que dieron lugar a Unity, Ciencia Divina y Ciencia Religiosa."
+  "resumen": "Corrientes norteamericanas formadas en redes de cura mental del siglo XIX, con aportaciones de Phineas P. Quimby, Warren Felt Evans y Emma Curtis Hopkins. De estas redes surgieron Unity, Ciencia Divina y Ciencia Religiosa."
  },
  "obeah": {
   "nombre": "Obeah",
@@ -1082,7 +1082,7 @@
  "origen": {
   "nombre": "Primeros comportamientos simbólicos",
   "alias": [],
-  "resumen": "Uso de pigmentos, cuidado de los muertos y objetos sin función práctica entre los primeros Homo sapiens africanos: el sustrato más antiguo que la arqueología puede asociar a un pensamiento simbólico."
+  "resumen": "Huellas arqueológicas del comportamiento simbólico, como pigmentos y adornos, documentadas en distintos periodos. El atlas usa este horizonte prehistórico como punto de partida; las evidencias no permiten identificar una religión fundadora."
  },
  "ortodoxa": {
   "nombre": "Iglesia ortodoxa",
@@ -1187,7 +1187,7 @@
  "raelismo": {
   "nombre": "Movimiento raeliano",
   "alias": [],
-  "resumen": "Religión ovni que atribuye la creación de la humanidad a extraterrestres."
+  "resumen": "Movimiento francés fundado por Claude Vorilhon en 1974, a partir de su relato de un contacto extraterrestre en 1973. Combina la cultura ovni con una reinterpretación de la Biblia. Enseña que la humanidad fue creada por extraterrestres."
  },
  "ramakrishna": {
   "nombre": "Misión Ramakrishna",
@@ -1392,7 +1392,7 @@
  "swedenborg": {
   "nombre": "Nueva Iglesia (swedenborgianismo)",
   "alias": ["Nueva Jerusalén", "Iglesia de la Nueva Jerusalén"],
-  "resumen": "Iglesias formadas por lectores de Emanuel Swedenborg, con una interpretación bíblica basada en correspondencias."
+  "resumen": "Iglesias organizadas en Londres desde finales de la década de 1780 por lectores de Emanuel Swedenborg, autor sueco formado en un entorno luterano. Sus iglesias desarrollaron una interpretación de la Biblia basada en correspondencias."
  },
  "tai-phi": {
   "nombre": "Culto tai a los espíritus",
@@ -1407,7 +1407,7 @@
  "taiping": {
   "nombre": "Reino Celestial Taiping",
   "alias": [],
-  "resumen": "Movimiento de Hong Xiuquan, que se creía hermano menor de Jesús y desató una guerra civil."
+  "resumen": "El Reino Celestial Taiping surgió en 1851 de la Sociedad de los Adoradores de Dios, organizada en Guangxi por seguidores de Hong Xiuquan y Feng Yunshan tras una reinterpretación de textos cristianos."
  },
  "tantra": {
   "nombre": "Tantrismo",
@@ -1447,7 +1447,7 @@
  "testigos": {
   "nombre": "Testigos de Jehová",
   "alias": [],
-  "resumen": "Movimiento no trinitario iniciado por Charles Taze Russell, conocido por su predicación puerta a puerta."
+  "resumen": "Proceden de los Estudiantes de la Biblia de Charles Taze Russell en Estados Unidos. Russell participó en redes adventistas de estudio profético, y el nombre Testigos de Jehová se adoptó en 1931. Son conocidos por su predicación pública y su doctrina no trinitaria."
  },
  "thelema": {
   "nombre": "Thelema",
@@ -1797,7 +1797,7 @@
  "evangelicalismo": {
   "nombre": "Evangelicalismo",
   "alias": [],
-  "resumen": "Familia protestante de avivamientos, iglesias y redes que subraya la conversión personal, la Biblia, la obra salvadora de Cristo y la comunicación de la fe."
+  "resumen": "Familia protestante formada en los avivamientos atlánticos del siglo XVIII, con antecedentes en el puritanismo y el pietismo y participación anglicana, morava y de otras confesiones."
  },
  "shakers": {
   "nombre": "Shakers",
@@ -1837,7 +1837,7 @@
  "kitawala": {
   "nombre": "Kitawala",
   "alias": [],
-  "resumen": "Movimiento milenarista y anticolonial de África central derivado de la Watch Tower."
+  "resumen": "Movimiento configurado en el Congo y África centro-meridional mediante la recepción de la literatura Watch Tower, reinterpretada por predicadores y comunidades africanas con trayectorias propias."
  },
  "legio-maria": {
   "nombre": "Legio Maria",
@@ -1852,7 +1852,7 @@
  "israelitas": {
   "nombre": "Israelitas del Nuevo Pacto Universal",
   "alias": [],
-  "resumen": "Movimiento peruano que une Antiguo Testamento, mesianismo andino y vida agraria."
+  "resumen": "La AEMINPU se formó en Perú en torno a Ezequiel Ataucusi Gamonal y se constituyó en 1968. Su antecedente inmediato fue la asociación de Alfredo Loje, vinculada al cabañismo chileno. Ataucusi se había formado en el adventismo del séptimo día y su movimiento reelaboró motivos del mesianismo andino."
  },
  "lefebvristas": {
   "nombre": "Tradicionalismo católico",
@@ -2087,7 +2087,7 @@
  "deismo": {
   "nombre": "Deísmo",
   "alias": [],
-  "resumen": "Familia de posiciones filosóficas que atribuyen el orden del mundo a una divinidad y someten a examen racional las pretensiones de revelación. Sus formulaciones modernas tuvieron especial desarrollo en la Europa ilustrada y en ámbitos atlánticos."
+  "resumen": "Familia de posiciones sobre Dios y la religión natural que se desarrolló en los debates británicos y europeos de los siglos XVII y XVIII sobre razón, revelación y autoridad religiosa."
  },
  "martinismo": {
   "nombre": "Martinismo",
@@ -2097,12 +2097,12 @@
  "ser-supremo": {
   "nombre": "Culto del Ser Supremo",
   "alias": [],
-  "resumen": "Culto cívico instituido por la Convención Nacional francesa en 1794. Proclamaba la existencia del Ser Supremo y la inmortalidad del alma, y tuvo su principal expresión en la fiesta del 20 de prairial del año II."
+  "resumen": "Culto cívico creado por la Convención Nacional francesa en 1794, a propuesta de Robespierre, en un marco de religión natural y moral republicana."
  },
  "positivismo": {
   "nombre": "Religión de la Humanidad",
   "alias": [],
-  "resumen": "Religión instituida por Auguste Comte que venera a la Humanidad como comunidad histórica. Desarrolló oración, sacramentos sociales y un calendario conmemorativo, con grupos y capillas en Francia, Gran Bretaña y Brasil."
+  "resumen": "Culto instituido por Auguste Comte en Francia a partir de su filosofía positiva. Honra a la Humanidad y adapta formas rituales del catolicismo, como el calendario y los sacramentos."
  },
  "yo-soy": {
   "nombre": "Actividad «Yo Soy»",
@@ -2127,7 +2127,7 @@
  "neochamanismo": {
   "nombre": "Neochamanismo",
   "alias": [],
-  "resumen": "Conjunto de prácticas modernas que reinterpretan el chamanismo en talleres, redes espirituales y movimientos neopaganos. Incluye el chamanismo esencial difundido por Michael Harner y corrientes de procedencia diversa."
+  "resumen": "Corrientes modernas surgidas en la contracultura y la espiritualidad alternativa de Europa y Norteamérica. Michael Harner popularizó una de ellas al trasladar a talleres prácticas inspiradas en distintas tradiciones indígenas. Comprende prácticas de taller y algunas corrientes neopaganas."
  },
  "celta-reconstr": {
   "nombre": "Reconstruccionismo celta",
@@ -2588,5 +2588,24 @@
   "nombre": "União do Vegetal",
   "alias": [],
   "resumen": "Religión brasileña de la ayahuasca."
+ },
+ "cabanismo": {
+  "nombre": "Cabañismo chileno",
+  "alias": [
+   "Cabañistas",
+   "Cabañismo",
+   "Israelitas cabañistas",
+   "Iglesia Evangélica de los Israelitas del Nuevo Pacto"
+  ],
+  "resumen": "Familia de iglesias sabatarias chilenas vinculadas al medio adventista, conocida por la Fiesta de las Cabañas. Se documenta su transmisión a Perú a través de la asociación de Alfredo Loje. El inicio hacia 1920 es aproximado."
+ },
+ "millerismo": {
+  "nombre": "Millerismo",
+  "alias": [
+   "Milleritas",
+   "Movimiento millerita",
+   "Avivamiento de William Miller"
+  ],
+  "resumen": "Avivamiento protestante norteamericano impulsado por William Miller y Joshua V. Himes. Su reorganización después de 1844 dio lugar a varias corrientes adventistas."
  }
 }

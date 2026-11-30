@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E17
-palabras: 795
+palabras: 857
 ficha_resumen: {"Tipo": "Sistema de ideas y prácticas, antecedente histórico de la Cienciología", "Autor": "L. Ron Hubbard", "Difusión pública": "Estados Unidos, 1950", "Publicación": "Dianetics: The Modern Science of Mental Health", "Relación": "La Cienciología se desarrolló a partir de la dianética"}
 fuentes:
   - "https://www.jstor.org/stable/j.ctt7rx0v"
@@ -17,6 +17,10 @@ fuentes:
 # Dianética
 
 La dianética es el sistema de ideas y prácticas que L. Ron Hubbard presentó en Estados Unidos en 1950 con el libro *Dianetics: The Modern Science of Mental Health*. Sus primeras asociaciones organizaron cursos y sesiones de la práctica que Hubbard llamó auditación. El proyecto precedió a la formulación de la [[cienciologia|Cienciología]] y a la constitución de sus primeras iglesias. Relitree lo sitúa como un antecedente con fecha propia. El criterio de separación es histórico: en 1950 ya había publicaciones, lectores y grupos de dianética. Las primeras estructuras eclesiales de la Cienciología llegaron después. [1-4]
+
+## Origen histórico
+
+En 1950 L. Ron Hubbard publicó su propuesta en la revista estadounidense *Astounding Science Fiction*, dirigida por John W. Campbell, y en el libro *Dianetics*. La colaboración con el editor y la respuesta de sus lectores ayudan a explicar la formación de los primeros grupos. Se trataba de un sistema presentado como práctica de mejora personal antes de su desarrollo como [[cienciologia|Cienciología]]. [5]
 
 ## El libro, la revista y los primeros grupos
 

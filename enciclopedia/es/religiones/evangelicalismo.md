@@ -1,7 +1,7 @@
 ---
 estado: completo
 fase: E20
-palabras: 10034
+palabras: 10095
 ficha_resumen: {"Orígenes modernos": "Avivamientos británicos y norteamericanos del siglo XVIII", "Rasgos": "Conversión personal, autoridad bíblica, centralidad de la cruz y actividad misionera", "Trayectorias": "Iglesias de distintas confesiones, sociedades misioneras y alianzas", "Hitos": "Gran Despertar, cooperación internacional y Lausana 1974", "Icono": "Libro abierto y voz de la predicación, motivo editorial"}
 fuentes:
   - "https://www.perlego.com/book/1614135/evangelicalism-in-modern-britain-a-history-from-the-1730s-to-the-1980s-pdf"
@@ -48,6 +48,7 @@ fuentes:
   - "https://commons.wikimedia.org/wiki/File:Dwight%20L.%20Moody%20cph.3a02057.jpg"
   - "https://commons.wikimedia.org/wiki/File:The%201910%20World%20Missionary%20Conference,%20the%20Edinburgh%20Missionary%20Conference.jpg"
   - "https://commons.wikimedia.org/wiki/File:Billy%20Graham%20bw%20photo,%20April%2011,%201966.jpg"
+  - "https://doi.org/10.1093/actrade/9780190079680.003.0001"
 ---
 
 # Evangelicalismo
@@ -55,6 +56,10 @@ fuentes:
 El evangelicalismo es una familia de movimientos protestantes que atribuyen especial importancia a la conversión personal, a la autoridad de la Biblia, al significado salvador de la muerte de Jesús y a la comunicación activa de la fe. Reúne creyentes que pertenecen a iglesias con estructuras, sacramentos y formas de culto diferentes. En algunos lugares el término identifica una corriente dentro de una confesión histórica. En otros nombra una red de congregaciones y organizaciones o se emplea como denominación más general del protestantismo. Para comprender su historia conviene observar cuándo y quién utiliza cada acepción. [1, 2, 10, 13]
 
 La trayectoria moderna se reconoce en los avivamientos del siglo XVIII en Gran Bretaña y Norteamérica y sus conexiones con reformas protestantes del continente europeo. Se prolonga en sociedades misioneras, publicaciones, escuelas, campañas de predicación y redes internacionales. Sus protagonistas discreparon sobre la predestinación, el bautismo, la acción social, los dones del Espíritu y las maneras de intervenir en política. Esas diferencias se entienden mejor cuando se identifica la iglesia, la época y el lugar concretos. [1, 3, 4, 8, 12]
+
+## Origen histórico
+
+La formación histórica pasa por varias redes protestantes: la cultura religiosa puritana, el [[pietismo]] y los [[moravos]], además de la predicación itinerante de ministros anglicanos como George Whitefield y John Wesley. Los avivamientos de la primera mitad del siglo XVIII enlazaron esas trayectorias en Gran Bretaña y Norteamérica. Fue un proceso de renovación en varias confesiones que también produjo nuevos movimientos. [45]
 
 ## Qué significa evangélico
 
@@ -477,3 +482,4 @@ La doctrina y la red se hacen visibles juntas en los medios que una iglesia se d
 42. [Procedencia visual de Retrato de Dwight L. Moody](https://commons.wikimedia.org/wiki/File:Dwight%20L.%20Moody%20cph.3a02057.jpg).
 43. [Procedencia visual de Participantes en la Conferencia Misionera Mundial de Edimburgo](https://commons.wikimedia.org/wiki/File:The%201910%20World%20Missionary%20Conference,%20the%20Edinburgh%20Missionary%20Conference.jpg).
 44. [Procedencia visual de Fotografía de Billy Graham en 1966](https://commons.wikimedia.org/wiki/File:Billy%20Graham%20bw%20photo,%20April%2011,%201966.jpg).
+45. [John G. Stackhouse Jr., Evangelicalism: A Very Short Introduction, Oxford University Press, 2022](https://doi.org/10.1093/actrade/9780190079680.003.0001).

@@ -1,0 +1,16 @@
+{
+  "id": "cabanismo",
+  "region": "sam",
+  "inicio": 1920,
+  "fin": null,
+  "tipo": "mon",
+  "importancia": 1,
+  "padres": [
+    {
+      "id": "adventismo",
+      "relacion": "derivacion"
+    }
+  ],
+  "influencias": [],
+  "icono": null
+}
