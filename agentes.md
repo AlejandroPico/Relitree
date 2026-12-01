@@ -136,6 +136,8 @@ En la versión 1.7.88 queda completa la fase E22. Las seis fichas de 22.4–22.6
 
 En la versión 1.7.89 se incorporaron los motivos propios de Hesicasmo, Viejos creyentes e Iglesias católicas orientales. Las seis fichas de 22.4–22.6 tienen icono propio en el atlas.
 
+En la versión 1.7.90 se publicaron 23.1–23.3 de E23. Fundamentos del judaísmo reúne seis artículos y se abre desde los nodos históricos del atlas. La siguiente entrega es 23.4, El Talmud y la ley oral y Los 613 preceptos y la halajá.
+
 ## Mantenimiento acumulativo de E01
 
 **Aplicación obligatoria en la misma entrega.** Quien añada una tradición a la enciclopedia o revise de manera sustancial una tradición existente, aunque el cambio se haga en un subartículo, debe revisar los seis temas comparativos de E01. Se considera sustancial un cambio que aporta información nueva, corrige una interpretación o sustituye un dato o una fuente relevante. Aplicar también el procedimiento al corregir, renombrar, fusionar o retirar una tradición si ello afecta a sus referencias en E01. Los ajustes de ortografía o presentación se benefician de una corrección directa cuando también afectan a una entrada comparativa.

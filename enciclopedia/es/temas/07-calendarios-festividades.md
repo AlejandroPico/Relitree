@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 3176
+palabras: 3256
 fuentes:
   - "https://aa.usno.navy.mil/faq/calendars"
   - "https://digitallibrary.un.org/record/4085431/files/A_AC.172_2025_L.2-EN.pdf"
@@ -159,6 +159,9 @@ fuentes:
   - "https://www.vatican.va/content/dam/wss/archive/hist_councils/ii_vatican_council/documents/vat-ii_decree_19641121_orientalium-ecclesiarum_sp.html"
   - "https://www.vatican.va/archive/aas/documents/AAS-82-1990-ocr.pdf"
   - "https://pdf.ugcc.ua/en/data/historical-decision-the-ugcc-in-ukraine-switches-to-a-new-calendar-232/"
+  - "https://www.sefaria.org/Pesach_Haggadah"
+  - "https://www.nli.org.il/en/discover/judaism/holidays/passover"
+  - "https://jewishvirtuallibrary.org/jsource/judaica/ejud_0002_0018_0_17898.html"
 ---
 
 # Calendarios y festividades del mundo
@@ -501,6 +504,16 @@ En las Iglesias de tradición [[ortodoxa|ortodoxa bizantina]], el cálculo de la
 
 Las [[uniatas|Iglesias católicas orientales]] regulan la observancia de fiestas y ayunos según su propio patrimonio y decisiones competentes. El calendario utilizado para una comunidad debe documentarse con su fecha, lugar y jurisdicción. En Ucrania, la Iglesia greco-católica ucraniana anunció que adoptaría un nuevo cómputo para las fiestas fijas desde septiembre de 2023 y mantendría el cómputo pascual que empleaba entonces. [142, 143, 144]
 
+## Pésaj y lecturas asociadas al calendario
+
+### El recuerdo de la salida
+
+[[judaismo/fundamentos/exodo|Pésaj]] comienza el 15 de nisán en el calendario hebreo. En el séder se transmite la memoria del Éxodo mediante la Hagadá, preguntas y alimentos rituales. La duración y el número de séder varían con la tradición y el lugar. [145, 146]
+
+### Rollos y festividades
+
+El [[judaismo/fundamentos/tanaj|rollo de Ester]] se proclama en Purim. Entre otras asociaciones de lectura se encuentran Rut con Shavuot, Lamentaciones con el nueve de av, Qohelet con Sucot y el Cantar con Pésaj. El alcance de cada costumbre depende del rito. [147]
+
 ## Fuentes
 
 - U.S. Naval Observatory. [Introduction to Calendars](https://aa.usno.navy.mil/faq/calendars).
@@ -659,3 +672,6 @@ Las [[uniatas|Iglesias católicas orientales]] regulan la observancia de fiestas
 142. [Concilio Vaticano II, decreto Orientalium Ecclesiarum](https://www.vatican.va/content/dam/wss/archive/hist_councils/ii_vatican_council/documents/vat-ii_decree_19641121_orientalium-ecclesiarum_sp.html).
 143. [Santa Sede, Código de Cánones de las Iglesias Orientales, edición oficial](https://www.vatican.va/archive/aas/documents/AAS-82-1990-ocr.pdf).
 144. [Iglesia greco-católica ucraniana, anuncio del cambio de calendario de 2023](https://pdf.ugcc.ua/en/data/historical-decision-the-ugcc-in-ukraine-switches-to-a-new-calendar-232/).
+145. [Hagadá de Pésaj, corpus de Sefaria](https://www.sefaria.org/Pesach_Haggadah).
+146. [Biblioteca Nacional de Israel, Pésaj](https://www.nli.org.il/en/discover/judaism/holidays/passover).
+147. [Encyclopaedia Judaica, los cinco rollos y su lectura festiva](https://jewishvirtuallibrary.org/jsource/judaica/ejud_0002_0018_0_17898.html).

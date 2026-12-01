@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 3491
+palabras: 3565
 fuentes:
   - "https://github.com/AlejandroPico/Relitree/blob/main/agentes.md"
   - "https://plato.stanford.edu/entries/concept-religion/"
@@ -180,6 +180,11 @@ fuentes:
   - "https://www.vatican.va/archive/aas/documents/AAS-82-1990-ocr.pdf"
   - "https://www.tandfonline.com/doi/full/10.1080/14742250701841699"
   - "https://www.cambridge.org/core/journals/journal-of-ecclesiastical-history/article/abs/clerical-outsiders-the-edinoverie-priesthood-in-imperial-russia-18001917/5468281FF90412D255E876DC976F1157"
+  - "https://jps.org/resources/tanakh-customer-guide/"
+  - "https://jewishvirtuallibrary.org/jsource/judaica/ejud_0002_0018_0_17898.html"
+  - "https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/torah-reading"
+  - "https://www.sefaria.org/Mishneh_Torah%2C_Prayer_and_the_Priestly_Blessing.13?lang=en"
+  - "https://www.sefaria.org/topics/Haftarah"
 ---
 
 # Glosario general
@@ -646,6 +651,16 @@ Una Iglesia autocéfala gobierna su propia jerarquía. Una eparquía es la circu
 
 Una [[uniatas|Iglesia sui iuris]] reúne a fieles bajo una jerarquía reconocida según el derecho católico. El [[hesicasmo|hesicasmo]] reúne tradiciones de quietud, vigilancia y oración de Jesús. La edinoverie permite observar el rito antiguo ruso dentro de la Iglesia ortodoxa rusa. Otras comunidades del mismo patrimonio pertenecen a las jurisdicciones independientes de los [[viejos-creyentes|viejos creyentes]]. [154, 155, 156]
 
+## Vocabulario de lectura judía
+
+### Neviím, Ketuvim y meguilot
+
+En el [[judaismo/fundamentos/tanaj|Tanaj]], Neviím significa Profetas y Ketuvim, Escritos. Meguilot designa rollos, y en este contexto al grupo que reúne Cantar de los Cantares, Rut, Lamentaciones, Qohelet y Ester. [157, 158]
+
+### Séfer Torá, parashá y haftará
+
+Séfer Torá es un rollo del Pentateuco empleado en la lectura litúrgica. Parashá designa una sección de la [[judaismo/fundamentos/tora|Torá]]. La haftará se toma de los Profetas y se lee en relación con una porción de la Torá, una fiesta u otra ocasión según el rito. [159, 160, 161]
+
 ## Fuentes
 
 - Relitree. [Guía para agentes y colaboradores](https://github.com/AlejandroPico/Relitree/blob/main/agentes.md).
@@ -825,3 +840,8 @@ Una [[uniatas|Iglesia sui iuris]] reúne a fieles bajo una jerarquía reconocida
 154. [Santa Sede, Código de Cánones de las Iglesias Orientales, edición oficial](https://www.vatican.va/archive/aas/documents/AAS-82-1990-ocr.pdf).
 155. [Kallistos Ware, The Hesychast Method of Prayer, its Anthropological and Symbolic Significance](https://www.tandfonline.com/doi/full/10.1080/14742250701841699).
 156. [Clerical Outsiders, The Edinoverie Priesthood in Imperial Russia, 1800–1917](https://www.cambridge.org/core/journals/journal-of-ecclesiastical-history/article/abs/clerical-outsiders-the-edinoverie-priesthood-in-imperial-russia-18001917/5468281FF90412D255E876DC976F1157).
+157. [Jewish Publication Society, guía del Tanaj](https://jps.org/resources/tanakh-customer-guide/).
+158. [Encyclopaedia Judaica, los cinco rollos y su lectura festiva](https://jewishvirtuallibrary.org/jsource/judaica/ejud_0002_0018_0_17898.html).
+159. [Encyclopaedia Judaica, lectura de la Torá](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/torah-reading).
+160. [Maimónides, Mishné Torá, reglas de lectura en Oración y bendición sacerdotal 13](https://www.sefaria.org/Mishneh_Torah%2C_Prayer_and_the_Priestly_Blessing.13?lang=en).
+161. [Sefaria, fuentes sobre la haftará](https://www.sefaria.org/topics/Haftarah).

@@ -428,18 +428,20 @@ Estado editorial. Completos 12 de 12 artículos en las entregas 11.0–11.6. La 
 
 ## Fase E23 · Judaísmo · Fundamentos
 
-- Judaísmo (artículo principal, por épocas)
-- Abraham, Isaac y Jacob: los patriarcas
-- Moisés y el Éxodo
-- La Torá
-- El Tanaj: Profetas y Escritos
-- El Talmud y la ley oral
-- Los 613 preceptos y la halajá
-- El Templo de Jerusalén
-- Los profetas de Israel
-- Festividades y calendario judío
-- Sinagoga, rabinos y vida comunitaria
-- Simbología judía
+**Estado.** Publicadas 23.1–23.3 en la versión 1.7.90. Seis de doce artículos.
+
+- [x] 23.1 · [Judaísmo por épocas](es/religiones/judaismo/fundamentos/panorama.md). 5.028 palabras de cuerpo y 10 figuras acreditadas.
+- [x] 23.1 · [Abraham, Isaac y Jacob](es/religiones/judaismo/fundamentos/patriarcas.md). 5.046 palabras de cuerpo y 11 figuras acreditadas.
+- [x] 23.2 · [Moisés y el Éxodo](es/religiones/judaismo/fundamentos/exodo.md). 5.052 palabras de cuerpo y 11 figuras acreditadas.
+- [x] 23.2 · [La Torá](es/religiones/judaismo/fundamentos/tora.md). 5.063 palabras de cuerpo y 11 figuras acreditadas.
+- [x] 23.3 · [El Tanaj: Profetas y Escritos](es/religiones/judaismo/fundamentos/tanaj.md). 5.059 palabras de cuerpo y 11 figuras acreditadas.
+- [x] 23.3 · [Los profetas de Israel](es/religiones/judaismo/fundamentos/profetas.md). 5.033 palabras de cuerpo y 11 figuras acreditadas.
+- [ ] 23.4 · El Talmud y la ley oral
+- [ ] 23.4 · Los 613 preceptos y la halajá
+- [ ] 23.5 · El Templo de Jerusalén
+- [ ] 23.5 · Sinagoga, rabinos y vida comunitaria
+- [ ] 23.6 · Festividades y calendario judío
+- [ ] 23.6 · Simbología judía
 
 ## Fase E24 · Judaísmo · Historia
 

@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 3304
+palabras: 3390
 fuentes:
   - "https://resources.metmuseum.org/resources/metpublications/pdf/The_Art_of_South_and_Southeast_Asia_A_Resource_for_Educators.pdf"
   - "https://github.com/AlejandroPico/Relitree/blob/main/agentes.md"
@@ -148,6 +148,9 @@ fuentes:
   - "https://ar.culture.ru/en/subject/lestovka"
   - "https://www.vatican.va/content/dam/wss/archive/hist_councils/ii_vatican_council/documents/vat-ii_decree_19641121_orientalium-ecclesiarum_sp.html"
   - "https://www.vatican.va/archive/aas/documents/AAS-82-1990-ocr.pdf"
+  - "https://www.cambridge.org/core/books/cambridge-guide-to-jewish-history-religion-and-culture/438BC591B4C19E60BFFC11D70B1F311E/listing"
+  - "https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/torah-reading"
+  - "https://www.sefaria.org/Mishneh_Torah%2C_Prayer_and_the_Priestly_Blessing.13?lang=en"
 ---
 
 # Simbología religiosa comparada
@@ -484,6 +487,16 @@ La [[ortodoxa|ortodoxia bizantina]] emplea una variedad de cruces e iconos. La c
 
 Los símbolos y los elementos del altar de las [[uniatas|Iglesias católicas orientales]] varían por tradición y sede. Un iconostasio bizantino y una cruz armenia pueden observarse dentro de una misma comunión papal y pertenecen a patrimonios de origen distinto. El evangeliario abierto bajo un arco representa en el atlas la proclamación litúrgica de la Escritura en las distintas Iglesias orientales católicas. [132, 133]
 
+## Objetos de lectura y memoria del santuario
+
+### Menorá y representación
+
+El relieve del arco de Tito documenta una representación romana de la menorá del templo de Jerusalén. El mosaico judío de Bet Alfa conserva motivos del santuario en una sinagoga posterior. La iconografía se compara con su fecha, su soporte y su comunidad de uso. La [[judaismo/fundamentos/panorama|panorámica del judaísmo]] incluye ambas piezas. [134]
+
+### El rollo como objeto de culto
+
+El [[judaismo/fundamentos/tora|séfer Torá]] puede llevar una cubierta o una caja rígida según la tradición regional. La escritura, los soportes del rollo y el puntero participan en el modo de preparar y proclamar el texto. [135, 136]
+
 ## Fuentes
 
 - The Metropolitan Museum of Art. [The Art of South and Southeast Asia: A Resource for Educators](https://resources.metmuseum.org/resources/metpublications/pdf/The_Art_of_South_and_Southeast_Asia_A_Resource_for_Educators.pdf). Apartados de iconografía budista.
@@ -632,3 +645,6 @@ Los símbolos y los elementos del altar de las [[uniatas|Iglesias católicas ori
 131. [Museo Ruso de Etnografía, lestovka de la segunda mitad del siglo XIX](https://ar.culture.ru/en/subject/lestovka).
 132. [Concilio Vaticano II, decreto Orientalium Ecclesiarum](https://www.vatican.va/content/dam/wss/archive/hist_councils/ii_vatican_council/documents/vat-ii_decree_19641121_orientalium-ecclesiarum_sp.html).
 133. [Santa Sede, Código de Cánones de las Iglesias Orientales, edición oficial](https://www.vatican.va/archive/aas/documents/AAS-82-1990-ocr.pdf).
+134. [Cambridge University Press, The Cambridge Guide to Jewish History, Religion, and Culture](https://www.cambridge.org/core/books/cambridge-guide-to-jewish-history-religion-and-culture/438BC591B4C19E60BFFC11D70B1F311E/listing).
+135. [Encyclopaedia Judaica, lectura de la Torá](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/torah-reading).
+136. [Maimónides, Mishné Torá, reglas de lectura en Oración y bendición sacerdotal 13](https://www.sefaria.org/Mishneh_Torah%2C_Prayer_and_the_Priestly_Blessing.13?lang=en).

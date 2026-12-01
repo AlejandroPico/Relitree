@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 3699
+palabras: 3785
 fuentes:
   - "https://ich.unesco.org/en/RL/vedic-chanting-00062"
   - "https://suttacentral.net/about"
@@ -178,6 +178,11 @@ fuentes:
   - "https://academic.oup.com/edited-volume/57515/chapter-abstract/467900060"
   - "https://theoldbelievers.com/old-believer-work/history-of-old-believer-literature/"
   - "https://cnewa.org/eastern-christian-churches/the-catholic-eastern-churches/"
+  - "https://jps.org/resources/tanakh-customer-guide/"
+  - "https://jps.org/books/torah/"
+  - "https://www.deadseascrolls.org.il/learn-about-the-scrolls/languages-and-scripts"
+  - "https://aleppocodex.org/links/10.html"
+  - "https://pubmed.ncbi.nlm.nih.gov/27679821/"
 ---
 
 # Textos sagrados del mundo comparados
@@ -548,6 +553,16 @@ El Evangelio de Ostromir, copiado en el siglo XI, testimonia la lectura litúrgi
 
 La Filocalia de 1782 reúne textos sobre vigilancia y oración de la tradición del [[hesicasmo|hesicasmo]]. Los [[viejos-creyentes|viejos creyentes]] conservaron redacciones litúrgicas anteriores a las reformas de Nikon y reunieron testimonios en las Respuestas pomorianas. En las [[uniatas|Iglesias católicas orientales]], la tradición siríaca oriental transmite la anáfora de Addai y Mari, mientras las Iglesias bizantinas usan principalmente la liturgia de san Juan Crisóstomo. [159, 160, 161]
 
+## Torá, Tanaj y transmisión masorética
+
+### Del Pentateuco al Tanaj
+
+La [[judaismo/fundamentos/tora|Torá]] escrita reúne cinco libros y da nombre también a un horizonte de enseñanza más amplio. En el [[judaismo/fundamentos/tanaj|Tanaj]], Neviím y Ketuvim siguen a la Torá. Los veinticuatro libros del cómputo judío se agrupan de manera diferente de la empleada por otros cánones. [162, 163]
+
+### Rollo y códice
+
+El rollo sinagogal y el códice masorético responden a modos de uso diferentes. Los manuscritos del mar Muerto permiten comparar formas textuales anteriores a los códices de Alepo y Leningrado. El testimonio de [[judaismo/fundamentos/tora|En Guedi]] conserva parte de una versión de Levítico. [164, 165, 166]
+
 ## Fuentes
 
 - UNESCO. [Tradition of Vedic chanting](https://ich.unesco.org/en/RL/vedic-chanting-00062).
@@ -725,3 +740,8 @@ La Filocalia de 1782 reúne textos sobre vigilancia y oración de la tradición 
 159. [Oxford Handbook, St. Nikodimos of the Holy Mountain, St. Makarios of Corinth, and the Philokalia](https://academic.oup.com/edited-volume/57515/chapter-abstract/467900060).
 160. [The Old Believers, historia de la literatura de los viejos creyentes](https://theoldbelievers.com/old-believer-work/history-of-old-believer-literature/).
 161. [Ronald Roberson, The Catholic Eastern Churches, Catholic Near East Welfare Association](https://cnewa.org/eastern-christian-churches/the-catholic-eastern-churches/).
+162. [Jewish Publication Society, guía del Tanaj](https://jps.org/resources/tanakh-customer-guide/).
+163. [Jewish Publication Society, edición de los cinco libros](https://jps.org/books/torah/).
+164. [Autoridad de Antigüedades de Israel, lenguas y escrituras de los rollos del mar Muerto](https://www.deadseascrolls.org.il/learn-about-the-scrolls/languages-and-scripts).
+165. [Códice de Alepo, Aharón ben Asher y la transmisión masorética](https://aleppocodex.org/links/10.html).
+166. [William Brent Seales y otros, lectura virtual del rollo de En Guedi, Science Advances](https://pubmed.ncbi.nlm.nih.gov/27679821/).

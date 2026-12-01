@@ -477,3 +477,7 @@ Hay una consecuencia para la representación cartográfica del movimiento. El lu
 31. [Procedencia visual de Panorama del valle en Huaycán de Cieneguilla](https://commons.wikimedia.org/wiki/File:Huaycan_de_Cieneguilla_vista_del_mirador.jpg).
 32. [Procedencia visual de Desembocadura del río Yavarí en la Amazonía](https://commons.wikimedia.org/wiki/File:Desembocadura_del_r%C3%ADo_Yavar%C3%AD.jpg).
 33. [Lucía Eufemia Meneses Lucumí, «Tras la tierra prometida en la Amazonia», Boletín Cultural y Bibliográfico 49 (89), 2015, pp. 86–102](https://publicaciones.banrepcultural.org/index.php/boletin_cultural/article/download/7529/7907/15387).
+
+## Fundamentos del judaísmo
+
+Los [[judaismo/fundamentos/patriarcas|relatos de los patriarcas]] forman parte de la memoria bíblica de los orígenes. La [[judaismo/fundamentos/panorama|panorámica del judaísmo]] sitúa los reinos de Israel y Judá y explica el alcance de las inscripciones y la arqueología.

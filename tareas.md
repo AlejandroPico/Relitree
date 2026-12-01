@@ -4,6 +4,14 @@ El registro de entregas recoge el trabajo incorporado. Las fases pendientes deta
 
 ## Registro de entregas
 
+- [x] Relitree 1.7.90. Publicadas las entregas 23.1–23.3. Creado el índice de Fundamentos del judaísmo, con accesos desde cuatro nodos históricos. Revisados los seis temas de E01.
+  - 23.1 · [Judaísmo por épocas](enciclopedia/es/religiones/judaismo/fundamentos/panorama.md). 5.028 palabras de cuerpo y 10 figuras acreditadas.
+  - 23.1 · [Abraham, Isaac y Jacob](enciclopedia/es/religiones/judaismo/fundamentos/patriarcas.md). 5.046 palabras de cuerpo y 11 figuras acreditadas.
+  - 23.2 · [Moisés y el Éxodo](enciclopedia/es/religiones/judaismo/fundamentos/exodo.md). 5.052 palabras de cuerpo y 11 figuras acreditadas.
+  - 23.2 · [La Torá](enciclopedia/es/religiones/judaismo/fundamentos/tora.md). 5.063 palabras de cuerpo y 11 figuras acreditadas.
+  - 23.3 · [El Tanaj: Profetas y Escritos](enciclopedia/es/religiones/judaismo/fundamentos/tanaj.md). 5.059 palabras de cuerpo y 11 figuras acreditadas.
+  - 23.3 · [Los profetas de Israel](enciclopedia/es/religiones/judaismo/fundamentos/profetas.md). 5.033 palabras de cuerpo y 11 figuras acreditadas.
+
 - [x] Relitree 1.7.89. Añadidos tres iconos propios en el cierre de E22: cordón de oración de Hesicasmo, lestovka de Viejos creyentes y evangeliario de las Iglesias católicas orientales. Las tres fichas explican su procedencia y se revisó el tema de simbología de E01.
 
 - [x] Relitree 1.7.88. Fase E22 completa en la versión 1.7.88. Revisión de los seis temas de E01, vínculos de origen y símbolos. Se registra la precisión del cisma de los viejos creyentes desde la Iglesia ortodoxa rusa.

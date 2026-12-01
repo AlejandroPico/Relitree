@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 3390
+palabras: 3453
 fuentes:
   - "https://www.pewresearch.org/religion/2025/06/09/how-the-global-religious-landscape-changed-from-2010-to-2020/"
   - "https://www.pewresearch.org/religion/feature/religious-composition-by-country-2010-2020/"
@@ -181,6 +181,7 @@ fuentes:
   - "https://cnewa.org/eastern-christian-churches/the-catholic-eastern-churches/"
   - "https://international.ucla.edu/nhlrc/article/166943"
   - "https://christusliberat.org/journal/wp-content/uploads/2018/08/Modern-Orthodox-Thinkers_-From-the-Philoka-Andrew-Louth.pdf"
+  - "https://www.pewresearch.org/religion/2025/06/09/jewish-population-change/"
 ---
 
 # Mapa religioso actual: demografía y tendencias
@@ -533,6 +534,12 @@ Las jurisdicciones de la [[ortodoxa-serbia|Iglesia ortodoxa serbia]] se extiende
 
 Las 23 [[uniatas|Iglesias católicas orientales]] tienen estructuras diferenciadas también en la diáspora. Los [[viejos-creyentes|viejos creyentes]] cuentan con comunidades en Rusia, territorios del Báltico y el Danubio y América del Norte, entre otros lugares. El [[hesicasmo|hesicasmo]] se observa a través de sus centros monásticos y su difusión en parroquias y comunidades. Su extensión no se mide por un censo confesional propio. [160, 161, 162]
 
+## Población judía y definiciones de pertenencia
+
+### Población mundial y cobertura de las fuentes
+
+Pew Research Center estimó cerca de quince millones de personas judías en todo el mundo en 2020 con el método de su estudio sobre religiones. Para Estados Unidos calculó unos 5,7 millones que se identificaban religiosamente como judíos. Una encuesta estadounidense del mismo año con definiciones más amplias obtuvo otra estimación. La [[judaismo/fundamentos/panorama|panorámica]] explica por qué las medidas no son directamente intercambiables. [163]
+
 ## Fuentes
 
 - Conrad Hackett y colaboradores. [How the Global Religious Landscape Changed From 2010 to 2020](https://www.pewresearch.org/religion/2025/06/09/how-the-global-religious-landscape-changed-from-2010-to-2020/). Pew Research Center, 2025.
@@ -713,3 +720,4 @@ Las 23 [[uniatas|Iglesias católicas orientales]] tienen estructuras diferenciad
 160. [Ronald Roberson, The Catholic Eastern Churches, Catholic Near East Welfare Association](https://cnewa.org/eastern-christian-churches/the-catholic-eastern-churches/).
 161. [Universidad de California en Los Ángeles, Russian Old Believers in the USA](https://international.ucla.edu/nhlrc/article/166943).
 162. [Andrew Louth, Modern Orthodox Thinkers, From the Philokalia to the Present Day](https://christusliberat.org/journal/wp-content/uploads/2018/08/Modern-Orthodox-Thinkers_-From-the-Philoka-Andrew-Louth.pdf).
+163. [Pew Research Center, evolución de la población judía mundial entre 2010 y 2020](https://www.pewresearch.org/religion/2025/06/09/jewish-population-change/).

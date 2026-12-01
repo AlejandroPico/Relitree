@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 3391
+palabras: 3482
 fuentes:
   - "https://www.press.jhu.edu/books/title/1644/genealogies-religion"
   - "https://plato.stanford.edu/entries/concept-religion/"
@@ -207,6 +207,11 @@ fuentes:
   - "https://www.encyclopediaofukraine.com/display.asp?AddButton=pages%5CU%5CZ%5CUzhhorodUnionof1646.htm"
   - "https://www.cambridge.org/core/books/abs/cambridge-history-of-christianity/rise-of-hesychasm/3B4E920029EBD0F92FA27C94216F03A8"
   - "https://old.mospat.ru/ru/komissiya-po-delam-staroobryadnyh-prihodov/dokumenty/deyanie-osvyashhennogo-pomestnogo-sobora-russkojj-pravoslavnojj-cerkvi-ob-otmene-klyatv-na-starye-obryady-i-na-priderzhivayushhikhsya-ikh-2-6-1971/"
+  - "https://academic.oup.com/edited-volume/62249/chapter-abstract/551378412"
+  - "https://english.tau.ac.il/news/exodus_history_and_myth"
+  - "https://www.jstor.org/stable/10.5325/j.ctv1bxgxxt"
+  - "https://openmedia.yale.edu/projects/iphone/departments/rlst/rlst145/transcript06.html"
+  - "https://academic.oup.com/book/25797"
 ---
 
 # Historia del estudio de las religiones
@@ -567,6 +572,16 @@ El año 1054 sitúa un intercambio de condenas en la historia de la separación 
 
 Brest en 1596 y Uzhhorod en 1646 pertenecen a historias distintas de las [[uniatas|Iglesias católicas orientales]]. La controversia del [[hesicasmo|hesicasmo]] se estudia cotejando escritos teológicos y decisiones sinodales. Para los [[viejos-creyentes|viejos creyentes]], la reforma moscovita se documenta con ediciones litúrgicas, testimonios de quienes la resistieron y decisiones conciliares posteriores. [182, 183, 184, 185]
 
+## Estudios del judaísmo y cronologías de las fuentes
+
+### Alcance de la arqueología y la comparación
+
+Las fuentes egipcias documentan intercambios con el Levante y la mención temprana de Israel en la estela de Merenptah. El vínculo de esos testimonios con el grupo descrito en [[judaismo/fundamentos/exodo|el Éxodo]] se discute en investigaciones arqueológicas y literarias. Los relatos de [[judaismo/fundamentos/patriarcas|los patriarcas]] requieren distinguir época narrada y composición. [186, 187, 188, 189]
+
+### La profecía como intermediación
+
+Martti Nissinen compara fuentes del Oriente Próximo y de la Biblia para estudiar la intermediación profética. En [[judaismo/fundamentos/profetas|los profetas de Israel]], las cartas antiguas y las colecciones bíblicas conservan indicios distintos sobre el destinatario, la autoridad y el uso de un mensaje. [190]
+
 ## Fuentes
 
 - Talal Asad. [Genealogies of Religion](https://www.press.jhu.edu/books/title/1644/genealogies-religion). Johns Hopkins University Press, 1993.
@@ -773,3 +788,8 @@ Brest en 1596 y Uzhhorod en 1646 pertenecen a historias distintas de las [[uniat
 183. [Canadian Institute of Ukrainian Studies, Unión de Uzhhorod de 1646](https://www.encyclopediaofukraine.com/display.asp?AddButton=pages%5CU%5CZ%5CUzhhorodUnionof1646.htm).
 184. [Kallistos Ware, The Rise of Hesychasm, Cambridge History of Christianity](https://www.cambridge.org/core/books/abs/cambridge-history-of-christianity/rise-of-hesychasm/3B4E920029EBD0F92FA27C94216F03A8).
 185. [Iglesia ortodoxa rusa, decisión del concilio de 1971 sobre el rito antiguo](https://old.mospat.ru/ru/komissiya-po-delam-staroobryadnyh-prihodov/dokumenty/deyanie-osvyashhennogo-pomestnogo-sobora-russkojj-pravoslavnojj-cerkvi-ob-otmene-klyatv-na-starye-obryady-i-na-priderzhivayushhikhsya-ikh-2-6-1971/).
+186. [Oxford Research Encyclopedia of Religion, History of Ancient Israel](https://academic.oup.com/edited-volume/62249/chapter-abstract/551378412).
+187. [Universidad de Tel Aviv, The Exodus: History and Myth](https://english.tau.ac.il/news/exodus_history_and_myth).
+188. [Did I Not Bring Israel Out of Egypt?, estudios bíblicos, arqueológicos y egiptológicos](https://www.jstor.org/stable/10.5325/j.ctv1bxgxxt).
+189. [Christine Hayes, análisis de los relatos de los patriarcas, Yale](https://openmedia.yale.edu/projects/iphone/departments/rlst/rlst145/transcript06.html).
+190. [Martti Nissinen, Ancient Prophecy: Near Eastern, Biblical, and Greek Perspectives](https://academic.oup.com/book/25797).
