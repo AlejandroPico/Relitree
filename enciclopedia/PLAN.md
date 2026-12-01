@@ -428,7 +428,7 @@ Estado editorial. Completos 12 de 12 artículos en las entregas 11.0–11.6. La 
 
 ## Fase E23 · Judaísmo · Fundamentos
 
-**Estado.** Publicadas 23.1–23.3 en la versión 1.7.90. Seis de doce artículos.
+**Estado.** Fase completa en la versión 1.7.91. Publicadas las entregas 23.1–23.6 con doce artículos.
 
 - [x] 23.1 · [Judaísmo por épocas](es/religiones/judaismo/fundamentos/panorama.md). 5.028 palabras de cuerpo y 10 figuras acreditadas.
 - [x] 23.1 · [Abraham, Isaac y Jacob](es/religiones/judaismo/fundamentos/patriarcas.md). 5.046 palabras de cuerpo y 11 figuras acreditadas.
@@ -436,12 +436,12 @@ Estado editorial. Completos 12 de 12 artículos en las entregas 11.0–11.6. La 
 - [x] 23.2 · [La Torá](es/religiones/judaismo/fundamentos/tora.md). 5.063 palabras de cuerpo y 11 figuras acreditadas.
 - [x] 23.3 · [El Tanaj: Profetas y Escritos](es/religiones/judaismo/fundamentos/tanaj.md). 5.059 palabras de cuerpo y 11 figuras acreditadas.
 - [x] 23.3 · [Los profetas de Israel](es/religiones/judaismo/fundamentos/profetas.md). 5.033 palabras de cuerpo y 11 figuras acreditadas.
-- [ ] 23.4 · El Talmud y la ley oral
-- [ ] 23.4 · Los 613 preceptos y la halajá
-- [ ] 23.5 · El Templo de Jerusalén
-- [ ] 23.5 · Sinagoga, rabinos y vida comunitaria
-- [ ] 23.6 · Festividades y calendario judío
-- [ ] 23.6 · Simbología judía
+- [x] 23.4 · [El Talmud y la ley oral](es/religiones/judaismo/fundamentos/talmud.md). 5.018 palabras de cuerpo y 10 figuras acreditadas.
+- [x] 23.4 · [Los 613 preceptos y la halajá](es/religiones/judaismo/fundamentos/halaja.md). 5.007 palabras de cuerpo y 10 figuras acreditadas.
+- [x] 23.5 · [El Templo de Jerusalén](es/religiones/judaismo/fundamentos/templo.md). 5.039 palabras de cuerpo y 11 figuras acreditadas.
+- [x] 23.5 · [Sinagoga, rabinos y vida comunitaria](es/religiones/judaismo/fundamentos/sinagoga.md). 5.010 palabras de cuerpo y 12 figuras acreditadas.
+- [x] 23.6 · [Festividades y calendario judío](es/religiones/judaismo/fundamentos/festividades.md). 5.008 palabras de cuerpo y 11 figuras acreditadas.
+- [x] 23.6 · [Simbología judía](es/religiones/judaismo/fundamentos/simbologia.md). 5.015 palabras de cuerpo y 13 figuras acreditadas.
 
 ## Fase E24 · Judaísmo · Historia
 

@@ -2,7 +2,7 @@
 estado: completo
 fase: E23
 orden: 1
-palabras: 5028
+palabras: 5019
 ficha_resumen: {"Alcance": "Historia y prácticas judías desde el antiguo Israel hasta la actualidad", "Textos en la panorámica": "Tanaj, literatura rabínica y tradiciones de comentario", "Centros históricos": "Jerusalén, Babilonia y sucesivos centros de la diáspora", "En el atlas": "Israel antiguo, época del Segundo Templo y judaísmo rabínico"}
 fuentes:
   - "https://academic.oup.com/edited-volume/62249/chapter-abstract/551378412"
@@ -232,7 +232,7 @@ Los alimentos se sitúan en relaciones de práctica, estudio y convivencia. La *
 
 Los [[judaismo/fundamentos/patriarcas|relatos de Abraham, Isaac y Jacob]] presentan genealogías y promesas en el Génesis. Su función histórica como memoria de origen se estudia junto a la distancia entre el tiempo narrado y la transmisión del libro. La figura de Moisés enlaza el relato de liberación, el Sinaí y el viaje que sigue. El estudio de [[judaismo/fundamentos/exodo|Moisés y el Éxodo]] trata también la celebración de Pésaj y la forma en que la salida de Egipto se actualiza al contarla. La [[judaismo/fundamentos/tora|Torá]] reúne esos relatos y otras partes de la instrucción y ha circulado como texto, lectura, comentario y norma. [4, 5, 11, 13]
 
-El [[judaismo/fundamentos/tanaj|Tanaj]] ordena los libros en Torá, Profetas y Escritos. La pluralidad de géneros se aprecia al pasar de un relato sobre un rey a un poema, una colección de proverbios o una novela de diáspora. La ficha de [[judaismo/fundamentos/profetas|los profetas de Israel]] sigue a figuras vinculadas a crisis de su tiempo, a relatos de vocación y a tradiciones de interpretación posterior. En las siguientes entregas de fundamentos, el Talmud, la halajá, el Templo, la sinagoga y las fiestas permitirán volver sobre las prácticas de la panorámica a través de los textos e instituciones que les dieron forma. [2, 4, 5, 11]
+El [[judaismo/fundamentos/tanaj|Tanaj]] ordena los libros en Torá, Profetas y Escritos. La pluralidad de géneros se aprecia al pasar de un relato sobre un rey a un poema, una colección de proverbios o una novela de diáspora. La ficha de [[judaismo/fundamentos/profetas|los profetas de Israel]] sigue a figuras vinculadas a crisis de su tiempo, a relatos de vocación y a tradiciones de interpretación posterior. El [[judaismo/fundamentos/talmud|Talmud]], la [[judaismo/fundamentos/halaja|halajá]], el [[judaismo/fundamentos/templo|Templo]], la [[judaismo/fundamentos/sinagoga|sinagoga]], las [[judaismo/fundamentos/festividades|fiestas]] y la [[judaismo/fundamentos/simbologia|simbología]] permiten seguir esas prácticas en los artículos dedicados a sus textos, instituciones y objetos. [2, 4, 5, 11]
 
 ## Leer juntas las fuentes históricas y religiosas
 

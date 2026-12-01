@@ -136,7 +136,7 @@ En la versión 1.7.88 queda completa la fase E22. Las seis fichas de 22.4–22.6
 
 En la versión 1.7.89 se incorporaron los motivos propios de Hesicasmo, Viejos creyentes e Iglesias católicas orientales. Las seis fichas de 22.4–22.6 tienen icono propio en el atlas.
 
-En la versión 1.7.90 se publicaron 23.1–23.3 de E23. Fundamentos del judaísmo reúne seis artículos y se abre desde los nodos históricos del atlas. La siguiente entrega es 23.4, El Talmud y la ley oral y Los 613 preceptos y la halajá.
+La fase E23 se completó en la versión 1.7.91. Los doce artículos de Fundamentos del judaísmo se abren desde los nodos históricos del atlas. La siguiente fase es E24, Judaísmo · Historia.
 
 ## Mantenimiento acumulativo de E01
 

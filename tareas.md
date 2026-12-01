@@ -4,6 +4,14 @@ El registro de entregas recoge el trabajo incorporado. Las fases pendientes deta
 
 ## Registro de entregas
 
+- [x] Relitree 1.7.91. Publicadas 23.4–23.6 y cerrada E23. Seis artículos nuevos, rutas de lectura actualizadas y seis temas de E01 ampliados.
+  - 23.4 · [El Talmud y la ley oral](enciclopedia/es/religiones/judaismo/fundamentos/talmud.md). 5.018 palabras de cuerpo y 10 figuras acreditadas.
+  - 23.4 · [Los 613 preceptos y la halajá](enciclopedia/es/religiones/judaismo/fundamentos/halaja.md). 5.007 palabras de cuerpo y 10 figuras acreditadas.
+  - 23.5 · [El Templo de Jerusalén](enciclopedia/es/religiones/judaismo/fundamentos/templo.md). 5.039 palabras de cuerpo y 11 figuras acreditadas.
+  - 23.5 · [Sinagoga, rabinos y vida comunitaria](enciclopedia/es/religiones/judaismo/fundamentos/sinagoga.md). 5.010 palabras de cuerpo y 12 figuras acreditadas.
+  - 23.6 · [Festividades y calendario judío](enciclopedia/es/religiones/judaismo/fundamentos/festividades.md). 5.008 palabras de cuerpo y 11 figuras acreditadas.
+  - 23.6 · [Simbología judía](enciclopedia/es/religiones/judaismo/fundamentos/simbologia.md). 5.015 palabras de cuerpo y 13 figuras acreditadas.
+
 - [x] Relitree 1.7.90. Publicadas las entregas 23.1–23.3. Creado el índice de Fundamentos del judaísmo, con accesos desde cuatro nodos históricos. Revisados los seis temas de E01.
   - 23.1 · [Judaísmo por épocas](enciclopedia/es/religiones/judaismo/fundamentos/panorama.md). 5.028 palabras de cuerpo y 10 figuras acreditadas.
   - 23.1 · [Abraham, Isaac y Jacob](enciclopedia/es/religiones/judaismo/fundamentos/patriarcas.md). 5.046 palabras de cuerpo y 11 figuras acreditadas.

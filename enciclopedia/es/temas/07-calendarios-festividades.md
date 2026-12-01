@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 3256
+palabras: 3328
 fuentes:
   - "https://aa.usno.navy.mil/faq/calendars"
   - "https://digitallibrary.un.org/record/4085431/files/A_AC.172_2025_L.2-EN.pdf"
@@ -162,6 +162,11 @@ fuentes:
   - "https://www.sefaria.org/Pesach_Haggadah"
   - "https://www.nli.org.il/en/discover/judaism/holidays/passover"
   - "https://jewishvirtuallibrary.org/jsource/judaica/ejud_0002_0018_0_17898.html"
+  - "https://aa.usno.navy.mil/faq/jewish"
+  - "https://academic.oup.com/book/26077"
+  - "https://www.nli.org.il/en/discover/judaism/holidays"
+  - "https://www.metmuseum.org/es/perspectives/tradition-and-celebration-across-the-jewish-calendar"
+  - "https://www.metmuseum.org/art/collection/search/701115"
 ---
 
 # Calendarios y festividades del mundo
@@ -514,6 +519,16 @@ Las [[uniatas|Iglesias católicas orientales]] regulan la observancia de fiestas
 
 El [[judaismo/fundamentos/tanaj|rollo de Ester]] se proclama en Purim. Entre otras asociaciones de lectura se encuentran Rut con Shavuot, Lamentaciones con el nueve de av, Qohelet con Sucot y el Cantar con Pésaj. El alcance de cada costumbre depende del rito. [147]
 
+## Cómputo lunisolar y ciclo de fiestas
+
+### Intercalación y comienzo del día
+
+El [[judaismo/fundamentos/festividades|calendario judío]] reúne meses de 29 o 30 días e introduce un mes adicional siete veces en ciclos de diecinueve años. El atardecer local determina cómo se ubica el comienzo de las celebraciones en una agenda civil. [148, 149]
+
+### Tisré y los recorridos de primavera
+
+En tisré se suceden Rosh Hashaná, Yom Kipur y Sucot. Entre Pésaj y Shavuot transcurre la cuenta del ómer. Calendarios y objetos de la cuenta documentan maneras de ordenar y hacer visible el intervalo. [150, 151, 152]
+
 ## Fuentes
 
 - U.S. Naval Observatory. [Introduction to Calendars](https://aa.usno.navy.mil/faq/calendars).
@@ -675,3 +690,8 @@ El [[judaismo/fundamentos/tanaj|rollo de Ester]] se proclama en Purim. Entre otr
 145. [Hagadá de Pésaj, corpus de Sefaria](https://www.sefaria.org/Pesach_Haggadah).
 146. [Biblioteca Nacional de Israel, Pésaj](https://www.nli.org.il/en/discover/judaism/holidays/passover).
 147. [Encyclopaedia Judaica, los cinco rollos y su lectura festiva](https://jewishvirtuallibrary.org/jsource/judaica/ejud_0002_0018_0_17898.html).
+148. [U.S. Naval Observatory, The Jewish Calendar](https://aa.usno.navy.mil/faq/jewish).
+149. [Sacha Stern, Calendar and Community, Oxford University Press](https://academic.oup.com/book/26077).
+150. [Biblioteca Nacional de Israel, festividades judías](https://www.nli.org.il/en/discover/judaism/holidays).
+151. [Metropolitan Museum of Art, Tradition and Celebration Across the Jewish Calendar](https://www.metmuseum.org/es/perspectives/tradition-and-celebration-across-the-jewish-calendar).
+152. [Metropolitan Museum of Art, calendario para la cuenta del ómer](https://www.metmuseum.org/art/collection/search/701115).

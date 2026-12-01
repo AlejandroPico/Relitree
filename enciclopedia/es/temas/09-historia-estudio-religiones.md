@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 3482
+palabras: 3522
 fuentes:
   - "https://www.press.jhu.edu/books/title/1644/genealogies-religion"
   - "https://plato.stanford.edu/entries/concept-religion/"
@@ -212,6 +212,11 @@ fuentes:
   - "https://www.jstor.org/stable/10.5325/j.ctv1bxgxxt"
   - "https://openmedia.yale.edu/projects/iphone/departments/rlst/rlst145/transcript06.html"
   - "https://academic.oup.com/book/25797"
+  - "https://www.cambridge.org/core/books/abs/cambridge-history-of-judaism/herodian-temple/B9397E1BC3AB3CD01FB4B78B666B5EC0"
+  - "https://image-database.nes.lsa.umich.edu/items/show/179"
+  - "https://www.posenlibrary.com/entry/temple-warning-inscription"
+  - "https://www.imj.org.il/en/node/6580950"
+  - "https://www.posenlibrary.com/guide/early-synagogue-inscriptions"
 ---
 
 # Historia del estudio de las religiones
@@ -582,6 +587,12 @@ Las fuentes egipcias documentan intercambios con el Levante y la mención tempra
 
 Martti Nissinen compara fuentes del Oriente Próximo y de la Biblia para estudiar la intermediación profética. En [[judaismo/fundamentos/profetas|los profetas de Israel]], las cartas antiguas y las colecciones bíblicas conservan indicios distintos sobre el destinatario, la autoridad y el uso de un mensaje. [190]
 
+## Epigrafía judía y reconstrucción del espacio
+
+### Inscripciones y fases constructivas
+
+Las inscripciones del [[judaismo/fundamentos/templo|Templo de Jerusalén]] aportan indicios sobre los accesos y la comunicación en el recinto. La inscripción de Teódoto documenta funciones de una [[judaismo/fundamentos/sinagoga|sinagoga]] antigua. Las plantas y maquetas se leen junto a los hallazgos que las sostienen. [191, 192, 193, 194, 195]
+
 ## Fuentes
 
 - Talal Asad. [Genealogies of Religion](https://www.press.jhu.edu/books/title/1644/genealogies-religion). Johns Hopkins University Press, 1993.
@@ -793,3 +804,8 @@ Martti Nissinen compara fuentes del Oriente Próximo y de la Biblia para estudia
 188. [Did I Not Bring Israel Out of Egypt?, estudios bíblicos, arqueológicos y egiptológicos](https://www.jstor.org/stable/10.5325/j.ctv1bxgxxt).
 189. [Christine Hayes, análisis de los relatos de los patriarcas, Yale](https://openmedia.yale.edu/projects/iphone/departments/rlst/rlst145/transcript06.html).
 190. [Martti Nissinen, Ancient Prophecy: Near Eastern, Biblical, and Greek Perspectives](https://academic.oup.com/book/25797).
+191. [Dan Bahat, The Herodian Temple, Cambridge University Press](https://www.cambridge.org/core/books/abs/cambridge-history-of-judaism/herodian-temple/B9397E1BC3AB3CD01FB4B78B666B5EC0).
+192. [Universidad de Michigan, la maqueta de Jerusalén y el Segundo Templo](https://image-database.nes.lsa.umich.edu/items/show/179).
+193. [Posen Library, Temple Warning Inscription](https://www.posenlibrary.com/entry/temple-warning-inscription).
+194. [Museo de Israel, inscripción del lugar de la trompeta](https://www.imj.org.il/en/node/6580950).
+195. [Posen Library, Early Synagogue Inscriptions](https://www.posenlibrary.com/guide/early-synagogue-inscriptions).

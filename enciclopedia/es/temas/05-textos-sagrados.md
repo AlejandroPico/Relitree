@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 3785
+palabras: 3871
 fuentes:
   - "https://ich.unesco.org/en/RL/vedic-chanting-00062"
   - "https://suttacentral.net/about"
@@ -183,6 +183,13 @@ fuentes:
   - "https://www.deadseascrolls.org.il/learn-about-the-scrolls/languages-and-scripts"
   - "https://aleppocodex.org/links/10.html"
   - "https://pubmed.ncbi.nlm.nih.gov/27679821/"
+  - "https://www.sefaria.org/texts/Talmud"
+  - "https://www.cambridge.org/core/books/abs/cambridge-history-of-judaism/formation-and-character-of-the-babylonian-talmud/3AB1E6460141120778DE91131A50EAB4"
+  - "https://www.nli.org.il/en/discover/manuscripts/hebrew-manuscripts/munich-95"
+  - "https://www.sefaria.org/texts/Halakhah/Sifrei%20Mitzvot/Sefer%20HaMitzvot"
+  - "https://www.sefaria.org/texts/Halakhah"
+  - "https://www.sefaria.org/texts/Halakhah/Mishneh%20Torah"
+  - "https://www.libraries.cam.ac.uk/collections-and-archives/special-collections/genizah-collection-and-research-unit"
 ---
 
 # Textos sagrados del mundo comparados
@@ -563,6 +570,16 @@ La [[judaismo/fundamentos/tora|Torá]] escrita reúne cinco libros y da nombre t
 
 El rollo sinagogal y el códice masorético responden a modos de uso diferentes. Los manuscritos del mar Muerto permiten comparar formas textuales anteriores a los códices de Alepo y Leningrado. El testimonio de [[judaismo/fundamentos/tora|En Guedi]] conserva parte de una versión de Levítico. [164, 165, 166]
 
+## Compilaciones rabínicas y códigos de halajá
+
+### Mishná y dos Talmudes
+
+La Mishná ordena enseñanzas en seis órdenes. Los Talmudes de Jerusalén y Babilonia desarrollan discusiones en torno a muchos de los tratados. El artículo sobre [[judaismo/fundamentos/talmud|el Talmud y la ley oral]] explica cómo cambia la lectura entre el manuscrito y la página impresa con comentarios. [167, 168, 169]
+
+### Catálogos, códigos y respuestas
+
+El [[judaismo/fundamentos/halaja|estudio de los preceptos y la halajá]] reúne textos que cumplen funciones diferentes. El catálogo del Séfer haMitsvot enumera deberes. La Mishné Torá organiza normas por materias. Los responsa suelen precisar la pregunta y las circunstancias que motivaron una decisión. [170, 171, 172, 173]
+
 ## Fuentes
 
 - UNESCO. [Tradition of Vedic chanting](https://ich.unesco.org/en/RL/vedic-chanting-00062).
@@ -745,3 +762,10 @@ El rollo sinagogal y el códice masorético responden a modos de uso diferentes.
 164. [Autoridad de Antigüedades de Israel, lenguas y escrituras de los rollos del mar Muerto](https://www.deadseascrolls.org.il/learn-about-the-scrolls/languages-and-scripts).
 165. [Códice de Alepo, Aharón ben Asher y la transmisión masorética](https://aleppocodex.org/links/10.html).
 166. [William Brent Seales y otros, lectura virtual del rollo de En Guedi, Science Advances](https://pubmed.ncbi.nlm.nih.gov/27679821/).
+167. [Sefaria, biblioteca del Talmud](https://www.sefaria.org/texts/Talmud).
+168. [Richard Kalmin, The Formation and Character of the Babylonian Talmud, Cambridge University Press](https://www.cambridge.org/core/books/abs/cambridge-history-of-judaism/formation-and-character-of-the-babylonian-talmud/3AB1E6460141120778DE91131A50EAB4).
+169. [Biblioteca Nacional de Israel, el manuscrito de Múnich](https://www.nli.org.il/en/discover/manuscripts/hebrew-manuscripts/munich-95).
+170. [Maimónides, Séfer haMitsvot, texto y comentarios](https://www.sefaria.org/texts/Halakhah/Sifrei%20Mitzvot/Sefer%20HaMitzvot).
+171. [Sefaria, biblioteca de halajá, códigos, comentarios y responsa](https://www.sefaria.org/texts/Halakhah).
+172. [Maimónides, Mishné Torá](https://www.sefaria.org/texts/Halakhah/Mishneh%20Torah).
+173. [Bibliotecas de Cambridge, colección de la Guenizá](https://www.libraries.cam.ac.uk/collections-and-archives/special-collections/genizah-collection-and-research-unit).

@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 3565
+palabras: 3629
 fuentes:
   - "https://github.com/AlejandroPico/Relitree/blob/main/agentes.md"
   - "https://plato.stanford.edu/entries/concept-religion/"
@@ -185,6 +185,12 @@ fuentes:
   - "https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/torah-reading"
   - "https://www.sefaria.org/Mishneh_Torah%2C_Prayer_and_the_Priestly_Blessing.13?lang=en"
   - "https://www.sefaria.org/topics/Haftarah"
+  - "https://www.sefaria.org/texts/Talmud"
+  - "https://www.saet.ac.uk/Judaism/JewishEthics"
+  - "https://www.sefaria.org/Makkot.23b"
+  - "https://www.cambridge.org/core/books/cambridge-guide-to-jewish-history-religion-and-culture/438BC591B4C19E60BFFC11D70B1F311E/listing"
+  - "https://www.sefaria.org/texts/Liturgy"
+  - "https://collections.thejewishmuseum.org/collection/18589-havdalah-candleholder-with-spice-container"
 ---
 
 # Glosario general
@@ -661,6 +667,16 @@ En el [[judaismo/fundamentos/tanaj|Tanaj]], Neviím significa Profetas y Ketuvim
 
 Séfer Torá es un rollo del Pentateuco empleado en la lectura litúrgica. Parashá designa una sección de la [[judaismo/fundamentos/tora|Torá]]. La haftará se toma de los Profetas y se lee en relación con una porción de la Torá, una fiesta u otra ocasión según el rito. [159, 160, 161]
 
+## Términos de estudio, culto y calendario judíos
+
+### Suguiá y mitsvá
+
+Suguiá designa una unidad de discusión en el [[judaismo/fundamentos/talmud|Talmud]]. Mitsvá designa un mandamiento. El estudio de la [[judaismo/fundamentos/halaja|halajá]] permite seguir cómo se cuenta, interpreta y aplica en situaciones concretas. [162, 163, 164]
+
+### Bimá, minián y havdalá
+
+Bimá designa una plataforma litúrgica. Minián es el quórum exigido en la [[judaismo/fundamentos/sinagoga|sinagoga]] para determinados actos públicos. Havdalá señala, en muchos ritos, la separación entre Shabat y el tiempo ordinario mediante bendiciones y [[judaismo/fundamentos/simbologia|objetos rituales]]. [165, 166, 167]
+
 ## Fuentes
 
 - Relitree. [Guía para agentes y colaboradores](https://github.com/AlejandroPico/Relitree/blob/main/agentes.md).
@@ -845,3 +861,9 @@ Séfer Torá es un rollo del Pentateuco empleado en la lectura litúrgica. Paras
 159. [Encyclopaedia Judaica, lectura de la Torá](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/torah-reading).
 160. [Maimónides, Mishné Torá, reglas de lectura en Oración y bendición sacerdotal 13](https://www.sefaria.org/Mishneh_Torah%2C_Prayer_and_the_Priestly_Blessing.13?lang=en).
 161. [Sefaria, fuentes sobre la haftará](https://www.sefaria.org/topics/Haftarah).
+162. [Sefaria, biblioteca del Talmud](https://www.sefaria.org/texts/Talmud).
+163. [St Andrews Encyclopaedia of Theology, Jewish Ethics](https://www.saet.ac.uk/Judaism/JewishEthics).
+164. [Talmud babilónico, Makot 23b–24a](https://www.sefaria.org/Makkot.23b).
+165. [Cambridge Guide to Jewish History, Religion, and Culture](https://www.cambridge.org/core/books/cambridge-guide-to-jewish-history-religion-and-culture/438BC591B4C19E60BFFC11D70B1F311E/listing).
+166. [Sefaria, biblioteca de liturgia](https://www.sefaria.org/texts/Liturgy).
+167. [The Jewish Museum, soporte de vela y recipiente de especias para havdalá](https://collections.thejewishmuseum.org/collection/18589-havdalah-candleholder-with-spice-container).

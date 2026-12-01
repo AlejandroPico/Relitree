@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 3390
+palabras: 3484
 fuentes:
   - "https://resources.metmuseum.org/resources/metpublications/pdf/The_Art_of_South_and_Southeast_Asia_A_Resource_for_Educators.pdf"
   - "https://github.com/AlejandroPico/Relitree/blob/main/agentes.md"
@@ -151,6 +151,13 @@ fuentes:
   - "https://www.cambridge.org/core/books/cambridge-guide-to-jewish-history-religion-and-culture/438BC591B4C19E60BFFC11D70B1F311E/listing"
   - "https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/torah-reading"
   - "https://www.sefaria.org/Mishneh_Torah%2C_Prayer_and_the_Priestly_Blessing.13?lang=en"
+  - "https://www.metmuseum.org/es/perspectives/tradition-and-celebration-across-the-jewish-calendar"
+  - "https://smarthistory.org/the-arch-of-titus-2/"
+  - "https://www.metmuseum.org/art/collection/search/192064"
+  - "https://www.sefaria.org/Shabbat.21b"
+  - "https://www.jewishencyclopedia.com/articles/10257"
+  - "https://www.jewishmuseum.cz/en/explore/sites/old-new-synagogue/"
+  - "https://encyclopedia.ushmm.org/content/en/article/jewish-badge-during-the-nazi-era"
 ---
 
 # Simbología religiosa comparada
@@ -497,6 +504,16 @@ El relieve del arco de Tito documenta una representación romana de la menorá d
 
 El [[judaismo/fundamentos/tora|séfer Torá]] puede llevar una cubierta o una caja rígida según la tradición regional. La escritura, los soportes del rollo y el puntero participan en el modo de preparar y proclamar el texto. [135, 136]
 
+## Emblemas judíos y objetos de culto
+
+### La lámpara del templo y las luces de Janucá
+
+La [[judaismo/fundamentos/simbologia|simbología judía]] recorre la menorá de siete brazos y las lámparas con ocho luces rituales para Janucá. Los recipientes, las formas de disponer el combustible y el papel de la luz auxiliar se pueden estudiar a partir de piezas concretas. [137, 138, 139, 140]
+
+### Forma y procedencia
+
+El hexagrama se estudia en el soporte y la institución que lo emplearon. En Praga se documenta como motivo asociado a la vida de la comunidad. Durante la persecución nazi se impuso el uso de distintivos que incluían esa forma en varios territorios. Las fichas de cada pieza identifican su historia de uso. [141, 142, 143]
+
 ## Fuentes
 
 - The Metropolitan Museum of Art. [The Art of South and Southeast Asia: A Resource for Educators](https://resources.metmuseum.org/resources/metpublications/pdf/The_Art_of_South_and_Southeast_Asia_A_Resource_for_Educators.pdf). Apartados de iconografía budista.
@@ -648,3 +665,10 @@ El [[judaismo/fundamentos/tora|séfer Torá]] puede llevar una cubierta o una ca
 134. [Cambridge University Press, The Cambridge Guide to Jewish History, Religion, and Culture](https://www.cambridge.org/core/books/cambridge-guide-to-jewish-history-religion-and-culture/438BC591B4C19E60BFFC11D70B1F311E/listing).
 135. [Encyclopaedia Judaica, lectura de la Torá](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/torah-reading).
 136. [Maimónides, Mishné Torá, reglas de lectura en Oración y bendición sacerdotal 13](https://www.sefaria.org/Mishneh_Torah%2C_Prayer_and_the_Priestly_Blessing.13?lang=en).
+137. [Metropolitan Museum of Art, Tradition and Celebration Across the Jewish Calendar](https://www.metmuseum.org/es/perspectives/tradition-and-celebration-across-the-jewish-calendar).
+138. [Smarthistory, el relieve del botín de Jerusalén en el arco de Tito](https://smarthistory.org/the-arch-of-titus-2/).
+139. [Metropolitan Museum of Art, una lámpara de Janucá de Hamburgo](https://www.metmuseum.org/art/collection/search/192064).
+140. [Talmud babilónico, Shabat 21b, luces y duración de Janucá](https://www.sefaria.org/Shabbat.21b).
+141. [Jewish Encyclopedia, Maguen David](https://www.jewishencyclopedia.com/articles/10257).
+142. [Museo Judío de Praga, Sinagoga Vieja Nueva](https://www.jewishmuseum.cz/en/explore/sites/old-new-synagogue/).
+143. [United States Holocaust Memorial Museum, el distintivo durante el régimen nazi](https://encyclopedia.ushmm.org/content/en/article/jewish-badge-during-the-nazi-era).

@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 3453
+palabras: 3506
 fuentes:
   - "https://www.pewresearch.org/religion/2025/06/09/how-the-global-religious-landscape-changed-from-2010-to-2020/"
   - "https://www.pewresearch.org/religion/feature/religious-composition-by-country-2010-2020/"
@@ -182,6 +182,10 @@ fuentes:
   - "https://international.ucla.edu/nhlrc/article/166943"
   - "https://christusliberat.org/journal/wp-content/uploads/2018/08/Modern-Orthodox-Thinkers_-From-the-Philoka-Andrew-Louth.pdf"
   - "https://www.pewresearch.org/religion/2025/06/09/jewish-population-change/"
+  - "https://www.cultura.gob.es/msefardi/visita.html"
+  - "https://jck.nl/en/location/portuguese-synagogue"
+  - "https://centrumjudaicum.de/en/geschichte-des-hauses/"
+  - "https://www.pewresearch.org/religion/2021/05/11/jewish-americans-in-2020/"
 ---
 
 # Mapa religioso actual: demografía y tendencias
@@ -540,6 +544,12 @@ Las 23 [[uniatas|Iglesias católicas orientales]] tienen estructuras diferenciad
 
 Pew Research Center estimó cerca de quince millones de personas judías en todo el mundo en 2020 con el método de su estudio sobre religiones. Para Estados Unidos calculó unos 5,7 millones que se identificaban religiosamente como judíos. Una encuesta estadounidense del mismo año con definiciones más amplias obtuvo otra estimación. La [[judaismo/fundamentos/panorama|panorámica]] explica por qué las medidas no son directamente intercambiables. [163]
 
+## Congregaciones, participación y patrimonio judío
+
+### Indicadores de vida comunitaria
+
+Un catálogo patrimonial incluye edificios históricos y un directorio de servicios recoge comunidades que pueden reunirse en espacios sin una sinagoga propia. Los datos sobre asistencia y pertenencia tienen su fecha y población de referencia. El artículo sobre [[judaismo/fundamentos/sinagoga|sinagoga y vida comunitaria]] pone estos indicadores en relación con objetos, archivos y usos locales. [164, 165, 166, 167]
+
 ## Fuentes
 
 - Conrad Hackett y colaboradores. [How the Global Religious Landscape Changed From 2010 to 2020](https://www.pewresearch.org/religion/2025/06/09/how-the-global-religious-landscape-changed-from-2010-to-2020/). Pew Research Center, 2025.
@@ -721,3 +731,7 @@ Pew Research Center estimó cerca de quince millones de personas judías en todo
 161. [Universidad de California en Los Ángeles, Russian Old Believers in the USA](https://international.ucla.edu/nhlrc/article/166943).
 162. [Andrew Louth, Modern Orthodox Thinkers, From the Philokalia to the Present Day](https://christusliberat.org/journal/wp-content/uploads/2018/08/Modern-Orthodox-Thinkers_-From-the-Philoka-Andrew-Louth.pdf).
 163. [Pew Research Center, evolución de la población judía mundial entre 2010 y 2020](https://www.pewresearch.org/religion/2025/06/09/jewish-population-change/).
+164. [Ministerio de Cultura, Museo Sefardí y Sinagoga del Tránsito](https://www.cultura.gob.es/msefardi/visita.html).
+165. [Jewish Cultural Quarter, Sinagoga Portuguesa de Ámsterdam](https://jck.nl/en/location/portuguese-synagogue).
+166. [Centrum Judaicum, historia de la Nueva Sinagoga de Berlín](https://centrumjudaicum.de/en/geschichte-des-hauses/).
+167. [Pew Research Center, Jewish Americans in 2020](https://www.pewresearch.org/religion/2021/05/11/jewish-americans-in-2020/).
