@@ -355,7 +355,7 @@ Estado editorial. Completos 12 de 12 artículos en las entregas 11.0–11.6. La 
 - [x] 18.4 · [Iglesia Nazaret Bautista de Shembe](es/religiones/shembe.md). 10.032 palabras de cuerpo y 6 figuras.
 - [x] 18.5 · [Iglesia ni Cristo](es/religiones/inc.md). 10.062 palabras de cuerpo y 6 figuras.
 - [x] 18.5 · [Israelitas del Nuevo Pacto Universal](es/religiones/israelitas.md). 10.221 palabras de cuerpo y 6 figuras.
-  - [ ] [Cabañismo chileno](es/religiones/cabanismo.md), antecedente ya incorporado al atlas y con ficha en desarrollo. Incluye [Alfredo Loje y la asociación israelita del Perú](es/religiones/cabanismo/alfredo-loje.md).
+  - [x] [Cabañismo chileno](es/religiones/cabanismo.md). 10.142 palabras de cuerpo y 10 figuras acreditadas. Incluye la sección de Alfredo Loje y su asociación en Perú.
 - [x] 18.6 · [Reino Celestial Taiping](es/religiones/taiping.md). 10.082 palabras de cuerpo y 6 figuras.
 
 ## Fase E19 · Cristianismo · tradiciones (6/9)
@@ -461,7 +461,7 @@ Estado editorial. Completos 12 de 12 artículos en las entregas 11.0–11.6. La 
 ## Fase E25 · Judaísmo · tradiciones (1/2)
 
 - Yahvismo israelita (`yahvismo`)
-- Judaísmo del Segundo Templo (`judaismo`)
+- [x] [Judaísmo del Segundo Templo](es/religiones/judaismo.md). 11.036 palabras de cuerpo y 16 figuras acreditadas. Adelantado a la versión 1.7.92 como artículo principal de la rama Judaísmo.
 - Judaísmo helenístico (`judaismo-helenistico`)
 - Esenios (`esenios`)
 - Fariseos (`fariseos`)

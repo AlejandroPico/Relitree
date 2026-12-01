@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 3484
+palabras: 3541
 fuentes:
   - "https://resources.metmuseum.org/resources/metpublications/pdf/The_Art_of_South_and_Southeast_Asia_A_Resource_for_Educators.pdf"
   - "https://github.com/AlejandroPico/Relitree/blob/main/agentes.md"
@@ -158,6 +158,9 @@ fuentes:
   - "https://www.jewishencyclopedia.com/articles/10257"
   - "https://www.jewishmuseum.cz/en/explore/sites/old-new-synagogue/"
   - "https://encyclopedia.ushmm.org/content/en/article/jewish-badge-during-the-nazi-era"
+  - "https://www.imj.org.il/en/exhibitions/reflections-temple"
+  - "https://www.ranchocolibri.net/prolades/cra/regions/sam/bol/israelitas-scott.pdf"
+  - "https://www.sefaria.org/Leviticus.23"
 ---
 
 # Simbología religiosa comparada
@@ -514,6 +517,10 @@ La [[judaismo/fundamentos/simbologia|simbología judía]] recorre la menorá de 
 
 El hexagrama se estudia en el soporte y la institución que lo emplearon. En Praga se documenta como motivo asociado a la vida de la comunidad. Durante la persecución nazi se impuso el uso de distintivos que incluían esa forma en varios territorios. Las fichas de cada pieza identifican su historia de uso. [141, 142, 143]
 
+## La menorá antigua y la cabaña en contextos rituales
+
+En [[judaismo|el judaísmo del Segundo Templo]], la piedra de Magdala permite estudiar la menorá dentro de una sala de reunión. En el [[cabanismo|cabañismo chileno]], la estructura temporal da nombre popular a varias iglesias que celebraban la Fiesta de las Cabañas. Su sentido se estudia con el relato de Levítico y las descripciones del rito recogidas en Chile. [144, 145, 146]
+
 ## Fuentes
 
 - The Metropolitan Museum of Art. [The Art of South and Southeast Asia: A Resource for Educators](https://resources.metmuseum.org/resources/metpublications/pdf/The_Art_of_South_and_Southeast_Asia_A_Resource_for_Educators.pdf). Apartados de iconografía budista.
@@ -672,3 +679,6 @@ El hexagrama se estudia en el soporte y la institución que lo emplearon. En Pra
 141. [Jewish Encyclopedia, Maguen David](https://www.jewishencyclopedia.com/articles/10257).
 142. [Museo Judío de Praga, Sinagoga Vieja Nueva](https://www.jewishmuseum.cz/en/explore/sites/old-new-synagogue/).
 143. [United States Holocaust Memorial Museum, el distintivo durante el régimen nazi](https://encyclopedia.ushmm.org/content/en/article/jewish-badge-during-the-nazi-era).
+144. [Museo de Israel, Reflections of the Temple](https://www.imj.org.il/en/exhibitions/reflections-temple).
+145. [Kenneth D. Scott, estudio histórico sobre los israelitas del Nuevo Pacto Universal, cap. II](https://www.ranchocolibri.net/prolades/cra/regions/sam/bol/israelitas-scott.pdf).
+146. [Levítico 23, calendario de las convocaciones](https://www.sefaria.org/Leviticus.23).

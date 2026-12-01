@@ -4,6 +4,10 @@ El registro de entregas recoge el trabajo incorporado. Las fases pendientes deta
 
 ## Registro de entregas
 
+- [x] Relitree 1.7.92. La rama del índice se llama Judaísmo y su primer artículo conserva el título Judaísmo del Segundo Templo. Cabañismo chileno queda en una ficha con secciones y contiene el estudio de Alfredo Loje.
+  - [Judaísmo del Segundo Templo](enciclopedia/es/religiones/judaismo.md). 11.036 palabras de cuerpo y 16 figuras acreditadas.
+  - [Cabañismo chileno](enciclopedia/es/religiones/cabanismo.md). 10.142 palabras de cuerpo y 10 figuras acreditadas.
+
 - [x] Relitree 1.7.91. Publicadas 23.4–23.6 y cerrada E23. Seis artículos nuevos, rutas de lectura actualizadas y seis temas de E01 ampliados.
   - 23.4 · [El Talmud y la ley oral](enciclopedia/es/religiones/judaismo/fundamentos/talmud.md). 5.018 palabras de cuerpo y 10 figuras acreditadas.
   - 23.4 · [Los 613 preceptos y la halajá](enciclopedia/es/religiones/judaismo/fundamentos/halaja.md). 5.007 palabras de cuerpo y 10 figuras acreditadas.

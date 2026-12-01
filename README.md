@@ -1,6 +1,8 @@
 # Relitree
 
-**Versión 1.7.91**
+**Versión 1.7.92**
+
+Ampliados [Judaísmo del Segundo Templo](enciclopedia/es/religiones/judaismo.md) y [Cabañismo chileno](enciclopedia/es/religiones/cabanismo.md).
 
 [Judaísmo · Fundamentos](enciclopedia/PLAN.md#fase-e23--judaísmo--fundamentos). Completadas las entregas 23.1 a 23.6, con doce artículos ilustrados.
 

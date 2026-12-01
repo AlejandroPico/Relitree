@@ -207,10 +207,14 @@ def metadatos_articulo(cabecera: str, texto: str, ruta: Path, html: str = "") ->
     ficha = json.loads(campo("ficha_resumen") or "{}")
     if not isinstance(ficha, dict) or any(not k.strip() or not isinstance(v, str) or not v.strip() for k, v in ficha.items()):
         raise ValueError(f"{ruta}: ficha_resumen debe contener pares de etiqueta y texto.")
-    return json.dumps({
+    editorial = {
         "estado": estado, "fase": fase or None, "palabras": palabras,
         "fuentes": [f.strip().strip("\"'") for f in fuentes], "ficha": ficha,
-    }, ensure_ascii=False)
+    }
+    titulo_indice = campo("titulo_indice")
+    if titulo_indice:
+        editorial["titulo_indice"] = titulo_indice
+    return json.dumps(editorial, ensure_ascii=False)
 
 
 def insertar_articulo(bd, idioma, md, id_articulo, grupo, padre, nombres, reserva, orden=None):

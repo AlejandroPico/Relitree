@@ -96,6 +96,17 @@ En la ciudad de *Cártago* se escribe & se publica.
         }
 
 
+def test_nombre_del_desplegable_independiente_del_titulo(tmp_path):
+    md = tmp_path / 'judaismo.md'
+    md.write_text('---\ntitulo_indice: Judaísmo\n---\n\n# Judaísmo del Segundo Templo\n\nTexto.', encoding='utf-8')
+    with sqlite3.connect(':memory:') as bd:
+        bd.executescript(ESQUEMA)
+        insertar_articulo(bd, 'es', md, 'judaismo', 'opr', None, {}, 'Judaísmo')
+        titulo, editorial = bd.execute('SELECT titulo, editorial FROM articulos').fetchone()
+        assert titulo == 'Judaísmo del Segundo Templo'
+        assert json.loads(editorial)['titulo_indice'] == 'Judaísmo'
+
+
 def test_ficha_principal_e18_requiere_extension_y_figuras_distintas(tmp_path):
     ficha = tmp_path / "religiones" / "tradicion.md"
     cabecera = "estado: completo\nfase: E18\npalabras: 10000\n"

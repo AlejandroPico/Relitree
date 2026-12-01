@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 3506
+palabras: 3564
 fuentes:
   - "https://www.pewresearch.org/religion/2025/06/09/how-the-global-religious-landscape-changed-from-2010-to-2020/"
   - "https://www.pewresearch.org/religion/feature/religious-composition-by-country-2010-2020/"
@@ -186,6 +186,9 @@ fuentes:
   - "https://jck.nl/en/location/portuguese-synagogue"
   - "https://centrumjudaicum.de/en/geschichte-des-hauses/"
   - "https://www.pewresearch.org/religion/2021/05/11/jewish-americans-in-2020/"
+  - "https://www.ranchocolibri.net/prolades/cra/regions/sam/bol/israelitas-scott.pdf"
+  - "https://books.google.com/books/about/El_protestantismo_en_Chile.html?id=xJNXAAAAMAAJ"
+  - "https://repositorio.ulisboa.pt/bitstream/10451/29859/1/ulsd731032_td_Carmen_Gonzalez_Hacha.pdf#page=65"
 ---
 
 # Mapa religioso actual: demografía y tendencias
@@ -520,7 +523,7 @@ La [[romana|religión romana antigua]] comprendió prácticas de Roma, Italia y 
 
 ### Trayectorias entre Chile y Perú
 
-Los estudios sobre el [[cabanismo|cabañismo chileno]] y los [[israelitas|Israelitas del Nuevo Pacto Universal]] documentan el recorrido a través de la [[cabanismo/alfredo-loje|asociación peruana de Alfredo Loje]] y la formación posterior de la AEMINPU. Las comunidades chilenas y las peruanas pertenecen a organizaciones distintas. Las fuentes históricas de ese recorrido no constituyen un censo contemporáneo. [149, 150]
+Los estudios sobre el [[cabanismo|cabañismo chileno]] y los [[israelitas|Israelitas del Nuevo Pacto Universal]] documentan el recorrido a través de la [[cabanismo|asociación peruana de Alfredo Loje]] y la formación posterior de la AEMINPU. Las comunidades chilenas y las peruanas pertenecen a organizaciones distintas. Las fuentes históricas de ese recorrido no constituyen un censo contemporáneo. [149, 150]
 
 ## E22.1–22.3 · Iglesias católicas independientes y corrientes contemporáneas
 
@@ -549,6 +552,10 @@ Pew Research Center estimó cerca de quince millones de personas judías en todo
 ### Indicadores de vida comunitaria
 
 Un catálogo patrimonial incluye edificios históricos y un directorio de servicios recoge comunidades que pueden reunirse en espacios sin una sinagoga propia. Los datos sobre asistencia y pertenencia tienen su fecha y población de referencia. El artículo sobre [[judaismo/fundamentos/sinagoga|sinagoga y vida comunitaria]] pone estos indicadores en relación con objetos, archivos y usos locales. [164, 165, 166, 167]
+
+## Alcance de los recuentos de cabañistas
+
+Las cifras de grupos sionistas citadas en 1962 y las estimaciones de miembros en Chile y Argentina del trabajo de Bargman publicado en 1994 se refieren a unidades y periodos diferentes. En [[cabanismo|Cabañismo chileno]] se explica qué fuente da cada dato y cómo se relaciona con la presencia posterior de los [[israelitas|Israelitas del Nuevo Pacto Universal]] en Perú. [150, 168, 169, 170]
 
 ## Fuentes
 
@@ -735,3 +742,6 @@ Un catálogo patrimonial incluye edificios históricos y un directorio de servic
 165. [Jewish Cultural Quarter, Sinagoga Portuguesa de Ámsterdam](https://jck.nl/en/location/portuguese-synagogue).
 166. [Centrum Judaicum, historia de la Nueva Sinagoga de Berlín](https://centrumjudaicum.de/en/geschichte-des-hauses/).
 167. [Pew Research Center, Jewish Americans in 2020](https://www.pewresearch.org/religion/2021/05/11/jewish-americans-in-2020/).
+168. [Kenneth D. Scott, estudio histórico sobre los israelitas del Nuevo Pacto Universal, cap. II](https://www.ranchocolibri.net/prolades/cra/regions/sam/bol/israelitas-scott.pdf).
+169. [Ignacio Vergara, El protestantismo en Chile, 1962, ficha bibliográfica](https://books.google.com/books/about/El_protestantismo_en_Chile.html?id=xJNXAAAAMAAJ).
+170. [Daniel Bargman, estudio de 1994 sobre Benei Sión, recogido en la tesis de González Hacha](https://repositorio.ulisboa.pt/bitstream/10451/29859/1/ulsd731032_td_Carmen_Gonzalez_Hacha.pdf#page=65).

@@ -19,6 +19,7 @@ interface EntradaIndice {
   articulo: Articulo;
   hijos: EntradaIndice[];
   categoria: boolean;
+  tituloRama: string;
   abierto: boolean;
   total: number;
 }
@@ -119,7 +120,7 @@ function leerPreferenciasLectura(): PreferenciasLectura {
           @if (entrada.hijos.length || entrada.categoria) {
             <details class="rama-indice"
                      [attr.id]="entrada.categoria ? entrada.articulo.id : null" [open]="entrada.abierto">
-              <summary><span [class.articulo-revisado]="articuloRevisado(entrada.articulo)">{{ entrada.articulo.titulo }}</span></summary>
+              <summary><span [class.articulo-revisado]="articuloRevisado(entrada.articulo)">{{ entrada.tituloRama }}</span></summary>
               <div class="subindice">
                 @if (!entrada.categoria) {
                   <a href="#" [class.articulo-revisado]="articuloRevisado(entrada.articulo)" [class.activo]="entrada.articulo.id === estado.enciclopedia()" [attr.aria-current]="entrada.articulo.id === estado.enciclopedia() ? 'page' : null"
@@ -395,7 +396,8 @@ export class Enciclopedia {
     }
     const entrada = (articulo: Articulo, coincideRama = false): EntradaIndice | null => {
       const categoria = articulo.id.startsWith('categoria:');
-      const coincide = coincideRama || !q || normalizar(articulo.titulo).includes(q);
+      const tituloRama = articulo.editorial?.titulo_indice ?? articulo.titulo;
+      const coincide = coincideRama || !q || normalizar(articulo.titulo).includes(q) || normalizar(tituloRama).includes(q);
       const hijosDirectos = porPadre.get(articulo.id) ?? [];
       const hijos = hijosDirectos
         .map((hijo) => entrada(hijo, coincide))
@@ -403,7 +405,7 @@ export class Enciclopedia {
       if (!hijos.length && (!coincide || (categoria && hijosDirectos.length))) return null;
       const abierto = !!q || actual?.id === articulo.id || hijos.some((hijo) => hijo.abierto);
       const total = hijos.reduce((suma, hijo) => suma + hijo.total, categoria || articulo.destino_indice ? 0 : 1);
-      return { articulo, hijos, categoria, abierto, total };
+      return { articulo, hijos, categoria, tituloRama, abierto, total };
     };
     const raices = (porPadre.get(null) ?? []).map((articulo) => entrada(articulo))
       .filter((raiz): raiz is EntradaIndice => raiz !== null);

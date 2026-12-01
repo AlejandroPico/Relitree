@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 3871
+palabras: 3925
 fuentes:
   - "https://ich.unesco.org/en/RL/vedic-chanting-00062"
   - "https://suttacentral.net/about"
@@ -190,6 +190,9 @@ fuentes:
   - "https://www.sefaria.org/texts/Halakhah"
   - "https://www.sefaria.org/texts/Halakhah/Mishneh%20Torah"
   - "https://www.libraries.cam.ac.uk/collections-and-archives/special-collections/genizah-collection-and-research-unit"
+  - "https://www.deadseascrolls.org.il/learn-about-the-scrolls/scrolls-content?locale=en_US"
+  - "https://dss.collections.imj.org.il/"
+  - "https://academic.oup.com/yale-scholarship-online/book/29755"
 ---
 
 # Textos sagrados del mundo comparados
@@ -538,7 +541,7 @@ El [[millerismo]] aplicó a los periodos proféticos de Daniel el criterio de d�
 
 ### Levítico y el cabañismo
 
-El [[cabanismo|cabañismo chileno]] toma de Levítico 23 la referencia para la Fiesta de las Cabañas. La [[cabanismo/alfredo-loje|asociación de Alfredo Loje]] fue una vía de transmisión de prácticas de raíz bíblica hacia el movimiento de Ataucusi. [149, 150]
+El [[cabanismo|cabañismo chileno]] toma de Levítico 23 la referencia para la Fiesta de las Cabañas. La [[cabanismo|asociación de Alfredo Loje]] fue una vía de transmisión de prácticas de raíz bíblica hacia el movimiento de Ataucusi. [149, 150]
 
 ## E22.1–22.3 · Iglesias católicas independientes y corrientes contemporáneas
 
@@ -579,6 +582,10 @@ La Mishná ordena enseñanzas en seis órdenes. Los Talmudes de Jerusalén y Bab
 ### Catálogos, códigos y respuestas
 
 El [[judaismo/fundamentos/halaja|estudio de los preceptos y la halajá]] reúne textos que cumplen funciones diferentes. El catálogo del Séfer haMitsvot enumera deberes. La Mishné Torá organiza normas por materias. Los responsa suelen precisar la pregunta y las circunstancias que motivaron una decisión. [170, 171, 172, 173]
+
+## Lectura, escritura y transmisión en dos contextos históricos
+
+Entre las fuentes del [[judaismo|Judaísmo del Segundo Templo]] hay copias distintas de un mismo libro y traducciones griegas. El Gran Rollo de Isaías permite comparar formas de escritura y variantes. En el [[cabanismo|cabañismo chileno]], los impresos de Alfredo Loje documentan la transmisión moderna de una lectura de Levítico y de su ciclo de solemnidades. [150, 174, 175, 176]
 
 ## Fuentes
 
@@ -769,3 +776,6 @@ El [[judaismo/fundamentos/halaja|estudio de los preceptos y la halajá]] reúne 
 171. [Sefaria, biblioteca de halajá, códigos, comentarios y responsa](https://www.sefaria.org/texts/Halakhah).
 172. [Maimónides, Mishné Torá](https://www.sefaria.org/texts/Halakhah/Mishneh%20Torah).
 173. [Bibliotecas de Cambridge, colección de la Guenizá](https://www.libraries.cam.ac.uk/collections-and-archives/special-collections/genizah-collection-and-research-unit).
+174. [Leon Levy Dead Sea Scrolls Digital Library, contenido y clases de manuscritos](https://www.deadseascrolls.org.il/learn-about-the-scrolls/scrolls-content?locale=en_US).
+175. [Museo de Israel, colección digital de los Rollos del Mar Muerto](https://dss.collections.imj.org.il/).
+176. [Timothy H. Lim, The Formation of the Jewish Canon, Yale University Press](https://academic.oup.com/yale-scholarship-online/book/29755).

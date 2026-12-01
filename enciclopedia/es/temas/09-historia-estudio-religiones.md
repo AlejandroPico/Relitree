@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 3522
+palabras: 3575
 fuentes:
   - "https://www.press.jhu.edu/books/title/1644/genealogies-religion"
   - "https://plato.stanford.edu/entries/concept-religion/"
@@ -217,6 +217,9 @@ fuentes:
   - "https://www.posenlibrary.com/entry/temple-warning-inscription"
   - "https://www.imj.org.il/en/node/6580950"
   - "https://www.posenlibrary.com/guide/early-synagogue-inscriptions"
+  - "https://www.cambridge.org/core/books/abs/cambridge-history-of-judaism/jewish-religious-life-in-the-persian-period/F3F90A43368992B01450605736EA0A8E"
+  - "https://elephantine.smb.museum/"
+  - "https://books.google.com/books/about/Asociaci%C3%B3n_evang%C3%A9lica_de_la_Misi%C3%B3n_Is.html?id=lvC-xgEACAAJ"
 ---
 
 # Historia del estudio de las religiones
@@ -555,7 +558,7 @@ Ricklefs sitúa la distinción [[abangan|abangan]] en la historia de la polariza
 
 ### La transmisión cabañista a Perú
 
-Meneses Lucumí y González Hacha estudian la colaboración y la separación entre Ezequiel Ataucusi y [[cabanismo/alfredo-loje|Alfredo Loje]]. El episodio conecta al [[cabanismo|cabañismo chileno]] con la formación de los [[israelitas|Israelitas del Nuevo Pacto Universal]]. Los autores sitúan el contacto en cronologías distintas y permiten distinguir al grupo de Loje de la AEMINPU, constituida en 1968. [168, 169, 170]
+Meneses Lucumí y González Hacha estudian la colaboración y la separación entre Ezequiel Ataucusi y [[cabanismo|Alfredo Loje]]. El episodio conecta al [[cabanismo|cabañismo chileno]] con la formación de los [[israelitas|Israelitas del Nuevo Pacto Universal]]. Los autores sitúan el contacto en cronologías distintas y permiten distinguir al grupo de Loje de la AEMINPU, constituida en 1968. [168, 169, 170]
 
 ## E22.1–22.3 · Iglesias católicas independientes y corrientes contemporáneas
 
@@ -592,6 +595,10 @@ Martti Nissinen compara fuentes del Oriente Próximo y de la Biblia para estudia
 ### Inscripciones y fases constructivas
 
 Las inscripciones del [[judaismo/fundamentos/templo|Templo de Jerusalén]] aportan indicios sobre los accesos y la comunicación en el recinto. La inscripción de Teódoto documenta funciones de una [[judaismo/fundamentos/sinagoga|sinagoga]] antigua. Las plantas y maquetas se leen junto a los hallazgos que las sostienen. [191, 192, 193, 194, 195]
+
+## Fuentes e instituciones de procedencia desigual
+
+Los papiros de Elefantina permiten estudiar una comunidad judía en el Egipto persa y comparar una petición administrativa con los relatos de reconstrucción de Jerusalén. El artículo del [[judaismo|Segundo Templo]] contextualiza ese archivo. En el [[cabanismo|cabañismo]], el viaje y los impresos de Loje se conocen mediante reconstrucciones que atribuyen fechas a actos distintos. [170, 196, 197, 198]
 
 ## Fuentes
 
@@ -809,3 +816,6 @@ Las inscripciones del [[judaismo/fundamentos/templo|Templo de Jerusalén]] aport
 193. [Posen Library, Temple Warning Inscription](https://www.posenlibrary.com/entry/temple-warning-inscription).
 194. [Museo de Israel, inscripción del lugar de la trompeta](https://www.imj.org.il/en/node/6580950).
 195. [Posen Library, Early Synagogue Inscriptions](https://www.posenlibrary.com/guide/early-synagogue-inscriptions).
+196. [The Cambridge History of Judaism, Jewish Religious Life in the Persian Period](https://www.cambridge.org/core/books/abs/cambridge-history-of-judaism/jewish-religious-life-in-the-persian-period/F3F90A43368992B01450605736EA0A8E).
+197. [Staatliche Museen zu Berlin y colaboradores, proyecto Elefantina](https://elephantine.smb.museum/).
+198. [Abel B. Paucar Ambrosio, Asociación evangélica de la Misión Israelita del Nuevo Pacto Universal, Lima, 1985, ficha y resumen](https://books.google.com/books/about/Asociaci%C3%B3n_evang%C3%A9lica_de_la_Misi%C3%B3n_Is.html?id=lvC-xgEACAAJ).

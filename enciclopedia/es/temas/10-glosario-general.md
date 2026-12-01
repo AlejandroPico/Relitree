@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 3629
+palabras: 3687
 fuentes:
   - "https://github.com/AlejandroPico/Relitree/blob/main/agentes.md"
   - "https://plato.stanford.edu/entries/concept-religion/"
@@ -191,6 +191,8 @@ fuentes:
   - "https://www.cambridge.org/core/books/cambridge-guide-to-jewish-history-religion-and-culture/438BC591B4C19E60BFFC11D70B1F311E/listing"
   - "https://www.sefaria.org/texts/Liturgy"
   - "https://collections.thejewishmuseum.org/collection/18589-havdalah-candleholder-with-spice-container"
+  - "https://www.cambridge.org/core/books/abs/cambridge-history-of-judaism/jewish-religious-life-in-the-persian-period/F3F90A43368992B01450605736EA0A8E"
+  - "https://dss.collections.imj.org.il/"
 ---
 
 # Glosario general
@@ -631,7 +633,7 @@ Categoría histórica y social de Java. La ficha [[abangan|Abangan]] sitúa su u
 
 ### Cabañismo
 
-Denominación aplicada a iglesias sabatarias chilenas que celebran la Fiesta de las Cabañas. Su transmisión a Perú incluye la [[cabanismo/alfredo-loje|asociación de Alfredo Loje]], antecedente de los [[israelitas|Israelitas del Nuevo Pacto Universal]]. Véase [[cabanismo|Cabañismo chileno]]. [142, 143]
+Denominación aplicada a iglesias sabatarias chilenas que celebran la Fiesta de las Cabañas. Su transmisión a Perú incluye la [[cabanismo|asociación de Alfredo Loje]], antecedente de los [[israelitas|Israelitas del Nuevo Pacto Universal]]. Véase [[cabanismo|Cabañismo chileno]]. [142, 143]
 
 ### Millerismo
 
@@ -676,6 +678,10 @@ Suguiá designa una unidad de discusión en el [[judaismo/fundamentos/talmud|Tal
 ### Bimá, minián y havdalá
 
 Bimá designa una plataforma litúrgica. Minián es el quórum exigido en la [[judaismo/fundamentos/sinagoga|sinagoga]] para determinados actos públicos. Havdalá señala, en muchos ritos, la separación entre Shabat y el tiempo ordinario mediante bendiciones y [[judaismo/fundamentos/simbologia|objetos rituales]]. [165, 166, 167]
+
+## Yehud, péser y Nuevo Pacto
+
+Yehud designa la provincia de Judá en época persa. Péser se usa para escritos de interpretación, como el comentario a Habacuc hallado cerca de Qumrán. Ambos se estudian en el [[judaismo|Judaísmo del Segundo Templo]]. La fórmula Nuevo Pacto figura en nombres de varias organizaciones con historia propia, entre ellas la asociación de Alfredo Loje tratada en [[cabanismo|Cabañismo chileno]]. [142, 143, 168, 169]
 
 ## Fuentes
 
@@ -867,3 +873,5 @@ Bimá designa una plataforma litúrgica. Minián es el quórum exigido en la [[j
 165. [Cambridge Guide to Jewish History, Religion, and Culture](https://www.cambridge.org/core/books/cambridge-guide-to-jewish-history-religion-and-culture/438BC591B4C19E60BFFC11D70B1F311E/listing).
 166. [Sefaria, biblioteca de liturgia](https://www.sefaria.org/texts/Liturgy).
 167. [The Jewish Museum, soporte de vela y recipiente de especias para havdalá](https://collections.thejewishmuseum.org/collection/18589-havdalah-candleholder-with-spice-container).
+168. [The Cambridge History of Judaism, Jewish Religious Life in the Persian Period](https://www.cambridge.org/core/books/abs/cambridge-history-of-judaism/jewish-religious-life-in-the-persian-period/F3F90A43368992B01450605736EA0A8E).
+169. [Museo de Israel, colección digital de los Rollos del Mar Muerto](https://dss.collections.imj.org.il/).

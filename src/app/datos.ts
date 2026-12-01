@@ -22,6 +22,7 @@ export interface EditorialArticulo {
   palabras: number;
   fuentes: string[];
   ficha: Record<string, string>;
+  titulo_indice?: string;
 }
 export interface Articulo {
   id: string; grupo: string; padre: string | null; titulo: string; html?: string;
@@ -115,7 +116,7 @@ export class Datos {
       }
       this.indice = [...indice.values()].sort((a, b) =>
         (a.orden ?? Number.MAX_SAFE_INTEGER) - (b.orden ?? Number.MAX_SAFE_INTEGER) ||
-        a.titulo.localeCompare(b.titulo, this.idioma));
+        (a.editorial?.titulo_indice ?? a.titulo).localeCompare(b.editorial?.titulo_indice ?? b.titulo, this.idioma));
       this.listo.set(true);
     } catch (e: any) {
       this.error.set(String(e?.message ?? e));

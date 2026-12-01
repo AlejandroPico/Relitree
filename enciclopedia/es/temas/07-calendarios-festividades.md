@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 3328
+palabras: 3383
 fuentes:
   - "https://aa.usno.navy.mil/faq/calendars"
   - "https://digitallibrary.un.org/record/4085431/files/A_AC.172_2025_L.2-EN.pdf"
@@ -167,6 +167,8 @@ fuentes:
   - "https://www.nli.org.il/en/discover/judaism/holidays"
   - "https://www.metmuseum.org/es/perspectives/tradition-and-celebration-across-the-jewish-calendar"
   - "https://www.metmuseum.org/art/collection/search/701115"
+  - "https://www.deadseascrolls.org.il/learn-about-the-scrolls/scrolls-content?locale=en_US"
+  - "https://www.sefaria.org/Leviticus.23"
 ---
 
 # Calendarios y festividades del mundo
@@ -529,6 +531,10 @@ El [[judaismo/fundamentos/festividades|calendario judío]] reúne meses de 29 o 
 
 En tisré se suceden Rosh Hashaná, Yom Kipur y Sucot. Entre Pésaj y Shavuot transcurre la cuenta del ómer. Calendarios y objetos de la cuenta documentan maneras de ordenar y hacer visible el intervalo. [150, 151, 152]
 
+## Reglas de calendario y observancia de las Cabañas
+
+Los rollos del desierto de Judea documentan discusiones y esquemas de cómputo en el periodo del [[judaismo|Segundo Templo]]. La fiesta del [[cabanismo|cabañismo chileno]] se entiende a partir de Levítico y de la lectura cristiana de sus iglesias. El origen textual de una fecha y los procedimientos de observancia pueden seguirse en documentos de cada grupo. [135, 153, 154]
+
 ## Fuentes
 
 - U.S. Naval Observatory. [Introduction to Calendars](https://aa.usno.navy.mil/faq/calendars).
@@ -695,3 +701,5 @@ En tisré se suceden Rosh Hashaná, Yom Kipur y Sucot. Entre Pésaj y Shavuot tr
 150. [Biblioteca Nacional de Israel, festividades judías](https://www.nli.org.il/en/discover/judaism/holidays).
 151. [Metropolitan Museum of Art, Tradition and Celebration Across the Jewish Calendar](https://www.metmuseum.org/es/perspectives/tradition-and-celebration-across-the-jewish-calendar).
 152. [Metropolitan Museum of Art, calendario para la cuenta del ómer](https://www.metmuseum.org/art/collection/search/701115).
+153. [Leon Levy Dead Sea Scrolls Digital Library, contenido y clases de manuscritos](https://www.deadseascrolls.org.il/learn-about-the-scrolls/scrolls-content?locale=en_US).
+154. [Levítico 23, calendario de las convocaciones](https://www.sefaria.org/Leviticus.23).
