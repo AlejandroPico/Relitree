@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 3383
+palabras: 3425
 fuentes:
   - "https://aa.usno.navy.mil/faq/calendars"
   - "https://digitallibrary.un.org/record/4085431/files/A_AC.172_2025_L.2-EN.pdf"
@@ -169,6 +169,9 @@ fuentes:
   - "https://www.metmuseum.org/art/collection/search/701115"
   - "https://www.deadseascrolls.org.il/learn-about-the-scrolls/scrolls-content?locale=en_US"
   - "https://www.sefaria.org/Leviticus.23"
+  - "https://bible.usccb.org/bible/2maccabees/1"
+  - "https://bible.usccb.org/bible/1maccabees/4"
+  - "https://www.sefaria.org/Shabbat.21b"
 ---
 
 # Calendarios y festividades del mundo
@@ -535,6 +538,10 @@ En tisré se suceden Rosh Hashaná, Yom Kipur y Sucot. Entre Pésaj y Shavuot tr
 
 Los rollos del desierto de Judea documentan discusiones y esquemas de cómputo en el periodo del [[judaismo|Segundo Templo]]. La fiesta del [[cabanismo|cabañismo chileno]] se entiende a partir de Levítico y de la lectura cristiana de sus iglesias. El origen textual de una fecha y los procedimientos de observancia pueden seguirse en documentos de cada grupo. [135, 153, 154]
 
+## La conmemoración de la dedicación macabea
+
+El altar fue dedicado de nuevo en el siglo II a. e. c. y los libros de los Macabeos presentan una celebración de ocho días. El Talmud transmite una explicación posterior centrada en el aceite. [[judaismo/historia/guerras-macabeas|Las guerras macabeas]] reúne sus contextos históricos. [155, 156, 157]
+
 ## Fuentes
 
 - U.S. Naval Observatory. [Introduction to Calendars](https://aa.usno.navy.mil/faq/calendars).
@@ -703,3 +710,6 @@ Los rollos del desierto de Judea documentan discusiones y esquemas de cómputo e
 152. [Metropolitan Museum of Art, calendario para la cuenta del ómer](https://www.metmuseum.org/art/collection/search/701115).
 153. [Leon Levy Dead Sea Scrolls Digital Library, contenido y clases de manuscritos](https://www.deadseascrolls.org.il/learn-about-the-scrolls/scrolls-content?locale=en_US).
 154. [Levítico 23, calendario de las convocaciones](https://www.sefaria.org/Leviticus.23).
+155. [2 Macabeos, texto antiguo, USCCB](https://bible.usccb.org/bible/2maccabees/1).
+156. [1 Macabeos 4, restauración del altar, USCCB](https://bible.usccb.org/bible/1maccabees/4).
+157. [Talmud babilónico, Shabat 21b](https://www.sefaria.org/Shabbat.21b).

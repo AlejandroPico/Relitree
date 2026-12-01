@@ -1,7 +1,7 @@
 ---
 estado: completo
 fase: E25
-palabras: 11036
+palabras: 11095
 titulo_indice: Judaísmo
 ficha_resumen: {"Periodo": "Hacia 516 o 515 a. e. c.–70 e. c.", "Ámbitos": "Judea, Samaria, Galilea y comunidades de la diáspora", "Marcos políticos": "Persa, helenístico, asmoneo, herodiano y romano", "Instituciones": "Templo, sacerdocio, sinagogas, hogares y asociaciones", "Fuentes": "Papiros de Elefantina, manuscritos del mar Muerto, Josefo, Filón, inscripciones y arqueología"}
 fuentes:
@@ -476,6 +476,10 @@ La etapa romana se puede estudiar a partir de dos clases de expansión. El progr
 Para empezar por el vocabulario de la alianza y la memoria antigua, pueden leerse [[judaismo/fundamentos/patriarcas|Abraham, Isaac y Jacob]], [[judaismo/fundamentos/exodo|Moisés y el Éxodo]] y [[judaismo/fundamentos/profetas|Los profetas de Israel]]. Los artículos sobre [[judaismo/fundamentos/tora|la Torá]] y [[judaismo/fundamentos/tanaj|el Tanaj]] explican el orden y la transmisión de las lecturas. El [[judaismo/fundamentos/templo|Templo de Jerusalén]] y la [[judaismo/fundamentos/sinagoga|vida sinagogal y comunitaria]] enlazan instituciones, documentos y materiales. La [[judaismo/fundamentos/simbologia|simbología judía]] y las [[judaismo/fundamentos/festividades|festividades]] permiten volver sobre imágenes y prácticas que siguieron cambiando.
 
 Para seguir la enseñanza posterior, el [[judaismo/fundamentos/talmud|Talmud y la ley oral]] y los [[judaismo/fundamentos/halaja|preceptos y la halajá]] presentan un trabajo de estudio, interpretación y aplicación que conserva materias antiguas y las dispone en formas nuevas. La [[judaismo/fundamentos/panorama|panorámica por épocas]] sitúa esos cambios en la continuidad de comunidades que crecieron y se desplazaron después de la destrucción del santuario. Leer en ese orden permite distinguir qué cuestiones llegan desde el tiempo del templo, cuáles cambian después del año 70 y qué testimonios sostienen la reconstrucción de cada etapa. [1, 2, 13, 35]
+
+## Historia del judaísmo
+
+El bloque Historia del judaísmo comienza con los [[judaismo/historia/reinos|reinos de Israel y Judá]] y el [[judaismo/historia/exilio|exilio de Babilonia]]. Las [[judaismo/historia/guerras-macabeas|guerras macabeas]] explican el paso a la dinastía asmonea y las [[judaismo/historia/guerras-judeorromanas|guerras judeo-romanas]] sitúan la caída del segundo santuario. Los estudios de los [[judaismo/historia/islam-medieval|judíos en el islam medieval]] y la [[judaismo/historia/sefarad|diáspora de Sefarad]] continúan el recorrido por las comunidades dispersas.
 
 ## Fuentes
 

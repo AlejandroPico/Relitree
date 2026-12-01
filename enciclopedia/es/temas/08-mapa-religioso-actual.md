@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 3564
+palabras: 3608
 fuentes:
   - "https://www.pewresearch.org/religion/2025/06/09/how-the-global-religious-landscape-changed-from-2010-to-2020/"
   - "https://www.pewresearch.org/religion/feature/religious-composition-by-country-2010-2020/"
@@ -189,6 +189,9 @@ fuentes:
   - "https://www.ranchocolibri.net/prolades/cra/regions/sam/bol/israelitas-scott.pdf"
   - "https://books.google.com/books/about/El_protestantismo_en_Chile.html?id=xJNXAAAAMAAJ"
   - "https://repositorio.ulisboa.pt/bitstream/10451/29859/1/ulsd731032_td_Carmen_Gonzalez_Hacha.pdf#page=65"
+  - "https://history.stanford.edu/publications/sephardi-jewry-history-judeo-spanish-community-14th-20th-centuries"
+  - "https://encyclopedia.ushmm.org/content/en/article/salonika"
+  - "https://catdir.loc.gov/catdir/toc/becites/ladino/63062107L.html"
 ---
 
 # Mapa religioso actual: demografía y tendencias
@@ -557,6 +560,10 @@ Un catálogo patrimonial incluye edificios históricos y un directorio de servic
 
 Las cifras de grupos sionistas citadas en 1962 y las estimaciones de miembros en Chile y Argentina del trabajo de Bargman publicado en 1994 se refieren a unidades y periodos diferentes. En [[cabanismo|Cabañismo chileno]] se explica qué fuente da cada dato y cómo se relaciona con la presencia posterior de los [[israelitas|Israelitas del Nuevo Pacto Universal]] en Perú. [150, 168, 169, 170]
 
+## Presencia histórica sefardí y alcance de los recuentos
+
+La [[judaismo/historia/sefarad|diáspora sefardí]] se documenta mediante trayectorias regionales. Ascendencia, rito, lengua y afiliación describen poblaciones distintas. Un recuento de congregaciones de Salónica en una fecha aporta datos históricos de esa ciudad. Los registros actuales de hablantes o de pertenencia requieren fuentes y definiciones propias. [171, 172, 173]
+
 ## Fuentes
 
 - Conrad Hackett y colaboradores. [How the Global Religious Landscape Changed From 2010 to 2020](https://www.pewresearch.org/religion/2025/06/09/how-the-global-religious-landscape-changed-from-2010-to-2020/). Pew Research Center, 2025.
@@ -745,3 +752,6 @@ Las cifras de grupos sionistas citadas en 1962 y las estimaciones de miembros en
 168. [Kenneth D. Scott, estudio histórico sobre los israelitas del Nuevo Pacto Universal, cap. II](https://www.ranchocolibri.net/prolades/cra/regions/sam/bol/israelitas-scott.pdf).
 169. [Ignacio Vergara, El protestantismo en Chile, 1962, ficha bibliográfica](https://books.google.com/books/about/El_protestantismo_en_Chile.html?id=xJNXAAAAMAAJ).
 170. [Daniel Bargman, estudio de 1994 sobre Benei Sión, recogido en la tesis de González Hacha](https://repositorio.ulisboa.pt/bitstream/10451/29859/1/ulsd731032_td_Carmen_Gonzalez_Hacha.pdf#page=65).
+171. [Esther Benbassa y Aron Rodrigue, Sephardi Jewry, historia de las comunidades judeoespañolas](https://history.stanford.edu/publications/sephardi-jewry-history-judeo-spanish-community-14th-20th-centuries).
+172. [United States Holocaust Memorial Museum, historia de Salónica](https://encyclopedia.ushmm.org/content/en/article/salonika).
+173. [Library of Congress, repertorio histórico de publicaciones en ladino](https://catdir.loc.gov/catdir/toc/becites/ladino/63062107L.html).

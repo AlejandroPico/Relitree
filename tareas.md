@@ -4,6 +4,14 @@ El registro de entregas recoge el trabajo incorporado. Las fases pendientes deta
 
 ## Registro de entregas
 
+- [x] Relitree 1.7.93. Publicadas 24.1–24.3. Creado el bloque Historia del judaísmo y revisados los seis temas de E01.
+  - 24.1 · [Reinos de Israel y Judá](enciclopedia/es/religiones/judaismo/historia/reinos.md). 5.034 palabras de cuerpo y 10 figuras acreditadas.
+  - 24.1 · [El exilio de Babilonia](enciclopedia/es/religiones/judaismo/historia/exilio.md). 5.005 palabras de cuerpo y 10 figuras acreditadas.
+  - 24.2 · [Las guerras macabeas](enciclopedia/es/religiones/judaismo/historia/guerras-macabeas.md). 5.046 palabras de cuerpo y 10 figuras acreditadas.
+  - 24.2 · [Las guerras judeo-romanas](enciclopedia/es/religiones/judaismo/historia/guerras-judeorromanas.md). 5.020 palabras de cuerpo y 11 figuras acreditadas.
+  - 24.3 · [Judíos en el islam medieval](enciclopedia/es/religiones/judaismo/historia/islam-medieval.md). 5.017 palabras de cuerpo y 10 figuras acreditadas.
+  - 24.3 · [La diáspora de Sefarad](enciclopedia/es/religiones/judaismo/historia/sefarad.md). 5.031 palabras de cuerpo y 11 figuras acreditadas.
+
 - [x] Relitree 1.7.92. La rama del índice se llama Judaísmo y su primer artículo conserva el título Judaísmo del Segundo Templo. Cabañismo chileno queda en una ficha con secciones y contiene el estudio de Alfredo Loje.
   - [Judaísmo del Segundo Templo](enciclopedia/es/religiones/judaismo.md). 11.036 palabras de cuerpo y 16 figuras acreditadas.
   - [Cabañismo chileno](enciclopedia/es/religiones/cabanismo.md). 10.142 palabras de cuerpo y 10 figuras acreditadas.

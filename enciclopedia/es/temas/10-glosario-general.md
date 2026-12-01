@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 3687
+palabras: 3729
 fuentes:
   - "https://github.com/AlejandroPico/Relitree/blob/main/agentes.md"
   - "https://plato.stanford.edu/entries/concept-religion/"
@@ -193,6 +193,10 @@ fuentes:
   - "https://collections.thejewishmuseum.org/collection/18589-havdalah-candleholder-with-spice-container"
   - "https://www.cambridge.org/core/books/abs/cambridge-history-of-judaism/jewish-religious-life-in-the-persian-period/F3F90A43368992B01450605736EA0A8E"
   - "https://dss.collections.imj.org.il/"
+  - "https://www.sbl-site.org/wp-content/uploads/2025/01/9781589839106_OA.pdf"
+  - "https://www.britishmuseum.org/collection/object/W_1938-0402-1"
+  - "https://www.libraries.cam.ac.uk/collections-and-archives/special-collections/genizah-collection-and-research-unit"
+  - "https://catdir.loc.gov/catdir/toc/becites/ladino/63062107L.html"
 ---
 
 # Glosario general
@@ -683,6 +687,10 @@ Bimá designa una plataforma litúrgica. Minián es el quórum exigido en la [[j
 
 Yehud designa la provincia de Judá en época persa. Péser se usa para escritos de interpretación, como el comentario a Habacuc hallado cerca de Qumrán. Ambos se estudian en el [[judaismo|Judaísmo del Segundo Templo]]. La fórmula Nuevo Pacto figura en nombres de varias organizaciones con historia propia, entre ellas la asociación de Alfredo Loje tratada en [[cabanismo|Cabañismo chileno]]. [142, 143, 168, 169]
 
+## Óstracon, guenizá y judeoespañol
+
+Óstracon designa un fragmento usado como superficie de escritura, como los de [[judaismo/historia/reinos|Samaria y Laquis]]. Guenizá se aplica a un depósito de escritos, como el de Fustat, estudiado en [[judaismo/historia/islam-medieval|el islam medieval]]. Judeoespañol designa variedades lingüísticas de comunidades de la [[judaismo/historia/sefarad|diáspora sefardí]]. [170, 171, 172, 173]
+
 ## Fuentes
 
 - Relitree. [Guía para agentes y colaboradores](https://github.com/AlejandroPico/Relitree/blob/main/agentes.md).
@@ -875,3 +883,7 @@ Yehud designa la provincia de Judá en época persa. Péser se usa para escritos
 167. [The Jewish Museum, soporte de vela y recipiente de especias para havdalá](https://collections.thejewishmuseum.org/collection/18589-havdalah-candleholder-with-spice-container).
 168. [The Cambridge History of Judaism, Jewish Religious Life in the Persian Period](https://www.cambridge.org/core/books/abs/cambridge-history-of-judaism/jewish-religious-life-in-the-persian-period/F3F90A43368992B01450605736EA0A8E).
 169. [Museo de Israel, colección digital de los Rollos del Mar Muerto](https://dss.collections.imj.org.il/).
+170. [Israel Finkelstein, The Forgotten Kingdom, arqueología e historia del norte](https://www.sbl-site.org/wp-content/uploads/2025/01/9781589839106_OA.pdf).
+171. [British Museum, cartas de Laquis](https://www.britishmuseum.org/collection/object/W_1938-0402-1).
+172. [Cambridge University Libraries, Genizah Collection and Research Unit](https://www.libraries.cam.ac.uk/collections-and-archives/special-collections/genizah-collection-and-research-unit).
+173. [Library of Congress, repertorio histórico de publicaciones en ladino](https://catdir.loc.gov/catdir/toc/becites/ladino/63062107L.html).

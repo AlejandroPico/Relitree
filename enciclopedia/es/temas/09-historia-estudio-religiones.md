@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 3575
+palabras: 3614
 fuentes:
   - "https://www.press.jhu.edu/books/title/1644/genealogies-religion"
   - "https://plato.stanford.edu/entries/concept-religion/"
@@ -220,6 +220,10 @@ fuentes:
   - "https://www.cambridge.org/core/books/abs/cambridge-history-of-judaism/jewish-religious-life-in-the-persian-period/F3F90A43368992B01450605736EA0A8E"
   - "https://elephantine.smb.museum/"
   - "https://books.google.com/books/about/Asociaci%C3%B3n_evang%C3%A9lica_de_la_Misi%C3%B3n_Is.html?id=lvC-xgEACAAJ"
+  - "https://collections.louvre.fr/en/ark:/53355/cl010120339"
+  - "https://www.britishmuseum.org/collection/object/W_1848-1104-1"
+  - "https://compass.onlinelibrary.wiley.com/doi/10.1111/rec3.12207"
+  - "https://www.britishmuseum.org/sites/default/files/2019-10/Babylon_Teachers_Resource.pdf"
 ---
 
 # Historia del estudio de las religiones
@@ -600,6 +604,10 @@ Las inscripciones del [[judaismo/fundamentos/templo|Templo de Jerusalén]] aport
 
 Los papiros de Elefantina permiten estudiar una comunidad judía en el Egipto persa y comparar una petición administrativa con los relatos de reconstrucción de Jerusalén. El artículo del [[judaismo|Segundo Templo]] contextualiza ese archivo. En el [[cabanismo|cabañismo]], el viaje y los impresos de Loje se conocen mediante reconstrucciones que atribuyen fechas a actos distintos. [170, 196, 197, 198]
 
+## Documentos externos para la historia de Judá
+
+La estela de Mesá y el Obelisco Negro sitúan a los [[judaismo/historia/reinos|reinos de Israel y Judá]] en sus relaciones regionales. La crónica de 597 y las tablillas del entorno babilónico permiten examinar el [[judaismo/historia/exilio|exilio]] con clases de evidencia diferentes. [199, 200, 201, 202]
+
 ## Fuentes
 
 - Talal Asad. [Genealogies of Religion](https://www.press.jhu.edu/books/title/1644/genealogies-religion). Johns Hopkins University Press, 1993.
@@ -819,3 +827,7 @@ Los papiros de Elefantina permiten estudiar una comunidad judía en el Egipto pe
 196. [The Cambridge History of Judaism, Jewish Religious Life in the Persian Period](https://www.cambridge.org/core/books/abs/cambridge-history-of-judaism/jewish-religious-life-in-the-persian-period/F3F90A43368992B01450605736EA0A8E).
 197. [Staatliche Museen zu Berlin y colaboradores, proyecto Elefantina](https://elephantine.smb.museum/).
 198. [Abel B. Paucar Ambrosio, Asociación evangélica de la Misión Israelita del Nuevo Pacto Universal, Lima, 1985, ficha y resumen](https://books.google.com/books/about/Asociaci%C3%B3n_evang%C3%A9lica_de_la_Misi%C3%B3n_Is.html?id=lvC-xgEACAAJ).
+199. [Museo del Louvre, estela de Mesá](https://collections.louvre.fr/en/ark:/53355/cl010120339).
+200. [British Museum, Obelisco Negro de Salmanasar III](https://www.britishmuseum.org/collection/object/W_1848-1104-1).
+201. [Laurie E. Pearce, Cuneiform Sources for Judeans in Babylonia](https://compass.onlinelibrary.wiley.com/doi/10.1111/rec3.12207).
+202. [British Museum, Babilonia, cronología y crónicas de Nabucodonosor](https://www.britishmuseum.org/sites/default/files/2019-10/Babylon_Teachers_Resource.pdf).

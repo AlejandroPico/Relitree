@@ -1,7 +1,7 @@
 ---
 estado: completo
 fase: E18
-palabras: 10221
+palabras: 10244
 ficha_resumen: {"Nombre": "Asociación Evangélica de la Misión Israelita del Nuevo Pacto Universal.", "Origen": "Ministerio de Ezequiel Ataucusi Gamonal en Perú.", "Prácticas": "Lectura bíblica, observancia del sábado y conmemoraciones.", "Organización": "La misión religiosa y el partido FREPAP tienen trayectorias propias."}
 fuentes:
   - "https://aeminpu.org.pe/"
@@ -441,6 +441,10 @@ Hay una consecuencia para la representación cartográfica del movimiento. El lu
 | 1989 | Formación del FREPAP. | [7, 20] |
 | 2000 | Muerte de Ataucusi y nueva etapa de sucesión. | [2, 11, 12] |
 | 2020 | El FREPAP obtiene quince escaños en las elecciones congresales extraordinarias. | [21, 22] |
+
+## Historia del judaísmo
+
+Los [[judaismo/historia/reinos|reinos de Israel y Judá]] se estudian en el artículo de Historia del judaísmo, con enlaces a testimonios arqueológicos, epigráficos y bíblicos.
 
 ## Fuentes
 

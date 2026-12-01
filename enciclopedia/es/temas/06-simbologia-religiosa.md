@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 3541
+palabras: 3581
 fuentes:
   - "https://resources.metmuseum.org/resources/metpublications/pdf/The_Art_of_South_and_Southeast_Asia_A_Resource_for_Educators.pdf"
   - "https://github.com/AlejandroPico/Relitree/blob/main/agentes.md"
@@ -161,6 +161,7 @@ fuentes:
   - "https://www.imj.org.il/en/exhibitions/reflections-temple"
   - "https://www.ranchocolibri.net/prolades/cra/regions/sam/bol/israelitas-scott.pdf"
   - "https://www.sefaria.org/Leviticus.23"
+  - "https://ashmolean.web.ox.ac.uk/tetradrachm-judaea"
 ---
 
 # Simbología religiosa comparada
@@ -521,6 +522,10 @@ El hexagrama se estudia en el soporte y la institución que lo emplearon. En Pra
 
 En [[judaismo|el judaísmo del Segundo Templo]], la piedra de Magdala permite estudiar la menorá dentro de una sala de reunión. En el [[cabanismo|cabañismo chileno]], la estructura temporal da nombre popular a varias iglesias que celebraban la Fiesta de las Cabañas. Su sentido se estudia con el relato de Levítico y las descripciones del rito recogidas en Chile. [144, 145, 146]
 
+## Motivos religiosos en soportes políticos
+
+El arco de Tito representa la menorá dentro de un triunfo imperial. Algunos tipos monetarios de Bar Kojba se han interpretado como representaciones del santuario. [[judaismo/historia/guerras-judeorromanas|Las guerras judeo-romanas]] sitúa los dos motivos por su emisor, su fecha y su soporte. [138, 147]
+
 ## Fuentes
 
 - The Metropolitan Museum of Art. [The Art of South and Southeast Asia: A Resource for Educators](https://resources.metmuseum.org/resources/metpublications/pdf/The_Art_of_South_and_Southeast_Asia_A_Resource_for_Educators.pdf). Apartados de iconografía budista.
@@ -682,3 +687,4 @@ En [[judaismo|el judaísmo del Segundo Templo]], la piedra de Magdala permite es
 144. [Museo de Israel, Reflections of the Temple](https://www.imj.org.il/en/exhibitions/reflections-temple).
 145. [Kenneth D. Scott, estudio histórico sobre los israelitas del Nuevo Pacto Universal, cap. II](https://www.ranchocolibri.net/prolades/cra/regions/sam/bol/israelitas-scott.pdf).
 146. [Levítico 23, calendario de las convocaciones](https://www.sefaria.org/Leviticus.23).
+147. [Ashmolean Museum, tetradracma de Judea de la revuelta de Bar Kojba](https://ashmolean.web.ox.ac.uk/tetradrachm-judaea).

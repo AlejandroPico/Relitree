@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 3925
+palabras: 3960
 fuentes:
   - "https://ich.unesco.org/en/RL/vedic-chanting-00062"
   - "https://suttacentral.net/about"
@@ -193,6 +193,8 @@ fuentes:
   - "https://www.deadseascrolls.org.il/learn-about-the-scrolls/scrolls-content?locale=en_US"
   - "https://dss.collections.imj.org.il/"
   - "https://academic.oup.com/yale-scholarship-online/book/29755"
+  - "https://www.sefaria.org/Guide_for_the_Perplexed"
+  - "https://archive.org/details/biblia-de-ferrara_202307"
 ---
 
 # Textos sagrados del mundo comparados
@@ -587,6 +589,10 @@ El [[judaismo/fundamentos/halaja|estudio de los preceptos y la halajá]] reúne 
 
 Entre las fuentes del [[judaismo|Judaísmo del Segundo Templo]] hay copias distintas de un mismo libro y traducciones griegas. El Gran Rollo de Isaías permite comparar formas de escritura y variantes. En el [[cabanismo|cabañismo chileno]], los impresos de Alfredo Loje documentan la transmisión moderna de una lectura de Levítico y de su ciclo de solemnidades. [150, 174, 175, 176]
 
+## Los manuscritos de la Guenizá y la imprenta sefardí
+
+Los estudios sobre [[judaismo/historia/islam-medieval|el islam medieval]] permiten seguir el uso del judeoárabe en cartas, comentarios y tratados. En la [[judaismo/historia/sefarad|diáspora sefardí]], la Biblia de Ferrara de 1553 documenta otro medio de transmisión en lengua española. [173, 177, 178]
+
 ## Fuentes
 
 - UNESCO. [Tradition of Vedic chanting](https://ich.unesco.org/en/RL/vedic-chanting-00062).
@@ -779,3 +785,5 @@ Entre las fuentes del [[judaismo|Judaísmo del Segundo Templo]] hay copias disti
 174. [Leon Levy Dead Sea Scrolls Digital Library, contenido y clases de manuscritos](https://www.deadseascrolls.org.il/learn-about-the-scrolls/scrolls-content?locale=en_US).
 175. [Museo de Israel, colección digital de los Rollos del Mar Muerto](https://dss.collections.imj.org.il/).
 176. [Timothy H. Lim, The Formation of the Jewish Canon, Yale University Press](https://academic.oup.com/yale-scholarship-online/book/29755).
+177. [Sefaria, Guía de perplejos](https://www.sefaria.org/Guide_for_the_Perplexed).
+178. [Internet Archive, edición digital de la Biblia de Ferrara](https://archive.org/details/biblia-de-ferrara_202307).
