@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 3739
+palabras: 3772
 fuentes:
   - "https://aa.usno.navy.mil/faq/calendars"
   - "https://digitallibrary.un.org/record/4085431/files/A_AC.172_2025_L.2-EN.pdf"
@@ -192,6 +192,9 @@ fuentes:
   - "https://www.chabad.org/library/article_cdo/aid/147749/jewish/19-Kislev.htm"
   - "https://www.chabad.org/library/article_cdo/aid/2221/jewish/Appendix-Moscow-1927.htm"
   - "https://www.uni-potsdam.de/en/js-rw/jewish-studies/research-projects/haskalah-in-dialogue"
+  - "https://www.ccarpress.org/9780881231144/mishkan-tfilah-a-reform-siddur-non-transliterated-shabbat-weekdays-festivals/"
+  - "https://reformjudaism.org/beliefs-practices"
+  - "https://www.rabbinicalassembly.org/resources/lev-shalem-series"
 ---
 
 # Calendarios y festividades del mundo
@@ -590,6 +593,10 @@ Las interpretaciones del nueve de av en el [[sabateismo|sabateísmo]] muestran c
 
 El 19 de Kislev y los días 12 y 13 de Tamuz tienen usos conmemorativos en [[jabad|Jabad-Lubavitch]]. El calendario hebreo también sirvió para fechar publicaciones de la [[haskala|Haskalá]], con una función editorial distinta de la observancia religiosa. [175, 176, 177]
 
+## Shabat y grandes fiestas en la vida congregacional
+
+Los libros y los programas de [[judaismo-reformista|judaísmo reformista]] y [[judaismo-conservador|judaísmo conservador]] permiten distinguir el calendario hebreo compartido, el orden litúrgico de los servicios y la forma en que un centro organiza su participación. [178, 179, 180]
+
 ## Fuentes
 
 - U.S. Naval Observatory. [Introduction to Calendars](https://aa.usno.navy.mil/faq/calendars).
@@ -781,3 +788,6 @@ El 19 de Kislev y los días 12 y 13 de Tamuz tienen usos conmemorativos en [[jab
 175. [Chabad.org, recursos sobre el 19 de Kislev](https://www.chabad.org/library/article_cdo/aid/147749/jewish/19-Kislev.htm).
 176. [Chabad.org, «Appendix: Moscow, 1927», extractos del diario y fecha conmemorativa](https://www.chabad.org/library/article_cdo/aid/2221/jewish/Appendix-Moscow-1927.htm).
 177. [Universidad de Potsdam, Haskalah in Dialogue, prensa e intercambios intelectuales](https://www.uni-potsdam.de/en/js-rw/jewish-studies/research-projects/haskalah-in-dialogue).
+178. [CCAR Press, Mishkan T’filah: sidur para sábados, días laborables y fiestas](https://www.ccarpress.org/9780881231144/mishkan-tfilah-a-reform-siddur-non-transliterated-shabbat-weekdays-festivals/).
+179. [Union for Reform Judaism, prácticas y calendario](https://reformjudaism.org/beliefs-practices).
+180. [Rabbinical Assembly, serie litúrgica Lev Shalem](https://www.rabbinicalassembly.org/resources/lev-shalem-series).

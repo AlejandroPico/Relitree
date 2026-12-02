@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 3888
+palabras: 3925
 fuentes:
   - "https://resources.metmuseum.org/resources/metpublications/pdf/The_Art_of_South_and_Southeast_Asia_A_Resource_for_Educators.pdf"
   - "https://github.com/AlejandroPico/Relitree/blob/main/agentes.md"
@@ -185,6 +185,10 @@ fuentes:
   - "https://commons.wikimedia.org/wiki/Category:770_replica_in_Kfar_Chabad"
   - "https://germanhistorydocs.org/en/the-holy-roman-empire-1648-1815/moses-mendelssohn-jerusalem-or-on-religious-power-and-judaism-1783"
   - "https://www.uni-potsdam.de/en/js-rw/jewish-studies/research-projects/haskalah-in-dialogue"
+  - "https://wsupress.wayne.edu/9780814325551/"
+  - "https://www.shmh.de/1817-landmarks-the-new-israelite-temple-association-additional-info/"
+  - "https://jps.org/books/modern-conservative-judaism/"
+  - "https://www.rabbinicalassembly.org/resources/lev-shalem-series"
 ---
 
 # Simbología religiosa comparada
@@ -577,6 +581,10 @@ Los retratos de Shabetai se sitúan por su edición y procedencia en [[sabateism
 
 La dirección 770 Eastern Parkway sirve para reconocer el centro histórico de [[jabad|Jabad-Lubavitch]] y la relación de varias réplicas con él. En la [[haskala|Haskalá]], las portadas de Jerusalén y Ha-Measef permiten situar textos por su edición, lengua y fecha. [167, 168, 169, 170]
 
+## El lugar del instrumento y del arca en la sinagoga
+
+El artículo de [[judaismo-reformista|judaísmo reformista]] sitúa el órgano en la historia del culto público de varias congregaciones. La ficha de [[judaismo-conservador|judaísmo conservador]] examina el arca y los rollos desde su procedencia y su función en el servicio. [171, 172, 173, 174]
+
 ## Fuentes
 
 - The Metropolitan Museum of Art. [The Art of South and Southeast Asia: A Resource for Educators](https://resources.metmuseum.org/resources/metpublications/pdf/The_Art_of_South_and_Southeast_Asia_A_Resource_for_Educators.pdf). Apartados de iconografía budista.
@@ -762,3 +770,7 @@ La dirección 770 Eastern Parkway sirve para reconocer el centro histórico de [
 168. [Wikimedia Commons, colección de vistas de la réplica de 770 en Kfar Jabad](https://commons.wikimedia.org/wiki/Category:770_replica_in_Kfar_Chabad).
 169. [Moses Mendelssohn, Jerusalén (1783), selección de German History in Documents and Images](https://germanhistorydocs.org/en/the-holy-roman-empire-1648-1815/moses-mendelssohn-jerusalem-or-on-religious-power-and-judaism-1783).
 170. [Universidad de Potsdam, Haskalah in Dialogue, prensa e intercambios intelectuales](https://www.uni-potsdam.de/en/js-rw/jewish-studies/research-projects/haskalah-in-dialogue).
+171. [Michael A. Meyer, Response to Modernity: A History of the Reform Movement in Judaism](https://wsupress.wayne.edu/9780814325551/).
+172. [Stiftung Historische Museen Hamburg, la asociación del nuevo templo israelita](https://www.shmh.de/1817-landmarks-the-new-israelite-temple-association-additional-info/).
+173. [Elliot N. Dorff, Modern Conservative Judaism, Jewish Publication Society](https://jps.org/books/modern-conservative-judaism/).
+174. [Rabbinical Assembly, serie litúrgica Lev Shalem](https://www.rabbinicalassembly.org/resources/lev-shalem-series).

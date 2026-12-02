@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 3933
+palabras: 3973
 fuentes:
   - "https://www.pewresearch.org/religion/2025/06/09/how-the-global-religious-landscape-changed-from-2010-to-2020/"
   - "https://www.pewresearch.org/religion/feature/religious-composition-by-country-2010-2020/"
@@ -617,6 +617,10 @@ Las cartas del [[sabateismo|sabateísmo]] indican dónde llegó una noticia y lo
 ## Redes de centros y círculos de lectores
 
 Los directorios de [[jabad|Jabad-Lubavitch]] muestran sedes y actividades, con una cobertura diferente de una encuesta de identificación religiosa. La presencia histórica de la [[haskala|Haskalá]] se reconoce por escuelas, autores y publicaciones de lugares y periodos concretos. [187, 197, 198, 199]
+
+## Identificación reformista y conservadora en Estados Unidos
+
+En la encuesta de Pew sobre adultos judíos de Estados Unidos realizada en 2019 y 2020, el 37 % se identificó como [[judaismo-reformista|reformista]] y el 17 % como [[judaismo-conservador|conservador]]. La identificación por encuesta es una medida distinta del registro de una congregación. [187]
 
 ## Fuentes
 

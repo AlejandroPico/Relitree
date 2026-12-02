@@ -1,7 +1,7 @@
 ---
 estado: completo
 fase: E25
-palabras: 11380
+palabras: 11410
 titulo_indice: Judaísmo
 ficha_resumen: {"Periodo": "Hacia 516 o 515 a. e. c.–70 e. c.", "Ámbitos": "Judea, Samaria, Galilea y comunidades de la diáspora", "Marcos políticos": "Persa, helenístico, asmoneo, herodiano y romano", "Instituciones": "Templo, sacerdocio, sinagogas, hogares y asociaciones", "Fuentes": "Papiros de Elefantina, manuscritos del mar Muerto, Josefo, Filón, inscripciones y arqueología"}
 fuentes:
@@ -506,6 +506,10 @@ La ficha de [[judaismo-helenistico|Judaísmo helenístico]] sigue la traducción
 ## Jabad-Lubavitch y la Haskalá
 
 [[jabad|Jabad-Lubavitch]] recorre la tradición de estudio del Tania, sus dirigentes y la red de centros. [[haskala|Haskalá]] estudia la Ilustración judía a través de sus escuelas, traducciones, debates y publicaciones.
+
+## Los movimientos reformista y conservador
+
+[[judaismo-reformista|Judaísmo reformista]] recorre las reformas litúrgicas europeas, sus plataformas y las congregaciones progresistas. [[judaismo-conservador|Judaísmo conservador]] sigue el estudio histórico de la ley judía y la formación de las redes masortíes.
 
 ## Fuentes
 

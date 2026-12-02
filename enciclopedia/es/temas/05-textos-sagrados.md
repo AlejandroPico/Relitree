@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 4251
+palabras: 4289
 fuentes:
   - "https://ich.unesco.org/en/RL/vedic-chanting-00062"
   - "https://suttacentral.net/about"
@@ -218,6 +218,9 @@ fuentes:
   - "https://www.chabad.org/theJewishWoman/article_cdo/aid/2567932/jewish/Accessing-the-Hidden-Love.htm"
   - "https://plato.stanford.edu/entries/mendelssohn/"
   - "https://www.die-bibel.de/ressourcen/wibilex/altes-testament/mendelssohn-moses"
+  - "https://www.ccarpress.org/9780881231144/mishkan-tfilah-a-reform-siddur-non-transliterated-shabbat-weekdays-festivals/"
+  - "https://www.rabbinicalassembly.org/resources/lev-shalem-series"
+  - "https://openlibrary.org/books/OL8337109M/Siddur_Sim_Shalom"
 ---
 
 # Textos sagrados del mundo comparados
@@ -644,6 +647,10 @@ El [[sabateismo|Sabateísmo]] distingue las cartas de Natán de Gaza de sus copi
 
 En [[jabad|Jabad-Lubavitch]], el Tania reúne partes de géneros y propósitos diferentes. La [[haskala|Haskalá]] desarrolló proyectos como el Biur, que distingue el texto hebreo, su traducción alemana en caracteres hebreos y el comentario. [198, 199, 200, 201]
 
+## Sidur, traducción y comentario en dos movimientos judíos
+
+En el [[judaismo-reformista|judaísmo reformista]], Mishkan T’filah ofrece distintos formatos para leer, traducir o transliterar las plegarias. En el [[judaismo-conservador|conservador]], las ediciones de Sim Shalom y Lev Shalem permiten comparar oración en hebreo, traducción y notas para la congregación. [202, 203, 204]
+
 ## Fuentes
 
 - UNESCO. [Tradition of Vedic chanting](https://ich.unesco.org/en/RL/vedic-chanting-00062).
@@ -861,3 +868,6 @@ En [[jabad|Jabad-Lubavitch]], el Tania reúne partes de géneros y propósitos d
 199. [Chabad.org, «Accessing the Hidden Love», con referencia a la primera edición del Tania](https://www.chabad.org/theJewishWoman/article_cdo/aid/2567932/jewish/Accessing-the-Hidden-Love.htm).
 200. [Stanford Encyclopedia of Philosophy, «Moses Mendelssohn»](https://plato.stanford.edu/entries/mendelssohn/).
 201. [Deutsche Bibelgesellschaft, WiBiLex, «Mendelssohn, Moses»](https://www.die-bibel.de/ressourcen/wibilex/altes-testament/mendelssohn-moses).
+202. [CCAR Press, Mishkan T’filah: sidur para sábados, días laborables y fiestas](https://www.ccarpress.org/9780881231144/mishkan-tfilah-a-reform-siddur-non-transliterated-shabbat-weekdays-festivals/).
+203. [Rabbinical Assembly, serie litúrgica Lev Shalem](https://www.rabbinicalassembly.org/resources/lev-shalem-series).
+204. [Jules Harlow, Siddur Sim Shalom, registro bibliográfico](https://openlibrary.org/books/OL8337109M/Siddur_Sim_Shalom).

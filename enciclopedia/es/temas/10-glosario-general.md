@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 4083
+palabras: 4130
 fuentes:
   - "https://github.com/AlejandroPico/Relitree/blob/main/agentes.md"
   - "https://plato.stanford.edu/entries/concept-religion/"
@@ -221,6 +221,10 @@ fuentes:
   - "https://www.sefaria.org/Tanya"
   - "https://queenschabad.org/shluchim/"
   - "https://encyclopedia.yivo.org/article/10"
+  - "https://masortiolami.org/resource/emet-vemunah-statement-of-principles-of-conservative"
+  - "https://www.pewresearch.org/religious-landscape-study/2016/03/08/israels-religiously-divided-society/"
+  - "https://www.rabbinicalassembly.org/jewish-law/committee-jewish-law-and-standards"
+  - "https://www.ccarnet.org/rabbinic-voice/reform-responsa/"
 ---
 
 # Glosario general
@@ -743,6 +747,10 @@ Dönme es una denominación histórica aplicada a comunidades de conversos del �
 
 Beinoní designa una figura de la exposición del Tania sobre la vida interior. Shalíaj es un emisario, con funciones concretas en la red de [[jabad|Jabad-Lubavitch]]. Maskil, plural maskilim, designa a participantes de la [[haskala|Haskalá]] en un contexto histórico determinado. [195, 196, 197]
 
+## Masortí y responsum
+
+Masortí designa una red vinculada al [[judaismo-conservador|judaísmo conservador]] y tiene en Israel un uso más amplio como autodescripción de personas tradicionales. Un responsum o teshuvá responde a una consulta con fuentes y argumentos jurídicos. Las instituciones del [[judaismo-reformista|judaísmo reformista]] y del judaísmo conservador han desarrollado repertorios propios. [198, 199, 200, 201]
+
 ## Fuentes
 
 - Relitree. [Guía para agentes y colaboradores](https://github.com/AlejandroPico/Relitree/blob/main/agentes.md).
@@ -963,3 +971,7 @@ Beinoní designa una figura de la exposición del Tania sobre la vida interior. 
 195. [Schneur Zalman de Liadí, Tania, edición textual de Sefaria](https://www.sefaria.org/Tanya).
 196. [Chabad Lubavitch of Queens, directorio regional de emisarios](https://queenschabad.org/shluchim/).
 197. [YIVO Encyclopedia of Jews in Eastern Europe, «Haskalah»](https://encyclopedia.yivo.org/article/10).
+198. [Masorti Olami, Emet ve-Emunah y documentos de principios](https://masortiolami.org/resource/emet-vemunah-statement-of-principles-of-conservative).
+199. [Pew Research Center, Israel’s Religiously Divided Society](https://www.pewresearch.org/religious-landscape-study/2016/03/08/israels-religiously-divided-society/).
+200. [Rabbinical Assembly, Committee on Jewish Law and Standards](https://www.rabbinicalassembly.org/jewish-law/committee-jewish-law-and-standards).
+201. [CCAR, colección de responsa](https://www.ccarnet.org/rabbinic-voice/reform-responsa/).

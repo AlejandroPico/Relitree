@@ -7,10 +7,18 @@
   "importancia": 1,
   "padres": [
     {
-      "id": "judaismo-reformista",
-      "relacion": "cisma"
+      "id": "rabinico",
+      "relacion": "reforma"
     }
   ],
-  "influencias": [],
-  "icono": null
+  "influencias": [
+    "judaismo-reformista"
+  ],
+  "icono": {
+    "archivo": "icono.svg",
+    "fuente": "propio",
+    "motivo": "sidur abierto sobre un atril",
+    "licencia": "Dibujo original de Relitree",
+    "autor": "Relitree"
+  }
 }

@@ -1,6 +1,8 @@
 # Relitree
 
-**Versión 1.8.1**
+**Versión 1.8.2**
+
+Entrega 26.1. Publicadas las fichas de [Judaísmo reformista](enciclopedia/es/religiones/judaismo-reformista.md) y [Judaísmo conservador](enciclopedia/es/religiones/judaismo-conservador.md).
 
 La enciclopedia permite ampliar el símbolo de cada tradición y compartir enlaces directos a artículos y secciones.
 

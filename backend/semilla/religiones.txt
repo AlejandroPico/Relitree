@@ -117,7 +117,7 @@ cabala|Cábala|eur|1180||eso|2|rabinico|neoplatonismo|Mística judía medieval d
 jasidismo|Jasidismo|eur|1740||mon|2|rabinico|cabala|Avivamiento místico y popular del judaísmo de Europa oriental, iniciado por el Baal Shem Tov.
 judaismo-reformista|Judaísmo reformista|eur|1810||mon|2|rabinico:reforma||Corriente liberal nacida en Alemania que adapta la práctica judía a la modernidad.
 judaismo-ortodoxo|Judaísmo ortodoxo moderno|eur|1851||mon|2|rabinico||Respuesta tradicionalista a la Reforma, fiel a la ley judía en su integridad.
-judaismo-conservador|Judaísmo conservador|nam|1886||mon|1|judaismo-reformista:cisma||Vía intermedia que conserva la tradición admitiendo su evolución histórica.
+judaismo-conservador|Judaísmo conservador|nam|1886||mon|1|rabinico:reforma|judaismo-reformista|Movimiento judío también llamado masortí. Desarrolló instituciones de culto y enseñanza que estudian la formación histórica de la tradición y aplican la halajá mediante decisiones rabínicas.
 cristianismo|Cristianismo|opr|30||mon|5|judaismo|griega|Nace del judaísmo en torno a Jesús de Nazaret, confesado como Mesías e Hijo de Dios; hoy es la religión con más fieles.
 gnosticismo|Gnosticismo|opr|100|500|dua|2|cristianismo|platonismo,judaismo|Corrientes que buscaban la salvación por un conocimiento secreto y veían el mundo material como obra de un dios inferior.
 marcionismo|Marcionismo|opr|144|500|dua|1|cristianismo:cisma||Iglesia de Marción, que rechazaba el Antiguo Testamento y distinguía dos dioses.

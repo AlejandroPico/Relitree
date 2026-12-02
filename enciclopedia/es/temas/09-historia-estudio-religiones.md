@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 3918
+palabras: 3955
 fuentes:
   - "https://www.press.jhu.edu/books/title/1644/genealogies-religion"
   - "https://plato.stanford.edu/entries/concept-religion/"
@@ -248,6 +248,9 @@ fuentes:
   - "https://press.princeton.edu/books/paperback/9780691154428/the-rebbe"
   - "https://encyclopedia.yivo.org/article.aspx/Krochmal_Nahman"
   - "https://mannheim.judaicalink.org/data/yivo/rapoport_shelomoh_yehudah"
+  - "https://wsupress.wayne.edu/9780814325551/"
+  - "https://cup.columbia.edu/book/the-birth-of-conservative-judaism/9780231526777/"
+  - "https://schechter.edu/from-breslau-to-jerusalem-a-vision-for-the-future-based-on-the-past/"
 ---
 
 # Historia del estudio de las religiones
@@ -660,6 +663,10 @@ Gershom Scholem cotejó cartas, tratados y testimonios del [[sabateismo|sabateí
 
 Las biografías de [[jabad|Jabad-Lubavitch]] se cotejan con archivos, sedes y publicaciones. Para la [[haskala|Haskalá]], la trayectoria de Krochmal y la edición póstuma de su obra permiten seguir vínculos con el estudio histórico moderno de la tradición judía. [223, 224, 225, 226]
 
+## Historia de los textos e instituciones de formación rabínica
+
+Las fichas de [[judaismo-reformista|judaísmo reformista]] y [[judaismo-conservador|judaísmo conservador]] comparan la formación de sus instituciones y el papel de la investigación histórica. Sus acuerdos, libros de culto y archivos permiten seguir decisiones distintas en Alemania y Estados Unidos. [227, 228, 229]
+
 ## Fuentes
 
 - Talal Asad. [Genealogies of Religion](https://www.press.jhu.edu/books/title/1644/genealogies-religion). Johns Hopkins University Press, 1993.
@@ -907,3 +914,6 @@ Las biografías de [[jabad|Jabad-Lubavitch]] se cotejan con archivos, sedes y pu
 224. [Samuel Heilman y Menachem Friedman, The Rebbe: The Life and Afterlife of Menachem Mendel Schneerson](https://press.princeton.edu/books/paperback/9780691154428/the-rebbe).
 225. [YIVO, «Krochmal, Naḥman»](https://encyclopedia.yivo.org/article.aspx/Krochmal_Nahman).
 226. [JudaicaLink Mannheim, registro de Shelomoh Yehudah Rapoport y referencia a YIVO](https://mannheim.judaicalink.org/data/yivo/rapoport_shelomoh_yehudah).
+227. [Michael A. Meyer, Response to Modernity: A History of the Reform Movement in Judaism](https://wsupress.wayne.edu/9780814325551/).
+228. [Michael R. Cohen, The Birth of Conservative Judaism, Columbia University Press](https://cup.columbia.edu/book/the-birth-of-conservative-judaism/9780231526777/).
+229. [The Schechter Institutes, From Breslau to Jerusalem](https://schechter.edu/from-breslau-to-jerusalem-a-vision-for-the-future-based-on-the-past/).

@@ -12,5 +12,11 @@
     }
   ],
   "influencias": [],
-  "icono": null
+  "icono": {
+    "archivo": "icono.svg",
+    "fuente": "propio",
+    "motivo": "órgano de tubos del culto reformado de Hamburgo",
+    "licencia": "Dibujo original de Relitree",
+    "autor": "Relitree"
+  }
 }

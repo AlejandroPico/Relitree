@@ -417,6 +417,16 @@ def _():
     )
 
 
+@motivo("organo_reformista", "órgano de tubos del culto reformado de Hamburgo")
+def _():
+    return P("M18 82H82V57H18ZM26 57V34H35V57M42 57V20H49V57M51 57V20H58V57M65 57V34H74V57M28 66H72M34 74H66")
+
+
+@motivo("atril_masorti", "sidur abierto sobre un atril")
+def _():
+    return P("M49 32C42 24 31 22 17 26V58C31 54 42 57 49 62C58 57 69 54 83 58V26C69 22 58 24 49 32ZM49 32V62M43 69V83M56 69V83M35 83H64")
+
+
 @motivo("libro_luz", "libro abierto y luz de la razón")
 def _():
     return P("M50 40C40 34 26 34 16 38V78C26 74 40 74 50 80C60 74 74 74 84 78V38C74 34 60 34 50 40Z") + P("M50 40V80") + P("M50 30V12M40 20L44 26M60 20L56 26", 'stroke-width="3.5"')
@@ -1259,6 +1269,8 @@ def _():
 
 
 ASIGNACION = {
+    "judaismo-reformista": "organo_reformista",
+    "judaismo-conservador": "atril_masorti",
     'hesicasmo': 'cordon_oracion_hesicasta',
     'viejos-creyentes': 'lestovka_rito_antiguo',
     'uniatas': 'evangeliario_oriental',

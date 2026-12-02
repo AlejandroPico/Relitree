@@ -465,7 +465,7 @@ Estado editorial. Completos 12 de 12 artículos en las entregas 11.0–11.6. La 
 **Estado.** Fase completa en la versión 1.8.0. Publicadas las doce fichas de 25.1–25.6.
 
 - [x] 25.1 · [Yahvismo israelita](es/religiones/yahvismo.md). 10.146 palabras de cuerpo y 13 figuras acreditadas.
-- [x] 25.1 · [Judaísmo del Segundo Templo](es/religiones/judaismo.md). 11.380 palabras de cuerpo y 16 figuras acreditadas. Adelantado a la versión 1.7.92 como artículo principal de la rama Judaísmo.
+- [x] 25.1 · [Judaísmo del Segundo Templo](es/religiones/judaismo.md). 11.410 palabras de cuerpo y 16 figuras acreditadas. Adelantado a la versión 1.7.92 como artículo principal de la rama Judaísmo.
 - [x] 25.2 · [Judaísmo helenístico](es/religiones/judaismo-helenistico.md). 10.045 palabras de cuerpo y 10 figuras acreditadas.
 - [x] 25.2 · [Esenios](es/religiones/esenios.md). 10.032 palabras de cuerpo y 10 figuras acreditadas.
 - [x] 25.3 · [Fariseos](es/religiones/fariseos.md). 10.107 palabras de cuerpo y 12 figuras acreditadas.
@@ -479,12 +479,12 @@ Estado editorial. Completos 12 de 12 artículos en las entregas 11.0–11.6. La 
 
 ## Fase E26 · Judaísmo · tradiciones (2/2)
 
-**Estado.** Planificada en seis entregas de dos fichas, con al menos 10.000 palabras de cuerpo y diez recursos visuales acreditados por ficha.
+**Estado.** Publicada 26.1 en la versión 1.8.2. Dos de doce fichas completas.
 
 Las primeras entregas cubren los movimientos judíos modernos. Los Saduceos se sitúan en el periodo del Segundo Templo. Para mandeos, Beta Israel y samaritanos se documentarán por separado las fuentes, autodenominaciones y tradiciones de origen. El tramo levantino y mediterráneo cotejará textos, inscripciones y restos arqueológicos para distinguir contactos, influencias y filiaciones.
 
-- [ ] 26.1 · Judaísmo reformista (`judaismo-reformista`)
-- [ ] 26.1 · Judaísmo conservador (`judaismo-conservador`)
+- [x] 26.1 · [Judaísmo reformista](es/religiones/judaismo-reformista.md). 10.002 palabras de cuerpo y 11 figuras acreditadas.
+- [x] 26.1 · [Judaísmo conservador](es/religiones/judaismo-conservador.md). 10.022 palabras de cuerpo y 11 figuras acreditadas.
 - [ ] 26.2 · Judaísmo reconstruccionista (`judaismo-reconst`)
 - [ ] 26.2 · Judaísmo humanista (`judaismo-humanista`)
 - [ ] 26.3 · Judaísmo ortodoxo moderno (`judaismo-ortodoxo`)
