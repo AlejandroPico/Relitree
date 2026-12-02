@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 3425
+palabras: 3468
 fuentes:
   - "https://aa.usno.navy.mil/faq/calendars"
   - "https://digitallibrary.un.org/record/4085431/files/A_AC.172_2025_L.2-EN.pdf"
@@ -172,6 +172,8 @@ fuentes:
   - "https://bible.usccb.org/bible/2maccabees/1"
   - "https://bible.usccb.org/bible/1maccabees/4"
   - "https://www.sefaria.org/Shabbat.21b"
+  - "https://www.fcje.org/wp-content/uploads/2025/05/Judaismo.-Guia-practica-para-FCS.pdf"
+  - "https://www.nli.org.il/en/discover/judaism/holidays/tisha-beav"
 ---
 
 # Calendarios y festividades del mundo
@@ -542,6 +544,10 @@ Los rollos del desierto de Judea documentan discusiones y esquemas de cómputo e
 
 El altar fue dedicado de nuevo en el siglo II a. e. c. y los libros de los Macabeos presentan una celebración de ocho días. El Talmud transmite una explicación posterior centrada en el aceite. [[judaismo/historia/guerras-macabeas|Las guerras macabeas]] reúne sus contextos históricos. [155, 156, 157]
 
+## Shabat y memoria de las comunidades
+
+La havdalá marca el final del Shabat con una ceremonia de separación. En la liturgia de Tishá beAv, distintas comunidades han incorporado poemas conmemorativos. [[judaismo/historia/judaismo-hoy|El judaísmo hoy]] expone el ciclo semanal y [[judaismo/historia/persecuciones-medievales|Expulsiones y persecuciones medievales]] documenta la memoria de episodios del Rin. [150, 158, 159]
+
 ## Fuentes
 
 - U.S. Naval Observatory. [Introduction to Calendars](https://aa.usno.navy.mil/faq/calendars).
@@ -713,3 +719,5 @@ El altar fue dedicado de nuevo en el siglo II a. e. c. y los libros de los Macab
 155. [2 Macabeos, texto antiguo, USCCB](https://bible.usccb.org/bible/2maccabees/1).
 156. [1 Macabeos 4, restauración del altar, USCCB](https://bible.usccb.org/bible/1maccabees/4).
 157. [Talmud babilónico, Shabat 21b](https://www.sefaria.org/Shabbat.21b).
+158. [Federación de Comunidades Judías de España, guía práctica](https://www.fcje.org/wp-content/uploads/2025/05/Judaismo.-Guia-practica-para-FCS.pdf).
+159. [National Library of Israel, Tishá beAv y su liturgia](https://www.nli.org.il/en/discover/judaism/holidays/tisha-beav).

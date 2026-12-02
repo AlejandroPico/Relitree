@@ -1,8 +1,8 @@
 # Relitree
 
-**Versión 1.7.93**
+**Versión 1.7.94**
 
-[Historia del judaísmo](enciclopedia/PLAN.md#fase-e24--judaísmo--historia). Publicadas las entregas 24.1 a 24.3, con seis artículos ilustrados.
+[Historia del judaísmo](enciclopedia/PLAN.md#fase-e24--judaísmo--historia). Fase completa. Las entregas 24.1 a 24.6 reúnen doce artículos ilustrados.
 
 Ampliados [Judaísmo del Segundo Templo](enciclopedia/es/religiones/judaismo.md) y [Cabañismo chileno](enciclopedia/es/religiones/cabanismo.md).
 

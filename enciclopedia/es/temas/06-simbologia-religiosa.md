@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 3581
+palabras: 3621
 fuentes:
   - "https://resources.metmuseum.org/resources/metpublications/pdf/The_Art_of_South_and_Southeast_Asia_A_Resource_for_Educators.pdf"
   - "https://github.com/AlejandroPico/Relitree/blob/main/agentes.md"
@@ -162,6 +162,7 @@ fuentes:
   - "https://www.ranchocolibri.net/prolades/cra/regions/sam/bol/israelitas-scott.pdf"
   - "https://www.sefaria.org/Leviticus.23"
   - "https://ashmolean.web.ox.ac.uk/tetradrachm-judaea"
+  - "https://ilanot.haifa.ac.il/"
 ---
 
 # Simbología religiosa comparada
@@ -526,6 +527,10 @@ En [[judaismo|el judaísmo del Segundo Templo]], la piedra de Magdala permite es
 
 El arco de Tito representa la menorá dentro de un triunfo imperial. Algunos tipos monetarios de Bar Kojba se han interpretado como representaciones del santuario. [[judaismo/historia/guerras-judeorromanas|Las guerras judeo-romanas]] sitúa los dos motivos por su emisor, su fecha y su soporte. [138, 147]
 
+## Árboles de las sefirot
+
+Los diagramas estudiados en [[judaismo/historia/mistica|Mística judía]] presentan relaciones entre las sefirot. El proyecto Ilanot documenta variantes de disposición, soporte y procedencia. La xilografía de la edición latina de Portae Lucis, de 1516, ilustra su circulación en la Europa del Renacimiento. [148]
+
 ## Fuentes
 
 - The Metropolitan Museum of Art. [The Art of South and Southeast Asia: A Resource for Educators](https://resources.metmuseum.org/resources/metpublications/pdf/The_Art_of_South_and_Southeast_Asia_A_Resource_for_Educators.pdf). Apartados de iconografía budista.
@@ -688,3 +693,4 @@ El arco de Tito representa la menorá dentro de un triunfo imperial. Algunos tip
 145. [Kenneth D. Scott, estudio histórico sobre los israelitas del Nuevo Pacto Universal, cap. II](https://www.ranchocolibri.net/prolades/cra/regions/sam/bol/israelitas-scott.pdf).
 146. [Levítico 23, calendario de las convocaciones](https://www.sefaria.org/Leviticus.23).
 147. [Ashmolean Museum, tetradracma de Judea de la revuelta de Bar Kojba](https://ashmolean.web.ox.ac.uk/tetradrachm-judaea).
+148. [Universidad de Haifa, proyecto Ilanot](https://ilanot.haifa.ac.il/).

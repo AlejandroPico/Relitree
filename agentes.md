@@ -142,6 +142,8 @@ En la versión 1.7.92 se desarrolló por adelantado la ficha de E25 Judaísmo de
 
 En la versión 1.7.93 se publicaron 24.1–24.3. Historia del judaísmo reúne los seis primeros estudios de E24 en la rama Judaísmo. La siguiente entrega es 24.4, la diáspora de Askenaz y las expulsiones y persecuciones medievales.
 
+En la versión 1.7.94 queda completa E24. Historia del judaísmo reúne doce estudios en la rama Judaísmo. La siguiente fase es E25, Judaísmo · tradiciones (1/2), con la ficha del Segundo Templo ya publicada.
+
 ## Mantenimiento acumulativo de E01
 
 **Aplicación obligatoria en la misma entrega.** Quien añada una tradición a la enciclopedia o revise de manera sustancial una tradición existente, aunque el cambio se haga en un subartículo, debe revisar los seis temas comparativos de E01. Se considera sustancial un cambio que aporta información nueva, corrige una interpretación o sustituye un dato o una fuente relevante. Aplicar también el procedimiento al corregir, renombrar, fusionar o retirar una tradición si ello afecta a sus referencias en E01. Los ajustes de ortografía o presentación se benefician de una corrección directa cuando también afectan a una entrada comparativa.

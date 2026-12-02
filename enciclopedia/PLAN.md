@@ -445,7 +445,7 @@ Estado editorial. Completos 12 de 12 artículos en las entregas 11.0–11.6. La 
 
 ## Fase E24 · Judaísmo · Historia
 
-**Estado.** Publicadas 24.1–24.3 en la versión 1.7.93. Seis de doce artículos.
+**Estado.** Fase completa en la versión 1.7.94. Publicadas las doce fichas de 24.1–24.6.
 
 - [x] 24.1 · [Reinos de Israel y Judá](es/religiones/judaismo/historia/reinos.md). 5.034 palabras de cuerpo y 10 figuras acreditadas.
 - [x] 24.1 · [El exilio de Babilonia](es/religiones/judaismo/historia/exilio.md). 5.005 palabras de cuerpo y 10 figuras acreditadas.
@@ -453,17 +453,17 @@ Estado editorial. Completos 12 de 12 artículos en las entregas 11.0–11.6. La 
 - [x] 24.2 · [Las guerras judeo-romanas](es/religiones/judaismo/historia/guerras-judeorromanas.md). 5.020 palabras de cuerpo y 11 figuras acreditadas.
 - [x] 24.3 · [Judíos en el islam medieval](es/religiones/judaismo/historia/islam-medieval.md). 5.017 palabras de cuerpo y 10 figuras acreditadas.
 - [x] 24.3 · [La diáspora de Sefarad](es/religiones/judaismo/historia/sefarad.md). 5.031 palabras de cuerpo y 11 figuras acreditadas.
-- [ ] 24.4 · La diáspora de Askenaz
-- [ ] 24.4 · Expulsiones y persecuciones medievales
-- [ ] 24.5 · El Holocausto
-- [ ] 24.5 · El sionismo y el Estado de Israel
-- [ ] 24.6 · Mística judía
-- [ ] 24.6 · El judaísmo hoy
+- [x] 24.4 · [La diáspora de Askenaz](es/religiones/judaismo/historia/askenaz.md). 5.115 palabras de cuerpo y 10 figuras acreditadas.
+- [x] 24.4 · [Expulsiones y persecuciones medievales](es/religiones/judaismo/historia/persecuciones-medievales.md). 5.209 palabras de cuerpo y 10 figuras acreditadas.
+- [x] 24.5 · [El Holocausto](es/religiones/judaismo/historia/holocausto.md). 5.026 palabras de cuerpo y 10 figuras acreditadas.
+- [x] 24.5 · [El sionismo y el Estado de Israel](es/religiones/judaismo/historia/sionismo-israel.md). 5.017 palabras de cuerpo y 10 figuras acreditadas.
+- [x] 24.6 · [Mística judía](es/religiones/judaismo/historia/mistica.md). 5.042 palabras de cuerpo y 10 figuras acreditadas.
+- [x] 24.6 · [El judaísmo hoy](es/religiones/judaismo/historia/judaismo-hoy.md). 5.036 palabras de cuerpo y 11 figuras acreditadas.
 
 ## Fase E25 · Judaísmo · tradiciones (1/2)
 
 - Yahvismo israelita (`yahvismo`)
-- [x] [Judaísmo del Segundo Templo](es/religiones/judaismo.md). 11.036 palabras de cuerpo y 16 figuras acreditadas. Adelantado a la versión 1.7.92 como artículo principal de la rama Judaísmo.
+- [x] [Judaísmo del Segundo Templo](es/religiones/judaismo.md). 11.148 palabras de cuerpo y 16 figuras acreditadas. Adelantado a la versión 1.7.92 como artículo principal de la rama Judaísmo.
 - Judaísmo helenístico (`judaismo-helenistico`)
 - Esenios (`esenios`)
 - Fariseos (`fariseos`)

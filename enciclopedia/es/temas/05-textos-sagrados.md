@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 3960
+palabras: 4005
 fuentes:
   - "https://ich.unesco.org/en/RL/vedic-chanting-00062"
   - "https://suttacentral.net/about"
@@ -195,6 +195,8 @@ fuentes:
   - "https://academic.oup.com/yale-scholarship-online/book/29755"
   - "https://www.sefaria.org/Guide_for_the_Perplexed"
   - "https://archive.org/details/biblia-de-ferrara_202307"
+  - "https://www.cambridge.org/core/journals/ajs-review/article/r-joseph-angelet-and-the-doctrine-of-seven-cosmic-cycles-between-the-zohar-and-nahmanidess-kabbalah/AE3B27A58C4329F68CD1BEBB34090A14"
+  - "https://www.nli.org.il/en/discover/judaism/jewish-bookshelf/zohar"
 ---
 
 # Textos sagrados del mundo comparados
@@ -593,6 +595,10 @@ Entre las fuentes del [[judaismo|Judaísmo del Segundo Templo]] hay copias disti
 
 Los estudios sobre [[judaismo/historia/islam-medieval|el islam medieval]] permiten seguir el uso del judeoárabe en cartas, comentarios y tratados. En la [[judaismo/historia/sefarad|diáspora sefardí]], la Biblia de Ferrara de 1553 documenta otro medio de transmisión en lengua española. [173, 177, 178]
 
+## El Zóhar, sus manuscritos y sus ediciones
+
+La [[judaismo/historia/mistica|mística judía]] se transmite en colecciones de manuscritos, ediciones impresas y comentarios. Los núcleos del Zóhar se difundieron en la Castilla medieval y recibieron ediciones impresas en el siglo XVI. Esta secuencia sitúa la datación de los materiales y su recepción en épocas distintas. [179, 180]
+
 ## Fuentes
 
 - UNESCO. [Tradition of Vedic chanting](https://ich.unesco.org/en/RL/vedic-chanting-00062).
@@ -787,3 +793,5 @@ Los estudios sobre [[judaismo/historia/islam-medieval|el islam medieval]] permit
 176. [Timothy H. Lim, The Formation of the Jewish Canon, Yale University Press](https://academic.oup.com/yale-scholarship-online/book/29755).
 177. [Sefaria, Guía de perplejos](https://www.sefaria.org/Guide_for_the_Perplexed).
 178. [Internet Archive, edición digital de la Biblia de Ferrara](https://archive.org/details/biblia-de-ferrara_202307).
+179. [AJS Review, entre el Zóhar y la Cábala de Najmánides](https://www.cambridge.org/core/journals/ajs-review/article/r-joseph-angelet-and-the-doctrine-of-seven-cosmic-cycles-between-the-zohar-and-nahmanidess-kabbalah/AE3B27A58C4329F68CD1BEBB34090A14).
+180. [Biblioteca Nacional de Israel, el Zóhar](https://www.nli.org.il/en/discover/judaism/jewish-bookshelf/zohar).

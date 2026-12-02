@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 3729
+palabras: 3799
 fuentes:
   - "https://github.com/AlejandroPico/Relitree/blob/main/agentes.md"
   - "https://plato.stanford.edu/entries/concept-religion/"
@@ -197,6 +197,11 @@ fuentes:
   - "https://www.britishmuseum.org/collection/object/W_1938-0402-1"
   - "https://www.libraries.cam.ac.uk/collections-and-archives/special-collections/genizah-collection-and-research-unit"
   - "https://catdir.loc.gov/catdir/toc/becites/ladino/63062107L.html"
+  - "https://www.medieval-ashkenaz.org/fileadmin/user_upload/online-publikationen/Haverkamp_Jews-of-Europe.pdf"
+  - "https://www.sefaria.org/texts/Kabbalah"
+  - "https://ilanot.haifa.ac.il/"
+  - "https://encyclopedia.ushmm.org/content/es/article/introduction-to-the-holocaust"
+  - "https://www.un.org/unispal/history/"
 ---
 
 # Glosario general
@@ -691,6 +696,10 @@ Yehud designa la provincia de Judá en época persa. Péser se usa para escritos
 
 Óstracon designa un fragmento usado como superficie de escritura, como los de [[judaismo/historia/reinos|Samaria y Laquis]]. Guenizá se aplica a un depósito de escritos, como el de Fustat, estudiado en [[judaismo/historia/islam-medieval|el islam medieval]]. Judeoespañol designa variedades lingüísticas de comunidades de la [[judaismo/historia/sefarad|diáspora sefardí]]. [170, 171, 172, 173]
 
+## Askenaz, sefirot, Shoá y Nakba
+
+[[judaismo/historia/askenaz|Askenaz]] designó en el uso judío medieval tierras de ámbito germánico y dio nombre a una tradición de la diáspora. Las [[judaismo/historia/mistica|sefirot]] se entienden en distintas escuelas cabalísticas como atributos o manifestaciones de lo divino. [[judaismo/historia/holocausto|Shoá]], del hebreo, designa el genocidio de los judíos de Europa. [[judaismo/historia/sionismo-israel|Nakba]], del árabe, designa la catástrofe palestina asociada al desplazamiento y la pérdida de hogares y localidades en torno a la guerra de 1948. [174, 175, 176, 177, 178]
+
 ## Fuentes
 
 - Relitree. [Guía para agentes y colaboradores](https://github.com/AlejandroPico/Relitree/blob/main/agentes.md).
@@ -887,3 +896,8 @@ Yehud designa la provincia de Judá en época persa. Péser se usa para escritos
 171. [British Museum, cartas de Laquis](https://www.britishmuseum.org/collection/object/W_1938-0402-1).
 172. [Cambridge University Libraries, Genizah Collection and Research Unit](https://www.libraries.cam.ac.uk/collections-and-archives/special-collections/genizah-collection-and-research-unit).
 173. [Library of Congress, repertorio histórico de publicaciones en ladino](https://catdir.loc.gov/catdir/toc/becites/ladino/63062107L.html).
+174. [Alfred Haverkamp, The Jews of Europe in the Middle Ages](https://www.medieval-ashkenaz.org/fileadmin/user_upload/online-publikationen/Haverkamp_Jews-of-Europe.pdf).
+175. [Sefaria, biblioteca de Cábala](https://www.sefaria.org/texts/Kabbalah).
+176. [Universidad de Haifa, proyecto Ilanot](https://ilanot.haifa.ac.il/).
+177. [USHMM, introducción en español](https://encyclopedia.ushmm.org/content/es/article/introduction-to-the-holocaust).
+178. [Naciones Unidas, historia de la cuestión de Palestina](https://www.un.org/unispal/history/).

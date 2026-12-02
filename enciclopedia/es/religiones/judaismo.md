@@ -1,7 +1,7 @@
 ---
 estado: completo
 fase: E25
-palabras: 11095
+palabras: 11148
 titulo_indice: Judaísmo
 ficha_resumen: {"Periodo": "Hacia 516 o 515 a. e. c.–70 e. c.", "Ámbitos": "Judea, Samaria, Galilea y comunidades de la diáspora", "Marcos políticos": "Persa, helenístico, asmoneo, herodiano y romano", "Instituciones": "Templo, sacerdocio, sinagogas, hogares y asociaciones", "Fuentes": "Papiros de Elefantina, manuscritos del mar Muerto, Josefo, Filón, inscripciones y arqueología"}
 fuentes:
@@ -480,6 +480,8 @@ Para seguir la enseñanza posterior, el [[judaismo/fundamentos/talmud|Talmud y l
 ## Historia del judaísmo
 
 El bloque Historia del judaísmo comienza con los [[judaismo/historia/reinos|reinos de Israel y Judá]] y el [[judaismo/historia/exilio|exilio de Babilonia]]. Las [[judaismo/historia/guerras-macabeas|guerras macabeas]] explican el paso a la dinastía asmonea y las [[judaismo/historia/guerras-judeorromanas|guerras judeo-romanas]] sitúan la caída del segundo santuario. Los estudios de los [[judaismo/historia/islam-medieval|judíos en el islam medieval]] y la [[judaismo/historia/sefarad|diáspora de Sefarad]] continúan el recorrido por las comunidades dispersas.
+
+La [[judaismo/historia/askenaz|diáspora de Askenaz]] y las [[judaismo/historia/persecuciones-medievales|expulsiones y persecuciones medievales]] amplían el recorrido europeo. [[judaismo/historia/holocausto|El Holocausto]] y [[judaismo/historia/sionismo-israel|El sionismo y el Estado de Israel]] tratan dos procesos de la historia contemporánea. [[judaismo/historia/mistica|Mística judía]] sigue la transmisión de textos y prácticas, y [[judaismo/historia/judaismo-hoy|El judaísmo hoy]] recorre las comunidades y las formas actuales de participación.
 
 ## Fuentes
 

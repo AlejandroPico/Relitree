@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 3608
+palabras: 3656
 fuentes:
   - "https://www.pewresearch.org/religion/2025/06/09/how-the-global-religious-landscape-changed-from-2010-to-2020/"
   - "https://www.pewresearch.org/religion/feature/religious-composition-by-country-2010-2020/"
@@ -192,6 +192,9 @@ fuentes:
   - "https://history.stanford.edu/publications/sephardi-jewry-history-judeo-spanish-community-14th-20th-centuries"
   - "https://encyclopedia.ushmm.org/content/en/article/salonika"
   - "https://catdir.loc.gov/catdir/toc/becites/ladino/63062107L.html"
+  - "https://www.jewishdatabank.org/databank/search-results/study/1399"
+  - "https://www.jpr.org.uk/countries"
+  - "https://www.pewresearch.org/religion/2021/05/11/the-size-of-the-u-s-jewish-population/"
 ---
 
 # Mapa religioso actual: demografía y tendencias
@@ -564,6 +567,10 @@ Las cifras de grupos sionistas citadas en 1962 y las estimaciones de miembros en
 
 La [[judaismo/historia/sefarad|diáspora sefardí]] se documenta mediante trayectorias regionales. Ascendencia, rito, lengua y afiliación describen poblaciones distintas. Un recuento de congregaciones de Salónica en una fecha aporta datos históricos de esa ciudad. Los registros actuales de hablantes o de pertenencia requieren fuentes y definiciones propias. [171, 172, 173]
 
+## Estimaciones judías y definiciones de población
+
+La estimación de población judía nuclear de Sergio DellaPergola al 1 de enero de 2024 fue de 15.736.800 personas en el mundo. [[judaismo/historia/judaismo-hoy|El judaísmo hoy]] explica el alcance de esta definición y cómo varían los recuentos nacionales según la población cubierta y la pregunta de afiliación. [174, 175, 176]
+
 ## Fuentes
 
 - Conrad Hackett y colaboradores. [How the Global Religious Landscape Changed From 2010 to 2020](https://www.pewresearch.org/religion/2025/06/09/how-the-global-religious-landscape-changed-from-2010-to-2020/). Pew Research Center, 2025.
@@ -755,3 +762,6 @@ La [[judaismo/historia/sefarad|diáspora sefardí]] se documenta mediante trayec
 171. [Esther Benbassa y Aron Rodrigue, Sephardi Jewry, historia de las comunidades judeoespañolas](https://history.stanford.edu/publications/sephardi-jewry-history-judeo-spanish-community-14th-20th-centuries).
 172. [United States Holocaust Memorial Museum, historia de Salónica](https://encyclopedia.ushmm.org/content/en/article/salonika).
 173. [Library of Congress, repertorio histórico de publicaciones en ladino](https://catdir.loc.gov/catdir/toc/becites/ladino/63062107L.html).
+174. [Sergio DellaPergola, World Jewish Population 2024, tabla y metodología](https://www.jewishdatabank.org/databank/search-results/study/1399).
+175. [Institute for Jewish Policy Research, perfiles nacionales y metodología](https://www.jpr.org.uk/countries).
+176. [Pew Research Center, estimaciones para Estados Unidos](https://www.pewresearch.org/religion/2021/05/11/the-size-of-the-u-s-jewish-population/).

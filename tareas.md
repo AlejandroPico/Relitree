@@ -4,6 +4,14 @@ El registro de entregas recoge el trabajo incorporado. Las fases pendientes deta
 
 ## Registro de entregas
 
+- [x] Relitree 1.7.94. Publicadas 24.4–24.6 y completada la fase E24. Las seis fichas se abren en Judaísmo → Historia del judaísmo. Actualizados los seis temas de E01 con la transmisión del Zóhar, los árboles de las sefirot, la havdalá y la memoria litúrgica, las estimaciones de población, los archivos de persecución y el glosario.
+  - 24.4 · [La diáspora de Askenaz](enciclopedia/es/religiones/judaismo/historia/askenaz.md). 5.115 palabras de cuerpo y 10 figuras acreditadas.
+  - 24.4 · [Expulsiones y persecuciones medievales](enciclopedia/es/religiones/judaismo/historia/persecuciones-medievales.md). 5.209 palabras de cuerpo y 10 figuras acreditadas.
+  - 24.5 · [El Holocausto](enciclopedia/es/religiones/judaismo/historia/holocausto.md). 5.026 palabras de cuerpo y 10 figuras acreditadas.
+  - 24.5 · [El sionismo y el Estado de Israel](enciclopedia/es/religiones/judaismo/historia/sionismo-israel.md). 5.017 palabras de cuerpo y 10 figuras acreditadas.
+  - 24.6 · [Mística judía](enciclopedia/es/religiones/judaismo/historia/mistica.md). 5.042 palabras de cuerpo y 10 figuras acreditadas.
+  - 24.6 · [El judaísmo hoy](enciclopedia/es/religiones/judaismo/historia/judaismo-hoy.md). 5.036 palabras de cuerpo y 11 figuras acreditadas.
+
 - [x] Relitree 1.7.93. Publicadas 24.1–24.3. Creado el bloque Historia del judaísmo y revisados los seis temas de E01.
   - 24.1 · [Reinos de Israel y Judá](enciclopedia/es/religiones/judaismo/historia/reinos.md). 5.034 palabras de cuerpo y 10 figuras acreditadas.
   - 24.1 · [El exilio de Babilonia](enciclopedia/es/religiones/judaismo/historia/exilio.md). 5.005 palabras de cuerpo y 10 figuras acreditadas.
