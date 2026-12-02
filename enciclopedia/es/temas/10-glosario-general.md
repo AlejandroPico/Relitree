@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 3903
+palabras: 3962
 fuentes:
   - "https://github.com/AlejandroPico/Relitree/blob/main/agentes.md"
   - "https://plato.stanford.edu/entries/concept-religion/"
@@ -208,6 +208,9 @@ fuentes:
   - "https://ancientassociations.ku.dk/GR/viewing.php?id=1370&view=resultassoc"
   - "https://www.posenlibrary.com/entry/proseuche-inscription-schedia-egypt"
   - "https://www.posenlibrary.com/entry/pesher-habakkuk"
+  - "https://www.sefaria.org/Mishnah_Demai.2"
+  - "https://academic.oup.com/edited-volume/38625/chapter-abstract/335225077"
+  - "https://yalebooks.yale.edu/book/9780300189322/the-geonim-of-babylonia-and-the-shaping-of-medieval-jewish-culture/"
 ---
 
 # Glosario general
@@ -714,6 +717,10 @@ El término [[yahvismo|yahvismo]] agrupa testimonios del culto a YHWH en Israel 
 
 Politeuma designa, en el archivo de Heracleópolis, una institución que atiende asuntos de una colectividad. Proseuché se usa para la casa de oración en inscripciones del [[judaismo-helenistico|judaísmo helenístico]]. Pesher designa un modo de interpretar un texto profético con aplicación a la experiencia de un grupo, como en el comentario a Habacuc estudiado en [[esenios|Esenios]]. [182, 183, 184]
 
+## Demai, baraita y teshuvá
+
+Demai designa un producto sobre el que existe duda respecto de ciertas separaciones o diezmos. La ficha de [[fariseos|Fariseos]] sitúa esta categoría rabínica posterior en el estudio de prácticas anteriores. Una baraita es una enseñanza tannaita transmitida fuera de la Mishná. Teshuvá, en la bibliografía de [[rabinico|Judaísmo rabínico]], designa también la respuesta escrita de una autoridad a una consulta. [185, 186, 187]
+
 ## Fuentes
 
 - Relitree. [Guía para agentes y colaboradores](https://github.com/AlejandroPico/Relitree/blob/main/agentes.md).
@@ -921,3 +928,6 @@ Politeuma designa, en el archivo de Heracleópolis, una institución que atiende
 182. [El politeuma de Heracleópolis, Inventory of Ancient Associations, Universidad de Copenhague](https://ancientassociations.ku.dk/GR/viewing.php?id=1370&view=resultassoc).
 183. [Inscripción de la casa de oración en Esquedia, Posen Library](https://www.posenlibrary.com/entry/proseuche-inscription-schedia-egypt).
 184. [Comentario a Habacuc, Posen Library](https://www.posenlibrary.com/entry/pesher-habakkuk).
+185. [Mishná Demai, texto y traducciones](https://www.sefaria.org/Mishnah_Demai.2).
+186. [Catherine Hezser, «Classical Rabbinic Literature», Oxford University Press](https://academic.oup.com/edited-volume/38625/chapter-abstract/335225077).
+187. [Robert Brody, The Geonim of Babylonia and the Shaping of Medieval Jewish Culture, Yale University Press](https://yalebooks.yale.edu/book/9780300189322/the-geonim-of-babylonia-and-the-shaping-of-medieval-jewish-culture/).

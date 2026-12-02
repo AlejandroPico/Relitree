@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 3713
+palabras: 3773
 fuentes:
   - "https://resources.metmuseum.org/resources/metpublications/pdf/The_Art_of_South_and_Southeast_Asia_A_Resource_for_Educators.pdf"
   - "https://github.com/AlejandroPico/Relitree/blob/main/agentes.md"
@@ -169,6 +169,11 @@ fuentes:
   - "https://academic.oup.com/edited-volume/34470/chapter-abstract/292455377"
   - "https://www.cambridge.org/core/journals/antiquity/article/abs/archaeology-and-the-dead-sea-scrolls/ECD3DA5256F66F04AC57224EF8FA81A9"
   - "https://www.loc.gov/exhibits/scrolls/"
+  - "https://academic.oup.com/yale-scholarship-online/book/46390/chapter-abstract/405902581"
+  - "https://www.eerdmans.com/9780802865588/stone-and-dung-oil-and-spit/"
+  - "https://duraeuropos.artgallery.yale.edu/Synagogue"
+  - "https://en.parks.org.il/reserve-park/bet-alpha-synagogue-national-park/"
+  - "https://www.jewishvirtuallibrary.org/magen-david"
 ---
 
 # Simbología religiosa comparada
@@ -545,6 +550,10 @@ En la ficha del [[yahvismo|yahvismo israelita]], el nombre escrito en caracteres
 
 El papiro Fouad 266 combina un texto griego con grafías hebreas del nombre divino. [[judaismo-helenistico|Judaísmo helenístico]] explica ese uso de la escritura. En [[esenios|Esenios]], los recipientes y otras piezas se presentan con su procedencia y con la función que permite atribuirles su contexto. [152, 153, 154]
 
+## Objetos del Segundo Templo e imágenes sinagogales
+
+Los baños y las vasijas de piedra documentan prácticas de pureza del entorno de los [[fariseos|fariseos]], con una atribución comunitaria que depende de cada hallazgo. La ficha de [[rabinico|Judaísmo rabínico]] sitúa los murales de Dura Europos y el mosaico de Bet Alfa en sus propios espacios y fechas. La menorá y la estrella de David tienen historias de difusión diferentes. [155, 156, 157, 158, 159]
+
 ## Fuentes
 
 - The Metropolitan Museum of Art. [The Art of South and Southeast Asia: A Resource for Educators](https://resources.metmuseum.org/resources/metpublications/pdf/The_Art_of_South_and_Southeast_Asia_A_Resource_for_Educators.pdf). Apartados de iconografía budista.
@@ -714,3 +723,8 @@ El papiro Fouad 266 combina un texto griego con grafías hebreas del nombre divi
 152. [Papiros e inscripciones de la Septuaginta, Oxford University Press](https://academic.oup.com/edited-volume/34470/chapter-abstract/292455377).
 153. [Archaeology and the Dead Sea Scrolls, Antiquity](https://www.cambridge.org/core/journals/antiquity/article/abs/archaeology-and-the-dead-sea-scrolls/ECD3DA5256F66F04AC57224EF8FA81A9).
 154. [Scrolls from the Dead Sea, Library of Congress](https://www.loc.gov/exhibits/scrolls/).
+155. [Yonatan Adler, «Ritual Purity», The Origins of Judaism, Yale University Press](https://academic.oup.com/yale-scholarship-online/book/46390/chapter-abstract/405902581).
+156. [Jodi Magness, Stone and Dung, Oil and Spit: Jewish Daily Life in the Time of Jesus](https://www.eerdmans.com/9780802865588/stone-and-dung-oil-and-spit/).
+157. [Yale University Art Gallery, la sinagoga de Dura Europos](https://duraeuropos.artgallery.yale.edu/Synagogue).
+158. [Bet Alfa, Israel Nature and Parks Authority](https://en.parks.org.il/reserve-park/bet-alpha-synagogue-national-park/).
+159. [Gershom Scholem, «The Star of David: History of a Symbol», Jewish Virtual Library](https://www.jewishvirtuallibrary.org/magen-david).

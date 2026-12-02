@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 4098
+palabras: 4140
 fuentes:
   - "https://ich.unesco.org/en/RL/vedic-chanting-00062"
   - "https://suttacentral.net/about"
@@ -203,6 +203,10 @@ fuentes:
   - "https://academic.oup.com/edited-volume/34470/chapter-abstract/292455377"
   - "https://www.imj.org.il/en/node/6594062"
   - "https://www.posenlibrary.com/entry/pesher-habakkuk"
+  - "https://penelope.uchicago.edu/josephus/"
+  - "https://academic.oup.com/edited-volume/38625/chapter-abstract/335225077"
+  - "https://www.cambridge.org/core/books/abs/cambridge-history-of-judaism/mishnah/82329DB516085375FA61D3C7F42CA902"
+  - "https://doi.org/10.1017/9781108611411"
 ---
 
 # Textos sagrados del mundo comparados
@@ -613,6 +617,10 @@ Las piezas de plata de Ketef Hinnom presentan una fórmula afín a la bendición
 
 La ficha de [[judaismo-helenistico|Judaísmo helenístico]] distingue los primeros trabajos de traducción de la Torá de la posterior recopilación de la Septuaginta. La ficha de [[esenios|Esenios]] examina el comentario a Habacuc junto a la Regla de la Comunidad. Cada testigo se sitúa por escritura, procedencia y función. [183, 184, 185, 186]
 
+## Tradiciones de los antepasados y compilaciones rabínicas
+
+Josefo atribuye a los [[fariseos|fariseos]] disposiciones transmitidas por los antepasados. En [[rabinico|Judaísmo rabínico]], la Mishná organiza enseñanzas por materias y ambos Talmudes discuten distintos conjuntos de sus tratados. Las fechas de redacción y los soportes conservados permiten seguir cada etapa de transmisión. [187, 188, 189, 190]
+
 ## Fuentes
 
 - UNESCO. [Tradition of Vedic chanting](https://ich.unesco.org/en/RL/vedic-chanting-00062).
@@ -815,3 +823,7 @@ La ficha de [[judaismo-helenistico|Judaísmo helenístico]] distingue los primer
 184. [Papiros e inscripciones de la Septuaginta, Oxford University Press](https://academic.oup.com/edited-volume/34470/chapter-abstract/292455377).
 185. [Museo de Israel, Regla de la Comunidad 1QS](https://www.imj.org.il/en/node/6594062).
 186. [Comentario a Habacuc, Posen Library](https://www.posenlibrary.com/entry/pesher-habakkuk).
+187. [Flavio Josefo, Antigüedades judías, especialmente XIII, XVII y XVIII, ed. Whiston](https://penelope.uchicago.edu/josephus/).
+188. [Catherine Hezser, «Classical Rabbinic Literature», Oxford University Press](https://academic.oup.com/edited-volume/38625/chapter-abstract/335225077).
+189. [David C. Kraemer, «The Mishnah», The Cambridge History of Judaism](https://www.cambridge.org/core/books/abs/cambridge-history-of-judaism/mishnah/82329DB516085375FA61D3C7F42CA902).
+190. [David C. Kraemer, A History of the Talmud, Cambridge University Press](https://doi.org/10.1017/9781108611411).

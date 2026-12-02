@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 3758
+palabras: 3808
 fuentes:
   - "https://www.press.jhu.edu/books/title/1644/genealogies-religion"
   - "https://plato.stanford.edu/entries/concept-religion/"
@@ -235,6 +235,10 @@ fuentes:
   - "https://www.deadseascrolls.org.il/learn-about-the-scrolls/scrolls-content?locale=en_US"
   - "https://www.cambridge.org/core/journals/radiocarbon/article/radiocarbon-dating-ofscrolls-and-linen-fragments-from-the-judeandesert/8ABC8DDCB3043F747D7701B19B5BA520"
   - "https://www.deadseascrolls.org.il/learn-about-the-scrolls/discovery-and-publication?locale=en_US"
+  - "https://doi.org/10.1093/9780197539101.003.0021"
+  - "https://bible.usccb.org/bible/philippians/3"
+  - "https://www.cambridge.org/core/books/abs/cambridge-history-of-judaism/origins-and-development-of-rabbinic-movement-in-the-land-of-israel/2BB37C9CDA4FF14B55130781DCF6DD82"
+  - "https://cojs.org/the_significance_of_yavneh-_pharisees-_rabbis-_and_the_end_of_jewish_sectarianism-_shaye_j-d-_cohen-_hebrew_union_college_annual_55/"
 ---
 
 # Historia del estudio de las religiones
@@ -631,6 +635,10 @@ El estudio del [[yahvismo|yahvismo israelita]] compara los recintos de Arad y Te
 
 Los papiros del politeuma de Heracleópolis documentan relaciones de peticionarios con autoridades en Egipto. Los hallazgos de Qumrán exigen relacionar la fecha de una copia con la de su depósito. [[judaismo-helenistico|Judaísmo helenístico]] y [[esenios|Esenios]] exponen ambas formas de investigación. [210, 211, 212, 213]
 
+## Josefo, Yavne y la extensión de la autoridad rabínica
+
+El artículo de [[fariseos|Fariseos]] compara la clasificación de Josefo con la autoidentificación de Pablo y con controversias conservadas por los rabinos. En [[rabinico|Judaísmo rabínico]], Shaye J. D. Cohen estudia Yavne como memoria de la organización del disenso y Hayim Lapin examina el alcance social de los primeros círculos de maestros. [214, 215, 216, 217]
+
 ## Fuentes
 
 - Talal Asad. [Genealogies of Religion](https://www.press.jhu.edu/books/title/1644/genealogies-religion). Johns Hopkins University Press, 1993.
@@ -865,3 +873,7 @@ Los papiros del politeuma de Heracleópolis documentan relaciones de peticionari
 211. [Contenido de los manuscritos del mar Muerto, Autoridad de Antigüedades de Israel](https://www.deadseascrolls.org.il/learn-about-the-scrolls/scrolls-content?locale=en_US).
 212. [Datación radiocarbónica de manuscritos y restos de lino del desierto de Judea, Radiocarbon](https://www.cambridge.org/core/journals/radiocarbon/article/radiocarbon-dating-ofscrolls-and-linen-fragments-from-the-judeandesert/8ABC8DDCB3043F747D7701B19B5BA520).
 213. [Descubrimiento y edición de los manuscritos del mar Muerto, Autoridad de Antigüedades de Israel](https://www.deadseascrolls.org.il/learn-about-the-scrolls/discovery-and-publication?locale=en_US).
+214. [Joan E. Taylor, «Pharisees, Sadducees, and Essenes in Josephus’ Writings», Oxford University Press](https://doi.org/10.1093/9780197539101.003.0021).
+215. [Filipenses 3, presentación personal de Pablo](https://bible.usccb.org/bible/philippians/3).
+216. [Hayim Lapin, «The Origins and Development of the Rabbinic Movement», Cambridge University Press](https://www.cambridge.org/core/books/abs/cambridge-history-of-judaism/origins-and-development-of-rabbinic-movement-in-the-land-of-israel/2BB37C9CDA4FF14B55130781DCF6DD82).
+217. [Shaye J. D. Cohen, «The Significance of Yavneh», Hebrew Union College Annual 55](https://cojs.org/the_significance_of_yavneh-_pharisees-_rabbis-_and_the_end_of_jewish_sectarianism-_shaye_j-d-_cohen-_hebrew_union_college_annual_55/).

@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 3755
+palabras: 3816
 fuentes:
   - "https://www.pewresearch.org/religion/2025/06/09/how-the-global-religious-landscape-changed-from-2010-to-2020/"
   - "https://www.pewresearch.org/religion/feature/religious-composition-by-country-2010-2020/"
@@ -203,6 +203,10 @@ fuentes:
   - "https://www.posenlibrary.com/entry/greek-inscription-arsinoe-crocodilopolis"
   - "https://penelope.uchicago.edu/Josephus/war-2.html"
   - "https://www.cambridge.org/core/journals/antiquity/article/abs/archaeology-and-the-dead-sea-scrolls/ECD3DA5256F66F04AC57224EF8FA81A9"
+  - "https://doi.org/10.1093/acrefore/9780199381135.013.4933"
+  - "https://penelope.uchicago.edu/josephus/autobiog.html"
+  - "https://www.pewresearch.org/religious-landscape-study/2021/05/11/jewish-americans-in-2020/"
+  - "https://www.cbs.gov.il/he/mediarelease/DocLib/2026/105/11_26_105e.pdf"
 ---
 
 # Mapa religioso actual: demografía y tendencias
@@ -587,6 +591,10 @@ El [[yahvismo|yahvismo israelita]] se estudia mediante testimonios de los reinos
 
 Las inscripciones ptolemaicas permiten situar casas de oración en Esquedia y Arsinoe-Crocodilópolis. Las fuentes sobre los [[esenios|esenios]] y Qumrán responden a escalas distintas, desde la descripción de una corriente hasta el registro de un asentamiento. [[judaismo-helenistico|Judaísmo helenístico]] ofrece otros testimonios locales de Egipto. [181, 182, 183, 184]
 
+## Pertenencia antigua y estimaciones de población judía
+
+Las referencias a los [[fariseos|fariseos]] permiten situar personas y debates del Segundo Templo, con datos parciales en Jerusalén y Galilea. La estimación de 15,8 millones a comienzos de 2025 de la Oficina Central de Estadística de Israel corresponde a la población judía mundial. La ficha de [[rabinico|Judaísmo rabínico]] distingue esa estimación de las encuestas regionales sobre corrientes declaradas y prácticas. [185, 186, 187, 188]
+
 ## Fuentes
 
 - Conrad Hackett y colaboradores. [How the Global Religious Landscape Changed From 2010 to 2020](https://www.pewresearch.org/religion/2025/06/09/how-the-global-religious-landscape-changed-from-2010-to-2020/). Pew Research Center, 2025.
@@ -789,3 +797,7 @@ Las inscripciones ptolemaicas permiten situar casas de oración en Esquedia y Ar
 182. [Inscripción de Arsinoe-Crocodilópolis, Posen Library](https://www.posenlibrary.com/entry/greek-inscription-arsinoe-crocodilopolis).
 183. [Flavio Josefo, Guerra judía, libro II](https://penelope.uchicago.edu/Josephus/war-2.html).
 184. [Archaeology and the Dead Sea Scrolls, Antiquity](https://www.cambridge.org/core/journals/antiquity/article/abs/archaeology-and-the-dead-sea-scrolls/ECD3DA5256F66F04AC57224EF8FA81A9).
+185. [Eyal Regev, «Pharisees», Oxford Classical Dictionary](https://doi.org/10.1093/acrefore/9780199381135.013.4933).
+186. [Flavio Josefo, Vida, incluido el relato sobre Simón hijo de Gamaliel](https://penelope.uchicago.edu/josephus/autobiog.html).
+187. [Pew Research Center, Jewish Americans in 2020](https://www.pewresearch.org/religious-landscape-study/2021/05/11/jewish-americans-in-2020/).
+188. [Israel Central Bureau of Statistics, On the Occasion of Holocaust Day, 2026, población a comienzos de 2025](https://www.cbs.gov.il/he/mediarelease/DocLib/2026/105/11_26_105e.pdf).

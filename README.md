@@ -1,6 +1,8 @@
 # Relitree
 
-**Versión 1.7.96**
+**Versión 1.7.97**
+
+Entrega 25.3. Publicadas las fichas de [Fariseos](enciclopedia/es/religiones/fariseos.md) y [Judaísmo rabínico](enciclopedia/es/religiones/rabinico.md).
 
 Entrega 25.2. Publicadas las fichas de [Judaísmo helenístico](enciclopedia/es/religiones/judaismo-helenistico.md) y [Esenios](enciclopedia/es/religiones/esenios.md).
 

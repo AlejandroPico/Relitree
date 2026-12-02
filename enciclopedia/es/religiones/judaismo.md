@@ -1,7 +1,7 @@
 ---
 estado: completo
 fase: E25
-palabras: 11245
+palabras: 11290
 titulo_indice: Judaísmo
 ficha_resumen: {"Periodo": "Hacia 516 o 515 a. e. c.–70 e. c.", "Ámbitos": "Judea, Samaria, Galilea y comunidades de la diáspora", "Marcos políticos": "Persa, helenístico, asmoneo, herodiano y romano", "Instituciones": "Templo, sacerdocio, sinagogas, hogares y asociaciones", "Fuentes": "Papiros de Elefantina, manuscritos del mar Muerto, Josefo, Filón, inscripciones y arqueología"}
 fuentes:
@@ -490,6 +490,10 @@ La ficha de [[yahvismo|Yahvismo israelita]] reúne las evidencias del culto a YH
 ## Dos trayectorias del periodo helenístico y romano
 
 La ficha de [[judaismo-helenistico|Judaísmo helenístico]] sigue la traducción de la Torá, la vida comunitaria en Egipto y la obra de Filón. [[esenios|Esenios]] reúne sus retratos antiguos y estudia la relación de una parte de los manuscritos del mar Muerto con las comunidades de Qumrán.
+
+## Fariseos y maestros rabínicos
+
+[[fariseos|Fariseos]] examina los testigos de la época asmonea y romana, los debates sobre la ley y la evidencia de continuidad con las escuelas posteriores. [[rabinico|Judaísmo rabínico]] sigue la formación de la Mishná, los dos Talmudes, la vida sinagogal y las redes de enseñanza y consulta.
 
 ## Fuentes
 

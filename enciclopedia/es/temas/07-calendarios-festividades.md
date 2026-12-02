@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 3560
+palabras: 3612
 fuentes:
   - "https://aa.usno.navy.mil/faq/calendars"
   - "https://digitallibrary.un.org/record/4085431/files/A_AC.172_2025_L.2-EN.pdf"
@@ -178,6 +178,9 @@ fuentes:
   - "https://www.sefaria.org/Deuteronomy"
   - "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/E7AA74AE07D786212D8C6CCE3A283D65/S0017816025101004a.pdf/response_to_the_alleged_fallacy_of_jauberts_hypothesis_the_question_of_biblical_calendars_and_the_364day_year_qumran_flood_calendar_4q252.pdf"
   - "https://www.earlyjewishwritings.com/philo.html"
+  - "https://www.sefaria.org/Mishnah_Rosh_Hashanah.4"
+  - "https://www.sefaria.org/Mishnah_Rosh_Hashanah.2"
+  - "https://www.sefaria.org/Mishnah_Menachot.10"
 ---
 
 # Calendarios y festividades del mundo
@@ -560,6 +563,10 @@ Las colecciones legales de Éxodo y Deuteronomio describen ciclos de cosecha, pr
 
 Los textos calendáricos de Qumrán describen un año de 364 días que completa 52 semanas. [[esenios|Esenios]] sitúa los problemas de su aplicación. [[judaismo-helenistico|Judaísmo helenístico]] examina la celebración vinculada con la memoria de la traducción de la ley en el testimonio de Filón. [149, 162, 163]
 
+## Testimonio lunar y autoridad para fijar una fiesta
+
+Mishná Rosh Hashaná examina cómo se recibía testimonio sobre la luna nueva y cómo se comunicaba la decisión. [[rabinico|Judaísmo rabínico]] distingue esos procedimientos del desarrollo de un calendario calculado. El estudio de [[fariseos|Fariseos]] sitúa la controversia de Menajot sobre el cómputo de las Semanas en el contexto de las discusiones judías antiguas. [149, 164, 165, 166]
+
 ## Fuentes
 
 - U.S. Naval Observatory. [Introduction to Calendars](https://aa.usno.navy.mil/faq/calendars).
@@ -737,3 +744,6 @@ Los textos calendáricos de Qumrán describen un año de 364 días que completa 
 161. [Deuteronomio, texto y traducciones en Sefaria](https://www.sefaria.org/Deuteronomy).
 162. [Calendarios de Qumrán y el año de 364 días, Harvard Theological Review](https://www.cambridge.org/core/services/aop-cambridge-core/content/view/E7AA74AE07D786212D8C6CCE3A283D65/S0017816025101004a.pdf/response_to_the_alleged_fallacy_of_jauberts_hypothesis_the_question_of_biblical_calendars_and_the_364day_year_qumran_flood_calendar_4q252.pdf).
 163. [Filón de Alejandría, repertorio de sus obras y traducciones](https://www.earlyjewishwritings.com/philo.html).
+164. [Mishná Rosh Hashaná 4, shofar y lulav tras la destrucción del Templo](https://www.sefaria.org/Mishnah_Rosh_Hashanah.4).
+165. [Mishná Rosh Hashaná 2, testimonio lunar y comunicación](https://www.sefaria.org/Mishnah_Rosh_Hashanah.2).
+166. [Mishná Menajot 10, primera cebada y cómputo festivo](https://www.sefaria.org/Mishnah_Menachot.10).

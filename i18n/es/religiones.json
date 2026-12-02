@@ -1182,7 +1182,7 @@
  "rabinico": {
   "nombre": "Judaísmo rabínico",
   "alias": [],
-  "resumen": "Judaísmo de la sinagoga, la Mishná y el Talmud, surgido tras la destrucción del Templo."
+  "resumen": "Tradición formada en la Antigüedad tardía en Palestina y Mesopotamia, con la Mishná y ambos Talmudes como textos centrales."
  },
  "radhasoami": {
   "nombre": "Radha Soami",
@@ -1901,7 +1901,7 @@
  "fariseos": {
   "nombre": "Fariseos",
   "alias": [],
-  "resumen": "Corriente de maestros de la Ley oral, de la que nace el judaísmo rabínico."
+  "resumen": "Corriente del judaísmo del Segundo Templo. Sus interpretaciones de la ley y de prácticas transmitidas tienen continuidades en la tradición rabínica."
  },
  "saduceos": {
   "nombre": "Saduceos",
