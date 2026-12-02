@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 3881
+palabras: 3918
 fuentes:
   - "https://www.press.jhu.edu/books/title/1644/genealogies-religion"
   - "https://plato.stanford.edu/entries/concept-religion/"
@@ -244,6 +244,10 @@ fuentes:
   - "https://collaborate.princeton.edu/en/publications/sabbatai-%E1%B9%A3evi-the-mystical-messiah-1626-1676/"
   - "https://www.bjpa.org/content/upload/bjpa/baer/Baer%20The%20Donme.pdf"
   - "https://www.ucpress.edu/books/founder-of-hasidism/epub-pdf"
+  - "https://encyclopedia.yivo.org/article.aspx/lubavitch_hasidism"
+  - "https://press.princeton.edu/books/paperback/9780691154428/the-rebbe"
+  - "https://encyclopedia.yivo.org/article.aspx/Krochmal_Nahman"
+  - "https://mannheim.judaicalink.org/data/yivo/rapoport_shelomoh_yehudah"
 ---
 
 # Historia del estudio de las religiones
@@ -652,6 +656,10 @@ Para el [[caraismo|caraísmo]], el contrato T-S 24.1 conserva acuerdos de observ
 
 Gershom Scholem cotejó cartas, tratados y testimonios del [[sabateismo|sabateísmo]]. Marc David Baer estudió comunidades de conversos en el contexto otomano. En el [[jasidismo|jasidismo]], Moshe Rosman puso las narraciones sobre el Besht en relación con documentación de su localidad. [220, 221, 222]
 
+## Biografía institucional y crítica histórica
+
+Las biografías de [[jabad|Jabad-Lubavitch]] se cotejan con archivos, sedes y publicaciones. Para la [[haskala|Haskalá]], la trayectoria de Krochmal y la edición póstuma de su obra permiten seguir vínculos con el estudio histórico moderno de la tradición judía. [223, 224, 225, 226]
+
 ## Fuentes
 
 - Talal Asad. [Genealogies of Religion](https://www.press.jhu.edu/books/title/1644/genealogies-religion). Johns Hopkins University Press, 1993.
@@ -895,3 +903,7 @@ Gershom Scholem cotejó cartas, tratados y testimonios del [[sabateismo|sabateí
 220. [Gershom Scholem, Sabbatai Ṣevi: The Mystical Messiah 1626–1676, Princeton University Press](https://collaborate.princeton.edu/en/publications/sabbatai-%E1%B9%A3evi-the-mystical-messiah-1626-1676/).
 221. [Marc David Baer, The Dönme: Jewish Converts, Muslim Revolutionaries, and Secular Turks](https://www.bjpa.org/content/upload/bjpa/baer/Baer%20The%20Donme.pdf).
 222. [Moshe Rosman, Founder of Hasidism: A Quest for the Historical Ba‘al Shem Tov](https://www.ucpress.edu/books/founder-of-hasidism/epub-pdf).
+223. [YIVO Encyclopedia of Jews in Eastern Europe, «Lubavitch Hasidism»](https://encyclopedia.yivo.org/article.aspx/lubavitch_hasidism).
+224. [Samuel Heilman y Menachem Friedman, The Rebbe: The Life and Afterlife of Menachem Mendel Schneerson](https://press.princeton.edu/books/paperback/9780691154428/the-rebbe).
+225. [YIVO, «Krochmal, Naḥman»](https://encyclopedia.yivo.org/article.aspx/Krochmal_Nahman).
+226. [JudaicaLink Mannheim, registro de Shelomoh Yehudah Rapoport y referencia a YIVO](https://mannheim.judaicalink.org/data/yivo/rapoport_shelomoh_yehudah).

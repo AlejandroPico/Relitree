@@ -4,6 +4,10 @@ El registro de entregas recoge el trabajo incorporado. Las fases pendientes deta
 
 ## Registro de entregas
 
+- [x] Relitree 1.8.0. Publicada 25.6 y cerrada E25. Enlaces desde la rama Judaísmo, icono propio de Jabad-Lubavitch y seis temas de E01 actualizados. La próxima entrega del plan es 26.1.
+  - [Jabad-Lubavitch](enciclopedia/es/religiones/jabad.md). 10.092 palabras de cuerpo y 11 figuras acreditadas.
+  - [Haskalá](enciclopedia/es/religiones/haskala.md). 10.085 palabras de cuerpo y 12 figuras acreditadas.
+
 - [x] Relitree 1.7.99. Publicada 25.5. Enlazadas las fichas desde el Segundo Templo y actualizados los seis temas de E01.
   - [Sabateísmo](enciclopedia/es/religiones/sabateismo.md). 10.014 palabras de cuerpo y 12 figuras acreditadas.
   - [Jasidismo](enciclopedia/es/religiones/jasidismo.md). 10.010 palabras de cuerpo y 11 figuras acreditadas.

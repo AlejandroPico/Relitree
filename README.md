@@ -1,6 +1,8 @@
 # Relitree
 
-**Versión 1.7.99**
+**Versión 1.8.0**
+
+Fase E25 completada. Entrega 25.6 con las fichas de [Jabad-Lubavitch](enciclopedia/es/religiones/jabad.md) y [Haskalá](enciclopedia/es/religiones/haskala.md).
 
 Entrega 25.5. Publicadas las fichas de [Sabateísmo](enciclopedia/es/religiones/sabateismo.md) y [Jasidismo](enciclopedia/es/religiones/jasidismo.md).
 

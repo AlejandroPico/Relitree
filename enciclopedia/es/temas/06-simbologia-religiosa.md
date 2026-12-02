@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 3849
+palabras: 3888
 fuentes:
   - "https://resources.metmuseum.org/resources/metpublications/pdf/The_Art_of_South_and_Southeast_Asia_A_Resource_for_Educators.pdf"
   - "https://github.com/AlejandroPico/Relitree/blob/main/agentes.md"
@@ -181,6 +181,10 @@ fuentes:
   - "https://commons.wikimedia.org/wiki/Category:Yeni_Mosque_(Thessaloniki)"
   - "https://academic.oup.com/book/8161"
   - "https://encyclopedia.yivo.org/article.aspx/Hasidism"
+  - "https://www.rebbedrive.com/"
+  - "https://commons.wikimedia.org/wiki/Category:770_replica_in_Kfar_Chabad"
+  - "https://germanhistorydocs.org/en/the-holy-roman-empire-1648-1815/moses-mendelssohn-jerusalem-or-on-religious-power-and-judaism-1783"
+  - "https://www.uni-potsdam.de/en/js-rw/jewish-studies/research-projects/haskalah-in-dialogue"
 ---
 
 # Simbología religiosa comparada
@@ -569,6 +573,10 @@ La ficha de [[caraismo|Caraísmo]] sitúa los motivos de las casas de oración p
 
 Los retratos de Shabetai se sitúan por su edición y procedencia en [[sabateismo|Sabateísmo]]. La ficha de [[jasidismo|Jasidismo]] distingue las formas de vestimenta festiva por comunidad y ocasión, y sitúa los edificios de las cortes en su propia cronología. [163, 164, 165, 166]
 
+## Sedes de memoria y portadas de época
+
+La dirección 770 Eastern Parkway sirve para reconocer el centro histórico de [[jabad|Jabad-Lubavitch]] y la relación de varias réplicas con él. En la [[haskala|Haskalá]], las portadas de Jerusalén y Ha-Measef permiten situar textos por su edición, lengua y fecha. [167, 168, 169, 170]
+
 ## Fuentes
 
 - The Metropolitan Museum of Art. [The Art of South and Southeast Asia: A Resource for Educators](https://resources.metmuseum.org/resources/metpublications/pdf/The_Art_of_South_and_Southeast_Asia_A_Resource_for_Educators.pdf). Apartados de iconografía budista.
@@ -750,3 +758,7 @@ Los retratos de Shabetai se sitúan por su edición y procedencia en [[sabateism
 164. [Wikimedia Commons, entorno histórico de la Yeni Camii de Salónica](https://commons.wikimedia.org/wiki/Category:Yeni_Mosque_(Thessaloniki)).
 165. [Marcin Wodziński, Hasidism: Key Questions, Oxford University Press](https://academic.oup.com/book/8161).
 166. [YIVO Encyclopedia, repertorio de dinastías y figuras del jasidismo](https://encyclopedia.yivo.org/article.aspx/Hasidism).
+167. [Archivo de RebbeDrive, fotografías y testigos audiovisuales de 770](https://www.rebbedrive.com/).
+168. [Wikimedia Commons, colección de vistas de la réplica de 770 en Kfar Jabad](https://commons.wikimedia.org/wiki/Category:770_replica_in_Kfar_Chabad).
+169. [Moses Mendelssohn, Jerusalén (1783), selección de German History in Documents and Images](https://germanhistorydocs.org/en/the-holy-roman-empire-1648-1815/moses-mendelssohn-jerusalem-or-on-religious-power-and-judaism-1783).
+170. [Universidad de Potsdam, Haskalah in Dialogue, prensa e intercambios intelectuales](https://www.uni-potsdam.de/en/js-rw/jewish-studies/research-projects/haskalah-in-dialogue).

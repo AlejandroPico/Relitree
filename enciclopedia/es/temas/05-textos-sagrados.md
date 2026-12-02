@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 4219
+palabras: 4251
 fuentes:
   - "https://ich.unesco.org/en/RL/vedic-chanting-00062"
   - "https://suttacentral.net/about"
@@ -214,6 +214,10 @@ fuentes:
   - "https://old-digitalcollections.nypl.org/collections/collection-of-texts-on-shabbethai-tzevi-and-the-sabbatean-movement"
   - "https://encyclopedia.yivo.org/article.aspx/Hasidism/Teachings_and_Literature"
   - "https://www.sefaria.org/Toldot_Yaakov_Yosef"
+  - "https://www.sefaria.org/Tanya"
+  - "https://www.chabad.org/theJewishWoman/article_cdo/aid/2567932/jewish/Accessing-the-Hidden-Love.htm"
+  - "https://plato.stanford.edu/entries/mendelssohn/"
+  - "https://www.die-bibel.de/ressourcen/wibilex/altes-testament/mendelssohn-moses"
 ---
 
 # Textos sagrados del mundo comparados
@@ -636,6 +640,10 @@ El [[caraismo|caraísmo]] toma el Tanaj como autoridad de la ley y produjo comen
 
 El [[sabateismo|Sabateísmo]] distingue las cartas de Natán de Gaza de sus copias y compilaciones posteriores. El [[jasidismo|Jasidismo]] sigue los dichos y comentarios desde la enseñanza oral a obras como Toldot Yaakov Yosef. [194, 195, 196, 197]
 
+## El Tania, la enseñanza y la traducción del Tanaj
+
+En [[jabad|Jabad-Lubavitch]], el Tania reúne partes de géneros y propósitos diferentes. La [[haskala|Haskalá]] desarrolló proyectos como el Biur, que distingue el texto hebreo, su traducción alemana en caracteres hebreos y el comentario. [198, 199, 200, 201]
+
 ## Fuentes
 
 - UNESCO. [Tradition of Vedic chanting](https://ich.unesco.org/en/RL/vedic-chanting-00062).
@@ -849,3 +857,7 @@ El [[sabateismo|Sabateísmo]] distingue las cartas de Natán de Gaza de sus copi
 195. [New York Public Library, colección manuscrita sobre Shabetai Tzvi y el movimiento](https://old-digitalcollections.nypl.org/collections/collection-of-texts-on-shabbethai-tzevi-and-the-sabbatean-movement).
 196. [YIVO, «Hasidism: Teachings and Literature»](https://encyclopedia.yivo.org/article.aspx/Hasidism/Teachings_and_Literature).
 197. [Yaakov Yosef de Polonnoye, Toldot Yaakov Yosef](https://www.sefaria.org/Toldot_Yaakov_Yosef).
+198. [Schneur Zalman de Liadí, Tania, edición textual de Sefaria](https://www.sefaria.org/Tanya).
+199. [Chabad.org, «Accessing the Hidden Love», con referencia a la primera edición del Tania](https://www.chabad.org/theJewishWoman/article_cdo/aid/2567932/jewish/Accessing-the-Hidden-Love.htm).
+200. [Stanford Encyclopedia of Philosophy, «Moses Mendelssohn»](https://plato.stanford.edu/entries/mendelssohn/).
+201. [Deutsche Bibelgesellschaft, WiBiLex, «Mendelssohn, Moses»](https://www.die-bibel.de/ressourcen/wibilex/altes-testament/mendelssohn-moses).

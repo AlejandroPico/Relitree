@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 4044
+palabras: 4083
 fuentes:
   - "https://github.com/AlejandroPico/Relitree/blob/main/agentes.md"
   - "https://plato.stanford.edu/entries/concept-religion/"
@@ -218,6 +218,9 @@ fuentes:
   - "https://academic.oup.com/book/8161"
   - "https://encyclopedia.yivo.org/article.aspx/Hasidism"
   - "https://encyclopedia.yivo.org/article.aspx/Music"
+  - "https://www.sefaria.org/Tanya"
+  - "https://queenschabad.org/shluchim/"
+  - "https://encyclopedia.yivo.org/article/10"
 ---
 
 # Glosario general
@@ -736,6 +739,10 @@ Aviv se refiere a un estado de maduración de la cebada relevante para el calend
 
 Dönme es una denominación histórica aplicada a comunidades de conversos del ámbito otomano vinculadas con el [[sabateismo|sabateísmo]]. En el [[jasidismo|jasidismo]], shtibl designa un espacio local de oración, tish una reunión en torno a la mesa del maestro y nigún una melodía transmitida en la práctica. [191, 192, 193, 194]
 
+## Beinoní, shalíaj y maskil
+
+Beinoní designa una figura de la exposición del Tania sobre la vida interior. Shalíaj es un emisario, con funciones concretas en la red de [[jabad|Jabad-Lubavitch]]. Maskil, plural maskilim, designa a participantes de la [[haskala|Haskalá]] en un contexto histórico determinado. [195, 196, 197]
+
 ## Fuentes
 
 - Relitree. [Guía para agentes y colaboradores](https://github.com/AlejandroPico/Relitree/blob/main/agentes.md).
@@ -953,3 +960,6 @@ Dönme es una denominación histórica aplicada a comunidades de conversos del �
 192. [Marcin Wodziński, Hasidism: Key Questions, Oxford University Press](https://academic.oup.com/book/8161).
 193. [YIVO Encyclopedia, repertorio de dinastías y figuras del jasidismo](https://encyclopedia.yivo.org/article.aspx/Hasidism).
 194. [YIVO, música judía de Europa oriental y repertorios comunitarios](https://encyclopedia.yivo.org/article.aspx/Music).
+195. [Schneur Zalman de Liadí, Tania, edición textual de Sefaria](https://www.sefaria.org/Tanya).
+196. [Chabad Lubavitch of Queens, directorio regional de emisarios](https://queenschabad.org/shluchim/).
+197. [YIVO Encyclopedia of Jews in Eastern Europe, «Haskalah»](https://encyclopedia.yivo.org/article/10).

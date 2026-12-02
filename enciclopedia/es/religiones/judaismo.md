@@ -1,7 +1,7 @@
 ---
 estado: completo
 fase: E25
-palabras: 11351
+palabras: 11380
 titulo_indice: Judaísmo
 ficha_resumen: {"Periodo": "Hacia 516 o 515 a. e. c.–70 e. c.", "Ámbitos": "Judea, Samaria, Galilea y comunidades de la diáspora", "Marcos políticos": "Persa, helenístico, asmoneo, herodiano y romano", "Instituciones": "Templo, sacerdocio, sinagogas, hogares y asociaciones", "Fuentes": "Papiros de Elefantina, manuscritos del mar Muerto, Josefo, Filón, inscripciones y arqueología"}
 fuentes:
@@ -502,6 +502,10 @@ La ficha de [[judaismo-helenistico|Judaísmo helenístico]] sigue la traducción
 ## Sabateísmo y Jasidismo
 
 [[sabateismo|Sabateísmo]] sigue la proclamación de Shabetai Tzvi, la conversión de 1666 y las respuestas posteriores. [[jasidismo|Jasidismo]] estudia a los maestros, la plegaria y las cortes formadas desde el siglo XVIII.
+
+## Jabad-Lubavitch y la Haskalá
+
+[[jabad|Jabad-Lubavitch]] recorre la tradición de estudio del Tania, sus dirigentes y la red de centros. [[haskala|Haskalá]] estudia la Ilustración judía a través de sus escuelas, traducciones, debates y publicaciones.
 
 ## Fuentes
 

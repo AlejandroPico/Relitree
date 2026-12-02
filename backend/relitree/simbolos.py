@@ -409,6 +409,14 @@ def _():
     return P("M14 88V40H86V88") + P("M26 40L50 16L74 40Z") + P("M46 36H54L56 18H44Z", F) + P("M34 88V54H66V88", 'stroke-width="4"')
 
 
+@motivo("fachada_770", "fachada de 770 Eastern Parkway, Brooklyn")
+def _():
+    return (
+        P("M12 82V40H18V34H24V28H34V34H40V40H43V34H47V27H53V34H57V40H60V34H66V28H76V34H82V40H88V82Z")
+        + P("M43 82V64H57V82M25 51V61M33 51V61M67 51V61M75 51V61M50 46V53", 'stroke-width="4"')
+    )
+
+
 @motivo("libro_luz", "libro abierto y luz de la razón")
 def _():
     return P("M50 40C40 34 26 34 16 38V78C26 74 40 74 50 80C60 74 74 74 84 78V38C74 34 60 34 50 40Z") + P("M50 40V80") + P("M50 30V12M40 20L44 26M60 20L56 26", 'stroke-width="3.5"')
@@ -1301,7 +1309,7 @@ ASIGNACION = {
     # Europa
     "pie": "rueda_solar", "baltica": "auseklis", "dionisismo": "tirso",
     "eleusis": "espiga", "epicureismo": "atomos", "estoicismo": "columnas", "platonismo": "solidos", "neoplatonismo": "emanacion",
-    "etrusca": "lituus", "finesa": "hacha", "griega": "templo_griego", "micenica": "puerta_leones", "haskala": "libro_luz",
+    "etrusca": "lituus", "finesa": "hacha", "griega": "templo_griego", "micenica": "puerta_leones", "haskala": "libro_luz", "jabad": "fachada_770",
     "ibera": "exvoto", "martinismo": "hexagrama_circulo", "mitraismo": "gorro_estrellas", "sami": "tambor_sami",
     "sol-invicto": "sol8", "tracia": "roseta", "espiritismo": "vid", "stregheria": "estrella_luna",
     # Asia central y septentrional

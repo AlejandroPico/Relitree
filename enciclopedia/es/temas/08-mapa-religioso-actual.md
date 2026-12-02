@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 3897
+palabras: 3933
 fuentes:
   - "https://www.pewresearch.org/religion/2025/06/09/how-the-global-religious-landscape-changed-from-2010-to-2020/"
   - "https://www.pewresearch.org/religion/feature/religious-composition-by-country-2010-2020/"
@@ -215,6 +215,9 @@ fuentes:
   - "https://old-digitalcollections.nypl.org/collections/collection-of-texts-on-shabbethai-tzevi-and-the-sabbatean-movement"
   - "https://academic.oup.com/book/8161"
   - "https://press.princeton.edu/books/hardcover/9780691174019/historical-atlas-of-hasidism"
+  - "https://www.chabad.org/jewish-centers/search"
+  - "https://encyclopedia.yivo.org/article/10"
+  - "https://www.uni-potsdam.de/en/js-rw/jewish-studies/research-projects/haskalah-in-dialogue"
 ---
 
 # Mapa religioso actual: demografía y tendencias
@@ -611,6 +614,10 @@ Los centros del [[caraismo|caraísmo]] se pueden situar mediante casas de oraci�
 
 Las cartas del [[sabateismo|sabateísmo]] indican dónde llegó una noticia y los archivos de Salónica documentan comunidades posteriores. Para medir la implantación del [[jasidismo|jasidismo]] conviene distinguir hogares registrados, sedes, visitantes y personas que declaran una identificación. [193, 194, 195, 196]
 
+## Redes de centros y círculos de lectores
+
+Los directorios de [[jabad|Jabad-Lubavitch]] muestran sedes y actividades, con una cobertura diferente de una encuesta de identificación religiosa. La presencia histórica de la [[haskala|Haskalá]] se reconoce por escuelas, autores y publicaciones de lugares y periodos concretos. [187, 197, 198, 199]
+
 ## Fuentes
 
 - Conrad Hackett y colaboradores. [How the Global Religious Landscape Changed From 2010 to 2020](https://www.pewresearch.org/religion/2025/06/09/how-the-global-religious-landscape-changed-from-2010-to-2020/). Pew Research Center, 2025.
@@ -825,3 +832,6 @@ Las cartas del [[sabateismo|sabateísmo]] indican dónde llegó una noticia y lo
 194. [New York Public Library, colección manuscrita sobre Shabetai Tzvi y el movimiento](https://old-digitalcollections.nypl.org/collections/collection-of-texts-on-shabbethai-tzevi-and-the-sabbatean-movement).
 195. [Marcin Wodziński, Hasidism: Key Questions, Oxford University Press](https://academic.oup.com/book/8161).
 196. [Marcin Wodziński y Waldemar Spallek, Historical Atlas of Hasidism, Princeton University Press](https://press.princeton.edu/books/hardcover/9780691174019/historical-atlas-of-hasidism).
+197. [Chabad.org, directorio internacional de centros](https://www.chabad.org/jewish-centers/search).
+198. [YIVO Encyclopedia of Jews in Eastern Europe, «Haskalah»](https://encyclopedia.yivo.org/article/10).
+199. [Universidad de Potsdam, Haskalah in Dialogue, prensa e intercambios intelectuales](https://www.uni-potsdam.de/en/js-rw/jewish-studies/research-projects/haskalah-in-dialogue).
