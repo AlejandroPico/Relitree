@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 4052
+palabras: 4098
 fuentes:
   - "https://ich.unesco.org/en/RL/vedic-chanting-00062"
   - "https://suttacentral.net/about"
@@ -199,6 +199,10 @@ fuentes:
   - "https://www.nli.org.il/en/discover/judaism/jewish-bookshelf/zohar"
   - "https://www.imj.org.il/en/exhibitions/hear-o-israel-magic-shema"
   - "https://www.journals.uchicago.edu/doi/abs/10.2307/4150106"
+  - "https://www.posenlibrary.com/guide/greek-translation-hebrew-bible-septuagint"
+  - "https://academic.oup.com/edited-volume/34470/chapter-abstract/292455377"
+  - "https://www.imj.org.il/en/node/6594062"
+  - "https://www.posenlibrary.com/entry/pesher-habakkuk"
 ---
 
 # Textos sagrados del mundo comparados
@@ -605,6 +609,10 @@ La [[judaismo/historia/mistica|mística judía]] se transmite en colecciones de 
 
 Las piezas de plata de Ketef Hinnom presentan una fórmula afín a la bendición de Números 6. El [[yahvismo|estudio del yahvismo israelita]] sitúa el hallazgo en su contexto funerario y distingue la fecha de la fórmula de la datación de cada etapa de redacción de la Torá. [181, 182]
 
+## Traducción bíblica y textos comunitarios del Segundo Templo
+
+La ficha de [[judaismo-helenistico|Judaísmo helenístico]] distingue los primeros trabajos de traducción de la Torá de la posterior recopilación de la Septuaginta. La ficha de [[esenios|Esenios]] examina el comentario a Habacuc junto a la Regla de la Comunidad. Cada testigo se sitúa por escritura, procedencia y función. [183, 184, 185, 186]
+
 ## Fuentes
 
 - UNESCO. [Tradition of Vedic chanting](https://ich.unesco.org/en/RL/vedic-chanting-00062).
@@ -803,3 +811,7 @@ Las piezas de plata de Ketef Hinnom presentan una fórmula afín a la bendición
 180. [Biblioteca Nacional de Israel, el Zóhar](https://www.nli.org.il/en/discover/judaism/jewish-bookshelf/zohar).
 181. [Museo de Israel, exposición sobre la protección escrita y los amuletos de Ketef Hinnom](https://www.imj.org.il/en/exhibitions/hear-o-israel-magic-shema).
 182. [Gabriel Barkay y colaboradores, The Amulets from Ketef Hinnom: A New Edition and Evaluation](https://www.journals.uchicago.edu/doi/abs/10.2307/4150106).
+183. [La traducción griega de la Biblia hebrea, Posen Library](https://www.posenlibrary.com/guide/greek-translation-hebrew-bible-septuagint).
+184. [Papiros e inscripciones de la Septuaginta, Oxford University Press](https://academic.oup.com/edited-volume/34470/chapter-abstract/292455377).
+185. [Museo de Israel, Regla de la Comunidad 1QS](https://www.imj.org.il/en/node/6594062).
+186. [Comentario a Habacuc, Posen Library](https://www.posenlibrary.com/entry/pesher-habakkuk).

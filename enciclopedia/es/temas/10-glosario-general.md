@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 3849
+palabras: 3903
 fuentes:
   - "https://github.com/AlejandroPico/Relitree/blob/main/agentes.md"
   - "https://plato.stanford.edu/entries/concept-religion/"
@@ -205,6 +205,9 @@ fuentes:
   - "https://www.cambridge.org/core/books/abs/cambridge-history-of-religions-in-the-ancient-world/israelite-and-judean-religions/2F2D491D1F54246BA5B130276A575D59"
   - "https://elephantine.smb.museum/texts/view.php?t=100282"
   - "https://www.cambridge.org/core/elements/ancient-hebrew-inscriptions/26E0DECA312B046780697E72296BF572"
+  - "https://ancientassociations.ku.dk/GR/viewing.php?id=1370&view=resultassoc"
+  - "https://www.posenlibrary.com/entry/proseuche-inscription-schedia-egypt"
+  - "https://www.posenlibrary.com/entry/pesher-habakkuk"
 ---
 
 # Glosario general
@@ -707,6 +710,10 @@ Yehud designa la provincia de Judá en época persa. Péser se usa para escritos
 
 El término [[yahvismo|yahvismo]] agrupa testimonios del culto a YHWH en Israel y Judá y sus continuidades. Tetragrámaton designa las cuatro letras hebreas del nombre. Las formas de cobertura geográfica, la escritura del nombre y sus convenciones litúrgicas se estudian en el soporte y la fecha que corresponde a cada testimonio. [179, 180, 181]
 
+## Politeuma, proseuché y pesher
+
+Politeuma designa, en el archivo de Heracleópolis, una institución que atiende asuntos de una colectividad. Proseuché se usa para la casa de oración en inscripciones del [[judaismo-helenistico|judaísmo helenístico]]. Pesher designa un modo de interpretar un texto profético con aplicación a la experiencia de un grupo, como en el comentario a Habacuc estudiado en [[esenios|Esenios]]. [182, 183, 184]
+
 ## Fuentes
 
 - Relitree. [Guía para agentes y colaboradores](https://github.com/AlejandroPico/Relitree/blob/main/agentes.md).
@@ -911,3 +918,6 @@ El término [[yahvismo|yahvismo]] agrupa testimonios del culto a YHWH en Israel 
 179. [Israelite and Judean Religions, Cambridge History of Religions in the Ancient World](https://www.cambridge.org/core/books/abs/cambridge-history-of-religions-in-the-ancient-world/israelite-and-judean-religions/2F2D491D1F54246BA5B130276A575D59).
 180. [Staatliche Museen zu Berlin, petición aramea sobre los daños del templo de Yaho en Elefantina](https://elephantine.smb.museum/texts/view.php?t=100282).
 181. [Ancient Hebrew Inscriptions, Cambridge University Press](https://www.cambridge.org/core/elements/ancient-hebrew-inscriptions/26E0DECA312B046780697E72296BF572).
+182. [El politeuma de Heracleópolis, Inventory of Ancient Associations, Universidad de Copenhague](https://ancientassociations.ku.dk/GR/viewing.php?id=1370&view=resultassoc).
+183. [Inscripción de la casa de oración en Esquedia, Posen Library](https://www.posenlibrary.com/entry/proseuche-inscription-schedia-egypt).
+184. [Comentario a Habacuc, Posen Library](https://www.posenlibrary.com/entry/pesher-habakkuk).

@@ -1,6 +1,8 @@
 # Relitree
 
-**Versión 1.7.95**
+**Versión 1.7.96**
+
+Entrega 25.2. Publicadas las fichas de [Judaísmo helenístico](enciclopedia/es/religiones/judaismo-helenistico.md) y [Esenios](enciclopedia/es/religiones/esenios.md).
 
 Entrega 25.1. Publicada la ficha de [Yahvismo israelita](enciclopedia/es/religiones/yahvismo.md) y enlazada con [Judaísmo del Segundo Templo](enciclopedia/es/religiones/judaismo.md).
 

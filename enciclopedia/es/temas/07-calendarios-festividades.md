@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 3518
+palabras: 3560
 fuentes:
   - "https://aa.usno.navy.mil/faq/calendars"
   - "https://digitallibrary.un.org/record/4085431/files/A_AC.172_2025_L.2-EN.pdf"
@@ -176,6 +176,8 @@ fuentes:
   - "https://www.nli.org.il/en/discover/judaism/holidays/tisha-beav"
   - "https://www.sefaria.org/texts/Tanakh/Torah"
   - "https://www.sefaria.org/Deuteronomy"
+  - "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/E7AA74AE07D786212D8C6CCE3A283D65/S0017816025101004a.pdf/response_to_the_alleged_fallacy_of_jauberts_hypothesis_the_question_of_biblical_calendars_and_the_364day_year_qumran_flood_calendar_4q252.pdf"
+  - "https://www.earlyjewishwritings.com/philo.html"
 ---
 
 # Calendarios y festividades del mundo
@@ -554,6 +556,10 @@ La havdalá marca el final del Shabat con una ceremonia de separación. En la li
 
 Las colecciones legales de Éxodo y Deuteronomio describen ciclos de cosecha, primicias y reuniones. El [[yahvismo|yahvismo israelita]] examina cómo el lugar del sacrificio pascual y la participación familiar se relacionan con el programa de centralización del culto. Las fechas y prácticas litúrgicas posteriores se desarrollan en [[judaismo/fundamentos/festividades|Festividades y calendario judío]]. [160, 161]
 
+## Año esquemático y conmemoración de la traducción
+
+Los textos calendáricos de Qumrán describen un año de 364 días que completa 52 semanas. [[esenios|Esenios]] sitúa los problemas de su aplicación. [[judaismo-helenistico|Judaísmo helenístico]] examina la celebración vinculada con la memoria de la traducción de la ley en el testimonio de Filón. [149, 162, 163]
+
 ## Fuentes
 
 - U.S. Naval Observatory. [Introduction to Calendars](https://aa.usno.navy.mil/faq/calendars).
@@ -729,3 +735,5 @@ Las colecciones legales de Éxodo y Deuteronomio describen ciclos de cosecha, pr
 159. [National Library of Israel, Tishá beAv y su liturgia](https://www.nli.org.il/en/discover/judaism/holidays/tisha-beav).
 160. [Torá, acceso a las colecciones legales hebreas](https://www.sefaria.org/texts/Tanakh/Torah).
 161. [Deuteronomio, texto y traducciones en Sefaria](https://www.sefaria.org/Deuteronomy).
+162. [Calendarios de Qumrán y el año de 364 días, Harvard Theological Review](https://www.cambridge.org/core/services/aop-cambridge-core/content/view/E7AA74AE07D786212D8C6CCE3A283D65/S0017816025101004a.pdf/response_to_the_alleged_fallacy_of_jauberts_hypothesis_the_question_of_biblical_calendars_and_the_364day_year_qumran_flood_calendar_4q252.pdf).
+163. [Filón de Alejandría, repertorio de sus obras y traducciones](https://www.earlyjewishwritings.com/philo.html).

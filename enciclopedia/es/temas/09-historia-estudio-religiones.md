@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 3719
+palabras: 3758
 fuentes:
   - "https://www.press.jhu.edu/books/title/1644/genealogies-religion"
   - "https://plato.stanford.edu/entries/concept-religion/"
@@ -231,6 +231,10 @@ fuentes:
   - "https://museum.imj.org.il/journal/pdf/IMSA_11_2-Temples.pdf"
   - "https://www.sefaria.org/Deuteronomy"
   - "https://www.tandfonline.com/doi/abs/10.1179/0334435515Z.00000000052"
+  - "https://ancientassociations.ku.dk/GR/viewing.php?id=1370&view=resultassoc"
+  - "https://www.deadseascrolls.org.il/learn-about-the-scrolls/scrolls-content?locale=en_US"
+  - "https://www.cambridge.org/core/journals/radiocarbon/article/radiocarbon-dating-ofscrolls-and-linen-fragments-from-the-judeandesert/8ABC8DDCB3043F747D7701B19B5BA520"
+  - "https://www.deadseascrolls.org.il/learn-about-the-scrolls/discovery-and-publication?locale=en_US"
 ---
 
 # Historia del estudio de las religiones
@@ -623,6 +627,10 @@ Las crónicas hebreas de 1096 conservan relatos comunitarios sobre los ataques e
 
 El estudio del [[yahvismo|yahvismo israelita]] compara los recintos de Arad y Tel Moza con el programa de culto expuesto en Deuteronomio. Las fases de uso, cierre o reutilización de cada edificio se fechan con su registro material. El texto legal aporta el alcance de un programa que puede contrastarse con esas secuencias. [206, 207, 208, 209]
 
+## Dos archivos para estudiar colectivos antiguos
+
+Los papiros del politeuma de Heracleópolis documentan relaciones de peticionarios con autoridades en Egipto. Los hallazgos de Qumrán exigen relacionar la fecha de una copia con la de su depósito. [[judaismo-helenistico|Judaísmo helenístico]] y [[esenios|Esenios]] exponen ambas formas de investigación. [210, 211, 212, 213]
+
 ## Fuentes
 
 - Talal Asad. [Genealogies of Religion](https://www.press.jhu.edu/books/title/1644/genealogies-religion). Johns Hopkins University Press, 1993.
@@ -853,3 +861,7 @@ El estudio del [[yahvismo|yahvismo israelita]] compara los recintos de Arad y Te
 207. [Templos y altares de la Edad del Hierro, Israel Museum Studies in Archaeology](https://museum.imj.org.il/journal/pdf/IMSA_11_2-Temples.pdf).
 208. [Deuteronomio, texto y traducciones en Sefaria](https://www.sefaria.org/Deuteronomy).
 209. [Shua Kisilevitz, The Iron IIA Judahite Temple at Tel Moza](https://www.tandfonline.com/doi/abs/10.1179/0334435515Z.00000000052).
+210. [El politeuma de Heracleópolis, Inventory of Ancient Associations, Universidad de Copenhague](https://ancientassociations.ku.dk/GR/viewing.php?id=1370&view=resultassoc).
+211. [Contenido de los manuscritos del mar Muerto, Autoridad de Antigüedades de Israel](https://www.deadseascrolls.org.il/learn-about-the-scrolls/scrolls-content?locale=en_US).
+212. [Datación radiocarbónica de manuscritos y restos de lino del desierto de Judea, Radiocarbon](https://www.cambridge.org/core/journals/radiocarbon/article/radiocarbon-dating-ofscrolls-and-linen-fragments-from-the-judeandesert/8ABC8DDCB3043F747D7701B19B5BA520).
+213. [Descubrimiento y edición de los manuscritos del mar Muerto, Autoridad de Antigüedades de Israel](https://www.deadseascrolls.org.il/learn-about-the-scrolls/discovery-and-publication?locale=en_US).

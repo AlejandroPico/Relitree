@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 3670
+palabras: 3713
 fuentes:
   - "https://resources.metmuseum.org/resources/metpublications/pdf/The_Art_of_South_and_Southeast_Asia_A_Resource_for_Educators.pdf"
   - "https://github.com/AlejandroPico/Relitree/blob/main/agentes.md"
@@ -166,6 +166,9 @@ fuentes:
   - "https://www.posenlibrary.com/entry/prayer-kuntillet-ajrud"
   - "https://www.cambridge.org/core/elements/ancient-hebrew-inscriptions/26E0DECA312B046780697E72296BF572"
   - "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/67D6C439F8EA388F26851D02C7C84E51/S0033822200030654a.pdf/14c_dating_of_an_israelite_biblical_site_at_kuntillet_ajrud_horvat_teman.pdf"
+  - "https://academic.oup.com/edited-volume/34470/chapter-abstract/292455377"
+  - "https://www.cambridge.org/core/journals/antiquity/article/abs/archaeology-and-the-dead-sea-scrolls/ECD3DA5256F66F04AC57224EF8FA81A9"
+  - "https://www.loc.gov/exhibits/scrolls/"
 ---
 
 # Simbología religiosa comparada
@@ -538,6 +541,10 @@ Los diagramas estudiados en [[judaismo/historia/mistica|Mística judía]] presen
 
 En la ficha del [[yahvismo|yahvismo israelita]], el nombre escrito en caracteres paleohebreos remite a la evidencia epigráfica. Los dibujos próximos a las bendiciones de Kuntillet Ajrud se analizan por superficie, trazo y posición. La identificación de una figura depende de su relación con el texto y de sus paralelos. [149, 150, 151]
 
+## Grafías del nombre divino y cultura material de Qumrán
+
+El papiro Fouad 266 combina un texto griego con grafías hebreas del nombre divino. [[judaismo-helenistico|Judaísmo helenístico]] explica ese uso de la escritura. En [[esenios|Esenios]], los recipientes y otras piezas se presentan con su procedencia y con la función que permite atribuirles su contexto. [152, 153, 154]
+
 ## Fuentes
 
 - The Metropolitan Museum of Art. [The Art of South and Southeast Asia: A Resource for Educators](https://resources.metmuseum.org/resources/metpublications/pdf/The_Art_of_South_and_Southeast_Asia_A_Resource_for_Educators.pdf). Apartados de iconografía budista.
@@ -704,3 +711,6 @@ En la ficha del [[yahvismo|yahvismo israelita]], el nombre escrito en caracteres
 149. [Inscripción de Kuntillet Ajrud, Posen Library](https://www.posenlibrary.com/entry/prayer-kuntillet-ajrud).
 150. [Ancient Hebrew Inscriptions, Cambridge University Press](https://www.cambridge.org/core/elements/ancient-hebrew-inscriptions/26E0DECA312B046780697E72296BF572).
 151. [Ze’ev Meshel, Israel Carmi y Dror Segal, datación radiocarbónica de Kuntillet Ajrud](https://www.cambridge.org/core/services/aop-cambridge-core/content/view/67D6C439F8EA388F26851D02C7C84E51/S0033822200030654a.pdf/14c_dating_of_an_israelite_biblical_site_at_kuntillet_ajrud_horvat_teman.pdf).
+152. [Papiros e inscripciones de la Septuaginta, Oxford University Press](https://academic.oup.com/edited-volume/34470/chapter-abstract/292455377).
+153. [Archaeology and the Dead Sea Scrolls, Antiquity](https://www.cambridge.org/core/journals/antiquity/article/abs/archaeology-and-the-dead-sea-scrolls/ECD3DA5256F66F04AC57224EF8FA81A9).
+154. [Scrolls from the Dead Sea, Library of Congress](https://www.loc.gov/exhibits/scrolls/).

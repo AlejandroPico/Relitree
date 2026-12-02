@@ -462,12 +462,12 @@ Estado editorial. Completos 12 de 12 artículos en las entregas 11.0–11.6. La 
 
 ## Fase E25 · Judaísmo · tradiciones (1/2)
 
-**Estado.** Publicada 25.1 en la versión 1.7.95. Dos de doce fichas completas.
+**Estado.** Publicadas 25.1–25.2 en la versión 1.7.96. 4 de doce fichas completas.
 
 - [x] 25.1 · [Yahvismo israelita](es/religiones/yahvismo.md). 10.146 palabras de cuerpo y 13 figuras acreditadas.
-- [x] 25.1 · [Judaísmo del Segundo Templo](es/religiones/judaismo.md). 11.201 palabras de cuerpo y 16 figuras acreditadas. Adelantado a la versión 1.7.92 como artículo principal de la rama Judaísmo.
-- [ ] 25.2 · Judaísmo helenístico (`judaismo-helenistico`)
-- [ ] 25.2 · Esenios (`esenios`)
+- [x] 25.1 · [Judaísmo del Segundo Templo](es/religiones/judaismo.md). 11.245 palabras de cuerpo y 16 figuras acreditadas. Adelantado a la versión 1.7.92 como artículo principal de la rama Judaísmo.
+- [x] 25.2 · [Judaísmo helenístico](es/religiones/judaismo-helenistico.md). 10.045 palabras de cuerpo y 10 figuras acreditadas.
+- [x] 25.2 · [Esenios](es/religiones/esenios.md). 10.032 palabras de cuerpo y 10 figuras acreditadas.
 - [ ] 25.3 · Fariseos (`fariseos`)
 - [ ] 25.3 · Judaísmo rabínico (`rabinico`)
 - [ ] 25.4 · Caraísmo (`caraismo`)
