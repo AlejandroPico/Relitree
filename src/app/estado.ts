@@ -3,8 +3,12 @@ import { Datos, Relacion, Religion } from './datos';
 
 import { Visualizacion } from './vistas';
 
-interface VisitaEnciclopedia {
+interface EnlaceEnciclopedia {
   id: string;
+  seccion: string;
+}
+
+interface VisitaEnciclopedia extends EnlaceEnciclopedia {
   titulo: string;
   profundidad: number;
   clave: string;
@@ -13,9 +17,28 @@ interface VisitaEnciclopedia {
 function visitaDe(estado: unknown): VisitaEnciclopedia | null {
   if (!estado || typeof estado !== 'object' || !('relitreeArticulo' in estado)) return null;
   const visita = estado.relitreeArticulo as Partial<VisitaEnciclopedia> | null;
-  return typeof visita?.id === 'string' && typeof visita.titulo === 'string'
-    && typeof visita.clave === 'string' && typeof visita.profundidad === 'number'
-    && Number.isSafeInteger(visita.profundidad) && visita.profundidad > 0 ? visita as VisitaEnciclopedia : null;
+  if (typeof visita?.id !== 'string' || typeof visita.titulo !== 'string' || typeof visita.clave !== 'string'
+    || typeof visita.profundidad !== 'number' || !Number.isSafeInteger(visita.profundidad)
+    || visita.profundidad <= 0) return null;
+  return { ...visita as Omit<VisitaEnciclopedia, 'seccion'>, seccion: visita.seccion ?? '' };
+}
+
+const PREFIJO_ENCICLOPEDIA = '#enciclopedia/';
+
+export function fragmentoArticulo(id: string, seccion = ''): string {
+  const ruta = id.split('/').map(parte => encodeURIComponent(parte)).join('/');
+  return PREFIJO_ENCICLOPEDIA + ruta + (seccion ? '?seccion=' + encodeURIComponent(seccion) : '');
+}
+
+function enlaceDe(hash: string): EnlaceEnciclopedia | null {
+  if (!hash.startsWith(PREFIJO_ENCICLOPEDIA)) return null;
+  const [ruta, consulta] = hash.slice(PREFIJO_ENCICLOPEDIA.length).split('?', 2);
+  try {
+    const id = decodeURIComponent(ruta);
+    return id ? { id, seccion: new URLSearchParams(consulta).get('seccion') ?? '' } : null;
+  } catch {
+    return null;
+  }
 }
 
 export interface Vista { k: number; tx: number; ty: number; w: number; h: number; }
@@ -28,7 +51,7 @@ export class Estado {
   readonly relacion = signal<Relacion | null>(null);
   readonly vista = signal<Vista>({ k: 1, tx: 0, ty: 0, w: 0, h: 0 });
   readonly irA = signal<{ id: string; n: number } | null>(null);
-  private readonly visitaActiva = signal(visitaDe(history.state));
+  private readonly visitaActiva = signal<VisitaEnciclopedia | null>(null);
   readonly visitaEnciclopedia = this.visitaActiva.asReadonly();
   readonly enciclopedia = computed(() => this.visitaActiva()?.id ?? null);
   readonly posicionesEnciclopedia = new Map<string, number>();
@@ -83,20 +106,39 @@ export class Estado {
   });
 
   constructor() {
-    const volver = (evento: PopStateEvent) => this.visitaActiva.set(visitaDe(evento.state));
+    this.restaurarArticulo();
+    const volver = () => this.restaurarArticulo();
     window.addEventListener('popstate', volver);
     inject(DestroyRef).onDestroy(() => window.removeEventListener('popstate', volver));
   }
 
-  abrirArticulo(id: string, titulo = '') {
+  private restaurarArticulo() {
+    const enlace = enlaceDe(location.hash);
+    const guardada = visitaDe(history.state);
+    if (guardada && enlace?.id === guardada.id && enlace.seccion === guardada.seccion) {
+      this.visitaActiva.set(guardada);
+    } else if (guardada && !location.hash) {
+      history.replaceState(history.state, '', fragmentoArticulo(guardada.id, guardada.seccion));
+      this.visitaActiva.set(guardada);
+    } else {
+      this.visitaActiva.set(null);
+      if (enlace) {
+        // El enlace directo conserva una entrada del atlas a la que volver al cerrar.
+        history.replaceState({ ...history.state, relitreeArticulo: null }, '', location.pathname + location.search);
+        this.abrirArticulo(enlace.id, '', enlace.seccion);
+      }
+    }
+  }
+
+  abrirArticulo(id: string, titulo = '', seccion = '') {
     id = this.datos.destinoArticulo(id);
     const anterior = this.visitaActiva();
-    if (id === anterior?.id) return;
+    if (id === anterior?.id && seccion === anterior.seccion) return;
     const visita = {
-      id, titulo, profundidad: (anterior?.profundidad ?? 0) + 1,
+      id, titulo, seccion, profundidad: (anterior?.profundidad ?? 0) + 1,
       clave: crypto.randomUUID(),
     };
-    history.pushState({ ...history.state, relitreeArticulo: visita }, '');
+    history.pushState({ ...history.state, relitreeArticulo: visita }, '', fragmentoArticulo(id, seccion));
     this.visitaActiva.set(visita);
   }
 

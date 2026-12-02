@@ -1,6 +1,8 @@
 # Relitree
 
-**Versión 1.8.0**
+**Versión 1.8.1**
+
+La enciclopedia permite ampliar el símbolo de cada tradición y compartir enlaces directos a artículos y secciones.
 
 Fase E25 completada. Entrega 25.6 con las fichas de [Jabad-Lubavitch](enciclopedia/es/religiones/jabad.md) y [Haskalá](enciclopedia/es/religiones/haskala.md).
 

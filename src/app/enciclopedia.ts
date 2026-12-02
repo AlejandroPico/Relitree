@@ -2,7 +2,7 @@ import { ChangeDetectionStrategy, Component, ElementRef, afterRenderEffect, comp
 import { DomSanitizer } from '@angular/platform-browser';
 import { NgTemplateOutlet } from '@angular/common';
 import { Articulo, CoincidenciaArticulo, Datos, normalizar } from './datos';
-import { Estado } from './estado';
+import { Estado, fragmentoArticulo } from './estado';
 import { LectorEnciclopedia } from './lector-enciclopedia';
 import { BarraDesplazamiento } from './barra-desplazamiento';
 import { I18n } from './i18n';
@@ -87,7 +87,8 @@ function leerPreferenciasLectura(): PreferenciasLectura {
               <ul class="enc-resultados">
                 @for (resultado of resultados().slice(0, limiteResultados()); track resultado.id) {
                   <li>
-                    <a href="#" (click)="$event.preventDefault(); abrirCoincidencia(resultado)">
+                    <a [href]="fragmento(resultado.id, resultado.seccion)"
+                       (click)="seguir($event, resultado.id, '', resultado.seccion)">
                       <strong>{{ resultado.titulo }}</strong>
                       @if (resultado.titulo_seccion) { <small>{{ resultado.titulo_seccion }}</small> }
                       <span class="enc-fragmento">{{ resultado.fragmento }}</span>
@@ -123,8 +124,8 @@ function leerPreferenciasLectura(): PreferenciasLectura {
               <summary><span [class.articulo-revisado]="articuloRevisado(entrada.articulo)">{{ entrada.tituloRama }}</span></summary>
               <div class="subindice">
                 @if (!entrada.categoria) {
-                  <a href="#" [class.articulo-revisado]="articuloRevisado(entrada.articulo)" [class.activo]="entrada.articulo.id === estado.enciclopedia()" [attr.aria-current]="entrada.articulo.id === estado.enciclopedia() ? 'page' : null"
-                     (click)="$event.preventDefault(); abrir(entrada.articulo.id)">{{ entrada.articulo.titulo }}</a>
+                  <a [href]="fragmento(entrada.articulo.id)" [class.articulo-revisado]="articuloRevisado(entrada.articulo)" [class.activo]="entrada.articulo.id === estado.enciclopedia()" [attr.aria-current]="entrada.articulo.id === estado.enciclopedia() ? 'page' : null"
+                     (click)="seguir($event, entrada.articulo.id)">{{ entrada.articulo.titulo }}</a>
                   @if (entrada.articulo.id === articulo()?.id) {
                     @if (indiceArticulo().length) {
                       <details class="indice-secciones">
@@ -141,8 +142,8 @@ function leerPreferenciasLectura(): PreferenciasLectura {
               </div>
             </details>
           } @else if (!entrada.categoria) {
-            <a href="#" [class.articulo-revisado]="articuloRevisado(entrada.articulo)" [class.activo]="entrada.articulo.id === estado.enciclopedia()" [attr.aria-current]="entrada.articulo.id === estado.enciclopedia() ? 'page' : null"
-               (click)="$event.preventDefault(); abrir(entrada.articulo.id)">{{ entrada.articulo.titulo }}</a>
+            <a [href]="fragmento(entrada.articulo.id)" [class.articulo-revisado]="articuloRevisado(entrada.articulo)" [class.activo]="entrada.articulo.id === estado.enciclopedia()" [attr.aria-current]="entrada.articulo.id === estado.enciclopedia() ? 'page' : null"
+               (click)="seguir($event, entrada.articulo.id)">{{ entrada.articulo.titulo }}</a>
                   @if (entrada.articulo.id === articulo()?.id) {
                     @if (indiceArticulo().length) {
                       <details class="indice-secciones">
@@ -169,9 +170,9 @@ function leerPreferenciasLectura(): PreferenciasLectura {
                       <svg viewBox="0 0 12 12" aria-hidden="true"><path d="m4 2 4 4-4 4"/></svg>
                     </button>
                   }
-                  <a [attr.href]="'#' + seccion.id" [class.activo]="seccionActiva() === seccion.id"
+                  <a [href]="fragmento(estado.enciclopedia()!, seccion.id)" [class.activo]="seccionActiva() === seccion.id"
                      [attr.aria-current]="seccionActiva() === seccion.id ? 'location' : null"
-                     (click)="$event.preventDefault(); irASeccion(seccion.id)">{{ seccion.titulo }}</a>
+                     (click)="seguir($event, estado.enciclopedia()!, '', seccion.id)">{{ seccion.titulo }}</a>
                 </div>
                 @if (seccion.hijas.length) {
                   <div [attr.id]="'indice-seccion-' + seccion.id" [hidden]="!seccionesAbiertas().has(seccion.id)">
@@ -250,11 +251,30 @@ function leerPreferenciasLectura(): PreferenciasLectura {
                [style.--enc-espacio-parrafos]="preferenciasLectura().parrafos + 'px'">
             @if (religion(); as r) {
               <div class="cabecera">
-                <svg class="simbolo" viewBox="-20 -20 40 40" [style.color]="color(r.region)" [class.heredado]="r.heredado">
+                <button type="button" class="enc-simbolo-abrir" [title]="i18n.t('ampliarSimbolo')"
+                        [attr.aria-label]="i18n.t('ampliarSimbolo')" aria-haspopup="dialog"
+                        (click)="simboloAmpliado.showModal()">
+                <svg aria-hidden="true" class="simbolo" viewBox="-20 -20 40 40" [style.color]="color(r.region)" [class.heredado]="r.heredado">
                   <circle r="18"/>
                   @if (r.icono) { <image [attr.href]="r.icono" [attr.x]="r.heredado ? -8 : -11.5" [attr.y]="r.heredado ? -8 : -11.5" [attr.width]="r.heredado ? 16 : 23" [attr.height]="r.heredado ? 16 : 23"/> }
                   @else { <path [attr.d]="glifos[r.tipo].d" [class.relleno]="glifos[r.tipo].relleno"/> }
                 </svg>
+                </button>
+                <dialog #simboloAmpliado class="enc-simbolo-ampliado" [attr.aria-label]="a.titulo"
+                        (click)="cerrarSimboloFuera($event, simboloAmpliado)">
+                  <button type="button" class="ico enc-simbolo-cerrar" [attr.aria-label]="i18n.t('cerrar')"
+                          (click)="simboloAmpliado.close()">
+                    <svg viewBox="0 0 24 24" aria-hidden="true"><path [attr.d]="ui['cerrar']"/></svg>
+                  </button>
+                  @if (r.icono) {
+                    <img [src]="r.icono" [alt]="r.nombre">
+                  } @else {
+                    <svg viewBox="-20 -20 40 40" class="simbolo" [style.color]="color(r.region)"
+                         role="img" [attr.aria-label]="r.nombre">
+                      <path [attr.d]="glifos[r.tipo].d" [class.relleno]="glifos[r.tipo].relleno"/>
+                    </svg>
+                  }
+                </dialog>
                 <div>
                   <h1>{{ a.titulo }}</h1>
                   <p class="datos">{{ datos.tipos.get(r.tipo) }} · {{ datos.region.get(r.region)!.nombre }} · {{ i18n.periodo(r.inicio, r.fin) }}@if (r.fieles) { · {{ i18n.cantidad(r.fieles, r.fielesMax) }} {{ i18n.t('fieles').toLowerCase() }} }</p>
@@ -325,7 +345,6 @@ export class Enciclopedia {
   readonly mostrandoResultados = computed(() => this.busquedaTexto() && !!this.filtro().trim());
   readonly resultados = computed(() => this.mostrandoResultados()
     ? this.datos.buscarArticulos(this.filtro(), this.limiteResultados() + 1) : []);
-  private readonly saltoResultado = signal<{ id: string; seccion: string } | null>(null);
   indiceAbierto = signal(false);
   porTerritorio = signal(false);
   readonly tituloPendiente = computed(() => this.estado.visitaEnciclopedia()?.titulo ?? '');
@@ -333,6 +352,7 @@ export class Enciclopedia {
     (this.estado.visitaEnciclopedia()?.profundidad ?? 0) > 1 ? 'volverArticulo' : 'verArbol',
   ));
   private claveMostrada: string | null = null;
+  private simboloAmpliado = viewChild<ElementRef<HTMLDialogElement>>('simboloAmpliado');
   readonly ajustesLecturaAbiertos = signal(false);
   readonly preferenciasLectura = signal(leerPreferenciasLectura());
   readonly anchoLectura = computed(() => ANCHOS_LECTURA[this.preferenciasLectura().ancho]);
@@ -434,10 +454,9 @@ export class Enciclopedia {
 
   constructor() {
     effect(() => {
-      this.estado.visitaEnciclopedia();
+      this.estado.enciclopedia();
       this.indiceAbierto.set(false);
       this.ajustesLecturaAbiertos.set(false);
-      this.seccionActiva.set('');
       this.seccionesAbiertas.set(new Set());
     });
     afterRenderEffect(() => {
@@ -445,17 +464,18 @@ export class Enciclopedia {
       const cuerpo = this.cuerpo().nativeElement;
       if (!visita || visita.clave === this.claveMostrada) return;
       this.claveMostrada = visita.clave;
-      cuerpo.scrollTop = this.estado.posicionesEnciclopedia.get(visita.clave) ?? 0;
+      this.simboloAmpliado()?.nativeElement.close();
+      const posicion = this.estado.posicionesEnciclopedia.get(visita.clave);
+      const destino = this.destinoSeccion(visita.seccion);
+      this.seccionActiva.set(destino ? visita.seccion : '');
+      if (posicion !== undefined || !destino) cuerpo.scrollTop = posicion ?? 0;
+      else this.enfocar(destino);
     });
     afterRenderEffect(() => {
-      const salto = this.saltoResultado();
-      if (salto && this.articulo()?.id === salto.id && this.prosa()) {
-        this.saltoResultado.set(null);
-        if (salto.seccion) this.irASeccion(salto.seccion);
-        else {
-          this.cuerpo().nativeElement.scrollTop = 0;
-          this.cuerpo().nativeElement.focus({ preventScroll: true });
-        }
+      this.html();
+      for (const enlace of this.cuerpo().nativeElement.querySelectorAll<HTMLAnchorElement>('a[data-ir]')) {
+        const id = enlace.dataset['ir'];
+        if (id) enlace.href = this.fragmento(id);
       }
     });
     afterRenderEffect(() => {
@@ -512,16 +532,27 @@ export class Enciclopedia {
     if (this.busquedaTexto()) this.indice().nativeElement.scrollTop = 0;
   }
 
-  abrirCoincidencia(resultado: CoincidenciaArticulo) {
-    this.abrir(resultado.id);
-    this.saltoResultado.set({ id: resultado.id, seccion: resultado.seccion });
+  color(region: string) { return this.datos.region.get(region)!.color; }
+  fragmento(id: string, seccion = '') {
+    return fragmentoArticulo(this.datos.destinoArticulo(id), seccion);
   }
 
-  color(region: string) { return this.datos.region.get(region)!.color; }
-  abrir(id: string, titulo = '') {
+  seguir(evento: MouseEvent, id: string, titulo = '', seccion = '') {
+    if (evento.button !== 0 || evento.ctrlKey || evento.metaKey || evento.shiftKey || evento.altKey) return;
+    evento.preventDefault();
     this.guardarPosicion();
-    this.estado.abrirArticulo(id, titulo);
+    const anterior = this.estado.visitaEnciclopedia();
+    this.estado.abrirArticulo(id, titulo, seccion);
     this.indiceAbierto.set(false);
+    if (anterior === this.estado.visitaEnciclopedia()) {
+      const destino = this.destinoSeccion(seccion);
+      if (destino) this.enfocar(destino);
+      else this.cuerpo().nativeElement.scrollTop = 0;
+    }
+  }
+
+  cerrarSimboloFuera(evento: MouseEvent, dialogo: HTMLDialogElement) {
+    if (evento.target === dialogo) dialogo.close();
   }
 
   guardarPosicion() {
@@ -549,12 +580,8 @@ export class Enciclopedia {
     });
   }
 
-  irASeccion(id: string) {
-    const destino = this.prosa()?.nativeElement.querySelector<HTMLElement>('#' + CSS.escape(id));
-    if (!destino) return;
-    this.indiceAbierto.set(false);
-    this.seccionActiva.set(id);
-    this.enfocar(destino);
+  private destinoSeccion(id: string) {
+    return id ? this.prosa()?.nativeElement.querySelector<HTMLElement>('#' + CSS.escape(id)) : undefined;
   }
 
   verCategoria(id: string) {
@@ -584,12 +611,12 @@ export class Enciclopedia {
     if (fuentes[0]) this.enfocar(fuentes[0]);
   }
 
-  clic(e: Event) {
+  clic(e: MouseEvent) {
     const objetivo = e.target;
     if (!(objetivo instanceof Element)) return;
     const a = objetivo.closest('a');
     if (a?.hasAttribute('data-fuentes')) { e.preventDefault(); this.mostrarFuentes(a); }
-    else if (a?.hasAttribute('data-ir')) { e.preventDefault(); this.abrir(a.getAttribute('data-ir')!, a.textContent?.trim()); }
+    else if (a?.hasAttribute('data-ir')) this.seguir(e, a.getAttribute('data-ir')!, a.textContent?.trim());
     else if (!a && this.prosa()?.nativeElement.contains(objetivo)) this.lector()?.seleccionar(objetivo);
   }
 }

@@ -201,6 +201,8 @@ Actualizar «Qué es una religión» y «Los orígenes del pensamiento religioso
 - La enciclopedia usa todo el ancho de pantalla y tiene botón de lectura en voz alta.
 - Al cerrar cada fase: dar los comandos PowerShell de git y los de ejecución local; mantener `tareas.md` al día quitando lo terminado.
 
+Los enlaces de la enciclopedia usan el fragmento `#enciclopedia/id-del-articulo`. Una sección añade `?seccion=id-del-encabezado` dentro del fragmento. Los identificadores admiten la ruta completa de los subartículos. Mantener el historial al abrir enlaces y al regresar al atlas.
+
 ## Continuidad del árbol y de la enciclopedia
 
 Cada publicación compara las entidades, las relaciones con su tipo y nivel de filiación, y los artículos con el inventario anterior. Para una retirada, reclasificación o traslado justificado, añade al array de `enciclopedia/revisiones-inventario.json` el commit anterior en `base`, la `clave` mostrada por la comprobación, el `motivo` y la `fuente`. Conserva el contexto documental en la ficha correspondiente. La compilación coteja además SQLite con las fuentes, incluidos los artículos y los enlaces de índice. Consulta la [auditoría histórica](enciclopedia/auditoria-inventario.md), el [cotejo del atlas anterior](enciclopedia/cotejo-atlas-historico.md) y el registro de la entrega.

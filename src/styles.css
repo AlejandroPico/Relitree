@@ -245,6 +245,28 @@ rel-barra-desplazamiento { position: absolute; inset: 0; z-index: 2; pointer-eve
 }
 .enciclopedia .cabecera { display: flex; gap: 22px; align-items: center; margin-bottom: 26px; }
 .enciclopedia .cabecera .simbolo { margin: 0; width: 92px; height: 92px; flex: none; }
+.enc-simbolo-abrir { flex: none; padding: 0; border: 0; background: none; cursor: zoom-in; }
+.enc-simbolo-abrir:focus-visible { outline: 2px solid var(--acento); outline-offset: 3px; }
+.enc-simbolo-ampliado {
+  position: fixed; inset: 0; margin: auto; padding: 0; border: 0;
+  inline-size: min(76vmin, 48rem); max-inline-size: calc(100vw - 32px);
+  max-block-size: calc(100dvh - 56px); overflow: visible;
+  background: #f6f3ea; color: #1d1d1f;
+}
+.enc-simbolo-ampliado::backdrop { background: rgb(0 0 0 / .78); }
+.enc-simbolo-ampliado img,
+.enciclopedia .enc-simbolo-ampliado .simbolo {
+  display: block; inline-size: 100%; block-size: auto;
+  aspect-ratio: 1; object-fit: contain; margin: 0; padding: clamp(14px, 5vmin, 44px);
+}
+.enc-simbolo-cerrar.ico { display: none; }
+@media (max-width: 760px), (pointer: coarse) {
+  .enc-simbolo-ampliado { inline-size: min(88vmin, 48rem); }
+  .enc-simbolo-cerrar.ico {
+    position: absolute; z-index: 1; inset: 6px 6px auto auto;
+    display: grid; place-items: center; color: #1d1d1f; background: #f6f3ea;
+  }
+}
 .enciclopedia h1 { font: 600 clamp(30px, 3.4vw, 46px)/1.1 var(--serif); letter-spacing: -.015em; margin-bottom: 8px; }
 .enciclopedia .texto > h1 { margin-bottom: 26px; }
 .enciclopedia h2 { font: 600 22px var(--serif); margin: 36px 0 12px; }
