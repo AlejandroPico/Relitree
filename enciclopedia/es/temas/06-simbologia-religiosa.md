@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 3811
+palabras: 3849
 fuentes:
   - "https://resources.metmuseum.org/resources/metpublications/pdf/The_Art_of_South_and_Southeast_Asia_A_Resource_for_Educators.pdf"
   - "https://github.com/AlejandroPico/Relitree/blob/main/agentes.md"
@@ -177,6 +177,10 @@ fuentes:
   - "https://encyclopedia.yivo.org/article.aspx/Karaites"
   - "https://www.heritage-center.org.il/info-english"
   - "https://www.nli.org.il/media/23413/nli-summer-2023-report.pdf"
+  - "https://books.google.com/books/about/Ydele_verwachtinge_der_joden_getoont_in.html?id=5ZSMTGECNq8C"
+  - "https://commons.wikimedia.org/wiki/Category:Yeni_Mosque_(Thessaloniki)"
+  - "https://academic.oup.com/book/8161"
+  - "https://encyclopedia.yivo.org/article.aspx/Hasidism"
 ---
 
 # Simbología religiosa comparada
@@ -561,6 +565,10 @@ Los baños y las vasijas de piedra documentan prácticas de pureza del entorno d
 
 La ficha de [[caraismo|Caraísmo]] sitúa los motivos de las casas de oración por sede y periodo. La de [[cabala|Cábala]] presenta el ilán como soporte de estudio cuyas líneas, nombres y disposición permiten identificar relaciones dentro de cada escuela. [148, 160, 161, 162]
 
+## Grabados, sedes y vestimenta de comunidades concretas
+
+Los retratos de Shabetai se sitúan por su edición y procedencia en [[sabateismo|Sabateísmo]]. La ficha de [[jasidismo|Jasidismo]] distingue las formas de vestimenta festiva por comunidad y ocasión, y sitúa los edificios de las cortes en su propia cronología. [163, 164, 165, 166]
+
 ## Fuentes
 
 - The Metropolitan Museum of Art. [The Art of South and Southeast Asia: A Resource for Educators](https://resources.metmuseum.org/resources/metpublications/pdf/The_Art_of_South_and_Southeast_Asia_A_Resource_for_Educators.pdf). Apartados de iconografía budista.
@@ -738,3 +746,7 @@ La ficha de [[caraismo|Caraísmo]] sitúa los motivos de las casas de oración p
 160. [YIVO Encyclopedia of Jews in Eastern Europe, «Karaites»](https://encyclopedia.yivo.org/article.aspx/Karaites).
 161. [Patrimonio caraíta y actividades del centro de Jerusalén](https://www.heritage-center.org.il/info-english).
 162. [Biblioteca Nacional de Israel, informe sobre la colección de manuscritos e ilanot](https://www.nli.org.il/media/23413/nli-summer-2023-report.pdf).
+163. [Thomas Coenen, testimonio y edición original de la estampa de Shabetai](https://books.google.com/books/about/Ydele_verwachtinge_der_joden_getoont_in.html?id=5ZSMTGECNq8C).
+164. [Wikimedia Commons, entorno histórico de la Yeni Camii de Salónica](https://commons.wikimedia.org/wiki/Category:Yeni_Mosque_(Thessaloniki)).
+165. [Marcin Wodziński, Hasidism: Key Questions, Oxford University Press](https://academic.oup.com/book/8161).
+166. [YIVO Encyclopedia, repertorio de dinastías y figuras del jasidismo](https://encyclopedia.yivo.org/article.aspx/Hasidism).

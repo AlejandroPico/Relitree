@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 3656
+palabras: 3702
 fuentes:
   - "https://aa.usno.navy.mil/faq/calendars"
   - "https://digitallibrary.un.org/record/4085431/files/A_AC.172_2025_L.2-EN.pdf"
@@ -185,6 +185,10 @@ fuentes:
   - "https://jewishstudies.stanford.edu/publications/physician-soul-healer-cosmos-isaac-luria-and-his-kabbalistic-fellowship"
   - "https://www.sefaria.org/Tikkun_Leil_Shavuot"
   - "https://www.sefaria.org/Lekha_Dodi"
+  - "https://collaborate.princeton.edu/en/publications/sabbatai-%E1%B9%A3evi-the-mystical-messiah-1626-1676/"
+  - "https://www.sefaria.org/Zechariah.8.19"
+  - "https://encyclopedia.yivo.org/article.aspx/Nahman_of_Bratslav"
+  - "https://encyclopedia.yivo.org/article.aspx/Uman"
 ---
 
 # Calendarios y festividades del mundo
@@ -575,6 +579,10 @@ Mishná Rosh Hashaná examina cómo se recibía testimonio sobre la luna nueva y
 
 Las tradiciones del [[caraismo|caraísmo]] distinguen el testimonio de la luna nueva y la evaluación de la estación agrícola. El estudio de la [[cabala|Cábala]] explica la difusión de Lejá Dodí en la recepción del sábado y los usos de tikkún en la vigilia de Shavuot. [149, 167, 168, 169, 170]
 
+## Duelo, redención y celebraciones de las cortes
+
+Las interpretaciones del nueve de av en el [[sabateismo|sabateísmo]] muestran cómo una proclamación podía proponer el paso del duelo a la alegría. La visita a Uman en Rosh Hashaná se estudia dentro del [[jasidismo|jasidismo de Breslov]], con variaciones según la época y el acceso al lugar. [171, 172, 173, 174]
+
 ## Fuentes
 
 - U.S. Naval Observatory. [Introduction to Calendars](https://aa.usno.navy.mil/faq/calendars).
@@ -759,3 +767,7 @@ Las tradiciones del [[caraismo|caraísmo]] distinguen el testimonio de la luna n
 168. [Lawrence Fine, Physician of the Soul, Healer of the Cosmos, Stanford University](https://jewishstudies.stanford.edu/publications/physician-soul-healer-cosmos-isaac-luria-and-his-kabbalistic-fellowship).
 169. [Sefaria, Tikkún para la noche de Shavuot](https://www.sefaria.org/Tikkun_Leil_Shavuot).
 170. [Shelomó Alkabetz, Lejá Dodí](https://www.sefaria.org/Lekha_Dodi).
+171. [Gershom Scholem, Sabbatai Ṣevi: The Mystical Messiah 1626–1676, Princeton University Press](https://collaborate.princeton.edu/en/publications/sabbatai-%E1%B9%A3evi-the-mystical-messiah-1626-1676/).
+172. [Zacarías 8:19, los ayunos y los tiempos de alegría](https://www.sefaria.org/Zechariah.8.19).
+173. [YIVO, «Naḥman of Bratslav»](https://encyclopedia.yivo.org/article.aspx/Nahman_of_Bratslav).
+174. [YIVO Encyclopedia, referencia geográfica a Uman](https://encyclopedia.yivo.org/article.aspx/Uman).

@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 3843
+palabras: 3881
 fuentes:
   - "https://www.press.jhu.edu/books/title/1644/genealogies-religion"
   - "https://plato.stanford.edu/entries/concept-religion/"
@@ -241,6 +241,9 @@ fuentes:
   - "https://cojs.org/the_significance_of_yavneh-_pharisees-_rabbis-_and_the_end_of_jewish_sectarianism-_shaye_j-d-_cohen-_hebrew_union_college_annual_55/"
   - "https://geniza.princeton.edu/en/documents/3559/"
   - "https://jewishstudies.stanford.edu/publications/physician-soul-healer-cosmos-isaac-luria-and-his-kabbalistic-fellowship"
+  - "https://collaborate.princeton.edu/en/publications/sabbatai-%E1%B9%A3evi-the-mystical-messiah-1626-1676/"
+  - "https://www.bjpa.org/content/upload/bjpa/baer/Baer%20The%20Donme.pdf"
+  - "https://www.ucpress.edu/books/founder-of-hasidism/epub-pdf"
 ---
 
 # Historia del estudio de las religiones
@@ -645,6 +648,10 @@ El artículo de [[fariseos|Fariseos]] compara la clasificación de Josefo con la
 
 Para el [[caraismo|caraísmo]], el contrato T-S 24.1 conserva acuerdos de observancia en un matrimonio caraíta-rabbanita. En la [[cabala|Cábala]], Lawrence Fine estudia las enseñanzas de Luria junto con las actividades de sus discípulos en Safed. [218, 219]
 
+## Del relato mesiánico al archivo de una corte
+
+Gershom Scholem cotejó cartas, tratados y testimonios del [[sabateismo|sabateísmo]]. Marc David Baer estudió comunidades de conversos en el contexto otomano. En el [[jasidismo|jasidismo]], Moshe Rosman puso las narraciones sobre el Besht en relación con documentación de su localidad. [220, 221, 222]
+
 ## Fuentes
 
 - Talal Asad. [Genealogies of Religion](https://www.press.jhu.edu/books/title/1644/genealogies-religion). Johns Hopkins University Press, 1993.
@@ -885,3 +892,6 @@ Para el [[caraismo|caraísmo]], el contrato T-S 24.1 conserva acuerdos de observ
 217. [Shaye J. D. Cohen, «The Significance of Yavneh», Hebrew Union College Annual 55](https://cojs.org/the_significance_of_yavneh-_pharisees-_rabbis-_and_the_end_of_jewish_sectarianism-_shaye_j-d-_cohen-_hebrew_union_college_annual_55/).
 218. [Princeton Geniza Project, contrato matrimonial T-S 24.1](https://geniza.princeton.edu/en/documents/3559/).
 219. [Lawrence Fine, Physician of the Soul, Healer of the Cosmos, Stanford University](https://jewishstudies.stanford.edu/publications/physician-soul-healer-cosmos-isaac-luria-and-his-kabbalistic-fellowship).
+220. [Gershom Scholem, Sabbatai Ṣevi: The Mystical Messiah 1626–1676, Princeton University Press](https://collaborate.princeton.edu/en/publications/sabbatai-%E1%B9%A3evi-the-mystical-messiah-1626-1676/).
+221. [Marc David Baer, The Dönme: Jewish Converts, Muslim Revolutionaries, and Secular Turks](https://www.bjpa.org/content/upload/bjpa/baer/Baer%20The%20Donme.pdf).
+222. [Moshe Rosman, Founder of Hasidism: A Quest for the Historical Ba‘al Shem Tov](https://www.ucpress.edu/books/founder-of-hasidism/epub-pdf).

@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 4187
+palabras: 4219
 fuentes:
   - "https://ich.unesco.org/en/RL/vedic-chanting-00062"
   - "https://suttacentral.net/about"
@@ -210,6 +210,10 @@ fuentes:
   - "https://academic.oup.com/liverpool-scholarship-online/book/44333/chapter-abstract/373028527"
   - "https://books.openbookpublishers.com/10.11647/obp.0498.06.pdf"
   - "https://www.sefaria.org/Sefer_HaBahir"
+  - "https://collaborate.princeton.edu/en/publications/sabbatai-%E1%B9%A3evi-the-mystical-messiah-1626-1676/"
+  - "https://old-digitalcollections.nypl.org/collections/collection-of-texts-on-shabbethai-tzevi-and-the-sabbatean-movement"
+  - "https://encyclopedia.yivo.org/article.aspx/Hasidism/Teachings_and_Literature"
+  - "https://www.sefaria.org/Toldot_Yaakov_Yosef"
 ---
 
 # Textos sagrados del mundo comparados
@@ -628,6 +632,10 @@ Josefo atribuye a los [[fariseos|fariseos]] disposiciones transmitidas por los a
 
 El [[caraismo|caraísmo]] toma el Tanaj como autoridad de la ley y produjo comentarios, traducciones y códigos. Los testigos hebreos en escritura árabe permiten distinguir transcripción y traducción. La [[cabala|Cábala]] reúne obras de géneros diferentes, entre ellas el Bahir y los textos que circularon bajo el título Zóhar. [180, 191, 192, 193]
 
+## Cartas sabateas y libros de enseñanza jasídicos
+
+El [[sabateismo|Sabateísmo]] distingue las cartas de Natán de Gaza de sus copias y compilaciones posteriores. El [[jasidismo|Jasidismo]] sigue los dichos y comentarios desde la enseñanza oral a obras como Toldot Yaakov Yosef. [194, 195, 196, 197]
+
 ## Fuentes
 
 - UNESCO. [Tradition of Vedic chanting](https://ich.unesco.org/en/RL/vedic-chanting-00062).
@@ -837,3 +845,7 @@ El [[caraismo|caraísmo]] toma el Tanaj como autoridad de la ley y produjo comen
 191. [Daniel J. Lasker, Karaism: An Introduction to the Oldest Surviving Alternative Judaism](https://academic.oup.com/liverpool-scholarship-online/book/44333/chapter-abstract/373028527).
 192. [Geoffrey Khan, «The Convergence of the Transmission of Jewish and Muslim Sacred Scriptures Reflected by the Medieval Karaite Transcriptions of the Hebrew Bible»](https://books.openbookpublishers.com/10.11647/obp.0498.06.pdf).
 193. [Séfer ha-Bahir, texto y traducciones](https://www.sefaria.org/Sefer_HaBahir).
+194. [Gershom Scholem, Sabbatai Ṣevi: The Mystical Messiah 1626–1676, Princeton University Press](https://collaborate.princeton.edu/en/publications/sabbatai-%E1%B9%A3evi-the-mystical-messiah-1626-1676/).
+195. [New York Public Library, colección manuscrita sobre Shabetai Tzvi y el movimiento](https://old-digitalcollections.nypl.org/collections/collection-of-texts-on-shabbethai-tzevi-and-the-sabbatean-movement).
+196. [YIVO, «Hasidism: Teachings and Literature»](https://encyclopedia.yivo.org/article.aspx/Hasidism/Teachings_and_Literature).
+197. [Yaakov Yosef de Polonnoye, Toldot Yaakov Yosef](https://www.sefaria.org/Toldot_Yaakov_Yosef).

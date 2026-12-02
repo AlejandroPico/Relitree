@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 3999
+palabras: 4044
 fuentes:
   - "https://github.com/AlejandroPico/Relitree/blob/main/agentes.md"
   - "https://plato.stanford.edu/entries/concept-religion/"
@@ -214,6 +214,10 @@ fuentes:
   - "https://discovery.ucl.ac.uk/id/eprint/10125891/9/Vidro_Aleph%202021.pdf"
   - "https://academic.oup.com/book/26077"
   - "https://www.sefaria.org/Etz_Chaim"
+  - "https://www.bjpa.org/content/upload/bjpa/baer/Baer%20The%20Donme.pdf"
+  - "https://academic.oup.com/book/8161"
+  - "https://encyclopedia.yivo.org/article.aspx/Hasidism"
+  - "https://encyclopedia.yivo.org/article.aspx/Music"
 ---
 
 # Glosario general
@@ -728,6 +732,10 @@ Demai designa un producto sobre el que existe duda respecto de ciertas separacio
 
 Aviv se refiere a un estado de maduración de la cebada relevante para el calendario del [[caraismo|caraísmo]]. Ilán designa un árbol cabalístico. Tsimtsum designa la contracción o retirada asociada al relato luriano de creación en la [[cabala|Cábala]]. [176, 188, 189, 190]
 
+## Dönme, shtibl, tish y nigún
+
+Dönme es una denominación histórica aplicada a comunidades de conversos del ámbito otomano vinculadas con el [[sabateismo|sabateísmo]]. En el [[jasidismo|jasidismo]], shtibl designa un espacio local de oración, tish una reunión en torno a la mesa del maestro y nigún una melodía transmitida en la práctica. [191, 192, 193, 194]
+
 ## Fuentes
 
 - Relitree. [Guía para agentes y colaboradores](https://github.com/AlejandroPico/Relitree/blob/main/agentes.md).
@@ -941,3 +949,7 @@ Aviv se refiere a un estado de maduración de la cebada relevante para el calend
 188. [Nadia Vidro, «Non-Rabbanite Jewish Calendars in the Works of Jacob al-Qirqisānī», University College London](https://discovery.ucl.ac.uk/id/eprint/10125891/9/Vidro_Aleph%202021.pdf).
 189. [Sacha Stern, Calendar and Community, Oxford University Press](https://academic.oup.com/book/26077).
 190. [Jaim Vital, Ets Jaim, texto en Sefaria](https://www.sefaria.org/Etz_Chaim).
+191. [Marc David Baer, The Dönme: Jewish Converts, Muslim Revolutionaries, and Secular Turks](https://www.bjpa.org/content/upload/bjpa/baer/Baer%20The%20Donme.pdf).
+192. [Marcin Wodziński, Hasidism: Key Questions, Oxford University Press](https://academic.oup.com/book/8161).
+193. [YIVO Encyclopedia, repertorio de dinastías y figuras del jasidismo](https://encyclopedia.yivo.org/article.aspx/Hasidism).
+194. [YIVO, música judía de Europa oriental y repertorios comunitarios](https://encyclopedia.yivo.org/article.aspx/Music).

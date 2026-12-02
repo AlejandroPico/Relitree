@@ -4,6 +4,10 @@ El registro de entregas recoge el trabajo incorporado. Las fases pendientes deta
 
 ## Registro de entregas
 
+- [x] Relitree 1.7.99. Publicada 25.5. Enlazadas las fichas desde el Segundo Templo y actualizados los seis temas de E01.
+  - [Sabateísmo](enciclopedia/es/religiones/sabateismo.md). 10.014 palabras de cuerpo y 12 figuras acreditadas.
+  - [Jasidismo](enciclopedia/es/religiones/jasidismo.md). 10.010 palabras de cuerpo y 11 figuras acreditadas.
+
 - [x] Relitree 1.7.98. Publicada 25.4. Enlazadas las fichas desde el Segundo Templo y actualizados los seis temas de E01.
   - [Caraísmo](enciclopedia/es/religiones/caraismo.md). 10.000 palabras de cuerpo y 11 figuras acreditadas.
   - [Cábala](enciclopedia/es/religiones/cabala.md). 10.038 palabras de cuerpo y 12 figuras acreditadas.

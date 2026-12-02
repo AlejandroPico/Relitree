@@ -1,6 +1,8 @@
 # Relitree
 
-**Versión 1.7.98**
+**Versión 1.7.99**
+
+Entrega 25.5. Publicadas las fichas de [Sabateísmo](enciclopedia/es/religiones/sabateismo.md) y [Jasidismo](enciclopedia/es/religiones/jasidismo.md).
 
 Entrega 25.4. Publicadas las fichas de [Caraísmo](enciclopedia/es/religiones/caraismo.md) y [Cábala](enciclopedia/es/religiones/cabala.md).
 

@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 3862
+palabras: 3897
 fuentes:
   - "https://www.pewresearch.org/religion/2025/06/09/how-the-global-religious-landscape-changed-from-2010-to-2020/"
   - "https://www.pewresearch.org/religion/feature/religious-composition-by-country-2010-2020/"
@@ -211,6 +211,10 @@ fuentes:
   - "https://www.heritage-center.org.il/info-english"
   - "https://ilanot.haifa.ac.il/"
   - "https://jewishstudies.stanford.edu/publications/physician-soul-healer-cosmos-isaac-luria-and-his-kabbalistic-fellowship"
+  - "https://www.bjpa.org/content/upload/bjpa/baer/Baer%20The%20Donme.pdf"
+  - "https://old-digitalcollections.nypl.org/collections/collection-of-texts-on-shabbethai-tzevi-and-the-sabbatean-movement"
+  - "https://academic.oup.com/book/8161"
+  - "https://press.princeton.edu/books/hardcover/9780691174019/historical-atlas-of-hasidism"
 ---
 
 # Mapa religioso actual: demografía y tendencias
@@ -603,6 +607,10 @@ Las referencias a los [[fariseos|fariseos]] permiten situar personas y debates d
 
 Los centros del [[caraismo|caraísmo]] se pueden situar mediante casas de oración e instituciones documentadas, como las de Jerusalén y Daly City. La difusión de textos de la [[cabala|Cábala]] se estudia por centros de enseñanza y testigos. Las dos evidencias requieren medidas propias para hablar de pertenencia. [189, 190, 191, 192]
 
+## Historias de presencia y medidas de adhesión
+
+Las cartas del [[sabateismo|sabateísmo]] indican dónde llegó una noticia y los archivos de Salónica documentan comunidades posteriores. Para medir la implantación del [[jasidismo|jasidismo]] conviene distinguir hogares registrados, sedes, visitantes y personas que declaran una identificación. [193, 194, 195, 196]
+
 ## Fuentes
 
 - Conrad Hackett y colaboradores. [How the Global Religious Landscape Changed From 2010 to 2020](https://www.pewresearch.org/religion/2025/06/09/how-the-global-religious-landscape-changed-from-2010-to-2020/). Pew Research Center, 2025.
@@ -813,3 +821,7 @@ Los centros del [[caraismo|caraísmo]] se pueden situar mediante casas de oraci�
 190. [Patrimonio caraíta y actividades del centro de Jerusalén](https://www.heritage-center.org.il/info-english).
 191. [Universidad de Haifa, proyecto Ilanot, estudio de los árboles cabalísticos](https://ilanot.haifa.ac.il/).
 192. [Lawrence Fine, Physician of the Soul, Healer of the Cosmos, Stanford University](https://jewishstudies.stanford.edu/publications/physician-soul-healer-cosmos-isaac-luria-and-his-kabbalistic-fellowship).
+193. [Marc David Baer, The Dönme: Jewish Converts, Muslim Revolutionaries, and Secular Turks](https://www.bjpa.org/content/upload/bjpa/baer/Baer%20The%20Donme.pdf).
+194. [New York Public Library, colección manuscrita sobre Shabetai Tzvi y el movimiento](https://old-digitalcollections.nypl.org/collections/collection-of-texts-on-shabbethai-tzevi-and-the-sabbatean-movement).
+195. [Marcin Wodziński, Hasidism: Key Questions, Oxford University Press](https://academic.oup.com/book/8161).
+196. [Marcin Wodziński y Waldemar Spallek, Historical Atlas of Hasidism, Princeton University Press](https://press.princeton.edu/books/hardcover/9780691174019/historical-atlas-of-hasidism).
