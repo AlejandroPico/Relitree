@@ -1,6 +1,8 @@
 # Relitree
 
-**Versión 1.7.97**
+**Versión 1.7.98**
+
+Entrega 25.4. Publicadas las fichas de [Caraísmo](enciclopedia/es/religiones/caraismo.md) y [Cábala](enciclopedia/es/religiones/cabala.md).
 
 Entrega 25.3. Publicadas las fichas de [Fariseos](enciclopedia/es/religiones/fariseos.md) y [Judaísmo rabínico](enciclopedia/es/religiones/rabinico.md).
 

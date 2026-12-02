@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 4140
+palabras: 4187
 fuentes:
   - "https://ich.unesco.org/en/RL/vedic-chanting-00062"
   - "https://suttacentral.net/about"
@@ -207,6 +207,9 @@ fuentes:
   - "https://academic.oup.com/edited-volume/38625/chapter-abstract/335225077"
   - "https://www.cambridge.org/core/books/abs/cambridge-history-of-judaism/mishnah/82329DB516085375FA61D3C7F42CA902"
   - "https://doi.org/10.1017/9781108611411"
+  - "https://academic.oup.com/liverpool-scholarship-online/book/44333/chapter-abstract/373028527"
+  - "https://books.openbookpublishers.com/10.11647/obp.0498.06.pdf"
+  - "https://www.sefaria.org/Sefer_HaBahir"
 ---
 
 # Textos sagrados del mundo comparados
@@ -621,6 +624,10 @@ La ficha de [[judaismo-helenistico|Judaísmo helenístico]] distingue los primer
 
 Josefo atribuye a los [[fariseos|fariseos]] disposiciones transmitidas por los antepasados. En [[rabinico|Judaísmo rabínico]], la Mishná organiza enseñanzas por materias y ambos Talmudes discuten distintos conjuntos de sus tratados. Las fechas de redacción y los soportes conservados permiten seguir cada etapa de transmisión. [187, 188, 189, 190]
 
+## Interpretación caraíta y corpus cabalísticos
+
+El [[caraismo|caraísmo]] toma el Tanaj como autoridad de la ley y produjo comentarios, traducciones y códigos. Los testigos hebreos en escritura árabe permiten distinguir transcripción y traducción. La [[cabala|Cábala]] reúne obras de géneros diferentes, entre ellas el Bahir y los textos que circularon bajo el título Zóhar. [180, 191, 192, 193]
+
 ## Fuentes
 
 - UNESCO. [Tradition of Vedic chanting](https://ich.unesco.org/en/RL/vedic-chanting-00062).
@@ -827,3 +834,6 @@ Josefo atribuye a los [[fariseos|fariseos]] disposiciones transmitidas por los a
 188. [Catherine Hezser, «Classical Rabbinic Literature», Oxford University Press](https://academic.oup.com/edited-volume/38625/chapter-abstract/335225077).
 189. [David C. Kraemer, «The Mishnah», The Cambridge History of Judaism](https://www.cambridge.org/core/books/abs/cambridge-history-of-judaism/mishnah/82329DB516085375FA61D3C7F42CA902).
 190. [David C. Kraemer, A History of the Talmud, Cambridge University Press](https://doi.org/10.1017/9781108611411).
+191. [Daniel J. Lasker, Karaism: An Introduction to the Oldest Surviving Alternative Judaism](https://academic.oup.com/liverpool-scholarship-online/book/44333/chapter-abstract/373028527).
+192. [Geoffrey Khan, «The Convergence of the Transmission of Jewish and Muslim Sacred Scriptures Reflected by the Medieval Karaite Transcriptions of the Hebrew Bible»](https://books.openbookpublishers.com/10.11647/obp.0498.06.pdf).
+193. [Séfer ha-Bahir, texto y traducciones](https://www.sefaria.org/Sefer_HaBahir).

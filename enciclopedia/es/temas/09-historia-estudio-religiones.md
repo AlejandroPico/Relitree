@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 3808
+palabras: 3843
 fuentes:
   - "https://www.press.jhu.edu/books/title/1644/genealogies-religion"
   - "https://plato.stanford.edu/entries/concept-religion/"
@@ -239,6 +239,8 @@ fuentes:
   - "https://bible.usccb.org/bible/philippians/3"
   - "https://www.cambridge.org/core/books/abs/cambridge-history-of-judaism/origins-and-development-of-rabbinic-movement-in-the-land-of-israel/2BB37C9CDA4FF14B55130781DCF6DD82"
   - "https://cojs.org/the_significance_of_yavneh-_pharisees-_rabbis-_and_the_end_of_jewish_sectarianism-_shaye_j-d-_cohen-_hebrew_union_college_annual_55/"
+  - "https://geniza.princeton.edu/en/documents/3559/"
+  - "https://jewishstudies.stanford.edu/publications/physician-soul-healer-cosmos-isaac-luria-and-his-kabbalistic-fellowship"
 ---
 
 # Historia del estudio de las religiones
@@ -639,6 +641,10 @@ Los papiros del politeuma de Heracleópolis documentan relaciones de peticionari
 
 El artículo de [[fariseos|Fariseos]] compara la clasificación de Josefo con la autoidentificación de Pablo y con controversias conservadas por los rabinos. En [[rabinico|Judaísmo rabínico]], Shaye J. D. Cohen estudia Yavne como memoria de la organización del disenso y Hayim Lapin examina el alcance social de los primeros círculos de maestros. [214, 215, 216, 217]
 
+## Documentos de la Genizá y transmisión cabalística
+
+Para el [[caraismo|caraísmo]], el contrato T-S 24.1 conserva acuerdos de observancia en un matrimonio caraíta-rabbanita. En la [[cabala|Cábala]], Lawrence Fine estudia las enseñanzas de Luria junto con las actividades de sus discípulos en Safed. [218, 219]
+
 ## Fuentes
 
 - Talal Asad. [Genealogies of Religion](https://www.press.jhu.edu/books/title/1644/genealogies-religion). Johns Hopkins University Press, 1993.
@@ -877,3 +883,5 @@ El artículo de [[fariseos|Fariseos]] compara la clasificación de Josefo con la
 215. [Filipenses 3, presentación personal de Pablo](https://bible.usccb.org/bible/philippians/3).
 216. [Hayim Lapin, «The Origins and Development of the Rabbinic Movement», Cambridge University Press](https://www.cambridge.org/core/books/abs/cambridge-history-of-judaism/origins-and-development-of-rabbinic-movement-in-the-land-of-israel/2BB37C9CDA4FF14B55130781DCF6DD82).
 217. [Shaye J. D. Cohen, «The Significance of Yavneh», Hebrew Union College Annual 55](https://cojs.org/the_significance_of_yavneh-_pharisees-_rabbis-_and_the_end_of_jewish_sectarianism-_shaye_j-d-_cohen-_hebrew_union_college_annual_55/).
+218. [Princeton Geniza Project, contrato matrimonial T-S 24.1](https://geniza.princeton.edu/en/documents/3559/).
+219. [Lawrence Fine, Physician of the Soul, Healer of the Cosmos, Stanford University](https://jewishstudies.stanford.edu/publications/physician-soul-healer-cosmos-isaac-luria-and-his-kabbalistic-fellowship).

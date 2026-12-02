@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 3612
+palabras: 3656
 fuentes:
   - "https://aa.usno.navy.mil/faq/calendars"
   - "https://digitallibrary.un.org/record/4085431/files/A_AC.172_2025_L.2-EN.pdf"
@@ -181,6 +181,10 @@ fuentes:
   - "https://www.sefaria.org/Mishnah_Rosh_Hashanah.4"
   - "https://www.sefaria.org/Mishnah_Rosh_Hashanah.2"
   - "https://www.sefaria.org/Mishnah_Menachot.10"
+  - "https://discovery.ucl.ac.uk/id/eprint/10125891/9/Vidro_Aleph%202021.pdf"
+  - "https://jewishstudies.stanford.edu/publications/physician-soul-healer-cosmos-isaac-luria-and-his-kabbalistic-fellowship"
+  - "https://www.sefaria.org/Tikkun_Leil_Shavuot"
+  - "https://www.sefaria.org/Lekha_Dodi"
 ---
 
 # Calendarios y festividades del mundo
@@ -567,6 +571,10 @@ Los textos calendáricos de Qumrán describen un año de 364 días que completa 
 
 Mishná Rosh Hashaná examina cómo se recibía testimonio sobre la luna nueva y cómo se comunicaba la decisión. [[rabinico|Judaísmo rabínico]] distingue esos procedimientos del desarrollo de un calendario calculado. El estudio de [[fariseos|Fariseos]] sitúa la controversia de Menajot sobre el cómputo de las Semanas en el contexto de las discusiones judías antiguas. [149, 164, 165, 166]
 
+## Creciente lunar, vísperas y vigilias de estudio
+
+Las tradiciones del [[caraismo|caraísmo]] distinguen el testimonio de la luna nueva y la evaluación de la estación agrícola. El estudio de la [[cabala|Cábala]] explica la difusión de Lejá Dodí en la recepción del sábado y los usos de tikkún en la vigilia de Shavuot. [149, 167, 168, 169, 170]
+
 ## Fuentes
 
 - U.S. Naval Observatory. [Introduction to Calendars](https://aa.usno.navy.mil/faq/calendars).
@@ -747,3 +755,7 @@ Mishná Rosh Hashaná examina cómo se recibía testimonio sobre la luna nueva y
 164. [Mishná Rosh Hashaná 4, shofar y lulav tras la destrucción del Templo](https://www.sefaria.org/Mishnah_Rosh_Hashanah.4).
 165. [Mishná Rosh Hashaná 2, testimonio lunar y comunicación](https://www.sefaria.org/Mishnah_Rosh_Hashanah.2).
 166. [Mishná Menajot 10, primera cebada y cómputo festivo](https://www.sefaria.org/Mishnah_Menachot.10).
+167. [Nadia Vidro, «Non-Rabbanite Jewish Calendars in the Works of Jacob al-Qirqisānī», University College London](https://discovery.ucl.ac.uk/id/eprint/10125891/9/Vidro_Aleph%202021.pdf).
+168. [Lawrence Fine, Physician of the Soul, Healer of the Cosmos, Stanford University](https://jewishstudies.stanford.edu/publications/physician-soul-healer-cosmos-isaac-luria-and-his-kabbalistic-fellowship).
+169. [Sefaria, Tikkún para la noche de Shavuot](https://www.sefaria.org/Tikkun_Leil_Shavuot).
+170. [Shelomó Alkabetz, Lejá Dodí](https://www.sefaria.org/Lekha_Dodi).

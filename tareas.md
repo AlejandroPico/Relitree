@@ -4,6 +4,10 @@ El registro de entregas recoge el trabajo incorporado. Las fases pendientes deta
 
 ## Registro de entregas
 
+- [x] Relitree 1.7.98. Publicada 25.4. Enlazadas las fichas desde el Segundo Templo y actualizados los seis temas de E01.
+  - [Caraísmo](enciclopedia/es/religiones/caraismo.md). 10.000 palabras de cuerpo y 11 figuras acreditadas.
+  - [Cábala](enciclopedia/es/religiones/cabala.md). 10.038 palabras de cuerpo y 12 figuras acreditadas.
+
 - [x] Relitree 1.7.97. Publicada 25.3. Enlazadas las fichas desde el Segundo Templo y actualizados los seis temas de E01. La cifra mundial de población judía se documenta con su cobertura en E01.8 y en la ficha rabínica.
   - [Fariseos](enciclopedia/es/religiones/fariseos.md). 10.107 palabras de cuerpo y 12 figuras acreditadas.
   - [Judaísmo rabínico](enciclopedia/es/religiones/rabinico.md). 10.107 palabras de cuerpo y 16 figuras acreditadas.

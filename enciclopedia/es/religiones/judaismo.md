@@ -1,7 +1,7 @@
 ---
 estado: completo
 fase: E25
-palabras: 11290
+palabras: 11321
 titulo_indice: Judaísmo
 ficha_resumen: {"Periodo": "Hacia 516 o 515 a. e. c.–70 e. c.", "Ámbitos": "Judea, Samaria, Galilea y comunidades de la diáspora", "Marcos políticos": "Persa, helenístico, asmoneo, herodiano y romano", "Instituciones": "Templo, sacerdocio, sinagogas, hogares y asociaciones", "Fuentes": "Papiros de Elefantina, manuscritos del mar Muerto, Josefo, Filón, inscripciones y arqueología"}
 fuentes:
@@ -494,6 +494,10 @@ La ficha de [[judaismo-helenistico|Judaísmo helenístico]] sigue la traducción
 ## Fariseos y maestros rabínicos
 
 [[fariseos|Fariseos]] examina los testigos de la época asmonea y romana, los debates sobre la ley y la evidencia de continuidad con las escuelas posteriores. [[rabinico|Judaísmo rabínico]] sigue la formación de la Mishná, los dos Talmudes, la vida sinagogal y las redes de enseñanza y consulta.
+
+## Caraísmo y Cábala
+
+[[caraismo|Caraísmo]] estudia la autoridad de la Biblia hebrea, los métodos de interpretación y el calendario. [[cabala|Cábala]] recorre las tradiciones místicas medievales, el Zóhar, los árboles cabalísticos y las escuelas de Safed.
 
 ## Fuentes
 

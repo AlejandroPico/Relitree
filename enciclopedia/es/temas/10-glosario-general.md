@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 3962
+palabras: 3999
 fuentes:
   - "https://github.com/AlejandroPico/Relitree/blob/main/agentes.md"
   - "https://plato.stanford.edu/entries/concept-religion/"
@@ -211,6 +211,9 @@ fuentes:
   - "https://www.sefaria.org/Mishnah_Demai.2"
   - "https://academic.oup.com/edited-volume/38625/chapter-abstract/335225077"
   - "https://yalebooks.yale.edu/book/9780300189322/the-geonim-of-babylonia-and-the-shaping-of-medieval-jewish-culture/"
+  - "https://discovery.ucl.ac.uk/id/eprint/10125891/9/Vidro_Aleph%202021.pdf"
+  - "https://academic.oup.com/book/26077"
+  - "https://www.sefaria.org/Etz_Chaim"
 ---
 
 # Glosario general
@@ -721,6 +724,10 @@ Politeuma designa, en el archivo de Heracleópolis, una institución que atiende
 
 Demai designa un producto sobre el que existe duda respecto de ciertas separaciones o diezmos. La ficha de [[fariseos|Fariseos]] sitúa esta categoría rabínica posterior en el estudio de prácticas anteriores. Una baraita es una enseñanza tannaita transmitida fuera de la Mishná. Teshuvá, en la bibliografía de [[rabinico|Judaísmo rabínico]], designa también la respuesta escrita de una autoridad a una consulta. [185, 186, 187]
 
+## Aviv, ilán y tsimtsum
+
+Aviv se refiere a un estado de maduración de la cebada relevante para el calendario del [[caraismo|caraísmo]]. Ilán designa un árbol cabalístico. Tsimtsum designa la contracción o retirada asociada al relato luriano de creación en la [[cabala|Cábala]]. [176, 188, 189, 190]
+
 ## Fuentes
 
 - Relitree. [Guía para agentes y colaboradores](https://github.com/AlejandroPico/Relitree/blob/main/agentes.md).
@@ -931,3 +938,6 @@ Demai designa un producto sobre el que existe duda respecto de ciertas separacio
 185. [Mishná Demai, texto y traducciones](https://www.sefaria.org/Mishnah_Demai.2).
 186. [Catherine Hezser, «Classical Rabbinic Literature», Oxford University Press](https://academic.oup.com/edited-volume/38625/chapter-abstract/335225077).
 187. [Robert Brody, The Geonim of Babylonia and the Shaping of Medieval Jewish Culture, Yale University Press](https://yalebooks.yale.edu/book/9780300189322/the-geonim-of-babylonia-and-the-shaping-of-medieval-jewish-culture/).
+188. [Nadia Vidro, «Non-Rabbanite Jewish Calendars in the Works of Jacob al-Qirqisānī», University College London](https://discovery.ucl.ac.uk/id/eprint/10125891/9/Vidro_Aleph%202021.pdf).
+189. [Sacha Stern, Calendar and Community, Oxford University Press](https://academic.oup.com/book/26077).
+190. [Jaim Vital, Ets Jaim, texto en Sefaria](https://www.sefaria.org/Etz_Chaim).

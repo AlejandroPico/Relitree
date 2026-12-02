@@ -462,16 +462,16 @@ Estado editorial. Completos 12 de 12 artículos en las entregas 11.0–11.6. La 
 
 ## Fase E25 · Judaísmo · tradiciones (1/2)
 
-**Estado.** Publicadas 25.1–25.3 en la versión 1.7.97. 6 de doce fichas completas.
+**Estado.** Publicadas 25.1–25.4 en la versión 1.7.98. 8 de doce fichas completas.
 
 - [x] 25.1 · [Yahvismo israelita](es/religiones/yahvismo.md). 10.146 palabras de cuerpo y 13 figuras acreditadas.
-- [x] 25.1 · [Judaísmo del Segundo Templo](es/religiones/judaismo.md). 11.290 palabras de cuerpo y 16 figuras acreditadas. Adelantado a la versión 1.7.92 como artículo principal de la rama Judaísmo.
+- [x] 25.1 · [Judaísmo del Segundo Templo](es/religiones/judaismo.md). 11.321 palabras de cuerpo y 16 figuras acreditadas. Adelantado a la versión 1.7.92 como artículo principal de la rama Judaísmo.
 - [x] 25.2 · [Judaísmo helenístico](es/religiones/judaismo-helenistico.md). 10.045 palabras de cuerpo y 10 figuras acreditadas.
 - [x] 25.2 · [Esenios](es/religiones/esenios.md). 10.032 palabras de cuerpo y 10 figuras acreditadas.
 - [x] 25.3 · [Fariseos](es/religiones/fariseos.md). 10.107 palabras de cuerpo y 12 figuras acreditadas.
 - [x] 25.3 · [Judaísmo rabínico](es/religiones/rabinico.md). 10.107 palabras de cuerpo y 16 figuras acreditadas.
-- [ ] 25.4 · Caraísmo (`caraismo`)
-- [ ] 25.4 · Cábala (`cabala`)
+- [x] 25.4 · [Caraísmo](es/religiones/caraismo.md). 10.000 palabras de cuerpo y 11 figuras acreditadas.
+- [x] 25.4 · [Cábala](es/religiones/cabala.md). 10.038 palabras de cuerpo y 12 figuras acreditadas.
 - [ ] 25.5 · Sabateísmo (`sabateismo`)
 - [ ] 25.5 · Jasidismo (`jasidismo`)
 - [ ] 25.6 · Jabad-Lubavitch (`jabad`)

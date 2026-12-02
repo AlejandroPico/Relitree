@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 3773
+palabras: 3811
 fuentes:
   - "https://resources.metmuseum.org/resources/metpublications/pdf/The_Art_of_South_and_Southeast_Asia_A_Resource_for_Educators.pdf"
   - "https://github.com/AlejandroPico/Relitree/blob/main/agentes.md"
@@ -174,6 +174,9 @@ fuentes:
   - "https://duraeuropos.artgallery.yale.edu/Synagogue"
   - "https://en.parks.org.il/reserve-park/bet-alpha-synagogue-national-park/"
   - "https://www.jewishvirtuallibrary.org/magen-david"
+  - "https://encyclopedia.yivo.org/article.aspx/Karaites"
+  - "https://www.heritage-center.org.il/info-english"
+  - "https://www.nli.org.il/media/23413/nli-summer-2023-report.pdf"
 ---
 
 # Simbología religiosa comparada
@@ -554,6 +557,10 @@ El papiro Fouad 266 combina un texto griego con grafías hebreas del nombre divi
 
 Los baños y las vasijas de piedra documentan prácticas de pureza del entorno de los [[fariseos|fariseos]], con una atribución comunitaria que depende de cada hallazgo. La ficha de [[rabinico|Judaísmo rabínico]] sitúa los murales de Dura Europos y el mosaico de Bet Alfa en sus propios espacios y fechas. La menorá y la estrella de David tienen historias de difusión diferentes. [155, 156, 157, 158, 159]
 
+## Kenesas y árboles cabalísticos
+
+La ficha de [[caraismo|Caraísmo]] sitúa los motivos de las casas de oración por sede y periodo. La de [[cabala|Cábala]] presenta el ilán como soporte de estudio cuyas líneas, nombres y disposición permiten identificar relaciones dentro de cada escuela. [148, 160, 161, 162]
+
 ## Fuentes
 
 - The Metropolitan Museum of Art. [The Art of South and Southeast Asia: A Resource for Educators](https://resources.metmuseum.org/resources/metpublications/pdf/The_Art_of_South_and_Southeast_Asia_A_Resource_for_Educators.pdf). Apartados de iconografía budista.
@@ -728,3 +735,6 @@ Los baños y las vasijas de piedra documentan prácticas de pureza del entorno d
 157. [Yale University Art Gallery, la sinagoga de Dura Europos](https://duraeuropos.artgallery.yale.edu/Synagogue).
 158. [Bet Alfa, Israel Nature and Parks Authority](https://en.parks.org.il/reserve-park/bet-alpha-synagogue-national-park/).
 159. [Gershom Scholem, «The Star of David: History of a Symbol», Jewish Virtual Library](https://www.jewishvirtuallibrary.org/magen-david).
+160. [YIVO Encyclopedia of Jews in Eastern Europe, «Karaites»](https://encyclopedia.yivo.org/article.aspx/Karaites).
+161. [Patrimonio caraíta y actividades del centro de Jerusalén](https://www.heritage-center.org.il/info-english).
+162. [Biblioteca Nacional de Israel, informe sobre la colección de manuscritos e ilanot](https://www.nli.org.il/media/23413/nli-summer-2023-report.pdf).

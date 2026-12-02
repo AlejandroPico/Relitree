@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 3816
+palabras: 3862
 fuentes:
   - "https://www.pewresearch.org/religion/2025/06/09/how-the-global-religious-landscape-changed-from-2010-to-2020/"
   - "https://www.pewresearch.org/religion/feature/religious-composition-by-country-2010-2020/"
@@ -207,6 +207,10 @@ fuentes:
   - "https://penelope.uchicago.edu/josephus/autobiog.html"
   - "https://www.pewresearch.org/religious-landscape-study/2021/05/11/jewish-americans-in-2020/"
   - "https://www.cbs.gov.il/he/mediarelease/DocLib/2026/105/11_26_105e.pdf"
+  - "https://karaites.org/our-synagogue/"
+  - "https://www.heritage-center.org.il/info-english"
+  - "https://ilanot.haifa.ac.il/"
+  - "https://jewishstudies.stanford.edu/publications/physician-soul-healer-cosmos-isaac-luria-and-his-kabbalistic-fellowship"
 ---
 
 # Mapa religioso actual: demografía y tendencias
@@ -595,6 +599,10 @@ Las inscripciones ptolemaicas permiten situar casas de oración en Esquedia y Ar
 
 Las referencias a los [[fariseos|fariseos]] permiten situar personas y debates del Segundo Templo, con datos parciales en Jerusalén y Galilea. La estimación de 15,8 millones a comienzos de 2025 de la Oficina Central de Estadística de Israel corresponde a la población judía mundial. La ficha de [[rabinico|Judaísmo rabínico]] distingue esa estimación de las encuestas regionales sobre corrientes declaradas y prácticas. [185, 186, 187, 188]
 
+## Redes caraítas y alcance de la participación cabalística
+
+Los centros del [[caraismo|caraísmo]] se pueden situar mediante casas de oración e instituciones documentadas, como las de Jerusalén y Daly City. La difusión de textos de la [[cabala|Cábala]] se estudia por centros de enseñanza y testigos. Las dos evidencias requieren medidas propias para hablar de pertenencia. [189, 190, 191, 192]
+
 ## Fuentes
 
 - Conrad Hackett y colaboradores. [How the Global Religious Landscape Changed From 2010 to 2020](https://www.pewresearch.org/religion/2025/06/09/how-the-global-religious-landscape-changed-from-2010-to-2020/). Pew Research Center, 2025.
@@ -801,3 +809,7 @@ Las referencias a los [[fariseos|fariseos]] permiten situar personas y debates d
 186. [Flavio Josefo, Vida, incluido el relato sobre Simón hijo de Gamaliel](https://penelope.uchicago.edu/josephus/autobiog.html).
 187. [Pew Research Center, Jewish Americans in 2020](https://www.pewresearch.org/religious-landscape-study/2021/05/11/jewish-americans-in-2020/).
 188. [Israel Central Bureau of Statistics, On the Occasion of Holocaust Day, 2026, población a comienzos de 2025](https://www.cbs.gov.il/he/mediarelease/DocLib/2026/105/11_26_105e.pdf).
+189. [Karaite Jews of America, Congregation B’nai Israel, Daly City](https://karaites.org/our-synagogue/).
+190. [Patrimonio caraíta y actividades del centro de Jerusalén](https://www.heritage-center.org.il/info-english).
+191. [Universidad de Haifa, proyecto Ilanot, estudio de los árboles cabalísticos](https://ilanot.haifa.ac.il/).
+192. [Lawrence Fine, Physician of the Soul, Healer of the Cosmos, Stanford University](https://jewishstudies.stanford.edu/publications/physician-soul-healer-cosmos-isaac-luria-and-his-kabbalistic-fellowship).
