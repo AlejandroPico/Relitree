@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 3667
+palabras: 3719
 fuentes:
   - "https://www.press.jhu.edu/books/title/1644/genealogies-religion"
   - "https://plato.stanford.edu/entries/concept-religion/"
@@ -227,6 +227,10 @@ fuentes:
   - "https://www.cambridge.org/core/books/abs/cambridge-world-history-of-genocide/genocidal-massacres-of-jews-in-medieval-western-europe-10961392/00724C8FEFEDF90A56EE4CF62E2CB536"
   - "https://sourcebooks.fordham.edu/source/1096jews-mainz.asp"
   - "https://encyclopedia.ushmm.org/content/en/article/emanuel-ringelblum-and-the-creation-of-the-oneg-shabbat-archive"
+  - "https://www.posenlibrary.com/guide/sanctuaries-biblical-period"
+  - "https://museum.imj.org.il/journal/pdf/IMSA_11_2-Temples.pdf"
+  - "https://www.sefaria.org/Deuteronomy"
+  - "https://www.tandfonline.com/doi/abs/10.1179/0334435515Z.00000000052"
 ---
 
 # Historia del estudio de las religiones
@@ -615,6 +619,10 @@ La estela de Mesá y el Obelisco Negro sitúan a los [[judaismo/historia/reinos|
 
 Las crónicas hebreas de 1096 conservan relatos comunitarios sobre los ataques en el Rin y se estudian en [[judaismo/historia/persecuciones-medievales|Expulsiones y persecuciones medievales]]. El archivo Oneg Shabat, reunido bajo la ocupación alemana, preserva documentación contemporánea examinada en [[judaismo/historia/holocausto|El Holocausto]]. Las fechas de producción y las condiciones de conservación determinan cómo se interpreta cada fondo. [203, 204, 205]
 
+## Arqueología del culto y leyes de centralización
+
+El estudio del [[yahvismo|yahvismo israelita]] compara los recintos de Arad y Tel Moza con el programa de culto expuesto en Deuteronomio. Las fases de uso, cierre o reutilización de cada edificio se fechan con su registro material. El texto legal aporta el alcance de un programa que puede contrastarse con esas secuencias. [206, 207, 208, 209]
+
 ## Fuentes
 
 - Talal Asad. [Genealogies of Religion](https://www.press.jhu.edu/books/title/1644/genealogies-religion). Johns Hopkins University Press, 1993.
@@ -841,3 +849,7 @@ Las crónicas hebreas de 1096 conservan relatos comunitarios sobre los ataques e
 203. [Cambridge World History of Genocide, matanzas en Europa medieval](https://www.cambridge.org/core/books/abs/cambridge-world-history-of-genocide/genocidal-massacres-of-jews-in-medieval-western-europe-10961392/00724C8FEFEDF90A56EE4CF62E2CB536).
 204. [Fordham University, crónicas hebreas de 1096](https://sourcebooks.fordham.edu/source/1096jews-mainz.asp).
 205. [USHMM, Ringelblum y el archivo Oneg Shabat](https://encyclopedia.ushmm.org/content/en/article/emanuel-ringelblum-and-the-creation-of-the-oneg-shabbat-archive).
+206. [Santuarios en el periodo bíblico, Posen Library](https://www.posenlibrary.com/guide/sanctuaries-biblical-period).
+207. [Templos y altares de la Edad del Hierro, Israel Museum Studies in Archaeology](https://museum.imj.org.il/journal/pdf/IMSA_11_2-Temples.pdf).
+208. [Deuteronomio, texto y traducciones en Sefaria](https://www.sefaria.org/Deuteronomy).
+209. [Shua Kisilevitz, The Iron IIA Judahite Temple at Tel Moza](https://www.tandfonline.com/doi/abs/10.1179/0334435515Z.00000000052).

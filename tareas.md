@@ -4,6 +4,8 @@ El registro de entregas recoge el trabajo incorporado. Las fases pendientes deta
 
 ## Registro de entregas
 
+- [x] Relitree 1.7.95. Publicada 25.1. [Yahvismo israelita](enciclopedia/es/religiones/yahvismo.md) reúne 10.146 palabras de cuerpo y 13 figuras acreditadas. Enlaces recíprocos con Judaísmo del Segundo Templo y actualización de los seis temas de E01.
+
 - [x] Relitree 1.7.94. Publicadas 24.4–24.6 y completada la fase E24. Las seis fichas se abren en Judaísmo → Historia del judaísmo. Actualizados los seis temas de E01 con la transmisión del Zóhar, los árboles de las sefirot, la havdalá y la memoria litúrgica, las estimaciones de población, los archivos de persecución y el glosario.
   - 24.4 · [La diáspora de Askenaz](enciclopedia/es/religiones/judaismo/historia/askenaz.md). 5.115 palabras de cuerpo y 10 figuras acreditadas.
   - 24.4 · [Expulsiones y persecuciones medievales](enciclopedia/es/religiones/judaismo/historia/persecuciones-medievales.md). 5.209 palabras de cuerpo y 10 figuras acreditadas.

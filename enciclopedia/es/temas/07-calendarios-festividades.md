@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 3468
+palabras: 3518
 fuentes:
   - "https://aa.usno.navy.mil/faq/calendars"
   - "https://digitallibrary.un.org/record/4085431/files/A_AC.172_2025_L.2-EN.pdf"
@@ -174,6 +174,8 @@ fuentes:
   - "https://www.sefaria.org/Shabbat.21b"
   - "https://www.fcje.org/wp-content/uploads/2025/05/Judaismo.-Guia-practica-para-FCS.pdf"
   - "https://www.nli.org.il/en/discover/judaism/holidays/tisha-beav"
+  - "https://www.sefaria.org/texts/Tanakh/Torah"
+  - "https://www.sefaria.org/Deuteronomy"
 ---
 
 # Calendarios y festividades del mundo
@@ -548,6 +550,10 @@ El altar fue dedicado de nuevo en el siglo II a. e. c. y los libros de los Macab
 
 La havdalá marca el final del Shabat con una ceremonia de separación. En la liturgia de Tishá beAv, distintas comunidades han incorporado poemas conmemorativos. [[judaismo/historia/judaismo-hoy|El judaísmo hoy]] expone el ciclo semanal y [[judaismo/historia/persecuciones-medievales|Expulsiones y persecuciones medievales]] documenta la memoria de episodios del Rin. [150, 158, 159]
 
+## Fiestas agrarias y lugar de la ofrenda
+
+Las colecciones legales de Éxodo y Deuteronomio describen ciclos de cosecha, primicias y reuniones. El [[yahvismo|yahvismo israelita]] examina cómo el lugar del sacrificio pascual y la participación familiar se relacionan con el programa de centralización del culto. Las fechas y prácticas litúrgicas posteriores se desarrollan en [[judaismo/fundamentos/festividades|Festividades y calendario judío]]. [160, 161]
+
 ## Fuentes
 
 - U.S. Naval Observatory. [Introduction to Calendars](https://aa.usno.navy.mil/faq/calendars).
@@ -721,3 +727,5 @@ La havdalá marca el final del Shabat con una ceremonia de separación. En la li
 157. [Talmud babilónico, Shabat 21b](https://www.sefaria.org/Shabbat.21b).
 158. [Federación de Comunidades Judías de España, guía práctica](https://www.fcje.org/wp-content/uploads/2025/05/Judaismo.-Guia-practica-para-FCS.pdf).
 159. [National Library of Israel, Tishá beAv y su liturgia](https://www.nli.org.il/en/discover/judaism/holidays/tisha-beav).
+160. [Torá, acceso a las colecciones legales hebreas](https://www.sefaria.org/texts/Tanakh/Torah).
+161. [Deuteronomio, texto y traducciones en Sefaria](https://www.sefaria.org/Deuteronomy).

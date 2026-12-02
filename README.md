@@ -1,6 +1,8 @@
 # Relitree
 
-**Versión 1.7.94**
+**Versión 1.7.95**
+
+Entrega 25.1. Publicada la ficha de [Yahvismo israelita](enciclopedia/es/religiones/yahvismo.md) y enlazada con [Judaísmo del Segundo Templo](enciclopedia/es/religiones/judaismo.md).
 
 [Historia del judaísmo](enciclopedia/PLAN.md#fase-e24--judaísmo--historia). Fase completa. Las entregas 24.1 a 24.6 reúnen doce artículos ilustrados.
 

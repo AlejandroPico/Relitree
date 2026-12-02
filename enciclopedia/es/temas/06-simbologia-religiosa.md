@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 3621
+palabras: 3670
 fuentes:
   - "https://resources.metmuseum.org/resources/metpublications/pdf/The_Art_of_South_and_Southeast_Asia_A_Resource_for_Educators.pdf"
   - "https://github.com/AlejandroPico/Relitree/blob/main/agentes.md"
@@ -163,6 +163,9 @@ fuentes:
   - "https://www.sefaria.org/Leviticus.23"
   - "https://ashmolean.web.ox.ac.uk/tetradrachm-judaea"
   - "https://ilanot.haifa.ac.il/"
+  - "https://www.posenlibrary.com/entry/prayer-kuntillet-ajrud"
+  - "https://www.cambridge.org/core/elements/ancient-hebrew-inscriptions/26E0DECA312B046780697E72296BF572"
+  - "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/67D6C439F8EA388F26851D02C7C84E51/S0033822200030654a.pdf/14c_dating_of_an_israelite_biblical_site_at_kuntillet_ajrud_horvat_teman.pdf"
 ---
 
 # Simbología religiosa comparada
@@ -531,6 +534,10 @@ El arco de Tito representa la menorá dentro de un triunfo imperial. Algunos tip
 
 Los diagramas estudiados en [[judaismo/historia/mistica|Mística judía]] presentan relaciones entre las sefirot. El proyecto Ilanot documenta variantes de disposición, soporte y procedencia. La xilografía de la edición latina de Portae Lucis, de 1516, ilustra su circulación en la Europa del Renacimiento. [148]
 
+## El nombre de YHWH y los objetos de culto
+
+En la ficha del [[yahvismo|yahvismo israelita]], el nombre escrito en caracteres paleohebreos remite a la evidencia epigráfica. Los dibujos próximos a las bendiciones de Kuntillet Ajrud se analizan por superficie, trazo y posición. La identificación de una figura depende de su relación con el texto y de sus paralelos. [149, 150, 151]
+
 ## Fuentes
 
 - The Metropolitan Museum of Art. [The Art of South and Southeast Asia: A Resource for Educators](https://resources.metmuseum.org/resources/metpublications/pdf/The_Art_of_South_and_Southeast_Asia_A_Resource_for_Educators.pdf). Apartados de iconografía budista.
@@ -694,3 +701,6 @@ Los diagramas estudiados en [[judaismo/historia/mistica|Mística judía]] presen
 146. [Levítico 23, calendario de las convocaciones](https://www.sefaria.org/Leviticus.23).
 147. [Ashmolean Museum, tetradracma de Judea de la revuelta de Bar Kojba](https://ashmolean.web.ox.ac.uk/tetradrachm-judaea).
 148. [Universidad de Haifa, proyecto Ilanot](https://ilanot.haifa.ac.il/).
+149. [Inscripción de Kuntillet Ajrud, Posen Library](https://www.posenlibrary.com/entry/prayer-kuntillet-ajrud).
+150. [Ancient Hebrew Inscriptions, Cambridge University Press](https://www.cambridge.org/core/elements/ancient-hebrew-inscriptions/26E0DECA312B046780697E72296BF572).
+151. [Ze’ev Meshel, Israel Carmi y Dror Segal, datación radiocarbónica de Kuntillet Ajrud](https://www.cambridge.org/core/services/aop-cambridge-core/content/view/67D6C439F8EA388F26851D02C7C84E51/S0033822200030654a.pdf/14c_dating_of_an_israelite_biblical_site_at_kuntillet_ajrud_horvat_teman.pdf).

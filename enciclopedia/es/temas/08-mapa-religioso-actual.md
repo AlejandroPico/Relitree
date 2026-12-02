@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 3656
+palabras: 3712
 fuentes:
   - "https://www.pewresearch.org/religion/2025/06/09/how-the-global-religious-landscape-changed-from-2010-to-2020/"
   - "https://www.pewresearch.org/religion/feature/religious-composition-by-country-2010-2020/"
@@ -195,6 +195,10 @@ fuentes:
   - "https://www.jewishdatabank.org/databank/search-results/study/1399"
   - "https://www.jpr.org.uk/countries"
   - "https://www.pewresearch.org/religion/2021/05/11/the-size-of-the-u-s-jewish-population/"
+  - "https://www.cambridge.org/core/books/abs/cambridge-history-of-religions-in-the-ancient-world/israelite-and-judean-religions/2F2D491D1F54246BA5B130276A575D59"
+  - "https://www.posenlibrary.com/entry/prayer-kuntillet-ajrud"
+  - "https://elephantine.smb.museum/texts/view.php?t=100282"
+  - "https://www.cambridge.org/core/elements/ancient-hebrew-inscriptions/26E0DECA312B046780697E72296BF572"
 ---
 
 # Mapa religioso actual: demografía y tendencias
@@ -571,6 +575,10 @@ La [[judaismo/historia/sefarad|diáspora sefardí]] se documenta mediante trayec
 
 La estimación de población judía nuclear de Sergio DellaPergola al 1 de enero de 2024 fue de 15.736.800 personas en el mundo. [[judaismo/historia/judaismo-hoy|El judaísmo hoy]] explica el alcance de esta definición y cómo varían los recuentos nacionales según la población cubierta y la pregunta de afiliación. [174, 175, 176]
 
+## La presencia histórica de YHWH por lugares y periodos
+
+El [[yahvismo|yahvismo israelita]] se estudia mediante testimonios de los reinos de Israel y Judá, inscripciones del Sinaí y documentos de Elefantina del periodo persa. La localización del documento y el área que menciona pueden ser distintas, como sucede con la invocación a YHWH de Samaria en Kuntillet Ajrud. Estas fuentes documentan presencia histórica en lugares fechados. [177, 178, 179, 180]
+
 ## Fuentes
 
 - Conrad Hackett y colaboradores. [How the Global Religious Landscape Changed From 2010 to 2020](https://www.pewresearch.org/religion/2025/06/09/how-the-global-religious-landscape-changed-from-2010-to-2020/). Pew Research Center, 2025.
@@ -765,3 +773,7 @@ La estimación de población judía nuclear de Sergio DellaPergola al 1 de enero
 174. [Sergio DellaPergola, World Jewish Population 2024, tabla y metodología](https://www.jewishdatabank.org/databank/search-results/study/1399).
 175. [Institute for Jewish Policy Research, perfiles nacionales y metodología](https://www.jpr.org.uk/countries).
 176. [Pew Research Center, estimaciones para Estados Unidos](https://www.pewresearch.org/religion/2021/05/11/the-size-of-the-u-s-jewish-population/).
+177. [Israelite and Judean Religions, Cambridge History of Religions in the Ancient World](https://www.cambridge.org/core/books/abs/cambridge-history-of-religions-in-the-ancient-world/israelite-and-judean-religions/2F2D491D1F54246BA5B130276A575D59).
+178. [Inscripción de Kuntillet Ajrud, Posen Library](https://www.posenlibrary.com/entry/prayer-kuntillet-ajrud).
+179. [Staatliche Museen zu Berlin, petición aramea sobre los daños del templo de Yaho en Elefantina](https://elephantine.smb.museum/texts/view.php?t=100282).
+180. [Ancient Hebrew Inscriptions, Cambridge University Press](https://www.cambridge.org/core/elements/ancient-hebrew-inscriptions/26E0DECA312B046780697E72296BF572).

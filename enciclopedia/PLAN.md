@@ -462,18 +462,20 @@ Estado editorial. Completos 12 de 12 artículos en las entregas 11.0–11.6. La 
 
 ## Fase E25 · Judaísmo · tradiciones (1/2)
 
-- Yahvismo israelita (`yahvismo`)
-- [x] [Judaísmo del Segundo Templo](es/religiones/judaismo.md). 11.148 palabras de cuerpo y 16 figuras acreditadas. Adelantado a la versión 1.7.92 como artículo principal de la rama Judaísmo.
-- Judaísmo helenístico (`judaismo-helenistico`)
-- Esenios (`esenios`)
-- Fariseos (`fariseos`)
-- Judaísmo rabínico (`rabinico`)
-- Caraísmo (`caraismo`)
-- Cábala (`cabala`)
-- Sabateísmo (`sabateismo`)
-- Jasidismo (`jasidismo`)
-- Jabad-Lubavitch (`jabad`)
-- Haskalá (`haskala`)
+**Estado.** Publicada 25.1 en la versión 1.7.95. Dos de doce fichas completas.
+
+- [x] 25.1 · [Yahvismo israelita](es/religiones/yahvismo.md). 10.146 palabras de cuerpo y 13 figuras acreditadas.
+- [x] 25.1 · [Judaísmo del Segundo Templo](es/religiones/judaismo.md). 11.201 palabras de cuerpo y 16 figuras acreditadas. Adelantado a la versión 1.7.92 como artículo principal de la rama Judaísmo.
+- [ ] 25.2 · Judaísmo helenístico (`judaismo-helenistico`)
+- [ ] 25.2 · Esenios (`esenios`)
+- [ ] 25.3 · Fariseos (`fariseos`)
+- [ ] 25.3 · Judaísmo rabínico (`rabinico`)
+- [ ] 25.4 · Caraísmo (`caraismo`)
+- [ ] 25.4 · Cábala (`cabala`)
+- [ ] 25.5 · Sabateísmo (`sabateismo`)
+- [ ] 25.5 · Jasidismo (`jasidismo`)
+- [ ] 25.6 · Jabad-Lubavitch (`jabad`)
+- [ ] 25.6 · Haskalá (`haskala`)
 
 ## Fase E26 · Judaísmo · tradiciones (2/2)
 

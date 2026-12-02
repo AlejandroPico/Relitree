@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 4005
+palabras: 4052
 fuentes:
   - "https://ich.unesco.org/en/RL/vedic-chanting-00062"
   - "https://suttacentral.net/about"
@@ -197,6 +197,8 @@ fuentes:
   - "https://archive.org/details/biblia-de-ferrara_202307"
   - "https://www.cambridge.org/core/journals/ajs-review/article/r-joseph-angelet-and-the-doctrine-of-seven-cosmic-cycles-between-the-zohar-and-nahmanidess-kabbalah/AE3B27A58C4329F68CD1BEBB34090A14"
   - "https://www.nli.org.il/en/discover/judaism/jewish-bookshelf/zohar"
+  - "https://www.imj.org.il/en/exhibitions/hear-o-israel-magic-shema"
+  - "https://www.journals.uchicago.edu/doi/abs/10.2307/4150106"
 ---
 
 # Textos sagrados del mundo comparados
@@ -599,6 +601,10 @@ Los estudios sobre [[judaismo/historia/islam-medieval|el islam medieval]] permit
 
 La [[judaismo/historia/mistica|mística judía]] se transmite en colecciones de manuscritos, ediciones impresas y comentarios. Los núcleos del Zóhar se difundieron en la Castilla medieval y recibieron ediciones impresas en el siglo XVI. Esta secuencia sitúa la datación de los materiales y su recepción en épocas distintas. [179, 180]
 
+## La bendición de Ketef Hinnom y el libro de Números
+
+Las piezas de plata de Ketef Hinnom presentan una fórmula afín a la bendición de Números 6. El [[yahvismo|estudio del yahvismo israelita]] sitúa el hallazgo en su contexto funerario y distingue la fecha de la fórmula de la datación de cada etapa de redacción de la Torá. [181, 182]
+
 ## Fuentes
 
 - UNESCO. [Tradition of Vedic chanting](https://ich.unesco.org/en/RL/vedic-chanting-00062).
@@ -795,3 +801,5 @@ La [[judaismo/historia/mistica|mística judía]] se transmite en colecciones de 
 178. [Internet Archive, edición digital de la Biblia de Ferrara](https://archive.org/details/biblia-de-ferrara_202307).
 179. [AJS Review, entre el Zóhar y la Cábala de Najmánides](https://www.cambridge.org/core/journals/ajs-review/article/r-joseph-angelet-and-the-doctrine-of-seven-cosmic-cycles-between-the-zohar-and-nahmanidess-kabbalah/AE3B27A58C4329F68CD1BEBB34090A14).
 180. [Biblioteca Nacional de Israel, el Zóhar](https://www.nli.org.il/en/discover/judaism/jewish-bookshelf/zohar).
+181. [Museo de Israel, exposición sobre la protección escrita y los amuletos de Ketef Hinnom](https://www.imj.org.il/en/exhibitions/hear-o-israel-magic-shema).
+182. [Gabriel Barkay y colaboradores, The Amulets from Ketef Hinnom: A New Edition and Evaluation](https://www.journals.uchicago.edu/doi/abs/10.2307/4150106).

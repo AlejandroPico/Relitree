@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 3799
+palabras: 3849
 fuentes:
   - "https://github.com/AlejandroPico/Relitree/blob/main/agentes.md"
   - "https://plato.stanford.edu/entries/concept-religion/"
@@ -202,6 +202,9 @@ fuentes:
   - "https://ilanot.haifa.ac.il/"
   - "https://encyclopedia.ushmm.org/content/es/article/introduction-to-the-holocaust"
   - "https://www.un.org/unispal/history/"
+  - "https://www.cambridge.org/core/books/abs/cambridge-history-of-religions-in-the-ancient-world/israelite-and-judean-religions/2F2D491D1F54246BA5B130276A575D59"
+  - "https://elephantine.smb.museum/texts/view.php?t=100282"
+  - "https://www.cambridge.org/core/elements/ancient-hebrew-inscriptions/26E0DECA312B046780697E72296BF572"
 ---
 
 # Glosario general
@@ -700,6 +703,10 @@ Yehud designa la provincia de Judá en época persa. Péser se usa para escritos
 
 [[judaismo/historia/askenaz|Askenaz]] designó en el uso judío medieval tierras de ámbito germánico y dio nombre a una tradición de la diáspora. Las [[judaismo/historia/mistica|sefirot]] se entienden en distintas escuelas cabalísticas como atributos o manifestaciones de lo divino. [[judaismo/historia/holocausto|Shoá]], del hebreo, designa el genocidio de los judíos de Europa. [[judaismo/historia/sionismo-israel|Nakba]], del árabe, designa la catástrofe palestina asociada al desplazamiento y la pérdida de hogares y localidades en torno a la guerra de 1948. [174, 175, 176, 177, 178]
 
+## Yahvismo y usos del nombre divino
+
+El término [[yahvismo|yahvismo]] agrupa testimonios del culto a YHWH en Israel y Judá y sus continuidades. Tetragrámaton designa las cuatro letras hebreas del nombre. Las formas de cobertura geográfica, la escritura del nombre y sus convenciones litúrgicas se estudian en el soporte y la fecha que corresponde a cada testimonio. [179, 180, 181]
+
 ## Fuentes
 
 - Relitree. [Guía para agentes y colaboradores](https://github.com/AlejandroPico/Relitree/blob/main/agentes.md).
@@ -901,3 +908,6 @@ Yehud designa la provincia de Judá en época persa. Péser se usa para escritos
 176. [Universidad de Haifa, proyecto Ilanot](https://ilanot.haifa.ac.il/).
 177. [USHMM, introducción en español](https://encyclopedia.ushmm.org/content/es/article/introduction-to-the-holocaust).
 178. [Naciones Unidas, historia de la cuestión de Palestina](https://www.un.org/unispal/history/).
+179. [Israelite and Judean Religions, Cambridge History of Religions in the Ancient World](https://www.cambridge.org/core/books/abs/cambridge-history-of-religions-in-the-ancient-world/israelite-and-judean-religions/2F2D491D1F54246BA5B130276A575D59).
+180. [Staatliche Museen zu Berlin, petición aramea sobre los daños del templo de Yaho en Elefantina](https://elephantine.smb.museum/texts/view.php?t=100282).
+181. [Ancient Hebrew Inscriptions, Cambridge University Press](https://www.cambridge.org/core/elements/ancient-hebrew-inscriptions/26E0DECA312B046780697E72296BF572).
