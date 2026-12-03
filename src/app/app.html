@@ -1,7 +1,8 @@
 @if (!datos.listo()) {
   <div class="cargando">{{ datos.error() ?? '…' }}</div>
 } @else {
-  @if (estado.esLienzo()) { <app-lienzo/> }
+  @if (estado.esCono()) { <app-cono/> }
+  @else if (estado.esLienzo()) { <app-lienzo/> }
   @else { <app-explorador/> }
 
   <header class="barra" [class.barra-explorador]="!estado.esLienzo()">
@@ -28,11 +29,14 @@
     @case ('filtros') {
       <div class="flotante filtros">
         @if (estado.admiteExtintas()) { <h4>{{ i18n.t('capas') }}</h4> }
-        @if (estado.porTerritorios()) {
-          <label><input type="checkbox" [checked]="estado.capaSinTerritorios()" (change)="estado.capaSinTerritorios.set($any($event.target).checked)"/>{{ i18n.t('arbolSinTerritorios') }}</label>
+        @if (estado.admiteArbolSinTerritorios()) {
+          <label><input type="checkbox" [checked]="estado.arbolSinTerritorios()" (change)="estado.mostrarArbolSinTerritorios($any($event.target).checked)"/>{{ i18n.t('arbolSinTerritorios') }}</label>
         }
         @if (estado.admiteInfluencias()) {
           <label><input type="checkbox" [checked]="estado.capaInfluencias()" (change)="estado.mostrarInfluencias($any($event.target).checked)"/>{{ i18n.t('influencias') }}</label>
+        }
+        @if (estado.admiteFuentesCono()) {
+          <label><input type="checkbox" [checked]="estado.capaFuentesCono()" (change)="estado.mostrarFuentesCono($any($event.target).checked)"/>{{ i18n.t('fuentesCono') }}</label>
         }
         @if (estado.admiteExtintas()) {
           <label><input type="checkbox" [checked]="estado.capaExtintas()" (change)="estado.capaExtintas.set($any($event.target).checked)"/>{{ i18n.t('extintas') }}</label>
@@ -103,7 +107,7 @@
     @case ('herramientas') {
       <div class="flotante acerca">
         <h4>{{ i18n.t('herramientas') }}</h4>
-        @if (estado.esLienzo()) {
+        @if (estado.esLienzo() && !estado.esCono()) {
           <a (click)="exportar()"><svg viewBox="0 0 24 24"><path [attr.d]="ui['descargar']"/></svg>{{ i18n.t('exportar') }}</a>
         }
         <a [href]="editorWeb" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path [attr.d]="ui['enlace']"/></svg>{{ i18n.t('editor') }}</a>

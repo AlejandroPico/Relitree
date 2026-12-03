@@ -17,6 +17,7 @@ export const UI: Record<string, string> = {
   enlace: 'M14 5h5v5M19 5l-8 8M17 14v5H5V7h5',
   radial: 'M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18ZM12 7.5a4.5 4.5 0 1 0 0 9 4.5 4.5 0 0 0 0-9ZM12 3v4.5M19.8 16.5l-3.9-2.25M4.2 16.5l3.9-2.25',
   columnas: 'M5 4v16M10 9v11M14.5 4v16M19 12v8M5 9h5M14.5 12H19',
+  cono: 'M20 6c0 1.65-3.58 3-8 3S4 7.65 4 6s3.58-3 8-3 8 1.35 8 3ZM4 6l8 15 8-15M7.5 12.5c2.8 1.4 6.2 1.4 9 0',
   visualizaciones: 'M2 12s3.5-6.5 10-6.5S22 12 22 12s-3.5 6.5-10 6.5S2 12 2 12ZM12 9a3 3 0 1 0 0 6 3 3 0 0 0 0-6Z',
   cronologia: 'M3 5h12M6 10h14M3 15h8M10 20h11M3 3v4M6 8v4M3 13v4M10 18v4',
   familias: 'M4 4h5v4H4ZM15 3h5v4h-5ZM15 10h5v4h-5ZM15 17h5v4h-5ZM9 6h3v13h3M12 12h3M12 5h3',

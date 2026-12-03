@@ -8,6 +8,7 @@ import { CSS_LIENZO, Lienzo } from './lienzo';
 import { Enciclopedia } from './enciclopedia';
 import { VISTAS, Visualizacion } from './vistas';
 import { Explorador } from './explorador';
+import { Cono } from './cono';
 
 type Tema = 'dia' | 'tarde' | 'noche' | 'auto';
 type Panel = 'buscar' | 'filtros' | 'leyenda' | 'tema' | 'acerca' | 'herramientas' | 'visualizaciones' | null;
@@ -17,7 +18,7 @@ const PORTFOLIO = 'https://alejandropico.github.io/Portfolio/';
 @Component({
   selector: 'app-root',
   changeDetection: ChangeDetectionStrategy.OnPush,
-  imports: [Lienzo, Enciclopedia, Explorador, NgTemplateOutlet],
+  imports: [Lienzo, Enciclopedia, Explorador, Cono, NgTemplateOutlet],
   templateUrl: './app.html',
 })
 export class App {

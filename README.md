@@ -1,6 +1,8 @@
 # Relitree
 
-**Versión 1.8.10**
+**Versión 1.8.11**
+
+La visualización **Cono 3D** distribuye los once territorios en sectores de un cono invertido. El tiempo asciende desde la base hasta el borde superior. Arrastra para girar o inclinar y usa la rueda o un pellizco para acercarte. La capa **Árbol sin territorios** reorganiza las ramas por parentesco dentro de la misma vista.
 
 La vista Por territorios incluye la capa **Árbol sin territorios**. Al activarla, la escala vertical de años se conserva y las ramas se redistribuyen a partir de sus orígenes principales. El panel de capas muestra los controles que afectan a la visualización activa.
 

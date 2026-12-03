@@ -59,7 +59,11 @@ export class Estado {
   readonly visualizacion = signal<Visualizacion>('columnas');
   readonly porTerritorios = computed(() => this.visualizacion() === 'columnas');
   readonly radial = computed(() => this.visualizacion() === 'radial');
-  readonly esLienzo = computed(() => this.porTerritorios() || this.radial());
+  readonly esCono = computed(() => this.visualizacion() === 'cono');
+  readonly esLienzo = computed(() => this.porTerritorios() || this.radial() || this.esCono());
+  readonly admiteArbolSinTerritorios = computed(() => this.porTerritorios() || this.esCono());
+  readonly admiteFuentesCono = computed(() => this.esCono() &&
+    this.datos.relaciones.some(r => !r.principal && r.clase !== 'influencia'));
   readonly admiteInfluencias = computed(() => VISTAS_CON_INFLUENCIAS.has(this.visualizacion()));
   readonly admiteExtintas = computed(() => this.visualizacion() !== 'demografia');
 
@@ -70,8 +74,11 @@ export class Estado {
   readonly capaExtintas = signal(true);
   readonly capaRejilla = signal(true);
   readonly capaPuentes = signal(true);
-  readonly capaSinTerritorios = signal(false);
-  readonly arbolSinTerritorios = computed(() => this.porTerritorios() && this.capaSinTerritorios());
+  readonly capaFuentesCono = signal(true);
+  private readonly capaSinTerritorios = signal(false);
+  private readonly capaConoSinTerritorios = signal(false);
+  readonly arbolSinTerritorios = computed(() =>
+    this.esCono() ? this.capaConoSinTerritorios() : this.porTerritorios() && this.capaSinTerritorios());
   private readonly pasoVertical = computed(() => 48 / this.vista().k);
   readonly marcasTiempo = computed(() => this.datos.marcasUniformes(this.pasoVertical()));
   readonly vidasCompletas = signal(false);
@@ -102,15 +109,19 @@ export class Estado {
       actual = p?.origen;
       if (actual) s.add(actual);
     }
+    const fuentes = !this.esCono() || this.capaFuentesCono();
     const cola = [id];
     while (cola.length) {
       const x = cola.pop()!;
       for (const r of this.datos.relaciones)
-        if (r.origen === x && r.clase !== 'influencia' && !s.has(r.destino)) { s.add(r.destino); cola.push(r.destino); }
+        if (r.origen === x && r.clase !== 'influencia' && (r.principal || fuentes) && !s.has(r.destino)) {
+          s.add(r.destino);
+          cola.push(r.destino);
+        }
     }
     const influencias = this.capaInfluencias();
     for (const r of this.datos.relaciones) {
-      if (!influencias && r.clase === 'influencia') continue;
+      if (r.clase === 'influencia' ? !influencias : !r.principal && !fuentes) continue;
       if (r.origen === id) s.add(r.destino);
       if (r.destino === id) s.add(r.origen);
     }
@@ -170,6 +181,14 @@ export class Estado {
     if (id && volar) this.irA.set({ id, n: Date.now() });
   }
   elegirRelacion(r: Relacion): void { this.seleccion.set(null); this.relacion.set(r); }
+  mostrarArbolSinTerritorios(activo: boolean): void {
+    (this.esCono() ? this.capaConoSinTerritorios : this.capaSinTerritorios).set(activo);
+  }
+  mostrarFuentesCono(activas: boolean): void {
+    this.capaFuentesCono.set(activas);
+    const relacion = this.relacion();
+    if (!activas && relacion && !relacion.principal && relacion.clase !== 'influencia') this.relacion.set(null);
+  }
   mostrarInfluencias(activas: boolean): void {
     this.capaInfluencias.set(activas);
     if (!activas && this.relacion()?.clase === 'influencia') this.relacion.set(null);
