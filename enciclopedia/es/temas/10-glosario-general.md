@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 4255
+palabras: 4297
 fuentes:
   - "https://github.com/AlejandroPico/Relitree/blob/main/agentes.md"
   - "https://plato.stanford.edu/entries/concept-religion/"
@@ -239,6 +239,10 @@ fuentes:
   - "https://www.metmuseum.org/essays/the-gods-and-goddesses-of-canaan"
   - "https://www.cambridge.org/core/books/abs/handbook-of-ancient-religions/religion-in-ancient-ugarit/D748DF7F68F44FDE8B34BAED0A2DB597"
   - "https://www.sbl-site.org/wp-content/uploads/2024/11/Pardee.pdf"
+  - "https://academic.oup.com/edited-volume/33430/chapter-abstract/290594649"
+  - "https://collections.louvre.fr/ark%3A/53355/cl010148046"
+  - "https://collections.louvre.fr/ark%3A/53355/cl010148232"
+  - "https://www.cambridge.org/core/journals/antiquity/article/abs/cemetery-or-sacrifice-infant-burials-at-the-carthage-tophet/DAC7C386CD20F5C280C9DB41E5184A2E"
 ---
 
 # Glosario general
@@ -781,6 +785,10 @@ Masortí designa una red vinculada al [[judaismo-conservador|judaísmo conservad
 
 **Garizim.** Monte elegido según la tradición [[samaritanismo|samaritana]]. **Athirat.** Figura divina de los repertorios ugaríticos. **Baal.** Título semítico noroccidental de señorío que, según el contexto, designa a la divinidad de la tormenta en los repertorios de la [[cananea|religión cananea]]. [212, 213, 214, 215]
 
+## Melqart, Tanit y tofet
+
+**Melqart.** Divinidad ligada a Tiro en la [[fenicia|religión fenicia]], asociada a Heracles en diversas fuentes. **Tanit.** Divinidad documentada en las estelas de la [[punica|religión púnica]]. **Tofet.** Denominación moderna de recintos arqueológicos con urnas y monumentos votivos en varios asentamientos del Mediterráneo occidental. [216, 217, 218, 219]
+
 ## Fuentes
 
 - Relitree. [Guía para agentes y colaboradores](https://github.com/AlejandroPico/Relitree/blob/main/agentes.md).
@@ -1019,3 +1027,7 @@ Masortí designa una red vinculada al [[judaismo-conservador|judaísmo conservad
 213. [Metropolitan Museum of Art, The Gods and Goddesses of Canaan](https://www.metmuseum.org/essays/the-gods-and-goddesses-of-canaan).
 214. [Mark S. Smith, Religion in Ancient Ugarit](https://www.cambridge.org/core/books/abs/handbook-of-ancient-religions/religion-in-ancient-ugarit/D748DF7F68F44FDE8B34BAED0A2DB597).
 215. [Dennis Pardee, Ritual and Cult at Ugarit](https://www.sbl-site.org/wp-content/uploads/2024/11/Pardee.pdf).
+216. [Heracles and Melqart, Oxford Handbook of Heracles](https://academic.oup.com/edited-volume/33430/chapter-abstract/290594649).
+217. [Musée du Louvre, estela con dedicación a Tanit y Baal Hammon](https://collections.louvre.fr/ark%3A/53355/cl010148046).
+218. [Musée du Louvre, estela con signo de Tanit y mano](https://collections.louvre.fr/ark%3A/53355/cl010148232).
+219. [Cemetery or sacrifice? Phoenician bones of contention](https://www.cambridge.org/core/journals/antiquity/article/abs/cemetery-or-sacrifice-infant-burials-at-the-carthage-tophet/DAC7C386CD20F5C280C9DB41E5184A2E).

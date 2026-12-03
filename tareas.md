@@ -4,6 +4,10 @@ El registro de entregas recoge el trabajo incorporado. Las fases pendientes deta
 
 ## Registro de entregas
 
+- [x] Relitree 1.8.8. Publicada 26.6. Fichas enlazadas desde Judaísmo y seis temas de E01 actualizados.
+  - [Religión fenicia](enciclopedia/es/religiones/fenicia.md). 10.056 palabras de cuerpo y 11 figuras acreditadas.
+  - [Religión púnica](enciclopedia/es/religiones/punica.md). 10.133 palabras de cuerpo y 11 figuras acreditadas.
+
 - [x] Relitree 1.8.7. Publicada 26.5. Fichas enlazadas desde Judaísmo y seis temas de E01 actualizados.
   - [Samaritanismo](enciclopedia/es/religiones/samaritanismo.md). 10.009 palabras de cuerpo y 11 figuras acreditadas.
   - [Religión cananea](enciclopedia/es/religiones/cananea.md). 10.062 palabras de cuerpo y 11 figuras acreditadas.

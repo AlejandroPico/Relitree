@@ -1,6 +1,8 @@
 # Relitree
 
-**Versión 1.8.7**
+**Versión 1.8.8**
+
+Entrega 26.6. Publicadas las fichas de [Religión fenicia](enciclopedia/es/religiones/fenicia.md) y [Religión púnica](enciclopedia/es/religiones/punica.md).
 
 Entrega 26.5. Publicadas las fichas de [Samaritanismo](enciclopedia/es/religiones/samaritanismo.md) y [Religión cananea](enciclopedia/es/religiones/cananea.md).
 

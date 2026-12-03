@@ -452,6 +452,11 @@ def _():
     return P("M18 45L37 22L48 34L56 25L81 45M51 54Q36 47 20 52V76Q36 71 51 82Q66 71 82 76V52Q66 47 51 54ZM51 54V82M27 58Q37 57 43 62M27 65Q37 64 43 69M59 62Q65 57 75 58M59 69Q65 64 75 65")
 
 
+@motivo("moneda_clava_melqart", "Moneda con la clava de Melqart, inspirada en la plata de Tiro")
+def _():
+    return P("M84 50A34 34 0 1 1 16 50A34 34 0 0 1 84 50ZM35 66L56 34Q61 24 68 29Q76 34 68 42L44 72Q40 77 36 73Q32 70 35 66ZM54 39L62 44M59 33L67 37")
+
+
 @motivo("libro_luz", "libro abierto y luz de la razón")
 def _():
     return P("M50 40C40 34 26 34 16 38V78C26 74 40 74 50 80C60 74 74 74 84 78V38C74 34 60 34 50 40Z") + P("M50 40V80") + P("M50 30V12M40 20L44 26M60 20L56 26", 'stroke-width="3.5"')
@@ -1294,6 +1299,7 @@ def _():
 
 
 ASIGNACION = {
+    "fenicia": "moneda_clava_melqart",
     "beta-israel": "orit_altura_beta_israel",
     "judaismo-ortodoxo": "tora_libro_ortodoxia_moderna",
     "saduceos": "incienso_segundo_templo",

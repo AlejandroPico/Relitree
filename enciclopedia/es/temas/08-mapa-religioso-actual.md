@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 4127
+palabras: 4164
 fuentes:
   - "https://www.pewresearch.org/religion/2025/06/09/how-the-global-religious-landscape-changed-from-2010-to-2020/"
   - "https://www.pewresearch.org/religion/feature/religious-composition-by-country-2010-2020/"
@@ -230,6 +230,10 @@ fuentes:
   - "https://www.israelite-samaritans.com/about-israelite-samaritans/population-survey/"
   - "https://archeologie.culture.gouv.fr/proche-orient/en/ugarit-ras-shamra"
   - "https://www.southern.edu/administration/archaeology/lachish/docs/articles/Itamar_Weissbein_Yosef_Garfinkel_Michael.pdf"
+  - "https://whc.unesco.org/en/list/295/"
+  - "https://whc.unesco.org/en/list/299"
+  - "https://whc.unesco.org/en/list/37"
+  - "https://whc.unesco.org/en/list/417"
 ---
 
 # Mapa religioso actual: demografía y tendencias
@@ -650,6 +654,10 @@ Los directorios y archivos del [[mandeismo|mandeísmo]] documentan comunidades d
 
 La comunidad [[samaritanismo|samaritana]] se organiza hoy en torno al monte Garizim y Holón. El instituto comunitario publica recuentos fechados. La localización histórica de los cultos de [[cananea|Canaán]] se puede consultar por separado en los planos y excavaciones de cada ciudad. [208, 209, 210, 211]
 
+## Los lugares de culto fenicios y púnicos en el mapa
+
+Las excavaciones y colecciones permiten visitar testimonios de la antigua [[fenicia|religión fenicia]] en el Levante, y de la [[punica|religión púnica]] en Cartago, Ibiza y otras zonas del Mediterráneo. La ficha de cada lugar indica las épocas correspondientes. [212, 213, 214, 215]
+
 ## Fuentes
 
 - Conrad Hackett y colaboradores. [How the Global Religious Landscape Changed From 2010 to 2020](https://www.pewresearch.org/religion/2025/06/09/how-the-global-religious-landscape-changed-from-2010-to-2020/). Pew Research Center, 2025.
@@ -879,3 +887,7 @@ La comunidad [[samaritanismo|samaritana]] se organiza hoy en torno al monte Gari
 209. [Israelite Samaritan Information Institute, recuento de población](https://www.israelite-samaritans.com/about-israelite-samaritans/population-survey/).
 210. [Ministère de la Culture, Ugarit–Ras Shamra](https://archeologie.culture.gouv.fr/proche-orient/en/ugarit-ras-shamra).
 211. [Itamar Weissbein y colaboradores, The Level VI North-East Temple at Tel Lachish](https://www.southern.edu/administration/archaeology/lachish/docs/articles/Itamar_Weissbein_Yosef_Garfinkel_Michael.pdf).
+212. [UNESCO, Byblos](https://whc.unesco.org/en/list/295/).
+213. [UNESCO, Tiro](https://whc.unesco.org/en/list/299).
+214. [UNESCO, sitio arqueológico de Cartago](https://whc.unesco.org/en/list/37).
+215. [UNESCO, Ibiza, biodiversidad y cultura](https://whc.unesco.org/en/list/417).

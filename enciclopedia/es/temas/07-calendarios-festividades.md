@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 3914
+palabras: 3948
 fuentes:
   - "https://aa.usno.navy.mil/faq/calendars"
   - "https://digitallibrary.un.org/record/4085431/files/A_AC.172_2025_L.2-EN.pdf"
@@ -209,6 +209,9 @@ fuentes:
   - "https://www.israelite-samaritans.com/religion/passover/"
   - "https://www.israelite-samaritans.com/religion/sukkah/"
   - "https://www.sbl-site.org/wp-content/uploads/2024/11/Pardee.pdf"
+  - "https://www.cambridge.org/core/books/abs/names-of-the-gods-in-ancient-mediterranean-religions/travelling-portrait/59D7B6AE8A28410522D8D8F7D132961A"
+  - "https://doi.org/10.1017/CHO9781139600507.012"
+  - "https://deaps.osu.edu/text_objects/12724"
 ---
 
 # Calendarios y festividades del mundo
@@ -627,6 +630,10 @@ El [[mandeismo|mandeísmo]] celebra Parwanaya con actos de agua y reuniones comu
 
 El [[samaritanismo|Samaritanismo]] articula el calendario con lecturas y peregrinaciones al monte Garizim. Los documentos de Ugarit que se examinan en la ficha de [[cananea|religión cananea]] permiten seguir el orden de fechas, ofrendas y destinatarios en ceremonias antiguas. [191, 192, 193, 194]
 
+## Fiestas de culto y administración de las ofrendas
+
+Los cultos de la [[fenicia|religión fenicia]] se investigan en testimonios locales y relatos antiguos sobre santuarios y fiestas. En la [[punica|religión púnica]], las inscripciones sobre ofrendas conservan datos de la organización de los actos. [195, 196, 197]
+
 ## Fuentes
 
 - U.S. Naval Observatory. [Introduction to Calendars](https://aa.usno.navy.mil/faq/calendars).
@@ -835,3 +842,6 @@ El [[samaritanismo|Samaritanismo]] articula el calendario con lecturas y peregri
 192. [Israelite Samaritan Information Institute, Pascua](https://www.israelite-samaritans.com/religion/passover/).
 193. [Israelite Samaritan Information Institute, Sucot](https://www.israelite-samaritans.com/religion/sukkah/).
 194. [Dennis Pardee, Ritual and Cult at Ugarit](https://www.sbl-site.org/wp-content/uploads/2024/11/Pardee.pdf).
+195. [A Travelling Portrait, Names of the Gods in Ancient Mediterranean Religions](https://www.cambridge.org/core/books/abs/names-of-the-gods-in-ancient-mediterranean-religions/travelling-portrait/59D7B6AE8A28410522D8D8F7D132961A).
+196. [Phoenician-Punic Religion, Cambridge History of Religions in the Ancient World](https://doi.org/10.1017/CHO9781139600507.012).
+197. [Universidad Estatal de Ohio, la inscripción de la Tarifa de Marsella](https://deaps.osu.edu/text_objects/12724).

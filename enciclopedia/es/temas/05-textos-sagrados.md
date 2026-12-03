@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 4439
+palabras: 4466
 fuentes:
   - "https://ich.unesco.org/en/RL/vedic-chanting-00062"
   - "https://suttacentral.net/about"
@@ -233,6 +233,10 @@ fuentes:
   - "https://academic.oup.com/edited-volume/61539/chapter-abstract/537125938"
   - "https://www.cambridge.org/core/books/abs/handbook-of-ancient-religions/religion-in-ancient-ugarit/D748DF7F68F44FDE8B34BAED0A2DB597"
   - "https://www.sbl-site.org/wp-content/uploads/2024/11/Pardee.pdf"
+  - "https://collections.louvre.fr/ark%3A/53355/cl010120347"
+  - "https://www.museoetru.it/works/lamine-doro-da-pyrgi"
+  - "https://collections.louvre.fr/ark%3A/53355/cl010148046"
+  - "https://deaps.osu.edu/text_objects/12724"
 ---
 
 # Textos sagrados del mundo comparados
@@ -679,6 +683,10 @@ El [[mandeismo|mandeísmo]] transmite el Ginza Rba, el Libro mandeo de Juan y el
 
 El [[samaritanismo|Samaritanismo]] transmite su Pentateuco en rollos y otras formas manuscritas. Las variantes sobre Garizim se pueden cotejar con otras transmisiones del texto. Para la [[cananea|religión cananea]], Ugarit conserva poemas y documentos rituales en tablillas, junto a archivos administrativos. [213, 214, 215, 216]
 
+## Textos de dedicación en fenicio y púnico
+
+La [[fenicia|religión fenicia]] se estudia con inscripciones regias, dedicatorias y versiones bilingües. La [[punica|religión púnica]] incorpora estelas de Cartago y documentos normativos como la Tarifa de Marsella. [217, 218, 219, 220]
+
 ## Fuentes
 
 - UNESCO. [Tradition of Vedic chanting](https://ich.unesco.org/en/RL/vedic-chanting-00062).
@@ -911,3 +919,7 @@ El [[samaritanismo|Samaritanismo]] transmite su Pentateuco en rollos y otras for
 214. [The Samaritan Pentateuch and Its Value for Textual Criticism of the Hebrew Bible](https://academic.oup.com/edited-volume/61539/chapter-abstract/537125938).
 215. [Mark S. Smith, Religion in Ancient Ugarit](https://www.cambridge.org/core/books/abs/handbook-of-ancient-religions/religion-in-ancient-ugarit/D748DF7F68F44FDE8B34BAED0A2DB597).
 216. [Dennis Pardee, Ritual and Cult at Ugarit](https://www.sbl-site.org/wp-content/uploads/2024/11/Pardee.pdf).
+217. [Musée du Louvre, estela de Yehawmilk](https://collections.louvre.fr/ark%3A/53355/cl010120347).
+218. [Museo Nazionale Etrusco di Villa Giulia, láminas de oro de Pyrgi](https://www.museoetru.it/works/lamine-doro-da-pyrgi).
+219. [Musée du Louvre, estela con dedicación a Tanit y Baal Hammon](https://collections.louvre.fr/ark%3A/53355/cl010148046).
+220. [Universidad Estatal de Ohio, la inscripción de la Tarifa de Marsella](https://deaps.osu.edu/text_objects/12724).

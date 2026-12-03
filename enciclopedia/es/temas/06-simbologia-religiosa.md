@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 4088
+palabras: 4123
 fuentes:
   - "https://resources.metmuseum.org/resources/metpublications/pdf/The_Art_of_South_and_Southeast_Asia_A_Resource_for_Educators.pdf"
   - "https://github.com/AlejandroPico/Relitree/blob/main/agentes.md"
@@ -203,6 +203,10 @@ fuentes:
   - "https://oyc.yale.edu/sites/default/files/canaanite-religion.pdf"
   - "https://www.religionswissenschaft.uzh.ch/dam/jcr%3A1843015d-e29c-43ff-9ca4-dbb5d9f58e8f/Uehlinger%20%282004%29%2C%20Visual%20Presentation%20Israel.pdf"
   - "https://www.mdpi.com/2077-1444/10/3/211"
+  - "https://academic.oup.com/edited-volume/33430/chapter-abstract/290594649"
+  - "https://catalogue.bnf.fr/ark:/12148/cb41794330d"
+  - "https://collections.louvre.fr/ark%3A/53355/cl010148232"
+  - "https://collections.louvre.fr/ark%3A/53355/cl010148025"
 ---
 
 # Simbología religiosa comparada
@@ -615,6 +619,10 @@ El darfash del [[mandeismo|mandeísmo]] es un estandarte cuya tela y disposició
 
 El monte Garizim es lugar elegido y centro de culto del [[samaritanismo|Samaritanismo]]. El árbol que identifica a la [[cananea|religión cananea]] en el atlas remite a motivos de las artes levantinas. La identificación de una figura vegetal con una divinidad en una pieza requiere indicios adicionales. [184, 185, 186, 187, 188]
 
+## La clava de Melqart y el signo de Tanit
+
+La moneda de Tiro documenta la clava asociada a Melqart, motivo editorial con que el atlas identifica a la [[fenicia|religión fenicia]]. En la [[punica|religión púnica]], las estelas de Cartago documentan variantes del signo de Tanit. [189, 190, 191, 192]
+
 ## Fuentes
 
 - The Metropolitan Museum of Art. [The Art of South and Southeast Asia: A Resource for Educators](https://resources.metmuseum.org/resources/metpublications/pdf/The_Art_of_South_and_Southeast_Asia_A_Resource_for_Educators.pdf). Apartados de iconografía budista.
@@ -818,3 +826,7 @@ El monte Garizim es lugar elegido y centro de culto del [[samaritanismo|Samarita
 186. [Yale University, Canaanite Religion](https://oyc.yale.edu/sites/default/files/canaanite-religion.pdf).
 187. [Christoph Uehlinger, Visual Representation of Deities in ancient Israel](https://www.religionswissenschaft.uzh.ch/dam/jcr%3A1843015d-e29c-43ff-9ca4-dbb5d9f58e8f/Uehlinger%20%282004%29%2C%20Visual%20Presentation%20Israel.pdf).
 188. [The Inscriptions of Kuntillet ’Ajrud, Religions](https://www.mdpi.com/2077-1444/10/3/211).
+189. [Heracles and Melqart, Oxford Handbook of Heracles](https://academic.oup.com/edited-volume/33430/chapter-abstract/290594649).
+190. [Bibliothèque nationale de France, reproducción de un medio siclo de Tiro de 102–101 a. e. c.](https://catalogue.bnf.fr/ark:/12148/cb41794330d).
+191. [Musée du Louvre, estela con signo de Tanit y mano](https://collections.louvre.fr/ark%3A/53355/cl010148232).
+192. [Musée du Louvre, estela votiva con signo de Tanit y soclo](https://collections.louvre.fr/ark%3A/53355/cl010148025).

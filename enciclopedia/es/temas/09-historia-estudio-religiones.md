@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 4096
+palabras: 4132
 fuentes:
   - "https://www.press.jhu.edu/books/title/1644/genealogies-religion"
   - "https://plato.stanford.edu/entries/concept-religion/"
@@ -268,6 +268,10 @@ fuentes:
   - "https://www.researchgate.net/publication/278408587_Samaritan_Self-Consciousness_in_the_First_Half_of_the_Second_Century_BCE_in_Light_of_the_Inscriptions_from_Mount_Gerizim_and_Delos"
   - "https://ajaonline.org/wp-content/uploads/2021/06/aja.125.3.hasel_.pdf"
   - "https://www.cambridge.org/core/journals/antiquity/article/abs/sceptres-of-lifesized-divine-statues-from-canaanite-lachish-and-hazor/EF4CB5E140AA376A63CBBBC760D52F1D"
+  - "https://www.museoetru.it/works/lamine-doro-da-pyrgi"
+  - "https://hrcak.srce.hr/en/165455"
+  - "https://www.cambridge.org/core/journals/antiquity/article/abs/cemetery-or-sacrifice-infant-burials-at-the-carthage-tophet/DAC7C386CD20F5C280C9DB41E5184A2E"
+  - "https://iris.uniroma1.it/retrieve/e383532e-877a-15e8-e053-a505fe0a3de9/Nigro_the-sacred-pool-of-baal-a-reinterpretation-of-the-kothon-at-motya_2022.pdf"
 ---
 
 # Historia del estudio de las religiones
@@ -700,6 +704,10 @@ La historia del [[mandeismo|mandeísmo]] examina textos mandaicos, soportes de l
 
 La arqueología de Garizim y las inscripciones de Delos ayudan a situar la historia del [[samaritanismo|Samaritanismo]]. El estudio de la [[cananea|religión cananea]] coteja estratos, arquitectura, objetos y archivos con la procedencia de cada testimonio. [243, 244, 245, 246]
 
+## Puertos, inscripciones y arqueología del culto mediterráneo
+
+Las láminas de Pyrgi documentan relaciones y traducciones en el ámbito de la [[fenicia|religión fenicia]]. Para la [[punica|religión púnica]], los recintos de Cartago y Mozia se estudian con inscripciones, contextos de excavación y series de objetos. [247, 248, 249, 250]
+
 ## Fuentes
 
 - Talal Asad. [Genealogies of Religion](https://www.press.jhu.edu/books/title/1644/genealogies-religion). Johns Hopkins University Press, 1993.
@@ -967,3 +975,7 @@ La arqueología de Garizim y las inscripciones de Delos ayudan a situar la histo
 244. [Samaritan Self-Consciousness in the First Half of the Second Century BCE, inscripciones de Garizim y Delos](https://www.researchgate.net/publication/278408587_Samaritan_Self-Consciousness_in_the_First_Half_of_the_Second_Century_BCE_in_Light_of_the_Inscriptions_from_Mount_Gerizim_and_Delos).
 245. [Michael G. Hasel y colaboradores, el templo de Laquis](https://ajaonline.org/wp-content/uploads/2021/06/aja.125.3.hasel_.pdf).
 246. [Antiquity, Sceptres of life-sized divine statues from Canaanite Lachish and Hazor](https://www.cambridge.org/core/journals/antiquity/article/abs/sceptres-of-lifesized-divine-statues-from-canaanite-lachish-and-hazor/EF4CB5E140AA376A63CBBBC760D52F1D).
+247. [Museo Nazionale Etrusco di Villa Giulia, láminas de oro de Pyrgi](https://www.museoetru.it/works/lamine-doro-da-pyrgi).
+248. [The Bilingual Phoenician-Etruscan Text of the Golden Plates of Pyrgi](https://hrcak.srce.hr/en/165455).
+249. [Cemetery or sacrifice? Phoenician bones of contention](https://www.cambridge.org/core/journals/antiquity/article/abs/cemetery-or-sacrifice-infant-burials-at-the-carthage-tophet/DAC7C386CD20F5C280C9DB41E5184A2E).
+250. [Lorenzo Nigro, The sacred pool of Ba’al: a reinterpretation of the Kothon at Motya](https://iris.uniroma1.it/retrieve/e383532e-877a-15e8-e053-a505fe0a3de9/Nigro_the-sacred-pool-of-baal-a-reinterpretation-of-the-kothon-at-motya_2022.pdf).

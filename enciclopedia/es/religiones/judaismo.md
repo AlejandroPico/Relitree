@@ -1,7 +1,7 @@
 ---
 estado: completo
 fase: E25
-palabras: 11565
+palabras: 11598
 titulo_indice: Judaísmo
 ficha_resumen: {"Periodo": "Hacia 516 o 515 a. e. c.–70 e. c.", "Ámbitos": "Judea, Samaria, Galilea y comunidades de la diáspora", "Marcos políticos": "Persa, helenístico, asmoneo, herodiano y romano", "Instituciones": "Templo, sacerdocio, sinagogas, hogares y asociaciones", "Fuentes": "Papiros de Elefantina, manuscritos del mar Muerto, Josefo, Filón, inscripciones y arqueología"}
 fuentes:
@@ -526,6 +526,10 @@ La ficha de los [[saduceos]] reúne las fuentes sobre la corriente judía del Se
 ## Samaritanismo y religiones del Levante antiguo
 
 [[samaritanismo|Samaritanismo]] sigue la historia del monte Garizim, el Pentateuco samaritano y las comunidades contemporáneas. [[cananea|Religión cananea]] estudia cultos y testimonios del Levante de la Edad del Bronce y sus relaciones posteriores con las ciudades fenicias y el yahvismo.
+
+## Religión fenicia y Religión púnica
+
+[[fenicia|Religión fenicia]] estudia cultos del Levante costero en ciudades como Byblos, Sidón y Tiro. [[punica|Religión púnica]] aborda los cultos de Cartago y otros asentamientos occidentales, con atención a los testimonios de cada ciudad.
 
 ## Fuentes
 
