@@ -298,7 +298,7 @@ teosofia|Teosofía|nam|1875||eso|2|espiritualismo|advaita,budismo,hermetismo|Soc
 pentecostalismo|Pentecostalismo|nam|1901||mon|4|metodismo||Avivamiento del bautismo en el Espíritu Santo, las lenguas y la sanación; el cristianismo de mayor crecimiento.
 carismatico|Movimiento carismático|nam|1960||mon|2|pentecostalismo|catolica,anglicanismo|Renovación de tipo pentecostal dentro de las iglesias históricas.
 nacion-islam|Nación del Islam|nam|1930||mon|1|sunismo:cisma||Movimiento afroamericano de afirmación negra fundado en Detroit.
-judaismo-reconst|Judaísmo reconstruccionista|nam|1922||mon|1|judaismo-conservador:cisma||Corriente que entiende el judaísmo como civilización religiosa en evolución.
+judaismo-reconst|Judaísmo reconstruccionista|nam|1922||mon|1|judaismo-conservador:derivacion||Corriente organizada en torno a la idea de una civilización judía en evolución. Desarrolló libros de oración, redes congregacionales y procedimientos de decisión que combinan estudio, tradición y deliberación.
 cienciologia|Cienciología|nam|1954||nmr|1|nuevo-pensamiento||Movimiento de L. Ron Hubbard, desarrollado a partir de la dianética.
 new-age|Nueva Era|nam|1970||nmr|2|teosofia|nuevo-pensamiento,advaita|Red difusa de espiritualidades alternativas: holismo, energías, canalización y crecimiento personal.
 kemetismo|Kemetismo|nam|1988||neo|1|egipto:renacimiento||Reconstrucción moderna de la religión del antiguo Egipto.
@@ -393,7 +393,7 @@ beta-israel|Beta Israel|afr|350||mon|1|judaismo||Judíos de Etiopía, con tradic
 sabateismo|Sabateísmo|opr|1665|1800|mon|1|cabala:cisma||Movimiento mesiánico en torno a Sabbatai Zevi, que acabó convertido al islam.
 haskala|Haskalá|eur|1770|1880|fil|1|rabinico:reforma||Ilustración judía, que abrió las comunidades a la cultura y la ciencia europeas.
 jabad|Jabad-Lubavitch|eur|1775||mon|1|jasidismo||Dinastía jasídica de vocación intelectual y misionera, hoy presente en todo el mundo.
-judaismo-humanista|Judaísmo humanista|nam|1963||fil|1|judaismo-reformista:cisma||Corriente no teísta que celebra la cultura y la historia judías.
+judaismo-humanista|Judaísmo humanista|nam|1963||fil|1|judaismo-reformista:derivacion||Movimiento judío organizado desde 1963 en torno a convicciones humanistas. Sus congregaciones y centros transmiten la historia y la cultura judías mediante el estudio, las fiestas y las ceremonias del ciclo vital.
 # --- Islam ---
 hanif|Hanifismo|opr|500|630|mon|1|arabia-pre|rabinico,cristianismo|Monoteístas árabes anteriores al islam, ni judíos ni cristianos.
 mutazila|Mutazilismo|opr|750|1200|mon|1|sunismo||Escuela teológica racionalista que defendía el libre albedrío y el Corán creado.

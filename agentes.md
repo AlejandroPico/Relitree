@@ -158,6 +158,8 @@ En la versión 1.8.0 se completó E25. La próxima entrega es 26.1, Judaísmo re
 
 En la versión 1.8.2 se completó 26.1. La siguiente entrega es 26.2, Judaísmo reconstruccionista y Judaísmo humanista.
 
+En la versión 1.8.3 se completó 26.2. La siguiente entrega es 26.3, Judaísmo ortodoxo moderno y Saduceos.
+
 ## Mantenimiento acumulativo de E01
 
 **Aplicación obligatoria en la misma entrega.** Quien añada una tradición a la enciclopedia o revise de manera sustancial una tradición existente, aunque el cambio se haga en un subartículo, debe revisar los seis temas comparativos de E01. Se considera sustancial un cambio que aporta información nueva, corrige una interpretación o sustituye un dato o una fuente relevante. Aplicar también el procedimiento al corregir, renombrar, fusionar o retirar una tradición si ello afecta a sus referencias en E01. Los ajustes de ortografía o presentación se benefician de una corrección directa cuando también afectan a una entrada comparativa.

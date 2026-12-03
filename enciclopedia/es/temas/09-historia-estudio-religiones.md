@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 3955
+palabras: 3994
 fuentes:
   - "https://www.press.jhu.edu/books/title/1644/genealogies-religion"
   - "https://plato.stanford.edu/entries/concept-religion/"
@@ -251,6 +251,10 @@ fuentes:
   - "https://wsupress.wayne.edu/9780814325551/"
   - "https://cup.columbia.edu/book/the-birth-of-conservative-judaism/9780231526777/"
   - "https://schechter.edu/from-breslau-to-jerusalem-a-vision-for-the-future-based-on-the-past/"
+  - "https://www.bjpa.org/content/upload/bjpa/the_/The%20Founding%20of%20the%20Reconstructionist%20Rabbinical%20College%20-%20A%20Retrospective%20from%20the%20Pages%20of%20The%20Reconstructionist%20-%20Richard%20Hirsh.pdf"
+  - "https://kaplancenter.org/wp-content/uploads/2022/07/Mel-Scult_Mordecai-Kaplan-Bibliography.pdf#page=10"
+  - "https://iishj.org/about/history/"
+  - "https://reuther.wayne.edu/files/UR001827.pdf"
 ---
 
 # Historia del estudio de las religiones
@@ -667,6 +671,10 @@ Las biografías de [[jabad|Jabad-Lubavitch]] se cotejan con archivos, sedes y pu
 
 Las fichas de [[judaismo-reformista|judaísmo reformista]] y [[judaismo-conservador|judaísmo conservador]] comparan la formación de sus instituciones y el papel de la investigación histórica. Sus acuerdos, libros de culto y archivos permiten seguir decisiones distintas en Alemania y Estados Unidos. [227, 228, 229]
 
+## Archivos, publicaciones y reconstrucción de los orígenes
+
+Los archivos del [[judaismo-reconst|judaísmo reconstruccionista]] permiten comparar las ideas de Kaplan, la evolución litúrgica y la formación rabínica. Para el [[judaismo-humanista|judaísmo humanista]], el fondo Birmingham Temple y la historia del instituto distinguen las etapas locales de la cooperación internacional. [230, 231, 232, 233]
+
 ## Fuentes
 
 - Talal Asad. [Genealogies of Religion](https://www.press.jhu.edu/books/title/1644/genealogies-religion). Johns Hopkins University Press, 1993.
@@ -917,3 +925,7 @@ Las fichas de [[judaismo-reformista|judaísmo reformista]] y [[judaismo-conserva
 227. [Michael A. Meyer, Response to Modernity: A History of the Reform Movement in Judaism](https://wsupress.wayne.edu/9780814325551/).
 228. [Michael R. Cohen, The Birth of Conservative Judaism, Columbia University Press](https://cup.columbia.edu/book/the-birth-of-conservative-judaism/9780231526777/).
 229. [The Schechter Institutes, From Breslau to Jerusalem](https://schechter.edu/from-breslau-to-jerusalem-a-vision-for-the-future-based-on-the-past/).
+230. [Richard Hirsh, fundación del colegio a través de The Reconstructionist](https://www.bjpa.org/content/upload/bjpa/the_/The%20Founding%20of%20the%20Reconstructionist%20Rabbinical%20College%20-%20A%20Retrospective%20from%20the%20Pages%20of%20The%20Reconstructionist%20-%20Richard%20Hirsh.pdf).
+231. [Mel Scult, bibliografía de los diarios y fondos de Kaplan](https://kaplancenter.org/wp-content/uploads/2022/07/Mel-Scult_Mordecai-Kaplan-Bibliography.pdf#page=10).
+232. [International Institute for Secular Humanistic Judaism, historia](https://iishj.org/about/history/).
+233. [Walter P. Reuther Library, guía del fondo Birmingham Temple Records](https://reuther.wayne.edu/files/UR001827.pdf).

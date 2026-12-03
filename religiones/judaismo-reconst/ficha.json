@@ -8,9 +8,15 @@
   "padres": [
     {
       "id": "judaismo-conservador",
-      "relacion": "cisma"
+      "relacion": "derivacion"
     }
   ],
   "influencias": [],
-  "icono": null
+  "icono": {
+    "archivo": "icono.svg",
+    "fuente": "propio",
+    "motivo": "libro abierto de páginas escalonadas bajo un círculo de estudio",
+    "licencia": "Dibujo original de Relitree",
+    "autor": "Relitree"
+  }
 }

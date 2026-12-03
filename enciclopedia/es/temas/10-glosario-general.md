@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 4130
+palabras: 4154
 fuentes:
   - "https://github.com/AlejandroPico/Relitree/blob/main/agentes.md"
   - "https://plato.stanford.edu/entries/concept-religion/"
@@ -225,6 +225,9 @@ fuentes:
   - "https://www.pewresearch.org/religious-landscape-study/2016/03/08/israels-religiously-divided-society/"
   - "https://www.rabbinicalassembly.org/jewish-law/committee-jewish-law-and-standards"
   - "https://www.ccarnet.org/rabbinic-voice/reform-responsa/"
+  - "https://www.reconstructingjudaism.org/article/kol-haneshamah-hebrew-text-davkawriter-format/"
+  - "https://shj.org/meaning-learning/what-is-humanistic-judaism/"
+  - "https://shj.org/about-shj/"
 ---
 
 # Glosario general
@@ -751,6 +754,10 @@ Beinoní designa una figura de la exposición del Tania sobre la vida interior. 
 
 Masortí designa una red vinculada al [[judaismo-conservador|judaísmo conservador]] y tiene en Israel un uso más amplio como autodescripción de personas tradicionales. Un responsum o teshuvá responde a una consulta con fuentes y argumentos jurídicos. Las instituciones del [[judaismo-reformista|judaísmo reformista]] y del judaísmo conservador han desarrollado repertorios propios. [198, 199, 200, 201]
 
+## Kol Haneshamah y Humanorah
+
+**Kol Haneshamah.** Serie litúrgica del [[judaismo-reconst|judaísmo reconstruccionista]]. **Humanorah.** Emblema del [[judaismo-humanista|judaísmo humanista]] que reúne referencias gráficas a una figura humana y a la menorá. [202, 203, 204]
+
 ## Fuentes
 
 - Relitree. [Guía para agentes y colaboradores](https://github.com/AlejandroPico/Relitree/blob/main/agentes.md).
@@ -975,3 +982,6 @@ Masortí designa una red vinculada al [[judaismo-conservador|judaísmo conservad
 199. [Pew Research Center, Israel’s Religiously Divided Society](https://www.pewresearch.org/religious-landscape-study/2016/03/08/israels-religiously-divided-society/).
 200. [Rabbinical Assembly, Committee on Jewish Law and Standards](https://www.rabbinicalassembly.org/jewish-law/committee-jewish-law-and-standards).
 201. [CCAR, colección de responsa](https://www.ccarnet.org/rabbinic-voice/reform-responsa/).
+202. [Reconstructing Judaism, texto de Kol Haneshamah: Shabbat Vehagim](https://www.reconstructingjudaism.org/article/kol-haneshamah-hebrew-text-davkawriter-format/).
+203. [Society for Humanistic Judaism, definición y práctica](https://shj.org/meaning-learning/what-is-humanistic-judaism/).
+204. [Society for Humanistic Judaism, historia y organización](https://shj.org/about-shj/).

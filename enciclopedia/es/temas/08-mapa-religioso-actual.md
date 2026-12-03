@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 3973
+palabras: 4006
 fuentes:
   - "https://www.pewresearch.org/religion/2025/06/09/how-the-global-religious-landscape-changed-from-2010-to-2020/"
   - "https://www.pewresearch.org/religion/feature/religious-composition-by-country-2010-2020/"
@@ -218,6 +218,8 @@ fuentes:
   - "https://www.chabad.org/jewish-centers/search"
   - "https://encyclopedia.yivo.org/article/10"
   - "https://www.uni-potsdam.de/en/js-rw/jewish-studies/research-projects/haskalah-in-dialogue"
+  - "https://www.reconstructingjudaism.org/directory/"
+  - "https://shj.org/connect/find-a-community/"
 ---
 
 # Mapa religioso actual: demografía y tendencias
@@ -622,6 +624,10 @@ Los directorios de [[jabad|Jabad-Lubavitch]] muestran sedes y actividades, con u
 
 En la encuesta de Pew sobre adultos judíos de Estados Unidos realizada en 2019 y 2020, el 37 % se identificó como [[judaismo-reformista|reformista]] y el 17 % como [[judaismo-conservador|conservador]]. La identificación por encuesta es una medida distinta del registro de una congregación. [187]
 
+## Directorios de congregaciones y encuestas de identidad
+
+Los directorios del [[judaismo-reconst|judaísmo reconstruccionista]] y el [[judaismo-humanista|judaísmo humanista]] permiten localizar grupos y congregaciones. Las encuestas distinguen, según el cuestionario, identificación, ascendencia, prácticas y afiliación. Cada conjunto de datos responde a preguntas distintas. [167, 200, 201]
+
 ## Fuentes
 
 - Conrad Hackett y colaboradores. [How the Global Religious Landscape Changed From 2010 to 2020](https://www.pewresearch.org/religion/2025/06/09/how-the-global-religious-landscape-changed-from-2010-to-2020/). Pew Research Center, 2025.
@@ -839,3 +845,5 @@ En la encuesta de Pew sobre adultos judíos de Estados Unidos realizada en 2019 
 197. [Chabad.org, directorio internacional de centros](https://www.chabad.org/jewish-centers/search).
 198. [YIVO Encyclopedia of Jews in Eastern Europe, «Haskalah»](https://encyclopedia.yivo.org/article/10).
 199. [Universidad de Potsdam, Haskalah in Dialogue, prensa e intercambios intelectuales](https://www.uni-potsdam.de/en/js-rw/jewish-studies/research-projects/haskalah-in-dialogue).
+200. [Reconstructing Judaism, directorio de congregaciones y havurot](https://www.reconstructingjudaism.org/directory/).
+201. [Society for Humanistic Judaism, directorio de comunidades](https://shj.org/connect/find-a-community/).

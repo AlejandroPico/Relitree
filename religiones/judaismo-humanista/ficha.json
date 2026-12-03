@@ -8,9 +8,15 @@
   "padres": [
     {
       "id": "judaismo-reformista",
-      "relacion": "cisma"
+      "relacion": "derivacion"
     }
   ],
   "influencias": [],
-  "icono": null
+  "icono": {
+    "archivo": "icono.svg",
+    "fuente": "propio",
+    "motivo": "tres luces y una base común, motivo editorial de la celebración humanista",
+    "licencia": "Dibujo original de Relitree",
+    "autor": "Relitree"
+  }
 }

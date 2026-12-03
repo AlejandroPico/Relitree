@@ -1,6 +1,8 @@
 # Relitree
 
-**Versión 1.8.2**
+**Versión 1.8.3**
+
+Entrega 26.2. Publicadas las fichas de [Judaísmo reconstruccionista](enciclopedia/es/religiones/judaismo-reconst.md) y [Judaísmo humanista](enciclopedia/es/religiones/judaismo-humanista.md).
 
 Entrega 26.1. Publicadas las fichas de [Judaísmo reformista](enciclopedia/es/religiones/judaismo-reformista.md) y [Judaísmo conservador](enciclopedia/es/religiones/judaismo-conservador.md).
 

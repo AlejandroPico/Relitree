@@ -427,6 +427,16 @@ def _():
     return P("M49 32C42 24 31 22 17 26V58C31 54 42 57 49 62C58 57 69 54 83 58V26C69 22 58 24 49 32ZM49 32V62M43 69V83M56 69V83M35 83H64")
 
 
+@motivo("libro_circulo_reconst", "libro abierto de páginas escalonadas bajo un círculo de estudio")
+def _():
+    return P("M18 45Q35 41 50 53Q65 41 82 45V72Q65 68 50 81Q35 68 18 72ZM50 53V81M25 53Q36 53 43 59M25 62Q34 61 43 67M57 59Q64 53 75 53M57 67Q66 61 75 62M37 32a13 13 0 0 1 26 0")
+
+
+@motivo("luces_comunidad_humanista", "tres luces y una base común, motivo editorial de la celebración humanista")
+def _():
+    return P("M19 54H81M50 54V76M33 76H67M28 54V43M50 54V40M72 54V43M28 23Q19 37 28 37Q37 37 28 23ZM50 18Q41 33 50 33Q59 33 50 18ZM72 23Q63 37 72 37Q81 37 72 23Z")
+
+
 @motivo("libro_luz", "libro abierto y luz de la razón")
 def _():
     return P("M50 40C40 34 26 34 16 38V78C26 74 40 74 50 80C60 74 74 74 84 78V38C74 34 60 34 50 40Z") + P("M50 40V80") + P("M50 30V12M40 20L44 26M60 20L56 26", 'stroke-width="3.5"')
@@ -1269,6 +1279,8 @@ def _():
 
 
 ASIGNACION = {
+    "judaismo-reconst": "libro_circulo_reconst",
+    "judaismo-humanista": "luces_comunidad_humanista",
     "judaismo-reformista": "organo_reformista",
     "judaismo-conservador": "atril_masorti",
     'hesicasmo': 'cordon_oracion_hesicasta',

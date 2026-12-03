@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 3925
+palabras: 3963
 fuentes:
   - "https://resources.metmuseum.org/resources/metpublications/pdf/The_Art_of_South_and_Southeast_Asia_A_Resource_for_Educators.pdf"
   - "https://github.com/AlejandroPico/Relitree/blob/main/agentes.md"
@@ -189,6 +189,9 @@ fuentes:
   - "https://www.shmh.de/1817-landmarks-the-new-israelite-temple-association-additional-info/"
   - "https://jps.org/books/modern-conservative-judaism/"
   - "https://www.rabbinicalassembly.org/resources/lev-shalem-series"
+  - "https://www.reconstructingjudaism.org/article/kol-haneshamah-hebrew-text-davkawriter-format/"
+  - "https://shj.org/meaning-learning/what-is-humanistic-judaism/"
+  - "https://shj.org/about-shj/"
 ---
 
 # Simbología religiosa comparada
@@ -585,6 +588,10 @@ La dirección 770 Eastern Parkway sirve para reconocer el centro histórico de [
 
 El artículo de [[judaismo-reformista|judaísmo reformista]] sitúa el órgano en la historia del culto público de varias congregaciones. La ficha de [[judaismo-conservador|judaísmo conservador]] examina el arca y los rollos desde su procedencia y su función en el servicio. [171, 172, 173, 174]
 
+## El libro y las luces como motivos de la tradición judía
+
+El libro abierto elegido para el [[judaismo-reconst|judaísmo reconstruccionista]] alude a su historia editorial. La ficha de [[judaismo-humanista|judaísmo humanista]] presenta el Humanorah en su contexto institucional y distingue ese emblema del motivo de luces y reunión dibujado por Relitree. [175, 176, 177]
+
 ## Fuentes
 
 - The Metropolitan Museum of Art. [The Art of South and Southeast Asia: A Resource for Educators](https://resources.metmuseum.org/resources/metpublications/pdf/The_Art_of_South_and_Southeast_Asia_A_Resource_for_Educators.pdf). Apartados de iconografía budista.
@@ -774,3 +781,6 @@ El artículo de [[judaismo-reformista|judaísmo reformista]] sitúa el órgano e
 172. [Stiftung Historische Museen Hamburg, la asociación del nuevo templo israelita](https://www.shmh.de/1817-landmarks-the-new-israelite-temple-association-additional-info/).
 173. [Elliot N. Dorff, Modern Conservative Judaism, Jewish Publication Society](https://jps.org/books/modern-conservative-judaism/).
 174. [Rabbinical Assembly, serie litúrgica Lev Shalem](https://www.rabbinicalassembly.org/resources/lev-shalem-series).
+175. [Reconstructing Judaism, texto de Kol Haneshamah: Shabbat Vehagim](https://www.reconstructingjudaism.org/article/kol-haneshamah-hebrew-text-davkawriter-format/).
+176. [Society for Humanistic Judaism, definición y práctica](https://shj.org/meaning-learning/what-is-humanistic-judaism/).
+177. [Society for Humanistic Judaism, historia y organización](https://shj.org/about-shj/).

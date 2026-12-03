@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 3772
+palabras: 3803
 fuentes:
   - "https://aa.usno.navy.mil/faq/calendars"
   - "https://digitallibrary.un.org/record/4085431/files/A_AC.172_2025_L.2-EN.pdf"
@@ -195,6 +195,9 @@ fuentes:
   - "https://www.ccarpress.org/9780881231144/mishkan-tfilah-a-reform-siddur-non-transliterated-shabbat-weekdays-festivals/"
   - "https://reformjudaism.org/beliefs-practices"
   - "https://www.rabbinicalassembly.org/resources/lev-shalem-series"
+  - "https://www.reconstructingjudaism.org/article/kol-haneshamah-hebrew-text-davkawriter-format/"
+  - "https://shj.org/living-humanistic-judaism/celebrate-holidays/"
+  - "https://shj.org/living-humanistic-judaism/celebrate-holidays/passover/"
 ---
 
 # Calendarios y festividades del mundo
@@ -597,6 +600,10 @@ El 19 de Kislev y los días 12 y 13 de Tamuz tienen usos conmemorativos en [[jab
 
 Los libros y los programas de [[judaismo-reformista|judaísmo reformista]] y [[judaismo-conservador|judaísmo conservador]] permiten distinguir el calendario hebreo compartido, el orden litúrgico de los servicios y la forma en que un centro organiza su participación. [178, 179, 180]
 
+## El ciclo festivo reconstruccionista y humanista
+
+El [[judaismo-reconst|judaísmo reconstruccionista]] incluye sábados y fiestas en Kol Haneshamah. El [[judaismo-humanista|judaísmo humanista]] conserva fechas del ciclo judío y propone interpretaciones culturales, como las lecturas sobre libertad y memoria en Pésaj. [181, 182, 183]
+
 ## Fuentes
 
 - U.S. Naval Observatory. [Introduction to Calendars](https://aa.usno.navy.mil/faq/calendars).
@@ -791,3 +798,6 @@ Los libros y los programas de [[judaismo-reformista|judaísmo reformista]] y [[j
 178. [CCAR Press, Mishkan T’filah: sidur para sábados, días laborables y fiestas](https://www.ccarpress.org/9780881231144/mishkan-tfilah-a-reform-siddur-non-transliterated-shabbat-weekdays-festivals/).
 179. [Union for Reform Judaism, prácticas y calendario](https://reformjudaism.org/beliefs-practices).
 180. [Rabbinical Assembly, serie litúrgica Lev Shalem](https://www.rabbinicalassembly.org/resources/lev-shalem-series).
+181. [Reconstructing Judaism, texto de Kol Haneshamah: Shabbat Vehagim](https://www.reconstructingjudaism.org/article/kol-haneshamah-hebrew-text-davkawriter-format/).
+182. [Society for Humanistic Judaism, materiales para celebrar las fiestas](https://shj.org/living-humanistic-judaism/celebrate-holidays/).
+183. [Society for Humanistic Judaism, Pésaj y materiales de la celebración](https://shj.org/living-humanistic-judaism/celebrate-holidays/passover/).

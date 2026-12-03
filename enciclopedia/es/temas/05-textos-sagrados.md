@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 4289
+palabras: 4322
 fuentes:
   - "https://ich.unesco.org/en/RL/vedic-chanting-00062"
   - "https://suttacentral.net/about"
@@ -221,6 +221,9 @@ fuentes:
   - "https://www.ccarpress.org/9780881231144/mishkan-tfilah-a-reform-siddur-non-transliterated-shabbat-weekdays-festivals/"
   - "https://www.rabbinicalassembly.org/resources/lev-shalem-series"
   - "https://openlibrary.org/books/OL8337109M/Siddur_Sim_Shalom"
+  - "https://www.reconstructingjudaism.org/article/kol-haneshamah-hebrew-text-davkawriter-format/"
+  - "https://jps.org/books/contemporary-humanistic-judaism/"
+  - "https://shj.org/living-humanistic-judaism/celebrate-holidays/"
 ---
 
 # Textos sagrados del mundo comparados
@@ -651,6 +654,10 @@ En [[jabad|Jabad-Lubavitch]], el Tania reúne partes de géneros y propósitos d
 
 En el [[judaismo-reformista|judaísmo reformista]], Mishkan T’filah ofrece distintos formatos para leer, traducir o transliterar las plegarias. En el [[judaismo-conservador|conservador]], las ediciones de Sim Shalom y Lev Shalem permiten comparar oración en hebreo, traducción y notas para la congregación. [202, 203, 204]
 
+## Libros de oración y repertorios humanistas
+
+La serie Kol Haneshamah del [[judaismo-reconst|judaísmo reconstruccionista]] combina hebreo, traducciones y materiales de interpretación. El [[judaismo-humanista|judaísmo humanista]] emplea textos históricos, literarios y compuestos para las ceremonias, con un lenguaje acorde con sus convicciones. [205, 206, 207]
+
 ## Fuentes
 
 - UNESCO. [Tradition of Vedic chanting](https://ich.unesco.org/en/RL/vedic-chanting-00062).
@@ -871,3 +878,6 @@ En el [[judaismo-reformista|judaísmo reformista]], Mishkan T’filah ofrece dis
 202. [CCAR Press, Mishkan T’filah: sidur para sábados, días laborables y fiestas](https://www.ccarpress.org/9780881231144/mishkan-tfilah-a-reform-siddur-non-transliterated-shabbat-weekdays-festivals/).
 203. [Rabbinical Assembly, serie litúrgica Lev Shalem](https://www.rabbinicalassembly.org/resources/lev-shalem-series).
 204. [Jules Harlow, Siddur Sim Shalom, registro bibliográfico](https://openlibrary.org/books/OL8337109M/Siddur_Sim_Shalom).
+205. [Reconstructing Judaism, texto de Kol Haneshamah: Shabbat Vehagim](https://www.reconstructingjudaism.org/article/kol-haneshamah-hebrew-text-davkawriter-format/).
+206. [Adam Chalom y Jodi Kornfeld, Contemporary Humanistic Judaism, Jewish Publication Society](https://jps.org/books/contemporary-humanistic-judaism/).
+207. [Society for Humanistic Judaism, materiales para celebrar las fiestas](https://shj.org/living-humanistic-judaism/celebrate-holidays/).

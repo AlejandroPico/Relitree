@@ -22,5 +22,17 @@
     "clave": "relacion:cisma:judaismo-reformista:judaismo-conservador:principal",
     "motivo": "La línea de origen parte del judaísmo rabínico. La fundación del Jewish Theological Seminary reunió a rabinos de distintas trayectorias. Se conserva la conexión con el reformismo como influencia histórica de los debates que acompañaron la formación de las instituciones conservadoras.",
     "fuente": "https://cup.columbia.edu/book/the-birth-of-conservative-judaism/9780231526777/"
+  },
+  {
+    "base": "329e9b52c9aa0fcb4a49819f6452be0dcd7d2c45",
+    "clave": "relacion:cisma:judaismo-conservador:judaismo-reconst:principal",
+    "motivo": "Kaplan desarrolló una escuela de pensamiento en el Jewish Theological Seminary. La formación de una denominación propia se produjo mediante nuevas instituciones congregacionales y educativas.",
+    "fuente": "https://rrc.edu/history/"
+  },
+  {
+    "base": "329e9b52c9aa0fcb4a49819f6452be0dcd7d2c45",
+    "clave": "relacion:cisma:judaismo-reformista:judaismo-humanista:principal",
+    "motivo": "Wine se formó y ejerció como rabino reformista. En 1963 creó con varias familias una congregación propia que desarrolló servicios y redes humanistas en los años siguientes.",
+    "fuente": "https://www.chj-detroit.org/history"
   }
 ]
