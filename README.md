@@ -1,6 +1,12 @@
 # Relitree
 
-**Versión 1.8.11**
+**Versión 1.8.12**
+
+La capa **Grosor por seguidores** arranca desactivada. Al activarla, la cifra de cada tradición determina el grosor de su línea de vida y de las conexiones que llegan a ella. Las fichas sin cifra conservan un trazo fino.
+
+La vista **Por territorios** aprovecha el ancho disponible desde el eje de años hasta el borde derecho.
+
+El menú contextual del atlas abre los filtros y permite fijar la leyenda junto al eje. En el cono, arrastra con el botón derecho para recorrer los años y haz doble clic derecho para restablecer. El menú descarga la cámara visible en PNG para el cono y en SVG para el árbol vectorial.
 
 La visualización **Cono 3D** distribuye los once territorios en sectores de un cono invertido. El tiempo asciende desde la base hasta el borde superior. Arrastra para girar o inclinar y usa la rueda o un pellizco para acercarte. La capa **Árbol sin territorios** reorganiza las ramas por parentesco dentro de la misma vista.
 

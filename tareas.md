@@ -4,6 +4,8 @@ El registro de entregas recoge el trabajo incorporado. Las fases pendientes deta
 
 ## Registro de entregas
 
+- [x] Relitree 1.8.12. Capa de grosor por seguidores, ancho territorial adaptable y menú contextual del atlas con navegación y captura del cono.
+
 - [x] Relitree 1.8.11. Cono 3D con rotación, escala temporal, sectores territoriales, árbol genealógico y capas adaptadas a la geometría.
 
 - [x] Relitree 1.8.10. Árbol sin territorios y revisión de las capas disponibles por visualización.

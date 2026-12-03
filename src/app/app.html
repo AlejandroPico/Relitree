@@ -16,6 +16,59 @@
     <button class="ico" [class.activo]="panel() === 'acerca' || panel() === 'herramientas'" [title]="i18n.t('acerca')" (click)="info($event)"><svg viewBox="0 0 24 24"><path [attr.d]="ui['info']"/></svg></button>
   </header>
 
+  @if (leyendaFijada()) {
+    <aside class="flotante leyenda leyenda-anclada" [class.con-eje]="leyendaConEje()" [attr.aria-label]="i18n.t('leyenda')">
+      <button type="button" class="ico cerrar-leyenda" [title]="i18n.t('ocultarLeyenda')" [attr.aria-label]="i18n.t('ocultarLeyenda')" (click)="fijarLeyenda()">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path [attr.d]="ui['cerrar']"/></svg>
+      </button>
+      <ng-container [ngTemplateOutlet]="contenidoLeyenda"/>
+    </aside>
+  }
+  <ng-template #contenidoLeyenda>
+        <p><svg viewBox="0 0 60 16"><path d="M4 8H56" stroke-width="5"/></svg>{{ i18n.t(estado.vidasCompletas() ? 'lVida' : 'lVidaCompacta') }}</p>
+        <p><svg viewBox="0 0 60 16"><path d="M4 13V5H56" stroke-width="3"/></svg>{{ i18n.t('lRama') }}</p>
+      @if (estado.esLienzo() && estado.capaPuentes()) {
+        <p><svg viewBox="0 0 60 16"><path d="M30 1V2M30 7V15M4 10H21C25 10 25 4 30 4S35 10 39 10H56" stroke-width="2" fill="none"/></svg>{{ i18n.t('lPuentes') }}</p>
+      }
+        <p><svg viewBox="0 0 60 16"><path d="M4 13C30 13 30 3 56 3" stroke-width="1.8"/></svg>{{ i18n.t('lSecundaria') }}</p>
+        <p><svg viewBox="0 0 60 16"><path d="M4 8H56" stroke-width="3" stroke-dasharray="1 7"/></svg>{{ i18n.t('lRenacer') }}</p>
+        <p><svg viewBox="0 0 60 16"><path d="M4 13C30 13 30 3 56 3" stroke-width="1.5" stroke-dasharray="6 5"/></svg>{{ i18n.t('lInfluencia') }}</p>
+        <p><svg viewBox="0 0 60 16"><circle cx="30" cy="8" r="6.5" stroke-width="1.8" stroke-dasharray="3 2.4"/></svg>{{ i18n.t('lFin') }}</p>
+        @if (estado.admiteGrosorFieles() && estado.capaGrosorFieles()) {
+          <p><svg viewBox="0 0 60 16"><path d="M4 8H18" stroke-width="1.2"/><path d="M23 8H37" stroke-width="5"/><path d="M42 8H56" stroke-width="12" stroke-linecap="butt"/></svg>{{ i18n.t('grosor') }}</p>
+        }
+        <h4>{{ i18n.t('territorios') }}</h4>
+        <div class="fichas">@for (r of datos.regiones; track r.id) { <span><i [style.background]="r.color"></i>{{ r.nombre }}</span> }</div>
+        <h4>{{ i18n.t('tipos') }}</h4>
+        <div class="fichas">
+          @for (t of datos.tipos; track t[0]) {
+            <span><svg viewBox="-10 -10 20 20"><path [attr.d]="glifos[t[0]].d" [class.relleno]="glifos[t[0]].relleno"/></svg>{{ t[1] }}</span>
+          }
+        </div>
+  </ng-template>
+
+  @if (menuContextual(); as menu) {
+    <div #contextual class="menu-contextual" role="menu" [attr.aria-label]="i18n.t('menuAtlas')"
+         [style.left.px]="menu.x" [style.top.px]="menu.y" (keydown)="teclasContexto($event)">
+      <button type="button" role="menuitem" (click)="abrirFiltrosContexto()">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path [attr.d]="ui['capas']"/></svg>{{ i18n.t('filtros') }}
+      </button>
+      <button type="button" role="menuitem" (click)="fijarLeyenda()">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path [attr.d]="ui['leyenda']"/></svg>
+        {{ i18n.t(leyendaFijada() ? 'ocultarLeyenda' : 'fijarLeyenda') }}
+      </button>
+      @if (estado.esLienzo()) {
+        <button type="button" role="menuitem" (click)="restablecerVista()">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path [attr.d]="ui['diana']"/></svg>{{ i18n.t('restablecerVista') }}
+        </button>
+        <button type="button" role="menuitem" (click)="capturarVista()">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path [attr.d]="ui['descargar']"/></svg>
+          {{ i18n.t(estado.esCono() ? 'capturarPNG' : 'capturarSVG') }}
+        </button>
+      }
+    </div>
+  }
+
   @switch (panel()) {
     @case ('buscar') {
       <div class="flotante buscador">
@@ -31,6 +84,9 @@
         @if (estado.admiteExtintas()) { <h4>{{ i18n.t('capas') }}</h4> }
         @if (estado.admiteArbolSinTerritorios()) {
           <label><input type="checkbox" [checked]="estado.arbolSinTerritorios()" (change)="estado.mostrarArbolSinTerritorios($any($event.target).checked)"/>{{ i18n.t('arbolSinTerritorios') }}</label>
+        }
+        @if (estado.admiteGrosorFieles()) {
+          <label><input type="checkbox" [checked]="estado.capaGrosorFieles()" (change)="estado.capaGrosorFieles.set($any($event.target).checked)"/>{{ i18n.t('grosorPorSeguidores') }}</label>
         }
         @if (estado.admiteInfluencias()) {
           <label><input type="checkbox" [checked]="estado.capaInfluencias()" (change)="estado.mostrarInfluencias($any($event.target).checked)"/>{{ i18n.t('influencias') }}</label>
@@ -66,26 +122,7 @@
       </div>
     }
     @case ('leyenda') {
-      <div class="flotante leyenda">
-        <p><svg viewBox="0 0 60 16"><path d="M4 8H56" stroke-width="5"/></svg>{{ i18n.t(estado.vidasCompletas() ? 'lVida' : 'lVidaCompacta') }}</p>
-        <p><svg viewBox="0 0 60 16"><path d="M4 13V5H56" stroke-width="3"/></svg>{{ i18n.t('lRama') }}</p>
-      @if (estado.esLienzo() && estado.capaPuentes()) {
-        <p><svg viewBox="0 0 60 16"><path d="M30 1V2M30 7V15M4 10H21C25 10 25 4 30 4S35 10 39 10H56" stroke-width="2" fill="none"/></svg>{{ i18n.t('lPuentes') }}</p>
-      }
-        <p><svg viewBox="0 0 60 16"><path d="M4 13C30 13 30 3 56 3" stroke-width="1.8"/></svg>{{ i18n.t('lSecundaria') }}</p>
-        <p><svg viewBox="0 0 60 16"><path d="M4 8H56" stroke-width="3" stroke-dasharray="1 7"/></svg>{{ i18n.t('lRenacer') }}</p>
-        <p><svg viewBox="0 0 60 16"><path d="M4 13C30 13 30 3 56 3" stroke-width="1.5" stroke-dasharray="6 5"/></svg>{{ i18n.t('lInfluencia') }}</p>
-        <p><svg viewBox="0 0 60 16"><circle cx="30" cy="8" r="6.5" stroke-width="1.8" stroke-dasharray="3 2.4"/></svg>{{ i18n.t('lFin') }}</p>
-        <p><svg viewBox="0 0 60 16"><path d="M4 8H18" stroke-width="1.2"/><path d="M23 8H37" stroke-width="5"/><path d="M42 8H56" stroke-width="12" stroke-linecap="butt"/></svg>{{ i18n.t('grosor') }}</p>
-        <h4>{{ i18n.t('territorios') }}</h4>
-        <div class="fichas">@for (r of datos.regiones; track r.id) { <span><i [style.background]="r.color"></i>{{ r.nombre }}</span> }</div>
-        <h4>{{ i18n.t('tipos') }}</h4>
-        <div class="fichas">
-          @for (t of datos.tipos; track t[0]) {
-            <span><svg viewBox="-10 -10 20 20"><path [attr.d]="glifos[t[0]].d" [class.relleno]="glifos[t[0]].relleno"/></svg>{{ t[1] }}</span>
-          }
-        </div>
-      </div>
+      <div class="flotante leyenda"><ng-container [ngTemplateOutlet]="contenidoLeyenda"/></div>
     }
     @case ('visualizaciones') {
       <div class="flotante menu-vistas" id="menu-vistas" role="group" [attr.aria-label]="i18n.t('visualizaciones')">

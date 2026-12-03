@@ -173,7 +173,7 @@
                     <g class="vis-punto" role="button" tabindex="0" [attr.aria-label]="fila.r.nombre"
                        (click)="elegir(fila.r)" (keydown.enter)="elegir(fila.r)" (keydown.space)="$event.preventDefault(); elegir(fila.r)">
                       <title>{{ fila.r.nombre }} · {{ i18n.periodo(fila.r.inicio, fila.r.fin) }}</title>
-                      <line [attr.x1]="x0" [attr.x2]="x1" [attr.y1]="y" [attr.y2]="y" [attr.stroke]="color(fila.r)" stroke-width="3"/>
+                      <line [attr.x1]="x0" [attr.x2]="x1" [attr.y1]="y" [attr.y2]="y" [attr.stroke]="color(fila.r)" [attr.stroke-width]="grosorVida(fila.r)"/>
                       <line class="vis-impacto" [attr.x1]="x0" [attr.x2]="x1" [attr.y1]="y" [attr.y2]="y" stroke-width="14"/>
                       <circle class="vis-impacto-punto" [attr.cx]="centroSeleccionable(x0)" [attr.cy]="y" r="8"/>
                       <circle [attr.cx]="centroSeleccionable(x0)" [attr.cy]="y" r="4" [attr.fill]="color(fila.r)" [class.vis-comun]="fila.r.id === comun?.id"/>
@@ -224,7 +224,7 @@
             <svg class="vis-grafico" [attr.viewBox]="'0 0 ' + g.ancho + ' ' + g.alto" role="group" [attr.aria-label]="i18n.t('grafo')">
               @for (e of enlacesGrafo(); track e.rel) {
                 <path [attr.d]="caminoGrafo(e.a, e.b)" class="vis-vinculo" [class.vis-influencia]="e.rel.clase === 'influencia'" [class.vis-secundaria]="!e.rel.principal"
-                      [class.vis-vinculo-activo]="resalteGrafo().ramas.has(e.rel)"
+                      [style.stroke-width.px]="grosorVinculo(e.rel)" [class.vis-vinculo-activo]="resalteGrafo().ramas.has(e.rel)"
                       [class.vis-vinculo-directo]="e.a.r.id === focoVisualGrafo() || e.b.r.id === focoVisualGrafo()"
                       [class.vis-atenuado]="focoVisualGrafo() && !resalteGrafo().ramas.has(e.rel)" tabindex="0" role="button"
                       [attr.aria-label]="nombreRel(e.rel)" (click)="estado.elegirRelacion(e.rel)" (keydown.enter)="estado.elegirRelacion(e.rel)">
@@ -301,7 +301,7 @@
                [escena]="zonaArcos()" (camaraCambio)="camaraTemporal.set($event)" tabindex="0" [attr.aria-label]="i18n.t('arcos')">
             <svg class="vis-grafico vis-proyeccion-temporal" role="group" [attr.aria-label]="i18n.t('arcos')" (click)="estado.elegir(null)">
               <defs>
-                <marker id="flecha-arco" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="4" markerHeight="4" orient="auto-start-reverse">
+                <marker id="flecha-arco" viewBox="0 0 8 8" refX="7" refY="4" markerUnits="userSpaceOnUse" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
                   <path d="M0 0L8 4 0 8Z" fill="currentColor"/>
                 </marker>
               </defs>
@@ -320,7 +320,7 @@
                        (click)="$event.stopPropagation(); estado.elegirRelacion(e.rel)" (keydown.enter)="estado.elegirRelacion(e.rel)"
                        (keydown.space)="$event.preventDefault(); estado.elegirRelacion(e.rel)">
                       <title>{{ nombreRel(e.rel) }}</title>
-                      <path class="vis-vinculo arco" [attr.d]="d" marker-end="url(#flecha-arco)"
+                      <path class="vis-vinculo arco" [attr.d]="d" [style.stroke-width.px]="grosorVinculo(e.rel)" marker-end="url(#flecha-arco)"
                             [class.vis-influencia]="e.rel.clase === 'influencia'" [class.vis-vinculo-activo]="resalte.ramas.has(e.rel)"
                             [class.vis-vinculo-directo]="arcoDirecto(e.rel)" [class.vis-atenuado]="resalte.nodos.size && !resalte.ramas.has(e.rel)"/>
                       <path class="vis-impacto" [attr.d]="d" stroke-width="9"/>

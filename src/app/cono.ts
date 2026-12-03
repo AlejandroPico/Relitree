@@ -10,7 +10,7 @@ import {
 } from './geometria-cono';
 import { GLIFOS } from './glifos';
 import { I18n } from './i18n';
-import { grosorPorFieles } from './lienzo';
+import { descargarArchivo } from './descargar';
 
 type Proyectar = (p: Vector3) => Proyeccion;
 type Punto = { x: number; y: number };
@@ -62,6 +62,7 @@ export class Cono {
   private zoom = 1;
   private objetivoY = 0;
   private recorrido = 0;
+  private arrastreTemporal: number | null = null;
   private cuadro = 0;
   private cerrado = false;
 
@@ -80,6 +81,7 @@ export class Cono {
       this.escena();
       this.estado.capaRejilla();
       this.estado.capaInfluencias();
+      this.estado.escalaGrosorFieles();
       this.estado.ocultos();
       this.estado.foco();
       this.solicitarDibujo();
@@ -103,11 +105,13 @@ export class Cono {
 
   private dibujar(): void {
     const lienzo = this.lienzo().nativeElement;
-    const ancho = lienzo.clientWidth, alto = lienzo.clientHeight;
+    this.pintar(lienzo, lienzo.clientWidth, lienzo.clientHeight, Math.min(2, window.devicePixelRatio || 1));
+  }
+
+  private pintar(lienzo: HTMLCanvasElement, ancho: number, alto: number, dpr: number, captura = false): void {
     if (!ancho || !alto) return;
     const ctx = lienzo.getContext('2d');
     if (!ctx) return;
-    const dpr = Math.min(2, window.devicePixelRatio || 1);
     const pixelesX = Math.round(ancho * dpr), pixelesY = Math.round(alto * dpr);
     if (lienzo.width !== pixelesX || lienzo.height !== pixelesY) {
       lienzo.width = pixelesX;
@@ -120,7 +124,11 @@ export class Cono {
     const texto = estilos.getPropertyValue('--texto').trim() || '#e7eaee';
     const tenue = estilos.getPropertyValue('--tenue').trim() || '#a5b0bc';
     const acento = estilos.getPropertyValue('--acento').trim() || '#6abfe2';
-    const escala = this.zoom * Math.min(ancho / (ancho < 600 ? 2.85 : 2.65), alto / 2.86);
+    if (captura) {
+      ctx.fillStyle = fondo;
+      ctx.fillRect(0, 0, ancho, alto);
+    }
+    const escala = this.escalaProyeccion(ancho, alto);
     const proyectar = proyectarCono({
       giro: this.giro, inclinacion: this.inclinacion, escala, objetivoY: this.objetivoY,
       centroX: ancho / 2, centroY: alto / 2 + 8,
@@ -194,6 +202,7 @@ export class Cono {
 
   private pintarTrazos(ctx: CanvasRenderingContext2D, escena: EscenaCono, trazos: TrazoPantalla[]): void {
     const foco = this.estado.foco(), relacion = this.estado.relacion();
+    const escala = this.estado.escalaGrosorFieles();
     ctx.lineCap = 'round';
     ctx.lineJoin = 'round';
     for (const { trazo, puntos, profundidad } of trazos) {
@@ -205,8 +214,8 @@ export class Cono {
       ctx.globalAlpha = destacada ? (avanzada ? 1 : .42) * (trazo.clase === 'influencia' ? .4 : .8) : .1;
       ctx.strokeStyle = this.datos.region.get(r.region)!.color;
       const principal = trazo.clase === 'rama' || trazo.clase === 'vida';
-      const grosor = grosorPorFieles(r.fieles) * (principal ? .32 : .17);
-      ctx.lineWidth = acotar(grosor * Math.sqrt(this.zoom), principal ? 1 : .8, principal ? 4 : 2.4);
+      const base = escala ? .9 + 4.7 * escala(r.fieles) : 1.3;
+      ctx.lineWidth = acotar(base * (principal ? 1 : .58) * Math.sqrt(this.zoom), principal ? .8 : .55, principal ? 10 : 6);
       ctx.setLineDash(trazo.clase === 'influencia' ? [4, 5]
         : trazo.clase === 'extension' || interactiva?.clase === 'renacimiento' ? [1.5, 4]
         : trazo.clase === 'fuente' ? [5, 2] : []);
@@ -380,7 +389,33 @@ export class Cono {
     }
   }
 
+  descargarImagen(): void {
+    const actual = this.lienzo().nativeElement;
+    const { clientWidth: ancho, clientHeight: alto } = actual;
+    if (!ancho || !alto) return;
+    const copia = document.createElement('canvas');
+    const escala = Math.min(4, 8192 / Math.max(ancho, alto), Math.sqrt(24_000_000 / (ancho * alto)));
+    this.pintar(copia, ancho, alto, escala, true);
+    copia.toBlob(archivo => {
+      if (archivo) descargarArchivo(archivo, 'relitree-cono.png');
+    }, 'image/png');
+  }
+
+  restablecer(): void {
+    this.giro = -.32;
+    this.inclinacion = .22;
+    this.objetivoY = 0;
+    this.zoom = 1;
+    this.solicitarDibujo();
+  }
+
+  private escalaProyeccion(ancho: number, alto: number): number {
+    return this.zoom * Math.min(ancho / (ancho < 600 ? 2.85 : 2.65), alto / 2.86);
+  }
+
   agarrar(e: PointerEvent): void {
+    if (e.button !== 0 && e.button !== 2) return;
+    if (e.button === 2) this.arrastreTemporal = e.pointerId;
     const lienzo = this.lienzo().nativeElement;
     if (!this.punteros.size) this.recorrido = 0;
     this.punteros.set(e.pointerId, { x: e.clientX, y: e.clientY });
@@ -401,7 +436,16 @@ export class Cono {
     const actual = { x: e.clientX, y: e.clientY }, dx = actual.x - previo.x, dy = actual.y - previo.y;
     this.punteros.set(e.pointerId, actual);
     this.recorrido += Math.hypot(dx, dy);
-    if (this.punteros.size > 1) {
+    if (this.arrastreTemporal === e.pointerId) {
+      if (this.recorrido >= 6) {
+        const { clientWidth, clientHeight } = this.lienzo().nativeElement;
+        const { presente, pasado } = this.limites, superficie = this.escena().superficie;
+        const escala = this.escalaProyeccion(clientWidth, clientHeight);
+        this.objetivoY = acotar(this.objetivoY + dy / Math.max(1, escala),
+          superficie(0, pasado).y, superficie(0, presente).y);
+        this.solicitarDibujo();
+      }
+    } else if (this.punteros.size > 1) {
       const otro = [...this.punteros.entries()].find(([id]) => id !== e.pointerId)![1];
       const antes = Math.hypot(previo.x - otro.x, previo.y - otro.y);
       if (antes > 1) this.escalar(Math.hypot(actual.x - otro.x, actual.y - otro.y) / antes);
@@ -412,6 +456,10 @@ export class Cono {
 
   soltar(e: PointerEvent): void {
     const tenia = this.punteros.delete(e.pointerId);
+    if (this.arrastreTemporal === e.pointerId) {
+      this.arrastreTemporal = null;
+      return;
+    }
     if (tenia && e.type === 'pointerup' && this.recorrido < 5) this.elegir(this.local(e));
   }
 
@@ -432,10 +480,7 @@ export class Cono {
       case 'ArrowDown': this.rotar(0, -.1); break;
       case '+': case '=': this.escalar(1.2); break;
       case '-': this.escalar(1 / 1.2); break;
-      case '0':
-        this.giro = -.32; this.inclinacion = .22; this.objetivoY = 0; this.zoom = 1;
-        this.solicitarDibujo();
-        break;
+      case '0': this.restablecer(); break;
       default: return;
     }
     e.preventDefault();

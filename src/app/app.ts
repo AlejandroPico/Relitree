@@ -1,4 +1,4 @@
-import { ChangeDetectionStrategy, Component, HostListener, computed, effect, inject, signal, viewChild } from '@angular/core';
+import { ChangeDetectionStrategy, Component, DestroyRef, ElementRef, HostListener, computed, effect, inject, signal, viewChild } from '@angular/core';
 import { NgTemplateOutlet } from '@angular/common';
 import { Datos, Religion } from './datos';
 import { Estado } from './estado';
@@ -9,6 +9,11 @@ import { Enciclopedia } from './enciclopedia';
 import { VISTAS, Visualizacion } from './vistas';
 import { Explorador } from './explorador';
 import { Cono } from './cono';
+
+
+interface PulsacionContextual { id: number; x: number; y: number; arrastre: boolean; }
+interface SeleccionContextual { x: number; y: number; tiempo: number; }
+
 
 type Tema = 'dia' | 'tarde' | 'noche' | 'auto';
 type Panel = 'buscar' | 'filtros' | 'leyenda' | 'tema' | 'acerca' | 'herramientas' | 'visualizaciones' | null;
@@ -28,6 +33,15 @@ export class App {
   temas: Tema[] = ['dia', 'tarde', 'noche', 'auto'];
   readonly vistas = VISTAS;
   panel = signal<Panel>(null);
+  readonly menuContextual = signal<{ x: number; y: number } | null>(null);
+  readonly leyendaFijada = signal(false);
+  readonly leyendaConEje = computed(() => this.estado.porTerritorios());
+  private readonly contextual = viewChild<ElementRef<HTMLElement>>('contextual');
+  private readonly cono = viewChild(Cono);
+  private pulsacionContextual: PulsacionContextual | null = null;
+  private seleccionContextual: SeleccionContextual | null = null;
+  private temporizadorContextual: ReturnType<typeof setTimeout> | undefined;
+  private focoContextual = 0;
   tema = signal<Tema>(leer('relitree.tema') as Tema ?? 'auto');
   temaReal = signal<'dia' | 'tarde' | 'noche'>('noche');
   consulta = signal('');
@@ -54,6 +68,7 @@ export class App {
   });
 
   constructor() {
+    inject(DestroyRef).onDestroy(() => this.cerrarContexto());
     const estilo = document.createElement('style'); estilo.textContent = CSS_LIENZO; document.head.appendChild(estilo);
     this.datos.cargar();
     effect(() => {
@@ -70,6 +85,7 @@ export class App {
   ir(r: Religion) { this.panel.set(null); this.consulta.set(''); this.estado.elegir(r, this.estado.esLienzo()); }
   color(r: Religion) { return this.datos.region.get(r.region)!.color; }
   cambiarVista(vista: Visualizacion) {
+    this.cerrarContexto();
     this.panel.set(null);
     if (vista === this.estado.visualizacion()) return;
     this.estado.elegir(null);
@@ -87,8 +103,128 @@ export class App {
   idsRegiones() { return this.datos.regiones.map((r) => r.id); }
   idsTipos() { return [...this.datos.tipos.keys()]; }
 
+
+  private esSuperficie(e: Event): boolean {
+    return e.target instanceof Element && !!e.target.closest('app-lienzo, app-cono, app-explorador');
+  }
+
+  @HostListener('pointerdown', ['$event']) iniciarContexto(e: PointerEvent): void {
+    if (e.button !== 2 || !this.esSuperficie(e)) {
+      if (!(e.target instanceof Element && e.target.closest('.menu-contextual'))) this.cerrarContexto();
+      return;
+    }
+    this.menuContextual.set(null);
+    this.pulsacionContextual = { id: e.pointerId, x: e.clientX, y: e.clientY, arrastre: false };
+  }
+
+  @HostListener('pointermove', ['$event']) moverContexto(e: PointerEvent): void {
+    const pulsacion = this.pulsacionContextual;
+    if (pulsacion?.id !== e.pointerId || pulsacion.arrastre ||
+        Math.hypot(pulsacion.x - e.clientX, pulsacion.y - e.clientY) < 6) return;
+    pulsacion.arrastre = true;
+    this.cerrarContexto();
+  }
+
+  @HostListener('pointerup', ['$event']) soltarContexto(e: PointerEvent): void {
+    const pulsacion = this.pulsacionContextual;
+    if (pulsacion?.id !== e.pointerId || e.button !== 2) return;
+    this.pulsacionContextual = null;
+    if (pulsacion.arrastre || !this.esSuperficie(e)) return;
+    const ultima = this.seleccionContextual, ahora = performance.now();
+    if (this.estado.esCono() && ultima && ahora - ultima.tiempo <= 320 &&
+        Math.hypot(ultima.x - e.clientX, ultima.y - e.clientY) < 24) {
+      this.cerrarContexto();
+      this.restablecerVista();
+      return;
+    }
+    this.cerrarContexto();
+    if (this.estado.esCono()) {
+      // El clic sencillo se resuelve al terminar la ventana del doble clic.
+      this.seleccionContextual = { x: e.clientX, y: e.clientY, tiempo: ahora };
+      this.temporizadorContextual = setTimeout(() => this.mostrarContexto(e.clientX, e.clientY), 320);
+    } else {
+      this.mostrarContexto(e.clientX, e.clientY);
+    }
+  }
+
+  @HostListener('pointercancel', ['$event']) cancelarPulsacion(e: PointerEvent): void {
+    if (this.pulsacionContextual?.id === e.pointerId) this.pulsacionContextual = null;
+  }
+
+  @HostListener('contextmenu', ['$event']) abrirContextual(e: MouseEvent): void {
+    if (!this.esSuperficie(e)) return;
+    e.preventDefault();
+    // El puntero se procesa al soltarlo. El teclado emite solamente contextmenu.
+    if (e.button === 2 || this.pulsacionContextual) return;
+    const rect = (e.target as Element).getBoundingClientRect();
+    this.mostrarContexto(e.clientX || rect.left + rect.width / 2, e.clientY || rect.top + rect.height / 2);
+  }
+
+  private mostrarContexto(x: number, y: number): void {
+    this.cerrarContexto();
+    const ancho = 242;
+    const filas = this.estado.esLienzo() ? 4 : 2;
+    this.menuContextual.set({
+      x: Math.max(8, Math.min(x, innerWidth - ancho - 8)),
+      y: Math.max(8, Math.min(y, innerHeight - filas * 37 - 22)),
+    });
+    this.focoContextual = requestAnimationFrame(() =>
+      this.contextual()?.nativeElement.querySelector<HTMLElement>('[role="menuitem"]')?.focus());
+  }
+
+  cerrarContexto(): void {
+    clearTimeout(this.temporizadorContextual);
+    cancelAnimationFrame(this.focoContextual);
+    this.seleccionContextual = null;
+    this.menuContextual.set(null);
+  }
+
+  teclasContexto(e: KeyboardEvent): void {
+    if (e.key === 'Escape') {
+      e.stopPropagation();
+      this.cerrarContexto();
+      return;
+    }
+    if (!['ArrowDown', 'ArrowUp', 'Home', 'End'].includes(e.key)) return;
+    const items = [...(this.contextual()?.nativeElement.querySelectorAll<HTMLElement>('[role="menuitem"]') ?? [])];
+    if (!items.length) return;
+    const actual = items.indexOf(document.activeElement as HTMLElement);
+    const siguiente = e.key === 'Home' ? 0 : e.key === 'End' ? items.length - 1
+      : (actual + (e.key === 'ArrowDown' ? 1 : -1) + items.length) % items.length;
+    e.preventDefault();
+    e.stopPropagation();
+    items[siguiente].focus();
+  }
+
+  abrirFiltrosContexto(): void {
+    this.cerrarContexto();
+    this.panel.set('filtros');
+  }
+
+  fijarLeyenda(): void {
+    this.cerrarContexto();
+    if (this.panel() === 'leyenda') this.panel.set(null);
+    this.leyendaFijada.update(fijada => !fijada);
+  }
+
+  restablecerVista(): void {
+    this.cerrarContexto();
+    if (this.estado.esCono()) this.cono()?.restablecer();
+    else this.lienzo()?.restablecer();
+  }
+
+  capturarVista(): void {
+    this.cerrarContexto();
+    if (this.estado.esCono()) this.cono()?.descargarImagen();
+    else void this.lienzo()?.exportar(true);
+  }
+
+
   @HostListener('window:keydown', ['$event']) tecla(e: KeyboardEvent) {
-    if (e.key === 'Escape') this.panel.set(null);
+    if (e.key === 'Escape') {
+      this.cerrarContexto();
+      this.panel.set(null);
+    }
     if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === 'k') { e.preventDefault(); this.abrir('buscar'); }
   }
 }

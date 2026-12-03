@@ -41,7 +41,8 @@ El idioma base es `es`. Para traducir: copiar `i18n/es/` a `i18n/<idioma>/` y `e
 - **Nodo** = símbolo + nombre + fechas, colocado en el año de inicio. Aro discontinuo = tradición extinguida.
 - **Línea de vida**: tramo continuo desde el inicio hasta el fin de la ficha o la marca «Hoy» si la tradición sigue vigente. Solo se prolonga en punteado para conectar una rama que surge después de la extinción.
 - **Rama**: sale de la línea de vida del origen y llega al nodo hijo. Las conexiones pueden ser horizontales o curvarse hacia el presente para evitar que coincidan. Conservan el degradado cuando cambian de territorio. Las segundas fuentes van en curva fina continua y las influencias en curva discontinua. Las influencias entre territorios se muestran al seleccionar.
-- **Grosor**: escala logarítmica a partir de la estimación de fieles. Si falta una cifra se usa el grosor fino de referencia.
+- **Grosor por seguidores**: capa opcional desactivada al abrir. Usa una escala de raíz cuadrada del número estimado de fieles, relativa al máximo del catálogo. Las conexiones usan la cifra de su destino. Si falta una cifra, se usa el trazo fino de referencia.
+- El lienzo por territorios adapta los carriles horizontales al área entre el eje de años y el borde derecho. Las bandas cubren el fondo y los años conservan su escala temporal.
 - **Selección**: resalta todo el linaje ascendente, todo el árbol que desciende y las influencias directas.
 - **Etiquetas**: en cada nivel de zoom se muestran todas las que caben sin pisarse, por orden de importancia.
 - La capa «Árbol sin territorios» se ofrece en las vistas Por territorios y Cono 3D. Su valor inicial es independiente y está desactivado en ambas. Recalcula los carriles horizontales a partir de las relaciones principales y conserva las fechas del trazado activo. Oculta las bandas y el eje territorial. Los filtros y el color geográfico siguen disponibles para identificar el contexto de cada tradición.

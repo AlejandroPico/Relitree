@@ -9,3 +9,8 @@ export type Visualizacion = typeof VISTAS[number];
 export const VISTAS_CON_INFLUENCIAS: ReadonlySet<Visualizacion> = new Set([
   'columnas', 'radial', 'grafo', 'linajes', 'arcos', 'matriz', 'cono',
 ]);
+
+/** Vistas con líneas de vida o conexiones que admiten un grosor por población. */
+export const VISTAS_CON_GROSOR_FIELES: ReadonlySet<Visualizacion> = new Set([
+  'columnas', 'radial', 'cono', 'cronologia', 'linajes', 'grafo', 'arcos',
+]);

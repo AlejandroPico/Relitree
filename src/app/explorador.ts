@@ -66,6 +66,18 @@ export class Explorador {
   readonly nivelDemografico = signal<'conjuntos' | 'ramas'>('conjuntos');
   readonly raices = origenes(this.d.relaciones);
   readonly cadenas = new Map(this.d.religiones.map(r => [r.id, ascendencia(r.id, this.raices, this.d.porId)]));
+  grosorVida(r: Religion): number {
+    const escala = this.estado.escalaGrosorFieles();
+    return escala ? 1.4 + 6.6 * escala(r.fieles) : 3;
+  }
+
+  grosorVinculo(rel: Relacion): number | null {
+    const escala = this.estado.escalaGrosorFieles();
+    if (!escala) return null;
+    const seguidores = this.d.porId.get(rel.destino)?.fieles ?? null;
+    return (rel.principal ? 1 : .65) * (1.3 + 5.7 * escala(seguidores));
+  }
+
   readonly tiposRelacion = [...new Set(this.d.relaciones.map(r => r.clase))];
   readonly visibles = computed(() => this.d.religiones.filter(r => !this.estado.ocultos().has(r.id)));
   readonly idVisibles = computed(() => new Set(this.visibles().map(r => r.id)));

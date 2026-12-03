@@ -1,18 +1,19 @@
-import { ChangeDetectionStrategy, Component, DestroyRef, ElementRef, HostListener, computed, effect, inject, viewChild } from '@angular/core';
-import { Datos, Relacion, Religion, Trazado } from './datos';
+import { ChangeDetectionStrategy, Component, DestroyRef, ElementRef, HostListener, computed, effect, inject, input, signal, viewChild } from '@angular/core';
+import { Datos, Region, Relacion, Religion, Trazado } from './datos';
 import { Estado } from './estado';
 import { I18n } from './i18n';
 import { GLIFOS } from './glifos';
+import { descargarArchivo } from './descargar';
 
-// Un valor desconocido conserva el trazo mínimo. La escala comprime los órdenes de magnitud.
-export function grosorPorFieles(fieles: number | null): number {
-  return 1.4 + 1.7 * Math.log10(1 + Math.max(0, fieles ?? 0) / 100);
-}
+const ANCHO_EJE_TIEMPO = 76;
+const MARGEN_SUPERIOR = 50;
+const MARGEN_INFERIOR = 12;
 const HUECO = 0.32;         // radianes libres arriba, donde se rotulan las fechas
 
 /** Estilos del mundo vectorial. Se inyectan también en el SVG exportado. */
 export const CSS_LIENZO = `
 .banda{opacity:.05}
+.encuadre-territorial .mundo .banda{display:none}
 .rejilla{fill:none;stroke:var(--texto);stroke-opacity:.05;stroke-width:1;vector-effect:non-scaling-stroke}
 .vida path,.rama path{fill:none;stroke-linecap:butt;stroke-linejoin:round}
 .vida .post{stroke-dasharray:2 7}
@@ -70,10 +71,11 @@ export class EjeTiempo {
 })
 export class EjeRegiones {
   private estado = inject(Estado);
+  readonly regiones = input.required<Region[]>();
   franjas = computed(() => {
     const v = this.estado.vista();
-    return this.estado.trazado().regiones.map((r) => {
-      const a = Math.max(r.x * v.k + v.tx + 3, 76), b = Math.min((r.x + r.ancho) * v.k + v.tx - 3, v.w);
+    return this.regiones().map((r) => {
+      const a = Math.max(r.x * v.k + v.tx + 3, ANCHO_EJE_TIEMPO), b = Math.min((r.x + r.ancho) * v.k + v.tx - 3, v.w);
       return { id: r.id, nombre: r.nombre, color: r.color, x0: a, w: b - a, cx: (a + b) / 2 };
     }).filter((f) => f.w > 24);
   });
@@ -98,11 +100,25 @@ interface Escena {
   changeDetection: ChangeDetectionStrategy.OnPush,
   imports: [EjeTiempo, EjeRegiones],
   template: `
-    <svg #svg class="lienzo" xmlns="http://www.w3.org/2000/svg"
+    <svg #svg class="lienzo" [class.encuadre-territorial]="encuadreTerritorial()" xmlns="http://www.w3.org/2000/svg"
          (pointerdown)="abajo($event)" (pointermove)="mover($event)" (pointerup)="arriba($event)" (pointercancel)="arriba($event)"
          (wheel)="rueda($event)" (click)="clicFondo()">
       @let e = escena();
-      <g #mundo>
+      @if (encuadreTerritorial()) {
+        <defs>
+          <clipPath id="recorte-territorios">
+            <rect [attr.x]="anchoEjeTiempo" width="100%" height="100%"/>
+          </clipPath>
+        </defs>
+        <g clip-path="url(#recorte-territorios)" pointer-events="none" aria-hidden="true">
+          <g #fondoTerritorios class="fondo-territorios">
+            @for (territorio of planoLienzo().regiones; track territorio.id) {
+              <rect class="banda" [attr.x]="territorio.x" [attr.width]="territorio.ancho" height="100%" [attr.fill]="territorio.color"/>
+            }
+          </g>
+        </g>
+      }
+      <g #mundo class="mundo">
         <defs>
           @for (g of e.degradados; track g.id) {
             <linearGradient [attr.id]="g.id" gradientUnits="userSpaceOnUse" [attr.x1]="g.x1" [attr.y1]="g.y1" [attr.x2]="g.x2" [attr.y2]="g.y2">
@@ -164,7 +180,7 @@ interface Escena {
       </g>
     </svg>
     @if (!estado.radial()) {
-      @if (!estado.arbolSinTerritorios()) { <app-eje-regiones/> }
+      @if (encuadreTerritorial()) { <app-eje-regiones [regiones]="planoLienzo().regiones"/> }
       <app-eje-tiempo/>
     }`,
 })
@@ -172,6 +188,28 @@ export class Lienzo {
   datos = inject(Datos); estado = inject(Estado); i18n = inject(I18n);
   private svg = viewChild.required<ElementRef<SVGSVGElement>>('svg');
   private mundo = viewChild.required<ElementRef<SVGGElement>>('mundo');
+  private fondoTerritorios = viewChild<ElementRef<SVGGElement>>('fondoTerritorios');
+  private readonly tamanoVista = signal({ w: 0, h: 0 });
+  readonly anchoEjeTiempo = ANCHO_EJE_TIEMPO;
+  readonly encuadreTerritorial = computed(() => this.estado.porTerritorios() && !this.estado.arbolSinTerritorios());
+  readonly planoLienzo = computed(() => {
+    const plano = this.estado.trazado();
+    if (!this.encuadreTerritorial()) return plano;
+    const { w, h } = this.tamanoVista();
+    if (!w || !h || !plano.ancho) return plano;
+    const anchoUtil = Math.max(1, w - ANCHO_EJE_TIEMPO);
+    const altoUtil = Math.max(1, h - MARGEN_SUPERIOR - MARGEN_INFERIOR);
+    const factor = anchoUtil * this.datos.alto / (altoUtil * plano.ancho);
+    if (factor <= 1) return plano;
+    // Solo se amplía la posición horizontal. Los años y la forma de símbolos y textos se conservan.
+    const religiones = plano.religiones.map(r => ({ ...r, x: r.x * factor }));
+    return {
+      ancho: plano.ancho * factor,
+      regiones: plano.regiones.map(r => ({ ...r, x: r.x * factor, ancho: r.ancho * factor })),
+      religiones,
+      porId: new Map(religiones.map(r => [r.id, r])),
+    };
+  });
   private k = 0.3; private tx = 0; private ty = 0; private kMin = 0.02;
   private punteros = new Map<number, { x: number; y: number }>();
   private arrastre = 0; private pendiente = 0; private animacion = 0;
@@ -180,7 +218,7 @@ export class Lienzo {
   escena = computed<Escena>(() => this.construir(
     this.estado.radial(),
     this.estado.arbolSinTerritorios(),
-    this.estado.trazado(),
+    this.planoLienzo(),
     this.estado.capaPuentes() ? this.estado.ocultos() : null,
   ));
 
@@ -223,6 +261,8 @@ export class Lienzo {
   // ---- Geometría ---------------------------------------------------------------------
   private construir(radial: boolean, genealogico: boolean, plano: Trazado, ocultos: ReadonlySet<string> | null): Escena {
     const d = this.datos, A = plano.ancho, H = d.alto;
+    const escalaSeguidores = this.estado.escalaGrosorFieles();
+    const anchoVida = (r: Religion) => escalaSeguidores ? 1.65 + 19.35 * escalaSeguidores(r.fieles) : 2.8;
     // El radio interior crece con el ancho para conservar la separación de los carriles.
     const R_INT = Math.max(260, A * .65 / (2 * Math.PI - HUECO));
     const R_EXT = R_INT + H, C = R_EXT + 900;
@@ -382,7 +422,7 @@ export class Lienzo {
         e.degradados.push({ id, x1: a1, y1: b1, x2: a2, y2: b2, c1: d.region.get(p.region)!.color, c2: trazo });
         trazo = `url(#${id})`;
       }
-      const w = grosorPorFieles(c.fieles);
+      const w = anchoVida(c);
       if (rel.principal) {
         // El árbol genealógico abre una curva ascendente desde el tronco hasta el año de la rama.
         const giroGenealogico = genealogico ? Math.min(96, (p.y - c.y) / 2, Math.abs(xf - p.x) / 2) : 0;
@@ -397,7 +437,7 @@ export class Lienzo {
       } else {
         const lejos = rel.clase === 'influencia' && ((!genealogico && p.region !== c.region) || Math.abs(p.x - c.x) > 1500);
         const comba = rel.clase === 'influencia' && sy === c.y ? 46 : 0;
-        const peso = Math.max(1.6, w * .4);
+        const peso = Math.max(1.05, w * .46);
         const camino = rel.clase !== 'influencia' && sy === c.y
           ? `M${pt(p.x, sy)}${horizontal(rel, sy, p.x, xf, peso)}`
           : curva(p.x, sy, xf, c.y, comba);
@@ -416,7 +456,7 @@ export class Lienzo {
         }
         return camino + (previo > hasta || cortesVida.length === 0 ? vert(r.x, previo, hasta) : '');
       };
-      e.vidas.push({ r, w: grosorPorFieles(r.fieles), d: pintar(r.y, corte), post: fin < corte - .5 ? pintar(corte, fin) : null });
+      e.vidas.push({ r, w: anchoVida(r), d: pintar(r.y, corte), post: fin < corte - .5 ? pintar(corte, fin) : null });
     }
     return e;
   }
@@ -446,20 +486,32 @@ export class Lienzo {
   /** Vista inicial: el árbol completo encajado en pantalla. */
   private inicio() {
     cancelAnimationFrame(this.animacion);
-    const { w, h } = this.tam(), e = this.escena(), radial = this.estado.radial();
-    const mx = radial ? 20 : 84, my = radial ? 20 : 50;
-    this.kMin = Math.min((w - mx - 16) / e.ancho, (h - my - 12) / e.alto) * 0.92;
-    this.k = this.kMin / 0.92;
-    this.tx = mx + (w - mx - e.ancho * this.k) / 2; this.ty = my + (h - my - e.alto * this.k) / 2;
+    const { w, h } = this.tam();
+    this.tamanoVista.set({ w, h });
+    const e = this.escena(), radial = this.estado.radial();
+    const my = radial ? 20 : MARGEN_SUPERIOR;
+    if (this.encuadreTerritorial()) {
+      this.k = this.kMin = Math.max(1, w - ANCHO_EJE_TIEMPO) / e.ancho;
+      this.tx = ANCHO_EJE_TIEMPO;
+    } else {
+      const mx = radial ? 20 : 84;
+      this.k = Math.min(Math.max(1, w - mx - 16) / e.ancho, Math.max(1, h - my - MARGEN_INFERIOR) / e.alto);
+      this.kMin = this.k * .92;
+      this.tx = mx + (w - mx - e.ancho * this.k) / 2;
+    }
+    this.ty = my + (h - my - MARGEN_INFERIOR - e.alto * this.k) / 2;
     this.aplicar();
   }
   private aplicar() {
     const { w, h } = this.tam(), e = this.escena(), m = 240;
     this.k = Math.max(this.kMin, Math.min(8, this.k));
-    this.tx = Math.min(w - m, Math.max(m - e.ancho * this.k, this.tx));
+    this.tx = this.encuadreTerritorial()
+      ? Math.min(ANCHO_EJE_TIEMPO, Math.max(w - e.ancho * this.k, this.tx))
+      : Math.min(w - m, Math.max(m - e.ancho * this.k, this.tx));
     this.ty = Math.min(h - m, Math.max(m - e.alto * this.k, this.ty));
     const g = this.mundo().nativeElement, s = this.svg().nativeElement, k = this.k;
     g.setAttribute('transform', `translate(${this.tx} ${this.ty}) scale(${k})`);
+    this.fondoTerritorios()?.nativeElement.setAttribute('transform', `translate(${this.tx} 0) scale(${k} 1)`);
     const escN = Math.max(1, Math.min(4.5, 0.34 / k)), escL = Math.max(1, Math.min(11, 0.72 / k));
     s.style.setProperty('--esc', String(escN));
     s.style.setProperty('--esc2', String(escL / escN));
@@ -503,6 +555,7 @@ export class Lienzo {
     else { this.tx -= e.deltaY; this.aplicar(); }
   }
   abajo(e: PointerEvent) {
+    if (e.button !== 0) return;
     cancelAnimationFrame(this.animacion);
     if (this.punteros.size === 0) this.arrastre = 0;
     this.punteros.set(e.pointerId, { x: e.clientX, y: e.clientY });
@@ -523,7 +576,21 @@ export class Lienzo {
     this.aplicar();
   }
   arriba(e: PointerEvent) { this.punteros.delete(e.pointerId); }
-  @HostListener('window:resize') redimensionar() { this.aplicar(); }
+  @HostListener('window:resize') redimensionar() {
+    if (!this.encuadreTerritorial()) { this.aplicar(); return; }
+    const anterior = this.tamanoVista();
+    const zoom = this.k / this.kMin;
+    const centroX = (anterior.w + ANCHO_EJE_TIEMPO) / 2;
+    const x = (centroX - this.tx) / (this.escena().ancho * this.k);
+    const y = (anterior.h / 2 - this.ty) / this.k;
+    this.inicio();
+    if (zoom <= 1.001 || !anterior.w || !anterior.h) return;
+    const { w, h } = this.tamanoVista();
+    this.k = Math.max(this.kMin, Math.min(8, this.kMin * zoom));
+    this.tx = (w + ANCHO_EJE_TIEMPO) / 2 - x * this.escena().ancho * this.k;
+    this.ty = h / 2 - y * this.k;
+    this.aplicar();
+  }
   @HostListener('window:keydown', ['$event']) tecla(e: KeyboardEvent) {
     if ((e.target as HTMLElement).tagName === 'INPUT' || this.estado.enciclopedia()) return;
     const paso = 90;
@@ -544,7 +611,7 @@ export class Lienzo {
     const k1 = Math.max(this.k, 0.8), a = { k: this.k, tx: this.tx, ty: this.ty };
     // En horizontal la ficha queda a la derecha. Centra el nodo en la parte visible del mapa.
     const apaisado = matchMedia('(orientation: landscape)').matches;
-    const limiteIzquierdo = this.estado.radial() ? 0 : 76;
+    const limiteIzquierdo = this.estado.radial() ? 0 : ANCHO_EJE_TIEMPO;
     const bordeFicha = w - Math.min(372, w / 2) - 12;
     const centroX = apaisado ? (limiteIzquierdo + bordeFicha) / 2 : (w + 380) / 2;
     const b = { k: k1, tx: centroX - p[0] * k1, ty: h / 2 - p[1] * k1 };
@@ -560,26 +627,66 @@ export class Lienzo {
     this.animacion = requestAnimationFrame(paso);
   }
 
-  /** Exporta el árbol completo como SVG vectorial autónomo (iconos incrustados). */
-  async exportar(): Promise<void> {
+  restablecer(): void { this.inicio(); }
+
+  /** Exporta el atlas vectorial completo o la cámara visible, con los iconos incrustados. */
+  async exportar(vistaActual = false): Promise<void> {
     const e = this.escena(), css = getComputedStyle(document.documentElement);
     const v = (n: string) => css.getPropertyValue(n).trim();
-    const copia = this.mundo().nativeElement.cloneNode(true) as SVGGElement;
-    copia.removeAttribute('transform');
-    copia.querySelectorAll('.toque, .halo').forEach((n) => n.remove());
-    copia.querySelectorAll('.tenue').forEach((n) => n.classList.remove('tenue'));
-    for (const img of Array.from(copia.querySelectorAll('image'))) {
-      try {
-        const txt = await (await fetch(img.getAttribute('href')!)).text();
-        img.setAttribute('href', 'data:image/svg+xml;base64,' + btoa(unescape(encodeURIComponent(txt))));
-      } catch { img.remove(); }
+    const raiz = this.svg().nativeElement;
+    const origen = vistaActual ? raiz : this.mundo().nativeElement;
+    const copia = origen.cloneNode(true) as SVGElement;
+    copia.querySelectorAll('.toque, .halo').forEach(n => n.remove());
+    if (!vistaActual) {
+      copia.removeAttribute('transform');
+      copia.querySelectorAll('.tenue').forEach(n => n.classList.remove('tenue'));
     }
-    const estilos = CSS_LIENZO.replace(/var\(--(\w+)\)/g, (_, n) => v('--' + n));
-    const svg = `<?xml version="1.0" encoding="UTF-8"?>\n<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${e.ancho} ${e.alto}" width="${e.ancho}" height="${e.alto}">` +
-      `<style>${estilos}</style><rect width="100%" height="100%" fill="${v('--fondo')}"/>${new XMLSerializer().serializeToString(copia)}</svg>`;
-    const a = document.createElement('a');
-    a.href = URL.createObjectURL(new Blob([svg], { type: 'image/svg+xml' }));
-    a.download = 'relitree.svg'; a.click();
-    setTimeout(() => URL.revokeObjectURL(a.href), 4000);
+
+    const { w, h } = vistaActual ? this.tam() : { w: e.ancho, h: e.alto };
+    const dibujado = vistaActual ? this.componerCaptura(copia, raiz) : copia;
+    const imagenes = new Map<string, Promise<string>>();
+    await Promise.all([...dibujado.querySelectorAll('image')].map(async img => {
+      const enlace = img.getAttribute('href');
+      if (!enlace || enlace.startsWith('data:')) return;
+      if (!imagenes.has(enlace)) {
+        imagenes.set(enlace, fetch(enlace).then(respuesta => {
+          if (!respuesta.ok) throw new Error(enlace);
+          return respuesta.text();
+        }).then(icono => 'data:image/svg+xml;charset=utf-8,' + encodeURIComponent(icono)));
+      }
+      try { img.setAttribute('href', await imagenes.get(enlace)!); }
+      catch { img.remove(); }
+    }));
+
+    const escalaIconos = '.lienzo .esc{transform:scale(var(--esc,1))}.lienzo .esc2{transform:scale(var(--esc2,1))}';
+    const estilos = CSS_LIENZO.replace(/var\(--(\w+)\)/g, (_, n) => v('--' + n)) + (vistaActual ? escalaIconos : '');
+    const svg = `<?xml version="1.0" encoding="UTF-8"?>\n<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${w} ${h}" width="${w}" height="${h}">` +
+      `<style>${estilos}</style><rect width="100%" height="100%" fill="${v('--fondo')}"/>${new XMLSerializer().serializeToString(dibujado)}</svg>`;
+    descargarArchivo(new Blob([svg], { type: 'image/svg+xml' }), vistaActual ? 'relitree-vista.svg' : 'relitree.svg');
+  }
+
+  private componerCaptura(copia: SVGElement, original: SVGSVGElement): SVGGElement {
+    const ns = 'http://www.w3.org/2000/svg';
+    const captura = document.createElementNS(ns, 'g');
+    captura.setAttribute('class', copia.getAttribute('class') ?? '');
+    captura.setAttribute('style', copia.getAttribute('style') ?? '');
+    captura.append(...copia.childNodes);
+    const limites = original.getBoundingClientRect();
+    const rotulos = original.parentElement?.querySelectorAll<HTMLSpanElement>('.eje-tiempo span, .eje-regiones span') ?? [];
+    for (const rotulo of rotulos) {
+      const caja = rotulo.getBoundingClientRect(), centrado = !!rotulo.closest('.eje-regiones');
+      const texto = document.createElementNS(ns, 'text');
+      texto.textContent = rotulo.textContent;
+      texto.setAttribute('x', String(caja.left - limites.left + (centrado ? caja.width / 2 : 0)));
+      texto.setAttribute('y', String(caja.top - limites.top + caja.height / 2));
+      texto.setAttribute('dominant-baseline', 'central');
+      if (centrado) texto.setAttribute('text-anchor', 'middle');
+      const estilo = getComputedStyle(rotulo);
+      texto.setAttribute('fill', estilo.color);
+      texto.setAttribute('font-size', estilo.fontSize);
+      texto.setAttribute('font-family', estilo.fontFamily);
+      captura.appendChild(texto);
+    }
+    return captura;
   }
 }

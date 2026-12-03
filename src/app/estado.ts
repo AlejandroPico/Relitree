@@ -1,7 +1,7 @@
 import { DestroyRef, Injectable, computed, inject, signal } from '@angular/core';
 import { Datos, Relacion, Religion } from './datos';
 
-import { VISTAS_CON_INFLUENCIAS, Visualizacion } from './vistas';
+import { VISTAS_CON_GROSOR_FIELES, VISTAS_CON_INFLUENCIAS, Visualizacion } from './vistas';
 import { trazarGenealogia } from './trazado-genealogico';
 
 interface EnlaceEnciclopedia {
@@ -65,12 +65,20 @@ export class Estado {
   readonly admiteFuentesCono = computed(() => this.esCono() &&
     this.datos.relaciones.some(r => !r.principal && r.clase !== 'influencia'));
   readonly admiteInfluencias = computed(() => VISTAS_CON_INFLUENCIAS.has(this.visualizacion()));
+  readonly admiteGrosorFieles = computed(() => VISTAS_CON_GROSOR_FIELES.has(this.visualizacion()));
   readonly admiteExtintas = computed(() => this.visualizacion() !== 'demografia');
 
   readonly regionesOff = signal<Set<string>>(new Set());
   readonly tiposOff = signal<Set<string>>(new Set());
   readonly impMin = signal(1);
   readonly capaInfluencias = signal(true);
+  readonly capaGrosorFieles = signal(false);
+  readonly escalaGrosorFieles = computed(() => {
+    if (!this.capaGrosorFieles() || !this.datos.listo()) return null;
+    const maximo = Math.max(1, ...this.datos.religiones.map(r => r.fieles ?? 0));
+    // La raíz cuadrada comprime las diferencias entre órdenes de magnitud.
+    return (fieles: number | null) => Math.sqrt(Math.min(1, Math.max(0, fieles ?? 0) / maximo));
+  });
   readonly capaExtintas = signal(true);
   readonly capaRejilla = signal(true);
   readonly capaPuentes = signal(true);
