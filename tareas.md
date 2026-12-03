@@ -4,6 +4,8 @@ El registro de entregas recoge el trabajo incorporado. Las fases pendientes deta
 
 ## Registro de entregas
 
+- [x] Relitree 1.8.13. La capa de grosor por seguidores arranca activada.
+
 - [x] Relitree 1.8.12. Capa de grosor por seguidores, ancho territorial adaptable y menú contextual del atlas con navegación y captura del cono.
 
 - [x] Relitree 1.8.11. Cono 3D con rotación, escala temporal, sectores territoriales, árbol genealógico y capas adaptadas a la geometría.

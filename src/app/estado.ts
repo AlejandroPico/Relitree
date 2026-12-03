@@ -72,7 +72,7 @@ export class Estado {
   readonly tiposOff = signal<Set<string>>(new Set());
   readonly impMin = signal(1);
   readonly capaInfluencias = signal(true);
-  readonly capaGrosorFieles = signal(false);
+  readonly capaGrosorFieles = signal(true);
   readonly escalaGrosorFieles = computed(() => {
     if (!this.capaGrosorFieles() || !this.datos.listo()) return null;
     const maximo = Math.max(1, ...this.datos.religiones.map(r => r.fieles ?? 0));

@@ -1,8 +1,8 @@
 # Relitree
 
-**Versión 1.8.12**
+**Versión 1.8.13**
 
-La capa **Grosor por seguidores** arranca desactivada. Al activarla, la cifra de cada tradición determina el grosor de su línea de vida y de las conexiones que llegan a ella. Las fichas sin cifra conservan un trazo fino.
+La capa **Grosor por seguidores** arranca activada y se puede desactivar en **Filtros y capas**. La cifra de cada tradición determina el grosor de su línea de vida y de las conexiones que llegan a ella. Las fichas sin cifra conservan un trazo fino.
 
 La vista **Por territorios** aprovecha el ancho disponible desde el eje de años hasta el borde derecho.
 
