@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 4297
+palabras: 4348
 fuentes:
   - "https://github.com/AlejandroPico/Relitree/blob/main/agentes.md"
   - "https://plato.stanford.edu/entries/concept-religion/"
@@ -243,6 +243,9 @@ fuentes:
   - "https://collections.louvre.fr/ark%3A/53355/cl010148046"
   - "https://collections.louvre.fr/ark%3A/53355/cl010148232"
   - "https://www.cambridge.org/core/journals/antiquity/article/abs/cemetery-or-sacrifice-infant-burials-at-the-carthage-tophet/DAC7C386CD20F5C280C9DB41E5184A2E"
+  - "https://edinburghuniversitypress.com/book-the-qur-an.html"
+  - "https://www.cambridge.org/core/journals/bulletin-of-the-school-of-oriental-and-african-studies/article/abs/jonathan-a-c-brown-hadith-muhammads-legacy-in-the-medieval-and-modern-world-foundations-of-islam-xii-308-pp-oxford-oneworld-publications-2009-1999-isbn-978-1-85168-663-6/D8A90014494EBE1083DBC2CEFF5C8CD1"
+  - "https://corpuscoranicum.de/en"
 ---
 
 # Glosario general
@@ -789,6 +792,10 @@ Masortí designa una red vinculada al [[judaismo-conservador|judaísmo conservad
 
 **Melqart.** Divinidad ligada a Tiro en la [[fenicia|religión fenicia]], asociada a Heracles en diversas fuentes. **Tanit.** Divinidad documentada en las estelas de la [[punica|religión púnica]]. **Tofet.** Denominación moderna de recintos arqueológicos con urnas y monumentos votivos en varios asentamientos del Mediterráneo occidental. [216, 217, 218, 219]
 
+## Vocabulario de la transmisión islámica
+
+**Rasm.** Esqueleto consonántico del texto coránico. **Qira’at.** Tradiciones de lectura del Corán. **Matn.** Texto de un hadiz cuya cadena de transmisión recibe el nombre de isnad. La ficha [[islam|El islam por épocas]] explica cómo se relacionan estos términos con la escritura, la recitación y el estudio de los relatos de Mahoma. [220, 221, 222]
+
 ## Fuentes
 
 - Relitree. [Guía para agentes y colaboradores](https://github.com/AlejandroPico/Relitree/blob/main/agentes.md).
@@ -1031,3 +1038,6 @@ Masortí designa una red vinculada al [[judaismo-conservador|judaísmo conservad
 217. [Musée du Louvre, estela con dedicación a Tanit y Baal Hammon](https://collections.louvre.fr/ark%3A/53355/cl010148046).
 218. [Musée du Louvre, estela con signo de Tanit y mano](https://collections.louvre.fr/ark%3A/53355/cl010148232).
 219. [Cemetery or sacrifice? Phoenician bones of contention](https://www.cambridge.org/core/journals/antiquity/article/abs/cemetery-or-sacrifice-infant-burials-at-the-carthage-tophet/DAC7C386CD20F5C280C9DB41E5184A2E).
+220. Nicolai Sinai, *The Qur’an: A Historical-Critical Introduction*. Edinburgh University Press, 2017. ([fuente](https://edinburghuniversitypress.com/book-the-qur-an.html)).
+221. Jonathan A. C. Brown, *Hadith: Muhammad’s Legacy in the Medieval and Modern World*. Oneworld, 2009. Reseña bibliográfica de Christopher Melchert. ([fuente](https://www.cambridge.org/core/journals/bulletin-of-the-school-of-oriental-and-african-studies/article/abs/jonathan-a-c-brown-hadith-muhammads-legacy-in-the-medieval-and-modern-world-foundations-of-islam-xii-308-pp-oxford-oneworld-publications-2009-1999-isbn-978-1-85168-663-6/D8A90014494EBE1083DBC2CEFF5C8CD1)).
+222. Berlin-Brandenburgische Akademie der Wissenschaften, *Corpus Coranicum*. Edición y estudio filológico de testimonios y contextos del Corán. ([fuente](https://corpuscoranicum.de/en)).

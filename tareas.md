@@ -4,6 +4,8 @@ El registro de entregas recoge el trabajo incorporado. Las fases pendientes deta
 
 ## Registro de entregas
 
+- [x] Relitree 1.8.9. E27. Publicado [El islam por épocas](enciclopedia/es/religiones/islam.md), artículo general de la rama Islam. 10.024 palabras de cuerpo y 13 figuras acreditadas. Se actualizan los seis temas de E01 y se incorporan los índices para los estudios de Islam.
+
 - [x] Relitree 1.8.8. Publicada 26.6. Fichas enlazadas desde Judaísmo y seis temas de E01 actualizados.
   - [Religión fenicia](enciclopedia/es/religiones/fenicia.md). 10.056 palabras de cuerpo y 11 figuras acreditadas.
   - [Religión púnica](enciclopedia/es/religiones/punica.md). 10.133 palabras de cuerpo y 11 figuras acreditadas.

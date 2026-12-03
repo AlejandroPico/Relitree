@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 4132
+palabras: 4187
 fuentes:
   - "https://www.press.jhu.edu/books/title/1644/genealogies-religion"
   - "https://plato.stanford.edu/entries/concept-religion/"
@@ -272,6 +272,8 @@ fuentes:
   - "https://hrcak.srce.hr/en/165455"
   - "https://www.cambridge.org/core/journals/antiquity/article/abs/cemetery-or-sacrifice-infant-burials-at-the-carthage-tophet/DAC7C386CD20F5C280C9DB41E5184A2E"
   - "https://iris.uniroma1.it/retrieve/e383532e-877a-15e8-e053-a505fe0a3de9/Nigro_the-sacred-pool-of-baal-a-reinterpretation-of-the-kothon-at-motya_2022.pdf"
+  - "https://www.cambridge.org/core/books/new-cambridge-history-of-islam/F5168228014274EAA4D7DCDB25627720"
+  - "https://doi.org/10.4159/9780674056268"
 ---
 
 # Historia del estudio de las religiones
@@ -708,6 +710,10 @@ La arqueología de Garizim y las inscripciones de Delos ayudan a situar la histo
 
 Las láminas de Pyrgi documentan relaciones y traducciones en el ámbito de la [[fenicia|religión fenicia]]. Para la [[punica|religión púnica]], los recintos de Cartago y Mozia se estudian con inscripciones, contextos de excavación y series de objetos. [247, 248, 249, 250]
 
+## Fuentes contemporáneas y relatos de los orígenes del islam
+
+Los estudios históricos sobre el [[islam|islam]] de los siglos VI y VII cotejan materiales coránicos, testimonios externos, inscripciones y tradiciones biográficas redactadas en épocas posteriores. Fred Donner propuso una primera comunidad de creyentes con límites confesionales gradualmente definidos. El volumen dirigido por Chase Robinson sigue la formación política y cultural con evidencia documental y material. [251, 252]
+
 ## Fuentes
 
 - Talal Asad. [Genealogies of Religion](https://www.press.jhu.edu/books/title/1644/genealogies-religion). Johns Hopkins University Press, 1993.
@@ -979,3 +985,5 @@ Las láminas de Pyrgi documentan relaciones y traducciones en el ámbito de la [
 248. [The Bilingual Phoenician-Etruscan Text of the Golden Plates of Pyrgi](https://hrcak.srce.hr/en/165455).
 249. [Cemetery or sacrifice? Phoenician bones of contention](https://www.cambridge.org/core/journals/antiquity/article/abs/cemetery-or-sacrifice-infant-burials-at-the-carthage-tophet/DAC7C386CD20F5C280C9DB41E5184A2E).
 250. [Lorenzo Nigro, The sacred pool of Ba’al: a reinterpretation of the Kothon at Motya](https://iris.uniroma1.it/retrieve/e383532e-877a-15e8-e053-a505fe0a3de9/Nigro_the-sacred-pool-of-baal-a-reinterpretation-of-the-kothon-at-motya_2022.pdf).
+251. Chase F. Robinson (ed.), *The New Cambridge History of Islam*, vol. 1, *The Formation of the Islamic World, Sixth to Eleventh Centuries*. Cambridge University Press. ([fuente](https://www.cambridge.org/core/books/new-cambridge-history-of-islam/F5168228014274EAA4D7DCDB25627720)).
+252. Fred M. Donner, *Muhammad and the Believers: At the Origins of Islam*. Harvard University Press, 2010. ([fuente](https://doi.org/10.4159/9780674056268)).

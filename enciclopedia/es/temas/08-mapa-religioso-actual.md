@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 4164
+palabras: 4221
 fuentes:
   - "https://www.pewresearch.org/religion/2025/06/09/how-the-global-religious-landscape-changed-from-2010-to-2020/"
   - "https://www.pewresearch.org/religion/feature/religious-composition-by-country-2010-2020/"
@@ -234,6 +234,7 @@ fuentes:
   - "https://whc.unesco.org/en/list/299"
   - "https://whc.unesco.org/en/list/37"
   - "https://whc.unesco.org/en/list/417"
+  - "https://www.pewresearch.org/religion/2025/06/09/muslim-population-change/"
 ---
 
 # Mapa religioso actual: demografía y tendencias
@@ -658,6 +659,10 @@ La comunidad [[samaritanismo|samaritana]] se organiza hoy en torno al monte Gari
 
 Las excavaciones y colecciones permiten visitar testimonios de la antigua [[fenicia|religión fenicia]] en el Levante, y de la [[punica|religión púnica]] en Cartago, Ibiza y otras zonas del Mediterráneo. La ficha de cada lugar indica las épocas correspondientes. [212, 213, 214, 215]
 
+## Afiliación musulmana y distribución regional
+
+Pew Research Center estima que en 2020 se identificaban con el [[islam|islam]] 2.022,6 millones de personas, el 25,6 % de la población mundial. Asia y el Pacífico reunían el mayor número de musulmanes, aunque eran minoría dentro de la población total de esa región. Una estimación de afiliación no cuantifica la frecuencia de práctica religiosa. [216]
+
 ## Fuentes
 
 - Conrad Hackett y colaboradores. [How the Global Religious Landscape Changed From 2010 to 2020](https://www.pewresearch.org/religion/2025/06/09/how-the-global-religious-landscape-changed-from-2010-to-2020/). Pew Research Center, 2025.
@@ -891,3 +896,4 @@ Las excavaciones y colecciones permiten visitar testimonios de la antigua [[feni
 213. [UNESCO, Tiro](https://whc.unesco.org/en/list/299).
 214. [UNESCO, sitio arqueológico de Cartago](https://whc.unesco.org/en/list/37).
 215. [UNESCO, Ibiza, biodiversidad y cultura](https://whc.unesco.org/en/list/417).
+216. Conrad Hackett y colaboradores, *Muslim population change*. Pew Research Center, 2025. Estimaciones referidas a 2010 y 2020. ([fuente](https://www.pewresearch.org/religion/2025/06/09/muslim-population-change/)).

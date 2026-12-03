@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="300" viewBox="0 0 880 300" role="img">
+<title>Población musulmana mundial</title>
+<desc>Estimaciones de afiliación religiosa de Pew Research Center. 2010. 1,676 mil millones. 23,9 % de la población mundial. 2020. 2,023 mil millones. 25,6 % de la población mundial</desc>
+<rect width="880" height="300" rx="16" fill="#f3f6f5"/>
+<g font-family="system-ui, sans-serif">
+<text x="36" y="48" font-size="30" fill="#193441" font-weight="700">Población musulmana mundial</text>
+<text x="36" y="79" font-size="19" fill="#395564">Estimaciones de afiliación religiosa de Pew Research Center</text>
+<rect x="36" y="106" width="808" height="76" rx="8" fill="#e1ebe8"/>
+<rect x="464" y="128" width="287" height="31" rx="4" fill="#2f726c"/>
+<text x="53" y="149" font-size="23" fill="#165752" font-weight="700">2010</text>
+<text x="171" y="136" font-size="23" fill="#193441" font-weight="700">1,676 mil millones</text>
+<text x="171" y="163" font-size="17" fill="#354f5b">23,9 % de la población mundial</text>
+<rect x="36" y="197" width="808" height="76" rx="8" fill="#e1ebe8"/>
+<rect x="464" y="219" width="347" height="31" rx="4" fill="#2f726c"/>
+<text x="53" y="240" font-size="23" fill="#165752" font-weight="700">2020</text>
+<text x="171" y="227" font-size="23" fill="#193441" font-weight="700">2,023 mil millones</text>
+<text x="171" y="254" font-size="17" fill="#354f5b">25,6 % de la población mundial</text>
+</g>
+</svg>

@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 4466
+palabras: 4520
 fuentes:
   - "https://ich.unesco.org/en/RL/vedic-chanting-00062"
   - "https://suttacentral.net/about"
@@ -237,6 +237,8 @@ fuentes:
   - "https://www.museoetru.it/works/lamine-doro-da-pyrgi"
   - "https://collections.louvre.fr/ark%3A/53355/cl010148046"
   - "https://deaps.osu.edu/text_objects/12724"
+  - "https://corpuscoranicum.de/en"
+  - "https://www.metmuseum.org/art/collection/search/454662"
 ---
 
 # Textos sagrados del mundo comparados
@@ -687,6 +689,10 @@ El [[samaritanismo|Samaritanismo]] transmite su Pentateuco en rollos y otras for
 
 La [[fenicia|religión fenicia]] se estudia con inscripciones regias, dedicatorias y versiones bilingües. La [[punica|religión púnica]] incorpora estelas de Cartago y documentos normativos como la Tarifa de Marsella. [217, 218, 219, 220]
 
+## Escritura y lecturas del Corán
+
+En el [[islam|islam]], el rasgo consonántico de los testimonios escritos y las tradiciones de lectura se estudian con métodos diferentes. El proyecto Corpus Coranicum reúne transcripciones de manuscritos y documentación sobre variantes. El folio del Corán Azul conservado en el Met documenta un uso suntuario del pergamino en la transmisión de la escritura coránica. [221, 222]
+
 ## Fuentes
 
 - UNESCO. [Tradition of Vedic chanting](https://ich.unesco.org/en/RL/vedic-chanting-00062).
@@ -923,3 +929,5 @@ La [[fenicia|religión fenicia]] se estudia con inscripciones regias, dedicatori
 218. [Museo Nazionale Etrusco di Villa Giulia, láminas de oro de Pyrgi](https://www.museoetru.it/works/lamine-doro-da-pyrgi).
 219. [Musée du Louvre, estela con dedicación a Tanit y Baal Hammon](https://collections.louvre.fr/ark%3A/53355/cl010148046).
 220. [Universidad Estatal de Ohio, la inscripción de la Tarifa de Marsella](https://deaps.osu.edu/text_objects/12724).
+221. Berlin-Brandenburgische Akademie der Wissenschaften, *Corpus Coranicum*. Edición y estudio filológico de testimonios y contextos del Corán. ([fuente](https://corpuscoranicum.de/en)).
+222. The Metropolitan Museum of Art, *Folio from the Blue Qur’an*, n.º 2004.88. ([fuente](https://www.metmuseum.org/art/collection/search/454662)).

@@ -1,6 +1,8 @@
 # Relitree
 
-**Versión 1.8.8**
+**Versión 1.8.9**
+
+E27. Publicado [El islam por épocas](enciclopedia/es/religiones/islam.md), artículo general de Islam que precede a los desplegables de la tradición en la enciclopedia.
 
 Entrega 26.6. Publicadas las fichas de [Religión fenicia](enciclopedia/es/religiones/fenicia.md) y [Religión púnica](enciclopedia/es/religiones/punica.md).
 

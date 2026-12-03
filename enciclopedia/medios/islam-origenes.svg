@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="482" viewBox="0 0 880 482" role="img">
+<title>De La Meca a Medina</title>
+<desc>Cronología de los orígenes, con datación convencional. h. 610. Primeras revelaciones. La tradición sitúa el comienzo de la predicación en La Meca.. 622. Hégira. Mahoma y parte de la comunidad se trasladan a Medina.. 630. Entrada en La Meca. La Kaaba vuelve al culto del Dios único según la tradición.. 632. Muerte de Mahoma. La sucesión abre una disputa por la autoridad de la comunidad.</desc>
+<rect width="880" height="482" rx="16" fill="#f3f6f5"/>
+<g font-family="system-ui, sans-serif">
+<text x="36" y="48" font-size="30" fill="#193441" font-weight="700">De La Meca a Medina</text>
+<text x="36" y="79" font-size="19" fill="#395564">Cronología de los orígenes, con datación convencional</text>
+<rect x="36" y="106" width="808" height="76" rx="8" fill="#e1ebe8"/>
+<text x="53" y="149" font-size="23" fill="#165752" font-weight="700">h. 610</text>
+<text x="171" y="136" font-size="23" fill="#193441" font-weight="700">Primeras revelaciones</text>
+<text x="171" y="163" font-size="17" fill="#354f5b">La tradición sitúa el comienzo de la predicación en La Meca.</text>
+<rect x="36" y="197" width="808" height="76" rx="8" fill="#e1ebe8"/>
+<text x="53" y="240" font-size="23" fill="#165752" font-weight="700">622</text>
+<text x="171" y="227" font-size="23" fill="#193441" font-weight="700">Hégira</text>
+<text x="171" y="254" font-size="17" fill="#354f5b">Mahoma y parte de la comunidad se trasladan a Medina.</text>
+<rect x="36" y="288" width="808" height="76" rx="8" fill="#e1ebe8"/>
+<text x="53" y="331" font-size="23" fill="#165752" font-weight="700">630</text>
+<text x="171" y="318" font-size="23" fill="#193441" font-weight="700">Entrada en La Meca</text>
+<text x="171" y="345" font-size="17" fill="#354f5b">La Kaaba vuelve al culto del Dios único según la tradición.</text>
+<rect x="36" y="379" width="808" height="76" rx="8" fill="#e1ebe8"/>
+<text x="53" y="422" font-size="23" fill="#165752" font-weight="700">632</text>
+<text x="171" y="409" font-size="23" fill="#193441" font-weight="700">Muerte de Mahoma</text>
+<text x="171" y="436" font-size="17" fill="#354f5b">La sucesión abre una disputa por la autoridad de la comunidad.</text>
+</g>
+</svg>

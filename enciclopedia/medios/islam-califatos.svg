@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="391" viewBox="0 0 880 391" role="img">
+<title>Califatos simultáneos en el siglo X</title>
+<desc>Tres centros políticos con pretensiones de autoridad propias. Abasí. Bagdad. La ciudad se fundó en 762 y conservó el centro abasí.. Fatimí. Ifriqiya y El Cairo. El califato se estableció en 909. El Cairo se fundó en 969.. Omeya. Córdoba. Abd al-Rahmán III tomó el título califal en 929.</desc>
+<rect width="880" height="391" rx="16" fill="#f3f6f5"/>
+<g font-family="system-ui, sans-serif">
+<text x="36" y="48" font-size="30" fill="#193441" font-weight="700">Califatos simultáneos en el siglo X</text>
+<text x="36" y="79" font-size="19" fill="#395564">Tres centros políticos con pretensiones de autoridad propias</text>
+<rect x="36" y="106" width="808" height="76" rx="8" fill="#e1ebe8"/>
+<text x="53" y="149" font-size="23" fill="#165752" font-weight="700">Abasí</text>
+<text x="171" y="136" font-size="23" fill="#193441" font-weight="700">Bagdad</text>
+<text x="171" y="163" font-size="17" fill="#354f5b">La ciudad se fundó en 762 y conservó el centro abasí.</text>
+<rect x="36" y="197" width="808" height="76" rx="8" fill="#e1ebe8"/>
+<text x="53" y="240" font-size="23" fill="#165752" font-weight="700">Fatimí</text>
+<text x="171" y="227" font-size="23" fill="#193441" font-weight="700">Ifriqiya y El Cairo</text>
+<text x="171" y="254" font-size="17" fill="#354f5b">El califato se estableció en 909. El Cairo se fundó en 969.</text>
+<rect x="36" y="288" width="808" height="76" rx="8" fill="#e1ebe8"/>
+<text x="53" y="331" font-size="23" fill="#165752" font-weight="700">Omeya</text>
+<text x="171" y="318" font-size="23" fill="#193441" font-weight="700">Córdoba</text>
+<text x="171" y="345" font-size="17" fill="#354f5b">Abd al-Rahmán III tomó el título califal en 929.</text>
+</g>
+</svg>

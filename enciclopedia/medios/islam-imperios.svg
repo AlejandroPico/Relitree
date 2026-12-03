@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="391" viewBox="0 0 880 391" role="img">
+<title>Tres imperios de la primera Edad Moderna</title>
+<desc>Hitos que sitúan tradiciones políticas contemporáneas. 1453. Otomanos. Conquista de Constantinopla y expansión posterior hacia el Hiyaz.. 1501. Safávidas. Ismaíl I toma Tabriz y establece el chiismo duodecimano.. 1526. Mogoles. Babur vence en Panipat y abre una nueva etapa en el norte de India.</desc>
+<rect width="880" height="391" rx="16" fill="#f3f6f5"/>
+<g font-family="system-ui, sans-serif">
+<text x="36" y="48" font-size="30" fill="#193441" font-weight="700">Tres imperios de la primera Edad Moderna</text>
+<text x="36" y="79" font-size="19" fill="#395564">Hitos que sitúan tradiciones políticas contemporáneas</text>
+<rect x="36" y="106" width="808" height="76" rx="8" fill="#e1ebe8"/>
+<text x="53" y="149" font-size="23" fill="#165752" font-weight="700">1453</text>
+<text x="171" y="136" font-size="23" fill="#193441" font-weight="700">Otomanos</text>
+<text x="171" y="163" font-size="17" fill="#354f5b">Conquista de Constantinopla y expansión posterior hacia el Hiyaz.</text>
+<rect x="36" y="197" width="808" height="76" rx="8" fill="#e1ebe8"/>
+<text x="53" y="240" font-size="23" fill="#165752" font-weight="700">1501</text>
+<text x="171" y="227" font-size="23" fill="#193441" font-weight="700">Safávidas</text>
+<text x="171" y="254" font-size="17" fill="#354f5b">Ismaíl I toma Tabriz y establece el chiismo duodecimano.</text>
+<rect x="36" y="288" width="808" height="76" rx="8" fill="#e1ebe8"/>
+<text x="53" y="331" font-size="23" fill="#165752" font-weight="700">1526</text>
+<text x="171" y="318" font-size="23" fill="#193441" font-weight="700">Mogoles</text>
+<text x="171" y="345" font-size="17" fill="#354f5b">Babur vence en Panipat y abre una nueva etapa en el norte de India.</text>
+</g>
+</svg>

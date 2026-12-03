@@ -168,6 +168,8 @@ En la versión 1.8.7 se completó 26.5. La siguiente entrega es 26.6, Religión 
 
 En la versión 1.8.8 se completó 26.6. La fase E26 queda completa. Continúa la fase E27, Islam · Fundamentos.
 
+En la versión 1.8.9 se publicó **El islam por épocas**, artículo general de Islam. Los siguientes estudios de E27 son La vida de Mahoma I y II, sobre La Meca y Medina.
+
 ## Mantenimiento acumulativo de E01
 
 **Aplicación obligatoria en la misma entrega.** Quien añada una tradición a la enciclopedia o revise de manera sustancial una tradición existente, aunque el cambio se haga en un subartículo, debe revisar los seis temas comparativos de E01. Se considera sustancial un cambio que aporta información nueva, corrige una interpretación o sustituye un dato o una fuente relevante. Aplicar también el procedimiento al corregir, renombrar, fusionar o retirar una tradición si ello afecta a sus referencias en E01. Los ajustes de ortografía o presentación se benefician de una corrección directa cuando también afectan a una entrada comparativa.

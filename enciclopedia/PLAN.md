@@ -498,9 +498,11 @@ Las primeras entregas cubren los movimientos judíos modernos. Los Saduceos se s
 
 ## Fase E27 · Islam · Fundamentos
 
-- Islam (artículo principal, por épocas)
-- La vida de Mahoma (I): La Meca
-- La vida de Mahoma (II): Medina
+**Estado.** Publicado el artículo general en la versión 1.8.9. Uno de doce artículos completos. Los estudios de Fundamentos se desarrollarán con al menos 5.000 palabras de cuerpo.
+
+- [x] [El islam por épocas](es/religiones/islam.md). 10.024 palabras de cuerpo y 13 figuras acreditadas. Artículo principal de la rama Islam.
+- [ ] La vida de Mahoma (I): La Meca
+- [ ] La vida de Mahoma (II): Medina
 - El Corán
 - Hadiz y sunna
 - Los cinco pilares

@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 4123
+palabras: 4176
 fuentes:
   - "https://resources.metmuseum.org/resources/metpublications/pdf/The_Art_of_South_and_Southeast_Asia_A_Resource_for_Educators.pdf"
   - "https://github.com/AlejandroPico/Relitree/blob/main/agentes.md"
@@ -207,6 +207,8 @@ fuentes:
   - "https://catalogue.bnf.fr/ark:/12148/cb41794330d"
   - "https://collections.louvre.fr/ark%3A/53355/cl010148232"
   - "https://collections.louvre.fr/ark%3A/53355/cl010148025"
+  - "https://www.metmuseum.org/learn/educators/curriculum-resources/~/media/Files/Learn/For%20Educators/Publications%20for%20Educators/Islamic%20Teacher%20Resource/Unit1.pdf"
+  - "https://www.metmuseum.org/art/collection/search/449537"
 ---
 
 # Simbología religiosa comparada
@@ -623,6 +625,10 @@ El monte Garizim es lugar elegido y centro de culto del [[samaritanismo|Samarita
 
 La moneda de Tiro documenta la clava asociada a Melqart, motivo editorial con que el atlas identifica a la [[fenicia|religión fenicia]]. En la [[punica|religión púnica]], las estelas de Cartago documentan variantes del signo de Tanit. [189, 190, 191, 192]
 
+## Caligrafía y dirección de la oración en el islam
+
+La decoración de un mihrab pone la escritura al servicio de un espacio orientado hacia La Meca. El ejemplar de Isfahán de 1354–1355 que ilustra la ficha general del [[islam|islam]] conserva inscripciones y un mosaico de piezas cerámicas. Su función difiere de la de los símbolos que identifican a Estados o instituciones. [193, 194]
+
 ## Fuentes
 
 - The Metropolitan Museum of Art. [The Art of South and Southeast Asia: A Resource for Educators](https://resources.metmuseum.org/resources/metpublications/pdf/The_Art_of_South_and_Southeast_Asia_A_Resource_for_Educators.pdf). Apartados de iconografía budista.
@@ -830,3 +836,5 @@ La moneda de Tiro documenta la clava asociada a Melqart, motivo editorial con qu
 190. [Bibliothèque nationale de France, reproducción de un medio siclo de Tiro de 102–101 a. e. c.](https://catalogue.bnf.fr/ark:/12148/cb41794330d).
 191. [Musée du Louvre, estela con signo de Tanit y mano](https://collections.louvre.fr/ark%3A/53355/cl010148232).
 192. [Musée du Louvre, estela votiva con signo de Tanit y soclo](https://collections.louvre.fr/ark%3A/53355/cl010148025).
+193. The Metropolitan Museum of Art, *Islam and Religious Art*. Contextos de recitación, mezquita y peregrinación. ([fuente](https://www.metmuseum.org/learn/educators/curriculum-resources/~/media/Files/Learn/For%20Educators/Publications%20for%20Educators/Islamic%20Teacher%20Resource/Unit1.pdf)).
+194. The Metropolitan Museum of Art, *Mihrab (Prayer Niche)*, n.º 39.20. ([fuente](https://www.metmuseum.org/art/collection/search/449537)).

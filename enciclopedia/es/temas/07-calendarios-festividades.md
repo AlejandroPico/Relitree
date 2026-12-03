@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 3948
+palabras: 4000
 fuentes:
   - "https://aa.usno.navy.mil/faq/calendars"
   - "https://digitallibrary.un.org/record/4085431/files/A_AC.172_2025_L.2-EN.pdf"
@@ -212,6 +212,7 @@ fuentes:
   - "https://www.cambridge.org/core/books/abs/names-of-the-gods-in-ancient-mediterranean-religions/travelling-portrait/59D7B6AE8A28410522D8D8F7D132961A"
   - "https://doi.org/10.1017/CHO9781139600507.012"
   - "https://deaps.osu.edu/text_objects/12724"
+  - "https://rpl.hds.harvard.edu/sites/g/files/omnuum8216/files/rpl/files/islam-_pluralism_project_and_religious_literacy_project_harvard_divinity_school_june_8_2016.pdf"
 ---
 
 # Calendarios y festividades del mundo
@@ -634,6 +635,10 @@ El [[samaritanismo|Samaritanismo]] articula el calendario con lecturas y peregri
 
 Los cultos de la [[fenicia|religión fenicia]] se investigan en testimonios locales y relatos antiguos sobre santuarios y fiestas. En la [[punica|religión púnica]], las inscripciones sobre ofrendas conservan datos de la organización de los actos. [195, 196, 197]
 
+## Comienzos de mes y peregrinación en el islam
+
+Dentro del [[islam|islam]], las fechas gregorianas de ramadán y del hach varían de un año a otro. El calendario islámico cuenta doce meses lunares y el comienzo de un mes puede anunciarse con criterios locales de observación o de cálculo. La visita de Arafat tiene lugar el día nueve de du al-hiyya. [198, 199]
+
 ## Fuentes
 
 - U.S. Naval Observatory. [Introduction to Calendars](https://aa.usno.navy.mil/faq/calendars).
@@ -845,3 +850,5 @@ Los cultos de la [[fenicia|religión fenicia]] se investigan en testimonios loca
 195. [A Travelling Portrait, Names of the Gods in Ancient Mediterranean Religions](https://www.cambridge.org/core/books/abs/names-of-the-gods-in-ancient-mediterranean-religions/travelling-portrait/59D7B6AE8A28410522D8D8F7D132961A).
 196. [Phoenician-Punic Religion, Cambridge History of Religions in the Ancient World](https://doi.org/10.1017/CHO9781139600507.012).
 197. [Universidad Estatal de Ohio, la inscripción de la Tarifa de Marsella](https://deaps.osu.edu/text_objects/12724).
+198. Harvard Divinity School y The Pluralism Project, *Introduction to Islam*. Presentación de creencias, prácticas y tradiciones. ([fuente](https://rpl.hds.harvard.edu/sites/g/files/omnuum8216/files/rpl/files/islam-_pluralism_project_and_religious_literacy_project_harvard_divinity_school_june_8_2016.pdf)).
+199. U.S. Naval Observatory, *Introduction to Calendars*. Convenciones y cómputo del calendario islámico. ([fuente](https://aa.usno.navy.mil/faq/calendars)).

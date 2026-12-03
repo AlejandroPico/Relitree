@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="391" viewBox="0 0 880 391" role="img">
+<title>Cómo se estudian los textos</title>
+<desc>Tres clases de testimonio que permiten preguntas diferentes. Corán. Manuscrito y recitación. Escritura, soporte, variantes y tradiciones de lectura.. Hadiz. Cadena y contenido. Quién transmite cada versión y qué dice el relato.. Fiqh. Interpretación jurídica. Argumento, escuela, práctica y contexto de la consulta.</desc>
+<rect width="880" height="391" rx="16" fill="#f3f6f5"/>
+<g font-family="system-ui, sans-serif">
+<text x="36" y="48" font-size="30" fill="#193441" font-weight="700">Cómo se estudian los textos</text>
+<text x="36" y="79" font-size="19" fill="#395564">Tres clases de testimonio que permiten preguntas diferentes</text>
+<rect x="36" y="106" width="808" height="76" rx="8" fill="#e1ebe8"/>
+<text x="53" y="149" font-size="23" fill="#165752" font-weight="700">Corán</text>
+<text x="171" y="136" font-size="23" fill="#193441" font-weight="700">Manuscrito y recitación</text>
+<text x="171" y="163" font-size="17" fill="#354f5b">Escritura, soporte, variantes y tradiciones de lectura.</text>
+<rect x="36" y="197" width="808" height="76" rx="8" fill="#e1ebe8"/>
+<text x="53" y="240" font-size="23" fill="#165752" font-weight="700">Hadiz</text>
+<text x="171" y="227" font-size="23" fill="#193441" font-weight="700">Cadena y contenido</text>
+<text x="171" y="254" font-size="17" fill="#354f5b">Quién transmite cada versión y qué dice el relato.</text>
+<rect x="36" y="288" width="808" height="76" rx="8" fill="#e1ebe8"/>
+<text x="53" y="331" font-size="23" fill="#165752" font-weight="700">Fiqh</text>
+<text x="171" y="318" font-size="23" fill="#193441" font-weight="700">Interpretación jurídica</text>
+<text x="171" y="345" font-size="17" fill="#354f5b">Argumento, escuela, práctica y contexto de la consulta.</text>
+</g>
+</svg>
