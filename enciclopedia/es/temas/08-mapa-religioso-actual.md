@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 4006
+palabras: 4045
 fuentes:
   - "https://www.pewresearch.org/religion/2025/06/09/how-the-global-religious-landscape-changed-from-2010-to-2020/"
   - "https://www.pewresearch.org/religion/feature/religious-composition-by-country-2010-2020/"
@@ -220,6 +220,8 @@ fuentes:
   - "https://www.uni-potsdam.de/en/js-rw/jewish-studies/research-projects/haskalah-in-dialogue"
   - "https://www.reconstructingjudaism.org/directory/"
   - "https://shj.org/connect/find-a-community/"
+  - "https://www.pewresearch.org/religious-landscape-study/2016/03/08/israels-religiously-divided-society/"
+  - "https://nishmaresearch.com/assets/pdf/REPORT%20-%20Nishma%20Jewish%20Community%20Profile%20March%202023.pdf"
 ---
 
 # Mapa religioso actual: demografía y tendencias
@@ -628,6 +630,10 @@ En la encuesta de Pew sobre adultos judíos de Estados Unidos realizada en 2019 
 
 Los directorios del [[judaismo-reconst|judaísmo reconstruccionista]] y el [[judaismo-humanista|judaísmo humanista]] permiten localizar grupos y congregaciones. Las encuestas distinguen, según el cuestionario, identificación, ascendencia, prácticas y afiliación. Cada conjunto de datos responde a preguntas distintas. [167, 200, 201]
 
+## Ortodoxia moderna en encuestas y congregaciones
+
+Para situar al [[judaismo-ortodoxo|judaísmo ortodoxo moderno]] interesa precisar si se mide la identidad que declara una persona o su adscripción a una institución. En Israel, categorías como dati y haredí responden a un marco de encuesta diferente del estadounidense. [167, 202, 203]
+
 ## Fuentes
 
 - Conrad Hackett y colaboradores. [How the Global Religious Landscape Changed From 2010 to 2020](https://www.pewresearch.org/religion/2025/06/09/how-the-global-religious-landscape-changed-from-2010-to-2020/). Pew Research Center, 2025.
@@ -847,3 +853,5 @@ Los directorios del [[judaismo-reconst|judaísmo reconstruccionista]] y el [[jud
 199. [Universidad de Potsdam, Haskalah in Dialogue, prensa e intercambios intelectuales](https://www.uni-potsdam.de/en/js-rw/jewish-studies/research-projects/haskalah-in-dialogue).
 200. [Reconstructing Judaism, directorio de congregaciones y havurot](https://www.reconstructingjudaism.org/directory/).
 201. [Society for Humanistic Judaism, directorio de comunidades](https://shj.org/connect/find-a-community/).
+202. [Pew Research Center, Israel’s Religiously Divided Society](https://www.pewresearch.org/religious-landscape-study/2016/03/08/israels-religiously-divided-society/).
+203. [Nishma Research, Jewish Community Profile, encuesta de 2023](https://nishmaresearch.com/assets/pdf/REPORT%20-%20Nishma%20Jewish%20Community%20Profile%20March%202023.pdf).

@@ -437,6 +437,16 @@ def _():
     return P("M19 54H81M50 54V76M33 76H67M28 54V43M50 54V40M72 54V43M28 23Q19 37 28 37Q37 37 28 23ZM50 18Q41 33 50 33Q59 33 50 18ZM72 23Q63 37 72 37Q81 37 72 23Z")
 
 
+@motivo("tora_libro_ortodoxia_moderna", "rollo de la Torá y libro abierto, alusivos al estudio religioso y general")
+def _():
+    return P("M20 18V53M38 18V53M20 24H38M20 46H38M17 18H23M35 18H41M17 53H23M35 53H41M51 46C41 41 30 40 17 45V76C30 72 41 72 51 81C61 72 72 72 85 76V45C72 40 61 41 51 46ZM51 46V81M26 61Q36 59 43 64M61 54Q68 50 77 53M58 64Q68 60 77 63")
+
+
+@motivo("incienso_segundo_templo", "recipiente estilizado de incienso alusivo al rito del Segundo Templo")
+def _():
+    return P("M29 52H71L66 60Q62 69 50 70Q38 69 34 60ZM35 77H65M50 70V77M29 52L16 43M71 52L84 43M38 43C32 38 44 35 40 30M53 43C44 35 59 30 52 24M64 42C59 37 69 34 66 29")
+
+
 @motivo("libro_luz", "libro abierto y luz de la razón")
 def _():
     return P("M50 40C40 34 26 34 16 38V78C26 74 40 74 50 80C60 74 74 74 84 78V38C74 34 60 34 50 40Z") + P("M50 40V80") + P("M50 30V12M40 20L44 26M60 20L56 26", 'stroke-width="3.5"')
@@ -1279,6 +1289,8 @@ def _():
 
 
 ASIGNACION = {
+    "judaismo-ortodoxo": "tora_libro_ortodoxia_moderna",
+    "saduceos": "incienso_segundo_templo",
     "judaismo-reconst": "libro_circulo_reconst",
     "judaismo-humanista": "luces_comunidad_humanista",
     "judaismo-reformista": "organo_reformista",

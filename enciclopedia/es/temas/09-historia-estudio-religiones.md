@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 3994
+palabras: 4029
 fuentes:
   - "https://www.press.jhu.edu/books/title/1644/genealogies-religion"
   - "https://plato.stanford.edu/entries/concept-religion/"
@@ -255,6 +255,10 @@ fuentes:
   - "https://kaplancenter.org/wp-content/uploads/2022/07/Mel-Scult_Mordecai-Kaplan-Bibliography.pdf#page=10"
   - "https://iishj.org/about/history/"
   - "https://reuther.wayne.edu/files/UR001827.pdf"
+  - "https://www.cambridge.org/core/books/abs/cambridge-history-of-judaism/sadducees-their-history-and-doctrines/7E9A58EBB40C3153D777BC6B20A1AF9D"
+  - "https://www.journals.uchicago.edu/doi/10.2307/3210097"
+  - "https://www.jstor.org/stable/j.ctt1d4v0sk"
+  - "https://www.yu.edu/about/history"
 ---
 
 # Historia del estudio de las religiones
@@ -675,6 +679,10 @@ Las fichas de [[judaismo-reformista|judaísmo reformista]] y [[judaismo-conserva
 
 Los archivos del [[judaismo-reconst|judaísmo reconstruccionista]] permiten comparar las ideas de Kaplan, la evolución litúrgica y la formación rabínica. Para el [[judaismo-humanista|judaísmo humanista]], el fondo Birmingham Temple y la historia del instituto distinguen las etapas locales de la cooperación internacional. [230, 231, 232, 233]
 
+## Fuentes para dos contextos judíos
+
+El estudio de los [[saduceos]] compara historiografía antigua, controversias legales y evidencias del Segundo Templo. El [[judaismo-ortodoxo|judaísmo ortodoxo moderno]] se puede seguir además a través de programas educativos, archivos congregacionales y escritos de sus dirigentes. [234, 235, 236, 237]
+
 ## Fuentes
 
 - Talal Asad. [Genealogies of Religion](https://www.press.jhu.edu/books/title/1644/genealogies-religion). Johns Hopkins University Press, 1993.
@@ -929,3 +937,7 @@ Los archivos del [[judaismo-reconst|judaísmo reconstruccionista]] permiten comp
 231. [Mel Scult, bibliografía de los diarios y fondos de Kaplan](https://kaplancenter.org/wp-content/uploads/2022/07/Mel-Scult_Mordecai-Kaplan-Bibliography.pdf#page=10).
 232. [International Institute for Secular Humanistic Judaism, historia](https://iishj.org/about/history/).
 233. [Walter P. Reuther Library, guía del fondo Birmingham Temple Records](https://reuther.wayne.edu/files/UR001827.pdf).
+234. [The Cambridge History of Judaism, The Sadducees: Their History and Doctrines](https://www.cambridge.org/core/books/abs/cambridge-history-of-judaism/sadducees-their-history-and-doctrines/7E9A58EBB40C3153D777BC6B20A1AF9D).
+235. [Lawrence H. Schiffman, The New Halakhic Letter (4QMMT) and the Origins of the Dead Sea Sect](https://www.journals.uchicago.edu/doi/10.2307/3210097).
+236. [Marc D. Angel, Modern Orthodox Judaism: A Documentary History](https://www.jstor.org/stable/j.ctt1d4v0sk).
+237. [Yeshiva University, historia institucional](https://www.yu.edu/about/history).

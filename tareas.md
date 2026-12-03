@@ -4,6 +4,10 @@ El registro de entregas recoge el trabajo incorporado. Las fases pendientes deta
 
 ## Registro de entregas
 
+- [x] Relitree 1.8.4. Publicada 26.3. Fichas enlazadas desde Judaísmo y seis temas de E01 actualizados.
+  - [Judaísmo ortodoxo moderno](enciclopedia/es/religiones/judaismo-ortodoxo.md). 10.020 palabras de cuerpo y 11 figuras acreditadas.
+  - [Saduceos](enciclopedia/es/religiones/saduceos.md). 10.041 palabras de cuerpo y 12 figuras acreditadas.
+
 - [x] Relitree 1.8.3. Publicada 26.2. Fichas enlazadas desde Judaísmo y seis temas de E01 actualizados.
   - [Judaísmo reconstruccionista](enciclopedia/es/religiones/judaismo-reconst.md). 10.060 palabras de cuerpo y 11 figuras acreditadas.
   - [Judaísmo humanista](enciclopedia/es/religiones/judaismo-humanista.md). 10.046 palabras de cuerpo y 11 figuras acreditadas.

@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 3963
+palabras: 4002
 fuentes:
   - "https://resources.metmuseum.org/resources/metpublications/pdf/The_Art_of_South_and_Southeast_Asia_A_Resource_for_Educators.pdf"
   - "https://github.com/AlejandroPico/Relitree/blob/main/agentes.md"
@@ -192,6 +192,8 @@ fuentes:
   - "https://www.reconstructingjudaism.org/article/kol-haneshamah-hebrew-text-davkawriter-format/"
   - "https://shj.org/meaning-learning/what-is-humanistic-judaism/"
   - "https://shj.org/about-shj/"
+  - "https://www.sefaria.org/Jerusalem_Talmud_Yoma.1.5.5"
+  - "https://www.yu.edu/yeshiva-college/about"
 ---
 
 # Simbología religiosa comparada
@@ -592,6 +594,10 @@ El artículo de [[judaismo-reformista|judaísmo reformista]] sitúa el órgano e
 
 El libro abierto elegido para el [[judaismo-reconst|judaísmo reconstruccionista]] alude a su historia editorial. La ficha de [[judaismo-humanista|judaísmo humanista]] presenta el Humanorah en su contexto institucional y distingue ese emblema del motivo de luces y reunión dibujado por Relitree. [175, 176, 177]
 
+## El recipiente de incienso y el libro de estudio
+
+El recipiente elegido para los [[saduceos]] alude al debate sobre el incienso de Yom Kipur. El rollo y el libro del [[judaismo-ortodoxo|judaísmo ortodoxo moderno]] evocan el estudio de la Torá y la educación general. Son motivos dibujados por Relitree. [178, 179]
+
 ## Fuentes
 
 - The Metropolitan Museum of Art. [The Art of South and Southeast Asia: A Resource for Educators](https://resources.metmuseum.org/resources/metpublications/pdf/The_Art_of_South_and_Southeast_Asia_A_Resource_for_Educators.pdf). Apartados de iconografía budista.
@@ -784,3 +790,5 @@ El libro abierto elegido para el [[judaismo-reconst|judaísmo reconstruccionista
 175. [Reconstructing Judaism, texto de Kol Haneshamah: Shabbat Vehagim](https://www.reconstructingjudaism.org/article/kol-haneshamah-hebrew-text-davkawriter-format/).
 176. [Society for Humanistic Judaism, definición y práctica](https://shj.org/meaning-learning/what-is-humanistic-judaism/).
 177. [Society for Humanistic Judaism, historia y organización](https://shj.org/about-shj/).
+178. [Sefaria, Talmud de Jerusalén, Yoma 1:5:5](https://www.sefaria.org/Jerusalem_Talmud_Yoma.1.5.5).
+179. [Yeshiva University, historia y perfil de Yeshiva College](https://www.yu.edu/yeshiva-college/about).

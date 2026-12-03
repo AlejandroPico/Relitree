@@ -1,6 +1,8 @@
 # Relitree
 
-**Versión 1.8.3**
+**Versión 1.8.4**
+
+Entrega 26.3. Publicadas las fichas de [Judaísmo ortodoxo moderno](enciclopedia/es/religiones/judaismo-ortodoxo.md) y [Saduceos](enciclopedia/es/religiones/saduceos.md).
 
 Entrega 26.2. Publicadas las fichas de [Judaísmo reconstruccionista](enciclopedia/es/religiones/judaismo-reconst.md) y [Judaísmo humanista](enciclopedia/es/religiones/judaismo-humanista.md).
 

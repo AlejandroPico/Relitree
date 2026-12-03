@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 3803
+palabras: 3848
 fuentes:
   - "https://aa.usno.navy.mil/faq/calendars"
   - "https://digitallibrary.un.org/record/4085431/files/A_AC.172_2025_L.2-EN.pdf"
@@ -198,6 +198,9 @@ fuentes:
   - "https://www.reconstructingjudaism.org/article/kol-haneshamah-hebrew-text-davkawriter-format/"
   - "https://shj.org/living-humanistic-judaism/celebrate-holidays/"
   - "https://shj.org/living-humanistic-judaism/celebrate-holidays/passover/"
+  - "https://www.sefaria.org/Menachot.65"
+  - "https://www.sefaria.org/Mishneh_Torah%2C_Sabbath.1"
+  - "https://etzion.org.il/en/halakha/studies-halakha/who-is-authorized-to-define-pikuach-nefesh"
 ---
 
 # Calendarios y festividades del mundo
@@ -604,6 +607,10 @@ Los libros y los programas de [[judaismo-reformista|judaísmo reformista]] y [[j
 
 El [[judaismo-reconst|judaísmo reconstruccionista]] incluye sábados y fiestas en Kol Haneshamah. El [[judaismo-humanista|judaísmo humanista]] conserva fechas del ciclo judío y propone interpretaciones culturales, como las lecturas sobre libertad y memoria en Pésaj. [181, 182, 183]
 
+## El cómputo del ómer y el tiempo de Shabat
+
+En la ficha de los [[saduceos]], la disputa sobre el cómputo del ómer muestra cómo interpretar una expresión de la Torá afecta a la fecha de Shavuot. El [[judaismo-ortodoxo|judaísmo ortodoxo moderno]] sitúa Shabat en la relación entre descanso, culto y obligaciones en la sociedad contemporánea. [184, 185, 186]
+
 ## Fuentes
 
 - U.S. Naval Observatory. [Introduction to Calendars](https://aa.usno.navy.mil/faq/calendars).
@@ -801,3 +808,6 @@ El [[judaismo-reconst|judaísmo reconstruccionista]] incluye sábados y fiestas 
 181. [Reconstructing Judaism, texto de Kol Haneshamah: Shabbat Vehagim](https://www.reconstructingjudaism.org/article/kol-haneshamah-hebrew-text-davkawriter-format/).
 182. [Society for Humanistic Judaism, materiales para celebrar las fiestas](https://shj.org/living-humanistic-judaism/celebrate-holidays/).
 183. [Society for Humanistic Judaism, Pésaj y materiales de la celebración](https://shj.org/living-humanistic-judaism/celebrate-holidays/passover/).
+184. [Sefaria, Talmud de Babilonia, Menajot 65](https://www.sefaria.org/Menachot.65).
+185. [Sefaria, Mishné Torá, reglas de Shabat](https://www.sefaria.org/Mishneh_Torah%2C_Sabbath.1).
+186. [Torat Har Etzion, debate sobre pikuaj néfesh](https://etzion.org.il/en/halakha/studies-halakha/who-is-authorized-to-define-pikuach-nefesh).

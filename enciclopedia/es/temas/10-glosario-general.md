@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 4154
+palabras: 4192
 fuentes:
   - "https://github.com/AlejandroPico/Relitree/blob/main/agentes.md"
   - "https://plato.stanford.edu/entries/concept-religion/"
@@ -228,6 +228,9 @@ fuentes:
   - "https://www.reconstructingjudaism.org/article/kol-haneshamah-hebrew-text-davkawriter-format/"
   - "https://shj.org/meaning-learning/what-is-humanistic-judaism/"
   - "https://shj.org/about-shj/"
+  - "https://www.cambridge.org/core/books/abs/cambridge-history-of-judaism/sadducees-their-history-and-doctrines/7E9A58EBB40C3153D777BC6B20A1AF9D"
+  - "https://www.deutsche-biographie.de/118774522.html"
+  - "https://www.sefaria.org/topics/samson-raphael-hirsch"
 ---
 
 # Glosario general
@@ -758,6 +761,10 @@ Masortí designa una red vinculada al [[judaismo-conservador|judaísmo conservad
 
 **Kol Haneshamah.** Serie litúrgica del [[judaismo-reconst|judaísmo reconstruccionista]]. **Humanorah.** Emblema del [[judaismo-humanista|judaísmo humanista]] que reúne referencias gráficas a una figura humana y a la menorá. [202, 203, 204]
 
+## Saduceos y Torah im Derekh Eretz
+
+**Saduceos.** Corriente judía del Segundo Templo citada por Josefo, el Nuevo Testamento y textos rabínicos. **Torah im Derekh Eretz.** Expresión rabínica que Samson Raphael Hirsch tomó como referencia para una propuesta de formación en el [[judaismo-ortodoxo|judaísmo ortodoxo moderno]]. [205, 206, 207]
+
 ## Fuentes
 
 - Relitree. [Guía para agentes y colaboradores](https://github.com/AlejandroPico/Relitree/blob/main/agentes.md).
@@ -985,3 +992,6 @@ Masortí designa una red vinculada al [[judaismo-conservador|judaísmo conservad
 202. [Reconstructing Judaism, texto de Kol Haneshamah: Shabbat Vehagim](https://www.reconstructingjudaism.org/article/kol-haneshamah-hebrew-text-davkawriter-format/).
 203. [Society for Humanistic Judaism, definición y práctica](https://shj.org/meaning-learning/what-is-humanistic-judaism/).
 204. [Society for Humanistic Judaism, historia y organización](https://shj.org/about-shj/).
+205. [The Cambridge History of Judaism, The Sadducees: Their History and Doctrines](https://www.cambridge.org/core/books/abs/cambridge-history-of-judaism/sadducees-their-history-and-doctrines/7E9A58EBB40C3153D777BC6B20A1AF9D).
+206. [Deutsche Biographie, Samson Raphael Hirsch](https://www.deutsche-biographie.de/118774522.html).
+207. [Sefaria, obras de Samson Raphael Hirsch](https://www.sefaria.org/topics/samson-raphael-hirsch).

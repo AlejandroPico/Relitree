@@ -1,7 +1,7 @@
 ---
 estado: completo
 fase: E25
-palabras: 11442
+palabras: 11489
 titulo_indice: Judaísmo
 ficha_resumen: {"Periodo": "Hacia 516 o 515 a. e. c.–70 e. c.", "Ámbitos": "Judea, Samaria, Galilea y comunidades de la diáspora", "Marcos políticos": "Persa, helenístico, asmoneo, herodiano y romano", "Instituciones": "Templo, sacerdocio, sinagogas, hogares y asociaciones", "Fuentes": "Papiros de Elefantina, manuscritos del mar Muerto, Josefo, Filón, inscripciones y arqueología"}
 fuentes:
@@ -514,6 +514,10 @@ La ficha de [[judaismo-helenistico|Judaísmo helenístico]] sigue la traducción
 ## Los movimientos reconstruccionista y humanista
 
 [[judaismo-reconst|Judaísmo reconstruccionista]] recorre la trayectoria de Kaplan, las ediciones litúrgicas y los métodos de deliberación congregacional. [[judaismo-humanista|Judaísmo humanista]] sigue a Sherwin Wine, las redes seculares y la interpretación cultural de las ceremonias.
+
+## Saduceos y ortodoxia moderna
+
+La ficha de los [[saduceos]] reúne las fuentes sobre la corriente judía del Segundo Templo, sus debates legales y el final de sus instituciones. El [[judaismo-ortodoxo|judaísmo ortodoxo moderno]] se estudia desde las congregaciones de Hirsch y Hildesheimer hasta las escuelas, sinagogas y universidades de las comunidades contemporáneas.
 
 ## Fuentes
 
