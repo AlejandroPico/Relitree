@@ -253,7 +253,18 @@ rel-barra-desplazamiento { position: absolute; inset: 0; z-index: 2; pointer-eve
   max-block-size: calc(100dvh - 56px); overflow: visible;
   background: #f6f3ea; color: #1d1d1f;
 }
-.enc-simbolo-ampliado::backdrop { background: rgb(0 0 0 / .78); }
+.enc-simbolo-ampliado::backdrop,
+.enc-foto-ampliada::backdrop { background: rgb(0 0 0 / .78); }
+.enc-foto-ampliada {
+  position: fixed; inset: 0; margin: auto; padding: 0; border: 0;
+  inline-size: min(calc(100vw - 32px), calc((100dvh - 56px) * var(--enc-proporcion-foto, 1)));
+  max-block-size: calc(100dvh - 56px);
+  background: transparent; overflow: visible;
+}
+.enc-foto-ampliada img {
+  display: block; inline-size: 100%; block-size: auto;
+  max-block-size: calc(100dvh - 56px); object-fit: contain;
+}
 .enc-simbolo-ampliado img,
 .enciclopedia .enc-simbolo-ampliado .simbolo {
   display: block; inline-size: 100%; block-size: auto;
@@ -272,7 +283,9 @@ rel-barra-desplazamiento { position: absolute; inset: 0; z-index: 2; pointer-eve
 .enciclopedia h2 { font: 600 22px var(--serif); margin: 36px 0 12px; }
 .prosa { font: var(--enc-letra-lectura, 18px)/var(--enc-interlineado, 1.7) var(--serif); }
 .enciclopedia .prosa h2 { font-size: 1.22em; }
-.prosa img { display: block; max-inline-size: 100%; block-size: auto; }
+.prosa img { display: block; max-inline-size: 100%; block-size: auto; cursor: zoom-in; }
+.prosa img[role="button"]:focus-visible,
+.prosa a[aria-haspopup="dialog"]:focus-visible { outline: 2px solid var(--acento); outline-offset: 3px; }
 .prosa p { margin: 0 0 var(--enc-espacio-parrafos, 16px); }
 .prosa a, .credito a { color: var(--acento); }
 .prosa table { border-collapse: collapse; width: 100%; font: .8056em/1.5 var(--fuente); margin: 10px 0 24px; }

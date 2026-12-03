@@ -1,6 +1,8 @@
 # Relitree
 
-**Versión 1.8.4**
+**Versión 1.8.5**
+
+Las imágenes de los artículos se pueden ampliar pulsándolas en el lector.
 
 Entrega 26.3. Publicadas las fichas de [Judaísmo ortodoxo moderno](enciclopedia/es/religiones/judaismo-ortodoxo.md) y [Saduceos](enciclopedia/es/religiones/saduceos.md).
 

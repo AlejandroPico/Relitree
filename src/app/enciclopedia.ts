@@ -187,7 +187,7 @@ function leerPreferenciasLectura(): PreferenciasLectura {
         }
       </ng-template>
       <div class="enc-con-desplazamiento">
-      <article #cuerpo tabindex="0" (scroll)="guardarPosicion()" (click)="clic($event)">
+      <article #cuerpo tabindex="0" (scroll)="guardarPosicion()" (click)="clic($event)" (keydown)="teclaFoto($event)">
         <header>
           <div class="enc-cabecera-indice">
           <button type="button" class="ico" [title]="etiquetaVolver()" [attr.aria-label]="etiquetaVolver()"
@@ -261,7 +261,7 @@ function leerPreferenciasLectura(): PreferenciasLectura {
                 </svg>
                 </button>
                 <dialog #simboloAmpliado class="enc-simbolo-ampliado" [attr.aria-label]="a.titulo"
-                        (click)="cerrarSimboloFuera($event, simboloAmpliado)">
+                        (click)="cerrarVisorFuera($event, simboloAmpliado)">
                   <button type="button" class="ico enc-simbolo-cerrar" [attr.aria-label]="i18n.t('cerrar')"
                           (click)="simboloAmpliado.close()">
                     <svg viewBox="0 0 24 24" aria-hidden="true"><path [attr.d]="ui['cerrar']"/></svg>
@@ -331,6 +331,17 @@ function leerPreferenciasLectura(): PreferenciasLectura {
           </div>
         }
       </article>
+      <dialog #visorFoto class="enc-foto-ampliada" [attr.aria-label]="fotoActiva()?.alt || i18n.t('ampliarImagen')"
+              [style.--enc-proporcion-foto]="fotoActiva()?.proporcion"
+              (click)="cerrarVisorFuera($event, visorFoto)" (close)="liberarFoto()">
+        <button type="button" class="ico enc-simbolo-cerrar" [attr.aria-label]="i18n.t('cerrar')"
+                (click)="visorFoto.close()">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path [attr.d]="ui['cerrar']"/></svg>
+        </button>
+        @if (fotoActiva(); as foto) {
+          <img [src]="foto.src" [alt]="foto.alt" [attr.referrerpolicy]="foto.politicaReferente || null" (load)="ajustarProporcionFoto($event)">
+        }
+      </dialog>
       <rel-barra-desplazamiento [contenido]="cuerpo"/>
       </div>
     </section>`,
@@ -353,6 +364,8 @@ export class Enciclopedia {
   ));
   private claveMostrada: string | null = null;
   private simboloAmpliado = viewChild<ElementRef<HTMLDialogElement>>('simboloAmpliado');
+  private visorFoto = viewChild.required<ElementRef<HTMLDialogElement>>('visorFoto');
+  readonly fotoActiva = signal<{ src: string; alt: string; proporcion: number; politicaReferente: string } | null>(null);
   readonly ajustesLecturaAbiertos = signal(false);
   readonly preferenciasLectura = signal(leerPreferenciasLectura());
   readonly anchoLectura = computed(() => ANCHOS_LECTURA[this.preferenciasLectura().ancho]);
@@ -465,6 +478,7 @@ export class Enciclopedia {
       if (!visita || visita.clave === this.claveMostrada) return;
       this.claveMostrada = visita.clave;
       this.simboloAmpliado()?.nativeElement.close();
+      this.visorFoto().nativeElement.close();
       const posicion = this.estado.posicionesEnciclopedia.get(visita.clave);
       const destino = this.destinoSeccion(visita.seccion);
       this.seccionActiva.set(destino ? visita.seccion : '');
@@ -476,6 +490,18 @@ export class Enciclopedia {
       for (const enlace of this.cuerpo().nativeElement.querySelectorAll<HTMLAnchorElement>('a[data-ir]')) {
         const id = enlace.dataset['ir'];
         if (id) enlace.href = this.fragmento(id);
+      }
+      const etiqueta = this.i18n.t('ampliarImagen');
+      for (const foto of this.prosa()?.nativeElement.querySelectorAll('img') ?? []) {
+        const enlace = foto.closest('a[href]');
+        if (!enlace || enlace.textContent?.trim()) {
+          foto.tabIndex = 0;
+          foto.setAttribute('role', 'button');
+          foto.setAttribute('aria-haspopup', 'dialog');
+          foto.setAttribute('aria-label', [etiqueta, foto.alt].filter(Boolean).join('. '));
+        } else {
+          enlace.setAttribute('aria-haspopup', 'dialog');
+        }
       }
     });
     afterRenderEffect(() => {
@@ -551,8 +577,46 @@ export class Enciclopedia {
     }
   }
 
-  cerrarSimboloFuera(evento: MouseEvent, dialogo: HTMLDialogElement) {
+  cerrarVisorFuera(evento: MouseEvent, dialogo: HTMLDialogElement) {
     if (evento.target === dialogo) dialogo.close();
+  }
+
+  liberarFoto() {
+    if (!this.visorFoto().nativeElement.open) this.fotoActiva.set(null);
+  }
+
+  ajustarProporcionFoto(evento: Event) {
+    const imagen = evento.target as HTMLImageElement;
+    if (imagen.naturalWidth && imagen.naturalHeight) {
+      this.fotoActiva.update(foto => foto ? {
+        ...foto, proporcion: imagen.naturalWidth / imagen.naturalHeight,
+      } : foto);
+    }
+  }
+
+  private mostrarFoto(foto: HTMLImageElement) {
+    const src = foto.currentSrc || (foto.getAttribute('src') ? foto.src : '');
+    if (!src || !this.prosa()?.nativeElement.contains(foto)) return false;
+    const dialogo = this.visorFoto().nativeElement;
+    if (!dialogo.open) {
+      this.fotoActiva.set({
+        src,
+        alt: foto.alt,
+        politicaReferente: foto.referrerPolicy,
+        proporcion: (foto.naturalWidth || foto.width || 1) / (foto.naturalHeight || foto.height || 1),
+      });
+      const activador = foto.tabIndex >= 0 ? foto : foto.closest<HTMLAnchorElement>('a[href]');
+      activador?.focus({ preventScroll: true });
+      dialogo.showModal();
+    }
+    return true;
+  }
+
+  teclaFoto(evento: KeyboardEvent) {
+    if ((evento.key === 'Enter' || evento.key === ' ') && evento.target instanceof HTMLImageElement
+        && evento.target.getAttribute('role') === 'button' && this.mostrarFoto(evento.target)) {
+      evento.preventDefault();
+    }
   }
 
   guardarPosicion() {
@@ -615,6 +679,12 @@ export class Enciclopedia {
     const objetivo = e.target;
     if (!(objetivo instanceof Element)) return;
     const a = objetivo.closest('a');
+    const foto = objetivo instanceof HTMLImageElement ? objetivo
+      : a === objetivo && a?.getAttribute('aria-haspopup') === 'dialog' ? a.querySelector('img') : null;
+    if (foto && e.button === 0 && !e.ctrlKey && !e.metaKey && !e.shiftKey && !e.altKey && this.mostrarFoto(foto)) {
+      e.preventDefault();
+      return;
+    }
     if (a?.hasAttribute('data-fuentes')) { e.preventDefault(); this.mostrarFuentes(a); }
     else if (a?.hasAttribute('data-ir')) this.seguir(e, a.getAttribute('data-ir')!, a.textContent?.trim());
     else if (!a && this.prosa()?.nativeElement.contains(objetivo)) this.lector()?.seleccionar(objetivo);
