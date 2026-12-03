@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 4217
+palabras: 4255
 fuentes:
   - "https://github.com/AlejandroPico/Relitree/blob/main/agentes.md"
   - "https://plato.stanford.edu/entries/concept-religion/"
@@ -235,6 +235,10 @@ fuentes:
   - "https://academic.oup.com/reference/62376/reference-article-abstract/554973229"
   - "https://www.nli.org.il/en/at-your-service/announcements/beta-israel"
   - "https://www.nli.org.il/media/4svhvo2r/ancient-beta-israel-orit-transported-to-western-wall-from-nli-on-sigd.pdf"
+  - "https://www.mdpi.com/2077-1444/11/2/85"
+  - "https://www.metmuseum.org/essays/the-gods-and-goddesses-of-canaan"
+  - "https://www.cambridge.org/core/books/abs/handbook-of-ancient-religions/religion-in-ancient-ugarit/D748DF7F68F44FDE8B34BAED0A2DB597"
+  - "https://www.sbl-site.org/wp-content/uploads/2024/11/Pardee.pdf"
 ---
 
 # Glosario general
@@ -773,6 +777,10 @@ Masortí designa una red vinculada al [[judaismo-conservador|judaísmo conservad
 
 **Masbuta.** Bautismo completo en agua corriente en el [[mandeismo|mandeísmo]]. **Orit.** Corpus de Escrituras en ge’ez de [[beta-israel|Beta Israel]]. **Qes.** Sacerdote de la tradición judía etíope. [208, 209, 210, 211]
 
+## Garizim, Athirat y Baal
+
+**Garizim.** Monte elegido según la tradición [[samaritanismo|samaritana]]. **Athirat.** Figura divina de los repertorios ugaríticos. **Baal.** Título semítico noroccidental de señorío que, según el contexto, designa a la divinidad de la tormenta en los repertorios de la [[cananea|religión cananea]]. [212, 213, 214, 215]
+
 ## Fuentes
 
 - Relitree. [Guía para agentes y colaboradores](https://github.com/AlejandroPico/Relitree/blob/main/agentes.md).
@@ -1007,3 +1015,7 @@ Masortí designa una red vinculada al [[judaismo-conservador|judaísmo conservad
 209. [Oxford Research Encyclopedia of Religion, Ethiopian Jews](https://academic.oup.com/reference/62376/reference-article-abstract/554973229).
 210. [Biblioteca Nacional de Israel, digitalización de libros sagrados de Beta Israel](https://www.nli.org.il/en/at-your-service/announcements/beta-israel).
 211. [Biblioteca Nacional de Israel, documentación sobre el Orit y su uso en Sigd](https://www.nli.org.il/media/4svhvo2r/ancient-beta-israel-orit-transported-to-western-wall-from-nli-on-sigd.pdf).
+212. [The Samaritan and Jewish Versions of the Pentateuch: A Survey](https://www.mdpi.com/2077-1444/11/2/85).
+213. [Metropolitan Museum of Art, The Gods and Goddesses of Canaan](https://www.metmuseum.org/essays/the-gods-and-goddesses-of-canaan).
+214. [Mark S. Smith, Religion in Ancient Ugarit](https://www.cambridge.org/core/books/abs/handbook-of-ancient-religions/religion-in-ancient-ugarit/D748DF7F68F44FDE8B34BAED0A2DB597).
+215. [Dennis Pardee, Ritual and Cult at Ugarit](https://www.sbl-site.org/wp-content/uploads/2024/11/Pardee.pdf).

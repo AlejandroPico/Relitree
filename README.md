@@ -1,6 +1,8 @@
 # Relitree
 
-**Versión 1.8.6**
+**Versión 1.8.7**
+
+Entrega 26.5. Publicadas las fichas de [Samaritanismo](enciclopedia/es/religiones/samaritanismo.md) y [Religión cananea](enciclopedia/es/religiones/cananea.md).
 
 Entrega 26.4. Publicadas las fichas de [Mandeísmo](enciclopedia/es/religiones/mandeismo.md) y [Beta Israel](enciclopedia/es/religiones/beta-israel.md).
 

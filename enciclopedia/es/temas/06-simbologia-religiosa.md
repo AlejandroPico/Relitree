@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 4043
+palabras: 4088
 fuentes:
   - "https://resources.metmuseum.org/resources/metpublications/pdf/The_Art_of_South_and_Southeast_Asia_A_Resource_for_Educators.pdf"
   - "https://github.com/AlejandroPico/Relitree/blob/main/agentes.md"
@@ -198,6 +198,11 @@ fuentes:
   - "https://mandaeanpriests.exeter.ac.uk/the-mandaeans/about"
   - "https://www.nli.org.il/media/4svhvo2r/ancient-beta-israel-orit-transported-to-western-wall-from-nli-on-sigd.pdf"
   - "https://main.knesset.gov.il/en/about/lexicon/pages/sigd.aspx"
+  - "https://resolve.cambridge.org/core/services/aop-cambridge-core/content/view/DF4B36DC1118F3DDAF3A060C7B4878CC/9781009459624AR.pdf/between_yahwism_and_judaism.pdf#page=44"
+  - "https://www.mdpi.com/2077-1444/11/2/85"
+  - "https://oyc.yale.edu/sites/default/files/canaanite-religion.pdf"
+  - "https://www.religionswissenschaft.uzh.ch/dam/jcr%3A1843015d-e29c-43ff-9ca4-dbb5d9f58e8f/Uehlinger%20%282004%29%2C%20Visual%20Presentation%20Israel.pdf"
+  - "https://www.mdpi.com/2077-1444/10/3/211"
 ---
 
 # Simbología religiosa comparada
@@ -606,6 +611,10 @@ El recipiente elegido para los [[saduceos]] alude al debate sobre el incienso de
 
 El darfash del [[mandeismo|mandeísmo]] es un estandarte cuya tela y disposición se documentan en imágenes y registros de culto. Para [[beta-israel|Beta Israel]], el atlas usa un motivo propio que alude al Orit y a la lectura de la alianza en Sigd. [180, 181, 182, 183]
 
+## Garizim y el motivo vegetal levantino
+
+El monte Garizim es lugar elegido y centro de culto del [[samaritanismo|Samaritanismo]]. El árbol que identifica a la [[cananea|religión cananea]] en el atlas remite a motivos de las artes levantinas. La identificación de una figura vegetal con una divinidad en una pieza requiere indicios adicionales. [184, 185, 186, 187, 188]
+
 ## Fuentes
 
 - The Metropolitan Museum of Art. [The Art of South and Southeast Asia: A Resource for Educators](https://resources.metmuseum.org/resources/metpublications/pdf/The_Art_of_South_and_Southeast_Asia_A_Resource_for_Educators.pdf). Apartados de iconografía budista.
@@ -804,3 +813,8 @@ El darfash del [[mandeismo|mandeísmo]] es un estandarte cuya tela y disposició
 181. [Universidad de Exeter, The Worlds of Mandaean Priests, proyecto y archivo](https://mandaeanpriests.exeter.ac.uk/the-mandaeans/about).
 182. [Biblioteca Nacional de Israel, documentación sobre el Orit y su uso en Sigd](https://www.nli.org.il/media/4svhvo2r/ancient-beta-israel-orit-transported-to-western-wall-from-nli-on-sigd.pdf).
 183. [Knéset, Sigd: festividad de los judíos etíopes](https://main.knesset.gov.il/en/about/lexicon/pages/sigd.aspx).
+184. [Between Yahwism and Judaism, Cambridge University Press](https://resolve.cambridge.org/core/services/aop-cambridge-core/content/view/DF4B36DC1118F3DDAF3A060C7B4878CC/9781009459624AR.pdf/between_yahwism_and_judaism.pdf#page=44).
+185. [The Samaritan and Jewish Versions of the Pentateuch: A Survey](https://www.mdpi.com/2077-1444/11/2/85).
+186. [Yale University, Canaanite Religion](https://oyc.yale.edu/sites/default/files/canaanite-religion.pdf).
+187. [Christoph Uehlinger, Visual Representation of Deities in ancient Israel](https://www.religionswissenschaft.uzh.ch/dam/jcr%3A1843015d-e29c-43ff-9ca4-dbb5d9f58e8f/Uehlinger%20%282004%29%2C%20Visual%20Presentation%20Israel.pdf).
+188. [The Inscriptions of Kuntillet ’Ajrud, Religions](https://www.mdpi.com/2077-1444/10/3/211).

@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 4087
+palabras: 4127
 fuentes:
   - "https://www.pewresearch.org/religion/2025/06/09/how-the-global-religious-landscape-changed-from-2010-to-2020/"
   - "https://www.pewresearch.org/religion/feature/religious-composition-by-country-2010-2020/"
@@ -226,6 +226,10 @@ fuentes:
   - "https://www.gov.uk/government/publications/iraq-country-policy-and-information-notes/country-policy-and-information-note-religious-minorities-iraq-september-2024-accessible"
   - "https://academic.oup.com/book/61809/chapter-abstract/546663176"
   - "https://www.cbs.gov.il/he/mediarelease/DocLib/2024/371/11_24_371e.pdf"
+  - "https://www.israelite-samaritans.com/history/"
+  - "https://www.israelite-samaritans.com/about-israelite-samaritans/population-survey/"
+  - "https://archeologie.culture.gouv.fr/proche-orient/en/ugarit-ras-shamra"
+  - "https://www.southern.edu/administration/archaeology/lachish/docs/articles/Itamar_Weissbein_Yosef_Garfinkel_Michael.pdf"
 ---
 
 # Mapa religioso actual: demografía y tendencias
@@ -642,6 +646,10 @@ Para situar al [[judaismo-ortodoxo|judaísmo ortodoxo moderno]] interesa precisa
 
 Los directorios y archivos del [[mandeismo|mandeísmo]] documentan comunidades del sur de Mesopotamia y la diáspora. La estadística de población de origen etíope en Israel aporta un marco para estudiar [[beta-israel|Beta Israel]]. Los recuentos de población y la asistencia religiosa miden cosas distintas. [204, 205, 206, 207]
 
+## Garizim y Holón
+
+La comunidad [[samaritanismo|samaritana]] se organiza hoy en torno al monte Garizim y Holón. El instituto comunitario publica recuentos fechados. La localización histórica de los cultos de [[cananea|Canaán]] se puede consultar por separado en los planos y excavaciones de cada ciudad. [208, 209, 210, 211]
+
 ## Fuentes
 
 - Conrad Hackett y colaboradores. [How the Global Religious Landscape Changed From 2010 to 2020](https://www.pewresearch.org/religion/2025/06/09/how-the-global-religious-landscape-changed-from-2010-to-2020/). Pew Research Center, 2025.
@@ -867,3 +875,7 @@ Los directorios y archivos del [[mandeismo|mandeísmo]] documentan comunidades d
 205. [UK Home Office, Religious Minorities in Iraq, septiembre de 2024](https://www.gov.uk/government/publications/iraq-country-policy-and-information-notes/country-policy-and-information-note-religious-minorities-iraq-september-2024-accessible).
 206. [Oxford University Press, Ethiopian Jews: From Beta Israel to Ethiopian Israelis](https://academic.oup.com/book/61809/chapter-abstract/546663176).
 207. [Oficina Central de Estadística de Israel, población de origen etíope, datos con ocasión de Sigd](https://www.cbs.gov.il/he/mediarelease/DocLib/2024/371/11_24_371e.pdf).
+208. [Israelite Samaritan Information Institute, historia](https://www.israelite-samaritans.com/history/).
+209. [Israelite Samaritan Information Institute, recuento de población](https://www.israelite-samaritans.com/about-israelite-samaritans/population-survey/).
+210. [Ministère de la Culture, Ugarit–Ras Shamra](https://archeologie.culture.gouv.fr/proche-orient/en/ugarit-ras-shamra).
+211. [Itamar Weissbein y colaboradores, The Level VI North-East Temple at Tel Lachish](https://www.southern.edu/administration/archaeology/lachish/docs/articles/Itamar_Weissbein_Yosef_Garfinkel_Michael.pdf).

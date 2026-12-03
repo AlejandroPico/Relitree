@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 4062
+palabras: 4096
 fuentes:
   - "https://www.press.jhu.edu/books/title/1644/genealogies-religion"
   - "https://plato.stanford.edu/entries/concept-religion/"
@@ -264,6 +264,10 @@ fuentes:
   - "https://nyupress.org/9780814746646/the-beta-israel/"
   - "https://ethiopianjhc.org.il/en/aliyah-and-attempts-at-aliyah/"
   - "https://www.cambridge.org/core/journals/antiquity/article/archaeology-of-complexity-and-cosmopolitanism-in-medieval-ethiopia-an-introduction/4F3CD1227F4A53E7732F4DAD9BE21F30"
+  - "https://resolve.cambridge.org/core/services/aop-cambridge-core/content/view/DF4B36DC1118F3DDAF3A060C7B4878CC/9781009459624AR.pdf/between_yahwism_and_judaism.pdf#page=44"
+  - "https://www.researchgate.net/publication/278408587_Samaritan_Self-Consciousness_in_the_First_Half_of_the_Second_Century_BCE_in_Light_of_the_Inscriptions_from_Mount_Gerizim_and_Delos"
+  - "https://ajaonline.org/wp-content/uploads/2021/06/aja.125.3.hasel_.pdf"
+  - "https://www.cambridge.org/core/journals/antiquity/article/abs/sceptres-of-lifesized-divine-statues-from-canaanite-lachish-and-hazor/EF4CB5E140AA376A63CBBBC760D52F1D"
 ---
 
 # Historia del estudio de las religiones
@@ -692,6 +696,10 @@ El estudio de los [[saduceos]] compara historiografía antigua, controversias le
 
 La historia del [[mandeismo|mandeísmo]] examina textos mandaicos, soportes de la Antigüedad tardía y archivos de la diáspora. El estudio de [[beta-israel|Beta Israel]] combina fuentes etíopes, manuscritos y registros de las migraciones a Israel. [238, 239, 240, 241, 242]
 
+## Epigrafía de Garizim y estratos de Hazor y Laquis
+
+La arqueología de Garizim y las inscripciones de Delos ayudan a situar la historia del [[samaritanismo|Samaritanismo]]. El estudio de la [[cananea|religión cananea]] coteja estratos, arquitectura, objetos y archivos con la procedencia de cada testimonio. [243, 244, 245, 246]
+
 ## Fuentes
 
 - Talal Asad. [Genealogies of Religion](https://www.press.jhu.edu/books/title/1644/genealogies-religion). Johns Hopkins University Press, 1993.
@@ -955,3 +963,7 @@ La historia del [[mandeismo|mandeísmo]] examina textos mandaicos, soportes de l
 240. [Steven Kaplan, The Beta Israel: Falasha in Ethiopia, NYU Press](https://nyupress.org/9780814746646/the-beta-israel/).
 241. [Ethiopian Jewry Heritage Center, Aliyah and Attempts at Aliyah](https://ethiopianjhc.org.il/en/aliyah-and-attempts-at-aliyah/).
 242. [Antiquity, historia y arqueología de la Etiopía medieval](https://www.cambridge.org/core/journals/antiquity/article/archaeology-of-complexity-and-cosmopolitanism-in-medieval-ethiopia-an-introduction/4F3CD1227F4A53E7732F4DAD9BE21F30).
+243. [Between Yahwism and Judaism, Cambridge University Press](https://resolve.cambridge.org/core/services/aop-cambridge-core/content/view/DF4B36DC1118F3DDAF3A060C7B4878CC/9781009459624AR.pdf/between_yahwism_and_judaism.pdf#page=44).
+244. [Samaritan Self-Consciousness in the First Half of the Second Century BCE, inscripciones de Garizim y Delos](https://www.researchgate.net/publication/278408587_Samaritan_Self-Consciousness_in_the_First_Half_of_the_Second_Century_BCE_in_Light_of_the_Inscriptions_from_Mount_Gerizim_and_Delos).
+245. [Michael G. Hasel y colaboradores, el templo de Laquis](https://ajaonline.org/wp-content/uploads/2021/06/aja.125.3.hasel_.pdf).
+246. [Antiquity, Sceptres of life-sized divine statues from Canaanite Lachish and Hazor](https://www.cambridge.org/core/journals/antiquity/article/abs/sceptres-of-lifesized-divine-statues-from-canaanite-lachish-and-hazor/EF4CB5E140AA376A63CBBBC760D52F1D).

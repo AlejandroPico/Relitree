@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 4400
+palabras: 4439
 fuentes:
   - "https://ich.unesco.org/en/RL/vedic-chanting-00062"
   - "https://suttacentral.net/about"
@@ -229,6 +229,10 @@ fuentes:
   - "https://digitalcommons.butler.edu/facsch_papers/1065/"
   - "https://www.nli.org.il/en/at-your-service/announcements/beta-israel"
   - "https://www.nli.org.il/media/4svhvo2r/ancient-beta-israel-orit-transported-to-western-wall-from-nli-on-sigd.pdf"
+  - "https://www.mdpi.com/2077-1444/11/2/85"
+  - "https://academic.oup.com/edited-volume/61539/chapter-abstract/537125938"
+  - "https://www.cambridge.org/core/books/abs/handbook-of-ancient-religions/religion-in-ancient-ugarit/D748DF7F68F44FDE8B34BAED0A2DB597"
+  - "https://www.sbl-site.org/wp-content/uploads/2024/11/Pardee.pdf"
 ---
 
 # Textos sagrados del mundo comparados
@@ -671,6 +675,10 @@ Josefo sitúa a los [[saduceos]] en una controversia sobre leyes escritas y trad
 
 El [[mandeismo|mandeísmo]] transmite el Ginza Rba, el Libro mandeo de Juan y el Qolasta en mandaico. En [[beta-israel|Beta Israel]], el Orit y los textos litúrgicos se copian y leen en ge’ez. Los archivos distinguen la identificación del ejemplar y su función en el culto. [209, 210, 211, 212]
 
+## El Pentateuco samaritano y los archivos de Ugarit
+
+El [[samaritanismo|Samaritanismo]] transmite su Pentateuco en rollos y otras formas manuscritas. Las variantes sobre Garizim se pueden cotejar con otras transmisiones del texto. Para la [[cananea|religión cananea]], Ugarit conserva poemas y documentos rituales en tablillas, junto a archivos administrativos. [213, 214, 215, 216]
+
 ## Fuentes
 
 - UNESCO. [Tradition of Vedic chanting](https://ich.unesco.org/en/RL/vedic-chanting-00062).
@@ -899,3 +907,7 @@ El [[mandeismo|mandeísmo]] transmite el Ginza Rba, el Libro mandeo de Juan y el
 210. [Charles G. Häberl y James F. McGrath, The Mandaean Book of John: Text and Translation](https://digitalcommons.butler.edu/facsch_papers/1065/).
 211. [Biblioteca Nacional de Israel, digitalización de libros sagrados de Beta Israel](https://www.nli.org.il/en/at-your-service/announcements/beta-israel).
 212. [Biblioteca Nacional de Israel, documentación sobre el Orit y su uso en Sigd](https://www.nli.org.il/media/4svhvo2r/ancient-beta-israel-orit-transported-to-western-wall-from-nli-on-sigd.pdf).
+213. [The Samaritan and Jewish Versions of the Pentateuch: A Survey](https://www.mdpi.com/2077-1444/11/2/85).
+214. [The Samaritan Pentateuch and Its Value for Textual Criticism of the Hebrew Bible](https://academic.oup.com/edited-volume/61539/chapter-abstract/537125938).
+215. [Mark S. Smith, Religion in Ancient Ugarit](https://www.cambridge.org/core/books/abs/handbook-of-ancient-religions/religion-in-ancient-ugarit/D748DF7F68F44FDE8B34BAED0A2DB597).
+216. [Dennis Pardee, Ritual and Cult at Ugarit](https://www.sbl-site.org/wp-content/uploads/2024/11/Pardee.pdf).

@@ -4,6 +4,10 @@ El registro de entregas recoge el trabajo incorporado. Las fases pendientes deta
 
 ## Registro de entregas
 
+- [x] Relitree 1.8.7. Publicada 26.5. Fichas enlazadas desde Judaísmo y seis temas de E01 actualizados.
+  - [Samaritanismo](enciclopedia/es/religiones/samaritanismo.md). 10.009 palabras de cuerpo y 11 figuras acreditadas.
+  - [Religión cananea](enciclopedia/es/religiones/cananea.md). 10.062 palabras de cuerpo y 11 figuras acreditadas.
+
 - [x] Relitree 1.8.6. Publicada 26.4. Fichas enlazadas desde Judaísmo y seis temas de E01 actualizados.
   - [Mandeísmo](enciclopedia/es/religiones/mandeismo.md). 10.089 palabras de cuerpo y 12 figuras acreditadas.
   - [Beta Israel](enciclopedia/es/religiones/beta-israel.md). 10.011 palabras de cuerpo y 11 figuras acreditadas.

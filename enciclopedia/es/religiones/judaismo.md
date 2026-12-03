@@ -1,7 +1,7 @@
 ---
 estado: completo
 fase: E25
-palabras: 11527
+palabras: 11565
 titulo_indice: Judaísmo
 ficha_resumen: {"Periodo": "Hacia 516 o 515 a. e. c.–70 e. c.", "Ámbitos": "Judea, Samaria, Galilea y comunidades de la diáspora", "Marcos políticos": "Persa, helenístico, asmoneo, herodiano y romano", "Instituciones": "Templo, sacerdocio, sinagogas, hogares y asociaciones", "Fuentes": "Papiros de Elefantina, manuscritos del mar Muerto, Josefo, Filón, inscripciones y arqueología"}
 fuentes:
@@ -522,6 +522,10 @@ La ficha de los [[saduceos]] reúne las fuentes sobre la corriente judía del Se
 ## Mandeísmo y Beta Israel
 
 [[mandeismo|Mandeísmo]] presenta las hipótesis de origen, los textos mandaicos y la práctica del bautismo y otros ritos en Mesopotamia y la diáspora. [[beta-israel|Beta Israel]] sigue la historia del judaísmo etíope, el Orit, Sigd y las migraciones a Israel.
+
+## Samaritanismo y religiones del Levante antiguo
+
+[[samaritanismo|Samaritanismo]] sigue la historia del monte Garizim, el Pentateuco samaritano y las comunidades contemporáneas. [[cananea|Religión cananea]] estudia cultos y testimonios del Levante de la Edad del Bronce y sus relaciones posteriores con las ciudades fenicias y el yahvismo.
 
 ## Fuentes
 

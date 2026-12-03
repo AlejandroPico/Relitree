@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 3877
+palabras: 3914
 fuentes:
   - "https://aa.usno.navy.mil/faq/calendars"
   - "https://digitallibrary.un.org/record/4085431/files/A_AC.172_2025_L.2-EN.pdf"
@@ -205,6 +205,10 @@ fuentes:
   - "https://mandaeanpriests.exeter.ac.uk/items/show/123"
   - "https://main.knesset.gov.il/en/about/lexicon/pages/sigd.aspx"
   - "https://ethiopianjhc.org.il/en/the-sigd-holiday/"
+  - "https://www.israelite-samaritans.com/religion/calendar/"
+  - "https://www.israelite-samaritans.com/religion/passover/"
+  - "https://www.israelite-samaritans.com/religion/sukkah/"
+  - "https://www.sbl-site.org/wp-content/uploads/2024/11/Pardee.pdf"
 ---
 
 # Calendarios y festividades del mundo
@@ -619,6 +623,10 @@ En la ficha de los [[saduceos]], la disputa sobre el cómputo del ómer muestra 
 
 El [[mandeismo|mandeísmo]] celebra Parwanaya con actos de agua y reuniones comunitarias. En [[beta-israel|Beta Israel]], Sigd reúne oración, ayuno y lectura de la Escritura cincuenta días después de Yom Kipur. [187, 188, 189, 190]
 
+## Las peregrinaciones a Garizim y los rituales de Ugarit
+
+El [[samaritanismo|Samaritanismo]] articula el calendario con lecturas y peregrinaciones al monte Garizim. Los documentos de Ugarit que se examinan en la ficha de [[cananea|religión cananea]] permiten seguir el orden de fechas, ofrendas y destinatarios en ceremonias antiguas. [191, 192, 193, 194]
+
 ## Fuentes
 
 - U.S. Naval Observatory. [Introduction to Calendars](https://aa.usno.navy.mil/faq/calendars).
@@ -823,3 +831,7 @@ El [[mandeismo|mandeísmo]] celebra Parwanaya con actos de agua y reuniones comu
 188. [Universidad de Exeter, Yuhana Nashmi, celebración de Parwanaya en Juzestán, 2015](https://mandaeanpriests.exeter.ac.uk/items/show/123).
 189. [Knéset, Sigd: festividad de los judíos etíopes](https://main.knesset.gov.il/en/about/lexicon/pages/sigd.aspx).
 190. [Ethiopian Jewry Heritage Center, The Sigd Holiday](https://ethiopianjhc.org.il/en/the-sigd-holiday/).
+191. [Israelite Samaritan Information Institute, calendario](https://www.israelite-samaritans.com/religion/calendar/).
+192. [Israelite Samaritan Information Institute, Pascua](https://www.israelite-samaritans.com/religion/passover/).
+193. [Israelite Samaritan Information Institute, Sucot](https://www.israelite-samaritans.com/religion/sukkah/).
+194. [Dennis Pardee, Ritual and Cult at Ugarit](https://www.sbl-site.org/wp-content/uploads/2024/11/Pardee.pdf).
