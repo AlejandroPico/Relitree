@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 3848
+palabras: 3877
 fuentes:
   - "https://aa.usno.navy.mil/faq/calendars"
   - "https://digitallibrary.un.org/record/4085431/files/A_AC.172_2025_L.2-EN.pdf"
@@ -201,6 +201,10 @@ fuentes:
   - "https://www.sefaria.org/Menachot.65"
   - "https://www.sefaria.org/Mishneh_Torah%2C_Sabbath.1"
   - "https://etzion.org.il/en/halakha/studies-halakha/who-is-authorized-to-define-pikuach-nefesh"
+  - "https://mandaeanpriests.exeter.ac.uk/festivals"
+  - "https://mandaeanpriests.exeter.ac.uk/items/show/123"
+  - "https://main.knesset.gov.il/en/about/lexicon/pages/sigd.aspx"
+  - "https://ethiopianjhc.org.il/en/the-sigd-holiday/"
 ---
 
 # Calendarios y festividades del mundo
@@ -611,6 +615,10 @@ El [[judaismo-reconst|judaísmo reconstruccionista]] incluye sábados y fiestas 
 
 En la ficha de los [[saduceos]], la disputa sobre el cómputo del ómer muestra cómo interpretar una expresión de la Torá afecta a la fecha de Shavuot. El [[judaismo-ortodoxo|judaísmo ortodoxo moderno]] sitúa Shabat en la relación entre descanso, culto y obligaciones en la sociedad contemporánea. [184, 185, 186]
 
+## Parwanaya y Sigd
+
+El [[mandeismo|mandeísmo]] celebra Parwanaya con actos de agua y reuniones comunitarias. En [[beta-israel|Beta Israel]], Sigd reúne oración, ayuno y lectura de la Escritura cincuenta días después de Yom Kipur. [187, 188, 189, 190]
+
 ## Fuentes
 
 - U.S. Naval Observatory. [Introduction to Calendars](https://aa.usno.navy.mil/faq/calendars).
@@ -811,3 +819,7 @@ En la ficha de los [[saduceos]], la disputa sobre el cómputo del ómer muestra 
 184. [Sefaria, Talmud de Babilonia, Menajot 65](https://www.sefaria.org/Menachot.65).
 185. [Sefaria, Mishné Torá, reglas de Shabat](https://www.sefaria.org/Mishneh_Torah%2C_Sabbath.1).
 186. [Torat Har Etzion, debate sobre pikuaj néfesh](https://etzion.org.il/en/halakha/studies-halakha/who-is-authorized-to-define-pikuach-nefesh).
+187. [Universidad de Exeter, festividades](https://mandaeanpriests.exeter.ac.uk/festivals).
+188. [Universidad de Exeter, Yuhana Nashmi, celebración de Parwanaya en Juzestán, 2015](https://mandaeanpriests.exeter.ac.uk/items/show/123).
+189. [Knéset, Sigd: festividad de los judíos etíopes](https://main.knesset.gov.il/en/about/lexicon/pages/sigd.aspx).
+190. [Ethiopian Jewry Heritage Center, The Sigd Holiday](https://ethiopianjhc.org.il/en/the-sigd-holiday/).

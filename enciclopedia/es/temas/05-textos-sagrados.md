@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 4356
+palabras: 4400
 fuentes:
   - "https://ich.unesco.org/en/RL/vedic-chanting-00062"
   - "https://suttacentral.net/about"
@@ -225,6 +225,10 @@ fuentes:
   - "https://jps.org/books/contemporary-humanistic-judaism/"
   - "https://shj.org/living-humanistic-judaism/celebrate-holidays/"
   - "https://www.attalus.org/translate/aj_13c.html"
+  - "https://www.iranicaonline.org/articles/mandaeans-2-religion/"
+  - "https://digitalcommons.butler.edu/facsch_papers/1065/"
+  - "https://www.nli.org.il/en/at-your-service/announcements/beta-israel"
+  - "https://www.nli.org.il/media/4svhvo2r/ancient-beta-israel-orit-transported-to-western-wall-from-nli-on-sigd.pdf"
 ---
 
 # Textos sagrados del mundo comparados
@@ -663,6 +667,10 @@ La serie Kol Haneshamah del [[judaismo-reconst|judaísmo reconstruccionista]] co
 
 Josefo sitúa a los [[saduceos]] en una controversia sobre leyes escritas y tradiciones transmitidas. El [[judaismo-ortodoxo|judaísmo ortodoxo moderno]] estudia la Torá escrita y la tradición oral mediante géneros que incluyen códigos, comentarios y responsa. [171, 208]
 
+## Manuscritos, lengua y lectura ritual
+
+El [[mandeismo|mandeísmo]] transmite el Ginza Rba, el Libro mandeo de Juan y el Qolasta en mandaico. En [[beta-israel|Beta Israel]], el Orit y los textos litúrgicos se copian y leen en ge’ez. Los archivos distinguen la identificación del ejemplar y su función en el culto. [209, 210, 211, 212]
+
 ## Fuentes
 
 - UNESCO. [Tradition of Vedic chanting](https://ich.unesco.org/en/RL/vedic-chanting-00062).
@@ -887,3 +895,7 @@ Josefo sitúa a los [[saduceos]] en una controversia sobre leyes escritas y trad
 206. [Adam Chalom y Jodi Kornfeld, Contemporary Humanistic Judaism, Jewish Publication Society](https://jps.org/books/contemporary-humanistic-judaism/).
 207. [Society for Humanistic Judaism, materiales para celebrar las fiestas](https://shj.org/living-humanistic-judaism/celebrate-holidays/).
 208. [Flavio Josefo, Antigüedades XIII, traducción en Attalus](https://www.attalus.org/translate/aj_13c.html).
+209. [Kurt Rudolph, Mandaeans II. The Mandaean Religion, Encyclopaedia Iranica](https://www.iranicaonline.org/articles/mandaeans-2-religion/).
+210. [Charles G. Häberl y James F. McGrath, The Mandaean Book of John: Text and Translation](https://digitalcommons.butler.edu/facsch_papers/1065/).
+211. [Biblioteca Nacional de Israel, digitalización de libros sagrados de Beta Israel](https://www.nli.org.il/en/at-your-service/announcements/beta-israel).
+212. [Biblioteca Nacional de Israel, documentación sobre el Orit y su uso en Sigd](https://www.nli.org.il/media/4svhvo2r/ancient-beta-israel-orit-transported-to-western-wall-from-nli-on-sigd.pdf).

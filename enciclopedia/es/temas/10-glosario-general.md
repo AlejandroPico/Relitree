@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 4192
+palabras: 4217
 fuentes:
   - "https://github.com/AlejandroPico/Relitree/blob/main/agentes.md"
   - "https://plato.stanford.edu/entries/concept-religion/"
@@ -231,6 +231,10 @@ fuentes:
   - "https://www.cambridge.org/core/books/abs/cambridge-history-of-judaism/sadducees-their-history-and-doctrines/7E9A58EBB40C3153D777BC6B20A1AF9D"
   - "https://www.deutsche-biographie.de/118774522.html"
   - "https://www.sefaria.org/topics/samson-raphael-hirsch"
+  - "https://mandaeanpriests.exeter.ac.uk/items/show/36"
+  - "https://academic.oup.com/reference/62376/reference-article-abstract/554973229"
+  - "https://www.nli.org.il/en/at-your-service/announcements/beta-israel"
+  - "https://www.nli.org.il/media/4svhvo2r/ancient-beta-israel-orit-transported-to-western-wall-from-nli-on-sigd.pdf"
 ---
 
 # Glosario general
@@ -765,6 +769,10 @@ Masortí designa una red vinculada al [[judaismo-conservador|judaísmo conservad
 
 **Saduceos.** Corriente judía del Segundo Templo citada por Josefo, el Nuevo Testamento y textos rabínicos. **Torah im Derekh Eretz.** Expresión rabínica que Samson Raphael Hirsch tomó como referencia para una propuesta de formación en el [[judaismo-ortodoxo|judaísmo ortodoxo moderno]]. [205, 206, 207]
 
+## Masbuta, Orit y qes
+
+**Masbuta.** Bautismo completo en agua corriente en el [[mandeismo|mandeísmo]]. **Orit.** Corpus de Escrituras en ge’ez de [[beta-israel|Beta Israel]]. **Qes.** Sacerdote de la tradición judía etíope. [208, 209, 210, 211]
+
 ## Fuentes
 
 - Relitree. [Guía para agentes y colaboradores](https://github.com/AlejandroPico/Relitree/blob/main/agentes.md).
@@ -995,3 +1003,7 @@ Masortí designa una red vinculada al [[judaismo-conservador|judaísmo conservad
 205. [The Cambridge History of Judaism, The Sadducees: Their History and Doctrines](https://www.cambridge.org/core/books/abs/cambridge-history-of-judaism/sadducees-their-history-and-doctrines/7E9A58EBB40C3153D777BC6B20A1AF9D).
 206. [Deutsche Biographie, Samson Raphael Hirsch](https://www.deutsche-biographie.de/118774522.html).
 207. [Sefaria, obras de Samson Raphael Hirsch](https://www.sefaria.org/topics/samson-raphael-hirsch).
+208. [Universidad de Exeter, Masbuta, Sydney, 2014](https://mandaeanpriests.exeter.ac.uk/items/show/36).
+209. [Oxford Research Encyclopedia of Religion, Ethiopian Jews](https://academic.oup.com/reference/62376/reference-article-abstract/554973229).
+210. [Biblioteca Nacional de Israel, digitalización de libros sagrados de Beta Israel](https://www.nli.org.il/en/at-your-service/announcements/beta-israel).
+211. [Biblioteca Nacional de Israel, documentación sobre el Orit y su uso en Sigd](https://www.nli.org.il/media/4svhvo2r/ancient-beta-israel-orit-transported-to-western-wall-from-nli-on-sigd.pdf).

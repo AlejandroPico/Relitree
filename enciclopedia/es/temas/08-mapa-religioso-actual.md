@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 4045
+palabras: 4087
 fuentes:
   - "https://www.pewresearch.org/religion/2025/06/09/how-the-global-religious-landscape-changed-from-2010-to-2020/"
   - "https://www.pewresearch.org/religion/feature/religious-composition-by-country-2010-2020/"
@@ -222,6 +222,10 @@ fuentes:
   - "https://shj.org/connect/find-a-community/"
   - "https://www.pewresearch.org/religious-landscape-study/2016/03/08/israels-religiously-divided-society/"
   - "https://nishmaresearch.com/assets/pdf/REPORT%20-%20Nishma%20Jewish%20Community%20Profile%20March%202023.pdf"
+  - "https://mandaeanpriests.exeter.ac.uk/geolocation/map/browse"
+  - "https://www.gov.uk/government/publications/iraq-country-policy-and-information-notes/country-policy-and-information-note-religious-minorities-iraq-september-2024-accessible"
+  - "https://academic.oup.com/book/61809/chapter-abstract/546663176"
+  - "https://www.cbs.gov.il/he/mediarelease/DocLib/2024/371/11_24_371e.pdf"
 ---
 
 # Mapa religioso actual: demografía y tendencias
@@ -634,6 +638,10 @@ Los directorios del [[judaismo-reconst|judaísmo reconstruccionista]] y el [[jud
 
 Para situar al [[judaismo-ortodoxo|judaísmo ortodoxo moderno]] interesa precisar si se mide la identidad que declara una persona o su adscripción a una institución. En Israel, categorías como dati y haredí responden a un marco de encuesta diferente del estadounidense. [167, 202, 203]
 
+## Diáspora mandea y población judía de origen etíope
+
+Los directorios y archivos del [[mandeismo|mandeísmo]] documentan comunidades del sur de Mesopotamia y la diáspora. La estadística de población de origen etíope en Israel aporta un marco para estudiar [[beta-israel|Beta Israel]]. Los recuentos de población y la asistencia religiosa miden cosas distintas. [204, 205, 206, 207]
+
 ## Fuentes
 
 - Conrad Hackett y colaboradores. [How the Global Religious Landscape Changed From 2010 to 2020](https://www.pewresearch.org/religion/2025/06/09/how-the-global-religious-landscape-changed-from-2010-to-2020/). Pew Research Center, 2025.
@@ -855,3 +863,7 @@ Para situar al [[judaismo-ortodoxo|judaísmo ortodoxo moderno]] interesa precisa
 201. [Society for Humanistic Judaism, directorio de comunidades](https://shj.org/connect/find-a-community/).
 202. [Pew Research Center, Israel’s Religiously Divided Society](https://www.pewresearch.org/religious-landscape-study/2016/03/08/israels-religiously-divided-society/).
 203. [Nishma Research, Jewish Community Profile, encuesta de 2023](https://nishmaresearch.com/assets/pdf/REPORT%20-%20Nishma%20Jewish%20Community%20Profile%20March%202023.pdf).
+204. [Universidad de Exeter, mapa del proyecto y registros localizados](https://mandaeanpriests.exeter.ac.uk/geolocation/map/browse).
+205. [UK Home Office, Religious Minorities in Iraq, septiembre de 2024](https://www.gov.uk/government/publications/iraq-country-policy-and-information-notes/country-policy-and-information-note-religious-minorities-iraq-september-2024-accessible).
+206. [Oxford University Press, Ethiopian Jews: From Beta Israel to Ethiopian Israelis](https://academic.oup.com/book/61809/chapter-abstract/546663176).
+207. [Oficina Central de Estadística de Israel, población de origen etíope, datos con ocasión de Sigd](https://www.cbs.gov.il/he/mediarelease/DocLib/2024/371/11_24_371e.pdf).

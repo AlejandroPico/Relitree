@@ -1,6 +1,8 @@
 # Relitree
 
-**Versión 1.8.5**
+**Versión 1.8.6**
+
+Entrega 26.4. Publicadas las fichas de [Mandeísmo](enciclopedia/es/religiones/mandeismo.md) y [Beta Israel](enciclopedia/es/religiones/beta-israel.md).
 
 Las imágenes de los artículos se pueden ampliar pulsándolas en el lector.
 

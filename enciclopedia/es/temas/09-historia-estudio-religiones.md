@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 4029
+palabras: 4062
 fuentes:
   - "https://www.press.jhu.edu/books/title/1644/genealogies-religion"
   - "https://plato.stanford.edu/entries/concept-religion/"
@@ -259,6 +259,11 @@ fuentes:
   - "https://www.journals.uchicago.edu/doi/10.2307/3210097"
   - "https://www.jstor.org/stable/j.ctt1d4v0sk"
   - "https://www.yu.edu/about/history"
+  - "https://www.iranicaonline.org/articles/mandaeans/mandaeans-i-history/"
+  - "https://onlinelibrary.wiley.com/doi/10.1111/j.1749-8171.2012.00349.x"
+  - "https://nyupress.org/9780814746646/the-beta-israel/"
+  - "https://ethiopianjhc.org.il/en/aliyah-and-attempts-at-aliyah/"
+  - "https://www.cambridge.org/core/journals/antiquity/article/archaeology-of-complexity-and-cosmopolitanism-in-medieval-ethiopia-an-introduction/4F3CD1227F4A53E7732F4DAD9BE21F30"
 ---
 
 # Historia del estudio de las religiones
@@ -683,6 +688,10 @@ Los archivos del [[judaismo-reconst|judaísmo reconstruccionista]] permiten comp
 
 El estudio de los [[saduceos]] compara historiografía antigua, controversias legales y evidencias del Segundo Templo. El [[judaismo-ortodoxo|judaísmo ortodoxo moderno]] se puede seguir además a través de programas educativos, archivos congregacionales y escritos de sus dirigentes. [234, 235, 236, 237]
 
+## Fuentes sobre formación y desplazamientos
+
+La historia del [[mandeismo|mandeísmo]] examina textos mandaicos, soportes de la Antigüedad tardía y archivos de la diáspora. El estudio de [[beta-israel|Beta Israel]] combina fuentes etíopes, manuscritos y registros de las migraciones a Israel. [238, 239, 240, 241, 242]
+
 ## Fuentes
 
 - Talal Asad. [Genealogies of Religion](https://www.press.jhu.edu/books/title/1644/genealogies-religion). Johns Hopkins University Press, 1993.
@@ -941,3 +950,8 @@ El estudio de los [[saduceos]] compara historiografía antigua, controversias le
 235. [Lawrence H. Schiffman, The New Halakhic Letter (4QMMT) and the Origins of the Dead Sea Sect](https://www.journals.uchicago.edu/doi/10.2307/3210097).
 236. [Marc D. Angel, Modern Orthodox Judaism: A Documentary History](https://www.jstor.org/stable/j.ctt1d4v0sk).
 237. [Yeshiva University, historia institucional](https://www.yu.edu/about/history).
+238. [Kurt Rudolph, Mandaeans I. History, Encyclopaedia Iranica](https://www.iranicaonline.org/articles/mandaeans/mandaeans-i-history/).
+239. [Mandaeism in Antiquity and the Antiquity of Mandaeism, Religion Compass](https://onlinelibrary.wiley.com/doi/10.1111/j.1749-8171.2012.00349.x).
+240. [Steven Kaplan, The Beta Israel: Falasha in Ethiopia, NYU Press](https://nyupress.org/9780814746646/the-beta-israel/).
+241. [Ethiopian Jewry Heritage Center, Aliyah and Attempts at Aliyah](https://ethiopianjhc.org.il/en/aliyah-and-attempts-at-aliyah/).
+242. [Antiquity, historia y arqueología de la Etiopía medieval](https://www.cambridge.org/core/journals/antiquity/article/archaeology-of-complexity-and-cosmopolitanism-in-medieval-ethiopia-an-introduction/4F3CD1227F4A53E7732F4DAD9BE21F30).

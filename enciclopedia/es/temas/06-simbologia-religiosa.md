@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 4002
+palabras: 4043
 fuentes:
   - "https://resources.metmuseum.org/resources/metpublications/pdf/The_Art_of_South_and_Southeast_Asia_A_Resource_for_Educators.pdf"
   - "https://github.com/AlejandroPico/Relitree/blob/main/agentes.md"
@@ -194,6 +194,10 @@ fuentes:
   - "https://shj.org/about-shj/"
   - "https://www.sefaria.org/Jerusalem_Talmud_Yoma.1.5.5"
   - "https://www.yu.edu/yeshiva-college/about"
+  - "https://www.iranicaonline.org/articles/mandaeans-2-religion/"
+  - "https://mandaeanpriests.exeter.ac.uk/the-mandaeans/about"
+  - "https://www.nli.org.il/media/4svhvo2r/ancient-beta-israel-orit-transported-to-western-wall-from-nli-on-sigd.pdf"
+  - "https://main.knesset.gov.il/en/about/lexicon/pages/sigd.aspx"
 ---
 
 # Simbología religiosa comparada
@@ -598,6 +602,10 @@ El libro abierto elegido para el [[judaismo-reconst|judaísmo reconstruccionista
 
 El recipiente elegido para los [[saduceos]] alude al debate sobre el incienso de Yom Kipur. El rollo y el libro del [[judaismo-ortodoxo|judaísmo ortodoxo moderno]] evocan el estudio de la Torá y la educación general. Son motivos dibujados por Relitree. [178, 179]
 
+## El darfash y el libro de la alianza
+
+El darfash del [[mandeismo|mandeísmo]] es un estandarte cuya tela y disposición se documentan en imágenes y registros de culto. Para [[beta-israel|Beta Israel]], el atlas usa un motivo propio que alude al Orit y a la lectura de la alianza en Sigd. [180, 181, 182, 183]
+
 ## Fuentes
 
 - The Metropolitan Museum of Art. [The Art of South and Southeast Asia: A Resource for Educators](https://resources.metmuseum.org/resources/metpublications/pdf/The_Art_of_South_and_Southeast_Asia_A_Resource_for_Educators.pdf). Apartados de iconografía budista.
@@ -792,3 +800,7 @@ El recipiente elegido para los [[saduceos]] alude al debate sobre el incienso de
 177. [Society for Humanistic Judaism, historia y organización](https://shj.org/about-shj/).
 178. [Sefaria, Talmud de Jerusalén, Yoma 1:5:5](https://www.sefaria.org/Jerusalem_Talmud_Yoma.1.5.5).
 179. [Yeshiva University, historia y perfil de Yeshiva College](https://www.yu.edu/yeshiva-college/about).
+180. [Kurt Rudolph, Mandaeans II. The Mandaean Religion, Encyclopaedia Iranica](https://www.iranicaonline.org/articles/mandaeans-2-religion/).
+181. [Universidad de Exeter, The Worlds of Mandaean Priests, proyecto y archivo](https://mandaeanpriests.exeter.ac.uk/the-mandaeans/about).
+182. [Biblioteca Nacional de Israel, documentación sobre el Orit y su uso en Sigd](https://www.nli.org.il/media/4svhvo2r/ancient-beta-israel-orit-transported-to-western-wall-from-nli-on-sigd.pdf).
+183. [Knéset, Sigd: festividad de los judíos etíopes](https://main.knesset.gov.il/en/about/lexicon/pages/sigd.aspx).

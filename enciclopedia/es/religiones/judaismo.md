@@ -1,7 +1,7 @@
 ---
 estado: completo
 fase: E25
-palabras: 11489
+palabras: 11527
 titulo_indice: Judaísmo
 ficha_resumen: {"Periodo": "Hacia 516 o 515 a. e. c.–70 e. c.", "Ámbitos": "Judea, Samaria, Galilea y comunidades de la diáspora", "Marcos políticos": "Persa, helenístico, asmoneo, herodiano y romano", "Instituciones": "Templo, sacerdocio, sinagogas, hogares y asociaciones", "Fuentes": "Papiros de Elefantina, manuscritos del mar Muerto, Josefo, Filón, inscripciones y arqueología"}
 fuentes:
@@ -518,6 +518,10 @@ La ficha de [[judaismo-helenistico|Judaísmo helenístico]] sigue la traducción
 ## Saduceos y ortodoxia moderna
 
 La ficha de los [[saduceos]] reúne las fuentes sobre la corriente judía del Segundo Templo, sus debates legales y el final de sus instituciones. El [[judaismo-ortodoxo|judaísmo ortodoxo moderno]] se estudia desde las congregaciones de Hirsch y Hildesheimer hasta las escuelas, sinagogas y universidades de las comunidades contemporáneas.
+
+## Mandeísmo y Beta Israel
+
+[[mandeismo|Mandeísmo]] presenta las hipótesis de origen, los textos mandaicos y la práctica del bautismo y otros ritos en Mesopotamia y la diáspora. [[beta-israel|Beta Israel]] sigue la historia del judaísmo etíope, el Orit, Sigd y las migraciones a Israel.
 
 ## Fuentes
 

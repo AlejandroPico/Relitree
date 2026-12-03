@@ -465,7 +465,7 @@ Estado editorial. Completos 12 de 12 artículos en las entregas 11.0–11.6. La 
 **Estado.** Fase completa en la versión 1.8.0. Publicadas las doce fichas de 25.1–25.6.
 
 - [x] 25.1 · [Yahvismo israelita](es/religiones/yahvismo.md). 10.146 palabras de cuerpo y 13 figuras acreditadas.
-- [x] 25.1 · [Judaísmo del Segundo Templo](es/religiones/judaismo.md). 11.489 palabras de cuerpo y 16 figuras acreditadas. Adelantado a la versión 1.7.92 como artículo principal de la rama Judaísmo.
+- [x] 25.1 · [Judaísmo del Segundo Templo](es/religiones/judaismo.md). 11.527 palabras de cuerpo y 16 figuras acreditadas. Adelantado a la versión 1.7.92 como artículo principal de la rama Judaísmo.
 - [x] 25.2 · [Judaísmo helenístico](es/religiones/judaismo-helenistico.md). 10.045 palabras de cuerpo y 10 figuras acreditadas.
 - [x] 25.2 · [Esenios](es/religiones/esenios.md). 10.032 palabras de cuerpo y 10 figuras acreditadas.
 - [x] 25.3 · [Fariseos](es/religiones/fariseos.md). 10.107 palabras de cuerpo y 12 figuras acreditadas.
@@ -479,7 +479,7 @@ Estado editorial. Completos 12 de 12 artículos en las entregas 11.0–11.6. La 
 
 ## Fase E26 · Judaísmo · tradiciones (2/2)
 
-**Estado.** Publicadas 26.1–26.3 en la versión 1.8.4. Seis de doce fichas completas.
+**Estado.** Publicadas 26.1–26.4 en la versión 1.8.6. Ocho de doce fichas completas.
 
 Las primeras entregas cubren los movimientos judíos modernos. Los Saduceos se sitúan en el periodo del Segundo Templo. Para mandeos, Beta Israel y samaritanos se documentarán por separado las fuentes, autodenominaciones y tradiciones de origen. El tramo levantino y mediterráneo cotejará textos, inscripciones y restos arqueológicos para distinguir contactos, influencias y filiaciones.
 
@@ -489,8 +489,8 @@ Las primeras entregas cubren los movimientos judíos modernos. Los Saduceos se s
 - [x] 26.2 · [Judaísmo humanista](es/religiones/judaismo-humanista.md). 10.046 palabras de cuerpo y 11 figuras acreditadas.
 - [x] 26.3 · [Judaísmo ortodoxo moderno](es/religiones/judaismo-ortodoxo.md). 10.020 palabras de cuerpo y 11 figuras acreditadas.
 - [x] 26.3 · [Saduceos](es/religiones/saduceos.md). 10.041 palabras de cuerpo y 12 figuras acreditadas.
-- [ ] 26.4 · Mandeísmo (`mandeismo`)
-- [ ] 26.4 · Beta Israel (`beta-israel`)
+- [x] 26.4 · [Mandeísmo](es/religiones/mandeismo.md). 10.089 palabras de cuerpo y 12 figuras acreditadas.
+- [x] 26.4 · [Beta Israel](es/religiones/beta-israel.md). 10.011 palabras de cuerpo y 11 figuras acreditadas.
 - [ ] 26.5 · Samaritanismo (`samaritanismo`)
 - [ ] 26.5 · Religión cananea (`cananea`)
 - [ ] 26.6 · Religión fenicia (`fenicia`)

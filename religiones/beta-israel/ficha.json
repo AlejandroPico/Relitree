@@ -12,5 +12,11 @@
     }
   ],
   "influencias": [],
-  "icono": null
+  "icono": {
+    "archivo": "icono.svg",
+    "fuente": "propio",
+    "motivo": "Orit abierto bajo la silueta de una altura, alusiva a la lectura de Sigd",
+    "licencia": "Dibujo original de Relitree",
+    "autor": "Relitree"
+  }
 }
