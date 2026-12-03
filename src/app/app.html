@@ -27,17 +27,22 @@
     }
     @case ('filtros') {
       <div class="flotante filtros">
-        <h4>{{ i18n.t('capas') }}</h4>
-        <label><input type="checkbox" [checked]="estado.capaInfluencias()" (change)="estado.capaInfluencias.set($any($event.target).checked)"/>{{ i18n.t('influencias') }}</label>
-        <label><input type="checkbox" [checked]="estado.capaExtintas()" (change)="estado.capaExtintas.set($any($event.target).checked)"/>{{ i18n.t('extintas') }}</label>
+        @if (estado.admiteExtintas()) { <h4>{{ i18n.t('capas') }}</h4> }
+        @if (estado.porTerritorios()) {
+          <label><input type="checkbox" [checked]="estado.capaSinTerritorios()" (change)="estado.capaSinTerritorios.set($any($event.target).checked)"/>{{ i18n.t('arbolSinTerritorios') }}</label>
+        }
+        @if (estado.admiteInfluencias()) {
+          <label><input type="checkbox" [checked]="estado.capaInfluencias()" (change)="estado.mostrarInfluencias($any($event.target).checked)"/>{{ i18n.t('influencias') }}</label>
+        }
+        @if (estado.admiteExtintas()) {
+          <label><input type="checkbox" [checked]="estado.capaExtintas()" (change)="estado.capaExtintas.set($any($event.target).checked)"/>{{ i18n.t('extintas') }}</label>
+        }
         @if (estado.esLienzo()) {
           <label><input type="checkbox" [checked]="estado.capaRejilla()" (change)="estado.capaRejilla.set($any($event.target).checked)"/>{{ i18n.t('rejilla') }}</label>
-        }
-        @if (datos.tieneTrazadoCompacto && estado.esLienzo()) {
-          @if (estado.esLienzo()) {
-      <label><input type="checkbox" [checked]="estado.capaPuentes()" (change)="estado.capaPuentes.set($any($event.target).checked)"/>{{ i18n.t('puentes') }}</label>
-    }
-    <label><input type="checkbox" [checked]="estado.vidasCompletas()" (change)="estado.vidasCompletas.set($any($event.target).checked)"/>{{ i18n.t('vidasHastaHoy') }}</label>
+          <label><input type="checkbox" [checked]="estado.capaPuentes()" (change)="estado.capaPuentes.set($any($event.target).checked)"/>{{ i18n.t('puentes') }}</label>
+          @if (datos.tieneTrazadoCompacto) {
+            <label><input type="checkbox" [checked]="estado.vidasCompletas()" (change)="estado.vidasCompletas.set($any($event.target).checked)"/>{{ i18n.t('vidasHastaHoy') }}</label>
+          }
         }
         <label class="rango">{{ i18n.t('importancia') }}
           <input type="range" min="1" max="5" [value]="estado.impMin()" (input)="estado.impMin.set(+$any($event.target).value)"/><b>{{ estado.impMin() }}</b></label>

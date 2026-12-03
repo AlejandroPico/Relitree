@@ -74,7 +74,14 @@ export class Explorador {
     const ids = this.idVisibles(), influencias = this.estado.capaInfluencias();
     return this.d.relaciones.filter(r => ids.has(r.origen) && ids.has(r.destino) && (influencias || r.clase !== 'influencia'));
   });
-  readonly enlacesFiltrados = computed(() => this.relaciones().filter(r => !this.tipoVinculo() || r.clase === this.tipoVinculo()));
+  readonly tipoVinculoVisible = computed(() => {
+    const tipo = this.tipoVinculo();
+    return tipo === 'influencia' && !this.estado.capaInfluencias() ? '' : tipo;
+  });
+  readonly enlacesFiltrados = computed(() => {
+    const tipo = this.tipoVinculoVisible();
+    return this.relaciones().filter(r => !tipo || r.clase === tipo);
+  });
 
   constructor() {
     effect(() => {

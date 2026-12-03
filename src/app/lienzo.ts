@@ -83,7 +83,7 @@ interface Rama { rel: Relacion; d: string; trazo: string; w: number; punteada: b
 interface Vida { r: Religion; d: string; post: string | null; w: number; }
 interface Punto { r: Religion; x: number; y: number; }
 
-/** Geometría del árbol en una de las dos presentaciones: columnas (territorios × tiempo) o radial. */
+/** Geometría del árbol en las presentaciones territorial, genealógica y radial. */
 interface Escena {
   ancho: number; alto: number;
   bandas: { d: string; color: string }[]; rejilla: string[];
@@ -123,7 +123,7 @@ interface Escena {
             </g>
           }
           @for (i of e.lejanas; track $index) {
-            @if (activa(i)) { <path class="inf" style="opacity:1" [attr.d]="i.d" [attr.stroke]="i.trazo" [style.stroke-width]="ancho(i.w)"/> }
+            @if (activa(i) && !ocultaRel(i)) { <path class="inf" style="opacity:1" [attr.d]="i.d" [attr.stroke]="i.trazo" [style.stroke-width]="ancho(i.w)"/> }
           }
         }
         @for (a of e.ramas; track $index) {
@@ -163,7 +163,10 @@ interface Escena {
         }
       </g>
     </svg>
-    @if (!estado.radial()) { <app-eje-regiones/> <app-eje-tiempo/> }`,
+    @if (!estado.radial()) {
+      @if (!estado.arbolSinTerritorios()) { <app-eje-regiones/> }
+      <app-eje-tiempo/>
+    }`,
 })
 export class Lienzo {
   datos = inject(Datos); estado = inject(Estado); i18n = inject(I18n);
@@ -176,6 +179,7 @@ export class Lienzo {
 
   escena = computed<Escena>(() => this.construir(
     this.estado.radial(),
+    this.estado.arbolSinTerritorios(),
     this.estado.trazado(),
     this.estado.capaPuentes() ? this.estado.ocultos() : null,
   ));
@@ -217,7 +221,7 @@ export class Lienzo {
   }
 
   // ---- Geometría ---------------------------------------------------------------------
-  private construir(radial: boolean, plano: Trazado, ocultos: ReadonlySet<string> | null): Escena {
+  private construir(radial: boolean, genealogico: boolean, plano: Trazado, ocultos: ReadonlySet<string> | null): Escena {
     const d = this.datos, A = plano.ancho, H = d.alto;
     // El radio interior crece con el ancho para conservar la separación de los carriles.
     const R_INT = Math.max(260, A * .65 / (2 * Math.PI - HUECO));
@@ -380,7 +384,9 @@ export class Lienzo {
       }
       const w = grosorPorFieles(c.fieles);
       if (rel.principal) {
-        const rc = giros.get(rel) ?? 0;
+        // El árbol genealógico abre una curva ascendente desde el tronco hasta el año de la rama.
+        const giroGenealogico = genealogico ? Math.min(96, (p.y - c.y) / 2, Math.abs(xf - p.x) / 2) : 0;
+        const rc = giros.get(rel) ?? giroGenealogico;
         const desvio = desvios.get(rel);
         const camino = desvio
           ? `M${pt(p.x, desvio.y)}${horizontal(rel, desvio.y, p.x, desvio.x, w)}${desvio.final}`
@@ -389,7 +395,7 @@ export class Lienzo {
             : `M${pt(p.x, c.y)}${horizontal(rel, c.y, p.x, xf, w)}`;
         e.ramas.push({ rel, d: camino, trazo, w, punteada: rel.clase === 'renacimiento', a: p.id, b: c.id });
       } else {
-        const lejos = rel.clase === 'influencia' && (p.region !== c.region || Math.abs(p.x - c.x) > 1500);
+        const lejos = rel.clase === 'influencia' && ((!genealogico && p.region !== c.region) || Math.abs(p.x - c.x) > 1500);
         const comba = rel.clase === 'influencia' && sy === c.y ? 46 : 0;
         const peso = Math.max(1.6, w * .4);
         const camino = rel.clase !== 'influencia' && sy === c.y

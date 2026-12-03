@@ -44,6 +44,7 @@ El idioma base es `es`. Para traducir: copiar `i18n/es/` a `i18n/<idioma>/` y `e
 - **Grosor**: escala logarítmica a partir de la estimación de fieles. Si falta una cifra se usa el grosor fino de referencia.
 - **Selección**: resalta todo el linaje ascendente, todo el árbol que desciende y las influencias directas.
 - **Etiquetas**: en cada nivel de zoom se muestran todas las que caben sin pisarse, por orden de importancia.
+- La capa «Árbol sin territorios» se ofrece en la vista Por territorios y arranca desactivada. Recalcula los carriles horizontales a partir de las relaciones principales y conserva las fechas del trazado activo. Oculta las bandas y el eje territorial. Los filtros y el color geográfico siguen disponibles para identificar el contexto de cada tradición.
 - **Vista radial**: la misma geometría en polares (ángulo = posición horizontal, radio = tiempo; lo más antiguo en el centro).
 - La capa «Todas las líneas vigentes hasta hoy» arranca desactivada. El trazado completo asigna un carril exclusivo por tradición. El plano compacto permite compartir carriles en intervalos separados y dibuja las líneas de menor importancia solo hasta su última rama. SQLite incluye las coordenadas de ambos planos. El selector actualiza la geometría de las vistas por territorios y radial, el eje de territorios y el exportador SVG. En el plano completo los orígenes más antiguos se colocan primero y sus ramas reciben los carriles libres más cercanos por orden cronológico. Las marcas del tramo más antiguo tienen separación visual uniforme.
 

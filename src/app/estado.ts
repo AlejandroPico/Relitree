@@ -1,7 +1,8 @@
 import { DestroyRef, Injectable, computed, inject, signal } from '@angular/core';
 import { Datos, Relacion, Religion } from './datos';
 
-import { Visualizacion } from './vistas';
+import { VISTAS_CON_INFLUENCIAS, Visualizacion } from './vistas';
+import { trazarGenealogia } from './trazado-genealogico';
 
 interface EnlaceEnciclopedia {
   id: string;
@@ -56,8 +57,11 @@ export class Estado {
   readonly enciclopedia = computed(() => this.visitaActiva()?.id ?? null);
   readonly posicionesEnciclopedia = new Map<string, number>();
   readonly visualizacion = signal<Visualizacion>('columnas');
+  readonly porTerritorios = computed(() => this.visualizacion() === 'columnas');
   readonly radial = computed(() => this.visualizacion() === 'radial');
-  readonly esLienzo = computed(() => this.visualizacion() === 'columnas' || this.radial());
+  readonly esLienzo = computed(() => this.porTerritorios() || this.radial());
+  readonly admiteInfluencias = computed(() => VISTAS_CON_INFLUENCIAS.has(this.visualizacion()));
+  readonly admiteExtintas = computed(() => this.visualizacion() !== 'demografia');
 
   readonly regionesOff = signal<Set<string>>(new Set());
   readonly tiposOff = signal<Set<string>>(new Set());
@@ -66,13 +70,19 @@ export class Estado {
   readonly capaExtintas = signal(true);
   readonly capaRejilla = signal(true);
   readonly capaPuentes = signal(true);
+  readonly capaSinTerritorios = signal(false);
+  readonly arbolSinTerritorios = computed(() => this.porTerritorios() && this.capaSinTerritorios());
   private readonly pasoVertical = computed(() => 48 / this.vista().k);
   readonly marcasTiempo = computed(() => this.datos.marcasUniformes(this.pasoVertical()));
   readonly vidasCompletas = signal(false);
-  readonly trazado = computed(() => this.datos.trazado(this.vidasCompletas()));
+  readonly trazado = computed(() => {
+    const completas = this.vidasCompletas(), plano = this.datos.trazado(completas);
+    return this.arbolSinTerritorios() ? trazarGenealogia(plano, this.datos.relaciones, completas) : plano;
+  });
 
   readonly ocultos = computed(() => {
-    const reg = this.regionesOff(), tip = this.tiposOff(), imp = this.impMin(), ext = this.capaExtintas();
+    const reg = this.regionesOff(), tip = this.tiposOff(), imp = this.impMin();
+    const ext = !this.admiteExtintas() || this.capaExtintas();
     const s = new Set<string>();
     for (const r of this.datos.religiones)
       if (reg.has(r.region) || tip.has(r.tipo) || r.importancia < imp || (!ext && r.fin !== null)) s.add(r.id);
@@ -98,7 +108,9 @@ export class Estado {
       for (const r of this.datos.relaciones)
         if (r.origen === x && r.clase !== 'influencia' && !s.has(r.destino)) { s.add(r.destino); cola.push(r.destino); }
     }
+    const influencias = this.capaInfluencias();
     for (const r of this.datos.relaciones) {
+      if (!influencias && r.clase === 'influencia') continue;
       if (r.origen === id) s.add(r.destino);
       if (r.destino === id) s.add(r.origen);
     }
@@ -158,6 +170,10 @@ export class Estado {
     if (id && volar) this.irA.set({ id, n: Date.now() });
   }
   elegirRelacion(r: Relacion): void { this.seleccion.set(null); this.relacion.set(r); }
+  mostrarInfluencias(activas: boolean): void {
+    this.capaInfluencias.set(activas);
+    if (!activas && this.relacion()?.clase === 'influencia') this.relacion.set(null);
+  }
   alternar(conj: typeof this.regionesOff, id: string): void {
     const s = new Set(conj()); s.has(id) ? s.delete(id) : s.add(id); conj.set(s);
   }

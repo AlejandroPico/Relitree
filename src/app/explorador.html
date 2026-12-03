@@ -100,10 +100,10 @@
       }
       @if (vista() === 'arcos' || vista() === 'matriz') {
         <label>{{ i18n.t('tipoVinculo') }}
-          <select [value]="tipoVinculo()" (change)="tipoVinculo.set($any($event.target).value); celda.set(null)">
-            <option value="">{{ i18n.t('todo') }}</option>
+          <select [value]="tipoVinculoVisible()" (change)="tipoVinculo.set($any($event.target).value); celda.set(null)">
+            <option value="" [selected]="!tipoVinculoVisible()">{{ i18n.t('todo') }}</option>
             @for (t of tiposRelacion; track t) {
-              @if (t !== 'influencia' || estado.capaInfluencias()) { <option [value]="t">{{ i18n.t('r_' + t) }}</option> }
+              @if (t !== 'influencia' || estado.capaInfluencias()) { <option [value]="t" [selected]="t === tipoVinculoVisible()">{{ i18n.t('r_' + t) }}</option> }
             }
           </select>
         </label>

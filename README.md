@@ -1,6 +1,8 @@
 # Relitree
 
-**Versión 1.8.9**
+**Versión 1.8.10**
+
+La vista Por territorios incluye la capa **Árbol sin territorios**. Al activarla, la escala vertical de años se conserva y las ramas se redistribuyen a partir de sus orígenes principales. El panel de capas muestra los controles que afectan a la visualización activa.
 
 E27. Publicado [El islam por épocas](enciclopedia/es/religiones/islam.md), artículo general de Islam que precede a los desplegables de la tradición en la enciclopedia.
 
