@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 4664
+palabras: 4705
 fuentes:
   - "https://github.com/AlejandroPico/Relitree/blob/main/agentes.md"
   - "https://plato.stanford.edu/entries/concept-religion/"
@@ -256,6 +256,7 @@ fuentes:
   - "https://www.routledge.com/The-Armies-of-the-Caliphs-Military-and-Society-in-the-Early-Islamic-State/Kennedy/p/book/9780203458532"
   - "https://www.routledge.com/The-First-Dynasty-of-Islam-The-Umayyad-Caliphate-AD-661750/Hawting/p/book/9780415240734"
   - "https://www.iranicaonline.org/articles/gayba/"
+  - "https://press.princeton.edu/books/paperback/9780691138381/jihad-in-islamic-history"
 ---
 
 # Glosario general
@@ -816,6 +817,8 @@ Masortí designa una red vinculada al [[judaismo-conservador|judaísmo conservad
 
 **Ocultación (*ghayba*).** En la tradición de [[islam/califas-y-conquistas/los-doce-imanes|Los doce imanes]], estado del duodécimo imán. Se distinguen una ocultación menor, con intermediarios reconocidos, y una mayor desde 941. El término se usa también en otros contextos chiíes, con diferentes figuras y cronologías. [234]
 
+**Yihad (*jihād*).** Esfuerzo o lucha en un contexto islámico. [[islam/imperios-guerras-y-epoca-moderna/la-yihad-concepto-e-historia|La yihad: concepto e historia]] describe sus usos coránicos, jurídicos, ascéticos y políticos. Su relación con el combate se determina por el texto, la época y la autoridad que usa el término. [235]
+
 **Hilal** (*hilāl*). Creciente lunar tenue cuya observación se usa para establecer el comienzo de un mes. **Hach** (*ḥajj*). Peregrinación mayor a La Meca en dhu al-hiyya. **Umra** (*ʿumra*). Peregrinación menor con ritos en La Meca. Véase [[islam/fundamentos/calendario-festividades-y-peregrinacion|Calendario, festividades y peregrinación]]. [223, 224]
 
 **Mihrab** (*miḥrāb*). Nicho o elemento arquitectónico de una mezquita que indica la quibla, dirección ritual hacia la Kaaba. El ejemplar de Isfahán fechado en 1354–1355 figura en [[islam/fundamentos/simbologia-y-arte-islamico|Simbología y arte islámico]]. [225]
@@ -1077,3 +1080,4 @@ Masortí designa una red vinculada al [[judaismo-conservador|judaísmo conservad
 232. Hugh Kennedy, *The Armies of the Caliphs*. Ejército, asentamientos y sociedad. ([fuente](https://www.routledge.com/The-Armies-of-the-Caliphs-Military-and-Society-in-the-Early-Islamic-State/Kennedy/p/book/9780203458532)).
 233. G. R. Hawting, *The First Dynasty of Islam: The Umayyad Caliphate, AD 661–750*. ([fuente](https://www.routledge.com/The-First-Dynasty-of-Islam-The-Umayyad-Caliphate-AD-661750/Hawting/p/book/9780415240734)).
 234. Encyclopaedia Iranica. [Ḡayba. La ocultación en el chiismo](https://www.iranicaonline.org/articles/gayba/).
+235. Michael Bonner. [Jihad in Islamic History. Doctrines and Practice](https://press.princeton.edu/books/paperback/9780691138381/jihad-in-islamic-history).

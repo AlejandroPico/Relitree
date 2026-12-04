@@ -533,18 +533,20 @@ Las primeras entregas cubren los movimientos judíos modernos. Los Saduceos se s
 
 ## Fase E29 · Islam · Imperios, guerras y época moderna
 
-- La yihad: concepto e historia
-- Las cruzadas vistas desde el islam
-- Los mongoles y el islam
-- El Imperio otomano y el califato
-- El Imperio safávida y el chiismo iraní
-- El Imperio mogol
-- Expansión del islam en África
-- Expansión en el Sudeste Asiático
-- Reformismo y salafismo
-- Islamismo político
-- Grandes maestros sufíes
-- El islam hoy
+**Estado.** 4 de 12 artículos completos. La versión 1.8.25 abre la fase con cuatro estudios sobre la yihad, las cruzadas, los mongoles y el Imperio otomano.
+
+- [x] [La yihad: concepto e historia](es/religiones/islam/imperios-guerras-y-epoca-moderna/la-yihad-concepto-e-historia.md). Usos coránicos, jurídicos, espirituales y políticos del término y su evolución histórica. 5.075 palabras de cuerpo y tres figuras acreditadas.
+- [x] [Las cruzadas vistas desde el islam](es/religiones/islam/imperios-guerras-y-epoca-moderna/las-cruzadas-vistas-desde-el-islam.md). Perspectivas de cronistas, viajeros y poderes de Siria y Egipto sobre la guerra, las treguas y la vida cotidiana. 5.065 palabras de cuerpo y tres figuras acreditadas.
+- [x] [Los mongoles y el islam](es/religiones/islam/imperios-guerras-y-epoca-moderna/los-mongoles-y-el-islam.md). Conquistas, gobiernos y conversiones desde Jorezm y Bagdad hasta los kanatos del oeste y Asia central. 5.031 palabras de cuerpo y tres figuras acreditadas.
+- [x] [El Imperio otomano y el califato](es/religiones/islam/imperios-guerras-y-epoca-moderna/el-imperio-otomano-y-el-califato.md). Formación y gobierno del imperio, usos de la dignidad califal y su abolición en 1924. 5.044 palabras de cuerpo y tres figuras acreditadas.
+- [ ] El Imperio safávida y el chiismo iraní
+- [ ] El Imperio mogol
+- [ ] Expansión del islam en África
+- [ ] Expansión en el Sudeste Asiático
+- [ ] Reformismo y salafismo
+- [ ] Islamismo político
+- [ ] Grandes maestros sufíes
+- [ ] El islam hoy
 
 ## Fase E30 · Islam · tradiciones (1/4)
 

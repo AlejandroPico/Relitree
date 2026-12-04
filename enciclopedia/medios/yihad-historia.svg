@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="420" viewBox="0 0 880 420" role="img" aria-labelledby="title description">
+<title id="title">La yihad en su contexto histórico</title>
+<desc id="description">Siglos VII–IX. Primera comunidad y tratados jurídicos. Elaboración de categorías con nuevas formas de gobierno.. Siglos XII–XIII. Cruzadas y fronteras. Exhortaciones, acuerdos y disputas sobre la autoridad.. Siglo XIX. Resistencias a la expansión colonial. Los testimonios de cada región describen objetivos diferentes.. 1914. Proclamación otomana. El califato se invoca en una guerra entre Estados..</desc>
+<rect width="880" height="420" fill="#121d28"/>
+<g font-family="system-ui, sans-serif">
+<text x="42" y="58" font-size="29" font-weight="650" fill="#f3f5f7">La yihad en su contexto histórico</text>
+<path d="M43 85H837 M218 105V373" fill="none" stroke="#40586a" stroke-width="2"/>
+<circle cx="218" cy="124" r="5" fill="#84dcca"/>
+<text x="43" y="131" font-size="20" font-weight="650" fill="#84dcca">Siglos VII–IX</text>
+<text x="246" y="131" font-size="21" font-weight="650" fill="#f3f5f7">Primera comunidad y tratados jurídicos</text>
+<text x="246" y="156" font-size="17" fill="#cfdae2">Elaboración de categorías con nuevas formas de gobierno.</text>
+<circle cx="218" cy="196" r="5" fill="#84dcca"/>
+<text x="43" y="203" font-size="20" font-weight="650" fill="#84dcca">Siglos XII–XIII</text>
+<text x="246" y="203" font-size="21" font-weight="650" fill="#f3f5f7">Cruzadas y fronteras</text>
+<text x="246" y="228" font-size="17" fill="#cfdae2">Exhortaciones, acuerdos y disputas sobre la autoridad.</text>
+<circle cx="218" cy="268" r="5" fill="#84dcca"/>
+<text x="43" y="275" font-size="20" font-weight="650" fill="#84dcca">Siglo XIX</text>
+<text x="246" y="275" font-size="21" font-weight="650" fill="#f3f5f7">Resistencias a la expansión colonial</text>
+<text x="246" y="300" font-size="17" fill="#cfdae2">Los testimonios de cada región describen objetivos diferentes.</text>
+<circle cx="218" cy="340" r="5" fill="#84dcca"/>
+<text x="43" y="347" font-size="20" font-weight="650" fill="#84dcca">1914</text>
+<text x="246" y="347" font-size="21" font-weight="650" fill="#f3f5f7">Proclamación otomana</text>
+<text x="246" y="372" font-size="17" fill="#cfdae2">El califato se invoca en una guerra entre Estados.</text>
+</g>
+</svg>

@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 4434
+palabras: 4478
 fuentes:
   - "https://www.pewresearch.org/religion/2025/06/09/how-the-global-religious-landscape-changed-from-2010-to-2020/"
   - "https://www.pewresearch.org/religion/feature/religious-composition-by-country-2010-2020/"
@@ -240,6 +240,7 @@ fuentes:
   - "https://www.cambridge.org/core/books/abs/new-cambridge-history-of-islam/conversion-to-islam/915B1DDCB263DE8027AC6D703639A959"
   - "https://academic.oup.com/book/8441"
   - "https://press.umich.edu/Books/T/The-Most-Noble-of-People"
+  - "https://doi.org/10.1017/S0020743800033602"
 ---
 
 # Mapa religioso actual: demografía y tendencias
@@ -674,6 +675,8 @@ Los papiros egipcios que estudia Sijpesteijn registran el funcionamiento de ofic
 
 [[islam/califas-y-conquistas/al-andalus|Al-Ándalus]] ofrece un caso histórico para distinguir la extensión de una soberanía de las adscripciones religiosas de sus habitantes. Los trabajos sobre comunidades andalusíes examinan conjuntamente pruebas de uso de la lengua, condición jurídica y movilidad. Un mapa de gobiernos medievales dice poco, por sí solo, sobre las afiliaciones individuales de una ciudad o una comarca. [221]
 
+[[islam/imperios-guerras-y-epoca-moderna/el-imperio-otomano-y-el-califato|El Imperio otomano y el califato]] ayuda a distinguir los registros fiscales y de población de las categorías de identificación contemporáneas. Al comparar censos otomanos tardíos hay que situar sus unidades, la cobertura cambiante y el propósito administrativo antes de asignarles un significado demográfico. [222]
+
 ## Redes de avivamiento, lectores y cifras de afiliación
 
 Las fuentes del [[millerismo]] documentan predicación, prensa y reuniones en Norteamérica. Una asistencia o una suscripción aporta evidencia de alcance local y no forma por sí sola un recuento comparable de miembros. Para [[dianetica|Dianética]], las ventas de libros, matrículas y anuncios de seminarios son medidas distintas. Su difusión desde 1950 antecede a la constitución de iglesias de [[cienciologia|Cienciología]]. [217, 218]
@@ -917,3 +920,4 @@ Las fuentes del [[millerismo]] documentan predicación, prensa y reuniones en No
 219. Richard Bulliet, *Conversion to Islam*. Métodos y problemas históricos de estimación. ([fuente](https://www.cambridge.org/core/books/abs/new-cambridge-history-of-islam/conversion-to-islam/915B1DDCB263DE8027AC6D703639A959)).
 220. Petra M. Sijpesteijn, *Shaping a Muslim State: The World of a Mid-Eighth-Century Egyptian Official*. ([fuente](https://academic.oup.com/book/8441)).
 221. Jessica A. Coope. [The Most Noble of People. Religious, Ethnic, and Gender Identity in Muslim Spain](https://press.umich.edu/Books/T/The-Most-Noble-of-People).
+222. Stanford J. Shaw. [The Ottoman Census System and Population, 1831–1914](https://doi.org/10.1017/S0020743800033602).

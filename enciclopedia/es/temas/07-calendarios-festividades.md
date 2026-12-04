@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 4297
+palabras: 4341
 fuentes:
   - "https://aa.usno.navy.mil/faq/calendars"
   - "https://digitallibrary.un.org/record/4085431/files/A_AC.172_2025_L.2-EN.pdf"
@@ -219,6 +219,7 @@ fuentes:
   - "https://aa.usno.navy.mil/downloads/c15_usb_online.pdf#page=23"
   - "https://oi.uchicago.edu/sites/default/files/uploads/shared/docs/oip50.pdf"
   - "https://www.iranicaonline.org/articles/gadir-komm-/"
+  - "https://www.bloomsbury.com/uk/pilgrims-and-sultans-9781780767710/"
 ---
 
 # Calendarios y festividades del mundo
@@ -653,6 +654,8 @@ En tradiciones chiíes, el 18 de dhu al-hiyya se conmemora Gadir Jumm, episodio 
 
 En la tradición de [[islam/califas-y-conquistas/los-doce-imanes|Los doce imanes]], la fecha de Gadir Jumm remite al anuncio que los chiíes interpretan como designación de Alí. La fecha litúrgica del 18 de dhu al-hiyya pertenece al calendario lunar. Sus formas de conmemoración en Irán, Irak y otros lugares tienen historias propias. [207]
 
+[[islam/imperios-guerras-y-epoca-moderna/el-imperio-otomano-y-el-califato|El Imperio otomano y el califato]] sitúa el calendario del hach en los circuitos de las caravanas de Damasco y El Cairo. La fecha lunar ordenaba la llegada y se coordinaba con tiempos de viaje, alojamiento y aprovisionamiento que dependían del punto de partida. [208]
+
 [[islam/fundamentos/calendario-festividades-y-peregrinacion|Calendario, festividades y peregrinación]] distingue la conjunción calculada, la visibilidad del creciente y el anuncio de una fecha ritual. Id al-Fitr se sitúa el 1 de shawwal e Id al-Adha el 10 de dhu al-hiyya. En tradiciones chiíes, la visita de Arbaín el 20 de safar reúne redes de hospitalidad hacia Kerbala, documentadas por UNESCO en el centro y sur de Irak. [198–201]
 
 ## Una expectativa fechada en el millerismo
@@ -880,3 +883,4 @@ Dentro del [[millerismo]], Samuel S. Snow vinculó la expectativa del retorno de
 205. Encyclopaedia Iranica, *Ḡadīr Ḵomm*. Acontecimiento, transmisión y conmemoración. ([fuente](https://www.iranicaonline.org/articles/gadir-komm-/)).
 206. UNESCO, *Provision of services and hospitality during the Arba’in visitation*. ([fuente](https://ich.unesco.org/en/RL/provision-of-services-and-hospitality-during-the-arba-in-visitation-01474)).
 207. Encyclopaedia Iranica. [Ḡadir Ḵomm. Transmisión, interpretación y conmemoración](https://www.iranicaonline.org/articles/gadir-komm-/).
+208. Suraiya Faroqhi. [Pilgrims and Sultans. The Hajj under the Ottomans](https://www.bloomsbury.com/uk/pilgrims-and-sultans-9781780767710/).

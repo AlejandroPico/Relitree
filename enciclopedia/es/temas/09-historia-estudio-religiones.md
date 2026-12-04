@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 4537
+palabras: 4582
 fuentes:
   - "https://www.press.jhu.edu/books/title/1644/genealogies-religion"
   - "https://plato.stanford.edu/entries/concept-religion/"
@@ -286,6 +286,7 @@ fuentes:
   - "https://ora.ox.ac.uk/objects/uuid:8a5a1763-7371-4feb-a65c-b4227f6a45f0"
   - "https://doi.org/10.1093/jis/etac001"
   - "https://geniza.princeton.edu/en/about/faq/"
+  - "https://www.si.edu/object/siris_sil_891978"
 ---
 
 # Historia del estudio de las religiones
@@ -740,6 +741,8 @@ El arbitraje de Siffin ofrece un caso de crítica documental dentro de [[islam/c
 
 Para estudiar [[islam/califas-y-conquistas/el-califato-fatimi|El califato fatimí]], las crónicas palatinas se pueden poner en relación con cartas y cuentas de la Geniza de El Cairo. Mientras unas ofrecen secuencias de gobierno y ceremonias, los papeles conservados en la sinagoga Ben Ezra permiten conocer prácticas de familias y mercaderes. Sus criterios de conservación afectan a lo que puede representarse con cada conjunto. [264]
 
+[[islam/imperios-guerras-y-epoca-moderna/los-mongoles-y-el-islam|Los mongoles y el islam]] compara la historia de Juvaini, funcionario al servicio de los conquistadores, con noticias y tradiciones de otros círculos. La cercanía a una administración abrió acceso a sus documentos y también afectó al tipo de actos que el autor podía narrar. [265]
+
 La exposición del British Museum sobre el hach (2012) reunió objetos de caravanas, certificados, testimonios de viajeros y fotografías. [[islam/fundamentos/calendario-festividades-y-peregrinacion|Calendario, festividades y peregrinación]] usa esa diversidad de fuentes para separar lo que cada género permite conocer sobre el viaje, desde el cumplimiento declarado de los ritos hasta la transformación de las rutas y las ciudades. [253]
 
 ## Fuentes
@@ -1027,3 +1030,4 @@ La exposición del British Museum sobre el hach (2012) reunió objetos de carava
 262. Tahera Qutbuddin (ed.), *Nahj al-Balāghah: The Wisdom and Eloquence of ʿAlī*. ([fuente](https://ora.ox.ac.uk/objects/uuid:8a5a1763-7371-4feb-a65c-b4227f6a45f0)).
 263. Journal of Islamic Studies, *The Ṣiffīn Arbitration Agreement and statecraft in early Islamic political documents*. ([fuente](https://doi.org/10.1093/jis/etac001)).
 264. Princeton Geniza Project. [FAQ. Procedencia, cronología y clases de documentos](https://geniza.princeton.edu/en/about/faq/).
+265. Ata Malik Juvaini, trad. John A. Boyle. [The History of the World-Conqueror. Ficha en la biblioteca del Smithsonian](https://www.si.edu/object/siris_sil_891978).

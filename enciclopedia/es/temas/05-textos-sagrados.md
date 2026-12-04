@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 4875
+palabras: 4921
 fuentes:
   - "https://ich.unesco.org/en/RL/vedic-chanting-00062"
   - "https://suttacentral.net/about"
@@ -247,6 +247,7 @@ fuentes:
   - "https://doi.org/10.1017/S0041977X19000338"
   - "https://www.cambridge.org/core/journals/international-journal-of-middle-east-studies/article/abs/reexamination-of-three-current-explanations-for-almamuns-introduction-of-the-mihna/7DC51FB0E209B4FBEB7F5EF16B4CA230"
   - "https://www.iranicaonline.org/articles/sahifa-al-sajjadiya/"
+  - "https://corpus.quran.com/"
 ---
 
 # Textos sagrados del mundo comparados
@@ -713,6 +714,8 @@ En el siglo IX, la *mihna* hizo de una afirmación acerca del Corán una cuesti�
 
 La tradición estudiada en [[islam/califas-y-conquistas/los-doce-imanes|Los doce imanes]] atribuye al cuarto imán la *Sahifa al-Sayyadiyya*, una colección de súplicas. Sus recensiones y la historia de su uso devocional se examinan por separado de su atribución. Es un caso para comparar qué autoridad tienen la oración, las colecciones de hadiz y el Corán en una misma tradición. [230]
 
+[[islam/imperios-guerras-y-epoca-moderna/la-yihad-concepto-e-historia|La yihad: concepto e historia]] compara formas coránicas de las raíces j-h-d y q-t-l. La concordancia árabe permite reconocer cuándo se expresa esfuerzo y cuándo se emplea vocabulario explícito de combate. Las decisiones de traducción se contrastan con los destinatarios y el argumento de cada pasaje. [231]
+
 El comentario del folio en [[islam/fundamentos/simbologia-y-arte-islamico|Simbología y arte islámico]] permite distinguir las marcas de división y las decisiones técnicas del taller, como el contraste entre el oro y el pergamino teñido. Una fotografía de colección documenta una página y su soporte, y el cotejo con otros folios permite reconstruir la secuencia del volumen. [222, 223]
 
 ## Fuentes
@@ -961,3 +964,4 @@ El comentario del folio en [[islam/fundamentos/simbologia-y-arte-islamico|Simbol
 228. Marijn van Putten, *The Grace of God as evidence for a written Uthmanic archetype*. Comparación de grafías en manuscritos. ([fuente](https://doi.org/10.1017/S0041977X19000338)).
 229. John A. Nawas, *A Reexamination of Three Current Explanations for al-Maʾmun's Introduction of the Miḥna*. ([fuente](https://www.cambridge.org/core/journals/international-journal-of-middle-east-studies/article/abs/reexamination-of-three-current-explanations-for-almamuns-introduction-of-the-mihna/7DC51FB0E209B4FBEB7F5EF16B4CA230)).
 230. Encyclopaedia Iranica. [Al-Ṣaḥīfa al-Sajjādiya](https://www.iranicaonline.org/articles/sahifa-al-sajjadiya/).
+231. University of Leeds, Quranic Arabic Corpus. [Texto árabe, análisis morfológico y concordancia](https://corpus.quran.com/).

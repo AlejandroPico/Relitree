@@ -1,6 +1,8 @@
 # Relitree
 
-**Versión 1.8.24**
+**Versión 1.8.25**
+
+E29 se abre con [La yihad: concepto e historia](enciclopedia/es/religiones/islam/imperios-guerras-y-epoca-moderna/la-yihad-concepto-e-historia.md), [Las cruzadas vistas desde el islam](enciclopedia/es/religiones/islam/imperios-guerras-y-epoca-moderna/las-cruzadas-vistas-desde-el-islam.md), [Los mongoles y el islam](enciclopedia/es/religiones/islam/imperios-guerras-y-epoca-moderna/los-mongoles-y-el-islam.md) y [El Imperio otomano y el califato](enciclopedia/es/religiones/islam/imperios-guerras-y-epoca-moderna/el-imperio-otomano-y-el-califato.md).
 
 E28 completa sus doce estudios con [Al-Ándalus](enciclopedia/es/religiones/islam/califas-y-conquistas/al-andalus.md), [El califato fatimí](enciclopedia/es/religiones/islam/califas-y-conquistas/el-califato-fatimi.md) y [Los doce imanes](enciclopedia/es/religiones/islam/califas-y-conquistas/los-doce-imanes.md).
 

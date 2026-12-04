@@ -182,7 +182,9 @@ La versión 1.8.22 completa Uzmán, Alí y Las grandes conquistas.
 
 La versión 1.8.23 completa La primera fitna, La segunda fitna y Kerbala, El califato omeya y El califato abasí.
 
-La versión 1.8.24 completa E28 con Al-Ándalus, El califato fatimí y Los doce imanes. La fase E29 comienza con La yihad: concepto e historia.
+La versión 1.8.24 completa E28 con Al-Ándalus, El califato fatimí y Los doce imanes.
+
+La versión 1.8.25 publica los cuatro primeros estudios de E29. La siguiente entrada del plan es El Imperio safávida y el chiismo iraní.
 
 ## Mantenimiento acumulativo de E01
 
