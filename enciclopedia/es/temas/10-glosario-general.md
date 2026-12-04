@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 4604
+palabras: 4624
 fuentes:
   - "https://github.com/AlejandroPico/Relitree/blob/main/agentes.md"
   - "https://plato.stanford.edu/entries/concept-religion/"
@@ -254,6 +254,7 @@ fuentes:
   - "https://www.cambridge.org/core/books/abs/succession-to-muhammad/umar-commander-of-the-faithful-islamic-meritocracy-consultation-and-arab-empire/2970AB2221F6D5C14AC9953C14DE415C"
   - "https://books.google.com/books/about/The_History_of_al_Tabari_Vol_17.html?id=8tEmAQAAMAAJ"
   - "https://www.routledge.com/The-Armies-of-the-Caliphs-Military-and-Society-in-the-Early-Islamic-State/Kennedy/p/book/9780203458532"
+  - "https://www.routledge.com/The-First-Dynasty-of-Islam-The-Umayyad-Caliphate-AD-661750/Hawting/p/book/9780415240734"
 ---
 
 # Glosario general
@@ -810,7 +811,7 @@ Masortí designa una red vinculada al [[judaismo-conservador|judaísmo conservad
 
 **Bayʿa.** Compromiso de fidelidad u obediencia que formalizó el reconocimiento de gobernantes, como en la sucesión de [[islam/califas-y-conquistas/abu-bakr|Abu Bakr]]. **Shūrā.** Consulta o deliberación; la tradición aplica el término al procedimiento dispuesto por [[islam/califas-y-conquistas/umar|Umar]] para su sucesión. **Dīwān.** Registro u oficina administrativa. Los relatos atribuyen a Umar registros de asignaciones. [229, 230]
 
-**Fitna.** Voz árabe con sentidos de prueba, discordia o conflicto. Primera fitna es el nombre habitual de la guerra civil que siguió a la muerte de [[islam/califas-y-conquistas/uzman|Uzmán]] y abarcó el califato de [[islam/califas-y-conquistas/ali|Alí]]. **Amṣār.** Plural de *miṣr*, empleado para centros de asentamiento militar y de gobierno como Basora, Kufa y Fustat en [[islam/califas-y-conquistas/las-grandes-conquistas|Las grandes conquistas]]. [231, 232]
+**Fitna.** Voz árabe con sentidos de prueba, discordia o conflicto. Se usa para [[islam/califas-y-conquistas/la-primera-fitna|la primera fitna]], entre 656 y 661, y para el ciclo de disputas que se estudia en [[islam/califas-y-conquistas/la-segunda-fitna-y-kerbala|La segunda fitna y Kerbala]], entre 680 y 692. Los usos de la palabra varían entre textos de la época y clasificaciones posteriores. [231, 233] **Amṣār.** Plural de *miṣr*, empleado para centros de asentamiento militar y de gobierno como Basora, Kufa y Fustat en [[islam/califas-y-conquistas/las-grandes-conquistas|Las grandes conquistas]]. [232]
 
 **Hilal** (*hilāl*). Creciente lunar tenue cuya observación se usa para establecer el comienzo de un mes. **Hach** (*ḥajj*). Peregrinación mayor a La Meca en dhu al-hiyya. **Umra** (*ʿumra*). Peregrinación menor con ritos en La Meca. Véase [[islam/fundamentos/calendario-festividades-y-peregrinacion|Calendario, festividades y peregrinación]]. [223, 224]
 
@@ -1071,3 +1072,4 @@ Masortí designa una red vinculada al [[judaismo-conservador|judaísmo conservad
 230. Wilferd Madelung, *ʿUmar*, en The Succession to Muhammad. Consulta, precedencia y gobierno. ([fuente](https://www.cambridge.org/core/books/abs/succession-to-muhammad/umar-commander-of-the-faithful-islamic-meritocracy-consultation-and-arab-empire/2970AB2221F6D5C14AC9953C14DE415C)).
 231. Al-Tabari, trad. G. R. Hawting, *The History of al-Ṭabarī, vol. 17. The First Civil War*. ([fuente](https://books.google.com/books/about/The_History_of_al_Tabari_Vol_17.html?id=8tEmAQAAMAAJ)).
 232. Hugh Kennedy, *The Armies of the Caliphs*. Ejército, asentamientos y sociedad. ([fuente](https://www.routledge.com/The-Armies-of-the-Caliphs-Military-and-Society-in-the-Early-Islamic-State/Kennedy/p/book/9780203458532)).
+233. G. R. Hawting, *The First Dynasty of Islam: The Umayyad Caliphate, AD 661–750*. ([fuente](https://www.routledge.com/The-First-Dynasty-of-Islam-The-Umayyad-Caliphate-AD-661750/Hawting/p/book/9780415240734)).

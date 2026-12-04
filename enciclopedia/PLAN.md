@@ -516,17 +516,17 @@ Las primeras entregas cubren los movimientos judíos modernos. Los Saduceos se s
 
 ## Fase E28 · Islam · Califas y conquistas
 
-**Estado.** 5 de 12 artículos completos. La versión 1.8.22 añade Uzmán, Alí y Las grandes conquistas a las fichas de Abu Bakr y Umar.
+**Estado.** 9 de 12 artículos completos. La versión 1.8.23 publica las dos fitnas y los estudios sobre los califatos omeya y abasí.
 
 - [x] [Abu Bakr](es/religiones/islam/califas-y-conquistas/abu-bakr.md). Saqifa, ridda, custodia del Corán y sucesión. 5.087 palabras de cuerpo y dos figuras acreditadas.
 - [x] [Umar](es/religiones/islam/califas-y-conquistas/umar.md). Conquistas, administración provincial, calendario y consulta sucesoria. 5.024 palabras de cuerpo y tres figuras acreditadas.
 - [x] [Uzmán](es/religiones/islam/califas-y-conquistas/uzman.md). Tercer califa, edición coránica y tensiones que precedieron a la primera fitna. 5.119 palabras de cuerpo y tres figuras acreditadas.
 - [x] [Alí](es/religiones/islam/califas-y-conquistas/ali.md). Cuarto califa en la secuencia suní y primer imán en la tradición chií. 5.109 palabras de cuerpo y tres figuras acreditadas.
 - [x] [Las grandes conquistas](es/religiones/islam/califas-y-conquistas/las-grandes-conquistas.md). Fases, territorios y administración de la expansión del primer califato. 5.078 palabras de cuerpo y tres figuras acreditadas.
-- [ ] La primera fitna. Guerra civil tras la muerte de Uzmán y disputa por el califato.
-- [ ] La segunda fitna y Kerbala. Disputas sucesorias, muerte de Husayn y consecuencias políticas.
-- [ ] El califato omeya. La dinastía de Damasco, su expansión y sus estructuras provinciales.
-- [ ] El califato abasí. La revolución abasí, Bagdad y la evolución del poder califal.
+- [x] [La primera fitna](es/religiones/islam/califas-y-conquistas/la-primera-fitna.md). Guerra civil tras la muerte de Uzmán y disputa por el califato. 5.074 palabras de cuerpo y tres figuras acreditadas.
+- [x] [La segunda fitna y Kerbala](es/religiones/islam/califas-y-conquistas/la-segunda-fitna-y-kerbala.md). Disputas sucesorias, muerte de Husayn y consecuencias políticas. 5.037 palabras de cuerpo y tres figuras acreditadas.
+- [x] [El califato omeya](es/religiones/islam/califas-y-conquistas/el-califato-omeya.md). La dinastía de Damasco, su expansión y sus estructuras provinciales. 5.034 palabras de cuerpo y tres figuras acreditadas.
+- [x] [El califato abasí](es/religiones/islam/califas-y-conquistas/el-califato-abasi.md). La revolución abasí, Bagdad y la evolución del poder califal. 5.042 palabras de cuerpo y tres figuras acreditadas.
 - [ ] Al-Ándalus. Conquista, emirato, califato y trayectorias políticas posteriores.
 - [ ] El califato fatimí. Origen ismailí, expansión norteafricana y gobierno desde El Cairo.
 - [ ] Los doce imanes. Secuencia de los imanes y desarrollo de la tradición chií duodecimana.

@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 4344
+palabras: 4390
 fuentes:
   - "https://resources.metmuseum.org/resources/metpublications/pdf/The_Art_of_South_and_Southeast_Asia_A_Resource_for_Educators.pdf"
   - "https://github.com/AlejandroPico/Relitree/blob/main/agentes.md"
@@ -214,6 +214,7 @@ fuentes:
   - "https://commons.wikimedia.org/wiki/File:A_Chronological_Chart_of_the_Visions_of_Daniel_and_John.jpg"
   - "https://www.scientology.org/what-is-dianetics/basic-principles-of-scientology/dianetics-understanding-the-mind.html"
   - "https://www.metmuseum.org/art/collection/search/935833"
+  - "https://collections.qm.org.qa/en/objects/umayyad-dinar-g1"
 ---
 
 # Simbología religiosa comparada
@@ -642,6 +643,8 @@ La decoración de un mihrab pone la escritura al servicio de un espacio orientad
 
 El nombre de [[islam/califas-y-conquistas/ali|Alí]] y la espada Dhu l-Fiqar aparecen juntos en determinados objetos. Una composición caligráfica del Met conserva un lema que vincula a ambos. Su ficha permite situar el uso de esa asociación en una pieza concreta, dentro de la larga recepción de Alí. [199]
 
+[[islam/califas-y-conquistas/el-califato-omeya|El califato omeya]] sigue la incorporación de inscripciones religiosas en diversas emisiones de moneda y las reformas de Abd al-Malik. La ficha de un dinar en Qatar Museums permite observar cómo una moneda transmite, a la vez, fórmulas religiosas, autoridad política y datos sobre su fabricación. [200]
+
 [[islam/fundamentos/simbologia-y-arte-islamico|Simbología y arte islámico]] compara la función del mihrab con patrones geométricos como la estrella de ocho puntas. Dos cuadrados de igual tamaño rotados 45 grados entre sí producen ese motivo. Su construcción puede describirse con independencia del significado que le otorguen quienes lo encargan o lo incorporan a un edificio. [194, 195]
 
 ## Fuentes
@@ -858,3 +861,4 @@ El nombre de [[islam/califas-y-conquistas/ali|Alí]] y la espada Dhu l-Fiqar apa
 197. *A Chronological Chart of the Visions of Daniel and John*. Procedencia de la lámina del siglo XIX. ([fuente](https://commons.wikimedia.org/wiki/File:A_Chronological_Chart_of_the_Visions_of_Daniel_and_John.jpg)).
 198. Iglesia de Cienciología, *Dianetics: Understanding the Mind*. Descripción institucional del símbolo. ([fuente](https://www.scientology.org/what-is-dianetics/basic-principles-of-scientology/dianetics-understanding-the-mind.html)).
 199. The Metropolitan Museum of Art, *Calligraphic Composition with Tughras*. Nombre de Alí y lema sobre Dhu l-Fiqar. ([fuente](https://www.metmuseum.org/art/collection/search/935833)).
+200. Museum of Islamic Art, Qatar Museums, *Umayyad Dinar. Descripción de la pieza y de la reforma de 77 AH*. ([fuente](https://collections.qm.org.qa/en/objects/umayyad-dinar-g1)).

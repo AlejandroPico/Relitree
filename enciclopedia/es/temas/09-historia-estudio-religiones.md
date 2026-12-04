@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 4425
+palabras: 4478
 fuentes:
   - "https://www.press.jhu.edu/books/title/1644/genealogies-religion"
   - "https://plato.stanford.edu/entries/concept-religion/"
@@ -284,6 +284,7 @@ fuentes:
   - "https://www.cambridge.org/core/books/abs/nonmuslims-in-the-early-islamic-empire/roots-and-authenticity-of-the-surrender-agreements-in-the-seventh-century/DCCBBEF64B52D2483DE3F42200E5D74C"
   - "https://academic.oup.com/book/8441"
   - "https://ora.ox.ac.uk/objects/uuid:8a5a1763-7371-4feb-a65c-b4227f6a45f0"
+  - "https://doi.org/10.1093/jis/etac001"
 ---
 
 # Historia del estudio de las religiones
@@ -734,6 +735,8 @@ Para la sucesión de [[islam/califas-y-conquistas/abu-bakr|Abu Bakr]], Madelung 
 
 [[islam/califas-y-conquistas/las-grandes-conquistas|Las grandes conquistas]] compara tradiciones de capitulación y documentación administrativa. Levy-Rubin examina la transmisión de las cláusulas de rendición, y Sijpesteijn estudia las oficinas egipcias mediante papiros del siglo VIII. En la recepción de [[islam/califas-y-conquistas/ali|Alí]], la edición de Qutbuddin permite seguir la transmisión manuscrita del *Nahj al-balaga* como colección. [260–262]
 
+El arbitraje de Siffin ofrece un caso de crítica documental dentro de [[islam/califas-y-conquistas/la-primera-fitna|la primera fitna]]. Las fórmulas, los nombres y los compromisos de las versiones conservadas se pueden comparar con otros documentos políticos tempranos. El análisis atiende tanto a la situación del siglo VII como a la transmisión del texto en obras posteriores. [263]
+
 La exposición del British Museum sobre el hach (2012) reunió objetos de caravanas, certificados, testimonios de viajeros y fotografías. [[islam/fundamentos/calendario-festividades-y-peregrinacion|Calendario, festividades y peregrinación]] usa esa diversidad de fuentes para separar lo que cada género permite conocer sobre el viaje, desde el cumplimiento declarado de los ritos hasta la transformación de las rutas y las ciudades. [253]
 
 ## Fuentes
@@ -1019,3 +1022,4 @@ La exposición del British Museum sobre el hach (2012) reunió objetos de carava
 260. Milka Levy-Rubin, *The Roots and Authenticity of the Surrender Agreements in the Seventh Century*. ([fuente](https://www.cambridge.org/core/books/abs/nonmuslims-in-the-early-islamic-empire/roots-and-authenticity-of-the-surrender-agreements-in-the-seventh-century/DCCBBEF64B52D2483DE3F42200E5D74C)).
 261. Petra M. Sijpesteijn, *Shaping a Muslim State*. Papiros administrativos egipcios. ([fuente](https://academic.oup.com/book/8441)).
 262. Tahera Qutbuddin (ed.), *Nahj al-Balāghah: The Wisdom and Eloquence of ʿAlī*. ([fuente](https://ora.ox.ac.uk/objects/uuid:8a5a1763-7371-4feb-a65c-b4227f6a45f0)).
+263. Journal of Islamic Studies, *The Ṣiffīn Arbitration Agreement and statecraft in early Islamic political documents*. ([fuente](https://doi.org/10.1093/jis/etac001)).

@@ -178,7 +178,9 @@ La versión 1.8.20 completa los anexos **Dianética** (17.7) y **Millerismo** (1
 
 La versión 1.8.21 inició E28 con Abu Bakr y Umar. E03 muestra con casillas sus ocho artículos completos y sus dieciséis borradores publicados.
 
-La versión 1.8.22 completa Uzmán, Alí y Las grandes conquistas. La próxima entrega del plan de E28 comienza con La primera fitna.
+La versión 1.8.22 completa Uzmán, Alí y Las grandes conquistas.
+
+La versión 1.8.23 completa La primera fitna, La segunda fitna y Kerbala, El califato omeya y El califato abasí. Los tres estudios pendientes de E28 son Al-Ándalus, El califato fatimí y Los doce imanes.
 
 ## Mantenimiento acumulativo de E01
 

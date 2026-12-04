@@ -1,6 +1,8 @@
 # Relitree
 
-**Versión 1.8.22**
+**Versión 1.8.23**
+
+E28 alcanza nueve de doce estudios. Se publican [La primera fitna](enciclopedia/es/religiones/islam/califas-y-conquistas/la-primera-fitna.md), [La segunda fitna y Kerbala](enciclopedia/es/religiones/islam/califas-y-conquistas/la-segunda-fitna-y-kerbala.md), [El califato omeya](enciclopedia/es/religiones/islam/califas-y-conquistas/el-califato-omeya.md) y [El califato abasí](enciclopedia/es/religiones/islam/califas-y-conquistas/el-califato-abasi.md).
 
 E28 se amplía con [Uzmán](enciclopedia/es/religiones/islam/califas-y-conquistas/uzman.md), [Alí](enciclopedia/es/religiones/islam/califas-y-conquistas/ali.md) y [Las grandes conquistas](enciclopedia/es/religiones/islam/califas-y-conquistas/las-grandes-conquistas.md).
 

@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 4764
+palabras: 4820
 fuentes:
   - "https://ich.unesco.org/en/RL/vedic-chanting-00062"
   - "https://suttacentral.net/about"
@@ -245,6 +245,7 @@ fuentes:
   - "https://sunnah.com/bukhari:4986"
   - "https://sunnah.com/bukhari:4987"
   - "https://doi.org/10.1017/S0041977X19000338"
+  - "https://www.cambridge.org/core/journals/international-journal-of-middle-east-studies/article/abs/reexamination-of-three-current-explanations-for-almamuns-introduction-of-the-mihna/7DC51FB0E209B4FBEB7F5EF16B4CA230"
 ---
 
 # Textos sagrados del mundo comparados
@@ -707,6 +708,8 @@ Una tradición recogida por al-Bujari distingue la reunión de materiales corán
 
 El estudio de [[islam/califas-y-conquistas/uzman|Uzmán]] pone en relación el relato de la preparación de copias de referencia y la comparación de grafías peculiares compartidas por manuscritos. La filología examina si esas coincidencias proceden de un modelo escrito común. La historia de las lecturas recitadas requiere seguir su propia transmisión. [227, 228]
 
+En el siglo IX, la *mihna* hizo de una afirmación acerca del Corán una cuestión de obediencia a una decisión califal. [[islam/califas-y-conquistas/el-califato-abasi|El califato abasí]] sitúa el examen de determinados jueces y especialistas dentro de una historia de las relaciones entre el gobierno y los intérpretes autorizados. Nawas examina las explicaciones propuestas para la decisión de al-Mamún. [229]
+
 El comentario del folio en [[islam/fundamentos/simbologia-y-arte-islamico|Simbología y arte islámico]] permite distinguir las marcas de división y las decisiones técnicas del taller, como el contraste entre el oro y el pergamino teñido. Una fotografía de colección documenta una página y su soporte, y el cotejo con otros folios permite reconstruir la secuencia del volumen. [222, 223]
 
 ## Fuentes
@@ -953,3 +956,4 @@ El comentario del folio en [[islam/fundamentos/simbologia-y-arte-islamico|Simbol
 226. Al-Bujari, *Ṣaḥīḥ*, 4986. Relato sobre la reunión de materiales coránicos. ([fuente](https://sunnah.com/bukhari:4986)).
 227. Al-Bujari, *Ṣaḥīḥ*, 4987. Hojas de Hafsa y distribución de copias. ([fuente](https://sunnah.com/bukhari:4987)).
 228. Marijn van Putten, *The Grace of God as evidence for a written Uthmanic archetype*. Comparación de grafías en manuscritos. ([fuente](https://doi.org/10.1017/S0041977X19000338)).
+229. John A. Nawas, *A Reexamination of Three Current Explanations for al-Maʾmun's Introduction of the Miḥna*. ([fuente](https://www.cambridge.org/core/journals/international-journal-of-middle-east-studies/article/abs/reexamination-of-three-current-explanations-for-almamuns-introduction-of-the-mihna/7DC51FB0E209B4FBEB7F5EF16B4CA230)).

@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="420" viewBox="0 0 880 420" role="img" aria-labelledby="title description">
+<title id="title">Cuatro escenarios de la primera fitna</title>
+<desc id="description">Medina. Inicio de la crisis. Cerco de Uzmán y primeras adhesiones a Alí.. Basora. La batalla del Camello. Confrontación con la coalición de Aisha, Talha y al-Zubayr.. Kufa. Base del gobierno de Alí. Apoyos iraquíes, tensiones y disidencias.. Siria y Egipto. Cambio del equilibrio provincial. Base de Muawiya y pérdida de Egipto para Alí..</desc>
+<rect width="880" height="420" fill="#121d28"/>
+<g font-family="system-ui, sans-serif">
+<text x="42" y="58" font-size="29" font-weight="650" fill="#f3f5f7">Cuatro escenarios de la primera fitna</text>
+<path d="M43 85H837 M218 105V373" fill="none" stroke="#40586a" stroke-width="2"/>
+<circle cx="218" cy="124" r="5" fill="#84dcca"/>
+<text x="43" y="131" font-size="20" font-weight="650" fill="#84dcca">Medina</text>
+<text x="246" y="131" font-size="21" font-weight="650" fill="#f3f5f7">Inicio de la crisis</text>
+<text x="246" y="156" font-size="17" fill="#cfdae2">Cerco de Uzmán y primeras adhesiones a Alí.</text>
+<circle cx="218" cy="196" r="5" fill="#84dcca"/>
+<text x="43" y="203" font-size="20" font-weight="650" fill="#84dcca">Basora</text>
+<text x="246" y="203" font-size="21" font-weight="650" fill="#f3f5f7">La batalla del Camello</text>
+<text x="246" y="228" font-size="17" fill="#cfdae2">Confrontación con la coalición de Aisha, Talha y al-Zubayr.</text>
+<circle cx="218" cy="268" r="5" fill="#84dcca"/>
+<text x="43" y="275" font-size="20" font-weight="650" fill="#84dcca">Kufa</text>
+<text x="246" y="275" font-size="21" font-weight="650" fill="#f3f5f7">Base del gobierno de Alí</text>
+<text x="246" y="300" font-size="17" fill="#cfdae2">Apoyos iraquíes, tensiones y disidencias.</text>
+<circle cx="218" cy="340" r="5" fill="#84dcca"/>
+<text x="43" y="347" font-size="20" font-weight="650" fill="#84dcca">Siria y Egipto</text>
+<text x="246" y="347" font-size="21" font-weight="650" fill="#f3f5f7">Cambio del equilibrio provincial</text>
+<text x="246" y="372" font-size="17" fill="#cfdae2">Base de Muawiya y pérdida de Egipto para Alí.</text>
+</g>
+</svg>
