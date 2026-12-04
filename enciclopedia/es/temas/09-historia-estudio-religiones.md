@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 4326
+palabras: 4376
 fuentes:
   - "https://www.press.jhu.edu/books/title/1644/genealogies-religion"
   - "https://plato.stanford.edu/entries/concept-religion/"
@@ -279,6 +279,8 @@ fuentes:
   - "https://www.apa.org/about/policy/chapter-11"
   - "https://adventistdigitallibrary.org/adl-1102/midnight-cry"
   - "https://www.eerdmans.com/9780802803801/gods-strange-work/"
+  - "https://www.cambridge.org/core/books/abs/succession-to-muhammad/abu-bakr-the-successor-of-the-messenger-of-god-and-the-caliphate-of-quraysh/9A973D4F4134F478B03AA0D9ACE217FA"
+  - "https://oi.uchicago.edu/sites/default/files/uploads/shared/docs/oip50.pdf"
 ---
 
 # Historia del estudio de las religiones
@@ -725,6 +727,8 @@ Las láminas de Pyrgi documentan relaciones y traducciones en el ámbito de la [
 
 Los estudios históricos sobre el [[islam|islam]] de los siglos VI y VII cotejan materiales coránicos, testimonios externos, inscripciones y tradiciones biográficas redactadas en épocas posteriores. Fred Donner propuso una primera comunidad de creyentes con límites confesionales gradualmente definidos. El volumen dirigido por Chase Robinson sigue la formación política y cultural con evidencia documental y material. [251, 252]
 
+Para la sucesión de [[islam/califas-y-conquistas/abu-bakr|Abu Bakr]], Madelung analiza la transmisión y la posición retrospectiva del relato sobre la Saqifa. Para la administración provincial en tiempos de [[islam/califas-y-conquistas/umar|Umar]], recibos como PERF 558 permiten estudiar un acto escrito fechado en Egipto. Cada tipo de evidencia documenta una escala diferente del primer califato. [258, 259]
+
 La exposición del British Museum sobre el hach (2012) reunió objetos de caravanas, certificados, testimonios de viajeros y fotografías. [[islam/fundamentos/calendario-festividades-y-peregrinacion|Calendario, festividades y peregrinación]] usa esa diversidad de fuentes para separar lo que cada género permite conocer sobre el viaje, desde el cumplimiento declarado de los ritos hasta la transformación de las rutas y las ciudades. [253]
 
 ## Fuentes
@@ -1005,3 +1009,5 @@ La exposición del British Museum sobre el hach (2012) reunió objetos de carava
 255. American Psychological Association, resolución de 1950. Exigencias de verificación empírica. ([fuente](https://www.apa.org/about/policy/chapter-11)).
 256. Adventist Digital Library, *The Midnight Cry*. Números conservados y procedencia. ([fuente](https://adventistdigitallibrary.org/adl-1102/midnight-cry)).
 257. David L. Rowe, *God’s Strange Work*. Trayectoria biográfica de Miller y contexto del movimiento. ([fuente](https://www.eerdmans.com/9780802803801/gods-strange-work/)).
+258. Wilferd Madelung, *Abū Bakr*, en The Succession to Muhammad. Tradición sobre la asamblea de Medina. ([fuente](https://www.cambridge.org/core/books/abs/succession-to-muhammad/abu-bakr-the-successor-of-the-messenger-of-god-and-the-caliphate-of-quraysh/9A973D4F4134F478B03AA0D9ACE217FA)).
+259. Nabia Abbott, *The Rise of the North Arabic Script*. Recibo bilingüe PERF 558. ([fuente](https://oi.uchicago.edu/sites/default/files/uploads/shared/docs/oip50.pdf)).

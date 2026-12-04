@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 4500
+palabras: 4549
 fuentes:
   - "https://github.com/AlejandroPico/Relitree/blob/main/agentes.md"
   - "https://plato.stanford.edu/entries/concept-religion/"
@@ -250,6 +250,8 @@ fuentes:
   - "https://www.islam.museum/es/exhibits/path-hajj-rites/"
   - "https://www.metmuseum.org/art/collection/search/449537"
   - "https://pubmed.ncbi.nlm.nih.gov/31896692/"
+  - "https://www.cambridge.org/core/books/abs/succession-to-muhammad/abu-bakr-the-successor-of-the-messenger-of-god-and-the-caliphate-of-quraysh/9A973D4F4134F478B03AA0D9ACE217FA"
+  - "https://www.cambridge.org/core/books/abs/succession-to-muhammad/umar-commander-of-the-faithful-islamic-meritocracy-consultation-and-arab-empire/2970AB2221F6D5C14AC9953C14DE415C"
 ---
 
 # Glosario general
@@ -804,6 +806,8 @@ Masortí designa una red vinculada al [[judaismo-conservador|judaísmo conservad
 
 **Rasm.** Esqueleto consonántico del texto coránico. **Qira’at.** Tradiciones de lectura del Corán. **Matn.** Texto de un hadiz cuya cadena de transmisión recibe el nombre de isnad. La ficha [[islam|El islam por épocas]] explica cómo se relacionan estos términos con la escritura, la recitación y el estudio de los relatos de Mahoma. [220, 221, 222]
 
+**Bayʿa.** Compromiso de fidelidad u obediencia que formalizó el reconocimiento de gobernantes, como en la sucesión de [[islam/califas-y-conquistas/abu-bakr|Abu Bakr]]. **Shūrā.** Consulta o deliberación; la tradición aplica el término al procedimiento dispuesto por [[islam/califas-y-conquistas/umar|Umar]] para su sucesión. **Dīwān.** Registro u oficina administrativa. Los relatos atribuyen a Umar registros de asignaciones. [229, 230]
+
 **Hilal** (*hilāl*). Creciente lunar tenue cuya observación se usa para establecer el comienzo de un mes. **Hach** (*ḥajj*). Peregrinación mayor a La Meca en dhu al-hiyya. **Umra** (*ʿumra*). Peregrinación menor con ritos en La Meca. Véase [[islam/fundamentos/calendario-festividades-y-peregrinacion|Calendario, festividades y peregrinación]]. [223, 224]
 
 **Mihrab** (*miḥrāb*). Nicho o elemento arquitectónico de una mezquita que indica la quibla, dirección ritual hacia la Kaaba. El ejemplar de Isfahán fechado en 1354–1355 figura en [[islam/fundamentos/simbologia-y-arte-islamico|Simbología y arte islámico]]. [225]
@@ -1059,3 +1063,5 @@ Masortí designa una red vinculada al [[judaismo-conservador|judaísmo conservad
 226. Donald A. Westbrook, *Before the Religion*. Vocabulario y desarrollo institucional de la dianética. ([fuente](https://academic.oup.com/book/6885/chapter-abstract/151101978)).
 227. Sheena A. Josselyn y Susumu Tonegawa, *Memory engrams*. Uso neurocientífico de engrama. ([fuente](https://pubmed.ncbi.nlm.nih.gov/31896692/)).
 228. Michael W. Campbell, *Millerite Movement*, ESDA. Método cronológico y recepción de la predicción de 1844. ([fuente](https://encyclopedia.adventist.org/article?id=C9SQ)).
+229. Wilferd Madelung, *Abū Bakr*, en The Succession to Muhammad. Juramento y sucesión. ([fuente](https://www.cambridge.org/core/books/abs/succession-to-muhammad/abu-bakr-the-successor-of-the-messenger-of-god-and-the-caliphate-of-quraysh/9A973D4F4134F478B03AA0D9ACE217FA)).
+230. Wilferd Madelung, *ʿUmar*, en The Succession to Muhammad. Consulta, precedencia y gobierno. ([fuente](https://www.cambridge.org/core/books/abs/succession-to-muhammad/umar-commander-of-the-faithful-islamic-meritocracy-consultation-and-arab-empire/2970AB2221F6D5C14AC9953C14DE415C)).

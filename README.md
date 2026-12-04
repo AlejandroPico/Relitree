@@ -1,6 +1,8 @@
 # Relitree
 
-**Versión 1.8.20**
+**Versión 1.8.21**
+
+E28 abre con [Abu Bakr](enciclopedia/es/religiones/islam/califas-y-conquistas/abu-bakr.md) y [Umar](enciclopedia/es/religiones/islam/califas-y-conquistas/umar.md). El plan de E03 muestra el estado, el recuento y un resumen de sus 24 entradas.
 
 La enciclopedia completa las fichas de [Dianética](enciclopedia/es/religiones/dianetica.md) y [Millerismo](enciclopedia/es/religiones/millerismo.md), y recupera en el plan los seis enlaces de E09.4–E09.6.
 

@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="420" viewBox="0 0 880 420" role="img" aria-labelledby="titulo descripcion">
+  <title id="titulo">Los tres frentes en época de Umar</title>
+  <desc id="descripcion">636. Siria y Palestina. Yarmuk y retroceso del poder bizantino. 636–637. Irak. Al-Qadisiyya y ocupación de al-Madain. 637–638. Jerusalén. Rendición y garantías según las fuentes. 641–642. Egipto e Irán. Alejandría y, en otro frente, Nihavand</desc>
+  <style>
+    text { font-family: system-ui, sans-serif; fill: #f3efe2; }
+    .title { font-size: 32px; font-weight: 650; }
+    .sub { fill: #c1c9c0; font-size: 18px; }
+    .label { font-size: 22px; font-weight: 650; }
+    .note { fill: #c1c9c0; font-size: 17px; }
+    .date { fill: #f4cb82; font-size: 15px; font-weight: 700; }
+  </style>
+  <rect width="880" height="420" fill="#17262d"/>
+  <text x="40" y="52" class="title">Los tres frentes en época de Umar</text>
+  <text x="40" y="85" class="sub">Cronología orientativa de campañas y acuerdos</text>
+  <g transform="translate(40 116)">
+    <path d="M0 0h800" stroke="#688578"/>
+    <text x="0" y="28" class="date">636</text>
+    <text x="200" y="29" class="label">Siria y Palestina</text>
+    <text x="200" y="54" class="note">Yarmuk y retroceso del poder bizantino</text>
+  </g>
+  <g transform="translate(40 185)">
+    <path d="M0 0h800" stroke="#688578"/>
+    <text x="0" y="28" class="date">636–637</text>
+    <text x="200" y="29" class="label">Irak</text>
+    <text x="200" y="54" class="note">Al-Qadisiyya y ocupación de al-Madain</text>
+  </g>
+  <g transform="translate(40 254)">
+    <path d="M0 0h800" stroke="#688578"/>
+    <text x="0" y="28" class="date">637–638</text>
+    <text x="200" y="29" class="label">Jerusalén</text>
+    <text x="200" y="54" class="note">Rendición y garantías según las fuentes</text>
+  </g>
+  <g transform="translate(40 323)">
+    <path d="M0 0h800" stroke="#688578"/>
+    <text x="0" y="28" class="date">641–642</text>
+    <text x="200" y="29" class="label">Egipto e Irán</text>
+    <text x="200" y="54" class="note">Alejandría y, en otro frente, Nihavand</text>
+  </g>
+</svg>

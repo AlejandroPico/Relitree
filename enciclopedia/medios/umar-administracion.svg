@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="420" viewBox="0 0 880 420" role="img" aria-labelledby="titulo descripcion">
+  <title id="titulo">Cómo se organizó el nuevo dominio</title>
+  <desc id="descripcion">TROPAS. Guarniciones. Basora, Kufa y Fustat, entre otros centros. INGRESOS. Registros. Asignaciones y administración del territorio. PACTOS. Acuerdos locales. Protección, recaudación y continuidad provincial. DOCUMENTOS. Era de la Hégira. Años numerados en papeles administrativos</desc>
+  <style>
+    text { font-family: system-ui, sans-serif; fill: #f3efe2; }
+    .title { font-size: 32px; font-weight: 650; }
+    .sub { fill: #c1c9c0; font-size: 18px; }
+    .label { font-size: 22px; font-weight: 650; }
+    .note { fill: #c1c9c0; font-size: 17px; }
+    .date { fill: #f4cb82; font-size: 15px; font-weight: 700; }
+  </style>
+  <rect width="880" height="420" fill="#17262d"/>
+  <text x="40" y="52" class="title">Cómo se organizó el nuevo dominio</text>
+  <text x="40" y="85" class="sub">Funciones que se desarrollaron a distintas escalas</text>
+  <g transform="translate(40 116)">
+    <path d="M0 0h800" stroke="#688578"/>
+    <text x="0" y="28" class="date">TROPAS</text>
+    <text x="200" y="29" class="label">Guarniciones</text>
+    <text x="200" y="54" class="note">Basora, Kufa y Fustat, entre otros centros</text>
+  </g>
+  <g transform="translate(40 185)">
+    <path d="M0 0h800" stroke="#688578"/>
+    <text x="0" y="28" class="date">INGRESOS</text>
+    <text x="200" y="29" class="label">Registros</text>
+    <text x="200" y="54" class="note">Asignaciones y administración del territorio</text>
+  </g>
+  <g transform="translate(40 254)">
+    <path d="M0 0h800" stroke="#688578"/>
+    <text x="0" y="28" class="date">PACTOS</text>
+    <text x="200" y="29" class="label">Acuerdos locales</text>
+    <text x="200" y="54" class="note">Protección, recaudación y continuidad provincial</text>
+  </g>
+  <g transform="translate(40 323)">
+    <path d="M0 0h800" stroke="#688578"/>
+    <text x="0" y="28" class="date">DOCUMENTOS</text>
+    <text x="200" y="29" class="label">Era de la Hégira</text>
+    <text x="200" y="54" class="note">Años numerados en papeles administrativos</text>
+  </g>
+</svg>

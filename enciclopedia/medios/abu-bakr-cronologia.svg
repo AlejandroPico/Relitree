@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="420" viewBox="0 0 880 420" role="img" aria-labelledby="titulo descripcion">
+  <title id="titulo">Abu Bakr, de la Hégira al califato</title>
+  <desc id="descripcion">622. Hégira. Viaje de Mahoma y Abu Bakr a Medina. 632. Sucesión. Reunión de la Saqifa y juramento en Medina. 632–633. Ridda. Conflictos y recomposición de alianzas en Arabia. 634. Relevo. Muerte de Abu Bakr y acceso de Umar</desc>
+  <style>
+    text { font-family: system-ui, sans-serif; fill: #f3efe2; }
+    .title { font-size: 32px; font-weight: 650; }
+    .sub { fill: #c1c9c0; font-size: 18px; }
+    .label { font-size: 22px; font-weight: 650; }
+    .note { fill: #c1c9c0; font-size: 17px; }
+    .date { fill: #f4cb82; font-size: 15px; font-weight: 700; }
+  </style>
+  <rect width="880" height="420" fill="#162621"/>
+  <text x="40" y="52" class="title">Abu Bakr, de la Hégira al califato</text>
+  <text x="40" y="85" class="sub">Fechas orientativas según la documentación histórica</text>
+  <g transform="translate(40 116)">
+    <path d="M0 0h800" stroke="#688578"/>
+    <text x="0" y="28" class="date">622</text>
+    <text x="200" y="29" class="label">Hégira</text>
+    <text x="200" y="54" class="note">Viaje de Mahoma y Abu Bakr a Medina</text>
+  </g>
+  <g transform="translate(40 185)">
+    <path d="M0 0h800" stroke="#688578"/>
+    <text x="0" y="28" class="date">632</text>
+    <text x="200" y="29" class="label">Sucesión</text>
+    <text x="200" y="54" class="note">Reunión de la Saqifa y juramento en Medina</text>
+  </g>
+  <g transform="translate(40 254)">
+    <path d="M0 0h800" stroke="#688578"/>
+    <text x="0" y="28" class="date">632–633</text>
+    <text x="200" y="29" class="label">Ridda</text>
+    <text x="200" y="54" class="note">Conflictos y recomposición de alianzas en Arabia</text>
+  </g>
+  <g transform="translate(40 323)">
+    <path d="M0 0h800" stroke="#688578"/>
+    <text x="0" y="28" class="date">634</text>
+    <text x="200" y="29" class="label">Relevo</text>
+    <text x="200" y="54" class="note">Muerte de Abu Bakr y acceso de Umar</text>
+  </g>
+</svg>

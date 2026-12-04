@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 4123
+palabras: 4165
 fuentes:
   - "https://aa.usno.navy.mil/faq/calendars"
   - "https://digitallibrary.un.org/record/4085431/files/A_AC.172_2025_L.2-EN.pdf"
@@ -216,6 +216,8 @@ fuentes:
   - "https://aa.usno.navy.mil/faq/islamic"
   - "https://ich.unesco.org/en/RL/provision-of-services-and-hospitality-during-the-arba-in-visitation-01474"
   - "https://encyclopedia.adventist.org/article?id=C9SQ"
+  - "https://aa.usno.navy.mil/downloads/c15_usb_online.pdf#page=23"
+  - "https://oi.uchicago.edu/sites/default/files/uploads/shared/docs/oip50.pdf"
 ---
 
 # Calendarios y festividades del mundo
@@ -642,6 +644,8 @@ Los cultos de la [[fenicia|religión fenicia]] se investigan en testimonios loca
 
 Dentro del [[islam|islam]], las fechas gregorianas de ramadán y del hach varían de un año a otro. El calendario islámico cuenta doce meses lunares y el comienzo de un mes puede anunciarse con criterios locales de observación o de cálculo. La visita de Arafat tiene lugar el día nueve de du al-hiyya. [198, 199]
 
+La tradición atribuye a [[islam/califas-y-conquistas/umar|Umar]] la adopción administrativa de la era de la Hégira. Su primer año corresponde convencionalmente a 622. Un papiro bilingüe egipcio del año 22 de la era, 643, documenta su uso administrativo junto a otra convención de datación. [203, 204]
+
 [[islam/fundamentos/calendario-festividades-y-peregrinacion|Calendario, festividades y peregrinación]] distingue la conjunción calculada, la visibilidad del creciente y el anuncio de una fecha ritual. Id al-Fitr se sitúa el 1 de shawwal e Id al-Adha el 10 de dhu al-hiyya. En tradiciones chiíes, la visita de Arbaín el 20 de safar reúne redes de hospitalidad hacia Kerbala, documentadas por UNESCO en el centro y sur de Irak. [198–201]
 
 ## Una expectativa fechada en el millerismo
@@ -864,3 +868,5 @@ Dentro del [[millerismo]], Samuel S. Snow vinculó la expectativa del retorno de
 200. U.S. Naval Observatory, *The Islamic Calendar*. Visibilidad del creciente y reglas del cómputo tabular. ([fuente](https://aa.usno.navy.mil/faq/islamic)).
 201. UNESCO, *Provision of services and hospitality during the Arbaʿin visitation*. Redes de acogida en Irak. ([fuente](https://ich.unesco.org/en/RL/provision-of-services-and-hospitality-during-the-arba-in-visitation-01474)).
 202. Michael W. Campbell, *Millerite Movement*, ESDA. Cronología de 1843–1844, interpretación del séptimo mes y recepción. ([fuente](https://encyclopedia.adventist.org/article?id=C9SQ)).
+203. E. G. Richards, *Calendars*, Explanatory Supplement to the Astronomical Almanac. Época y año de la decisión atribuida a Umar. ([fuente](https://aa.usno.navy.mil/downloads/c15_usb_online.pdf#page=23)).
+204. Nabia Abbott, *The Rise of the North Arabic Script*. Estudio de PERF 558. ([fuente](https://oi.uchicago.edu/sites/default/files/uploads/shared/docs/oip50.pdf)).

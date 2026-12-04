@@ -50,31 +50,32 @@ Cada fase se trabaja en una sesión. Al terminarla se marcan sus artículos como
 
 ## Fase E03 · Cristianismo · Apóstoles y primeros siglos
 
-Avance editorial. Jerusalén, las persecuciones y los mártires se revisan por separado. El índice ofrece a cada apóstol una entrada individual. Matías figura por su incorporación posterior, y las primeras comunidades reúnen también perfiles de personas ajenas al grupo de los Doce. Artículos de esta ampliación que alcanzan las 10.000 palabras. Pedro, Pablo de Tarso, La Iglesia de Jerusalén y la ruptura con el judaísmo. Las demás entradas de Primeras comunidades y Los apóstoles siguen en desarrollo.
+**Estado.** 8 de 24 artículos completos. Las 16 entradas pendientes están publicadas como borradores en ampliación. Pedro se consulta también desde Los apóstoles. Pedro y Pablo enlazan a las fichas que comparte E02.
 
-- [Pedro](es/religiones/cristianismo/primeras-comunidades/figuras/pedro.md), accesible también desde Los apóstoles.
-- [Andrés](es/religiones/cristianismo/apostoles/andres.md)
-- [Santiago el Mayor](es/religiones/cristianismo/apostoles/santiago-mayor.md)
-- [Juan, hijo de Zebedeo](es/religiones/cristianismo/apostoles/juan.md)
-- [Felipe, el apóstol](es/religiones/cristianismo/apostoles/felipe.md)
-- [Bartolomé](es/religiones/cristianismo/apostoles/bartolome.md)
-- [Tomás](es/religiones/cristianismo/apostoles/tomas.md)
-- [Mateo](es/religiones/cristianismo/apostoles/mateo.md)
-- [Santiago hijo de Alfeo](es/religiones/cristianismo/apostoles/santiago-menor.md)
-- [Judas Tadeo](es/religiones/cristianismo/apostoles/judas-tadeo.md)
-- [Simón el Zelote](es/religiones/cristianismo/apostoles/simon-zelote.md)
-- [Judas Iscariote](es/religiones/cristianismo/apostoles/judas-iscariote.md)
-- [Matías](es/religiones/cristianismo/apostoles/matias.md)
-- [María Magdalena](es/religiones/cristianismo/primeras-comunidades/figuras/maria-magdalena.md)
-- [Santiago de Jerusalén](es/religiones/cristianismo/primeras-comunidades/figuras/santiago-de-jerusalen.md)
-- [x] [La Iglesia de Jerusalén y la ruptura con el judaísmo](es/religiones/cristianismo/primeras-comunidades/iglesia-de-jerusalen.md)
-- [Las persecuciones romanas](es/religiones/cristianismo/primeras-comunidades/persecuciones-romanas.md)
-- [Los mártires](es/religiones/cristianismo/primeras-comunidades/martires.md)
-- [x] [Padres apostólicos y apologistas](es/religiones/cristianismo/patristica/padres-apostolicos-y-apologistas.md)
-- [x] [Padres de la Iglesia griegos](es/religiones/cristianismo/patristica/padres-griegos.md)
-- [x] [Padres de la Iglesia latinos](es/religiones/cristianismo/patristica/padres-latinos.md)
-- [x] [Constantino y el giro del siglo IV](es/religiones/cristianismo/imperio/constantino-y-el-giro-del-siglo-iv.md)
-- [x] [De Teodosio al fin del paganismo](es/religiones/cristianismo/imperio/de-teodosio-al-fin-del-paganismo.md)
+- [x] [Pedro](es/religiones/cristianismo/primeras-comunidades/figuras/pedro.md). De la llamada junto al lago al liderazgo en Jerusalén y la memoria de Roma. 10.074 palabras de cuerpo.
+- [x] [Pablo de Tarso](es/religiones/cristianismo/primeras-comunidades/figuras/pablo-de-tarso.md). De Damasco a las comunidades paulinas, sus cartas y las redes de colaboradores. 10.014 palabras de cuerpo.
+- [ ] [Andrés](es/religiones/cristianismo/apostoles/andres.md). La llamada, sus intervenciones evangélicas y las tradiciones de Patras y Constantinopla. Borrador en ampliación, 1.391 palabras de cuerpo.
+- [ ] [Santiago el Mayor](es/religiones/cristianismo/apostoles/santiago-mayor.md). El hijo de Zebedeo, su muerte bajo Agripa I y la tradición de Compostela. Borrador en ampliación, 1.227 palabras de cuerpo.
+- [ ] [Juan, hijo de Zebedeo](es/religiones/cristianismo/apostoles/juan.md). El hijo de Zebedeo, el discípulo amado y las tradiciones de Éfeso. Borrador en ampliación, 1.252 palabras de cuerpo.
+- [ ] [Felipe, el apóstol](es/religiones/cristianismo/apostoles/felipe.md). Su papel en los Evangelios, la distinción con Felipe el evangelista y la memoria de Hierápolis. Borrador en ampliación, 1.174 palabras de cuerpo.
+- [ ] [Bartolomé](es/religiones/cristianismo/apostoles/bartolome.md). Su lugar en las listas, la identificación con Natanael y las tradiciones de misión y martirio. Borrador en ampliación, 1.016 palabras de cuerpo.
+- [ ] [Tomás](es/religiones/cristianismo/apostoles/tomas.md). Los relatos de Pascua, tradiciones de misión y recepción del Evangelio de Tomás. Borrador en ampliación, 1.088 palabras de cuerpo.
+- [ ] [Mateo](es/religiones/cristianismo/apostoles/mateo.md). La llamada del recaudador, la atribución del Evangelio y sus tradiciones de misión. Borrador en ampliación, 1.010 palabras de cuerpo.
+- [ ] [Santiago hijo de Alfeo](es/religiones/cristianismo/apostoles/santiago-menor.md). Santiago hijo de Alfeo, las identificaciones discutidas y el culto posterior. Borrador en ampliación, 950 palabras de cuerpo.
+- [ ] [Judas Tadeo](es/religiones/cristianismo/apostoles/judas-tadeo.md). Su presencia en las listas, la atribución de la carta de Judas y las tradiciones orientales. Borrador en ampliación, 987 palabras de cuerpo.
+- [ ] [Simón el Zelote](es/religiones/cristianismo/apostoles/simon-zelote.md). El sobrenombre Zelote, las interpretaciones de su significado y las tradiciones misioneras. Borrador en ampliación, 810 palabras de cuerpo.
+- [ ] [Judas Iscariote](es/religiones/cristianismo/apostoles/judas-iscariote.md). La entrega de Jesús, los relatos sobre su muerte y el Evangelio de Judas. Borrador en ampliación, 1.051 palabras de cuerpo.
+- [ ] [Matías](es/religiones/cristianismo/apostoles/matias.md). La elección por sorteo en Hechos y las tradiciones sobre su misión y culto. Borrador en ampliación, 1.062 palabras de cuerpo.
+- [ ] [María Magdalena](es/religiones/cristianismo/primeras-comunidades/figuras/maria-magdalena.md). La crucifixión y la tumba, el testimonio pascual y la recepción del Evangelio de María. Borrador en ampliación, 867 palabras de cuerpo.
+- [ ] [Santiago de Jerusalén](es/religiones/cristianismo/primeras-comunidades/figuras/santiago-de-jerusalen.md). El liderazgo en Jerusalén, el testimonio de Josefo y la carta atribuida a Santiago. Borrador en ampliación, 1.027 palabras de cuerpo.
+- [x] [La Iglesia de Jerusalén y la ruptura con el judaísmo](es/religiones/cristianismo/primeras-comunidades/iglesia-de-jerusalen.md). La comunidad de Jerusalén, sus prácticas y los debates sobre la incorporación de gentiles. 10.017 palabras de cuerpo.
+- [ ] [Las persecuciones romanas](es/religiones/cristianismo/primeras-comunidades/persecuciones-romanas.md). Los procesos y medidas imperiales desde Nerón, con atención a fuentes y contextos regionales. Borrador en ampliación, 4.699 palabras de cuerpo.
+- [ ] [Los mártires](es/religiones/cristianismo/primeras-comunidades/martires.md). Testigos de la fe, relatos de martirio y memoria de las comunidades cristianas antiguas. Borrador en ampliación, 3.654 palabras de cuerpo.
+- [x] [Padres apostólicos y apologistas](es/religiones/cristianismo/patristica/padres-apostolicos-y-apologistas.md). Primeras colecciones, formación de comunidades y defensa pública del cristianismo. 10.010 palabras de cuerpo.
+- [x] [Padres de la Iglesia griegos](es/religiones/cristianismo/patristica/padres-griegos.md). Literatura cristiana en griego, interpretación de la Escritura y debates doctrinales. 10.083 palabras de cuerpo.
+- [x] [Padres de la Iglesia latinos](es/religiones/cristianismo/patristica/padres-latinos.md). Autores latinos, exégesis, controversias y formación de la autoridad eclesiástica. 10.116 palabras de cuerpo.
+- [x] [Constantino y el giro del siglo IV](es/religiones/cristianismo/imperio/constantino-y-el-giro-del-siglo-iv.md). De la tetrarquía al gobierno de Constantino y su intervención en asuntos eclesiásticos. 10.128 palabras de cuerpo.
+- [x] [De Teodosio al fin del paganismo](es/religiones/cristianismo/imperio/de-teodosio-al-fin-del-paganismo.md). Política religiosa de Teodosio, continuidad de cultos antiguos y transformación del poder imperial. 10.112 palabras de cuerpo.
 
 ## Fase E04 · Cristianismo · Concilios ecuménicos (I)
 
@@ -515,18 +516,20 @@ Las primeras entregas cubren los movimientos judíos modernos. Los Saduceos se s
 
 ## Fase E28 · Islam · Califas y conquistas
 
-- Abu Bakr
-- Umar
-- Uzmán
-- Alí
-- Las grandes conquistas
-- La primera fitna
-- La segunda fitna y Kerbala
-- El califato omeya
-- El califato abasí
-- Al-Ándalus
-- El califato fatimí
-- Los doce imanes
+**Estado.** 2 de 12 artículos completos. La versión 1.8.21 publica los estudios sobre Abu Bakr y Umar.
+
+- [x] [Abu Bakr](es/religiones/islam/califas-y-conquistas/abu-bakr.md). Saqifa, ridda, custodia del Corán y sucesión. 5.087 palabras de cuerpo y dos figuras acreditadas.
+- [x] [Umar](es/religiones/islam/califas-y-conquistas/umar.md). Conquistas, administración provincial, calendario y consulta sucesoria. 5.024 palabras de cuerpo y tres figuras acreditadas.
+- [ ] Uzmán. Tercer califa, edición coránica y tensiones que precedieron a la primera fitna.
+- [ ] Alí. Cuarto califa en la secuencia suní y primer imán en la tradición chií.
+- [ ] Las grandes conquistas. Fases, territorios y administración de la expansión del primer califato.
+- [ ] La primera fitna. Guerra civil tras la muerte de Uzmán y disputa por el califato.
+- [ ] La segunda fitna y Kerbala. Disputas sucesorias, muerte de Husayn y consecuencias políticas.
+- [ ] El califato omeya. La dinastía de Damasco, su expansión y sus estructuras provinciales.
+- [ ] El califato abasí. La revolución abasí, Bagdad y la evolución del poder califal.
+- [ ] Al-Ándalus. Conquista, emirato, califato y trayectorias políticas posteriores.
+- [ ] El califato fatimí. Origen ismailí, expansión norteafricana y gobierno desde El Cairo.
+- [ ] Los doce imanes. Secuencia de los imanes y desarrollo de la tradición chií duodecimana.
 
 ## Fase E29 · Islam · Imperios, guerras y época moderna
 

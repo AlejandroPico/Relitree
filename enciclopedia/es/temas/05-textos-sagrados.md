@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 4657
+palabras: 4716
 fuentes:
   - "https://ich.unesco.org/en/RL/vedic-chanting-00062"
   - "https://suttacentral.net/about"
@@ -242,6 +242,7 @@ fuentes:
   - "https://www.metmuseum.org/essays/calligraphy-in-islamic-art"
   - "https://journals.sagepub.com/doi/10.1177/2158244018807572"
   - "https://www.eerdmans.com/9780802803801/gods-strange-work/"
+  - "https://sunnah.com/bukhari:4986"
 ---
 
 # Textos sagrados del mundo comparados
@@ -700,6 +701,8 @@ La [[fenicia|religión fenicia]] se estudia con inscripciones regias, dedicatori
 
 En el [[islam|islam]], el rasgo consonántico de los testimonios escritos y las tradiciones de lectura se estudian con métodos diferentes. El proyecto Corpus Coranicum reúne transcripciones de manuscritos y documentación sobre variantes. El folio del Corán Azul conservado en el Met documenta un uso suntuario del pergamino en la transmisión de la escritura coránica. [221, 222]
 
+Una tradición recogida por al-Bujari distingue la reunión de materiales coránicos que atribuye a [[islam/califas-y-conquistas/abu-bakr|Abu Bakr]], con la intervención de Zayd ibn Zabit, de la etapa posterior de Uzmán. La ficha de [[islam/califas-y-conquistas/umar|Umar]] sitúa también la custodia de las hojas por Hafsa dentro del relato transmitido. Los manuscritos conservados permiten investigar por otra vía la circulación escrita del texto. [221, 226]
+
 El comentario del folio en [[islam/fundamentos/simbologia-y-arte-islamico|Simbología y arte islámico]] permite distinguir las marcas de división y las decisiones técnicas del taller, como el contraste entre el oro y el pergamino teñido. Una fotografía de colección documenta una página y su soporte, y el cotejo con otros folios permite reconstruir la secuencia del volumen. [222, 223]
 
 ## Fuentes
@@ -943,3 +946,4 @@ El comentario del folio en [[islam/fundamentos/simbologia-y-arte-islamico|Simbol
 223. The Metropolitan Museum of Art, *Calligraphy in Islamic Art*. Escrituras en libros, objetos y arquitectura. ([fuente](https://www.metmuseum.org/essays/calligraphy-in-islamic-art)).
 224. Christopher Benjamin Menadue, *Hubbard Bubble, Dianetics Trouble*. Representación en revistas de ciencia ficción. ([fuente](https://journals.sagepub.com/doi/10.1177/2158244018807572)).
 225. David L. Rowe, *God’s Strange Work*. Biografía y lectura de la profecía en William Miller. ([fuente](https://www.eerdmans.com/9780802803801/gods-strange-work/)).
+226. Al-Bujari, *Ṣaḥīḥ*, 4986. Relato sobre la reunión de materiales coránicos. ([fuente](https://sunnah.com/bukhari:4986)).

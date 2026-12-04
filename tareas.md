@@ -4,6 +4,8 @@ El registro de entregas recoge el trabajo incorporado. Las fases pendientes deta
 
 ## Registro de entregas
 
+- [x] Relitree 1.8.21. Inicio de E28 con [Abu Bakr](enciclopedia/es/religiones/islam/califas-y-conquistas/abu-bakr.md) (5.087 palabras de cuerpo, dos figuras) y [Umar](enciclopedia/es/religiones/islam/califas-y-conquistas/umar.md) (5.024 palabras de cuerpo, tres figuras). El plan de E03 identifica ocho artículos completos y dieciséis publicados en ampliación. Revisados los seis temas de E01 y actualizados Textos, Calendarios, Historiografía y Glosario.
+
 - [x] Relitree 1.8.20. Ampliadas [Dianética](enciclopedia/es/religiones/dianetica.md), 17.7 (10.067 palabras de cuerpo y seis figuras), y [Millerismo](enciclopedia/es/religiones/millerismo.md), 18.3 (10.026 palabras y seis figuras). Restaurados los seis enlaces de E09.4–E09.6. La revisión de E02–E27 comprobó los destinos del plan y detectó, además de estos dos anexos, dieciséis entradas de E03 ya publicadas como borradores en ampliación. E01 actualizado en Textos, Simbología, Calendarios, Demografía, Historiografía y Glosario.
 
 - [x] Relitree 1.8.19. Cerrada E27 con doce artículos completos. Publicados [Calendario, festividades y peregrinación](enciclopedia/es/religiones/islam/fundamentos/calendario-festividades-y-peregrinacion.md) (5.160 palabras de cuerpo) y [Simbología y arte islámico](enciclopedia/es/religiones/islam/fundamentos/simbologia-y-arte-islamico.md) (5.168), con tres figuras acreditadas por estudio. Revisados los seis temas de E01 y actualizados Textos, Simbología, Calendarios, Historiografía y Glosario. La documentación ceremonial y material de la entrega no añade datos comparables de demografía.

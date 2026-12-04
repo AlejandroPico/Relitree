@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="420" viewBox="0 0 880 420" role="img" aria-labelledby="titulo descripcion">
+  <title id="titulo">Qué conflictos reúne la palabra ridda</title>
+  <desc id="descripcion">MEDINA. Recaudación. Continuidad de las entregas y la obediencia. YAMAMA. Musaylima. Movimiento rival y derrota de sus fuerzas. ARABIA CENTRAL. Tulayha. Otra coalición en un ámbito distinto. VARIAS REGIONES. Pactos y representantes. Resultados y ritmos diferentes según el lugar</desc>
+  <style>
+    text { font-family: system-ui, sans-serif; fill: #f3efe2; }
+    .title { font-size: 32px; font-weight: 650; }
+    .sub { fill: #c1c9c0; font-size: 18px; }
+    .label { font-size: 22px; font-weight: 650; }
+    .note { fill: #c1c9c0; font-size: 17px; }
+    .date { fill: #f4cb82; font-size: 15px; font-weight: 700; }
+  </style>
+  <rect width="880" height="420" fill="#162621"/>
+  <text x="40" y="52" class="title">Qué conflictos reúne la palabra ridda</text>
+  <text x="40" y="85" class="sub">Reconstrucción de varias escalas de la crisis</text>
+  <g transform="translate(40 116)">
+    <path d="M0 0h800" stroke="#688578"/>
+    <text x="0" y="28" class="date">MEDINA</text>
+    <text x="200" y="29" class="label">Recaudación</text>
+    <text x="200" y="54" class="note">Continuidad de las entregas y la obediencia</text>
+  </g>
+  <g transform="translate(40 185)">
+    <path d="M0 0h800" stroke="#688578"/>
+    <text x="0" y="28" class="date">YAMAMA</text>
+    <text x="200" y="29" class="label">Musaylima</text>
+    <text x="200" y="54" class="note">Movimiento rival y derrota de sus fuerzas</text>
+  </g>
+  <g transform="translate(40 254)">
+    <path d="M0 0h800" stroke="#688578"/>
+    <text x="0" y="28" class="date">ARABIA CENTRAL</text>
+    <text x="200" y="29" class="label">Tulayha</text>
+    <text x="200" y="54" class="note">Otra coalición en un ámbito distinto</text>
+  </g>
+  <g transform="translate(40 323)">
+    <path d="M0 0h800" stroke="#688578"/>
+    <text x="0" y="28" class="date">VARIAS REGIONES</text>
+    <text x="200" y="29" class="label">Pactos y representantes</text>
+    <text x="200" y="54" class="note">Resultados y ritmos diferentes según el lugar</text>
+  </g>
+</svg>
