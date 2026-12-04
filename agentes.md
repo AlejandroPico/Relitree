@@ -172,7 +172,7 @@ En la versión 1.8.7 se completó 26.5. La siguiente entrega es 26.6, Religión 
 
 En la versión 1.8.8 se completó 26.6. La fase E26 queda completa. Continúa la fase E27, Islam · Fundamentos.
 
-En la versión 1.8.9 se publicó **El islam por épocas**, artículo general de Islam. La versión 1.8.15 incorpora **La vida de Mahoma (I): La Meca** y **La vida de Mahoma (II): Medina** en Fundamentos del islam. El siguiente estudio previsto en E27 es **El Corán**.
+En la versión 1.8.9 se publicó **El islam por épocas**, artículo general de Islam. La versión 1.8.15 incorpora **La vida de Mahoma (I): La Meca** y **La vida de Mahoma (II): Medina** en Fundamentos del islam. La versión 1.8.16 incorpora **El Corán** y **Hadiz y sunna** en la misma categoría. El siguiente estudio previsto en E27 es **Los cinco pilares**.
 
 ## Mantenimiento acumulativo de E01
 

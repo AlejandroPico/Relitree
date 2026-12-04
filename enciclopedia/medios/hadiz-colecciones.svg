@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="375" viewBox="0 0 880 375" role="img" aria-labelledby="tit desc">
+<title id="tit">Colecciones de referencia</title>
+<desc id="desc">Selección de repertorios suníes, chiíes duodecimanos e ibadíes.</desc>
+<rect width="880" height="375" fill="#f3f6f5"/>
+<g font-family="system-ui, sans-serif">
+<text x="34" y="46" font-size="29" fill="#193441" font-weight="700">Colecciones de referencia</text>
+<text x="34" y="75" fill="#395564" font-size="17">Selección de obras y marcos de transmisión</text>
+<rect x="34" y="105" width="262" height="208" fill="#e1ebe8"/>
+<text x="48" y="142" fill="#185b52" font-weight="700" font-size="21">Sunismo</text>
+<text x="48" y="181" fill="#354f5b" font-size="16">Seis Libros</text>
+<text x="48" y="209" fill="#354f5b" font-size="16">Dos Sahih: al-Bujari y Muslim.</text>
+<text x="48" y="237" fill="#354f5b" font-size="16">Abu Dawud, al-Tirmidi,</text>
+<text x="48" y="265" fill="#354f5b" font-size="16">al-Nasai e Ibn Maya.</text>
+<rect x="309" y="105" width="262" height="208" fill="#e1ebe8"/>
+<text x="323" y="142" fill="#185b52" font-weight="700" font-size="21">Chiismo duodecimano</text>
+<text x="323" y="181" fill="#354f5b" font-size="16">Cuatro Libros</text>
+<text x="323" y="209" fill="#354f5b" font-size="16">Al-Kāfī (al-Kulayni).</text>
+<text x="323" y="237" fill="#354f5b" font-size="16">Man lā yaḥḍuruhu (al-Saduq).</text>
+<text x="323" y="265" fill="#354f5b" font-size="16">Tahdhīb y al-Istibṣār (al-Tusi).</text>
+<rect x="584" y="105" width="262" height="208" fill="#e1ebe8"/>
+<text x="598" y="142" fill="#185b52" font-weight="700" font-size="21">Ibadismo</text>
+<text x="598" y="181" fill="#354f5b" font-size="16">Colección de referencia</text>
+<text x="598" y="209" fill="#354f5b" font-size="16">Repertorio atribuido</text>
+<text x="598" y="237" fill="#354f5b" font-size="16">a al-Rabi ibn Habib.</text>
+</g>
+</svg>

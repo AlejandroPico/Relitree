@@ -4,6 +4,8 @@ El registro de entregas recoge el trabajo incorporado. Las fases pendientes deta
 
 ## Registro de entregas
 
+- [x] Relitree 1.8.16. E27. Publicados [El Corán](enciclopedia/es/religiones/islam/fundamentos/el-coran.md) y [Hadiz y sunna](enciclopedia/es/religiones/islam/fundamentos/hadiz-y-sunna.md). Cada estudio supera las 5.000 palabras de cuerpo e incluye dos figuras acreditadas.
+
 - [x] Relitree 1.8.15. E27. Publicados [La vida de Mahoma (I): La Meca](enciclopedia/es/religiones/islam/fundamentos/mahoma-la-meca.md) y [La vida de Mahoma (II): Medina](enciclopedia/es/religiones/islam/fundamentos/mahoma-medina.md), enlazados desde el artículo general. Cada estudio supera las 5.000 palabras de cuerpo e incluye dos figuras acreditadas.
 
 - [x] Relitree 1.8.14. Dispersión de antigüedad y seguidores, aluvial por épocas, globo de relaciones y estratos cronológicos. Desplazamiento táctil con dos dedos en las escenas 3D.

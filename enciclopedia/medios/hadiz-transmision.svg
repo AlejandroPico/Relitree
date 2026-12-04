@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="375" viewBox="0 0 880 375" role="img" aria-labelledby="tit desc">
+<title id="tit">Dos vías para un mismo relato</title>
+<desc id="desc">Ejemplo hipotético. Dos discípulos reciben un relato del mismo maestro y transmiten dos formulaciones que se pueden cotejar.</desc>
+<rect width="880" height="375" fill="#f3f6f5"/>
+<g font-family="system-ui, sans-serif">
+<text x="34" y="46" font-size="29" fill="#193441" font-weight="700">Dos vías para un mismo relato</text>
+<text x="34" y="75" fill="#395564" font-size="17">Ejemplo hipotético de comparación de cadenas y textos</text>
+<path d="M440 152v24H236v25M440 176h204v25M236 249v28M644 249v28" fill="none" stroke="#548477" stroke-width="2.5"/>
+<rect x="295" y="104" width="290" height="48" fill="#e1ebe8"/>
+<rect x="106" y="201" width="260" height="48" fill="#e1ebe8"/>
+<rect x="514" y="201" width="260" height="48" fill="#e1ebe8"/>
+<rect x="106" y="277" width="260" height="48" fill="#d8e6e3"/>
+<rect x="514" y="277" width="260" height="48" fill="#d8e6e3"/>
+<g text-anchor="middle" fill="#193441" font-size="20" font-weight="650">
+<text x="440" y="135">Maestro común</text>
+<text x="236" y="232">Discípulo A</text>
+<text x="644" y="232">Discípulo B</text>
+<text x="236" y="308">Formulación A</text>
+<text x="644" y="308">Formulación B</text>
+</g>
+<text x="34" y="352" fill="#395564" font-size="15">Isnad: vía de transmisión. Matn: contenido del relato que se transmite.</text>
+</g>
+</svg>

@@ -498,13 +498,13 @@ Las primeras entregas cubren los movimientos judíos modernos. Los Saduceos se s
 
 ## Fase E27 · Islam · Fundamentos
 
-**Estado.** Tres de doce artículos completos. La versión 1.8.15 añade las etapas de La Meca y Medina bajo Fundamentos del islam. El artículo general sigue al comienzo de la rama Islam.
+**Estado.** Cinco de doce artículos completos. La versión 1.8.16 incorpora El Corán y Hadiz y sunna a Fundamentos del islam.
 
 - [x] [El islam por épocas](es/religiones/islam.md). 10.024 palabras de cuerpo y 13 figuras acreditadas. Artículo principal de la rama Islam.
 - [x] [La vida de Mahoma (I): La Meca](es/religiones/islam/fundamentos/mahoma-la-meca.md). 5.133 palabras de cuerpo y dos figuras acreditadas.
 - [x] [La vida de Mahoma (II): Medina](es/religiones/islam/fundamentos/mahoma-medina.md). 5.097 palabras de cuerpo y dos figuras acreditadas.
-- El Corán
-- Hadiz y sunna
+- [x] [El Corán](es/religiones/islam/fundamentos/el-coran.md). 5.124 palabras de cuerpo y dos figuras acreditadas.
+- [x] [Hadiz y sunna](es/religiones/islam/fundamentos/hadiz-y-sunna.md). 5.130 palabras de cuerpo y dos figuras acreditadas.
 - Los cinco pilares
 - Sharía y escuelas jurídicas
 - Teología islámica (kalam)

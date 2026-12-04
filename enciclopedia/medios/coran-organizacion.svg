@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="375" viewBox="0 0 880 375" role="img" aria-labelledby="tit desc">
+<title id="tit">Cómo se organiza el Corán</title>
+<desc id="desc">El Corán contiene 114 azoras divididas en aleyas. Las treinta partes sirven para distribuir la lectura.</desc>
+<rect width="880" height="375" fill="#f3f6f5"/>
+<g font-family="system-ui, sans-serif">
+<text x="34" y="46" font-size="29" fill="#193441" font-weight="700">Cómo se organiza el Corán</text>
+<text x="34" y="75" fill="#395564" font-size="17">Divisiones del texto y pautas de lectura</text>
+<rect x="34" y="105" width="262" height="208" fill="#e1ebe8"/>
+<text x="48" y="142" fill="#185b52" font-weight="700" font-size="21">114 azoras</text>
+<text x="48" y="181" fill="#354f5b" font-size="16">Capítulos con nombre y número.</text>
+<text x="48" y="209" fill="#354f5b" font-size="16">Al-Fātiḥa abre el ejemplar.</text>
+<text x="48" y="237" fill="#354f5b" font-size="16">La extensión varía.</text>
+<rect x="309" y="105" width="262" height="208" fill="#e1ebe8"/>
+<text x="323" y="142" fill="#185b52" font-weight="700" font-size="21">Aleyas</text>
+<text x="323" y="181" fill="#354f5b" font-size="16">Unidades dentro de cada azora.</text>
+<text x="323" y="209" fill="#354f5b" font-size="16">La referencia 1:5 conduce a la</text>
+<text x="323" y="237" fill="#354f5b" font-size="16">aleya 5 de la primera azora.</text>
+<rect x="584" y="105" width="262" height="208" fill="#e1ebe8"/>
+<text x="598" y="142" fill="#185b52" font-weight="700" font-size="21">30 partes</text>
+<text x="598" y="181" fill="#354f5b" font-size="16">Cada parte se llama juzʾ.</text>
+<text x="598" y="209" fill="#354f5b" font-size="16">Sirven para repartir la lectura.</text>
+<text x="598" y="237" fill="#354f5b" font-size="16">Pueden cruzar límites de azora.</text>
+</g>
+</svg>

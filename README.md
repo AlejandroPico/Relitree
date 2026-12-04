@@ -1,6 +1,8 @@
 # Relitree
 
-**Versión 1.8.15**
+**Versión 1.8.16**
+
+La enciclopedia incorpora **El Corán** y **Hadiz y sunna** dentro de Islam → Fundamentos del islam.
 
 La enciclopedia incorpora **La vida de Mahoma (I): La Meca** y **La vida de Mahoma (II): Medina**, dentro de Islam → Fundamentos del islam.
 
