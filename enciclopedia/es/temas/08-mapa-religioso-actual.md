@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 4279
+palabras: 4326
 fuentes:
   - "https://www.pewresearch.org/religion/2025/06/09/how-the-global-religious-landscape-changed-from-2010-to-2020/"
   - "https://www.pewresearch.org/religion/feature/religious-composition-by-country-2010-2020/"
@@ -237,6 +237,7 @@ fuentes:
   - "https://www.pewresearch.org/religion/2025/06/09/muslim-population-change/"
   - "https://encyclopedia.adventist.org/article?id=C9SQ"
   - "https://academic.oup.com/book/6885/chapter-abstract/151101978"
+  - "https://www.cambridge.org/core/books/abs/new-cambridge-history-of-islam/conversion-to-islam/915B1DDCB263DE8027AC6D703639A959"
 ---
 
 # Mapa religioso actual: demografía y tendencias
@@ -665,6 +666,8 @@ Las excavaciones y colecciones permiten visitar testimonios de la antigua [[feni
 
 Pew Research Center estima que en 2020 se identificaban con el [[islam|islam]] 2.022,6 millones de personas, el 25,6 % de la población mundial. Asia y el Pacífico reunían el mayor número de musulmanes, aunque eran minoría dentro de la población total de esa región. Una estimación de afiliación no cuantifica la frecuencia de práctica religiosa. [216]
 
+[[islam/califas-y-conquistas/las-grandes-conquistas|Las grandes conquistas]] distingue la expansión del gobierno califal en el siglo VII de la conversión religiosa en las provincias. Las comunidades cristianas, judías y zoroastrianas continuaron con trayectorias regionales. Un cambio de soberanía documenta un acontecimiento político. Las estimaciones de afiliación requieren indicadores y periodos propios. [219]
+
 ## Redes de avivamiento, lectores y cifras de afiliación
 
 Las fuentes del [[millerismo]] documentan predicación, prensa y reuniones en Norteamérica. Una asistencia o una suscripción aporta evidencia de alcance local y no forma por sí sola un recuento comparable de miembros. Para [[dianetica|Dianética]], las ventas de libros, matrículas y anuncios de seminarios son medidas distintas. Su difusión desde 1950 antecede a la constitución de iglesias de [[cienciologia|Cienciología]]. [217, 218]
@@ -905,3 +908,4 @@ Las fuentes del [[millerismo]] documentan predicación, prensa y reuniones en No
 216. Conrad Hackett y colaboradores, *Muslim population change*. Pew Research Center, 2025. Estimaciones referidas a 2010 y 2020. ([fuente](https://www.pewresearch.org/religion/2025/06/09/muslim-population-change/)).
 217. Michael W. Campbell, *Millerite Movement*, ESDA. Ámbito geográfico y redes del avivamiento. ([fuente](https://encyclopedia.adventist.org/article?id=C9SQ)).
 218. Donald A. Westbrook, *Before the Religion*. Primeras redes de Dianética y desarrollo de la organización posterior. ([fuente](https://academic.oup.com/book/6885/chapter-abstract/151101978)).
+219. Richard Bulliet, *Conversion to Islam*. Métodos y problemas históricos de estimación. ([fuente](https://www.cambridge.org/core/books/abs/new-cambridge-history-of-islam/conversion-to-islam/915B1DDCB263DE8027AC6D703639A959)).

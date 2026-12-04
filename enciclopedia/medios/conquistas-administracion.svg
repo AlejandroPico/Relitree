@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="420" viewBox="0 0 880 420" role="img" aria-labelledby="titulo descripcion">
+  <title id="titulo">De la campaña al gobierno provincial</title>
+  <desc id="descripcion">ACUERDOS. Capitulaciones y pactos. Condiciones, garantías y obligaciones. ASENTAMIENTOS. Guarniciones y ciudades. Basora, Kufa y Fustat, entre otros centros. RECURSOS. Prestaciones y pagos. Ingresos, aprovisionamiento y registros. OFICINAS. Administración provincial. Continuidad y cambios en personal y lenguas</desc>
+  <style>
+    text { font-family: system-ui, sans-serif; fill: #f3efe2; }
+    .title { font-size: 32px; font-weight: 650; }
+    .sub { fill: #c1c9c0; font-size: 18px; }
+    .label { font-size: 22px; font-weight: 650; }
+    .note { fill: #c1c9c0; font-size: 17px; }
+    .date { fill: #f4cb82; font-size: 15px; font-weight: 700; }
+  </style>
+  <rect width="880" height="420" fill="#2b231e"/>
+  <text x="40" y="52" class="title">De la campaña al gobierno provincial</text>
+  <text x="40" y="85" class="sub">Las tareas podían solaparse y variar por territorios</text>
+  <g transform="translate(40 116)">
+    <path d="M0 0h800" stroke="#688578"/>
+    <text x="0" y="28" class="date">ACUERDOS</text>
+    <text x="200" y="29" class="label">Capitulaciones y pactos</text>
+    <text x="200" y="54" class="note">Condiciones, garantías y obligaciones</text>
+  </g>
+  <g transform="translate(40 185)">
+    <path d="M0 0h800" stroke="#688578"/>
+    <text x="0" y="28" class="date">ASENTAMIENTOS</text>
+    <text x="200" y="29" class="label">Guarniciones y ciudades</text>
+    <text x="200" y="54" class="note">Basora, Kufa y Fustat, entre otros centros</text>
+  </g>
+  <g transform="translate(40 254)">
+    <path d="M0 0h800" stroke="#688578"/>
+    <text x="0" y="28" class="date">RECURSOS</text>
+    <text x="200" y="29" class="label">Prestaciones y pagos</text>
+    <text x="200" y="54" class="note">Ingresos, aprovisionamiento y registros</text>
+  </g>
+  <g transform="translate(40 323)">
+    <path d="M0 0h800" stroke="#688578"/>
+    <text x="0" y="28" class="date">OFICINAS</text>
+    <text x="200" y="29" class="label">Administración provincial</text>
+    <text x="200" y="54" class="note">Continuidad y cambios en personal y lenguas</text>
+  </g>
+</svg>

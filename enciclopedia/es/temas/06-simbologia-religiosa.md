@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 4298
+palabras: 4344
 fuentes:
   - "https://resources.metmuseum.org/resources/metpublications/pdf/The_Art_of_South_and_Southeast_Asia_A_Resource_for_Educators.pdf"
   - "https://github.com/AlejandroPico/Relitree/blob/main/agentes.md"
@@ -213,6 +213,7 @@ fuentes:
   - "https://encyclopedia.adventist.org/article?id=C9SQ"
   - "https://commons.wikimedia.org/wiki/File:A_Chronological_Chart_of_the_Visions_of_Daniel_and_John.jpg"
   - "https://www.scientology.org/what-is-dianetics/basic-principles-of-scientology/dianetics-understanding-the-mind.html"
+  - "https://www.metmuseum.org/art/collection/search/935833"
 ---
 
 # Simbología religiosa comparada
@@ -639,6 +640,8 @@ El emblema moderno de [[dianetica|Dianética]] usa una delta con franjas verdes 
 
 La decoración de un mihrab pone la escritura al servicio de un espacio orientado hacia La Meca. El ejemplar de Isfahán de 1354–1355 que ilustra la ficha general del [[islam|islam]] conserva inscripciones y un mosaico de piezas cerámicas. Su función difiere de la de los símbolos que identifican a Estados o instituciones. [193, 194]
 
+El nombre de [[islam/califas-y-conquistas/ali|Alí]] y la espada Dhu l-Fiqar aparecen juntos en determinados objetos. Una composición caligráfica del Met conserva un lema que vincula a ambos. Su ficha permite situar el uso de esa asociación en una pieza concreta, dentro de la larga recepción de Alí. [199]
+
 [[islam/fundamentos/simbologia-y-arte-islamico|Simbología y arte islámico]] compara la función del mihrab con patrones geométricos como la estrella de ocho puntas. Dos cuadrados de igual tamaño rotados 45 grados entre sí producen ese motivo. Su construcción puede describirse con independencia del significado que le otorguen quienes lo encargan o lo incorporan a un edificio. [194, 195]
 
 ## Fuentes
@@ -854,3 +857,4 @@ La decoración de un mihrab pone la escritura al servicio de un espacio orientad
 196. Michael W. Campbell, *Millerite Movement*, ESDA. Historia del uso de los cuadros. ([fuente](https://encyclopedia.adventist.org/article?id=C9SQ)).
 197. *A Chronological Chart of the Visions of Daniel and John*. Procedencia de la lámina del siglo XIX. ([fuente](https://commons.wikimedia.org/wiki/File:A_Chronological_Chart_of_the_Visions_of_Daniel_and_John.jpg)).
 198. Iglesia de Cienciología, *Dianetics: Understanding the Mind*. Descripción institucional del símbolo. ([fuente](https://www.scientology.org/what-is-dianetics/basic-principles-of-scientology/dianetics-understanding-the-mind.html)).
+199. The Metropolitan Museum of Art, *Calligraphic Composition with Tughras*. Nombre de Alí y lema sobre Dhu l-Fiqar. ([fuente](https://www.metmuseum.org/art/collection/search/935833)).

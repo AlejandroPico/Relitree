@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="420" viewBox="0 0 880 420" role="img" aria-labelledby="titulo descripcion">
+  <title id="titulo">Alí y la primera fitna</title>
+  <desc id="descripcion">656. Reconocimiento de Alí. Sucesión de Uzmán y batalla del Camello. 657. Siffin. Confrontación con Muawiya y arbitraje. 658. Nahrawan. Enfrentamiento con parte de los disidentes. 661. Muerte de Alí. Reconocimiento de Hasan en Irak y acuerdo posterior</desc>
+  <style>
+    text { font-family: system-ui, sans-serif; fill: #f3efe2; }
+    .title { font-size: 32px; font-weight: 650; }
+    .sub { fill: #c1c9c0; font-size: 18px; }
+    .label { font-size: 22px; font-weight: 650; }
+    .note { fill: #c1c9c0; font-size: 17px; }
+    .date { fill: #f4cb82; font-size: 15px; font-weight: 700; }
+  </style>
+  <rect width="880" height="420" fill="#17262d"/>
+  <text x="40" y="52" class="title">Alí y la primera fitna</text>
+  <text x="40" y="85" class="sub">Hitos del califato desde Medina hasta Kufa</text>
+  <g transform="translate(40 116)">
+    <path d="M0 0h800" stroke="#688578"/>
+    <text x="0" y="28" class="date">656</text>
+    <text x="200" y="29" class="label">Reconocimiento de Alí</text>
+    <text x="200" y="54" class="note">Sucesión de Uzmán y batalla del Camello</text>
+  </g>
+  <g transform="translate(40 185)">
+    <path d="M0 0h800" stroke="#688578"/>
+    <text x="0" y="28" class="date">657</text>
+    <text x="200" y="29" class="label">Siffin</text>
+    <text x="200" y="54" class="note">Confrontación con Muawiya y arbitraje</text>
+  </g>
+  <g transform="translate(40 254)">
+    <path d="M0 0h800" stroke="#688578"/>
+    <text x="0" y="28" class="date">658</text>
+    <text x="200" y="29" class="label">Nahrawan</text>
+    <text x="200" y="54" class="note">Enfrentamiento con parte de los disidentes</text>
+  </g>
+  <g transform="translate(40 323)">
+    <path d="M0 0h800" stroke="#688578"/>
+    <text x="0" y="28" class="date">661</text>
+    <text x="200" y="29" class="label">Muerte de Alí</text>
+    <text x="200" y="54" class="note">Reconocimiento de Hasan en Irak y acuerdo posterior</text>
+  </g>
+</svg>

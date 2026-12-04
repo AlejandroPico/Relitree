@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="420" viewBox="0 0 880 420" role="img" aria-labelledby="titulo descripcion">
+  <title id="titulo">Alí en las fuentes y las tradiciones</title>
+  <desc id="descripcion">BIOGRAFÍA. Compañero y familiar. Fuentes sobre la primera comunidad. CALIFATO. Gobierno entre 656 y 661. Reconocimiento, Kufa y guerra civil. IMAMATO. Primer imán para el chiismo. Autoridad religiosa e interpretaciones sucesorias. RECEPCIÓN. Sermones y cartas. Compilación, transmisión y usos posteriores</desc>
+  <style>
+    text { font-family: system-ui, sans-serif; fill: #f3efe2; }
+    .title { font-size: 32px; font-weight: 650; }
+    .sub { fill: #c1c9c0; font-size: 18px; }
+    .label { font-size: 22px; font-weight: 650; }
+    .note { fill: #c1c9c0; font-size: 17px; }
+    .date { fill: #f4cb82; font-size: 15px; font-weight: 700; }
+  </style>
+  <rect width="880" height="420" fill="#17262d"/>
+  <text x="40" y="52" class="title">Alí en las fuentes y las tradiciones</text>
+  <text x="40" y="85" class="sub">Cuatro contextos para situar una afirmación</text>
+  <g transform="translate(40 116)">
+    <path d="M0 0h800" stroke="#688578"/>
+    <text x="0" y="28" class="date">BIOGRAFÍA</text>
+    <text x="200" y="29" class="label">Compañero y familiar</text>
+    <text x="200" y="54" class="note">Fuentes sobre la primera comunidad</text>
+  </g>
+  <g transform="translate(40 185)">
+    <path d="M0 0h800" stroke="#688578"/>
+    <text x="0" y="28" class="date">CALIFATO</text>
+    <text x="200" y="29" class="label">Gobierno entre 656 y 661</text>
+    <text x="200" y="54" class="note">Reconocimiento, Kufa y guerra civil</text>
+  </g>
+  <g transform="translate(40 254)">
+    <path d="M0 0h800" stroke="#688578"/>
+    <text x="0" y="28" class="date">IMAMATO</text>
+    <text x="200" y="29" class="label">Primer imán para el chiismo</text>
+    <text x="200" y="54" class="note">Autoridad religiosa e interpretaciones sucesorias</text>
+  </g>
+  <g transform="translate(40 323)">
+    <path d="M0 0h800" stroke="#688578"/>
+    <text x="0" y="28" class="date">RECEPCIÓN</text>
+    <text x="200" y="29" class="label">Sermones y cartas</text>
+    <text x="200" y="54" class="note">Compilación, transmisión y usos posteriores</text>
+  </g>
+</svg>

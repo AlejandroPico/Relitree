@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="420" viewBox="0 0 880 420" role="img" aria-labelledby="titulo descripcion">
+  <title id="titulo">Tres planos de la transmisión coránica</title>
+  <desc id="descripcion">RELATO. Hojas de Hafsa. Punto de partida según el hadiz de al-Bujari. COPIA. Edición atribuida a Uzmán. Preparación y distribución de copias de referencia. ESCRITURA. Rasm y modelos escritos. Parentesco textual inferido de testimonios materiales. RECITACIÓN. Lecturas transmitidas. Convenciones de lectura elaboradas a lo largo del tiempo</desc>
+  <style>
+    text { font-family: system-ui, sans-serif; fill: #f3efe2; }
+    .title { font-size: 32px; font-weight: 650; }
+    .sub { fill: #c1c9c0; font-size: 18px; }
+    .label { font-size: 22px; font-weight: 650; }
+    .note { fill: #c1c9c0; font-size: 17px; }
+    .date { fill: #f4cb82; font-size: 15px; font-weight: 700; }
+  </style>
+  <rect width="880" height="420" fill="#162621"/>
+  <text x="40" y="52" class="title">Tres planos de la transmisión coránica</text>
+  <text x="40" y="85" class="sub">El relato histórico, los manuscritos y la recitación</text>
+  <g transform="translate(40 116)">
+    <path d="M0 0h800" stroke="#688578"/>
+    <text x="0" y="28" class="date">RELATO</text>
+    <text x="200" y="29" class="label">Hojas de Hafsa</text>
+    <text x="200" y="54" class="note">Punto de partida según el hadiz de al-Bujari</text>
+  </g>
+  <g transform="translate(40 185)">
+    <path d="M0 0h800" stroke="#688578"/>
+    <text x="0" y="28" class="date">COPIA</text>
+    <text x="200" y="29" class="label">Edición atribuida a Uzmán</text>
+    <text x="200" y="54" class="note">Preparación y distribución de copias de referencia</text>
+  </g>
+  <g transform="translate(40 254)">
+    <path d="M0 0h800" stroke="#688578"/>
+    <text x="0" y="28" class="date">ESCRITURA</text>
+    <text x="200" y="29" class="label">Rasm y modelos escritos</text>
+    <text x="200" y="54" class="note">Parentesco textual inferido de testimonios materiales</text>
+  </g>
+  <g transform="translate(40 323)">
+    <path d="M0 0h800" stroke="#688578"/>
+    <text x="0" y="28" class="date">RECITACIÓN</text>
+    <text x="200" y="29" class="label">Lecturas transmitidas</text>
+    <text x="200" y="54" class="note">Convenciones de lectura elaboradas a lo largo del tiempo</text>
+  </g>
+</svg>

@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="420" viewBox="0 0 880 420" role="img" aria-labelledby="titulo descripcion">
+  <title id="titulo">Las conquistas por frentes</title>
+  <desc id="descripcion">632–634. Arabia y las fronteras. Ridda y primeras campañas hacia Siria e Irak. 636–638. Siria, Palestina e Irak. Yarmuk, Al-Qadisiyya y rendición de Jerusalén. 641–642. Egipto e Irán. Rendición de Alejandría y batalla de Nihavand. 647–655. Otros frentes. Sufétula, Chipre y expansión marítima</desc>
+  <style>
+    text { font-family: system-ui, sans-serif; fill: #f3efe2; }
+    .title { font-size: 32px; font-weight: 650; }
+    .sub { fill: #c1c9c0; font-size: 18px; }
+    .label { font-size: 22px; font-weight: 650; }
+    .note { fill: #c1c9c0; font-size: 17px; }
+    .date { fill: #f4cb82; font-size: 15px; font-weight: 700; }
+  </style>
+  <rect width="880" height="420" fill="#2b231e"/>
+  <text x="40" y="52" class="title">Las conquistas por frentes</text>
+  <text x="40" y="85" class="sub">Fechas orientativas y tipos de acontecimiento</text>
+  <g transform="translate(40 116)">
+    <path d="M0 0h800" stroke="#688578"/>
+    <text x="0" y="28" class="date">632–634</text>
+    <text x="200" y="29" class="label">Arabia y las fronteras</text>
+    <text x="200" y="54" class="note">Ridda y primeras campañas hacia Siria e Irak</text>
+  </g>
+  <g transform="translate(40 185)">
+    <path d="M0 0h800" stroke="#688578"/>
+    <text x="0" y="28" class="date">636–638</text>
+    <text x="200" y="29" class="label">Siria, Palestina e Irak</text>
+    <text x="200" y="54" class="note">Yarmuk, Al-Qadisiyya y rendición de Jerusalén</text>
+  </g>
+  <g transform="translate(40 254)">
+    <path d="M0 0h800" stroke="#688578"/>
+    <text x="0" y="28" class="date">641–642</text>
+    <text x="200" y="29" class="label">Egipto e Irán</text>
+    <text x="200" y="54" class="note">Rendición de Alejandría y batalla de Nihavand</text>
+  </g>
+  <g transform="translate(40 323)">
+    <path d="M0 0h800" stroke="#688578"/>
+    <text x="0" y="28" class="date">647–655</text>
+    <text x="200" y="29" class="label">Otros frentes</text>
+    <text x="200" y="54" class="note">Sufétula, Chipre y expansión marítima</text>
+  </g>
+</svg>

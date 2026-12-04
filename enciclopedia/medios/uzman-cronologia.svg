@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="420" viewBox="0 0 880 420" role="img" aria-labelledby="titulo descripcion">
+  <title id="titulo">Uzmán y el tercer califato</title>
+  <desc id="descripcion">644. Consejo y reconocimiento. Uzmán sucede a Umar. HACIA 649. Expedición a Chipre. Se amplía el frente marítimo. 651. Muerte de Yazdgerd III. Fin dinástico sasánida. 656. Cerco de Medina. Muerte del califa y apertura de la primera fitna</desc>
+  <style>
+    text { font-family: system-ui, sans-serif; fill: #f3efe2; }
+    .title { font-size: 32px; font-weight: 650; }
+    .sub { fill: #c1c9c0; font-size: 18px; }
+    .label { font-size: 22px; font-weight: 650; }
+    .note { fill: #c1c9c0; font-size: 17px; }
+    .date { fill: #f4cb82; font-size: 15px; font-weight: 700; }
+  </style>
+  <rect width="880" height="420" fill="#162621"/>
+  <text x="40" y="52" class="title">Uzmán y el tercer califato</text>
+  <text x="40" y="85" class="sub">Hitos entre el consejo sucesorio y la crisis de Medina</text>
+  <g transform="translate(40 116)">
+    <path d="M0 0h800" stroke="#688578"/>
+    <text x="0" y="28" class="date">644</text>
+    <text x="200" y="29" class="label">Consejo y reconocimiento</text>
+    <text x="200" y="54" class="note">Uzmán sucede a Umar</text>
+  </g>
+  <g transform="translate(40 185)">
+    <path d="M0 0h800" stroke="#688578"/>
+    <text x="0" y="28" class="date">HACIA 649</text>
+    <text x="200" y="29" class="label">Expedición a Chipre</text>
+    <text x="200" y="54" class="note">Se amplía el frente marítimo</text>
+  </g>
+  <g transform="translate(40 254)">
+    <path d="M0 0h800" stroke="#688578"/>
+    <text x="0" y="28" class="date">651</text>
+    <text x="200" y="29" class="label">Muerte de Yazdgerd III</text>
+    <text x="200" y="54" class="note">Fin dinástico sasánida</text>
+  </g>
+  <g transform="translate(40 323)">
+    <path d="M0 0h800" stroke="#688578"/>
+    <text x="0" y="28" class="date">656</text>
+    <text x="200" y="29" class="label">Cerco de Medina</text>
+    <text x="200" y="54" class="note">Muerte del califa y apertura de la primera fitna</text>
+  </g>
+</svg>

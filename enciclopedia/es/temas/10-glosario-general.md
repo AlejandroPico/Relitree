@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 4549
+palabras: 4604
 fuentes:
   - "https://github.com/AlejandroPico/Relitree/blob/main/agentes.md"
   - "https://plato.stanford.edu/entries/concept-religion/"
@@ -252,6 +252,8 @@ fuentes:
   - "https://pubmed.ncbi.nlm.nih.gov/31896692/"
   - "https://www.cambridge.org/core/books/abs/succession-to-muhammad/abu-bakr-the-successor-of-the-messenger-of-god-and-the-caliphate-of-quraysh/9A973D4F4134F478B03AA0D9ACE217FA"
   - "https://www.cambridge.org/core/books/abs/succession-to-muhammad/umar-commander-of-the-faithful-islamic-meritocracy-consultation-and-arab-empire/2970AB2221F6D5C14AC9953C14DE415C"
+  - "https://books.google.com/books/about/The_History_of_al_Tabari_Vol_17.html?id=8tEmAQAAMAAJ"
+  - "https://www.routledge.com/The-Armies-of-the-Caliphs-Military-and-Society-in-the-Early-Islamic-State/Kennedy/p/book/9780203458532"
 ---
 
 # Glosario general
@@ -808,6 +810,8 @@ Masortí designa una red vinculada al [[judaismo-conservador|judaísmo conservad
 
 **Bayʿa.** Compromiso de fidelidad u obediencia que formalizó el reconocimiento de gobernantes, como en la sucesión de [[islam/califas-y-conquistas/abu-bakr|Abu Bakr]]. **Shūrā.** Consulta o deliberación; la tradición aplica el término al procedimiento dispuesto por [[islam/califas-y-conquistas/umar|Umar]] para su sucesión. **Dīwān.** Registro u oficina administrativa. Los relatos atribuyen a Umar registros de asignaciones. [229, 230]
 
+**Fitna.** Voz árabe con sentidos de prueba, discordia o conflicto. Primera fitna es el nombre habitual de la guerra civil que siguió a la muerte de [[islam/califas-y-conquistas/uzman|Uzmán]] y abarcó el califato de [[islam/califas-y-conquistas/ali|Alí]]. **Amṣār.** Plural de *miṣr*, empleado para centros de asentamiento militar y de gobierno como Basora, Kufa y Fustat en [[islam/califas-y-conquistas/las-grandes-conquistas|Las grandes conquistas]]. [231, 232]
+
 **Hilal** (*hilāl*). Creciente lunar tenue cuya observación se usa para establecer el comienzo de un mes. **Hach** (*ḥajj*). Peregrinación mayor a La Meca en dhu al-hiyya. **Umra** (*ʿumra*). Peregrinación menor con ritos en La Meca. Véase [[islam/fundamentos/calendario-festividades-y-peregrinacion|Calendario, festividades y peregrinación]]. [223, 224]
 
 **Mihrab** (*miḥrāb*). Nicho o elemento arquitectónico de una mezquita que indica la quibla, dirección ritual hacia la Kaaba. El ejemplar de Isfahán fechado en 1354–1355 figura en [[islam/fundamentos/simbologia-y-arte-islamico|Simbología y arte islámico]]. [225]
@@ -1065,3 +1069,5 @@ Masortí designa una red vinculada al [[judaismo-conservador|judaísmo conservad
 228. Michael W. Campbell, *Millerite Movement*, ESDA. Método cronológico y recepción de la predicción de 1844. ([fuente](https://encyclopedia.adventist.org/article?id=C9SQ)).
 229. Wilferd Madelung, *Abū Bakr*, en The Succession to Muhammad. Juramento y sucesión. ([fuente](https://www.cambridge.org/core/books/abs/succession-to-muhammad/abu-bakr-the-successor-of-the-messenger-of-god-and-the-caliphate-of-quraysh/9A973D4F4134F478B03AA0D9ACE217FA)).
 230. Wilferd Madelung, *ʿUmar*, en The Succession to Muhammad. Consulta, precedencia y gobierno. ([fuente](https://www.cambridge.org/core/books/abs/succession-to-muhammad/umar-commander-of-the-faithful-islamic-meritocracy-consultation-and-arab-empire/2970AB2221F6D5C14AC9953C14DE415C)).
+231. Al-Tabari, trad. G. R. Hawting, *The History of al-Ṭabarī, vol. 17. The First Civil War*. ([fuente](https://books.google.com/books/about/The_History_of_al_Tabari_Vol_17.html?id=8tEmAQAAMAAJ)).
+232. Hugh Kennedy, *The Armies of the Caliphs*. Ejército, asentamientos y sociedad. ([fuente](https://www.routledge.com/The-Armies-of-the-Caliphs-Military-and-Society-in-the-Early-Islamic-State/Kennedy/p/book/9780203458532)).

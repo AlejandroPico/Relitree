@@ -4,6 +4,8 @@ El registro de entregas recoge el trabajo incorporado. Las fases pendientes deta
 
 ## Registro de entregas
 
+- [x] Relitree 1.8.22. E28 alcanza cinco de doce estudios. Publicados [Uzmán](enciclopedia/es/religiones/islam/califas-y-conquistas/uzman.md) (5.119 palabras), [Alí](enciclopedia/es/religiones/islam/califas-y-conquistas/ali.md) (5.109 palabras) y [Las grandes conquistas](enciclopedia/es/religiones/islam/califas-y-conquistas/las-grandes-conquistas.md) (5.078 palabras), con tres figuras por estudio. Revisados y actualizados los seis temas de E01.
+
 - [x] Relitree 1.8.21. Inicio de E28 con [Abu Bakr](enciclopedia/es/religiones/islam/califas-y-conquistas/abu-bakr.md) (5.087 palabras de cuerpo, dos figuras) y [Umar](enciclopedia/es/religiones/islam/califas-y-conquistas/umar.md) (5.024 palabras de cuerpo, tres figuras). El plan de E03 identifica ocho artículos completos y dieciséis publicados en ampliación. Revisados los seis temas de E01 y actualizados Textos, Calendarios, Historiografía y Glosario.
 
 - [x] Relitree 1.8.20. Ampliadas [Dianética](enciclopedia/es/religiones/dianetica.md), 17.7 (10.067 palabras de cuerpo y seis figuras), y [Millerismo](enciclopedia/es/religiones/millerismo.md), 18.3 (10.026 palabras y seis figuras). Restaurados los seis enlaces de E09.4–E09.6. La revisión de E02–E27 comprobó los destinos del plan y detectó, además de estos dos anexos, dieciséis entradas de E03 ya publicadas como borradores en ampliación. E01 actualizado en Textos, Simbología, Calendarios, Demografía, Historiografía y Glosario.

@@ -501,7 +501,7 @@ Las primeras entregas cubren los movimientos judíos modernos. Los Saduceos se s
 
 **Estado.** Fase completa en la versión 1.8.19. Doce de doce artículos: el artículo principal y once estudios de Fundamentos del islam.
 
-- [x] [El islam por épocas](es/religiones/islam.md). 10.031 palabras de cuerpo y 13 figuras acreditadas. Artículo principal de la rama Islam.
+- [x] [El islam por épocas](es/religiones/islam.md). 10.028 palabras de cuerpo y 13 figuras acreditadas. Artículo principal de la rama Islam.
 - [x] [La vida de Mahoma (I): La Meca](es/religiones/islam/fundamentos/mahoma-la-meca.md). 5.133 palabras de cuerpo y dos figuras acreditadas.
 - [x] [La vida de Mahoma (II): Medina](es/religiones/islam/fundamentos/mahoma-medina.md). 5.097 palabras de cuerpo y dos figuras acreditadas.
 - [x] [El Corán](es/religiones/islam/fundamentos/el-coran.md). 5.124 palabras de cuerpo y dos figuras acreditadas.
@@ -516,13 +516,13 @@ Las primeras entregas cubren los movimientos judíos modernos. Los Saduceos se s
 
 ## Fase E28 · Islam · Califas y conquistas
 
-**Estado.** 2 de 12 artículos completos. La versión 1.8.21 publica los estudios sobre Abu Bakr y Umar.
+**Estado.** 5 de 12 artículos completos. La versión 1.8.22 añade Uzmán, Alí y Las grandes conquistas a las fichas de Abu Bakr y Umar.
 
 - [x] [Abu Bakr](es/religiones/islam/califas-y-conquistas/abu-bakr.md). Saqifa, ridda, custodia del Corán y sucesión. 5.087 palabras de cuerpo y dos figuras acreditadas.
 - [x] [Umar](es/religiones/islam/califas-y-conquistas/umar.md). Conquistas, administración provincial, calendario y consulta sucesoria. 5.024 palabras de cuerpo y tres figuras acreditadas.
-- [ ] Uzmán. Tercer califa, edición coránica y tensiones que precedieron a la primera fitna.
-- [ ] Alí. Cuarto califa en la secuencia suní y primer imán en la tradición chií.
-- [ ] Las grandes conquistas. Fases, territorios y administración de la expansión del primer califato.
+- [x] [Uzmán](es/religiones/islam/califas-y-conquistas/uzman.md). Tercer califa, edición coránica y tensiones que precedieron a la primera fitna. 5.119 palabras de cuerpo y tres figuras acreditadas.
+- [x] [Alí](es/religiones/islam/califas-y-conquistas/ali.md). Cuarto califa en la secuencia suní y primer imán en la tradición chií. 5.109 palabras de cuerpo y tres figuras acreditadas.
+- [x] [Las grandes conquistas](es/religiones/islam/califas-y-conquistas/las-grandes-conquistas.md). Fases, territorios y administración de la expansión del primer califato. 5.078 palabras de cuerpo y tres figuras acreditadas.
 - [ ] La primera fitna. Guerra civil tras la muerte de Uzmán y disputa por el califato.
 - [ ] La segunda fitna y Kerbala. Disputas sucesorias, muerte de Husayn y consecuencias políticas.
 - [ ] El califato omeya. La dinastía de Damasco, su expansión y sus estructuras provinciales.

@@ -176,7 +176,9 @@ En la versión 1.8.9 se publicó **El islam por épocas**, artículo general de 
 
 La versión 1.8.20 completa los anexos **Dianética** (17.7) y **Millerismo** (18.3). El recorrido continúa en E28 con Abu Bakr.
 
-La versión 1.8.21 inicia E28 con Abu Bakr y Umar. El siguiente estudio es Uzmán, seguido de Alí. E03 muestra con casillas sus ocho artículos completos y sus dieciséis borradores publicados.
+La versión 1.8.21 inició E28 con Abu Bakr y Umar. E03 muestra con casillas sus ocho artículos completos y sus dieciséis borradores publicados.
+
+La versión 1.8.22 completa Uzmán, Alí y Las grandes conquistas. La próxima entrega del plan de E28 comienza con La primera fitna.
 
 ## Mantenimiento acumulativo de E01
 

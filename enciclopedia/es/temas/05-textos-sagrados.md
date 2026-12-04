@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 4716
+palabras: 4764
 fuentes:
   - "https://ich.unesco.org/en/RL/vedic-chanting-00062"
   - "https://suttacentral.net/about"
@@ -243,6 +243,8 @@ fuentes:
   - "https://journals.sagepub.com/doi/10.1177/2158244018807572"
   - "https://www.eerdmans.com/9780802803801/gods-strange-work/"
   - "https://sunnah.com/bukhari:4986"
+  - "https://sunnah.com/bukhari:4987"
+  - "https://doi.org/10.1017/S0041977X19000338"
 ---
 
 # Textos sagrados del mundo comparados
@@ -703,6 +705,8 @@ En el [[islam|islam]], el rasgo consonántico de los testimonios escritos y las 
 
 Una tradición recogida por al-Bujari distingue la reunión de materiales coránicos que atribuye a [[islam/califas-y-conquistas/abu-bakr|Abu Bakr]], con la intervención de Zayd ibn Zabit, de la etapa posterior de Uzmán. La ficha de [[islam/califas-y-conquistas/umar|Umar]] sitúa también la custodia de las hojas por Hafsa dentro del relato transmitido. Los manuscritos conservados permiten investigar por otra vía la circulación escrita del texto. [221, 226]
 
+El estudio de [[islam/califas-y-conquistas/uzman|Uzmán]] pone en relación el relato de la preparación de copias de referencia y la comparación de grafías peculiares compartidas por manuscritos. La filología examina si esas coincidencias proceden de un modelo escrito común. La historia de las lecturas recitadas requiere seguir su propia transmisión. [227, 228]
+
 El comentario del folio en [[islam/fundamentos/simbologia-y-arte-islamico|Simbología y arte islámico]] permite distinguir las marcas de división y las decisiones técnicas del taller, como el contraste entre el oro y el pergamino teñido. Una fotografía de colección documenta una página y su soporte, y el cotejo con otros folios permite reconstruir la secuencia del volumen. [222, 223]
 
 ## Fuentes
@@ -947,3 +951,5 @@ El comentario del folio en [[islam/fundamentos/simbologia-y-arte-islamico|Simbol
 224. Christopher Benjamin Menadue, *Hubbard Bubble, Dianetics Trouble*. Representación en revistas de ciencia ficción. ([fuente](https://journals.sagepub.com/doi/10.1177/2158244018807572)).
 225. David L. Rowe, *God’s Strange Work*. Biografía y lectura de la profecía en William Miller. ([fuente](https://www.eerdmans.com/9780802803801/gods-strange-work/)).
 226. Al-Bujari, *Ṣaḥīḥ*, 4986. Relato sobre la reunión de materiales coránicos. ([fuente](https://sunnah.com/bukhari:4986)).
+227. Al-Bujari, *Ṣaḥīḥ*, 4987. Hojas de Hafsa y distribución de copias. ([fuente](https://sunnah.com/bukhari:4987)).
+228. Marijn van Putten, *The Grace of God as evidence for a written Uthmanic archetype*. Comparación de grafías en manuscritos. ([fuente](https://doi.org/10.1017/S0041977X19000338)).
