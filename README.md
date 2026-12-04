@@ -1,6 +1,8 @@
 # Relitree
 
-**Versión 1.8.25**
+**Versión 1.8.26**
+
+E29 alcanza ocho de doce estudios. Se incorporan [El Imperio safávida y el chiismo iraní](enciclopedia/es/religiones/islam/imperios-guerras-y-epoca-moderna/el-imperio-safavida-y-el-chiismo-irani.md), [El Imperio mogol](enciclopedia/es/religiones/islam/imperios-guerras-y-epoca-moderna/el-imperio-mogol.md), [Expansión del islam en África](enciclopedia/es/religiones/islam/imperios-guerras-y-epoca-moderna/expansion-del-islam-en-africa.md) y [Expansión en el Sudeste Asiático](enciclopedia/es/religiones/islam/imperios-guerras-y-epoca-moderna/expansion-en-el-sudeste-asiatico.md).
 
 E29 se abre con [La yihad: concepto e historia](enciclopedia/es/religiones/islam/imperios-guerras-y-epoca-moderna/la-yihad-concepto-e-historia.md), [Las cruzadas vistas desde el islam](enciclopedia/es/religiones/islam/imperios-guerras-y-epoca-moderna/las-cruzadas-vistas-desde-el-islam.md), [Los mongoles y el islam](enciclopedia/es/religiones/islam/imperios-guerras-y-epoca-moderna/los-mongoles-y-el-islam.md) y [El Imperio otomano y el califato](enciclopedia/es/religiones/islam/imperios-guerras-y-epoca-moderna/el-imperio-otomano-y-el-califato.md).
 

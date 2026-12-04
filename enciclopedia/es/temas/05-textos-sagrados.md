@@ -1,8 +1,11 @@
 ---
 estado: borrador
 fase: E01
-palabras: 4921
+palabras: 5022
 fuentes:
+  - "https://www.bu.edu/africa/forstudents/alp/lang-teaching-resources/african-ajami-library-aal/"
+  - "https://www.unesco.org/es/memory-world/batu-bersurat-terengganu-inscribed-stone-terengganu"
+  - "https://cup.columbia.edu/book/culture-of-encounters/9780231173629/"
   - "https://ich.unesco.org/en/RL/vedic-chanting-00062"
   - "https://suttacentral.net/about"
   - "https://www.nli.org.il/en/books/NNL_ALEPH990039698480205171/NLI"
@@ -718,6 +721,12 @@ La tradición estudiada en [[islam/califas-y-conquistas/los-doce-imanes|Los doce
 
 El comentario del folio en [[islam/fundamentos/simbologia-y-arte-islamico|Simbología y arte islámico]] permite distinguir las marcas de división y las decisiones técnicas del taller, como el contraste entre el oro y el pergamino teñido. Una fotografía de colección documenta una página y su soporte, y el cotejo con otros folios permite reconstruir la secuencia del volumen. [222, 223]
 
+## Traducciones y escrituras de transmisión islámica
+
+El taller cortesano de Akbar reunió a intérpretes de sánscrito y autores de lengua persa para proyectos como el Razmnama. Esta versión del Mahabharata conservaba la referencia a una epopeya hindú dentro de un programa intelectual de la corte del [[islam/imperios-guerras-y-epoca-moderna/el-imperio-mogol|Imperio mogol]]. [232]
+
+En el [[islam/imperios-guerras-y-epoca-moderna/expansion-en-el-sudeste-asiatico|Sudeste Asiático]], la escritura jawi permitió transmitir disposiciones jurídicas y obras cultas en malayo. La piedra de Terengganu conserva un ejemplo datado a comienzos del siglo XIV. En el estudio de [[islam/imperios-guerras-y-epoca-moderna/expansion-del-islam-en-africa|la expansión del islam en África]], distintas escrituras ajamíes adaptaron caracteres árabes al hausa, el wolof y otras lenguas, con textos religiosos y de otros usos. [233, 234]
+
 ## Fuentes
 
 - UNESCO. [Tradition of Vedic chanting](https://ich.unesco.org/en/RL/vedic-chanting-00062).
@@ -965,3 +974,6 @@ El comentario del folio en [[islam/fundamentos/simbologia-y-arte-islamico|Simbol
 229. John A. Nawas, *A Reexamination of Three Current Explanations for al-Maʾmun's Introduction of the Miḥna*. ([fuente](https://www.cambridge.org/core/journals/international-journal-of-middle-east-studies/article/abs/reexamination-of-three-current-explanations-for-almamuns-introduction-of-the-mihna/7DC51FB0E209B4FBEB7F5EF16B4CA230)).
 230. Encyclopaedia Iranica. [Al-Ṣaḥīfa al-Sajjādiya](https://www.iranicaonline.org/articles/sahifa-al-sajjadiya/).
 231. University of Leeds, Quranic Arabic Corpus. [Texto árabe, análisis morfológico y concordancia](https://corpus.quran.com/).
+232. Audrey Truschke. [Culture of Encounters: Sanskrit at the Mughal Court](https://cup.columbia.edu/book/culture-of-encounters/9780231173629/).
+233. UNESCO, Memoria del Mundo. [Piedra con inscripciones de Terengganu](https://www.unesco.org/es/memory-world/batu-bersurat-terengganu-inscribed-stone-terengganu).
+234. Boston University African Studies Center. [African Ajami Library](https://www.bu.edu/africa/forstudents/alp/lang-teaching-resources/african-ajami-library-aal/).

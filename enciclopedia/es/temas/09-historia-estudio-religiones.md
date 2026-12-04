@@ -1,8 +1,10 @@
 ---
 estado: borrador
 fase: E01
-palabras: 4582
+palabras: 4679
 fuentes:
+  - "https://cup.columbia.edu/book/culture-of-encounters/9780231173629/"
+  - "https://www.cambridge.org/core/journals/history-in-africa/article/abs/the-conquest-that-never-was-ghana-and-the-almoravids-1076-i-the-external-arabic-sources/4C43B158FD3D74BE744D8634781A4E0A"
   - "https://www.press.jhu.edu/books/title/1644/genealogies-religion"
   - "https://plato.stanford.edu/entries/concept-religion/"
   - "https://doi.org/10.1086/200061"
@@ -745,6 +747,12 @@ Para estudiar [[islam/califas-y-conquistas/el-califato-fatimi|El califato fatim�
 
 La exposición del British Museum sobre el hach (2012) reunió objetos de caravanas, certificados, testimonios de viajeros y fotografías. [[islam/fundamentos/calendario-festividades-y-peregrinacion|Calendario, festividades y peregrinación]] usa esa diversidad de fuentes para separar lo que cada género permite conocer sobre el viaje, desde el cumplimiento declarado de los ritos hasta la transformación de las rutas y las ciudades. [253]
 
+## Pruebas de expansión y cambios de interpretación
+
+Para [[islam/imperios-guerras-y-epoca-moderna/expansion-del-islam-en-africa|la expansión del islam en África]], David Conrad y Humphrey Fisher revisaron la base que daba por demostrada una conquista almorávide del antiguo Ghana en 1076. Reexaminar los testimonios árabes y su cronología permitió poner en duda la existencia de ese acontecimiento en la forma tradicionalmente descrita. [266]
+
+Para el [[islam/imperios-guerras-y-epoca-moderna/el-imperio-mogol|Imperio mogol]], Audrey Truschke estudió las traducciones y los intercambios de conocimiento entre especialistas en sánscrito y escribas de las cortes en lengua persa. Los nombres de los mediadores, las diferencias entre versiones y la circulación de los libros permiten observar cómo se hizo posible esa colaboración. [267]
+
 ## Fuentes
 
 - Talal Asad. [Genealogies of Religion](https://www.press.jhu.edu/books/title/1644/genealogies-religion). Johns Hopkins University Press, 1993.
@@ -1031,3 +1039,5 @@ La exposición del British Museum sobre el hach (2012) reunió objetos de carava
 263. Journal of Islamic Studies, *The Ṣiffīn Arbitration Agreement and statecraft in early Islamic political documents*. ([fuente](https://doi.org/10.1093/jis/etac001)).
 264. Princeton Geniza Project. [FAQ. Procedencia, cronología y clases de documentos](https://geniza.princeton.edu/en/about/faq/).
 265. Ata Malik Juvaini, trad. John A. Boyle. [The History of the World-Conqueror. Ficha en la biblioteca del Smithsonian](https://www.si.edu/object/siris_sil_891978).
+266. David Conrad y Humphrey Fisher. [The Conquest That Never Was: Ghana and the Almoravids, 1076. I. The External Arabic Sources](https://www.cambridge.org/core/journals/history-in-africa/article/abs/the-conquest-that-never-was-ghana-and-the-almoravids-1076-i-the-external-arabic-sources/4C43B158FD3D74BE744D8634781A4E0A).
+267. Audrey Truschke. [Culture of Encounters: Sanskrit at the Mughal Court](https://cup.columbia.edu/book/culture-of-encounters/9780231173629/).

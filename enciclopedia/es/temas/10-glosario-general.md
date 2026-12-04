@@ -1,8 +1,13 @@
 ---
 estado: borrador
 fase: E01
-palabras: 4705
+palabras: 4788
 fuentes:
+  - "https://www.unesco.org/es/memory-world/batu-bersurat-terengganu-inscribed-stone-terengganu"
+  - "https://www.bu.edu/africa/forstudents/alp/lang-teaching-resources/african-ajami-library-aal/"
+  - "https://www.iranicaonline.org/articles/kasefi_kamal/"
+  - "https://www.iranicaonline.org/articles/hosayn-b-ali-iii/"
+  - "https://doi.org/10.1017/CBO9780511584060"
   - "https://github.com/AlejandroPico/Relitree/blob/main/agentes.md"
   - "https://plato.stanford.edu/entries/concept-religion/"
   - "https://aa.usno.navy.mil/faq/calendars"
@@ -823,6 +828,14 @@ Masortí designa una red vinculada al [[judaismo-conservador|judaísmo conservad
 
 **Mihrab** (*miḥrāb*). Nicho o elemento arquitectónico de una mezquita que indica la quibla, dirección ritual hacia la Kaaba. El ejemplar de Isfahán fechado en 1354–1355 figura en [[islam/fundamentos/simbologia-y-arte-islamico|Simbología y arte islámico]]. [225]
 
+## Términos de gobierno y transmisión
+
+**Mansab.** Rango otorgado por la corte del [[islam/imperios-guerras-y-epoca-moderna/el-imperio-mogol|Imperio mogol]]. En su forma madura, distinguía la posición personal y las obligaciones relativas a la caballería. [236]
+
+**Rawza-jani.** Recitación narrativa del martirio de Husayn en persa. Tuvo una vinculación histórica con la obra de Kashifi y con el desarrollo del duelo durante el [[islam/imperios-guerras-y-epoca-moderna/el-imperio-safavida-y-el-chiismo-irani|Imperio safávida]]. [237, 238]
+
+**Ajamí y jawi.** *Ajamí* designa varias adaptaciones de caracteres árabes a lenguas de [[islam/imperios-guerras-y-epoca-moderna/expansion-del-islam-en-africa|la expansión del islam en África]]. *Jawi* es la escritura adaptada al malayo documentada en el [[islam/imperios-guerras-y-epoca-moderna/expansion-en-el-sudeste-asiatico|Sudeste Asiático]]. [239, 240]
+
 ## Fuentes
 
 - Relitree. [Guía para agentes y colaboradores](https://github.com/AlejandroPico/Relitree/blob/main/agentes.md).
@@ -1081,3 +1094,8 @@ Masortí designa una red vinculada al [[judaismo-conservador|judaísmo conservad
 233. G. R. Hawting, *The First Dynasty of Islam: The Umayyad Caliphate, AD 661–750*. ([fuente](https://www.routledge.com/The-First-Dynasty-of-Islam-The-Umayyad-Caliphate-AD-661750/Hawting/p/book/9780415240734)).
 234. Encyclopaedia Iranica. [Ḡayba. La ocultación en el chiismo](https://www.iranicaonline.org/articles/gayba/).
 235. Michael Bonner. [Jihad in Islamic History. Doctrines and Practice](https://press.princeton.edu/books/paperback/9780691138381/jihad-in-islamic-history).
+236. John F. Richards. [The Mughal Empire](https://doi.org/10.1017/CBO9780511584060).
+237. Encyclopaedia Iranica. [Hosayn b. Ali III. The Passion of Hosayn](https://www.iranicaonline.org/articles/hosayn-b-ali-iii/).
+238. Encyclopaedia Iranica. [Kāšefi, Kamāl-al-Din Ḥosayn Wāʿeẓ](https://www.iranicaonline.org/articles/kasefi_kamal/).
+239. Boston University African Studies Center. [African Ajami Library](https://www.bu.edu/africa/forstudents/alp/lang-teaching-resources/african-ajami-library-aal/).
+240. UNESCO, Memoria del Mundo. [Piedra con inscripciones de Terengganu](https://www.unesco.org/es/memory-world/batu-bersurat-terengganu-inscribed-stone-terengganu).

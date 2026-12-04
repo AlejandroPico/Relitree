@@ -1,8 +1,11 @@
 ---
 estado: borrador
 fase: E01
-palabras: 4478
+palabras: 4571
 fuentes:
+  - "https://www.cambridge.org/core/books/abs/new-cambridge-history-of-islam/early-muslim-expansion-in-southeast-asia-eighth-to-fifteenth-centuries/CEF0A1F80C5A6FA3616B027C2980F78F"
+  - "https://www.ohioswallow.com/9780821412978/the-history-of-islam-in-africa/"
+  - "https://www.iranicaonline.org/articles/safavids/"
   - "https://www.pewresearch.org/religion/2025/06/09/how-the-global-religious-landscape-changed-from-2010-to-2020/"
   - "https://www.pewresearch.org/religion/feature/religious-composition-by-country-2010-2020/"
   - "https://www.pewresearch.org/religion/2025/06/09/global-religious-change-methodology/"
@@ -681,6 +684,12 @@ Los papiros egipcios que estudia Sijpesteijn registran el funcionamiento de ofic
 
 Las fuentes del [[millerismo]] documentan predicación, prensa y reuniones en Norteamérica. Una asistencia o una suscripción aporta evidencia de alcance local y no forma por sí sola un recuento comparable de miembros. Para [[dianetica|Dianética]], las ventas de libros, matrículas y anuncios de seminarios son medidas distintas. Su difusión desde 1950 antecede a la constitución de iglesias de [[cienciologia|Cienciología]]. [217, 218]
 
+## Mapas históricos de autoridad y afiliación
+
+En el [[islam/imperios-guerras-y-epoca-moderna/el-imperio-safavida-y-el-chiismo-irani|Imperio safávida]], la proclamación de 1501 permite fechar el inicio de una política confesional. En el estudio de [[islam/imperios-guerras-y-epoca-moderna/expansion-del-islam-en-africa|la expansión del islam en África]], los puertos suajilis, las ciudades del Níger y los sultanatos del Cuerno muestran conexiones en momentos distintos. En el [[islam/imperios-guerras-y-epoca-moderna/expansion-en-el-sudeste-asiatico|Sudeste Asiático]], la lápida de Malik al-Salih documenta a un gobernante concreto de Sumatra en 1297. [223, 224, 225]
+
+Estas fuentes permiten localizar instituciones, élites o testimonios fechados. La estimación de población exige series construidas con otras preguntas y fuentes que indiquen qué habitantes cubren y cómo se registró su adscripción.
+
 ## Fuentes
 
 - Conrad Hackett y colaboradores. [How the Global Religious Landscape Changed From 2010 to 2020](https://www.pewresearch.org/religion/2025/06/09/how-the-global-religious-landscape-changed-from-2010-to-2020/). Pew Research Center, 2025.
@@ -921,3 +930,6 @@ Las fuentes del [[millerismo]] documentan predicación, prensa y reuniones en No
 220. Petra M. Sijpesteijn, *Shaping a Muslim State: The World of a Mid-Eighth-Century Egyptian Official*. ([fuente](https://academic.oup.com/book/8441)).
 221. Jessica A. Coope. [The Most Noble of People. Religious, Ethnic, and Gender Identity in Muslim Spain](https://press.umich.edu/Books/T/The-Most-Noble-of-People).
 222. Stanford J. Shaw. [The Ottoman Census System and Population, 1831–1914](https://doi.org/10.1017/S0020743800033602).
+223. Rudi Matthee. [Safavid Dynasty](https://www.iranicaonline.org/articles/safavids/).
+224. Nehemia Levtzion y Randall L. Pouwels, eds.. [The History of Islam in Africa](https://www.ohioswallow.com/9780821412978/the-history-of-islam-in-africa/).
+225. Geoff Wade. [Early Muslim Expansion in South-East Asia, Eighth to Fifteenth Centuries](https://www.cambridge.org/core/books/abs/new-cambridge-history-of-islam/early-muslim-expansion-in-southeast-asia-eighth-to-fifteenth-centuries/CEF0A1F80C5A6FA3616B027C2980F78F).

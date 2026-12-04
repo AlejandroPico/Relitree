@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="420" viewBox="0 0 880 420" role="img" aria-labelledby="title description">
+<title id="title">Instituciones y transmisión del chiismo</title>
+<desc id="description">Corte. Patronazgo y nombramientos. El soberano financia instituciones y designa responsables. Escuela. Estudio del derecho. Los juristas aprenden, interpretan y transmiten textos. Santuario. Peregrinación, ofrenda y cuidado. Las fundaciones sostienen servicios de visita y culto. Conmemoración. Recitación de Kerbala. El recuerdo de Husayn circula en lengua persa y otros medios.</desc>
+<rect width="880" height="420" fill="#121d28"/>
+<g font-family="system-ui, sans-serif">
+<text x="42" y="58" font-size="29" font-weight="650" fill="#f3f5f7">Instituciones y transmisión del chiismo</text>
+<path d="M43 85H837 M218 105V373" fill="none" stroke="#40586a" stroke-width="2"/>
+<circle cx="218" cy="124" r="5" fill="#84dcca"/>
+<text x="43" y="131" font-size="20" font-weight="650" fill="#84dcca">Corte</text>
+<text x="246" y="131" font-size="21" font-weight="650" fill="#f3f5f7">Patronazgo y nombramientos</text>
+<text x="246" y="156" font-size="17" fill="#cfdae2">El soberano financia instituciones y designa responsables.</text>
+<circle cx="218" cy="196" r="5" fill="#84dcca"/>
+<text x="43" y="203" font-size="20" font-weight="650" fill="#84dcca">Escuela</text>
+<text x="246" y="203" font-size="21" font-weight="650" fill="#f3f5f7">Estudio del derecho</text>
+<text x="246" y="228" font-size="17" fill="#cfdae2">Los juristas aprenden, interpretan y transmiten textos.</text>
+<circle cx="218" cy="268" r="5" fill="#84dcca"/>
+<text x="43" y="275" font-size="20" font-weight="650" fill="#84dcca">Santuario</text>
+<text x="246" y="275" font-size="21" font-weight="650" fill="#f3f5f7">Peregrinación, ofrenda y cuidado</text>
+<text x="246" y="300" font-size="17" fill="#cfdae2">Las fundaciones sostienen servicios de visita y culto.</text>
+<circle cx="218" cy="340" r="5" fill="#84dcca"/>
+<text x="43" y="347" font-size="20" font-weight="650" fill="#84dcca">Conmemoración</text>
+<text x="246" y="347" font-size="21" font-weight="650" fill="#f3f5f7">Recitación de Kerbala</text>
+<text x="246" y="372" font-size="17" fill="#cfdae2">El recuerdo de Husayn circula en lengua persa y otros medios.</text>
+</g>
+</svg>

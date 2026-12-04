@@ -184,7 +184,7 @@ La versión 1.8.23 completa La primera fitna, La segunda fitna y Kerbala, El cal
 
 La versión 1.8.24 completa E28 con Al-Ándalus, El califato fatimí y Los doce imanes.
 
-La versión 1.8.25 publica los cuatro primeros estudios de E29. La siguiente entrada del plan es El Imperio safávida y el chiismo iraní.
+La versión 1.8.25 publica los cuatro primeros estudios de E29. La versión 1.8.26 incorpora el Imperio safávida, el Imperio mogol y los recorridos regionales de África y el Sudeste Asiático. E29 alcanza ocho estudios. La siguiente entrada del plan es Reformismo y salafismo.
 
 ## Mantenimiento acumulativo de E01
 

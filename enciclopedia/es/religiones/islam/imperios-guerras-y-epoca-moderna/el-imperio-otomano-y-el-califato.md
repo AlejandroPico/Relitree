@@ -60,7 +60,7 @@ Las pretensiones imperiales de Mehmed se expresaron en vocabularios diversos. Go
 
 La protección y supervisión de jerarquías religiosas, entre ellas la del **patriarcado ortodoxo**, se relacionó con el gobierno de la ciudad y con la fiscalidad de varias comunidades. Las facultades que ejercían los dirigentes y el modo de negociar con la corte se transformaron a lo largo de los siglos. La idea de un **sistema de millets** invariable y completamente diseñado en 1453 simplifica esa historia. El término y los arreglos comunitarios tuvieron usos diversos, y las formalizaciones modernas deben fecharse. Una autoridad religiosa local podía representar a parte de sus fieles en determinados asuntos sin ejercer un poder igual sobre todos ellos. [1–4, 10]
 
-## Selim I, los safávidas y el poder mameluco
+## Selim I, los [[islam/imperios-guerras-y-epoca-moderna/el-imperio-safavida-y-el-chiismo-irani|safávidas]] y el poder mameluco
 
 **Selim I**, sultán de **1512 a 1520**, gobernó durante una rápida expansión en el este y el sur. En **Chaldirán en 1514** venció a las fuerzas del sah **Ismail I**, fundador del Estado safávida. La pugna involucró posiciones en Anatolia e Irán, lealtades de grupos ligados a la nueva dinastía y reclamos confesionales. El chiismo duodecimano promovido por los safávidas y el sunismo sostenido por las autoridades otomanas adquirieron consecuencias políticas en ese contexto. Mientras gobiernos y juristas fijaban fronteras de obediencia, poblaciones de distintas regiones conservaron adscripciones y prácticas difíciles de resumir con una sola categoría oficial. [1–4, 8]
 

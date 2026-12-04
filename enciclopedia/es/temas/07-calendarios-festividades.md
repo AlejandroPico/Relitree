@@ -1,8 +1,11 @@
 ---
 estado: borrador
 fase: E01
-palabras: 4341
+palabras: 4418
 fuentes:
+  - "https://catalogue.uiii.ac.id/?id=11416&p=show_detail"
+  - "https://www.cambridge.org/core/journals/journal-of-african-history/article/abs/thirteenth-and-fourteenth-century-kings-of-mali/F6837FD917408E5ACDFF65500ECA04DE"
+  - "https://www.iranicaonline.org/articles/hosayn-b-ali-iii/"
   - "https://aa.usno.navy.mil/faq/calendars"
   - "https://digitallibrary.un.org/record/4085431/files/A_AC.172_2025_L.2-EN.pdf"
   - "https://www.newadvent.org/fathers/250103.htm"
@@ -662,6 +665,12 @@ En la tradición de [[islam/califas-y-conquistas/los-doce-imanes|Los doce imanes
 
 Dentro del [[millerismo]], Samuel S. Snow vinculó la expectativa del retorno de Cristo al décimo día del séptimo mes, asociado con el Día de la Expiación. Parte del movimiento situó ese acontecimiento esperado el 22 de octubre de 1844. La equivalencia se refiere al cálculo de esa campaña. El día anunciado y su recuerdo posterior son observancias de naturaleza histórica distinta. [202]
 
+## Muhárram, peregrinación y calendario javanés
+
+Bajo el [[islam/imperios-guerras-y-epoca-moderna/el-imperio-safavida-y-el-chiismo-irani|Imperio safávida]], la narración del martirio de Husayn en Muhárram se extendió en recitaciones y ceremonias de duelo. Algunas formas teatrales de la conmemoración se desarrollaron en etapas posteriores. [209]
+
+El hach de Mansa Musa en 1324–1325 aparece en el estudio de [[islam/imperios-guerras-y-epoca-moderna/expansion-del-islam-en-africa|la expansión del islam en África]]. En el [[islam/imperios-guerras-y-epoca-moderna/expansion-en-el-sudeste-asiatico|Sudeste Asiático]], bajo el sultán Agung se articuló un calendario cortesano que combinó una cuenta de años de tradición saka con un ritmo lunar islámico. [210, 211]
+
 ## Fuentes
 
 - U.S. Naval Observatory. [Introduction to Calendars](https://aa.usno.navy.mil/faq/calendars).
@@ -884,3 +893,6 @@ Dentro del [[millerismo]], Samuel S. Snow vinculó la expectativa del retorno de
 206. UNESCO, *Provision of services and hospitality during the Arba’in visitation*. ([fuente](https://ich.unesco.org/en/RL/provision-of-services-and-hospitality-during-the-arba-in-visitation-01474)).
 207. Encyclopaedia Iranica. [Ḡadir Ḵomm. Transmisión, interpretación y conmemoración](https://www.iranicaonline.org/articles/gadir-komm-/).
 208. Suraiya Faroqhi. [Pilgrims and Sultans. The Hajj under the Ottomans](https://www.bloomsbury.com/uk/pilgrims-and-sultans-9781780767710/).
+209. Encyclopaedia Iranica. [Hosayn b. Ali III. The Passion of Hosayn](https://www.iranicaonline.org/articles/hosayn-b-ali-iii/).
+210. Nehemia Levtzion. [The Thirteenth- and Fourteenth-Century Kings of Mali](https://www.cambridge.org/core/journals/journal-of-african-history/article/abs/thirteenth-and-fourteenth-century-kings-of-mali/F6837FD917408E5ACDFF65500ECA04DE).
+211. M. C. Ricklefs. [Mystic Synthesis in Java: A History of Islamization from the Fourteenth to the Early Nineteenth Centuries](https://catalogue.uiii.ac.id/?id=11416&p=show_detail).

@@ -1,8 +1,11 @@
 ---
 estado: borrador
 fase: E01
-palabras: 4479
+palabras: 4571
 fuentes:
+  - "https://commons.wikimedia.org/wiki/File:Masjid_Agung_Demak.jpg"
+  - "https://whc.unesco.org/en/list/116/"
+  - "https://whc.unesco.org/en/list/115/"
   - "https://resources.metmuseum.org/resources/metpublications/pdf/The_Art_of_South_and_Southeast_Asia_A_Resource_for_Educators.pdf"
   - "https://github.com/AlejandroPico/Relitree/blob/main/agentes.md"
   - "https://cart.sbl-site.org/books/069566P"
@@ -653,6 +656,12 @@ El nombre de [[islam/califas-y-conquistas/ali|Alí]] y la espada Dhu l-Fiqar apa
 
 [[islam/fundamentos/simbologia-y-arte-islamico|Simbología y arte islámico]] compara la función del mihrab con patrones geométricos como la estrella de ocho puntas. Dos cuadrados de igual tamaño rotados 45 grados entre sí producen ese motivo. Su construcción puede describirse con independencia del significado que le otorguen quienes lo encargan o lo incorporan a un edificio. [194, 195]
 
+## Mezquita, material y emplazamiento
+
+En la capital del [[islam/imperios-guerras-y-epoca-moderna/el-imperio-safavida-y-el-chiismo-irani|Imperio safávida]], la plaza de Isfahán reunía acceso al bazar, palacio y mezquitas de distinta escala. En [[islam/imperios-guerras-y-epoca-moderna/expansion-del-islam-en-africa|la expansión del islam en África]], la mezquita de Djenné emplea la construcción en tierra de la ciudad y la fábrica visible data de una reconstrucción de comienzos del siglo XX. [203, 204]
+
+La gran mezquita de Demak, documentada en el estudio del [[islam/imperios-guerras-y-epoca-moderna/expansion-en-el-sudeste-asiatico|Sudeste Asiático]], conserva un techo escalonado asociado a la arquitectura javanesa. El edificio y la memoria que liga su fundación a los santos de Java aportan tipos distintos de evidencia. [205]
+
 ## Fuentes
 
 - The Metropolitan Museum of Art. [The Art of South and Southeast Asia: A Resource for Educators](https://resources.metmuseum.org/resources/metpublications/pdf/The_Art_of_South_and_Southeast_Asia_A_Resource_for_Educators.pdf). Apartados de iconografía budista.
@@ -870,3 +879,6 @@ El nombre de [[islam/califas-y-conquistas/ali|Alí]] y la espada Dhu l-Fiqar apa
 200. Museum of Islamic Art, Qatar Museums, *Umayyad Dinar. Descripción de la pieza y de la reforma de 77 AH*. ([fuente](https://collections.qm.org.qa/en/objects/umayyad-dinar-g1)).
 201. The Metropolitan Museum of Art. [The Art of the Fatimid Period (909–1171)](https://www.metmuseum.org/es/essays/the-art-of-the-fatimid-period-909-1171).
 202. Islam Museum. [Nur al-Din’s minbar made for al-Aqsa](https://www.islam.museum/en/event/aqsa-minbar-nur-al-din/).
+203. UNESCO. [Meidan Emam, Esfahan](https://whc.unesco.org/en/list/115/).
+204. UNESCO. [Old Towns of Djenné](https://whc.unesco.org/en/list/116/).
+205. Hastosuprayogo. [Masjid Agung Demak, ficha de la fotografía](https://commons.wikimedia.org/wiki/File:Masjid_Agung_Demak.jpg).

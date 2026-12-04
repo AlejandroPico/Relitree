@@ -533,16 +533,16 @@ Las primeras entregas cubren los movimientos judíos modernos. Los Saduceos se s
 
 ## Fase E29 · Islam · Imperios, guerras y época moderna
 
-**Estado.** 4 de 12 artículos completos. La versión 1.8.25 abre la fase con cuatro estudios sobre la yihad, las cruzadas, los mongoles y el Imperio otomano.
+**Estado.** 8 de 12 artículos completos. La versión 1.8.26 incorpora los estudios sobre los imperios safávida y mogol y la expansión en África y el Sudeste Asiático.
 
 - [x] [La yihad: concepto e historia](es/religiones/islam/imperios-guerras-y-epoca-moderna/la-yihad-concepto-e-historia.md). Usos coránicos, jurídicos, espirituales y políticos del término y su evolución histórica. 5.075 palabras de cuerpo y tres figuras acreditadas.
 - [x] [Las cruzadas vistas desde el islam](es/religiones/islam/imperios-guerras-y-epoca-moderna/las-cruzadas-vistas-desde-el-islam.md). Perspectivas de cronistas, viajeros y poderes de Siria y Egipto sobre la guerra, las treguas y la vida cotidiana. 5.065 palabras de cuerpo y tres figuras acreditadas.
 - [x] [Los mongoles y el islam](es/religiones/islam/imperios-guerras-y-epoca-moderna/los-mongoles-y-el-islam.md). Conquistas, gobiernos y conversiones desde Jorezm y Bagdad hasta los kanatos del oeste y Asia central. 5.031 palabras de cuerpo y tres figuras acreditadas.
 - [x] [El Imperio otomano y el califato](es/religiones/islam/imperios-guerras-y-epoca-moderna/el-imperio-otomano-y-el-califato.md). Formación y gobierno del imperio, usos de la dignidad califal y su abolición en 1924. 5.044 palabras de cuerpo y tres figuras acreditadas.
-- [ ] El Imperio safávida y el chiismo iraní
-- [ ] El Imperio mogol
-- [ ] Expansión del islam en África
-- [ ] Expansión en el Sudeste Asiático
+- [x] [El Imperio safávida y el chiismo iraní](es/religiones/islam/imperios-guerras-y-epoca-moderna/el-imperio-safavida-y-el-chiismo-irani.md). De la orden de Ardabil a la formación del Estado duodecimano, sus santuarios y sus redes de enseñanza. 5.116 palabras de cuerpo y tres figuras acreditadas.
+- [x] [El Imperio mogol](es/religiones/islam/imperios-guerras-y-epoca-moderna/el-imperio-mogol.md). De Babur y la primera batalla de Panipat a la soberanía nominal de Delhi y el final de la dinastía. 5.199 palabras de cuerpo y tres figuras acreditadas.
+- [x] [Expansión del islam en África](es/religiones/islam/imperios-guerras-y-epoca-moderna/expansion-del-islam-en-africa.md). Trayectorias del Magreb, el Sahel, el Cuerno y la costa suajili, con reformas, diásporas y tradiciones de escritura. 5.146 palabras de cuerpo y tres figuras acreditadas.
+- [x] [Expansión en el Sudeste Asiático](es/religiones/islam/imperios-guerras-y-epoca-moderna/expansion-en-el-sudeste-asiatico.md). De las redes marítimas y los primeros sultanatos a la enseñanza, la peregrinación y el cambio colonial. 5.080 palabras de cuerpo y tres figuras acreditadas.
 - [ ] Reformismo y salafismo
 - [ ] Islamismo político
 - [ ] Grandes maestros sufíes
