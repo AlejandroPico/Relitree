@@ -47,6 +47,7 @@ El idioma base es `es`. Para traducir: copiar `i18n/es/` a `i18n/<idioma>/` y `e
 - **Etiquetas**: en cada nivel de zoom se muestran todas las que caben sin pisarse, por orden de importancia.
 - La capa «Árbol sin territorios» se ofrece en las vistas Por territorios y Cono 3D. Su valor inicial es independiente y está desactivado en ambas. Recalcula los carriles horizontales a partir de las relaciones principales y conserva las fechas del trazado activo. Oculta las bandas y el eje territorial. Los filtros y el color geográfico siguen disponibles para identificar el contexto de cada tradición.
 - **Cono 3D**: el tiempo determina la altura y el radio de la superficie. Los once sectores tienen el mismo ángulo y cada carril mantiene su posición relativa dentro de su sector. En modo genealógico, el carril del nuevo trazado determina el ángulo sin franjas. La cámara se gira e inclina y las capas actualizan la proyección.
+- **Vistas del atlas**: dispersión de antigüedad y seguidores, aluvial de relaciones por época, globo territorial y estratos cronológicos. Comparten los filtros de catálogo. Los dos dedos desplazan las cámaras 3D y mantienen la pinza para ampliar.
 - **Vista radial**: la misma geometría en polares (ángulo = posición horizontal, radio = tiempo; lo más antiguo en el centro).
 - La capa «Todas las líneas vigentes hasta hoy» arranca desactivada. El trazado completo asigna un carril exclusivo por tradición. El plano compacto permite compartir carriles en intervalos separados y dibuja las líneas de menor importancia solo hasta su última rama. SQLite incluye las coordenadas de ambos planos. El selector actualiza la geometría de las vistas por territorios y radial, el eje de territorios y el exportador SVG. En el plano completo los orígenes más antiguos se colocan primero y sus ramas reciben los carriles libres más cercanos por orden cronológico. Las marcas del tramo más antiguo tienen separación visual uniforme.
 
@@ -207,7 +208,7 @@ Actualizar «Qué es una religión» y «Los orígenes del pensamiento religioso
 ## Convenciones de interfaz (preferencias de Alejandro)
 
 - Sin títulos sobre el lienzo; minimalismo, mucho aire; nada de cajetines ni filas de divisores.
-- Barra superior fija con todos los botones juntos: buscar · filtros y capas · leyenda · enciclopedia (libro abierto) · Visualizaciones (ojo, selección de trece vistas con territorios por defecto) · tema · Acerca de. Sin controles de zoom (rueda, pellizco, teclas + − 0). **Alt + clic en Acerca de** abre Herramientas (exportar SVG, enlaces al editor Atlas, SQLite).
+- Barra superior fija con todos los botones juntos: buscar · filtros y capas · leyenda · enciclopedia (libro abierto) · Visualizaciones (ojo, selección de diecisiete vistas con territorios por defecto) · tema · Acerca de. Sin controles de zoom (rueda, pellizco, teclas + − 0). **Alt + clic en Acerca de** abre Herramientas (exportar SVG, enlaces al editor Atlas, SQLite).
 - Las visualizaciones del catálogo colocan sus controles a la izquierda de la barra superior y dedican la superficie inferior a los datos.
 - El editor es un proyecto aparte: https://github.com/AlejandroPico/Editor (web: https://alejandropico.github.io/Editor/). Aquí solo se enlaza.
 - Temas día / tarde / noche / automático (según fecha y hora locales).

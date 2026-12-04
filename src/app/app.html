@@ -3,9 +3,13 @@
 } @else {
   @if (estado.esCono()) { <app-cono/> }
   @else if (estado.esLienzo()) { <app-lienzo/> }
+  @else if (estado.visualizacion() === 'antiguedad') { <app-comparacion-atlas/> }
+  @else if (estado.visualizacion() === 'aluvial') { <app-comparacion-atlas/> }
+  @else if (estado.visualizacion() === 'globo') { <app-espacio-atlas [tema]="temaReal()"/> }
+  @else if (estado.visualizacion() === 'estratos') { <app-espacio-atlas [tema]="temaReal()"/> }
   @else { <app-explorador/> }
 
-  <header class="barra" [class.barra-explorador]="!estado.esLienzo()">
+  <header class="barra" [class.barra-explorador]="!estado.esLienzo() && !esVistaAtlas()">
     <ng-container [ngTemplateOutlet]="explorador()?.controles() ?? null"/>
     <button class="ico" [class.activo]="panel() === 'buscar'" [title]="i18n.t('buscar')" (click)="abrir('buscar')"><svg viewBox="0 0 24 24"><path [attr.d]="ui['buscar']"/></svg></button>
     <button class="ico" [class.activo]="panel() === 'filtros'" [title]="i18n.t('filtros')" (click)="abrir('filtros')"><svg viewBox="0 0 24 24"><path [attr.d]="ui['capas']"/></svg></button>
@@ -25,6 +29,14 @@
     </aside>
   }
   <ng-template #contenidoLeyenda>
+      @if (esVistaAtlas()) {
+        @switch (estado.visualizacion()) {
+          @case ('antiguedad') { <p>{{ i18n.t('lecturaAntiguedad') }}</p> }
+          @case ('aluvial') { <p>{{ i18n.t('lecturaAluvial') }}</p> }
+          @case ('globo') { <p>{{ i18n.t('lecturaGlobo') }}</p> }
+          @case ('estratos') { <p>{{ i18n.t('lecturaEstratos') }}</p> }
+        }
+      } @else {
         <p><svg viewBox="0 0 60 16"><path d="M4 8H56" stroke-width="5"/></svg>{{ i18n.t(estado.vidasCompletas() ? 'lVida' : 'lVidaCompacta') }}</p>
         <p><svg viewBox="0 0 60 16"><path d="M4 13V5H56" stroke-width="3"/></svg>{{ i18n.t('lRama') }}</p>
       @if (estado.esLienzo() && estado.capaPuentes()) {
@@ -34,6 +46,7 @@
         <p><svg viewBox="0 0 60 16"><path d="M4 8H56" stroke-width="3" stroke-dasharray="1 7"/></svg>{{ i18n.t('lRenacer') }}</p>
         <p><svg viewBox="0 0 60 16"><path d="M4 13C30 13 30 3 56 3" stroke-width="1.5" stroke-dasharray="6 5"/></svg>{{ i18n.t('lInfluencia') }}</p>
         <p><svg viewBox="0 0 60 16"><circle cx="30" cy="8" r="6.5" stroke-width="1.8" stroke-dasharray="3 2.4"/></svg>{{ i18n.t('lFin') }}</p>
+      }
         @if (estado.admiteGrosorFieles() && estado.capaGrosorFieles()) {
           <p><svg viewBox="0 0 60 16"><path d="M4 8H18" stroke-width="1.2"/><path d="M23 8H37" stroke-width="5"/><path d="M42 8H56" stroke-width="12" stroke-linecap="butt"/></svg>{{ i18n.t('grosor') }}</p>
         }
@@ -57,13 +70,13 @@
         <svg viewBox="0 0 24 24" aria-hidden="true"><path [attr.d]="ui['leyenda']"/></svg>
         {{ i18n.t(leyendaFijada() ? 'ocultarLeyenda' : 'fijarLeyenda') }}
       </button>
-      @if (estado.esLienzo()) {
+      @if (menuCaptura()) {
         <button type="button" role="menuitem" (click)="restablecerVista()">
           <svg viewBox="0 0 24 24" aria-hidden="true"><path [attr.d]="ui['diana']"/></svg>{{ i18n.t('restablecerVista') }}
         </button>
         <button type="button" role="menuitem" (click)="capturarVista()">
           <svg viewBox="0 0 24 24" aria-hidden="true"><path [attr.d]="ui['descargar']"/></svg>
-          {{ i18n.t(estado.esCono() ? 'capturarPNG' : 'capturarSVG') }}
+          {{ i18n.t(capturaPNG() ? 'capturarPNG' : 'capturarSVG') }}
         </button>
       }
     </div>

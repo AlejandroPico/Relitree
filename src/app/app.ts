@@ -9,6 +9,8 @@ import { Enciclopedia } from './enciclopedia';
 import { VISTAS, Visualizacion } from './vistas';
 import { Explorador } from './explorador';
 import { Cono } from './cono';
+import { ComparacionAtlas } from './comparacion-atlas';
+import { EspacioAtlas } from './espacio-atlas';
 
 
 interface PulsacionContextual { id: number; x: number; y: number; arrastre: boolean; }
@@ -23,7 +25,7 @@ const PORTFOLIO = 'https://alejandropico.github.io/Portfolio/';
 @Component({
   selector: 'app-root',
   changeDetection: ChangeDetectionStrategy.OnPush,
-  imports: [Lienzo, Enciclopedia, Explorador, Cono, NgTemplateOutlet],
+  imports: [Lienzo, Enciclopedia, Explorador, Cono, ComparacionAtlas, EspacioAtlas, NgTemplateOutlet],
   templateUrl: './app.html',
 })
 export class App {
@@ -38,6 +40,13 @@ export class App {
   readonly leyendaConEje = computed(() => this.estado.porTerritorios());
   private readonly contextual = viewChild<ElementRef<HTMLElement>>('contextual');
   private readonly cono = viewChild(Cono);
+  private readonly espacioAtlas = viewChild(EspacioAtlas);
+  private readonly comparacionAtlas = viewChild(ComparacionAtlas);
+  readonly esEspacioAtlas = computed(() => ['globo', 'estratos'].some(v => v === this.estado.visualizacion()));
+  readonly esComparacionAtlas = computed(() => ['antiguedad', 'aluvial'].some(v => v === this.estado.visualizacion()));
+  readonly esVistaAtlas = computed(() => this.esEspacioAtlas() || this.esComparacionAtlas());
+  readonly menuCaptura = computed(() => this.estado.esLienzo() || this.esVistaAtlas());
+  readonly capturaPNG = computed(() => this.estado.esCono() || this.esEspacioAtlas());
   private pulsacionContextual: PulsacionContextual | null = null;
   private seleccionContextual: SeleccionContextual | null = null;
   private temporizadorContextual: ReturnType<typeof setTimeout> | undefined;
@@ -105,7 +114,7 @@ export class App {
 
 
   private esSuperficie(e: Event): boolean {
-    return e.target instanceof Element && !!e.target.closest('app-lienzo, app-cono, app-explorador');
+    return e.target instanceof Element && !!e.target.closest('app-lienzo, app-cono, app-explorador, app-comparacion-atlas, app-espacio-atlas');
   }
 
   @HostListener('pointerdown', ['$event']) iniciarContexto(e: PointerEvent): void {
@@ -131,14 +140,14 @@ export class App {
     this.pulsacionContextual = null;
     if (pulsacion.arrastre || !this.esSuperficie(e)) return;
     const ultima = this.seleccionContextual, ahora = performance.now();
-    if (this.estado.esCono() && ultima && ahora - ultima.tiempo <= 320 &&
+    if (this.capturaPNG() && ultima && ahora - ultima.tiempo <= 320 &&
         Math.hypot(ultima.x - e.clientX, ultima.y - e.clientY) < 24) {
       this.cerrarContexto();
       this.restablecerVista();
       return;
     }
     this.cerrarContexto();
-    if (this.estado.esCono()) {
+    if (this.capturaPNG()) {
       // El clic sencillo se resuelve al terminar la ventana del doble clic.
       this.seleccionContextual = { x: e.clientX, y: e.clientY, tiempo: ahora };
       this.temporizadorContextual = setTimeout(() => this.mostrarContexto(e.clientX, e.clientY), 320);
@@ -163,7 +172,7 @@ export class App {
   private mostrarContexto(x: number, y: number): void {
     this.cerrarContexto();
     const ancho = 242;
-    const filas = this.estado.esLienzo() ? 4 : 2;
+    const filas = this.menuCaptura() ? 4 : 2;
     this.menuContextual.set({
       x: Math.max(8, Math.min(x, innerWidth - ancho - 8)),
       y: Math.max(8, Math.min(y, innerHeight - filas * 37 - 22)),
@@ -210,12 +219,16 @@ export class App {
   restablecerVista(): void {
     this.cerrarContexto();
     if (this.estado.esCono()) this.cono()?.restablecer();
+    else if (this.esEspacioAtlas()) this.espacioAtlas()?.restablecer();
+    else if (this.esComparacionAtlas()) this.comparacionAtlas()?.restablecer();
     else this.lienzo()?.restablecer();
   }
 
   capturarVista(): void {
     this.cerrarContexto();
     if (this.estado.esCono()) this.cono()?.descargarImagen();
+    else if (this.esEspacioAtlas()) this.espacioAtlas()?.descargarImagen();
+    else if (this.esComparacionAtlas()) this.comparacionAtlas()?.descargarImagen();
     else void this.lienzo()?.exportar(true);
   }
 

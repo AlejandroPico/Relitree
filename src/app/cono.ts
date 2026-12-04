@@ -32,7 +32,7 @@ const acotar = (n: number, a: number, b: number) => Math.min(b, Math.max(a, n));
     <canvas #superficie tabindex="0" [attr.aria-label]="i18n.t('cono')"
       [attr.aria-description]="i18n.t('ayudaCono')" [title]="i18n.t('ayudaCono')"
       (pointerdown)="agarrar($event)" (pointermove)="mover($event)"
-      (pointerup)="soltar($event)" (pointercancel)="soltar($event)"
+      (pointerup)="soltar($event)" (pointercancel)="soltar($event)" (lostpointercapture)="soltar($event)"
       (pointerleave)="salir()" (wheel)="rueda($event)" (keydown)="tecla($event)"></canvas>
   `,
 })
@@ -62,6 +62,7 @@ export class Cono {
   private zoom = 1;
   private objetivoY = 0;
   private recorrido = 0;
+  private multitoque = false;
   private arrastreTemporal: number | null = null;
   private cuadro = 0;
   private cerrado = false;
@@ -417,11 +418,11 @@ export class Cono {
     if (e.button !== 0 && e.button !== 2) return;
     if (e.button === 2) this.arrastreTemporal = e.pointerId;
     const lienzo = this.lienzo().nativeElement;
-    if (!this.punteros.size) this.recorrido = 0;
+    if (!this.punteros.size) { this.recorrido = 0; this.multitoque = false; }
     this.punteros.set(e.pointerId, { x: e.clientX, y: e.clientY });
     lienzo.setPointerCapture?.(e.pointerId);
     lienzo.focus({ preventScroll: true });
-    if (this.punteros.size > 1) this.recorrido = Math.max(this.recorrido, 8);
+    if (this.punteros.size > 1) { this.multitoque = true; this.recorrido = Math.max(this.recorrido, 8); }
   }
 
   mover(e: PointerEvent): void {
@@ -437,21 +438,24 @@ export class Cono {
     this.punteros.set(e.pointerId, actual);
     this.recorrido += Math.hypot(dx, dy);
     if (this.arrastreTemporal === e.pointerId) {
-      if (this.recorrido >= 6) {
-        const { clientWidth, clientHeight } = this.lienzo().nativeElement;
-        const { presente, pasado } = this.limites, superficie = this.escena().superficie;
-        const escala = this.escalaProyeccion(clientWidth, clientHeight);
-        this.objetivoY = acotar(this.objetivoY + dy / Math.max(1, escala),
-          superficie(0, pasado).y, superficie(0, presente).y);
-        this.solicitarDibujo();
-      }
+      if (this.recorrido >= 6) this.desplazarTiempo(dy);
     } else if (this.punteros.size > 1) {
       const otro = [...this.punteros.entries()].find(([id]) => id !== e.pointerId)![1];
       const antes = Math.hypot(previo.x - otro.x, previo.y - otro.y);
       if (antes > 1) this.escalar(Math.hypot(actual.x - otro.x, actual.y - otro.y) / antes);
-    } else {
+      this.desplazarTiempo(dy / 2);
+    } else if (!this.multitoque) {
       this.rotar(dx * .0075, dy * .0065);
     }
+  }
+
+  private desplazarTiempo(dy: number): void {
+    const { clientWidth, clientHeight } = this.lienzo().nativeElement;
+    const { presente, pasado } = this.limites, superficie = this.escena().superficie;
+    const escala = this.escalaProyeccion(clientWidth, clientHeight);
+    this.objetivoY = acotar(this.objetivoY + dy / Math.max(1, escala),
+      superficie(0, pasado).y, superficie(0, presente).y);
+    this.solicitarDibujo();
   }
 
   soltar(e: PointerEvent): void {

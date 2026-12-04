@@ -8,16 +8,8 @@ import { Grupo, NodoGrafo, POR_FECHA, ascendencia, cronograma, dibujarGrafo, mar
 import { CamaraTemporal, Desplazamiento } from './desplazamiento';
 import { ReglaTemporal } from './regla-temporal';
 
-const MARCADORES: Record<string, [number, number, number, number]> = {
-  afr: [19, 2, 0, 21], eur: [12, 51, -10, -20], opr: [41, 33, -8, 22],
-  asn: [82, 57, 0, -20], asm: [77, 22, 9, 21], aso: [117, 36, 9, -17],
-  sea: [105, 2, 7, 21], oce: [148, -25, 0, 23], nam: [-105, 46, 0, -21],
-  mes: [-90, 16, 0, -18], sam: [-60, -16, 0, 23],
-};
+import { CONJUNTOS, MARCADORES, enlacesVisibles } from './atlas-analisis';
 
-// Entradas generales del catálogo con independencia de su parentesco histórico.
-const CONJUNTOS = new Set(['cristianismo', 'islam', 'judaismo', 'hinduismo', 'budismo', 'sijismo',
-  'jainismo', 'bahai', 'taoismo', 'sinto', 'confucianismo', 'zoroastrismo']);
 const ANCHO_CRONOLOGICO = 1120;
 
 @Component({
@@ -84,7 +76,7 @@ export class Explorador {
   readonly alfabeticas = computed(() => [...this.visibles()].sort((a, b) => a.nombre.localeCompare(b.nombre, this.i18n.idioma)));
   readonly relaciones = computed(() => {
     const ids = this.idVisibles(), influencias = this.estado.capaInfluencias();
-    return this.d.relaciones.filter(r => ids.has(r.origen) && ids.has(r.destino) && (influencias || r.clase !== 'influencia'));
+    return enlacesVisibles(this.d.relaciones, ids, influencias);
   });
   readonly tipoVinculoVisible = computed(() => {
     const tipo = this.tipoVinculo();

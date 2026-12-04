@@ -371,6 +371,7 @@ rel-barra-desplazamiento { position: absolute; inset: 0; z-index: 2; pointer-eve
   width: min(418px, calc(100vw - 24px)); left: auto; right: 12px;
   display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 2px;
   padding: 6px; border-radius: 12px;
+  max-height: calc(100dvh - var(--alto-barra-explorador) - 20px); overflow: auto;
 }
 .menu-vistas button {
   display: flex; align-items: center; gap: 9px; min-width: 0; min-height: 34px;
@@ -586,3 +587,62 @@ app-root { --alto-barra-explorador: 48px; }
 .prosa .galeria-articulo figure { margin: 0; min-width: 0; }
 .enciclopedia .prosa .galeria-articulo img { max-block-size: 22rem; object-fit: contain; }
 .prosa .galeria-articulo figcaption { margin-block-start: .45rem; }
+
+/* Comparaciones y escenas del atlas */
+.atlas-vista { position: fixed; inset: 48px 0 0; display: flex; flex-direction: column; }
+.atlas-cabecera { padding: 12px clamp(12px, 2.8vw, 42px) 8px; }
+.atlas-cabecera h2 { margin: 0 0 3px; font: 600 21px/1.2 var(--serif); }
+.atlas-cabecera p { margin: 0 0 7px; color: var(--tenue); font-size: 12px; }
+.atlas-controles, .atlas-controles label, .atlas-zoom { display: flex; align-items: center; gap: 6px; }
+.atlas-controles { flex-wrap: wrap; column-gap: 12px; }
+.atlas-controles label { color: var(--tenue); font-size: 12px; }
+.atlas-controles input { accent-color: var(--acento); }
+.atlas-controles button, .atlas-controles select {
+  color: var(--texto); background: var(--barra); border: 0; border-radius: 0; padding: 3px 7px;
+  min-height: 28px; font-size: 12px; cursor: pointer;
+}
+.atlas-controles button:disabled { opacity: .48; cursor: default; }
+.atlas-controles select { max-width: min(42vw, 200px); }
+.atlas-controles button:hover:not(:disabled), .atlas-controles select:hover { color: var(--acento); }
+.atlas-superficie { position: relative; flex: 1 1 0; min-height: 0; overflow: hidden; }
+.atlas-superficie canvas { width: 100%; height: 100%; display: block; touch-action: none; cursor: grab; }
+.atlas-superficie canvas:active { cursor: grabbing; }
+.atlas-guia { stroke: color-mix(in srgb, var(--texto) 15%, transparent); }
+.atlas-banda { fill: color-mix(in srgb, var(--tenue) 10%, transparent); }
+.atlas-grafico .atlas-titulo-eje { font-weight: 600; }
+.atlas-grafico .atlas-epoca { font-weight: 650; font-size: 17px; }
+.atlas-grafico .atlas-nombre { pointer-events: none; stroke: var(--fondo); stroke-width: 3px; paint-order: stroke; }
+.atlas-punto, .atlas-bloque, .atlas-haz { cursor: pointer; outline: none; }
+.atlas-punto circle { stroke: var(--fondo); stroke-width: 1.5; }
+.atlas-punto.sin-cifra circle { opacity: .7; stroke-width: .8; }
+.atlas-punto:is(:hover, :focus-visible, .activo) circle { stroke: var(--acento); stroke-width: 2; opacity: 1; }
+.atlas-rango { stroke-width: 2; }
+.atlas-haz path { fill: none; }
+.atlas-haz-visible { opacity: .43; pointer-events: none; }
+.atlas-haz-interactivo { stroke: transparent; pointer-events: stroke; }
+.atlas-haz.atlas-influencia .atlas-haz-visible { stroke-dasharray: 4 4; }
+.atlas-haz:is(:hover, :focus-visible, .activo) .atlas-haz-visible { opacity: .97; stroke: var(--acento); }
+.atlas-bloque:is(:hover, :focus-visible, .activo) rect { stroke: var(--acento); stroke-width: 2; }
+.atlas-lista {
+  position: absolute; z-index: 3; left: 12px; top: 10px; width: min(330px, calc(100% - 24px));
+  display: flex; flex-direction: column; max-height: min(58%, 460px); min-height: min(125px, 75%);
+  background: var(--panel); backdrop-filter: blur(18px); box-shadow: var(--sombra);
+}
+.atlas-lista header { display: flex; align-items: center; justify-content: space-between; gap: 4px; padding: 5px 8px 5px 11px; }
+.atlas-lista ul { list-style: none; overflow: auto; margin: 0; padding: 0 6px 6px; }
+.atlas-lista button { border: 0; background: none; color: var(--texto); cursor: pointer; }
+.atlas-lista li button { width: 100%; padding: 6px; text-align: left; }
+.atlas-lista li button:hover { color: var(--acento); background: color-mix(in srgb, var(--texto) 7%, transparent); }
+.atlas-lista li span { display: block; color: var(--tenue); font-size: 11px; }
+.atlas-cierre { flex: 0 0 32px; min-height: 32px; font-size: 22px; }
+.atlas-tooltip {
+  pointer-events: none; position: absolute; z-index: 2; padding: 4px 7px; max-width: min(270px, 55vw);
+  background: var(--barra); color: var(--texto); font-size: 12px; box-shadow: var(--sombra);
+}
+.atlas-vacio { position: absolute; inset: 10px 0 auto; text-align: center; color: var(--tenue); pointer-events: none; }
+@media (max-width: 600px) {
+  .atlas-cabecera { padding-top: 8px; }
+  .atlas-cabecera h2 { font-size: 18px; }
+  .atlas-controles { column-gap: 7px; }
+  .atlas-controles button { min-width: 32px; }
+}

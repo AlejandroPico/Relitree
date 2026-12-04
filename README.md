@@ -1,6 +1,9 @@
 # Relitree
 
-**Versión 1.8.13**
+**Versión 1.8.14**
+
+El selector incorpora cuatro visualizaciones. **Antigüedad y seguidores** compara primeras apariciones y estimaciones actuales en escala logarítmica. **Aluvial por épocas** agrupa los vínculos del catálogo por familia y época de aparición. **Globo de relaciones 3D** muestra vínculos entre territorios. **Estratos cronológicos 3D** permite aislar una época o seguir un linaje. En móvil se gira con un dedo y se desplaza la cámara con dos, también en el cono. La pinza mantiene el zoom.
+
 
 La capa **Grosor por seguidores** arranca activada y se puede desactivar en **Filtros y capas**. La cifra de cada tradición determina el grosor de su línea de vida y de las conexiones que llegan a ella. Las fichas sin cifra conservan un trazo fino.
 

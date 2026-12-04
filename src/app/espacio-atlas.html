@@ -1,0 +1,56 @@
+<section class="atlas-vista">
+  <header class="atlas-cabecera">
+    <h2>{{ i18n.t(esGlobo() ? 'globo' : 'estratos') }}</h2>
+    <p>{{ i18n.t(esGlobo() ? 'lecturaGlobo' : 'lecturaEstratos') }}</p>
+    <div class="atlas-controles">
+      <label>{{ i18n.t('epocaAtlas') }}
+        <select [value]="periodo()" (change)="cambiarPeriodo(+$any($event.target).value)">
+          <option value="-1">{{ i18n.t('todo') }}</option>
+          @for (e of epocas; track e.id; let i = $index) {
+            <option [value]="i">{{ i18n.t(e.id) }}@if (i > 0) { · {{ i18n.anio(e.desde) }} }</option>
+          }
+        </select>
+      </label>
+      @if (esGlobo()) {
+        <label>{{ i18n.t('territorios') }}
+          <select [value]="regionElegida()" (change)="abrirRegion($any($event.target).value)">
+            <option value="">—</option>
+            @for (n of conexionesGlobo().nodos; track n.region!.id) {
+              <option [value]="n.region!.id">{{ n.nombre }}</option>
+            }
+          </select>
+        </label>
+      } @else {
+        <label class="atlas-casilla">
+          <input type="checkbox" [disabled]="!estado.seleccion()" [checked]="linaje() && !!estado.seleccion()"
+            (change)="linaje.set($any($event.target).checked)"/>
+          {{ i18n.t('soloLinajeAtlas') }}
+        </label>
+      }
+      <div class="atlas-zoom">
+        <button type="button" (click)="ajustarZoom(1 / 1.25)" [disabled]="zoom() <= 45"
+          [attr.aria-label]="i18n.t('atlasAlejar')">−</button>
+        <button type="button" (click)="restablecer()" [attr.aria-label]="i18n.t('restablecerVista')">{{ zoom() }}%</button>
+        <button type="button" (click)="ajustarZoom(1.25)" [disabled]="zoom() >= 500"
+          [attr.aria-label]="i18n.t('atlasAcercar')">+</button>
+      </div>
+    </div>
+  </header>
+  <div class="atlas-superficie">
+    <canvas #canvas tabindex="0" [attr.aria-label]="i18n.t(esGlobo() ? 'globo' : 'estratos')"
+      [attr.aria-description]="i18n.t('ayudaEspacioAtlas')" (pointerdown)="bajar($event)" (pointermove)="mover($event)"
+      (pointerup)="subir($event)" (pointercancel)="subir($event)" (lostpointercapture)="subir($event)"
+      (pointerleave)="textoHover.set('')" (wheel)="rueda($event)" (keydown)="teclas($event)"></canvas>
+    @if (textoHover(); as texto) {
+      <div class="atlas-tooltip" [style.left.px]="posicionHover().x" [style.top.px]="posicionHover().y">{{ texto }}</div>
+    }
+    @if (haz(); as h) {
+      <app-lista-atlas [titulo]="nombreHaz(h)" [relaciones]="h.relaciones" (cerrar)="cerrarLista()"/>
+    } @else if (region(); as r) {
+      <app-lista-atlas [titulo]="r.nombre" [religiones]="r.elementos" (cerrar)="cerrarLista()"/>
+    }
+    @if (!(esGlobo() ? conexionesGlobo().nodos : estratos().nodos).length) {
+      <p class="atlas-vacio" role="status">{{ i18n.t('sinTradicionesAtlas') }}</p>
+    }
+  </div>
+</section>

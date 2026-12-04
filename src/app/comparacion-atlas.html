@@ -1,0 +1,91 @@
+<section class="atlas-vista">
+  <header class="atlas-cabecera">
+    <h2>{{ i18n.t(dispersion() ? 'antiguedad' : 'aluvial') }}</h2>
+    <p>{{ i18n.t(dispersion() ? 'lecturaAntiguedad' : 'lecturaAluvial') }}</p>
+    <div class="atlas-controles">
+      <button type="button" (click)="ajustarZoom(1 / 1.25)" [disabled]="zoom() <= 100" [attr.aria-label]="i18n.t('atlasAlejar')">−</button>
+      <button type="button" (click)="restablecer()" [attr.aria-label]="i18n.t('restablecerVista')">{{ zoom() }}%</button>
+      <button type="button" (click)="ajustarZoom(1.25)" [disabled]="zoom() >= 800" [attr.aria-label]="i18n.t('atlasAcercar')">+</button>
+    </div>
+  </header>
+  <div class="atlas-superficie">
+    @if (dispersion()) {
+      @let g = puntos();
+      @let l = limites;
+      <div class="vis-lienzo" relDesplazamiento [plano]="g.plano" ajuste="encajar" [zoom]="zoom()"
+        [zoomMinimo]="100" [zoomMaximo]="800" (zoomCambio)="zoom.set($event)" tabindex="0"
+        [attr.aria-label]="i18n.t('antiguedad')">
+        <svg #grafico class="vis-grafico atlas-grafico" [attr.viewBox]="'0 0 ' + g.plano.ancho + ' ' + g.alto">
+          <text class="atlas-titulo-eje" [attr.x]="l.x0" y="18">{{ i18n.t('fieles') }} · {{ i18n.t('logaritmicaAtlas') }}</text>
+          @for (m of marcasPoblacion; track m.y) {
+            <line [attr.x1]="l.x0" [attr.x2]="l.x1" [attr.y1]="m.y" [attr.y2]="m.y" class="atlas-guia"/>
+            <text class="vis-eje" [attr.x]="l.x0 - 10" [attr.y]="m.y + 4" text-anchor="end">{{ m.etiqueta }}</text>
+          }
+          <rect [attr.x]="l.x0" [attr.y]="l.faltan" [attr.width]="l.x1 - l.x0 + 1" [attr.height]="g.alto - l.faltan - 47" class="atlas-banda"/>
+          <text class="vis-eje" [attr.x]="l.x0 - 10" [attr.y]="l.faltan + 20" text-anchor="end">{{ i18n.t('sinCifraAtlas') }}</text>
+          @for (m of marcasAnio; track m.x) {
+            <line [attr.x1]="m.x" [attr.x2]="m.x" [attr.y1]="l.y0" [attr.y2]="g.alto - 42" class="atlas-guia"/>
+            <text class="vis-eje" [attr.x]="m.x" [attr.y]="g.alto - 26" text-anchor="middle">{{ m.etiqueta }}</text>
+          }
+          <text class="atlas-titulo-eje" [attr.x]="l.x1" [attr.y]="g.alto - 8" text-anchor="end">{{ i18n.t('fechaAtlas') }}</text>
+          @for (p of g.puntos; track p.r.id) {
+            <g class="atlas-punto" [class.activo]="estado.seleccion() === p.r.id" [class.sin-cifra]="!p.conocidos"
+              role="button" tabindex="0" [attr.aria-label]="rotulo(p.r)" (click)="estado.elegir(p.r)"
+              (keydown.enter)="estado.elegir(p.r)" (keydown.space)="$event.preventDefault(); estado.elegir(p.r)">
+              <title>{{ rotulo(p.r) }}</title>
+              @if (p.max !== null) {
+                <line [attr.x1]="p.x" [attr.x2]="p.x" [attr.y1]="p.max" [attr.y2]="p.y" [attr.stroke]="color(p.r)" class="atlas-rango"/>
+                <line [attr.x1]="p.x - 4" [attr.x2]="p.x + 4" [attr.y1]="p.max" [attr.y2]="p.max" [attr.stroke]="color(p.r)" class="atlas-rango"/>
+              }
+              <circle [attr.cx]="p.x" [attr.cy]="p.y" [attr.r]="p.radio" [attr.fill]="color(p.r)"/>
+            </g>
+          }
+          @for (p of etiquetas(); track p.r.id) {
+            <text class="atlas-nombre" [attr.x]="p.x + (p.x > 790 ? -12 : 12)" [attr.y]="p.y + 4"
+              [attr.text-anchor]="p.x > 790 ? 'end' : 'start'">{{ p.r.nombre }}</text>
+          }
+        </svg>
+      </div>
+    } @else {
+      @let g = aluvial();
+      <div class="vis-lienzo" relDesplazamiento [plano]="g.plano" ajuste="encajar" [zoom]="zoom()"
+        [zoomMinimo]="100" [zoomMaximo]="800" (zoomCambio)="zoom.set($event)" tabindex="0"
+        [attr.aria-label]="i18n.t('aluvial')">
+        <svg #grafico class="vis-grafico atlas-grafico atlas-aluvial" [attr.viewBox]="'0 0 ' + g.plano.ancho + ' ' + g.plano.alto">
+          @for (epoca of epocas; track epoca.id; let i = $index) {
+            <line [attr.x1]="90 + i * 254" [attr.x2]="90 + i * 254" y1="36" [attr.y2]="g.plano.alto - 20" class="atlas-guia"/>
+            <text class="atlas-epoca" [attr.x]="90 + i * 254" y="26">{{ i18n.t(epoca.id) }}</text>
+          }
+          @for (h of g.bandas; track h.id) {
+            <g class="atlas-haz" [class.activo]="hazElegido() === h.id" [class.atlas-influencia]="h.influencia"
+              role="button" tabindex="0" (click)="elegirHaz(h.id)" (keydown.enter)="elegirHaz(h.id)"
+              (keydown.space)="$event.preventDefault(); elegirHaz(h.id)"
+              [attr.aria-label]="h.nombre + ' · ' + h.relaciones.length + ' ' + i18n.t(h.influencia ? 'influencias' : 'vinculosAtlas')">
+              <title>{{ h.nombre }} · {{ h.relaciones.length }} {{ i18n.t(h.influencia ? 'influencias' : 'vinculosAtlas') }}</title>
+              <path class="atlas-haz-visible" [attr.d]="h.camino" [attr.stroke]="h.color" [attr.stroke-width]="h.grosor"/>
+              <path class="atlas-haz-interactivo" [attr.d]="h.camino" [attr.stroke-width]="h.grosor + 4"/>
+            </g>
+          }
+          @for (b of g.bloques; track b.id) {
+            <g class="atlas-bloque" [class.activo]="bloqueElegido() === b.id" role="button" tabindex="0"
+              [attr.aria-label]="b.nombre + ' · ' + b.elementos.length"
+              (click)="elegirBloque(b.id)" (keydown.enter)="elegirBloque(b.id)"
+              (keydown.space)="$event.preventDefault(); elegirBloque(b.id)">
+              <title>{{ b.nombre }} · {{ b.elementos.length }}</title>
+              <rect [attr.x]="b.x" [attr.y]="b.y" width="12" [attr.height]="b.alto" [attr.fill]="b.color"/>
+              <text class="atlas-nombre" [attr.x]="b.x + 17" [attr.y]="b.y + b.alto / 2 + 4">{{ b.nombre }}</text>
+            </g>
+          }
+        </svg>
+      </div>
+    }
+    @if (haz(); as h) {
+      <app-lista-atlas [titulo]="h.nombre" [relaciones]="h.relaciones" (cerrar)="elegirHaz(h.id)"/>
+    } @else if (bloque(); as b) {
+      <app-lista-atlas [titulo]="b.nombre" [religiones]="b.elementos" (cerrar)="elegirBloque(b.id)"/>
+    }
+    @if (!visibles().length) {
+      <p class="atlas-vacio" role="status">{{ i18n.t('sinTradicionesAtlas') }}</p>
+    }
+  </div>
+</section>
