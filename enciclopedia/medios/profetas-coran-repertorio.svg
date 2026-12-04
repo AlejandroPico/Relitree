@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="432" viewBox="0 0 880 432" role="img" aria-labelledby="tit desc">
+<title id="tit">Veinticinco nombres del repertorio profético</title>
+<desc id="desc">Grupos de cinco nombres para facilitar la lectura. Adán, Idrís, Noé, Hud, Salih. Abraham, Lot, Ismael, Isaac, Jacob. José, Job, Shuayb, Moisés, Aarón. Du l-Kifl, David, Salomón, Elías, Eliseo. Jonás, Zacarías, Juan, Jesús, Mahoma.</desc>
+<rect width="880" height="432" fill="#f3f6f5"/>
+<g font-family="system-ui, sans-serif">
+<text x="34" y="46" font-size="29" fill="#193441" font-weight="700">Veinticinco nombres del repertorio profético</text>
+<text x="34" y="75" font-size="17" fill="#395564">Enumeración de uso habitual en la tradición islámica</text>
+<rect x="34" y="105" width="156" height="263" fill="#e1ebe8"/>
+<text x="44" y="133" font-size="13" font-weight="700" fill="#185b52">De Adán a Salih</text>
+<text x="44" y="171" font-size="20" font-weight="650" fill="#193441">Adán</text>
+<text x="44" y="210" font-size="20" font-weight="650" fill="#193441">Idrís</text>
+<text x="44" y="249" font-size="20" font-weight="650" fill="#193441">Noé</text>
+<text x="44" y="288" font-size="20" font-weight="650" fill="#193441">Hud</text>
+<text x="44" y="327" font-size="20" font-weight="650" fill="#193441">Salih</text>
+<rect x="198" y="105" width="156" height="263" fill="#e1ebe8"/>
+<text x="208" y="133" font-size="13" font-weight="700" fill="#185b52">Familia de Abraham</text>
+<text x="208" y="171" font-size="20" font-weight="650" fill="#193441">Abraham</text>
+<text x="208" y="210" font-size="20" font-weight="650" fill="#193441">Lot</text>
+<text x="208" y="249" font-size="20" font-weight="650" fill="#193441">Ismael</text>
+<text x="208" y="288" font-size="20" font-weight="650" fill="#193441">Isaac</text>
+<text x="208" y="327" font-size="20" font-weight="650" fill="#193441">Jacob</text>
+<rect x="362" y="105" width="156" height="263" fill="#e1ebe8"/>
+<text x="372" y="133" font-size="13" font-weight="700" fill="#185b52">De José a Aarón</text>
+<text x="372" y="171" font-size="20" font-weight="650" fill="#193441">José</text>
+<text x="372" y="210" font-size="20" font-weight="650" fill="#193441">Job</text>
+<text x="372" y="249" font-size="20" font-weight="650" fill="#193441">Shuayb</text>
+<text x="372" y="288" font-size="20" font-weight="650" fill="#193441">Moisés</text>
+<text x="372" y="327" font-size="20" font-weight="650" fill="#193441">Aarón</text>
+<rect x="526" y="105" width="156" height="263" fill="#e1ebe8"/>
+<text x="536" y="133" font-size="13" font-weight="700" fill="#185b52">De Du l-Kifl a Eliseo</text>
+<text x="536" y="171" font-size="20" font-weight="650" fill="#193441">Du l-Kifl</text>
+<text x="536" y="210" font-size="20" font-weight="650" fill="#193441">David</text>
+<text x="536" y="249" font-size="20" font-weight="650" fill="#193441">Salomón</text>
+<text x="536" y="288" font-size="20" font-weight="650" fill="#193441">Elías</text>
+<text x="536" y="327" font-size="20" font-weight="650" fill="#193441">Eliseo</text>
+<rect x="690" y="105" width="156" height="263" fill="#e1ebe8"/>
+<text x="700" y="133" font-size="13" font-weight="700" fill="#185b52">De Jonás a Mahoma</text>
+<text x="700" y="171" font-size="20" font-weight="650" fill="#193441">Jonás</text>
+<text x="700" y="210" font-size="20" font-weight="650" fill="#193441">Zacarías</text>
+<text x="700" y="249" font-size="20" font-weight="650" fill="#193441">Juan</text>
+<text x="700" y="288" font-size="20" font-weight="650" fill="#193441">Jesús</text>
+<text x="700" y="327" font-size="20" font-weight="650" fill="#193441">Mahoma</text>
+</g>
+</svg>

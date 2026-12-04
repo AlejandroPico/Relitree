@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="432" viewBox="0 0 880 432" role="img" aria-labelledby="tit desc">
+<title id="tit">De la muerte a la vida futura</title>
+<desc id="desc">Esquema de muerte, barzaj, resurrección, juicio y vida futura, con referencias coránicas.</desc>
+<rect width="880" height="432" fill="#f3f6f5"/>
+<g font-family="system-ui, sans-serif">
+<text x="34" y="46" font-size="29" fill="#193441" font-weight="700">De la muerte a la vida futura</text>
+<text x="34" y="75" font-size="17" fill="#395564">Motivos recurrentes y pasajes de referencia</text>
+<rect x="34" y="101" width="812" height="54" fill="#e1ebe8"/>
+<text x="49" y="133" font-size="21" font-weight="700" fill="#185b52">Muerte</text>
+<text x="226" y="133" font-size="18" font-weight="650" fill="#193441">Fin de la vida presente</text>
+<text x="828" y="133" text-anchor="end" font-size="16" fill="#354f5b">Corán 39:42</text>
+<rect x="34" y="162" width="812" height="54" fill="#edf1ee"/>
+<text x="49" y="194" font-size="21" font-weight="700" fill="#185b52">Barzaj</text>
+<text x="226" y="194" font-size="18" font-weight="650" fill="#193441">Intervalo hasta la resurrección</text>
+<text x="828" y="194" text-anchor="end" font-size="16" fill="#354f5b">Corán 23:99–100</text>
+<rect x="34" y="223" width="812" height="54" fill="#e1ebe8"/>
+<text x="49" y="255" font-size="21" font-weight="700" fill="#185b52">Resurrección</text>
+<text x="226" y="255" font-size="18" font-weight="650" fill="#193441">Toque de trompeta y levantamiento</text>
+<text x="828" y="255" text-anchor="end" font-size="16" fill="#354f5b">Corán 39:68</text>
+<rect x="34" y="284" width="812" height="54" fill="#edf1ee"/>
+<text x="49" y="316" font-size="21" font-weight="700" fill="#185b52">Juicio</text>
+<text x="226" y="316" font-size="18" font-weight="650" fill="#193441">Reunión, registro y medida de los actos</text>
+<text x="828" y="316" text-anchor="end" font-size="16" fill="#354f5b">Corán 18:47–49 y 21:47</text>
+<rect x="34" y="345" width="812" height="54" fill="#e1ebe8"/>
+<text x="49" y="377" font-size="21" font-weight="700" fill="#185b52">Vida futura</text>
+<text x="226" y="377" font-size="18" font-weight="650" fill="#193441">Imágenes de paraíso y castigo</text>
+<text x="828" y="377" text-anchor="end" font-size="16" fill="#354f5b">Corán 47:15</text>
+</g>
+</svg>

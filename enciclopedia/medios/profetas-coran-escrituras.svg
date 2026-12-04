@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="432" viewBox="0 0 880 432" role="img" aria-labelledby="tit desc">
+<title id="tit">Profetas y escrituras</title>
+<desc id="desc">Pasajes sobre los escritos de Abraham y Moisés, el Zabur de David, el Inyil de Jesús y el Corán transmitido por Mahoma.</desc>
+<rect width="880" height="432" fill="#f3f6f5"/>
+<g font-family="system-ui, sans-serif">
+<text x="34" y="46" font-size="29" fill="#193441" font-weight="700">Profetas y escrituras</text>
+<text x="34" y="75" font-size="17" fill="#395564">Denominaciones y referencias según los pasajes citados</text>
+<rect x="34" y="101" width="812" height="54" fill="#e1ebe8"/>
+<text x="49" y="133" font-size="21" font-weight="700" fill="#185b52">Abraham</text>
+<text x="226" y="133" font-size="18" font-weight="650" fill="#193441">Escritos de Abraham y de Moisés</text>
+<text x="828" y="133" text-anchor="end" font-size="16" fill="#354f5b">Corán 87:18–19</text>
+<rect x="34" y="162" width="812" height="54" fill="#edf1ee"/>
+<text x="49" y="194" font-size="21" font-weight="700" fill="#185b52">Moisés</text>
+<text x="226" y="194" font-size="18" font-weight="650" fill="#193441">La Torá como guía y luz</text>
+<text x="828" y="194" text-anchor="end" font-size="16" fill="#354f5b">Corán 5:44</text>
+<rect x="34" y="223" width="812" height="54" fill="#e1ebe8"/>
+<text x="49" y="255" font-size="21" font-weight="700" fill="#185b52">David</text>
+<text x="226" y="255" font-size="18" font-weight="650" fill="#193441">El Zabur otorgado a David</text>
+<text x="828" y="255" text-anchor="end" font-size="16" fill="#354f5b">Corán 17:55</text>
+<rect x="34" y="284" width="812" height="54" fill="#edf1ee"/>
+<text x="49" y="316" font-size="21" font-weight="700" fill="#185b52">Jesús</text>
+<text x="226" y="316" font-size="18" font-weight="650" fill="#193441">El Inyil dado a Jesús</text>
+<text x="828" y="316" text-anchor="end" font-size="16" fill="#354f5b">Corán 5:46</text>
+<rect x="34" y="345" width="812" height="54" fill="#e1ebe8"/>
+<text x="49" y="377" font-size="21" font-weight="700" fill="#185b52">Mahoma</text>
+<text x="226" y="377" font-size="18" font-weight="650" fill="#193441">Lo revelado al mensajero</text>
+<text x="828" y="377" text-anchor="end" font-size="16" fill="#354f5b">Corán 47:2</text>
+</g>
+</svg>

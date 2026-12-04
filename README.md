@@ -1,6 +1,8 @@
 # Relitree
 
-**Versión 1.8.17**
+**Versión 1.8.18**
+
+La enciclopedia incorpora **Profetas del Corán** y **Ángeles, yinn y escatología** dentro de Islam → Fundamentos del islam.
 
 La enciclopedia incorpora **Los cinco pilares**, **Sharía y escuelas jurídicas** y **Teología islámica (kalam)** dentro de Islam → Fundamentos del islam.
 

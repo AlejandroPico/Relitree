@@ -498,7 +498,7 @@ Las primeras entregas cubren los movimientos judíos modernos. Los Saduceos se s
 
 ## Fase E27 · Islam · Fundamentos
 
-**Estado.** Ocho de doce artículos completos. La versión 1.8.17 incorpora Los cinco pilares, Sharía y escuelas jurídicas y Teología islámica (kalam) a Fundamentos del islam.
+**Estado.** Diez de doce artículos completos. La versión 1.8.18 incorpora Profetas del Corán y Ángeles, yinn y escatología a Fundamentos del islam.
 
 - [x] [El islam por épocas](es/religiones/islam.md). 10.024 palabras de cuerpo y 13 figuras acreditadas. Artículo principal de la rama Islam.
 - [x] [La vida de Mahoma (I): La Meca](es/religiones/islam/fundamentos/mahoma-la-meca.md). 5.133 palabras de cuerpo y dos figuras acreditadas.
@@ -508,8 +508,8 @@ Las primeras entregas cubren los movimientos judíos modernos. Los Saduceos se s
 - [x] [Los cinco pilares](es/religiones/islam/fundamentos/los-cinco-pilares.md). 5.116 palabras de cuerpo y dos figuras acreditadas.
 - [x] [Sharía y escuelas jurídicas](es/religiones/islam/fundamentos/sharia-y-escuelas-juridicas.md). 5.097 palabras de cuerpo y dos figuras acreditadas.
 - [x] [Teología islámica (kalam)](es/religiones/islam/fundamentos/teologia-islamica-kalam.md). 5.168 palabras de cuerpo y dos figuras acreditadas.
-- Profetas del Corán
-- Ángeles, yinn y escatología
+- [x] [Profetas del Corán](es/religiones/islam/fundamentos/profetas-del-coran.md). 5.116 palabras de cuerpo y dos figuras acreditadas.
+- [x] [Ángeles, yinn y escatología](es/religiones/islam/fundamentos/angeles-yinn-y-escatologia.md). 5.046 palabras de cuerpo y dos figuras acreditadas.
 - Calendario, festividades y peregrinación
 - Simbología y arte islámico
 
