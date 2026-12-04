@@ -1,6 +1,8 @@
 # Relitree
 
-**Versión 1.8.19**
+**Versión 1.8.20**
+
+La enciclopedia completa las fichas de [Dianética](enciclopedia/es/religiones/dianetica.md) y [Millerismo](enciclopedia/es/religiones/millerismo.md), y recupera en el plan los seis enlaces de E09.4–E09.6.
 
 E27 completa. Publicados [Calendario, festividades y peregrinación](enciclopedia/es/religiones/islam/fundamentos/calendario-festividades-y-peregrinacion.md) y [Simbología y arte islámico](enciclopedia/es/religiones/islam/fundamentos/simbologia-y-arte-islamico.md) en Islam → Fundamentos del islam.
 

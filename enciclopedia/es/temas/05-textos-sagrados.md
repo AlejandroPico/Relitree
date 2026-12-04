@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 4573
+palabras: 4657
 fuentes:
   - "https://ich.unesco.org/en/RL/vedic-chanting-00062"
   - "https://suttacentral.net/about"
@@ -240,6 +240,8 @@ fuentes:
   - "https://corpuscoranicum.de/en"
   - "https://www.metmuseum.org/art/collection/search/454662"
   - "https://www.metmuseum.org/essays/calligraphy-in-islamic-art"
+  - "https://journals.sagepub.com/doi/10.1177/2158244018807572"
+  - "https://www.eerdmans.com/9780802803801/gods-strange-work/"
 ---
 
 # Textos sagrados del mundo comparados
@@ -574,6 +576,8 @@ El entorno del [[jansenismo|jansenismo de Port-Royal]] preparó la traducción f
 
 La [[dianetica|Dianética]] se difundió en 1950 mediante un libro y textos en la prensa de ciencia ficción. Sus primeras publicaciones se presentaron como una explicación de la mente y una propuesta de práctica. Después, parte de su terminología se integró en la [[cienciologia|Cienciología]]. [144, 145]
 
+El artículo de *Astounding Science Fiction* y el libro *Dianetics* tuvieron públicos y circuitos de circulación distintos. Su función en 1950 se estudia como publicación de una propuesta sobre la mente. Westbrook sigue la adopción posterior de conceptos de Hubbard en una institución religiosa. [144, 145, 224]
+
 ## Religión romana y revisión del inventario
 
 ### Fuentes de la religión romana
@@ -585,6 +589,8 @@ Los cultos de la [[romana|religión romana antigua]] se estudian con calendarios
 ### Daniel en el millerismo
 
 El [[millerismo]] aplicó a los periodos proféticos de Daniel el criterio de día por año. Esa lectura sustentó sus cálculos sobre el retorno de Cristo y es un antecedente de debates ulteriores en el [[adventismo]]. [148]
+
+En la ficha ampliada se distinguen Daniel 8:14, la lectura conjunta con Daniel 9 y el uso de 457 a. C. como punto de partida histórico. Los cuadros impresos comunicaron el resultado de esas decisiones exegéticas en las conferencias. [148, 225]
 
 ### Levítico y el cabañismo
 
@@ -935,3 +941,5 @@ El comentario del folio en [[islam/fundamentos/simbologia-y-arte-islamico|Simbol
 221. Berlin-Brandenburgische Akademie der Wissenschaften, *Corpus Coranicum*. Edición y estudio filológico de testimonios y contextos del Corán. ([fuente](https://corpuscoranicum.de/en)).
 222. The Metropolitan Museum of Art, *Folio from the Blue Qur’an*, n.º 2004.88. ([fuente](https://www.metmuseum.org/art/collection/search/454662)).
 223. The Metropolitan Museum of Art, *Calligraphy in Islamic Art*. Escrituras en libros, objetos y arquitectura. ([fuente](https://www.metmuseum.org/essays/calligraphy-in-islamic-art)).
+224. Christopher Benjamin Menadue, *Hubbard Bubble, Dianetics Trouble*. Representación en revistas de ciencia ficción. ([fuente](https://journals.sagepub.com/doi/10.1177/2158244018807572)).
+225. David L. Rowe, *God’s Strange Work*. Biografía y lectura de la profecía en William Miller. ([fuente](https://www.eerdmans.com/9780802803801/gods-strange-work/)).

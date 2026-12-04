@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="420" viewBox="0 0 880 420" role="img" aria-labelledby="titulo descripcion">
+  <title id="titulo">Respuestas tras octubre de 1844</title>
+  <desc id="descripcion">SALIDA. Abandono de la campaña. Retirada total o vuelta a otras redes. REORGANIZACIÓN. Conferencia de Albany. Cooperación de parte de los dirigentes. RELECTURA. Interpretación del santuario. Otra explicación del significado de 1844. CONTINUIDAD. Otras trayectorias adventistas. Grupos y denominaciones posteriores</desc>
+  <style>
+    text { font-family: system-ui, sans-serif; fill: #f3efe2; }
+    .title { font-size: 32px; font-weight: 650; }
+    .sub { fill: #c1c9c0; font-size: 18px; }
+    .label { font-size: 22px; font-weight: 650; }
+    .note { fill: #c1c9c0; font-size: 17px; }
+    .date { fill: #f4cb82; font-size: 15px; font-weight: 700; }
+  </style>
+  <rect width="880" height="420" fill="#162621"/>
+  <text x="40" y="52" class="title">Respuestas tras octubre de 1844</text>
+  <text x="40" y="85" class="sub">Líneas documentadas, con cambios de posición individuales</text>
+  <g transform="translate(40 116)">
+    <path d="M0 0h800" stroke="#688578"/>
+    <text x="0" y="28" class="date">SALIDA</text>
+    <text x="200" y="29" class="label">Abandono de la campaña</text>
+    <text x="200" y="54" class="note">Retirada total o vuelta a otras redes</text>
+  </g>
+  <g transform="translate(40 185)">
+    <path d="M0 0h800" stroke="#688578"/>
+    <text x="0" y="28" class="date">REORGANIZACIÓN</text>
+    <text x="200" y="29" class="label">Conferencia de Albany</text>
+    <text x="200" y="54" class="note">Cooperación de parte de los dirigentes</text>
+  </g>
+  <g transform="translate(40 254)">
+    <path d="M0 0h800" stroke="#688578"/>
+    <text x="0" y="28" class="date">RELECTURA</text>
+    <text x="200" y="29" class="label">Interpretación del santuario</text>
+    <text x="200" y="54" class="note">Otra explicación del significado de 1844</text>
+  </g>
+  <g transform="translate(40 323)">
+    <path d="M0 0h800" stroke="#688578"/>
+    <text x="0" y="28" class="date">CONTINUIDAD</text>
+    <text x="200" y="29" class="label">Otras trayectorias adventistas</text>
+    <text x="200" y="54" class="note">Grupos y denominaciones posteriores</text>
+  </g>
+</svg>

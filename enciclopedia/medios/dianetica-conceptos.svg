@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="420" viewBox="0 0 880 420" role="img" aria-labelledby="titulo descripcion">
+  <title id="titulo">Vocabulario del sistema de Hubbard</title>
+  <desc id="descripcion">MODELO. Mente reactiva. Sistema de registro postulado en el libro. HIPÓTESIS. Engrama. Huella dolorosa supuesta por Hubbard. PRÁCTICA. Auditación. Entrevista guiada por un auditor. META. Claro. Estado ideal descrito por el sistema</desc>
+  <style>
+    text { font-family: system-ui, sans-serif; fill: #f3efe2; }
+    .title { font-size: 32px; font-weight: 650; }
+    .sub { fill: #c1c9c0; font-size: 18px; }
+    .label { font-size: 22px; font-weight: 650; }
+    .note { fill: #c1c9c0; font-size: 17px; }
+    .date { fill: #f4cb82; font-size: 15px; font-weight: 700; }
+  </style>
+  <rect width="880" height="420" fill="#162621"/>
+  <text x="40" y="52" class="title">Vocabulario del sistema de Hubbard</text>
+  <text x="40" y="85" class="sub">Categorías históricas de la dianética sin validación clínica</text>
+  <g transform="translate(40 116)">
+    <path d="M0 0h800" stroke="#688578"/>
+    <text x="0" y="28" class="date">MODELO</text>
+    <text x="200" y="29" class="label">Mente reactiva</text>
+    <text x="200" y="54" class="note">Sistema de registro postulado en el libro</text>
+  </g>
+  <g transform="translate(40 185)">
+    <path d="M0 0h800" stroke="#688578"/>
+    <text x="0" y="28" class="date">HIPÓTESIS</text>
+    <text x="200" y="29" class="label">Engrama</text>
+    <text x="200" y="54" class="note">Huella dolorosa supuesta por Hubbard</text>
+  </g>
+  <g transform="translate(40 254)">
+    <path d="M0 0h800" stroke="#688578"/>
+    <text x="0" y="28" class="date">PRÁCTICA</text>
+    <text x="200" y="29" class="label">Auditación</text>
+    <text x="200" y="54" class="note">Entrevista guiada por un auditor</text>
+  </g>
+  <g transform="translate(40 323)">
+    <path d="M0 0h800" stroke="#688578"/>
+    <text x="0" y="28" class="date">META</text>
+    <text x="200" y="29" class="label">Claro</text>
+    <text x="200" y="54" class="note">Estado ideal descrito por el sistema</text>
+  </g>
+</svg>

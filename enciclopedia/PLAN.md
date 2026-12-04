@@ -183,12 +183,12 @@ Estado editorial: fase cerrada, 13 de 13 artículos publicados. La visión de co
 - [x] 9.3 · [Cristianismo y esclavitud](es/religiones/cristianismo/expansion-mundial/cristianismo-y-esclavitud.md)
 - [x] 9.3 · [El abolicionismo cristiano](es/religiones/cristianismo/expansion-mundial/abolicionismo-cristiano.md)
 
-- [x] 9.4 · Misiones jesuitas en Asia
-- [x] 9.4 · Cristianismo en China, Japón y Corea
-- [x] 9.5 · Misiones y colonialismo en África
-- [x] 9.5 · Misiones protestantes del siglo XIX
-- [x] 9.6 · El cristianismo africano contemporáneo
-- [x] 9.6 · El sur global y el futuro del cristianismo
+- [x] 9.4 · [Misiones jesuitas en Asia](es/religiones/cristianismo/expansion-mundial/misiones-jesuitas-en-asia.md)
+- [x] 9.4 · [Cristianismo en China, Japón y Corea](es/religiones/cristianismo/expansion-mundial/cristianismo-en-china-japon-y-corea.md)
+- [x] 9.5 · [Misiones y colonialismo en África](es/religiones/cristianismo/expansion-mundial/misiones-y-colonialismo-en-africa.md)
+- [x] 9.5 · [Misiones protestantes del siglo XIX](es/religiones/cristianismo/expansion-mundial/misiones-protestantes-del-siglo-xix.md)
+- [x] 9.6 · [El cristianismo africano contemporáneo](es/religiones/cristianismo/expansion-mundial/cristianismo-africano-contemporaneo.md)
+- [x] 9.6 · [El sur global y el futuro del cristianismo](es/religiones/cristianismo/expansion-mundial/sur-global-y-futuro-del-cristianismo.md)
 
 ## Fase E10 · Cristianismo · Edad contemporánea
 
@@ -323,7 +323,7 @@ Estado editorial. Completos 12 de 12 artículos en las entregas 11.0–11.6. La 
 
 ## Fase E17 · Cristianismo · tradiciones (4/9)
 
-**Estado.** Publicadas las doce fichas de E17. La versión 1.7.56 incorporó las entregas 17.1–17.4 y la 1.7.57 las entregas 17.5–17.7. Queda la ampliación al objetivo editorial de 10.000 palabras por ficha.
+**Estado.** Publicadas las doce fichas de E17. La versión 1.7.56 incorporó las entregas 17.1–17.4 y la 1.7.57 las entregas 17.5–17.7. La versión 1.8.20 completa el anexo de Dianética. Queda la ampliación al objetivo editorial de 10.000 palabras de las fichas anteriores.
 
 - [x] 17.1 · [Husitas](es/religiones/husitas.md). 6.335 palabras de cuerpo y 3 figuras.
 - [x] 17.1 · [Hermanos moravos](es/religiones/moravos.md). 5.038 palabras de cuerpo y 3 figuras.
@@ -337,18 +337,18 @@ Estado editorial. Completos 12 de 12 artículos en las entregas 11.0–11.6. La 
 - [x] 17.6 · [Nueva Iglesia o swedenborgianismo](es/religiones/swedenborg.md). 5.081 palabras de cuerpo y 3 figuras.
 - [x] 17.6 · [Nuevo Pensamiento](es/religiones/nuevo-pensamiento.md). 5.074 palabras de cuerpo y 4 figuras.
 - [x] 17.7 · [Cienciología](es/religiones/cienciologia.md). 5.145 palabras de cuerpo y 3 figuras.
-- [ ] Anexo de 17.7. [Dianética](es/religiones/dianetica.md). Ficha documental publicada con 795 palabras de cuerpo. Pendiente de ampliación editorial.
+- [x] 17.7 · [Dianética](es/religiones/dianetica.md), anexo incorporado al atlas. 10.067 palabras de cuerpo y 6 figuras.
 
 ## Fase E18 · Cristianismo · tradiciones (5/9)
 
-**Estado.** Fase E18 completa con sus doce fichas. La última versión de E18 es 1.7.63. Desde E18, cada ficha principal incluye al menos 10.000 palabras de cuerpo y seis figuras.
+**Estado.** Fase E18 completa. Las doce fichas originales se publicaron hasta la versión 1.7.63 y la 1.8.20 completa el anexo de Millerismo. Cada ficha principal incluye al menos 10.000 palabras de cuerpo y seis figuras.
 
 - [x] 18.1 · [Puritanismo](es/religiones/puritanismo.md). 10.017 palabras de cuerpo y 6 figuras.
 - [x] 18.1 · [Congregacionalismo](es/religiones/congregacionalismo.md). 10.001 palabras de cuerpo y 6 figuras.
 - [x] 18.2 · [Iglesias bautistas](es/religiones/bautistas.md). 10.065 palabras de cuerpo y 6 figuras.
 - [x] 18.2 · [Cuáqueros](es/religiones/cuaqueros.md). 10.026 palabras de cuerpo y 6 figuras.
 - [x] 18.3 · [Adventismo](es/religiones/adventismo.md). 10.115 palabras de cuerpo y 6 figuras.
-  - [ ] [Millerismo](es/religiones/millerismo.md), antecedente ya incorporado al atlas y con ficha en desarrollo.
+  - [x] [Millerismo](es/religiones/millerismo.md), antecedente del adventismo. 10.026 palabras de cuerpo y 6 figuras.
 - [x] 18.3 · [Testigos de Jehová](es/religiones/testigos.md). 10.136 palabras de cuerpo y 6 figuras.
 - [x] 18.4 · [Kitawala](es/religiones/kitawala.md). 10.093 palabras de cuerpo y 6 figuras.
 - [x] 18.4 · [Kimbanguismo](es/religiones/kimbangu.md). 10.027 palabras de cuerpo y 6 figuras.

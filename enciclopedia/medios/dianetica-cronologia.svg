@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="420" viewBox="0 0 880 420" role="img" aria-labelledby="titulo descripcion">
+  <title id="titulo">De Dianética a Cienciología</title>
+  <desc id="descripcion">1950. Difusión pública. Artículo, libro y primeros centros. 1951. Centro de Wichita. Reorganización tras la etapa de Elizabeth. 1952. Desarrollo de Scientology. Nuevas enseñanzas y asociaciones. 1953–1954. Primeras iglesias. Registros en Nueva Jersey y California</desc>
+  <style>
+    text { font-family: system-ui, sans-serif; fill: #f3efe2; }
+    .title { font-size: 32px; font-weight: 650; }
+    .sub { fill: #c1c9c0; font-size: 18px; }
+    .label { font-size: 22px; font-weight: 650; }
+    .note { fill: #c1c9c0; font-size: 17px; }
+    .date { fill: #f4cb82; font-size: 15px; font-weight: 700; }
+  </style>
+  <rect width="880" height="420" fill="#162621"/>
+  <text x="40" y="52" class="title">De Dianética a Cienciología</text>
+  <text x="40" y="85" class="sub">Hitos de la etapa fundacional en Estados Unidos</text>
+  <g transform="translate(40 116)">
+    <path d="M0 0h800" stroke="#688578"/>
+    <text x="0" y="28" class="date">1950</text>
+    <text x="200" y="29" class="label">Difusión pública</text>
+    <text x="200" y="54" class="note">Artículo, libro y primeros centros</text>
+  </g>
+  <g transform="translate(40 185)">
+    <path d="M0 0h800" stroke="#688578"/>
+    <text x="0" y="28" class="date">1951</text>
+    <text x="200" y="29" class="label">Centro de Wichita</text>
+    <text x="200" y="54" class="note">Reorganización tras la etapa de Elizabeth</text>
+  </g>
+  <g transform="translate(40 254)">
+    <path d="M0 0h800" stroke="#688578"/>
+    <text x="0" y="28" class="date">1952</text>
+    <text x="200" y="29" class="label">Desarrollo de Scientology</text>
+    <text x="200" y="54" class="note">Nuevas enseñanzas y asociaciones</text>
+  </g>
+  <g transform="translate(40 323)">
+    <path d="M0 0h800" stroke="#688578"/>
+    <text x="0" y="28" class="date">1953–1954</text>
+    <text x="200" y="29" class="label">Primeras iglesias</text>
+    <text x="200" y="54" class="note">Registros en Nueva Jersey y California</text>
+  </g>
+</svg>

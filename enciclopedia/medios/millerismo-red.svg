@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="420" viewBox="0 0 880 420" role="img" aria-labelledby="titulo descripcion">
+  <title id="titulo">La red de difusión millerita</title>
+  <desc id="descripcion">ORGANIZACIÓN. Boston y Nueva York. Edición, correspondencia y campañas. PRENSA. Signs of the Times y The Midnight Cry. Noticias, disputas y convocatorias. IMÁGENES. Cuadros proféticos. Figuras y fechas para las conferencias. ENCUENTROS. Predicación y camp meetings. Exposiciones, oración, himnos y debate</desc>
+  <style>
+    text { font-family: system-ui, sans-serif; fill: #f3efe2; }
+    .title { font-size: 32px; font-weight: 650; }
+    .sub { fill: #c1c9c0; font-size: 18px; }
+    .label { font-size: 22px; font-weight: 650; }
+    .note { fill: #c1c9c0; font-size: 17px; }
+    .date { fill: #f4cb82; font-size: 15px; font-weight: 700; }
+  </style>
+  <rect width="880" height="420" fill="#162621"/>
+  <text x="40" y="52" class="title">La red de difusión millerita</text>
+  <text x="40" y="85" class="sub">Impresos y encuentros enlazaban congregaciones distintas</text>
+  <g transform="translate(40 116)">
+    <path d="M0 0h800" stroke="#688578"/>
+    <text x="0" y="28" class="date">ORGANIZACIÓN</text>
+    <text x="200" y="29" class="label">Boston y Nueva York</text>
+    <text x="200" y="54" class="note">Edición, correspondencia y campañas</text>
+  </g>
+  <g transform="translate(40 185)">
+    <path d="M0 0h800" stroke="#688578"/>
+    <text x="0" y="28" class="date">PRENSA</text>
+    <text x="200" y="29" class="label">Signs of the Times y The Midnight Cry</text>
+    <text x="200" y="54" class="note">Noticias, disputas y convocatorias</text>
+  </g>
+  <g transform="translate(40 254)">
+    <path d="M0 0h800" stroke="#688578"/>
+    <text x="0" y="28" class="date">IMÁGENES</text>
+    <text x="200" y="29" class="label">Cuadros proféticos</text>
+    <text x="200" y="54" class="note">Figuras y fechas para las conferencias</text>
+  </g>
+  <g transform="translate(40 323)">
+    <path d="M0 0h800" stroke="#688578"/>
+    <text x="0" y="28" class="date">ENCUENTROS</text>
+    <text x="200" y="29" class="label">Predicación y camp meetings</text>
+    <text x="200" y="54" class="note">Exposiciones, oración, himnos y debate</text>
+  </g>
+</svg>

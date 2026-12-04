@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 4420
+palabras: 4500
 fuentes:
   - "https://github.com/AlejandroPico/Relitree/blob/main/agentes.md"
   - "https://plato.stanford.edu/entries/concept-religion/"
@@ -249,6 +249,7 @@ fuentes:
   - "https://aa.usno.navy.mil/faq/islamic"
   - "https://www.islam.museum/es/exhibits/path-hajj-rites/"
   - "https://www.metmuseum.org/art/collection/search/449537"
+  - "https://pubmed.ncbi.nlm.nih.gov/31896692/"
 ---
 
 # Glosario general
@@ -675,6 +676,8 @@ En el conflicto del [[jansenismo|jansenismo]], distinción entre condenar una pr
 
 Sistema de ideas y prácticas de L. Ron Hubbard difundido a partir de 1950. La ficha de [[dianetica|Dianética]] identifica su vocabulario y los grupos iniciales. De ese proyecto se desarrolló la [[cienciologia|Cienciología]]. [136, 137]
 
+**Auditación.** Entrevista guiada de la dianética y de desarrollos posteriores en Cienciología. **Engrama dianético.** Huella dolorosa supuesta por el sistema de Hubbard. En neurociencia, «engrama» designa un concepto distinto, estudiado con métodos experimentales de investigación de la memoria. [226, 227]
+
 ## Religión romana y revisión del inventario
 
 ### Paganismo romano
@@ -694,6 +697,8 @@ Denominación aplicada a iglesias sabatarias chilenas que celebran la Fiesta de 
 ### Millerismo
 
 Avivamiento norteamericano de predicación sobre la segunda venida de Cristo surgido en torno a William Miller. De su reorganización después de 1844 surgieron varias ramas del [[adventismo]]. Véase [[millerismo|Millerismo]]. [144]
+
+**Principio de día por año.** Regla aplicada por intérpretes historicistas a periodos proféticos concretos para leer sus días como años. **Gran Chasco.** Nombre historiográfico de la desilusión posterior al 22 de octubre de 1844 entre quienes esperaban entonces el retorno de Cristo. [228]
 
 ## E22.1–22.3 · Iglesias católicas independientes y corrientes contemporáneas
 
@@ -1051,3 +1056,6 @@ Masortí designa una red vinculada al [[judaismo-conservador|judaísmo conservad
 223. U.S. Naval Observatory, *The Islamic Calendar*. El creciente y el inicio de los meses. ([fuente](https://aa.usno.navy.mil/faq/islamic)).
 224. Islam Museum, *Los ritos del hach*. Secuencia, estaciones y vocabulario. ([fuente](https://www.islam.museum/es/exhibits/path-hajj-rites/)).
 225. The Metropolitan Museum of Art, *Mihrab (Prayer Niche)*, n.º 39.20. ([fuente](https://www.metmuseum.org/art/collection/search/449537)).
+226. Donald A. Westbrook, *Before the Religion*. Vocabulario y desarrollo institucional de la dianética. ([fuente](https://academic.oup.com/book/6885/chapter-abstract/151101978)).
+227. Sheena A. Josselyn y Susumu Tonegawa, *Memory engrams*. Uso neurocientífico de engrama. ([fuente](https://pubmed.ncbi.nlm.nih.gov/31896692/)).
+228. Michael W. Campbell, *Millerite Movement*, ESDA. Método cronológico y recepción de la predicción de 1844. ([fuente](https://encyclopedia.adventist.org/article?id=C9SQ)).

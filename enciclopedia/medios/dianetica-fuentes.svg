@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="420" viewBox="0 0 880 420" role="img" aria-labelledby="titulo descripcion">
+  <title id="titulo">Qué permite estudiar cada fuente</title>
+  <desc id="descripcion">TEXTOS. Libro y revista. Qué afirmaba Hubbard y cómo lo difundió. ARCHIVO. Foto del seminario. Lugar y contexto de una actividad pública. TESTIMONIOS. Cartas y memorias. Experiencias y desacuerdos de participantes. ESTUDIOS. Crítica y experimentos. Evaluación de afirmaciones comprobables</desc>
+  <style>
+    text { font-family: system-ui, sans-serif; fill: #f3efe2; }
+    .title { font-size: 32px; font-weight: 650; }
+    .sub { fill: #c1c9c0; font-size: 18px; }
+    .label { font-size: 22px; font-weight: 650; }
+    .note { fill: #c1c9c0; font-size: 17px; }
+    .date { fill: #f4cb82; font-size: 15px; font-weight: 700; }
+  </style>
+  <rect width="880" height="420" fill="#162621"/>
+  <text x="40" y="52" class="title">Qué permite estudiar cada fuente</text>
+  <text x="40" y="85" class="sub">Cuatro clases de evidencia de la recepción</text>
+  <g transform="translate(40 116)">
+    <path d="M0 0h800" stroke="#688578"/>
+    <text x="0" y="28" class="date">TEXTOS</text>
+    <text x="200" y="29" class="label">Libro y revista</text>
+    <text x="200" y="54" class="note">Qué afirmaba Hubbard y cómo lo difundió</text>
+  </g>
+  <g transform="translate(40 185)">
+    <path d="M0 0h800" stroke="#688578"/>
+    <text x="0" y="28" class="date">ARCHIVO</text>
+    <text x="200" y="29" class="label">Foto del seminario</text>
+    <text x="200" y="54" class="note">Lugar y contexto de una actividad pública</text>
+  </g>
+  <g transform="translate(40 254)">
+    <path d="M0 0h800" stroke="#688578"/>
+    <text x="0" y="28" class="date">TESTIMONIOS</text>
+    <text x="200" y="29" class="label">Cartas y memorias</text>
+    <text x="200" y="54" class="note">Experiencias y desacuerdos de participantes</text>
+  </g>
+  <g transform="translate(40 323)">
+    <path d="M0 0h800" stroke="#688578"/>
+    <text x="0" y="28" class="date">ESTUDIOS</text>
+    <text x="200" y="29" class="label">Crítica y experimentos</text>
+    <text x="200" y="54" class="note">Evaluación de afirmaciones comprobables</text>
+  </g>
+</svg>

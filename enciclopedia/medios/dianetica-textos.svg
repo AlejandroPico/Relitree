@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="420" viewBox="0 0 880 420" role="img" aria-labelledby="titulo descripcion">
+  <title id="titulo">Textos y públicos de la primera Dianética</title>
+  <desc id="descripcion">PREPARACIÓN. Manuscrito. Circulación para lectura y comentario. MAYO DE 1950. Artículo en Astounding. Difusión entre lectores de ciencia ficción. 1950. Libro de Hubbard. Exposición amplia para el mercado editorial. DESDE 1950. Folletos y cursos. Convocatoria, instrucción y acreditación</desc>
+  <style>
+    text { font-family: system-ui, sans-serif; fill: #f3efe2; }
+    .title { font-size: 32px; font-weight: 650; }
+    .sub { fill: #c1c9c0; font-size: 18px; }
+    .label { font-size: 22px; font-weight: 650; }
+    .note { fill: #c1c9c0; font-size: 17px; }
+    .date { fill: #f4cb82; font-size: 15px; font-weight: 700; }
+  </style>
+  <rect width="880" height="420" fill="#162621"/>
+  <text x="40" y="52" class="title">Textos y públicos de la primera Dianética</text>
+  <text x="40" y="85" class="sub">Las publicaciones cumplían funciones distintas</text>
+  <g transform="translate(40 116)">
+    <path d="M0 0h800" stroke="#688578"/>
+    <text x="0" y="28" class="date">PREPARACIÓN</text>
+    <text x="200" y="29" class="label">Manuscrito</text>
+    <text x="200" y="54" class="note">Circulación para lectura y comentario</text>
+  </g>
+  <g transform="translate(40 185)">
+    <path d="M0 0h800" stroke="#688578"/>
+    <text x="0" y="28" class="date">MAYO DE 1950</text>
+    <text x="200" y="29" class="label">Artículo en Astounding</text>
+    <text x="200" y="54" class="note">Difusión entre lectores de ciencia ficción</text>
+  </g>
+  <g transform="translate(40 254)">
+    <path d="M0 0h800" stroke="#688578"/>
+    <text x="0" y="28" class="date">1950</text>
+    <text x="200" y="29" class="label">Libro de Hubbard</text>
+    <text x="200" y="54" class="note">Exposición amplia para el mercado editorial</text>
+  </g>
+  <g transform="translate(40 323)">
+    <path d="M0 0h800" stroke="#688578"/>
+    <text x="0" y="28" class="date">DESDE 1950</text>
+    <text x="200" y="29" class="label">Folletos y cursos</text>
+    <text x="200" y="54" class="note">Convocatoria, instrucción y acreditación</text>
+  </g>
+</svg>

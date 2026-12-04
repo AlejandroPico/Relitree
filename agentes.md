@@ -174,6 +174,8 @@ En la versión 1.8.8 se completó 26.6. La fase E26 queda completa. Continúa la
 
 En la versión 1.8.9 se publicó **El islam por épocas**, artículo general de Islam. La versión 1.8.15 incorpora **La vida de Mahoma (I): La Meca** y **La vida de Mahoma (II): Medina** en Fundamentos del islam. La versión 1.8.16 incorpora **El Corán** y **Hadiz y sunna** en la misma categoría. La versión 1.8.17 añade **Los cinco pilares**, **Sharía y escuelas jurídicas** y **Teología islámica (kalam)**. La versión 1.8.18 incorpora **Profetas del Corán** y **Ángeles, yinn y escatología**. La versión 1.8.19 cierra E27 con **Calendario, festividades y peregrinación** y **Simbología y arte islámico**. La siguiente entrega es **Abu Bakr**, primer estudio de E28, **Islam · Califas y conquistas**.
 
+La versión 1.8.20 completa los anexos **Dianética** (17.7) y **Millerismo** (18.3). El recorrido continúa en E28 con Abu Bakr.
+
 ## Mantenimiento acumulativo de E01
 
 **Aplicación obligatoria en la misma entrega.** Quien añada una tradición a la enciclopedia o revise de manera sustancial una tradición existente, aunque el cambio se haga en un subartículo, debe revisar los seis temas comparativos de E01. Se considera sustancial un cambio que aporta información nueva, corrige una interpretación o sustituye un dato o una fuente relevante. Aplicar también el procedimiento al corregir, renombrar, fusionar o retirar una tradición si ello afecta a sus referencias en E01. Los ajustes de ortografía o presentación se benefician de una corrección directa cuando también afectan a una entrada comparativa.

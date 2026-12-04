@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="420" viewBox="0 0 880 420" role="img" aria-labelledby="titulo descripcion">
+  <title id="titulo">Cronología de la campaña millerita</title>
+  <desc id="descripcion">1831. Predicación de William Miller. Comienzo convencional de la campaña. 1839–1840. Colaboración de Joshua V. Himes. Prensa y reuniones generales. OCTUBRE 1844. Día anunciado. Expectativa centrada en el 22 de octubre. ABRIL 1845. Conferencia de Albany. Reorganización de parte del movimiento</desc>
+  <style>
+    text { font-family: system-ui, sans-serif; fill: #f3efe2; }
+    .title { font-size: 32px; font-weight: 650; }
+    .sub { fill: #c1c9c0; font-size: 18px; }
+    .label { font-size: 22px; font-weight: 650; }
+    .note { fill: #c1c9c0; font-size: 17px; }
+    .date { fill: #f4cb82; font-size: 15px; font-weight: 700; }
+  </style>
+  <rect width="880" height="420" fill="#162621"/>
+  <text x="40" y="52" class="title">Cronología de la campaña millerita</text>
+  <text x="40" y="85" class="sub">De la predicación pública a la reorganización de Albany</text>
+  <g transform="translate(40 116)">
+    <path d="M0 0h800" stroke="#688578"/>
+    <text x="0" y="28" class="date">1831</text>
+    <text x="200" y="29" class="label">Predicación de William Miller</text>
+    <text x="200" y="54" class="note">Comienzo convencional de la campaña</text>
+  </g>
+  <g transform="translate(40 185)">
+    <path d="M0 0h800" stroke="#688578"/>
+    <text x="0" y="28" class="date">1839–1840</text>
+    <text x="200" y="29" class="label">Colaboración de Joshua V. Himes</text>
+    <text x="200" y="54" class="note">Prensa y reuniones generales</text>
+  </g>
+  <g transform="translate(40 254)">
+    <path d="M0 0h800" stroke="#688578"/>
+    <text x="0" y="28" class="date">OCTUBRE 1844</text>
+    <text x="200" y="29" class="label">Día anunciado</text>
+    <text x="200" y="54" class="note">Expectativa centrada en el 22 de octubre</text>
+  </g>
+  <g transform="translate(40 323)">
+    <path d="M0 0h800" stroke="#688578"/>
+    <text x="0" y="28" class="date">ABRIL 1845</text>
+    <text x="200" y="29" class="label">Conferencia de Albany</text>
+    <text x="200" y="54" class="note">Reorganización de parte del movimiento</text>
+  </g>
+</svg>

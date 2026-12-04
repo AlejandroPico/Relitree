@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 4227
+palabras: 4298
 fuentes:
   - "https://resources.metmuseum.org/resources/metpublications/pdf/The_Art_of_South_and_Southeast_Asia_A_Resource_for_Educators.pdf"
   - "https://github.com/AlejandroPico/Relitree/blob/main/agentes.md"
@@ -210,6 +210,9 @@ fuentes:
   - "https://www.metmuseum.org/learn/educators/curriculum-resources/~/media/Files/Learn/For%20Educators/Publications%20for%20Educators/Islamic%20Teacher%20Resource/Unit1.pdf"
   - "https://www.metmuseum.org/art/collection/search/449537"
   - "https://www.metmuseum.org/es/essays/geometric-patterns-in-islamic-art"
+  - "https://encyclopedia.adventist.org/article?id=C9SQ"
+  - "https://commons.wikimedia.org/wiki/File:A_Chronological_Chart_of_the_Visions_of_Daniel_and_John.jpg"
+  - "https://www.scientology.org/what-is-dianetics/basic-principles-of-scientology/dianetics-understanding-the-mind.html"
 ---
 
 # Simbología religiosa comparada
@@ -626,6 +629,12 @@ El monte Garizim es lugar elegido y centro de culto del [[samaritanismo|Samarita
 
 La moneda de Tiro documenta la clava asociada a Melqart, motivo editorial con que el atlas identifica a la [[fenicia|religión fenicia]]. En la [[punica|religión púnica]], las estelas de Cartago documentan variantes del signo de Tanit. [189, 190, 191, 192]
 
+## La lámina millerita y el emblema de Dianética
+
+En el [[millerismo]], los cuadros proféticos combinaron figuras de Daniel y Apocalipsis con fechas para orientar la lectura pública. La lámina publicada por Joshua Vaughan Himes constituye un documento pedagógico de la campaña. [196, 197]
+
+El emblema moderno de [[dianetica|Dianética]] usa una delta con franjas verdes y amarillas. La Iglesia de Cienciología las explica como alusiones al crecimiento y a la vida. El signo identifica materiales del programa en su uso institucional documentado. [198]
+
 ## Caligrafía y dirección de la oración en el islam
 
 La decoración de un mihrab pone la escritura al servicio de un espacio orientado hacia La Meca. El ejemplar de Isfahán de 1354–1355 que ilustra la ficha general del [[islam|islam]] conserva inscripciones y un mosaico de piezas cerámicas. Su función difiere de la de los símbolos que identifican a Estados o instituciones. [193, 194]
@@ -842,3 +851,6 @@ La decoración de un mihrab pone la escritura al servicio de un espacio orientad
 193. The Metropolitan Museum of Art, *Islam and Religious Art*. Contextos de recitación, mezquita y peregrinación. ([fuente](https://www.metmuseum.org/learn/educators/curriculum-resources/~/media/Files/Learn/For%20Educators/Publications%20for%20Educators/Islamic%20Teacher%20Resource/Unit1.pdf)).
 194. The Metropolitan Museum of Art, *Mihrab (Prayer Niche)*, n.º 39.20. ([fuente](https://www.metmuseum.org/art/collection/search/449537)).
 195. The Metropolitan Museum of Art, *Geometric Patterns in Islamic Art*. Repetición y geometría ornamental. ([fuente](https://www.metmuseum.org/es/essays/geometric-patterns-in-islamic-art)).
+196. Michael W. Campbell, *Millerite Movement*, ESDA. Historia del uso de los cuadros. ([fuente](https://encyclopedia.adventist.org/article?id=C9SQ)).
+197. *A Chronological Chart of the Visions of Daniel and John*. Procedencia de la lámina del siglo XIX. ([fuente](https://commons.wikimedia.org/wiki/File:A_Chronological_Chart_of_the_Visions_of_Daniel_and_John.jpg)).
+198. Iglesia de Cienciología, *Dianetics: Understanding the Mind*. Descripción institucional del símbolo. ([fuente](https://www.scientology.org/what-is-dianetics/basic-principles-of-scientology/dianetics-understanding-the-mind.html)).

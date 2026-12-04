@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="420" viewBox="0 0 880 420" role="img" aria-labelledby="titulo descripcion">
+  <title id="titulo">Pasos del cálculo de Miller</title>
+  <desc id="descripcion">TEXTO. Daniel 8:14. Periodo y purificación del santuario. REGLA. Día por año. Interpretación del periodo como años. INICIO. 457 a. C.. Fecha persa adoptada en el esquema. RESULTADO. Alrededor de 1843. Expectativa antes del cálculo de Snow</desc>
+  <style>
+    text { font-family: system-ui, sans-serif; fill: #f3efe2; }
+    .title { font-size: 32px; font-weight: 650; }
+    .sub { fill: #c1c9c0; font-size: 18px; }
+    .label { font-size: 22px; font-weight: 650; }
+    .note { fill: #c1c9c0; font-size: 17px; }
+    .date { fill: #f4cb82; font-size: 15px; font-weight: 700; }
+  </style>
+  <rect width="880" height="420" fill="#162621"/>
+  <text x="40" y="52" class="title">Pasos del cálculo de Miller</text>
+  <text x="40" y="85" class="sub">Reconstrucción de una interpretación historicista</text>
+  <g transform="translate(40 116)">
+    <path d="M0 0h800" stroke="#688578"/>
+    <text x="0" y="28" class="date">TEXTO</text>
+    <text x="200" y="29" class="label">Daniel 8:14</text>
+    <text x="200" y="54" class="note">Periodo y purificación del santuario</text>
+  </g>
+  <g transform="translate(40 185)">
+    <path d="M0 0h800" stroke="#688578"/>
+    <text x="0" y="28" class="date">REGLA</text>
+    <text x="200" y="29" class="label">Día por año</text>
+    <text x="200" y="54" class="note">Interpretación del periodo como años</text>
+  </g>
+  <g transform="translate(40 254)">
+    <path d="M0 0h800" stroke="#688578"/>
+    <text x="0" y="28" class="date">INICIO</text>
+    <text x="200" y="29" class="label">457 a. C.</text>
+    <text x="200" y="54" class="note">Fecha persa adoptada en el esquema</text>
+  </g>
+  <g transform="translate(40 323)">
+    <path d="M0 0h800" stroke="#688578"/>
+    <text x="0" y="28" class="date">RESULTADO</text>
+    <text x="200" y="29" class="label">Alrededor de 1843</text>
+    <text x="200" y="54" class="note">Expectativa antes del cálculo de Snow</text>
+  </g>
+</svg>

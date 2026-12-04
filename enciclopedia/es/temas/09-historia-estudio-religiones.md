@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 4242
+palabras: 4326
 fuentes:
   - "https://www.press.jhu.edu/books/title/1644/genealogies-religion"
   - "https://plato.stanford.edu/entries/concept-religion/"
@@ -275,6 +275,10 @@ fuentes:
   - "https://www.cambridge.org/core/books/new-cambridge-history-of-islam/F5168228014274EAA4D7DCDB25627720"
   - "https://doi.org/10.4159/9780674056268"
   - "https://www.gov.uk/government/news/hajj-journey-to-the-heart-of-islam"
+  - "https://journals.sagepub.com/doi/10.1177/2158244018807572"
+  - "https://www.apa.org/about/policy/chapter-11"
+  - "https://adventistdigitallibrary.org/adl-1102/midnight-cry"
+  - "https://www.eerdmans.com/9780802803801/gods-strange-work/"
 ---
 
 # Historia del estudio de las religiones
@@ -598,6 +602,12 @@ Para estudiar el [[jansenismo|jansenismo]] conviene cotejar el Augustinus, las c
 ### Dianética antes de las primeras iglesias
 
 El seminario de [[dianetica|dianética]] fotografiado en Los Ángeles en 1950 documenta una actividad pública anterior a las primeras iglesias de [[cienciologia|Cienciología]]. La prensa, la historia de las asociaciones y los registros de incorporación permiten distinguir las dos etapas. [160, 161, 162]
+
+Menadue estudió la recepción en revistas de ciencia ficción, y la resolución de la American Psychological Association de 1950 documenta las objeciones sobre la evidencia empírica. Ambos registros responden a preguntas distintas, sobre circulación cultural y evaluación de hipótesis. [254, 255]
+
+## Prensa y memoria del Gran Chasco
+
+El estudio de [[millerismo|Millerismo]] coteja impresos anteriores a octubre de 1844, cartas de las semanas posteriores y testimonios escritos por las tradiciones adventistas que se reorganizaron después. El archivo de *The Midnight Cry* permite situar una afirmación por fecha, cabecera y relación con otros números. [256, 257]
 
 ## Religión romana y revisión del inventario
 
@@ -991,3 +1001,7 @@ La exposición del British Museum sobre el hach (2012) reunió objetos de carava
 251. Chase F. Robinson (ed.), *The New Cambridge History of Islam*, vol. 1, *The Formation of the Islamic World, Sixth to Eleventh Centuries*. Cambridge University Press. ([fuente](https://www.cambridge.org/core/books/new-cambridge-history-of-islam/F5168228014274EAA4D7DCDB25627720)).
 252. Fred M. Donner, *Muhammad and the Believers: At the Origins of Islam*. Harvard University Press, 2010. ([fuente](https://doi.org/10.4159/9780674056268)).
 253. British Museum, *Hajj: Journey to the Heart of Islam*. Exposición sobre la peregrinación a La Meca. ([fuente](https://www.gov.uk/government/news/hajj-journey-to-the-heart-of-islam)).
+254. Christopher Benjamin Menadue, *Hubbard Bubble, Dianetics Trouble*. Recepción de Dianética en un corpus de revistas. ([fuente](https://journals.sagepub.com/doi/10.1177/2158244018807572)).
+255. American Psychological Association, resolución de 1950. Exigencias de verificación empírica. ([fuente](https://www.apa.org/about/policy/chapter-11)).
+256. Adventist Digital Library, *The Midnight Cry*. Números conservados y procedencia. ([fuente](https://adventistdigitallibrary.org/adl-1102/midnight-cry)).
+257. David L. Rowe, *God’s Strange Work*. Trayectoria biográfica de Miller y contexto del movimiento. ([fuente](https://www.eerdmans.com/9780802803801/gods-strange-work/)).
