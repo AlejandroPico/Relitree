@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="420" viewBox="0 0 880 420" role="img" aria-labelledby="title description">
+<title id="title">Asociaciones, partidos y gobiernos</title>
+<desc id="description">1928. La Hermandad Musulmana en Egipto. Hasan al-Banna funda la organización en Ismailía. 1941. Jamaat-e-Islami. Mawdudi funda la organización en la India británica. 1979. Revolución y república en Irán. Se establece una nueva arquitectura constitucional. 2011–2014. Proceso constituyente tunecino. Ennahda y otras fuerzas pactan un texto constitucional.</desc>
+<rect width="880" height="420" fill="#121d28"/>
+<g font-family="system-ui, sans-serif">
+<text x="42" y="58" font-size="29" font-weight="650" fill="#f3f5f7">Asociaciones, partidos y gobiernos</text>
+<path d="M43 85H837 M218 105V373" fill="none" stroke="#40586a" stroke-width="2"/>
+<circle cx="218" cy="124" r="5" fill="#84dcca"/>
+<text x="43" y="131" font-size="20" font-weight="650" fill="#84dcca">1928</text>
+<text x="246" y="131" font-size="21" font-weight="650" fill="#f3f5f7">La Hermandad Musulmana en Egipto</text>
+<text x="246" y="156" font-size="17" fill="#cfdae2">Hasan al-Banna funda la organización en Ismailía.</text>
+<circle cx="218" cy="196" r="5" fill="#84dcca"/>
+<text x="43" y="203" font-size="20" font-weight="650" fill="#84dcca">1941</text>
+<text x="246" y="203" font-size="21" font-weight="650" fill="#f3f5f7">Jamaat-e-Islami</text>
+<text x="246" y="228" font-size="17" fill="#cfdae2">Mawdudi funda la organización en la India británica.</text>
+<circle cx="218" cy="268" r="5" fill="#84dcca"/>
+<text x="43" y="275" font-size="20" font-weight="650" fill="#84dcca">1979</text>
+<text x="246" y="275" font-size="21" font-weight="650" fill="#f3f5f7">Revolución y república en Irán</text>
+<text x="246" y="300" font-size="17" fill="#cfdae2">Se establece una nueva arquitectura constitucional.</text>
+<circle cx="218" cy="340" r="5" fill="#84dcca"/>
+<text x="43" y="347" font-size="20" font-weight="650" fill="#84dcca">2011–2014</text>
+<text x="246" y="347" font-size="21" font-weight="650" fill="#f3f5f7">Proceso constituyente tunecino</text>
+<text x="246" y="372" font-size="17" fill="#cfdae2">Ennahda y otras fuerzas pactan un texto constitucional.</text>
+</g>
+</svg>

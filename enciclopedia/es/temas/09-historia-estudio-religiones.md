@@ -1,8 +1,12 @@
 ---
 estado: borrador
 fase: E01
-palabras: 4679
+palabras: 4760
 fuentes:
+  - "https://www.constituteproject.org/constitution/Tunisia_2014"
+  - "https://carnegieendowment.org/middle-east/research/2019/10/ennahdas-uneasy-exit-from-political-islam"
+  - "https://www.cambridge.org/core/journals/politics-and-religion/article/explaining-the-distinction-between-religious-and-political-activism-in-islamism-evidence-from-the-tunisian-case/19549C16D33962B24E5A8C213AA28C14"
+  - "https://www.cambridge.org/core/journals/international-journal-of-middle-east-studies/article/construction-of-salafiyya-reconsidering-salafism-from-the-perspective-of-conceptual-history/042D8C9001E8FF50C713F7B276185860"
   - "https://cup.columbia.edu/book/culture-of-encounters/9780231173629/"
   - "https://www.cambridge.org/core/journals/history-in-africa/article/abs/the-conquest-that-never-was-ghana-and-the-almoravids-1076-i-the-external-arabic-sources/4C43B158FD3D74BE744D8634781A4E0A"
   - "https://www.press.jhu.edu/books/title/1644/genealogies-religion"
@@ -753,6 +757,12 @@ Para [[islam/imperios-guerras-y-epoca-moderna/expansion-del-islam-en-africa|la e
 
 Para el [[islam/imperios-guerras-y-epoca-moderna/el-imperio-mogol|Imperio mogol]], Audrey Truschke estudió las traducciones y los intercambios de conocimiento entre especialistas en sánscrito y escribas de las cortes en lengua persa. Los nombres de los mediadores, las diferencias entre versiones y la circulación de los libros permiten observar cómo se hizo posible esa colaboración. [267]
 
+## Categorías retrospectivas y documentos de gobierno
+
+Al estudiar el [[islam/imperios-guerras-y-epoca-moderna/reformismo-y-salafismo|reformismo y salafismo]], Henri Lauzière examina cuándo salafiyya se consolidó como denominación. Reconstruir los usos de una palabra en un periodo permite identificar qué agrupaciones nacieron de la clasificación retrospectiva de autores y editores. [268]
+
+Para el [[islam/imperios-guerras-y-epoca-moderna/islamismo-politico|islamismo político]], la Constitución tunecina de 2014 y los estudios de la transformación de Ennahda aportan pruebas de naturaleza diferente. El texto aprobado registra una negociación institucional. Las investigaciones de organización y militancia muestran cómo se distribuyeron las tareas religiosas y electorales. [269, 270, 271]
+
 ## Fuentes
 
 - Talal Asad. [Genealogies of Religion](https://www.press.jhu.edu/books/title/1644/genealogies-religion). Johns Hopkins University Press, 1993.
@@ -1041,3 +1051,7 @@ Para el [[islam/imperios-guerras-y-epoca-moderna/el-imperio-mogol|Imperio mogol]
 265. Ata Malik Juvaini, trad. John A. Boyle. [The History of the World-Conqueror. Ficha en la biblioteca del Smithsonian](https://www.si.edu/object/siris_sil_891978).
 266. David Conrad y Humphrey Fisher. [The Conquest That Never Was: Ghana and the Almoravids, 1076. I. The External Arabic Sources](https://www.cambridge.org/core/journals/history-in-africa/article/abs/the-conquest-that-never-was-ghana-and-the-almoravids-1076-i-the-external-arabic-sources/4C43B158FD3D74BE744D8634781A4E0A).
 267. Audrey Truschke. [Culture of Encounters: Sanskrit at the Mughal Court](https://cup.columbia.edu/book/culture-of-encounters/9780231173629/).
+268. Henri Lauzière. [The Construction of Salafiyya](https://www.cambridge.org/core/journals/international-journal-of-middle-east-studies/article/construction-of-salafiyya-reconsidering-salafism-from-the-perspective-of-conceptual-history/042D8C9001E8FF50C713F7B276185860).
+269. Politics and Religion. [Explaining the Distinction between Religious and Political Activism in Islamism: Evidence from the Tunisian Case](https://www.cambridge.org/core/journals/politics-and-religion/article/explaining-the-distinction-between-religious-and-political-activism-in-islamism-evidence-from-the-tunisian-case/19549C16D33962B24E5A8C213AA28C14).
+270. Carnegie Endowment for International Peace. [Ennahda’s Uneasy Exit From Political Islam](https://carnegieendowment.org/middle-east/research/2019/10/ennahdas-uneasy-exit-from-political-islam).
+271. Constitute Project. [Constitución de Túnez de 2014](https://www.constituteproject.org/constitution/Tunisia_2014).

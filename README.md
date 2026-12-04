@@ -1,6 +1,8 @@
 # Relitree
 
-**Versión 1.8.26**
+**Versión 1.8.27**
+
+E29 se completa con [Reformismo y salafismo](enciclopedia/es/religiones/islam/imperios-guerras-y-epoca-moderna/reformismo-y-salafismo.md), [Islamismo político](enciclopedia/es/religiones/islam/imperios-guerras-y-epoca-moderna/islamismo-politico.md), [Grandes maestros sufíes](enciclopedia/es/religiones/islam/imperios-guerras-y-epoca-moderna/grandes-maestros-sufies.md) y [El islam hoy](enciclopedia/es/religiones/islam/imperios-guerras-y-epoca-moderna/el-islam-hoy.md).
 
 E29 alcanza ocho de doce estudios. Se incorporan [El Imperio safávida y el chiismo iraní](enciclopedia/es/religiones/islam/imperios-guerras-y-epoca-moderna/el-imperio-safavida-y-el-chiismo-irani.md), [El Imperio mogol](enciclopedia/es/religiones/islam/imperios-guerras-y-epoca-moderna/el-imperio-mogol.md), [Expansión del islam en África](enciclopedia/es/religiones/islam/imperios-guerras-y-epoca-moderna/expansion-del-islam-en-africa.md) y [Expansión en el Sudeste Asiático](enciclopedia/es/religiones/islam/imperios-guerras-y-epoca-moderna/expansion-en-el-sudeste-asiatico.md).
 

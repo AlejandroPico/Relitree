@@ -1,8 +1,11 @@
 ---
 estado: borrador
 fase: E01
-palabras: 4571
+palabras: 4664
 fuentes:
+  - "https://datos.gob.es/es/catalogo/ea0040811-directorio-de-lugares-de-culto-observatorio-del-pluralismo-religioso-en-espana"
+  - "https://www.pewresearch.org/religion/2026/11/18/methodology-future-of-world-religions/"
+  - "https://www.pewresearch.org/religion/2026/11/18/the-future-of-the-global-muslim-population-2/"
   - "https://www.cambridge.org/core/books/abs/new-cambridge-history-of-islam/early-muslim-expansion-in-southeast-asia-eighth-to-fifteenth-centuries/CEF0A1F80C5A6FA3616B027C2980F78F"
   - "https://www.ohioswallow.com/9780821412978/the-history-of-islam-in-africa/"
   - "https://www.iranicaonline.org/articles/safavids/"
@@ -690,6 +693,12 @@ En el [[islam/imperios-guerras-y-epoca-moderna/el-imperio-safavida-y-el-chiismo-
 
 Estas fuentes permiten localizar instituciones, élites o testimonios fechados. La estimación de población exige series construidas con otras preguntas y fuentes que indiquen qué habitantes cubren y cómo se registró su adscripción.
 
+## Año base y escenario futuro en la demografía del islam
+
+La lectura de [[islam/imperios-guerras-y-epoca-moderna/el-islam-hoy|El islam hoy]] distingue los 2.023 millones de afiliados estimados para el mundo en 2020 de los cerca de 3.600 millones que Pew proyecta para 2070 si se mantienen los supuestos de su modelo publicado en noviembre de 2026. La primera cifra corresponde al año de referencia de la estimación y la segunda a un escenario demográfico. [216, 226, 227]
+
+Un directorio de sedes registra infraestructura de culto. Para estimar población en España u otros países hacen falta fuentes de personas que especifiquen el territorio, el año y el universo observado. [228, 229]
+
 ## Fuentes
 
 - Conrad Hackett y colaboradores. [How the Global Religious Landscape Changed From 2010 to 2020](https://www.pewresearch.org/religion/2025/06/09/how-the-global-religious-landscape-changed-from-2010-to-2020/). Pew Research Center, 2025.
@@ -933,3 +942,7 @@ Estas fuentes permiten localizar instituciones, élites o testimonios fechados. 
 223. Rudi Matthee. [Safavid Dynasty](https://www.iranicaonline.org/articles/safavids/).
 224. Nehemia Levtzion y Randall L. Pouwels, eds.. [The History of Islam in Africa](https://www.ohioswallow.com/9780821412978/the-history-of-islam-in-africa/).
 225. Geoff Wade. [Early Muslim Expansion in South-East Asia, Eighth to Fifteenth Centuries](https://www.cambridge.org/core/books/abs/new-cambridge-history-of-islam/early-muslim-expansion-in-southeast-asia-eighth-to-fifteenth-centuries/CEF0A1F80C5A6FA3616B027C2980F78F).
+226. Pew Research Center. [The Future of the Global Muslim Population, 2020–2070, publicado en noviembre de 2026](https://www.pewresearch.org/religion/2026/11/18/the-future-of-the-global-muslim-population-2/).
+227. Pew Research Center. [Metodología de las proyecciones religiosas hasta 2070](https://www.pewresearch.org/religion/2026/11/18/methodology-future-of-world-religions/).
+228. Pew Research Center. [Metodología de las estimaciones mundiales para 2010 y 2020](https://www.pewresearch.org/religion/2025/06/09/global-religious-change-methodology/).
+229. Observatorio del Pluralismo Religioso en España. [Directorio de lugares de culto](https://datos.gob.es/es/catalogo/ea0040811-directorio-de-lugares-de-culto-observatorio-del-pluralismo-religioso-en-espana).

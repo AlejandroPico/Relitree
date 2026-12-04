@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="420" viewBox="0 0 880 420" role="img" aria-labelledby="title description">
+<title id="title">Qué puede medir cada fuente</title>
+<desc id="description">Censo. Cuántas personas declaran afiliación. Importan el territorio y el universo cubierto. Encuesta. Qué dicen hacer o haber vivido. Importan las preguntas, la muestra y el periodo. Directorio. Dónde hay lugares de culto identificados. Cuenta sedes, de acuerdo con su método. Modelo. Cuánto cambiaría la población. El resultado depende de supuestos demográficos.</desc>
+<rect width="880" height="420" fill="#121d28"/>
+<g font-family="system-ui, sans-serif">
+<text x="42" y="58" font-size="29" font-weight="650" fill="#f3f5f7">Qué puede medir cada fuente</text>
+<path d="M43 85H837 M218 105V373" fill="none" stroke="#40586a" stroke-width="2"/>
+<circle cx="218" cy="124" r="5" fill="#84dcca"/>
+<text x="43" y="131" font-size="20" font-weight="650" fill="#84dcca">Censo</text>
+<text x="246" y="131" font-size="21" font-weight="650" fill="#f3f5f7">Cuántas personas declaran afiliación</text>
+<text x="246" y="156" font-size="17" fill="#cfdae2">Importan el territorio y el universo cubierto.</text>
+<circle cx="218" cy="196" r="5" fill="#84dcca"/>
+<text x="43" y="203" font-size="20" font-weight="650" fill="#84dcca">Encuesta</text>
+<text x="246" y="203" font-size="21" font-weight="650" fill="#f3f5f7">Qué dicen hacer o haber vivido</text>
+<text x="246" y="228" font-size="17" fill="#cfdae2">Importan las preguntas, la muestra y el periodo.</text>
+<circle cx="218" cy="268" r="5" fill="#84dcca"/>
+<text x="43" y="275" font-size="20" font-weight="650" fill="#84dcca">Directorio</text>
+<text x="246" y="275" font-size="21" font-weight="650" fill="#f3f5f7">Dónde hay lugares de culto identificados</text>
+<text x="246" y="300" font-size="17" fill="#cfdae2">Cuenta sedes, de acuerdo con su método.</text>
+<circle cx="218" cy="340" r="5" fill="#84dcca"/>
+<text x="43" y="347" font-size="20" font-weight="650" fill="#84dcca">Modelo</text>
+<text x="246" y="347" font-size="21" font-weight="650" fill="#f3f5f7">Cuánto cambiaría la población</text>
+<text x="246" y="372" font-size="17" fill="#cfdae2">El resultado depende de supuestos demográficos.</text>
+</g>
+</svg>

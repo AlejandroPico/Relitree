@@ -1,8 +1,13 @@
 ---
 estado: borrador
 fase: E01
-palabras: 5022
+palabras: 5104
 fuentes:
+  - "https://nyupress.org/9781479864683/the-principles-of-sufism/"
+  - "https://www.iranicaonline.org/articles/abu-ali-daqqaq-hasan-b/"
+  - "https://www.cambridge.org/core/books/abs/new-cambridge-history-of-islam/sufism/FB9F47BCF1D8AC4A201087A34ADC55FD"
+  - "https://en.unesco.org/silkroad/sites/default/files/knowledge-bank-article/religious_periodicals_published_in_the_straits_settlements.pdf"
+  - "https://www.cambridge.org/core/journals/international-journal-of-middle-east-studies/article/construction-of-salafiyya-reconsidering-salafism-from-the-perspective-of-conceptual-history/042D8C9001E8FF50C713F7B276185860"
   - "https://www.bu.edu/africa/forstudents/alp/lang-teaching-resources/african-ajami-library-aal/"
   - "https://www.unesco.org/es/memory-world/batu-bersurat-terengganu-inscribed-stone-terengganu"
   - "https://cup.columbia.edu/book/culture-of-encounters/9780231173629/"
@@ -727,6 +732,12 @@ El taller cortesano de Akbar reunió a intérpretes de sánscrito y autores de l
 
 En el [[islam/imperios-guerras-y-epoca-moderna/expansion-en-el-sudeste-asiatico|Sudeste Asiático]], la escritura jawi permitió transmitir disposiciones jurídicas y obras cultas en malayo. La piedra de Terengganu conserva un ejemplo datado a comienzos del siglo XIV. En el estudio de [[islam/imperios-guerras-y-epoca-moderna/expansion-del-islam-en-africa|la expansión del islam en África]], distintas escrituras ajamíes adaptaron caracteres árabes al hausa, el wolof y otras lenguas, con textos religiosos y de otros usos. [233, 234]
 
+## Imprenta reformista y manuales sufíes
+
+El estudio del [[islam/imperios-guerras-y-epoca-moderna/reformismo-y-salafismo|reformismo y salafismo]] sigue la circulación de consultas y comentarios en la revista Al-Manar de Rashid Rida. La reproducción de un texto para lectores lejanos permite distinguir la consulta original, su respuesta y las veces que se reeditaron. [235, 236]
+
+Los [[islam/imperios-guerras-y-epoca-moderna/grandes-maestros-sufies|grandes maestros sufíes]] explicaron prácticas espirituales en géneros de enseñanza como la Risala de al-Qushayri y los tratados de Aisha al-Bauniyya. Su transmisión combina la lectura de obras, la explicación por maestros y la formación de repertorios de memoria devota. [237, 238, 239]
+
 ## Fuentes
 
 - UNESCO. [Tradition of Vedic chanting](https://ich.unesco.org/en/RL/vedic-chanting-00062).
@@ -977,3 +988,8 @@ En el [[islam/imperios-guerras-y-epoca-moderna/expansion-en-el-sudeste-asiatico|
 232. Audrey Truschke. [Culture of Encounters: Sanskrit at the Mughal Court](https://cup.columbia.edu/book/culture-of-encounters/9780231173629/).
 233. UNESCO, Memoria del Mundo. [Piedra con inscripciones de Terengganu](https://www.unesco.org/es/memory-world/batu-bersurat-terengganu-inscribed-stone-terengganu).
 234. Boston University African Studies Center. [African Ajami Library](https://www.bu.edu/africa/forstudents/alp/lang-teaching-resources/african-ajami-library-aal/).
+235. Henri Lauzière. [The Construction of Salafiyya](https://www.cambridge.org/core/journals/international-journal-of-middle-east-studies/article/construction-of-salafiyya-reconsidering-salafism-from-the-perspective-of-conceptual-history/042D8C9001E8FF50C713F7B276185860).
+236. UNESCO, Rutas de la Seda. [Religious Periodicals Published in the Straits Settlements](https://en.unesco.org/silkroad/sites/default/files/knowledge-bank-article/religious_periodicals_published_in_the_straits_settlements.pdf).
+237. The New Cambridge History of Islam. [Sufism](https://www.cambridge.org/core/books/abs/new-cambridge-history-of-islam/sufism/FB9F47BCF1D8AC4A201087A34ADC55FD).
+238. Encyclopaedia Iranica. [Daqqāq, Abū ʿAlī](https://www.iranicaonline.org/articles/abu-ali-daqqaq-hasan-b/).
+239. ʿAʾisha al-Baʿuniyya, traducción de Th. Emil Homerin. [The Principles of Sufism](https://nyupress.org/9781479864683/the-principles-of-sufism/).

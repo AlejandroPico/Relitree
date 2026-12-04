@@ -1,8 +1,11 @@
 ---
 estado: borrador
 fase: E01
-palabras: 4418
+palabras: 4508
 fuentes:
+  - "https://link.springer.com/book/10.1007/978-1-137-09581-7"
+  - "https://academic.oup.com/book/50291"
+  - "https://www.stats.gov.sa/en/w/news/194"
   - "https://catalogue.uiii.ac.id/?id=11416&p=show_detail"
   - "https://www.cambridge.org/core/journals/journal-of-african-history/article/abs/thirteenth-and-fourteenth-century-kings-of-mali/F6837FD917408E5ACDFF65500ECA04DE"
   - "https://www.iranicaonline.org/articles/hosayn-b-ali-iii/"
@@ -671,6 +674,12 @@ Bajo el [[islam/imperios-guerras-y-epoca-moderna/el-imperio-safavida-y-el-chiism
 
 El hach de Mansa Musa en 1324–1325 aparece en el estudio de [[islam/imperios-guerras-y-epoca-moderna/expansion-del-islam-en-africa|la expansión del islam en África]]. En el [[islam/imperios-guerras-y-epoca-moderna/expansion-en-el-sudeste-asiatico|Sudeste Asiático]], bajo el sultán Agung se articuló un calendario cortesano que combinó una cuenta de años de tradición saka con un ritmo lunar islámico. [210, 211]
 
+## Peregrinación, calendario y registro de asistentes
+
+En el estudio de [[islam/imperios-guerras-y-epoca-moderna/el-islam-hoy|El islam hoy]], el hach de 2026 se documenta mediante el registro estacional de la Autoridad General de Estadística de Arabia Saudí. GASTAT contabilizó 1.707.301 peregrinos y distinguió entre llegadas del exterior y peregrinos internos. [212]
+
+En la memoria de los [[islam/imperios-guerras-y-epoca-moderna/grandes-maestros-sufies|grandes maestros sufíes]], las visitas a una sepultura pueden organizarse alrededor de la conmemoración del fallecimiento del maestro, llamada urs en varios ámbitos del sur de Asia. La fecha de celebración, la fecha histórica y el número de visitantes son datos de fuentes distintas. [213, 214]
+
 ## Fuentes
 
 - U.S. Naval Observatory. [Introduction to Calendars](https://aa.usno.navy.mil/faq/calendars).
@@ -896,3 +905,6 @@ El hach de Mansa Musa en 1324–1325 aparece en el estudio de [[islam/imperios-g
 209. Encyclopaedia Iranica. [Hosayn b. Ali III. The Passion of Hosayn](https://www.iranicaonline.org/articles/hosayn-b-ali-iii/).
 210. Nehemia Levtzion. [The Thirteenth- and Fourteenth-Century Kings of Mali](https://www.cambridge.org/core/journals/journal-of-african-history/article/abs/thirteenth-and-fourteenth-century-kings-of-mali/F6837FD917408E5ACDFF65500ECA04DE).
 211. M. C. Ricklefs. [Mystic Synthesis in Java: A History of Islamization from the Fourteenth to the Early Nineteenth Centuries](https://catalogue.uiii.ac.id/?id=11416&p=show_detail).
+212. Autoridad General de Estadística de Arabia Saudí, GASTAT. [Resultados de la temporada del hach de 2026](https://www.stats.gov.sa/en/w/news/194).
+213. J. Spencer Trimingham. [The Sufi Orders in Islam](https://academic.oup.com/book/50291).
+214. Carl W. Ernst y Bruce B. Lawrence. [Sufi Martyrs of Love: Chishti Sufism in South Asia and Beyond](https://link.springer.com/book/10.1007/978-1-137-09581-7).

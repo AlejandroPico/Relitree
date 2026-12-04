@@ -1,8 +1,12 @@
 ---
 estado: borrador
 fase: E01
-palabras: 4788
+palabras: 4866
 fuentes:
+  - "https://academic.oup.com/book/2243"
+  - "https://academic.oup.com/book/50291"
+  - "https://www.cambridge.org/core/books/abs/new-cambridge-history-of-islam/sufism/FB9F47BCF1D8AC4A201087A34ADC55FD"
+  - "https://www.cambridge.org/core/journals/international-journal-of-middle-east-studies/article/construction-of-salafiyya-reconsidering-salafism-from-the-perspective-of-conceptual-history/042D8C9001E8FF50C713F7B276185860"
   - "https://www.unesco.org/es/memory-world/batu-bersurat-terengganu-inscribed-stone-terengganu"
   - "https://www.bu.edu/africa/forstudents/alp/lang-teaching-resources/african-ajami-library-aal/"
   - "https://www.iranicaonline.org/articles/kasefi_kamal/"
@@ -836,6 +840,14 @@ Masortí designa una red vinculada al [[judaismo-conservador|judaísmo conservad
 
 **Ajamí y jawi.** *Ajamí* designa varias adaptaciones de caracteres árabes a lenguas de [[islam/imperios-guerras-y-epoca-moderna/expansion-del-islam-en-africa|la expansión del islam en África]]. *Jawi* es la escritura adaptada al malayo documentada en el [[islam/imperios-guerras-y-epoca-moderna/expansion-en-el-sudeste-asiatico|Sudeste Asiático]]. [239, 240]
 
+## Renovación y autoridad contemporánea
+
+**Salafiyya.** Denominación de usos modernos diversos, vinculada a la autoridad de los predecesores piadosos. Véase [[islam/imperios-guerras-y-epoca-moderna/reformismo-y-salafismo|reformismo y salafismo]] para el estudio de sus usos históricos. [241]
+
+**Silsila.** Cadena de filiación y autoridad espiritual. En el recorrido de los [[islam/imperios-guerras-y-epoca-moderna/grandes-maestros-sufies|grandes maestros sufíes]] se distingue el vínculo reconocido por una comunidad de la evidencia de un encuentro biográfico. [242, 243]
+
+**Postislamismo.** Concepto empleado por Asef Bayat para estudiar transformaciones de proyectos de [[islam/imperios-guerras-y-epoca-moderna/islamismo-politico|islamismo político]] que replantean la religiosidad, los derechos y el pluralismo. [244]
+
 ## Fuentes
 
 - Relitree. [Guía para agentes y colaboradores](https://github.com/AlejandroPico/Relitree/blob/main/agentes.md).
@@ -1099,3 +1111,7 @@ Masortí designa una red vinculada al [[judaismo-conservador|judaísmo conservad
 238. Encyclopaedia Iranica. [Kāšefi, Kamāl-al-Din Ḥosayn Wāʿeẓ](https://www.iranicaonline.org/articles/kasefi_kamal/).
 239. Boston University African Studies Center. [African Ajami Library](https://www.bu.edu/africa/forstudents/alp/lang-teaching-resources/african-ajami-library-aal/).
 240. UNESCO, Memoria del Mundo. [Piedra con inscripciones de Terengganu](https://www.unesco.org/es/memory-world/batu-bersurat-terengganu-inscribed-stone-terengganu).
+241. Henri Lauzière. [The Construction of Salafiyya](https://www.cambridge.org/core/journals/international-journal-of-middle-east-studies/article/construction-of-salafiyya-reconsidering-salafism-from-the-perspective-of-conceptual-history/042D8C9001E8FF50C713F7B276185860).
+242. The New Cambridge History of Islam. [Sufism](https://www.cambridge.org/core/books/abs/new-cambridge-history-of-islam/sufism/FB9F47BCF1D8AC4A201087A34ADC55FD).
+243. J. Spencer Trimingham. [The Sufi Orders in Islam](https://academic.oup.com/book/50291).
+244. Asef Bayat, ed.. [Post-Islamism: The Changing Faces of Political Islam](https://academic.oup.com/book/2243).

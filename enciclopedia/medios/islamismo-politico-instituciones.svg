@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="420" viewBox="0 0 880 420" role="img" aria-labelledby="title description">
+<title id="title">Cómo comparar proyectos políticos</title>
+<desc id="description">Asociación. Quién participa y con qué recursos. Estatutos, presupuesto y actividad de las sedes. Elección. Qué reglas ordenan la competencia. Resultados, candidaturas y capacidad de formar gobierno. Constitución. Quién puede decidir y revisar. Distribución de competencias, garantías y control. Práctica. Cómo afectan las medidas a las personas. Resoluciones, datos de ejecución y experiencias verificadas.</desc>
+<rect width="880" height="420" fill="#121d28"/>
+<g font-family="system-ui, sans-serif">
+<text x="42" y="58" font-size="29" font-weight="650" fill="#f3f5f7">Cómo comparar proyectos políticos</text>
+<path d="M43 85H837 M218 105V373" fill="none" stroke="#40586a" stroke-width="2"/>
+<circle cx="218" cy="124" r="5" fill="#84dcca"/>
+<text x="43" y="131" font-size="20" font-weight="650" fill="#84dcca">Asociación</text>
+<text x="246" y="131" font-size="21" font-weight="650" fill="#f3f5f7">Quién participa y con qué recursos</text>
+<text x="246" y="156" font-size="17" fill="#cfdae2">Estatutos, presupuesto y actividad de las sedes.</text>
+<circle cx="218" cy="196" r="5" fill="#84dcca"/>
+<text x="43" y="203" font-size="20" font-weight="650" fill="#84dcca">Elección</text>
+<text x="246" y="203" font-size="21" font-weight="650" fill="#f3f5f7">Qué reglas ordenan la competencia</text>
+<text x="246" y="228" font-size="17" fill="#cfdae2">Resultados, candidaturas y capacidad de formar gobierno.</text>
+<circle cx="218" cy="268" r="5" fill="#84dcca"/>
+<text x="43" y="275" font-size="20" font-weight="650" fill="#84dcca">Constitución</text>
+<text x="246" y="275" font-size="21" font-weight="650" fill="#f3f5f7">Quién puede decidir y revisar</text>
+<text x="246" y="300" font-size="17" fill="#cfdae2">Distribución de competencias, garantías y control.</text>
+<circle cx="218" cy="340" r="5" fill="#84dcca"/>
+<text x="43" y="347" font-size="20" font-weight="650" fill="#84dcca">Práctica</text>
+<text x="246" y="347" font-size="21" font-weight="650" fill="#f3f5f7">Cómo afectan las medidas a las personas</text>
+<text x="246" y="372" font-size="17" fill="#cfdae2">Resoluciones, datos de ejecución y experiencias verificadas.</text>
+</g>
+</svg>

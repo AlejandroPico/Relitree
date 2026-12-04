@@ -1,8 +1,12 @@
 ---
 estado: borrador
 fase: E01
-palabras: 4571
+palabras: 4656
 fuentes:
+  - "https://www.indonesia.travel/gb/en/destination/java/jakarta/dki-jakarta---the-grand-istiqlal-mosque"
+  - "https://commons.wikimedia.org/wiki/File:Masjid_Istiqlal_Jakarta.jpg"
+  - "https://www.metmuseum.org/art/collection/search/451725"
+  - "https://www.iis.ac.uk/publications-listing/attar-and-the-persian-sufi-tradition/"
   - "https://commons.wikimedia.org/wiki/File:Masjid_Agung_Demak.jpg"
   - "https://whc.unesco.org/en/list/116/"
   - "https://whc.unesco.org/en/list/115/"
@@ -662,6 +666,12 @@ En la capital del [[islam/imperios-guerras-y-epoca-moderna/el-imperio-safavida-y
 
 La gran mezquita de Demak, documentada en el estudio del [[islam/imperios-guerras-y-epoca-moderna/expansion-en-el-sudeste-asiatico|Sudeste Asiático]], conserva un techo escalonado asociado a la arquitectura javanesa. El edificio y la memoria que liga su fundación a los santos de Java aportan tipos distintos de evidencia. [205]
 
+## Imágenes de enseñanza y ceremonia
+
+En el repertorio sobre [[islam/imperios-guerras-y-epoca-moderna/grandes-maestros-sufies|grandes maestros sufíes]], la reunión de los pájaros de Attar se documenta mediante el folio pintado por Habiballah de Sava hacia 1600. La abubilla dirige un itinerario figurado por el poeta y reinterpretado por un taller varios siglos después. [206, 207]
+
+Para estudiar [[islam/imperios-guerras-y-epoca-moderna/el-islam-hoy|El islam hoy]], una fotografía de la mezquita Istiqlal de Yakarta permite reconocer los rasgos de un edificio de culto de proyección nacional. La forma arquitectónica se interpreta junto con la función, el programa de construcción y la historia local. [208, 209]
+
 ## Fuentes
 
 - The Metropolitan Museum of Art. [The Art of South and Southeast Asia: A Resource for Educators](https://resources.metmuseum.org/resources/metpublications/pdf/The_Art_of_South_and_Southeast_Asia_A_Resource_for_Educators.pdf). Apartados de iconografía budista.
@@ -882,3 +892,7 @@ La gran mezquita de Demak, documentada en el estudio del [[islam/imperios-guerra
 203. UNESCO. [Meidan Emam, Esfahan](https://whc.unesco.org/en/list/115/).
 204. UNESCO. [Old Towns of Djenné](https://whc.unesco.org/en/list/116/).
 205. Hastosuprayogo. [Masjid Agung Demak, ficha de la fotografía](https://commons.wikimedia.org/wiki/File:Masjid_Agung_Demak.jpg).
+206. The Institute of Ismaili Studies. [Attar and the Persian Sufi Tradition](https://www.iis.ac.uk/publications-listing/attar-and-the-persian-sufi-tradition/).
+207. The Metropolitan Museum of Art. [The Concourse of the Birds, folio 11r de un Mantiq al-Tayr](https://www.metmuseum.org/art/collection/search/451725).
+208. AR El Syarif. [Masjid Istiqlal Jakarta, ficha de la fotografía](https://commons.wikimedia.org/wiki/File:Masjid_Istiqlal_Jakarta.jpg).
+209. Indonesia Travel. [Jakarta’s Istiqlal Mosque](https://www.indonesia.travel/gb/en/destination/java/jakarta/dki-jakarta---the-grand-istiqlal-mosque).
