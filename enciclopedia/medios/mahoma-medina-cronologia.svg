@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="432" viewBox="0 0 880 432" role="img" aria-labelledby="titulo descripcion">
+<title id="titulo">Hitos de la etapa medinesa</title>
+<desc id="descripcion">622. Hégira y llegada a Medina. 624. Badr. 625. Uhud. 627. El Foso. 628. Tregua de Hudaybiyya. 630. Entrada en La Meca. 632. Peregrinación de despedida y muerte.</desc>
+<rect width="880" height="432" fill="#f3f6f5"/>
+<g font-family="system-ui, sans-serif">
+<text x="36" y="46" font-size="28" fill="#193441" font-weight="700">Hitos de la etapa medinesa</text>
+<text x="36" y="75" font-size="16" fill="#395564">Fechas convencionales de los principales acontecimientos, 622–632.</text>
+<path d="M172 110v264" stroke="#8eb2a7" stroke-width="2"/>
+<circle cx="172" cy="110" r="5" fill="#28746b"/>
+<text x="146" y="116" text-anchor="end" font-size="21" font-weight="700" fill="#215f57">622</text>
+<text x="194" y="114" font-size="20" font-weight="650" fill="#193441">Hégira y llegada a Medina</text>
+<text x="194" y="132" font-size="15" fill="#395564">Acogida de los emigrados y acuerdos con grupos del oasis.</text>
+<circle cx="172" cy="154" r="5" fill="#28746b"/>
+<text x="146" y="160" text-anchor="end" font-size="21" font-weight="700" fill="#215f57">624</text>
+<text x="194" y="158" font-size="20" font-weight="650" fill="#193441">Badr</text>
+<text x="194" y="176" font-size="15" fill="#395564">Victoria de la comunidad frente a un contingente de los Quraysh.</text>
+<circle cx="172" cy="198" r="5" fill="#28746b"/>
+<text x="146" y="204" text-anchor="end" font-size="21" font-weight="700" fill="#215f57">625</text>
+<text x="194" y="202" font-size="20" font-weight="650" fill="#193441">Uhud</text>
+<text x="194" y="220" font-size="15" fill="#395564">Revés para los creyentes cerca de Medina.</text>
+<circle cx="172" cy="242" r="5" fill="#28746b"/>
+<text x="146" y="248" text-anchor="end" font-size="21" font-weight="700" fill="#215f57">627</text>
+<text x="194" y="246" font-size="20" font-weight="650" fill="#193441">El Foso</text>
+<text x="194" y="264" font-size="15" fill="#395564">La coalición se retira. Sigue la actuación contra los Banu Qurayza.</text>
+<circle cx="172" cy="286" r="5" fill="#28746b"/>
+<text x="146" y="292" text-anchor="end" font-size="21" font-weight="700" fill="#215f57">628</text>
+<text x="194" y="290" font-size="20" font-weight="650" fill="#193441">Tregua de Hudaybiyya</text>
+<text x="194" y="308" font-size="15" fill="#395564">El acuerdo aplaza la peregrinación hasta el año siguiente.</text>
+<circle cx="172" cy="330" r="5" fill="#28746b"/>
+<text x="146" y="336" text-anchor="end" font-size="21" font-weight="700" fill="#215f57">630</text>
+<text x="194" y="334" font-size="20" font-weight="650" fill="#193441">Entrada en La Meca</text>
+<text x="194" y="352" font-size="15" fill="#395564">La Kaaba queda bajo la autoridad de la comunidad de Mahoma.</text>
+<circle cx="172" cy="374" r="5" fill="#28746b"/>
+<text x="146" y="380" text-anchor="end" font-size="21" font-weight="700" fill="#215f57">632</text>
+<text x="194" y="378" font-size="20" font-weight="650" fill="#193441">Peregrinación de despedida y muerte</text>
+<text x="194" y="396" font-size="15" fill="#395564">Mahoma muere en Medina. Se abre la discusión sucesoria.</text>
+</g>
+</svg>

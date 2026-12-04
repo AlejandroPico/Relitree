@@ -4,6 +4,10 @@ El registro de entregas recoge el trabajo incorporado. Las fases pendientes deta
 
 ## Registro de entregas
 
+- [x] Relitree 1.8.15. E27. Publicados [La vida de Mahoma (I): La Meca](enciclopedia/es/religiones/islam/fundamentos/mahoma-la-meca.md) y [La vida de Mahoma (II): Medina](enciclopedia/es/religiones/islam/fundamentos/mahoma-medina.md), enlazados desde el artículo general. Cada estudio supera las 5.000 palabras de cuerpo e incluye dos figuras acreditadas.
+
+- [x] Relitree 1.8.14. Dispersión de antigüedad y seguidores, aluvial por épocas, globo de relaciones y estratos cronológicos. Desplazamiento táctil con dos dedos en las escenas 3D.
+
 - [x] Relitree 1.8.13. La capa de grosor por seguidores arranca activada.
 
 - [x] Relitree 1.8.12. Capa de grosor por seguidores, ancho territorial adaptable y menú contextual del atlas con navegación y captura del cono.

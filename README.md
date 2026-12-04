@@ -1,6 +1,8 @@
 # Relitree
 
-**Versión 1.8.14**
+**Versión 1.8.15**
+
+La enciclopedia incorpora **La vida de Mahoma (I): La Meca** y **La vida de Mahoma (II): Medina**, dentro de Islam → Fundamentos del islam.
 
 El selector incorpora cuatro visualizaciones. **Antigüedad y seguidores** compara primeras apariciones y estimaciones actuales en escala logarítmica. **Aluvial por épocas** agrupa los vínculos del catálogo por familia y época de aparición. **Globo de relaciones 3D** muestra vínculos entre territorios. **Estratos cronológicos 3D** permite aislar una época o seguir un linaje. En móvil se gira con un dedo y se desplaza la cámara con dos, también en el cono. La pinza mantiene el zoom.
 
