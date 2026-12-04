@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="432" viewBox="0 0 880 432" role="img" aria-labelledby="tit desc">
+<title id="tit">El fuego y el algodón</title>
+<desc id="desc">Al-Gazali distingue la sucesión habitual de contacto y combustión de una demostración de necesidad causal.</desc>
+<rect width="880" height="432" fill="#f3f6f5"/>
+<g font-family="system-ui, sans-serif">
+<text x="34" y="46" font-size="29" fill="#193441" font-weight="700">El fuego y el algodón</text>
+<text x="34" y="76" font-size="17" fill="#395564">La observación y la explicación causal son pasos que pueden distinguirse.</text>
+<rect x="66" y="128" width="310" height="75" fill="#e1ebe8"/>
+<rect x="504" y="128" width="310" height="75" fill="#e1ebe8"/>
+<path d="M376 166H501l-12-8m12 8-12 8" fill="none" stroke="#548477" stroke-width="2.5"/>
+<rect x="132" y="249" width="616" height="103" fill="#d8e6e3"/>
+<g text-anchor="middle" fill="#193441" font-size="22" font-weight="650">
+<text x="221" y="174">Contacto con el fuego</text>
+<text x="659" y="174">Combustión del algodón</text>
+<text x="440" y="287">¿Qué prueba la sucesión observada?</text>
+</g>
+<text x="440" y="323" text-anchor="middle" fill="#354f5b" font-size="17">La cuestión es si la regularidad permite demostrar un nexo necesario.</text>
+</g>
+</svg>

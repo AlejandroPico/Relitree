@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="432" viewBox="0 0 880 432" role="img" aria-labelledby="tit desc">
+<title id="tit">Los lugares principales del hach</title>
+<desc id="desc">Itinerario esquemático que une La Meca, Mina, Arafat y Muzdalifa.</desc>
+<rect width="880" height="432" fill="#f3f6f5"/>
+<g font-family="system-ui, sans-serif">
+<text x="34" y="46" font-size="29" fill="#193441" font-weight="700">Los lugares principales del hach</text>
+<rect x="34" y="98" width="812" height="51" fill="#e1ebe8"/>
+<text x="48" y="121" fill="#185b52" font-weight="700" font-size="20">La Meca</text>
+<text x="242" y="119" fill="#193441" font-weight="600" font-size="18">Recinto de la Kaaba</text>
+<text x="242" y="140" fill="#354f5b" font-size="15">Tawaf y recorrido entre Safa y Marwa en las etapas correspondientes.</text>
+<rect x="34" y="154" width="812" height="51" fill="#edf1ee"/>
+<text x="48" y="177" fill="#185b52" font-weight="700" font-size="20">Mina</text>
+<text x="242" y="175" fill="#193441" font-weight="600" font-size="18">Primera estancia</text>
+<text x="242" y="196" fill="#354f5b" font-size="15">Jornada anterior a Arafat, según la secuencia habitual.</text>
+<rect x="34" y="210" width="812" height="51" fill="#e1ebe8"/>
+<text x="48" y="233" fill="#185b52" font-weight="700" font-size="20">Arafat</text>
+<text x="242" y="231" fill="#193441" font-weight="600" font-size="18">Día 9 de du l-hiyya</text>
+<text x="242" y="252" fill="#354f5b" font-size="15">Permanencia, oración y súplica.</text>
+<rect x="34" y="266" width="812" height="51" fill="#edf1ee"/>
+<text x="48" y="289" fill="#185b52" font-weight="700" font-size="20">Muzdalifa</text>
+<text x="242" y="287" fill="#193441" font-weight="600" font-size="18">Noche después de Arafat</text>
+<text x="242" y="308" fill="#354f5b" font-size="15">Etapa de paso hacia Mina.</text>
+<rect x="34" y="322" width="812" height="51" fill="#e1ebe8"/>
+<text x="48" y="345" fill="#185b52" font-weight="700" font-size="20">Mina y La Meca</text>
+<text x="242" y="343" fill="#193441" font-weight="600" font-size="18">Regreso y conclusión</text>
+<text x="242" y="364" fill="#354f5b" font-size="15">Actos en las estelas y circunvalación en el recinto sagrado.</text>
+</g>
+</svg>

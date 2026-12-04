@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="432" viewBox="0 0 880 432" role="img" aria-labelledby="tit desc">
+<title id="tit">Los cinco pilares y sus ritmos</title>
+<desc id="desc">Profesión de fe, cinco plegarias al día, contribución cuando corresponde, ayuno de ramadán y peregrinación si se reúnen las condiciones.</desc>
+<rect width="880" height="432" fill="#f3f6f5"/>
+<g font-family="system-ui, sans-serif">
+<text x="34" y="46" font-size="29" fill="#193441" font-weight="700">Los cinco pilares y sus ritmos</text>
+<rect x="34" y="98" width="812" height="51" fill="#e1ebe8"/>
+<text x="48" y="121" fill="#185b52" font-weight="700" font-size="20">Shahada</text>
+<text x="242" y="119" fill="#193441" font-weight="600" font-size="18">Profesión de fe</text>
+<text x="242" y="140" fill="#354f5b" font-size="15">Entrada en la comunidad y testimonio que vuelve en la oración.</text>
+<rect x="34" y="154" width="812" height="51" fill="#edf1ee"/>
+<text x="48" y="177" fill="#185b52" font-weight="700" font-size="20">Salat</text>
+<text x="242" y="175" fill="#193441" font-weight="600" font-size="18">Cinco plegarias diarias</text>
+<text x="242" y="196" fill="#354f5b" font-size="15">Los intervalos dependen del día y la localidad.</text>
+<rect x="34" y="210" width="812" height="51" fill="#e1ebe8"/>
+<text x="48" y="233" fill="#185b52" font-weight="700" font-size="20">Zakat</text>
+<text x="242" y="231" fill="#193441" font-weight="600" font-size="18">Contribución debida</text>
+<text x="242" y="252" fill="#354f5b" font-size="15">Su calendario y condiciones dependen de la clase de bien.</text>
+<rect x="34" y="266" width="812" height="51" fill="#edf1ee"/>
+<text x="48" y="289" fill="#185b52" font-weight="700" font-size="20">Sawm</text>
+<text x="242" y="287" fill="#193441" font-weight="600" font-size="18">Ayuno de ramadán</text>
+<text x="242" y="308" fill="#354f5b" font-size="15">La abstención diaria va del alba a la puesta del sol.</text>
+<rect x="34" y="322" width="812" height="51" fill="#e1ebe8"/>
+<text x="48" y="345" fill="#185b52" font-weight="700" font-size="20">Hach</text>
+<text x="242" y="343" fill="#193441" font-weight="600" font-size="18">Peregrinación, una vez si es posible</text>
+<text x="242" y="364" fill="#354f5b" font-size="15">Tiene lugar en du l-hiyya, en La Meca y sus alrededores.</text>
+</g>
+</svg>

@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="432" viewBox="0 0 880 432" role="img" aria-labelledby="tit desc">
+<title id="tit">Escuelas y tradiciones jurídicas</title>
+<desc id="desc">Selección de escuelas suníes, tradiciones chiíes e ibadismo.</desc>
+<rect width="880" height="432" fill="#f3f6f5"/>
+<g font-family="system-ui, sans-serif">
+<text x="34" y="46" font-size="29" fill="#193441" font-weight="700">Escuelas y tradiciones jurídicas</text>
+<text x="34" y="76" font-size="17" fill="#395564">Tradiciones de interpretación con repertorios y autoridades propios</text>
+<rect x="34" y="105" width="262" height="241" fill="#e1ebe8"/>
+<text x="48" y="142" fill="#185b52" font-weight="700" font-size="21">Sunismo</text>
+<text x="48" y="181" fill="#354f5b" font-size="16">Hanafí · Abu Hanifa</text>
+<text x="48" y="209" fill="#354f5b" font-size="16">Malikí · Malik ibn Anas</text>
+<text x="48" y="237" fill="#354f5b" font-size="16">Shafií · al-Shafií</text>
+<text x="48" y="265" fill="#354f5b" font-size="16">Hanbalí · Ahmad ibn Hanbal</text>
+<rect x="309" y="105" width="262" height="241" fill="#e1ebe8"/>
+<text x="323" y="142" fill="#185b52" font-weight="700" font-size="21">Chiismo</text>
+<text x="323" y="181" fill="#354f5b" font-size="16">Yaʿfarí · duodecimanos</text>
+<text x="323" y="209" fill="#354f5b" font-size="16">Zaydí · tradiciones del imamato</text>
+<text x="323" y="237" fill="#354f5b" font-size="16">Ismailí · al-Numan, entre otros</text>
+<rect x="584" y="105" width="262" height="241" fill="#e1ebe8"/>
+<text x="598" y="142" fill="#185b52" font-weight="700" font-size="21">Ibadismo</text>
+<text x="598" y="181" fill="#354f5b" font-size="16">Doctrina y repertorios propios</text>
+<text x="598" y="209" fill="#354f5b" font-size="16">Omán y comunidades del</text>
+<text x="598" y="237" fill="#354f5b" font-size="16">norte de África</text>
+</g>
+</svg>

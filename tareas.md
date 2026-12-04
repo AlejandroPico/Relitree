@@ -4,6 +4,8 @@ El registro de entregas recoge el trabajo incorporado. Las fases pendientes deta
 
 ## Registro de entregas
 
+- [x] Relitree 1.8.17. E27. Publicados [Los cinco pilares](enciclopedia/es/religiones/islam/fundamentos/los-cinco-pilares.md), [Sharía y escuelas jurídicas](enciclopedia/es/religiones/islam/fundamentos/sharia-y-escuelas-juridicas.md) y [Teología islámica (kalam)](enciclopedia/es/religiones/islam/fundamentos/teologia-islamica-kalam.md). Cada estudio supera las 5.000 palabras de cuerpo e incluye dos figuras acreditadas.
+
 - [x] Relitree 1.8.16. E27. Publicados [El Corán](enciclopedia/es/religiones/islam/fundamentos/el-coran.md) y [Hadiz y sunna](enciclopedia/es/religiones/islam/fundamentos/hadiz-y-sunna.md). Cada estudio supera las 5.000 palabras de cuerpo e incluye dos figuras acreditadas.
 
 - [x] Relitree 1.8.15. E27. Publicados [La vida de Mahoma (I): La Meca](enciclopedia/es/religiones/islam/fundamentos/mahoma-la-meca.md) y [La vida de Mahoma (II): Medina](enciclopedia/es/religiones/islam/fundamentos/mahoma-medina.md), enlazados desde el artículo general. Cada estudio supera las 5.000 palabras de cuerpo e incluye dos figuras acreditadas.

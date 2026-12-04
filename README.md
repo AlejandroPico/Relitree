@@ -1,6 +1,8 @@
 # Relitree
 
-**Versión 1.8.16**
+**Versión 1.8.17**
+
+La enciclopedia incorpora **Los cinco pilares**, **Sharía y escuelas jurídicas** y **Teología islámica (kalam)** dentro de Islam → Fundamentos del islam.
 
 La enciclopedia incorpora **El Corán** y **Hadiz y sunna** dentro de Islam → Fundamentos del islam.
 

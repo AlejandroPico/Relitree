@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="432" viewBox="0 0 880 432" role="img" aria-labelledby="tit desc">
+<title id="tit">Tradiciones de argumentación teológica</title>
+<desc id="desc">Panorama selectivo de corrientes y preguntas, de la unicidad divina a la responsabilidad humana y la autoridad.</desc>
+<rect width="880" height="432" fill="#f3f6f5"/>
+<g font-family="system-ui, sans-serif">
+<text x="34" y="46" font-size="29" fill="#193441" font-weight="700">Tradiciones de argumentación teológica</text>
+<rect x="34" y="98" width="812" height="51" fill="#e1ebe8"/>
+<text x="48" y="121" fill="#185b52" font-weight="700" font-size="20">Muʿtazila</text>
+<text x="242" y="119" fill="#193441" font-weight="600" font-size="18">Unicidad divina y justicia</text>
+<text x="242" y="140" fill="#354f5b" font-size="15">Relación entre la acción humana, la responsabilidad y el juicio.</text>
+<rect x="34" y="154" width="812" height="51" fill="#edf1ee"/>
+<text x="48" y="177" fill="#185b52" font-weight="700" font-size="20">Asharismo</text>
+<text x="242" y="175" fill="#193441" font-weight="600" font-size="18">Atributos de Dios y adquisición</text>
+<text x="242" y="196" fill="#354f5b" font-size="15">Articulación del poder divino y la agencia humana.</text>
+<rect x="34" y="210" width="812" height="51" fill="#e1ebe8"/>
+<text x="48" y="233" fill="#185b52" font-weight="700" font-size="20">Maturidismo</text>
+<text x="242" y="231" fill="#193441" font-weight="600" font-size="18">Razón, revelación y capacidad</text>
+<text x="242" y="252" fill="#354f5b" font-size="15">Debates en medios de formación hanafí.</text>
+<rect x="34" y="266" width="812" height="51" fill="#edf1ee"/>
+<text x="48" y="289" fill="#185b52" font-weight="700" font-size="20">Tradiciones chiíes</text>
+<text x="242" y="287" fill="#193441" font-weight="600" font-size="18">Justicia divina, profecía e imamato</text>
+<text x="242" y="308" fill="#354f5b" font-size="15">Argumentaciones y doctrinas de autoridad diferentes.</text>
+<rect x="34" y="322" width="812" height="51" fill="#e1ebe8"/>
+<text x="48" y="345" fill="#185b52" font-weight="700" font-size="20">Ibadismo</text>
+<text x="242" y="343" fill="#193441" font-weight="600" font-size="18">Fe, responsabilidad y comunidad</text>
+<text x="242" y="364" fill="#354f5b" font-size="15">Repertorios de enseñanza y controversia propios.</text>
+</g>
+</svg>

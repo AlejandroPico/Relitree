@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="432" viewBox="0 0 880 432" role="img" aria-labelledby="tit desc">
+<title id="tit">Guía, interpretación y decisiones</title>
+<desc id="desc">La sharía es la guía. El fiqh formula interpretaciones que pueden orientar una consulta o entrar en una resolución judicial.</desc>
+<rect width="880" height="432" fill="#f3f6f5"/>
+<g font-family="system-ui, sans-serif">
+<text x="34" y="46" font-size="29" fill="#193441" font-weight="700">Guía, interpretación y decisiones</text>
+<path d="M440 152v37M440 240v25H239v27M440 265h201v27" fill="none" stroke="#548477" stroke-width="2.5"/>
+<rect x="279" y="91" width="322" height="61" fill="#e1ebe8"/>
+<rect x="279" y="189" width="322" height="51" fill="#e1ebe8"/>
+<rect x="69" y="292" width="340" height="84" fill="#d8e6e3"/>
+<rect x="471" y="292" width="340" height="84" fill="#d8e6e3"/>
+<g text-anchor="middle" fill="#193441" font-size="21" font-weight="650">
+<text x="440" y="129">Sharía · guía normativa</text>
+<text x="440" y="221">Fiqh · interpretación jurídica</text>
+<text x="239" y="325">Fetua</text>
+<text x="641" y="325">Resolución judicial</text>
+</g>
+<g text-anchor="middle" fill="#354f5b" font-size="16">
+<text x="239" y="353">Consulta orientada a una cuestión</text>
+<text x="641" y="353">Decisión dentro de una competencia</text>
+</g>
+</g>
+</svg>
