@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 4520
+palabras: 4573
 fuentes:
   - "https://ich.unesco.org/en/RL/vedic-chanting-00062"
   - "https://suttacentral.net/about"
@@ -239,6 +239,7 @@ fuentes:
   - "https://deaps.osu.edu/text_objects/12724"
   - "https://corpuscoranicum.de/en"
   - "https://www.metmuseum.org/art/collection/search/454662"
+  - "https://www.metmuseum.org/essays/calligraphy-in-islamic-art"
 ---
 
 # Textos sagrados del mundo comparados
@@ -693,6 +694,8 @@ La [[fenicia|religión fenicia]] se estudia con inscripciones regias, dedicatori
 
 En el [[islam|islam]], el rasgo consonántico de los testimonios escritos y las tradiciones de lectura se estudian con métodos diferentes. El proyecto Corpus Coranicum reúne transcripciones de manuscritos y documentación sobre variantes. El folio del Corán Azul conservado en el Met documenta un uso suntuario del pergamino en la transmisión de la escritura coránica. [221, 222]
 
+El comentario del folio en [[islam/fundamentos/simbologia-y-arte-islamico|Simbología y arte islámico]] permite distinguir las marcas de división y las decisiones técnicas del taller, como el contraste entre el oro y el pergamino teñido. Una fotografía de colección documenta una página y su soporte, y el cotejo con otros folios permite reconstruir la secuencia del volumen. [222, 223]
+
 ## Fuentes
 
 - UNESCO. [Tradition of Vedic chanting](https://ich.unesco.org/en/RL/vedic-chanting-00062).
@@ -931,3 +934,4 @@ En el [[islam|islam]], el rasgo consonántico de los testimonios escritos y las 
 220. [Universidad Estatal de Ohio, la inscripción de la Tarifa de Marsella](https://deaps.osu.edu/text_objects/12724).
 221. Berlin-Brandenburgische Akademie der Wissenschaften, *Corpus Coranicum*. Edición y estudio filológico de testimonios y contextos del Corán. ([fuente](https://corpuscoranicum.de/en)).
 222. The Metropolitan Museum of Art, *Folio from the Blue Qur’an*, n.º 2004.88. ([fuente](https://www.metmuseum.org/art/collection/search/454662)).
+223. The Metropolitan Museum of Art, *Calligraphy in Islamic Art*. Escrituras en libros, objetos y arquitectura. ([fuente](https://www.metmuseum.org/essays/calligraphy-in-islamic-art)).

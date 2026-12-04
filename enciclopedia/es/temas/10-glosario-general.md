@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 4348
+palabras: 4420
 fuentes:
   - "https://github.com/AlejandroPico/Relitree/blob/main/agentes.md"
   - "https://plato.stanford.edu/entries/concept-religion/"
@@ -246,6 +246,9 @@ fuentes:
   - "https://edinburghuniversitypress.com/book-the-qur-an.html"
   - "https://www.cambridge.org/core/journals/bulletin-of-the-school-of-oriental-and-african-studies/article/abs/jonathan-a-c-brown-hadith-muhammads-legacy-in-the-medieval-and-modern-world-foundations-of-islam-xii-308-pp-oxford-oneworld-publications-2009-1999-isbn-978-1-85168-663-6/D8A90014494EBE1083DBC2CEFF5C8CD1"
   - "https://corpuscoranicum.de/en"
+  - "https://aa.usno.navy.mil/faq/islamic"
+  - "https://www.islam.museum/es/exhibits/path-hajj-rites/"
+  - "https://www.metmuseum.org/art/collection/search/449537"
 ---
 
 # Glosario general
@@ -796,6 +799,10 @@ Masortí designa una red vinculada al [[judaismo-conservador|judaísmo conservad
 
 **Rasm.** Esqueleto consonántico del texto coránico. **Qira’at.** Tradiciones de lectura del Corán. **Matn.** Texto de un hadiz cuya cadena de transmisión recibe el nombre de isnad. La ficha [[islam|El islam por épocas]] explica cómo se relacionan estos términos con la escritura, la recitación y el estudio de los relatos de Mahoma. [220, 221, 222]
 
+**Hilal** (*hilāl*). Creciente lunar tenue cuya observación se usa para establecer el comienzo de un mes. **Hach** (*ḥajj*). Peregrinación mayor a La Meca en dhu al-hiyya. **Umra** (*ʿumra*). Peregrinación menor con ritos en La Meca. Véase [[islam/fundamentos/calendario-festividades-y-peregrinacion|Calendario, festividades y peregrinación]]. [223, 224]
+
+**Mihrab** (*miḥrāb*). Nicho o elemento arquitectónico de una mezquita que indica la quibla, dirección ritual hacia la Kaaba. El ejemplar de Isfahán fechado en 1354–1355 figura en [[islam/fundamentos/simbologia-y-arte-islamico|Simbología y arte islámico]]. [225]
+
 ## Fuentes
 
 - Relitree. [Guía para agentes y colaboradores](https://github.com/AlejandroPico/Relitree/blob/main/agentes.md).
@@ -1041,3 +1048,6 @@ Masortí designa una red vinculada al [[judaismo-conservador|judaísmo conservad
 220. Nicolai Sinai, *The Qur’an: A Historical-Critical Introduction*. Edinburgh University Press, 2017. ([fuente](https://edinburghuniversitypress.com/book-the-qur-an.html)).
 221. Jonathan A. C. Brown, *Hadith: Muhammad’s Legacy in the Medieval and Modern World*. Oneworld, 2009. Reseña bibliográfica de Christopher Melchert. ([fuente](https://www.cambridge.org/core/journals/bulletin-of-the-school-of-oriental-and-african-studies/article/abs/jonathan-a-c-brown-hadith-muhammads-legacy-in-the-medieval-and-modern-world-foundations-of-islam-xii-308-pp-oxford-oneworld-publications-2009-1999-isbn-978-1-85168-663-6/D8A90014494EBE1083DBC2CEFF5C8CD1)).
 222. Berlin-Brandenburgische Akademie der Wissenschaften, *Corpus Coranicum*. Edición y estudio filológico de testimonios y contextos del Corán. ([fuente](https://corpuscoranicum.de/en)).
+223. U.S. Naval Observatory, *The Islamic Calendar*. El creciente y el inicio de los meses. ([fuente](https://aa.usno.navy.mil/faq/islamic)).
+224. Islam Museum, *Los ritos del hach*. Secuencia, estaciones y vocabulario. ([fuente](https://www.islam.museum/es/exhibits/path-hajj-rites/)).
+225. The Metropolitan Museum of Art, *Mihrab (Prayer Niche)*, n.º 39.20. ([fuente](https://www.metmuseum.org/art/collection/search/449537)).

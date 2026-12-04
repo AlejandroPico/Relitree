@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="432" viewBox="0 0 880 432" role="img" aria-labelledby="titulo descripcion">
+  <title id="titulo">Los meses del calendario islámico</title>
+  <desc id="descripcion">Doce meses, desde muharram hasta dhu al-hiyya. Muharram, rayab, dhu al-qaʿda y dhu al-hiyya son los cuatro meses sagrados.</desc>
+  <style>
+    text { font-family: system-ui, sans-serif; fill: #f3efe2; }
+    .title { font-size: 32px; font-weight: 650; }
+    .sub { fill: #c1c9c0; font-size: 18px; }
+    .label { font-size: 23px; font-weight: 650; }
+    .note { fill: #c1c9c0; font-size: 17px; }
+    .date { fill: #f4cb82; font-size: 16px; font-weight: 700; }
+  </style>
+  <rect width="880" height="432" fill="#162621"/>
+  <text x="40" y="52" class="title">Los meses del calendario islámico</text>
+  <text x="40" y="85" class="sub">Doce meses lunares · 29 o 30 días por mes</text>
+  <g transform="translate(40 113)">
+    <path d="M0 0h248" stroke="#f4cb82" stroke-width="3"/>
+    <text x="0" y="27" class="date">1</text>
+    <text x="32" y="28" class="label" style="font-size:20px">Muharram</text>
+    <text x="32" y="51" class="note" style="font-size:15px">10 · Ashura</text>
+  </g>
+  <g transform="translate(316 113)">
+    <path d="M0 0h248" stroke="#587266" stroke-width="1"/>
+    <text x="0" y="27" class="date">2</text>
+    <text x="32" y="28" class="label" style="font-size:20px">Safar</text>
+    <text x="32" y="51" class="note" style="font-size:15px">20 · Arbaín</text>
+  </g>
+  <g transform="translate(592 113)">
+    <path d="M0 0h248" stroke="#587266" stroke-width="1"/>
+    <text x="0" y="27" class="date">3</text>
+    <text x="32" y="28" class="label" style="font-size:20px">Rabi al-awwal</text>
+    <text x="32" y="51" class="note" style="font-size:15px">Mawlid (fecha variable)</text>
+  </g>
+  <g transform="translate(40 181)">
+    <path d="M0 0h248" stroke="#587266" stroke-width="1"/>
+    <text x="0" y="27" class="date">4</text>
+    <text x="32" y="28" class="label" style="font-size:20px">Rabi al-thani</text>
+  </g>
+  <g transform="translate(316 181)">
+    <path d="M0 0h248" stroke="#587266" stroke-width="1"/>
+    <text x="0" y="27" class="date">5</text>
+    <text x="32" y="28" class="label" style="font-size:20px">Yumada al-ula</text>
+  </g>
+  <g transform="translate(592 181)">
+    <path d="M0 0h248" stroke="#587266" stroke-width="1"/>
+    <text x="0" y="27" class="date">6</text>
+    <text x="32" y="28" class="label" style="font-size:20px">Yumada al-thaniya</text>
+  </g>
+  <g transform="translate(40 249)">
+    <path d="M0 0h248" stroke="#f4cb82" stroke-width="3"/>
+    <text x="0" y="27" class="date">7</text>
+    <text x="32" y="28" class="label" style="font-size:20px">Rayab</text>
+    <text x="32" y="51" class="note" style="font-size:15px">Viaje Nocturno (tradición)</text>
+  </g>
+  <g transform="translate(316 249)">
+    <path d="M0 0h248" stroke="#587266" stroke-width="1"/>
+    <text x="0" y="27" class="date">8</text>
+    <text x="32" y="28" class="label" style="font-size:20px">Shaʿban</text>
+  </g>
+  <g transform="translate(592 249)">
+    <path d="M0 0h248" stroke="#587266" stroke-width="1"/>
+    <text x="0" y="27" class="date">9</text>
+    <text x="32" y="28" class="label" style="font-size:20px">Ramadán</text>
+    <text x="32" y="51" class="note" style="font-size:15px">Ayuno diario</text>
+  </g>
+  <g transform="translate(40 317)">
+    <path d="M0 0h248" stroke="#587266" stroke-width="1"/>
+    <text x="0" y="27" class="date">10</text>
+    <text x="32" y="28" class="label" style="font-size:20px">Shawwal</text>
+    <text x="32" y="51" class="note" style="font-size:15px">1 · Id al-Fitr</text>
+  </g>
+  <g transform="translate(316 317)">
+    <path d="M0 0h248" stroke="#f4cb82" stroke-width="3"/>
+    <text x="0" y="27" class="date">11</text>
+    <text x="32" y="28" class="label" style="font-size:20px">Dhu al-qaʿda</text>
+  </g>
+  <g transform="translate(592 317)">
+    <path d="M0 0h248" stroke="#f4cb82" stroke-width="3"/>
+    <text x="0" y="27" class="date">12</text>
+    <text x="32" y="28" class="label" style="font-size:20px">Dhu al-hiyya</text>
+    <text x="32" y="51" class="note" style="font-size:15px">8–13 · Ritos del hach</text>
+  </g>
+  <path d="M40 405h24" stroke="#f4cb82" stroke-width="3"/>
+  <text x="73" y="410" class="note">Mes sagrado</text>
+</svg>

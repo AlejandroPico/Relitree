@@ -4,6 +4,8 @@ El registro de entregas recoge el trabajo incorporado. Las fases pendientes deta
 
 ## Registro de entregas
 
+- [x] Relitree 1.8.19. Cerrada E27 con doce artículos completos. Publicados [Calendario, festividades y peregrinación](enciclopedia/es/religiones/islam/fundamentos/calendario-festividades-y-peregrinacion.md) (5.160 palabras de cuerpo) y [Simbología y arte islámico](enciclopedia/es/religiones/islam/fundamentos/simbologia-y-arte-islamico.md) (5.168), con tres figuras acreditadas por estudio. Revisados los seis temas de E01 y actualizados Textos, Simbología, Calendarios, Historiografía y Glosario. La documentación ceremonial y material de la entrega no añade datos comparables de demografía.
+
 - [x] Relitree 1.8.18. E27. Publicados [Profetas del Corán](enciclopedia/es/religiones/islam/fundamentos/profetas-del-coran.md) y [Ángeles, yinn y escatología](enciclopedia/es/religiones/islam/fundamentos/angeles-yinn-y-escatologia.md), con más de 5.000 palabras y dos figuras acreditadas por estudio.
 
 - [x] Relitree 1.8.17. E27. Publicados [Los cinco pilares](enciclopedia/es/religiones/islam/fundamentos/los-cinco-pilares.md), [Sharía y escuelas jurídicas](enciclopedia/es/religiones/islam/fundamentos/sharia-y-escuelas-juridicas.md) y [Teología islámica (kalam)](enciclopedia/es/religiones/islam/fundamentos/teologia-islamica-kalam.md). Cada estudio supera las 5.000 palabras de cuerpo e incluye dos figuras acreditadas.

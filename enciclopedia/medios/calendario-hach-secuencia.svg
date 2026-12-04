@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="432" viewBox="0 0 880 432" role="img" aria-labelledby="titulo descripcion">
+  <title id="titulo">Secuencia del hach</title>
+  <desc id="descripcion">Recorrido orientativo del 8 al 13 de dhu al-hiyya por Mina, Arafat, Muzdalifa y La Meca.</desc>
+  <style>
+    text { font-family: system-ui, sans-serif; fill: #f3efe2; }
+    .title { font-size: 32px; font-weight: 650; }
+    .sub { fill: #c1c9c0; font-size: 18px; }
+    .label { font-size: 23px; font-weight: 650; }
+    .note { fill: #c1c9c0; font-size: 17px; }
+    .date { fill: #f4cb82; font-size: 16px; font-weight: 700; }
+  </style>
+  <rect width="880" height="432" fill="#162621"/>
+  <text x="40" y="54" class="title">Secuencia del hach</text>
+  <text x="40" y="87" class="sub">Etapas principales de dhu al-hiyya</text>
+  <path d="M58 120v248" fill="none" stroke="#789d87" stroke-width="2"/>
+  <g transform="translate(58 133)">
+    <circle r="6" fill="#f4cb82"/>
+    <text x="23" y="6" class="date">8</text>
+    <text x="185" y="7" class="label">Mina</text>
+    <text x="453" y="6" class="note">Inicio del recorrido</text>
+  </g>
+  <g transform="translate(58 188)">
+    <circle r="6" fill="#f4cb82"/>
+    <text x="23" y="6" class="date">9</text>
+    <text x="185" y="7" class="label">Arafat</text>
+    <text x="453" y="6" class="note">Permanencia ritual</text>
+  </g>
+  <g transform="translate(58 243)">
+    <circle r="6" fill="#f4cb82"/>
+    <text x="23" y="6" class="date">NOCHE DEL 9</text>
+    <text x="185" y="7" class="label">Muzdalifa</text>
+    <text x="453" y="6" class="note">Estancia nocturna</text>
+  </g>
+  <g transform="translate(58 298)">
+    <circle r="6" fill="#f4cb82"/>
+    <text x="23" y="6" class="date">10</text>
+    <text x="185" y="7" class="label">Mina y La Meca</text>
+    <text x="453" y="6" class="note">Ritos y circunvalación</text>
+  </g>
+  <g transform="translate(58 353)">
+    <circle r="6" fill="#f4cb82"/>
+    <text x="23" y="6" class="date">11–13</text>
+    <text x="185" y="7" class="label">Mina</text>
+    <text x="453" y="6" class="note">Días de tashriq</text>
+  </g>
+  <text x="40" y="408" class="note">El orden de algunos ritos varía según la modalidad.</text>
+</svg>

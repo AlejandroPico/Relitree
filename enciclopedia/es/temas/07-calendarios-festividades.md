@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 4000
+palabras: 4062
 fuentes:
   - "https://aa.usno.navy.mil/faq/calendars"
   - "https://digitallibrary.un.org/record/4085431/files/A_AC.172_2025_L.2-EN.pdf"
@@ -213,6 +213,8 @@ fuentes:
   - "https://doi.org/10.1017/CHO9781139600507.012"
   - "https://deaps.osu.edu/text_objects/12724"
   - "https://rpl.hds.harvard.edu/sites/g/files/omnuum8216/files/rpl/files/islam-_pluralism_project_and_religious_literacy_project_harvard_divinity_school_june_8_2016.pdf"
+  - "https://aa.usno.navy.mil/faq/islamic"
+  - "https://ich.unesco.org/en/RL/provision-of-services-and-hospitality-during-the-arba-in-visitation-01474"
 ---
 
 # Calendarios y festividades del mundo
@@ -639,6 +641,8 @@ Los cultos de la [[fenicia|religión fenicia]] se investigan en testimonios loca
 
 Dentro del [[islam|islam]], las fechas gregorianas de ramadán y del hach varían de un año a otro. El calendario islámico cuenta doce meses lunares y el comienzo de un mes puede anunciarse con criterios locales de observación o de cálculo. La visita de Arafat tiene lugar el día nueve de du al-hiyya. [198, 199]
 
+[[islam/fundamentos/calendario-festividades-y-peregrinacion|Calendario, festividades y peregrinación]] distingue la conjunción calculada, la visibilidad del creciente y el anuncio de una fecha ritual. Id al-Fitr se sitúa el 1 de shawwal e Id al-Adha el 10 de dhu al-hiyya. En tradiciones chiíes, la visita de Arbaín el 20 de safar reúne redes de hospitalidad hacia Kerbala, documentadas por UNESCO en el centro y sur de Irak. [198–201]
+
 ## Fuentes
 
 - U.S. Naval Observatory. [Introduction to Calendars](https://aa.usno.navy.mil/faq/calendars).
@@ -852,3 +856,5 @@ Dentro del [[islam|islam]], las fechas gregorianas de ramadán y del hach varía
 197. [Universidad Estatal de Ohio, la inscripción de la Tarifa de Marsella](https://deaps.osu.edu/text_objects/12724).
 198. Harvard Divinity School y The Pluralism Project, *Introduction to Islam*. Presentación de creencias, prácticas y tradiciones. ([fuente](https://rpl.hds.harvard.edu/sites/g/files/omnuum8216/files/rpl/files/islam-_pluralism_project_and_religious_literacy_project_harvard_divinity_school_june_8_2016.pdf)).
 199. U.S. Naval Observatory, *Introduction to Calendars*. Convenciones y cómputo del calendario islámico. ([fuente](https://aa.usno.navy.mil/faq/calendars)).
+200. U.S. Naval Observatory, *The Islamic Calendar*. Visibilidad del creciente y reglas del cómputo tabular. ([fuente](https://aa.usno.navy.mil/faq/islamic)).
+201. UNESCO, *Provision of services and hospitality during the Arbaʿin visitation*. Redes de acogida en Irak. ([fuente](https://ich.unesco.org/en/RL/provision-of-services-and-hospitality-during-the-arba-in-visitation-01474)).

@@ -1,6 +1,8 @@
 # Relitree
 
-**Versión 1.8.18**
+**Versión 1.8.19**
+
+E27 completa. Publicados [Calendario, festividades y peregrinación](enciclopedia/es/religiones/islam/fundamentos/calendario-festividades-y-peregrinacion.md) y [Simbología y arte islámico](enciclopedia/es/religiones/islam/fundamentos/simbologia-y-arte-islamico.md) en Islam → Fundamentos del islam.
 
 La enciclopedia incorpora **Profetas del Corán** y **Ángeles, yinn y escatología** dentro de Islam → Fundamentos del islam.
 

@@ -498,9 +498,9 @@ Las primeras entregas cubren los movimientos judíos modernos. Los Saduceos se s
 
 ## Fase E27 · Islam · Fundamentos
 
-**Estado.** Diez de doce artículos completos. La versión 1.8.18 incorpora Profetas del Corán y Ángeles, yinn y escatología a Fundamentos del islam.
+**Estado.** Fase completa en la versión 1.8.19. Doce de doce artículos: el artículo principal y once estudios de Fundamentos del islam.
 
-- [x] [El islam por épocas](es/religiones/islam.md). 10.024 palabras de cuerpo y 13 figuras acreditadas. Artículo principal de la rama Islam.
+- [x] [El islam por épocas](es/religiones/islam.md). 10.031 palabras de cuerpo y 13 figuras acreditadas. Artículo principal de la rama Islam.
 - [x] [La vida de Mahoma (I): La Meca](es/religiones/islam/fundamentos/mahoma-la-meca.md). 5.133 palabras de cuerpo y dos figuras acreditadas.
 - [x] [La vida de Mahoma (II): Medina](es/religiones/islam/fundamentos/mahoma-medina.md). 5.097 palabras de cuerpo y dos figuras acreditadas.
 - [x] [El Corán](es/religiones/islam/fundamentos/el-coran.md). 5.124 palabras de cuerpo y dos figuras acreditadas.
@@ -510,8 +510,8 @@ Las primeras entregas cubren los movimientos judíos modernos. Los Saduceos se s
 - [x] [Teología islámica (kalam)](es/religiones/islam/fundamentos/teologia-islamica-kalam.md). 5.168 palabras de cuerpo y dos figuras acreditadas.
 - [x] [Profetas del Corán](es/religiones/islam/fundamentos/profetas-del-coran.md). 5.116 palabras de cuerpo y dos figuras acreditadas.
 - [x] [Ángeles, yinn y escatología](es/religiones/islam/fundamentos/angeles-yinn-y-escatologia.md). 5.046 palabras de cuerpo y dos figuras acreditadas.
-- Calendario, festividades y peregrinación
-- Simbología y arte islámico
+- [x] [Calendario, festividades y peregrinación](es/religiones/islam/fundamentos/calendario-festividades-y-peregrinacion.md). 5.160 palabras de cuerpo y tres figuras acreditadas.
+- [x] [Simbología y arte islámico](es/religiones/islam/fundamentos/simbologia-y-arte-islamico.md). 5.168 palabras de cuerpo y tres figuras acreditadas.
 
 ## Fase E28 · Islam · Califas y conquistas
 

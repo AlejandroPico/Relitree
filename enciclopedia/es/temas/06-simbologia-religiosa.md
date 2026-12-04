@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 4176
+palabras: 4227
 fuentes:
   - "https://resources.metmuseum.org/resources/metpublications/pdf/The_Art_of_South_and_Southeast_Asia_A_Resource_for_Educators.pdf"
   - "https://github.com/AlejandroPico/Relitree/blob/main/agentes.md"
@@ -209,6 +209,7 @@ fuentes:
   - "https://collections.louvre.fr/ark%3A/53355/cl010148025"
   - "https://www.metmuseum.org/learn/educators/curriculum-resources/~/media/Files/Learn/For%20Educators/Publications%20for%20Educators/Islamic%20Teacher%20Resource/Unit1.pdf"
   - "https://www.metmuseum.org/art/collection/search/449537"
+  - "https://www.metmuseum.org/es/essays/geometric-patterns-in-islamic-art"
 ---
 
 # Simbología religiosa comparada
@@ -629,6 +630,8 @@ La moneda de Tiro documenta la clava asociada a Melqart, motivo editorial con qu
 
 La decoración de un mihrab pone la escritura al servicio de un espacio orientado hacia La Meca. El ejemplar de Isfahán de 1354–1355 que ilustra la ficha general del [[islam|islam]] conserva inscripciones y un mosaico de piezas cerámicas. Su función difiere de la de los símbolos que identifican a Estados o instituciones. [193, 194]
 
+[[islam/fundamentos/simbologia-y-arte-islamico|Simbología y arte islámico]] compara la función del mihrab con patrones geométricos como la estrella de ocho puntas. Dos cuadrados de igual tamaño rotados 45 grados entre sí producen ese motivo. Su construcción puede describirse con independencia del significado que le otorguen quienes lo encargan o lo incorporan a un edificio. [194, 195]
+
 ## Fuentes
 
 - The Metropolitan Museum of Art. [The Art of South and Southeast Asia: A Resource for Educators](https://resources.metmuseum.org/resources/metpublications/pdf/The_Art_of_South_and_Southeast_Asia_A_Resource_for_Educators.pdf). Apartados de iconografía budista.
@@ -838,3 +841,4 @@ La decoración de un mihrab pone la escritura al servicio de un espacio orientad
 192. [Musée du Louvre, estela votiva con signo de Tanit y soclo](https://collections.louvre.fr/ark%3A/53355/cl010148025).
 193. The Metropolitan Museum of Art, *Islam and Religious Art*. Contextos de recitación, mezquita y peregrinación. ([fuente](https://www.metmuseum.org/learn/educators/curriculum-resources/~/media/Files/Learn/For%20Educators/Publications%20for%20Educators/Islamic%20Teacher%20Resource/Unit1.pdf)).
 194. The Metropolitan Museum of Art, *Mihrab (Prayer Niche)*, n.º 39.20. ([fuente](https://www.metmuseum.org/art/collection/search/449537)).
+195. The Metropolitan Museum of Art, *Geometric Patterns in Islamic Art*. Repetición y geometría ornamental. ([fuente](https://www.metmuseum.org/es/essays/geometric-patterns-in-islamic-art)).

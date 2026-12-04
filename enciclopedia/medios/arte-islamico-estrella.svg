@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="432" viewBox="0 0 880 432" role="img" aria-labelledby="titulo descripcion">
+  <title id="titulo">Construcción de una estrella de ocho puntas</title>
+  <desc id="descripcion">Un cuadrado y otro de igual tamaño rotado 45 grados alrededor de su centro forman el contorno de ocho puntas.</desc>
+  <style>
+    text { font-family: system-ui, sans-serif; fill: #f3efe2; }
+    .title { font-size: 32px; font-weight: 650; }
+    .sub { fill: #c1c9c0; font-size: 18px; }
+    .label { font-size: 23px; font-weight: 650; }
+    .note { fill: #c1c9c0; font-size: 17px; }
+    .date { fill: #f4cb82; font-size: 16px; font-weight: 700; }
+  </style>
+  <rect width="880" height="432" fill="#162621"/>
+  <text x="40" y="55" class="title">Construcción de una estrella de ocho puntas</text>
+  <text x="40" y="88" class="sub">Dos cuadrados del mismo tamaño comparten centro.</text>
+  <g transform="translate(156 223)" stroke-linejoin="round">
+    <circle r="77" fill="none" stroke="#668477" stroke-dasharray="3 5"/>
+    <rect x="-54" y="-54" width="108" height="108" fill="none" stroke="#9cd2b4" stroke-width="3"/>
+    <circle r="3" fill="#f3efe2"/>
+  </g>
+  <g transform="translate(440 223)" stroke-linejoin="round">
+    <circle r="77" fill="none" stroke="#668477" stroke-dasharray="3 5"/>
+    <rect x="-54" y="-54" width="108" height="108" fill="none" stroke="#9cd2b4" stroke-width="3"/>
+    <rect x="-54" y="-54" width="108" height="108" transform="rotate(45)" fill="none" stroke="#f4cb82" stroke-width="3"/>
+    <circle r="3" fill="#f3efe2"/>
+  </g>
+  <g transform="translate(724 223)" stroke-linejoin="round">
+    <circle r="77" fill="none" stroke="#668477" stroke-dasharray="3 5"/>
+    <polygon points="76.37,0 54,22.37 54,54 22.37,54 0,76.37 -22.37,54 -54,54 -54,22.37 -76.37,0 -54,-22.37 -54,-54 -22.37,-54 0,-76.37 22.37,-54 54,-54 54,-22.37" fill="#355748" stroke="#f4cb82" stroke-width="3"/>
+    <circle r="3" fill="#f3efe2"/>
+  </g>
+  <text x="156" y="354" text-anchor="middle" class="label">Cuadrado inicial</text>
+  <text x="440" y="354" text-anchor="middle" class="label">Giro de 45°</text>
+  <text x="724" y="354" text-anchor="middle" class="label">Contorno exterior</text>
+  <text x="440" y="394" text-anchor="middle" class="note">Ejemplo geométrico de elaboración propia</text>
+</svg>
