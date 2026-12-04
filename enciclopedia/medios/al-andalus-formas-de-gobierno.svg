@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="420" viewBox="0 0 880 420" role="img" aria-labelledby="title description">
+<title id="title">Cuatro formas de gobierno andalusí</title>
+<desc id="description">Provincia. Gobernadores omeyas. Relación con Ifriqiya y la casa de Damasco. Califato. Córdoba y Medina Azahara. Soberanía califal y competencia con otros califatos. Taifa. Capitales regionales. Alianzas, patronazgo cortesano y pagos de parias. Emirato nazarí. Granada y los puertos del sur. Gobierno dinástico, comercio y pactos con Castilla.</desc>
+<rect width="880" height="420" fill="#121d28"/>
+<g font-family="system-ui, sans-serif">
+<text x="42" y="58" font-size="29" font-weight="650" fill="#f3f5f7">Cuatro formas de gobierno andalusí</text>
+<path d="M43 85H837 M218 105V373" fill="none" stroke="#40586a" stroke-width="2"/>
+<circle cx="218" cy="124" r="5" fill="#84dcca"/>
+<text x="43" y="131" font-size="20" font-weight="650" fill="#84dcca">Provincia</text>
+<text x="246" y="131" font-size="21" font-weight="650" fill="#f3f5f7">Gobernadores omeyas</text>
+<text x="246" y="156" font-size="17" fill="#cfdae2">Relación con Ifriqiya y la casa de Damasco.</text>
+<circle cx="218" cy="196" r="5" fill="#84dcca"/>
+<text x="43" y="203" font-size="20" font-weight="650" fill="#84dcca">Califato</text>
+<text x="246" y="203" font-size="21" font-weight="650" fill="#f3f5f7">Córdoba y Medina Azahara</text>
+<text x="246" y="228" font-size="17" fill="#cfdae2">Soberanía califal y competencia con otros califatos.</text>
+<circle cx="218" cy="268" r="5" fill="#84dcca"/>
+<text x="43" y="275" font-size="20" font-weight="650" fill="#84dcca">Taifa</text>
+<text x="246" y="275" font-size="21" font-weight="650" fill="#f3f5f7">Capitales regionales</text>
+<text x="246" y="300" font-size="17" fill="#cfdae2">Alianzas, patronazgo cortesano y pagos de parias.</text>
+<circle cx="218" cy="340" r="5" fill="#84dcca"/>
+<text x="43" y="347" font-size="20" font-weight="650" fill="#84dcca">Emirato nazarí</text>
+<text x="246" y="347" font-size="21" font-weight="650" fill="#f3f5f7">Granada y los puertos del sur</text>
+<text x="246" y="372" font-size="17" fill="#cfdae2">Gobierno dinástico, comercio y pactos con Castilla.</text>
+</g>
+</svg>

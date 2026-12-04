@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 4820
+palabras: 4875
 fuentes:
   - "https://ich.unesco.org/en/RL/vedic-chanting-00062"
   - "https://suttacentral.net/about"
@@ -246,6 +246,7 @@ fuentes:
   - "https://sunnah.com/bukhari:4987"
   - "https://doi.org/10.1017/S0041977X19000338"
   - "https://www.cambridge.org/core/journals/international-journal-of-middle-east-studies/article/abs/reexamination-of-three-current-explanations-for-almamuns-introduction-of-the-mihna/7DC51FB0E209B4FBEB7F5EF16B4CA230"
+  - "https://www.iranicaonline.org/articles/sahifa-al-sajjadiya/"
 ---
 
 # Textos sagrados del mundo comparados
@@ -710,6 +711,8 @@ El estudio de [[islam/califas-y-conquistas/uzman|Uzmán]] pone en relación el r
 
 En el siglo IX, la *mihna* hizo de una afirmación acerca del Corán una cuestión de obediencia a una decisión califal. [[islam/califas-y-conquistas/el-califato-abasi|El califato abasí]] sitúa el examen de determinados jueces y especialistas dentro de una historia de las relaciones entre el gobierno y los intérpretes autorizados. Nawas examina las explicaciones propuestas para la decisión de al-Mamún. [229]
 
+La tradición estudiada en [[islam/califas-y-conquistas/los-doce-imanes|Los doce imanes]] atribuye al cuarto imán la *Sahifa al-Sayyadiyya*, una colección de súplicas. Sus recensiones y la historia de su uso devocional se examinan por separado de su atribución. Es un caso para comparar qué autoridad tienen la oración, las colecciones de hadiz y el Corán en una misma tradición. [230]
+
 El comentario del folio en [[islam/fundamentos/simbologia-y-arte-islamico|Simbología y arte islámico]] permite distinguir las marcas de división y las decisiones técnicas del taller, como el contraste entre el oro y el pergamino teñido. Una fotografía de colección documenta una página y su soporte, y el cotejo con otros folios permite reconstruir la secuencia del volumen. [222, 223]
 
 ## Fuentes
@@ -957,3 +960,4 @@ El comentario del folio en [[islam/fundamentos/simbologia-y-arte-islamico|Simbol
 227. Al-Bujari, *Ṣaḥīḥ*, 4987. Hojas de Hafsa y distribución de copias. ([fuente](https://sunnah.com/bukhari:4987)).
 228. Marijn van Putten, *The Grace of God as evidence for a written Uthmanic archetype*. Comparación de grafías en manuscritos. ([fuente](https://doi.org/10.1017/S0041977X19000338)).
 229. John A. Nawas, *A Reexamination of Three Current Explanations for al-Maʾmun's Introduction of the Miḥna*. ([fuente](https://www.cambridge.org/core/journals/international-journal-of-middle-east-studies/article/abs/reexamination-of-three-current-explanations-for-almamuns-introduction-of-the-mihna/7DC51FB0E209B4FBEB7F5EF16B4CA230)).
+230. Encyclopaedia Iranica. [Al-Ṣaḥīfa al-Sajjādiya](https://www.iranicaonline.org/articles/sahifa-al-sajjadiya/).

@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="420" viewBox="0 0 880 420" role="img" aria-labelledby="title description">
+<title id="title">Al-Ándalus del siglo VIII al XV</title>
+<desc id="description">711–756. Conquista y provincia omeya. Gobernadores vinculados al gobierno de los omeyas. 756–1031. Emirato y califato de Córdoba. Independencia en 756. Proclamación califal en 929. Siglos XI–XIII. Taifas y dinastías magrebíes. Almorávides y almohades gobiernan territorios peninsulares. 1232–1492. Dinastía nazarí. Gobierno en Granada desde 1238. Capitulación en 1492.</desc>
+<rect width="880" height="420" fill="#121d28"/>
+<g font-family="system-ui, sans-serif">
+<text x="42" y="58" font-size="29" font-weight="650" fill="#f3f5f7">Al-Ándalus del siglo VIII al XV</text>
+<path d="M43 85H837 M218 105V373" fill="none" stroke="#40586a" stroke-width="2"/>
+<circle cx="218" cy="124" r="5" fill="#84dcca"/>
+<text x="43" y="131" font-size="20" font-weight="650" fill="#84dcca">711–756</text>
+<text x="246" y="131" font-size="21" font-weight="650" fill="#f3f5f7">Conquista y provincia omeya</text>
+<text x="246" y="156" font-size="17" fill="#cfdae2">Gobernadores vinculados al gobierno de los omeyas.</text>
+<circle cx="218" cy="196" r="5" fill="#84dcca"/>
+<text x="43" y="203" font-size="20" font-weight="650" fill="#84dcca">756–1031</text>
+<text x="246" y="203" font-size="21" font-weight="650" fill="#f3f5f7">Emirato y califato de Córdoba</text>
+<text x="246" y="228" font-size="17" fill="#cfdae2">Independencia en 756. Proclamación califal en 929.</text>
+<circle cx="218" cy="268" r="5" fill="#84dcca"/>
+<text x="43" y="275" font-size="20" font-weight="650" fill="#84dcca">Siglos XI–XIII</text>
+<text x="246" y="275" font-size="21" font-weight="650" fill="#f3f5f7">Taifas y dinastías magrebíes</text>
+<text x="246" y="300" font-size="17" fill="#cfdae2">Almorávides y almohades gobiernan territorios peninsulares.</text>
+<circle cx="218" cy="340" r="5" fill="#84dcca"/>
+<text x="43" y="347" font-size="20" font-weight="650" fill="#84dcca">1232–1492</text>
+<text x="246" y="347" font-size="21" font-weight="650" fill="#f3f5f7">Dinastía nazarí</text>
+<text x="246" y="372" font-size="17" fill="#cfdae2">Gobierno en Granada desde 1238. Capitulación en 1492.</text>
+</g>
+</svg>

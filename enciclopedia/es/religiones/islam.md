@@ -1,7 +1,7 @@
 ---
 estado: completo
 fase: E27
-palabras: 10028
+palabras: 10034
 titulo_indice: Islam
 ficha_resumen: {"Origen": "Arabia occidental, siglo VII", "Figura central": "Mahoma, reconocido como profeta en el islam", "Texto sagrado": "Corán", "Centros de peregrinación": "La Meca y Medina. Otros santuarios según la tradición", "Tradiciones": "Sunismo, chiismo e ibadismo, con escuelas jurídicas y corrientes de piedad diversas", "Afiliación mundial": "Unos 2.023 millones de personas en 2020, según Pew Research Center"}
 fuentes:
@@ -112,7 +112,7 @@ Al tercer califa, [[islam/califas-y-conquistas/uzman|Uzmán]], la tradición atr
 
 ### De la guerra civil a las identidades confesionales
 
-El recuerdo de aquella crisis siguió cambiando a medida que se formaban escuelas, dinastías y comunidades. En el [[sunismo|islam suní]], Abu Bakr, Úmar, Uzmán y Alí son recordados de manera convencional como los cuatro califas bien guiados. Las tradiciones [[chiismo|chiíes]] atribuyen una autoridad singular a Alí y a miembros de la familia del profeta. El martirio de Huseín, hijo de Alí y nieto de Mahoma, en [[islam/califas-y-conquistas/la-segunda-fitna-y-kerbala|Kerbala en 680]], se convirtió en un acontecimiento decisivo para la devoción chií. Sus conmemoraciones, especialmente en Ashura, adoptan formas diversas según la comunidad. La elaboración de doctrinas sobre el imamato y las cadenas de transmisión fue un proceso de generaciones. [1–3, 10]
+El recuerdo de aquella crisis siguió cambiando a medida que se formaban escuelas, dinastías y comunidades. En el [[sunismo|islam suní]], Abu Bakr, Úmar, Uzmán y Alí son recordados de manera convencional como los cuatro califas bien guiados. Las tradiciones [[chiismo|chiíes]] atribuyen una autoridad singular a Alí y a miembros de la familia del profeta. El martirio de Huseín, hijo de Alí y nieto de Mahoma, en [[islam/califas-y-conquistas/la-segunda-fitna-y-kerbala|Kerbala en 680]], se convirtió en un acontecimiento decisivo para la devoción chií. Sus conmemoraciones, especialmente en Ashura, adoptan formas diversas según la comunidad. Las doctrinas sobre el imamato, entre ellas la del [[islam/califas-y-conquistas/los-doce-imanes|chiismo duodecimano]], y las cadenas de transmisión se elaboraron a lo largo de generaciones. [1–3, 10]
 
 Los textos relacionan el [[jariyismo|jariyismo]] con rupturas surgidas en la época de Alí, pero agrupan bajo esa denominación a grupos con posiciones dispares. El [[ibadismo|ibadismo]] es una tradición viva, particularmente presente en Omán y en comunidades del norte de África. Sus estudiosos discuten la utilidad de etiquetas polémicas procedentes de adversarios antiguos. La selección de un dirigente piadoso y la posibilidad de exigirle cuentas constituyeron preocupaciones de varias corrientes tempranas. Cada tradición conservó sus propias interpretaciones, trayectorias institucionales y maneras de entender sus orígenes. [2, 10]
 
@@ -150,7 +150,7 @@ Entre los siglos IX y X se consolidaron grandes colecciones de hadices y método
 
 ### Una geografía de centros simultáneos
 
-En al-Ándalus, un miembro de la familia omeya estableció un emirato en Córdoba en 756. En 929, Abd al-Rahmán III tomó el título califal. Ese mismo siglo, los fatimíes, de filiación [[ismailismo|ismailí]], ya habían constituido otro califato en el norte de África y más tarde establecieron su centro en Egipto, donde fundaron El Cairo en 969. [[islam/califas-y-conquistas/el-califato-abasi|El califato abasí]] siguió en Bagdad. La simultaneidad de los tres centros muestra que una comunidad con instituciones compartidas podía habitar órdenes políticos que rivalizaban y justificaban su autoridad de manera distinta. [2, 13, 16]
+En [[islam/califas-y-conquistas/al-andalus|al-Ándalus]], un miembro de la familia omeya estableció un emirato en Córdoba en 756. En 929, Abd al-Rahmán III tomó el título califal. Ese mismo siglo, [[islam/califas-y-conquistas/el-califato-fatimi|los fatimíes]], de filiación [[ismailismo|ismailí]], ya habían constituido otro califato en el norte de África y más tarde establecieron su centro en Egipto, donde fundaron El Cairo en 969. [[islam/califas-y-conquistas/el-califato-abasi|El califato abasí]] siguió en Bagdad. La simultaneidad de los tres centros muestra que una comunidad con instituciones compartidas podía habitar órdenes políticos que rivalizaban y justificaban su autoridad de manera distinta. [2, 13, 16]
 
 El conocimiento de al-Ándalus exige alternar varias escalas. El periodo cordobés reunió artesanos, estudiosos y funcionarios de distintas religiones. Las fronteras se transformaron con guerras y pactos entre poderes musulmanes y cristianos. También hubo medidas de coerción religiosa, como las conversiones o exilios que sufrieron judíos y cristianos bajo determinados gobernantes almohades. Las trayectorias familiares dejaron huellas diferentes de las cronologías de corte. El reino nazarí de Granada, establecido en el siglo XIII, perduró hasta 1492. Después de la conquista, la suerte de sus habitantes musulmanes dependió de capitulaciones, medidas de conversión y controles que se agravaron con el tiempo. [13, 16, 17]
 

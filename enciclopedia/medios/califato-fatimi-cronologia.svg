@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="420" viewBox="0 0 880 420" role="img" aria-labelledby="title description">
+<title id="title">El califato fatimí, 909–1171</title>
+<desc id="description">909. Fundación en Ifriqiya. Los partidarios de al-Mahdi derrotan a los aglabíes. 969 y 973. Conquista de Egipto y traslado de la corte. Se funda El Cairo en 969. Al-Muizz llega en 973. 1094. Sucesión disputada. Se consolidan las ramas nizarí y mustaʿlí. 1171. Fin del califato en Egipto. Saladino restablece el reconocimiento de Bagdad.</desc>
+<rect width="880" height="420" fill="#121d28"/>
+<g font-family="system-ui, sans-serif">
+<text x="42" y="58" font-size="29" font-weight="650" fill="#f3f5f7">El califato fatimí, 909–1171</text>
+<path d="M43 85H837 M218 105V373" fill="none" stroke="#40586a" stroke-width="2"/>
+<circle cx="218" cy="124" r="5" fill="#84dcca"/>
+<text x="43" y="131" font-size="20" font-weight="650" fill="#84dcca">909</text>
+<text x="246" y="131" font-size="21" font-weight="650" fill="#f3f5f7">Fundación en Ifriqiya</text>
+<text x="246" y="156" font-size="17" fill="#cfdae2">Los partidarios de al-Mahdi derrotan a los aglabíes.</text>
+<circle cx="218" cy="196" r="5" fill="#84dcca"/>
+<text x="43" y="203" font-size="20" font-weight="650" fill="#84dcca">969 y 973</text>
+<text x="246" y="203" font-size="21" font-weight="650" fill="#f3f5f7">Conquista de Egipto y traslado de la corte</text>
+<text x="246" y="228" font-size="17" fill="#cfdae2">Se funda El Cairo en 969. Al-Muizz llega en 973.</text>
+<circle cx="218" cy="268" r="5" fill="#84dcca"/>
+<text x="43" y="275" font-size="20" font-weight="650" fill="#84dcca">1094</text>
+<text x="246" y="275" font-size="21" font-weight="650" fill="#f3f5f7">Sucesión disputada</text>
+<text x="246" y="300" font-size="17" fill="#cfdae2">Se consolidan las ramas nizarí y mustaʿlí.</text>
+<circle cx="218" cy="340" r="5" fill="#84dcca"/>
+<text x="43" y="347" font-size="20" font-weight="650" fill="#84dcca">1171</text>
+<text x="246" y="347" font-size="21" font-weight="650" fill="#f3f5f7">Fin del califato en Egipto</text>
+<text x="246" y="372" font-size="17" fill="#cfdae2">Saladino restablece el reconocimiento de Bagdad.</text>
+</g>
+</svg>

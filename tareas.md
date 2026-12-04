@@ -4,6 +4,8 @@ El registro de entregas recoge el trabajo incorporado. Las fases pendientes deta
 
 ## Registro de entregas
 
+- [x] Relitree 1.8.24. Completada E28 con [Al-Ándalus](enciclopedia/es/religiones/islam/califas-y-conquistas/al-andalus.md) (5.088 palabras), [El califato fatimí](enciclopedia/es/religiones/islam/califas-y-conquistas/el-califato-fatimi.md) (5.025 palabras) y [Los doce imanes](enciclopedia/es/religiones/islam/califas-y-conquistas/los-doce-imanes.md) (5.046 palabras), con tres figuras por estudio. Revisados y actualizados los seis temas de E01.
+
 - [x] Relitree 1.8.23. E28 alcanza nueve de doce estudios. Publicados [La primera fitna](enciclopedia/es/religiones/islam/califas-y-conquistas/la-primera-fitna.md) (5.074 palabras), [La segunda fitna y Kerbala](enciclopedia/es/religiones/islam/califas-y-conquistas/la-segunda-fitna-y-kerbala.md) (5.037 palabras), [El califato omeya](enciclopedia/es/religiones/islam/califas-y-conquistas/el-califato-omeya.md) (5.034 palabras) y [El califato abasí](enciclopedia/es/religiones/islam/califas-y-conquistas/el-califato-abasi.md) (5.042 palabras), con tres figuras por estudio. Revisados y actualizados los seis temas de E01.
 
 - [x] Relitree 1.8.22. E28 alcanza cinco de doce estudios. Publicados [Uzmán](enciclopedia/es/religiones/islam/califas-y-conquistas/uzman.md) (5.119 palabras), [Alí](enciclopedia/es/religiones/islam/califas-y-conquistas/ali.md) (5.109 palabras) y [Las grandes conquistas](enciclopedia/es/religiones/islam/califas-y-conquistas/las-grandes-conquistas.md) (5.078 palabras), con tres figuras por estudio. Revisados y actualizados los seis temas de E01.

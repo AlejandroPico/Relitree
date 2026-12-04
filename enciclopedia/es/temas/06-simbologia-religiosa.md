@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 4390
+palabras: 4431
 fuentes:
   - "https://resources.metmuseum.org/resources/metpublications/pdf/The_Art_of_South_and_Southeast_Asia_A_Resource_for_Educators.pdf"
   - "https://github.com/AlejandroPico/Relitree/blob/main/agentes.md"
@@ -215,6 +215,7 @@ fuentes:
   - "https://www.scientology.org/what-is-dianetics/basic-principles-of-scientology/dianetics-understanding-the-mind.html"
   - "https://www.metmuseum.org/art/collection/search/935833"
   - "https://collections.qm.org.qa/en/objects/umayyad-dinar-g1"
+  - "https://www.metmuseum.org/es/essays/the-art-of-the-fatimid-period-909-1171"
 ---
 
 # Simbología religiosa comparada
@@ -645,6 +646,8 @@ El nombre de [[islam/califas-y-conquistas/ali|Alí]] y la espada Dhu l-Fiqar apa
 
 [[islam/califas-y-conquistas/el-califato-omeya|El califato omeya]] sigue la incorporación de inscripciones religiosas en diversas emisiones de moneda y las reformas de Abd al-Malik. La ficha de un dinar en Qatar Museums permite observar cómo una moneda transmite, a la vez, fórmulas religiosas, autoridad política y datos sobre su fabricación. [200]
 
+[[islam/califas-y-conquistas/el-califato-fatimi|El califato fatimí]] examina cómo las inscripciones de la mezquita de al-Aqmar se situaron en una fachada de El Cairo de 1125. La relación entre fórmulas, superficie monumental y recorrido urbano ayuda a delimitar quién podía verlas y en qué contexto. [201]
+
 [[islam/fundamentos/simbologia-y-arte-islamico|Simbología y arte islámico]] compara la función del mihrab con patrones geométricos como la estrella de ocho puntas. Dos cuadrados de igual tamaño rotados 45 grados entre sí producen ese motivo. Su construcción puede describirse con independencia del significado que le otorguen quienes lo encargan o lo incorporan a un edificio. [194, 195]
 
 ## Fuentes
@@ -862,3 +865,4 @@ El nombre de [[islam/califas-y-conquistas/ali|Alí]] y la espada Dhu l-Fiqar apa
 198. Iglesia de Cienciología, *Dianetics: Understanding the Mind*. Descripción institucional del símbolo. ([fuente](https://www.scientology.org/what-is-dianetics/basic-principles-of-scientology/dianetics-understanding-the-mind.html)).
 199. The Metropolitan Museum of Art, *Calligraphic Composition with Tughras*. Nombre de Alí y lema sobre Dhu l-Fiqar. ([fuente](https://www.metmuseum.org/art/collection/search/935833)).
 200. Museum of Islamic Art, Qatar Museums, *Umayyad Dinar. Descripción de la pieza y de la reforma de 77 AH*. ([fuente](https://collections.qm.org.qa/en/objects/umayyad-dinar-g1)).
+201. The Metropolitan Museum of Art. [The Art of the Fatimid Period (909–1171)](https://www.metmuseum.org/es/essays/the-art-of-the-fatimid-period-909-1171).

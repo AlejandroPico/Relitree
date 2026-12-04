@@ -501,7 +501,7 @@ Las primeras entregas cubren los movimientos judíos modernos. Los Saduceos se s
 
 **Estado.** Fase completa en la versión 1.8.19. Doce de doce artículos: el artículo principal y once estudios de Fundamentos del islam.
 
-- [x] [El islam por épocas](es/religiones/islam.md). 10.028 palabras de cuerpo y 13 figuras acreditadas. Artículo principal de la rama Islam.
+- [x] [El islam por épocas](es/religiones/islam.md). 10.034 palabras de cuerpo y 13 figuras acreditadas. Artículo principal de la rama Islam.
 - [x] [La vida de Mahoma (I): La Meca](es/religiones/islam/fundamentos/mahoma-la-meca.md). 5.133 palabras de cuerpo y dos figuras acreditadas.
 - [x] [La vida de Mahoma (II): Medina](es/religiones/islam/fundamentos/mahoma-medina.md). 5.097 palabras de cuerpo y dos figuras acreditadas.
 - [x] [El Corán](es/religiones/islam/fundamentos/el-coran.md). 5.124 palabras de cuerpo y dos figuras acreditadas.
@@ -516,7 +516,7 @@ Las primeras entregas cubren los movimientos judíos modernos. Los Saduceos se s
 
 ## Fase E28 · Islam · Califas y conquistas
 
-**Estado.** 9 de 12 artículos completos. La versión 1.8.23 publica las dos fitnas y los estudios sobre los califatos omeya y abasí.
+**Fase completada.** 12 de 12 artículos completos. La versión 1.8.24 cierra E28 con Al-Ándalus, El califato fatimí y Los doce imanes.
 
 - [x] [Abu Bakr](es/religiones/islam/califas-y-conquistas/abu-bakr.md). Saqifa, ridda, custodia del Corán y sucesión. 5.087 palabras de cuerpo y dos figuras acreditadas.
 - [x] [Umar](es/religiones/islam/califas-y-conquistas/umar.md). Conquistas, administración provincial, calendario y consulta sucesoria. 5.024 palabras de cuerpo y tres figuras acreditadas.
@@ -527,9 +527,9 @@ Las primeras entregas cubren los movimientos judíos modernos. Los Saduceos se s
 - [x] [La segunda fitna y Kerbala](es/religiones/islam/califas-y-conquistas/la-segunda-fitna-y-kerbala.md). Disputas sucesorias, muerte de Husayn y consecuencias políticas. 5.037 palabras de cuerpo y tres figuras acreditadas.
 - [x] [El califato omeya](es/religiones/islam/califas-y-conquistas/el-califato-omeya.md). La dinastía de Damasco, su expansión y sus estructuras provinciales. 5.034 palabras de cuerpo y tres figuras acreditadas.
 - [x] [El califato abasí](es/religiones/islam/califas-y-conquistas/el-califato-abasi.md). La revolución abasí, Bagdad y la evolución del poder califal. 5.042 palabras de cuerpo y tres figuras acreditadas.
-- [ ] Al-Ándalus. Conquista, emirato, califato y trayectorias políticas posteriores.
-- [ ] El califato fatimí. Origen ismailí, expansión norteafricana y gobierno desde El Cairo.
-- [ ] Los doce imanes. Secuencia de los imanes y desarrollo de la tradición chií duodecimana.
+- [x] [Al-Ándalus](es/religiones/islam/califas-y-conquistas/al-andalus.md). Conquista, emirato, califato y trayectorias políticas posteriores. 5.088 palabras de cuerpo y tres figuras acreditadas.
+- [x] [El califato fatimí](es/religiones/islam/califas-y-conquistas/el-califato-fatimi.md). Origen ismailí, expansión norteafricana y gobierno desde El Cairo. 5.025 palabras de cuerpo y tres figuras acreditadas.
+- [x] [Los doce imanes](es/religiones/islam/califas-y-conquistas/los-doce-imanes.md). Secuencia de los imanes y desarrollo de la tradición chií duodecimana. 5.046 palabras de cuerpo y tres figuras acreditadas.
 
 ## Fase E29 · Islam · Imperios, guerras y época moderna
 

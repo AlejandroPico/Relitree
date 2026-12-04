@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 4249
+palabras: 4297
 fuentes:
   - "https://aa.usno.navy.mil/faq/calendars"
   - "https://digitallibrary.un.org/record/4085431/files/A_AC.172_2025_L.2-EN.pdf"
@@ -651,6 +651,8 @@ En tradiciones chiíes, el 18 de dhu al-hiyya se conmemora Gadir Jumm, episodio 
 
 [[islam/califas-y-conquistas/la-segunda-fitna-y-kerbala|La segunda fitna y Kerbala]] relaciona el martirio de Husayn con la historia de Ashura y Arbaín. La documentación de la UNESCO permite examinar un elemento de la peregrinación contemporánea a Kerbala: la provisión de alimentos, alojamiento y otros servicios por parte de voluntarios en Irak. [206]
 
+En la tradición de [[islam/califas-y-conquistas/los-doce-imanes|Los doce imanes]], la fecha de Gadir Jumm remite al anuncio que los chiíes interpretan como designación de Alí. La fecha litúrgica del 18 de dhu al-hiyya pertenece al calendario lunar. Sus formas de conmemoración en Irán, Irak y otros lugares tienen historias propias. [207]
+
 [[islam/fundamentos/calendario-festividades-y-peregrinacion|Calendario, festividades y peregrinación]] distingue la conjunción calculada, la visibilidad del creciente y el anuncio de una fecha ritual. Id al-Fitr se sitúa el 1 de shawwal e Id al-Adha el 10 de dhu al-hiyya. En tradiciones chiíes, la visita de Arbaín el 20 de safar reúne redes de hospitalidad hacia Kerbala, documentadas por UNESCO en el centro y sur de Irak. [198–201]
 
 ## Una expectativa fechada en el millerismo
@@ -877,3 +879,4 @@ Dentro del [[millerismo]], Samuel S. Snow vinculó la expectativa del retorno de
 204. Nabia Abbott, *The Rise of the North Arabic Script*. Estudio de PERF 558. ([fuente](https://oi.uchicago.edu/sites/default/files/uploads/shared/docs/oip50.pdf)).
 205. Encyclopaedia Iranica, *Ḡadīr Ḵomm*. Acontecimiento, transmisión y conmemoración. ([fuente](https://www.iranicaonline.org/articles/gadir-komm-/)).
 206. UNESCO, *Provision of services and hospitality during the Arba’in visitation*. ([fuente](https://ich.unesco.org/en/RL/provision-of-services-and-hospitality-during-the-arba-in-visitation-01474)).
+207. Encyclopaedia Iranica. [Ḡadir Ḵomm. Transmisión, interpretación y conmemoración](https://www.iranicaonline.org/articles/gadir-komm-/).

@@ -180,7 +180,9 @@ La versión 1.8.21 inició E28 con Abu Bakr y Umar. E03 muestra con casillas sus
 
 La versión 1.8.22 completa Uzmán, Alí y Las grandes conquistas.
 
-La versión 1.8.23 completa La primera fitna, La segunda fitna y Kerbala, El califato omeya y El califato abasí. Los tres estudios pendientes de E28 son Al-Ándalus, El califato fatimí y Los doce imanes.
+La versión 1.8.23 completa La primera fitna, La segunda fitna y Kerbala, El califato omeya y El califato abasí.
+
+La versión 1.8.24 completa E28 con Al-Ándalus, El califato fatimí y Los doce imanes. La fase E29 comienza con La yihad: concepto e historia.
 
 ## Mantenimiento acumulativo de E01
 

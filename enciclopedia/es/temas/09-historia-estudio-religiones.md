@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 4478
+palabras: 4537
 fuentes:
   - "https://www.press.jhu.edu/books/title/1644/genealogies-religion"
   - "https://plato.stanford.edu/entries/concept-religion/"
@@ -285,6 +285,7 @@ fuentes:
   - "https://academic.oup.com/book/8441"
   - "https://ora.ox.ac.uk/objects/uuid:8a5a1763-7371-4feb-a65c-b4227f6a45f0"
   - "https://doi.org/10.1093/jis/etac001"
+  - "https://geniza.princeton.edu/en/about/faq/"
 ---
 
 # Historia del estudio de las religiones
@@ -737,6 +738,8 @@ Para la sucesión de [[islam/califas-y-conquistas/abu-bakr|Abu Bakr]], Madelung 
 
 El arbitraje de Siffin ofrece un caso de crítica documental dentro de [[islam/califas-y-conquistas/la-primera-fitna|la primera fitna]]. Las fórmulas, los nombres y los compromisos de las versiones conservadas se pueden comparar con otros documentos políticos tempranos. El análisis atiende tanto a la situación del siglo VII como a la transmisión del texto en obras posteriores. [263]
 
+Para estudiar [[islam/califas-y-conquistas/el-califato-fatimi|El califato fatimí]], las crónicas palatinas se pueden poner en relación con cartas y cuentas de la Geniza de El Cairo. Mientras unas ofrecen secuencias de gobierno y ceremonias, los papeles conservados en la sinagoga Ben Ezra permiten conocer prácticas de familias y mercaderes. Sus criterios de conservación afectan a lo que puede representarse con cada conjunto. [264]
+
 La exposición del British Museum sobre el hach (2012) reunió objetos de caravanas, certificados, testimonios de viajeros y fotografías. [[islam/fundamentos/calendario-festividades-y-peregrinacion|Calendario, festividades y peregrinación]] usa esa diversidad de fuentes para separar lo que cada género permite conocer sobre el viaje, desde el cumplimiento declarado de los ritos hasta la transformación de las rutas y las ciudades. [253]
 
 ## Fuentes
@@ -1023,3 +1026,4 @@ La exposición del British Museum sobre el hach (2012) reunió objetos de carava
 261. Petra M. Sijpesteijn, *Shaping a Muslim State*. Papiros administrativos egipcios. ([fuente](https://academic.oup.com/book/8441)).
 262. Tahera Qutbuddin (ed.), *Nahj al-Balāghah: The Wisdom and Eloquence of ʿAlī*. ([fuente](https://ora.ox.ac.uk/objects/uuid:8a5a1763-7371-4feb-a65c-b4227f6a45f0)).
 263. Journal of Islamic Studies, *The Ṣiffīn Arbitration Agreement and statecraft in early Islamic political documents*. ([fuente](https://doi.org/10.1093/jis/etac001)).
+264. Princeton Geniza Project. [FAQ. Procedencia, cronología y clases de documentos](https://geniza.princeton.edu/en/about/faq/).
