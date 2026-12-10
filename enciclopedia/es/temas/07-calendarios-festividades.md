@@ -1,8 +1,10 @@
 ---
 estado: borrador
 fase: E01
-palabras: 4660
+palabras: 4700
 fuentes:
+  - "https://livrepository.liverpool.ac.uk/3174783/1/433772.pdf#page=76"
+  - "https://wellcomecollection.org/works/jyck2p26"
   - "https://www.routledge.com/The-Birth-of-The-Prophet-Muhammad/Katz/p/book/9780415551878"
   - "https://undpress.nd.edu/9780268106720/defending-muhammad-in-modernity/"
   - "https://seekersguidance.org/answers/hanafi-fiqh/the-hanafi-asr-time/"
@@ -697,6 +699,10 @@ La ficha de la [[hanafi|escuela hanafí]] compara dos opiniones sobre el comienz
 
 El [[barelvi|Movimiento barelví]] concede un lugar destacado a la conmemoración profética. Autores del [[deobandi|Movimiento deobandí]] debatieron la regulación de determinados actos y los efectos de fijar una celebración. En la comparación se distinguen la fecha lunar, el programa de cada reunión y la interpretación de sus gestos. [218, 219]
 
+## Comienzo del mes y conmemoraciones locales
+
+La [[maliki|escuela malikí]] examina el avistamiento y el testimonio al determinar el inicio de Ramadán. Las fichas de [[sufismo|Sufismo]] y [[qadiriyya|Qadiriyya]] explican aniversarios de maestros y su calendario local, incluida la conmemoración surasiática de Abd al-Qadir conocida como Gyarhwin Sharif. [216, 218, 220, 221]
+
 ## Fuentes
 
 - U.S. Naval Observatory. [Introduction to Calendars](https://aa.usno.navy.mil/faq/calendars).
@@ -930,3 +936,5 @@ El [[barelvi|Movimiento barelví]] concede un lugar destacado a la conmemoració
 217. Faraz Rabbani. [The Hanafi ʿAsr Time](https://seekersguidance.org/answers/hanafi-fiqh/the-hanafi-asr-time/).
 218. SherAli Tareen. [Defending Muḥammad in Modernity](https://undpress.nd.edu/9780268106720/defending-muhammad-in-modernity/).
 219. Marion Holmes Katz. [The Birth of the Prophet Muhammad: Devotional Piety in Sunni Islam](https://www.routledge.com/The-Birth-of-The-Prophet-Muhammad/Katz/p/book/9780415551878).
+220. Ibn Rushd, traducción de Imran Ahsan Khan Nyazee. [The Distinguished Jurist’s Primer: A Translation of Bidāyat al-mujtahid](https://wellcomecollection.org/works/jyck2p26).
+221. University of Liverpool. [Estudio de la Qadiriyya surasiática y la conmemoración Gyarhwin Sharif](https://livrepository.liverpool.ac.uk/3174783/1/433772.pdf#page=76).

@@ -1372,7 +1372,7 @@
  "sufismo": {
   "nombre": "Sufismo",
   "alias": [],
-  "resumen": "Dimensión mística del islam, organizada en cofradías que buscan la experiencia directa de Dios."
+  "resumen": "Tradiciones de formación espiritual islámica que cultivan el recuerdo de Dios, la conducta y el aprendizaje con maestros."
  },
  "sumeria": {
   "nombre": "Religión sumeria",
@@ -1956,7 +1956,7 @@
  "maliki": {
   "nombre": "Escuela malikí",
   "alias": [],
-  "resumen": "Escuela jurídica basada en la práctica de Medina, dominante en el Magreb y África occidental."
+  "resumen": "Escuela jurídica suní vinculada a Malik ibn Anas y a la práctica de Medina, con una larga presencia en el Magreb y África occidental."
  },
  "shafii": {
   "nombre": "Escuela shafií",
@@ -1991,7 +1991,7 @@
  "qadiriyya": {
   "nombre": "Qadiriyya",
   "alias": [],
-  "resumen": "La cofradía sufí más antigua y difundida, nacida en Bagdad."
+  "resumen": "Familia de órdenes sufíes vinculada al maestro Abd al-Qadir al-Yilani de Bagdad y difundida por redes de enseñanza en varios continentes."
  },
  "chishti": {
   "nombre": "Orden chishtí",

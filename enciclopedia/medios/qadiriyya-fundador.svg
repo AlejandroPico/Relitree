@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="420" viewBox="0 0 880 420" role="img" aria-labelledby="title description">
+<title id="title">Abd al-Qadir al-Yilani</title>
+<desc id="description">Guilán. Procedencia. El sobrenombre remite al sur del Caspio. Bagdad. Jurisprudencia y guía. Estudia con maestros de varias disciplinas. Siglo XII. Predicación. Sermones y enseñanza a públicos diversos. 1166. Muerte en Bagdad. El santuario se vuelve lugar de memoria.</desc>
+<rect width="880" height="420" fill="#121d28"/>
+<g font-family="system-ui, sans-serif">
+<text x="42" y="58" font-size="29" font-weight="650" fill="#f3f5f7">Abd al-Qadir al-Yilani</text>
+<path d="M43 85H837 M218 105V373" fill="none" stroke="#40586a" stroke-width="2"/>
+<circle cx="218" cy="124" r="5" fill="#84dcca"/>
+<text x="43" y="131" font-size="20" font-weight="650" fill="#84dcca">Guilán</text>
+<text x="246" y="131" font-size="21" font-weight="650" fill="#f3f5f7">Procedencia</text>
+<text x="246" y="156" font-size="17" fill="#cfdae2">El sobrenombre remite al sur del Caspio.</text>
+<circle cx="218" cy="196" r="5" fill="#84dcca"/>
+<text x="43" y="203" font-size="20" font-weight="650" fill="#84dcca">Bagdad</text>
+<text x="246" y="203" font-size="21" font-weight="650" fill="#f3f5f7">Jurisprudencia y guía</text>
+<text x="246" y="228" font-size="17" fill="#cfdae2">Estudia con maestros de varias disciplinas.</text>
+<circle cx="218" cy="268" r="5" fill="#84dcca"/>
+<text x="43" y="275" font-size="20" font-weight="650" fill="#84dcca">Siglo XII</text>
+<text x="246" y="275" font-size="21" font-weight="650" fill="#f3f5f7">Predicación</text>
+<text x="246" y="300" font-size="17" fill="#cfdae2">Sermones y enseñanza a públicos diversos.</text>
+<circle cx="218" cy="340" r="5" fill="#84dcca"/>
+<text x="43" y="347" font-size="20" font-weight="650" fill="#84dcca">1166</text>
+<text x="246" y="347" font-size="21" font-weight="650" fill="#f3f5f7">Muerte en Bagdad</text>
+<text x="246" y="372" font-size="17" fill="#cfdae2">El santuario se vuelve lugar de memoria.</text>
+</g>
+</svg>

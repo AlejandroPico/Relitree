@@ -1,8 +1,11 @@
 ---
 estado: borrador
 fase: E01
-palabras: 5257
+palabras: 5300
 fuentes:
+  - "https://www.iranicaonline.org/articles/abd-al-qader-jilani/"
+  - "https://rissc.jo/lataif-al-isharat-subtle-allusions/"
+  - "https://www.routledge.com/The-Origins-of-Islamic-Law-The-Quran-the-Muwatta-and-Madinan-Amal/Dutton/p/book/9780700710621"
   - "https://www.cambridge.org/core/journals/journal-of-asian-studies/article/living-hadith-in-the-tablighi-jamaat/FDE1C1255BA66A3DC5A1BE57619B5569"
   - "https://www.cambridge.org/core/journals/modern-asian-studies/article/madrasa-at-deoband-a-model-for-religious-education-in-modern-india/E4B6A51CD9D264E5996444A461E70A7E"
   - "https://www.simonandschuster.com/books/Ahmad-Riza-Khan-Barelwi/Usha-Sanyal/Makers-of-the-Muslim-World/9781851683598"
@@ -758,6 +761,10 @@ La ficha de [[mutazila|Mutazilismo]] explica cómo la controversia sobre el Cor�
 
 La ficha del [[barelvi|Movimiento barelví]] documenta el Kanz al-Iman, una traducción coránica en urdu de Ahmad Raza Jan. El [[deobandi|Movimiento deobandí]] da relieve a la lección de hadiz y a los comentarios que preservan su enseñanza. El texto sagrado, una selección de relatos y su explicación tienen formas propias de autoridad. [245, 246, 247]
 
+## Hadiz jurídico, comentario coránico y sermones sufíes
+
+El Muwaṭṭaʾ, tratado en la ficha de [[maliki|Escuela malikí]], reúne narraciones, opiniones y práctica jurídica. La ficha de [[sufismo|Sufismo]] introduce las alusiones espirituales en la exégesis de al-Qushayri. La de [[qadiriyya|Qadiriyya]] sitúa la transmisión de las recopilaciones de sermones atribuidos a Abd al-Qadir. [248, 249, 250]
+
 ## Fuentes
 
 - UNESCO. [Tradition of Vedic chanting](https://ich.unesco.org/en/RL/vedic-chanting-00062).
@@ -1021,3 +1028,6 @@ La ficha del [[barelvi|Movimiento barelví]] documenta el Kanz al-Iman, una trad
 245. Usha Sanyal. [Ahmad Riza Khan Barelwi: In the Path of the Prophet](https://www.simonandschuster.com/books/Ahmad-Riza-Khan-Barelwi/Usha-Sanyal/Makers-of-the-Muslim-World/9781851683598).
 246. Barbara D. Metcalf. [The Madrasa at Deoband: A Model for Religious Education in Modern India](https://www.cambridge.org/core/journals/modern-asian-studies/article/madrasa-at-deoband-a-model-for-religious-education-in-modern-india/E4B6A51CD9D264E5996444A461E70A7E).
 247. Barbara D. Metcalf. [Living Hadīth in the Tablīghī Jamaʿāt](https://www.cambridge.org/core/journals/journal-of-asian-studies/article/living-hadith-in-the-tablighi-jamaat/FDE1C1255BA66A3DC5A1BE57619B5569).
+248. Yasin Dutton. [The Origins of Islamic Law: The Qur’an, the Muwatta’ and Madinan Amal](https://www.routledge.com/The-Origins-of-Islamic-Law-The-Quran-the-Muwatta-and-Madinan-Amal/Dutton/p/book/9780700710621).
+249. Al-Qushayri, traducción de Kristin Zahra Sands. [Laṭāʾif al-ishārāt: Subtle Allusions](https://rissc.jo/lataif-al-isharat-subtle-allusions/).
+250. Encyclopaedia Iranica. [ʿAbd-al-Qāder Jīlānī](https://www.iranicaonline.org/articles/abd-al-qader-jilani/).

@@ -1,8 +1,11 @@
 ---
 estado: borrador
 fase: E01
-palabras: 4807
+palabras: 4849
 fuentes:
+  - "https://www.academia.edu/707641/The_origins_and_development_of_the_Naqshbandi_order_in_Indonesia"
+  - "https://www.wiley.com/en-gb/sufism-a-global-history-p-9781405157612"
+  - "https://www.cambridge.org/core/journals/history-in-africa/article/west-africa-seen-from-moroccan-manuscript-archives/50B3C6ADCF4B1783813680B0FB281B9D"
   - "https://www.pewresearch.org/religion/2012/08/09/the-worlds-muslims-unity-and-diversity-1-religious-affiliation/"
   - "https://compass.onlinelibrary.wiley.com/doi/10.1111/rec3.12492"
   - "https://www.ucpress.edu/book/9780520298002/revival-from-below"
@@ -717,6 +720,10 @@ Las redes de formación de la [[hanafi|escuela hanafí]] se documentan desde Ira
 
 Las fichas del [[deobandi|Movimiento deobandí]] y del [[barelvi|Movimiento barelví]] documentan redes de enseñanza, culto y migración que se extienden más allá de la India. La presencia de instituciones ayuda a trazar su historia. El número de personas que se identifica con cada movimiento requiere una encuesta con categorías adecuadas. [233, 234, 235]
 
+## Escuelas de derecho y redes de formación sufí
+
+La ruta [[maliki|malikí]] enlaza el Magreb y el occidente africano a través de centros de enseñanza. El [[sufismo|sufismo]] se estudia mediante órdenes y prácticas con alcances diferentes. La [[qadiriyya|Qadiriyya]] ilustra esta circulación con linajes documentados desde el Sahara hasta el Sudeste Asiático. [236, 237, 238]
+
 ## Fuentes
 
 - Conrad Hackett y colaboradores. [How the Global Religious Landscape Changed From 2010 to 2020](https://www.pewresearch.org/religion/2025/06/09/how-the-global-religious-landscape-changed-from-2010-to-2020/). Pew Research Center, 2025.
@@ -970,3 +977,6 @@ Las fichas del [[deobandi|Movimiento deobandí]] y del [[barelvi|Movimiento bare
 233. Brannon D. Ingram. [Revival from Below: The Deoband Movement and Global Islam](https://www.ucpress.edu/book/9780520298002/revival-from-below).
 234. Mohammad Waqas Sajjad. [The Barelvi Movement in South Asian Islam](https://compass.onlinelibrary.wiley.com/doi/10.1111/rec3.12492).
 235. Pew Research Center. [Religious Identity Among Muslims](https://www.pewresearch.org/religion/2012/08/09/the-worlds-muslims-unity-and-diversity-1-religious-affiliation/).
+236. History in Africa. [West Africa Seen from Moroccan Manuscript Archives](https://www.cambridge.org/core/journals/history-in-africa/article/west-africa-seen-from-moroccan-manuscript-archives/50B3C6ADCF4B1783813680B0FB281B9D).
+237. Nile Green. [Sufism: A Global History](https://www.wiley.com/en-gb/sufism-a-global-history-p-9781405157612).
+238. Martin van Bruinessen. [The Origins and Development of the Naqshbandi Order in Indonesia](https://www.academia.edu/707641/The_origins_and_development_of_the_Naqshbandi_order_in_Indonesia).

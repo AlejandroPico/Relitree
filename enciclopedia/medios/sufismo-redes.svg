@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="420" viewBox="0 0 880 420" role="img" aria-labelledby="title description">
+<title id="title">Caminos de transmisión regional</title>
+<desc id="description">Atlántico africano. Redes muridíes y otras órdenes. Estudio, trabajo y desplazamiento. Índico. Puertos y peregrinación. Los seguidores mantienen vínculos entre lugares. Archipiélago. Textos en malayo. Se transmiten repertorios y genealogías. Diáspora. Centros y traducciones. Las comunidades adaptan sus modos de enseñar.</desc>
+<rect width="880" height="420" fill="#121d28"/>
+<g font-family="system-ui, sans-serif">
+<text x="42" y="58" font-size="29" font-weight="650" fill="#f3f5f7">Caminos de transmisión regional</text>
+<path d="M43 85H837 M218 105V373" fill="none" stroke="#40586a" stroke-width="2"/>
+<circle cx="218" cy="124" r="5" fill="#84dcca"/>
+<text x="43" y="131" font-size="20" font-weight="650" fill="#84dcca">Atlántico africano</text>
+<text x="246" y="131" font-size="21" font-weight="650" fill="#f3f5f7">Redes muridíes y otras órdenes</text>
+<text x="246" y="156" font-size="17" fill="#cfdae2">Estudio, trabajo y desplazamiento.</text>
+<circle cx="218" cy="196" r="5" fill="#84dcca"/>
+<text x="43" y="203" font-size="20" font-weight="650" fill="#84dcca">Índico</text>
+<text x="246" y="203" font-size="21" font-weight="650" fill="#f3f5f7">Puertos y peregrinación</text>
+<text x="246" y="228" font-size="17" fill="#cfdae2">Los seguidores mantienen vínculos entre lugares.</text>
+<circle cx="218" cy="268" r="5" fill="#84dcca"/>
+<text x="43" y="275" font-size="20" font-weight="650" fill="#84dcca">Archipiélago</text>
+<text x="246" y="275" font-size="21" font-weight="650" fill="#f3f5f7">Textos en malayo</text>
+<text x="246" y="300" font-size="17" fill="#cfdae2">Se transmiten repertorios y genealogías.</text>
+<circle cx="218" cy="340" r="5" fill="#84dcca"/>
+<text x="43" y="347" font-size="20" font-weight="650" fill="#84dcca">Diáspora</text>
+<text x="246" y="347" font-size="21" font-weight="650" fill="#f3f5f7">Centros y traducciones</text>
+<text x="246" y="372" font-size="17" fill="#cfdae2">Las comunidades adaptan sus modos de enseñar.</text>
+</g>
+</svg>

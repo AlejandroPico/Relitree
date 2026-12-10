@@ -1,6 +1,8 @@
 # Relitree
 
-**Versión 1.8.30**
+**Versión 1.8.31**
+
+La entrega 30.4 incorpora [Escuela malikí](enciclopedia/es/religiones/maliki.md), [Sufismo](enciclopedia/es/religiones/sufismo.md) y [Qadiriyya](enciclopedia/es/religiones/qadiriyya.md). Incluye diez figuras por ficha y una revisión de seis temas comparativos.
 
 La entrega 30.3 incorpora [Movimiento deobandí](enciclopedia/es/religiones/deobandi.md) y [Movimiento barelví](enciclopedia/es/religiones/barelvi.md), con diez figuras por ficha y seis temas comparativos revisados.
 

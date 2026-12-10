@@ -1,8 +1,10 @@
 ---
 estado: borrador
 fase: E01
-palabras: 5004
+palabras: 5046
 fuentes:
+  - "https://www.saet.ac.uk/Islam/Sufism"
+  - "https://www.routledge.com/The-Origins-of-Islamic-Law-The-Quran-the-Muwatta-and-Madinan-Amal/Dutton/p/book/9780700710621"
   - "https://nes.princeton.edu/publications/ashraf-ali-thanawi-islam-modern-south-asia"
   - "https://journals.iiu.edu.pk/index.php/meyar/fa/article/view/2604"
   - "https://www.simonandschuster.com/books/Ahmad-Riza-Khan-Barelwi/Usha-Sanyal/Makers-of-the-Muslim-World/9781851683598"
@@ -868,6 +870,10 @@ La ficha de [[mutazila|Mutazilismo]] emplea kalam en el sentido de teología arg
 
 Naʿt designa la poesía de alabanza profética. ʿUrs puede designar el aniversario de la muerte de un santo sufí. La ficha del [[barelvi|Movimiento barelví]] ofrece ejemplos de ambos. Iṣlāḥ significa reforma o rectificación y aparece en el [[deobandi|Movimiento deobandí]] en relación con la formación de la conducta. [250, 251, 252]
 
+## ʿAmal, dhikr y silsila
+
+ʿAmal puede referirse a práctica transmisora, como en la [[maliki|Escuela malikí]], y en contextos tardíos a uso judicial. Dhikr es recuerdo de Dios en el [[sufismo|sufismo]]. Silsila designa una cadena de transmisión espiritual, como las que estudia la ficha de la [[qadiriyya|Qadiriyya]]. [243, 253, 254]
+
 ## Fuentes
 
 - Relitree. [Guía para agentes y colaboradores](https://github.com/AlejandroPico/Relitree/blob/main/agentes.md).
@@ -1143,3 +1149,5 @@ Naʿt designa la poesía de alabanza profética. ʿUrs puede designar el anivers
 250. Usha Sanyal. [Ahmad Riza Khan Barelwi: In the Path of the Prophet](https://www.simonandschuster.com/books/Ahmad-Riza-Khan-Barelwi/Usha-Sanyal/Makers-of-the-Muslim-World/9781851683598).
 251. Meyar. [Estudio estilístico de Ḥadāʾiq-e Bakhshish, de Ahmad Raza Jan](https://journals.iiu.edu.pk/index.php/meyar/fa/article/view/2604).
 252. Muhammad Qasim Zaman. [Ashraf ʿAli Thanawi: Islam in Modern South Asia](https://nes.princeton.edu/publications/ashraf-ali-thanawi-islam-modern-south-asia).
+253. Yasin Dutton. [The Origins of Islamic Law: The Qur’an, the Muwatta’ and Madinan Amal](https://www.routledge.com/The-Origins-of-Islamic-Law-The-Quran-the-Muwatta-and-Madinan-Amal/Dutton/p/book/9780700710621).
+254. St Andrews Encyclopaedia of Theology. [Sufism](https://www.saet.ac.uk/Islam/Sufism).

@@ -1,8 +1,12 @@
 ---
 estado: borrador
 fase: E01
-palabras: 4790
+palabras: 4834
 fuentes:
+  - "https://commons.wikimedia.org/wiki/File:Domes_of_the_Qadiriyya2.jpg"
+  - "https://www.iranicaonline.org/articles/abd-al-qader-jilani/"
+  - "https://www.iranicaonline.org/articles/kerqa-the-sufi-frock/"
+  - "https://whc.unesco.org/en/list/313/"
   - "https://commons.wikimedia.org/wiki/File:Masjid_Rasheed_in_Deoband%2C_Darul_Uloom_Deoband.jpg"
   - "https://darululoom-deoband.com/en/"
   - "https://commons.wikimedia.org/wiki/File:Dargah_Aala_Hazrat_2.jpg"
@@ -692,6 +696,10 @@ La [[hanafi|escuela hanafí]] se estudia también a través de edificios con fun
 
 La cúpula del santuario de Ala Hazrat documenta un lugar de memoria del [[barelvi|Movimiento barelví]]. La mezquita Rashid se sitúa en el recinto histórico de enseñanza del [[deobandi|Movimiento deobandí]]. La fecha, el patronazgo y el uso de cada lugar aportan datos para explicar sus imágenes. [215, 216, 217]
 
+## Patrimonio de enseñanza y objetos de investidura
+
+Los edificios de Cairuán y Córdoba ilustran lugares ligados a la transmisión [[maliki|malikí]]. El [[sufismo|sufismo]] documenta el uso del manto khirqa en algunos entornos de investidura. La ficha de [[qadiriyya|Qadiriyya]] vincula ese gesto a la biografía de al-Yilani y documenta el complejo de Bagdad. [210, 218, 219, 220, 221]
+
 ## Fuentes
 
 - The Metropolitan Museum of Art. [The Art of South and Southeast Asia: A Resource for Educators](https://resources.metmuseum.org/resources/metpublications/pdf/The_Art_of_South_and_Southeast_Asia_A_Resource_for_Educators.pdf). Apartados de iconografía budista.
@@ -924,3 +932,7 @@ La cúpula del santuario de Ala Hazrat documenta un lugar de memoria del [[barel
 215. Wp masifnoor. [Cúpula del complejo de Ala Hazrat, Bareilly](https://commons.wikimedia.org/wiki/File:Dargah_Aala_Hazrat_2.jpg).
 216. Darul Uloom Deoband. [Historia institucional de la fundación](https://darululoom-deoband.com/en/).
 217. Ardbd. [Mezquita Rashid en el recinto de Darul Uloom Deoband](https://commons.wikimedia.org/wiki/File:Masjid_Rasheed_in_Deoband%2C_Darul_Uloom_Deoband.jpg).
+218. UNESCO. [Historic Centre of Cordoba](https://whc.unesco.org/en/list/313/).
+219. Encyclopaedia Iranica. [Ḵerqa: The Sufi Frock](https://www.iranicaonline.org/articles/kerqa-the-sufi-frock/).
+220. Encyclopaedia Iranica. [ʿAbd-al-Qāder Jīlānī](https://www.iranicaonline.org/articles/abd-al-qader-jilani/).
+221. Ayham4002. [Cúpulas del complejo qadirí de Bagdad](https://commons.wikimedia.org/wiki/File:Domes_of_the_Qadiriyya2.jpg).

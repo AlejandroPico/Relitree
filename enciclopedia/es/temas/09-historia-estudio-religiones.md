@@ -1,8 +1,12 @@
 ---
 estado: borrador
 fase: E01
-palabras: 4900
+palabras: 4941
 fuentes:
+  - "https://jlka.kemenag.go.id/lektur/article/view/238"
+  - "https://academic.oup.com/reference/62361/reference-article-abstract/554575952?login=false"
+  - "https://press.princeton.edu/books/paperback/9780691191621/sufism"
+  - "https://library.arce.org/portal/Record/40677"
   - "https://undpress.nd.edu/9780268106720/defending-muhammad-in-modernity/"
   - "https://books.google.com/books?id=HPSgOAAACAAJ"
   - "https://press.princeton.edu/books/paperback/9780691614137/islamic-revival-in-british-india"
@@ -784,6 +788,10 @@ Para reconstruir el [[mutazila|mutazilismo]], las copias conservadas por estudio
 
 Barbara Metcalf reconstruyó la trayectoria del [[deobandi|Movimiento deobandí]] atendiendo a docentes, programas y donaciones. Usha Sanyal estudió la formación del [[barelvi|Movimiento barelví]] a través de Ahmad Raza Jan, sus dictámenes y sus redes. Las fuentes permiten distinguir la vida de las instituciones de las formas que tomó la polémica impresa. [278, 279, 280]
 
+## Recensiones, manuales y cadenas de maestros
+
+La [[maliki|Escuela malikí]] permite comparar recensiones de un mismo libro y repertorios con fines distintos. En el [[sufismo|sufismo]] y en la [[qadiriyya|Qadiriyya]] se distinguen los relatos de vida, las cadenas de transmisión y los documentos que acreditan enseñanza, lugares o prácticas. [281, 282, 283, 284]
+
 ## Fuentes
 
 - Talal Asad. [Genealogies of Religion](https://www.press.jhu.edu/books/title/1644/genealogies-religion). Johns Hopkins University Press, 1993.
@@ -1085,3 +1093,7 @@ Barbara Metcalf reconstruyó la trayectoria del [[deobandi|Movimiento deobandí]
 278. Barbara D. Metcalf. [Islamic Revival in British India: Deoband, 1860–1900](https://press.princeton.edu/books/paperback/9780691614137/islamic-revival-in-british-india).
 279. Usha Sanyal. [Devotional Islam and Politics in British India: Ahmad Riza Khan Barelwi and His Movement, 1870–1920](https://books.google.com/books?id=HPSgOAAACAAJ).
 280. SherAli Tareen. [Defending Muḥammad in Modernity](https://undpress.nd.edu/9780268106720/defending-muhammad-in-modernity/).
+281. Umar F. Abd-Allah Wymann-Landgraf. [Mālik and Medina: Islamic Legal Reasoning in the Formative Period](https://library.arce.org/portal/Record/40677).
+282. Alexander Knysh. [Sufism: A New History of Islamic Mysticism](https://press.princeton.edu/books/paperback/9780691191621/sufism).
+283. Oxford Bibliographies. [ʿAbd al-Qadir al Jilani (Gilani)](https://academic.oup.com/reference/62361/reference-article-abstract/554575952?login=false).
+284. Ali Muzakir. [Petunjuk Baru Silsilah Ahmad Khatib Sambas: Tiga Teks Tulisan Melayu](https://jlka.kemenag.go.id/lektur/article/view/238).

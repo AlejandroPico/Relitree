@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="420" viewBox="0 0 880 420" role="img" aria-labelledby="title description">
+<title id="title">Cuatro preguntas del método jurídico</title>
+<desc id="description">Qiyās. Qué razón comparten dos casos. Se identifica el motivo que fundamenta la analogía. Maṣlaḥa. Qué beneficio reconoce la norma. Importan su fundamento, alcance y consecuencias. Medios. Qué resultado facilita un acto. Se examina la relación entre acciones. Uso. Qué significa en esta localidad. La costumbre puede aclarar un término o una práctica.</desc>
+<rect width="880" height="420" fill="#121d28"/>
+<g font-family="system-ui, sans-serif">
+<text x="42" y="58" font-size="29" font-weight="650" fill="#f3f5f7">Cuatro preguntas del método jurídico</text>
+<path d="M43 85H837 M218 105V373" fill="none" stroke="#40586a" stroke-width="2"/>
+<circle cx="218" cy="124" r="5" fill="#84dcca"/>
+<text x="43" y="131" font-size="20" font-weight="650" fill="#84dcca">Qiyās</text>
+<text x="246" y="131" font-size="21" font-weight="650" fill="#f3f5f7">Qué razón comparten dos casos</text>
+<text x="246" y="156" font-size="17" fill="#cfdae2">Se identifica el motivo que fundamenta la analogía.</text>
+<circle cx="218" cy="196" r="5" fill="#84dcca"/>
+<text x="43" y="203" font-size="20" font-weight="650" fill="#84dcca">Maṣlaḥa</text>
+<text x="246" y="203" font-size="21" font-weight="650" fill="#f3f5f7">Qué beneficio reconoce la norma</text>
+<text x="246" y="228" font-size="17" fill="#cfdae2">Importan su fundamento, alcance y consecuencias.</text>
+<circle cx="218" cy="268" r="5" fill="#84dcca"/>
+<text x="43" y="275" font-size="20" font-weight="650" fill="#84dcca">Medios</text>
+<text x="246" y="275" font-size="21" font-weight="650" fill="#f3f5f7">Qué resultado facilita un acto</text>
+<text x="246" y="300" font-size="17" fill="#cfdae2">Se examina la relación entre acciones.</text>
+<circle cx="218" cy="340" r="5" fill="#84dcca"/>
+<text x="43" y="347" font-size="20" font-weight="650" fill="#84dcca">Uso</text>
+<text x="246" y="347" font-size="21" font-weight="650" fill="#f3f5f7">Qué significa en esta localidad</text>
+<text x="246" y="372" font-size="17" fill="#cfdae2">La costumbre puede aclarar un término o una práctica.</text>
+</g>
+</svg>

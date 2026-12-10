@@ -4,6 +4,8 @@ El registro de entregas recoge el trabajo incorporado. Las fases pendientes deta
 
 ## Registro de entregas
 
+- [x] Relitree 1.8.31. Publicadas [Escuela malikí](enciclopedia/es/religiones/maliki.md), [Sufismo](enciclopedia/es/religiones/sufismo.md) y [Qadiriyya](enciclopedia/es/religiones/qadiriyya.md). Revisados textos, simbología, calendario, mapa, historiografía y glosario de E01.
+
 - [x] Relitree 1.8.30. Publicadas [Movimiento deobandí](enciclopedia/es/religiones/deobandi.md) y [Movimiento barelví](enciclopedia/es/religiones/barelvi.md). Se actualizan textos, simbología, calendario, mapa, historiografía y glosario de E01.
 
 - [x] Relitree 1.8.29. Publicadas [Mutazilismo](enciclopedia/es/religiones/mutazila.md) y [Escuela hanafí](enciclopedia/es/religiones/hanafi.md). Diez figuras por ficha y seis temas comparativos revisados.
