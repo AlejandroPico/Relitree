@@ -558,6 +558,8 @@ Las primeras entregas cubren los movimientos judíos modernos. Los Saduceos se s
 
 **Entrega 30.4.** Escuela malikí, Sufismo y Qadiriyya. Publicación en Relitree 1.8.31.
 
+**Entrega 30.5.** Orden chishtí, Shadhiliyya y Orden mevleví. Relitree 1.8.33 completa E30.
+
 - [x] [El islam por épocas](es/religiones/islam.md). Ficha general completada en E27.
 - [x] [Islam suní](es/religiones/sunismo.md). 10.185 palabras de cuerpo y diez figuras documentadas.
 - [x] [Islam chií](es/religiones/chiismo.md). Ficha adelantada de E32. 10.153 palabras de cuerpo y diez figuras documentadas.
@@ -568,9 +570,9 @@ Las primeras entregas cubren los movimientos judíos modernos. Los Saduceos se s
 - [x] [Escuela malikí](es/religiones/maliki.md). 10.191 palabras de cuerpo y diez figuras documentadas.
 - [x] [Sufismo](es/religiones/sufismo.md). 10.156 palabras de cuerpo y diez figuras documentadas.
 - [x] [Qadiriyya](es/religiones/qadiriyya.md). 10.196 palabras de cuerpo y diez figuras documentadas.
-- Orden chishtí (`chishti`)
-- Shadhiliyya (`shadhili`)
-- Orden mevleví (`mevlevi`)
+- [x] [Orden chishtí](es/religiones/chishti.md). 10.125 palabras de cuerpo y diez figuras documentadas.
+- [x] [Shadhiliyya](es/religiones/shadhili.md). 10.032 palabras de cuerpo y diez figuras documentadas.
+- [x] [Orden mevleví](es/religiones/mevlevi.md). 10.027 palabras de cuerpo y diez figuras documentadas.
 
 ## Fase E31 · Islam · tradiciones (2/4)
 

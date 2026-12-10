@@ -1,8 +1,13 @@
 ---
 estado: borrador
 fase: E01
-palabras: 4892
+palabras: 4952
 fuentes:
+  - "https://muze.gen.tr/muze-detay/galatamevlevi"
+  - "https://www.routledge.com/Sufis-and-Scholars-of-the-Sea/Bang/p/book/9780415758604"
+  - "https://sahistory.org.za/archive/history-muslims-south-africa-1804-1899-ebrahim-mahomed-mahida"
+  - "https://auqaf.punjab.gov.pk/urs-arrangements-baba-farid"
+  - "https://gharibnawaz.minorityaffairs.gov.in/aboutdksa"
   - "https://www.cambridge.org/core/journals/journal-of-law-and-religion/article/abs/constitutional-recognition-of-beliefs-in-indonesia/87522DE3CC0EB51F4F505A81C4C35E4D"
   - "https://www.mkri.id/perkara/persidangan/putusan?search=97%2FPUU-XIV%2F2016"
   - "https://www.mdpi.com/2077-1444/12/6/415"
@@ -732,6 +737,10 @@ La ruta [[maliki|malikí]] enlaza el Magreb y el occidente africano a través de
 
 La ficha de [[abangan|Abangan]] sitúa una categoría histórica de Java y explica qué se puede extraer de un registro administrativo, una encuesta de identidad o una observación ritual. El caso indonesio de kepercayaan ilustra cambios en el reconocimiento civil de corrientes de creencia. [239, 240, 241, 242]
 
+## Santuarios, casas y redes de transmisión sufí
+
+La [[chishti|Orden chishtí]] tiene santuarios históricos en India y Pakistán y redes de transmisión en Sudáfrica. La [[shadhili|Shadhiliyya]] documenta ramas con itinerarios propios entre Egipto, el Magreb y el Índico. Los museos y programas de la [[mevlevi|Orden mevleví]] permiten situar casas históricas y actos contemporáneos. La afluencia a los santuarios y actuaciones se mide para un lugar y una fecha. [243, 244, 245, 246, 247]
+
 ## Fuentes
 
 - Conrad Hackett y colaboradores. [How the Global Religious Landscape Changed From 2010 to 2020](https://www.pewresearch.org/religion/2025/06/09/how-the-global-religious-landscape-changed-from-2010-to-2020/). Pew Research Center, 2025.
@@ -992,3 +1001,8 @@ La ficha de [[abangan|Abangan]] sitúa una categoría histórica de Java y expli
 240. Robert W. Hefner. [Islam and Institutional Religious Freedom in Indonesia](https://www.mdpi.com/2077-1444/12/6/415).
 241. Tribunal Constitucional de Indonesia. [Sentencia 97/PUU-XIV/2016, pronunciada el 7 de noviembre de 2017](https://www.mkri.id/perkara/persidangan/putusan?search=97%2FPUU-XIV%2F2016).
 242. Simon Butt. [Constitutional Recognition of “Beliefs” in Indonesia](https://www.cambridge.org/core/journals/journal-of-law-and-religion/article/abs/constitutional-recognition-of-beliefs-in-indonesia/87522DE3CC0EB51F4F505A81C4C35E4D).
+243. Dargah Committee, Dargah Khwaja Saheb. [Historia y descripción del santuario de Ajmer](https://gharibnawaz.minorityaffairs.gov.in/aboutdksa).
+244. Departamento de Auqaf del Punjab. [Preparativos del urs de Baba Farid en Pakpattan](https://auqaf.punjab.gov.pk/urs-arrangements-baba-farid).
+245. Ebrahim Mahomed Mahida · South African History Online. [History of Muslims in South Africa, 1804–1899](https://sahistory.org.za/archive/history-muslims-south-africa-1804-1899-ebrahim-mahomed-mahida).
+246. Anne K. Bang. [Sufis and Scholars of the Sea · Family Networks in East Africa, 1860–1925](https://www.routledge.com/Sufis-and-Scholars-of-the-Sea/Bang/p/book/9780415758604).
+247. Dirección de Museos de Estambul. [Galata Mevlevi House Museum](https://muze.gen.tr/muze-detay/galatamevlevi).

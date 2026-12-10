@@ -1,8 +1,13 @@
 ---
 estado: borrador
 fase: E01
-palabras: 5344
+palabras: 5388
 fuentes:
+  - "https://searcharchives.bl.uk/catalog/033-004251119"
+  - "https://sites.rutgers.edu/jawid-mojaddedi/publications/"
+  - "https://searcharchives.bl.uk/catalog/032-003907976"
+  - "https://mamluk.lib.uchicago.edu/fullview1.php?id=36548"
+  - "https://humanitieshub.sdsu.edu/omeka/items/show/1207"
   - "https://press.anu.edu.au/publications/series/islam-southeast-asia/islamic-traditions-cirebon"
   - "https://doi.org/10.1086/463136"
   - "https://www.iranicaonline.org/articles/abd-al-qader-jilani/"
@@ -771,6 +776,10 @@ El Muwaṭṭaʾ, tratado en la ficha de [[maliki|Escuela malikí]], reúne narr
 
 La ficha de [[abangan|Abangan]] compara la recitación coránica y las plegarias de los ritos vecinales con las crónicas cortesanas y los relatos sobre maestros. Los estudios de Java central y Cirebon documentan qué personas conocen los textos y cómo se incorporan a una ceremonia. [251, 252]
 
+## Conversaciones, aforismos y poesía en tres órdenes sufíes
+
+En la [[chishti|Orden chishtí]], Amir Hasan Sijzi recogió conversaciones de Nizamuddin. Los Hikam de Ibn Ata Allah y la plegaria del mar de la [[shadhili|Shadhiliyya]] circulan en manuscritos, traducciones y comentarios. La [[mevlevi|Orden mevleví]] transmitió el Masnavi persa en lecturas comentadas y repertorios musicales. [253, 254, 255, 256, 257]
+
 ## Fuentes
 
 - UNESCO. [Tradition of Vedic chanting](https://ich.unesco.org/en/RL/vedic-chanting-00062).
@@ -1039,3 +1048,8 @@ La ficha de [[abangan|Abangan]] compara la recitación coránica y las plegarias
 250. Encyclopaedia Iranica. [ʿAbd-al-Qāder Jīlānī](https://www.iranicaonline.org/articles/abd-al-qader-jilani/).
 251. Mark R. Woodward. [The Slametan · Textual Knowledge and Ritual Performance in Central Javanese Islam](https://doi.org/10.1086/463136).
 252. Abdul Ghoffur Muhaimin. [The Islamic Traditions of Cirebon · Ibadat and Adat Among Javanese Muslims](https://press.anu.edu.au/publications/series/islam-southeast-asia/islamic-traditions-cirebon).
+253. Amir Hasan Sijzi, trad. Bruce B. Lawrence. [Morals for the Heart · Conversaciones de Nizamuddin Auliya](https://humanitieshub.sdsu.edu/omeka/items/show/1207).
+254. Victor Danner. [Ibn Ata Allah’s Sufi Aphorisms, Kitab al-Hikam](https://mamluk.lib.uchicago.edu/fullview1.php?id=36548).
+255. British Library. [Hizb al-bahr, Add MS 9495/1](https://searcharchives.bl.uk/catalog/032-003907976).
+256. Jawid Mojaddedi · Rutgers University. [Traducción del Masnavi en Oxford World’s Classics](https://sites.rutgers.edu/jawid-mojaddedi/publications/).
+257. British Library. [Or 16620, comentario otomano a los dieciocho primeros pareados del Masnavi](https://searcharchives.bl.uk/catalog/033-004251119).

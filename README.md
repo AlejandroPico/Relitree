@@ -1,5 +1,9 @@
 # Relitree
 
+**Versión 1.8.33**
+
+La entrega 30.5 completa E30 con [Orden chishtí](enciclopedia/es/religiones/chishti.md), [Shadhiliyya](enciclopedia/es/religiones/shadhili.md) y [Orden mevleví](enciclopedia/es/religiones/mevlevi.md). Incluye diez figuras por ficha y actualiza los seis temas comparativos de E01.
+
 **Versión 1.8.32**
 
 La ficha de [Abangan](enciclopedia/es/religiones/abangan.md) se amplía como entrega adelantada de E31. Incluye diez figuras y actualiza seis temas comparativos de E01.

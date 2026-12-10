@@ -1,8 +1,13 @@
 ---
 estado: borrador
 fase: E01
-palabras: 4881
+palabras: 4923
 fuentes:
+  - "https://commons.wikimedia.org/wiki/File:Sema_ceremony_many.jpg"
+  - "https://ich.unesco.org/en/RL/manas-00100"
+  - "https://www.metmuseum.org/art/collection/search/752280"
+  - "https://heritage.pakistan.gov.pk/SiteImage/Misc/files/ICH%20Pakistan%20Low.pdf#page=14"
+  - "https://gharibnawaz.minorityaffairs.gov.in/aboutdksa"
   - "https://commons.wikimedia.org/wiki/File:Dalang_Wayang_Kulit.jpg"
   - "https://commons.wikimedia.org/wiki/File:Nasi_Tumpengan.jpg"
   - "https://kratonjogja.id/hajad-dalem/12-syiar-islam-melalui-sekaten/"
@@ -708,6 +713,10 @@ Los edificios de Cairuán y Córdoba ilustran lugares ligados a la transmisión 
 
 La ficha de [[abangan|Abangan]] documenta el cono de arroz tumpeng, las ofrendas con forma de montaña del Garebeg Mulud y los títeres de cuero del wayang kulit. El significado de cada forma depende de quién la prepara, cómo se emplea y en qué ceremonia o representación interviene. [222, 223, 224, 225]
 
+## Ofrendas de santuario, libros ilustrados y vestimenta ceremonial
+
+La [[chishti|Orden chishtí]] documenta paños de santuario y umbrales de peregrinación. La [[shadhili|Shadhiliyya]] examina el uso de imágenes en copias norteafricanas de Dalail al-khayrat. La [[mevlevi|Orden mevleví]] explica el gorro, la prenda blanca y el manto en el contexto de la ceremonia. [226, 227, 228, 229, 230]
+
 ## Fuentes
 
 - The Metropolitan Museum of Art. [The Art of South and Southeast Asia: A Resource for Educators](https://resources.metmuseum.org/resources/metpublications/pdf/The_Art_of_South_and_Southeast_Asia_A_Resource_for_Educators.pdf). Apartados de iconografía budista.
@@ -948,3 +957,8 @@ La ficha de [[abangan|Abangan]] documenta el cono de arroz tumpeng, las ofrendas
 223. Kraton Yogyakarta. [Syiar Islam Melalui Sekaten](https://kratonjogja.id/hajad-dalem/12-syiar-islam-melalui-sekaten/).
 224. Candra Firmansyah. [Nasi Tumpengan, ficha de la fotografía](https://commons.wikimedia.org/wiki/File:Nasi_Tumpengan.jpg).
 225. Herusutimbul. [Dalang Wayang Kulit, ficha de la fotografía](https://commons.wikimedia.org/wiki/File:Dalang_Wayang_Kulit.jpg).
+226. Dargah Committee, Dargah Khwaja Saheb. [Historia y descripción del santuario de Ajmer](https://gharibnawaz.minorityaffairs.gov.in/aboutdksa).
+227. Gobierno de Pakistán · Patrimonio Cultural Inmaterial. [Inventario nacional, entrada Bahishti Darwaza](https://heritage.pakistan.gov.pk/SiteImage/Misc/files/ICH%20Pakistan%20Low.pdf#page=14).
+228. Metropolitan Museum of Art. [Dalail al-Khayrat Prayer Book, manuscrito copiado por Muhammad al-Riyahi](https://www.metmuseum.org/art/collection/search/752280).
+229. UNESCO. [Mevlevi Sema Ceremony](https://ich.unesco.org/en/RL/manas-00100).
+230. Baltazar Faunbäck. [Sema Ceremony Many, ficha de la fotografía](https://commons.wikimedia.org/wiki/File:Sema_ceremony_many.jpg).

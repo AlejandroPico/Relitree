@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="420" viewBox="0 0 880 420" role="img" aria-labelledby="title description">
+<title id="title">De Delhi a otras regiones</title>
+<desc id="description">Delhi. Nasiruddin Chiragh. La enseñanza continúa en la región de la capital. Bengala. Akhi Sirajuddin y sus sucesores. Pandua se incorpora a la red de formación. Khuldabad. Burhanuddin Gharib. Un discípulo de Nizamuddin forma un núcleo en el Decán. Gulbarga. Gesu Daraz. La línea de Nasiruddin llega a un centro bahmaní.</desc>
+<rect width="880" height="420" fill="#121d28"/>
+<g font-family="system-ui, sans-serif">
+<text x="42" y="58" font-size="29" font-weight="650" fill="#f3f5f7">De Delhi a otras regiones</text>
+<path d="M43 85H837 M218 105V373" fill="none" stroke="#40586a" stroke-width="2"/>
+<circle cx="218" cy="124" r="5" fill="#84dcca"/>
+<text x="43" y="131" font-size="20" font-weight="650" fill="#84dcca">Delhi</text>
+<text x="246" y="131" font-size="21" font-weight="650" fill="#f3f5f7">Nasiruddin Chiragh</text>
+<text x="246" y="156" font-size="17" fill="#cfdae2">La enseñanza continúa en la región de la capital.</text>
+<circle cx="218" cy="196" r="5" fill="#84dcca"/>
+<text x="43" y="203" font-size="20" font-weight="650" fill="#84dcca">Bengala</text>
+<text x="246" y="203" font-size="21" font-weight="650" fill="#f3f5f7">Akhi Sirajuddin y sus sucesores</text>
+<text x="246" y="228" font-size="17" fill="#cfdae2">Pandua se incorpora a la red de formación.</text>
+<circle cx="218" cy="268" r="5" fill="#84dcca"/>
+<text x="43" y="275" font-size="20" font-weight="650" fill="#84dcca">Khuldabad</text>
+<text x="246" y="275" font-size="21" font-weight="650" fill="#f3f5f7">Burhanuddin Gharib</text>
+<text x="246" y="300" font-size="17" fill="#cfdae2">Un discípulo de Nizamuddin forma un núcleo en el Decán.</text>
+<circle cx="218" cy="340" r="5" fill="#84dcca"/>
+<text x="43" y="347" font-size="20" font-weight="650" fill="#84dcca">Gulbarga</text>
+<text x="246" y="347" font-size="21" font-weight="650" fill="#f3f5f7">Gesu Daraz</text>
+<text x="246" y="372" font-size="17" fill="#cfdae2">La línea de Nasiruddin llega a un centro bahmaní.</text>
+</g>
+</svg>

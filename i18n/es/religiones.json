@@ -916,8 +916,11 @@
  },
  "mevlevi": {
   "nombre": "Orden mevleví",
-  "alias": [],
-  "resumen": "Cofradía de los derviches giradores, fundada por los seguidores de Rumi."
+  "alias": [
+   "Mevleviyye",
+   "Derviches giróvagos"
+  ],
+  "resumen": "Orden sufí formada alrededor de la obra y la comunidad de Rumi en Konya. Su ceremonia de sema reúne poesía, música y giro."
  },
  "mexica": {
   "nombre": "Religión mexica",
@@ -1995,13 +1998,18 @@
  },
  "chishti": {
   "nombre": "Orden chishtí",
-  "alias": [],
-  "resumen": "Cofradía sufí de la India, célebre por su música devocional qawwali."
+  "alias": [
+   "Chishtiyya"
+  ],
+  "resumen": "Orden sufí de origen ligado a Chisht que se desarrolló en el sur de Asia, con linajes de formación, santuarios y prácticas de escucha devocional."
  },
  "shadhili": {
   "nombre": "Shadhiliyya",
-  "alias": [],
-  "resumen": "Cofradía sufí nacida en el Magreb y Egipto."
+  "alias": [
+   "Orden shadhilí",
+   "Sadiliyya"
+  ],
+  "resumen": "Familia de órdenes sufíes formada en el Magreb, Túnez y Egipto en el siglo XIII, con ramas y repertorios de plegarias de amplia circulación."
  },
  "bektashi": {
   "nombre": "Bektashismo",

@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="420" viewBox="0 0 880 420" role="img" aria-labelledby="title description">
+<title id="title">De Egipto y el Magreb a otras redes</title>
+<desc id="description">Egipto. Hamidiyya Shadhiliyya. Los estudios de campo documentan su organización. África oriental. Yashrutiyya y redes del Índico. Los viajes y los impresos conectan comunidades. India y Lanka. Tradiciones shadhilíes. Los linajes se estudian en redes de varias órdenes. Europa. Recepciones de la Alawiyya. Viajeros, traducciones y ramas con historia propia.</desc>
+<rect width="880" height="420" fill="#121d28"/>
+<g font-family="system-ui, sans-serif">
+<text x="42" y="58" font-size="29" font-weight="650" fill="#f3f5f7">De Egipto y el Magreb a otras redes</text>
+<path d="M43 85H837 M218 105V373" fill="none" stroke="#40586a" stroke-width="2"/>
+<circle cx="218" cy="124" r="5" fill="#84dcca"/>
+<text x="43" y="131" font-size="20" font-weight="650" fill="#84dcca">Egipto</text>
+<text x="246" y="131" font-size="21" font-weight="650" fill="#f3f5f7">Hamidiyya Shadhiliyya</text>
+<text x="246" y="156" font-size="17" fill="#cfdae2">Los estudios de campo documentan su organización.</text>
+<circle cx="218" cy="196" r="5" fill="#84dcca"/>
+<text x="43" y="203" font-size="20" font-weight="650" fill="#84dcca">África oriental</text>
+<text x="246" y="203" font-size="21" font-weight="650" fill="#f3f5f7">Yashrutiyya y redes del Índico</text>
+<text x="246" y="228" font-size="17" fill="#cfdae2">Los viajes y los impresos conectan comunidades.</text>
+<circle cx="218" cy="268" r="5" fill="#84dcca"/>
+<text x="43" y="275" font-size="20" font-weight="650" fill="#84dcca">India y Lanka</text>
+<text x="246" y="275" font-size="21" font-weight="650" fill="#f3f5f7">Tradiciones shadhilíes</text>
+<text x="246" y="300" font-size="17" fill="#cfdae2">Los linajes se estudian en redes de varias órdenes.</text>
+<circle cx="218" cy="340" r="5" fill="#84dcca"/>
+<text x="43" y="347" font-size="20" font-weight="650" fill="#84dcca">Europa</text>
+<text x="246" y="347" font-size="21" font-weight="650" fill="#f3f5f7">Recepciones de la Alawiyya</text>
+<text x="246" y="372" font-size="17" fill="#cfdae2">Viajeros, traducciones y ramas con historia propia.</text>
+</g>
+</svg>

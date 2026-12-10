@@ -1,8 +1,13 @@
 ---
 estado: borrador
 fase: E01
-palabras: 4743
+palabras: 4794
 fuentes:
+  - "https://islamansiklopedisi.org.tr/seb-i-arus"
+  - "https://turkishmuseums.kprod.kultur.gov.tr/museum/detail/2131-konya-mevlana-muzesi/2131/4"
+  - "https://guide.thedigitalwalters.org/Data/WaltersManuscripts/html/W583/description.html"
+  - "https://www.metmuseum.org/pt/about-the-met/collection-areas/islamic-art/research/prayer-book"
+  - "https://gharibnawaz.minorityaffairs.gov.in/aboutdksa"
   - "https://press.anu.edu.au/publications/series/islam-southeast-asia/islamic-traditions-cirebon"
   - "https://www.kratonjogja.id/en/ragam/21-kalender-jawa-sultan-agungan/"
   - "https://doi.org/10.14421/ajis.2019.572.329-358"
@@ -711,6 +716,10 @@ La [[maliki|escuela malikí]] examina el avistamiento y el testimonio al determi
 
 El recorrido de [[abangan|Abangan]] pone en relación el año lunar javanés, la combinación de las semanas de cinco y siete días y el ciclo palaciego de Sekaten. En el ámbito familiar, los intervalos contados desde un fallecimiento organizan reuniones de duelo y conmemoraciones. [222, 223, 224, 225]
 
+## Aniversarios de santos y ciclos de recitación sufí
+
+En la [[chishti|Orden chishtí]], el urs de Ajmer se celebra del primero al sexto de rayab. Los libros de Dalail al-khayrat vinculados con un linaje de la [[shadhili|Shadhiliyya]] organizan bendiciones para la recitación semanal. El Şeb-i Arus de la [[mevlevi|Orden mevleví]] tiene su fecha conmemorativa el 17 de diciembre en Konya. [226, 227, 228, 229, 230]
+
 ## Fuentes
 
 - U.S. Naval Observatory. [Introduction to Calendars](https://aa.usno.navy.mil/faq/calendars).
@@ -950,3 +959,8 @@ El recorrido de [[abangan|Abangan]] pone en relación el año lunar javanés, la
 223. Mohamad Abdun Nasir. [Revisiting the Javanese Muslim Slametan · Islam, Local Tradition, Honor and Symbolic Communication](https://doi.org/10.14421/ajis.2019.572.329-358).
 224. Kraton Yogyakarta. [Kalender Jawa Sultan Agungan](https://www.kratonjogja.id/en/ragam/21-kalender-jawa-sultan-agungan/).
 225. Abdul Ghoffur Muhaimin. [The Islamic Traditions of Cirebon · Ibadat and Adat Among Javanese Muslims](https://press.anu.edu.au/publications/series/islam-southeast-asia/islamic-traditions-cirebon).
+226. Dargah Committee, Dargah Khwaja Saheb. [Historia y descripción del santuario de Ajmer](https://gharibnawaz.minorityaffairs.gov.in/aboutdksa).
+227. Metropolitan Museum of Art. [Dalail al-Khayrat Prayer Book, historia de la circulación del texto](https://www.metmuseum.org/pt/about-the-met/collection-areas/islamic-art/research/prayer-book).
+228. Walters Art Museum. [Dalail al-khayrat, manuscrito W.583](https://guide.thedigitalwalters.org/Data/WaltersManuscripts/html/W583/description.html).
+229. Ministerio de Cultura y Turismo de Turquía. [Konya Mevlana Museum](https://turkishmuseums.kprod.kultur.gov.tr/museum/detail/2131-konya-mevlana-muzesi/2131/4).
+230. TDV İslâm Ansiklopedisi. [Şeb-i Arûs](https://islamansiklopedisi.org.tr/seb-i-arus).

@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="420" viewBox="0 0 880 420" role="img" aria-labelledby="title description">
+<title id="title">Textos de Rumi y su entorno</title>
+<desc id="description">Masnavi. Seis libros de poesía narrativa. Relatos, digresiones y referencias coránicas. Diván. Poesía lírica. Los gazales transmiten imágenes, voces y alusiones. Fihi ma fihi. Discursos en prosa. El repertorio reúne conversaciones y enseñanzas. Walad-nama. Memoria de la primera comunidad. Sultan Walad narra la historia de su entorno.</desc>
+<rect width="880" height="420" fill="#121d28"/>
+<g font-family="system-ui, sans-serif">
+<text x="42" y="58" font-size="29" font-weight="650" fill="#f3f5f7">Textos de Rumi y su entorno</text>
+<path d="M43 85H837 M218 105V373" fill="none" stroke="#40586a" stroke-width="2"/>
+<circle cx="218" cy="124" r="5" fill="#84dcca"/>
+<text x="43" y="131" font-size="20" font-weight="650" fill="#84dcca">Masnavi</text>
+<text x="246" y="131" font-size="21" font-weight="650" fill="#f3f5f7">Seis libros de poesía narrativa</text>
+<text x="246" y="156" font-size="17" fill="#cfdae2">Relatos, digresiones y referencias coránicas.</text>
+<circle cx="218" cy="196" r="5" fill="#84dcca"/>
+<text x="43" y="203" font-size="20" font-weight="650" fill="#84dcca">Diván</text>
+<text x="246" y="203" font-size="21" font-weight="650" fill="#f3f5f7">Poesía lírica</text>
+<text x="246" y="228" font-size="17" fill="#cfdae2">Los gazales transmiten imágenes, voces y alusiones.</text>
+<circle cx="218" cy="268" r="5" fill="#84dcca"/>
+<text x="43" y="275" font-size="20" font-weight="650" fill="#84dcca">Fihi ma fihi</text>
+<text x="246" y="275" font-size="21" font-weight="650" fill="#f3f5f7">Discursos en prosa</text>
+<text x="246" y="300" font-size="17" fill="#cfdae2">El repertorio reúne conversaciones y enseñanzas.</text>
+<circle cx="218" cy="340" r="5" fill="#84dcca"/>
+<text x="43" y="347" font-size="20" font-weight="650" fill="#84dcca">Walad-nama</text>
+<text x="246" y="347" font-size="21" font-weight="650" fill="#f3f5f7">Memoria de la primera comunidad</text>
+<text x="246" y="372" font-size="17" fill="#cfdae2">Sultan Walad narra la historia de su entorno.</text>
+</g>
+</svg>

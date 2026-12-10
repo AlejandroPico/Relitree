@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="420" viewBox="0 0 880 420" role="img" aria-labelledby="title description">
+<title id="title">Del círculo de Rumi a la orden</title>
+<desc id="description">1273. Muerte de Rumi en Konya. La tumba se convierte en un lugar de referencia. Siglo XIII. Husam al-Din. Continúa la autoridad del círculo tras la muerte de Rumi. Hasta 1312. Sultan Walad. Consolida la comunidad y escribe sobre su transmisión. Siglo XIV. Ulu Arif Chalabi. Viajes y relaciones contribuyen a ampliar la red.</desc>
+<rect width="880" height="420" fill="#121d28"/>
+<g font-family="system-ui, sans-serif">
+<text x="42" y="58" font-size="29" font-weight="650" fill="#f3f5f7">Del círculo de Rumi a la orden</text>
+<path d="M43 85H837 M218 105V373" fill="none" stroke="#40586a" stroke-width="2"/>
+<circle cx="218" cy="124" r="5" fill="#84dcca"/>
+<text x="43" y="131" font-size="20" font-weight="650" fill="#84dcca">1273</text>
+<text x="246" y="131" font-size="21" font-weight="650" fill="#f3f5f7">Muerte de Rumi en Konya</text>
+<text x="246" y="156" font-size="17" fill="#cfdae2">La tumba se convierte en un lugar de referencia.</text>
+<circle cx="218" cy="196" r="5" fill="#84dcca"/>
+<text x="43" y="203" font-size="20" font-weight="650" fill="#84dcca">Siglo XIII</text>
+<text x="246" y="203" font-size="21" font-weight="650" fill="#f3f5f7">Husam al-Din</text>
+<text x="246" y="228" font-size="17" fill="#cfdae2">Continúa la autoridad del círculo tras la muerte de Rumi.</text>
+<circle cx="218" cy="268" r="5" fill="#84dcca"/>
+<text x="43" y="275" font-size="20" font-weight="650" fill="#84dcca">Hasta 1312</text>
+<text x="246" y="275" font-size="21" font-weight="650" fill="#f3f5f7">Sultan Walad</text>
+<text x="246" y="300" font-size="17" fill="#cfdae2">Consolida la comunidad y escribe sobre su transmisión.</text>
+<circle cx="218" cy="340" r="5" fill="#84dcca"/>
+<text x="43" y="347" font-size="20" font-weight="650" fill="#84dcca">Siglo XIV</text>
+<text x="246" y="347" font-size="21" font-weight="650" fill="#f3f5f7">Ulu Arif Chalabi</text>
+<text x="246" y="372" font-size="17" fill="#cfdae2">Viajes y relaciones contribuyen a ampliar la red.</text>
+</g>
+</svg>

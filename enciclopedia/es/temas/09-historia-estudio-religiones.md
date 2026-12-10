@@ -1,8 +1,13 @@
 ---
 estado: borrador
 fase: E01
-palabras: 4978
+palabras: 5023
 fuentes:
+  - "https://www.jstor.org/stable/10.3366/j.ctv2dd4798"
+  - "https://www.simonandschuster.com/books/Rumi-Past-and-Present-East-and-West/Franklin-D-Lewis/9781851685493"
+  - "https://www.cambridge.org/core/journals/international-journal-of-middle-east-studies/article/abs/sufi-legacy-in-tunis-prayer-and-the-shadhiliyya/390BB3C6C2A914D2B290F9C5C3693650"
+  - "https://edinburghuniversitypress.com/book-the-popularisation-of-sufism-in-ayyubid-and-mamluk-egypt-1173-1325.html"
+  - "https://books.google.com/books/about/Sufi_Music_of_India_and_Pakistan.html?id=c3o9AAAAIAAJ"
   - "https://www.cambridge.org/core/journals/journal-of-southeast-asian-studies/article/abs/abangan-santri-and-prijaji-a-critique/D0994C0169EA787114F45833B6E38EC7"
   - "https://www.cambridge.org/core/books/varieties-of-javanese-religion/1194890D17D5AC0EAE98BA8B5B46DD97"
   - "https://cir.nii.ac.jp/crid/1360870766755424000"
@@ -800,6 +805,10 @@ La [[maliki|Escuela malikí]] permite comparar recensiones de un mismo libro y r
 
 En la ficha de [[abangan|Abangan]], la clasificación de Geertz se compara con la crítica de Bachtiar, la historia de Ricklefs y la observación de ceremonias compartidas de Beatty. Sus preguntas se formularon en lugares y momentos diferentes. [285, 286, 287, 288]
 
+## Estudios de la escucha y de la autoridad en las órdenes sufíes
+
+Qureshi analiza la interacción entre música, poesía y asistentes en el qawwali de la [[chishti|Orden chishtí]]. Hofer y McGregor estudian etapas, archivos y contextos distintos de la [[shadhili|Shadhiliyya]]. Lewis y Feldman aportan la historia literaria de Rumi y la historia musical de la [[mevlevi|Orden mevleví]]. [289, 290, 291, 292, 293]
+
 ## Fuentes
 
 - Talal Asad. [Genealogies of Religion](https://www.press.jhu.edu/books/title/1644/genealogies-religion). Johns Hopkins University Press, 1993.
@@ -1109,3 +1118,8 @@ En la ficha de [[abangan|Abangan]], la clasificación de Geertz se compara con l
 286. M. C. Ricklefs. [The Birth of the Abangan](https://cir.nii.ac.jp/crid/1360870766755424000).
 287. Andrew Beatty. [Varieties of Javanese Religion · An Anthropological Account](https://www.cambridge.org/core/books/varieties-of-javanese-religion/1194890D17D5AC0EAE98BA8B5B46DD97).
 288. Harsja W. Bachtiar. [Abangan, Santri, and Prijaji · A Critique](https://www.cambridge.org/core/journals/journal-of-southeast-asian-studies/article/abs/abangan-santri-and-prijaji-a-critique/D0994C0169EA787114F45833B6E38EC7).
+289. Regula Burckhardt Qureshi. [Sufi Music of India and Pakistan · Sound, Context, and Meaning in Qawwali](https://books.google.com/books/about/Sufi_Music_of_India_and_Pakistan.html?id=c3o9AAAAIAAJ).
+290. Nathan Hofer. [The Popularisation of Sufism in Ayyubid and Mamluk Egypt, 1173–1325](https://edinburghuniversitypress.com/book-the-popularisation-of-sufism-in-ayyubid-and-mamluk-egypt-1173-1325.html).
+291. Richard J. A. McGregor. [A Sufi Legacy in Tunis · Prayer and the Shadhiliyya](https://www.cambridge.org/core/journals/international-journal-of-middle-east-studies/article/abs/sufi-legacy-in-tunis-prayer-and-the-shadhiliyya/390BB3C6C2A914D2B290F9C5C3693650).
+292. Franklin D. Lewis. [Rumi · Past and Present, East and West](https://www.simonandschuster.com/books/Rumi-Past-and-Present-East-and-West/Franklin-D-Lewis/9781851685493).
+293. Walter Feldman. [From Rumi to the Whirling Dervishes · Music, Poetry, and Mysticism in the Ottoman Empire](https://www.jstor.org/stable/10.3366/j.ctv2dd4798).

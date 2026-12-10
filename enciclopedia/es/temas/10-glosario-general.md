@@ -1,8 +1,15 @@
 ---
 estado: borrador
 fase: E01
-palabras: 5099
+palabras: 5168
 fuentes:
+  - "https://islamansiklopedisi.org.tr/seb-i-arus"
+  - "https://gharibnawaz.minorityaffairs.gov.in/aboutdksa"
+  - "https://ich.unesco.org/en/RL/manas-00100"
+  - "https://its.org.uk/catalogue/the-key-to-salvation-paperback/"
+  - "https://www.cambridge.org/core/journals/international-journal-of-middle-east-studies/article/abs/sufi-legacy-in-tunis-prayer-and-the-shadhiliyya/390BB3C6C2A914D2B290F9C5C3693650"
+  - "https://helda.helsinki.fi/server/api/core/bitstreams/d95521a8-7b46-4047-9ae7-c31da50f509a/content"
+  - "https://books.google.com/books/about/Sufi_Music_of_India_and_Pakistan.html?id=c3o9AAAAIAAJ"
   - "https://doi.org/10.14421/ajis.2019.572.329-358"
   - "https://www.cambridge.org/core/books/varieties-of-javanese-religion/1194890D17D5AC0EAE98BA8B5B46DD97"
   - "https://www.saet.ac.uk/Islam/Sufism"
@@ -870,7 +877,7 @@ La ficha de [[mutazila|Mutazilismo]] emplea kalam en el sentido de teología arg
 
 ## Uso devocional de naʿt, ʿurs e iṣlāḥ
 
-Naʿt designa la poesía de alabanza profética. ʿUrs puede designar el aniversario de la muerte de un santo sufí. La ficha del [[barelvi|Movimiento barelví]] ofrece ejemplos de ambos. Iṣlāḥ significa reforma o rectificación y aparece en el [[deobandi|Movimiento deobandí]] en relación con la formación de la conducta. [250, 251, 252]
+Naʿt designa la poesía de alabanza profética. ʿUrs puede designar el aniversario de la muerte de un santo sufí. La ficha del [[barelvi|Movimiento barelví]] ofrece ejemplos de ambos. El [[chishti|urs de Ajmer]] y el [[mevlevi|Şeb-i Arus de Konya]] son otros aniversarios de muerte [262, 263]. Iṣlāḥ significa reforma o rectificación y aparece en el [[deobandi|Movimiento deobandí]] en relación con la formación de la conducta. [250, 251, 252]
 
 ## ʿAmal, dhikr y silsila
 
@@ -879,6 +886,10 @@ Naʿt designa la poesía de alabanza profética. ʿUrs puede designar el anivers
 ## Abangan, santri y slametan
 
 Abangan es una categoría histórica y social del islam javanés. Santri puede designar al estudiante de un pesantren o, en debates sobre Java, ser una denominación social vinculada a la observancia musulmana. Slametan designa una comida ritual que se celebra en contextos diversos. Los tres términos se desarrollan en la ficha de [[abangan|Abangan]]. [140, 141, 255, 256]
+
+## Samá, qawwali, sema y wird
+
+Samá (samāʿ) designa la audición devocional en diversos ámbitos sufíes. El qawwali es un repertorio de canto surasiático documentado en la [[chishti|Orden chishtí]]. Sema es el nombre turco de la ceremonia de la [[mevlevi|Orden mevleví]] que reúne audición, poesía y giro. Wird designa una práctica regular de recitación, con repertorios documentados en la [[shadhili|Shadhiliyya]]. [257, 258, 259, 260, 261, 262, 263]
 
 ## Fuentes
 
@@ -1159,3 +1170,10 @@ Abangan es una categoría histórica y social del islam javanés. Santri puede d
 254. St Andrews Encyclopaedia of Theology. [Sufism](https://www.saet.ac.uk/Islam/Sufism).
 255. Andrew Beatty. [Varieties of Javanese Religion · An Anthropological Account](https://www.cambridge.org/core/books/varieties-of-javanese-religion/1194890D17D5AC0EAE98BA8B5B46DD97).
 256. Mohamad Abdun Nasir. [Revisiting the Javanese Muslim Slametan · Islam, Local Tradition, Honor and Symbolic Communication](https://doi.org/10.14421/ajis.2019.572.329-358).
+257. Regula Burckhardt Qureshi. [Sufi Music of India and Pakistan · Sound, Context, and Meaning in Qawwali](https://books.google.com/books/about/Sufi_Music_of_India_and_Pakistan.html?id=c3o9AAAAIAAJ).
+258. Mikko Viitamäki. [Poetry in Sufi Practice · Patrons, Poets and Performers in South Asian Sufism](https://helda.helsinki.fi/server/api/core/bitstreams/d95521a8-7b46-4047-9ae7-c31da50f509a/content).
+259. Richard J. A. McGregor. [A Sufi Legacy in Tunis · Prayer and the Shadhiliyya](https://www.cambridge.org/core/journals/international-journal-of-middle-east-studies/article/abs/sufi-legacy-in-tunis-prayer-and-the-shadhiliyya/390BB3C6C2A914D2B290F9C5C3693650).
+260. Ibn Ata Allah. [The Key to Salvation · A Sufi Manual of Invocation](https://its.org.uk/catalogue/the-key-to-salvation-paperback/).
+261. UNESCO. [Mevlevi Sema Ceremony](https://ich.unesco.org/en/RL/manas-00100).
+262. Dargah Committee, Dargah Khwaja Saheb. [Historia y descripción del santuario de Ajmer](https://gharibnawaz.minorityaffairs.gov.in/aboutdksa).
+263. TDV İslâm Ansiklopedisi. [Şeb-i Arûs](https://islamansiklopedisi.org.tr/seb-i-arus).

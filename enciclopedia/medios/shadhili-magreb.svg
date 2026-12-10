@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="420" viewBox="0 0 880 420" role="img" aria-labelledby="title description">
+<title id="title">Líneas y lecturas del Magreb</title>
+<desc id="description">Siglo XV. Al-Jazuli y Zarruq. Plegarias sobre Mahoma y comentario de los Hikam. Hasta 1823. Al-Darqawi. Forma una rama en Marruecos. Hasta 1809. Ibn Ayiba. Comenta a Ibn Ata Allah y relata su formación. Hasta 1934. Ahmad al-Alawi. Su línea de Mostaganem circula fuera de Argelia.</desc>
+<rect width="880" height="420" fill="#121d28"/>
+<g font-family="system-ui, sans-serif">
+<text x="42" y="58" font-size="29" font-weight="650" fill="#f3f5f7">Líneas y lecturas del Magreb</text>
+<path d="M43 85H837 M218 105V373" fill="none" stroke="#40586a" stroke-width="2"/>
+<circle cx="218" cy="124" r="5" fill="#84dcca"/>
+<text x="43" y="131" font-size="20" font-weight="650" fill="#84dcca">Siglo XV</text>
+<text x="246" y="131" font-size="21" font-weight="650" fill="#f3f5f7">Al-Jazuli y Zarruq</text>
+<text x="246" y="156" font-size="17" fill="#cfdae2">Plegarias sobre Mahoma y comentario de los Hikam.</text>
+<circle cx="218" cy="196" r="5" fill="#84dcca"/>
+<text x="43" y="203" font-size="20" font-weight="650" fill="#84dcca">Hasta 1823</text>
+<text x="246" y="203" font-size="21" font-weight="650" fill="#f3f5f7">Al-Darqawi</text>
+<text x="246" y="228" font-size="17" fill="#cfdae2">Forma una rama en Marruecos.</text>
+<circle cx="218" cy="268" r="5" fill="#84dcca"/>
+<text x="43" y="275" font-size="20" font-weight="650" fill="#84dcca">Hasta 1809</text>
+<text x="246" y="275" font-size="21" font-weight="650" fill="#f3f5f7">Ibn Ayiba</text>
+<text x="246" y="300" font-size="17" fill="#cfdae2">Comenta a Ibn Ata Allah y relata su formación.</text>
+<circle cx="218" cy="340" r="5" fill="#84dcca"/>
+<text x="43" y="347" font-size="20" font-weight="650" fill="#84dcca">Hasta 1934</text>
+<text x="246" y="347" font-size="21" font-weight="650" fill="#f3f5f7">Ahmad al-Alawi</text>
+<text x="246" y="372" font-size="17" fill="#cfdae2">Su línea de Mostaganem circula fuera de Argelia.</text>
+</g>
+</svg>
