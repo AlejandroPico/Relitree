@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="420" viewBox="0 0 880 420" role="img" aria-labelledby="title description">
+<title id="title">Acción y cambio en el kalam</title>
+<desc id="description">Composición. Átomos y accidentes. Abu al-Hudayl formuló una teoría de los cuerpos. Movimiento. El salto. Al-Nazzam estudió el tránsito por posiciones divisibles. Causalidad. Efecto generado. Bishr examinó qué se atribuye al agente inicial. Forma literaria. Argumentos y relatos. Al-Yáhiz escribió para públicos y géneros diversos.</desc>
+<rect width="880" height="420" fill="#121d28"/>
+<g font-family="system-ui, sans-serif">
+<text x="42" y="58" font-size="29" font-weight="650" fill="#f3f5f7">Acción y cambio en el kalam</text>
+<path d="M43 85H837 M218 105V373" fill="none" stroke="#40586a" stroke-width="2"/>
+<circle cx="218" cy="124" r="5" fill="#84dcca"/>
+<text x="43" y="131" font-size="20" font-weight="650" fill="#84dcca">Composición</text>
+<text x="246" y="131" font-size="21" font-weight="650" fill="#f3f5f7">Átomos y accidentes</text>
+<text x="246" y="156" font-size="17" fill="#cfdae2">Abu al-Hudayl formuló una teoría de los cuerpos.</text>
+<circle cx="218" cy="196" r="5" fill="#84dcca"/>
+<text x="43" y="203" font-size="20" font-weight="650" fill="#84dcca">Movimiento</text>
+<text x="246" y="203" font-size="21" font-weight="650" fill="#f3f5f7">El salto</text>
+<text x="246" y="228" font-size="17" fill="#cfdae2">Al-Nazzam estudió el tránsito por posiciones divisibles.</text>
+<circle cx="218" cy="268" r="5" fill="#84dcca"/>
+<text x="43" y="275" font-size="20" font-weight="650" fill="#84dcca">Causalidad</text>
+<text x="246" y="275" font-size="21" font-weight="650" fill="#f3f5f7">Efecto generado</text>
+<text x="246" y="300" font-size="17" fill="#cfdae2">Bishr examinó qué se atribuye al agente inicial.</text>
+<circle cx="218" cy="340" r="5" fill="#84dcca"/>
+<text x="43" y="347" font-size="20" font-weight="650" fill="#84dcca">Forma literaria</text>
+<text x="246" y="347" font-size="21" font-weight="650" fill="#f3f5f7">Argumentos y relatos</text>
+<text x="246" y="372" font-size="17" fill="#cfdae2">Al-Yáhiz escribió para públicos y géneros diversos.</text>
+</g>
+</svg>

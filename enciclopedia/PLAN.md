@@ -552,11 +552,13 @@ Las primeras entregas cubren los movimientos judíos modernos. Los Saduceos se s
 
 **Entrega 30.1.** Islam suní y el estudio adelantado de Islam chií. Las dos fichas se publican juntas en Relitree 1.8.28. El artículo general de Islam se completó en E27.
 
-- Islam (`islam`)
+**Entrega 30.2.** Mutazilismo y Escuela hanafí. Las dos fichas se publican en Relitree 1.8.29.
+
+- [x] [El islam por épocas](es/religiones/islam.md). Ficha general completada en E27.
 - [x] [Islam suní](es/religiones/sunismo.md). 10.185 palabras de cuerpo y diez figuras documentadas.
 - [x] [Islam chií](es/religiones/chiismo.md). Ficha adelantada de E32. 10.153 palabras de cuerpo y diez figuras documentadas.
-- Mutazilismo (`mutazila`)
-- Escuela hanafí (`hanafi`)
+- [x] [Mutazilismo](es/religiones/mutazila.md). 10.363 palabras de cuerpo y diez figuras documentadas.
+- [x] [Escuela hanafí](es/religiones/hanafi.md). 10.216 palabras de cuerpo y diez figuras documentadas.
 - Movimiento deobandí (`deobandi`)
 - Movimiento barelví (`barelvi`)
 - Escuela malikí (`maliki`)

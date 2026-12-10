@@ -1,6 +1,8 @@
 # Relitree
 
-**Versión 1.8.28**
+**Versión 1.8.29**
+
+La entrega 30.2 incorpora [Mutazilismo](enciclopedia/es/religiones/mutazila.md) y [Escuela hanafí](enciclopedia/es/religiones/hanafi.md), con diez figuras por ficha y una revisión de seis temas comparativos.
 
 La entrega 30.1 incorpora [Islam suní](enciclopedia/es/religiones/sunismo.md) e [Islam chií](enciclopedia/es/religiones/chiismo.md). La ficha chií se publica por adelantado desde E32.
 

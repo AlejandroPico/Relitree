@@ -184,7 +184,7 @@ La versión 1.8.23 completa La primera fitna, La segunda fitna y Kerbala, El cal
 
 La versión 1.8.24 completa E28 con Al-Ándalus, El califato fatimí y Los doce imanes.
 
-La versión 1.8.25 publica los cuatro primeros estudios de E29. La versión 1.8.26 incorpora el Imperio safávida, el Imperio mogol y los recorridos regionales de África y el Sudeste Asiático. E29 alcanza ocho estudios. La versión 1.8.27 cierra E29 con Reformismo y salafismo, Islamismo político, Grandes maestros sufíes y El islam hoy. Los doce estudios de la fase están completos. La entrega 30.1 publica Islam suní e Islam chií. La ficha chií se adelanta desde E32 junto a la ficha suní. El artículo principal de Islam ya está desarrollado en E27. Mutazilismo queda como siguiente ficha pendiente en el plan de E30.
+La versión 1.8.25 publica los cuatro primeros estudios de E29. La versión 1.8.26 incorpora el Imperio safávida, el Imperio mogol y los recorridos regionales de África y el Sudeste Asiático. E29 alcanza ocho estudios. La versión 1.8.27 cierra E29 con Reformismo y salafismo, Islamismo político, Grandes maestros sufíes y El islam hoy. Los doce estudios de la fase están completos. La entrega 30.1 publica Islam suní e Islam chií. La ficha chií se adelanta desde E32 junto a la ficha suní. El artículo principal de Islam ya está desarrollado en E27. La entrega 30.2 publica Mutazilismo y Escuela hanafí. El plan enlaza el artículo general ya completado. Movimiento deobandí y Movimiento barelví son las siguientes fichas de E30.
 
 ## Mantenimiento acumulativo de E01
 

@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="420" viewBox="0 0 880 420" role="img" aria-labelledby="title description">
+<title id="title">De Aurangzeb a las reformas otomanas</title>
+<desc id="description">Siglo XVII. Fatāwā-yi ʿĀlamgīrī. La corte mogola patrocina una compilación. 1869–1876. Mecelle. Artículos otomanos sobre asuntos civiles. 1917. Derecho de Familia. El decreto otomano trata materias familiares. Comparación. Práctica judicial. Los registros permiten estudiar el uso efectivo.</desc>
+<rect width="880" height="420" fill="#121d28"/>
+<g font-family="system-ui, sans-serif">
+<text x="42" y="58" font-size="29" font-weight="650" fill="#f3f5f7">De Aurangzeb a las reformas otomanas</text>
+<path d="M43 85H837 M218 105V373" fill="none" stroke="#40586a" stroke-width="2"/>
+<circle cx="218" cy="124" r="5" fill="#84dcca"/>
+<text x="43" y="131" font-size="20" font-weight="650" fill="#84dcca">Siglo XVII</text>
+<text x="246" y="131" font-size="21" font-weight="650" fill="#f3f5f7">Fatāwā-yi ʿĀlamgīrī</text>
+<text x="246" y="156" font-size="17" fill="#cfdae2">La corte mogola patrocina una compilación.</text>
+<circle cx="218" cy="196" r="5" fill="#84dcca"/>
+<text x="43" y="203" font-size="20" font-weight="650" fill="#84dcca">1869–1876</text>
+<text x="246" y="203" font-size="21" font-weight="650" fill="#f3f5f7">Mecelle</text>
+<text x="246" y="228" font-size="17" fill="#cfdae2">Artículos otomanos sobre asuntos civiles.</text>
+<circle cx="218" cy="268" r="5" fill="#84dcca"/>
+<text x="43" y="275" font-size="20" font-weight="650" fill="#84dcca">1917</text>
+<text x="246" y="275" font-size="21" font-weight="650" fill="#f3f5f7">Derecho de Familia</text>
+<text x="246" y="300" font-size="17" fill="#cfdae2">El decreto otomano trata materias familiares.</text>
+<circle cx="218" cy="340" r="5" fill="#84dcca"/>
+<text x="43" y="347" font-size="20" font-weight="650" fill="#84dcca">Comparación</text>
+<text x="246" y="347" font-size="21" font-weight="650" fill="#f3f5f7">Práctica judicial</text>
+<text x="246" y="372" font-size="17" fill="#cfdae2">Los registros permiten estudiar el uso efectivo.</text>
+</g>
+</svg>

@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="420" viewBox="0 0 880 420" role="img" aria-labelledby="title description">
+<title id="title">Cuatro preguntas del razonamiento</title>
+<desc id="description">Textos. Qué se transmite. Alcance de la fuente y significado de sus palabras. Qiyās. Qué razón se comparte. Se compara un caso nuevo con uno reconocido. Istiḥsān. Qué evidencia prevalece. Se justifica una solución diferente de la inicial. ʿUrf. Qué hace inteligible el uso. Se identifica la práctica pertinente.</desc>
+<rect width="880" height="420" fill="#121d28"/>
+<g font-family="system-ui, sans-serif">
+<text x="42" y="58" font-size="29" font-weight="650" fill="#f3f5f7">Cuatro preguntas del razonamiento</text>
+<path d="M43 85H837 M218 105V373" fill="none" stroke="#40586a" stroke-width="2"/>
+<circle cx="218" cy="124" r="5" fill="#84dcca"/>
+<text x="43" y="131" font-size="20" font-weight="650" fill="#84dcca">Textos</text>
+<text x="246" y="131" font-size="21" font-weight="650" fill="#f3f5f7">Qué se transmite</text>
+<text x="246" y="156" font-size="17" fill="#cfdae2">Alcance de la fuente y significado de sus palabras.</text>
+<circle cx="218" cy="196" r="5" fill="#84dcca"/>
+<text x="43" y="203" font-size="20" font-weight="650" fill="#84dcca">Qiyās</text>
+<text x="246" y="203" font-size="21" font-weight="650" fill="#f3f5f7">Qué razón se comparte</text>
+<text x="246" y="228" font-size="17" fill="#cfdae2">Se compara un caso nuevo con uno reconocido.</text>
+<circle cx="218" cy="268" r="5" fill="#84dcca"/>
+<text x="43" y="275" font-size="20" font-weight="650" fill="#84dcca">Istiḥsān</text>
+<text x="246" y="275" font-size="21" font-weight="650" fill="#f3f5f7">Qué evidencia prevalece</text>
+<text x="246" y="300" font-size="17" fill="#cfdae2">Se justifica una solución diferente de la inicial.</text>
+<circle cx="218" cy="340" r="5" fill="#84dcca"/>
+<text x="43" y="347" font-size="20" font-weight="650" fill="#84dcca">ʿUrf</text>
+<text x="246" y="347" font-size="21" font-weight="650" fill="#f3f5f7">Qué hace inteligible el uso</text>
+<text x="246" y="372" font-size="17" fill="#cfdae2">Se identifica la práctica pertinente.</text>
+</g>
+</svg>

@@ -1,8 +1,11 @@
 ---
 estado: borrador
 fase: E01
-palabras: 4703
+palabras: 4745
 fuentes:
+  - "https://whc.unesco.org/en/list/602/"
+  - "https://commons.wikimedia.org/wiki/File:Abu_Hanifa_Mosque.jpg"
+  - "https://www.cambridge.org/core/journals/comparative-studies-in-society-and-history/article/second-formation-of-islamic-law-the-postmongol-context-of-the-ottoman-adoption-of-a-school-of-law/0EF5DA8A84DB77EBE18684EADDE9E4FE"
   - "https://www.iranicaonline.org/articles/iraq-x-shiites-of-iraq/"
   - "https://whc.unesco.org/en/list/499/"
   - "https://www.indonesia.travel/gb/en/destination/java/jakarta/dki-jakarta---the-grand-istiqlal-mosque"
@@ -678,6 +681,10 @@ Para estudiar [[islam/imperios-guerras-y-epoca-moderna/el-islam-hoy|El islam hoy
 
 Las figuras de [[sunismo|Islam suní]] y [[chiismo|Islam chií]] permiten comparar espacios documentados de culto. La mezquita de Qairuán y el santuario de Najaf conservan memorias y programas constructivos propios. Su función histórica se explica con el uso y el patronazgo del lugar además de su forma arquitectónica. [210, 211]
 
+## Memoria de maestros y arquitectura de la enseñanza
+
+La [[hanafi|escuela hanafí]] se estudia también a través de edificios con funciones distintas. La mezquita de Abu Hanifa en Bagdad conserva la memoria pública del jurista. La madraza Mir-i Arab forma parte de una historia local de enseñanza y patronazgo en Bujará. [212, 213, 214]
+
 ## Fuentes
 
 - The Metropolitan Museum of Art. [The Art of South and Southeast Asia: A Resource for Educators](https://resources.metmuseum.org/resources/metpublications/pdf/The_Art_of_South_and_Southeast_Asia_A_Resource_for_Educators.pdf). Apartados de iconografía budista.
@@ -904,3 +911,6 @@ Las figuras de [[sunismo|Islam suní]] y [[chiismo|Islam chií]] permiten compar
 209. Indonesia Travel. [Jakarta’s Istiqlal Mosque](https://www.indonesia.travel/gb/en/destination/java/jakarta/dki-jakarta---the-grand-istiqlal-mosque).
 210. UNESCO. [Kairouan](https://whc.unesco.org/en/list/499/).
 211. Encyclopaedia Iranica. [Shi‘ites of Iraq](https://www.iranicaonline.org/articles/iraq-x-shiites-of-iraq/).
+212. Guy Burak. [The Second Formation of Islamic Law: The Post-Mongol Context of the Ottoman Adoption of a School of Law](https://www.cambridge.org/core/journals/comparative-studies-in-society-and-history/article/second-formation-of-islamic-law-the-postmongol-context-of-the-ottoman-adoption-of-a-school-of-law/0EF5DA8A84DB77EBE18684EADDE9E4FE).
+213. Ravan. [Mezquita de Abu Hanifa en Bagdad](https://commons.wikimedia.org/wiki/File:Abu_Hanifa_Mosque.jpg).
+214. UNESCO. [Historic Centre of Bukhara](https://whc.unesco.org/en/list/602/).

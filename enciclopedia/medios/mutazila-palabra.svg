@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="420" viewBox="0 0 880 420" role="img" aria-labelledby="title description">
+<title id="title">La controversia sobre la palabra</title>
+<desc id="description">Agente. Dios como hablante. Qué significa atribuir a Dios un acto de habla. Tiempo. Creación de la palabra. Cuándo y en qué sentido algo tiene comienzo. Soporte. Voz, letras y escritura. Cómo se reconoce un mensaje al copiarlo o recitarlo. Autoridad. Revelación y destinatario. Por qué se considera verdadero lo comunicado.</desc>
+<rect width="880" height="420" fill="#121d28"/>
+<g font-family="system-ui, sans-serif">
+<text x="42" y="58" font-size="29" font-weight="650" fill="#f3f5f7">La controversia sobre la palabra</text>
+<path d="M43 85H837 M218 105V373" fill="none" stroke="#40586a" stroke-width="2"/>
+<circle cx="218" cy="124" r="5" fill="#84dcca"/>
+<text x="43" y="131" font-size="20" font-weight="650" fill="#84dcca">Agente</text>
+<text x="246" y="131" font-size="21" font-weight="650" fill="#f3f5f7">Dios como hablante</text>
+<text x="246" y="156" font-size="17" fill="#cfdae2">Qué significa atribuir a Dios un acto de habla.</text>
+<circle cx="218" cy="196" r="5" fill="#84dcca"/>
+<text x="43" y="203" font-size="20" font-weight="650" fill="#84dcca">Tiempo</text>
+<text x="246" y="203" font-size="21" font-weight="650" fill="#f3f5f7">Creación de la palabra</text>
+<text x="246" y="228" font-size="17" fill="#cfdae2">Cuándo y en qué sentido algo tiene comienzo.</text>
+<circle cx="218" cy="268" r="5" fill="#84dcca"/>
+<text x="43" y="275" font-size="20" font-weight="650" fill="#84dcca">Soporte</text>
+<text x="246" y="275" font-size="21" font-weight="650" fill="#f3f5f7">Voz, letras y escritura</text>
+<text x="246" y="300" font-size="17" fill="#cfdae2">Cómo se reconoce un mensaje al copiarlo o recitarlo.</text>
+<circle cx="218" cy="340" r="5" fill="#84dcca"/>
+<text x="43" y="347" font-size="20" font-weight="650" fill="#84dcca">Autoridad</text>
+<text x="246" y="347" font-size="21" font-weight="650" fill="#f3f5f7">Revelación y destinatario</text>
+<text x="246" y="372" font-size="17" fill="#cfdae2">Por qué se considera verdadero lo comunicado.</text>
+</g>
+</svg>

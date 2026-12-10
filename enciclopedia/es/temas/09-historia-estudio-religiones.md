@@ -1,8 +1,11 @@
 ---
 estado: borrador
 fase: E01
-palabras: 4809
+palabras: 4850
 fuentes:
+  - "https://www.cambridge.org/core/journals/international-journal-of-middle-east-studies/article/abs/zaydi-manuscript-tradition-virtual-repatriation-of-cultural-heritage/5806416F92C4CC1852B3C37D3611EC84"
+  - "https://www.saet.ac.uk/Islam/ZaydiShiism"
+  - "https://academic.oup.com/edited-volume/34345/chapter-abstract/291396701"
   - "https://www.iranicaonline.org/articles/gadir-komm-/"
   - "https://www.cambridge.org/core/books/succession-to-muhammad/1F8CA4D35B362EF97EE20004F53763B2"
   - "https://nes.princeton.edu/publications/shii-islam-introduction"
@@ -770,6 +773,10 @@ Para el [[islam/imperios-guerras-y-epoca-moderna/islamismo-politico|islamismo po
 
 Las fichas de [[sunismo|Islam suní]] y [[chiismo|Islam chií]] diferencian los acontecimientos del siglo VII de la consolidación posterior de memorias y denominaciones. Los contrastes entre fuentes permiten estudiar cómo se atribuyó autoridad a un califa o un imán y qué significado dio cada lector a los relatos de sucesión. [272, 273, 274]
 
+## Los manuscritos y la transmisión de argumentos
+
+Para reconstruir el [[mutazila|mutazilismo]], las copias conservadas por estudiosos zaydíes se comparan con citas y ediciones. El lugar de copia, las glosas y la fecha conocida del ejemplar permiten distinguir la composición de una obra de su historia posterior de lectura. [275, 276, 277]
+
 ## Fuentes
 
 - Talal Asad. [Genealogies of Religion](https://www.press.jhu.edu/books/title/1644/genealogies-religion). Johns Hopkins University Press, 1993.
@@ -1065,3 +1072,6 @@ Las fichas de [[sunismo|Islam suní]] y [[chiismo|Islam chií]] diferencian los 
 272. Najam Haider. [Shi‘i Islam: An Introduction](https://nes.princeton.edu/publications/shii-islam-introduction).
 273. Wilferd Madelung. [The Succession to Muhammad](https://www.cambridge.org/core/books/succession-to-muhammad/1F8CA4D35B362EF97EE20004F53763B2).
 274. Encyclopaedia Iranica. [Ghadir Khumm](https://www.iranicaonline.org/articles/gadir-komm-/).
+275. Sabine Schmidtke. [The Muʿtazilite Movement (III): The Scholastic Phase](https://academic.oup.com/edited-volume/34345/chapter-abstract/291396701).
+276. St Andrews Encyclopaedia of Theology. [Zaydī Shīʿism](https://www.saet.ac.uk/Islam/ZaydiShiism).
+277. Sabine Schmidtke. [The Zaydi Manuscript Tradition: Virtual Repatriation of Cultural Heritage](https://www.cambridge.org/core/journals/international-journal-of-middle-east-studies/article/abs/zaydi-manuscript-tradition-virtual-repatriation-of-cultural-heritage/5806416F92C4CC1852B3C37D3611EC84).

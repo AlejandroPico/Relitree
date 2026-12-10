@@ -1,8 +1,10 @@
 ---
 estado: borrador
 fase: E01
-palabras: 4568
+palabras: 4613
 fuentes:
+  - "https://seekersguidance.org/answers/hanafi-fiqh/the-hanafi-asr-time/"
+  - "https://www.cambridge.org/core/books/abs/sharia/legal-pillars-of-religion/1DEB4BF69D8D68E81C7F8EEE3C1E7883"
   - "https://www.pewresearch.org/religion/2012/08/09/the-worlds-muslims-unity-and-diversity-executive-summary/"
   - "https://link.springer.com/book/10.1007/978-1-137-09581-7"
   - "https://academic.oup.com/book/50291"
@@ -685,6 +687,10 @@ En la memoria de los [[islam/imperios-guerras-y-epoca-moderna/grandes-maestros-s
 
 La ficha de [[chiismo|Islam chií]] relaciona el 10 de Muhárram con la memoria de Husayn, el 20 de Safar con Arbaín y el 18 de Dhu al-Hiyya con la conmemoración duodecimana de Ghadir. La ficha de [[sunismo|Islam suní]] explica la organización de tiempos de culto como Ramadán y el hach. La correspondencia gregoriana requiere consultar el año y el lugar. [206, 207, 215]
 
+## Hora solar y oración de la tarde
+
+La ficha de la [[hanafi|escuela hanafí]] compara dos opiniones sobre el comienzo de la oración de la tarde. Parten de la sombra al mediodía solar y aplican longitudes adicionales distintas. La hora local del calendario combina ese criterio jurídico con la fecha y el lugar. [216, 217]
+
 ## Fuentes
 
 - U.S. Naval Observatory. [Introduction to Calendars](https://aa.usno.navy.mil/faq/calendars).
@@ -914,3 +920,5 @@ La ficha de [[chiismo|Islam chií]] relaciona el 10 de Muhárram con la memoria 
 213. J. Spencer Trimingham. [The Sufi Orders in Islam](https://academic.oup.com/book/50291).
 214. Carl W. Ernst y Bruce B. Lawrence. [Sufi Martyrs of Love: Chishti Sufism in South Asia and Beyond](https://link.springer.com/book/10.1007/978-1-137-09581-7).
 215. Pew Research Center. [The World’s Muslims: Unity and Diversity. Encuestas publicadas en 2012](https://www.pewresearch.org/religion/2012/08/09/the-worlds-muslims-unity-and-diversity-executive-summary/).
+216. Wael B. Hallaq. [The Legal Pillars of Religion](https://www.cambridge.org/core/books/abs/sharia/legal-pillars-of-religion/1DEB4BF69D8D68E81C7F8EEE3C1E7883).
+217. Faraz Rabbani. [The Hanafi ʿAsr Time](https://seekersguidance.org/answers/hanafi-fiqh/the-hanafi-asr-time/).

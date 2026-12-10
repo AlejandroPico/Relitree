@@ -1,8 +1,11 @@
 ---
 estado: borrador
 fase: E01
-palabras: 4705
+palabras: 4758
 fuentes:
+  - "https://www.ucpress.edu/book/9780520298002/revival-from-below"
+  - "https://nes.princeton.edu/publications/history-islamic-school-law-early-spread-hanafism"
+  - "https://academic.oup.com/reference/62361/reference-article-abstract/554576007"
   - "https://www.pewresearch.org/religion/2012/08/09/the-worlds-muslims-unity-and-diversity-executive-summary/"
   - "https://datos.gob.es/es/catalogo/ea0040811-directorio-de-lugares-de-culto-observatorio-del-pluralismo-religioso-en-espana"
   - "https://www.pewresearch.org/religion/2026/11/18/methodology-future-of-world-religions/"
@@ -704,6 +707,10 @@ Un directorio de sedes registra infraestructura de culto. Para estimar població
 
 Las estimaciones mundiales de población musulmana y las encuestas que ofrecen identificarse como [[sunismo|suní]], [[chiismo|chií]] o simplemente musulmán cubren preguntas distintas. Para comparar ramas es necesario conservar las opciones de respuesta, la muestra, la fecha y el territorio de cada estudio. [216, 230]
 
+## La presencia histórica de una escuela jurídica
+
+Las redes de formación de la [[hanafi|escuela hanafí]] se documentan desde Irak hasta Asia Central y el sur de Asia. Los datos sobre madrasas, tribunales y publicaciones describen la transmisión de una tradición. Una cifra actual de afiliación requiere una fuente que pregunte por la escuela jurídica en una región y fecha definidas. [231, 232, 233]
+
 ## Fuentes
 
 - Conrad Hackett y colaboradores. [How the Global Religious Landscape Changed From 2010 to 2020](https://www.pewresearch.org/religion/2025/06/09/how-the-global-religious-landscape-changed-from-2010-to-2020/). Pew Research Center, 2025.
@@ -952,3 +959,6 @@ Las estimaciones mundiales de población musulmana y las encuestas que ofrecen i
 228. Pew Research Center. [Metodología de las estimaciones mundiales para 2010 y 2020](https://www.pewresearch.org/religion/2025/06/09/global-religious-change-methodology/).
 229. Observatorio del Pluralismo Religioso en España. [Directorio de lugares de culto](https://datos.gob.es/es/catalogo/ea0040811-directorio-de-lugares-de-culto-observatorio-del-pluralismo-religioso-en-espana).
 230. Pew Research Center. [The World’s Muslims: Unity and Diversity. Encuestas publicadas en 2012](https://www.pewresearch.org/religion/2012/08/09/the-worlds-muslims-unity-and-diversity-executive-summary/).
+231. Oxford Bibliographies. [The Hanafi School](https://academic.oup.com/reference/62361/reference-article-abstract/554576007).
+232. Nurit Tsafrir. [The History of an Islamic School of Law: The Early Spread of Hanafism](https://nes.princeton.edu/publications/history-islamic-school-law-early-spread-hanafism).
+233. Brannon D. Ingram. [Revival from Below: The Deoband Movement and Global Islam](https://www.ucpress.edu/book/9780520298002/revival-from-below).

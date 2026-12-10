@@ -1,8 +1,11 @@
 ---
 estado: borrador
 fase: E01
-palabras: 5154
+palabras: 5206
 fuentes:
+  - "https://academic.oup.com/book/4095/chapter-abstract/145803189"
+  - "https://www.cambridge.org/core/books/abs/origins-and-evolution-of-islamic-law/formation-of-legal-schools/4557AD1BDFD965F065F3F9AC95A7E2AF"
+  - "https://academic.oup.com/edited-volume/34345/chapter-abstract/291396701"
   - "https://researchers.westernsydney.edu.au/files/94925299/uws_51906.pdf"
   - "https://www.degruyterbrill.com/document/isbn/9789047420347/html"
   - "https://nyupress.org/9781479864683/the-principles-of-sufism/"
@@ -744,6 +747,10 @@ Los [[islam/imperios-guerras-y-epoca-moderna/grandes-maestros-sufies|grandes mae
 
 Las fichas de [[sunismo|Islam suní]] y [[chiismo|Islam chií]] sitúan la formación de repertorios de narraciones en contextos distintos. En el ámbito suní se consolidaron los dos Sahih y un conjunto de seis colecciones. En el duodecimano llegaron a adquirir reconocimiento los Cuatro Libros, que recogen también tradiciones de los imanes. [240, 241]
 
+## El Corán creado y la transmisión de una doctrina
+
+La ficha de [[mutazila|Mutazilismo]] explica cómo la controversia sobre el Corán creado relaciona el acto divino de comunicar con la recitación y la copia del texto. El estudio de la [[hanafi|escuela hanafí]] muestra cómo el Corán y las tradiciones proféticas intervienen en el razonamiento jurídico, con preguntas propias sobre autoridad y alcance. [242, 243, 244]
+
 ## Fuentes
 
 - UNESCO. [Tradition of Vedic chanting](https://ich.unesco.org/en/RL/vedic-chanting-00062).
@@ -1001,3 +1008,6 @@ Las fichas de [[sunismo|Islam suní]] y [[chiismo|Islam chií]] sitúan la forma
 239. ʿAʾisha al-Baʿuniyya, traducción de Th. Emil Homerin. [The Principles of Sufism](https://nyupress.org/9781479864683/the-principles-of-sufism/).
 240. Jonathan A. C. Brown. [The Canonization of al-Bukhari and Muslim](https://www.degruyterbrill.com/document/isbn/9789047420347/html).
 241. Western Sydney University. [The Emergence and Development of the Shi’ite Hadith Canon](https://researchers.westernsydney.edu.au/files/94925299/uws_51906.pdf).
+242. Sabine Schmidtke. [The Muʿtazilite Movement (III): The Scholastic Phase](https://academic.oup.com/edited-volume/34345/chapter-abstract/291396701).
+243. Wael B. Hallaq. [The Formation of Legal Schools](https://www.cambridge.org/core/books/abs/origins-and-evolution-of-islamic-law/formation-of-legal-schools/4557AD1BDFD965F065F3F9AC95A7E2AF).
+244. Rumee Ahmed. [The Limits of Considered Opinion (Raʾy): Analogy and Precedent](https://academic.oup.com/book/4095/chapter-abstract/145803189).

@@ -4,6 +4,8 @@ El registro de entregas recoge el trabajo incorporado. Las fases pendientes deta
 
 ## Registro de entregas
 
+- [x] Relitree 1.8.29. Publicadas [Mutazilismo](enciclopedia/es/religiones/mutazila.md) y [Escuela hanafí](enciclopedia/es/religiones/hanafi.md). Diez figuras por ficha y seis temas comparativos revisados.
+
 - [x] Relitree 1.8.28. Publicadas [Islam suní](enciclopedia/es/religiones/sunismo.md) e [Islam chií](enciclopedia/es/religiones/chiismo.md). La ficha chií se adelanta desde E32. Diez recursos visuales por ficha y seis temas comparativos revisados.
 
 - [x] Relitree 1.8.27. E29 completa sus doce estudios con [Reformismo y salafismo](enciclopedia/es/religiones/islam/imperios-guerras-y-epoca-moderna/reformismo-y-salafismo.md), [Islamismo político](enciclopedia/es/religiones/islam/imperios-guerras-y-epoca-moderna/islamismo-politico.md), [Grandes maestros sufíes](enciclopedia/es/religiones/islam/imperios-guerras-y-epoca-moderna/grandes-maestros-sufies.md) y [El islam hoy](enciclopedia/es/religiones/islam/imperios-guerras-y-epoca-moderna/el-islam-hoy.md), con tres figuras por estudio. Actualizados los seis temas de E01.

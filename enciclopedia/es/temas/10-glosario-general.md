@@ -1,8 +1,10 @@
 ---
 estado: borrador
 fase: E01
-palabras: 4915
+palabras: 4957
 fuentes:
+  - "https://academic.oup.com/book/4095/chapter-abstract/145803189"
+  - "https://academic.oup.com/edited-volume/34345/chapter-abstract/291396364"
   - "https://www.cambridge.org/core/books/abs/shii-islam/shiism-in-the-modern-world/67F4DCE886978230A510C9D07A6F73D4"
   - "https://yalebooks.yale.edu/book/9780300035315/an-introduction-to-shii-islam/"
   - "https://www.cambridge.org/core/books/abs/origins-and-evolution-of-islamic-law/formation-of-legal-schools/4557AD1BDFD965F065F3F9AC95A7E2AF"
@@ -855,6 +857,10 @@ Masortí designa una red vinculada al [[judaismo-conservador|judaísmo conservad
 
 En la ficha de [[sunismo|Islam suní]], cadí designa una función judicial en una jurisdicción determinada. La ficha de [[chiismo|Islam chií]] explica el sentido doctrinal de imán y el uso de marja al-taqlid en el duodecimanismo usulí. Imán puede designar además a quien dirige la oración en contextos islámicos diversos. [245, 246, 247]
 
+## Kalam, madhhab y qiyās
+
+La ficha de [[mutazila|Mutazilismo]] emplea kalam en el sentido de teología argumentada. La [[hanafi|escuela hanafí]] ejemplifica un madhhab jurídico, con una tradición de enseñanza y de interpretación. Qiyās es el razonamiento por analogía que conecta dos casos mediante una razón jurídicamente pertinente. [245, 248, 249]
+
 ## Fuentes
 
 - Relitree. [Guía para agentes y colaboradores](https://github.com/AlejandroPico/Relitree/blob/main/agentes.md).
@@ -1125,3 +1131,5 @@ En la ficha de [[sunismo|Islam suní]], cadí designa una función judicial en u
 245. Wael B. Hallaq. [The Formation of Legal Schools](https://www.cambridge.org/core/books/abs/origins-and-evolution-of-islamic-law/formation-of-legal-schools/4557AD1BDFD965F065F3F9AC95A7E2AF).
 246. Moojan Momen. [An Introduction to Shi’i Islam: The History and Doctrines of Twelver Shi’ism](https://yalebooks.yale.edu/book/9780300035315/an-introduction-to-shii-islam/).
 247. Najam Haider. [Shi‘ism in the Modern World](https://www.cambridge.org/core/books/abs/shii-islam/shiism-in-the-modern-world/67F4DCE886978230A510C9D07A6F73D4).
+248. David Bennett. [The Muʿtazilite Movement (II): The Early Muʿtazilites](https://academic.oup.com/edited-volume/34345/chapter-abstract/291396364).
+249. Rumee Ahmed. [The Limits of Considered Opinion (Raʾy): Analogy and Precedent](https://academic.oup.com/book/4095/chapter-abstract/145803189).
