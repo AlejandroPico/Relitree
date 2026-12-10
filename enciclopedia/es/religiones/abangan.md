@@ -2,7 +2,7 @@
 estado: completo
 fase: E31
 palabras: 10048
-ficha_resumen: "Categoría histórica del islam javanés, documentada desde el siglo XIX y vinculada a distintas formas de práctica doméstica, ritual vecinal e identidad social."
+ficha_resumen: {"Tipo": "Categoría histórica y social del islam javanés", "Ámbito histórico": "Java, con especial documentación de sus regiones central y oriental", "Primeras atestaciones": "Mediados del siglo XIX", "Prácticas documentadas": "Slametan, conmemoraciones familiares y ritos vecinales", "Estudios de referencia": "Ricklefs, Geertz, Bachtiar, Woodward, Hefner y Beatty"}
 fuentes:
   - "https://ari.nus.edu.sg/publications/polarising-javanese-society-islamic-and-other-visions-c-1830-1930/"
   - "https://press.uchicago.edu/ucp/books/book/chicago/R/bo3627129.html"
