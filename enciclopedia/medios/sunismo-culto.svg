@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="420" viewBox="0 0 880 420" role="img" aria-labelledby="title description">
+<title id="title">Ritmos del culto</title>
+<desc id="description">Día. Oraciones rituales. Momentos del día, recitación y orientación. Semana. Oración del viernes. Reunión congregacional y sermón. Mes lunar. Ayuno de Ramadán. Organización diaria y fiesta de ruptura del ayuno. Año lunar. Hach. Peregrinación anual en el mes de Dhu al-Hiyya.</desc>
+<rect width="880" height="420" fill="#121d28"/>
+<g font-family="system-ui, sans-serif">
+<text x="42" y="58" font-size="29" font-weight="650" fill="#f3f5f7">Ritmos del culto</text>
+<path d="M43 85H837 M218 105V373" fill="none" stroke="#40586a" stroke-width="2"/>
+<circle cx="218" cy="124" r="5" fill="#84dcca"/>
+<text x="43" y="131" font-size="20" font-weight="650" fill="#84dcca">Día</text>
+<text x="246" y="131" font-size="21" font-weight="650" fill="#f3f5f7">Oraciones rituales</text>
+<text x="246" y="156" font-size="17" fill="#cfdae2">Momentos del día, recitación y orientación.</text>
+<circle cx="218" cy="196" r="5" fill="#84dcca"/>
+<text x="43" y="203" font-size="20" font-weight="650" fill="#84dcca">Semana</text>
+<text x="246" y="203" font-size="21" font-weight="650" fill="#f3f5f7">Oración del viernes</text>
+<text x="246" y="228" font-size="17" fill="#cfdae2">Reunión congregacional y sermón.</text>
+<circle cx="218" cy="268" r="5" fill="#84dcca"/>
+<text x="43" y="275" font-size="20" font-weight="650" fill="#84dcca">Mes lunar</text>
+<text x="246" y="275" font-size="21" font-weight="650" fill="#f3f5f7">Ayuno de Ramadán</text>
+<text x="246" y="300" font-size="17" fill="#cfdae2">Organización diaria y fiesta de ruptura del ayuno.</text>
+<circle cx="218" cy="340" r="5" fill="#84dcca"/>
+<text x="43" y="347" font-size="20" font-weight="650" fill="#84dcca">Año lunar</text>
+<text x="246" y="347" font-size="21" font-weight="650" fill="#f3f5f7">Hach</text>
+<text x="246" y="372" font-size="17" fill="#cfdae2">Peregrinación anual en el mes de Dhu al-Hiyya.</text>
+</g>
+</svg>

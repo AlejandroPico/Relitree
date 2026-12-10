@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="420" viewBox="0 0 880 420" role="img" aria-labelledby="title description">
+<title id="title">Tres trayectorias del imamato chií</title>
+<desc id="description">Duodecimano. Doce imanes. La ocultación mayor plantea la autoridad en ausencia del imán. Ismailí. Líneas sucesorias vinculadas a Ismail. Los nizaríes y tayyibíes siguen modelos de autoridad distintos. Zaydí. Linaje, cualidades y convocatoria. Entre sus ámbitos históricos están Yemen y el Caspio. En común. Alí y la familia del Profeta. Su autoridad se afirma mediante repertorios propios.</desc>
+<rect width="880" height="420" fill="#121d28"/>
+<g font-family="system-ui, sans-serif">
+<text x="42" y="58" font-size="29" font-weight="650" fill="#f3f5f7">Tres trayectorias del imamato chií</text>
+<path d="M43 85H837 M218 105V373" fill="none" stroke="#40586a" stroke-width="2"/>
+<circle cx="218" cy="124" r="5" fill="#84dcca"/>
+<text x="43" y="131" font-size="20" font-weight="650" fill="#84dcca">Duodecimano</text>
+<text x="246" y="131" font-size="21" font-weight="650" fill="#f3f5f7">Doce imanes</text>
+<text x="246" y="156" font-size="17" fill="#cfdae2">La ocultación mayor plantea la autoridad en ausencia del imán.</text>
+<circle cx="218" cy="196" r="5" fill="#84dcca"/>
+<text x="43" y="203" font-size="20" font-weight="650" fill="#84dcca">Ismailí</text>
+<text x="246" y="203" font-size="21" font-weight="650" fill="#f3f5f7">Líneas sucesorias vinculadas a Ismail</text>
+<text x="246" y="228" font-size="17" fill="#cfdae2">Los nizaríes y tayyibíes siguen modelos de autoridad distintos.</text>
+<circle cx="218" cy="268" r="5" fill="#84dcca"/>
+<text x="43" y="275" font-size="20" font-weight="650" fill="#84dcca">Zaydí</text>
+<text x="246" y="275" font-size="21" font-weight="650" fill="#f3f5f7">Linaje, cualidades y convocatoria</text>
+<text x="246" y="300" font-size="17" fill="#cfdae2">Entre sus ámbitos históricos están Yemen y el Caspio.</text>
+<circle cx="218" cy="340" r="5" fill="#84dcca"/>
+<text x="43" y="347" font-size="20" font-weight="650" fill="#84dcca">En común</text>
+<text x="246" y="347" font-size="21" font-weight="650" fill="#f3f5f7">Alí y la familia del Profeta</text>
+<text x="246" y="372" font-size="17" fill="#cfdae2">Su autoridad se afirma mediante repertorios propios.</text>
+</g>
+</svg>

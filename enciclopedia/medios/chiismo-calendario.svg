@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="420" viewBox="0 0 880 420" role="img" aria-labelledby="title description">
+<title id="title">Tres fechas y sus prácticas</title>
+<desc id="description">10 Muhárram. Ashura. Memoria de Husayn y del episodio de Kerbala. 20 Safar. Arbaín. Visita, conmemoración y acogida de peregrinos. 18 Dhu al-Hiyya. Ghadir. Recuerdo de la declaración relativa a Alí. Cada año. Variación gregoriana. La correspondencia se consulta para un año y un lugar.</desc>
+<rect width="880" height="420" fill="#121d28"/>
+<g font-family="system-ui, sans-serif">
+<text x="42" y="58" font-size="29" font-weight="650" fill="#f3f5f7">Tres fechas y sus prácticas</text>
+<path d="M43 85H837 M218 105V373" fill="none" stroke="#40586a" stroke-width="2"/>
+<circle cx="218" cy="124" r="5" fill="#84dcca"/>
+<text x="43" y="131" font-size="20" font-weight="650" fill="#84dcca">10 Muhárram</text>
+<text x="246" y="131" font-size="21" font-weight="650" fill="#f3f5f7">Ashura</text>
+<text x="246" y="156" font-size="17" fill="#cfdae2">Memoria de Husayn y del episodio de Kerbala.</text>
+<circle cx="218" cy="196" r="5" fill="#84dcca"/>
+<text x="43" y="203" font-size="20" font-weight="650" fill="#84dcca">20 Safar</text>
+<text x="246" y="203" font-size="21" font-weight="650" fill="#f3f5f7">Arbaín</text>
+<text x="246" y="228" font-size="17" fill="#cfdae2">Visita, conmemoración y acogida de peregrinos.</text>
+<circle cx="218" cy="268" r="5" fill="#84dcca"/>
+<text x="43" y="275" font-size="20" font-weight="650" fill="#84dcca">18 Dhu al-Hiyya</text>
+<text x="246" y="275" font-size="21" font-weight="650" fill="#f3f5f7">Ghadir</text>
+<text x="246" y="300" font-size="17" fill="#cfdae2">Recuerdo de la declaración relativa a Alí.</text>
+<circle cx="218" cy="340" r="5" fill="#84dcca"/>
+<text x="43" y="347" font-size="20" font-weight="650" fill="#84dcca">Cada año</text>
+<text x="246" y="347" font-size="21" font-weight="650" fill="#f3f5f7">Variación gregoriana</text>
+<text x="246" y="372" font-size="17" fill="#cfdae2">La correspondencia se consulta para un año y un lugar.</text>
+</g>
+</svg>

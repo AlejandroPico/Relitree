@@ -1,6 +1,8 @@
 # Relitree
 
-**Versión 1.8.27**
+**Versión 1.8.28**
+
+La entrega 30.1 incorpora [Islam suní](enciclopedia/es/religiones/sunismo.md) e [Islam chií](enciclopedia/es/religiones/chiismo.md). La ficha chií se publica por adelantado desde E32.
 
 E29 se completa con [Reformismo y salafismo](enciclopedia/es/religiones/islam/imperios-guerras-y-epoca-moderna/reformismo-y-salafismo.md), [Islamismo político](enciclopedia/es/religiones/islam/imperios-guerras-y-epoca-moderna/islamismo-politico.md), [Grandes maestros sufíes](enciclopedia/es/religiones/islam/imperios-guerras-y-epoca-moderna/grandes-maestros-sufies.md) y [El islam hoy](enciclopedia/es/religiones/islam/imperios-guerras-y-epoca-moderna/el-islam-hoy.md).
 

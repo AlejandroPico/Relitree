@@ -1,8 +1,9 @@
 ---
 estado: borrador
 fase: E01
-palabras: 4664
+palabras: 4705
 fuentes:
+  - "https://www.pewresearch.org/religion/2012/08/09/the-worlds-muslims-unity-and-diversity-executive-summary/"
   - "https://datos.gob.es/es/catalogo/ea0040811-directorio-de-lugares-de-culto-observatorio-del-pluralismo-religioso-en-espana"
   - "https://www.pewresearch.org/religion/2026/11/18/methodology-future-of-world-religions/"
   - "https://www.pewresearch.org/religion/2026/11/18/the-future-of-the-global-muslim-population-2/"
@@ -699,6 +700,10 @@ La lectura de [[islam/imperios-guerras-y-epoca-moderna/el-islam-hoy|El islam hoy
 
 Un directorio de sedes registra infraestructura de culto. Para estimar población en España u otros países hacen falta fuentes de personas que especifiquen el territorio, el año y el universo observado. [228, 229]
 
+## Afiliación islámica y respuesta sobre ramas
+
+Las estimaciones mundiales de población musulmana y las encuestas que ofrecen identificarse como [[sunismo|suní]], [[chiismo|chií]] o simplemente musulmán cubren preguntas distintas. Para comparar ramas es necesario conservar las opciones de respuesta, la muestra, la fecha y el territorio de cada estudio. [216, 230]
+
 ## Fuentes
 
 - Conrad Hackett y colaboradores. [How the Global Religious Landscape Changed From 2010 to 2020](https://www.pewresearch.org/religion/2025/06/09/how-the-global-religious-landscape-changed-from-2010-to-2020/). Pew Research Center, 2025.
@@ -946,3 +951,4 @@ Un directorio de sedes registra infraestructura de culto. Para estimar població
 227. Pew Research Center. [Metodología de las proyecciones religiosas hasta 2070](https://www.pewresearch.org/religion/2026/11/18/methodology-future-of-world-religions/).
 228. Pew Research Center. [Metodología de las estimaciones mundiales para 2010 y 2020](https://www.pewresearch.org/religion/2025/06/09/global-religious-change-methodology/).
 229. Observatorio del Pluralismo Religioso en España. [Directorio de lugares de culto](https://datos.gob.es/es/catalogo/ea0040811-directorio-de-lugares-de-culto-observatorio-del-pluralismo-religioso-en-espana).
+230. Pew Research Center. [The World’s Muslims: Unity and Diversity. Encuestas publicadas en 2012](https://www.pewresearch.org/religion/2012/08/09/the-worlds-muslims-unity-and-diversity-executive-summary/).

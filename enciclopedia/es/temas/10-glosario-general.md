@@ -1,8 +1,11 @@
 ---
 estado: borrador
 fase: E01
-palabras: 4866
+palabras: 4915
 fuentes:
+  - "https://www.cambridge.org/core/books/abs/shii-islam/shiism-in-the-modern-world/67F4DCE886978230A510C9D07A6F73D4"
+  - "https://yalebooks.yale.edu/book/9780300035315/an-introduction-to-shii-islam/"
+  - "https://www.cambridge.org/core/books/abs/origins-and-evolution-of-islamic-law/formation-of-legal-schools/4557AD1BDFD965F065F3F9AC95A7E2AF"
   - "https://academic.oup.com/book/2243"
   - "https://academic.oup.com/book/50291"
   - "https://www.cambridge.org/core/books/abs/new-cambridge-history-of-islam/sufism/FB9F47BCF1D8AC4A201087A34ADC55FD"
@@ -848,6 +851,10 @@ Masortí designa una red vinculada al [[judaismo-conservador|judaísmo conservad
 
 **Postislamismo.** Concepto empleado por Asef Bayat para estudiar transformaciones de proyectos de [[islam/imperios-guerras-y-epoca-moderna/islamismo-politico|islamismo político]] que replantean la religiosidad, los derechos y el pluralismo. [244]
 
+## Imán, cadí y marja
+
+En la ficha de [[sunismo|Islam suní]], cadí designa una función judicial en una jurisdicción determinada. La ficha de [[chiismo|Islam chií]] explica el sentido doctrinal de imán y el uso de marja al-taqlid en el duodecimanismo usulí. Imán puede designar además a quien dirige la oración en contextos islámicos diversos. [245, 246, 247]
+
 ## Fuentes
 
 - Relitree. [Guía para agentes y colaboradores](https://github.com/AlejandroPico/Relitree/blob/main/agentes.md).
@@ -1115,3 +1122,6 @@ Masortí designa una red vinculada al [[judaismo-conservador|judaísmo conservad
 242. The New Cambridge History of Islam. [Sufism](https://www.cambridge.org/core/books/abs/new-cambridge-history-of-islam/sufism/FB9F47BCF1D8AC4A201087A34ADC55FD).
 243. J. Spencer Trimingham. [The Sufi Orders in Islam](https://academic.oup.com/book/50291).
 244. Asef Bayat, ed.. [Post-Islamism: The Changing Faces of Political Islam](https://academic.oup.com/book/2243).
+245. Wael B. Hallaq. [The Formation of Legal Schools](https://www.cambridge.org/core/books/abs/origins-and-evolution-of-islamic-law/formation-of-legal-schools/4557AD1BDFD965F065F3F9AC95A7E2AF).
+246. Moojan Momen. [An Introduction to Shi’i Islam: The History and Doctrines of Twelver Shi’ism](https://yalebooks.yale.edu/book/9780300035315/an-introduction-to-shii-islam/).
+247. Najam Haider. [Shi‘ism in the Modern World](https://www.cambridge.org/core/books/abs/shii-islam/shiism-in-the-modern-world/67F4DCE886978230A510C9D07A6F73D4).

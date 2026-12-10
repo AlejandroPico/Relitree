@@ -1,8 +1,10 @@
 ---
 estado: borrador
 fase: E01
-palabras: 4656
+palabras: 4703
 fuentes:
+  - "https://www.iranicaonline.org/articles/iraq-x-shiites-of-iraq/"
+  - "https://whc.unesco.org/en/list/499/"
   - "https://www.indonesia.travel/gb/en/destination/java/jakarta/dki-jakarta---the-grand-istiqlal-mosque"
   - "https://commons.wikimedia.org/wiki/File:Masjid_Istiqlal_Jakarta.jpg"
   - "https://www.metmuseum.org/art/collection/search/451725"
@@ -672,6 +674,10 @@ En el repertorio sobre [[islam/imperios-guerras-y-epoca-moderna/grandes-maestros
 
 Para estudiar [[islam/imperios-guerras-y-epoca-moderna/el-islam-hoy|El islam hoy]], una fotografía de la mezquita Istiqlal de Yakarta permite reconocer los rasgos de un edificio de culto de proyección nacional. La forma arquitectónica se interpreta junto con la función, el programa de construcción y la historia local. [208, 209]
 
+## Mezquita, santuario e historia del edificio
+
+Las figuras de [[sunismo|Islam suní]] y [[chiismo|Islam chií]] permiten comparar espacios documentados de culto. La mezquita de Qairuán y el santuario de Najaf conservan memorias y programas constructivos propios. Su función histórica se explica con el uso y el patronazgo del lugar además de su forma arquitectónica. [210, 211]
+
 ## Fuentes
 
 - The Metropolitan Museum of Art. [The Art of South and Southeast Asia: A Resource for Educators](https://resources.metmuseum.org/resources/metpublications/pdf/The_Art_of_South_and_Southeast_Asia_A_Resource_for_Educators.pdf). Apartados de iconografía budista.
@@ -896,3 +902,5 @@ Para estudiar [[islam/imperios-guerras-y-epoca-moderna/el-islam-hoy|El islam hoy
 207. The Metropolitan Museum of Art. [The Concourse of the Birds, folio 11r de un Mantiq al-Tayr](https://www.metmuseum.org/art/collection/search/451725).
 208. AR El Syarif. [Masjid Istiqlal Jakarta, ficha de la fotografía](https://commons.wikimedia.org/wiki/File:Masjid_Istiqlal_Jakarta.jpg).
 209. Indonesia Travel. [Jakarta’s Istiqlal Mosque](https://www.indonesia.travel/gb/en/destination/java/jakarta/dki-jakarta---the-grand-istiqlal-mosque).
+210. UNESCO. [Kairouan](https://whc.unesco.org/en/list/499/).
+211. Encyclopaedia Iranica. [Shi‘ites of Iraq](https://www.iranicaonline.org/articles/iraq-x-shiites-of-iraq/).

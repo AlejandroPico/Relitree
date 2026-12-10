@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="420" viewBox="0 0 880 420" role="img" aria-labelledby="title description">
+<title id="title">Enseñanza teológica suní</title>
+<desc id="description">Ash&#x27;arismo. Al-Ashari y sus lectores. Tradiciones de razonamiento y defensa del credo. Maturidismo. Al-Maturidi y Samarcanda. Trayectoria vinculada a círculos hanafíes. Tradicionalismo. Autoridad de lo transmitido. Tratamientos diversos de textos y atributos divinos. Kalam. Argumentación doctrinal. Revelación, unicidad y responsabilidad humana.</desc>
+<rect width="880" height="420" fill="#121d28"/>
+<g font-family="system-ui, sans-serif">
+<text x="42" y="58" font-size="29" font-weight="650" fill="#f3f5f7">Enseñanza teológica suní</text>
+<path d="M43 85H837 M218 105V373" fill="none" stroke="#40586a" stroke-width="2"/>
+<circle cx="218" cy="124" r="5" fill="#84dcca"/>
+<text x="43" y="131" font-size="20" font-weight="650" fill="#84dcca">Ash&#x27;arismo</text>
+<text x="246" y="131" font-size="21" font-weight="650" fill="#f3f5f7">Al-Ashari y sus lectores</text>
+<text x="246" y="156" font-size="17" fill="#cfdae2">Tradiciones de razonamiento y defensa del credo.</text>
+<circle cx="218" cy="196" r="5" fill="#84dcca"/>
+<text x="43" y="203" font-size="20" font-weight="650" fill="#84dcca">Maturidismo</text>
+<text x="246" y="203" font-size="21" font-weight="650" fill="#f3f5f7">Al-Maturidi y Samarcanda</text>
+<text x="246" y="228" font-size="17" fill="#cfdae2">Trayectoria vinculada a círculos hanafíes.</text>
+<circle cx="218" cy="268" r="5" fill="#84dcca"/>
+<text x="43" y="275" font-size="20" font-weight="650" fill="#84dcca">Tradicionalismo</text>
+<text x="246" y="275" font-size="21" font-weight="650" fill="#f3f5f7">Autoridad de lo transmitido</text>
+<text x="246" y="300" font-size="17" fill="#cfdae2">Tratamientos diversos de textos y atributos divinos.</text>
+<circle cx="218" cy="340" r="5" fill="#84dcca"/>
+<text x="43" y="347" font-size="20" font-weight="650" fill="#84dcca">Kalam</text>
+<text x="246" y="347" font-size="21" font-weight="650" fill="#f3f5f7">Argumentación doctrinal</text>
+<text x="246" y="372" font-size="17" fill="#cfdae2">Revelación, unicidad y responsabilidad humana.</text>
+</g>
+</svg>

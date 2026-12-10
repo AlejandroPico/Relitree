@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="420" viewBox="0 0 880 420" role="img" aria-labelledby="title description">
+<title id="title">Ciudades de memoria y estudio</title>
+<desc id="description">Najaf. Santuario de Alí. Visita devota, archivos y formación. Kerbala. Santuarios de Husayn y Abbas. Conmemoración, peregrinación y hospitalidad. Mashhad. Santuario de Alí al-Rida. Peregrinación y patronazgo en el este iraní. Qom. Santuario de Fátima al-Masuma. Visita, transmisión y seminarios.</desc>
+<rect width="880" height="420" fill="#121d28"/>
+<g font-family="system-ui, sans-serif">
+<text x="42" y="58" font-size="29" font-weight="650" fill="#f3f5f7">Ciudades de memoria y estudio</text>
+<path d="M43 85H837 M218 105V373" fill="none" stroke="#40586a" stroke-width="2"/>
+<circle cx="218" cy="124" r="5" fill="#84dcca"/>
+<text x="43" y="131" font-size="20" font-weight="650" fill="#84dcca">Najaf</text>
+<text x="246" y="131" font-size="21" font-weight="650" fill="#f3f5f7">Santuario de Alí</text>
+<text x="246" y="156" font-size="17" fill="#cfdae2">Visita devota, archivos y formación.</text>
+<circle cx="218" cy="196" r="5" fill="#84dcca"/>
+<text x="43" y="203" font-size="20" font-weight="650" fill="#84dcca">Kerbala</text>
+<text x="246" y="203" font-size="21" font-weight="650" fill="#f3f5f7">Santuarios de Husayn y Abbas</text>
+<text x="246" y="228" font-size="17" fill="#cfdae2">Conmemoración, peregrinación y hospitalidad.</text>
+<circle cx="218" cy="268" r="5" fill="#84dcca"/>
+<text x="43" y="275" font-size="20" font-weight="650" fill="#84dcca">Mashhad</text>
+<text x="246" y="275" font-size="21" font-weight="650" fill="#f3f5f7">Santuario de Alí al-Rida</text>
+<text x="246" y="300" font-size="17" fill="#cfdae2">Peregrinación y patronazgo en el este iraní.</text>
+<circle cx="218" cy="340" r="5" fill="#84dcca"/>
+<text x="43" y="347" font-size="20" font-weight="650" fill="#84dcca">Qom</text>
+<text x="246" y="347" font-size="21" font-weight="650" fill="#f3f5f7">Santuario de Fátima al-Masuma</text>
+<text x="246" y="372" font-size="17" fill="#cfdae2">Visita, transmisión y seminarios.</text>
+</g>
+</svg>

@@ -1,8 +1,10 @@
 ---
 estado: borrador
 fase: E01
-palabras: 5104
+palabras: 5154
 fuentes:
+  - "https://researchers.westernsydney.edu.au/files/94925299/uws_51906.pdf"
+  - "https://www.degruyterbrill.com/document/isbn/9789047420347/html"
   - "https://nyupress.org/9781479864683/the-principles-of-sufism/"
   - "https://www.iranicaonline.org/articles/abu-ali-daqqaq-hasan-b/"
   - "https://www.cambridge.org/core/books/abs/new-cambridge-history-of-islam/sufism/FB9F47BCF1D8AC4A201087A34ADC55FD"
@@ -738,6 +740,10 @@ El estudio del [[islam/imperios-guerras-y-epoca-moderna/reformismo-y-salafismo|r
 
 Los [[islam/imperios-guerras-y-epoca-moderna/grandes-maestros-sufies|grandes maestros sufíes]] explicaron prácticas espirituales en géneros de enseñanza como la Risala de al-Qushayri y los tratados de Aisha al-Bauniyya. Su transmisión combina la lectura de obras, la explicación por maestros y la formación de repertorios de memoria devota. [237, 238, 239]
 
+## La transmisión del hadiz en el sunismo y el chiismo
+
+Las fichas de [[sunismo|Islam suní]] y [[chiismo|Islam chií]] sitúan la formación de repertorios de narraciones en contextos distintos. En el ámbito suní se consolidaron los dos Sahih y un conjunto de seis colecciones. En el duodecimano llegaron a adquirir reconocimiento los Cuatro Libros, que recogen también tradiciones de los imanes. [240, 241]
+
 ## Fuentes
 
 - UNESCO. [Tradition of Vedic chanting](https://ich.unesco.org/en/RL/vedic-chanting-00062).
@@ -993,3 +999,5 @@ Los [[islam/imperios-guerras-y-epoca-moderna/grandes-maestros-sufies|grandes mae
 237. The New Cambridge History of Islam. [Sufism](https://www.cambridge.org/core/books/abs/new-cambridge-history-of-islam/sufism/FB9F47BCF1D8AC4A201087A34ADC55FD).
 238. Encyclopaedia Iranica. [Daqqāq, Abū ʿAlī](https://www.iranicaonline.org/articles/abu-ali-daqqaq-hasan-b/).
 239. ʿAʾisha al-Baʿuniyya, traducción de Th. Emil Homerin. [The Principles of Sufism](https://nyupress.org/9781479864683/the-principles-of-sufism/).
+240. Jonathan A. C. Brown. [The Canonization of al-Bukhari and Muslim](https://www.degruyterbrill.com/document/isbn/9789047420347/html).
+241. Western Sydney University. [The Emergence and Development of the Shi’ite Hadith Canon](https://researchers.westernsydney.edu.au/files/94925299/uws_51906.pdf).

@@ -550,8 +550,11 @@ Las primeras entregas cubren los movimientos judíos modernos. Los Saduceos se s
 
 ## Fase E30 · Islam · tradiciones (1/4)
 
+**Entrega 30.1.** Islam suní y el estudio adelantado de Islam chií. Las dos fichas se publican juntas en Relitree 1.8.28. El artículo general de Islam se completó en E27.
+
 - Islam (`islam`)
-- Islam suní (`sunismo`)
+- [x] [Islam suní](es/religiones/sunismo.md). 10.185 palabras de cuerpo y diez figuras documentadas.
+- [x] [Islam chií](es/religiones/chiismo.md). Ficha adelantada de E32. 10.153 palabras de cuerpo y diez figuras documentadas.
 - Mutazilismo (`mutazila`)
 - Escuela hanafí (`hanafi`)
 - Movimiento deobandí (`deobandi`)
@@ -588,7 +591,7 @@ Las primeras entregas cubren los movimientos judíos modernos. Los Saduceos se s
 - Nación del Islam (`nacion-islam`)
 - Jariyismo (`jariyismo`)
 - Ibadismo (`ibadismo`)
-- Islam chií (`chiismo`)
+- [x] [Islam chií](es/religiones/chiismo.md). Ficha publicada por adelantado en la entrega 30.1.
 - Zaidismo (`zaidismo`)
 - Ismailismo (`ismailismo`)
 - Cármatas (`qarmatas`)

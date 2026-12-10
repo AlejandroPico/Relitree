@@ -1,8 +1,11 @@
 ---
 estado: borrador
 fase: E01
-palabras: 4760
+palabras: 4809
 fuentes:
+  - "https://www.iranicaonline.org/articles/gadir-komm-/"
+  - "https://www.cambridge.org/core/books/succession-to-muhammad/1F8CA4D35B362EF97EE20004F53763B2"
+  - "https://nes.princeton.edu/publications/shii-islam-introduction"
   - "https://www.constituteproject.org/constitution/Tunisia_2014"
   - "https://carnegieendowment.org/middle-east/research/2019/10/ennahdas-uneasy-exit-from-political-islam"
   - "https://www.cambridge.org/core/journals/politics-and-religion/article/explaining-the-distinction-between-religious-and-political-activism-in-islamism-evidence-from-the-tunisian-case/19549C16D33962B24E5A8C213AA28C14"
@@ -763,6 +766,10 @@ Al estudiar el [[islam/imperios-guerras-y-epoca-moderna/reformismo-y-salafismo|r
 
 Para el [[islam/imperios-guerras-y-epoca-moderna/islamismo-politico|islamismo político]], la Constitución tunecina de 2014 y los estudios de la transformación de Ennahda aportan pruebas de naturaleza diferente. El texto aprobado registra una negociación institucional. Las investigaciones de organización y militancia muestran cómo se distribuyeron las tareas religiosas y electorales. [269, 270, 271]
 
+## Sucesión, identificación y recepción
+
+Las fichas de [[sunismo|Islam suní]] y [[chiismo|Islam chií]] diferencian los acontecimientos del siglo VII de la consolidación posterior de memorias y denominaciones. Los contrastes entre fuentes permiten estudiar cómo se atribuyó autoridad a un califa o un imán y qué significado dio cada lector a los relatos de sucesión. [272, 273, 274]
+
 ## Fuentes
 
 - Talal Asad. [Genealogies of Religion](https://www.press.jhu.edu/books/title/1644/genealogies-religion). Johns Hopkins University Press, 1993.
@@ -1055,3 +1062,6 @@ Para el [[islam/imperios-guerras-y-epoca-moderna/islamismo-politico|islamismo po
 269. Politics and Religion. [Explaining the Distinction between Religious and Political Activism in Islamism: Evidence from the Tunisian Case](https://www.cambridge.org/core/journals/politics-and-religion/article/explaining-the-distinction-between-religious-and-political-activism-in-islamism-evidence-from-the-tunisian-case/19549C16D33962B24E5A8C213AA28C14).
 270. Carnegie Endowment for International Peace. [Ennahda’s Uneasy Exit From Political Islam](https://carnegieendowment.org/middle-east/research/2019/10/ennahdas-uneasy-exit-from-political-islam).
 271. Constitute Project. [Constitución de Túnez de 2014](https://www.constituteproject.org/constitution/Tunisia_2014).
+272. Najam Haider. [Shi‘i Islam: An Introduction](https://nes.princeton.edu/publications/shii-islam-introduction).
+273. Wilferd Madelung. [The Succession to Muhammad](https://www.cambridge.org/core/books/succession-to-muhammad/1F8CA4D35B362EF97EE20004F53763B2).
+274. Encyclopaedia Iranica. [Ghadir Khumm](https://www.iranicaonline.org/articles/gadir-komm-/).

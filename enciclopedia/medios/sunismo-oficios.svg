@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="420" viewBox="0 0 880 420" role="img" aria-labelledby="title description">
+<title id="title">Oficios y lugares de aprendizaje</title>
+<desc id="description">Imán. Dirige la oración. Puede asumir otras tareas en la congregación. Jatib. Pronuncia el sermón. Su función suele ser visible en la oración del viernes. Muftí. Formula un dictamen. Interpreta una cuestión desde su formación. Cadí. Ejerce funciones judiciales. Sus atribuciones dependen de la jurisdicción.</desc>
+<rect width="880" height="420" fill="#121d28"/>
+<g font-family="system-ui, sans-serif">
+<text x="42" y="58" font-size="29" font-weight="650" fill="#f3f5f7">Oficios y lugares de aprendizaje</text>
+<path d="M43 85H837 M218 105V373" fill="none" stroke="#40586a" stroke-width="2"/>
+<circle cx="218" cy="124" r="5" fill="#84dcca"/>
+<text x="43" y="131" font-size="20" font-weight="650" fill="#84dcca">Imán</text>
+<text x="246" y="131" font-size="21" font-weight="650" fill="#f3f5f7">Dirige la oración</text>
+<text x="246" y="156" font-size="17" fill="#cfdae2">Puede asumir otras tareas en la congregación.</text>
+<circle cx="218" cy="196" r="5" fill="#84dcca"/>
+<text x="43" y="203" font-size="20" font-weight="650" fill="#84dcca">Jatib</text>
+<text x="246" y="203" font-size="21" font-weight="650" fill="#f3f5f7">Pronuncia el sermón</text>
+<text x="246" y="228" font-size="17" fill="#cfdae2">Su función suele ser visible en la oración del viernes.</text>
+<circle cx="218" cy="268" r="5" fill="#84dcca"/>
+<text x="43" y="275" font-size="20" font-weight="650" fill="#84dcca">Muftí</text>
+<text x="246" y="275" font-size="21" font-weight="650" fill="#f3f5f7">Formula un dictamen</text>
+<text x="246" y="300" font-size="17" fill="#cfdae2">Interpreta una cuestión desde su formación.</text>
+<circle cx="218" cy="340" r="5" fill="#84dcca"/>
+<text x="43" y="347" font-size="20" font-weight="650" fill="#84dcca">Cadí</text>
+<text x="246" y="347" font-size="21" font-weight="650" fill="#f3f5f7">Ejerce funciones judiciales</text>
+<text x="246" y="372" font-size="17" fill="#cfdae2">Sus atribuciones dependen de la jurisdicción.</text>
+</g>
+</svg>

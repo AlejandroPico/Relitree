@@ -1,8 +1,9 @@
 ---
 estado: borrador
 fase: E01
-palabras: 4508
+palabras: 4568
 fuentes:
+  - "https://www.pewresearch.org/religion/2012/08/09/the-worlds-muslims-unity-and-diversity-executive-summary/"
   - "https://link.springer.com/book/10.1007/978-1-137-09581-7"
   - "https://academic.oup.com/book/50291"
   - "https://www.stats.gov.sa/en/w/news/194"
@@ -680,6 +681,10 @@ En el estudio de [[islam/imperios-guerras-y-epoca-moderna/el-islam-hoy|El islam 
 
 En la memoria de los [[islam/imperios-guerras-y-epoca-moderna/grandes-maestros-sufies|grandes maestros sufíes]], las visitas a una sepultura pueden organizarse alrededor de la conmemoración del fallecimiento del maestro, llamada urs en varios ámbitos del sur de Asia. La fecha de celebración, la fecha histórica y el número de visitantes son datos de fuentes distintas. [213, 214]
 
+## Muhárram, Safar y memoria de Ghadir
+
+La ficha de [[chiismo|Islam chií]] relaciona el 10 de Muhárram con la memoria de Husayn, el 20 de Safar con Arbaín y el 18 de Dhu al-Hiyya con la conmemoración duodecimana de Ghadir. La ficha de [[sunismo|Islam suní]] explica la organización de tiempos de culto como Ramadán y el hach. La correspondencia gregoriana requiere consultar el año y el lugar. [206, 207, 215]
+
 ## Fuentes
 
 - U.S. Naval Observatory. [Introduction to Calendars](https://aa.usno.navy.mil/faq/calendars).
@@ -908,3 +913,4 @@ En la memoria de los [[islam/imperios-guerras-y-epoca-moderna/grandes-maestros-s
 212. Autoridad General de Estadística de Arabia Saudí, GASTAT. [Resultados de la temporada del hach de 2026](https://www.stats.gov.sa/en/w/news/194).
 213. J. Spencer Trimingham. [The Sufi Orders in Islam](https://academic.oup.com/book/50291).
 214. Carl W. Ernst y Bruce B. Lawrence. [Sufi Martyrs of Love: Chishti Sufism in South Asia and Beyond](https://link.springer.com/book/10.1007/978-1-137-09581-7).
+215. Pew Research Center. [The World’s Muslims: Unity and Diversity. Encuestas publicadas en 2012](https://www.pewresearch.org/religion/2012/08/09/the-worlds-muslims-unity-and-diversity-executive-summary/).
