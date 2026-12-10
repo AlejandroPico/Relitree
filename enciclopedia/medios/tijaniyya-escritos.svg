@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="420" viewBox="0 0 880 420" role="img" aria-labelledby="title description">
+<title id="title">Cuatro obras de la tradición tijaní</title>
+<desc id="description">Primera etapa. Jawahir al-maʿani. Ali Harazim reúne enseñanzas del fundador. Siglo XIX. Kitab Rimah. Umar Tal argumenta en defensa de la vía. Tivaouane. Kifayat al-raghibin. La obra de Malick Sy expone obligaciones. Fayda. Kashif al-ilbas. Ibrahim Niasse explica el conocimiento espiritual.</desc>
+<rect width="880" height="420" fill="#121d28"/>
+<g font-family="system-ui, sans-serif">
+<text x="42" y="58" font-size="29" font-weight="650" fill="#f3f5f7">Cuatro obras de la tradición tijaní</text>
+<path d="M43 85H837 M218 105V373" fill="none" stroke="#40586a" stroke-width="2"/>
+<circle cx="218" cy="124" r="5" fill="#84dcca"/>
+<text x="43" y="131" font-size="20" font-weight="650" fill="#84dcca">Primera etapa</text>
+<text x="246" y="131" font-size="21" font-weight="650" fill="#f3f5f7">Jawahir al-maʿani</text>
+<text x="246" y="156" font-size="17" fill="#cfdae2">Ali Harazim reúne enseñanzas del fundador.</text>
+<circle cx="218" cy="196" r="5" fill="#84dcca"/>
+<text x="43" y="203" font-size="20" font-weight="650" fill="#84dcca">Siglo XIX</text>
+<text x="246" y="203" font-size="21" font-weight="650" fill="#f3f5f7">Kitab Rimah</text>
+<text x="246" y="228" font-size="17" fill="#cfdae2">Umar Tal argumenta en defensa de la vía.</text>
+<circle cx="218" cy="268" r="5" fill="#84dcca"/>
+<text x="43" y="275" font-size="20" font-weight="650" fill="#84dcca">Tivaouane</text>
+<text x="246" y="275" font-size="21" font-weight="650" fill="#f3f5f7">Kifayat al-raghibin</text>
+<text x="246" y="300" font-size="17" fill="#cfdae2">La obra de Malick Sy expone obligaciones.</text>
+<circle cx="218" cy="340" r="5" fill="#84dcca"/>
+<text x="43" y="347" font-size="20" font-weight="650" fill="#84dcca">Fayda</text>
+<text x="246" y="347" font-size="21" font-weight="650" fill="#f3f5f7">Kashif al-ilbas</text>
+<text x="246" y="372" font-size="17" fill="#cfdae2">Ibrahim Niasse explica el conocimiento espiritual.</text>
+</g>
+</svg>

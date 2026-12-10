@@ -1,8 +1,13 @@
 ---
 estado: borrador
 fase: E01
-palabras: 4979
+palabras: 5029
 fuentes:
+  - "https://academic.oup.com/arthistory/article/45/4/774/7275151"
+  - "https://commons.wikimedia.org/wiki/File:A_Bayda_citizen_holding_King_Idris%27s_photo_and_Omar_Al-Mukhtar_(Libya,_2011-06-07).jpg"
+  - "https://islamansiklopedisi.org.tr/omer-el-muhtar"
+  - "https://commons.wikimedia.org/wiki/File:Zawiya_al-Tijani_DSCF3659.jpg"
+  - "https://refubium.fu-berlin.de/bitstream/handle/fub188/22688/bsa_049_10.pdf"
   - "https://rees.sas.upenn.edu/about/spotlight/bahouddin-naqshband-memorial-uzbekistan"
   - "https://www.iranicaonline.org/articles/baha-al-din-naqsband-kaja-mohammad-b/"
   - "https://islamansiklopedisi.org.tr/naksibendiyye"
@@ -726,6 +731,10 @@ La [[chishti|Orden chishtí]] documenta paños de santuario y umbrales de peregr
 
 En el [[bektashi|bektashismo]], el colgante llamado teslim taşı figura en descripciones del atuendo y en catálogos de piezas. En la [[naqshbandi|Naqshbandiyya]], una interpretación devocional del nombre Naqshband lo relaciona con imprimir el recuerdo de Dios en el corazón. Las genealogías, las inscripciones de los santuarios y los diseños institucionales ofrecen testimonios con ámbitos de uso distintos. [231, 232, 233, 234, 235]
 
+## Zawiyas, memoria libia y retratos de Amadou Bamba
+
+La [[tijaniyya|Tijaniyya]] conserva en Fez un santuario donde el alminar y la sepultura corresponden a funciones diferentes. Los retratos de Idris y Omar al-Mukhtar enlazan la memoria pública libia con dirigentes vinculados a la [[sanusiyya|Sanusiyya]]. El retrato de Bamba circuló en fotografía, litografía y pintura sobre vidrio en la [[muridiyya|Muridiyya]]. [236, 237, 238, 239, 240]
+
 ## Fuentes
 
 - The Metropolitan Museum of Art. [The Art of South and Southeast Asia: A Resource for Educators](https://resources.metmuseum.org/resources/metpublications/pdf/The_Art_of_South_and_Southeast_Asia_A_Resource_for_Educators.pdf). Apartados de iconografía budista.
@@ -976,3 +985,8 @@ En el [[bektashi|bektashismo]], el colgante llamado teslim taşı figura en desc
 233. Hamid Algar. [Nakşibendiyye](https://islamansiklopedisi.org.tr/naksibendiyye).
 234. Hamid Algar. [Bahāʾ-al-Dīn Naqšband](https://www.iranicaonline.org/articles/baha-al-din-naqsband-kaja-mohammad-b/).
 235. University of Pennsylvania, Russian and East European Studies. [Bahouddin Naqshband Memorial, Uzbekistan](https://rees.sas.upenn.edu/about/spotlight/bahouddin-naqshband-memorial-uzbekistan).
+236. Freie Universität Berlin, Refubium. [When Senegalese Tidjanis Meet in Fez](https://refubium.fu-berlin.de/bitstream/handle/fub188/22688/bsa_049_10.pdf).
+237. R Prazeres, Wikimedia Commons. [Alminar de la zawiya tijaní de Fez, fotografía](https://commons.wikimedia.org/wiki/File:Zawiya_al-Tijani_DSCF3659.jpg).
+238. TDV İslâm Ansiklopedisi. [Ömer el-Muhtâr](https://islamansiklopedisi.org.tr/omer-el-muhtar).
+239. ليبي صح, Wikimedia Commons. [Retratos de Idris y Omar al-Mukhtar en al-Bayda, 2011](https://commons.wikimedia.org/wiki/File:A_Bayda_citizen_holding_King_Idris%27s_photo_and_Omar_Al-Mukhtar_(Libya,_2011-06-07).jpg).
+240. Giulia Paoletti. [On Islam and Portraiture: Lithography, Glass Painting, and Photography in Senegal](https://academic.oup.com/arthistory/article/45/4/774/7275151).

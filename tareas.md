@@ -4,6 +4,8 @@ El registro de entregas recoge el trabajo incorporado. Las fases pendientes deta
 
 ## Registro de entregas
 
+- [x] Relitree 1.8.35. Entrega 31.2 con [Tijaniyya](enciclopedia/es/religiones/tijaniyya.md), [Sanusiyya](enciclopedia/es/religiones/sanusiyya.md) y [Muridiyya](enciclopedia/es/religiones/muridiyya.md). Revisados textos, simbología, calendario, mapa, historiografía y glosario de E01.
+
 - [x] Relitree 1.8.34. Entrega 31.1 con [Bektashismo](enciclopedia/es/religiones/bektashi.md) y [Naqshbandiyya](enciclopedia/es/religiones/naqshbandi.md). Revisados textos, simbología, calendario, mapa, historiografía y glosario de E01.
 
 - [x] Relitree 1.8.33. E30 completa con [Orden chishtí](enciclopedia/es/religiones/chishti.md), [Shadhiliyya](enciclopedia/es/religiones/shadhili.md) y [Orden mevleví](enciclopedia/es/religiones/mevlevi.md). Revisados textos, simbología, calendario, mapa, historiografía y glosario de E01.

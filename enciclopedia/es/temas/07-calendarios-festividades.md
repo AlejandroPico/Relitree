@@ -1,8 +1,12 @@
 ---
 estado: borrador
 fase: E01
-palabras: 4850
+palabras: 4905
 fuentes:
+  - "https://natlex.ilo.org/dyn/natlex2/natlex2/files/download/97261/SEN-97261.pdf"
+  - "https://academic.oup.com/afraf/article-abstract/98/391/195/114020"
+  - "https://islamansiklopedisi.org.tr/omer-el-muhtar"
+  - "https://horizon.documentation.ird.fr/exl-doc/pleins_textes/2022-07/010058101.pdf"
   - "https://fatehgarhsahib.nic.in/tourist-place/rauza-sharif/"
   - "https://www.journals.uchicago.edu/doi/10.1086/665961"
   - "https://kryegjyshataboterorebektashiane.org/en/the-holly-seat-of-the-world-bektashi-headquarter/"
@@ -728,6 +732,10 @@ En la [[chishti|Orden chishtí]], el urs de Ajmer se celebra del primero al sext
 
 El [[bektashi|bektashismo]] combina el duelo de muharram, que sigue el calendario lunar islámico, con convocatorias en fechas civiles. La peregrinación a la tumba de Abaz Ali en el monte Tomorr se anuncia del 20 al 25 de agosto. En la [[naqshbandi|Naqshbandiyya]], los actos conmemorativos se documentan por centro, como la visita a Rauza Sharif en Sirhind. [231, 232, 233, 234]
 
+## Gamou, memoria libia y Gran Magal
+
+En la [[tijaniyya|Tijaniyya]], el Gamou de Tivaouane conmemora el nacimiento de Mahoma. La ejecución de Omar al-Mukhtar el 16 de septiembre de 1931 pertenece a la memoria cívica libia y a la historia de la [[sanusiyya|Sanusiyya]]. El Gran Magal de la [[muridiyya|Muridiyya]] conmemora el exilio de Bamba el 18 de safar, con equivalencia gregoriana variable. [235, 236, 237, 238]
+
 ## Fuentes
 
 - U.S. Naval Observatory. [Introduction to Calendars](https://aa.usno.navy.mil/faq/calendars).
@@ -976,3 +984,7 @@ El [[bektashi|bektashismo]] combina el duelo de muharram, que sigue el calendari
 232. Kryegjyshata Botërore Bektashiane. [La sede mundial, historia institucional](https://kryegjyshataboterorebektashiane.org/en/the-holly-seat-of-the-world-bektashi-headquarter/).
 233. Mark Soileau. [Spreading the Sofra: Sharing and Partaking in the Bektashi Ritual Meal](https://www.journals.uchicago.edu/doi/10.1086/665961).
 234. Administración de Fatehgarh Sahib, Punjab. [Sri Rauza Sharif Fatehgarh Sahib](https://fatehgarhsahib.nic.in/tourist-place/rauza-sharif/).
+235. Institut de recherche pour le développement. [Ostentation et prodigalité au Gamou de Tivaouane](https://horizon.documentation.ird.fr/exl-doc/pleins_textes/2022-07/010058101.pdf).
+236. TDV İslâm Ansiklopedisi. [Ömer el-Muhtâr](https://islamansiklopedisi.org.tr/omer-el-muhtar).
+237. Christian Coulon. [The Grand Magal in Touba: A Religious Festival of the Mouride Brotherhood of Senegal](https://academic.oup.com/afraf/article-abstract/98/391/195/114020).
+238. República de Senegal. [Ley 2013-06, incorporación del Gran Magal a las fiestas legales](https://natlex.ilo.org/dyn/natlex2/natlex2/files/download/97261/SEN-97261.pdf).

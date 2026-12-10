@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="420" viewBox="0 0 880 420" role="img" aria-labelledby="title description">
+<title id="title">Guerra y acuerdos en Cirenaica</title>
+<desc id="description">1911–1912. Guerra ítalo-otomana. Italia ocupa posiciones en la costa. 1915–1917. Conflicto en Egipto. La orden interviene en la Primera Guerra Mundial. 1917. Acroma. Acuerdos con interlocutores extranjeros. 1920. Al-Rajma. Nuevas condiciones para la autoridad de Idris.</desc>
+<rect width="880" height="420" fill="#121d28"/>
+<g font-family="system-ui, sans-serif">
+<text x="42" y="58" font-size="29" font-weight="650" fill="#f3f5f7">Guerra y acuerdos en Cirenaica</text>
+<path d="M43 85H837 M218 105V373" fill="none" stroke="#40586a" stroke-width="2"/>
+<circle cx="218" cy="124" r="5" fill="#84dcca"/>
+<text x="43" y="131" font-size="20" font-weight="650" fill="#84dcca">1911–1912</text>
+<text x="246" y="131" font-size="21" font-weight="650" fill="#f3f5f7">Guerra ítalo-otomana</text>
+<text x="246" y="156" font-size="17" fill="#cfdae2">Italia ocupa posiciones en la costa.</text>
+<circle cx="218" cy="196" r="5" fill="#84dcca"/>
+<text x="43" y="203" font-size="20" font-weight="650" fill="#84dcca">1915–1917</text>
+<text x="246" y="203" font-size="21" font-weight="650" fill="#f3f5f7">Conflicto en Egipto</text>
+<text x="246" y="228" font-size="17" fill="#cfdae2">La orden interviene en la Primera Guerra Mundial.</text>
+<circle cx="218" cy="268" r="5" fill="#84dcca"/>
+<text x="43" y="275" font-size="20" font-weight="650" fill="#84dcca">1917</text>
+<text x="246" y="275" font-size="21" font-weight="650" fill="#f3f5f7">Acroma</text>
+<text x="246" y="300" font-size="17" fill="#cfdae2">Acuerdos con interlocutores extranjeros.</text>
+<circle cx="218" cy="340" r="5" fill="#84dcca"/>
+<text x="43" y="347" font-size="20" font-weight="650" fill="#84dcca">1920</text>
+<text x="246" y="347" font-size="21" font-weight="650" fill="#f3f5f7">Al-Rajma</text>
+<text x="246" y="372" font-size="17" fill="#cfdae2">Nuevas condiciones para la autoridad de Idris.</text>
+</g>
+</svg>

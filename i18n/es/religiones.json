@@ -999,8 +999,13 @@
  },
  "muridiyya": {
   "nombre": "Muridiyya",
-  "alias": [],
-  "resumen": "Cofradía sufí senegalesa fundada por Amadou Bamba, que santifica el trabajo y tiene su centro en Touba."
+  "alias": [
+   "Muridismo",
+   "Orden muridí",
+   "Mouridiyya",
+   "Mouridisme"
+  ],
+  "resumen": "Orden sufí senegalesa fundada por Amadou Bamba. La formación, el servicio y la recitación de sus qasidas se transmiten desde Touba y en asociaciones de la diáspora."
  },
  "nacion-islam": {
   "nombre": "Nación del Islam",
@@ -1494,8 +1499,12 @@
  },
  "tijaniyya": {
   "nombre": "Tijaniyya",
-  "alias": [],
-  "resumen": "Orden sufí nacida en el Magreb y extendida por toda África occidental."
+  "alias": [
+   "Tijāniyya",
+   "Tidjaniyya",
+   "Orden tijaní"
+  ],
+  "resumen": "Orden sufí fundada por Ahmad al-Tijani en el Magreb. Se extendió por el Sáhara y África occidental, con centros históricos en Fez, Tivaouane y Medina Baye."
  },
  "tiwanaku": {
   "nombre": "Religión de Tiwanaku y Wari",
@@ -2042,8 +2051,13 @@
  },
  "sanusiyya": {
   "nombre": "Sanusiyya",
-  "alias": [],
-  "resumen": "Cofradía reformista del Sáhara que encabezó la resistencia libia."
+  "alias": [
+   "Sanûsiyya",
+   "Senusiyya",
+   "Orden sanusí",
+   "Senussi"
+  ],
+  "resumen": "Orden sufí fundada por Muhammad ibn Ali al-Sanusi. Su red de zawiyas se desarrolló desde Cirenaica hacia el Sáhara y desempeñó un papel en la resistencia a la colonización italiana."
  },
  "deobandi": {
   "nombre": "Movimiento deobandí",

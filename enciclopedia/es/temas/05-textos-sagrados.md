@@ -1,8 +1,13 @@
 ---
 estado: borrador
 fase: E01
-palabras: 5437
+palabras: 5485
 fuentes:
+  - "https://www.nli.org.il/en/books/NNL_ALEPH997010702459105171/NLI"
+  - "https://www.pure.ed.ac.uk/ws/portalfiles/portal/373763974/DellJ2022MPITPrintingAndTextualAuthority.pdf"
+  - "https://books.google.com/books/about/Sufi_and_Scholar_on_the_Desert_Edge.html?id=MsNAJ12T4_cC"
+  - "https://searcharchives.bl.uk/catalog/040-004253853"
+  - "https://tijani.org/wp-content/uploads/pdf/TijaniSources-EnglishFrench/Radtke-Rimah.pdf"
   - "https://sites.dlib.nyu.edu/viewer/books/princeton_aco001224/1"
   - "https://cipgs.princeton.edu/pubs/letters-khwajah-ubayd-allah-ahrar-and-his-associates"
   - "https://fonsvitae.com/product/revealed-grace-the-juristic-sufism-of-ahmad-sirhindi-1564-1624/"
@@ -789,6 +794,10 @@ En la [[chishti|Orden chishtí]], Amir Hasan Sijzi recogió conversaciones de Ni
 
 El [[bektashi|bektashismo]] transmite los Makâlât, que exponen las cuatro puertas, y el Vilâyetnâme, que reúne relatos de santidad. En la [[naqshbandi|Naqshbandiyya]], las cartas de Ahrar y de Ahmad Sirhindi permiten estudiar usos distintos de la correspondencia. Las biografías de los Rashahat circularon en manuscritos persas y en traducción árabe. [258, 259, 260, 261, 262]
 
+## Compilaciones, genealogías y poemas sufíes en África
+
+El Jawahir al-maʿani de la [[tijaniyya|Tijaniyya]] reúne enseñanzas de Ahmad al-Tijani. Umar Tal cita ese repertorio en el Rimah. La [[sanusiyya|Sanusiyya]] conserva obras del fundador sobre derecho y transmisión de autoridades. En la [[muridiyya|Muridiyya]], los poemas de Bamba circularon mediante copias, edición impresa, traducción y recitación en grupo. [263, 264, 265, 266, 267]
+
 ## Fuentes
 
 - UNESCO. [Tradition of Vedic chanting](https://ich.unesco.org/en/RL/vedic-chanting-00062).
@@ -1067,3 +1076,8 @@ El [[bektashi|bektashismo]] transmite los Makâlât, que exponen las cuatro puer
 260. Arthur F. Buehler. [Revealed Grace: The Juristic Sufism of Ahmad Sirhindi](https://fonsvitae.com/product/revealed-grace-the-juristic-sufism-of-ahmad-sirhindi-1564-1624/).
 261. Jo-Ann Gross y Asom Urunbaev. [The Letters of Khwajah ‘Ubayd Allah Ahrar and His Associates](https://cipgs.princeton.edu/pubs/letters-khwajah-ubayd-allah-ahrar-and-his-associates).
 262. Princeton University Library y Arabic Collections Online. [Tarjamat Rashahat Ayn al-Hayah, traducción árabe](https://sites.dlib.nyu.edu/viewer/books/princeton_aco001224/1).
+263. Bernd Radtke. [Studies on the Sources of the Kitāb Rimāḥ of al-Ḥājj ʿUmar](https://tijani.org/wp-content/uploads/pdf/TijaniSources-EnglishFrench/Radtke-Rimah.pdf).
+264. British Library. [Al-Rimah, inventario de manuscritos EAP1245/3/2](https://searcharchives.bl.uk/catalog/040-004253853).
+265. Knut S. Vikør. [Sufi and Scholar on the Desert Edge: Muḥammad b. ʿAlī al-Sanūsī and His Brotherhood](https://books.google.com/books/about/Sufi_and_Scholar_on_the_Desert_Edge.html?id=MsNAJ12T4_cC).
+266. Jeremy Dell. [Printing and Textual Authority in the Twentieth-Century Muridiyya](https://www.pure.ed.ac.uk/ws/portalfiles/portal/373763974/DellJ2022MPITPrintingAndTextualAuthority.pdf).
+267. Sana Camara, ed.. [Sheikh Ahmadu Bamba: Selected Poems](https://www.nli.org.il/en/books/NNL_ALEPH997010702459105171/NLI).

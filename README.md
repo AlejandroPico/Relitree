@@ -1,5 +1,9 @@
 # Relitree
 
+**Versión 1.8.35**
+
+La entrega 31.2 publica [Tijaniyya](enciclopedia/es/religiones/tijaniyya.md), [Sanusiyya](enciclopedia/es/religiones/sanusiyya.md) y [Muridiyya](enciclopedia/es/religiones/muridiyya.md), con diez figuras por ficha y seis temas comparativos revisados.
+
 **Versión 1.8.34**
 
 La entrega 31.1 publica [Bektashismo](enciclopedia/es/religiones/bektashi.md) y [Naqshbandiyya](enciclopedia/es/religiones/naqshbandi.md), con diez figuras por ficha y seis temas comparativos revisados.

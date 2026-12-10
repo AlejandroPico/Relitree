@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="420" viewBox="0 0 880 420" role="img" aria-labelledby="title description">
+<title id="title">Centros de enseñanza en el Sahel</title>
+<desc id="description">Mauritania. Muhammad al-Hafiz. Transmisión temprana vinculada a los Idaw Ali. Tivaouane. Malick Sy. Escuela, liturgia y conmemoración del profeta. Nioro. Hamahullah. Una genealogía que dio lugar a controversias locales. Kaolack. Familia Niasse. Medina Baye se convierte en centro de la Fayda.</desc>
+<rect width="880" height="420" fill="#121d28"/>
+<g font-family="system-ui, sans-serif">
+<text x="42" y="58" font-size="29" font-weight="650" fill="#f3f5f7">Centros de enseñanza en el Sahel</text>
+<path d="M43 85H837 M218 105V373" fill="none" stroke="#40586a" stroke-width="2"/>
+<circle cx="218" cy="124" r="5" fill="#84dcca"/>
+<text x="43" y="131" font-size="20" font-weight="650" fill="#84dcca">Mauritania</text>
+<text x="246" y="131" font-size="21" font-weight="650" fill="#f3f5f7">Muhammad al-Hafiz</text>
+<text x="246" y="156" font-size="17" fill="#cfdae2">Transmisión temprana vinculada a los Idaw Ali.</text>
+<circle cx="218" cy="196" r="5" fill="#84dcca"/>
+<text x="43" y="203" font-size="20" font-weight="650" fill="#84dcca">Tivaouane</text>
+<text x="246" y="203" font-size="21" font-weight="650" fill="#f3f5f7">Malick Sy</text>
+<text x="246" y="228" font-size="17" fill="#cfdae2">Escuela, liturgia y conmemoración del profeta.</text>
+<circle cx="218" cy="268" r="5" fill="#84dcca"/>
+<text x="43" y="275" font-size="20" font-weight="650" fill="#84dcca">Nioro</text>
+<text x="246" y="275" font-size="21" font-weight="650" fill="#f3f5f7">Hamahullah</text>
+<text x="246" y="300" font-size="17" fill="#cfdae2">Una genealogía que dio lugar a controversias locales.</text>
+<circle cx="218" cy="340" r="5" fill="#84dcca"/>
+<text x="43" y="347" font-size="20" font-weight="650" fill="#84dcca">Kaolack</text>
+<text x="246" y="347" font-size="21" font-weight="650" fill="#f3f5f7">Familia Niasse</text>
+<text x="246" y="372" font-size="17" fill="#cfdae2">Medina Baye se convierte en centro de la Fayda.</text>
+</g>
+</svg>

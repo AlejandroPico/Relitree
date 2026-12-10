@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="420" viewBox="0 0 880 420" role="img" aria-labelledby="title description">
+<title id="title">De la fundación a la gran mezquita</title>
+<desc id="description">1887–1888. Fundación de Touba. Bamba establece el lugar en Bawol. 1927. Sepultura del fundador. Touba gana centralidad para las visitas. 1927–1945. Califato de Mamadou Moustapha. Avanza el proyecto de construcción. 1963. Inauguración de la gran mezquita. El recinto abre durante el califato de Fallou.</desc>
+<rect width="880" height="420" fill="#121d28"/>
+<g font-family="system-ui, sans-serif">
+<text x="42" y="58" font-size="29" font-weight="650" fill="#f3f5f7">De la fundación a la gran mezquita</text>
+<path d="M43 85H837 M218 105V373" fill="none" stroke="#40586a" stroke-width="2"/>
+<circle cx="218" cy="124" r="5" fill="#84dcca"/>
+<text x="43" y="131" font-size="20" font-weight="650" fill="#84dcca">1887–1888</text>
+<text x="246" y="131" font-size="21" font-weight="650" fill="#f3f5f7">Fundación de Touba</text>
+<text x="246" y="156" font-size="17" fill="#cfdae2">Bamba establece el lugar en Bawol.</text>
+<circle cx="218" cy="196" r="5" fill="#84dcca"/>
+<text x="43" y="203" font-size="20" font-weight="650" fill="#84dcca">1927</text>
+<text x="246" y="203" font-size="21" font-weight="650" fill="#f3f5f7">Sepultura del fundador</text>
+<text x="246" y="228" font-size="17" fill="#cfdae2">Touba gana centralidad para las visitas.</text>
+<circle cx="218" cy="268" r="5" fill="#84dcca"/>
+<text x="43" y="275" font-size="20" font-weight="650" fill="#84dcca">1927–1945</text>
+<text x="246" y="275" font-size="21" font-weight="650" fill="#f3f5f7">Califato de Mamadou Moustapha</text>
+<text x="246" y="300" font-size="17" fill="#cfdae2">Avanza el proyecto de construcción.</text>
+<circle cx="218" cy="340" r="5" fill="#84dcca"/>
+<text x="43" y="347" font-size="20" font-weight="650" fill="#84dcca">1963</text>
+<text x="246" y="347" font-size="21" font-weight="650" fill="#f3f5f7">Inauguración de la gran mezquita</text>
+<text x="246" y="372" font-size="17" fill="#cfdae2">El recinto abre durante el califato de Fallou.</text>
+</g>
+</svg>

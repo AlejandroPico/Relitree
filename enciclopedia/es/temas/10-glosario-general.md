@@ -1,8 +1,14 @@
 ---
 estado: borrador
 fase: E01
-palabras: 5208
+palabras: 5277
 fuentes:
+  - "https://islamansiklopedisi.org.tr/senusiyye"
+  - "https://www.bibliopen.org/9780821447291"
+  - "https://academic.oup.com/afraf/article-abstract/98/391/195/114020"
+  - "https://www.tandfonline.com/doi/full/10.1080/00083968.2025.2611750"
+  - "https://www.heritage.sn/biographies/el-hadji-malick-sy"
+  - "https://academic.oup.com/book/34774"
   - "https://islamansiklopedisi.org.tr/hacegan--tarikat"
   - "https://islamansiklopedisi.org.tr/naksibendiyye"
   - "https://www.journals.uchicago.edu/doi/10.1086/665961"
@@ -362,6 +368,10 @@ La **tafonomía** estudia los procesos que modificaron los restos a partir de su
 ### Puntos porcentuales
 
 Unidad de la diferencia entre porcentajes. Un cambio del 20 % al 23 % equivale a tres puntos porcentuales. Si se calcula cuánto aumenta la magnitud respecto al porcentaje inicial, el resultado relativo es del 15 %. Véase [[mapa-religioso-actual|Mapa religioso actual]] para aplicar la diferencia a una serie con año y población definidos.
+
+## Dahira, Fayda, Gamou y Magal
+
+Dahira designa una asociación de discípulos en contextos senegaleses, documentada en la [[muridiyya|Muridiyya]] y la [[tijaniyya|Tijaniyya]]. Fayda designa la efusión de formación espiritual que los seguidores vinculan con Ibrahim Niasse. Gamou designa celebraciones senegalesas, como la del nacimiento de Mahoma en Tivaouane. El Gran Magal conmemora en Touba el exilio de Amadou Bamba. [268, 269, 270, 271, 272]
 
 ## Fuentes y población
 
@@ -897,7 +907,7 @@ Samá (samāʿ) designa la audición devocional en diversos ámbitos sufíes. El
 
 ## Tekke, meydan y sofra
 
-Tekke designa una casa de una orden sufí. En el [[bektashi|bektashismo]], meydan designa el espacio de la ceremonia y sofra la mesa compartida, que puede incluir servicio, recitación y conversación. [264, 265]
+Tekke designa una casa de una orden sufí. Se usa también el árabe zawiya, como en la [[sanusiyya|Sanusiyya]], cuyas casas combinaban enseñanza y hospitalidad [273]. En el [[bektashi|bektashismo]], meydan designa el espacio de la ceremonia y sofra la mesa compartida, que puede incluir servicio, recitación y conversación. [264, 265]
 
 ## Fuentes
 
@@ -1189,3 +1199,9 @@ Tekke designa una casa de una orden sufí. En el [[bektashi|bektashismo]], meyda
 265. Mark Soileau. [Spreading the Sofra: Sharing and Partaking in the Bektashi Ritual Meal](https://www.journals.uchicago.edu/doi/10.1086/665961).
 266. Hamid Algar. [Nakşibendiyye](https://islamansiklopedisi.org.tr/naksibendiyye).
 267. TDV İslâm Ansiklopedisi. [Hâcegân](https://islamansiklopedisi.org.tr/hacegan--tarikat).
+268. Rüdiger Seesemann. [The Divine Flood: Ibrahim Niasse and the Roots of a Twentieth-Century Sufi Revival](https://academic.oup.com/book/34774).
+269. Heritage Sénégal. [El Hadji Malick Sy](https://www.heritage.sn/biographies/el-hadji-malick-sy).
+270. Canadian Journal of African Studies. [Circuits and Movement in Religious Transnationalism, de Mbour a Fez y Mantes-la-Jolie](https://www.tandfonline.com/doi/full/10.1080/00083968.2025.2611750).
+271. Christian Coulon. [The Grand Magal in Touba: A Religious Festival of the Mouride Brotherhood of Senegal](https://academic.oup.com/afraf/article-abstract/98/391/195/114020).
+272. Cheikh Anta Babou. [The Muridiyya on the Move: Islam, Migration, and Place Making](https://www.bibliopen.org/9780821447291).
+273. Ahmet Kavas. [Senûsiyye](https://islamansiklopedisi.org.tr/senusiyye).

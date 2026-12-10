@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="420" viewBox="0 0 880 420" role="img" aria-labelledby="title description">
+<title id="title">El corredor entre Cirenaica y Wadai</title>
+<desc id="description">Costa. Mercados de Cirenaica. Puertos y accesos hacia el interior. Oasis. Jaghbub y Kufra. Sedes de la orden en etapas diferentes. Sur sahariano. Acuerdos de circulación. El acceso al agua y el hospedaje facilitan viajes. Wadai. Gobierno y comercio interior. Las autoridades locales negocian sus condiciones.</desc>
+<rect width="880" height="420" fill="#121d28"/>
+<g font-family="system-ui, sans-serif">
+<text x="42" y="58" font-size="29" font-weight="650" fill="#f3f5f7">El corredor entre Cirenaica y Wadai</text>
+<path d="M43 85H837 M218 105V373" fill="none" stroke="#40586a" stroke-width="2"/>
+<circle cx="218" cy="124" r="5" fill="#84dcca"/>
+<text x="43" y="131" font-size="20" font-weight="650" fill="#84dcca">Costa</text>
+<text x="246" y="131" font-size="21" font-weight="650" fill="#f3f5f7">Mercados de Cirenaica</text>
+<text x="246" y="156" font-size="17" fill="#cfdae2">Puertos y accesos hacia el interior.</text>
+<circle cx="218" cy="196" r="5" fill="#84dcca"/>
+<text x="43" y="203" font-size="20" font-weight="650" fill="#84dcca">Oasis</text>
+<text x="246" y="203" font-size="21" font-weight="650" fill="#f3f5f7">Jaghbub y Kufra</text>
+<text x="246" y="228" font-size="17" fill="#cfdae2">Sedes de la orden en etapas diferentes.</text>
+<circle cx="218" cy="268" r="5" fill="#84dcca"/>
+<text x="43" y="275" font-size="20" font-weight="650" fill="#84dcca">Sur sahariano</text>
+<text x="246" y="275" font-size="21" font-weight="650" fill="#f3f5f7">Acuerdos de circulación</text>
+<text x="246" y="300" font-size="17" fill="#cfdae2">El acceso al agua y el hospedaje facilitan viajes.</text>
+<circle cx="218" cy="340" r="5" fill="#84dcca"/>
+<text x="43" y="347" font-size="20" font-weight="650" fill="#84dcca">Wadai</text>
+<text x="246" y="347" font-size="21" font-weight="650" fill="#f3f5f7">Gobierno y comercio interior</text>
+<text x="246" y="372" font-size="17" fill="#cfdae2">Las autoridades locales negocian sus condiciones.</text>
+</g>
+</svg>

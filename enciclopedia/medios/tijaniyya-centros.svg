@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="420" viewBox="0 0 880 420" role="img" aria-labelledby="title description">
+<title id="title">Tres centros del Magreb tijaní</title>
+<desc id="description">Fez. Santuario del fundador. Casa de la primera generación y lugar de visita. Ain Madi. Familia de Ahmad al-Tijani. Sede ligada a su nacimiento y legado familiar. Tamacine. Ali al-Tamasini. Un discípulo organiza la continuidad de su vía. Desde 1815. Autoridades de distintas casas. Las redes conservan vínculos de filiación propios.</desc>
+<rect width="880" height="420" fill="#121d28"/>
+<g font-family="system-ui, sans-serif">
+<text x="42" y="58" font-size="29" font-weight="650" fill="#f3f5f7">Tres centros del Magreb tijaní</text>
+<path d="M43 85H837 M218 105V373" fill="none" stroke="#40586a" stroke-width="2"/>
+<circle cx="218" cy="124" r="5" fill="#84dcca"/>
+<text x="43" y="131" font-size="20" font-weight="650" fill="#84dcca">Fez</text>
+<text x="246" y="131" font-size="21" font-weight="650" fill="#f3f5f7">Santuario del fundador</text>
+<text x="246" y="156" font-size="17" fill="#cfdae2">Casa de la primera generación y lugar de visita.</text>
+<circle cx="218" cy="196" r="5" fill="#84dcca"/>
+<text x="43" y="203" font-size="20" font-weight="650" fill="#84dcca">Ain Madi</text>
+<text x="246" y="203" font-size="21" font-weight="650" fill="#f3f5f7">Familia de Ahmad al-Tijani</text>
+<text x="246" y="228" font-size="17" fill="#cfdae2">Sede ligada a su nacimiento y legado familiar.</text>
+<circle cx="218" cy="268" r="5" fill="#84dcca"/>
+<text x="43" y="275" font-size="20" font-weight="650" fill="#84dcca">Tamacine</text>
+<text x="246" y="275" font-size="21" font-weight="650" fill="#f3f5f7">Ali al-Tamasini</text>
+<text x="246" y="300" font-size="17" fill="#cfdae2">Un discípulo organiza la continuidad de su vía.</text>
+<circle cx="218" cy="340" r="5" fill="#84dcca"/>
+<text x="43" y="347" font-size="20" font-weight="650" fill="#84dcca">Desde 1815</text>
+<text x="246" y="347" font-size="21" font-weight="650" fill="#f3f5f7">Autoridades de distintas casas</text>
+<text x="246" y="372" font-size="17" fill="#cfdae2">Las redes conservan vínculos de filiación propios.</text>
+</g>
+</svg>

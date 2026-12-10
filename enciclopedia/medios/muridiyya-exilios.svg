@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="420" viewBox="0 0 880 420" role="img" aria-labelledby="title description">
+<title id="title">El exilio y la vigilancia de Bamba</title>
+<desc id="description">1895–1902. Gabón. Deportación a otro territorio colonial francés. 1903–1907. Mauritania. Residencia forzada y trato con maestros locales. 1907–1912. Thiéyène. Vigilancia tras el regreso a Senegal. 1912–1927. Diourbel. Enseñanza y escritura bajo residencia controlada.</desc>
+<rect width="880" height="420" fill="#121d28"/>
+<g font-family="system-ui, sans-serif">
+<text x="42" y="58" font-size="29" font-weight="650" fill="#f3f5f7">El exilio y la vigilancia de Bamba</text>
+<path d="M43 85H837 M218 105V373" fill="none" stroke="#40586a" stroke-width="2"/>
+<circle cx="218" cy="124" r="5" fill="#84dcca"/>
+<text x="43" y="131" font-size="20" font-weight="650" fill="#84dcca">1895–1902</text>
+<text x="246" y="131" font-size="21" font-weight="650" fill="#f3f5f7">Gabón</text>
+<text x="246" y="156" font-size="17" fill="#cfdae2">Deportación a otro territorio colonial francés.</text>
+<circle cx="218" cy="196" r="5" fill="#84dcca"/>
+<text x="43" y="203" font-size="20" font-weight="650" fill="#84dcca">1903–1907</text>
+<text x="246" y="203" font-size="21" font-weight="650" fill="#f3f5f7">Mauritania</text>
+<text x="246" y="228" font-size="17" fill="#cfdae2">Residencia forzada y trato con maestros locales.</text>
+<circle cx="218" cy="268" r="5" fill="#84dcca"/>
+<text x="43" y="275" font-size="20" font-weight="650" fill="#84dcca">1907–1912</text>
+<text x="246" y="275" font-size="21" font-weight="650" fill="#f3f5f7">Thiéyène</text>
+<text x="246" y="300" font-size="17" fill="#cfdae2">Vigilancia tras el regreso a Senegal.</text>
+<circle cx="218" cy="340" r="5" fill="#84dcca"/>
+<text x="43" y="347" font-size="20" font-weight="650" fill="#84dcca">1912–1927</text>
+<text x="246" y="347" font-size="21" font-weight="650" fill="#f3f5f7">Diourbel</text>
+<text x="246" y="372" font-size="17" fill="#cfdae2">Enseñanza y escritura bajo residencia controlada.</text>
+</g>
+</svg>

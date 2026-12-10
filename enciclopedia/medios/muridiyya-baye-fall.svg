@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="420" viewBox="0 0 880 420" role="img" aria-labelledby="title description">
+<title id="title">Servicio y memoria de los Baye Fall</title>
+<desc id="description">Referente. Ibrahima Fall. Discípulo de Amadou Bamba, llamado Lamp Fall. Educación. Grupos de formación. El servicio cotidiano se integra al aprendizaje. Peregrinación. Acogida y trabajo. Se organizan tareas durante las visitas. Vestimenta. Formas de identificación. Ciertas prendas tienen usos y significados locales.</desc>
+<rect width="880" height="420" fill="#121d28"/>
+<g font-family="system-ui, sans-serif">
+<text x="42" y="58" font-size="29" font-weight="650" fill="#f3f5f7">Servicio y memoria de los Baye Fall</text>
+<path d="M43 85H837 M218 105V373" fill="none" stroke="#40586a" stroke-width="2"/>
+<circle cx="218" cy="124" r="5" fill="#84dcca"/>
+<text x="43" y="131" font-size="20" font-weight="650" fill="#84dcca">Referente</text>
+<text x="246" y="131" font-size="21" font-weight="650" fill="#f3f5f7">Ibrahima Fall</text>
+<text x="246" y="156" font-size="17" fill="#cfdae2">Discípulo de Amadou Bamba, llamado Lamp Fall.</text>
+<circle cx="218" cy="196" r="5" fill="#84dcca"/>
+<text x="43" y="203" font-size="20" font-weight="650" fill="#84dcca">Educación</text>
+<text x="246" y="203" font-size="21" font-weight="650" fill="#f3f5f7">Grupos de formación</text>
+<text x="246" y="228" font-size="17" fill="#cfdae2">El servicio cotidiano se integra al aprendizaje.</text>
+<circle cx="218" cy="268" r="5" fill="#84dcca"/>
+<text x="43" y="275" font-size="20" font-weight="650" fill="#84dcca">Peregrinación</text>
+<text x="246" y="275" font-size="21" font-weight="650" fill="#f3f5f7">Acogida y trabajo</text>
+<text x="246" y="300" font-size="17" fill="#cfdae2">Se organizan tareas durante las visitas.</text>
+<circle cx="218" cy="340" r="5" fill="#84dcca"/>
+<text x="43" y="347" font-size="20" font-weight="650" fill="#84dcca">Vestimenta</text>
+<text x="246" y="347" font-size="21" font-weight="650" fill="#f3f5f7">Formas de identificación</text>
+<text x="246" y="372" font-size="17" fill="#cfdae2">Ciertas prendas tienen usos y significados locales.</text>
+</g>
+</svg>

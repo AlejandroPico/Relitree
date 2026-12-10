@@ -1,8 +1,14 @@
 ---
 estado: borrador
 fase: E01
-palabras: 5074
+palabras: 5123
 fuentes:
+  - "https://www.pure.ed.ac.uk/ws/portalfiles/portal/373763974/DellJ2022MPITPrintingAndTextualAuthority.pdf"
+  - "https://muse.jhu.edu/book/7000"
+  - "https://www.cambridge.org/core/journals/journal-of-african-history/article/abs/eastern-libya-wadai-and-the-sanusiya-a-tariqa-and-a-trade-route/B79B4B1CD1F87C86A857CC20BA4FF746"
+  - "https://books.google.com/books/about/Sufi_and_Scholar_on_the_Desert_Edge.html?id=MsNAJ12T4_cC"
+  - "https://academic.oup.com/book/34774"
+  - "https://www.jstor.org/stable/10.5149/9781469660844_wright"
   - "https://research.ceu.edu/en/publications/binding-with-a-perfect-sufi-master-naqshband%C4%AB-defenses-of-r%C4%81bia-f/"
   - "https://cipgs.princeton.edu/pubs/letters-khwajah-ubayd-allah-ahrar-and-his-associates"
   - "https://dergipark.org.tr/en/pub/kadim/article/1259593"
@@ -705,6 +711,10 @@ Las inscripciones del [[judaismo/fundamentos/templo|Templo de Jerusalén]] aport
 
 Para el [[bektashi|bektashismo]], Mark Soileau documenta la iniciación y Hasan Fatih Öyük analiza los expedientes de la confiscación otomana. Para la [[naqshbandi|Naqshbandiyya]], Jo-Ann Gross y Asom Urunbaev editan las cartas de Ahrar, y Brett Wilson reconstruye cómo se defendió la rabita entre el Imperio otomano tardío y la República de Turquía. [294, 295, 296, 297]
 
+## Estudiar órdenes sufíes desde manuscritos, rutas y escuelas
+
+Wright y Seesemann siguieron etapas magrebíes y senegalesas de la [[tijaniyya|Tijaniyya]]. Vikør estudió la formación jurídica del fundador de la [[sanusiyya|Sanusiyya]], y Cordell reconstruyó el corredor de Wadai. Babou estudia la pedagogía, la fundación y la migración en la [[muridiyya|Muridiyya]], y Dell examina la autoridad de los poemas impresos. [298, 299, 300, 301, 302, 303]
+
 ## Fuentes e instituciones de procedencia desigual
 
 Los papiros de Elefantina permiten estudiar una comunidad judía en el Egipto persa y comparar una petición administrativa con los relatos de reconstrucción de Jerusalén. El artículo del [[judaismo|Segundo Templo]] contextualiza ese archivo. En el [[cabanismo|cabañismo]], el viaje y los impresos de Loje se conocen mediante reconstrucciones que atribuyen fechas a actos distintos. [170, 196, 197, 198]
@@ -1135,3 +1145,9 @@ Qureshi analiza la interacción entre música, poesía y asistentes en el qawwal
 295. Hasan Fatih Öyük. [Revisiting the 1826 Bektaşi Purge: Political-Economy of Confiscating Endowment Lands](https://dergipark.org.tr/en/pub/kadim/article/1259593).
 296. Jo-Ann Gross y Asom Urunbaev. [The Letters of Khwajah ‘Ubayd Allah Ahrar and His Associates](https://cipgs.princeton.edu/pubs/letters-khwajah-ubayd-allah-ahrar-and-his-associates).
 297. Brett Wilson. [Binding with a Perfect Sufi Master: Naqshbandī Defenses of rābiṭa](https://research.ceu.edu/en/publications/binding-with-a-perfect-sufi-master-naqshband%C4%AB-defenses-of-r%C4%81bia-f/).
+298. Zachary Valentine Wright. [Realizing Islam: The Tijaniyya in North Africa and the Eighteenth-Century Muslim World](https://www.jstor.org/stable/10.5149/9781469660844_wright).
+299. Rüdiger Seesemann. [The Divine Flood: Ibrahim Niasse and the Roots of a Twentieth-Century Sufi Revival](https://academic.oup.com/book/34774).
+300. Knut S. Vikør. [Sufi and Scholar on the Desert Edge: Muḥammad b. ʿAlī al-Sanūsī and His Brotherhood](https://books.google.com/books/about/Sufi_and_Scholar_on_the_Desert_Edge.html?id=MsNAJ12T4_cC).
+301. Dennis D. Cordell. [Eastern Libya, Wadai and the Sanūsīya: A Ṭarīqa and a Trade Route](https://www.cambridge.org/core/journals/journal-of-african-history/article/abs/eastern-libya-wadai-and-the-sanusiya-a-tariqa-and-a-trade-route/B79B4B1CD1F87C86A857CC20BA4FF746).
+302. Cheikh Anta Babou. [Fighting the Greater Jihad: Amadu Bamba and the Founding of the Muridiyya of Senegal, 1853–1913](https://muse.jhu.edu/book/7000).
+303. Jeremy Dell. [Printing and Textual Authority in the Twentieth-Century Muridiyya](https://www.pure.ed.ac.uk/ws/portalfiles/portal/373763974/DellJ2022MPITPrintingAndTextualAuthority.pdf).
