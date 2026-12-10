@@ -1,6 +1,8 @@
 # Relitree
 
-**Versión 1.8.29**
+**Versión 1.8.30**
+
+La entrega 30.3 incorpora [Movimiento deobandí](enciclopedia/es/religiones/deobandi.md) y [Movimiento barelví](enciclopedia/es/religiones/barelvi.md), con diez figuras por ficha y seis temas comparativos revisados.
 
 La entrega 30.2 incorpora [Mutazilismo](enciclopedia/es/religiones/mutazila.md) y [Escuela hanafí](enciclopedia/es/religiones/hanafi.md), con diez figuras por ficha y una revisión de seis temas comparativos.
 

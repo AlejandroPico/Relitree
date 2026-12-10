@@ -1,8 +1,11 @@
 ---
 estado: borrador
 fase: E01
-palabras: 5206
+palabras: 5257
 fuentes:
+  - "https://www.cambridge.org/core/journals/journal-of-asian-studies/article/living-hadith-in-the-tablighi-jamaat/FDE1C1255BA66A3DC5A1BE57619B5569"
+  - "https://www.cambridge.org/core/journals/modern-asian-studies/article/madrasa-at-deoband-a-model-for-religious-education-in-modern-india/E4B6A51CD9D264E5996444A461E70A7E"
+  - "https://www.simonandschuster.com/books/Ahmad-Riza-Khan-Barelwi/Usha-Sanyal/Makers-of-the-Muslim-World/9781851683598"
   - "https://academic.oup.com/book/4095/chapter-abstract/145803189"
   - "https://www.cambridge.org/core/books/abs/origins-and-evolution-of-islamic-law/formation-of-legal-schools/4557AD1BDFD965F065F3F9AC95A7E2AF"
   - "https://academic.oup.com/edited-volume/34345/chapter-abstract/291396701"
@@ -751,6 +754,10 @@ Las fichas de [[sunismo|Islam suní]] y [[chiismo|Islam chií]] sitúan la forma
 
 La ficha de [[mutazila|Mutazilismo]] explica cómo la controversia sobre el Corán creado relaciona el acto divino de comunicar con la recitación y la copia del texto. El estudio de la [[hanafi|escuela hanafí]] muestra cómo el Corán y las tradiciones proféticas intervienen en el razonamiento jurídico, con preguntas propias sobre autoridad y alcance. [242, 243, 244]
 
+## Traducción en urdu y transmisión del hadiz
+
+La ficha del [[barelvi|Movimiento barelví]] documenta el Kanz al-Iman, una traducción coránica en urdu de Ahmad Raza Jan. El [[deobandi|Movimiento deobandí]] da relieve a la lección de hadiz y a los comentarios que preservan su enseñanza. El texto sagrado, una selección de relatos y su explicación tienen formas propias de autoridad. [245, 246, 247]
+
 ## Fuentes
 
 - UNESCO. [Tradition of Vedic chanting](https://ich.unesco.org/en/RL/vedic-chanting-00062).
@@ -1011,3 +1018,6 @@ La ficha de [[mutazila|Mutazilismo]] explica cómo la controversia sobre el Cor�
 242. Sabine Schmidtke. [The Muʿtazilite Movement (III): The Scholastic Phase](https://academic.oup.com/edited-volume/34345/chapter-abstract/291396701).
 243. Wael B. Hallaq. [The Formation of Legal Schools](https://www.cambridge.org/core/books/abs/origins-and-evolution-of-islamic-law/formation-of-legal-schools/4557AD1BDFD965F065F3F9AC95A7E2AF).
 244. Rumee Ahmed. [The Limits of Considered Opinion (Raʾy): Analogy and Precedent](https://academic.oup.com/book/4095/chapter-abstract/145803189).
+245. Usha Sanyal. [Ahmad Riza Khan Barelwi: In the Path of the Prophet](https://www.simonandschuster.com/books/Ahmad-Riza-Khan-Barelwi/Usha-Sanyal/Makers-of-the-Muslim-World/9781851683598).
+246. Barbara D. Metcalf. [The Madrasa at Deoband: A Model for Religious Education in Modern India](https://www.cambridge.org/core/journals/modern-asian-studies/article/madrasa-at-deoband-a-model-for-religious-education-in-modern-india/E4B6A51CD9D264E5996444A461E70A7E).
+247. Barbara D. Metcalf. [Living Hadīth in the Tablīghī Jamaʿāt](https://www.cambridge.org/core/journals/journal-of-asian-studies/article/living-hadith-in-the-tablighi-jamaat/FDE1C1255BA66A3DC5A1BE57619B5569).

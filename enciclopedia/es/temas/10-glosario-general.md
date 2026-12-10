@@ -1,8 +1,11 @@
 ---
 estado: borrador
 fase: E01
-palabras: 4957
+palabras: 5004
 fuentes:
+  - "https://nes.princeton.edu/publications/ashraf-ali-thanawi-islam-modern-south-asia"
+  - "https://journals.iiu.edu.pk/index.php/meyar/fa/article/view/2604"
+  - "https://www.simonandschuster.com/books/Ahmad-Riza-Khan-Barelwi/Usha-Sanyal/Makers-of-the-Muslim-World/9781851683598"
   - "https://academic.oup.com/book/4095/chapter-abstract/145803189"
   - "https://academic.oup.com/edited-volume/34345/chapter-abstract/291396364"
   - "https://www.cambridge.org/core/books/abs/shii-islam/shiism-in-the-modern-world/67F4DCE886978230A510C9D07A6F73D4"
@@ -861,6 +864,10 @@ En la ficha de [[sunismo|Islam suní]], cadí designa una función judicial en u
 
 La ficha de [[mutazila|Mutazilismo]] emplea kalam en el sentido de teología argumentada. La [[hanafi|escuela hanafí]] ejemplifica un madhhab jurídico, con una tradición de enseñanza y de interpretación. Qiyās es el razonamiento por analogía que conecta dos casos mediante una razón jurídicamente pertinente. [245, 248, 249]
 
+## Uso devocional de naʿt, ʿurs e iṣlāḥ
+
+Naʿt designa la poesía de alabanza profética. ʿUrs puede designar el aniversario de la muerte de un santo sufí. La ficha del [[barelvi|Movimiento barelví]] ofrece ejemplos de ambos. Iṣlāḥ significa reforma o rectificación y aparece en el [[deobandi|Movimiento deobandí]] en relación con la formación de la conducta. [250, 251, 252]
+
 ## Fuentes
 
 - Relitree. [Guía para agentes y colaboradores](https://github.com/AlejandroPico/Relitree/blob/main/agentes.md).
@@ -1133,3 +1140,6 @@ La ficha de [[mutazila|Mutazilismo]] emplea kalam en el sentido de teología arg
 247. Najam Haider. [Shi‘ism in the Modern World](https://www.cambridge.org/core/books/abs/shii-islam/shiism-in-the-modern-world/67F4DCE886978230A510C9D07A6F73D4).
 248. David Bennett. [The Muʿtazilite Movement (II): The Early Muʿtazilites](https://academic.oup.com/edited-volume/34345/chapter-abstract/291396364).
 249. Rumee Ahmed. [The Limits of Considered Opinion (Raʾy): Analogy and Precedent](https://academic.oup.com/book/4095/chapter-abstract/145803189).
+250. Usha Sanyal. [Ahmad Riza Khan Barelwi: In the Path of the Prophet](https://www.simonandschuster.com/books/Ahmad-Riza-Khan-Barelwi/Usha-Sanyal/Makers-of-the-Muslim-World/9781851683598).
+251. Meyar. [Estudio estilístico de Ḥadāʾiq-e Bakhshish, de Ahmad Raza Jan](https://journals.iiu.edu.pk/index.php/meyar/fa/article/view/2604).
+252. Muhammad Qasim Zaman. [Ashraf ʿAli Thanawi: Islam in Modern South Asia](https://nes.princeton.edu/publications/ashraf-ali-thanawi-islam-modern-south-asia).

@@ -1,8 +1,11 @@
 ---
 estado: borrador
 fase: E01
-palabras: 4850
+palabras: 4900
 fuentes:
+  - "https://undpress.nd.edu/9780268106720/defending-muhammad-in-modernity/"
+  - "https://books.google.com/books?id=HPSgOAAACAAJ"
+  - "https://press.princeton.edu/books/paperback/9780691614137/islamic-revival-in-british-india"
   - "https://www.cambridge.org/core/journals/international-journal-of-middle-east-studies/article/abs/zaydi-manuscript-tradition-virtual-repatriation-of-cultural-heritage/5806416F92C4CC1852B3C37D3611EC84"
   - "https://www.saet.ac.uk/Islam/ZaydiShiism"
   - "https://academic.oup.com/edited-volume/34345/chapter-abstract/291396701"
@@ -777,6 +780,10 @@ Las fichas de [[sunismo|Islam suní]] y [[chiismo|Islam chií]] diferencian los 
 
 Para reconstruir el [[mutazila|mutazilismo]], las copias conservadas por estudiosos zaydíes se comparan con citas y ediciones. El lugar de copia, las glosas y la fecha conocida del ejemplar permiten distinguir la composición de una obra de su historia posterior de lectura. [275, 276, 277]
 
+## Estudiar una madrasa y una controversia colonial
+
+Barbara Metcalf reconstruyó la trayectoria del [[deobandi|Movimiento deobandí]] atendiendo a docentes, programas y donaciones. Usha Sanyal estudió la formación del [[barelvi|Movimiento barelví]] a través de Ahmad Raza Jan, sus dictámenes y sus redes. Las fuentes permiten distinguir la vida de las instituciones de las formas que tomó la polémica impresa. [278, 279, 280]
+
 ## Fuentes
 
 - Talal Asad. [Genealogies of Religion](https://www.press.jhu.edu/books/title/1644/genealogies-religion). Johns Hopkins University Press, 1993.
@@ -1075,3 +1082,6 @@ Para reconstruir el [[mutazila|mutazilismo]], las copias conservadas por estudio
 275. Sabine Schmidtke. [The Muʿtazilite Movement (III): The Scholastic Phase](https://academic.oup.com/edited-volume/34345/chapter-abstract/291396701).
 276. St Andrews Encyclopaedia of Theology. [Zaydī Shīʿism](https://www.saet.ac.uk/Islam/ZaydiShiism).
 277. Sabine Schmidtke. [The Zaydi Manuscript Tradition: Virtual Repatriation of Cultural Heritage](https://www.cambridge.org/core/journals/international-journal-of-middle-east-studies/article/abs/zaydi-manuscript-tradition-virtual-repatriation-of-cultural-heritage/5806416F92C4CC1852B3C37D3611EC84).
+278. Barbara D. Metcalf. [Islamic Revival in British India: Deoband, 1860–1900](https://press.princeton.edu/books/paperback/9780691614137/islamic-revival-in-british-india).
+279. Usha Sanyal. [Devotional Islam and Politics in British India: Ahmad Riza Khan Barelwi and His Movement, 1870–1920](https://books.google.com/books?id=HPSgOAAACAAJ).
+280. SherAli Tareen. [Defending Muḥammad in Modernity](https://undpress.nd.edu/9780268106720/defending-muhammad-in-modernity/).

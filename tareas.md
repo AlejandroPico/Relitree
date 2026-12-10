@@ -4,6 +4,8 @@ El registro de entregas recoge el trabajo incorporado. Las fases pendientes deta
 
 ## Registro de entregas
 
+- [x] Relitree 1.8.30. Publicadas [Movimiento deobandí](enciclopedia/es/religiones/deobandi.md) y [Movimiento barelví](enciclopedia/es/religiones/barelvi.md). Se actualizan textos, simbología, calendario, mapa, historiografía y glosario de E01.
+
 - [x] Relitree 1.8.29. Publicadas [Mutazilismo](enciclopedia/es/religiones/mutazila.md) y [Escuela hanafí](enciclopedia/es/religiones/hanafi.md). Diez figuras por ficha y seis temas comparativos revisados.
 
 - [x] Relitree 1.8.28. Publicadas [Islam suní](enciclopedia/es/religiones/sunismo.md) e [Islam chií](enciclopedia/es/religiones/chiismo.md). La ficha chií se adelanta desde E32. Diez recursos visuales por ficha y seis temas comparativos revisados.

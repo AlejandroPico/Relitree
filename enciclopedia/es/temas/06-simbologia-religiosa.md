@@ -1,8 +1,11 @@
 ---
 estado: borrador
 fase: E01
-palabras: 4745
+palabras: 4790
 fuentes:
+  - "https://commons.wikimedia.org/wiki/File:Masjid_Rasheed_in_Deoband%2C_Darul_Uloom_Deoband.jpg"
+  - "https://darululoom-deoband.com/en/"
+  - "https://commons.wikimedia.org/wiki/File:Dargah_Aala_Hazrat_2.jpg"
   - "https://whc.unesco.org/en/list/602/"
   - "https://commons.wikimedia.org/wiki/File:Abu_Hanifa_Mosque.jpg"
   - "https://www.cambridge.org/core/journals/comparative-studies-in-society-and-history/article/second-formation-of-islamic-law-the-postmongol-context-of-the-ottoman-adoption-of-a-school-of-law/0EF5DA8A84DB77EBE18684EADDE9E4FE"
@@ -685,6 +688,10 @@ Las figuras de [[sunismo|Islam suní]] y [[chiismo|Islam chií]] permiten compar
 
 La [[hanafi|escuela hanafí]] se estudia también a través de edificios con funciones distintas. La mezquita de Abu Hanifa en Bagdad conserva la memoria pública del jurista. La madraza Mir-i Arab forma parte de una historia local de enseñanza y patronazgo en Bujará. [212, 213, 214]
 
+## Memoria visual en Bareilly y Deoband
+
+La cúpula del santuario de Ala Hazrat documenta un lugar de memoria del [[barelvi|Movimiento barelví]]. La mezquita Rashid se sitúa en el recinto histórico de enseñanza del [[deobandi|Movimiento deobandí]]. La fecha, el patronazgo y el uso de cada lugar aportan datos para explicar sus imágenes. [215, 216, 217]
+
 ## Fuentes
 
 - The Metropolitan Museum of Art. [The Art of South and Southeast Asia: A Resource for Educators](https://resources.metmuseum.org/resources/metpublications/pdf/The_Art_of_South_and_Southeast_Asia_A_Resource_for_Educators.pdf). Apartados de iconografía budista.
@@ -914,3 +921,6 @@ La [[hanafi|escuela hanafí]] se estudia también a través de edificios con fun
 212. Guy Burak. [The Second Formation of Islamic Law: The Post-Mongol Context of the Ottoman Adoption of a School of Law](https://www.cambridge.org/core/journals/comparative-studies-in-society-and-history/article/second-formation-of-islamic-law-the-postmongol-context-of-the-ottoman-adoption-of-a-school-of-law/0EF5DA8A84DB77EBE18684EADDE9E4FE).
 213. Ravan. [Mezquita de Abu Hanifa en Bagdad](https://commons.wikimedia.org/wiki/File:Abu_Hanifa_Mosque.jpg).
 214. UNESCO. [Historic Centre of Bukhara](https://whc.unesco.org/en/list/602/).
+215. Wp masifnoor. [Cúpula del complejo de Ala Hazrat, Bareilly](https://commons.wikimedia.org/wiki/File:Dargah_Aala_Hazrat_2.jpg).
+216. Darul Uloom Deoband. [Historia institucional de la fundación](https://darululoom-deoband.com/en/).
+217. Ardbd. [Mezquita Rashid en el recinto de Darul Uloom Deoband](https://commons.wikimedia.org/wiki/File:Masjid_Rasheed_in_Deoband%2C_Darul_Uloom_Deoband.jpg).

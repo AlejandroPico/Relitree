@@ -1,8 +1,10 @@
 ---
 estado: borrador
 fase: E01
-palabras: 4758
+palabras: 4807
 fuentes:
+  - "https://www.pewresearch.org/religion/2012/08/09/the-worlds-muslims-unity-and-diversity-1-religious-affiliation/"
+  - "https://compass.onlinelibrary.wiley.com/doi/10.1111/rec3.12492"
   - "https://www.ucpress.edu/book/9780520298002/revival-from-below"
   - "https://nes.princeton.edu/publications/history-islamic-school-law-early-spread-hanafism"
   - "https://academic.oup.com/reference/62361/reference-article-abstract/554576007"
@@ -711,6 +713,10 @@ Las estimaciones mundiales de población musulmana y las encuestas que ofrecen i
 
 Las redes de formación de la [[hanafi|escuela hanafí]] se documentan desde Irak hasta Asia Central y el sur de Asia. Los datos sobre madrasas, tribunales y publicaciones describen la transmisión de una tradición. Una cifra actual de afiliación requiere una fuente que pregunte por la escuela jurídica en una región y fecha definidas. [231, 232, 233]
 
+## Redes surasiáticas y adscripción religiosa
+
+Las fichas del [[deobandi|Movimiento deobandí]] y del [[barelvi|Movimiento barelví]] documentan redes de enseñanza, culto y migración que se extienden más allá de la India. La presencia de instituciones ayuda a trazar su historia. El número de personas que se identifica con cada movimiento requiere una encuesta con categorías adecuadas. [233, 234, 235]
+
 ## Fuentes
 
 - Conrad Hackett y colaboradores. [How the Global Religious Landscape Changed From 2010 to 2020](https://www.pewresearch.org/religion/2025/06/09/how-the-global-religious-landscape-changed-from-2010-to-2020/). Pew Research Center, 2025.
@@ -962,3 +968,5 @@ Las redes de formación de la [[hanafi|escuela hanafí]] se documentan desde Ira
 231. Oxford Bibliographies. [The Hanafi School](https://academic.oup.com/reference/62361/reference-article-abstract/554576007).
 232. Nurit Tsafrir. [The History of an Islamic School of Law: The Early Spread of Hanafism](https://nes.princeton.edu/publications/history-islamic-school-law-early-spread-hanafism).
 233. Brannon D. Ingram. [Revival from Below: The Deoband Movement and Global Islam](https://www.ucpress.edu/book/9780520298002/revival-from-below).
+234. Mohammad Waqas Sajjad. [The Barelvi Movement in South Asian Islam](https://compass.onlinelibrary.wiley.com/doi/10.1111/rec3.12492).
+235. Pew Research Center. [Religious Identity Among Muslims](https://www.pewresearch.org/religion/2012/08/09/the-worlds-muslims-unity-and-diversity-1-religious-affiliation/).

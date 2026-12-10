@@ -554,13 +554,15 @@ Las primeras entregas cubren los movimientos judíos modernos. Los Saduceos se s
 
 **Entrega 30.2.** Mutazilismo y Escuela hanafí. Las dos fichas se publican en Relitree 1.8.29.
 
+**Entrega 30.3.** Movimiento deobandí y Movimiento barelví. Publicación en Relitree 1.8.30.
+
 - [x] [El islam por épocas](es/religiones/islam.md). Ficha general completada en E27.
 - [x] [Islam suní](es/religiones/sunismo.md). 10.185 palabras de cuerpo y diez figuras documentadas.
 - [x] [Islam chií](es/religiones/chiismo.md). Ficha adelantada de E32. 10.153 palabras de cuerpo y diez figuras documentadas.
 - [x] [Mutazilismo](es/religiones/mutazila.md). 10.363 palabras de cuerpo y diez figuras documentadas.
 - [x] [Escuela hanafí](es/religiones/hanafi.md). 10.216 palabras de cuerpo y diez figuras documentadas.
-- Movimiento deobandí (`deobandi`)
-- Movimiento barelví (`barelvi`)
+- [x] [Movimiento deobandí](es/religiones/deobandi.md). 10.108 palabras de cuerpo y diez figuras documentadas.
+- [x] [Movimiento barelví](es/religiones/barelvi.md). 10.201 palabras de cuerpo y diez figuras documentadas.
 - Escuela malikí (`maliki`)
 - Sufismo (`sufismo`)
 - Qadiriyya (`qadiriyya`)

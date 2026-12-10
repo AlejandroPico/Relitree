@@ -1,8 +1,10 @@
 ---
 estado: borrador
 fase: E01
-palabras: 4613
+palabras: 4660
 fuentes:
+  - "https://www.routledge.com/The-Birth-of-The-Prophet-Muhammad/Katz/p/book/9780415551878"
+  - "https://undpress.nd.edu/9780268106720/defending-muhammad-in-modernity/"
   - "https://seekersguidance.org/answers/hanafi-fiqh/the-hanafi-asr-time/"
   - "https://www.cambridge.org/core/books/abs/sharia/legal-pillars-of-religion/1DEB4BF69D8D68E81C7F8EEE3C1E7883"
   - "https://www.pewresearch.org/religion/2012/08/09/the-worlds-muslims-unity-and-diversity-executive-summary/"
@@ -691,6 +693,10 @@ La ficha de [[chiismo|Islam chií]] relaciona el 10 de Muhárram con la memoria 
 
 La ficha de la [[hanafi|escuela hanafí]] compara dos opiniones sobre el comienzo de la oración de la tarde. Parten de la sombra al mediodía solar y aplican longitudes adicionales distintas. La hora local del calendario combina ese criterio jurídico con la fecha y el lugar. [216, 217]
 
+## Mawlid en el norte de la India
+
+El [[barelvi|Movimiento barelví]] concede un lugar destacado a la conmemoración profética. Autores del [[deobandi|Movimiento deobandí]] debatieron la regulación de determinados actos y los efectos de fijar una celebración. En la comparación se distinguen la fecha lunar, el programa de cada reunión y la interpretación de sus gestos. [218, 219]
+
 ## Fuentes
 
 - U.S. Naval Observatory. [Introduction to Calendars](https://aa.usno.navy.mil/faq/calendars).
@@ -922,3 +928,5 @@ La ficha de la [[hanafi|escuela hanafí]] compara dos opiniones sobre el comienz
 215. Pew Research Center. [The World’s Muslims: Unity and Diversity. Encuestas publicadas en 2012](https://www.pewresearch.org/religion/2012/08/09/the-worlds-muslims-unity-and-diversity-executive-summary/).
 216. Wael B. Hallaq. [The Legal Pillars of Religion](https://www.cambridge.org/core/books/abs/sharia/legal-pillars-of-religion/1DEB4BF69D8D68E81C7F8EEE3C1E7883).
 217. Faraz Rabbani. [The Hanafi ʿAsr Time](https://seekersguidance.org/answers/hanafi-fiqh/the-hanafi-asr-time/).
+218. SherAli Tareen. [Defending Muḥammad in Modernity](https://undpress.nd.edu/9780268106720/defending-muhammad-in-modernity/).
+219. Marion Holmes Katz. [The Birth of the Prophet Muhammad: Devotional Piety in Sunni Islam](https://www.routledge.com/The-Birth-of-The-Prophet-Muhammad/Katz/p/book/9780415551878).
