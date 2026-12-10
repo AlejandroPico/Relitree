@@ -1,8 +1,10 @@
 ---
 estado: borrador
 fase: E01
-palabras: 5300
+palabras: 5344
 fuentes:
+  - "https://press.anu.edu.au/publications/series/islam-southeast-asia/islamic-traditions-cirebon"
+  - "https://doi.org/10.1086/463136"
   - "https://www.iranicaonline.org/articles/abd-al-qader-jilani/"
   - "https://rissc.jo/lataif-al-isharat-subtle-allusions/"
   - "https://www.routledge.com/The-Origins-of-Islamic-Law-The-Quran-the-Muwatta-and-Madinan-Amal/Dutton/p/book/9780700710621"
@@ -765,6 +767,10 @@ La ficha del [[barelvi|Movimiento barelví]] documenta el Kanz al-Iman, una trad
 
 El Muwaṭṭaʾ, tratado en la ficha de [[maliki|Escuela malikí]], reúne narraciones, opiniones y práctica jurídica. La ficha de [[sufismo|Sufismo]] introduce las alusiones espirituales en la exégesis de al-Qushayri. La de [[qadiriyya|Qadiriyya]] sitúa la transmisión de las recopilaciones de sermones atribuidos a Abd al-Qadir. [248, 249, 250]
 
+## Recitación, crónicas y aprendizaje en Java
+
+La ficha de [[abangan|Abangan]] compara la recitación coránica y las plegarias de los ritos vecinales con las crónicas cortesanas y los relatos sobre maestros. Los estudios de Java central y Cirebon documentan qué personas conocen los textos y cómo se incorporan a una ceremonia. [251, 252]
+
 ## Fuentes
 
 - UNESCO. [Tradition of Vedic chanting](https://ich.unesco.org/en/RL/vedic-chanting-00062).
@@ -1031,3 +1037,5 @@ El Muwaṭṭaʾ, tratado en la ficha de [[maliki|Escuela malikí]], reúne narr
 248. Yasin Dutton. [The Origins of Islamic Law: The Qur’an, the Muwatta’ and Madinan Amal](https://www.routledge.com/The-Origins-of-Islamic-Law-The-Quran-the-Muwatta-and-Madinan-Amal/Dutton/p/book/9780700710621).
 249. Al-Qushayri, traducción de Kristin Zahra Sands. [Laṭāʾif al-ishārāt: Subtle Allusions](https://rissc.jo/lataif-al-isharat-subtle-allusions/).
 250. Encyclopaedia Iranica. [ʿAbd-al-Qāder Jīlānī](https://www.iranicaonline.org/articles/abd-al-qader-jilani/).
+251. Mark R. Woodward. [The Slametan · Textual Knowledge and Ritual Performance in Central Javanese Islam](https://doi.org/10.1086/463136).
+252. Abdul Ghoffur Muhaimin. [The Islamic Traditions of Cirebon · Ibadat and Adat Among Javanese Muslims](https://press.anu.edu.au/publications/series/islam-southeast-asia/islamic-traditions-cirebon).

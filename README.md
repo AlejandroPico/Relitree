@@ -1,5 +1,9 @@
 # Relitree
 
+**Versión 1.8.32**
+
+La ficha de [Abangan](enciclopedia/es/religiones/abangan.md) se amplía como entrega adelantada de E31. Incluye diez figuras y actualiza seis temas comparativos de E01.
+
 **Versión 1.8.31**
 
 La entrega 30.4 incorpora [Escuela malikí](enciclopedia/es/religiones/maliki.md), [Sufismo](enciclopedia/es/religiones/sufismo.md) y [Qadiriyya](enciclopedia/es/religiones/qadiriyya.md). Incluye diez figuras por ficha y una revisión de seis temas comparativos.

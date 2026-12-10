@@ -1,8 +1,12 @@
 ---
 estado: borrador
 fase: E01
-palabras: 4941
+palabras: 4978
 fuentes:
+  - "https://www.cambridge.org/core/journals/journal-of-southeast-asian-studies/article/abs/abangan-santri-and-prijaji-a-critique/D0994C0169EA787114F45833B6E38EC7"
+  - "https://www.cambridge.org/core/books/varieties-of-javanese-religion/1194890D17D5AC0EAE98BA8B5B46DD97"
+  - "https://cir.nii.ac.jp/crid/1360870766755424000"
+  - "https://press.uchicago.edu/ucp/books/book/chicago/R/bo3627129.html"
   - "https://jlka.kemenag.go.id/lektur/article/view/238"
   - "https://academic.oup.com/reference/62361/reference-article-abstract/554575952?login=false"
   - "https://press.princeton.edu/books/paperback/9780691191621/sufism"
@@ -792,6 +796,10 @@ Barbara Metcalf reconstruyó la trayectoria del [[deobandi|Movimiento deobandí]
 
 La [[maliki|Escuela malikí]] permite comparar recensiones de un mismo libro y repertorios con fines distintos. En el [[sufismo|sufismo]] y en la [[qadiriyya|Qadiriyya]] se distinguen los relatos de vida, las cadenas de transmisión y los documentos que acreditan enseñanza, lugares o prácticas. [281, 282, 283, 284]
 
+## Geertz y las revisiones de la religión javanesa
+
+En la ficha de [[abangan|Abangan]], la clasificación de Geertz se compara con la crítica de Bachtiar, la historia de Ricklefs y la observación de ceremonias compartidas de Beatty. Sus preguntas se formularon en lugares y momentos diferentes. [285, 286, 287, 288]
+
 ## Fuentes
 
 - Talal Asad. [Genealogies of Religion](https://www.press.jhu.edu/books/title/1644/genealogies-religion). Johns Hopkins University Press, 1993.
@@ -1097,3 +1105,7 @@ La [[maliki|Escuela malikí]] permite comparar recensiones de un mismo libro y r
 282. Alexander Knysh. [Sufism: A New History of Islamic Mysticism](https://press.princeton.edu/books/paperback/9780691191621/sufism).
 283. Oxford Bibliographies. [ʿAbd al-Qadir al Jilani (Gilani)](https://academic.oup.com/reference/62361/reference-article-abstract/554575952?login=false).
 284. Ali Muzakir. [Petunjuk Baru Silsilah Ahmad Khatib Sambas: Tiga Teks Tulisan Melayu](https://jlka.kemenag.go.id/lektur/article/view/238).
+285. Clifford Geertz. [The Religion of Java](https://press.uchicago.edu/ucp/books/book/chicago/R/bo3627129.html).
+286. M. C. Ricklefs. [The Birth of the Abangan](https://cir.nii.ac.jp/crid/1360870766755424000).
+287. Andrew Beatty. [Varieties of Javanese Religion · An Anthropological Account](https://www.cambridge.org/core/books/varieties-of-javanese-religion/1194890D17D5AC0EAE98BA8B5B46DD97).
+288. Harsja W. Bachtiar. [Abangan, Santri, and Prijaji · A Critique](https://www.cambridge.org/core/journals/journal-of-southeast-asian-studies/article/abs/abangan-santri-and-prijaji-a-critique/D0994C0169EA787114F45833B6E38EC7).

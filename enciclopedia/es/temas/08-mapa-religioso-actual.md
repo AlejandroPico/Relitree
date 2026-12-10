@@ -1,8 +1,12 @@
 ---
 estado: borrador
 fase: E01
-palabras: 4849
+palabras: 4892
 fuentes:
+  - "https://www.cambridge.org/core/journals/journal-of-law-and-religion/article/abs/constitutional-recognition-of-beliefs-in-indonesia/87522DE3CC0EB51F4F505A81C4C35E4D"
+  - "https://www.mkri.id/perkara/persidangan/putusan?search=97%2FPUU-XIV%2F2016"
+  - "https://www.mdpi.com/2077-1444/12/6/415"
+  - "https://nuspress.nus.edu.sg/collections/religion/products/islamisation-and-its-opponents-in-java"
   - "https://www.academia.edu/707641/The_origins_and_development_of_the_Naqshbandi_order_in_Indonesia"
   - "https://www.wiley.com/en-gb/sufism-a-global-history-p-9781405157612"
   - "https://www.cambridge.org/core/journals/history-in-africa/article/west-africa-seen-from-moroccan-manuscript-archives/50B3C6ADCF4B1783813680B0FB281B9D"
@@ -724,6 +728,10 @@ Las fichas del [[deobandi|Movimiento deobandí]] y del [[barelvi|Movimiento bare
 
 La ruta [[maliki|malikí]] enlaza el Magreb y el occidente africano a través de centros de enseñanza. El [[sufismo|sufismo]] se estudia mediante órdenes y prácticas con alcances diferentes. La [[qadiriyya|Qadiriyya]] ilustra esta circulación con linajes documentados desde el Sahara hasta el Sudeste Asiático. [236, 237, 238]
 
+## Observancia, identidad y registro en Java
+
+La ficha de [[abangan|Abangan]] sitúa una categoría histórica de Java y explica qué se puede extraer de un registro administrativo, una encuesta de identidad o una observación ritual. El caso indonesio de kepercayaan ilustra cambios en el reconocimiento civil de corrientes de creencia. [239, 240, 241, 242]
+
 ## Fuentes
 
 - Conrad Hackett y colaboradores. [How the Global Religious Landscape Changed From 2010 to 2020](https://www.pewresearch.org/religion/2025/06/09/how-the-global-religious-landscape-changed-from-2010-to-2020/). Pew Research Center, 2025.
@@ -980,3 +988,7 @@ La ruta [[maliki|malikí]] enlaza el Magreb y el occidente africano a través de
 236. History in Africa. [West Africa Seen from Moroccan Manuscript Archives](https://www.cambridge.org/core/journals/history-in-africa/article/west-africa-seen-from-moroccan-manuscript-archives/50B3C6ADCF4B1783813680B0FB281B9D).
 237. Nile Green. [Sufism: A Global History](https://www.wiley.com/en-gb/sufism-a-global-history-p-9781405157612).
 238. Martin van Bruinessen. [The Origins and Development of the Naqshbandi Order in Indonesia](https://www.academia.edu/707641/The_origins_and_development_of_the_Naqshbandi_order_in_Indonesia).
+239. M. C. Ricklefs. [Islamisation and Its Opponents in Java · A Political, Social, Cultural and Religious History, c. 1930 to Present](https://nuspress.nus.edu.sg/collections/religion/products/islamisation-and-its-opponents-in-java).
+240. Robert W. Hefner. [Islam and Institutional Religious Freedom in Indonesia](https://www.mdpi.com/2077-1444/12/6/415).
+241. Tribunal Constitucional de Indonesia. [Sentencia 97/PUU-XIV/2016, pronunciada el 7 de noviembre de 2017](https://www.mkri.id/perkara/persidangan/putusan?search=97%2FPUU-XIV%2F2016).
+242. Simon Butt. [Constitutional Recognition of “Beliefs” in Indonesia](https://www.cambridge.org/core/journals/journal-of-law-and-religion/article/abs/constitutional-recognition-of-beliefs-in-indonesia/87522DE3CC0EB51F4F505A81C4C35E4D).

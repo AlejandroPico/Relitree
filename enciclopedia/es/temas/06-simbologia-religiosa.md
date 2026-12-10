@@ -1,8 +1,12 @@
 ---
 estado: borrador
 fase: E01
-palabras: 4834
+palabras: 4881
 fuentes:
+  - "https://commons.wikimedia.org/wiki/File:Dalang_Wayang_Kulit.jpg"
+  - "https://commons.wikimedia.org/wiki/File:Nasi_Tumpengan.jpg"
+  - "https://kratonjogja.id/hajad-dalem/12-syiar-islam-melalui-sekaten/"
+  - "https://ich.unesco.org/en/RL/wayang-00063"
   - "https://commons.wikimedia.org/wiki/File:Domes_of_the_Qadiriyya2.jpg"
   - "https://www.iranicaonline.org/articles/abd-al-qader-jilani/"
   - "https://www.iranicaonline.org/articles/kerqa-the-sufi-frock/"
@@ -700,6 +704,10 @@ La cúpula del santuario de Ala Hazrat documenta un lugar de memoria del [[barel
 
 Los edificios de Cairuán y Córdoba ilustran lugares ligados a la transmisión [[maliki|malikí]]. El [[sufismo|sufismo]] documenta el uso del manto khirqa en algunos entornos de investidura. La ficha de [[qadiriyya|Qadiriyya]] vincula ese gesto a la biografía de al-Yilani y documenta el complejo de Bagdad. [210, 218, 219, 220, 221]
 
+## Tumpeng, gunungan y teatro de sombras
+
+La ficha de [[abangan|Abangan]] documenta el cono de arroz tumpeng, las ofrendas con forma de montaña del Garebeg Mulud y los títeres de cuero del wayang kulit. El significado de cada forma depende de quién la prepara, cómo se emplea y en qué ceremonia o representación interviene. [222, 223, 224, 225]
+
 ## Fuentes
 
 - The Metropolitan Museum of Art. [The Art of South and Southeast Asia: A Resource for Educators](https://resources.metmuseum.org/resources/metpublications/pdf/The_Art_of_South_and_Southeast_Asia_A_Resource_for_Educators.pdf). Apartados de iconografía budista.
@@ -936,3 +944,7 @@ Los edificios de Cairuán y Córdoba ilustran lugares ligados a la transmisión 
 219. Encyclopaedia Iranica. [Ḵerqa: The Sufi Frock](https://www.iranicaonline.org/articles/kerqa-the-sufi-frock/).
 220. Encyclopaedia Iranica. [ʿAbd-al-Qāder Jīlānī](https://www.iranicaonline.org/articles/abd-al-qader-jilani/).
 221. Ayham4002. [Cúpulas del complejo qadirí de Bagdad](https://commons.wikimedia.org/wiki/File:Domes_of_the_Qadiriyya2.jpg).
+222. UNESCO. [Wayang Puppet Theatre](https://ich.unesco.org/en/RL/wayang-00063).
+223. Kraton Yogyakarta. [Syiar Islam Melalui Sekaten](https://kratonjogja.id/hajad-dalem/12-syiar-islam-melalui-sekaten/).
+224. Candra Firmansyah. [Nasi Tumpengan, ficha de la fotografía](https://commons.wikimedia.org/wiki/File:Nasi_Tumpengan.jpg).
+225. Herusutimbul. [Dalang Wayang Kulit, ficha de la fotografía](https://commons.wikimedia.org/wiki/File:Dalang_Wayang_Kulit.jpg).

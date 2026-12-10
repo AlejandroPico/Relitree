@@ -1,8 +1,10 @@
 ---
 estado: borrador
 fase: E01
-palabras: 5046
+palabras: 5099
 fuentes:
+  - "https://doi.org/10.14421/ajis.2019.572.329-358"
+  - "https://www.cambridge.org/core/books/varieties-of-javanese-religion/1194890D17D5AC0EAE98BA8B5B46DD97"
   - "https://www.saet.ac.uk/Islam/Sufism"
   - "https://www.routledge.com/The-Origins-of-Islamic-Law-The-Quran-the-Muwatta-and-Madinan-Amal/Dutton/p/book/9780700710621"
   - "https://nes.princeton.edu/publications/ashraf-ali-thanawi-islam-modern-south-asia"
@@ -874,6 +876,10 @@ Naʿt designa la poesía de alabanza profética. ʿUrs puede designar el anivers
 
 ʿAmal puede referirse a práctica transmisora, como en la [[maliki|Escuela malikí]], y en contextos tardíos a uso judicial. Dhikr es recuerdo de Dios en el [[sufismo|sufismo]]. Silsila designa una cadena de transmisión espiritual, como las que estudia la ficha de la [[qadiriyya|Qadiriyya]]. [243, 253, 254]
 
+## Abangan, santri y slametan
+
+Abangan es una categoría histórica y social del islam javanés. Santri puede designar al estudiante de un pesantren o, en debates sobre Java, ser una denominación social vinculada a la observancia musulmana. Slametan designa una comida ritual que se celebra en contextos diversos. Los tres términos se desarrollan en la ficha de [[abangan|Abangan]]. [140, 141, 255, 256]
+
 ## Fuentes
 
 - Relitree. [Guía para agentes y colaboradores](https://github.com/AlejandroPico/Relitree/blob/main/agentes.md).
@@ -1151,3 +1157,5 @@ Naʿt designa la poesía de alabanza profética. ʿUrs puede designar el anivers
 252. Muhammad Qasim Zaman. [Ashraf ʿAli Thanawi: Islam in Modern South Asia](https://nes.princeton.edu/publications/ashraf-ali-thanawi-islam-modern-south-asia).
 253. Yasin Dutton. [The Origins of Islamic Law: The Qur’an, the Muwatta’ and Madinan Amal](https://www.routledge.com/The-Origins-of-Islamic-Law-The-Quran-the-Muwatta-and-Madinan-Amal/Dutton/p/book/9780700710621).
 254. St Andrews Encyclopaedia of Theology. [Sufism](https://www.saet.ac.uk/Islam/Sufism).
+255. Andrew Beatty. [Varieties of Javanese Religion · An Anthropological Account](https://www.cambridge.org/core/books/varieties-of-javanese-religion/1194890D17D5AC0EAE98BA8B5B46DD97).
+256. Mohamad Abdun Nasir. [Revisiting the Javanese Muslim Slametan · Islam, Local Tradition, Honor and Symbolic Communication](https://doi.org/10.14421/ajis.2019.572.329-358).

@@ -1,8 +1,12 @@
 ---
 estado: borrador
 fase: E01
-palabras: 4700
+palabras: 4743
 fuentes:
+  - "https://press.anu.edu.au/publications/series/islam-southeast-asia/islamic-traditions-cirebon"
+  - "https://www.kratonjogja.id/en/ragam/21-kalender-jawa-sultan-agungan/"
+  - "https://doi.org/10.14421/ajis.2019.572.329-358"
+  - "https://kratonjogja.id/hajad-dalem/12-syiar-islam-melalui-sekaten/"
   - "https://livrepository.liverpool.ac.uk/3174783/1/433772.pdf#page=76"
   - "https://wellcomecollection.org/works/jyck2p26"
   - "https://www.routledge.com/The-Birth-of-The-Prophet-Muhammad/Katz/p/book/9780415551878"
@@ -703,6 +707,10 @@ El [[barelvi|Movimiento barelví]] concede un lugar destacado a la conmemoració
 
 La [[maliki|escuela malikí]] examina el avistamiento y el testimonio al determinar el inicio de Ramadán. Las fichas de [[sufismo|Sufismo]] y [[qadiriyya|Qadiriyya]] explican aniversarios de maestros y su calendario local, incluida la conmemoración surasiática de Abd al-Qadir conocida como Gyarhwin Sharif. [216, 218, 220, 221]
 
+## Sura, pasaran y Sekaten
+
+El recorrido de [[abangan|Abangan]] pone en relación el año lunar javanés, la combinación de las semanas de cinco y siete días y el ciclo palaciego de Sekaten. En el ámbito familiar, los intervalos contados desde un fallecimiento organizan reuniones de duelo y conmemoraciones. [222, 223, 224, 225]
+
 ## Fuentes
 
 - U.S. Naval Observatory. [Introduction to Calendars](https://aa.usno.navy.mil/faq/calendars).
@@ -938,3 +946,7 @@ La [[maliki|escuela malikí]] examina el avistamiento y el testimonio al determi
 219. Marion Holmes Katz. [The Birth of the Prophet Muhammad: Devotional Piety in Sunni Islam](https://www.routledge.com/The-Birth-of-The-Prophet-Muhammad/Katz/p/book/9780415551878).
 220. Ibn Rushd, traducción de Imran Ahsan Khan Nyazee. [The Distinguished Jurist’s Primer: A Translation of Bidāyat al-mujtahid](https://wellcomecollection.org/works/jyck2p26).
 221. University of Liverpool. [Estudio de la Qadiriyya surasiática y la conmemoración Gyarhwin Sharif](https://livrepository.liverpool.ac.uk/3174783/1/433772.pdf#page=76).
+222. Kraton Yogyakarta. [Syiar Islam Melalui Sekaten](https://kratonjogja.id/hajad-dalem/12-syiar-islam-melalui-sekaten/).
+223. Mohamad Abdun Nasir. [Revisiting the Javanese Muslim Slametan · Islam, Local Tradition, Honor and Symbolic Communication](https://doi.org/10.14421/ajis.2019.572.329-358).
+224. Kraton Yogyakarta. [Kalender Jawa Sultan Agungan](https://www.kratonjogja.id/en/ragam/21-kalender-jawa-sultan-agungan/).
+225. Abdul Ghoffur Muhaimin. [The Islamic Traditions of Cirebon · Ibadat and Adat Among Javanese Muslims](https://press.anu.edu.au/publications/series/islam-southeast-asia/islamic-traditions-cirebon).

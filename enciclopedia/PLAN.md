@@ -585,7 +585,7 @@ Las primeras entregas cubren los movimientos judíos modernos. Los Saduceos se s
 - Asharismo (`ashari`)
 - Islam del archipiélago malayo (`islam-nusantara`)
 - Kejawèn (`kejawen`)
-- [ ] [Abangan](es/religiones/abangan.md). Ficha documental introductoria publicada.
+- [x] [Abangan](es/religiones/abangan.md). Ficha adelantada de E31 en Relitree 1.8.32. 10.048 palabras de cuerpo y diez figuras documentadas.
 - Subud (`subud`)
 
 ## Fase E32 · Islam · tradiciones (3/4)

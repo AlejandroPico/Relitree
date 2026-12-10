@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="420" viewBox="0 0 880 420" role="img" aria-labelledby="title description">
+<title id="title">La comida ritual y sus participantes</title>
+<desc id="description">Motivo. El hogar decide la ocasión. Un aniversario, una petición o una transición vital. Preparación. Se organizan la cocina y la invitación. Varias personas pueden ayudar con la comida. Plegaria. Se formula el motivo del encuentro. Lengua y repertorio dependen de la ocasión. Reparto. Se come y se distribuyen porciones. La comida puede llegar a hogares de personas ausentes.</desc>
+<rect width="880" height="420" fill="#121d28"/>
+<g font-family="system-ui, sans-serif">
+<text x="42" y="58" font-size="29" font-weight="650" fill="#f3f5f7">La comida ritual y sus participantes</text>
+<path d="M43 85H837 M218 105V373" fill="none" stroke="#40586a" stroke-width="2"/>
+<circle cx="218" cy="124" r="5" fill="#84dcca"/>
+<text x="43" y="131" font-size="20" font-weight="650" fill="#84dcca">Motivo</text>
+<text x="246" y="131" font-size="21" font-weight="650" fill="#f3f5f7">El hogar decide la ocasión</text>
+<text x="246" y="156" font-size="17" fill="#cfdae2">Un aniversario, una petición o una transición vital.</text>
+<circle cx="218" cy="196" r="5" fill="#84dcca"/>
+<text x="43" y="203" font-size="20" font-weight="650" fill="#84dcca">Preparación</text>
+<text x="246" y="203" font-size="21" font-weight="650" fill="#f3f5f7">Se organizan la cocina y la invitación</text>
+<text x="246" y="228" font-size="17" fill="#cfdae2">Varias personas pueden ayudar con la comida.</text>
+<circle cx="218" cy="268" r="5" fill="#84dcca"/>
+<text x="43" y="275" font-size="20" font-weight="650" fill="#84dcca">Plegaria</text>
+<text x="246" y="275" font-size="21" font-weight="650" fill="#f3f5f7">Se formula el motivo del encuentro</text>
+<text x="246" y="300" font-size="17" fill="#cfdae2">Lengua y repertorio dependen de la ocasión.</text>
+<circle cx="218" cy="340" r="5" fill="#84dcca"/>
+<text x="43" y="347" font-size="20" font-weight="650" fill="#84dcca">Reparto</text>
+<text x="246" y="347" font-size="21" font-weight="650" fill="#f3f5f7">Se come y se distribuyen porciones</text>
+<text x="246" y="372" font-size="17" fill="#cfdae2">La comida puede llegar a hogares de personas ausentes.</text>
+</g>
+</svg>
