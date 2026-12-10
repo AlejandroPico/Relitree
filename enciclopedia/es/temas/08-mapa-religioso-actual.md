@@ -1,8 +1,12 @@
 ---
 estado: borrador
 fase: E01
-palabras: 4952
+palabras: 5010
 fuentes:
+  - "https://research.manchester.ac.uk/en/publications/the-naqshbandiyya-mujaddidiyya-in-china/"
+  - "https://rees.sas.upenn.edu/about/spotlight/bahouddin-naqshband-memorial-uzbekistan"
+  - "https://www.degruyterbrill.com/document/doi/10.1515/9780824877200-007/html"
+  - "https://www.instat.gov.al/media/13581/cens-i-popullsise-2023.pdf#page=76"
   - "https://muze.gen.tr/muze-detay/galatamevlevi"
   - "https://www.routledge.com/Sufis-and-Scholars-of-the-Sea/Bang/p/book/9780415758604"
   - "https://sahistory.org.za/archive/history-muslims-south-africa-1804-1899-ebrahim-mahomed-mahida"
@@ -741,6 +745,10 @@ La ficha de [[abangan|Abangan]] sitúa una categoría histórica de Java y expli
 
 La [[chishti|Orden chishtí]] tiene santuarios históricos en India y Pakistán y redes de transmisión en Sudáfrica. La [[shadhili|Shadhiliyya]] documenta ramas con itinerarios propios entre Egipto, el Magreb y el Índico. Los museos y programas de la [[mevlevi|Orden mevleví]] permiten situar casas históricas y actos contemporáneos. La afluencia a los santuarios y actuaciones se mide para un lugar y una fecha. [243, 244, 245, 246, 247]
 
+## El censo de Albania y las redes naqshbandíes
+
+El censo albanés de 2023 registra 115.644 residentes identificados con el [[bektashi|bektashismo]], un 4,81 % del total censado. En la [[naqshbandi|Naqshbandiyya]], las investigaciones permiten situar casas, centros de visita y ramas en Asia central, el noroeste de China y el Sudeste Asiático. La información sobre esos centros se refiere a instituciones y redes documentadas en cada región. [248, 249, 250, 251]
+
 ## Fuentes
 
 - Conrad Hackett y colaboradores. [How the Global Religious Landscape Changed From 2010 to 2020](https://www.pewresearch.org/religion/2025/06/09/how-the-global-religious-landscape-changed-from-2010-to-2020/). Pew Research Center, 2025.
@@ -1006,3 +1014,7 @@ La [[chishti|Orden chishtí]] tiene santuarios históricos en India y Pakistán 
 245. Ebrahim Mahomed Mahida · South African History Online. [History of Muslims in South Africa, 1804–1899](https://sahistory.org.za/archive/history-muslims-south-africa-1804-1899-ebrahim-mahomed-mahida).
 246. Anne K. Bang. [Sufis and Scholars of the Sea · Family Networks in East Africa, 1860–1925](https://www.routledge.com/Sufis-and-Scholars-of-the-Sea/Bang/p/book/9780415758604).
 247. Dirección de Museos de Estambul. [Galata Mevlevi House Museum](https://muze.gen.tr/muze-detay/galatamevlevi).
+248. INSTAT. [Censo de Albania 2023, tabla 15 (población residente por religión y sexo)](https://www.instat.gov.al/media/13581/cens-i-popullsise-2023.pdf#page=76).
+249. Martin van Bruinessen. [Sufi Orders in Southeast Asia](https://www.degruyterbrill.com/document/doi/10.1515/9780824877200-007/html).
+250. University of Pennsylvania, Russian and East European Studies. [Bahouddin Naqshband Memorial, Uzbekistan](https://rees.sas.upenn.edu/about/spotlight/bahouddin-naqshband-memorial-uzbekistan).
+251. University of Manchester Research Explorer. [The Naqshbandiyya Mujaddidiyya in China](https://research.manchester.ac.uk/en/publications/the-naqshbandiyya-mujaddidiyya-in-china/).

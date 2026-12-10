@@ -1,8 +1,12 @@
 ---
 estado: borrador
 fase: E01
-palabras: 4794
+palabras: 4850
 fuentes:
+  - "https://fatehgarhsahib.nic.in/tourist-place/rauza-sharif/"
+  - "https://www.journals.uchicago.edu/doi/10.1086/665961"
+  - "https://kryegjyshataboterorebektashiane.org/en/the-holly-seat-of-the-world-bektashi-headquarter/"
+  - "https://akt.gov.al/en/natyre/tyrbja-e-abaz-aliut/"
   - "https://islamansiklopedisi.org.tr/seb-i-arus"
   - "https://turkishmuseums.kprod.kultur.gov.tr/museum/detail/2131-konya-mevlana-muzesi/2131/4"
   - "https://guide.thedigitalwalters.org/Data/WaltersManuscripts/html/W583/description.html"
@@ -720,6 +724,10 @@ El recorrido de [[abangan|Abangan]] pone en relación el año lunar javanés, la
 
 En la [[chishti|Orden chishtí]], el urs de Ajmer se celebra del primero al sexto de rayab. Los libros de Dalail al-khayrat vinculados con un linaje de la [[shadhili|Shadhiliyya]] organizan bendiciones para la recitación semanal. El Şeb-i Arus de la [[mevlevi|Orden mevleví]] tiene su fecha conmemorativa el 17 de diciembre en Konya. [226, 227, 228, 229, 230]
 
+## Muharram, Tomorr y visitas a Sirhind
+
+El [[bektashi|bektashismo]] combina el duelo de muharram, que sigue el calendario lunar islámico, con convocatorias en fechas civiles. La peregrinación a la tumba de Abaz Ali en el monte Tomorr se anuncia del 20 al 25 de agosto. En la [[naqshbandi|Naqshbandiyya]], los actos conmemorativos se documentan por centro, como la visita a Rauza Sharif en Sirhind. [231, 232, 233, 234]
+
 ## Fuentes
 
 - U.S. Naval Observatory. [Introduction to Calendars](https://aa.usno.navy.mil/faq/calendars).
@@ -964,3 +972,7 @@ En la [[chishti|Orden chishtí]], el urs de Ajmer se celebra del primero al sext
 228. Walters Art Museum. [Dalail al-khayrat, manuscrito W.583](https://guide.thedigitalwalters.org/Data/WaltersManuscripts/html/W583/description.html).
 229. Ministerio de Cultura y Turismo de Turquía. [Konya Mevlana Museum](https://turkishmuseums.kprod.kultur.gov.tr/museum/detail/2131-konya-mevlana-muzesi/2131/4).
 230. TDV İslâm Ansiklopedisi. [Şeb-i Arûs](https://islamansiklopedisi.org.tr/seb-i-arus).
+231. Agencia Nacional de Turismo de Albania. [Tumba de Abaz Ali y peregrinación](https://akt.gov.al/en/natyre/tyrbja-e-abaz-aliut/).
+232. Kryegjyshata Botërore Bektashiane. [La sede mundial, historia institucional](https://kryegjyshataboterorebektashiane.org/en/the-holly-seat-of-the-world-bektashi-headquarter/).
+233. Mark Soileau. [Spreading the Sofra: Sharing and Partaking in the Bektashi Ritual Meal](https://www.journals.uchicago.edu/doi/10.1086/665961).
+234. Administración de Fatehgarh Sahib, Punjab. [Sri Rauza Sharif Fatehgarh Sahib](https://fatehgarhsahib.nic.in/tourist-place/rauza-sharif/).

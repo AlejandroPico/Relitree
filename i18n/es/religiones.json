@@ -2013,13 +2013,22 @@
  },
  "bektashi": {
   "nombre": "Bektashismo",
-  "alias": [],
-  "resumen": "Orden sufí de Anatolia y los Balcanes, ligada a los jenízaros."
+  "alias": [
+   "Bektaşîlik",
+   "Bektashizëm",
+   "Orden bektashí"
+  ],
+  "resumen": "Orden sufí de Anatolia y los Balcanes vinculada a Hacı Bektaş Veli. Su historia incluye las casas otomanas, el vínculo con los jenízaros y la sede de Tirana."
  },
  "naqshbandi": {
   "nombre": "Naqshbandiyya",
-  "alias": [],
-  "resumen": "Cofradía sufí de Asia central, de práctica sobria y recuerdo silencioso de Dios."
+  "alias": [
+   "Naqshbandiya",
+   "Nakşibendiyye",
+   "Naqsyabandiyah",
+   "Orden naqshbandí"
+  ],
+  "resumen": "Familia de órdenes sufíes vinculada a Baha al-Din Naqshband y a los Khwajagan de Asia central. En varias ramas el recuerdo de Dios se practica en silencio."
  },
  "din-i-ilahi": {
   "nombre": "Din-i Ilahi",

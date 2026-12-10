@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="420" viewBox="0 0 880 420" role="img" aria-labelledby="title description">
+<title id="title">Los Khwajagan y la región de Bujará</title>
+<desc id="description">Siglo XII. Yusuf Hamadani. Maestro situado en la genealogía de la vía. Siglo XII. Abd al-Khaliq Ghujdawani. Asociado a máximas de formación y recuerdo. Siglo XIV. Baba Muhammad Sammasi. Figura en los relatos de formación de Baha al-Din. Siglo XIV. Amir Kulal. Maestro de Baha al-Din en la región de Bujará.</desc>
+<rect width="880" height="420" fill="#121d28"/>
+<g font-family="system-ui, sans-serif">
+<text x="42" y="58" font-size="29" font-weight="650" fill="#f3f5f7">Los Khwajagan y la región de Bujará</text>
+<path d="M43 85H837 M218 105V373" fill="none" stroke="#40586a" stroke-width="2"/>
+<circle cx="218" cy="124" r="5" fill="#84dcca"/>
+<text x="43" y="131" font-size="20" font-weight="650" fill="#84dcca">Siglo XII</text>
+<text x="246" y="131" font-size="21" font-weight="650" fill="#f3f5f7">Yusuf Hamadani</text>
+<text x="246" y="156" font-size="17" fill="#cfdae2">Maestro situado en la genealogía de la vía.</text>
+<circle cx="218" cy="196" r="5" fill="#84dcca"/>
+<text x="43" y="203" font-size="20" font-weight="650" fill="#84dcca">Siglo XII</text>
+<text x="246" y="203" font-size="21" font-weight="650" fill="#f3f5f7">Abd al-Khaliq Ghujdawani</text>
+<text x="246" y="228" font-size="17" fill="#cfdae2">Asociado a máximas de formación y recuerdo.</text>
+<circle cx="218" cy="268" r="5" fill="#84dcca"/>
+<text x="43" y="275" font-size="20" font-weight="650" fill="#84dcca">Siglo XIV</text>
+<text x="246" y="275" font-size="21" font-weight="650" fill="#f3f5f7">Baba Muhammad Sammasi</text>
+<text x="246" y="300" font-size="17" fill="#cfdae2">Figura en los relatos de formación de Baha al-Din.</text>
+<circle cx="218" cy="340" r="5" fill="#84dcca"/>
+<text x="43" y="347" font-size="20" font-weight="650" fill="#84dcca">Siglo XIV</text>
+<text x="246" y="347" font-size="21" font-weight="650" fill="#f3f5f7">Amir Kulal</text>
+<text x="246" y="372" font-size="17" fill="#cfdae2">Maestro de Baha al-Din en la región de Bujará.</text>
+</g>
+</svg>

@@ -1,8 +1,12 @@
 ---
 estado: borrador
 fase: E01
-palabras: 5023
+palabras: 5074
 fuentes:
+  - "https://research.ceu.edu/en/publications/binding-with-a-perfect-sufi-master-naqshband%C4%AB-defenses-of-r%C4%81bia-f/"
+  - "https://cipgs.princeton.edu/pubs/letters-khwajah-ubayd-allah-ahrar-and-his-associates"
+  - "https://dergipark.org.tr/en/pub/kadim/article/1259593"
+  - "https://www.mdpi.com/2077-1444/10/5/311"
   - "https://www.jstor.org/stable/10.3366/j.ctv2dd4798"
   - "https://www.simonandschuster.com/books/Rumi-Past-and-Present-East-and-West/Franklin-D-Lewis/9781851685493"
   - "https://www.cambridge.org/core/journals/international-journal-of-middle-east-studies/article/abs/sufi-legacy-in-tunis-prayer-and-the-shadhiliyya/390BB3C6C2A914D2B290F9C5C3693650"
@@ -697,6 +701,10 @@ Martti Nissinen compara fuentes del Oriente Próximo y de la Biblia para estudia
 
 Las inscripciones del [[judaismo/fundamentos/templo|Templo de Jerusalén]] aportan indicios sobre los accesos y la comunicación en el recinto. La inscripción de Teódoto documenta funciones de una [[judaismo/fundamentos/sinagoga|sinagoga]] antigua. Las plantas y maquetas se leen junto a los hallazgos que las sostienen. [191, 192, 193, 194, 195]
 
+## Estudiar los linajes entre la etnografía y el archivo
+
+Para el [[bektashi|bektashismo]], Mark Soileau documenta la iniciación y Hasan Fatih Öyük analiza los expedientes de la confiscación otomana. Para la [[naqshbandi|Naqshbandiyya]], Jo-Ann Gross y Asom Urunbaev editan las cartas de Ahrar, y Brett Wilson reconstruye cómo se defendió la rabita entre el Imperio otomano tardío y la República de Turquía. [294, 295, 296, 297]
+
 ## Fuentes e instituciones de procedencia desigual
 
 Los papiros de Elefantina permiten estudiar una comunidad judía en el Egipto persa y comparar una petición administrativa con los relatos de reconstrucción de Jerusalén. El artículo del [[judaismo|Segundo Templo]] contextualiza ese archivo. En el [[cabanismo|cabañismo]], el viaje y los impresos de Loje se conocen mediante reconstrucciones que atribuyen fechas a actos distintos. [170, 196, 197, 198]
@@ -1123,3 +1131,7 @@ Qureshi analiza la interacción entre música, poesía y asistentes en el qawwal
 291. Richard J. A. McGregor. [A Sufi Legacy in Tunis · Prayer and the Shadhiliyya](https://www.cambridge.org/core/journals/international-journal-of-middle-east-studies/article/abs/sufi-legacy-in-tunis-prayer-and-the-shadhiliyya/390BB3C6C2A914D2B290F9C5C3693650).
 292. Franklin D. Lewis. [Rumi · Past and Present, East and West](https://www.simonandschuster.com/books/Rumi-Past-and-Present-East-and-West/Franklin-D-Lewis/9781851685493).
 293. Walter Feldman. [From Rumi to the Whirling Dervishes · Music, Poetry, and Mysticism in the Ottoman Empire](https://www.jstor.org/stable/10.3366/j.ctv2dd4798).
+294. Mark Soileau. [Experiencing Becoming: The Initiation Process into Bektashi Tradition](https://www.mdpi.com/2077-1444/10/5/311).
+295. Hasan Fatih Öyük. [Revisiting the 1826 Bektaşi Purge: Political-Economy of Confiscating Endowment Lands](https://dergipark.org.tr/en/pub/kadim/article/1259593).
+296. Jo-Ann Gross y Asom Urunbaev. [The Letters of Khwajah ‘Ubayd Allah Ahrar and His Associates](https://cipgs.princeton.edu/pubs/letters-khwajah-ubayd-allah-ahrar-and-his-associates).
+297. Brett Wilson. [Binding with a Perfect Sufi Master: Naqshbandī Defenses of rābiṭa](https://research.ceu.edu/en/publications/binding-with-a-perfect-sufi-master-naqshband%C4%AB-defenses-of-r%C4%81bia-f/).

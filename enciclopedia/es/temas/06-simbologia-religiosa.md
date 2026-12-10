@@ -1,8 +1,13 @@
 ---
 estado: borrador
 fase: E01
-palabras: 4923
+palabras: 4979
 fuentes:
+  - "https://rees.sas.upenn.edu/about/spotlight/bahouddin-naqshband-memorial-uzbekistan"
+  - "https://www.iranicaonline.org/articles/baha-al-din-naqsband-kaja-mohammad-b/"
+  - "https://islamansiklopedisi.org.tr/naksibendiyye"
+  - "https://www.bada.org/object/jade-bektashi-sufi-pendant-teslimi-tasi"
+  - "https://fada.birzeit.edu/handle/20.500.11889/6250"
   - "https://commons.wikimedia.org/wiki/File:Sema_ceremony_many.jpg"
   - "https://ich.unesco.org/en/RL/manas-00100"
   - "https://www.metmuseum.org/art/collection/search/752280"
@@ -717,6 +722,10 @@ La ficha de [[abangan|Abangan]] documenta el cono de arroz tumpeng, las ofrendas
 
 La [[chishti|Orden chishtí]] documenta paños de santuario y umbrales de peregrinación. La [[shadhili|Shadhiliyya]] examina el uso de imágenes en copias norteafricanas de Dalail al-khayrat. La [[mevlevi|Orden mevleví]] explica el gorro, la prenda blanca y el manto en el contexto de la ceremonia. [226, 227, 228, 229, 230]
 
+## Objetos de filiación y simbología del recuerdo
+
+En el [[bektashi|bektashismo]], el colgante llamado teslim taşı figura en descripciones del atuendo y en catálogos de piezas. En la [[naqshbandi|Naqshbandiyya]], una interpretación devocional del nombre Naqshband lo relaciona con imprimir el recuerdo de Dios en el corazón. Las genealogías, las inscripciones de los santuarios y los diseños institucionales ofrecen testimonios con ámbitos de uso distintos. [231, 232, 233, 234, 235]
+
 ## Fuentes
 
 - The Metropolitan Museum of Art. [The Art of South and Southeast Asia: A Resource for Educators](https://resources.metmuseum.org/resources/metpublications/pdf/The_Art_of_South_and_Southeast_Asia_A_Resource_for_Educators.pdf). Apartados de iconografía budista.
@@ -962,3 +971,8 @@ La [[chishti|Orden chishtí]] documenta paños de santuario y umbrales de peregr
 228. Metropolitan Museum of Art. [Dalail al-Khayrat Prayer Book, manuscrito copiado por Muhammad al-Riyahi](https://www.metmuseum.org/art/collection/search/752280).
 229. UNESCO. [Mevlevi Sema Ceremony](https://ich.unesco.org/en/RL/manas-00100).
 230. Baltazar Faunbäck. [Sema Ceremony Many, ficha de la fotografía](https://commons.wikimedia.org/wiki/File:Sema_ceremony_many.jpg).
+231. John Kingsley Birge. [The Bektashi Order of Dervishes](https://fada.birzeit.edu/handle/20.500.11889/6250).
+232. British Antique Dealers’ Association. [Colgante bektashí de jade, ficha de objeto](https://www.bada.org/object/jade-bektashi-sufi-pendant-teslimi-tasi).
+233. Hamid Algar. [Nakşibendiyye](https://islamansiklopedisi.org.tr/naksibendiyye).
+234. Hamid Algar. [Bahāʾ-al-Dīn Naqšband](https://www.iranicaonline.org/articles/baha-al-din-naqsband-kaja-mohammad-b/).
+235. University of Pennsylvania, Russian and East European Studies. [Bahouddin Naqshband Memorial, Uzbekistan](https://rees.sas.upenn.edu/about/spotlight/bahouddin-naqshband-memorial-uzbekistan).

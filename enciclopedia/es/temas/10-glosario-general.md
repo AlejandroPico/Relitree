@@ -1,8 +1,12 @@
 ---
 estado: borrador
 fase: E01
-palabras: 5168
+palabras: 5208
 fuentes:
+  - "https://islamansiklopedisi.org.tr/hacegan--tarikat"
+  - "https://islamansiklopedisi.org.tr/naksibendiyye"
+  - "https://www.journals.uchicago.edu/doi/10.1086/665961"
+  - "https://www.mdpi.com/2077-1444/10/5/311"
   - "https://islamansiklopedisi.org.tr/seb-i-arus"
   - "https://gharibnawaz.minorityaffairs.gov.in/aboutdksa"
   - "https://ich.unesco.org/en/RL/manas-00100"
@@ -881,7 +885,7 @@ Naʿt designa la poesía de alabanza profética. ʿUrs puede designar el anivers
 
 ## ʿAmal, dhikr y silsila
 
-ʿAmal puede referirse a práctica transmisora, como en la [[maliki|Escuela malikí]], y en contextos tardíos a uso judicial. Dhikr es recuerdo de Dios en el [[sufismo|sufismo]]. Silsila designa una cadena de transmisión espiritual, como las que estudia la ficha de la [[qadiriyya|Qadiriyya]]. [243, 253, 254]
+ʿAmal puede referirse a práctica transmisora, como en la [[maliki|Escuela malikí]], y en contextos tardíos a uso judicial. Dhikr es recuerdo de Dios en el [[sufismo|sufismo]]. En la [[naqshbandi|Naqshbandiyya]] se documenta el dhikr khafi o silencioso. Silsila designa una cadena de transmisión espiritual, como las que estudia la ficha de la [[qadiriyya|Qadiriyya]]. [243, 253, 254, 266, 267]
 
 ## Abangan, santri y slametan
 
@@ -890,6 +894,10 @@ Abangan es una categoría histórica y social del islam javanés. Santri puede d
 ## Samá, qawwali, sema y wird
 
 Samá (samāʿ) designa la audición devocional en diversos ámbitos sufíes. El qawwali es un repertorio de canto surasiático documentado en la [[chishti|Orden chishtí]]. Sema es el nombre turco de la ceremonia de la [[mevlevi|Orden mevleví]] que reúne audición, poesía y giro. Wird designa una práctica regular de recitación, con repertorios documentados en la [[shadhili|Shadhiliyya]]. [257, 258, 259, 260, 261, 262, 263]
+
+## Tekke, meydan y sofra
+
+Tekke designa una casa de una orden sufí. En el [[bektashi|bektashismo]], meydan designa el espacio de la ceremonia y sofra la mesa compartida, que puede incluir servicio, recitación y conversación. [264, 265]
 
 ## Fuentes
 
@@ -1177,3 +1185,7 @@ Samá (samāʿ) designa la audición devocional en diversos ámbitos sufíes. El
 261. UNESCO. [Mevlevi Sema Ceremony](https://ich.unesco.org/en/RL/manas-00100).
 262. Dargah Committee, Dargah Khwaja Saheb. [Historia y descripción del santuario de Ajmer](https://gharibnawaz.minorityaffairs.gov.in/aboutdksa).
 263. TDV İslâm Ansiklopedisi. [Şeb-i Arûs](https://islamansiklopedisi.org.tr/seb-i-arus).
+264. Mark Soileau. [Experiencing Becoming: The Initiation Process into Bektashi Tradition](https://www.mdpi.com/2077-1444/10/5/311).
+265. Mark Soileau. [Spreading the Sofra: Sharing and Partaking in the Bektashi Ritual Meal](https://www.journals.uchicago.edu/doi/10.1086/665961).
+266. Hamid Algar. [Nakşibendiyye](https://islamansiklopedisi.org.tr/naksibendiyye).
+267. TDV İslâm Ansiklopedisi. [Hâcegân](https://islamansiklopedisi.org.tr/hacegan--tarikat).

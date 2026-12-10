@@ -1,5 +1,9 @@
 # Relitree
 
+**Versión 1.8.34**
+
+La entrega 31.1 publica [Bektashismo](enciclopedia/es/religiones/bektashi.md) y [Naqshbandiyya](enciclopedia/es/religiones/naqshbandi.md), con diez figuras por ficha y seis temas comparativos revisados.
+
 **Versión 1.8.33**
 
 La entrega 30.5 completa E30 con [Orden chishtí](enciclopedia/es/religiones/chishti.md), [Shadhiliyya](enciclopedia/es/religiones/shadhili.md) y [Orden mevleví](enciclopedia/es/religiones/mevlevi.md). Incluye diez figuras por ficha y actualiza los seis temas comparativos de E01.

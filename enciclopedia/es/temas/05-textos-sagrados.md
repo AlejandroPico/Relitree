@@ -1,8 +1,13 @@
 ---
 estado: borrador
 fase: E01
-palabras: 5388
+palabras: 5437
 fuentes:
+  - "https://sites.dlib.nyu.edu/viewer/books/princeton_aco001224/1"
+  - "https://cipgs.princeton.edu/pubs/letters-khwajah-ubayd-allah-ahrar-and-his-associates"
+  - "https://fonsvitae.com/product/revealed-grace-the-juristic-sufism-of-ahmad-sirhindi-1564-1624/"
+  - "https://www.islam-anatolia.ac.uk/data/documents/TK_Manisa_3536"
+  - "https://islamansiklopedisi.org.tr/haci-bektas-vilayetnamesi"
   - "https://searcharchives.bl.uk/catalog/033-004251119"
   - "https://sites.rutgers.edu/jawid-mojaddedi/publications/"
   - "https://searcharchives.bl.uk/catalog/032-003907976"
@@ -780,6 +785,10 @@ La ficha de [[abangan|Abangan]] compara la recitación coránica y las plegarias
 
 En la [[chishti|Orden chishtí]], Amir Hasan Sijzi recogió conversaciones de Nizamuddin. Los Hikam de Ibn Ata Allah y la plegaria del mar de la [[shadhili|Shadhiliyya]] circulan en manuscritos, traducciones y comentarios. La [[mevlevi|Orden mevleví]] transmitió el Masnavi persa en lecturas comentadas y repertorios musicales. [253, 254, 255, 256, 257]
 
+## Discursos, vidas de maestros y correspondencia sufí
+
+El [[bektashi|bektashismo]] transmite los Makâlât, que exponen las cuatro puertas, y el Vilâyetnâme, que reúne relatos de santidad. En la [[naqshbandi|Naqshbandiyya]], las cartas de Ahrar y de Ahmad Sirhindi permiten estudiar usos distintos de la correspondencia. Las biografías de los Rashahat circularon en manuscritos persas y en traducción árabe. [258, 259, 260, 261, 262]
+
 ## Fuentes
 
 - UNESCO. [Tradition of Vedic chanting](https://ich.unesco.org/en/RL/vedic-chanting-00062).
@@ -1053,3 +1062,8 @@ En la [[chishti|Orden chishtí]], Amir Hasan Sijzi recogió conversaciones de Ni
 255. British Library. [Hizb al-bahr, Add MS 9495/1](https://searcharchives.bl.uk/catalog/032-003907976).
 256. Jawid Mojaddedi · Rutgers University. [Traducción del Masnavi en Oxford World’s Classics](https://sites.rutgers.edu/jawid-mojaddedi/publications/).
 257. British Library. [Or 16620, comentario otomano a los dieciocho primeros pareados del Masnavi](https://searcharchives.bl.uk/catalog/033-004251119).
+258. Ahmet Yaşar Ocak. [Hacı Bektaş Vilâyetnâmesi](https://islamansiklopedisi.org.tr/haci-bektas-vilayetnamesi).
+259. The Islamisation of Anatolia. [Maḳālāt, manuscrito de Manisa 3536 (1423)](https://www.islam-anatolia.ac.uk/data/documents/TK_Manisa_3536).
+260. Arthur F. Buehler. [Revealed Grace: The Juristic Sufism of Ahmad Sirhindi](https://fonsvitae.com/product/revealed-grace-the-juristic-sufism-of-ahmad-sirhindi-1564-1624/).
+261. Jo-Ann Gross y Asom Urunbaev. [The Letters of Khwajah ‘Ubayd Allah Ahrar and His Associates](https://cipgs.princeton.edu/pubs/letters-khwajah-ubayd-allah-ahrar-and-his-associates).
+262. Princeton University Library y Arabic Collections Online. [Tarjamat Rashahat Ayn al-Hayah, traducción árabe](https://sites.dlib.nyu.edu/viewer/books/princeton_aco001224/1).

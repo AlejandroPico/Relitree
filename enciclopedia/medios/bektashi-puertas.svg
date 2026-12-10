@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="420" viewBox="0 0 880 420" role="img" aria-labelledby="title description">
+<title id="title">Cuatro puertas y cuarenta estaciones</title>
+<desc id="description">Primera. Şeriat. Conducta y obligaciones religiosas. Segunda. Tarikat. Ingreso y formación en una vía. Tercera. Marifet. Conocimiento espiritual. Cuarta. Hakikat. Verdad o realidad última.</desc>
+<rect width="880" height="420" fill="#121d28"/>
+<g font-family="system-ui, sans-serif">
+<text x="42" y="58" font-size="29" font-weight="650" fill="#f3f5f7">Cuatro puertas y cuarenta estaciones</text>
+<path d="M43 85H837 M218 105V373" fill="none" stroke="#40586a" stroke-width="2"/>
+<circle cx="218" cy="124" r="5" fill="#84dcca"/>
+<text x="43" y="131" font-size="20" font-weight="650" fill="#84dcca">Primera</text>
+<text x="246" y="131" font-size="21" font-weight="650" fill="#f3f5f7">Şeriat</text>
+<text x="246" y="156" font-size="17" fill="#cfdae2">Conducta y obligaciones religiosas.</text>
+<circle cx="218" cy="196" r="5" fill="#84dcca"/>
+<text x="43" y="203" font-size="20" font-weight="650" fill="#84dcca">Segunda</text>
+<text x="246" y="203" font-size="21" font-weight="650" fill="#f3f5f7">Tarikat</text>
+<text x="246" y="228" font-size="17" fill="#cfdae2">Ingreso y formación en una vía.</text>
+<circle cx="218" cy="268" r="5" fill="#84dcca"/>
+<text x="43" y="275" font-size="20" font-weight="650" fill="#84dcca">Tercera</text>
+<text x="246" y="275" font-size="21" font-weight="650" fill="#f3f5f7">Marifet</text>
+<text x="246" y="300" font-size="17" fill="#cfdae2">Conocimiento espiritual.</text>
+<circle cx="218" cy="340" r="5" fill="#84dcca"/>
+<text x="43" y="347" font-size="20" font-weight="650" fill="#84dcca">Cuarta</text>
+<text x="246" y="347" font-size="21" font-weight="650" fill="#f3f5f7">Hakikat</text>
+<text x="246" y="372" font-size="17" fill="#cfdae2">Verdad o realidad última.</text>
+</g>
+</svg>

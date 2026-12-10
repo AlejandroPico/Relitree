@@ -4,6 +4,8 @@ El registro de entregas recoge el trabajo incorporado. Las fases pendientes deta
 
 ## Registro de entregas
 
+- [x] Relitree 1.8.34. Entrega 31.1 con [Bektashismo](enciclopedia/es/religiones/bektashi.md) y [Naqshbandiyya](enciclopedia/es/religiones/naqshbandi.md). Revisados textos, simbología, calendario, mapa, historiografía y glosario de E01.
+
 - [x] Relitree 1.8.33. E30 completa con [Orden chishtí](enciclopedia/es/religiones/chishti.md), [Shadhiliyya](enciclopedia/es/religiones/shadhili.md) y [Orden mevleví](enciclopedia/es/religiones/mevlevi.md). Revisados textos, simbología, calendario, mapa, historiografía y glosario de E01.
 
 - [x] Relitree 1.8.32. Ampliada la ficha de [Abangan](enciclopedia/es/religiones/abangan.md) como adelanto de E31. Revisados textos, simbología, calendario, mapa, historiografía y glosario de E01.

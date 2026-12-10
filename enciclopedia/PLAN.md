@@ -576,8 +576,10 @@ Las primeras entregas cubren los movimientos judíos modernos. Los Saduceos se s
 
 ## Fase E31 · Islam · tradiciones (2/4)
 
-- Bektashismo (`bektashi`)
-- Naqshbandiyya (`naqshbandi`)
+**Entrega 31.1.** Bektashismo y Naqshbandiyya. Relitree 1.8.34. La fase continúa con Tijaniyya y Sanusiyya.
+
+- [x] [Bektashismo](es/religiones/bektashi.md). 10.193 palabras de cuerpo y diez figuras documentadas.
+- [x] [Naqshbandiyya](es/religiones/naqshbandi.md). 10.081 palabras de cuerpo y diez figuras documentadas.
 - Tijaniyya (`tijaniyya`)
 - Sanusiyya (`sanusiyya`)
 - Muridiyya (`muridiyya`)

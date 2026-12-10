@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="420" viewBox="0 0 880 420" role="img" aria-labelledby="title description">
+<title id="title">Atención y recuerdo en las máximas</title>
+<desc id="description">Respiración. Hush dar dam. Atención durante la respiración. Compañía. Khalwat dar anjuman. Recogimiento en medio de la reunión. Tiempo. Wuquf-i zamani. Atención al tiempo y a su empleo. Corazón. Wuquf-i qalbi. Atención interior durante el recuerdo.</desc>
+<rect width="880" height="420" fill="#121d28"/>
+<g font-family="system-ui, sans-serif">
+<text x="42" y="58" font-size="29" font-weight="650" fill="#f3f5f7">Atención y recuerdo en las máximas</text>
+<path d="M43 85H837 M218 105V373" fill="none" stroke="#40586a" stroke-width="2"/>
+<circle cx="218" cy="124" r="5" fill="#84dcca"/>
+<text x="43" y="131" font-size="20" font-weight="650" fill="#84dcca">Respiración</text>
+<text x="246" y="131" font-size="21" font-weight="650" fill="#f3f5f7">Hush dar dam</text>
+<text x="246" y="156" font-size="17" fill="#cfdae2">Atención durante la respiración.</text>
+<circle cx="218" cy="196" r="5" fill="#84dcca"/>
+<text x="43" y="203" font-size="20" font-weight="650" fill="#84dcca">Compañía</text>
+<text x="246" y="203" font-size="21" font-weight="650" fill="#f3f5f7">Khalwat dar anjuman</text>
+<text x="246" y="228" font-size="17" fill="#cfdae2">Recogimiento en medio de la reunión.</text>
+<circle cx="218" cy="268" r="5" fill="#84dcca"/>
+<text x="43" y="275" font-size="20" font-weight="650" fill="#84dcca">Tiempo</text>
+<text x="246" y="275" font-size="21" font-weight="650" fill="#f3f5f7">Wuquf-i zamani</text>
+<text x="246" y="300" font-size="17" fill="#cfdae2">Atención al tiempo y a su empleo.</text>
+<circle cx="218" cy="340" r="5" fill="#84dcca"/>
+<text x="43" y="347" font-size="20" font-weight="650" fill="#84dcca">Corazón</text>
+<text x="246" y="347" font-size="21" font-weight="650" fill="#f3f5f7">Wuquf-i qalbi</text>
+<text x="246" y="372" font-size="17" fill="#cfdae2">Atención interior durante el recuerdo.</text>
+</g>
+</svg>
