@@ -1,8 +1,12 @@
 ---
 estado: borrador
 fase: E01
-palabras: 5112
+palabras: 5161
 fuentes:
+  - "https://www.subud.org/wp-content/uploads/2021/10/Subud-symbol-and-name-Guidelines-on-using.pdf"
+  - "https://commons.wikimedia.org/wiki/File:Pertunjukan_Wayang_Kulit.jpg"
+  - "https://commons.wikimedia.org/wiki/File:Menara_Kudus.JPG"
+  - "https://www.archnet.org/sites/4008"
   - "https://www.archnet.org/sites/1730?media_content_id=5650"
   - "https://press.princeton.edu/books/hardcover/9780691635521/the-transmission-of-knowledge-in-medieval-cairo"
   - "https://commons.wikimedia.org/wiki/File:Medina_el_Ba%E1%B8%B3%C3%AE%CA%BB_(heiliger_Friedhof)._Mitte-_el_Ummah%C3%A2t._LCCN2014648774.jpg"
@@ -752,6 +756,10 @@ El mausoleo de El Cairo identifica un lugar de memoria de la [[shafii|Escuela sh
 
 At-Turaif conserva la arquitectura de la capital vinculada al origen del [[wahabismo|Wahabismo]]. Las fotografías históricas de al-Baqi documentan monumentos funerarios anteriores a las demoliciones del siglo XX. Al-Azhar y al-Qarawiyyin sitúan dos centros de enseñanza en los que circularon obras del [[ashari|Asharismo]]. [245, 246, 247, 248, 249]
 
+## Minaretes, figuras de teatro y signos asociativos
+
+El minarete de Kudus sitúa un conjunto de culto del [[islam-nusantara|Islam del archipiélago malayo]]. El gunungan del wayang aporta un motivo teatral vinculado a las historias javanesas que se estudian en [[kejawen|Kejawèn]]. La organización internacional de [[subud|Subud]] documenta el diseño y el uso de su emblema de círculos concéntricos. [222, 250, 251, 252, 253]
+
 ## Fuentes
 
 - The Metropolitan Museum of Art. [The Art of South and Southeast Asia: A Resource for Educators](https://resources.metmuseum.org/resources/metpublications/pdf/The_Art_of_South_and_Southeast_Asia_A_Resource_for_Educators.pdf). Apartados de iconografía budista.
@@ -1016,3 +1024,7 @@ At-Turaif conserva la arquitectura de la capital vinculada al origen del [[wahab
 247. Bernhard Moritz, Wikimedia Commons y Library of Congress. [Cementerio de al-Baqi, imagen publicada en 1916](https://commons.wikimedia.org/wiki/File:Medina_el_Ba%E1%B8%B3%C3%AE%CA%BB_(heiliger_Friedhof)._Mitte-_el_Ummah%C3%A2t._LCCN2014648774.jpg).
 248. Jonathan Berkey. [The Transmission of Knowledge in Medieval Cairo](https://press.princeton.edu/books/hardcover/9780691635521/the-transmission-of-knowledge-in-medieval-cairo).
 249. Archnet. [Jami‘ al-Qarawiyyin, Fez](https://www.archnet.org/sites/1730?media_content_id=5650).
+250. Archnet. [Kudus Menara](https://www.archnet.org/sites/4008).
+251. Ihsan Ariswanto, Wikimedia Commons. [Minarete de Kudus](https://commons.wikimedia.org/wiki/File:Menara_Kudus.JPG).
+252. FaizAttariqi, Wikimedia Commons. [Pertunjukan Wayang Kulit](https://commons.wikimedia.org/wiki/File:Pertunjukan_Wayang_Kulit.jpg).
+253. World Subud Association. [Guidelines on the Use and Design of the Subud Symbol](https://www.subud.org/wp-content/uploads/2021/10/Subud-symbol-and-name-Guidelines-on-using.pdf).

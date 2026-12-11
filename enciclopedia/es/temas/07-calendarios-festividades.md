@@ -1,8 +1,10 @@
 ---
 estado: borrador
 fase: E01
-palabras: 5028
+palabras: 5079
 fuentes:
+  - "https://www.subud.org/wp-content/uploads/2025/07/WSA-ANNUAL-REPORT-2024.pdf"
+  - "https://muhammadiyah.or.id/2023/04/menilai-imkan-rukat-mabims-dan-wujudul-hilal-muhammadiyah-secara-adil/"
   - "https://press.princeton.edu/books/hardcover/9780691635521/the-transmission-of-knowledge-in-medieval-cairo"
   - "https://academic.oup.com/edited-volume/34345"
   - "https://carnegieendowment.org/files/202106-IslamicInstitutions-final-updated.pdf#page=14"
@@ -752,6 +754,10 @@ Los capítulos de ayuno de la [[shafii|Escuela shafií]] y de la [[hanbali|Escue
 
 En Arabia Saudí, el hach conserva sus fechas en el calendario islámico lunar. La crítica del [[wahabismo|Wahabismo]] al mawlid pertenece a los debates sobre el estatuto de esa conmemoración, y el Día de la Fundación es una celebración civil que emplea una fecha fija del calendario gregoriano. Para relacionar una respuesta sobre el mawlid con un autor del [[ashari|Asharismo]], se puede consultar su obra jurídica o la fuente que lo cita. [242, 243, 244, 245, 246]
 
+## Cómputos lunares y calendarios javaneses
+
+El [[islam-nusantara|Islam del archipiélago malayo]] documenta criterios de cálculo y observación para fijar meses islámicos. La ficha de [[kejawen|Kejawèn]] explica la coexistencia de meses lunares y ciclos javaneses de días en el calendario de palacio. El congreso de [[subud|Subud]] de julio de 2024 es una convocatoria asociativa fechada, con programa propio. [222, 224, 247, 248]
+
 ## Fuentes
 
 - U.S. Naval Observatory. [Introduction to Calendars](https://aa.usno.navy.mil/faq/calendars).
@@ -1012,3 +1018,5 @@ En Arabia Saudí, el hach conserva sus fechas en el calendario islámico lunar. 
 244. Yasmine Farouk y Nathan J. Brown. [Saudi Arabia’s Religious Reforms Are Touching Nothing but Changing Everything](https://carnegieendowment.org/files/202106-IslamicInstitutions-final-updated.pdf#page=14).
 245. Sabine Schmidtke, ed.. [The Oxford Handbook of Islamic Theology](https://academic.oup.com/edited-volume/34345).
 246. Jonathan Berkey. [The Transmission of Knowledge in Medieval Cairo](https://press.princeton.edu/books/hardcover/9780691635521/the-transmission-of-knowledge-in-medieval-cairo).
+247. Muhammadiyah. [Menilai Imkan Rukat MABIMS dan Wujudul Hilal Muhammadiyah Secara Adil](https://muhammadiyah.or.id/2023/04/menilai-imkan-rukat-mabims-dan-wujudul-hilal-muhammadiyah-secara-adil/).
+248. World Subud Association. [WSA Annual Report 2024](https://www.subud.org/wp-content/uploads/2025/07/WSA-ANNUAL-REPORT-2024.pdf).

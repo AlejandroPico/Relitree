@@ -582,7 +582,9 @@ Las primeras entregas cubren los movimientos judíos modernos. Los Saduceos se s
 
 **Entrega 31.3.** Escuela shafií y Escuela hanbalí. Relitree 1.8.36.
 
-**Entrega 31.4.** Wahabismo y Asharismo. Relitree 1.8.37. La fase continúa con Islam del archipiélago malayo y Kejawèn.
+**Entrega 31.4.** Wahabismo y Asharismo. Relitree 1.8.37.
+
+**Entrega 31.5.** Islam del archipiélago malayo, Kejawèn y Subud. Relitree 1.8.38. Cierra la fase E31. La fase E32 comienza con Din-i Ilahi y Salafismo.
 
 - [x] [Bektashismo](es/religiones/bektashi.md). 10.193 palabras de cuerpo y diez figuras documentadas.
 - [x] [Naqshbandiyya](es/religiones/naqshbandi.md). 10.081 palabras de cuerpo y diez figuras documentadas.
@@ -593,10 +595,10 @@ Las primeras entregas cubren los movimientos judíos modernos. Los Saduceos se s
 - [x] [Escuela hanbalí](es/religiones/hanbali.md). 10.119 palabras de cuerpo y diez figuras documentadas.
 - [x] [Wahabismo](es/religiones/wahabismo.md). 10.056 palabras de cuerpo y diez figuras documentadas.
 - [x] [Asharismo](es/religiones/ashari.md). 10.077 palabras de cuerpo y diez figuras documentadas.
-- Islam del archipiélago malayo (`islam-nusantara`)
-- Kejawèn (`kejawen`)
+- [x] [Islam del archipiélago malayo](es/religiones/islam-nusantara.md). 10.111 palabras de cuerpo y diez figuras documentadas.
+- [x] [Kejawèn](es/religiones/kejawen.md). 10.100 palabras de cuerpo y diez figuras documentadas.
 - [x] [Abangan](es/religiones/abangan.md). Ficha adelantada de E31 en Relitree 1.8.32. 10.048 palabras de cuerpo y diez figuras documentadas.
-- Subud (`subud`)
+- [x] [Subud](es/religiones/subud.md). 10.067 palabras de cuerpo y diez figuras documentadas.
 
 ## Fase E32 · Islam · tradiciones (3/4)
 

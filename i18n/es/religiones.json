@@ -691,8 +691,12 @@
  },
  "islam-nusantara": {
   "nombre": "Islam del archipiélago malayo",
-  "alias": [],
-  "resumen": "Islam difundido por mercaderes y maestros sufíes en Sumatra, Java y Malasia."
+  "alias": [
+   "Islam Nusantara",
+   "Islam malayo-indonesio",
+   "Islam del Sudeste Asiático insular"
+  ],
+  "resumen": "Tradiciones islámicas de Sumatra, Java, la península malaya y otras regiones marítimas del Sudeste Asiático. Islam Nusantara designa también un programa promovido por Nahdlatul Ulama desde 2015."
  },
  "ismailismo": {
   "nombre": "Ismailismo",
@@ -766,8 +770,12 @@
  },
  "kejawen": {
   "nombre": "Kejawèn",
-  "alias": [],
-  "resumen": "Espiritualidad javanesa que entrelaza animismo, hinduismo-budismo e islam."
+  "alias": [
+   "Kejawen",
+   "Kejawén",
+   "Espiritualidad javanesa"
+  ],
+  "resumen": "Conjunto de espiritualidades y prácticas de interioridad de Java, documentadas en tradiciones cortesanas, textos, ceremonias, hogares y asociaciones modernas."
  },
  "kemetismo": {
   "nombre": "Kemetismo",
@@ -2571,8 +2579,12 @@
  },
  "subud": {
   "nombre": "Subud",
-  "alias": [],
-  "resumen": "Movimiento espiritual indonesio basado en el ejercicio latihan."
+  "alias": [
+   "Susila Budhi Dharma",
+   "Susila Budi Darma",
+   "PPK Subud"
+  ],
+  "resumen": "Movimiento espiritual fundado en Java en el siglo XX alrededor de Muhammad Subuh y el ejercicio llamado latihan kejiwaan. Sus asociaciones se extendieron internacionalmente desde 1957."
  },
  "dhammakaya": {
   "nombre": "Dhammakaya",

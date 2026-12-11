@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="420" viewBox="0 0 880 420" role="img" aria-labelledby="title description">
+<title id="title">Testimonios de primera implantación</title>
+<desc id="description">1082. Leran, Java. Epitafio de Fatimah binti Maimun. 1297. Samudra-Pasai. Fecha de muerte inscrita de Malik al-Salih. 1303. Terengganu. Fecha usual de la inscripción normativa en jawi. Siglo XIV. Pasai en un relato de viaje. Ibn Battuta describe una corte musulmana.</desc>
+<rect width="880" height="420" fill="#121d28"/>
+<g font-family="system-ui, sans-serif">
+<text x="42" y="58" font-size="29" font-weight="650" fill="#f3f5f7">Testimonios de primera implantación</text>
+<path d="M43 85H837 M218 105V373" fill="none" stroke="#40586a" stroke-width="2"/>
+<circle cx="218" cy="124" r="5" fill="#84dcca"/>
+<text x="43" y="131" font-size="20" font-weight="650" fill="#84dcca">1082</text>
+<text x="246" y="131" font-size="21" font-weight="650" fill="#f3f5f7">Leran, Java</text>
+<text x="246" y="156" font-size="17" fill="#cfdae2">Epitafio de Fatimah binti Maimun.</text>
+<circle cx="218" cy="196" r="5" fill="#84dcca"/>
+<text x="43" y="203" font-size="20" font-weight="650" fill="#84dcca">1297</text>
+<text x="246" y="203" font-size="21" font-weight="650" fill="#f3f5f7">Samudra-Pasai</text>
+<text x="246" y="228" font-size="17" fill="#cfdae2">Fecha de muerte inscrita de Malik al-Salih.</text>
+<circle cx="218" cy="268" r="5" fill="#84dcca"/>
+<text x="43" y="275" font-size="20" font-weight="650" fill="#84dcca">1303</text>
+<text x="246" y="275" font-size="21" font-weight="650" fill="#f3f5f7">Terengganu</text>
+<text x="246" y="300" font-size="17" fill="#cfdae2">Fecha usual de la inscripción normativa en jawi.</text>
+<circle cx="218" cy="340" r="5" fill="#84dcca"/>
+<text x="43" y="347" font-size="20" font-weight="650" fill="#84dcca">Siglo XIV</text>
+<text x="246" y="347" font-size="21" font-weight="650" fill="#f3f5f7">Pasai en un relato de viaje</text>
+<text x="246" y="372" font-size="17" fill="#cfdae2">Ibn Battuta describe una corte musulmana.</text>
+</g>
+</svg>

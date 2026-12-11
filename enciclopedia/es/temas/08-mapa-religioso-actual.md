@@ -1,8 +1,14 @@
 ---
 estado: borrador
 fase: E01
-palabras: 5170
+palabras: 5217
 fuentes:
+  - "https://subud.org/areas-and-zones"
+  - "https://www.subud.org/wp-content/uploads/2025/07/WSA-ANNUAL-REPORT-2024.pdf"
+  - "https://en.mkri.id/download/decision/pdf_Decision_97PUU-XIV2016.pdf"
+  - "https://acadstaff.ugm.ac.id/karya_files/pasang-surut-rekognisi-agama-leluhur-dalam-politik-agama-di-indonesia-ac3dbb9f4c0ac4180f84ac95d00f8a57"
+  - "https://jdih.dpr.go.id/setjen/detail-dokumen/tipe/uu/id/1752"
+  - "https://research-portal.uu.nl/en/publications/kitab-kuning-pesantren-dan-tarekat-tradisi-tradisi-islam-di-indon/"
   - "https://jice.um.edu.my/index.php/afkar/article/view/41132"
   - "https://nelc.fas.harvard.edu/sites/g/files/omnuum4571/files/nelcnew/files/beyond_timbuktu_2016_-_ousmane_kane_-_ch_3_-_rise_of_clerical_lineages_in_sahara.pdf"
   - "https://islamansiklopedisi.org.tr/senusi-muhammed-b-yusuf"
@@ -757,6 +763,8 @@ La ruta [[maliki|malikí]] enlaza el Magreb y el occidente africano a través de
 
 La ficha de [[abangan|Abangan]] sitúa una categoría histórica de Java y explica qué se puede extraer de un registro administrativo, una encuesta de identidad o una observación ritual. El caso indonesio de kepercayaan ilustra cambios en el reconocimiento civil de corrientes de creencia. [239, 240, 241, 242]
 
+Parte de la enseñanza del [[islam-nusantara|Islam del archipiélago malayo]] se documenta mediante redes de escuelas. Para el [[kejawen|Kejawèn]], la identidad cultural y el registro cívico de creencias aportan datos distintos. Las áreas de [[subud|Subud]] sitúan asociaciones nacionales, y los congresos recogen la participación en un encuentro concreto. [268, 269, 270, 271, 272, 273]
+
 ## Santuarios, casas y redes de transmisión sufí
 
 La [[chishti|Orden chishtí]] tiene santuarios históricos en India y Pakistán y redes de transmisión en Sudáfrica. La [[shadhili|Shadhiliyya]] documenta ramas con itinerarios propios entre Egipto, el Magreb y el Índico. Los museos y programas de la [[mevlevi|Orden mevleví]] permiten situar casas históricas y actos contemporáneos. La afluencia a los santuarios y actuaciones se mide para un lugar y una fecha. [243, 244, 245, 246, 247]
@@ -1062,3 +1070,9 @@ La Universidad Islámica de Medina documenta una vía de circulación internacio
 265. TDV İslâm Ansiklopedisi. [Senûsî, Muhammed b. Yûsuf](https://islamansiklopedisi.org.tr/senusi-muhammed-b-yusuf).
 266. Ousmane Oumar Kane. [Beyond Timbuktu: The Rise of Clerical Lineages in the Sahara](https://nelc.fas.harvard.edu/sites/g/files/omnuum4571/files/nelcnew/files/beyond_timbuktu_2016_-_ousmane_kane_-_ch_3_-_rise_of_clerical_lineages_in_sahara.pdf).
 267. Jajat Burhanudin. [The Popularizing of Sunni Doctrine in Southeast Asia: Sifat Dua Puluh in Malay Kitab Jawi in the 19th Century](https://jice.um.edu.my/index.php/afkar/article/view/41132).
+268. Martin van Bruinessen. [Kitab kuning, pesantren dan tarekat: Tradisi-tradisi Islam di Indonesia](https://research-portal.uu.nl/en/publications/kitab-kuning-pesantren-dan-tarekat-tradisi-tradisi-islam-di-indon/).
+269. Cámara de Representantes de Indonesia. [Ley 18 de 2019 sobre los pesantren](https://jdih.dpr.go.id/setjen/detail-dokumen/tipe/uu/id/1752).
+270. Samsul Maarif. [Pasang Surut Rekognisi Agama Leluhur dalam Politik Agama di Indonesia](https://acadstaff.ugm.ac.id/karya_files/pasang-surut-rekognisi-agama-leluhur-dalam-politik-agama-di-indonesia-ac3dbb9f4c0ac4180f84ac95d00f8a57).
+271. Tribunal Constitucional de Indonesia. [Sentencia 97/PUU-XIV/2016](https://en.mkri.id/download/decision/pdf_Decision_97PUU-XIV2016.pdf).
+272. World Subud Association. [WSA Annual Report 2024](https://www.subud.org/wp-content/uploads/2025/07/WSA-ANNUAL-REPORT-2024.pdf).
+273. World Subud Association. [Areas & Zones](https://subud.org/areas-and-zones).

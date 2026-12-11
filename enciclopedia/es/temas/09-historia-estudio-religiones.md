@@ -1,8 +1,11 @@
 ---
 estado: borrador
 fase: E01
-palabras: 5215
+palabras: 5266
 fuentes:
+  - "https://www.lunduniversity.lu.se/publication/a4217088-424a-418d-9cea-36c82646f1b5"
+  - "https://experts.azregents.edu/en/publications/islam-in-java-normative-piety-and-mysticism-in-the-sultanate-of-y/"
+  - "https://history.princeton.edu/about/publications/makings-indonesian-islam-orientalism-and-narration-sufi-past"
   - "https://academic.oup.com/book/27461"
   - "https://academic.oup.com/edited-volume/34345/chapter-abstract/291397592"
   - "https://press.princeton.edu/books/hardcover/9780691241593/wahhabism"
@@ -730,6 +733,10 @@ El Shamsy reconstruye la circulación de los escritos y la autoridad intelectual
 
 Commins sigue los vínculos entre la misión y las instituciones saudíes. Bunzel reconstruye controversias doctrinales del [[wahabismo|Wahabismo]]. Thiele estudia la consolidación temprana del [[ashari|Asharismo]] y Griffel analiza la recepción de la filosofía en al-Ghazali. Los cuatro trabajos sitúan textos y actores en períodos específicos. [307, 308, 309, 310]
 
+## Estudiar la historia islámica y la interioridad javanesa
+
+Laffan estudia cómo se escribió la historia sufí del [[islam-nusantara|Islam del archipiélago malayo]]. Los estudios de Woodward y Beatty sitúan ritos y explicaciones del [[kejawen|Kejawèn]] en contextos de corte y de vecindad. Geels coteja la biografía del fundador de [[subud|Subud]], los relatos de sus participantes y repertorios javaneses de vida interior. [287, 311, 312, 313]
+
 ## Fuentes e instituciones de procedencia desigual
 
 Los papiros de Elefantina permiten estudiar una comunidad judía en el Egipto persa y comparar una petición administrativa con los relatos de reconstrucción de Jerusalén. El artículo del [[judaismo|Segundo Templo]] contextualiza ese archivo. En el [[cabanismo|cabañismo]], el viaje y los impresos de Loje se conocen mediante reconstrucciones que atribuyen fechas a actos distintos. [170, 196, 197, 198]
@@ -1173,3 +1180,6 @@ Qureshi analiza la interacción entre música, poesía y asistentes en el qawwal
 308. Cole M. Bunzel. [Wahhābism: The History of a Militant Islamic Movement](https://press.princeton.edu/books/hardcover/9780691241593/wahhabism).
 309. Jan Thiele. [Between Cordoba and Nīsābūr: The Emergence and Consolidation of Ash‘arism](https://academic.oup.com/edited-volume/34345/chapter-abstract/291397592).
 310. Frank Griffel. [Al-Ghazali's Philosophical Theology](https://academic.oup.com/book/27461).
+311. Michael Laffan. [The Makings of Indonesian Islam: Orientalism and the Narration of a Sufi Past](https://history.princeton.edu/about/publications/makings-indonesian-islam-orientalism-and-narration-sufi-past).
+312. Mark R. Woodward. [Islam in Java: Normative Piety and Mysticism in the Sultanate of Yogyakarta](https://experts.azregents.edu/en/publications/islam-in-java-normative-piety-and-mysticism-in-the-sultanate-of-y/).
+313. Antoon Geels. [Subud and the Javanese Mystical Tradition](https://www.lunduniversity.lu.se/publication/a4217088-424a-418d-9cea-36c82646f1b5).

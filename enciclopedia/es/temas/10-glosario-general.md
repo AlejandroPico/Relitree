@@ -1,8 +1,13 @@
 ---
 estado: borrador
 fase: E01
-palabras: 5380
+palabras: 5430
 fuentes:
+  - "https://www.lunduniversity.lu.se/publication/a4217088-424a-418d-9cea-36c82646f1b5"
+  - "https://subud.org/"
+  - "https://ecommons.cornell.edu/entities/publication/be54a4e7-6a9e-410b-af2e-241d46daee58"
+  - "https://bl.iro.bl.uk/entities/publication/22473e89-055c-4fbb-ac1a-d802766926b5"
+  - "https://research-portal.uu.nl/en/publications/kitab-kuning-pesantren-dan-tarekat-tradisi-tradisi-islam-di-indon/"
   - "https://onlinelibrary.wiley.com/doi/10.1111/muwo.12478"
   - "https://biblio.bangui.fatebedu.org/pmb/opac_css/index.php?id=22085&lvl=notice_display"
   - "https://islamansiklopedisi.org.tr/esariyye"
@@ -389,6 +394,10 @@ En la [[shafii|Escuela shafií]], qawl puede identificar una opinión atribuida 
 ## Tawhid, bid‘a, kasb y lectura teológica
 
 Tawhid designa la unicidad divina y bid‘a la innovación religiosa, dos términos que aparecen en los debates del [[wahabismo|Wahabismo]]. Kasb designa la adquisición del acto humano en el [[ashari|Asharismo]]. En la lectura de algunos atributos, tafwid alude a encomendar a Dios el conocimiento de aspectos de su sentido y ta’wil a ofrecer una interpretación argumentada. [278, 279, 280, 281, 282]
+
+## Pegon, rasa y latihan kejiwaan
+
+Pegon designa una adaptación de la escritura de base árabe, empleada entre otros usos para el javanés. Se relaciona con la transmisión de textos del [[islam-nusantara|Islam del archipiélago malayo]]. Rasa puede significar sensación o discernimiento en repertorios de [[kejawen|Kejawèn]]. Latihan kejiwaan es el nombre indonesio del ejercicio espiritual de [[subud|Subud]]. [283, 284, 285, 286, 287]
 
 ## Fuentes y población
 
@@ -1231,3 +1240,8 @@ Tekke designa una casa de una orden sufí. Se usa también el árabe zawiya, com
 280. TDV İslâm Ansiklopedisi. [Eş‘ariyye](https://islamansiklopedisi.org.tr/esariyye).
 281. Daniel Gimaret. [La doctrine d’al-Ashʿari](https://biblio.bangui.fatebedu.org/pmb/opac_css/index.php?id=22085&lvl=notice_display).
 282. The Muslim World. [An Occasionalist Reading of Al-Ashʿarī's Theory of Kasb in Kitāb al-Lumaʿ](https://onlinelibrary.wiley.com/doi/10.1111/muwo.12478).
+283. Martin van Bruinessen. [Kitab kuning, pesantren dan tarekat: Tradisi-tradisi Islam di Indonesia](https://research-portal.uu.nl/en/publications/kitab-kuning-pesantren-dan-tarekat-tradisi-tradisi-islam-di-indon/).
+284. Annabel Teh Gallop, British Library. [Digital access to Malay and Indonesian manuscripts](https://bl.iro.bl.uk/entities/publication/22473e89-055c-4fbb-ac1a-d802766926b5).
+285. Paul Stange. [The Logic of Rasa in Java](https://ecommons.cornell.edu/entities/publication/be54a4e7-6a9e-410b-af2e-241d46daee58).
+286. World Subud Association. [The World Subud Association](https://subud.org/).
+287. Antoon Geels. [Subud and the Javanese Mystical Tradition](https://www.lunduniversity.lu.se/publication/a4217088-424a-418d-9cea-36c82646f1b5).

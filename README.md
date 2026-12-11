@@ -1,5 +1,9 @@
 # Relitree
 
+**Versión 1.8.38**
+
+La entrega 31.5 cierra E31 con [Islam del archipiélago malayo](enciclopedia/es/religiones/islam-nusantara.md), [Kejawèn](enciclopedia/es/religiones/kejawen.md) y [Subud](enciclopedia/es/religiones/subud.md). Incluye diez figuras por ficha y seis temas comparativos revisados.
+
 **Versión 1.8.37**
 
 La entrega 31.4 publica [Wahabismo](enciclopedia/es/religiones/wahabismo.md) y [Asharismo](enciclopedia/es/religiones/ashari.md), con diez figuras por ficha y seis temas comparativos revisados.

@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="420" viewBox="0 0 880 420" role="img" aria-labelledby="title description">
+<title id="title">Escalas para la comparación histórica</title>
+<desc id="description">Lugar. Barrio o sitio de visita. Describe quién actúa en un marco concreto. Objeto. Figura o manuscrito. Datación, custodia, restauración y lectura. Red. Maestros y asociaciones. Permite seguir transmisión y decisiones de grupo. Estado. Archivos y normas. Registra procedimientos y su ámbito jurídico.</desc>
+<rect width="880" height="420" fill="#121d28"/>
+<g font-family="system-ui, sans-serif">
+<text x="42" y="58" font-size="29" font-weight="650" fill="#f3f5f7">Escalas para la comparación histórica</text>
+<path d="M43 85H837 M218 105V373" fill="none" stroke="#40586a" stroke-width="2"/>
+<circle cx="218" cy="124" r="5" fill="#84dcca"/>
+<text x="43" y="131" font-size="20" font-weight="650" fill="#84dcca">Lugar</text>
+<text x="246" y="131" font-size="21" font-weight="650" fill="#f3f5f7">Barrio o sitio de visita</text>
+<text x="246" y="156" font-size="17" fill="#cfdae2">Describe quién actúa en un marco concreto.</text>
+<circle cx="218" cy="196" r="5" fill="#84dcca"/>
+<text x="43" y="203" font-size="20" font-weight="650" fill="#84dcca">Objeto</text>
+<text x="246" y="203" font-size="21" font-weight="650" fill="#f3f5f7">Figura o manuscrito</text>
+<text x="246" y="228" font-size="17" fill="#cfdae2">Datación, custodia, restauración y lectura.</text>
+<circle cx="218" cy="268" r="5" fill="#84dcca"/>
+<text x="43" y="275" font-size="20" font-weight="650" fill="#84dcca">Red</text>
+<text x="246" y="275" font-size="21" font-weight="650" fill="#f3f5f7">Maestros y asociaciones</text>
+<text x="246" y="300" font-size="17" fill="#cfdae2">Permite seguir transmisión y decisiones de grupo.</text>
+<circle cx="218" cy="340" r="5" fill="#84dcca"/>
+<text x="43" y="347" font-size="20" font-weight="650" fill="#84dcca">Estado</text>
+<text x="246" y="347" font-size="21" font-weight="650" fill="#f3f5f7">Archivos y normas</text>
+<text x="246" y="372" font-size="17" fill="#cfdae2">Registra procedimientos y su ámbito jurídico.</text>
+</g>
+</svg>

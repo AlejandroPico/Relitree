@@ -1,8 +1,14 @@
 ---
 estado: borrador
 fase: E01
-palabras: 5565
+palabras: 5606
 fuentes:
+  - "https://msubuhfoundation.org/english-our-programs/subvenciones-a-la-wsa/english-history-of-international-archives/?lang=en"
+  - "https://www.subudbooks.com/"
+  - "https://searcharchives.bl.uk/?f%5Bcollection_area_ssi%5D%5B%5D=Oriental+Manuscripts&f%5Blanguage_ssim%5D%5B%5D=Javanese&f%5Blevel_ssi%5D%5B%5D=File"
+  - "https://pustakakuna.usd.ac.id/index.php?id=10&keywords=&p=show_detail"
+  - "https://bl.iro.bl.uk/entities/publication/22473e89-055c-4fbb-ac1a-d802766926b5"
+  - "https://research-portal.uu.nl/en/publications/kitab-kuning-pesantren-dan-tarekat-tradisi-tradisi-islam-di-indon/"
   - "https://adab.um.edu.my/index.php/JUD/article/view/7331"
   - "https://www.nli.org.il/en/books/NNL_ALEPH990028686200205171/NLI"
   - "https://islam.museum/en/work/kitab-al-tawhid-ibn-abd-al-wahhab/"
@@ -767,6 +773,8 @@ El taller cortesano de Akbar reunió a intérpretes de sánscrito y autores de l
 
 En el [[islam/imperios-guerras-y-epoca-moderna/expansion-en-el-sudeste-asiatico|Sudeste Asiático]], la escritura jawi permitió transmitir disposiciones jurídicas y obras cultas en malayo. La piedra de Terengganu conserva un ejemplo datado a comienzos del siglo XIV. En el estudio de [[islam/imperios-guerras-y-epoca-moderna/expansion-del-islam-en-africa|la expansión del islam en África]], distintas escrituras ajamíes adaptaron caracteres árabes al hausa, el wolof y otras lenguas, con textos religiosos y de otros usos. [233, 234]
 
+En el [[islam-nusantara|Islam del archipiélago malayo]], las glosas en jawi y pegon acompañan repertorios de enseñanza religiosa. Los serat y suluk ayudan a seguir géneros manuscritos del [[kejawen|Kejawèn]]. Las charlas de [[subud|Subud]] circularon mediante grabaciones, versiones de intérpretes y transcripciones fechadas. [275, 276, 277, 278, 279, 280]
+
 ## Imprenta reformista y manuales sufíes
 
 El estudio del [[islam/imperios-guerras-y-epoca-moderna/reformismo-y-salafismo|reformismo y salafismo]] sigue la circulación de consultas y comentarios en la revista Al-Manar de Rashid Rida. La reproducción de un texto para lectores lejanos permite distinguir la consulta original, su respuesta y las veces que se reeditaron. [235, 236]
@@ -1103,3 +1111,9 @@ El Kitab al-tawhid reúne citas en torno a la adoración en el [[wahabismo|Wahab
 272. Muhammad ibn Abd al-Wahhab, Islam Museum. [Kitab al-Tawhid](https://islam.museum/en/work/kitab-al-tawhid-ibn-abd-al-wahhab/).
 273. Richard J. McCarthy. [The Theology of al-Ash‘arī](https://www.nli.org.il/en/books/NNL_ALEPH990028686200205171/NLI).
 274. Journal of Usuluddin, Universiti Malaya. [Pengaruh Umm Al-Barahin Karangan Al-Sanusi dalam Penulisan Karya Akidah di Alam Melayu](https://adab.um.edu.my/index.php/JUD/article/view/7331).
+275. Martin van Bruinessen. [Kitab kuning, pesantren dan tarekat: Tradisi-tradisi Islam di Indonesia](https://research-portal.uu.nl/en/publications/kitab-kuning-pesantren-dan-tarekat-tradisi-tradisi-islam-di-indon/).
+276. Annabel Teh Gallop, British Library. [Digital access to Malay and Indonesian manuscripts](https://bl.iro.bl.uk/entities/publication/22473e89-055c-4fbb-ac1a-d802766926b5).
+277. Universitas Sanata Dharma. [Serat Centini, catálogo de manuscritos Pustaka Kuna](https://pustakakuna.usd.ac.id/index.php?id=10&keywords=&p=show_detail).
+278. British Library. [Javanese manuscripts: records of serat and suluk](https://searcharchives.bl.uk/?f%5Bcollection_area_ssi%5D%5B%5D=Oriental+Manuscripts&f%5Blanguage_ssim%5D%5B%5D=Javanese&f%5Blevel_ssi%5D%5B%5D=File).
+279. Subud Publications International. [Subud Books: catálogo y archivo editorial](https://www.subudbooks.com/).
+280. Muhammad Subuh Foundation. [History of International Archives](https://msubuhfoundation.org/english-our-programs/subvenciones-a-la-wsa/english-history-of-international-archives/?lang=en).
