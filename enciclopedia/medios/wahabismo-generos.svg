@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="420" viewBox="0 0 880 420" role="img" aria-labelledby="title description">
+<title id="title">Tratados, cartas y repertorios</title>
+<desc id="description">Credo. Kitab al-tawhid. Capítulos temáticos con citas y conclusiones. Polémica. Kashf al-shubuhat. Respuestas a objeciones sobre el culto. Consulta. Correspondencia. Debates con interlocutores y circunstancias específicos. Recepción. Recopilaciones. Reúnen escritos de varias generaciones.</desc>
+<rect width="880" height="420" fill="#121d28"/>
+<g font-family="system-ui, sans-serif">
+<text x="42" y="58" font-size="29" font-weight="650" fill="#f3f5f7">Tratados, cartas y repertorios</text>
+<path d="M43 85H837 M218 105V373" fill="none" stroke="#40586a" stroke-width="2"/>
+<circle cx="218" cy="124" r="5" fill="#84dcca"/>
+<text x="43" y="131" font-size="20" font-weight="650" fill="#84dcca">Credo</text>
+<text x="246" y="131" font-size="21" font-weight="650" fill="#f3f5f7">Kitab al-tawhid</text>
+<text x="246" y="156" font-size="17" fill="#cfdae2">Capítulos temáticos con citas y conclusiones.</text>
+<circle cx="218" cy="196" r="5" fill="#84dcca"/>
+<text x="43" y="203" font-size="20" font-weight="650" fill="#84dcca">Polémica</text>
+<text x="246" y="203" font-size="21" font-weight="650" fill="#f3f5f7">Kashf al-shubuhat</text>
+<text x="246" y="228" font-size="17" fill="#cfdae2">Respuestas a objeciones sobre el culto.</text>
+<circle cx="218" cy="268" r="5" fill="#84dcca"/>
+<text x="43" y="275" font-size="20" font-weight="650" fill="#84dcca">Consulta</text>
+<text x="246" y="275" font-size="21" font-weight="650" fill="#f3f5f7">Correspondencia</text>
+<text x="246" y="300" font-size="17" fill="#cfdae2">Debates con interlocutores y circunstancias específicos.</text>
+<circle cx="218" cy="340" r="5" fill="#84dcca"/>
+<text x="43" y="347" font-size="20" font-weight="650" fill="#84dcca">Recepción</text>
+<text x="246" y="347" font-size="21" font-weight="650" fill="#f3f5f7">Recopilaciones</text>
+<text x="246" y="372" font-size="17" fill="#cfdae2">Reúnen escritos de varias generaciones.</text>
+</g>
+</svg>

@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="420" viewBox="0 0 880 420" role="img" aria-labelledby="title description">
+<title id="title">Fechas rituales y civiles</title>
+<desc id="description">Ramadán. Ayuno ritual. Su inicio sigue el calendario lunar islámico. Dhu al-Hiyya. Mes de la peregrinación. Incluye las fechas rituales del hach. 22 de febrero. Día de la Fundación. La conmemoración oficial toma 1727 como referencia. 23 de septiembre. Día Nacional. Recuerda la proclamación de 1932.</desc>
+<rect width="880" height="420" fill="#121d28"/>
+<g font-family="system-ui, sans-serif">
+<text x="42" y="58" font-size="29" font-weight="650" fill="#f3f5f7">Fechas rituales y civiles</text>
+<path d="M43 85H837 M218 105V373" fill="none" stroke="#40586a" stroke-width="2"/>
+<circle cx="218" cy="124" r="5" fill="#84dcca"/>
+<text x="43" y="131" font-size="20" font-weight="650" fill="#84dcca">Ramadán</text>
+<text x="246" y="131" font-size="21" font-weight="650" fill="#f3f5f7">Ayuno ritual</text>
+<text x="246" y="156" font-size="17" fill="#cfdae2">Su inicio sigue el calendario lunar islámico.</text>
+<circle cx="218" cy="196" r="5" fill="#84dcca"/>
+<text x="43" y="203" font-size="20" font-weight="650" fill="#84dcca">Dhu al-Hiyya</text>
+<text x="246" y="203" font-size="21" font-weight="650" fill="#f3f5f7">Mes de la peregrinación</text>
+<text x="246" y="228" font-size="17" fill="#cfdae2">Incluye las fechas rituales del hach.</text>
+<circle cx="218" cy="268" r="5" fill="#84dcca"/>
+<text x="43" y="275" font-size="20" font-weight="650" fill="#84dcca">22 de febrero</text>
+<text x="246" y="275" font-size="21" font-weight="650" fill="#f3f5f7">Día de la Fundación</text>
+<text x="246" y="300" font-size="17" fill="#cfdae2">La conmemoración oficial toma 1727 como referencia.</text>
+<circle cx="218" cy="340" r="5" fill="#84dcca"/>
+<text x="43" y="347" font-size="20" font-weight="650" fill="#84dcca">23 de septiembre</text>
+<text x="246" y="347" font-size="21" font-weight="650" fill="#f3f5f7">Día Nacional</text>
+<text x="246" y="372" font-size="17" fill="#cfdae2">Recuerda la proclamación de 1932.</text>
+</g>
+</svg>

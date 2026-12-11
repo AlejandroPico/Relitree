@@ -1,8 +1,13 @@
 ---
 estado: borrador
 fase: E01
-palabras: 5116
+palabras: 5170
 fuentes:
+  - "https://jice.um.edu.my/index.php/afkar/article/view/41132"
+  - "https://nelc.fas.harvard.edu/sites/g/files/omnuum4571/files/nelcnew/files/beyond_timbuktu_2016_-_ousmane_kane_-_ch_3_-_rise_of_clerical_lineages_in_sahara.pdf"
+  - "https://islamansiklopedisi.org.tr/senusi-muhammed-b-yusuf"
+  - "https://researchonline.lse.ac.uk/id/eprint/134261/1/Farquhar_Expanding_the_Wahhabi_Mission.pdf"
+  - "https://academic.oup.com/stanford-scholarship-online/book/15001"
   - "https://www.cambridge.org/core/books/knowledge-and-social-practice-in-medieval-damascus-11901350/68A87013550B3C58B97BE438453BAFB9/listing"
   - "https://www.mpipriv.de/1924944/20250424-islamisches-recht-in-saudi-arabien"
   - "https://www.iranicaonline.org/articles/hanbalite-madhab/"
@@ -768,6 +773,10 @@ La [[tijaniyya|Tijaniyya]] documenta un circuito de visita y residencia entre Mb
 
 La [[shafii|Escuela shafií]] conserva redes de textos y juristas entre Yemen, Malabar, la costa suajili y el mundo malayo. La [[hanbali|Escuela hanbalí]] se documenta mediante centros de Bagdad y Damasco y repertorios docentes de la península arábiga. Estos datos identifican instituciones y tradiciones de estudio en lugares concretos. [257, 258, 259, 260, 261, 262]
 
+## Redes de formación y circulación de manuales
+
+La Universidad Islámica de Medina documenta una vía de circulación internacional de textos y maestros vinculados al [[wahabismo|Wahabismo]]. Para el [[ashari|Asharismo]], los credos de al-Sanusi y sus adaptaciones permiten seguir redes magrebíes, africanas y del Sudeste Asiático. La presencia de una escuela o un texto identifica un centro de actividad y una fecha documentados. [263, 264, 265, 266, 267]
+
 ## Fuentes
 
 - Conrad Hackett y colaboradores. [How the Global Religious Landscape Changed From 2010 to 2020](https://www.pewresearch.org/religion/2025/06/09/how-the-global-religious-landscape-changed-from-2010-to-2020/). Pew Research Center, 2025.
@@ -1048,3 +1057,8 @@ La [[shafii|Escuela shafií]] conserva redes de textos y juristas entre Yemen, M
 260. Encyclopaedia Iranica. [Hanbalite Maḏhab](https://www.iranicaonline.org/articles/hanbalite-madhab/).
 261. Max Planck Institute for Comparative and International Private Law. [Islamic Law in Saudi Arabia](https://www.mpipriv.de/1924944/20250424-islamisches-recht-in-saudi-arabien).
 262. Michael Chamberlain. [Knowledge and Social Practice in Medieval Damascus, 1190–1350](https://www.cambridge.org/core/books/knowledge-and-social-practice-in-medieval-damascus-11901350/68A87013550B3C58B97BE438453BAFB9/listing).
+263. Michael Farquhar. [Circuits of Faith: Migration, Education, and the Wahhabi Mission](https://academic.oup.com/stanford-scholarship-online/book/15001).
+264. Michael Farquhar. [Expanding the Wahhabi Mission: Saudi Arabia, the Islamic University of Medina and the Transnational Religious Economy](https://researchonline.lse.ac.uk/id/eprint/134261/1/Farquhar_Expanding_the_Wahhabi_Mission.pdf).
+265. TDV İslâm Ansiklopedisi. [Senûsî, Muhammed b. Yûsuf](https://islamansiklopedisi.org.tr/senusi-muhammed-b-yusuf).
+266. Ousmane Oumar Kane. [Beyond Timbuktu: The Rise of Clerical Lineages in the Sahara](https://nelc.fas.harvard.edu/sites/g/files/omnuum4571/files/nelcnew/files/beyond_timbuktu_2016_-_ousmane_kane_-_ch_3_-_rise_of_clerical_lineages_in_sahara.pdf).
+267. Jajat Burhanudin. [The Popularizing of Sunni Doctrine in Southeast Asia: Sifat Dua Puluh in Malay Kitab Jawi in the 19th Century](https://jice.um.edu.my/index.php/afkar/article/view/41132).

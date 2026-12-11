@@ -1,8 +1,12 @@
 ---
 estado: borrador
 fase: E01
-palabras: 5171
+palabras: 5215
 fuentes:
+  - "https://academic.oup.com/book/27461"
+  - "https://academic.oup.com/edited-volume/34345/chapter-abstract/291397592"
+  - "https://press.princeton.edu/books/hardcover/9780691241593/wahhabism"
+  - "https://iucat.iu.edu/iub/6468475"
   - "https://nes.princeton.edu/publications/formation-hanbalism-piety-power"
   - "https://www.degruyterbrill.com/document/isbn/9789004661189/html"
   - "https://www.cambridge.org/core/books/abs/canonization-of-islamic-law/canonization-of-islamic-law/FCB962F3BD921D9A9ABE9785937E0C8E"
@@ -722,6 +726,10 @@ Wright y Seesemann siguieron etapas magrebíes y senegalesas de la [[tijaniyya|T
 
 El Shamsy reconstruye la circulación de los escritos y la autoridad intelectual temprana en la [[shafii|Escuela shafií]]. Melchert y Hurvitz estudian cómo se organizaron transmisores y comunidades de aprendizaje de la [[hanbali|Escuela hanbalí]]. Sus trabajos permiten situar textos, prácticas de piedad y cátedras como testimonios de etapas diferentes. [304, 305, 306]
 
+## Estudiar la misión najdí y la teología ashari
+
+Commins sigue los vínculos entre la misión y las instituciones saudíes. Bunzel reconstruye controversias doctrinales del [[wahabismo|Wahabismo]]. Thiele estudia la consolidación temprana del [[ashari|Asharismo]] y Griffel analiza la recepción de la filosofía en al-Ghazali. Los cuatro trabajos sitúan textos y actores en períodos específicos. [307, 308, 309, 310]
+
 ## Fuentes e instituciones de procedencia desigual
 
 Los papiros de Elefantina permiten estudiar una comunidad judía en el Egipto persa y comparar una petición administrativa con los relatos de reconstrucción de Jerusalén. El artículo del [[judaismo|Segundo Templo]] contextualiza ese archivo. En el [[cabanismo|cabañismo]], el viaje y los impresos de Loje se conocen mediante reconstrucciones que atribuyen fechas a actos distintos. [170, 196, 197, 198]
@@ -1161,3 +1169,7 @@ Qureshi analiza la interacción entre música, poesía y asistentes en el qawwal
 304. Ahmed El Shamsy. [The Canonization of Islamic Law: A Social and Intellectual History](https://www.cambridge.org/core/books/abs/canonization-of-islamic-law/canonization-of-islamic-law/FCB962F3BD921D9A9ABE9785937E0C8E).
 305. Christopher Melchert. [The Formation of the Sunni Schools of Law, 9th–10th Centuries C.E.](https://www.degruyterbrill.com/document/isbn/9789004661189/html).
 306. Nimrod Hurvitz. [The Formation of Hanbalism: Piety into Power](https://nes.princeton.edu/publications/formation-hanbalism-piety-power).
+307. David Commins. [The Wahhabi Mission and Saudi Arabia](https://iucat.iu.edu/iub/6468475).
+308. Cole M. Bunzel. [Wahhābism: The History of a Militant Islamic Movement](https://press.princeton.edu/books/hardcover/9780691241593/wahhabism).
+309. Jan Thiele. [Between Cordoba and Nīsābūr: The Emergence and Consolidation of Ash‘arism](https://academic.oup.com/edited-volume/34345/chapter-abstract/291397592).
+310. Frank Griffel. [Al-Ghazali's Philosophical Theology](https://academic.oup.com/book/27461).

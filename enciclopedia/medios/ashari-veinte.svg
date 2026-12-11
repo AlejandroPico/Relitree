@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="420" viewBox="0 0 880 420" role="img" aria-labelledby="title description">
+<title id="title">Los veinte atributos en el credo de al-Sanusi</title>
+<desc id="description">1. Existencia. Atributo referido a la existencia de Dios. 5. Negaciones. Entre ellas, la ausencia de comienzo y la unicidad. 7. Atributos de significación. Incluyen poder, voluntad, conocimiento y habla. 7. Atributos correlativos. Expresan que Dios es poderoso, volente, etc.</desc>
+<rect width="880" height="420" fill="#121d28"/>
+<g font-family="system-ui, sans-serif">
+<text x="42" y="58" font-size="29" font-weight="650" fill="#f3f5f7">Los veinte atributos en el credo de al-Sanusi</text>
+<path d="M43 85H837 M218 105V373" fill="none" stroke="#40586a" stroke-width="2"/>
+<circle cx="218" cy="124" r="5" fill="#84dcca"/>
+<text x="43" y="131" font-size="20" font-weight="650" fill="#84dcca">1</text>
+<text x="246" y="131" font-size="21" font-weight="650" fill="#f3f5f7">Existencia</text>
+<text x="246" y="156" font-size="17" fill="#cfdae2">Atributo referido a la existencia de Dios.</text>
+<circle cx="218" cy="196" r="5" fill="#84dcca"/>
+<text x="43" y="203" font-size="20" font-weight="650" fill="#84dcca">5</text>
+<text x="246" y="203" font-size="21" font-weight="650" fill="#f3f5f7">Negaciones</text>
+<text x="246" y="228" font-size="17" fill="#cfdae2">Entre ellas, la ausencia de comienzo y la unicidad.</text>
+<circle cx="218" cy="268" r="5" fill="#84dcca"/>
+<text x="43" y="275" font-size="20" font-weight="650" fill="#84dcca">7</text>
+<text x="246" y="275" font-size="21" font-weight="650" fill="#f3f5f7">Atributos de significación</text>
+<text x="246" y="300" font-size="17" fill="#cfdae2">Incluyen poder, voluntad, conocimiento y habla.</text>
+<circle cx="218" cy="340" r="5" fill="#84dcca"/>
+<text x="43" y="347" font-size="20" font-weight="650" fill="#84dcca">7</text>
+<text x="246" y="347" font-size="21" font-weight="650" fill="#f3f5f7">Atributos correlativos</text>
+<text x="246" y="372" font-size="17" fill="#cfdae2">Expresan que Dios es poderoso, volente, etc.</text>
+</g>
+</svg>

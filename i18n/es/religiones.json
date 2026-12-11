@@ -1593,8 +1593,13 @@
  },
  "wahabismo": {
   "nombre": "Wahabismo",
-  "alias": [],
-  "resumen": "Reforma puritana de Arabia que rechaza toda práctica considerada innovación."
+  "alias": [
+   "Wahhabismo",
+   "Wahhābiyya",
+   "Misión najdí",
+   "Movimiento wahabí"
+  ],
+  "resumen": "Movimiento de reforma islámica suní surgido en Najd en el siglo XVIII alrededor de Muhammad ibn Abd al-Wahhab. Su alianza con la casa de Saúd marcó la historia religiosa y política de la península arábiga."
  },
  "wicca": {
   "nombre": "Wicca",
@@ -1997,8 +2002,13 @@
  },
  "ashari": {
   "nombre": "Asharismo",
-  "alias": [],
-  "resumen": "Teología que se convirtió en la ortodoxia suní al conciliar razón y revelación."
+  "alias": [
+   "Ašʿarismo",
+   "Ashʿariyya",
+   "Acharismo",
+   "Teología ashari"
+  ],
+  "resumen": "Escuela de teología islámica suní vinculada a Abu al-Hasan al-Ashari, activa desde los siglos IX y X. Desarrolló argumentos sobre los atributos divinos, la revelación y la acción humana en varias tradiciones de enseñanza."
  },
  "nizaries": {
   "nombre": "Nizaríes",

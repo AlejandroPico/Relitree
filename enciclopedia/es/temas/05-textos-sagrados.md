@@ -1,8 +1,11 @@
 ---
 estado: borrador
 fase: E01
-palabras: 5524
+palabras: 5565
 fuentes:
+  - "https://adab.um.edu.my/index.php/JUD/article/view/7331"
+  - "https://www.nli.org.il/en/books/NNL_ALEPH990028686200205171/NLI"
+  - "https://islam.museum/en/work/kitab-al-tawhid-ibn-abd-al-wahhab/"
   - "https://islamansiklopedisi.org.tr/el-mugni--ibn-kudame"
   - "https://islamansiklopedisi.org.tr/musned--telif-turu"
   - "https://islamansiklopedisi.org.tr/nevevi"
@@ -806,6 +809,10 @@ El Jawahir al-maʿani de la [[tijaniyya|Tijaniyya]] reúne enseñanzas de Ahmad 
 
 En la [[shafii|Escuela shafií]], la Risala expone cómo emplear las fuentes y el Minhaj de al-Nawawi ordena cuestiones para el estudio. En la [[hanbali|Escuela hanbalí]], el Musnad reúne relatos proféticos, mientras al-Mughni comenta un compendio jurídico y compara posturas. [268, 269, 270, 271]
 
+## Tratados sobre la unicidad y credos de enseñanza
+
+El Kitab al-tawhid reúne citas en torno a la adoración en el [[wahabismo|Wahabismo]]. En el [[ashari|Asharismo]], al-Luma construye argumentos teológicos y Umm al-Barahin condensa varios de ellos para la enseñanza. Los tres remiten a la revelación mediante géneros de lectura diferentes. [272, 273, 274]
+
 ## Fuentes
 
 - UNESCO. [Tradition of Vedic chanting](https://ich.unesco.org/en/RL/vedic-chanting-00062).
@@ -1093,3 +1100,6 @@ En la [[shafii|Escuela shafií]], la Risala expone cómo emplear las fuentes y e
 269. TDV İslâm Ansiklopedisi. [Nevevî](https://islamansiklopedisi.org.tr/nevevi).
 270. TDV İslâm Ansiklopedisi. [Müsned, género de compilación del hadiz](https://islamansiklopedisi.org.tr/musned--telif-turu).
 271. TDV İslâm Ansiklopedisi. [El-Muğnî de Ibn Kudâme](https://islamansiklopedisi.org.tr/el-mugni--ibn-kudame).
+272. Muhammad ibn Abd al-Wahhab, Islam Museum. [Kitab al-Tawhid](https://islam.museum/en/work/kitab-al-tawhid-ibn-abd-al-wahhab/).
+273. Richard J. McCarthy. [The Theology of al-Ash‘arī](https://www.nli.org.il/en/books/NNL_ALEPH990028686200205171/NLI).
+274. Journal of Usuluddin, Universiti Malaya. [Pengaruh Umm Al-Barahin Karangan Al-Sanusi dalam Penulisan Karya Akidah di Alam Melayu](https://adab.um.edu.my/index.php/JUD/article/view/7331).

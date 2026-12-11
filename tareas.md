@@ -4,6 +4,8 @@ El registro de entregas recoge el trabajo incorporado. Las fases pendientes deta
 
 ## Registro de entregas
 
+- [x] Relitree 1.8.37. Entrega 31.4 con [Wahabismo](enciclopedia/es/religiones/wahabismo.md) y [Asharismo](enciclopedia/es/religiones/ashari.md). Revisados textos, simbología, calendario, mapa, historiografía y glosario de E01.
+
 - [x] Relitree 1.8.36. Entrega 31.3 con [Escuela shafií](enciclopedia/es/religiones/shafii.md) y [Escuela hanbalí](enciclopedia/es/religiones/hanbali.md). Revisados textos, simbología, calendario, mapa, historiografía y glosario de E01.
 
 - [x] Relitree 1.8.35. Entrega 31.2 con [Tijaniyya](enciclopedia/es/religiones/tijaniyya.md), [Sanusiyya](enciclopedia/es/religiones/sanusiyya.md) y [Muridiyya](enciclopedia/es/religiones/muridiyya.md). Revisados textos, simbología, calendario, mapa, historiografía y glosario de E01.

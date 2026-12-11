@@ -580,7 +580,9 @@ Las primeras entregas cubren los movimientos judíos modernos. Los Saduceos se s
 
 **Entrega 31.2.** Tijaniyya, Sanusiyya y Muridiyya. Relitree 1.8.35.
 
-**Entrega 31.3.** Escuela shafií y Escuela hanbalí. Relitree 1.8.36. La fase continúa con Wahabismo y Asharismo.
+**Entrega 31.3.** Escuela shafií y Escuela hanbalí. Relitree 1.8.36.
+
+**Entrega 31.4.** Wahabismo y Asharismo. Relitree 1.8.37. La fase continúa con Islam del archipiélago malayo y Kejawèn.
 
 - [x] [Bektashismo](es/religiones/bektashi.md). 10.193 palabras de cuerpo y diez figuras documentadas.
 - [x] [Naqshbandiyya](es/religiones/naqshbandi.md). 10.081 palabras de cuerpo y diez figuras documentadas.
@@ -589,8 +591,8 @@ Las primeras entregas cubren los movimientos judíos modernos. Los Saduceos se s
 - [x] [Muridiyya](es/religiones/muridiyya.md). 10.122 palabras de cuerpo y diez figuras documentadas.
 - [x] [Escuela shafií](es/religiones/shafii.md). 10.056 palabras de cuerpo y diez figuras documentadas.
 - [x] [Escuela hanbalí](es/religiones/hanbali.md). 10.119 palabras de cuerpo y diez figuras documentadas.
-- Wahabismo (`wahabismo`)
-- Asharismo (`ashari`)
+- [x] [Wahabismo](es/religiones/wahabismo.md). 10.056 palabras de cuerpo y diez figuras documentadas.
+- [x] [Asharismo](es/religiones/ashari.md). 10.077 palabras de cuerpo y diez figuras documentadas.
 - Islam del archipiélago malayo (`islam-nusantara`)
 - Kejawèn (`kejawen`)
 - [x] [Abangan](es/religiones/abangan.md). Ficha adelantada de E31 en Relitree 1.8.32. 10.048 palabras de cuerpo y diez figuras documentadas.

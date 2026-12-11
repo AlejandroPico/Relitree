@@ -1,8 +1,13 @@
 ---
 estado: borrador
 fase: E01
-palabras: 4957
+palabras: 5028
 fuentes:
+  - "https://press.princeton.edu/books/hardcover/9780691635521/the-transmission-of-knowledge-in-medieval-cairo"
+  - "https://academic.oup.com/edited-volume/34345"
+  - "https://carnegieendowment.org/files/202106-IslamicInstitutions-final-updated.pdf#page=14"
+  - "https://www.mofa.gov.sa/en/ksa/Pages/foundingday.aspx"
+  - "https://islamansiklopedisi.org.tr/vehhabilik"
   - "https://islamansiklopedisi.org.tr/el-mugni--ibn-kudame"
   - "https://islam.museum/en/concept/ruyat-hilal-fiqh/"
   - "https://www.loc.gov/item/16000416/"
@@ -743,6 +748,10 @@ En la [[tijaniyya|Tijaniyya]], el Gamou de Tivaouane conmemora el nacimiento de 
 
 Los capítulos de ayuno de la [[shafii|Escuela shafií]] y de la [[hanbali|Escuela hanbalí]] tratan el testimonio de visión de la luna. Los juristas examinan cuándo se considera acreditado el hecho y a qué territorio se extiende su efecto. Un anuncio contemporáneo permite situar la fecha de la celebración para su ámbito concreto. [239, 240, 241]
 
+## Calendario lunar, mawlid y conmemoración civil
+
+En Arabia Saudí, el hach conserva sus fechas en el calendario islámico lunar. La crítica del [[wahabismo|Wahabismo]] al mawlid pertenece a los debates sobre el estatuto de esa conmemoración, y el Día de la Fundación es una celebración civil que emplea una fecha fija del calendario gregoriano. Para relacionar una respuesta sobre el mawlid con un autor del [[ashari|Asharismo]], se puede consultar su obra jurídica o la fuente que lo cita. [242, 243, 244, 245, 246]
+
 ## Fuentes
 
 - U.S. Naval Observatory. [Introduction to Calendars](https://aa.usno.navy.mil/faq/calendars).
@@ -998,3 +1007,8 @@ Los capítulos de ayuno de la [[shafii|Escuela shafií]] y de la [[hanbali|Escue
 239. Al-Nawawi, traducción de E. C. Howard, Library of Congress. [Minhaj et Talibin, edición inglesa de 1914](https://www.loc.gov/item/16000416/).
 240. Islam Museum. [Sighting the Crescent: How the Start and End of the Lunar Month Are Proved](https://islam.museum/en/concept/ruyat-hilal-fiqh/).
 241. TDV İslâm Ansiklopedisi. [El-Muğnî de Ibn Kudâme](https://islamansiklopedisi.org.tr/el-mugni--ibn-kudame).
+242. TDV İslâm Ansiklopedisi. [Vehhâbîlik](https://islamansiklopedisi.org.tr/vehhabilik).
+243. Ministerio de Asuntos Exteriores saudí. [Founding Day](https://www.mofa.gov.sa/en/ksa/Pages/foundingday.aspx).
+244. Yasmine Farouk y Nathan J. Brown. [Saudi Arabia’s Religious Reforms Are Touching Nothing but Changing Everything](https://carnegieendowment.org/files/202106-IslamicInstitutions-final-updated.pdf#page=14).
+245. Sabine Schmidtke, ed.. [The Oxford Handbook of Islamic Theology](https://academic.oup.com/edited-volume/34345).
+246. Jonathan Berkey. [The Transmission of Knowledge in Medieval Cairo](https://press.princeton.edu/books/hardcover/9780691635521/the-transmission-of-knowledge-in-medieval-cairo).

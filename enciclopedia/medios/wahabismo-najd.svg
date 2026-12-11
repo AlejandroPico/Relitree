@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="420" viewBox="0 0 880 420" role="img" aria-labelledby="title description">
+<title id="title">Najd y la formación de la misión</title>
+<desc id="description">Al paso. Uyayna. Lugar de origen y primera enseñanza. Viajes. Hiyaz y Basora. Las biografías conservan itinerarios de detalle desigual. Después. Huraymila y Uyayna. Actividad de predicación y controversia local. Hacia 1744. Diriyah. Acuerdo con Muhammad ibn Saúd.</desc>
+<rect width="880" height="420" fill="#121d28"/>
+<g font-family="system-ui, sans-serif">
+<text x="42" y="58" font-size="29" font-weight="650" fill="#f3f5f7">Najd y la formación de la misión</text>
+<path d="M43 85H837 M218 105V373" fill="none" stroke="#40586a" stroke-width="2"/>
+<circle cx="218" cy="124" r="5" fill="#84dcca"/>
+<text x="43" y="131" font-size="20" font-weight="650" fill="#84dcca">Al paso</text>
+<text x="246" y="131" font-size="21" font-weight="650" fill="#f3f5f7">Uyayna</text>
+<text x="246" y="156" font-size="17" fill="#cfdae2">Lugar de origen y primera enseñanza.</text>
+<circle cx="218" cy="196" r="5" fill="#84dcca"/>
+<text x="43" y="203" font-size="20" font-weight="650" fill="#84dcca">Viajes</text>
+<text x="246" y="203" font-size="21" font-weight="650" fill="#f3f5f7">Hiyaz y Basora</text>
+<text x="246" y="228" font-size="17" fill="#cfdae2">Las biografías conservan itinerarios de detalle desigual.</text>
+<circle cx="218" cy="268" r="5" fill="#84dcca"/>
+<text x="43" y="275" font-size="20" font-weight="650" fill="#84dcca">Después</text>
+<text x="246" y="275" font-size="21" font-weight="650" fill="#f3f5f7">Huraymila y Uyayna</text>
+<text x="246" y="300" font-size="17" fill="#cfdae2">Actividad de predicación y controversia local.</text>
+<circle cx="218" cy="340" r="5" fill="#84dcca"/>
+<text x="43" y="347" font-size="20" font-weight="650" fill="#84dcca">Hacia 1744</text>
+<text x="246" y="347" font-size="21" font-weight="650" fill="#f3f5f7">Diriyah</text>
+<text x="246" y="372" font-size="17" fill="#cfdae2">Acuerdo con Muhammad ibn Saúd.</text>
+</g>
+</svg>

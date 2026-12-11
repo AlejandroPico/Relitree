@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="420" viewBox="0 0 880 420" role="img" aria-labelledby="title description">
+<title id="title">Términos de la reforma religiosa</title>
+<desc id="description">Tawhid. Unicidad divina. El tratado presta especial atención al destinatario del culto. Shirk. Asociación. Categoría empleada en las controversias sobre actos de culto. Bid‘a. Innovación religiosa. Su alcance depende de cómo se juzgue cada práctica. Tawassul. Mediación. Abarca fórmulas y doctrinas diversas.</desc>
+<rect width="880" height="420" fill="#121d28"/>
+<g font-family="system-ui, sans-serif">
+<text x="42" y="58" font-size="29" font-weight="650" fill="#f3f5f7">Términos de la reforma religiosa</text>
+<path d="M43 85H837 M218 105V373" fill="none" stroke="#40586a" stroke-width="2"/>
+<circle cx="218" cy="124" r="5" fill="#84dcca"/>
+<text x="43" y="131" font-size="20" font-weight="650" fill="#84dcca">Tawhid</text>
+<text x="246" y="131" font-size="21" font-weight="650" fill="#f3f5f7">Unicidad divina</text>
+<text x="246" y="156" font-size="17" fill="#cfdae2">El tratado presta especial atención al destinatario del culto.</text>
+<circle cx="218" cy="196" r="5" fill="#84dcca"/>
+<text x="43" y="203" font-size="20" font-weight="650" fill="#84dcca">Shirk</text>
+<text x="246" y="203" font-size="21" font-weight="650" fill="#f3f5f7">Asociación</text>
+<text x="246" y="228" font-size="17" fill="#cfdae2">Categoría empleada en las controversias sobre actos de culto.</text>
+<circle cx="218" cy="268" r="5" fill="#84dcca"/>
+<text x="43" y="275" font-size="20" font-weight="650" fill="#84dcca">Bid‘a</text>
+<text x="246" y="275" font-size="21" font-weight="650" fill="#f3f5f7">Innovación religiosa</text>
+<text x="246" y="300" font-size="17" fill="#cfdae2">Su alcance depende de cómo se juzgue cada práctica.</text>
+<circle cx="218" cy="340" r="5" fill="#84dcca"/>
+<text x="43" y="347" font-size="20" font-weight="650" fill="#84dcca">Tawassul</text>
+<text x="246" y="347" font-size="21" font-weight="650" fill="#f3f5f7">Mediación</text>
+<text x="246" y="372" font-size="17" fill="#cfdae2">Abarca fórmulas y doctrinas diversas.</text>
+</g>
+</svg>

@@ -1,8 +1,13 @@
 ---
 estado: borrador
 fase: E01
-palabras: 5324
+palabras: 5380
 fuentes:
+  - "https://onlinelibrary.wiley.com/doi/10.1111/muwo.12478"
+  - "https://biblio.bangui.fatebedu.org/pmb/opac_css/index.php?id=22085&lvl=notice_display"
+  - "https://islamansiklopedisi.org.tr/esariyye"
+  - "https://islam.museum/en/work/kitab-al-tawhid-ibn-abd-al-wahhab/"
+  - "https://islamansiklopedisi.org.tr/vehhabilik"
   - "https://islamansiklopedisi.org.tr/hallal-ebu-bekir"
   - "https://islamansiklopedisi.org.tr/hanbeli-mezhebi"
   - "https://www.collectionscanada.gc.ca/obj/thesescanada/vol2/QMM/TC-QMM-119454.pdf"
@@ -380,6 +385,10 @@ Dahira designa una asociación de discípulos en contextos senegaleses, document
 ## Qawl, wajh y riwaya
 
 En la [[shafii|Escuela shafií]], qawl puede identificar una opinión atribuida al fundador y wajh un desarrollo de los juristas. En la [[hanbali|Escuela hanbalí]], riwaya suele indicar una transmisión de Ahmad ibn Hanbal. La forma de atribución permite distinguir una posición recibida de la elaboración de sus comentaristas. [274, 275, 276, 277]
+
+## Tawhid, bid‘a, kasb y lectura teológica
+
+Tawhid designa la unicidad divina y bid‘a la innovación religiosa, dos términos que aparecen en los debates del [[wahabismo|Wahabismo]]. Kasb designa la adquisición del acto humano en el [[ashari|Asharismo]]. En la lectura de algunos atributos, tafwid alude a encomendar a Dios el conocimiento de aspectos de su sentido y ta’wil a ofrecer una interpretación argumentada. [278, 279, 280, 281, 282]
 
 ## Fuentes y población
 
@@ -1217,3 +1226,8 @@ Tekke designa una casa de una orden sufí. Se usa también el árabe zawiya, com
 275. Fachrizal Azmi Halim. [The Axis of Authority in the Later Shāfiʿī School of Law: Yaḥyā b. Sharaf al-Nawawī](https://www.collectionscanada.gc.ca/obj/thesescanada/vol2/QMM/TC-QMM-119454.pdf).
 276. TDV İslâm Ansiklopedisi. [Hanbelî Mezhebi](https://islamansiklopedisi.org.tr/hanbeli-mezhebi).
 277. TDV İslâm Ansiklopedisi. [Hallâl, Ebû Bekir](https://islamansiklopedisi.org.tr/hallal-ebu-bekir).
+278. TDV İslâm Ansiklopedisi. [Vehhâbîlik](https://islamansiklopedisi.org.tr/vehhabilik).
+279. Muhammad ibn Abd al-Wahhab, Islam Museum. [Kitab al-Tawhid](https://islam.museum/en/work/kitab-al-tawhid-ibn-abd-al-wahhab/).
+280. TDV İslâm Ansiklopedisi. [Eş‘ariyye](https://islamansiklopedisi.org.tr/esariyye).
+281. Daniel Gimaret. [La doctrine d’al-Ashʿari](https://biblio.bangui.fatebedu.org/pmb/opac_css/index.php?id=22085&lvl=notice_display).
+282. The Muslim World. [An Occasionalist Reading of Al-Ashʿarī's Theory of Kasb in Kitāb al-Lumaʿ](https://onlinelibrary.wiley.com/doi/10.1111/muwo.12478).

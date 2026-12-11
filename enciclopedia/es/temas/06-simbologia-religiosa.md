@@ -1,8 +1,13 @@
 ---
 estado: borrador
 fase: E01
-palabras: 5070
+palabras: 5112
 fuentes:
+  - "https://www.archnet.org/sites/1730?media_content_id=5650"
+  - "https://press.princeton.edu/books/hardcover/9780691635521/the-transmission-of-knowledge-in-medieval-cairo"
+  - "https://commons.wikimedia.org/wiki/File:Medina_el_Ba%E1%B8%B3%C3%AE%CA%BB_(heiliger_Friedhof)._Mitte-_el_Ummah%C3%A2t._LCCN2014648774.jpg"
+  - "https://whc.unesco.org/en/list/1329/"
+  - "https://discovery.ucl.ac.uk/id/eprint/10086892/1/New-Islamic-Urbanism.pdf"
   - "https://commons.wikimedia.org/wiki/File:%D9%85%D8%AD%D8%B1%D8%A7%D8%A8_%D8%AC%D8%A7%D9%85%D8%B9_%D8%A7%D9%84%D8%AD%D9%86%D8%A7%D8%A8%D9%84%D8%A9.jpg"
   - "https://www.archnet.org/sites/3722"
   - "https://arce.org/project/al-imam-al-shafii-conservation-project/"
@@ -743,6 +748,10 @@ La [[tijaniyya|Tijaniyya]] conserva en Fez un santuario donde el alminar y la se
 
 El mausoleo de El Cairo identifica un lugar de memoria de la [[shafii|Escuela shafií]]. La mezquita de al-Hanabila en Damasco conserva en su denominación la memoria de sus comunidades [[hanbali|hanbalíes]]. En Bagdad, la Mustansiriyya reunió enseñanza de las cuatro escuelas jurídicas. [241, 242, 243, 244]
 
+## Lugares de memoria y centros de enseñanza islámicos
+
+At-Turaif conserva la arquitectura de la capital vinculada al origen del [[wahabismo|Wahabismo]]. Las fotografías históricas de al-Baqi documentan monumentos funerarios anteriores a las demoliciones del siglo XX. Al-Azhar y al-Qarawiyyin sitúan dos centros de enseñanza en los que circularon obras del [[ashari|Asharismo]]. [245, 246, 247, 248, 249]
+
 ## Fuentes
 
 - The Metropolitan Museum of Art. [The Art of South and Southeast Asia: A Resource for Educators](https://resources.metmuseum.org/resources/metpublications/pdf/The_Art_of_South_and_Southeast_Asia_A_Resource_for_Educators.pdf). Apartados de iconografía budista.
@@ -1002,3 +1011,8 @@ El mausoleo de El Cairo identifica un lugar de memoria de la [[shafii|Escuela sh
 242. American Research Center in Egypt. [The Al-Imam Al-Shafiʿi Conservation Archive and Publication Project](https://arce.org/project/al-imam-al-shafii-conservation-project/).
 243. Archnet. [Jamiʿ al-Hanabila, Damasco](https://www.archnet.org/sites/3722).
 244. Enciclopedia de Damasco, Wikimedia Commons. [Mihrab de la mezquita de al-Hanabila, fotografía histórica](https://commons.wikimedia.org/wiki/File:%D9%85%D8%AD%D8%B1%D8%A7%D8%A8_%D8%AC%D8%A7%D9%85%D8%B9_%D8%A7%D9%84%D8%AD%D9%86%D8%A7%D8%A8%D9%84%D8%A9.jpg).
+245. University College London. [New Islamic Urbanism: The Architecture of Public and Private Space in Jeddah, Saudi Arabia](https://discovery.ucl.ac.uk/id/eprint/10086892/1/New-Islamic-Urbanism.pdf).
+246. UNESCO World Heritage Centre. [At-Turaif District in ad-Dir'iyah](https://whc.unesco.org/en/list/1329/).
+247. Bernhard Moritz, Wikimedia Commons y Library of Congress. [Cementerio de al-Baqi, imagen publicada en 1916](https://commons.wikimedia.org/wiki/File:Medina_el_Ba%E1%B8%B3%C3%AE%CA%BB_(heiliger_Friedhof)._Mitte-_el_Ummah%C3%A2t._LCCN2014648774.jpg).
+248. Jonathan Berkey. [The Transmission of Knowledge in Medieval Cairo](https://press.princeton.edu/books/hardcover/9780691635521/the-transmission-of-knowledge-in-medieval-cairo).
+249. Archnet. [Jami‘ al-Qarawiyyin, Fez](https://www.archnet.org/sites/1730?media_content_id=5650).
