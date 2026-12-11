@@ -1,8 +1,16 @@
 ---
 estado: borrador
 fase: E01
-palabras: 5266
+palabras: 5348
 fuentes:
+  - "https://persian.packhum.org/text/000702050"
+  - "https://famineanddearth.exeter.ac.uk/displayhtml.html?id=fp_00179_en_muntakhabuttawarikh_vol02"
+  - "https://doi.org/10.1093/oxfordhb/9780190222642.013.5"
+  - "https://www.cambridge.org/core/books/time-in-early-modern-islam/safavid-mughal-and-ottoman-empires/9D55F0A0262017473EC8A9A7ED86C508"
+  - "https://www.rarebooksocietyofindia.org/book_archive/196174216674_10155755373771675.pdf"
+  - "https://doi.org/10.7312/columbia/9780231175500.001.0001"
+  - "https://www.cambridge.org/core/books/salafism-in-nigeria/5EC64F70A4BCBD521C64C610A0A05FD8"
+  - "https://www.cambridge.org/core/books/abs/salafism-in-nigeria/introduction-defining-salafism-analyzing-canons/ED76E846BB1035622AE39322A44A3EDE"
   - "https://www.lunduniversity.lu.se/publication/a4217088-424a-418d-9cea-36c82646f1b5"
   - "https://experts.azregents.edu/en/publications/islam-in-java-normative-piety-and-mysticism-in-the-sultanate-of-y/"
   - "https://history.princeton.edu/about/publications/makings-indonesian-islam-orientalism-and-narration-sufi-past"
@@ -849,6 +857,12 @@ En la ficha de [[abangan|Abangan]], la clasificación de Geertz se compara con l
 
 Qureshi analiza la interacción entre música, poesía y asistentes en el qawwali de la [[chishti|Orden chishtí]]. Hofer y McGregor estudian etapas, archivos y contextos distintos de la [[shadhili|Shadhiliyya]]. Lewis y Feldman aportan la historia literaria de Rumi y la historia musical de la [[mevlevi|Orden mevleví]]. [289, 290, 291, 292, 293]
 
+## Discipulado imperial y redes transnacionales
+
+Los trabajos de Moin y Blake sitúan el [[din-i-ilahi|Din-i Ilahi]] en la historia de la soberanía mogola y del discipulado. El relato oficial de Abul Fazl, el crítico Badauni y la relación de Monserrate aportan perspectivas contemporáneas con objetivos diferentes. [314, 315, 316, 317, 318]
+
+Además de la historia del término, el [[salafismo|Salafismo]] se estudia mediante itinerarios de maestros y la historia local de sus instituciones. Lauzière examina los contactos de al-Hilali. Thurston estudia qué obras y autoridades otorgan coherencia a un canon de formación en Nigeria. [319, 320, 321]
+
 ## Fuentes
 
 - Talal Asad. [Genealogies of Religion](https://www.press.jhu.edu/books/title/1644/genealogies-religion). Johns Hopkins University Press, 1993.
@@ -1183,3 +1197,12 @@ Qureshi analiza la interacción entre música, poesía y asistentes en el qawwal
 311. Michael Laffan. [The Makings of Indonesian Islam: Orientalism and the Narration of a Sufi Past](https://history.princeton.edu/about/publications/makings-indonesian-islam-orientalism-and-narration-sufi-past).
 312. Mark R. Woodward. [Islam in Java: Normative Piety and Mysticism in the Sultanate of Yogyakarta](https://experts.azregents.edu/en/publications/islam-in-java-normative-piety-and-mysticism-in-the-sultanate-of-y/).
 313. Antoon Geels. [Subud and the Javanese Mystical Tradition](https://www.lunduniversity.lu.se/publication/a4217088-424a-418d-9cea-36c82646f1b5).
+
+314. Abul Fazl, traducción de H. Blochmann, Asiatic Society. [Āʾīn-i Akbarī, vol. 1](https://persian.packhum.org/text/000702050).
+315. Abd al-Qadir Badauni, edición y traducción de W. H. Lowe. [Muntakhab al-tawarikh, vol. 2](https://famineanddearth.exeter.ac.uk/displayhtml.html?id=fp_00179_en_muntakhabuttawarikh_vol02).
+316. A. Azfar Moin. [Millennial Sovereignty and the Mughal Dynasty](https://doi.org/10.1093/oxfordhb/9780190222642.013.5).
+317. Stephen P. Blake. [Safavid, Mughal, and Ottoman Empires, en Time in Early Modern Islam](https://www.cambridge.org/core/books/time-in-early-modern-islam/safavid-mughal-and-ottoman-empires/9D55F0A0262017473EC8A9A7ED86C508).
+318. Antoni de Montserrat, traducción de J. S. Hoyland, notas de S. N. Banerjee. [The Commentary of Father Monserrate on His Journey to the Court of Akbar](https://www.rarebooksocietyofindia.org/book_archive/196174216674_10155755373771675.pdf).
+319. Henri Lauzière. [The Making of Salafism: Islamic Reform in the Twentieth Century](https://doi.org/10.7312/columbia/9780231175500.001.0001).
+320. Alexander Thurston. [Salafism in Nigeria: Islam, Preaching, and Politics](https://www.cambridge.org/core/books/salafism-in-nigeria/5EC64F70A4BCBD521C64C610A0A05FD8).
+321. Alexander Thurston. [Defining Salafism, Analyzing Canons](https://www.cambridge.org/core/books/abs/salafism-in-nigeria/introduction-defining-salafism-analyzing-canons/ED76E846BB1035622AE39322A44A3EDE).

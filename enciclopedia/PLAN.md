@@ -602,8 +602,10 @@ Las primeras entregas cubren los movimientos judíos modernos. Los Saduceos se s
 
 ## Fase E32 · Islam · tradiciones (3/4)
 
-- Din-i Ilahi (`din-i-ilahi`)
-- Salafismo (`salafismo`)
+**Entrega 32.1.** Din-i Ilahi y Salafismo. Relitree 1.8.42. Actualizados los seis temas de E01.
+
+- [x] [Din-i Ilahi](es/religiones/din-i-ilahi.md). 10.101 palabras de cuerpo y diez figuras documentadas. Discipulado imperial y fuentes de la corte de Akbar.
+- [x] [Salafismo](es/religiones/salafismo.md). 10.120 palabras de cuerpo y diez figuras documentadas. Reforma, crítica del hadiz y redes modernas.
 - Ahmadía (`ahmadia`)
 - Templo de la Ciencia Morisca (`moorish`)
 - Nación del Islam (`nacion-islam`)

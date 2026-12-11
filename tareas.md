@@ -4,6 +4,8 @@ El registro de entregas recoge el trabajo incorporado. Las fases pendientes deta
 
 ## Registro de entregas
 
+- [x] Relitree 1.8.42. Entrega 32.1 con [Din-i Ilahi](enciclopedia/es/religiones/din-i-ilahi.md) y [Salafismo](enciclopedia/es/religiones/salafismo.md). Veinte figuras con su documentación. Revisados textos, simbología, calendarios, mapa, historiografía y glosario de E01. El salafismo queda sin recuento mundial por falta de una estimación comparable. Siguiente entrega: Ahmadía y Templo de la Ciencia Morisca.
+
 - [x] Relitree 1.8.41. Capas combinables con franjas anidadas, eje cronológico con épocas opcionales, control de líneas de vida y retirada de franjas filtradas.
 
 - [x] Relitree 1.8.40. Los selectores de «Aspectos en común» recuperan sus valores visibles al cambiar de vista o reabrir el panel.

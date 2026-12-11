@@ -1,5 +1,9 @@
 # Relitree
 
+**Versión 1.8.42**
+
+La entrega 32.1 de la enciclopedia desarrolla Din-i Ilahi y Salafismo. Las fichas se abren desde sus nodos y contienen diez figuras documentadas cada una. Se actualizan los seis temas comparativos de E01.
+
 **Versión 1.8.41**
 
 La agrupación se aplica al marcar cada capa. En las vistas que permiten reagrupar, el orden de los niveles es territorios, divinidad y cosmovisión, autoridad y transmisión, prácticas y fines, y tipo de tradición. Cada criterio de aspectos tiene su propio filtro de categoría y rama. Los filtros seleccionados en criterios activos se aplican juntos. El primer criterio temático activo aporta el color de nodos y líneas, y las franjas distinguen los niveles restantes.

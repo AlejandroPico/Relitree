@@ -1,8 +1,14 @@
 ---
 estado: borrador
 fase: E01
-palabras: 5161
+palabras: 5247
 fuentes:
+  - "https://doi.org/10.1093/oxfordhb/9780190222642.013.5"
+  - "https://commons.wikimedia.org/wiki/File:Catalogue_of_Indian_Coins_in_the_British_Museum_-_Moghul_Emperors_of_Hindustan_(1892).pdf"
+  - "https://www.metmuseum.org/essays/the-art-of-the-mughals-before-1600"
+  - "https://academic.oup.com/book/1728/chapter-abstract/141338114"
+  - "https://academic.oup.com/book/1728"
+  - "https://www.cambridge.org/core/books/abs/salafism-in-nigeria/introduction-defining-salafism-analyzing-canons/ED76E846BB1035622AE39322A44A3EDE"
   - "https://www.subud.org/wp-content/uploads/2021/10/Subud-symbol-and-name-Guidelines-on-using.pdf"
   - "https://commons.wikimedia.org/wiki/File:Pertunjukan_Wayang_Kulit.jpg"
   - "https://commons.wikimedia.org/wiki/File:Menara_Kudus.JPG"
@@ -760,6 +766,12 @@ At-Turaif conserva la arquitectura de la capital vinculada al origen del [[wahab
 
 El minarete de Kudus sitúa un conjunto de culto del [[islam-nusantara|Islam del archipiélago malayo]]. El gunungan del wayang aporta un motivo teatral vinculado a las historias javanesas que se estudian en [[kejawen|Kejawèn]]. La organización internacional de [[subud|Subud]] documenta el diseño y el uso de su emblema de círculos concéntricos. [222, 250, 251, 252, 253]
 
+## Motivos solares en la corte y signos institucionales
+
+El disco solar del [[din-i-ilahi|Din-i Ilahi]] en Relitree es una ilustración contemporánea inspirada en los motivos de luz y autoridad del entorno mogol. Los testimonios de cada uso histórico proceden de soportes diferentes, entre ellos las monedas y la pintura de corte. [254, 255, 256]
+
+En el [[salafismo|Salafismo]], la caligrafía de una edición o el logotipo de una asociación se atribuyen a quienes los usaron en un lugar y periodo concretos. Los motivos islámicos de difusión general tienen un ámbito más amplio que el de cualquiera de sus corrientes. [257, 258, 259]
+
 ## Fuentes
 
 - The Metropolitan Museum of Art. [The Art of South and Southeast Asia: A Resource for Educators](https://resources.metmuseum.org/resources/metpublications/pdf/The_Art_of_South_and_Southeast_Asia_A_Resource_for_Educators.pdf). Apartados de iconografía budista.
@@ -1028,3 +1040,10 @@ El minarete de Kudus sitúa un conjunto de culto del [[islam-nusantara|Islam del
 251. Ihsan Ariswanto, Wikimedia Commons. [Minarete de Kudus](https://commons.wikimedia.org/wiki/File:Menara_Kudus.JPG).
 252. FaizAttariqi, Wikimedia Commons. [Pertunjukan Wayang Kulit](https://commons.wikimedia.org/wiki/File:Pertunjukan_Wayang_Kulit.jpg).
 253. World Subud Association. [Guidelines on the Use and Design of the Subud Symbol](https://www.subud.org/wp-content/uploads/2021/10/Subud-symbol-and-name-Guidelines-on-using.pdf).
+
+254. A. Azfar Moin. [Millennial Sovereignty and the Mughal Dynasty](https://doi.org/10.1093/oxfordhb/9780190222642.013.5).
+255. Stanley Lane-Poole. [The Coins of the Moghul Emperors of Hindustan in the British Museum, 1892](https://commons.wikimedia.org/wiki/File:Catalogue_of_Indian_Coins_in_the_British_Museum_-_Moghul_Emperors_of_Hindustan_%281892%29.pdf).
+256. Metropolitan Museum of Art. [The Art of the Mughals before 1600](https://www.metmuseum.org/essays/the-art-of-the-mughals-before-1600).
+257. Bernard Haykel. [On the Nature of Salafi Thought and Action](https://academic.oup.com/book/1728/chapter-abstract/141338114).
+258. Roel Meijer, ed. [Global Salafism: Islam’s New Religious Movement](https://academic.oup.com/book/1728).
+259. Alexander Thurston. [Defining Salafism, Analyzing Canons](https://www.cambridge.org/core/books/abs/salafism-in-nigeria/introduction-defining-salafism-analyzing-canons/ED76E846BB1035622AE39322A44A3EDE).

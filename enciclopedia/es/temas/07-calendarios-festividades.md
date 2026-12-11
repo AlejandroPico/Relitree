@@ -1,8 +1,13 @@
 ---
 estado: borrador
 fase: E01
-palabras: 5079
+palabras: 5157
 fuentes:
+  - "https://www.cambridge.org/core/books/time-in-early-modern-islam/safavid-mughal-and-ottoman-empires/9D55F0A0262017473EC8A9A7ED86C508"
+  - "https://commons.wikimedia.org/wiki/File:Catalogue_of_Indian_Coins_in_the_British_Museum_-_Moghul_Emperors_of_Hindustan_(1892).pdf"
+  - "https://academic.oup.com/book/1728/chapter-abstract/141338114"
+  - "https://academic.oup.com/book/1728"
+  - "https://cup.columbia.edu/book/twilight-of-the-saints/9780231215213/"
   - "https://www.subud.org/wp-content/uploads/2025/07/WSA-ANNUAL-REPORT-2024.pdf"
   - "https://muhammadiyah.or.id/2023/04/menilai-imkan-rukat-mabims-dan-wujudul-hilal-muhammadiyah-secara-adil/"
   - "https://press.princeton.edu/books/hardcover/9780691635521/the-transmission-of-knowledge-in-medieval-cairo"
@@ -758,6 +763,12 @@ En Arabia Saudí, el hach conserva sus fechas en el calendario islámico lunar. 
 
 El [[islam-nusantara|Islam del archipiélago malayo]] documenta criterios de cálculo y observación para fijar meses islámicos. La ficha de [[kejawen|Kejawèn]] explica la coexistencia de meses lunares y ciclos javaneses de días en el calendario de palacio. El congreso de [[subud|Subud]] de julio de 2024 es una convocatoria asociativa fechada, con programa propio. [222, 224, 247, 248]
 
+## Era ilahi y discusión del mawlid
+
+La era solar ilahi se implantó bajo Akbar en 1584 y tomó retrospectivamente su acceso al trono en 1556 como referencia. Las monedas conservan usos fechados de los meses solares de tradición persa. Véase [[din-i-ilahi|Din-i Ilahi]] para el entorno en que se adoptó. [249, 250]
+
+Algunas autoridades del [[salafismo|Salafismo]] cuestionan la institución del mawlid como conmemoración religiosa. Para comparar esa postura con las observancias conviene precisar en qué comunidad se celebró, cuándo y a qué práctica se dirigió el dictamen. [251, 252, 253]
+
 ## Fuentes
 
 - U.S. Naval Observatory. [Introduction to Calendars](https://aa.usno.navy.mil/faq/calendars).
@@ -1020,3 +1031,9 @@ El [[islam-nusantara|Islam del archipiélago malayo]] documenta criterios de cá
 246. Jonathan Berkey. [The Transmission of Knowledge in Medieval Cairo](https://press.princeton.edu/books/hardcover/9780691635521/the-transmission-of-knowledge-in-medieval-cairo).
 247. Muhammadiyah. [Menilai Imkan Rukat MABIMS dan Wujudul Hilal Muhammadiyah Secara Adil](https://muhammadiyah.or.id/2023/04/menilai-imkan-rukat-mabims-dan-wujudul-hilal-muhammadiyah-secara-adil/).
 248. World Subud Association. [WSA Annual Report 2024](https://www.subud.org/wp-content/uploads/2025/07/WSA-ANNUAL-REPORT-2024.pdf).
+
+249. Stephen P. Blake. [Safavid, Mughal, and Ottoman Empires, en Time in Early Modern Islam](https://www.cambridge.org/core/books/time-in-early-modern-islam/safavid-mughal-and-ottoman-empires/9D55F0A0262017473EC8A9A7ED86C508).
+250. Stanley Lane-Poole. [The Coins of the Moghul Emperors of Hindustan in the British Museum, 1892](https://commons.wikimedia.org/wiki/File:Catalogue_of_Indian_Coins_in_the_British_Museum_-_Moghul_Emperors_of_Hindustan_%281892%29.pdf).
+251. Bernard Haykel. [On the Nature of Salafi Thought and Action](https://academic.oup.com/book/1728/chapter-abstract/141338114).
+252. Roel Meijer, ed. [Global Salafism: Islam’s New Religious Movement](https://academic.oup.com/book/1728).
+253. Stéphane Lacroix. [Twilight of the Saints: The History and Politics of Salafism in Contemporary Egypt](https://cup.columbia.edu/book/twilight-of-the-saints/9780231215213/).

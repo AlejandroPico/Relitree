@@ -1,8 +1,14 @@
 ---
 estado: borrador
 fase: E01
-palabras: 5217
+palabras: 5292
 fuentes:
+  - "https://persian.packhum.org/text/000702050"
+  - "https://www.cambridge.org/core/books/time-in-early-modern-islam/safavid-mughal-and-ottoman-empires/9D55F0A0262017473EC8A9A7ED86C508"
+  - "https://doi.org/10.1017/CBO9780511584060"
+  - "https://www.cambridge.org/core/books/salafism-in-nigeria/5EC64F70A4BCBD521C64C610A0A05FD8"
+  - "https://academic.oup.com/book/41500/chapter-abstract/352913225"
+  - "https://www.pewresearch.org/religious-landscape-study/2012/08/09/the-worlds-muslims-unity-and-diversity-1-religious-affiliation/"
   - "https://subud.org/areas-and-zones"
   - "https://www.subud.org/wp-content/uploads/2025/07/WSA-ANNUAL-REPORT-2024.pdf"
   - "https://en.mkri.id/download/decision/pdf_Decision_97PUU-XIV2016.pdf"
@@ -785,6 +791,12 @@ La [[shafii|Escuela shafií]] conserva redes de textos y juristas entre Yemen, M
 
 La Universidad Islámica de Medina documenta una vía de circulación internacional de textos y maestros vinculados al [[wahabismo|Wahabismo]]. Para el [[ashari|Asharismo]], los credos de al-Sanusi y sus adaptaciones permiten seguir redes magrebíes, africanas y del Sudeste Asiático. La presencia de una escuela o un texto identifica un centro de actividad y una fecha documentados. [263, 264, 265, 266, 267]
 
+## Círculo de corte y redes modernas de enseñanza
+
+La presencia histórica del [[din-i-ilahi|Din-i Ilahi]] se documenta mediante nombres relacionados con Akbar en la corte mogola. La lista de un cronista da indicios de composición, con un universo distinto de la población del imperio. [274, 275, 276]
+
+Para localizar redes de [[salafismo|Salafismo]] sirven las trayectorias de estudiantes, docentes y asociaciones. Los estudios de Medina, Nigeria e Indonesia permiten comprobar presencias en instituciones concretas. Un recuento de fieles requiere una pregunta de afiliación y una cobertura territorial propias. [263, 277, 278, 279]
+
 ## Fuentes
 
 - Conrad Hackett y colaboradores. [How the Global Religious Landscape Changed From 2010 to 2020](https://www.pewresearch.org/religion/2025/06/09/how-the-global-religious-landscape-changed-from-2010-to-2020/). Pew Research Center, 2025.
@@ -1076,3 +1088,10 @@ La Universidad Islámica de Medina documenta una vía de circulación internacio
 271. Tribunal Constitucional de Indonesia. [Sentencia 97/PUU-XIV/2016](https://en.mkri.id/download/decision/pdf_Decision_97PUU-XIV2016.pdf).
 272. World Subud Association. [WSA Annual Report 2024](https://www.subud.org/wp-content/uploads/2025/07/WSA-ANNUAL-REPORT-2024.pdf).
 273. World Subud Association. [Areas & Zones](https://subud.org/areas-and-zones).
+
+274. Abul Fazl, traducción de H. Blochmann, Asiatic Society. [Āʾīn-i Akbarī, vol. 1](https://persian.packhum.org/text/000702050).
+275. Stephen P. Blake. [Safavid, Mughal, and Ottoman Empires, en Time in Early Modern Islam](https://www.cambridge.org/core/books/time-in-early-modern-islam/safavid-mughal-and-ottoman-empires/9D55F0A0262017473EC8A9A7ED86C508).
+276. John F. Richards. [The Mughal Empire](https://doi.org/10.1017/CBO9780511584060).
+277. Alexander Thurston. [Salafism in Nigeria: Islam, Preaching, and Politics](https://www.cambridge.org/core/books/salafism-in-nigeria/5EC64F70A4BCBD521C64C610A0A05FD8).
+278. Noorhaidi Hasan. [Salafism, Education, and Youth: Saudi Arabia’s Campaign for Wahhabism in Indonesia](https://academic.oup.com/book/41500/chapter-abstract/352913225).
+279. Pew Research Center. [The World’s Muslims: Unity and Diversity, afiliación religiosa](https://www.pewresearch.org/religious-landscape-study/2012/08/09/the-worlds-muslims-unity-and-diversity-1-religious-affiliation/).

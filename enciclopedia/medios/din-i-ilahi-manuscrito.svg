@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="424" viewBox="0 0 880 424" role="img" aria-labelledby="tit desc">
+<title id="tit">Del Mahābhārata al Razmnāma</title><desc id="desc">La traducción, la producción del ejemplar y su conservación tienen fechas propias. [17, 23]</desc>
+<rect width="880" height="424" fill="#faf7ef"/><rect x="17" y="17" width="846" height="390" fill="none" stroke="#cec5b6"/>
+<path d="M37 88H843" stroke="#874a20" stroke-width="2"/><text x="39" y="64" fill="#191d25" font-family="Georgia, serif" font-size="29">Del Mahābhārata al Razmnāma</text>
+<path d="M39 108v118" stroke="#874a20" stroke-width="4"/>
+<text x="53" y="128" fill="#874a20" font-family="Arial, sans-serif" font-size="15">Encargo</text>
+<text x="53" y="158" fill="#191d25" font-family="Georgia, serif" font-size="20">Akbar promueve la traducción</text>
+<text x="53" y="185" fill="#373b40" font-family="Arial, sans-serif" font-size="15">La British Library lo sitúa en 1582.</text>
+<path d="M444 108v118" stroke="#874a20" stroke-width="4"/>
+<text x="458" y="128" fill="#874a20" font-family="Arial, sans-serif" font-size="15">Trabajo</text>
+<text x="458" y="158" fill="#191d25" font-family="Georgia, serif" font-size="20">Equipos de mediación</text>
+<text x="458" y="185" fill="#373b40" font-family="Arial, sans-serif" font-size="15">Intervienen lectores de sánscrito y redactores</text>
+<text x="458" y="204" fill="#373b40" font-family="Arial, sans-serif" font-size="15">persas.</text>
+<path d="M39 251v118" stroke="#874a20" stroke-width="4"/>
+<text x="53" y="271" fill="#874a20" font-family="Arial, sans-serif" font-size="15">Manuscrito</text>
+<text x="53" y="301" fill="#191d25" font-family="Georgia, serif" font-size="20">Hojas ilustradas</text>
+<text x="53" y="328" fill="#373b40" font-family="Arial, sans-serif" font-size="15">Un ejemplar de hacia 1598 conserva la historia</text>
+<text x="53" y="347" fill="#373b40" font-family="Arial, sans-serif" font-size="15">en imágenes.</text>
+<path d="M444 251v118" stroke="#874a20" stroke-width="4"/>
+<text x="458" y="271" fill="#874a20" font-family="Arial, sans-serif" font-size="15">Archivo</text>
+<text x="458" y="301" fill="#191d25" font-family="Georgia, serif" font-size="20">British Library</text>
+<text x="458" y="328" fill="#373b40" font-family="Arial, sans-serif" font-size="15">Se conservan ocho hojas bajo las signaturas Add</text>
+<text x="458" y="347" fill="#373b40" font-family="Arial, sans-serif" font-size="15">Or 2776–2783.</text>
+</svg>

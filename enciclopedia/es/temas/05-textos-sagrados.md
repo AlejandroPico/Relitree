@@ -1,8 +1,13 @@
 ---
 estado: borrador
 fase: E01
-palabras: 5606
+palabras: 5684
 fuentes:
+  - "https://persian.packhum.org/text/000702050"
+  - "https://searcharchives.bl.uk/catalog/032-003271913"
+  - "https://academic.oup.com/book/1728/chapter-abstract/141338114"
+  - "https://www.simonandschuster.com/books/Hadith/Jonathan-A-C-Brown/The-Foundations-of-Islam/9781786073075"
+  - "https://academic.oup.com/book/1728/chapter-abstract/141339526"
   - "https://msubuhfoundation.org/english-our-programs/subvenciones-a-la-wsa/english-history-of-international-archives/?lang=en"
   - "https://www.subudbooks.com/"
   - "https://searcharchives.bl.uk/?f%5Bcollection_area_ssi%5D%5B%5D=Oriental+Manuscripts&f%5Blanguage_ssim%5D%5B%5D=Javanese&f%5Blevel_ssi%5D%5B%5D=File"
@@ -821,6 +826,12 @@ En la [[shafii|Escuela shafií]], la Risala expone cómo emplear las fuentes y e
 
 El Kitab al-tawhid reúne citas en torno a la adoración en el [[wahabismo|Wahabismo]]. En el [[ashari|Asharismo]], al-Luma construye argumentos teológicos y Umm al-Barahin condensa varios de ellos para la enseñanza. Los tres remiten a la revelación mediante géneros de lectura diferentes. [272, 273, 274]
 
+## Traducciones mogolas y crítica de hadices
+
+El [[din-i-ilahi|Din-i Ilahi]] se conoce mediante crónicas y descripciones de corte. El Razmnāma fue una traducción imperial del Mahābhārata al persa. La fecha del encargo y la del manuscrito ilustrado conservado en la British Library corresponden a momentos distintos. [232, 281, 282]
+
+En el [[salafismo|Salafismo]], la evaluación de hadices pasa por el examen del relato, la cadena y sus variantes. La labor editorial de al-Albani permite seguir cómo se trasladaba un juicio de autenticidad a argumentos sobre las prácticas de oración. [283, 284, 285]
+
 ## Fuentes
 
 - UNESCO. [Tradition of Vedic chanting](https://ich.unesco.org/en/RL/vedic-chanting-00062).
@@ -1117,3 +1128,9 @@ El Kitab al-tawhid reúne citas en torno a la adoración en el [[wahabismo|Wahab
 278. British Library. [Javanese manuscripts: records of serat and suluk](https://searcharchives.bl.uk/?f%5Bcollection_area_ssi%5D%5B%5D=Oriental+Manuscripts&f%5Blanguage_ssim%5D%5B%5D=Javanese&f%5Blevel_ssi%5D%5B%5D=File).
 279. Subud Publications International. [Subud Books: catálogo y archivo editorial](https://www.subudbooks.com/).
 280. Muhammad Subuh Foundation. [History of International Archives](https://msubuhfoundation.org/english-our-programs/subvenciones-a-la-wsa/english-history-of-international-archives/?lang=en).
+
+281. Abul Fazl, traducción de H. Blochmann, Asiatic Society. [Āʾīn-i Akbarī, vol. 1](https://persian.packhum.org/text/000702050).
+282. British Library. [Hojas del Razmnāma, Add Or 2776–2783](https://searcharchives.bl.uk/catalog/032-003271913).
+283. Bernard Haykel. [On the Nature of Salafi Thought and Action](https://academic.oup.com/book/1728/chapter-abstract/141338114).
+284. Jonathan A. C. Brown. [Hadith: Muhammad’s Legacy in the Medieval and Modern World](https://www.simonandschuster.com/books/Hadith/Jonathan-A-C-Brown/The-Foundations-of-Islam/9781786073075).
+285. Stéphane Lacroix. [Between Revolution and Apoliticism: Nasir al-Din al-Albani](https://academic.oup.com/book/1728/chapter-abstract/141339526).

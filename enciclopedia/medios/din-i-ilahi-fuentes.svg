@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="424" viewBox="0 0 880 424" role="img" aria-labelledby="tit desc">
+<title id="tit">Cuatro voces sobre la corte</title><desc id="desc">La fecha, el lugar y el público de cada obra orientan su lectura. [2, 3, 16, 21]</desc>
+<rect width="880" height="424" fill="#faf7ef"/><rect x="17" y="17" width="846" height="390" fill="none" stroke="#cec5b6"/>
+<path d="M37 88H843" stroke="#874a20" stroke-width="2"/><text x="39" y="64" fill="#191d25" font-family="Georgia, serif" font-size="29">Cuatro voces sobre la corte</text>
+<path d="M39 108v118" stroke="#874a20" stroke-width="4"/>
+<text x="53" y="128" fill="#874a20" font-family="Arial, sans-serif" font-size="15">Crónica oficial</text>
+<text x="53" y="158" fill="#191d25" font-family="Georgia, serif" font-size="20">Abul Fazl</text>
+<text x="53" y="185" fill="#373b40" font-family="Arial, sans-serif" font-size="15">Regulaciones, jerarquía y elogio del</text>
+<text x="53" y="204" fill="#373b40" font-family="Arial, sans-serif" font-size="15">discernimiento imperial.</text>
+<path d="M444 108v118" stroke="#874a20" stroke-width="4"/>
+<text x="458" y="128" fill="#874a20" font-family="Arial, sans-serif" font-size="15">Crónica crítica</text>
+<text x="458" y="158" fill="#191d25" font-family="Georgia, serif" font-size="20">Badauni</text>
+<text x="458" y="185" fill="#373b40" font-family="Arial, sans-serif" font-size="15">Testimonio de un servidor contrario a cambios</text>
+<text x="458" y="204" fill="#373b40" font-family="Arial, sans-serif" font-size="15">religiosos.</text>
+<path d="M39 251v118" stroke="#874a20" stroke-width="4"/>
+<text x="53" y="271" fill="#874a20" font-family="Arial, sans-serif" font-size="15">Relación jesuita</text>
+<text x="53" y="301" fill="#191d25" font-family="Georgia, serif" font-size="20">Monserrate</text>
+<text x="53" y="328" fill="#373b40" font-family="Arial, sans-serif" font-size="15">Itinerario y audiencias desde el punto de vista</text>
+<text x="53" y="347" fill="#373b40" font-family="Arial, sans-serif" font-size="15">de la misión.</text>
+<path d="M444 251v118" stroke="#874a20" stroke-width="4"/>
+<text x="458" y="271" fill="#874a20" font-family="Arial, sans-serif" font-size="15">Tratado en persa</text>
+<text x="458" y="301" fill="#191d25" font-family="Georgia, serif" font-size="20">Dabistān-i Maẕāhib</text>
+<text x="458" y="328" fill="#373b40" font-family="Arial, sans-serif" font-size="15">Memoria y clasificación de religiones en el</text>
+<text x="458" y="347" fill="#373b40" font-family="Arial, sans-serif" font-size="15">siglo XVII.</text>
+</svg>

@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="424" viewBox="0 0 880 424" role="img" aria-labelledby="tit desc">
+<title id="tit">Cronologías de la referencia salafí</title><desc id="desc">El atlas reúne antecedentes intelectuales e instituciones modernas con fechas distintas. [1, 2, 3, 18]</desc>
+<rect width="880" height="424" fill="#faf7ef"/><rect x="17" y="17" width="846" height="390" fill="none" stroke="#cec5b6"/>
+<path d="M37 88H843" stroke="#245762" stroke-width="2"/><text x="39" y="64" fill="#191d25" font-family="Georgia, serif" font-size="29">Cronologías de la referencia salafí</text>
+<path d="M39 108v118" stroke="#245762" stroke-width="4"/>
+<text x="53" y="128" fill="#245762" font-family="Arial, sans-serif" font-size="15">Islam temprano</text>
+<text x="53" y="158" fill="#191d25" font-family="Georgia, serif" font-size="20">Primeras generaciones</text>
+<text x="53" y="185" fill="#373b40" font-family="Arial, sans-serif" font-size="15">Modelo de conducta invocado por las corrientes</text>
+<text x="53" y="204" fill="#373b40" font-family="Arial, sans-serif" font-size="15">salafíes.</text>
+<path d="M444 108v118" stroke="#245762" stroke-width="4"/>
+<text x="458" y="128" fill="#245762" font-family="Arial, sans-serif" font-size="15">Edad Media</text>
+<text x="458" y="158" fill="#191d25" font-family="Georgia, serif" font-size="20">Lecturas de autoridades</text>
+<text x="458" y="185" fill="#373b40" font-family="Arial, sans-serif" font-size="15">Ibn Hanbal e Ibn Taymiyya sirven de referencia</text>
+<text x="458" y="204" fill="#373b40" font-family="Arial, sans-serif" font-size="15">posterior.</text>
+<path d="M39 251v118" stroke="#245762" stroke-width="4"/>
+<text x="53" y="271" fill="#245762" font-family="Arial, sans-serif" font-size="15">1898</text>
+<text x="53" y="301" fill="#191d25" font-family="Georgia, serif" font-size="20">Revista al-Manār</text>
+<text x="53" y="328" fill="#373b40" font-family="Arial, sans-serif" font-size="15">Rashid Rida abre un espacio editorial en El</text>
+<text x="53" y="347" fill="#373b40" font-family="Arial, sans-serif" font-size="15">Cairo.</text>
+<path d="M444 251v118" stroke="#245762" stroke-width="4"/>
+<text x="458" y="271" fill="#245762" font-family="Arial, sans-serif" font-size="15">1926</text>
+<text x="458" y="301" fill="#191d25" font-family="Georgia, serif" font-size="20">Ansar al-Sunna en Egipto</text>
+<text x="458" y="328" fill="#373b40" font-family="Arial, sans-serif" font-size="15">Un hito de organización de la enseñanza y</text>
+<text x="458" y="347" fill="#373b40" font-family="Arial, sans-serif" font-size="15">difusión.</text>
+</svg>

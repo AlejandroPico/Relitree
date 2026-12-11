@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="424" viewBox="0 0 880 424" role="img" aria-labelledby="tit desc">
+<title id="tit">La unidad de cada recuento</title><desc id="desc">Los datos requieren una fecha, territorio y definición de a quién se cuenta. [11, 13, 18, 25, 31]</desc>
+<rect width="880" height="424" fill="#faf7ef"/><rect x="17" y="17" width="846" height="390" fill="none" stroke="#cec5b6"/>
+<path d="M37 88H843" stroke="#245762" stroke-width="2"/><text x="39" y="64" fill="#191d25" font-family="Georgia, serif" font-size="29">La unidad de cada recuento</text>
+<path d="M39 108v118" stroke="#245762" stroke-width="4"/>
+<text x="53" y="128" fill="#245762" font-family="Arial, sans-serif" font-size="15">Encuesta</text>
+<text x="53" y="158" fill="#191d25" font-family="Georgia, serif" font-size="20">Identidad declarada</text>
+<text x="53" y="185" fill="#373b40" font-family="Arial, sans-serif" font-size="15">Depende de las preguntas y de la cobertura</text>
+<text x="53" y="204" fill="#373b40" font-family="Arial, sans-serif" font-size="15">muestral.</text>
+<path d="M444 108v118" stroke="#245762" stroke-width="4"/>
+<text x="458" y="128" fill="#245762" font-family="Arial, sans-serif" font-size="15">Matrícula</text>
+<text x="458" y="158" fill="#191d25" font-family="Georgia, serif" font-size="20">Participación educativa</text>
+<text x="458" y="185" fill="#373b40" font-family="Arial, sans-serif" font-size="15">Cuenta a estudiantes según el registro de un</text>
+<text x="458" y="204" fill="#373b40" font-family="Arial, sans-serif" font-size="15">centro.</text>
+<path d="M39 251v118" stroke="#245762" stroke-width="4"/>
+<text x="53" y="271" fill="#245762" font-family="Arial, sans-serif" font-size="15">Elección</text>
+<text x="53" y="301" fill="#191d25" font-family="Georgia, serif" font-size="20">Votos emitidos</text>
+<text x="53" y="328" fill="#373b40" font-family="Arial, sans-serif" font-size="15">Mide apoyo político en una convocatoria</text>
+<text x="53" y="347" fill="#373b40" font-family="Arial, sans-serif" font-size="15">determinada.</text>
+<path d="M444 251v118" stroke="#245762" stroke-width="4"/>
+<text x="458" y="271" fill="#245762" font-family="Arial, sans-serif" font-size="15">Presencia</text>
+<text x="458" y="301" fill="#191d25" font-family="Georgia, serif" font-size="20">Redes documentadas</text>
+<text x="458" y="328" fill="#373b40" font-family="Arial, sans-serif" font-size="15">Localiza grupos o instituciones en un período</text>
+<text x="458" y="347" fill="#373b40" font-family="Arial, sans-serif" font-size="15">concreto.</text>
+</svg>

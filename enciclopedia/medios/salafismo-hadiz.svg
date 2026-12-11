@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="424" viewBox="0 0 880 424" role="img" aria-labelledby="tit desc">
+<title id="tit">Del relato a una recomendación</title><desc id="desc">El recorrido permite localizar en qué punto discrepan los lectores. [4, 13, 16, 21]</desc>
+<rect width="880" height="424" fill="#faf7ef"/><rect x="17" y="17" width="846" height="390" fill="none" stroke="#cec5b6"/>
+<path d="M37 88H843" stroke="#245762" stroke-width="2"/><text x="39" y="64" fill="#191d25" font-family="Georgia, serif" font-size="29">Del relato a una recomendación</text>
+<path d="M39 108v118" stroke="#245762" stroke-width="4"/>
+<text x="53" y="128" fill="#245762" font-family="Arial, sans-serif" font-size="15">Texto</text>
+<text x="53" y="158" fill="#191d25" font-family="Georgia, serif" font-size="20">Relato transmitido</text>
+<text x="53" y="185" fill="#373b40" font-family="Arial, sans-serif" font-size="15">Registra palabras, actos u otros precedentes</text>
+<text x="53" y="204" fill="#373b40" font-family="Arial, sans-serif" font-size="15">atribuidos.</text>
+<path d="M444 108v118" stroke="#245762" stroke-width="4"/>
+<text x="458" y="128" fill="#245762" font-family="Arial, sans-serif" font-size="15">Cadena</text>
+<text x="458" y="158" fill="#191d25" font-family="Georgia, serif" font-size="20">Personas que lo transmiten</text>
+<text x="458" y="185" fill="#373b40" font-family="Arial, sans-serif" font-size="15">Se valoran la fiabilidad y la continuidad.</text>
+<path d="M39 251v118" stroke="#245762" stroke-width="4"/>
+<text x="53" y="271" fill="#245762" font-family="Arial, sans-serif" font-size="15">Edición</text>
+<text x="53" y="301" fill="#191d25" font-family="Georgia, serif" font-size="20">Selección y anotación</text>
+<text x="53" y="328" fill="#373b40" font-family="Arial, sans-serif" font-size="15">Las referencias conservan versiones y juicios de</text>
+<text x="53" y="347" fill="#373b40" font-family="Arial, sans-serif" font-size="15">especialistas.</text>
+<path d="M444 251v118" stroke="#245762" stroke-width="4"/>
+<text x="458" y="271" fill="#245762" font-family="Arial, sans-serif" font-size="15">Práctica</text>
+<text x="458" y="301" fill="#191d25" font-family="Georgia, serif" font-size="20">Clases y aprendizaje</text>
+<text x="458" y="328" fill="#373b40" font-family="Arial, sans-serif" font-size="15">La recomendación se explica en circunstancias</text>
+<text x="458" y="347" fill="#373b40" font-family="Arial, sans-serif" font-size="15">concretas.</text>
+</svg>

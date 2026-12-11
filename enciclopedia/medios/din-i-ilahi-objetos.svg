@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="424" viewBox="0 0 880 424" role="img" aria-labelledby="tit desc">
+<title id="tit">Qué acredita cada objeto</title><desc id="desc">Cada tipo de testimonio permite verificar hechos de alcance diferente. [11, 12, 23, 29]</desc>
+<rect width="880" height="424" fill="#faf7ef"/><rect x="17" y="17" width="846" height="390" fill="none" stroke="#cec5b6"/>
+<path d="M37 88H843" stroke="#874a20" stroke-width="2"/><text x="39" y="64" fill="#191d25" font-family="Georgia, serif" font-size="29">Qué acredita cada objeto</text>
+<path d="M39 108v118" stroke="#874a20" stroke-width="4"/>
+<text x="53" y="128" fill="#874a20" font-family="Arial, sans-serif" font-size="15">Moneda</text>
+<text x="53" y="158" fill="#191d25" font-family="Georgia, serif" font-size="20">Emisión fechada</text>
+<text x="53" y="185" fill="#373b40" font-family="Arial, sans-serif" font-size="15">Taller y leyenda ayudan a situar un uso</text>
+<text x="53" y="204" fill="#373b40" font-family="Arial, sans-serif" font-size="15">material.</text>
+<path d="M444 108v118" stroke="#874a20" stroke-width="4"/>
+<text x="458" y="128" fill="#874a20" font-family="Arial, sans-serif" font-size="15">Folio</text>
+<text x="458" y="158" fill="#191d25" font-family="Georgia, serif" font-size="20">Producción de una copia</text>
+<text x="458" y="185" fill="#373b40" font-family="Arial, sans-serif" font-size="15">Ilustra una escena en el marco de un encargo.</text>
+<path d="M39 251v118" stroke="#874a20" stroke-width="4"/>
+<text x="53" y="271" fill="#874a20" font-family="Arial, sans-serif" font-size="15">Santuario</text>
+<text x="53" y="301" fill="#191d25" font-family="Georgia, serif" font-size="20">Práctica vinculada a un lugar</text>
+<text x="53" y="328" fill="#373b40" font-family="Arial, sans-serif" font-size="15">Arquitectura y memoria permiten seguir una</text>
+<text x="53" y="347" fill="#373b40" font-family="Arial, sans-serif" font-size="15">trayectoria local.</text>
+<path d="M444 251v118" stroke="#874a20" stroke-width="4"/>
+<text x="458" y="271" fill="#874a20" font-family="Arial, sans-serif" font-size="15">Pintura de corte</text>
+<text x="458" y="301" fill="#191d25" font-family="Georgia, serif" font-size="20">Representación retrospectiva</text>
+<text x="458" y="328" fill="#373b40" font-family="Arial, sans-serif" font-size="15">La fecha del episodio se distingue de la de la</text>
+<text x="458" y="347" fill="#373b40" font-family="Arial, sans-serif" font-size="15">miniatura.</text>
+</svg>

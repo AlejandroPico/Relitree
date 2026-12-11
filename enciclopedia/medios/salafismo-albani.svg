@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="424" viewBox="0 0 880 424" role="img" aria-labelledby="tit desc">
+<title id="tit">El itinerario de al-Albani</title><desc id="desc">Los desplazamientos ayudan a seguir sus libros, interlocutores y aulas. [9, 16, 21, 25]</desc>
+<rect width="880" height="424" fill="#faf7ef"/><rect x="17" y="17" width="846" height="390" fill="none" stroke="#cec5b6"/>
+<path d="M37 88H843" stroke="#245762" stroke-width="2"/><text x="39" y="64" fill="#191d25" font-family="Georgia, serif" font-size="29">El itinerario de al-Albani</text>
+<path d="M39 108v118" stroke="#245762" stroke-width="4"/>
+<text x="53" y="128" fill="#245762" font-family="Arial, sans-serif" font-size="15">Albania</text>
+<text x="53" y="158" fill="#191d25" font-family="Georgia, serif" font-size="20">Lugar de nacimiento</text>
+<text x="53" y="185" fill="#373b40" font-family="Arial, sans-serif" font-size="15">Punto de partida biográfico.</text>
+<path d="M444 108v118" stroke="#245762" stroke-width="4"/>
+<text x="458" y="128" fill="#245762" font-family="Arial, sans-serif" font-size="15">Siria</text>
+<text x="458" y="158" fill="#191d25" font-family="Georgia, serif" font-size="20">Estudio y publicaciones</text>
+<text x="458" y="185" fill="#373b40" font-family="Arial, sans-serif" font-size="15">Una parte sustancial de su trabajo de crítica</text>
+<text x="458" y="204" fill="#373b40" font-family="Arial, sans-serif" font-size="15">del hadiz.</text>
+<path d="M39 251v118" stroke="#245762" stroke-width="4"/>
+<text x="53" y="271" fill="#245762" font-family="Arial, sans-serif" font-size="15">Arabia</text>
+<text x="53" y="301" fill="#191d25" font-family="Georgia, serif" font-size="20">Docencia en Medina</text>
+<text x="53" y="328" fill="#373b40" font-family="Arial, sans-serif" font-size="15">Controversias y vínculos en el medio</text>
+<text x="53" y="347" fill="#373b40" font-family="Arial, sans-serif" font-size="15">universitario.</text>
+<path d="M444 251v118" stroke="#245762" stroke-width="4"/>
+<text x="458" y="271" fill="#245762" font-family="Arial, sans-serif" font-size="15">Jordania</text>
+<text x="458" y="301" fill="#191d25" font-family="Georgia, serif" font-size="20">Última etapa</text>
+<text x="458" y="328" fill="#373b40" font-family="Arial, sans-serif" font-size="15">Enseñanza y circulación posterior de sus obras.</text>
+</svg>

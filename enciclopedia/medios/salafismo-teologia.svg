@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="424" viewBox="0 0 880 424" role="img" aria-labelledby="tit desc">
+<title id="tit">Tres ámbitos del tawḥīd</title><desc id="desc">La clasificación ayuda a seguir el contenido de muchos manuales y debates. [1, 4, 7, 9]</desc>
+<rect width="880" height="424" fill="#faf7ef"/><rect x="17" y="17" width="846" height="390" fill="none" stroke="#cec5b6"/>
+<path d="M37 88H843" stroke="#245762" stroke-width="2"/><text x="39" y="64" fill="#191d25" font-family="Georgia, serif" font-size="29">Tres ámbitos del tawḥīd</text>
+<path d="M39 108v118" stroke="#245762" stroke-width="4"/>
+<text x="53" y="128" fill="#245762" font-family="Arial, sans-serif" font-size="15">Rubūbiyya</text>
+<text x="53" y="158" fill="#191d25" font-family="Georgia, serif" font-size="20">Soberanía divina</text>
+<text x="53" y="185" fill="#373b40" font-family="Arial, sans-serif" font-size="15">Creación, sustento y señorío de Dios.</text>
+<path d="M444 108v118" stroke="#245762" stroke-width="4"/>
+<text x="458" y="128" fill="#245762" font-family="Arial, sans-serif" font-size="15">Ulūhiyya</text>
+<text x="458" y="158" fill="#191d25" font-family="Georgia, serif" font-size="20">Adoración exclusiva</text>
+<text x="458" y="185" fill="#373b40" font-family="Arial, sans-serif" font-size="15">La súplica y el culto tienen a Dios como</text>
+<text x="458" y="204" fill="#373b40" font-family="Arial, sans-serif" font-size="15">destinatario.</text>
+<path d="M39 251v118" stroke="#245762" stroke-width="4"/>
+<text x="53" y="271" fill="#245762" font-family="Arial, sans-serif" font-size="15">Asmāʾ wa-ṣifāt</text>
+<text x="53" y="301" fill="#191d25" font-family="Georgia, serif" font-size="20">Nombres y atributos</text>
+<text x="53" y="328" fill="#373b40" font-family="Arial, sans-serif" font-size="15">Se parte de las formas en que los textos hablan</text>
+<text x="53" y="347" fill="#373b40" font-family="Arial, sans-serif" font-size="15">de Dios.</text>
+<path d="M444 251v118" stroke="#245762" stroke-width="4"/>
+<text x="458" y="271" fill="#245762" font-family="Arial, sans-serif" font-size="15">Aplicación</text>
+<text x="458" y="301" fill="#191d25" font-family="Georgia, serif" font-size="20">Valoración de una práctica</text>
+<text x="458" y="328" fill="#373b40" font-family="Arial, sans-serif" font-size="15">Importan el acto, a quién se dirige y lo que se</text>
+<text x="458" y="347" fill="#373b40" font-family="Arial, sans-serif" font-size="15">espera de él.</text>
+</svg>

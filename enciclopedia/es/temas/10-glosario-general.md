@@ -1,8 +1,16 @@
 ---
 estado: borrador
 fase: E01
-palabras: 5430
+palabras: 5517
 fuentes:
+  - "https://www.iranicaonline.org/articles/akbar-i-mughal-india/"
+  - "https://doi.org/10.1093/oxfordhb/9780190222642.013.5"
+  - "https://www.cambridge.org/core/books/time-in-early-modern-islam/safavid-mughal-and-ottoman-empires/9D55F0A0262017473EC8A9A7ED86C508"
+  - "https://www.cambridge.org/core/journals/modern-asian-studies/article/abs/sulhi-kull-as-an-oath-of-peace-mughal-political-theology-in-history-theory-and-comparison/B64FBDE2F68E01754879B034927D7DC5"
+  - "https://doi.org/10.1017/S0026749X21000044"
+  - "https://academic.oup.com/edited-volume/62249/chapter-abstract/551360049"
+  - "https://doi.org/10.1080/10576100500497004"
+  - "https://www.cambridge.org/core/books/salafism-in-jordan/5BD8E6EBE697E901A2315540BF0E79ED"
   - "https://www.lunduniversity.lu.se/publication/a4217088-424a-418d-9cea-36c82646f1b5"
   - "https://subud.org/"
   - "https://ecommons.cornell.edu/entities/publication/be54a4e7-6a9e-410b-af2e-241d46daee58"
@@ -901,7 +909,7 @@ Masortí designa una red vinculada al [[judaismo-conservador|judaísmo conservad
 
 ## Renovación y autoridad contemporánea
 
-**Salafiyya.** Denominación de usos modernos diversos, vinculada a la autoridad de los predecesores piadosos. Véase [[islam/imperios-guerras-y-epoca-moderna/reformismo-y-salafismo|reformismo y salafismo]] para el estudio de sus usos históricos. [241]
+**Salafiyya.** Denominación de usos modernos diversos, vinculada a la autoridad de los predecesores piadosos. Véase [[islam/imperios-guerras-y-epoca-moderna/reformismo-y-salafismo|reformismo y salafismo]] para el estudio de sus usos históricos. Véase [[salafismo|Salafismo]] para su uso en redes contemporáneas concretas. [241]
 
 **Silsila.** Cadena de filiación y autoridad espiritual. En el recorrido de los [[islam/imperios-guerras-y-epoca-moderna/grandes-maestros-sufies|grandes maestros sufíes]] se distingue el vínculo reconocido por una comunidad de la evidencia de un encuentro biográfico. [242, 243]
 
@@ -934,6 +942,14 @@ Samá (samāʿ) designa la audición devocional en diversos ámbitos sufíes. El
 ## Tekke, meydan y sofra
 
 Tekke designa una casa de una orden sufí. Se usa también el árabe zawiya, como en la [[sanusiyya|Sanusiyya]], cuyas casas combinaban enseñanza y hospitalidad [273]. En el [[bektashi|bektashismo]], meydan designa el espacio de la ceremonia y sofra la mesa compartida, que puede incluir servicio, recitación y conversación. [264, 265]
+
+## Discipulado mogol y método religioso
+
+**Tawḥīd-i ilāhī.** «Unidad divina» o «monoteísmo divino», denominación vinculada al [[din-i-ilahi|Din-i Ilahi]] de Akbar. Su uso histórico debe situarse en el contexto de la fuente y del discipulado imperial. [288, 289, 290]
+
+**Ṣulḥ-i kull.** «Paz con todos», principio de autoridad y convivencia debatido en la historia mogola. Véase el contexto de gobierno en [[din-i-ilahi|Din-i Ilahi]]. [291, 292]
+
+**Manhaj.** Método o camino. En debates del [[salafismo|Salafismo]] puede señalar cómo el credo se aplica a la selección de maestros, la cooperación y la participación pública. [293, 294, 295]
 
 ## Fuentes
 
@@ -1245,3 +1261,12 @@ Tekke designa una casa de una orden sufí. Se usa también el árabe zawiya, com
 285. Paul Stange. [The Logic of Rasa in Java](https://ecommons.cornell.edu/entities/publication/be54a4e7-6a9e-410b-af2e-241d46daee58).
 286. World Subud Association. [The World Subud Association](https://subud.org/).
 287. Antoon Geels. [Subud and the Javanese Mystical Tradition](https://www.lunduniversity.lu.se/publication/a4217088-424a-418d-9cea-36c82646f1b5).
+
+288. Encyclopaedia Iranica. [Akbar I](https://www.iranicaonline.org/articles/akbar-i-mughal-india/).
+289. A. Azfar Moin. [Millennial Sovereignty and the Mughal Dynasty](https://doi.org/10.1093/oxfordhb/9780190222642.013.5).
+290. Stephen P. Blake. [Safavid, Mughal, and Ottoman Empires, en Time in Early Modern Islam](https://www.cambridge.org/core/books/time-in-early-modern-islam/safavid-mughal-and-ottoman-empires/9D55F0A0262017473EC8A9A7ED86C508).
+291. A. Azfar Moin. [Sulh-i kull as an Oath of Peace](https://www.cambridge.org/core/journals/modern-asian-studies/article/abs/sulhi-kull-as-an-oath-of-peace-mughal-political-theology-in-history-theory-and-comparison/B64FBDE2F68E01754879B034927D7DC5).
+292. Jos Gommans y Said Reza Huseini. [Neoplatonism and the Pax Mongolica in the Making of Ṣulḥ-i Kull](https://doi.org/10.1017/S0026749X21000044).
+293. Joas Wagemakers. [Salafism, Oxford Research Encyclopedia of Religion](https://academic.oup.com/edited-volume/62249/chapter-abstract/551360049).
+294. Quintan Wiktorowicz. [Anatomy of the Salafi Movement](https://doi.org/10.1080/10576100500497004).
+295. Joas Wagemakers. [Salafism in Jordan: Political Islam in a Quietist Community](https://www.cambridge.org/core/books/salafism-in-jordan/5BD8E6EBE697E901A2315540BF0E79ED).
