@@ -1,4 +1,5 @@
 import { ChangeDetectionStrategy, Component, DestroyRef, ElementRef, HostListener, computed, effect, inject, signal, viewChild } from '@angular/core';
+import { CRITERIOS_ASPECTOS } from './aspectos';
 import { NgTemplateOutlet } from '@angular/common';
 import { Datos, Religion } from './datos';
 import { Estado } from './estado';
@@ -34,6 +35,7 @@ export class App {
   editorWeb = 'https://alejandropico.github.io/Editor/'; editorRepo = 'https://github.com/AlejandroPico/Editor';
   temas: Tema[] = ['dia', 'tarde', 'noche', 'auto'];
   readonly vistas = VISTAS;
+  readonly criteriosAspectos = CRITERIOS_ASPECTOS;
   panel = signal<Panel>(null);
   readonly menuContextual = signal<{ x: number; y: number } | null>(null);
   readonly leyendaFijada = signal(false);
@@ -92,7 +94,7 @@ export class App {
   abrir(p: Panel) { this.panel.set(this.panel() === p ? null : p); if (p === 'buscar') setTimeout(() => document.querySelector<HTMLInputElement>('.buscador input')?.focus()); }
   info(e: MouseEvent) { this.abrir(e.altKey ? 'herramientas' : 'acerca'); }
   ir(r: Religion) { this.panel.set(null); this.consulta.set(''); this.estado.elegir(r, this.estado.esLienzo()); }
-  color(r: Religion) { return this.datos.region.get(r.region)!.color; }
+  color(r: Religion) { return this.estado.color(r); }
   cambiarVista(vista: Visualizacion) {
     this.cerrarContexto();
     this.panel.set(null);

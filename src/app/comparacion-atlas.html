@@ -1,7 +1,7 @@
 <section class="atlas-vista">
   <header class="atlas-cabecera">
     <h2>{{ i18n.t(dispersion() ? 'antiguedad' : 'aluvial') }}</h2>
-    <p>{{ i18n.t(dispersion() ? 'lecturaAntiguedad' : 'lecturaAluvial') }}</p>
+    <p>{{ i18n.t(dispersion() ? 'lecturaAntiguedad' : estado.agruparAspectos() ? 'aspectosAluvial' : 'lecturaAluvial') }}</p>
     <div class="atlas-controles">
       <button type="button" (click)="ajustarZoom(1 / 1.25)" [disabled]="zoom() <= 100" [attr.aria-label]="i18n.t('atlasAlejar')">−</button>
       <button type="button" (click)="restablecer()" [attr.aria-label]="i18n.t('restablecerVista')">{{ zoom() }}%</button>
@@ -72,7 +72,14 @@
               (click)="elegirBloque(b.id)" (keydown.enter)="elegirBloque(b.id)"
               (keydown.space)="$event.preventDefault(); elegirBloque(b.id)">
               <title>{{ b.nombre }} · {{ b.elementos.length }}</title>
-              <rect [attr.x]="b.x" [attr.y]="b.y" width="12" [attr.height]="b.alto" [attr.fill]="b.color"/>
+              @if (b.segmentos; as segmentos) {
+                @for (s of segmentos; track s.id) {
+                  <rect [attr.x]="b.x" [attr.y]="b.y + b.alto * s.desde" width="12"
+                    [attr.height]="b.alto * (s.hasta - s.desde)" [attr.fill]="s.color"/>
+                }
+              } @else {
+                <rect [attr.x]="b.x" [attr.y]="b.y" width="12" [attr.height]="b.alto" [attr.fill]="b.color"/>
+              }
               <text class="atlas-nombre" [attr.x]="b.x + 17" [attr.y]="b.y + b.alto / 2 + 4">{{ b.nombre }}</text>
             </g>
           }

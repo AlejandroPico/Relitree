@@ -17,7 +17,7 @@ const CAMARAS = {
   globo: { giro: -.48, inclinacion: .32, zoom: 1, panX: 0, panY: 0 },
   estratos: { giro: -.36, inclinacion: -.29, zoom: 1, panX: 0, panY: 0 },
 };
-interface NodoAtlas { punto: Vector3; color: string; nombre: string; radio: number; r?: Religion; region?: Region; }
+interface NodoAtlas { punto: Vector3; color: string; nombre: string; radio: number; r?: Religion; region?: Region; segmentos?: ReturnType<Estado['segmentosAspectos']>; }
 interface CaminoAtlas {
   puntos: Vector3[];
   color: string;
@@ -82,12 +82,12 @@ export class EspacioAtlas {
     const escala = this.estado.escalaGrosorFieles();
     const caminos: CaminoAtlas[] = this.relaciones().filter(r => ids.has(r.origen) && ids.has(r.destino)).map(rel => {
       const destino = this.d.porId.get(rel.destino)!;
-      return { rel, influencia: rel.clase === 'influencia', color: this.d.region.get(destino.region)!.color,
+      return { rel, influencia: rel.clase === 'influencia', color: this.estado.color(destino),
         puntos: arcoEstratos(this.posiciones.get(rel.origen)!, this.posiciones.get(rel.destino)!),
         ancho: escala ? (rel.principal ? 1 : .65) * (1.3 + 5.7 * escala(destino.fieles)) : (rel.principal ? 1.65 : 1.05) };
     });
     const nodos: NodoAtlas[] = elementos.map(r => ({
-      r, punto: this.posiciones.get(r.id)!, color: this.d.region.get(r.region)!.color,
+      r, punto: this.posiciones.get(r.id)!, color: this.estado.color(r),
       nombre: r.nombre, radio: 1.8 + r.importancia * .65,
     }));
     return { caminos, nodos };
@@ -121,7 +121,8 @@ export class EspacioAtlas {
     });
     const nodos: NodoAtlas[] = this.d.regiones.filter(r => porRegion.has(r.id)).map(region => {
       const [lon, lat] = MARCADORES[region.id];
-      return { punto: esfera(lon, lat, 1.014), color: region.color, nombre: region.nombre, radio: 6, region };
+      return { punto: esfera(lon, lat, 1.014), color: region.color, nombre: region.nombre, radio: this.estado.capaAspectos() ? 9 : 6, region,
+        segmentos: this.estado.segmentosAspectos(porRegion.get(region.id)!) };
     });
     return { haces, caminos, nodos, porRegion };
   });
@@ -308,6 +309,13 @@ export class EspacioAtlas {
       ctx.strokeStyle = seleccionado ? acento : fondo;
       ctx.lineWidth = seleccionado ? 2 : 1;
       ctx.stroke();
+      for (const segmento of nodo.segmentos ?? []) {
+        ctx.beginPath();
+        ctx.arc(p.x, p.y, radio - 2, (segmento.desde - .25) * Math.PI * 2, (segmento.hasta - .25) * Math.PI * 2);
+        ctx.strokeStyle = segmento.color;
+        ctx.lineWidth = 3;
+        ctx.stroke();
+      }
       if (nodo.region || seleccionado) {
         ctx.font = '600 11px system-ui, sans-serif';
         ctx.lineWidth = 3;

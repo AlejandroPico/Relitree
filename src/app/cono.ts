@@ -80,6 +80,7 @@ export class Cono {
     });
     effect(() => {
       this.escena();
+      this.estado.capaAspectos(); this.estado.criterioAspectos();
       this.estado.capaRejilla();
       this.estado.capaInfluencias();
       this.estado.escalaGrosorFieles();
@@ -213,7 +214,7 @@ export class Cono {
         (!interactiva || (relacion ? relacion === interactiva : foco.has(interactiva.origen))));
       const avanzada = profundidad > -.12;
       ctx.globalAlpha = destacada ? (avanzada ? 1 : .42) * (trazo.clase === 'influencia' ? .4 : .8) : .1;
-      ctx.strokeStyle = this.datos.region.get(r.region)!.color;
+      ctx.strokeStyle = this.estado.color(r);
       const principal = trazo.clase === 'rama' || trazo.clase === 'vida';
       const base = escala ? .9 + 4.7 * escala(r.fieles) : 1.3;
       ctx.lineWidth = acotar(base * (principal ? 1 : .58) * Math.sqrt(this.zoom), principal ? .8 : .55, principal ? 10 : 6);
@@ -240,7 +241,7 @@ export class Cono {
     }).sort((a, b) => a.punto.z - b.punto.z);
 
     for (const { nodo, punto, radio } of puntos) {
-      const r = nodo.r, color = this.datos.region.get(r.region)!.color, elegida = r.id === seleccion;
+      const r = nodo.r, color = this.estado.color(r), elegida = r.id === seleccion;
       ctx.globalAlpha = foco && !foco.has(r.id) ? .22 : punto.z >= -.25 || elegida ? 1 : .53;
       ctx.beginPath();
       ctx.arc(punto.x, punto.y, radio, 0, VUELTA);

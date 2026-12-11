@@ -54,6 +54,21 @@ small { color: var(--tenue); font-size: 11.5px; margin-left: auto; padding-left:
 .filtros { width: 380px; }
 .filtros label { display: flex; align-items: center; gap: 9px; padding: 4px 0; cursor: pointer; }
 .filtros input[type=checkbox], .filtros input[type=range] { accent-color: var(--acento); }
+.controles-aspectos { padding: 2px 0 7px 23px; }
+.controles-aspectos label:has(select) { justify-content: space-between; }
+.controles-aspectos select {
+  max-width: 62%; min-width: 0; color: var(--texto); background: var(--barra);
+  padding: 4px; border: 1px solid color-mix(in srgb, var(--texto) 22%, transparent); font: inherit;
+}
+.nota-aspectos { color: var(--tenue); font-size: 12px; margin: 4px 0 0; }
+.fichas .aspecto-en-leyenda[aria-pressed="true"] { outline: 1px solid var(--acento); border-radius: 0; }
+.perfil-aspectos { margin: 0; font-size: 12.5px; }
+.perfil-aspectos > div { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.25fr); gap: 7px; padding: 3px 0; }
+.perfil-aspectos dt { color: var(--tenue); }
+.perfil-aspectos dd { margin: 0; }
+.perfil-aspectos i, .vis-entrada i, .atlas-lista i {
+  display: inline-block; flex: none; width: 8px; height: 8px; border-radius: 50%; margin-right: 7px;
+}
 .filtros .rango { justify-content: space-between; } .filtros .rango input { flex: 1; margin: 0 10px; }
 .fichas { display: flex; flex-wrap: wrap; gap: 4px 6px; }
 .fichas button, .fichas span { border: 0; background: none; padding: 4px 8px; border-radius: 8px; display: inline-flex; align-items: center; gap: 7px; font-size: 12.5px; }
@@ -499,14 +514,17 @@ app-root { --alto-barra-explorador: 48px; }
 .vis-matriz tbody th { position: sticky; left: 0; background: var(--barra); text-align: left; }
 .vis-matriz td { padding: 0; text-align: center; color: var(--tenue); }
 .vis-matriz button { padding: 6px 4px; width: 100%; min-height: 32px; min-width: 42px; border: 0; background: transparent; color: var(--texto); cursor: pointer; position: relative; isolation: isolate; }
-.vis-matriz button::before { position: absolute; content: ""; inset: 0; background: color-mix(in srgb, var(--acento) 45%, transparent); opacity: var(--intensidad); z-index: -1; }
+.vis-matriz button::before { position: absolute; content: ""; inset: 0; background: color-mix(in srgb, var(--color-celda, var(--acento)) 45%, transparent); opacity: var(--intensidad); z-index: -1; }
 .vis-matriz button:hover, .vis-matriz button[aria-pressed="true"] { outline: 1px solid var(--acento); outline-offset: -2px; }
 
 .vis-paralelas { position: absolute; inset: 0; overflow: auto hidden; }
+.vis-paralelas.por-aspectos { overflow: auto; }
+.por-aspectos .vis-series { min-height: calc(var(--series) * 112px); }
 .vis-series {
   height: 100%; min-width: 840px; padding: 8px 12px;
   display: grid; grid-template-rows: repeat(var(--series), minmax(0, 1fr));
 }
+.vis-segmento-paralelo { position: absolute; inset-inline: 0; pointer-events: none; }
 .vis-series section { min-height: 0; display: grid; grid-template-rows: auto minmax(0, 1fr); }
 .vis-series section h2 { margin: 2px 0 4px; }
 .vis-series section + section { border-top: 1px solid var(--guia-vis); padding-top: 5px; }

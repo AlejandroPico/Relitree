@@ -1,5 +1,15 @@
 # Relitree
 
+**Versión 1.8.39**
+
+En **Filtros y capas**, «Aspectos en común» colorea y filtra las tradiciones por divinidad y cosmovisión, autoridad y transmisión, o prácticas y fines. Al elegir una categoría se puede acotar a una familia o rama. La leyenda permite filtrar con sus muestras de color.
+
+«Reagrupar la vista» cambia las franjas, sectores o grupos de Por territorios, Radial, Cono 3D, Cronología, Corte histórico, Matriz, Aluvial y Cronologías paralelas. El resto de las vistas usa el filtro y representa el color de las tradiciones, o la composición de los marcadores en el mapa y el globo. Las marcas geográficas conservan sus posiciones.
+
+La clasificación es comparativa, admite incertidumbre y se apoya en la tipología del catálogo y en perfiles de familias documentados. «Sin clasificación en este criterio» señala que el catálogo carece de una atribución editorial para ese aspecto. El criterio de prácticas sitúa yin y yang en armonía y complementariedad. El criterio de autoridad permite distinguir, entre otros ejemplos, autoridad papal, conciliar y tradiciones de la Reforma dentro del cristianismo.
+
+La clasificación se apoya en [tipologías de creencia, OpenStax](https://openstax.org/books/introduction-sociology-3e/pages/15-2-world-religions), [yin y yang, Internet Encyclopedia of Philosophy](https://iep.utm.edu/yinyang/), [Catecismo de la Iglesia católica, §§ 880–887](https://www.vatican.va/archive/catechism_sp/p123a9p4_sp.html), [Iglesias ortodoxas, Consejo Mundial de Iglesias](https://oikoumene.org/church-families/orthodox-churches-eastern) y [budismo, Manitoba Education](https://www.edu.gov.mb.ca/k12/docs/support/world_religions/buddhism/full_doc.pdf).
+
 **Versión 1.8.38**
 
 La entrega 31.5 cierra E31 con [Islam del archipiélago malayo](enciclopedia/es/religiones/islam-nusantara.md), [Kejawèn](enciclopedia/es/religiones/kejawen.md) y [Subud](enciclopedia/es/religiones/subud.md). Incluye diez figuras por ficha y seis temas comparativos revisados.

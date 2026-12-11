@@ -1,6 +1,6 @@
 <ng-template #controles>
   <div class="vis-controles">
-      @if (vista() === 'cronologia' || vista() === 'corte') {
+      @if ((vista() === 'cronologia' || vista() === 'corte') && !estado.agruparAspectos()) {
         <label>{{ i18n.t('agrupar') }}
           <select [value]="agrupacion()" (change)="agrupacion.set($any($event.target).value); zona.set(''); celda.set(null)">
             <option value="territorios">{{ i18n.t('territorios') }}</option>
@@ -8,7 +8,7 @@
           </select>
         </label>
       }
-      @if (vista() === 'matriz') {
+      @if (vista() === 'matriz' && !estado.agruparAspectos()) {
         <label>{{ i18n.t('agrupar') }}
           <select [value]="agrupacionMatriz()" (change)="agrupacionMatriz.set($any($event.target).value); celda.set(null)">
             <option value="territorios">{{ i18n.t('territorios') }}</option>
@@ -31,7 +31,7 @@
       }
       @if (vista() === 'cronologia' || vista() === 'arcos') {
         <label>{{ i18n.t('grupoVisible') }}
-          <select [value]="vista() === 'arcos' ? zonaArcos() : zona()" (change)="cambiarZona($any($event.target).value)">
+          <select [value]="vista() === 'arcos' ? zonaArcos() : zonaCronologia()" (change)="cambiarZona($any($event.target).value)">
             <option value="">{{ i18n.t('todo') }}</option>
             @if (vista() === 'arcos') {
               @for (r of d.regiones; track r.id) { <option [value]="r.id" [selected]="r.id === zonaArcos()">{{ r.nombre }}</option> }
@@ -108,7 +108,7 @@
           </select>
         </label>
       }
-      @if (vista() === 'paralelas') {
+      @if (vista() === 'paralelas' && !estado.agruparAspectos()) {
         @for (id of territoriosParalelos(); track $index; let i = $index) {
           <label>{{ i18n.t('territorio') }} {{ i + 1 }}
             <select [value]="id" (change)="cambiarParalela(i, $any($event.target).value)">
@@ -256,7 +256,12 @@
                 (click)="regionMapa.set(p.r.id)" (keydown.enter)="regionMapa.set(p.r.id)" (keydown.space)="$event.preventDefault(); regionMapa.set(p.r.id)">
                 <title>{{ p.r.nombre }} · {{ p.elementos.length }} {{ i18n.t('entradasCatalogo') }}</title>
                 <g class="vis-marcador-mapa">
-                  <circle [attr.r]="p.radio" [attr.fill]="p.r.color"/>
+                  <circle [attr.r]="p.radio" [attr.fill]="p.segmentos.length ? 'var(--fondo)' : p.r.color"/>
+                  @for (s of p.segmentos; track s.id) {
+                    <circle [attr.r]="p.radio - 2" pathLength="100" fill="none" stroke-width="4" transform="rotate(-90)"
+                      [attr.stroke]="s.color" [attr.stroke-dasharray]="(100 * (s.hasta - s.desde)) + ' 100'"
+                      [attr.stroke-dashoffset]="-100 * s.desde"/>
+                  }
                   <text class="vis-total-mapa" y="3.7" text-anchor="middle">{{ p.elementos.length }}</text>
                   <text class="vis-nombre-mapa" [attr.x]="p.dx" [attr.y]="p.dy" text-anchor="middle">{{ abreviar(p.r.nombre, 25) }}</text>
                 </g>
@@ -272,7 +277,7 @@
               <button class="ico" [attr.aria-label]="i18n.t('cerrar')" (click)="regionMapa.set('')"><svg viewBox="0 0 24 24" aria-hidden="true"><path [attr.d]="ui['cerrar']"/></svg></button>
             </header>
             @for (r of p.elementos; track r.id) {
-              <button class="vis-entrada" (click)="elegir(r)"><span>{{ r.nombre }}</span><small>{{ i18n.periodo(r.inicio, r.fin) }}</small></button>
+              <button class="vis-entrada" (click)="elegir(r)"><span>@if (estado.capaAspectos()) { <i [style.background]="color(r)"></i> }{{ r.nombre }}</span><small>{{ i18n.periodo(r.inicio, r.fin) }}</small></button>
             } @empty {
               <p class="vis-nota">{{ i18n.t('sinEntradas') }}</p>
             }
@@ -285,7 +290,7 @@
             <details class="vis-bloque">
               <summary [style.color]="g.color">{{ g.nombre }} <small>{{ g.elementos.length }}</small></summary>
               @for (r of g.elementos; track r.id) {
-                <button class="vis-entrada" (click)="elegir(r)"><span>{{ r.nombre }}</span><small>{{ i18n.periodo(r.inicio, r.fin) }}</small></button>
+                <button class="vis-entrada" (click)="elegir(r)"><span>@if (estado.capaAspectos()) { <i [style.background]="color(r)"></i> }{{ r.nombre }}</span><small>{{ i18n.periodo(r.inicio, r.fin) }}</small></button>
               }
             </details>
           } @empty { <p class="vis-nota">{{ i18n.t('sinEntradas') }}</p> }
@@ -360,7 +365,7 @@
                     @let n = m.celdas.get(a.id + ':' + b.id)?.length ?? 0;
                     <td>
                       @if (n) {
-                        <button [style.--intensidad]="opacidad(n, m.max)" [attr.aria-label]="a.nombre + ' → ' + b.nombre + ': ' + n"
+                        <button [style.--intensidad]="opacidad(n, m.max)" [style.--color-celda]="estado.agruparAspectos() ? b.color : null" [attr.aria-label]="a.nombre + ' → ' + b.nombre + ': ' + n"
                           [attr.aria-pressed]="celda()?.a === a.id && celda()?.b === b.id" (click)="celda.set({a: a.id, b: b.id})">{{ n }}</button>
                       } @else { <span>·</span> }
                     </td>
@@ -385,7 +390,7 @@
       @case ('paralelas') {
         @let serie = paralelas();
         @if (serie.grupos.length) {
-          <div class="vis-paralelas" relDesplazamiento tabindex="0" [attr.aria-description]="i18n.t('nuevosComienzos')">
+          <div class="vis-paralelas" [class.por-aspectos]="estado.agruparAspectos()" relDesplazamiento tabindex="0" [attr.aria-description]="i18n.t('nuevosComienzos')">
             <div class="vis-series" [style.--series]="serie.grupos.length">
               @for (g of serie.grupos; track g.r.id) {
                 <section>
@@ -397,7 +402,12 @@
                         [attr.aria-label]="i18n.anio(t.a) + ' – ' + i18n.anio(t.b) + ': ' + t.elementos.length"
                         [attr.aria-pressed]="intervaloElegido()?.region === g.r.id && intervaloElegido()?.indice === i"
                         (click)="intervaloElegido.set({ region: g.r.id, indice: i })">
-                        <span class="vis-trazo-paralelo"><span class="vis-barra"><span>{{ t.elementos.length || '' }}</span></span></span>
+                        <span class="vis-trazo-paralelo"><span class="vis-barra"><span>{{ t.elementos.length || '' }}</span>
+                          @for (s of t.segmentos; track s.id) {
+                            <i class="vis-segmento-paralelo" [style.bottom.%]="100 * s.desde"
+                              [style.height.%]="100 * (s.hasta - s.desde)" [style.background]="s.color"></i>
+                          }
+                        </span></span>
                         <small>{{ i18n.anio(t.a) }}</small>
                       </button>
                     }
@@ -413,7 +423,7 @@
                 <button class="ico" [attr.aria-label]="i18n.t('cerrar')" (click)="intervaloElegido.set(null)"><svg viewBox="0 0 24 24" aria-hidden="true"><path [attr.d]="ui['cerrar']"/></svg></button>
               </header>
               @for (r of t.elementos; track r.id) {
-                <button class="vis-entrada" (click)="elegir(r)"><span>{{ r.nombre }}</span><small>{{ i18n.anio(r.inicio) }}</small></button>
+                <button class="vis-entrada" (click)="elegir(r)"><span>@if (estado.capaAspectos()) { <i [style.background]="color(r)"></i> }{{ r.nombre }}</span><small>{{ i18n.anio(r.inicio) }}</small></button>
               } @empty { <p class="vis-nota">{{ i18n.t('sinEntradas') }}</p> }
             </section>
           }

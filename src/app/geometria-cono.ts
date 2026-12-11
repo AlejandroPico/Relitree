@@ -53,13 +53,17 @@ export function dibujarCono(plano: Trazado, relaciones: Relacion[], limites: Lim
   };
 
   const paso = VUELTA / Math.max(1, plano.regiones.length);
-  const sectores = plano.regiones.map((region, i) => ({ region, desde: i * paso, hasta: (i + 1) * paso }));
+  const sectores = plano.regiones.map((region, i) => ({
+    region,
+    desde: plano.bandaPorId ? VUELTA * region.x / plano.ancho : i * paso,
+    hasta: plano.bandaPorId ? VUELTA * (region.x + region.ancho) / plano.ancho : (i + 1) * paso,
+  }));
   const porRegion = new Map(sectores.map(s => [s.region.id, s]));
   const nodos = new Map<string, NodoCono>();
   for (const r of plano.religiones) {
-    const sector = porRegion.get(r.region);
+    const sector = porRegion.get(plano.bandaPorId?.get(r.id) ?? r.region);
     const angulo = sector
-      ? sector.desde + paso * (.035 + .93 * (r.x - sector.region.x) / sector.region.ancho)
+      ? sector.desde + (sector.hasta - sector.desde) * (.035 + .93 * (r.x - sector.region.x) / sector.region.ancho)
       : VUELTA * (r.x / Math.max(1, plano.ancho) - .5);
     nodos.set(r.id, { r, angulo, punto: superficie(angulo, r.y) });
   }

@@ -29,10 +29,21 @@
     </aside>
   }
   <ng-template #contenidoLeyenda>
+      @if (estado.capaAspectos()) {
+        <h4>{{ i18n.t('aspectos') }} · {{ i18n.t('aspectos_' + estado.criterioAspectos()) }}</h4>
+        <div class="fichas">
+          @for (g of estado.gruposAspectos(); track g.id) {
+            <button type="button" class="aspecto-en-leyenda" [attr.aria-pressed]="estado.grupoAspectos() === g.id"
+              (click)="estado.filtrarAspecto(estado.grupoAspectos() === g.id ? null : g.id)">
+              <i [style.background]="g.color"></i>{{ g.nombre }}
+            </button>
+          }
+        </div>
+      }
       @if (esVistaAtlas()) {
         @switch (estado.visualizacion()) {
           @case ('antiguedad') { <p>{{ i18n.t('lecturaAntiguedad') }}</p> }
-          @case ('aluvial') { <p>{{ i18n.t('lecturaAluvial') }}</p> }
+          @case ('aluvial') { <p>{{ i18n.t(estado.agruparAspectos() ? 'aspectosAluvial' : 'lecturaAluvial') }}</p> }
           @case ('globo') { <p>{{ i18n.t('lecturaGlobo') }}</p> }
           @case ('estratos') { <p>{{ i18n.t('lecturaEstratos') }}</p> }
         }
@@ -94,8 +105,41 @@
     }
     @case ('filtros') {
       <div class="flotante filtros">
-        @if (estado.admiteExtintas()) { <h4>{{ i18n.t('capas') }}</h4> }
-        @if (estado.admiteArbolSinTerritorios()) {
+        <h4>{{ i18n.t('capas') }}</h4>
+        <label><input type="checkbox" [checked]="estado.capaAspectos()"
+          (change)="estado.capaAspectos.set($any($event.target).checked)"/>{{ i18n.t('aspectos') }}</label>
+        @if (estado.capaAspectos()) {
+          <div class="controles-aspectos">
+            <label>{{ i18n.t('aspectosCriterio') }}
+              <select [value]="estado.criterioAspectos()" (change)="estado.cambiarCriterioAspectos($any($event.target).value)">
+                @for (criterio of criteriosAspectos; track criterio) {
+                  <option [value]="criterio">{{ i18n.t('aspectos_' + criterio) }}</option>
+                }
+              </select>
+            </label>
+            @if (estado.admiteAgruparAspectos()) {
+              <label><input type="checkbox" [checked]="estado.capaAgruparAspectos()"
+                (change)="estado.capaAgruparAspectos.set($any($event.target).checked)"/>{{ i18n.t('aspectosReagrupar') }}</label>
+            }
+            <label>{{ i18n.t('aspectosCategoria') }}
+              <select [value]="estado.grupoAspectos() ?? '*'" (change)="estado.filtrarAspecto($any($event.target).value === '*' ? null : $any($event.target).value)">
+                <option value="*">{{ i18n.t('todo') }}</option>
+                @for (g of estado.gruposAspectos(); track g.id) { <option [value]="g.id">{{ g.nombre }} ({{ g.total }})</option> }
+              </select>
+            </label>
+            @if (estado.subgruposAspectos().length > 1) {
+              <label>{{ i18n.t('aspectosSubcategoria') }}
+                <select [value]="estado.subgrupoAspectos() ?? '*'"
+                  (change)="estado.subgrupoAspectos.set($any($event.target).value === '*' ? null : $any($event.target).value); estado.elegir(null)">
+                  <option value="*">{{ i18n.t('todo') }}</option>
+                  @for (s of estado.subgruposAspectos(); track s.id) { <option [value]="s.id">{{ s.nombre }} ({{ s.total }})</option> }
+                </select>
+              </label>
+            }
+            <p class="nota-aspectos">{{ i18n.t('aspectosNota') }}</p>
+          </div>
+        }
+        @if (estado.admiteArbolSinTerritorios() && !estado.agruparAspectos()) {
           <label><input type="checkbox" [checked]="estado.arbolSinTerritorios()" (change)="estado.mostrarArbolSinTerritorios($any($event.target).checked)"/>{{ i18n.t('arbolSinTerritorios') }}</label>
         }
         @if (estado.admiteGrosorFieles()) {
@@ -194,9 +238,20 @@
         <button class="ico cerrar" [title]="i18n.t('cerrar')" (click)="estado.elegir(null)"><svg viewBox="0 0 24 24"><path [attr.d]="ui['cerrar']"/></svg></button>
       </header>
       <div class="cuerpo">
-        <p class="datos"><span [style.color]="color(r)">{{ datos.region.get(r.region)!.nombre }}</span> · {{ datos.tipos.get(r.tipo) }}</p>
+        <p class="datos"><span [style.color]="datos.region.get(r.region)!.color">{{ datos.region.get(r.region)!.nombre }}</span> · {{ datos.tipos.get(r.tipo) }}</p>
         @if (r.fieles) { <p class="fieles"><b>{{ i18n.cantidad(r.fieles, r.fielesMax) }}</b> {{ i18n.t('fieles') }}</p><p class="fuente">{{ r.fielesFuente }}</p> }
         <p class="resumen">{{ r.resumen }}</p>
+        @if (estado.capaAspectos()) {
+          <h4>{{ i18n.t('aspectos') }}</h4>
+          <dl class="perfil-aspectos">
+            @for (a of estado.clasificacionCompleta(r); track a.criterio) {
+              <div><dt>{{ i18n.t('aspectos_' + a.criterio) }}</dt><dd><i [style.background]="a.grupo.color"></i>{{ a.grupo.nombre }}</dd></div>
+            }
+            @if (estado.aspectos().get(r.id); as aspecto) {
+              @if (aspecto.subgrupo.id) { <div><dt>{{ i18n.t('aspectosSubcategoria') }}</dt><dd>{{ aspecto.subgrupo.nombre }}</dd></div> }
+            }
+          </dl>
+        }
         @for (b of vinculos(); track b.titulo) {
           <h4>{{ b.titulo }}</h4>
           <div class="lista">

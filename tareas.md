@@ -4,6 +4,8 @@ El registro de entregas recoge el trabajo incorporado. Las fases pendientes deta
 
 ## Registro de entregas
 
+- [x] Relitree 1.8.39. Capa «Aspectos en común» en el atlas, con tres criterios, filtros por familia o rama, agrupación en ocho vistas y leyenda interactiva.
+
 - [x] Relitree 1.8.38. Entrega 31.5 y cierre de E31 con [Islam del archipiélago malayo](enciclopedia/es/religiones/islam-nusantara.md), [Kejawèn](enciclopedia/es/religiones/kejawen.md) y [Subud](enciclopedia/es/religiones/subud.md). Revisados textos, simbología, calendario, mapa, historiografía y glosario de E01.
 
 - [x] Relitree 1.8.37. Entrega 31.4 con [Wahabismo](enciclopedia/es/religiones/wahabismo.md) y [Asharismo](enciclopedia/es/religiones/ashari.md). Revisados textos, simbología, calendario, mapa, historiografía y glosario de E01.

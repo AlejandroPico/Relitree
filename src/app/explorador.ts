@@ -11,6 +11,7 @@ import { ReglaTemporal } from './regla-temporal';
 import { CONJUNTOS, MARCADORES, enlacesVisibles } from './atlas-analisis';
 
 const ANCHO_CRONOLOGICO = 1120;
+type Agrupacion = 'territorios' | 'familias' | 'tradiciones' | 'aspectos';
 
 @Component({
   selector: 'app-explorador',
@@ -89,20 +90,25 @@ export class Explorador {
 
   constructor() {
     effect(() => {
+      this.estado.agruparAspectos(); this.estado.criterioAspectos();
+      this.zona.set(''); this.celda.set(null); this.intervaloElegido.set(null);
+    });
+    effect(() => {
       this.vista();
       const superficie = this.superficie()?.nativeElement;
       if (superficie) superficie.scrollTop = 0;
     });
   }
 
-  agrupar(elementos: Religion[], por: 'territorios' | 'familias' | 'tradiciones' = this.agrupacion()): Grupo[] {
+  agrupar(elementos: Religion[], por: Agrupacion = this.agrupacionEfectiva()): Grupo[] {
     const grupos = new Map<string, Grupo>();
     for (const r of [...elementos].sort(POR_FECHA)) {
       const id = this.idGrupo(r, por);
       let g = grupos.get(id);
       if (!g) {
         const region = this.d.region.get(id);
-        g = { id, nombre: region?.nombre ?? this.d.porId.get(id)?.nombre ?? id, color: region?.color, elementos: [] };
+        const aspecto = por === 'aspectos' ? this.estado.aspectos().get(r.id)?.grupo : undefined;
+        g = { id, nombre: aspecto?.nombre ?? region?.nombre ?? this.d.porId.get(id)?.nombre ?? id, color: aspecto?.color ?? region?.color, elementos: [] };
         grupos.set(id, g);
       }
       g.elementos.push(r);
@@ -112,12 +118,17 @@ export class Explorador {
       : a.nombre.localeCompare(b.nombre, this.i18n.idioma));
   }
 
-  private idGrupo(r: Religion, por: 'territorios' | 'familias' | 'tradiciones' = this.agrupacion()) {
+  readonly agrupacionEfectiva = computed<Agrupacion>(() => this.estado.agruparAspectos() ? 'aspectos' : this.agrupacion());
+  readonly agrupacionMatrizEfectiva = computed<Agrupacion>(() => this.estado.agruparAspectos() ? 'aspectos' : this.agrupacionMatriz());
+  readonly zonaCronologia = computed(() => this.grupos().some(g => g.id === this.zona()) ? this.zona() : '');
+
+  private idGrupo(r: Religion, por: Agrupacion = this.agrupacionEfectiva()) {
+    if (por === 'aspectos') return this.estado.aspectos().get(r.id)!.grupo.id;
     if (por === 'tradiciones') return r.id;
     return por === 'territorios' ? r.region : this.cadenas.get(r.id)![0].id;
   }
 
-  color(r: Religion) { return this.d.region.get(r.region)!.color; }
+  color(r: Religion) { return this.estado.color(r); }
   elegir(r: Religion) { this.estado.elegir(r); }
   nombreRel(rel: Relacion) {
     return this.d.porId.get(rel.origen)!.nombre + ' → ' + this.d.porId.get(rel.destino)!.nombre + ' · ' + this.i18n.t('r_' + rel.clase);
@@ -127,7 +138,7 @@ export class Explorador {
   // Cronograma general con la misma escala temporal de las vistas originales.
   readonly grupos = computed(() => this.agrupar(this.visibles()));
   readonly densidadTemporal = computed(() => Math.min(1, (this.camaraTemporal().ancho || ANCHO_CRONOLOGICO) / ANCHO_CRONOLOGICO));
-  readonly cronologia = computed(() => cronograma(this.grupos().filter(g => !this.zona() || g.id === this.zona()), this.x, this.hoy, this.densidadTemporal()));
+  readonly cronologia = computed(() => cronograma(this.grupos().filter(g => !this.zonaCronologia() || g.id === this.zonaCronologia()), this.x, this.hoy, this.densidadTemporal()));
   readonly x = (anio: number) => ANCHO_CRONOLOGICO *
     (this.d.yDe(this.minimo) - this.d.yDe(anio)) / (this.d.yDe(this.minimo) - this.d.yDe(this.hoy));
 
@@ -268,7 +279,9 @@ export class Explorador {
     const grupos = new Map(this.agrupar(this.coincidencias(), 'territorios').map(g => [g.id, g.elementos]));
     return this.d.regiones.map(r => {
       const [lon, lat, dx, dy] = MARCADORES[r.id];
-      return { r, x: (lon + 180) * 2, y: (83 - lat) * 2, dx, dy, elementos: grupos.get(r.id) ?? [], radio: 9 + Math.min(10, Math.sqrt(grupos.get(r.id)?.length ?? 0)) };
+      const elementos = grupos.get(r.id) ?? [];
+      return { r, x: (lon + 180) * 2, y: (83 - lat) * 2, dx, dy, elementos,
+        radio: 9 + Math.min(10, Math.sqrt(elementos.length)), segmentos: this.estado.segmentosAspectos(elementos) };
     });
   });
   readonly listaMapa = computed(() => this.mapa().find(p => p.r.id === this.regionMapa()));
@@ -341,7 +354,7 @@ export class Explorador {
   }
 
   readonly matriz = computed(() => {
-    const por = this.agrupacionMatriz();
+    const por = this.agrupacionMatrizEfectiva();
     const visibles = this.visibles();
     const elementos = this.agrupar(por === 'tradiciones' ? visibles.filter(r => r.region === this.origenMatriz()) : visibles, por);
     const destinos = por === 'tradiciones' ? this.agrupar(visibles.filter(r => r.region === this.destinoMatriz()), por) : elementos;
@@ -370,15 +383,19 @@ export class Explorador {
   readonly intervalos = [this.minimo, -50000, -10000, -3000, -1000, 1, 500, 1000, 1500, 1750, 1900, 1950, 2000, this.hoy];
   readonly paralelas = computed(() => {
     const visibles = this.visibles();
-    const regiones = [...new Set(this.territoriosParalelos().filter(Boolean))].map(id => this.d.region.get(id)!);
-    const grupos = regiones.map(r => ({
+    const porAspectos = this.estado.agruparAspectos();
+    const categorias = porAspectos ? this.estado.gruposAspectos()
+      : [...new Set(this.territoriosParalelos().filter(Boolean))].map(id => this.d.region.get(id)!);
+    const grupos = categorias.map(r => ({
       r, tramos: this.intervalos.slice(0, -1).map((a, i) => {
         const b = this.intervalos[i + 1], ultimo = i === this.intervalos.length - 2;
-        const elementos = visibles.filter(e => e.region === r.id && e.inicio >= a && (ultimo ? e.inicio <= b : e.inicio < b));
-        return { a, b, elementos };
+        const elementos = visibles.filter(e => this.idGrupo(e, porAspectos ? 'aspectos' : 'territorios') === r.id &&
+          e.inicio >= a && (ultimo ? e.inicio <= b : e.inicio < b));
+        return { a, b, elementos, segmentos: porAspectos ? [] : this.estado.segmentosAspectos(elementos) };
       }),
     }));
-    return { grupos, max: Math.max(1, ...grupos.flatMap(g => g.tramos.map(t => t.elementos.length))) };
+    const presentes = porAspectos ? grupos.filter(g => g.tramos.some(t => t.elementos.length)) : grupos;
+    return { grupos: presentes, max: Math.max(1, ...presentes.flatMap(g => g.tramos.map(t => t.elementos.length))) };
   });
   readonly intervaloActivo = computed(() => {
     const x = this.intervaloElegido();

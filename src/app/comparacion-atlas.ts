@@ -17,6 +17,7 @@ interface Bloque {
   nombre: string;
   color: string;
   elementos: Religion[];
+  segmentos?: ReturnType<Estado['segmentosAspectos']>;
   x: number;
   y: number;
   alto: number;
@@ -50,7 +51,7 @@ export class ComparacionAtlas {
     sup: Math.ceil(Math.log10(Math.max(10, ...this.cifras.map(r => r.fielesMax ?? r.fieles!)))),
   };
 
-  color(r: Religion) { return this.d.region.get(r.region)!.color; }
+  color(r: Religion) { return this.estado.color(r); }
   private x(anio: number) {
     const reciente = this.d.yDe(this.d.marcas[0]), antiguo = this.d.yDe(this.d.marcas.at(-1)!);
     return X1 - (X1 - X0) * (this.d.yDe(anio) - reciente) / Math.max(1, antiguo - reciente);
@@ -106,8 +107,10 @@ export class ComparacionAtlas {
   readonly aluvial = computed(() => {
     const bloques = new Map<string, Bloque>();
     const porReligion = new Map<string, string>();
+    const porAspectos = this.estado.agruparAspectos() ? this.estado.aspectos() : null;
     for (const r of this.visibles()) {
-      const familia = this.familia.get(r.id)!;
+      const aspecto = porAspectos?.get(r.id)?.grupo;
+      const familia = aspecto?.id ?? this.familia.get(r.id)!;
       const epoca = epocaDe(r.inicio);
       const id = epoca + ':' + familia;
       porReligion.set(r.id, id);
@@ -115,8 +118,8 @@ export class ComparacionAtlas {
       if (!b) {
         const referencia = this.d.porId.get(familia);
         const region = this.d.region.get(referencia?.region ?? r.region)!;
-        const nombre = referencia?.nombre ?? region.nombre + ' · ' + this.i18n.t('otrasAtlas');
-        b = { id, epoca, nombre, color: region.color, elementos: [], x: 90 + epoca * 254, y: 0,
+        const nombre = aspecto?.nombre ?? referencia?.nombre ?? region.nombre + ' · ' + this.i18n.t('otrasAtlas');
+        b = { id, epoca, nombre, color: aspecto?.color ?? region.color, elementos: [], x: 90 + epoca * 254, y: 0,
           alto: 0, entrada: 0, salida: 0 };
         bloques.set(id, b);
       }
@@ -159,7 +162,11 @@ export class ComparacionAtlas {
       const camino = `M${x0},${y0} C${c1},${y0 - bucle} ${c2},${y1 + bucle} ${x1},${y1}`;
       return { ...haz, camino, grosor, color: a.color, nombre: a.nombre + ' → ' + b.nombre };
     });
-    return { bloques: [...bloques.values()], bandas, plano: { ancho: 1570, alto } };
+    const todos = [...bloques.values()];
+    if (!porAspectos && this.estado.capaAspectos()) {
+      for (const b of todos) b.segmentos = this.estado.segmentosAspectos(b.elementos);
+    }
+    return { bloques: todos, bandas, plano: { ancho: 1570, alto } };
   });
   readonly haz = computed(() => this.aluvial().bandas.find(h => h.id === this.hazElegido()));
   readonly bloque = computed(() => this.aluvial().bloques.find(b => b.id === this.bloqueElegido()));

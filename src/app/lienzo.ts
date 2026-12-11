@@ -205,6 +205,7 @@ export class Lienzo {
     const religiones = plano.religiones.map(r => ({ ...r, x: r.x * factor }));
     return {
       ancho: plano.ancho * factor,
+      bandaPorId: plano.bandaPorId,
       regiones: plano.regiones.map(r => ({ ...r, x: r.x * factor, ancho: r.ancho * factor })),
       religiones,
       porId: new Map(religiones.map(r => [r.id, r])),
@@ -415,11 +416,12 @@ export class Lienzo {
     for (const rel of d.relaciones) {
       const p = plano.porId.get(rel.origen)!, c = plano.porId.get(rel.destino)!;
       const lado = Math.sign(c.x - p.x) || 1, xf = c.x - lado * (c.r + 1);
-      let trazo = d.region.get(c.region)!.color;
+      let trazo = this.color(c);
+      const colorOrigen = this.color(p);
       const sy = Math.min(p.y, Math.max(p.yFin, c.y));
-      if (p.region !== c.region) {
+      if (colorOrigen !== trazo) {
         const id = `g${radial ? 'r' : 'c'}-${p.id}-${c.id}-${rel.clase}`, [a1, b1] = P(p.x, sy), [a2, b2] = P(c.x, c.y);
-        e.degradados.push({ id, x1: a1, y1: b1, x2: a2, y2: b2, c1: d.region.get(p.region)!.color, c2: trazo });
+        e.degradados.push({ id, x1: a1, y1: b1, x2: a2, y2: b2, c1: colorOrigen, c2: trazo });
         trazo = `url(#${id})`;
       }
       const w = anchoVida(c);
@@ -461,7 +463,7 @@ export class Lienzo {
     return e;
   }
 
-  color(r: Religion) { return this.datos.region.get(r.region)!.color; }
+  color(r: Religion) { return this.estado.color(r); }
   /** Un símbolo heredado del tronco se dibuja más pequeño y atenuado: no es el emblema propio. */
   esc(r: Religion) { return r.heredado ? 0.46 : 0.64; }
   ancho(w: number) { return `calc(${w}px * var(--escw, 1))`; }
