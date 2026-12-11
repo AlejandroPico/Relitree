@@ -1,8 +1,15 @@
 ---
 estado: borrador
 fase: E01
-palabras: 5773
+palabras: 5846
 fuentes:
+  - "https://doi.org/10.3366/edinburgh/9781474450881.003.0007"
+  - "https://academic.oup.com/book/49923/chapter-abstract/422754282"
+  - "https://www.islamic-awareness.org/history/islam/coins/drachm8"
+  - "https://press.syr.edu/supressbooks/713/essentials-of-ibadi-islam-the/"
+  - "https://www.cambridge.org/core/books/ibadi-muslims-of-north-africa/FACEF9113CDB44AF16713CECE800E7CE"
+  - "https://academic.oup.com/edited-volume/34345/chapter-abstract/291398019"
+  - "https://scholarlyeditions.brill.com/library/urn%3Acts%3AarabicLit%3A0974Ibadi/"
   - "https://iupress.org/9780253015235/from-sufism-to-ahmadiyya/"
   - "https://aaiil.org/Pages/?ContentId=51"
   - "https://www.aaiil.org/Pages/?ContentId=4"
@@ -848,6 +855,12 @@ El [[moorish|Templo de la Ciencia Morisca]] publicó el Corán del Círculo Siet
 
 En la [[nacion-islam|Nación del Islam]], las lecciones de preguntas y respuestas, las traducciones del Corán y las publicaciones de Elijah Muhammad cumplían funciones de enseñanza diferentes. [291, 292, 293]
 
+## El Corán en el arbitraje y los corpus ibadíes
+
+Los relatos que estudia [[jariyismo|Jariyismo]] sitúan la autoridad coránica en ambos campos de Siffín. La fórmula sobre el juicio de Dios adquiere alcance diferente en una crónica, en una epístola o en la leyenda de una moneda. [294, 295, 296]
+
+En [[ibadismo|Ibadismo]], el comentario asociado a Hud ibn Muhakkam, la colección de tradiciones atribuida a al-Rabí ibn Habib y las epístolas ilustran géneros distintos. Es preciso identificar la transmisión, la edición y la función del escrito. [297, 298, 299, 300]
+
 ## Fuentes
 
 - UNESCO. [Tradition of Vedic chanting](https://ich.unesco.org/en/RL/vedic-chanting-00062).
@@ -1159,3 +1172,11 @@ En la [[nacion-islam|Nación del Islam]], las lecciones de preguntas y respuesta
 291. Herbert Berg. [Elijah Muhammad and the Qur’an, antecedentes de la compilación morisca](https://doi.org/10.18574/nyu/9780814791134.003.0004).
 292. Edward E. Curtis IV. [Black Muslim Religion in the Nation of Islam, 1960–1975](https://academic.oup.com/north-carolina-scholarship-online/book/17466).
 293. Library of Congress. [African American Newspapers, inventario de Muhammad Speaks y otras cabeceras](https://guides.loc.gov/african-american-newspapers/states-list).
+
+294. Hannah-Lena Hagemann. [Narratives of Khārijite Origins](https://doi.org/10.3366/edinburgh/9781474450881.003.0007).
+295. Sālim ibn Dhakwān, edición de Patricia Crone y Fritz Zimmermann. [The Epistle of Sālim Ibn Dhakwān](https://academic.oup.com/book/49923/chapter-abstract/422754282).
+296. Islamic Awareness. [Arab-Sassanian Coin of Qatari Ibn al-Fuja'a, Bishapur, 75 AH](https://www.islamic-awareness.org/history/islam/coins/drachm8).
+297. Valerie J. Hoffman. [The Essentials of Ibadi Islam](https://press.syr.edu/supressbooks/713/essentials-of-ibadi-islam-the/).
+298. Paul M. Love Jr. [Ibadi Muslims of North Africa: Manuscripts, Mobilization, and the Making of a Written Tradition](https://www.cambridge.org/core/books/ibadi-muslims-of-north-africa/FACEF9113CDB44AF16713CECE800E7CE).
+299. Wilferd Madelung. [Early Ibāḍī Theology](https://academic.oup.com/edited-volume/34345/chapter-abstract/291398019).
+300. Abdulrahman al-Salimi, editor. [Ibadi Texts in Oman from the 3rd/9th Century](https://scholarlyeditions.brill.com/library/urn%3Acts%3AarabicLit%3A0974Ibadi/).

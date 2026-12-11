@@ -134,8 +134,8 @@ maronita|Iglesia maronita|opr|685||mon|1|cristianismo|catolica|Iglesia oriental 
 islam|Islam|opr|610||mon|5|arabia-pre|rabinico,cristianismo|Monoteísmo predicado por Mahoma en Arabia, basado en el Corán, que se presenta como culminación de la tradición de Abraham.
 sunismo|Islam suní|opr|632||mon|5|islam||Rama mayoritaria, que sigue la tradición del Profeta y reconoce a los primeros califas.
 chiismo|Islam chií|opr|661||mon|4|islam:cisma||Rama que reserva la guía de la comunidad a Alí y sus descendientes, los imanes.
-jariyismo|Jariyismo|opr|657|900|mon|1|islam:cisma||Primera escisión del islam: rigoristas que rechazaron el arbitraje entre Alí y Muawiya.
-ibadismo|Ibadismo|opr|700||mon|1|jariyismo||Heredero moderado del jariyismo, mayoritario en Omán.
+jariyismo|Jariyismo|opr|657|900|mon|1|islam:cisma||Conjunto de corrientes del islam temprano vinculadas a la secesión tras Siffín y a disidencias posteriores en Iraq, Arabia, Irán y el Magreb.
+ibadismo|Ibadismo|opr|700||mon|1|jariyismo||Tradición islámica con teología, derecho e historia propios, formada en el ambiente de las disidencias tempranas y presente en Omán, el Magreb y Zanzíbar.
 zaidismo|Zaidismo|opr|740||mon|1|chiismo:cisma||Rama chií del Yemen, la más próxima al sunismo.
 ismailismo|Ismailismo|opr|765||mon|2|chiismo:cisma||Chiismo de los siete imanes, de interpretación esotérica; fundó el califato fatimí.
 duodecimano|Chiismo duodecimano|opr|874||mon|3|chiismo||Corriente chií mayoritaria, que espera el retorno del duodécimo imán oculto.

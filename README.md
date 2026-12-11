@@ -1,5 +1,9 @@
 # Relitree
 
+**Versión 1.8.45**
+
+La entrega 32.3 desarrolla Jariyismo e Ibadismo con diez figuras por ficha y actualiza los seis temas comparativos de E01.
+
 **Versión 1.8.44**
 
 La entrega 32.2 desarrolla Ahmadía, Templo de la Ciencia Morisca y Nación del Islam. Cada ficha incluye diez figuras documentadas. La vista por territorios deja margen a ambos lados y abajo al abrir o restablecer el encuadre.

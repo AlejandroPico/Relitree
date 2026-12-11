@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="270" viewBox="0 0 900 270" role="img" aria-labelledby="tit desc">
+<title id="tit">Cómo se juzga a un dirigente</title><desc id="desc">Preguntas sobre el acceso, el ejercicio y la pérdida de autoridad. [1,4,7]</desc>
+<rect width="900" height="270" fill="#f8f6ef"/><rect x="16" y="16" width="868" height="238" fill="none" stroke="#cbc5b6"/>
+<path d="M37 84H863" stroke="#8b452a" stroke-width="2"/><text x="39" y="62" fill="#22252c" font-family="Georgia, serif" font-size="29">Cómo se juzga a un dirigente</text>
+<path d="M40 105v118" stroke="#8b452a" stroke-width="3"/>
+<text x="52" y="122" fill="#8b452a" font-family="Arial, sans-serif" font-size="13" font-weight="bold">ACCESO</text>
+<text x="52" y="151" fill="#22252c" font-family="Georgia, serif" font-size="18">Elección</text>
+<text x="52" y="173" fill="#373a45" font-family="Arial, sans-serif" font-size="14">Qué cualidades habilitan para</text>
+<text x="52" y="190" fill="#373a45" font-family="Arial, sans-serif" font-size="14">recibir el poder.</text>
+<path d="M320 105v118" stroke="#8b452a" stroke-width="3"/>
+<text x="332" y="122" fill="#8b452a" font-family="Arial, sans-serif" font-size="13" font-weight="bold">MANDATO</text>
+<text x="332" y="151" fill="#22252c" font-family="Georgia, serif" font-size="18">Obediencia</text>
+<text x="332" y="173" fill="#373a45" font-family="Arial, sans-serif" font-size="14">Qué obligaciones vinculan a las</text>
+<text x="332" y="190" fill="#373a45" font-family="Arial, sans-serif" font-size="14">partes.</text>
+<path d="M600 105v118" stroke="#8b452a" stroke-width="3"/>
+<text x="612" y="122" fill="#8b452a" font-family="Arial, sans-serif" font-size="13" font-weight="bold">RUPTURA</text>
+<text x="612" y="151" fill="#22252c" font-family="Georgia, serif" font-size="18">Destitución</text>
+<text x="612" y="173" fill="#373a45" font-family="Arial, sans-serif" font-size="14">Quién puede juzgar una pérdida de</text>
+<text x="612" y="190" fill="#373a45" font-family="Arial, sans-serif" font-size="14">legitimidad.</text>
+</svg>

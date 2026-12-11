@@ -1,8 +1,17 @@
 ---
 estado: borrador
 fase: E01
-palabras: 5378
+palabras: 5450
 fuentes:
+  - "https://doi.org/10.1093/obo/9780195390155-0159"
+  - "https://doi.org/10.3366/edinburgh/9781474450881.003.0003"
+  - "https://www.iranicaonline.org/articles/kharijites-in-persia/"
+  - "https://doi.org/10.1080/13629380902734136"
+  - "https://doi.org/10.1093/obo/9780195390155-0112"
+  - "https://www.cambridge.org/core/books/ibadi-muslims-of-north-africa/FACEF9113CDB44AF16713CECE800E7CE"
+  - "https://whc.unesco.org/en/list/188/"
+  - "https://whc.unesco.org/en/list/1640/"
+  - "https://www.cambridge.org/core/journals/africa/article/abs/ibadi-muslim-schools-in-postrevolutionary-zanzibar/628146B47857C66ADE390DC0C0BE945F"
   - "https://www.cambridge.org/core/books/ahmadis-and-the-politics-of-religious-exclusion-in-pakistan/7EED1C714272EC98F9E0A04F9053C91E/listing"
   - "https://www.hrw.org/news/2018/06/29/pakistan-ensure-ahmadi-voting-rights"
   - "https://academic.oup.com/edited-volume/61799/chapter-abstract/563164749"
@@ -814,6 +823,12 @@ Los registros de ciudades y templos permiten seguir al [[moorish|Templo de la Ci
 
 En la [[nacion-islam|Nación del Islam]], la fundación en Detroit, la posterior sede de Chicago y la asistencia a la Marcha del Millón de Hombres corresponden a datos territoriales y sociales diferentes. [286, 287, 288]
 
+## Focos históricos y presencia ibadí documentada
+
+Los focos de [[jariyismo|Jariyismo]] en Iraq, Arabia, Irán y el Magreb pertenecen a distintas épocas. Nahrawán, las campañas azariqa, Yamama y Sijilmasa se localizan con sus intervalos y tipos de evidencia. [289, 290, 291, 292]
+
+La presencia de [[ibadismo|Ibadismo]] se documenta mediante localidades de Omán, del Magreb y de Zanzíbar. Los expedientes patrimoniales de Yerba y del Mzab y los estudios escolares de Zanzíbar acreditan formas distintas de presencia. Se deja sin cifra la afiliación mundial. [293, 294, 295, 296, 297]
+
 ## Fuentes
 
 - Conrad Hackett y colaboradores. [How the Global Religious Landscape Changed From 2010 to 2020](https://www.pewresearch.org/religion/2025/06/09/how-the-global-religious-landscape-changed-from-2010-to-2020/). Pew Research Center, 2025.
@@ -1122,3 +1137,13 @@ En la [[nacion-islam|Nación del Islam]], la fundación en Detroit, la posterior
 286. Schomburg Center, New York Public Library. [Nation of Islam collection](https://archives.nypl.org/scm/23260).
 287. National Archives. [The Nation of Islam](https://www.archives.gov/research/african-americans/black-power/nation-of-islam).
 288. Smithsonian National Museum of African American History and Culture. [Colecciones de la Million Man March](https://collections.si.edu/search/results.htm?q=%22Million+Man+March%2C+American%2C+founded+1995%22).
+
+289. Adam Gaiser. [The Kharijites and Contemporary Scholarship](https://doi.org/10.1093/obo/9780195390155-0159).
+290. Hannah-Lena Hagemann. [Historical Setting](https://doi.org/10.3366/edinburgh/9781474450881.003.0003).
+291. Encyclopaedia Iranica. [Kharijites in Persia](https://www.iranicaonline.org/articles/kharijites-in-persia/).
+292. The Journal of North African Studies. [The Sufris of Sijilmasa: toward a history of the Midrarids](https://doi.org/10.1080/13629380902734136).
+293. Martin Custers. [Ibadiyya](https://doi.org/10.1093/obo/9780195390155-0112).
+294. Paul M. Love Jr. [Ibadi Muslims of North Africa: Manuscripts, Mobilization, and the Making of a Written Tradition](https://www.cambridge.org/core/books/ibadi-muslims-of-north-africa/FACEF9113CDB44AF16713CECE800E7CE).
+295. UNESCO. [Valle del Mzab](https://whc.unesco.org/en/list/188/).
+296. UNESCO. [Yerba, testimonio de un patrón de asentamiento insular](https://whc.unesco.org/en/list/1640/).
+297. Kimberly T. Wortmann. [Ibadi Muslim schools in post-revolutionary Zanzibar](https://www.cambridge.org/core/journals/africa/article/abs/ibadi-muslim-schools-in-postrevolutionary-zanzibar/628146B47857C66ADE390DC0C0BE945F).

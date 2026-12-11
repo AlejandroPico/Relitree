@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="270" viewBox="0 0 900 270" role="img" aria-labelledby="tit desc">
+<title id="tit">Solidaridad y juicio</title><desc id="desc">Tres términos usados para formular relaciones de pertenencia. [3,4,5,12]</desc>
+<rect width="900" height="270" fill="#f8f6ef"/><rect x="16" y="16" width="868" height="238" fill="none" stroke="#cbc5b6"/>
+<path d="M37 84H863" stroke="#186255" stroke-width="2"/><text x="39" y="62" fill="#22252c" font-family="Georgia, serif" font-size="29">Solidaridad y juicio</text>
+<path d="M40 105v118" stroke="#186255" stroke-width="3"/>
+<text x="52" y="122" fill="#186255" font-family="Arial, sans-serif" font-size="13" font-weight="bold">SOLIDARIDAD</text>
+<text x="52" y="151" fill="#22252c" font-family="Georgia, serif" font-size="18">Walāya</text>
+<text x="52" y="173" fill="#373a45" font-family="Arial, sans-serif" font-size="14">Vínculo religioso reconocido.</text>
+<path d="M320 105v118" stroke="#186255" stroke-width="3"/>
+<text x="332" y="122" fill="#186255" font-family="Arial, sans-serif" font-size="13" font-weight="bold">DISTANCIA</text>
+<text x="332" y="151" fill="#22252c" font-family="Georgia, serif" font-size="18">Barāʾa</text>
+<text x="332" y="173" fill="#373a45" font-family="Arial, sans-serif" font-size="14">Distanciamiento según el juicio</text>
+<text x="332" y="190" fill="#373a45" font-family="Arial, sans-serif" font-size="14">del caso.</text>
+<path d="M600 105v118" stroke="#186255" stroke-width="3"/>
+<text x="612" y="122" fill="#186255" font-family="Arial, sans-serif" font-size="13" font-weight="bold">SUSPENSIÓN</text>
+<text x="612" y="151" fill="#22252c" font-family="Georgia, serif" font-size="18">Wuqūf</text>
+<text x="612" y="173" fill="#373a45" font-family="Arial, sans-serif" font-size="14">Juicio en suspenso cuando falta</text>
+<text x="612" y="190" fill="#373a45" font-family="Arial, sans-serif" font-size="14">certeza.</text>
+</svg>

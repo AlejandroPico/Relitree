@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="270" viewBox="0 0 900 270" role="img" aria-labelledby="tit desc">
+<title id="tit">Disidencias en la segunda fitna</title><desc id="desc">Escenarios aproximados según las crónicas. Cada grupo tuvo su propia trayectoria. [1,2,3,6]</desc>
+<rect width="900" height="270" fill="#f8f6ef"/><rect x="16" y="16" width="868" height="238" fill="none" stroke="#cbc5b6"/>
+<path d="M37 84H863" stroke="#8b452a" stroke-width="2"/><text x="39" y="62" fill="#22252c" font-family="Georgia, serif" font-size="29">Disidencias en la segunda fitna</text>
+<path d="M40 105v118" stroke="#8b452a" stroke-width="3"/>
+<text x="52" y="122" fill="#8b452a" font-family="Arial, sans-serif" font-size="13" font-weight="bold">IRAQ E IRÁN</text>
+<text x="52" y="151" fill="#22252c" font-family="Georgia, serif" font-size="18">Azariqa</text>
+<text x="52" y="173" fill="#373a45" font-family="Arial, sans-serif" font-size="14">Nafi y, más tarde, Qatarí.</text>
+<path d="M320 105v118" stroke="#8b452a" stroke-width="3"/>
+<text x="332" y="122" fill="#8b452a" font-family="Arial, sans-serif" font-size="13" font-weight="bold">ARABIA</text>
+<text x="332" y="151" fill="#22252c" font-family="Georgia, serif" font-size="18">Najdat</text>
+<text x="332" y="173" fill="#373a45" font-family="Arial, sans-serif" font-size="14">Najda ibn Amir, Yamama y Arabia</text>
+<text x="332" y="190" fill="#373a45" font-family="Arial, sans-serif" font-size="14">oriental.</text>
+<path d="M600 105v118" stroke="#8b452a" stroke-width="3"/>
+<text x="612" y="122" fill="#8b452a" font-family="Arial, sans-serif" font-size="13" font-weight="bold">IRAQ</text>
+<text x="612" y="151" fill="#22252c" font-family="Georgia, serif" font-size="18">Shabib y Ghazala</text>
+<text x="612" y="173" fill="#373a45" font-family="Arial, sans-serif" font-size="14">Insurrección ante el poder de al-</text>
+<text x="612" y="190" fill="#373a45" font-family="Arial, sans-serif" font-size="14">Hayyay.</text>
+</svg>

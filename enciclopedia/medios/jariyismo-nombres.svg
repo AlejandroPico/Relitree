@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="270" viewBox="0 0 900 270" role="img" aria-labelledby="tit desc">
+<title id="tit">Nombres del primer movimiento</title><desc id="desc">Vocabulario de las fuentes y motivo al que alude cada nombre. [1,2,7]</desc>
+<rect width="900" height="270" fill="#f8f6ef"/><rect x="16" y="16" width="868" height="238" fill="none" stroke="#cbc5b6"/>
+<path d="M37 84H863" stroke="#8b452a" stroke-width="2"/><text x="39" y="62" fill="#22252c" font-family="Georgia, serif" font-size="29">Nombres del primer movimiento</text>
+<path d="M40 105v118" stroke="#8b452a" stroke-width="3"/>
+<text x="52" y="122" fill="#8b452a" font-family="Arial, sans-serif" font-size="13" font-weight="bold">LUGAR</text>
+<text x="52" y="151" fill="#22252c" font-family="Georgia, serif" font-size="18">Haruríes</text>
+<text x="52" y="173" fill="#373a45" font-family="Arial, sans-serif" font-size="14">Harurá, lugar de reunión.</text>
+<path d="M320 105v118" stroke="#8b452a" stroke-width="3"/>
+<text x="332" y="122" fill="#8b452a" font-family="Arial, sans-serif" font-size="13" font-weight="bold">JUICIO</text>
+<text x="332" y="151" fill="#22252c" font-family="Georgia, serif" font-size="18">Muhákkima</text>
+<text x="332" y="173" fill="#373a45" font-family="Arial, sans-serif" font-size="14">Fórmula acerca del juicio de Dios.</text>
+<path d="M600 105v118" stroke="#8b452a" stroke-width="3"/>
+<text x="612" y="122" fill="#8b452a" font-family="Arial, sans-serif" font-size="13" font-weight="bold">ENTREGA</text>
+<text x="612" y="151" fill="#22252c" font-family="Georgia, serif" font-size="18">Shurāt</text>
+<text x="612" y="173" fill="#373a45" font-family="Arial, sans-serif" font-size="14">Interpretación devocional de la</text>
+<text x="612" y="190" fill="#373a45" font-family="Arial, sans-serif" font-size="14">entrega personal.</text>
+</svg>

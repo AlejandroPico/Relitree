@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="270" viewBox="0 0 900 270" role="img" aria-labelledby="tit desc">
+<title id="tit">Lugares y etapas de la disidencia</title><desc id="desc">Localizaciones históricas. Las áreas señaladas no representan fronteras. [1,3,6,9,10]</desc>
+<rect width="900" height="270" fill="#f8f6ef"/><rect x="16" y="16" width="868" height="238" fill="none" stroke="#cbc5b6"/>
+<path d="M37 84H863" stroke="#8b452a" stroke-width="2"/><text x="39" y="62" fill="#22252c" font-family="Georgia, serif" font-size="29">Lugares y etapas de la disidencia</text>
+<path d="M40 105v118" stroke="#8b452a" stroke-width="3"/>
+<text x="52" y="122" fill="#8b452a" font-family="Arial, sans-serif" font-size="13" font-weight="bold">IRAQ</text>
+<text x="52" y="151" fill="#22252c" font-family="Georgia, serif" font-size="18">Kufa y Basora</text>
+<text x="52" y="173" fill="#373a45" font-family="Arial, sans-serif" font-size="14">Primera fitna, grupos locales y</text>
+<text x="52" y="190" fill="#373a45" font-family="Arial, sans-serif" font-size="14">redes de enseñanza.</text>
+<path d="M320 105v118" stroke="#8b452a" stroke-width="3"/>
+<text x="332" y="122" fill="#8b452a" font-family="Arial, sans-serif" font-size="13" font-weight="bold">IRÁN</text>
+<text x="332" y="151" fill="#22252c" font-family="Georgia, serif" font-size="18">Fars y Sistán</text>
+<text x="332" y="173" fill="#373a45" font-family="Arial, sans-serif" font-size="14">Escenarios de conflictos</text>
+<text x="332" y="190" fill="#373a45" font-family="Arial, sans-serif" font-size="14">distintos, en épocas diferentes.</text>
+<path d="M600 105v118" stroke="#8b452a" stroke-width="3"/>
+<text x="612" y="122" fill="#8b452a" font-family="Arial, sans-serif" font-size="13" font-weight="bold">MAGREB</text>
+<text x="612" y="151" fill="#22252c" font-family="Georgia, serif" font-size="18">Sijilmasa</text>
+<text x="612" y="173" fill="#373a45" font-family="Arial, sans-serif" font-size="14">Gobierno midrarí y atribución</text>
+<text x="612" y="190" fill="#373a45" font-family="Arial, sans-serif" font-size="14">histórica sufrita.</text>
+</svg>

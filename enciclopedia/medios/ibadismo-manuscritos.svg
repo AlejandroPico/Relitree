@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="270" viewBox="0 0 900 270" role="img" aria-labelledby="tit desc">
+<title id="tit">Qué registra un manuscrito</title><desc id="desc">Rastros de copia, propiedad y uso que se comprueban en el ejemplar. [6,14,21,23]</desc>
+<rect width="900" height="270" fill="#f8f6ef"/><rect x="16" y="16" width="868" height="238" fill="none" stroke="#cbc5b6"/>
+<path d="M37 84H863" stroke="#186255" stroke-width="2"/><text x="39" y="62" fill="#22252c" font-family="Georgia, serif" font-size="29">Qué registra un manuscrito</text>
+<path d="M40 105v118" stroke="#186255" stroke-width="3"/>
+<text x="52" y="122" fill="#186255" font-family="Arial, sans-serif" font-size="13" font-weight="bold">COPIA</text>
+<text x="52" y="151" fill="#22252c" font-family="Georgia, serif" font-size="18">Colofón</text>
+<text x="52" y="173" fill="#373a45" font-family="Arial, sans-serif" font-size="14">Puede señalar lugar, fecha y</text>
+<text x="52" y="190" fill="#373a45" font-family="Arial, sans-serif" font-size="14">copista.</text>
+<path d="M320 105v118" stroke="#186255" stroke-width="3"/>
+<text x="332" y="122" fill="#186255" font-family="Arial, sans-serif" font-size="13" font-weight="bold">CIRCULACIÓN</text>
+<text x="332" y="151" fill="#22252c" font-family="Georgia, serif" font-size="18">Propiedad</text>
+<text x="332" y="173" fill="#373a45" font-family="Arial, sans-serif" font-size="14">Anota el paso por personas o</text>
+<text x="332" y="190" fill="#373a45" font-family="Arial, sans-serif" font-size="14">instituciones.</text>
+<path d="M600 105v118" stroke="#186255" stroke-width="3"/>
+<text x="612" y="122" fill="#186255" font-family="Arial, sans-serif" font-size="13" font-weight="bold">LECTURA</text>
+<text x="612" y="151" fill="#22252c" font-family="Georgia, serif" font-size="18">Notas</text>
+<text x="612" y="173" fill="#373a45" font-family="Arial, sans-serif" font-size="14">Indican el uso o corrección en</text>
+<text x="612" y="190" fill="#373a45" font-family="Arial, sans-serif" font-size="14">otra época.</text>
+</svg>

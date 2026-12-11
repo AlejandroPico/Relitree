@@ -606,13 +606,15 @@ Las primeras entregas cubren los movimientos judíos modernos. Los Saduceos se s
 
 **Entrega 32.2.** Ahmadía, Templo de la Ciencia Morisca y Nación del Islam. Relitree 1.8.44. Actualizados los seis temas de E01.
 
+**Entrega 32.3.** Jariyismo e Ibadismo. Relitree 1.8.45. Actualizados los seis temas de E01.
+
 - [x] [Din-i Ilahi](es/religiones/din-i-ilahi.md). 10.101 palabras de cuerpo y diez figuras documentadas. Discipulado imperial y fuentes de la corte de Akbar.
 - [x] [Salafismo](es/religiones/salafismo.md). 10.120 palabras de cuerpo y diez figuras documentadas. Reforma, crítica del hadiz y redes modernas.
 - [x] [Ahmadía](es/religiones/ahmadia.md). 10.084 palabras de cuerpo y diez figuras documentadas.
 - [x] [Templo de la Ciencia Morisca](es/religiones/moorish.md). 10.027 palabras de cuerpo y diez figuras documentadas.
 - [x] [Nación del Islam](es/religiones/nacion-islam.md). 10.048 palabras de cuerpo y diez figuras documentadas.
-- Jariyismo (`jariyismo`)
-- Ibadismo (`ibadismo`)
+- [x] [Jariyismo](es/religiones/jariyismo.md). 10.091 palabras de cuerpo y diez figuras documentadas.
+- [x] [Ibadismo](es/religiones/ibadismo.md). 10.054 palabras de cuerpo y diez figuras documentadas.
 - [x] [Islam chií](es/religiones/chiismo.md). Ficha publicada por adelantado en la entrega 30.1.
 - Zaidismo (`zaidismo`)
 - Ismailismo (`ismailismo`)

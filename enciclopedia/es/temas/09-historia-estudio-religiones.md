@@ -1,8 +1,18 @@
 ---
 estado: borrador
 fase: E01
-palabras: 5431
+palabras: 5510
 fuentes:
+  - "https://doi.org/10.3366/edinburgh/9781474450881.001.0001"
+  - "https://doi.org/10.3366/edinburgh/9781474450881.003.0005"
+  - "https://academic.oup.com/book/49923/chapter-abstract/422754282"
+  - "https://www.islamic-awareness.org/history/islam/coins/drachm8"
+  - "https://academic.oup.com/edinburgh-scholarship-online/book/42718/chapter-abstract/360815244"
+  - "https://doi.org/10.1093/acprof:oso/9780199588268.001.0001"
+  - "https://doi.org/10.1093/acprof:oso/9780199738939.001.0001"
+  - "https://www.cambridge.org/core/books/ibadi-muslims-of-north-africa/FACEF9113CDB44AF16713CECE800E7CE"
+  - "https://scholarlyeditions.brill.com/library/urn%3Acts%3AarabicLit%3A0974Ibadi/"
+  - "https://ibadica.org/s/bibliographie/item/31519"
   - "https://iupress.org/9780253015235/from-sufism-to-ahmadiyya/"
   - "https://www.cambridge.org/core/books/ahmadis-and-the-politics-of-religious-exclusion-in-pakistan/7EED1C714272EC98F9E0A04F9053C91E/listing"
   - "https://doi.org/10.7135/UPO9781783082339"
@@ -881,6 +891,12 @@ En el [[moorish|Templo de la Ciencia Morisca]], la tradición de Newark en 1913 
 
 Las fuentes tempranas de la [[nacion-islam|Nación del Islam]] se pueden leer junto a los estudios de Clegg y Curtis, que incorporan biografía, archivos y vida religiosa en congregaciones. [329, 330, 331]
 
+## Categorías historiográficas y tradiciones de manuscritos
+
+El estudio de [[jariyismo|Jariyismo]] compara el retrato de los adversarios en las crónicas y la clasificación que hacen repertorios doctrinales. El especial interés de una moneda o una epístola reside en la posibilidad de reconocer qué puede comprobar cada tipo de fuente. [332, 333, 334, 335, 336]
+
+En [[ibadismo|Ibadismo]], las biografías eruditas, los catálogos y las cartas de Omán y el Magreb permiten reconstruir redes que exceden la cronología de los poderes territoriales. La filiación histórica se distingue del uso polémico de una etiqueta. [337, 338, 339, 340, 341]
+
 ## Fuentes
 
 - Talal Asad. [Genealogies of Religion](https://www.press.jhu.edu/books/title/1644/genealogies-religion). Johns Hopkins University Press, 1993.
@@ -1235,3 +1251,14 @@ Las fuentes tempranas de la [[nacion-islam|Nación del Islam]] se pueden leer ju
 329. Claude Andrew Clegg III. [The Life and Times of Elijah Muhammad](https://uncpress.org/9781469618050/the-life-and-times-of-elijah-muhammad/).
 330. Edward E. Curtis IV. [Black Muslim Religion in the Nation of Islam, 1960–1975](https://academic.oup.com/north-carolina-scholarship-online/book/17466).
 331. Erdmann Doane Beynon. [Estudio sociológico de los primeros seguidores en Detroit, 1938](https://doi.org/10.1086/217872).
+
+332. Hannah-Lena Hagemann. [The Kharijites in Early Islamic Historical Tradition](https://doi.org/10.3366/edinburgh/9781474450881.001.0001).
+333. Hannah-Lena Hagemann. [Portraying Khārijism](https://doi.org/10.3366/edinburgh/9781474450881.003.0005).
+334. Sālim ibn Dhakwān, edición de Patricia Crone y Fritz Zimmermann. [The Epistle of Sālim Ibn Dhakwān](https://academic.oup.com/book/49923/chapter-abstract/422754282).
+335. Islamic Awareness. [Arab-Sassanian Coin of Qatari Ibn al-Fuja'a, Bishapur, 75 AH](https://www.islamic-awareness.org/history/islam/coins/drachm8).
+336. Hannah-Lena Hagemann. [Observations Regarding the Historiographical Tradition on Khārijism](https://academic.oup.com/edinburgh-scholarship-online/book/42718/chapter-abstract/360815244).
+337. John C. Wilkinson. [Ibâḍism: Origins and Early Development in Oman](https://doi.org/10.1093/acprof:oso/9780199588268.001.0001).
+338. Adam Gaiser. [Muslims, Scholars, Soldiers](https://doi.org/10.1093/acprof:oso/9780199738939.001.0001).
+339. Paul M. Love Jr. [Ibadi Muslims of North Africa: Manuscripts, Mobilization, and the Making of a Written Tradition](https://www.cambridge.org/core/books/ibadi-muslims-of-north-africa/FACEF9113CDB44AF16713CECE800E7CE).
+340. Abdulrahman al-Salimi, editor. [Ibadi Texts in Oman from the 3rd/9th Century](https://scholarlyeditions.brill.com/library/urn%3Acts%3AarabicLit%3A0974Ibadi/).
+341. Ibadica, bibliografía. [From Djerba to Warjalān: Manuscript Letters in Private Ibadi Libraries](https://ibadica.org/s/bibliographie/item/31519).

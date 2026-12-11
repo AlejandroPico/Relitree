@@ -4,6 +4,8 @@ El registro de entregas recoge el trabajo incorporado. Las fases pendientes deta
 
 ## Registro de entregas
 
+- [x] Relitree 1.8.45. Entrega 32.3 con [Jariyismo](enciclopedia/es/religiones/jariyismo.md) e [Ibadismo](enciclopedia/es/religiones/ibadismo.md). Veinte figuras. E01 actualizado en textos, simbología, calendarios, mapa, historiografía y glosario. Presencia histórica jariyí y presencia ibadí documentadas por lugar, sin estimación mundial de afiliación. Siguiente entrega: Zaidismo e Ismailismo.
+
 - [x] Relitree 1.8.44. Entrega 32.2 con [Ahmadía](enciclopedia/es/religiones/ahmadia.md), [Templo de la Ciencia Morisca](enciclopedia/es/religiones/moorish.md) y [Nación del Islam](enciclopedia/es/religiones/nacion-islam.md). Treinta figuras y seis temas comparativos actualizados. Se documenta presencia por sedes y misiones sin estimaciones de afiliación mundial. Margen lateral e inferior en el encuadre por territorios.
 
 - [x] Relitree 1.8.43. Fichas plegables para mostrar u ocultar categorías y subcategorías de «Aspectos en común», con controles conjuntos y leyenda sincronizada.

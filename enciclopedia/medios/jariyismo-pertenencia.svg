@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="270" viewBox="0 0 900 270" role="img" aria-labelledby="tit desc">
+<title id="tit">Migración y pertenencia</title><desc id="desc">Respuestas distintas a la obligación de acudir a un campamento. [1,2,5,7]</desc>
+<rect width="900" height="270" fill="#f8f6ef"/><rect x="16" y="16" width="868" height="238" fill="none" stroke="#cbc5b6"/>
+<path d="M37 84H863" stroke="#8b452a" stroke-width="2"/><text x="39" y="62" fill="#22252c" font-family="Georgia, serif" font-size="29">Migración y pertenencia</text>
+<path d="M40 105v118" stroke="#8b452a" stroke-width="3"/>
+<text x="52" y="122" fill="#8b452a" font-family="Arial, sans-serif" font-size="13" font-weight="bold">CIUDAD</text>
+<text x="52" y="151" fill="#22252c" font-family="Georgia, serif" font-size="18">Permanencia</text>
+<text x="52" y="173" fill="#373a45" font-family="Arial, sans-serif" font-size="14">Algunas redes siguieron activas en</text>
+<text x="52" y="190" fill="#373a45" font-family="Arial, sans-serif" font-size="14">su residencia.</text>
+<path d="M320 105v118" stroke="#8b452a" stroke-width="3"/>
+<text x="332" y="122" fill="#8b452a" font-family="Arial, sans-serif" font-size="13" font-weight="bold">CAMPO</text>
+<text x="332" y="151" fill="#22252c" font-family="Georgia, serif" font-size="18">Incorporación</text>
+<text x="332" y="173" fill="#373a45" font-family="Arial, sans-serif" font-size="14">Para los azariqa, la migración</text>
+<text x="332" y="190" fill="#373a45" font-family="Arial, sans-serif" font-size="14">probaba el compromiso.</text>
+<path d="M600 105v118" stroke="#8b452a" stroke-width="3"/>
+<text x="612" y="122" fill="#8b452a" font-family="Arial, sans-serif" font-size="13" font-weight="bold">JUICIO</text>
+<text x="612" y="151" fill="#22252c" font-family="Georgia, serif" font-size="18">Posición del ausente</text>
+<text x="612" y="173" fill="#373a45" font-family="Arial, sans-serif" font-size="14">Cada grupo formulaba criterios</text>
+<text x="612" y="190" fill="#373a45" font-family="Arial, sans-serif" font-size="14">propios.</text>
+</svg>

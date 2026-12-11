@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="426" viewBox="0 0 900 426" role="img" aria-labelledby="tit desc">
+<title id="tit">Lugares de la tradición magrebí</title><desc id="desc">Cuatro focos con etapas y documentación propias. [1,6,7,8]</desc>
+<rect width="900" height="426" fill="#f8f6ef"/><rect x="16" y="16" width="868" height="394" fill="none" stroke="#cbc5b6"/>
+<path d="M37 84H863" stroke="#186255" stroke-width="2"/><text x="39" y="62" fill="#22252c" font-family="Georgia, serif" font-size="29">Lugares de la tradición magrebí</text>
+<path d="M40 105v118" stroke="#186255" stroke-width="3"/>
+<text x="52" y="122" fill="#186255" font-family="Arial, sans-serif" font-size="13" font-weight="bold">POLÍTICA</text>
+<text x="52" y="151" fill="#22252c" font-family="Georgia, serif" font-size="18">Tahert</text>
+<text x="52" y="173" fill="#373a45" font-family="Arial, sans-serif" font-size="14">Sede del imamato rustumí.</text>
+<path d="M320 105v118" stroke="#186255" stroke-width="3"/>
+<text x="332" y="122" fill="#186255" font-family="Arial, sans-serif" font-size="13" font-weight="bold">MONTAÑA</text>
+<text x="332" y="151" fill="#22252c" font-family="Georgia, serif" font-size="18">Yebel Nefusa</text>
+<text x="332" y="173" fill="#373a45" font-family="Arial, sans-serif" font-size="14">Comunidades y memoria erudita.</text>
+<path d="M600 105v118" stroke="#186255" stroke-width="3"/>
+<text x="612" y="122" fill="#186255" font-family="Arial, sans-serif" font-size="13" font-weight="bold">ISLA</text>
+<text x="612" y="151" fill="#22252c" font-family="Georgia, serif" font-size="18">Yerba</text>
+<text x="612" y="173" fill="#373a45" font-family="Arial, sans-serif" font-size="14">Mezquitas y poblamiento disperso.</text>
+<path d="M40 259v118" stroke="#186255" stroke-width="3"/>
+<text x="52" y="276" fill="#186255" font-family="Arial, sans-serif" font-size="13" font-weight="bold">VALLE</text>
+<text x="52" y="305" fill="#22252c" font-family="Georgia, serif" font-size="18">Mzab</text>
+<text x="52" y="327" fill="#373a45" font-family="Arial, sans-serif" font-size="14">Ciudades históricas y comunidades</text>
+<text x="52" y="344" fill="#373a45" font-family="Arial, sans-serif" font-size="14">ibadíes.</text>
+</svg>

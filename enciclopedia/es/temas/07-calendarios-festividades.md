@@ -1,8 +1,12 @@
 ---
 estado: borrador
 fase: E01
-palabras: 5241
+palabras: 5320
 fuentes:
+  - "https://doi.org/10.1093/obo/9780195390155-0159"
+  - "https://doi.org/10.3366/edinburgh/9781474450881.003.0003"
+  - "https://doi.org/10.1093/obo/9780195390155-0112"
+  - "https://press.syr.edu/supressbooks/713/essentials-of-ibadi-islam-the/"
   - "https://www.ahmadiyya-islam.org/es/publicaciones/las-diez-condiciones-del-baiat/"
   - "https://www.alhakam.org/early-jalsa-salanas-in-qadian"
   - "https://www.bop.gov/foia/docs/moorishsciencetemplemanual.pdf"
@@ -784,6 +788,12 @@ El 8 de enero se conmemora el nacimiento de Noble Drew Ali según calendarios de
 
 El día de los Salvadores de la [[nacion-islam|Nación del Islam]] toma el 26 de febrero como referencia para recordar a Fard. Los programas determinan las fechas efectivas de cada convención. [259, 260]
 
+## Calendario islámico y alcance de las fechas documentadas
+
+En las fuentes de [[jariyismo|Jariyismo]], la peregrinación aparece como ocasión de encuentros en la segunda fitna. Para registrar una fiesta propia sería necesario documentar una regla de fecha y observancia que los relatos de esos encuentros no aportan. [261, 262]
+
+Las comunidades de [[ibadismo|Ibadismo]] comparten el ayuno de Ramadán, el Eid al-Fitr el 1 de shawwāl y el inicio del Eid al-Adha el 10 de dhū l-ḥiyya. Para fecharlos en el calendario civil se precisa el año y la autoridad local. [263, 264]
+
 ## Fuentes
 
 - U.S. Naval Observatory. [Introduction to Calendars](https://aa.usno.navy.mil/faq/calendars).
@@ -1060,3 +1070,8 @@ El día de los Salvadores de la [[nacion-islam|Nación del Islam]] toma el 26 de
 258. Moorish Science Temple of America, organización religiosa. [Our Rich History y calendario](https://www.msta1913.org/our-rich-history).
 259. Nación del Islam. [About Saviours’ Day, cronología y sentido confesional de la convocatoria](https://noi.org/about-saviours-day/).
 260. Oxford Research Encyclopedia of Religion. [Farrakhan, Minister Louis and the Nation of Islam](https://academic.oup.com/edited-volume/62249/chapter-abstract/551380172).
+
+261. Adam Gaiser. [The Kharijites and Contemporary Scholarship](https://doi.org/10.1093/obo/9780195390155-0159).
+262. Hannah-Lena Hagemann. [Historical Setting](https://doi.org/10.3366/edinburgh/9781474450881.003.0003).
+263. Martin Custers. [Ibadiyya](https://doi.org/10.1093/obo/9780195390155-0112).
+264. Valerie J. Hoffman. [The Essentials of Ibadi Islam](https://press.syr.edu/supressbooks/713/essentials-of-ibadi-islam-the/).

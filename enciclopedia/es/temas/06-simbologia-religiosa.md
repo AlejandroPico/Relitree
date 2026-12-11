@@ -1,8 +1,13 @@
 ---
 estado: borrador
 fase: E01
-palabras: 5331
+palabras: 5394
 fuentes:
+  - "https://www.iranicaonline.org/articles/kharijites-in-persia/"
+  - "https://www.islamic-awareness.org/history/islam/coins/drachm8"
+  - "https://www.cambridge.org/core/books/ibadi-muslims-of-north-africa/FACEF9113CDB44AF16713CECE800E7CE"
+  - "https://whc.unesco.org/en/list/188/"
+  - "https://whc.unesco.org/en/list/1640/"
   - "https://www.alislam.org/"
   - "https://www.ahmadipedia.org/content/admin/68/liwa-e-ahmadiyyat"
   - "https://www.loc.gov/item/2018662631/"
@@ -787,6 +792,12 @@ El siete inscrito en un círculo identifica la escritura del [[moorish|Templo de
 
 En la [[nacion-islam|Nación del Islam]], la X en nombres como el de Malcolm X expresaba el desconocimiento del apellido ancestral. Las enseñas y los objetos de actos conmemorativos se atribuyen mediante la historia de la pieza. [264, 265, 266]
 
+## Leyendas monetarias y espacios de culto
+
+Una moneda atribuida a Qatarí ibn al-Fuya’a acuñada en Bishapur en 75 AH documenta el uso de una leyenda de legitimación en una emisión concreta. Véase [[jariyismo|Jariyismo]]. [267, 268]
+
+La documentación de la UNESCO permite identificar espacios de culto relacionados con las comunidades de Yerba y el Mzab. Su arquitectura se interpreta con la cronología de cada inmueble y su modo de poblamiento. Véase [[ibadismo|Ibadismo]]. [269, 270, 271]
+
 ## Fuentes
 
 - The Metropolitan Museum of Art. [The Art of South and Southeast Asia: A Resource for Educators](https://resources.metmuseum.org/resources/metpublications/pdf/The_Art_of_South_and_Southeast_Asia_A_Resource_for_Educators.pdf). Apartados de iconografía budista.
@@ -1070,3 +1081,9 @@ En la [[nacion-islam|Nación del Islam]], la X en nombres como el de Malcolm X e
 264. Schomburg Center, New York Public Library. [Nation of Islam collection](https://archives.nypl.org/scm/23260).
 265. Martin Luther King Jr. Research and Education Institute, Stanford. [Malcolm X](https://kinginstitute.stanford.edu/malcolm-x).
 266. Smithsonian National Museum of African American History and Culture. [Colecciones de la Million Man March](https://collections.si.edu/search/results.htm?q=%22Million+Man+March%2C+American%2C+founded+1995%22).
+
+267. Encyclopaedia Iranica. [Kharijites in Persia](https://www.iranicaonline.org/articles/kharijites-in-persia/).
+268. Islamic Awareness. [Arab-Sassanian Coin of Qatari Ibn al-Fuja'a, Bishapur, 75 AH](https://www.islamic-awareness.org/history/islam/coins/drachm8).
+269. Paul M. Love Jr. [Ibadi Muslims of North Africa: Manuscripts, Mobilization, and the Making of a Written Tradition](https://www.cambridge.org/core/books/ibadi-muslims-of-north-africa/FACEF9113CDB44AF16713CECE800E7CE).
+270. UNESCO. [Valle del Mzab](https://whc.unesco.org/en/list/188/).
+271. UNESCO. [Yerba, testimonio de un patrón de asentamiento insular](https://whc.unesco.org/en/list/1640/).

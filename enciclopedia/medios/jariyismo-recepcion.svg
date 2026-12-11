@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="270" viewBox="0 0 900 270" role="img" aria-labelledby="tit desc">
+<title id="tit">Cómo viaja el nombre jariyí</title><desc id="desc">El uso de la etiqueta cambia con la fuente que la transmite. [1,2,5,16]</desc>
+<rect width="900" height="270" fill="#f8f6ef"/><rect x="16" y="16" width="868" height="238" fill="none" stroke="#cbc5b6"/>
+<path d="M37 84H863" stroke="#8b452a" stroke-width="2"/><text x="39" y="62" fill="#22252c" font-family="Georgia, serif" font-size="29">Cómo viaja el nombre jariyí</text>
+<path d="M40 105v118" stroke="#8b452a" stroke-width="3"/>
+<text x="52" y="122" fill="#8b452a" font-family="Arial, sans-serif" font-size="13" font-weight="bold">RELATO</text>
+<text x="52" y="151" fill="#22252c" font-family="Georgia, serif" font-size="18">Primera secesión</text>
+<text x="52" y="173" fill="#373a45" font-family="Arial, sans-serif" font-size="14">Salida del campo de Alí.</text>
+<path d="M320 105v118" stroke="#8b452a" stroke-width="3"/>
+<text x="332" y="122" fill="#8b452a" font-family="Arial, sans-serif" font-size="13" font-weight="bold">CLASIFICACIÓN</text>
+<text x="332" y="151" fill="#22252c" font-family="Georgia, serif" font-size="18">Escuelas medievales</text>
+<text x="332" y="173" fill="#373a45" font-family="Arial, sans-serif" font-size="14">Nombre paraguas para corrientes</text>
+<text x="332" y="190" fill="#373a45" font-family="Arial, sans-serif" font-size="14">diferentes.</text>
+<path d="M600 105v118" stroke="#8b452a" stroke-width="3"/>
+<text x="612" y="122" fill="#8b452a" font-family="Arial, sans-serif" font-size="13" font-weight="bold">POLEMICA</text>
+<text x="612" y="151" fill="#22252c" font-family="Georgia, serif" font-size="18">Acusación posterior</text>
+<text x="612" y="173" fill="#373a45" font-family="Arial, sans-serif" font-size="14">Analogía usada para juzgar una</text>
+<text x="612" y="190" fill="#373a45" font-family="Arial, sans-serif" font-size="14">disidencia.</text>
+</svg>

@@ -1,8 +1,15 @@
 ---
 estado: borrador
 fase: E01
-palabras: 5594
+palabras: 5665
 fuentes:
+  - "https://doi.org/10.1093/obo/9780195390155-0159"
+  - "https://doi.org/10.3366/edinburgh/9781474450881.003.0007"
+  - "https://doi.org/10.1093/acprof:oso/9780199738939.001.0001"
+  - "https://doi.org/10.1111/rec3.12164"
+  - "https://press.syr.edu/supressbooks/713/essentials-of-ibadi-islam-the/"
+  - "https://academic.oup.com/book/9886/chapter-abstract/157192100"
+  - "https://academic.oup.com/book/9886/chapter-abstract/157194269"
   - "https://academic.oup.com/edited-volume/62249/chapter-abstract/551371107"
   - "https://iupress.org/9780253015235/from-sufism-to-ahmadiyya/"
   - "https://www.ahmadiyya-islam.org/es/publicaciones/las-diez-condiciones-del-baiat/"
@@ -966,6 +973,12 @@ Tekke designa una casa de una orden sufí. Se usa también el árabe zawiya, com
 
 **Saviours’ Day.** Conmemoración de la [[nacion-islam|Nación del Islam]] centrada en Fard. La referencia de febrero y el programa de reuniones son datos de distinto alcance. [301, 302]
 
+## Vocabulario del arbitraje y del imamato ibadí
+
+**Muhákkima.** Nombre relacionado con la fórmula que atribuye a Dios el juicio, en el contexto de la secesión inicial del [[jariyismo|Jariyismo]]. **Shurāt.** Denominación que evoca la entrega personal a cambio de la recompensa divina en ciertas fuentes. [303, 304, 305]
+
+**Masālik al-dīn.** Estados de la religión en la tradición de [[ibadismo|Ibadismo]]. Distinguen el ocultamiento o discreción, la manifestación, la defensa y la entrega. **Wuqūf.** Suspensión del juicio cuando falta la información requerida para pronunciarlo. [305, 306, 307, 308, 309]
+
 ## Fuentes
 
 - Relitree. [Guía para agentes y colaboradores](https://github.com/AlejandroPico/Relitree/blob/main/agentes.md).
@@ -1293,3 +1306,11 @@ Tekke designa una casa de una orden sufí. Se usa también el árabe zawiya, com
 300. Biblioteca del Congreso. [Ejemplar digital del Corán del Círculo Siete](https://www.loc.gov/resource/amedsaid1831.dw019/?sp=1&st=grid).
 301. Nación del Islam. [About Saviours’ Day, cronología y sentido confesional de la convocatoria](https://noi.org/about-saviours-day/).
 302. Oxford Research Encyclopedia of Religion. [Farrakhan, Minister Louis and the Nation of Islam](https://academic.oup.com/edited-volume/62249/chapter-abstract/551380172).
+
+303. Adam Gaiser. [The Kharijites and Contemporary Scholarship](https://doi.org/10.1093/obo/9780195390155-0159).
+304. Hannah-Lena Hagemann. [Narratives of Khārijite Origins](https://doi.org/10.3366/edinburgh/9781474450881.003.0007).
+305. Adam Gaiser. [Muslims, Scholars, Soldiers](https://doi.org/10.1093/acprof:oso/9780199738939.001.0001).
+306. Valerie J. Hoffman. [Ibāḍism: History, Doctrines, and Recent Scholarship](https://doi.org/10.1111/rec3.12164).
+307. Valerie J. Hoffman. [The Essentials of Ibadi Islam](https://press.syr.edu/supressbooks/713/essentials-of-ibadi-islam-the/).
+308. Adam Gaiser. [Imām al-Kitmān](https://academic.oup.com/book/9886/chapter-abstract/157192100).
+309. Adam Gaiser. [Imām al-Difāʿ, Imām al-Ḍaʿīf, and Community](https://academic.oup.com/book/9886/chapter-abstract/157194269).
