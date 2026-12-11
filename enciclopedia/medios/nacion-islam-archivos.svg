@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="270" viewBox="0 0 900 270" role="img" aria-labelledby="tit desc">
+<title id="tit">Qué se puede documentar</title><desc id="desc">Los recuentos de una elección o un acto tienen denominadores distintos. [4,5,13,22,28]</desc>
+<rect width="900" height="270" fill="#f8f6ef"/><rect x="16" y="16" width="868" height="238" fill="none" stroke="#cbc5b6"/>
+<path d="M37 84H863" stroke="#4e4b85" stroke-width="2"/><text x="39" y="62" fill="#22252c" font-family="Georgia, serif" font-size="29">Qué se puede documentar</text>
+<path d="M40 105v118" stroke="#4e4b85" stroke-width="3"/>
+<text x="52" y="122" fill="#4e4b85" font-family="Arial, sans-serif" font-size="13" font-weight="bold">Directorio</text>
+<text x="52" y="151" fill="#22252c" font-family="Georgia, serif" font-size="18">Sedes publicadas</text>
+<text x="52" y="173" fill="#373a45" font-family="Arial, sans-serif" font-size="14">Sitúa qué centros reconoce la</text>
+<text x="52" y="190" fill="#373a45" font-family="Arial, sans-serif" font-size="14">organización.</text>
+<path d="M320 105v118" stroke="#4e4b85" stroke-width="3"/>
+<text x="332" y="122" fill="#4e4b85" font-family="Arial, sans-serif" font-size="13" font-weight="bold">Periódico</text>
+<text x="332" y="151" fill="#22252c" font-family="Georgia, serif" font-size="18">Ejemplares y distribución</text>
+<text x="332" y="173" fill="#373a45" font-family="Arial, sans-serif" font-size="14">Acredita circulación, con fechas</text>
+<text x="332" y="190" fill="#373a45" font-family="Arial, sans-serif" font-size="14">observables.</text>
+<path d="M600 105v118" stroke="#4e4b85" stroke-width="3"/>
+<text x="612" y="122" fill="#4e4b85" font-family="Arial, sans-serif" font-size="13" font-weight="bold">Marcha</text>
+<text x="612" y="151" fill="#22252c" font-family="Georgia, serif" font-size="18">Asistencia a un acto</text>
+<text x="612" y="173" fill="#373a45" font-family="Arial, sans-serif" font-size="14">La participación cívica y la</text>
+<text x="612" y="190" fill="#373a45" font-family="Arial, sans-serif" font-size="14">afiliación religiosa se estudian</text>
+<text x="612" y="207" fill="#373a45" font-family="Arial, sans-serif" font-size="14">por separado.</text>
+</svg>

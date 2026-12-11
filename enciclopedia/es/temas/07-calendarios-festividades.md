@@ -1,8 +1,15 @@
 ---
 estado: borrador
 fase: E01
-palabras: 5157
+palabras: 5241
 fuentes:
+  - "https://www.ahmadiyya-islam.org/es/publicaciones/las-diez-condiciones-del-baiat/"
+  - "https://www.alhakam.org/early-jalsa-salanas-in-qadian"
+  - "https://www.bop.gov/foia/docs/moorishsciencetemplemanual.pdf"
+  - "https://doc.wa.gov/sites/default/files/2025-02/handbook-of-religious-beliefs-and-practices.pdf"
+  - "https://www.msta1913.org/our-rich-history"
+  - "https://noi.org/about-saviours-day/"
+  - "https://academic.oup.com/edited-volume/62249/chapter-abstract/551380172"
   - "https://www.cambridge.org/core/books/time-in-early-modern-islam/safavid-mughal-and-ottoman-empires/9D55F0A0262017473EC8A9A7ED86C508"
   - "https://commons.wikimedia.org/wiki/File:Catalogue_of_Indian_Coins_in_the_British_Museum_-_Moghul_Emperors_of_Hindustan_(1892).pdf"
   - "https://academic.oup.com/book/1728/chapter-abstract/141338114"
@@ -769,6 +776,14 @@ La era solar ilahi se implantó bajo Akbar en 1584 y tomó retrospectivamente su
 
 Algunas autoridades del [[salafismo|Salafismo]] cuestionan la institución del mawlid como conmemoración religiosa. Para comparar esa postura con las observancias conviene precisar en qué comunidad se celebró, cuándo y a qué práctica se dirigió el dictamen. [251, 252, 253]
 
+## Reuniones anuales en tres tradiciones modernas
+
+La Jalsa Salana de [[ahmadia|Ahmadía]] comenzó en Qadian en diciembre de 1891 según su cronología. Las convocatorias se fechan por año y país. [254, 255]
+
+El 8 de enero se conmemora el nacimiento de Noble Drew Ali según calendarios del [[moorish|Templo de la Ciencia Morisca]] que registran también la reunión del viernes y la escuela dominical. [256, 257, 258]
+
+El día de los Salvadores de la [[nacion-islam|Nación del Islam]] toma el 26 de febrero como referencia para recordar a Fard. Los programas determinan las fechas efectivas de cada convención. [259, 260]
+
 ## Fuentes
 
 - U.S. Naval Observatory. [Introduction to Calendars](https://aa.usno.navy.mil/faq/calendars).
@@ -1037,3 +1052,11 @@ Algunas autoridades del [[salafismo|Salafismo]] cuestionan la institución del m
 251. Bernard Haykel. [On the Nature of Salafi Thought and Action](https://academic.oup.com/book/1728/chapter-abstract/141338114).
 252. Roel Meijer, ed. [Global Salafism: Islam’s New Religious Movement](https://academic.oup.com/book/1728).
 253. Stéphane Lacroix. [Twilight of the Saints: The History and Politics of Salafism in Contemporary Egypt](https://cup.columbia.edu/book/twilight-of-the-saints/9780231215213/).
+
+254. Comunidad Musulmana Ahmadía. [Las diez condiciones del Bai’at](https://www.ahmadiyya-islam.org/es/publicaciones/las-diez-condiciones-del-baiat/).
+255. Al Hakam, periódico de la comunidad. [Early Jalsa Salanas in Qadian](https://www.alhakam.org/early-jalsa-salanas-in-qadian).
+256. Federal Bureau of Prisons. [Moorish Science Temple of America, manual sobre culto y observancia](https://www.bop.gov/foia/docs/moorishsciencetemplemanual.pdf).
+257. Washington State Department of Corrections. [Handbook of Religious Beliefs and Practices, diciembre de 2024](https://doc.wa.gov/sites/default/files/2025-02/handbook-of-religious-beliefs-and-practices.pdf).
+258. Moorish Science Temple of America, organización religiosa. [Our Rich History y calendario](https://www.msta1913.org/our-rich-history).
+259. Nación del Islam. [About Saviours’ Day, cronología y sentido confesional de la convocatoria](https://noi.org/about-saviours-day/).
+260. Oxford Research Encyclopedia of Religion. [Farrakhan, Minister Louis and the Nation of Islam](https://academic.oup.com/edited-volume/62249/chapter-abstract/551380172).

@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="270" viewBox="0 0 900 270" role="img" aria-labelledby="tit desc">
+<title id="tit">Escuelas, comercios y templos</title><desc id="desc">El alcance material se investiga por institución y ciudad. [3,4,5,14,19]</desc>
+<rect width="900" height="270" fill="#f8f6ef"/><rect x="16" y="16" width="868" height="238" fill="none" stroke="#cbc5b6"/>
+<path d="M37 84H863" stroke="#4e4b85" stroke-width="2"/><text x="39" y="62" fill="#22252c" font-family="Georgia, serif" font-size="29">Escuelas, comercios y templos</text>
+<path d="M40 105v118" stroke="#4e4b85" stroke-width="3"/>
+<text x="52" y="122" fill="#4e4b85" font-family="Arial, sans-serif" font-size="13" font-weight="bold">Escuela</text>
+<text x="52" y="151" fill="#22252c" font-family="Georgia, serif" font-size="18">Universidad del Islam</text>
+<text x="52" y="173" fill="#373a45" font-family="Arial, sans-serif" font-size="14">Educación general y formación</text>
+<text x="52" y="190" fill="#373a45" font-family="Arial, sans-serif" font-size="14">religiosa.</text>
+<path d="M320 105v118" stroke="#4e4b85" stroke-width="3"/>
+<text x="332" y="122" fill="#4e4b85" font-family="Arial, sans-serif" font-size="13" font-weight="bold">Comercio</text>
+<text x="332" y="151" fill="#22252c" font-family="Georgia, serif" font-size="18">Autonomía económica</text>
+<text x="332" y="173" fill="#373a45" font-family="Arial, sans-serif" font-size="14">Tiendas y proyectos de producción</text>
+<text x="332" y="190" fill="#373a45" font-family="Arial, sans-serif" font-size="14">sostienen actividades locales.</text>
+<path d="M600 105v118" stroke="#4e4b85" stroke-width="3"/>
+<text x="612" y="122" fill="#4e4b85" font-family="Arial, sans-serif" font-size="13" font-weight="bold">Templo</text>
+<text x="612" y="151" fill="#22252c" font-family="Georgia, serif" font-size="18">Enseñanza y culto</text>
+<text x="612" y="173" fill="#373a45" font-family="Arial, sans-serif" font-size="14">Los ministros presentan materiales</text>
+<text x="612" y="190" fill="#373a45" font-family="Arial, sans-serif" font-size="14">y organizan la reunión.</text>
+</svg>

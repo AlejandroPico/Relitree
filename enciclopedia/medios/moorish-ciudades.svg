@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="270" viewBox="0 0 900 270" role="img" aria-labelledby="tit desc">
+<title id="tit">Chicago, Baltimore y Filadelfia</title><desc id="desc">Los documentos permiten seguir la red sin atribuir una cifra global de fieles. [2,5,8,15,21,22]</desc>
+<rect width="900" height="270" fill="#f8f6ef"/><rect x="16" y="16" width="868" height="238" fill="none" stroke="#cbc5b6"/>
+<path d="M37 84H863" stroke="#874127" stroke-width="2"/><text x="39" y="62" fill="#22252c" font-family="Georgia, serif" font-size="29">Chicago, Baltimore y Filadelfia</text>
+<path d="M40 105v118" stroke="#874127" stroke-width="3"/>
+<text x="52" y="122" fill="#874127" font-family="Arial, sans-serif" font-size="13" font-weight="bold">Chicago</text>
+<text x="52" y="151" fill="#22252c" font-family="Georgia, serif" font-size="18">Templo y convenciones</text>
+<text x="52" y="173" fill="#373a45" font-family="Arial, sans-serif" font-size="14">Principal núcleo del movimiento de</text>
+<text x="52" y="190" fill="#373a45" font-family="Arial, sans-serif" font-size="14">los años veinte.</text>
+<path d="M320 105v118" stroke="#874127" stroke-width="3"/>
+<text x="332" y="122" fill="#874127" font-family="Arial, sans-serif" font-size="13" font-weight="bold">Baltimore</text>
+<text x="332" y="151" fill="#22252c" font-family="Georgia, serif" font-size="18">Organización local</text>
+<text x="332" y="173" fill="#373a45" font-family="Arial, sans-serif" font-size="14">Los documentos institucionales</text>
+<text x="332" y="190" fill="#373a45" font-family="Arial, sans-serif" font-size="14">revelan afiliaciones y disputas.</text>
+<path d="M600 105v118" stroke="#874127" stroke-width="3"/>
+<text x="612" y="122" fill="#874127" font-family="Arial, sans-serif" font-size="13" font-weight="bold">Filadelfia</text>
+<text x="612" y="151" fill="#22252c" font-family="Georgia, serif" font-size="18">Observación etnográfica</text>
+<text x="612" y="173" fill="#373a45" font-family="Arial, sans-serif" font-size="14">Los estudios de Fauset permiten</text>
+<text x="612" y="190" fill="#373a45" font-family="Arial, sans-serif" font-size="14">situar prácticas y lectores.</text>
+</svg>

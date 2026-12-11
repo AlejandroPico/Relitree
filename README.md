@@ -1,5 +1,9 @@
 # Relitree
 
+**Versión 1.8.44**
+
+La entrega 32.2 desarrolla Ahmadía, Templo de la Ciencia Morisca y Nación del Islam. Cada ficha incluye diez figuras documentadas. La vista por territorios deja margen a ambos lados y abajo al abrir o restablecer el encuadre.
+
 **Versión 1.8.43**
 
 En «Aspectos en común», cada criterio activo abre un bloque plegable de botones con contador. Cada categoría y cada subcategoría se pueden mostrar u ocultar de forma independiente. La leyenda comparte los filtros. Desactivar un criterio suspende sus filtros hasta que vuelva a activarse.

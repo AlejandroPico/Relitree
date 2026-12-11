@@ -1,8 +1,17 @@
 ---
 estado: borrador
 fase: E01
-palabras: 5292
+palabras: 5378
 fuentes:
+  - "https://www.cambridge.org/core/books/ahmadis-and-the-politics-of-religious-exclusion-in-pakistan/7EED1C714272EC98F9E0A04F9053C91E/listing"
+  - "https://www.hrw.org/news/2018/06/29/pakistan-ensure-ahmadi-voting-rights"
+  - "https://academic.oup.com/edited-volume/61799/chapter-abstract/563164749"
+  - "https://archives.nypl.org/scm/20888"
+  - "https://www.mdcourts.gov/data/opinions/coa/2001/37a00.pdf"
+  - "https://www.moorishsciencetempleofamerica.org/temples/temple-1"
+  - "https://archives.nypl.org/scm/23260"
+  - "https://www.archives.gov/research/african-americans/black-power/nation-of-islam"
+  - "https://collections.si.edu/search/results.htm?q=%22Million+Man+March%2C+American%2C+founded+1995%22"
   - "https://persian.packhum.org/text/000702050"
   - "https://www.cambridge.org/core/books/time-in-early-modern-islam/safavid-mughal-and-ottoman-empires/9D55F0A0262017473EC8A9A7ED86C508"
   - "https://doi.org/10.1017/CBO9780511584060"
@@ -797,6 +806,14 @@ La presencia histórica del [[din-i-ilahi|Din-i Ilahi]] se documenta mediante no
 
 Para localizar redes de [[salafismo|Salafismo]] sirven las trayectorias de estudiantes, docentes y asociaciones. Los estudios de Medina, Nigeria e Indonesia permiten comprobar presencias en instituciones concretas. Un recuento de fieles requiere una pregunta de afiliación y una cobertura territorial propias. [263, 277, 278, 279]
 
+## Sedes establecidas y medidas de presencia
+
+Para [[ahmadia|Ahmadía]] se puede localizar la actividad de las misiones por país. Las restricciones sobre identificación religiosa en Pakistán afectan a cómo se interpretan los recuentos en ese contexto. [280, 281, 282]
+
+Los registros de ciudades y templos permiten seguir al [[moorish|Templo de la Ciencia Morisca]] desde Chicago. Cada directorio informa sobre las sedes que reconoce una organización. [283, 284, 285]
+
+En la [[nacion-islam|Nación del Islam]], la fundación en Detroit, la posterior sede de Chicago y la asistencia a la Marcha del Millón de Hombres corresponden a datos territoriales y sociales diferentes. [286, 287, 288]
+
 ## Fuentes
 
 - Conrad Hackett y colaboradores. [How the Global Religious Landscape Changed From 2010 to 2020](https://www.pewresearch.org/religion/2025/06/09/how-the-global-religious-landscape-changed-from-2010-to-2020/). Pew Research Center, 2025.
@@ -1095,3 +1112,13 @@ Para localizar redes de [[salafismo|Salafismo]] sirven las trayectorias de estud
 277. Alexander Thurston. [Salafism in Nigeria: Islam, Preaching, and Politics](https://www.cambridge.org/core/books/salafism-in-nigeria/5EC64F70A4BCBD521C64C610A0A05FD8).
 278. Noorhaidi Hasan. [Salafism, Education, and Youth: Saudi Arabia’s Campaign for Wahhabism in Indonesia](https://academic.oup.com/book/41500/chapter-abstract/352913225).
 279. Pew Research Center. [The World’s Muslims: Unity and Diversity, afiliación religiosa](https://www.pewresearch.org/religious-landscape-study/2012/08/09/the-worlds-muslims-unity-and-diversity-1-religious-affiliation/).
+
+280. Ali Usman Qasmi. [The Ahmadis and the Politics of Religious Exclusion in Pakistan](https://www.cambridge.org/core/books/ahmadis-and-the-politics-of-religious-exclusion-in-pakistan/7EED1C714272EC98F9E0A04F9053C91E/listing).
+281. Human Rights Watch. [Pakistan: Ensure Ahmadi Voting Rights](https://www.hrw.org/news/2018/06/29/pakistan-ensure-ahmadi-voting-rights).
+282. Oxford Research Encyclopedia of Asian History. [The Ahmadi Mission in Western Africa](https://academic.oup.com/edited-volume/61799/chapter-abstract/563164749).
+283. Schomburg Center, New York Public Library. [Moorish Science Temple of America collection](https://archives.nypl.org/scm/20888).
+284. Tribunal de Apelaciones de Maryland. [El Bey v. Moorish Science Temple of America, 2001](https://www.mdcourts.gov/data/opinions/coa/2001/37a00.pdf).
+285. Grand Major Temple, Chicago. [Templo número 1 y grupos de estudio](https://www.moorishsciencetempleofamerica.org/temples/temple-1).
+286. Schomburg Center, New York Public Library. [Nation of Islam collection](https://archives.nypl.org/scm/23260).
+287. National Archives. [The Nation of Islam](https://www.archives.gov/research/african-americans/black-power/nation-of-islam).
+288. Smithsonian National Museum of African American History and Culture. [Colecciones de la Million Man March](https://collections.si.edu/search/results.htm?q=%22Million+Man+March%2C+American%2C+founded+1995%22).

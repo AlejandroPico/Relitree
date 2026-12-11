@@ -1,8 +1,15 @@
 ---
 estado: borrador
 fase: E01
-palabras: 5517
+palabras: 5594
 fuentes:
+  - "https://academic.oup.com/edited-volume/62249/chapter-abstract/551371107"
+  - "https://iupress.org/9780253015235/from-sufism-to-ahmadiyya/"
+  - "https://www.ahmadiyya-islam.org/es/publicaciones/las-diez-condiciones-del-baiat/"
+  - "https://www.loc.gov/item/2018662631/"
+  - "https://www.loc.gov/resource/amedsaid1831.dw019/?sp=1&st=grid"
+  - "https://noi.org/about-saviours-day/"
+  - "https://academic.oup.com/edited-volume/62249/chapter-abstract/551380172"
   - "https://www.iranicaonline.org/articles/akbar-i-mughal-india/"
   - "https://doi.org/10.1093/oxfordhb/9780190222642.013.5"
   - "https://www.cambridge.org/core/books/time-in-early-modern-islam/safavid-mughal-and-ottoman-empires/9D55F0A0262017473EC8A9A7ED86C508"
@@ -951,6 +958,14 @@ Tekke designa una casa de una orden sufí. Se usa también el árabe zawiya, com
 
 **Manhaj.** Método o camino. En debates del [[salafismo|Salafismo]] puede señalar cómo el credo se aplica a la selección de maestros, la cooperación y la participación pública. [293, 294, 295]
 
+## Adhesión, escritura morisca y conmemoración
+
+**Baiʿat.** Compromiso de adhesión. En [[ahmadia|Ahmadía]], la primera adhesión formal se sitúa en Ludhiana en 1889. El término también se emplea en otros contextos islámicos. [296, 297, 298]
+
+**Círculo Siete.** Nombre habitual de la escritura del [[moorish|Templo de la Ciencia Morisca]], por el motivo de la cubierta. Su edición en inglés se documenta hacia 1927. [299, 300]
+
+**Saviours’ Day.** Conmemoración de la [[nacion-islam|Nación del Islam]] centrada en Fard. La referencia de febrero y el programa de reuniones son datos de distinto alcance. [301, 302]
+
 ## Fuentes
 
 - Relitree. [Guía para agentes y colaboradores](https://github.com/AlejandroPico/Relitree/blob/main/agentes.md).
@@ -1270,3 +1285,11 @@ Tekke designa una casa de una orden sufí. Se usa también el árabe zawiya, com
 293. Joas Wagemakers. [Salafism, Oxford Research Encyclopedia of Religion](https://academic.oup.com/edited-volume/62249/chapter-abstract/551360049).
 294. Quintan Wiktorowicz. [Anatomy of the Salafi Movement](https://doi.org/10.1080/10576100500497004).
 295. Joas Wagemakers. [Salafism in Jordan: Political Islam in a Quietist Community](https://www.cambridge.org/core/books/salafism-in-jordan/5BD8E6EBE697E901A2315540BF0E79ED).
+
+296. Yohanan Friedmann. [The Aḥmadiyya Movement in Islam](https://academic.oup.com/edited-volume/62249/chapter-abstract/551371107).
+297. Adil Hussain Khan. [From Sufism to Ahmadiyya](https://iupress.org/9780253015235/from-sufism-to-ahmadiyya/).
+298. Comunidad Musulmana Ahmadía. [Las diez condiciones del Bai’at](https://www.ahmadiyya-islam.org/es/publicaciones/las-diez-condiciones-del-baiat/).
+299. Noble Drew Ali, Biblioteca del Congreso. [The Holy Koran of the Moorish Science Temple of America, Circle 7](https://www.loc.gov/item/2018662631/).
+300. Biblioteca del Congreso. [Ejemplar digital del Corán del Círculo Siete](https://www.loc.gov/resource/amedsaid1831.dw019/?sp=1&st=grid).
+301. Nación del Islam. [About Saviours’ Day, cronología y sentido confesional de la convocatoria](https://noi.org/about-saviours-day/).
+302. Oxford Research Encyclopedia of Religion. [Farrakhan, Minister Louis and the Nation of Islam](https://academic.oup.com/edited-volume/62249/chapter-abstract/551380172).

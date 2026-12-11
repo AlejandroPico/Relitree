@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="270" viewBox="0 0 900 270" role="img" aria-labelledby="tit desc">
+<title id="tit">Qué registra cada archivo</title><desc id="desc">Las presencias acreditadas tienen escalas diferentes. [5,6,15,17,23]</desc>
+<rect width="900" height="270" fill="#f8f6ef"/><rect x="16" y="16" width="868" height="238" fill="none" stroke="#cbc5b6"/>
+<path d="M37 84H863" stroke="#1b6359" stroke-width="2"/><text x="39" y="62" fill="#22252c" font-family="Georgia, serif" font-size="29">Qué registra cada archivo</text>
+<path d="M40 105v118" stroke="#1b6359" stroke-width="3"/>
+<text x="52" y="122" fill="#1b6359" font-family="Arial, sans-serif" font-size="13" font-weight="bold">Revista</text>
+<text x="52" y="151" fill="#22252c" font-family="Georgia, serif" font-size="18">Circulación editorial</text>
+<text x="52" y="173" fill="#373a45" font-family="Arial, sans-serif" font-size="14">Número, imprenta y lugar de</text>
+<text x="52" y="190" fill="#373a45" font-family="Arial, sans-serif" font-size="14">distribución.</text>
+<path d="M320 105v118" stroke="#1b6359" stroke-width="3"/>
+<text x="332" y="122" fill="#1b6359" font-family="Arial, sans-serif" font-size="13" font-weight="bold">Escuela</text>
+<text x="332" y="151" fill="#22252c" font-family="Georgia, serif" font-size="18">Actividad educativa</text>
+<text x="332" y="173" fill="#373a45" font-family="Arial, sans-serif" font-size="14">Matrícula y servicio ofrecido bajo</text>
+<text x="332" y="190" fill="#373a45" font-family="Arial, sans-serif" font-size="14">una administración concreta.</text>
+<path d="M600 105v118" stroke="#1b6359" stroke-width="3"/>
+<text x="612" y="122" fill="#1b6359" font-family="Arial, sans-serif" font-size="13" font-weight="bold">Censo</text>
+<text x="612" y="151" fill="#22252c" font-family="Georgia, serif" font-size="18">Identidad declarada</text>
+<text x="612" y="173" fill="#373a45" font-family="Arial, sans-serif" font-size="14">La pregunta y el marco jurídico</text>
+<text x="612" y="190" fill="#373a45" font-family="Arial, sans-serif" font-size="14">condicionan su lectura.</text>
+</svg>

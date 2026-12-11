@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="270" viewBox="0 0 900 270" role="img" aria-labelledby="tit desc">
+<title id="tit">Las figuras de autoridad en tres etapas</title><desc id="desc">La atribución a Fard y a Elijah distingue organizaciones y momentos. [1,4,6,7,16]</desc>
+<rect width="900" height="270" fill="#f8f6ef"/><rect x="16" y="16" width="868" height="238" fill="none" stroke="#cbc5b6"/>
+<path d="M37 84H863" stroke="#4e4b85" stroke-width="2"/><text x="39" y="62" fill="#22252c" font-family="Georgia, serif" font-size="29">Las figuras de autoridad en tres etapas</text>
+<path d="M40 105v118" stroke="#4e4b85" stroke-width="3"/>
+<text x="52" y="122" fill="#4e4b85" font-family="Arial, sans-serif" font-size="13" font-weight="bold">Primera etapa</text>
+<text x="52" y="151" fill="#22252c" font-family="Georgia, serif" font-size="18">Fard y Elijah</text>
+<text x="52" y="173" fill="#373a45" font-family="Arial, sans-serif" font-size="14">Manifestación divina y mensajero</text>
+<text x="52" y="190" fill="#373a45" font-family="Arial, sans-serif" font-size="14">en la doctrina enseñada por</text>
+<text x="52" y="207" fill="#373a45" font-family="Arial, sans-serif" font-size="14">Elijah.</text>
+<path d="M320 105v118" stroke="#4e4b85" stroke-width="3"/>
+<text x="332" y="122" fill="#4e4b85" font-family="Arial, sans-serif" font-size="13" font-weight="bold">1975</text>
+<text x="332" y="151" fill="#22252c" font-family="Georgia, serif" font-size="18">Warith Deen Mohammed</text>
+<text x="332" y="173" fill="#373a45" font-family="Arial, sans-serif" font-size="14">Reorganización de comunidades</text>
+<text x="332" y="190" fill="#373a45" font-family="Arial, sans-serif" font-size="14">hacia el sunismo.</text>
+<path d="M600 105v118" stroke="#4e4b85" stroke-width="3"/>
+<text x="612" y="122" fill="#4e4b85" font-family="Arial, sans-serif" font-size="13" font-weight="bold">Desde 1977</text>
+<text x="612" y="151" fill="#22252c" font-family="Georgia, serif" font-size="18">Louis Farrakhan</text>
+<text x="612" y="173" fill="#373a45" font-family="Arial, sans-serif" font-size="14">Restablecimiento de la Nación y de</text>
+<text x="612" y="190" fill="#373a45" font-family="Arial, sans-serif" font-size="14">sus enseñanzas fundacionales.</text>
+</svg>

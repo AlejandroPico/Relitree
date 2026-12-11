@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="270" viewBox="0 0 900 270" role="img" aria-labelledby="tit desc">
+<title id="tit">Sedes y lugares de memoria</title><desc id="desc">El centro histórico, la dirección y el culto tienen geografías diferentes. [1,2,5,17,18,20]</desc>
+<rect width="900" height="270" fill="#f8f6ef"/><rect x="16" y="16" width="868" height="238" fill="none" stroke="#cbc5b6"/>
+<path d="M37 84H863" stroke="#1b6359" stroke-width="2"/><text x="39" y="62" fill="#22252c" font-family="Georgia, serif" font-size="29">Sedes y lugares de memoria</text>
+<path d="M40 105v118" stroke="#1b6359" stroke-width="3"/>
+<text x="52" y="122" fill="#1b6359" font-family="Arial, sans-serif" font-size="13" font-weight="bold">Qadian</text>
+<text x="52" y="151" fill="#22252c" font-family="Georgia, serif" font-size="18">Lugar del fundador</text>
+<text x="52" y="173" fill="#373a45" font-family="Arial, sans-serif" font-size="14">Sitúa la memoria de la primera</text>
+<text x="52" y="190" fill="#373a45" font-family="Arial, sans-serif" font-size="14">comunidad.</text>
+<path d="M320 105v118" stroke="#1b6359" stroke-width="3"/>
+<text x="332" y="122" fill="#1b6359" font-family="Arial, sans-serif" font-size="13" font-weight="bold">Rabwah</text>
+<text x="332" y="151" fill="#22252c" font-family="Georgia, serif" font-size="18">Centro pakistaní</text>
+<text x="332" y="173" fill="#373a45" font-family="Arial, sans-serif" font-size="14">Establecido después de la</text>
+<text x="332" y="190" fill="#373a45" font-family="Arial, sans-serif" font-size="14">partición.</text>
+<path d="M600 105v118" stroke="#1b6359" stroke-width="3"/>
+<text x="612" y="122" fill="#1b6359" font-family="Arial, sans-serif" font-size="13" font-weight="bold">Londres y Tilford</text>
+<text x="612" y="151" fill="#22252c" font-family="Georgia, serif" font-size="18">Dirección y patrimonio</text>
+<text x="612" y="173" fill="#373a45" font-family="Arial, sans-serif" font-size="14">La mezquita Fazl y la sede de 2019</text>
+<text x="612" y="190" fill="#373a45" font-family="Arial, sans-serif" font-size="14">cumplen funciones distintas.</text>
+</svg>

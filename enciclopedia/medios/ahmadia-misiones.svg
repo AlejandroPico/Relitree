@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="270" viewBox="0 0 900 270" role="img" aria-labelledby="tit desc">
+<title id="tit">Tres trayectorias misioneras</title><desc id="desc">Las fechas identifican actividades concretas en tres regiones. [14,15,16,18,19,21,23]</desc>
+<rect width="900" height="270" fill="#f8f6ef"/><rect x="16" y="16" width="868" height="238" fill="none" stroke="#cbc5b6"/>
+<path d="M37 84H863" stroke="#1b6359" stroke-width="2"/><text x="39" y="62" fill="#22252c" font-family="Georgia, serif" font-size="29">Tres trayectorias misioneras</text>
+<path d="M40 105v118" stroke="#1b6359" stroke-width="3"/>
+<text x="52" y="122" fill="#1b6359" font-family="Arial, sans-serif" font-size="13" font-weight="bold">1913</text>
+<text x="52" y="151" fill="#22252c" font-family="Georgia, serif" font-size="18">Reino Unido</text>
+<text x="52" y="173" fill="#373a45" font-family="Arial, sans-serif" font-size="14">Comienzan actividades en Londres y</text>
+<text x="52" y="190" fill="#373a45" font-family="Arial, sans-serif" font-size="14">en Woking con historias distintas.</text>
+<path d="M320 105v118" stroke="#1b6359" stroke-width="3"/>
+<text x="332" y="122" fill="#1b6359" font-family="Arial, sans-serif" font-size="13" font-weight="bold">1920</text>
+<text x="332" y="151" fill="#22252c" font-family="Georgia, serif" font-size="18">Estados Unidos</text>
+<text x="332" y="173" fill="#373a45" font-family="Arial, sans-serif" font-size="14">Llega Mufti Muhammad Sadiq. Su</text>
+<text x="332" y="190" fill="#373a45" font-family="Arial, sans-serif" font-size="14">revista aparece al año siguiente.</text>
+<path d="M600 105v118" stroke="#1b6359" stroke-width="3"/>
+<text x="612" y="122" fill="#1b6359" font-family="Arial, sans-serif" font-size="13" font-weight="bold">1921</text>
+<text x="612" y="151" fill="#22252c" font-family="Georgia, serif" font-size="18">África occidental</text>
+<text x="612" y="173" fill="#373a45" font-family="Arial, sans-serif" font-size="14">La misión de Nayyar entra en</text>
+<text x="612" y="190" fill="#373a45" font-family="Arial, sans-serif" font-size="14">contacto con redes locales.</text>
+</svg>

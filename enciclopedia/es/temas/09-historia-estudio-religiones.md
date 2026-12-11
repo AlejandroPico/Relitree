@@ -1,8 +1,18 @@
 ---
 estado: borrador
 fase: E01
-palabras: 5348
+palabras: 5431
 fuentes:
+  - "https://iupress.org/9780253015235/from-sufism-to-ahmadiyya/"
+  - "https://www.cambridge.org/core/books/ahmadis-and-the-politics-of-religious-exclusion-in-pakistan/7EED1C714272EC98F9E0A04F9053C91E/listing"
+  - "https://doi.org/10.7135/UPO9781783082339"
+  - "https://press.uchicago.edu/ucp/books/book/chicago/A/bo41210718.html"
+  - "https://archives.nypl.org/scm/20888"
+  - "https://raceandreligion.com/JRER/Volume_2_%282011%29_files/Bowen%202%2013.pdf"
+  - "https://www.pennpress.org/9780812290677/black-gods-of-the-metropolis/"
+  - "https://uncpress.org/9781469618050/the-life-and-times-of-elijah-muhammad/"
+  - "https://academic.oup.com/north-carolina-scholarship-online/book/17466"
+  - "https://doi.org/10.1086/217872"
   - "https://persian.packhum.org/text/000702050"
   - "https://famineanddearth.exeter.ac.uk/displayhtml.html?id=fp_00179_en_muntakhabuttawarikh_vol02"
   - "https://doi.org/10.1093/oxfordhb/9780190222642.013.5"
@@ -863,6 +873,14 @@ Los trabajos de Moin y Blake sitúan el [[din-i-ilahi|Din-i Ilahi]] en la histor
 
 Además de la historia del término, el [[salafismo|Salafismo]] se estudia mediante itinerarios de maestros y la historia local de sus instituciones. Lauzière examina los contactos de al-Hilali. Thurston estudia qué obras y autoridades otorgan coherencia a un canon de formación en Nigeria. [319, 320, 321]
 
+## Tres maneras de estudiar origen y sucesión
+
+Para [[ahmadia|Ahmadía]], el estudio de Qasmi reconstruye la transformación de la controversia religiosa en decisión política en Pakistán mediante actas e informes judiciales. [322, 323, 324]
+
+En el [[moorish|Templo de la Ciencia Morisca]], la tradición de Newark en 1913 se puede contrastar con los documentos de Chicago de la década siguiente y con el estudio de sus sucesiones. [325, 326, 327, 328]
+
+Las fuentes tempranas de la [[nacion-islam|Nación del Islam]] se pueden leer junto a los estudios de Clegg y Curtis, que incorporan biografía, archivos y vida religiosa en congregaciones. [329, 330, 331]
+
 ## Fuentes
 
 - Talal Asad. [Genealogies of Religion](https://www.press.jhu.edu/books/title/1644/genealogies-religion). Johns Hopkins University Press, 1993.
@@ -1206,3 +1224,14 @@ Además de la historia del término, el [[salafismo|Salafismo]] se estudia media
 319. Henri Lauzière. [The Making of Salafism: Islamic Reform in the Twentieth Century](https://doi.org/10.7312/columbia/9780231175500.001.0001).
 320. Alexander Thurston. [Salafism in Nigeria: Islam, Preaching, and Politics](https://www.cambridge.org/core/books/salafism-in-nigeria/5EC64F70A4BCBD521C64C610A0A05FD8).
 321. Alexander Thurston. [Defining Salafism, Analyzing Canons](https://www.cambridge.org/core/books/abs/salafism-in-nigeria/introduction-defining-salafism-analyzing-canons/ED76E846BB1035622AE39322A44A3EDE).
+
+322. Adil Hussain Khan. [From Sufism to Ahmadiyya](https://iupress.org/9780253015235/from-sufism-to-ahmadiyya/).
+323. Ali Usman Qasmi. [The Ahmadis and the Politics of Religious Exclusion in Pakistan](https://www.cambridge.org/core/books/ahmadis-and-the-politics-of-religious-exclusion-in-pakistan/7EED1C714272EC98F9E0A04F9053C91E/listing).
+324. Ali Usman Qasmi. [Documentos de 1953 y debates de 1974, capítulos y fuentes](https://doi.org/10.7135/UPO9781783082339).
+325. Spencer Dew. [The Aliites: Race and Law in the Religions of Noble Drew Ali](https://press.uchicago.edu/ucp/books/book/chicago/A/bo41210718.html).
+326. Schomburg Center, New York Public Library. [Moorish Science Temple of America collection](https://archives.nypl.org/scm/20888).
+327. Patrick D. Bowen. [Abdul Hamid Suleiman and the Origins of the Moorish Science Temple](https://raceandreligion.com/JRER/Volume_2_%282011%29_files/Bowen%202%2013.pdf).
+328. Arthur Huff Fauset. [Black Gods of the Metropolis](https://www.pennpress.org/9780812290677/black-gods-of-the-metropolis/).
+329. Claude Andrew Clegg III. [The Life and Times of Elijah Muhammad](https://uncpress.org/9781469618050/the-life-and-times-of-elijah-muhammad/).
+330. Edward E. Curtis IV. [Black Muslim Religion in the Nation of Islam, 1960–1975](https://academic.oup.com/north-carolina-scholarship-online/book/17466).
+331. Erdmann Doane Beynon. [Estudio sociológico de los primeros seguidores en Detroit, 1938](https://doi.org/10.1086/217872).

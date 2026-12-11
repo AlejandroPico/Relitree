@@ -4,6 +4,8 @@ El registro de entregas recoge el trabajo incorporado. Las fases pendientes deta
 
 ## Registro de entregas
 
+- [x] Relitree 1.8.44. Entrega 32.2 con [Ahmadía](enciclopedia/es/religiones/ahmadia.md), [Templo de la Ciencia Morisca](enciclopedia/es/religiones/moorish.md) y [Nación del Islam](enciclopedia/es/religiones/nacion-islam.md). Treinta figuras y seis temas comparativos actualizados. Se documenta presencia por sedes y misiones sin estimaciones de afiliación mundial. Margen lateral e inferior en el encuadre por territorios.
+
 - [x] Relitree 1.8.43. Fichas plegables para mostrar u ocultar categorías y subcategorías de «Aspectos en común», con controles conjuntos y leyenda sincronizada.
 
 - [x] Relitree 1.8.42. Entrega 32.1 con [Din-i Ilahi](enciclopedia/es/religiones/din-i-ilahi.md) y [Salafismo](enciclopedia/es/religiones/salafismo.md). Veinte figuras con su documentación. Revisados textos, simbología, calendarios, mapa, historiografía y glosario de E01. El salafismo queda sin recuento mundial por falta de una estimación comparable. Siguiente entrega: Ahmadía y Templo de la Ciencia Morisca.

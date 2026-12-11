@@ -1,8 +1,15 @@
 ---
 estado: borrador
 fase: E01
-palabras: 5247
+palabras: 5331
 fuentes:
+  - "https://www.alislam.org/"
+  - "https://www.ahmadipedia.org/content/admin/68/liwa-e-ahmadiyyat"
+  - "https://www.loc.gov/item/2018662631/"
+  - "https://www.loc.gov/resource/amedsaid1831.dw019/?sp=1&st=grid"
+  - "https://archives.nypl.org/scm/23260"
+  - "https://kinginstitute.stanford.edu/malcolm-x"
+  - "https://collections.si.edu/search/results.htm?q=%22Million+Man+March%2C+American%2C+founded+1995%22"
   - "https://doi.org/10.1093/oxfordhb/9780190222642.013.5"
   - "https://commons.wikimedia.org/wiki/File:Catalogue_of_Indian_Coins_in_the_British_Museum_-_Moghul_Emperors_of_Hindustan_(1892).pdf"
   - "https://www.metmuseum.org/essays/the-art-of-the-mughals-before-1600"
@@ -772,6 +779,14 @@ El disco solar del [[din-i-ilahi|Din-i Ilahi]] en Relitree es una ilustración c
 
 En el [[salafismo|Salafismo]], la caligrafía de una edición o el logotipo de una asociación se atribuyen a quienes los usaron en un lugar y periodo concretos. Los motivos islámicos de difusión general tienen un ámbito más amplio que el de cualquiera de sus corrientes. [257, 258, 259]
 
+## Banderas, cubiertas y nombres de pertenencia
+
+La comunidad del califato de [[ahmadia|Ahmadía]] fecha en 1939 el primer uso de su bandera Liwa-e-Ahmadiyyat. La atribución corresponde a esa institución y a su historia. [260, 261]
+
+El siete inscrito en un círculo identifica la escritura del [[moorish|Templo de la Ciencia Morisca]]. El archivo conserva la cubierta del ejemplar. [262, 263]
+
+En la [[nacion-islam|Nación del Islam]], la X en nombres como el de Malcolm X expresaba el desconocimiento del apellido ancestral. Las enseñas y los objetos de actos conmemorativos se atribuyen mediante la historia de la pieza. [264, 265, 266]
+
 ## Fuentes
 
 - The Metropolitan Museum of Art. [The Art of South and Southeast Asia: A Resource for Educators](https://resources.metmuseum.org/resources/metpublications/pdf/The_Art_of_South_and_Southeast_Asia_A_Resource_for_Educators.pdf). Apartados de iconografía budista.
@@ -1047,3 +1062,11 @@ En el [[salafismo|Salafismo]], la caligrafía de una edición o el logotipo de u
 257. Bernard Haykel. [On the Nature of Salafi Thought and Action](https://academic.oup.com/book/1728/chapter-abstract/141338114).
 258. Roel Meijer, ed. [Global Salafism: Islam’s New Religious Movement](https://academic.oup.com/book/1728).
 259. Alexander Thurston. [Defining Salafism, Analyzing Canons](https://www.cambridge.org/core/books/abs/salafism-in-nigeria/introduction-defining-salafism-analyzing-canons/ED76E846BB1035622AE39322A44A3EDE).
+
+260. Comunidad Musulmana Ahmadía. [Al Islam: publicaciones y doctrina de la comunidad](https://www.alislam.org/).
+261. AhmadiPedia, archivo de la comunidad. [Liwa-e-Ahmadiyyat, historia de la bandera](https://www.ahmadipedia.org/content/admin/68/liwa-e-ahmadiyyat).
+262. Noble Drew Ali, Biblioteca del Congreso. [The Holy Koran of the Moorish Science Temple of America, Circle 7](https://www.loc.gov/item/2018662631/).
+263. Biblioteca del Congreso. [Ejemplar digital del Corán del Círculo Siete](https://www.loc.gov/resource/amedsaid1831.dw019/?sp=1&st=grid).
+264. Schomburg Center, New York Public Library. [Nation of Islam collection](https://archives.nypl.org/scm/23260).
+265. Martin Luther King Jr. Research and Education Institute, Stanford. [Malcolm X](https://kinginstitute.stanford.edu/malcolm-x).
+266. Smithsonian National Museum of African American History and Culture. [Colecciones de la Million Man March](https://collections.si.edu/search/results.htm?q=%22Million+Man+March%2C+American%2C+founded+1995%22).

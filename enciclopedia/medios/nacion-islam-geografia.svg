@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="270" viewBox="0 0 900 270" role="img" aria-labelledby="tit desc">
+<title id="tit">Tres ciudades y tres funciones</title><desc id="desc">Las sedes dejan huellas ligadas a una institución y a sus responsables. [3,5,8,21,27]</desc>
+<rect width="900" height="270" fill="#f8f6ef"/><rect x="16" y="16" width="868" height="238" fill="none" stroke="#cbc5b6"/>
+<path d="M37 84H863" stroke="#4e4b85" stroke-width="2"/><text x="39" y="62" fill="#22252c" font-family="Georgia, serif" font-size="29">Tres ciudades y tres funciones</text>
+<path d="M40 105v118" stroke="#4e4b85" stroke-width="3"/>
+<text x="52" y="122" fill="#4e4b85" font-family="Arial, sans-serif" font-size="13" font-weight="bold">Detroit</text>
+<text x="52" y="151" fill="#22252c" font-family="Georgia, serif" font-size="18">Primera congregación</text>
+<text x="52" y="173" fill="#373a45" font-family="Arial, sans-serif" font-size="14">Templo número uno y entorno de</text>
+<text x="52" y="190" fill="#373a45" font-family="Arial, sans-serif" font-size="14">Fard.</text>
+<path d="M320 105v118" stroke="#4e4b85" stroke-width="3"/>
+<text x="332" y="122" fill="#4e4b85" font-family="Arial, sans-serif" font-size="13" font-weight="bold">Chicago</text>
+<text x="332" y="151" fill="#22252c" font-family="Georgia, serif" font-size="18">Dirección nacional</text>
+<text x="332" y="173" fill="#373a45" font-family="Arial, sans-serif" font-size="14">Sede bajo Elijah y centros de la</text>
+<text x="332" y="190" fill="#373a45" font-family="Arial, sans-serif" font-size="14">etapa posterior.</text>
+<path d="M600 105v118" stroke="#4e4b85" stroke-width="3"/>
+<text x="612" y="122" fill="#4e4b85" font-family="Arial, sans-serif" font-size="13" font-weight="bold">Nueva York</text>
+<text x="612" y="151" fill="#22252c" font-family="Georgia, serif" font-size="18">Templo y ministerio</text>
+<text x="612" y="173" fill="#373a45" font-family="Arial, sans-serif" font-size="14">El Templo número siete permite</text>
+<text x="612" y="190" fill="#373a45" font-family="Arial, sans-serif" font-size="14">seguir la actividad de Malcolm.</text>
+</svg>

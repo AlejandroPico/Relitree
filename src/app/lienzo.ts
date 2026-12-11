@@ -224,13 +224,18 @@ export class Lienzo {
   readonly franjas = computed(() => this.planoLienzo().franjas ?? [this.planoLienzo().regiones]);
   private readonly margenSuperior = computed(() => MARGEN_SUPERIOR +
     Math.max(0, (this.estado.trazado().franjas?.length ?? 1) - 1) * ALTO_SUBFRANJA);
+  private readonly margenTerritorial = computed(() => {
+    const { w, h } = this.tamanoVista();
+    return { lateral: Math.min(32, Math.max(12, w * .025)), inferior: Math.min(40, Math.max(20, h * .045)) };
+  });
   readonly planoLienzo = computed(() => {
     const plano = this.estado.trazado();
     if (!this.encuadreTerritorial()) return plano;
     const { w, h } = this.tamanoVista();
     if (!w || !h || !plano.ancho) return plano;
-    const anchoUtil = Math.max(1, w - this.anchoEjeTiempo());
-    const altoUtil = Math.max(1, h - this.margenSuperior() - MARGEN_INFERIOR);
+    const { lateral, inferior } = this.margenTerritorial();
+    const anchoUtil = Math.max(1, w - this.anchoEjeTiempo() - 2 * lateral);
+    const altoUtil = Math.max(1, h - this.margenSuperior() - inferior);
     const factor = anchoUtil * this.datos.alto / (altoUtil * plano.ancho);
     if (factor <= 1) return plano;
     // Solo se amplía la posición horizontal. Los años y la forma de símbolos y textos se conservan.
@@ -551,25 +556,33 @@ export class Lienzo {
     this.tamanoVista.set({ w, h });
     const e = this.escena(), radial = this.estado.radial();
     const my = radial ? 20 : this.margenSuperior();
-    if (this.encuadreTerritorial()) {
-      this.k = this.kMin = Math.max(1, w - this.anchoEjeTiempo()) / e.ancho;
-      this.tx = this.anchoEjeTiempo();
+    const territorial = this.encuadreTerritorial();
+    const margen = this.margenTerritorial();
+    const inferior = territorial ? margen.inferior : MARGEN_INFERIOR;
+    if (territorial) {
+      this.k = this.kMin = Math.max(1, w - this.anchoEjeTiempo() - 2 * margen.lateral) / e.ancho;
+      this.tx = this.anchoEjeTiempo() + margen.lateral;
     } else {
       const mx = radial ? 20 : this.anchoEjeTiempo() + 8;
       this.k = Math.min(Math.max(1, w - mx - 16) / e.ancho, Math.max(1, h - my - MARGEN_INFERIOR) / e.alto);
       this.kMin = this.k * .92;
       this.tx = mx + (w - mx - e.ancho * this.k) / 2;
     }
-    this.ty = my + (h - my - MARGEN_INFERIOR - e.alto * this.k) / 2;
+    this.ty = my + (h - my - inferior - e.alto * this.k) / 2;
     this.aplicar();
   }
   private aplicar() {
     const { w, h } = this.tam(), e = this.escena(), m = 240;
     this.k = Math.max(this.kMin, Math.min(8, this.k));
-    this.tx = this.encuadreTerritorial()
-      ? Math.min(this.anchoEjeTiempo(), Math.max(w - e.ancho * this.k, this.tx))
-      : Math.min(w - m, Math.max(m - e.ancho * this.k, this.tx));
-    this.ty = Math.min(h - m, Math.max(m - e.alto * this.k, this.ty));
+    const territorial = this.encuadreTerritorial();
+    if (territorial) {
+      const lado = this.margenTerritorial().lateral;
+      this.tx = Math.min(this.anchoEjeTiempo() + lado, Math.max(w - lado - e.ancho * this.k, this.tx));
+    } else {
+      this.tx = Math.min(w - m, Math.max(m - e.ancho * this.k, this.tx));
+    }
+    const margenY = territorial ? Math.min(m, h * .28) : m;
+    this.ty = Math.min(h - margenY, Math.max(margenY - e.alto * this.k, this.ty));
     const g = this.mundo().nativeElement, s = this.svg().nativeElement, k = this.k;
     g.setAttribute('transform', `translate(${this.tx} ${this.ty}) scale(${k})`);
     this.fondoTerritorios()?.nativeElement.setAttribute('transform', `translate(${this.tx} 0) scale(${k} 1)`);

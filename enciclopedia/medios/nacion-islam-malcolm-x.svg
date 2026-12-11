@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="426" viewBox="0 0 900 426" role="img" aria-labelledby="tit desc">
+<title id="tit">Cuatro hitos de Malcolm X</title><desc id="desc">Ministerio, peregrinación y organizaciones posteriores se sitúan por fecha. [3,5,21,22,23]</desc>
+<rect width="900" height="426" fill="#f8f6ef"/><rect x="16" y="16" width="868" height="394" fill="none" stroke="#cbc5b6"/>
+<path d="M37 84H863" stroke="#4e4b85" stroke-width="2"/><text x="39" y="62" fill="#22252c" font-family="Georgia, serif" font-size="29">Cuatro hitos de Malcolm X</text>
+<path d="M40 105v118" stroke="#4e4b85" stroke-width="3"/>
+<text x="52" y="122" fill="#4e4b85" font-family="Arial, sans-serif" font-size="13" font-weight="bold">1952</text>
+<text x="52" y="151" fill="#22252c" font-family="Georgia, serif" font-size="18">Actividad como miembro</text>
+<text x="52" y="173" fill="#373a45" font-family="Arial, sans-serif" font-size="14">Tras salir de prisión se dedica al</text>
+<text x="52" y="190" fill="#373a45" font-family="Arial, sans-serif" font-size="14">movimiento.</text>
+<path d="M320 105v118" stroke="#4e4b85" stroke-width="3"/>
+<text x="332" y="122" fill="#4e4b85" font-family="Arial, sans-serif" font-size="13" font-weight="bold">1964</text>
+<text x="332" y="151" fill="#22252c" font-family="Georgia, serif" font-size="18">Separación y</text>
+<text x="332" y="170" fill="#22252c" font-family="Georgia, serif" font-size="18">peregrinación</text>
+<text x="332" y="192" fill="#373a45" font-family="Arial, sans-serif" font-size="14">Abandona la Nación y viaja a La</text>
+<text x="332" y="209" fill="#373a45" font-family="Arial, sans-serif" font-size="14">Meca.</text>
+<path d="M600 105v118" stroke="#4e4b85" stroke-width="3"/>
+<text x="612" y="122" fill="#4e4b85" font-family="Arial, sans-serif" font-size="13" font-weight="bold">1965</text>
+<text x="612" y="151" fill="#22252c" font-family="Georgia, serif" font-size="18">Muerte de Malcolm X</text>
+<text x="612" y="173" fill="#373a45" font-family="Arial, sans-serif" font-size="14">Es asesinado el 21 de febrero en</text>
+<text x="612" y="190" fill="#373a45" font-family="Arial, sans-serif" font-size="14">Nueva York.</text>
+<path d="M40 259v118" stroke="#4e4b85" stroke-width="3"/>
+<text x="52" y="276" fill="#4e4b85" font-family="Arial, sans-serif" font-size="13" font-weight="bold">2021</text>
+<text x="52" y="305" fill="#22252c" font-family="Georgia, serif" font-size="18">Revisión judicial</text>
+<text x="52" y="327" fill="#373a45" font-family="Arial, sans-serif" font-size="14">Se anulan las condenas de Aziz e</text>
+<text x="52" y="344" fill="#373a45" font-family="Arial, sans-serif" font-size="14">Islam.</text>
+</svg>

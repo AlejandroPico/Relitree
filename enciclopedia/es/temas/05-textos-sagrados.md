@@ -1,8 +1,16 @@
 ---
 estado: borrador
 fase: E01
-palabras: 5684
+palabras: 5773
 fuentes:
+  - "https://iupress.org/9780253015235/from-sufism-to-ahmadiyya/"
+  - "https://aaiil.org/Pages/?ContentId=51"
+  - "https://www.aaiil.org/Pages/?ContentId=4"
+  - "https://www.loc.gov/item/2018662631/"
+  - "https://www.loc.gov/resource/amedsaid1831.dw019/?sp=1&st=grid"
+  - "https://doi.org/10.18574/nyu/9780814791134.003.0004"
+  - "https://academic.oup.com/north-carolina-scholarship-online/book/17466"
+  - "https://guides.loc.gov/african-american-newspapers/states-list"
   - "https://persian.packhum.org/text/000702050"
   - "https://searcharchives.bl.uk/catalog/032-003271913"
   - "https://academic.oup.com/book/1728/chapter-abstract/141338114"
@@ -832,6 +840,14 @@ El [[din-i-ilahi|Din-i Ilahi]] se conoce mediante crónicas y descripciones de c
 
 En el [[salafismo|Salafismo]], la evaluación de hadices pasa por el examen del relato, la cadena y sus variantes. La labor editorial de al-Albani permite seguir cómo se trasladaba un juicio de autenticidad a argumentos sobre las prácticas de oración. [283, 284, 285]
 
+## Traducciones ahmadíes, el Círculo Siete y las lecciones de la Nación
+
+En [[ahmadia|Ahmadía]], la edición inglesa anotada de Muhammad Ali de 1917 pertenece a la rama de Lahore y circuló fuera de ella. La interpretación de los pasajes se consulta por edición y comentario. [286, 287, 288]
+
+El [[moorish|Templo de la Ciencia Morisca]] publicó el Corán del Círculo Siete en inglés hacia 1927. Su ejemplar digital permite verificar la selección de pasajes y el orden de capítulos. [289, 290, 291]
+
+En la [[nacion-islam|Nación del Islam]], las lecciones de preguntas y respuestas, las traducciones del Corán y las publicaciones de Elijah Muhammad cumplían funciones de enseñanza diferentes. [291, 292, 293]
+
 ## Fuentes
 
 - UNESCO. [Tradition of Vedic chanting](https://ich.unesco.org/en/RL/vedic-chanting-00062).
@@ -1134,3 +1150,12 @@ En el [[salafismo|Salafismo]], la evaluación de hadices pasa por el examen del 
 283. Bernard Haykel. [On the Nature of Salafi Thought and Action](https://academic.oup.com/book/1728/chapter-abstract/141338114).
 284. Jonathan A. C. Brown. [Hadith: Muhammad’s Legacy in the Medieval and Modern World](https://www.simonandschuster.com/books/Hadith/Jonathan-A-C-Brown/The-Foundations-of-Islam/9781786073075).
 285. Stéphane Lacroix. [Between Revolution and Apoliticism: Nasir al-Din al-Albani](https://academic.oup.com/book/1728/chapter-abstract/141339526).
+
+286. Adil Hussain Khan. [From Sufism to Ahmadiyya](https://iupress.org/9780253015235/from-sufism-to-ahmadiyya/).
+287. Ahmadiyya Anjuman Isha'at-e-Islam Lahore. [Las creencias de las dos ramas, exposición de la asociación](https://aaiil.org/Pages/?ContentId=51).
+288. Ahmadiyya Anjuman Isha'at-e-Islam Lahore. [About Us, historia y publicaciones](https://www.aaiil.org/Pages/?ContentId=4).
+289. Noble Drew Ali, Biblioteca del Congreso. [The Holy Koran of the Moorish Science Temple of America, Circle 7](https://www.loc.gov/item/2018662631/).
+290. Biblioteca del Congreso. [Ejemplar digital del Corán del Círculo Siete](https://www.loc.gov/resource/amedsaid1831.dw019/?sp=1&st=grid).
+291. Herbert Berg. [Elijah Muhammad and the Qur’an, antecedentes de la compilación morisca](https://doi.org/10.18574/nyu/9780814791134.003.0004).
+292. Edward E. Curtis IV. [Black Muslim Religion in the Nation of Islam, 1960–1975](https://academic.oup.com/north-carolina-scholarship-online/book/17466).
+293. Library of Congress. [African American Newspapers, inventario de Muhammad Speaks y otras cabeceras](https://guides.loc.gov/african-american-newspapers/states-list).

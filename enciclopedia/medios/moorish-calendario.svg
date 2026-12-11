@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="270" viewBox="0 0 900 270" role="img" aria-labelledby="tit desc">
+<title id="tit">Reunión, escuela y conmemoración</title><desc id="desc">Los manuales describen prácticas de organizaciones y lugares concretos. [5,17,18,19]</desc>
+<rect width="900" height="270" fill="#f8f6ef"/><rect x="16" y="16" width="868" height="238" fill="none" stroke="#cbc5b6"/>
+<path d="M37 84H863" stroke="#874127" stroke-width="2"/><text x="39" y="62" fill="#22252c" font-family="Georgia, serif" font-size="29">Reunión, escuela y conmemoración</text>
+<path d="M40 105v118" stroke="#874127" stroke-width="3"/>
+<text x="52" y="122" fill="#874127" font-family="Arial, sans-serif" font-size="13" font-weight="bold">Viernes</text>
+<text x="52" y="151" fill="#22252c" font-family="Georgia, serif" font-size="18">Reunión de día santo</text>
+<text x="52" y="173" fill="#373a45" font-family="Arial, sans-serif" font-size="14">Plegaria, lectura y enseñanza</text>
+<text x="52" y="190" fill="#373a45" font-family="Arial, sans-serif" font-size="14">según el manual.</text>
+<path d="M320 105v118" stroke="#874127" stroke-width="3"/>
+<text x="332" y="122" fill="#874127" font-family="Arial, sans-serif" font-size="13" font-weight="bold">Domingo</text>
+<text x="332" y="151" fill="#22252c" font-family="Georgia, serif" font-size="18">Escuela semanal</text>
+<text x="332" y="173" fill="#373a45" font-family="Arial, sans-serif" font-size="14">Estudio por preguntas y</text>
+<text x="332" y="190" fill="#373a45" font-family="Arial, sans-serif" font-size="14">respuestas.</text>
+<path d="M600 105v118" stroke="#874127" stroke-width="3"/>
+<text x="612" y="122" fill="#874127" font-family="Arial, sans-serif" font-size="13" font-weight="bold">8 de enero</text>
+<text x="612" y="151" fill="#22252c" font-family="Georgia, serif" font-size="18">Aniversario de Drew Ali</text>
+<text x="612" y="173" fill="#373a45" font-family="Arial, sans-serif" font-size="14">Fecha celebrada en la memoria del</text>
+<text x="612" y="190" fill="#373a45" font-family="Arial, sans-serif" font-size="14">movimiento.</text>
+</svg>
