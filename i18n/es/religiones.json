@@ -1972,13 +1972,23 @@
  },
  "shafii": {
   "nombre": "Escuela shafií",
-  "alias": [],
-  "resumen": "Escuela jurídica predominante en África oriental y el Sudeste Asiático."
+  "alias": [
+   "Shafiísmo",
+   "Madhhab shafií",
+   "Shāfiʿiyya",
+   "Mazhab Syafi’i"
+  ],
+  "resumen": "Escuela jurídica suní vinculada a Muhammad ibn Idris al-Shafiʿi. Se consolidó en Egipto y otros centros y desarrolló amplias redes de enseñanza en el océano Índico."
  },
  "hanbali": {
   "nombre": "Escuela hanbalí",
-  "alias": [],
-  "resumen": "La escuela jurídica más literalista, hoy oficial en Arabia Saudí."
+  "alias": [
+   "Hanbalismo",
+   "Madhhab hanbalí",
+   "Ḥanbaliyya",
+   "Escuela hanbelí"
+  ],
+  "resumen": "Escuela jurídica suní vinculada a Ahmad ibn Hanbal. Se formó con la transmisión de sus respuestas y el desarrollo de manuales y comentarios desde Irak, Siria, Egipto y Arabia."
  },
  "qarmatas": {
   "nombre": "Cármatas",

@@ -1,5 +1,9 @@
 # Relitree
 
+**Versión 1.8.36**
+
+La entrega 31.3 publica [Escuela shafií](enciclopedia/es/religiones/shafii.md) y [Escuela hanbalí](enciclopedia/es/religiones/hanbali.md), con diez figuras por ficha y seis temas comparativos revisados.
+
 **Versión 1.8.35**
 
 La entrega 31.2 publica [Tijaniyya](enciclopedia/es/religiones/tijaniyya.md), [Sanusiyya](enciclopedia/es/religiones/sanusiyya.md) y [Muridiyya](enciclopedia/es/religiones/muridiyya.md), con diez figuras por ficha y seis temas comparativos revisados.

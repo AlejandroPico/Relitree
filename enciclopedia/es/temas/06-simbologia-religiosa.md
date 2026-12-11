@@ -1,8 +1,12 @@
 ---
 estado: borrador
 fase: E01
-palabras: 5029
+palabras: 5070
 fuentes:
+  - "https://commons.wikimedia.org/wiki/File:%D9%85%D8%AD%D8%B1%D8%A7%D8%A8_%D8%AC%D8%A7%D9%85%D8%B9_%D8%A7%D9%84%D8%AD%D9%86%D8%A7%D8%A8%D9%84%D8%A9.jpg"
+  - "https://www.archnet.org/sites/3722"
+  - "https://arce.org/project/al-imam-al-shafii-conservation-project/"
+  - "https://www.archnet.org/sites/3836"
   - "https://academic.oup.com/arthistory/article/45/4/774/7275151"
   - "https://commons.wikimedia.org/wiki/File:A_Bayda_citizen_holding_King_Idris%27s_photo_and_Omar_Al-Mukhtar_(Libya,_2011-06-07).jpg"
   - "https://islamansiklopedisi.org.tr/omer-el-muhtar"
@@ -735,6 +739,10 @@ En el [[bektashi|bektashismo]], el colgante llamado teslim taşı figura en desc
 
 La [[tijaniyya|Tijaniyya]] conserva en Fez un santuario donde el alminar y la sepultura corresponden a funciones diferentes. Los retratos de Idris y Omar al-Mukhtar enlazan la memoria pública libia con dirigentes vinculados a la [[sanusiyya|Sanusiyya]]. El retrato de Bamba circuló en fotografía, litografía y pintura sobre vidrio en la [[muridiyya|Muridiyya]]. [236, 237, 238, 239, 240]
 
+## Lugares de memoria shafiíes y hanbalíes
+
+El mausoleo de El Cairo identifica un lugar de memoria de la [[shafii|Escuela shafií]]. La mezquita de al-Hanabila en Damasco conserva en su denominación la memoria de sus comunidades [[hanbali|hanbalíes]]. En Bagdad, la Mustansiriyya reunió enseñanza de las cuatro escuelas jurídicas. [241, 242, 243, 244]
+
 ## Fuentes
 
 - The Metropolitan Museum of Art. [The Art of South and Southeast Asia: A Resource for Educators](https://resources.metmuseum.org/resources/metpublications/pdf/The_Art_of_South_and_Southeast_Asia_A_Resource_for_Educators.pdf). Apartados de iconografía budista.
@@ -990,3 +998,7 @@ La [[tijaniyya|Tijaniyya]] conserva en Fez un santuario donde el alminar y la se
 238. TDV İslâm Ansiklopedisi. [Ömer el-Muhtâr](https://islamansiklopedisi.org.tr/omer-el-muhtar).
 239. ليبي صح, Wikimedia Commons. [Retratos de Idris y Omar al-Mukhtar en al-Bayda, 2011](https://commons.wikimedia.org/wiki/File:A_Bayda_citizen_holding_King_Idris%27s_photo_and_Omar_Al-Mukhtar_(Libya,_2011-06-07).jpg).
 240. Giulia Paoletti. [On Islam and Portraiture: Lithography, Glass Painting, and Photography in Senegal](https://academic.oup.com/arthistory/article/45/4/774/7275151).
+241. Archnet. [Madrasa al-Mustansiriyya de Bagdad](https://www.archnet.org/sites/3836).
+242. American Research Center in Egypt. [The Al-Imam Al-Shafiʿi Conservation Archive and Publication Project](https://arce.org/project/al-imam-al-shafii-conservation-project/).
+243. Archnet. [Jamiʿ al-Hanabila, Damasco](https://www.archnet.org/sites/3722).
+244. Enciclopedia de Damasco, Wikimedia Commons. [Mihrab de la mezquita de al-Hanabila, fotografía histórica](https://commons.wikimedia.org/wiki/File:%D9%85%D8%AD%D8%B1%D8%A7%D8%A8_%D8%AC%D8%A7%D9%85%D8%B9_%D8%A7%D9%84%D8%AD%D9%86%D8%A7%D8%A8%D9%84%D8%A9.jpg).

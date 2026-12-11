@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="420" viewBox="0 0 880 420" role="img" aria-labelledby="title description">
+<title id="title">De las preguntas a un repertorio</title>
+<desc id="description">Fundador. Ahmad ibn Hanbal. Responde a preguntas de alumnos y visitantes. Discípulos. Colecciones de masaʾil. Se conservan respuestas en varias transmisiones. Compilación. Abu Bakr al-Khallal. Reúne y ordena testimonios. Manual. Al-Khiraqi. Presenta un conjunto breve de reglas y problemas.</desc>
+<rect width="880" height="420" fill="#121d28"/>
+<g font-family="system-ui, sans-serif">
+<text x="42" y="58" font-size="29" font-weight="650" fill="#f3f5f7">De las preguntas a un repertorio</text>
+<path d="M43 85H837 M218 105V373" fill="none" stroke="#40586a" stroke-width="2"/>
+<circle cx="218" cy="124" r="5" fill="#84dcca"/>
+<text x="43" y="131" font-size="20" font-weight="650" fill="#84dcca">Fundador</text>
+<text x="246" y="131" font-size="21" font-weight="650" fill="#f3f5f7">Ahmad ibn Hanbal</text>
+<text x="246" y="156" font-size="17" fill="#cfdae2">Responde a preguntas de alumnos y visitantes.</text>
+<circle cx="218" cy="196" r="5" fill="#84dcca"/>
+<text x="43" y="203" font-size="20" font-weight="650" fill="#84dcca">Discípulos</text>
+<text x="246" y="203" font-size="21" font-weight="650" fill="#f3f5f7">Colecciones de masaʾil</text>
+<text x="246" y="228" font-size="17" fill="#cfdae2">Se conservan respuestas en varias transmisiones.</text>
+<circle cx="218" cy="268" r="5" fill="#84dcca"/>
+<text x="43" y="275" font-size="20" font-weight="650" fill="#84dcca">Compilación</text>
+<text x="246" y="275" font-size="21" font-weight="650" fill="#f3f5f7">Abu Bakr al-Khallal</text>
+<text x="246" y="300" font-size="17" fill="#cfdae2">Reúne y ordena testimonios.</text>
+<circle cx="218" cy="340" r="5" fill="#84dcca"/>
+<text x="43" y="347" font-size="20" font-weight="650" fill="#84dcca">Manual</text>
+<text x="246" y="347" font-size="21" font-weight="650" fill="#f3f5f7">Al-Khiraqi</text>
+<text x="246" y="372" font-size="17" fill="#cfdae2">Presenta un conjunto breve de reglas y problemas.</text>
+</g>
+</svg>

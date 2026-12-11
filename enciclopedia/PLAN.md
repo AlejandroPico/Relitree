@@ -578,15 +578,17 @@ Las primeras entregas cubren los movimientos judíos modernos. Los Saduceos se s
 
 **Entrega 31.1.** Bektashismo y Naqshbandiyya. Relitree 1.8.34.
 
-**Entrega 31.2.** Tijaniyya, Sanusiyya y Muridiyya. Relitree 1.8.35. La fase continúa con las escuelas shafií y hanbalí.
+**Entrega 31.2.** Tijaniyya, Sanusiyya y Muridiyya. Relitree 1.8.35.
+
+**Entrega 31.3.** Escuela shafií y Escuela hanbalí. Relitree 1.8.36. La fase continúa con Wahabismo y Asharismo.
 
 - [x] [Bektashismo](es/religiones/bektashi.md). 10.193 palabras de cuerpo y diez figuras documentadas.
 - [x] [Naqshbandiyya](es/religiones/naqshbandi.md). 10.081 palabras de cuerpo y diez figuras documentadas.
 - [x] [Tijaniyya](es/religiones/tijaniyya.md). 10.138 palabras de cuerpo y diez figuras documentadas.
 - [x] [Sanusiyya](es/religiones/sanusiyya.md). 10.144 palabras de cuerpo y diez figuras documentadas.
 - [x] [Muridiyya](es/religiones/muridiyya.md). 10.122 palabras de cuerpo y diez figuras documentadas.
-- Escuela shafií (`shafii`)
-- Escuela hanbalí (`hanbali`)
+- [x] [Escuela shafií](es/religiones/shafii.md). 10.056 palabras de cuerpo y diez figuras documentadas.
+- [x] [Escuela hanbalí](es/religiones/hanbali.md). 10.119 palabras de cuerpo y diez figuras documentadas.
 - Wahabismo (`wahabismo`)
 - Asharismo (`ashari`)
 - Islam del archipiélago malayo (`islam-nusantara`)

@@ -1,8 +1,12 @@
 ---
 estado: borrador
 fase: E01
-palabras: 5485
+palabras: 5524
 fuentes:
+  - "https://islamansiklopedisi.org.tr/el-mugni--ibn-kudame"
+  - "https://islamansiklopedisi.org.tr/musned--telif-turu"
+  - "https://islamansiklopedisi.org.tr/nevevi"
+  - "https://nyupress.org/9781479855445/the-epistle-on-legal-theory/"
   - "https://www.nli.org.il/en/books/NNL_ALEPH997010702459105171/NLI"
   - "https://www.pure.ed.ac.uk/ws/portalfiles/portal/373763974/DellJ2022MPITPrintingAndTextualAuthority.pdf"
   - "https://books.google.com/books/about/Sufi_and_Scholar_on_the_Desert_Edge.html?id=MsNAJ12T4_cC"
@@ -798,6 +802,10 @@ El [[bektashi|bektashismo]] transmite los Makâlât, que exponen las cuatro puer
 
 El Jawahir al-maʿani de la [[tijaniyya|Tijaniyya]] reúne enseñanzas de Ahmad al-Tijani. Umar Tal cita ese repertorio en el Rimah. La [[sanusiyya|Sanusiyya]] conserva obras del fundador sobre derecho y transmisión de autoridades. En la [[muridiyya|Muridiyya]], los poemas de Bamba circularon mediante copias, edición impresa, traducción y recitación en grupo. [263, 264, 265, 266, 267]
 
+## La Risala, el Musnad y los géneros jurídicos
+
+En la [[shafii|Escuela shafií]], la Risala expone cómo emplear las fuentes y el Minhaj de al-Nawawi ordena cuestiones para el estudio. En la [[hanbali|Escuela hanbalí]], el Musnad reúne relatos proféticos, mientras al-Mughni comenta un compendio jurídico y compara posturas. [268, 269, 270, 271]
+
 ## Fuentes
 
 - UNESCO. [Tradition of Vedic chanting](https://ich.unesco.org/en/RL/vedic-chanting-00062).
@@ -1081,3 +1089,7 @@ El Jawahir al-maʿani de la [[tijaniyya|Tijaniyya]] reúne enseñanzas de Ahmad 
 265. Knut S. Vikør. [Sufi and Scholar on the Desert Edge: Muḥammad b. ʿAlī al-Sanūsī and His Brotherhood](https://books.google.com/books/about/Sufi_and_Scholar_on_the_Desert_Edge.html?id=MsNAJ12T4_cC).
 266. Jeremy Dell. [Printing and Textual Authority in the Twentieth-Century Muridiyya](https://www.pure.ed.ac.uk/ws/portalfiles/portal/373763974/DellJ2022MPITPrintingAndTextualAuthority.pdf).
 267. Sana Camara, ed.. [Sheikh Ahmadu Bamba: Selected Poems](https://www.nli.org.il/en/books/NNL_ALEPH997010702459105171/NLI).
+268. Muhammad ibn Idris al-Shafiʿi, edición y traducción de Joseph E. Lowry. [The Epistle on Legal Theory](https://nyupress.org/9781479855445/the-epistle-on-legal-theory/).
+269. TDV İslâm Ansiklopedisi. [Nevevî](https://islamansiklopedisi.org.tr/nevevi).
+270. TDV İslâm Ansiklopedisi. [Müsned, género de compilación del hadiz](https://islamansiklopedisi.org.tr/musned--telif-turu).
+271. TDV İslâm Ansiklopedisi. [El-Muğnî de Ibn Kudâme](https://islamansiklopedisi.org.tr/el-mugni--ibn-kudame).

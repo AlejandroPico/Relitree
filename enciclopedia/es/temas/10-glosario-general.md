@@ -1,8 +1,12 @@
 ---
 estado: borrador
 fase: E01
-palabras: 5277
+palabras: 5324
 fuentes:
+  - "https://islamansiklopedisi.org.tr/hallal-ebu-bekir"
+  - "https://islamansiklopedisi.org.tr/hanbeli-mezhebi"
+  - "https://www.collectionscanada.gc.ca/obj/thesescanada/vol2/QMM/TC-QMM-119454.pdf"
+  - "https://islamansiklopedisi.org.tr/safii-mezhebi"
   - "https://islamansiklopedisi.org.tr/senusiyye"
   - "https://www.bibliopen.org/9780821447291"
   - "https://academic.oup.com/afraf/article-abstract/98/391/195/114020"
@@ -372,6 +376,10 @@ Unidad de la diferencia entre porcentajes. Un cambio del 20 % al 23 % equivale a
 ## Dahira, Fayda, Gamou y Magal
 
 Dahira designa una asociación de discípulos en contextos senegaleses, documentada en la [[muridiyya|Muridiyya]] y la [[tijaniyya|Tijaniyya]]. Fayda designa la efusión de formación espiritual que los seguidores vinculan con Ibrahim Niasse. Gamou designa celebraciones senegalesas, como la del nacimiento de Mahoma en Tivaouane. El Gran Magal conmemora en Touba el exilio de Amadou Bamba. [268, 269, 270, 271, 272]
+
+## Qawl, wajh y riwaya
+
+En la [[shafii|Escuela shafií]], qawl puede identificar una opinión atribuida al fundador y wajh un desarrollo de los juristas. En la [[hanbali|Escuela hanbalí]], riwaya suele indicar una transmisión de Ahmad ibn Hanbal. La forma de atribución permite distinguir una posición recibida de la elaboración de sus comentaristas. [274, 275, 276, 277]
 
 ## Fuentes y población
 
@@ -1205,3 +1213,7 @@ Tekke designa una casa de una orden sufí. Se usa también el árabe zawiya, com
 271. Christian Coulon. [The Grand Magal in Touba: A Religious Festival of the Mouride Brotherhood of Senegal](https://academic.oup.com/afraf/article-abstract/98/391/195/114020).
 272. Cheikh Anta Babou. [The Muridiyya on the Move: Islam, Migration, and Place Making](https://www.bibliopen.org/9780821447291).
 273. Ahmet Kavas. [Senûsiyye](https://islamansiklopedisi.org.tr/senusiyye).
+274. TDV İslâm Ansiklopedisi. [Şâfiî Mezhebi](https://islamansiklopedisi.org.tr/safii-mezhebi).
+275. Fachrizal Azmi Halim. [The Axis of Authority in the Later Shāfiʿī School of Law: Yaḥyā b. Sharaf al-Nawawī](https://www.collectionscanada.gc.ca/obj/thesescanada/vol2/QMM/TC-QMM-119454.pdf).
+276. TDV İslâm Ansiklopedisi. [Hanbelî Mezhebi](https://islamansiklopedisi.org.tr/hanbeli-mezhebi).
+277. TDV İslâm Ansiklopedisi. [Hallâl, Ebû Bekir](https://islamansiklopedisi.org.tr/hallal-ebu-bekir).

@@ -1,8 +1,11 @@
 ---
 estado: borrador
 fase: E01
-palabras: 4905
+palabras: 4957
 fuentes:
+  - "https://islamansiklopedisi.org.tr/el-mugni--ibn-kudame"
+  - "https://islam.museum/en/concept/ruyat-hilal-fiqh/"
+  - "https://www.loc.gov/item/16000416/"
   - "https://natlex.ilo.org/dyn/natlex2/natlex2/files/download/97261/SEN-97261.pdf"
   - "https://academic.oup.com/afraf/article-abstract/98/391/195/114020"
   - "https://islamansiklopedisi.org.tr/omer-el-muhtar"
@@ -736,6 +739,10 @@ El [[bektashi|bektashismo]] combina el duelo de muharram, que sigue el calendari
 
 En la [[tijaniyya|Tijaniyya]], el Gamou de Tivaouane conmemora el nacimiento de Mahoma. La ejecución de Omar al-Mukhtar el 16 de septiembre de 1931 pertenece a la memoria cívica libia y a la historia de la [[sanusiyya|Sanusiyya]]. El Gran Magal de la [[muridiyya|Muridiyya]] conmemora el exilio de Bamba el 18 de safar, con equivalencia gregoriana variable. [235, 236, 237, 238]
 
+## Testimonio y comienzo de un mes lunar
+
+Los capítulos de ayuno de la [[shafii|Escuela shafií]] y de la [[hanbali|Escuela hanbalí]] tratan el testimonio de visión de la luna. Los juristas examinan cuándo se considera acreditado el hecho y a qué territorio se extiende su efecto. Un anuncio contemporáneo permite situar la fecha de la celebración para su ámbito concreto. [239, 240, 241]
+
 ## Fuentes
 
 - U.S. Naval Observatory. [Introduction to Calendars](https://aa.usno.navy.mil/faq/calendars).
@@ -988,3 +995,6 @@ En la [[tijaniyya|Tijaniyya]], el Gamou de Tivaouane conmemora el nacimiento de 
 236. TDV İslâm Ansiklopedisi. [Ömer el-Muhtâr](https://islamansiklopedisi.org.tr/omer-el-muhtar).
 237. Christian Coulon. [The Grand Magal in Touba: A Religious Festival of the Mouride Brotherhood of Senegal](https://academic.oup.com/afraf/article-abstract/98/391/195/114020).
 238. República de Senegal. [Ley 2013-06, incorporación del Gran Magal a las fiestas legales](https://natlex.ilo.org/dyn/natlex2/natlex2/files/download/97261/SEN-97261.pdf).
+239. Al-Nawawi, traducción de E. C. Howard, Library of Congress. [Minhaj et Talibin, edición inglesa de 1914](https://www.loc.gov/item/16000416/).
+240. Islam Museum. [Sighting the Crescent: How the Start and End of the Lunar Month Are Proved](https://islam.museum/en/concept/ruyat-hilal-fiqh/).
+241. TDV İslâm Ansiklopedisi. [El-Muğnî de Ibn Kudâme](https://islamansiklopedisi.org.tr/el-mugni--ibn-kudame).

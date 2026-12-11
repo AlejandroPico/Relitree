@@ -1,8 +1,14 @@
 ---
 estado: borrador
 fase: E01
-palabras: 5068
+palabras: 5116
 fuentes:
+  - "https://www.cambridge.org/core/books/knowledge-and-social-practice-in-medieval-damascus-11901350/68A87013550B3C58B97BE438453BAFB9/listing"
+  - "https://www.mpipriv.de/1924944/20250424-islamisches-recht-in-saudi-arabien"
+  - "https://www.iranicaonline.org/articles/hanbalite-madhab/"
+  - "https://research-portal.uu.nl/en/publications/kitab-kuning-pesantren-dan-tarekat-islam-di-nusantara/"
+  - "https://www.cmi.no/publications/5244-the-riyadha-mosque-manuscript-collection-in-lamu"
+  - "https://www.cambridge.org/core/books/abs/islamic-law-in-circulation/islamic-law-in-circulation/BB1CA1A5E764DD6FDC8490B86D1936BB"
   - "https://www.ansd.sn/recensement/rgph-5-2023"
   - "https://www.bibliopen.org/9780821447291"
   - "https://www.cambridge.org/core/journals/journal-of-african-history/article/abs/eastern-libya-wadai-and-the-sanusiya-a-tariqa-and-a-trade-route/B79B4B1CD1F87C86A857CC20BA4FF746"
@@ -758,6 +764,10 @@ El censo albanés de 2023 registra 115.644 residentes identificados con el [[bek
 
 La [[tijaniyya|Tijaniyya]] documenta un circuito de visita y residencia entre Mbour, Fez y Mantes-la-Jolie. En la [[sanusiyya|Sanusiyya]], Jaghbub, Kufra y Guro fueron sedes en etapas históricas distintas. Touba es un centro de la [[muridiyya|Muridiyya]], con asociaciones activas también en Europa y América. El censo senegalés de 2023 permite medir población residente en las localidades recogidas en el estudio. [252, 253, 254, 255, 256]
 
+## Redes jurídicas en Oriente Próximo y el Índico
+
+La [[shafii|Escuela shafií]] conserva redes de textos y juristas entre Yemen, Malabar, la costa suajili y el mundo malayo. La [[hanbali|Escuela hanbalí]] se documenta mediante centros de Bagdad y Damasco y repertorios docentes de la península arábiga. Estos datos identifican instituciones y tradiciones de estudio en lugares concretos. [257, 258, 259, 260, 261, 262]
+
 ## Fuentes
 
 - Conrad Hackett y colaboradores. [How the Global Religious Landscape Changed From 2010 to 2020](https://www.pewresearch.org/religion/2025/06/09/how-the-global-religious-landscape-changed-from-2010-to-2020/). Pew Research Center, 2025.
@@ -1032,3 +1042,9 @@ La [[tijaniyya|Tijaniyya]] documenta un circuito de visita y residencia entre Mb
 254. Dennis D. Cordell. [Eastern Libya, Wadai and the Sanūsīya: A Ṭarīqa and a Trade Route](https://www.cambridge.org/core/journals/journal-of-african-history/article/abs/eastern-libya-wadai-and-the-sanusiya-a-tariqa-and-a-trade-route/B79B4B1CD1F87C86A857CC20BA4FF746).
 255. Cheikh Anta Babou. [The Muridiyya on the Move: Islam, Migration, and Place Making](https://www.bibliopen.org/9780821447291).
 256. ANSD, Senegal. [RGPH-5, censo de población y vivienda de 2023](https://www.ansd.sn/recensement/rgph-5-2023).
+257. Mahmood Kooria. [Islamic Law in Circulation: Shafiʿi Texts across the Indian Ocean and the Mediterranean](https://www.cambridge.org/core/books/abs/islamic-law-in-circulation/islamic-law-in-circulation/BB1CA1A5E764DD6FDC8490B86D1936BB).
+258. Anne K. Bang. [The Riyadha Mosque Manuscript Collection in Lamu: A Hadrami Tradition in Kenya](https://www.cmi.no/publications/5244-the-riyadha-mosque-manuscript-collection-in-lamu).
+259. Martin van Bruinessen. [Kitab Kuning, Pesantren dan Tarekat: Islam di Nusantara](https://research-portal.uu.nl/en/publications/kitab-kuning-pesantren-dan-tarekat-islam-di-nusantara/).
+260. Encyclopaedia Iranica. [Hanbalite Maḏhab](https://www.iranicaonline.org/articles/hanbalite-madhab/).
+261. Max Planck Institute for Comparative and International Private Law. [Islamic Law in Saudi Arabia](https://www.mpipriv.de/1924944/20250424-islamisches-recht-in-saudi-arabien).
+262. Michael Chamberlain. [Knowledge and Social Practice in Medieval Damascus, 1190–1350](https://www.cambridge.org/core/books/knowledge-and-social-practice-in-medieval-damascus-11901350/68A87013550B3C58B97BE438453BAFB9/listing).

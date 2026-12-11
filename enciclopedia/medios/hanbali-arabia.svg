@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="420" viewBox="0 0 880 420" role="img" aria-labelledby="title description">
+<title id="title">De los estudios de Najd a la codificación</title>
+<desc id="description">Antes del XVIII. Formación hanbalí en Najd. Circulación de obras y maestros. Siglo XVIII. Reforma de Ibn Abd al-Wahhab. Un programa religioso con historia propia. 2022. Ley de Estatuto Personal. La normativa escrita aborda materias familiares. 2023. Ley de Transacciones Civiles. Se codifican materias patrimoniales y civiles.</desc>
+<rect width="880" height="420" fill="#121d28"/>
+<g font-family="system-ui, sans-serif">
+<text x="42" y="58" font-size="29" font-weight="650" fill="#f3f5f7">De los estudios de Najd a la codificación</text>
+<path d="M43 85H837 M218 105V373" fill="none" stroke="#40586a" stroke-width="2"/>
+<circle cx="218" cy="124" r="5" fill="#84dcca"/>
+<text x="43" y="131" font-size="20" font-weight="650" fill="#84dcca">Antes del XVIII</text>
+<text x="246" y="131" font-size="21" font-weight="650" fill="#f3f5f7">Formación hanbalí en Najd</text>
+<text x="246" y="156" font-size="17" fill="#cfdae2">Circulación de obras y maestros.</text>
+<circle cx="218" cy="196" r="5" fill="#84dcca"/>
+<text x="43" y="203" font-size="20" font-weight="650" fill="#84dcca">Siglo XVIII</text>
+<text x="246" y="203" font-size="21" font-weight="650" fill="#f3f5f7">Reforma de Ibn Abd al-Wahhab</text>
+<text x="246" y="228" font-size="17" fill="#cfdae2">Un programa religioso con historia propia.</text>
+<circle cx="218" cy="268" r="5" fill="#84dcca"/>
+<text x="43" y="275" font-size="20" font-weight="650" fill="#84dcca">2022</text>
+<text x="246" y="275" font-size="21" font-weight="650" fill="#f3f5f7">Ley de Estatuto Personal</text>
+<text x="246" y="300" font-size="17" fill="#cfdae2">La normativa escrita aborda materias familiares.</text>
+<circle cx="218" cy="340" r="5" fill="#84dcca"/>
+<text x="43" y="347" font-size="20" font-weight="650" fill="#84dcca">2023</text>
+<text x="246" y="347" font-size="21" font-weight="650" fill="#f3f5f7">Ley de Transacciones Civiles</text>
+<text x="246" y="372" font-size="17" fill="#cfdae2">Se codifican materias patrimoniales y civiles.</text>
+</g>
+</svg>
