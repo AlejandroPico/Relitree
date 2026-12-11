@@ -1,5 +1,9 @@
 # Relitree
 
+**Versión 1.8.40**
+
+Los selectores de «Aspectos en común» reflejan la categoría y la rama activas al cambiar de vista o volver a abrir el panel.
+
 **Versión 1.8.39**
 
 En **Filtros y capas**, «Aspectos en común» colorea y filtra las tradiciones por divinidad y cosmovisión, autoridad y transmisión, o prácticas y fines. Al elegir una categoría se puede acotar a una familia o rama. La leyenda permite filtrar con sus muestras de color.

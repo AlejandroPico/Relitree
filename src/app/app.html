@@ -113,7 +113,7 @@
             <label>{{ i18n.t('aspectosCriterio') }}
               <select [value]="estado.criterioAspectos()" (change)="estado.cambiarCriterioAspectos($any($event.target).value)">
                 @for (criterio of criteriosAspectos; track criterio) {
-                  <option [value]="criterio">{{ i18n.t('aspectos_' + criterio) }}</option>
+                  <option [value]="criterio" [selected]="criterio === estado.criterioAspectos()">{{ i18n.t('aspectos_' + criterio) }}</option>
                 }
               </select>
             </label>
@@ -123,16 +123,16 @@
             }
             <label>{{ i18n.t('aspectosCategoria') }}
               <select [value]="estado.grupoAspectos() ?? '*'" (change)="estado.filtrarAspecto($any($event.target).value === '*' ? null : $any($event.target).value)">
-                <option value="*">{{ i18n.t('todo') }}</option>
-                @for (g of estado.gruposAspectos(); track g.id) { <option [value]="g.id">{{ g.nombre }} ({{ g.total }})</option> }
+                <option value="*" [selected]="estado.grupoAspectos() === null">{{ i18n.t('todo') }}</option>
+                @for (g of estado.gruposAspectos(); track g.id) { <option [value]="g.id" [selected]="g.id === estado.grupoAspectos()">{{ g.nombre }} ({{ g.total }})</option> }
               </select>
             </label>
             @if (estado.subgruposAspectos().length > 1) {
               <label>{{ i18n.t('aspectosSubcategoria') }}
                 <select [value]="estado.subgrupoAspectos() ?? '*'"
                   (change)="estado.subgrupoAspectos.set($any($event.target).value === '*' ? null : $any($event.target).value); estado.elegir(null)">
-                  <option value="*">{{ i18n.t('todo') }}</option>
-                  @for (s of estado.subgruposAspectos(); track s.id) { <option [value]="s.id">{{ s.nombre }} ({{ s.total }})</option> }
+                  <option value="*" [selected]="estado.subgrupoAspectos() === null">{{ i18n.t('todo') }}</option>
+                  @for (s of estado.subgruposAspectos(); track s.id) { <option [value]="s.id" [selected]="s.id === estado.subgrupoAspectos()">{{ s.nombre }} ({{ s.total }})</option> }
                 </select>
               </label>
             }
