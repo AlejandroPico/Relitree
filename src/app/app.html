@@ -33,8 +33,9 @@
         <h4>{{ i18n.t('aspectos_' + criterio) }}</h4>
         <div class="fichas">
           @for (g of estado.gruposDe(criterio); track g.id) {
-            <button type="button" class="aspecto-en-leyenda" [attr.aria-pressed]="estado.filtroDe(criterio)?.grupo === g.id"
-              (click)="estado.filtrarAspecto(criterio, estado.filtroDe(criterio)?.grupo === g.id ? null : g.id)">
+            <button type="button" [class.off]="estado.grupoAspectoOculto(criterio, g.id)"
+              [attr.aria-pressed]="estado.grupoAspectoOculto(criterio, g.id) ? false : estado.hayRamasOcultas(criterio, g.id) ? 'mixed' : true"
+              (click)="estado.alternarGrupoAspecto(criterio, g.id)">
               <i [style.background]="g.color"></i>{{ g.nombre }}
             </button>
           }
@@ -127,29 +128,59 @@
             <label><input type="checkbox" [checked]="estado.activo(criterio)"
               (change)="estado.marcarAspecto(criterio, $any($event.target).checked)"/>{{ i18n.t('aspectos_' + criterio) }}</label>
             @if (estado.activo(criterio)) {
-              @let filtro = estado.filtroDe(criterio);
-              <div class="controles-aspectos">
-                <label>{{ i18n.t('aspectosCategoria') }}
-                  <select [attr.aria-label]="i18n.t('aspectosCategoria') + ' · ' + i18n.t('aspectos_' + criterio)"
-                    (change)="estado.filtrarAspecto(criterio, $any($event.target).value === '*' ? null : $any($event.target).value)">
-                    <option value="*" [selected]="!filtro">{{ i18n.t('todo') }}</option>
-                    @for (g of estado.gruposDe(criterio); track g.id) {
-                      <option [value]="g.id" [selected]="g.id === filtro?.grupo">{{ g.nombre }} ({{ g.total }})</option>
-                    }
-                  </select>
-                </label>
-                @if (estado.subgruposDe(criterio).length > 1) {
-                  <label>{{ i18n.t('aspectosSubcategoria') }}
-                    <select [attr.aria-label]="i18n.t('aspectosSubcategoria') + ' · ' + i18n.t('aspectos_' + criterio)"
-                      (change)="estado.filtrarRama(criterio, $any($event.target).value === '*' ? null : $any($event.target).value)">
-                      <option value="*" [selected]="filtro?.subgrupo === null">{{ i18n.t('todo') }}</option>
-                      @for (s of estado.subgruposDe(criterio); track s.id) {
-                        <option [value]="s.id" [selected]="s.id === filtro?.subgrupo">{{ s.nombre }} ({{ s.total }})</option>
+              <details class="controles-aspectos" open>
+                <summary>{{ i18n.t('aspectosCategoria') }}</summary>
+                <div class="acciones-aspectos">
+                  <button type="button" (click)="estado.mostrarGruposAspecto(criterio, true)">{{ i18n.t('todo') }}</button>
+                  <button type="button" (click)="estado.mostrarGruposAspecto(criterio, false)">{{ i18n.t('nada') }}</button>
+                </div>
+                <div class="fichas" role="group" [attr.aria-label]="i18n.t('aspectos_' + criterio)">
+                  @for (g of estado.gruposDe(criterio); track g.id) {
+                    @let oculto = estado.grupoAspectoOculto(criterio, g.id);
+                    <div class="opcion-aspecto">
+                      <button type="button" [class.off]="oculto"
+                        [attr.aria-pressed]="oculto ? false : estado.hayRamasOcultas(criterio, g.id) ? 'mixed' : true"
+                        (click)="estado.alternarGrupoAspecto(criterio, g.id)">
+                        <i [style.background]="g.color"></i>{{ g.nombre }} <small>{{ g.total }}</small>
+                      </button>
+                      @if (g.ramas.length > 1) {
+                        <button type="button" class="flecha-aspecto"
+                          [attr.aria-label]="i18n.t('aspectosSubcategoria') + ' · ' + g.nombre"
+                          [attr.aria-expanded]="ramasAspectoAbiertas()[criterio] === g.id"
+                          [attr.aria-controls]="ramasAspectoAbiertas()[criterio] === g.id ? 'ramas-aspecto-' + criterio : null"
+                          (click)="alternarRamasAspecto(criterio, g.id)">
+                          <svg viewBox="0 0 16 16" aria-hidden="true"><path d="m4 6 4 4 4-4"/></svg>
+                        </button>
                       }
-                    </select>
-                  </label>
+                    </div>
+                  }
+                </div>
+                @for (g of estado.gruposDe(criterio); track g.id) {
+                  @if (ramasAspectoAbiertas()[criterio] === g.id) {
+                    <div class="ramas-aspecto" [id]="'ramas-aspecto-' + criterio">
+                      @let desactivada = estado.grupoAspectoOculto(criterio, g.id);
+                      <div class="cabecera-ramas-aspecto">
+                        <h5>{{ g.nombre }}</h5>
+                        <div class="acciones-aspectos">
+                          <button type="button" [disabled]="desactivada"
+                            (click)="estado.mostrarRamasAspecto(criterio, g.id, true)">{{ i18n.t('todo') }}</button>
+                          <button type="button" [disabled]="desactivada"
+                            (click)="estado.mostrarRamasAspecto(criterio, g.id, false)">{{ i18n.t('nada') }}</button>
+                        </div>
+                      </div>
+                      <div class="fichas" role="group" [attr.aria-label]="i18n.t('aspectosSubcategoria') + ' · ' + g.nombre">
+                        @for (rama of g.ramas; track rama.id) {
+                          @let oculta = desactivada || estado.ramaAspectoOculta(criterio, g.id, rama.id);
+                          <button type="button" [class.off]="oculta" [disabled]="desactivada" [attr.aria-pressed]="!oculta"
+                            (click)="estado.alternarRamaAspecto(criterio, g.id, rama.id)">
+                            <i [style.background]="g.color"></i>{{ rama.nombre }} <small>{{ rama.total }}</small>
+                          </button>
+                        }
+                      </div>
+                    </div>
+                  }
                 }
-              </div>
+              </details>
             }
           }
         </fieldset>

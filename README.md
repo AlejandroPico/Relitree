@@ -1,5 +1,9 @@
 # Relitree
 
+**Versión 1.8.43**
+
+En «Aspectos en común», cada criterio activo abre un bloque plegable de botones con contador. Cada categoría y cada subcategoría se pueden mostrar u ocultar de forma independiente. La leyenda comparte los filtros. Desactivar un criterio suspende sus filtros hasta que vuelva a activarse.
+
 **Versión 1.8.42**
 
 La entrega 32.1 de la enciclopedia desarrolla Din-i Ilahi y Salafismo. Las fichas se abren desde sus nodos y contienen diez figuras documentadas cada una. Se actualizan los seis temas comparativos de E01.

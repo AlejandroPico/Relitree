@@ -8,7 +8,14 @@ import { aspectoDe, clasificarAspectos, CRITERIOS_ASPECTOS, type CriterioAspecto
 import { PALETA_TIPOS, retirarTerritorios, trazarPorCapas, type ClasificacionCapas } from './capas-atlas';
 import { EPOCAS_ATLAS } from './atlas-analisis';
 
-interface FiltroAspecto { grupo: string; subgrupo: string | null; }
+interface FiltroAspecto {
+  grupos: ReadonlySet<string>;
+  ramas: ReadonlyMap<string, ReadonlySet<string>>;
+}
+
+interface OpcionRama { id: string; nombre: string; total: number; }
+
+const SIN_EXCLUSIONES: FiltroAspecto = { grupos: new Set(), ramas: new Map() };
 
 interface EnlaceEnciclopedia {
   id: string;
@@ -87,7 +94,7 @@ export class Estado {
   readonly retirarTerritoriosOcultos = signal(false);
   readonly retirarCategoriasVacias = signal(false);
   private readonly criteriosMarcados = signal<ReadonlySet<CriterioAspecto>>(new Set());
-  readonly filtrosAspectos = signal<ReadonlyMap<CriterioAspecto, FiltroAspecto>>(new Map());
+  private readonly filtrosAspectos = signal<ReadonlyMap<CriterioAspecto, FiltroAspecto>>(new Map());
   readonly criteriosActivos = computed(() => CRITERIOS_ASPECTOS.filter(c => this.criteriosMarcados().has(c)));
   readonly capaAspectos = computed(() => !!this.criteriosActivos().length);
   readonly capaColor = computed(() => this.capaAspectos() || this.capaTipos());
@@ -101,31 +108,32 @@ export class Estado {
   });
 
   private readonly opcionesAspectos = computed(() => new Map([...this.porCriterio()].map(([criterio, filas]) => {
-    const grupos = new Map<string, GrupoAspecto & { total: number }>();
-    for (const { grupo } of filas.values()) {
-      const contado = grupos.get(grupo.id) ?? { ...grupo, total: 0 };
+    const grupos = new Map<string, GrupoAspecto & { total: number; ramas: Map<string, OpcionRama> }>();
+    for (const { grupo, subgrupo } of filas.values()) {
+      const contado = grupos.get(grupo.id) ?? { ...grupo, total: 0, ramas: new Map<string, OpcionRama>() };
       contado.total++;
+      const rama = contado.ramas.get(subgrupo.id) ?? { ...subgrupo, total: 0 };
+      rama.total++;
+      contado.ramas.set(rama.id, rama);
       grupos.set(grupo.id, contado);
     }
-    return [criterio, [...grupos.values()].sort((a, b) => a.orden - b.orden)];
+    const opciones = [...grupos.values()].sort((a, b) => a.orden - b.orden).map(({ ramas, ...grupo }) => ({
+      ...grupo, ramas: [...ramas.values()].sort((a, b) => Number(!a.id) - Number(!b.id) ||
+        a.nombre.localeCompare(b.nombre, this.i18n.idioma)),
+    }));
+    return [criterio, opciones];
   })));
 
   gruposDe(criterio: CriterioAspecto) { return this.opcionesAspectos().get(criterio) ?? []; }
   activo(criterio: CriterioAspecto) { return this.criteriosMarcados().has(criterio); }
-  filtroDe(criterio: CriterioAspecto) { return this.filtrosAspectos().get(criterio); }
-
-  subgruposDe(criterio: CriterioAspecto) {
-    const id = this.filtroDe(criterio)?.grupo;
-    if (!id) return [];
-    const subgrupos = new Map<string, { id: string; nombre: string; total: number }>();
-    for (const { grupo, subgrupo } of this.porCriterio().get(criterio)!.values()) {
-      if (grupo.id !== id) continue;
-      const contado = subgrupos.get(subgrupo.id) ?? { ...subgrupo, total: 0 };
-      contado.total++;
-      subgrupos.set(subgrupo.id, contado);
-    }
-    return [...subgrupos.values()].sort((a, b) => Number(!a.id) - Number(!b.id) ||
-      a.nombre.localeCompare(b.nombre, this.i18n.idioma));
+  grupoAspectoOculto(criterio: CriterioAspecto, grupo: string): boolean {
+    return this.filtrosAspectos().get(criterio)?.grupos.has(grupo) ?? false;
+  }
+  ramaAspectoOculta(criterio: CriterioAspecto, grupo: string, rama: string): boolean {
+    return this.filtrosAspectos().get(criterio)?.ramas.get(grupo)?.has(rama) ?? false;
+  }
+  hayRamasOcultas(criterio: CriterioAspecto, grupo: string): boolean {
+    return !!this.filtrosAspectos().get(criterio)?.ramas.get(grupo)?.size;
   }
 
   marcarAspecto(criterio: CriterioAspecto, activo: boolean): void {
@@ -135,17 +143,46 @@ export class Estado {
     this.criteriosMarcados.set(elegidos);
   }
 
-  filtrarAspecto(criterio: CriterioAspecto, grupo: string | null, subgrupo: string | null = null): void {
+  private cambiarFiltroAspecto(criterio: CriterioAspecto, filtro: FiltroAspecto): void {
     const filtros = new Map(this.filtrosAspectos());
-    if (grupo === null) filtros.delete(criterio);
-    else filtros.set(criterio, { grupo, subgrupo });
+    if (filtro.grupos.size || filtro.ramas.size) filtros.set(criterio, filtro);
+    else filtros.delete(criterio);
     this.filtrosAspectos.set(filtros);
     this.elegir(null);
   }
 
-  filtrarRama(criterio: CriterioAspecto, rama: string | null): void {
-    const grupo = this.filtroDe(criterio)?.grupo;
-    if (grupo) this.filtrarAspecto(criterio, grupo, rama);
+  alternarGrupoAspecto(criterio: CriterioAspecto, grupo: string): void {
+    const previo = this.filtrosAspectos().get(criterio) ?? SIN_EXCLUSIONES;
+    const grupos = new Set(previo.grupos);
+    if (!grupos.delete(grupo)) grupos.add(grupo);
+    this.cambiarFiltroAspecto(criterio, { ...previo, grupos });
+  }
+
+  alternarRamaAspecto(criterio: CriterioAspecto, grupo: string, rama: string): void {
+    const previo = this.filtrosAspectos().get(criterio) ?? SIN_EXCLUSIONES;
+    if (previo.grupos.has(grupo)) return;
+    const ramas = new Map(previo.ramas);
+    const ocultas = new Set(ramas.get(grupo));
+    if (!ocultas.delete(rama)) ocultas.add(rama);
+    if (ocultas.size) ramas.set(grupo, ocultas);
+    else ramas.delete(grupo);
+    this.cambiarFiltroAspecto(criterio, { ...previo, ramas });
+  }
+
+  mostrarRamasAspecto(criterio: CriterioAspecto, grupo: string, visibles: boolean): void {
+    const previo = this.filtrosAspectos().get(criterio) ?? SIN_EXCLUSIONES;
+    if (previo.grupos.has(grupo)) return;
+    const ramas = new Map(previo.ramas);
+    const opciones = this.gruposDe(criterio).find(g => g.id === grupo)?.ramas ?? [];
+    if (!visibles && opciones.length) ramas.set(grupo, new Set(opciones.map(rama => rama.id)));
+    else ramas.delete(grupo);
+    this.cambiarFiltroAspecto(criterio, { ...previo, ramas });
+  }
+
+  mostrarGruposAspecto(criterio: CriterioAspecto, visibles: boolean): void {
+    this.cambiarFiltroAspecto(criterio, visibles ? SIN_EXCLUSIONES : {
+      grupos: new Set(this.gruposDe(criterio).map(grupo => grupo.id)), ramas: new Map(),
+    });
   }
 
   readonly gruposTipos = computed(() => {
@@ -247,14 +284,14 @@ export class Estado {
     const reg = this.regionesOff(), tip = this.tiposOff(), imp = this.impMin();
     const ext = !this.admiteExtintas() || this.capaExtintas();
     const filtros = this.criteriosActivos().flatMap(c => {
-      const filtro = this.filtroDe(c);
+      const filtro = this.filtrosAspectos().get(c);
       return filtro ? [{ filtro, aspectos: this.porCriterio().get(c)! }] : [];
     });
     const s = new Set<string>();
     for (const r of this.datos.religiones) {
       const ocultaPorAspecto = filtros.some(({ filtro, aspectos }) => {
         const a = aspectos.get(r.id);
-        return a?.grupo.id !== filtro.grupo || (filtro.subgrupo !== null && a.subgrupo.id !== filtro.subgrupo);
+        return a !== undefined && (filtro.grupos.has(a.grupo.id) || filtro.ramas.get(a.grupo.id)?.has(a.subgrupo.id));
       });
       if (reg.has(r.region) || tip.has(r.tipo) || r.importancia < imp ||
           (!ext && r.fin !== null) || ocultaPorAspecto) s.add(r.id);

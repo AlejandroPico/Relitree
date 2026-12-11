@@ -1,5 +1,5 @@
 import { ChangeDetectionStrategy, Component, DestroyRef, ElementRef, HostListener, computed, effect, inject, signal, viewChild } from '@angular/core';
-import { CRITERIOS_ASPECTOS } from './aspectos';
+import { CRITERIOS_ASPECTOS, type CriterioAspecto } from './aspectos';
 import { NgTemplateOutlet } from '@angular/common';
 import { Datos, Religion } from './datos';
 import { Estado } from './estado';
@@ -36,6 +36,7 @@ export class App {
   temas: Tema[] = ['dia', 'tarde', 'noche', 'auto'];
   readonly vistas = VISTAS;
   readonly criteriosAspectos = CRITERIOS_ASPECTOS;
+  readonly ramasAspectoAbiertas = signal<Partial<Record<CriterioAspecto, string>>>({});
   panel = signal<Panel>(null);
   readonly menuContextual = signal<{ x: number; y: number } | null>(null);
   readonly leyendaFijada = signal(false);
@@ -111,6 +112,11 @@ export class App {
   instalar() { this.instalable()?.prompt(); this.instalable.set(null); }
   wiki(r: Religion) { return `https://${this.i18n.idioma}.wikipedia.org/w/index.php?search=${encodeURIComponent(r.nombre)}`; }
   todos(conj: 'regionesOff' | 'tiposOff', ids: string[], ver: boolean) { this.estado[conj].set(new Set(ver ? [] : ids)); }
+  alternarRamasAspecto(criterio: CriterioAspecto, grupo: string): void {
+    this.ramasAspectoAbiertas.update(abiertas => ({
+      ...abiertas, [criterio]: abiertas[criterio] === grupo ? undefined : grupo,
+    }));
+  }
   idsRegiones() { return this.datos.regiones.map((r) => r.id); }
   idsTipos() { return [...this.datos.tipos.keys()]; }
 
