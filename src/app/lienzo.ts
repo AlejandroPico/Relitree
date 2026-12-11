@@ -8,11 +8,15 @@ import { descargarArchivo } from './descargar';
 const ANCHO_EJE_TIEMPO = 76;
 const MARGEN_SUPERIOR = 50;
 const MARGEN_INFERIOR = 12;
+const ALTO_SUBFRANJA = 24;
 const HUECO = 0.32;         // radianes libres arriba, donde se rotulan las fechas
 
 /** Estilos del mundo vectorial. Se inyectan también en el SVG exportado. */
 export const CSS_LIENZO = `
 .banda{opacity:.05}
+.banda-epoca{fill:var(--texto);opacity:.027}
+.subfranja{fill:none;stroke-width:90;opacity:.76}
+.rotulo.subfranja-texto{font-size:165px;stroke-width:28px}
 .encuadre-territorial .mundo .banda{display:none}
 .rejilla{fill:none;stroke:var(--texto);stroke-opacity:.05;stroke-width:1;vector-effect:non-scaling-stroke}
 .vida path,.rama path{fill:none;stroke-linecap:butt;stroke-linejoin:round}
@@ -44,12 +48,23 @@ export const CSS_LIENZO = `
   selector: 'app-eje-tiempo',
   changeDetection: ChangeDetectionStrategy.OnPush,
   template: `
-    <div class="eje-tiempo">
+    <div class="eje-tiempo" [class.con-epocas]="epocas().length > 0">
+      @for (e of epocas(); track e.id) {
+        <strong class="epoca-tiempo" [style.top.px]="e.y" [title]="e.nombre">{{ e.nombre }}</strong>
+      }
       @for (m of marcas(); track m.anio) { <span [style.top.px]="m.y">{{ m.texto }}</span> }
     </div>`,
 })
 export class EjeTiempo {
   private estado = inject(Estado); private i18n = inject(I18n);
+  epocas = computed(() => {
+    const v = this.estado.vista();
+    return this.estado.epocasTiempo().flatMap(e => {
+      const arriba = Math.max(54, e.hasta * v.k + v.ty);
+      const abajo = Math.min(v.h, e.desde * v.k + v.ty);
+      return abajo - arriba >= 34 ? [{ ...e, y: (arriba + abajo) / 2 }] : [];
+    });
+  });
   marcas = computed(() => {
     const v = this.estado.vista();
     return this.estado.marcasTiempo()
@@ -62,22 +77,29 @@ export class EjeTiempo {
   selector: 'app-eje-regiones',
   changeDetection: ChangeDetectionStrategy.OnPush,
   template: `
-    <div class="eje-regiones">
-      @for (r of franjas(); track r.id) {
-        <i [style.left.px]="r.x0" [style.width.px]="r.w" [style.background]="r.color"></i>
-        <span [style.left.px]="r.cx" [style.color]="r.color" [style.max-width.px]="r.w">{{ r.nombre }}</span>
+    <div class="eje-regiones" [style.height.px]="50 + (niveles().length - 1) * 24">
+      @for (fila of franjas(); track $index; let nivel = $index) {
+        @for (r of fila; track r.id) {
+          <i [style.left.px]="r.x0" [style.width.px]="r.w" [style.background]="r.color"
+             [style.top.px]="nivel ? 35 + nivel * 24 : 36"></i>
+          @if (r.w >= 22) {
+            <span [style.left.px]="r.cx" [style.color]="r.color" [style.max-width.px]="r.w"
+                  [style.top.px]="nivel ? 15 + nivel * 24 : 12" [title]="r.nombre">{{ r.nombre }}</span>
+          }
+        }
       }
     </div>`,
 })
 export class EjeRegiones {
   private estado = inject(Estado);
-  readonly regiones = input.required<Region[]>();
+  readonly niveles = input.required<Region[][]>();
+  readonly margen = input.required<number>();
   franjas = computed(() => {
     const v = this.estado.vista();
-    return this.regiones().map((r) => {
-      const a = Math.max(r.x * v.k + v.tx + 3, ANCHO_EJE_TIEMPO), b = Math.min((r.x + r.ancho) * v.k + v.tx - 3, v.w);
+    return this.niveles().map(fila => fila.map((r) => {
+      const a = Math.max(r.x * v.k + v.tx + 3, this.margen()), b = Math.min((r.x + r.ancho) * v.k + v.tx - 3, v.w);
       return { id: r.id, nombre: r.nombre, color: r.color, x0: a, w: b - a, cx: (a + b) / 2 };
-    }).filter((f) => f.w > 24);
+    }).filter(f => f.w >= 1));
   });
 }
 
@@ -89,6 +111,7 @@ interface Punto { r: Religion; x: number; y: number; }
 interface Escena {
   ancho: number; alto: number;
   bandas: { d: string; color: string }[]; rejilla: string[];
+  epocas: string[]; subfranjas: { d: string; color: string; nombre: string }[];
   vidas: Vida[]; ramas: Rama[]; influencias: Rama[]; lejanas: Rama[];
   nodos: Punto[]; degradados: { id: string; x1: number; y1: number; x2: number; y2: number; c1: string; c2: string }[];
   rotulos: { x: number; y: number; texto: string; clase: string; color: string | null }[];
@@ -107,7 +130,7 @@ interface Escena {
       @if (encuadreTerritorial()) {
         <defs>
           <clipPath id="recorte-territorios">
-            <rect [attr.x]="anchoEjeTiempo" width="100%" height="100%"/>
+            <rect [attr.x]="anchoEjeTiempo()" width="100%" height="100%"/>
           </clipPath>
         </defs>
         <g clip-path="url(#recorte-territorios)" pointer-events="none" aria-hidden="true">
@@ -126,6 +149,10 @@ interface Escena {
             </linearGradient>
           }
         </defs>
+        @for (f of e.epocas; track $index) { <path class="banda-epoca" [attr.d]="f"/> }
+        @for (b of e.subfranjas; track $index) {
+          <path class="subfranja" [attr.d]="b.d" [attr.stroke]="b.color"><title>{{ b.nombre }}</title></path>
+        }
         @for (b of e.bandas; track $index) { <path class="banda" [attr.d]="b.d" [attr.fill]="b.color"/> }
         @if (estado.capaRejilla()) {
           <path class="rejilla" [attr.d]="rejilla()"/>
@@ -148,12 +175,14 @@ interface Escena {
             <path class="toque" [attr.d]="a.d" (click)="elegirRel($event, a.rel)"/>
           </g>
         }
+        @if (estado.capaLineasVida()) {
         @for (v of e.vidas; track v.r.id) {
           <g class="vida" [class.tenue]="tenue(v.r.id)" [class.oculto]="oculto(v.r.id)">
             <path [attr.d]="v.d" [attr.stroke]="color(v.r)" [style.stroke-width]="ancho(v.w)"/>
             @if (v.post) { <path class="post" [attr.d]="v.post" [attr.stroke]="color(v.r)" [style.stroke-width]="ancho(v.w * .55)"/> }
             <path class="toque" [attr.d]="v.d + (v.post ?? '')" (click)="elegir($event, v.r)"><title>{{ v.r.nombre }}</title></path>
           </g>
+        }
         }
         @for (n of e.nodos; track n.r.id) {
           <g class="nodo" [attr.data-imp]="n.r.importancia" [attr.transform]="'translate(' + n.x + ' ' + n.y + ')'" [class.extinta]="n.r.fin !== null" [class.heredado]="n.r.heredado"
@@ -180,8 +209,8 @@ interface Escena {
       </g>
     </svg>
     @if (!estado.radial()) {
-      @if (encuadreTerritorial()) { <app-eje-regiones [regiones]="planoLienzo().regiones"/> }
-      <app-eje-tiempo/>
+      @if (encuadreTerritorial()) { <app-eje-regiones [niveles]="franjas()" [margen]="anchoEjeTiempo()"/> }
+      @if (estado.capaEjeTiempo()) { <app-eje-tiempo/> }
     }`,
 })
 export class Lienzo {
@@ -190,15 +219,18 @@ export class Lienzo {
   private mundo = viewChild.required<ElementRef<SVGGElement>>('mundo');
   private fondoTerritorios = viewChild<ElementRef<SVGGElement>>('fondoTerritorios');
   private readonly tamanoVista = signal({ w: 0, h: 0 });
-  readonly anchoEjeTiempo = ANCHO_EJE_TIEMPO;
-  readonly encuadreTerritorial = computed(() => this.estado.porTerritorios() && !this.estado.arbolSinTerritorios());
+  readonly anchoEjeTiempo = computed(() => !this.estado.capaEjeTiempo() ? 0 : this.estado.capaEpocas() ? 148 : ANCHO_EJE_TIEMPO);
+  readonly encuadreTerritorial = computed(() => this.estado.porTerritorios() && this.estado.trazado().regiones.length > 0);
+  readonly franjas = computed(() => this.planoLienzo().franjas ?? [this.planoLienzo().regiones]);
+  private readonly margenSuperior = computed(() => MARGEN_SUPERIOR +
+    Math.max(0, (this.estado.trazado().franjas?.length ?? 1) - 1) * ALTO_SUBFRANJA);
   readonly planoLienzo = computed(() => {
     const plano = this.estado.trazado();
     if (!this.encuadreTerritorial()) return plano;
     const { w, h } = this.tamanoVista();
     if (!w || !h || !plano.ancho) return plano;
-    const anchoUtil = Math.max(1, w - ANCHO_EJE_TIEMPO);
-    const altoUtil = Math.max(1, h - MARGEN_SUPERIOR - MARGEN_INFERIOR);
+    const anchoUtil = Math.max(1, w - this.anchoEjeTiempo());
+    const altoUtil = Math.max(1, h - this.margenSuperior() - MARGEN_INFERIOR);
     const factor = anchoUtil * this.datos.alto / (altoUtil * plano.ancho);
     if (factor <= 1) return plano;
     // Solo se amplía la posición horizontal. Los años y la forma de símbolos y textos se conservan.
@@ -206,6 +238,7 @@ export class Lienzo {
     return {
       ancho: plano.ancho * factor,
       bandaPorId: plano.bandaPorId,
+      franjas: plano.franjas?.map(fila => fila.map(r => ({ ...r, x: r.x * factor, ancho: r.ancho * factor }))),
       regiones: plano.regiones.map(r => ({ ...r, x: r.x * factor, ancho: r.ancho * factor })),
       religiones,
       porId: new Map(religiones.map(r => [r.id, r])),
@@ -220,7 +253,7 @@ export class Lienzo {
     this.estado.radial(),
     this.estado.arbolSinTerritorios(),
     this.planoLienzo(),
-    this.estado.capaPuentes() ? this.estado.ocultos() : null,
+    this.estado.capaPuentes() && this.estado.capaLineasVida() ? this.estado.ocultos() : null,
   ));
 
   readonly rejilla = computed(() => {
@@ -232,7 +265,7 @@ export class Lienzo {
 
   constructor() {
     effect((limpiar) => {
-      this.estado.radial(); this.estado.trazado();
+      this.estado.radial(); this.estado.trazado(); this.anchoEjeTiempo();
       this.etq = [];
       const tarea = setTimeout(() => {
         this.inicio();
@@ -261,12 +294,13 @@ export class Lienzo {
 
   // ---- Geometría ---------------------------------------------------------------------
   private construir(radial: boolean, genealogico: boolean, plano: Trazado, ocultos: ReadonlySet<string> | null): Escena {
-    const d = this.datos, A = plano.ancho, H = d.alto;
+    const d = this.datos, A = Math.max(1, plano.ancho), H = d.alto;
+    const relaciones = d.relaciones.filter(r => plano.porId.has(r.origen) && plano.porId.has(r.destino));
     const escalaSeguidores = this.estado.escalaGrosorFieles();
     const anchoVida = (r: Religion) => escalaSeguidores ? 1.65 + 19.35 * escalaSeguidores(r.fieles) : 2.8;
     // El radio interior crece con el ancho para conservar la separación de los carriles.
     const R_INT = Math.max(260, A * .65 / (2 * Math.PI - HUECO));
-    const R_EXT = R_INT + H, C = R_EXT + 900;
+    const R_EXT = R_INT + H, C = R_EXT + 900 + Math.max(0, (plano.franjas?.length ?? 1) - 1) * 360;
     const hoy = d.marcas[0];
     const ang = (x: number) => HUECO / 2 + (x / A) * (2 * Math.PI - HUECO);
     const rad = (y: number) => R_INT + (H - y);
@@ -294,7 +328,7 @@ export class Lienzo {
       return s;
     };
 
-    const e: Escena = { ancho: radial ? 2 * C : A, alto: radial ? 2 * C : H, bandas: [], rejilla: [], vidas: [], ramas: [], influencias: [], lejanas: [], nodos: [], degradados: [], rotulos: [], pos: new Map() };
+    const e: Escena = { ancho: radial ? 2 * C : A, alto: radial ? 2 * C : H, bandas: [], rejilla: [], epocas: [], subfranjas: [], vidas: [], ramas: [], influencias: [], lejanas: [], nodos: [], degradados: [], rotulos: [], pos: new Map() };
     for (const g of plano.regiones) {
       const x1 = g.x, x2 = g.x + g.ancho;
       e.bandas.push({ color: g.color, d: radial
@@ -302,18 +336,43 @@ export class Lienzo {
         : `M${x1} 0H${x2}V${H}H${x1}Z` });
       if (radial) { const [X, Y] = P((x1 + x2) / 2, -420); e.rotulos.push({ x: X, y: Y, texto: g.nombre, clase: 'region', color: g.color }); }
     }
+    for (const [i, epoca] of this.estado.epocasTiempo().entries()) {
+      if (i % 2 === 0) continue;
+      const { desde, hasta } = epoca;
+      e.epocas.push(radial
+        ? 'M' + pt(0, desde) + 'L' + pt(0, hasta) + arco(hasta, 0, A) + 'L' + pt(A, desde) + arco(desde, A, 0) + 'Z'
+        : 'M0 ' + hasta + 'H' + A + 'V' + desde + 'H0Z');
+    }
     if (radial) {
+      for (const [nivel, fila] of (plano.franjas ?? []).slice(1).entries()) {
+        const y = -800 - nivel * 350;
+        for (const f of fila) {
+          const anchoDeArco = f.ancho / A * (2 * Math.PI - HUECO) * rad(y);
+          e.subfranjas.push({
+            d: 'M' + pt(f.x, y) + arco(y, f.x, f.x + f.ancho), color: f.color, nombre: f.nombre,
+          });
+          if (anchoDeArco < f.nombre.length * 82) continue;
+          const [X, Y] = P(f.x + f.ancho / 2, y - 135);
+          e.rotulos.push({ x: X, y: Y, texto: f.nombre, clase: 'subfranja-texto', color: f.color });
+        }
+      }
+      if (this.estado.capaEjeTiempo()) {
+        for (const epoca of this.estado.epocasTiempo()) {
+          const y = (epoca.desde + epoca.hasta) / 2;
+          e.rotulos.push({ x: C + 470, y: C - rad(y), texto: epoca.nombre, clase: 'anio', color: null });
+        }
+      }
       for (const { y, anio, aproximada } of d.marcasUniformes(420)) {
         e.rejilla.push(`M${pt(0, y)}${arco(y, 0, A / 2)}${arco(y, A / 2, A)}`);
         const texto = (aproximada ? '≈ ' : '') + this.i18n.anio(anio);
-        e.rotulos.push({ x: C, y: C - rad(y) + 28, texto, clase: 'anio', color: null });
+        if (this.estado.capaEjeTiempo()) e.rotulos.push({ x: C, y: C - rad(y) + 28, texto, clase: 'anio', color: null });
       }
     }
     // Un giro redondeado sustituye el extremo de la vida. Cuando la vida continúa,
     // la rama nace en T y no duplica el tramo que ya dibuja el tronco.
     const finales = new Map<string, Relacion[]>();
     if (!radial) {
-      for (const rel of d.relaciones) {
+      for (const rel of relaciones) {
         if (!rel.principal) continue;
         const p = plano.porId.get(rel.origen)!, c = plano.porId.get(rel.destino)!;
         if (p.fin === null || Math.abs(p.yFin - c.y) > 0.1) continue;
@@ -340,7 +399,7 @@ export class Lienzo {
 
     // Dos destinos en el mismo lado y año necesitan recorridos distintos.
     const coincidentes = new Map<string, Relacion[]>();
-    for (const rel of d.relaciones) {
+    for (const rel of relaciones) {
       if (!rel.principal) continue;
       const p = plano.porId.get(rel.origen)!, c = plano.porId.get(rel.destino)!;
       const lado = Math.sign(c.x - p.x);
@@ -413,7 +472,7 @@ export class Lienzo {
       }
       return camino + arco(y, previo, x2);
     };
-    for (const rel of d.relaciones) {
+    for (const rel of relaciones) {
       const p = plano.porId.get(rel.origen)!, c = plano.porId.get(rel.destino)!;
       const lado = Math.sign(c.x - p.x) || 1, xf = c.x - lado * (c.r + 1);
       let trazo = this.color(c);
@@ -427,7 +486,7 @@ export class Lienzo {
       const w = anchoVida(c);
       if (rel.principal) {
         // El árbol genealógico abre una curva ascendente desde el tronco hasta el año de la rama.
-        const giroGenealogico = genealogico ? Math.min(96, (p.y - c.y) / 2, Math.abs(xf - p.x) / 2) : 0;
+        const giroGenealogico = !radial && genealogico ? Math.min(96, (p.y - c.y) / 2, Math.abs(xf - p.x) / 2) : 0;
         const rc = giros.get(rel) ?? giroGenealogico;
         const desvio = desvios.get(rel);
         const camino = desvio
@@ -491,12 +550,12 @@ export class Lienzo {
     const { w, h } = this.tam();
     this.tamanoVista.set({ w, h });
     const e = this.escena(), radial = this.estado.radial();
-    const my = radial ? 20 : MARGEN_SUPERIOR;
+    const my = radial ? 20 : this.margenSuperior();
     if (this.encuadreTerritorial()) {
-      this.k = this.kMin = Math.max(1, w - ANCHO_EJE_TIEMPO) / e.ancho;
-      this.tx = ANCHO_EJE_TIEMPO;
+      this.k = this.kMin = Math.max(1, w - this.anchoEjeTiempo()) / e.ancho;
+      this.tx = this.anchoEjeTiempo();
     } else {
-      const mx = radial ? 20 : 84;
+      const mx = radial ? 20 : this.anchoEjeTiempo() + 8;
       this.k = Math.min(Math.max(1, w - mx - 16) / e.ancho, Math.max(1, h - my - MARGEN_INFERIOR) / e.alto);
       this.kMin = this.k * .92;
       this.tx = mx + (w - mx - e.ancho * this.k) / 2;
@@ -508,7 +567,7 @@ export class Lienzo {
     const { w, h } = this.tam(), e = this.escena(), m = 240;
     this.k = Math.max(this.kMin, Math.min(8, this.k));
     this.tx = this.encuadreTerritorial()
-      ? Math.min(ANCHO_EJE_TIEMPO, Math.max(w - e.ancho * this.k, this.tx))
+      ? Math.min(this.anchoEjeTiempo(), Math.max(w - e.ancho * this.k, this.tx))
       : Math.min(w - m, Math.max(m - e.ancho * this.k, this.tx));
     this.ty = Math.min(h - m, Math.max(m - e.alto * this.k, this.ty));
     const g = this.mundo().nativeElement, s = this.svg().nativeElement, k = this.k;
@@ -582,14 +641,14 @@ export class Lienzo {
     if (!this.encuadreTerritorial()) { this.aplicar(); return; }
     const anterior = this.tamanoVista();
     const zoom = this.k / this.kMin;
-    const centroX = (anterior.w + ANCHO_EJE_TIEMPO) / 2;
+    const centroX = (anterior.w + this.anchoEjeTiempo()) / 2;
     const x = (centroX - this.tx) / (this.escena().ancho * this.k);
     const y = (anterior.h / 2 - this.ty) / this.k;
     this.inicio();
     if (zoom <= 1.001 || !anterior.w || !anterior.h) return;
     const { w, h } = this.tamanoVista();
     this.k = Math.max(this.kMin, Math.min(8, this.kMin * zoom));
-    this.tx = (w + ANCHO_EJE_TIEMPO) / 2 - x * this.escena().ancho * this.k;
+    this.tx = (w + this.anchoEjeTiempo()) / 2 - x * this.escena().ancho * this.k;
     this.ty = h / 2 - y * this.k;
     this.aplicar();
   }
@@ -613,7 +672,7 @@ export class Lienzo {
     const k1 = Math.max(this.k, 0.8), a = { k: this.k, tx: this.tx, ty: this.ty };
     // En horizontal la ficha queda a la derecha. Centra el nodo en la parte visible del mapa.
     const apaisado = matchMedia('(orientation: landscape)').matches;
-    const limiteIzquierdo = this.estado.radial() ? 0 : ANCHO_EJE_TIEMPO;
+    const limiteIzquierdo = this.estado.radial() ? 0 : this.anchoEjeTiempo();
     const bordeFicha = w - Math.min(372, w / 2) - 12;
     const centroX = apaisado ? (limiteIzquierdo + bordeFicha) / 2 : (w + 380) / 2;
     const b = { k: k1, tx: centroX - p[0] * k1, ty: h / 2 - p[1] * k1 };

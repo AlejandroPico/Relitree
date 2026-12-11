@@ -121,7 +121,7 @@ export class EspacioAtlas {
     });
     const nodos: NodoAtlas[] = this.d.regiones.filter(r => porRegion.has(r.id)).map(region => {
       const [lon, lat] = MARCADORES[region.id];
-      return { punto: esfera(lon, lat, 1.014), color: region.color, nombre: region.nombre, radio: this.estado.capaAspectos() ? 9 : 6, region,
+      return { punto: esfera(lon, lat, 1.014), color: region.color, nombre: region.nombre, radio: this.estado.capaColor() ? 9 : 6, region,
         segmentos: this.estado.segmentosAspectos(porRegion.get(region.id)!) };
     });
     return { haces, caminos, nodos, porRegion };

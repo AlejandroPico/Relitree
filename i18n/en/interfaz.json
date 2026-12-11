@@ -222,5 +222,12 @@
   "aspecto_razon": "Reason and ethics",
   "aspecto_sinFamilia": "Other families",
   "aspecto_protestantismo": "Protestantism",
-  "aspecto_ortodoxaOriental": "Oriental Orthodoxy"
+  "aspecto_ortodoxaOriental": "Oriental Orthodoxy",
+  "separarTerritorios": "Group by territory",
+  "ejeCronologico": "Time axis",
+  "subdividirEpocas": "Subdivide the timeline by period",
+  "capaLineasVida": "Lifelines",
+  "separarTipos": "Group by tradition type",
+  "retirarTerritoriosOcultos": "Remove hidden territories from the chart",
+  "retirarCategoriasVacias": "Remove empty categories from the axis"
 }

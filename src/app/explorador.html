@@ -2,21 +2,21 @@
   <div class="vis-controles">
       @if ((vista() === 'cronologia' || vista() === 'corte') && !estado.agruparAspectos()) {
         <label>{{ i18n.t('agrupar') }}
-          <select [value]="agrupacion()" (change)="agrupacion.set($any($event.target).value); zona.set(''); celda.set(null)">
-            <option value="territorios">{{ i18n.t('territorios') }}</option>
+          <select [value]="agrupacionEfectiva()" (change)="agrupacion.set($any($event.target).value); zona.set(''); celda.set(null)">
+            <option value="territorios" [disabled]="!estado.capaTerritorios()">{{ i18n.t('territorios') }}</option>
             <option value="familias">{{ i18n.t('porFamilia') }}</option>
           </select>
         </label>
       }
       @if (vista() === 'matriz' && !estado.agruparAspectos()) {
         <label>{{ i18n.t('agrupar') }}
-          <select [value]="agrupacionMatriz()" (change)="agrupacionMatriz.set($any($event.target).value); celda.set(null)">
-            <option value="territorios">{{ i18n.t('territorios') }}</option>
+          <select [value]="agrupacionMatrizEfectiva()" (change)="agrupacionMatriz.set($any($event.target).value); celda.set(null)">
+            <option value="territorios" [disabled]="!estado.capaTerritorios()">{{ i18n.t('territorios') }}</option>
             <option value="familias">{{ i18n.t('porFamilia') }}</option>
             <option value="tradiciones">{{ i18n.t('religiones') }}</option>
           </select>
         </label>
-        @if (agrupacionMatriz() === 'tradiciones') {
+        @if (agrupacionMatrizEfectiva() === 'tradiciones') {
           <label>{{ i18n.t('territorioOrigen') }}
             <select [value]="origenMatriz()" (change)="origenMatriz.set($any($event.target).value); celda.set(null)">
               @for (r of d.regiones; track r.id) { <option [value]="r.id" [selected]="r.id === origenMatriz()">{{ r.nombre }}</option> }
@@ -108,7 +108,7 @@
           </select>
         </label>
       }
-      @if (vista() === 'paralelas' && !estado.agruparAspectos()) {
+      @if (vista() === 'paralelas' && !estado.agruparAspectos() && estado.capaTerritorios()) {
         @for (id of territoriosParalelos(); track $index; let i = $index) {
           <label>{{ i18n.t('territorio') }} {{ i + 1 }}
             <select [value]="id" (change)="cambiarParalela(i, $any($event.target).value)">
@@ -153,8 +153,8 @@
         <p class="vis-nota">{{ i18n.t('sinEntradas') }}</p>
       } @else {
         @let c = camaraTemporal();
-        <rel-regla-temporal [marcas]="marcas()" [ancho]="c.ancho"/>
-        <div class="vis-lienzo vis-eje-fijo" relDesplazamiento [temporal]="true" [zoomMinimo]="100" tabindex="0" [attr.aria-label]="i18n.t(vista())"
+        @if (estado.capaEjeTiempo()) { <rel-regla-temporal [marcas]="marcas()" [ancho]="c.ancho"/> }
+        <div class="vis-lienzo vis-eje-fijo" [class.sin-eje-temporal]="!estado.capaEjeTiempo()" relDesplazamiento [temporal]="true" [zoomMinimo]="100" tabindex="0" [attr.aria-label]="i18n.t(vista())"
              [plano]="{ancho: anchoCronologico, alto: grafico.alto}" [escena]="vista()"
              [zoom]="escalaHorizontal()" (zoomCambio)="escalaHorizontal.set($event)" (camaraCambio)="camaraTemporal.set($event)">
           <svg class="vis-grafico vis-proyeccion-temporal" role="group" [attr.aria-label]="i18n.t(vista())">
@@ -277,7 +277,7 @@
               <button class="ico" [attr.aria-label]="i18n.t('cerrar')" (click)="regionMapa.set('')"><svg viewBox="0 0 24 24" aria-hidden="true"><path [attr.d]="ui['cerrar']"/></svg></button>
             </header>
             @for (r of p.elementos; track r.id) {
-              <button class="vis-entrada" (click)="elegir(r)"><span>@if (estado.capaAspectos()) { <i [style.background]="color(r)"></i> }{{ r.nombre }}</span><small>{{ i18n.periodo(r.inicio, r.fin) }}</small></button>
+              <button class="vis-entrada" (click)="elegir(r)"><span>@if (estado.capaColor()) { <i [style.background]="color(r)"></i> }{{ r.nombre }}</span><small>{{ i18n.periodo(r.inicio, r.fin) }}</small></button>
             } @empty {
               <p class="vis-nota">{{ i18n.t('sinEntradas') }}</p>
             }
@@ -290,7 +290,7 @@
             <details class="vis-bloque">
               <summary [style.color]="g.color">{{ g.nombre }} <small>{{ g.elementos.length }}</small></summary>
               @for (r of g.elementos; track r.id) {
-                <button class="vis-entrada" (click)="elegir(r)"><span>@if (estado.capaAspectos()) { <i [style.background]="color(r)"></i> }{{ r.nombre }}</span><small>{{ i18n.periodo(r.inicio, r.fin) }}</small></button>
+                <button class="vis-entrada" (click)="elegir(r)"><span>@if (estado.capaColor()) { <i [style.background]="color(r)"></i> }{{ r.nombre }}</span><small>{{ i18n.periodo(r.inicio, r.fin) }}</small></button>
               }
             </details>
           } @empty { <p class="vis-nota">{{ i18n.t('sinEntradas') }}</p> }
@@ -299,9 +299,9 @@
       @case ('arcos') {
         @if (arcos(); as g) {
           @let c = camaraTemporal();
-          <rel-regla-temporal [marcas]="marcas()" [ancho]="c.ancho"/>
+          @if (estado.capaEjeTiempo()) { <rel-regla-temporal [marcas]="marcas()" [ancho]="c.ancho"/> }
           @let resalte = resalteArcos();
-          <div class="vis-lienzo vis-eje-fijo" relDesplazamiento [temporal]="true" [zoomMinimo]="100" [zoomMaximo]="3200" [margenX]="24"
+          <div class="vis-lienzo vis-eje-fijo" [class.sin-eje-temporal]="!estado.capaEjeTiempo()" relDesplazamiento [temporal]="true" [zoomMinimo]="100" [zoomMaximo]="3200" [margenX]="24"
                [plano]="{ancho: 1100, alto: g.alto}"
                [escena]="zonaArcos()" (camaraCambio)="camaraTemporal.set($event)" tabindex="0" [attr.aria-label]="i18n.t('arcos')">
             <svg class="vis-grafico vis-proyeccion-temporal" role="group" [attr.aria-label]="i18n.t('arcos')" (click)="estado.elegir(null)">
@@ -423,7 +423,7 @@
                 <button class="ico" [attr.aria-label]="i18n.t('cerrar')" (click)="intervaloElegido.set(null)"><svg viewBox="0 0 24 24" aria-hidden="true"><path [attr.d]="ui['cerrar']"/></svg></button>
               </header>
               @for (r of t.elementos; track r.id) {
-                <button class="vis-entrada" (click)="elegir(r)"><span>@if (estado.capaAspectos()) { <i [style.background]="color(r)"></i> }{{ r.nombre }}</span><small>{{ i18n.anio(r.inicio) }}</small></button>
+                <button class="vis-entrada" (click)="elegir(r)"><span>@if (estado.capaColor()) { <i [style.background]="color(r)"></i> }{{ r.nombre }}</span><small>{{ i18n.anio(r.inicio) }}</small></button>
               } @empty { <p class="vis-nota">{{ i18n.t('sinEntradas') }}</p> }
             </section>
           }

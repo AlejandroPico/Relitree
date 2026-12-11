@@ -4,6 +4,8 @@ El registro de entregas recoge el trabajo incorporado. Las fases pendientes deta
 
 ## Registro de entregas
 
+- [x] Relitree 1.8.41. Capas combinables con franjas anidadas, eje cronológico con épocas opcionales, control de líneas de vida y retirada de franjas filtradas.
+
 - [x] Relitree 1.8.40. Los selectores de «Aspectos en común» recuperan sus valores visibles al cambiar de vista o reabrir el panel.
 
 - [x] Relitree 1.8.39. Capa «Aspectos en común» en el atlas, con tres criterios, filtros por familia o rama, agrupación en ocho vistas y leyenda interactiva.

@@ -1,5 +1,5 @@
-import { ascendencia, origenes, POR_FECHA } from './analisis';
-import type { Region, Relacion, Religion, Trazado } from './datos';
+import { ascendencia, origenes } from './analisis';
+import type { Relacion, Religion } from './datos';
 
 export const CRITERIOS_ASPECTOS = ['divinidad', 'autoridad', 'practicas'] as const;
 export type CriterioAspecto = typeof CRITERIOS_ASPECTOS[number];
@@ -165,42 +165,4 @@ export function aspectoDe(perfil: PerfilAspectos, criterio: CriterioAspecto,
     grupo: { id, nombre: t('aspecto_' + id), color: PALETA[id], orden: GRUPOS_ASPECTOS[criterio].indexOf(id) },
     subgrupo: { id: perfil.rama ?? perfil.familia ?? '', nombre },
   };
-}
-
-/** Reparte los carriles por aspecto y subfamilia conservando las coordenadas temporales. */
-export function trazarPorAspectos(plano: Trazado, aspectos: ReadonlyMap<string, ClasificacionAspecto>,
-                                 completas: boolean): Trazado {
-  const grupos = new Map<string, { grupo: GrupoAspecto; subgrupos: Map<string, Religion[]> }>();
-  const bandaPorId = new Map<string, string>();
-  for (const r of plano.religiones) {
-    const { grupo, subgrupo } = aspectos.get(r.id)!;
-    const banda = grupos.get(grupo.id) ?? { grupo, subgrupos: new Map<string, Religion[]>() };
-    grupos.set(grupo.id, banda);
-    const lista = banda.subgrupos.get(subgrupo.id) ?? [];
-    banda.subgrupos.set(subgrupo.id, lista);
-    lista.push(r);
-    bandaPorId.set(r.id, grupo.id);
-  }
-
-  let x = 0;
-  const porId = new Map<string, Religion>();
-  const regiones: Region[] = [];
-  for (const { grupo, subgrupos } of [...grupos.values()].sort((a, b) => a.grupo.orden - b.grupo.orden)) {
-    const desde = x;
-    x += 70;
-    const familias = [...subgrupos.entries()].sort(([a], [b]) => Number(!a) - Number(!b) || a.localeCompare(b));
-    for (const [, lista] of familias) {
-      // Se asigna un carril libre en el modo compacto solo si los intervalos no se pisan.
-      const ocupados: number[] = [];
-      for (const r of lista.sort((a, b) => a.yFin - b.yFin || POR_FECHA(a, b) || a.id.localeCompare(b.id))) {
-        const libre = completas ? -1 : ocupados.findIndex(fin => fin < r.yFin - 18);
-        const carril = libre < 0 ? ocupados.length : libre;
-        ocupados[carril] = r.y + r.r + r.lineas.length * 15 + 45;
-        porId.set(r.id, { ...r, x: x + carril * 143 });
-      }
-      x += ocupados.length * 143 + 32;
-    }
-    regiones.push({ ...grupo, x: desde, ancho: x - desde });
-  }
-  return { ancho: x, regiones, religiones: plano.religiones.map(r => porId.get(r.id)!), porId, bandaPorId };
 }

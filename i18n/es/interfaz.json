@@ -225,5 +225,12 @@
   "aspecto_razon": "Razón y ética",
   "aspecto_sinFamilia": "Otras familias",
   "aspecto_protestantismo": "Protestantismo",
-  "aspecto_ortodoxaOriental": "Ortodoxia oriental"
+  "aspecto_ortodoxaOriental": "Ortodoxia oriental",
+  "separarTerritorios": "Separar por territorios",
+  "ejeCronologico": "Eje cronológico",
+  "subdividirEpocas": "Subdividir la cronología por épocas",
+  "capaLineasVida": "Líneas de vida",
+  "separarTipos": "Agrupar por tipo de tradición",
+  "retirarTerritoriosOcultos": "Retirar del gráfico los territorios ocultos",
+  "retirarCategoriasVacias": "Retirar del eje las categorías vacías"
 }

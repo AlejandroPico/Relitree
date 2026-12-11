@@ -80,7 +80,7 @@
               } @else {
                 <rect [attr.x]="b.x" [attr.y]="b.y" width="12" [attr.height]="b.alto" [attr.fill]="b.color"/>
               }
-              <text class="atlas-nombre" [attr.x]="b.x + 17" [attr.y]="b.y + b.alto / 2 + 4">{{ b.nombre }}</text>
+              <text class="atlas-nombre" [attr.x]="b.x + 17" [attr.y]="b.y + b.alto / 2 + 4">{{ estado.agruparAspectos() && b.nombre.length > 31 ? b.nombre.slice(0, 30) + '…' : b.nombre }}</text>
             </g>
           }
         </svg>

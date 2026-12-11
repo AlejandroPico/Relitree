@@ -4,7 +4,11 @@ import { Datos, Relacion, Religion } from './datos';
 import { VISTAS_CON_AGRUPACION_ASPECTOS, VISTAS_CON_GROSOR_FIELES, VISTAS_CON_INFLUENCIAS, Visualizacion } from './vistas';
 import { trazarGenealogia } from './trazado-genealogico';
 import { I18n } from './i18n';
-import { aspectoDe, clasificarAspectos, CRITERIOS_ASPECTOS, trazarPorAspectos, type CriterioAspecto } from './aspectos';
+import { aspectoDe, clasificarAspectos, CRITERIOS_ASPECTOS, type CriterioAspecto, type GrupoAspecto } from './aspectos';
+import { PALETA_TIPOS, retirarTerritorios, trazarPorCapas, type ClasificacionCapas } from './capas-atlas';
+import { EPOCAS_ATLAS } from './atlas-analisis';
+
+interface FiltroAspecto { grupo: string; subgrupo: string | null; }
 
 interface EnlaceEnciclopedia {
   id: string;
@@ -64,7 +68,8 @@ export class Estado {
   readonly radial = computed(() => this.visualizacion() === 'radial');
   readonly esCono = computed(() => this.visualizacion() === 'cono');
   readonly esLienzo = computed(() => this.porTerritorios() || this.radial() || this.esCono());
-  readonly admiteArbolSinTerritorios = computed(() => this.porTerritorios() || this.esCono());
+  readonly admiteEjeTiempo = computed(() => this.esLienzo() ||
+    ['cronologia', 'linajes', 'arcos'].includes(this.visualizacion()));
   readonly admiteFuentesCono = computed(() => this.esCono() &&
     this.datos.relaciones.some(r => !r.principal && r.clase !== 'influencia'));
   readonly admiteInfluencias = computed(() => VISTAS_CON_INFLUENCIAS.has(this.visualizacion()));
@@ -74,36 +79,46 @@ export class Estado {
   readonly regionesOff = signal<Set<string>>(new Set());
   readonly tiposOff = signal<Set<string>>(new Set());
   readonly impMin = signal(1);
-  readonly capaAspectos = signal(false);
-  readonly criterioAspectos = signal<CriterioAspecto>('divinidad');
-  readonly capaAgruparAspectos = signal(true);
-  readonly grupoAspectos = signal<string | null>(null);
-  readonly subgrupoAspectos = signal<string | null>(null);
-  readonly admiteAgruparAspectos = computed(() => VISTAS_CON_AGRUPACION_ASPECTOS.has(this.visualizacion()));
-  readonly agruparAspectos = computed(() => this.capaAspectos() && this.capaAgruparAspectos() && this.admiteAgruparAspectos());
+  readonly capaTerritorios = signal(true);
+  readonly capaTipos = signal(false);
+  readonly capaEjeTiempo = signal(true);
+  readonly capaEpocas = signal(false);
+  readonly capaLineasVida = signal(true);
+  readonly retirarTerritoriosOcultos = signal(false);
+  readonly retirarCategoriasVacias = signal(false);
+  private readonly criteriosMarcados = signal<ReadonlySet<CriterioAspecto>>(new Set());
+  readonly filtrosAspectos = signal<ReadonlyMap<CriterioAspecto, FiltroAspecto>>(new Map());
+  readonly criteriosActivos = computed(() => CRITERIOS_ASPECTOS.filter(c => this.criteriosMarcados().has(c)));
+  readonly capaAspectos = computed(() => !!this.criteriosActivos().length);
+  readonly capaColor = computed(() => this.capaAspectos() || this.capaTipos());
+  readonly agruparAspectos = computed(() => this.capaColor() && VISTAS_CON_AGRUPACION_ASPECTOS.has(this.visualizacion()));
   private readonly perfiles = computed(() => clasificarAspectos(
     this.datos.listo() ? this.datos.porId : new Map<string, Religion>(), this.datos.relaciones));
-  readonly aspectos = computed(() => {
-    const criterio = this.criterioAspectos();
-    return new Map([...this.perfiles()].map(([id, perfil]) =>
-      [id, aspectoDe(perfil, criterio, this.datos.porId, clave => this.i18n.t(clave))]));
+  private readonly porCriterio = computed(() => {
+    const perfiles = this.perfiles();
+    return new Map(CRITERIOS_ASPECTOS.map(criterio => [criterio, new Map([...perfiles].map(([id, perfil]) =>
+      [id, aspectoDe(perfil, criterio, this.datos.porId, clave => this.i18n.t(clave))]))]));
   });
 
-  readonly gruposAspectos = computed(() => {
-    const grupos = new Map<string, { id: string; nombre: string; color: string; orden: number; total: number }>();
-    for (const { grupo } of this.aspectos().values()) {
+  private readonly opcionesAspectos = computed(() => new Map([...this.porCriterio()].map(([criterio, filas]) => {
+    const grupos = new Map<string, GrupoAspecto & { total: number }>();
+    for (const { grupo } of filas.values()) {
       const contado = grupos.get(grupo.id) ?? { ...grupo, total: 0 };
       contado.total++;
       grupos.set(grupo.id, contado);
     }
-    return [...grupos.values()].sort((a, b) => a.orden - b.orden);
-  });
+    return [criterio, [...grupos.values()].sort((a, b) => a.orden - b.orden)];
+  })));
 
-  readonly subgruposAspectos = computed(() => {
-    const id = this.grupoAspectos();
-    if (id === null) return [];
+  gruposDe(criterio: CriterioAspecto) { return this.opcionesAspectos().get(criterio) ?? []; }
+  activo(criterio: CriterioAspecto) { return this.criteriosMarcados().has(criterio); }
+  filtroDe(criterio: CriterioAspecto) { return this.filtrosAspectos().get(criterio); }
+
+  subgruposDe(criterio: CriterioAspecto) {
+    const id = this.filtroDe(criterio)?.grupo;
+    if (!id) return [];
     const subgrupos = new Map<string, { id: string; nombre: string; total: number }>();
-    for (const { grupo, subgrupo } of this.aspectos().values()) {
+    for (const { grupo, subgrupo } of this.porCriterio().get(criterio)!.values()) {
       if (grupo.id !== id) continue;
       const contado = subgrupos.get(subgrupo.id) ?? { ...subgrupo, total: 0 };
       contado.total++;
@@ -111,47 +126,85 @@ export class Estado {
     }
     return [...subgrupos.values()].sort((a, b) => Number(!a.id) - Number(!b.id) ||
       a.nombre.localeCompare(b.nombre, this.i18n.idioma));
-  });
-
-  cambiarCriterioAspectos(criterio: CriterioAspecto): void {
-    this.criterioAspectos.set(criterio);
-    this.filtrarAspecto(null);
   }
 
-  filtrarAspecto(grupo: string | null): void {
-    this.grupoAspectos.set(grupo);
-    this.subgrupoAspectos.set(null);
+  marcarAspecto(criterio: CriterioAspecto, activo: boolean): void {
+    const elegidos = new Set(this.criteriosMarcados());
+    if (activo) elegidos.add(criterio);
+    else elegidos.delete(criterio);
+    this.criteriosMarcados.set(elegidos);
+  }
+
+  filtrarAspecto(criterio: CriterioAspecto, grupo: string | null, subgrupo: string | null = null): void {
+    const filtros = new Map(this.filtrosAspectos());
+    if (grupo === null) filtros.delete(criterio);
+    else filtros.set(criterio, { grupo, subgrupo });
+    this.filtrosAspectos.set(filtros);
     this.elegir(null);
   }
 
+  filtrarRama(criterio: CriterioAspecto, rama: string | null): void {
+    const grupo = this.filtroDe(criterio)?.grupo;
+    if (grupo) this.filtrarAspecto(criterio, grupo, rama);
+  }
+
+  readonly gruposTipos = computed(() => {
+    this.datos.listo();
+    return new Map([...this.datos.tipos].map(([id, nombre], orden) =>
+      [id, { id, nombre, orden, color: PALETA_TIPOS[orden] ?? '#858999' }]));
+  });
+
+  readonly clasificacionCapas = computed(() => {
+    const territorios = this.capaTerritorios();
+    const tipos = this.capaTipos() ? this.gruposTipos() : null;
+    const criterios = this.criteriosActivos().map(c => this.porCriterio().get(c)!);
+    return new Map([...this.perfiles()].map(([id, perfil]): [string, ClasificacionCapas] => {
+      const r = this.datos.porId.get(id)!;
+      const region = this.datos.region.get(r.region)!;
+      const grupos = criterios.map(c => c.get(id)!.grupo);
+      const tipo = tipos?.get(r.tipo);
+      if (tipo) grupos.push(tipo);
+      return [id, {
+        niveles: territorios ? [region, ...grupos] : grupos,
+        color: grupos[0]?.color ?? region.color,
+        familia: criterios.length ? perfil.rama ?? perfil.familia ?? '' : '',
+      }];
+    }));
+  });
+
+  readonly gruposPorTradicion = computed(() => new Map([...this.clasificacionCapas()].map(([id, { niveles, color }]) =>
+    [id, { id: niveles.map(g => g.id).join('|'), nombre: niveles.map(g => g.nombre).join(' · '), color }])));
+
   color(r: Religion): string {
-    return (this.capaAspectos() ? this.aspectos().get(r.id)?.grupo.color : undefined) ??
+    return (this.capaColor() ? this.clasificacionCapas().get(r.id)?.color : undefined) ??
       this.datos.region.get(r.region)!.color;
   }
 
-  /** Proporciones en marcadores y conjuntos que conservan sus posiciones. */
+  /** Las proporciones de los marcadores usan el primer criterio activo del panel. */
   segmentosAspectos(religiones: Religion[]): { id: string; color: string; desde: number; hasta: number }[] {
-    if (!this.capaAspectos() || !religiones.length) return [];
-    const aspectos = this.aspectos();
-    const totales = new Map<string, number>();
+    if (!this.capaColor() || !religiones.length) return [];
+    const criterio = this.criteriosActivos()[0];
+    const aspectos = criterio ? this.porCriterio().get(criterio) : null;
+    const grupos = new Map<string, { grupo: GrupoAspecto; total: number }>();
     for (const r of religiones) {
-      const id = aspectos.get(r.id)!.grupo.id;
-      totales.set(id, (totales.get(id) ?? 0) + 1);
+      const grupo = aspectos?.get(r.id)?.grupo ?? this.gruposTipos().get(r.tipo)!;
+      const item = grupos.get(grupo.id) ?? { grupo, total: 0 };
+      item.total++;
+      grupos.set(grupo.id, item);
     }
     let acumulado = 0;
-    return this.gruposAspectos().flatMap(({ id, color }) => {
-      const n = totales.get(id);
-      if (!n) return [];
+    return [...grupos.values()].sort((a, b) => a.grupo.orden - b.grupo.orden).map(({ grupo, total }) => {
       const desde = acumulado / religiones.length;
-      acumulado += n;
-      return [{ id, color, desde, hasta: acumulado / religiones.length }];
+      acumulado += total;
+      return { id: grupo.id, color: grupo.color, desde, hasta: acumulado / religiones.length };
     });
   }
 
   clasificacionCompleta(r: Religion) {
-    const perfil = this.perfiles().get(r.id);
-    return perfil ? CRITERIOS_ASPECTOS.map(criterio =>
-      ({ criterio, ...aspectoDe(perfil, criterio, this.datos.porId, clave => this.i18n.t(clave)) })) : [];
+    return CRITERIOS_ASPECTOS.flatMap(criterio => {
+      const aspecto = this.porCriterio().get(criterio)?.get(r.id);
+      return aspecto ? [{ criterio, ...aspecto }] : [];
+    });
   }
 
   readonly capaInfluencias = signal(true);
@@ -166,31 +219,45 @@ export class Estado {
   readonly capaRejilla = signal(true);
   readonly capaPuentes = signal(true);
   readonly capaFuentesCono = signal(true);
-  private readonly capaSinTerritorios = signal(false);
-  private readonly capaConoSinTerritorios = signal(false);
-  readonly arbolSinTerritorios = computed(() =>
-    !this.agruparAspectos() && (this.esCono() ? this.capaConoSinTerritorios() : this.porTerritorios() && this.capaSinTerritorios()));
+  readonly arbolSinTerritorios = computed(() => this.esLienzo() && !this.capaTerritorios() && !this.capaColor());
   private readonly pasoVertical = computed(() => 48 / this.vista().k);
   readonly marcasTiempo = computed(() => this.datos.marcasUniformes(this.pasoVertical()));
+  readonly epocasTiempo = computed(() => {
+    if (!this.capaEpocas() || !this.datos.listo()) return [];
+    const minimo = this.datos.marcas.at(-1)!;
+    const hoy = this.datos.marcas[0];
+    return EPOCAS_ATLAS.map((e, i) => ({
+      id: e.id, nombre: this.i18n.t(e.id), desde: this.datos.yDe(Math.max(minimo, e.desde)),
+      hasta: this.datos.yDe(EPOCAS_ATLAS[i + 1]?.desde ?? hoy),
+    }));
+  });
   readonly vidasCompletas = signal(false);
   readonly trazado = computed(() => {
-    const completas = this.vidasCompletas(), plano = this.datos.trazado(completas);
-    if (this.esLienzo() && this.agruparAspectos()) return trazarPorAspectos(plano, this.aspectos(), completas);
+    const completas = this.vidasCompletas(), original = this.datos.trazado(completas);
+    if (!this.esLienzo()) return original;
+    const compactarTerritorios = this.retirarTerritoriosOcultos() && this.regionesOff().size;
+    const plano = compactarTerritorios ? retirarTerritorios(original, this.regionesOff()) : original;
+    const ocultos = this.retirarCategoriasVacias() ? this.ocultos() : null;
+    if (this.agruparAspectos() || (ocultos && this.capaTerritorios()))
+      return trazarPorCapas(plano, this.clasificacionCapas(), completas, this.capaTerritorios(), ocultos);
     return this.arbolSinTerritorios() ? trazarGenealogia(plano, this.datos.relaciones, completas) : plano;
   });
 
   readonly ocultos = computed(() => {
     const reg = this.regionesOff(), tip = this.tiposOff(), imp = this.impMin();
     const ext = !this.admiteExtintas() || this.capaExtintas();
-    const grupo = this.capaAspectos() ? this.grupoAspectos() : null;
-    const subgrupo = grupo !== null ? this.subgrupoAspectos() : null;
-    const aspectos = grupo !== null ? this.aspectos() : null;
+    const filtros = this.criteriosActivos().flatMap(c => {
+      const filtro = this.filtroDe(c);
+      return filtro ? [{ filtro, aspectos: this.porCriterio().get(c)! }] : [];
+    });
     const s = new Set<string>();
     for (const r of this.datos.religiones) {
-      const aspecto = aspectos?.get(r.id);
-      if (reg.has(r.region) || tip.has(r.tipo) || r.importancia < imp || (!ext && r.fin !== null) ||
-          (grupo !== null && aspecto?.grupo.id !== grupo) ||
-          (subgrupo !== null && aspecto?.subgrupo.id !== subgrupo)) s.add(r.id);
+      const ocultaPorAspecto = filtros.some(({ filtro, aspectos }) => {
+        const a = aspectos.get(r.id);
+        return a?.grupo.id !== filtro.grupo || (filtro.subgrupo !== null && a.subgrupo.id !== filtro.subgrupo);
+      });
+      if (reg.has(r.region) || tip.has(r.tipo) || r.importancia < imp ||
+          (!ext && r.fin !== null) || ocultaPorAspecto) s.add(r.id);
     }
     return s;
   });
@@ -280,9 +347,6 @@ export class Estado {
     if (id && volar) this.irA.set({ id, n: Date.now() });
   }
   elegirRelacion(r: Relacion): void { this.seleccion.set(null); this.relacion.set(r); }
-  mostrarArbolSinTerritorios(activo: boolean): void {
-    (this.esCono() ? this.capaConoSinTerritorios : this.capaSinTerritorios).set(activo);
-  }
   mostrarFuentesCono(activas: boolean): void {
     this.capaFuentesCono.set(activas);
     const relacion = this.relacion();

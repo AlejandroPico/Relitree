@@ -29,12 +29,12 @@
     </aside>
   }
   <ng-template #contenidoLeyenda>
-      @if (estado.capaAspectos()) {
-        <h4>{{ i18n.t('aspectos') }} · {{ i18n.t('aspectos_' + estado.criterioAspectos()) }}</h4>
+      @for (criterio of estado.criteriosActivos(); track criterio) {
+        <h4>{{ i18n.t('aspectos_' + criterio) }}</h4>
         <div class="fichas">
-          @for (g of estado.gruposAspectos(); track g.id) {
-            <button type="button" class="aspecto-en-leyenda" [attr.aria-pressed]="estado.grupoAspectos() === g.id"
-              (click)="estado.filtrarAspecto(estado.grupoAspectos() === g.id ? null : g.id)">
+          @for (g of estado.gruposDe(criterio); track g.id) {
+            <button type="button" class="aspecto-en-leyenda" [attr.aria-pressed]="estado.filtroDe(criterio)?.grupo === g.id"
+              (click)="estado.filtrarAspecto(criterio, estado.filtroDe(criterio)?.grupo === g.id ? null : g.id)">
               <i [style.background]="g.color"></i>{{ g.nombre }}
             </button>
           }
@@ -66,7 +66,8 @@
         <h4>{{ i18n.t('tipos') }}</h4>
         <div class="fichas">
           @for (t of datos.tipos; track t[0]) {
-            <span><svg viewBox="-10 -10 20 20"><path [attr.d]="glifos[t[0]].d" [class.relleno]="glifos[t[0]].relleno"/></svg>{{ t[1] }}</span>
+            <span>@if (estado.capaTipos()) { <i [style.background]="estado.gruposTipos().get(t[0])?.color"></i> }
+              <svg viewBox="-10 -10 20 20"><path [attr.d]="glifos[t[0]].d" [class.relleno]="glifos[t[0]].relleno"/></svg>{{ t[1] }}</span>
           }
         </div>
   </ng-template>
@@ -106,42 +107,52 @@
     @case ('filtros') {
       <div class="flotante filtros">
         <h4>{{ i18n.t('capas') }}</h4>
-        <label><input type="checkbox" [checked]="estado.capaAspectos()"
-          (change)="estado.capaAspectos.set($any($event.target).checked)"/>{{ i18n.t('aspectos') }}</label>
-        @if (estado.capaAspectos()) {
-          <div class="controles-aspectos">
-            <label>{{ i18n.t('aspectosCriterio') }}
-              <select [value]="estado.criterioAspectos()" (change)="estado.cambiarCriterioAspectos($any($event.target).value)">
-                @for (criterio of criteriosAspectos; track criterio) {
-                  <option [value]="criterio" [selected]="criterio === estado.criterioAspectos()">{{ i18n.t('aspectos_' + criterio) }}</option>
+        <label><input type="checkbox" [checked]="estado.capaTerritorios()"
+          (change)="estado.capaTerritorios.set($any($event.target).checked)"/>{{ i18n.t('separarTerritorios') }}</label>
+        @if (estado.admiteEjeTiempo()) {
+          <label><input type="checkbox" [checked]="estado.capaEjeTiempo()"
+            (change)="estado.capaEjeTiempo.set($any($event.target).checked)"/>{{ i18n.t('ejeCronologico') }}</label>
+        }
+        @if (estado.esLienzo()) {
+          <label><input type="checkbox" [checked]="estado.capaEpocas()"
+            (change)="estado.capaEpocas.set($any($event.target).checked)"/>{{ i18n.t('subdividirEpocas') }}</label>
+          <label><input type="checkbox" [checked]="estado.capaLineasVida()"
+            (change)="estado.capaLineasVida.set($any($event.target).checked)"/>{{ i18n.t('capaLineasVida') }}</label>
+        }
+        <label><input type="checkbox" [checked]="estado.capaTipos()"
+          (change)="estado.capaTipos.set($any($event.target).checked)"/>{{ i18n.t('separarTipos') }}</label>
+        <fieldset class="capas-aspectos">
+          <legend>{{ i18n.t('aspectos') }}</legend>
+          @for (criterio of criteriosAspectos; track criterio) {
+            <label><input type="checkbox" [checked]="estado.activo(criterio)"
+              (change)="estado.marcarAspecto(criterio, $any($event.target).checked)"/>{{ i18n.t('aspectos_' + criterio) }}</label>
+            @if (estado.activo(criterio)) {
+              @let filtro = estado.filtroDe(criterio);
+              <div class="controles-aspectos">
+                <label>{{ i18n.t('aspectosCategoria') }}
+                  <select [attr.aria-label]="i18n.t('aspectosCategoria') + ' · ' + i18n.t('aspectos_' + criterio)"
+                    (change)="estado.filtrarAspecto(criterio, $any($event.target).value === '*' ? null : $any($event.target).value)">
+                    <option value="*" [selected]="!filtro">{{ i18n.t('todo') }}</option>
+                    @for (g of estado.gruposDe(criterio); track g.id) {
+                      <option [value]="g.id" [selected]="g.id === filtro?.grupo">{{ g.nombre }} ({{ g.total }})</option>
+                    }
+                  </select>
+                </label>
+                @if (estado.subgruposDe(criterio).length > 1) {
+                  <label>{{ i18n.t('aspectosSubcategoria') }}
+                    <select [attr.aria-label]="i18n.t('aspectosSubcategoria') + ' · ' + i18n.t('aspectos_' + criterio)"
+                      (change)="estado.filtrarRama(criterio, $any($event.target).value === '*' ? null : $any($event.target).value)">
+                      <option value="*" [selected]="filtro?.subgrupo === null">{{ i18n.t('todo') }}</option>
+                      @for (s of estado.subgruposDe(criterio); track s.id) {
+                        <option [value]="s.id" [selected]="s.id === filtro?.subgrupo">{{ s.nombre }} ({{ s.total }})</option>
+                      }
+                    </select>
+                  </label>
                 }
-              </select>
-            </label>
-            @if (estado.admiteAgruparAspectos()) {
-              <label><input type="checkbox" [checked]="estado.capaAgruparAspectos()"
-                (change)="estado.capaAgruparAspectos.set($any($event.target).checked)"/>{{ i18n.t('aspectosReagrupar') }}</label>
+              </div>
             }
-            <label>{{ i18n.t('aspectosCategoria') }}
-              <select [value]="estado.grupoAspectos() ?? '*'" (change)="estado.filtrarAspecto($any($event.target).value === '*' ? null : $any($event.target).value)">
-                <option value="*" [selected]="estado.grupoAspectos() === null">{{ i18n.t('todo') }}</option>
-                @for (g of estado.gruposAspectos(); track g.id) { <option [value]="g.id" [selected]="g.id === estado.grupoAspectos()">{{ g.nombre }} ({{ g.total }})</option> }
-              </select>
-            </label>
-            @if (estado.subgruposAspectos().length > 1) {
-              <label>{{ i18n.t('aspectosSubcategoria') }}
-                <select [value]="estado.subgrupoAspectos() ?? '*'"
-                  (change)="estado.subgrupoAspectos.set($any($event.target).value === '*' ? null : $any($event.target).value); estado.elegir(null)">
-                  <option value="*" [selected]="estado.subgrupoAspectos() === null">{{ i18n.t('todo') }}</option>
-                  @for (s of estado.subgruposAspectos(); track s.id) { <option [value]="s.id" [selected]="s.id === estado.subgrupoAspectos()">{{ s.nombre }} ({{ s.total }})</option> }
-                </select>
-              </label>
-            }
-            <p class="nota-aspectos">{{ i18n.t('aspectosNota') }}</p>
-          </div>
-        }
-        @if (estado.admiteArbolSinTerritorios() && !estado.agruparAspectos()) {
-          <label><input type="checkbox" [checked]="estado.arbolSinTerritorios()" (change)="estado.mostrarArbolSinTerritorios($any($event.target).checked)"/>{{ i18n.t('arbolSinTerritorios') }}</label>
-        }
+          }
+        </fieldset>
         @if (estado.admiteGrosorFieles()) {
           <label><input type="checkbox" [checked]="estado.capaGrosorFieles()" (change)="estado.capaGrosorFieles.set($any($event.target).checked)"/>{{ i18n.t('grosorPorSeguidores') }}</label>
         }
@@ -164,12 +175,18 @@
         <label class="rango">{{ i18n.t('importancia') }}
           <input type="range" min="1" max="5" [value]="estado.impMin()" (input)="estado.impMin.set(+$any($event.target).value)"/><b>{{ estado.impMin() }}</b></label>
         <h4>{{ i18n.t('territorios') }} <a (click)="todos('regionesOff', idsRegiones(), true)">{{ i18n.t('todo') }}</a><a (click)="todos('regionesOff', idsRegiones(), false)">{{ i18n.t('nada') }}</a></h4>
+        <label><input type="checkbox" [checked]="estado.retirarTerritoriosOcultos()"
+          (change)="estado.retirarTerritoriosOcultos.set($any($event.target).checked)"/>{{ i18n.t('retirarTerritoriosOcultos') }}</label>
         <div class="fichas">
           @for (r of datos.regiones; track r.id) {
             <button [class.off]="estado.regionesOff().has(r.id)" (click)="estado.alternar(estado.regionesOff, r.id)"><i [style.background]="r.color"></i>{{ r.nombre }}</button>
           }
         </div>
         <h4>{{ i18n.t('tipos') }} <a (click)="todos('tiposOff', idsTipos(), true)">{{ i18n.t('todo') }}</a><a (click)="todos('tiposOff', idsTipos(), false)">{{ i18n.t('nada') }}</a></h4>
+        @if (estado.esLienzo()) {
+          <label><input type="checkbox" [checked]="estado.retirarCategoriasVacias()"
+            (change)="estado.retirarCategoriasVacias.set($any($event.target).checked)"/>{{ i18n.t('retirarCategoriasVacias') }}</label>
+        }
         <div class="fichas">
           @for (t of datos.tipos; track t[0]) {
             <button [class.off]="estado.tiposOff().has(t[0])" (click)="estado.alternar(estado.tiposOff, t[0])">
@@ -247,7 +264,7 @@
             @for (a of estado.clasificacionCompleta(r); track a.criterio) {
               <div><dt>{{ i18n.t('aspectos_' + a.criterio) }}</dt><dd><i [style.background]="a.grupo.color"></i>{{ a.grupo.nombre }}</dd></div>
             }
-            @if (estado.aspectos().get(r.id); as aspecto) {
+            @if (estado.clasificacionCompleta(r)[0]; as aspecto) {
               @if (aspecto.subgrupo.id) { <div><dt>{{ i18n.t('aspectosSubcategoria') }}</dt><dd>{{ aspecto.subgrupo.nombre }}</dd></div> }
             }
           </dl>

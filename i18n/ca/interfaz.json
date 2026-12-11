@@ -222,5 +222,12 @@
   "aspecto_razon": "Raó i ètica",
   "aspecto_sinFamilia": "Altres famílies",
   "aspecto_protestantismo": "Protestantisme",
-  "aspecto_ortodoxaOriental": "Ortodòxia oriental"
+  "aspecto_ortodoxaOriental": "Ortodòxia oriental",
+  "separarTerritorios": "Separa per territoris",
+  "ejeCronologico": "Eix cronològic",
+  "subdividirEpocas": "Subdivideix la cronologia per èpoques",
+  "capaLineasVida": "Línies de vida",
+  "separarTipos": "Agrupa per tipus de tradició",
+  "retirarTerritoriosOcultos": "Retira del gràfic els territoris ocults",
+  "retirarCategoriasVacias": "Retira de l’eix les categories buides"
 }

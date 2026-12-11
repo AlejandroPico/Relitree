@@ -107,9 +107,9 @@ export class ComparacionAtlas {
   readonly aluvial = computed(() => {
     const bloques = new Map<string, Bloque>();
     const porReligion = new Map<string, string>();
-    const porAspectos = this.estado.agruparAspectos() ? this.estado.aspectos() : null;
+    const porAspectos = this.estado.agruparAspectos() ? this.estado.gruposPorTradicion() : null;
     for (const r of this.visibles()) {
-      const aspecto = porAspectos?.get(r.id)?.grupo;
+      const aspecto = porAspectos?.get(r.id);
       const familia = aspecto?.id ?? this.familia.get(r.id)!;
       const epoca = epocaDe(r.inicio);
       const id = epoca + ':' + familia;
@@ -163,7 +163,7 @@ export class ComparacionAtlas {
       return { ...haz, camino, grosor, color: a.color, nombre: a.nombre + ' → ' + b.nombre };
     });
     const todos = [...bloques.values()];
-    if (!porAspectos && this.estado.capaAspectos()) {
+    if (!porAspectos && this.estado.capaColor()) {
       for (const b of todos) b.segmentos = this.estado.segmentosAspectos(b.elementos);
     }
     return { bloques: todos, bandas, plano: { ancho: 1570, alto } };

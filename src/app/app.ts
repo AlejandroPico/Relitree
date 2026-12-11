@@ -39,7 +39,7 @@ export class App {
   panel = signal<Panel>(null);
   readonly menuContextual = signal<{ x: number; y: number } | null>(null);
   readonly leyendaFijada = signal(false);
-  readonly leyendaConEje = computed(() => this.estado.porTerritorios());
+  readonly leyendaConEje = computed(() => this.estado.porTerritorios() && this.estado.capaEjeTiempo());
   private readonly contextual = viewChild<ElementRef<HTMLElement>>('contextual');
   private readonly cono = viewChild(Cono);
   private readonly espacioAtlas = viewChild(EspacioAtlas);

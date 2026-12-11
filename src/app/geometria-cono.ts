@@ -17,6 +17,7 @@ export interface TrazoCono {
 }
 export interface EscenaCono {
   sectores: SectorCono[];
+  subsectores: SectorCono[][];
   nodos: Map<string, NodoCono>;
   trazos: TrazoCono[];
   superficie: (angulo: number, y: number, relieve?: number) => Vector3;
@@ -58,6 +59,9 @@ export function dibujarCono(plano: Trazado, relaciones: Relacion[], limites: Lim
     desde: plano.bandaPorId ? VUELTA * region.x / plano.ancho : i * paso,
     hasta: plano.bandaPorId ? VUELTA * (region.x + region.ancho) / plano.ancho : (i + 1) * paso,
   }));
+  const subsectores = (plano.franjas ?? []).slice(1).map(fila => fila.map(region => ({
+    region, desde: VUELTA * region.x / plano.ancho, hasta: VUELTA * (region.x + region.ancho) / plano.ancho,
+  })));
   const porRegion = new Map(sectores.map(s => [s.region.id, s]));
   const nodos = new Map<string, NodoCono>();
   for (const r of plano.religiones) {
@@ -133,5 +137,5 @@ export function dibujarCono(plano: Trazado, relaciones: Relacion[], limites: Lim
     intervalo(r.y, corte, 'vida');
     intervalo(corte, r.yFin, 'extension');
   }
-  return { sectores, nodos, trazos, superficie };
+  return { sectores, subsectores, nodos, trazos, superficie };
 }

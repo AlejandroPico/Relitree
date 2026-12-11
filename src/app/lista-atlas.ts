@@ -24,7 +24,7 @@ import { I18n } from './i18n';
         <ul>
           @for (r of religiones(); track r.id) {
             <li><button type="button" (click)="estado.elegir(r)">
-              @if (estado.capaAspectos()) { <i [style.background]="estado.color(r)"></i> }{{ r.nombre }}<span>{{ i18n.anio(r.inicio) }}</span>
+              @if (estado.capaColor()) { <i [style.background]="estado.color(r)"></i> }{{ r.nombre }}<span>{{ i18n.anio(r.inicio) }}</span>
             </button></li>
           }
         </ul>

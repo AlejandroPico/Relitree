@@ -48,7 +48,7 @@ export class Cono {
   private readonly escena = computed(() => {
     const fuentes = this.estado.capaFuentesCono();
     const relaciones = fuentes ? this.datos.relaciones : this.datos.relaciones.filter(r => r.principal || r.clase === 'influencia');
-    const puentes = this.estado.capaPuentes() ? this.estado.ocultos() : null;
+    const puentes = this.estado.capaLineasVida() && this.estado.capaPuentes() ? this.estado.ocultos() : null;
     return dibujarCono(this.estado.trazado(), relaciones, this.limites, anio => this.datos.yDe(anio), puentes);
   });
   private readonly punteros = new Map<number, Punto>();
@@ -80,7 +80,8 @@ export class Cono {
     });
     effect(() => {
       this.escena();
-      this.estado.capaAspectos(); this.estado.criterioAspectos();
+      this.estado.clasificacionCapas(); this.estado.capaEjeTiempo();
+      this.estado.capaLineasVida(); this.estado.epocasTiempo();
       this.estado.capaRejilla();
       this.estado.capaInfluencias();
       this.estado.escalaGrosorFieles();
@@ -139,6 +140,7 @@ export class Cono {
     const trazos = this.proyectarTrazos(escena, proyectar);
     this.pintarSuperficie(ctx, escena, proyectar, tenue);
     this.pintarFechas(ctx, escena, proyectar, { fondo, tenue }, ancho, alto, escala);
+    this.pintarSubsectores(ctx, escena, proyectar);
     this.pintarTrazos(ctx, escena, trazos);
     this.pintarPuntos(ctx, escena, proyectar, { fondo, texto, acento }, ancho, alto);
     // Las etiquetas de sectores se calculan al final para que permanezcan legibles al girar.
@@ -194,7 +196,9 @@ export class Cono {
 
   private proyectarTrazos(escena: EscenaCono, proyectar: Proyectar): TrazoPantalla[] {
     const ocultos = this.estado.ocultos(), influencias = this.estado.capaInfluencias();
+    const vidas = this.estado.capaLineasVida();
     return escena.trazos.flatMap(trazo => {
+      if (!vidas && (trazo.clase === 'vida' || trazo.clase === 'extension')) return [];
       if (ocultos.has(trazo.id) || (trazo.relacion && ocultos.has(trazo.relacion.origen)) ||
           (trazo.clase === 'influencia' && !influencias)) return [];
       const puntos = trazo.puntos.map(proyectar);
@@ -336,6 +340,9 @@ export class Cono {
   private pintarFechas(ctx: CanvasRenderingContext2D, escena: EscenaCono, proyectar: Proyectar,
                        colores: { fondo: string; tenue: string }, ancho: number, alto: number, escala: number): void {
     const guiado = this.estado.capaRejilla();
+    const rotular = this.estado.capaEjeTiempo();
+    const epocas = this.estado.epocasTiempo();
+    if (!guiado && !rotular && !epocas.length) return;
     const rango = this.limites.pasado - this.limites.presente;
     const marcas = this.datos.marcasUniformes(rango * 20 / escala);
     // El lado izquierdo de la proyección queda fijo al girar el cono.
@@ -346,6 +353,25 @@ export class Cono {
     ctx.fillStyle = colores.tenue;
     ctx.strokeStyle = colores.fondo;
     const alturas: number[] = [];
+    for (const epoca of epocas) {
+      this.trazar(ctx, this.anillo(escena, proyectar, epoca.hasta));
+      ctx.strokeStyle = colores.tenue;
+      ctx.globalAlpha = .5;
+      ctx.lineWidth = 1.4;
+      ctx.stroke();
+      ctx.globalAlpha = 1;
+      if (rotular) {
+        const p = proyectar(escena.superficie(meridiano, epoca.hasta));
+        if (p.y > 50 && p.y < alto - 13) {
+          const x = Math.max(ctx.measureText(epoca.nombre).width + 7, p.x - 12);
+          ctx.strokeStyle = colores.fondo;
+          ctx.lineWidth = 3;
+          ctx.strokeText(epoca.nombre, x, p.y - 7);
+          ctx.fillText(epoca.nombre, x, p.y - 7);
+          alturas.push(p.y - 7);
+        }
+      }
+    }
     for (const { y, anio, aproximada } of marcas) {
       const p = proyectar(escena.superficie(meridiano, y));
       if (p.y < 53 || p.y > alto - 16 || p.x > ancho || alturas.some(a => Math.abs(a - p.y) < 22)) continue;
@@ -358,6 +384,7 @@ export class Cono {
         ctx.stroke();
         ctx.globalAlpha = 1;
       }
+      if (!rotular) continue;
       const etiqueta = (aproximada ? '≈ ' : '') + this.i18n.anio(anio);
       const x = Math.max(ctx.measureText(etiqueta).width + 7, p.x - 7);
       ctx.lineWidth = 3;
@@ -365,6 +392,23 @@ export class Cono {
       ctx.strokeText(etiqueta, x, p.y);
       ctx.fillText(etiqueta, x, p.y);
     }
+  }
+
+  private pintarSubsectores(ctx: CanvasRenderingContext2D, escena: EscenaCono, proyectar: Proyectar): void {
+    ctx.globalAlpha = .8;
+    ctx.lineWidth = 2.3;
+    for (const [nivel, fila] of escena.subsectores.entries()) {
+      for (const s of fila) {
+        const pasos = Math.max(2, Math.ceil((s.hasta - s.desde) * 18));
+        const puntos = Array.from({ length: pasos + 1 }, (_, i) =>
+          proyectar(escena.superficie(s.desde + (s.hasta - s.desde) * i / pasos,
+            this.limites.presente, .022 + nivel * .035)));
+        this.trazar(ctx, puntos);
+        ctx.strokeStyle = s.region.color;
+        ctx.stroke();
+      }
+    }
+    ctx.globalAlpha = 1;
   }
 
   private rotularSectores(ctx: CanvasRenderingContext2D, escena: EscenaCono, proyectar: Proyectar,

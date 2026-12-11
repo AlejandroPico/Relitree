@@ -1,5 +1,13 @@
 # Relitree
 
+**Versión 1.8.41**
+
+La agrupación se aplica al marcar cada capa. En las vistas que permiten reagrupar, el orden de los niveles es territorios, divinidad y cosmovisión, autoridad y transmisión, prácticas y fines, y tipo de tradición. Cada criterio de aspectos tiene su propio filtro de categoría y rama. Los filtros seleccionados en criterios activos se aplican juntos. El primer criterio temático activo aporta el color de nodos y líneas, y las franjas distinguen los niveles restantes.
+
+En la vista por territorios, las franjas anidadas aparecen en filas del eje horizontal. La radial las muestra en anillos exteriores y el Cono 3D, en anillos del borde superior. El eje cronológico se puede ocultar en las vistas de árbol y en las tres vistas cronológicas con regla fija. En las vistas de árbol se pueden activar subdivisiones verticales de épocas. Las fechas conservan su escala. Las líneas de vida tienen una casilla independiente de la extensión hasta hoy.
+
+En la sección Territorios se pueden retirar del trazado las regiones ocultas. En la sección Tipos se pueden retirar las categorías vacías de las vistas de árbol. El mapa geográfico conserva su mapa base y retira los marcadores de los territorios excluidos al activar ese ajuste.
+
 **Versión 1.8.40**
 
 Los selectores de «Aspectos en común» reflejan la categoría y la rama activas al cambiar de vista o volver a abrir el panel.

@@ -222,5 +222,12 @@
   "aspecto_razon": "Vernunft und Ethik",
   "aspecto_sinFamilia": "Andere Familien",
   "aspecto_protestantismo": "Protestantismus",
-  "aspecto_ortodoxaOriental": "Altorientalische Orthodoxie"
+  "aspecto_ortodoxaOriental": "Altorientalische Orthodoxie",
+  "separarTerritorios": "Nach Gebiet gruppieren",
+  "ejeCronologico": "Zeitachse",
+  "subdividirEpocas": "Zeitachse nach Epochen unterteilen",
+  "capaLineasVida": "Lebenslinien",
+  "separarTipos": "Nach Traditionstyp gruppieren",
+  "retirarTerritoriosOcultos": "Ausgeblendete Gebiete aus der Grafik entfernen",
+  "retirarCategoriasVacias": "Leere Kategorien von der Achse entfernen"
 }

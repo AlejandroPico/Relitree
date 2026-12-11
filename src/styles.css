@@ -26,6 +26,11 @@ app-lienzo { position: fixed; inset: 48px 0 0 0; overflow: hidden; }
 
 
 .eje-tiempo { position: absolute; left: 0; top: 0; bottom: 0; width: 76px; pointer-events: none; background: linear-gradient(90deg, var(--fondo) 55%, transparent); }
+.eje-tiempo.con-epocas { width: 148px; }
+.eje-tiempo .epoca-tiempo {
+  position: absolute; left: 67px; right: 3px; transform: translateY(-50%);
+  color: var(--texto); font-size: 10px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
+}
 .eje-tiempo span { position: absolute; left: 14px; transform: translateY(-50%); font-size: 11px; color: var(--tenue); font-variant-numeric: tabular-nums; white-space: nowrap; }
 .eje-regiones { position: absolute; left: 0; right: 0; top: 0; height: 58px; pointer-events: none; background: linear-gradient(var(--fondo) 62%, transparent); }
 .eje-regiones span { position: absolute; top: 12px; transform: translateX(-50%); font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
@@ -54,6 +59,9 @@ small { color: var(--tenue); font-size: 11.5px; margin-left: auto; padding-left:
 .filtros { width: 380px; }
 .filtros label { display: flex; align-items: center; gap: 9px; padding: 4px 0; cursor: pointer; }
 .filtros input[type=checkbox], .filtros input[type=range] { accent-color: var(--acento); }
+.capas-aspectos { min-width: 0; border: 0; margin: 8px 0; padding: 0; }
+.capas-aspectos legend { color: var(--tenue); font-size: 11px; font-weight: 600; letter-spacing: .06em; padding: 0; }
+.filtros .capas-aspectos label { padding-block: 3px; }
 .controles-aspectos { padding: 2px 0 7px 23px; }
 .controles-aspectos label:has(select) { justify-content: space-between; }
 .controles-aspectos select {
@@ -565,6 +573,7 @@ app-root { --alto-barra-explorador: 48px; }
 .vis-regla span.inicio { transform: translateX(5px); }
 .vis-regla span.fin { transform: translateX(calc(-100% - 5px)); }
 .vis-eje-fijo { top: var(--alto-regla); }
+.vis-eje-fijo.sin-eje-temporal { top: 0; }
 .vis-lienzo > svg.vis-proyeccion-temporal { width: 100%; height: 100%; transform: none; }
 
 .vis-nodo-grafo.vis-atenuado { opacity: .3; }

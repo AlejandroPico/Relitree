@@ -90,7 +90,7 @@ export class Explorador {
 
   constructor() {
     effect(() => {
-      this.estado.agruparAspectos(); this.estado.criterioAspectos();
+      this.estado.agruparAspectos(); this.estado.criteriosActivos(); this.estado.capaTipos(); this.estado.capaTerritorios();
       this.zona.set(''); this.celda.set(null); this.intervaloElegido.set(null);
     });
     effect(() => {
@@ -107,7 +107,7 @@ export class Explorador {
       let g = grupos.get(id);
       if (!g) {
         const region = this.d.region.get(id);
-        const aspecto = por === 'aspectos' ? this.estado.aspectos().get(r.id)?.grupo : undefined;
+        const aspecto = por === 'aspectos' ? this.estado.gruposPorTradicion().get(r.id) : undefined;
         g = { id, nombre: aspecto?.nombre ?? region?.nombre ?? this.d.porId.get(id)?.nombre ?? id, color: aspecto?.color ?? region?.color, elementos: [] };
         grupos.set(id, g);
       }
@@ -118,12 +118,14 @@ export class Explorador {
       : a.nombre.localeCompare(b.nombre, this.i18n.idioma));
   }
 
-  readonly agrupacionEfectiva = computed<Agrupacion>(() => this.estado.agruparAspectos() ? 'aspectos' : this.agrupacion());
-  readonly agrupacionMatrizEfectiva = computed<Agrupacion>(() => this.estado.agruparAspectos() ? 'aspectos' : this.agrupacionMatriz());
+  readonly agrupacionEfectiva = computed<Agrupacion>(() => this.estado.agruparAspectos() ? 'aspectos' :
+    !this.estado.capaTerritorios() ? 'familias' : this.agrupacion());
+  readonly agrupacionMatrizEfectiva = computed<Agrupacion>(() => this.estado.agruparAspectos() ? 'aspectos' :
+    !this.estado.capaTerritorios() && this.agrupacionMatriz() === 'territorios' ? 'familias' : this.agrupacionMatriz());
   readonly zonaCronologia = computed(() => this.grupos().some(g => g.id === this.zona()) ? this.zona() : '');
 
   private idGrupo(r: Religion, por: Agrupacion = this.agrupacionEfectiva()) {
-    if (por === 'aspectos') return this.estado.aspectos().get(r.id)!.grupo.id;
+    if (por === 'aspectos') return this.estado.gruposPorTradicion().get(r.id)!.id;
     if (por === 'tradiciones') return r.id;
     return por === 'territorios' ? r.region : this.cadenas.get(r.id)![0].id;
   }
@@ -277,7 +279,8 @@ export class Explorador {
   readonly corte = computed(() => this.agrupar(this.coincidencias()));
   readonly mapa = computed(() => {
     const grupos = new Map(this.agrupar(this.coincidencias(), 'territorios').map(g => [g.id, g.elementos]));
-    return this.d.regiones.map(r => {
+    const off = this.estado.retirarTerritoriosOcultos() ? this.estado.regionesOff() : null;
+    return this.d.regiones.filter(r => !off?.has(r.id)).map(r => {
       const [lon, lat, dx, dy] = MARCADORES[r.id];
       const elementos = grupos.get(r.id) ?? [];
       return { r, x: (lon + 180) * 2, y: (83 - lat) * 2, dx, dy, elementos,
@@ -384,12 +387,16 @@ export class Explorador {
   readonly paralelas = computed(() => {
     const visibles = this.visibles();
     const porAspectos = this.estado.agruparAspectos();
-    const categorias = porAspectos ? this.estado.gruposAspectos()
-      : [...new Set(this.territoriosParalelos().filter(Boolean))].map(id => this.d.region.get(id)!);
+    const territorios = this.estado.capaTerritorios();
+    const categorias = porAspectos ? this.agrupar(visibles, 'aspectos') : territorios
+      ? [...new Set(this.territoriosParalelos().filter(Boolean))]
+        .filter(id => !this.estado.retirarTerritoriosOcultos() || !this.estado.regionesOff().has(id))
+        .map(id => this.d.region.get(id)!)
+      : [{ id: '*', nombre: this.i18n.t('todo'), color: 'var(--acento)' }];
     const grupos = categorias.map(r => ({
       r, tramos: this.intervalos.slice(0, -1).map((a, i) => {
         const b = this.intervalos[i + 1], ultimo = i === this.intervalos.length - 2;
-        const elementos = visibles.filter(e => this.idGrupo(e, porAspectos ? 'aspectos' : 'territorios') === r.id &&
+        const elementos = visibles.filter(e => (r.id === '*' || this.idGrupo(e, porAspectos ? 'aspectos' : 'territorios') === r.id) &&
           e.inicio >= a && (ultimo ? e.inicio <= b : e.inicio < b));
         return { a, b, elementos, segmentos: porAspectos ? [] : this.estado.segmentosAspectos(elementos) };
       }),
