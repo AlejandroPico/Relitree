@@ -1,8 +1,14 @@
 ---
 estado: borrador
 fase: E01
-palabras: 5746
+palabras: 5791
 fuentes:
+  - "https://www.monumentaorientalia.org/PDF%20PPT%20DOC/YEMEN/Antonini%202012%20south%20arabian%20religious.pdf"
+  - "https://research.manchester.ac.uk/en/publications/the-religion-of-the-nabataeans-a-conspectus/"
+  - "https://www.metmuseum.org/art/collection/search/324255"
+  - "https://resources.metmuseum.org/resources/metpublications/pdf/The_Year_One_Art_of_the_Ancient_World_East_and_West.pdf"
+  - "https://www.journals.uchicago.edu/doi/10.2307/1357633"
+  - "https://www.metmuseum.org/es/art/collection/search/324075"
   - "https://reference.bahai.org/en/t/se/DG/dg-209.html"
   - "https://www.iranicaonline.org/articles/bahaism-index/bahaism-ix/"
   - "https://news.bahai.org/story/1051/sacred-symbol-placed-apex-chile-temple"
@@ -861,6 +867,10 @@ La estrella de nueve puntas identifica públicamente a la [[bahai|Fe bahá’í]
 
 En el [[alevismo|Alevismo]], Zülfikâr remite a Alí y se comparte con otros repertorios islámicos. El *çerağ* se relaciona con el servicio de la luz en el *cem*. La cobertura roja documentada en el ámbito *kızılbaş* se sitúa en la historia de las redes safávidas. [303, 304, 305, 306]
 
+## Creciente sudarábigo, figuras animales y betilos
+
+En objetos de la [[arabia-pre|Arabia preislámica]], el creciente con disco y el íbice están documentados especialmente en repertorios del sur, con usos votivos o decorativos que dependen del soporte. Los betilos del ámbito nabateo se interpretan mediante su emplazamiento, otras figuras y las inscripciones asociadas. [307, 308, 309, 310, 311, 312]
+
 ## Fuentes
 
 - The Metropolitan Museum of Art. [The Art of South and Southeast Asia: A Resource for Educators](https://resources.metmuseum.org/resources/metpublications/pdf/The_Art_of_South_and_Southeast_Asia_A_Resource_for_Educators.pdf). Apartados de iconografía budista.
@@ -1190,3 +1200,10 @@ En el [[alevismo|Alevismo]], Zülfikâr remite a Alí y se comparte con otros re
 304. TDV İslâm Ansiklopedisi. [Kızılbaş](https://islamansiklopedisi.org.tr/kizilbas).
 305. Alevi Ansiklopedisi. [Cem / Cevat](https://www.aleviansiklopedisi.com/en/madde-x/cem-cevat-9640/).
 306. Ayfer Karakaya-Stump. [Mysticism and Imperial Politics. The Safavids and the Making of the Kizilbash Milieu](https://academic.oup.com/edinburgh-scholarship-online/book/37745/chapter-abstract/332113834).
+
+307. Sabina Antonini. [Dieux et déesses d’Arabie. Images et représentations du panthéon sudarabique](https://www.monumentaorientalia.org/PDF%20PPT%20DOC/YEMEN/Antonini%202012%20south%20arabian%20religious.pdf).
+308. John F. Healey. [The Religion of the Nabataeans. A Conspectus](https://research.manchester.ac.uk/en/publications/the-religion-of-the-nabataeans-a-conspectus/).
+309. The Metropolitan Museum of Art. [Figure of Ibex. 53.47.2](https://www.metmuseum.org/art/collection/search/324255).
+310. The Metropolitan Museum of Art. [The Year One. Art of the Ancient World East and West](https://resources.metmuseum.org/resources/metpublications/pdf/The_Year_One_Art_of_the_Ancient_World_East_and_West.pdf).
+311. Robert Wenning. [The Betyls of Petra](https://www.journals.uchicago.edu/doi/10.2307/1357633).
+312. The Metropolitan Museum of Art. [Incense Burner. 49.71.2](https://www.metmuseum.org/es/art/collection/search/324075).

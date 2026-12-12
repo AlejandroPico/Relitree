@@ -1,8 +1,15 @@
 ---
 estado: borrador
 fase: E01
-palabras: 5667
+palabras: 5715
 fuentes:
+  - "https://www.degruyterbrill.com/document/isbn/9789004504271/html"
+  - "https://ociana.osu.edu/"
+  - "https://arpi.unipi.it/handle/11568/237970"
+  - "https://corpus.quran.com/"
+  - "https://ora.ox.ac.uk/objects/uuid%3A2a4e4769-813e-48e9-bf95-c36fdd593c8b"
+  - "https://www.degruyterbrill.com/document/doi/10.1515/mill-2023-0003/html"
+  - "https://www.degruyterbrill.com/document/doi/10.1515/mill-2023-0004/pdf"
   - "https://www.bahai.org/library/authoritative-texts/bahaullah/kitab-i-aqdas"
   - "https://www.bahai.org/es/beliefs/life-spirit/devotion"
   - "https://ich.unesco.org/en/RL/semah-alevi-bektasi-ritual-00384"
@@ -853,6 +860,10 @@ La [[bahai|Fe bahá’í]] celebra Ridván durante doce días en recuerdo de la 
 
 Los ayunos de muharrem de muchas comunidades del [[alevismo|Alevismo]] recuerdan a Husáin y a los imanes. La duración y la fecha civil de los ayunos de Hızır se verifican en programas y fuentes locales. [291, 292, 293]
 
+## Peregrinaciones y fechas en Arabia antigua
+
+En la [[arabia-pre|Arabia preislámica]], las inscripciones de santuarios del sur, una mención safáitica del viaje a Sīʿ y los testimonios del Hiyaz documentan tradiciones de peregrinación con ámbitos propios. Los meses sagrados y el *nasīʾ* se interpretan distinguiendo los pasajes coránicos, las explicaciones literarias y la epigrafía regional. [294, 295, 296, 297, 298, 299, 300]
+
 ## Fuentes
 
 - U.S. Naval Observatory. [Introduction to Calendars](https://aa.usno.navy.mil/faq/calendars).
@@ -1168,3 +1179,11 @@ Los ayunos de muharrem de muchas comunidades del [[alevismo|Alevismo]] recuerdan
 291. UNESCO. [Semah, Alevi-Bektaşi Ritual](https://ich.unesco.org/en/RL/semah-alevi-bektasi-ritual-00384).
 292. Alevi Ansiklopedisi. [Cem / Cevat](https://www.aleviansiklopedisi.com/en/madde-x/cem-cevat-9640/).
 293. Pir Sultan Abdal Cultural Associates USA. [Alevi Calendar](https://www.pirsultanusa.org/alevi-calender/).
+
+294. Ahmad Al-Jallad. [The Religion and Rituals of the Nomads of Pre-Islamic Arabia. A Reconstruction Based on the Safaitic Inscriptions](https://www.degruyterbrill.com/document/isbn/9789004504271/html).
+295. Ohio State University. [Online Corpus of the Inscriptions of Ancient North Arabia](https://ociana.osu.edu/).
+296. Università di Pisa. [Digital Archive for the Study of Pre-Islamic Arabian Inscriptions](https://arpi.unipi.it/handle/11568/237970).
+297. University of Leeds. [The Quranic Arabic Corpus](https://corpus.quran.com/).
+298. Nicolai Sinai. [Key Terms of the Qur’an. A Critical Dictionary](https://ora.ox.ac.uk/objects/uuid%3A2a4e4769-813e-48e9-bf95-c36fdd593c8b).
+299. Suleyman Dost. [Pilgrimage in Pre-Islamic Arabia. Continuity and Rupture from Epigraphic Texts to the Qur’an](https://www.degruyterbrill.com/document/doi/10.1515/mill-2023-0003/html).
+300. Peter Webb. [The Hajj Before Muhammad. The Early Evidence in Poetry and Hadith](https://www.degruyterbrill.com/document/doi/10.1515/mill-2023-0004/pdf).

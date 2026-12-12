@@ -5,17 +5,12 @@
   "fin": 630,
   "tipo": "pol",
   "importancia": 2,
-  "padres": [
-    {
-      "id": "cananea",
-      "relacion": "derivacion"
-    }
-  ],
+  "padres": [],
   "influencias": [],
   "icono": {
     "archivo": "icono.svg",
     "fuente": "propio",
-    "motivo": "creciente y disco de la Arabia preislámica",
+    "motivo": "Creciente y disco inspirado en objetos votivos e incensarios de la Arabia meridional",
     "licencia": "Dibujo original de Relitree",
     "autor": "Relitree"
   }

@@ -107,7 +107,7 @@ elamita|Religión elamita|opr|-2700|-539|pol|1|ubaid||Religión del suroeste de 
 cananea|Religión cananea|opr|-3000|-500|pol|3|natuf|sumeria|Panteón del Levante encabezado por El, Baal y Asherá, conocido por los textos de Ugarit.
 fenicia|Religión fenicia|opr|-1500|-300|pol|2|cananea||Cultos de Tiro, Sidón y Biblos a Melqart, Astarté y Eshmún, llevados por mar a todo el Mediterráneo.
 hitita|Religión hitita|opr|-1700|-1180|pol|2|pie|anat-neo,sumeria|El reino de los «mil dioses», que integró divinidades indoeuropeas, hatianas y hurritas.
-arabia-pre|Politeísmo árabe preislámico|opr|-1000|630|pol|2|cananea||Cultos tribales de Arabia a divinidades astrales y betilos, con santuarios de peregrinación como La Meca.
+arabia-pre|Politeísmo árabe preislámico|opr|-1000|630|pol|2|||Conjunto de cultos regionales de Arabia anterior al islam, documentados en templos del sur, inscripciones de los oasis y del desierto, y tradiciones del Hiyaz.
 yahvismo|Yahvismo israelita|opr|-1200|-586|hen|3|cananea||Culto del antiguo Israel a Yahvé, que pasó de convivir con otros dioses a exigir exclusividad.
 judaismo|Judaísmo del Segundo Templo|opr|-516|70|mon|5|yahvismo|zoroastrismo,griega|Tras el exilio, religión monoteísta de la Torá y el Templo de Jerusalén, con fariseos, saduceos y esenios.
 samaritanismo|Samaritanismo|opr|-400||mon|1|yahvismo:cisma||Comunidad que solo acepta el Pentateuco y venera el monte Garizim.

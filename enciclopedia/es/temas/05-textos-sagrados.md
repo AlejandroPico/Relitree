@@ -1,8 +1,15 @@
 ---
 estado: borrador
 fase: E01
-palabras: 6242
+palabras: 6294
 fuentes:
+  - "https://www.degruyterbrill.com/document/isbn/9789004504271/html"
+  - "https://ociana.osu.edu/"
+  - "https://arpi.unipi.it/handle/11568/237970"
+  - "https://onlinelibrary.wiley.com/doi/10.1111/j.1600-0471.2000.aae110106.x"
+  - "https://www.cambridge.org/core/books/idea-of-idolatry-and-the-emergence-of-islam/3C3931355BB0DC259205F94398382ACA"
+  - "https://press.princeton.edu/books/hardcover/9780691653419/the-book-of-idols"
+  - "https://iris.uniroma1.it/handle/11573/1696332"
   - "https://www.bahai.org/library/authoritative-texts/bahaullah/kitab-i-aqdas"
   - "https://www.bahai.org/library/authoritative-texts/bahaullah/kitab-i-iqan"
   - "https://www.iranicaonline.org/articles/bahaism-index/bahaism-xii/"
@@ -933,6 +940,10 @@ El *Kitáb-i-Aqdas* y el *Kitáb-i-Íqán* de Bahá’u’lláh emplean registro
 
 En el [[alevismo|Alevismo]], se llama *Buyruk* a obras de normas, relatos y enseñanza que circulan en diversas recensiones. El repertorio oral y musical, las genealogías y las autorizaciones de los linajes ofrecen otros testimonios de transmisión. [337, 338, 339, 340]
 
+## Fórmulas votivas y transmisión literaria en Arabia
+
+La [[arabia-pre|Arabia preislámica]] conserva inscripciones de voto, de protección funeraria, de consulta ritual y de carácter monumental. Son testimonios de actos y obligaciones en lenguas y escrituras distintas. El Corán y el *Libro de los ídolos* permiten estudiar la polémica y la memoria posteriores de determinados cultos, con fechas y géneros propios. [231, 341, 342, 343, 344, 345, 346, 347]
+
 ## Fuentes
 
 - UNESCO. [Tradition of Vedic chanting](https://ich.unesco.org/en/RL/vedic-chanting-00062).
@@ -1297,3 +1308,11 @@ En el [[alevismo|Alevismo]], se llama *Buyruk* a obras de normas, relatos y ense
 338. Ayfer Karakaya-Stump. [The Forgotten Forefathers. Wafaʾi Dervishes in Medieval Anatolia](https://academic.oup.com/edinburgh-scholarship-online/book/37745/chapter-abstract/332113102).
 339. Alevilik-Bektaşilik Araştırmaları Dergisi. [Die Buyruk-Schriften. Problemfeld und religiöses Selbstverständnis](https://abked.de/en/article/view/64).
 340. New Perspectives on Turkey. [Deyiş in Transmission. Alevi Poetry and Music as Religious Tradition](https://www.cambridge.org/core/journals/new-perspectives-on-turkey/article/deyis-in-transmission-alevi-poetry-and-music-as-religious-tradition/14730842ED81123720424B283E51421D).
+
+341. Ahmad Al-Jallad. [The Religion and Rituals of the Nomads of Pre-Islamic Arabia. A Reconstruction Based on the Safaitic Inscriptions](https://www.degruyterbrill.com/document/isbn/9789004504271/html).
+342. Ohio State University. [Online Corpus of the Inscriptions of Ancient North Arabia](https://ociana.osu.edu/).
+343. Università di Pisa. [Digital Archive for the Study of Pre-Islamic Arabian Inscriptions](https://arpi.unipi.it/handle/11568/237970).
+344. Michael C. A. Macdonald. [Reflections on the Linguistic Map of Pre-Islamic Arabia](https://onlinelibrary.wiley.com/doi/10.1111/j.1600-0471.2000.aae110106.x).
+345. G. R. Hawting. [The Idea of Idolatry and the Emergence of Islam](https://www.cambridge.org/core/books/idea-of-idolatry-and-the-emergence-of-islam/3C3931355BB0DC259205F94398382ACA).
+346. Hišām ibn al-Kalbī, traducción de Nabih Amin Faris. [The Book of Idols](https://press.princeton.edu/books/hardcover/9780691653419/the-book-of-idols).
+347. Sapienza Università di Roma. [The Masʾal Oracle. A Survey of an Ancient South Arabian Divinatory Practice](https://iris.uniroma1.it/handle/11573/1696332).

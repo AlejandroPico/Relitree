@@ -273,7 +273,7 @@ def _():
             + f'<circle cx="50" cy="22" r="6" {F}/>' + P("M36 88H64", 'stroke-width="4"'))
 
 
-@motivo("creciente_disco", "creciente y disco de la Arabia preislámica")
+@motivo("creciente_disco", "Creciente y disco inspirado en objetos votivos e incensarios de la Arabia meridional")
 def _():
     return P("M22 40C26 66 74 66 78 40C70 56 30 56 22 40Z", F) + '<circle cx="50" cy="34" r="12"/>'
 

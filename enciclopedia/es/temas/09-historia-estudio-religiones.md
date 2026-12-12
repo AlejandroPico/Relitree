@@ -1,8 +1,14 @@
 ---
 estado: borrador
 fase: E01
-palabras: 5822
+palabras: 5881
 fuentes:
+  - "https://www.routledge.com/Arabia-and-the-Arabs-From-the-Bronze-Age-to-the-coming-of-Islam/Hoyland/p/book/9780415195355"
+  - "https://www.degruyterbrill.com/document/isbn/9789004504271/html"
+  - "https://academic.oup.com/book/12636"
+  - "https://academic.oup.com/book/12636/chapter-abstract/162565588"
+  - "https://www.cambridge.org/core/books/idea-of-idolatry-and-the-emergence-of-islam/3C3931355BB0DC259205F94398382ACA"
+  - "https://press.princeton.edu/books/hardcover/9780691653419/the-book-of-idols"
   - "https://www.iranicaonline.org/articles/baha-allah/"
   - "https://www.iranicaonline.org/articles/bahaism-index/bahaism-xii/"
   - "https://whc.unesco.org/es/list/1220"
@@ -961,6 +967,10 @@ Para el [[babismo|Babismo]], la comparación de manuscritos y de ediciones de cr
 
 Para la [[bahai|Fe bahá’í]], las biografías, los escritos de destierro y los expedientes patrimoniales permiten reconstruir formas distintas de residencia y visita en Acre, Haifa y Galilea. Para el [[alevismo|Alevismo]], las genealogías y autorizaciones de los *ocak* complementan los registros imperiales y ayudan a seguir redes que atraviesan varios distritos. [376, 377, 378] [379, 380, 381]
 
+## Epigrafía contemporánea y memoria de los cultos
+
+Para la [[arabia-pre|Arabia preislámica]], Robert Hoyland, Ahmad Al-Jallad y Christian Julien Robin comparan inscripciones con fuentes regionales para reconstruir culto, movilidad y cambios políticos. G. R. Hawting estudia la función de la acusación de idolatría en escrituras y relatos islámicos. El contraste ayuda a identificar qué se documenta como acto contemporáneo y qué se conserva como interpretación del pasado. [382, 383, 384, 385, 386, 387]
+
 ## Fuentes
 
 - Talal Asad. [Genealogies of Religion](https://www.press.jhu.edu/books/title/1644/genealogies-religion). Johns Hopkins University Press, 1993.
@@ -1371,3 +1381,10 @@ Para la [[bahai|Fe bahá’í]], las biografías, los escritos de destierro y lo
 379. Ayfer Karakaya-Stump. [The Kizilbash-Alevis in Ottoman Anatolia. Sufism, Politics and Community](https://academic.oup.com/edinburgh-scholarship-online/book/37745).
 380. Ayfer Karakaya-Stump. [The Forgotten Forefathers. Wafaʾi Dervishes in Medieval Anatolia](https://academic.oup.com/edinburgh-scholarship-online/book/37745/chapter-abstract/332113102).
 381. Departamento de Historia, Universidad de Harvard. [The Alevi Archive Project. Recovering Marginalized Histories and Preserving Cultural Heritage through Digital Humanities](https://history.fas.harvard.edu/event/alevi-archive-project-recovering-marginalized-histories-and-preserving-cultural-heritage).
+
+382. Robert G. Hoyland. [Arabia and the Arabs. From the Bronze Age to the Coming of Islam](https://www.routledge.com/Arabia-and-the-Arabs-From-the-Bronze-Age-to-the-coming-of-Islam/Hoyland/p/book/9780415195355).
+383. Ahmad Al-Jallad. [The Religion and Rituals of the Nomads of Pre-Islamic Arabia. A Reconstruction Based on the Safaitic Inscriptions](https://www.degruyterbrill.com/document/isbn/9789004504271/html).
+384. Greg Fisher (ed.). [Arabs and Empires before Islam](https://academic.oup.com/book/12636).
+385. Christian Julien Robin. [Ḥimyar, Aksūm, and Arabia Deserta in Late Antiquity. The Epigraphic Evidence](https://academic.oup.com/book/12636/chapter-abstract/162565588).
+386. G. R. Hawting. [The Idea of Idolatry and the Emergence of Islam](https://www.cambridge.org/core/books/idea-of-idolatry-and-the-emergence-of-islam/3C3931355BB0DC259205F94398382ACA).
+387. Hišām ibn al-Kalbī, traducción de Nabih Amin Faris. [The Book of Idols](https://press.princeton.edu/books/hardcover/9780691653419/the-book-of-idols).

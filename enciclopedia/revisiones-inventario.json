@@ -40,5 +40,11 @@
     "clave": "relacion:influencia:tengri:alevismo",
     "motivo": "El enlace directo atribuía al Tengrismo una influencia sin una vía de transmisión demostrada. La ficha explica los antecedentes medievales y safávidas documentados y conserva como hipótesis comparativas las propuestas sobre motivos centroasiáticos.",
     "fuente": "https://academic.oup.com/edinburgh-scholarship-online/book/37745"
+  },
+  {
+    "base": "1d7c1fee4c56f3525b17ce8d213e963bbaae319d",
+    "clave": "relacion:derivacion:cananea:arabia-pre:principal",
+    "motivo": "Las fuentes documentan cultos regionales del sur, el norte y el Hiyaz. Los contactos y paralelos semíticos no demuestran una derivación común desde la religión cananea.",
+    "fuente": "https://www.routledge.com/Arabia-and-the-Arabs-From-the-Bronze-Age-to-the-coming-of-Islam/Hoyland/p/book/9780415195355"
   }
 ]

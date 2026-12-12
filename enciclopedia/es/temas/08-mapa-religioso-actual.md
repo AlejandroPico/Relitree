@@ -1,8 +1,15 @@
 ---
 estado: borrador
 fase: E01
-palabras: 5808
+palabras: 5865
 fuentes:
+  - "https://www.degruyterbrill.com/document/isbn/9789004504271/html"
+  - "https://ociana.osu.edu/"
+  - "https://whc.unesco.org/en/list/1700/"
+  - "https://whc.unesco.org/en/list/1712"
+  - "https://biblio.ugent.be/publication/01GQ76AQM19SQC2TMS6NNT6F01"
+  - "https://collections.louvre.fr/en/ark%3A/53355/cl010120341"
+  - "https://whc.unesco.org/en/list/1293"
   - "https://news.bahai.org/es/media-information/statistics"
   - "https://www.datocms-assets.com/13944/1711309832-bahai-faith-media-guide-2024-en.pdf"
   - "https://www.routledge.com/The-Alevis-in-Turkey-and-Europe-Identity-and-Managing-Territorial-Diversity/Massicard/p/book/9781138115934"
@@ -897,6 +904,10 @@ El servicio internacional de noticias de la [[bahai|Fe bahá’í]] estima más 
 
 En las encuestas de TEPAV en Turquía se identificaron como alevíes el 5 % de las personas encuestadas en 2016 y el 4 % en 2020. El informe advierte de posible infradeclaración. Inglaterra y Gales incorporaron «Alevi» a la variable detallada del censo de religión de 2021. Cada medida describe su población y procedimiento. El atlas registra el [[alevismo|Alevismo]] sin un total de población mundial. [41, 337, 338, 339]
 
+## Presencia histórica de los cultos arábigos
+
+El mapa de la [[arabia-pre|Arabia preislámica]] se basa en lugares y registros fechados. Marib y Sirwah documentan cultos sabeos, Dadan y Tayma aportan inscripciones de oasis, y el desierto septentrional conserva textos safáiticos. Hegra y Qaryat al-Faw documentan contextos monumentales y funerarios. La distribución de cada corpus depende de las prácticas de escritura y de la conservación. [340, 341, 342, 343, 344, 345, 346]
+
 ## Fuentes
 
 - Conrad Hackett y colaboradores. [How the Global Religious Landscape Changed From 2010 to 2020](https://www.pewresearch.org/religion/2025/06/09/how-the-global-religious-landscape-changed-from-2010-to-2020/). Pew Research Center, 2025.
@@ -1262,3 +1273,11 @@ En las encuestas de TEPAV en Turquía se identificaron como alevíes el 5 % de l
 337. Élise Massicard. [The Alevis in Turkey and Europe. Identity and Managing Territorial Diversity](https://www.routledge.com/The-Alevis-in-Turkey-and-Europe-Identity-and-Managing-Territorial-Diversity/Massicard/p/book/9781138115934).
 338. Derya Özkul y Hege Markussen (eds.). [The Alevis in Modern Turkey and the Diaspora. Recognition, Mobilisation and Transformation](https://academic.oup.com/edinburgh-scholarship-online/book/44100).
 339. Türkiye Ekonomi Politikaları Araştırma Vakfı. [Pluralism Confronts Radicalization in Türkiye. TEPAV Surveys on Religion and Radical Attitudes](https://tepav.s3.eu-west-1.amazonaws.com/upload/mce/2024/raporlar/pluralism_confronts_radicalization_in_turkiye_tepav_surveys_on_religion_and_radical_attitudes_in_a_muslim_majority_country.pdf).
+
+340. Ahmad Al-Jallad. [The Religion and Rituals of the Nomads of Pre-Islamic Arabia. A Reconstruction Based on the Safaitic Inscriptions](https://www.degruyterbrill.com/document/isbn/9789004504271/html).
+341. Ohio State University. [Online Corpus of the Inscriptions of Ancient North Arabia](https://ociana.osu.edu/).
+342. Centro del Patrimonio Mundial de la UNESCO. [Landmarks of the Ancient Kingdom of Saba, Marib](https://whc.unesco.org/en/list/1700/).
+343. Centro del Patrimonio Mundial de la UNESCO. [The Cultural Landscape of Al-Faw Archaeological Area](https://whc.unesco.org/en/list/1712).
+344. Fokelien Kootstra. [The Ẓll of Ancient Dadān. Ritual and Documentary Practice](https://biblio.ugent.be/publication/01GQ76AQM19SQC2TMS6NNT6F01).
+345. Musée du Louvre. [Stèle de Teima. AO 1505](https://collections.louvre.fr/en/ark%3A/53355/cl010120341).
+346. Centro del Patrimonio Mundial de la UNESCO. [Hegra Archaeological Site](https://whc.unesco.org/en/list/1293).

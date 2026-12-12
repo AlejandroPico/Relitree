@@ -1,8 +1,13 @@
 ---
 estado: borrador
 fase: E01
-palabras: 5949
+palabras: 5995
 fuentes:
+  - "https://arpi.unipi.it/handle/11568/237970"
+  - "https://onlinelibrary.wiley.com/doi/10.1111/j.1600-0471.2000.aae110106.x"
+  - "https://biblio.ugent.be/publication/01GQ76AQM19SQC2TMS6NNT6F01"
+  - "https://research.manchester.ac.uk/en/publications/the-religion-of-the-nabataeans-a-conspectus/"
+  - "https://www.journals.uchicago.edu/doi/10.2307/1357633"
   - "https://www.bahai.org/library/authoritative-texts/bahaullah/kitab-i-aqdas"
   - "https://www.bahai.org/beliefs/bahaullah-covenant"
   - "https://www.bahai.org/documents/the-universal-house-of-justice/constitution-universal-house-justice"
@@ -1045,6 +1050,10 @@ Tekke designa una casa de una orden sufí. Se usa también el árabe zawiya, com
 
 **Cem.** Reunión ritual del [[alevismo|Alevismo]] con funciones variables según ocasión y comunidad. **Ocak.** Linaje sagrado de guía, vinculado a familias de discípulos. **Musahiplik.** Vínculo ritual de compañerismo y responsabilidad entre personas o familias. [342, 343, 344, 345]
 
+## Betilo, ẓll y musnad
+
+**Betilo.** Piedra vinculada al culto por su ubicación, inscripción o empleo. En la [[arabia-pre|Arabia preislámica]] se estudian casos nabateos bien contextualizados. **Ẓll.** Nombre de un acto ritual documentado en el oasis de Dadan, frecuentemente en relación con Dhu Ghabat. **Musnad.** Denominación de la escritura monumental sudarábiga. [346, 347, 348, 349, 350]
+
 ## Fuentes
 
 - Relitree. [Guía para agentes y colaboradores](https://github.com/AlejandroPico/Relitree/blob/main/agentes.md).
@@ -1421,3 +1430,9 @@ Tekke designa una casa de una orden sufí. Se usa también el árabe zawiya, com
 343. UNESCO. [Semah, Alevi-Bektaşi Ritual](https://ich.unesco.org/en/RL/semah-alevi-bektasi-ritual-00384).
 344. Alevi Ansiklopedisi. [The Ocak System, Mısayb (Musahip), and Being Raised within a Pir Ocak](https://www.aleviansiklopedisi.com/en/pir-ana-kayit/the-ocak-system-misayb-musahip-and-being-raised-within-a-pir-ocak-6769/).
 345. Alevi Ansiklopedisi. [Cem / Cevat](https://www.aleviansiklopedisi.com/en/madde-x/cem-cevat-9640/).
+
+346. Università di Pisa. [Digital Archive for the Study of Pre-Islamic Arabian Inscriptions](https://arpi.unipi.it/handle/11568/237970).
+347. Michael C. A. Macdonald. [Reflections on the Linguistic Map of Pre-Islamic Arabia](https://onlinelibrary.wiley.com/doi/10.1111/j.1600-0471.2000.aae110106.x).
+348. Fokelien Kootstra. [The Ẓll of Ancient Dadān. Ritual and Documentary Practice](https://biblio.ugent.be/publication/01GQ76AQM19SQC2TMS6NNT6F01).
+349. John F. Healey. [The Religion of the Nabataeans. A Conspectus](https://research.manchester.ac.uk/en/publications/the-religion-of-the-nabataeans-a-conspectus/).
+350. Robert Wenning. [The Betyls of Petra](https://www.journals.uchicago.edu/doi/10.2307/1357633).
