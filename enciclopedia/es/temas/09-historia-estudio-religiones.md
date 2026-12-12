@@ -1,8 +1,16 @@
 ---
 estado: borrador
 fase: E01
-palabras: 5932
+palabras: 6026
 fuentes:
+  - "https://fid4sa-repository.ub.uni-heidelberg.de/110/1/VedicCanon_1997.pdf"
+  - "https://ich.unesco.org/en/RL/vedic-chanting-00062"
+  - "https://www.unesco.org/en/memory-world/rigveda"
+  - "https://academic.oup.com/book/50014"
+  - "https://bori.ac.in/department/mahabharata/"
+  - "https://www.degruyterbrill.com/de/document/isbn/9789004492677/html"
+  - "https://press.uchicago.edu/ucp/books/book/chicago/M/bo5948252.html"
+  - "https://press.uchicago.edu/ucp/books/book/chicago/R/bo3646303.html"
   - "https://ora.ox.ac.uk/objects/uuid%3A2a4e4769-813e-48e9-bf95-c36fdd593c8b"
   - "https://www.cambridge.org/core/journals/bulletin-of-the-school-of-oriental-and-african-studies/article/abs/nasrani-n-and-hanif-studies-on-the-religious-vocabulary-of-christianity-and-of-islam/700E1FE74DCADEAD6D2A2227D17C4964"
   - "https://academic.oup.com/jss/article-abstract/56/2/345/1678716"
@@ -989,6 +997,12 @@ Para la [[arabia-pre|Arabia preislámica]], Robert Hoyland, Ahmad Al-Jallad y Ch
 
 En [[hanif|Hanifismo]] se comparan la concordancia coránica, la filología semítica y relatos biográficos. Healey y Alpass reconstruyen la [[nabatea|Religión nabatea]] por tipos de inscripción y diferencias regionales. Green y van Bladel estudian, con preguntas propias, la historia de la ciudad y la transmisión de textos atribuidos a los [[sabeos-harran|sabeos de Harrán]]. [388, 389, 390, 391, 392] [393, 394, 395, 396] [397, 398, 399, 400, 401]
 
+## Crítica textual entre los Vedas, las Upanishads y el Mahabharata
+
+El estudio de [[hinduismo/fundamentos/los-vedas|los Vedas]] coteja transmisión oral, clasificación por ramas y manuscritos. Michael Witzel estudia la formación del canon y sus escuelas, mientras la UNESCO documenta técnicas de recitación y una colección escrita específica. Patrick Olivelle combina texto y traducción anotada para situar las [[hinduismo/fundamentos/las-upanishads|Upanishads]] y sus problemas de datación. [402, 403, 404] [405]
+
+La edición crítica del [[hinduismo/fundamentos/mahabharata-y-bhagavad-gita|Mahabharata]] publicada por el Bhandarkar Oriental Research Institute ofrece un texto establecido y un aparato con variantes. Su cotejo documenta la transmisión manuscrita y permite reconocer el alcance de una diferencia entre recensiones, traducciones o reelaboraciones de la epopeya. [406, 407, 408, 409]
+
 ## Fuentes
 
 - Talal Asad. [Genealogies of Religion](https://www.press.jhu.edu/books/title/1644/genealogies-religion). Johns Hopkins University Press, 1993.
@@ -1421,3 +1435,12 @@ En [[hanif|Hanifismo]] se comparan la concordancia coránica, la filología sem�
 399. Ibn al-Nadīm, edición y traducción de Bayard Dodge. [The Fihrist of al-Nadīm. A Tenth-Century Survey of Muslim Culture](https://wellcomecollection.org/works/ss46u33r).
 400. Royal Inscriptions of Babylonia Online. [Corpus de inscripciones neobabilónicas](https://oracc.museum.upenn.edu/ribo/).
 401. Kevin van Bladel. [The Arabic Hermes. From Pagan Sage to Prophet of Science](https://academic.oup.com/book/26886).
+
+402. Michael Witzel. [The Development of the Vedic Canon and its Schools](https://fid4sa-repository.ub.uni-heidelberg.de/110/1/VedicCanon_1997.pdf).
+403. UNESCO. [Tradition of Vedic chanting](https://ich.unesco.org/en/RL/vedic-chanting-00062).
+404. UNESCO. [Manuscritos del Rigveda, Memoria del Mundo](https://www.unesco.org/en/memory-world/rigveda).
+405. Patrick Olivelle. [The Early Upanisads: Annotated Text and Translation](https://academic.oup.com/book/50014).
+406. Bhandarkar Oriental Research Institute. [Mahabharata, edición crítica](https://bori.ac.in/department/mahabharata/).
+407. John Brockington. [The Sanskrit Epics](https://www.degruyterbrill.com/de/document/isbn/9789004492677/html).
+408. J. A. B. van Buitenen. [The Mahabharata, Volume 1: The Book of the Beginning](https://press.uchicago.edu/ucp/books/book/chicago/M/bo5948252.html).
+409. Alf Hiltebeitel. [Rethinking the Mahabharata: A Reader’s Guide to the Education of the Dharma King](https://press.uchicago.edu/ucp/books/book/chicago/R/bo3646303.html).

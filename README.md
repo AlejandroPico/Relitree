@@ -1,5 +1,9 @@
 # Relitree
 
+**Versión 1.8.56**
+
+La entrega 34.1 abre E34 con Hinduismo por épocas, Los Vedas, Las Upanishads y El Mahabharata y la Bhagavad Gita. Los tres estudios se abren desde Fundamentos del hinduismo. Se actualizan los seis temas comparativos de E01.
+
 **Versión 1.8.55**
 
 El panel Filtros y capas vuelve a una columna y usa fichas de color o icono. Cada agrupación puede conservar el espacio de sus elementos ocultos o compactarlo con «Quitar espacio».

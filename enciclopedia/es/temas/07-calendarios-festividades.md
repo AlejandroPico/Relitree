@@ -1,8 +1,13 @@
 ---
 estado: borrador
 fase: E01
-palabras: 5781
+palabras: 5853
 fuentes:
+  - "https://books.google.com/books?vid=ISBN0521438780"
+  - "https://academic.oup.com/book/36659"
+  - "https://ich.unesco.org/en/RL/kumbh-mela-01258"
+  - "https://www.britannica.com/topic/Diwali-Hindu-festival"
+  - "https://ich.unesco.org/en/RL/durga-puja-in-kolkata-00703"
   - "https://cris.tau.ac.il/en/publications/hanif%C4%AByya-and-kaba-an-inquiry-into-the-arabian-pre-islamic-backgr/"
   - "https://press.princeton.edu/books/ebook/9780691225142/the-hajj-pdf"
   - "https://research.manchester.ac.uk/en/publications/the-nabataean-tomb-inscriptions-of-madain-salih/"
@@ -882,6 +887,10 @@ Para el [[hanif|Hanifismo]], la memoria abrahámica de La Meca se distingue de l
 
 Para los [[sabeos-harran|Sabeos de Harrán]], las listas de fiestas transmitidas por autores árabes deben leerse según el calendario, el informante y la fecha de compilación. [308, 309, 310, 311, 312]
 
+## Cómputos y fiestas regionales del hinduismo
+
+En los calendarios del [[hinduismo|hinduismo]], el *tithi* es una unidad definida por la diferencia angular entre las posiciones de la Luna y el Sol. La regla local permite determinar el día civil de una festividad. Diwali, Durgā Pūjā y Kumbh Melā se estudian atendiendo al lugar, las prácticas y las fuentes de cómputo. El registro patrimonial de Calcuta describe la elaboración de imágenes, las instalaciones temporales y la inmersión en Durgā Pūjā. [313, 314, 315, 316, 317]
+
 ## Fuentes
 
 - U.S. Naval Observatory. [Introduction to Calendars](https://aa.usno.navy.mil/faq/calendars).
@@ -1218,3 +1227,9 @@ Para los [[sabeos-harran|Sabeos de Harrán]], las listas de fiestas transmitidas
 310. Al-Bīrūnī, traducción de Edward Sachau. [The Chronology of Ancient Nations](https://en.wikisource.org/wiki/File:The_chronology_of_ancient_nations_%28IA_chronologyofanci00biru%29.djvu).
 311. John C. Reeves, University of North Carolina at Charlotte. [Bīrūnī on the Ṣābians](https://pages.charlotte.edu/john-reeves/wp-content/uploads/sites/521/2013/04/biruni-on-the-sabians.pdf).
 312. Orient. [Continuity and Transformation of the Weeping Ritual Focusing on the Tammūz Ritual during the Islamic Period](https://www.jstage.jst.go.jp/article/orient/59/0/59_91/_article/-char/en).
+
+313. Gavin Flood. [An Introduction to Hinduism](https://books.google.com/books?vid=ISBN0521438780).
+314. Gavin Flood, ed. [The Oxford History of Hinduism: Hindu Practice](https://academic.oup.com/book/36659).
+315. UNESCO. [Kumbh Mela](https://ich.unesco.org/en/RL/kumbh-mela-01258).
+316. Encyclopaedia Britannica. [Diwali](https://www.britannica.com/topic/Diwali-Hindu-festival).
+317. UNESCO. [Durga Puja in Kolkata](https://ich.unesco.org/en/RL/durga-puja-in-kolkata-00703).

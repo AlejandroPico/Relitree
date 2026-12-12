@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="270" viewBox="0 0 900 270" role="img" aria-labelledby="tit desc">
+<title id="tit">Itinerarios de la devoción</title><desc id="desc">Redes poéticas de región y lengua diferentes. [8,14,20]</desc>
+<rect width="900" height="270" fill="#f8f6ef"/><rect x="16" y="16" width="868" height="238" fill="none" stroke="#cbc5b6"/>
+<path d="M37 84H863" stroke="#904c30" stroke-width="2"/><text x="39" y="62" fill="#22252c" font-family="Georgia, serif" font-size="29">Itinerarios de la devoción</text>
+<path d="M40 105v118" stroke="#904c30" stroke-width="3"/>
+<text x="52" y="122" fill="#904c30" font-family="Arial, sans-serif" font-size="13" font-weight="bold">Región tamil</text>
+<text x="52" y="151" fill="#22252c" font-family="Georgia, serif" font-size="18">Āḻvārs y Nāyaṉmārs</text>
+<text x="52" y="173" fill="#373a45" font-family="Arial, sans-serif" font-size="14">Himnos y memoria de los templos</text>
+<path d="M320 105v118" stroke="#904c30" stroke-width="3"/>
+<text x="332" y="122" fill="#904c30" font-family="Arial, sans-serif" font-size="13" font-weight="bold">Norte de India</text>
+<text x="332" y="151" fill="#22252c" font-family="Georgia, serif" font-size="18">Kabīr y Ravīdās</text>
+<text x="332" y="173" fill="#373a45" font-family="Arial, sans-serif" font-size="14">Poesía vernácula y comunidad</text>
+<path d="M600 105v118" stroke="#904c30" stroke-width="3"/>
+<text x="612" y="122" fill="#904c30" font-family="Arial, sans-serif" font-size="13" font-weight="bold">Maharashtra</text>
+<text x="612" y="151" fill="#22252c" font-family="Georgia, serif" font-size="18">Pandharpur</text>
+<text x="612" y="173" fill="#373a45" font-family="Arial, sans-serif" font-size="14">Canto y recorrido colectivo</text>
+</svg>

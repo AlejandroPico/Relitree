@@ -1,8 +1,19 @@
 ---
 estado: borrador
 fase: E01
-palabras: 6050
+palabras: 6165
 fuentes:
+  - "https://fid4sa-repository.ub.uni-heidelberg.de/110/1/VedicCanon_1997.pdf"
+  - "https://vedicheritage.gov.in/introduction/"
+  - "https://books.google.com/books?vid=ISBN0521438780"
+  - "https://bori.ac.in/department/mahabharata/"
+  - "https://www.cambridge.org/core/books/the-bhagavadgita/00C8D5013B722B2C1604160FFFDC54D0"
+  - "https://academic.oup.com/book/50014"
+  - "https://academic.oup.com/book/50014/chapter-abstract/422709239"
+  - "https://academic.oup.com/book/50014/chapter-abstract/422709244"
+  - "https://plato.stanford.edu/entries/shankara/"
+  - "https://academic.oup.com/book/36659"
+  - "https://www.cambridge.org/core/books/abs/bhagavadgita/doctrines-of-the-bhagavadgita-summary-and-systematic-considerations/2B1C54C0D8D0170DF67FEEE11F505F0B"
   - "https://corpus.quran.com/qurandictionary.jsp?root=Hnf"
   - "https://ora.ox.ac.uk/objects/uuid%3A2a4e4769-813e-48e9-bf95-c36fdd593c8b"
   - "https://www.cambridge.org/core/journals/bulletin-of-the-school-of-oriental-and-african-studies/article/abs/nasrani-n-and-hanif-studies-on-the-religious-vocabulary-of-christianity-and-of-islam/700E1FE74DCADEAD6D2A2227D17C4964"
@@ -1073,6 +1084,14 @@ Tekke designa una casa de una orden sufí. Se usa también el árabe zawiya, com
 
 **Ṣābiʾa.** Denominación árabe aplicada a comunidades de historia diferente. Los [[sabeos-harran|Sabeos de Harrán]] aparecen con ese nombre en fuentes medievales. La identificación de los sabeos del Corán sigue discutida. [358, 359, 360, 361, 362, 363]
 
+## Śruti, smṛti, ātman y dharma en las tradiciones hindúes
+
+**Śruti y smṛti.** Lo «oído» y lo «recordado», categorías de autoridad usadas en la tradición brahmánica. El corpus védico es *śruti*. Textos épicos como el Mahabharata se incluyen en el campo de la *smṛti* y pueden ejercer una amplia autoridad religiosa. Véanse [[hinduismo/fundamentos/los-vedas|Los Vedas]] y [[hinduismo/fundamentos/mahabharata-y-bhagavad-gita|El Mahabharata y la Bhagavad Gita]]. [364, 365, 366] [367, 368]
+
+**Ātman.** Sí mismo o principio de identidad, según el contexto. La *Bṛhadāraṇyaka* y la *Chāndogya* plantean preguntas diferentes sobre cómo se puede conocer. Véanse [[hinduismo/fundamentos/las-upanishads|Las Upanishads]]. [369, 370, 371, 372]
+
+**Dharma.** Conducta, deber, norma u orden, según la tradición y el pasaje. En la Gita se discute en relación con obligaciones en conflicto y una disciplina de la acción. Véanse [[hinduismo|El hinduismo por épocas]] y [[hinduismo/fundamentos/mahabharata-y-bhagavad-gita|La Bhagavad Gita]]. [366, 373] [368, 374]
+
 ## Fuentes
 
 - Relitree. [Guía para agentes y colaboradores](https://github.com/AlejandroPico/Relitree/blob/main/agentes.md).
@@ -1469,3 +1488,15 @@ Tekke designa una casa de una orden sufí. Se usa también el árabe zawiya, com
 361. University of Leeds. [Quranic Arabic Corpus, texto y traducciones por aleya](https://corpus.quran.com/).
 362. Ibn al-Nadīm, edición y traducción de Bayard Dodge. [The Fihrist of al-Nadīm. A Tenth-Century Survey of Muslim Culture](https://wellcomecollection.org/works/ss46u33r).
 363. Encyclopaedia Iranica. [Mandaeans ii. The Mandaean Religion](https://www.iranicaonline.org/articles/mandaeans/mandaeans-ii-the-mandaean-religion/).
+
+364. Michael Witzel. [The Development of the Vedic Canon and its Schools](https://fid4sa-repository.ub.uni-heidelberg.de/110/1/VedicCanon_1997.pdf).
+365. Indira Gandhi National Centre for the Arts. [Introduction, Vedic Heritage Portal](https://vedicheritage.gov.in/introduction/).
+366. Gavin Flood. [An Introduction to Hinduism](https://books.google.com/books?vid=ISBN0521438780).
+367. Bhandarkar Oriental Research Institute. [Mahabharata, edición crítica](https://bori.ac.in/department/mahabharata/).
+368. Angelika Malinar. [The Bhagavadgita: Doctrines and Contexts](https://www.cambridge.org/core/books/the-bhagavadgita/00C8D5013B722B2C1604160FFFDC54D0).
+369. Patrick Olivelle. [The Early Upanisads: Annotated Text and Translation](https://academic.oup.com/book/50014).
+370. Patrick Olivelle. [Bṛhadāraṇyaka Upaniṣad](https://academic.oup.com/book/50014/chapter-abstract/422709239).
+371. Patrick Olivelle. [Chāndogya Upaniṣad](https://academic.oup.com/book/50014/chapter-abstract/422709244).
+372. Stanford Encyclopedia of Philosophy. [Śaṅkara](https://plato.stanford.edu/entries/shankara/).
+373. Gavin Flood, ed. [The Oxford History of Hinduism: Hindu Practice](https://academic.oup.com/book/36659).
+374. Angelika Malinar. [The Doctrines of the Bhagavadgītā, resumen sistemático](https://www.cambridge.org/core/books/abs/bhagavadgita/doctrines-of-the-bhagavadgita-summary-and-systematic-considerations/2B1C54C0D8D0170DF67FEEE11F505F0B).

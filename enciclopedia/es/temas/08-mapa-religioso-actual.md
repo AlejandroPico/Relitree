@@ -1,8 +1,10 @@
 ---
 estado: borrador
 fase: E01
-palabras: 5915
+palabras: 5982
 fuentes:
+  - "https://www.pewresearch.org/religion/2025/06/09/hindu-population-change/"
+  - "https://pluralism.org/hinduism"
   - "https://cris.tau.ac.il/en/publications/hanif%C4%AByya-and-kaba-an-inquiry-into-the-arabian-pre-islamic-backgr/"
   - "https://books.google.com/books?id=JeDXAAAAMAAJ"
   - "https://www.ucpress.edu/books/muhammad-and-the-empires-of-faith"
@@ -928,6 +930,10 @@ El mapa de la [[arabia-pre|Arabia preislámica]] se basa en lugares y registros 
 
 En [[hanif|Hanifismo]] se localizan biografías atribuidas al Hiyaz y los contextos regionales que las rodean. La [[nabatea|Religión nabatea]] se documenta mediante santuarios, inscripciones y redes como la de Puteoli. En [[sabeos-harran|Sabeos de Harrán]] se distinguen la ciudad, los relatos medievales y la presencia de personas de origen harraniano en Bagdad. [347, 348, 349, 350, 351] [352, 353, 354, 355, 356] [357, 358, 359, 360, 361, 362]
 
+## El hinduismo en la India y en las diásporas
+
+Pew Research Center estima que en 2020 había cerca de 1.200 millones de hindúes, de los que aproximadamente el 95 % residía en la India. La estimación, publicada en 2025, mide afiliación religiosa y permite situar las comunidades de Nepal, Bangladés y las diásporas en el mismo año de referencia. Los censos y encuestas difieren en su capacidad para identificar corrientes internas. Véase [[hinduismo|El hinduismo por épocas]]. [363, 364]
+
 ## Fuentes
 
 - Conrad Hackett y colaboradores. [How the Global Religious Landscape Changed From 2010 to 2020](https://www.pewresearch.org/religion/2025/06/09/how-the-global-religious-landscape-changed-from-2010-to-2020/). Pew Research Center, 2025.
@@ -1318,3 +1324,6 @@ En [[hanif|Hanifismo]] se localizan biografías atribuidas al Hiyaz y los contex
 360. University of St Andrews, MacTutor. [Thābit ibn Qurra](https://mathshistory.st-andrews.ac.uk/Biographies/Thabit/).
 361. Biographical Encyclopedia of Astronomers, ISMI. [Thābit ibn Qurra](https://ismi.mpiwg-berlin.mpg.de/biography/Thabit_ibn_Qurra_BEA.htm).
 362. Centro del Patrimonio Mundial de la UNESCO. [Harran and Şanlıurfa, Lista Indicativa](https://whc.unesco.org/en/tentativelists/1400/).
+
+363. Pew Research Center. [Hindu Population Change, 2010–2020](https://www.pewresearch.org/religion/2025/06/09/hindu-population-change/).
+364. The Pluralism Project, Universidad de Harvard. [Hinduism](https://pluralism.org/hinduism).

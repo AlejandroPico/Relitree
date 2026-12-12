@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="270" viewBox="0 0 900 270" role="img" aria-labelledby="tit desc">
+<title id="tit">El marco del diálogo de la Gita</title><desc id="desc">La conversación en el carro se transmite mediante el relato de Sañjaya. [3,4,6]</desc>
+<rect width="900" height="270" fill="#f8f6ef"/><rect x="16" y="16" width="868" height="238" fill="none" stroke="#cbc5b6"/>
+<path d="M37 84H863" stroke="#785368" stroke-width="2"/><text x="39" y="62" fill="#22252c" font-family="Georgia, serif" font-size="29">El marco del diálogo de la Gita</text>
+<path d="M40 105v118" stroke="#785368" stroke-width="3"/>
+<text x="52" y="122" fill="#785368" font-family="Arial, sans-serif" font-size="13" font-weight="bold">Dhṛtarāṣṭra</text>
+<text x="52" y="151" fill="#22252c" font-family="Georgia, serif" font-size="18">Pregunta y escucha</text>
+<text x="52" y="173" fill="#373a45" font-family="Arial, sans-serif" font-size="14">Rey del linaje Kuru</text>
+<path d="M320 105v118" stroke="#785368" stroke-width="3"/>
+<text x="332" y="122" fill="#785368" font-family="Arial, sans-serif" font-size="13" font-weight="bold">Sañjaya</text>
+<text x="332" y="151" fill="#22252c" font-family="Georgia, serif" font-size="18">Relata el diálogo</text>
+<text x="332" y="173" fill="#373a45" font-family="Arial, sans-serif" font-size="14">Cuenta lo que ocurre en el campo</text>
+<path d="M600 105v118" stroke="#785368" stroke-width="3"/>
+<text x="612" y="122" fill="#785368" font-family="Arial, sans-serif" font-size="13" font-weight="bold">Arjuna y Kṛṣṇa</text>
+<text x="612" y="151" fill="#22252c" font-family="Georgia, serif" font-size="18">Discípulo y maestro</text>
+<text x="612" y="173" fill="#373a45" font-family="Arial, sans-serif" font-size="14">Examinan la obligación y el obrar</text>
+</svg>

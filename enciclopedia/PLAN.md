@@ -650,10 +650,12 @@ Las primeras entregas cubren los movimientos judíos modernos. Los Saduceos se s
 
 ## Fase E34 · Hinduismo y sijismo · Fundamentos
 
-- Hinduismo (artículo principal, por épocas)
-- Los Vedas
-- Las Upanishads
-- El Mahabharata y la Bhagavad Gita
+**Entrega 34.1.** Hinduismo por épocas, Los Vedas, Las Upanishads y El Mahabharata y la Bhagavad Gita. Relitree 1.8.56. Actualizados los seis temas de E01.
+
+- [x] [Hinduismo (artículo principal, por épocas)](es/religiones/hinduismo.md). 10.098 palabras de cuerpo y 11 figuras documentadas.
+- [x] [Los Vedas](es/religiones/hinduismo/fundamentos/los-vedas.md). 5.171 palabras de cuerpo y 3 figuras documentadas.
+- [x] [Las Upanishads](es/religiones/hinduismo/fundamentos/las-upanishads.md). 5.184 palabras de cuerpo y 3 figuras documentadas.
+- [x] [El Mahabharata y la Bhagavad Gita](es/religiones/hinduismo/fundamentos/mahabharata-y-bhagavad-gita.md). 5.247 palabras de cuerpo y 3 figuras documentadas.
 - El Ramayana
 - Los Puranas
 - Dharma, karma, samsara y moksha

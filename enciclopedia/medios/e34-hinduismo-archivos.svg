@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="270" viewBox="0 0 900 270" role="img" aria-labelledby="tit desc">
+<title id="tit">Tres clases de testimonio</title><desc id="desc">Sellos, recitaciones y censos permiten responder preguntas de escala diferente. [3,4,25]</desc>
+<rect width="900" height="270" fill="#f8f6ef"/><rect x="16" y="16" width="868" height="238" fill="none" stroke="#cbc5b6"/>
+<path d="M37 84H863" stroke="#904c30" stroke-width="2"/><text x="39" y="62" fill="#22252c" font-family="Georgia, serif" font-size="29">Tres clases de testimonio</text>
+<path d="M40 105v118" stroke="#904c30" stroke-width="3"/>
+<text x="52" y="122" fill="#904c30" font-family="Arial, sans-serif" font-size="13" font-weight="bold">Arqueología</text>
+<text x="52" y="151" fill="#22252c" font-family="Georgia, serif" font-size="18">Objeto fechado</text>
+<text x="52" y="173" fill="#373a45" font-family="Arial, sans-serif" font-size="14">Contexto, procedencia y asociación</text>
+<path d="M320 105v118" stroke="#904c30" stroke-width="3"/>
+<text x="332" y="122" fill="#904c30" font-family="Arial, sans-serif" font-size="13" font-weight="bold">Tradición oral</text>
+<text x="332" y="151" fill="#22252c" font-family="Georgia, serif" font-size="18">Texto transmitido</text>
+<text x="332" y="173" fill="#373a45" font-family="Arial, sans-serif" font-size="14">Lengua, escuela y recitación</text>
+<path d="M600 105v118" stroke="#904c30" stroke-width="3"/>
+<text x="612" y="122" fill="#904c30" font-family="Arial, sans-serif" font-size="13" font-weight="bold">Estadística</text>
+<text x="612" y="151" fill="#22252c" font-family="Georgia, serif" font-size="18">Encuesta o censo</text>
+<text x="612" y="173" fill="#373a45" font-family="Arial, sans-serif" font-size="14">Año, afiliación y método</text>
+</svg>

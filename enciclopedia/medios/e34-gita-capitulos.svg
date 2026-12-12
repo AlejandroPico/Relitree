@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="270" viewBox="0 0 900 270" role="img" aria-labelledby="tit desc">
+<title id="tit">Recorrido por los dieciocho capítulos</title><desc id="desc">Distribución orientativa de los temas, cuya relación cambia a lo largo del diálogo. [3,4,13]</desc>
+<rect width="900" height="270" fill="#f8f6ef"/><rect x="16" y="16" width="868" height="238" fill="none" stroke="#cbc5b6"/>
+<path d="M37 84H863" stroke="#785368" stroke-width="2"/><text x="39" y="62" fill="#22252c" font-family="Georgia, serif" font-size="29">Recorrido por los dieciocho capítulos</text>
+<path d="M40 105v118" stroke="#785368" stroke-width="3"/>
+<text x="52" y="122" fill="#785368" font-family="Arial, sans-serif" font-size="13" font-weight="bold">Capítulos 1–6</text>
+<text x="52" y="151" fill="#22252c" font-family="Georgia, serif" font-size="18">Crisis y práctica</text>
+<text x="52" y="173" fill="#373a45" font-family="Arial, sans-serif" font-size="14">Acción, renuncia y recogimiento</text>
+<path d="M320 105v118" stroke="#785368" stroke-width="3"/>
+<text x="332" y="122" fill="#785368" font-family="Arial, sans-serif" font-size="13" font-weight="bold">Capítulos 7–12</text>
+<text x="332" y="151" fill="#22252c" font-family="Georgia, serif" font-size="18">Presencia divina</text>
+<text x="332" y="173" fill="#373a45" font-family="Arial, sans-serif" font-size="14">Conocimiento, visión y devoción</text>
+<path d="M600 105v118" stroke="#785368" stroke-width="3"/>
+<text x="612" y="122" fill="#785368" font-family="Arial, sans-serif" font-size="13" font-weight="bold">Capítulos 13–18</text>
+<text x="612" y="151" fill="#22252c" font-family="Georgia, serif" font-size="18">Discernimiento y refugio</text>
+<text x="612" y="173" fill="#373a45" font-family="Arial, sans-serif" font-size="14">Campo, cualidades y decisión</text>
+</svg>

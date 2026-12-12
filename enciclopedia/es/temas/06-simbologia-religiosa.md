@@ -1,8 +1,15 @@
 ---
 estado: borrador
 fase: E01
-palabras: 5842
+palabras: 5927
 fuentes:
+  - "https://academic.oup.com/book/50014/chapter-abstract/422709244"
+  - "https://gretil.sub.uni-goettingen.de/gretil.htm"
+  - "https://plato.stanford.edu/entries/shankara/"
+  - "https://academic.oup.com/book/36659"
+  - "https://whc.unesco.org/es/list/250/"
+  - "https://www.unesco.org/en/articles/great-living-chola-temples"
+  - "https://www.metmuseum.org/art/collection/search/39328"
   - "https://cris.tau.ac.il/en/publications/hanif%C4%AByya-and-kaba-an-inquiry-into-the-arabian-pre-islamic-backgr/"
   - "https://yalebooks.yale.edu/book/9780300181326/the-quran-and-the-bible/"
   - "https://press.princeton.edu/books/ebook/9780691225142/the-hajj-pdf"
@@ -882,6 +889,12 @@ En objetos de la [[arabia-pre|Arabia preislámica]], el creciente con disco y el
 
 La Casa se asocia a la memoria de Abraham e Ismael en los textos estudiados en [[hanif|Hanifismo]]. En la [[nabatea|Religión nabatea]], los betilos pueden incluir rasgos oculares y se interpretan atendiendo a su soporte y emplazamiento. El creciente del nodo de [[sabeos-harran|Sabeos de Harrán]] remite a la iconografía mesopotámica de Sîn. [313, 314, 315] [308, 311, 316] [317, 318, 319]
 
+## La sílaba oṃ y la imagen procesional hindú
+
+En [[hinduismo|el hinduismo]], la grafía devanagari de *oṃ* puede funcionar como signo reconocible, mientras su recitación y sus lecturas meditativas tienen contextos propios. La *Chāndogya* la vincula al canto y la *Māṇḍūkya* la relaciona con modos de experiencia. Véase [[hinduismo/fundamentos/las-upanishads|Las Upanishads]]. [320, 321, 322]
+
+El Naṭarāja muestra a Śiva como señor de la danza. En bronces de época Chola se identifican atributos y posturas a partir del conjunto. La imagen destinada a un recorrido ritual puede adquirir usos diferentes de una pieza estudiada y presentada en un museo. [323, 324, 325, 326]
+
 ## Fuentes
 
 - The Metropolitan Museum of Art. [The Art of South and Southeast Asia: A Resource for Educators](https://resources.metmuseum.org/resources/metpublications/pdf/The_Art_of_South_and_Southeast_Asia_A_Resource_for_Educators.pdf). Apartados de iconografía budista.
@@ -1226,3 +1239,11 @@ La Casa se asocia a la memoria de Abraham e Ismael en los textos estudiados en [
 317. Royal Inscriptions of Babylonia Online. [Corpus de inscripciones neobabilónicas](https://oracc.museum.upenn.edu/ribo/).
 318. Ancient Mesopotamian Gods and Goddesses, ORACC. [Nanna, Suen, Sîn](https://oracc.museum.upenn.edu/amgg/listofdeities/nannasuen/index.html).
 319. Bulletin of the Society for Near Eastern Studies in Japan. [The Worship of Sîn of Ḫarrān in the Neo-Assyrian Era. An Iconographical and Epigraphical Study of His Steles](https://www.jstage.jst.go.jp/article/jorient/63/2/63_135/_article/-char/en).
+
+320. Patrick Olivelle. [Chāndogya Upaniṣad](https://academic.oup.com/book/50014/chapter-abstract/422709244).
+321. Universidad de Gotinga. [GRETIL, textos sánscritos electrónicos](https://gretil.sub.uni-goettingen.de/gretil.htm).
+322. Stanford Encyclopedia of Philosophy. [Śaṅkara](https://plato.stanford.edu/entries/shankara/).
+323. Gavin Flood, ed. [The Oxford History of Hinduism: Hindu Practice](https://academic.oup.com/book/36659).
+324. Centro del Patrimonio Mundial de la UNESCO. [Grandes templos vivientes de la dinastía Chola](https://whc.unesco.org/es/list/250/).
+325. UNESCO. [Great Living Chola Temples, la práctica ritual como patrimonio](https://www.unesco.org/en/articles/great-living-chola-temples).
+326. The Metropolitan Museum of Art. [Śiva como señor de la danza, Naṭarāja](https://www.metmuseum.org/art/collection/search/39328).

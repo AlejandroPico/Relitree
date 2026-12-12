@@ -1,8 +1,16 @@
 ---
 estado: borrador
 fase: E01
-palabras: 6360
+palabras: 6453
 fuentes:
+  - "https://obnb.uk/p16707532-the-rigveda-the-earliest-religious-poetry-of-india"
+  - "https://fid4sa-repository.ub.uni-heidelberg.de/110/1/VedicCanon_1997.pdf"
+  - "https://vedicheritage.gov.in/samhitas/samaveda-samhitas/"
+  - "https://academic.oup.com/book/50014"
+  - "https://academic.oup.com/book/50014/chapter-abstract/422709239"
+  - "https://bori.ac.in/department/mahabharata/"
+  - "https://www.cambridge.org/core/books/the-bhagavadgita/00C8D5013B722B2C1604160FFFDC54D0"
+  - "https://heritage.iitk.ac.in/gitasupersite"
   - "https://corpus.quran.com/qurandictionary.jsp?root=Hnf"
   - "https://ora.ox.ac.uk/objects/uuid%3A2a4e4769-813e-48e9-bf95-c36fdd593c8b"
   - "https://cris.tau.ac.il/en/publications/hanif%C4%AByya-and-kaba-an-inquiry-into-the-arabian-pre-islamic-backgr/"
@@ -964,6 +972,12 @@ Para el [[hanif|Hanifismo]], el Corán y las tradiciones biográficas documentan
 
 Los [[sabeos-harran|Sabeos de Harrán]] se conocen mediante géneros que incluyen epigrafía antigua y escritos árabes medievales. El *Fihrist* y la cronología de al-Bīrūnī conservan información desde perspectivas distintas. [357, 358, 359, 360, 361]
 
+## Recitación, diálogo y epopeya en las tradiciones hindúes
+
+[[hinduismo/fundamentos/los-vedas|Los Vedas]] distinguen cuatro colecciones y varios tipos de texto. La categoría *śruti* reúne composiciones que se enseñaron y conservaron en escuelas de recitación. Un verso rigvédico puede reaparecer en el Sāmaveda como base de un canto, con una función litúrgica particular. [362, 363, 364, 365]
+
+Las [[hinduismo/fundamentos/las-upanishads|Upanishads]] pertenecen a la transmisión védica e incluyen diálogos como los de Maitreyī y Gārgī. La [[hinduismo/fundamentos/mahabharata-y-bhagavad-gita|Bhagavad Gita]] se transmitió dentro del Mahabharata y también como unidad para la recitación y el comentario. Distinguir manuscrito, edición crítica y uso ritual ayuda a situar la autoridad de cada forma de lectura. [366, 367] [368, 369, 370]
+
 ## Fuentes
 
 - UNESCO. [Tradition of Vedic chanting](https://ich.unesco.org/en/RL/vedic-chanting-00062).
@@ -1351,3 +1365,13 @@ Los [[sabeos-harran|Sabeos de Harrán]] se conocen mediante géneros que incluye
 359. Ibn al-Nadīm, edición y traducción de Bayard Dodge. [The Fihrist of al-Nadīm. A Tenth-Century Survey of Muslim Culture](https://wellcomecollection.org/works/ss46u33r).
 360. Al-Bīrūnī, traducción de Edward Sachau. [The Chronology of Ancient Nations](https://en.wikisource.org/wiki/File:The_chronology_of_ancient_nations_%28IA_chronologyofanci00biru%29.djvu).
 361. Royal Inscriptions of Babylonia Online. [Corpus de inscripciones neobabilónicas](https://oracc.museum.upenn.edu/ribo/).
+
+362. Stephanie W. Jamison y Joel P. Brereton. [The Rigveda: The Earliest Religious Poetry of India](https://obnb.uk/p16707532-the-rigveda-the-earliest-religious-poetry-of-india).
+363. Michael Witzel. [The Development of the Vedic Canon and its Schools](https://fid4sa-repository.ub.uni-heidelberg.de/110/1/VedicCanon_1997.pdf).
+364. UNESCO. [Tradition of Vedic chanting](https://ich.unesco.org/en/RL/vedic-chanting-00062).
+365. Indira Gandhi National Centre for the Arts. [Samaveda Saṃhitās](https://vedicheritage.gov.in/samhitas/samaveda-samhitas/).
+366. Patrick Olivelle. [The Early Upanisads: Annotated Text and Translation](https://academic.oup.com/book/50014).
+367. Patrick Olivelle. [Bṛhadāraṇyaka Upaniṣad](https://academic.oup.com/book/50014/chapter-abstract/422709239).
+368. Bhandarkar Oriental Research Institute. [Mahabharata, edición crítica](https://bori.ac.in/department/mahabharata/).
+369. Angelika Malinar. [The Bhagavadgita: Doctrines and Contexts](https://www.cambridge.org/core/books/the-bhagavadgita/00C8D5013B722B2C1604160FFFDC54D0).
+370. Heritage IIT Kanpur. [Gita Supersite, texto y comentarios](https://heritage.iitk.ac.in/gitasupersite).
