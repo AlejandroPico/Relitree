@@ -1,8 +1,22 @@
 ---
 estado: borrador
 fase: E01
-palabras: 6294
+palabras: 6360
 fuentes:
+  - "https://corpus.quran.com/qurandictionary.jsp?root=Hnf"
+  - "https://ora.ox.ac.uk/objects/uuid%3A2a4e4769-813e-48e9-bf95-c36fdd593c8b"
+  - "https://cris.tau.ac.il/en/publications/hanif%C4%AByya-and-kaba-an-inquiry-into-the-arabian-pre-islamic-backgr/"
+  - "https://books.google.com/books?id=JeDXAAAAMAAJ"
+  - "https://www.ucpress.edu/books/muhammad-and-the-empires-of-faith"
+  - "https://research.manchester.ac.uk/en/publications/the-religion-of-the-nabataeans-a-conspectus/"
+  - "https://www.degruyterbrill.com/document/isbn/9789004216235/html"
+  - "https://research.manchester.ac.uk/en/publications/the-nabataean-tomb-inscriptions-of-madain-salih/"
+  - "https://hegraconservation.com/tombs/ign39/"
+  - "https://www.degruyterbrill.com/de/document/isbn/9789004301429/html"
+  - "https://academic.oup.com/book/26886/chapter-abstract/195944987"
+  - "https://wellcomecollection.org/works/ss46u33r"
+  - "https://en.wikisource.org/wiki/File:The_chronology_of_ancient_nations_%28IA_chronologyofanci00biru%29.djvu"
+  - "https://oracc.museum.upenn.edu/ribo/"
   - "https://www.degruyterbrill.com/document/isbn/9789004504271/html"
   - "https://ociana.osu.edu/"
   - "https://arpi.unipi.it/handle/11568/237970"
@@ -944,6 +958,12 @@ En el [[alevismo|Alevismo]], se llama *Buyruk* a obras de normas, relatos y ense
 
 La [[arabia-pre|Arabia preislámica]] conserva inscripciones de voto, de protección funeraria, de consulta ritual y de carácter monumental. Son testimonios de actos y obligaciones en lenguas y escrituras distintas. El Corán y el *Libro de los ídolos* permiten estudiar la polémica y la memoria posteriores de determinados cultos, con fechas y géneros propios. [231, 341, 342, 343, 344, 345, 346, 347]
 
+## Abraham, inscripciones nabateas y fuentes sobre Harrán
+
+Para el [[hanif|Hanifismo]], el Corán y las tradiciones biográficas documentan usos de distinta época de *ḥanīf* y de la vía de Abraham. En la [[nabatea|Religión nabatea]], la epigrafía de culto y funeraria conserva actos, titulares y nombres divinos. [348, 349, 350, 351, 352] [353, 354, 355, 356]
+
+Los [[sabeos-harran|Sabeos de Harrán]] se conocen mediante géneros que incluyen epigrafía antigua y escritos árabes medievales. El *Fihrist* y la cronología de al-Bīrūnī conservan información desde perspectivas distintas. [357, 358, 359, 360, 361]
+
 ## Fuentes
 
 - UNESCO. [Tradition of Vedic chanting](https://ich.unesco.org/en/RL/vedic-chanting-00062).
@@ -1316,3 +1336,18 @@ La [[arabia-pre|Arabia preislámica]] conserva inscripciones de voto, de protecc
 345. G. R. Hawting. [The Idea of Idolatry and the Emergence of Islam](https://www.cambridge.org/core/books/idea-of-idolatry-and-the-emergence-of-islam/3C3931355BB0DC259205F94398382ACA).
 346. Hišām ibn al-Kalbī, traducción de Nabih Amin Faris. [The Book of Idols](https://press.princeton.edu/books/hardcover/9780691653419/the-book-of-idols).
 347. Sapienza Università di Roma. [The Masʾal Oracle. A Survey of an Ancient South Arabian Divinatory Practice](https://iris.uniroma1.it/handle/11573/1696332).
+
+348. University of Leeds. [Quranic Arabic Corpus, concordancia de la raíz ḥnf](https://corpus.quran.com/qurandictionary.jsp?root=Hnf).
+349. Nicolai Sinai. [Key Terms of the Qur’an. A Critical Dictionary](https://ora.ox.ac.uk/objects/uuid%3A2a4e4769-813e-48e9-bf95-c36fdd593c8b).
+350. Uri Rubin. [Ḥanīfiyya and Kaʿba. An Inquiry into the Arabian Pre-Islamic Background of Dīn Ibrāhīm](https://cris.tau.ac.il/en/publications/hanif%C4%AByya-and-kaba-an-inquiry-into-the-arabian-pre-islamic-backgr/).
+351. Ibn Isḥāq e Ibn Hišām, traducción de Alfred Guillaume. [The Life of Muhammad](https://books.google.com/books?id=JeDXAAAAMAAJ).
+352. Sean W. Anthony. [Muhammad and the Empires of Faith. The Making of the Prophet of Islam](https://www.ucpress.edu/books/muhammad-and-the-empires-of-faith).
+353. John F. Healey. [The Religion of the Nabataeans. A Conspectus](https://research.manchester.ac.uk/en/publications/the-religion-of-the-nabataeans-a-conspectus/).
+354. Peter Alpass. [The Religious Life of Nabataea](https://www.degruyterbrill.com/document/isbn/9789004216235/html).
+355. John F. Healey. [The Nabataean Tomb Inscriptions of Mada’in Salih](https://research.manchester.ac.uk/en/publications/the-nabataean-tomb-inscriptions-of-madain-salih/).
+356. Hegra Conservation Project. [IGN 39. Tumba de Kamkam, hija de Wa’ilat](https://hegraconservation.com/tombs/ign39/).
+357. Tamara M. Green. [The City of the Moon God. Religious Traditions of Harran](https://www.degruyterbrill.com/de/document/isbn/9789004301429/html).
+358. Kevin van Bladel. [Hermes and the Ṣābians of Ḥarrān](https://academic.oup.com/book/26886/chapter-abstract/195944987).
+359. Ibn al-Nadīm, edición y traducción de Bayard Dodge. [The Fihrist of al-Nadīm. A Tenth-Century Survey of Muslim Culture](https://wellcomecollection.org/works/ss46u33r).
+360. Al-Bīrūnī, traducción de Edward Sachau. [The Chronology of Ancient Nations](https://en.wikisource.org/wiki/File:The_chronology_of_ancient_nations_%28IA_chronologyofanci00biru%29.djvu).
+361. Royal Inscriptions of Babylonia Online. [Corpus de inscripciones neobabilónicas](https://oracc.museum.upenn.edu/ribo/).

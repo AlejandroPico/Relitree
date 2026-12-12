@@ -633,6 +633,8 @@ Las primeras entregas cubren los movimientos judíos modernos. Los Saduceos se s
 
 **Entrega 33.4.** Politeísmo árabe preislámico. Relitree 1.8.51. Actualizados los seis temas de E01.
 
+**Entrega 33.5.** Hanifismo, Religión nabatea y Sabeos de Harrán. Relitree 1.8.52. Actualizados los seis temas de E01. Cierra E33 con doce fichas completas.
+
 - [x] [Bohras (mustalíes)](es/religiones/bohras.md). 10.042 palabras de cuerpo y diez figuras documentadas.
 - [x] [Nizaríes](es/religiones/nizaries.md). 10.041 palabras de cuerpo y diez figuras documentadas.
 - [x] [Alauismo](es/religiones/alauies.md). 10.038 palabras de cuerpo y diez figuras documentadas.
@@ -642,9 +644,9 @@ Las primeras entregas cubren los movimientos judíos modernos. Los Saduceos se s
 - [x] [Fe bahá'í](es/religiones/bahai.md). 10.143 palabras de cuerpo y diez figuras documentadas.
 - [x] [Alevismo](es/religiones/alevismo.md). 10.219 palabras de cuerpo y diez figuras documentadas.
 - [x] [Politeísmo árabe preislámico](es/religiones/arabia-pre.md). 10.263 palabras de cuerpo, seis fotografías acreditadas y cuatro esquemas documentados.
-- Hanifismo (`hanif`)
-- Religión nabatea (`nabatea`)
-- Sabeos de Harrán (`sabeos-harran`)
+- [x] [Hanifismo](es/religiones/hanif.md). 10.087 palabras de cuerpo y diez figuras documentadas.
+- [x] [Religión nabatea](es/religiones/nabatea.md). 10.096 palabras de cuerpo y diez figuras documentadas.
+- [x] [Sabeos de Harrán](es/religiones/sabeos-harran.md). 10.104 palabras de cuerpo y diez figuras documentadas.
 
 ## Fase E34 · Hinduismo y sijismo · Fundamentos
 

@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="270" viewBox="0 0 900 270" role="img" aria-labelledby="tit desc">
+<title id="tit">Leer el calendario pieza a pieza</title><desc id="desc">Una lista de fiestas contiene datos de fecha, actos y transmisión que conviene cotejar. [1,6,7,8,40]</desc>
+<rect width="900" height="270" fill="#f8f6ef"/><rect x="16" y="16" width="868" height="238" fill="none" stroke="#cbc5b6"/>
+<path d="M37 84H863" stroke="#475875" stroke-width="2"/><text x="39" y="62" fill="#22252c" font-family="Georgia, serif" font-size="29">Leer el calendario pieza a pieza</text>
+<path d="M40 105v118" stroke="#475875" stroke-width="3"/>
+<text x="52" y="122" fill="#475875" font-family="Arial, sans-serif" font-size="13" font-weight="bold">Mes</text>
+<text x="52" y="151" fill="#22252c" font-family="Georgia, serif" font-size="18">Fecha transmitida</text>
+<text x="52" y="173" fill="#373a45" font-family="Arial, sans-serif" font-size="14">El cómputo se interpreta en su</text>
+<text x="52" y="190" fill="#373a45" font-family="Arial, sans-serif" font-size="14">propio calendario</text>
+<path d="M320 105v118" stroke="#475875" stroke-width="3"/>
+<text x="332" y="122" fill="#475875" font-family="Arial, sans-serif" font-size="13" font-weight="bold">Acto</text>
+<text x="332" y="151" fill="#22252c" font-family="Georgia, serif" font-size="18">Ofrenda, reunión o</text>
+<text x="332" y="170" fill="#22252c" font-family="Georgia, serif" font-size="18">lamento</text>
+<text x="332" y="192" fill="#373a45" font-family="Arial, sans-serif" font-size="14">La función depende del lugar y la</text>
+<text x="332" y="209" fill="#373a45" font-family="Arial, sans-serif" font-size="14">fuente</text>
+<path d="M600 105v118" stroke="#475875" stroke-width="3"/>
+<text x="612" y="122" fill="#475875" font-family="Arial, sans-serif" font-size="13" font-weight="bold">Transmisión</text>
+<text x="612" y="151" fill="#22252c" font-family="Georgia, serif" font-size="18">Informante y compilador</text>
+<text x="612" y="173" fill="#373a45" font-family="Arial, sans-serif" font-size="14">El testimonio tiene fecha y</text>
+<text x="612" y="190" fill="#373a45" font-family="Arial, sans-serif" font-size="14">perspectiva</text>
+</svg>

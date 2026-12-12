@@ -395,7 +395,7 @@ haskala|Haskalá|eur|1770|1880|fil|1|rabinico:reforma||Ilustración judía, que 
 jabad|Jabad-Lubavitch|eur|1775||mon|1|jasidismo||Dinastía jasídica de vocación intelectual y misionera, hoy presente en todo el mundo.
 judaismo-humanista|Judaísmo humanista|nam|1963||fil|1|judaismo-reformista:derivacion||Movimiento judío organizado desde 1963 en torno a convicciones humanistas. Sus congregaciones y centros transmiten la historia y la cultura judías mediante el estudio, las fiestas y las ceremonias del ciclo vital.
 # --- Islam ---
-hanif|Hanifismo|opr|500|630|mon|1|arabia-pre|rabinico,cristianismo|Monoteístas árabes anteriores al islam, ni judíos ni cristianos.
+hanif|Hanifismo|opr|500|630|mon|1|||Orientación a Dios atribuida a Abraham en el Corán y aplicada en relatos islámicos a distintos buscadores del Hiyaz anterior a Muhammad.
 mutazila|Mutazilismo|opr|750|1200|mon|1|sunismo||Escuela teológica racionalista que defendía el libre albedrío y el Corán creado.
 hanafi|Escuela hanafí|opr|767||mon|3|sunismo||La escuela jurídica suní más extendida, de Turquía a la India.
 maliki|Escuela malikí|opr|795||mon|3|sunismo||Escuela jurídica basada en la práctica de Medina, dominante en el Magreb y África occidental.
@@ -421,8 +421,8 @@ moorish|Templo de la Ciencia Morisca|nam|1913||sin|1|sunismo||Movimiento afroame
 hurrita|Religión hurrita|opr|-2300|-1200|pol|1|sumeria||Panteón del reino de Mitanni, encabezado por Teshub, dios de la tormenta.
 cibeles|Culto de Cibeles|opr|-700|400|mis|1|hitita||Culto frigio de la Gran Madre y de Atis, llevado a Roma en el 204 a. C.
 armenia-pagana|Paganismo armenio|opr|-600|301|pol|1|irania||Religión de la Armenia antigua, con Aramazd, Anahit y Vahagn.
-sabeos-harran|Sabeos de Harrán|opr|-600|1100|pol|1|babilonica|neoplatonismo,hermetismo|Últimos adoradores de los astros de Mesopotamia, tolerados bajo el islam.
-nabatea|Religión nabatea|opr|-300|400|pol|1|arabia-pre||Cultos de Petra a Dushara y Al-Uzza.
+sabeos-harran|Sabeos de Harrán|opr|-600|1100|pol|1|babilonica|hermetismo|Tradiciones de Harrán, desde el culto antiguo a Sîn hasta las comunidades llamadas sabeas en fuentes islámicas medievales.
+nabatea|Religión nabatea|opr|-300|400|pol|1|arabia-pre||Cultos de Petra, Hegra y otras regiones nabateas, conocidos por templos, betilos e inscripciones. Incluyen devociones a Dusares, Allat, al-‘Uzzá y Manat.
 vasca|Mitología vasca|eur|-2000|1200|ani|1|eur-neo||Creencias precristianas del País Vasco, con Mari, Sugaar y los genios del bosque.
 tracia|Religión tracia|eur|-1000|400|pol|1|pie||Cultos de tracios y dacios, con el jinete tracio y el dios Zalmoxis.
 ibera|Religión íbera|eur|-600|-50|pol|1|eur-neo|fenicia,griega|Santuarios, exvotos y damas oferentes de los pueblos íberos del Levante y el sur peninsular.

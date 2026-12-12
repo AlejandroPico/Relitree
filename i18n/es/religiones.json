@@ -1966,7 +1966,7 @@
  "hanif": {
   "nombre": "Hanifismo",
   "alias": [],
-  "resumen": "Monoteístas árabes anteriores al islam, ni judíos ni cristianos."
+  "resumen": "Orientación a Dios atribuida a Abraham en el Corán y aplicada en relatos islámicos a distintos buscadores del Hiyaz anterior a Muhammad."
  },
  "mutazila": {
   "nombre": "Mutazilismo",
@@ -2125,12 +2125,12 @@
  "sabeos-harran": {
   "nombre": "Sabeos de Harrán",
   "alias": [],
-  "resumen": "Últimos adoradores de los astros de Mesopotamia, tolerados bajo el islam."
+  "resumen": "Tradiciones de Harrán, desde el culto antiguo a Sîn hasta las comunidades llamadas sabeas en fuentes islámicas medievales."
  },
  "nabatea": {
   "nombre": "Religión nabatea",
   "alias": [],
-  "resumen": "Cultos de Petra a Dushara y Al-Uzza."
+  "resumen": "Cultos de Petra, Hegra y otras regiones nabateas, conocidos por templos, betilos e inscripciones. Incluyen devociones a Dusares, Allat, al-‘Uzzá y Manat."
  },
  "vasca": {
   "nombre": "Mitología vasca",

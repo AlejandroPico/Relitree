@@ -5,20 +5,12 @@
   "fin": 630,
   "tipo": "mon",
   "importancia": 1,
-  "padres": [
-    {
-      "id": "arabia-pre",
-      "relacion": "derivacion"
-    }
-  ],
-  "influencias": [
-    "rabinico",
-    "cristianismo"
-  ],
+  "padres": [],
+  "influencias": [],
   "icono": {
     "archivo": "icono.svg",
     "fuente": "propio",
-    "motivo": "cubo sagrado de piedra",
+    "motivo": "Cubo alusivo a la Kaaba en la memoria abrahámica",
     "licencia": "Dibujo original de Relitree",
     "autor": "Relitree"
   }

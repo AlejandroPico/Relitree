@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="270" viewBox="0 0 900 270" role="img" aria-labelledby="tit desc">
+<title id="tit">Cuatro trayectorias en la biografía</title><desc id="desc">La escena de la búsqueda se transmite en la biografía. Los desenlaces tienen evidencia desigual. [5,6,7,8,9]</desc>
+<rect width="900" height="270" fill="#f8f6ef"/><rect x="16" y="16" width="868" height="238" fill="none" stroke="#cbc5b6"/>
+<path d="M37 84H863" stroke="#775b35" stroke-width="2"/><text x="39" y="62" fill="#22252c" font-family="Georgia, serif" font-size="29">Cuatro trayectorias en la biografía</text>
+<path d="M40 105v118" stroke="#775b35" stroke-width="3"/>
+<text x="52" y="122" fill="#775b35" font-family="Arial, sans-serif" font-size="13" font-weight="bold">Zayd</text>
+<text x="52" y="151" fill="#22252c" font-family="Georgia, serif" font-size="18">Religión de Abraham</text>
+<text x="52" y="173" fill="#373a45" font-family="Arial, sans-serif" font-size="14">El relato destaca su objeción al</text>
+<text x="52" y="190" fill="#373a45" font-family="Arial, sans-serif" font-size="14">sacrificio</text>
+<path d="M320 105v118" stroke="#775b35" stroke-width="3"/>
+<text x="332" y="122" fill="#775b35" font-family="Arial, sans-serif" font-size="13" font-weight="bold">Waraqa</text>
+<text x="332" y="151" fill="#22252c" font-family="Georgia, serif" font-size="18">Cristianismo y Escrituras</text>
+<text x="332" y="173" fill="#373a45" font-family="Arial, sans-serif" font-size="14">La tradición le atribuye un</text>
+<text x="332" y="190" fill="#373a45" font-family="Arial, sans-serif" font-size="14">reconocimiento temprano</text>
+<path d="M600 105v118" stroke="#775b35" stroke-width="3"/>
+<text x="612" y="122" fill="#775b35" font-family="Arial, sans-serif" font-size="13" font-weight="bold">ʿUbayd Allāh y ʿUṯmān</text>
+<text x="612" y="151" fill="#22252c" font-family="Georgia, serif" font-size="18">Itinerarios distintos</text>
+<text x="612" y="173" fill="#373a45" font-family="Arial, sans-serif" font-size="14">Aksum y el entorno de Bizancio</text>
+</svg>

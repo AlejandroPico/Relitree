@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="270" viewBox="0 0 900 270" role="img" aria-labelledby="tit desc">
+<title id="tit">La tumba de Kamkam y Kulaybat</title><desc id="desc">El texto de IGN 39 permite relacionar la propiedad familiar, el culto y la datación regia. [5,6,23]</desc>
+<rect width="900" height="270" fill="#f8f6ef"/><rect x="16" y="16" width="868" height="238" fill="none" stroke="#cbc5b6"/>
+<path d="M37 84H863" stroke="#8a4d39" stroke-width="2"/><text x="39" y="62" fill="#22252c" font-family="Georgia, serif" font-size="29">La tumba de Kamkam y Kulaybat</text>
+<path d="M40 105v118" stroke="#8a4d39" stroke-width="3"/>
+<text x="52" y="122" fill="#8a4d39" font-family="Arial, sans-serif" font-size="13" font-weight="bold">Titulares</text>
+<text x="52" y="151" fill="#22252c" font-family="Georgia, serif" font-size="18">Dos generaciones</text>
+<text x="52" y="173" fill="#373a45" font-family="Arial, sans-serif" font-size="14">Las fundadoras destinan el recinto</text>
+<text x="52" y="190" fill="#373a45" font-family="Arial, sans-serif" font-size="14">a su descendencia</text>
+<path d="M320 105v118" stroke="#8a4d39" stroke-width="3"/>
+<text x="332" y="122" fill="#8a4d39" font-family="Arial, sans-serif" font-size="13" font-weight="bold">Garantías</text>
+<text x="332" y="151" fill="#22252c" font-family="Georgia, serif" font-size="18">Nombres divinos y</text>
+<text x="332" y="170" fill="#22252c" font-family="Georgia, serif" font-size="18">sanciones</text>
+<text x="332" y="192" fill="#373a45" font-family="Arial, sans-serif" font-size="14">Se fijan condiciones de uso y</text>
+<text x="332" y="209" fill="#373a45" font-family="Arial, sans-serif" font-size="14">excepciones</text>
+<path d="M600 105v118" stroke="#8a4d39" stroke-width="3"/>
+<text x="612" y="122" fill="#8a4d39" font-family="Arial, sans-serif" font-size="13" font-weight="bold">Fecha</text>
+<text x="612" y="151" fill="#22252c" font-family="Georgia, serif" font-size="18">Tebet, año noveno de</text>
+<text x="612" y="170" fill="#22252c" font-family="Georgia, serif" font-size="18">Aretas</text>
+<text x="612" y="192" fill="#373a45" font-family="Arial, sans-serif" font-size="14">Referencia al calendario y al</text>
+<text x="612" y="209" fill="#373a45" font-family="Arial, sans-serif" font-size="14">reinado</text>
+</svg>

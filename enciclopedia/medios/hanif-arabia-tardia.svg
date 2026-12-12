@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="270" viewBox="0 0 900 270" role="img" aria-labelledby="tit desc">
+<title id="tit">Tres ámbitos de contacto</title><desc id="desc">Los contextos regionales se conocen con fuentes distintas de las biografías de La Meca. [13,14,15,16,24]</desc>
+<rect width="900" height="270" fill="#f8f6ef"/><rect x="16" y="16" width="868" height="238" fill="none" stroke="#cbc5b6"/>
+<path d="M37 84H863" stroke="#775b35" stroke-width="2"/><text x="39" y="62" fill="#22252c" font-family="Georgia, serif" font-size="29">Tres ámbitos de contacto</text>
+<path d="M40 105v118" stroke="#775b35" stroke-width="3"/>
+<text x="52" y="122" fill="#775b35" font-family="Arial, sans-serif" font-size="13" font-weight="bold">Sur</text>
+<text x="52" y="151" fill="#22252c" font-family="Georgia, serif" font-size="18">Himyar y Aksum</text>
+<text x="52" y="173" fill="#373a45" font-family="Arial, sans-serif" font-size="14">Fórmulas regias judías, cristianas</text>
+<text x="52" y="190" fill="#373a45" font-family="Arial, sans-serif" font-size="14">y monoteístas</text>
+<path d="M320 105v118" stroke="#775b35" stroke-width="3"/>
+<text x="332" y="122" fill="#775b35" font-family="Arial, sans-serif" font-size="13" font-weight="bold">Hiyaz</text>
+<text x="332" y="151" fill="#22252c" font-family="Georgia, serif" font-size="18">La Meca y Taif</text>
+<text x="332" y="173" fill="#373a45" font-family="Arial, sans-serif" font-size="14">Tradiciones biográficas, epigrafía</text>
+<text x="332" y="190" fill="#373a45" font-family="Arial, sans-serif" font-size="14">y poesía</text>
+<path d="M600 105v118" stroke="#775b35" stroke-width="3"/>
+<text x="612" y="122" fill="#775b35" font-family="Arial, sans-serif" font-size="13" font-weight="bold">Norte</text>
+<text x="612" y="151" fill="#22252c" font-family="Georgia, serif" font-size="18">Fronteras de los imperios</text>
+<text x="612" y="173" fill="#373a45" font-family="Arial, sans-serif" font-size="14">Comunidades cristianas y redes de</text>
+<text x="612" y="190" fill="#373a45" font-family="Arial, sans-serif" font-size="14">movilidad</text>
+</svg>

@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="270" viewBox="0 0 900 270" role="img" aria-labelledby="tit desc">
+<title id="tit">Del reino a la Antigüedad tardía</title><desc id="desc">La anexión cambió el gobierno. Las prácticas tuvieron cronologías propias según la localidad. [2,3,12,17,24,32]</desc>
+<rect width="900" height="270" fill="#f8f6ef"/><rect x="16" y="16" width="868" height="238" fill="none" stroke="#cbc5b6"/>
+<path d="M37 84H863" stroke="#8a4d39" stroke-width="2"/><text x="39" y="62" fill="#22252c" font-family="Georgia, serif" font-size="29">Del reino a la Antigüedad tardía</text>
+<path d="M40 105v118" stroke="#8a4d39" stroke-width="3"/>
+<text x="52" y="122" fill="#8a4d39" font-family="Arial, sans-serif" font-size="13" font-weight="bold">Hasta 106</text>
+<text x="52" y="151" fill="#22252c" font-family="Georgia, serif" font-size="18">Reino nabateo</text>
+<text x="52" y="173" fill="#373a45" font-family="Arial, sans-serif" font-size="14">Corte e inscripciones fechadas por</text>
+<text x="52" y="190" fill="#373a45" font-family="Arial, sans-serif" font-size="14">reinado</text>
+<path d="M320 105v118" stroke="#8a4d39" stroke-width="3"/>
+<text x="332" y="122" fill="#8a4d39" font-family="Arial, sans-serif" font-size="13" font-weight="bold">Desde 106</text>
+<text x="332" y="151" fill="#22252c" font-family="Georgia, serif" font-size="18">Provincia de Arabia</text>
+<text x="332" y="173" fill="#373a45" font-family="Arial, sans-serif" font-size="14">Administración y repertorios</text>
+<text x="332" y="190" fill="#373a45" font-family="Arial, sans-serif" font-size="14">cívicos romanos</text>
+<path d="M600 105v118" stroke="#8a4d39" stroke-width="3"/>
+<text x="612" y="122" fill="#8a4d39" font-family="Arial, sans-serif" font-size="13" font-weight="bold">Antigüedad tardía</text>
+<text x="612" y="151" fill="#22252c" font-family="Georgia, serif" font-size="18">Nuevas comunidades</text>
+<text x="612" y="173" fill="#373a45" font-family="Arial, sans-serif" font-size="14">Iglesias y documentos de ocupación</text>
+</svg>

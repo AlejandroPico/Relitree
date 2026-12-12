@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="270" viewBox="0 0 900 270" role="img" aria-labelledby="tit desc">
+<title id="tit">Tres planos de la memoria ritual</title><desc id="desc">Consagración, relatos sobre buscadores y calendario se documentan en testimonios diferentes. [5,10,18,19,25]</desc>
+<rect width="900" height="270" fill="#f8f6ef"/><rect x="16" y="16" width="868" height="238" fill="none" stroke="#cbc5b6"/>
+<path d="M37 84H863" stroke="#775b35" stroke-width="2"/><text x="39" y="62" fill="#22252c" font-family="Georgia, serif" font-size="29">Tres planos de la memoria ritual</text>
+<path d="M40 105v118" stroke="#775b35" stroke-width="3"/>
+<text x="52" y="122" fill="#775b35" font-family="Arial, sans-serif" font-size="13" font-weight="bold">Escritura</text>
+<text x="52" y="151" fill="#22252c" font-family="Georgia, serif" font-size="18">La Casa de Abraham e</text>
+<text x="52" y="170" fill="#22252c" font-family="Georgia, serif" font-size="18">Ismael</text>
+<text x="52" y="192" fill="#373a45" font-family="Arial, sans-serif" font-size="14">El relato sitúa la consagración en</text>
+<text x="52" y="209" fill="#373a45" font-family="Arial, sans-serif" font-size="14">la historia sagrada</text>
+<path d="M320 105v118" stroke="#775b35" stroke-width="3"/>
+<text x="332" y="122" fill="#775b35" font-family="Arial, sans-serif" font-size="13" font-weight="bold">Biografía</text>
+<text x="332" y="151" fill="#22252c" font-family="Georgia, serif" font-size="18">La orientación de Zayd</text>
+<text x="332" y="173" fill="#373a45" font-family="Arial, sans-serif" font-size="14">Los relatos describen decisiones</text>
+<text x="332" y="190" fill="#373a45" font-family="Arial, sans-serif" font-size="14">personales</text>
+<path d="M600 105v118" stroke="#775b35" stroke-width="3"/>
+<text x="612" y="122" fill="#775b35" font-family="Arial, sans-serif" font-size="13" font-weight="bold">Calendario islámico</text>
+<text x="612" y="151" fill="#22252c" font-family="Georgia, serif" font-size="18">Peregrinación y</text>
+<text x="612" y="170" fill="#22252c" font-family="Georgia, serif" font-size="18">conmemoración</text>
+<text x="612" y="192" fill="#373a45" font-family="Arial, sans-serif" font-size="14">La práctica posterior tiene reglas</text>
+<text x="612" y="209" fill="#373a45" font-family="Arial, sans-serif" font-size="14">propias</text>
+</svg>

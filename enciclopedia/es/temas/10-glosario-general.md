@@ -1,8 +1,21 @@
 ---
 estado: borrador
 fase: E01
-palabras: 5995
+palabras: 6050
 fuentes:
+  - "https://corpus.quran.com/qurandictionary.jsp?root=Hnf"
+  - "https://ora.ox.ac.uk/objects/uuid%3A2a4e4769-813e-48e9-bf95-c36fdd593c8b"
+  - "https://www.cambridge.org/core/journals/bulletin-of-the-school-of-oriental-and-african-studies/article/abs/nasrani-n-and-hanif-studies-on-the-religious-vocabulary-of-christianity-and-of-islam/700E1FE74DCADEAD6D2A2227D17C4964"
+  - "https://academic.oup.com/jss/article-abstract/56/2/345/1678716"
+  - "https://www.degruyterbrill.com/document/isbn/9789004216235/html"
+  - "https://research.manchester.ac.uk/en/publications/the-nabataean-tomb-inscriptions-of-madain-salih/"
+  - "https://www.cambridge.org/core/journals/antiquity/article/submerged-nabataean-temple-in-puteoli-at-pozzuoli-italy-first-campaign-of-underwater-research/446AE61E8E3ECBC6CFA7DF6239452967"
+  - "https://www.iranicaonline.org/articles/harran/"
+  - "https://academic.oup.com/book/26886/chapter-abstract/195944987"
+  - "https://www.bahai-library.com/buck_identity_sabiuns"
+  - "https://corpus.quran.com/"
+  - "https://wellcomecollection.org/works/ss46u33r"
+  - "https://www.iranicaonline.org/articles/mandaeans/mandaeans-ii-the-mandaean-religion/"
   - "https://arpi.unipi.it/handle/11568/237970"
   - "https://onlinelibrary.wiley.com/doi/10.1111/j.1600-0471.2000.aae110106.x"
   - "https://biblio.ugent.be/publication/01GQ76AQM19SQC2TMS6NNT6F01"
@@ -1054,6 +1067,12 @@ Tekke designa una casa de una orden sufí. Se usa también el árabe zawiya, com
 
 **Betilo.** Piedra vinculada al culto por su ubicación, inscripción o empleo. En la [[arabia-pre|Arabia preislámica]] se estudian casos nabateos bien contextualizados. **Ẓll.** Nombre de un acto ritual documentado en el oasis de Dadan, frecuentemente en relación con Dhu Ghabat. **Musnad.** Denominación de la escritura monumental sudarábiga. [346, 347, 348, 349, 350]
 
+## Ḥanīf, Dusares y ṣābiʾa
+
+**Ḥanīf.** Calificación coránica de orientación a Dios, con Abraham como referente. Véase [[hanif|Hanifismo]]. **Dusares.** Divinidad atestiguada en Petra, Hegra y otros contextos de la [[nabatea|Religión nabatea]]. [351, 352, 353, 354] [349, 355, 356, 357]
+
+**Ṣābiʾa.** Denominación árabe aplicada a comunidades de historia diferente. Los [[sabeos-harran|Sabeos de Harrán]] aparecen con ese nombre en fuentes medievales. La identificación de los sabeos del Corán sigue discutida. [358, 359, 360, 361, 362, 363]
+
 ## Fuentes
 
 - Relitree. [Guía para agentes y colaboradores](https://github.com/AlejandroPico/Relitree/blob/main/agentes.md).
@@ -1436,3 +1455,17 @@ Tekke designa una casa de una orden sufí. Se usa también el árabe zawiya, com
 348. Fokelien Kootstra. [The Ẓll of Ancient Dadān. Ritual and Documentary Practice](https://biblio.ugent.be/publication/01GQ76AQM19SQC2TMS6NNT6F01).
 349. John F. Healey. [The Religion of the Nabataeans. A Conspectus](https://research.manchester.ac.uk/en/publications/the-religion-of-the-nabataeans-a-conspectus/).
 350. Robert Wenning. [The Betyls of Petra](https://www.journals.uchicago.edu/doi/10.2307/1357633).
+
+351. University of Leeds. [Quranic Arabic Corpus, concordancia de la raíz ḥnf](https://corpus.quran.com/qurandictionary.jsp?root=Hnf).
+352. Nicolai Sinai. [Key Terms of the Qur’an. A Critical Dictionary](https://ora.ox.ac.uk/objects/uuid%3A2a4e4769-813e-48e9-bf95-c36fdd593c8b).
+353. François de Blois. [Naṣrānī and ḥanīf. Studies on the Religious Vocabulary of Christianity and of Islam](https://www.cambridge.org/core/journals/bulletin-of-the-school-of-oriental-and-african-studies/article/abs/nasrani-n-and-hanif-studies-on-the-religious-vocabulary-of-christianity-and-of-islam/700E1FE74DCADEAD6D2A2227D17C4964).
+354. Mun’im Sirry. [The Early Development of the Quranic Ḥanīf](https://academic.oup.com/jss/article-abstract/56/2/345/1678716).
+355. Peter Alpass. [The Religious Life of Nabataea](https://www.degruyterbrill.com/document/isbn/9789004216235/html).
+356. John F. Healey. [The Nabataean Tomb Inscriptions of Mada’in Salih](https://research.manchester.ac.uk/en/publications/the-nabataean-tomb-inscriptions-of-madain-salih/).
+357. Antiquity. [The Submerged Nabataean Temple in Puteoli at Pozzuoli, Italy](https://www.cambridge.org/core/journals/antiquity/article/submerged-nabataean-temple-in-puteoli-at-pozzuoli-italy-first-campaign-of-underwater-research/446AE61E8E3ECBC6CFA7DF6239452967).
+358. Clifford Edmund Bosworth, Encyclopaedia Iranica. [Ḥarrān](https://www.iranicaonline.org/articles/harran/).
+359. Kevin van Bladel. [Hermes and the Ṣābians of Ḥarrān](https://academic.oup.com/book/26886/chapter-abstract/195944987).
+360. Christopher Buck. [The Identity of the Ṣābiʾūn. An Historical Quest](https://www.bahai-library.com/buck_identity_sabiuns).
+361. University of Leeds. [Quranic Arabic Corpus, texto y traducciones por aleya](https://corpus.quran.com/).
+362. Ibn al-Nadīm, edición y traducción de Bayard Dodge. [The Fihrist of al-Nadīm. A Tenth-Century Survey of Muslim Culture](https://wellcomecollection.org/works/ss46u33r).
+363. Encyclopaedia Iranica. [Mandaeans ii. The Mandaean Religion](https://www.iranicaonline.org/articles/mandaeans/mandaeans-ii-the-mandaean-religion/).

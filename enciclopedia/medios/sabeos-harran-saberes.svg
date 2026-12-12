@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="270" viewBox="0 0 900 270" role="img" aria-labelledby="tit desc">
+<title id="tit">Trayectorias de Harrán y Bagdad</title><desc id="desc">Los escritos científicos y administrativos documentan contactos de personas con profesiones distintas. [3,15,16,22,27,29,46]</desc>
+<rect width="900" height="270" fill="#f8f6ef"/><rect x="16" y="16" width="868" height="238" fill="none" stroke="#cbc5b6"/>
+<path d="M37 84H863" stroke="#475875" stroke-width="2"/><text x="39" y="62" fill="#22252c" font-family="Georgia, serif" font-size="29">Trayectorias de Harrán y Bagdad</text>
+<path d="M40 105v118" stroke="#475875" stroke-width="3"/>
+<text x="52" y="122" fill="#475875" font-family="Arial, sans-serif" font-size="13" font-weight="bold">Thābit ibn Qurra</text>
+<text x="52" y="151" fill="#22252c" font-family="Georgia, serif" font-size="18">Traducción y matemática</text>
+<text x="52" y="173" fill="#373a45" font-family="Arial, sans-serif" font-size="14">Redes de patronazgo y transmisión</text>
+<text x="52" y="190" fill="#373a45" font-family="Arial, sans-serif" font-size="14">de textos</text>
+<path d="M320 105v118" stroke="#475875" stroke-width="3"/>
+<text x="332" y="122" fill="#475875" font-family="Arial, sans-serif" font-size="13" font-weight="bold">Al-Battānī</text>
+<text x="332" y="151" fill="#22252c" font-family="Georgia, serif" font-size="18">Astronomía</text>
+<text x="332" y="173" fill="#373a45" font-family="Arial, sans-serif" font-size="14">Observación y tablas en su propio</text>
+<text x="332" y="190" fill="#373a45" font-family="Arial, sans-serif" font-size="14">contexto</text>
+<path d="M600 105v118" stroke="#475875" stroke-width="3"/>
+<text x="612" y="122" fill="#475875" font-family="Arial, sans-serif" font-size="13" font-weight="bold">Ibn Hilāl</text>
+<text x="612" y="151" fill="#22252c" font-family="Georgia, serif" font-size="18">Cancillería</text>
+<text x="612" y="173" fill="#373a45" font-family="Arial, sans-serif" font-size="14">Correspondencia y pertenencia</text>
+<text x="612" y="190" fill="#373a45" font-family="Arial, sans-serif" font-size="14">religiosa</text>
+</svg>

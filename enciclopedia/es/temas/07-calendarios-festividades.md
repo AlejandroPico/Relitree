@@ -1,8 +1,20 @@
 ---
 estado: borrador
 fase: E01
-palabras: 5715
+palabras: 5781
 fuentes:
+  - "https://cris.tau.ac.il/en/publications/hanif%C4%AByya-and-kaba-an-inquiry-into-the-arabian-pre-islamic-backgr/"
+  - "https://press.princeton.edu/books/ebook/9780691225142/the-hajj-pdf"
+  - "https://research.manchester.ac.uk/en/publications/the-nabataean-tomb-inscriptions-of-madain-salih/"
+  - "https://academic.oup.com/edited-volume/61673/chapter-abstract/548509595"
+  - "https://rpc.ashmus.ox.ac.uk/"
+  - "https://hegraconservation.com/tombs/ign39/"
+  - "https://almuslih.org/wp-content/uploads/Library/Peterson%2C%20S%20-%20The%20Cult%20of%20Dushara.pdf"
+  - "https://www.degruyterbrill.com/de/document/isbn/9789004301429/html"
+  - "https://wellcomecollection.org/works/ss46u33r"
+  - "https://en.wikisource.org/wiki/File:The_chronology_of_ancient_nations_%28IA_chronologyofanci00biru%29.djvu"
+  - "https://pages.charlotte.edu/john-reeves/wp-content/uploads/sites/521/2013/04/biruni-on-the-sabians.pdf"
+  - "https://www.jstage.jst.go.jp/article/orient/59/0/59_91/_article/-char/en"
   - "https://www.degruyterbrill.com/document/isbn/9789004504271/html"
   - "https://ociana.osu.edu/"
   - "https://arpi.unipi.it/handle/11568/237970"
@@ -864,6 +876,12 @@ Los ayunos de muharrem de muchas comunidades del [[alevismo|Alevismo]] recuerdan
 
 En la [[arabia-pre|Arabia preislámica]], las inscripciones de santuarios del sur, una mención safáitica del viaje a Sīʿ y los testimonios del Hiyaz documentan tradiciones de peregrinación con ámbitos propios. Los meses sagrados y el *nasīʾ* se interpretan distinguiendo los pasajes coránicos, las explicaciones literarias y la epigrafía regional. [294, 295, 296, 297, 298, 299, 300]
 
+## Peregrinación, cronología regia y fiestas de Harrán
+
+Para el [[hanif|Hanifismo]], la memoria abrahámica de La Meca se distingue de la regulación islámica de la peregrinación. En la [[nabatea|Religión nabatea]], las inscripciones de Hegra permiten fechar por mes y reinado. Las competiciones de Bostra se documentan en época provincial. [299, 300, 301, 302] [303, 304, 305, 306, 307]
+
+Para los [[sabeos-harran|Sabeos de Harrán]], las listas de fiestas transmitidas por autores árabes deben leerse según el calendario, el informante y la fecha de compilación. [308, 309, 310, 311, 312]
+
 ## Fuentes
 
 - U.S. Naval Observatory. [Introduction to Calendars](https://aa.usno.navy.mil/faq/calendars).
@@ -1187,3 +1205,16 @@ En la [[arabia-pre|Arabia preislámica]], las inscripciones de santuarios del su
 298. Nicolai Sinai. [Key Terms of the Qur’an. A Critical Dictionary](https://ora.ox.ac.uk/objects/uuid%3A2a4e4769-813e-48e9-bf95-c36fdd593c8b).
 299. Suleyman Dost. [Pilgrimage in Pre-Islamic Arabia. Continuity and Rupture from Epigraphic Texts to the Qur’an](https://www.degruyterbrill.com/document/doi/10.1515/mill-2023-0003/html).
 300. Peter Webb. [The Hajj Before Muhammad. The Early Evidence in Poetry and Hadith](https://www.degruyterbrill.com/document/doi/10.1515/mill-2023-0004/pdf).
+
+301. Uri Rubin. [Ḥanīfiyya and Kaʿba. An Inquiry into the Arabian Pre-Islamic Background of Dīn Ibrāhīm](https://cris.tau.ac.il/en/publications/hanif%C4%AByya-and-kaba-an-inquiry-into-the-arabian-pre-islamic-backgr/).
+302. F. E. Peters. [The Hajj. The Muslim Pilgrimage to Mecca and the Holy Places](https://press.princeton.edu/books/ebook/9780691225142/the-hajj-pdf).
+303. John F. Healey. [The Nabataean Tomb Inscriptions of Mada’in Salih](https://research.manchester.ac.uk/en/publications/the-nabataean-tomb-inscriptions-of-madain-salih/).
+304. Oxford Classical Dictionary. [Bostra](https://academic.oup.com/edited-volume/61673/chapter-abstract/548509595).
+305. British Museum y Ashmolean Museum. [Roman Provincial Coinage Online](https://rpc.ashmus.ox.ac.uk/).
+306. Hegra Conservation Project. [IGN 39. Tumba de Kamkam, hija de Wa’ilat](https://hegraconservation.com/tombs/ign39/).
+307. Stephanie Bowers Peterson. [The Cult of Dushara and the Roman Annexation of Nabataea](https://almuslih.org/wp-content/uploads/Library/Peterson%2C%20S%20-%20The%20Cult%20of%20Dushara.pdf).
+308. Tamara M. Green. [The City of the Moon God. Religious Traditions of Harran](https://www.degruyterbrill.com/de/document/isbn/9789004301429/html).
+309. Ibn al-Nadīm, edición y traducción de Bayard Dodge. [The Fihrist of al-Nadīm. A Tenth-Century Survey of Muslim Culture](https://wellcomecollection.org/works/ss46u33r).
+310. Al-Bīrūnī, traducción de Edward Sachau. [The Chronology of Ancient Nations](https://en.wikisource.org/wiki/File:The_chronology_of_ancient_nations_%28IA_chronologyofanci00biru%29.djvu).
+311. John C. Reeves, University of North Carolina at Charlotte. [Bīrūnī on the Ṣābians](https://pages.charlotte.edu/john-reeves/wp-content/uploads/sites/521/2013/04/biruni-on-the-sabians.pdf).
+312. Orient. [Continuity and Transformation of the Weeping Ritual Focusing on the Tammūz Ritual during the Islamic Period](https://www.jstage.jst.go.jp/article/orient/59/0/59_91/_article/-char/en).

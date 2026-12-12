@@ -1,8 +1,15 @@
 ---
 estado: borrador
 fase: E01
-palabras: 5791
+palabras: 5842
 fuentes:
+  - "https://cris.tau.ac.il/en/publications/hanif%C4%AByya-and-kaba-an-inquiry-into-the-arabian-pre-islamic-backgr/"
+  - "https://yalebooks.yale.edu/book/9780300181326/the-quran-and-the-bible/"
+  - "https://press.princeton.edu/books/ebook/9780691225142/the-hajj-pdf"
+  - "https://www.ocla.ox.ac.uk/khirbet-et-tannur-nabataean-temple-project-jordan"
+  - "https://oracc.museum.upenn.edu/ribo/"
+  - "https://oracc.museum.upenn.edu/amgg/listofdeities/nannasuen/index.html"
+  - "https://www.jstage.jst.go.jp/article/jorient/63/2/63_135/_article/-char/en"
   - "https://www.monumentaorientalia.org/PDF%20PPT%20DOC/YEMEN/Antonini%202012%20south%20arabian%20religious.pdf"
   - "https://research.manchester.ac.uk/en/publications/the-religion-of-the-nabataeans-a-conspectus/"
   - "https://www.metmuseum.org/art/collection/search/324255"
@@ -871,6 +878,10 @@ En el [[alevismo|Alevismo]], Zülfikâr remite a Alí y se comparte con otros re
 
 En objetos de la [[arabia-pre|Arabia preislámica]], el creciente con disco y el íbice están documentados especialmente en repertorios del sur, con usos votivos o decorativos que dependen del soporte. Los betilos del ámbito nabateo se interpretan mediante su emplazamiento, otras figuras y las inscripciones asociadas. [307, 308, 309, 310, 311, 312]
 
+## La Casa, los nichos de Petra y el creciente de Harrán
+
+La Casa se asocia a la memoria de Abraham e Ismael en los textos estudiados en [[hanif|Hanifismo]]. En la [[nabatea|Religión nabatea]], los betilos pueden incluir rasgos oculares y se interpretan atendiendo a su soporte y emplazamiento. El creciente del nodo de [[sabeos-harran|Sabeos de Harrán]] remite a la iconografía mesopotámica de Sîn. [313, 314, 315] [308, 311, 316] [317, 318, 319]
+
 ## Fuentes
 
 - The Metropolitan Museum of Art. [The Art of South and Southeast Asia: A Resource for Educators](https://resources.metmuseum.org/resources/metpublications/pdf/The_Art_of_South_and_Southeast_Asia_A_Resource_for_Educators.pdf). Apartados de iconografía budista.
@@ -1207,3 +1218,11 @@ En objetos de la [[arabia-pre|Arabia preislámica]], el creciente con disco y el
 310. The Metropolitan Museum of Art. [The Year One. Art of the Ancient World East and West](https://resources.metmuseum.org/resources/metpublications/pdf/The_Year_One_Art_of_the_Ancient_World_East_and_West.pdf).
 311. Robert Wenning. [The Betyls of Petra](https://www.journals.uchicago.edu/doi/10.2307/1357633).
 312. The Metropolitan Museum of Art. [Incense Burner. 49.71.2](https://www.metmuseum.org/es/art/collection/search/324075).
+
+313. Uri Rubin. [Ḥanīfiyya and Kaʿba. An Inquiry into the Arabian Pre-Islamic Background of Dīn Ibrāhīm](https://cris.tau.ac.il/en/publications/hanif%C4%AByya-and-kaba-an-inquiry-into-the-arabian-pre-islamic-backgr/).
+314. Gabriel Said Reynolds. [The Qur’an and the Bible. Text and Commentary](https://yalebooks.yale.edu/book/9780300181326/the-quran-and-the-bible/).
+315. F. E. Peters. [The Hajj. The Muslim Pilgrimage to Mecca and the Holy Places](https://press.princeton.edu/books/ebook/9780691225142/the-hajj-pdf).
+316. Oxford Centre for Late Antiquity. [Khirbet et-Tannur Nabataean Temple Project, Jordan](https://www.ocla.ox.ac.uk/khirbet-et-tannur-nabataean-temple-project-jordan).
+317. Royal Inscriptions of Babylonia Online. [Corpus de inscripciones neobabilónicas](https://oracc.museum.upenn.edu/ribo/).
+318. Ancient Mesopotamian Gods and Goddesses, ORACC. [Nanna, Suen, Sîn](https://oracc.museum.upenn.edu/amgg/listofdeities/nannasuen/index.html).
+319. Bulletin of the Society for Near Eastern Studies in Japan. [The Worship of Sîn of Ḫarrān in the Neo-Assyrian Era. An Iconographical and Epigraphical Study of His Steles](https://www.jstage.jst.go.jp/article/jorient/63/2/63_135/_article/-char/en).

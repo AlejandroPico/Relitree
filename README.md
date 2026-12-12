@@ -1,5 +1,9 @@
 # Relitree
 
+**Versión 1.8.52**
+
+La entrega 33.5 cierra E33 con Hanifismo, Religión nabatea y Sabeos de Harrán. Cada ficha supera 10.000 palabras de cuerpo e incluye diez figuras documentadas. Actualiza los seis temas comparativos de E01.
+
 **Versión 1.8.51**
 
 La entrega 33.4 completa Politeísmo árabe preislámico con más de 10.000 palabras de cuerpo, seis fotografías acreditadas y cuatro esquemas. Actualiza los seis temas comparativos de E01 y documenta el marco regional del nodo.

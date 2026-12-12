@@ -305,7 +305,7 @@ def _():
     return P("M18 76V40H28V30H38V40H46V26H54V40H62V30H72V40H82V76Z") + P("M18 60H82", 'stroke-width="3"') + P("M44 76V64H56V76", 'stroke-width="3.5"')
 
 
-@motivo("cubo", "cubo sagrado de piedra")
+@motivo("cubo", "Cubo alusivo a la Kaaba en la memoria abrahámica")
 def _():
     return P("M50 18L82 32V68L50 82L18 68V32Z") + P("M18 32L50 46L82 32M50 46V82") + P("M18 44L50 58L82 44", 'stroke-width="4"')
 
@@ -329,7 +329,7 @@ def _():
     return '<ellipse cx="50" cy="70" rx="18" ry="16"/>' + P("M50 54V12") + P("M44 16H56M44 24H56", 'stroke-width="4"') + f'<circle cx="50" cy="70" r="4" {F}/>' + P("M46 54V86M54 54V86", 'stroke-width="1.5"')
 
 
-@motivo("creciente_estandarte", "creciente del dios lunar Sin sobre su estandarte")
+@motivo("creciente_estandarte", "Creciente inspirado en la iconografía antigua de Sîn en Harrán")
 def _():
     return P("M30 22C30 44 70 44 70 22C64 34 36 34 30 22Z", F) + P("M50 40V88") + P("M40 52L34 60M60 52L66 60", 'stroke-width="3.5"') + P("M38 88H62", 'stroke-width="4"')
 

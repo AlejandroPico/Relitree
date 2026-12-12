@@ -46,5 +46,29 @@
     "clave": "relacion:derivacion:cananea:arabia-pre:principal",
     "motivo": "Las fuentes documentan cultos regionales del sur, el norte y el Hiyaz. Los contactos y paralelos semíticos no demuestran una derivación común desde la religión cananea.",
     "fuente": "https://www.routledge.com/Arabia-and-the-Arabs-From-the-Bronze-Age-to-the-coming-of-Islam/Hoyland/p/book/9780415195355"
+  },
+  {
+    "base": "62f9f041302c6e95f0a954f32a4c85590f280fe8",
+    "clave": "relacion:derivacion:arabia-pre:hanif:principal",
+    "motivo": "El nodo recoge un concepto coránico y trayectorias biográficas. Las fuentes permiten situarlas en la Arabia anterior al islam, con afiliaciones distintas, y carecen de evidencia de una filiación institucional común.",
+    "fuente": "https://cris.tau.ac.il/en/publications/hanif%C4%AByya-and-kaba-an-inquiry-into-the-arabian-pre-islamic-backgr/"
+  },
+  {
+    "base": "62f9f041302c6e95f0a954f32a4c85590f280fe8",
+    "clave": "relacion:influencia:rabinico:hanif",
+    "motivo": "La comparación abrahámica y los contactos recordados en las biografías se documentan en el artículo. Las fuentes no sostienen una influencia formal del judaísmo rabínico sobre una comunidad hanif organizada.",
+    "fuente": "https://yalebooks.yale.edu/book/9780300181326/the-quran-and-the-bible/"
+  },
+  {
+    "base": "62f9f041302c6e95f0a954f32a4c85590f280fe8",
+    "clave": "relacion:influencia:cristianismo:hanif",
+    "motivo": "La adscripción cristiana de algunas de las personas descritas y los contactos de Arabia tardía se explican en la ficha. La evidencia no acredita una influencia sobre un movimiento compartido.",
+    "fuente": "https://www.ucpress.edu/books/muhammad-and-the-empires-of-faith"
+  },
+  {
+    "base": "62f9f041302c6e95f0a954f32a4c85590f280fe8",
+    "clave": "relacion:influencia:neoplatonismo:sabeos-harran",
+    "motivo": "El posible establecimiento de filósofos neoplatónicos en Harrán sigue siendo una hipótesis discutida. Se mantiene la comparación textual en la ficha y las relaciones que tienen respaldo histórico para la etapa correspondiente.",
+    "fuente": "https://www.cambridge.org/core/books/the-cambridge-history-of-philosophy-in-late-antiquity/4F1B203EAF5AF6E5D4B0EC8D66446AE1"
   }
 ]

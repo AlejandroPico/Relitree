@@ -1,8 +1,24 @@
 ---
 estado: borrador
 fase: E01
-palabras: 5865
+palabras: 5915
 fuentes:
+  - "https://cris.tau.ac.il/en/publications/hanif%C4%AByya-and-kaba-an-inquiry-into-the-arabian-pre-islamic-backgr/"
+  - "https://books.google.com/books?id=JeDXAAAAMAAJ"
+  - "https://www.ucpress.edu/books/muhammad-and-the-empires-of-faith"
+  - "https://researchportal.helsinki.fi/en/publications/mu%E1%B8%A5ammad-and-his-followers-in-context-the-religious-map-of-late-a/"
+  - "https://academic.oup.com/book/12636"
+  - "https://www.degruyterbrill.com/document/isbn/9789004216235/html"
+  - "https://whc.unesco.org/en/list/326/"
+  - "https://whc.unesco.org/en/list/1293/"
+  - "https://www.cambridge.org/core/journals/antiquity/article/submerged-nabataean-temple-in-puteoli-at-pozzuoli-italy-first-campaign-of-underwater-research/446AE61E8E3ECBC6CFA7DF6239452967"
+  - "https://whc.unesco.org/en/list/1107"
+  - "https://www.iranicaonline.org/articles/harran/"
+  - "https://academic.oup.com/book/26886/chapter-abstract/195944987"
+  - "https://wellcomecollection.org/works/ss46u33r"
+  - "https://mathshistory.st-andrews.ac.uk/Biographies/Thabit/"
+  - "https://ismi.mpiwg-berlin.mpg.de/biography/Thabit_ibn_Qurra_BEA.htm"
+  - "https://whc.unesco.org/en/tentativelists/1400/"
   - "https://www.degruyterbrill.com/document/isbn/9789004504271/html"
   - "https://ociana.osu.edu/"
   - "https://whc.unesco.org/en/list/1700/"
@@ -908,6 +924,10 @@ En las encuestas de TEPAV en Turquía se identificaron como alevíes el 5 % de l
 
 El mapa de la [[arabia-pre|Arabia preislámica]] se basa en lugares y registros fechados. Marib y Sirwah documentan cultos sabeos, Dadan y Tayma aportan inscripciones de oasis, y el desierto septentrional conserva textos safáiticos. Hegra y Qaryat al-Faw documentan contextos monumentales y funerarios. La distribución de cada corpus depende de las prácticas de escritura y de la conservación. [340, 341, 342, 343, 344, 345, 346]
 
+## Testimonios de presencia histórica en el Hiyaz, Petra y Harrán
+
+En [[hanif|Hanifismo]] se localizan biografías atribuidas al Hiyaz y los contextos regionales que las rodean. La [[nabatea|Religión nabatea]] se documenta mediante santuarios, inscripciones y redes como la de Puteoli. En [[sabeos-harran|Sabeos de Harrán]] se distinguen la ciudad, los relatos medievales y la presencia de personas de origen harraniano en Bagdad. [347, 348, 349, 350, 351] [352, 353, 354, 355, 356] [357, 358, 359, 360, 361, 362]
+
 ## Fuentes
 
 - Conrad Hackett y colaboradores. [How the Global Religious Landscape Changed From 2010 to 2020](https://www.pewresearch.org/religion/2025/06/09/how-the-global-religious-landscape-changed-from-2010-to-2020/). Pew Research Center, 2025.
@@ -1281,3 +1301,20 @@ El mapa de la [[arabia-pre|Arabia preislámica]] se basa en lugares y registros 
 344. Fokelien Kootstra. [The Ẓll of Ancient Dadān. Ritual and Documentary Practice](https://biblio.ugent.be/publication/01GQ76AQM19SQC2TMS6NNT6F01).
 345. Musée du Louvre. [Stèle de Teima. AO 1505](https://collections.louvre.fr/en/ark%3A/53355/cl010120341).
 346. Centro del Patrimonio Mundial de la UNESCO. [Hegra Archaeological Site](https://whc.unesco.org/en/list/1293).
+
+347. Uri Rubin. [Ḥanīfiyya and Kaʿba. An Inquiry into the Arabian Pre-Islamic Background of Dīn Ibrāhīm](https://cris.tau.ac.il/en/publications/hanif%C4%AByya-and-kaba-an-inquiry-into-the-arabian-pre-islamic-backgr/).
+348. Ibn Isḥāq e Ibn Hišām, traducción de Alfred Guillaume. [The Life of Muhammad](https://books.google.com/books?id=JeDXAAAAMAAJ).
+349. Sean W. Anthony. [Muhammad and the Empires of Faith. The Making of the Prophet of Islam](https://www.ucpress.edu/books/muhammad-and-the-empires-of-faith).
+350. Ilkka Lindstedt. [Muḥammad and His Followers in Context. The Religious Map of Late Antique Arabia](https://researchportal.helsinki.fi/en/publications/mu%E1%B8%A5ammad-and-his-followers-in-context-the-religious-map-of-late-a/).
+351. Greg Fisher (ed.). [Arabs and Empires before Islam](https://academic.oup.com/book/12636).
+352. Peter Alpass. [The Religious Life of Nabataea](https://www.degruyterbrill.com/document/isbn/9789004216235/html).
+353. Centro del Patrimonio Mundial de la UNESCO. [Petra](https://whc.unesco.org/en/list/326/).
+354. Centro del Patrimonio Mundial de la UNESCO. [Hegra Archaeological Site](https://whc.unesco.org/en/list/1293/).
+355. Antiquity. [The Submerged Nabataean Temple in Puteoli at Pozzuoli, Italy](https://www.cambridge.org/core/journals/antiquity/article/submerged-nabataean-temple-in-puteoli-at-pozzuoli-italy-first-campaign-of-underwater-research/446AE61E8E3ECBC6CFA7DF6239452967).
+356. Centro del Patrimonio Mundial de la UNESCO. [Incense Route. Desert Cities in the Negev](https://whc.unesco.org/en/list/1107).
+357. Clifford Edmund Bosworth, Encyclopaedia Iranica. [Ḥarrān](https://www.iranicaonline.org/articles/harran/).
+358. Kevin van Bladel. [Hermes and the Ṣābians of Ḥarrān](https://academic.oup.com/book/26886/chapter-abstract/195944987).
+359. Ibn al-Nadīm, edición y traducción de Bayard Dodge. [The Fihrist of al-Nadīm. A Tenth-Century Survey of Muslim Culture](https://wellcomecollection.org/works/ss46u33r).
+360. University of St Andrews, MacTutor. [Thābit ibn Qurra](https://mathshistory.st-andrews.ac.uk/Biographies/Thabit/).
+361. Biographical Encyclopedia of Astronomers, ISMI. [Thābit ibn Qurra](https://ismi.mpiwg-berlin.mpg.de/biography/Thabit_ibn_Qurra_BEA.htm).
+362. Centro del Patrimonio Mundial de la UNESCO. [Harran and Şanlıurfa, Lista Indicativa](https://whc.unesco.org/en/tentativelists/1400/).

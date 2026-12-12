@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="270" viewBox="0 0 900 270" role="img" aria-labelledby="tit desc">
+<title id="tit">Un término en tres contextos</title><desc id="desc">La concordancia distingue el singular referido a una figura, la exhortación individual y el plural. [1,2,4]</desc>
+<rect width="900" height="270" fill="#f8f6ef"/><rect x="16" y="16" width="868" height="238" fill="none" stroke="#cbc5b6"/>
+<path d="M37 84H863" stroke="#775b35" stroke-width="2"/><text x="39" y="62" fill="#22252c" font-family="Georgia, serif" font-size="29">Un término en tres contextos</text>
+<path d="M40 105v118" stroke="#775b35" stroke-width="3"/>
+<text x="52" y="122" fill="#775b35" font-family="Arial, sans-serif" font-size="13" font-weight="bold">2:135 y 3:67</text>
+<text x="52" y="151" fill="#22252c" font-family="Georgia, serif" font-size="18">Abraham</text>
+<text x="52" y="173" fill="#373a45" font-family="Arial, sans-serif" font-size="14">La orientación se presenta</text>
+<text x="52" y="190" fill="#373a45" font-family="Arial, sans-serif" font-size="14">mediante un modelo</text>
+<path d="M320 105v118" stroke="#775b35" stroke-width="3"/>
+<text x="332" y="122" fill="#775b35" font-family="Arial, sans-serif" font-size="13" font-weight="bold">10:105 y 30:30</text>
+<text x="332" y="151" fill="#22252c" font-family="Georgia, serif" font-size="18">Exhortación</text>
+<text x="332" y="173" fill="#373a45" font-family="Arial, sans-serif" font-size="14">Se ordena dirigir el rostro a la</text>
+<text x="332" y="190" fill="#373a45" font-family="Arial, sans-serif" font-size="14">religión</text>
+<path d="M600 105v118" stroke="#775b35" stroke-width="3"/>
+<text x="612" y="122" fill="#775b35" font-family="Arial, sans-serif" font-size="13" font-weight="bold">22:31 y 98:5</text>
+<text x="612" y="151" fill="#22252c" font-family="Georgia, serif" font-size="18">Ḥunafāʾ</text>
+<text x="612" y="173" fill="#373a45" font-family="Arial, sans-serif" font-size="14">El plural se usa en instrucciones</text>
+<text x="612" y="190" fill="#373a45" font-family="Arial, sans-serif" font-size="14">de culto</text>
+</svg>

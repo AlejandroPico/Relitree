@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="270" viewBox="0 0 900 270" role="img" aria-labelledby="tit desc">
+<title id="tit">Tres escalas del culto nabateo</title><desc id="desc">Cada tipo de hallazgo permite formular preguntas diferentes acerca de la religión. [1,2,5,6,13]</desc>
+<rect width="900" height="270" fill="#f8f6ef"/><rect x="16" y="16" width="868" height="238" fill="none" stroke="#cbc5b6"/>
+<path d="M37 84H863" stroke="#8a4d39" stroke-width="2"/><text x="39" y="62" fill="#22252c" font-family="Georgia, serif" font-size="29">Tres escalas del culto nabateo</text>
+<path d="M40 105v118" stroke="#8a4d39" stroke-width="3"/>
+<text x="52" y="122" fill="#8a4d39" font-family="Arial, sans-serif" font-size="13" font-weight="bold">Monumento</text>
+<text x="52" y="151" fill="#22252c" font-family="Georgia, serif" font-size="18">Inscripción y soporte</text>
+<text x="52" y="173" fill="#373a45" font-family="Arial, sans-serif" font-size="14">Acto de dedicación, propiedad o</text>
+<text x="52" y="190" fill="#373a45" font-family="Arial, sans-serif" font-size="14">memoria</text>
+<path d="M320 105v118" stroke="#8a4d39" stroke-width="3"/>
+<text x="332" y="122" fill="#8a4d39" font-family="Arial, sans-serif" font-size="13" font-weight="bold">Región</text>
+<text x="332" y="151" fill="#22252c" font-family="Georgia, serif" font-size="18">Santuarios y rutas</text>
+<text x="332" y="173" fill="#373a45" font-family="Arial, sans-serif" font-size="14">Diferencias entre Petra, Hegra y</text>
+<text x="332" y="190" fill="#373a45" font-family="Arial, sans-serif" font-size="14">otros centros</text>
+<path d="M600 105v118" stroke="#8a4d39" stroke-width="3"/>
+<text x="612" y="122" fill="#8a4d39" font-family="Arial, sans-serif" font-size="13" font-weight="bold">Red</text>
+<text x="612" y="151" fill="#22252c" font-family="Georgia, serif" font-size="18">Difusión de nombres y</text>
+<text x="612" y="170" fill="#22252c" font-family="Georgia, serif" font-size="18">culto</text>
+<text x="612" y="192" fill="#373a45" font-family="Arial, sans-serif" font-size="14">Ciudades del reino y comunidades</text>
+<text x="612" y="209" fill="#373a45" font-family="Arial, sans-serif" font-size="14">de comerciantes</text>
+</svg>

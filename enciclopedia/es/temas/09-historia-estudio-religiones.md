@@ -1,8 +1,22 @@
 ---
 estado: borrador
 fase: E01
-palabras: 5881
+palabras: 5932
 fuentes:
+  - "https://ora.ox.ac.uk/objects/uuid%3A2a4e4769-813e-48e9-bf95-c36fdd593c8b"
+  - "https://www.cambridge.org/core/journals/bulletin-of-the-school-of-oriental-and-african-studies/article/abs/nasrani-n-and-hanif-studies-on-the-religious-vocabulary-of-christianity-and-of-islam/700E1FE74DCADEAD6D2A2227D17C4964"
+  - "https://academic.oup.com/jss/article-abstract/56/2/345/1678716"
+  - "https://cris.tau.ac.il/en/publications/hanif%C4%AByya-and-kaba-an-inquiry-into-the-arabian-pre-islamic-backgr/"
+  - "https://www.ucpress.edu/books/muhammad-and-the-empires-of-faith"
+  - "https://research.manchester.ac.uk/en/publications/the-religion-of-the-nabataeans-a-conspectus/"
+  - "https://www.degruyterbrill.com/document/isbn/9789004216235/html"
+  - "https://research.manchester.ac.uk/en/publications/the-nabataean-tomb-inscriptions-of-madain-salih/"
+  - "https://www.journals.uchicago.edu/doi/10.2307/1357633"
+  - "https://www.degruyterbrill.com/de/document/isbn/9789004301429/html"
+  - "https://academic.oup.com/book/26886/chapter-abstract/195944987"
+  - "https://wellcomecollection.org/works/ss46u33r"
+  - "https://oracc.museum.upenn.edu/ribo/"
+  - "https://academic.oup.com/book/26886"
   - "https://www.routledge.com/Arabia-and-the-Arabs-From-the-Bronze-Age-to-the-coming-of-Islam/Hoyland/p/book/9780415195355"
   - "https://www.degruyterbrill.com/document/isbn/9789004504271/html"
   - "https://academic.oup.com/book/12636"
@@ -971,6 +985,10 @@ Para la [[bahai|Fe bahá’í]], las biografías, los escritos de destierro y lo
 
 Para la [[arabia-pre|Arabia preislámica]], Robert Hoyland, Ahmad Al-Jallad y Christian Julien Robin comparan inscripciones con fuentes regionales para reconstruir culto, movilidad y cambios políticos. G. R. Hawting estudia la función de la acusación de idolatría en escrituras y relatos islámicos. El contraste ayuda a identificar qué se documenta como acto contemporáneo y qué se conserva como interpretación del pasado. [382, 383, 384, 385, 386, 387]
 
+## Palabras, monumentos y transmisión medieval
+
+En [[hanif|Hanifismo]] se comparan la concordancia coránica, la filología semítica y relatos biográficos. Healey y Alpass reconstruyen la [[nabatea|Religión nabatea]] por tipos de inscripción y diferencias regionales. Green y van Bladel estudian, con preguntas propias, la historia de la ciudad y la transmisión de textos atribuidos a los [[sabeos-harran|sabeos de Harrán]]. [388, 389, 390, 391, 392] [393, 394, 395, 396] [397, 398, 399, 400, 401]
+
 ## Fuentes
 
 - Talal Asad. [Genealogies of Religion](https://www.press.jhu.edu/books/title/1644/genealogies-religion). Johns Hopkins University Press, 1993.
@@ -1388,3 +1406,18 @@ Para la [[arabia-pre|Arabia preislámica]], Robert Hoyland, Ahmad Al-Jallad y Ch
 385. Christian Julien Robin. [Ḥimyar, Aksūm, and Arabia Deserta in Late Antiquity. The Epigraphic Evidence](https://academic.oup.com/book/12636/chapter-abstract/162565588).
 386. G. R. Hawting. [The Idea of Idolatry and the Emergence of Islam](https://www.cambridge.org/core/books/idea-of-idolatry-and-the-emergence-of-islam/3C3931355BB0DC259205F94398382ACA).
 387. Hišām ibn al-Kalbī, traducción de Nabih Amin Faris. [The Book of Idols](https://press.princeton.edu/books/hardcover/9780691653419/the-book-of-idols).
+
+388. Nicolai Sinai. [Key Terms of the Qur’an. A Critical Dictionary](https://ora.ox.ac.uk/objects/uuid%3A2a4e4769-813e-48e9-bf95-c36fdd593c8b).
+389. François de Blois. [Naṣrānī and ḥanīf. Studies on the Religious Vocabulary of Christianity and of Islam](https://www.cambridge.org/core/journals/bulletin-of-the-school-of-oriental-and-african-studies/article/abs/nasrani-n-and-hanif-studies-on-the-religious-vocabulary-of-christianity-and-of-islam/700E1FE74DCADEAD6D2A2227D17C4964).
+390. Mun’im Sirry. [The Early Development of the Quranic Ḥanīf](https://academic.oup.com/jss/article-abstract/56/2/345/1678716).
+391. Uri Rubin. [Ḥanīfiyya and Kaʿba. An Inquiry into the Arabian Pre-Islamic Background of Dīn Ibrāhīm](https://cris.tau.ac.il/en/publications/hanif%C4%AByya-and-kaba-an-inquiry-into-the-arabian-pre-islamic-backgr/).
+392. Sean W. Anthony. [Muhammad and the Empires of Faith. The Making of the Prophet of Islam](https://www.ucpress.edu/books/muhammad-and-the-empires-of-faith).
+393. John F. Healey. [The Religion of the Nabataeans. A Conspectus](https://research.manchester.ac.uk/en/publications/the-religion-of-the-nabataeans-a-conspectus/).
+394. Peter Alpass. [The Religious Life of Nabataea](https://www.degruyterbrill.com/document/isbn/9789004216235/html).
+395. John F. Healey. [The Nabataean Tomb Inscriptions of Mada’in Salih](https://research.manchester.ac.uk/en/publications/the-nabataean-tomb-inscriptions-of-madain-salih/).
+396. Robert Wenning. [The Betyls of Petra](https://www.journals.uchicago.edu/doi/10.2307/1357633).
+397. Tamara M. Green. [The City of the Moon God. Religious Traditions of Harran](https://www.degruyterbrill.com/de/document/isbn/9789004301429/html).
+398. Kevin van Bladel. [Hermes and the Ṣābians of Ḥarrān](https://academic.oup.com/book/26886/chapter-abstract/195944987).
+399. Ibn al-Nadīm, edición y traducción de Bayard Dodge. [The Fihrist of al-Nadīm. A Tenth-Century Survey of Muslim Culture](https://wellcomecollection.org/works/ss46u33r).
+400. Royal Inscriptions of Babylonia Online. [Corpus de inscripciones neobabilónicas](https://oracc.museum.upenn.edu/ribo/).
+401. Kevin van Bladel. [The Arabic Hermes. From Pagan Sage to Prophet of Science](https://academic.oup.com/book/26886).
