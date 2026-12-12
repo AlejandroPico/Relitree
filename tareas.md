@@ -4,6 +4,8 @@ El registro de entregas recoge el trabajo incorporado. Las fases pendientes deta
 
 ## Registro de entregas
 
+- [x] Relitree 1.8.54. Líneas de fecha junto a las épocas, con rejilla conmutable en Cronología horizontal, Linajes y Arcos.
+
 - [x] Relitree 1.8.53. Panel de filtros y capas reorganizado. Distribución alfabética sin eje cronológico, épocas subordinadas al eje y eliminación de franjas vacías al filtrar.
 
 - [x] Relitree 1.8.52. Entrega 33.5 con [Hanifismo](enciclopedia/es/religiones/hanif.md), [Religión nabatea](enciclopedia/es/religiones/nabatea.md) y [Sabeos de Harrán](enciclopedia/es/religiones/sabeos-harran.md). Treinta figuras documentadas. E01 actualizado en textos, simbología, calendarios, mapa, historiografía y glosario. Registrada la revisión de las relaciones del Hanifismo y Harrán. Cierra E33 con doce fichas completas. La siguiente fase es E34, Hinduismo y sijismo · Fundamentos.

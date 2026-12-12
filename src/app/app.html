@@ -118,6 +118,8 @@
               <div class="capas-dependientes">
                 <label><input type="checkbox" [checked]="estado.capaEpocas()"
                   (change)="estado.capaEpocas.set($any($event.target).checked)"/>{{ i18n.t('subdividirEpocas') }}</label>
+                <label><input type="checkbox" [checked]="estado.capaRejilla()"
+                  (change)="estado.capaRejilla.set($any($event.target).checked)"/>{{ i18n.t('rejilla') }}</label>
                 @if (estado.esLienzo() && datos.tieneTrazadoCompacto) {
                   <label><input type="checkbox" [checked]="estado.vidasCompletas()"
                     (change)="estado.vidasCompletas.set($any($event.target).checked)"/>{{ i18n.t('vidasHastaHoy') }}</label>
@@ -248,13 +250,9 @@
                 <label><input type="checkbox" [checked]="estado.capaFuentesCono()"
                   (change)="estado.mostrarFuentesCono($any($event.target).checked)"/>{{ i18n.t('fuentesCono') }}</label>
               }
-              @if (estado.esLienzo() && estado.capaEjeTiempo()) {
-                <label><input type="checkbox" [checked]="estado.capaRejilla()"
-                  (change)="estado.capaRejilla.set($any($event.target).checked)"/>{{ i18n.t('rejilla') }}</label>
-                @if (estado.mostrarLineasVida()) {
-                  <label><input type="checkbox" [checked]="estado.capaPuentes()"
-                    (change)="estado.capaPuentes.set($any($event.target).checked)"/>{{ i18n.t('puentes') }}</label>
-                }
+              @if (estado.esLienzo() && estado.mostrarLineasVida()) {
+                <label><input type="checkbox" [checked]="estado.capaPuentes()"
+                  (change)="estado.capaPuentes.set($any($event.target).checked)"/>{{ i18n.t('puentes') }}</label>
               }
             </fieldset>
           }

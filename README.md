@@ -1,5 +1,9 @@
 # Relitree
 
+**Versión 1.8.54**
+
+Las líneas de fecha y las épocas se ajustan juntas en Cronología. La rejilla es conmutable en las seis vistas con eje cronológico.
+
 **Versión 1.8.53**
 
 El panel Filtros y capas distingue cronología, agrupación, apariencia y visibilidad. Al desactivar el eje cronológico, el atlas redistribuye los nodos por nombre, con las agrupaciones activas. Los territorios y categorías filtrados liberan su espacio.

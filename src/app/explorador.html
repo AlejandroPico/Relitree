@@ -161,8 +161,10 @@
             @for (epoca of epocas(); track epoca.id) {
               @if (epoca.alterna) { <rect class="vis-epoca" [attr.x]="epoca.izquierda" y="0" [attr.width]="epoca.ancho" [attr.height]="c.alto" /> }
             }
-            @for (m of marcas(); track m.anio) {
-              <line class="vis-guia" [attr.x1]="m.x" [attr.x2]="m.x" y1="0" [attr.y2]="c.alto"/>
+            @if (estado.capaRejilla()) {
+              @for (m of marcas(); track m.anio) {
+                <line class="vis-guia" [attr.x1]="m.x" [attr.x2]="m.x" y1="0" [attr.y2]="c.alto"/>
+              }
             }
             @for (g of grafico.grupos; track g.grupo.id) {
               @if (g.fin + c.y >= 0 && g.inicio + c.y <= c.alto) {
@@ -336,8 +338,10 @@
               @for (epoca of epocas(); track epoca.id) {
                 @if (epoca.alterna) { <rect class="vis-epoca" [attr.x]="epoca.izquierda" y="0" [attr.width]="epoca.ancho" [attr.height]="c.alto" /> }
               }
-              @for (m of marcas(); track m.anio) {
-                <line class="vis-guia" [attr.x1]="m.x" [attr.x2]="m.x" y1="0" [attr.y2]="c.alto"/>
+              @if (estado.capaRejilla()) {
+                @for (m of marcas(); track m.anio) {
+                  <line class="vis-guia" [attr.x1]="m.x" [attr.x2]="m.x" y1="0" [attr.y2]="c.alto"/>
+                }
               }
               <g [attr.transform]="'translate(0 ' + c.y + ')'">
                 <line class="vis-guia" [attr.x1]="xPantalla(0)" [attr.x2]="xPantalla(g.ancho)" y1="206" y2="206"/>
