@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="270" viewBox="0 0 900 270" role="img" aria-labelledby="tit desc">
+<title id="tit">Preguntas de la teología</title><desc id="desc">Categorías presentes en tratados yemeníes. [1,2]</desc>
+<rect width="900" height="270" fill="#f8f6ef"/><rect x="16" y="16" width="868" height="238" fill="none" stroke="#cbc5b6"/>
+<path d="M37 84H863" stroke="#8b452a" stroke-width="2"/><text x="39" y="62" fill="#22252c" font-family="Georgia, serif" font-size="29">Preguntas de la teología</text>
+<path d="M40 105v118" stroke="#8b452a" stroke-width="3"/>
+<text x="52" y="122" fill="#8b452a" font-family="Arial, sans-serif" font-size="13" font-weight="bold">UNIDAD</text>
+<text x="52" y="151" fill="#22252c" font-family="Georgia, serif" font-size="18">Tawḥīd</text>
+<text x="52" y="173" fill="#373a45" font-family="Arial, sans-serif" font-size="14">Cómo expresar la trascendencia</text>
+<text x="52" y="190" fill="#373a45" font-family="Arial, sans-serif" font-size="14">divina.</text>
+<path d="M320 105v118" stroke="#8b452a" stroke-width="3"/>
+<text x="332" y="122" fill="#8b452a" font-family="Arial, sans-serif" font-size="13" font-weight="bold">JUSTICIA</text>
+<text x="332" y="151" fill="#22252c" font-family="Georgia, serif" font-size="18">ʿAdl</text>
+<text x="332" y="173" fill="#373a45" font-family="Arial, sans-serif" font-size="14">Cómo relacionar a Dios con el</text>
+<text x="332" y="190" fill="#373a45" font-family="Arial, sans-serif" font-size="14">orden moral.</text>
+<path d="M600 105v118" stroke="#8b452a" stroke-width="3"/>
+<text x="612" y="122" fill="#8b452a" font-family="Arial, sans-serif" font-size="13" font-weight="bold">DEBER</text>
+<text x="612" y="151" fill="#22252c" font-family="Georgia, serif" font-size="18">Responsabilidad</text>
+<text x="612" y="173" fill="#373a45" font-family="Arial, sans-serif" font-size="14">Cómo responden las personas de su</text>
+<text x="612" y="190" fill="#373a45" font-family="Arial, sans-serif" font-size="14">conducta.</text>
+</svg>

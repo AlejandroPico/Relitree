@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="270" viewBox="0 0 900 270" role="img" aria-labelledby="tit desc">
+<title id="tit">El reconocimiento del imán</title><desc id="desc">El linaje habilita al aspirante y la convocatoria solicita apoyo. [1,2,3]</desc>
+<rect width="900" height="270" fill="#f8f6ef"/><rect x="16" y="16" width="868" height="238" fill="none" stroke="#cbc5b6"/>
+<path d="M37 84H863" stroke="#8b452a" stroke-width="2"/><text x="39" y="62" fill="#22252c" font-family="Georgia, serif" font-size="29">El reconocimiento del imán</text>
+<path d="M40 105v118" stroke="#8b452a" stroke-width="3"/>
+<text x="52" y="122" fill="#8b452a" font-family="Arial, sans-serif" font-size="13" font-weight="bold">LINAJE</text>
+<text x="52" y="151" fill="#22252c" font-family="Georgia, serif" font-size="18">Hasán o Husáin</text>
+<text x="52" y="173" fill="#373a45" font-family="Arial, sans-serif" font-size="14">Las dos ramas entran en la</text>
+<text x="52" y="190" fill="#373a45" font-family="Arial, sans-serif" font-size="14">genealogía elegible.</text>
+<path d="M320 105v118" stroke="#8b452a" stroke-width="3"/>
+<text x="332" y="122" fill="#8b452a" font-family="Arial, sans-serif" font-size="13" font-weight="bold">CUALIFICACIÓN</text>
+<text x="332" y="151" fill="#22252c" font-family="Georgia, serif" font-size="18">Conocimiento y justicia</text>
+<text x="332" y="173" fill="#373a45" font-family="Arial, sans-serif" font-size="14">El cargo exige cualidades</text>
+<text x="332" y="190" fill="#373a45" font-family="Arial, sans-serif" font-size="14">personales.</text>
+<path d="M600 105v118" stroke="#8b452a" stroke-width="3"/>
+<text x="612" y="122" fill="#8b452a" font-family="Arial, sans-serif" font-size="13" font-weight="bold">PROCLAMACIÓN</text>
+<text x="612" y="151" fill="#22252c" font-family="Georgia, serif" font-size="18">Daʿwa</text>
+<text x="612" y="173" fill="#373a45" font-family="Arial, sans-serif" font-size="14">El aspirante formula su pretensión</text>
+<text x="612" y="190" fill="#373a45" font-family="Arial, sans-serif" font-size="14">en público.</text>
+</svg>

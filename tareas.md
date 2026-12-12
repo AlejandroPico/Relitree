@@ -4,6 +4,10 @@ El registro de entregas recoge el trabajo incorporado. Las fases pendientes deta
 
 ## Registro de entregas
 
+- [x] Relitree 1.8.46. Entrega 32.4 con borradores ampliados de Zaidismo, Ismailismo, Cármatas y Fe drusa. Cuarenta figuras y seis temas comparativos de E01 revisados.
+
+- [ ] Completar las cuatro fichas de 32.4. Alcanzar las 10.000 palabras de cuerpo por ficha y revisar las ampliaciones especificadas en cada aviso inicial antes de cerrar E32.
+
 - [x] Relitree 1.8.45. Entrega 32.3 con [Jariyismo](enciclopedia/es/religiones/jariyismo.md) e [Ibadismo](enciclopedia/es/religiones/ibadismo.md). Veinte figuras. E01 actualizado en textos, simbología, calendarios, mapa, historiografía y glosario. Presencia histórica jariyí y presencia ibadí documentadas por lugar, sin estimación mundial de afiliación. Siguiente entrega: Zaidismo e Ismailismo.
 
 - [x] Relitree 1.8.44. Entrega 32.2 con [Ahmadía](enciclopedia/es/religiones/ahmadia.md), [Templo de la Ciencia Morisca](enciclopedia/es/religiones/moorish.md) y [Nación del Islam](enciclopedia/es/religiones/nacion-islam.md). Treinta figuras y seis temas comparativos actualizados. Se documenta presencia por sedes y misiones sin estimaciones de afiliación mundial. Margen lateral e inferior en el encuadre por territorios.

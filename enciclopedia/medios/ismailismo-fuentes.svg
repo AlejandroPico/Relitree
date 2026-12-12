@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="270" viewBox="0 0 900 270" role="img" aria-labelledby="tit desc">
+<title id="tit">Cómo cotejar los testimonios</title><desc id="desc">La fuente que conviene consultar cambia según la pregunta. [1,4,7,12]</desc>
+<rect width="900" height="270" fill="#f8f6ef"/><rect x="16" y="16" width="868" height="238" fill="none" stroke="#cbc5b6"/>
+<path d="M37 84H863" stroke="#186255" stroke-width="2"/><text x="39" y="62" fill="#22252c" font-family="Georgia, serif" font-size="29">Cómo cotejar los testimonios</text>
+<path d="M40 105v118" stroke="#186255" stroke-width="3"/>
+<text x="52" y="122" fill="#186255" font-family="Arial, sans-serif" font-size="13" font-weight="bold">CRÓNICA</text>
+<text x="52" y="151" fill="#22252c" font-family="Georgia, serif" font-size="18">Conflictos históricos</text>
+<text x="52" y="173" fill="#373a45" font-family="Arial, sans-serif" font-size="14">Fechas y relatos que deben</text>
+<text x="52" y="190" fill="#373a45" font-family="Arial, sans-serif" font-size="14">contrastarse.</text>
+<path d="M320 105v118" stroke="#186255" stroke-width="3"/>
+<text x="332" y="122" fill="#186255" font-family="Arial, sans-serif" font-size="13" font-weight="bold">MANUSCRITO</text>
+<text x="332" y="151" fill="#22252c" font-family="Georgia, serif" font-size="18">Doctrina y enseñanza</text>
+<text x="332" y="173" fill="#373a45" font-family="Arial, sans-serif" font-size="14">Textos, variantes y hábitos de</text>
+<text x="332" y="190" fill="#373a45" font-family="Arial, sans-serif" font-size="14">lectura.</text>
+<path d="M600 105v118" stroke="#186255" stroke-width="3"/>
+<text x="612" y="122" fill="#186255" font-family="Arial, sans-serif" font-size="13" font-weight="bold">ANUNCIO</text>
+<text x="612" y="151" fill="#22252c" font-family="Georgia, serif" font-size="18">Designación moderna</text>
+<text x="612" y="173" fill="#373a45" font-family="Arial, sans-serif" font-size="14">Declaración oficial de la</text>
+<text x="612" y="190" fill="#373a45" font-family="Arial, sans-serif" font-size="14">comunidad.</text>
+</svg>

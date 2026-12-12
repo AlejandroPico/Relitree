@@ -1,8 +1,17 @@
 ---
 estado: borrador
 fase: E01
-palabras: 5665
+palabras: 5717
 fuentes:
+  - "https://www.saet.ac.uk/Islam/ZaydiShiism"
+  - "https://academic.oup.com/edited-volume/34345/chapter-abstract/291403212"
+  - "https://www.saet.ac.uk/Islam/IsmailiShiism"
+  - "https://www.iranicaonline.org/articles/ismailism-xiii-ismaili-literature-in-persian-and-arabic/"
+  - "https://www.iranicaonline.org/articles/carmatians-ismailis/"
+  - "https://www.iranicaonline.org/articles/abu-said-jannabi-hasan-b/"
+  - "https://academic.oup.com/reference/62361/reference-article-abstract/554567177"
+  - "https://www.oeaw.ac.at/en/phonogrammarchiv/research/oral-traditions-and-ethnography/death-life-local-conceptions-of-reincarnation-among-the-druzes-in-the-middle-east"
+  - "https://www.oeaw.ac.at/en/phonogrammarchiv/phonogrammarchiv/detail/buchneuerscheinung-drusische-erzaehlungen-zur-wiedergeburt"
   - "https://doi.org/10.1093/obo/9780195390155-0159"
   - "https://doi.org/10.3366/edinburgh/9781474450881.003.0007"
   - "https://doi.org/10.1093/acprof:oso/9780199738939.001.0001"
@@ -979,6 +988,12 @@ Tekke designa una casa de una orden sufí. Se usa también el árabe zawiya, com
 
 **Masālik al-dīn.** Estados de la religión en la tradición de [[ibadismo|Ibadismo]]. Distinguen el ocultamiento o discreción, la manifestación, la defensa y la entrega. **Wuqūf.** Suspensión del juicio cuando falta la información requerida para pronunciarlo. [305, 306, 307, 308, 309]
 
+## Sucesión, misión y pertenencia
+
+**Hadawí.** Escuela jurídica yemení vinculada a Yahya al-Hadi en [[zaidismo|Zaidismo]]. **Taʾwīl.** Interpretación de la revelación que busca su sentido interior en contextos como el [[ismailismo|Ismailismo]]. [310, 311] [312, 313]
+
+**Bahréin histórico.** Región de Arabia oriental más extensa que el Estado actual; principal escenario del gobierno de los [[qarmatas|Cármatas]]. **Taqammuṣ.** Transmigración del alma en la [[drusos|Fe drusa]]. [314, 315] [316, 317, 318]
+
 ## Fuentes
 
 - Relitree. [Guía para agentes y colaboradores](https://github.com/AlejandroPico/Relitree/blob/main/agentes.md).
@@ -1314,3 +1329,13 @@ Tekke designa una casa de una orden sufí. Se usa también el árabe zawiya, com
 307. Valerie J. Hoffman. [The Essentials of Ibadi Islam](https://press.syr.edu/supressbooks/713/essentials-of-ibadi-islam-the/).
 308. Adam Gaiser. [Imām al-Kitmān](https://academic.oup.com/book/9886/chapter-abstract/157192100).
 309. Adam Gaiser. [Imām al-Difāʿ, Imām al-Ḍaʿīf, and Community](https://academic.oup.com/book/9886/chapter-abstract/157194269).
+
+310. St Andrews Encyclopaedia of Theology. [Zaydī Shīʿism](https://www.saet.ac.uk/Islam/ZaydiShiism).
+311. The Oxford Handbook of Islamic Theology. [Zaydī Theology in Yemen](https://academic.oup.com/edited-volume/34345/chapter-abstract/291403212).
+312. St Andrews Encyclopaedia of Theology. [Ismāʿīlī Shīʿism](https://www.saet.ac.uk/Islam/IsmailiShiism).
+313. Encyclopaedia Iranica. [Ismaʿili Literature in Persian and Arabic](https://www.iranicaonline.org/articles/ismailism-xiii-ismaili-literature-in-persian-and-arabic/).
+314. Encyclopaedia Iranica. [Carmatians](https://www.iranicaonline.org/articles/carmatians-ismailis/).
+315. Encyclopaedia Iranica. [Jannābī, Abu Saʿid](https://www.iranicaonline.org/articles/abu-said-jannabi-hasan-b/).
+316. Oxford Bibliographies in Islamic Studies. [Druze](https://academic.oup.com/reference/62361/reference-article-abstract/554567177).
+317. Academia Austríaca de Ciencias. [Death & Life: Local Conceptions of Reincarnation among the Druzes in the Middle East](https://www.oeaw.ac.at/en/phonogrammarchiv/research/oral-traditions-and-ethnography/death-life-local-conceptions-of-reincarnation-among-the-druzes-in-the-middle-east).
+318. Gebhard Fartacek, editor. [Druze Reincarnation Narratives](https://www.oeaw.ac.at/en/phonogrammarchiv/phonogrammarchiv/detail/buchneuerscheinung-drusische-erzaehlungen-zur-wiedergeburt).

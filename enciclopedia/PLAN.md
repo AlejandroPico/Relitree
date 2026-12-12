@@ -608,6 +608,8 @@ Las primeras entregas cubren los movimientos judíos modernos. Los Saduceos se s
 
 **Entrega 32.3.** Jariyismo e Ibadismo. Relitree 1.8.45. Actualizados los seis temas de E01.
 
+**Entrega 32.4.** Borradores ampliados de Zaidismo, Ismailismo, Cármatas y Fe drusa. Relitree 1.8.46. Actualizados los seis temas de E01. La fase sigue abierta.
+
 - [x] [Din-i Ilahi](es/religiones/din-i-ilahi.md). 10.101 palabras de cuerpo y diez figuras documentadas. Discipulado imperial y fuentes de la corte de Akbar.
 - [x] [Salafismo](es/religiones/salafismo.md). 10.120 palabras de cuerpo y diez figuras documentadas. Reforma, crítica del hadiz y redes modernas.
 - [x] [Ahmadía](es/religiones/ahmadia.md). 10.084 palabras de cuerpo y diez figuras documentadas.
@@ -616,10 +618,10 @@ Las primeras entregas cubren los movimientos judíos modernos. Los Saduceos se s
 - [x] [Jariyismo](es/religiones/jariyismo.md). 10.091 palabras de cuerpo y diez figuras documentadas.
 - [x] [Ibadismo](es/religiones/ibadismo.md). 10.054 palabras de cuerpo y diez figuras documentadas.
 - [x] [Islam chií](es/religiones/chiismo.md). Ficha publicada por adelantado en la entrega 30.1.
-- Zaidismo (`zaidismo`)
-- Ismailismo (`ismailismo`)
-- Cármatas (`qarmatas`)
-- Fe drusa (`drusos`)
+- [ ] [Zaidismo](es/religiones/zaidismo.md). Borrador de 3.529 palabras de cuerpo y diez figuras documentadas. Pendiente ampliación a 10.000 palabras.
+- [ ] [Ismailismo](es/religiones/ismailismo.md). Borrador de 3.179 palabras de cuerpo y diez figuras documentadas. Pendiente ampliación a 10.000 palabras.
+- [ ] [Cármatas](es/religiones/qarmatas.md). Borrador de 3.260 palabras de cuerpo y diez figuras documentadas. Pendiente ampliación a 10.000 palabras.
+- [ ] [Fe drusa](es/religiones/drusos.md). Borrador de 3.459 palabras de cuerpo y diez figuras documentadas. Pendiente ampliación a 10.000 palabras.
 
 ## Fase E33 · Islam · tradiciones (4/4)
 

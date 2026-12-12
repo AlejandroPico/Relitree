@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="270" viewBox="0 0 900 270" role="img" aria-labelledby="tit desc">
+<title id="tit">Tiempos de culto y memoria</title><desc id="desc">Fecha lunar y ámbito de celebración se documentan por separado. [1,5]</desc>
+<rect width="900" height="270" fill="#f8f6ef"/><rect x="16" y="16" width="868" height="238" fill="none" stroke="#cbc5b6"/>
+<path d="M37 84H863" stroke="#8b452a" stroke-width="2"/><text x="39" y="62" fill="#22252c" font-family="Georgia, serif" font-size="29">Tiempos de culto y memoria</text>
+<path d="M40 105v118" stroke="#8b452a" stroke-width="3"/>
+<text x="52" y="122" fill="#8b452a" font-family="Arial, sans-serif" font-size="13" font-weight="bold">RAMADÁN</text>
+<text x="52" y="151" fill="#22252c" font-family="Georgia, serif" font-size="18">Ayuno</text>
+<text x="52" y="173" fill="#373a45" font-family="Arial, sans-serif" font-size="14">Durante el noveno mes lunar.</text>
+<path d="M320 105v118" stroke="#8b452a" stroke-width="3"/>
+<text x="332" y="122" fill="#8b452a" font-family="Arial, sans-serif" font-size="13" font-weight="bold">18 DHŪ L-ḤIYYA</text>
+<text x="332" y="151" fill="#22252c" font-family="Georgia, serif" font-size="18">Ghadir Jumm</text>
+<text x="332" y="173" fill="#373a45" font-family="Arial, sans-serif" font-size="14">Memoria chií de un episodio</text>
+<text x="332" y="190" fill="#373a45" font-family="Arial, sans-serif" font-size="14">asociado a Alí.</text>
+<path d="M600 105v118" stroke="#8b452a" stroke-width="3"/>
+<text x="612" y="122" fill="#8b452a" font-family="Arial, sans-serif" font-size="13" font-weight="bold">10 MUḤARRAM</text>
+<text x="612" y="151" fill="#22252c" font-family="Georgia, serif" font-size="18">Kerbala</text>
+<text x="612" y="173" fill="#373a45" font-family="Arial, sans-serif" font-size="14">La fecha se asocia a la memoria de</text>
+<text x="612" y="190" fill="#373a45" font-family="Arial, sans-serif" font-size="14">Husáin.</text>
+</svg>

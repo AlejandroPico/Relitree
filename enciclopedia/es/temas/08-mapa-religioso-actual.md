@@ -1,8 +1,19 @@
 ---
 estado: borrador
 fase: E01
-palabras: 5450
+palabras: 5519
 fuentes:
+  - "https://www.saet.ac.uk/Islam/ZaydiShiism"
+  - "https://www.orient-institut.org/publications/bts-beiruter-texte-und-studien/details/arabic-texts-concerning-the-history-of-the-zaydi-imams-of-tabaristan-daylaman-and-gilan.html"
+  - "https://www.saet.ac.uk/Islam/IsmailiShiism"
+  - "https://www.iranicaonline.org/articles/ismailism/iii-ismaili-history/"
+  - "https://www.iis.ac.uk/scholarly-contributions/nizari-ismailis-history-geography-and-beliefs/"
+  - "https://www.iranicaonline.org/articles/carmatians-ismailis/"
+  - "https://www.iranicaonline.org/articles/abu-said-jannabi-hasan-b/"
+  - "https://academic.oup.com/reference/62361/reference-article-abstract/554567177"
+  - "https://books.google.com/books?id=3EltAAAAMAAJ"
+  - "https://academic.oup.com/reference/62376/reference-article-abstract/554970270"
+  - "https://druzeheritage.org.uk/index.html"
   - "https://doi.org/10.1093/obo/9780195390155-0159"
   - "https://doi.org/10.3366/edinburgh/9781474450881.003.0003"
   - "https://www.iranicaonline.org/articles/kharijites-in-persia/"
@@ -829,6 +840,12 @@ Los focos de [[jariyismo|Jariyismo]] en Iraq, Arabia, Irán y el Magreb pertenec
 
 La presencia de [[ibadismo|Ibadismo]] se documenta mediante localidades de Omán, del Magreb y de Zanzíbar. Los expedientes patrimoniales de Yerba y del Mzab y los estudios escolares de Zanzíbar acreditan formas distintas de presencia. Se deja sin cifra la afiliación mundial. [293, 294, 295, 296, 297]
 
+## Focos que requieren cronologías distintas
+
+La historia de [[zaidismo|Zaidismo]] sitúa centros medievales en el Caspio y en el Yemen septentrional, donde la tradición continúa. En [[ismailismo|Ismailismo]], distinguir nizaríes y tayyibíes permite entender qué red documenta cada fuente territorial. [298, 299] [300, 301, 302]
+
+Los [[qarmatas|Cármatas]] se registran como focos históricos en Iraq, Siria, el Oriente iranio y Bahréin histórico. Para la [[drusos|Fe drusa]] se identifican localidades del Levante y ámbitos de emigración. Las fuentes administran criterios dispares de pertenencia. [301, 303, 304] [305, 306, 307, 308]
+
 ## Fuentes
 
 - Conrad Hackett y colaboradores. [How the Global Religious Landscape Changed From 2010 to 2020](https://www.pewresearch.org/religion/2025/06/09/how-the-global-religious-landscape-changed-from-2010-to-2020/). Pew Research Center, 2025.
@@ -1147,3 +1164,15 @@ La presencia de [[ibadismo|Ibadismo]] se documenta mediante localidades de Omán
 295. UNESCO. [Valle del Mzab](https://whc.unesco.org/en/list/188/).
 296. UNESCO. [Yerba, testimonio de un patrón de asentamiento insular](https://whc.unesco.org/en/list/1640/).
 297. Kimberly T. Wortmann. [Ibadi Muslim schools in post-revolutionary Zanzibar](https://www.cambridge.org/core/journals/africa/article/abs/ibadi-muslim-schools-in-postrevolutionary-zanzibar/628146B47857C66ADE390DC0C0BE945F).
+
+298. St Andrews Encyclopaedia of Theology. [Zaydī Shīʿism](https://www.saet.ac.uk/Islam/ZaydiShiism).
+299. Wilferd Madelung, editor. [Arabic Texts Concerning the History of the Zaydī Imāms of Tabaristān, Daylamān and Gīlān](https://www.orient-institut.org/publications/bts-beiruter-texte-und-studien/details/arabic-texts-concerning-the-history-of-the-zaydi-imams-of-tabaristan-daylaman-and-gilan.html).
+300. St Andrews Encyclopaedia of Theology. [Ismāʿīlī Shīʿism](https://www.saet.ac.uk/Islam/IsmailiShiism).
+301. Encyclopaedia Iranica. [Ismaʿilism iii. Ismaʿili History](https://www.iranicaonline.org/articles/ismailism/iii-ismaili-history/).
+302. The Institute of Ismaili Studies. [Nizari Ismailis: History, Geography, and Beliefs](https://www.iis.ac.uk/scholarly-contributions/nizari-ismailis-history-geography-and-beliefs/).
+303. Encyclopaedia Iranica. [Carmatians](https://www.iranicaonline.org/articles/carmatians-ismailis/).
+304. Encyclopaedia Iranica. [Jannābī, Abu Saʿid](https://www.iranicaonline.org/articles/abu-said-jannabi-hasan-b/).
+305. Oxford Bibliographies in Islamic Studies. [Druze](https://academic.oup.com/reference/62361/reference-article-abstract/554567177).
+306. Kais M. Firro. [A History of the Druzes](https://books.google.com/books?id=3EltAAAAMAAJ).
+307. Oxford Bibliographies in Jewish Studies. [The Druze Community in Israel](https://academic.oup.com/reference/62376/reference-article-abstract/554970270).
+308. Druze Heritage Foundation. [Druze Heritage Foundation](https://druzeheritage.org.uk/index.html).

@@ -1,8 +1,20 @@
 ---
 estado: borrador
 fase: E01
-palabras: 5510
+palabras: 5595
 fuentes:
+  - "https://www.orient-institut.org/publications/bts-beiruter-texte-und-studien/details/arabic-texts-concerning-the-history-of-the-zaydi-imams-of-tabaristan-daylaman-and-gilan.html"
+  - "https://www.ias.edu/digital-scholarship/zaydi_manuscript_tradition"
+  - "https://hmml.org/stories/zaydi-manuscripts/"
+  - "https://www.iranicaonline.org/articles/ismailism-ii-ismaili-historiography/"
+  - "https://www.iranicaonline.org/articles/ismailism-xiii-ismaili-literature-in-persian-and-arabic/"
+  - "https://www.iranicaonline.org/articles/korsah-roknaldin/"
+  - "https://www.iranicaonline.org/articles/carmatians-ismailis/"
+  - "https://www.si.edu/object/siris_sil_861838"
+  - "https://ora.ox.ac.uk/bookmarks/uuid%3A08a385d9-202d-4957-a719-7dadb2499ce4"
+  - "https://catalogue.bnf.fr/ark%3A/12148/cb41286648q"
+  - "https://www.oeaw.ac.at/en/phonogrammarchiv/research/oral-traditions-and-ethnography/death-life-local-conceptions-of-reincarnation-among-the-druzes-in-the-middle-east"
+  - "https://www.oeaw.ac.at/en/phonogrammarchiv/phonogrammarchiv/detail/buchneuerscheinung-drusische-erzaehlungen-zur-wiedergeburt"
   - "https://doi.org/10.3366/edinburgh/9781474450881.001.0001"
   - "https://doi.org/10.3366/edinburgh/9781474450881.003.0005"
   - "https://academic.oup.com/book/49923/chapter-abstract/422754282"
@@ -897,6 +909,12 @@ El estudio de [[jariyismo|Jariyismo]] compara el retrato de los adversarios en l
 
 En [[ibadismo|Ibadismo]], las biografías eruditas, los catálogos y las cartas de Omán y el Magreb permiten reconstruir redes que exceden la cronología de los poderes territoriales. La filiación histórica se distingue del uso polémico de una etiqueta. [337, 338, 339, 340, 341]
 
+## Epístolas, crónicas y lecturas historiográficas
+
+En [[zaidismo|Zaidismo]], el traslado medieval de manuscritos del Caspio a Yemen se estudia junto a la conservación actual. En [[ismailismo|Ismailismo]], la lectura conjunta de las crónicas y obras propias permite distinguir la historia de Alamut de su recepción. [342, 343, 344] [345, 346, 347]
+
+Para los [[qarmatas|Cármatas]], la mayoría de los testimonios sobre doctrina llega por citas y refutaciones. El viajero Nasir-i Jusraw aporta observaciones sobre al-Ahsá de mediados del siglo XI. En la [[drusos|Fe drusa]], la edición de epístolas del siglo XI y la etnografía contemporánea responden a preguntas distintas. [345, 346, 348, 349] [350, 351, 352, 353]
+
 ## Fuentes
 
 - Talal Asad. [Genealogies of Religion](https://www.press.jhu.edu/books/title/1644/genealogies-religion). Johns Hopkins University Press, 1993.
@@ -1262,3 +1280,16 @@ En [[ibadismo|Ibadismo]], las biografías eruditas, los catálogos y las cartas 
 339. Paul M. Love Jr. [Ibadi Muslims of North Africa: Manuscripts, Mobilization, and the Making of a Written Tradition](https://www.cambridge.org/core/books/ibadi-muslims-of-north-africa/FACEF9113CDB44AF16713CECE800E7CE).
 340. Abdulrahman al-Salimi, editor. [Ibadi Texts in Oman from the 3rd/9th Century](https://scholarlyeditions.brill.com/library/urn%3Acts%3AarabicLit%3A0974Ibadi/).
 341. Ibadica, bibliografía. [From Djerba to Warjalān: Manuscript Letters in Private Ibadi Libraries](https://ibadica.org/s/bibliographie/item/31519).
+
+342. Wilferd Madelung, editor. [Arabic Texts Concerning the History of the Zaydī Imāms of Tabaristān, Daylamān and Gīlān](https://www.orient-institut.org/publications/bts-beiruter-texte-und-studien/details/arabic-texts-concerning-the-history-of-the-zaydi-imams-of-tabaristan-daylaman-and-gilan.html).
+343. Institute for Advanced Study. [The Zaydi Manuscript Tradition](https://www.ias.edu/digital-scholarship/zaydi_manuscript_tradition).
+344. Hill Museum & Manuscript Library. [Zaydī Manuscripts](https://hmml.org/stories/zaydi-manuscripts/).
+345. Encyclopaedia Iranica. [Ismaʿilism ii. Ismaʿili Historiography](https://www.iranicaonline.org/articles/ismailism-ii-ismaili-historiography/).
+346. Encyclopaedia Iranica. [Ismaʿili Literature in Persian and Arabic](https://www.iranicaonline.org/articles/ismailism-xiii-ismaili-literature-in-persian-and-arabic/).
+347. Encyclopaedia Iranica. [Ḵoršāh, Rokn-al-Din](https://www.iranicaonline.org/articles/korsah-roknaldin/).
+348. Encyclopaedia Iranica. [Carmatians](https://www.iranicaonline.org/articles/carmatians-ismailis/).
+349. Nasir-i Jusraw, traducción de W. M. Thackston. [Safar-nāma, catálogo Smithsonian](https://www.si.edu/object/siris_sil_861838).
+350. Universidad de Oxford, Oxford Research Archive. [The origins of the Druze religion](https://ora.ox.ac.uk/bookmarks/uuid%3A08a385d9-202d-4957-a719-7dadb2499ce4).
+351. Daniel De Smet. [Les Épîtres sacrées des Druzes, volúmenes I y II](https://catalogue.bnf.fr/ark%3A/12148/cb41286648q).
+352. Academia Austríaca de Ciencias. [Death & Life: Local Conceptions of Reincarnation among the Druzes in the Middle East](https://www.oeaw.ac.at/en/phonogrammarchiv/research/oral-traditions-and-ethnography/death-life-local-conceptions-of-reincarnation-among-the-druzes-in-the-middle-east).
+353. Gebhard Fartacek, editor. [Druze Reincarnation Narratives](https://www.oeaw.ac.at/en/phonogrammarchiv/phonogrammarchiv/detail/buchneuerscheinung-drusische-erzaehlungen-zur-wiedergeburt).

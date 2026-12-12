@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="270" viewBox="0 0 900 270" role="img" aria-labelledby="tit desc">
+<title id="tit">La geografía de Bahréin histórico</title><desc id="desc">Los nombres se refieren a territorios y centros de escala distinta. [1,2,5]</desc>
+<rect width="900" height="270" fill="#f8f6ef"/><rect x="16" y="16" width="868" height="238" fill="none" stroke="#cbc5b6"/>
+<path d="M37 84H863" stroke="#63507f" stroke-width="2"/><text x="39" y="62" fill="#22252c" font-family="Georgia, serif" font-size="29">La geografía de Bahréin histórico</text>
+<path d="M40 105v118" stroke="#63507f" stroke-width="3"/>
+<text x="52" y="122" fill="#63507f" font-family="Arial, sans-serif" font-size="13" font-weight="bold">REGIÓN</text>
+<text x="52" y="151" fill="#22252c" font-family="Georgia, serif" font-size="18">Bahréin</text>
+<text x="52" y="173" fill="#373a45" font-family="Arial, sans-serif" font-size="14">Espacio de Arabia oriental y el</text>
+<text x="52" y="190" fill="#373a45" font-family="Arial, sans-serif" font-size="14">golfo.</text>
+<path d="M320 105v118" stroke="#63507f" stroke-width="3"/>
+<text x="332" y="122" fill="#63507f" font-family="Arial, sans-serif" font-size="13" font-weight="bold">OASIS</text>
+<text x="332" y="151" fill="#22252c" font-family="Georgia, serif" font-size="18">Al-Ahsá</text>
+<text x="332" y="173" fill="#373a45" font-family="Arial, sans-serif" font-size="14">Centro político y agrícola.</text>
+<path d="M600 105v118" stroke="#63507f" stroke-width="3"/>
+<text x="612" y="122" fill="#63507f" font-family="Arial, sans-serif" font-size="13" font-weight="bold">COSTA</text>
+<text x="612" y="151" fill="#22252c" font-family="Georgia, serif" font-size="18">Al-Qatif</text>
+<text x="612" y="173" fill="#373a45" font-family="Arial, sans-serif" font-size="14">Foco de población cerca del golfo.</text>
+</svg>

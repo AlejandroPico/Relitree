@@ -452,7 +452,7 @@
  "drusos": {
   "nombre": "Fe drusa",
   "alias": [],
-  "resumen": "Religión cerrada del Levante que cree en la reencarnación y en la unicidad absoluta de Dios."
+  "resumen": "Tradición religiosa surgida en el Egipto fatimí y establecida en el Levante, centrada en la unidad divina y en las Epístolas de la Sabiduría."
  },
  "duodecimano": {
   "nombre": "Chiismo duodecimano",
@@ -701,7 +701,7 @@
  "ismailismo": {
   "nombre": "Ismailismo",
   "alias": [],
-  "resumen": "Chiismo de los siete imanes, de interpretación esotérica; fundó el califato fatimí."
+  "resumen": "Tradición chií surgida de controversias sobre la sucesión de Yaáfar al-Sádiq. Una de sus líneas fundó el califato fatimí. Incluye las ramas nizarí y tayyibí."
  },
  "iurd": {
   "nombre": "Iglesia Universal del Reino de Dios",
@@ -1652,7 +1652,7 @@
  "zaidismo": {
   "nombre": "Zaidismo",
   "alias": [],
-  "resumen": "Rama chií del Yemen, la más próxima al sunismo."
+  "resumen": "Tradición chií vinculada a Zayd ibn Alí, con escuelas propias de teología y derecho e imamatos históricos en el sur del Caspio y en Yemen."
  },
  "zapoteca": {
   "nombre": "Religión zapoteca",
@@ -2006,7 +2006,7 @@
  "qarmatas": {
   "nombre": "Cármatas",
   "alias": [],
-  "resumen": "Movimiento ismailí revolucionario que saqueó La Meca y se llevó la Piedra Negra."
+  "resumen": "Corrientes disidentes de la primera misión ismailí. Una de ellas fundó un gobierno en el Bahréin histórico que perduró hasta el siglo XI."
  },
  "ashari": {
   "nombre": "Asharismo",

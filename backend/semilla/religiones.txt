@@ -136,11 +136,11 @@ sunismo|Islam suní|opr|632||mon|5|islam||Rama mayoritaria, que sigue la tradici
 chiismo|Islam chií|opr|661||mon|4|islam:cisma||Rama que reserva la guía de la comunidad a Alí y sus descendientes, los imanes.
 jariyismo|Jariyismo|opr|657|900|mon|1|islam:cisma||Conjunto de corrientes del islam temprano vinculadas a la secesión tras Siffín y a disidencias posteriores en Iraq, Arabia, Irán y el Magreb.
 ibadismo|Ibadismo|opr|700||mon|1|jariyismo||Tradición islámica con teología, derecho e historia propios, formada en el ambiente de las disidencias tempranas y presente en Omán, el Magreb y Zanzíbar.
-zaidismo|Zaidismo|opr|740||mon|1|chiismo:cisma||Rama chií del Yemen, la más próxima al sunismo.
-ismailismo|Ismailismo|opr|765||mon|2|chiismo:cisma||Chiismo de los siete imanes, de interpretación esotérica; fundó el califato fatimí.
+zaidismo|Zaidismo|opr|740||mon|1|chiismo:cisma||Tradición chií vinculada a Zayd ibn Alí, con escuelas propias de teología y derecho e imamatos históricos en el sur del Caspio y en Yemen.
+ismailismo|Ismailismo|opr|765||mon|2|chiismo:cisma||Tradición chií surgida de controversias sobre la sucesión de Yaáfar al-Sádiq. Una de sus líneas fundó el califato fatimí. Incluye las ramas nizarí y tayyibí.
 duodecimano|Chiismo duodecimano|opr|874||mon|3|chiismo||Corriente chií mayoritaria, que espera el retorno del duodécimo imán oculto.
 alauies|Alauismo|opr|870||sin|1|chiismo:cisma|gnosticismo|Tradición esotérica de Siria que venera a Alí como manifestación divina.
-drusos|Fe drusa|opr|1017||mon|1|ismailismo:cisma|neoplatonismo|Religión cerrada del Levante que cree en la reencarnación y en la unicidad absoluta de Dios.
+drusos|Fe drusa|opr|1017||mon|1|ismailismo:cisma|neoplatonismo|Tradición religiosa surgida en el Egipto fatimí y establecida en el Levante, centrada en la unidad divina y en las Epístolas de la Sabiduría.
 alevismo|Alevismo|opr|1250||sin|1|chiismo|sufismo,tengri|Tradición anatolia que une devoción a Alí, mística sufí y herencia turca.
 sufismo|Sufismo|opr|800||mon|3|sunismo|neoplatonismo|Dimensión mística del islam, organizada en cofradías que buscan la experiencia directa de Dios.
 mevlevi|Orden mevleví|opr|1273||mon|1|sufismo||Cofradía de los derviches giradores, fundada por los seguidores de Rumi.
@@ -401,7 +401,7 @@ hanafi|Escuela hanafí|opr|767||mon|3|sunismo||La escuela jurídica suní más e
 maliki|Escuela malikí|opr|795||mon|3|sunismo||Escuela jurídica basada en la práctica de Medina, dominante en el Magreb y África occidental.
 shafii|Escuela shafií|opr|820||mon|3|sunismo||Escuela jurídica predominante en África oriental y el Sudeste Asiático.
 hanbali|Escuela hanbalí|opr|855||mon|2|sunismo||La escuela jurídica más literalista, hoy oficial en Arabia Saudí.
-qarmatas|Cármatas|opr|899|1077|mon|1|ismailismo:cisma||Movimiento ismailí revolucionario que saqueó La Meca y se llevó la Piedra Negra.
+qarmatas|Cármatas|opr|899|1077|mon|1|ismailismo:cisma||Corrientes disidentes de la primera misión ismailí. Una de ellas fundó un gobierno en el Bahréin histórico que perduró hasta el siglo XI.
 ashari|Asharismo|opr|915||mon|2|sunismo|mutazila|Teología que se convirtió en la ortodoxia suní al conciliar razón y revelación.
 nizaries|Nizaríes|opr|1094||mon|1|ismailismo:cisma||Rama ismailí del Aga Kan; en la Edad Media fueron los temidos «asesinos» de Alamut.
 bohras|Bohras (mustalíes)|asm|1094||mon|1|ismailismo:cisma||Rama ismailí asentada en el Guyarat y el Yemen.

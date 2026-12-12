@@ -1,8 +1,19 @@
 ---
 estado: borrador
 fase: E01
-palabras: 5394
+palabras: 5487
 fuentes:
+  - "https://www.saet.ac.uk/Islam/ZaydiShiism"
+  - "https://www.orient-institut.org/publications/bts-beiruter-texte-und-studien/details/arabic-texts-concerning-the-history-of-the-zaydi-imams-of-tabaristan-daylaman-and-gilan.html"
+  - "https://academic.oup.com/book/47974/chapter-abstract/420462009"
+  - "https://www.iranicaonline.org/articles/ismailism/iii-ismaili-history/"
+  - "https://www.iranicaonline.org/articles/fatimids/"
+  - "https://www.iranicaonline.org/articles/carmatians-ismailis/"
+  - "https://www.britannica.com/topic/Black-Stone-of-Mecca"
+  - "https://books.google.com/books?id=3EltAAAAMAAJ"
+  - "https://druzeheritage.org.uk/index.html"
+  - "https://www.nli.org.il/en/discover/israel-culture-and-society/groups-in-israeli-society/druze"
+  - "https://cejapim.org/en/observatory/peoples-and-religions/druze/"
   - "https://www.iranicaonline.org/articles/kharijites-in-persia/"
   - "https://www.islamic-awareness.org/history/islam/coins/drachm8"
   - "https://www.cambridge.org/core/books/ibadi-muslims-of-north-africa/FACEF9113CDB44AF16713CECE800E7CE"
@@ -798,6 +809,14 @@ Una moneda atribuida a Qatarí ibn al-Fuya’a acuñada en Bishapur en 75 AH doc
 
 La documentación de la UNESCO permite identificar espacios de culto relacionados con las comunidades de Yerba y el Mzab. Su arquitectura se interpreta con la cronología de cada inmueble y su modo de poblamiento. Véase [[ibadismo|Ibadismo]]. [269, 270, 271]
 
+## Atribuir motivos, emblemas y objetos
+
+En [[zaidismo|Zaidismo]] se distinguen los emblemas de autoridades políticas concretas y las genealogías usadas en proclamaciones de imamato. En [[ismailismo|Ismailismo]], la numismática fatimí da evidencia situada de autoridad política. [272, 273, 274] [275, 276]
+
+El traslado de la Piedra Negra por los [[qarmatas|Cármatas]] en 930 afectó a un objeto ritual de la Kaaba compartido por los musulmanes. Su restitución se documenta en 951. [277, 278]
+
+La estrella de cinco puntas y la enseña de cinco colores de la [[drusos|Fe drusa]] se documentan mediante ejemplos de uso comunitario. Los edificios y lugares de visita constituyen otros registros de la presencia religiosa. [279, 280, 281, 282]
+
 ## Fuentes
 
 - The Metropolitan Museum of Art. [The Art of South and Southeast Asia: A Resource for Educators](https://resources.metmuseum.org/resources/metpublications/pdf/The_Art_of_South_and_Southeast_Asia_A_Resource_for_Educators.pdf). Apartados de iconografía budista.
@@ -1087,3 +1106,15 @@ La documentación de la UNESCO permite identificar espacios de culto relacionado
 269. Paul M. Love Jr. [Ibadi Muslims of North Africa: Manuscripts, Mobilization, and the Making of a Written Tradition](https://www.cambridge.org/core/books/ibadi-muslims-of-north-africa/FACEF9113CDB44AF16713CECE800E7CE).
 270. UNESCO. [Valle del Mzab](https://whc.unesco.org/en/list/188/).
 271. UNESCO. [Yerba, testimonio de un patrón de asentamiento insular](https://whc.unesco.org/en/list/1640/).
+
+272. St Andrews Encyclopaedia of Theology. [Zaydī Shīʿism](https://www.saet.ac.uk/Islam/ZaydiShiism).
+273. Wilferd Madelung, editor. [Arabic Texts Concerning the History of the Zaydī Imāms of Tabaristān, Daylamān and Gīlān](https://www.orient-institut.org/publications/bts-beiruter-texte-und-studien/details/arabic-texts-concerning-the-history-of-the-zaydi-imams-of-tabaristan-daylaman-and-gilan.html).
+274. Paul Dresch. [History from the Qāsimīs to the Ḥamīd al-Dīn](https://academic.oup.com/book/47974/chapter-abstract/420462009).
+275. Encyclopaedia Iranica. [Ismaʿilism iii. Ismaʿili History](https://www.iranicaonline.org/articles/ismailism/iii-ismaili-history/).
+276. Encyclopaedia Iranica. [Fatimids](https://www.iranicaonline.org/articles/fatimids/).
+277. Encyclopaedia Iranica. [Carmatians](https://www.iranicaonline.org/articles/carmatians-ismailis/).
+278. Encyclopaedia Britannica. [Black Stone of Mecca](https://www.britannica.com/topic/Black-Stone-of-Mecca).
+279. Kais M. Firro. [A History of the Druzes](https://books.google.com/books?id=3EltAAAAMAAJ).
+280. Druze Heritage Foundation. [Druze Heritage Foundation](https://druzeheritage.org.uk/index.html).
+281. Biblioteca Nacional de Israel. [Druze: colecciones y tradiciones](https://www.nli.org.il/en/discover/israel-culture-and-society/groups-in-israeli-society/druze).
+282. CEJAPIM. [Druze](https://cejapim.org/en/observatory/peoples-and-religions/druze/).

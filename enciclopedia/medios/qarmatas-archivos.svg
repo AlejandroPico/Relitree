@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="270" viewBox="0 0 900 270" role="img" aria-labelledby="tit desc">
+<title id="tit">Fuentes de una historia fragmentaria</title><desc id="desc">La pérdida del corpus propio obliga a combinar testimonios. [1,4,6,8]</desc>
+<rect width="900" height="270" fill="#f8f6ef"/><rect x="16" y="16" width="868" height="238" fill="none" stroke="#cbc5b6"/>
+<path d="M37 84H863" stroke="#63507f" stroke-width="2"/><text x="39" y="62" fill="#22252c" font-family="Georgia, serif" font-size="29">Fuentes de una historia fragmentaria</text>
+<path d="M40 105v118" stroke="#63507f" stroke-width="3"/>
+<text x="52" y="122" fill="#63507f" font-family="Arial, sans-serif" font-size="13" font-weight="bold">CITA</text>
+<text x="52" y="151" fill="#22252c" font-family="Georgia, serif" font-size="18">Polémicas</text>
+<text x="52" y="173" fill="#373a45" font-family="Arial, sans-serif" font-size="14">Conservan argumentos al</text>
+<text x="52" y="190" fill="#373a45" font-family="Arial, sans-serif" font-size="14">responderlos.</text>
+<path d="M320 105v118" stroke="#63507f" stroke-width="3"/>
+<text x="332" y="122" fill="#63507f" font-family="Arial, sans-serif" font-size="13" font-weight="bold">CRÓNICA</text>
+<text x="332" y="151" fill="#22252c" font-family="Georgia, serif" font-size="18">Relato político</text>
+<text x="332" y="173" fill="#373a45" font-family="Arial, sans-serif" font-size="14">Ordena campañas y acuerdos.</text>
+<path d="M600 105v118" stroke="#63507f" stroke-width="3"/>
+<text x="612" y="122" fill="#63507f" font-family="Arial, sans-serif" font-size="13" font-weight="bold">VIAJE</text>
+<text x="612" y="151" fill="#22252c" font-family="Georgia, serif" font-size="18">Observación local</text>
+<text x="612" y="173" fill="#373a45" font-family="Arial, sans-serif" font-size="14">Describe un lugar en época</text>
+<text x="612" y="190" fill="#373a45" font-family="Arial, sans-serif" font-size="14">concreta.</text>
+</svg>

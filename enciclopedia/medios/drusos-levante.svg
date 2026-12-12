@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="270" viewBox="0 0 900 270" role="img" aria-labelledby="tit desc">
+<title id="tit">Presencia en el Levante</title><desc id="desc">Regiones con historias e instituciones distintas. [1,4,5,6]</desc>
+<rect width="900" height="270" fill="#f8f6ef"/><rect x="16" y="16" width="868" height="238" fill="none" stroke="#cbc5b6"/>
+<path d="M37 84H863" stroke="#7a4931" stroke-width="2"/><text x="39" y="62" fill="#22252c" font-family="Georgia, serif" font-size="29">Presencia en el Levante</text>
+<path d="M40 105v118" stroke="#7a4931" stroke-width="3"/>
+<text x="52" y="122" fill="#7a4931" font-family="Arial, sans-serif" font-size="13" font-weight="bold">LÍBANO</text>
+<text x="52" y="151" fill="#22252c" font-family="Georgia, serif" font-size="18">Chuf y Monte Líbano</text>
+<text x="52" y="173" fill="#373a45" font-family="Arial, sans-serif" font-size="14">Núcleos históricos y comunidades</text>
+<text x="52" y="190" fill="#373a45" font-family="Arial, sans-serif" font-size="14">del entorno.</text>
+<path d="M320 105v118" stroke="#7a4931" stroke-width="3"/>
+<text x="332" y="122" fill="#7a4931" font-family="Arial, sans-serif" font-size="13" font-weight="bold">SIRIA</text>
+<text x="332" y="151" fill="#22252c" font-family="Georgia, serif" font-size="18">Suwayda y el Yabal</text>
+<text x="332" y="173" fill="#373a45" font-family="Arial, sans-serif" font-size="14">Foco importante del sur sirio.</text>
+<path d="M600 105v118" stroke="#7a4931" stroke-width="3"/>
+<text x="612" y="122" fill="#7a4931" font-family="Arial, sans-serif" font-size="13" font-weight="bold">ISRAEL Y GOLÁN</text>
+<text x="612" y="151" fill="#22252c" font-family="Georgia, serif" font-size="18">Localidades diferenciadas</text>
+<text x="612" y="173" fill="#373a45" font-family="Arial, sans-serif" font-size="14">Galilea, Carmelo y poblaciones de</text>
+<text x="612" y="190" fill="#373a45" font-family="Arial, sans-serif" font-size="14">los Altos del Golán.</text>
+</svg>

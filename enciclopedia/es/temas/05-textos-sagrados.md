@@ -1,8 +1,18 @@
 ---
 estado: borrador
 fase: E01
-palabras: 5846
+palabras: 5941
 fuentes:
+  - "https://academic.oup.com/edited-volume/34345/chapter-abstract/291403212"
+  - "https://www.orient-institut.org/publications/bts-beiruter-texte-und-studien/details/arabic-texts-concerning-the-history-of-the-zaydi-imams-of-tabaristan-daylaman-and-gilan.html"
+  - "https://www.ias.edu/digital-scholarship/zaydi_manuscript_tradition"
+  - "https://www.saet.ac.uk/Islam/IsmailiShiism"
+  - "https://www.iranicaonline.org/articles/ismailism-xiii-ismaili-literature-in-persian-and-arabic/"
+  - "https://www.iranicaonline.org/articles/carmatians-ismailis/"
+  - "https://www.iranicaonline.org/articles/ismailism-ii-ismaili-historiography/"
+  - "https://ora.ox.ac.uk/bookmarks/uuid%3A08a385d9-202d-4957-a719-7dadb2499ce4"
+  - "https://catalogue.bnf.fr/ark%3A/12148/cb41286648q"
+  - "https://www.persee.fr/doc/bcai_0259-7373_2010_num_25_1_1038_t6_0119_0000_1"
   - "https://doi.org/10.3366/edinburgh/9781474450881.003.0007"
   - "https://academic.oup.com/book/49923/chapter-abstract/422754282"
   - "https://www.islamic-awareness.org/history/islam/coins/drachm8"
@@ -861,6 +871,14 @@ Los relatos que estudia [[jariyismo|Jariyismo]] sitúan la autoridad coránica e
 
 En [[ibadismo|Ibadismo]], el comentario asociado a Hud ibn Muhakkam, la colección de tradiciones atribuida a al-Rabí ibn Habib y las epístolas ilustran géneros distintos. Es preciso identificar la transmisión, la edición y la función del escrito. [297, 298, 299, 300]
 
+## Corpus zaidíes, ismailíes y drusos
+
+La transmisión de obras de [[zaidismo|Zaidismo]] entre los ámbitos caspio y yemení conservó textos jurídicos y teológicos, entre ellos obras mutazilíes. Las signaturas y notas de copia ayudan a seguir los ejemplares. [301, 302, 303]
+
+En [[ismailismo|Ismailismo]], el Corán y su interpretación se estudian junto al corpus jurídico de al-Numán. Las tesis atribuidas a [[qarmatas|Cármatas]] se reconstruyen en parte mediante los autores que las citan y discuten. [304, 305] [305, 306, 307]
+
+Las Epístolas de la Sabiduría de la [[drusos|Fe drusa]] reúnen cartas y tratados de la primera misión. La edición crítica de textos de Hamza y al-Tamimi permite estudiar atribuciones y variantes. [308, 309, 310]
+
 ## Fuentes
 
 - UNESCO. [Tradition of Vedic chanting](https://ich.unesco.org/en/RL/vedic-chanting-00062).
@@ -1180,3 +1198,14 @@ En [[ibadismo|Ibadismo]], el comentario asociado a Hud ibn Muhakkam, la colecci�
 298. Paul M. Love Jr. [Ibadi Muslims of North Africa: Manuscripts, Mobilization, and the Making of a Written Tradition](https://www.cambridge.org/core/books/ibadi-muslims-of-north-africa/FACEF9113CDB44AF16713CECE800E7CE).
 299. Wilferd Madelung. [Early Ibāḍī Theology](https://academic.oup.com/edited-volume/34345/chapter-abstract/291398019).
 300. Abdulrahman al-Salimi, editor. [Ibadi Texts in Oman from the 3rd/9th Century](https://scholarlyeditions.brill.com/library/urn%3Acts%3AarabicLit%3A0974Ibadi/).
+
+301. The Oxford Handbook of Islamic Theology. [Zaydī Theology in Yemen](https://academic.oup.com/edited-volume/34345/chapter-abstract/291403212).
+302. Wilferd Madelung, editor. [Arabic Texts Concerning the History of the Zaydī Imāms of Tabaristān, Daylamān and Gīlān](https://www.orient-institut.org/publications/bts-beiruter-texte-und-studien/details/arabic-texts-concerning-the-history-of-the-zaydi-imams-of-tabaristan-daylaman-and-gilan.html).
+303. Institute for Advanced Study. [The Zaydi Manuscript Tradition](https://www.ias.edu/digital-scholarship/zaydi_manuscript_tradition).
+304. St Andrews Encyclopaedia of Theology. [Ismāʿīlī Shīʿism](https://www.saet.ac.uk/Islam/IsmailiShiism).
+305. Encyclopaedia Iranica. [Ismaʿili Literature in Persian and Arabic](https://www.iranicaonline.org/articles/ismailism-xiii-ismaili-literature-in-persian-and-arabic/).
+306. Encyclopaedia Iranica. [Carmatians](https://www.iranicaonline.org/articles/carmatians-ismailis/).
+307. Encyclopaedia Iranica. [Ismaʿilism ii. Ismaʿili Historiography](https://www.iranicaonline.org/articles/ismailism-ii-ismaili-historiography/).
+308. Universidad de Oxford, Oxford Research Archive. [The origins of the Druze religion](https://ora.ox.ac.uk/bookmarks/uuid%3A08a385d9-202d-4957-a719-7dadb2499ce4).
+309. Daniel De Smet. [Les Épîtres sacrées des Druzes, volúmenes I y II](https://catalogue.bnf.fr/ark%3A/12148/cb41286648q).
+310. Bulletin critique des Annales islamologiques. [Reseña de la edición crítica del corpus de Hamza y al-Tamimi](https://www.persee.fr/doc/bcai_0259-7373_2010_num_25_1_1038_t6_0119_0000_1).

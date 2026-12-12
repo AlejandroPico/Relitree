@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="270" viewBox="0 0 900 270" role="img" aria-labelledby="tit desc">
+<title id="tit">Leer la revelación</title><desc id="desc">Categorías de interpretación en fuentes ismailíes. [1,2,7]</desc>
+<rect width="900" height="270" fill="#f8f6ef"/><rect x="16" y="16" width="868" height="238" fill="none" stroke="#cbc5b6"/>
+<path d="M37 84H863" stroke="#186255" stroke-width="2"/><text x="39" y="62" fill="#22252c" font-family="Georgia, serif" font-size="29">Leer la revelación</text>
+<path d="M40 105v118" stroke="#186255" stroke-width="3"/>
+<text x="52" y="122" fill="#186255" font-family="Arial, sans-serif" font-size="13" font-weight="bold">ẒĀHIR</text>
+<text x="52" y="151" fill="#22252c" font-family="Georgia, serif" font-size="18">Dimensión manifiesta</text>
+<text x="52" y="173" fill="#373a45" font-family="Arial, sans-serif" font-size="14">Forma en que se presenta el texto</text>
+<text x="52" y="190" fill="#373a45" font-family="Arial, sans-serif" font-size="14">o la práctica.</text>
+<path d="M320 105v118" stroke="#186255" stroke-width="3"/>
+<text x="332" y="122" fill="#186255" font-family="Arial, sans-serif" font-size="13" font-weight="bold">BĀṬIN</text>
+<text x="332" y="151" fill="#22252c" font-family="Georgia, serif" font-size="18">Sentido interior</text>
+<text x="332" y="173" fill="#373a45" font-family="Arial, sans-serif" font-size="14">Significación que se elabora en la</text>
+<text x="332" y="190" fill="#373a45" font-family="Arial, sans-serif" font-size="14">exégesis.</text>
+<path d="M600 105v118" stroke="#186255" stroke-width="3"/>
+<text x="612" y="122" fill="#186255" font-family="Arial, sans-serif" font-size="13" font-weight="bold">TAʾWĪL</text>
+<text x="612" y="151" fill="#22252c" font-family="Georgia, serif" font-size="18">Interpretación</text>
+<text x="612" y="173" fill="#373a45" font-family="Arial, sans-serif" font-size="14">Lectura que busca el sentido</text>
+<text x="612" y="190" fill="#373a45" font-family="Arial, sans-serif" font-size="14">interior.</text>
+</svg>

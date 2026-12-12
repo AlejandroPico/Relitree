@@ -1,8 +1,16 @@
 ---
 estado: borrador
 fase: E01
-palabras: 5320
+palabras: 5399
 fuentes:
+  - "https://www.saet.ac.uk/Islam/ZaydiShiism"
+  - "https://www.iis.ac.uk/scholarly-contributions/nizari-ismailis-history-geography-and-beliefs/"
+  - "https://the.ismaili/us/en/news/mawlana-shah-rahim-our-50th-imam"
+  - "https://ismaili.com/topics/ismaili-calendar-and-festivals"
+  - "https://www.iranicaonline.org/articles/carmatians-ismailis/"
+  - "https://www.britannica.com/topic/Black-Stone-of-Mecca"
+  - "https://academic.oup.com/reference/62376/reference-article-abstract/554970270"
+  - "https://www.nli.org.il/en/discover/israel-culture-and-society/groups-in-israeli-society/druze"
   - "https://doi.org/10.1093/obo/9780195390155-0159"
   - "https://doi.org/10.3366/edinburgh/9781474450881.003.0003"
   - "https://doi.org/10.1093/obo/9780195390155-0112"
@@ -794,6 +802,12 @@ En las fuentes de [[jariyismo|Jariyismo]], la peregrinación aparece como ocasi�
 
 Las comunidades de [[ibadismo|Ibadismo]] comparten el ayuno de Ramadán, el Eid al-Fitr el 1 de shawwāl y el inicio del Eid al-Adha el 10 de dhū l-ḥiyya. Para fecharlos en el calendario civil se precisa el año y la autoridad local. [263, 264]
 
+## Fechas compartidas y calendarios documentados por comunidad
+
+En [[zaidismo|Zaidismo]], Ghadir Jumm remite al 18 de dhū l-ḥiyya en el calendario islámico. La observancia se describe por comunidad. En [[ismailismo|Ismailismo]], el aniversario de acceso del imán se vincula a la sucesión concreta en la tradición nizarí. [265] [266, 267, 268]
+
+El ataque de 930 de los [[qarmatas|Cármatas]] se sitúa durante la peregrinación. Un episodio fechado del ḥaŷŷ se registra como acontecimiento histórico. En la [[drusos|Fe drusa]], las visitas de abril a Nabi Shuayb se atribuyen a las comunidades que las documentan. [269, 270] [271, 272]
+
 ## Fuentes
 
 - U.S. Naval Observatory. [Introduction to Calendars](https://aa.usno.navy.mil/faq/calendars).
@@ -1075,3 +1089,12 @@ Las comunidades de [[ibadismo|Ibadismo]] comparten el ayuno de Ramadán, el Eid 
 262. Hannah-Lena Hagemann. [Historical Setting](https://doi.org/10.3366/edinburgh/9781474450881.003.0003).
 263. Martin Custers. [Ibadiyya](https://doi.org/10.1093/obo/9780195390155-0112).
 264. Valerie J. Hoffman. [The Essentials of Ibadi Islam](https://press.syr.edu/supressbooks/713/essentials-of-ibadi-islam-the/).
+
+265. St Andrews Encyclopaedia of Theology. [Zaydī Shīʿism](https://www.saet.ac.uk/Islam/ZaydiShiism).
+266. The Institute of Ismaili Studies. [Nizari Ismailis: History, Geography, and Beliefs](https://www.iis.ac.uk/scholarly-contributions/nizari-ismailis-history-geography-and-beliefs/).
+267. The Ismaili. [Mawlana Shah Rahim, our 50th Imam](https://the.ismaili/us/en/news/mawlana-shah-rahim-our-50th-imam).
+268. Ismaili.com. [Ismaili calendar and festivals](https://ismaili.com/topics/ismaili-calendar-and-festivals).
+269. Encyclopaedia Iranica. [Carmatians](https://www.iranicaonline.org/articles/carmatians-ismailis/).
+270. Encyclopaedia Britannica. [Black Stone of Mecca](https://www.britannica.com/topic/Black-Stone-of-Mecca).
+271. Oxford Bibliographies in Jewish Studies. [The Druze Community in Israel](https://academic.oup.com/reference/62376/reference-article-abstract/554970270).
+272. Biblioteca Nacional de Israel. [Druze: colecciones y tradiciones](https://www.nli.org.il/en/discover/israel-culture-and-society/groups-in-israeli-society/druze).

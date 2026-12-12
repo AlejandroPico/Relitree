@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="270" viewBox="0 0 900 270" role="img" aria-labelledby="tit desc">
+<title id="tit">Trato con dos califatos</title><desc id="desc">Las relaciones políticas cambiaron con el tiempo. [1,3,5]</desc>
+<rect width="900" height="270" fill="#f8f6ef"/><rect x="16" y="16" width="868" height="238" fill="none" stroke="#cbc5b6"/>
+<path d="M37 84H863" stroke="#63507f" stroke-width="2"/><text x="39" y="62" fill="#22252c" font-family="Georgia, serif" font-size="29">Trato con dos califatos</text>
+<path d="M40 105v118" stroke="#63507f" stroke-width="3"/>
+<text x="52" y="122" fill="#63507f" font-family="Arial, sans-serif" font-size="13" font-weight="bold">BAGDAD</text>
+<text x="52" y="151" fill="#22252c" font-family="Georgia, serif" font-size="18">Abasíes</text>
+<text x="52" y="173" fill="#373a45" font-family="Arial, sans-serif" font-size="14">Conflictos y negociaciones sobre</text>
+<text x="52" y="190" fill="#373a45" font-family="Arial, sans-serif" font-size="14">peregrinación.</text>
+<path d="M320 105v118" stroke="#63507f" stroke-width="3"/>
+<text x="332" y="122" fill="#63507f" font-family="Arial, sans-serif" font-size="13" font-weight="bold">CAIRO</text>
+<text x="332" y="151" fill="#22252c" font-family="Georgia, serif" font-size="18">Fatimíes</text>
+<text x="332" y="173" fill="#373a45" font-family="Arial, sans-serif" font-size="14">Divergencias de imamato y</text>
+<text x="332" y="190" fill="#373a45" font-family="Arial, sans-serif" font-size="14">competencia en Siria.</text>
+<path d="M600 105v118" stroke="#63507f" stroke-width="3"/>
+<text x="612" y="122" fill="#63507f" font-family="Arial, sans-serif" font-size="13" font-weight="bold">AL-AHSÁ</text>
+<text x="612" y="151" fill="#22252c" font-family="Georgia, serif" font-size="18">Poder cármata</text>
+<text x="612" y="173" fill="#373a45" font-family="Arial, sans-serif" font-size="14">Autoridad regional con estrategia</text>
+<text x="612" y="190" fill="#373a45" font-family="Arial, sans-serif" font-size="14">propia.</text>
+</svg>

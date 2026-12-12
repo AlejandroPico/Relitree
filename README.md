@@ -1,5 +1,9 @@
 # Relitree
 
+**Versión 1.8.46**
+
+La entrega 32.4 amplía los borradores de Zaidismo, Ismailismo, Cármatas y Fe drusa con diez figuras por ficha y actualiza los seis temas comparativos de E01.
+
 **Versión 1.8.45**
 
 La entrega 32.3 desarrolla Jariyismo e Ibadismo con diez figuras por ficha y actualiza los seis temas comparativos de E01.

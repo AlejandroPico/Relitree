@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="270" viewBox="0 0 900 270" role="img" aria-labelledby="tit desc">
+<title id="tit">Lenguas y géneros</title><desc id="desc">Ejemplos de textos transmitidos en entornos diferentes. [2,7,11]</desc>
+<rect width="900" height="270" fill="#f8f6ef"/><rect x="16" y="16" width="868" height="238" fill="none" stroke="#cbc5b6"/>
+<path d="M37 84H863" stroke="#186255" stroke-width="2"/><text x="39" y="62" fill="#22252c" font-family="Georgia, serif" font-size="29">Lenguas y géneros</text>
+<path d="M40 105v118" stroke="#186255" stroke-width="3"/>
+<text x="52" y="122" fill="#186255" font-family="Arial, sans-serif" font-size="13" font-weight="bold">ÁRABE</text>
+<text x="52" y="151" fill="#22252c" font-family="Georgia, serif" font-size="18">Daʿāʾim al-islām</text>
+<text x="52" y="173" fill="#373a45" font-family="Arial, sans-serif" font-size="14">Colección de derecho atribuida a</text>
+<text x="52" y="190" fill="#373a45" font-family="Arial, sans-serif" font-size="14">al-Numán.</text>
+<path d="M320 105v118" stroke="#186255" stroke-width="3"/>
+<text x="332" y="122" fill="#186255" font-family="Arial, sans-serif" font-size="13" font-weight="bold">PERSA</text>
+<text x="332" y="151" fill="#22252c" font-family="Georgia, serif" font-size="18">Safar-nāma</text>
+<text x="332" y="173" fill="#373a45" font-family="Arial, sans-serif" font-size="14">Relato de viaje de Nasir-i Jusraw.</text>
+<path d="M600 105v118" stroke="#186255" stroke-width="3"/>
+<text x="612" y="122" fill="#186255" font-family="Arial, sans-serif" font-size="13" font-weight="bold">SUR DE ASIA</text>
+<text x="612" y="151" fill="#22252c" font-family="Georgia, serif" font-size="18">Gināns</text>
+<text x="612" y="173" fill="#373a45" font-family="Arial, sans-serif" font-size="14">Himnos asociados con tradición</text>
+<text x="612" y="190" fill="#373a45" font-family="Arial, sans-serif" font-size="14">devocional.</text>
+</svg>
