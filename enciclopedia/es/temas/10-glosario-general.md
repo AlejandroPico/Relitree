@@ -1,8 +1,14 @@
 ---
 estado: borrador
 fase: E01
-palabras: 5771
+palabras: 5824
 fuentes:
+  - "https://academic.oup.com/edinburgh-scholarship-online/book/15490"
+  - "https://www.thedawoodibohras.com/about-the-bohras/faith/"
+  - "https://www.iranicaonline.org/articles/hasan-sabbah/"
+  - "https://academic.oup.com/edited-volume/62249/chapter-abstract/551455267"
+  - "https://www.degruyterbrill.com/document/isbn/9789047441274/html"
+  - "https://academic.oup.com/reference/62361/reference-article-abstract/554571851"
   - "https://www.iis.ac.uk/scholarly-contributions/satr/"
   - "https://www.iranicaonline.org/articles/ketab-al-eslah/"
   - "https://catalogue.bnf.fr/ark%3A/12148/cb41286648q"
@@ -1005,6 +1011,12 @@ Tekke designa una casa de una orden sufí. Se usa también el árabe zawiya, com
 
 **Qāʾim.** Figura esperada que se manifiesta o se levanta, con sentido propio en las expectativas de los [[qarmatas|cármatas]]. **Ḥudūd.** Principios o límites en la doctrina de la [[drusos|Fe drusa]]. [314, 320] [321, 322, 323]
 
+## Autoridad, enseñanza y terminología histórica
+
+**Dāʿī al-muṭlaq.** Delegado que dirige la misión durante la ocultación del imán en la tradición tayyibí de los [[bohras|bohras]]. **Taʿlīm.** Enseñanza autorizada, discutida en textos asociados con Hasan-i Sabbah en la ficha de [[nizaries|Nizaríes]]. [312, 324, 325] [312, 326]
+
+**Nuṣayrī.** Denominación histórica relacionada con Ibn Nusayr, cuyo uso y carga polémica se explican en la ficha de [[alauies|Alauismo]]. [327, 328, 329]
+
 ## Fuentes
 
 - Relitree. [Guía para agentes y colaboradores](https://github.com/AlejandroPico/Relitree/blob/main/agentes.md).
@@ -1356,3 +1368,10 @@ Tekke designa una casa de una orden sufí. Se usa también el árabe zawiya, com
 321. Daniel De Smet. [Les Épîtres sacrées des Druzes, volúmenes I y II](https://catalogue.bnf.fr/ark%3A/12148/cb41286648q).
 322. CEJAPIM. [Druze](https://cejapim.org/en/observatory/peoples-and-religions/druze/).
 323. Daniel De Smet. [La Loi Spirituelle druze selon Hamza b. ʿAlī: textes canoniques et apocryphes](https://isamveri.org/pdfdkm/04/DKM040695.pdf).
+
+324. Farhad Daftary. [A Short History of the Ismailis: Traditions of a Muslim Community](https://academic.oup.com/edinburgh-scholarship-online/book/15490).
+325. The Dawoodi Bohras. [Faith](https://www.thedawoodibohras.com/about-the-bohras/faith/).
+326. Encyclopaedia Iranica. [Ḥasan Ṣabbāḥ](https://www.iranicaonline.org/articles/hasan-sabbah/).
+327. Oxford Research Encyclopedia of Religion. [The Alawis](https://academic.oup.com/edited-volume/62249/chapter-abstract/551455267).
+328. Yaron Friedman. [The Nuṣayrī-ʿAlawīs: An Introduction to the Religion, History and Identity of the Leading Minority in Syria](https://www.degruyterbrill.com/document/isbn/9789047441274/html).
+329. Oxford Bibliographies in Islamic Studies. [Alawis](https://academic.oup.com/reference/62361/reference-article-abstract/554571851).

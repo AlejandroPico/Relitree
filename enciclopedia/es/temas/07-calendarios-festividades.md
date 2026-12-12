@@ -1,8 +1,15 @@
 ---
 estado: borrador
 fase: E01
-palabras: 5459
+palabras: 5526
 fuentes:
+  - "https://www.thedawoodibohras.com/about-the-bohras/faith/"
+  - "https://www.thedawoodibohras.com/about-the-bohras/ashara-mubaraka/"
+  - "https://content-files.the.ismaili/files/background_on_the_ismaili_muslim_community.pdf"
+  - "https://the.ismaili/ca/en/news/2025-a-year-of-transition"
+  - "https://academic.oup.com/edited-volume/62249/chapter-abstract/551455267"
+  - "https://www.degruyterbrill.com/document/isbn/9789047441274/html"
+  - "https://cris.haifa.ac.il/en/publications/the-nu%25C5%259Fayr%25C4%25AB-alaw%25C4%25AB-religion-an-enquiry-into-its-theology-and-litur/"
   - "https://nasirkhusraw.iis.ac.uk/places/lahsa/"
   - "https://www.saet.ac.uk/Islam/ZaydiShiism"
   - "https://www.iis.ac.uk/scholarly-contributions/nizari-ismailis-history-geography-and-beliefs/"
@@ -815,6 +822,12 @@ La ficha de [[zaidismo|Zaidismo]] distingue la fecha de Ghadir de los programas 
 
 La documentación de [[qarmatas|Cármatas]] diferencia los acuerdos de protección y el calendario normativo de la peregrinación. En la [[drusos|Fe drusa]], la visita a Nabi Shuayb se describe mediante lugar y actividad documentada. [269, 273] [271, 272]
 
+## Conmemoraciones por tradición y autoridad
+
+La Ashara Mubaraka de los [[bohras|bohras]] dawudíes se sitúa al comienzo de muḥarram y conmemora Kerbala. Los programas civiles se verifican por año y localidad. En los [[nizaries|nizaríes]], Imamat Day remite al acceso del imán y exige identificar la sucesión. [274, 275] [267, 276, 277]
+
+En el [[alauies|alauismo]], la referencia a Ghadir en el calendario islámico y los textos de festividades atribuidos a al-Tabarani se contrastan con testimonios de cada observancia local. [278, 279, 280]
+
 ## Fuentes
 
 - U.S. Naval Observatory. [Introduction to Calendars](https://aa.usno.navy.mil/faq/calendars).
@@ -1107,3 +1120,11 @@ La documentación de [[qarmatas|Cármatas]] diferencia los acuerdos de protecci�
 272. Biblioteca Nacional de Israel. [Druze: colecciones y tradiciones](https://www.nli.org.il/en/discover/israel-culture-and-society/groups-in-israeli-society/druze).
 
 273. The Institute of Ismaili Studies. [Lahsa in the Safar-nama, 1051](https://nasirkhusraw.iis.ac.uk/places/lahsa/).
+
+274. The Dawoodi Bohras. [Faith](https://www.thedawoodibohras.com/about-the-bohras/faith/).
+275. The Dawoodi Bohras. [Ashara Mubaraka](https://www.thedawoodibohras.com/about-the-bohras/ashara-mubaraka/).
+276. The Ismaili. [Background on the Ismaili Muslim Community](https://content-files.the.ismaili/files/background_on_the_ismaili_muslim_community.pdf).
+277. The Ismaili. [2025: A year of transition](https://the.ismaili/ca/en/news/2025-a-year-of-transition).
+278. Oxford Research Encyclopedia of Religion. [The Alawis](https://academic.oup.com/edited-volume/62249/chapter-abstract/551455267).
+279. Yaron Friedman. [The Nuṣayrī-ʿAlawīs: An Introduction to the Religion, History and Identity of the Leading Minority in Syria](https://www.degruyterbrill.com/document/isbn/9789047441274/html).
+280. Meir M. Bar-Asher y Aryeh Kofsky. [The Nuṣayrī-ʿAlawī Religion: An Enquiry into Its Theology and Liturgy](https://cris.haifa.ac.il/en/publications/the-nu%25C5%259Fayr%25C4%25AB-alaw%25C4%25AB-religion-an-enquiry-into-its-theology-and-litur/).

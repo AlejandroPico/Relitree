@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="270" viewBox="0 0 900 270" role="img" aria-labelledby="tit desc">
+<title id="tit">Instituciones de la vida dawudí</title><desc id="desc">Los ejemplos corresponden a una rama y a actividades documentadas. [8,13,19]</desc>
+<rect width="900" height="270" fill="#f8f6ef"/><rect x="16" y="16" width="868" height="238" fill="none" stroke="#cbc5b6"/>
+<path d="M37 84H863" stroke="#8b452a" stroke-width="2"/><text x="39" y="62" fill="#22252c" font-family="Georgia, serif" font-size="29">Instituciones de la vida dawudí</text>
+<path d="M40 105v118" stroke="#8b452a" stroke-width="3"/>
+<text x="52" y="122" fill="#8b452a" font-family="Arial, sans-serif" font-size="13" font-weight="bold">ALJAMEA</text>
+<text x="52" y="151" fill="#22252c" font-family="Georgia, serif" font-size="18">Educación</text>
+<text x="52" y="173" fill="#373a45" font-family="Arial, sans-serif" font-size="14">Red de formación con sedes en</text>
+<text x="52" y="190" fill="#373a45" font-family="Arial, sans-serif" font-size="14">varios países.</text>
+<path d="M320 105v118" stroke="#8b452a" stroke-width="3"/>
+<text x="332" y="122" fill="#8b452a" font-family="Arial, sans-serif" font-size="13" font-weight="bold">YAMĀʿA</text>
+<text x="332" y="151" fill="#22252c" font-family="Georgia, serif" font-size="18">Congregación</text>
+<text x="332" y="173" fill="#373a45" font-family="Arial, sans-serif" font-size="14">Culto y organización local.</text>
+<path d="M600 105v118" stroke="#8b452a" stroke-width="3"/>
+<text x="612" y="122" fill="#8b452a" font-family="Arial, sans-serif" font-size="13" font-weight="bold">FAIZ AL-MAWAID</text>
+<text x="612" y="151" fill="#22252c" font-family="Georgia, serif" font-size="18">Comidas</text>
+<text x="612" y="173" fill="#373a45" font-family="Arial, sans-serif" font-size="14">Programa comunitario de provisión</text>
+<text x="612" y="190" fill="#373a45" font-family="Arial, sans-serif" font-size="14">de alimentos.</text>
+</svg>

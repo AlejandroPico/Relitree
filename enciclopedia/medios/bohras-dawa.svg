@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="270" viewBox="0 0 900 270" role="img" aria-labelledby="tit desc">
+<title id="tit">Funciones de la misión</title><desc id="desc">Conceptos usados para explicar continuidad y pertenencia. [2,3,8]</desc>
+<rect width="900" height="270" fill="#f8f6ef"/><rect x="16" y="16" width="868" height="238" fill="none" stroke="#cbc5b6"/>
+<path d="M37 84H863" stroke="#8b452a" stroke-width="2"/><text x="39" y="62" fill="#22252c" font-family="Georgia, serif" font-size="29">Funciones de la misión</text>
+<path d="M40 105v118" stroke="#8b452a" stroke-width="3"/>
+<text x="52" y="122" fill="#8b452a" font-family="Arial, sans-serif" font-size="13" font-weight="bold">DAʿWA</text>
+<text x="52" y="151" fill="#22252c" font-family="Georgia, serif" font-size="18">Llamamiento</text>
+<text x="52" y="173" fill="#373a45" font-family="Arial, sans-serif" font-size="14">Designa también la organización de</text>
+<text x="52" y="190" fill="#373a45" font-family="Arial, sans-serif" font-size="14">enseñanza.</text>
+<path d="M320 105v118" stroke="#8b452a" stroke-width="3"/>
+<text x="332" y="122" fill="#8b452a" font-family="Arial, sans-serif" font-size="13" font-weight="bold">DĀʿĪ AL-MUṬLAQ</text>
+<text x="332" y="151" fill="#22252c" font-family="Georgia, serif" font-size="18">Autoridad delegada</text>
+<text x="332" y="173" fill="#373a45" font-family="Arial, sans-serif" font-size="14">Dirige públicamente durante la</text>
+<text x="332" y="190" fill="#373a45" font-family="Arial, sans-serif" font-size="14">ocultación.</text>
+<path d="M600 105v118" stroke="#8b452a" stroke-width="3"/>
+<text x="612" y="122" fill="#8b452a" font-family="Arial, sans-serif" font-size="13" font-weight="bold">MĪTHĀQ</text>
+<text x="612" y="151" fill="#22252c" font-family="Georgia, serif" font-size="18">Compromiso</text>
+<text x="612" y="173" fill="#373a45" font-family="Arial, sans-serif" font-size="14">Pacto documentado en la vida</text>
+<text x="612" y="190" fill="#373a45" font-family="Arial, sans-serif" font-size="14">comunitaria.</text>
+</svg>

@@ -1,8 +1,17 @@
 ---
 estado: borrador
 fase: E01
-palabras: 6021
+palabras: 6098
 fuentes:
+  - "https://edinburghuniversitypress.com/book-a-neo-fatimid-treasury-of-books.html"
+  - "https://www.iis.ac.uk/scholarly-contributions/ismaili-jurisprudence/"
+  - "https://www.iis.ac.uk/scholarly-contributions/al-numan-al-qadi-d-363-ah-974-ce/"
+  - "https://www.iis.ac.uk/publications-listing/arabic-persian-and-gujarati-manuscripts/"
+  - "https://www.iranicaonline.org/articles/rawza-ye-taslim/"
+  - "https://www.iis.ac.uk/scholarly-contributions/ginans/"
+  - "https://www.degruyterbrill.com/document/isbn/9789047441274/html"
+  - "https://academic.oup.com/princeton-scholarship-online/book/14898/chapter-abstract/169212165"
+  - "https://cris.haifa.ac.il/en/publications/the-nu%25C5%259Fayr%25C4%25AB-alaw%25C4%25AB-religion-an-enquiry-into-its-theology-and-litur/"
   - "https://www.saet.ac.uk/Islam/ZaydiShiism"
   - "https://www.iis.ac.uk/publications-listing/founding-the-fatimid-state-the-rise-of-an-early-islamic-empire/"
   - "https://www.iranicaonline.org/articles/ketab-al-eslah/"
@@ -889,6 +898,12 @@ La recopilación de obras orientales por al-Buhlulí en el siglo XII permite dis
 
 El relato de fundación de al-Numán y las colecciones jurídicas de [[ismailismo|Ismailismo]] se leen con preguntas distintas. Entre los [[qarmatas|Cármatas]] y otros círculos disidentes, el *Kitāb al-iṣlāḥ* conserva testimonios parciales de tesis del *Maḥṣūl*. En el corpus de la [[drusos|Fe drusa]], la distinción entre textos canónicos y piezas atribuidas requiere examen de la transmisión. [312] [313] [314]
 
+## Corpus tayyibíes, nizaríes y alauíes
+
+Los [[bohras|bohras]] tayyibíes preservaron el derecho de al-Numán y otros textos fatimíes en bibliotecas yemeníes e indias. La colección Hamdani y el estudio de la biblioteca alaví de Baroda documentan aspectos distintos de la transmisión. [315, 316, 317, 318]
+
+Para los [[nizaries|nizaríes]], la *Rawḍa-yi taslīm* documenta argumentos doctrinales de la época de Alamut. Los *gināns* pertenecen a tradiciones devocionales de Asia meridional. En el [[alauies|alauismo]], las atribuciones a al-Jasibi y al-Tabarani se verifican según el escrito, su género y su transmisión. [319, 320] [321, 322, 323]
+
 ## Fuentes
 
 - UNESCO. [Tradition of Vedic chanting](https://ich.unesco.org/en/RL/vedic-chanting-00062).
@@ -1224,3 +1239,13 @@ El relato de fundación de al-Numán y las colecciones jurídicas de [[ismailism
 312. Al-Qadi al-Numán, traducción de Hamid Haji. [Founding the Fatimid State: The Rise of an Early Islamic Empire](https://www.iis.ac.uk/publications-listing/founding-the-fatimid-state-the-rise-of-an-early-islamic-empire/).
 313. Shin Nomoto. [Ketāb al-Eṣlāḥ](https://www.iranicaonline.org/articles/ketab-al-eslah/).
 314. Daniel De Smet. [La Loi Spirituelle druze selon Hamza b. ʿAlī: textes canoniques et apocryphes](https://isamveri.org/pdfdkm/04/DKM040695.pdf).
+
+315. Olly Akkerman. [A Neo-Fatimid Treasury of Books: Arabic Manuscripts among the Alawi Bohras of South Asia](https://edinburghuniversitypress.com/book-a-neo-fatimid-treasury-of-books.html).
+316. The Institute of Ismaili Studies. [Ismaili Jurisprudence](https://www.iis.ac.uk/scholarly-contributions/ismaili-jurisprudence/).
+317. The Institute of Ismaili Studies. [Al-Nuʿman, Al-Qadi](https://www.iis.ac.uk/scholarly-contributions/al-numan-al-qadi-d-363-ah-974-ce/).
+318. The Institute of Ismaili Studies. [Arabic, Persian and Gujarati Manuscripts: The Hamdani Collection](https://www.iis.ac.uk/publications-listing/arabic-persian-and-gujarati-manuscripts/).
+319. Encyclopaedia Iranica. [Rawża-ye Taslim](https://www.iranicaonline.org/articles/rawza-ye-taslim/).
+320. The Institute of Ismaili Studies. [Ginans](https://www.iis.ac.uk/scholarly-contributions/ginans/).
+321. Yaron Friedman. [The Nuṣayrī-ʿAlawīs: An Introduction to the Religion, History and Identity of the Leading Minority in Syria](https://www.degruyterbrill.com/document/isbn/9789047441274/html).
+322. Stefan Winter. [The Nusayris in Medieval Syria: From Religious Sect to Confessional Community](https://academic.oup.com/princeton-scholarship-online/book/14898/chapter-abstract/169212165).
+323. Meir M. Bar-Asher y Aryeh Kofsky. [The Nuṣayrī-ʿAlawī Religion: An Enquiry into Its Theology and Liturgy](https://cris.haifa.ac.il/en/publications/the-nu%25C5%259Fayr%25C4%25AB-alaw%25C4%25AB-religion-an-enquiry-into-its-theology-and-litur/).

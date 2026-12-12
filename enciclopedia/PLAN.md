@@ -625,9 +625,11 @@ Las primeras entregas cubren los movimientos judíos modernos. Los Saduceos se s
 
 ## Fase E33 · Islam · tradiciones (4/4)
 
-- Bohras (mustalíes) (`bohras`)
-- Nizaríes (`nizaries`)
-- Alauismo (`alauies`)
+**Entrega 33.1.** Bohras (mustalíes), Nizaríes y Alauismo. Relitree 1.8.48. Actualizados los seis temas de E01.
+
+- [x] [Bohras (mustalíes)](es/religiones/bohras.md). 10.042 palabras de cuerpo y diez figuras documentadas.
+- [x] [Nizaríes](es/religiones/nizaries.md). 10.041 palabras de cuerpo y diez figuras documentadas.
+- [x] [Alauismo](es/religiones/alauies.md). 10.038 palabras de cuerpo y diez figuras documentadas.
 - Chiismo duodecimano (`duodecimano`)
 - Shaijismo (`shaykhismo`)
 - Babismo (`babismo`)

@@ -1,8 +1,15 @@
 ---
 estado: borrador
 fase: E01
-palabras: 5554
+palabras: 5598
 fuentes:
+  - "https://www.thedawoodibohras.com/dress/"
+  - "https://www.iranicaonline.org/articles/hasan-sabbah/"
+  - "https://www.iis.ac.uk/scholarly-contributions/nizari-ismaili-monuments/"
+  - "https://the.ismaili/us/en/news/jamatkhanas-congregational-practice-and-privacy-0"
+  - "https://www.degruyterbrill.com/document/isbn/9789047441274/html"
+  - "https://academic.oup.com/reference/62361/reference-article-abstract/554571851"
+  - "https://cris.haifa.ac.il/en/publications/the-nu%25C5%259Fayr%25C4%25AB-alaw%25C4%25AB-religion-an-enquiry-into-its-theology-and-litur/"
   - "https://www.iranicaonline.org/articles/alamut-valley-alborz-northeast-of-qazvin/"
   - "https://isamveri.org/pdfdkm/04/DKM040695.pdf"
   - "https://www.saet.ac.uk/Islam/ZaydiShiism"
@@ -823,6 +830,10 @@ La estrella de cinco puntas y la enseña de cinco colores de la [[drusos|Fe drus
 
 En [[zaidismo|Zaidismo]] los títulos de imanes se identifican junto con fechas y linajes. En [[ismailismo|Ismailismo]] se distingue el patrocinio registrado en la inscripción de la historia posterior del bien. Para los [[qarmatas|Cármatas]], los datos del traslado de la Piedra Negra conciernen a la historia de la Kaaba. En la [[drusos|Fe drusa]] se distingue la descripción de una enseña concreta de la interpretación doctrinal de sus cinco principios. [272, 273] [276, 283] [278] [282, 284]
 
+## Atribuir objetos y lugares a su contexto
+
+La vestimenta dawudí documentada en los [[bohras|bohras]] se atribuye al contexto y rama en que se utiliza. Las inscripciones de Alamut y los centros contemporáneos de los [[nizaries|nizaríes]] documentan instituciones de épocas diferentes. Los *maqāmāt* del [[alauies|alauismo]] aportan información por santuario, función y periodo. [285] [286, 287, 288] [289, 290, 291]
+
 ## Fuentes
 
 - The Metropolitan Museum of Art. [The Art of South and Southeast Asia: A Resource for Educators](https://resources.metmuseum.org/resources/metpublications/pdf/The_Art_of_South_and_Southeast_Asia_A_Resource_for_Educators.pdf). Apartados de iconografía budista.
@@ -1127,3 +1138,11 @@ En [[zaidismo|Zaidismo]] los títulos de imanes se identifican junto con fechas 
 
 283. Encyclopaedia Iranica. [Alamūt](https://www.iranicaonline.org/articles/alamut-valley-alborz-northeast-of-qazvin/).
 284. Daniel De Smet. [La Loi Spirituelle druze selon Hamza b. ʿAlī: textes canoniques et apocryphes](https://isamveri.org/pdfdkm/04/DKM040695.pdf).
+
+285. The Dawoodi Bohras. [Dress](https://www.thedawoodibohras.com/dress/).
+286. Encyclopaedia Iranica. [Ḥasan Ṣabbāḥ](https://www.iranicaonline.org/articles/hasan-sabbah/).
+287. The Institute of Ismaili Studies. [Nizari Ismaili Monuments](https://www.iis.ac.uk/scholarly-contributions/nizari-ismaili-monuments/).
+288. The Ismaili. [Ismaili Jamatkhanas, Congregational Practice and Privacy](https://the.ismaili/us/en/news/jamatkhanas-congregational-practice-and-privacy-0).
+289. Yaron Friedman. [The Nuṣayrī-ʿAlawīs: An Introduction to the Religion, History and Identity of the Leading Minority in Syria](https://www.degruyterbrill.com/document/isbn/9789047441274/html).
+290. Oxford Bibliographies in Islamic Studies. [Alawis](https://academic.oup.com/reference/62361/reference-article-abstract/554571851).
+291. Meir M. Bar-Asher y Aryeh Kofsky. [The Nuṣayrī-ʿAlawī Religion: An Enquiry into Its Theology and Liturgy](https://cris.haifa.ac.il/en/publications/the-nu%25C5%259Fayr%25C4%25AB-alaw%25C4%25AB-religion-an-enquiry-into-its-theology-and-litur/).

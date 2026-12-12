@@ -139,7 +139,7 @@ ibadismo|Ibadismo|opr|700||mon|1|jariyismo||Tradición islámica con teología, 
 zaidismo|Zaidismo|opr|740||mon|1|chiismo:cisma||Tradición chií vinculada a Zayd ibn Alí, con escuelas propias de teología y derecho e imamatos históricos en el sur del Caspio y en Yemen.
 ismailismo|Ismailismo|opr|765||mon|2|chiismo:cisma||Tradición chií surgida de controversias sobre la sucesión de Yaáfar al-Sádiq. Una de sus líneas fundó el califato fatimí. Incluye las ramas nizarí y tayyibí.
 duodecimano|Chiismo duodecimano|opr|874||mon|3|chiismo||Corriente chií mayoritaria, que espera el retorno del duodécimo imán oculto.
-alauies|Alauismo|opr|870||sin|1|chiismo:cisma|gnosticismo|Tradición esotérica de Siria que venera a Alí como manifestación divina.
+alauies|Alauismo|opr|870||sin|1|chiismo:cisma|gnosticismo|Tradición formada en medios chiíes medievales de Iraq y Siria, con presencia histórica en el litoral sirio, el sur de Turquía y Líbano.
 drusos|Fe drusa|opr|1017||mon|1|ismailismo:cisma|neoplatonismo|Tradición religiosa surgida en el Egipto fatimí y establecida en el Levante, centrada en la unidad divina y en las Epístolas de la Sabiduría.
 alevismo|Alevismo|opr|1250||sin|1|chiismo|sufismo,tengri|Tradición anatolia que une devoción a Alí, mística sufí y herencia turca.
 sufismo|Sufismo|opr|800||mon|3|sunismo|neoplatonismo|Dimensión mística del islam, organizada en cofradías que buscan la experiencia directa de Dios.
@@ -403,8 +403,8 @@ shafii|Escuela shafií|opr|820||mon|3|sunismo||Escuela jurídica predominante en
 hanbali|Escuela hanbalí|opr|855||mon|2|sunismo||La escuela jurídica más literalista, hoy oficial en Arabia Saudí.
 qarmatas|Cármatas|opr|899|1077|mon|1|ismailismo:cisma||Corrientes disidentes de la primera misión ismailí. Una de ellas fundó un gobierno en el Bahréin histórico que perduró hasta el siglo XI.
 ashari|Asharismo|opr|915||mon|2|sunismo|mutazila|Teología que se convirtió en la ortodoxia suní al conciliar razón y revelación.
-nizaries|Nizaríes|opr|1094||mon|1|ismailismo:cisma||Rama ismailí del Aga Kan; en la Edad Media fueron los temidos «asesinos» de Alamut.
-bohras|Bohras (mustalíes)|asm|1094||mon|1|ismailismo:cisma||Rama ismailí asentada en el Guyarat y el Yemen.
+nizaries|Nizaríes|opr|1094||mon|1|ismailismo:cisma||Rama ismailí que reconoce la sucesión de Nizar. Tuvo centros medievales en Irán y Siria y mantiene un imamato hereditario vivo.
+bohras|Bohras (mustalíes)|asm|1094||mon|1|ismailismo:cisma||Comunidades ismailíes tayyibíes de origen mustalí. Incluyen las ramas dawudí, sulaymaní y alaví bohra, con centros en Yemen, Najrán y Guyarat.
 qadiriyya|Qadiriyya|opr|1166||mon|2|sufismo||La cofradía sufí más antigua y difundida, nacida en Bagdad.
 chishti|Orden chishtí|asm|1193||mon|1|sufismo||Cofradía sufí de la India, célebre por su música devocional qawwali.
 shadhili|Shadhiliyya|afr|1250||mon|1|sufismo||Cofradía sufí nacida en el Magreb y Egipto.

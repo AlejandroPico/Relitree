@@ -4,6 +4,8 @@ El registro de entregas recoge el trabajo incorporado. Las fases pendientes deta
 
 ## Registro de entregas
 
+- [x] Relitree 1.8.48. Entrega 33.1 con [Bohras (mustalíes)](enciclopedia/es/religiones/bohras.md), [Nizaríes](enciclopedia/es/religiones/nizaries.md) y [Alauismo](enciclopedia/es/religiones/alauies.md). Treinta figuras y seis temas comparativos de E01 actualizados. Se documenta presencia por rama, lugar y época, sin estimaciones de afiliación mundial. La siguiente ficha prevista es Chiismo duodecimano.
+
 - [x] Relitree 1.8.46. Entrega 32.4 con borradores ampliados de Zaidismo, Ismailismo, Cármatas y Fe drusa. Cuarenta figuras y seis temas comparativos de E01 revisados.
 
 - [x] Relitree 1.8.47. Completadas las cuatro fichas de 32.4. Todas superan 10.000 palabras de cuerpo y conservan sus diez figuras. Revisados textos, simbología, calendarios, mapa, historiografía y glosario de E01. Se cierra E32 y queda previsto empezar E33 por Bohras y Nizaríes.

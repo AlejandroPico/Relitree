@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="270" viewBox="0 0 900 270" role="img" aria-labelledby="tit desc">
+<title id="tit">Memoria y calendario</title><desc id="desc">Una referencia textual y una práctica local se verifican por separado. [1,2,9]</desc>
+<rect width="900" height="270" fill="#f8f6ef"/><rect x="16" y="16" width="868" height="238" fill="none" stroke="#cbc5b6"/>
+<path d="M37 84H863" stroke="#63507f" stroke-width="2"/><text x="39" y="62" fill="#22252c" font-family="Georgia, serif" font-size="29">Memoria y calendario</text>
+<path d="M40 105v118" stroke="#63507f" stroke-width="3"/>
+<text x="52" y="122" fill="#63507f" font-family="Arial, sans-serif" font-size="13" font-weight="bold">GHADIR</text>
+<text x="52" y="151" fill="#22252c" font-family="Georgia, serif" font-size="18">Memoria de Alí</text>
+<text x="52" y="173" fill="#373a45" font-family="Arial, sans-serif" font-size="14">Fecha lunar del 18 de dhū l-ḥiyya.</text>
+<path d="M320 105v118" stroke="#63507f" stroke-width="3"/>
+<text x="332" y="122" fill="#63507f" font-family="Arial, sans-serif" font-size="13" font-weight="bold">TEXTO</text>
+<text x="332" y="151" fill="#22252c" font-family="Georgia, serif" font-size="18">Libro de fiestas</text>
+<text x="332" y="173" fill="#373a45" font-family="Arial, sans-serif" font-size="14">Atribuido a al-Tabarani.</text>
+<path d="M600 105v118" stroke="#63507f" stroke-width="3"/>
+<text x="612" y="122" fill="#63507f" font-family="Arial, sans-serif" font-size="13" font-weight="bold">LUGAR</text>
+<text x="612" y="151" fill="#22252c" font-family="Georgia, serif" font-size="18">Maqām</text>
+<text x="612" y="173" fill="#373a45" font-family="Arial, sans-serif" font-size="14">Santuario asociado a visitas y</text>
+<text x="612" y="190" fill="#373a45" font-family="Arial, sans-serif" font-size="14">memoria.</text>
+</svg>

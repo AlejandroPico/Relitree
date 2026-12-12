@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="270" viewBox="0 0 900 270" role="img" aria-labelledby="tit desc">
+<title id="tit">La dirección siria</title><desc id="desc">El relato de la actividad regional se contrasta con su reputación literaria. [4,6,13]</desc>
+<rect width="900" height="270" fill="#f8f6ef"/><rect x="16" y="16" width="868" height="238" fill="none" stroke="#cbc5b6"/>
+<path d="M37 84H863" stroke="#186255" stroke-width="2"/><text x="39" y="62" fill="#22252c" font-family="Georgia, serif" font-size="29">La dirección siria</text>
+<path d="M40 105v118" stroke="#186255" stroke-width="3"/>
+<text x="52" y="122" fill="#186255" font-family="Arial, sans-serif" font-size="13" font-weight="bold">SIGLO XII</text>
+<text x="52" y="151" fill="#22252c" font-family="Georgia, serif" font-size="18">Sinán</text>
+<text x="52" y="173" fill="#373a45" font-family="Arial, sans-serif" font-size="14">Dirigente en el ámbito sirio.</text>
+<path d="M320 105v118" stroke="#186255" stroke-width="3"/>
+<text x="332" y="122" fill="#186255" font-family="Arial, sans-serif" font-size="13" font-weight="bold">VECINOS</text>
+<text x="332" y="151" fill="#22252c" font-family="Georgia, serif" font-size="18">Tratados y conflictos</text>
+<text x="332" y="173" fill="#373a45" font-family="Arial, sans-serif" font-size="14">Relaciones con poderes musulmanes</text>
+<text x="332" y="190" fill="#373a45" font-family="Arial, sans-serif" font-size="14">y cruzados.</text>
+<path d="M600 105v118" stroke="#186255" stroke-width="3"/>
+<text x="612" y="122" fill="#186255" font-family="Arial, sans-serif" font-size="13" font-weight="bold">MEMORIA</text>
+<text x="612" y="151" fill="#22252c" font-family="Georgia, serif" font-size="18">Relatos posteriores</text>
+<text x="612" y="173" fill="#373a45" font-family="Arial, sans-serif" font-size="14">El título del Viejo de la Montaña</text>
+<text x="612" y="190" fill="#373a45" font-family="Arial, sans-serif" font-size="14">circula en Europa.</text>
+</svg>

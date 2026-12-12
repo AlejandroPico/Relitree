@@ -1,8 +1,16 @@
 ---
 estado: borrador
 fase: E01
-palabras: 5584
+palabras: 5633
 fuentes:
+  - "https://edinburghuniversitypress.com/book-a-neo-fatimid-treasury-of-books.html"
+  - "https://www.iis.ac.uk/scholarly-contributions/nizari-ismaili-monuments/"
+  - "https://prod-static-iis.s3.eu-west-2.amazonaws.com/s3fs-public/a_modern_history_of_ismailis_-_continuity_and_change_in_a_muslim_community_by_farhad_daftary_0.pdf"
+  - "https://academic.oup.com/princeton-scholarship-online/book/14898"
+  - "https://academic.oup.com/reference/62361/reference-article-abstract/554571851"
+  - "https://academic.oup.com/book/7856/chapter-abstract/153070193"
+  - "https://abked.de/en/article/view/104"
+  - "https://www.cambridge.org/core/books/abs/sunni-city/tripolis-city-corporatism-and-identity-politics-during-the-nationalist-era-19201979/C5B33C73008508F1E9CB5D50C76AB92B"
   - "https://academic.oup.com/book/47974/chapter-abstract/420462009"
   - "https://www.iranicaonline.org/articles/alamut-valley-alborz-northeast-of-qazvin/"
   - "https://journals.iiu.edu.pk/index.php/islamicstudies/article/view/2528"
@@ -856,6 +864,10 @@ Los [[qarmatas|Cármatas]] se registran como focos históricos en Iraq, Siria, e
 
 En [[zaidismo|Zaidismo]] se distinguen los espacios gobernados en épocas qasimíes de los centros de enseñanza. El mapa de [[ismailismo|Ismailismo]] separa sedes de imamato y comunidades de rama. Multán ilustra por qué la etiqueta [[qarmatas|cármata]] en un texto exterior precisa contraste con el vínculo documentado con los fatimíes. Los estudios sobre la [[drusos|Fe drusa]] distinguen las localidades del Golán de las de Galilea y el Carmelo. [298, 309] [301, 302, 310] [311] [312, 313, 314]
 
+## Distinguir sedes, redes y localidades
+
+Para los [[bohras|bohras]] se registran redes de Yemen, Najrán e India occidental por rama. Para los [[nizaries|nizaríes]] se diferencian los centros medievales, la recepción en Asia Central y las congregaciones de la diáspora. Para el [[alauies|alauismo]] se documentan Siria, Turquía meridional y Líbano con cronologías y marcos administrativos propios. [300, 301, 315] [302, 316, 317] [318, 319, 320, 321, 322]
+
 ## Fuentes
 
 - Conrad Hackett y colaboradores. [How the Global Religious Landscape Changed From 2010 to 2020](https://www.pewresearch.org/religion/2025/06/09/how-the-global-religious-landscape-changed-from-2010-to-2020/). Pew Research Center, 2025.
@@ -1193,3 +1205,12 @@ En [[zaidismo|Zaidismo]] se distinguen los espacios gobernados en épocas qasim�
 312. Druze Studies. [Religious Unification, Regional Divergence: Linguistic Practices and Identities in Israel and the Golan Heights](https://journals.ku.edu/druze/article/view/21445).
 313. Journal of Palestine Studies. [Power, Politics, and Community: Resistance Dynamics in the Occupied Golan](https://doi.org/10.1525/jps.2019.49.1.77).
 314. Consejo de Seguridad de las Naciones Unidas. [Resolución 497 de 1981](https://digitallibrary.un.org/record/26751).
+
+315. Olly Akkerman. [A Neo-Fatimid Treasury of Books: Arabic Manuscripts among the Alawi Bohras of South Asia](https://edinburghuniversitypress.com/book-a-neo-fatimid-treasury-of-books.html).
+316. The Institute of Ismaili Studies. [Nizari Ismaili Monuments](https://www.iis.ac.uk/scholarly-contributions/nizari-ismaili-monuments/).
+317. Farhad Daftary, editor. [A Modern History of the Ismailis: Continuity and Change in a Muslim Community](https://prod-static-iis.s3.eu-west-2.amazonaws.com/s3fs-public/a_modern_history_of_ismailis_-_continuity_and_change_in_a_muslim_community_by_farhad_daftary_0.pdf).
+318. Stefan Winter. [A History of the ʿAlawis: From Medieval Aleppo to the Turkish Republic](https://academic.oup.com/princeton-scholarship-online/book/14898).
+319. Oxford Bibliographies in Islamic Studies. [Alawis](https://academic.oup.com/reference/62361/reference-article-abstract/554571851).
+320. The Alawis of Syria. [Alawi Diversity and Solidarity: From the Coast to the Interior](https://academic.oup.com/book/7856/chapter-abstract/153070193).
+321. Alevilik-Bektaşilik Araştırmaları Dergisi. [Hatay Alevileri (Nusayrileri) Hakkında Bazı Notlar, 1938–1950](https://abked.de/en/article/view/104).
+322. Cambridge University Press. [Tripoli’s City Corporatism and Identity Politics during the Nationalist Era](https://www.cambridge.org/core/books/abs/sunni-city/tripolis-city-corporatism-and-identity-politics-during-the-nationalist-era-19201979/C5B33C73008508F1E9CB5D50C76AB92B).

@@ -1,8 +1,16 @@
 ---
 estado: borrador
 fase: E01
-palabras: 5662
+palabras: 5713
 fuentes:
+  - "https://edinburghuniversitypress.com/book-a-neo-fatimid-treasury-of-books.html"
+  - "https://www.iis.ac.uk/publications-listing/arabic-persian-and-gujarati-manuscripts/"
+  - "https://www.iis.ac.uk/scholarly-contributions/alamut/"
+  - "https://www.iis.ac.uk/scholarly-contributions/nizari-ismaili-monuments/"
+  - "https://academic.oup.com/princeton-scholarship-online/book/14898"
+  - "https://academic.oup.com/princeton-scholarship-online/book/14898/chapter-abstract/169212165"
+  - "https://academic.oup.com/princeton-scholarship-online/book/14898/chapter-abstract/169214712"
+  - "https://academic.oup.com/princeton-scholarship-online/book/14898/chapter-abstract/169215670"
   - "https://www.iis.ac.uk/scholarly-contributions/historical-representations-of-a-fatimid-imam-caliph-exploring-al-maqrizis-and-idris-writings-on-al-muizz-li-din-allah/"
   - "https://www.cambridge.org/core/books/abs/between-rebels-and-rulers-in-the-early-islamicate-world/religion-and-rebellion-mobilisation-through-religious-image-building-the-cases-of-the-zanj-and-qaramita/3129C281F0E242545B4B99D3814BED1A"
   - "https://doi.org/10.1177/0037768619833317"
@@ -922,6 +930,10 @@ Para los [[qarmatas|Cármatas]], la mayoría de los testimonios sobre doctrina l
 
 La historia del [[zaidismo|zaidismo]] compara cadenas de transmisión y catálogos de manuscritos. Para el [[ismailismo|ismailismo]], los relatos de Idris y al-Maqrizí sobre al-Muizz permiten cotejar recepciones diferentes. Para los [[qarmatas|cármatas]], las crónicas acerca de los zany y los círculos de Kufa requieren contrastar sus afirmaciones de contacto. En la [[drusos|Fe drusa]], las colecciones de entrevistas sobre transmigración documentan respuestas y narraciones, con el alcance del método etnográfico. [343, 344] [354] [355] [352, 353, 356]
 
+## Bibliotecas, archivos y relatos de adversarios
+
+En los [[bohras|bohras]], las notas de copia y de uso documentan la historia de la *khizāna* y la conservación de materiales. Para los [[nizaries|nizaríes]], las crónicas posteriores a Alamut se contrastan con manuscritos e inscripciones. En el [[alauies|alauismo]], los archivos fiscales otomanos complementan las genealogías de maestros y los textos doctrinales. [357, 358] [345, 359, 360] [361, 362, 363, 364]
+
 ## Fuentes
 
 - Talal Asad. [Genealogies of Religion](https://www.press.jhu.edu/books/title/1644/genealogies-religion). Johns Hopkins University Press, 1993.
@@ -1304,3 +1316,12 @@ La historia del [[zaidismo|zaidismo]] compara cadenas de transmisión y catálog
 354. The Institute of Ismaili Studies. [Historical Representations of a Fatimid Imam-Caliph: al-Muʿizz in al-Maqrizi and Idris](https://www.iis.ac.uk/scholarly-contributions/historical-representations-of-a-fatimid-imam-caliph-exploring-al-maqrizis-and-idris-writings-on-al-muizz-li-din-allah/).
 355. Nimrod Hurvitz. [Religion and Rebellion: the Cases of the Zanj and Qarāmiṭa](https://www.cambridge.org/core/books/abs/between-rebels-and-rulers-in-the-early-islamicate-world/religion-and-rebellion-mobilisation-through-religious-image-building-the-cases-of-the-zanj-and-qaramita/3129C281F0E242545B4B99D3814BED1A).
 356. Lorenz Nigst. [Entering a gigantic maze: The ambivalent presence of previous-life memories in Druze discourse](https://doi.org/10.1177/0037768619833317).
+
+357. Olly Akkerman. [A Neo-Fatimid Treasury of Books: Arabic Manuscripts among the Alawi Bohras of South Asia](https://edinburghuniversitypress.com/book-a-neo-fatimid-treasury-of-books.html).
+358. The Institute of Ismaili Studies. [Arabic, Persian and Gujarati Manuscripts: The Hamdani Collection](https://www.iis.ac.uk/publications-listing/arabic-persian-and-gujarati-manuscripts/).
+359. The Institute of Ismaili Studies. [Alamut](https://www.iis.ac.uk/scholarly-contributions/alamut/).
+360. The Institute of Ismaili Studies. [Nizari Ismaili Monuments](https://www.iis.ac.uk/scholarly-contributions/nizari-ismaili-monuments/).
+361. Stefan Winter. [A History of the ʿAlawis: From Medieval Aleppo to the Turkish Republic](https://academic.oup.com/princeton-scholarship-online/book/14898).
+362. Stefan Winter. [The Nusayris in Medieval Syria: From Religious Sect to Confessional Community](https://academic.oup.com/princeton-scholarship-online/book/14898/chapter-abstract/169212165).
+363. Stefan Winter. [Survey and Punish: The ʿAlawis’ Integration into the Ottoman Empire](https://academic.oup.com/princeton-scholarship-online/book/14898/chapter-abstract/169214712).
+364. Stefan Winter. [The Age of Autonomy: ʿAlawi Notables as Ottoman Tax Farmers](https://academic.oup.com/princeton-scholarship-online/book/14898/chapter-abstract/169215670).

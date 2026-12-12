@@ -1,5 +1,9 @@
 # Relitree
 
+**Versión 1.8.48**
+
+La entrega 33.1 completa Bohras (mustalíes), Nizaríes y Alauismo con más de 10.000 palabras de cuerpo y diez figuras por ficha. Se actualizan los seis temas comparativos de E01.
+
 **Versión 1.8.47**
 
 La entrega 32.4 completa Zaidismo, Ismailismo, Cármatas y Fe drusa. Cada ficha supera las 10.000 palabras de cuerpo, conserva diez figuras documentadas y actualiza las referencias de los seis temas de E01. E32 queda cerrada.
