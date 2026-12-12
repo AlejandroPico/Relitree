@@ -1,8 +1,9 @@
 ---
 estado: borrador
 fase: E01
-palabras: 5399
+palabras: 5459
 fuentes:
+  - "https://nasirkhusraw.iis.ac.uk/places/lahsa/"
   - "https://www.saet.ac.uk/Islam/ZaydiShiism"
   - "https://www.iis.ac.uk/scholarly-contributions/nizari-ismailis-history-geography-and-beliefs/"
   - "https://the.ismaili/us/en/news/mawlana-shah-rahim-our-50th-imam"
@@ -808,6 +809,12 @@ En [[zaidismo|Zaidismo]], Ghadir Jumm remite al 18 de dhū l-ḥiyya en el calen
 
 El ataque de 930 de los [[qarmatas|Cármatas]] se sitúa durante la peregrinación. Un episodio fechado del ḥaŷŷ se registra como acontecimiento histórico. En la [[drusos|Fe drusa]], las visitas de abril a Nabi Shuayb se atribuyen a las comunidades que las documentan. [269, 270] [271, 272]
 
+## Norma lunar, desplazamiento y visita
+
+La ficha de [[zaidismo|Zaidismo]] distingue la fecha de Ghadir de los programas locales. En [[ismailismo|Ismailismo]], el anuncio de una sucesión y su celebración anual se verifican por separado. [265] [267, 268]
+
+La documentación de [[qarmatas|Cármatas]] diferencia los acuerdos de protección y el calendario normativo de la peregrinación. En la [[drusos|Fe drusa]], la visita a Nabi Shuayb se describe mediante lugar y actividad documentada. [269, 273] [271, 272]
+
 ## Fuentes
 
 - U.S. Naval Observatory. [Introduction to Calendars](https://aa.usno.navy.mil/faq/calendars).
@@ -1098,3 +1105,5 @@ El ataque de 930 de los [[qarmatas|Cármatas]] se sitúa durante la peregrinaci�
 270. Encyclopaedia Britannica. [Black Stone of Mecca](https://www.britannica.com/topic/Black-Stone-of-Mecca).
 271. Oxford Bibliographies in Jewish Studies. [The Druze Community in Israel](https://academic.oup.com/reference/62376/reference-article-abstract/554970270).
 272. Biblioteca Nacional de Israel. [Druze: colecciones y tradiciones](https://www.nli.org.il/en/discover/israel-culture-and-society/groups-in-israeli-society/druze).
+
+273. The Institute of Ismaili Studies. [Lahsa in the Safar-nama, 1051](https://nasirkhusraw.iis.ac.uk/places/lahsa/).

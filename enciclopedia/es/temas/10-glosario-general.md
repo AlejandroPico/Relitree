@@ -1,8 +1,13 @@
 ---
 estado: borrador
 fase: E01
-palabras: 5717
+palabras: 5771
 fuentes:
+  - "https://www.iis.ac.uk/scholarly-contributions/satr/"
+  - "https://www.iranicaonline.org/articles/ketab-al-eslah/"
+  - "https://catalogue.bnf.fr/ark%3A/12148/cb41286648q"
+  - "https://cejapim.org/en/observatory/peoples-and-religions/druze/"
+  - "https://isamveri.org/pdfdkm/04/DKM040695.pdf"
   - "https://www.saet.ac.uk/Islam/ZaydiShiism"
   - "https://academic.oup.com/edited-volume/34345/chapter-abstract/291403212"
   - "https://www.saet.ac.uk/Islam/IsmailiShiism"
@@ -994,6 +999,12 @@ Tekke designa una casa de una orden sufí. Se usa también el árabe zawiya, com
 
 **Bahréin histórico.** Región de Arabia oriental más extensa que el Estado actual; principal escenario del gobierno de los [[qarmatas|Cármatas]]. **Taqammuṣ.** Transmigración del alma en la [[drusos|Fe drusa]]. [314, 315] [316, 317, 318]
 
+## Autoridades y transmisión doctrinal
+
+**Bahshamí.** Escuela mutazilí cuyos argumentos fueron retomados por determinados autores del [[zaidismo|zaidismo]]. **Satr.** Ocultamiento o periodo de visibilidad limitada del imamato en contextos del [[ismailismo|ismailismo]]. [310, 311] [319]
+
+**Qāʾim.** Figura esperada que se manifiesta o se levanta, con sentido propio en las expectativas de los [[qarmatas|cármatas]]. **Ḥudūd.** Principios o límites en la doctrina de la [[drusos|Fe drusa]]. [314, 320] [321, 322, 323]
+
 ## Fuentes
 
 - Relitree. [Guía para agentes y colaboradores](https://github.com/AlejandroPico/Relitree/blob/main/agentes.md).
@@ -1339,3 +1350,9 @@ Tekke designa una casa de una orden sufí. Se usa también el árabe zawiya, com
 316. Oxford Bibliographies in Islamic Studies. [Druze](https://academic.oup.com/reference/62361/reference-article-abstract/554567177).
 317. Academia Austríaca de Ciencias. [Death & Life: Local Conceptions of Reincarnation among the Druzes in the Middle East](https://www.oeaw.ac.at/en/phonogrammarchiv/research/oral-traditions-and-ethnography/death-life-local-conceptions-of-reincarnation-among-the-druzes-in-the-middle-east).
 318. Gebhard Fartacek, editor. [Druze Reincarnation Narratives](https://www.oeaw.ac.at/en/phonogrammarchiv/phonogrammarchiv/detail/buchneuerscheinung-drusische-erzaehlungen-zur-wiedergeburt).
+
+319. The Institute of Ismaili Studies. [Satr](https://www.iis.ac.uk/scholarly-contributions/satr/).
+320. Shin Nomoto. [Ketāb al-Eṣlāḥ](https://www.iranicaonline.org/articles/ketab-al-eslah/).
+321. Daniel De Smet. [Les Épîtres sacrées des Druzes, volúmenes I y II](https://catalogue.bnf.fr/ark%3A/12148/cb41286648q).
+322. CEJAPIM. [Druze](https://cejapim.org/en/observatory/peoples-and-religions/druze/).
+323. Daniel De Smet. [La Loi Spirituelle druze selon Hamza b. ʿAlī: textes canoniques et apocryphes](https://isamveri.org/pdfdkm/04/DKM040695.pdf).

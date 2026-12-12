@@ -1,8 +1,12 @@
 ---
 estado: borrador
 fase: E01
-palabras: 5941
+palabras: 6021
 fuentes:
+  - "https://www.saet.ac.uk/Islam/ZaydiShiism"
+  - "https://www.iis.ac.uk/publications-listing/founding-the-fatimid-state-the-rise-of-an-early-islamic-empire/"
+  - "https://www.iranicaonline.org/articles/ketab-al-eslah/"
+  - "https://isamveri.org/pdfdkm/04/DKM040695.pdf"
   - "https://academic.oup.com/edited-volume/34345/chapter-abstract/291403212"
   - "https://www.orient-institut.org/publications/bts-beiruter-texte-und-studien/details/arabic-texts-concerning-the-history-of-the-zaydi-imams-of-tabaristan-daylaman-and-gilan.html"
   - "https://www.ias.edu/digital-scholarship/zaydi_manuscript_tradition"
@@ -879,6 +883,12 @@ En [[ismailismo|Ismailismo]], el Corán y su interpretación se estudian junto a
 
 Las Epístolas de la Sabiduría de la [[drusos|Fe drusa]] reúnen cartas y tratados de la primera misión. La edición crítica de textos de Hamza y al-Tamimi permite estudiar atribuciones y variantes. [308, 309, 310]
 
+## Lectura, enseñanza y circulación de corpus
+
+La recopilación de obras orientales por al-Buhlulí en el siglo XII permite distinguir, en [[zaidismo|Zaidismo]], la copia de un escrito de su transmisión por un maestro. [301, 303, 311]
+
+El relato de fundación de al-Numán y las colecciones jurídicas de [[ismailismo|Ismailismo]] se leen con preguntas distintas. Entre los [[qarmatas|Cármatas]] y otros círculos disidentes, el *Kitāb al-iṣlāḥ* conserva testimonios parciales de tesis del *Maḥṣūl*. En el corpus de la [[drusos|Fe drusa]], la distinción entre textos canónicos y piezas atribuidas requiere examen de la transmisión. [312] [313] [314]
+
 ## Fuentes
 
 - UNESCO. [Tradition of Vedic chanting](https://ich.unesco.org/en/RL/vedic-chanting-00062).
@@ -1209,3 +1219,8 @@ Las Epístolas de la Sabiduría de la [[drusos|Fe drusa]] reúnen cartas y trata
 308. Universidad de Oxford, Oxford Research Archive. [The origins of the Druze religion](https://ora.ox.ac.uk/bookmarks/uuid%3A08a385d9-202d-4957-a719-7dadb2499ce4).
 309. Daniel De Smet. [Les Épîtres sacrées des Druzes, volúmenes I y II](https://catalogue.bnf.fr/ark%3A/12148/cb41286648q).
 310. Bulletin critique des Annales islamologiques. [Reseña de la edición crítica del corpus de Hamza y al-Tamimi](https://www.persee.fr/doc/bcai_0259-7373_2010_num_25_1_1038_t6_0119_0000_1).
+
+311. St Andrews Encyclopaedia of Theology. [Zaydī Shīʿism](https://www.saet.ac.uk/Islam/ZaydiShiism).
+312. Al-Qadi al-Numán, traducción de Hamid Haji. [Founding the Fatimid State: The Rise of an Early Islamic Empire](https://www.iis.ac.uk/publications-listing/founding-the-fatimid-state-the-rise-of-an-early-islamic-empire/).
+313. Shin Nomoto. [Ketāb al-Eṣlāḥ](https://www.iranicaonline.org/articles/ketab-al-eslah/).
+314. Daniel De Smet. [La Loi Spirituelle druze selon Hamza b. ʿAlī: textes canoniques et apocryphes](https://isamveri.org/pdfdkm/04/DKM040695.pdf).

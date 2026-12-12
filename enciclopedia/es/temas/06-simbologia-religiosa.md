@@ -1,8 +1,10 @@
 ---
 estado: borrador
 fase: E01
-palabras: 5487
+palabras: 5554
 fuentes:
+  - "https://www.iranicaonline.org/articles/alamut-valley-alborz-northeast-of-qazvin/"
+  - "https://isamveri.org/pdfdkm/04/DKM040695.pdf"
   - "https://www.saet.ac.uk/Islam/ZaydiShiism"
   - "https://www.orient-institut.org/publications/bts-beiruter-texte-und-studien/details/arabic-texts-concerning-the-history-of-the-zaydi-imams-of-tabaristan-daylaman-and-gilan.html"
   - "https://academic.oup.com/book/47974/chapter-abstract/420462009"
@@ -817,6 +819,10 @@ El traslado de la Piedra Negra por los [[qarmatas|Cármatas]] en 930 afectó a u
 
 La estrella de cinco puntas y la enseña de cinco colores de la [[drusos|Fe drusa]] se documentan mediante ejemplos de uso comunitario. Los edificios y lugares de visita constituyen otros registros de la presencia religiosa. [279, 280, 281, 282]
 
+## Atribución de signos e inscripciones en E32
+
+En [[zaidismo|Zaidismo]] los títulos de imanes se identifican junto con fechas y linajes. En [[ismailismo|Ismailismo]] se distingue el patrocinio registrado en la inscripción de la historia posterior del bien. Para los [[qarmatas|Cármatas]], los datos del traslado de la Piedra Negra conciernen a la historia de la Kaaba. En la [[drusos|Fe drusa]] se distingue la descripción de una enseña concreta de la interpretación doctrinal de sus cinco principios. [272, 273] [276, 283] [278] [282, 284]
+
 ## Fuentes
 
 - The Metropolitan Museum of Art. [The Art of South and Southeast Asia: A Resource for Educators](https://resources.metmuseum.org/resources/metpublications/pdf/The_Art_of_South_and_Southeast_Asia_A_Resource_for_Educators.pdf). Apartados de iconografía budista.
@@ -1118,3 +1124,6 @@ La estrella de cinco puntas y la enseña de cinco colores de la [[drusos|Fe drus
 280. Druze Heritage Foundation. [Druze Heritage Foundation](https://druzeheritage.org.uk/index.html).
 281. Biblioteca Nacional de Israel. [Druze: colecciones y tradiciones](https://www.nli.org.il/en/discover/israel-culture-and-society/groups-in-israeli-society/druze).
 282. CEJAPIM. [Druze](https://cejapim.org/en/observatory/peoples-and-religions/druze/).
+
+283. Encyclopaedia Iranica. [Alamūt](https://www.iranicaonline.org/articles/alamut-valley-alborz-northeast-of-qazvin/).
+284. Daniel De Smet. [La Loi Spirituelle druze selon Hamza b. ʿAlī: textes canoniques et apocryphes](https://isamveri.org/pdfdkm/04/DKM040695.pdf).

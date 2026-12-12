@@ -1,8 +1,11 @@
 ---
 estado: borrador
 fase: E01
-palabras: 5595
+palabras: 5662
 fuentes:
+  - "https://www.iis.ac.uk/scholarly-contributions/historical-representations-of-a-fatimid-imam-caliph-exploring-al-maqrizis-and-idris-writings-on-al-muizz-li-din-allah/"
+  - "https://www.cambridge.org/core/books/abs/between-rebels-and-rulers-in-the-early-islamicate-world/religion-and-rebellion-mobilisation-through-religious-image-building-the-cases-of-the-zanj-and-qaramita/3129C281F0E242545B4B99D3814BED1A"
+  - "https://doi.org/10.1177/0037768619833317"
   - "https://www.orient-institut.org/publications/bts-beiruter-texte-und-studien/details/arabic-texts-concerning-the-history-of-the-zaydi-imams-of-tabaristan-daylaman-and-gilan.html"
   - "https://www.ias.edu/digital-scholarship/zaydi_manuscript_tradition"
   - "https://hmml.org/stories/zaydi-manuscripts/"
@@ -915,6 +918,10 @@ En [[zaidismo|Zaidismo]], el traslado medieval de manuscritos del Caspio a Yemen
 
 Para los [[qarmatas|Cármatas]], la mayoría de los testimonios sobre doctrina llega por citas y refutaciones. El viajero Nasir-i Jusraw aporta observaciones sobre al-Ahsá de mediados del siglo XI. En la [[drusos|Fe drusa]], la edición de epístolas del siglo XI y la etnografía contemporánea responden a preguntas distintas. [345, 346, 348, 349] [350, 351, 352, 353]
 
+## Documentos de primera mano y tradiciones de recepción
+
+La historia del [[zaidismo|zaidismo]] compara cadenas de transmisión y catálogos de manuscritos. Para el [[ismailismo|ismailismo]], los relatos de Idris y al-Maqrizí sobre al-Muizz permiten cotejar recepciones diferentes. Para los [[qarmatas|cármatas]], las crónicas acerca de los zany y los círculos de Kufa requieren contrastar sus afirmaciones de contacto. En la [[drusos|Fe drusa]], las colecciones de entrevistas sobre transmigración documentan respuestas y narraciones, con el alcance del método etnográfico. [343, 344] [354] [355] [352, 353, 356]
+
 ## Fuentes
 
 - Talal Asad. [Genealogies of Religion](https://www.press.jhu.edu/books/title/1644/genealogies-religion). Johns Hopkins University Press, 1993.
@@ -1293,3 +1300,7 @@ Para los [[qarmatas|Cármatas]], la mayoría de los testimonios sobre doctrina l
 351. Daniel De Smet. [Les Épîtres sacrées des Druzes, volúmenes I y II](https://catalogue.bnf.fr/ark%3A/12148/cb41286648q).
 352. Academia Austríaca de Ciencias. [Death & Life: Local Conceptions of Reincarnation among the Druzes in the Middle East](https://www.oeaw.ac.at/en/phonogrammarchiv/research/oral-traditions-and-ethnography/death-life-local-conceptions-of-reincarnation-among-the-druzes-in-the-middle-east).
 353. Gebhard Fartacek, editor. [Druze Reincarnation Narratives](https://www.oeaw.ac.at/en/phonogrammarchiv/phonogrammarchiv/detail/buchneuerscheinung-drusische-erzaehlungen-zur-wiedergeburt).
+
+354. The Institute of Ismaili Studies. [Historical Representations of a Fatimid Imam-Caliph: al-Muʿizz in al-Maqrizi and Idris](https://www.iis.ac.uk/scholarly-contributions/historical-representations-of-a-fatimid-imam-caliph-exploring-al-maqrizis-and-idris-writings-on-al-muizz-li-din-allah/).
+355. Nimrod Hurvitz. [Religion and Rebellion: the Cases of the Zanj and Qarāmiṭa](https://www.cambridge.org/core/books/abs/between-rebels-and-rulers-in-the-early-islamicate-world/religion-and-rebellion-mobilisation-through-religious-image-building-the-cases-of-the-zanj-and-qaramita/3129C281F0E242545B4B99D3814BED1A).
+356. Lorenz Nigst. [Entering a gigantic maze: The ambivalent presence of previous-life memories in Druze discourse](https://doi.org/10.1177/0037768619833317).

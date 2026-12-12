@@ -1,5 +1,9 @@
 # Relitree
 
+**Versión 1.8.47**
+
+La entrega 32.4 completa Zaidismo, Ismailismo, Cármatas y Fe drusa. Cada ficha supera las 10.000 palabras de cuerpo, conserva diez figuras documentadas y actualiza las referencias de los seis temas de E01. E32 queda cerrada.
+
 **Versión 1.8.46**
 
 La entrega 32.4 amplía los borradores de Zaidismo, Ismailismo, Cármatas y Fe drusa con diez figuras por ficha y actualiza los seis temas comparativos de E01.

@@ -1,8 +1,14 @@
 ---
 estado: borrador
 fase: E01
-palabras: 5519
+palabras: 5584
 fuentes:
+  - "https://academic.oup.com/book/47974/chapter-abstract/420462009"
+  - "https://www.iranicaonline.org/articles/alamut-valley-alborz-northeast-of-qazvin/"
+  - "https://journals.iiu.edu.pk/index.php/islamicstudies/article/view/2528"
+  - "https://journals.ku.edu/druze/article/view/21445"
+  - "https://doi.org/10.1525/jps.2019.49.1.77"
+  - "https://digitallibrary.un.org/record/26751"
   - "https://www.saet.ac.uk/Islam/ZaydiShiism"
   - "https://www.orient-institut.org/publications/bts-beiruter-texte-und-studien/details/arabic-texts-concerning-the-history-of-the-zaydi-imams-of-tabaristan-daylaman-and-gilan.html"
   - "https://www.saet.ac.uk/Islam/IsmailiShiism"
@@ -846,6 +852,10 @@ La historia de [[zaidismo|Zaidismo]] sitúa centros medievales en el Caspio y en
 
 Los [[qarmatas|Cármatas]] se registran como focos históricos en Iraq, Siria, el Oriente iranio y Bahréin histórico. Para la [[drusos|Fe drusa]] se identifican localidades del Levante y ámbitos de emigración. Las fuentes administran criterios dispares de pertenencia. [301, 303, 304] [305, 306, 307, 308]
 
+## Autoridades, rutas y asentamientos documentados
+
+En [[zaidismo|Zaidismo]] se distinguen los espacios gobernados en épocas qasimíes de los centros de enseñanza. El mapa de [[ismailismo|Ismailismo]] separa sedes de imamato y comunidades de rama. Multán ilustra por qué la etiqueta [[qarmatas|cármata]] en un texto exterior precisa contraste con el vínculo documentado con los fatimíes. Los estudios sobre la [[drusos|Fe drusa]] distinguen las localidades del Golán de las de Galilea y el Carmelo. [298, 309] [301, 302, 310] [311] [312, 313, 314]
+
 ## Fuentes
 
 - Conrad Hackett y colaboradores. [How the Global Religious Landscape Changed From 2010 to 2020](https://www.pewresearch.org/religion/2025/06/09/how-the-global-religious-landscape-changed-from-2010-to-2020/). Pew Research Center, 2025.
@@ -1176,3 +1186,10 @@ Los [[qarmatas|Cármatas]] se registran como focos históricos en Iraq, Siria, e
 306. Kais M. Firro. [A History of the Druzes](https://books.google.com/books?id=3EltAAAAMAAJ).
 307. Oxford Bibliographies in Jewish Studies. [The Druze Community in Israel](https://academic.oup.com/reference/62376/reference-article-abstract/554970270).
 308. Druze Heritage Foundation. [Druze Heritage Foundation](https://druzeheritage.org.uk/index.html).
+
+309. Paul Dresch. [History from the Qāsimīs to the Ḥamīd al-Dīn](https://academic.oup.com/book/47974/chapter-abstract/420462009).
+310. Encyclopaedia Iranica. [Alamūt](https://www.iranicaonline.org/articles/alamut-valley-alborz-northeast-of-qazvin/).
+311. Islamic Studies. [Changing Dynamics of Arab Rule in Multan from the Eighth to Eleventh Centuries CE](https://journals.iiu.edu.pk/index.php/islamicstudies/article/view/2528).
+312. Druze Studies. [Religious Unification, Regional Divergence: Linguistic Practices and Identities in Israel and the Golan Heights](https://journals.ku.edu/druze/article/view/21445).
+313. Journal of Palestine Studies. [Power, Politics, and Community: Resistance Dynamics in the Occupied Golan](https://doi.org/10.1525/jps.2019.49.1.77).
+314. Consejo de Seguridad de las Naciones Unidas. [Resolución 497 de 1981](https://digitallibrary.un.org/record/26751).
