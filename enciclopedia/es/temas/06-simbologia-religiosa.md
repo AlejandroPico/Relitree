@@ -1,8 +1,16 @@
 ---
 estado: borrador
 fase: E01
-palabras: 5598
+palabras: 5670
 fuentes:
+  - "https://www.iranicaonline.org/articles/atabat/"
+  - "https://www.iranicaonline.org/articles/asura/"
+  - "https://www.iranicaonline.org/articles/tazia/"
+  - "https://www.iranicaonline.org/articles/ahsai-shaikh-ahmad/"
+  - "https://www.iranicaonline.org/articles/cosmogony-vii/"
+  - "https://books.google.com/books/about/The_Sources_for_Early_B%C4%81b%C4%AB_Doctrine_an.html?id=xqV9-zmMxsUC"
+  - "https://www.bahai.org/library/authoritative-texts/the-bab/selections-writings-bab/"
+  - "https://books.google.com/books?id=4Bpd0xhUKewC"
   - "https://www.thedawoodibohras.com/dress/"
   - "https://www.iranicaonline.org/articles/hasan-sabbah/"
   - "https://www.iis.ac.uk/scholarly-contributions/nizari-ismaili-monuments/"
@@ -834,6 +842,12 @@ En [[zaidismo|Zaidismo]] los títulos de imanes se identifican junto con fechas 
 
 La vestimenta dawudí documentada en los [[bohras|bohras]] se atribuye al contexto y rama en que se utiliza. Las inscripciones de Alamut y los centros contemporáneos de los [[nizaries|nizaríes]] documentan instituciones de épocas diferentes. Los *maqāmāt* del [[alauies|alauismo]] aportan información por santuario, función y periodo. [285] [286, 287, 288] [289, 290, 291]
 
+## Santuario, vocabulario cosmológico y caligrafía
+
+En las visitas y conmemoraciones [[duodecimano|duodecimanas]], el significado de un objeto se investiga a partir de su presencia en un santuario, procesión o representación. En el [[shaykhismo|Shaijismo]], las imágenes del cuerpo y el ámbito de Hūrqalyā se interpretan en los escritos en que aparecen. [292, 293, 294] [295, 296]
+
+En el [[babismo|Babismo]], las composiciones caligráficas que recurren a una forma geométrica y el término *haykal* aportan datos sobre el escrito como objeto, su recepción y su procedencia. [297, 298, 299]
+
 ## Fuentes
 
 - The Metropolitan Museum of Art. [The Art of South and Southeast Asia: A Resource for Educators](https://resources.metmuseum.org/resources/metpublications/pdf/The_Art_of_South_and_Southeast_Asia_A_Resource_for_Educators.pdf). Apartados de iconografía budista.
@@ -1146,3 +1160,12 @@ La vestimenta dawudí documentada en los [[bohras|bohras]] se atribuye al contex
 289. Yaron Friedman. [The Nuṣayrī-ʿAlawīs: An Introduction to the Religion, History and Identity of the Leading Minority in Syria](https://www.degruyterbrill.com/document/isbn/9789047441274/html).
 290. Oxford Bibliographies in Islamic Studies. [Alawis](https://academic.oup.com/reference/62361/reference-article-abstract/554571851).
 291. Meir M. Bar-Asher y Aryeh Kofsky. [The Nuṣayrī-ʿAlawī Religion: An Enquiry into Its Theology and Liturgy](https://cris.haifa.ac.il/en/publications/the-nu%25C5%259Fayr%25C4%25AB-alaw%25C4%25AB-religion-an-enquiry-into-its-theology-and-litur/).
+
+292. Encyclopaedia Iranica. [ʿAtabāt](https://www.iranicaonline.org/articles/atabat/).
+293. Encyclopaedia Iranica. [ʿĀšurāʾ](https://www.iranicaonline.org/articles/asura/).
+294. Encyclopaedia Iranica. [Taʿzia](https://www.iranicaonline.org/articles/tazia/).
+295. Encyclopaedia Iranica. [Aḥsāʾi, Shaikh Aḥmad](https://www.iranicaonline.org/articles/ahsai-shaikh-ahmad/).
+296. Encyclopaedia Iranica. [Cosmogony and Cosmology vii. In Shaykhism](https://www.iranicaonline.org/articles/cosmogony-vii/).
+297. Denis MacEoin. [The Sources for Early Bābī Doctrine and History. A Survey](https://books.google.com/books/about/The_Sources_for_Early_B%C4%81b%C4%AB_Doctrine_an.html?id=xqV9-zmMxsUC).
+298. Bahá’í Reference Library. [Selections from the Writings of the Báb](https://www.bahai.org/library/authoritative-texts/the-bab/selections-writings-bab/).
+299. Denis MacEoin. [Rituals in Babism and Baha’ism](https://books.google.com/books?id=4Bpd0xhUKewC).

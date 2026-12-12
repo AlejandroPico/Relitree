@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="270" viewBox="0 0 900 270" role="img" aria-labelledby="tit desc">
+<title id="tit">Dos ocultaciones del duodécimo imán</title><desc id="desc">Las fechas siguen la cronología habitual de la tradición imamí. [10,11,12]</desc>
+<rect width="900" height="270" fill="#f8f6ef"/><rect x="16" y="16" width="868" height="238" fill="none" stroke="#cbc5b6"/>
+<path d="M37 84H863" stroke="#60476a" stroke-width="2"/><text x="39" y="62" fill="#22252c" font-family="Georgia, serif" font-size="29">Dos ocultaciones del duodécimo imán</text>
+<path d="M40 105v118" stroke="#60476a" stroke-width="3"/>
+<text x="52" y="122" fill="#60476a" font-family="Arial, sans-serif" font-size="13" font-weight="bold">874</text>
+<text x="52" y="151" fill="#22252c" font-family="Georgia, serif" font-size="18">Muerte de al-Hasán al-</text>
+<text x="52" y="170" fill="#22252c" font-family="Georgia, serif" font-size="18">Askari</text>
+<text x="52" y="192" fill="#373a45" font-family="Arial, sans-serif" font-size="14">La sucesión suscita posiciones</text>
+<text x="52" y="209" fill="#373a45" font-family="Arial, sans-serif" font-size="14">distintas</text>
+<path d="M320 105v118" stroke="#60476a" stroke-width="3"/>
+<text x="332" y="122" fill="#60476a" font-family="Arial, sans-serif" font-size="13" font-weight="bold">874–941</text>
+<text x="332" y="151" fill="#22252c" font-family="Georgia, serif" font-size="18">Ocultación menor</text>
+<text x="332" y="173" fill="#373a45" font-family="Arial, sans-serif" font-size="14">La tradición reconoce cuatro</text>
+<text x="332" y="190" fill="#373a45" font-family="Arial, sans-serif" font-size="14">intermediarios</text>
+<path d="M600 105v118" stroke="#60476a" stroke-width="3"/>
+<text x="612" y="122" fill="#60476a" font-family="Arial, sans-serif" font-size="13" font-weight="bold">Desde 941</text>
+<text x="612" y="151" fill="#22252c" font-family="Georgia, serif" font-size="18">Ocultación mayor</text>
+<text x="612" y="173" fill="#373a45" font-family="Arial, sans-serif" font-size="14">Termina la serie de representantes</text>
+<text x="612" y="190" fill="#373a45" font-family="Arial, sans-serif" font-size="14">particulares</text>
+</svg>

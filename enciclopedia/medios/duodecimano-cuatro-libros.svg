@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="270" viewBox="0 0 900 270" role="img" aria-labelledby="tit desc">
+<title id="tit">Los Cuatro Libros de hadices</title><desc id="desc">Tres compiladores produjeron las cuatro colecciones canónicas de hadices imamíes. [8,13]</desc>
+<rect width="900" height="270" fill="#f8f6ef"/><rect x="16" y="16" width="868" height="238" fill="none" stroke="#cbc5b6"/>
+<path d="M37 84H863" stroke="#60476a" stroke-width="2"/><text x="39" y="62" fill="#22252c" font-family="Georgia, serif" font-size="29">Los Cuatro Libros de hadices</text>
+<path d="M40 105v118" stroke="#60476a" stroke-width="3"/>
+<text x="52" y="122" fill="#60476a" font-family="Arial, sans-serif" font-size="13" font-weight="bold">Al-Kulaini</text>
+<text x="52" y="151" fill="#22252c" font-family="Georgia, serif" font-size="18">Al-Kāfī</text>
+<text x="52" y="173" fill="#373a45" font-family="Arial, sans-serif" font-size="14">Reúne doctrina, práctica y</text>
+<text x="52" y="190" fill="#373a45" font-family="Arial, sans-serif" font-size="14">tradiciones diversas</text>
+<path d="M320 105v118" stroke="#60476a" stroke-width="3"/>
+<text x="332" y="122" fill="#60476a" font-family="Arial, sans-serif" font-size="13" font-weight="bold">Ibn Babawaih</text>
+<text x="332" y="151" fill="#22252c" font-family="Georgia, serif" font-size="18">Man lā yaḥḍuruhu l-faqīh</text>
+<text x="332" y="173" fill="#373a45" font-family="Arial, sans-serif" font-size="14">Compilación asociada al uso</text>
+<text x="332" y="190" fill="#373a45" font-family="Arial, sans-serif" font-size="14">jurídico</text>
+<path d="M600 105v118" stroke="#60476a" stroke-width="3"/>
+<text x="612" y="122" fill="#60476a" font-family="Arial, sans-serif" font-size="13" font-weight="bold">Al-Tusi</text>
+<text x="612" y="151" fill="#22252c" font-family="Georgia, serif" font-size="18">Tahḏīb al-aḥkām y al-</text>
+<text x="612" y="170" fill="#22252c" font-family="Georgia, serif" font-size="18">Istibṣār</text>
+<text x="612" y="192" fill="#373a45" font-family="Arial, sans-serif" font-size="14">Dos colecciones con problemas de</text>
+<text x="612" y="209" fill="#373a45" font-family="Arial, sans-serif" font-size="14">conciliación</text>
+</svg>

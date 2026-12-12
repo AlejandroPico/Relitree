@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="270" viewBox="0 0 900 270" role="img" aria-labelledby="tit desc">
+<title id="tit">Santuarios en Iraq</title><desc id="desc">La ziyāra se dirige a lugares asociados a figuras distintas de la memoria imamí. [9,11]</desc>
+<rect width="900" height="270" fill="#f8f6ef"/><rect x="16" y="16" width="868" height="238" fill="none" stroke="#cbc5b6"/>
+<path d="M37 84H863" stroke="#60476a" stroke-width="2"/><text x="39" y="62" fill="#22252c" font-family="Georgia, serif" font-size="29">Santuarios en Iraq</text>
+<path d="M40 105v118" stroke="#60476a" stroke-width="3"/>
+<text x="52" y="122" fill="#60476a" font-family="Arial, sans-serif" font-size="13" font-weight="bold">Nayaf</text>
+<text x="52" y="151" fill="#22252c" font-family="Georgia, serif" font-size="18">Alí</text>
+<text x="52" y="173" fill="#373a45" font-family="Arial, sans-serif" font-size="14">Santuario asociado al primer imán</text>
+<path d="M320 105v118" stroke="#60476a" stroke-width="3"/>
+<text x="332" y="122" fill="#60476a" font-family="Arial, sans-serif" font-size="13" font-weight="bold">Kerbala</text>
+<text x="332" y="151" fill="#22252c" font-family="Georgia, serif" font-size="18">Husáin</text>
+<text x="332" y="173" fill="#373a45" font-family="Arial, sans-serif" font-size="14">Memoria del martirio y de sus</text>
+<text x="332" y="190" fill="#373a45" font-family="Arial, sans-serif" font-size="14">compañeros</text>
+<path d="M600 105v118" stroke="#60476a" stroke-width="3"/>
+<text x="612" y="122" fill="#60476a" font-family="Arial, sans-serif" font-size="13" font-weight="bold">Samarra</text>
+<text x="612" y="151" fill="#22252c" font-family="Georgia, serif" font-size="18">Al-Hadi y al-Askari</text>
+<text x="612" y="173" fill="#373a45" font-family="Arial, sans-serif" font-size="14">Lugar asociado también a la</text>
+<text x="612" y="190" fill="#373a45" font-family="Arial, sans-serif" font-size="14">ocultación</text>
+</svg>

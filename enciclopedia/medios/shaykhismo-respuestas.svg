@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="270" viewBox="0 0 900 270" role="img" aria-labelledby="tit desc">
+<title id="tit">Después de al-Rashtí</title><desc id="desc">Tres desarrollos contextualizan la recepción desigual de las enseñanzas del círculo de Kerbala. [1,3,5,23]</desc>
+<rect width="900" height="270" fill="#f8f6ef"/><rect x="16" y="16" width="868" height="238" fill="none" stroke="#cbc5b6"/>
+<path d="M37 84H863" stroke="#70523b" stroke-width="2"/><text x="39" y="62" fill="#22252c" font-family="Georgia, serif" font-size="29">Después de al-Rashtí</text>
+<path d="M40 105v118" stroke="#70523b" stroke-width="3"/>
+<text x="52" y="122" fill="#70523b" font-family="Arial, sans-serif" font-size="13" font-weight="bold">Kermán</text>
+<text x="52" y="151" fill="#22252c" font-family="Georgia, serif" font-size="18">Entorno de Muhammad Karim</text>
+<text x="52" y="170" fill="#22252c" font-family="Georgia, serif" font-size="18">Jan</text>
+<text x="52" y="192" fill="#373a45" font-family="Arial, sans-serif" font-size="14">Instituciones y autoridad de una</text>
+<text x="52" y="209" fill="#373a45" font-family="Arial, sans-serif" font-size="14">nueva sede</text>
+<path d="M320 105v118" stroke="#70523b" stroke-width="3"/>
+<text x="332" y="122" fill="#70523b" font-family="Arial, sans-serif" font-size="13" font-weight="bold">Tabriz</text>
+<text x="332" y="151" fill="#22252c" font-family="Georgia, serif" font-size="18">Transmisión azerbaiyana</text>
+<text x="332" y="173" fill="#373a45" font-family="Arial, sans-serif" font-size="14">Linajes de eruditos y desarrollo</text>
+<text x="332" y="190" fill="#373a45" font-family="Arial, sans-serif" font-size="14">propio</text>
+<path d="M600 105v118" stroke="#70523b" stroke-width="3"/>
+<text x="612" y="122" fill="#70523b" font-family="Arial, sans-serif" font-size="13" font-weight="bold">Shiraz</text>
+<text x="612" y="151" fill="#22252c" font-family="Georgia, serif" font-size="18">Reconocimiento del Báb</text>
+<text x="612" y="173" fill="#373a45" font-family="Arial, sans-serif" font-size="14">Algunos discípulos siguieron una</text>
+<text x="612" y="190" fill="#373a45" font-family="Arial, sans-serif" font-size="14">nueva misión</text>
+</svg>

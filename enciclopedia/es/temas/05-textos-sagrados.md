@@ -1,8 +1,16 @@
 ---
 estado: borrador
 fase: E01
-palabras: 6098
+palabras: 6175
 fuentes:
+  - "https://www.iranicaonline.org/articles/hadith-ii/"
+  - "https://www.routledge.com/The-Formative-Period-of-Twelver-Shiism-Hadith-as-Discourse-Between-Qum/Newman/p/book/9780700712779"
+  - "https://www.iranicaonline.org/articles/ahsai-shaikh-ahmad/"
+  - "https://academic.oup.com/reference/62361/reference-article-abstract/554577054"
+  - "https://www.iranicaonline.org/articles/cosmogony-vii/"
+  - "https://books.google.com/books/about/The_Sources_for_Early_B%C4%81b%C4%AB_Doctrine_an.html?id=xqV9-zmMxsUC"
+  - "https://www.bahai.org/library/authoritative-texts/the-bab/selections-writings-bab/"
+  - "https://www.iranicaonline.org/articles/bayan-a-noun-common-to-arabic-and-persian-meaning-statement-explanation/"
   - "https://edinburghuniversitypress.com/book-a-neo-fatimid-treasury-of-books.html"
   - "https://www.iis.ac.uk/scholarly-contributions/ismaili-jurisprudence/"
   - "https://www.iis.ac.uk/scholarly-contributions/al-numan-al-qadi-d-363-ah-974-ce/"
@@ -904,6 +912,12 @@ Los [[bohras|bohras]] tayyibíes preservaron el derecho de al-Numán y otros tex
 
 Para los [[nizaries|nizaríes]], la *Rawḍa-yi taslīm* documenta argumentos doctrinales de la época de Alamut. Los *gināns* pertenecen a tradiciones devocionales de Asia meridional. En el [[alauies|alauismo]], las atribuciones a al-Jasibi y al-Tabarani se verifican según el escrito, su género y su transmisión. [319, 320] [321, 322, 323]
 
+## Hadices imamíes, comentarios shaijíes y escritos del Báb
+
+Los Cuatro Libros del [[duodecimano|chiismo duodecimano]] recogen tradiciones, incluidas las atribuidas a los imanes. Su uso jurídico implica examinar el género y la transmisión. Los comentarios del [[shaykhismo|Shaijismo]] incluyen cuestiones de interpretación del hadiz y de la resurrección. [230, 324, 325] [326, 327, 328]
+
+En [[babismo|Babismo]], el *Qayyūm al-asmāʾ* comenta la azora de José. El Bayán persa, el Bayán árabe y otras obras posteriores presentan formas propias de organizar la revelación y las normas. Una edición puede reunir materiales transmitidos por distintos testigos. [329, 330, 331]
+
 ## Fuentes
 
 - UNESCO. [Tradition of Vedic chanting](https://ich.unesco.org/en/RL/vedic-chanting-00062).
@@ -1249,3 +1263,12 @@ Para los [[nizaries|nizaríes]], la *Rawḍa-yi taslīm* documenta argumentos do
 321. Yaron Friedman. [The Nuṣayrī-ʿAlawīs: An Introduction to the Religion, History and Identity of the Leading Minority in Syria](https://www.degruyterbrill.com/document/isbn/9789047441274/html).
 322. Stefan Winter. [The Nusayris in Medieval Syria: From Religious Sect to Confessional Community](https://academic.oup.com/princeton-scholarship-online/book/14898/chapter-abstract/169212165).
 323. Meir M. Bar-Asher y Aryeh Kofsky. [The Nuṣayrī-ʿAlawī Religion: An Enquiry into Its Theology and Liturgy](https://cris.haifa.ac.il/en/publications/the-nu%25C5%259Fayr%25C4%25AB-alaw%25C4%25AB-religion-an-enquiry-into-its-theology-and-litur/).
+
+324. Encyclopaedia Iranica. [Hadith ii. In Shiʿism](https://www.iranicaonline.org/articles/hadith-ii/).
+325. Andrew J. Newman. [The Formative Period of Twelver Shiʿism. Hadith as Discourse Between Qum and Baghdad](https://www.routledge.com/The-Formative-Period-of-Twelver-Shiism-Hadith-as-Discourse-Between-Qum/Newman/p/book/9780700712779).
+326. Encyclopaedia Iranica. [Aḥsāʾi, Shaikh Aḥmad](https://www.iranicaonline.org/articles/ahsai-shaikh-ahmad/).
+327. Oxford Bibliographies. [Shaykhism](https://academic.oup.com/reference/62361/reference-article-abstract/554577054).
+328. Encyclopaedia Iranica. [Cosmogony and Cosmology vii. In Shaykhism](https://www.iranicaonline.org/articles/cosmogony-vii/).
+329. Denis MacEoin. [The Sources for Early Bābī Doctrine and History. A Survey](https://books.google.com/books/about/The_Sources_for_Early_B%C4%81b%C4%AB_Doctrine_an.html?id=xqV9-zmMxsUC).
+330. Bahá’í Reference Library. [Selections from the Writings of the Báb](https://www.bahai.org/library/authoritative-texts/the-bab/selections-writings-bab/).
+331. Encyclopaedia Iranica. [Bayān](https://www.iranicaonline.org/articles/bayan-a-noun-common-to-arabic-and-persian-meaning-statement-explanation/).

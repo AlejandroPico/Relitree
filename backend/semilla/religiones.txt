@@ -138,14 +138,14 @@ jariyismo|Jariyismo|opr|657|900|mon|1|islam:cisma||Conjunto de corrientes del is
 ibadismo|Ibadismo|opr|700||mon|1|jariyismo||Tradición islámica con teología, derecho e historia propios, formada en el ambiente de las disidencias tempranas y presente en Omán, el Magreb y Zanzíbar.
 zaidismo|Zaidismo|opr|740||mon|1|chiismo:cisma||Tradición chií vinculada a Zayd ibn Alí, con escuelas propias de teología y derecho e imamatos históricos en el sur del Caspio y en Yemen.
 ismailismo|Ismailismo|opr|765||mon|2|chiismo:cisma||Tradición chií surgida de controversias sobre la sucesión de Yaáfar al-Sádiq. Una de sus líneas fundó el califato fatimí. Incluye las ramas nizarí y tayyibí.
-duodecimano|Chiismo duodecimano|opr|874||mon|3|chiismo||Corriente chií mayoritaria, que espera el retorno del duodécimo imán oculto.
+duodecimano|Chiismo duodecimano|opr|874||mon|3|chiismo||Rama imamí que reconoce doce imanes, desde Alí hasta Muhammad ibn al-Hasán. Su tradición distingue dos periodos de ocultación del duodécimo imán.
 alauies|Alauismo|opr|870||sin|1|chiismo:cisma|gnosticismo|Tradición formada en medios chiíes medievales de Iraq y Siria, con presencia histórica en el litoral sirio, el sur de Turquía y Líbano.
 drusos|Fe drusa|opr|1017||mon|1|ismailismo:cisma|neoplatonismo|Tradición religiosa surgida en el Egipto fatimí y establecida en el Levante, centrada en la unidad divina y en las Epístolas de la Sabiduría.
 alevismo|Alevismo|opr|1250||sin|1|chiismo|sufismo,tengri|Tradición anatolia que une devoción a Alí, mística sufí y herencia turca.
 sufismo|Sufismo|opr|800||mon|3|sunismo|neoplatonismo|Dimensión mística del islam, organizada en cofradías que buscan la experiencia directa de Dios.
 mevlevi|Orden mevleví|opr|1273||mon|1|sufismo||Cofradía de los derviches giradores, fundada por los seguidores de Rumi.
 wahabismo|Wahabismo|opr|1744||mon|2|sunismo:reforma||Reforma puritana de Arabia que rechaza toda práctica considerada innovación.
-babismo|Babismo|opr|1844|1863|mon|1|duodecimano:cisma||Movimiento mesiánico persa del Báb, que anunció una nueva revelación.
+babismo|Babismo|opr|1844|1863|mon|1|duodecimano:cisma||Movimiento religioso iniciado en 1844 por el Báb en el Irán kayar. El Bayán y la sucesión del Báb son referencias para su historia y sus desarrollos posteriores.
 bahai|Fe bahá'í|opr|1863||mon|2|babismo||Religión de Bahá'u'lláh: unidad de Dios, de las religiones y de la humanidad.
 irania|Religión irania antigua|opr|-1500|-500|pol|3|indo-irania||Politeísmo de medos y persas anterior a Zaratustra, con culto al fuego y a Mitra.
 zoroastrismo|Zoroastrismo|opr|-1000||dua|4|irania:reforma||Religión de Zaratustra: Ahura Mazda, la elección entre verdad y mentira, y el juicio final.
@@ -411,7 +411,7 @@ shadhili|Shadhiliyya|afr|1250||mon|1|sufismo||Cofradía sufí nacida en el Magre
 bektashi|Bektashismo|opr|1300||sin|1|sufismo|chiismo|Orden sufí de Anatolia y los Balcanes, ligada a los jenízaros.
 naqshbandi|Naqshbandiyya|asn|1380||mon|2|sufismo||Cofradía sufí de Asia central, de práctica sobria y recuerdo silencioso de Dios.
 din-i-ilahi|Din-i Ilahi|asm|1582|1605|sin|1|sunismo|hinduismo,zoroastrismo,jainismo|Religión sincrética creada por el emperador mogol Akbar, que no le sobrevivió.
-shaykhismo|Shaijismo|opr|1800||mon|1|duodecimano||Escuela chií mística que preparó el terreno al babismo.
+shaykhismo|Shaijismo|opr|1800||mon|1|duodecimano||Escuela del chiismo duodecimano de Ahmad al-Ahsaí y Kázim al-Rashtí. Desarrolló interpretaciones de la mediación de los imanes y la resurrección.
 sanusiyya|Sanusiyya|afr|1837||mon|1|sufismo||Cofradía reformista del Sáhara que encabezó la resistencia libia.
 deobandi|Movimiento deobandí|asm|1866||mon|2|hanafi:reforma||Corriente rigorista nacida en un seminario del norte de la India.
 salafismo|Salafismo|afr|1880||mon|2|sunismo:reforma|wahabismo|Movimiento que propone volver al islam de las primeras generaciones.

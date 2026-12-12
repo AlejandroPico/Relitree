@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="270" viewBox="0 0 900 270" role="img" aria-labelledby="tit desc">
+<title id="tit">Tres figuras de las Letras del Viviente</title><desc id="desc">Mullá Husáin, Quddús y Táhirih ilustran trayectorias distintas en un mismo círculo. [2,8,9,17]</desc>
+<rect width="900" height="270" fill="#f8f6ef"/><rect x="16" y="16" width="868" height="238" fill="none" stroke="#cbc5b6"/>
+<path d="M37 84H863" stroke="#1d666b" stroke-width="2"/><text x="39" y="62" fill="#22252c" font-family="Georgia, serif" font-size="29">Tres figuras de las Letras del Viviente</text>
+<path d="M40 105v118" stroke="#1d666b" stroke-width="3"/>
+<text x="52" y="122" fill="#1d666b" font-family="Arial, sans-serif" font-size="13" font-weight="bold">Mullá Husáin</text>
+<text x="52" y="151" fill="#22252c" font-family="Georgia, serif" font-size="18">Primer reconocimiento</text>
+<text x="52" y="173" fill="#373a45" font-family="Arial, sans-serif" font-size="14">Trayectoria desde el círculo</text>
+<text x="52" y="190" fill="#373a45" font-family="Arial, sans-serif" font-size="14">shaijí</text>
+<path d="M320 105v118" stroke="#1d666b" stroke-width="3"/>
+<text x="332" y="122" fill="#1d666b" font-family="Arial, sans-serif" font-size="13" font-weight="bold">Quddús</text>
+<text x="332" y="151" fill="#22252c" font-family="Georgia, serif" font-size="18">Predicación y</text>
+<text x="332" y="170" fill="#22252c" font-family="Georgia, serif" font-size="18">peregrinación</text>
+<text x="332" y="192" fill="#373a45" font-family="Arial, sans-serif" font-size="14">Viajó a La Meca con el Báb</text>
+<path d="M600 105v118" stroke="#1d666b" stroke-width="3"/>
+<text x="612" y="122" fill="#1d666b" font-family="Arial, sans-serif" font-size="13" font-weight="bold">Táhirih</text>
+<text x="612" y="151" fill="#22252c" font-family="Georgia, serif" font-size="18">Enseñanza y debate</text>
+<text x="612" y="173" fill="#373a45" font-family="Arial, sans-serif" font-size="14">Se hizo visible como intérprete y</text>
+<text x="612" y="190" fill="#373a45" font-family="Arial, sans-serif" font-size="14">oradora</text>
+</svg>

@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="270" viewBox="0 0 900 270" role="img" aria-labelledby="tit desc">
+<title id="tit">Los tres primeros imanes</title><desc id="desc">Los parentescos explican la secuencia del imamato en la lectura duodecimana. [2,5,6]</desc>
+<rect width="900" height="270" fill="#f8f6ef"/><rect x="16" y="16" width="868" height="238" fill="none" stroke="#cbc5b6"/>
+<path d="M37 84H863" stroke="#60476a" stroke-width="2"/><text x="39" y="62" fill="#22252c" font-family="Georgia, serif" font-size="29">Los tres primeros imanes</text>
+<path d="M40 105v118" stroke="#60476a" stroke-width="3"/>
+<text x="52" y="122" fill="#60476a" font-family="Arial, sans-serif" font-size="13" font-weight="bold">1</text>
+<text x="52" y="151" fill="#22252c" font-family="Georgia, serif" font-size="18">Alí ibn Abi Tálib</text>
+<text x="52" y="173" fill="#373a45" font-family="Arial, sans-serif" font-size="14">Primo y yerno de Muhammad</text>
+<path d="M320 105v118" stroke="#60476a" stroke-width="3"/>
+<text x="332" y="122" fill="#60476a" font-family="Arial, sans-serif" font-size="13" font-weight="bold">2</text>
+<text x="332" y="151" fill="#22252c" font-family="Georgia, serif" font-size="18">Hasán ibn Alí</text>
+<text x="332" y="173" fill="#373a45" font-family="Arial, sans-serif" font-size="14">Hijo mayor de Alí y Fátima</text>
+<path d="M600 105v118" stroke="#60476a" stroke-width="3"/>
+<text x="612" y="122" fill="#60476a" font-family="Arial, sans-serif" font-size="13" font-weight="bold">3</text>
+<text x="612" y="151" fill="#22252c" font-family="Georgia, serif" font-size="18">Husáin ibn Alí</text>
+<text x="612" y="173" fill="#373a45" font-family="Arial, sans-serif" font-size="14">Hermano de Hasán y figura central</text>
+<text x="612" y="190" fill="#373a45" font-family="Arial, sans-serif" font-size="14">de Kerbala</text>
+</svg>

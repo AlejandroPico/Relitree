@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="270" viewBox="0 0 900 270" role="img" aria-labelledby="tit desc">
+<title id="tit">Juristas y acciones públicas</title><desc id="desc">Tres contextos para comparar intervenciones jurídicas y políticas de los siglos XIX y XX. [25,26,27]</desc>
+<rect width="900" height="270" fill="#f8f6ef"/><rect x="16" y="16" width="868" height="238" fill="none" stroke="#cbc5b6"/>
+<path d="M37 84H863" stroke="#60476a" stroke-width="2"/><text x="39" y="62" fill="#22252c" font-family="Georgia, serif" font-size="29">Juristas y acciones públicas</text>
+<path d="M40 105v118" stroke="#60476a" stroke-width="3"/>
+<text x="52" y="122" fill="#60476a" font-family="Arial, sans-serif" font-size="13" font-weight="bold">1891–92</text>
+<text x="52" y="151" fill="#22252c" font-family="Georgia, serif" font-size="18">Protesta del Tabaco</text>
+<text x="52" y="173" fill="#373a45" font-family="Arial, sans-serif" font-size="14">La intervención de Mirza Shirazí</text>
+<path d="M320 105v118" stroke="#60476a" stroke-width="3"/>
+<text x="332" y="122" fill="#60476a" font-family="Arial, sans-serif" font-size="13" font-weight="bold">1906 en adelante</text>
+<text x="332" y="151" fill="#22252c" font-family="Georgia, serif" font-size="18">Constitucionalismo</text>
+<text x="332" y="173" fill="#373a45" font-family="Arial, sans-serif" font-size="14">Posiciones de juristas como</text>
+<text x="332" y="190" fill="#373a45" font-family="Arial, sans-serif" font-size="14">Jorasaní</text>
+<path d="M600 105v118" stroke="#60476a" stroke-width="3"/>
+<text x="612" y="122" fill="#60476a" font-family="Arial, sans-serif" font-size="13" font-weight="bold">1979 en adelante</text>
+<text x="612" y="151" fill="#22252c" font-family="Georgia, serif" font-size="18">República Islámica</text>
+<text x="612" y="173" fill="#373a45" font-family="Arial, sans-serif" font-size="14">Institucionalización iraní de la</text>
+<text x="612" y="190" fill="#373a45" font-family="Arial, sans-serif" font-size="14">tutela del jurista</text>
+</svg>

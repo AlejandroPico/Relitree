@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="270" viewBox="0 0 900 270" role="img" aria-labelledby="tit desc">
+<title id="tit">Ejecución, atentado y represión</title><desc id="desc">La cronología distingue la ejecución del Báb, la acción de 1852 y sus consecuencias. [2,13,19]</desc>
+<rect width="900" height="270" fill="#f8f6ef"/><rect x="16" y="16" width="868" height="238" fill="none" stroke="#cbc5b6"/>
+<path d="M37 84H863" stroke="#1d666b" stroke-width="2"/><text x="39" y="62" fill="#22252c" font-family="Georgia, serif" font-size="29">Ejecución, atentado y represión</text>
+<path d="M40 105v118" stroke="#1d666b" stroke-width="3"/>
+<text x="52" y="122" fill="#1d666b" font-family="Arial, sans-serif" font-size="13" font-weight="bold">1850</text>
+<text x="52" y="151" fill="#22252c" font-family="Georgia, serif" font-size="18">Tabriz</text>
+<text x="52" y="173" fill="#373a45" font-family="Arial, sans-serif" font-size="14">Las autoridades ejecutan al Báb</text>
+<path d="M320 105v118" stroke="#1d666b" stroke-width="3"/>
+<text x="332" y="122" fill="#1d666b" font-family="Arial, sans-serif" font-size="13" font-weight="bold">1852</text>
+<text x="332" y="151" fill="#22252c" font-family="Georgia, serif" font-size="18">Atentado contra el sah</text>
+<text x="332" y="173" fill="#373a45" font-family="Arial, sans-serif" font-size="14">Acción de un pequeño número de</text>
+<text x="332" y="190" fill="#373a45" font-family="Arial, sans-serif" font-size="14">babíes</text>
+<path d="M600 105v118" stroke="#1d666b" stroke-width="3"/>
+<text x="612" y="122" fill="#1d666b" font-family="Arial, sans-serif" font-size="13" font-weight="bold">Después</text>
+<text x="612" y="151" fill="#22252c" font-family="Georgia, serif" font-size="18">Represión</text>
+<text x="612" y="173" fill="#373a45" font-family="Arial, sans-serif" font-size="14">Persecución y dispersión del</text>
+<text x="612" y="190" fill="#373a45" font-family="Arial, sans-serif" font-size="14">movimiento</text>
+</svg>

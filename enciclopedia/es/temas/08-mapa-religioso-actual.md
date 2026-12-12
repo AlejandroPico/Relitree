@@ -1,8 +1,20 @@
 ---
 estado: borrador
 fase: E01
-palabras: 5633
+palabras: 5699
 fuentes:
+  - "https://www.iranicaonline.org/articles/atabat/"
+  - "https://www.iranicaonline.org/articles/iran-ix1-religions-in-iran/iran-ix2-islam-in-iran/iran-ix23-shiism-in-iran-since-the-safavids/"
+  - "https://www.iranicaonline.org/articles/haeri/"
+  - "https://www.iranicaonline.org/articles/conversion-iii/"
+  - "https://www.iranicaonline.org/articles/shaykhism/"
+  - "https://www.brepols.net/products/IS-9782503531519-1"
+  - "https://www.iranicaonline.org/articles/hamadani-mo%E1%B8%A5ammad-baqer/"
+  - "https://www.iranicaonline.org/articles/babism-index/babism-i-the-babi-movement/"
+  - "https://www.iranicaonline.org/articles/bahaism-index/bahaism-iii/"
+  - "https://www.iranicaonline.org/articles/babism-index/babism-ii-babi-executions-and-uprisings/"
+  - "https://whc.unesco.org/es/list/1220"
+  - "https://www.iranicaonline.org/articles/azali-babism/"
   - "https://edinburghuniversitypress.com/book-a-neo-fatimid-treasury-of-books.html"
   - "https://www.iis.ac.uk/scholarly-contributions/nizari-ismaili-monuments/"
   - "https://prod-static-iis.s3.eu-west-2.amazonaws.com/s3fs-public/a_modern_history_of_ismailis_-_continuity_and_change_in_a_muslim_community_by_farhad_daftary_0.pdf"
@@ -868,6 +880,12 @@ En [[zaidismo|Zaidismo]] se distinguen los espacios gobernados en épocas qasim�
 
 Para los [[bohras|bohras]] se registran redes de Yemen, Najrán e India occidental por rama. Para los [[nizaries|nizaríes]] se diferencian los centros medievales, la recepción en Asia Central y las congregaciones de la diáspora. Para el [[alauies|alauismo]] se documentan Siria, Turquía meridional y Líbano con cronologías y marcos administrativos propios. [300, 301, 315] [302, 316, 317] [318, 319, 320, 321, 322]
 
+## Ciudades santuario, redes shaijíes y dispersión babí
+
+En el [[duodecimano|chiismo duodecimano]], Kerbala, Nayaf y Qom tienen funciones de peregrinación o enseñanza con historias propias. En el [[shaykhismo|Shaijismo]], Kermán, Tabriz, Osku, Hamadán y Basora remiten a redes que se documentan por rama y periodo. [323, 324, 325, 326] [327, 328, 329]
+
+Los focos de [[babismo|Babismo]] en el Irán kayar y los lugares de exilio permiten cartografiar su historia. La continuidad azalí y la comunidad bahá’í se documentan en sus respectivos contextos. [330, 331, 332, 333, 334]
+
 ## Fuentes
 
 - Conrad Hackett y colaboradores. [How the Global Religious Landscape Changed From 2010 to 2020](https://www.pewresearch.org/religion/2025/06/09/how-the-global-religious-landscape-changed-from-2010-to-2020/). Pew Research Center, 2025.
@@ -1214,3 +1232,16 @@ Para los [[bohras|bohras]] se registran redes de Yemen, Najrán e India occident
 320. The Alawis of Syria. [Alawi Diversity and Solidarity: From the Coast to the Interior](https://academic.oup.com/book/7856/chapter-abstract/153070193).
 321. Alevilik-Bektaşilik Araştırmaları Dergisi. [Hatay Alevileri (Nusayrileri) Hakkında Bazı Notlar, 1938–1950](https://abked.de/en/article/view/104).
 322. Cambridge University Press. [Tripoli’s City Corporatism and Identity Politics during the Nationalist Era](https://www.cambridge.org/core/books/abs/sunni-city/tripolis-city-corporatism-and-identity-politics-during-the-nationalist-era-19201979/C5B33C73008508F1E9CB5D50C76AB92B).
+
+323. Encyclopaedia Iranica. [ʿAtabāt](https://www.iranicaonline.org/articles/atabat/).
+324. Encyclopaedia Iranica. [Shiʿism in Iran Since the Safavids](https://www.iranicaonline.org/articles/iran-ix1-religions-in-iran/iran-ix2-islam-in-iran/iran-ix23-shiism-in-iran-since-the-safavids/).
+325. Encyclopaedia Iranica. [Ḥāʾeri, ʿAbd-al-Karim](https://www.iranicaonline.org/articles/haeri/).
+326. Encyclopaedia Iranica. [Conversion iii. To Imami Shiʿism in India](https://www.iranicaonline.org/articles/conversion-iii/).
+327. Denis Hermann. [Shaykhism](https://www.iranicaonline.org/articles/shaykhism/).
+328. Denis Hermann. [Le shaykhisme à la période qajare](https://www.brepols.net/products/IS-9782503531519-1).
+329. Encyclopaedia Iranica. [Hamadāni, Moḥammad-Bāqer](https://www.iranicaonline.org/articles/hamadani-mo%E1%B8%A5ammad-baqer/).
+330. Encyclopaedia Iranica. [Babism i. The Babi Movement](https://www.iranicaonline.org/articles/babism-index/babism-i-the-babi-movement/).
+331. Encyclopaedia Iranica. [Bahaism iii. Bahai and Babi Schisms](https://www.iranicaonline.org/articles/bahaism-index/bahaism-iii/).
+332. Encyclopaedia Iranica. [Babism ii. Babi Executions and Uprisings](https://www.iranicaonline.org/articles/babism-index/babism-ii-babi-executions-and-uprisings/).
+333. UNESCO. [Lugares santos bahá’ís en Haifa y Galilea Occidental](https://whc.unesco.org/es/list/1220).
+334. Encyclopaedia Iranica. [Azali Babism](https://www.iranicaonline.org/articles/azali-babism/).

@@ -4,6 +4,8 @@ El registro de entregas recoge el trabajo incorporado. Las fases pendientes deta
 
 ## Registro de entregas
 
+- [x] Relitree 1.8.49. Entrega 33.2 con [Chiismo duodecimano](enciclopedia/es/religiones/duodecimano.md), [Shaijismo](enciclopedia/es/religiones/shaykhismo.md) y [Babismo](enciclopedia/es/religiones/babismo.md). Treinta figuras documentadas. E01 se actualiza en textos, simbología, calendarios, mapa, historiografía y glosario. La siguiente ficha prevista es Fe bahá’í.
+
 - [x] Relitree 1.8.48. Entrega 33.1 con [Bohras (mustalíes)](enciclopedia/es/religiones/bohras.md), [Nizaríes](enciclopedia/es/religiones/nizaries.md) y [Alauismo](enciclopedia/es/religiones/alauies.md). Treinta figuras y seis temas comparativos de E01 actualizados. Se documenta presencia por rama, lugar y época, sin estimaciones de afiliación mundial. La siguiente ficha prevista es Chiismo duodecimano.
 
 - [x] Relitree 1.8.46. Entrega 32.4 con borradores ampliados de Zaidismo, Ismailismo, Cármatas y Fe drusa. Cuarenta figuras y seis temas comparativos de E01 revisados.

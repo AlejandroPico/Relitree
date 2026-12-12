@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="270" viewBox="0 0 900 270" role="img" aria-labelledby="tit desc">
+<title id="tit">Centros de compilación y discusión</title><desc id="desc">Tres centros de actividad intelectual anterior a los safávidas, con redes parcialmente simultáneas. [3,13,28]</desc>
+<rect width="900" height="270" fill="#f8f6ef"/><rect x="16" y="16" width="868" height="238" fill="none" stroke="#cbc5b6"/>
+<path d="M37 84H863" stroke="#60476a" stroke-width="2"/><text x="39" y="62" fill="#22252c" font-family="Georgia, serif" font-size="29">Centros de compilación y discusión</text>
+<path d="M40 105v118" stroke="#60476a" stroke-width="3"/>
+<text x="52" y="122" fill="#60476a" font-family="Arial, sans-serif" font-size="13" font-weight="bold">Qom</text>
+<text x="52" y="151" fill="#22252c" font-family="Georgia, serif" font-size="18">Transmisión de hadices</text>
+<text x="52" y="173" fill="#373a45" font-family="Arial, sans-serif" font-size="14">Compilación y formación de</text>
+<text x="52" y="190" fill="#373a45" font-family="Arial, sans-serif" font-size="14">círculos imamíes</text>
+<path d="M320 105v118" stroke="#60476a" stroke-width="3"/>
+<text x="332" y="122" fill="#60476a" font-family="Arial, sans-serif" font-size="13" font-weight="bold">Bagdad</text>
+<text x="332" y="151" fill="#22252c" font-family="Georgia, serif" font-size="18">Teología y derecho</text>
+<text x="332" y="173" fill="#373a45" font-family="Arial, sans-serif" font-size="14">Debates con otras escuelas y</text>
+<text x="332" y="190" fill="#373a45" font-family="Arial, sans-serif" font-size="14">métodos de prueba</text>
+<path d="M600 105v118" stroke="#60476a" stroke-width="3"/>
+<text x="612" y="122" fill="#60476a" font-family="Arial, sans-serif" font-size="13" font-weight="bold">Hilla</text>
+<text x="612" y="151" fill="#22252c" font-family="Georgia, serif" font-size="18">Sistematización jurídica</text>
+<text x="612" y="173" fill="#373a45" font-family="Arial, sans-serif" font-size="14">Elaboración de métodos y enseñanza</text>
+</svg>

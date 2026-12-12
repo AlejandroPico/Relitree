@@ -202,7 +202,7 @@
  "babismo": {
   "nombre": "Babismo",
   "alias": [],
-  "resumen": "Movimiento mesiánico persa del Báb, que anunció una nueva revelación."
+  "resumen": "Movimiento religioso iniciado en 1844 por el Báb en el Irán kayar. El Bayán y la sucesión del Báb son referencias para su historia y sus desarrollos posteriores."
  },
  "bahai": {
   "nombre": "Fe bahá'í",
@@ -457,7 +457,7 @@
  "duodecimano": {
   "nombre": "Chiismo duodecimano",
   "alias": [],
-  "resumen": "Corriente chií mayoritaria, que espera el retorno del duodécimo imán oculto."
+  "resumen": "Rama imamí que reconoce doce imanes, desde Alí hasta Muhammad ibn al-Hasán. Su tradición distingue dos periodos de ocultación del duodécimo imán."
  },
  "egipto": {
   "nombre": "Religión del antiguo Egipto",
@@ -2075,7 +2075,7 @@
  "shaykhismo": {
   "nombre": "Shaijismo",
   "alias": [],
-  "resumen": "Escuela chií mística que preparó el terreno al babismo."
+  "resumen": "Escuela del chiismo duodecimano de Ahmad al-Ahsaí y Kázim al-Rashtí. Desarrolló interpretaciones de la mediación de los imanes y la resurrección."
  },
  "sanusiyya": {
   "nombre": "Sanusiyya",

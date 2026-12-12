@@ -1,8 +1,16 @@
 ---
 estado: borrador
 fase: E01
-palabras: 5526
+palabras: 5594
 fuentes:
+  - "https://www.iranicaonline.org/articles/asura/"
+  - "https://www.iranicaonline.org/articles/tazia/"
+  - "https://ich.unesco.org/es/RL/la-oferta-de-servicios-y-hospitalidad-durante-la-peregrinacion-del-arbain-01474"
+  - "https://www.iranicaonline.org/articles/shaykhism/"
+  - "https://www.brepols.net/products/IS-9782503531519-1"
+  - "https://www.iranicaonline.org/articles/bayan-a-noun-common-to-arabic-and-persian-meaning-statement-explanation/"
+  - "https://www.iranicaonline.org/articles/badi-designation-of-the-calendar-system-of-babism-and-bahaism-q/"
+  - "https://www.bahai.org/es/action/devotional-life/calendar"
   - "https://www.thedawoodibohras.com/about-the-bohras/faith/"
   - "https://www.thedawoodibohras.com/about-the-bohras/ashara-mubaraka/"
   - "https://content-files.the.ismaili/files/background_on_the_ismaili_muslim_community.pdf"
@@ -828,6 +836,12 @@ La Ashara Mubaraka de los [[bohras|bohras]] dawudíes se sitúa al comienzo de m
 
 En el [[alauies|alauismo]], la referencia a Ghadir en el calendario islámico y los textos de festividades atribuidos a al-Tabarani se contrastan con testimonios de cada observancia local. [278, 279, 280]
 
+## Ashura, Arbaín y la formación del calendario badí
+
+Ashura se conmemora el 10 de muḥarram y Arbaín se asocia al 20 de ṣafar en el [[duodecimano|chiismo duodecimano]]. El [[shaykhismo|Shaijismo]] se desarrolló dentro del marco ritual imamí, con formas de reunión que dependen de la comunidad y el periodo. [281, 282, 283] [284, 285]
+
+El sistema badí, de origen [[babismo|babí]], organiza el año en diecinueve meses de diecinueve días y un periodo intercalar. La observancia institucional bahá’í posterior dispone de documentación propia. [286, 287, 288]
+
 ## Fuentes
 
 - U.S. Naval Observatory. [Introduction to Calendars](https://aa.usno.navy.mil/faq/calendars).
@@ -1128,3 +1142,12 @@ En el [[alauies|alauismo]], la referencia a Ghadir en el calendario islámico y 
 278. Oxford Research Encyclopedia of Religion. [The Alawis](https://academic.oup.com/edited-volume/62249/chapter-abstract/551455267).
 279. Yaron Friedman. [The Nuṣayrī-ʿAlawīs: An Introduction to the Religion, History and Identity of the Leading Minority in Syria](https://www.degruyterbrill.com/document/isbn/9789047441274/html).
 280. Meir M. Bar-Asher y Aryeh Kofsky. [The Nuṣayrī-ʿAlawī Religion: An Enquiry into Its Theology and Liturgy](https://cris.haifa.ac.il/en/publications/the-nu%25C5%259Fayr%25C4%25AB-alaw%25C4%25AB-religion-an-enquiry-into-its-theology-and-litur/).
+
+281. Encyclopaedia Iranica. [ʿĀšurāʾ](https://www.iranicaonline.org/articles/asura/).
+282. Encyclopaedia Iranica. [Taʿzia](https://www.iranicaonline.org/articles/tazia/).
+283. UNESCO. [La oferta de servicios y hospitalidad durante la peregrinación del Arbaín](https://ich.unesco.org/es/RL/la-oferta-de-servicios-y-hospitalidad-durante-la-peregrinacion-del-arbain-01474).
+284. Denis Hermann. [Shaykhism](https://www.iranicaonline.org/articles/shaykhism/).
+285. Denis Hermann. [Le shaykhisme à la période qajare](https://www.brepols.net/products/IS-9782503531519-1).
+286. Encyclopaedia Iranica. [Bayān](https://www.iranicaonline.org/articles/bayan-a-noun-common-to-arabic-and-persian-meaning-statement-explanation/).
+287. Encyclopaedia Iranica. [Badiʿ](https://www.iranicaonline.org/articles/badi-designation-of-the-calendar-system-of-babism-and-bahaism-q/).
+288. Comunidad Internacional Bahá’í. [El calendario bahá’í](https://www.bahai.org/es/action/devotional-life/calendar).

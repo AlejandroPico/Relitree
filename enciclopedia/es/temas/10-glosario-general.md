@@ -1,8 +1,16 @@
 ---
 estado: borrador
 fase: E01
-palabras: 5824
+palabras: 5878
 fuentes:
+  - "https://www.iranicaonline.org/articles/mahdi/"
+  - "https://www.iranicaonline.org/articles/islam-in-iran-ix-the-deputies-of-mahdi/"
+  - "https://www.iranicaonline.org/articles/ahsai-shaikh-ahmad/"
+  - "https://academic.oup.com/reference/62361/reference-article-abstract/554577054"
+  - "https://www.iranicaonline.org/articles/cosmogony-vii/"
+  - "https://www.iranicaonline.org/articles/babism-index/babism-i-the-babi-movement/"
+  - "https://www.iranicaonline.org/articles/bab-door-gate-entrance/"
+  - "https://www.iranicaonline.org/articles/bab-ali-mohammad-sirazi/"
   - "https://academic.oup.com/edinburgh-scholarship-online/book/15490"
   - "https://www.thedawoodibohras.com/about-the-bohras/faith/"
   - "https://www.iranicaonline.org/articles/hasan-sabbah/"
@@ -1017,6 +1025,12 @@ Tekke designa una casa de una orden sufí. Se usa también el árabe zawiya, com
 
 **Nuṣayrī.** Denominación histórica relacionada con Ibn Nusayr, cuyo uso y carga polémica se explican en la ficha de [[alauies|Alauismo]]. [327, 328, 329]
 
+## Ocultación, ámbito intermedio y proclamación
+
+**Ocultación (*ḡayba*).** Ausencia del imán, menor y mayor en la cronología [[duodecimano|duodecimana]]. **Hūrqalyā.** Término característico de la discusión [[shaykhismo|shaijí]] sobre un ámbito intermedio y el retorno corporal. [234, 330, 331] [332, 333, 334]
+
+**Báb.** «Puerta» en árabe. Título asociado a Seyyed Alí Muhammad de Shiraz. Su sentido se examina en relación con la evolución de sus reivindicaciones en el [[babismo|Babismo]]. [335, 336, 337]
+
 ## Fuentes
 
 - Relitree. [Guía para agentes y colaboradores](https://github.com/AlejandroPico/Relitree/blob/main/agentes.md).
@@ -1375,3 +1389,12 @@ Tekke designa una casa de una orden sufí. Se usa también el árabe zawiya, com
 327. Oxford Research Encyclopedia of Religion. [The Alawis](https://academic.oup.com/edited-volume/62249/chapter-abstract/551455267).
 328. Yaron Friedman. [The Nuṣayrī-ʿAlawīs: An Introduction to the Religion, History and Identity of the Leading Minority in Syria](https://www.degruyterbrill.com/document/isbn/9789047441274/html).
 329. Oxford Bibliographies in Islamic Studies. [Alawis](https://academic.oup.com/reference/62361/reference-article-abstract/554571851).
+
+330. Encyclopaedia Iranica. [Mahdi](https://www.iranicaonline.org/articles/mahdi/).
+331. Encyclopaedia Iranica. [Islam in Iran ix. The Deputies of the Mahdi](https://www.iranicaonline.org/articles/islam-in-iran-ix-the-deputies-of-mahdi/).
+332. Encyclopaedia Iranica. [Aḥsāʾi, Shaikh Aḥmad](https://www.iranicaonline.org/articles/ahsai-shaikh-ahmad/).
+333. Oxford Bibliographies. [Shaykhism](https://academic.oup.com/reference/62361/reference-article-abstract/554577054).
+334. Encyclopaedia Iranica. [Cosmogony and Cosmology vii. In Shaykhism](https://www.iranicaonline.org/articles/cosmogony-vii/).
+335. Encyclopaedia Iranica. [Babism i. The Babi Movement](https://www.iranicaonline.org/articles/babism-index/babism-i-the-babi-movement/).
+336. Encyclopaedia Iranica. [Bāb](https://www.iranicaonline.org/articles/bab-door-gate-entrance/).
+337. Encyclopaedia Iranica. [Bāb, Sayyed ʿAli-Moḥammad Širāzi](https://www.iranicaonline.org/articles/bab-ali-mohammad-sirazi/).

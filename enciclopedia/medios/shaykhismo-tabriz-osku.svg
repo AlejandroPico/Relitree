@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="270" viewBox="0 0 900 270" role="img" aria-labelledby="tit desc">
+<title id="tit">Redes de Tabriz y Osku</title><desc id="desc">La identificación ihqaqí se estudia dentro del desarrollo de líneas de Azerbaiyán y el golfo. [1,3,13]</desc>
+<rect width="900" height="270" fill="#f8f6ef"/><rect x="16" y="16" width="868" height="238" fill="none" stroke="#cbc5b6"/>
+<path d="M37 84H863" stroke="#70523b" stroke-width="2"/><text x="39" y="62" fill="#22252c" font-family="Georgia, serif" font-size="29">Redes de Tabriz y Osku</text>
+<path d="M40 105v118" stroke="#70523b" stroke-width="3"/>
+<text x="52" y="122" fill="#70523b" font-family="Arial, sans-serif" font-size="13" font-weight="bold">Tabriz</text>
+<text x="52" y="151" fill="#22252c" font-family="Georgia, serif" font-size="18">Focos doctos azerbaiyanos</text>
+<text x="52" y="173" fill="#373a45" font-family="Arial, sans-serif" font-size="14">Continuidades familiares y</text>
+<text x="52" y="190" fill="#373a45" font-family="Arial, sans-serif" font-size="14">docentes</text>
+<path d="M320 105v118" stroke="#70523b" stroke-width="3"/>
+<text x="332" y="122" fill="#70523b" font-family="Arial, sans-serif" font-size="13" font-weight="bold">Osku</text>
+<text x="332" y="151" fill="#22252c" font-family="Georgia, serif" font-size="18">Línea de Osku</text>
+<text x="332" y="173" fill="#373a45" font-family="Arial, sans-serif" font-size="14">Transmisión de textos y de</text>
+<text x="332" y="190" fill="#373a45" font-family="Arial, sans-serif" font-size="14">autoridad</text>
+<path d="M600 105v118" stroke="#70523b" stroke-width="3"/>
+<text x="612" y="122" fill="#70523b" font-family="Arial, sans-serif" font-size="13" font-weight="bold">Golfo</text>
+<text x="612" y="151" fill="#22252c" font-family="Georgia, serif" font-size="18">Redes ihqaqíes</text>
+<text x="612" y="173" fill="#373a45" font-family="Arial, sans-serif" font-size="14">Difusión hacia comunidades</text>
+<text x="612" y="190" fill="#373a45" font-family="Arial, sans-serif" font-size="14">arabófonas</text>
+</svg>

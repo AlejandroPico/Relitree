@@ -1,8 +1,19 @@
 ---
 estado: borrador
 fase: E01
-palabras: 5713
+palabras: 5772
 fuentes:
+  - "https://www.cambridge.org/core/books/twelver-shiism/74EA9A8A2E6EEB8A14E15F80AC161FC5"
+  - "https://www.iranicaonline.org/articles/gayba/"
+  - "https://www.iranicaonline.org/articles/islam-in-iran-ix-the-deputies-of-mahdi/"
+  - "https://www.routledge.com/The-Formative-Period-of-Twelver-Shiism-Hadith-as-Discourse-Between-Qum/Newman/p/book/9780700712779"
+  - "https://www.iranicaonline.org/articles/nawbakti-family/"
+  - "https://www.iranicaonline.org/articles/ahsai-shaikh-ahmad/"
+  - "https://www.brepols.net/products/IS-9782503531519-1"
+  - "https://hurqalya.ucmerced.edu/node/251"
+  - "https://books.google.com/books/about/Resurrection_and_Renewal.html?id=HVrYAAAAMAAJ"
+  - "https://books.google.com/books/about/The_Sources_for_Early_B%C4%81b%C4%AB_Doctrine_an.html?id=xqV9-zmMxsUC"
+  - "https://www.iranicaonline.org/articles/noqtat-al-kaf/"
   - "https://edinburghuniversitypress.com/book-a-neo-fatimid-treasury-of-books.html"
   - "https://www.iis.ac.uk/publications-listing/arabic-persian-and-gujarati-manuscripts/"
   - "https://www.iis.ac.uk/scholarly-contributions/alamut/"
@@ -934,6 +945,12 @@ La historia del [[zaidismo|zaidismo]] compara cadenas de transmisión y catálog
 
 En los [[bohras|bohras]], las notas de copia y de uso documentan la historia de la *khizāna* y la conservación de materiales. Para los [[nizaries|nizaríes]], las crónicas posteriores a Alamut se contrastan con manuscritos e inscripciones. En el [[alauies|alauismo]], los archivos fiscales otomanos complementan las genealogías de maestros y los textos doctrinales. [357, 358] [345, 359, 360] [361, 362, 363, 364]
 
+## Textos de sucesión, licencias y manuscritos
+
+La reconstrucción del [[duodecimano|imamismo duodecimano]] coteja narraciones sucesorias, colecciones de hadices y fuentes sobre redes de transmisión. Las licencias y biografías del [[shaykhismo|Shaijismo]] ayudan a reconocer la formación itinerante de sus maestros. [365, 366, 367, 368, 369] [370, 371, 372]
+
+Para el [[babismo|Babismo]], la comparación de manuscritos y de ediciones de crónicas permite distinguir la fecha de un episodio, el momento de escritura y las intervenciones editoriales. [373, 374, 375]
+
 ## Fuentes
 
 - Talal Asad. [Genealogies of Religion](https://www.press.jhu.edu/books/title/1644/genealogies-religion). Johns Hopkins University Press, 1993.
@@ -1325,3 +1342,15 @@ En los [[bohras|bohras]], las notas de copia y de uso documentan la historia de 
 362. Stefan Winter. [The Nusayris in Medieval Syria: From Religious Sect to Confessional Community](https://academic.oup.com/princeton-scholarship-online/book/14898/chapter-abstract/169212165).
 363. Stefan Winter. [Survey and Punish: The ʿAlawis’ Integration into the Ottoman Empire](https://academic.oup.com/princeton-scholarship-online/book/14898/chapter-abstract/169214712).
 364. Stefan Winter. [The Age of Autonomy: ʿAlawi Notables as Ottoman Tax Farmers](https://academic.oup.com/princeton-scholarship-online/book/14898/chapter-abstract/169215670).
+
+365. Andrew J. Newman. [Twelver Shiism. Unity and Diversity in the Life of Islam, 632 to 1722](https://www.cambridge.org/core/books/twelver-shiism/74EA9A8A2E6EEB8A14E15F80AC161FC5).
+366. Encyclopaedia Iranica. [Ḡayba](https://www.iranicaonline.org/articles/gayba/).
+367. Encyclopaedia Iranica. [Islam in Iran ix. The Deputies of the Mahdi](https://www.iranicaonline.org/articles/islam-in-iran-ix-the-deputies-of-mahdi/).
+368. Andrew J. Newman. [The Formative Period of Twelver Shiʿism. Hadith as Discourse Between Qum and Baghdad](https://www.routledge.com/The-Formative-Period-of-Twelver-Shiism-Hadith-as-Discourse-Between-Qum/Newman/p/book/9780700712779).
+369. Encyclopaedia Iranica. [Nawbaḵti Family](https://www.iranicaonline.org/articles/nawbakti-family/).
+370. Encyclopaedia Iranica. [Aḥsāʾi, Shaikh Aḥmad](https://www.iranicaonline.org/articles/ahsai-shaikh-ahmad/).
+371. Denis Hermann. [Le shaykhisme à la période qajare](https://www.brepols.net/products/IS-9782503531519-1).
+372. Stephen Lambden, University of California, Merced. [Sources for the Study of Shaykhism I](https://hurqalya.ucmerced.edu/node/251).
+373. Abbas Amanat. [Resurrection and Renewal. The Making of the Babi Movement in Iran, 1844–1850](https://books.google.com/books/about/Resurrection_and_Renewal.html?id=HVrYAAAAMAAJ).
+374. Denis MacEoin. [The Sources for Early Bābī Doctrine and History. A Survey](https://books.google.com/books/about/The_Sources_for_Early_B%C4%81b%C4%AB_Doctrine_an.html?id=xqV9-zmMxsUC).
+375. Encyclopaedia Iranica. [Noqṭat al-kāf](https://www.iranicaonline.org/articles/noqtat-al-kaf/).

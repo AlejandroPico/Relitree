@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="270" viewBox="0 0 900 270" role="img" aria-labelledby="tit desc">
+<title id="tit">Textos, catálogos y ediciones</title><desc id="desc">Una referencia a un escrito shaijí puede corresponder a testigos y selecciones de distinta época. [2,13,20,21]</desc>
+<rect width="900" height="270" fill="#f8f6ef"/><rect x="16" y="16" width="868" height="238" fill="none" stroke="#cbc5b6"/>
+<path d="M37 84H863" stroke="#70523b" stroke-width="2"/><text x="39" y="62" fill="#22252c" font-family="Georgia, serif" font-size="29">Textos, catálogos y ediciones</text>
+<path d="M40 105v118" stroke="#70523b" stroke-width="3"/>
+<text x="52" y="122" fill="#70523b" font-family="Arial, sans-serif" font-size="13" font-weight="bold">Manuscrito</text>
+<text x="52" y="151" fill="#22252c" font-family="Georgia, serif" font-size="18">Copista y procedencia</text>
+<text x="52" y="173" fill="#373a45" font-family="Arial, sans-serif" font-size="14">Variantes y orden de los</text>
+<text x="52" y="190" fill="#373a45" font-family="Arial, sans-serif" font-size="14">materiales</text>
+<path d="M320 105v118" stroke="#70523b" stroke-width="3"/>
+<text x="332" y="122" fill="#70523b" font-family="Arial, sans-serif" font-size="13" font-weight="bold">Compilación</text>
+<text x="332" y="151" fill="#22252c" font-family="Georgia, serif" font-size="18">Colecciones de tratados</text>
+<text x="332" y="173" fill="#373a45" font-family="Arial, sans-serif" font-size="14">Agrupación de obras y respuestas</text>
+<path d="M600 105v118" stroke="#70523b" stroke-width="3"/>
+<text x="612" y="122" fill="#70523b" font-family="Arial, sans-serif" font-size="13" font-weight="bold">Impreso</text>
+<text x="612" y="151" fill="#22252c" font-family="Georgia, serif" font-size="18">Edición y circulación</text>
+<text x="612" y="173" fill="#373a45" font-family="Arial, sans-serif" font-size="14">Selección, tirada y lectores</text>
+<text x="612" y="190" fill="#373a45" font-family="Arial, sans-serif" font-size="14">identificables</text>
+</svg>
