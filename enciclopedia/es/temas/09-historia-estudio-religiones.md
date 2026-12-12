@@ -1,8 +1,14 @@
 ---
 estado: borrador
 fase: E01
-palabras: 5772
+palabras: 5822
 fuentes:
+  - "https://www.iranicaonline.org/articles/baha-allah/"
+  - "https://www.iranicaonline.org/articles/bahaism-index/bahaism-xii/"
+  - "https://whc.unesco.org/es/list/1220"
+  - "https://academic.oup.com/edinburgh-scholarship-online/book/37745"
+  - "https://academic.oup.com/edinburgh-scholarship-online/book/37745/chapter-abstract/332113102"
+  - "https://history.fas.harvard.edu/event/alevi-archive-project-recovering-marginalized-histories-and-preserving-cultural-heritage"
   - "https://www.cambridge.org/core/books/twelver-shiism/74EA9A8A2E6EEB8A14E15F80AC161FC5"
   - "https://www.iranicaonline.org/articles/gayba/"
   - "https://www.iranicaonline.org/articles/islam-in-iran-ix-the-deputies-of-mahdi/"
@@ -951,6 +957,10 @@ La reconstrucción del [[duodecimano|imamismo duodecimano]] coteja narraciones s
 
 Para el [[babismo|Babismo]], la comparación de manuscritos y de ediciones de crónicas permite distinguir la fecha de un episodio, el momento de escritura y las intervenciones editoriales. [373, 374, 375]
 
+## Movilidad, documentos y autoridad
+
+Para la [[bahai|Fe bahá’í]], las biografías, los escritos de destierro y los expedientes patrimoniales permiten reconstruir formas distintas de residencia y visita en Acre, Haifa y Galilea. Para el [[alevismo|Alevismo]], las genealogías y autorizaciones de los *ocak* complementan los registros imperiales y ayudan a seguir redes que atraviesan varios distritos. [376, 377, 378] [379, 380, 381]
+
 ## Fuentes
 
 - Talal Asad. [Genealogies of Religion](https://www.press.jhu.edu/books/title/1644/genealogies-religion). Johns Hopkins University Press, 1993.
@@ -1354,3 +1364,10 @@ Para el [[babismo|Babismo]], la comparación de manuscritos y de ediciones de cr
 373. Abbas Amanat. [Resurrection and Renewal. The Making of the Babi Movement in Iran, 1844–1850](https://books.google.com/books/about/Resurrection_and_Renewal.html?id=HVrYAAAAMAAJ).
 374. Denis MacEoin. [The Sources for Early Bābī Doctrine and History. A Survey](https://books.google.com/books/about/The_Sources_for_Early_B%C4%81b%C4%AB_Doctrine_an.html?id=xqV9-zmMxsUC).
 375. Encyclopaedia Iranica. [Noqṭat al-kāf](https://www.iranicaonline.org/articles/noqtat-al-kaf/).
+
+376. Juan R. I. Cole, Encyclopaedia Iranica. [Bahāʾ-Allāh](https://www.iranicaonline.org/articles/baha-allah/).
+377. Encyclopaedia Iranica. [Bahaism xii. Bahai Literature](https://www.iranicaonline.org/articles/bahaism-index/bahaism-xii/).
+378. Centro del Patrimonio Mundial de la UNESCO. [Lugares santos bahá’ís en Haifa y Galilea Occidental](https://whc.unesco.org/es/list/1220).
+379. Ayfer Karakaya-Stump. [The Kizilbash-Alevis in Ottoman Anatolia. Sufism, Politics and Community](https://academic.oup.com/edinburgh-scholarship-online/book/37745).
+380. Ayfer Karakaya-Stump. [The Forgotten Forefathers. Wafaʾi Dervishes in Medieval Anatolia](https://academic.oup.com/edinburgh-scholarship-online/book/37745/chapter-abstract/332113102).
+381. Departamento de Historia, Universidad de Harvard. [The Alevi Archive Project. Recovering Marginalized Histories and Preserving Cultural Heritage through Digital Humanities](https://history.fas.harvard.edu/event/alevi-archive-project-recovering-marginalized-histories-and-preserving-cultural-heritage).

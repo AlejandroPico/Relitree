@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="270" viewBox="0 0 900 270" role="img" aria-labelledby="tit desc">
+<title id="tit">Ardabil, Tabriz y Anatolia</title><desc id="desc">Hitos del vínculo de los safávidas con seguidores anatolios y de su rivalidad otomana. [1,5,16]</desc>
+<rect width="900" height="270" fill="#f8f6ef"/><rect x="16" y="16" width="868" height="238" fill="none" stroke="#cbc5b6"/>
+<path d="M37 84H863" stroke="#88463e" stroke-width="2"/><text x="39" y="62" fill="#22252c" font-family="Georgia, serif" font-size="29">Ardabil, Tabriz y Anatolia</text>
+<path d="M40 105v118" stroke="#88463e" stroke-width="3"/>
+<text x="52" y="122" fill="#88463e" font-family="Arial, sans-serif" font-size="13" font-weight="bold">Ardabil</text>
+<text x="52" y="151" fill="#22252c" font-family="Georgia, serif" font-size="18">Cofradía safávida</text>
+<text x="52" y="173" fill="#373a45" font-family="Arial, sans-serif" font-size="14">Redes de discípulos anteriores al</text>
+<text x="52" y="190" fill="#373a45" font-family="Arial, sans-serif" font-size="14">Estado</text>
+<path d="M320 105v118" stroke="#88463e" stroke-width="3"/>
+<text x="332" y="122" fill="#88463e" font-family="Arial, sans-serif" font-size="13" font-weight="bold">1501</text>
+<text x="332" y="151" fill="#22252c" font-family="Georgia, serif" font-size="18">Tabriz</text>
+<text x="332" y="173" fill="#373a45" font-family="Arial, sans-serif" font-size="14">Shah Ismail establece la nueva</text>
+<text x="332" y="190" fill="#373a45" font-family="Arial, sans-serif" font-size="14">dinastía</text>
+<path d="M600 105v118" stroke="#88463e" stroke-width="3"/>
+<text x="612" y="122" fill="#88463e" font-family="Arial, sans-serif" font-size="13" font-weight="bold">1514</text>
+<text x="612" y="151" fill="#22252c" font-family="Georgia, serif" font-size="18">Chaldirán</text>
+<text x="612" y="173" fill="#373a45" font-family="Arial, sans-serif" font-size="14">Victoria otomana y cambio de</text>
+<text x="612" y="190" fill="#373a45" font-family="Arial, sans-serif" font-size="14">condiciones fronterizas</text>
+</svg>

@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="270" viewBox="0 0 900 270" role="img" aria-labelledby="tit desc">
+<title id="tit">La adscripción y su recuento</title><desc id="desc">La autoidentificación en una encuesta y una categoría censal tienen coberturas diferentes. [2,3,24,33]</desc>
+<rect width="900" height="270" fill="#f8f6ef"/><rect x="16" y="16" width="868" height="238" fill="none" stroke="#cbc5b6"/>
+<path d="M37 84H863" stroke="#88463e" stroke-width="2"/><text x="39" y="62" fill="#22252c" font-family="Georgia, serif" font-size="29">La adscripción y su recuento</text>
+<path d="M40 105v118" stroke="#88463e" stroke-width="3"/>
+<text x="52" y="122" fill="#88463e" font-family="Arial, sans-serif" font-size="13" font-weight="bold">Turquía, 2016</text>
+<text x="52" y="151" fill="#22252c" font-family="Georgia, serif" font-size="18">Encuesta TEPAV</text>
+<text x="52" y="173" fill="#373a45" font-family="Arial, sans-serif" font-size="14">5 % de las personas encuestadas</text>
+<path d="M320 105v118" stroke="#88463e" stroke-width="3"/>
+<text x="332" y="122" fill="#88463e" font-family="Arial, sans-serif" font-size="13" font-weight="bold">Turquía, 2020</text>
+<text x="332" y="151" fill="#22252c" font-family="Georgia, serif" font-size="18">Encuesta TEPAV</text>
+<text x="332" y="173" fill="#373a45" font-family="Arial, sans-serif" font-size="14">4 % de las personas encuestadas</text>
+<path d="M600 105v118" stroke="#88463e" stroke-width="3"/>
+<text x="612" y="122" fill="#88463e" font-family="Arial, sans-serif" font-size="13" font-weight="bold">Inglaterra y Gales, 2021</text>
+<text x="612" y="151" fill="#22252c" font-family="Georgia, serif" font-size="18">Censo ONS</text>
+<text x="612" y="173" fill="#373a45" font-family="Arial, sans-serif" font-size="14">Categoría «Alevi» en religión</text>
+<text x="612" y="190" fill="#373a45" font-family="Arial, sans-serif" font-size="14">detallada</text>
+</svg>

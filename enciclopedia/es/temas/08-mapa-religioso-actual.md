@@ -1,8 +1,13 @@
 ---
 estado: borrador
 fase: E01
-palabras: 5699
+palabras: 5808
 fuentes:
+  - "https://news.bahai.org/es/media-information/statistics"
+  - "https://www.datocms-assets.com/13944/1711309832-bahai-faith-media-guide-2024-en.pdf"
+  - "https://www.routledge.com/The-Alevis-in-Turkey-and-Europe-Identity-and-Managing-Territorial-Diversity/Massicard/p/book/9781138115934"
+  - "https://academic.oup.com/edinburgh-scholarship-online/book/44100"
+  - "https://tepav.s3.eu-west-1.amazonaws.com/upload/mce/2024/raporlar/pluralism_confronts_radicalization_in_turkiye_tepav_surveys_on_religion_and_radical_attitudes_in_a_muslim_majority_country.pdf"
   - "https://www.iranicaonline.org/articles/atabat/"
   - "https://www.iranicaonline.org/articles/iran-ix1-religions-in-iran/iran-ix2-islam-in-iran/iran-ix23-shiism-in-iran-since-the-safavids/"
   - "https://www.iranicaonline.org/articles/haeri/"
@@ -886,6 +891,12 @@ En el [[duodecimano|chiismo duodecimano]], Kerbala, Nayaf y Qom tienen funciones
 
 Los focos de [[babismo|Babismo]] en el Irán kayar y los lugares de exilio permiten cartografiar su historia. La continuidad azalí y la comunidad bahá’í se documentan en sus respectivos contextos. [330, 331, 332, 333, 334]
 
+## Estimaciones institucionales, encuestas y afiliación
+
+El servicio internacional de noticias de la [[bahai|Fe bahá’í]] estima más de cinco millones de personas en el mundo. La oficina canadiense informa de más de 35.000 bahá’ís en Canadá en su guía de 2024. Las dos fuentes son institucionales y tienen coberturas territoriales distintas. [335, 336]
+
+En las encuestas de TEPAV en Turquía se identificaron como alevíes el 5 % de las personas encuestadas en 2016 y el 4 % en 2020. El informe advierte de posible infradeclaración. Inglaterra y Gales incorporaron «Alevi» a la variable detallada del censo de religión de 2021. Cada medida describe su población y procedimiento. El atlas registra el [[alevismo|Alevismo]] sin un total de población mundial. [41, 337, 338, 339]
+
 ## Fuentes
 
 - Conrad Hackett y colaboradores. [How the Global Religious Landscape Changed From 2010 to 2020](https://www.pewresearch.org/religion/2025/06/09/how-the-global-religious-landscape-changed-from-2010-to-2020/). Pew Research Center, 2025.
@@ -1245,3 +1256,9 @@ Los focos de [[babismo|Babismo]] en el Irán kayar y los lugares de exilio permi
 332. Encyclopaedia Iranica. [Babism ii. Babi Executions and Uprisings](https://www.iranicaonline.org/articles/babism-index/babism-ii-babi-executions-and-uprisings/).
 333. UNESCO. [Lugares santos bahá’ís en Haifa y Galilea Occidental](https://whc.unesco.org/es/list/1220).
 334. Encyclopaedia Iranica. [Azali Babism](https://www.iranicaonline.org/articles/azali-babism/).
+
+335. Servicio de Noticias Internacionales Bahá’ís. [Estadísticas](https://news.bahai.org/es/media-information/statistics).
+336. Oficina de Asuntos Públicos de la Comunidad Bahá’í de Canadá. [The Bahá’í Community of Canada. Media Guide 2024](https://www.datocms-assets.com/13944/1711309832-bahai-faith-media-guide-2024-en.pdf).
+337. Élise Massicard. [The Alevis in Turkey and Europe. Identity and Managing Territorial Diversity](https://www.routledge.com/The-Alevis-in-Turkey-and-Europe-Identity-and-Managing-Territorial-Diversity/Massicard/p/book/9781138115934).
+338. Derya Özkul y Hege Markussen (eds.). [The Alevis in Modern Turkey and the Diaspora. Recognition, Mobilisation and Transformation](https://academic.oup.com/edinburgh-scholarship-online/book/44100).
+339. Türkiye Ekonomi Politikaları Araştırma Vakfı. [Pluralism Confronts Radicalization in Türkiye. TEPAV Surveys on Religion and Radical Attitudes](https://tepav.s3.eu-west-1.amazonaws.com/upload/mce/2024/raporlar/pluralism_confronts_radicalization_in_turkiye_tepav_surveys_on_religion_and_radical_attitudes_in_a_muslim_majority_country.pdf).

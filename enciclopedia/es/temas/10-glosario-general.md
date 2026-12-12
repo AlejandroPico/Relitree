@@ -1,8 +1,16 @@
 ---
 estado: borrador
 fase: E01
-palabras: 5878
+palabras: 5949
 fuentes:
+  - "https://www.bahai.org/library/authoritative-texts/bahaullah/kitab-i-aqdas"
+  - "https://www.bahai.org/beliefs/bahaullah-covenant"
+  - "https://www.bahai.org/documents/the-universal-house-of-justice/constitution-universal-house-justice"
+  - "https://www.iranicaonline.org/articles/bahaism-index/bahaism-ix/"
+  - "https://academic.oup.com/edinburgh-scholarship-online/book/37745"
+  - "https://ich.unesco.org/en/RL/semah-alevi-bektasi-ritual-00384"
+  - "https://www.aleviansiklopedisi.com/en/pir-ana-kayit/the-ocak-system-misayb-musahip-and-being-raised-within-a-pir-ocak-6769/"
+  - "https://www.aleviansiklopedisi.com/en/madde-x/cem-cevat-9640/"
   - "https://www.iranicaonline.org/articles/mahdi/"
   - "https://www.iranicaonline.org/articles/islam-in-iran-ix-the-deputies-of-mahdi/"
   - "https://www.iranicaonline.org/articles/ahsai-shaikh-ahmad/"
@@ -1031,6 +1039,12 @@ Tekke designa una casa de una orden sufí. Se usa también el árabe zawiya, com
 
 **Báb.** «Puerta» en árabe. Título asociado a Seyyed Alí Muhammad de Shiraz. Su sentido se examina en relación con la evolución de sus reivindicaciones en el [[babismo|Babismo]]. [335, 336, 337]
 
+## Convenio, cem y ocak
+
+**Convenio.** En la [[bahai|Fe bahá’í]], vínculo con la guía divina y, en un sentido institucional, disposiciones de sucesión y reconocimiento de autoridad. **Mashriqu’l-Adhkár.** Casa de adoración bahá’í dedicada a la oración y vinculada al ideal de servicio social. [338, 339, 340, 341]
+
+**Cem.** Reunión ritual del [[alevismo|Alevismo]] con funciones variables según ocasión y comunidad. **Ocak.** Linaje sagrado de guía, vinculado a familias de discípulos. **Musahiplik.** Vínculo ritual de compañerismo y responsabilidad entre personas o familias. [342, 343, 344, 345]
+
 ## Fuentes
 
 - Relitree. [Guía para agentes y colaboradores](https://github.com/AlejandroPico/Relitree/blob/main/agentes.md).
@@ -1398,3 +1412,12 @@ Tekke designa una casa de una orden sufí. Se usa también el árabe zawiya, com
 335. Encyclopaedia Iranica. [Babism i. The Babi Movement](https://www.iranicaonline.org/articles/babism-index/babism-i-the-babi-movement/).
 336. Encyclopaedia Iranica. [Bāb](https://www.iranicaonline.org/articles/bab-door-gate-entrance/).
 337. Encyclopaedia Iranica. [Bāb, Sayyed ʿAli-Moḥammad Širāzi](https://www.iranicaonline.org/articles/bab-ali-mohammad-sirazi/).
+
+338. Bahá’u’lláh, Biblioteca de Referencia Bahá’í. [The Kitáb-i-Aqdas](https://www.bahai.org/library/authoritative-texts/bahaullah/kitab-i-aqdas).
+339. Comunidad Internacional Bahá’í. [Bahá’u’lláh and His Covenant](https://www.bahai.org/beliefs/bahaullah-covenant).
+340. Casa Universal de Justicia. [The Constitution of the Universal House of Justice](https://www.bahai.org/documents/the-universal-house-of-justice/constitution-universal-house-justice).
+341. Encyclopaedia Iranica. [Bahaism ix. Bahai Temples](https://www.iranicaonline.org/articles/bahaism-index/bahaism-ix/).
+342. Ayfer Karakaya-Stump. [The Kizilbash-Alevis in Ottoman Anatolia. Sufism, Politics and Community](https://academic.oup.com/edinburgh-scholarship-online/book/37745).
+343. UNESCO. [Semah, Alevi-Bektaşi Ritual](https://ich.unesco.org/en/RL/semah-alevi-bektasi-ritual-00384).
+344. Alevi Ansiklopedisi. [The Ocak System, Mısayb (Musahip), and Being Raised within a Pir Ocak](https://www.aleviansiklopedisi.com/en/pir-ana-kayit/the-ocak-system-misayb-musahip-and-being-raised-within-a-pir-ocak-6769/).
+345. Alevi Ansiklopedisi. [Cem / Cevat](https://www.aleviansiklopedisi.com/en/madde-x/cem-cevat-9640/).

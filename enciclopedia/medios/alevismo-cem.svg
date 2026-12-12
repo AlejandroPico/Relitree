@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="270" viewBox="0 0 900 270" role="img" aria-labelledby="tit desc">
+<title id="tit">Servicios y participación en el cem</title><desc id="desc">Cada tradición local organiza las tareas de la reunión conforme a sus usos. [1,8,11]</desc>
+<rect width="900" height="270" fill="#f8f6ef"/><rect x="16" y="16" width="868" height="238" fill="none" stroke="#cbc5b6"/>
+<path d="M37 84H863" stroke="#88463e" stroke-width="2"/><text x="39" y="62" fill="#22252c" font-family="Georgia, serif" font-size="29">Servicios y participación en el cem</text>
+<path d="M40 105v118" stroke="#88463e" stroke-width="3"/>
+<text x="52" y="122" fill="#88463e" font-family="Arial, sans-serif" font-size="13" font-weight="bold">Guía</text>
+<text x="52" y="151" fill="#22252c" font-family="Georgia, serif" font-size="18">Conducción ritual</text>
+<text x="52" y="173" fill="#373a45" font-family="Arial, sans-serif" font-size="14">Dirige la reunión y las</text>
+<text x="52" y="190" fill="#373a45" font-family="Arial, sans-serif" font-size="14">bendiciones</text>
+<path d="M320 105v118" stroke="#88463e" stroke-width="3"/>
+<text x="332" y="122" fill="#88463e" font-family="Arial, sans-serif" font-size="13" font-weight="bold">Zâkir</text>
+<text x="332" y="151" fill="#22252c" font-family="Georgia, serif" font-size="18">Recitación y música</text>
+<text x="332" y="173" fill="#373a45" font-family="Arial, sans-serif" font-size="14">Conserva versos y acompaña con el</text>
+<text x="332" y="190" fill="#373a45" font-family="Arial, sans-serif" font-size="14">bağlama</text>
+<path d="M600 105v118" stroke="#88463e" stroke-width="3"/>
+<text x="612" y="122" fill="#88463e" font-family="Arial, sans-serif" font-size="13" font-weight="bold">Servicios</text>
+<text x="612" y="151" fill="#22252c" font-family="Georgia, serif" font-size="18">Luz, orden y reparto</text>
+<text x="612" y="173" fill="#373a45" font-family="Arial, sans-serif" font-size="14">Sostienen el transcurso de la</text>
+<text x="612" y="190" fill="#373a45" font-family="Arial, sans-serif" font-size="14">reunión</text>
+</svg>

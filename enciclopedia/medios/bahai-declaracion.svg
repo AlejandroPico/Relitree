@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="270" viewBox="0 0 900 270" role="img" aria-labelledby="tit desc">
+<title id="tit">De Teherán a Ridván</title><desc id="desc">Tres hitos conectan la represión de los babíes en Irán con la declaración que los bahá’ís sitúan en Bagdad. [1,2,4,11]</desc>
+<rect width="900" height="270" fill="#f8f6ef"/><rect x="16" y="16" width="868" height="238" fill="none" stroke="#cbc5b6"/>
+<path d="M37 84H863" stroke="#2a5c60" stroke-width="2"/><text x="39" y="62" fill="#22252c" font-family="Georgia, serif" font-size="29">De Teherán a Ridván</text>
+<path d="M40 105v118" stroke="#2a5c60" stroke-width="3"/>
+<text x="52" y="122" fill="#2a5c60" font-family="Arial, sans-serif" font-size="13" font-weight="bold">1852</text>
+<text x="52" y="151" fill="#22252c" font-family="Georgia, serif" font-size="18">Teherán</text>
+<text x="52" y="173" fill="#373a45" font-family="Arial, sans-serif" font-size="14">Reclusión de Bahá’u’lláh en el</text>
+<text x="52" y="190" fill="#373a45" font-family="Arial, sans-serif" font-size="14">Síyáh-Chál</text>
+<path d="M320 105v118" stroke="#2a5c60" stroke-width="3"/>
+<text x="332" y="122" fill="#2a5c60" font-family="Arial, sans-serif" font-size="13" font-weight="bold">1853</text>
+<text x="332" y="151" fill="#22252c" font-family="Georgia, serif" font-size="18">Bagdad</text>
+<text x="332" y="173" fill="#373a45" font-family="Arial, sans-serif" font-size="14">Inicio del exilio en territorio</text>
+<text x="332" y="190" fill="#373a45" font-family="Arial, sans-serif" font-size="14">otomano</text>
+<path d="M600 105v118" stroke="#2a5c60" stroke-width="3"/>
+<text x="612" y="122" fill="#2a5c60" font-family="Arial, sans-serif" font-size="13" font-weight="bold">1863</text>
+<text x="612" y="151" fill="#22252c" font-family="Georgia, serif" font-size="18">Ridván</text>
+<text x="612" y="173" fill="#373a45" font-family="Arial, sans-serif" font-size="14">Declaración antes de la partida a</text>
+<text x="612" y="190" fill="#373a45" font-family="Arial, sans-serif" font-size="14">Estambul</text>
+</svg>

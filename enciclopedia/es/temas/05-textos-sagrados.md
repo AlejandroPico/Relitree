@@ -1,8 +1,17 @@
 ---
 estado: borrador
 fase: E01
-palabras: 6175
+palabras: 6242
 fuentes:
+  - "https://www.bahai.org/library/authoritative-texts/bahaullah/kitab-i-aqdas"
+  - "https://www.bahai.org/library/authoritative-texts/bahaullah/kitab-i-iqan"
+  - "https://www.iranicaonline.org/articles/bahaism-index/bahaism-xii/"
+  - "https://www.bahai.org/beliefs/bahaullah-covenant"
+  - "https://www.bahai.org/documents/the-universal-house-of-justice/constitution-universal-house-justice"
+  - "https://academic.oup.com/edinburgh-scholarship-online/book/37745"
+  - "https://academic.oup.com/edinburgh-scholarship-online/book/37745/chapter-abstract/332113102"
+  - "https://abked.de/en/article/view/64"
+  - "https://www.cambridge.org/core/journals/new-perspectives-on-turkey/article/deyis-in-transmission-alevi-poetry-and-music-as-religious-tradition/14730842ED81123720424B283E51421D"
   - "https://www.iranicaonline.org/articles/hadith-ii/"
   - "https://www.routledge.com/The-Formative-Period-of-Twelver-Shiism-Hadith-as-Discourse-Between-Qum/Newman/p/book/9780700712779"
   - "https://www.iranicaonline.org/articles/ahsai-shaikh-ahmad/"
@@ -918,6 +927,12 @@ Los Cuatro Libros del [[duodecimano|chiismo duodecimano]] recogen tradiciones, i
 
 En [[babismo|Babismo]], el *Qayyūm al-asmāʾ* comenta la azora de José. El Bayán persa, el Bayán árabe y otras obras posteriores presentan formas propias de organizar la revelación y las normas. Una edición puede reunir materiales transmitidos por distintos testigos. [329, 330, 331]
 
+## Escritos bahá’ís y testimonios de transmisión aleví
+
+El *Kitáb-i-Aqdas* y el *Kitáb-i-Íqán* de Bahá’u’lláh emplean registros distintos de ley e interpretación. En la [[bahai|Fe bahá’í]] se distinguen los escritos de revelación, la interpretación autorizada y las decisiones institucionales. [332, 333, 334, 335, 336]
+
+En el [[alevismo|Alevismo]], se llama *Buyruk* a obras de normas, relatos y enseñanza que circulan en diversas recensiones. El repertorio oral y musical, las genealogías y las autorizaciones de los linajes ofrecen otros testimonios de transmisión. [337, 338, 339, 340]
+
 ## Fuentes
 
 - UNESCO. [Tradition of Vedic chanting](https://ich.unesco.org/en/RL/vedic-chanting-00062).
@@ -1272,3 +1287,13 @@ En [[babismo|Babismo]], el *Qayyūm al-asmāʾ* comenta la azora de José. El Ba
 329. Denis MacEoin. [The Sources for Early Bābī Doctrine and History. A Survey](https://books.google.com/books/about/The_Sources_for_Early_B%C4%81b%C4%AB_Doctrine_an.html?id=xqV9-zmMxsUC).
 330. Bahá’í Reference Library. [Selections from the Writings of the Báb](https://www.bahai.org/library/authoritative-texts/the-bab/selections-writings-bab/).
 331. Encyclopaedia Iranica. [Bayān](https://www.iranicaonline.org/articles/bayan-a-noun-common-to-arabic-and-persian-meaning-statement-explanation/).
+
+332. Bahá’u’lláh, Biblioteca de Referencia Bahá’í. [The Kitáb-i-Aqdas](https://www.bahai.org/library/authoritative-texts/bahaullah/kitab-i-aqdas).
+333. Bahá’u’lláh, Biblioteca de Referencia Bahá’í. [The Kitáb-i-Íqán](https://www.bahai.org/library/authoritative-texts/bahaullah/kitab-i-iqan).
+334. Encyclopaedia Iranica. [Bahaism xii. Bahai Literature](https://www.iranicaonline.org/articles/bahaism-index/bahaism-xii/).
+335. Comunidad Internacional Bahá’í. [Bahá’u’lláh and His Covenant](https://www.bahai.org/beliefs/bahaullah-covenant).
+336. Casa Universal de Justicia. [The Constitution of the Universal House of Justice](https://www.bahai.org/documents/the-universal-house-of-justice/constitution-universal-house-justice).
+337. Ayfer Karakaya-Stump. [The Kizilbash-Alevis in Ottoman Anatolia. Sufism, Politics and Community](https://academic.oup.com/edinburgh-scholarship-online/book/37745).
+338. Ayfer Karakaya-Stump. [The Forgotten Forefathers. Wafaʾi Dervishes in Medieval Anatolia](https://academic.oup.com/edinburgh-scholarship-online/book/37745/chapter-abstract/332113102).
+339. Alevilik-Bektaşilik Araştırmaları Dergisi. [Die Buyruk-Schriften. Problemfeld und religiöses Selbstverständnis](https://abked.de/en/article/view/64).
+340. New Perspectives on Turkey. [Deyiş in Transmission. Alevi Poetry and Music as Religious Tradition](https://www.cambridge.org/core/journals/new-perspectives-on-turkey/article/deyis-in-transmission-alevi-poetry-and-music-as-religious-tradition/14730842ED81123720424B283E51421D).

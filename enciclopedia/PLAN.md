@@ -629,14 +629,16 @@ Las primeras entregas cubren los movimientos judíos modernos. Los Saduceos se s
 
 **Entrega 33.2.** Chiismo duodecimano, Shaijismo y Babismo. Relitree 1.8.49. Actualizados los seis temas de E01.
 
+**Entrega 33.3.** Fe bahá’í y Alevismo. Relitree 1.8.50. Actualizados los seis temas de E01.
+
 - [x] [Bohras (mustalíes)](es/religiones/bohras.md). 10.042 palabras de cuerpo y diez figuras documentadas.
 - [x] [Nizaríes](es/religiones/nizaries.md). 10.041 palabras de cuerpo y diez figuras documentadas.
 - [x] [Alauismo](es/religiones/alauies.md). 10.038 palabras de cuerpo y diez figuras documentadas.
 - [x] [Chiismo duodecimano](es/religiones/duodecimano.md). 10.141 palabras de cuerpo y diez figuras documentadas.
 - [x] [Shaijismo](es/religiones/shaykhismo.md). 10.119 palabras de cuerpo y diez figuras documentadas.
 - [x] [Babismo](es/religiones/babismo.md). 10.056 palabras de cuerpo y diez figuras documentadas.
-- Fe bahá'í (`bahai`)
-- Alevismo (`alevismo`)
+- [x] [Fe bahá'í](es/religiones/bahai.md). 10.143 palabras de cuerpo y diez figuras documentadas.
+- [x] [Alevismo](es/religiones/alevismo.md). 10.219 palabras de cuerpo y diez figuras documentadas.
 - Politeísmo árabe preislámico (`arabia-pre`)
 - Hanifismo (`hanif`)
 - Religión nabatea (`nabatea`)

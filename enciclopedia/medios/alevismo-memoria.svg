@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="270" viewBox="0 0 900 270" role="img" aria-labelledby="tit desc">
+<title id="tit">Tres contextos de violencia y memoria</title><desc id="desc">Los episodios tienen actores, cronologías y consecuencias locales propias. [2,3,19,20]</desc>
+<rect width="900" height="270" fill="#f8f6ef"/><rect x="16" y="16" width="868" height="238" fill="none" stroke="#cbc5b6"/>
+<path d="M37 84H863" stroke="#88463e" stroke-width="2"/><text x="39" y="62" fill="#22252c" font-family="Georgia, serif" font-size="29">Tres contextos de violencia y memoria</text>
+<path d="M40 105v118" stroke="#88463e" stroke-width="3"/>
+<text x="52" y="122" fill="#88463e" font-family="Arial, sans-serif" font-size="13" font-weight="bold">1937–1938</text>
+<text x="52" y="151" fill="#22252c" font-family="Georgia, serif" font-size="18">Dersim</text>
+<text x="52" y="173" fill="#373a45" font-family="Arial, sans-serif" font-size="14">Campañas militares y deportaciones</text>
+<path d="M320 105v118" stroke="#88463e" stroke-width="3"/>
+<text x="332" y="122" fill="#88463e" font-family="Arial, sans-serif" font-size="13" font-weight="bold">1978 y 1980</text>
+<text x="332" y="151" fill="#22252c" font-family="Georgia, serif" font-size="18">Maraş y Çorum</text>
+<text x="332" y="173" fill="#373a45" font-family="Arial, sans-serif" font-size="14">Violencia en un contexto de</text>
+<text x="332" y="190" fill="#373a45" font-family="Arial, sans-serif" font-size="14">polarización política</text>
+<path d="M600 105v118" stroke="#88463e" stroke-width="3"/>
+<text x="612" y="122" fill="#88463e" font-family="Arial, sans-serif" font-size="13" font-weight="bold">1993</text>
+<text x="612" y="151" fill="#22252c" font-family="Georgia, serif" font-size="18">Sivas</text>
+<text x="612" y="173" fill="#373a45" font-family="Arial, sans-serif" font-size="14">Ataque al hotel Madımak durante el</text>
+<text x="612" y="190" fill="#373a45" font-family="Arial, sans-serif" font-size="14">festival</text>
+</svg>

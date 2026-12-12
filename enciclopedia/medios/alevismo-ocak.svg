@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="270" viewBox="0 0 900 270" role="img" aria-labelledby="tit desc">
+<title id="tit">Relaciones de un ocak</title><desc id="desc">Los linajes de guía enlazaban familias de distintas localidades mediante visitas. [1,2,6,9]</desc>
+<rect width="900" height="270" fill="#f8f6ef"/><rect x="16" y="16" width="868" height="238" fill="none" stroke="#cbc5b6"/>
+<path d="M37 84H863" stroke="#88463e" stroke-width="2"/><text x="39" y="62" fill="#22252c" font-family="Georgia, serif" font-size="29">Relaciones de un ocak</text>
+<path d="M40 105v118" stroke="#88463e" stroke-width="3"/>
+<text x="52" y="122" fill="#88463e" font-family="Arial, sans-serif" font-size="13" font-weight="bold">Ocak</text>
+<text x="52" y="151" fill="#22252c" font-family="Georgia, serif" font-size="18">Linaje ritual</text>
+<text x="52" y="173" fill="#373a45" font-family="Arial, sans-serif" font-size="14">Transmite autoridad y vínculos</text>
+<text x="52" y="190" fill="#373a45" font-family="Arial, sans-serif" font-size="14">genealógicos</text>
+<path d="M320 105v118" stroke="#88463e" stroke-width="3"/>
+<text x="332" y="122" fill="#88463e" font-family="Arial, sans-serif" font-size="13" font-weight="bold">Guía</text>
+<text x="332" y="151" fill="#22252c" font-family="Georgia, serif" font-size="18">Dede o pir</text>
+<text x="332" y="173" fill="#373a45" font-family="Arial, sans-serif" font-size="14">Oficia, enseña y media en la</text>
+<text x="332" y="190" fill="#373a45" font-family="Arial, sans-serif" font-size="14">comunidad</text>
+<path d="M600 105v118" stroke="#88463e" stroke-width="3"/>
+<text x="612" y="122" fill="#88463e" font-family="Arial, sans-serif" font-size="13" font-weight="bold">Discípulos</text>
+<text x="612" y="151" fill="#22252c" font-family="Georgia, serif" font-size="18">Talip</text>
+<text x="612" y="173" fill="#373a45" font-family="Arial, sans-serif" font-size="14">Las familias mantienen compromisos</text>
+<text x="612" y="190" fill="#373a45" font-family="Arial, sans-serif" font-size="14">con la Vía</text>
+</svg>

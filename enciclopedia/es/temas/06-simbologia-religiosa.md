@@ -1,8 +1,15 @@
 ---
 estado: borrador
 fase: E01
-palabras: 5670
+palabras: 5746
 fuentes:
+  - "https://reference.bahai.org/en/t/se/DG/dg-209.html"
+  - "https://www.iranicaonline.org/articles/bahaism-index/bahaism-ix/"
+  - "https://news.bahai.org/story/1051/sacred-symbol-placed-apex-chile-temple"
+  - "https://academic.oup.com/edinburgh-scholarship-online/book/37745"
+  - "https://islamansiklopedisi.org.tr/kizilbas"
+  - "https://www.aleviansiklopedisi.com/en/madde-x/cem-cevat-9640/"
+  - "https://academic.oup.com/edinburgh-scholarship-online/book/37745/chapter-abstract/332113834"
   - "https://www.iranicaonline.org/articles/atabat/"
   - "https://www.iranicaonline.org/articles/asura/"
   - "https://www.iranicaonline.org/articles/tazia/"
@@ -848,6 +855,12 @@ En las visitas y conmemoraciones [[duodecimano|duodecimanas]], el significado de
 
 En el [[babismo|Babismo]], las composiciones caligráficas que recurren a una forma geométrica y el término *haykal* aportan datos sobre el escrito como objeto, su recepción y su procedencia. [297, 298, 299]
 
+## Estrella bahá’í, emblemas alevíes y soportes
+
+La estrella de nueve puntas identifica públicamente a la [[bahai|Fe bahá’í]]. La caligrafía del Gran Nombre aparece en contextos devocionales, como el interior de la casa de adoración de Santiago de Chile. [300, 301, 302]
+
+En el [[alevismo|Alevismo]], Zülfikâr remite a Alí y se comparte con otros repertorios islámicos. El *çerağ* se relaciona con el servicio de la luz en el *cem*. La cobertura roja documentada en el ámbito *kızılbaş* se sitúa en la historia de las redes safávidas. [303, 304, 305, 306]
+
 ## Fuentes
 
 - The Metropolitan Museum of Art. [The Art of South and Southeast Asia: A Resource for Educators](https://resources.metmuseum.org/resources/metpublications/pdf/The_Art_of_South_and_Southeast_Asia_A_Resource_for_Educators.pdf). Apartados de iconografía budista.
@@ -1169,3 +1182,11 @@ En el [[babismo|Babismo]], las composiciones caligráficas que recurren a una fo
 297. Denis MacEoin. [The Sources for Early Bābī Doctrine and History. A Survey](https://books.google.com/books/about/The_Sources_for_Early_B%C4%81b%C4%AB_Doctrine_an.html?id=xqV9-zmMxsUC).
 298. Bahá’í Reference Library. [Selections from the Writings of the Báb](https://www.bahai.org/library/authoritative-texts/the-bab/selections-writings-bab/).
 299. Denis MacEoin. [Rituals in Babism and Baha’ism](https://books.google.com/books?id=4Bpd0xhUKewC).
+
+300. Shoghi Effendi, Biblioteca de Referencia Bahá’í. [Directives from the Guardian, The Greatest Name](https://reference.bahai.org/en/t/se/DG/dg-209.html).
+301. Encyclopaedia Iranica. [Bahaism ix. Bahai Temples](https://www.iranicaonline.org/articles/bahaism-index/bahaism-ix/).
+302. Servicio de Noticias Internacionales Bahá’ís. [Sacred Symbol Placed at Apex of Chile Temple](https://news.bahai.org/story/1051/sacred-symbol-placed-apex-chile-temple).
+303. Ayfer Karakaya-Stump. [The Kizilbash-Alevis in Ottoman Anatolia. Sufism, Politics and Community](https://academic.oup.com/edinburgh-scholarship-online/book/37745).
+304. TDV İslâm Ansiklopedisi. [Kızılbaş](https://islamansiklopedisi.org.tr/kizilbas).
+305. Alevi Ansiklopedisi. [Cem / Cevat](https://www.aleviansiklopedisi.com/en/madde-x/cem-cevat-9640/).
+306. Ayfer Karakaya-Stump. [Mysticism and Imperial Politics. The Safavids and the Making of the Kizilbash Milieu](https://academic.oup.com/edinburgh-scholarship-online/book/37745/chapter-abstract/332113834).

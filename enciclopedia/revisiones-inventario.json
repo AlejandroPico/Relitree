@@ -34,5 +34,11 @@
     "clave": "relacion:cisma:judaismo-reformista:judaismo-humanista:principal",
     "motivo": "Wine se formó y ejerció como rabino reformista. En 1963 creó con varias familias una congregación propia que desarrolló servicios y redes humanistas en los años siguientes.",
     "fuente": "https://www.chj-detroit.org/history"
+  },
+  {
+    "base": "4ae8d2eafc9909200ec645caeb01ca43a510d849",
+    "clave": "relacion:influencia:tengri:alevismo",
+    "motivo": "El enlace directo atribuía al Tengrismo una influencia sin una vía de transmisión demostrada. La ficha explica los antecedentes medievales y safávidas documentados y conserva como hipótesis comparativas las propuestas sobre motivos centroasiáticos.",
+    "fuente": "https://academic.oup.com/edinburgh-scholarship-online/book/37745"
   }
 ]

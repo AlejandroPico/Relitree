@@ -12,11 +12,7 @@
     }
   ],
   "influencias": [
-    "sufismo",
-    "tengri"
+    "sufismo"
   ],
-  "icono": null,
-  "fieles": 10000000,
-  "fieles_max": 20000000,
-  "fieles_fuente": "Wikipedia, Islam by country (0,5–1 % de los musulmanes)"
+  "icono": null
 }

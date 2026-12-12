@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="270" viewBox="0 0 900 270" role="img" aria-labelledby="tit desc">
+<title id="tit">Dos tiempos de ayuno y conmemoración</title><desc id="desc">Las fechas concretas se comprueban por calendario local y año. [8,11,18]</desc>
+<rect width="900" height="270" fill="#f8f6ef"/><rect x="16" y="16" width="868" height="238" fill="none" stroke="#cbc5b6"/>
+<path d="M37 84H863" stroke="#88463e" stroke-width="2"/><text x="39" y="62" fill="#22252c" font-family="Georgia, serif" font-size="29">Dos tiempos de ayuno y conmemoración</text>
+<path d="M40 105v118" stroke="#88463e" stroke-width="3"/>
+<text x="52" y="122" fill="#88463e" font-family="Arial, sans-serif" font-size="13" font-weight="bold">Muharrem</text>
+<text x="52" y="151" fill="#22252c" font-family="Georgia, serif" font-size="18">Memoria de Husáin</text>
+<text x="52" y="173" fill="#373a45" font-family="Arial, sans-serif" font-size="14">Comienzo del mes lunar, con duelo</text>
+<text x="52" y="190" fill="#373a45" font-family="Arial, sans-serif" font-size="14">y ayuno</text>
+<path d="M320 105v118" stroke="#88463e" stroke-width="3"/>
+<text x="332" y="122" fill="#88463e" font-family="Arial, sans-serif" font-size="13" font-weight="bold">Aşure</text>
+<text x="332" y="151" fill="#22252c" font-family="Georgia, serif" font-size="18">Comida compartida</text>
+<text x="332" y="173" fill="#373a45" font-family="Arial, sans-serif" font-size="14">Reparto al final del ciclo en</text>
+<text x="332" y="190" fill="#373a45" font-family="Arial, sans-serif" font-size="14">muchos grupos</text>
+<path d="M600 105v118" stroke="#88463e" stroke-width="3"/>
+<text x="612" y="122" fill="#88463e" font-family="Arial, sans-serif" font-size="13" font-weight="bold">Hızır</text>
+<text x="612" y="151" fill="#22252c" font-family="Georgia, serif" font-size="18">Ayunos de invierno</text>
+<text x="612" y="173" fill="#373a45" font-family="Arial, sans-serif" font-size="14">Duración y días según el entorno</text>
+</svg>

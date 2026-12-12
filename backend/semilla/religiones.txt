@@ -141,12 +141,12 @@ ismailismo|Ismailismo|opr|765||mon|2|chiismo:cisma||Tradición chií surgida de 
 duodecimano|Chiismo duodecimano|opr|874||mon|3|chiismo||Rama imamí que reconoce doce imanes, desde Alí hasta Muhammad ibn al-Hasán. Su tradición distingue dos periodos de ocultación del duodécimo imán.
 alauies|Alauismo|opr|870||sin|1|chiismo:cisma|gnosticismo|Tradición formada en medios chiíes medievales de Iraq y Siria, con presencia histórica en el litoral sirio, el sur de Turquía y Líbano.
 drusos|Fe drusa|opr|1017||mon|1|ismailismo:cisma|neoplatonismo|Tradición religiosa surgida en el Egipto fatimí y establecida en el Levante, centrada en la unidad divina y en las Epístolas de la Sabiduría.
-alevismo|Alevismo|opr|1250||sin|1|chiismo|sufismo,tengri|Tradición anatolia que une devoción a Alí, mística sufí y herencia turca.
+alevismo|Alevismo|opr|1250||sin|1|chiismo|sufismo|Tradiciones anatolias de devoción a Alí y los imanes, con reuniones cem y linajes rituales ocak. Sus comunidades se desarrollaron en Turquía y en la diáspora.
 sufismo|Sufismo|opr|800||mon|3|sunismo|neoplatonismo|Dimensión mística del islam, organizada en cofradías que buscan la experiencia directa de Dios.
 mevlevi|Orden mevleví|opr|1273||mon|1|sufismo||Cofradía de los derviches giradores, fundada por los seguidores de Rumi.
 wahabismo|Wahabismo|opr|1744||mon|2|sunismo:reforma||Reforma puritana de Arabia que rechaza toda práctica considerada innovación.
 babismo|Babismo|opr|1844|1863|mon|1|duodecimano:cisma||Movimiento religioso iniciado en 1844 por el Báb en el Irán kayar. El Bayán y la sucesión del Báb son referencias para su historia y sus desarrollos posteriores.
-bahai|Fe bahá'í|opr|1863||mon|2|babismo||Religión de Bahá'u'lláh: unidad de Dios, de las religiones y de la humanidad.
+bahai|Fe bahá'í|opr|1863||mon|2|babismo||Religión fundada por Bahá’u’lláh en el entorno del Babismo. Enseña la revelación progresiva y la unidad de la humanidad, con instituciones electivas.
 irania|Religión irania antigua|opr|-1500|-500|pol|3|indo-irania||Politeísmo de medos y persas anterior a Zaratustra, con culto al fuego y a Mitra.
 zoroastrismo|Zoroastrismo|opr|-1000||dua|4|irania:reforma||Religión de Zaratustra: Ahura Mazda, la elección entre verdad y mentira, y el juicio final.
 zurvanismo|Zurvanismo|opr|-400|900|dua|1|zoroastrismo:cisma||Variante que situaba al Tiempo infinito como origen de los dos espíritus gemelos.

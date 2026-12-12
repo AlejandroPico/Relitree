@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="270" viewBox="0 0 900 270" role="img" aria-labelledby="tit desc">
+<title id="tit">Los nombres y formas en los emblemas</title><desc id="desc">El soporte permite distinguir el identificador público, la invocación caligráfica y la ornamentación personal. [10,15,19]</desc>
+<rect width="900" height="270" fill="#f8f6ef"/><rect x="16" y="16" width="868" height="238" fill="none" stroke="#cbc5b6"/>
+<path d="M37 84H863" stroke="#2a5c60" stroke-width="2"/><text x="39" y="62" fill="#22252c" font-family="Georgia, serif" font-size="29">Los nombres y formas en los emblemas</text>
+<path d="M40 105v118" stroke="#2a5c60" stroke-width="3"/>
+<text x="52" y="122" fill="#2a5c60" font-family="Arial, sans-serif" font-size="13" font-weight="bold">Estrella</text>
+<text x="52" y="151" fill="#22252c" font-family="Georgia, serif" font-size="18">Nueve puntas</text>
+<text x="52" y="173" fill="#373a45" font-family="Arial, sans-serif" font-size="14">Motivo de identificación de uso</text>
+<text x="52" y="190" fill="#373a45" font-family="Arial, sans-serif" font-size="14">público</text>
+<path d="M320 105v118" stroke="#2a5c60" stroke-width="3"/>
+<text x="332" y="122" fill="#2a5c60" font-family="Arial, sans-serif" font-size="13" font-weight="bold">Caligrafía</text>
+<text x="332" y="151" fill="#22252c" font-family="Georgia, serif" font-size="18">Gran Nombre</text>
+<text x="332" y="173" fill="#373a45" font-family="Arial, sans-serif" font-size="14">Invocación empleada en espacios</text>
+<text x="332" y="190" fill="#373a45" font-family="Arial, sans-serif" font-size="14">devocionales</text>
+<path d="M600 105v118" stroke="#2a5c60" stroke-width="3"/>
+<text x="612" y="122" fill="#2a5c60" font-family="Arial, sans-serif" font-size="13" font-weight="bold">Anillo</text>
+<text x="612" y="151" fill="#22252c" font-family="Georgia, serif" font-size="18">Símbolo del anillo</text>
+<text x="612" y="173" fill="#373a45" font-family="Arial, sans-serif" font-size="14">Diseño relacionado con el</text>
+<text x="612" y="190" fill="#373a45" font-family="Arial, sans-serif" font-size="14">vocabulario del Nombre</text>
+</svg>

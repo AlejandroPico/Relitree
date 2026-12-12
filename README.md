@@ -1,5 +1,9 @@
 # Relitree
 
+**Versión 1.8.50**
+
+La entrega 33.3 completa Fe bahá’í y Alevismo con más de 10.000 palabras de cuerpo y diez figuras por ficha. Amplía los seis temas comparativos de E01 y documenta las referencias del atlas sobre afiliación y relaciones históricas.
+
 **Versión 1.8.49**
 
 La entrega 33.2 completa Chiismo duodecimano, Shaijismo y Babismo con más de 10.000 palabras de cuerpo y diez figuras por ficha. Se actualizan los seis temas comparativos de E01.

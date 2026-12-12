@@ -1,8 +1,13 @@
 ---
 estado: borrador
 fase: E01
-palabras: 5594
+palabras: 5667
 fuentes:
+  - "https://www.bahai.org/library/authoritative-texts/bahaullah/kitab-i-aqdas"
+  - "https://www.bahai.org/es/beliefs/life-spirit/devotion"
+  - "https://ich.unesco.org/en/RL/semah-alevi-bektasi-ritual-00384"
+  - "https://www.aleviansiklopedisi.com/en/madde-x/cem-cevat-9640/"
+  - "https://www.pirsultanusa.org/alevi-calender/"
   - "https://www.iranicaonline.org/articles/asura/"
   - "https://www.iranicaonline.org/articles/tazia/"
   - "https://ich.unesco.org/es/RL/la-oferta-de-servicios-y-hospitalidad-durante-la-peregrinacion-del-arbain-01474"
@@ -842,6 +847,12 @@ Ashura se conmemora el 10 de muḥarram y Arbaín se asocia al 20 de ṣafar en 
 
 El sistema badí, de origen [[babismo|babí]], organiza el año en diecinueve meses de diecinueve días y un periodo intercalar. La observancia institucional bahá’í posterior dispone de documentación propia. [286, 287, 288]
 
+## Ridván, muharrem y los ayunos de Hızır
+
+La [[bahai|Fe bahá’í]] celebra Ridván durante doce días en recuerdo de la declaración de Bagdad y da un lugar especial al primero, noveno y duodécimo. En el calendario badí, el ayuno de ‘Alá’ ocupa diecinueve días antes de Naw-Rúz. [288, 289, 290]
+
+Los ayunos de muharrem de muchas comunidades del [[alevismo|Alevismo]] recuerdan a Husáin y a los imanes. La duración y la fecha civil de los ayunos de Hızır se verifican en programas y fuentes locales. [291, 292, 293]
+
 ## Fuentes
 
 - U.S. Naval Observatory. [Introduction to Calendars](https://aa.usno.navy.mil/faq/calendars).
@@ -1151,3 +1162,9 @@ El sistema badí, de origen [[babismo|babí]], organiza el año en diecinueve me
 286. Encyclopaedia Iranica. [Bayān](https://www.iranicaonline.org/articles/bayan-a-noun-common-to-arabic-and-persian-meaning-statement-explanation/).
 287. Encyclopaedia Iranica. [Badiʿ](https://www.iranicaonline.org/articles/badi-designation-of-the-calendar-system-of-babism-and-bahaism-q/).
 288. Comunidad Internacional Bahá’í. [El calendario bahá’í](https://www.bahai.org/es/action/devotional-life/calendar).
+
+289. Bahá’u’lláh, Biblioteca de Referencia Bahá’í. [The Kitáb-i-Aqdas](https://www.bahai.org/library/authoritative-texts/bahaullah/kitab-i-aqdas).
+290. Comunidad Internacional Bahá’í. [La devoción](https://www.bahai.org/es/beliefs/life-spirit/devotion).
+291. UNESCO. [Semah, Alevi-Bektaşi Ritual](https://ich.unesco.org/en/RL/semah-alevi-bektasi-ritual-00384).
+292. Alevi Ansiklopedisi. [Cem / Cevat](https://www.aleviansiklopedisi.com/en/madde-x/cem-cevat-9640/).
+293. Pir Sultan Abdal Cultural Associates USA. [Alevi Calendar](https://www.pirsultanusa.org/alevi-calender/).
