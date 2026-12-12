@@ -4,6 +4,8 @@ El registro de entregas recoge el trabajo incorporado. Las fases pendientes deta
 
 ## Registro de entregas
 
+- [x] Relitree 1.8.55. Panel vertical, fichas pulsables y compresión del espacio configurable por agrupación y subcategoría.
+
 - [x] Relitree 1.8.54. Líneas de fecha junto a las épocas, con rejilla conmutable en Cronología horizontal, Linajes y Arcos.
 
 - [x] Relitree 1.8.53. Panel de filtros y capas reorganizado. Distribución alfabética sin eje cronológico, épocas subordinadas al eje y eliminación de franjas vacías al filtrar.

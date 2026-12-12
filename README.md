@@ -1,5 +1,9 @@
 # Relitree
 
+**Versión 1.8.55**
+
+El panel Filtros y capas vuelve a una columna y usa fichas de color o icono. Cada agrupación puede conservar el espacio de sus elementos ocultos o compactarlo con «Quitar espacio».
+
 **Versión 1.8.54**
 
 Las líneas de fecha y las épocas se ajustan juntas en Cronología. La rejilla es conmutable en las seis vistas con eje cronológico.

@@ -107,8 +107,9 @@ export class ComparacionAtlas {
   readonly aluvial = computed(() => {
     const bloques = new Map<string, Bloque>();
     const porReligion = new Map<string, string>();
+    const ocultos = this.estado.ocultos();
     const porAspectos = this.estado.agruparAspectos() ? this.estado.gruposPorTradicion() : null;
-    for (const r of this.visibles()) {
+    for (const r of this.estado.religionesEnTrazado()) {
       const aspecto = porAspectos?.get(r.id);
       const familia = aspecto?.id ?? this.familia.get(r.id)!;
       const epoca = epocaDe(r.inicio);
@@ -123,13 +124,13 @@ export class ComparacionAtlas {
           alto: 0, entrada: 0, salida: 0 };
         bloques.set(id, b);
       }
-      b.elementos.push(r);
+      if (!ocultos.has(r.id)) b.elementos.push(r);
     }
     const ids = new Set(porReligion.keys());
     const relaciones = enlacesVisibles(this.d.relaciones, ids, this.estado.capaInfluencias());
-    const haces = agruparEnlaces(relaciones, id => porReligion.get(id)!);
+    const hacesReservados = agruparEnlaces(relaciones, id => porReligion.get(id)!);
     const anchoDe = (cantidad: number) => cantidad * .7;
-    for (const haz of haces) {
+    for (const haz of hacesReservados) {
       bloques.get(haz.a)!.salida += anchoDe(haz.relaciones.length);
       bloques.get(haz.b)!.entrada += anchoDe(haz.relaciones.length);
     }
@@ -147,20 +148,23 @@ export class ComparacionAtlas {
       }
       alto = Math.max(alto, y + 24);
     }
-    const bandas = haces.sort((a, b) => bloques.get(a.b)!.y - bloques.get(b.b)!.y ||
-      bloques.get(a.a)!.y - bloques.get(b.a)!.y).map(haz => {
+    const bandas = hacesReservados.sort((a, b) => bloques.get(a.b)!.y - bloques.get(b.b)!.y ||
+      bloques.get(a.a)!.y - bloques.get(b.a)!.y).flatMap(haz => {
       const a = bloques.get(haz.a)!, b = bloques.get(haz.b)!;
-      const grosor = anchoDe(haz.relaciones.length);
+      const reservado = anchoDe(haz.relaciones.length);
+      const y0 = a.salida + reservado / 2, y1 = b.entrada + reservado / 2;
+      a.salida += reservado;
+      b.entrada += reservado;
+      const visibles = haz.relaciones.filter(rel => !ocultos.has(rel.origen) && !ocultos.has(rel.destino));
+      if (!visibles.length) return [];
+      const grosor = anchoDe(visibles.length);
       const adelante = b.epoca > a.epoca;
       const x0 = a.x + 12, x1 = b.x + (adelante ? 0 : 12);
-      const y0 = a.salida + grosor / 2, y1 = b.entrada + grosor / 2;
-      a.salida += grosor;
-      b.entrada += grosor;
       const c1 = x0 + (adelante ? (x1 - x0) * .45 : 60);
       const c2 = adelante ? x1 - (x1 - x0) * .45 : x1 + 66;
       const bucle = a === b ? 13 + grosor / 2 : 0;
       const camino = `M${x0},${y0} C${c1},${y0 - bucle} ${c2},${y1 + bucle} ${x1},${y1}`;
-      return { ...haz, camino, grosor, color: a.color, nombre: a.nombre + ' → ' + b.nombre };
+      return [{ ...haz, relaciones: visibles, camino, grosor, color: a.color, nombre: a.nombre + ' → ' + b.nombre }];
     });
     const todos = [...bloques.values()];
     if (!porAspectos && this.estado.capaColor()) {

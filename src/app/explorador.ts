@@ -77,9 +77,19 @@ export class Explorador {
   readonly tiposRelacion = [...new Set(this.d.relaciones.map(r => r.clase))];
   readonly visibles = computed(() => this.d.religiones.filter(r => !this.estado.ocultos().has(r.id)));
   readonly idVisibles = computed(() => new Set(this.visibles().map(r => r.id)));
+  readonly hayContenido = computed(() => this.visibles().length > 0 ||
+    (['cronologia', 'linajes', 'mapa', 'corte', 'arcos', 'matriz', 'paralelas'].includes(this.vista()) &&
+      this.estado.religionesEnTrazado().length > 0));
   readonly alfabeticas = computed(() => [...this.visibles()].sort((a, b) =>
     a.nombre.localeCompare(b.nombre, this.i18n.idioma) || a.id.localeCompare(b.id)));
-  readonly regionesVisibles = computed(() => this.d.regiones.filter(r => !this.estado.regionesOff().has(r.id)));
+  readonly opcionesLinajes = computed(() => {
+    const orden = new Intl.Collator(this.i18n.idioma);
+    return [...this.estado.religionesEnTrazado()].sort((a, b) => orden.compare(a.nombre, b.nombre) || a.id.localeCompare(b.id));
+  });
+  readonly regionesEnTrazado = computed(() => {
+    const regiones = new Set(this.estado.religionesEnTrazado().map(r => r.region));
+    return this.d.regiones.filter(r => regiones.has(r.id));
+  });
   readonly relaciones = computed(() => {
     const ids = this.idVisibles(), influencias = this.estado.capaInfluencias();
     return enlacesVisibles(this.d.relaciones, ids, influencias);
@@ -130,7 +140,7 @@ export class Explorador {
     !this.estado.capaTerritorios() && this.agrupacionMatriz() === 'territorios' ? 'familias' : this.agrupacionMatriz());
   readonly zonaCronologia = computed(() => this.grupos().some(g => g.id === this.zona()) ? this.zona() : '');
   readonly zonaArcosVisible = computed(() => this.estado.capaTerritorios() &&
-    this.regionesVisibles().some(r => r.id === this.zonaArcos()) ? this.zonaArcos() : '');
+    this.regionesEnTrazado().some(r => r.id === this.zonaArcos()) ? this.zonaArcos() : '');
 
   private idGrupo(r: Religion, por: Agrupacion = this.agrupacionEfectiva()) {
     if (por === 'aspectos') return this.estado.gruposPorTradicion().get(r.id)!.id;
@@ -147,7 +157,7 @@ export class Explorador {
   abreviar(nombre: string, max = 23) { return nombre.length <= max ? nombre : nombre.slice(0, max - 1) + '…'; }
 
   // Cronograma general con la misma escala temporal de las vistas originales.
-  readonly grupos = computed(() => this.agrupar(this.visibles()));
+  readonly grupos = computed(() => this.agrupar(this.estado.religionesEnTrazado()));
   readonly gruposCronologia = computed(() => this.grupos().filter(g => !this.zonaCronologia() || g.id === this.zonaCronologia()));
   readonly gruposSinFechas = computed(() => {
     const grupos: Grupo[] = this.vista() === 'linajes' ? this.linajes().conjuntos : this.gruposCronologia();
@@ -263,10 +273,11 @@ export class Explorador {
     this.comparadas.update(lista => lista.map((r, j) => i === j ? id : r));
   }
   readonly linajes = computed(() => {
-    const seleccion = [...new Set(this.comparadas().filter(id => id === '*' || this.idVisibles().has(id)))];
-    const conjuntos = seleccion.map(id => id === '*' ? { id, nombre: this.i18n.t('todo'), elementos: this.visibles() } : {
+    const plano = this.estado.religionesEnTrazado(), idsPlano = new Set(plano.map(r => r.id));
+    const seleccion = [...new Set(this.comparadas().filter(id => id === '*' || idsPlano.has(id)))];
+    const conjuntos = seleccion.map(id => id === '*' ? { id, nombre: this.i18n.t('todo'), elementos: plano } : {
       id, nombre: this.d.porId.get(id)!.nombre,
-      elementos: this.cadenas.get(id)!.filter(r => this.idVisibles().has(r.id)),
+      elementos: this.cadenas.get(id)!.filter(r => idsPlano.has(r.id)),
     });
     const [primero, ...resto] = conjuntos.filter(g => g.id !== '*');
     const comun = resto.length ? [...primero.elementos].reverse().find(r => resto.every(g => g.elementos.some(e => e.id === r.id))) : undefined;
@@ -303,14 +314,17 @@ export class Explorador {
     const a = this.anio(), b = this.periodo() && this.vista() === 'corte' ? this.hasta() : a;
     return [Math.min(a, b), Math.max(a, b)] as const;
   });
-  readonly coincidencias = computed(() => {
+  private readonly coincidenciasEnTrazado = computed(() => {
     const [inicio, fin] = this.fechasCorte();
-    return this.visibles().filter(r => r.inicio <= fin && (r.fin ?? this.hoy) >= inicio);
+    return this.estado.religionesEnTrazado().filter(r => r.inicio <= fin && (r.fin ?? this.hoy) >= inicio);
   });
-  readonly corte = computed(() => this.agrupar(this.coincidencias()));
+  readonly coincidencias = computed(() => this.coincidenciasEnTrazado().filter(r => this.idVisibles().has(r.id)));
+  readonly corte = computed(() => this.agrupar(this.coincidenciasEnTrazado()).map(g => ({
+    ...g, elementos: g.elementos.filter(r => this.idVisibles().has(r.id)),
+  })));
   readonly mapa = computed(() => {
     const grupos = new Map(this.agrupar(this.coincidencias(), 'territorios').map(g => [g.id, g.elementos]));
-    return this.regionesVisibles().map(r => {
+    return this.regionesEnTrazado().map(r => {
       const [lon, lat, dx, dy] = MARCADORES[r.id];
       const elementos = grupos.get(r.id) ?? [];
       return { r, x: (lon + 180) * 2, y: (83 - lat) * 2, dx, dy, elementos,
@@ -324,8 +338,9 @@ export class Explorador {
   }
   readonly arcos = computed(() => {
     const region = this.zonaArcosVisible(), cronologico = this.estado.capaEjeTiempo();
-    const nodos = (cronologico ? [...this.visibles()].sort(POR_FECHA) : this.alfabeticas())
-      .filter(r => !region || r.region === region);
+    const orden = new Intl.Collator(this.i18n.idioma);
+    const nodos = this.estado.religionesEnTrazado().filter(r => !region || r.region === region)
+      .sort(cronologico ? POR_FECHA : (a, b) => orden.compare(a.nombre, b.nombre) || a.id.localeCompare(b.id));
     if (!nodos.length) return null;
     const ids = new Set(nodos.map(r => r.id));
     const fin = cronologico ? nodos.at(-1)!.inicio : this.hoy;
@@ -354,7 +369,8 @@ export class Explorador {
       ocupados[fila] = px;
       return { r, x: px, y: 246 + fila * 15 };
     });
-    return { enlaces, puntos, inicio, fin, x, ancho, alto: 265 + ocupados.length * 15 };
+    return { enlaces, puntos: puntos.filter(p => this.idVisibles().has(p.r.id)),
+      inicio, fin, x, ancho, alto: 265 + ocupados.length * 15 };
   });
 
   readonly seleccionArcos = computed(() => {
@@ -391,9 +407,9 @@ export class Explorador {
 
   readonly matriz = computed(() => {
     const por = this.agrupacionMatrizEfectiva();
-    const visibles = this.visibles();
-    const elementos = this.agrupar(por === 'tradiciones' ? visibles.filter(r => r.region === this.origenMatriz()) : visibles, por);
-    const destinos = por === 'tradiciones' ? this.agrupar(visibles.filter(r => r.region === this.destinoMatriz()), por) : elementos;
+    const plano = this.estado.religionesEnTrazado();
+    const elementos = this.agrupar(por === 'tradiciones' ? plano.filter(r => r.region === this.origenMatriz()) : plano, por);
+    const destinos = por === 'tradiciones' ? this.agrupar(plano.filter(r => r.region === this.destinoMatriz()), por) : elementos;
     const filas = new Set(elementos.map(g => g.id)), columnas = new Set(destinos.map(g => g.id));
     const celdas = new Map<string, Relacion[]>();
     for (const rel of this.enlacesFiltrados()) {
@@ -421,10 +437,9 @@ export class Explorador {
     const visibles = this.visibles();
     const porAspectos = this.estado.agruparAspectos();
     const territorios = this.estado.capaTerritorios();
-    const categorias = porAspectos ? this.agrupar(visibles, 'aspectos') : territorios
-      ? [...new Set(this.territoriosParalelos().filter(Boolean))]
-        .filter(id => !this.estado.regionesOff().has(id))
-        .map(id => this.d.region.get(id)!)
+    const categorias = porAspectos ? this.agrupar(this.estado.religionesEnTrazado(), 'aspectos') : territorios
+      ? [...new Set(this.territoriosParalelos())]
+        .flatMap(id => this.regionesEnTrazado().filter(r => r.id === id))
       : [{ id: '*', nombre: this.i18n.t('todo'), color: 'var(--acento)' }];
     const grupos = categorias.map(r => ({
       r, tramos: this.intervalos.slice(0, -1).map((a, i) => {
@@ -434,8 +449,7 @@ export class Explorador {
         return { a, b, elementos, segmentos: porAspectos ? [] : this.estado.segmentosAspectos(elementos) };
       }),
     }));
-    const presentes = porAspectos ? grupos.filter(g => g.tramos.some(t => t.elementos.length)) : grupos;
-    return { grupos: presentes, max: Math.max(1, ...presentes.flatMap(g => g.tramos.map(t => t.elementos.length))) };
+    return { grupos, max: Math.max(1, ...grupos.flatMap(g => g.tramos.map(t => t.elementos.length))) };
   });
   readonly intervaloActivo = computed(() => {
     const x = this.intervaloElegido();

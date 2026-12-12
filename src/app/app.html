@@ -97,6 +97,14 @@
     </div>
   }
 
+  <ng-template #quitarEspacio let-capa let-grupo="grupo">
+    <label class="quitar-espacio">
+      <input type="checkbox" [checked]="estado.quitarEspacio(capa, grupo)"
+        (change)="estado.ajustarEspacio(capa, $any($event.target).checked, grupo)"/>
+      {{ i18n.t('quitarEspacio') }}
+    </label>
+  </ng-template>
+
   @switch (panel()) {
     @case ('buscar') {
       <div class="flotante buscador">
@@ -133,40 +141,44 @@
           <legend>{{ i18n.t('capasAgrupacion') }}</legend>
           <label><input type="checkbox" [checked]="estado.capaTerritorios()"
             (change)="estado.capaTerritorios.set($any($event.target).checked)"/>{{ i18n.t('separarTerritorios') }}</label>
-          <details class="controles-aspectos">
-            <summary>{{ i18n.t('territorios') }}</summary>
-            <div class="acciones-aspectos">
-              <button type="button" (click)="todos('regionesOff', idsRegiones(), true)">{{ i18n.t('todo') }}</button>
-              <button type="button" (click)="todos('regionesOff', idsRegiones(), false)">{{ i18n.t('nada') }}</button>
-            </div>
-            <div class="fichas filtros-opciones" role="group" [attr.aria-label]="i18n.t('territorios')">
-              @for (r of datos.regiones; track r.id) {
-                <label [class.off]="estado.regionesOff().has(r.id)">
-                  <input type="checkbox" [checked]="!estado.regionesOff().has(r.id)"
-                    (change)="estado.alternar(estado.regionesOff, r.id)"/>
-                  <i [style.background]="r.color"></i>{{ r.nombre }}
-                </label>
-              }
-            </div>
-          </details>
+          @if (estado.capaTerritorios()) {
+            <details class="controles-aspectos">
+              <summary>{{ i18n.t('territorios') }}</summary>
+              <div class="acciones-aspectos">
+                <button type="button" (click)="todos('regionesOff', idsRegiones(), true)">{{ i18n.t('todo') }}</button>
+                <button type="button" (click)="todos('regionesOff', idsRegiones(), false)">{{ i18n.t('nada') }}</button>
+                <ng-container [ngTemplateOutlet]="quitarEspacio" [ngTemplateOutletContext]="{$implicit: 'territorios'}"/>
+              </div>
+              <div class="fichas" role="group" [attr.aria-label]="i18n.t('territorios')">
+                @for (r of datos.regiones; track r.id) {
+                  <button type="button" [class.off]="estado.regionesOff().has(r.id)"
+                    [attr.aria-pressed]="!estado.regionesOff().has(r.id)" (click)="estado.alternar(estado.regionesOff, r.id)">
+                    <i [style.background]="r.color" aria-hidden="true"></i>{{ r.nombre }}
+                  </button>
+                }
+              </div>
+            </details>
+          }
           <label><input type="checkbox" [checked]="estado.capaTipos()"
             (change)="estado.capaTipos.set($any($event.target).checked)"/>{{ i18n.t('separarTipos') }}</label>
-          <details class="controles-aspectos">
-            <summary>{{ i18n.t('tipos') }}</summary>
-            <div class="acciones-aspectos">
-              <button type="button" (click)="todos('tiposOff', idsTipos(), true)">{{ i18n.t('todo') }}</button>
-              <button type="button" (click)="todos('tiposOff', idsTipos(), false)">{{ i18n.t('nada') }}</button>
-            </div>
-            <div class="fichas filtros-opciones" role="group" [attr.aria-label]="i18n.t('tipos')">
-              @for (t of datos.tipos; track t[0]) {
-                <label [class.off]="estado.tiposOff().has(t[0])">
-                  <input type="checkbox" [checked]="!estado.tiposOff().has(t[0])"
-                    (change)="estado.alternar(estado.tiposOff, t[0])"/>
-                  <svg viewBox="-10 -10 20 20" aria-hidden="true"><path [attr.d]="glifos[t[0]].d" [class.relleno]="glifos[t[0]].relleno"/></svg>{{ t[1] }}
-                </label>
-              }
-            </div>
-          </details>
+          @if (estado.capaTipos()) {
+            <details class="controles-aspectos">
+              <summary>{{ i18n.t('tipos') }}</summary>
+              <div class="acciones-aspectos">
+                <button type="button" (click)="todos('tiposOff', idsTipos(), true)">{{ i18n.t('todo') }}</button>
+                <button type="button" (click)="todos('tiposOff', idsTipos(), false)">{{ i18n.t('nada') }}</button>
+                <ng-container [ngTemplateOutlet]="quitarEspacio" [ngTemplateOutletContext]="{$implicit: 'tipos'}"/>
+              </div>
+              <div class="fichas" role="group" [attr.aria-label]="i18n.t('tipos')">
+                @for (t of datos.tipos; track t[0]) {
+                  <button type="button" [class.off]="estado.tiposOff().has(t[0])"
+                    [attr.aria-pressed]="!estado.tiposOff().has(t[0])" (click)="estado.alternar(estado.tiposOff, t[0])">
+                    <svg viewBox="-10 -10 20 20" aria-hidden="true"><path [attr.d]="glifos[t[0]].d" [class.relleno]="glifos[t[0]].relleno"/></svg>{{ t[1] }}
+                  </button>
+                }
+              </div>
+            </details>
+          }
           <h5>{{ i18n.t('aspectos') }}</h5>
           @for (criterio of criteriosAspectos; track criterio) {
             <label><input type="checkbox" [checked]="estado.activo(criterio)"
@@ -177,16 +189,17 @@
                 <div class="acciones-aspectos">
                   <button type="button" (click)="estado.mostrarGruposAspecto(criterio, true)">{{ i18n.t('todo') }}</button>
                   <button type="button" (click)="estado.mostrarGruposAspecto(criterio, false)">{{ i18n.t('nada') }}</button>
+                  <ng-container [ngTemplateOutlet]="quitarEspacio" [ngTemplateOutletContext]="{$implicit: criterio}"/>
                 </div>
-                <div class="fichas filtros-opciones" role="group" [attr.aria-label]="i18n.t('aspectos_' + criterio)">
+                <div class="fichas" role="group" [attr.aria-label]="i18n.t('aspectos_' + criterio)">
                   @for (g of estado.gruposDe(criterio); track g.id) {
                     @let oculto = estado.grupoAspectoOculto(criterio, g.id);
                     <div class="opcion-aspecto">
-                      <label [class.off]="oculto">
-                        <input type="checkbox" [checked]="!oculto" [indeterminate]="!oculto && estado.hayRamasOcultas(criterio, g.id)"
-                          (change)="estado.alternarGrupoAspecto(criterio, g.id)"/>
-                        <i [style.background]="g.color"></i>{{ g.nombre }} <small>{{ g.total }}</small>
-                      </label>
+                      <button type="button" [class.off]="oculto"
+                        [attr.aria-pressed]="oculto ? false : estado.hayRamasOcultas(criterio, g.id) ? 'mixed' : true"
+                        (click)="estado.alternarGrupoAspecto(criterio, g.id)">
+                        <i [style.background]="g.color" aria-hidden="true"></i>{{ g.nombre }}
+                      </button>
                       @if (g.ramas.length > 1) {
                         <button type="button" class="flecha-aspecto"
                           [attr.aria-label]="i18n.t('aspectosSubcategoria') + ' · ' + g.nombre"
@@ -210,16 +223,16 @@
                             (click)="estado.mostrarRamasAspecto(criterio, g.id, true)">{{ i18n.t('todo') }}</button>
                           <button type="button" [disabled]="desactivada"
                             (click)="estado.mostrarRamasAspecto(criterio, g.id, false)">{{ i18n.t('nada') }}</button>
+                          <ng-container [ngTemplateOutlet]="quitarEspacio" [ngTemplateOutletContext]="{$implicit: criterio, grupo: g.id}"/>
                         </div>
                       </div>
-                      <div class="fichas filtros-opciones" role="group" [attr.aria-label]="i18n.t('aspectosSubcategoria') + ' · ' + g.nombre">
+                      <div class="fichas" role="group" [attr.aria-label]="i18n.t('aspectosSubcategoria') + ' · ' + g.nombre">
                         @for (rama of g.ramas; track rama.id) {
                           @let oculta = desactivada || estado.ramaAspectoOculta(criterio, g.id, rama.id);
-                          <label [class.off]="oculta">
-                            <input type="checkbox" [checked]="!oculta" [disabled]="desactivada"
-                              (change)="estado.alternarRamaAspecto(criterio, g.id, rama.id)"/>
-                            <i [style.background]="g.color"></i>{{ rama.nombre }} <small>{{ rama.total }}</small>
-                          </label>
+                          <button type="button" [class.off]="oculta" [disabled]="desactivada"
+                            [attr.aria-pressed]="!oculta" (click)="estado.alternarRamaAspecto(criterio, g.id, rama.id)">
+                            <i [style.background]="g.color" aria-hidden="true"></i>{{ rama.nombre }}
+                          </button>
                         }
                       </div>
                     </div>

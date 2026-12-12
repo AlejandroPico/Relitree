@@ -35,7 +35,7 @@
           <select [value]="vista() === 'arcos' ? zonaArcosVisible() : zonaCronologia()" (change)="cambiarZona($any($event.target).value)">
             <option value="">{{ i18n.t('todo') }}</option>
             @if (vista() === 'arcos') {
-              @for (r of regionesVisibles(); track r.id) { <option [value]="r.id" [selected]="r.id === zonaArcosVisible()">{{ r.nombre }}</option> }
+              @for (r of regionesEnTrazado(); track r.id) { <option [value]="r.id" [selected]="r.id === zonaArcosVisible()">{{ r.nombre }}</option> }
             } @else {
               @for (g of grupos(); track g.id) { <option [value]="g.id">{{ g.nombre }}</option> }
             }
@@ -76,8 +76,9 @@
             <select [value]="id" (change)="cambiarComparada(i, $any($event.target).value)">
               <option value="">{{ i18n.t('ninguno') }}</option>
               <option value="*" [selected]="id === '*'" [disabled]="id !== '*' && comparadas().includes('*')">{{ i18n.t('todo') }}</option>
-              @for (r of alfabeticas(); track r.id) {
-                <option [value]="r.id" [selected]="r.id === id" [disabled]="r.id !== id && comparadas().includes(r.id)">{{ r.nombre }}</option>
+              @for (r of opcionesLinajes(); track r.id) {
+                <option [value]="r.id" [selected]="r.id === id"
+                  [disabled]="r.id !== id && (!idVisibles().has(r.id) || comparadas().includes(r.id))">{{ r.nombre }}</option>
               }
             </select>
           </label>
@@ -141,7 +142,7 @@
 </ng-template>
 
 <main #superficie class="explorador" [class.explorador-lienzo]="esSuperficieInteractiva()" [attr.aria-label]="i18n.t(vista())">
-  @if (!visibles().length) {
+  @if (!hayContenido()) {
     <p class="vis-nota">{{ i18n.t('sinEntradas') }}</p>
   } @else {
 
@@ -174,7 +175,7 @@
                   @let x0 = xPantalla(fila.x0);
                   @let x1 = xPantalla(fila.x1);
                   @let y = fila.y + c.y;
-                  @if (x0 <= c.ancho + 5 && x1 >= -5 && y >= -12 && y <= c.alto + 16) {
+                  @if (idVisibles().has(fila.r.id) && x0 <= c.ancho + 5 && x1 >= -5 && y >= -12 && y <= c.alto + 16) {
                     <g class="vis-punto" role="button" tabindex="0" [attr.aria-label]="fila.r.nombre"
                        (click)="elegir(fila.r)" (keydown.enter)="elegir(fila.r)" (keydown.space)="$event.preventDefault(); elegir(fila.r)">
                       <title>{{ fila.r.nombre }} · {{ i18n.periodo(fila.r.inicio, fila.r.fin) }}</title>
@@ -201,6 +202,7 @@
                 <div class="vis-catalogo-nodos">
                   @for (r of g.elementos; track r.id) {
                     <button class="vis-entrada" type="button" [class.actual]="estado.seleccion() === r.id"
+                      [class.vis-reserva]="!idVisibles().has(r.id)"
                       [class.vis-catalogo-comun]="comun?.id === r.id" (click)="elegir(r)">
                       <span><i [style.background]="color(r)"></i>{{ r.nombre }}</span>
                       <small>{{ i18n.periodo(r.inicio, r.fin) }}</small>
