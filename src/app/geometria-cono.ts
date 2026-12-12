@@ -44,12 +44,13 @@ export function proyectarCono(camara: CamaraCono): (p: Vector3) => Proyeccion {
 }
 
 export function dibujarCono(plano: Trazado, relaciones: Relacion[], limites: LimitesTiempo,
-                            yCalendario: (anio: number) => number, ocultosParaPuentes: ReadonlySet<string> | null): EscenaCono {
+                            yCalendario: ((anio: number) => number) | null,
+                            ocultosParaPuentes: ReadonlySet<string> | null): EscenaCono {
   const { presente, pasado } = limites;
   const holgura = Math.max(1, pasado - presente);
   const superficie = (angulo: number, y: number, relieve = 0): Vector3 => {
     const avance = acotar((pasado - y) / holgura, 0, 1);
-    const radio = RADIO_BASE + (RADIO_SUPERIOR - RADIO_BASE) * avance + relieve;
+    const radio = (yCalendario ? RADIO_BASE + (RADIO_SUPERIOR - RADIO_BASE) * avance : RADIO_SUPERIOR) + relieve;
     return { x: radio * Math.sin(angulo), y: (avance - .5) * ALTURA, z: radio * Math.cos(angulo) };
   };
 
@@ -119,6 +120,7 @@ export function dibujarCono(plano: Trazado, relaciones: Relacion[], limites: Lim
     trazos.push({ id: b.id, clase, puntos, relacion });
   }
 
+  if (!yCalendario) return { sectores, subsectores, nodos, trazos, superficie };
   for (const { r, angulo } of nodos.values()) {
     const corte = Math.min(r.y, Math.max(r.yFin, r.fin === null ? presente : yCalendario(r.fin)));
     const centros = (huecos.get(r.id) ?? []).sort((a, b) => b - a);

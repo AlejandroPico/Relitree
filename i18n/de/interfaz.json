@@ -228,6 +228,9 @@
   "subdividirEpocas": "Zeitachse nach Epochen unterteilen",
   "capaLineasVida": "Lebenslinien",
   "separarTipos": "Nach Traditionstyp gruppieren",
-  "retirarTerritoriosOcultos": "Ausgeblendete Gebiete aus der Grafik entfernen",
-  "retirarCategoriasVacias": "Leere Kategorien von der Achse entfernen"
+  "capasTiempo": "Chronologie",
+  "capasAgrupacion": "Gruppierung",
+  "capasApariencia": "Darstellung",
+  "capasVisibilidad": "Sichtbarkeit",
+  "sinAgrupar": "Ohne Gruppierung"
 }

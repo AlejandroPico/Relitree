@@ -51,6 +51,8 @@ El idioma base es `es`. Para traducir: copiar `i18n/es/` a `i18n/<idioma>/` y `e
 - **Vista radial**: la misma geometría en polares (ángulo = posición horizontal, radio = tiempo; lo más antiguo en el centro).
 - La capa «Todas las líneas vigentes hasta hoy» arranca desactivada. El trazado completo asigna un carril exclusivo por tradición. El plano compacto permite compartir carriles en intervalos separados y dibuja las líneas de menor importancia solo hasta su última rama. SQLite incluye las coordenadas de ambos planos. El selector actualiza la geometría de las vistas por territorios y radial, el eje de territorios y el exportador SVG. En el plano completo los orígenes más antiguos se colocan primero y sus ramas reciben los carriles libres más cercanos por orden cronológico. Las marcas del tramo más antiguo tienen separación visual uniforme.
 
+- El panel de filtros y capas separa cronología, agrupación, apariencia y visibilidad. El eje cronológico gobierna el trazado por años, la regla y las épocas. Sin eje, se usa orden alfabético dentro de los grupos activos en Por territorios, Radial, Cono 3D, Cronología, Linajes y Arcos. Los filtros quitan las franjas sin tradiciones visibles y las capas de apariencia conservan las posiciones de los nodos.
+
 ## Flujo de trabajo
 
 1. Editar o crear carpetas en `religiones/` (y artículos en `enciclopedia/temas/`).

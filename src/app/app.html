@@ -12,7 +12,7 @@
   <header class="barra" [class.barra-explorador]="!estado.esLienzo() && !esVistaAtlas()">
     <ng-container [ngTemplateOutlet]="explorador()?.controles() ?? null"/>
     <button class="ico" [class.activo]="panel() === 'buscar'" [title]="i18n.t('buscar')" (click)="abrir('buscar')"><svg viewBox="0 0 24 24"><path [attr.d]="ui['buscar']"/></svg></button>
-    <button class="ico" [class.activo]="panel() === 'filtros'" [title]="i18n.t('filtros')" (click)="abrir('filtros')"><svg viewBox="0 0 24 24"><path [attr.d]="ui['capas']"/></svg></button>
+    <button class="ico" [class.activo]="panel() === 'filtros'" [title]="i18n.t('filtros')" [attr.aria-expanded]="panel() === 'filtros'" aria-controls="panel-filtros" (click)="abrir('filtros')"><svg viewBox="0 0 24 24"><path [attr.d]="ui['capas']"/></svg></button>
     <button class="ico" [class.activo]="panel() === 'leyenda'" [title]="i18n.t('leyenda')" (click)="abrir('leyenda')"><svg viewBox="0 0 24 24"><path [attr.d]="ui['leyenda']"/></svg></button>
     <button class="ico" [title]="i18n.t('enciclopedia')" (click)="estado.abrirArticulo(estado.seleccion() ?? 'tema:como-leer')"><svg viewBox="0 0 24 24"><path [attr.d]="ui['libro']"/></svg></button>
     <button class="ico" [class.activo]="panel() === 'visualizaciones'" [title]="i18n.t('visualizaciones')" [attr.aria-label]="i18n.t('visualizaciones')" [attr.aria-expanded]="panel() === 'visualizaciones'" aria-controls="menu-vistas" (click)="abrir('visualizaciones')"><svg viewBox="0 0 24 24" aria-hidden="true"><path [attr.d]="ui['visualizaciones']"/></svg></button>
@@ -49,9 +49,11 @@
           @case ('estratos') { <p>{{ i18n.t('lecturaEstratos') }}</p> }
         }
       } @else {
-        <p><svg viewBox="0 0 60 16"><path d="M4 8H56" stroke-width="5"/></svg>{{ i18n.t(estado.vidasCompletas() ? 'lVida' : 'lVidaCompacta') }}</p>
+        @if (estado.mostrarLineasVida()) {
+          <p><svg viewBox="0 0 60 16"><path d="M4 8H56" stroke-width="5"/></svg>{{ i18n.t(estado.vidasCompletas() ? 'lVida' : 'lVidaCompacta') }}</p>
+        }
         <p><svg viewBox="0 0 60 16"><path d="M4 13V5H56" stroke-width="3"/></svg>{{ i18n.t('lRama') }}</p>
-      @if (estado.esLienzo() && estado.capaPuentes()) {
+      @if (estado.esLienzo() && estado.mostrarLineasVida() && estado.capaPuentes()) {
         <p><svg viewBox="0 0 60 16"><path d="M30 1V2M30 7V15M4 10H21C25 10 25 4 30 4S35 10 39 10H56" stroke-width="2" fill="none"/></svg>{{ i18n.t('lPuentes') }}</p>
       }
         <p><svg viewBox="0 0 60 16"><path d="M4 13C30 13 30 3 56 3" stroke-width="1.8"/></svg>{{ i18n.t('lSecundaria') }}</p>
@@ -106,24 +108,64 @@
       </div>
     }
     @case ('filtros') {
-      <div class="flotante filtros">
-        <h4>{{ i18n.t('capas') }}</h4>
-        <label><input type="checkbox" [checked]="estado.capaTerritorios()"
-          (change)="estado.capaTerritorios.set($any($event.target).checked)"/>{{ i18n.t('separarTerritorios') }}</label>
+      <div class="flotante filtros" id="panel-filtros" [attr.aria-label]="i18n.t('filtros')">
         @if (estado.admiteEjeTiempo()) {
-          <label><input type="checkbox" [checked]="estado.capaEjeTiempo()"
-            (change)="estado.capaEjeTiempo.set($any($event.target).checked)"/>{{ i18n.t('ejeCronologico') }}</label>
+          <fieldset class="capas-tiempo">
+            <legend>{{ i18n.t('capasTiempo') }}</legend>
+            <label><input type="checkbox" [checked]="estado.capaEjeTiempo()"
+              (change)="estado.capaEjeTiempo.set($any($event.target).checked)"/>{{ i18n.t('ejeCronologico') }}</label>
+            @if (estado.capaEjeTiempo()) {
+              <div class="capas-dependientes">
+                <label><input type="checkbox" [checked]="estado.capaEpocas()"
+                  (change)="estado.capaEpocas.set($any($event.target).checked)"/>{{ i18n.t('subdividirEpocas') }}</label>
+                @if (estado.esLienzo() && datos.tieneTrazadoCompacto) {
+                  <label><input type="checkbox" [checked]="estado.vidasCompletas()"
+                    (change)="estado.vidasCompletas.set($any($event.target).checked)"/>{{ i18n.t('vidasHastaHoy') }}</label>
+                }
+              </div>
+            }
+          </fieldset>
         }
-        @if (estado.esLienzo()) {
-          <label><input type="checkbox" [checked]="estado.capaEpocas()"
-            (change)="estado.capaEpocas.set($any($event.target).checked)"/>{{ i18n.t('subdividirEpocas') }}</label>
-          <label><input type="checkbox" [checked]="estado.capaLineasVida()"
-            (change)="estado.capaLineasVida.set($any($event.target).checked)"/>{{ i18n.t('capaLineasVida') }}</label>
-        }
-        <label><input type="checkbox" [checked]="estado.capaTipos()"
-          (change)="estado.capaTipos.set($any($event.target).checked)"/>{{ i18n.t('separarTipos') }}</label>
-        <fieldset class="capas-aspectos">
-          <legend>{{ i18n.t('aspectos') }}</legend>
+
+        <fieldset class="capas-agrupacion">
+          <legend>{{ i18n.t('capasAgrupacion') }}</legend>
+          <label><input type="checkbox" [checked]="estado.capaTerritorios()"
+            (change)="estado.capaTerritorios.set($any($event.target).checked)"/>{{ i18n.t('separarTerritorios') }}</label>
+          <details class="controles-aspectos">
+            <summary>{{ i18n.t('territorios') }}</summary>
+            <div class="acciones-aspectos">
+              <button type="button" (click)="todos('regionesOff', idsRegiones(), true)">{{ i18n.t('todo') }}</button>
+              <button type="button" (click)="todos('regionesOff', idsRegiones(), false)">{{ i18n.t('nada') }}</button>
+            </div>
+            <div class="fichas filtros-opciones" role="group" [attr.aria-label]="i18n.t('territorios')">
+              @for (r of datos.regiones; track r.id) {
+                <label [class.off]="estado.regionesOff().has(r.id)">
+                  <input type="checkbox" [checked]="!estado.regionesOff().has(r.id)"
+                    (change)="estado.alternar(estado.regionesOff, r.id)"/>
+                  <i [style.background]="r.color"></i>{{ r.nombre }}
+                </label>
+              }
+            </div>
+          </details>
+          <label><input type="checkbox" [checked]="estado.capaTipos()"
+            (change)="estado.capaTipos.set($any($event.target).checked)"/>{{ i18n.t('separarTipos') }}</label>
+          <details class="controles-aspectos">
+            <summary>{{ i18n.t('tipos') }}</summary>
+            <div class="acciones-aspectos">
+              <button type="button" (click)="todos('tiposOff', idsTipos(), true)">{{ i18n.t('todo') }}</button>
+              <button type="button" (click)="todos('tiposOff', idsTipos(), false)">{{ i18n.t('nada') }}</button>
+            </div>
+            <div class="fichas filtros-opciones" role="group" [attr.aria-label]="i18n.t('tipos')">
+              @for (t of datos.tipos; track t[0]) {
+                <label [class.off]="estado.tiposOff().has(t[0])">
+                  <input type="checkbox" [checked]="!estado.tiposOff().has(t[0])"
+                    (change)="estado.alternar(estado.tiposOff, t[0])"/>
+                  <svg viewBox="-10 -10 20 20" aria-hidden="true"><path [attr.d]="glifos[t[0]].d" [class.relleno]="glifos[t[0]].relleno"/></svg>{{ t[1] }}
+                </label>
+              }
+            </div>
+          </details>
+          <h5>{{ i18n.t('aspectos') }}</h5>
           @for (criterio of criteriosAspectos; track criterio) {
             <label><input type="checkbox" [checked]="estado.activo(criterio)"
               (change)="estado.marcarAspecto(criterio, $any($event.target).checked)"/>{{ i18n.t('aspectos_' + criterio) }}</label>
@@ -134,15 +176,15 @@
                   <button type="button" (click)="estado.mostrarGruposAspecto(criterio, true)">{{ i18n.t('todo') }}</button>
                   <button type="button" (click)="estado.mostrarGruposAspecto(criterio, false)">{{ i18n.t('nada') }}</button>
                 </div>
-                <div class="fichas" role="group" [attr.aria-label]="i18n.t('aspectos_' + criterio)">
+                <div class="fichas filtros-opciones" role="group" [attr.aria-label]="i18n.t('aspectos_' + criterio)">
                   @for (g of estado.gruposDe(criterio); track g.id) {
                     @let oculto = estado.grupoAspectoOculto(criterio, g.id);
                     <div class="opcion-aspecto">
-                      <button type="button" [class.off]="oculto"
-                        [attr.aria-pressed]="oculto ? false : estado.hayRamasOcultas(criterio, g.id) ? 'mixed' : true"
-                        (click)="estado.alternarGrupoAspecto(criterio, g.id)">
+                      <label [class.off]="oculto">
+                        <input type="checkbox" [checked]="!oculto" [indeterminate]="!oculto && estado.hayRamasOcultas(criterio, g.id)"
+                          (change)="estado.alternarGrupoAspecto(criterio, g.id)"/>
                         <i [style.background]="g.color"></i>{{ g.nombre }} <small>{{ g.total }}</small>
-                      </button>
+                      </label>
                       @if (g.ramas.length > 1) {
                         <button type="button" class="flecha-aspecto"
                           [attr.aria-label]="i18n.t('aspectosSubcategoria') + ' · ' + g.nombre"
@@ -168,13 +210,14 @@
                             (click)="estado.mostrarRamasAspecto(criterio, g.id, false)">{{ i18n.t('nada') }}</button>
                         </div>
                       </div>
-                      <div class="fichas" role="group" [attr.aria-label]="i18n.t('aspectosSubcategoria') + ' · ' + g.nombre">
+                      <div class="fichas filtros-opciones" role="group" [attr.aria-label]="i18n.t('aspectosSubcategoria') + ' · ' + g.nombre">
                         @for (rama of g.ramas; track rama.id) {
                           @let oculta = desactivada || estado.ramaAspectoOculta(criterio, g.id, rama.id);
-                          <button type="button" [class.off]="oculta" [disabled]="desactivada" [attr.aria-pressed]="!oculta"
-                            (click)="estado.alternarRamaAspecto(criterio, g.id, rama.id)">
+                          <label [class.off]="oculta">
+                            <input type="checkbox" [checked]="!oculta" [disabled]="desactivada"
+                              (change)="estado.alternarRamaAspecto(criterio, g.id, rama.id)"/>
                             <i [style.background]="g.color"></i>{{ rama.nombre }} <small>{{ rama.total }}</small>
-                          </button>
+                          </label>
                         }
                       </div>
                     </div>
@@ -184,45 +227,48 @@
             }
           }
         </fieldset>
-        @if (estado.admiteGrosorFieles()) {
-          <label><input type="checkbox" [checked]="estado.capaGrosorFieles()" (change)="estado.capaGrosorFieles.set($any($event.target).checked)"/>{{ i18n.t('grosorPorSeguidores') }}</label>
-        }
-        @if (estado.admiteInfluencias()) {
-          <label><input type="checkbox" [checked]="estado.capaInfluencias()" (change)="estado.mostrarInfluencias($any($event.target).checked)"/>{{ i18n.t('influencias') }}</label>
-        }
-        @if (estado.admiteFuentesCono()) {
-          <label><input type="checkbox" [checked]="estado.capaFuentesCono()" (change)="estado.mostrarFuentesCono($any($event.target).checked)"/>{{ i18n.t('fuentesCono') }}</label>
-        }
-        @if (estado.admiteExtintas()) {
-          <label><input type="checkbox" [checked]="estado.capaExtintas()" (change)="estado.capaExtintas.set($any($event.target).checked)"/>{{ i18n.t('extintas') }}</label>
-        }
-        @if (estado.esLienzo()) {
-          <label><input type="checkbox" [checked]="estado.capaRejilla()" (change)="estado.capaRejilla.set($any($event.target).checked)"/>{{ i18n.t('rejilla') }}</label>
-          <label><input type="checkbox" [checked]="estado.capaPuentes()" (change)="estado.capaPuentes.set($any($event.target).checked)"/>{{ i18n.t('puentes') }}</label>
-          @if (datos.tieneTrazadoCompacto) {
-            <label><input type="checkbox" [checked]="estado.vidasCompletas()" (change)="estado.vidasCompletas.set($any($event.target).checked)"/>{{ i18n.t('vidasHastaHoy') }}</label>
+
+        <div class="capas-secundarias">
+          @if (estado.admiteEjeTiempo() || estado.admiteGrosorFieles() || estado.admiteInfluencias()) {
+            <fieldset>
+              <legend>{{ i18n.t('capasApariencia') }}</legend>
+              @if (estado.capaEjeTiempo() && (estado.esLienzo() || estado.visualizacion() === 'cronologia' || estado.visualizacion() === 'linajes')) {
+                <label><input type="checkbox" [checked]="estado.capaLineasVida()"
+                  (change)="estado.capaLineasVida.set($any($event.target).checked)"/>{{ i18n.t('capaLineasVida') }}</label>
+              }
+              @if (estado.admiteGrosorFieles()) {
+                <label><input type="checkbox" [checked]="estado.capaGrosorFieles()"
+                  (change)="estado.capaGrosorFieles.set($any($event.target).checked)"/>{{ i18n.t('grosorPorSeguidores') }}</label>
+              }
+              @if (estado.admiteInfluencias()) {
+                <label><input type="checkbox" [checked]="estado.capaInfluencias()"
+                  (change)="estado.mostrarInfluencias($any($event.target).checked)"/>{{ i18n.t('influencias') }}</label>
+              }
+              @if (estado.admiteFuentesCono()) {
+                <label><input type="checkbox" [checked]="estado.capaFuentesCono()"
+                  (change)="estado.mostrarFuentesCono($any($event.target).checked)"/>{{ i18n.t('fuentesCono') }}</label>
+              }
+              @if (estado.esLienzo() && estado.capaEjeTiempo()) {
+                <label><input type="checkbox" [checked]="estado.capaRejilla()"
+                  (change)="estado.capaRejilla.set($any($event.target).checked)"/>{{ i18n.t('rejilla') }}</label>
+                @if (estado.mostrarLineasVida()) {
+                  <label><input type="checkbox" [checked]="estado.capaPuentes()"
+                    (change)="estado.capaPuentes.set($any($event.target).checked)"/>{{ i18n.t('puentes') }}</label>
+                }
+              }
+            </fieldset>
           }
-        }
-        <label class="rango">{{ i18n.t('importancia') }}
-          <input type="range" min="1" max="5" [value]="estado.impMin()" (input)="estado.impMin.set(+$any($event.target).value)"/><b>{{ estado.impMin() }}</b></label>
-        <h4>{{ i18n.t('territorios') }} <a (click)="todos('regionesOff', idsRegiones(), true)">{{ i18n.t('todo') }}</a><a (click)="todos('regionesOff', idsRegiones(), false)">{{ i18n.t('nada') }}</a></h4>
-        <label><input type="checkbox" [checked]="estado.retirarTerritoriosOcultos()"
-          (change)="estado.retirarTerritoriosOcultos.set($any($event.target).checked)"/>{{ i18n.t('retirarTerritoriosOcultos') }}</label>
-        <div class="fichas">
-          @for (r of datos.regiones; track r.id) {
-            <button [class.off]="estado.regionesOff().has(r.id)" (click)="estado.alternar(estado.regionesOff, r.id)"><i [style.background]="r.color"></i>{{ r.nombre }}</button>
-          }
-        </div>
-        <h4>{{ i18n.t('tipos') }} <a (click)="todos('tiposOff', idsTipos(), true)">{{ i18n.t('todo') }}</a><a (click)="todos('tiposOff', idsTipos(), false)">{{ i18n.t('nada') }}</a></h4>
-        @if (estado.esLienzo()) {
-          <label><input type="checkbox" [checked]="estado.retirarCategoriasVacias()"
-            (change)="estado.retirarCategoriasVacias.set($any($event.target).checked)"/>{{ i18n.t('retirarCategoriasVacias') }}</label>
-        }
-        <div class="fichas">
-          @for (t of datos.tipos; track t[0]) {
-            <button [class.off]="estado.tiposOff().has(t[0])" (click)="estado.alternar(estado.tiposOff, t[0])">
-              <svg viewBox="-10 -10 20 20"><path [attr.d]="glifos[t[0]].d" [class.relleno]="glifos[t[0]].relleno"/></svg>{{ t[1] }}</button>
-          }
+          <fieldset>
+            <legend>{{ i18n.t('capasVisibilidad') }}</legend>
+            @if (estado.admiteExtintas()) {
+              <label><input type="checkbox" [checked]="estado.capaExtintas()"
+                (change)="estado.capaExtintas.set($any($event.target).checked)"/>{{ i18n.t('extintas') }}</label>
+            }
+            <label class="rango">{{ i18n.t('importancia') }}
+              <input type="range" min="1" max="5" [value]="estado.impMin()" (input)="estado.impMin.set(+$any($event.target).value)"/>
+              <b>{{ estado.impMin() }}</b>
+            </label>
+          </fieldset>
         </div>
       </div>
     }

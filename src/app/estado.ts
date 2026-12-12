@@ -1,4 +1,4 @@
-import { DestroyRef, Injectable, computed, inject, signal } from '@angular/core';
+import { DestroyRef, Injectable, computed, effect, inject, signal } from '@angular/core';
 import { Datos, Relacion, Religion } from './datos';
 
 import { VISTAS_CON_AGRUPACION_ASPECTOS, VISTAS_CON_GROSOR_FIELES, VISTAS_CON_INFLUENCIAS, Visualizacion } from './vistas';
@@ -91,8 +91,7 @@ export class Estado {
   readonly capaEjeTiempo = signal(true);
   readonly capaEpocas = signal(false);
   readonly capaLineasVida = signal(true);
-  readonly retirarTerritoriosOcultos = signal(false);
-  readonly retirarCategoriasVacias = signal(false);
+  readonly mostrarLineasVida = computed(() => this.capaEjeTiempo() && this.capaLineasVida());
   private readonly criteriosMarcados = signal<ReadonlySet<CriterioAspecto>>(new Set());
   private readonly filtrosAspectos = signal<ReadonlyMap<CriterioAspecto, FiltroAspecto>>(new Map());
   readonly criteriosActivos = computed(() => CRITERIOS_ASPECTOS.filter(c => this.criteriosMarcados().has(c)));
@@ -148,7 +147,6 @@ export class Estado {
     if (filtro.grupos.size || filtro.ramas.size) filtros.set(criterio, filtro);
     else filtros.delete(criterio);
     this.filtrosAspectos.set(filtros);
-    this.elegir(null);
   }
 
   alternarGrupoAspecto(criterio: CriterioAspecto, grupo: string): void {
@@ -260,7 +258,7 @@ export class Estado {
   private readonly pasoVertical = computed(() => 48 / this.vista().k);
   readonly marcasTiempo = computed(() => this.datos.marcasUniformes(this.pasoVertical()));
   readonly epocasTiempo = computed(() => {
-    if (!this.capaEpocas() || !this.datos.listo()) return [];
+    if (!this.capaEjeTiempo() || !this.capaEpocas() || !this.datos.listo()) return [];
     const minimo = this.datos.marcas.at(-1)!;
     const hoy = this.datos.marcas[0];
     return EPOCAS_ATLAS.map((e, i) => ({
@@ -272,12 +270,19 @@ export class Estado {
   readonly trazado = computed(() => {
     const completas = this.vidasCompletas(), original = this.datos.trazado(completas);
     if (!this.esLienzo()) return original;
-    const compactarTerritorios = this.retirarTerritoriosOcultos() && this.regionesOff().size;
-    const plano = compactarTerritorios ? retirarTerritorios(original, this.regionesOff()) : original;
-    const ocultos = this.retirarCategoriasVacias() ? this.ocultos() : null;
-    if (this.agruparAspectos() || (ocultos && this.capaTerritorios()))
-      return trazarPorCapas(plano, this.clasificacionCapas(), completas, this.capaTerritorios(), ocultos);
-    return this.arbolSinTerritorios() ? trazarGenealogia(plano, this.datos.relaciones, completas) : plano;
+    const ocultos = this.ocultos();
+    const religiones = original.religiones.filter(r => !ocultos.has(r.id));
+    const visibles = { ...original, religiones, porId: new Map(religiones.map(r => [r.id, r])) };
+    if (!this.capaEjeTiempo()) {
+      const orden = new Intl.Collator(this.i18n.idioma);
+      return trazarPorCapas(visibles, this.clasificacionCapas(), false,
+        (a, b) => orden.compare(a.nombre, b.nombre) || a.id.localeCompare(b.id));
+    }
+    if (this.agruparAspectos()) return trazarPorCapas(visibles, this.clasificacionCapas(), completas);
+    if (this.arbolSinTerritorios()) return trazarGenealogia(visibles, this.datos.relaciones, completas);
+    const ocupados = new Set(religiones.map(r => r.region));
+    const vacios = new Set(original.regiones.filter(r => !ocupados.has(r.id)).map(r => r.id));
+    return vacios.size ? retirarTerritorios(original, vacios) : original;
   });
 
   readonly ocultos = computed(() => {
@@ -333,6 +338,11 @@ export class Estado {
 
   constructor() {
     this.restaurarArticulo();
+    effect(() => {
+      const ocultos = this.ocultos(), seleccion = this.seleccion(), relacion = this.relacion();
+      if ((seleccion && ocultos.has(seleccion)) ||
+          (relacion && (ocultos.has(relacion.origen) || ocultos.has(relacion.destino)))) this.elegir(null);
+    });
     const volver = () => this.restaurarArticulo();
     window.addEventListener('popstate', volver);
     inject(DestroyRef).onDestroy(() => window.removeEventListener('popstate', volver));

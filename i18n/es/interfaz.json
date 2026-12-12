@@ -231,6 +231,9 @@
   "subdividirEpocas": "Subdividir la cronología por épocas",
   "capaLineasVida": "Líneas de vida",
   "separarTipos": "Agrupar por tipo de tradición",
-  "retirarTerritoriosOcultos": "Retirar del gráfico los territorios ocultos",
-  "retirarCategoriasVacias": "Retirar del eje las categorías vacías"
+  "capasTiempo": "Cronología",
+  "capasAgrupacion": "Agrupación",
+  "capasApariencia": "Apariencia",
+  "capasVisibilidad": "Visibilidad",
+  "sinAgrupar": "Sin agrupar"
 }

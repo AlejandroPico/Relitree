@@ -40,24 +40,19 @@ export function retirarTerritorios(plano: Trazado, ocultos: ReadonlySet<string>)
 
 /** Cada capa activa añade un nivel. Los carriles se reparten solo dentro de una hoja. */
 export function trazarPorCapas(plano: Trazado, clasificacion: ReadonlyMap<string, ClasificacionCapas>,
-                              completas: boolean, territorios: boolean,
-                              ocultos: ReadonlySet<string> | null): Trazado {
+                              completas: boolean, compararSinFechas?: (a: Religion, b: Religion) => number): Trazado {
   const raices = new Map<string, Banda>();
   const bandaPorId = new Map<string, string>();
   const franjas: Region[][] = [];
   const porId = new Map<string, Religion>();
   let x = 0;
 
-  // Reservar los territorios del plano también cuando todos sus nodos están filtrados.
-  if (territorios) {
-    for (const region of plano.regiones) raices.set(region.id, {
-      grupo: region, id: region.id, hijas: new Map(), religiones: [],
-    });
-  }
-
+  const filas = Math.max(1, Math.ceil(Math.sqrt(plano.religiones.length / 1.6)));
+  const pasoX = 180, pasoY = 142;
+  const sueltas: Religion[] = [];
   for (const r of plano.religiones) {
-    if (ocultos?.has(r.id)) continue;
     const niveles = clasificacion.get(r.id)!.niveles;
+    if (!niveles.length) sueltas.push(r);
     let actual = raices;
     const camino: string[] = [];
     for (const [i, grupo] of niveles.entries()) {
@@ -72,12 +67,25 @@ export function trazarPorCapas(plano: Trazado, clasificacion: ReadonlyMap<string
     }
   }
 
+  let filasOcupadas = 1;
+  function colocarCuadricula(lista: Religion[]): void {
+    const ordenadas = [...lista].sort(compararSinFechas);
+    for (const [i, r] of ordenadas.entries()) {
+      const y = (i % filas + .38) * pasoY;
+      porId.set(r.id, { ...r, x: x + (Math.floor(i / filas) + .5) * pasoX, y, yFin: y });
+    }
+    x += Math.ceil(ordenadas.length / filas) * pasoX;
+    filasOcupadas = Math.max(filasOcupadas, Math.min(filas, ordenadas.length));
+  }
+
   function colocar(nodos: Map<string, Banda>, nivel: number): void {
     const fila = franjas[nivel] ?? (franjas[nivel] = []);
     for (const banda of [...nodos.values()].sort((a, b) => a.grupo.orden - b.grupo.orden)) {
       const desde = x;
       if (banda.hijas.size) {
         colocar(banda.hijas, nivel + 1);
+      } else if (compararSinFechas) {
+        colocarCuadricula(banda.religiones);
       } else {
         x += 68;
         const familias = new Map<string, Religion[]>();
@@ -103,9 +111,14 @@ export function trazarPorCapas(plano: Trazado, clasificacion: ReadonlyMap<string
     }
   }
   colocar(raices, 0);
+  if (compararSinFechas) colocarCuadricula(sueltas);
   const religiones = plano.religiones.flatMap(r => {
     const actual = porId.get(r.id);
     return actual ? [actual] : [];
   });
-  return { ancho: Math.max(300, x), regiones: franjas[0] ?? [], franjas, religiones, porId, bandaPorId };
+  return {
+    ancho: Math.max(300, x),
+    alto: compararSinFechas ? filasOcupadas * pasoY : undefined,
+    regiones: franjas[0] ?? [], franjas, religiones, porId, bandaPorId,
+  };
 }

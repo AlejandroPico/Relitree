@@ -56,19 +56,30 @@ svg path { vector-effect: none; }
 .buscador a:hover, .lista a:hover { background: color-mix(in srgb, var(--texto) 7%, transparent); }
 .buscador i, .lista i, .fichas i { flex: none; width: 8px; height: 8px; border-radius: 50%; display: inline-block; align-self: center; }
 small { color: var(--tenue); font-size: 11.5px; margin-left: auto; padding-left: 10px; }
-.filtros { width: 380px; }
+.filtros {
+  width: min(660px, calc(100vw - 24px)); display: grid;
+  grid-template-columns: minmax(0, 1.65fr) minmax(0, 1fr);
+  gap: 14px 22px; align-items: start;
+}
+.filtros fieldset { min-width: 0; border: 0; margin: 0; padding: 0; }
+.filtros legend { color: var(--texto); font-size: 13px; font-weight: 650; margin-bottom: 4px; padding: 0; }
+.filtros h5 { color: var(--tenue); font-size: 12px; margin: 10px 0 2px; }
+.capas-tiempo { grid-column: 1 / -1; display: flex; align-items: flex-start; gap: 10px 24px; flex-wrap: wrap; }
+.capas-dependientes { display: flex; flex-wrap: wrap; gap: 0 16px; }
+.capas-secundarias { display: grid; gap: 14px; }
 .filtros label { display: flex; align-items: center; gap: 9px; padding: 4px 0; cursor: pointer; }
+.filtros input[type=checkbox] { margin: 0; flex: none; }
 .filtros input[type=checkbox], .filtros input[type=range] { accent-color: var(--acento); }
-.capas-aspectos { min-width: 0; border: 0; margin: 8px 0; padding: 0; }
-.capas-aspectos legend { color: var(--tenue); font-size: 11px; font-weight: 600; letter-spacing: .06em; padding: 0; }
-.filtros .capas-aspectos label { padding-block: 3px; }
-.controles-aspectos { margin: 0 0 6px 23px; }
+.controles-aspectos { margin: 0 0 6px 21px; }
 .controles-aspectos summary { width: fit-content; padding: 3px 4px; cursor: pointer; color: var(--tenue); font-size: 12px; }
 .acciones-aspectos { display: flex; gap: 8px; padding: 2px 6px; }
 .acciones-aspectos button { border: 0; background: none; padding: 3px 0; color: var(--acento); cursor: pointer; font-size: 11px; }
 .acciones-aspectos button:hover { text-decoration: underline; }
 .opcion-aspecto { display: inline-flex; align-items: center; max-width: 100%; }
-.controles-aspectos .fichas button { text-align: left; }
+.filtros-opciones label { font-size: 12.5px; gap: 5px; padding: 3px 4px; border-radius: 6px; }
+.filtros-opciones label:hover { background: color-mix(in srgb, var(--texto) 7%, transparent); }
+.filtros-opciones label.off { color: var(--tenue); }
+.filtros-opciones svg { flex: none; }
 .controles-aspectos .fichas small { margin: 0; padding: 0; }
 .controles-aspectos .fichas .flecha-aspecto { padding: 4px; flex: none; }
 .flecha-aspecto[aria-expanded="true"] svg { transform: rotate(180deg); }
@@ -86,6 +97,11 @@ small { color: var(--tenue); font-size: 11.5px; margin-left: auto; padding-left:
   display: inline-block; flex: none; width: 8px; height: 8px; border-radius: 50%; margin-right: 7px;
 }
 .filtros .rango { justify-content: space-between; } .filtros .rango input { flex: 1; margin: 0 10px; }
+@media (max-width: 560px) {
+  .filtros { grid-template-columns: minmax(0, 1fr); gap: 12px; }
+  .capas-tiempo { display: block; }
+  .capas-dependientes { margin-inline-start: 22px; }
+}
 .fichas { display: flex; flex-wrap: wrap; gap: 4px 6px; }
 .fichas button, .fichas span { border: 0; background: none; padding: 4px 8px; border-radius: 8px; display: inline-flex; align-items: center; gap: 7px; font-size: 12.5px; }
 .fichas button { cursor: pointer; } .fichas button:hover { background: color-mix(in srgb, var(--texto) 8%, transparent); }
@@ -473,7 +489,14 @@ app-root { --alto-barra-explorador: 48px; }
 .vis-grafico .vis-eje { fill: var(--tenue); font-variant-numeric: tabular-nums; }
 .vis-grafico .vis-grupo { font-weight: 650; font-size: 14px; }
 .vis-guia { stroke: var(--guia-vis); }
+.vis-epoca { fill: color-mix(in srgb, var(--texto) 4%, transparent); pointer-events: none; }
 .vis-franja { fill: color-mix(in srgb, var(--texto) 3%, transparent); }
+.vis-catalogo { display: grid; gap: 16px; padding: 18px max(16px, 3vw); }
+.vis-catalogo h3 { margin: 0 0 8px; font-size: 14px; }
+.vis-catalogo-nodos { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 220px), 1fr)); gap: 4px 14px; }
+.vis-catalogo .vis-entrada { align-items: baseline; flex-wrap: wrap; gap: 2px 6px; }
+.vis-catalogo .vis-entrada small { margin: 0; padding: 0; }
+.vis-catalogo .vis-entrada.actual, .vis-catalogo-comun { color: var(--acento); }
 .vis-punto, .vis-vinculo { cursor: pointer; }
 .vis-punto:focus-visible, .vis-vinculo:focus-visible { outline: 2px solid var(--acento); }
 .vis-punto:hover text, .vis-punto:focus-visible text { fill: var(--acento); }
@@ -520,6 +543,7 @@ app-root { --alto-barra-explorador: 48px; }
 .vis-resultados > header { display: flex; align-items: center; justify-content: space-between; gap: 6px; }
 .vis-resultados .ico { flex: none; }
 .vis-vinculos-linajes .vis-enlace { display: block; }
+.explorador:has(.vis-catalogo) .vis-vinculos-linajes { position: static; margin: 0 16px 16px; }
 .vis-pie a { text-decoration: underline; }
 .vis-corte { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 290px), 1fr)); gap: 0 20px; align-items: start; padding-inline: 10px; }
 
@@ -568,6 +592,7 @@ app-root { --alto-barra-explorador: 48px; }
 
 /* Las fechas y los datos comparten la proyección horizontal. La regla conserva su altura. */
 .explorador { --alto-regla: 34px; }
+.explorador:has(.vis-rotulo-epoca) { --alto-regla: 50px; }
 .vis-regla {
   position: absolute; inset: 0 0 auto; height: var(--alto-regla);
   background: var(--fondo); border-bottom: 1px solid var(--guia-vis);
@@ -580,6 +605,11 @@ app-root { --alto-barra-explorador: 48px; }
 }
 .vis-regla span.inicio { transform: translateX(5px); }
 .vis-regla span.fin { transform: translateX(calc(-100% - 5px)); }
+.vis-rotulo-epoca {
+  position: absolute; bottom: 8px; height: 17px; overflow: hidden; text-overflow: ellipsis;
+  white-space: nowrap; text-align: center; font-size: 11px; font-weight: 600;
+}
+.vis-epoca-alterna { background: color-mix(in srgb, var(--texto) 6%, transparent); }
 .vis-eje-fijo { top: var(--alto-regla); }
 .vis-eje-fijo.sin-eje-temporal { top: 0; }
 .vis-lienzo > svg.vis-proyeccion-temporal { width: 100%; height: 100%; transform: none; }

@@ -228,6 +228,9 @@
   "subdividirEpocas": "Subdivide the timeline by period",
   "capaLineasVida": "Lifelines",
   "separarTipos": "Group by tradition type",
-  "retirarTerritoriosOcultos": "Remove hidden territories from the chart",
-  "retirarCategoriasVacias": "Remove empty categories from the axis"
+  "capasTiempo": "Timeline",
+  "capasAgrupacion": "Grouping",
+  "capasApariencia": "Appearance",
+  "capasVisibilidad": "Visibility",
+  "sinAgrupar": "No grouping"
 }

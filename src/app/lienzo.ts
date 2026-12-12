@@ -154,7 +154,7 @@ interface Escena {
           <path class="subfranja" [attr.d]="b.d" [attr.stroke]="b.color"><title>{{ b.nombre }}</title></path>
         }
         @for (b of e.bandas; track $index) { <path class="banda" [attr.d]="b.d" [attr.fill]="b.color"/> }
-        @if (estado.capaRejilla()) {
+        @if (estado.capaEjeTiempo() && estado.capaRejilla()) {
           <path class="rejilla" [attr.d]="rejilla()"/>
         }
         @for (t of e.rotulos; track $index) { <text class="rotulo" [class]="'rotulo ' + t.clase" [attr.x]="t.x" [attr.y]="t.y" [attr.fill]="t.color">{{ t.texto }}</text> }
@@ -175,7 +175,7 @@ interface Escena {
             <path class="toque" [attr.d]="a.d" (click)="elegirRel($event, a.rel)"/>
           </g>
         }
-        @if (estado.capaLineasVida()) {
+        @if (estado.mostrarLineasVida()) {
         @for (v of e.vidas; track v.r.id) {
           <g class="vida" [class.tenue]="tenue(v.r.id)" [class.oculto]="oculto(v.r.id)">
             <path [attr.d]="v.d" [attr.stroke]="color(v.r)" [style.stroke-width]="ancho(v.w)"/>
@@ -236,13 +236,13 @@ export class Lienzo {
     const { lateral, inferior } = this.margenTerritorial();
     const anchoUtil = Math.max(1, w - this.anchoEjeTiempo() - 2 * lateral);
     const altoUtil = Math.max(1, h - this.margenSuperior() - inferior);
-    const factor = anchoUtil * this.datos.alto / (altoUtil * plano.ancho);
+    const factor = anchoUtil * (plano.alto ?? this.datos.alto) / (altoUtil * plano.ancho);
     if (factor <= 1) return plano;
     // Solo se amplía la posición horizontal. Los años y la forma de símbolos y textos se conservan.
     const religiones = plano.religiones.map(r => ({ ...r, x: r.x * factor }));
     return {
+      ...plano,
       ancho: plano.ancho * factor,
-      bandaPorId: plano.bandaPorId,
       franjas: plano.franjas?.map(fila => fila.map(r => ({ ...r, x: r.x * factor, ancho: r.ancho * factor }))),
       regiones: plano.regiones.map(r => ({ ...r, x: r.x * factor, ancho: r.ancho * factor })),
       religiones,
@@ -258,7 +258,7 @@ export class Lienzo {
     this.estado.radial(),
     this.estado.arbolSinTerritorios(),
     this.planoLienzo(),
-    this.estado.capaPuentes() && this.estado.capaLineasVida() ? this.estado.ocultos() : null,
+    this.estado.capaPuentes() && this.estado.mostrarLineasVida() ? this.estado.ocultos() : null,
   ));
 
   readonly rejilla = computed(() => {
@@ -299,7 +299,8 @@ export class Lienzo {
 
   // ---- Geometría ---------------------------------------------------------------------
   private construir(radial: boolean, genealogico: boolean, plano: Trazado, ocultos: ReadonlySet<string> | null): Escena {
-    const d = this.datos, A = Math.max(1, plano.ancho), H = d.alto;
+    const d = this.datos, A = Math.max(1, plano.ancho), H = plano.alto ?? d.alto;
+    const cronologico = this.estado.capaEjeTiempo();
     const relaciones = d.relaciones.filter(r => plano.porId.has(r.origen) && plano.porId.has(r.destino));
     const escalaSeguidores = this.estado.escalaGrosorFieles();
     const anchoVida = (r: Religion) => escalaSeguidores ? 1.65 + 19.35 * escalaSeguidores(r.fieles) : 2.8;
@@ -367,11 +368,30 @@ export class Lienzo {
           e.rotulos.push({ x: C + 470, y: C - rad(y), texto: epoca.nombre, clase: 'anio', color: null });
         }
       }
-      for (const { y, anio, aproximada } of d.marcasUniformes(420)) {
-        e.rejilla.push(`M${pt(0, y)}${arco(y, 0, A / 2)}${arco(y, A / 2, A)}`);
-        const texto = (aproximada ? '≈ ' : '') + this.i18n.anio(anio);
-        if (this.estado.capaEjeTiempo()) e.rotulos.push({ x: C, y: C - rad(y) + 28, texto, clase: 'anio', color: null });
+      if (cronologico) {
+        for (const { y, anio, aproximada } of d.marcasUniformes(420)) {
+          e.rejilla.push(`M${pt(0, y)}${arco(y, 0, A / 2)}${arco(y, A / 2, A)}`);
+          const texto = (aproximada ? '≈ ' : '') + this.i18n.anio(anio);
+          e.rotulos.push({ x: C, y: C - rad(y) + 28, texto, clase: 'anio', color: null });
+        }
       }
+    }
+    for (const r of plano.religiones) {
+      const [x, y] = P(r.x, r.y);
+      e.pos.set(r.id, [x, y]);
+      e.nodos.push({ r, x, y });
+    }
+    if (!cronologico) {
+      for (const rel of relaciones) {
+        const p = plano.porId.get(rel.origen)!, c = plano.porId.get(rel.destino)!;
+        const influencia = rel.clase === 'influencia';
+        const distancia = Math.hypot(p.x - c.x, p.y - c.y);
+        const d = curva(p.x, p.y, c.x, c.y, Math.min(42, distancia / 12));
+        const rama = { rel, d, trazo: this.color(c), w: anchoVida(c) * (rel.principal ? 1 : .46),
+          punteada: rel.clase === 'renacimiento', a: p.id, b: c.id };
+        (influencia ? e.influencias : e.ramas).push(rama);
+      }
+      return e;
     }
     // Un giro redondeado sustituye el extremo de la vida. Cuando la vida continúa,
     // la rama nace en T y no duplica el tramo que ya dibuja el tronco.
@@ -441,8 +461,6 @@ export class Lienzo {
     }
     const tramosVida: { r: Religion; corte: number; fin: number }[] = [];
     for (const r of plano.religiones) {
-      const [X, Y] = P(r.x, r.y);
-      e.pos.set(r.id, [X, Y]); e.nodos.push({ r, x: X, y: Y });
       const fin = cortes.get(r.id) ?? r.yFin;
       if (fin < r.y - 0.5) tramosVida.push({ r, fin, corte: Math.max(fin, Math.min(r.y, d.yDe(r.fin ?? hoy))) });
     }

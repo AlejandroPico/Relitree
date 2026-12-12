@@ -1,5 +1,9 @@
 # Relitree
 
+**Versión 1.8.53**
+
+El panel Filtros y capas distingue cronología, agrupación, apariencia y visibilidad. Al desactivar el eje cronológico, el atlas redistribuye los nodos por nombre, con las agrupaciones activas. Los territorios y categorías filtrados liberan su espacio.
+
 **Versión 1.8.52**
 
 La entrega 33.5 cierra E33 con Hanifismo, Religión nabatea y Sabeos de Harrán. Cada ficha supera 10.000 palabras de cuerpo e incluye diez figuras documentadas. Actualiza los seis temas comparativos de E01.

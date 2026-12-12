@@ -14,6 +14,7 @@ export interface Religion {
 }
 export interface Trazado {
   ancho: number; regiones: Region[]; religiones: Religion[]; porId: ReadonlyMap<string, Religion>;
+  alto?: number;
   bandaPorId?: ReadonlyMap<string, string>;
   franjas?: Region[][];
 }

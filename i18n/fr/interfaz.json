@@ -228,6 +228,9 @@
   "subdividirEpocas": "Subdiviser la chronologie par époque",
   "capaLineasVida": "Lignes de vie",
   "separarTipos": "Regrouper par type de tradition",
-  "retirarTerritoriosOcultos": "Retirer les territoires masqués du graphique",
-  "retirarCategoriasVacias": "Retirer les catégories vides de l’axe"
+  "capasTiempo": "Chronologie",
+  "capasAgrupacion": "Regroupement",
+  "capasApariencia": "Apparence",
+  "capasVisibilidad": "Visibilité",
+  "sinAgrupar": "Sans regroupement"
 }

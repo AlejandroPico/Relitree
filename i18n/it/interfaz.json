@@ -228,6 +228,9 @@
   "subdividirEpocas": "Suddividi la cronologia per epoche",
   "capaLineasVida": "Linee di vita",
   "separarTipos": "Raggruppa per tipo di tradizione",
-  "retirarTerritoriosOcultos": "Rimuovi dal grafico i territori nascosti",
-  "retirarCategoriasVacias": "Rimuovi dall’asse le categorie vuote"
+  "capasTiempo": "Cronologia",
+  "capasAgrupacion": "Raggruppamento",
+  "capasApariencia": "Aspetto",
+  "capasVisibilidad": "Visibilità",
+  "sinAgrupar": "Senza raggruppamento"
 }

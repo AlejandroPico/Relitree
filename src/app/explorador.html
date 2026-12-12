@@ -5,6 +5,7 @@
           <select [value]="agrupacionEfectiva()" (change)="agrupacion.set($any($event.target).value); zona.set(''); celda.set(null)">
             <option value="territorios" [disabled]="!estado.capaTerritorios()">{{ i18n.t('territorios') }}</option>
             <option value="familias">{{ i18n.t('porFamilia') }}</option>
+            <option value="todo">{{ i18n.t('sinAgrupar') }}</option>
           </select>
         </label>
       }
@@ -29,19 +30,19 @@
           </label>
         }
       }
-      @if (vista() === 'cronologia' || vista() === 'arcos') {
+      @if (vista() === 'cronologia' || (vista() === 'arcos' && estado.capaTerritorios())) {
         <label>{{ i18n.t('grupoVisible') }}
-          <select [value]="vista() === 'arcos' ? zonaArcos() : zonaCronologia()" (change)="cambiarZona($any($event.target).value)">
+          <select [value]="vista() === 'arcos' ? zonaArcosVisible() : zonaCronologia()" (change)="cambiarZona($any($event.target).value)">
             <option value="">{{ i18n.t('todo') }}</option>
             @if (vista() === 'arcos') {
-              @for (r of d.regiones; track r.id) { <option [value]="r.id" [selected]="r.id === zonaArcos()">{{ r.nombre }}</option> }
+              @for (r of regionesVisibles(); track r.id) { <option [value]="r.id" [selected]="r.id === zonaArcosVisible()">{{ r.nombre }}</option> }
             } @else {
               @for (g of grupos(); track g.id) { <option [value]="g.id">{{ g.nombre }}</option> }
             }
           </select>
         </label>
       }
-      @if (vista() === 'cronologia' || vista() === 'linajes') {
+      @if (estado.capaEjeTiempo() && (vista() === 'cronologia' || vista() === 'linajes')) {
         <label>{{ i18n.t('zoomHorizontal') }}
           <input type="range" min="100" max="800" step="1" [value]="escalaHorizontal()" (input)="escalaHorizontal.set(+$any($event.target).value)"/>
         </label>
@@ -145,19 +146,21 @@
   } @else {
 
     @if (vista() === 'cronologia' || vista() === 'linajes') {
-      @let grafico = vista() === 'cronologia' ? cronologia() : graficoLinajes();
       @let comun = vista() === 'linajes' ? linajes().comun : undefined;
       @if (vista() === 'linajes' && linajes().conjuntos.length < 2 && !comparadas().includes('*')) {
         <p class="vis-nota">{{ i18n.t('elegirDos') }}</p>
-      } @else if (!grafico.grupos.length) {
-        <p class="vis-nota">{{ i18n.t('sinEntradas') }}</p>
       } @else {
+        @if (estado.capaEjeTiempo()) {
+        @let grafico = vista() === 'cronologia' ? cronologia() : graficoLinajes();
         @let c = camaraTemporal();
-        @if (estado.capaEjeTiempo()) { <rel-regla-temporal [marcas]="marcas()" [ancho]="c.ancho"/> }
-        <div class="vis-lienzo vis-eje-fijo" [class.sin-eje-temporal]="!estado.capaEjeTiempo()" relDesplazamiento [temporal]="true" [zoomMinimo]="100" tabindex="0" [attr.aria-label]="i18n.t(vista())"
+        <rel-regla-temporal [marcas]="marcas()" [ancho]="c.ancho" [epocas]="epocas()"/>
+        <div class="vis-lienzo vis-eje-fijo" relDesplazamiento [temporal]="true" [zoomMinimo]="100" tabindex="0" [attr.aria-label]="i18n.t(vista())"
              [plano]="{ancho: anchoCronologico, alto: grafico.alto}" [escena]="vista()"
              [zoom]="escalaHorizontal()" (zoomCambio)="escalaHorizontal.set($event)" (camaraCambio)="camaraTemporal.set($event)">
           <svg class="vis-grafico vis-proyeccion-temporal" role="group" [attr.aria-label]="i18n.t(vista())">
+            @for (epoca of epocas(); track epoca.id) {
+              @if (epoca.alterna) { <rect class="vis-epoca" [attr.x]="epoca.izquierda" y="0" [attr.width]="epoca.ancho" [attr.height]="c.alto" /> }
+            }
             @for (m of marcas(); track m.anio) {
               <line class="vis-guia" [attr.x1]="m.x" [attr.x2]="m.x" y1="0" [attr.y2]="c.alto"/>
             }
@@ -173,8 +176,10 @@
                     <g class="vis-punto" role="button" tabindex="0" [attr.aria-label]="fila.r.nombre"
                        (click)="elegir(fila.r)" (keydown.enter)="elegir(fila.r)" (keydown.space)="$event.preventDefault(); elegir(fila.r)">
                       <title>{{ fila.r.nombre }} · {{ i18n.periodo(fila.r.inicio, fila.r.fin) }}</title>
-                      <line [attr.x1]="x0" [attr.x2]="x1" [attr.y1]="y" [attr.y2]="y" [attr.stroke]="color(fila.r)" [attr.stroke-width]="grosorVida(fila.r)"/>
-                      <line class="vis-impacto" [attr.x1]="x0" [attr.x2]="x1" [attr.y1]="y" [attr.y2]="y" stroke-width="14"/>
+                      @if (estado.mostrarLineasVida()) {
+                        <line [attr.x1]="x0" [attr.x2]="x1" [attr.y1]="y" [attr.y2]="y" [attr.stroke]="color(fila.r)" [attr.stroke-width]="grosorVida(fila.r)"/>
+                        <line class="vis-impacto" [attr.x1]="x0" [attr.x2]="x1" [attr.y1]="y" [attr.y2]="y" stroke-width="14"/>
+                      }
                       <circle class="vis-impacto-punto" [attr.cx]="centroSeleccionable(x0)" [attr.cy]="y" r="8"/>
                       <circle [attr.cx]="centroSeleccionable(x0)" [attr.cy]="y" r="4" [attr.fill]="color(fila.r)" [class.vis-comun]="fila.r.id === comun?.id"/>
                       <text [attr.x]="x0 > c.ancho - 190 ? x0 - 8 : x0 < 0 ? 8 : x0 + 8" [attr.y]="y - 6"
@@ -186,6 +191,24 @@
             }
           </svg>
         </div>
+        } @else {
+          <div class="vis-catalogo">
+            @for (g of gruposSinFechas(); track g.id) {
+              <section>
+                @if (g.id !== '*') { <h3 [style.color]="g.color">{{ g.nombre }}</h3> }
+                <div class="vis-catalogo-nodos">
+                  @for (r of g.elementos; track r.id) {
+                    <button class="vis-entrada" type="button" [class.actual]="estado.seleccion() === r.id"
+                      [class.vis-catalogo-comun]="comun?.id === r.id" (click)="elegir(r)">
+                      <span><i [style.background]="color(r)"></i>{{ r.nombre }}</span>
+                      <small>{{ i18n.periodo(r.inicio, r.fin) }}</small>
+                    </button>
+                  }
+                </div>
+              </section>
+            }
+          </div>
+        }
         @if (vista() === 'linajes' && linajes().cruzadas.length) {
           <details class="vis-bloque vis-vinculos-linajes">
             <summary>{{ i18n.t('enlacesEntreLinajes') }} ({{ linajes().cruzadas.length }})</summary>
@@ -299,22 +322,25 @@
       @case ('arcos') {
         @if (arcos(); as g) {
           @let c = camaraTemporal();
-          @if (estado.capaEjeTiempo()) { <rel-regla-temporal [marcas]="marcas()" [ancho]="c.ancho"/> }
+          @if (estado.capaEjeTiempo()) { <rel-regla-temporal [marcas]="marcas()" [ancho]="c.ancho" [epocas]="epocas()"/> }
           @let resalte = resalteArcos();
           <div class="vis-lienzo vis-eje-fijo" [class.sin-eje-temporal]="!estado.capaEjeTiempo()" relDesplazamiento [temporal]="true" [zoomMinimo]="100" [zoomMaximo]="3200" [margenX]="24"
-               [plano]="{ancho: 1100, alto: g.alto}"
-               [escena]="zonaArcos()" (camaraCambio)="camaraTemporal.set($event)" tabindex="0" [attr.aria-label]="i18n.t('arcos')">
+               [plano]="{ancho: g.ancho, alto: g.alto}"
+               [escena]="zonaArcosVisible() + ':' + estado.capaEjeTiempo()" (camaraCambio)="camaraTemporal.set($event)" tabindex="0" [attr.aria-label]="i18n.t('arcos')">
             <svg class="vis-grafico vis-proyeccion-temporal" role="group" [attr.aria-label]="i18n.t('arcos')" (click)="estado.elegir(null)">
               <defs>
                 <marker id="flecha-arco" viewBox="0 0 8 8" refX="7" refY="4" markerUnits="userSpaceOnUse" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
                   <path d="M0 0L8 4 0 8Z" fill="currentColor"/>
                 </marker>
               </defs>
+              @for (epoca of epocas(); track epoca.id) {
+                @if (epoca.alterna) { <rect class="vis-epoca" [attr.x]="epoca.izquierda" y="0" [attr.width]="epoca.ancho" [attr.height]="c.alto" /> }
+              }
               @for (m of marcas(); track m.anio) {
                 <line class="vis-guia" [attr.x1]="m.x" [attr.x2]="m.x" y1="0" [attr.y2]="c.alto"/>
               }
               <g [attr.transform]="'translate(0 ' + c.y + ')'">
-                <line class="vis-guia" [attr.x1]="xPantalla(0)" [attr.x2]="xPantalla(1100)" y1="206" y2="206"/>
+                <line class="vis-guia" [attr.x1]="xPantalla(0)" [attr.x2]="xPantalla(g.ancho)" y1="206" y2="206"/>
                 @for (e of enlacesArcos(); track e.rel) {
                   @let a = xPantalla(e.a);
                   @let b = xPantalla(e.b);

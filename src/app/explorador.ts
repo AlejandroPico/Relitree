@@ -8,10 +8,10 @@ import { Grupo, NodoGrafo, POR_FECHA, ascendencia, cronograma, dibujarGrafo, mar
 import { CamaraTemporal, Desplazamiento } from './desplazamiento';
 import { ReglaTemporal } from './regla-temporal';
 
-import { CONJUNTOS, MARCADORES, enlacesVisibles } from './atlas-analisis';
+import { CONJUNTOS, EPOCAS_ATLAS, MARCADORES, enlacesVisibles } from './atlas-analisis';
 
 const ANCHO_CRONOLOGICO = 1120;
-type Agrupacion = 'territorios' | 'familias' | 'tradiciones' | 'aspectos';
+type Agrupacion = 'territorios' | 'familias' | 'tradiciones' | 'aspectos' | 'todo';
 
 @Component({
   selector: 'app-explorador',
@@ -28,12 +28,15 @@ export class Explorador {
   readonly i18n = inject(I18n);
   readonly ui = UI;
   readonly vista = this.estado.visualizacion;
-  readonly esSuperficieInteractiva = computed(() =>
-    ['cronologia', 'linajes', 'grafo', 'mapa', 'arcos', 'matriz', 'paralelas'].some(vista => vista === this.vista()));
+  readonly esSuperficieInteractiva = computed(() => {
+    const vista = this.vista();
+    return vista === 'cronologia' || vista === 'linajes' ? this.estado.capaEjeTiempo() :
+      ['grafo', 'mapa', 'arcos', 'matriz', 'paralelas'].includes(vista);
+  });
 
   readonly hoy = this.d.marcas[0];
   readonly minimo = this.d.marcas.at(-1)!;
-  readonly agrupacion = signal<'territorios' | 'familias'>('territorios');
+  readonly agrupacion = signal<'territorios' | 'familias' | 'todo'>('territorios');
   readonly zona = signal('');
   readonly zonaArcos = signal('eur');
   readonly rama = signal('');
@@ -74,7 +77,9 @@ export class Explorador {
   readonly tiposRelacion = [...new Set(this.d.relaciones.map(r => r.clase))];
   readonly visibles = computed(() => this.d.religiones.filter(r => !this.estado.ocultos().has(r.id)));
   readonly idVisibles = computed(() => new Set(this.visibles().map(r => r.id)));
-  readonly alfabeticas = computed(() => [...this.visibles()].sort((a, b) => a.nombre.localeCompare(b.nombre, this.i18n.idioma)));
+  readonly alfabeticas = computed(() => [...this.visibles()].sort((a, b) =>
+    a.nombre.localeCompare(b.nombre, this.i18n.idioma) || a.id.localeCompare(b.id)));
+  readonly regionesVisibles = computed(() => this.d.regiones.filter(r => !this.estado.regionesOff().has(r.id)));
   readonly relaciones = computed(() => {
     const ids = this.idVisibles(), influencias = this.estado.capaInfluencias();
     return enlacesVisibles(this.d.relaciones, ids, influencias);
@@ -108,7 +113,8 @@ export class Explorador {
       if (!g) {
         const region = this.d.region.get(id);
         const aspecto = por === 'aspectos' ? this.estado.gruposPorTradicion().get(r.id) : undefined;
-        g = { id, nombre: aspecto?.nombre ?? region?.nombre ?? this.d.porId.get(id)?.nombre ?? id, color: aspecto?.color ?? region?.color, elementos: [] };
+        g = { id, nombre: aspecto?.nombre ?? region?.nombre ?? this.d.porId.get(id)?.nombre ??
+          (id === '*' ? this.i18n.t('todo') : id), color: aspecto?.color ?? region?.color, elementos: [] };
         grupos.set(id, g);
       }
       g.elementos.push(r);
@@ -119,14 +125,17 @@ export class Explorador {
   }
 
   readonly agrupacionEfectiva = computed<Agrupacion>(() => this.estado.agruparAspectos() ? 'aspectos' :
-    !this.estado.capaTerritorios() ? 'familias' : this.agrupacion());
+    !this.estado.capaTerritorios() && this.agrupacion() === 'territorios' ? 'todo' : this.agrupacion());
   readonly agrupacionMatrizEfectiva = computed<Agrupacion>(() => this.estado.agruparAspectos() ? 'aspectos' :
     !this.estado.capaTerritorios() && this.agrupacionMatriz() === 'territorios' ? 'familias' : this.agrupacionMatriz());
   readonly zonaCronologia = computed(() => this.grupos().some(g => g.id === this.zona()) ? this.zona() : '');
+  readonly zonaArcosVisible = computed(() => this.estado.capaTerritorios() &&
+    this.regionesVisibles().some(r => r.id === this.zonaArcos()) ? this.zonaArcos() : '');
 
   private idGrupo(r: Religion, por: Agrupacion = this.agrupacionEfectiva()) {
     if (por === 'aspectos') return this.estado.gruposPorTradicion().get(r.id)!.id;
     if (por === 'tradiciones') return r.id;
+    if (por === 'todo') return '*';
     return por === 'territorios' ? r.region : this.cadenas.get(r.id)![0].id;
   }
 
@@ -139,8 +148,15 @@ export class Explorador {
 
   // Cronograma general con la misma escala temporal de las vistas originales.
   readonly grupos = computed(() => this.agrupar(this.visibles()));
+  readonly gruposCronologia = computed(() => this.grupos().filter(g => !this.zonaCronologia() || g.id === this.zonaCronologia()));
+  readonly gruposSinFechas = computed(() => {
+    const grupos: Grupo[] = this.vista() === 'linajes' ? this.linajes().conjuntos : this.gruposCronologia();
+    const orden = new Intl.Collator(this.i18n.idioma);
+    return grupos.map(g => ({ ...g, elementos: [...g.elementos].sort((a, b) =>
+      orden.compare(a.nombre, b.nombre) || a.id.localeCompare(b.id)) }));
+  });
   readonly densidadTemporal = computed(() => Math.min(1, (this.camaraTemporal().ancho || ANCHO_CRONOLOGICO) / ANCHO_CRONOLOGICO));
-  readonly cronologia = computed(() => cronograma(this.grupos().filter(g => !this.zonaCronologia() || g.id === this.zonaCronologia()), this.x, this.hoy, this.densidadTemporal()));
+  readonly cronologia = computed(() => cronograma(this.gruposCronologia(), this.x, this.hoy, this.densidadTemporal()));
   readonly x = (anio: number) => ANCHO_CRONOLOGICO *
     (this.d.yDe(this.minimo) - this.d.yDe(anio)) / (this.d.yDe(this.minimo) - this.d.yDe(this.hoy));
 
@@ -152,11 +168,26 @@ export class Explorador {
     return Math.max(8, Math.min(this.camaraTemporal().ancho - 8, x));
   }
   readonly marcas = computed(() => {
+    if (!this.estado.capaEjeTiempo()) return [];
     const c = this.camaraTemporal();
     const arcos = this.vista() === 'arcos' ? this.arcos() : null;
     const x = arcos?.x ?? this.x;
     return marcasAdaptativas(this.d.marcas, a => c.x + x(a) * c.escala, arcos?.inicio ?? this.minimo,
       arcos?.fin ?? this.hoy, c.ancho);
+  });
+  readonly epocas = computed(() => {
+    if (!this.estado.capaEjeTiempo() || !this.estado.capaEpocas()) return [];
+    const arcos = this.vista() === 'arcos' ? this.arcos() : null;
+    const desde = arcos?.inicio ?? this.minimo, hasta = arcos?.fin ?? this.hoy;
+    const x = arcos?.x ?? this.x;
+    return EPOCAS_ATLAS.flatMap((epoca, i) => {
+      const inicio = Math.max(desde, epoca.desde), fin = Math.min(hasta, EPOCAS_ATLAS[i + 1]?.desde ?? hasta);
+      if (fin <= inicio) return [];
+      const izquierda = Math.max(0, this.xPantalla(x(inicio)));
+      const derecha = Math.min(this.camaraTemporal().ancho, this.xPantalla(x(fin)));
+      return derecha > izquierda ? [{ id: epoca.id, nombre: this.i18n.t(epoca.id), izquierda,
+        ancho: derecha - izquierda, alterna: i % 2 !== 0 }] : [];
+    });
   });
 
   // Árbol jerárquico de las derivaciones principales. Un filtro puede dejar visible únicamente un subárbol.
@@ -279,8 +310,7 @@ export class Explorador {
   readonly corte = computed(() => this.agrupar(this.coincidencias()));
   readonly mapa = computed(() => {
     const grupos = new Map(this.agrupar(this.coincidencias(), 'territorios').map(g => [g.id, g.elementos]));
-    const off = this.estado.retirarTerritoriosOcultos() ? this.estado.regionesOff() : null;
-    return this.d.regiones.filter(r => !off?.has(r.id)).map(r => {
+    return this.regionesVisibles().map(r => {
       const [lon, lat, dx, dy] = MARCADORES[r.id];
       const elementos = grupos.get(r.id) ?? [];
       return { r, x: (lon + 180) * 2, y: (83 - lat) * 2, dx, dy, elementos,
@@ -293,35 +323,38 @@ export class Explorador {
     (this.vista() === 'arcos' ? this.zonaArcos : this.zona).set(id);
   }
   readonly arcos = computed(() => {
-    const region = this.zonaArcos();
-    const nodos = this.visibles().filter(r => !region || r.region === region).sort(POR_FECHA);
+    const region = this.zonaArcosVisible(), cronologico = this.estado.capaEjeTiempo();
+    const nodos = (cronologico ? [...this.visibles()].sort(POR_FECHA) : this.alfabeticas())
+      .filter(r => !region || r.region === region);
     if (!nodos.length) return null;
     const ids = new Set(nodos.map(r => r.id));
-    const fin = nodos.at(-1)!.inicio;
-    const inicio = Math.min(nodos[0].inicio, fin - 1);
+    const fin = cronologico ? nodos.at(-1)!.inicio : this.hoy;
+    const inicio = cronologico ? Math.min(nodos[0].inicio, fin - 1) : this.minimo;
+    const ancho = cronologico ? 1100 : Math.max(1100, nodos.length * 22);
     const x = (a: number) => 1100 * (this.d.yDe(inicio) - this.d.yDe(a)) / Math.max(.01, this.d.yDe(inicio) - this.d.yDe(fin));
-    const porFechas = new Map<string, { a: number; b: number; rel: Relacion }[]>();
+    const posiciones = new Map(nodos.map((r, i) => [r.id, cronologico ? x(r.inicio) : (i + .5) * ancho / nodos.length]));
+    const porPosicion = new Map<string, { a: number; b: number; rel: Relacion }[]>();
     for (const rel of this.enlacesFiltrados()) {
       if (!ids.has(rel.origen) || !ids.has(rel.destino)) continue;
-      const a = x(this.d.porId.get(rel.origen)!.inicio), b = x(this.d.porId.get(rel.destino)!.inicio);
+      const a = posiciones.get(rel.origen)!, b = posiciones.get(rel.destino)!;
       const clave = Math.min(a, b) + ':' + Math.max(a, b);
-      const grupo = porFechas.get(clave) ?? [];
+      const grupo = porPosicion.get(clave) ?? [];
       grupo.push({ a, b, rel });
-      porFechas.set(clave, grupo);
+      porPosicion.set(clave, grupo);
     }
-    const enlaces = [...porFechas.values()].flatMap(grupo => {
+    const enlaces = [...porPosicion.values()].flatMap(grupo => {
       const separacion = Math.min(10, 58 / Math.max(1, grupo.length - 1));
       return grupo.map((e, i) => ({ ...e, separacion: (i - (grupo.length - 1) / 2) * separacion }));
     });
     const ocupados: number[] = [];
     const puntos = nodos.map(r => {
-      const px = x(r.inicio);
+      const px = posiciones.get(r.id)!;
       let fila = ocupados.findIndex(ultimo => px - ultimo > 13);
       if (fila < 0) fila = ocupados.length;
       ocupados[fila] = px;
       return { r, x: px, y: 246 + fila * 15 };
     });
-    return { enlaces, puntos, inicio, fin, x, alto: 265 + ocupados.length * 15 };
+    return { enlaces, puntos, inicio, fin, x, ancho, alto: 265 + ocupados.length * 15 };
   });
 
   readonly seleccionArcos = computed(() => {
@@ -390,7 +423,7 @@ export class Explorador {
     const territorios = this.estado.capaTerritorios();
     const categorias = porAspectos ? this.agrupar(visibles, 'aspectos') : territorios
       ? [...new Set(this.territoriosParalelos().filter(Boolean))]
-        .filter(id => !this.estado.retirarTerritoriosOcultos() || !this.estado.regionesOff().has(id))
+        .filter(id => !this.estado.regionesOff().has(id))
         .map(id => this.d.region.get(id)!)
       : [{ id: '*', nombre: this.i18n.t('todo'), color: 'var(--acento)' }];
     const grupos = categorias.map(r => ({

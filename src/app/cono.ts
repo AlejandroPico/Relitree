@@ -41,15 +41,18 @@ export class Cono {
   private readonly datos = inject(Datos);
   private readonly estado = inject(Estado);
   private readonly lienzo = viewChild.required<ElementRef<HTMLCanvasElement>>('superficie');
-  private readonly limites = {
+  private readonly limitesHistoricos = {
     presente: this.datos.yDe(this.datos.marcas[0]),
     pasado: this.datos.yDe(this.datos.marcas.at(-1)!),
   };
+  private readonly limites = computed(() => this.estado.capaEjeTiempo() ? this.limitesHistoricos :
+    { presente: 0, pasado: this.estado.trazado().alto ?? 1 });
   private readonly escena = computed(() => {
     const fuentes = this.estado.capaFuentesCono();
     const relaciones = fuentes ? this.datos.relaciones : this.datos.relaciones.filter(r => r.principal || r.clase === 'influencia');
-    const puentes = this.estado.capaLineasVida() && this.estado.capaPuentes() ? this.estado.ocultos() : null;
-    return dibujarCono(this.estado.trazado(), relaciones, this.limites, anio => this.datos.yDe(anio), puentes);
+    const puentes = this.estado.mostrarLineasVida() && this.estado.capaPuentes() ? this.estado.ocultos() : null;
+    const calendario = this.estado.capaEjeTiempo() ? (anio: number) => this.datos.yDe(anio) : null;
+    return dibujarCono(this.estado.trazado(), relaciones, this.limites(), calendario, puentes);
   });
   private readonly punteros = new Map<number, Punto>();
   private readonly iconos = new Map<string, HTMLImageElement>();
@@ -161,7 +164,7 @@ export class Cono {
   }
 
   private pintarSuperficie(ctx: CanvasRenderingContext2D, escena: EscenaCono, proyectar: Proyectar, tenue: string): void {
-    const { pasado, presente } = this.limites;
+    const { pasado, presente } = this.limites();
     const malla = [];
     for (const sector of escena.sectores) {
       const base = proyectar(escena.superficie(sector.desde, pasado));
@@ -196,7 +199,7 @@ export class Cono {
 
   private proyectarTrazos(escena: EscenaCono, proyectar: Proyectar): TrazoPantalla[] {
     const ocultos = this.estado.ocultos(), influencias = this.estado.capaInfluencias();
-    const vidas = this.estado.capaLineasVida();
+    const vidas = this.estado.mostrarLineasVida();
     return escena.trazos.flatMap(trazo => {
       if (!vidas && (trazo.clase === 'vida' || trazo.clase === 'extension')) return [];
       if (ocultos.has(trazo.id) || (trazo.relacion && ocultos.has(trazo.relacion.origen)) ||
@@ -339,11 +342,11 @@ export class Cono {
 
   private pintarFechas(ctx: CanvasRenderingContext2D, escena: EscenaCono, proyectar: Proyectar,
                        colores: { fondo: string; tenue: string }, ancho: number, alto: number, escala: number): void {
+    if (!this.estado.capaEjeTiempo()) return;
     const guiado = this.estado.capaRejilla();
-    const rotular = this.estado.capaEjeTiempo();
     const epocas = this.estado.epocasTiempo();
-    if (!guiado && !rotular && !epocas.length) return;
-    const rango = this.limites.pasado - this.limites.presente;
+    const { pasado, presente } = this.limites();
+    const rango = pasado - presente;
     const marcas = this.datos.marcasUniformes(rango * 20 / escala);
     // El lado izquierdo de la proyección queda fijo al girar el cono.
     const meridiano = -this.giro - Math.PI / 2;
@@ -360,16 +363,14 @@ export class Cono {
       ctx.lineWidth = 1.4;
       ctx.stroke();
       ctx.globalAlpha = 1;
-      if (rotular) {
-        const p = proyectar(escena.superficie(meridiano, epoca.hasta));
-        if (p.y > 50 && p.y < alto - 13) {
-          const x = Math.max(ctx.measureText(epoca.nombre).width + 7, p.x - 12);
-          ctx.strokeStyle = colores.fondo;
-          ctx.lineWidth = 3;
-          ctx.strokeText(epoca.nombre, x, p.y - 7);
-          ctx.fillText(epoca.nombre, x, p.y - 7);
-          alturas.push(p.y - 7);
-        }
+      const p = proyectar(escena.superficie(meridiano, epoca.hasta));
+      if (p.y > 50 && p.y < alto - 13) {
+        const x = Math.max(ctx.measureText(epoca.nombre).width + 7, p.x - 12);
+        ctx.strokeStyle = colores.fondo;
+        ctx.lineWidth = 3;
+        ctx.strokeText(epoca.nombre, x, p.y - 7);
+        ctx.fillText(epoca.nombre, x, p.y - 7);
+        alturas.push(p.y - 7);
       }
     }
     for (const { y, anio, aproximada } of marcas) {
@@ -384,7 +385,6 @@ export class Cono {
         ctx.stroke();
         ctx.globalAlpha = 1;
       }
-      if (!rotular) continue;
       const etiqueta = (aproximada ? '≈ ' : '') + this.i18n.anio(anio);
       const x = Math.max(ctx.measureText(etiqueta).width + 7, p.x - 7);
       ctx.lineWidth = 3;
@@ -402,7 +402,7 @@ export class Cono {
         const pasos = Math.max(2, Math.ceil((s.hasta - s.desde) * 18));
         const puntos = Array.from({ length: pasos + 1 }, (_, i) =>
           proyectar(escena.superficie(s.desde + (s.hasta - s.desde) * i / pasos,
-            this.limites.presente, .022 + nivel * .035)));
+            this.limites().presente, .022 + nivel * .035)));
         this.trazar(ctx, puntos);
         ctx.strokeStyle = s.region.color;
         ctx.stroke();
@@ -420,7 +420,7 @@ export class Cono {
     ctx.strokeStyle = fondo;
     const rotulos = escena.sectores.map(sector => ({
       sector,
-      p: proyectar(escena.superficie((sector.desde + sector.hasta) / 2, this.limites.presente, .15)),
+      p: proyectar(escena.superficie((sector.desde + sector.hasta) / 2, this.limites().presente, .15)),
     })).sort((a, b) => b.p.z - a.p.z);
     const huecos: { x: number; y: number; mitad: number }[] = [];
     for (const { sector, p } of rotulos) {
@@ -496,7 +496,7 @@ export class Cono {
 
   private desplazarTiempo(dy: number): void {
     const { clientWidth, clientHeight } = this.lienzo().nativeElement;
-    const { presente, pasado } = this.limites, superficie = this.escena().superficie;
+    const { presente, pasado } = this.limites(), superficie = this.escena().superficie;
     const escala = this.escalaProyeccion(clientWidth, clientHeight);
     this.objetivoY = acotar(this.objetivoY + dy / Math.max(1, escala),
       superficie(0, pasado).y, superficie(0, presente).y);
