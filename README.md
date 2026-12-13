@@ -1,5 +1,9 @@
 # Relitree
 
+**Versión 1.8.63**
+
+La entrega 36.2 amplía Deidades hindúes (II) con Los Navagraha, Los Dikpala, Las Matrikas y diosas madres, y Ríos sagrados: Ganga, Yamuna, Sarasvati. Los cuatro estudios incorporan dieciséis esquemas y amplían los seis temas comparativos de E01.
+
 **Versión 1.8.62**
 
 La entrega 36.1 abre Deidades hindúes (II) con Indra y los dioses védicos, Agni, Soma y Surya, Varuna, Mitra y los Adityas, y Yama y los dioses del inframundo. Los cuatro estudios incorporan dieciséis esquemas y se enlazan desde El hinduismo por épocas. Se amplían los seis temas comparativos de E01.

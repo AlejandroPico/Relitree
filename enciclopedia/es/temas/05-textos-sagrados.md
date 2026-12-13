@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 6759
+palabras: 6801
 fuentes:
   - "https://obnb.uk/p16707532-the-rigveda-the-earliest-religious-poetry-of-india"
   - "https://fid4sa-repository.ub.uni-heidelberg.de/110/1/VedicCanon_1997.pdf"
@@ -416,6 +416,10 @@ fuentes:
   - "https://iucat.iu.edu/iub/1661355"
   - "https://academic.oup.com/book/33632/chapter-abstract/288153869"
   - "https://academic.oup.com/book/50014/chapter-abstract/422709273"
+  - "https://wellcomecollection.org/works/f4q3yqux"
+  - "https://www.shin-ibs.edu/documents/pwj3-20/2.6_Mak.pdf"
+  - "https://repository.dl.itc.u-tokyo.ac.jp/record/26901/files/ioc160014.pdf#page=2"
+  - "https://www.wisdomlib.org/hinduism/book/the-bhagavata-purana"
 ---
 
 # Textos sagrados del mundo comparados
@@ -1032,6 +1036,10 @@ En el [[hinduismo/deidades-i/kartikeya-murugan|culto de Murugan]], el *Paripā�
 
 Los himnos a [[hinduismo/deidades-ii/indra-y-los-dioses-vedicos|Indra]] recuerdan una hazaña para pedir ayuda. El libro noveno da protagonismo a [[hinduismo/deidades-ii/agni-soma-y-surya|Soma]] en su purificación. Los himnos a [[hinduismo/deidades-ii/varuna-mitra-y-los-adityas|Mitra y Varuṇa]] cambian de destinatario y de escala. El [[hinduismo/deidades-ii/yama-y-los-dioses-del-inframundo|camino de Yama]] aparece en los textos funerarios, y en la *Katha Upanishad* la Muerte responde a Naciketas. [381, 397, 398, 399, 400]
 
+## Astros, Madres y ríos en los textos hindúes
+
+Los [[hinduismo/deidades-ii/los-navagraha|Navagraha]] se documentan en tratados astrales y textos de culto. El *Devīmāhātmya* presenta las potencias reunidas que se estudian en [[hinduismo/deidades-ii/las-matrikas-y-diosas-madres|Las Matrikas y diosas madres]]. El *Rigveda* nombra a [[hinduismo/deidades-ii/rios-sagrados-ganga-yamuna-sarasvati|Gaṅgā, Yamunā y Sarasvatī]], cuyas historias se amplían en epopeyas y Puranas. [371, 381, 396, 401, 402, 403, 404]
+
 
 ## Fuentes
 
@@ -1460,3 +1468,7 @@ Los himnos a [[hinduismo/deidades-ii/indra-y-los-dioses-vedicos|Indra]] recuerda
 398. Joel P. Brereton. [The Ṛgvedic Ādityas](https://iucat.iu.edu/iub/1661355).
 399. Stephanie W. Jamison y Joel P. Brereton. [Eschatology, introducción a The Rigveda](https://academic.oup.com/book/33632/chapter-abstract/288153869).
 400. Patrick Olivelle. [Katha Upanisad, edición comentada](https://academic.oup.com/book/50014/chapter-abstract/422709273).
+401. David Pingree. [Jyotiḥśāstra: Astral and Mathematical Literature](https://wellcomecollection.org/works/f4q3yqux).
+402. Bill M. Mak. [The Transmission of the Grahamātṛkādhāraṇī and Other Buddhist Planetary Astral Texts](https://www.shin-ibs.edu/documents/pwj3-20/2.6_Mak.pdf).
+403. Jae-Eun Shin. [From Mātṛgaṇa to Sapta Mātṛkās: Brahmanical Transfiguration of Autochthonous Goddesses](https://repository.dl.itc.u-tokyo.ac.jp/record/26901/files/ioc160014.pdf#page=2).
+404. G. V. Tagare, trad. [The Bhāgavata Purāṇa](https://www.wisdomlib.org/hinduism/book/the-bhagavata-purana).

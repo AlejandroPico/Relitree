@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 6281
+palabras: 6331
 fuentes:
   - "https://www.pewresearch.org/religion/2025/06/09/hindu-population-change/"
   - "https://pluralism.org/hinduism"
@@ -407,6 +407,13 @@ fuentes:
   - "https://books.google.com/books?id=uGVgQgAACAAJ"
   - "https://www.metmuseum.org/art/collection/search/72310"
   - "https://collections.lacma.org/object/29827"
+  - "https://assumptionjournal.au.edu/index.php/PrajnaVihara/article/view/7336"
+  - "https://thirunallarutemple.org/"
+  - "https://publishing.cdlib.org/ucpressebooks/public/book/mesocosm-hinduism-and-the-organization-of-a-traditional-newar-city-in-nepal.html"
+  - "https://heiup.uni-heidelberg.de/catalog/view/1246/2128/106757#page=5"
+  - "https://doi.org/10.1525/9780520916296-010"
+  - "https://ich.unesco.org/en/RL/kumbh-mela-01258"
+  - "https://prayagraj.nic.in/tourist-place/sangam/"
 ---
 
 # Mapa religioso actual: demografía y tendencias
@@ -983,6 +990,10 @@ Las seis moradas de [[hinduismo/deidades-i/kartikeya-murugan|Murugan]] enlazan c
 
 El [[hinduismo/deidades-ii/agni-soma-y-surya|Agnicayana]] de Kerala de 1975 se conserva en un registro audiovisual, y el templo solar de Konarak conserva el motivo del carro en la arquitectura. Los estudios de [[hinduismo/deidades-ii/yama-y-los-dioses-del-inframundo|la muerte en Varanasi]] permiten seguir un centro de peregrinación funeraria. Las piezas de [[hinduismo/deidades-ii/varuna-mitra-y-los-adityas|Varuṇa]] muestran cómo la procedencia de un objeto contribuye a situar sus atributos. [385, 386, 387, 388, 389]
 
+## El delta del Kaveri, Bhaktapur y la confluencia de Prayagraj
+
+El circuito de los [[hinduismo/deidades-ii/los-navagraha|Navagraha]] enlaza templos del delta del Kaveri y de Karaikal. En Bhaktapur, las [[hinduismo/deidades-ii/las-matrikas-y-diosas-madres|ocho Madres]] forman una red de santuarios que se estudia en relación con su perímetro urbano. La [[hinduismo/deidades-ii/rios-sagrados-ganga-yamuna-sarasvati|Triveṇī Saṅgam]] reúne el Ganges y el Yamuna visibles y la Sarasvatī reconocida en el culto. [390, 391, 392, 393, 394, 395, 396]
+
 
 ## Fuentes
 
@@ -1402,3 +1413,10 @@ El [[hinduismo/deidades-ii/agni-soma-y-surya|Agnicayana]] de Kerala de 1975 se c
 387. Jonathan P. Parry. [Death in Banaras](https://books.google.com/books?id=uGVgQgAACAAJ).
 388. The Metropolitan Museum of Art. [Varuna, Lord of Knowledge; Regent of the West](https://www.metmuseum.org/art/collection/search/72310).
 389. Los Angeles County Museum of Art. [Varuna, God of Waters](https://collections.lacma.org/object/29827).
+390. Kesava Rajarajan. [Śvetāraṇya of South Indian Śaivism](https://assumptionjournal.au.edu/index.php/PrajnaVihara/article/view/7336).
+391. Sri Dharbaranyeswaraswamy Devasthanam. [Thirunallar Sri Saneeswara Bhagawan Temple](https://thirunallarutemple.org/).
+392. Robert I. Levy y Kedar Raj Rajopadhyaya. [Mesocosm: Hinduism and the Organization of a Traditional Newar City in Nepal](https://publishing.cdlib.org/ucpressebooks/public/book/mesocosm-hinduism-and-the-organization-of-a-traditional-newar-city-in-nepal.html).
+393. Heidelberg University Publishing. [Mapa de santuarios y casas de las ocho Madres de Bhaktapur, según Niels Gutschow](https://heiup.uni-heidelberg.de/catalog/view/1246/2128/106757#page=5).
+394. Diana L. Eck. [Gaṅgā: The Goddess Ganges in Hindu Sacred Geography](https://doi.org/10.1525/9780520916296-010).
+395. UNESCO. [Kumbh Mela](https://ich.unesco.org/en/RL/kumbh-mela-01258).
+396. Distrito de Prayagraj, Uttar Pradesh. [Kumbh Mela and Sangam](https://prayagraj.nic.in/tourist-place/sangam/).

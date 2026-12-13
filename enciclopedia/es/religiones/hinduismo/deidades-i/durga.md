@@ -1,7 +1,7 @@
 ---
 estado: completo
 fase: E35
-palabras: 5002
+palabras: 5025
 orden: 10
 ficha_resumen: {"Nombre": "Durgā, protectora y vencedora de Mahiṣa", "Texto": "Los tres episodios del Devīmāhātmya", "Fiestas": "Durgā Pūjā, Navarātri, garba y Dasara"}
 fuentes:
@@ -18,6 +18,8 @@ fuentes:
   - "https://academic.oup.com/book/36659"
   - "https://mysore.nic.in/en/tourist-place/chamunid-hill/"
   - "https://ich.unesco.org/en/RL/ramlila-the-traditional-performance-of-the-ramayana-00110"
+  - "https://repository.dl.itc.u-tokyo.ac.jp/record/26901/files/ioc160014.pdf#page=2"
+  - "https://collections.lacma.org/object/40694"
 ---
 
 # Durga
@@ -174,6 +176,9 @@ En una asociación de la diáspora pueden mantenerse los nombres de las jornadas
 
 La protección aparece así en espacios domésticos, urbanos y de santuario donde se realizan actividades diferentes. El dueño de una estampa puede reconocer a la Diosa en la escena de victoria. La persona que prepara una lectura dispone de un calendario y un texto cuyos tiempos se aprenden. Quien asiste a la despedida de la imagen participa de una relación distinta con la misma figura. Reconocer cada situación permite asociar las fuentes con el tipo de experiencia que documentan y seguir la persistencia de los atributos de Durgā en contextos cambiantes. [1, 5, 6, 8, 9, 10, 11]
 
+[[hinduismo/deidades-ii/las-matrikas-y-diosas-madres|Las Matrikas y diosas madres]] identifica las potencias del tercer episodio y sigue sus variantes como series de madres en templos y santuarios. [1, 14, 15]
+
+
 ## Fuentes
 
 1. Thomas B. Coburn. [Encountering the Goddess: A Translation of the Devī-māhātmya and a Study of Its Interpretation](https://wellcomecollection.org/works/bg6s96v2).
@@ -189,3 +194,5 @@ La protección aparece así en espacios domésticos, urbanos y de santuario dond
 11. Gavin Flood, ed. [The Oxford History of Hinduism: Hindu Practice](https://academic.oup.com/book/36659).
 12. Distrito de Mysuru. [Chamundi Hill y templo de Cāmuṇḍeśvarī](https://mysore.nic.in/en/tourist-place/chamunid-hill/).
 13. UNESCO. [Ramlila, the Traditional Performance of the Ramayana](https://ich.unesco.org/en/RL/ramlila-the-traditional-performance-of-the-ramayana-00110).
+14. Jae-Eun Shin. [From Mātṛgaṇa to Sapta Mātṛkās: Brahmanical Transfiguration of Autochthonous Goddesses](https://repository.dl.itc.u-tokyo.ac.jp/record/26901/files/ioc160014.pdf#page=2).
+15. Los Angeles County Museum of Art. [The Seven Mother Goddesses Flanked by Shiva-Virabhadra and Ganesha](https://collections.lacma.org/object/40694).

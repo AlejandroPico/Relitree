@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 6139
+palabras: 6187
 fuentes:
   - "https://books.google.com/books?vid=ISBN0521438780"
   - "https://academic.oup.com/book/36659"
@@ -355,6 +355,11 @@ fuentes:
   - "https://academic.oup.com/book/50014"
   - "https://books.google.com/books?id=uGVgQgAACAAJ"
   - "https://en.wikisource.org/wiki/Atharva-Veda_Samhita/Book_XVIII"
+  - "https://wellcomecollection.org/works/f4q3yqux"
+  - "https://doi.org/10.1093/obo/9780195399318-0109"
+  - "https://publishing.cdlib.org/ucpressebooks/public/book/mesocosm-hinduism-and-the-organization-of-a-traditional-newar-city-in-nepal.html"
+  - "https://heiup.uni-heidelberg.de/catalog/view/1246/2128/106757#page=5"
+  - "https://prayagraj.nic.in/tourist-place/sangam/"
 ---
 
 # Calendarios y festividades del mundo
@@ -941,6 +946,10 @@ Thaipusam reúne peregrinación y voto en comunidades de [[hinduismo/deidades-i/
 
 En el culto védico las horas de recitación y ofrenda ayudan a seguir a [[hinduismo/deidades-ii/agni-soma-y-surya|Agni, Soma y las figuras solares]]. La *Bṛhadāraṇyaka Upaniṣad* interpreta los doce [[hinduismo/deidades-ii/varuna-mitra-y-los-adityas|Ādityas]] mediante los meses del año. Las [[hinduismo/deidades-ii/yama-y-los-dioses-del-inframundo|prácticas vinculadas a los antepasados]] organizan obligaciones en torno al tiempo que ha pasado desde la muerte y a ocasiones periódicas. [338, 339, 340, 341, 342, 343]
 
+## Semana planetaria, recorridos y Kumbh Mela
+
+Los siete primeros [[hinduismo/deidades-ii/los-navagraha|Navagraha]] dan nombre a los días en la secuencia semanal más difundida. Los recorridos de las [[hinduismo/deidades-ii/las-matrikas-y-diosas-madres|Madres de Bhaktapur]] vinculan el calendario con sus casas y santuarios. En el [[hinduismo/deidades-ii/rios-sagrados-ganga-yamuna-sarasvati|Kumbh Mela de Prayagraj]], las fechas señaladas orientan el baño y otras prácticas en la confluencia. [315, 344, 345, 346, 347, 348]
+
 
 ## Fuentes
 
@@ -1310,3 +1319,8 @@ En el culto védico las horas de recitación y ofrenda ayudan a seguir a [[hindu
 341. Patrick Olivelle. [The Early Upanisads: Annotated Text and Translation](https://academic.oup.com/book/50014).
 342. Jonathan P. Parry. [Death in Banaras](https://books.google.com/books?id=uGVgQgAACAAJ).
 343. William Dwight Whitney, trad., y Charles Rockwell Lanman, ed. [Atharva-Veda Saṃhitā, libro XVIII](https://en.wikisource.org/wiki/Atharva-Veda_Samhita/Book_XVIII).
+344. David Pingree. [Jyotiḥśāstra: Astral and Mathematical Literature](https://wellcomecollection.org/works/f4q3yqux).
+345. Martin Gansten. [Astrology, Oxford Bibliographies in Hinduism](https://doi.org/10.1093/obo/9780195399318-0109).
+346. Robert I. Levy y Kedar Raj Rajopadhyaya. [Mesocosm: Hinduism and the Organization of a Traditional Newar City in Nepal](https://publishing.cdlib.org/ucpressebooks/public/book/mesocosm-hinduism-and-the-organization-of-a-traditional-newar-city-in-nepal.html).
+347. Heidelberg University Publishing. [Mapa de santuarios y casas de las ocho Madres de Bhaktapur, según Niels Gutschow](https://heiup.uni-heidelberg.de/catalog/view/1246/2128/106757#page=5).
+348. Distrito de Prayagraj, Uttar Pradesh. [Kumbh Mela and Sangam](https://prayagraj.nic.in/tourist-place/sangam/).

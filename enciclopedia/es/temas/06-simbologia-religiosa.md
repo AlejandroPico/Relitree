@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 6246
+palabras: 6297
 fuentes:
   - "https://academic.oup.com/book/50014/chapter-abstract/422709244"
   - "https://gretil.sub.uni-goettingen.de/gretil.htm"
@@ -377,6 +377,14 @@ fuentes:
   - "https://gretil.sub.uni-goettingen.de/gretil_elib/Mac897__Macdonell_VedicMythology.pdf"
   - "https://www.metmuseum.org/art/collection/search/72310"
   - "https://searchcollection.asianart.org/objects/12477/the-hindu-deity-yama-seated-on-a-buffalo"
+  - "https://www.carc.ox.ac.uk/XDB/DMS/Classical%20Art%20and%20Ancient%20India%20e-Book.pdf#page=124"
+  - "https://collections.lacma.org/object/98691"
+  - "https://indike.org/pramana/ins.art.banerjea-1941.c19.s2.1"
+  - "https://doi.org/10.1093/obo/9780195399318-0003"
+  - "https://nationalmuseumindia.gov.in/uploads/collections/1611221928_Saptamatrika.pdf"
+  - "https://collections.lacma.org/object/40694"
+  - "https://doi.org/10.1525/9780520916296-010"
+  - "https://www.clevelandart.org/art/1966.119"
 ---
 
 # Simbología religiosa comparada
@@ -955,6 +963,10 @@ La lanza y el pavo real figuran entre los atributos de [[hinduismo/deidades-i/ka
 
 El *vajra* identifica la victoria de [[hinduismo/deidades-ii/indra-y-los-dioses-vedicos|Indra]] sobre Vṛtra. [[hinduismo/deidades-ii/agni-soma-y-surya|Agni y Sūrya]] permiten comparar el fuego mediador y el carro solar. El lazo de [[hinduismo/deidades-ii/varuna-mitra-y-los-adityas|Varuṇa]] expresa capacidad de sujetar y liberar. El búfalo acompaña ciertas representaciones de [[hinduismo/deidades-ii/yama-y-los-dioses-del-inframundo|Yama]]. [357, 358, 359, 360, 361, 362, 363]
 
+## Plantas de templo, hileras y portadas
+
+Un dintel de los [[hinduismo/deidades-ii/los-navagraha|Navagraha]] reúne los nueve grahas. En los [[hinduismo/deidades-ii/los-dikpala|Dikpala]], la orientación se coteja con monturas y atributos. Las [[hinduismo/deidades-ii/las-matrikas-y-diosas-madres|Matrikas]] suelen reconocerse por atributos compartidos con otros dioses y por el orden del panel. En las jambas, el *makara* y la tortuga ayudan a identificar a [[hinduismo/deidades-ii/rios-sagrados-ganga-yamuna-sarasvati|Gaṅgā y Yamunā]]. [364, 365, 366, 367, 368, 369, 370, 371]
+
 
 ## Fuentes
 
@@ -1345,3 +1357,11 @@ El *vajra* identifica la victoria de [[hinduismo/deidades-ii/indra-y-los-dioses-
 361. Arthur Anthony Macdonell. [Vedic Mythology](https://gretil.sub.uni-goettingen.de/gretil_elib/Mac897__Macdonell_VedicMythology.pdf).
 362. The Metropolitan Museum of Art. [Varuna, Lord of Knowledge; Regent of the West](https://www.metmuseum.org/art/collection/search/72310).
 363. Asian Art Museum. [The Hindu Deity Yama Seated on a Buffalo](https://searchcollection.asianart.org/objects/12477/the-hindu-deity-yama-seated-on-a-buffalo).
+364. Mandira Sharma. [Exploring Navagrahas (the Nine Planets) in Indian and Graeco-Roman Art](https://www.carc.ox.ac.uk/XDB/DMS/Classical%20Art%20and%20Ancient%20India%20e-Book.pdf#page=124).
+365. Los Angeles County Museum of Art. [Lintel with the Nine Planetary Deities](https://collections.lacma.org/object/98691).
+366. Jitendra Nath Banerjea. [The Development of Hindu Iconography, sección sobre los dikpāla](https://indike.org/pramana/ins.art.banerjea-1941.c19.s2.1).
+367. Adam Hardy. [Architecture, Oxford Bibliographies in Hinduism](https://doi.org/10.1093/obo/9780195399318-0003).
+368. National Museum, Nueva Delhi. [Saptamatrika, ficha del panel](https://nationalmuseumindia.gov.in/uploads/collections/1611221928_Saptamatrika.pdf).
+369. Los Angeles County Museum of Art. [The Seven Mother Goddesses Flanked by Shiva-Virabhadra and Ganesha](https://collections.lacma.org/object/40694).
+370. Diana L. Eck. [Gaṅgā: The Goddess Ganges in Hindu Sacred Geography](https://doi.org/10.1525/9780520916296-010).
+371. Cleveland Museum of Art. [River Goddess Ganga](https://www.clevelandart.org/art/1966.119).

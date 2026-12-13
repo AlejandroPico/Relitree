@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 6321
+palabras: 6374
 fuentes:
   - "https://fid4sa-repository.ub.uni-heidelberg.de/110/1/VedicCanon_1997.pdf"
   - "https://ich.unesco.org/en/RL/vedic-chanting-00062"
@@ -469,6 +469,17 @@ fuentes:
   - "https://cswr.hds.harvard.edu/publications/psychedelic-intersections/soma-question-gerety"
   - "https://www.iranicaonline.org/articles/haoma-i/"
   - "https://www.iranicaonline.org/articles/jamsid-i/"
+  - "https://www.carc.ox.ac.uk/XDB/DMS/Classical%20Art%20and%20Ancient%20India%20e-Book.pdf#page=124"
+  - "https://collections.lacma.org/object/98691"
+  - "https://indike.org/pramana/ins.art.banerjea-1941.c19.s2.1"
+  - "https://ignca.gov.in/Asi_data/70875.pdf#page=168"
+  - "https://doi.org/10.1093/obo/9780195399318-0003"
+  - "https://repository.dl.itc.u-tokyo.ac.jp/record/26901/files/ioc160014.pdf#page=2"
+  - "https://zenodo.org/records/3359644"
+  - "https://publishing.cdlib.org/ucpressebooks/public/book/mesocosm-hinduism-and-the-organization-of-a-traditional-newar-city-in-nepal.html"
+  - "https://www.nature.com/articles/s41467-017-01643-9"
+  - "https://doi.org/10.1073/pnas.1112743109"
+  - "https://www.nature.com/articles/s41598-019-53489-4"
 ---
 
 # Historia del estudio de las religiones
@@ -1065,6 +1076,10 @@ El culto de [[hinduismo/deidades-i/durga|Durgā]] se ha estudiado en relación c
 
 El tratado de Hatti y Mitanni contiene nombres comparados con [[hinduismo/deidades-ii/indra-y-los-dioses-vedicos|Indra y los Nāsatyas]] y con [[hinduismo/deidades-ii/varuna-mitra-y-los-adityas|Mitra y Varuṇa]]. La investigación compara también [[hinduismo/deidades-ii/agni-soma-y-surya|Soma y haoma]], y [[hinduismo/deidades-ii/yama-y-los-dioses-del-inframundo|Yama y Yima]]. Cada parecido se evalúa con la lengua, la procedencia y la función del testimonio que lo conserva. [442, 443, 444, 445, 446, 447]
 
+## Objetos de templo, mapas rituales y cauces antiguos
+
+Los estudios comparativos de los [[hinduismo/deidades-ii/los-navagraha|Navagraha]] y los [[hinduismo/deidades-ii/los-dikpala|guardianes direccionales]] cotejan la procedencia y el lugar de las figuras en sus programas. Las [[hinduismo/deidades-ii/las-matrikas-y-diosas-madres|Matrikas]] se estudian mediante listas, inscripciones y paneles. En el caso de [[hinduismo/deidades-ii/rios-sagrados-ganga-yamuna-sarasvati|Sarasvatī]], la filología analiza el nombre en los himnos y la geomorfología reconstruye los episodios fluviales de Ghaggar-Hakra. [421, 448, 449, 450, 451, 452, 453, 454, 455, 456, 457, 458]
+
 
 ## Fuentes
 
@@ -1545,3 +1560,14 @@ El tratado de Hatti y Mitanni contiene nombres comparados con [[hinduismo/deidad
 445. Finnian M. M. Gerety. [The Soma Question: Interrogating the History of Psychedelics with Sanskrit Mantras](https://cswr.hds.harvard.edu/publications/psychedelic-intersections/soma-question-gerety).
 446. Encyclopaedia Iranica. [Haoma, sección Botany](https://www.iranicaonline.org/articles/haoma-i/).
 447. Encyclopaedia Iranica. [Jamšid, sección Myth of Jamšid](https://www.iranicaonline.org/articles/jamsid-i/).
+448. Mandira Sharma. [Exploring Navagrahas (the Nine Planets) in Indian and Graeco-Roman Art](https://www.carc.ox.ac.uk/XDB/DMS/Classical%20Art%20and%20Ancient%20India%20e-Book.pdf#page=124).
+449. Los Angeles County Museum of Art. [Lintel with the Nine Planetary Deities](https://collections.lacma.org/object/98691).
+450. Jitendra Nath Banerjea. [The Development of Hindu Iconography, sección sobre los dikpāla](https://indike.org/pramana/ins.art.banerjea-1941.c19.s2.1).
+451. Indira Gandhi National Centre for the Arts, archivo digital. [The Lokapālas, apéndice de iconografía y fuentes](https://ignca.gov.in/Asi_data/70875.pdf#page=168).
+452. Adam Hardy. [Architecture, Oxford Bibliographies in Hinduism](https://doi.org/10.1093/obo/9780195399318-0003).
+453. Jae-Eun Shin. [From Mātṛgaṇa to Sapta Mātṛkās: Brahmanical Transfiguration of Autochthonous Goddesses](https://repository.dl.itc.u-tokyo.ac.jp/record/26901/files/ioc160014.pdf#page=2).
+454. Michael Willis. [The Archaeology of Hindu Ritual: Temples and the Establishment of the Gods](https://zenodo.org/records/3359644).
+455. Robert I. Levy y Kedar Raj Rajopadhyaya. [Mesocosm: Hinduism and the Organization of a Traditional Newar City in Nepal](https://publishing.cdlib.org/ucpressebooks/public/book/mesocosm-hinduism-and-the-organization-of-a-traditional-newar-city-in-nepal.html).
+456. Ajit Singh y colaboradores. [Counter-intuitive Influence of Himalayan River Morphodynamics on Indus Civilisation Urban Settlements](https://www.nature.com/articles/s41467-017-01643-9).
+457. Liviu Giosan y colaboradores. [Fluvial Landscapes of the Harappan Civilization](https://doi.org/10.1073/pnas.1112743109).
+458. Anirban Chatterjee y colaboradores. [On the Existence of a Perennial River in the Harappan Heartland](https://www.nature.com/articles/s41598-019-53489-4).

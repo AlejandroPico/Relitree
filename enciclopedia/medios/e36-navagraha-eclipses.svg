@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="270" viewBox="0 0 900 270" role="img" aria-labelledby="tit desc">
+<title id="tit">Fase lunar y proximidad al nodo</title><desc id="desc">Resumen de la geometría de los eclipses a partir de Āryabhaṭa y la NASA. [2, 13]</desc>
+<rect width="900" height="270" fill="#f8f6ef"/><rect x="16" y="16" width="868" height="238" fill="none" stroke="#cbc5b6"/>
+<path d="M37 84H863" stroke="#485b7a" stroke-width="2"/><text x="39" y="62" fill="#22252c" font-family="Georgia, serif" font-size="29">Fase lunar y proximidad al nodo</text>
+<path d="M40 105v118" stroke="#485b7a" stroke-width="3"/>
+<text x="52" y="122" fill="#485b7a" font-family="Arial, sans-serif" font-size="13" font-weight="bold">LUNA NUEVA</text>
+<text x="52" y="151" fill="#22252c" font-family="Georgia, serif" font-size="18">Eclipse de Sol</text>
+<text x="52" y="173" fill="#373a45" font-family="Arial, sans-serif" font-size="14">La Luna puede ocultar el Sol.</text>
+<path d="M320 105v118" stroke="#485b7a" stroke-width="3"/>
+<text x="332" y="122" fill="#485b7a" font-family="Arial, sans-serif" font-size="13" font-weight="bold">LUNA LLENA</text>
+<text x="332" y="151" fill="#22252c" font-family="Georgia, serif" font-size="18">Eclipse de Luna</text>
+<text x="332" y="173" fill="#373a45" font-family="Arial, sans-serif" font-size="14">La Luna puede cruzar la sombra</text>
+<text x="332" y="190" fill="#373a45" font-family="Arial, sans-serif" font-size="14">terrestre.</text>
+<path d="M600 105v118" stroke="#485b7a" stroke-width="3"/>
+<text x="612" y="122" fill="#485b7a" font-family="Arial, sans-serif" font-size="13" font-weight="bold">EN AMBOS CASOS</text>
+<text x="612" y="151" fill="#22252c" font-family="Georgia, serif" font-size="18">Cerca de un nodo</text>
+<text x="612" y="173" fill="#373a45" font-family="Arial, sans-serif" font-size="14">La inclinación orbital limita la</text>
+<text x="612" y="190" fill="#373a45" font-family="Arial, sans-serif" font-size="14">alineación.</text>
+</svg>

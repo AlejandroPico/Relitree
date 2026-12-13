@@ -1,7 +1,7 @@
 ---
 estado: completo
 fase: E35
-palabras: 5035
+palabras: 5058
 orden: 1
 ficha_resumen: {"Brahmā": "Creación, tiempo cósmico y transmisión", "Sarasvatī": "Río, palabra, estudio y música", "Culto": "Pushkar, Sarasvatī Pūjā y Vidyārambham"}
 fuentes:
@@ -23,6 +23,9 @@ fuentes:
   - "https://academic.oup.com/book/50014"
   - "https://www.eoibudapest.gov.in/section/news/vasant-panchami-and-saraswati-pooja/"
   - "https://www.keralatourism.org/kerala-article/2011/navaratri-festival-kerala/129"
+  - "https://prayagraj.nic.in/tourist-place/sangam/"
+  - "https://www.nature.com/articles/s41467-017-01643-9"
+  - "https://www.nature.com/articles/s41598-019-53489-4"
 ---
 
 # Brahma y Sarasvati
@@ -193,6 +196,9 @@ La historia de Brahmā y Sarasvatī se puede leer como relación entre ordenar y
 
 Su presencia en distintas tradiciones ofrece, además, un modo de estudiar circulación sin asumir uniformidad. Un Brahmā camboyano conserva formas de un taller y una situación de templo. La Benzaiten de una estampa japonesa relaciona música, agua y otras potencias en su mundo religioso. Un manuscrito jaina explica el lugar de Sarasvatī dentro de una comunidad de lectura. El conocimiento histórico gana precisión si conserva para cada caso su cronología y sus criterios de identificación. Así se puede comparar la continuidad de objetos, nombres y gestos con los cambios que produce una nueva lengua, un entorno regional o un medio de transmisión. [3, 5, 10, 12, 13, 14]
 
+[[hinduismo/deidades-ii/rios-sagrados-ganga-yamuna-sarasvati|Ríos sagrados: Ganga, Yamuna, Sarasvati]] compara las menciones védicas de Sarasvatī, la geografía de Ghaggar-Hakra y la tradición de la confluencia de Prayagraj. [2, 19, 20, 21]
+
+
 ## Fuentes
 
 1. David Kinsley. [Hindu Goddesses: Visions of the Divine Feminine in the Hindu Religious Tradition](https://www.ucpress.edu/books/hindu-goddesses/epub-pdf).
@@ -213,3 +219,6 @@ Su presencia en distintas tradiciones ofrece, además, un modo de estudiar circu
 16. Patrick Olivelle. [The Early Upanisads: Annotated Text and Translation](https://academic.oup.com/book/50014).
 17. Embajada de India en Budapest. [Vasant Panchami and Saraswati Pooja](https://www.eoibudapest.gov.in/section/news/vasant-panchami-and-saraswati-pooja/).
 18. Kerala Tourism. [Navaratri Festival, Sarasvatī y Vidyārambham](https://www.keralatourism.org/kerala-article/2011/navaratri-festival-kerala/129).
+19. Distrito de Prayagraj, Uttar Pradesh. [Kumbh Mela and Sangam](https://prayagraj.nic.in/tourist-place/sangam/).
+20. Ajit Singh y colaboradores. [Counter-intuitive Influence of Himalayan River Morphodynamics on Indus Civilisation Urban Settlements](https://www.nature.com/articles/s41467-017-01643-9).
+21. Anirban Chatterjee y colaboradores. [On the Existence of a Perennial River in the Harappan Heartland](https://www.nature.com/articles/s41598-019-53489-4).

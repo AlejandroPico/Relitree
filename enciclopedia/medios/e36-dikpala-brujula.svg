@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="600" viewBox="0 0 900 600" role="img" aria-labelledby="tit desc">
+<title id="tit">Los ocho guardianes direccionales</title><desc id="desc">Disposición habitual de la serie en los repertorios de iconografía y arquitectura. [1, 2, 3, 10]</desc>
+<rect width="900" height="600" fill="#f8f6ef"/><rect x="16" y="16" width="868" height="568" fill="none" stroke="#cbc5b6"/>
+<text x="39" y="62" fill="#22252c" font-family="Georgia, serif" font-size="29">Los ocho guardianes direccionales</text>
+<path d="M37 84H863" stroke="#67553b" stroke-width="2"/>
+<circle cx="450" cy="330" r="115" fill="none" stroke="#67553b" stroke-width="2"/>
+<path d="M450 217V443M337 330H563M370 250L530 410M370 410L530 250" stroke="#67553b" stroke-width="1"/>
+<circle cx="450" cy="330" r="10" fill="#67553b"/>
+<path d="M450 330L450.0 178.3" fill="none" stroke="#67553b" stroke-width="1.5"/>
+<rect x="357" y="106" width="186" height="67" fill="#f8f6ef" stroke="#cbc5b6"/>
+<text x="450" y="130" text-anchor="middle" fill="#67553b" font-family="Arial, sans-serif" font-size="14" font-weight="bold">N</text>
+<text x="450" y="156" text-anchor="middle" fill="#22252c" font-family="Georgia, serif" font-size="20">Kubera</text>
+<path d="M450 330L675.1 212.3" fill="none" stroke="#67553b" stroke-width="1.5"/>
+<rect x="642" y="149" width="186" height="67" fill="#f8f6ef" stroke="#cbc5b6"/>
+<text x="735" y="173" text-anchor="middle" fill="#67553b" font-family="Arial, sans-serif" font-size="14" font-weight="bold">NE</text>
+<text x="735" y="199" text-anchor="middle" fill="#22252c" font-family="Georgia, serif" font-size="20">Īśāna</text>
+<path d="M450 330L697.3 330.0" fill="none" stroke="#67553b" stroke-width="1.5"/>
+<rect x="670" y="298" width="186" height="67" fill="#f8f6ef" stroke="#cbc5b6"/>
+<text x="763" y="322" text-anchor="middle" fill="#67553b" font-family="Arial, sans-serif" font-size="14" font-weight="bold">E</text>
+<text x="763" y="348" text-anchor="middle" fill="#22252c" font-family="Georgia, serif" font-size="20">Indra</text>
+<path d="M450 330L675.1 446.9" fill="none" stroke="#67553b" stroke-width="1.5"/>
+<rect x="642" y="446" width="186" height="67" fill="#f8f6ef" stroke="#cbc5b6"/>
+<text x="735" y="470" text-anchor="middle" fill="#67553b" font-family="Arial, sans-serif" font-size="14" font-weight="bold">SE</text>
+<text x="735" y="496" text-anchor="middle" fill="#22252c" font-family="Georgia, serif" font-size="20">Agni</text>
+<path d="M450 330L450.0 480.9" fill="none" stroke="#67553b" stroke-width="1.5"/>
+<rect x="357" y="489" width="186" height="67" fill="#f8f6ef" stroke="#cbc5b6"/>
+<text x="450" y="513" text-anchor="middle" fill="#67553b" font-family="Arial, sans-serif" font-size="14" font-weight="bold">S</text>
+<text x="450" y="539" text-anchor="middle" fill="#22252c" font-family="Georgia, serif" font-size="20">Yama</text>
+<path d="M450 330L224.8 446.9" fill="none" stroke="#67553b" stroke-width="1.5"/>
+<rect x="72" y="446" width="186" height="67" fill="#f8f6ef" stroke="#cbc5b6"/>
+<text x="165" y="470" text-anchor="middle" fill="#67553b" font-family="Arial, sans-serif" font-size="14" font-weight="bold">SO</text>
+<text x="165" y="496" text-anchor="middle" fill="#22252c" font-family="Georgia, serif" font-size="20">Nirṛti</text>
+<path d="M450 330L202.7 330.0" fill="none" stroke="#67553b" stroke-width="1.5"/>
+<rect x="44" y="298" width="186" height="67" fill="#f8f6ef" stroke="#cbc5b6"/>
+<text x="137" y="322" text-anchor="middle" fill="#67553b" font-family="Arial, sans-serif" font-size="14" font-weight="bold">O</text>
+<text x="137" y="348" text-anchor="middle" fill="#22252c" font-family="Georgia, serif" font-size="20">Varuṇa</text>
+<path d="M450 330L224.8 212.3" fill="none" stroke="#67553b" stroke-width="1.5"/>
+<rect x="72" y="149" width="186" height="67" fill="#f8f6ef" stroke="#cbc5b6"/>
+<text x="165" y="173" text-anchor="middle" fill="#67553b" font-family="Arial, sans-serif" font-size="14" font-weight="bold">NO</text>
+<text x="165" y="199" text-anchor="middle" fill="#22252c" font-family="Georgia, serif" font-size="20">Vāyu</text>
+</svg>

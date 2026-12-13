@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 6469
+palabras: 6510
 fuentes:
   - "https://fid4sa-repository.ub.uni-heidelberg.de/110/1/VedicCanon_1997.pdf"
   - "https://vedicheritage.gov.in/introduction/"
@@ -429,6 +429,13 @@ fuentes:
   - "https://doi.org/10.1093/obo/9780195399318-0145"
   - "https://iucat.iu.edu/iub/1661355"
   - "https://academic.oup.com/book/33632/chapter-abstract/288153869"
+  - "https://wellcomecollection.org/works/f4q3yqux"
+  - "https://www.carc.ox.ac.uk/XDB/DMS/Classical%20Art%20and%20Ancient%20India%20e-Book.pdf#page=124"
+  - "https://indike.org/pramana/ins.art.banerjea-1941.c19.s2.1"
+  - "https://repository.dl.itc.u-tokyo.ac.jp/record/26901/files/ioc160014.pdf#page=2"
+  - "https://www.ucpress.edu/books/hindu-goddesses/epub-pdf"
+  - "https://doi.org/10.1525/9780520916296-010"
+  - "https://prayagraj.nic.in/tourist-place/sangam/"
 ---
 
 # Glosario general
@@ -1149,6 +1156,10 @@ En [[hinduismo/deidades-i/brahma-y-sarasvati|Brahma y Sarasvati]] se distingue e
 
 **Vajra** es el arma que empuña [[hinduismo/deidades-ii/indra-y-los-dioses-vedicos|Indra]] en la lucha con Vṛtra. **Hotṛ** es el sacerdote invocador y un título de [[hinduismo/deidades-ii/agni-soma-y-surya|Agni]] en el primer himno. **Pavamāna** señala a Soma al purificarse. **Ṛta** expresa orden o curso verdadero en pasajes sobre [[hinduismo/deidades-ii/varuna-mitra-y-los-adityas|Mitra, Varuṇa y los Ādityas]]. **Pitṛ** designa a los padres o [[hinduismo/deidades-ii/yama-y-los-dioses-del-inframundo|antepasados]]. [404, 405, 406, 407]
 
+## Graha, dikpāla, mātṛkā y saṅgam
+
+**Graha** designa una potencia astral en la serie de los [[hinduismo/deidades-ii/los-navagraha|Navagraha]]. **Dikpāla** significa [[hinduismo/deidades-ii/los-dikpala|guardián de una dirección]]. **Mātṛkā** es un nombre de las [[hinduismo/deidades-ii/las-matrikas-y-diosas-madres|diosas madres]] en repertorios concretos. **Saṅgam** significa confluencia y **tīrtha** puede designar un vado o [[hinduismo/deidades-ii/rios-sagrados-ganga-yamuna-sarasvati|lugar de peregrinación]]. [408, 409, 410, 411, 412, 413, 414]
+
 
 ## Fuentes
 
@@ -1591,3 +1602,10 @@ En [[hinduismo/deidades-i/brahma-y-sarasvati|Brahma y Sarasvati]] se distingue e
 405. Herman Tull. [Vedic Agni, Oxford Bibliographies in Hinduism](https://doi.org/10.1093/obo/9780195399318-0145).
 406. Joel P. Brereton. [The Ṛgvedic Ādityas](https://iucat.iu.edu/iub/1661355).
 407. Stephanie W. Jamison y Joel P. Brereton. [Eschatology, introducción a The Rigveda](https://academic.oup.com/book/33632/chapter-abstract/288153869).
+408. David Pingree. [Jyotiḥśāstra: Astral and Mathematical Literature](https://wellcomecollection.org/works/f4q3yqux).
+409. Mandira Sharma. [Exploring Navagrahas (the Nine Planets) in Indian and Graeco-Roman Art](https://www.carc.ox.ac.uk/XDB/DMS/Classical%20Art%20and%20Ancient%20India%20e-Book.pdf#page=124).
+410. Jitendra Nath Banerjea. [The Development of Hindu Iconography, sección sobre los dikpāla](https://indike.org/pramana/ins.art.banerjea-1941.c19.s2.1).
+411. Jae-Eun Shin. [From Mātṛgaṇa to Sapta Mātṛkās: Brahmanical Transfiguration of Autochthonous Goddesses](https://repository.dl.itc.u-tokyo.ac.jp/record/26901/files/ioc160014.pdf#page=2).
+412. David Kinsley. [Hindu Goddesses: Visions of the Divine Feminine in the Hindu Religious Tradition](https://www.ucpress.edu/books/hindu-goddesses/epub-pdf).
+413. Diana L. Eck. [Gaṅgā: The Goddess Ganges in Hindu Sacred Geography](https://doi.org/10.1525/9780520916296-010).
+414. Distrito de Prayagraj, Uttar Pradesh. [Kumbh Mela and Sangam](https://prayagraj.nic.in/tourist-place/sangam/).

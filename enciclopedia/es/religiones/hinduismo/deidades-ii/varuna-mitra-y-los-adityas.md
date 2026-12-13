@@ -1,7 +1,7 @@
 ---
 estado: completo
 fase: E36
-palabras: 5007
+palabras: 5032
 orden: 3
 ficha_resumen: {"Varuṇa": "Soberanía, aguas, vigilancia y lazo", "Mitra": "Pacto, protección y obligaciones compartidas", "Ādityas": "Familia de Aditi, listas védicas y serie de doce"}
 fuentes:
@@ -20,6 +20,8 @@ fuentes:
   - "https://www.metmuseum.org/art/collection/search/72310"
   - "https://indike.org/pramana/in.veda.samhita.atharva.4.16"
   - "https://collections.lacma.org/object/29827"
+  - "https://indike.org/pramana/ins.art.banerjea-1941.c19.s2.1"
+  - "https://ignca.gov.in/Asi_data/70875.pdf#page=168"
 ---
 
 # Varuna, Mitra y los Adityas
@@ -198,6 +200,9 @@ La obra denominada *Varuna, God of Waters* en el catálogo del Los Angeles Count
 
 Reunir estos objetos con la observación de vigilancia del *Atharvaveda* ilumina un cambio de soporte y finalidad. Una estrofa puede representar a Varuṇa llegando a un lugar en secreto mediante la distribución de voces. Una obra de museo conserva una postura y unos signos, y el catálogo aporta una posición histórica a lo que se ve. El lector puede usar esos datos para reconocer por qué agua, conocimiento y dirección occidental aparecen como denominaciones de una misma figura en obras hechas para contextos distintos. [4, 5, 6, 13, 14, 15]
 
+El estudio [[hinduismo/deidades-ii/los-dikpala|Los Dikpala (guardianes de las direcciones)]] sitúa a Varuṇa al oeste y compara su lazo y su montura con los de otros guardianes. [13, 16, 17]
+
+
 ## Fuentes
 
 1. Stephanie W. Jamison y Joel P. Brereton. [The Rigveda: The Earliest Religious Poetry of India](https://academic.oup.com/book/33632).
@@ -215,3 +220,5 @@ Reunir estos objetos con la observación de vigilancia del *Atharvaveda* ilumina
 13. The Metropolitan Museum of Art. [Varuna, Lord of Knowledge; Regent of the West](https://www.metmuseum.org/art/collection/search/72310).
 14. William Dwight Whitney, trad. [Atharvaveda 4.16, texto y traducción](https://indike.org/pramana/in.veda.samhita.atharva.4.16).
 15. Los Angeles County Museum of Art. [Varuna, God of Waters](https://collections.lacma.org/object/29827).
+16. Jitendra Nath Banerjea. [The Development of Hindu Iconography, sección sobre los dikpāla](https://indike.org/pramana/ins.art.banerjea-1941.c19.s2.1).
+17. Indira Gandhi National Centre for the Arts, archivo digital. [The Lokapālas, apéndice de iconografía y fuentes](https://ignca.gov.in/Asi_data/70875.pdf#page=168).

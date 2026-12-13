@@ -1,7 +1,7 @@
 ---
 estado: completo
 fase: E36
-palabras: 5016
+palabras: 5044
 orden: 2
 ficha_resumen: {"Agni": "Fuego, sacerdote divino y mediador de la ofrenda", "Soma": "Materia ritual, líquido purificado y deidad", "Sūrya": "Sol visible, carro solar y relación con Savitṛ"}
 fuentes:
@@ -20,6 +20,9 @@ fuentes:
   - "https://www.iranicaonline.org/articles/haoma-i/"
   - "https://academic.oup.com/book/50014"
   - "https://www.metmuseum.org/art/collection/search/78197"
+  - "https://wellcomecollection.org/works/f4q3yqux"
+  - "https://www.carc.ox.ac.uk/XDB/DMS/Classical%20Art%20and%20Ancient%20India%20e-Book.pdf#page=124"
+  - "https://www.shin-ibs.edu/documents/pwj3-20/2.6_Mak.pdf"
 ---
 
 # Agni, Soma y Surya
@@ -190,6 +193,9 @@ El himno 1.1 puede cotejarse con 9.113 y 1.50 sin asumir que todos se recitaban 
 
 La comparación se completa al indicar qué fuentes atestiguan sus usos posteriores. De Agni se puede seguir la organización de un recinto y una distribución de responsabilidades. De Soma se puede documentar una discusión comparativa con el haoma y estudiar cómo se asocia a la Luna en otros textos. De Sūrya se pueden comparar tamaños, lugares y programas de objetos que muestran su recorrido. Los pasajes, los protocolos de recitación y las obras aportan rutas a un mismo vocabulario de movimiento, luminosidad y transformación. [1, 3, 4, 8, 9, 10, 11, 12, 13, 14]
 
+[[hinduismo/deidades-ii/los-navagraha|Los Navagraha (nueve astros)]] sigue las figuras del Sol y la Luna en el sistema de los nueve grahas, junto a los planetas visibles y los nodos lunares. [16, 17, 18]
+
+
 ## Fuentes
 
 1. Stephanie W. Jamison y Joel P. Brereton. [The Rigveda: The Earliest Religious Poetry of India](https://academic.oup.com/book/33632).
@@ -207,3 +213,6 @@ La comparación se completa al indicar qué fuentes atestiguan sus usos posterio
 13. Encyclopaedia Iranica. [Haoma, sección Botany](https://www.iranicaonline.org/articles/haoma-i/).
 14. Patrick Olivelle. [The Early Upanisads: Annotated Text and Translation](https://academic.oup.com/book/50014).
 15. The Metropolitan Museum of Art. [Kitaharasa, Mandala of the Sun God Surya](https://www.metmuseum.org/art/collection/search/78197).
+16. David Pingree. [Jyotiḥśāstra: Astral and Mathematical Literature](https://wellcomecollection.org/works/f4q3yqux).
+17. Mandira Sharma. [Exploring Navagrahas (the Nine Planets) in Indian and Graeco-Roman Art](https://www.carc.ox.ac.uk/XDB/DMS/Classical%20Art%20and%20Ancient%20India%20e-Book.pdf#page=124).
+18. Bill M. Mak. [The Transmission of the Grahamātṛkādhāraṇī and Other Buddhist Planetary Astral Texts](https://www.shin-ibs.edu/documents/pwj3-20/2.6_Mak.pdf).

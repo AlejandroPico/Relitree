@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="270" viewBox="0 0 900 270" role="img" aria-labelledby="tit desc">
+<title id="tit">Cómo se organiza una hilera</title><desc id="desc">Según el panel catalogado por LACMA y el National Museum de Delhi. [5, 6]</desc>
+<rect width="900" height="270" fill="#f8f6ef"/><rect x="16" y="16" width="868" height="238" fill="none" stroke="#cbc5b6"/>
+<path d="M37 84H863" stroke="#7b4858" stroke-width="2"/><text x="39" y="62" fill="#22252c" font-family="Georgia, serif" font-size="29">Cómo se organiza una hilera</text>
+<path d="M40 105v118" stroke="#7b4858" stroke-width="3"/>
+<text x="52" y="122" fill="#7b4858" font-family="Arial, sans-serif" font-size="13" font-weight="bold">EXTREMO</text>
+<text x="52" y="151" fill="#22252c" font-family="Georgia, serif" font-size="18">Vīrabhadra</text>
+<text x="52" y="173" fill="#373a45" font-family="Arial, sans-serif" font-size="14">Figura guerrera del entorno de</text>
+<text x="52" y="190" fill="#373a45" font-family="Arial, sans-serif" font-size="14">Śiva.</text>
+<path d="M320 105v118" stroke="#7b4858" stroke-width="3"/>
+<text x="332" y="122" fill="#7b4858" font-family="Arial, sans-serif" font-size="13" font-weight="bold">CENTRO</text>
+<text x="332" y="151" fill="#22252c" font-family="Georgia, serif" font-size="18">Las siete Madres</text>
+<text x="332" y="173" fill="#373a45" font-family="Arial, sans-serif" font-size="14">Hileras de potencias</text>
+<text x="332" y="190" fill="#373a45" font-family="Arial, sans-serif" font-size="14">identificables.</text>
+<path d="M600 105v118" stroke="#7b4858" stroke-width="3"/>
+<text x="612" y="122" fill="#7b4858" font-family="Arial, sans-serif" font-size="13" font-weight="bold">EXTREMO</text>
+<text x="612" y="151" fill="#22252c" font-family="Georgia, serif" font-size="18">Gaṇeśa</text>
+<text x="612" y="173" fill="#373a45" font-family="Arial, sans-serif" font-size="14">Se reconoce por la cabeza de</text>
+<text x="612" y="190" fill="#373a45" font-family="Arial, sans-serif" font-size="14">elefante.</text>
+</svg>

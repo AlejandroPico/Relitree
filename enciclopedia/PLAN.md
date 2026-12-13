@@ -677,7 +677,7 @@ Las primeras entregas cubren los movimientos judíos modernos. Los Saduceos se s
 
 **Entrega 35.3.** Kartikeya (Murugan), Hanuman, Durga, Kali y Las Mahavidyas. Relitree 1.8.61. E35 completa con doce estudios. Actualizados los seis temas de E01.
 
-- [x] [Brahma y Sarasvati](es/religiones/hinduismo/deidades-i/brahma-y-sarasvati.md). 5.035 palabras de cuerpo y 4 figuras documentadas.
+- [x] [Brahma y Sarasvati](es/religiones/hinduismo/deidades-i/brahma-y-sarasvati.md). 5.058 palabras de cuerpo y 4 figuras documentadas.
 - [x] [Vishnu y Lakshmi](es/religiones/hinduismo/deidades-i/vishnu-y-lakshmi.md). 5.121 palabras de cuerpo y 4 figuras documentadas.
 - [x] [Shiva y Parvati](es/religiones/hinduismo/deidades-i/shiva-y-parvati.md). 5.075 palabras de cuerpo y 4 figuras documentadas.
 - [x] [Los diez avatares de Vishnu](es/religiones/hinduismo/deidades-i/los-diez-avatares-de-vishnu.md). 5.021 palabras de cuerpo y 4 figuras documentadas.
@@ -686,7 +686,7 @@ Las primeras entregas cubren los movimientos judíos modernos. Los Saduceos se s
 - [x] [Ganesha](es/religiones/hinduismo/deidades-i/ganesha.md). 5.090 palabras de cuerpo y 4 figuras documentadas.
 - [x] [Kartikeya (Murugan)](es/religiones/hinduismo/deidades-i/kartikeya-murugan.md). 5.022 palabras de cuerpo y 4 figuras documentadas.
 - [x] [Hanuman](es/religiones/hinduismo/deidades-i/hanuman.md). 5.019 palabras de cuerpo y 4 figuras documentadas.
-- [x] [Durga](es/religiones/hinduismo/deidades-i/durga.md). 5.002 palabras de cuerpo y 4 figuras documentadas.
+- [x] [Durga](es/religiones/hinduismo/deidades-i/durga.md). 5.025 palabras de cuerpo y 4 figuras documentadas.
 - [x] [Kali](es/religiones/hinduismo/deidades-i/kali.md). 5.057 palabras de cuerpo y 4 figuras documentadas.
 - [x] [Las Mahavidyas](es/religiones/hinduismo/deidades-i/las-mahavidyas.md). 5.015 palabras de cuerpo y 4 figuras documentadas.
 
@@ -694,14 +694,16 @@ Las primeras entregas cubren los movimientos judíos modernos. Los Saduceos se s
 
 **Entrega 36.1.** Indra y los dioses védicos, Agni, Soma y Surya, Varuna, Mitra y los Adityas, y Yama y los dioses del inframundo. Relitree 1.8.62. Cuatro de doce estudios. Actualizados los seis temas de E01.
 
+**Entrega 36.2.** Los Navagraha, Los Dikpala, Las Matrikas y diosas madres, y Ríos sagrados: Ganga, Yamuna, Sarasvati. Relitree 1.8.63. Ocho de doce estudios. Actualizados los seis temas de E01.
+
 - [x] [Indra y los dioses védicos](es/religiones/hinduismo/deidades-ii/indra-y-los-dioses-vedicos.md). 5.013 palabras de cuerpo y 4 figuras documentadas.
-- [x] [Agni, Soma y Surya](es/religiones/hinduismo/deidades-ii/agni-soma-y-surya.md). 5.016 palabras de cuerpo y 4 figuras documentadas.
-- [x] [Varuna, Mitra y los Adityas](es/religiones/hinduismo/deidades-ii/varuna-mitra-y-los-adityas.md). 5.007 palabras de cuerpo y 4 figuras documentadas.
+- [x] [Agni, Soma y Surya](es/religiones/hinduismo/deidades-ii/agni-soma-y-surya.md). 5.044 palabras de cuerpo y 4 figuras documentadas.
+- [x] [Varuna, Mitra y los Adityas](es/religiones/hinduismo/deidades-ii/varuna-mitra-y-los-adityas.md). 5.032 palabras de cuerpo y 4 figuras documentadas.
 - [x] [Yama y los dioses del inframundo](es/religiones/hinduismo/deidades-ii/yama-y-los-dioses-del-inframundo.md). 5.076 palabras de cuerpo y 4 figuras documentadas.
-- Los Navagraha (nueve astros)
-- Los Dikpala (guardianes de las direcciones)
-- Las Matrikas y diosas madres
-- Ríos sagrados: Ganga, Yamuna, Sarasvati
+- [x] [Los Navagraha (nueve astros)](es/religiones/hinduismo/deidades-ii/los-navagraha.md). 5.084 palabras de cuerpo y 4 figuras documentadas.
+- [x] [Los Dikpala (guardianes de las direcciones)](es/religiones/hinduismo/deidades-ii/los-dikpala.md). 5.054 palabras de cuerpo y 4 figuras documentadas.
+- [x] [Las Matrikas y diosas madres](es/religiones/hinduismo/deidades-ii/las-matrikas-y-diosas-madres.md). 5.122 palabras de cuerpo y 4 figuras documentadas.
+- [x] [Ríos sagrados: Ganga, Yamuna, Sarasvati](es/religiones/hinduismo/deidades-ii/rios-sagrados-ganga-yamuna-sarasvati.md). 5.008 palabras de cuerpo y 4 figuras documentadas.
 - Diosas de aldea del sur
 - Garuda, Nandi y los vahanas
 - Nagas, yakshas, gandharvas y apsaras

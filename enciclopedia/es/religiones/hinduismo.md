@@ -1,7 +1,7 @@
 ---
 estado: completo
 fase: E34
-palabras: 10451
+palabras: 10517
 titulo_indice: Hinduismo
 ficha_resumen: {"Atlas": "Hinduismo clásico y continuidad por épocas", "Marco histórico": "Subcontinente indio y redes regionales y transnacionales", "Textos": "Vedas, Upanishads, epopeyas, Puranas y tradiciones de culto", "Formas de práctica": "Ritual doméstico y de templo, peregrinación, yoga y devoción", "Afiliación mundial": "Cerca de 1.200 millones en 2020, según Pew Research Center"}
 fuentes:
@@ -85,6 +85,16 @@ fuentes:
   - "https://academic.oup.com/book/33632/chapter-abstract/288153869"
   - "https://academic.oup.com/book/50014/chapter-abstract/422709273"
   - "https://www.wisdomlib.org/hinduism/book/the-bhagavata-purana"
+  - "https://wellcomecollection.org/works/f4q3yqux"
+  - "https://www.carc.ox.ac.uk/XDB/DMS/Classical%20Art%20and%20Ancient%20India%20e-Book.pdf#page=124"
+  - "https://eclipse.gsfc.nasa.gov/help/moonorbit.html"
+  - "https://indike.org/pramana/ins.art.banerjea-1941.c19.s2.1"
+  - "https://ignca.gov.in/Asi_data/70875.pdf#page=168"
+  - "https://repository.dl.itc.u-tokyo.ac.jp/record/26901/files/ioc160014.pdf#page=2"
+  - "https://publishing.cdlib.org/ucpressebooks/public/book/mesocosm-hinduism-and-the-organization-of-a-traditional-newar-city-in-nepal.html"
+  - "https://doi.org/10.1525/9780520916296-010"
+  - "https://academic.oup.com/reference/62357/reference-article-abstract/554505086"
+  - "https://prayagraj.nic.in/tourist-place/sangam/"
 ---
 
 # El hinduismo por épocas
@@ -409,6 +419,8 @@ Se pueden seguir en el atlas las entradas [[vedica|Religión védica]], [[brahma
 
 [[hinduismo/deidades-ii/indra-y-los-dioses-vedicos|Indra y los dioses védicos]] compara los himnos de victoria, las alianzas y la recepción posterior. [[hinduismo/deidades-ii/agni-soma-y-surya|Agni, Soma y Surya]] sigue el fuego ritual, la ofrenda y los motivos solares. [[hinduismo/deidades-ii/varuna-mitra-y-los-adityas|Varuna, Mitra y los Adityas]] estudia la vigilancia, los pactos y las variantes de sus listas. [[hinduismo/deidades-ii/yama-y-los-dioses-del-inframundo|Yama y los dioses del inframundo]] reúne el camino de los antepasados, las enseñanzas de la Muerte y las moradas descritas en fuentes puránicas. [6, 73, 74, 75, 76, 77, 78, 79, 80]
 
+[[hinduismo/deidades-ii/los-navagraha|Los Navagraha (nueve astros)]] explica sus nombres, los vínculos con la semana y las tradiciones de los eclipses. [[hinduismo/deidades-ii/los-dikpala|Los Dikpala (guardianes de las direcciones)]] sitúa a cada guardián y sus atributos en programas de templo. [[hinduismo/deidades-ii/las-matrikas-y-diosas-madres|Las Matrikas y diosas madres]] recorre las series de siete y de ocho, sus mitos y sus figuras de protección. [[hinduismo/deidades-ii/rios-sagrados-ganga-yamuna-sarasvati|Ríos sagrados: Ganga, Yamuna, Sarasvati]] estudia sus textos, recorridos y cultos. [26, 69, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90]
+
 
 ## Fuentes
 
@@ -492,3 +504,13 @@ Se pueden seguir en el atlas las entradas [[vedica|Religión védica]], [[brahma
 78. Stephanie W. Jamison y Joel P. Brereton. [Eschatology, introducción a The Rigveda](https://academic.oup.com/book/33632/chapter-abstract/288153869).
 79. Patrick Olivelle. [Katha Upanisad, edición comentada](https://academic.oup.com/book/50014/chapter-abstract/422709273).
 80. G. V. Tagare, trad. [The Bhāgavata Purāṇa, libros V y VI](https://www.wisdomlib.org/hinduism/book/the-bhagavata-purana).
+81. David Pingree. [Jyotiḥśāstra: Astral and Mathematical Literature](https://wellcomecollection.org/works/f4q3yqux).
+82. Mandira Sharma. [Exploring Navagrahas (the Nine Planets) in Indian and Graeco-Roman Art](https://www.carc.ox.ac.uk/XDB/DMS/Classical%20Art%20and%20Ancient%20India%20e-Book.pdf#page=124).
+83. National Aeronautics and Space Administration. [Eclipses and the Moon’s Orbit](https://eclipse.gsfc.nasa.gov/help/moonorbit.html).
+84. Jitendra Nath Banerjea. [The Development of Hindu Iconography, sección sobre los dikpāla](https://indike.org/pramana/ins.art.banerjea-1941.c19.s2.1).
+85. Indira Gandhi National Centre for the Arts, archivo digital. [The Lokapālas, apéndice de iconografía y fuentes](https://ignca.gov.in/Asi_data/70875.pdf#page=168).
+86. Jae-Eun Shin. [From Mātṛgaṇa to Sapta Mātṛkās: Brahmanical Transfiguration of Autochthonous Goddesses](https://repository.dl.itc.u-tokyo.ac.jp/record/26901/files/ioc160014.pdf#page=2).
+87. Robert I. Levy y Kedar Raj Rajopadhyaya. [Mesocosm: Hinduism and the Organization of a Traditional Newar City in Nepal](https://publishing.cdlib.org/ucpressebooks/public/book/mesocosm-hinduism-and-the-organization-of-a-traditional-newar-city-in-nepal.html).
+88. Diana L. Eck. [Gaṅgā: The Goddess Ganges in Hindu Sacred Geography](https://doi.org/10.1525/9780520916296-010).
+89. Oxford Bibliographies in Hinduism. [Yamunā](https://academic.oup.com/reference/62357/reference-article-abstract/554505086).
+90. Distrito de Prayagraj, Uttar Pradesh. [Kumbh Mela and Sangam](https://prayagraj.nic.in/tourist-place/sangam/).
