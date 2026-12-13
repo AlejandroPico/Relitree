@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="426" viewBox="0 0 900 426" role="img" aria-labelledby="tit desc">
+<title id="tit">Seres y situaciones en los relatos</title><desc id="desc">Distinciones de vocabulario según el género y la fuente. [3, 8, 15, 20]</desc>
+<rect width="900" height="426" fill="#f8f6ef"/><rect x="16" y="16" width="868" height="394" fill="none" stroke="#cbc5b6"/>
+<path d="M37 84H863" stroke="#824e45" stroke-width="2"/><text x="39" y="62" fill="#22252c" font-family="Georgia, serif" font-size="29">Seres y situaciones en los relatos</text>
+<path d="M40 105v118" stroke="#824e45" stroke-width="3"/>
+<text x="52" y="122" fill="#824e45" font-family="Arial, sans-serif" font-size="13" font-weight="bold">PIŚĀCA</text>
+<text x="52" y="151" fill="#22252c" font-family="Georgia, serif" font-size="18">Amenaza</text>
+<text x="52" y="173" fill="#373a45" font-family="Arial, sans-serif" font-size="14">Aparece en repertorios de</text>
+<text x="52" y="190" fill="#373a45" font-family="Arial, sans-serif" font-size="14">protección.</text>
+<path d="M320 105v118" stroke="#824e45" stroke-width="3"/>
+<text x="332" y="122" fill="#824e45" font-family="Arial, sans-serif" font-size="13" font-weight="bold">BHŪTA</text>
+<text x="332" y="151" fill="#22252c" font-family="Georgia, serif" font-size="18">Ser o presencia</text>
+<text x="332" y="173" fill="#373a45" font-family="Arial, sans-serif" font-size="14">El sentido cambia con el contexto.</text>
+<path d="M600 105v118" stroke="#824e45" stroke-width="3"/>
+<text x="612" y="122" fill="#824e45" font-family="Arial, sans-serif" font-size="13" font-weight="bold">PRETA</text>
+<text x="612" y="151" fill="#22252c" font-family="Georgia, serif" font-size="18">Fallecido o estado</text>
+<text x="612" y="170" fill="#22252c" font-family="Georgia, serif" font-size="18">póstumo</text>
+<text x="612" y="192" fill="#373a45" font-family="Arial, sans-serif" font-size="14">Se estudia junto a prácticas</text>
+<text x="612" y="209" fill="#373a45" font-family="Arial, sans-serif" font-size="14">funerarias.</text>
+<path d="M40 259v118" stroke="#824e45" stroke-width="3"/>
+<text x="52" y="276" fill="#824e45" font-family="Arial, sans-serif" font-size="13" font-weight="bold">VETĀLA</text>
+<text x="52" y="305" fill="#22252c" font-family="Georgia, serif" font-size="18">Cuerpo animado</text>
+<text x="52" y="327" fill="#373a45" font-family="Arial, sans-serif" font-size="14">Formula pruebas en una serie</text>
+<text x="52" y="344" fill="#373a45" font-family="Arial, sans-serif" font-size="14">narrativa.</text>
+</svg>

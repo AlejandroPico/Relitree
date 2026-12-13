@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 6374
+palabras: 6423
 fuentes:
   - "https://fid4sa-repository.ub.uni-heidelberg.de/110/1/VedicCanon_1997.pdf"
   - "https://ich.unesco.org/en/RL/vedic-chanting-00062"
@@ -480,6 +480,15 @@ fuentes:
   - "https://www.nature.com/articles/s41467-017-01643-9"
   - "https://doi.org/10.1073/pnas.1112743109"
   - "https://www.nature.com/articles/s41598-019-53489-4"
+  - "https://www.cambridge.org/core/books/abs/saints-goddesses-and-kings/south-indian-religion-and-society/44F441F5E649D0BF32BCE6B1CBF60268"
+  - "https://academic.oup.com/book/2064/chapter-abstract/141974842"
+  - "https://www.dukeupress.edu/given-to-the-goddess"
+  - "https://global.oup.com/academic/product/indian-epigraphy-9780195099843"
+  - "https://www.metmuseum.org/ko/essays/the-nature-deities-of-early-south-asia"
+  - "https://library.si.edu/digital-library/book/yaksas02coom"
+  - "https://books.google.com/books?id=AkYKhnvBpHkC"
+  - "https://academic.oup.com/book/55908"
+  - "https://www.iranicaonline.org/articles/ahura-1-type-of-deity/"
 ---
 
 # Historia del estudio de las religiones
@@ -1080,6 +1089,10 @@ El tratado de Hatti y Mitanni contiene nombres comparados con [[hinduismo/deidad
 
 Los estudios comparativos de los [[hinduismo/deidades-ii/los-navagraha|Navagraha]] y los [[hinduismo/deidades-ii/los-dikpala|guardianes direccionales]] cotejan la procedencia y el lugar de las figuras en sus programas. Las [[hinduismo/deidades-ii/las-matrikas-y-diosas-madres|Matrikas]] se estudian mediante listas, inscripciones y paneles. En el caso de [[hinduismo/deidades-ii/rios-sagrados-ganga-yamuna-sarasvati|Sarasvatī]], la filología analiza el nombre en los himnos y la geomorfología reconstruye los episodios fluviales de Ghaggar-Hakra. [421, 448, 449, 450, 451, 452, 453, 454, 455, 456, 457, 458]
 
+## Lectura de historias locales y categorías comparadas
+
+Las etnografías de [[hinduismo/deidades-ii/diosas-de-aldea-del-sur|diosas del sur]] documentan santuarios, peregrinos y responsabilidades de culto. El pilar de Besnagar documenta un [[hinduismo/deidades-ii/garuda-nandi-y-los-vahanas|estandarte de Garuḍa]]. Los estudios de los [[hinduismo/deidades-ii/nagas-yakshas-gandharvas-y-apsaras|yakṣa]] cotejan textos e iconografía. La comparación de *asura* y *ahura* permite seguir el vocabulario de [[hinduismo/deidades-ii/asuras-rakshasas-y-demonios|autoridad y rivalidad divina]] en tradiciones distintas. [421, 459, 460, 461, 462, 463, 464, 465, 466, 467]
+
 
 ## Fuentes
 
@@ -1571,3 +1584,12 @@ Los estudios comparativos de los [[hinduismo/deidades-ii/los-navagraha|Navagraha
 456. Ajit Singh y colaboradores. [Counter-intuitive Influence of Himalayan River Morphodynamics on Indus Civilisation Urban Settlements](https://www.nature.com/articles/s41467-017-01643-9).
 457. Liviu Giosan y colaboradores. [Fluvial Landscapes of the Harappan Civilization](https://doi.org/10.1073/pnas.1112743109).
 458. Anirban Chatterjee y colaboradores. [On the Existence of a Perennial River in the Harappan Heartland](https://www.nature.com/articles/s41598-019-53489-4).
+459. Susan Bayly. [South Indian Religion and Society, en Saints, Goddesses and Kings](https://www.cambridge.org/core/books/abs/saints-goddesses-and-kings/south-indian-religion-and-society/44F441F5E649D0BF32BCE6B1CBF60268).
+460. Paul Younger. [Dance and Trance in the Presence of Māriyammaṉ: The Festival of Māriyammaṉ of Samayapuram](https://academic.oup.com/book/2064/chapter-abstract/141974842).
+461. Lucinda Ramberg. [Given to the Goddess: South Indian Devadasis and the Sexuality of Religion](https://www.dukeupress.edu/given-to-the-goddess).
+462. Richard Salomon. [Indian Epigraphy: A Guide to the Study of Inscriptions in Sanskrit, Prakrit, and the Other Indo-Aryan Languages](https://global.oup.com/academic/product/indian-epigraphy-9780195099843).
+463. John Guy, The Metropolitan Museum of Art. [The Nature Deities of Early South Asia](https://www.metmuseum.org/ko/essays/the-nature-deities-of-early-south-asia).
+464. Ananda K. Coomaraswamy. [Yakṣas, volumen II, Smithsonian Libraries](https://library.si.edu/digital-library/book/yaksas02coom).
+465. Gail Hinich Sutherland. [The Disguises of the Demon: The Development of the Yakṣa in Hinduism and Buddhism](https://books.google.com/books?id=AkYKhnvBpHkC).
+466. Thomas Oberlies. [The Religion of the Ṛgveda](https://academic.oup.com/book/55908).
+467. Encyclopaedia Iranica. [Ahura, tipo de deidad](https://www.iranicaonline.org/articles/ahura-1-type-of-deity/).

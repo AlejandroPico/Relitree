@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 6510
+palabras: 6562
 fuentes:
   - "https://fid4sa-repository.ub.uni-heidelberg.de/110/1/VedicCanon_1997.pdf"
   - "https://vedicheritage.gov.in/introduction/"
@@ -436,6 +436,14 @@ fuentes:
   - "https://www.ucpress.edu/books/hindu-goddesses/epub-pdf"
   - "https://doi.org/10.1525/9780520916296-010"
   - "https://prayagraj.nic.in/tourist-place/sangam/"
+  - "https://press.princeton.edu/books/paperback/9780691120485/the-camphor-flame"
+  - "https://nationalmuseumindia.gov.in/uploads/collections/1611222885_God%20and%20their%20Vahanas.pdf"
+  - "https://wellcomecollection.org/works/fqq2pdk4"
+  - "https://www.metmuseum.org/ko/essays/the-nature-deities-of-early-south-asia"
+  - "https://library.si.edu/digital-library/book/yaksas02coom"
+  - "https://books.google.com/books?id=AkYKhnvBpHkC"
+  - "https://academic.oup.com/book/55908"
+  - "https://gretil.sub.uni-goettingen.de/gretil_elib/Mac897__Macdonell_VedicMythology.pdf"
 ---
 
 # Glosario general
@@ -1160,6 +1168,10 @@ En [[hinduismo/deidades-i/brahma-y-sarasvati|Brahma y Sarasvati]] se distingue e
 
 **Graha** designa una potencia astral en la serie de los [[hinduismo/deidades-ii/los-navagraha|Navagraha]]. **Dikpāla** significa [[hinduismo/deidades-ii/los-dikpala|guardián de una dirección]]. **Mātṛkā** es un nombre de las [[hinduismo/deidades-ii/las-matrikas-y-diosas-madres|diosas madres]] en repertorios concretos. **Saṅgam** significa confluencia y **tīrtha** puede designar un vado o [[hinduismo/deidades-ii/rios-sagrados-ganga-yamuna-sarasvati|lugar de peregrinación]]. [408, 409, 410, 411, 412, 413, 414]
 
+## Cinco términos de culto y relato
+
+**Grāmadevatā** es una deidad de ámbito local en el estudio de las [[hinduismo/deidades-ii/diosas-de-aldea-del-sur|diosas de aldea]]. **Vāhana** designa el [[hinduismo/deidades-ii/garuda-nandi-y-los-vahanas|vehículo o montura divina]]. **Nāga** y **yakṣa** nombran clases de [[hinduismo/deidades-ii/nagas-yakshas-gandharvas-y-apsaras|seres asociados a custodia, aguas o riqueza]]. **Asura** puede expresar un [[hinduismo/deidades-ii/asuras-rakshasas-y-demonios|título de poder o un grupo rival]] según la época y la fuente. [404, 412, 415, 416, 417, 418, 419, 420, 421, 422]
+
 
 ## Fuentes
 
@@ -1609,3 +1621,11 @@ En [[hinduismo/deidades-i/brahma-y-sarasvati|Brahma y Sarasvati]] se distingue e
 412. David Kinsley. [Hindu Goddesses: Visions of the Divine Feminine in the Hindu Religious Tradition](https://www.ucpress.edu/books/hindu-goddesses/epub-pdf).
 413. Diana L. Eck. [Gaṅgā: The Goddess Ganges in Hindu Sacred Geography](https://doi.org/10.1525/9780520916296-010).
 414. Distrito de Prayagraj, Uttar Pradesh. [Kumbh Mela and Sangam](https://prayagraj.nic.in/tourist-place/sangam/).
+415. C. J. Fuller. [The Camphor Flame: Popular Hinduism and Society in India](https://press.princeton.edu/books/paperback/9780691120485/the-camphor-flame).
+416. National Museum, Nueva Delhi. [God & Vahana, ficha de la colección](https://nationalmuseumindia.gov.in/uploads/collections/1611222885_God%20and%20their%20Vahanas.pdf).
+417. T. A. Gopinatha Rao. [Elements of Hindu Iconography](https://wellcomecollection.org/works/fqq2pdk4).
+418. John Guy, The Metropolitan Museum of Art. [The Nature Deities of Early South Asia](https://www.metmuseum.org/ko/essays/the-nature-deities-of-early-south-asia).
+419. Ananda K. Coomaraswamy. [Yakṣas, volumen II, Smithsonian Libraries](https://library.si.edu/digital-library/book/yaksas02coom).
+420. Gail Hinich Sutherland. [The Disguises of the Demon: The Development of the Yakṣa in Hinduism and Buddhism](https://books.google.com/books?id=AkYKhnvBpHkC).
+421. Thomas Oberlies. [The Religion of the Ṛgveda](https://academic.oup.com/book/55908).
+422. Arthur Anthony Macdonell. [Vedic Mythology](https://gretil.sub.uni-goettingen.de/gretil_elib/Mac897__Macdonell_VedicMythology.pdf).

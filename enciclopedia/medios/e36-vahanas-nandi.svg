@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="270" viewBox="0 0 900 270" role="img" aria-labelledby="tit desc">
+<title id="tit">Nandi y el eje de visión</title><desc id="desc">Esquema de lectura de la planta, con ejemplos del arte cōḻa. [5, 9, 10]</desc>
+<rect width="900" height="270" fill="#f8f6ef"/><rect x="16" y="16" width="868" height="238" fill="none" stroke="#cbc5b6"/>
+<path d="M37 84H863" stroke="#466563" stroke-width="2"/><text x="39" y="62" fill="#22252c" font-family="Georgia, serif" font-size="29">Nandi y el eje de visión</text>
+<path d="M40 105v118" stroke="#466563" stroke-width="3"/>
+<text x="52" y="122" fill="#466563" font-family="Arial, sans-serif" font-size="13" font-weight="bold">ACCESO</text>
+<text x="52" y="151" fill="#22252c" font-family="Georgia, serif" font-size="18">Recinto o entrada</text>
+<text x="52" y="173" fill="#373a45" font-family="Arial, sans-serif" font-size="14">El visitante se aproxima al eje.</text>
+<path d="M320 105v118" stroke="#466563" stroke-width="3"/>
+<text x="332" y="122" fill="#466563" font-family="Arial, sans-serif" font-size="13" font-weight="bold">FIGURA</text>
+<text x="332" y="151" fill="#22252c" font-family="Georgia, serif" font-size="18">Nandi orientado</text>
+<text x="332" y="173" fill="#373a45" font-family="Arial, sans-serif" font-size="14">El toro se dirige hacia Śiva.</text>
+<path d="M600 105v118" stroke="#466563" stroke-width="3"/>
+<text x="612" y="122" fill="#466563" font-family="Arial, sans-serif" font-size="13" font-weight="bold">CENTRO</text>
+<text x="612" y="151" fill="#22252c" font-family="Georgia, serif" font-size="18">Santuario de Śiva</text>
+<text x="612" y="173" fill="#373a45" font-family="Arial, sans-serif" font-size="14">El eje lleva la mirada al</text>
+<text x="612" y="190" fill="#373a45" font-family="Arial, sans-serif" font-size="14">interior.</text>
+</svg>

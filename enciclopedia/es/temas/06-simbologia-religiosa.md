@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 6297
+palabras: 6342
 fuentes:
   - "https://academic.oup.com/book/50014/chapter-abstract/422709244"
   - "https://gretil.sub.uni-goettingen.de/gretil.htm"
@@ -385,6 +385,13 @@ fuentes:
   - "https://collections.lacma.org/object/40694"
   - "https://doi.org/10.1525/9780520916296-010"
   - "https://www.clevelandart.org/art/1966.119"
+  - "https://academic.oup.com/book/2064/chapter-abstract/141974842"
+  - "https://ignca.gov.in/invitations/20thFeb_Exhibition_details.pdf"
+  - "https://nationalmuseumindia.gov.in/uploads/collections/1611222885_God%20and%20their%20Vahanas.pdf"
+  - "https://asia.si.edu/education/educator-resources/encountering-religion-in-asian-art/explore-by-object/object/nandi/"
+  - "https://rubinmuseum.org/projecthimalayanart/essays/vishnu-riding-on-garuda/"
+  - "https://www.metmuseum.org/art/collection/search/39100"
+  - "https://www.clevelandart.org/art/1961.419"
 ---
 
 # Simbología religiosa comparada
@@ -967,6 +974,10 @@ El *vajra* identifica la victoria de [[hinduismo/deidades-ii/indra-y-los-dioses-
 
 Un dintel de los [[hinduismo/deidades-ii/los-navagraha|Navagraha]] reúne los nueve grahas. En los [[hinduismo/deidades-ii/los-dikpala|Dikpala]], la orientación se coteja con monturas y atributos. Las [[hinduismo/deidades-ii/las-matrikas-y-diosas-madres|Matrikas]] suelen reconocerse por atributos compartidos con otros dioses y por el orden del panel. En las jambas, el *makara* y la tortuga ayudan a identificar a [[hinduismo/deidades-ii/rios-sagrados-ganga-yamuna-sarasvati|Gaṅgā y Yamunā]]. [364, 365, 366, 367, 368, 369, 370, 371]
 
+## Montura, custodia, escultura y presencia ritual
+
+Las [[hinduismo/deidades-ii/diosas-de-aldea-del-sur|diosas de aldea]] reciben ofrendas cuyo soporte y destino se conocen a partir del lugar. [[hinduismo/deidades-ii/garuda-nandi-y-los-vahanas|Garuḍa y Nandi]] representan formas de transporte, servicio y orientación. Las capuchas distinguen a un [[hinduismo/deidades-ii/nagas-yakshas-gandharvas-y-apsaras|nāga]] en escenas diferentes, y el búfalo de [[hinduismo/deidades-ii/asuras-rakshasas-y-demonios|Mahiṣa]] identifica el episodio de Durgā. [330, 353, 372, 373, 374, 375, 376, 377, 378]
+
 
 ## Fuentes
 
@@ -1365,3 +1376,10 @@ Un dintel de los [[hinduismo/deidades-ii/los-navagraha|Navagraha]] reúne los nu
 369. Los Angeles County Museum of Art. [The Seven Mother Goddesses Flanked by Shiva-Virabhadra and Ganesha](https://collections.lacma.org/object/40694).
 370. Diana L. Eck. [Gaṅgā: The Goddess Ganges in Hindu Sacred Geography](https://doi.org/10.1525/9780520916296-010).
 371. Cleveland Museum of Art. [River Goddess Ganga](https://www.clevelandart.org/art/1966.119).
+372. Paul Younger. [Dance and Trance in the Presence of Māriyammaṉ: The Festival of Māriyammaṉ of Samayapuram](https://academic.oup.com/book/2064/chapter-abstract/141974842).
+373. Indira Gandhi National Centre for the Arts. [From Earth to Earth: Devotion and Terracotta Offerings in Tamil Nadu](https://ignca.gov.in/invitations/20thFeb_Exhibition_details.pdf).
+374. National Museum, Nueva Delhi. [God & Vahana, ficha de la colección](https://nationalmuseumindia.gov.in/uploads/collections/1611222885_God%20and%20their%20Vahanas.pdf).
+375. Smithsonian, National Museum of Asian Art. [Nandi, período cōḻa](https://asia.si.edu/education/educator-resources/encountering-religion-in-asian-art/explore-by-object/object/nandi/).
+376. Rubin Museum, Project Himalayan Art. [Vishnu Riding on Garuda](https://rubinmuseum.org/projecthimalayanart/essays/vishnu-riding-on-garuda/).
+377. The Metropolitan Museum of Art. [Buddha Sheltered by a Naga](https://www.metmuseum.org/art/collection/search/39100).
+378. Cleveland Museum of Art. [Parshva, escultura jaina](https://www.clevelandart.org/art/1961.419).

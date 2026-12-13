@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 6331
+palabras: 6383
 fuentes:
   - "https://www.pewresearch.org/religion/2025/06/09/hindu-population-change/"
   - "https://pluralism.org/hinduism"
@@ -414,6 +414,14 @@ fuentes:
   - "https://doi.org/10.1525/9780520916296-010"
   - "https://ich.unesco.org/en/RL/kumbh-mela-01258"
   - "https://prayagraj.nic.in/tourist-place/sangam/"
+  - "https://samayapurammariamman.hrce.tn.gov.in/hrcehome/history.php?tid=25704"
+  - "https://belagavi.nic.in/en/tourist-place/yellamma-temple/"
+  - "https://rubinmuseum.org/projecthimalayanart/essays/vishnu-riding-on-garuda/"
+  - "https://www.metmuseum.org/art/collection/search/78185"
+  - "https://www.metmuseum.org/art/collection/search/39100"
+  - "https://apsaraauthority.gov.kh/2021/06/14/angkor-wat/"
+  - "https://whc.unesco.org/en/list/668"
+  - "https://www.wmf.org/projects/churning-ocean-milk-gallery-conservation-project"
 ---
 
 # Mapa religioso actual: demografía y tendencias
@@ -994,6 +1002,10 @@ El [[hinduismo/deidades-ii/agni-soma-y-surya|Agnicayana]] de Kerala de 1975 se c
 
 El circuito de los [[hinduismo/deidades-ii/los-navagraha|Navagraha]] enlaza templos del delta del Kaveri y de Karaikal. En Bhaktapur, las [[hinduismo/deidades-ii/las-matrikas-y-diosas-madres|ocho Madres]] forman una red de santuarios que se estudia en relación con su perímetro urbano. La [[hinduismo/deidades-ii/rios-sagrados-ganga-yamuna-sarasvati|Triveṇī Saṅgam]] reúne el Ganges y el Yamuna visibles y la Sarasvatī reconocida en el culto. [390, 391, 392, 393, 394, 395, 396]
 
+## Santuarios del sur, valle de Katmandú y Angkor
+
+Samayapuram y Saundatti son centros de peregrinación de las [[hinduismo/deidades-ii/diosas-de-aldea-del-sur|diosas Māriyammaṉ y Yellamma]]. Las imágenes de [[hinduismo/deidades-ii/garuda-nandi-y-los-vahanas|Viṣṇu y Garuḍa]] se documentan también en el valle de Katmandú. En Angkor, los programas escultóricos presentan [[hinduismo/deidades-ii/nagas-yakshas-gandharvas-y-apsaras|nāga y figuras celestes]] y un relieve de la cooperación de [[hinduismo/deidades-ii/asuras-rakshasas-y-demonios|devas y asuras]] en el océano de leche. [397, 398, 399, 400, 401, 402, 403, 404]
+
 
 ## Fuentes
 
@@ -1420,3 +1432,11 @@ El circuito de los [[hinduismo/deidades-ii/los-navagraha|Navagraha]] enlaza temp
 394. Diana L. Eck. [Gaṅgā: The Goddess Ganges in Hindu Sacred Geography](https://doi.org/10.1525/9780520916296-010).
 395. UNESCO. [Kumbh Mela](https://ich.unesco.org/en/RL/kumbh-mela-01258).
 396. Distrito de Prayagraj, Uttar Pradesh. [Kumbh Mela and Sangam](https://prayagraj.nic.in/tourist-place/sangam/).
+397. Departamento HR&CE de Tamil Nadu. [Historia del templo de Māriyammaṉ de Samayapuram](https://samayapurammariamman.hrce.tn.gov.in/hrcehome/history.php?tid=25704).
+398. Distrito de Belagavi, Gobierno de Karnataka. [Yellamma Temple](https://belagavi.nic.in/en/tourist-place/yellamma-temple/).
+399. Rubin Museum, Project Himalayan Art. [Vishnu Riding on Garuda](https://rubinmuseum.org/projecthimalayanart/essays/vishnu-riding-on-garuda/).
+400. The Metropolitan Museum of Art. [Vishnu Riding on Garuda, Nepal](https://www.metmuseum.org/art/collection/search/78185).
+401. The Metropolitan Museum of Art. [Buddha Sheltered by a Naga](https://www.metmuseum.org/art/collection/search/39100).
+402. APSARA National Authority. [Angkor Wat, sitio y repertorio escultórico](https://apsaraauthority.gov.kh/2021/06/14/angkor-wat/).
+403. UNESCO World Heritage Centre. [Angkor](https://whc.unesco.org/en/list/668).
+404. World Monuments Fund. [Churning of the Ocean of Milk Gallery Conservation Project](https://www.wmf.org/projects/churning-ocean-milk-gallery-conservation-project).

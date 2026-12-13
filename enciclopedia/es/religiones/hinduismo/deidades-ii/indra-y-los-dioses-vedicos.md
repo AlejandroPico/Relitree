@@ -1,7 +1,7 @@
 ---
 estado: completo
 fase: E36
-palabras: 5013
+palabras: 5038
 orden: 1
 ficha_resumen: {"Hazaña": "Vṛtra, el vajra y la liberación de las aguas", "Compañías": "Maruts, Agni, Soma, Viṣṇu y otras figuras védicas", "Recepción": "Poesía védica, Upanishads y tradiciones hindú, budista y jaina"}
 fuentes:
@@ -19,6 +19,9 @@ fuentes:
   - "https://www.clevelandart.org/art/1925.1339"
   - "https://art.nelson-atkins.org/objects/22344/indra-on-his-elephant-airavata"
   - "https://collections.lacma.org/object/71441"
+  - "https://press.princeton.edu/books/ebook/9780691225029/the-ramayana-of-valmiki"
+  - "https://www.wisdomlib.org/hinduism/book/the-bhagavata-purana"
+  - "https://academic.oup.com/book/49748/chapter-abstract/422510761"
 ---
 
 # Indra y los dioses védicos
@@ -187,6 +190,9 @@ La comparación de esta escena con la imagen hindú de Govardhana permite ver do
 
 Los testimonios de cada medio permiten reunir un recorrido que va de la petición de una llegada al reconocimiento en un manuscrito. Se puede partir del llamado a Indra y añadir la identificación de una alianza, el detalle de una monta o un gesto de reverencia. Para documentarlo de manera comprobable se conserva el título del verso, de la traducción o de la pieza. En un estudio histórico, esas referencias ayudan a explicar por qué la figura pudo mantener muchos de sus nombres y recibir usos nuevos a medida que cambió el tipo de comunidad y de obra que la presentaba. [1, 2, 4, 5, 8, 9, 12]
 
+[[hinduismo/deidades-ii/asuras-rakshasas-y-demonios|Asuras, rakshasas y demonios]] sigue la historia del término *asura*, distingue los grupos de las epopeyas y examina casos como Vṛtra, Namuci, Bali y Rāvaṇa. [1, 4, 11, 15, 16, 17]
+
+
 ## Fuentes
 
 1. Stephanie W. Jamison y Joel P. Brereton. [The Rigveda: The Earliest Religious Poetry of India](https://academic.oup.com/book/33632).
@@ -203,3 +209,6 @@ Los testimonios de cada medio permiten reunir un recorrido que va de la petició
 12. Cleveland Museum of Art. [Indra Praises the Embryo of Mahavira, manuscrito del Kalpa-sūtra](https://www.clevelandart.org/art/1925.1339).
 13. The Nelson-Atkins Museum of Art. [Indra on His Elephant, Airavata](https://art.nelson-atkins.org/objects/22344/indra-on-his-elephant-airavata).
 14. Los Angeles County Museum of Art. [Indra Paying Homage to Krishna, folio de un Bhāgavata Purāṇa](https://collections.lacma.org/object/71441).
+15. Robert P. Goldman y Sally J. Sutherland Goldman, eds. [The Rāmāyaṇa of Vālmīki: The Complete English Translation](https://press.princeton.edu/books/ebook/9780691225029/the-ramayana-of-valmiki).
+16. G. V. Tagare, trad. [The Bhāgavata Purāṇa](https://www.wisdomlib.org/hinduism/book/the-bhagavata-purana).
+17. Bruce Lincoln. [The Uses of Anomaly, en Discourse and the Construction of Society](https://academic.oup.com/book/49748/chapter-abstract/422510761).

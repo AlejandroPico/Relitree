@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 6801
+palabras: 6840
 fuentes:
   - "https://obnb.uk/p16707532-the-rigveda-the-earliest-religious-poetry-of-india"
   - "https://fid4sa-repository.ub.uni-heidelberg.de/110/1/VedicCanon_1997.pdf"
@@ -420,6 +420,10 @@ fuentes:
   - "https://www.shin-ibs.edu/documents/pwj3-20/2.6_Mak.pdf"
   - "https://repository.dl.itc.u-tokyo.ac.jp/record/26901/files/ioc160014.pdf#page=2"
   - "https://www.wisdomlib.org/hinduism/book/the-bhagavata-purana"
+  - "https://press.uchicago.edu/ucp/books/book/chicago/C/bo3626877.html"
+  - "https://press.uchicago.edu/ucp/books/book/chicago/C/bo3639377.html"
+  - "https://gretil.sub.uni-goettingen.de/gret_utfbk.htm"
+  - "https://books.google.com/books?id=AkYKhnvBpHkC"
 ---
 
 # Textos sagrados del mundo comparados
@@ -1040,6 +1044,10 @@ Los himnos a [[hinduismo/deidades-ii/indra-y-los-dioses-vedicos|Indra]] recuerda
 
 Los [[hinduismo/deidades-ii/los-navagraha|Navagraha]] se documentan en tratados astrales y textos de culto. El *Devīmāhātmya* presenta las potencias reunidas que se estudian en [[hinduismo/deidades-ii/las-matrikas-y-diosas-madres|Las Matrikas y diosas madres]]. El *Rigveda* nombra a [[hinduismo/deidades-ii/rios-sagrados-ganga-yamuna-sarasvati|Gaṅgā, Yamunā y Sarasvatī]], cuyas historias se amplían en epopeyas y Puranas. [371, 381, 396, 401, 402, 403, 404]
 
+## Epopeya, diálogo y transmisión oral
+
+Las tradiciones de [[hinduismo/deidades-ii/diosas-de-aldea-del-sur|Draupadī Amman]] reelaboran la epopeya en festivales locales. El *Mahabharata* cuenta la búsqueda de néctar de [[hinduismo/deidades-ii/garuda-nandi-y-los-vahanas|Garuḍa]] y el interrogatorio del [[hinduismo/deidades-ii/nagas-yakshas-gandharvas-y-apsaras|yakṣa del estanque]]. El *Ramayana* da nombre y trayectoria propia a varios [[hinduismo/deidades-ii/asuras-rakshasas-y-demonios|rākṣasa]] de Laṅkā. [371, 373, 405, 406, 407, 408]
+
 
 ## Fuentes
 
@@ -1472,3 +1480,7 @@ Los [[hinduismo/deidades-ii/los-navagraha|Navagraha]] se documentan en tratados 
 402. Bill M. Mak. [The Transmission of the Grahamātṛkādhāraṇī and Other Buddhist Planetary Astral Texts](https://www.shin-ibs.edu/documents/pwj3-20/2.6_Mak.pdf).
 403. Jae-Eun Shin. [From Mātṛgaṇa to Sapta Mātṛkās: Brahmanical Transfiguration of Autochthonous Goddesses](https://repository.dl.itc.u-tokyo.ac.jp/record/26901/files/ioc160014.pdf#page=2).
 404. G. V. Tagare, trad. [The Bhāgavata Purāṇa](https://www.wisdomlib.org/hinduism/book/the-bhagavata-purana).
+405. Alf Hiltebeitel. [The Cult of Draupadi, Volume 1: Mythologies, from Gingee to Kurukṣetra](https://press.uchicago.edu/ucp/books/book/chicago/C/bo3626877.html).
+406. Alf Hiltebeitel. [The Cult of Draupadi, Volume 2: On Hindu Ritual and the Goddess](https://press.uchicago.edu/ucp/books/book/chicago/C/bo3639377.html).
+407. Muneo Tokunaga y GRETIL. [Mahābhārata, corpus sánscrito, libros I–XVIII](https://gretil.sub.uni-goettingen.de/gret_utfbk.htm).
+408. Gail Hinich Sutherland. [The Disguises of the Demon: The Development of the Yakṣa in Hinduism and Buddhism](https://books.google.com/books?id=AkYKhnvBpHkC).

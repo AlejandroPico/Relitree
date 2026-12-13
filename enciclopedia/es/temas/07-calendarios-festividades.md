@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 6187
+palabras: 6235
 fuentes:
   - "https://books.google.com/books?vid=ISBN0521438780"
   - "https://academic.oup.com/book/36659"
@@ -360,6 +360,10 @@ fuentes:
   - "https://publishing.cdlib.org/ucpressebooks/public/book/mesocosm-hinduism-and-the-organization-of-a-traditional-newar-city-in-nepal.html"
   - "https://heiup.uni-heidelberg.de/catalog/view/1246/2128/106757#page=5"
   - "https://prayagraj.nic.in/tourist-place/sangam/"
+  - "https://academic.oup.com/book/2064"
+  - "https://ich.unesco.org/en/RL/mudiyettu-ritual-theatre-and-dance-drama-of-kerala-00345"
+  - "https://news.tirumala.org/garuda-seva-held-with-utmost-religious-fervour/"
+  - "https://www.keralatourism.org/onam/history/mahabali-legend"
 ---
 
 # Calendarios y festividades del mundo
@@ -950,6 +954,10 @@ En el culto védico las horas de recitación y ofrenda ayudan a seguir a [[hindu
 
 Los siete primeros [[hinduismo/deidades-ii/los-navagraha|Navagraha]] dan nombre a los días en la secuencia semanal más difundida. Los recorridos de las [[hinduismo/deidades-ii/las-matrikas-y-diosas-madres|Madres de Bhaktapur]] vinculan el calendario con sus casas y santuarios. En el [[hinduismo/deidades-ii/rios-sagrados-ganga-yamuna-sarasvati|Kumbh Mela de Prayagraj]], las fechas señaladas orientan el baño y otras prácticas en la confluencia. [315, 344, 345, 346, 347, 348]
 
+## Procesiones y relatos en el calendario
+
+En Kerala, el Mudiyettu representa la lucha de Bhadrakālī, una de las tradiciones examinadas en [[hinduismo/deidades-ii/diosas-de-aldea-del-sur|Diosas de aldea del sur]]. En Tirumala, [[hinduismo/deidades-ii/garuda-nandi-y-los-vahanas|Garuḍa]] lleva una imagen procesional en jornadas anunciadas. En Onam se recuerda el retorno de [[hinduismo/deidades-ii/asuras-rakshasas-y-demonios|Mahābali]], y las Ramlilas representan el conflicto entre Rāma y Rāvaṇa. [319, 349, 350, 351, 352]
+
 
 ## Fuentes
 
@@ -1324,3 +1332,7 @@ Los siete primeros [[hinduismo/deidades-ii/los-navagraha|Navagraha]] dan nombre 
 346. Robert I. Levy y Kedar Raj Rajopadhyaya. [Mesocosm: Hinduism and the Organization of a Traditional Newar City in Nepal](https://publishing.cdlib.org/ucpressebooks/public/book/mesocosm-hinduism-and-the-organization-of-a-traditional-newar-city-in-nepal.html).
 347. Heidelberg University Publishing. [Mapa de santuarios y casas de las ocho Madres de Bhaktapur, según Niels Gutschow](https://heiup.uni-heidelberg.de/catalog/view/1246/2128/106757#page=5).
 348. Distrito de Prayagraj, Uttar Pradesh. [Kumbh Mela and Sangam](https://prayagraj.nic.in/tourist-place/sangam/).
+349. Paul Younger. [Playing Host to Deity: Festival Religion in the South Indian Tradition](https://academic.oup.com/book/2064).
+350. UNESCO. [Mudiyettu, Ritual Theatre and Dance Drama of Kerala](https://ich.unesco.org/en/RL/mudiyettu-ritual-theatre-and-dance-drama-of-kerala-00345).
+351. Tirumala Tirupati Devasthanams. [Garuda Seva Held with Utmost Religious Fervour](https://news.tirumala.org/garuda-seva-held-with-utmost-religious-fervour/).
+352. Kerala Tourism. [The Legend of Mahabali and Onam](https://www.keralatourism.org/onam/history/mahabali-legend).

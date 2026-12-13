@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="270" viewBox="0 0 900 270" role="img" aria-labelledby="tit desc">
+<title id="tit">Una visita a Māriyammaṉ</title><desc id="desc">Contextos descritos en el estudio de Younger y la ficha del templo. [3, 7, 13]</desc>
+<rect width="900" height="270" fill="#f8f6ef"/><rect x="16" y="16" width="868" height="238" fill="none" stroke="#cbc5b6"/>
+<path d="M37 84H863" stroke="#745942" stroke-width="2"/><text x="39" y="62" fill="#22252c" font-family="Georgia, serif" font-size="29">Una visita a Māriyammaṉ</text>
+<path d="M40 105v118" stroke="#745942" stroke-width="3"/>
+<text x="52" y="122" fill="#745942" font-family="Arial, sans-serif" font-size="13" font-weight="bold">ANTES</text>
+<text x="52" y="151" fill="#22252c" font-family="Georgia, serif" font-size="18">Preparación</text>
+<text x="52" y="173" fill="#373a45" font-family="Arial, sans-serif" font-size="14">El hogar decide la visita y la</text>
+<text x="52" y="190" fill="#373a45" font-family="Arial, sans-serif" font-size="14">ofrenda.</text>
+<path d="M320 105v118" stroke="#745942" stroke-width="3"/>
+<text x="332" y="122" fill="#745942" font-family="Arial, sans-serif" font-size="13" font-weight="bold">DURANTE</text>
+<text x="332" y="151" fill="#22252c" font-family="Georgia, serif" font-size="18">Culto y recorrido</text>
+<text x="332" y="173" fill="#373a45" font-family="Arial, sans-serif" font-size="14">El santuario recibe a los</text>
+<text x="332" y="190" fill="#373a45" font-family="Arial, sans-serif" font-size="14">peregrinos.</text>
+<path d="M600 105v118" stroke="#745942" stroke-width="3"/>
+<text x="612" y="122" fill="#745942" font-family="Arial, sans-serif" font-size="13" font-weight="bold">DESPUÉS</text>
+<text x="612" y="151" fill="#22252c" font-family="Georgia, serif" font-size="18">Memoria del voto</text>
+<text x="612" y="173" fill="#373a45" font-family="Arial, sans-serif" font-size="14">La petición o el agradecimiento se</text>
+<text x="612" y="190" fill="#373a45" font-family="Arial, sans-serif" font-size="14">recuerda.</text>
+</svg>

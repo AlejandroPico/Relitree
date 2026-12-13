@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="270" viewBox="0 0 900 270" role="img" aria-labelledby="tit desc">
+<title id="tit">Apsaras con nombre propio</title><desc id="desc">Casos de la poesía védica, la épica y su recepción teatral. [3, 4, 14, 21]</desc>
+<rect width="900" height="270" fill="#f8f6ef"/><rect x="16" y="16" width="868" height="238" fill="none" stroke="#cbc5b6"/>
+<path d="M37 84H863" stroke="#4b5574" stroke-width="2"/><text x="39" y="62" fill="#22252c" font-family="Georgia, serif" font-size="29">Apsaras con nombre propio</text>
+<path d="M40 105v118" stroke="#4b5574" stroke-width="3"/>
+<text x="52" y="122" fill="#4b5574" font-family="Arial, sans-serif" font-size="13" font-weight="bold">URVAŚĪ</text>
+<text x="52" y="151" fill="#22252c" font-family="Georgia, serif" font-size="18">Diálogo y separación</text>
+<text x="52" y="173" fill="#373a45" font-family="Arial, sans-serif" font-size="14">El himno conserva dos voces.</text>
+<path d="M320 105v118" stroke="#4b5574" stroke-width="3"/>
+<text x="332" y="122" fill="#4b5574" font-family="Arial, sans-serif" font-size="13" font-weight="bold">MENAKĀ</text>
+<text x="332" y="151" fill="#22252c" font-family="Georgia, serif" font-size="18">Linaje de Śakuntalā</text>
+<text x="332" y="173" fill="#373a45" font-family="Arial, sans-serif" font-size="14">El episodio adquiere forma épica y</text>
+<text x="332" y="190" fill="#373a45" font-family="Arial, sans-serif" font-size="14">teatral.</text>
+<path d="M600 105v118" stroke="#4b5574" stroke-width="3"/>
+<text x="612" y="122" fill="#4b5574" font-family="Arial, sans-serif" font-size="13" font-weight="bold">TILOTTAMĀ</text>
+<text x="612" y="151" fill="#22252c" font-family="Georgia, serif" font-size="18">Alianza deshecha</text>
+<text x="612" y="173" fill="#373a45" font-family="Arial, sans-serif" font-size="14">La aparición modifica un</text>
+<text x="612" y="190" fill="#373a45" font-family="Arial, sans-serif" font-size="14">conflicto.</text>
+</svg>

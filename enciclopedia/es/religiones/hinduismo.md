@@ -1,7 +1,7 @@
 ---
 estado: completo
 fase: E34
-palabras: 10517
+palabras: 10581
 titulo_indice: Hinduismo
 ficha_resumen: {"Atlas": "Hinduismo clásico y continuidad por épocas", "Marco histórico": "Subcontinente indio y redes regionales y transnacionales", "Textos": "Vedas, Upanishads, epopeyas, Puranas y tradiciones de culto", "Formas de práctica": "Ritual doméstico y de templo, peregrinación, yoga y devoción", "Afiliación mundial": "Cerca de 1.200 millones en 2020, según Pew Research Center"}
 fuentes:
@@ -95,6 +95,18 @@ fuentes:
   - "https://doi.org/10.1525/9780520916296-010"
   - "https://academic.oup.com/reference/62357/reference-article-abstract/554505086"
   - "https://prayagraj.nic.in/tourist-place/sangam/"
+  - "https://www.cambridge.org/core/books/abs/saints-goddesses-and-kings/south-indian-religion-and-society/44F441F5E649D0BF32BCE6B1CBF60268"
+  - "https://academic.oup.com/book/2064/chapter-abstract/141974842"
+  - "https://scert.telangana.gov.in/pdf/publication/ebooks2019/7th%20social%20em.pdf#page=192"
+  - "https://www.dukeupress.edu/given-to-the-goddess"
+  - "https://ich.unesco.org/en/RL/mudiyettu-ritual-theatre-and-dance-drama-of-kerala-00345"
+  - "https://nationalmuseumindia.gov.in/uploads/collections/1611222885_God%20and%20their%20Vahanas.pdf"
+  - "https://gretil.sub.uni-goettingen.de/gret_utfbk.htm"
+  - "https://asia.si.edu/education/educator-resources/encountering-religion-in-asian-art/explore-by-object/object/nandi/"
+  - "https://news.tirumala.org/garuda-seva-held-with-utmost-religious-fervour/"
+  - "https://www.metmuseum.org/ko/essays/the-nature-deities-of-early-south-asia"
+  - "https://books.google.com/books?id=AkYKhnvBpHkC"
+  - "https://suttacentral.net/dn20/en/sujato"
 ---
 
 # El hinduismo por épocas
@@ -421,6 +433,8 @@ Se pueden seguir en el atlas las entradas [[vedica|Religión védica]], [[brahma
 
 [[hinduismo/deidades-ii/los-navagraha|Los Navagraha (nueve astros)]] explica sus nombres, los vínculos con la semana y las tradiciones de los eclipses. [[hinduismo/deidades-ii/los-dikpala|Los Dikpala (guardianes de las direcciones)]] sitúa a cada guardián y sus atributos en programas de templo. [[hinduismo/deidades-ii/las-matrikas-y-diosas-madres|Las Matrikas y diosas madres]] recorre las series de siete y de ocho, sus mitos y sus figuras de protección. [[hinduismo/deidades-ii/rios-sagrados-ganga-yamuna-sarasvati|Ríos sagrados: Ganga, Yamuna, Sarasvati]] estudia sus textos, recorridos y cultos. [26, 69, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90]
 
+[[hinduismo/deidades-ii/diosas-de-aldea-del-sur|Diosas de aldea del sur]] estudia santuarios, cultos territoriales y fiestas de Tamil Nadu, Telangana, Karnataka y Kerala. [[hinduismo/deidades-ii/garuda-nandi-y-los-vahanas|Garuda, Nandi y los vahanas]] recorre las monturas divinas, sus relatos y usos de templo. [[hinduismo/deidades-ii/nagas-yakshas-gandharvas-y-apsaras|Nagas, yakshas, gandharvas y apsaras]] compara sus funciones en textos e imágenes. [[hinduismo/deidades-ii/asuras-rakshasas-y-demonios|Asuras, rakshasas y demonios]] sigue el vocabulario védico, las genealogías y sus funciones en las epopeyas y los Puranas. [41, 43, 69, 73, 91, 92, 93, 94, 95, 96, 97, 98, 99, 100, 101, 102]
+
 
 ## Fuentes
 
@@ -514,3 +528,15 @@ Se pueden seguir en el atlas las entradas [[vedica|Religión védica]], [[brahma
 88. Diana L. Eck. [Gaṅgā: The Goddess Ganges in Hindu Sacred Geography](https://doi.org/10.1525/9780520916296-010).
 89. Oxford Bibliographies in Hinduism. [Yamunā](https://academic.oup.com/reference/62357/reference-article-abstract/554505086).
 90. Distrito de Prayagraj, Uttar Pradesh. [Kumbh Mela and Sangam](https://prayagraj.nic.in/tourist-place/sangam/).
+91. Susan Bayly. [South Indian Religion and Society, en Saints, Goddesses and Kings](https://www.cambridge.org/core/books/abs/saints-goddesses-and-kings/south-indian-religion-and-society/44F441F5E649D0BF32BCE6B1CBF60268).
+92. Paul Younger. [Dance and Trance in the Presence of Māriyammaṉ: The Festival of Māriyammaṉ of Samayapuram](https://academic.oup.com/book/2064/chapter-abstract/141974842).
+93. State Council of Educational Research and Training, Telangana. [Social Studies, clase 7, materiales sobre cultos y festivales locales](https://scert.telangana.gov.in/pdf/publication/ebooks2019/7th%20social%20em.pdf#page=192).
+94. Lucinda Ramberg. [Given to the Goddess: South Indian Devadasis and the Sexuality of Religion](https://www.dukeupress.edu/given-to-the-goddess).
+95. UNESCO. [Mudiyettu, Ritual Theatre and Dance Drama of Kerala](https://ich.unesco.org/en/RL/mudiyettu-ritual-theatre-and-dance-drama-of-kerala-00345).
+96. National Museum, Nueva Delhi. [God & Vahana, ficha de la colección](https://nationalmuseumindia.gov.in/uploads/collections/1611222885_God%20and%20their%20Vahanas.pdf).
+97. Muneo Tokunaga y GRETIL. [Mahābhārata, corpus sánscrito, libros I–XVIII](https://gretil.sub.uni-goettingen.de/gret_utfbk.htm).
+98. Smithsonian, National Museum of Asian Art. [Nandi, período cōḻa](https://asia.si.edu/education/educator-resources/encountering-religion-in-asian-art/explore-by-object/object/nandi/).
+99. Tirumala Tirupati Devasthanams. [Garuda Seva Held with Utmost Religious Fervour](https://news.tirumala.org/garuda-seva-held-with-utmost-religious-fervour/).
+100. John Guy, The Metropolitan Museum of Art. [The Nature Deities of Early South Asia](https://www.metmuseum.org/ko/essays/the-nature-deities-of-early-south-asia).
+101. Gail Hinich Sutherland. [The Disguises of the Demon: The Development of the Yakṣa in Hinduism and Buddhism](https://books.google.com/books?id=AkYKhnvBpHkC).
+102. SuttaCentral. [Mahāsamaya Sutta, Dīgha Nikāya 20](https://suttacentral.net/dn20/en/sujato).

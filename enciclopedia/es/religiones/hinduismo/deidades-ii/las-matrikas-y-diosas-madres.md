@@ -1,7 +1,7 @@
 ---
 estado: completo
 fase: E36
-palabras: 5122
+palabras: 5150
 orden: 7
 ficha_resumen: {"Serie": "Siete Madres y repertorios de ocho", "Textos": "Mahabharata y Devīmāhātmya", "Culto e imágenes": "Paneles de templo y distribución de santuarios en Bhaktapur"}
 fuentes:
@@ -23,6 +23,11 @@ fuentes:
   - "https://www.metmuseum.org/art/collection/search/38152"
   - "https://heiup.uni-heidelberg.de/catalog/view/1246/2128/106757#page=5"
   - "https://academic.oup.com/edited-volume/44001/chapter-abstract/413992956"
+  - "https://www.cambridge.org/core/books/abs/saints-goddesses-and-kings/south-indian-religion-and-society/44F441F5E649D0BF32BCE6B1CBF60268"
+  - "https://academic.oup.com/book/2064/chapter-abstract/141974842"
+  - "https://scert.telangana.gov.in/pdf/publication/ebooks2019/7th%20social%20em.pdf#page=192"
+  - "https://www.dukeupress.edu/given-to-the-goddess"
+  - "https://ich.unesco.org/en/RL/mudiyettu-ritual-theatre-and-dance-drama-of-kerala-00345"
 ---
 
 # Las Matrikas y diosas madres
@@ -201,6 +206,9 @@ En el panel, la regularidad de las distancias también constituye evidencia. Una
 
 Jae-Eun Shin estudia una inscripción de Deogarh, en el actual Uttar Pradesh, atribuida hacia finales del siglo VI. El epígrafe menciona que Svāmibhaṭa hizo construir una morada para las Madres. Se encuentra encima de un nicho con una serie atribuida a las siete y a dos acompañantes. La proximidad de texto y relieve da un fundamento histórico para cotejar fecha, encargo e identificación. Entre los signos descritos están el pavo real de Kaumārī, Garuḍa con Vaiṣṇavī y la forma de Cāmuṇḍā. El epígrafe invoca colectivamente a las Madres, y el panel aporta la distribución visual de cada una. [1, 2, 7]
 
+[[hinduismo/deidades-ii/diosas-de-aldea-del-sur|Diosas de aldea del sur]] estudia la protección territorial y el culto a las Madres en santuarios y festivales locales. Sigue casos de Samayapuram, Telangana, Saundatti y Kerala. [19, 20, 21, 22, 23]
+
+
 ## Fuentes
 
 1. Jae-Eun Shin. [From Mātṛgaṇa to Sapta Mātṛkās: Brahmanical Transfiguration of Autochthonous Goddesses](https://repository.dl.itc.u-tokyo.ac.jp/record/26901/files/ioc160014.pdf#page=2).
@@ -221,3 +229,8 @@ Jae-Eun Shin estudia una inscripción de Deogarh, en el actual Uttar Pradesh, at
 16. The Metropolitan Museum of Art. [Chamunda, the Horrific Destroyer of Evil](https://www.metmuseum.org/art/collection/search/38152).
 17. Heidelberg University Publishing. [Mapa de santuarios y casas de las ocho Madres de Bhaktapur, según Niels Gutschow](https://heiup.uni-heidelberg.de/catalog/view/1246/2128/106757#page=5).
 18. Anna A. Golovkova. [Śrīvidyā and Goddess Traditions: A Critical Historiographic Essay](https://academic.oup.com/edited-volume/44001/chapter-abstract/413992956).
+19. Susan Bayly. [South Indian Religion and Society, en Saints, Goddesses and Kings](https://www.cambridge.org/core/books/abs/saints-goddesses-and-kings/south-indian-religion-and-society/44F441F5E649D0BF32BCE6B1CBF60268).
+20. Paul Younger. [Dance and Trance in the Presence of Māriyammaṉ: The Festival of Māriyammaṉ of Samayapuram](https://academic.oup.com/book/2064/chapter-abstract/141974842).
+21. State Council of Educational Research and Training, Telangana. [Social Studies, clase 7, materiales sobre cultos y festivales locales](https://scert.telangana.gov.in/pdf/publication/ebooks2019/7th%20social%20em.pdf#page=192).
+22. Lucinda Ramberg. [Given to the Goddess: South Indian Devadasis and the Sexuality of Religion](https://www.dukeupress.edu/given-to-the-goddess).
+23. UNESCO. [Mudiyettu, Ritual Theatre and Dance Drama of Kerala](https://ich.unesco.org/en/RL/mudiyettu-ritual-theatre-and-dance-drama-of-kerala-00345).

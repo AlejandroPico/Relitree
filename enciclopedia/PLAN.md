@@ -679,7 +679,7 @@ Las primeras entregas cubren los movimientos judíos modernos. Los Saduceos se s
 
 - [x] [Brahma y Sarasvati](es/religiones/hinduismo/deidades-i/brahma-y-sarasvati.md). 5.058 palabras de cuerpo y 4 figuras documentadas.
 - [x] [Vishnu y Lakshmi](es/religiones/hinduismo/deidades-i/vishnu-y-lakshmi.md). 5.121 palabras de cuerpo y 4 figuras documentadas.
-- [x] [Shiva y Parvati](es/religiones/hinduismo/deidades-i/shiva-y-parvati.md). 5.075 palabras de cuerpo y 4 figuras documentadas.
+- [x] [Shiva y Parvati](es/religiones/hinduismo/deidades-i/shiva-y-parvati.md). 5.100 palabras de cuerpo y 4 figuras documentadas.
 - [x] [Los diez avatares de Vishnu](es/religiones/hinduismo/deidades-i/los-diez-avatares-de-vishnu.md). 5.021 palabras de cuerpo y 4 figuras documentadas.
 - [x] [Krishna](es/religiones/hinduismo/deidades-i/krishna.md). 5.103 palabras de cuerpo y 4 figuras documentadas.
 - [x] [Rama y Sita](es/religiones/hinduismo/deidades-i/rama-y-sita.md). 5.049 palabras de cuerpo y 4 figuras documentadas.
@@ -696,18 +696,20 @@ Las primeras entregas cubren los movimientos judíos modernos. Los Saduceos se s
 
 **Entrega 36.2.** Los Navagraha, Los Dikpala, Las Matrikas y diosas madres, y Ríos sagrados: Ganga, Yamuna, Sarasvati. Relitree 1.8.63. Ocho de doce estudios. Actualizados los seis temas de E01.
 
-- [x] [Indra y los dioses védicos](es/religiones/hinduismo/deidades-ii/indra-y-los-dioses-vedicos.md). 5.013 palabras de cuerpo y 4 figuras documentadas.
+**Entrega 36.3.** Diosas de aldea del sur, Garuda, Nandi y los vahanas, Nagas, yakshas, gandharvas y apsaras, y Asuras, rakshasas y demonios. Relitree 1.8.64. E36 completa con doce estudios. Actualizados los seis temas de E01.
+
+- [x] [Indra y los dioses védicos](es/religiones/hinduismo/deidades-ii/indra-y-los-dioses-vedicos.md). 5.038 palabras de cuerpo y 4 figuras documentadas.
 - [x] [Agni, Soma y Surya](es/religiones/hinduismo/deidades-ii/agni-soma-y-surya.md). 5.044 palabras de cuerpo y 4 figuras documentadas.
 - [x] [Varuna, Mitra y los Adityas](es/religiones/hinduismo/deidades-ii/varuna-mitra-y-los-adityas.md). 5.032 palabras de cuerpo y 4 figuras documentadas.
 - [x] [Yama y los dioses del inframundo](es/religiones/hinduismo/deidades-ii/yama-y-los-dioses-del-inframundo.md). 5.076 palabras de cuerpo y 4 figuras documentadas.
 - [x] [Los Navagraha (nueve astros)](es/religiones/hinduismo/deidades-ii/los-navagraha.md). 5.084 palabras de cuerpo y 4 figuras documentadas.
-- [x] [Los Dikpala (guardianes de las direcciones)](es/religiones/hinduismo/deidades-ii/los-dikpala.md). 5.054 palabras de cuerpo y 4 figuras documentadas.
-- [x] [Las Matrikas y diosas madres](es/religiones/hinduismo/deidades-ii/las-matrikas-y-diosas-madres.md). 5.122 palabras de cuerpo y 4 figuras documentadas.
+- [x] [Los Dikpala (guardianes de las direcciones)](es/religiones/hinduismo/deidades-ii/los-dikpala.md). 5.079 palabras de cuerpo y 4 figuras documentadas.
+- [x] [Las Matrikas y diosas madres](es/religiones/hinduismo/deidades-ii/las-matrikas-y-diosas-madres.md). 5.150 palabras de cuerpo y 4 figuras documentadas.
 - [x] [Ríos sagrados: Ganga, Yamuna, Sarasvati](es/religiones/hinduismo/deidades-ii/rios-sagrados-ganga-yamuna-sarasvati.md). 5.008 palabras de cuerpo y 4 figuras documentadas.
-- Diosas de aldea del sur
-- Garuda, Nandi y los vahanas
-- Nagas, yakshas, gandharvas y apsaras
-- Asuras, rakshasas y demonios
+- [x] [Diosas de aldea del sur](es/religiones/hinduismo/deidades-ii/diosas-de-aldea-del-sur.md). 5.016 palabras de cuerpo y 4 figuras documentadas.
+- [x] [Garuda, Nandi y los vahanas](es/religiones/hinduismo/deidades-ii/garuda-nandi-y-los-vahanas.md). 5.016 palabras de cuerpo y 4 figuras documentadas.
+- [x] [Nagas, yakshas, gandharvas y apsaras](es/religiones/hinduismo/deidades-ii/nagas-yakshas-gandharvas-y-apsaras.md). 5.076 palabras de cuerpo y 4 figuras documentadas.
+- [x] [Asuras, rakshasas y demonios](es/religiones/hinduismo/deidades-ii/asuras-rakshasas-y-demonios.md). 5.076 palabras de cuerpo y 4 figuras documentadas.
 
 ## Fase E37 · Hinduismo y sijismo · Sijismo
 

@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="270" viewBox="0 0 900 270" role="img" aria-labelledby="tit desc">
+<title id="tit">Tres maneras de acompañar</title><desc id="desc">Tipos de relación descritos en estudios de iconografía y catálogos. [1, 2, 5, 7, 14]</desc>
+<rect width="900" height="270" fill="#f8f6ef"/><rect x="16" y="16" width="868" height="238" fill="none" stroke="#cbc5b6"/>
+<path d="M37 84H863" stroke="#466563" stroke-width="2"/><text x="39" y="62" fill="#22252c" font-family="Georgia, serif" font-size="29">Tres maneras de acompañar</text>
+<path d="M40 105v118" stroke="#466563" stroke-width="3"/>
+<text x="52" y="122" fill="#466563" font-family="Arial, sans-serif" font-size="13" font-weight="bold">MONTURA</text>
+<text x="52" y="151" fill="#22252c" font-family="Georgia, serif" font-size="18">Viṣṇu y Garuḍa</text>
+<text x="52" y="173" fill="#373a45" font-family="Arial, sans-serif" font-size="14">El ave sostiene a la figura</text>
+<text x="52" y="190" fill="#373a45" font-family="Arial, sans-serif" font-size="14">divina.</text>
+<path d="M320 105v118" stroke="#466563" stroke-width="3"/>
+<text x="332" y="122" fill="#466563" font-family="Arial, sans-serif" font-size="13" font-weight="bold">EJE</text>
+<text x="332" y="151" fill="#22252c" font-family="Georgia, serif" font-size="18">Śiva y Nandi</text>
+<text x="332" y="173" fill="#373a45" font-family="Arial, sans-serif" font-size="14">El toro mira hacia el santuario.</text>
+<path d="M600 105v118" stroke="#466563" stroke-width="3"/>
+<text x="612" y="122" fill="#466563" font-family="Arial, sans-serif" font-size="13" font-weight="bold">ATRIBUTO</text>
+<text x="612" y="151" fill="#22252c" font-family="Georgia, serif" font-size="18">Gaṇeśa y su roedor</text>
+<text x="612" y="173" fill="#373a45" font-family="Arial, sans-serif" font-size="14">El acompañante identifica la</text>
+<text x="612" y="190" fill="#373a45" font-family="Arial, sans-serif" font-size="14">figura.</text>
+</svg>

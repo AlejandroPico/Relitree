@@ -1,7 +1,7 @@
 ---
 estado: completo
 fase: E36
-palabras: 5054
+palabras: 5079
 orden: 6
 ficha_resumen: {"Orientación": "Cuatro direcciones cardinales y cuatro intermedias", "Identificación": "Posición, montura, atributos y procedencia", "Variantes": "Series de ocho o diez y cuatro reyes budistas"}
 fuentes:
@@ -22,6 +22,9 @@ fuentes:
   - "https://jainqq.org/pagetext/Encyclopaedia_of_Jaina_Studies_Vol_01_Jaina_Art__and_Architecture/006774/356"
   - "https://granthaalayahpublication.org/Arts-Journal/ShodhKosh/article/download/1701/1503?inline=1"
   - "https://academic.oup.com/jhs/article/17/2/200/7637469"
+  - "https://www.metmuseum.org/ko/essays/the-nature-deities-of-early-south-asia"
+  - "https://books.google.com/books?id=AkYKhnvBpHkC"
+  - "https://suttacentral.net/dn20/en/sujato"
 ---
 
 # Los Dikpala (guardianes de las direcciones)
@@ -196,6 +199,9 @@ La lectura comparada puede cerrarse con un plano de direcciones, una obra con pr
 
 La posición de una imagen también se puede comprobar cuando sobrevive una descripción temprana del monumento. Un registro de excavación que numera los nichos o un dibujo que distingue los lados de una sala permite comparar la atribución actual con una ubicación anterior a la restauración. Si una pieza aparece documentada en otro emplazamiento, el informe puede explicar cuándo pasó a su lugar actual. Así, la orientación se usa como prueba con fecha y contexto, junto a la inspección de la obra y la lectura de su programa de figuras. [1, 2, 3, 8, 10, 16]
 
+El estudio [[hinduismo/deidades-ii/nagas-yakshas-gandharvas-y-apsaras|Nagas, yakshas, gandharvas y apsaras]] amplía la relación de Kubera o Vaiśravaṇa con los yakṣa y la compara con otras formas de custodia. [7, 18, 19, 20]
+
+
 ## Fuentes
 
 1. Jitendra Nath Banerjea. [The Development of Hindu Iconography, sección sobre los dikpāla](https://indike.org/pramana/ins.art.banerjea-1941.c19.s2.1).
@@ -215,3 +221,6 @@ La posición de una imagen también se puede comprobar cuando sobrevive una desc
 15. Encyclopaedia of Jaina Studies. [Jaina Art and Architecture, relieve de cuatro dikpāla](https://jainqq.org/pagetext/Encyclopaedia_of_Jaina_Studies_Vol_01_Jaina_Art__and_Architecture/006774/356).
 16. ShodhKosh: Journal of Visual and Performing Arts. [Descripción de los Aṣṭadikpāla en nichos del vimāna](https://granthaalayahpublication.org/Arts-Journal/ShodhKosh/article/download/1701/1503?inline=1).
 17. Oxford Academic, The Journal of Hindu Studies. [Preliminary Investigation into the Religious Profile of King Jitāmitramalla of Bhaktapur](https://academic.oup.com/jhs/article/17/2/200/7637469).
+18. John Guy, The Metropolitan Museum of Art. [The Nature Deities of Early South Asia](https://www.metmuseum.org/ko/essays/the-nature-deities-of-early-south-asia).
+19. Gail Hinich Sutherland. [The Disguises of the Demon: The Development of the Yakṣa in Hinduism and Buddhism](https://books.google.com/books?id=AkYKhnvBpHkC).
+20. SuttaCentral. [Mahāsamaya Sutta, Dīgha Nikāya 20](https://suttacentral.net/dn20/en/sujato).

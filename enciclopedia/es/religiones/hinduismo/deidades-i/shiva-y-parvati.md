@@ -1,7 +1,7 @@
 ---
 estado: completo
 fase: E35
-palabras: 5075
+palabras: 5100
 orden: 3
 ficha_resumen: {"Śiva": "Rudra, ascesis, danza y culto del liṅga", "Pārvatī o Umā": "Montaña, disciplina, enseñanza y tradición de la Diosa", "Formas compartidas": "Umā-Maheśvara, Somāskanda y Ardhanārīśvara"}
 fuentes:
@@ -30,6 +30,11 @@ fuentes:
   - "https://madurai.nic.in/festivals-and-events/"
   - "https://www.tourism.rajasthan.gov.in/content/dam/rajasthan-tourism/english/fairsandfestivals/gangaurfestival2018.pdf"
   - "https://academic.oup.com/reference/62357/reference-article-abstract/554516049"
+  - "https://nationalmuseumindia.gov.in/uploads/collections/1611222885_God%20and%20their%20Vahanas.pdf"
+  - "https://asia.si.edu/education/educator-resources/encountering-religion-in-asian-art/explore-by-object/object/nandi/"
+  - "https://press.princeton.edu/books/paperback/9780691019307/the-presence-of-siva"
+  - "https://doi.org/10.1093/obo/9780195399318-0003"
+  - "https://academic.oup.com/book/2064"
 ---
 
 # Shiva y Parvati
@@ -212,6 +217,9 @@ El vínculo de la vigilia con la unión de Śiva y Pārvatī coexiste con relato
 
 Un estudio de historia religiosa puede comparar varias descripciones de la misma fiesta a lo largo de los años. Permite distinguir el nombre del acto, la regla de fecha y los cambios de acceso tras reformas del recinto. En las imágenes se pueden reconocer formas de Pārvatī que conservan rasgos regionales y una presencia cultual propia. La comparación preserva las voces de los participantes al no derivar todas sus acciones de una única explicación de un texto antiguo. Así se puede estudiar la historia compartida de la pareja y dar cuenta de las decisiones que cada tradición toma acerca de cómo recibirla. [3, 6, 11, 13, 14, 17]
 
+[[hinduismo/deidades-ii/garuda-nandi-y-los-vahanas|Garuda, Nandi y los vahanas]] estudia la relación de Nandi con el santuario de Śiva y la compara con las monturas de las imágenes procesionales. [26, 27, 28, 29, 30]
+
+
 ## Fuentes
 
 1. Oxford Bibliographies in Hinduism. [Rudra-Shiva](https://academic.oup.com/reference/62357/reference-article-abstract/554515949).
@@ -239,3 +247,8 @@ Un estudio de historia religiosa puede comparar varias descripciones de la misma
 23. Gobierno de Tamil Nadu, distrito de Madurai. [Festivals and Events, Meenakshi Kalyanam](https://madurai.nic.in/festivals-and-events/).
 24. Rajasthan Tourism. [Gangaur Festival](https://www.tourism.rajasthan.gov.in/content/dam/rajasthan-tourism/english/fairsandfestivals/gangaurfestival2018.pdf).
 25. Oxford Bibliographies in Hinduism. [Shaivism](https://academic.oup.com/reference/62357/reference-article-abstract/554516049).
+26. National Museum, Nueva Delhi. [God & Vahana, ficha de la colección](https://nationalmuseumindia.gov.in/uploads/collections/1611222885_God%20and%20their%20Vahanas.pdf).
+27. Smithsonian, National Museum of Asian Art. [Nandi, período cōḻa](https://asia.si.edu/education/educator-resources/encountering-religion-in-asian-art/explore-by-object/object/nandi/).
+28. Stella Kramrisch. [The Presence of Śiva](https://press.princeton.edu/books/paperback/9780691019307/the-presence-of-siva).
+29. Adam Hardy. [Architecture, Oxford Bibliographies in Hinduism](https://doi.org/10.1093/obo/9780195399318-0003).
+30. Paul Younger. [Playing Host to Deity: Festival Religion in the South Indian Tradition](https://academic.oup.com/book/2064).

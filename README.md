@@ -1,5 +1,9 @@
 # Relitree
 
+**Versión 1.8.64**
+
+La entrega 36.3 cierra Deidades hindúes (II) con doce estudios y publica Diosas de aldea del sur, Garuda, Nandi y los vahanas, Nagas, yakshas, gandharvas y apsaras, y Asuras, rakshasas y demonios. Los cuatro estudios incorporan dieciséis esquemas y amplían los seis temas comparativos de E01.
+
 **Versión 1.8.63**
 
 La entrega 36.2 amplía Deidades hindúes (II) con Los Navagraha, Los Dikpala, Las Matrikas y diosas madres, y Ríos sagrados: Ganga, Yamuna, Sarasvati. Los cuatro estudios incorporan dieciséis esquemas y amplían los seis temas comparativos de E01.
