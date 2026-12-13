@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 6225
+palabras: 6281
 fuentes:
   - "https://www.pewresearch.org/religion/2025/06/09/hindu-population-change/"
   - "https://pluralism.org/hinduism"
@@ -402,6 +402,11 @@ fuentes:
   - "https://doi.org/10.1093/jhs/hiac013"
   - "https://journals.sagepub.com/doi/10.1177/025764301002600101"
   - "https://academic.oup.com/reference/62357/reference-article-abstract/554507717"
+  - "https://sova.si.edu/record/hsfa.1976.02"
+  - "https://whc.unesco.org/en/list/246"
+  - "https://books.google.com/books?id=uGVgQgAACAAJ"
+  - "https://www.metmuseum.org/art/collection/search/72310"
+  - "https://collections.lacma.org/object/29827"
 ---
 
 # Mapa religioso actual: demografía y tendencias
@@ -974,6 +979,10 @@ Los recorridos de [[hinduismo/deidades-i/krishna|Braj]] enlazan templos, lugares
 
 Las seis moradas de [[hinduismo/deidades-i/kartikeya-murugan|Murugan]] enlazan colinas y costa en Tamil Nadu. [[hinduismo/deidades-i/hanuman|Hanuman Garhi y Sankat Mochan]] son santuarios de Ayodhya y Varanasi. En Calcuta se veneran formas de [[hinduismo/deidades-i/kali|Kālī]] en Kalighat y Dakshineswar. Tarapith y Kāmākhyā permiten seguir geografías vinculadas a la serie de las [[hinduismo/deidades-i/las-mahavidyas|Mahavidyas]]. [376, 377, 378, 379, 380, 381, 382, 383, 384]
 
+## Lugares documentados del fuego, el Sol y la memoria
+
+El [[hinduismo/deidades-ii/agni-soma-y-surya|Agnicayana]] de Kerala de 1975 se conserva en un registro audiovisual, y el templo solar de Konarak conserva el motivo del carro en la arquitectura. Los estudios de [[hinduismo/deidades-ii/yama-y-los-dioses-del-inframundo|la muerte en Varanasi]] permiten seguir un centro de peregrinación funeraria. Las piezas de [[hinduismo/deidades-ii/varuna-mitra-y-los-adityas|Varuṇa]] muestran cómo la procedencia de un objeto contribuye a situar sus atributos. [385, 386, 387, 388, 389]
+
 
 ## Fuentes
 
@@ -1388,3 +1397,8 @@ Las seis moradas de [[hinduismo/deidades-i/kartikeya-murugan|Murugan]] enlazan c
 382. Joel Bordeaux. [From Bauddha Deśa to Śākta Pīṭha: Re/Locating the Hindu Goddess Tārā](https://doi.org/10.1093/jhs/hiac013).
 383. Jae-Eun Shin. [Yoni, Yoginīs and Mahāvidyās: Feminine Divinities from Early Medieval Kāmarūpa to Medieval Koch Behar](https://journals.sagepub.com/doi/10.1177/025764301002600101).
 384. Oxford Bibliographies in Hinduism. [Kāmākhyā](https://academic.oup.com/reference/62357/reference-article-abstract/554507717).
+385. Smithsonian Institution. [The Agnicayana Ritual in India, archivo audiovisual de 1975](https://sova.si.edu/record/hsfa.1976.02).
+386. UNESCO. [Sun Temple, Konârak](https://whc.unesco.org/en/list/246).
+387. Jonathan P. Parry. [Death in Banaras](https://books.google.com/books?id=uGVgQgAACAAJ).
+388. The Metropolitan Museum of Art. [Varuna, Lord of Knowledge; Regent of the West](https://www.metmuseum.org/art/collection/search/72310).
+389. Los Angeles County Museum of Art. [Varuna, God of Waters](https://collections.lacma.org/object/29827).

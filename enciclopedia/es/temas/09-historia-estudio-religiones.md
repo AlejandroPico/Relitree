@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 6274
+palabras: 6321
 fuentes:
   - "https://fid4sa-repository.ub.uni-heidelberg.de/110/1/VedicCanon_1997.pdf"
   - "https://ich.unesco.org/en/RL/vedic-chanting-00062"
@@ -463,6 +463,12 @@ fuentes:
   - "https://www.ucpress.edu/book/9780520204997/tantric-visions-of-the-divine-feminine"
   - "https://academic.oup.com/edited-volume/44001/chapter-abstract/413992956"
   - "https://journals.sagepub.com/doi/10.1177/025764301002600101"
+  - "https://researchportal.helsinki.fi/files/127257536/Parpola_A_2005._Nasatyas_Chariot_Proto_Aryan_religion._JIS_16_17_1_63.pdf"
+  - "https://vergil.uni-tuebingen.de/keibi/Record/KEI00101722"
+  - "https://www.iranicaonline.org/articles/mithra-i/"
+  - "https://cswr.hds.harvard.edu/publications/psychedelic-intersections/soma-question-gerety"
+  - "https://www.iranicaonline.org/articles/haoma-i/"
+  - "https://www.iranicaonline.org/articles/jamsid-i/"
 ---
 
 # Historia del estudio de las religiones
@@ -1055,6 +1061,10 @@ La comparación de [[hinduismo/deidades-i/los-diez-avatares-de-vishnu|listas de 
 
 El culto de [[hinduismo/deidades-i/durga|Durgā]] se ha estudiado en relación con la realeza y las fiestas urbanas. Las canciones dirigidas a [[hinduismo/deidades-i/kali|Kālī]] documentan formas bengalíes de devoción a la Madre. Los estudios de [[hinduismo/deidades-i/las-mahavidyas|las Mahavidyas]] comparan textos, representaciones e instituciones. La tradición o institución precisada en cada testimonio permite identificar qué aspecto del culto documenta. [435, 436, 437, 438, 439, 440, 441]
 
+## Tratados cuneiformes, himnos y parentescos de nombres
+
+El tratado de Hatti y Mitanni contiene nombres comparados con [[hinduismo/deidades-ii/indra-y-los-dioses-vedicos|Indra y los Nāsatyas]] y con [[hinduismo/deidades-ii/varuna-mitra-y-los-adityas|Mitra y Varuṇa]]. La investigación compara también [[hinduismo/deidades-ii/agni-soma-y-surya|Soma y haoma]], y [[hinduismo/deidades-ii/yama-y-los-dioses-del-inframundo|Yama y Yima]]. Cada parecido se evalúa con la lengua, la procedencia y la función del testimonio que lo conserva. [442, 443, 444, 445, 446, 447]
+
 
 ## Fuentes
 
@@ -1529,3 +1539,9 @@ El culto de [[hinduismo/deidades-i/durga|Durgā]] se ha estudiado en relación c
 439. David Kinsley. [Tantric Visions of the Divine Feminine: The Ten Mahavidyas](https://www.ucpress.edu/book/9780520204997/tantric-visions-of-the-divine-feminine).
 440. Anna A. Golovkova. [Śrīvidyā and Goddess Traditions: A Critical Historiographic Essay](https://academic.oup.com/edited-volume/44001/chapter-abstract/413992956).
 441. Jae-Eun Shin. [Yoni, Yoginīs and Mahāvidyās: Feminine Divinities from Early Medieval Kāmarūpa to Medieval Koch Behar](https://journals.sagepub.com/doi/10.1177/025764301002600101).
+442. Asko Parpola. [The Nāsatyas, the Chariot and Proto-Aryan Religion](https://researchportal.helsinki.fi/files/127257536/Parpola_A_2005._Nasatyas_Chariot_Proto_Aryan_religion._JIS_16_17_1_63.pdf).
+443. Paul Thieme. [The ‘Aryan’ Gods of the Mitanni Treaties](https://vergil.uni-tuebingen.de/keibi/Record/KEI00101722).
+444. Encyclopaedia Iranica. [Mitra in Old Indian and Mithra in Old Iranian](https://www.iranicaonline.org/articles/mithra-i/).
+445. Finnian M. M. Gerety. [The Soma Question: Interrogating the History of Psychedelics with Sanskrit Mantras](https://cswr.hds.harvard.edu/publications/psychedelic-intersections/soma-question-gerety).
+446. Encyclopaedia Iranica. [Haoma, sección Botany](https://www.iranicaonline.org/articles/haoma-i/).
+447. Encyclopaedia Iranica. [Jamšid, sección Myth of Jamšid](https://www.iranicaonline.org/articles/jamsid-i/).

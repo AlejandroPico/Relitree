@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 6208
+palabras: 6246
 fuentes:
   - "https://academic.oup.com/book/50014/chapter-abstract/422709244"
   - "https://gretil.sub.uni-goettingen.de/gretil.htm"
@@ -370,6 +370,13 @@ fuentes:
   - "https://www.clevelandart.org/art/2003.110.b"
   - "https://www.ucpress.edu/book/9780520204997/tantric-visions-of-the-divine-feminine"
   - "https://www.metmuseum.org/art/collection/search/849515"
+  - "https://academic.oup.com/book/33632"
+  - "https://art.nelson-atkins.org/objects/22344/indra-on-his-elephant-airavata"
+  - "https://doi.org/10.1093/obo/9780195399318-0145"
+  - "https://whc.unesco.org/en/list/246"
+  - "https://gretil.sub.uni-goettingen.de/gretil_elib/Mac897__Macdonell_VedicMythology.pdf"
+  - "https://www.metmuseum.org/art/collection/search/72310"
+  - "https://searchcollection.asianart.org/objects/12477/the-hindu-deity-yama-seated-on-a-buffalo"
 ---
 
 # Simbología religiosa comparada
@@ -944,6 +951,10 @@ El gesto de sostener, alzar o medir identifica varias escenas de los [[hinduismo
 
 La lanza y el pavo real figuran entre los atributos de [[hinduismo/deidades-i/kartikeya-murugan|Murugan]]. En episodios de [[hinduismo/deidades-i/hanuman|Hanuman]], el anillo acredita el mensaje a Sītā y la montaña alzada identifica el traslado de los remedios. [[hinduismo/deidades-i/durga|Durgā]] sobre el búfalo y [[hinduismo/deidades-i/kali|Kālī]] sobre Śiva representan acciones distintas. El texto de [[hinduismo/deidades-i/las-mahavidyas|Las Mahavidyas]] relaciona atributos y formas en una serie de diez diosas. [327, 350, 351, 352, 353, 354, 355, 356]
 
+## Arma, fuego, lazo y montura en las deidades védicas
+
+El *vajra* identifica la victoria de [[hinduismo/deidades-ii/indra-y-los-dioses-vedicos|Indra]] sobre Vṛtra. [[hinduismo/deidades-ii/agni-soma-y-surya|Agni y Sūrya]] permiten comparar el fuego mediador y el carro solar. El lazo de [[hinduismo/deidades-ii/varuna-mitra-y-los-adityas|Varuṇa]] expresa capacidad de sujetar y liberar. El búfalo acompaña ciertas representaciones de [[hinduismo/deidades-ii/yama-y-los-dioses-del-inframundo|Yama]]. [357, 358, 359, 360, 361, 362, 363]
+
 
 ## Fuentes
 
@@ -1327,3 +1338,10 @@ La lanza y el pavo real figuran entre los atributos de [[hinduismo/deidades-i/ka
 354. Cleveland Museum of Art. [Kali Standing on Shiva, álbum de Kalighat](https://www.clevelandart.org/art/2003.110.b).
 355. David Kinsley. [Tantric Visions of the Divine Feminine: The Ten Mahavidyas](https://www.ucpress.edu/book/9780520204997/tantric-visions-of-the-divine-feminine).
 356. The Metropolitan Museum of Art. [Bhuvanesvari and Bagala, obra de Calcuta](https://www.metmuseum.org/art/collection/search/849515).
+357. Stephanie W. Jamison y Joel P. Brereton. [The Rigveda: The Earliest Religious Poetry of India](https://academic.oup.com/book/33632).
+358. The Nelson-Atkins Museum of Art. [Indra on His Elephant, Airavata](https://art.nelson-atkins.org/objects/22344/indra-on-his-elephant-airavata).
+359. Herman Tull. [Vedic Agni, Oxford Bibliographies in Hinduism](https://doi.org/10.1093/obo/9780195399318-0145).
+360. UNESCO. [Sun Temple, Konârak](https://whc.unesco.org/en/list/246).
+361. Arthur Anthony Macdonell. [Vedic Mythology](https://gretil.sub.uni-goettingen.de/gretil_elib/Mac897__Macdonell_VedicMythology.pdf).
+362. The Metropolitan Museum of Art. [Varuna, Lord of Knowledge; Regent of the West](https://www.metmuseum.org/art/collection/search/72310).
+363. Asian Art Museum. [The Hindu Deity Yama Seated on a Buffalo](https://searchcollection.asianart.org/objects/12477/the-hindu-deity-yama-seated-on-a-buffalo).

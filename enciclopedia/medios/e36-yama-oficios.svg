@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="270" viewBox="0 0 900 270" role="img" aria-labelledby="tit desc">
+<title id="tit">Funciones en el juicio de los muertos</title><desc id="desc">Papeles descritos en el repertorio puránico y funerario. [10, 15, 17]</desc>
+<rect width="900" height="270" fill="#f8f6ef"/><rect x="16" y="16" width="868" height="238" fill="none" stroke="#cbc5b6"/>
+<path d="M37 84H863" stroke="#655176" stroke-width="2"/><text x="39" y="62" fill="#22252c" font-family="Georgia, serif" font-size="29">Funciones en el juicio de los muertos</text>
+<path d="M40 105v118" stroke="#655176" stroke-width="3"/>
+<text x="52" y="122" fill="#655176" font-family="Arial, sans-serif" font-size="13" font-weight="bold">AUTORIDAD</text>
+<text x="52" y="151" fill="#22252c" font-family="Georgia, serif" font-size="18">Yama Dharmarāja</text>
+<text x="52" y="173" fill="#373a45" font-family="Arial, sans-serif" font-size="14">Administra decisiones sobre los</text>
+<text x="52" y="190" fill="#373a45" font-family="Arial, sans-serif" font-size="14">actos.</text>
+<path d="M320 105v118" stroke="#655176" stroke-width="3"/>
+<text x="332" y="122" fill="#655176" font-family="Arial, sans-serif" font-size="13" font-weight="bold">REGISTRO</text>
+<text x="332" y="151" fill="#22252c" font-family="Georgia, serif" font-size="18">Citragupta</text>
+<text x="332" y="173" fill="#373a45" font-family="Arial, sans-serif" font-size="14">Consigna las acciones del difunto.</text>
+<path d="M600 105v118" stroke="#655176" stroke-width="3"/>
+<text x="612" y="122" fill="#655176" font-family="Arial, sans-serif" font-size="13" font-weight="bold">MENSAJE</text>
+<text x="612" y="151" fill="#22252c" font-family="Georgia, serif" font-size="18">Yamadūtas</text>
+<text x="612" y="173" fill="#373a45" font-family="Arial, sans-serif" font-size="14">Actúan por encargo de Yama.</text>
+</svg>

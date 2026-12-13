@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="270" viewBox="0 0 900 270" role="img" aria-labelledby="tit desc">
+<title id="tit">El lazo, el curso y la palabra</title><desc id="desc">Motivos reunidos en Rigveda 5 y 7 y Atharvaveda 4.16. [1, 6, 14]</desc>
+<rect width="900" height="270" fill="#f8f6ef"/><rect x="16" y="16" width="868" height="238" fill="none" stroke="#cbc5b6"/>
+<path d="M37 84H863" stroke="#466564" stroke-width="2"/><text x="39" y="62" fill="#22252c" font-family="Georgia, serif" font-size="29">El lazo, el curso y la palabra</text>
+<path d="M40 105v118" stroke="#466564" stroke-width="3"/>
+<text x="52" y="122" fill="#466564" font-family="Arial, sans-serif" font-size="13" font-weight="bold">VIGILAR</text>
+<text x="52" y="151" fill="#22252c" font-family="Georgia, serif" font-size="18">Lo que se hace</text>
+<text x="52" y="173" fill="#373a45" font-family="Arial, sans-serif" font-size="14">Varuṇa conoce la acción oculta.</text>
+<path d="M320 105v118" stroke="#466564" stroke-width="3"/>
+<text x="332" y="122" fill="#466564" font-family="Arial, sans-serif" font-size="13" font-weight="bold">SOSTENER</text>
+<text x="332" y="151" fill="#22252c" font-family="Georgia, serif" font-size="18">Curso del mundo</text>
+<text x="332" y="173" fill="#373a45" font-family="Arial, sans-serif" font-size="14">La vigilancia abarca aguas y</text>
+<text x="332" y="190" fill="#373a45" font-family="Arial, sans-serif" font-size="14">cielo.</text>
+<path d="M600 105v118" stroke="#466564" stroke-width="3"/>
+<text x="612" y="122" fill="#466564" font-family="Arial, sans-serif" font-size="13" font-weight="bold">LIBERAR</text>
+<text x="612" y="151" fill="#22252c" font-family="Georgia, serif" font-size="18">Desatar el vínculo</text>
+<text x="612" y="173" fill="#373a45" font-family="Arial, sans-serif" font-size="14">El suplicante pide protección.</text>
+</svg>

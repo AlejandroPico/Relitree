@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 6085
+palabras: 6139
 fuentes:
   - "https://books.google.com/books?vid=ISBN0521438780"
   - "https://academic.oup.com/book/36659"
@@ -349,6 +349,12 @@ fuentes:
   - "https://www.roots.gov.sg/collection-landing/listing/1186047"
   - "https://www.tourism.gov.my/media/view/thaipusam-a-divine-hindu-celebration"
   - "https://academic.oup.com/columbia-scholarship-online/book/22452"
+  - "https://doi.org/10.1093/obo/9780195399318-0146"
+  - "https://doi.org/10.1093/obo/9780195399318-0145"
+  - "https://ich.unesco.org/en/RL/tradition-of-vedic-chanting-00062"
+  - "https://academic.oup.com/book/50014"
+  - "https://books.google.com/books?id=uGVgQgAACAAJ"
+  - "https://en.wikisource.org/wiki/Atharva-Veda_Samhita/Book_XVIII"
 ---
 
 # Calendarios y festividades del mundo
@@ -931,6 +937,10 @@ Janmāṣṭamī conmemora el nacimiento de [[hinduismo/deidades-i/krishna|Krish
 
 Thaipusam reúne peregrinación y voto en comunidades de [[hinduismo/deidades-i/kartikeya-murugan|Murugan]]. La [[hinduismo/deidades-i/durga|Durgā Pūjā de Calcuta]] ocupa el ciclo otoñal de Navarātri. En Bengala, [[hinduismo/deidades-i/kali|Kālī Pūjā]] tiene lugar en la luna nueva cercana a Dīpāvalī. Los programas locales permiten fechar cada celebración y reconocer quién sostiene sus prácticas. [317, 335, 336, 337]
 
+## Momentos del día, meses y conmemoración funeraria
+
+En el culto védico las horas de recitación y ofrenda ayudan a seguir a [[hinduismo/deidades-ii/agni-soma-y-surya|Agni, Soma y las figuras solares]]. La *Bṛhadāraṇyaka Upaniṣad* interpreta los doce [[hinduismo/deidades-ii/varuna-mitra-y-los-adityas|Ādityas]] mediante los meses del año. Las [[hinduismo/deidades-ii/yama-y-los-dioses-del-inframundo|prácticas vinculadas a los antepasados]] organizan obligaciones en torno al tiempo que ha pasado desde la muerte y a ocasiones periódicas. [338, 339, 340, 341, 342, 343]
+
 
 ## Fuentes
 
@@ -1294,3 +1304,9 @@ Thaipusam reúne peregrinación y voto en comunidades de [[hinduismo/deidades-i/
 335. National Heritage Board de Singapur. [The Sri Thandayuthapani Temple at Tank Road](https://www.roots.gov.sg/collection-landing/listing/1186047).
 336. Tourism Malaysia. [Thaipusam: A Divine Hindu Celebration](https://www.tourism.gov.my/media/view/thaipusam-a-divine-hindu-celebration).
 337. Rachel Fell McDermott. [Revelry, Rivalry, and Longing for the Goddesses of Bengal](https://academic.oup.com/columbia-scholarship-online/book/22452).
+338. Michael Witzel. [The Vedas, Oxford Bibliographies in Hinduism](https://doi.org/10.1093/obo/9780195399318-0146).
+339. Herman Tull. [Vedic Agni, Oxford Bibliographies in Hinduism](https://doi.org/10.1093/obo/9780195399318-0145).
+340. UNESCO. [Tradition of Vedic Chanting](https://ich.unesco.org/en/RL/tradition-of-vedic-chanting-00062).
+341. Patrick Olivelle. [The Early Upanisads: Annotated Text and Translation](https://academic.oup.com/book/50014).
+342. Jonathan P. Parry. [Death in Banaras](https://books.google.com/books?id=uGVgQgAACAAJ).
+343. William Dwight Whitney, trad., y Charles Rockwell Lanman, ed. [Atharva-Veda Saṃhitā, libro XVIII](https://en.wikisource.org/wiki/Atharva-Veda_Samhita/Book_XVIII).

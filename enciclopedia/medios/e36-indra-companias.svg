@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="270" viewBox="0 0 900 270" role="img" aria-labelledby="tit desc">
+<title id="tit">Indra en compañía de otros dioses</title><desc id="desc">Relaciones documentadas por el Rigveda y el estudio de Oberlies. [1, 2, 4]</desc>
+<rect width="900" height="270" fill="#f8f6ef"/><rect x="16" y="16" width="868" height="238" fill="none" stroke="#cbc5b6"/>
+<path d="M37 84H863" stroke="#485f80" stroke-width="2"/><text x="39" y="62" fill="#22252c" font-family="Georgia, serif" font-size="29">Indra en compañía de otros dioses</text>
+<path d="M40 105v118" stroke="#485f80" stroke-width="3"/>
+<text x="52" y="122" fill="#485f80" font-family="Arial, sans-serif" font-size="13" font-weight="bold">OFRENDA</text>
+<text x="52" y="151" fill="#22252c" font-family="Georgia, serif" font-size="18">Soma</text>
+<text x="52" y="173" fill="#373a45" font-family="Arial, sans-serif" font-size="14">El líquido recibe cantos y se</text>
+<text x="52" y="190" fill="#373a45" font-family="Arial, sans-serif" font-size="14">ofrece.</text>
+<path d="M320 105v118" stroke="#485f80" stroke-width="3"/>
+<text x="332" y="122" fill="#485f80" font-family="Arial, sans-serif" font-size="13" font-weight="bold">PAREJA</text>
+<text x="332" y="151" fill="#22252c" font-family="Georgia, serif" font-size="18">Agni</text>
+<text x="332" y="173" fill="#373a45" font-family="Arial, sans-serif" font-size="14">Los dos dioses son invitados</text>
+<text x="332" y="190" fill="#373a45" font-family="Arial, sans-serif" font-size="14">juntos.</text>
+<path d="M600 105v118" stroke="#485f80" stroke-width="3"/>
+<text x="612" y="122" fill="#485f80" font-family="Arial, sans-serif" font-size="13" font-weight="bold">TROPA</text>
+<text x="612" y="151" fill="#22252c" font-family="Georgia, serif" font-size="18">Los Maruts</text>
+<text x="612" y="173" fill="#373a45" font-family="Arial, sans-serif" font-size="14">Cooperación y disputa en el canto.</text>
+</svg>

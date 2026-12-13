@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="270" viewBox="0 0 900 270" role="img" aria-labelledby="tit desc">
+<title id="tit">Tres maneras de contar a los Ādityas</title><desc id="desc">Comparación de dos himnos rigvédicos y un diálogo upanishádico. [1, 2, 6, 10]</desc>
+<rect width="900" height="270" fill="#f8f6ef"/><rect x="16" y="16" width="868" height="238" fill="none" stroke="#cbc5b6"/>
+<path d="M37 84H863" stroke="#466564" stroke-width="2"/><text x="39" y="62" fill="#22252c" font-family="Georgia, serif" font-size="29">Tres maneras de contar a los Ādityas</text>
+<path d="M40 105v118" stroke="#466564" stroke-width="3"/>
+<text x="52" y="122" fill="#466564" font-family="Arial, sans-serif" font-size="13" font-weight="bold">RV 2.27</text>
+<text x="52" y="151" fill="#22252c" font-family="Georgia, serif" font-size="18">Seis nombres</text>
+<text x="52" y="173" fill="#373a45" font-family="Arial, sans-serif" font-size="14">El poema invoca al grupo.</text>
+<path d="M320 105v118" stroke="#466564" stroke-width="3"/>
+<text x="332" y="122" fill="#466564" font-family="Arial, sans-serif" font-size="13" font-weight="bold">RV 10.72</text>
+<text x="332" y="151" fill="#22252c" font-family="Georgia, serif" font-size="18">Ocho hijos</text>
+<text x="332" y="173" fill="#373a45" font-family="Arial, sans-serif" font-size="14">Mārtāṇḍa tiene un papel</text>
+<text x="332" y="190" fill="#373a45" font-family="Arial, sans-serif" font-size="14">particular.</text>
+<path d="M600 105v118" stroke="#466564" stroke-width="3"/>
+<text x="612" y="122" fill="#466564" font-family="Arial, sans-serif" font-size="13" font-weight="bold">BṚHADĀRAṆYAKA 3.9</text>
+<text x="612" y="151" fill="#22252c" font-family="Georgia, serif" font-size="18">Doce Ādityas</text>
+<text x="612" y="173" fill="#373a45" font-family="Arial, sans-serif" font-size="14">La explicación los vincula a los</text>
+<text x="612" y="190" fill="#373a45" font-family="Arial, sans-serif" font-size="14">meses.</text>
+</svg>

@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="270" viewBox="0 0 900 270" role="img" aria-labelledby="tit desc">
+<title id="tit">Indra y las aguas de Vṛtra</title><desc id="desc">Secuencia narrativa de Rigveda 1.32. [1, 2]</desc>
+<rect width="900" height="270" fill="#f8f6ef"/><rect x="16" y="16" width="868" height="238" fill="none" stroke="#cbc5b6"/>
+<path d="M37 84H863" stroke="#485f80" stroke-width="2"/><text x="39" y="62" fill="#22252c" font-family="Georgia, serif" font-size="29">Indra y las aguas de Vṛtra</text>
+<path d="M40 105v118" stroke="#485f80" stroke-width="3"/>
+<text x="52" y="122" fill="#485f80" font-family="Arial, sans-serif" font-size="13" font-weight="bold">ANTES</text>
+<text x="52" y="151" fill="#22252c" font-family="Georgia, serif" font-size="18">Aguas retenidas</text>
+<text x="52" y="173" fill="#373a45" font-family="Arial, sans-serif" font-size="14">Vṛtra yace en la montaña.</text>
+<path d="M320 105v118" stroke="#485f80" stroke-width="3"/>
+<text x="332" y="122" fill="#485f80" font-family="Arial, sans-serif" font-size="13" font-weight="bold">ACCIÓN</text>
+<text x="332" y="151" fill="#22252c" font-family="Georgia, serif" font-size="18">El vajra de Indra</text>
+<text x="332" y="173" fill="#373a45" font-family="Arial, sans-serif" font-size="14">La fuerza del dios vence al</text>
+<text x="332" y="190" fill="#373a45" font-family="Arial, sans-serif" font-size="14">adversario.</text>
+<path d="M600 105v118" stroke="#485f80" stroke-width="3"/>
+<text x="612" y="122" fill="#485f80" font-family="Arial, sans-serif" font-size="13" font-weight="bold">CONSECUENCIA</text>
+<text x="612" y="151" fill="#22252c" font-family="Georgia, serif" font-size="18">Aguas liberadas</text>
+<text x="612" y="173" fill="#373a45" font-family="Arial, sans-serif" font-size="14">Las corrientes vuelven a</text>
+<text x="612" y="190" fill="#373a45" font-family="Arial, sans-serif" font-size="14">desplazarse.</text>
+</svg>

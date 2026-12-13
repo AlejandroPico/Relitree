@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 6708
+palabras: 6759
 fuentes:
   - "https://obnb.uk/p16707532-the-rigveda-the-earliest-religious-poetry-of-india"
   - "https://fid4sa-repository.ub.uni-heidelberg.de/110/1/VedicCanon_1997.pdf"
@@ -412,6 +412,10 @@ fuentes:
   - "https://www.projectmadurai.org/pm_etexts/utf8/pmuni0067.html"
   - "https://academic.oup.com/book/36076/chapter-abstract/313187216"
   - "https://wellcomecollection.org/works/bg6s96v2"
+  - "https://cceh.uni-koeln.de/en/portfolio/vedaweb/"
+  - "https://iucat.iu.edu/iub/1661355"
+  - "https://academic.oup.com/book/33632/chapter-abstract/288153869"
+  - "https://academic.oup.com/book/50014/chapter-abstract/422709273"
 ---
 
 # Textos sagrados del mundo comparados
@@ -1024,6 +1028,10 @@ El [[hinduismo/deidades-i/los-diez-avatares-de-vishnu|daśāvatāra]] se ordena 
 
 En el [[hinduismo/deidades-i/kartikeya-murugan|culto de Murugan]], el *Paripāṭal* y el *Tirumurukāṟṟuppaṭai* sitúan a la deidad en la poesía tamil. [[hinduismo/deidades-i/hanuman|Hanuman]] aparece en episodios del *Ramayana* y en el himno *Hanumān Cālīsā*. El *Devīmāhātmya* reúne escenas de [[hinduismo/deidades-i/durga|Durgā]] y [[hinduismo/deidades-i/kali|Kālī]] y circula como texto de recitación. [371, 393, 394, 395, 396]
 
+## Himno védico, explicación ritual y diálogo
+
+Los himnos a [[hinduismo/deidades-ii/indra-y-los-dioses-vedicos|Indra]] recuerdan una hazaña para pedir ayuda. El libro noveno da protagonismo a [[hinduismo/deidades-ii/agni-soma-y-surya|Soma]] en su purificación. Los himnos a [[hinduismo/deidades-ii/varuna-mitra-y-los-adityas|Mitra y Varuṇa]] cambian de destinatario y de escala. El [[hinduismo/deidades-ii/yama-y-los-dioses-del-inframundo|camino de Yama]] aparece en los textos funerarios, y en la *Katha Upanishad* la Muerte responde a Naciketas. [381, 397, 398, 399, 400]
+
 
 ## Fuentes
 
@@ -1448,3 +1456,7 @@ En el [[hinduismo/deidades-i/kartikeya-murugan|culto de Murugan]], el *Paripā�
 394. Project Madurai. [Tirumurukāṟṟuppaṭai, edición electrónica tamil](https://www.projectmadurai.org/pm_etexts/utf8/pmuni0067.html).
 395. Philip Lutgendorf. [Hanuman Chalisa, apéndice de Hanuman’s Tale](https://academic.oup.com/book/36076/chapter-abstract/313187216).
 396. Thomas B. Coburn. [Encountering the Goddess: A Translation of the Devī-māhātmya and a Study of Its Interpretation](https://wellcomecollection.org/works/bg6s96v2).
+397. Universität zu Köln y Universität Würzburg. [VedaWeb, corpus lingüístico del Rigveda](https://cceh.uni-koeln.de/en/portfolio/vedaweb/).
+398. Joel P. Brereton. [The Ṛgvedic Ādityas](https://iucat.iu.edu/iub/1661355).
+399. Stephanie W. Jamison y Joel P. Brereton. [Eschatology, introducción a The Rigveda](https://academic.oup.com/book/33632/chapter-abstract/288153869).
+400. Patrick Olivelle. [Katha Upanisad, edición comentada](https://academic.oup.com/book/50014/chapter-abstract/422709273).

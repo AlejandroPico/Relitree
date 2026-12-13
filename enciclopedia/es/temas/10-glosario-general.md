@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 6416
+palabras: 6469
 fuentes:
   - "https://fid4sa-repository.ub.uni-heidelberg.de/110/1/VedicCanon_1997.pdf"
   - "https://vedicheritage.gov.in/introduction/"
@@ -425,6 +425,10 @@ fuentes:
   - "https://www.metmuseum.org/art/collection/search/74502"
   - "https://academic.oup.com/book/12856"
   - "https://www.ucpress.edu/book/9780520204997/tantric-visions-of-the-divine-feminine"
+  - "https://academic.oup.com/book/33632"
+  - "https://doi.org/10.1093/obo/9780195399318-0145"
+  - "https://iucat.iu.edu/iub/1661355"
+  - "https://academic.oup.com/book/33632/chapter-abstract/288153869"
 ---
 
 # Glosario general
@@ -1141,6 +1145,10 @@ En [[hinduismo/deidades-i/brahma-y-sarasvati|Brahma y Sarasvati]] se distingue e
 
 **Vél** designa la lanza de [[hinduismo/deidades-i/kartikeya-murugan|Murugan]]. **Cālīsā** remite a las cuarenta estrofas del himno a [[hinduismo/deidades-i/hanuman|Hanuman]]. **Mahiṣāsuramardinī** identifica a [[hinduismo/deidades-i/durga|Durgā]] en la lucha con Mahiṣa. **Śyāmāsaṅgīt** es un repertorio bengalí de canciones a [[hinduismo/deidades-i/kali|Kālī]] como Śyāmā. **Mahāvidyā** significa «gran conocimiento» y da nombre a una [[hinduismo/deidades-i/las-mahavidyas|serie de diez diosas]]. [397, 398, 399, 400, 401, 402, 403]
 
+## Cinco términos para leer los estudios védicos
+
+**Vajra** es el arma que empuña [[hinduismo/deidades-ii/indra-y-los-dioses-vedicos|Indra]] en la lucha con Vṛtra. **Hotṛ** es el sacerdote invocador y un título de [[hinduismo/deidades-ii/agni-soma-y-surya|Agni]] en el primer himno. **Pavamāna** señala a Soma al purificarse. **Ṛta** expresa orden o curso verdadero en pasajes sobre [[hinduismo/deidades-ii/varuna-mitra-y-los-adityas|Mitra, Varuṇa y los Ādityas]]. **Pitṛ** designa a los padres o [[hinduismo/deidades-ii/yama-y-los-dioses-del-inframundo|antepasados]]. [404, 405, 406, 407]
+
 
 ## Fuentes
 
@@ -1579,3 +1587,7 @@ En [[hinduismo/deidades-i/brahma-y-sarasvati|Brahma y Sarasvati]] se distingue e
 401. The Metropolitan Museum of Art. [Goddess Durga Slaying the Buffalo Demon Mahisha](https://www.metmuseum.org/art/collection/search/74502).
 402. Rachel Fell McDermott. [Mother of My Heart, Daughter of My Dreams: Kali and Uma in the Devotional Poetry of Bengal](https://academic.oup.com/book/12856).
 403. David Kinsley. [Tantric Visions of the Divine Feminine: The Ten Mahavidyas](https://www.ucpress.edu/book/9780520204997/tantric-visions-of-the-divine-feminine).
+404. Stephanie W. Jamison y Joel P. Brereton. [The Rigveda: The Earliest Religious Poetry of India](https://academic.oup.com/book/33632).
+405. Herman Tull. [Vedic Agni, Oxford Bibliographies in Hinduism](https://doi.org/10.1093/obo/9780195399318-0145).
+406. Joel P. Brereton. [The Ṛgvedic Ādityas](https://iucat.iu.edu/iub/1661355).
+407. Stephanie W. Jamison y Joel P. Brereton. [Eschatology, introducción a The Rigveda](https://academic.oup.com/book/33632/chapter-abstract/288153869).

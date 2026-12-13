@@ -1,7 +1,7 @@
 ---
 estado: completo
 fase: E34
-palabras: 10381
+palabras: 10451
 titulo_indice: Hinduismo
 ficha_resumen: {"Atlas": "Hinduismo clásico y continuidad por épocas", "Marco histórico": "Subcontinente indio y redes regionales y transnacionales", "Textos": "Vedas, Upanishads, epopeyas, Puranas y tradiciones de culto", "Formas de práctica": "Ritual doméstico y de templo, peregrinación, yoga y devoción", "Afiliación mundial": "Cerca de 1.200 millones en 2020, según Pew Research Center"}
 fuentes:
@@ -77,6 +77,14 @@ fuentes:
   - "https://academic.oup.com/book/12856"
   - "https://www.clevelandart.org/art/2003.110.b"
   - "https://www.ucpress.edu/book/9780520204997/tantric-visions-of-the-divine-feminine"
+  - "https://academic.oup.com/book/33632"
+  - "https://academic.oup.com/book/55908"
+  - "https://doi.org/10.1093/obo/9780195399318-0145"
+  - "https://whc.unesco.org/en/list/246"
+  - "https://iucat.iu.edu/iub/1661355"
+  - "https://academic.oup.com/book/33632/chapter-abstract/288153869"
+  - "https://academic.oup.com/book/50014/chapter-abstract/422709273"
+  - "https://www.wisdomlib.org/hinduism/book/the-bhagavata-purana"
 ---
 
 # El hinduismo por épocas
@@ -397,6 +405,10 @@ Se pueden seguir en el atlas las entradas [[vedica|Religión védica]], [[brahma
 
 [[hinduismo/deidades-i/kartikeya-murugan|Kartikeya (Murugan)]] recorre la poesía tamil, las seis moradas y Thaipusam. [[hinduismo/deidades-i/hanuman|Hanuman]] sigue su misión en el Ramayana, el culto y la recitación. [[hinduismo/deidades-i/durga|Durga]] estudia el Devīmāhātmya, Navarātri y Durgā Pūjā. [[hinduismo/deidades-i/kali|Kali]] reúne iconografía, poesía bengalí y lugares de culto. [[hinduismo/deidades-i/las-mahavidyas|Las Mahavidyas]] dedica un apartado a cada una de las diez diosas tántricas. [33, 41, 66, 67, 68, 69, 70, 71, 72]
 
+## Deidades hindúes (II)
+
+[[hinduismo/deidades-ii/indra-y-los-dioses-vedicos|Indra y los dioses védicos]] compara los himnos de victoria, las alianzas y la recepción posterior. [[hinduismo/deidades-ii/agni-soma-y-surya|Agni, Soma y Surya]] sigue el fuego ritual, la ofrenda y los motivos solares. [[hinduismo/deidades-ii/varuna-mitra-y-los-adityas|Varuna, Mitra y los Adityas]] estudia la vigilancia, los pactos y las variantes de sus listas. [[hinduismo/deidades-ii/yama-y-los-dioses-del-inframundo|Yama y los dioses del inframundo]] reúne el camino de los antepasados, las enseñanzas de la Muerte y las moradas descritas en fuentes puránicas. [6, 73, 74, 75, 76, 77, 78, 79, 80]
+
 
 ## Fuentes
 
@@ -472,3 +484,11 @@ Se pueden seguir en el atlas las entradas [[vedica|Religión védica]], [[brahma
 70. Rachel Fell McDermott. [Mother of My Heart, Daughter of My Dreams: Kali and Uma in the Devotional Poetry of Bengal](https://academic.oup.com/book/12856).
 71. Cleveland Museum of Art. [Kali Standing on Shiva, álbum de Kalighat](https://www.clevelandart.org/art/2003.110.b).
 72. David Kinsley. [Tantric Visions of the Divine Feminine: The Ten Mahavidyas](https://www.ucpress.edu/book/9780520204997/tantric-visions-of-the-divine-feminine).
+73. Stephanie W. Jamison y Joel P. Brereton. [The Rigveda: The Earliest Religious Poetry of India](https://academic.oup.com/book/33632).
+74. Thomas Oberlies. [The Religion of the Ṛgveda](https://academic.oup.com/book/55908).
+75. Herman Tull. [Vedic Agni, Oxford Bibliographies in Hinduism](https://doi.org/10.1093/obo/9780195399318-0145).
+76. UNESCO. [Sun Temple, Konârak](https://whc.unesco.org/en/list/246).
+77. Joel P. Brereton. [The Ṛgvedic Ādityas](https://iucat.iu.edu/iub/1661355).
+78. Stephanie W. Jamison y Joel P. Brereton. [Eschatology, introducción a The Rigveda](https://academic.oup.com/book/33632/chapter-abstract/288153869).
+79. Patrick Olivelle. [Katha Upanisad, edición comentada](https://academic.oup.com/book/50014/chapter-abstract/422709273).
+80. G. V. Tagare, trad. [The Bhāgavata Purāṇa, libros V y VI](https://www.wisdomlib.org/hinduism/book/the-bhagavata-purana).

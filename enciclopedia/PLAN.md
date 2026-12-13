@@ -657,8 +657,8 @@ Las primeras entregas cubren los movimientos judíos modernos. Los Saduceos se s
 **Entrega 34.3.** Las seis escuelas filosóficas, Templos y arquitectura sagrada, Festividades hindúes y Simbología hindú. Relitree 1.8.58. Cierra E34 con sus doce artículos completos. Actualizados los seis temas de E01.
 
 - [x] [Hinduismo (artículo principal, por épocas)](es/religiones/hinduismo.md). 10.098 palabras de cuerpo y 11 figuras documentadas.
-- [x] [Los Vedas](es/religiones/hinduismo/fundamentos/los-vedas.md). 5.171 palabras de cuerpo y 3 figuras documentadas.
-- [x] [Las Upanishads](es/religiones/hinduismo/fundamentos/las-upanishads.md). 5.184 palabras de cuerpo y 3 figuras documentadas.
+- [x] [Los Vedas](es/religiones/hinduismo/fundamentos/los-vedas.md). 5.227 palabras de cuerpo y 3 figuras documentadas.
+- [x] [Las Upanishads](es/religiones/hinduismo/fundamentos/las-upanishads.md). 5.241 palabras de cuerpo y 3 figuras documentadas.
 - [x] [El Mahabharata y la Bhagavad Gita](es/religiones/hinduismo/fundamentos/mahabharata-y-bhagavad-gita.md). 5.247 palabras de cuerpo y 3 figuras documentadas.
 - [x] [El Ramayana](es/religiones/hinduismo/fundamentos/el-ramayana.md). 5.088 palabras de cuerpo y 3 figuras documentadas.
 - [x] [Los Puranas](es/religiones/hinduismo/fundamentos/los-puranas.md). 5.121 palabras de cuerpo y 3 figuras documentadas.
@@ -692,10 +692,12 @@ Las primeras entregas cubren los movimientos judíos modernos. Los Saduceos se s
 
 ## Fase E36 · Hinduismo y sijismo · Las deidades (II)
 
-- Indra y los dioses védicos
-- Agni, Soma y Surya
-- Varuna, Mitra y los Adityas
-- Yama y los dioses del inframundo
+**Entrega 36.1.** Indra y los dioses védicos, Agni, Soma y Surya, Varuna, Mitra y los Adityas, y Yama y los dioses del inframundo. Relitree 1.8.62. Cuatro de doce estudios. Actualizados los seis temas de E01.
+
+- [x] [Indra y los dioses védicos](es/religiones/hinduismo/deidades-ii/indra-y-los-dioses-vedicos.md). 5.013 palabras de cuerpo y 4 figuras documentadas.
+- [x] [Agni, Soma y Surya](es/religiones/hinduismo/deidades-ii/agni-soma-y-surya.md). 5.016 palabras de cuerpo y 4 figuras documentadas.
+- [x] [Varuna, Mitra y los Adityas](es/religiones/hinduismo/deidades-ii/varuna-mitra-y-los-adityas.md). 5.007 palabras de cuerpo y 4 figuras documentadas.
+- [x] [Yama y los dioses del inframundo](es/religiones/hinduismo/deidades-ii/yama-y-los-dioses-del-inframundo.md). 5.076 palabras de cuerpo y 4 figuras documentadas.
 - Los Navagraha (nueve astros)
 - Los Dikpala (guardianes de las direcciones)
 - Las Matrikas y diosas madres

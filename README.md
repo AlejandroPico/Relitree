@@ -1,5 +1,9 @@
 # Relitree
 
+**Versión 1.8.62**
+
+La entrega 36.1 abre Deidades hindúes (II) con Indra y los dioses védicos, Agni, Soma y Surya, Varuna, Mitra y los Adityas, y Yama y los dioses del inframundo. Los cuatro estudios incorporan dieciséis esquemas y se enlazan desde El hinduismo por épocas. Se amplían los seis temas comparativos de E01.
+
 **Versión 1.8.61**
 
 La entrega 35.3 cierra Deidades hindúes (I) con doce estudios y publica Kartikeya (Murugan), Hanuman, Durga, Kali y Las Mahavidyas. Los cinco artículos incorporan veinte figuras documentadas en total y amplían los seis temas comparativos de E01.

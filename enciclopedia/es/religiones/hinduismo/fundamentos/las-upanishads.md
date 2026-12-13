@@ -1,7 +1,7 @@
 ---
 estado: completo
 fase: E34
-palabras: 5184
+palabras: 5241
 orden: 2
 ficha_resumen: {"Corpus": "Textos de diversas épocas vinculados a escuelas védicas", "Formas": "Diálogo, instrucción, analogía y verso", "Temas": "Sacrificio, aliento, sí mismo, conocimiento y liberación", "Recepción": "Diversas escuelas del Vedānta y tradiciones de traducción"}
 fuentes:
@@ -180,6 +180,11 @@ Una lectura comparada se puede cerrar separando el momento de la pregunta y la h
 | Muṇḍaka 3.1 | Cómo se reelabora la imagen védica de dos aves en el árbol. [1, 8] |
 
 La investigación de un pasaje se puede organizar por obra, sección, clase de diálogo y pregunta. A continuación conviene comparar su traducción con otra edición y señalar qué parte del significado depende del comentario. [[hinduismo/fundamentos/los-vedas|Los Vedas]] presenta el contexto de una tradición de memoria y estudio. [[hinduismo/fundamentos/mahabharata-y-bhagavad-gita|La Bhagavad Gita]] expone otra articulación de acción, conocimiento y devoción dentro de una escena épica. En el [[tema:glosario-general|glosario general]] se puede consultar el alcance de *ātman*, *brahman*, *dharma* y otras voces que adquieren sentidos nuevos según la tradición. [1, 10, 11, 12, 13]
+
+## Indra, Yama y los diálogos de enseñanza
+
+El diálogo de [[hinduismo/deidades-ii/indra-y-los-dioses-vedicos|Indra con Prajāpati]] en *Chāndogya* 8 vuelve sobre la pregunta por el ātman. La enseñanza de [[hinduismo/deidades-ii/yama-y-los-dioses-del-inframundo|Yama a Naciketas]] en la *Katha Upanishad* parte de la pregunta por la muerte e incluye la analogía del carro. La enumeración de los [[hinduismo/deidades-ii/varuna-mitra-y-los-adityas|doce Ādityas]] en *Bṛhadāraṇyaka* 3.9 pone ese grupo en relación con los meses. [1, 4]
+
 
 ## Fuentes
 

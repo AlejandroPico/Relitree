@@ -1,7 +1,7 @@
 ---
 estado: completo
 fase: E34
-palabras: 5171
+palabras: 5227
 orden: 1
 ficha_resumen: {"Colecciones": "Rigveda, Sāmaveda, Yajurveda y Atharvaveda", "Lengua": "Sánscrito védico", "Transmisión": "Recitación por escuelas, manuscritos y ediciones", "Estratos": "Saṃhitās y tradiciones explicativas, rituales y especulativas"}
 fuentes:
@@ -21,6 +21,11 @@ fuentes:
   - "https://www.unesco.org/en/memory-world/rigveda"
   - "https://www.ucpress.edu/books/bringing-the-gods-to-mind"
   - "https://academic.oup.com/book/33632/chapter-abstract/288152755"
+  - "https://academic.oup.com/book/33632"
+  - "https://cceh.uni-koeln.de/en/portfolio/vedaweb/"
+  - "https://iucat.iu.edu/iub/1661355"
+  - "https://academic.oup.com/book/33632/chapter-abstract/288153869"
+  - "https://en.wikisource.org/wiki/Atharva-Veda_Samhita/Book_XVIII"
 ---
 
 # Los Vedas
@@ -174,6 +179,11 @@ Para un himno del Rigveda se puede comenzar por identificar libro y número, lee
 
 La ficha sobre [[hinduismo|el hinduismo por épocas]] sitúa los Vedas en una historia de cultos, instituciones y textos posteriores. Las [[hinduismo/fundamentos/las-upanishads|Upanishads]] permiten seguir el paso de la recitación a discusiones acerca del conocimiento y el sí mismo en sus propios contextos. En el [[tema:textos-sagrados|tema comparativo de textos sagrados]] se explica la relación entre recitado, edición y comentario. El [[tema:glosario-general|glosario general]] recoge términos como *śruti* y *smṛti* y ayuda a distinguir una categoría de autoridad de los materiales que se ordenan con ella. [2, 6, 10, 11, 13]
 
+## Deidades y escenas en los himnos
+
+Las invocaciones a [[hinduismo/deidades-ii/indra-y-los-dioses-vedicos|Indra]] pueden compararse con las de [[hinduismo/deidades-ii/agni-soma-y-surya|Agni, Soma y Sūrya]] y con los himnos a [[hinduismo/deidades-ii/varuna-mitra-y-los-adityas|Mitra, Varuṇa y los Ādityas]]. Las referencias numeradas permiten volver al libro, al himno y a la estrofa. Los poemas funerarios de [[hinduismo/deidades-ii/yama-y-los-dioses-del-inframundo|Yama]] aportan un ejemplo de material que vuelve a aparecer en el libro XVIII del *Atharvaveda*. [17, 18, 19, 20, 21]
+
+
 ## Fuentes
 
 1. Stephanie W. Jamison y Joel P. Brereton. [The Rigveda: The Earliest Religious Poetry of India](https://obnb.uk/p16707532-the-rigveda-the-earliest-religious-poetry-of-india).
@@ -192,3 +202,8 @@ La ficha sobre [[hinduismo|el hinduismo por épocas]] sitúa los Vedas en una hi
 14. UNESCO. [Manuscritos del Rigveda, Memoria del Mundo](https://www.unesco.org/en/memory-world/rigveda).
 15. Laurie L. Patton. [Bringing the Gods to Mind: Mantra and Ritual in Early Indian Sacrifice](https://www.ucpress.edu/books/bringing-the-gods-to-mind).
 16. Stephanie W. Jamison y Joel P. Brereton. [Introducción filológica a The Rigveda: A Guide](https://academic.oup.com/book/33632/chapter-abstract/288152755).
+17. Stephanie W. Jamison y Joel P. Brereton. [The Rigveda: The Earliest Religious Poetry of India](https://academic.oup.com/book/33632).
+18. Universität zu Köln y Universität Würzburg. [VedaWeb, corpus lingüístico del Rigveda](https://cceh.uni-koeln.de/en/portfolio/vedaweb/).
+19. Joel P. Brereton. [The Ṛgvedic Ādityas](https://iucat.iu.edu/iub/1661355).
+20. Stephanie W. Jamison y Joel P. Brereton. [Eschatology, introducción a The Rigveda](https://academic.oup.com/book/33632/chapter-abstract/288153869).
+21. William Dwight Whitney, trad., y Charles Rockwell Lanman, ed. [Atharva-Veda Saṃhitā, libro XVIII](https://en.wikisource.org/wiki/Atharva-Veda_Samhita/Book_XVIII).
