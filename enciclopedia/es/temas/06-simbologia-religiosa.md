@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 6149
+palabras: 6208
 fuentes:
   - "https://academic.oup.com/book/50014/chapter-abstract/422709244"
   - "https://gretil.sub.uni-goettingen.de/gretil.htm"
@@ -363,6 +363,13 @@ fuentes:
   - "https://www.metmuseum.org/art/collection/search/78209"
   - "https://iucat.iu.edu/iub/194633"
   - "https://www.metmuseum.org/art/collection/search/37397"
+  - "https://www.degruyterbrill.com/document/doi/10.1515/9783110804102/html"
+  - "https://www.metmuseum.org/art/collection/search/39341"
+  - "https://www.metmuseum.org/art/collection/search/37960"
+  - "https://www.metmuseum.org/art/collection/search/74502"
+  - "https://www.clevelandart.org/art/2003.110.b"
+  - "https://www.ucpress.edu/book/9780520204997/tantric-visions-of-the-divine-feminine"
+  - "https://www.metmuseum.org/art/collection/search/849515"
 ---
 
 # Simbología religiosa comparada
@@ -933,6 +940,10 @@ Los rostros de [[hinduismo/deidades-i/brahma-y-sarasvati|Brahmā]] y la *vīṇ�
 
 El gesto de sostener, alzar o medir identifica varias escenas de los [[hinduismo/deidades-i/los-diez-avatares-de-vishnu|avatares de Vishnu]]. En las imágenes de [[hinduismo/deidades-i/krishna|Krishna]], la montaña, la flauta y el carro remiten a contextos narrativos distintos. En [[hinduismo/deidades-i/rama-y-sita|Rama y Sita]], anillo y joya transmiten noticias. En [[hinduismo/deidades-i/ganesha|Ganesha]] se documentan el colmillo, el roedor y objetos de la ofrenda. [327, 342, 343, 344, 345, 346, 347, 348, 349]
 
+## Atributos de Murugan, Hanuman y la Diosa
+
+La lanza y el pavo real figuran entre los atributos de [[hinduismo/deidades-i/kartikeya-murugan|Murugan]]. En episodios de [[hinduismo/deidades-i/hanuman|Hanuman]], el anillo acredita el mensaje a Sītā y la montaña alzada identifica el traslado de los remedios. [[hinduismo/deidades-i/durga|Durgā]] sobre el búfalo y [[hinduismo/deidades-i/kali|Kālī]] sobre Śiva representan acciones distintas. El texto de [[hinduismo/deidades-i/las-mahavidyas|Las Mahavidyas]] relaciona atributos y formas en una serie de diez diosas. [327, 350, 351, 352, 353, 354, 355, 356]
+
 
 ## Fuentes
 
@@ -1309,3 +1320,10 @@ El gesto de sostener, alzar o medir identifica varias escenas de los [[hinduismo
 347. The Metropolitan Museum of Art. [Shrine Hanging (Pichhwai) Fragment, Rajasthan](https://www.metmuseum.org/art/collection/search/78209).
 348. Robert L. Brown, ed. [Ganesh: Studies of an Asian God](https://iucat.iu.edu/iub/194633).
 349. The Metropolitan Museum of Art. [Ganesha, Tamil Nadu, período Chola](https://www.metmuseum.org/art/collection/search/37397).
+350. Fred W. Clothey. [The Many Faces of Murukan: The History and Meaning of a South Indian God](https://www.degruyterbrill.com/document/doi/10.1515/9783110804102/html).
+351. The Metropolitan Museum of Art. [Kārttikeya, obra de Cachemira](https://www.metmuseum.org/art/collection/search/39341).
+352. The Metropolitan Museum of Art. [Hanuman Bearing the Mountaintop with Medicinal Herbs](https://www.metmuseum.org/art/collection/search/37960).
+353. The Metropolitan Museum of Art. [Goddess Durga Slaying the Buffalo Demon Mahisha](https://www.metmuseum.org/art/collection/search/74502).
+354. Cleveland Museum of Art. [Kali Standing on Shiva, álbum de Kalighat](https://www.clevelandart.org/art/2003.110.b).
+355. David Kinsley. [Tantric Visions of the Divine Feminine: The Ten Mahavidyas](https://www.ucpress.edu/book/9780520204997/tantric-visions-of-the-divine-feminine).
+356. The Metropolitan Museum of Art. [Bhuvanesvari and Bagala, obra de Calcuta](https://www.metmuseum.org/art/collection/search/849515).

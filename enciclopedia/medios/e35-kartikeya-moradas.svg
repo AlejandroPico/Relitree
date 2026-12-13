@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="426" viewBox="0 0 900 426" role="img" aria-labelledby="tit desc">
+<title id="tit">Las seis moradas de Murugan</title><desc id="desc">Nombres actuales de los santuarios según Clothey y la documentación territorial. [1, 10, 11, 15, 16, 17, 18]</desc>
+<rect width="900" height="426" fill="#f8f6ef"/><rect x="16" y="16" width="868" height="394" fill="none" stroke="#cbc5b6"/>
+<path d="M37 84H863" stroke="#65552c" stroke-width="2"/><text x="39" y="62" fill="#22252c" font-family="Georgia, serif" font-size="29">Las seis moradas de Murugan</text>
+<path d="M40 105v118" stroke="#65552c" stroke-width="3"/>
+<text x="52" y="122" fill="#65552c" font-family="Arial, sans-serif" font-size="13" font-weight="bold">COLINA</text>
+<text x="52" y="151" fill="#22252c" font-family="Georgia, serif" font-size="18">Tirupparankunram</text>
+<text x="52" y="173" fill="#373a45" font-family="Arial, sans-serif" font-size="14">El matrimonio con Dēvasēnā.</text>
+<path d="M320 105v118" stroke="#65552c" stroke-width="3"/>
+<text x="332" y="122" fill="#65552c" font-family="Arial, sans-serif" font-size="13" font-weight="bold">COSTA</text>
+<text x="332" y="151" fill="#22252c" font-family="Georgia, serif" font-size="18">Tiruchendur</text>
+<text x="332" y="173" fill="#373a45" font-family="Arial, sans-serif" font-size="14">El ciclo de Sūrapadman.</text>
+<path d="M600 105v118" stroke="#65552c" stroke-width="3"/>
+<text x="612" y="122" fill="#65552c" font-family="Arial, sans-serif" font-size="13" font-weight="bold">COLINA</text>
+<text x="612" y="151" fill="#22252c" font-family="Georgia, serif" font-size="18">Palani</text>
+<text x="612" y="173" fill="#373a45" font-family="Arial, sans-serif" font-size="14">El joven asceta con bastón.</text>
+<path d="M40 259v118" stroke="#65552c" stroke-width="3"/>
+<text x="52" y="276" fill="#65552c" font-family="Arial, sans-serif" font-size="13" font-weight="bold">ENSEÑANZA</text>
+<text x="52" y="305" fill="#22252c" font-family="Georgia, serif" font-size="18">Swamimalai</text>
+<text x="52" y="327" fill="#373a45" font-family="Arial, sans-serif" font-size="14">Svāminātha instruye a Śiva.</text>
+<path d="M320 259v118" stroke="#65552c" stroke-width="3"/>
+<text x="332" y="276" fill="#65552c" font-family="Arial, sans-serif" font-size="13" font-weight="bold">COLINA</text>
+<text x="332" y="305" fill="#22252c" font-family="Georgia, serif" font-size="18">Tiruttani</text>
+<text x="332" y="327" fill="#373a45" font-family="Arial, sans-serif" font-size="14">Apaciguamiento tras el combate.</text>
+<path d="M600 259v118" stroke="#65552c" stroke-width="3"/>
+<text x="612" y="276" fill="#65552c" font-family="Arial, sans-serif" font-size="13" font-weight="bold">BOSQUE</text>
+<text x="612" y="305" fill="#22252c" font-family="Georgia, serif" font-size="18">Pazhamudircholai</text>
+<text x="612" y="327" fill="#373a45" font-family="Arial, sans-serif" font-size="14">Solaimalai y la colina boscosa.</text>
+</svg>

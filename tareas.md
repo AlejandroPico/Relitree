@@ -4,6 +4,8 @@ El registro de entregas recoge el trabajo incorporado. Las fases pendientes deta
 
 ## Registro de entregas
 
+- [x] Relitree 1.8.61. Entrega 35.3 con [Kartikeya (Murugan)](enciclopedia/es/religiones/hinduismo/deidades-i/kartikeya-murugan.md), [Hanuman](enciclopedia/es/religiones/hinduismo/deidades-i/hanuman.md), [Durga](enciclopedia/es/religiones/hinduismo/deidades-i/durga.md), [Kali](enciclopedia/es/religiones/hinduismo/deidades-i/kali.md), [Las Mahavidyas](enciclopedia/es/religiones/hinduismo/deidades-i/las-mahavidyas.md). E35 cerrada con doce de doce estudios. E01 actualizado en textos, simbología, calendarios, mapa, historiografía y glosario. E36 empieza con Indra y los dioses védicos.
+
 - [x] Relitree 1.8.60. Entrega 35.2 con [Los diez avatares de Vishnu](enciclopedia/es/religiones/hinduismo/deidades-i/los-diez-avatares-de-vishnu.md), [Krishna](enciclopedia/es/religiones/hinduismo/deidades-i/krishna.md), [Rama y Sita](enciclopedia/es/religiones/hinduismo/deidades-i/rama-y-sita.md), [Ganesha](enciclopedia/es/religiones/hinduismo/deidades-i/ganesha.md). Siete de doce estudios de E35. E01 actualizado en textos, simbología, calendarios, mapa, historiografía y glosario. La siguiente entrada es Kartikeya (Murugan).
 
 - [x] Relitree 1.8.59. Entrega 35.1 con [Brahma y Sarasvati](enciclopedia/es/religiones/hinduismo/deidades-i/brahma-y-sarasvati.md), [Vishnu y Lakshmi](enciclopedia/es/religiones/hinduismo/deidades-i/vishnu-y-lakshmi.md), [Shiva y Parvati](enciclopedia/es/religiones/hinduismo/deidades-i/shiva-y-parvati.md). Tres de doce estudios de E35. E01 actualizado en textos, simbología, calendarios, mapa, historiografía y glosario. La siguiente entrada es Los diez avatares de Vishnu.

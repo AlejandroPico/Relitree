@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="270" viewBox="0 0 900 270" role="img" aria-labelledby="tit desc">
+<title id="tit">Del templo a la procesión</title><desc id="desc">Secuencias documentadas en Tiruchendur, Singapur y Malasia. [11, 12, 13]</desc>
+<rect width="900" height="270" fill="#f8f6ef"/><rect x="16" y="16" width="868" height="238" fill="none" stroke="#cbc5b6"/>
+<path d="M37 84H863" stroke="#65552c" stroke-width="2"/><text x="39" y="62" fill="#22252c" font-family="Georgia, serif" font-size="29">Del templo a la procesión</text>
+<path d="M40 105v118" stroke="#65552c" stroke-width="3"/>
+<text x="52" y="122" fill="#65552c" font-family="Arial, sans-serif" font-size="13" font-weight="bold">TIRUCHENDUR</text>
+<text x="52" y="151" fill="#22252c" font-family="Georgia, serif" font-size="18">Kanta Ṣaṣṭi</text>
+<text x="52" y="173" fill="#373a45" font-family="Arial, sans-serif" font-size="14">Celebra la victoria sobre</text>
+<text x="52" y="190" fill="#373a45" font-family="Arial, sans-serif" font-size="14">Sūrapadman.</text>
+<path d="M320 105v118" stroke="#65552c" stroke-width="3"/>
+<text x="332" y="122" fill="#65552c" font-family="Arial, sans-serif" font-size="13" font-weight="bold">SINGAPUR</text>
+<text x="332" y="151" fill="#22252c" font-family="Georgia, serif" font-size="18">Thaipusam</text>
+<text x="332" y="173" fill="#373a45" font-family="Arial, sans-serif" font-size="14">Recorrido público entre templos.</text>
+<path d="M600 105v118" stroke="#65552c" stroke-width="3"/>
+<text x="612" y="122" fill="#65552c" font-family="Arial, sans-serif" font-size="13" font-weight="bold">MALASIA</text>
+<text x="612" y="151" fill="#22252c" font-family="Georgia, serif" font-size="18">Batu Caves</text>
+<text x="612" y="173" fill="#373a45" font-family="Arial, sans-serif" font-size="14">Destino de peregrinación y voto.</text>
+</svg>

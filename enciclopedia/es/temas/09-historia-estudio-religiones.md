@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 6220
+palabras: 6274
 fuentes:
   - "https://fid4sa-repository.ub.uni-heidelberg.de/110/1/VedicCanon_1997.pdf"
   - "https://ich.unesco.org/en/RL/vedic-chanting-00062"
@@ -456,6 +456,13 @@ fuentes:
   - "https://www.ucpress.edu/books/many-ramayanas/epub-pdf"
   - "https://academic.oup.com/jhs/article-abstract/15/2/107/6604061"
   - "https://journals.sagepub.com/doi/abs/10.1177/001946467000700302"
+  - "https://academic.oup.com/british-academy-scholarship-online/book/35815"
+  - "https://ich.unesco.org/en/RL/durga-puja-in-kolkata-00703"
+  - "https://academic.oup.com/book/12856"
+  - "https://academic.oup.com/columbia-scholarship-online/book/22452"
+  - "https://www.ucpress.edu/book/9780520204997/tantric-visions-of-the-divine-feminine"
+  - "https://academic.oup.com/edited-volume/44001/chapter-abstract/413992956"
+  - "https://journals.sagepub.com/doi/10.1177/025764301002600101"
 ---
 
 # Historia del estudio de las religiones
@@ -1044,6 +1051,10 @@ Los himnos sobre [[hinduismo/deidades-i/brahma-y-sarasvati|Sarasvatī]] se estud
 
 La comparación de [[hinduismo/deidades-i/los-diez-avatares-de-vishnu|listas de avatares]] distingue poema, fuente puránica y serie visual. El pilar de Heliodoro documenta una dedicación vinculada a [[hinduismo/deidades-i/krishna|Vāsudeva]]. Las reescrituras de [[hinduismo/deidades-i/rama-y-sita|Rama y Sita]] cambian el protagonismo y la voz. Los estudios de [[hinduismo/deidades-i/ganesha|Ganeshotsav]] distinguen cultos previos y formas modernas de movilización pública. [428, 429, 430, 431, 432, 433, 434]
 
+## Templos, círculos de canto y series de imágenes
+
+El culto de [[hinduismo/deidades-i/durga|Durgā]] se ha estudiado en relación con la realeza y las fiestas urbanas. Las canciones dirigidas a [[hinduismo/deidades-i/kali|Kālī]] documentan formas bengalíes de devoción a la Madre. Los estudios de [[hinduismo/deidades-i/las-mahavidyas|las Mahavidyas]] comparan textos, representaciones e instituciones. La tradición o institución precisada en cada testimonio permite identificar qué aspecto del culto documenta. [435, 436, 437, 438, 439, 440, 441]
+
 
 ## Fuentes
 
@@ -1511,3 +1522,10 @@ La comparación de [[hinduismo/deidades-i/los-diez-avatares-de-vishnu|listas de 
 432. Paula Richman, ed. [Many Ramayanas: The Diversity of a Narrative Tradition in South Asia](https://www.ucpress.edu/books/many-ramayanas/epub-pdf).
 433. Journal of Hindu Studies. [A Requiem for Women: Narrative Strategy, Rhetoric, and Ideology in Candrāvatī’s Bengali Rāmāyaṇa](https://academic.oup.com/jhs/article-abstract/15/2/107/6604061).
 434. Richard I. Cashman. [The Political Recruitment of God Ganapati](https://journals.sagepub.com/doi/abs/10.1177/001946467000700302).
+435. Bihani Sarkar. [Heroic Shāktism: The Cult of Durgā in Ancient Indian Kingship](https://academic.oup.com/british-academy-scholarship-online/book/35815).
+436. UNESCO. [Durga Puja in Kolkata](https://ich.unesco.org/en/RL/durga-puja-in-kolkata-00703).
+437. Rachel Fell McDermott. [Mother of My Heart, Daughter of My Dreams: Kali and Uma in the Devotional Poetry of Bengal](https://academic.oup.com/book/12856).
+438. Rachel Fell McDermott. [Revelry, Rivalry, and Longing for the Goddesses of Bengal](https://academic.oup.com/columbia-scholarship-online/book/22452).
+439. David Kinsley. [Tantric Visions of the Divine Feminine: The Ten Mahavidyas](https://www.ucpress.edu/book/9780520204997/tantric-visions-of-the-divine-feminine).
+440. Anna A. Golovkova. [Śrīvidyā and Goddess Traditions: A Critical Historiographic Essay](https://academic.oup.com/edited-volume/44001/chapter-abstract/413992956).
+441. Jae-Eun Shin. [Yoni, Yoginīs and Mahāvidyās: Feminine Divinities from Early Medieval Kāmarūpa to Medieval Koch Behar](https://journals.sagepub.com/doi/10.1177/025764301002600101).

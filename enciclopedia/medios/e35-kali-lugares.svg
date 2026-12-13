@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="270" viewBox="0 0 900 270" role="img" aria-labelledby="tit desc">
+<title id="tit">Dos lugares de culto de Calcuta</title><desc id="desc">Guía comparativa basada en fuentes institucionales y museísticas. [4, 5, 6, 7, 8]</desc>
+<rect width="900" height="270" fill="#f8f6ef"/><rect x="16" y="16" width="868" height="238" fill="none" stroke="#cbc5b6"/>
+<path d="M37 84H863" stroke="#56517c" stroke-width="2"/><text x="39" y="62" fill="#22252c" font-family="Georgia, serif" font-size="29">Dos lugares de culto de Calcuta</text>
+<path d="M40 105v118" stroke="#56517c" stroke-width="3"/>
+<text x="52" y="122" fill="#56517c" font-family="Arial, sans-serif" font-size="13" font-weight="bold">KALIGHAT</text>
+<text x="52" y="151" fill="#22252c" font-family="Georgia, serif" font-size="18">Templo y pinturas</text>
+<text x="52" y="173" fill="#373a45" font-family="Arial, sans-serif" font-size="14">Peregrinación, talleres y</text>
+<text x="52" y="190" fill="#373a45" font-family="Arial, sans-serif" font-size="14">estampas.</text>
+<path d="M320 105v118" stroke="#56517c" stroke-width="3"/>
+<text x="332" y="122" fill="#56517c" font-family="Arial, sans-serif" font-size="13" font-weight="bold">DAKSHINESWAR</text>
+<text x="332" y="151" fill="#22252c" font-family="Georgia, serif" font-size="18">Bhavatāriṇī</text>
+<text x="332" y="173" fill="#373a45" font-family="Arial, sans-serif" font-size="14">Fundación de Rāṇī Rāsmaṇi, 1855.</text>
+<path d="M600 105v118" stroke="#56517c" stroke-width="3"/>
+<text x="612" y="122" fill="#56517c" font-family="Arial, sans-serif" font-size="13" font-weight="bold">RECUERDO</text>
+<text x="612" y="151" fill="#22252c" font-family="Georgia, serif" font-size="18">Ramakrishna</text>
+<text x="612" y="173" fill="#373a45" font-family="Arial, sans-serif" font-size="14">Devoción a la Madre en</text>
+<text x="612" y="190" fill="#373a45" font-family="Arial, sans-serif" font-size="14">Dakshineswar.</text>
+</svg>

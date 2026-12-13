@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 6039
+palabras: 6085
 fuentes:
   - "https://books.google.com/books?vid=ISBN0521438780"
   - "https://academic.oup.com/book/36659"
@@ -346,6 +346,9 @@ fuentes:
   - "https://www.incredibleindia.gov.in/en/festivals-and-events/uttar-pradesh/ram-navmi-ayodhya"
   - "https://ntb.gov.np/en/janakpur-and-vivah-panchami"
   - "https://www.utsav.gov.in/view-event/ganesh-chaturthi-festival-1"
+  - "https://www.roots.gov.sg/collection-landing/listing/1186047"
+  - "https://www.tourism.gov.my/media/view/thaipusam-a-divine-hindu-celebration"
+  - "https://academic.oup.com/columbia-scholarship-online/book/22452"
 ---
 
 # Calendarios y festividades del mundo
@@ -924,6 +927,10 @@ Una *tithi* mide un tramo de la separación angular entre el Sol y la Luna. [[hi
 
 Janmāṣṭamī conmemora el nacimiento de [[hinduismo/deidades-i/krishna|Krishna]]. Rāma Navamī y Vivāha Pañcamī sitúan, respectivamente, el nacimiento y el matrimonio en el ciclo de [[hinduismo/deidades-i/rama-y-sita|Rama y Sita]]. [[hinduismo/deidades-i/ganesha|Gaṇeśa Caturthī]] organiza la instalación, atención y despedida de imágenes. Las fechas civiles y el programa se consultan a escala de cada institución. [314, 331, 332, 333, 334]
 
+## Thaipusam, Durgā Pūjā y Kālī Pūjā
+
+Thaipusam reúne peregrinación y voto en comunidades de [[hinduismo/deidades-i/kartikeya-murugan|Murugan]]. La [[hinduismo/deidades-i/durga|Durgā Pūjā de Calcuta]] ocupa el ciclo otoñal de Navarātri. En Bengala, [[hinduismo/deidades-i/kali|Kālī Pūjā]] tiene lugar en la luna nueva cercana a Dīpāvalī. Los programas locales permiten fechar cada celebración y reconocer quién sostiene sus prácticas. [317, 335, 336, 337]
+
 
 ## Fuentes
 
@@ -1284,3 +1291,6 @@ Janmāṣṭamī conmemora el nacimiento de [[hinduismo/deidades-i/krishna|Krish
 332. Ministerio de Turismo de India. [Ram Navmi Ayodhya](https://www.incredibleindia.gov.in/en/festivals-and-events/uttar-pradesh/ram-navmi-ayodhya).
 333. Nepal Tourism Board. [Janakpur and Vivah Panchami](https://ntb.gov.np/en/janakpur-and-vivah-panchami).
 334. Ministerio de Turismo de India. [Ganesh Chaturthi Festival](https://www.utsav.gov.in/view-event/ganesh-chaturthi-festival-1).
+335. National Heritage Board de Singapur. [The Sri Thandayuthapani Temple at Tank Road](https://www.roots.gov.sg/collection-landing/listing/1186047).
+336. Tourism Malaysia. [Thaipusam: A Divine Hindu Celebration](https://www.tourism.gov.my/media/view/thaipusam-a-divine-hindu-celebration).
+337. Rachel Fell McDermott. [Revelry, Rivalry, and Longing for the Goddesses of Bengal](https://academic.oup.com/columbia-scholarship-online/book/22452).

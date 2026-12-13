@@ -1,7 +1,7 @@
 ---
 estado: completo
 fase: E34
-palabras: 10328
+palabras: 10381
 titulo_indice: Hinduismo
 ficha_resumen: {"Atlas": "Hinduismo clásico y continuidad por épocas", "Marco histórico": "Subcontinente indio y redes regionales y transnacionales", "Textos": "Vedas, Upanishads, epopeyas, Puranas y tradiciones de culto", "Formas de práctica": "Ritual doméstico y de templo, peregrinación, yoga y devoción", "Afiliación mundial": "Cerca de 1.200 millones en 2020, según Pew Research Center"}
 fuentes:
@@ -70,6 +70,13 @@ fuentes:
   - "https://www.ucpress.edu/books/many-ramayanas/epub-pdf"
   - "https://obnb.uk/p11946156-ganesa-lord-of-obstacles-lord-of-beginnings"
   - "https://iucat.iu.edu/iub/194633"
+  - "https://www.degruyterbrill.com/document/doi/10.1515/9783110804102/html"
+  - "https://www.roots.gov.sg/collection-landing/listing/1186047"
+  - "https://academic.oup.com/book/36076"
+  - "https://wellcomecollection.org/works/bg6s96v2"
+  - "https://academic.oup.com/book/12856"
+  - "https://www.clevelandart.org/art/2003.110.b"
+  - "https://www.ucpress.edu/book/9780520204997/tantric-visions-of-the-divine-feminine"
 ---
 
 # El hinduismo por épocas
@@ -388,6 +395,8 @@ Se pueden seguir en el atlas las entradas [[vedica|Religión védica]], [[brahma
 
 [[hinduismo/deidades-i/los-diez-avatares-de-vishnu|Los diez avatares de Vishnu]] compara las manifestaciones y las variantes de sus listas. [[hinduismo/deidades-i/krishna|Krishna]] sigue la infancia, la enseñanza y la devoción. [[hinduismo/deidades-i/rama-y-sita|Rama y Sita]] desarrolla los itinerarios de ambos personajes, su culto y las reescrituras de su historia. [[hinduismo/deidades-i/ganesha|Ganesha]] explica los nombres, mitos e imágenes del dios de los comienzos. [41, 59, 60, 61, 62, 63, 64, 65]
 
+[[hinduismo/deidades-i/kartikeya-murugan|Kartikeya (Murugan)]] recorre la poesía tamil, las seis moradas y Thaipusam. [[hinduismo/deidades-i/hanuman|Hanuman]] sigue su misión en el Ramayana, el culto y la recitación. [[hinduismo/deidades-i/durga|Durga]] estudia el Devīmāhātmya, Navarātri y Durgā Pūjā. [[hinduismo/deidades-i/kali|Kali]] reúne iconografía, poesía bengalí y lugares de culto. [[hinduismo/deidades-i/las-mahavidyas|Las Mahavidyas]] dedica un apartado a cada una de las diez diosas tántricas. [33, 41, 66, 67, 68, 69, 70, 71, 72]
+
 
 ## Fuentes
 
@@ -456,3 +465,10 @@ Se pueden seguir en el atlas las entradas [[vedica|Religión védica]], [[brahma
 63. Paula Richman, ed. [Many Ramayanas: The Diversity of a Narrative Tradition in South Asia](https://www.ucpress.edu/books/many-ramayanas/epub-pdf).
 64. Paul B. Courtright. [Gaṇeśa: Lord of Obstacles, Lord of Beginnings](https://obnb.uk/p11946156-ganesa-lord-of-obstacles-lord-of-beginnings).
 65. Robert L. Brown, ed. [Ganesh: Studies of an Asian God](https://iucat.iu.edu/iub/194633).
+66. Fred W. Clothey. [The Many Faces of Murukan: The History and Meaning of a South Indian God](https://www.degruyterbrill.com/document/doi/10.1515/9783110804102/html).
+67. National Heritage Board de Singapur. [The Sri Thandayuthapani Temple at Tank Road](https://www.roots.gov.sg/collection-landing/listing/1186047).
+68. Philip Lutgendorf. [Hanuman’s Tale: The Messages of a Divine Monkey](https://academic.oup.com/book/36076).
+69. Thomas B. Coburn. [Encountering the Goddess: A Translation of the Devī-māhātmya and a Study of Its Interpretation](https://wellcomecollection.org/works/bg6s96v2).
+70. Rachel Fell McDermott. [Mother of My Heart, Daughter of My Dreams: Kali and Uma in the Devotional Poetry of Bengal](https://academic.oup.com/book/12856).
+71. Cleveland Museum of Art. [Kali Standing on Shiva, álbum de Kalighat](https://www.clevelandart.org/art/2003.110.b).
+72. David Kinsley. [Tantric Visions of the Divine Feminine: The Ten Mahavidyas](https://www.ucpress.edu/book/9780520204997/tantric-visions-of-the-divine-feminine).

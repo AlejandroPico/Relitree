@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="270" viewBox="0 0 900 270" role="img" aria-labelledby="tit desc">
+<title id="tit">Cómo circula la Hanuman Chalisa</title><desc id="desc">Estructura y usos a partir de la edición y estudio de Lutgendorf. [1, 5, 13]</desc>
+<rect width="900" height="270" fill="#f8f6ef"/><rect x="16" y="16" width="868" height="238" fill="none" stroke="#cbc5b6"/>
+<path d="M37 84H863" stroke="#825240" stroke-width="2"/><text x="39" y="62" fill="#22252c" font-family="Georgia, serif" font-size="29">Cómo circula la Hanuman Chalisa</text>
+<path d="M40 105v118" stroke="#825240" stroke-width="3"/>
+<text x="52" y="122" fill="#825240" font-family="Arial, sans-serif" font-size="13" font-weight="bold">TEXTO</text>
+<text x="52" y="151" fill="#22252c" font-family="Georgia, serif" font-size="18">Cuarenta caupāī</text>
+<text x="52" y="173" fill="#373a45" font-family="Arial, sans-serif" font-size="14">Estrofas enmarcadas por dohā.</text>
+<path d="M320 105v118" stroke="#825240" stroke-width="3"/>
+<text x="332" y="122" fill="#825240" font-family="Arial, sans-serif" font-size="13" font-weight="bold">MEMORIA</text>
+<text x="332" y="151" fill="#22252c" font-family="Georgia, serif" font-size="18">Episodios aludidos</text>
+<text x="332" y="173" fill="#373a45" font-family="Arial, sans-serif" font-size="14">La travesía, el auxilio y el</text>
+<text x="332" y="190" fill="#373a45" font-family="Arial, sans-serif" font-size="14">servicio.</text>
+<path d="M600 105v118" stroke="#825240" stroke-width="3"/>
+<text x="612" y="122" fill="#825240" font-family="Arial, sans-serif" font-size="13" font-weight="bold">CANTO</text>
+<text x="612" y="151" fill="#22252c" font-family="Georgia, serif" font-size="18">Interpretación</text>
+<text x="612" y="173" fill="#373a45" font-family="Arial, sans-serif" font-size="14">Ritmo y repeticiones según la</text>
+<text x="612" y="190" fill="#373a45" font-family="Arial, sans-serif" font-size="14">ocasión.</text>
+</svg>

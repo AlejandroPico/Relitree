@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 6178
+palabras: 6225
 fuentes:
   - "https://www.pewresearch.org/religion/2025/06/09/hindu-population-change/"
   - "https://pluralism.org/hinduism"
@@ -393,6 +393,15 @@ fuentes:
   - "https://academic.oup.com/book/37011"
   - "https://ntb.gov.np/en/janakpur-and-vivah-panchami"
   - "https://maharashtratourism.gov.in/wp-content/uploads/2024/07/MH-Leaflet-Ashta-Vinayak-Slides.pdf"
+  - "https://www.degruyterbrill.com/document/doi/10.1515/9783110804102/html"
+  - "https://thiruparankundrammurugan.hrce.tn.gov.in/hrcehome/history.php?tid=31985"
+  - "https://tiruchendurmurugan.hrce.tn.gov.in/hrcehome/speciality.php?tid=38271"
+  - "https://ayodhya.nic.in/tourist-place/hanuman-garhi/"
+  - "https://sankatmochanmandirvaranasi.com/"
+  - "https://www.incredibleindia.gov.in/en/west-bengal/kolkata/dakshineswar-kali-temple"
+  - "https://doi.org/10.1093/jhs/hiac013"
+  - "https://journals.sagepub.com/doi/10.1177/025764301002600101"
+  - "https://academic.oup.com/reference/62357/reference-article-abstract/554507717"
 ---
 
 # Mapa religioso actual: demografía y tendencias
@@ -961,6 +970,10 @@ Pushkar conserva un templo de [[hinduismo/deidades-i/brahma-y-sarasvati|Brahmā]
 
 Los recorridos de [[hinduismo/deidades-i/krishna|Braj]] enlazan templos, lugares de memoria y rutas alrededor de la Yamunā. La devoción a [[hinduismo/deidades-i/rama-y-sita|Sita]] tiene un foco importante en Janakpur. La peregrinación de [[hinduismo/deidades-i/ganesha|los ocho Vināyaka]] conecta santuarios de Maharashtra. Estos testimonios documentan circuitos y lugares de culto. [373, 374, 375]
 
+## Peregrinaciones tamiles y santuarios del norte y el este de India
+
+Las seis moradas de [[hinduismo/deidades-i/kartikeya-murugan|Murugan]] enlazan colinas y costa en Tamil Nadu. [[hinduismo/deidades-i/hanuman|Hanuman Garhi y Sankat Mochan]] son santuarios de Ayodhya y Varanasi. En Calcuta se veneran formas de [[hinduismo/deidades-i/kali|Kālī]] en Kalighat y Dakshineswar. Tarapith y Kāmākhyā permiten seguir geografías vinculadas a la serie de las [[hinduismo/deidades-i/las-mahavidyas|Mahavidyas]]. [376, 377, 378, 379, 380, 381, 382, 383, 384]
+
 
 ## Fuentes
 
@@ -1366,3 +1379,12 @@ Los recorridos de [[hinduismo/deidades-i/krishna|Braj]] enlazan templos, lugares
 373. John Stratton Hawley. [Krishna’s Playground: Vrindavan in the 21st Century](https://academic.oup.com/book/37011).
 374. Nepal Tourism Board. [Janakpur and Vivah Panchami](https://ntb.gov.np/en/janakpur-and-vivah-panchami).
 375. Departamento de Turismo de Maharashtra. [Aṣṭavināyaka, itinerario a los ocho santuarios](https://maharashtratourism.gov.in/wp-content/uploads/2024/07/MH-Leaflet-Ashta-Vinayak-Slides.pdf).
+376. Fred W. Clothey. [The Many Faces of Murukan: The History and Meaning of a South Indian God](https://www.degruyterbrill.com/document/doi/10.1515/9783110804102/html).
+377. Departamento HR&CE de Tamil Nadu. [Historia del templo de Tirupparankunram](https://thiruparankundrammurugan.hrce.tn.gov.in/hrcehome/history.php?tid=31985).
+378. Departamento HR&CE de Tamil Nadu. [Culto del templo de Tiruchendur](https://tiruchendurmurugan.hrce.tn.gov.in/hrcehome/speciality.php?tid=38271).
+379. Distrito de Ayodhya. [Hanuman Garhi](https://ayodhya.nic.in/tourist-place/hanuman-garhi/).
+380. Sankat Mochan Mandir. [Santuario de Hanuman, Varanasi](https://sankatmochanmandirvaranasi.com/).
+381. Incredible India, Ministerio de Turismo. [Dakshineswar Kali Temple](https://www.incredibleindia.gov.in/en/west-bengal/kolkata/dakshineswar-kali-temple).
+382. Joel Bordeaux. [From Bauddha Deśa to Śākta Pīṭha: Re/Locating the Hindu Goddess Tārā](https://doi.org/10.1093/jhs/hiac013).
+383. Jae-Eun Shin. [Yoni, Yoginīs and Mahāvidyās: Feminine Divinities from Early Medieval Kāmarūpa to Medieval Koch Behar](https://journals.sagepub.com/doi/10.1177/025764301002600101).
+384. Oxford Bibliographies in Hinduism. [Kāmākhyā](https://academic.oup.com/reference/62357/reference-article-abstract/554507717).

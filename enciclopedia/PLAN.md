@@ -675,6 +675,8 @@ Las primeras entregas cubren los movimientos judíos modernos. Los Saduceos se s
 
 **Entrega 35.2.** Los diez avatares de Vishnu, Krishna, Rama y Sita, y Ganesha. Relitree 1.8.60. Actualizados los seis temas de E01.
 
+**Entrega 35.3.** Kartikeya (Murugan), Hanuman, Durga, Kali y Las Mahavidyas. Relitree 1.8.61. E35 completa con doce estudios. Actualizados los seis temas de E01.
+
 - [x] [Brahma y Sarasvati](es/religiones/hinduismo/deidades-i/brahma-y-sarasvati.md). 5.035 palabras de cuerpo y 4 figuras documentadas.
 - [x] [Vishnu y Lakshmi](es/religiones/hinduismo/deidades-i/vishnu-y-lakshmi.md). 5.121 palabras de cuerpo y 4 figuras documentadas.
 - [x] [Shiva y Parvati](es/religiones/hinduismo/deidades-i/shiva-y-parvati.md). 5.075 palabras de cuerpo y 4 figuras documentadas.
@@ -682,11 +684,11 @@ Las primeras entregas cubren los movimientos judíos modernos. Los Saduceos se s
 - [x] [Krishna](es/religiones/hinduismo/deidades-i/krishna.md). 5.103 palabras de cuerpo y 4 figuras documentadas.
 - [x] [Rama y Sita](es/religiones/hinduismo/deidades-i/rama-y-sita.md). 5.049 palabras de cuerpo y 4 figuras documentadas.
 - [x] [Ganesha](es/religiones/hinduismo/deidades-i/ganesha.md). 5.090 palabras de cuerpo y 4 figuras documentadas.
-- Kartikeya (Murugan)
-- Hanuman
-- Durga
-- Kali
-- Las Mahavidyas
+- [x] [Kartikeya (Murugan)](es/religiones/hinduismo/deidades-i/kartikeya-murugan.md). 5.022 palabras de cuerpo y 4 figuras documentadas.
+- [x] [Hanuman](es/religiones/hinduismo/deidades-i/hanuman.md). 5.019 palabras de cuerpo y 4 figuras documentadas.
+- [x] [Durga](es/religiones/hinduismo/deidades-i/durga.md). 5.002 palabras de cuerpo y 4 figuras documentadas.
+- [x] [Kali](es/religiones/hinduismo/deidades-i/kali.md). 5.057 palabras de cuerpo y 4 figuras documentadas.
+- [x] [Las Mahavidyas](es/religiones/hinduismo/deidades-i/las-mahavidyas.md). 5.015 palabras de cuerpo y 4 figuras documentadas.
 
 ## Fase E36 · Hinduismo y sijismo · Las deidades (II)
 

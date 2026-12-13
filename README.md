@@ -1,5 +1,9 @@
 # Relitree
 
+**Versión 1.8.61**
+
+La entrega 35.3 cierra Deidades hindúes (I) con doce estudios y publica Kartikeya (Murugan), Hanuman, Durga, Kali y Las Mahavidyas. Los cinco artículos incorporan veinte figuras documentadas en total y amplían los seis temas comparativos de E01.
+
 **Versión 1.8.60**
 
 La entrega 35.2 publica Los diez avatares de Vishnu, Krishna, Rama y Sita, y Ganesha. Los cuatro estudios se abren en Deidades hindúes (I). Se amplían los seis temas comparativos de E01.

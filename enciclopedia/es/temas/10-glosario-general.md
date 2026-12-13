@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 6367
+palabras: 6416
 fuentes:
   - "https://fid4sa-repository.ub.uni-heidelberg.de/110/1/VedicCanon_1997.pdf"
   - "https://vedicheritage.gov.in/introduction/"
@@ -418,6 +418,13 @@ fuentes:
   - "https://www.ucpress.edu/books/many-ramayanas/epub-pdf"
   - "https://www.ucpress.edu/books/the-life-of-a-text/pdf"
   - "https://www.utsav.gov.in/view-event/ganesh-chaturthi-festival-1"
+  - "https://www.degruyterbrill.com/document/doi/10.1515/9783110804102/html"
+  - "https://rmrl.in/en/onlinecat/62560/tamil-traditions-on-subrahmanya-murugan"
+  - "https://academic.oup.com/book/36076/chapter-abstract/313187216"
+  - "https://wellcomecollection.org/works/bg6s96v2"
+  - "https://www.metmuseum.org/art/collection/search/74502"
+  - "https://academic.oup.com/book/12856"
+  - "https://www.ucpress.edu/book/9780520204997/tantric-visions-of-the-divine-feminine"
 ---
 
 # Glosario general
@@ -1130,6 +1137,10 @@ En [[hinduismo/deidades-i/brahma-y-sarasvati|Brahma y Sarasvati]] se distingue e
 
 *Avatāra* remite a un [[hinduismo/deidades-i/los-diez-avatares-de-vishnu|descenso o manifestación divina]]. *Rāsa* tiene un sentido narrativo y devocional en las danzas de [[hinduismo/deidades-i/krishna|Krishna]]. *Rāmarājya* alude al reinado de [[hinduismo/deidades-i/rama-y-sita|Rama]] y tiene recepciones posteriores. *Visarjana* nombra la despedida ritual de una imagen en tradiciones como [[hinduismo/deidades-i/ganesha|Gaṇeśa Caturthī]]. [373, 390, 391, 392, 393, 394, 395, 396]
 
+## Cinco nombres y términos de culto hindú
+
+**Vél** designa la lanza de [[hinduismo/deidades-i/kartikeya-murugan|Murugan]]. **Cālīsā** remite a las cuarenta estrofas del himno a [[hinduismo/deidades-i/hanuman|Hanuman]]. **Mahiṣāsuramardinī** identifica a [[hinduismo/deidades-i/durga|Durgā]] en la lucha con Mahiṣa. **Śyāmāsaṅgīt** es un repertorio bengalí de canciones a [[hinduismo/deidades-i/kali|Kālī]] como Śyāmā. **Mahāvidyā** significa «gran conocimiento» y da nombre a una [[hinduismo/deidades-i/las-mahavidyas|serie de diez diosas]]. [397, 398, 399, 400, 401, 402, 403]
+
 
 ## Fuentes
 
@@ -1561,3 +1572,10 @@ En [[hinduismo/deidades-i/brahma-y-sarasvati|Brahma y Sarasvati]] se distingue e
 394. Paula Richman, ed. [Many Ramayanas: The Diversity of a Narrative Tradition in South Asia](https://www.ucpress.edu/books/many-ramayanas/epub-pdf).
 395. Philip Lutgendorf. [The Life of a Text: Performing the Ramcaritmanas of Tulsidas](https://www.ucpress.edu/books/the-life-of-a-text/pdf).
 396. Ministerio de Turismo de India. [Ganesh Chaturthi Festival](https://www.utsav.gov.in/view-event/ganesh-chaturthi-festival-1).
+397. Fred W. Clothey. [The Many Faces of Murukan: The History and Meaning of a South Indian God](https://www.degruyterbrill.com/document/doi/10.1515/9783110804102/html).
+398. Kamil V. Zvelebil. [Tamil Traditions on Subrahmanya-Murugan](https://rmrl.in/en/onlinecat/62560/tamil-traditions-on-subrahmanya-murugan).
+399. Philip Lutgendorf. [Hanuman Chalisa, apéndice de Hanuman’s Tale](https://academic.oup.com/book/36076/chapter-abstract/313187216).
+400. Thomas B. Coburn. [Encountering the Goddess: A Translation of the Devī-māhātmya and a Study of Its Interpretation](https://wellcomecollection.org/works/bg6s96v2).
+401. The Metropolitan Museum of Art. [Goddess Durga Slaying the Buffalo Demon Mahisha](https://www.metmuseum.org/art/collection/search/74502).
+402. Rachel Fell McDermott. [Mother of My Heart, Daughter of My Dreams: Kali and Uma in the Devotional Poetry of Bengal](https://academic.oup.com/book/12856).
+403. David Kinsley. [Tantric Visions of the Divine Feminine: The Ten Mahavidyas](https://www.ucpress.edu/book/9780520204997/tantric-visions-of-the-divine-feminine).

@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="270" viewBox="0 0 900 270" role="img" aria-labelledby="tit desc">
+<title id="tit">Textos, lugares y objetos</title><desc id="desc">Rutas de lectura según los estudios de Kinsley, Bordeaux y Shin y el catálogo del Met. [1, 4, 5, 11, 13]</desc>
+<rect width="900" height="270" fill="#f8f6ef"/><rect x="16" y="16" width="868" height="238" fill="none" stroke="#cbc5b6"/>
+<path d="M37 84H863" stroke="#466564" stroke-width="2"/><text x="39" y="62" fill="#22252c" font-family="Georgia, serif" font-size="29">Textos, lugares y objetos</text>
+<path d="M40 105v118" stroke="#466564" stroke-width="3"/>
+<text x="52" y="122" fill="#466564" font-family="Arial, sans-serif" font-size="13" font-weight="bold">ASSAM</text>
+<text x="52" y="151" fill="#22252c" font-family="Georgia, serif" font-size="18">Kāmākhyā</text>
+<text x="52" y="173" fill="#373a45" font-family="Arial, sans-serif" font-size="14">Geografía śākta y santuarios de la</text>
+<text x="52" y="190" fill="#373a45" font-family="Arial, sans-serif" font-size="14">serie.</text>
+<path d="M320 105v118" stroke="#466564" stroke-width="3"/>
+<text x="332" y="122" fill="#466564" font-family="Arial, sans-serif" font-size="13" font-weight="bold">BENGALA</text>
+<text x="332" y="151" fill="#22252c" font-family="Georgia, serif" font-size="18">Tarapith</text>
+<text x="332" y="173" fill="#373a45" font-family="Arial, sans-serif" font-size="14">La Tārā hindú en un santuario</text>
+<text x="332" y="190" fill="#373a45" font-family="Arial, sans-serif" font-size="14">regional.</text>
+<path d="M600 105v118" stroke="#466564" stroke-width="3"/>
+<text x="612" y="122" fill="#466564" font-family="Arial, sans-serif" font-size="13" font-weight="bold">CALCUTA</text>
+<text x="612" y="151" fill="#22252c" font-family="Georgia, serif" font-size="18">Bhuvaneśvarī y Bagalā</text>
+<text x="612" y="173" fill="#373a45" font-family="Arial, sans-serif" font-size="14">Dos formas reunidas en una</text>
+<text x="612" y="190" fill="#373a45" font-family="Arial, sans-serif" font-size="14">pintura.</text>
+</svg>

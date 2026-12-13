@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="270" viewBox="0 0 900 270" role="img" aria-labelledby="tit desc">
+<title id="tit">Nombres y tradiciones de Kartikeya</title><desc id="desc">Síntesis de Clothey, Zvelebil y Project Madurai. [1, 2, 6, 7]</desc>
+<rect width="900" height="270" fill="#f8f6ef"/><rect x="16" y="16" width="868" height="238" fill="none" stroke="#cbc5b6"/>
+<path d="M37 84H863" stroke="#65552c" stroke-width="2"/><text x="39" y="62" fill="#22252c" font-family="Georgia, serif" font-size="29">Nombres y tradiciones de Kartikeya</text>
+<path d="M40 105v118" stroke="#65552c" stroke-width="3"/>
+<text x="52" y="122" fill="#65552c" font-family="Arial, sans-serif" font-size="13" font-weight="bold">SÁNSCRITO</text>
+<text x="52" y="151" fill="#22252c" font-family="Georgia, serif" font-size="18">Skanda y Kumāra</text>
+<text x="52" y="173" fill="#373a45" font-family="Arial, sans-serif" font-size="14">Nacimientos y relatos de mando</text>
+<text x="52" y="190" fill="#373a45" font-family="Arial, sans-serif" font-size="14">divino.</text>
+<path d="M320 105v118" stroke="#65552c" stroke-width="3"/>
+<text x="332" y="122" fill="#65552c" font-family="Arial, sans-serif" font-size="13" font-weight="bold">TAMIL</text>
+<text x="332" y="151" fill="#22252c" font-family="Georgia, serif" font-size="18">Murukaṉ y Cēyōṉ</text>
+<text x="332" y="173" fill="#373a45" font-family="Arial, sans-serif" font-size="14">Poesía, colinas y comunidades de</text>
+<text x="332" y="190" fill="#373a45" font-family="Arial, sans-serif" font-size="14">culto.</text>
+<path d="M600 105v118" stroke="#65552c" stroke-width="3"/>
+<text x="612" y="122" fill="#65552c" font-family="Arial, sans-serif" font-size="13" font-weight="bold">TEMPLOS</text>
+<text x="612" y="151" fill="#22252c" font-family="Georgia, serif" font-size="18">Subrahmaṇya</text>
+<text x="612" y="173" fill="#373a45" font-family="Arial, sans-serif" font-size="14">Nombre frecuente en repertorios</text>
+<text x="612" y="190" fill="#373a45" font-family="Arial, sans-serif" font-size="14">del sur.</text>
+</svg>

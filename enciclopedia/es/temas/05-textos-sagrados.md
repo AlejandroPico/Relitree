@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 6664
+palabras: 6708
 fuentes:
   - "https://obnb.uk/p16707532-the-rigveda-the-earliest-religious-poetry-of-india"
   - "https://fid4sa-repository.ub.uni-heidelberg.de/110/1/VedicCanon_1997.pdf"
@@ -408,6 +408,10 @@ fuentes:
   - "https://www.ucpress.edu/books/the-life-of-a-text/pdf"
   - "https://obnb.uk/p11946156-ganesa-lord-of-obstacles-lord-of-beginnings"
   - "https://catalogue.bnf.fr/ark%3A/12148/cb41227838z"
+  - "https://www.projectmadurai.org/pm_etexts/utf8/pmuni0087.html"
+  - "https://www.projectmadurai.org/pm_etexts/utf8/pmuni0067.html"
+  - "https://academic.oup.com/book/36076/chapter-abstract/313187216"
+  - "https://wellcomecollection.org/works/bg6s96v2"
 ---
 
 # Textos sagrados del mundo comparados
@@ -1016,6 +1020,10 @@ En [[hinduismo/fundamentos/las-seis-escuelas-filosoficas|Las seis escuelas filos
 
 El [[hinduismo/deidades-i/los-diez-avatares-de-vishnu|daśāvatāra]] se ordena de maneras distintas en los Puranas y en la invocación de Jayadeva. [[hinduismo/deidades-i/krishna|Krishna]] se estudia mediante el *Harivaṃśa*, el *Bhāgavata* y la *Gita*. Las voces de [[hinduismo/deidades-i/rama-y-sita|Rama y Sita]] pertenecen a obras y representaciones con decisiones de selección propias. [[hinduismo/deidades-i/ganesha|Ganesha]] permite comparar la tradición del escriba con textos dedicados a su culto. [368, 369, 371, 383, 387, 388, 389, 390, 391, 392]
 
+## Poemas tamiles, epopeya y recitación śākta
+
+En el [[hinduismo/deidades-i/kartikeya-murugan|culto de Murugan]], el *Paripāṭal* y el *Tirumurukāṟṟuppaṭai* sitúan a la deidad en la poesía tamil. [[hinduismo/deidades-i/hanuman|Hanuman]] aparece en episodios del *Ramayana* y en el himno *Hanumān Cālīsā*. El *Devīmāhātmya* reúne escenas de [[hinduismo/deidades-i/durga|Durgā]] y [[hinduismo/deidades-i/kali|Kālī]] y circula como texto de recitación. [371, 393, 394, 395, 396]
+
 
 ## Fuentes
 
@@ -1436,3 +1444,7 @@ El [[hinduismo/deidades-i/los-diez-avatares-de-vishnu|daśāvatāra]] se ordena 
 390. Philip Lutgendorf. [The Life of a Text: Performing the Ramcaritmanas of Tulsidas](https://www.ucpress.edu/books/the-life-of-a-text/pdf).
 391. Paul B. Courtright. [Gaṇeśa: Lord of Obstacles, Lord of Beginnings](https://obnb.uk/p11946156-ganesa-lord-of-obstacles-lord-of-beginnings).
 392. Greg Bailey, trad. [Gaṇeśapurāna, traducción, notas e índice](https://catalogue.bnf.fr/ark%3A/12148/cb41227838z).
+393. Project Madurai. [Paripāṭal y Paripāṭal Tiraṭṭu, edición electrónica tamil](https://www.projectmadurai.org/pm_etexts/utf8/pmuni0087.html).
+394. Project Madurai. [Tirumurukāṟṟuppaṭai, edición electrónica tamil](https://www.projectmadurai.org/pm_etexts/utf8/pmuni0067.html).
+395. Philip Lutgendorf. [Hanuman Chalisa, apéndice de Hanuman’s Tale](https://academic.oup.com/book/36076/chapter-abstract/313187216).
+396. Thomas B. Coburn. [Encountering the Goddess: A Translation of the Devī-māhātmya and a Study of Its Interpretation](https://wellcomecollection.org/works/bg6s96v2).

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="270" viewBox="0 0 900 270" role="img" aria-labelledby="tit desc">
+<title id="tit">Cómo reconocer las imágenes</title><desc id="desc">Rasgos basados en Clothey y en los catálogos del Metropolitan Museum. [1, 8, 9]</desc>
+<rect width="900" height="270" fill="#f8f6ef"/><rect x="16" y="16" width="868" height="238" fill="none" stroke="#cbc5b6"/>
+<path d="M37 84H863" stroke="#65552c" stroke-width="2"/><text x="39" y="62" fill="#22252c" font-family="Georgia, serif" font-size="29">Cómo reconocer las imágenes</text>
+<path d="M40 105v118" stroke="#65552c" stroke-width="3"/>
+<text x="52" y="122" fill="#65552c" font-family="Arial, sans-serif" font-size="13" font-weight="bold">ATRIBUTO</text>
+<text x="52" y="151" fill="#22252c" font-family="Georgia, serif" font-size="18">Lanza vél</text>
+<text x="52" y="173" fill="#373a45" font-family="Arial, sans-serif" font-size="14">Asocia protección y victoria.</text>
+<path d="M320 105v118" stroke="#65552c" stroke-width="3"/>
+<text x="332" y="122" fill="#65552c" font-family="Arial, sans-serif" font-size="13" font-weight="bold">MONTURA</text>
+<text x="332" y="151" fill="#22252c" font-family="Georgia, serif" font-size="18">Pavo real</text>
+<text x="332" y="173" fill="#373a45" font-family="Arial, sans-serif" font-size="14">Visible junto a algunas formas.</text>
+<path d="M600 105v118" stroke="#65552c" stroke-width="3"/>
+<text x="612" y="122" fill="#65552c" font-family="Arial, sans-serif" font-size="13" font-weight="bold">FAMILIA</text>
+<text x="612" y="151" fill="#22252c" font-family="Georgia, serif" font-size="18">Somāskanda</text>
+<text x="612" y="173" fill="#373a45" font-family="Arial, sans-serif" font-size="14">El hijo se sitúa entre Śiva y Umā.</text>
+</svg>

@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="270" viewBox="0 0 900 270" role="img" aria-labelledby="tit desc">
+<title id="tit">El recorrido de una imagen festiva</title><desc id="desc">Proceso documentado en el expediente de Calcuta y la investigación de McDermott. [6, 10]</desc>
+<rect width="900" height="270" fill="#f8f6ef"/><rect x="16" y="16" width="868" height="238" fill="none" stroke="#cbc5b6"/>
+<path d="M37 84H863" stroke="#85463e" stroke-width="2"/><text x="39" y="62" fill="#22252c" font-family="Georgia, serif" font-size="29">El recorrido de una imagen festiva</text>
+<path d="M40 105v118" stroke="#85463e" stroke-width="3"/>
+<text x="52" y="122" fill="#85463e" font-family="Arial, sans-serif" font-size="13" font-weight="bold">TALLER</text>
+<text x="52" y="151" fill="#22252c" font-family="Georgia, serif" font-size="18">Modelado y acabado</text>
+<text x="52" y="173" fill="#373a45" font-family="Arial, sans-serif" font-size="14">Estructura, arcilla y pintura.</text>
+<path d="M320 105v118" stroke="#85463e" stroke-width="3"/>
+<text x="332" y="122" fill="#85463e" font-family="Arial, sans-serif" font-size="13" font-weight="bold">PAṆḌĀL</text>
+<text x="332" y="151" fill="#22252c" font-family="Georgia, serif" font-size="18">Visita y servicio</text>
+<text x="332" y="173" fill="#373a45" font-family="Arial, sans-serif" font-size="14">El recinto organiza la atención</text>
+<text x="332" y="190" fill="#373a45" font-family="Arial, sans-serif" font-size="14">pública.</text>
+<path d="M600 105v118" stroke="#85463e" stroke-width="3"/>
+<text x="612" y="122" fill="#85463e" font-family="Arial, sans-serif" font-size="13" font-weight="bold">DESPEDIDA</text>
+<text x="612" y="151" fill="#22252c" font-family="Georgia, serif" font-size="18">Traslado e inmersión</text>
+<text x="612" y="173" fill="#373a45" font-family="Arial, sans-serif" font-size="14">Cierra el ciclo de la imagen</text>
+<text x="612" y="190" fill="#373a45" font-family="Arial, sans-serif" font-size="14">temporal.</text>
+</svg>

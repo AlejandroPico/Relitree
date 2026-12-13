@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="270" viewBox="0 0 900 270" role="img" aria-labelledby="tit desc">
+<title id="tit">Voces de la canción bengalí</title><desc id="desc">Esquema de las relaciones estudiadas en la poesía devocional por McDermott. [3, 4]</desc>
+<rect width="900" height="270" fill="#f8f6ef"/><rect x="16" y="16" width="868" height="238" fill="none" stroke="#cbc5b6"/>
+<path d="M37 84H863" stroke="#56517c" stroke-width="2"/><text x="39" y="62" fill="#22252c" font-family="Georgia, serif" font-size="29">Voces de la canción bengalí</text>
+<path d="M40 105v118" stroke="#56517c" stroke-width="3"/>
+<text x="52" y="122" fill="#56517c" font-family="Arial, sans-serif" font-size="13" font-weight="bold">NOMBRE</text>
+<text x="52" y="151" fill="#22252c" font-family="Georgia, serif" font-size="18">Śyāmā</text>
+<text x="52" y="173" fill="#373a45" font-family="Arial, sans-serif" font-size="14">Apelación a la diosa oscura.</text>
+<path d="M320 105v118" stroke="#56517c" stroke-width="3"/>
+<text x="332" y="122" fill="#56517c" font-family="Arial, sans-serif" font-size="13" font-weight="bold">VOZ</text>
+<text x="332" y="151" fill="#22252c" font-family="Georgia, serif" font-size="18">Quien habla a la Madre</text>
+<text x="332" y="173" fill="#373a45" font-family="Arial, sans-serif" font-size="14">Pide, pregunta y expresa afecto.</text>
+<path d="M600 105v118" stroke="#56517c" stroke-width="3"/>
+<text x="612" y="122" fill="#56517c" font-family="Arial, sans-serif" font-size="13" font-weight="bold">TRANSMISIÓN</text>
+<text x="612" y="151" fill="#22252c" font-family="Georgia, serif" font-size="18">Śyāmāsaṅgīt</text>
+<text x="612" y="173" fill="#373a45" font-family="Arial, sans-serif" font-size="14">Canciones, cancioneros y</text>
+<text x="612" y="190" fill="#373a45" font-family="Arial, sans-serif" font-size="14">grabaciones.</text>
+</svg>

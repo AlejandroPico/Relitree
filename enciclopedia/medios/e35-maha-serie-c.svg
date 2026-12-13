@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="270" viewBox="0 0 900 270" role="img" aria-labelledby="tit desc">
+<title id="tit">Palabra, música y bienestar</title><desc id="desc">Últimas dos formas de la enumeración presentada en el artículo. [1, 2, 3]</desc>
+<rect width="900" height="270" fill="#f8f6ef"/><rect x="16" y="16" width="868" height="238" fill="none" stroke="#cbc5b6"/>
+<path d="M37 84H863" stroke="#466564" stroke-width="2"/><text x="39" y="62" fill="#22252c" font-family="Georgia, serif" font-size="29">Palabra, música y bienestar</text>
+<path d="M40 105v118" stroke="#466564" stroke-width="3"/>
+<text x="52" y="122" fill="#466564" font-family="Arial, sans-serif" font-size="13" font-weight="bold">9</text>
+<text x="52" y="151" fill="#22252c" font-family="Georgia, serif" font-size="18">Mātaṅgī</text>
+<text x="52" y="173" fill="#373a45" font-family="Arial, sans-serif" font-size="14">Habla, música y límites rituales.</text>
+<path d="M320 105v118" stroke="#466564" stroke-width="3"/>
+<text x="332" y="122" fill="#466564" font-family="Arial, sans-serif" font-size="13" font-weight="bold">10</text>
+<text x="332" y="151" fill="#22252c" font-family="Georgia, serif" font-size="18">Kamalā</text>
+<text x="332" y="173" fill="#373a45" font-family="Arial, sans-serif" font-size="14">Loto, agua y abundancia.</text>
+</svg>
