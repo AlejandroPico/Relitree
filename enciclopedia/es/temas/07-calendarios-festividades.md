@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 5853
+palabras: 5909
 fuentes:
   - "https://books.google.com/books?vid=ISBN0521438780"
   - "https://academic.oup.com/book/36659"
@@ -329,6 +329,10 @@ fuentes:
   - "https://oi.uchicago.edu/sites/default/files/uploads/shared/docs/oip50.pdf"
   - "https://www.iranicaonline.org/articles/gadir-komm-/"
   - "https://www.bloomsbury.com/uk/pilgrims-and-sultans-9781780767710/"
+  - "https://publishing.cdlib.org/ucpressebooks/public/book/many-ramayanas-the-diversity-of-a-narrative-tradition-in-south-asia.html"
+  - "https://ich.unesco.org/en/RL/ramlila-the-traditional-performance-of-the-ramayana-00110"
+  - "https://doi.org/10.1093/obo/9780195399318-0043"
+  - "https://iucat.iu.edu/iue/1582013"
 ---
 
 # Calendarios y festividades del mundo
@@ -891,6 +895,11 @@ Para los [[sabeos-harran|Sabeos de Harrán]], las listas de fiestas transmitidas
 
 En los calendarios del [[hinduismo|hinduismo]], el *tithi* es una unidad definida por la diferencia angular entre las posiciones de la Luna y el Sol. La regla local permite determinar el día civil de una festividad. Diwali, Durgā Pūjā y Kumbh Melā se estudian atendiendo al lugar, las prácticas y las fuentes de cómputo. El registro patrimonial de Calcuta describe la elaboración de imágenes, las instalaciones temporales y la inmersión en Durgā Pūjā. [313, 314, 315, 316, 317]
 
+## La epopeya representada y la fecha del voto
+
+La *Ramlila* adapta el [[hinduismo/fundamentos/el-ramayana|Ramayana]] a ciclos locales de representación que se relacionan en muchos casos con Dussehra. Secciones de [[hinduismo/fundamentos/los-puranas|los Puranas]] explican observancias para momentos determinados y ofrecen relatos que se escuchan durante el rito. El día del calendario, la duración de la función y el episodio representado son datos distintos al comparar una fiesta. [318, 319, 320, 321]
+
+
 ## Fuentes
 
 - U.S. Naval Observatory. [Introduction to Calendars](https://aa.usno.navy.mil/faq/calendars).
@@ -1233,3 +1242,7 @@ En los calendarios del [[hinduismo|hinduismo]], el *tithi* es una unidad definid
 315. UNESCO. [Kumbh Mela](https://ich.unesco.org/en/RL/kumbh-mela-01258).
 316. Encyclopaedia Britannica. [Diwali](https://www.britannica.com/topic/Diwali-Hindu-festival).
 317. UNESCO. [Durga Puja in Kolkata](https://ich.unesco.org/en/RL/durga-puja-in-kolkata-00703).
+318. Paula Richman, ed. [Many Ramayanas: The Diversity of a Narrative Tradition in South Asia](https://publishing.cdlib.org/ucpressebooks/public/book/many-ramayanas-the-diversity-of-a-narrative-tradition-in-south-asia.html).
+319. UNESCO. [Ramlila, representación tradicional del Ramayana](https://ich.unesco.org/en/RL/ramlila-the-traditional-performance-of-the-ramayana-00110).
+320. Greg Bailey. [Purāṇas, Oxford Bibliographies](https://doi.org/10.1093/obo/9780195399318-0043).
+321. Ludo Rocher. [The Purāṇas](https://iucat.iu.edu/iue/1582013).

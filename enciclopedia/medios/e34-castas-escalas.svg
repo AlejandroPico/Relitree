@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="270" viewBox="0 0 900 270" role="img" aria-labelledby="tit desc">
+<title id="tit">Tres escalas de clasificación</title><desc id="desc">Diferencias de alcance entre modelo normativo, pertenencia social y categoría pública. [1,2,3,10]</desc>
+<rect width="900" height="270" fill="#f8f6ef"/><rect x="16" y="16" width="868" height="238" fill="none" stroke="#cbc5b6"/>
+<path d="M37 84H863" stroke="#52674d" stroke-width="2"/><text x="39" y="62" fill="#22252c" font-family="Georgia, serif" font-size="29">Tres escalas de clasificación</text>
+<path d="M40 105v118" stroke="#52674d" stroke-width="3"/>
+<text x="52" y="122" fill="#52674d" font-family="Arial, sans-serif" font-size="13" font-weight="bold">MODELO</text>
+<text x="52" y="151" fill="#22252c" font-family="Georgia, serif" font-size="18">Varṇa</text>
+<text x="52" y="173" fill="#373a45" font-family="Arial, sans-serif" font-size="14">Órdenes de un esquema amplio</text>
+<path d="M320 105v118" stroke="#52674d" stroke-width="3"/>
+<text x="332" y="122" fill="#52674d" font-family="Arial, sans-serif" font-size="13" font-weight="bold">COMUNIDAD</text>
+<text x="332" y="151" fill="#22252c" font-family="Georgia, serif" font-size="18">Jāti</text>
+<text x="332" y="173" fill="#373a45" font-family="Arial, sans-serif" font-size="14">Grupos situados de nacimiento</text>
+<path d="M600 105v118" stroke="#52674d" stroke-width="3"/>
+<text x="612" y="122" fill="#52674d" font-family="Arial, sans-serif" font-size="13" font-weight="bold">ADMINISTRACIÓN</text>
+<text x="612" y="151" fill="#22252c" font-family="Georgia, serif" font-size="18">Listas oficiales</text>
+<text x="612" y="173" fill="#373a45" font-family="Arial, sans-serif" font-size="14">Finalidad y territorio definidos</text>
+</svg>

@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 6165
+palabras: 6225
 fuentes:
   - "https://fid4sa-repository.ub.uni-heidelberg.de/110/1/VedicCanon_1997.pdf"
   - "https://vedicheritage.gov.in/introduction/"
@@ -396,6 +396,11 @@ fuentes:
   - "https://www.routledge.com/The-First-Dynasty-of-Islam-The-Umayyad-Caliphate-AD-661750/Hawting/p/book/9780415240734"
   - "https://www.iranicaonline.org/articles/gayba/"
   - "https://press.princeton.edu/books/paperback/9780691138381/jihad-in-islamic-history"
+  - "https://ld.ochsonline.org/course/dharma/"
+  - "https://www.cambridge.org/core/elements/karma-and-rebirth-in-hinduism/93C67F86CB4CA592A37E8BBD96F18018"
+  - "https://academic.oup.com/edited-volume/34387/chapter-abstract/291605666"
+  - "https://academic.oup.com/book/8791"
+  - "https://www.cambridge.org/core/books/abs/caste-society-and-politics-in-india-from-the-eighteenth-century-to-the-modern-age/historical-origins-of-a-caste-society/801DB02277ABFFE46A70193AF00D3D36"
 ---
 
 # Glosario general
@@ -1092,6 +1097,11 @@ Tekke designa una casa de una orden sufí. Se usa también el árabe zawiya, com
 
 **Dharma.** Conducta, deber, norma u orden, según la tradición y el pasaje. En la Gita se discute en relación con obligaciones en conflicto y una disciplina de la acción. Véanse [[hinduismo|El hinduismo por épocas]] y [[hinduismo/fundamentos/mahabharata-y-bhagavad-gita|La Bhagavad Gita]]. [366, 373] [368, 374]
 
+## Dharma, karma, samsara, moksha, varna y jāti
+
+[[hinduismo/fundamentos/dharma-karma-samsara-y-moksha|Dharma]] puede designar deber, orden o enseñanza. *Karma* remite a la acción y sus efectos, *samsara* a la continuidad de las existencias condicionadas y *moksha* a la liberación. En [[hinduismo/fundamentos/castas-y-varnas|Castas y varnas]], *varṇa* remite a los órdenes de una clasificación amplia y *jāti* a grupos sociales concretos de nacimiento. Las traducciones se ajustan al pasaje, la escuela y el período. [375, 376, 377, 378, 379]
+
+
 ## Fuentes
 
 - Relitree. [Guía para agentes y colaboradores](https://github.com/AlejandroPico/Relitree/blob/main/agentes.md).
@@ -1500,3 +1510,8 @@ Tekke designa una casa de una orden sufí. Se usa también el árabe zawiya, com
 372. Stanford Encyclopedia of Philosophy. [Śaṅkara](https://plato.stanford.edu/entries/shankara/).
 373. Gavin Flood, ed. [The Oxford History of Hinduism: Hindu Practice](https://academic.oup.com/book/36659).
 374. Angelika Malinar. [The Doctrines of the Bhagavadgītā, resumen sistemático](https://www.cambridge.org/core/books/abs/bhagavadgita/doctrines-of-the-bhagavadgita-summary-and-systematic-considerations/2B1C54C0D8D0170DF67FEEE11F505F0B).
+375. Oxford Centre for Hindu Studies. [Dharma, usos, deberes y fines de la vida](https://ld.ochsonline.org/course/dharma/).
+376. Swami Medhananda. [Karma and Rebirth in Hinduism](https://www.cambridge.org/core/elements/karma-and-rebirth-in-hinduism/93C67F86CB4CA592A37E8BBD96F18018).
+377. Oxford Handbook of Eschatology. [Hindu Eschatology](https://academic.oup.com/edited-volume/34387/chapter-abstract/291605666).
+378. Patrick Olivelle y Donald R. Davis Jr., eds. [Hindu Law: A New History of Dharmaśāstra](https://academic.oup.com/book/8791).
+379. Susan Bayly. [Historical Origins of a ‘Caste Society’](https://www.cambridge.org/core/books/abs/caste-society-and-politics-in-india-from-the-eighteenth-century-to-the-modern-age/historical-origins-of-a-caste-society/801DB02277ABFFE46A70193AF00D3D36).

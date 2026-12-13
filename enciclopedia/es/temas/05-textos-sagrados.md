@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 6453
+palabras: 6511
 fuentes:
   - "https://obnb.uk/p16707532-the-rigveda-the-earliest-religious-poetry-of-india"
   - "https://fid4sa-repository.ub.uni-heidelberg.de/110/1/VedicCanon_1997.pdf"
@@ -386,6 +386,11 @@ fuentes:
   - "https://www.cambridge.org/core/journals/international-journal-of-middle-east-studies/article/abs/reexamination-of-three-current-explanations-for-almamuns-introduction-of-the-mihna/7DC51FB0E209B4FBEB7F5EF16B4CA230"
   - "https://www.iranicaonline.org/articles/sahifa-al-sajjadiya/"
   - "https://corpus.quran.com/"
+  - "https://press.princeton.edu/books/ebook/9780691225029/the-ramayana-of-valmiki"
+  - "https://edblogs.columbia.edu/worldepics/project/ramayana/"
+  - "https://publishing.cdlib.org/ucpressebooks/public/book/many-ramayanas-the-diversity-of-a-narrative-tradition-in-south-asia.html"
+  - "https://doi.org/10.1093/obo/9780195399318-0043"
+  - "https://brill.com/display/book/9789004277137/BP000001.pdf"
 ---
 
 # Textos sagrados del mundo comparados
@@ -978,6 +983,11 @@ Los [[sabeos-harran|Sabeos de Harrán]] se conocen mediante géneros que incluye
 
 Las [[hinduismo/fundamentos/las-upanishads|Upanishads]] pertenecen a la transmisión védica e incluyen diálogos como los de Maitreyī y Gārgī. La [[hinduismo/fundamentos/mahabharata-y-bhagavad-gita|Bhagavad Gita]] se transmitió dentro del Mahabharata y también como unidad para la recitación y el comentario. Distinguir manuscrito, edición crítica y uso ritual ayuda a situar la autoridad de cada forma de lectura. [366, 367] [368, 369, 370]
 
+## Ramayanas y Puranas en circulación
+
+El [[hinduismo/fundamentos/el-ramayana|Ramayana]] permite comparar una edición crítica de Vālmīki con obras en tamil, avadhi y otras lenguas, y con el teatro religioso. En [[hinduismo/fundamentos/los-puranas|Los Puranas]] una misma obra circula por recensiones y secciones con usos diferenciados, desde el relato dinástico hasta la guía ritual vinculada a un lugar. Para citar un pasaje conviene identificar versión, capítulo y soporte. [371, 372, 373, 374, 375]
+
+
 ## Fuentes
 
 - UNESCO. [Tradition of Vedic chanting](https://ich.unesco.org/en/RL/vedic-chanting-00062).
@@ -1375,3 +1385,8 @@ Las [[hinduismo/fundamentos/las-upanishads|Upanishads]] pertenecen a la transmis
 368. Bhandarkar Oriental Research Institute. [Mahabharata, edición crítica](https://bori.ac.in/department/mahabharata/).
 369. Angelika Malinar. [The Bhagavadgita: Doctrines and Contexts](https://www.cambridge.org/core/books/the-bhagavadgita/00C8D5013B722B2C1604160FFFDC54D0).
 370. Heritage IIT Kanpur. [Gita Supersite, texto y comentarios](https://heritage.iitk.ac.in/gitasupersite).
+371. Robert P. Goldman y Sally J. Sutherland Goldman. [The Rāmāyaṇa of Vālmīki: The Complete English Translation](https://press.princeton.edu/books/ebook/9780691225029/the-ramayana-of-valmiki).
+372. Universidad de Columbia, World Epics. [Ramayana, ediciones críticas y adaptaciones](https://edblogs.columbia.edu/worldepics/project/ramayana/).
+373. Paula Richman, ed. [Many Ramayanas: The Diversity of a Narrative Tradition in South Asia](https://publishing.cdlib.org/ucpressebooks/public/book/many-ramayanas-the-diversity-of-a-narrative-tradition-in-south-asia.html).
+374. Greg Bailey. [Purāṇas, Oxford Bibliographies](https://doi.org/10.1093/obo/9780195399318-0043).
+375. Hans T. Bakker, Peter C. Bisschop y Yuko Yokochi. [The Skandapurāṇa, III, edición crítica e introducción](https://brill.com/display/book/9789004277137/BP000001.pdf).

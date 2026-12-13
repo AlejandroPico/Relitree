@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 5927
+palabras: 5993
 fuentes:
   - "https://academic.oup.com/book/50014/chapter-abstract/422709244"
   - "https://gretil.sub.uni-goettingen.de/gretil.htm"
@@ -341,6 +341,10 @@ fuentes:
   - "https://collections.qm.org.qa/en/objects/umayyad-dinar-g1"
   - "https://www.metmuseum.org/es/essays/the-art-of-the-fatimid-period-909-1171"
   - "https://www.islam.museum/en/event/aqsa-minbar-nur-al-din/"
+  - "https://press.princeton.edu/books/ebook/9780691225029/the-ramayana-of-valmiki"
+  - "https://www.metmuseum.org/art/collection/search/454344"
+  - "https://www.metmuseum.org/art/collection/search/909649"
+  - "https://wellcomecollection.org/works/bg6s96v2"
 ---
 
 # Simbología religiosa comparada
@@ -895,6 +899,11 @@ En [[hinduismo|el hinduismo]], la grafía devanagari de *oṃ* puede funcionar c
 
 El Naṭarāja muestra a Śiva como señor de la danza. En bronces de época Chola se identifican atributos y posturas a partir del conjunto. La imagen destinada a un recorrido ritual puede adquirir usos diferentes de una pieza estudiada y presentada en un museo. [323, 324, 325, 326]
 
+## Atributos e imágenes en las narraciones hindúes
+
+En el [[hinduismo/fundamentos/el-ramayana|Ramayana]], las sandalias, el anillo y la joya funcionan como señales de reconocimiento. Las representaciones de [[hinduismo/fundamentos/los-puranas|los Puranas]] pueden condensar un episodio en un atributo, como un arma de la Diosa, o mostrar varios momentos del relato en un mismo espacio, como la victoria de Kṛṣṇa sobre Kāliya. La identificación mejora cuando se añade el testimonio de procedencia o el inventario de la obra. [327, 328, 329, 330]
+
+
 ## Fuentes
 
 - The Metropolitan Museum of Art. [The Art of South and Southeast Asia: A Resource for Educators](https://resources.metmuseum.org/resources/metpublications/pdf/The_Art_of_South_and_Southeast_Asia_A_Resource_for_Educators.pdf). Apartados de iconografía budista.
@@ -1247,3 +1256,7 @@ El Naṭarāja muestra a Śiva como señor de la danza. En bronces de época Cho
 324. Centro del Patrimonio Mundial de la UNESCO. [Grandes templos vivientes de la dinastía Chola](https://whc.unesco.org/es/list/250/).
 325. UNESCO. [Great Living Chola Temples, la práctica ritual como patrimonio](https://www.unesco.org/en/articles/great-living-chola-temples).
 326. The Metropolitan Museum of Art. [Śiva como señor de la danza, Naṭarāja](https://www.metmuseum.org/art/collection/search/39328).
+327. Robert P. Goldman y Sally J. Sutherland Goldman. [The Rāmāyaṇa of Vālmīki: The Complete English Translation](https://press.princeton.edu/books/ebook/9780691225029/the-ramayana-of-valmiki).
+328. The Metropolitan Museum of Art. [Rama recibe a Sugriva y Jambavat, folio de un Ramayana](https://www.metmuseum.org/art/collection/search/454344).
+329. The Metropolitan Museum of Art. [Krishna subduing Kaliya, objeto 2024.332](https://www.metmuseum.org/art/collection/search/909649).
+330. Thomas B. Coburn. [Encountering the Goddess: A Translation of the Devī-māhātmya and a Study of Its Interpretation](https://wellcomecollection.org/works/bg6s96v2).

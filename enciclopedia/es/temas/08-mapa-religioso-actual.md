@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 5982
+palabras: 6040
 fuentes:
   - "https://www.pewresearch.org/religion/2025/06/09/hindu-population-change/"
   - "https://pluralism.org/hinduism"
@@ -382,6 +382,9 @@ fuentes:
   - "https://academic.oup.com/book/8441"
   - "https://press.umich.edu/Books/T/The-Most-Noble-of-People"
   - "https://doi.org/10.1017/S0020743800033602"
+  - "https://www.cambridge.org/core/books/abs/caste-society-and-politics-in-india-from-the-eighteenth-century-to-the-modern-age/historical-origins-of-a-caste-society/801DB02277ABFFE46A70193AF00D3D36"
+  - "https://www.legislative.gov.in/static/uploads/2025/07/359f70a69695affb9d72f8393102bd2e.pdf"
+  - "https://www.pewresearch.org/religion/2021/06/29/attitudes-about-caste/"
 ---
 
 # Mapa religioso actual: demografía y tendencias
@@ -934,6 +937,11 @@ En [[hanif|Hanifismo]] se localizan biografías atribuidas al Hiyaz y los contex
 
 Pew Research Center estima que en 2020 había cerca de 1.200 millones de hindúes, de los que aproximadamente el 95 % residía en la India. La estimación, publicada en 2025, mide afiliación religiosa y permite situar las comunidades de Nepal, Bangladés y las diásporas en el mismo año de referencia. Los censos y encuestas difieren en su capacidad para identificar corrientes internas. Véase [[hinduismo|El hinduismo por épocas]]. [363, 364]
 
+## Población, adscripción social y tradición religiosa
+
+El estudio de [[hinduismo/fundamentos/castas-y-varnas|castas y varnas]] distingue el esquema de cuatro órdenes, las comunidades de nacimiento y las categorías oficiales de India. Una encuesta de identidad de casta y otra de pertenencia religiosa responden preguntas diferentes. Para combinar resultados es necesario indicar lugar, año, modo de identificación y población de referencia, especialmente cuando el estudio incluye varias religiones. [365, 366, 367]
+
+
 ## Fuentes
 
 - Conrad Hackett y colaboradores. [How the Global Religious Landscape Changed From 2010 to 2020](https://www.pewresearch.org/religion/2025/06/09/how-the-global-religious-landscape-changed-from-2010-to-2020/). Pew Research Center, 2025.
@@ -1327,3 +1335,6 @@ Pew Research Center estima que en 2020 había cerca de 1.200 millones de hindúe
 
 363. Pew Research Center. [Hindu Population Change, 2010–2020](https://www.pewresearch.org/religion/2025/06/09/hindu-population-change/).
 364. The Pluralism Project, Universidad de Harvard. [Hinduism](https://pluralism.org/hinduism).
+365. Susan Bayly. [Historical Origins of a ‘Caste Society’](https://www.cambridge.org/core/books/abs/caste-society-and-politics-in-india-from-the-eighteenth-century-to-the-modern-age/historical-origins-of-a-caste-society/801DB02277ABFFE46A70193AF00D3D36).
+366. Gobierno de la India. [The Constitution of India, texto consolidado](https://www.legislative.gov.in/static/uploads/2025/07/359f70a69695affb9d72f8393102bd2e.pdf).
+367. Pew Research Center. [Attitudes about caste in India, 2021](https://www.pewresearch.org/religion/2021/06/29/attitudes-about-caste/).

@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 6026
+palabras: 6080
 fuentes:
   - "https://fid4sa-repository.ub.uni-heidelberg.de/110/1/VedicCanon_1997.pdf"
   - "https://ich.unesco.org/en/RL/vedic-chanting-00062"
@@ -431,6 +431,12 @@ fuentes:
   - "https://doi.org/10.1093/jis/etac001"
   - "https://geniza.princeton.edu/en/about/faq/"
   - "https://www.si.edu/object/siris_sil_891978"
+  - "https://press.princeton.edu/books/ebook/9780691225029/the-ramayana-of-valmiki"
+  - "https://press.princeton.edu/books/ebook/9781400884551/the-ramayana-of-valmiki-an-epic-of-ancient-india-volume-i-pdf"
+  - "https://doi.org/10.1093/obo/9780195399318-0043"
+  - "https://brill.com/display/book/9789004277137/BP000001.pdf"
+  - "https://www.cambridge.org/core/books/abs/caste-society-and-politics-in-india-from-the-eighteenth-century-to-the-modern-age/historical-origins-of-a-caste-society/801DB02277ABFFE46A70193AF00D3D36"
+  - "https://doi.org/10.1515/9781400840946"
 ---
 
 # Historia del estudio de las religiones
@@ -1003,6 +1009,11 @@ El estudio de [[hinduismo/fundamentos/los-vedas|los Vedas]] coteja transmisión 
 
 La edición crítica del [[hinduismo/fundamentos/mahabharata-y-bhagavad-gita|Mahabharata]] publicada por el Bhandarkar Oriental Research Institute ofrece un texto establecido y un aparato con variantes. Su cotejo documenta la transmisión manuscrita y permite reconocer el alcance de una diferencia entre recensiones, traducciones o reelaboraciones de la epopeya. [406, 407, 408, 409]
 
+## Testimonios, categorías y comparaciones en el hinduismo
+
+La edición crítica de [[hinduismo/fundamentos/el-ramayana|El Ramayana]], los manuscritos de [[hinduismo/fundamentos/los-puranas|Los Puranas]] y las fuentes de [[hinduismo/fundamentos/castas-y-varnas|Castas y varnas]] ilustran tres problemas de método. Una variante textual depende de su testimonio. Un pasaje de una compilación necesita fecharse por separado. Una regla jerárquica se coteja con archivos y experiencias situadas para valorar sus efectos históricos. [410, 411, 412, 413, 414, 415]
+
+
 ## Fuentes
 
 - Talal Asad. [Genealogies of Religion](https://www.press.jhu.edu/books/title/1644/genealogies-religion). Johns Hopkins University Press, 1993.
@@ -1444,3 +1455,9 @@ La edición crítica del [[hinduismo/fundamentos/mahabharata-y-bhagavad-gita|Mah
 407. John Brockington. [The Sanskrit Epics](https://www.degruyterbrill.com/de/document/isbn/9789004492677/html).
 408. J. A. B. van Buitenen. [The Mahabharata, Volume 1: The Book of the Beginning](https://press.uchicago.edu/ucp/books/book/chicago/M/bo5948252.html).
 409. Alf Hiltebeitel. [Rethinking the Mahabharata: A Reader’s Guide to the Education of the Dharma King](https://press.uchicago.edu/ucp/books/book/chicago/R/bo3646303.html).
+410. Robert P. Goldman y Sally J. Sutherland Goldman. [The Rāmāyaṇa of Vālmīki: The Complete English Translation](https://press.princeton.edu/books/ebook/9780691225029/the-ramayana-of-valmiki).
+411. Robert P. Goldman. [The Rāmāyaṇa of Vālmīki, I: Bālakāṇḍa y estudio introductorio](https://press.princeton.edu/books/ebook/9781400884551/the-ramayana-of-valmiki-an-epic-of-ancient-india-volume-i-pdf).
+412. Greg Bailey. [Purāṇas, Oxford Bibliographies](https://doi.org/10.1093/obo/9780195399318-0043).
+413. Hans T. Bakker, Peter C. Bisschop y Yuko Yokochi. [The Skandapurāṇa, III, edición crítica e introducción](https://brill.com/display/book/9789004277137/BP000001.pdf).
+414. Susan Bayly. [Historical Origins of a ‘Caste Society’](https://www.cambridge.org/core/books/abs/caste-society-and-politics-in-india-from-the-eighteenth-century-to-the-modern-age/historical-origins-of-a-caste-society/801DB02277ABFFE46A70193AF00D3D36).
+415. Nicholas B. Dirks. [Castes of Mind: Colonialism and the Making of Modern India](https://doi.org/10.1515/9781400840946).

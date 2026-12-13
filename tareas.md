@@ -4,6 +4,8 @@ El registro de entregas recoge el trabajo incorporado. Las fases pendientes deta
 
 ## Registro de entregas
 
+- [x] Relitree 1.8.57. Entrega 34.2 con [El Ramayana](enciclopedia/es/religiones/hinduismo/fundamentos/el-ramayana.md), [Los Puranas](enciclopedia/es/religiones/hinduismo/fundamentos/los-puranas.md), [Dharma, karma, samsara y moksha](enciclopedia/es/religiones/hinduismo/fundamentos/dharma-karma-samsara-y-moksha.md), [Castas y varnas](enciclopedia/es/religiones/hinduismo/fundamentos/castas-y-varnas.md). Ocho de doce entradas de E34. E01 actualizado en textos, simbología, calendarios, mapa, historiografía y glosario. La siguiente entrada es Las seis escuelas filosóficas.
+
 - [x] Relitree 1.8.56. Entrega 34.1 con [Hinduismo (artículo principal, por épocas)](enciclopedia/es/religiones/hinduismo.md), [Los Vedas](enciclopedia/es/religiones/hinduismo/fundamentos/los-vedas.md), [Las Upanishads](enciclopedia/es/religiones/hinduismo/fundamentos/las-upanishads.md), [El Mahabharata y la Bhagavad Gita](enciclopedia/es/religiones/hinduismo/fundamentos/mahabharata-y-bhagavad-gita.md). Cuatro de doce entradas de E34. E01 actualizado en textos, simbología, calendarios, mapa, historiografía y glosario. La siguiente entrada es El Ramayana.
 
 - [x] Relitree 1.8.55. Panel vertical, fichas pulsables y compresión del espacio configurable por agrupación y subcategoría.

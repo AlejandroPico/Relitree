@@ -1,7 +1,7 @@
 ---
 estado: completo
 fase: E34
-palabras: 10098
+palabras: 10159
 titulo_indice: Hinduismo
 ficha_resumen: {"Atlas": "Hinduismo clásico y continuidad por épocas", "Marco histórico": "Subcontinente indio y redes regionales y transnacionales", "Textos": "Vedas, Upanishads, epopeyas, Puranas y tradiciones de culto", "Formas de práctica": "Ritual doméstico y de templo, peregrinación, yoga y devoción", "Afiliación mundial": "Cerca de 1.200 millones en 2020, según Pew Research Center"}
 fuentes:
@@ -45,6 +45,12 @@ fuentes:
   - "https://iep.utm.edu/ramanuja/"
   - "https://www.cambridge.org/core/journals/journal-of-the-royal-asiatic-society/article/abs/unhinging-siva-from-the-indus-civilization1/6CAD56C6B8C08AB41179DA07A6E5FBAE"
   - "https://aa.usno.navy.mil/downloads/c15_usb_online.pdf"
+  - "https://press.princeton.edu/books/ebook/9780691225029/the-ramayana-of-valmiki"
+  - "https://publishing.cdlib.org/ucpressebooks/public/book/many-ramayanas-the-diversity-of-a-narrative-tradition-in-south-asia.html"
+  - "https://doi.org/10.1093/obo/9780195399318-0043"
+  - "https://www.cambridge.org/core/elements/karma-and-rebirth-in-hinduism/93C67F86CB4CA592A37E8BBD96F18018"
+  - "https://www.cambridge.org/core/books/abs/caste-society-and-politics-in-india-from-the-eighteenth-century-to-the-modern-age/historical-origins-of-a-caste-society/801DB02277ABFFE46A70193AF00D3D36"
+  - "https://www.legislative.gov.in/static/uploads/2025/07/359f70a69695affb9d72f8393102bd2e.pdf"
 ---
 
 # El hinduismo por épocas
@@ -125,7 +131,7 @@ Una exposición histórica distingue el horizonte polémico de una obra y la cro
   <figcaption>Tres maneras de construir memoria religiosa en el período clásico y después. [8, 9, 10, 11] Elaboración de Relitree.</figcaption>
 </figure>
 
-El [[hinduismo/fundamentos/mahabharata-y-bhagavad-gita|Mahabharata]] y el *Ramayana* ofrecen formas de representar conflictos religiosos mediante historias de familias, juramentos, exilios y batallas. Las dos epopeyas en sánscrito se formaron por etapas y circularon en versiones que afectaron a otras lenguas, al teatro y al culto. El Mahabharata vincula la guerra dinástica con extensas enseñanzas sobre responsabilidad, gobierno, donación y liberación. El Ramayana participa en el desarrollo del relato de Rāma, Sītā, Lakṣmaṇa y Hanumān, con reelaboraciones que atribuyen diferente peso a los personajes y sus decisiones. El conjunto ocupa un lugar intermedio entre el estudio del texto, la práctica devocional y la memoria cultural de ciudades y santuarios. [1, 8, 9, 11, 35]
+El [[hinduismo/fundamentos/mahabharata-y-bhagavad-gita|Mahabharata]] y el [[hinduismo/fundamentos/el-ramayana|Ramayana]] ofrecen formas de representar conflictos religiosos mediante historias de familias, juramentos, exilios y batallas. Las dos epopeyas en sánscrito se formaron por etapas y circularon en versiones que afectaron a otras lenguas, al teatro y al culto. El Mahabharata vincula la guerra dinástica con extensas enseñanzas sobre responsabilidad, gobierno, donación y liberación. El Ramayana participa en el desarrollo del relato de Rāma, Sītā, Lakṣmaṇa y Hanumān, con reelaboraciones que atribuyen diferente peso a los personajes y sus decisiones. El conjunto ocupa un lugar intermedio entre el estudio del texto, la práctica devocional y la memoria cultural de ciudades y santuarios. [1, 8, 9, 11, 35]
 
 La *Bhagavad Gita* sitúa una enseñanza en el diálogo de Arjuna y Kṛṣṇa antes de la batalla. Arjuna anticipa pérdidas familiares y sociales que la victoria difícilmente repararía. Kṛṣṇa argumenta acerca del deber, la acción, la disciplina mental y su propia relación con el orden del mundo. En la recepción, el pasaje se convirtió en fundamento para interpretar el *karma-yoga*, la disciplina de conocer y el amor o devoción al Señor. Las lecturas que acentúan la acción responsable, la entrega religiosa o la renuncia ganan precisión al volver a los cambios de voz y de escena en el diálogo. La épica conserva además consecuencias y lamentos que amplían el marco de la pregunta moral inicial. [6, 9, 10, 11]
 
@@ -353,6 +359,9 @@ El estudio de [[hinduismo/fundamentos/los-vedas|los Vedas]] trata las coleccione
 
 Se pueden seguir en el atlas las entradas [[vedica|Religión védica]], [[brahmanismo|Brahmanismo]], [[smarta|Tradición smārta]], [[sri-vaishnavismo|Śrīvaiṣṇavismo]], [[varkari|Vārkarī]] y [[sijismo|Sijismo]], cada una con su propia localización en el plan. El [[tema:calendarios-festividades|estudio comparativo de calendarios]] ofrece herramientas para distinguir una regla de cómputo, una festividad local y una fecha civil. El [[tema:mapa-religioso-actual|mapa religioso actual]] incluye el año y la definición con los que se estiman afiliaciones. En el [[tema:glosario-general|glosario]], los lemas *śruti*, *smṛti*, *ātman* y *dharma* se pueden consultar junto a las acepciones pertinentes en cada tradición. [1, 4, 6, 8, 14, 20, 25, 30]
 
+[[hinduismo/fundamentos/el-ramayana|El Ramayana]] sigue los siete libros de la tradición sánscrita y sus versiones regionales. [[hinduismo/fundamentos/los-puranas|Los Puranas]] recorre los ciclos, linajes, relatos devocionales y lugares que ordenan esas compilaciones. [[hinduismo/fundamentos/dharma-karma-samsara-y-moksha|Dharma, karma, samsara y moksha]] explica el vocabulario de la acción y la liberación. [[hinduismo/fundamentos/castas-y-varnas|Castas y varnas]] distingue el modelo de los cuatro órdenes, las comunidades concretas y las categorías del Estado indio. [41, 42, 43, 44, 45, 46]
+
+
 ## Fuentes
 
 1. Gavin Flood. [An Introduction to Hinduism](https://books.google.com/books?vid=ISBN0521438780).
@@ -395,3 +404,9 @@ Se pueden seguir en el atlas las entradas [[vedica|Religión védica]], [[brahma
 38. Internet Encyclopedia of Philosophy. [Rāmānuja](https://iep.utm.edu/ramanuja/).
 39. Doris Srinivasan. [Unhinging Śiva from the Indus Civilization](https://www.cambridge.org/core/journals/journal-of-the-royal-asiatic-society/article/abs/unhinging-siva-from-the-indus-civilization1/6CAD56C6B8C08AB41179DA07A6E5FBAE).
 40. Sean E. Urban y P. Kenneth Seidelmann, eds. [Explanatory Supplement to the Astronomical Almanac, calendarios](https://aa.usno.navy.mil/downloads/c15_usb_online.pdf).
+41. Robert P. Goldman y Sally J. Sutherland Goldman. [The Rāmāyaṇa of Vālmīki: The Complete English Translation](https://press.princeton.edu/books/ebook/9780691225029/the-ramayana-of-valmiki).
+42. Paula Richman, ed. [Many Ramayanas: The Diversity of a Narrative Tradition in South Asia](https://publishing.cdlib.org/ucpressebooks/public/book/many-ramayanas-the-diversity-of-a-narrative-tradition-in-south-asia.html).
+43. Greg Bailey. [Purāṇas, Oxford Bibliographies](https://doi.org/10.1093/obo/9780195399318-0043).
+44. Swami Medhananda. [Karma and Rebirth in Hinduism](https://www.cambridge.org/core/elements/karma-and-rebirth-in-hinduism/93C67F86CB4CA592A37E8BBD96F18018).
+45. Susan Bayly. [Historical Origins of a ‘Caste Society’](https://www.cambridge.org/core/books/abs/caste-society-and-politics-in-india-from-the-eighteenth-century-to-the-modern-age/historical-origins-of-a-caste-society/801DB02277ABFFE46A70193AF00D3D36).
+46. Gobierno de la India. [The Constitution of India, texto consolidado](https://www.legislative.gov.in/static/uploads/2025/07/359f70a69695affb9d72f8393102bd2e.pdf).

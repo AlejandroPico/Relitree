@@ -652,14 +652,16 @@ Las primeras entregas cubren los movimientos judíos modernos. Los Saduceos se s
 
 **Entrega 34.1.** Hinduismo por épocas, Los Vedas, Las Upanishads y El Mahabharata y la Bhagavad Gita. Relitree 1.8.56. Actualizados los seis temas de E01.
 
+**Entrega 34.2.** El Ramayana, Los Puranas, Dharma, karma, samsara y moksha, y Castas y varnas. Relitree 1.8.57. Actualizados los seis temas de E01.
+
 - [x] [Hinduismo (artículo principal, por épocas)](es/religiones/hinduismo.md). 10.098 palabras de cuerpo y 11 figuras documentadas.
 - [x] [Los Vedas](es/religiones/hinduismo/fundamentos/los-vedas.md). 5.171 palabras de cuerpo y 3 figuras documentadas.
 - [x] [Las Upanishads](es/religiones/hinduismo/fundamentos/las-upanishads.md). 5.184 palabras de cuerpo y 3 figuras documentadas.
 - [x] [El Mahabharata y la Bhagavad Gita](es/religiones/hinduismo/fundamentos/mahabharata-y-bhagavad-gita.md). 5.247 palabras de cuerpo y 3 figuras documentadas.
-- El Ramayana
-- Los Puranas
-- Dharma, karma, samsara y moksha
-- Castas y varnas
+- [x] [El Ramayana](es/religiones/hinduismo/fundamentos/el-ramayana.md). 5.088 palabras de cuerpo y 3 figuras documentadas.
+- [x] [Los Puranas](es/religiones/hinduismo/fundamentos/los-puranas.md). 5.121 palabras de cuerpo y 3 figuras documentadas.
+- [x] [Dharma, karma, samsara y moksha](es/religiones/hinduismo/fundamentos/dharma-karma-samsara-y-moksha.md). 5.049 palabras de cuerpo y 3 figuras documentadas.
+- [x] [Castas y varnas](es/religiones/hinduismo/fundamentos/castas-y-varnas.md). 5.021 palabras de cuerpo y 3 figuras documentadas.
 - Las seis escuelas filosóficas
 - Templos y arquitectura sagrada
 - Festividades hindúes

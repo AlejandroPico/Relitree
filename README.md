@@ -1,5 +1,9 @@
 # Relitree
 
+**Versión 1.8.57**
+
+La entrega 34.2 publica El Ramayana, Los Puranas, Dharma, karma, samsara y moksha, y Castas y varnas. Los cuatro estudios se abren desde Fundamentos del hinduismo y amplían los seis temas comparativos de E01.
+
 **Versión 1.8.56**
 
 La entrega 34.1 abre E34 con Hinduismo por épocas, Los Vedas, Las Upanishads y El Mahabharata y la Bhagavad Gita. Los tres estudios se abren desde Fundamentos del hinduismo. Se actualizan los seis temas comparativos de E01.

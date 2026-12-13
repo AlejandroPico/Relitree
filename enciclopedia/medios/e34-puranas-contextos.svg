@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="426" viewBox="0 0 900 426" role="img" aria-labelledby="tit desc">
+<title id="tit">La vida pública de un Purana</title><desc id="desc">Del texto a la recitación, el santuario y la pintura. [1,2,3,8]</desc>
+<rect width="900" height="426" fill="#f8f6ef"/><rect x="16" y="16" width="868" height="394" fill="none" stroke="#cbc5b6"/>
+<path d="M37 84H863" stroke="#675b3f" stroke-width="2"/><text x="39" y="62" fill="#22252c" font-family="Georgia, serif" font-size="29">La vida pública de un Purana</text>
+<path d="M40 105v118" stroke="#675b3f" stroke-width="3"/>
+<text x="52" y="122" fill="#675b3f" font-family="Arial, sans-serif" font-size="13" font-weight="bold">TEXTO</text>
+<text x="52" y="151" fill="#22252c" font-family="Georgia, serif" font-size="18">Capítulo</text>
+<text x="52" y="173" fill="#373a45" font-family="Arial, sans-serif" font-size="14">Una escena en su secuencia</text>
+<path d="M320 105v118" stroke="#675b3f" stroke-width="3"/>
+<text x="332" y="122" fill="#675b3f" font-family="Arial, sans-serif" font-size="13" font-weight="bold">ESCUCHA</text>
+<text x="332" y="151" fill="#22252c" font-family="Georgia, serif" font-size="18">Recitación</text>
+<text x="332" y="173" fill="#373a45" font-family="Arial, sans-serif" font-size="14">Selección y explicación al público</text>
+<path d="M600 105v118" stroke="#675b3f" stroke-width="3"/>
+<text x="612" y="122" fill="#675b3f" font-family="Arial, sans-serif" font-size="13" font-weight="bold">LUGAR</text>
+<text x="612" y="151" fill="#22252c" font-family="Georgia, serif" font-size="18">Peregrinación</text>
+<text x="612" y="173" fill="#373a45" font-family="Arial, sans-serif" font-size="14">Relato y prácticas de un santuario</text>
+<path d="M40 259v118" stroke="#675b3f" stroke-width="3"/>
+<text x="52" y="276" fill="#675b3f" font-family="Arial, sans-serif" font-size="13" font-weight="bold">IMAGEN</text>
+<text x="52" y="305" fill="#22252c" font-family="Georgia, serif" font-size="18">Pintura</text>
+<text x="52" y="327" fill="#373a45" font-family="Arial, sans-serif" font-size="14">Objetos y gestos de una escena</text>
+</svg>
