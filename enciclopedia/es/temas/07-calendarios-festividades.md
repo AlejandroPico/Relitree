@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 5991
+palabras: 6039
 fuentes:
   - "https://books.google.com/books?vid=ISBN0521438780"
   - "https://academic.oup.com/book/36659"
@@ -342,6 +342,10 @@ fuentes:
   - "https://www.incredibleindia.gov.in/en/festivals-and-events/teej"
   - "https://www.hinduamerican.org/maha-shivaratri"
   - "https://www.tourism.rajasthan.gov.in/content/dam/rajasthan-tourism/english/fairsandfestivals/gangaurfestival2018.pdf"
+  - "https://www.incredibleindia.gov.in/en/festivals-and-events/maharashtra/sri-krishna-janmashtami"
+  - "https://www.incredibleindia.gov.in/en/festivals-and-events/uttar-pradesh/ram-navmi-ayodhya"
+  - "https://ntb.gov.np/en/janakpur-and-vivah-panchami"
+  - "https://www.utsav.gov.in/view-event/ganesh-chaturthi-festival-1"
 ---
 
 # Calendarios y festividades del mundo
@@ -916,6 +920,10 @@ Una *tithi* mide un tramo de la separación angular entre el Sol y la Luna. [[hi
 
 [[hinduismo/deidades-i/brahma-y-sarasvati|Sarasvatī]] recibe culto en Vasant Panchami y en celebraciones meridionales de Navarātri. En [[hinduismo/deidades-i/vishnu-y-lakshmi|el culto a Lakṣmī]] se observan Diwali y votos regionales. [[hinduismo/deidades-i/shiva-y-parvati|Śiva y Pārvatī]] tienen observancias que incluyen Mahāśivarātri, Teej y Gangaur, con diferencias de calendario, participantes y destinatario. [324, 325, 326, 327, 328, 329, 330]
 
+## Nacimiento, matrimonio e instalación de imágenes
+
+Janmāṣṭamī conmemora el nacimiento de [[hinduismo/deidades-i/krishna|Krishna]]. Rāma Navamī y Vivāha Pañcamī sitúan, respectivamente, el nacimiento y el matrimonio en el ciclo de [[hinduismo/deidades-i/rama-y-sita|Rama y Sita]]. [[hinduismo/deidades-i/ganesha|Gaṇeśa Caturthī]] organiza la instalación, atención y despedida de imágenes. Las fechas civiles y el programa se consultan a escala de cada institución. [314, 331, 332, 333, 334]
+
 
 ## Fuentes
 
@@ -1272,3 +1280,7 @@ Una *tithi* mide un tramo de la separación angular entre el Sol y la Luna. [[hi
 328. Ministerio de Turismo de India. [Teej: Celebrating love, devotion, and monsoons](https://www.incredibleindia.gov.in/en/festivals-and-events/teej).
 329. Hindu American Foundation. [Maha Shivaratri](https://www.hinduamerican.org/maha-shivaratri).
 330. Rajasthan Tourism. [Gangaur Festival](https://www.tourism.rajasthan.gov.in/content/dam/rajasthan-tourism/english/fairsandfestivals/gangaurfestival2018.pdf).
+331. Ministerio de Turismo de India. [Sri Krishna Janmashtami, Maharashtra](https://www.incredibleindia.gov.in/en/festivals-and-events/maharashtra/sri-krishna-janmashtami).
+332. Ministerio de Turismo de India. [Ram Navmi Ayodhya](https://www.incredibleindia.gov.in/en/festivals-and-events/uttar-pradesh/ram-navmi-ayodhya).
+333. Nepal Tourism Board. [Janakpur and Vivah Panchami](https://ntb.gov.np/en/janakpur-and-vivah-panchami).
+334. Ministerio de Turismo de India. [Ganesh Chaturthi Festival](https://www.utsav.gov.in/view-event/ganesh-chaturthi-festival-1).

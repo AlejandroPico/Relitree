@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 6608
+palabras: 6664
 fuentes:
   - "https://obnb.uk/p16707532-the-rigveda-the-earliest-religious-poetry-of-india"
   - "https://fid4sa-repository.ub.uni-heidelberg.de/110/1/VedicCanon_1997.pdf"
@@ -402,6 +402,12 @@ fuentes:
   - "https://academic.oup.com/reference/62357/reference-article-abstract/554505118"
   - "https://muse.jhu.edu/book/546"
   - "https://academic.oup.com/jhs/article-abstract/3/1/36/2188849"
+  - "https://doi.org/10.1093/obo/9780195399318-0009"
+  - "https://academic.oup.com/reference/62357/reference-article-abstract/554514874"
+  - "https://orca.cardiff.ac.uk/id/eprint/126550/"
+  - "https://www.ucpress.edu/books/the-life-of-a-text/pdf"
+  - "https://obnb.uk/p11946156-ganesa-lord-of-obstacles-lord-of-beginnings"
+  - "https://catalogue.bnf.fr/ark%3A/12148/cb41227838z"
 ---
 
 # Textos sagrados del mundo comparados
@@ -1006,6 +1012,10 @@ En [[hinduismo/fundamentos/las-seis-escuelas-filosoficas|Las seis escuelas filos
 
 [[hinduismo/deidades-i/brahma-y-sarasvati|Brahma y Sarasvati]] compara himnos védicos y escenas puránicas. [[hinduismo/deidades-i/vishnu-y-lakshmi|Vishnu y Lakshmi]] distingue el himno de los tres pasos y el repertorio de Śrī. [[hinduismo/deidades-i/shiva-y-parvati|Shiva y Parvati]] sitúa el Rudra védico, Umā en la Kena Upanishad y la ascesis de Pārvatī en el *Kumārasambhava*. Cada género hace preguntas distintas sobre una figura divina. [366, 381, 382, 383, 384, 385, 386]
 
+## La selección de un relato y su transmisión
+
+El [[hinduismo/deidades-i/los-diez-avatares-de-vishnu|daśāvatāra]] se ordena de maneras distintas en los Puranas y en la invocación de Jayadeva. [[hinduismo/deidades-i/krishna|Krishna]] se estudia mediante el *Harivaṃśa*, el *Bhāgavata* y la *Gita*. Las voces de [[hinduismo/deidades-i/rama-y-sita|Rama y Sita]] pertenecen a obras y representaciones con decisiones de selección propias. [[hinduismo/deidades-i/ganesha|Ganesha]] permite comparar la tradición del escriba con textos dedicados a su culto. [368, 369, 371, 383, 387, 388, 389, 390, 391, 392]
+
 
 ## Fuentes
 
@@ -1420,3 +1430,9 @@ En [[hinduismo/fundamentos/las-seis-escuelas-filosoficas|Las seis escuelas filos
 384. Oxford Bibliographies in Hinduism. [Viṣṇu](https://academic.oup.com/reference/62357/reference-article-abstract/554505118).
 385. Constantina Rhodes. [Invoking Lakshmi: The Goddess of Wealth in Song and Ceremony](https://muse.jhu.edu/book/546).
 386. Journal of Hindu Studies. [Beauty and Words Relating to Beauty in the Rāmāyaṇa, the Kāvyas of Aśvaghoṣa, and Kālidāsa’s Kumārasaṃbhava](https://academic.oup.com/jhs/article-abstract/3/1/36/2188849).
+387. Oxford Bibliographies in Hinduism. [Avatāra](https://doi.org/10.1093/obo/9780195399318-0009).
+388. Oxford Bibliographies in Hinduism. [Jayadeva and the Gītagovinda](https://academic.oup.com/reference/62357/reference-article-abstract/554514874).
+389. Simon Brodbeck. [Krishna’s Lineage: The Harivamsha of Vyāsa’s Mahābhārata](https://orca.cardiff.ac.uk/id/eprint/126550/).
+390. Philip Lutgendorf. [The Life of a Text: Performing the Ramcaritmanas of Tulsidas](https://www.ucpress.edu/books/the-life-of-a-text/pdf).
+391. Paul B. Courtright. [Gaṇeśa: Lord of Obstacles, Lord of Beginnings](https://obnb.uk/p11946156-ganesa-lord-of-obstacles-lord-of-beginnings).
+392. Greg Bailey, trad. [Gaṇeśapurāna, traducción, notas e índice](https://catalogue.bnf.fr/ark%3A/12148/cb41227838z).

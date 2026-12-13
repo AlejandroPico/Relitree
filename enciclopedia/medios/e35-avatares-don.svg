@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="270" viewBox="0 0 900 270" role="img" aria-labelledby="tit desc">
+<title id="tit">Cómo cambia el problema durante el relato</title><desc id="desc">Dos relatos organizados por condiciones, y un tercero por expectativas sobre una edad. [1,3,10,15]</desc>
+<rect width="900" height="270" fill="#f8f6ef"/><rect x="16" y="16" width="868" height="238" fill="none" stroke="#cbc5b6"/>
+<path d="M37 84H863" stroke="#536c77" stroke-width="2"/><text x="39" y="62" fill="#22252c" font-family="Georgia, serif" font-size="29">Cómo cambia el problema durante el relato</text>
+<path d="M40 105v118" stroke="#536c77" stroke-width="3"/>
+<text x="52" y="122" fill="#536c77" font-family="Arial, sans-serif" font-size="13" font-weight="bold">NARASIṂHA</text>
+<text x="52" y="151" fill="#22252c" font-family="Georgia, serif" font-size="18">Un don con límites</text>
+<text x="52" y="173" fill="#373a45" font-family="Arial, sans-serif" font-size="14">Intervención en el umbral</text>
+<path d="M320 105v118" stroke="#536c77" stroke-width="3"/>
+<text x="332" y="122" fill="#536c77" font-family="Arial, sans-serif" font-size="13" font-weight="bold">VĀMANA</text>
+<text x="332" y="151" fill="#22252c" font-family="Georgia, serif" font-size="18">Tres pasos prometidos</text>
+<text x="332" y="173" fill="#373a45" font-family="Arial, sans-serif" font-size="14">La medida se vuelve cósmica</text>
+<path d="M600 105v118" stroke="#536c77" stroke-width="3"/>
+<text x="612" y="122" fill="#536c77" font-family="Arial, sans-serif" font-size="13" font-weight="bold">KALKI</text>
+<text x="612" y="151" fill="#22252c" font-family="Georgia, serif" font-size="18">Final de Kali</text>
+<text x="612" y="173" fill="#373a45" font-family="Arial, sans-serif" font-size="14">Restauración futura del orden</text>
+</svg>

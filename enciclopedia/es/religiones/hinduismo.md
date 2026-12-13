@@ -1,7 +1,7 @@
 ---
 estado: completo
 fase: E34
-palabras: 10276
+palabras: 10328
 titulo_indice: Hinduismo
 ficha_resumen: {"Atlas": "Hinduismo clásico y continuidad por épocas", "Marco histórico": "Subcontinente indio y redes regionales y transnacionales", "Textos": "Vedas, Upanishads, epopeyas, Puranas y tradiciones de culto", "Formas de práctica": "Ritual doméstico y de templo, peregrinación, yoga y devoción", "Afiliación mundial": "Cerca de 1.200 millones en 2020, según Pew Research Center"}
 fuentes:
@@ -63,6 +63,13 @@ fuentes:
   - "https://academic.oup.com/book/26000/chapter-abstract/193851099"
   - "https://academic.oup.com/reference/62357/reference-article-abstract/554515949"
   - "https://academic.oup.com/reference/62357/reference-article-abstract/554514879"
+  - "https://doi.org/10.1093/obo/9780195399318-0009"
+  - "https://academic.oup.com/reference/62357/reference-article-abstract/554514874"
+  - "https://books.google.com/books?id=HVDqCkW1WpUC"
+  - "https://www.gretil.uni-goettingen.de/gretil.html"
+  - "https://www.ucpress.edu/books/many-ramayanas/epub-pdf"
+  - "https://obnb.uk/p11946156-ganesa-lord-of-obstacles-lord-of-beginnings"
+  - "https://iucat.iu.edu/iub/194633"
 ---
 
 # El hinduismo por épocas
@@ -379,6 +386,8 @@ Se pueden seguir en el atlas las entradas [[vedica|Religión védica]], [[brahma
 
 [[hinduismo/deidades-i/brahma-y-sarasvati|Brahma y Sarasvati]] reúne los relatos de creación y la relación de Sarasvatī con el río, la palabra y el aprendizaje. [[hinduismo/deidades-i/vishnu-y-lakshmi|Vishnu y Lakshmi]] presenta sus manifestaciones, imágenes y cultos de templo y hogar. [[hinduismo/deidades-i/shiva-y-parvati|Shiva y Parvati]] sigue la ascesis, el matrimonio, las formas de la Diosa y las imágenes que reúnen a la pareja. [53, 54, 55, 56, 57, 58]
 
+[[hinduismo/deidades-i/los-diez-avatares-de-vishnu|Los diez avatares de Vishnu]] compara las manifestaciones y las variantes de sus listas. [[hinduismo/deidades-i/krishna|Krishna]] sigue la infancia, la enseñanza y la devoción. [[hinduismo/deidades-i/rama-y-sita|Rama y Sita]] desarrolla los itinerarios de ambos personajes, su culto y las reescrituras de su historia. [[hinduismo/deidades-i/ganesha|Ganesha]] explica los nombres, mitos e imágenes del dios de los comienzos. [41, 59, 60, 61, 62, 63, 64, 65]
+
 
 ## Fuentes
 
@@ -440,3 +449,10 @@ Se pueden seguir en el atlas las entradas [[vedica|Religión védica]], [[brahma
 56. Oxford History of Hinduism. [Śrī/Lakṣmī: Goddess of Plenitude and Ideal of Womanhood](https://academic.oup.com/book/26000/chapter-abstract/193851099).
 57. Oxford Bibliographies in Hinduism. [Rudra-Shiva](https://academic.oup.com/reference/62357/reference-article-abstract/554515949).
 58. Oxford Bibliographies in Hinduism. [Pārvatī](https://academic.oup.com/reference/62357/reference-article-abstract/554514879).
+59. Oxford Bibliographies in Hinduism. [Avatāra](https://doi.org/10.1093/obo/9780195399318-0009).
+60. Oxford Bibliographies in Hinduism. [Jayadeva and the Gītagovinda](https://academic.oup.com/reference/62357/reference-article-abstract/554514874).
+61. Edwin F. Bryant, ed. [Krishna: A Sourcebook](https://books.google.com/books?id=HVDqCkW1WpUC).
+62. Universidad de Gotinga. [GRETIL, Bhāgavata Purāṇa, texto sánscrito](https://www.gretil.uni-goettingen.de/gretil.html).
+63. Paula Richman, ed. [Many Ramayanas: The Diversity of a Narrative Tradition in South Asia](https://www.ucpress.edu/books/many-ramayanas/epub-pdf).
+64. Paul B. Courtright. [Gaṇeśa: Lord of Obstacles, Lord of Beginnings](https://obnb.uk/p11946156-ganesa-lord-of-obstacles-lord-of-beginnings).
+65. Robert L. Brown, ed. [Ganesh: Studies of an Asian God](https://iucat.iu.edu/iub/194633).

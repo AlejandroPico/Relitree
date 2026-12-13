@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="426" viewBox="0 0 900 426" role="img" aria-labelledby="tit desc">
+<title id="tit">Decisiones de Sītā</title><desc id="desc">Acciones de la protagonista en distintas etapas del relato. [1,2,3,5]</desc>
+<rect width="900" height="426" fill="#f8f6ef"/><rect x="16" y="16" width="868" height="394" fill="none" stroke="#cbc5b6"/>
+<path d="M37 84H863" stroke="#7b5641" stroke-width="2"/><text x="39" y="62" fill="#22252c" font-family="Georgia, serif" font-size="29">Decisiones de Sītā</text>
+<path d="M40 105v118" stroke="#7b5641" stroke-width="3"/>
+<text x="52" y="122" fill="#7b5641" font-family="Arial, sans-serif" font-size="13" font-weight="bold">AYODHYĀ</text>
+<text x="52" y="151" fill="#22252c" font-family="Georgia, serif" font-size="18">Salir con Rāma</text>
+<text x="52" y="173" fill="#373a45" font-family="Arial, sans-serif" font-size="14">Defender su decisión de</text>
+<text x="52" y="190" fill="#373a45" font-family="Arial, sans-serif" font-size="14">acompañarlo</text>
+<path d="M320 105v118" stroke="#7b5641" stroke-width="3"/>
+<text x="332" y="122" fill="#7b5641" font-family="Arial, sans-serif" font-size="13" font-weight="bold">EL BOSQUE</text>
+<text x="332" y="151" fill="#22252c" font-family="Georgia, serif" font-size="18">Discutir el daño</text>
+<text x="332" y="173" fill="#373a45" font-family="Arial, sans-serif" font-size="14">Debate sobre uso de la fuerza</text>
+<path d="M600 105v118" stroke="#7b5641" stroke-width="3"/>
+<text x="612" y="122" fill="#7b5641" font-family="Arial, sans-serif" font-size="13" font-weight="bold">LAṄKĀ</text>
+<text x="612" y="151" fill="#22252c" font-family="Georgia, serif" font-size="18">Dar testimonio</text>
+<text x="612" y="173" fill="#373a45" font-family="Arial, sans-serif" font-size="14">Entregar una joya al mensajero</text>
+<path d="M40 259v118" stroke="#7b5641" stroke-width="3"/>
+<text x="52" y="276" fill="#7b5641" font-family="Arial, sans-serif" font-size="13" font-weight="bold">REINADO</text>
+<text x="52" y="305" fill="#22252c" font-family="Georgia, serif" font-size="18">Apelar a la Tierra</text>
+<text x="52" y="327" fill="#373a45" font-family="Arial, sans-serif" font-size="14">Un testigo fuera de la corte</text>
+</svg>

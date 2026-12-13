@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 6135
+palabras: 6178
 fuentes:
   - "https://www.pewresearch.org/religion/2025/06/09/hindu-population-change/"
   - "https://pluralism.org/hinduism"
@@ -390,6 +390,9 @@ fuentes:
   - "https://tirumala.org/PatAtThiruchanoorTempleLegend.aspx"
   - "https://www.shrikashivishwanath.org/mythology"
   - "https://badrinath-kedarnath.gov.in/AboutUs/BKTC_About_us.aspx"
+  - "https://academic.oup.com/book/37011"
+  - "https://ntb.gov.np/en/janakpur-and-vivah-panchami"
+  - "https://maharashtratourism.gov.in/wp-content/uploads/2024/07/MH-Leaflet-Ashta-Vinayak-Slides.pdf"
 ---
 
 # Mapa religioso actual: demografía y tendencias
@@ -954,6 +957,10 @@ La distribución de recintos de culto, participantes en una fiesta y personas qu
 
 Pushkar conserva un templo de [[hinduismo/deidades-i/brahma-y-sarasvati|Brahmā]]. Tirumala y Tiruchanur permiten seguir la relación ritual de [[hinduismo/deidades-i/vishnu-y-lakshmi|Veṅkaṭeśvara y Padmāvatī]]. Varanasi y Kedarnath sitúan cultos de [[hinduismo/deidades-i/shiva-y-parvati|Śiva]] en ámbitos urbano y de montaña. La presencia de santuarios y el itinerario de peregrinación documentan prácticas y lugares de culto. [369, 370, 371, 372]
 
+## Braj, Janakpur y los ocho Vināyaka
+
+Los recorridos de [[hinduismo/deidades-i/krishna|Braj]] enlazan templos, lugares de memoria y rutas alrededor de la Yamunā. La devoción a [[hinduismo/deidades-i/rama-y-sita|Sita]] tiene un foco importante en Janakpur. La peregrinación de [[hinduismo/deidades-i/ganesha|los ocho Vināyaka]] conecta santuarios de Maharashtra. Estos testimonios documentan circuitos y lugares de culto. [373, 374, 375]
+
 
 ## Fuentes
 
@@ -1356,3 +1363,6 @@ Pushkar conserva un templo de [[hinduismo/deidades-i/brahma-y-sarasvati|Brahmā]
 370. Tirumala Tirupati Devasthanams. [Padmavathi Ammavari Temple at Tiruchanoor: Temple Legend](https://tirumala.org/PatAtThiruchanoorTempleLegend.aspx).
 371. Shri Kashi Vishwanath Official Web Portal. [Mythology, Kashi Vishwanath Temple](https://www.shrikashivishwanath.org/mythology).
 372. Shri Badarinath Kedarnath Temple Committee. [Información institucional, Kedarnath](https://badrinath-kedarnath.gov.in/AboutUs/BKTC_About_us.aspx).
+373. John Stratton Hawley. [Krishna’s Playground: Vrindavan in the 21st Century](https://academic.oup.com/book/37011).
+374. Nepal Tourism Board. [Janakpur and Vivah Panchami](https://ntb.gov.np/en/janakpur-and-vivah-panchami).
+375. Departamento de Turismo de Maharashtra. [Aṣṭavināyaka, itinerario a los ocho santuarios](https://maharashtratourism.gov.in/wp-content/uploads/2024/07/MH-Leaflet-Ashta-Vinayak-Slides.pdf).

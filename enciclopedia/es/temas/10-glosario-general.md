@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 6324
+palabras: 6367
 fuentes:
   - "https://fid4sa-repository.ub.uni-heidelberg.de/110/1/VedicCanon_1997.pdf"
   - "https://vedicheritage.gov.in/introduction/"
@@ -411,6 +411,13 @@ fuentes:
   - "https://ucrisportal.univie.ac.at/en/publications/vai%E1%B9%A3%E1%B9%87ava-p%C4%81%C3%B1car%C4%81tra/"
   - "https://academic.oup.com/reference/62357/reference-article-abstract/554515949"
   - "https://www.metmuseum.org/art/collection/search/39359"
+  - "https://doi.org/10.1093/obo/9780195399318-0009"
+  - "https://books.google.com/books?id=HVDqCkW1WpUC"
+  - "https://www.gretil.uni-goettingen.de/gretil.html"
+  - "https://press.princeton.edu/books/ebook/9780691225029/the-ramayana-of-valmiki"
+  - "https://www.ucpress.edu/books/many-ramayanas/epub-pdf"
+  - "https://www.ucpress.edu/books/the-life-of-a-text/pdf"
+  - "https://www.utsav.gov.in/view-event/ganesh-chaturthi-festival-1"
 ---
 
 # Glosario general
@@ -1119,6 +1126,10 @@ Tekke designa una casa de una orden sufí. Se usa también el árabe zawiya, com
 
 En [[hinduismo/deidades-i/brahma-y-sarasvati|Brahma y Sarasvati]] se distingue el nombre del dios Brahmā del término filosófico *brahman*. *Arcā* se usa en el [[hinduismo/deidades-i/vishnu-y-lakshmi|culto vaiṣṇava]] para la forma divina atendida ritualmente; *liṅga* designa una forma de presencia en el [[hinduismo/deidades-i/shiva-y-parvati|culto de Śiva]]. Cada término se identifica por el texto, el objeto o la práctica donde aparece. [369, 385, 386, 387, 388, 389]
 
+## Avatāra, rāsa, Rāmarājya y visarjana
+
+*Avatāra* remite a un [[hinduismo/deidades-i/los-diez-avatares-de-vishnu|descenso o manifestación divina]]. *Rāsa* tiene un sentido narrativo y devocional en las danzas de [[hinduismo/deidades-i/krishna|Krishna]]. *Rāmarājya* alude al reinado de [[hinduismo/deidades-i/rama-y-sita|Rama]] y tiene recepciones posteriores. *Visarjana* nombra la despedida ritual de una imagen en tradiciones como [[hinduismo/deidades-i/ganesha|Gaṇeśa Caturthī]]. [373, 390, 391, 392, 393, 394, 395, 396]
+
 
 ## Fuentes
 
@@ -1543,3 +1554,10 @@ En [[hinduismo/deidades-i/brahma-y-sarasvati|Brahma y Sarasvati]] se distingue e
 387. Universidad de Viena. [Vaiṣṇava Pāñcarātra, ficha bibliográfica especializada](https://ucrisportal.univie.ac.at/en/publications/vai%E1%B9%A3%E1%B9%87ava-p%C4%81%C3%B1car%C4%81tra/).
 388. Oxford Bibliographies in Hinduism. [Rudra-Shiva](https://academic.oup.com/reference/62357/reference-article-abstract/554515949).
 389. The Metropolitan Museum of Art. [Linga Cover with Four Faces of Shiva, Nepal](https://www.metmuseum.org/art/collection/search/39359).
+390. Oxford Bibliographies in Hinduism. [Avatāra](https://doi.org/10.1093/obo/9780195399318-0009).
+391. Edwin F. Bryant, ed. [Krishna: A Sourcebook](https://books.google.com/books?id=HVDqCkW1WpUC).
+392. Universidad de Gotinga. [GRETIL, Bhāgavata Purāṇa, texto sánscrito](https://www.gretil.uni-goettingen.de/gretil.html).
+393. Robert P. Goldman y Sally J. Sutherland Goldman. [The Rāmāyaṇa of Vālmīki: The Complete English Translation](https://press.princeton.edu/books/ebook/9780691225029/the-ramayana-of-valmiki).
+394. Paula Richman, ed. [Many Ramayanas: The Diversity of a Narrative Tradition in South Asia](https://www.ucpress.edu/books/many-ramayanas/epub-pdf).
+395. Philip Lutgendorf. [The Life of a Text: Performing the Ramcaritmanas of Tulsidas](https://www.ucpress.edu/books/the-life-of-a-text/pdf).
+396. Ministerio de Turismo de India. [Ganesh Chaturthi Festival](https://www.utsav.gov.in/view-event/ganesh-chaturthi-festival-1).

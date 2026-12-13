@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="270" viewBox="0 0 900 270" role="img" aria-labelledby="tit desc">
+<title id="tit">Talla, estampa y figura de fiesta</title><desc id="desc">Soportes y usos documentados en contextos distintos. [2,3,4,12,14]</desc>
+<rect width="900" height="270" fill="#f8f6ef"/><rect x="16" y="16" width="868" height="238" fill="none" stroke="#cbc5b6"/>
+<path d="M37 84H863" stroke="#676447" stroke-width="2"/><text x="39" y="62" fill="#22252c" font-family="Georgia, serif" font-size="29">Talla, estampa y figura de fiesta</text>
+<path d="M40 105v118" stroke="#676447" stroke-width="3"/>
+<text x="52" y="122" fill="#676447" font-family="Arial, sans-serif" font-size="13" font-weight="bold">TALLA</text>
+<text x="52" y="151" fill="#22252c" font-family="Georgia, serif" font-size="18">Imagen duradera</text>
+<text x="52" y="173" fill="#373a45" font-family="Arial, sans-serif" font-size="14">Rasgos, postura y materia</text>
+<path d="M320 105v118" stroke="#676447" stroke-width="3"/>
+<text x="332" y="122" fill="#676447" font-family="Arial, sans-serif" font-size="13" font-weight="bold">ESTAMPA</text>
+<text x="332" y="151" fill="#22252c" font-family="Georgia, serif" font-size="18">Motivo reproducible</text>
+<text x="332" y="173" fill="#373a45" font-family="Arial, sans-serif" font-size="14">Figura, signo y circulación</text>
+<path d="M600 105v118" stroke="#676447" stroke-width="3"/>
+<text x="612" y="122" fill="#676447" font-family="Arial, sans-serif" font-size="13" font-weight="bold">FIESTA</text>
+<text x="612" y="151" fill="#22252c" font-family="Georgia, serif" font-size="18">Imagen efímera</text>
+<text x="612" y="173" fill="#373a45" font-family="Arial, sans-serif" font-size="14">Instalación, servicio y despedida</text>
+</svg>

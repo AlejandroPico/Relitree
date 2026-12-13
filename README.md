@@ -1,5 +1,9 @@
 # Relitree
 
+**Versión 1.8.60**
+
+La entrega 35.2 publica Los diez avatares de Vishnu, Krishna, Rama y Sita, y Ganesha. Los cuatro estudios se abren en Deidades hindúes (I). Se amplían los seis temas comparativos de E01.
+
 **Versión 1.8.59**
 
 La entrega 35.1 abre E35 con Brahma y Sarasvati, Vishnu y Lakshmi, y Shiva y Parvati. Los estudios se abren desde Deidades hindúes (I) y amplían los seis temas comparativos de E01.

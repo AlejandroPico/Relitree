@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 6172
+palabras: 6220
 fuentes:
   - "https://fid4sa-repository.ub.uni-heidelberg.de/110/1/VedicCanon_1997.pdf"
   - "https://ich.unesco.org/en/RL/vedic-chanting-00062"
@@ -449,6 +449,13 @@ fuentes:
   - "https://www.metmuseum.org/art/collection/search/38542"
   - "https://www.metmuseum.org/art/collection/search/38515"
   - "https://whc.unesco.org/en/list/244/"
+  - "https://doi.org/10.1093/obo/9780195399318-0009"
+  - "https://www.gretil.uni-goettingen.de/gretil.html"
+  - "https://academic.oup.com/reference/62357/reference-article-abstract/554514874"
+  - "https://www.carc.ox.ac.uk/XDB/DMS/Classical%20Art%20and%20Ancient%20India%20e-Book.pdf"
+  - "https://www.ucpress.edu/books/many-ramayanas/epub-pdf"
+  - "https://academic.oup.com/jhs/article-abstract/15/2/107/6604061"
+  - "https://journals.sagepub.com/doi/abs/10.1177/001946467000700302"
 ---
 
 # Historia del estudio de las religiones
@@ -1033,6 +1040,10 @@ La edición crítica de [[hinduismo/fundamentos/el-ramayana|El Ramayana]], los m
 
 Los himnos sobre [[hinduismo/deidades-i/brahma-y-sarasvati|Sarasvatī]] se estudian con filología y preguntas históricas sobre su geografía. Las imágenes de [[hinduismo/deidades-i/vishnu-y-lakshmi|Viṣṇu y Lakṣmī]] requieren procedencia y catálogo, además de relatos. En [[hinduismo/deidades-i/shiva-y-parvati|Elephanta]], el programa del santuario permite distinguir la imagen de Śiva de varias caras de una tríada de deidades separadas. [421, 422, 423, 424, 425, 426, 427]
 
+## Variantes, inscripciones y fiestas públicas
+
+La comparación de [[hinduismo/deidades-i/los-diez-avatares-de-vishnu|listas de avatares]] distingue poema, fuente puránica y serie visual. El pilar de Heliodoro documenta una dedicación vinculada a [[hinduismo/deidades-i/krishna|Vāsudeva]]. Las reescrituras de [[hinduismo/deidades-i/rama-y-sita|Rama y Sita]] cambian el protagonismo y la voz. Los estudios de [[hinduismo/deidades-i/ganesha|Ganeshotsav]] distinguen cultos previos y formas modernas de movilización pública. [428, 429, 430, 431, 432, 433, 434]
+
 
 ## Fuentes
 
@@ -1493,3 +1504,10 @@ Los himnos sobre [[hinduismo/deidades-i/brahma-y-sarasvati|Sarasvatī]] se estud
 425. The Metropolitan Museum of Art. [Gaja Lakshmi, Goddess of Fortune, Cachemira](https://www.metmuseum.org/art/collection/search/38542).
 426. The Metropolitan Museum of Art. [Vaikuntha Vishnu, Cachemira](https://www.metmuseum.org/art/collection/search/38515).
 427. Centro del Patrimonio Mundial de la UNESCO. [Elephanta Caves](https://whc.unesco.org/en/list/244/).
+428. Oxford Bibliographies in Hinduism. [Avatāra](https://doi.org/10.1093/obo/9780195399318-0009).
+429. Universidad de Gotinga. [GRETIL, transcripción del Bhāgavata Purāṇa](https://www.gretil.uni-goettingen.de/gretil.html).
+430. Oxford Bibliographies in Hinduism. [Jayadeva and the Gītagovinda](https://academic.oup.com/reference/62357/reference-article-abstract/554514874).
+431. Classical Art Research Centre, University of Oxford. [Classical Art and Ancient India, pilar de Heliodoro](https://www.carc.ox.ac.uk/XDB/DMS/Classical%20Art%20and%20Ancient%20India%20e-Book.pdf).
+432. Paula Richman, ed. [Many Ramayanas: The Diversity of a Narrative Tradition in South Asia](https://www.ucpress.edu/books/many-ramayanas/epub-pdf).
+433. Journal of Hindu Studies. [A Requiem for Women: Narrative Strategy, Rhetoric, and Ideology in Candrāvatī’s Bengali Rāmāyaṇa](https://academic.oup.com/jhs/article-abstract/15/2/107/6604061).
+434. Richard I. Cashman. [The Political Recruitment of God Ganapati](https://journals.sagepub.com/doi/abs/10.1177/001946467000700302).

@@ -1,7 +1,7 @@
 ---
 estado: completo
 fase: E35
-palabras: 5115
+palabras: 5121
 orden: 2
 ficha_resumen: {"Viṣṇu": "Tres pasos védicos, manifestaciones y culto de templo", "Lakṣmī o Śrī": "Prosperidad, dignidad, auspicio y gracia", "Santuarios": "Srirangam, Tirumala y Tiruchanur"}
 fuentes:
@@ -52,7 +52,7 @@ El [[hinduismo/fundamentos/mahabharata-y-bhagavad-gita|estudio del Mahabharata y
 
 La figura de Viṣṇu reclinado sobre la serpiente Ananta o Śeṣa se asocia a intervalos entre formaciones del mundo y a la continuidad de la deidad durante la disolución. En determinadas versiones, Brahmā nace del loto que brota de su ombligo y emprende la organización del universo. Lakṣmī puede acompañar a Viṣṇu junto a sus pies. La figura de soporte, el loto y la pose permiten situar a los personajes dentro del relato con diferentes funciones. Una pieza conservada en el museo de la Universidad de Michigan muestra la utilidad de comprobar qué detalles se han conservado en un monumento, y de separar el tema general de la identificación de cada figura pequeña. [1, 3, 4, 6]
 
-*Avatāra* remite a un descenso. Algunas fuentes ordenan las manifestaciones de Viṣṇu en una secuencia de diez, otras enumeran más y otras prestan atención a una sola aparición. Vāmana, el enano que mide el mundo, da una entrada para ver la relación entre el relato de Bali y la imagen del paso expansivo. Narasiṃha, con rasgos humanos y leoninos, permite leer cómo un gesto responde a condiciones específicas impuestas por el adversario. Rāma y Kṛṣṇa tienen tradiciones de culto y repertorios amplios que no se agotan en ocupar un lugar de la lista. Los próximos estudios de E35 profundizarán en esos relatos y su historia. [1, 3, 4]
+*Avatāra* remite a un descenso. Algunas fuentes ordenan las manifestaciones de Viṣṇu en una secuencia de diez, otras enumeran más y otras prestan atención a una sola aparición. Vāmana, el enano que mide el mundo, da una entrada para ver la relación entre el relato de Bali y la imagen del paso expansivo. Narasiṃha, con rasgos humanos y leoninos, permite leer cómo un gesto responde a condiciones específicas impuestas por el adversario. Rāma y Kṛṣṇa tienen tradiciones de culto y repertorios amplios que no se agotan en ocupar un lugar de la lista. Los estudios [[hinduismo/deidades-i/los-diez-avatares-de-vishnu|Los diez avatares de Vishnu]], [[hinduismo/deidades-i/krishna|Krishna]] y [[hinduismo/deidades-i/rama-y-sita|Rama y Sita]] desarrollan esos relatos y su historia. [1, 3, 4]
 
 Las doctrinas de manifestación incluyen también formas de presencia en el culto. En tradiciones vaiṣṇavas, *arcā* puede aludir a la forma de la deidad que recibe instalación y cuidado ritual. La morada y los modos de acceder a ella se entienden por prácticas concretas. En un templo, una imagen fija puede recibir visitas y otra, móvil y más pequeña, salir en procesión. La semejanza de nombre entre ambas ofrece continuidad, mientras sus desplazamientos y servicios producen experiencias públicas diferenciadas. La sección de imagen y consagración en [[hinduismo/fundamentos/templos-y-arquitectura-sagrada|Templos y arquitectura sagrada]] explica qué papel tienen los umbrales, el vestido y la mirada. [1, 7, 14, 18]
 

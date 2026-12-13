@@ -673,13 +673,15 @@ Las primeras entregas cubren los movimientos judíos modernos. Los Saduceos se s
 
 **Entrega 35.1.** Brahma y Sarasvati, Vishnu y Lakshmi, y Shiva y Parvati. Relitree 1.8.59. Actualizados los seis temas de E01.
 
+**Entrega 35.2.** Los diez avatares de Vishnu, Krishna, Rama y Sita, y Ganesha. Relitree 1.8.60. Actualizados los seis temas de E01.
+
 - [x] [Brahma y Sarasvati](es/religiones/hinduismo/deidades-i/brahma-y-sarasvati.md). 5.035 palabras de cuerpo y 4 figuras documentadas.
-- [x] [Vishnu y Lakshmi](es/religiones/hinduismo/deidades-i/vishnu-y-lakshmi.md). 5.115 palabras de cuerpo y 4 figuras documentadas.
+- [x] [Vishnu y Lakshmi](es/religiones/hinduismo/deidades-i/vishnu-y-lakshmi.md). 5.121 palabras de cuerpo y 4 figuras documentadas.
 - [x] [Shiva y Parvati](es/religiones/hinduismo/deidades-i/shiva-y-parvati.md). 5.075 palabras de cuerpo y 4 figuras documentadas.
-- Los diez avatares de Vishnu
-- Krishna
-- Rama y Sita
-- Ganesha
+- [x] [Los diez avatares de Vishnu](es/religiones/hinduismo/deidades-i/los-diez-avatares-de-vishnu.md). 5.021 palabras de cuerpo y 4 figuras documentadas.
+- [x] [Krishna](es/religiones/hinduismo/deidades-i/krishna.md). 5.103 palabras de cuerpo y 4 figuras documentadas.
+- [x] [Rama y Sita](es/religiones/hinduismo/deidades-i/rama-y-sita.md). 5.049 palabras de cuerpo y 4 figuras documentadas.
+- [x] [Ganesha](es/religiones/hinduismo/deidades-i/ganesha.md). 5.090 palabras de cuerpo y 4 figuras documentadas.
 - Kartikeya (Murugan)
 - Hanuman
 - Durga

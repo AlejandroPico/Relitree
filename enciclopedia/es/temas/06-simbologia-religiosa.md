@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 6095
+palabras: 6149
 fuentes:
   - "https://academic.oup.com/book/50014/chapter-abstract/422709244"
   - "https://gretil.sub.uni-goettingen.de/gretil.htm"
@@ -355,6 +355,14 @@ fuentes:
   - "https://www.metmuseum.org/art/collection/search/38542"
   - "https://www.metmuseum.org/art/collection/search/39198"
   - "https://www.metmuseum.org/art/collection/search/39327"
+  - "https://doi.org/10.1093/obo/9780195399318-0009"
+  - "https://www.metmuseum.org/art/collection/search/37989"
+  - "https://www.metmuseum.org/art/collection/search/38470"
+  - "https://www.cambridge.org/core/books/the-bhagavadgita/00C8D5013B722B2C1604160FFFDC54D0"
+  - "https://www.metmuseum.org/art/collection/search/448183"
+  - "https://www.metmuseum.org/art/collection/search/78209"
+  - "https://iucat.iu.edu/iub/194633"
+  - "https://www.metmuseum.org/art/collection/search/37397"
 ---
 
 # Simbología religiosa comparada
@@ -921,6 +929,10 @@ En el [[hinduismo/fundamentos/el-ramayana|Ramayana]], las sandalias, el anillo y
 
 Los rostros de [[hinduismo/deidades-i/brahma-y-sarasvati|Brahmā]] y la *vīṇā* de Sarasvatī ayudan a identificar figuras que también pueden llevar libros o cuentas. [[hinduismo/deidades-i/vishnu-y-lakshmi|Viṣṇu sobre Ananta y Gajalakṣmī]] muestran usos diferentes del loto y el agua. [[hinduismo/deidades-i/shiva-y-parvati|Ardhanārīśvara y Somāskanda]] organizan de maneras distintas la relación de Śiva con Pārvatī. [331, 336, 337, 338, 339, 340, 341]
 
+## Atributos y acciones en cuatro repertorios hindúes
+
+El gesto de sostener, alzar o medir identifica varias escenas de los [[hinduismo/deidades-i/los-diez-avatares-de-vishnu|avatares de Vishnu]]. En las imágenes de [[hinduismo/deidades-i/krishna|Krishna]], la montaña, la flauta y el carro remiten a contextos narrativos distintos. En [[hinduismo/deidades-i/rama-y-sita|Rama y Sita]], anillo y joya transmiten noticias. En [[hinduismo/deidades-i/ganesha|Ganesha]] se documentan el colmillo, el roedor y objetos de la ofrenda. [327, 342, 343, 344, 345, 346, 347, 348, 349]
+
 
 ## Fuentes
 
@@ -1289,3 +1301,11 @@ Los rostros de [[hinduismo/deidades-i/brahma-y-sarasvati|Brahmā]] y la *vīṇ�
 339. The Metropolitan Museum of Art. [Gaja Lakshmi, Goddess of Fortune, Cachemira](https://www.metmuseum.org/art/collection/search/38542).
 340. The Metropolitan Museum of Art. [Ardhanarishvara, Composite of Shiva and Parvati, Camboya](https://www.metmuseum.org/art/collection/search/39198).
 341. The Metropolitan Museum of Art. [Shiva, Parvati, and Their Son Skanda (Somaskandamurti), período Chola](https://www.metmuseum.org/art/collection/search/39327).
+342. Oxford Bibliographies in Hinduism. [Avatāra](https://doi.org/10.1093/obo/9780195399318-0009).
+343. The Metropolitan Museum of Art. [The Churning of the Ocean of Milk, pintura de Mandi](https://www.metmuseum.org/art/collection/search/37989).
+344. The Metropolitan Museum of Art. [Narasimha, the Man-Lion Incarnation of Vishnu](https://www.metmuseum.org/art/collection/search/38470).
+345. Angelika Malinar. [The Bhagavadgita: Doctrines and Contexts](https://www.cambridge.org/core/books/the-bhagavadgita/00C8D5013B722B2C1604160FFFDC54D0).
+346. The Metropolitan Museum of Art. [Krishna Holds Up Mount Govardhan to Shelter the Villagers of Braj](https://www.metmuseum.org/art/collection/search/448183).
+347. The Metropolitan Museum of Art. [Shrine Hanging (Pichhwai) Fragment, Rajasthan](https://www.metmuseum.org/art/collection/search/78209).
+348. Robert L. Brown, ed. [Ganesh: Studies of an Asian God](https://iucat.iu.edu/iub/194633).
+349. The Metropolitan Museum of Art. [Ganesha, Tamil Nadu, período Chola](https://www.metmuseum.org/art/collection/search/37397).

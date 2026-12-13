@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="426" viewBox="0 0 900 426" role="img" aria-labelledby="tit desc">
+<title id="tit">De Mathurā a Braj</title><desc id="desc">El relato cambia con el entorno de nacimiento, crianza y protección. [1,2,3,8,9,10]</desc>
+<rect width="900" height="426" fill="#f8f6ef"/><rect x="16" y="16" width="868" height="394" fill="none" stroke="#cbc5b6"/>
+<path d="M37 84H863" stroke="#486078" stroke-width="2"/><text x="39" y="62" fill="#22252c" font-family="Georgia, serif" font-size="29">De Mathurā a Braj</text>
+<path d="M40 105v118" stroke="#486078" stroke-width="3"/>
+<text x="52" y="122" fill="#486078" font-family="Arial, sans-serif" font-size="13" font-weight="bold">MATHURĀ</text>
+<text x="52" y="151" fill="#22252c" font-family="Georgia, serif" font-size="18">Nacimiento</text>
+<text x="52" y="173" fill="#373a45" font-family="Arial, sans-serif" font-size="14">Devakī, Vasudeva y Kaṃsa</text>
+<path d="M320 105v118" stroke="#486078" stroke-width="3"/>
+<text x="332" y="122" fill="#486078" font-family="Arial, sans-serif" font-size="13" font-weight="bold">BRAJ</text>
+<text x="332" y="151" fill="#22252c" font-family="Georgia, serif" font-size="18">Vida pastoril</text>
+<text x="332" y="173" fill="#373a45" font-family="Arial, sans-serif" font-size="14">Nanda, Yaśodā y el niño</text>
+<path d="M600 105v118" stroke="#486078" stroke-width="3"/>
+<text x="612" y="122" fill="#486078" font-family="Arial, sans-serif" font-size="13" font-weight="bold">YAMUNĀ</text>
+<text x="612" y="151" fill="#22252c" font-family="Georgia, serif" font-size="18">Kāliya</text>
+<text x="612" y="173" fill="#373a45" font-family="Arial, sans-serif" font-size="14">Protección junto al río</text>
+<path d="M40 259v118" stroke="#486078" stroke-width="3"/>
+<text x="52" y="276" fill="#486078" font-family="Arial, sans-serif" font-size="13" font-weight="bold">GOVARDHANA</text>
+<text x="52" y="305" fill="#22252c" font-family="Georgia, serif" font-size="18">La montaña</text>
+<text x="52" y="327" fill="#373a45" font-family="Arial, sans-serif" font-size="14">Refugio de seres humanos y</text>
+<text x="52" y="344" fill="#373a45" font-family="Arial, sans-serif" font-size="14">animales</text>
+</svg>

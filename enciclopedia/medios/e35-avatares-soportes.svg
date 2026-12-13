@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="270" viewBox="0 0 900 270" role="img" aria-labelledby="tit desc">
+<title id="tit">Cómo se conserva una lista</title><desc id="desc">Textos, escenas y posición en un conjunto aportan evidencias distintas. [1,3,5,8,15]</desc>
+<rect width="900" height="270" fill="#f8f6ef"/><rect x="16" y="16" width="868" height="238" fill="none" stroke="#cbc5b6"/>
+<path d="M37 84H863" stroke="#536c77" stroke-width="2"/><text x="39" y="62" fill="#22252c" font-family="Georgia, serif" font-size="29">Cómo se conserva una lista</text>
+<path d="M40 105v118" stroke="#536c77" stroke-width="3"/>
+<text x="52" y="122" fill="#536c77" font-family="Arial, sans-serif" font-size="13" font-weight="bold">TEXTO</text>
+<text x="52" y="151" fill="#22252c" font-family="Georgia, serif" font-size="18">Pasaje y edición</text>
+<text x="52" y="173" fill="#373a45" font-family="Arial, sans-serif" font-size="14">Distinguir inventario y relato</text>
+<path d="M320 105v118" stroke="#536c77" stroke-width="3"/>
+<text x="332" y="122" fill="#536c77" font-family="Arial, sans-serif" font-size="13" font-weight="bold">IMAGEN</text>
+<text x="332" y="151" fill="#22252c" font-family="Georgia, serif" font-size="18">Atributo y procedencia</text>
+<text x="332" y="173" fill="#373a45" font-family="Arial, sans-serif" font-size="14">Identificar la acción elegida</text>
+<path d="M600 105v118" stroke="#536c77" stroke-width="3"/>
+<text x="612" y="122" fill="#536c77" font-family="Arial, sans-serif" font-size="13" font-weight="bold">SERIE</text>
+<text x="612" y="151" fill="#22252c" font-family="Georgia, serif" font-size="18">Orden y lagunas</text>
+<text x="612" y="173" fill="#373a45" font-family="Arial, sans-serif" font-size="14">Comprobar el lugar de cada pieza</text>
+</svg>

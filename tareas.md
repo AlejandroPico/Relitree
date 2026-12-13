@@ -4,6 +4,8 @@ El registro de entregas recoge el trabajo incorporado. Las fases pendientes deta
 
 ## Registro de entregas
 
+- [x] Relitree 1.8.60. Entrega 35.2 con [Los diez avatares de Vishnu](enciclopedia/es/religiones/hinduismo/deidades-i/los-diez-avatares-de-vishnu.md), [Krishna](enciclopedia/es/religiones/hinduismo/deidades-i/krishna.md), [Rama y Sita](enciclopedia/es/religiones/hinduismo/deidades-i/rama-y-sita.md), [Ganesha](enciclopedia/es/religiones/hinduismo/deidades-i/ganesha.md). Siete de doce estudios de E35. E01 actualizado en textos, simbología, calendarios, mapa, historiografía y glosario. La siguiente entrada es Kartikeya (Murugan).
+
 - [x] Relitree 1.8.59. Entrega 35.1 con [Brahma y Sarasvati](enciclopedia/es/religiones/hinduismo/deidades-i/brahma-y-sarasvati.md), [Vishnu y Lakshmi](enciclopedia/es/religiones/hinduismo/deidades-i/vishnu-y-lakshmi.md), [Shiva y Parvati](enciclopedia/es/religiones/hinduismo/deidades-i/shiva-y-parvati.md). Tres de doce estudios de E35. E01 actualizado en textos, simbología, calendarios, mapa, historiografía y glosario. La siguiente entrada es Los diez avatares de Vishnu.
 
 - [x] Relitree 1.8.58. Entrega 34.3 con [Las seis escuelas filosóficas](enciclopedia/es/religiones/hinduismo/fundamentos/las-seis-escuelas-filosoficas.md), [Templos y arquitectura sagrada](enciclopedia/es/religiones/hinduismo/fundamentos/templos-y-arquitectura-sagrada.md), [Festividades hindúes](enciclopedia/es/religiones/hinduismo/fundamentos/festividades-hindues.md), [Simbología hindú](enciclopedia/es/religiones/hinduismo/fundamentos/simbologia-hindu.md). E34 completa con doce artículos. E01 actualizado en textos, simbología, calendarios, mapa, historiografía y glosario. La siguiente fase es E35, Las deidades (I), desde Brahma y Sarasvati.
