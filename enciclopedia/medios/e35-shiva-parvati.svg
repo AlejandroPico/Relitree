@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="270" viewBox="0 0 900 270" role="img" aria-labelledby="tit desc">
+<title id="tit">Papeles de Pārvatī y Umā</title><desc id="desc">Selección de figuras en el texto, el poema y el rito. [3,9,13,19,24]</desc>
+<rect width="900" height="270" fill="#f8f6ef"/><rect x="16" y="16" width="868" height="238" fill="none" stroke="#cbc5b6"/>
+<path d="M37 84H863" stroke="#59614b" stroke-width="2"/><text x="39" y="62" fill="#22252c" font-family="Georgia, serif" font-size="29">Papeles de Pārvatī y Umā</text>
+<path d="M40 105v118" stroke="#59614b" stroke-width="3"/>
+<text x="52" y="122" fill="#59614b" font-family="Arial, sans-serif" font-size="13" font-weight="bold">UPANISHAD</text>
+<text x="52" y="151" fill="#22252c" font-family="Georgia, serif" font-size="18">Umā Haimavatī</text>
+<text x="52" y="173" fill="#373a45" font-family="Arial, sans-serif" font-size="14">Explica la manifestación a Indra</text>
+<path d="M320 105v118" stroke="#59614b" stroke-width="3"/>
+<text x="332" y="122" fill="#59614b" font-family="Arial, sans-serif" font-size="13" font-weight="bold">POEMA</text>
+<text x="332" y="151" fill="#22252c" font-family="Georgia, serif" font-size="18">Pārvatī asceta</text>
+<text x="332" y="173" fill="#373a45" font-family="Arial, sans-serif" font-size="14">Disciplina antes del matrimonio</text>
+<path d="M600 105v118" stroke="#59614b" stroke-width="3"/>
+<text x="612" y="122" fill="#59614b" font-family="Arial, sans-serif" font-size="13" font-weight="bold">FESTIVIDAD</text>
+<text x="612" y="151" fill="#22252c" font-family="Georgia, serif" font-size="18">Gaurī</text>
+<text x="612" y="173" fill="#373a45" font-family="Arial, sans-serif" font-size="14">Culto, votos y procesión</text>
+</svg>

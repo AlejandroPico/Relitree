@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="270" viewBox="0 0 900 270" role="img" aria-labelledby="tit desc">
+<title id="tit">Tres formas de presencia de Śiva</title><desc id="desc">Recorrido por un antecedente védico, el culto del liṅga y un repertorio visual. [1,2,5,16,17]</desc>
+<rect width="900" height="270" fill="#f8f6ef"/><rect x="16" y="16" width="868" height="238" fill="none" stroke="#cbc5b6"/>
+<path d="M37 84H863" stroke="#59614b" stroke-width="2"/><text x="39" y="62" fill="#22252c" font-family="Georgia, serif" font-size="29">Tres formas de presencia de Śiva</text>
+<path d="M40 105v118" stroke="#59614b" stroke-width="3"/>
+<text x="52" y="122" fill="#59614b" font-family="Arial, sans-serif" font-size="13" font-weight="bold">VEDAS</text>
+<text x="52" y="151" fill="#22252c" font-family="Georgia, serif" font-size="18">Rudra</text>
+<text x="52" y="173" fill="#373a45" font-family="Arial, sans-serif" font-size="14">El arquero y los remedios</text>
+<path d="M320 105v118" stroke="#59614b" stroke-width="3"/>
+<text x="332" y="122" fill="#59614b" font-family="Arial, sans-serif" font-size="13" font-weight="bold">SANTUARIO</text>
+<text x="332" y="151" fill="#22252c" font-family="Georgia, serif" font-size="18">Liṅga</text>
+<text x="332" y="173" fill="#373a45" font-family="Arial, sans-serif" font-size="14">Presencia y ablución</text>
+<path d="M600 105v118" stroke="#59614b" stroke-width="3"/>
+<text x="612" y="122" fill="#59614b" font-family="Arial, sans-serif" font-size="13" font-weight="bold">IMAGEN</text>
+<text x="612" y="151" fill="#22252c" font-family="Georgia, serif" font-size="18">Naṭarāja</text>
+<text x="612" y="173" fill="#373a45" font-family="Arial, sans-serif" font-size="14">Danza, protección y fuego</text>
+</svg>

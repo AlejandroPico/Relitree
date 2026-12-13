@@ -671,9 +671,11 @@ Las primeras entregas cubren los movimientos judíos modernos. Los Saduceos se s
 
 ## Fase E35 · Hinduismo y sijismo · Las deidades (I)
 
-- Brahma y Sarasvati
-- Vishnu y Lakshmi
-- Shiva y Parvati
+**Entrega 35.1.** Brahma y Sarasvati, Vishnu y Lakshmi, y Shiva y Parvati. Relitree 1.8.59. Actualizados los seis temas de E01.
+
+- [x] [Brahma y Sarasvati](es/religiones/hinduismo/deidades-i/brahma-y-sarasvati.md). 5.035 palabras de cuerpo y 4 figuras documentadas.
+- [x] [Vishnu y Lakshmi](es/religiones/hinduismo/deidades-i/vishnu-y-lakshmi.md). 5.115 palabras de cuerpo y 4 figuras documentadas.
+- [x] [Shiva y Parvati](es/religiones/hinduismo/deidades-i/shiva-y-parvati.md). 5.075 palabras de cuerpo y 4 figuras documentadas.
 - Los diez avatares de Vishnu
 - Krishna
 - Rama y Sita

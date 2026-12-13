@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 6271
+palabras: 6324
 fuentes:
   - "https://fid4sa-repository.ub.uni-heidelberg.de/110/1/VedicCanon_1997.pdf"
   - "https://vedicheritage.gov.in/introduction/"
@@ -406,6 +406,11 @@ fuentes:
   - "https://books.google.com/books?id=jEzh2QSNdlEC"
   - "https://aa.usno.navy.mil/downloads/c15_usb_online.pdf"
   - "https://www.thetbs.org/study-materials/wp-content/uploads/2023/03/The-Illustrated-Encyclopedia-of-Hinduism-2-Vol-Set.pdf"
+  - "https://academic.oup.com/book/12694/chapter-abstract/162719365"
+  - "https://academic.oup.com/reference/62357/reference-article-abstract/554505118"
+  - "https://ucrisportal.univie.ac.at/en/publications/vai%E1%B9%A3%E1%B9%87ava-p%C4%81%C3%B1car%C4%81tra/"
+  - "https://academic.oup.com/reference/62357/reference-article-abstract/554515949"
+  - "https://www.metmuseum.org/art/collection/search/39359"
 ---
 
 # Glosario general
@@ -1110,6 +1115,10 @@ Tekke designa una casa de una orden sufí. Se usa también el árabe zawiya, com
 
 *Darśana* designa aquí una perspectiva o [[hinduismo/fundamentos/las-seis-escuelas-filosoficas|escuela filosófica]], y *darśan* se emplea en [[hinduismo/fundamentos/templos-y-arquitectura-sagrada|el ámbito del templo]] para el encuentro visual con la presencia divina. *Pramāṇa* es un medio de conocimiento válido; *tithi*, una unidad lunar de [[hinduismo/fundamentos/festividades-hindues|cómputo festivo]]; y *tilaka*, una familia de [[hinduismo/fundamentos/simbologia-hindu|marcas corporales]]. [380, 381, 382, 383, 384]
 
+## Brahmā, brahman, arcā y liṅga
+
+En [[hinduismo/deidades-i/brahma-y-sarasvati|Brahma y Sarasvati]] se distingue el nombre del dios Brahmā del término filosófico *brahman*. *Arcā* se usa en el [[hinduismo/deidades-i/vishnu-y-lakshmi|culto vaiṣṇava]] para la forma divina atendida ritualmente; *liṅga* designa una forma de presencia en el [[hinduismo/deidades-i/shiva-y-parvati|culto de Śiva]]. Cada término se identifica por el texto, el objeto o la práctica donde aparece. [369, 385, 386, 387, 388, 389]
+
 
 ## Fuentes
 
@@ -1529,3 +1538,8 @@ Tekke designa una casa de una orden sufí. Se usa también el árabe zawiya, com
 382. Diana L. Eck. [Darśan: Seeing the Divine Image in India](https://books.google.com/books?id=jEzh2QSNdlEC).
 383. U.S. Naval Observatory. [Explanatory Supplement to the Astronomical Almanac, capítulo sobre calendarios](https://aa.usno.navy.mil/downloads/c15_usb_online.pdf).
 384. James G. Lochtefeld. [The Illustrated Encyclopedia of Hinduism, voces tilaka, tripundra y urdhvapundra](https://www.thetbs.org/study-materials/wp-content/uploads/2023/03/The-Illustrated-Encyclopedia-of-Hinduism-2-Vol-Set.pdf).
+385. Arvind Sharma. [Brahmā, Classical Hindu Thought](https://academic.oup.com/book/12694/chapter-abstract/162719365).
+386. Oxford Bibliographies in Hinduism. [Viṣṇu](https://academic.oup.com/reference/62357/reference-article-abstract/554505118).
+387. Universidad de Viena. [Vaiṣṇava Pāñcarātra, ficha bibliográfica especializada](https://ucrisportal.univie.ac.at/en/publications/vai%E1%B9%A3%E1%B9%87ava-p%C4%81%C3%B1car%C4%81tra/).
+388. Oxford Bibliographies in Hinduism. [Rudra-Shiva](https://academic.oup.com/reference/62357/reference-article-abstract/554515949).
+389. The Metropolitan Museum of Art. [Linga Cover with Four Faces of Shiva, Nepal](https://www.metmuseum.org/art/collection/search/39359).

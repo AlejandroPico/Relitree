@@ -194,6 +194,8 @@ La entrega 34.2 publica El Ramayana, Los Puranas, Dharma, karma, samsara y moksh
 
 La entrega 34.3 completa los doce artículos de E34 en Relitree 1.8.58. Los cuatro estudios nuevos se enlazan desde El hinduismo por épocas. La siguiente fase es E35, Hinduismo y sijismo · Las deidades (I), desde Brahma y Sarasvati.
 
+La entrega 35.1 abre E35 con Brahma y Sarasvati, Vishnu y Lakshmi, y Shiva y Parvati en Relitree 1.8.59. Los tres estudios se abren en Deidades hindúes (I) y se enlazan desde El hinduismo por épocas. La siguiente entrada es Los diez avatares de Vishnu.
+
 ## Mantenimiento acumulativo de E01
 
 **Aplicación obligatoria en la misma entrega.** Quien añada una tradición a la enciclopedia o revise de manera sustancial una tradición existente, aunque el cambio se haga en un subartículo, debe revisar los seis temas comparativos de E01. Se considera sustancial un cambio que aporta información nueva, corrige una interpretación o sustituye un dato o una fuente relevante. Aplicar también el procedimiento al corregir, renombrar, fusionar o retirar una tradición si ello afecta a sus referencias en E01. Los ajustes de ortografía o presentación se benefician de una corrección directa cuando también afectan a una entrada comparativa.

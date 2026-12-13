@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="270" viewBox="0 0 900 270" role="img" aria-labelledby="tit desc">
+<title id="tit">Tres formas de narrar un origen</title><desc id="desc">Comparación entre un himno védico, una narración puránica y un cómputo de ciclos. [2,8,9,14]</desc>
+<rect width="900" height="270" fill="#f8f6ef"/><rect x="16" y="16" width="868" height="238" fill="none" stroke="#cbc5b6"/>
+<path d="M37 84H863" stroke="#865237" stroke-width="2"/><text x="39" y="62" fill="#22252c" font-family="Georgia, serif" font-size="29">Tres formas de narrar un origen</text>
+<path d="M40 105v118" stroke="#865237" stroke-width="3"/>
+<text x="52" y="122" fill="#865237" font-family="Arial, sans-serif" font-size="13" font-weight="bold">VEDAS</text>
+<text x="52" y="151" fill="#22252c" font-family="Georgia, serif" font-size="18">Germen dorado</text>
+<text x="52" y="173" fill="#373a45" font-family="Arial, sans-serif" font-size="14">El himno pregunta a quién se</text>
+<text x="52" y="190" fill="#373a45" font-family="Arial, sans-serif" font-size="14">ofrece</text>
+<path d="M320 105v118" stroke="#865237" stroke-width="3"/>
+<text x="332" y="122" fill="#865237" font-family="Arial, sans-serif" font-size="13" font-weight="bold">PURANAS</text>
+<text x="332" y="151" fill="#22252c" font-family="Georgia, serif" font-size="18">Nacimiento en el loto</text>
+<text x="332" y="173" fill="#373a45" font-family="Arial, sans-serif" font-size="14">Brahmā busca el origen de su</text>
+<text x="332" y="190" fill="#373a45" font-family="Arial, sans-serif" font-size="14">asiento</text>
+<path d="M600 105v118" stroke="#865237" stroke-width="3"/>
+<text x="612" y="122" fill="#865237" font-family="Arial, sans-serif" font-size="13" font-weight="bold">TIEMPO CÓSMICO</text>
+<text x="612" y="151" fill="#22252c" font-family="Georgia, serif" font-size="18">Día de Brahmā</text>
+<text x="612" y="173" fill="#373a45" font-family="Arial, sans-serif" font-size="14">La formación del mundo se repite</text>
+</svg>

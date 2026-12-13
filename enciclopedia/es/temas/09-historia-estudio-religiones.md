@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 6124
+palabras: 6172
 fuentes:
   - "https://fid4sa-repository.ub.uni-heidelberg.de/110/1/VedicCanon_1997.pdf"
   - "https://ich.unesco.org/en/RL/vedic-chanting-00062"
@@ -442,6 +442,13 @@ fuentes:
   - "https://academic.oup.com/reference/62357/reference-article-abstract/554512638"
   - "https://orca.cardiff.ac.uk/id/eprint/37341/1/Adam%20Hardy%2C%20Typologies%20.pdf"
   - "https://resources.metmuseum.org/resources/metpublications/pdf/The_Art_of_South_and_Southeast_Asia_A_Resource_for_Educators.pdf"
+  - "https://academic.oup.com/book/33632"
+  - "https://www.degruyterbrill.com/document/isbn/9789047420361/html"
+  - "https://academic.oup.com/book/26000/chapter-abstract/193852138"
+  - "https://umma.umich.edu/objects/vishnu-on-ananta-1985-1-132/"
+  - "https://www.metmuseum.org/art/collection/search/38542"
+  - "https://www.metmuseum.org/art/collection/search/38515"
+  - "https://whc.unesco.org/en/list/244/"
 ---
 
 # Historia del estudio de las religiones
@@ -1022,6 +1029,10 @@ La edición crítica de [[hinduismo/fundamentos/el-ramayana|El Ramayana]], los m
 
 [[hinduismo/fundamentos/las-seis-escuelas-filosoficas|Las seis escuelas filosóficas]] permite situar textos base, comentarios y argumentos rivales. En [[hinduismo/fundamentos/templos-y-arquitectura-sagrada|Templos y arquitectura sagrada]], la planta, la elevación y los documentos de cada fase sostienen afirmaciones de distinto alcance. Un catálogo de arte conserva a menudo evidencias complementarias sobre piezas desplazadas. [416, 417, 418, 419, 420]
 
+## Deidades, fuentes e historia de la identificación
+
+Los himnos sobre [[hinduismo/deidades-i/brahma-y-sarasvati|Sarasvatī]] se estudian con filología y preguntas históricas sobre su geografía. Las imágenes de [[hinduismo/deidades-i/vishnu-y-lakshmi|Viṣṇu y Lakṣmī]] requieren procedencia y catálogo, además de relatos. En [[hinduismo/deidades-i/shiva-y-parvati|Elephanta]], el programa del santuario permite distinguir la imagen de Śiva de varias caras de una tríada de deidades separadas. [421, 422, 423, 424, 425, 426, 427]
+
 
 ## Fuentes
 
@@ -1475,3 +1486,10 @@ La edición crítica de [[hinduismo/fundamentos/el-ramayana|El Ramayana]], los m
 418. Oxford Bibliographies in Hinduism. [Architecture](https://academic.oup.com/reference/62357/reference-article-abstract/554512638).
 419. Adam Hardy. [Indian Temple Typologies](https://orca.cardiff.ac.uk/id/eprint/37341/1/Adam%20Hardy%2C%20Typologies%20.pdf).
 420. The Metropolitan Museum of Art. [The Art of South and Southeast Asia: A Resource for Educators](https://resources.metmuseum.org/resources/metpublications/pdf/The_Art_of_South_and_Southeast_Asia_A_Resource_for_Educators.pdf).
+421. Stephanie W. Jamison y Joel P. Brereton. [The Rigveda: The Earliest Religious Poetry of India](https://academic.oup.com/book/33632).
+422. Catherine Ludvik. [Sarasvatī: Riverine Goddess of Knowledge](https://www.degruyterbrill.com/document/isbn/9789047420361/html).
+423. Oxford History of Hinduism. [The Elusive Sarasvatī: A Goddess, a River, and the Search for the Universal in the Particular](https://academic.oup.com/book/26000/chapter-abstract/193852138).
+424. University of Michigan Museum of Art. [Vishnu on Ananta, inventario 1985/1.132](https://umma.umich.edu/objects/vishnu-on-ananta-1985-1-132/).
+425. The Metropolitan Museum of Art. [Gaja Lakshmi, Goddess of Fortune, Cachemira](https://www.metmuseum.org/art/collection/search/38542).
+426. The Metropolitan Museum of Art. [Vaikuntha Vishnu, Cachemira](https://www.metmuseum.org/art/collection/search/38515).
+427. Centro del Patrimonio Mundial de la UNESCO. [Elephanta Caves](https://whc.unesco.org/en/list/244/).

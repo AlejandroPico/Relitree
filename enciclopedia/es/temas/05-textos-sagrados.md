@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 6555
+palabras: 6608
 fuentes:
   - "https://obnb.uk/p16707532-the-rigveda-the-earliest-religious-poetry-of-india"
   - "https://fid4sa-repository.ub.uni-heidelberg.de/110/1/VedicCanon_1997.pdf"
@@ -396,6 +396,12 @@ fuentes:
   - "https://wellcomecollection.org/works/nrk4hah7"
   - "https://aa.usno.navy.mil/downloads/c15_usb_online.pdf"
   - "https://academic.oup.com/book/36659"
+  - "https://academic.oup.com/book/33632"
+  - "https://www.degruyterbrill.com/document/isbn/9789047420361/html"
+  - "https://www.gretil.uni-goettingen.de/gretil.html"
+  - "https://academic.oup.com/reference/62357/reference-article-abstract/554505118"
+  - "https://muse.jhu.edu/book/546"
+  - "https://academic.oup.com/jhs/article-abstract/3/1/36/2188849"
 ---
 
 # Textos sagrados del mundo comparados
@@ -996,6 +1002,10 @@ El [[hinduismo/fundamentos/el-ramayana|Ramayana]] permite comparar una edición 
 
 En [[hinduismo/fundamentos/las-seis-escuelas-filosoficas|Las seis escuelas filosóficas]], los *sūtra* se leen junto a comentarios y objeciones. En [[hinduismo/fundamentos/festividades-hindues|Festividades hindúes]], un relato puede explicar el rito y un almanaque precisar su momento. Identificar obra, comentario y lugar de uso aclara qué autoridad se atribuye a cada texto. [376, 377, 378, 379, 380]
 
+## Himnos, relatos de origen y poesía de deidades
+
+[[hinduismo/deidades-i/brahma-y-sarasvati|Brahma y Sarasvati]] compara himnos védicos y escenas puránicas. [[hinduismo/deidades-i/vishnu-y-lakshmi|Vishnu y Lakshmi]] distingue el himno de los tres pasos y el repertorio de Śrī. [[hinduismo/deidades-i/shiva-y-parvati|Shiva y Parvati]] sitúa el Rudra védico, Umā en la Kena Upanishad y la ascesis de Pārvatī en el *Kumārasambhava*. Cada género hace preguntas distintas sobre una figura divina. [366, 381, 382, 383, 384, 385, 386]
+
 
 ## Fuentes
 
@@ -1404,3 +1414,9 @@ En [[hinduismo/fundamentos/las-seis-escuelas-filosoficas|Las seis escuelas filos
 378. Jaimini, traducción y comentario de Ganganath Jha. [The Pūrva Mīmāṃsā Sūtras, capítulos I–III](https://wellcomecollection.org/works/nrk4hah7).
 379. U.S. Naval Observatory. [Explanatory Supplement to the Astronomical Almanac, capítulo sobre calendarios](https://aa.usno.navy.mil/downloads/c15_usb_online.pdf).
 380. Gavin Flood, ed. [The Oxford History of Hinduism: Hindu Practice](https://academic.oup.com/book/36659).
+381. Stephanie W. Jamison y Joel P. Brereton. [The Rigveda: The Earliest Religious Poetry of India](https://academic.oup.com/book/33632).
+382. Catherine Ludvik. [Sarasvatī: Riverine Goddess of Knowledge](https://www.degruyterbrill.com/document/isbn/9789047420361/html).
+383. Universidad de Gotinga. [GRETIL, transcripción del Bhāgavata Purāṇa y otros Puranas](https://www.gretil.uni-goettingen.de/gretil.html).
+384. Oxford Bibliographies in Hinduism. [Viṣṇu](https://academic.oup.com/reference/62357/reference-article-abstract/554505118).
+385. Constantina Rhodes. [Invoking Lakshmi: The Goddess of Wealth in Song and Ceremony](https://muse.jhu.edu/book/546).
+386. Journal of Hindu Studies. [Beauty and Words Relating to Beauty in the Rāmāyaṇa, the Kāvyas of Aśvaghoṣa, and Kālidāsa’s Kumārasaṃbhava](https://academic.oup.com/jhs/article-abstract/3/1/36/2188849).

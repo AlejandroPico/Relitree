@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="270" viewBox="0 0 900 270" role="img" aria-labelledby="tit desc">
+<title id="tit">Santuarios en el sur de India</title><desc id="desc">Tres centros con formas de culto relacionadas. [7,8,9,19]</desc>
+<rect width="900" height="270" fill="#f8f6ef"/><rect x="16" y="16" width="868" height="238" fill="none" stroke="#cbc5b6"/>
+<path d="M37 84H863" stroke="#43687d" stroke-width="2"/><text x="39" y="62" fill="#22252c" font-family="Georgia, serif" font-size="29">Santuarios en el sur de India</text>
+<path d="M40 105v118" stroke="#43687d" stroke-width="3"/>
+<text x="52" y="122" fill="#43687d" font-family="Arial, sans-serif" font-size="13" font-weight="bold">SRIRANGAM</text>
+<text x="52" y="151" fill="#22252c" font-family="Georgia, serif" font-size="18">Raṅganātha</text>
+<text x="52" y="173" fill="#373a45" font-family="Arial, sans-serif" font-size="14">Viṣṇu en una forma reclinada</text>
+<path d="M320 105v118" stroke="#43687d" stroke-width="3"/>
+<text x="332" y="122" fill="#43687d" font-family="Arial, sans-serif" font-size="13" font-weight="bold">TIRUMALA</text>
+<text x="332" y="151" fill="#22252c" font-family="Georgia, serif" font-size="18">Veṅkaṭeśvara</text>
+<text x="332" y="173" fill="#373a45" font-family="Arial, sans-serif" font-size="14">Santuario de Viṣṇu en la colina</text>
+<path d="M600 105v118" stroke="#43687d" stroke-width="3"/>
+<text x="612" y="122" fill="#43687d" font-family="Arial, sans-serif" font-size="13" font-weight="bold">TIRUCHANUR</text>
+<text x="612" y="151" fill="#22252c" font-family="Georgia, serif" font-size="18">Padmāvatī</text>
+<text x="612" y="173" fill="#373a45" font-family="Arial, sans-serif" font-size="14">Santuario propio de la diosa</text>
+</svg>

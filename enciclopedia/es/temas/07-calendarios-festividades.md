@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 5950
+palabras: 5991
 fuentes:
   - "https://books.google.com/books?vid=ISBN0521438780"
   - "https://academic.oup.com/book/36659"
@@ -335,6 +335,13 @@ fuentes:
   - "https://iucat.iu.edu/iue/1582013"
   - "https://aa.usno.navy.mil/downloads/c15_usb_online.pdf"
   - "https://www.incredibleindia.gov.in/en/festivals-and-events/odisha/rath-yatra"
+  - "https://www.eoibudapest.gov.in/section/news/vasant-panchami-and-saraswati-pooja/"
+  - "https://www.keralatourism.org/kerala-article/2011/navaratri-festival-kerala/129"
+  - "https://asia.si.edu/whats-on/events/celebrations/diwali/"
+  - "https://www.tirumala.org/PatAtThiruchanoorSevas.aspx"
+  - "https://www.incredibleindia.gov.in/en/festivals-and-events/teej"
+  - "https://www.hinduamerican.org/maha-shivaratri"
+  - "https://www.tourism.rajasthan.gov.in/content/dam/rajasthan-tourism/english/fairsandfestivals/gangaurfestival2018.pdf"
 ---
 
 # Calendarios y festividades del mundo
@@ -905,6 +912,10 @@ La *Ramlila* adapta el [[hinduismo/fundamentos/el-ramayana|Ramayana]] a ciclos l
 
 Una *tithi* mide un tramo de la separación angular entre el Sol y la Luna. [[hinduismo/fundamentos/festividades-hindues|Festividades hindúes]] explica cómo se combina con reglas de observancia y programas locales. Ratha Yātrā y Kumbh Mela permiten comparar secuencias de desplazamiento, ofrenda y visita. [315, 322, 323]
 
+## Votos, primeras letras y fiestas de deidades
+
+[[hinduismo/deidades-i/brahma-y-sarasvati|Sarasvatī]] recibe culto en Vasant Panchami y en celebraciones meridionales de Navarātri. En [[hinduismo/deidades-i/vishnu-y-lakshmi|el culto a Lakṣmī]] se observan Diwali y votos regionales. [[hinduismo/deidades-i/shiva-y-parvati|Śiva y Pārvatī]] tienen observancias que incluyen Mahāśivarātri, Teej y Gangaur, con diferencias de calendario, participantes y destinatario. [324, 325, 326, 327, 328, 329, 330]
+
 
 ## Fuentes
 
@@ -1254,3 +1265,10 @@ Una *tithi* mide un tramo de la separación angular entre el Sol y la Luna. [[hi
 321. Ludo Rocher. [The Purāṇas](https://iucat.iu.edu/iue/1582013).
 322. U.S. Naval Observatory. [Explanatory Supplement to the Astronomical Almanac, capítulo sobre calendarios](https://aa.usno.navy.mil/downloads/c15_usb_online.pdf).
 323. Ministerio de Turismo de India. [Rath Yatra, Odisha](https://www.incredibleindia.gov.in/en/festivals-and-events/odisha/rath-yatra).
+324. Embajada de India en Budapest. [Vasant Panchami and Saraswati Pooja](https://www.eoibudapest.gov.in/section/news/vasant-panchami-and-saraswati-pooja/).
+325. Kerala Tourism. [Navaratri Festival, Sarasvatī y Vidyārambham](https://www.keralatourism.org/kerala-article/2011/navaratri-festival-kerala/129).
+326. National Museum of Asian Art, Smithsonian Institution. [Diwali](https://asia.si.edu/whats-on/events/celebrations/diwali/).
+327. Tirumala Tirupati Devasthanams. [Padmavathi Ammavari Temple at Tiruchanoor: Sevas](https://www.tirumala.org/PatAtThiruchanoorSevas.aspx).
+328. Ministerio de Turismo de India. [Teej: Celebrating love, devotion, and monsoons](https://www.incredibleindia.gov.in/en/festivals-and-events/teej).
+329. Hindu American Foundation. [Maha Shivaratri](https://www.hinduamerican.org/maha-shivaratri).
+330. Rajasthan Tourism. [Gangaur Festival](https://www.tourism.rajasthan.gov.in/content/dam/rajasthan-tourism/english/fairsandfestivals/gangaurfestival2018.pdf).

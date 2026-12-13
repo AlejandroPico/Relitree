@@ -1,7 +1,7 @@
 ---
 estado: completo
 fase: E34
-palabras: 10221
+palabras: 10276
 titulo_indice: Hinduismo
 ficha_resumen: {"Atlas": "Hinduismo clásico y continuidad por épocas", "Marco histórico": "Subcontinente indio y redes regionales y transnacionales", "Textos": "Vedas, Upanishads, epopeyas, Puranas y tradiciones de culto", "Formas de práctica": "Ritual doméstico y de templo, peregrinación, yoga y devoción", "Afiliación mundial": "Cerca de 1.200 millones en 2020, según Pew Research Center"}
 fuentes:
@@ -57,6 +57,12 @@ fuentes:
   - "https://orca.cardiff.ac.uk/id/eprint/37341/1/Adam%20Hardy%2C%20Typologies%20.pdf"
   - "https://resources.metmuseum.org/resources/metpublications/pdf/The_Art_of_South_and_Southeast_Asia_A_Resource_for_Educators.pdf"
   - "https://books.google.com/books?id=jEzh2QSNdlEC"
+  - "https://www.degruyterbrill.com/document/isbn/9789047420361/html"
+  - "https://academic.oup.com/book/12694/chapter-abstract/162719365"
+  - "https://academic.oup.com/reference/62357/reference-article-abstract/554505118"
+  - "https://academic.oup.com/book/26000/chapter-abstract/193851099"
+  - "https://academic.oup.com/reference/62357/reference-article-abstract/554515949"
+  - "https://academic.oup.com/reference/62357/reference-article-abstract/554514879"
 ---
 
 # El hinduismo por épocas
@@ -369,6 +375,10 @@ Se pueden seguir en el atlas las entradas [[vedica|Religión védica]], [[brahma
 
 [[hinduismo/fundamentos/las-seis-escuelas-filosoficas|Las seis escuelas filosóficas]] compara teorías del conocimiento, la acción y la liberación. [[hinduismo/fundamentos/templos-y-arquitectura-sagrada|Templos y arquitectura sagrada]] relaciona planta, santuario y recorrido en casos de India, el Sudeste Asiático y la diáspora. [[hinduismo/fundamentos/festividades-hindues|Festividades hindúes]] explica los calendarios y examina observancias de culto, hogar y peregrinación. [[hinduismo/fundamentos/simbologia-hindu|Simbología hindú]] sitúa oṃ, los atributos de las deidades y las marcas de pertenencia en su contexto. [8, 40, 47, 48, 49, 50, 51, 52]
 
+## Deidades hindúes (I)
+
+[[hinduismo/deidades-i/brahma-y-sarasvati|Brahma y Sarasvati]] reúne los relatos de creación y la relación de Sarasvatī con el río, la palabra y el aprendizaje. [[hinduismo/deidades-i/vishnu-y-lakshmi|Vishnu y Lakshmi]] presenta sus manifestaciones, imágenes y cultos de templo y hogar. [[hinduismo/deidades-i/shiva-y-parvati|Shiva y Parvati]] sigue la ascesis, el matrimonio, las formas de la Diosa y las imágenes que reúnen a la pareja. [53, 54, 55, 56, 57, 58]
+
 
 ## Fuentes
 
@@ -424,3 +434,9 @@ Se pueden seguir en el atlas las entradas [[vedica|Religión védica]], [[brahma
 50. Adam Hardy. [Indian Temple Typologies](https://orca.cardiff.ac.uk/id/eprint/37341/1/Adam%20Hardy%2C%20Typologies%20.pdf).
 51. The Metropolitan Museum of Art. [The Art of South and Southeast Asia: A Resource for Educators](https://resources.metmuseum.org/resources/metpublications/pdf/The_Art_of_South_and_Southeast_Asia_A_Resource_for_Educators.pdf).
 52. Diana L. Eck. [Darśan: Seeing the Divine Image in India](https://books.google.com/books?id=jEzh2QSNdlEC).
+53. Catherine Ludvik. [Sarasvatī: Riverine Goddess of Knowledge](https://www.degruyterbrill.com/document/isbn/9789047420361/html).
+54. Arvind Sharma. [Brahmā, Classical Hindu Thought](https://academic.oup.com/book/12694/chapter-abstract/162719365).
+55. Oxford Bibliographies in Hinduism. [Viṣṇu](https://academic.oup.com/reference/62357/reference-article-abstract/554505118).
+56. Oxford History of Hinduism. [Śrī/Lakṣmī: Goddess of Plenitude and Ideal of Womanhood](https://academic.oup.com/book/26000/chapter-abstract/193851099).
+57. Oxford Bibliographies in Hinduism. [Rudra-Shiva](https://academic.oup.com/reference/62357/reference-article-abstract/554515949).
+58. Oxford Bibliographies in Hinduism. [Pārvatī](https://academic.oup.com/reference/62357/reference-article-abstract/554514879).

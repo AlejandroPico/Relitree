@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 6049
+palabras: 6095
 fuentes:
   - "https://academic.oup.com/book/50014/chapter-abstract/422709244"
   - "https://gretil.sub.uni-goettingen.de/gretil.htm"
@@ -349,6 +349,12 @@ fuentes:
   - "https://books.google.com/books?id=jEzh2QSNdlEC"
   - "https://www.thetbs.org/study-materials/wp-content/uploads/2023/03/The-Illustrated-Encyclopedia-of-Hinduism-2-Vol-Set.pdf"
   - "https://ignca.gov.in/divisionss/kalakosa/kalasamalocana/indian-temple-architecture/"
+  - "https://www.metmuseum.org/art/collection/search/38265"
+  - "https://www.metmuseum.org/art/collection/search/78265"
+  - "https://umma.umich.edu/objects/vishnu-on-ananta-1985-1-132/"
+  - "https://www.metmuseum.org/art/collection/search/38542"
+  - "https://www.metmuseum.org/art/collection/search/39198"
+  - "https://www.metmuseum.org/art/collection/search/39327"
 ---
 
 # Simbología religiosa comparada
@@ -911,6 +917,10 @@ En el [[hinduismo/fundamentos/el-ramayana|Ramayana]], las sandalias, el anillo y
 
 [[hinduismo/fundamentos/simbologia-hindu|Simbología hindú]] distingue el sonido de *oṃ*, su escritura y su uso como emblema. Una identificación de deidad combina atributos, postura y acompañantes; las marcas de frente requieren además contexto de aplicación. El recorrido de [[hinduismo/fundamentos/templos-y-arquitectura-sagrada|Templos y arquitectura sagrada]] muestra cómo la posición en una puerta o dentro de un eje modifica lo que puede verse. [331, 332, 333, 334, 335]
 
+## Atributos individuales y figuras compartidas
+
+Los rostros de [[hinduismo/deidades-i/brahma-y-sarasvati|Brahmā]] y la *vīṇā* de Sarasvatī ayudan a identificar figuras que también pueden llevar libros o cuentas. [[hinduismo/deidades-i/vishnu-y-lakshmi|Viṣṇu sobre Ananta y Gajalakṣmī]] muestran usos diferentes del loto y el agua. [[hinduismo/deidades-i/shiva-y-parvati|Ardhanārīśvara y Somāskanda]] organizan de maneras distintas la relación de Śiva con Pārvatī. [331, 336, 337, 338, 339, 340, 341]
+
 
 ## Fuentes
 
@@ -1273,3 +1283,9 @@ En el [[hinduismo/fundamentos/el-ramayana|Ramayana]], las sandalias, el anillo y
 333. Diana L. Eck. [Darśan: Seeing the Divine Image in India](https://books.google.com/books?id=jEzh2QSNdlEC).
 334. James G. Lochtefeld. [The Illustrated Encyclopedia of Hinduism, voces tilaka, tripundra y urdhvapundra](https://www.thetbs.org/study-materials/wp-content/uploads/2023/03/The-Illustrated-Encyclopedia-of-Hinduism-2-Vol-Set.pdf).
 335. Indira Gandhi National Centre for the Arts. [Indian Temple Architecture](https://ignca.gov.in/divisionss/kalakosa/kalasamalocana/indian-temple-architecture/).
+336. The Metropolitan Museum of Art. [Brahma, Camboya, período de Angkor, inventario 36.96.3](https://www.metmuseum.org/art/collection/search/38265).
+337. The Metropolitan Museum of Art. [Saraswati, goddess of learning, estampa de Mumbai](https://www.metmuseum.org/art/collection/search/78265).
+338. University of Michigan Museum of Art. [Vishnu on Ananta, inventario 1985/1.132](https://umma.umich.edu/objects/vishnu-on-ananta-1985-1-132/).
+339. The Metropolitan Museum of Art. [Gaja Lakshmi, Goddess of Fortune, Cachemira](https://www.metmuseum.org/art/collection/search/38542).
+340. The Metropolitan Museum of Art. [Ardhanarishvara, Composite of Shiva and Parvati, Camboya](https://www.metmuseum.org/art/collection/search/39198).
+341. The Metropolitan Museum of Art. [Shiva, Parvati, and Their Son Skanda (Somaskandamurti), período Chola](https://www.metmuseum.org/art/collection/search/39327).

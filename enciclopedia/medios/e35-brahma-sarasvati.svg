@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="270" viewBox="0 0 900 270" role="img" aria-labelledby="tit desc">
+<title id="tit">El repertorio de Sarasvatī</title><desc id="desc">Tres formas de representar la deidad en textos, objetos y prácticas. [1,2,3,11]</desc>
+<rect width="900" height="270" fill="#f8f6ef"/><rect x="16" y="16" width="868" height="238" fill="none" stroke="#cbc5b6"/>
+<path d="M37 84H863" stroke="#865237" stroke-width="2"/><text x="39" y="62" fill="#22252c" font-family="Georgia, serif" font-size="29">El repertorio de Sarasvatī</text>
+<path d="M40 105v118" stroke="#865237" stroke-width="3"/>
+<text x="52" y="122" fill="#865237" font-family="Arial, sans-serif" font-size="13" font-weight="bold">RÍO</text>
+<text x="52" y="151" fill="#22252c" font-family="Georgia, serif" font-size="18">Agua y protección</text>
+<text x="52" y="173" fill="#373a45" font-family="Arial, sans-serif" font-size="14">Himnos del Rigveda</text>
+<path d="M320 105v118" stroke="#865237" stroke-width="3"/>
+<text x="332" y="122" fill="#865237" font-family="Arial, sans-serif" font-size="13" font-weight="bold">PALABRA</text>
+<text x="332" y="151" fill="#22252c" font-family="Georgia, serif" font-size="18">Libro y escritura</text>
+<text x="332" y="173" fill="#373a45" font-family="Arial, sans-serif" font-size="14">Transmisión y aprendizaje</text>
+<path d="M600 105v118" stroke="#865237" stroke-width="3"/>
+<text x="612" y="122" fill="#865237" font-family="Arial, sans-serif" font-size="13" font-weight="bold">MÚSICA</text>
+<text x="612" y="151" fill="#22252c" font-family="Georgia, serif" font-size="18">Vīṇā</text>
+<text x="612" y="173" fill="#373a45" font-family="Arial, sans-serif" font-size="14">Ejecución y enseñanza</text>
+</svg>

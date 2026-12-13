@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 6089
+palabras: 6135
 fuentes:
   - "https://www.pewresearch.org/religion/2025/06/09/hindu-population-change/"
   - "https://pluralism.org/hinduism"
@@ -386,6 +386,10 @@ fuentes:
   - "https://www.legislative.gov.in/static/uploads/2025/07/359f70a69695affb9d72f8393102bd2e.pdf"
   - "https://www.pewresearch.org/religion/2021/06/29/attitudes-about-caste/"
   - "https://www.roots.gov.sg/collection-landing/listing/1186047"
+  - "https://www.tourism.rajasthan.gov.in/brahma-temple.html"
+  - "https://tirumala.org/PatAtThiruchanoorTempleLegend.aspx"
+  - "https://www.shrikashivishwanath.org/mythology"
+  - "https://badrinath-kedarnath.gov.in/AboutUs/BKTC_About_us.aspx"
 ---
 
 # Mapa religioso actual: demografía y tendencias
@@ -946,6 +950,10 @@ El estudio de [[hinduismo/fundamentos/castas-y-varnas|castas y varnas]] distingu
 
 La distribución de recintos de culto, participantes en una fiesta y personas que se identifican con una religión corresponde a medidas distintas. [[hinduismo/fundamentos/templos-y-arquitectura-sagrada|Templos y arquitectura sagrada]] presenta comunidades que sostienen espacios fuera de India. [[hinduismo/fundamentos/festividades-hindues|Festividades hindúes]] muestra qué cambia al trasladar una procesión o un calendario a otra ciudad. [364, 368]
 
+## Santuarios y rutas de peregrinación hindúes
+
+Pushkar conserva un templo de [[hinduismo/deidades-i/brahma-y-sarasvati|Brahmā]]. Tirumala y Tiruchanur permiten seguir la relación ritual de [[hinduismo/deidades-i/vishnu-y-lakshmi|Veṅkaṭeśvara y Padmāvatī]]. Varanasi y Kedarnath sitúan cultos de [[hinduismo/deidades-i/shiva-y-parvati|Śiva]] en ámbitos urbano y de montaña. La presencia de santuarios y el itinerario de peregrinación documentan prácticas y lugares de culto. [369, 370, 371, 372]
+
 
 ## Fuentes
 
@@ -1344,3 +1352,7 @@ La distribución de recintos de culto, participantes en una fiesta y personas qu
 366. Gobierno de la India. [The Constitution of India, texto consolidado](https://www.legislative.gov.in/static/uploads/2025/07/359f70a69695affb9d72f8393102bd2e.pdf).
 367. Pew Research Center. [Attitudes about caste in India, 2021](https://www.pewresearch.org/religion/2021/06/29/attitudes-about-caste/).
 368. National Heritage Board de Singapur. [The Sri Thandayuthapani Temple at Tank Road](https://www.roots.gov.sg/collection-landing/listing/1186047).
+369. Rajasthan Tourism. [Brahma Mandir, Pushkar](https://www.tourism.rajasthan.gov.in/brahma-temple.html).
+370. Tirumala Tirupati Devasthanams. [Padmavathi Ammavari Temple at Tiruchanoor: Temple Legend](https://tirumala.org/PatAtThiruchanoorTempleLegend.aspx).
+371. Shri Kashi Vishwanath Official Web Portal. [Mythology, Kashi Vishwanath Temple](https://www.shrikashivishwanath.org/mythology).
+372. Shri Badarinath Kedarnath Temple Committee. [Información institucional, Kedarnath](https://badrinath-kedarnath.gov.in/AboutUs/BKTC_About_us.aspx).

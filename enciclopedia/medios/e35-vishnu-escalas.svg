@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="270" viewBox="0 0 900 270" role="img" aria-labelledby="tit desc">
+<title id="tit">Tres maneras de venerar a Śrī</title><desc id="desc">Escalas de relación doméstica, procesional y doctrinal. [7,8,10,12,17]</desc>
+<rect width="900" height="270" fill="#f8f6ef"/><rect x="16" y="16" width="868" height="238" fill="none" stroke="#cbc5b6"/>
+<path d="M37 84H863" stroke="#43687d" stroke-width="2"/><text x="39" y="62" fill="#22252c" font-family="Georgia, serif" font-size="29">Tres maneras de venerar a Śrī</text>
+<path d="M40 105v118" stroke="#43687d" stroke-width="3"/>
+<text x="52" y="122" fill="#43687d" font-family="Arial, sans-serif" font-size="13" font-weight="bold">HOGAR</text>
+<text x="52" y="151" fill="#22252c" font-family="Georgia, serif" font-size="18">Luces y ofrendas</text>
+<text x="52" y="173" fill="#373a45" font-family="Arial, sans-serif" font-size="14">Acogida y bien recibido</text>
+<path d="M320 105v118" stroke="#43687d" stroke-width="3"/>
+<text x="332" y="122" fill="#43687d" font-family="Arial, sans-serif" font-size="13" font-weight="bold">SANTUARIO</text>
+<text x="332" y="151" fill="#22252c" font-family="Georgia, serif" font-size="18">Visita y voto</text>
+<text x="332" y="173" fill="#373a45" font-family="Arial, sans-serif" font-size="14">Ritmo y presencia de la imagen</text>
+<path d="M600 105v118" stroke="#43687d" stroke-width="3"/>
+<text x="612" y="122" fill="#43687d" font-family="Arial, sans-serif" font-size="13" font-weight="bold">TEOLOGÍA</text>
+<text x="612" y="151" fill="#22252c" font-family="Georgia, serif" font-size="18">Śrī y la gracia</text>
+<text x="612" y="173" fill="#373a45" font-family="Arial, sans-serif" font-size="14">Entrega y mediación</text>
+</svg>
