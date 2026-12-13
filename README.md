@@ -1,5 +1,9 @@
 # Relitree
 
+**Versión 1.8.58**
+
+La entrega 34.3 completa E34 con Las seis escuelas filosóficas, Templos y arquitectura sagrada, Festividades hindúes y Simbología hindú. Los cuatro estudios se abren desde Fundamentos del hinduismo y amplían los seis temas comparativos de E01.
+
 **Versión 1.8.57**
 
 La entrega 34.2 publica El Ramayana, Los Puranas, Dharma, karma, samsara y moksha, y Castas y varnas. Los cuatro estudios se abren desde Fundamentos del hinduismo y amplían los seis temas comparativos de E01.

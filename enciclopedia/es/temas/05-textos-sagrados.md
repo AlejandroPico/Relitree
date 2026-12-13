@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 6511
+palabras: 6555
 fuentes:
   - "https://obnb.uk/p16707532-the-rigveda-the-earliest-religious-poetry-of-india"
   - "https://fid4sa-repository.ub.uni-heidelberg.de/110/1/VedicCanon_1997.pdf"
@@ -391,6 +391,11 @@ fuentes:
   - "https://publishing.cdlib.org/ucpressebooks/public/book/many-ramayanas-the-diversity-of-a-narrative-tradition-in-south-asia.html"
   - "https://doi.org/10.1093/obo/9780195399318-0043"
   - "https://brill.com/display/book/9789004277137/BP000001.pdf"
+  - "https://iep.utm.edu/hindu-ph/"
+  - "https://plato.stanford.edu/entries/language-india/"
+  - "https://wellcomecollection.org/works/nrk4hah7"
+  - "https://aa.usno.navy.mil/downloads/c15_usb_online.pdf"
+  - "https://academic.oup.com/book/36659"
 ---
 
 # Textos sagrados del mundo comparados
@@ -987,6 +992,10 @@ Las [[hinduismo/fundamentos/las-upanishads|Upanishads]] pertenecen a la transmis
 
 El [[hinduismo/fundamentos/el-ramayana|Ramayana]] permite comparar una edición crítica de Vālmīki con obras en tamil, avadhi y otras lenguas, y con el teatro religioso. En [[hinduismo/fundamentos/los-puranas|Los Puranas]] una misma obra circula por recensiones y secciones con usos diferenciados, desde el relato dinástico hasta la guía ritual vinculada a un lugar. Para citar un pasaje conviene identificar versión, capítulo y soporte. [371, 372, 373, 374, 375]
 
+## Escritura, comentario y fecha de observancia
+
+En [[hinduismo/fundamentos/las-seis-escuelas-filosoficas|Las seis escuelas filosóficas]], los *sūtra* se leen junto a comentarios y objeciones. En [[hinduismo/fundamentos/festividades-hindues|Festividades hindúes]], un relato puede explicar el rito y un almanaque precisar su momento. Identificar obra, comentario y lugar de uso aclara qué autoridad se atribuye a cada texto. [376, 377, 378, 379, 380]
+
 
 ## Fuentes
 
@@ -1390,3 +1399,8 @@ El [[hinduismo/fundamentos/el-ramayana|Ramayana]] permite comparar una edición 
 373. Paula Richman, ed. [Many Ramayanas: The Diversity of a Narrative Tradition in South Asia](https://publishing.cdlib.org/ucpressebooks/public/book/many-ramayanas-the-diversity-of-a-narrative-tradition-in-south-asia.html).
 374. Greg Bailey. [Purāṇas, Oxford Bibliographies](https://doi.org/10.1093/obo/9780195399318-0043).
 375. Hans T. Bakker, Peter C. Bisschop y Yuko Yokochi. [The Skandapurāṇa, III, edición crítica e introducción](https://brill.com/display/book/9789004277137/BP000001.pdf).
+376. Shyam Ranganathan. [Hindu Philosophy](https://iep.utm.edu/hindu-ph/).
+377. Stanford Encyclopedia of Philosophy. [Language and Testimony in Classical Indian Philosophy](https://plato.stanford.edu/entries/language-india/).
+378. Jaimini, traducción y comentario de Ganganath Jha. [The Pūrva Mīmāṃsā Sūtras, capítulos I–III](https://wellcomecollection.org/works/nrk4hah7).
+379. U.S. Naval Observatory. [Explanatory Supplement to the Astronomical Almanac, capítulo sobre calendarios](https://aa.usno.navy.mil/downloads/c15_usb_online.pdf).
+380. Gavin Flood, ed. [The Oxford History of Hinduism: Hindu Practice](https://academic.oup.com/book/36659).

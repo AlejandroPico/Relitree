@@ -190,7 +190,9 @@ La versión 1.8.25 publica los cuatro primeros estudios de E29. La versión 1.8.
 
 La entrega 34.1 publica cuatro de los doce artículos de E34 en Relitree 1.8.56. Los Vedas, Las Upanishads y El Mahabharata y la Bhagavad Gita se enlazan desde El hinduismo por épocas y se abren en Fundamentos del hinduismo. Quedó previsto continuar por El Ramayana.
 
-La entrega 34.2 publica El Ramayana, Los Puranas, Dharma, karma, samsara y moksha, y Castas y varnas en Relitree 1.8.57. Los ocho artículos publicados de E34 se abren en la rama Hinduismo. La siguiente entrada es Las seis escuelas filosóficas.
+La entrega 34.2 publica El Ramayana, Los Puranas, Dharma, karma, samsara y moksha, y Castas y varnas en Relitree 1.8.57. Los ocho artículos publicados de E34 se abren en la rama Hinduismo. Quedó previsto continuar por Las seis escuelas filosóficas.
+
+La entrega 34.3 completa los doce artículos de E34 en Relitree 1.8.58. Los cuatro estudios nuevos se enlazan desde El hinduismo por épocas. La siguiente fase es E35, Hinduismo y sijismo · Las deidades (I), desde Brahma y Sarasvati.
 
 ## Mantenimiento acumulativo de E01
 

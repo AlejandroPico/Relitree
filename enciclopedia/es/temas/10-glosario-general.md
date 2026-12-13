@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 6225
+palabras: 6271
 fuentes:
   - "https://fid4sa-repository.ub.uni-heidelberg.de/110/1/VedicCanon_1997.pdf"
   - "https://vedicheritage.gov.in/introduction/"
@@ -401,6 +401,11 @@ fuentes:
   - "https://academic.oup.com/edited-volume/34387/chapter-abstract/291605666"
   - "https://academic.oup.com/book/8791"
   - "https://www.cambridge.org/core/books/abs/caste-society-and-politics-in-india-from-the-eighteenth-century-to-the-modern-age/historical-origins-of-a-caste-society/801DB02277ABFFE46A70193AF00D3D36"
+  - "https://iep.utm.edu/hindu-ph/"
+  - "https://plato.stanford.edu/entries/epistemology-india/"
+  - "https://books.google.com/books?id=jEzh2QSNdlEC"
+  - "https://aa.usno.navy.mil/downloads/c15_usb_online.pdf"
+  - "https://www.thetbs.org/study-materials/wp-content/uploads/2023/03/The-Illustrated-Encyclopedia-of-Hinduism-2-Vol-Set.pdf"
 ---
 
 # Glosario general
@@ -1101,6 +1106,10 @@ Tekke designa una casa de una orden sufí. Se usa también el árabe zawiya, com
 
 [[hinduismo/fundamentos/dharma-karma-samsara-y-moksha|Dharma]] puede designar deber, orden o enseñanza. *Karma* remite a la acción y sus efectos, *samsara* a la continuidad de las existencias condicionadas y *moksha* a la liberación. En [[hinduismo/fundamentos/castas-y-varnas|Castas y varnas]], *varṇa* remite a los órdenes de una clasificación amplia y *jāti* a grupos sociales concretos de nacimiento. Las traducciones se ajustan al pasaje, la escuela y el período. [375, 376, 377, 378, 379]
 
+## Darśana, darśan y vocabulario ritual
+
+*Darśana* designa aquí una perspectiva o [[hinduismo/fundamentos/las-seis-escuelas-filosoficas|escuela filosófica]], y *darśan* se emplea en [[hinduismo/fundamentos/templos-y-arquitectura-sagrada|el ámbito del templo]] para el encuentro visual con la presencia divina. *Pramāṇa* es un medio de conocimiento válido; *tithi*, una unidad lunar de [[hinduismo/fundamentos/festividades-hindues|cómputo festivo]]; y *tilaka*, una familia de [[hinduismo/fundamentos/simbologia-hindu|marcas corporales]]. [380, 381, 382, 383, 384]
+
 
 ## Fuentes
 
@@ -1515,3 +1524,8 @@ Tekke designa una casa de una orden sufí. Se usa también el árabe zawiya, com
 377. Oxford Handbook of Eschatology. [Hindu Eschatology](https://academic.oup.com/edited-volume/34387/chapter-abstract/291605666).
 378. Patrick Olivelle y Donald R. Davis Jr., eds. [Hindu Law: A New History of Dharmaśāstra](https://academic.oup.com/book/8791).
 379. Susan Bayly. [Historical Origins of a ‘Caste Society’](https://www.cambridge.org/core/books/abs/caste-society-and-politics-in-india-from-the-eighteenth-century-to-the-modern-age/historical-origins-of-a-caste-society/801DB02277ABFFE46A70193AF00D3D36).
+380. Shyam Ranganathan. [Hindu Philosophy](https://iep.utm.edu/hindu-ph/).
+381. Stephen H. Phillips. [Epistemology in Classical Indian Philosophy](https://plato.stanford.edu/entries/epistemology-india/).
+382. Diana L. Eck. [Darśan: Seeing the Divine Image in India](https://books.google.com/books?id=jEzh2QSNdlEC).
+383. U.S. Naval Observatory. [Explanatory Supplement to the Astronomical Almanac, capítulo sobre calendarios](https://aa.usno.navy.mil/downloads/c15_usb_online.pdf).
+384. James G. Lochtefeld. [The Illustrated Encyclopedia of Hinduism, voces tilaka, tripundra y urdhvapundra](https://www.thetbs.org/study-materials/wp-content/uploads/2023/03/The-Illustrated-Encyclopedia-of-Hinduism-2-Vol-Set.pdf).

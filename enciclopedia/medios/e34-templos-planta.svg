@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="420" viewBox="0 0 900 420" role="img" aria-labelledby="tit desc">
+  <title id="tit">Aproximación al santuario y circunvalación</title>
+  <desc id="desc">Planta ideal. Un eje une la entrada, la sala, el vestíbulo y la cámara del santuario. Un recorrido exterior rodea la cámara con esta a la derecha.</desc>
+  <defs>
+    <marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="strokeWidth">
+      <path d="M0 0 8 4 0 8Z" fill="#9d4a36"/>
+    </marker>
+  </defs>
+  <rect width="900" height="420" fill="#f8f6ef"/>
+  <rect x="16" y="16" width="868" height="388" fill="none" stroke="#cbc5b6"/>
+  <text x="40" y="60" font-family="Georgia, serif" font-size="29" fill="#22252c">Aproximación y circunvalación</text>
+  <path d="M40 82H860" stroke="#77593f" stroke-width="2"/>
+  <g stroke="#77593f" stroke-width="2">
+    <path d="M100 217H168M100 273H168" fill="none"/>
+    <path d="M168 224V177H383V224M168 266V313H383V266" fill="none"/>
+    <path d="M383 224H483M383 266H483" fill="none"/>
+    <path d="M483 224V185H603V305H483V266" fill="#dacdbb"/>
+    <rect x="524" y="226" width="38" height="38" rx="3" fill="#77593f"/>
+    <path d="M82 245H509" fill="none" stroke="#5b655b" stroke-dasharray="6 6"/>
+  </g>
+  <path d="M460 198V154H638V335H459V289" fill="none" stroke="#9d4a36" stroke-width="3" marker-end="url(#arrow)"/>
+  <g font-family="Arial, sans-serif" font-size="16" fill="#22252c" text-anchor="middle">
+    <text x="123" y="313">Entrada</text>
+    <text x="267" y="207">Sala</text>
+    <text x="433" y="211">Vestíbulo</text>
+    <text x="543" y="207">Santuario</text>
+    <text x="548" y="136">Circunvalación</text>
+  </g>
+  <text x="77" y="367" font-family="Arial, sans-serif" font-size="15" fill="#373a45">Disposición ideal con circulación en torno a la cámara.</text>
+</svg>

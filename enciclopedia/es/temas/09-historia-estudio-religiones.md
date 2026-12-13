@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 6080
+palabras: 6124
 fuentes:
   - "https://fid4sa-repository.ub.uni-heidelberg.de/110/1/VedicCanon_1997.pdf"
   - "https://ich.unesco.org/en/RL/vedic-chanting-00062"
@@ -437,6 +437,11 @@ fuentes:
   - "https://brill.com/display/book/9789004277137/BP000001.pdf"
   - "https://www.cambridge.org/core/books/abs/caste-society-and-politics-in-india-from-the-eighteenth-century-to-the-modern-age/historical-origins-of-a-caste-society/801DB02277ABFFE46A70193AF00D3D36"
   - "https://doi.org/10.1515/9781400840946"
+  - "https://plato.stanford.edu/entries/epistemology-india/"
+  - "https://plato.stanford.edu/entries/language-india/"
+  - "https://academic.oup.com/reference/62357/reference-article-abstract/554512638"
+  - "https://orca.cardiff.ac.uk/id/eprint/37341/1/Adam%20Hardy%2C%20Typologies%20.pdf"
+  - "https://resources.metmuseum.org/resources/metpublications/pdf/The_Art_of_South_and_Southeast_Asia_A_Resource_for_Educators.pdf"
 ---
 
 # Historia del estudio de las religiones
@@ -1013,6 +1018,10 @@ La edición crítica del [[hinduismo/fundamentos/mahabharata-y-bhagavad-gita|Mah
 
 La edición crítica de [[hinduismo/fundamentos/el-ramayana|El Ramayana]], los manuscritos de [[hinduismo/fundamentos/los-puranas|Los Puranas]] y las fuentes de [[hinduismo/fundamentos/castas-y-varnas|Castas y varnas]] ilustran tres problemas de método. Una variante textual depende de su testimonio. Un pasaje de una compilación necesita fecharse por separado. Una regla jerárquica se coteja con archivos y experiencias situadas para valorar sus efectos históricos. [410, 411, 412, 413, 414, 415]
 
+## Cómo comparar escuelas e interpretar edificios
+
+[[hinduismo/fundamentos/las-seis-escuelas-filosoficas|Las seis escuelas filosóficas]] permite situar textos base, comentarios y argumentos rivales. En [[hinduismo/fundamentos/templos-y-arquitectura-sagrada|Templos y arquitectura sagrada]], la planta, la elevación y los documentos de cada fase sostienen afirmaciones de distinto alcance. Un catálogo de arte conserva a menudo evidencias complementarias sobre piezas desplazadas. [416, 417, 418, 419, 420]
+
 
 ## Fuentes
 
@@ -1461,3 +1470,8 @@ La edición crítica de [[hinduismo/fundamentos/el-ramayana|El Ramayana]], los m
 413. Hans T. Bakker, Peter C. Bisschop y Yuko Yokochi. [The Skandapurāṇa, III, edición crítica e introducción](https://brill.com/display/book/9789004277137/BP000001.pdf).
 414. Susan Bayly. [Historical Origins of a ‘Caste Society’](https://www.cambridge.org/core/books/abs/caste-society-and-politics-in-india-from-the-eighteenth-century-to-the-modern-age/historical-origins-of-a-caste-society/801DB02277ABFFE46A70193AF00D3D36).
 415. Nicholas B. Dirks. [Castes of Mind: Colonialism and the Making of Modern India](https://doi.org/10.1515/9781400840946).
+416. Stephen H. Phillips. [Epistemology in Classical Indian Philosophy](https://plato.stanford.edu/entries/epistemology-india/).
+417. Stanford Encyclopedia of Philosophy. [Language and Testimony in Classical Indian Philosophy](https://plato.stanford.edu/entries/language-india/).
+418. Oxford Bibliographies in Hinduism. [Architecture](https://academic.oup.com/reference/62357/reference-article-abstract/554512638).
+419. Adam Hardy. [Indian Temple Typologies](https://orca.cardiff.ac.uk/id/eprint/37341/1/Adam%20Hardy%2C%20Typologies%20.pdf).
+420. The Metropolitan Museum of Art. [The Art of South and Southeast Asia: A Resource for Educators](https://resources.metmuseum.org/resources/metpublications/pdf/The_Art_of_South_and_Southeast_Asia_A_Resource_for_Educators.pdf).

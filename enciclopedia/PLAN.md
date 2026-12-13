@@ -654,6 +654,8 @@ Las primeras entregas cubren los movimientos judíos modernos. Los Saduceos se s
 
 **Entrega 34.2.** El Ramayana, Los Puranas, Dharma, karma, samsara y moksha, y Castas y varnas. Relitree 1.8.57. Actualizados los seis temas de E01.
 
+**Entrega 34.3.** Las seis escuelas filosóficas, Templos y arquitectura sagrada, Festividades hindúes y Simbología hindú. Relitree 1.8.58. Cierra E34 con sus doce artículos completos. Actualizados los seis temas de E01.
+
 - [x] [Hinduismo (artículo principal, por épocas)](es/religiones/hinduismo.md). 10.098 palabras de cuerpo y 11 figuras documentadas.
 - [x] [Los Vedas](es/religiones/hinduismo/fundamentos/los-vedas.md). 5.171 palabras de cuerpo y 3 figuras documentadas.
 - [x] [Las Upanishads](es/religiones/hinduismo/fundamentos/las-upanishads.md). 5.184 palabras de cuerpo y 3 figuras documentadas.
@@ -662,10 +664,10 @@ Las primeras entregas cubren los movimientos judíos modernos. Los Saduceos se s
 - [x] [Los Puranas](es/religiones/hinduismo/fundamentos/los-puranas.md). 5.121 palabras de cuerpo y 3 figuras documentadas.
 - [x] [Dharma, karma, samsara y moksha](es/religiones/hinduismo/fundamentos/dharma-karma-samsara-y-moksha.md). 5.049 palabras de cuerpo y 3 figuras documentadas.
 - [x] [Castas y varnas](es/religiones/hinduismo/fundamentos/castas-y-varnas.md). 5.021 palabras de cuerpo y 3 figuras documentadas.
-- Las seis escuelas filosóficas
-- Templos y arquitectura sagrada
-- Festividades hindúes
-- Simbología hindú
+- [x] [Las seis escuelas filosóficas](es/religiones/hinduismo/fundamentos/las-seis-escuelas-filosoficas.md). 5.092 palabras de cuerpo y 3 figuras documentadas.
+- [x] [Templos y arquitectura sagrada](es/religiones/hinduismo/fundamentos/templos-y-arquitectura-sagrada.md). 5.036 palabras de cuerpo y 4 figuras documentadas.
+- [x] [Festividades hindúes](es/religiones/hinduismo/fundamentos/festividades-hindues.md). 5.070 palabras de cuerpo y 3 figuras documentadas.
+- [x] [Simbología hindú](es/religiones/hinduismo/fundamentos/simbologia-hindu.md). 5.048 palabras de cuerpo y 4 figuras documentadas.
 
 ## Fase E35 · Hinduismo y sijismo · Las deidades (I)
 

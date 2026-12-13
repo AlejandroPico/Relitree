@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 5909
+palabras: 5950
 fuentes:
   - "https://books.google.com/books?vid=ISBN0521438780"
   - "https://academic.oup.com/book/36659"
@@ -333,6 +333,8 @@ fuentes:
   - "https://ich.unesco.org/en/RL/ramlila-the-traditional-performance-of-the-ramayana-00110"
   - "https://doi.org/10.1093/obo/9780195399318-0043"
   - "https://iucat.iu.edu/iue/1582013"
+  - "https://aa.usno.navy.mil/downloads/c15_usb_online.pdf"
+  - "https://www.incredibleindia.gov.in/en/festivals-and-events/odisha/rath-yatra"
 ---
 
 # Calendarios y festividades del mundo
@@ -899,6 +901,10 @@ En los calendarios del [[hinduismo|hinduismo]], el *tithi* es una unidad definid
 
 La *Ramlila* adapta el [[hinduismo/fundamentos/el-ramayana|Ramayana]] a ciclos locales de representación que se relacionan en muchos casos con Dussehra. Secciones de [[hinduismo/fundamentos/los-puranas|los Puranas]] explican observancias para momentos determinados y ofrecen relatos que se escuchan durante el rito. El día del calendario, la duración de la función y el episodio representado son datos distintos al comparar una fiesta. [318, 319, 320, 321]
 
+## La tithi, la fecha civil y el recorrido
+
+Una *tithi* mide un tramo de la separación angular entre el Sol y la Luna. [[hinduismo/fundamentos/festividades-hindues|Festividades hindúes]] explica cómo se combina con reglas de observancia y programas locales. Ratha Yātrā y Kumbh Mela permiten comparar secuencias de desplazamiento, ofrenda y visita. [315, 322, 323]
+
 
 ## Fuentes
 
@@ -1246,3 +1252,5 @@ La *Ramlila* adapta el [[hinduismo/fundamentos/el-ramayana|Ramayana]] a ciclos l
 319. UNESCO. [Ramlila, representación tradicional del Ramayana](https://ich.unesco.org/en/RL/ramlila-the-traditional-performance-of-the-ramayana-00110).
 320. Greg Bailey. [Purāṇas, Oxford Bibliographies](https://doi.org/10.1093/obo/9780195399318-0043).
 321. Ludo Rocher. [The Purāṇas](https://iucat.iu.edu/iue/1582013).
+322. U.S. Naval Observatory. [Explanatory Supplement to the Astronomical Almanac, capítulo sobre calendarios](https://aa.usno.navy.mil/downloads/c15_usb_online.pdf).
+323. Ministerio de Turismo de India. [Rath Yatra, Odisha](https://www.incredibleindia.gov.in/en/festivals-and-events/odisha/rath-yatra).

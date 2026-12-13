@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 5993
+palabras: 6049
 fuentes:
   - "https://academic.oup.com/book/50014/chapter-abstract/422709244"
   - "https://gretil.sub.uni-goettingen.de/gretil.htm"
@@ -345,6 +345,10 @@ fuentes:
   - "https://www.metmuseum.org/art/collection/search/454344"
   - "https://www.metmuseum.org/art/collection/search/909649"
   - "https://wellcomecollection.org/works/bg6s96v2"
+  - "https://academic.oup.com/book/50014/chapter-abstract/422709298"
+  - "https://books.google.com/books?id=jEzh2QSNdlEC"
+  - "https://www.thetbs.org/study-materials/wp-content/uploads/2023/03/The-Illustrated-Encyclopedia-of-Hinduism-2-Vol-Set.pdf"
+  - "https://ignca.gov.in/divisionss/kalakosa/kalasamalocana/indian-temple-architecture/"
 ---
 
 # Simbología religiosa comparada
@@ -903,6 +907,10 @@ El Naṭarāja muestra a Śiva como señor de la danza. En bronces de época Cho
 
 En el [[hinduismo/fundamentos/el-ramayana|Ramayana]], las sandalias, el anillo y la joya funcionan como señales de reconocimiento. Las representaciones de [[hinduismo/fundamentos/los-puranas|los Puranas]] pueden condensar un episodio en un atributo, como un arma de la Diosa, o mostrar varios momentos del relato en un mismo espacio, como la victoria de Kṛṣṇa sobre Kāliya. La identificación mejora cuando se añade el testimonio de procedencia o el inventario de la obra. [327, 328, 329, 330]
 
+## Atributos, gestos y signos de pertenencia
+
+[[hinduismo/fundamentos/simbologia-hindu|Simbología hindú]] distingue el sonido de *oṃ*, su escritura y su uso como emblema. Una identificación de deidad combina atributos, postura y acompañantes; las marcas de frente requieren además contexto de aplicación. El recorrido de [[hinduismo/fundamentos/templos-y-arquitectura-sagrada|Templos y arquitectura sagrada]] muestra cómo la posición en una puerta o dentro de un eje modifica lo que puede verse. [331, 332, 333, 334, 335]
+
 
 ## Fuentes
 
@@ -1260,3 +1268,8 @@ En el [[hinduismo/fundamentos/el-ramayana|Ramayana]], las sandalias, el anillo y
 328. The Metropolitan Museum of Art. [Rama recibe a Sugriva y Jambavat, folio de un Ramayana](https://www.metmuseum.org/art/collection/search/454344).
 329. The Metropolitan Museum of Art. [Krishna subduing Kaliya, objeto 2024.332](https://www.metmuseum.org/art/collection/search/909649).
 330. Thomas B. Coburn. [Encountering the Goddess: A Translation of the Devī-māhātmya and a Study of Its Interpretation](https://wellcomecollection.org/works/bg6s96v2).
+331. The Metropolitan Museum of Art. [The Art of South and Southeast Asia: A Resource for Educators](https://resources.metmuseum.org/resources/metpublications/pdf/The_Art_of_South_and_Southeast_Asia_A_Resource_for_Educators.pdf).
+332. Patrick Olivelle. [Mandukya Upanisad, The Early Upanisads](https://academic.oup.com/book/50014/chapter-abstract/422709298).
+333. Diana L. Eck. [Darśan: Seeing the Divine Image in India](https://books.google.com/books?id=jEzh2QSNdlEC).
+334. James G. Lochtefeld. [The Illustrated Encyclopedia of Hinduism, voces tilaka, tripundra y urdhvapundra](https://www.thetbs.org/study-materials/wp-content/uploads/2023/03/The-Illustrated-Encyclopedia-of-Hinduism-2-Vol-Set.pdf).
+335. Indira Gandhi National Centre for the Arts. [Indian Temple Architecture](https://ignca.gov.in/divisionss/kalakosa/kalasamalocana/indian-temple-architecture/).

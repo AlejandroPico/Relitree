@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="426" viewBox="0 0 900 426" role="img" aria-labelledby="tit desc">
+<title id="tit">Varias fiestas de otoño</title><desc id="desc">Celebraciones con calendarios cercanos y prácticas propias. [3,5,6,7]</desc>
+<rect width="900" height="426" fill="#f8f6ef"/><rect x="16" y="16" width="868" height="394" fill="none" stroke="#cbc5b6"/>
+<path d="M37 84H863" stroke="#924e3c" stroke-width="2"/><text x="39" y="62" fill="#22252c" font-family="Georgia, serif" font-size="29">Varias fiestas de otoño</text>
+<path d="M40 105v118" stroke="#924e3c" stroke-width="3"/>
+<text x="52" y="122" fill="#924e3c" font-family="Arial, sans-serif" font-size="13" font-weight="bold">GUJARAT</text>
+<text x="52" y="151" fill="#22252c" font-family="Georgia, serif" font-size="18">Garba</text>
+<text x="52" y="173" fill="#373a45" font-family="Arial, sans-serif" font-size="14">Baile en torno a un centro</text>
+<path d="M320 105v118" stroke="#924e3c" stroke-width="3"/>
+<text x="332" y="122" fill="#924e3c" font-family="Arial, sans-serif" font-size="13" font-weight="bold">KOLKATA</text>
+<text x="332" y="151" fill="#22252c" font-family="Georgia, serif" font-size="18">Durga Puja</text>
+<text x="332" y="173" fill="#373a45" font-family="Arial, sans-serif" font-size="14">Culto e imágenes en pabellones</text>
+<path d="M600 105v118" stroke="#924e3c" stroke-width="3"/>
+<text x="612" y="122" fill="#924e3c" font-family="Arial, sans-serif" font-size="13" font-weight="bold">NORTE DE INDIA</text>
+<text x="612" y="151" fill="#22252c" font-family="Georgia, serif" font-size="18">Ramlila</text>
+<text x="612" y="173" fill="#373a45" font-family="Arial, sans-serif" font-size="14">Representación del Ramayana</text>
+<path d="M40 259v118" stroke="#924e3c" stroke-width="3"/>
+<text x="52" y="276" fill="#924e3c" font-family="Arial, sans-serif" font-size="13" font-weight="bold">MUCHAS REGIONES</text>
+<text x="52" y="305" fill="#22252c" font-family="Georgia, serif" font-size="18">Diwali</text>
+<text x="52" y="327" fill="#373a45" font-family="Arial, sans-serif" font-size="14">Luces y reuniones</text>
+</svg>

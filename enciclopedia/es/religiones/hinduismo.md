@@ -1,7 +1,7 @@
 ---
 estado: completo
 fase: E34
-palabras: 10159
+palabras: 10221
 titulo_indice: Hinduismo
 ficha_resumen: {"Atlas": "Hinduismo clásico y continuidad por épocas", "Marco histórico": "Subcontinente indio y redes regionales y transnacionales", "Textos": "Vedas, Upanishads, epopeyas, Puranas y tradiciones de culto", "Formas de práctica": "Ritual doméstico y de templo, peregrinación, yoga y devoción", "Afiliación mundial": "Cerca de 1.200 millones en 2020, según Pew Research Center"}
 fuentes:
@@ -51,6 +51,12 @@ fuentes:
   - "https://www.cambridge.org/core/elements/karma-and-rebirth-in-hinduism/93C67F86CB4CA592A37E8BBD96F18018"
   - "https://www.cambridge.org/core/books/abs/caste-society-and-politics-in-india-from-the-eighteenth-century-to-the-modern-age/historical-origins-of-a-caste-society/801DB02277ABFFE46A70193AF00D3D36"
   - "https://www.legislative.gov.in/static/uploads/2025/07/359f70a69695affb9d72f8393102bd2e.pdf"
+  - "https://iep.utm.edu/hindu-ph/"
+  - "https://plato.stanford.edu/entries/epistemology-india/"
+  - "https://ignca.gov.in/divisionss/kalakosa/kalasamalocana/indian-temple-architecture/"
+  - "https://orca.cardiff.ac.uk/id/eprint/37341/1/Adam%20Hardy%2C%20Typologies%20.pdf"
+  - "https://resources.metmuseum.org/resources/metpublications/pdf/The_Art_of_South_and_Southeast_Asia_A_Resource_for_Educators.pdf"
+  - "https://books.google.com/books?id=jEzh2QSNdlEC"
 ---
 
 # El hinduismo por épocas
@@ -361,6 +367,8 @@ Se pueden seguir en el atlas las entradas [[vedica|Religión védica]], [[brahma
 
 [[hinduismo/fundamentos/el-ramayana|El Ramayana]] sigue los siete libros de la tradición sánscrita y sus versiones regionales. [[hinduismo/fundamentos/los-puranas|Los Puranas]] recorre los ciclos, linajes, relatos devocionales y lugares que ordenan esas compilaciones. [[hinduismo/fundamentos/dharma-karma-samsara-y-moksha|Dharma, karma, samsara y moksha]] explica el vocabulario de la acción y la liberación. [[hinduismo/fundamentos/castas-y-varnas|Castas y varnas]] distingue el modelo de los cuatro órdenes, las comunidades concretas y las categorías del Estado indio. [41, 42, 43, 44, 45, 46]
 
+[[hinduismo/fundamentos/las-seis-escuelas-filosoficas|Las seis escuelas filosóficas]] compara teorías del conocimiento, la acción y la liberación. [[hinduismo/fundamentos/templos-y-arquitectura-sagrada|Templos y arquitectura sagrada]] relaciona planta, santuario y recorrido en casos de India, el Sudeste Asiático y la diáspora. [[hinduismo/fundamentos/festividades-hindues|Festividades hindúes]] explica los calendarios y examina observancias de culto, hogar y peregrinación. [[hinduismo/fundamentos/simbologia-hindu|Simbología hindú]] sitúa oṃ, los atributos de las deidades y las marcas de pertenencia en su contexto. [8, 40, 47, 48, 49, 50, 51, 52]
+
 
 ## Fuentes
 
@@ -410,3 +418,9 @@ Se pueden seguir en el atlas las entradas [[vedica|Religión védica]], [[brahma
 44. Swami Medhananda. [Karma and Rebirth in Hinduism](https://www.cambridge.org/core/elements/karma-and-rebirth-in-hinduism/93C67F86CB4CA592A37E8BBD96F18018).
 45. Susan Bayly. [Historical Origins of a ‘Caste Society’](https://www.cambridge.org/core/books/abs/caste-society-and-politics-in-india-from-the-eighteenth-century-to-the-modern-age/historical-origins-of-a-caste-society/801DB02277ABFFE46A70193AF00D3D36).
 46. Gobierno de la India. [The Constitution of India, texto consolidado](https://www.legislative.gov.in/static/uploads/2025/07/359f70a69695affb9d72f8393102bd2e.pdf).
+47. Shyam Ranganathan. [Hindu Philosophy](https://iep.utm.edu/hindu-ph/).
+48. Stephen H. Phillips. [Epistemology in Classical Indian Philosophy](https://plato.stanford.edu/entries/epistemology-india/).
+49. Indira Gandhi National Centre for the Arts. [Indian Temple Architecture](https://ignca.gov.in/divisionss/kalakosa/kalasamalocana/indian-temple-architecture/).
+50. Adam Hardy. [Indian Temple Typologies](https://orca.cardiff.ac.uk/id/eprint/37341/1/Adam%20Hardy%2C%20Typologies%20.pdf).
+51. The Metropolitan Museum of Art. [The Art of South and Southeast Asia: A Resource for Educators](https://resources.metmuseum.org/resources/metpublications/pdf/The_Art_of_South_and_Southeast_Asia_A_Resource_for_Educators.pdf).
+52. Diana L. Eck. [Darśan: Seeing the Divine Image in India](https://books.google.com/books?id=jEzh2QSNdlEC).
