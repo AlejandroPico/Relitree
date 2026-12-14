@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="408" viewBox="0 0 900 408" role="img" aria-labelledby="tit desc">
+<title id="tit">Del sūtra a las dos ramas</title><desc id="desc">Los comentarios organizan y discuten una tradición común en épocas diferentes.</desc>
+<rect width="900" height="408" fill="#f8f6ef"/>
+<path d="M37 80H863" stroke="#694f32" stroke-width="2"/>
+<text x="39" y="58" fill="#22252c" font-family="Georgia, serif" font-size="29">Del sūtra a las dos ramas</text>
+<path d="M40 104v122" stroke="#694f32" stroke-width="3"/>
+<text x="52" y="121" fill="#694f32" font-family="Arial, sans-serif" font-size="13" font-weight="bold">JAIMINI</text>
+<text x="52" y="150" fill="#22252c" font-family="Georgia, serif" font-size="18">Mīmāṃsāsūtra</text>
+<text x="52" y="174" fill="#373a45" font-family="Arial, sans-serif" font-size="15">Organiza los problemas</text>
+<text x="52" y="191" fill="#373a45" font-family="Arial, sans-serif" font-size="15">exegéticos.</text>
+<path d="M320 104v122" stroke="#694f32" stroke-width="3"/>
+<text x="332" y="121" fill="#694f32" font-family="Arial, sans-serif" font-size="13" font-weight="bold">ŚABARA</text>
+<text x="332" y="150" fill="#22252c" font-family="Georgia, serif" font-size="18">Bhāṣya</text>
+<text x="332" y="174" fill="#373a45" font-family="Arial, sans-serif" font-size="15">Expone argumentos y objeciones.</text>
+<path d="M600 104v122" stroke="#694f32" stroke-width="3"/>
+<text x="612" y="121" fill="#694f32" font-family="Arial, sans-serif" font-size="13" font-weight="bold">KUMĀRILA</text>
+<text x="612" y="150" fill="#22252c" font-family="Georgia, serif" font-size="18">Rama Bhāṭṭa</text>
+<text x="612" y="174" fill="#373a45" font-family="Arial, sans-serif" font-size="15">Desarrolla la defensa y el</text>
+<text x="612" y="191" fill="#373a45" font-family="Arial, sans-serif" font-size="15">lenguaje.</text>
+<path d="M40 256v122" stroke="#694f32" stroke-width="3"/>
+<text x="52" y="273" fill="#694f32" font-family="Arial, sans-serif" font-size="13" font-weight="bold">PRABHĀKARA</text>
+<text x="52" y="302" fill="#22252c" font-family="Georgia, serif" font-size="18">Rama Prābhākara</text>
+<text x="52" y="326" fill="#373a45" font-family="Arial, sans-serif" font-size="15">Explica obligación y conexión</text>
+<text x="52" y="343" fill="#373a45" font-family="Arial, sans-serif" font-size="15">verbal.</text>
+</svg>

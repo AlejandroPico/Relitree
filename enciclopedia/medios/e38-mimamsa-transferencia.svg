@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="256" viewBox="0 0 900 256" role="img" aria-labelledby="tit desc">
+<title id="tit">Modelo, variante y transferencia</title><desc id="desc">La exégesis identifica qué regla se transfiere y cuándo una condición específica la limita.</desc>
+<rect width="900" height="256" fill="#f8f6ef"/>
+<path d="M37 80H863" stroke="#694f32" stroke-width="2"/>
+<text x="39" y="58" fill="#22252c" font-family="Georgia, serif" font-size="29">Modelo, variante y transferencia</text>
+<path d="M40 104v122" stroke="#694f32" stroke-width="3"/>
+<text x="52" y="121" fill="#694f32" font-family="Arial, sans-serif" font-size="13" font-weight="bold">PRAKṚTI</text>
+<text x="52" y="150" fill="#22252c" font-family="Georgia, serif" font-size="18">Modelo ritual</text>
+<text x="52" y="174" fill="#373a45" font-family="Arial, sans-serif" font-size="15">Ofrece una secuencia conocida.</text>
+<path d="M320 104v122" stroke="#694f32" stroke-width="3"/>
+<text x="332" y="121" fill="#694f32" font-family="Arial, sans-serif" font-size="13" font-weight="bold">VIKṚTI</text>
+<text x="332" y="150" fill="#22252c" font-family="Georgia, serif" font-size="18">Forma derivada</text>
+<text x="332" y="174" fill="#373a45" font-family="Arial, sans-serif" font-size="15">Tiene condiciones propias.</text>
+<path d="M600 104v122" stroke="#694f32" stroke-width="3"/>
+<text x="612" y="121" fill="#694f32" font-family="Arial, sans-serif" font-size="13" font-weight="bold">ATIDEŚA</text>
+<text x="612" y="150" fill="#22252c" font-family="Georgia, serif" font-size="18">Transferencia</text>
+<text x="612" y="174" fill="#373a45" font-family="Arial, sans-serif" font-size="15">Relaciona reglas de ambos</text>
+<text x="612" y="191" fill="#373a45" font-family="Arial, sans-serif" font-size="15">casos.</text>
+</svg>

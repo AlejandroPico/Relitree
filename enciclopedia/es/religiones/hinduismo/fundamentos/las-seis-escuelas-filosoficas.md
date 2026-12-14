@@ -1,7 +1,7 @@
 ---
 estado: completo
 fase: E34
-palabras: 5128
+palabras: 5187
 orden: 8
 ficha_resumen: {"Repertorio": "Nyāya, Vaiśeṣika, Sāṃkhya, Yoga, Mīmāṃsā y Vedānta", "Problemas": "Conocimiento, categorías, acción y liberación", "Textos": "Aforismos, tratados, comentarios y obras de debate"}
 fuentes:
@@ -24,6 +24,21 @@ fuentes:
   - "https://www.routledge.com/link/link/p/book/9780415648875"
   - "https://www.gretil.uni-goettingen.de/gretil/corpustei/transformations/html/sa_yuktidIpikA.htm"
   - "https://www.gretil.uni-goettingen.de/gretil/corpustei/transformations/html/sa_pataJjali-yogasUtra-with-bhASya.htm"
+  - "https://www.academia.edu/3520571/A_Concise_Historiography_of_Classical_Yoga_Philosophy"
+  - "https://academic.oup.com/book/63680/chapter-abstract/589304582"
+  - "https://www.penguin.co.uk/books/254332/roots-of-yoga-by-james-mallinson-mark-singleton/9780141978246"
+  - "https://academic.oup.com/book/32847"
+  - "https://www.cambridge.org/core/journals/bulletin-of-the-school-of-oriental-and-african-studies/article/abs/albirunis-arabic-version-of-patanjalis-yogasutra/2986B654B9B0FE42332A6CBA0DD46EE8"
+  - "https://www.vedanta-pitt.org/wp-content/uploads/2020/05/Complete_Works_of_Swami_Vivekananda_all_volumes.pdf"
+  - "https://www.cambridge.org/core/journals/bulletin-of-the-school-of-oriental-and-african-studies/article/abs/albirunis-arabic-version-of-patanjalis-yogasutra-a-translation-of-the-fourth-chapter-and-a-comparison-with-related-texts/A1A057F788DC5DA85EA22703A242178D"
+  - "https://www.gretil.uni-goettingen.de/gretil/corpustei/transformations/html/sa_jaimini-mImAMsAsUtra.htm"
+  - "https://plato.stanford.edu/entries/kumaarila/"
+  - "https://www.oeaw.ac.at/en/ikga/publikationen/sachgebiete/indologie/duty-language-and-exegesis-in-prabhakara-mimamsa"
+  - "https://plato.stanford.edu/archives/spr2017/entries/epistemology-india/"
+  - "https://academic.oup.com/book/3204/chapter/144127615"
+  - "https://austriaca.at/7001-3"
+  - "https://scholarworks.iu.edu/iupjournals/index.php/jwp/article/view/922"
+  - "https://ge.nii.ac.jp/ncid/BA01292685"
 ---
 
 # Las seis escuelas filosóficas
@@ -113,6 +128,8 @@ El discernimiento final (*viveka*) afecta a qué se confunde con quién experime
 
 ## Yoga: práctica, atención y liberación
 
+La ficha de [[yoga|Yoga clásico]] distingue los cuatro libros del tratado, la relación textual entre sūtras y comentario, y la recepción en árabe y en programas modernos. [6, 19, 20, 21, 22, 23, 24, 25, 26]
+
 ### El texto atribuido a Patañjali
 
 La tradición del *Yoga Sūtra* organiza enseñanzas en cuatro libros. Su vínculo con el comentario antiguo atribuido a Vyāsa ha dado lugar a un debate filológico sobre la relación entre ambos y sobre el alcance de su unidad como *Pātañjalayogaśāstra*. El comienzo del texto formula el yoga en relación con el cese de las fluctuaciones de la mente (*citta-vṛtti*). Los pasajes posteriores describen varios tipos de actividad, entre ellos conocimiento, error, construcción verbal, sueño y memoria. El catálogo sirve para que una persona identifique qué sucede cuando se concentra y qué permanece como tendencia aun si una actividad visible se detiene. [1, 5, 6]
@@ -128,6 +145,8 @@ La lista de ocho miembros en *Yoga Sūtra* 2.29 incluye *yama* y *niyama*, restr
 Para interpretar esta lista conviene seguir los pasajes que definen cada miembro. *Āsana* ocupa un puesto y tiene una función concreta en ese corpus. Técnicas de *haṭhayoga*, repertorios modernos de posturas y programas contemporáneos de salud se formaron por trayectorias que incluyen textos, maestros y públicos posteriores. La relación puede estudiarse por préstamos, términos conservados y cambios de objetivo. La familiaridad de una palabra en un curso actual ayuda a iniciar esa comparación, y las fuentes de cada período permiten describir su función dentro de la práctica que realmente se hacía. [1, 5, 6, 12]
 
 ## Mīmāṃsā: cómo se conoce lo que el rito exige
+
+La ficha de [[mimamsa|Mimamsa]] compara las teorías de la obligación, el significado y la validez en las ramas Bhāṭṭa y Prābhākara. También permite seguir paso a paso la interpretación de una regla. [1, 27, 28, 29, 30, 31, 32, 33, 34]
 
 ### Un sistema de interpretación
 
@@ -243,3 +262,18 @@ Finalmente, el conocimiento de otras tradiciones filosóficas de Asia meridional
 17. Mikel Burley. [Classical Samkhya and Yoga: An Indian Metaphysics of Experience](https://www.routledge.com/link/link/p/book/9780415648875).
 18. SUB Göttingen, GRETIL. [Yuktidīpikā, texto sánscrito del comentario a la Sāṃkhyakārikā](https://www.gretil.uni-goettingen.de/gretil/corpustei/transformations/html/sa_yuktidIpikA.htm).
 19. SUB Göttingen, GRETIL. [Pātañjalayogaśāstra: Yogasūtra with Bhāṣya](https://www.gretil.uni-goettingen.de/gretil/corpustei/transformations/html/sa_pataJjali-yogasUtra-with-bhASya.htm).
+20. Philipp A. Maas. [A Concise Historiography of Classical Yoga Philosophy](https://www.academia.edu/3520571/A_Concise_Historiography_of_Classical_Yoga_Philosophy).
+21. Oxford University Press. [Patañjali and Classical Yoga](https://academic.oup.com/book/63680/chapter-abstract/589304582).
+22. James Mallinson y Mark Singleton. [Roots of Yoga](https://www.penguin.co.uk/books/254332/roots-of-yoga-by-james-mallinson-mark-singleton/9780141978246).
+23. Mark Singleton. [Yoga Body: The Origins of Modern Posture Practice](https://academic.oup.com/book/32847).
+24. Shlomo Pines y Tuvia Gelblum. [Al-Bīrūnī’s Arabic Version of Patañjali’s Yogasūtra, primera entrega](https://www.cambridge.org/core/journals/bulletin-of-the-school-of-oriental-and-african-studies/article/abs/albirunis-arabic-version-of-patanjalis-yogasutra/2986B654B9B0FE42332A6CBA0DD46EE8).
+25. Swami Vivekananda. [Complete Works, con Raja Yoga](https://www.vedanta-pitt.org/wp-content/uploads/2020/05/Complete_Works_of_Swami_Vivekananda_all_volumes.pdf).
+26. Shlomo Pines y Tuvia Gelblum. [Al-Bīrūnī’s Arabic Version of Patañjali’s Yogasūtra, cuarto capítulo](https://www.cambridge.org/core/journals/bulletin-of-the-school-of-oriental-and-african-studies/article/abs/albirunis-arabic-version-of-patanjalis-yogasutra-a-translation-of-the-fourth-chapter-and-a-comparison-with-related-texts/A1A057F788DC5DA85EA22703A242178D).
+27. Jaimini, edición electrónica GRETIL. [Mīmāṃsāsūtra](https://www.gretil.uni-goettingen.de/gretil/corpustei/transformations/html/sa_jaimini-mImAMsAsUtra.htm).
+28. Malcolm Keating. [Kumārila, Stanford Encyclopedia of Philosophy](https://plato.stanford.edu/entries/kumaarila/).
+29. Elisa Freschi. [Duty, Language and Exegesis in Prābhākara Mīmāṃsā](https://www.oeaw.ac.at/en/ikga/publikationen/sachgebiete/indologie/duty-language-and-exegesis-in-prabhakara-mimamsa).
+30. Stanford Encyclopedia of Philosophy. [Epistemology in Classical Indian Philosophy](https://plato.stanford.edu/archives/spr2017/entries/epistemology-india/).
+31. Axel Michaels. [The Pūrvamīmāṃsā Theory of Ritual Efficacy](https://academic.oup.com/book/3204/chapter/144127615).
+32. Kei Kataoka. [Kumārila on Truth, Omniscience, and Killing](https://austriaca.at/7001-3).
+33. Elisa Freschi y otros. [Understanding Prescriptive Texts: Rules and Logic as Elaborated by the Mīmāṃsā School](https://scholarworks.iu.edu/iupjournals/index.php/jwp/article/view/922).
+34. Ganganatha Jha, traductor. [Śābara-bhāṣya, ficha de la traducción](https://ge.nii.ac.jp/ncid/BA01292685).

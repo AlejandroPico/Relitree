@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 6696
+palabras: 6740
 fuentes:
   - "https://academic.oup.com/book/50014/chapter-abstract/422709244"
   - "https://gretil.sub.uni-goettingen.de/gretil.htm"
@@ -421,6 +421,12 @@ fuentes:
   - "https://academic.oup.com/book/8791"
   - "https://academic.oup.com/reference/62357/reference-article-abstract/554516735"
   - "https://www.ndl.iitkgp.ac.in/ch_document/rbsi/rbsi/artefacts_196174216674_10151812464461675"
+  - "https://www.gretil.uni-goettingen.de/gretil/corpustei/transformations/html/sa_pataJjali-yogasUtra-with-bhASya.htm"
+  - "https://iep.utm.edu/yoga/"
+  - "https://www.gretil.uni-goettingen.de/gretil/corpustei/transformations/html/sa_jaimini-mImAMsAsUtra.htm"
+  - "https://academic.oup.com/book/3204/chapter/144127615"
+  - "https://scholarworks.iu.edu/iupjournals/index.php/jwp/article/view/922"
+  - "https://academic.oup.com/california-scholarship-online/book/20492/chapter-abstract/179680814"
 ---
 
 # Simbología religiosa comparada
@@ -1001,6 +1007,8 @@ El *vajra* identifica la victoria de [[hinduismo/deidades-ii/indra-y-los-dioses-
 
 [[vedica|Religión védica]] sitúa los tres fuegos y el altar de ave dentro de ritos concretos. [[brahmanismo|Brahmanismo]] compara esos símbolos de uso con el cordón de iniciación y la imagen del poste sacrificial en una moneda gupta. [402, 403, 404, 405, 406, 407]
 
+[[yoga|Yoga clásico]] sitúa *oṃ* como signo sonoro de Īśvara y explica qué función tienen las imágenes del cristal y del agua en el tratado. [[mimamsa|Mimamsa]] examina el sentido que adquiere un objeto del rito por su posición y por la palabra que lo acompaña. [402, 408, 409, 410, 411, 412, 413]
+
 ## Plantas de templo, hileras y portadas
 
 Un dintel de los [[hinduismo/deidades-ii/los-navagraha|Navagraha]] reúne los nueve grahas. En los [[hinduismo/deidades-ii/los-dikpala|Dikpala]], la orientación se coteja con monturas y atributos. Las [[hinduismo/deidades-ii/las-matrikas-y-diosas-madres|Matrikas]] suelen reconocerse por atributos compartidos con otros dioses y por el orden del panel. En las jambas, el *makara* y la tortuga ayudan a identificar a [[hinduismo/deidades-ii/rios-sagrados-ganga-yamuna-sarasvati|Gaṅgā y Yamunā]]. [364, 365, 366, 367, 368, 369, 370, 371]
@@ -1453,3 +1461,9 @@ En [[sijismo/estudios/practicas-y-festividades-sijs|Prácticas y festividades si
 405. Patrick Olivelle, editor. [The Oxford History of Hinduism: Hindu Law](https://academic.oup.com/book/8791).
 406. Oxford Bibliographies in Hinduism. [Gṛhya Rites](https://academic.oup.com/reference/62357/reference-article-abstract/554516735).
 407. National Digital Library of India y British Museum. [Gold Coin: Samudragupta](https://www.ndl.iitkgp.ac.in/ch_document/rbsi/rbsi/artefacts_196174216674_10151812464461675).
+408. Patañjali, edición electrónica GRETIL. [Pātañjalayogaśāstra, sūtras con bhāṣya](https://www.gretil.uni-goettingen.de/gretil/corpustei/transformations/html/sa_pataJjali-yogasUtra-with-bhASya.htm).
+409. Edwin F. Bryant. [The Yoga Sutras of Patanjali](https://iep.utm.edu/yoga/).
+410. Jaimini, edición electrónica GRETIL. [Mīmāṃsāsūtra](https://www.gretil.uni-goettingen.de/gretil/corpustei/transformations/html/sa_jaimini-mImAMsAsUtra.htm).
+411. Axel Michaels. [The Pūrvamīmāṃsā Theory of Ritual Efficacy](https://academic.oup.com/book/3204/chapter/144127615).
+412. Elisa Freschi y otros. [Understanding Prescriptive Texts: Rules and Logic as Elaborated by the Mīmāṃsā School](https://scholarworks.iu.edu/iupjournals/index.php/jwp/article/view/922).
+413. Laurie L. Patton. [Poetry, Ritual, and Associational Thought in Early India: The Sources](https://academic.oup.com/california-scholarship-online/book/20492/chapter-abstract/179680814).

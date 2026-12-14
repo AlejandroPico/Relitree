@@ -4,6 +4,8 @@ El registro de entregas recoge el trabajo incorporado. Las fases pendientes deta
 
 ## Registro de entregas
 
+- [x] Relitree 1.8.71. Entrega 38.2 con [Yoga clásico](enciclopedia/es/religiones/yoga.md), [Mimamsa](enciclopedia/es/religiones/mimamsa.md). Cinco de doce fichas de E38 y actualización de los seis temas comparativos de E01. La siguiente entrada es Hinduismo clásico.
+
 - [x] Relitree 1.8.70. Cierre de E03 con las dieciséis ampliaciones de apóstoles, María Magdalena, Santiago de Jerusalén, las persecuciones romanas y los mártires. Los 24 artículos del episodio están completos en el plan y en el registro.
 
 - [x] Relitree 1.8.69. Entrega 38.1 con [Religión védica](enciclopedia/es/religiones/vedica.md), [Brahmanismo](enciclopedia/es/religiones/brahmanismo.md), [Samkhya](enciclopedia/es/religiones/samkhya.md). Tres de doce fichas de E38 y actualización de los seis temas comparativos de E01. E03 cotejada con los artículos publicados y con sus fichas individuales. La siguiente entrada de E38 es Yoga clásico.

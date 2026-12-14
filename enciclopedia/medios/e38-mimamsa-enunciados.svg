@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="408" viewBox="0 0 900 408" role="img" aria-labelledby="tit desc">
+<title id="tit">Funciones de los enunciados</title><desc id="desc">La exégesis identifica qué informa, qué nombra y qué prescribe cada pasaje.</desc>
+<rect width="900" height="408" fill="#f8f6ef"/>
+<path d="M37 80H863" stroke="#694f32" stroke-width="2"/>
+<text x="39" y="58" fill="#22252c" font-family="Georgia, serif" font-size="29">Funciones de los enunciados</text>
+<path d="M40 104v122" stroke="#694f32" stroke-width="3"/>
+<text x="52" y="121" fill="#694f32" font-family="Arial, sans-serif" font-size="13" font-weight="bold">VIDHI</text>
+<text x="52" y="150" fill="#22252c" font-family="Georgia, serif" font-size="18">Prescripción</text>
+<text x="52" y="174" fill="#373a45" font-family="Arial, sans-serif" font-size="15">Da a conocer un acto que hacer.</text>
+<path d="M320 104v122" stroke="#694f32" stroke-width="3"/>
+<text x="332" y="121" fill="#694f32" font-family="Arial, sans-serif" font-size="13" font-weight="bold">MANTRA</text>
+<text x="332" y="150" fill="#22252c" font-family="Georgia, serif" font-size="18">Fórmula de acción</text>
+<text x="332" y="174" fill="#373a45" font-family="Arial, sans-serif" font-size="15">Acompaña o recuerda una</text>
+<text x="332" y="191" fill="#373a45" font-family="Arial, sans-serif" font-size="15">operación.</text>
+<path d="M600 104v122" stroke="#694f32" stroke-width="3"/>
+<text x="612" y="121" fill="#694f32" font-family="Arial, sans-serif" font-size="13" font-weight="bold">ARTHAVĀDA</text>
+<text x="612" y="150" fill="#22252c" font-family="Georgia, serif" font-size="18">Pasaje de apoyo</text>
+<text x="612" y="174" fill="#373a45" font-family="Arial, sans-serif" font-size="15">Explica, elogia o censura.</text>
+<path d="M40 256v122" stroke="#694f32" stroke-width="3"/>
+<text x="52" y="273" fill="#694f32" font-family="Arial, sans-serif" font-size="13" font-weight="bold">NĀMADHEYA</text>
+<text x="52" y="302" fill="#22252c" font-family="Georgia, serif" font-size="18">Denominación</text>
+<text x="52" y="326" fill="#373a45" font-family="Arial, sans-serif" font-size="15">Designa un acto o un elemento.</text>
+</svg>

@@ -1,7 +1,7 @@
 ---
 estado: completo
 fase: E38
-palabras: 10019
+palabras: 10052
 ficha_resumen: {"Contexto": "Escuelas y tradiciones de autoridad védica", "Textos": "Brāhmaṇas, sūtras, primeras Upanishads y textos de dharma", "Instituciones": "Escuelas sacerdotales, casa, corte y renuncia"}
 fuentes:
   - "https://academic.oup.com/book/33632"
@@ -42,6 +42,16 @@ fuentes:
   - "https://www.cambridge.org/core/books/abs/studies-in-hindu-law-and-dharmasastra/reinterpreting-texts-when-revealed-sanskrit-texts-become-modern-law-books/33442F2549557D4301C3C90CFCF40D20"
   - "https://openstax.org/books/introduction-philosophy/pages/3-2-classical-indian-philosophy"
   - "https://academic.oup.com/book/50187"
+  - "https://www.gretil.uni-goettingen.de/gretil/corpustei/transformations/html/sa_jaimini-mImAMsAsUtra.htm"
+  - "https://plato.stanford.edu/entries/kumaarila/"
+  - "https://iep.utm.edu/hindu-ph/"
+  - "https://www.oeaw.ac.at/en/ikga/publikationen/sachgebiete/indologie/duty-language-and-exegesis-in-prabhakara-mimamsa"
+  - "https://plato.stanford.edu/archives/spr2017/entries/epistemology-india/"
+  - "https://academic.oup.com/book/3204/chapter/144127615"
+  - "https://austriaca.at/7001-3"
+  - "https://scholarworks.iu.edu/iupjournals/index.php/jwp/article/view/922"
+  - "https://ge.nii.ac.jp/ncid/BA01292685"
+  - "https://www.cambridge.org/core/books/abs/boundaries-dynamics-and-construction-of-traditions-in-south-asia/bhattamimamsa-and-nyaya-on-veda-and-tradition/E338BFA458860B33184BDF8E5BA75C8E"
 ---
 
 # Brahmanismo
@@ -302,6 +312,8 @@ Vedānta se vinculó de manera particular con las Upanishads. La escuela no form
 
 La prioridad del saber aparece en numerosos programas, con definiciones diferentes de qué conviene conocer. Un especialista de rito aprende vínculos entre partes de una ceremonia. Un intérprete del texto busca cómo funcionan sus prescripciones. Un maestro de Vedānta puede orientar la atención a preguntas acerca de identidad, dependencia o liberación. La articulación entre esas actividades cambia históricamente. En algunos programas se espera que una persona siga su condición de vida antes de consagrarse a otra actividad. En otros se discute si el acceso al conocimiento puede transformar la relación con las obligaciones. Los términos iguales de deber, sabiduría y meta necesitan una lectura que reconozca a qué escuela se refiere cada formulación. [10, 11, 13, 18, 21, 22, 37]
 
+[[mimamsa|Mimamsa]] explica los indicios que permiten asignar una fórmula a un acto, transferir reglas entre ritos y resolver una excepción. Incluye la discusión sobre apūrva y la autoridad sin autor personal del Veda. [39, 40, 41, 42, 43, 44, 45, 46, 47, 48]
+
 ### Símbolos a la escala de la práctica
 
 <figure>
@@ -408,3 +420,13 @@ Los tres ejes del episodio se pueden seguir desde aquí. La [[vedica|Religión v
 36. Cambridge University Press. [Reinterpreting Texts: When Revealed Sanskrit Texts Become Modern Law Books](https://www.cambridge.org/core/books/abs/studies-in-hindu-law-and-dharmasastra/reinterpreting-texts-when-revealed-sanskrit-texts-become-modern-law-books/33442F2549557D4301C3C90CFCF40D20).
 37. OpenStax. [Classical Indian Philosophy](https://openstax.org/books/introduction-philosophy/pages/3-2-classical-indian-philosophy).
 38. Patrick Olivelle. [Saṃnyāsa Upaniṣads: Hindu Scriptures on Asceticism and Renunciation](https://academic.oup.com/book/50187).
+39. Jaimini, edición electrónica GRETIL. [Mīmāṃsāsūtra](https://www.gretil.uni-goettingen.de/gretil/corpustei/transformations/html/sa_jaimini-mImAMsAsUtra.htm).
+40. Malcolm Keating. [Kumārila, Stanford Encyclopedia of Philosophy](https://plato.stanford.edu/entries/kumaarila/).
+41. Internet Encyclopedia of Philosophy. [Hindu Philosophy: Pūrvamīmāṃsā](https://iep.utm.edu/hindu-ph/).
+42. Elisa Freschi. [Duty, Language and Exegesis in Prābhākara Mīmāṃsā](https://www.oeaw.ac.at/en/ikga/publikationen/sachgebiete/indologie/duty-language-and-exegesis-in-prabhakara-mimamsa).
+43. Stanford Encyclopedia of Philosophy. [Epistemology in Classical Indian Philosophy](https://plato.stanford.edu/archives/spr2017/entries/epistemology-india/).
+44. Axel Michaels. [The Pūrvamīmāṃsā Theory of Ritual Efficacy](https://academic.oup.com/book/3204/chapter/144127615).
+45. Kei Kataoka. [Kumārila on Truth, Omniscience, and Killing](https://austriaca.at/7001-3).
+46. Elisa Freschi y otros. [Understanding Prescriptive Texts: Rules and Logic as Elaborated by the Mīmāṃsā School](https://scholarworks.iu.edu/iupjournals/index.php/jwp/article/view/922).
+47. Ganganatha Jha, traductor. [Śābara-bhāṣya, ficha de la traducción](https://ge.nii.ac.jp/ncid/BA01292685).
+48. Cambridge University Press. [Bhāṭṭamīmāṃsā and Nyāya on Veda and Tradition](https://www.cambridge.org/core/books/abs/boundaries-dynamics-and-construction-of-traditions-in-south-asia/bhattamimamsa-and-nyaya-on-veda-and-tradition/E338BFA458860B33184BDF8E5BA75C8E).

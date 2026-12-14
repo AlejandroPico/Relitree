@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 6942
+palabras: 6978
 fuentes:
   - "https://fid4sa-repository.ub.uni-heidelberg.de/110/1/VedicCanon_1997.pdf"
   - "https://vedicheritage.gov.in/introduction/"
@@ -486,6 +486,13 @@ fuentes:
   - "https://iep.utm.edu/sankhya/"
   - "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/6_sastra/3_phil/samkhya/iskar_u.htm"
   - "https://doi.org/10.1017/S0034412523000410"
+  - "https://www.gretil.uni-goettingen.de/gretil/corpustei/transformations/html/sa_pataJjali-yogasUtra-with-bhASya.htm"
+  - "https://iep.utm.edu/yoga/"
+  - "https://www.gretil.uni-goettingen.de/gretil/corpustei/transformations/html/sa_jaimini-mImAMsAsUtra.htm"
+  - "https://plato.stanford.edu/entries/kumaarila/"
+  - "https://www.oeaw.ac.at/en/ikga/publikationen/sachgebiete/indologie/duty-language-and-exegesis-in-prabhakara-mimamsa"
+  - "https://plato.stanford.edu/archives/spr2017/entries/epistemology-india/"
+  - "https://academic.oup.com/book/3204/chapter/144127615"
 ---
 
 # Glosario general
@@ -1208,6 +1215,8 @@ En [[hinduismo/deidades-i/brahma-y-sarasvati|Brahma y Sarasvati]] se distingue e
 
 En [[brahmanismo|Brahmanismo]], *brāhmaṇa* designa una clase de prosa ritual, mientras *brahman* puede nombrar el fundamento analizado en las Upanishads. En [[samkhya|Samkhya]], *prakṛti* es la naturaleza transformable y *puruṣa* la conciencia testigo. *Kaivalya* designa la independencia lograda por discernimiento. [369, 460, 461, 462, 463, 464]
 
+*Nirodha* identifica el cese o contención de la actividad mental en [[yoga|Yoga clásico]]. En [[mimamsa|Mimamsa]], *vidhi* es prescripción y *apūrva* explica, en el estudio del fruto ritual, la eficacia que subsiste después de ejecutar el acto. [380, 465, 466, 467, 468, 469, 470, 471]
+
 ## Graha, dikpāla, mātṛkā y saṅgam
 
 **Graha** designa una potencia astral en la serie de los [[hinduismo/deidades-ii/los-navagraha|Navagraha]]. **Dikpāla** significa [[hinduismo/deidades-ii/los-dikpala|guardián de una dirección]]. **Mātṛkā** es un nombre de las [[hinduismo/deidades-ii/las-matrikas-y-diosas-madres|diosas madres]] en repertorios concretos. **Saṅgam** significa confluencia y **tīrtha** puede designar un vado o [[hinduismo/deidades-ii/rios-sagrados-ganga-yamuna-sarasvati|lugar de peregrinación]]. [408, 409, 410, 411, 412, 413, 414]
@@ -1727,3 +1736,10 @@ En [[brahmanismo|Brahmanismo]], *brāhmaṇa* designa una clase de prosa ritual,
 462. Ferenc Ruzsa. [Sankhya](https://iep.utm.edu/sankhya/).
 463. Īśvarakṛṣṇa, edición electrónica GRETIL. [Sāṃkhyakārikā](https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/6_sastra/3_phil/samkhya/iskar_u.htm).
 464. Karen O’Brien-Kop. [The Hard Problem of Pure Consciousness: Sāṃkhya Dualist Ontology](https://doi.org/10.1017/S0034412523000410).
+465. Patañjali, edición electrónica GRETIL. [Pātañjalayogaśāstra, sūtras con bhāṣya](https://www.gretil.uni-goettingen.de/gretil/corpustei/transformations/html/sa_pataJjali-yogasUtra-with-bhASya.htm).
+466. Edwin F. Bryant. [The Yoga Sutras of Patanjali](https://iep.utm.edu/yoga/).
+467. Jaimini, edición electrónica GRETIL. [Mīmāṃsāsūtra](https://www.gretil.uni-goettingen.de/gretil/corpustei/transformations/html/sa_jaimini-mImAMsAsUtra.htm).
+468. Malcolm Keating. [Kumārila, Stanford Encyclopedia of Philosophy](https://plato.stanford.edu/entries/kumaarila/).
+469. Elisa Freschi. [Duty, Language and Exegesis in Prābhākara Mīmāṃsā](https://www.oeaw.ac.at/en/ikga/publikationen/sachgebiete/indologie/duty-language-and-exegesis-in-prabhakara-mimamsa).
+470. Stanford Encyclopedia of Philosophy. [Epistemology in Classical Indian Philosophy](https://plato.stanford.edu/archives/spr2017/entries/epistemology-india/).
+471. Axel Michaels. [The Pūrvamīmāṃsā Theory of Ritual Efficacy](https://academic.oup.com/book/3204/chapter/144127615).

@@ -272,3 +272,5 @@ Cada publicación compara las entidades, las relaciones con su tipo y nivel de f
 - En cada entrega publicada, incrementa la versión de Relitree y sincroniza `package.json`, la versión raíz de `package-lock.json` y `README.md`. La ficha «Acerca de» lee la versión de los metadatos generados a partir de `package.json`.
 
 Relitree 1.8.70 completa las 24 fichas de E03. Las dieciséis ampliaciones cumplen la extensión de los estudios internos. El siguiente artículo de E38 sigue siendo Yoga clásico.
+
+La entrega 38.2 publica Yoga clásico y Mimamsa en Relitree 1.8.71. Hay cinco fichas completas de doce en E38. La siguiente es Hinduismo clásico.

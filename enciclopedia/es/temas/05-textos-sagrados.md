@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 7214
+palabras: 7248
 fuentes:
   - "https://obnb.uk/p16707532-the-rigveda-the-earliest-religious-poetry-of-india"
   - "https://fid4sa-repository.ub.uni-heidelberg.de/110/1/VedicCanon_1997.pdf"
@@ -451,6 +451,11 @@ fuentes:
   - "https://academic.oup.com/reference/62357/reference-article-abstract/554511088"
   - "https://academic.oup.com/reference/62357/reference-article-abstract/554512830"
   - "https://www.unesco.org/en/memory-world/rigveda"
+  - "https://www.gretil.uni-goettingen.de/gretil/corpustei/transformations/html/sa_pataJjali-yogasUtra-with-bhASya.htm"
+  - "https://www.academia.edu/3520571/A_Concise_Historiography_of_Classical_Yoga_Philosophy"
+  - "https://www.cambridge.org/core/journals/bulletin-of-the-school-of-oriental-and-african-studies/article/abs/albirunis-arabic-version-of-patanjalis-yogasutra/2986B654B9B0FE42332A6CBA0DD46EE8"
+  - "https://www.gretil.uni-goettingen.de/gretil/corpustei/transformations/html/sa_jaimini-mImAMsAsUtra.htm"
+  - "https://www.oeaw.ac.at/en/ikga/publikationen/sachgebiete/indologie/duty-language-and-exegesis-in-prabhakara-mimamsa"
 ---
 
 # Textos sagrados del mundo comparados
@@ -1069,6 +1074,8 @@ Los himnos a [[hinduismo/deidades-ii/indra-y-los-dioses-vedicos|Indra]] recuerda
 
 [[vedica|Religión védica]] distingue la composición oral del himno, la fijación de una recensión y la copia escrita. [[brahmanismo|Brahmanismo]] sigue el uso de versos y fórmulas en la prosa ritual y los comentarios de escuela. [363, 381, 432, 433, 434, 435]
 
+[[mimamsa|Mimamsa]] distingue mandato, fórmula y explicación de apoyo dentro del Veda. [[yoga|Yoga clásico]] permite comparar la forma breve de un sūtra con la argumentación de su comentario antiguo y su recepción en otras lenguas. [433, 434, 436, 437, 438, 439, 440]
+
 ## Astros, Madres y ríos en los textos hindúes
 
 Los [[hinduismo/deidades-ii/los-navagraha|Navagraha]] se documentan en tratados astrales y textos de culto. El *Devīmāhātmya* presenta las potencias reunidas que se estudian en [[hinduismo/deidades-ii/las-matrikas-y-diosas-madres|Las Matrikas y diosas madres]]. El *Rigveda* nombra a [[hinduismo/deidades-ii/rios-sagrados-ganga-yamuna-sarasvati|Gaṅgā, Yamunā y Sarasvatī]], cuyas historias se amplían en epopeyas y Puranas. [371, 381, 396, 401, 402, 403, 404]
@@ -1550,3 +1557,8 @@ Durante [[sijismo/estudios/el-imperio-sij|el Imperio sij]], el patronazgo del Ha
 433. Michael Witzel. [The Vedas](https://academic.oup.com/reference/62357/reference-article-abstract/554511088).
 434. Oxford Bibliographies in Hinduism. [Brāhmaṇas and Śrautasūtras](https://academic.oup.com/reference/62357/reference-article-abstract/554512830).
 435. UNESCO. [Rigveda, Memory of the World Register](https://www.unesco.org/en/memory-world/rigveda).
+436. Patañjali, edición electrónica GRETIL. [Pātañjalayogaśāstra, sūtras con bhāṣya](https://www.gretil.uni-goettingen.de/gretil/corpustei/transformations/html/sa_pataJjali-yogasUtra-with-bhASya.htm).
+437. Philipp A. Maas. [A Concise Historiography of Classical Yoga Philosophy](https://www.academia.edu/3520571/A_Concise_Historiography_of_Classical_Yoga_Philosophy).
+438. Shlomo Pines y Tuvia Gelblum. [Al-Bīrūnī’s Arabic Version of Patañjali’s Yogasūtra, primera entrega](https://www.cambridge.org/core/journals/bulletin-of-the-school-of-oriental-and-african-studies/article/abs/albirunis-arabic-version-of-patanjalis-yogasutra/2986B654B9B0FE42332A6CBA0DD46EE8).
+439. Jaimini, edición electrónica GRETIL. [Mīmāṃsāsūtra](https://www.gretil.uni-goettingen.de/gretil/corpustei/transformations/html/sa_jaimini-mImAMsAsUtra.htm).
+440. Elisa Freschi. [Duty, Language and Exegesis in Prābhākara Mīmāṃsā](https://www.oeaw.ac.at/en/ikga/publikationen/sachgebiete/indologie/duty-language-and-exegesis-in-prabhakara-mimamsa).

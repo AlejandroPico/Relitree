@@ -1,5 +1,9 @@
 # Relitree
 
+**Versión 1.8.71**
+
+La entrega 38.2 publica Yoga clásico y Mimamsa. La fase E38 reúne cinco fichas completas. Las dos nuevas fichas incorporan veinte figuras, fuentes y enlaces desde los seis temas comparativos de E01.
+
 **Versión 1.8.70**
 
 La enciclopedia completa los 24 artículos de E03, Apóstoles y primeros siglos. Se amplían con fuentes y figuras las dieciséis fichas pendientes de apóstoles, María Magdalena, Santiago de Jerusalén, las persecuciones romanas y los mártires.

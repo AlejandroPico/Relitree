@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 6770
+palabras: 6817
 fuentes:
   - "https://www.pewresearch.org/religion/2025/06/09/hindu-population-change/"
   - "https://pluralism.org/hinduism"
@@ -455,6 +455,11 @@ fuentes:
   - "https://muse.jhu.edu/book/34476"
   - "https://www.routledge.com/link/link/p/book/9780415648875"
   - "https://cup.columbia.edu/book/unifying-hinduism/9780231149877/"
+  - "https://www.academia.edu/3520571/A_Concise_Historiography_of_Classical_Yoga_Philosophy"
+  - "https://www.penguin.co.uk/books/254332/roots-of-yoga-by-james-mallinson-mark-singleton/9780141978246"
+  - "https://academic.oup.com/book/32847"
+  - "https://ich.unesco.org/en/RL/Yoga-01163"
+  - "https://www.vedanta-pitt.org/wp-content/uploads/2020/05/Complete_Works_of_Swami_Vivekananda_all_volumes.pdf"
 ---
 
 # Mapa religioso actual: demografía y tendencias
@@ -1009,6 +1014,8 @@ Pew Research Center estima que en 2020 había cerca de 1.200 millones de hindúe
 
 Las prácticas de recitación descritas en [[vedica|Religión védica]] se documentan por escuelas y comunidades. [[samkhya|Samkhya]] se difunde también como repertorio filosófico. Esos dos tipos de presencia se investigan con registros distintos de los censos generales de afiliación hindú. [432, 433, 434, 435, 436, 437]
 
+El alcance contemporáneo del yoga se documenta mediante centros de enseñanza, traducciones y estudios de práctica. La ficha de Patrimonio Cultural Inmaterial de 2016 registra una tradición amplia. [[yoga|Yoga clásico]] sitúa el tratado de Patañjali en su cronología y distingue su recepción de otros repertorios practicados hoy. [438, 439, 440, 441, 442]
+
 ## Población, adscripción social y tradición religiosa
 
 El estudio de [[hinduismo/fundamentos/castas-y-varnas|castas y varnas]] distingue el esquema de cuatro órdenes, las comunidades de nacimiento y las categorías oficiales de India. Una encuesta de identidad de casta y otra de pertenencia religiosa responden preguntas diferentes. Para combinar resultados es necesario indicar lugar, año, modo de identificación y población de referencia, especialmente cuando el estudio incluye varias religiones. [365, 366, 367]
@@ -1518,3 +1525,8 @@ El [[sijismo/estudios/el-templo-dorado|Templo Dorado]] es un centro de culto sit
 435. Gerald James Larson y Ram Shankar Bhattacharya, editores. [Samkhya: A Dualist Tradition in Indian Philosophy](https://muse.jhu.edu/book/34476).
 436. Mikel Burley. [Classical Samkhya and Yoga: An Indian Metaphysics of Experience](https://www.routledge.com/link/link/p/book/9780415648875).
 437. Andrew J. Nicholson. [Unifying Hinduism: Philosophy and Identity in Indian Intellectual History](https://cup.columbia.edu/book/unifying-hinduism/9780231149877/).
+438. Philipp A. Maas. [A Concise Historiography of Classical Yoga Philosophy](https://www.academia.edu/3520571/A_Concise_Historiography_of_Classical_Yoga_Philosophy).
+439. James Mallinson y Mark Singleton. [Roots of Yoga](https://www.penguin.co.uk/books/254332/roots-of-yoga-by-james-mallinson-mark-singleton/9780141978246).
+440. Mark Singleton. [Yoga Body: The Origins of Modern Posture Practice](https://academic.oup.com/book/32847).
+441. UNESCO. [Yoga, Lista Representativa del Patrimonio Cultural Inmaterial](https://ich.unesco.org/en/RL/Yoga-01163).
+442. Swami Vivekananda. [Complete Works, con Raja Yoga](https://www.vedanta-pitt.org/wp-content/uploads/2020/05/Complete_Works_of_Swami_Vivekananda_all_volumes.pdf).

@@ -1,7 +1,7 @@
 ---
 estado: completo
 fase: E38
-palabras: 10023
+palabras: 10054
 ficha_resumen: {"Texto clásico": "Sāṃkhyakārikā de Īśvarakṛṣṇa", "Fundamentos": "Puruṣa (conciencia) y prakṛti (naturaleza)", "Análisis": "Veinticinco principios y tres guṇas", "Meta": "Kaivalya o independencia por discernimiento"}
 fuentes:
   - "https://academic.oup.com/book/50014"
@@ -26,6 +26,8 @@ fuentes:
   - "https://plato.stanford.edu/entries/jaina-philosophy/"
   - "https://plato.stanford.edu/entries/personhood-india/"
   - "https://www.vedanta-pitt.org/wp-content/uploads/2020/05/Complete_Works_of_Swami_Vivekananda_all_volumes.pdf"
+  - "https://www.academia.edu/3520571/A_Concise_Historiography_of_Classical_Yoga_Philosophy"
+  - "https://academic.oup.com/book/63680/chapter-abstract/589304582"
 ---
 
 # Samkhya
@@ -239,6 +241,8 @@ El estudio de *tattvas* puede entenderse como aprendizaje sistemático de aquell
   <figcaption>La afinidad entre ambos sistemas se aprecia al comparar tareas y vocabulario de sus textos. Elaboración de Relitree. [6, 7, 8, 9, 13, 18]</figcaption>
 </figure>
 
+[[yoga|Yoga clásico]] desarrolla la relación entre los ocho miembros, los obstáculos y los grados de absorción. Su exposición de Īśvara y kaivalya permite comparar los dos tratados con sus propios comentarios. [6, 9, 13, 18, 23, 24]
+
 ### El instrumento mental y sus modificaciones
 
 El *Pātañjalayogaśāstra* trata el *citta* y sus modificaciones como campo de disciplina. Plantea que, al cesar las modificaciones, la instancia que ve se establece en su propia forma, mientras en otra situación se identifica con las configuraciones que se presentan. El paralelo con el Samkhya es claro en la distinción entre la conciencia y aquello que varía, y en el lugar de los *guṇas* en la constitución de lo visible. La diferencia se aprecia en los medios expuestos. El Yoga clásico detalla un entrenamiento y una teoría de las alteraciones mentales, en un espacio que el Samkhya en verso usa sobre todo para clasificar y argumentar. [6, 7, 8, 9, 10, 13, 18]
@@ -392,3 +396,5 @@ A partir de esta distinción, la lectura de una Upanishad, de los sūtras de Yog
 20. Stanford Encyclopedia of Philosophy. [Jaina Philosophy](https://plato.stanford.edu/entries/jaina-philosophy/).
 21. Stanford Encyclopedia of Philosophy. [Personhood in Classical Indian Philosophy](https://plato.stanford.edu/entries/personhood-india/).
 22. Swami Vivekananda. [Complete Works, con Raja Yoga](https://www.vedanta-pitt.org/wp-content/uploads/2020/05/Complete_Works_of_Swami_Vivekananda_all_volumes.pdf).
+23. Philipp A. Maas. [A Concise Historiography of Classical Yoga Philosophy](https://www.academia.edu/3520571/A_Concise_Historiography_of_Classical_Yoga_Philosophy).
+24. Oxford University Press. [Patañjali and Classical Yoga](https://academic.oup.com/book/63680/chapter-abstract/589304582).

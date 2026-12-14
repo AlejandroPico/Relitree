@@ -1,7 +1,7 @@
 ---
 estado: completo
 fase: E34
-palabras: 10620
+palabras: 10656
 titulo_indice: Hinduismo
 ficha_resumen: {"Atlas": "Hinduismo clásico y continuidad por épocas", "Marco histórico": "Subcontinente indio y redes regionales y transnacionales", "Textos": "Vedas, Upanishads, epopeyas, Puranas y tradiciones de culto", "Formas de práctica": "Ritual doméstico y de templo, peregrinación, yoga y devoción", "Afiliación mundial": "Cerca de 1.200 millones en 2020, según Pew Research Center"}
 fuentes:
@@ -114,6 +114,13 @@ fuentes:
   - "https://iep.utm.edu/sankhya/"
   - "https://muse.jhu.edu/book/34476"
   - "https://www.routledge.com/link/link/p/book/9780415648875"
+  - "https://www.gretil.uni-goettingen.de/gretil/corpustei/transformations/html/sa_pataJjali-yogasUtra-with-bhASya.htm"
+  - "https://iep.utm.edu/yoga/"
+  - "https://www.gretil.uni-goettingen.de/gretil/corpustei/transformations/html/sa_jaimini-mImAMsAsUtra.htm"
+  - "https://plato.stanford.edu/entries/kumaarila/"
+  - "https://www.oeaw.ac.at/en/ikga/publikationen/sachgebiete/indologie/duty-language-and-exegesis-in-prabhakara-mimamsa"
+  - "https://plato.stanford.edu/archives/spr2017/entries/epistemology-india/"
+  - "https://academic.oup.com/book/3204/chapter/144127615"
 ---
 
 # El hinduismo por épocas
@@ -428,6 +435,8 @@ Se pueden seguir en el atlas las entradas [[vedica|Religión védica]], [[brahma
 
 [[vedica|Religión védica]] reúne los testimonios de himnos, ofrendas y recitación. [[brahmanismo|Brahmanismo]] sigue la prosa ritual, las instituciones sacerdotales y los debates de las primeras Upanishads. [[samkhya|Samkhya]] desarrolla la distinción entre conciencia y naturaleza y su recepción en el Yoga. [6, 73, 103, 104, 105, 106, 107, 108, 109]
 
+[[yoga|Yoga clásico]] sigue los ocho miembros, la teoría del citta y el discernimiento en el tratado de Patañjali. [[mimamsa|Mimamsa]] desarrolla la exégesis ritual de Jaimini y Śabara y los debates de las ramas Bhāṭṭa y Prābhākara. [47, 110, 111, 112, 113, 114, 115, 116]
+
 ## Deidades hindúes (I)
 
 [[hinduismo/deidades-i/brahma-y-sarasvati|Brahma y Sarasvati]] reúne los relatos de creación y la relación de Sarasvatī con el río, la palabra y el aprendizaje. [[hinduismo/deidades-i/vishnu-y-lakshmi|Vishnu y Lakshmi]] presenta sus manifestaciones, imágenes y cultos de templo y hogar. [[hinduismo/deidades-i/shiva-y-parvati|Shiva y Parvati]] sigue la ascesis, el matrimonio, las formas de la Diosa y las imágenes que reúnen a la pareja. [53, 54, 55, 56, 57, 58]
@@ -555,3 +564,10 @@ Se pueden seguir en el atlas las entradas [[vedica|Religión védica]], [[brahma
 107. Ferenc Ruzsa. [Sankhya](https://iep.utm.edu/sankhya/).
 108. Gerald James Larson y Ram Shankar Bhattacharya, editores. [Samkhya: A Dualist Tradition in Indian Philosophy](https://muse.jhu.edu/book/34476).
 109. Mikel Burley. [Classical Samkhya and Yoga: An Indian Metaphysics of Experience](https://www.routledge.com/link/link/p/book/9780415648875).
+110. Patañjali, edición electrónica GRETIL. [Pātañjalayogaśāstra, sūtras con bhāṣya](https://www.gretil.uni-goettingen.de/gretil/corpustei/transformations/html/sa_pataJjali-yogasUtra-with-bhASya.htm).
+111. Edwin F. Bryant. [The Yoga Sutras of Patanjali](https://iep.utm.edu/yoga/).
+112. Jaimini, edición electrónica GRETIL. [Mīmāṃsāsūtra](https://www.gretil.uni-goettingen.de/gretil/corpustei/transformations/html/sa_jaimini-mImAMsAsUtra.htm).
+113. Malcolm Keating. [Kumārila, Stanford Encyclopedia of Philosophy](https://plato.stanford.edu/entries/kumaarila/).
+114. Elisa Freschi. [Duty, Language and Exegesis in Prābhākara Mīmāṃsā](https://www.oeaw.ac.at/en/ikga/publikationen/sachgebiete/indologie/duty-language-and-exegesis-in-prabhakara-mimamsa).
+115. Stanford Encyclopedia of Philosophy. [Epistemology in Classical Indian Philosophy](https://plato.stanford.edu/archives/spr2017/entries/epistemology-india/).
+116. Axel Michaels. [The Pūrvamīmāṃsā Theory of Ritual Efficacy](https://academic.oup.com/book/3204/chapter/144127615).

@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="408" viewBox="0 0 900 408" role="img" aria-labelledby="tit desc">
+<title id="tit">Cinco operaciones del citta</title><desc id="desc">El primer libro trata las cinco como formas de actividad mental.</desc>
+<rect width="900" height="408" fill="#f8f6ef"/>
+<path d="M37 80H863" stroke="#315d56" stroke-width="2"/>
+<text x="39" y="58" fill="#22252c" font-family="Georgia, serif" font-size="29">Cinco operaciones del citta</text>
+<path d="M40 104v122" stroke="#315d56" stroke-width="3"/>
+<text x="52" y="121" fill="#315d56" font-family="Arial, sans-serif" font-size="13" font-weight="bold">PRAMĀṆA</text>
+<text x="52" y="150" fill="#22252c" font-family="Georgia, serif" font-size="18">Conocimiento válido</text>
+<text x="52" y="174" fill="#373a45" font-family="Arial, sans-serif" font-size="15">Percepción, inferencia y</text>
+<text x="52" y="191" fill="#373a45" font-family="Arial, sans-serif" font-size="15">testimonio.</text>
+<path d="M320 104v122" stroke="#315d56" stroke-width="3"/>
+<text x="332" y="121" fill="#315d56" font-family="Arial, sans-serif" font-size="13" font-weight="bold">VIPARYAYA</text>
+<text x="332" y="150" fill="#22252c" font-family="Georgia, serif" font-size="18">Error</text>
+<text x="332" y="174" fill="#373a45" font-family="Arial, sans-serif" font-size="15">Una aprehensión inadecuada.</text>
+<path d="M600 104v122" stroke="#315d56" stroke-width="3"/>
+<text x="612" y="121" fill="#315d56" font-family="Arial, sans-serif" font-size="13" font-weight="bold">VIKALPA</text>
+<text x="612" y="150" fill="#22252c" font-family="Georgia, serif" font-size="18">Construcción verbal</text>
+<text x="612" y="174" fill="#373a45" font-family="Arial, sans-serif" font-size="15">Sentido sin el objeto</text>
+<text x="612" y="191" fill="#373a45" font-family="Arial, sans-serif" font-size="15">requerido.</text>
+<path d="M40 256v122" stroke="#315d56" stroke-width="3"/>
+<text x="52" y="273" fill="#315d56" font-family="Arial, sans-serif" font-size="13" font-weight="bold">NIDRĀ</text>
+<text x="52" y="302" fill="#22252c" font-family="Georgia, serif" font-size="18">Sueño</text>
+<text x="52" y="326" fill="#373a45" font-family="Arial, sans-serif" font-size="15">Operación asociada a la</text>
+<text x="52" y="343" fill="#373a45" font-family="Arial, sans-serif" font-size="15">ausencia.</text>
+<path d="M320 256v122" stroke="#315d56" stroke-width="3"/>
+<text x="332" y="273" fill="#315d56" font-family="Arial, sans-serif" font-size="13" font-weight="bold">SMṚTI</text>
+<text x="332" y="302" fill="#22252c" font-family="Georgia, serif" font-size="18">Memoria</text>
+<text x="332" y="326" fill="#373a45" font-family="Arial, sans-serif" font-size="15">Retención de lo experimentado.</text>
+</svg>

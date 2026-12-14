@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 6769
+palabras: 6796
 fuentes:
   - "https://fid4sa-repository.ub.uni-heidelberg.de/110/1/VedicCanon_1997.pdf"
   - "https://ich.unesco.org/en/RL/vedic-chanting-00062"
@@ -532,6 +532,13 @@ fuentes:
   - "https://dharmalekha.info/texts/INSSiddham00156"
   - "https://www.gretil.uni-goettingen.de/gretil/corpustei/transformations/html/sa_yuktidIpikA.htm"
   - "https://dazangthings.nz/cbc/text/2274/"
+  - "https://www.gretil.uni-goettingen.de/gretil/corpustei/transformations/html/sa_pataJjali-yogasUtra-with-bhASya.htm"
+  - "https://www.academia.edu/3520571/A_Concise_Historiography_of_Classical_Yoga_Philosophy"
+  - "https://www.cambridge.org/core/journals/bulletin-of-the-school-of-oriental-and-african-studies/article/abs/albirunis-arabic-version-of-patanjalis-yogasutra/2986B654B9B0FE42332A6CBA0DD46EE8"
+  - "https://www.gretil.uni-goettingen.de/gretil/corpustei/transformations/html/sa_jaimini-mImAMsAsUtra.htm"
+  - "https://plato.stanford.edu/entries/kumaarila/"
+  - "https://www.oeaw.ac.at/en/ikga/publikationen/sachgebiete/indologie/duty-language-and-exegesis-in-prabhakara-mimamsa"
+  - "https://ge.nii.ac.jp/ncid/BA01292685"
 ---
 
 # Historia del estudio de las religiones
@@ -1105,6 +1112,8 @@ El estudio de [[hinduismo/fundamentos/los-vedas|los Vedas]] coteja transmisión 
 La edición crítica del [[hinduismo/fundamentos/mahabharata-y-bhagavad-gita|Mahabharata]] publicada por el Bhandarkar Oriental Research Institute ofrece un texto establecido y un aparato con variantes. Su cotejo documenta la transmisión manuscrita y permite reconocer el alcance de una diferencia entre recensiones, traducciones o reelaboraciones de la epopeya. [406, 407, 408, 409]
 
 [[brahmanismo|Brahmanismo]] compara manuales, diálogos, monedas e inscripciones. [[samkhya|Samkhya]] contrasta la Sāṃkhyakārikā, la Yuktidīpikā y la traducción china atribuida a Paramārtha. [405, 505, 506, 507, 508, 509, 510]
+
+[[yoga|Yoga clásico]] compara sūtras, bhāṣya y traducción árabe. [[mimamsa|Mimamsa]] sigue cómo los comentarios de Śabara y de las escuelas posteriores construyen y resuelven una duda sobre interpretación. [511, 512, 513, 514, 515, 516, 517]
 
 ## Testimonios, categorías y comparaciones en el hinduismo
 
@@ -1691,3 +1700,10 @@ El estudio del [[sijismo/estudios/el-guru-granth-sahib|Gurú Granth Sahib]] ampl
 508. DHARMA Project. [Pune Charter of Prabhāvatīguptā](https://dharmalekha.info/texts/INSSiddham00156).
 509. SUB Göttingen, GRETIL. [Yuktidīpikā, texto sánscrito del comentario a la Sāṃkhyakārikā](https://www.gretil.uni-goettingen.de/gretil/corpustei/transformations/html/sa_yuktidIpikA.htm).
 510. Chinese Buddhist Canonical Attributions Database. [T2137, 金七十論, atribuciones de la traducción china](https://dazangthings.nz/cbc/text/2274/).
+511. Patañjali, edición electrónica GRETIL. [Pātañjalayogaśāstra, sūtras con bhāṣya](https://www.gretil.uni-goettingen.de/gretil/corpustei/transformations/html/sa_pataJjali-yogasUtra-with-bhASya.htm).
+512. Philipp A. Maas. [A Concise Historiography of Classical Yoga Philosophy](https://www.academia.edu/3520571/A_Concise_Historiography_of_Classical_Yoga_Philosophy).
+513. Shlomo Pines y Tuvia Gelblum. [Al-Bīrūnī’s Arabic Version of Patañjali’s Yogasūtra, primera entrega](https://www.cambridge.org/core/journals/bulletin-of-the-school-of-oriental-and-african-studies/article/abs/albirunis-arabic-version-of-patanjalis-yogasutra/2986B654B9B0FE42332A6CBA0DD46EE8).
+514. Jaimini, edición electrónica GRETIL. [Mīmāṃsāsūtra](https://www.gretil.uni-goettingen.de/gretil/corpustei/transformations/html/sa_jaimini-mImAMsAsUtra.htm).
+515. Malcolm Keating. [Kumārila, Stanford Encyclopedia of Philosophy](https://plato.stanford.edu/entries/kumaarila/).
+516. Elisa Freschi. [Duty, Language and Exegesis in Prābhākara Mīmāṃsā](https://www.oeaw.ac.at/en/ikga/publikationen/sachgebiete/indologie/duty-language-and-exegesis-in-prabhakara-mimamsa).
+517. Ganganatha Jha, traductor. [Śābara-bhāṣya, ficha de la traducción](https://ge.nii.ac.jp/ncid/BA01292685).

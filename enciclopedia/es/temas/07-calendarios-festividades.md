@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 6560
+palabras: 6590
 fuentes:
   - "https://books.google.com/books?vid=ISBN0521438780"
   - "https://academic.oup.com/book/36659"
@@ -390,6 +390,10 @@ fuentes:
   - "https://academic.oup.com/reference/62357/reference-article-abstract/554509559"
   - "https://sacred-texts.com/hin/sbr/index.htm"
   - "https://academic.oup.com/reference/62357/reference-article-abstract/554516735"
+  - "https://www.gretil.uni-goettingen.de/gretil/corpustei/transformations/html/sa_jaimini-mImAMsAsUtra.htm"
+  - "https://www.oeaw.ac.at/en/ikga/publikationen/sachgebiete/indologie/duty-language-and-exegesis-in-prabhakara-mimamsa"
+  - "https://academic.oup.com/book/3204/chapter/144127615"
+  - "https://scholarworks.iu.edu/iupjournals/index.php/jwp/article/view/922"
 ---
 
 # Calendarios y festividades del mundo
@@ -954,6 +958,8 @@ En los calendarios del [[hinduismo|hinduismo]], el *tithi* es una unidad definid
 
 [[vedica|Religión védica]] presenta tres ritmos de observancia, amanecer y anochecer, luna nueva y llena, y fiestas estacionales. [[brahmanismo|Brahmanismo]] sigue la relación entre el calendario ritual del hogar y las formas de culto del templo. [373, 374, 375, 376, 377, 378]
 
+[[mimamsa|Mimamsa]] presenta la luna nueva y llena como ejemplo de interpretación de un rito fechado. Una regla puede determinar cuándo se aplica un acto y qué componentes conserva una variante. [374, 379, 380, 381, 382]
+
 ## La epopeya representada y la fecha del voto
 
 La *Ramlila* adapta el [[hinduismo/fundamentos/el-ramayana|Ramayana]] a ciclos locales de representación que se relacionan en muchos casos con Dussehra. Secciones de [[hinduismo/fundamentos/los-puranas|los Puranas]] explican observancias para momentos determinados y ofrecen relatos que se escuchan durante el rito. El día del calendario, la duración de la función y el episodio representado son datos distintos al comparar una fiesta. [318, 319, 320, 321]
@@ -1400,3 +1406,7 @@ La proclamación de Ranjit Singh como maharajá en 1801 ofrece un uso político 
 376. Oxford Bibliographies in Hinduism. [Śrauta Rites](https://academic.oup.com/reference/62357/reference-article-abstract/554509559).
 377. Julius Eggeling. [The Śatapatha Brāhmaṇa, traducción para Sacred Books of the East](https://sacred-texts.com/hin/sbr/index.htm).
 378. Oxford Bibliographies in Hinduism. [Gṛhya Rites](https://academic.oup.com/reference/62357/reference-article-abstract/554516735).
+379. Jaimini, edición electrónica GRETIL. [Mīmāṃsāsūtra](https://www.gretil.uni-goettingen.de/gretil/corpustei/transformations/html/sa_jaimini-mImAMsAsUtra.htm).
+380. Elisa Freschi. [Duty, Language and Exegesis in Prābhākara Mīmāṃsā](https://www.oeaw.ac.at/en/ikga/publikationen/sachgebiete/indologie/duty-language-and-exegesis-in-prabhakara-mimamsa).
+381. Axel Michaels. [The Pūrvamīmāṃsā Theory of Ritual Efficacy](https://academic.oup.com/book/3204/chapter/144127615).
+382. Elisa Freschi y otros. [Understanding Prescriptive Texts: Rules and Logic as Elaborated by the Mīmāṃsā School](https://scholarworks.iu.edu/iupjournals/index.php/jwp/article/view/922).
