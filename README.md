@@ -1,5 +1,9 @@
 # Relitree
 
+**Versión 1.8.70**
+
+La enciclopedia completa los 24 artículos de E03, Apóstoles y primeros siglos. Se amplían con fuentes y figuras las dieciséis fichas pendientes de apóstoles, María Magdalena, Santiago de Jerusalén, las persecuciones romanas y los mártires.
+
 **Versión 1.8.69**
 
 La entrega 38.1 publica Religión védica, Brahmanismo y Samkhya, con treinta figuras y referencias desde los seis temas comparativos de E01. El plan y el registro de tareas de E03 reflejan las 24 fichas publicadas, ocho completas y dieciséis en ampliación.

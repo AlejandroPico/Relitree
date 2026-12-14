@@ -4,6 +4,8 @@ El registro de entregas recoge el trabajo incorporado. Las fases pendientes deta
 
 ## Registro de entregas
 
+- [x] Relitree 1.8.70. Cierre de E03 con las dieciséis ampliaciones de apóstoles, María Magdalena, Santiago de Jerusalén, las persecuciones romanas y los mártires. Los 24 artículos del episodio están completos en el plan y en el registro.
+
 - [x] Relitree 1.8.69. Entrega 38.1 con [Religión védica](enciclopedia/es/religiones/vedica.md), [Brahmanismo](enciclopedia/es/religiones/brahmanismo.md), [Samkhya](enciclopedia/es/religiones/samkhya.md). Tres de doce fichas de E38 y actualización de los seis temas comparativos de E01. E03 cotejada con los artículos publicados y con sus fichas individuales. La siguiente entrada de E38 es Yoga clásico.
 
 - [x] Relitree 1.8.68. Entrega 37.4 con [La partición de 1947 y 1984](enciclopedia/es/religiones/sijismo/estudios/la-particion-de-1947-y-1984.md), [Prácticas y festividades sijs](enciclopedia/es/religiones/sijismo/estudios/practicas-y-festividades-sijs.md), [El sijismo hoy](enciclopedia/es/religiones/sijismo/estudios/el-sijismo-hoy.md). Fase E37 completada. E01 actualizado en textos, simbología, calendarios, mapa, historiografía y glosario. La siguiente entrada es Religión védica (E38).
@@ -556,7 +558,7 @@ El registro de entregas recoge el trabajo incorporado. Las fases pendientes deta
 ## Fase A · Enciclopedia (78 fases, 861 artículos; detalle en `enciclopedia/PLAN.md`)
 - E01 · Temas generales. Cuatro artículos completos y seis borradores ampliados. Los borradores se actualizan en la misma entrega que las altas o revisiones sustanciales de tradiciones según `agentes.md`.
 - E02 · Cristianismo: fundamentos. Fase completada con doce artículos.
-- E03 · Apóstoles y primeros siglos. Publicados los 24 artículos del plan. Ocho completos y dieciséis en ampliación. Las antiguas fichas agrupadas se desglosaron en entradas individuales.
+- E03 · Apóstoles y primeros siglos. Fase completada con 24 artículos en Relitree 1.8.70.
 - E04 · Cristianismo, concilios ecuménicos (I). Completa, 11 de 11 artículos publicados. Disponibles [Nicea I (325)](enciclopedia/es/religiones/cristianismo/concilios/nicea-i.md), [Constantinopla I (381)](enciclopedia/es/religiones/cristianismo/concilios/constantinopla-i.md), [Éfeso (431)](enciclopedia/es/religiones/cristianismo/concilios/efeso.md), [Calcedonia (451)](enciclopedia/es/religiones/cristianismo/concilios/calcedonia.md), [Constantinopla II (553)](enciclopedia/es/religiones/cristianismo/concilios/constantinopla-ii.md), [Constantinopla III (680–681)](enciclopedia/es/religiones/cristianismo/concilios/constantinopla-iii.md), [Nicea II (787)](enciclopedia/es/religiones/cristianismo/concilios/nicea-ii.md), [Constantinopla IV (869–870)](enciclopedia/es/religiones/cristianismo/concilios/constantinopla-iv.md), [Letrán I (1123)](enciclopedia/es/religiones/cristianismo/concilios/letran-i.md), [Letrán II (1139)](enciclopedia/es/religiones/cristianismo/concilios/letran-ii.md) y [Letrán III (1179)](enciclopedia/es/religiones/cristianismo/concilios/letran-iii.md).
 - E05 · Cristianismo, concilios ecuménicos (II). Completa, 11 de 11 artículos publicados. Disponibles [Letrán IV (1215)](enciclopedia/es/religiones/cristianismo/concilios/letran-iv.md), [Lyon I (1245)](enciclopedia/es/religiones/cristianismo/concilios/lyon-i.md), [Lyon II (1274)](enciclopedia/es/religiones/cristianismo/concilios/lyon-ii.md), [Vienne (1311–1312)](enciclopedia/es/religiones/cristianismo/concilios/vienne.md), [Constanza (1414–1418)](enciclopedia/es/religiones/cristianismo/concilios/constanza.md), [Basilea–Ferrara–Florencia (1431–1445)](enciclopedia/es/religiones/cristianismo/concilios/basilea-ferrara-florencia.md), [Letrán V (1512–1517)](enciclopedia/es/religiones/cristianismo/concilios/letran-v.md), [Trento (1545–1563)](enciclopedia/es/religiones/cristianismo/concilios/trento.md), [Vaticano I (1869–1870)](enciclopedia/es/religiones/cristianismo/concilios/vaticano-i.md) y [Vaticano II (1962–1965)](enciclopedia/es/religiones/cristianismo/concilios/vaticano-ii.md). La [visión de conjunto](enciclopedia/es/religiones/cristianismo/concilios/panorama.md) enlaza los 21 estudios individuales de E04 y E05.
 - E07 · Cruzadas y guerras santas. Fase completada con quince artículos.
@@ -579,7 +581,7 @@ El registro de entregas recoge el trabajo incorporado. Las fases pendientes deta
 
 ## Auditoría editorial de E01–E03
 
-Los borradores de E01–E03 indican al abrirse qué falta por desarrollar y en qué episodio corresponde hacerlo.
+Los borradores de la enciclopedia indican al abrirse qué falta por desarrollar y en qué episodio corresponde hacerlo.
 
 Registro de la auditoría inicial de E01–E03. El seguimiento de E01 se actualiza con la versión 1.7.46. E02 conserva los resultados de la auditoría inicial. E03 muestra el estado actual cotejado con la enciclopedia publicada.
 
@@ -606,27 +608,27 @@ Registro de la auditoría inicial de E01–E03. El seguimiento de E01 se actuali
 
 ### E03
 
-El listado recoge las fichas individuales de Los apóstoles, Primeras comunidades, Patrística e Iglesias e Imperio romano. Las casillas marcan la conclusión editorial. Las dieciséis fichas en ampliación también se pueden consultar en la enciclopedia.
+Las 24 fichas del plan están completas. Pedro y Pablo enlazan a las fichas que comparte E02.
 
 - [x] [Pedro](enciclopedia/es/religiones/cristianismo/primeras-comunidades/figuras/pedro.md). De la llamada junto al lago al liderazgo en Jerusalén y la memoria de Roma. 10.074 palabras de cuerpo.
 - [x] [Pablo de Tarso](enciclopedia/es/religiones/cristianismo/primeras-comunidades/figuras/pablo-de-tarso.md). De Damasco a las comunidades paulinas, sus cartas y las redes de colaboradores. 10.014 palabras de cuerpo.
-- [ ] [Andrés](enciclopedia/es/religiones/cristianismo/apostoles/andres.md). La llamada, sus intervenciones evangélicas y las tradiciones de Patras y Constantinopla. Borrador en ampliación, 1.391 palabras de cuerpo.
-- [ ] [Santiago el Mayor](enciclopedia/es/religiones/cristianismo/apostoles/santiago-mayor.md). El hijo de Zebedeo, su muerte bajo Agripa I y la tradición de Compostela. Borrador en ampliación, 1.227 palabras de cuerpo.
-- [ ] [Juan, hijo de Zebedeo](enciclopedia/es/religiones/cristianismo/apostoles/juan.md). El hijo de Zebedeo, el discípulo amado y las tradiciones de Éfeso. Borrador en ampliación, 1.252 palabras de cuerpo.
-- [ ] [Felipe, el apóstol](enciclopedia/es/religiones/cristianismo/apostoles/felipe.md). Su papel en los Evangelios, la distinción con Felipe el evangelista y la memoria de Hierápolis. Borrador en ampliación, 1.174 palabras de cuerpo.
-- [ ] [Bartolomé](enciclopedia/es/religiones/cristianismo/apostoles/bartolome.md). Su lugar en las listas, la identificación con Natanael y las tradiciones de misión y martirio. Borrador en ampliación, 1.016 palabras de cuerpo.
-- [ ] [Tomás](enciclopedia/es/religiones/cristianismo/apostoles/tomas.md). Los relatos de Pascua, tradiciones de misión y recepción del Evangelio de Tomás. Borrador en ampliación, 1.088 palabras de cuerpo.
-- [ ] [Mateo](enciclopedia/es/religiones/cristianismo/apostoles/mateo.md). La llamada del recaudador, la atribución del Evangelio y sus tradiciones de misión. Borrador en ampliación, 1.010 palabras de cuerpo.
-- [ ] [Santiago hijo de Alfeo](enciclopedia/es/religiones/cristianismo/apostoles/santiago-menor.md). Santiago hijo de Alfeo, las identificaciones discutidas y el culto posterior. Borrador en ampliación, 950 palabras de cuerpo.
-- [ ] [Judas Tadeo](enciclopedia/es/religiones/cristianismo/apostoles/judas-tadeo.md). Su presencia en las listas, la atribución de la carta de Judas y las tradiciones orientales. Borrador en ampliación, 987 palabras de cuerpo.
-- [ ] [Simón el Zelote](enciclopedia/es/religiones/cristianismo/apostoles/simon-zelote.md). El sobrenombre Zelote, las interpretaciones de su significado y las tradiciones misioneras. Borrador en ampliación, 810 palabras de cuerpo.
-- [ ] [Judas Iscariote](enciclopedia/es/religiones/cristianismo/apostoles/judas-iscariote.md). La entrega de Jesús, los relatos sobre su muerte y el Evangelio de Judas. Borrador en ampliación, 1.051 palabras de cuerpo.
-- [ ] [Matías](enciclopedia/es/religiones/cristianismo/apostoles/matias.md). La elección por sorteo en Hechos y las tradiciones sobre su misión y culto. Borrador en ampliación, 1.062 palabras de cuerpo.
-- [ ] [María Magdalena](enciclopedia/es/religiones/cristianismo/primeras-comunidades/figuras/maria-magdalena.md). La crucifixión y la tumba, el testimonio pascual y la recepción del Evangelio de María. Borrador en ampliación, 867 palabras de cuerpo.
-- [ ] [Santiago de Jerusalén](enciclopedia/es/religiones/cristianismo/primeras-comunidades/figuras/santiago-de-jerusalen.md). El liderazgo en Jerusalén, el testimonio de Josefo y la carta atribuida a Santiago. Borrador en ampliación, 1.027 palabras de cuerpo.
+- [x] [Andrés](enciclopedia/es/religiones/cristianismo/apostoles/andres.md). La llamada, sus intervenciones evangélicas y las tradiciones de Patras y Constantinopla. 5.042 palabras de cuerpo.
+- [x] [Santiago el Mayor](enciclopedia/es/religiones/cristianismo/apostoles/santiago-mayor.md). El hijo de Zebedeo, su muerte bajo Agripa I y la tradición de Compostela. 5.170 palabras de cuerpo.
+- [x] [Juan, hijo de Zebedeo](enciclopedia/es/religiones/cristianismo/apostoles/juan.md). El hijo de Zebedeo, el discípulo amado y las tradiciones de Éfeso. 5.200 palabras de cuerpo.
+- [x] [Felipe, el apóstol](enciclopedia/es/religiones/cristianismo/apostoles/felipe.md). Su papel en los Evangelios, la distinción con Felipe el evangelista y la memoria de Hierápolis. 5.224 palabras de cuerpo.
+- [x] [Bartolomé](enciclopedia/es/religiones/cristianismo/apostoles/bartolome.md). Su lugar en las listas, la identificación con Natanael y las tradiciones de misión y martirio. 5.050 palabras de cuerpo.
+- [x] [Tomás](enciclopedia/es/religiones/cristianismo/apostoles/tomas.md). Los relatos de Pascua, tradiciones de misión y recepción del Evangelio de Tomás. 5.334 palabras de cuerpo.
+- [x] [Mateo](enciclopedia/es/religiones/cristianismo/apostoles/mateo.md). La llamada del recaudador, la atribución del Evangelio y sus tradiciones de misión. 5.088 palabras de cuerpo.
+- [x] [Santiago hijo de Alfeo](enciclopedia/es/religiones/cristianismo/apostoles/santiago-menor.md). Santiago hijo de Alfeo, las identificaciones discutidas y el culto posterior. 5.058 palabras de cuerpo.
+- [x] [Judas Tadeo](enciclopedia/es/religiones/cristianismo/apostoles/judas-tadeo.md). Su presencia en las listas, la atribución de la carta de Judas y las tradiciones orientales. 5.045 palabras de cuerpo.
+- [x] [Simón el Zelote](enciclopedia/es/religiones/cristianismo/apostoles/simon-zelote.md). El sobrenombre Zelote, las interpretaciones de su significado y las tradiciones misioneras. 5.017 palabras de cuerpo.
+- [x] [Judas Iscariote](enciclopedia/es/religiones/cristianismo/apostoles/judas-iscariote.md). La entrega de Jesús, los relatos sobre su muerte y el Evangelio de Judas. 5.044 palabras de cuerpo.
+- [x] [Matías](enciclopedia/es/religiones/cristianismo/apostoles/matias.md). La elección por sorteo en Hechos y las tradiciones sobre su misión y culto. 5.042 palabras de cuerpo.
+- [x] [María Magdalena](enciclopedia/es/religiones/cristianismo/primeras-comunidades/figuras/maria-magdalena.md). La crucifixión y la tumba, el testimonio pascual y la recepción del Evangelio de María. 5.018 palabras de cuerpo.
+- [x] [Santiago de Jerusalén](enciclopedia/es/religiones/cristianismo/primeras-comunidades/figuras/santiago-de-jerusalen.md). El liderazgo en Jerusalén, el testimonio de Josefo y la carta atribuida a Santiago. 5.000 palabras de cuerpo.
 - [x] [La Iglesia de Jerusalén y la ruptura con el judaísmo](enciclopedia/es/religiones/cristianismo/primeras-comunidades/iglesia-de-jerusalen.md). La comunidad de Jerusalén, sus prácticas y los debates sobre la incorporación de gentiles. 10.017 palabras de cuerpo.
-- [ ] [Las persecuciones romanas](enciclopedia/es/religiones/cristianismo/primeras-comunidades/persecuciones-romanas.md). Los procesos y medidas imperiales desde Nerón, con atención a fuentes y contextos regionales. Borrador en ampliación, 4.699 palabras de cuerpo.
-- [ ] [Los mártires](enciclopedia/es/religiones/cristianismo/primeras-comunidades/martires.md). Testigos de la fe, relatos de martirio y memoria de las comunidades cristianas antiguas. Borrador en ampliación, 3.654 palabras de cuerpo.
+- [x] [Las persecuciones romanas](enciclopedia/es/religiones/cristianismo/primeras-comunidades/persecuciones-romanas.md). Los procesos y medidas imperiales desde Nerón, con atención a fuentes y contextos regionales. 5.262 palabras de cuerpo.
+- [x] [Los mártires](enciclopedia/es/religiones/cristianismo/primeras-comunidades/martires.md). Testigos de la fe, relatos de martirio y memoria de las comunidades cristianas antiguas. 5.320 palabras de cuerpo.
 - [x] [Padres apostólicos y apologistas](enciclopedia/es/religiones/cristianismo/patristica/padres-apostolicos-y-apologistas.md). Primeras colecciones, formación de comunidades y defensa pública del cristianismo. 10.010 palabras de cuerpo.
 - [x] [Padres de la Iglesia griegos](enciclopedia/es/religiones/cristianismo/patristica/padres-griegos.md). Literatura cristiana en griego, interpretación de la Escritura y debates doctrinales. 10.083 palabras de cuerpo.
 - [x] [Padres de la Iglesia latinos](enciclopedia/es/religiones/cristianismo/patristica/padres-latinos.md). Autores latinos, exégesis, controversias y formación de la autoridad eclesiástica. 10.116 palabras de cuerpo.

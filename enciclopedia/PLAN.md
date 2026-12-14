@@ -50,27 +50,27 @@ Cada fase se trabaja en una sesión. Al terminarla se marcan sus artículos como
 
 ## Fase E03 · Cristianismo · Apóstoles y primeros siglos
 
-**Estado.** Los 24 artículos se pueden consultar en la enciclopedia. Ocho están completos y dieciséis se encuentran en ampliación. Pedro se consulta también desde Los apóstoles. Pedro y Pablo enlazan a las fichas compartidas con E02. El registro de tareas sigue el listado de fichas individuales tras la revisión de 1.8.69.
+**Estado.** Fase completa con los 24 artículos publicados. La revisión de Relitree 1.8.70 completa las dieciséis entradas que quedaban en ampliación. Las fichas de Pedro y Pablo se comparten con E02.
 
 - [x] [Pedro](es/religiones/cristianismo/primeras-comunidades/figuras/pedro.md). De la llamada junto al lago al liderazgo en Jerusalén y la memoria de Roma. 10.074 palabras de cuerpo.
 - [x] [Pablo de Tarso](es/religiones/cristianismo/primeras-comunidades/figuras/pablo-de-tarso.md). De Damasco a las comunidades paulinas, sus cartas y las redes de colaboradores. 10.014 palabras de cuerpo.
-- [ ] [Andrés](es/religiones/cristianismo/apostoles/andres.md). La llamada, sus intervenciones evangélicas y las tradiciones de Patras y Constantinopla. Borrador en ampliación, 1.391 palabras de cuerpo.
-- [ ] [Santiago el Mayor](es/religiones/cristianismo/apostoles/santiago-mayor.md). El hijo de Zebedeo, su muerte bajo Agripa I y la tradición de Compostela. Borrador en ampliación, 1.227 palabras de cuerpo.
-- [ ] [Juan, hijo de Zebedeo](es/religiones/cristianismo/apostoles/juan.md). El hijo de Zebedeo, el discípulo amado y las tradiciones de Éfeso. Borrador en ampliación, 1.252 palabras de cuerpo.
-- [ ] [Felipe, el apóstol](es/religiones/cristianismo/apostoles/felipe.md). Su papel en los Evangelios, la distinción con Felipe el evangelista y la memoria de Hierápolis. Borrador en ampliación, 1.174 palabras de cuerpo.
-- [ ] [Bartolomé](es/religiones/cristianismo/apostoles/bartolome.md). Su lugar en las listas, la identificación con Natanael y las tradiciones de misión y martirio. Borrador en ampliación, 1.016 palabras de cuerpo.
-- [ ] [Tomás](es/religiones/cristianismo/apostoles/tomas.md). Los relatos de Pascua, tradiciones de misión y recepción del Evangelio de Tomás. Borrador en ampliación, 1.088 palabras de cuerpo.
-- [ ] [Mateo](es/religiones/cristianismo/apostoles/mateo.md). La llamada del recaudador, la atribución del Evangelio y sus tradiciones de misión. Borrador en ampliación, 1.010 palabras de cuerpo.
-- [ ] [Santiago hijo de Alfeo](es/religiones/cristianismo/apostoles/santiago-menor.md). Santiago hijo de Alfeo, las identificaciones discutidas y el culto posterior. Borrador en ampliación, 950 palabras de cuerpo.
-- [ ] [Judas Tadeo](es/religiones/cristianismo/apostoles/judas-tadeo.md). Su presencia en las listas, la atribución de la carta de Judas y las tradiciones orientales. Borrador en ampliación, 987 palabras de cuerpo.
-- [ ] [Simón el Zelote](es/religiones/cristianismo/apostoles/simon-zelote.md). El sobrenombre Zelote, las interpretaciones de su significado y las tradiciones misioneras. Borrador en ampliación, 810 palabras de cuerpo.
-- [ ] [Judas Iscariote](es/religiones/cristianismo/apostoles/judas-iscariote.md). La entrega de Jesús, los relatos sobre su muerte y el Evangelio de Judas. Borrador en ampliación, 1.051 palabras de cuerpo.
-- [ ] [Matías](es/religiones/cristianismo/apostoles/matias.md). La elección por sorteo en Hechos y las tradiciones sobre su misión y culto. Borrador en ampliación, 1.062 palabras de cuerpo.
-- [ ] [María Magdalena](es/religiones/cristianismo/primeras-comunidades/figuras/maria-magdalena.md). La crucifixión y la tumba, el testimonio pascual y la recepción del Evangelio de María. Borrador en ampliación, 867 palabras de cuerpo.
-- [ ] [Santiago de Jerusalén](es/religiones/cristianismo/primeras-comunidades/figuras/santiago-de-jerusalen.md). El liderazgo en Jerusalén, el testimonio de Josefo y la carta atribuida a Santiago. Borrador en ampliación, 1.027 palabras de cuerpo.
+- [x] [Andrés](es/religiones/cristianismo/apostoles/andres.md). La llamada, sus intervenciones evangélicas y las tradiciones de Patras y Constantinopla. 5.042 palabras de cuerpo.
+- [x] [Santiago el Mayor](es/religiones/cristianismo/apostoles/santiago-mayor.md). El hijo de Zebedeo, su muerte bajo Agripa I y la tradición de Compostela. 5.170 palabras de cuerpo.
+- [x] [Juan, hijo de Zebedeo](es/religiones/cristianismo/apostoles/juan.md). El hijo de Zebedeo, el discípulo amado y las tradiciones de Éfeso. 5.200 palabras de cuerpo.
+- [x] [Felipe, el apóstol](es/religiones/cristianismo/apostoles/felipe.md). Su papel en los Evangelios, la distinción con Felipe el evangelista y la memoria de Hierápolis. 5.224 palabras de cuerpo.
+- [x] [Bartolomé](es/religiones/cristianismo/apostoles/bartolome.md). Su lugar en las listas, la identificación con Natanael y las tradiciones de misión y martirio. 5.050 palabras de cuerpo.
+- [x] [Tomás](es/religiones/cristianismo/apostoles/tomas.md). Los relatos de Pascua, tradiciones de misión y recepción del Evangelio de Tomás. 5.334 palabras de cuerpo.
+- [x] [Mateo](es/religiones/cristianismo/apostoles/mateo.md). La llamada del recaudador, la atribución del Evangelio y sus tradiciones de misión. 5.088 palabras de cuerpo.
+- [x] [Santiago hijo de Alfeo](es/religiones/cristianismo/apostoles/santiago-menor.md). Santiago hijo de Alfeo, las identificaciones discutidas y el culto posterior. 5.058 palabras de cuerpo.
+- [x] [Judas Tadeo](es/religiones/cristianismo/apostoles/judas-tadeo.md). Su presencia en las listas, la atribución de la carta de Judas y las tradiciones orientales. 5.045 palabras de cuerpo.
+- [x] [Simón el Zelote](es/religiones/cristianismo/apostoles/simon-zelote.md). El sobrenombre Zelote, las interpretaciones de su significado y las tradiciones misioneras. 5.017 palabras de cuerpo.
+- [x] [Judas Iscariote](es/religiones/cristianismo/apostoles/judas-iscariote.md). La entrega de Jesús, los relatos sobre su muerte y el Evangelio de Judas. 5.044 palabras de cuerpo.
+- [x] [Matías](es/religiones/cristianismo/apostoles/matias.md). La elección por sorteo en Hechos y las tradiciones sobre su misión y culto. 5.042 palabras de cuerpo.
+- [x] [María Magdalena](es/religiones/cristianismo/primeras-comunidades/figuras/maria-magdalena.md). La crucifixión y la tumba, el testimonio pascual y la recepción del Evangelio de María. 5.018 palabras de cuerpo.
+- [x] [Santiago de Jerusalén](es/religiones/cristianismo/primeras-comunidades/figuras/santiago-de-jerusalen.md). El liderazgo en Jerusalén, el testimonio de Josefo y la carta atribuida a Santiago. 5.000 palabras de cuerpo.
 - [x] [La Iglesia de Jerusalén y la ruptura con el judaísmo](es/religiones/cristianismo/primeras-comunidades/iglesia-de-jerusalen.md). La comunidad de Jerusalén, sus prácticas y los debates sobre la incorporación de gentiles. 10.017 palabras de cuerpo.
-- [ ] [Las persecuciones romanas](es/religiones/cristianismo/primeras-comunidades/persecuciones-romanas.md). Los procesos y medidas imperiales desde Nerón, con atención a fuentes y contextos regionales. Borrador en ampliación, 4.699 palabras de cuerpo.
-- [ ] [Los mártires](es/religiones/cristianismo/primeras-comunidades/martires.md). Testigos de la fe, relatos de martirio y memoria de las comunidades cristianas antiguas. Borrador en ampliación, 3.654 palabras de cuerpo.
+- [x] [Las persecuciones romanas](es/religiones/cristianismo/primeras-comunidades/persecuciones-romanas.md). Los procesos y medidas imperiales desde Nerón, con atención a fuentes y contextos regionales. 5.262 palabras de cuerpo.
+- [x] [Los mártires](es/religiones/cristianismo/primeras-comunidades/martires.md). Testigos de la fe, relatos de martirio y memoria de las comunidades cristianas antiguas. 5.320 palabras de cuerpo.
 - [x] [Padres apostólicos y apologistas](es/religiones/cristianismo/patristica/padres-apostolicos-y-apologistas.md). Primeras colecciones, formación de comunidades y defensa pública del cristianismo. 10.010 palabras de cuerpo.
 - [x] [Padres de la Iglesia griegos](es/religiones/cristianismo/patristica/padres-griegos.md). Literatura cristiana en griego, interpretación de la Escritura y debates doctrinales. 10.083 palabras de cuerpo.
 - [x] [Padres de la Iglesia latinos](es/religiones/cristianismo/patristica/padres-latinos.md). Autores latinos, exégesis, controversias y formación de la autoridad eclesiástica. 10.116 palabras de cuerpo.

@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="256" viewBox="0 0 900 256" role="img" aria-labelledby="tit desc">
+<title id="tit">Tomás en Juan</title><desc id="desc">Dídimo identifica al discípulo en varios episodios del Evangelio.</desc>
+<rect width="900" height="256" fill="#f8f6ef"/>
+<path d="M37 80H863" stroke="#72503c" stroke-width="2"/>
+<text x="39" y="58" fill="#22252c" font-family="Georgia, serif" font-size="29">Tomás en Juan</text>
+<path d="M40 104v122" stroke="#72503c" stroke-width="3"/>
+<text x="52" y="121" fill="#72503c" font-family="Arial, sans-serif" font-size="13" font-weight="bold">JUAN 11</text>
+<text x="52" y="150" fill="#22252c" font-family="Georgia, serif" font-size="18">Marcha hacia Judea</text>
+<text x="52" y="174" fill="#373a45" font-family="Arial, sans-serif" font-size="15">Tomás propone acompañar a</text>
+<text x="52" y="191" fill="#373a45" font-family="Arial, sans-serif" font-size="15">Jesús.</text>
+<path d="M320 104v122" stroke="#72503c" stroke-width="3"/>
+<text x="332" y="121" fill="#72503c" font-family="Arial, sans-serif" font-size="13" font-weight="bold">JUAN 14</text>
+<text x="332" y="150" fill="#22252c" font-family="Georgia, serif" font-size="18">Pregunta por el camino</text>
+<text x="332" y="174" fill="#373a45" font-family="Arial, sans-serif" font-size="15">La respuesta desarrolla una</text>
+<text x="332" y="191" fill="#373a45" font-family="Arial, sans-serif" font-size="15">enseñanza.</text>
+<path d="M600 104v122" stroke="#72503c" stroke-width="3"/>
+<text x="612" y="121" fill="#72503c" font-family="Arial, sans-serif" font-size="13" font-weight="bold">JUAN 20</text>
+<text x="612" y="150" fill="#22252c" font-family="Georgia, serif" font-size="18">Testimonio pascual</text>
+<text x="612" y="174" fill="#373a45" font-family="Arial, sans-serif" font-size="15">El discípulo formula su</text>
+<text x="612" y="191" fill="#373a45" font-family="Arial, sans-serif" font-size="15">reconocimiento.</text>
+</svg>
