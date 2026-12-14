@@ -1,7 +1,7 @@
 ---
 estado: completo
 fase: E37
-palabras: 5029
+palabras: 5084
 orden: 2
 ficha_resumen: {"Periodo": "1539–1606", "Sucesión": "Angad, Amar Das, Ram Das y Arjan", "Centros": "Khadur, Goindval y Ramdaspur (Amritsar)", "Compilación": "Adi Granth, instalado en Amritsar en 1604"}
 fuentes:
@@ -25,6 +25,12 @@ fuentes:
   - "https://academic.oup.com/book/4017/chapter-abstract/145673953"
   - "https://persian.packhum.org/text/011001081/all"
   - "https://sgpc.net/the-city-amritsar/"
+  - "https://academic.oup.com/book/25839/chapter-abstract/193498257"
+  - "https://academic.oup.com/book/4017/chapter-abstract/145667520"
+  - "https://new.sgpc.net/sri-harmandir-sahib/"
+  - "https://academic.oup.com/edited-volume/34369/chapter-abstract/291508358"
+  - "https://scholarworks.uni.edu/facpub/6276/"
+  - "https://scholarworks.uni.edu/facpub/6275/"
 ---
 
 # Los gurús del segundo al quinto
@@ -172,6 +178,8 @@ Hargobind, hijo de Arjan, asumió la autoridad tras la muerte de su padre. Conse
 
 ## Una secuencia de transmisión
 
+El paso de los cuadernos a una autoridad textual común se desarrolla en [[sijismo/estudios/el-guru-granth-sahib|El Gurú Granth Sahib]]. El santuario de 1604 se sitúa en [[sijismo/estudios/el-templo-dorado|El Templo Dorado]], que distingue su construcción de los trabajos de los siglos siguientes. La muerte de Arjan y la historia de su conmemoración se examinan en [[sijismo/estudios/persecuciones-y-martirios-sijs|Persecuciones y martirios sijs]]. [17, 18, 19, 21, 22, 23, 24, 25, 26]
+
 ### Cuatro sedes, varias redes simultáneas
 
 La secuencia Khadur–Goindval–Ramdaspur–Amritsar presenta los centros de mayor visibilidad en cada etapa, mientras los antiguos conservaron seguidores, recuerdos y lugares de culto. Las congregaciones que recibieron maestros y administradores proporcionaron anclajes regionales. La circulación de personas entre esos espacios dependía de medios económicos y obligaciones prácticas, y cada gurú tuvo que sostenerla mediante una forma propia de delegación. La sucesión produjo una ampliación de redes y a la vez una continuidad de temas y poemas que seguían reconocibles en cada sede. [1, 2, 4, 8, 14]
@@ -229,3 +237,9 @@ Los años 1539, 1552, 1574, 1581 y 1606 ordenan las sucesiones. Sus intervalos p
 18. Pashaura Singh. [The Martyrdom of Guru Arjan](https://academic.oup.com/book/4017/chapter-abstract/145673953).
 19. Jahangir, trad. Alexander Rogers, ed. Henry Beveridge. [Memoirs of Jahangir, vol. I, capítulo de la huida de Khusrau](https://persian.packhum.org/text/011001081/all).
 20. Shiromani Gurdwara Parbandhak Committee. [The City – Amritsar](https://sgpc.net/the-city-amritsar/).
+21. Gurinder Singh Mann. [The Guru Granth Sahib, transmisión manuscrita e impresa](https://academic.oup.com/book/25839/chapter-abstract/193498257).
+22. Pashaura Singh. [The Adi Granth: Fixing the Divine Word](https://academic.oup.com/book/4017/chapter-abstract/145667520).
+23. Shiromani Gurdwara Parbandhak Committee. [Sri Harmandir Sahib](https://new.sgpc.net/sri-harmandir-sahib/).
+24. Charles M. Townsend. [The Darbar Sahib](https://academic.oup.com/edited-volume/34369/chapter-abstract/291508358).
+25. Louis E. Fenech. [Martyrdom and the Sikh Tradition](https://scholarworks.uni.edu/facpub/6276/).
+26. Louis E. Fenech. [Martyrdom and the Execution of Guru Arjan in Early Sikh Sources](https://scholarworks.uni.edu/facpub/6275/).

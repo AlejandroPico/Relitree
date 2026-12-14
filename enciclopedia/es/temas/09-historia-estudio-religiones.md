@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 6542
+palabras: 6634
 fuentes:
   - "https://fid4sa-repository.ub.uni-heidelberg.de/110/1/VedicCanon_1997.pdf"
   - "https://ich.unesco.org/en/RL/vedic-chanting-00062"
@@ -499,6 +499,18 @@ fuentes:
   - "https://academic.oup.com/book/4017/chapter-abstract/145673953"
   - "https://persian.packhum.org/text/011001081/all"
   - "https://academic.oup.com/book/12104"
+  - "https://publication.sgpc.net/assets/publication_pdf/other_publication_pdf/Sikh_Rehat_Maryada_English.pdf"
+  - "https://www.partitionmuseum.org/oral-history"
+  - "https://academic.oup.com/book/9738/chapter-abstract/156919237"
+  - "https://academic.oup.com/book/4017/chapter-abstract/145667520"
+  - "https://academic.oup.com/book/10787/chapter-abstract/158919311"
+  - "https://whc.unesco.org/en/tentativelists/1858/"
+  - "https://academic.oup.com/edited-volume/34369/chapter-abstract/291508358"
+  - "https://academic.oup.com/book/34589/chapter-abstract/294152193"
+  - "https://academic.oup.com/book/39691"
+  - "https://scholarworks.uni.edu/facpub/6276/"
+  - "https://scholarworks.uni.edu/facpub/6275/"
+  - "https://academic.oup.com/book/34788/chapter-abstract/297613464"
 ---
 
 # Historia del estudio de las religiones
@@ -1108,6 +1120,8 @@ Las etnografías de [[hinduismo/deidades-ii/diosas-de-aldea-del-sur|diosas del s
 Las janamsakhis de [[sijismo/gurus/guru-nanak|Nanak]] se conservan en familias narrativas que difieren en itinerarios y escenas. Kirpal Singh las coteja con la obra de Bhai Gurdas y distingue sus variantes. El manuscrito ilustrado B-40 permite estudiar la forma visual que adquirió esa memoria en el siglo XVIII. [469, 470, 471, 472]
 Gurinder Singh Mann y Pashaura Singh han estudiado la formación del canon sij cotejando manuscritos y mecanismos de autoridad. [[sijismo/gurus/los-gurus-del-segundo-al-quinto|El estudio hasta Arjan]] sitúa ese trabajo junto al relato imperial de Jahangir sobre la rebelión de Khusrau en 1606. Para [[sijismo/gurus/los-gurus-del-sexto-al-decimo|Gobind Singh]], Louis Fenech analiza la carta en verso a Aurangzeb dentro de una tradición literaria persa. Un códice, una memoria imperial y una epístola poética ofrecen evidencias de género y alcance diferentes. [468, 473, 474, 475, 476, 477]
 
+El estudio del [[sijismo/estudios/el-guru-granth-sahib|Gurú Granth Sahib]] amplía la comparación de manuscritos de Gurinder Singh Mann y Pashaura Singh. La historia de [[sijismo/estudios/la-khalsa-y-los-cinco-simbolos|la Khalsa]] coteja el relato temprano de Sainapat, los análisis de Purnima Dhavan y Louis Fenech y la formulación normativa moderna. Fenech estudia también la formación del lenguaje del martirio y su aplicación a Arjan en fuentes de distintas épocas; el [[sijismo/estudios/persecuciones-y-martirios-sijs|recorrido de persecuciones]] contrasta esas lecturas con documentos de gobierno, archivos y memoria oral. [[sijismo/estudios/el-templo-dorado|El Templo Dorado]] incorpora la descripción de Charles M. Townsend y la documentación patrimonial de Amritsar. [468, 473, 476, 478, 479, 480, 481, 482, 483, 484, 485, 486, 487, 488, 489]
+
 ## Fuentes
 
 - Talal Asad. [Genealogies of Religion](https://www.press.jhu.edu/books/title/1644/genealogies-religion). Johns Hopkins University Press, 1993.
@@ -1617,3 +1631,15 @@ Gurinder Singh Mann y Pashaura Singh han estudiado la formación del canon sij c
 475. Pashaura Singh. [The Martyrdom of Guru Arjan](https://academic.oup.com/book/4017/chapter-abstract/145673953).
 476. Jahangir, trad. Alexander Rogers, ed. Henry Beveridge. [Memoirs of Jahangir, vol. I, capítulo de la huida de Khusrau](https://persian.packhum.org/text/011001081/all).
 477. Louis E. Fenech. [The Sikh Zafar-nāmah of Guru Gobind Singh](https://academic.oup.com/book/12104).
+478. Shiromani Gurdwara Parbandhak Committee. [Sikh Rehat Maryada, código de conducta](https://publication.sgpc.net/assets/publication_pdf/other_publication_pdf/Sikh_Rehat_Maryada_English.pdf).
+479. Partition Museum. [Oral History, testimonios de la partición](https://www.partitionmuseum.org/oral-history).
+480. J. S. Grewal. [The Guru-Khalsa: Sainapat’s Srī Gur Sobhā](https://academic.oup.com/book/9738/chapter-abstract/156919237).
+481. Pashaura Singh. [The Adi Granth: Fixing the Divine Word](https://academic.oup.com/book/4017/chapter-abstract/145667520).
+482. Pashaura Singh. [A Survey of Early Manuscripts](https://academic.oup.com/book/10787/chapter-abstract/158919311).
+483. UNESCO, Centro del Patrimonio Mundial. [Sri Harimandir Sahib, Amritsar, Punjab, lista indicativa](https://whc.unesco.org/en/tentativelists/1858/).
+484. Charles M. Townsend. [The Darbar Sahib](https://academic.oup.com/edited-volume/34369/chapter-abstract/291508358).
+485. Purnima Dhavan. [Early Narratives of the Last Guru and the Creation of the Khalsa](https://academic.oup.com/book/34589/chapter-abstract/294152193).
+486. Louis E. Fenech. [The Cherished Five in Sikh History](https://academic.oup.com/book/39691).
+487. Louis E. Fenech. [Martyrdom and the Sikh Tradition](https://scholarworks.uni.edu/facpub/6276/).
+488. Louis E. Fenech. [Martyrdom and the Execution of Guru Arjan in Early Sikh Sources](https://scholarworks.uni.edu/facpub/6275/).
+489. Louis E. Fenech. [The Tropics of Heroic Death: Martyrdom and the Sikh Tradition](https://academic.oup.com/book/34788/chapter-abstract/297613464).

@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 6697
+palabras: 6805
 fuentes:
   - "https://fid4sa-repository.ub.uni-heidelberg.de/110/1/VedicCanon_1997.pdf"
   - "https://vedicheritage.gov.in/introduction/"
@@ -456,6 +456,16 @@ fuentes:
   - "https://academic.oup.com/book/10787"
   - "https://academic.oup.com/book/36926/chapter-abstract/322204187"
   - "https://academic.oup.com/book/36926/chapter-abstract/322209919"
+  - "https://academic.oup.com/book/10787/chapter-abstract/158923267"
+  - "https://academic.oup.com/book/10787/chapter/158927008"
+  - "https://new.sgpc.net/sri-harmandir-sahib/"
+  - "https://whc.unesco.org/en/tentativelists/1858/"
+  - "https://academic.oup.com/book/39691"
+  - "https://books.google.com/books/about/Sikhs_of_the_Khalsa.html?id=HIrXAAAAMAAJ"
+  - "https://scholarworks.uni.edu/facpub/6276/"
+  - "https://academic.oup.com/book/34788/chapter-abstract/297613464"
+  - "https://library.gurmat.info/download/history-of-the-sikhs-evolution-of-sikh-confederacies-1707-69-volume-2-hari-ram-gupta.pdf"
+  - "https://www.thesikhencyclopedia.com/https/wwwthesikhencyclopediacom/sikh-struggle-against-mughal-empire-1708-1799/chhota-ghallughara/"
 ---
 
 # Glosario general
@@ -1190,6 +1200,9 @@ En [[hinduismo/deidades-i/brahma-y-sarasvati|Brahma y Sarasvati]] se distingue e
 **Sangat.** Congregación reunida en torno al gurú. **Pangat.** Fila de comensales en la comida común. **Langar.** Cocina y comida comunitaria abierta a visitantes. **Sevā.** Servicio voluntario, como preparar o servir alimentos. **Hukam.** Mandato u orden divino. Estos términos se estudian desde la comunidad de [[sijismo/gurus/guru-nanak|Kartarpur]] hasta la vida del gurdwara actual. [424, 425, 426, 429]
 **Khalsa.** Comunidad de iniciados instituida por [[sijismo/gurus/los-gurus-del-sexto-al-decimo|Gobind Singh]] en 1699. **Panth.** Camino y, por extensión, colectividad sij. **Mīrī-pīrī.** Conjunción de autoridad temporal y espiritual asociada a Hargobind. **Janamsakhi.** Relato devocional de la vida de Nanak. [424, 428, 430, 431, 433, 434]
 
+**Rahit o rehat.** Disciplina que asume la persona iniciada. **Amrit Sanchar.** Ceremonia de iniciación de la [[sijismo/estudios/la-khalsa-y-los-cinco-simbolos|Khalsa]]. **Panj Piare.** Los cinco primeros iniciados en el relato de 1699 y, por extensión, las cinco personas que desempeñan esa función en una ceremonia. **Mahalā.** Indicación del gurú autor de una composición en el [[sijismo/estudios/el-guru-granth-sahib|Gurú Granth Sahib]]. **Prakāsh y sukhāsan.** Apertura ceremonial y disposición para el reposo del volumen. [424, 427, 433, 435, 436, 439, 440]
+**Sarovar.** Estanque de un recinto religioso, como el de [[sijismo/estudios/el-templo-dorado|Amritsar]]. **Parikramā.** Recorrido de circunvalación, en ese complejo alrededor del estanque. **Shahīdī.** Martirio y su conmemoración. **Ghallughara.** Devastación o matanza; en la [[sijismo/estudios/persecuciones-y-martirios-sijs|memoria sij]] identifica en particular los episodios de 1746 y 1762. [424, 437, 438, 441, 442, 443, 444]
+
 ## Fuentes
 
 - Relitree. [Guía para agentes y colaboradores](https://github.com/AlejandroPico/Relitree/blob/main/agentes.md).
@@ -1658,3 +1671,13 @@ En [[hinduismo/deidades-i/brahma-y-sarasvati|Brahma y Sarasvati]] se distingue e
 432. Pashaura Singh. [The Guru Granth Sahib: Canon, Meaning and Authority](https://academic.oup.com/book/10787).
 433. J. S. Grewal. [The Baisakhi of 1699](https://academic.oup.com/book/36926/chapter-abstract/322204187).
 434. J. S. Grewal. [The Last Commandment](https://academic.oup.com/book/36926/chapter-abstract/322209919).
+435. Pashaura Singh. [Raga Organization of the Adi Granth](https://academic.oup.com/book/10787/chapter-abstract/158923267).
+436. Pashaura Singh. [The Guru Granth Sahib: The Place of Scripture in the Sikh Tradition](https://academic.oup.com/book/10787/chapter/158927008).
+437. Shiromani Gurdwara Parbandhak Committee. [Sri Harmandir Sahib](https://new.sgpc.net/sri-harmandir-sahib/).
+438. UNESCO, Centro del Patrimonio Mundial. [Sri Harimandir Sahib, Amritsar, Punjab, lista indicativa](https://whc.unesco.org/en/tentativelists/1858/).
+439. Louis E. Fenech. [The Cherished Five in Sikh History](https://academic.oup.com/book/39691).
+440. W. H. McLeod. [Sikhs of the Khalsa: A History of the Khalsa Rahit](https://books.google.com/books/about/Sikhs_of_the_Khalsa.html?id=HIrXAAAAMAAJ).
+441. Louis E. Fenech. [Martyrdom and the Sikh Tradition](https://scholarworks.uni.edu/facpub/6276/).
+442. Louis E. Fenech. [The Tropics of Heroic Death: Martyrdom and the Sikh Tradition](https://academic.oup.com/book/34788/chapter-abstract/297613464).
+443. Hari Ram Gupta. [History of the Sikhs, vol. 2, The Evolution of Sikh Confederacies, 1707–69](https://library.gurmat.info/download/history-of-the-sikhs-evolution-of-sikh-confederacies-1707-69-volume-2-hari-ram-gupta.pdf).
+444. The Sikh Encyclopedia. [Chhota Ghallughara](https://www.thesikhencyclopedia.com/https/wwwthesikhencyclopediacom/sikh-struggle-against-mughal-empire-1708-1799/chhota-ghallughara/).

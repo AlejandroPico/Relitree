@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="256" viewBox="0 0 900 256" role="img" aria-labelledby="tit desc">
+<title id="tit">Dos ejecuciones bajo poder mogol</title><desc id="desc">Las ejecuciones de Arjan y de Tegh Bahadur tuvieron contextos y fuentes propios.</desc>
+<rect width="900" height="256" fill="#f8f6ef"/>
+<path d="M37 80H863" stroke="#793d45" stroke-width="2"/>
+<text x="39" y="58" fill="#22252c" font-family="Georgia, serif" font-size="29">Dos ejecuciones bajo poder mogol</text>
+<path d="M40 104v122" stroke="#793d45" stroke-width="3"/>
+<text x="52" y="121" fill="#793d45" font-family="Arial, sans-serif" font-size="13" font-weight="bold">1606</text>
+<text x="52" y="150" fill="#22252c" font-family="Georgia, serif" font-size="18">Arjan en Lahore</text>
+<text x="52" y="174" fill="#373a45" font-family="Arial, sans-serif" font-size="15">Jahangir y rebelión de Khusrau</text>
+<path d="M320 104v122" stroke="#793d45" stroke-width="3"/>
+<text x="332" y="121" fill="#793d45" font-family="Arial, sans-serif" font-size="13" font-weight="bold">1675</text>
+<text x="332" y="150" fill="#22252c" font-family="Georgia, serif" font-size="18">Tegh Bahadur en Delhi</text>
+<text x="332" y="174" fill="#373a45" font-family="Arial, sans-serif" font-size="15">Aurangzeb y memoria de</text>
+<text x="332" y="191" fill="#373a45" font-family="Arial, sans-serif" font-size="15">conciencia</text>
+</svg>

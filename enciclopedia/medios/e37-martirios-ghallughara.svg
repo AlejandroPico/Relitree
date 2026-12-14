@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="256" viewBox="0 0 900 256" role="img" aria-labelledby="tit desc">
+<title id="tit">1746 y 1762 en el Punyab</title><desc id="desc">Los dos ghallugharas tuvieron actores y recorridos distintos. Las estimaciones de víctimas varían.</desc>
+<rect width="900" height="256" fill="#f8f6ef"/>
+<path d="M37 80H863" stroke="#793d45" stroke-width="2"/>
+<text x="39" y="58" fill="#22252c" font-family="Georgia, serif" font-size="29">1746 y 1762 en el Punyab</text>
+<path d="M40 104v122" stroke="#793d45" stroke-width="3"/>
+<text x="52" y="121" fill="#793d45" font-family="Arial, sans-serif" font-size="13" font-weight="bold">1746</text>
+<text x="52" y="150" fill="#22252c" font-family="Georgia, serif" font-size="18">Chhota Ghallughara</text>
+<text x="52" y="174" fill="#373a45" font-family="Arial, sans-serif" font-size="15">Represión impulsada desde</text>
+<text x="52" y="191" fill="#373a45" font-family="Arial, sans-serif" font-size="15">Lahore</text>
+<path d="M320 104v122" stroke="#793d45" stroke-width="3"/>
+<text x="332" y="121" fill="#793d45" font-family="Arial, sans-serif" font-size="13" font-weight="bold">1762</text>
+<text x="332" y="150" fill="#22252c" font-family="Georgia, serif" font-size="18">Vadda Ghallughara</text>
+<text x="332" y="174" fill="#373a45" font-family="Arial, sans-serif" font-size="15">Campaña durrani y matanza en</text>
+<text x="332" y="191" fill="#373a45" font-family="Arial, sans-serif" font-size="15">marcha</text>
+</svg>

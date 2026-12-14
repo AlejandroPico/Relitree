@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 6992
+palabras: 7065
 fuentes:
   - "https://obnb.uk/p16707532-the-rigveda-the-earliest-religious-poetry-of-india"
   - "https://fid4sa-repository.ub.uni-heidelberg.de/110/1/VedicCanon_1997.pdf"
@@ -431,6 +431,12 @@ fuentes:
   - "https://gurugranthsahib.io/bani/introduction/74/HistoricalDimension"
   - "https://academic.oup.com/book/10787"
   - "https://academic.oup.com/book/36926/chapter-abstract/322209919"
+  - "https://academic.oup.com/book/25839/chapter-abstract/193497471"
+  - "https://academic.oup.com/book/25839/chapter-abstract/193498257"
+  - "https://academic.oup.com/book/4017/chapter-abstract/145667520"
+  - "https://academic.oup.com/book/10787/chapter-abstract/158919311"
+  - "https://academic.oup.com/book/10787/chapter-abstract/158923267"
+  - "https://academic.oup.com/book/10787/chapter/158927008"
 ---
 
 # Textos sagrados del mundo comparados
@@ -1060,6 +1066,8 @@ Las tradiciones de [[hinduismo/deidades-ii/diosas-de-aldea-del-sur|Draupadī Amm
 En el [[sijismo|sijismo]], la colección instalada en el Harmandir Sahib en 1604 se conoce como Adi Granth. Su organización por modos musicales permite leer juntos himnos de diferentes autorías. La forma recibida del Gurú Granth Sahib conserva obras de seis gurús, de otros autores devocionales y de bardos. La historia de la compilación, el reconocimiento de la escritura como gurú permanente y su instalación ceremonial en cada gurdwara son momentos diferentes de la transmisión. [409, 410, 412, 414]
 La biografía de [[sijismo/gurus/guru-nanak|Nanak]] examina el Japji, el diálogo Siddh Gosht y los himnos que evocan las conquistas de Babur. El estudio [[sijismo/gurus/los-gurus-del-segundo-al-quinto|de Angad a Arjan]] relaciona el uso de gurmukhi, los manuscritos de Goindval y la recopilación de 1604. El estudio [[sijismo/gurus/los-gurus-del-sexto-al-decimo|de Hargobind a Gobind Singh]] sitúa los poemas de Tegh Bahadur y la autoridad final de la escritura. Un ang localiza el himno, un rāg organiza la lectura musical y el encabezado mahalā señala al gurú autor. [409, 411, 412, 413, 414, 415]
 
+[[sijismo/estudios/el-guru-granth-sahib|El Gurú Granth Sahib]] distingue los pothis vinculados a Goindval, la compilación instalada en 1604, las recensiones manuscritas y la edición impresa de referencia. Los términos ang, rāg y mahalā ofrecen coordenadas diferentes: página común, sección melódica e indicación de autoría. El capítulo compara la escritura continua larīvār y la presentación con palabras separadas, y explica cómo una congregación usa el volumen para el canto, la lectura de orientación y la recitación íntegra. [409, 410, 412, 416, 417, 418, 419, 420, 421]
+
 ## Fuentes
 
 - UNESCO. [Tradition of Vedic chanting](https://ich.unesco.org/en/RL/vedic-chanting-00062).
@@ -1502,3 +1510,9 @@ La biografía de [[sijismo/gurus/guru-nanak|Nanak]] examina el Japji, el diálog
 413. Sikh Research Institute. [Bābar-vāṇī, estudio del contexto histórico y acceso a las composiciones](https://gurugranthsahib.io/bani/introduction/74/HistoricalDimension).
 414. Pashaura Singh. [The Guru Granth Sahib: Canon, Meaning and Authority](https://academic.oup.com/book/10787).
 415. J. S. Grewal. [The Last Commandment](https://academic.oup.com/book/36926/chapter-abstract/322209919).
+416. Gurinder Singh Mann. [The Beginning of the Scriptural Tradition](https://academic.oup.com/book/25839/chapter-abstract/193497471).
+417. Gurinder Singh Mann. [The Guru Granth Sahib, transmisión manuscrita e impresa](https://academic.oup.com/book/25839/chapter-abstract/193498257).
+418. Pashaura Singh. [The Adi Granth: Fixing the Divine Word](https://academic.oup.com/book/4017/chapter-abstract/145667520).
+419. Pashaura Singh. [A Survey of Early Manuscripts](https://academic.oup.com/book/10787/chapter-abstract/158919311).
+420. Pashaura Singh. [Raga Organization of the Adi Granth](https://academic.oup.com/book/10787/chapter-abstract/158923267).
+421. Pashaura Singh. [The Guru Granth Sahib: The Place of Scripture in the Sikh Tradition](https://academic.oup.com/book/10787/chapter/158927008).

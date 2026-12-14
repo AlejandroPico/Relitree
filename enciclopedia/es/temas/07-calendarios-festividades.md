@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 6346
+palabras: 6413
 fuentes:
   - "https://books.google.com/books?vid=ISBN0521438780"
   - "https://academic.oup.com/book/36659"
@@ -372,6 +372,10 @@ fuentes:
   - "https://academic.oup.com/book/4017"
   - "https://academic.oup.com/book/4017/chapter-abstract/145673953"
   - "https://academic.oup.com/book/36926/chapter-abstract/322204187"
+  - "https://new.sgpc.net/sri-harmandir-sahib/"
+  - "https://academic.oup.com/edited-volume/34369/chapter-abstract/291508358"
+  - "https://scholarworks.uni.edu/facpub/6276/"
+  - "https://academic.oup.com/book/34788/chapter-abstract/297613464"
 ---
 
 # Calendarios y festividades del mundo
@@ -971,6 +975,8 @@ En Kerala, el Mudiyettu representa la lucha de Bhadrakālī, una de las tradicio
 Vaisakhi conmemora en el [[sijismo|sijismo]] el establecimiento de la Khalsa en Anandpur en 1699 y coincide con el mes solar de Vaisakh. En varios calendarios de uso sij, el gurpurab del nacimiento de [[sijismo/gurus/guru-nanak|Gurú Nanak]] se observa en la luna llena de Kattak. El día conmemorado y la fecha histórica del nacimiento se documentan por separado. [353, 354, 356, 357, 360]
 Bandi Chhor Divas recuerda la salida de [[sijismo/gurus/los-gurus-del-sexto-al-decimo|Hargobind]] del fuerte de Gwalior y suele coincidir con Diwali. Entre los aniversarios del martirio figura el de [[sijismo/gurus/los-gurus-del-segundo-al-quinto|Gurú Arjan]]. Para dar una fecha gregoriana de estos actos se debe identificar el calendario que anuncia la congregación en ese año, tanto en el Punyab como en la diáspora. [354, 355, 356, 358, 359]
 
+La [[sijismo/estudios/la-khalsa-y-los-cinco-simbolos|fundación de la Khalsa]] en Vaisakhi de 1699 se conmemora con oraciones, procesiones y actos de servicio. El Amrit Sanchar se puede celebrar en otras fechas, según las condiciones de la congregación. En [[sijismo/estudios/persecuciones-y-martirios-sijs|la memoria del martirio de Arjan]], el reparto de chhabil, bebida fresca, expresa hospitalidad y recuerdo. El artículo sobre [[sijismo/estudios/el-templo-dorado|el Darbar Sahib]] sitúa lectura, iluminación y peregrinación en las celebraciones observadas en Amritsar. [353, 354, 356, 358, 360, 361, 362, 363, 364]
+
 ## Fuentes
 
 - U.S. Naval Observatory. [Introduction to Calendars](https://aa.usno.navy.mil/faq/calendars).
@@ -1356,3 +1362,7 @@ Bandi Chhor Divas recuerda la salida de [[sijismo/gurus/los-gurus-del-sexto-al-d
 358. Pashaura Singh. [Life and Work of Guru Arjan](https://academic.oup.com/book/4017).
 359. Pashaura Singh. [The Martyrdom of Guru Arjan](https://academic.oup.com/book/4017/chapter-abstract/145673953).
 360. J. S. Grewal. [The Baisakhi of 1699](https://academic.oup.com/book/36926/chapter-abstract/322204187).
+361. Shiromani Gurdwara Parbandhak Committee. [Sri Harmandir Sahib](https://new.sgpc.net/sri-harmandir-sahib/).
+362. Charles M. Townsend. [The Darbar Sahib](https://academic.oup.com/edited-volume/34369/chapter-abstract/291508358).
+363. Louis E. Fenech. [Martyrdom and the Sikh Tradition](https://scholarworks.uni.edu/facpub/6276/).
+364. Louis E. Fenech. [The Tropics of Heroic Death: Martyrdom and the Sikh Tradition](https://academic.oup.com/book/34788/chapter-abstract/297613464).

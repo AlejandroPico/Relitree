@@ -715,14 +715,16 @@ Las primeras entregas cubren los movimientos judíos modernos. Los Saduceos se s
 
 **Entrega 37.1.** Relitree 1.8.65. Cuatro de doce artículos completos. Actualizados los seis temas comparativos de E01.
 
-- [x] [Sijismo (artículo principal)](es/religiones/sijismo.md). 10.072 palabras de cuerpo y 10 figuras documentadas.
+**Entrega 37.2.** Relitree 1.8.66. Ocho de doce artículos completos. Actualizados los seis temas comparativos de E01.
+
+- [x] [Sijismo (artículo principal)](es/religiones/sijismo.md). 10.137 palabras de cuerpo y 10 figuras documentadas.
 - [x] [Gurú Nanak](es/religiones/sijismo/gurus/guru-nanak.md). 5.038 palabras de cuerpo y 4 figuras documentadas.
-- [x] [Los gurús del segundo al quinto](es/religiones/sijismo/gurus/los-gurus-del-segundo-al-quinto.md). 5.029 palabras de cuerpo y 4 figuras documentadas.
-- [x] [Los gurús del sexto al décimo](es/religiones/sijismo/gurus/los-gurus-del-sexto-al-decimo.md). 5.003 palabras de cuerpo y 4 figuras documentadas.
-- El Gurú Granth Sahib
-- El Templo Dorado
-- La Khalsa y los cinco símbolos
-- Persecuciones y martirios sijs
+- [x] [Los gurús del segundo al quinto](es/religiones/sijismo/gurus/los-gurus-del-segundo-al-quinto.md). 5.084 palabras de cuerpo y 4 figuras documentadas.
+- [x] [Los gurús del sexto al décimo](es/religiones/sijismo/gurus/los-gurus-del-sexto-al-decimo.md). 5.057 palabras de cuerpo y 4 figuras documentadas.
+- [x] [El Gurú Granth Sahib](es/religiones/sijismo/estudios/el-guru-granth-sahib.md). 5.031 palabras de cuerpo y 4 figuras documentadas.
+- [x] [El Templo Dorado](es/religiones/sijismo/estudios/el-templo-dorado.md). 5.064 palabras de cuerpo y 4 figuras documentadas.
+- [x] [La Khalsa y los cinco símbolos](es/religiones/sijismo/estudios/la-khalsa-y-los-cinco-simbolos.md). 5.062 palabras de cuerpo y 4 figuras documentadas.
+- [x] [Persecuciones y martirios sijs](es/religiones/sijismo/estudios/persecuciones-y-martirios-sijs.md). 5.071 palabras de cuerpo y 4 figuras documentadas.
 - El Imperio sij
 - La partición de 1947 y 1984
 - Prácticas y festividades sijs

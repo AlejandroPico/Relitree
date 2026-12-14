@@ -1,7 +1,7 @@
 ---
 estado: completo
 fase: E37
-palabras: 5003
+palabras: 5057
 orden: 3
 ficha_resumen: {"Periodo": "1606–1708", "Sucesión": "Hargobind, Har Rai, Har Krishan, Tegh Bahadur y Gobind Singh", "Khalsa": "Instituida en Anandpur en 1699", "Sucesión final": "Autoridad de la escritura y responsabilidad colectiva del Panth"}
 fuentes:
@@ -36,6 +36,11 @@ fuentes:
   - "https://academic.oup.com/book/36926/chapter-abstract/322206530"
   - "https://academic.oup.com/book/12104"
   - "https://academic.oup.com/book/36926/chapter-abstract/322209919"
+  - "https://academic.oup.com/book/25839/chapter-abstract/193498257"
+  - "https://academic.oup.com/book/10787/chapter/158927008"
+  - "https://academic.oup.com/book/34589/chapter-abstract/294152193"
+  - "https://academic.oup.com/book/39691"
+  - "https://scholarworks.uni.edu/facpub/6276/"
 ---
 
 # Los gurús del sexto al décimo
@@ -187,6 +192,8 @@ Las fuentes sijs reconocen al Gurú Granth Sahib como gurú permanente y asignan
 
 ## Del maestro humano al Granth y el Panth
 
+[[sijismo/estudios/la-khalsa-y-los-cinco-simbolos|La Khalsa y los cinco símbolos]] desarrolla el rito de iniciación, las obligaciones de la Khalsa y la memoria de Anandpur. [[sijismo/estudios/el-guru-granth-sahib|El Gurú Granth Sahib]] distingue la transmisión de las composiciones de Tegh Bahadur del reconocimiento de la escritura como gurú permanente. [[sijismo/estudios/persecuciones-y-martirios-sijs|Persecuciones y martirios sijs]] sigue los testimonios de Delhi, Chamkaur y Sirhind. [22, 25, 28, 29, 31, 32, 33, 34, 35, 36]
+
 ### La continuidad vista desde Amritsar y Anandpur
 
 La secuencia que empieza con Hargobind nace del trabajo de los gurús anteriores en Amritsar y de una crisis política que transformó la relación con el poder. Durante el siglo XVII hubo cambios de sede, vínculos familiares en disputa, circulación de composiciones, detenciones y negociaciones con cortes. Al final se formó una comunidad de iniciados con instituciones propias. La autoridad de la escritura se aprecia en cada fase: preservación de la colección de 1604, defensa de su integridad en la memoria del caso de Ram Rai, incorporación de composiciones de Tegh Bahadur y reconocimiento del canon como gurú. [1, 2, 4, 10, 22, 31]
@@ -259,3 +266,8 @@ La arquitectura que conmemora 1708 puede estudiarse junto al repertorio que se s
 29. J. S. Grewal. [Negotiations with Aurangzeb, 1705–1707](https://academic.oup.com/book/36926/chapter-abstract/322206530).
 30. Louis E. Fenech. [The Sikh Zafar-nāmah of Guru Gobind Singh](https://academic.oup.com/book/12104).
 31. J. S. Grewal. [The Last Commandment](https://academic.oup.com/book/36926/chapter-abstract/322209919).
+32. Gurinder Singh Mann. [The Guru Granth Sahib, transmisión manuscrita e impresa](https://academic.oup.com/book/25839/chapter-abstract/193498257).
+33. Pashaura Singh. [The Guru Granth Sahib: The Place of Scripture in the Sikh Tradition](https://academic.oup.com/book/10787/chapter/158927008).
+34. Purnima Dhavan. [Early Narratives of the Last Guru and the Creation of the Khalsa](https://academic.oup.com/book/34589/chapter-abstract/294152193).
+35. Louis E. Fenech. [The Cherished Five in Sikh History](https://academic.oup.com/book/39691).
+36. Louis E. Fenech. [Martyrdom and the Sikh Tradition](https://scholarworks.uni.edu/facpub/6276/).

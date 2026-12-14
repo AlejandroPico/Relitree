@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 6466
+palabras: 6560
 fuentes:
   - "https://academic.oup.com/book/50014/chapter-abstract/422709244"
   - "https://gretil.sub.uni-goettingen.de/gretil.htm"
@@ -400,6 +400,12 @@ fuentes:
   - "https://www.cambridge.org/core/books/abs/sikhs-of-the-punjab/transformation-of-the-sikh-panth-16061708/0F6C71B4060350DA873A39029AC23668"
   - "https://www.sikhcoalition.org/about-sikhs/identity/"
   - "https://www.rct.uk/collection/925202/guru-nanak-the-first-sikh-guru"
+  - "https://academic.oup.com/book/10787/chapter/158927008"
+  - "https://new.sgpc.net/sri-harmandir-sahib/"
+  - "https://whc.unesco.org/en/tentativelists/1858/"
+  - "https://academic.oup.com/edited-volume/34369/chapter-abstract/291508358"
+  - "https://academic.oup.com/book/39691"
+  - "https://books.google.com/books/about/Sikhs_of_the_Khalsa.html?id=HIrXAAAAMAAJ"
 ---
 
 # Simbología religiosa comparada
@@ -991,6 +997,8 @@ Las [[hinduismo/deidades-ii/diosas-de-aldea-del-sur|diosas de aldea]] reciben of
 En el [[sijismo|sijismo]], ੴ, Ik Oankar, remite al comienzo del Gurú Granth Sahib. El khanda es un emblema de espada central, aro y dos hojas curvas. El Nishan Sahib es la bandera del gurdwara. Los artículos de la Khalsa son el cabello sin cortar, peine, brazalete, prenda y kirpán. El turbante protege y cubre el cabello y ofrece otra forma visible de identificación. [379, 380, 383, 385]
 Los relatos de [[sijismo/gurus/los-gurus-del-sexto-al-decimo|Hargobind]] recuerdan dos espadas como expresión de autoridad temporal y espiritual. Los retratos de [[sijismo/gurus/guru-nanak|Nanak]] y Mardana transmitidos por manuscritos y colecciones utilizan otros recursos visuales. Una pintura conservada en la Royal Collection Trust, datada entre 1800 y 1840, distingue a ambos por rótulos en gurmukhi y por la presencia del rabāb. Su época documenta la recepción artística. [381, 382, 384, 386]
 
+[[sijismo/estudios/la-khalsa-y-los-cinco-simbolos|La Khalsa y los cinco símbolos]] documenta por separado el uso de cada artículo personal y el significado de la bandera y el khanda. En [[sijismo/estudios/el-templo-dorado|el complejo del Templo Dorado]], el dosel y el chaur se asocian al trato a la escritura como gurú, mientras los Nishan Sahib cumplen funciones de identificación y presencia pública. Los cuatro accesos del santuario tienen, en la interpretación institucional sij, un sentido de apertura a visitantes de todas las procedencias. La planta del edificio y el acceso por la calzada son datos arquitectónicos que pueden contrastarse por separado. [379, 385, 387, 388, 389, 390, 391, 392]
+
 ## Fuentes
 
 - The Metropolitan Museum of Art. [The Art of South and Southeast Asia: A Resource for Educators](https://resources.metmuseum.org/resources/metpublications/pdf/The_Art_of_South_and_Southeast_Asia_A_Resource_for_Educators.pdf). Apartados de iconografía budista.
@@ -1403,3 +1411,9 @@ Los relatos de [[sijismo/gurus/los-gurus-del-sexto-al-decimo|Hargobind]] recuerd
 384. J. S. Grewal. [Transformation of the Sikh Panth, 1606–1708](https://www.cambridge.org/core/books/abs/sikhs-of-the-punjab/transformation-of-the-sikh-panth-16061708/0F6C71B4060350DA873A39029AC23668).
 385. Sikh Coalition. [Identity, artículos de fe y turbante](https://www.sikhcoalition.org/about-sikhs/identity/).
 386. Royal Collection Trust. [Guru Nanak, pintura de 1800–1840 con Bhai Mardana](https://www.rct.uk/collection/925202/guru-nanak-the-first-sikh-guru).
+387. Pashaura Singh. [The Guru Granth Sahib: The Place of Scripture in the Sikh Tradition](https://academic.oup.com/book/10787/chapter/158927008).
+388. Shiromani Gurdwara Parbandhak Committee. [Sri Harmandir Sahib](https://new.sgpc.net/sri-harmandir-sahib/).
+389. UNESCO, Centro del Patrimonio Mundial. [Sri Harimandir Sahib, Amritsar, Punjab, lista indicativa](https://whc.unesco.org/en/tentativelists/1858/).
+390. Charles M. Townsend. [The Darbar Sahib](https://academic.oup.com/edited-volume/34369/chapter-abstract/291508358).
+391. Louis E. Fenech. [The Cherished Five in Sikh History](https://academic.oup.com/book/39691).
+392. W. H. McLeod. [Sikhs of the Khalsa: A History of the Khalsa Rahit](https://books.google.com/books/about/Sikhs_of_the_Khalsa.html?id=HIrXAAAAMAAJ).

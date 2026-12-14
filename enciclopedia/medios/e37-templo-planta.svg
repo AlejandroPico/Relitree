@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="425" viewBox="0 0 900 425" role="img" aria-labelledby="tit desc">
+<title id="tit">Cómo se recorre el complejo</title><desc id="desc">Esquema de conexiones sin escala ni orientación cartográfica. El santuario está sobre el agua y se alcanza desde la Darshani Deori.</desc>
+<rect width="900" height="425" fill="#f8f6ef"/>
+<text x="39" y="58" fill="#22252c" font-family="Georgia, serif" font-size="29">Cómo se recorre el complejo</text>
+<path d="M37 78H863" stroke="#805529" stroke-width="2"/>
+<rect x="358" y="109" width="480" height="224" rx="9" fill="#e7dccc" stroke="#805529" stroke-width="2"/>
+<rect x="385" y="136" width="426" height="170" fill="#b9dbe1" stroke="#527c84" stroke-width="2"/>
+<path d="M272 220H568" stroke="#b48b55" stroke-width="14"/>
+<path d="M272 220H568" stroke="#805529" stroke-width="2" stroke-dasharray="4 5"/>
+<rect x="565" y="192" width="110" height="57" fill="#e9b86d" stroke="#805529" stroke-width="2"/>
+<rect x="251" y="191" width="94" height="57" fill="#f4e3bf" stroke="#805529" stroke-width="2"/>
+<rect x="47" y="191" width="151" height="57" fill="#f4e3bf" stroke="#805529" stroke-width="2"/>
+<path d="M198 220H251" stroke="#805529" stroke-width="2" stroke-dasharray="4 5"/>
+<rect x="565" y="353" width="165" height="42" fill="#f4e3bf" stroke="#805529" stroke-width="2"/>
+<path d="M644 332v21" stroke="#805529" stroke-width="2" stroke-dasharray="4 5"/>
+<g fill="#282731" font-family="Arial, sans-serif" font-size="16" text-anchor="middle">
+<text x="124" y="225">Akal Takht</text><text x="299" y="215">Darshani<tspan x="299" dy="18">Deori</tspan></text>
+<text x="459" y="205">Calzada</text><text x="620" y="215">Harmandir<tspan x="620" dy="18">Sahib</tspan></text>
+<text x="602" y="164">Amrit Sarovar</text><text x="602" y="326">Parikramā</text>
+<text x="648" y="380">Guru ka Langar</text></g></svg>

@@ -1,7 +1,7 @@
 ---
 estado: completo
 fase: E37
-palabras: 10072
+palabras: 10137
 ficha_resumen: {"Origen": "Punyab, finales del siglo XV", "Primer gurú": "Nanak, 1469–1539", "Gurú permanente": "Gurú Granth Sahib, reconocido desde 1708", "Vida comunitaria": "Gurdwara, canto devocional, langar y sevā"}
 fuentes:
   - "https://doi.org/10.1017/CHOL9780521268844"
@@ -47,6 +47,21 @@ fuentes:
   - "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=9810035301"
   - "https://afersreligiosos.gencat.cat/web/.content/02_que-oferim/recursos-gestio-diversitat-religiosa/mitjans-de-comunicacio/recomendaciones-religion.pdf"
   - "https://academic.oup.com/book/36926"
+  - "https://academic.oup.com/book/10787"
+  - "https://academic.oup.com/book/4017/chapter-abstract/145673953"
+  - "https://academic.oup.com/book/36926/chapter-abstract/322204187"
+  - "https://academic.oup.com/book/25839/chapter-abstract/193498257"
+  - "https://academic.oup.com/book/4017/chapter-abstract/145667520"
+  - "https://academic.oup.com/book/10787/chapter/158927008"
+  - "https://new.sgpc.net/sri-harmandir-sahib/"
+  - "https://whc.unesco.org/en/tentativelists/1858/"
+  - "https://academic.oup.com/edited-volume/34369/chapter-abstract/291508358"
+  - "https://academic.oup.com/book/39691"
+  - "https://scholarworks.uni.edu/facpub/6276/"
+  - "https://scholarworks.uni.edu/facpub/6275/"
+  - "https://library.gurmat.info/download/history-of-the-sikhs-evolution-of-sikh-confederacies-1707-69-volume-2-hari-ram-gupta.pdf"
+  - "https://www.cambridge.org/core/books/abs/sikhs-of-the-punjab/in-the-struggle-for-freedom-19201947/33DAB65C6FABA13297732C2674ABA2FE"
+  - "https://www.hrw.org/news/2014/10/29/india-no-justice-1984-anti-sikh-bloodshed"
 ---
 
 # Sijismo
@@ -382,6 +397,7 @@ El trabajo de J. S. Grewal sitúa las obras de los gurús y las instituciones en
 
 [[sijismo/gurus/guru-nanak|Gurú Nanak]] reúne testimonios sobre su vida, obras y comunidad de Kartarpur. [[sijismo/gurus/los-gurus-del-segundo-al-quinto|Los gurús del segundo al quinto]] continúa por Khadur, Goindval y Amritsar hasta el Adi Granth y el martirio de Arjan. [[sijismo/gurus/los-gurus-del-sexto-al-decimo|Los gurús del sexto al décimo]] sigue la transformación de la autoridad sij hasta la Khalsa y el legado de 1708. Los temas [[textos-sagrados|Textos sagrados del mundo comparados]], [[simbologia-religiosa|Simbología religiosa comparada]] y [[calendarios-festividades|Calendarios y festividades del mundo]] sitúan la escritura, los emblemas y las reglas festivas en sus marcos comparativos. [[mapa-religioso-actual|Mapa religioso actual]], [[historia-estudio-religiones|Historia del estudio de las religiones]] y el [[glosario-general|Glosario general]] reúnen cifras con sus territorios, criterios de estudio y vocabulario. [1, 3, 4, 6, 9, 16]
 
+[[sijismo/estudios/el-guru-granth-sahib|El Gurú Granth Sahib]] sigue la historia del texto y su lectura. [[sijismo/estudios/el-templo-dorado|El Templo Dorado]] recorre el santuario, el estanque, el Akal Takht y la ciudad de Amritsar. [[sijismo/estudios/la-khalsa-y-los-cinco-simbolos|La Khalsa y los cinco símbolos]] documenta la iniciación y sus artículos de fe. [[sijismo/estudios/persecuciones-y-martirios-sijs|Persecuciones y martirios sijs]] enlaza el estudio de los martirios de los gurús con las matanzas del siglo XVIII y los episodios contemporáneos. [4, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58]
 
 ## Un caso de continuidad entre territorios
 
@@ -450,3 +466,18 @@ Para profundizar en el origen de la red, una ruta de lectura sigue primero los p
 41. Statistics Canada. [Religion by gender and age, Census of Population 2021, tabla 98-10-0353-01](https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=9810035301).
 42. Generalitat de Catalunya. [Recomendaciones sobre el tratamiento informativo del hecho religioso, apartado sobre el sijismo](https://afersreligiosos.gencat.cat/web/.content/02_que-oferim/recursos-gestio-diversitat-religiosa/mitjans-de-comunicacio/recomendaciones-religion.pdf).
 43. J. S. Grewal. [Guru Gobind Singh, 1666–1708: Master of the White Hawk](https://academic.oup.com/book/36926).
+44. Pashaura Singh. [The Guru Granth Sahib: Canon, Meaning and Authority](https://academic.oup.com/book/10787).
+45. Pashaura Singh. [The Martyrdom of Guru Arjan](https://academic.oup.com/book/4017/chapter-abstract/145673953).
+46. J. S. Grewal. [The Baisakhi of 1699](https://academic.oup.com/book/36926/chapter-abstract/322204187).
+47. Gurinder Singh Mann. [The Guru Granth Sahib, transmisión manuscrita e impresa](https://academic.oup.com/book/25839/chapter-abstract/193498257).
+48. Pashaura Singh. [The Adi Granth: Fixing the Divine Word](https://academic.oup.com/book/4017/chapter-abstract/145667520).
+49. Pashaura Singh. [The Guru Granth Sahib: The Place of Scripture in the Sikh Tradition](https://academic.oup.com/book/10787/chapter/158927008).
+50. Shiromani Gurdwara Parbandhak Committee. [Sri Harmandir Sahib](https://new.sgpc.net/sri-harmandir-sahib/).
+51. UNESCO, Centro del Patrimonio Mundial. [Sri Harimandir Sahib, Amritsar, Punjab, lista indicativa](https://whc.unesco.org/en/tentativelists/1858/).
+52. Charles M. Townsend. [The Darbar Sahib](https://academic.oup.com/edited-volume/34369/chapter-abstract/291508358).
+53. Louis E. Fenech. [The Cherished Five in Sikh History](https://academic.oup.com/book/39691).
+54. Louis E. Fenech. [Martyrdom and the Sikh Tradition](https://scholarworks.uni.edu/facpub/6276/).
+55. Louis E. Fenech. [Martyrdom and the Execution of Guru Arjan in Early Sikh Sources](https://scholarworks.uni.edu/facpub/6275/).
+56. Hari Ram Gupta. [History of the Sikhs, vol. 2, The Evolution of Sikh Confederacies, 1707–69](https://library.gurmat.info/download/history-of-the-sikhs-evolution-of-sikh-confederacies-1707-69-volume-2-hari-ram-gupta.pdf).
+57. J. S. Grewal. [In the struggle for freedom, 1920–1947](https://www.cambridge.org/core/books/abs/sikhs-of-the-punjab/in-the-struggle-for-freedom-19201947/33DAB65C6FABA13297732C2674ABA2FE).
+58. Human Rights Watch. [India: No Justice for 1984 Anti-Sikh Bloodshed](https://www.hrw.org/news/2014/10/29/india-no-justice-1984-anti-sikh-bloodshed).

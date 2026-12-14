@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 6534
+palabras: 6626
 fuentes:
   - "https://www.pewresearch.org/religion/2025/06/09/hindu-population-change/"
   - "https://pluralism.org/hinduism"
@@ -430,6 +430,12 @@ fuentes:
   - "https://censusindia.gov.in/nada/index.php/catalog/11389/"
   - "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=9810035301"
   - "https://afersreligiosos.gencat.cat/web/.content/02_que-oferim/recursos-gestio-diversitat-religiosa/mitjans-de-comunicacio/recomendaciones-religion.pdf"
+  - "https://publication.sgpc.net/assets/publication_pdf/other_publication_pdf/Sikh_Rehat_Maryada_English.pdf"
+  - "https://pluralism.org/sikhism"
+  - "https://amritsar.nic.in/places-of-interest/"
+  - "https://new.sgpc.net/sri-harmandir-sahib/"
+  - "https://archives.fbi.gov/archives/milwaukee/press-releases/2013/healing-communities-and-remembering-the-victims-of-oak-creek"
+  - "https://evers.wi.gov/Documents/080524_Proclamation_12th%20Anniversary%20of%20the%20Oak%20Creek%20Sikh%20Temple%20Shooting.pdf"
 ---
 
 # Mapa religioso actual: demografía y tendencias
@@ -1019,6 +1025,8 @@ Samayapuram y Saundatti son centros de peregrinación de las [[hinduismo/deidade
 El censo indio de 2011 registró unos 20,8 millones de personas en la categoría religiosa [[sijismo|sij]], de las cuales unos dieciséis millones vivían en el estado del Punyab, cerca del 58 % de la población del estado. Inglaterra y Gales registraron 524.140 residentes habituales de religión sij en 2021 y 525.865 personas si se incluyen quienes se identificaron como sijs solo por grupo étnico. Canadá estimó 771.790 personas de religión sij sobre 36.328.480 personas en hogares privados, también en 2021. Cada fuente define su cobertura y pregunta. [408, 409, 410, 411]
 Los lugares de [[sijismo/gurus/guru-nanak|Nanak]] quedaron repartidos entre India y Pakistán en 1947. El acceso a Kartarpur desde territorio indio se modificó con el acuerdo de corredor de 2019. En Cataluña, la Generalitat sitúa la primera implantación en Barcelona en el contexto de la migración de fines del siglo XX. El recuento de lugares de culto mide una infraestructura comunitaria. [405, 406, 407, 412]
 
+El [[sijismo/estudios/el-templo-dorado|Templo Dorado]] es un centro de culto situado en la ciudad de Amritsar, distinto del conjunto demográfico que se mide en el distrito o en el estado del Punyab. La [[sijismo/estudios/la-khalsa-y-los-cinco-simbolos|iniciación khalsa]] es un compromiso religioso y no se deduce de los censos de afiliación publicados para India, Inglaterra y Gales o Canadá. El caso de Oak Creek descrito en [[sijismo/estudios/persecuciones-y-martirios-sijs|Persecuciones y martirios sijs]] documenta un gurdwara y su función en Wisconsin. Es un caso local y su valor es histórico y comunitario, con una unidad de análisis distinta del censo. [408, 409, 411, 413, 414, 415, 416, 417, 418]
+
 ## Fuentes
 
 - Conrad Hackett y colaboradores. [How the Global Religious Landscape Changed From 2010 to 2020](https://www.pewresearch.org/religion/2025/06/09/how-the-global-religious-landscape-changed-from-2010-to-2020/). Pew Research Center, 2025.
@@ -1460,3 +1468,9 @@ Los lugares de [[sijismo/gurus/guru-nanak|Nanak]] quedaron repartidos entre Indi
 410. Office of the Registrar General and Census Commissioner, India. [C-01, población por comunidad religiosa, Punyab, censo de 2011](https://censusindia.gov.in/nada/index.php/catalog/11389/).
 411. Statistics Canada. [Religion by gender and age, Census of Population 2021, tabla 98-10-0353-01](https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=9810035301).
 412. Generalitat de Catalunya. [Recomendaciones sobre el tratamiento informativo del hecho religioso, apartado sobre el sijismo](https://afersreligiosos.gencat.cat/web/.content/02_que-oferim/recursos-gestio-diversitat-religiosa/mitjans-de-comunicacio/recomendaciones-religion.pdf).
+413. Shiromani Gurdwara Parbandhak Committee. [Sikh Rehat Maryada, código de conducta](https://publication.sgpc.net/assets/publication_pdf/other_publication_pdf/Sikh_Rehat_Maryada_English.pdf).
+414. Harvard University, The Pluralism Project. [Sikhism, introducción y comunidades](https://pluralism.org/sikhism).
+415. Distrito de Amritsar, Gobierno del Punyab. [Places of Interest, historia del Harmandir Sahib](https://amritsar.nic.in/places-of-interest/).
+416. Shiromani Gurdwara Parbandhak Committee. [Sri Harmandir Sahib](https://new.sgpc.net/sri-harmandir-sahib/).
+417. Federal Bureau of Investigation. [Healing Communities and Remembering the Victims of Oak Creek, 2013](https://archives.fbi.gov/archives/milwaukee/press-releases/2013/healing-communities-and-remembering-the-victims-of-oak-creek).
+418. Gobierno de Wisconsin. [Proclamación del duodécimo aniversario de Oak Creek, 2024](https://evers.wi.gov/Documents/080524_Proclamation_12th%20Anniversary%20of%20the%20Oak%20Creek%20Sikh%20Temple%20Shooting.pdf).

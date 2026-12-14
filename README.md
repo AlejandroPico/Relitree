@@ -1,5 +1,9 @@
 # Relitree
 
+**Versión 1.8.66**
+
+La entrega 37.2 publica El Gurú Granth Sahib, El Templo Dorado, La Khalsa y los cinco símbolos, y Persecuciones y martirios sijs. Incluye dieciséis figuras, amplía los seis temas comparativos de E01 y reúne ocho de los doce artículos de Sijismo.
+
 **Versión 1.8.65**
 
 La entrega 37.1 abre Sijismo con el artículo general, Gurú Nanak, Los gurús del segundo al quinto y Los gurús del sexto al décimo. La entrega incluye 22 figuras y amplía los seis temas comparativos de E01. Los estudios se abren desde Sijismo → Los diez gurús.
