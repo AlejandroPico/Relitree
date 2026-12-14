@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 6749
+palabras: 6769
 fuentes:
   - "https://fid4sa-repository.ub.uni-heidelberg.de/110/1/VedicCanon_1997.pdf"
   - "https://ich.unesco.org/en/RL/vedic-chanting-00062"
@@ -526,6 +526,12 @@ fuentes:
   - "https://www.dukeupress.edu/the-other-side-of-silence"
   - "https://www.delhihighcourt.nic.in/web/sites/default/files/reports/nanavati-i_eng_0.pdf"
   - "https://api.sci.gov.in/officereport/2018/48088/48088_2018_2019-01-14_10.html"
+  - "https://academic.oup.com/reference/62357/reference-article-abstract/554512830"
+  - "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/6_sastra/3_phil/samkhya/iskar_u.htm"
+  - "https://www.ndl.iitkgp.ac.in/ch_document/rbsi/rbsi/artefacts_196174216674_10151812464461675"
+  - "https://dharmalekha.info/texts/INSSiddham00156"
+  - "https://www.gretil.uni-goettingen.de/gretil/corpustei/transformations/html/sa_yuktidIpikA.htm"
+  - "https://dazangthings.nz/cbc/text/2274/"
 ---
 
 # Historia del estudio de las religiones
@@ -1097,6 +1103,8 @@ En [[hanif|Hanifismo]] se comparan la concordancia coránica, la filología sem�
 El estudio de [[hinduismo/fundamentos/los-vedas|los Vedas]] coteja transmisión oral, clasificación por ramas y manuscritos. Michael Witzel estudia la formación del canon y sus escuelas, mientras la UNESCO documenta técnicas de recitación y una colección escrita específica. Patrick Olivelle combina texto y traducción anotada para situar las [[hinduismo/fundamentos/las-upanishads|Upanishads]] y sus problemas de datación. [402, 403, 404] [405]
 
 La edición crítica del [[hinduismo/fundamentos/mahabharata-y-bhagavad-gita|Mahabharata]] publicada por el Bhandarkar Oriental Research Institute ofrece un texto establecido y un aparato con variantes. Su cotejo documenta la transmisión manuscrita y permite reconocer el alcance de una diferencia entre recensiones, traducciones o reelaboraciones de la epopeya. [406, 407, 408, 409]
+
+[[brahmanismo|Brahmanismo]] compara manuales, diálogos, monedas e inscripciones. [[samkhya|Samkhya]] contrasta la Sāṃkhyakārikā, la Yuktidīpikā y la traducción china atribuida a Paramārtha. [405, 505, 506, 507, 508, 509, 510]
 
 ## Testimonios, categorías y comparaciones en el hinduismo
 
@@ -1677,3 +1685,9 @@ El estudio del [[sijismo/estudios/el-guru-granth-sahib|Gurú Granth Sahib]] ampl
 502. Urvashi Butalia. [The Other Side of Silence: Voices from the Partition of India](https://www.dukeupress.edu/the-other-side-of-silence).
 503. Comisión Nanavati. [Informe sobre la violencia de 1984, volumen I](https://www.delhihighcourt.nic.in/web/sites/default/files/reports/nanavati-i_eng_0.pdf).
 504. Tribunal Superior de Delhi. [Sentencia de 17 de diciembre de 2018 sobre los ataques de 1984 en Raj Nagar](https://api.sci.gov.in/officereport/2018/48088/48088_2018_2019-01-14_10.html).
+505. Oxford Bibliographies in Hinduism. [Brāhmaṇas and Śrautasūtras](https://academic.oup.com/reference/62357/reference-article-abstract/554512830).
+506. Īśvarakṛṣṇa, edición electrónica GRETIL. [Sāṃkhyakārikā](https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/6_sastra/3_phil/samkhya/iskar_u.htm).
+507. National Digital Library of India y British Museum. [Gold Coin: Samudragupta](https://www.ndl.iitkgp.ac.in/ch_document/rbsi/rbsi/artefacts_196174216674_10151812464461675).
+508. DHARMA Project. [Pune Charter of Prabhāvatīguptā](https://dharmalekha.info/texts/INSSiddham00156).
+509. SUB Göttingen, GRETIL. [Yuktidīpikā, texto sánscrito del comentario a la Sāṃkhyakārikā](https://www.gretil.uni-goettingen.de/gretil/corpustei/transformations/html/sa_yuktidIpikA.htm).
+510. Chinese Buddhist Canonical Attributions Database. [T2137, 金七十論, atribuciones de la traducción china](https://dazangthings.nz/cbc/text/2274/).

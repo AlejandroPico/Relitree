@@ -1,7 +1,7 @@
 ---
 estado: completo
 fase: E34
-palabras: 5092
+palabras: 5128
 orden: 8
 ficha_resumen: {"Repertorio": "Nyāya, Vaiśeṣika, Sāṃkhya, Yoga, Mīmāṃsā y Vedānta", "Problemas": "Conocimiento, categorías, acción y liberación", "Textos": "Aforismos, tratados, comentarios y obras de debate"}
 fuentes:
@@ -18,6 +18,12 @@ fuentes:
   - "https://www.cambridge.org/core/books/the-bhagavadgita/00C8D5013B722B2C1604160FFFDC54D0"
   - "https://openstax.org/books/introduction-philosophy/pages/3-2-classical-indian-philosophy"
   - "https://wellcomecollection.org/works/nrk4hah7"
+  - "https://iep.utm.edu/sankhya/"
+  - "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/6_sastra/3_phil/samkhya/iskar_u.htm"
+  - "https://muse.jhu.edu/book/34476"
+  - "https://www.routledge.com/link/link/p/book/9780415648875"
+  - "https://www.gretil.uni-goettingen.de/gretil/corpustei/transformations/html/sa_yuktidIpikA.htm"
+  - "https://www.gretil.uni-goettingen.de/gretil/corpustei/transformations/html/sa_pataJjali-yogasUtra-with-bhASya.htm"
 ---
 
 # Las seis escuelas filosóficas
@@ -88,6 +94,8 @@ Una persona abre un armario y advierte que no está el cuenco que buscaba. El re
 Praśastapāda organizó una exposición influyente de los objetos de conocimiento atribuidos a la escuela. En los siglos de transmisión, el encuentro con Nyāya produjo comentarios y manuales conjuntos que conservan materiales de ambas tradiciones. Resulta más preciso hablar de desarrollos convergentes que asignar siempre la lógica a una escuela y las categorías a otra. Un comentarista puede discutir reglas de prueba y tipos de entidad en un mismo argumento, si aquello que se acepta como existente determina qué se tiene por demostrable. [1, 2, 4, 12]
 
 ## Sāṃkhya: la enumeración y el discernimiento
+
+El artículo [[samkhya|Samkhya]] incluye el esquema de los veinticinco principios, la teoría causal, los medios de conocimiento y el debate con el Yoga. Sus referencias incluyen el texto sánscrito de la Sāṃkhyakārikā y el comentario Yuktidīpikā. [6, 14, 15, 16, 17, 18, 19]
 
 ### Conciencia, naturaleza y transformación
 
@@ -229,3 +237,9 @@ Finalmente, el conocimiento de otras tradiciones filosóficas de Asia meridional
 11. Angelika Malinar. [The Bhagavadgita: Doctrines and Contexts](https://www.cambridge.org/core/books/the-bhagavadgita/00C8D5013B722B2C1604160FFFDC54D0).
 12. OpenStax. [Classical Indian Philosophy](https://openstax.org/books/introduction-philosophy/pages/3-2-classical-indian-philosophy).
 13. Jaimini, traducción y comentario de Ganganath Jha. [The Pūrva Mīmāṃsā Sūtras, capítulos I–III](https://wellcomecollection.org/works/nrk4hah7).
+14. Ferenc Ruzsa. [Sankhya](https://iep.utm.edu/sankhya/).
+15. Īśvarakṛṣṇa, edición electrónica GRETIL. [Sāṃkhyakārikā](https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/6_sastra/3_phil/samkhya/iskar_u.htm).
+16. Gerald James Larson y Ram Shankar Bhattacharya, editores. [Samkhya: A Dualist Tradition in Indian Philosophy](https://muse.jhu.edu/book/34476).
+17. Mikel Burley. [Classical Samkhya and Yoga: An Indian Metaphysics of Experience](https://www.routledge.com/link/link/p/book/9780415648875).
+18. SUB Göttingen, GRETIL. [Yuktidīpikā, texto sánscrito del comentario a la Sāṃkhyakārikā](https://www.gretil.uni-goettingen.de/gretil/corpustei/transformations/html/sa_yuktidIpikA.htm).
+19. SUB Göttingen, GRETIL. [Pātañjalayogaśāstra: Yogasūtra with Bhāṣya](https://www.gretil.uni-goettingen.de/gretil/corpustei/transformations/html/sa_pataJjali-yogasUtra-with-bhASya.htm).

@@ -50,7 +50,7 @@ Cada fase se trabaja en una sesión. Al terminarla se marcan sus artículos como
 
 ## Fase E03 · Cristianismo · Apóstoles y primeros siglos
 
-**Estado.** 8 de 24 artículos completos. Las 16 entradas pendientes están publicadas como borradores en ampliación. Pedro se consulta también desde Los apóstoles. Pedro y Pablo enlazan a las fichas que comparte E02.
+**Estado.** Los 24 artículos se pueden consultar en la enciclopedia. Ocho están completos y dieciséis se encuentran en ampliación. Pedro se consulta también desde Los apóstoles. Pedro y Pablo enlazan a las fichas compartidas con E02. El registro de tareas sigue el listado de fichas individuales tras la revisión de 1.8.69.
 
 - [x] [Pedro](es/religiones/cristianismo/primeras-comunidades/figuras/pedro.md). De la llamada junto al lago al liderazgo en Jerusalén y la memoria de Roma. 10.074 palabras de cuerpo.
 - [x] [Pablo de Tarso](es/religiones/cristianismo/primeras-comunidades/figuras/pablo-de-tarso.md). De Damasco a las comunidades paulinas, sus cartas y las redes de colaboradores. 10.014 palabras de cuerpo.
@@ -656,15 +656,15 @@ Las primeras entregas cubren los movimientos judíos modernos. Los Saduceos se s
 
 **Entrega 34.3.** Las seis escuelas filosóficas, Templos y arquitectura sagrada, Festividades hindúes y Simbología hindú. Relitree 1.8.58. Cierra E34 con sus doce artículos completos. Actualizados los seis temas de E01.
 
-- [x] [Hinduismo (artículo principal, por épocas)](es/religiones/hinduismo.md). 10.098 palabras de cuerpo y 11 figuras documentadas.
-- [x] [Los Vedas](es/religiones/hinduismo/fundamentos/los-vedas.md). 5.227 palabras de cuerpo y 3 figuras documentadas.
+- [x] [Hinduismo (artículo principal, por épocas)](es/religiones/hinduismo.md). 10.620 palabras de cuerpo y 11 figuras documentadas.
+- [x] [Los Vedas](es/religiones/hinduismo/fundamentos/los-vedas.md). 5.259 palabras de cuerpo y 3 figuras documentadas.
 - [x] [Las Upanishads](es/religiones/hinduismo/fundamentos/las-upanishads.md). 5.241 palabras de cuerpo y 3 figuras documentadas.
 - [x] [El Mahabharata y la Bhagavad Gita](es/religiones/hinduismo/fundamentos/mahabharata-y-bhagavad-gita.md). 5.247 palabras de cuerpo y 3 figuras documentadas.
 - [x] [El Ramayana](es/religiones/hinduismo/fundamentos/el-ramayana.md). 5.088 palabras de cuerpo y 3 figuras documentadas.
 - [x] [Los Puranas](es/religiones/hinduismo/fundamentos/los-puranas.md). 5.121 palabras de cuerpo y 3 figuras documentadas.
 - [x] [Dharma, karma, samsara y moksha](es/religiones/hinduismo/fundamentos/dharma-karma-samsara-y-moksha.md). 5.049 palabras de cuerpo y 3 figuras documentadas.
 - [x] [Castas y varnas](es/religiones/hinduismo/fundamentos/castas-y-varnas.md). 5.021 palabras de cuerpo y 3 figuras documentadas.
-- [x] [Las seis escuelas filosóficas](es/religiones/hinduismo/fundamentos/las-seis-escuelas-filosoficas.md). 5.092 palabras de cuerpo y 3 figuras documentadas.
+- [x] [Las seis escuelas filosóficas](es/religiones/hinduismo/fundamentos/las-seis-escuelas-filosoficas.md). 5.128 palabras de cuerpo y 3 figuras documentadas.
 - [x] [Templos y arquitectura sagrada](es/religiones/hinduismo/fundamentos/templos-y-arquitectura-sagrada.md). 5.036 palabras de cuerpo y 4 figuras documentadas.
 - [x] [Festividades hindúes](es/religiones/hinduismo/fundamentos/festividades-hindues.md). 5.070 palabras de cuerpo y 3 figuras documentadas.
 - [x] [Simbología hindú](es/religiones/hinduismo/fundamentos/simbologia-hindu.md). 5.048 palabras de cuerpo y 4 figuras documentadas.
@@ -736,9 +736,11 @@ Las primeras entregas cubren los movimientos judíos modernos. Los Saduceos se s
 
 ## Fase E38 · Hinduismo y sijismo · tradiciones (1/4)
 
-- Religión védica (`vedica`)
-- Brahmanismo (`brahmanismo`)
-- Samkhya (`samkhya`)
+**Entrega 38.1.** Relitree 1.8.69. Tres de doce fichas completas. Religión védica, Brahmanismo y Samkhya se abren desde sus nodos y el índice. Actualizados los seis temas comparativos de E01.
+
+- [x] [Religión védica](es/religiones/vedica.md). 10.094 palabras de cuerpo y 10 figuras documentadas.
+- [x] [Brahmanismo](es/religiones/brahmanismo.md). 10.019 palabras de cuerpo y 10 figuras documentadas.
+- [x] [Samkhya](es/religiones/samkhya.md). 10.023 palabras de cuerpo y 10 figuras documentadas.
 - Yoga clásico (`yoga`)
 - Mimamsa (`mimamsa`)
 - Hinduismo clásico (`hinduismo`)

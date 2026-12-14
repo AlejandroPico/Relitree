@@ -1,5 +1,9 @@
 # Relitree
 
+**Versión 1.8.69**
+
+La entrega 38.1 publica Religión védica, Brahmanismo y Samkhya, con treinta figuras y referencias desde los seis temas comparativos de E01. El plan y el registro de tareas de E03 reflejan las 24 fichas publicadas, ocho completas y dieciséis en ampliación.
+
 **Versión 1.8.68**
 
 La entrega 37.4 completa los doce artículos de Sijismo. Publica La partición de 1947 y 1984, Prácticas y festividades sijs y El sijismo hoy, con doce figuras y enlaces desde los seis temas comparativos de E01.

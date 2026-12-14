@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 6904
+palabras: 6942
 fuentes:
   - "https://fid4sa-repository.ub.uni-heidelberg.de/110/1/VedicCanon_1997.pdf"
   - "https://vedicheritage.gov.in/introduction/"
@@ -481,6 +481,11 @@ fuentes:
   - "https://academic.oup.com/book/27793/chapter-abstract/198052841"
   - "https://hs.sgpc.net/index.php/hsarchivehukamnama.php"
   - "https://dra.revistas.csic.es/index.php/dra/article/view/903"
+  - "https://academic.oup.com/reference/62357/reference-article-abstract/554511088"
+  - "https://academic.oup.com/reference/62357/reference-article-abstract/554512830"
+  - "https://iep.utm.edu/sankhya/"
+  - "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/6_sastra/3_phil/samkhya/iskar_u.htm"
+  - "https://doi.org/10.1017/S0034412523000410"
 ---
 
 # Glosario general
@@ -1201,6 +1206,8 @@ En [[hinduismo/deidades-i/brahma-y-sarasvati|Brahma y Sarasvati]] se distingue e
 
 **Vajra** es el arma que empuña [[hinduismo/deidades-ii/indra-y-los-dioses-vedicos|Indra]] en la lucha con Vṛtra. **Hotṛ** es el sacerdote invocador y un título de [[hinduismo/deidades-ii/agni-soma-y-surya|Agni]] en el primer himno. **Pavamāna** señala a Soma al purificarse. **Ṛta** expresa orden o curso verdadero en pasajes sobre [[hinduismo/deidades-ii/varuna-mitra-y-los-adityas|Mitra, Varuṇa y los Ādityas]]. **Pitṛ** designa a los padres o [[hinduismo/deidades-ii/yama-y-los-dioses-del-inframundo|antepasados]]. [404, 405, 406, 407]
 
+En [[brahmanismo|Brahmanismo]], *brāhmaṇa* designa una clase de prosa ritual, mientras *brahman* puede nombrar el fundamento analizado en las Upanishads. En [[samkhya|Samkhya]], *prakṛti* es la naturaleza transformable y *puruṣa* la conciencia testigo. *Kaivalya* designa la independencia lograda por discernimiento. [369, 460, 461, 462, 463, 464]
+
 ## Graha, dikpāla, mātṛkā y saṅgam
 
 **Graha** designa una potencia astral en la serie de los [[hinduismo/deidades-ii/los-navagraha|Navagraha]]. **Dikpāla** significa [[hinduismo/deidades-ii/los-dikpala|guardián de una dirección]]. **Mātṛkā** es un nombre de las [[hinduismo/deidades-ii/las-matrikas-y-diosas-madres|diosas madres]] en repertorios concretos. **Saṅgam** significa confluencia y **tīrtha** puede designar un vado o [[hinduismo/deidades-ii/rios-sagrados-ganga-yamuna-sarasvati|lugar de peregrinación]]. [408, 409, 410, 411, 412, 413, 414]
@@ -1715,3 +1722,8 @@ En [[hinduismo/deidades-i/brahma-y-sarasvati|Brahma y Sarasvati]] se distingue e
 457. Charles M. Townsend. [Gurbani Kirtan and the Performance of Sikh Identity in California](https://academic.oup.com/book/27793/chapter-abstract/198052841).
 458. Shiromani Gurdwara Parbandhak Committee. [Archivo de hukamnamas del Harmandir Sahib](https://hs.sgpc.net/index.php/hsarchivehukamnama.php).
 459. Sandra Santos-Fraile. [Los sijs en Barcelona, estudio etnográfico](https://dra.revistas.csic.es/index.php/dra/article/view/903).
+460. Michael Witzel. [The Vedas](https://academic.oup.com/reference/62357/reference-article-abstract/554511088).
+461. Oxford Bibliographies in Hinduism. [Brāhmaṇas and Śrautasūtras](https://academic.oup.com/reference/62357/reference-article-abstract/554512830).
+462. Ferenc Ruzsa. [Sankhya](https://iep.utm.edu/sankhya/).
+463. Īśvarakṛṣṇa, edición electrónica GRETIL. [Sāṃkhyakārikā](https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/6_sastra/3_phil/samkhya/iskar_u.htm).
+464. Karen O’Brien-Kop. [The Hard Problem of Pure Consciousness: Sāṃkhya Dualist Ontology](https://doi.org/10.1017/S0034412523000410).

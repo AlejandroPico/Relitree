@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="408" viewBox="0 0 900 408" role="img" aria-labelledby="tit desc">
+<title id="tit">Cuatro modos de vida</title><desc id="desc">El orden sucesivo convive en las fuentes con debates sobre las opciones y su momento de adopción.</desc>
+<rect width="900" height="408" fill="#f8f6ef"/>
+<path d="M37 80H863" stroke="#515a7b" stroke-width="2"/>
+<text x="39" y="58" fill="#22252c" font-family="Georgia, serif" font-size="29">Cuatro modos de vida</text>
+<path d="M40 104v122" stroke="#515a7b" stroke-width="3"/>
+<text x="52" y="121" fill="#515a7b" font-family="Arial, sans-serif" font-size="13" font-weight="bold">BRAHMACĀRIN</text>
+<text x="52" y="150" fill="#22252c" font-family="Georgia, serif" font-size="18">Estudiante</text>
+<text x="52" y="174" fill="#373a45" font-family="Arial, sans-serif" font-size="15">Aprende con un maestro.</text>
+<path d="M320 104v122" stroke="#515a7b" stroke-width="3"/>
+<text x="332" y="121" fill="#515a7b" font-family="Arial, sans-serif" font-size="13" font-weight="bold">GṚHASTHA</text>
+<text x="332" y="150" fill="#22252c" font-family="Georgia, serif" font-size="18">Cabeza de casa</text>
+<text x="332" y="174" fill="#373a45" font-family="Arial, sans-serif" font-size="15">Sostiene hogar y hospitalidad.</text>
+<path d="M600 104v122" stroke="#515a7b" stroke-width="3"/>
+<text x="612" y="121" fill="#515a7b" font-family="Arial, sans-serif" font-size="13" font-weight="bold">VĀNAPRASTHA</text>
+<text x="612" y="150" fill="#22252c" font-family="Georgia, serif" font-size="18">Habitante del bosque</text>
+<text x="612" y="174" fill="#373a45" font-family="Arial, sans-serif" font-size="15">Se retira según reglas de vida.</text>
+<path d="M40 256v122" stroke="#515a7b" stroke-width="3"/>
+<text x="52" y="273" fill="#515a7b" font-family="Arial, sans-serif" font-size="13" font-weight="bold">SAṂNYĀSIN</text>
+<text x="52" y="302" fill="#22252c" font-family="Georgia, serif" font-size="18">Renunciante</text>
+<text x="52" y="326" fill="#373a45" font-family="Arial, sans-serif" font-size="15">Deja compromisos del hogar.</text>
+</svg>

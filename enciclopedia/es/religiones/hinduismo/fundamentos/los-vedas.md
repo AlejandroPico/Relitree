@@ -1,7 +1,7 @@
 ---
 estado: completo
 fase: E34
-palabras: 5227
+palabras: 5259
 orden: 1
 ficha_resumen: {"Colecciones": "Rigveda, Sāmaveda, Yajurveda y Atharvaveda", "Lengua": "Sánscrito védico", "Transmisión": "Recitación por escuelas, manuscritos y ediciones", "Estratos": "Saṃhitās y tradiciones explicativas, rituales y especulativas"}
 fuentes:
@@ -26,6 +26,10 @@ fuentes:
   - "https://iucat.iu.edu/iub/1661355"
   - "https://academic.oup.com/book/33632/chapter-abstract/288153869"
   - "https://en.wikisource.org/wiki/Atharva-Veda_Samhita/Book_XVIII"
+  - "https://www.ms.uky.edu/~sohum/sanskrit/vedica.pdf"
+  - "https://academic.oup.com/reference/62357/reference-article-abstract/554520720"
+  - "https://academic.oup.com/reference/62357/reference-article-abstract/554511088"
+  - "https://academic.oup.com/reference/62357/reference-article-abstract/554512830"
 ---
 
 # Los Vedas
@@ -165,6 +169,8 @@ La pronunciación de la lengua y el aparato escrito permiten reconstruir problem
 
 Cuando el Veda se estudia como antecedente de religiones actuales, es útil definir qué continuidad se está buscando. Una invocación usa un nombre divino que aparece después en otras fuentes. Una escuela mantiene técnicas de recitación con itinerarios comprobables. Una institución actual puede adoptar o transformar un aprendizaje en virtud de su origen reconocido. Cada vínculo implica una exigencia de evidencia. Para afirmar que un rito o contenido permaneció de una forma concreta se necesitan documentos capaces de seguir más de una etapa. Los cultos, textos y movimientos posteriores seleccionaron del Veda aquello que podían integrar en su propia tradición. Esa selección es a su vez un dato histórico sobre quién podía reconocer el texto como autoridad. [1, 2, 3, 6, 11]
 
+[[vedica|Religión védica]] amplía la comparación de las ramas y ubica la transmisión en el rito doméstico y solemne. [[brahmanismo|Brahmanismo]] sigue cómo los comentarios consolidaron el lugar de las fórmulas en cada escuela. [2, 22, 23, 24, 25]
+
 ## El repertorio védico en los siglos de comentario
 
 La exposición del Veda también permite estudiar la transición entre comentarios, glosas y manuales. Una glosa ofrece una definición local de una palabra difícil o propone identificar un objeto. Un comentario puede dedicar una secuencia al argumento que vincula la fórmula y el acto. Un manual puede dar instrucciones resumidas para quien ya dispone de ambos conocimientos. Esta diferencia de función se mantiene cuando se pasa a ediciones académicas. Un aparato señala paralelos, decisiones de lectura y resultados de cotejo. Una introducción sitúa la colección mediante hipótesis históricas. Las fuentes se benefician unas a otras cuando se distingue cuál responde a una duda acerca de pronunciación, cuál explica el acto y cuál reconstruye cambios entre escuelas. [1, 2, 4, 11, 13]
@@ -182,7 +188,6 @@ La ficha sobre [[hinduismo|el hinduismo por épocas]] sitúa los Vedas en una hi
 ## Deidades y escenas en los himnos
 
 Las invocaciones a [[hinduismo/deidades-ii/indra-y-los-dioses-vedicos|Indra]] pueden compararse con las de [[hinduismo/deidades-ii/agni-soma-y-surya|Agni, Soma y Sūrya]] y con los himnos a [[hinduismo/deidades-ii/varuna-mitra-y-los-adityas|Mitra, Varuṇa y los Ādityas]]. Las referencias numeradas permiten volver al libro, al himno y a la estrofa. Los poemas funerarios de [[hinduismo/deidades-ii/yama-y-los-dioses-del-inframundo|Yama]] aportan un ejemplo de material que vuelve a aparecer en el libro XVIII del *Atharvaveda*. [17, 18, 19, 20, 21]
-
 
 ## Fuentes
 
@@ -207,3 +212,7 @@ Las invocaciones a [[hinduismo/deidades-ii/indra-y-los-dioses-vedicos|Indra]] pu
 19. Joel P. Brereton. [The Ṛgvedic Ādityas](https://iucat.iu.edu/iub/1661355).
 20. Stephanie W. Jamison y Joel P. Brereton. [Eschatology, introducción a The Rigveda](https://academic.oup.com/book/33632/chapter-abstract/288153869).
 21. William Dwight Whitney, trad., y Charles Rockwell Lanman, ed. [Atharva-Veda Saṃhitā, libro XVIII](https://en.wikisource.org/wiki/Atharva-Veda_Samhita/Book_XVIII).
+22. Stephanie W. Jamison y Michael Witzel. [Vedic Hinduism](https://www.ms.uky.edu/~sohum/sanskrit/vedica.pdf).
+23. Finnian M. M. Gerety. [Vedic Oral Tradition](https://academic.oup.com/reference/62357/reference-article-abstract/554520720).
+24. Michael Witzel. [The Vedas](https://academic.oup.com/reference/62357/reference-article-abstract/554511088).
+25. Oxford Bibliographies in Hinduism. [Brāhmaṇas and Śrautasūtras](https://academic.oup.com/reference/62357/reference-article-abstract/554512830).

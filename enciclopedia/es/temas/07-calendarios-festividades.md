@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 6526
+palabras: 6560
 fuentes:
   - "https://books.google.com/books?vid=ISBN0521438780"
   - "https://academic.oup.com/book/36659"
@@ -384,6 +384,12 @@ fuentes:
   - "https://globalsikhcouncil.org/sikh-calendar/"
   - "https://hs.sgpc.net/upcoming/calendar.php"
   - "https://utsav.gov.in/public/view-event/hola-mohalla-mela-2025"
+  - "https://academic.oup.com/reference/62357/reference-article-abstract/554511088"
+  - "https://academic.oup.com/reference/62357/reference-article-abstract/554512830"
+  - "https://doi.org/10.1017/CBO9780511800820"
+  - "https://academic.oup.com/reference/62357/reference-article-abstract/554509559"
+  - "https://sacred-texts.com/hin/sbr/index.htm"
+  - "https://academic.oup.com/reference/62357/reference-article-abstract/554516735"
 ---
 
 # Calendarios y festividades del mundo
@@ -946,6 +952,8 @@ Para los [[sabeos-harran|Sabeos de Harrán]], las listas de fiestas transmitidas
 
 En los calendarios del [[hinduismo|hinduismo]], el *tithi* es una unidad definida por la diferencia angular entre las posiciones de la Luna y el Sol. La regla local permite determinar el día civil de una festividad. Diwali, Durgā Pūjā y Kumbh Melā se estudian atendiendo al lugar, las prácticas y las fuentes de cómputo. El registro patrimonial de Calcuta describe la elaboración de imágenes, las instalaciones temporales y la inmersión en Durgā Pūjā. [313, 314, 315, 316, 317]
 
+[[vedica|Religión védica]] presenta tres ritmos de observancia, amanecer y anochecer, luna nueva y llena, y fiestas estacionales. [[brahmanismo|Brahmanismo]] sigue la relación entre el calendario ritual del hogar y las formas de culto del templo. [373, 374, 375, 376, 377, 378]
+
 ## La epopeya representada y la fecha del voto
 
 La *Ramlila* adapta el [[hinduismo/fundamentos/el-ramayana|Ramayana]] a ciclos locales de representación que se relacionan en muchos casos con Dussehra. Secciones de [[hinduismo/fundamentos/los-puranas|los Puranas]] explican observancias para momentos determinados y ofrecen relatos que se escuchan durante el rito. El día del calendario, la duración de la función y el episodio representado son datos distintos al comparar una fiesta. [318, 319, 320, 321]
@@ -1386,3 +1394,9 @@ La proclamación de Ranjit Singh como maharajá en 1801 ofrece un uso político 
 370. Global Sikh Council. [The Sikh Calendar, Mool Nanakshahi](https://globalsikhcouncil.org/sikh-calendar/).
 371. Shiromani Gurdwara Parbandhak Committee. [Calendario de observancias del año nanakshahi 558](https://hs.sgpc.net/upcoming/calendar.php).
 372. Ministerio de Turismo de la India. [Hola Mohalla Mela 2025](https://utsav.gov.in/public/view-event/hola-mohalla-mela-2025).
+373. Michael Witzel. [The Vedas](https://academic.oup.com/reference/62357/reference-article-abstract/554511088).
+374. Oxford Bibliographies in Hinduism. [Brāhmaṇas and Śrautasūtras](https://academic.oup.com/reference/62357/reference-article-abstract/554512830).
+375. Gavin Flood. [An Introduction to Hinduism](https://doi.org/10.1017/CBO9780511800820).
+376. Oxford Bibliographies in Hinduism. [Śrauta Rites](https://academic.oup.com/reference/62357/reference-article-abstract/554509559).
+377. Julius Eggeling. [The Śatapatha Brāhmaṇa, traducción para Sacred Books of the East](https://sacred-texts.com/hin/sbr/index.htm).
+378. Oxford Bibliographies in Hinduism. [Gṛhya Rites](https://academic.oup.com/reference/62357/reference-article-abstract/554516735).

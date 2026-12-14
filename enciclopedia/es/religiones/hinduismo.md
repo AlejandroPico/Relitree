@@ -1,7 +1,7 @@
 ---
 estado: completo
 fase: E34
-palabras: 10581
+palabras: 10620
 titulo_indice: Hinduismo
 ficha_resumen: {"Atlas": "Hinduismo clásico y continuidad por épocas", "Marco histórico": "Subcontinente indio y redes regionales y transnacionales", "Textos": "Vedas, Upanishads, epopeyas, Puranas y tradiciones de culto", "Formas de práctica": "Ritual doméstico y de templo, peregrinación, yoga y devoción", "Afiliación mundial": "Cerca de 1.200 millones en 2020, según Pew Research Center"}
 fuentes:
@@ -107,6 +107,13 @@ fuentes:
   - "https://www.metmuseum.org/ko/essays/the-nature-deities-of-early-south-asia"
   - "https://books.google.com/books?id=AkYKhnvBpHkC"
   - "https://suttacentral.net/dn20/en/sujato"
+  - "https://academic.oup.com/reference/62357/reference-article-abstract/554520720"
+  - "https://academic.oup.com/reference/62357/reference-article-abstract/554511088"
+  - "https://academic.oup.com/reference/62357/reference-article-abstract/554512830"
+  - "https://academic.oup.com/book/8791"
+  - "https://iep.utm.edu/sankhya/"
+  - "https://muse.jhu.edu/book/34476"
+  - "https://www.routledge.com/link/link/p/book/9780415648875"
 ---
 
 # El hinduismo por épocas
@@ -419,6 +426,8 @@ Se pueden seguir en el atlas las entradas [[vedica|Religión védica]], [[brahma
 
 [[hinduismo/fundamentos/las-seis-escuelas-filosoficas|Las seis escuelas filosóficas]] compara teorías del conocimiento, la acción y la liberación. [[hinduismo/fundamentos/templos-y-arquitectura-sagrada|Templos y arquitectura sagrada]] relaciona planta, santuario y recorrido en casos de India, el Sudeste Asiático y la diáspora. [[hinduismo/fundamentos/festividades-hindues|Festividades hindúes]] explica los calendarios y examina observancias de culto, hogar y peregrinación. [[hinduismo/fundamentos/simbologia-hindu|Simbología hindú]] sitúa oṃ, los atributos de las deidades y las marcas de pertenencia en su contexto. [8, 40, 47, 48, 49, 50, 51, 52]
 
+[[vedica|Religión védica]] reúne los testimonios de himnos, ofrendas y recitación. [[brahmanismo|Brahmanismo]] sigue la prosa ritual, las instituciones sacerdotales y los debates de las primeras Upanishads. [[samkhya|Samkhya]] desarrolla la distinción entre conciencia y naturaleza y su recepción en el Yoga. [6, 73, 103, 104, 105, 106, 107, 108, 109]
+
 ## Deidades hindúes (I)
 
 [[hinduismo/deidades-i/brahma-y-sarasvati|Brahma y Sarasvati]] reúne los relatos de creación y la relación de Sarasvatī con el río, la palabra y el aprendizaje. [[hinduismo/deidades-i/vishnu-y-lakshmi|Vishnu y Lakshmi]] presenta sus manifestaciones, imágenes y cultos de templo y hogar. [[hinduismo/deidades-i/shiva-y-parvati|Shiva y Parvati]] sigue la ascesis, el matrimonio, las formas de la Diosa y las imágenes que reúnen a la pareja. [53, 54, 55, 56, 57, 58]
@@ -434,7 +443,6 @@ Se pueden seguir en el atlas las entradas [[vedica|Religión védica]], [[brahma
 [[hinduismo/deidades-ii/los-navagraha|Los Navagraha (nueve astros)]] explica sus nombres, los vínculos con la semana y las tradiciones de los eclipses. [[hinduismo/deidades-ii/los-dikpala|Los Dikpala (guardianes de las direcciones)]] sitúa a cada guardián y sus atributos en programas de templo. [[hinduismo/deidades-ii/las-matrikas-y-diosas-madres|Las Matrikas y diosas madres]] recorre las series de siete y de ocho, sus mitos y sus figuras de protección. [[hinduismo/deidades-ii/rios-sagrados-ganga-yamuna-sarasvati|Ríos sagrados: Ganga, Yamuna, Sarasvati]] estudia sus textos, recorridos y cultos. [26, 69, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90]
 
 [[hinduismo/deidades-ii/diosas-de-aldea-del-sur|Diosas de aldea del sur]] estudia santuarios, cultos territoriales y fiestas de Tamil Nadu, Telangana, Karnataka y Kerala. [[hinduismo/deidades-ii/garuda-nandi-y-los-vahanas|Garuda, Nandi y los vahanas]] recorre las monturas divinas, sus relatos y usos de templo. [[hinduismo/deidades-ii/nagas-yakshas-gandharvas-y-apsaras|Nagas, yakshas, gandharvas y apsaras]] compara sus funciones en textos e imágenes. [[hinduismo/deidades-ii/asuras-rakshasas-y-demonios|Asuras, rakshasas y demonios]] sigue el vocabulario védico, las genealogías y sus funciones en las epopeyas y los Puranas. [41, 43, 69, 73, 91, 92, 93, 94, 95, 96, 97, 98, 99, 100, 101, 102]
-
 
 ## Fuentes
 
@@ -540,3 +548,10 @@ Se pueden seguir en el atlas las entradas [[vedica|Religión védica]], [[brahma
 100. John Guy, The Metropolitan Museum of Art. [The Nature Deities of Early South Asia](https://www.metmuseum.org/ko/essays/the-nature-deities-of-early-south-asia).
 101. Gail Hinich Sutherland. [The Disguises of the Demon: The Development of the Yakṣa in Hinduism and Buddhism](https://books.google.com/books?id=AkYKhnvBpHkC).
 102. SuttaCentral. [Mahāsamaya Sutta, Dīgha Nikāya 20](https://suttacentral.net/dn20/en/sujato).
+103. Finnian M. M. Gerety. [Vedic Oral Tradition](https://academic.oup.com/reference/62357/reference-article-abstract/554520720).
+104. Michael Witzel. [The Vedas](https://academic.oup.com/reference/62357/reference-article-abstract/554511088).
+105. Oxford Bibliographies in Hinduism. [Brāhmaṇas and Śrautasūtras](https://academic.oup.com/reference/62357/reference-article-abstract/554512830).
+106. Patrick Olivelle, editor. [The Oxford History of Hinduism: Hindu Law](https://academic.oup.com/book/8791).
+107. Ferenc Ruzsa. [Sankhya](https://iep.utm.edu/sankhya/).
+108. Gerald James Larson y Ram Shankar Bhattacharya, editores. [Samkhya: A Dualist Tradition in Indian Philosophy](https://muse.jhu.edu/book/34476).
+109. Mikel Burley. [Classical Samkhya and Yoga: An Indian Metaphysics of Experience](https://www.routledge.com/link/link/p/book/9780415648875).

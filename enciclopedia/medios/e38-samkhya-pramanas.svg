@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="256" viewBox="0 0 900 256" role="img" aria-labelledby="tit desc">
+<title id="tit">Qué justifica una afirmación</title><desc id="desc">La Sāṃkhyakārikā distingue tres medios de conocimiento.</desc>
+<rect width="900" height="256" fill="#f8f6ef"/>
+<path d="M37 80H863" stroke="#33615a" stroke-width="2"/>
+<text x="39" y="58" fill="#22252c" font-family="Georgia, serif" font-size="29">Qué justifica una afirmación</text>
+<path d="M40 104v122" stroke="#33615a" stroke-width="3"/>
+<text x="52" y="121" fill="#33615a" font-family="Arial, sans-serif" font-size="13" font-weight="bold">PERCEPCIÓN</text>
+<text x="52" y="150" fill="#22252c" font-family="Georgia, serif" font-size="18">Contacto y determinación</text>
+<text x="52" y="174" fill="#373a45" font-family="Arial, sans-serif" font-size="15">Conoce por las facultades.</text>
+<path d="M320 104v122" stroke="#33615a" stroke-width="3"/>
+<text x="332" y="121" fill="#33615a" font-family="Arial, sans-serif" font-size="13" font-weight="bold">INFERENCIA</text>
+<text x="332" y="150" fill="#22252c" font-family="Georgia, serif" font-size="18">Razón y regularidad</text>
+<text x="332" y="174" fill="#373a45" font-family="Arial, sans-serif" font-size="15">Alcanza causas que quedan</text>
+<text x="332" y="191" fill="#373a45" font-family="Arial, sans-serif" font-size="15">ocultas.</text>
+<path d="M600 104v122" stroke="#33615a" stroke-width="3"/>
+<text x="612" y="121" fill="#33615a" font-family="Arial, sans-serif" font-size="13" font-weight="bold">TESTIMONIO</text>
+<text x="612" y="150" fill="#22252c" font-family="Georgia, serif" font-size="18">Palabra fiable</text>
+<text x="612" y="174" fill="#373a45" font-family="Arial, sans-serif" font-size="15">Transmite conocimiento</text>
+<text x="612" y="191" fill="#373a45" font-family="Arial, sans-serif" font-size="15">recibido.</text>
+</svg>

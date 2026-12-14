@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="256" viewBox="0 0 900 256" role="img" aria-labelledby="tit desc">
+<title id="tit">Secuencias rituales de la vida doméstica</title><desc id="desc">Ejemplos de temas tratados por los manuales de casa. Los detalles cambian según la rama.</desc>
+<rect width="900" height="256" fill="#f8f6ef"/>
+<path d="M37 80H863" stroke="#795332" stroke-width="2"/>
+<text x="39" y="58" fill="#22252c" font-family="Georgia, serif" font-size="29">Secuencias rituales de la vida doméstica</text>
+<path d="M40 104v122" stroke="#795332" stroke-width="3"/>
+<text x="52" y="121" fill="#795332" font-family="Arial, sans-serif" font-size="13" font-weight="bold">FORMACIÓN</text>
+<text x="52" y="150" fill="#22252c" font-family="Georgia, serif" font-size="18">Inicio del estudio</text>
+<text x="52" y="174" fill="#373a45" font-family="Arial, sans-serif" font-size="15">Admisión del alumno y reglas.</text>
+<path d="M320 104v122" stroke="#795332" stroke-width="3"/>
+<text x="332" y="121" fill="#795332" font-family="Arial, sans-serif" font-size="13" font-weight="bold">PARENTESCO</text>
+<text x="332" y="150" fill="#22252c" font-family="Georgia, serif" font-size="18">Matrimonio</text>
+<text x="332" y="174" fill="#373a45" font-family="Arial, sans-serif" font-size="15">Gestos y versos de</text>
+<text x="332" y="191" fill="#373a45" font-family="Arial, sans-serif" font-size="15">incorporación.</text>
+<path d="M600 104v122" stroke="#795332" stroke-width="3"/>
+<text x="612" y="121" fill="#795332" font-family="Arial, sans-serif" font-size="13" font-weight="bold">DESPEDIDA</text>
+<text x="612" y="150" fill="#22252c" font-family="Georgia, serif" font-size="18">Muerte y memoria</text>
+<text x="612" y="174" fill="#373a45" font-family="Arial, sans-serif" font-size="15">Vínculos con los antepasados.</text>
+</svg>

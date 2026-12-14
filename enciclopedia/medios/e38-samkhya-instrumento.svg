@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="256" viewBox="0 0 900 256" role="img" aria-labelledby="tit desc">
+<title id="tit">Tres funciones internas</title><desc id="desc">El instrumento interno triple clasifica operaciones que pueden cooperar en una experiencia.</desc>
+<rect width="900" height="256" fill="#f8f6ef"/>
+<path d="M37 80H863" stroke="#33615a" stroke-width="2"/>
+<text x="39" y="58" fill="#22252c" font-family="Georgia, serif" font-size="29">Tres funciones internas</text>
+<path d="M40 104v122" stroke="#33615a" stroke-width="3"/>
+<text x="52" y="121" fill="#33615a" font-family="Arial, sans-serif" font-size="13" font-weight="bold">BUDDHI</text>
+<text x="52" y="150" fill="#22252c" font-family="Georgia, serif" font-size="18">Determinación</text>
+<text x="52" y="174" fill="#373a45" font-family="Arial, sans-serif" font-size="15">Juzga y discierne.</text>
+<path d="M320 104v122" stroke="#33615a" stroke-width="3"/>
+<text x="332" y="121" fill="#33615a" font-family="Arial, sans-serif" font-size="13" font-weight="bold">AHAṂKĀRA</text>
+<text x="332" y="150" fill="#22252c" font-family="Georgia, serif" font-size="18">Apropiación</text>
+<text x="332" y="174" fill="#373a45" font-family="Arial, sans-serif" font-size="15">Asocia operaciones al yo.</text>
+<path d="M600 104v122" stroke="#33615a" stroke-width="3"/>
+<text x="612" y="121" fill="#33615a" font-family="Arial, sans-serif" font-size="13" font-weight="bold">MANAS</text>
+<text x="612" y="150" fill="#22252c" font-family="Georgia, serif" font-size="18">Coordinación</text>
+<text x="612" y="174" fill="#373a45" font-family="Arial, sans-serif" font-size="15">Ordena percepción y respuesta.</text>
+</svg>

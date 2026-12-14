@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="256" viewBox="0 0 900 256" role="img" aria-labelledby="tit desc">
+<title id="tit">Qué aporta cada documento</title><desc id="desc">Para hablar de conducta y poder se cotejan norma, imagen, transferencia y comentario.</desc>
+<rect width="900" height="256" fill="#f8f6ef"/>
+<path d="M37 80H863" stroke="#515a7b" stroke-width="2"/>
+<text x="39" y="58" fill="#22252c" font-family="Georgia, serif" font-size="29">Qué aporta cada documento</text>
+<path d="M40 104v122" stroke="#515a7b" stroke-width="3"/>
+<text x="52" y="121" fill="#515a7b" font-family="Arial, sans-serif" font-size="13" font-weight="bold">MANUAL</text>
+<text x="52" y="150" fill="#22252c" font-family="Georgia, serif" font-size="18">Procedimiento esperado</text>
+<text x="52" y="174" fill="#373a45" font-family="Arial, sans-serif" font-size="15">Fija reglas de una escuela.</text>
+<path d="M320 104v122" stroke="#515a7b" stroke-width="3"/>
+<text x="332" y="121" fill="#515a7b" font-family="Arial, sans-serif" font-size="13" font-weight="bold">INSCRIPCIÓN</text>
+<text x="332" y="150" fill="#22252c" font-family="Georgia, serif" font-size="18">Acto registrado</text>
+<text x="332" y="174" fill="#373a45" font-family="Arial, sans-serif" font-size="15">Identifica autoridad y</text>
+<text x="332" y="191" fill="#373a45" font-family="Arial, sans-serif" font-size="15">beneficiarios.</text>
+<path d="M600 104v122" stroke="#515a7b" stroke-width="3"/>
+<text x="612" y="121" fill="#515a7b" font-family="Arial, sans-serif" font-size="13" font-weight="bold">COMENTARIO</text>
+<text x="612" y="150" fill="#22252c" font-family="Georgia, serif" font-size="18">Interpretación</text>
+<text x="612" y="174" fill="#373a45" font-family="Arial, sans-serif" font-size="15">Explica alcances y</text>
+<text x="612" y="191" fill="#373a45" font-family="Arial, sans-serif" font-size="15">discrepancias.</text>
+</svg>

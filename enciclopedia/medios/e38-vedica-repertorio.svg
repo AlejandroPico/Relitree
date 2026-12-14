@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="256" viewBox="0 0 900 256" role="img" aria-labelledby="tit desc">
+<title id="tit">Del verso al manual de escuela</title><desc id="desc">Las capas textuales se solapan y cada rama configura su repertorio.</desc>
+<rect width="900" height="256" fill="#f8f6ef"/>
+<path d="M37 80H863" stroke="#795332" stroke-width="2"/>
+<text x="39" y="58" fill="#22252c" font-family="Georgia, serif" font-size="29">Del verso al manual de escuela</text>
+<path d="M40 104v122" stroke="#795332" stroke-width="3"/>
+<text x="52" y="121" fill="#795332" font-family="Arial, sans-serif" font-size="13" font-weight="bold">COLECCIÓN</text>
+<text x="52" y="150" fill="#22252c" font-family="Georgia, serif" font-size="18">Saṃhitā</text>
+<text x="52" y="174" fill="#373a45" font-family="Arial, sans-serif" font-size="15">Versos, cantos o fórmulas</text>
+<text x="52" y="191" fill="#373a45" font-family="Arial, sans-serif" font-size="15">reunidos.</text>
+<path d="M320 104v122" stroke="#795332" stroke-width="3"/>
+<text x="332" y="121" fill="#795332" font-family="Arial, sans-serif" font-size="13" font-weight="bold">EXPLICACIÓN</text>
+<text x="332" y="150" fill="#22252c" font-family="Georgia, serif" font-size="18">Brāhmaṇa</text>
+<text x="332" y="174" fill="#373a45" font-family="Arial, sans-serif" font-size="15">Relaciona actos, palabras y</text>
+<text x="332" y="191" fill="#373a45" font-family="Arial, sans-serif" font-size="15">precedentes.</text>
+<path d="M600 104v122" stroke="#795332" stroke-width="3"/>
+<text x="612" y="121" fill="#795332" font-family="Arial, sans-serif" font-size="13" font-weight="bold">INSTRUCCIÓN</text>
+<text x="612" y="150" fill="#22252c" font-family="Georgia, serif" font-size="18">Sūtra</text>
+<text x="612" y="174" fill="#373a45" font-family="Arial, sans-serif" font-size="15">Condensa reglas de una</text>
+<text x="612" y="191" fill="#373a45" font-family="Arial, sans-serif" font-size="15">práctica.</text>
+</svg>

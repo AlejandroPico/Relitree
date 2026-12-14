@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="256" viewBox="0 0 900 256" role="img" aria-labelledby="tit desc">
+<title id="tit">Tres espacios y sus actos</title><desc id="desc">El fuego, el hogar y el templo organizan prácticas que en ocasiones comparten versos y gestos.</desc>
+<rect width="900" height="256" fill="#f8f6ef"/>
+<path d="M37 80H863" stroke="#515a7b" stroke-width="2"/>
+<text x="39" y="58" fill="#22252c" font-family="Georgia, serif" font-size="29">Tres espacios y sus actos</text>
+<path d="M40 104v122" stroke="#515a7b" stroke-width="3"/>
+<text x="52" y="121" fill="#515a7b" font-family="Arial, sans-serif" font-size="13" font-weight="bold">RECINTO</text>
+<text x="52" y="150" fill="#22252c" font-family="Georgia, serif" font-size="18">Sacrificio solemne</text>
+<text x="52" y="174" fill="#373a45" font-family="Arial, sans-serif" font-size="15">Acondiciona fuegos y oficios.</text>
+<path d="M320 104v122" stroke="#515a7b" stroke-width="3"/>
+<text x="332" y="121" fill="#515a7b" font-family="Arial, sans-serif" font-size="13" font-weight="bold">CASA</text>
+<text x="332" y="150" fill="#22252c" font-family="Georgia, serif" font-size="18">Ritos cotidianos</text>
+<text x="332" y="174" fill="#373a45" font-family="Arial, sans-serif" font-size="15">Cuida vínculos y etapas de</text>
+<text x="332" y="191" fill="#373a45" font-family="Arial, sans-serif" font-size="15">vida.</text>
+<path d="M600 104v122" stroke="#515a7b" stroke-width="3"/>
+<text x="612" y="121" fill="#515a7b" font-family="Arial, sans-serif" font-size="13" font-weight="bold">TEMPLO</text>
+<text x="612" y="150" fill="#22252c" font-family="Georgia, serif" font-size="18">Culto a la presencia</text>
+<text x="612" y="174" fill="#373a45" font-family="Arial, sans-serif" font-size="15">Servicio a la imagen y</text>
+<text x="612" y="191" fill="#373a45" font-family="Arial, sans-serif" font-size="15">calendario local.</text>
+</svg>

@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 7180
+palabras: 7214
 fuentes:
   - "https://obnb.uk/p16707532-the-rigveda-the-earliest-religious-poetry-of-india"
   - "https://fid4sa-repository.ub.uni-heidelberg.de/110/1/VedicCanon_1997.pdf"
@@ -447,6 +447,10 @@ fuentes:
   - "https://pluralism.org/the-gurdwara"
   - "https://academic.oup.com/book/27793/chapter-abstract/198052841"
   - "https://hs.sgpc.net/index.php/hsarchivehukamnama.php"
+  - "https://academic.oup.com/reference/62357/reference-article-abstract/554520720"
+  - "https://academic.oup.com/reference/62357/reference-article-abstract/554511088"
+  - "https://academic.oup.com/reference/62357/reference-article-abstract/554512830"
+  - "https://www.unesco.org/en/memory-world/rigveda"
 ---
 
 # Textos sagrados del mundo comparados
@@ -1063,6 +1067,8 @@ En el [[hinduismo/deidades-i/kartikeya-murugan|culto de Murugan]], el *Paripā�
 
 Los himnos a [[hinduismo/deidades-ii/indra-y-los-dioses-vedicos|Indra]] recuerdan una hazaña para pedir ayuda. El libro noveno da protagonismo a [[hinduismo/deidades-ii/agni-soma-y-surya|Soma]] en su purificación. Los himnos a [[hinduismo/deidades-ii/varuna-mitra-y-los-adityas|Mitra y Varuṇa]] cambian de destinatario y de escala. El [[hinduismo/deidades-ii/yama-y-los-dioses-del-inframundo|camino de Yama]] aparece en los textos funerarios, y en la *Katha Upanishad* la Muerte responde a Naciketas. [381, 397, 398, 399, 400]
 
+[[vedica|Religión védica]] distingue la composición oral del himno, la fijación de una recensión y la copia escrita. [[brahmanismo|Brahmanismo]] sigue el uso de versos y fórmulas en la prosa ritual y los comentarios de escuela. [363, 381, 432, 433, 434, 435]
+
 ## Astros, Madres y ríos en los textos hindúes
 
 Los [[hinduismo/deidades-ii/los-navagraha|Navagraha]] se documentan en tratados astrales y textos de culto. El *Devīmāhātmya* presenta las potencias reunidas que se estudian en [[hinduismo/deidades-ii/las-matrikas-y-diosas-madres|Las Matrikas y diosas madres]]. El *Rigveda* nombra a [[hinduismo/deidades-ii/rios-sagrados-ganga-yamuna-sarasvati|Gaṅgā, Yamunā y Sarasvatī]], cuyas historias se amplían en epopeyas y Puranas. [371, 381, 396, 401, 402, 403, 404]
@@ -1540,3 +1546,7 @@ Durante [[sijismo/estudios/el-imperio-sij|el Imperio sij]], el patronazgo del Ha
 429. The Pluralism Project, Harvard University. [The Gurdwara](https://pluralism.org/the-gurdwara).
 430. Charles M. Townsend. [Gurbani Kirtan and the Performance of Sikh Identity in California](https://academic.oup.com/book/27793/chapter-abstract/198052841).
 431. Shiromani Gurdwara Parbandhak Committee. [Archivo de hukamnamas del Harmandir Sahib](https://hs.sgpc.net/index.php/hsarchivehukamnama.php).
+432. Finnian M. M. Gerety. [Vedic Oral Tradition](https://academic.oup.com/reference/62357/reference-article-abstract/554520720).
+433. Michael Witzel. [The Vedas](https://academic.oup.com/reference/62357/reference-article-abstract/554511088).
+434. Oxford Bibliographies in Hinduism. [Brāhmaṇas and Śrautasūtras](https://academic.oup.com/reference/62357/reference-article-abstract/554512830).
+435. UNESCO. [Rigveda, Memory of the World Register](https://www.unesco.org/en/memory-world/rigveda).

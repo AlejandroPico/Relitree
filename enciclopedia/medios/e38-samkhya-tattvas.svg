@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="574" viewBox="0 0 900 574" role="img" aria-labelledby="tit desc">
+<title id="tit">Los veinticinco tattvas</title><desc id="desc">El cuadro cuenta tipos de principio. Puruṣa queda fuera de las derivaciones de prakṛti.</desc>
+<rect width="900" height="574" fill="#f8f6ef"/>
+<path d="M37 80H863" stroke="#33615a" stroke-width="2"/>
+<text x="39" y="58" fill="#22252c" font-family="Georgia, serif" font-size="29">Los veinticinco tattvas</text>
+<g stroke="#33615a" stroke-width="2" fill="none">
+<path d="M330 164v30m-5-7 5 7 5-7M330 264v30m-5-7 5 7 5-7M330 364v20H160v18m-5-7 5 7 5-7M330 384h170v18m-5-7 5 7 5-7M500 472v22m-5-7 5 7 5-7"/>
+</g>
+<rect x="220" y="100" width="220" height="64" fill="#e3ede8" stroke="#33615a"/>
+<text x="232" y="122" font-size="17" font-weight="bold" font-family="Arial, sans-serif" fill="#213730">Prakṛti</text>
+<text x="232" y="143" font-size="13" font-family="Arial, sans-serif" fill="#31463f">Naturaleza raíz</text>
+<rect x="220" y="200" width="220" height="64" fill="#e3ede8" stroke="#33615a"/>
+<text x="232" y="222" font-size="17" font-weight="bold" font-family="Arial, sans-serif" fill="#213730">Buddhi o mahat</text>
+<text x="232" y="243" font-size="13" font-family="Arial, sans-serif" fill="#31463f">Inteligencia</text>
+<rect x="220" y="300" width="220" height="64" fill="#e3ede8" stroke="#33615a"/>
+<text x="232" y="322" font-size="17" font-weight="bold" font-family="Arial, sans-serif" fill="#213730">Ahaṃkāra</text>
+<text x="232" y="343" font-size="13" font-family="Arial, sans-serif" fill="#31463f">Apropiación</text>
+<rect x="50" y="408" width="220" height="64" fill="#e3ede8" stroke="#33615a"/>
+<text x="62" y="430" font-size="17" font-weight="bold" font-family="Arial, sans-serif" fill="#213730">Once instrumentos</text>
+<text x="62" y="451" font-size="13" font-family="Arial, sans-serif" fill="#31463f">Cinco de percepción, cinco de</text>
+<text x="62" y="466" font-size="13" font-family="Arial, sans-serif" fill="#31463f">acción y manas</text>
+<rect x="390" y="408" width="220" height="64" fill="#e3ede8" stroke="#33615a"/>
+<text x="402" y="430" font-size="17" font-weight="bold" font-family="Arial, sans-serif" fill="#213730">Cinco tanmātras</text>
+<text x="402" y="451" font-size="13" font-family="Arial, sans-serif" fill="#31463f">Principios sutiles</text>
+<rect x="390" y="500" width="220" height="64" fill="#e3ede8" stroke="#33615a"/>
+<text x="402" y="522" font-size="17" font-weight="bold" font-family="Arial, sans-serif" fill="#213730">Cinco elementos</text>
+<text x="402" y="543" font-size="13" font-family="Arial, sans-serif" fill="#31463f">Principios manifiestos</text>
+<rect x="624" y="100" width="220" height="64" fill="#e3ede8" stroke="#33615a"/>
+<text x="636" y="122" font-size="17" font-weight="bold" font-family="Arial, sans-serif" fill="#213730">Puruṣa</text>
+<text x="636" y="143" font-size="13" font-family="Arial, sans-serif" fill="#31463f">Conciencia testigo</text>
+<text x="635" y="189" font-size="14" font-family="Arial, sans-serif" fill="#31463f">Fuera de la serie causal</text></svg>

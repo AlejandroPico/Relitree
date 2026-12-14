@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 6660
+palabras: 6696
 fuentes:
   - "https://academic.oup.com/book/50014/chapter-abstract/422709244"
   - "https://gretil.sub.uni-goettingen.de/gretil.htm"
@@ -415,6 +415,12 @@ fuentes:
   - "https://www.sikhcoalition.org/about-sikhs/faq/"
   - "https://www.sikhcoalition.org/resources/where-are-you-really-from-a-national-sikh-school-climate-report/"
   - "https://www.sikhcoalition.org/our-work/preventing-hate-and-discrimination/hate-crime-tracking-and-prevention/"
+  - "https://academic.oup.com/reference/62357/reference-article-abstract/554512830"
+  - "https://academic.oup.com/reference/62357/reference-article-abstract/554509559"
+  - "https://sacred-texts.com/hin/sbr/index.htm"
+  - "https://academic.oup.com/book/8791"
+  - "https://academic.oup.com/reference/62357/reference-article-abstract/554516735"
+  - "https://www.ndl.iitkgp.ac.in/ch_document/rbsi/rbsi/artefacts_196174216674_10151812464461675"
 ---
 
 # Simbología religiosa comparada
@@ -993,6 +999,8 @@ La lanza y el pavo real figuran entre los atributos de [[hinduismo/deidades-i/ka
 
 El *vajra* identifica la victoria de [[hinduismo/deidades-ii/indra-y-los-dioses-vedicos|Indra]] sobre Vṛtra. [[hinduismo/deidades-ii/agni-soma-y-surya|Agni y Sūrya]] permiten comparar el fuego mediador y el carro solar. El lazo de [[hinduismo/deidades-ii/varuna-mitra-y-los-adityas|Varuṇa]] expresa capacidad de sujetar y liberar. El búfalo acompaña ciertas representaciones de [[hinduismo/deidades-ii/yama-y-los-dioses-del-inframundo|Yama]]. [357, 358, 359, 360, 361, 362, 363]
 
+[[vedica|Religión védica]] sitúa los tres fuegos y el altar de ave dentro de ritos concretos. [[brahmanismo|Brahmanismo]] compara esos símbolos de uso con el cordón de iniciación y la imagen del poste sacrificial en una moneda gupta. [402, 403, 404, 405, 406, 407]
+
 ## Plantas de templo, hileras y portadas
 
 Un dintel de los [[hinduismo/deidades-ii/los-navagraha|Navagraha]] reúne los nueve grahas. En los [[hinduismo/deidades-ii/los-dikpala|Dikpala]], la orientación se coteja con monturas y atributos. Las [[hinduismo/deidades-ii/las-matrikas-y-diosas-madres|Matrikas]] suelen reconocerse por atributos compartidos con otros dioses y por el orden del panel. En las jambas, el *makara* y la tortuga ayudan a identificar a [[hinduismo/deidades-ii/rios-sagrados-ganga-yamuna-sarasvati|Gaṅgā y Yamunā]]. [364, 365, 366, 367, 368, 369, 370, 371]
@@ -1439,3 +1447,9 @@ En [[sijismo/estudios/practicas-y-festividades-sijs|Prácticas y festividades si
 399. The Sikh Coalition. [Preguntas y respuestas sobre el sijismo](https://www.sikhcoalition.org/about-sikhs/faq/).
 400. The Sikh Coalition. [Where Are You Really From? A National Sikh School Climate Report](https://www.sikhcoalition.org/resources/where-are-you-really-from-a-national-sikh-school-climate-report/).
 401. The Sikh Coalition. [Seguimiento y prevención de delitos de odio](https://www.sikhcoalition.org/our-work/preventing-hate-and-discrimination/hate-crime-tracking-and-prevention/).
+402. Oxford Bibliographies in Hinduism. [Brāhmaṇas and Śrautasūtras](https://academic.oup.com/reference/62357/reference-article-abstract/554512830).
+403. Oxford Bibliographies in Hinduism. [Śrauta Rites](https://academic.oup.com/reference/62357/reference-article-abstract/554509559).
+404. Julius Eggeling. [The Śatapatha Brāhmaṇa, traducción para Sacred Books of the East](https://sacred-texts.com/hin/sbr/index.htm).
+405. Patrick Olivelle, editor. [The Oxford History of Hinduism: Hindu Law](https://academic.oup.com/book/8791).
+406. Oxford Bibliographies in Hinduism. [Gṛhya Rites](https://academic.oup.com/reference/62357/reference-article-abstract/554516735).
+407. National Digital Library of India y British Museum. [Gold Coin: Samudragupta](https://www.ndl.iitkgp.ac.in/ch_document/rbsi/rbsi/artefacts_196174216674_10151812464461675).

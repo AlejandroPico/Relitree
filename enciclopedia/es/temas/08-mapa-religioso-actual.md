@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 6732
+palabras: 6770
 fuentes:
   - "https://www.pewresearch.org/religion/2025/06/09/hindu-population-change/"
   - "https://pluralism.org/hinduism"
@@ -449,6 +449,12 @@ fuentes:
   - "https://www.abs.gov.au/articles/religious-affiliation-australia"
   - "https://afersreligiosos.gencat.cat/ca/diversitat-religiosa/mapa-religios-de-catalunya/index.html"
   - "https://www.pbs.gov.pk/wp-content/uploads/census_tables/tables/table_9_national.pdf"
+  - "https://academic.oup.com/reference/62357/reference-article-abstract/554520720"
+  - "https://ich.unesco.org/en/RL/vedic-chanting-00062"
+  - "https://iep.utm.edu/sankhya/"
+  - "https://muse.jhu.edu/book/34476"
+  - "https://www.routledge.com/link/link/p/book/9780415648875"
+  - "https://cup.columbia.edu/book/unifying-hinduism/9780231149877/"
 ---
 
 # Mapa religioso actual: demografía y tendencias
@@ -1001,6 +1007,8 @@ En [[hanif|Hanifismo]] se localizan biografías atribuidas al Hiyaz y los contex
 
 Pew Research Center estima que en 2020 había cerca de 1.200 millones de hindúes, de los que aproximadamente el 95 % residía en la India. La estimación, publicada en 2025, mide afiliación religiosa y permite situar las comunidades de Nepal, Bangladés y las diásporas en el mismo año de referencia. Los censos y encuestas difieren en su capacidad para identificar corrientes internas. Véase [[hinduismo|El hinduismo por épocas]]. [363, 364]
 
+Las prácticas de recitación descritas en [[vedica|Religión védica]] se documentan por escuelas y comunidades. [[samkhya|Samkhya]] se difunde también como repertorio filosófico. Esos dos tipos de presencia se investigan con registros distintos de los censos generales de afiliación hindú. [432, 433, 434, 435, 436, 437]
+
 ## Población, adscripción social y tradición religiosa
 
 El estudio de [[hinduismo/fundamentos/castas-y-varnas|castas y varnas]] distingue el esquema de cuatro órdenes, las comunidades de nacimiento y las categorías oficiales de India. Una encuesta de identidad de casta y otra de pertenencia religiosa responden preguntas diferentes. Para combinar resultados es necesario indicar lugar, año, modo de identificación y población de referencia, especialmente cuando el estudio incluye varias religiones. [365, 366, 367]
@@ -1504,3 +1512,9 @@ El [[sijismo/estudios/el-templo-dorado|Templo Dorado]] es un centro de culto sit
 429. Australian Bureau of Statistics. [Religious Affiliation in Australia](https://www.abs.gov.au/articles/religious-affiliation-australia).
 430. Generalitat de Catalunya. [Mapa religiós de Catalunya](https://afersreligiosos.gencat.cat/ca/diversitat-religiosa/mapa-religios-de-catalunya/index.html).
 431. Pakistan Bureau of Statistics. [Population by Sex, Religion and Rural and Urban Areas, Census 2023](https://www.pbs.gov.pk/wp-content/uploads/census_tables/tables/table_9_national.pdf).
+432. Finnian M. M. Gerety. [Vedic Oral Tradition](https://academic.oup.com/reference/62357/reference-article-abstract/554520720).
+433. UNESCO. [Tradition of Vedic chanting](https://ich.unesco.org/en/RL/vedic-chanting-00062).
+434. Ferenc Ruzsa. [Sankhya](https://iep.utm.edu/sankhya/).
+435. Gerald James Larson y Ram Shankar Bhattacharya, editores. [Samkhya: A Dualist Tradition in Indian Philosophy](https://muse.jhu.edu/book/34476).
+436. Mikel Burley. [Classical Samkhya and Yoga: An Indian Metaphysics of Experience](https://www.routledge.com/link/link/p/book/9780415648875).
+437. Andrew J. Nicholson. [Unifying Hinduism: Philosophy and Identity in Indian Intellectual History](https://cup.columbia.edu/book/unifying-hinduism/9780231149877/).
