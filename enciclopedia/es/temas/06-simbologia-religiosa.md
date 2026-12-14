@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 6619
+palabras: 6660
 fuentes:
   - "https://academic.oup.com/book/50014/chapter-abstract/422709244"
   - "https://gretil.sub.uni-goettingen.de/gretil.htm"
@@ -410,6 +410,11 @@ fuentes:
   - "https://archive.sbp.org.pk/Museum/coins_sikhs.htm"
   - "https://www.rbi.org.in/scripts/mc_colonial.aspx"
   - "https://searchcollection.asianart.org/objects/14075/coin"
+  - "https://sgpc.net/wp-content/uploads/2025/06/Sikh-Rehat-Maryada-English-n.pdf"
+  - "https://pluralism.org/the-gurdwara"
+  - "https://www.sikhcoalition.org/about-sikhs/faq/"
+  - "https://www.sikhcoalition.org/resources/where-are-you-really-from-a-national-sikh-school-climate-report/"
+  - "https://www.sikhcoalition.org/our-work/preventing-hate-and-discrimination/hate-crime-tracking-and-prevention/"
 ---
 
 # Simbología religiosa comparada
@@ -1005,6 +1010,8 @@ Los relatos de [[sijismo/gurus/los-gurus-del-sexto-al-decimo|Hargobind]] recuerd
 
 Las acuñaciones estudiadas en [[sijismo/estudios/el-imperio-sij|El Imperio sij]] emplean ceca, fecha y leyendas alusivas a los gurús. Se pueden comparar una rupia de Amritsar catalogada por el Asian Art Museum y las series reunidas por el State Bank of Pakistan. El nombre asignado a una dinastía en una ficha numismática se distingue de lo que aparece escrito en el ejemplar. [393, 394, 395, 396]
 
+En [[sijismo/estudios/practicas-y-festividades-sijs|Prácticas y festividades sijs]], el *nishan sahib* señala el gurdwara y las cinco K corresponden a la disciplina de iniciación. [[sijismo/estudios/el-sijismo-hoy|El sijismo hoy]] muestra cómo la visibilidad de estos signos se trata en escuelas y espacios públicos de distintas diásporas. [397, 398, 399, 400, 401]
+
 ## Fuentes
 
 - The Metropolitan Museum of Art. [The Art of South and Southeast Asia: A Resource for Educators](https://resources.metmuseum.org/resources/metpublications/pdf/The_Art_of_South_and_Southeast_Asia_A_Resource_for_Educators.pdf). Apartados de iconografía budista.
@@ -1427,3 +1434,8 @@ Las acuñaciones estudiadas en [[sijismo/estudios/el-imperio-sij|El Imperio sij]
 394. State Bank of Pakistan Museum and Art Gallery. [Coins of the Sikhs](https://archive.sbp.org.pk/Museum/coins_sikhs.htm).
 395. Reserve Bank of India, Monetary Museum. [Coins of the Sikhs en sus colecciones coloniales](https://www.rbi.org.in/scripts/mc_colonial.aspx).
 396. Asian Art Museum, San Francisco. [Moneda de plata de Amritsar, 1800–1839](https://searchcollection.asianart.org/objects/14075/coin).
+397. Shiromani Gurdwara Parbandhak Committee. [Sikh Rehat Maryada, edición en inglés](https://sgpc.net/wp-content/uploads/2025/06/Sikh-Rehat-Maryada-English-n.pdf).
+398. The Pluralism Project, Harvard University. [The Gurdwara](https://pluralism.org/the-gurdwara).
+399. The Sikh Coalition. [Preguntas y respuestas sobre el sijismo](https://www.sikhcoalition.org/about-sikhs/faq/).
+400. The Sikh Coalition. [Where Are You Really From? A National Sikh School Climate Report](https://www.sikhcoalition.org/resources/where-are-you-really-from-a-national-sikh-school-climate-report/).
+401. The Sikh Coalition. [Seguimiento y prevención de delitos de odio](https://www.sikhcoalition.org/our-work/preventing-hate-and-discrimination/hate-crime-tracking-and-prevention/).

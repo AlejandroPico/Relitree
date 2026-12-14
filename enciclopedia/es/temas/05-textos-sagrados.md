@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 7132
+palabras: 7180
 fuentes:
   - "https://obnb.uk/p16707532-the-rigveda-the-earliest-religious-poetry-of-india"
   - "https://fid4sa-repository.ub.uni-heidelberg.de/110/1/VedicCanon_1997.pdf"
@@ -443,6 +443,10 @@ fuentes:
   - "https://pu.edu.pk/images/journal/history/PDF-FILES/12_58_2_21.pdf"
   - "https://pjhc.nihcr.edu.pk/wp-content/uploads/2020/09/6.-FINAL-20-07-20-Sarkar-e-Khalsa-Robina-and-Bilal-formated.pdf"
   - "https://pjss.puchd.ac.in/issues/pjss-vol-ix-2022.pdf#page=106"
+  - "https://sgpc.net/wp-content/uploads/2025/06/Sikh-Rehat-Maryada-English-n.pdf"
+  - "https://pluralism.org/the-gurdwara"
+  - "https://academic.oup.com/book/27793/chapter-abstract/198052841"
+  - "https://hs.sgpc.net/index.php/hsarchivehukamnama.php"
 ---
 
 # Textos sagrados del mundo comparados
@@ -1076,6 +1080,8 @@ La biografía de [[sijismo/gurus/guru-nanak|Nanak]] examina el Japji, el diálog
 
 Durante [[sijismo/estudios/el-imperio-sij|el Imperio sij]], el patronazgo del Harmandir Sahib sostuvo el espacio en el que se leía y cantaba la escritura. La crónica de corte en persa, las órdenes de concesión y las inscripciones de moneda documentan otras actividades del mismo gobierno. Citar una crónica para un nombramiento y el Gurú Granth Sahib para una composición preserva las funciones distintas del documento administrativo y del corpus sagrado. [417, 421, 422, 423, 424, 425, 426, 427]
 
+[[sijismo/estudios/practicas-y-festividades-sijs|Prácticas y festividades sijs]] sigue un servicio público desde el canto hasta el hukam y describe el lugar de la escritura en el nombre, el enlace matrimonial y la despedida. Las secuencias de lectura y las traducciones se pueden cotejar con el archivo de hukamnamas del Harmandir Sahib. [428, 429, 430, 431]
+
 ## Fuentes
 
 - UNESCO. [Tradition of Vedic chanting](https://ich.unesco.org/en/RL/vedic-chanting-00062).
@@ -1530,3 +1536,7 @@ Durante [[sijismo/estudios/el-imperio-sij|el Imperio sij]], el patronazgo del Ha
 425. Khola Cheema y Tohid Ahmad. [Maharaja Ranjit Singh, Court, and Culture of Lahore Darbar](https://pu.edu.pk/images/journal/history/PDF-FILES/12_58_2_21.pdf).
 426. Robina Shoeb y Muhammad Bilal. [Sarkar-e-Khalsa: Status and Role of Muslim Courtiers, 1799–1849](https://pjhc.nihcr.edu.pk/wp-content/uploads/2020/09/6.-FINAL-20-07-20-Sarkar-e-Khalsa-Robina-and-Bilal-formated.pdf).
 427. Panjab University, Panjab Journal of Sikh Studies. [Estudio de los dharmarth, concesiones religiosas de los gobiernos del Punyab](https://pjss.puchd.ac.in/issues/pjss-vol-ix-2022.pdf#page=106).
+428. Shiromani Gurdwara Parbandhak Committee. [Sikh Rehat Maryada, edición en inglés](https://sgpc.net/wp-content/uploads/2025/06/Sikh-Rehat-Maryada-English-n.pdf).
+429. The Pluralism Project, Harvard University. [The Gurdwara](https://pluralism.org/the-gurdwara).
+430. Charles M. Townsend. [Gurbani Kirtan and the Performance of Sikh Identity in California](https://academic.oup.com/book/27793/chapter-abstract/198052841).
+431. Shiromani Gurdwara Parbandhak Committee. [Archivo de hukamnamas del Harmandir Sahib](https://hs.sgpc.net/index.php/hsarchivehukamnama.php).

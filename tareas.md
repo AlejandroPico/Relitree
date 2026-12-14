@@ -4,6 +4,8 @@ El registro de entregas recoge el trabajo incorporado. Las fases pendientes deta
 
 ## Registro de entregas
 
+- [x] Relitree 1.8.68. Entrega 37.4 con [La partición de 1947 y 1984](enciclopedia/es/religiones/sijismo/estudios/la-particion-de-1947-y-1984.md), [Prácticas y festividades sijs](enciclopedia/es/religiones/sijismo/estudios/practicas-y-festividades-sijs.md), [El sijismo hoy](enciclopedia/es/religiones/sijismo/estudios/el-sijismo-hoy.md). Fase E37 completada. E01 actualizado en textos, simbología, calendarios, mapa, historiografía y glosario. La siguiente entrada es Religión védica (E38).
+
 - [x] Relitree 1.8.67. Entrega 37.3 con [El Imperio sij](enciclopedia/es/religiones/sijismo/estudios/el-imperio-sij.md). Nueve de doce artículos de E37. E01 actualizado en textos, simbología, calendarios, mapa, historiografía y glosario. La siguiente entrada es La partición de 1947 y 1984.
 
 - [x] Relitree 1.8.66. Entrega 37.2 con [El Gurú Granth Sahib](enciclopedia/es/religiones/sijismo/estudios/el-guru-granth-sahib.md), [El Templo Dorado](enciclopedia/es/religiones/sijismo/estudios/el-templo-dorado.md), [La Khalsa y los cinco símbolos](enciclopedia/es/religiones/sijismo/estudios/la-khalsa-y-los-cinco-simbolos.md), [Persecuciones y martirios sijs](enciclopedia/es/religiones/sijismo/estudios/persecuciones-y-martirios-sijs.md). Ocho de doce artículos de E37. E01 actualizado en textos, simbología, calendarios, mapa, historiografía y glosario. La siguiente entrada es El Imperio sij.

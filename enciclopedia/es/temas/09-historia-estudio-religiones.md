@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 6711
+palabras: 6749
 fuentes:
   - "https://fid4sa-repository.ub.uni-heidelberg.de/110/1/VedicCanon_1997.pdf"
   - "https://ich.unesco.org/en/RL/vedic-chanting-00062"
@@ -521,6 +521,11 @@ fuentes:
   - "https://pjhc.nihcr.edu.pk/wp-content/uploads/2020/09/6.-FINAL-20-07-20-Sarkar-e-Khalsa-Robina-and-Bilal-formated.pdf"
   - "https://books.google.com/books/about/Agrarian_System_of_the_Sikhs.html?id=HgIkyAEACAAJ"
   - "https://academic.oup.com/book/60796/chapter/528783454"
+  - "https://www.legislation.gov.uk/ukpga/Geo6/10-11/30/body/enacted"
+  - "https://doi.org/10.1080/17448720600779786"
+  - "https://www.dukeupress.edu/the-other-side-of-silence"
+  - "https://www.delhihighcourt.nic.in/web/sites/default/files/reports/nanavati-i_eng_0.pdf"
+  - "https://api.sci.gov.in/officereport/2018/48088/48088_2018_2019-01-14_10.html"
 ---
 
 # Historia del estudio de las religiones
@@ -1134,6 +1139,8 @@ El estudio del [[sijismo/estudios/el-guru-granth-sahib|Gurú Granth Sahib]] ampl
 
 [[sijismo/estudios/el-imperio-sij|El Imperio sij]] coteja el relato del Estado de Lahore de J. S. Grewal con la historia agraria de Indu Banga, las colecciones numismáticas y las reproducciones de los tratados de Amritsar de 1809 y 1846 y de Lahore de 1846. La crónica de corte, escrita en persa, permite seguir actos, embajadas y nombramientos con la perspectiva de sus escribas. La moneda y los archivos de tierras completan el examen mediante fuentes cuya finalidad original era diferente. [490, 491, 492, 493, 494, 495, 496, 497, 498, 499]
 
+[[sijismo/estudios/la-particion-de-1947-y-1984|La partición de 1947 y 1984]] relaciona los textos que fijaron la frontera con testimonios de quienes huyeron. Para 1984, el artículo identifica el alcance de los recuentos, las comisiones y la sentencia de Raj Nagar de 2018. [500, 501, 502, 503, 504]
+
 ## Fuentes
 
 - Talal Asad. [Genealogies of Religion](https://www.press.jhu.edu/books/title/1644/genealogies-religion). Johns Hopkins University Press, 1993.
@@ -1665,3 +1672,8 @@ El estudio del [[sijismo/estudios/el-guru-granth-sahib|Gurú Granth Sahib]] ampl
 497. Robina Shoeb y Muhammad Bilal. [Sarkar-e-Khalsa: Status and Role of Muslim Courtiers, 1799–1849](https://pjhc.nihcr.edu.pk/wp-content/uploads/2020/09/6.-FINAL-20-07-20-Sarkar-e-Khalsa-Robina-and-Bilal-formated.pdf).
 498. Indu Banga. [Agrarian System of the Sikhs: Late Eighteenth and Early Nineteenth Century](https://books.google.com/books/about/Agrarian_System_of_the_Sikhs.html?id=HgIkyAEACAAJ).
 499. Oxford Academic, Empire and the Peasant Proprietor. [Annexation of Punjab and Land Tenure](https://academic.oup.com/book/60796/chapter/528783454).
+500. UK Parliament. [Indian Independence Act 1947, texto promulgado](https://www.legislation.gov.uk/ukpga/Geo6/10-11/30/body/enacted).
+501. Ian Talbot. [Partition, memory and trauma: Voices of Punjabi refugee migrants in Lahore and Amritsar](https://doi.org/10.1080/17448720600779786).
+502. Urvashi Butalia. [The Other Side of Silence: Voices from the Partition of India](https://www.dukeupress.edu/the-other-side-of-silence).
+503. Comisión Nanavati. [Informe sobre la violencia de 1984, volumen I](https://www.delhihighcourt.nic.in/web/sites/default/files/reports/nanavati-i_eng_0.pdf).
+504. Tribunal Superior de Delhi. [Sentencia de 17 de diciembre de 2018 sobre los ataques de 1984 en Raj Nagar](https://api.sci.gov.in/officereport/2018/48088/48088_2018_2019-01-14_10.html).

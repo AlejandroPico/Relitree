@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 6687
+palabras: 6732
 fuentes:
   - "https://www.pewresearch.org/religion/2025/06/09/hindu-population-change/"
   - "https://pluralism.org/hinduism"
@@ -443,6 +443,12 @@ fuentes:
   - "https://ignca.gov.in/Asi_data/63964.pdf#page=184"
   - "https://ignca.gov.in/Asi_data/63964.pdf#page=189"
   - "https://academic.oup.com/book/60796/chapter/528783454"
+  - "https://www.legislation.gov.uk/ukpga/Geo6/10-11/30/body/enacted"
+  - "https://www.jstor.org/stable/40278723"
+  - "https://www.ncm.nic.in/home/pdf/statistical%20report/minority_population.pdf"
+  - "https://www.abs.gov.au/articles/religious-affiliation-australia"
+  - "https://afersreligiosos.gencat.cat/ca/diversitat-religiosa/mapa-religios-de-catalunya/index.html"
+  - "https://www.pbs.gov.pk/wp-content/uploads/census_tables/tables/table_9_national.pdf"
 ---
 
 # Mapa religioso actual: demografía y tendencias
@@ -1036,6 +1042,8 @@ El [[sijismo/estudios/el-templo-dorado|Templo Dorado]] es un centro de culto sit
 
 [[sijismo/estudios/el-imperio-sij|El Imperio sij]] reconstruye Lahore, Multán, Cachemira y Peshawar como sedes vinculadas en momentos y bajo arreglos de gobierno diferentes. Su extensión histórica no sirve para estimar la afiliación contemporánea. Los censos de India, Inglaterra y Gales o Canadá cuentan poblaciones con coberturas propias. Los tratados de 1809 y 1846 y la anexión de 1849 ofrecen coordenadas políticas de otro periodo. [409, 411, 419, 420, 421, 422, 423, 424, 425]
 
+[[sijismo/estudios/el-sijismo-hoy|El sijismo hoy]] incorpora los censos de India (2011), Canadá, Inglaterra y Gales y Australia (2021), y Pakistán (2023). Añade los directorios catalán y español para estudiar lugares de culto. [[sijismo/estudios/la-particion-de-1947-y-1984|La partición de 1947 y 1984]] documenta el desplazamiento que transformó la distribución del Punyab. [229, 408, 409, 411, 426, 427, 428, 429, 430, 431]
+
 ## Fuentes
 
 - Conrad Hackett y colaboradores. [How the Global Religious Landscape Changed From 2010 to 2020](https://www.pewresearch.org/religion/2025/06/09/how-the-global-religious-landscape-changed-from-2010-to-2020/). Pew Research Center, 2025.
@@ -1490,3 +1498,9 @@ El [[sijismo/estudios/el-templo-dorado|Templo Dorado]] es un centro de culto sit
 423. Indira Gandhi National Centre for the Arts, archivo digital. [Texto del Tratado de Lahore, celebrado el 9 de marzo de 1846](https://ignca.gov.in/Asi_data/63964.pdf#page=184).
 424. Indira Gandhi National Centre for the Arts, archivo digital. [Texto del Tratado de Amritsar, celebrado el 16 de marzo de 1846](https://ignca.gov.in/Asi_data/63964.pdf#page=189).
 425. Oxford Academic, Empire and the Peasant Proprietor. [Annexation of Punjab and Land Tenure](https://academic.oup.com/book/60796/chapter/528783454).
+426. UK Parliament. [Indian Independence Act 1947, texto promulgado](https://www.legislation.gov.uk/ukpga/Geo6/10-11/30/body/enacted).
+427. Prashant Bharadwaj, Asim Ijaz Khwaja y Atif Mian. [The Big March: Migratory Flows after the Partition of India](https://www.jstor.org/stable/40278723).
+428. National Commission for Minorities. [Minority Population by Religion, Census 2011](https://www.ncm.nic.in/home/pdf/statistical%20report/minority_population.pdf).
+429. Australian Bureau of Statistics. [Religious Affiliation in Australia](https://www.abs.gov.au/articles/religious-affiliation-australia).
+430. Generalitat de Catalunya. [Mapa religiós de Catalunya](https://afersreligiosos.gencat.cat/ca/diversitat-religiosa/mapa-religios-de-catalunya/index.html).
+431. Pakistan Bureau of Statistics. [Population by Sex, Religion and Rural and Urban Areas, Census 2023](https://www.pbs.gov.pk/wp-content/uploads/census_tables/tables/table_9_national.pdf).

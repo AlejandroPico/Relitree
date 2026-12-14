@@ -1,7 +1,7 @@
 ---
 estado: completo
 fase: E37
-palabras: 5102
+palabras: 5134
 orden: 4
 ficha_resumen: {"Primeros martirios de gurús": "Arjan (1606) y Tegh Bahadur (1675)", "Ghallugharas": "1746 y 1762", "Otros periodos estudiados": "Nankana Sahib, partición de 1947, Punjab y 1984, Oak Creek", "Fuentes": "Crónicas, archivos de reforma, informes y memoria oral"}
 fuentes:
@@ -63,6 +63,9 @@ fuentes:
   - "https://www.cambridge.org/core/books/abs/sikhs-of-the-punjab/sikh-empire-17991849/F392B4CF5D691DA781A20C00CCF5DC2A"
   - "https://doi.org/10.1002/9781118455074.wbeoe314"
   - "https://www.wallacecollection.org/explore/explore-in-depth/the-sikh-empire/"
+  - "https://www.delhihighcourt.nic.in/web/sites/default/files/reports/nanavati-i_eng_0.pdf"
+  - "https://api.sci.gov.in/officereport/2018/48088/48088_2018_2019-01-14_10.html"
+  - "https://www.pudr.org/publications/delhi-1984-the-long-aftermath-41-years-of-criminal-injustice-apathy-and-struggle-of-survivors/"
 ---
 
 # Persecuciones y martirios sijs
@@ -222,6 +225,8 @@ La escala del episodio de 1947 requiere fuentes de dimensiones diversas. Una est
   <figcaption>Las investigaciones sobre la operación de junio y la violencia de noviembre de 1984 estudian hechos distintos. Elaboración de Relitree. [6, 20, 22, 24, 49, 51, 52]</figcaption>
 </figure>
 
+El estudio [[sijismo/estudios/la-particion-de-1947-y-1984|La partición de 1947 y 1984]] sigue las fuentes y el alcance geográfico de los recuentos. Analiza el informe Nanavati y la documentación judicial de los ataques de Raj Nagar. [59, 60, 61]
+
 ### El complejo de Amritsar
 
 En junio de 1984, el ejército indio entró en el complejo del Templo Dorado en la Operación Blue Star con el objetivo declarado de desalojar a militantes armados dirigidos por Jarnail Singh Bhindranwale y otros dirigentes. Murieron militares, militantes y personas presentes en el recinto. El Akal Takht sufrió daños severos. Las fuentes de gobierno, organizaciones de derechos humanos y testigos discrepan sobre cifras y clasificación de víctimas. La historia arquitectónica documenta daños y reconstrucción. El testimonio de asistentes registra qué vivieron quienes conocían el templo sobre todo como lugar de culto. [11, 19, 20, 40, 51, 52, 53]
@@ -328,3 +333,6 @@ Una práctica de lectura especialmente útil consiste en anotar, junto al nombre
 56. J. S. Grewal. [The Sikh empire, 1799–1849](https://www.cambridge.org/core/books/abs/sikhs-of-the-punjab/sikh-empire-17991849/F392B4CF5D691DA781A20C00CCF5DC2A).
 57. Wiley, The Encyclopedia of Empire. [Sikh Empire](https://doi.org/10.1002/9781118455074.wbeoe314).
 58. The Wallace Collection. [Exploring the Sikh Empire](https://www.wallacecollection.org/explore/explore-in-depth/the-sikh-empire/).
+59. Comisión Nanavati. [Informe sobre la violencia de 1984, volumen I](https://www.delhihighcourt.nic.in/web/sites/default/files/reports/nanavati-i_eng_0.pdf).
+60. Tribunal Superior de Delhi. [Sentencia de 17 de diciembre de 2018 sobre los ataques de 1984 en Raj Nagar](https://api.sci.gov.in/officereport/2018/48088/48088_2018_2019-01-14_10.html).
+61. People's Union for Democratic Rights. [Delhi 1984: The Long Aftermath](https://www.pudr.org/publications/delhi-1984-the-long-aftermath-41-years-of-criminal-injustice-apathy-and-struggle-of-survivors/).

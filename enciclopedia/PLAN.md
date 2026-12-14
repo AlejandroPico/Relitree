@@ -719,18 +719,20 @@ Las primeras entregas cubren los movimientos judíos modernos. Los Saduceos se s
 
 **Entrega 37.3.** Relitree 1.8.67. Nueve de doce artículos completos. El Imperio sij y actualización de los seis temas comparativos de E01.
 
-- [x] [Sijismo (artículo principal)](es/religiones/sijismo.md). 10.181 palabras de cuerpo y 10 figuras documentadas.
+**Entrega 37.4.** Relitree 1.8.68. Fase completada con doce artículos. Se publican los tres estudios de cierre, con cuatro figuras por artículo, y se actualizan los seis temas comparativos de E01.
+
+- [x] [Sijismo (artículo principal)](es/religiones/sijismo.md). 10.246 palabras de cuerpo y 10 figuras documentadas.
 - [x] [Gurú Nanak](es/religiones/sijismo/gurus/guru-nanak.md). 5.038 palabras de cuerpo y 4 figuras documentadas.
 - [x] [Los gurús del segundo al quinto](es/religiones/sijismo/gurus/los-gurus-del-segundo-al-quinto.md). 5.084 palabras de cuerpo y 4 figuras documentadas.
 - [x] [Los gurús del sexto al décimo](es/religiones/sijismo/gurus/los-gurus-del-sexto-al-decimo.md). 5.057 palabras de cuerpo y 4 figuras documentadas.
-- [x] [El Gurú Granth Sahib](es/religiones/sijismo/estudios/el-guru-granth-sahib.md). 5.031 palabras de cuerpo y 4 figuras documentadas.
-- [x] [El Templo Dorado](es/religiones/sijismo/estudios/el-templo-dorado.md). 5.097 palabras de cuerpo y 4 figuras documentadas.
+- [x] [El Gurú Granth Sahib](es/religiones/sijismo/estudios/el-guru-granth-sahib.md). 5.059 palabras de cuerpo y 4 figuras documentadas.
+- [x] [El Templo Dorado](es/religiones/sijismo/estudios/el-templo-dorado.md). 5.132 palabras de cuerpo y 4 figuras documentadas.
 - [x] [La Khalsa y los cinco símbolos](es/religiones/sijismo/estudios/la-khalsa-y-los-cinco-simbolos.md). 5.062 palabras de cuerpo y 4 figuras documentadas.
-- [x] [Persecuciones y martirios sijs](es/religiones/sijismo/estudios/persecuciones-y-martirios-sijs.md). 5.102 palabras de cuerpo y 4 figuras documentadas.
+- [x] [Persecuciones y martirios sijs](es/religiones/sijismo/estudios/persecuciones-y-martirios-sijs.md). 5.134 palabras de cuerpo y 4 figuras documentadas.
 - [x] [El Imperio sij](es/religiones/sijismo/estudios/el-imperio-sij.md). 5.048 palabras de cuerpo y 4 figuras documentadas.
-- La partición de 1947 y 1984
-- Prácticas y festividades sijs
-- El sijismo hoy
+- [x] [La partición de 1947 y 1984](es/religiones/sijismo/estudios/la-particion-de-1947-y-1984.md). 5.070 palabras de cuerpo y 4 figuras documentadas.
+- [x] [Prácticas y festividades sijs](es/religiones/sijismo/estudios/practicas-y-festividades-sijs.md). 5.096 palabras de cuerpo y 4 figuras documentadas.
+- [x] [El sijismo hoy](es/religiones/sijismo/estudios/el-sijismo-hoy.md). 5.089 palabras de cuerpo y 4 figuras documentadas.
 
 ## Fase E38 · Hinduismo y sijismo · tradiciones (1/4)
 

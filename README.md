@@ -1,5 +1,9 @@
 # Relitree
 
+**Versión 1.8.68**
+
+La entrega 37.4 completa los doce artículos de Sijismo. Publica La partición de 1947 y 1984, Prácticas y festividades sijs y El sijismo hoy, con doce figuras y enlaces desde los seis temas comparativos de E01.
+
 **Versión 1.8.67**
 
 La entrega 37.3 publica El Imperio sij, con la corte de Lahore, las provincias de Ranjit Singh, las guerras anglosijs y la anexión de 1849. Incorpora cuatro figuras, amplía los seis temas comparativos de E01 y reúne nueve de los doce artículos de Sijismo.

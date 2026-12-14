@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="256" viewBox="0 0 900 256" role="img" aria-labelledby="tit desc">
+<title id="tit">Junio y noviembre de 1984</title><desc id="desc">La operación militar en Amritsar y los ataques antisijs de noviembre ocurrieron en lugares y circunstancias distintos.</desc>
+<rect width="900" height="256" fill="#f8f6ef"/>
+<path d="M37 80H863" stroke="#74513d" stroke-width="2"/>
+<text x="39" y="58" fill="#22252c" font-family="Georgia, serif" font-size="29">Junio y noviembre de 1984</text>
+<path d="M40 104v122" stroke="#74513d" stroke-width="3"/>
+<text x="52" y="121" fill="#74513d" font-family="Arial, sans-serif" font-size="13" font-weight="bold">JUNIO</text>
+<text x="52" y="150" fill="#22252c" font-family="Georgia, serif" font-size="18">Operación Blue Star</text>
+<text x="52" y="174" fill="#373a45" font-family="Arial, sans-serif" font-size="15">El Ejército entra en el</text>
+<text x="52" y="191" fill="#373a45" font-family="Arial, sans-serif" font-size="15">complejo de Amritsar.</text>
+<path d="M320 104v122" stroke="#74513d" stroke-width="3"/>
+<text x="332" y="121" fill="#74513d" font-family="Arial, sans-serif" font-size="13" font-weight="bold">31 OCTUBRE</text>
+<text x="332" y="150" fill="#22252c" font-family="Georgia, serif" font-size="18">Asesinato de Indira</text>
+<text x="332" y="169" fill="#22252c" font-family="Georgia, serif" font-size="18">Gandhi</text>
+<text x="332" y="193" fill="#373a45" font-family="Arial, sans-serif" font-size="15">Dos miembros de su escolta la</text>
+<text x="332" y="210" fill="#373a45" font-family="Arial, sans-serif" font-size="15">matan.</text>
+<path d="M600 104v122" stroke="#74513d" stroke-width="3"/>
+<text x="612" y="121" fill="#74513d" font-family="Arial, sans-serif" font-size="13" font-weight="bold">NOVIEMBRE</text>
+<text x="612" y="150" fill="#22252c" font-family="Georgia, serif" font-size="18">Ataques antisijs</text>
+<text x="612" y="174" fill="#373a45" font-family="Arial, sans-serif" font-size="15">Delhi y otras ciudades sufren</text>
+<text x="612" y="191" fill="#373a45" font-family="Arial, sans-serif" font-size="15">ataques.</text>
+</svg>

@@ -1,7 +1,7 @@
 ---
 estado: completo
 fase: E37
-palabras: 5097
+palabras: 5132
 orden: 2
 ficha_resumen: {"Nombre": "Harmandir Sahib o Darbar Sahib", "Lugar": "Amritsar, Punyab indio", "Instalación del Adi Granth": "1604", "Conjunto": "Estanque, santuario, Akal Takht y langar"}
 fuentes:
@@ -51,6 +51,10 @@ fuentes:
   - "https://www.wallacecollection.org/explore/explore-in-depth/the-sikh-empire/the-lahore-durbar-the-court-of-lahore/"
   - "https://pu.edu.pk/images/journal/history/PDF-FILES/12_58_2_21.pdf"
   - "https://pjss.puchd.ac.in/issues/pjss-vol-ix-2022.pdf#page=106"
+  - "https://www.gov.uk/government/publications/alleged-uk-link-to-operation-at-sri-harmandir-sahib-amritsar-1984"
+  - "https://www.delhihighcourt.nic.in/web/sites/default/files/reports/nanavati-i_eng_0.pdf"
+  - "https://api.sci.gov.in/officereport/2018/48088/48088_2018_2019-01-14_10.html"
+  - "https://elibrary.sansad.in/items/df5b9cb9-e7cd-4672-9d2f-f453de504988/full"
 ---
 
 # El Templo Dorado
@@ -181,6 +185,8 @@ Los administradores de un recinto toman decisiones sobre personal, accesos, obra
 
 ## 1984, daños y autoridad de la reconstrucción
 
+[[sijismo/estudios/la-particion-de-1947-y-1984|La partición de 1947 y 1984]] sitúa los daños de junio en el complejo de Amritsar y abre una cronología propia para los ataques antisijs de noviembre, sus recuentos en Delhi y los procesos judiciales. [47, 48, 49, 50]
+
 ### La intervención de junio
 
 Entre los primeros días de junio de 1984, el ejército indio entró en el conjunto durante la Operación Blue Star. El objetivo declarado era desalojar a Jarnail Singh Bhindranwale y fuerzas armadas congregadas allí. Hubo muertos entre militantes, militares y personas presentes que acudían al complejo. Las fuentes discrepan sobre cifras y clasificación de víctimas. El Akal Takht sufrió daños severos. Los documentos de la intervención, fotografías, informes de derechos humanos y testimonios se deben leer con atención a qué parte del conjunto describen y a cómo obtuvieron datos sobre quienes estaban allí. [7, 13, 14, 33, 41, 42]
@@ -296,3 +302,7 @@ La visita nocturna ofrece otro ejemplo. El reflejo y la iluminación cambian la 
 44. The Wallace Collection. [The Lahore Durbar: The Court of Lahore](https://www.wallacecollection.org/explore/explore-in-depth/the-sikh-empire/the-lahore-durbar-the-court-of-lahore/).
 45. Khola Cheema y Tohid Ahmad. [Maharaja Ranjit Singh, Court, and Culture of Lahore Darbar](https://pu.edu.pk/images/journal/history/PDF-FILES/12_58_2_21.pdf).
 46. Panjab University, Panjab Journal of Sikh Studies. [Estudio de los dharmarth, concesiones religiosas de los gobiernos del Punyab](https://pjss.puchd.ac.in/issues/pjss-vol-ix-2022.pdf#page=106).
+47. UK Cabinet Office. [Alleged UK link to operation at Sri Harmandir Sahib, Amritsar 1984](https://www.gov.uk/government/publications/alleged-uk-link-to-operation-at-sri-harmandir-sahib-amritsar-1984).
+48. Comisión Nanavati. [Informe sobre la violencia de 1984, volumen I](https://www.delhihighcourt.nic.in/web/sites/default/files/reports/nanavati-i_eng_0.pdf).
+49. Tribunal Superior de Delhi. [Sentencia de 17 de diciembre de 2018 sobre los ataques de 1984 en Raj Nagar](https://api.sci.gov.in/officereport/2018/48088/48088_2018_2019-01-14_10.html).
+50. Parlamento de la India. [Debate sobre el Libro blanco relativo al Punyab](https://elibrary.sansad.in/items/df5b9cb9-e7cd-4672-9d2f-f453de504988/full).

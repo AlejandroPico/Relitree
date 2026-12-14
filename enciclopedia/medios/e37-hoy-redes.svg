@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="256" viewBox="0 0 900 256" role="img" aria-labelledby="tit desc">
+<title id="tit">Migraciones y redes sijs</title><desc id="desc">Estas rutas y vínculos coexistieron. Cada comunidad local conserva su propia cronología.</desc>
+<rect width="900" height="256" fill="#f8f6ef"/>
+<path d="M37 80H863" stroke="#355b76" stroke-width="2"/>
+<text x="39" y="58" fill="#22252c" font-family="Georgia, serif" font-size="29">Migraciones y redes sijs</text>
+<path d="M40 104v122" stroke="#355b76" stroke-width="3"/>
+<text x="52" y="121" fill="#355b76" font-family="Arial, sans-serif" font-size="13" font-weight="bold">SIGLOS XIX Y XX</text>
+<text x="52" y="150" fill="#22252c" font-family="Georgia, serif" font-size="18">Circuitos imperiales</text>
+<text x="52" y="174" fill="#373a45" font-family="Arial, sans-serif" font-size="15">Trabajo y formación de</text>
+<text x="52" y="191" fill="#373a45" font-family="Arial, sans-serif" font-size="15">asociaciones.</text>
+<path d="M320 104v122" stroke="#355b76" stroke-width="3"/>
+<text x="332" y="121" fill="#355b76" font-family="Arial, sans-serif" font-size="13" font-weight="bold">DESPUÉS DE 1947</text>
+<text x="332" y="150" fill="#22252c" font-family="Georgia, serif" font-size="18">Nuevos asentamientos</text>
+<text x="332" y="174" fill="#373a45" font-family="Arial, sans-serif" font-size="15">Migración familiar y laboral.</text>
+<path d="M600 104v122" stroke="#355b76" stroke-width="3"/>
+<text x="612" y="121" fill="#355b76" font-family="Arial, sans-serif" font-size="13" font-weight="bold">EN LA ACTUALIDAD</text>
+<text x="612" y="150" fill="#22252c" font-family="Georgia, serif" font-size="18">Redes transnacionales</text>
+<text x="612" y="174" fill="#373a45" font-family="Arial, sans-serif" font-size="15">Viajes, enseñanza y circulación</text>
+<text x="612" y="191" fill="#373a45" font-family="Arial, sans-serif" font-size="15">de recursos.</text>
+</svg>

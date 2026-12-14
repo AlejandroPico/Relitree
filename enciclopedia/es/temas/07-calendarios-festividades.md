@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 6485
+palabras: 6526
 fuentes:
   - "https://books.google.com/books?vid=ISBN0521438780"
   - "https://academic.oup.com/book/36659"
@@ -381,6 +381,9 @@ fuentes:
   - "https://archive.sbp.org.pk/Museum/coins_sikhs.htm"
   - "https://library.gurmat.info/download/history-of-the-sikhs-the-sikh-lion-of-lahore-maharaja-ranjit-singh-1799-1839-volume-5-hari-ram-gupta.pdf"
   - "https://www.wallacecollection.org/explore/explore-in-depth/the-sikh-empire/the-lahore-durbar-the-court-of-lahore/maharaja-ranjit-singh-lion-of-the-punjab/"
+  - "https://globalsikhcouncil.org/sikh-calendar/"
+  - "https://hs.sgpc.net/upcoming/calendar.php"
+  - "https://utsav.gov.in/public/view-event/hola-mohalla-mela-2025"
 ---
 
 # Calendarios y festividades del mundo
@@ -984,6 +987,8 @@ La [[sijismo/estudios/la-khalsa-y-los-cinco-simbolos|fundación de la Khalsa]] e
 
 La proclamación de Ranjit Singh como maharajá en 1801 ofrece un uso político de la reunión en torno a Vaisakhi. El artículo [[sijismo/estudios/el-imperio-sij|El Imperio sij]] sitúa ese acto después de la ocupación de Lahore de 1799. Se trata de un hito de fundación monárquica que se identifica por su año y contexto, mientras la conmemoración de la Khalsa remite al acto de Anandpur de 1699 y al calendario litúrgico de cada reunión. [360, 365, 366, 367, 368, 369]
 
+[[sijismo/estudios/practicas-y-festividades-sijs|Prácticas y festividades sijs]] distingue el calendario publicado por la SGPC, la propuesta Mool Nanakshahi y la convocatoria local. La SGPC situó Vaisakhi el 14 de abril en 2026. Conviene conservar el año y el calendario cuando se cite esa equivalencia. [370, 371, 372]
+
 ## Fuentes
 
 - U.S. Naval Observatory. [Introduction to Calendars](https://aa.usno.navy.mil/faq/calendars).
@@ -1378,3 +1383,6 @@ La proclamación de Ranjit Singh como maharajá en 1801 ofrece un uso político 
 367. State Bank of Pakistan Museum and Art Gallery. [Coins of the Sikhs](https://archive.sbp.org.pk/Museum/coins_sikhs.htm).
 368. Hari Ram Gupta. [History of the Sikhs, vol. 5, The Sikh Lion of Lahore, 1799–1839](https://library.gurmat.info/download/history-of-the-sikhs-the-sikh-lion-of-lahore-maharaja-ranjit-singh-1799-1839-volume-5-hari-ram-gupta.pdf).
 369. The Wallace Collection. [Maharaja Ranjit Singh: Lion of the Punjab](https://www.wallacecollection.org/explore/explore-in-depth/the-sikh-empire/the-lahore-durbar-the-court-of-lahore/maharaja-ranjit-singh-lion-of-the-punjab/).
+370. Global Sikh Council. [The Sikh Calendar, Mool Nanakshahi](https://globalsikhcouncil.org/sikh-calendar/).
+371. Shiromani Gurdwara Parbandhak Committee. [Calendario de observancias del año nanakshahi 558](https://hs.sgpc.net/upcoming/calendar.php).
+372. Ministerio de Turismo de la India. [Hola Mohalla Mela 2025](https://utsav.gov.in/public/view-event/hola-mohalla-mela-2025).

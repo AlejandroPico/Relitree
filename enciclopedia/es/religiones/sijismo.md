@@ -1,7 +1,7 @@
 ---
 estado: completo
 fase: E37
-palabras: 10181
+palabras: 10246
 ficha_resumen: {"Origen": "Punyab, finales del siglo XV", "Primer gurú": "Nanak, 1469–1539", "Gurú permanente": "Gurú Granth Sahib, reconocido desde 1708", "Vida comunitaria": "Gurdwara, canto devocional, langar y sevā"}
 fuentes:
   - "https://doi.org/10.1017/CHOL9780521268844"
@@ -67,6 +67,22 @@ fuentes:
   - "https://searchcollection.asianart.org/objects/14075/coin"
   - "https://www.nam.ac.uk/explore/first-sikh-war"
   - "https://www.nam.ac.uk/explore/second-sikh-war"
+  - "https://www.legislation.gov.uk/ukpga/Geo6/10-11/30/body/enacted"
+  - "https://doi.org/10.1080/17448720600779786"
+  - "https://www.hrw.org/reports/INDIA918.PDF"
+  - "https://www.gov.uk/government/publications/alleged-uk-link-to-operation-at-sri-harmandir-sahib-amritsar-1984"
+  - "https://www.delhihighcourt.nic.in/web/sites/default/files/reports/nanavati-i_eng_0.pdf"
+  - "https://api.sci.gov.in/officereport/2018/48088/48088_2018_2019-01-14_10.html"
+  - "https://sgpc.net/wp-content/uploads/2025/06/Sikh-Rehat-Maryada-English-n.pdf"
+  - "https://pluralism.org/the-gurdwara"
+  - "https://pluralism.org/langar-the-communal-meal"
+  - "https://globalsikhcouncil.org/sikh-calendar/"
+  - "https://hs.sgpc.net/upcoming/calendar.php"
+  - "https://www.abs.gov.au/articles/religious-affiliation-australia"
+  - "https://afersreligiosos.gencat.cat/ca/diversitat-religiosa/mapa-religios-de-catalunya/index.html"
+  - "https://datos.gob.es/es/catalogo/ea0040811-directorio-de-lugares-de-culto-observatorio-del-pluralismo-religioso-en-espana"
+  - "https://www.pbs.gov.pk/wp-content/uploads/census_tables/tables/table_9_national.pdf"
+  - "https://dra.revistas.csic.es/index.php/dra/article/view/903"
 ---
 
 # Sijismo
@@ -406,6 +422,12 @@ El trabajo de J. S. Grewal sitúa las obras de los gurús y las instituciones en
 
 [[sijismo/estudios/el-imperio-sij|El Imperio sij]] sigue el tránsito de las misls a la corte de Lahore, la expansión hacia Multán, Cachemira y Peshawar, y la anexión por la Compañía de las Indias Orientales en 1849. Incluye la administración, la moneda y el patronazgo de Ranjit Singh. [30, 31, 51, 59, 60, 61, 62, 63]
 
+[[sijismo/estudios/la-particion-de-1947-y-1984|La partición de 1947 y 1984]] estudia el desplazamiento del Punyab, la operación de junio en Amritsar y los ataques antisijs de noviembre. [64, 65, 66, 67, 68, 69]
+
+[[sijismo/estudios/practicas-y-festividades-sijs|Prácticas y festividades sijs]] sigue las oraciones, la reunión de culto, el servicio comunitario y el calendario. [70, 71, 72, 73, 74]
+
+[[sijismo/estudios/el-sijismo-hoy|El sijismo hoy]] recorre el Punyab y la diáspora mediante censos, estudios de comunidad y directorios de culto, con un apartado sobre Cataluña y España. [23, 39, 41, 75, 76, 77, 78, 79]
+
 ## Un caso de continuidad entre territorios
 
 ### Una lectura en Amritsar y otra en Cataluña
@@ -493,3 +515,19 @@ Para profundizar en el origen de la red, una ruta de lectura sigue primero los p
 61. Asian Art Museum, San Francisco. [Moneda de plata de Amritsar, 1800–1839](https://searchcollection.asianart.org/objects/14075/coin).
 62. National Army Museum, Reino Unido. [First Sikh War, 1845–1846](https://www.nam.ac.uk/explore/first-sikh-war).
 63. National Army Museum, Reino Unido. [Second Sikh War, 1848–1849](https://www.nam.ac.uk/explore/second-sikh-war).
+64. UK Parliament. [Indian Independence Act 1947, texto promulgado](https://www.legislation.gov.uk/ukpga/Geo6/10-11/30/body/enacted).
+65. Ian Talbot. [Partition, memory and trauma: Voices of Punjabi refugee migrants in Lahore and Amritsar](https://doi.org/10.1080/17448720600779786).
+66. Human Rights Watch. [Punjab in Crisis](https://www.hrw.org/reports/INDIA918.PDF).
+67. UK Cabinet Office. [Alleged UK link to operation at Sri Harmandir Sahib, Amritsar 1984](https://www.gov.uk/government/publications/alleged-uk-link-to-operation-at-sri-harmandir-sahib-amritsar-1984).
+68. Comisión Nanavati. [Informe sobre la violencia de 1984, volumen I](https://www.delhihighcourt.nic.in/web/sites/default/files/reports/nanavati-i_eng_0.pdf).
+69. Tribunal Superior de Delhi. [Sentencia de 17 de diciembre de 2018 sobre los ataques de 1984 en Raj Nagar](https://api.sci.gov.in/officereport/2018/48088/48088_2018_2019-01-14_10.html).
+70. Shiromani Gurdwara Parbandhak Committee. [Sikh Rehat Maryada, edición en inglés](https://sgpc.net/wp-content/uploads/2025/06/Sikh-Rehat-Maryada-English-n.pdf).
+71. The Pluralism Project, Harvard University. [The Gurdwara](https://pluralism.org/the-gurdwara).
+72. The Pluralism Project, Harvard University. [Langar: The Communal Meal](https://pluralism.org/langar-the-communal-meal).
+73. Global Sikh Council. [The Sikh Calendar, Mool Nanakshahi](https://globalsikhcouncil.org/sikh-calendar/).
+74. Shiromani Gurdwara Parbandhak Committee. [Calendario de observancias del año nanakshahi 558](https://hs.sgpc.net/upcoming/calendar.php).
+75. Australian Bureau of Statistics. [Religious Affiliation in Australia](https://www.abs.gov.au/articles/religious-affiliation-australia).
+76. Generalitat de Catalunya. [Mapa religiós de Catalunya](https://afersreligiosos.gencat.cat/ca/diversitat-religiosa/mapa-religios-de-catalunya/index.html).
+77. Observatorio del Pluralismo Religioso en España. [Directorio de lugares de culto](https://datos.gob.es/es/catalogo/ea0040811-directorio-de-lugares-de-culto-observatorio-del-pluralismo-religioso-en-espana).
+78. Pakistan Bureau of Statistics. [Population by Sex, Religion and Rural and Urban Areas, Census 2023](https://www.pbs.gov.pk/wp-content/uploads/census_tables/tables/table_9_national.pdf).
+79. Sandra Santos-Fraile. [Los sijs en Barcelona, estudio etnográfico](https://dra.revistas.csic.es/index.php/dra/article/view/903).

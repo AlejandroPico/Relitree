@@ -1,7 +1,7 @@
 ---
 estado: completo
 fase: E37
-palabras: 5031
+palabras: 5059
 orden: 1
 ficha_resumen: {"Compilación de 1604": "Gurú Arjan, en Amritsar", "Autoridad": "Gurú permanente desde 1708", "Edición estándar": "1.430 ang; 31 rāgs principales", "Usos": "Kīrtan, hukamnama, recitación y ceremonias de vida"}
 fuentes:
@@ -38,6 +38,9 @@ fuentes:
   - "https://academic.oup.com/edited-volume/34369/chapter-abstract/291499834"
   - "https://new.sgpc.net/sri-harmandir-sahib/"
   - "https://whc.unesco.org/en/tentativelists/1858/"
+  - "https://sgpc.net/wp-content/uploads/2025/06/Sikh-Rehat-Maryada-English-n.pdf"
+  - "https://pluralism.org/the-gurdwara"
+  - "https://hs.sgpc.net/index.php/hsarchivehukamnama.php"
 ---
 
 # El Gurú Granth Sahib
@@ -183,6 +186,8 @@ Los ritos de vida tienen vínculos específicos con la escritura. Al dar un nomb
 
 ## Edición, traducción y lectura pública
 
+[[sijismo/estudios/practicas-y-festividades-sijs|Prácticas y festividades sijs]] describe cuándo se lee un pasaje como hukam, cómo se comparte en una congregación y qué papel cumple la escritura en las ceremonias familiares. [34, 35, 36]
+
 ### Del manuscrito a la página común
 
 En la segunda mitad del siglo XIX se multiplicaron las ediciones impresas. La imprenta aumentó la posibilidad de consultar una misma disposición del corpus en gurdwaras separados y de difundir comentarios destinados a la enseñanza. La historia de esta difusión incluye decisiones sobre separación de palabras, ortografía, paginación y composición de los volúmenes. La página estándar se fue convirtiendo en coordenada común. Su uso contemporáneo facilita encontrar un texto de memoria, mientras el examen de manuscritos sigue siendo imprescindible para preguntar cómo llegó el repertorio a adoptar su forma recibida. [1, 2, 17, 26, 28]
@@ -252,3 +257,6 @@ El vocabulario de esta historia se puede usar como guía de lectura. «Canon» s
 31. Pashaura Singh. [The Guru Granth Sahib, en The Oxford Handbook of Sikh Studies](https://academic.oup.com/edited-volume/34369/chapter-abstract/291499834).
 32. Shiromani Gurdwara Parbandhak Committee. [Sri Harmandir Sahib](https://new.sgpc.net/sri-harmandir-sahib/).
 33. UNESCO, Centro del Patrimonio Mundial. [Sri Harimandir Sahib, Amritsar, Punjab, lista indicativa](https://whc.unesco.org/en/tentativelists/1858/).
+34. Shiromani Gurdwara Parbandhak Committee. [Sikh Rehat Maryada, edición en inglés](https://sgpc.net/wp-content/uploads/2025/06/Sikh-Rehat-Maryada-English-n.pdf).
+35. The Pluralism Project, Harvard University. [The Gurdwara](https://pluralism.org/the-gurdwara).
+36. Shiromani Gurdwara Parbandhak Committee. [Archivo de hukamnamas del Harmandir Sahib](https://hs.sgpc.net/index.php/hsarchivehukamnama.php).

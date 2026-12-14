@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 6858
+palabras: 6904
 fuentes:
   - "https://fid4sa-repository.ub.uni-heidelberg.de/110/1/VedicCanon_1997.pdf"
   - "https://vedicheritage.gov.in/introduction/"
@@ -475,6 +475,12 @@ fuentes:
   - "https://library.gurmat.info/download/history-of-the-sikhs-the-sikh-lion-of-lahore-maharaja-ranjit-singh-1799-1839-volume-5-hari-ram-gupta.pdf"
   - "https://books.google.com/books/about/Agrarian_System_of_the_Sikhs.html?id=HgIkyAEACAAJ"
   - "https://pjss.puchd.ac.in/issues/pjss-vol-ix-2022.pdf#page=106"
+  - "https://sgpc.net/wp-content/uploads/2025/06/Sikh-Rehat-Maryada-English-n.pdf"
+  - "https://pluralism.org/the-gurdwara"
+  - "https://pluralism.org/langar-the-communal-meal"
+  - "https://academic.oup.com/book/27793/chapter-abstract/198052841"
+  - "https://hs.sgpc.net/index.php/hsarchivehukamnama.php"
+  - "https://dra.revistas.csic.es/index.php/dra/article/view/903"
 ---
 
 # Glosario general
@@ -1214,6 +1220,8 @@ En [[hinduismo/deidades-i/brahma-y-sarasvati|Brahma y Sarasvati]] se distingue e
 
 **Sarkār-i Khālsa.** Fórmula de legitimidad del gobierno de [[sijismo/estudios/el-imperio-sij|Lahore]] en relación con la Khalsa. **Darbar.** Corte o audiencia, según el contexto. **Jāgīr.** Asignación de ingresos de tierras en un marco de servicio o recompensa. **Dharmārth.** Concesión destinada a personas o instituciones religiosas. **Nanakshahi.** Denominación de series monetarias sijs con referencias a los gurús. [445, 446, 447, 448, 449, 450, 451, 452, 453]
 
+*Hukamnama* designa aquí el pasaje leído como orientación. *Kirtan* es el canto devocional y *seva* el servicio. *Sangat* designa a la congregación. [[sijismo/estudios/practicas-y-festividades-sijs|Prácticas y festividades sijs]] sitúa esos términos en contextos de uso, y [[sijismo/estudios/el-sijismo-hoy|El sijismo hoy]] muestra su empleo en varias comunidades de la diáspora. [454, 455, 456, 457, 458, 459]
+
 ## Fuentes
 
 - Relitree. [Guía para agentes y colaboradores](https://github.com/AlejandroPico/Relitree/blob/main/agentes.md).
@@ -1701,3 +1709,9 @@ En [[hinduismo/deidades-i/brahma-y-sarasvati|Brahma y Sarasvati]] se distingue e
 451. Hari Ram Gupta. [History of the Sikhs, vol. 5, The Sikh Lion of Lahore, 1799–1839](https://library.gurmat.info/download/history-of-the-sikhs-the-sikh-lion-of-lahore-maharaja-ranjit-singh-1799-1839-volume-5-hari-ram-gupta.pdf).
 452. Indu Banga. [Agrarian System of the Sikhs: Late Eighteenth and Early Nineteenth Century](https://books.google.com/books/about/Agrarian_System_of_the_Sikhs.html?id=HgIkyAEACAAJ).
 453. Panjab University, Panjab Journal of Sikh Studies. [Estudio de los dharmarth, concesiones religiosas de los gobiernos del Punyab](https://pjss.puchd.ac.in/issues/pjss-vol-ix-2022.pdf#page=106).
+454. Shiromani Gurdwara Parbandhak Committee. [Sikh Rehat Maryada, edición en inglés](https://sgpc.net/wp-content/uploads/2025/06/Sikh-Rehat-Maryada-English-n.pdf).
+455. The Pluralism Project, Harvard University. [The Gurdwara](https://pluralism.org/the-gurdwara).
+456. The Pluralism Project, Harvard University. [Langar: The Communal Meal](https://pluralism.org/langar-the-communal-meal).
+457. Charles M. Townsend. [Gurbani Kirtan and the Performance of Sikh Identity in California](https://academic.oup.com/book/27793/chapter-abstract/198052841).
+458. Shiromani Gurdwara Parbandhak Committee. [Archivo de hukamnamas del Harmandir Sahib](https://hs.sgpc.net/index.php/hsarchivehukamnama.php).
+459. Sandra Santos-Fraile. [Los sijs en Barcelona, estudio etnográfico](https://dra.revistas.csic.es/index.php/dra/article/view/903).

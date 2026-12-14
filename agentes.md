@@ -212,6 +212,8 @@ La entrega 37.2 publica El Gurú Granth Sahib, El Templo Dorado, La Khalsa y los
 
 La entrega 37.3 publica El Imperio sij en Relitree 1.8.67. Hay nueve artículos completos de doce. La siguiente entrada es La partición de 1947 y 1984.
 
+La entrega 37.4 completa los doce artículos de E37 en Relitree 1.8.68. La siguiente entrada es Religión védica (E38).
+
 ## Mantenimiento acumulativo de E01
 
 **Aplicación obligatoria en la misma entrega.** Quien añada una tradición a la enciclopedia o revise de manera sustancial una tradición existente, aunque el cambio se haga en un subartículo, debe revisar los seis temas comparativos de E01. Se considera sustancial un cambio que aporta información nueva, corrige una interpretación o sustituye un dato o una fuente relevante. Aplicar también el procedimiento al corregir, renombrar, fusionar o retirar una tradición si ello afecta a sus referencias en E01. Los ajustes de ortografía o presentación se benefician de una corrección directa cuando también afectan a una entrada comparativa.
