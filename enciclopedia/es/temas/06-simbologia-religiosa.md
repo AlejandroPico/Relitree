@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 6740
+palabras: 6781
 fuentes:
   - "https://academic.oup.com/book/50014/chapter-abstract/422709244"
   - "https://gretil.sub.uni-goettingen.de/gretil.htm"
@@ -427,6 +427,10 @@ fuentes:
   - "https://academic.oup.com/book/3204/chapter/144127615"
   - "https://scholarworks.iu.edu/iupjournals/index.php/jwp/article/view/922"
   - "https://academic.oup.com/california-scholarship-online/book/20492/chapter-abstract/179680814"
+  - "https://zenodo.org/records/3359644"
+  - "https://ignca.gov.in/Asi_data/4803.pdf"
+  - "https://commons.wikimedia.org/wiki/File:Varaha_at_Udayagiri.jpg"
+  - "https://commons.wikimedia.org/wiki/Category:Dashavatara_Temple,_Deogarh"
 ---
 
 # Simbología religiosa comparada
@@ -1009,6 +1013,8 @@ El *vajra* identifica la victoria de [[hinduismo/deidades-ii/indra-y-los-dioses-
 
 [[yoga|Yoga clásico]] sitúa *oṃ* como signo sonoro de Īśvara y explica qué función tienen las imágenes del cristal y del agua en el tratado. [[mimamsa|Mimamsa]] examina el sentido que adquiere un objeto del rito por su posición y por la palabra que lo acompaña. [402, 408, 409, 410, 411, 412, 413]
 
+Los relieves de Varāha en Udayagiri y del templo de Deogarh permiten estudiar cómo cambia una imagen al pasar de un abrigo tallado en roca a los muros de un santuario exento. [[hinduismo/fundamentos/hinduismo-clasico|Hinduismo clásico]] presenta ambos conjuntos y sus referencias visuales. [414, 415, 416, 417]
+
 ## Plantas de templo, hileras y portadas
 
 Un dintel de los [[hinduismo/deidades-ii/los-navagraha|Navagraha]] reúne los nueve grahas. En los [[hinduismo/deidades-ii/los-dikpala|Dikpala]], la orientación se coteja con monturas y atributos. Las [[hinduismo/deidades-ii/las-matrikas-y-diosas-madres|Matrikas]] suelen reconocerse por atributos compartidos con otros dioses y por el orden del panel. En las jambas, el *makara* y la tortuga ayudan a identificar a [[hinduismo/deidades-ii/rios-sagrados-ganga-yamuna-sarasvati|Gaṅgā y Yamunā]]. [364, 365, 366, 367, 368, 369, 370, 371]
@@ -1467,3 +1473,7 @@ En [[sijismo/estudios/practicas-y-festividades-sijs|Prácticas y festividades si
 411. Axel Michaels. [The Pūrvamīmāṃsā Theory of Ritual Efficacy](https://academic.oup.com/book/3204/chapter/144127615).
 412. Elisa Freschi y otros. [Understanding Prescriptive Texts: Rules and Logic as Elaborated by the Mīmāṃsā School](https://scholarworks.iu.edu/iupjournals/index.php/jwp/article/view/922).
 413. Laurie L. Patton. [Poetry, Ritual, and Associational Thought in Early India: The Sources](https://academic.oup.com/california-scholarship-online/book/20492/chapter-abstract/179680814).
+414. Michael Willis. [The Archaeology of Hindu Ritual: Temples and the Establishment of the Gods](https://zenodo.org/records/3359644).
+415. Indira Gandhi National Centre for the Arts. [The Gupta Temple at Deogarh](https://ignca.gov.in/Asi_data/4803.pdf).
+416. Iti Dubey, Wikimedia Commons. [Varāha en Udayagiri, fotografía de la cueva 5](https://commons.wikimedia.org/wiki/File:Varaha_at_Udayagiri.jpg).
+417. Wikimedia Commons. [Galería del templo de Deogarh, planos y relieves](https://commons.wikimedia.org/wiki/Category:Dashavatara_Temple,_Deogarh).

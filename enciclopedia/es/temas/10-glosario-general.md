@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 6978
+palabras: 7015
 fuentes:
   - "https://fid4sa-repository.ub.uni-heidelberg.de/110/1/VedicCanon_1997.pdf"
   - "https://vedicheritage.gov.in/introduction/"
@@ -493,6 +493,10 @@ fuentes:
   - "https://www.oeaw.ac.at/en/ikga/publikationen/sachgebiete/indologie/duty-language-and-exegesis-in-prabhakara-mimamsa"
   - "https://plato.stanford.edu/archives/spr2017/entries/epistemology-india/"
   - "https://academic.oup.com/book/3204/chapter/144127615"
+  - "https://dharmalekha.info/texts/INSSiddham00040"
+  - "https://academic.oup.com/reference/62357/reference-article-abstract/554507905"
+  - "https://academic.oup.com/book/49774"
+  - "https://commons.wikimedia.org/wiki/File:Plate_XLV_-_The_Garuda_Pillar_of_Besnagar.jpg"
 ---
 
 # Glosario general
@@ -1217,6 +1221,8 @@ En [[brahmanismo|Brahmanismo]], *brāhmaṇa* designa una clase de prosa ritual,
 
 *Nirodha* identifica el cese o contención de la actividad mental en [[yoga|Yoga clásico]]. En [[mimamsa|Mimamsa]], *vidhi* es prescripción y *apūrva* explica, en el estudio del fruto ritual, la eficacia que subsiste después de ejecutar el acto. [380, 465, 466, 467, 468, 469, 470, 471]
 
+En [[hinduismo/fundamentos/hinduismo-clasico|Hinduismo clásico]], *bhāgavata* se examina a partir de la autodenominación de Heliodoro en su dedicación a Vāsudeva. *Praśasti* identifica un elogio que puede preservar también datos sobre sus comitentes, como ocurre con los tejedores de Mandsaur. [472, 473, 474, 475]
+
 ## Graha, dikpāla, mātṛkā y saṅgam
 
 **Graha** designa una potencia astral en la serie de los [[hinduismo/deidades-ii/los-navagraha|Navagraha]]. **Dikpāla** significa [[hinduismo/deidades-ii/los-dikpala|guardián de una dirección]]. **Mātṛkā** es un nombre de las [[hinduismo/deidades-ii/las-matrikas-y-diosas-madres|diosas madres]] en repertorios concretos. **Saṅgam** significa confluencia y **tīrtha** puede designar un vado o [[hinduismo/deidades-ii/rios-sagrados-ganga-yamuna-sarasvati|lugar de peregrinación]]. [408, 409, 410, 411, 412, 413, 414]
@@ -1743,3 +1749,7 @@ En [[brahmanismo|Brahmanismo]], *brāhmaṇa* designa una clase de prosa ritual,
 469. Elisa Freschi. [Duty, Language and Exegesis in Prābhākara Mīmāṃsā](https://www.oeaw.ac.at/en/ikga/publikationen/sachgebiete/indologie/duty-language-and-exegesis-in-prabhakara-mimamsa).
 470. Stanford Encyclopedia of Philosophy. [Epistemology in Classical Indian Philosophy](https://plato.stanford.edu/archives/spr2017/entries/epistemology-india/).
 471. Axel Michaels. [The Pūrvamīmāṃsā Theory of Ritual Efficacy](https://academic.oup.com/book/3204/chapter/144127615).
+472. Proyecto DHARMA. [Inscripción de los tejedores de seda de Mandsaur](https://dharmalekha.info/texts/INSSiddham00040).
+473. Oxford Bibliographies in Hinduism. [Early Historic Inscriptions](https://academic.oup.com/reference/62357/reference-article-abstract/554507905).
+474. Richard Salomon. [Indian Epigraphy](https://academic.oup.com/book/49774).
+475. Wikimedia Commons. [El pilar de Garuḍa en Besnagar, fotografía de hacia 1908–1909](https://commons.wikimedia.org/wiki/File:Plate_XLV_-_The_Garuda_Pillar_of_Besnagar.jpg).

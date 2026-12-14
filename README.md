@@ -1,5 +1,9 @@
 # Relitree
 
+**Versión 1.8.72**
+
+La entrega 38.3 publica Hinduismo clásico. La ficha de Hinduismo enlaza el nuevo estudio de Fundamentos, con seis figuras y fuentes sobre las epopeyas, las inscripciones y la arquitectura de los santuarios. E38 reúne seis fichas completas.
+
 **Versión 1.8.71**
 
 La entrega 38.2 publica Yoga clásico y Mimamsa. La fase E38 reúne cinco fichas completas. Las dos nuevas fichas incorporan veinte figuras, fuentes y enlaces desde los seis temas comparativos de E01.

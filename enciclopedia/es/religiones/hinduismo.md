@@ -1,7 +1,7 @@
 ---
 estado: completo
 fase: E34
-palabras: 10656
+palabras: 10808
 titulo_indice: Hinduismo
 ficha_resumen: {"Atlas": "Hinduismo clásico y continuidad por épocas", "Marco histórico": "Subcontinente indio y redes regionales y transnacionales", "Textos": "Vedas, Upanishads, epopeyas, Puranas y tradiciones de culto", "Formas de práctica": "Ritual doméstico y de templo, peregrinación, yoga y devoción", "Afiliación mundial": "Cerca de 1.200 millones en 2020, según Pew Research Center"}
 fuentes:
@@ -121,6 +121,17 @@ fuentes:
   - "https://www.oeaw.ac.at/en/ikga/publikationen/sachgebiete/indologie/duty-language-and-exegesis-in-prabhakara-mimamsa"
   - "https://plato.stanford.edu/archives/spr2017/entries/epistemology-india/"
   - "https://academic.oup.com/book/3204/chapter/144127615"
+  - "https://zenodo.org/records/3359644"
+  - "https://dharmalekha.info/texts/INSSiddham00156"
+  - "https://dharmalekha.info/texts/INSSiddham00040"
+  - "https://indike.org/pramana/inp.epigraphy.north.gupta.mathura-pillar-inscription-of-chandragupta-ii-g-e-61"
+  - "https://academic.oup.com/reference/62357/reference-article-abstract/554507905"
+  - "https://ignca.gov.in/Asi_data/4803.pdf"
+  - "https://en.unesco.org/silkroad/sites/default/files/knowledge-bank-article/vol_III%20silk%20road_the%20gupta%20kingdom.pdf"
+  - "https://academic.oup.com/book/49774"
+  - "https://dharmalekha.info/texts/INSSiddham00009"
+  - "https://commons.wikimedia.org/wiki/File:Varaha_at_Udayagiri.jpg"
+  - "https://commons.wikimedia.org/wiki/Category:Dashavatara_Temple,_Deogarh"
 ---
 
 # El hinduismo por épocas
@@ -208,6 +219,17 @@ La *Bhagavad Gita* sitúa una enseñanza en el diálogo de Arjuna y Kṛṣṇa 
 Reyes y grupos de patronos financiaron la construcción de cultos y se apropiaron de lenguajes religiosos capaces de expresar soberanía. Los testimonios acerca de Vāsudeva y otras tradiciones relacionadas con Kṛṣṇa ofrecen ejemplos donde el nombre en una inscripción y su asociación con una figura divina permiten seguir una trayectoria. Alrededor del cambio de era, la historia de Vaiṣṇava y Śaiva se investiga combinando inscripciones, monedas, imágenes y literatura. La cronología de un atributo visual y la cronología de un relato acerca de la deidad pueden diferir. El nombre de un culto reconocido en documentos concretos tampoco implica que coincida en todos sus rasgos con una organización medieval que utiliza un nombre semejante. [1, 8, 9, 11, 17]
 
 La cueva, la imagen y la instalación de un templo adquirieron posibilidades rituales que coexistieron con acciones marcadas por el fuego y la recitación. La relación entre *yajña* y *pūjā* permite ver además la capacidad de unas prácticas para tomar prestados vocabularios y gestos de otras. La hospitalidad dispensada a una imagen, con luz, sustancia aromática, flores y comida, puede interpretarse como una forma de atención a una presencia divina. En muchos templos se trabaja con repertorios de épocas distintas. La documentación de una consagración y la de la liturgia diaria permiten seguir por separado cómo se constituye un santuario y cómo se mantiene una relación periódica con la comunidad. [1, 8, 12]
+
+## Hinduismo clásico
+
+<figure>
+  <img src="datos/medios/e38-hinduismo-clasico-cronologia.svg" alt="SIGLO II A. E. C.. Pilar de Besnagar. Dedicación a Vāsudeva de Heliodoro 380–381. Pilar de Mathurā. Inscripción śaiva del año gupta 61 401–402. Udayagiri, cueva 6. Inscripción del año gupta 82 C. 436 Y 473. Mandsaur. Construcción y reparación del templo solar FINALES DEL V–VI. Deogarh. Santuario y relieves de Viṣṇu" width="900" height="408" loading="lazy" decoding="async">
+  <figcaption>Hitos epigráficos y arquitectónicos. Los márgenes indican datación aproximada. Elaboración de Relitree. [117, 119, 120, 121, 122, 125]</figcaption>
+</figure>
+
+Entre el cambio de era y los siglos VI y VII, las epopeyas, los cultos a Viṣṇu, Śiva y la Diosa y los santuarios monumentales adquirieron formas reconocibles en distintas regiones. Los testimonios sitúan cada proceso en su contexto. El pilar de Besnagar registra una dedicación anterior a los Gupta. La inscripción de Mathurā individualiza un linaje śaiva, la carta de Pune documenta una concesión durante la regencia de Prabhāvatīguptā y los tejedores de Mandsaur dejaron constancia de dos intervenciones en su templo solar. [117, 118, 119, 120, 121, 123, 124]
+
+El estudio [[hinduismo/fundamentos/hinduismo-clasico|Hinduismo clásico]] sigue las epopeyas y los Puranas junto a monedas, inscripciones y relieves. Compara el Varāha tallado en Udayagiri con los relieves del templo de Deogarh y explica qué indicios permiten fechar un culto o identificar a sus donantes. [10, 11, 43, 69, 117, 122, 125, 126, 127]
 
 ## Puranas, relatos de santos y tradiciones de templo
 
@@ -437,6 +459,8 @@ Se pueden seguir en el atlas las entradas [[vedica|Religión védica]], [[brahma
 
 [[yoga|Yoga clásico]] sigue los ocho miembros, la teoría del citta y el discernimiento en el tratado de Patañjali. [[mimamsa|Mimamsa]] desarrolla la exégesis ritual de Jaimini y Śabara y los debates de las ramas Bhāṭṭa y Prābhākara. [47, 110, 111, 112, 113, 114, 115, 116]
 
+[[hinduismo/fundamentos/hinduismo-clasico|Hinduismo clásico]] reúne cronología, textos e inscripciones para seguir el desarrollo de los cultos y santuarios entre el cambio de era y los primeros siglos medievales.
+
 ## Deidades hindúes (I)
 
 [[hinduismo/deidades-i/brahma-y-sarasvati|Brahma y Sarasvati]] reúne los relatos de creación y la relación de Sarasvatī con el río, la palabra y el aprendizaje. [[hinduismo/deidades-i/vishnu-y-lakshmi|Vishnu y Lakshmi]] presenta sus manifestaciones, imágenes y cultos de templo y hogar. [[hinduismo/deidades-i/shiva-y-parvati|Shiva y Parvati]] sigue la ascesis, el matrimonio, las formas de la Diosa y las imágenes que reúnen a la pareja. [53, 54, 55, 56, 57, 58]
@@ -571,3 +595,14 @@ Se pueden seguir en el atlas las entradas [[vedica|Religión védica]], [[brahma
 114. Elisa Freschi. [Duty, Language and Exegesis in Prābhākara Mīmāṃsā](https://www.oeaw.ac.at/en/ikga/publikationen/sachgebiete/indologie/duty-language-and-exegesis-in-prabhakara-mimamsa).
 115. Stanford Encyclopedia of Philosophy. [Epistemology in Classical Indian Philosophy](https://plato.stanford.edu/archives/spr2017/entries/epistemology-india/).
 116. Axel Michaels. [The Pūrvamīmāṃsā Theory of Ritual Efficacy](https://academic.oup.com/book/3204/chapter/144127615).
+117. Michael Willis. [The Archaeology of Hindu Ritual: Temples and the Establishment of the Gods](https://zenodo.org/records/3359644).
+118. Proyecto DHARMA. [Carta de Pune de Prabhāvatīguptā](https://dharmalekha.info/texts/INSSiddham00156).
+119. Proyecto DHARMA. [Inscripción de los tejedores de seda de Mandsaur](https://dharmalekha.info/texts/INSSiddham00040).
+120. Pramāṇa. [Inscripción del pilar de Mathurā de Candragupta II, año gupta 61](https://indike.org/pramana/inp.epigraphy.north.gupta.mathura-pillar-inscription-of-chandragupta-ii-g-e-61).
+121. Oxford Bibliographies in Hinduism. [Early Historic Inscriptions](https://academic.oup.com/reference/62357/reference-article-abstract/554507905).
+122. Indira Gandhi National Centre for the Arts. [The Gupta Temple at Deogarh](https://ignca.gov.in/Asi_data/4803.pdf).
+123. K. Chakrabarti. [The Gupta Kingdom, UNESCO History of Civilizations of Central Asia](https://en.unesco.org/silkroad/sites/default/files/knowledge-bank-article/vol_III%20silk%20road_the%20gupta%20kingdom.pdf).
+124. Richard Salomon. [Indian Epigraphy](https://academic.oup.com/book/49774).
+125. Proyecto DHARMA. [Inscripción de la cueva 6 de Udayagiri bajo Candragupta II](https://dharmalekha.info/texts/INSSiddham00009).
+126. Iti Dubey, Wikimedia Commons. [Varāha en Udayagiri, fotografía de la cueva 5](https://commons.wikimedia.org/wiki/File:Varaha_at_Udayagiri.jpg).
+127. Wikimedia Commons. [Galería del templo de Deogarh, planos y relieves](https://commons.wikimedia.org/wiki/Category:Dashavatara_Temple,_Deogarh).

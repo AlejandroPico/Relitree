@@ -274,3 +274,5 @@ Cada publicación compara las entidades, las relaciones con su tipo y nivel de f
 Relitree 1.8.70 completa las 24 fichas de E03. Las dieciséis ampliaciones cumplen la extensión de los estudios internos. El siguiente artículo de E38 sigue siendo Yoga clásico.
 
 La entrega 38.2 publica Yoga clásico y Mimamsa en Relitree 1.8.71. Hay cinco fichas completas de doce en E38. La siguiente es Hinduismo clásico.
+
+La entrega 38.3 publica Hinduismo clásico en Relitree 1.8.72. El estudio se abre desde la ficha de Hinduismo y el índice de Fundamentos. Hay seis fichas completas de doce en E38. La siguiente es Shaivismo.

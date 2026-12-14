@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="256" viewBox="0 0 900 256" role="img" aria-labelledby="tit desc">
+<title id="tit">Udayagiri y Deogarh</title><desc id="desc">El lugar de cada evidencia dentro de dos conjuntos arqueológicos.</desc>
+<rect width="900" height="256" fill="#f8f6ef"/>
+<path d="M37 80H863" stroke="#795131" stroke-width="2"/>
+<text x="39" y="58" fill="#22252c" font-family="Georgia, serif" font-size="29">Udayagiri y Deogarh</text>
+<path d="M40 104v122" stroke="#795131" stroke-width="3"/>
+<text x="52" y="121" fill="#795131" font-family="Arial, sans-serif" font-size="13" font-weight="bold">UDAYAGIRI · CUEVA 5</text>
+<text x="52" y="150" fill="#22252c" font-family="Georgia, serif" font-size="18">Varāha y la Tierra</text>
+<text x="52" y="174" fill="#373a45" font-family="Arial, sans-serif" font-size="15">Relieve tallado en la roca</text>
+<path d="M320 104v122" stroke="#795131" stroke-width="3"/>
+<text x="332" y="121" fill="#795131" font-family="Arial, sans-serif" font-size="13" font-weight="bold">UDAYAGIRI · CUEVA 6</text>
+<text x="332" y="150" fill="#22252c" font-family="Georgia, serif" font-size="18">Inscripción fechada</text>
+<text x="332" y="174" fill="#373a45" font-family="Arial, sans-serif" font-size="15">Dato cronológico del conjunto</text>
+<path d="M600 104v122" stroke="#795131" stroke-width="3"/>
+<text x="612" y="121" fill="#795131" font-family="Arial, sans-serif" font-size="13" font-weight="bold">DEOGARH</text>
+<text x="612" y="150" fill="#22252c" font-family="Georgia, serif" font-size="18">Templo de Viṣṇu</text>
+<text x="612" y="174" fill="#373a45" font-family="Arial, sans-serif" font-size="15">Relieves en los muros</text>
+<text x="612" y="191" fill="#373a45" font-family="Arial, sans-serif" font-size="15">exteriores</text>
+</svg>

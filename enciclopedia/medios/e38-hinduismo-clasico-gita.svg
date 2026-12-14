@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="408" viewBox="0 0 900 408" role="img" aria-labelledby="tit desc">
+<title id="tit">El diálogo de la Bhagavad Gita</title><desc id="desc">El marco del episodio y tres preguntas que desarrolla el diálogo.</desc>
+<rect width="900" height="408" fill="#f8f6ef"/>
+<path d="M37 80H863" stroke="#795131" stroke-width="2"/>
+<text x="39" y="58" fill="#22252c" font-family="Georgia, serif" font-size="29">El diálogo de la Bhagavad Gita</text>
+<path d="M40 104v122" stroke="#795131" stroke-width="3"/>
+<text x="52" y="121" fill="#795131" font-family="Arial, sans-serif" font-size="13" font-weight="bold">EPISODIO</text>
+<text x="52" y="150" fill="#22252c" font-family="Georgia, serif" font-size="18">Arjuna duda ante la</text>
+<text x="52" y="169" fill="#22252c" font-family="Georgia, serif" font-size="18">batalla</text>
+<text x="52" y="193" fill="#373a45" font-family="Arial, sans-serif" font-size="15">Expone el daño que teme causar</text>
+<path d="M320 104v122" stroke="#795131" stroke-width="3"/>
+<text x="332" y="121" fill="#795131" font-family="Arial, sans-serif" font-size="13" font-weight="bold">DEBER</text>
+<text x="332" y="150" fill="#22252c" font-family="Georgia, serif" font-size="18">Actuar en una situación</text>
+<text x="332" y="174" fill="#373a45" font-family="Arial, sans-serif" font-size="15">Kṛṣṇa examina el propio deber</text>
+<path d="M600 104v122" stroke="#795131" stroke-width="3"/>
+<text x="612" y="121" fill="#795131" font-family="Arial, sans-serif" font-size="13" font-weight="bold">FRUTO</text>
+<text x="612" y="150" fill="#22252c" font-family="Georgia, serif" font-size="18">Orientación de la acción</text>
+<text x="612" y="174" fill="#373a45" font-family="Arial, sans-serif" font-size="15">Desapego del resultado</text>
+<path d="M40 256v122" stroke="#795131" stroke-width="3"/>
+<text x="52" y="273" fill="#795131" font-family="Arial, sans-serif" font-size="13" font-weight="bold">DEVOCIÓN</text>
+<text x="52" y="302" fill="#22252c" font-family="Georgia, serif" font-size="18">Relación con Kṛṣṇa</text>
+<text x="52" y="326" fill="#373a45" font-family="Arial, sans-serif" font-size="15">Dedicación de la acción</text>
+</svg>

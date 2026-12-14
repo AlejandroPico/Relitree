@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="408" viewBox="0 0 900 408" role="img" aria-labelledby="tit desc">
+<title id="tit">Estructura del Devīmāhātmya</title><desc id="desc">El relato marco reúne tres secuencias de acción atribuidas a la Diosa.</desc>
+<rect width="900" height="408" fill="#f8f6ef"/>
+<path d="M37 80H863" stroke="#795131" stroke-width="2"/>
+<text x="39" y="58" fill="#22252c" font-family="Georgia, serif" font-size="29">Estructura del Devīmāhātmya</text>
+<path d="M40 104v122" stroke="#795131" stroke-width="3"/>
+<text x="52" y="121" fill="#795131" font-family="Arial, sans-serif" font-size="13" font-weight="bold">MARCO</text>
+<text x="52" y="150" fill="#22252c" font-family="Georgia, serif" font-size="18">Un rey y un comerciante</text>
+<text x="52" y="174" fill="#373a45" font-family="Arial, sans-serif" font-size="15">Consultan a un sabio sobre el</text>
+<text x="52" y="191" fill="#373a45" font-family="Arial, sans-serif" font-size="15">apego</text>
+<path d="M320 104v122" stroke="#795131" stroke-width="3"/>
+<text x="332" y="121" fill="#795131" font-family="Arial, sans-serif" font-size="13" font-weight="bold">PRIMERA SECUENCIA</text>
+<text x="332" y="150" fill="#22252c" font-family="Georgia, serif" font-size="18">Sueño de Viṣṇu</text>
+<text x="332" y="174" fill="#373a45" font-family="Arial, sans-serif" font-size="15">Madhu y Kaiṭabha</text>
+<path d="M600 104v122" stroke="#795131" stroke-width="3"/>
+<text x="612" y="121" fill="#795131" font-family="Arial, sans-serif" font-size="13" font-weight="bold">SEGUNDA SECUENCIA</text>
+<text x="612" y="150" fill="#22252c" font-family="Georgia, serif" font-size="18">Combate con Mahiṣa</text>
+<text x="612" y="174" fill="#373a45" font-family="Arial, sans-serif" font-size="15">La Diosa recibe armas divinas</text>
+<path d="M40 256v122" stroke="#795131" stroke-width="3"/>
+<text x="52" y="273" fill="#795131" font-family="Arial, sans-serif" font-size="13" font-weight="bold">TERCERA SECUENCIA</text>
+<text x="52" y="302" fill="#22252c" font-family="Georgia, serif" font-size="18">Śumbha y Niśumbha</text>
+<text x="52" y="326" fill="#373a45" font-family="Arial, sans-serif" font-size="15">Multiplicidad y unidad de la</text>
+<text x="52" y="343" fill="#373a45" font-family="Arial, sans-serif" font-size="15">Diosa</text>
+</svg>

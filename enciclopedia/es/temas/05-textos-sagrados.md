@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 7248
+palabras: 7278
 fuentes:
   - "https://obnb.uk/p16707532-the-rigveda-the-earliest-religious-poetry-of-india"
   - "https://fid4sa-repository.ub.uni-heidelberg.de/110/1/VedicCanon_1997.pdf"
@@ -456,6 +456,7 @@ fuentes:
   - "https://www.cambridge.org/core/journals/bulletin-of-the-school-of-oriental-and-african-studies/article/abs/albirunis-arabic-version-of-patanjalis-yogasutra/2986B654B9B0FE42332A6CBA0DD46EE8"
   - "https://www.gretil.uni-goettingen.de/gretil/corpustei/transformations/html/sa_jaimini-mImAMsAsUtra.htm"
   - "https://www.oeaw.ac.at/en/ikga/publikationen/sachgebiete/indologie/duty-language-and-exegesis-in-prabhakara-mimamsa"
+  - "https://www.degruyterbrill.com/de/document/isbn/9789004492677/html"
 ---
 
 # Textos sagrados del mundo comparados
@@ -1076,6 +1077,8 @@ Los himnos a [[hinduismo/deidades-ii/indra-y-los-dioses-vedicos|Indra]] recuerda
 
 [[mimamsa|Mimamsa]] distingue mandato, fórmula y explicación de apoyo dentro del Veda. [[yoga|Yoga clásico]] permite comparar la forma breve de un sūtra con la argumentación de su comentario antiguo y su recepción en otras lenguas. [433, 434, 436, 437, 438, 439, 440]
 
+[[hinduismo/fundamentos/hinduismo-clasico|Hinduismo clásico]] sitúa la Bhagavad Gita dentro del Mahābhārata y distingue la fecha de un episodio, el trabajo de una edición crítica y la transmisión de las versiones del texto. [368, 369, 441]
+
 ## Astros, Madres y ríos en los textos hindúes
 
 Los [[hinduismo/deidades-ii/los-navagraha|Navagraha]] se documentan en tratados astrales y textos de culto. El *Devīmāhātmya* presenta las potencias reunidas que se estudian en [[hinduismo/deidades-ii/las-matrikas-y-diosas-madres|Las Matrikas y diosas madres]]. El *Rigveda* nombra a [[hinduismo/deidades-ii/rios-sagrados-ganga-yamuna-sarasvati|Gaṅgā, Yamunā y Sarasvatī]], cuyas historias se amplían en epopeyas y Puranas. [371, 381, 396, 401, 402, 403, 404]
@@ -1562,3 +1565,4 @@ Durante [[sijismo/estudios/el-imperio-sij|el Imperio sij]], el patronazgo del Ha
 438. Shlomo Pines y Tuvia Gelblum. [Al-Bīrūnī’s Arabic Version of Patañjali’s Yogasūtra, primera entrega](https://www.cambridge.org/core/journals/bulletin-of-the-school-of-oriental-and-african-studies/article/abs/albirunis-arabic-version-of-patanjalis-yogasutra/2986B654B9B0FE42332A6CBA0DD46EE8).
 439. Jaimini, edición electrónica GRETIL. [Mīmāṃsāsūtra](https://www.gretil.uni-goettingen.de/gretil/corpustei/transformations/html/sa_jaimini-mImAMsAsUtra.htm).
 440. Elisa Freschi. [Duty, Language and Exegesis in Prābhākara Mīmāṃsā](https://www.oeaw.ac.at/en/ikga/publikationen/sachgebiete/indologie/duty-language-and-exegesis-in-prabhakara-mimamsa).
+441. John Brockington. [The Sanskrit Epics](https://www.degruyterbrill.com/de/document/isbn/9789004492677/html).

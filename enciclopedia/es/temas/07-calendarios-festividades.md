@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 6590
+palabras: 6626
 fuentes:
   - "https://books.google.com/books?vid=ISBN0521438780"
   - "https://academic.oup.com/book/36659"
@@ -394,6 +394,9 @@ fuentes:
   - "https://www.oeaw.ac.at/en/ikga/publikationen/sachgebiete/indologie/duty-language-and-exegesis-in-prabhakara-mimamsa"
   - "https://academic.oup.com/book/3204/chapter/144127615"
   - "https://scholarworks.iu.edu/iupjournals/index.php/jwp/article/view/922"
+  - "https://dharmalekha.info/texts/INSSiddham00156"
+  - "https://dharmalekha.info/texts/INSSiddham00040"
+  - "https://academic.oup.com/book/49774"
 ---
 
 # Calendarios y festividades del mundo
@@ -960,6 +963,8 @@ En los calendarios del [[hinduismo|hinduismo]], el *tithi* es una unidad definid
 
 [[mimamsa|Mimamsa]] presenta la luna nueva y llena como ejemplo de interpretación de un rito fechado. Una regla puede determinar cuándo se aplica un acto y qué componentes conserva una variante. [374, 379, 380, 381, 382]
 
+[[hinduismo/fundamentos/hinduismo-clasico|Hinduismo clásico]] compara cómputos conservados en la carta de Pune y en la inscripción del templo solar de Mandsaur. Distingue la fecha consignada para una donación o reparación de las fechas que ordenan una secuencia ritual. [314, 383, 384, 385]
+
 ## La epopeya representada y la fecha del voto
 
 La *Ramlila* adapta el [[hinduismo/fundamentos/el-ramayana|Ramayana]] a ciclos locales de representación que se relacionan en muchos casos con Dussehra. Secciones de [[hinduismo/fundamentos/los-puranas|los Puranas]] explican observancias para momentos determinados y ofrecen relatos que se escuchan durante el rito. El día del calendario, la duración de la función y el episodio representado son datos distintos al comparar una fiesta. [318, 319, 320, 321]
@@ -1410,3 +1415,6 @@ La proclamación de Ranjit Singh como maharajá en 1801 ofrece un uso político 
 380. Elisa Freschi. [Duty, Language and Exegesis in Prābhākara Mīmāṃsā](https://www.oeaw.ac.at/en/ikga/publikationen/sachgebiete/indologie/duty-language-and-exegesis-in-prabhakara-mimamsa).
 381. Axel Michaels. [The Pūrvamīmāṃsā Theory of Ritual Efficacy](https://academic.oup.com/book/3204/chapter/144127615).
 382. Elisa Freschi y otros. [Understanding Prescriptive Texts: Rules and Logic as Elaborated by the Mīmāṃsā School](https://scholarworks.iu.edu/iupjournals/index.php/jwp/article/view/922).
+383. Proyecto DHARMA. [Carta de Pune de Prabhāvatīguptā](https://dharmalekha.info/texts/INSSiddham00156).
+384. Proyecto DHARMA. [Inscripción de los tejedores de seda de Mandsaur](https://dharmalekha.info/texts/INSSiddham00040).
+385. Richard Salomon. [Indian Epigraphy](https://academic.oup.com/book/49774).

@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 6817
+palabras: 6849
 fuentes:
   - "https://www.pewresearch.org/religion/2025/06/09/hindu-population-change/"
   - "https://pluralism.org/hinduism"
@@ -460,6 +460,11 @@ fuentes:
   - "https://academic.oup.com/book/32847"
   - "https://ich.unesco.org/en/RL/Yoga-01163"
   - "https://www.vedanta-pitt.org/wp-content/uploads/2020/05/Complete_Works_of_Swami_Vivekananda_all_volumes.pdf"
+  - "https://zenodo.org/records/3359644"
+  - "https://dharmalekha.info/texts/INSSiddham00156"
+  - "https://dharmalekha.info/texts/INSSiddham00040"
+  - "https://academic.oup.com/reference/62357/reference-article-abstract/554507905"
+  - "https://academic.oup.com/book/49774"
 ---
 
 # Mapa religioso actual: demografía y tendencias
@@ -1016,6 +1021,8 @@ Las prácticas de recitación descritas en [[vedica|Religión védica]] se docum
 
 El alcance contemporáneo del yoga se documenta mediante centros de enseñanza, traducciones y estudios de práctica. La ficha de Patrimonio Cultural Inmaterial de 2016 registra una tradición amplia. [[yoga|Yoga clásico]] sitúa el tratado de Patañjali en su cronología y distingue su recepción de otros repertorios practicados hoy. [438, 439, 440, 441, 442]
 
+La distribución histórica de los cultos se estudia con testimonios fechados. [[hinduismo/fundamentos/hinduismo-clasico|Hinduismo clásico]] compara qué puede documentar una dedicatoria en Besnagar, una concesión en Pune y una inscripción de gremio en Mandsaur. [443, 444, 445, 446, 447]
+
 ## Población, adscripción social y tradición religiosa
 
 El estudio de [[hinduismo/fundamentos/castas-y-varnas|castas y varnas]] distingue el esquema de cuatro órdenes, las comunidades de nacimiento y las categorías oficiales de India. Una encuesta de identidad de casta y otra de pertenencia religiosa responden preguntas diferentes. Para combinar resultados es necesario indicar lugar, año, modo de identificación y población de referencia, especialmente cuando el estudio incluye varias religiones. [365, 366, 367]
@@ -1530,3 +1537,8 @@ El [[sijismo/estudios/el-templo-dorado|Templo Dorado]] es un centro de culto sit
 440. Mark Singleton. [Yoga Body: The Origins of Modern Posture Practice](https://academic.oup.com/book/32847).
 441. UNESCO. [Yoga, Lista Representativa del Patrimonio Cultural Inmaterial](https://ich.unesco.org/en/RL/Yoga-01163).
 442. Swami Vivekananda. [Complete Works, con Raja Yoga](https://www.vedanta-pitt.org/wp-content/uploads/2020/05/Complete_Works_of_Swami_Vivekananda_all_volumes.pdf).
+443. Michael Willis. [The Archaeology of Hindu Ritual: Temples and the Establishment of the Gods](https://zenodo.org/records/3359644).
+444. Proyecto DHARMA. [Carta de Pune de Prabhāvatīguptā](https://dharmalekha.info/texts/INSSiddham00156).
+445. Proyecto DHARMA. [Inscripción de los tejedores de seda de Mandsaur](https://dharmalekha.info/texts/INSSiddham00040).
+446. Oxford Bibliographies in Hinduism. [Early Historic Inscriptions](https://academic.oup.com/reference/62357/reference-article-abstract/554507905).
+447. Richard Salomon. [Indian Epigraphy](https://academic.oup.com/book/49774).

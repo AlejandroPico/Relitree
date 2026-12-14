@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 6796
+palabras: 6828
 fuentes:
   - "https://fid4sa-repository.ub.uni-heidelberg.de/110/1/VedicCanon_1997.pdf"
   - "https://ich.unesco.org/en/RL/vedic-chanting-00062"
@@ -539,6 +539,7 @@ fuentes:
   - "https://plato.stanford.edu/entries/kumaarila/"
   - "https://www.oeaw.ac.at/en/ikga/publikationen/sachgebiete/indologie/duty-language-and-exegesis-in-prabhakara-mimamsa"
   - "https://ge.nii.ac.jp/ncid/BA01292685"
+  - "https://academic.oup.com/book/49774"
 ---
 
 # Historia del estudio de las religiones
@@ -1114,6 +1115,8 @@ La edición crítica del [[hinduismo/fundamentos/mahabharata-y-bhagavad-gita|Mah
 [[brahmanismo|Brahmanismo]] compara manuales, diálogos, monedas e inscripciones. [[samkhya|Samkhya]] contrasta la Sāṃkhyakārikā, la Yuktidīpikā y la traducción china atribuida a Paramārtha. [405, 505, 506, 507, 508, 509, 510]
 
 [[yoga|Yoga clásico]] compara sūtras, bhāṣya y traducción árabe. [[mimamsa|Mimamsa]] sigue cómo los comentarios de Śabara y de las escuelas posteriores construyen y resuelven una duda sobre interpretación. [511, 512, 513, 514, 515, 516, 517]
+
+[[hinduismo/fundamentos/hinduismo-clasico|Hinduismo clásico]] propone cotejar la estratificación de una epopeya con los datos fechables de una inscripción y con la lectura arqueológica de un relieve. Cada testimonio permite establecer relaciones de alcance distinto. [406, 407, 454, 518]
 
 ## Testimonios, categorías y comparaciones en el hinduismo
 
@@ -1707,3 +1710,4 @@ El estudio del [[sijismo/estudios/el-guru-granth-sahib|Gurú Granth Sahib]] ampl
 515. Malcolm Keating. [Kumārila, Stanford Encyclopedia of Philosophy](https://plato.stanford.edu/entries/kumaarila/).
 516. Elisa Freschi. [Duty, Language and Exegesis in Prābhākara Mīmāṃsā](https://www.oeaw.ac.at/en/ikga/publikationen/sachgebiete/indologie/duty-language-and-exegesis-in-prabhakara-mimamsa).
 517. Ganganatha Jha, traductor. [Śābara-bhāṣya, ficha de la traducción](https://ge.nii.ac.jp/ncid/BA01292685).
+518. Richard Salomon. [Indian Epigraphy](https://academic.oup.com/book/49774).
