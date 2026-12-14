@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 6560
+palabras: 6619
 fuentes:
   - "https://academic.oup.com/book/50014/chapter-abstract/422709244"
   - "https://gretil.sub.uni-goettingen.de/gretil.htm"
@@ -406,6 +406,10 @@ fuentes:
   - "https://academic.oup.com/edited-volume/34369/chapter-abstract/291508358"
   - "https://academic.oup.com/book/39691"
   - "https://books.google.com/books/about/Sikhs_of_the_Khalsa.html?id=HIrXAAAAMAAJ"
+  - "https://www.cambridge.org/core/books/abs/sikhs-of-the-punjab/sikh-empire-17991849/F392B4CF5D691DA781A20C00CCF5DC2A"
+  - "https://archive.sbp.org.pk/Museum/coins_sikhs.htm"
+  - "https://www.rbi.org.in/scripts/mc_colonial.aspx"
+  - "https://searchcollection.asianart.org/objects/14075/coin"
 ---
 
 # Simbología religiosa comparada
@@ -999,6 +1003,8 @@ Los relatos de [[sijismo/gurus/los-gurus-del-sexto-al-decimo|Hargobind]] recuerd
 
 [[sijismo/estudios/la-khalsa-y-los-cinco-simbolos|La Khalsa y los cinco símbolos]] documenta por separado el uso de cada artículo personal y el significado de la bandera y el khanda. En [[sijismo/estudios/el-templo-dorado|el complejo del Templo Dorado]], el dosel y el chaur se asocian al trato a la escritura como gurú, mientras los Nishan Sahib cumplen funciones de identificación y presencia pública. Los cuatro accesos del santuario tienen, en la interpretación institucional sij, un sentido de apertura a visitantes de todas las procedencias. La planta del edificio y el acceso por la calzada son datos arquitectónicos que pueden contrastarse por separado. [379, 385, 387, 388, 389, 390, 391, 392]
 
+Las acuñaciones estudiadas en [[sijismo/estudios/el-imperio-sij|El Imperio sij]] emplean ceca, fecha y leyendas alusivas a los gurús. Se pueden comparar una rupia de Amritsar catalogada por el Asian Art Museum y las series reunidas por el State Bank of Pakistan. El nombre asignado a una dinastía en una ficha numismática se distingue de lo que aparece escrito en el ejemplar. [393, 394, 395, 396]
+
 ## Fuentes
 
 - The Metropolitan Museum of Art. [The Art of South and Southeast Asia: A Resource for Educators](https://resources.metmuseum.org/resources/metpublications/pdf/The_Art_of_South_and_Southeast_Asia_A_Resource_for_Educators.pdf). Apartados de iconografía budista.
@@ -1417,3 +1423,7 @@ Los relatos de [[sijismo/gurus/los-gurus-del-sexto-al-decimo|Hargobind]] recuerd
 390. Charles M. Townsend. [The Darbar Sahib](https://academic.oup.com/edited-volume/34369/chapter-abstract/291508358).
 391. Louis E. Fenech. [The Cherished Five in Sikh History](https://academic.oup.com/book/39691).
 392. W. H. McLeod. [Sikhs of the Khalsa: A History of the Khalsa Rahit](https://books.google.com/books/about/Sikhs_of_the_Khalsa.html?id=HIrXAAAAMAAJ).
+393. J. S. Grewal. [The Sikh empire, 1799–1849](https://www.cambridge.org/core/books/abs/sikhs-of-the-punjab/sikh-empire-17991849/F392B4CF5D691DA781A20C00CCF5DC2A).
+394. State Bank of Pakistan Museum and Art Gallery. [Coins of the Sikhs](https://archive.sbp.org.pk/Museum/coins_sikhs.htm).
+395. Reserve Bank of India, Monetary Museum. [Coins of the Sikhs en sus colecciones coloniales](https://www.rbi.org.in/scripts/mc_colonial.aspx).
+396. Asian Art Museum, San Francisco. [Moneda de plata de Amritsar, 1800–1839](https://searchcollection.asianart.org/objects/14075/coin).

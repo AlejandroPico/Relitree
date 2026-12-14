@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 6413
+palabras: 6485
 fuentes:
   - "https://books.google.com/books?vid=ISBN0521438780"
   - "https://academic.oup.com/book/36659"
@@ -376,6 +376,11 @@ fuentes:
   - "https://academic.oup.com/edited-volume/34369/chapter-abstract/291508358"
   - "https://scholarworks.uni.edu/facpub/6276/"
   - "https://academic.oup.com/book/34788/chapter-abstract/297613464"
+  - "https://www.cambridge.org/core/books/abs/sikhs-of-the-punjab/sikh-empire-17991849/F392B4CF5D691DA781A20C00CCF5DC2A"
+  - "https://www.wallacecollection.org/explore/explore-in-depth/the-sikh-empire/"
+  - "https://archive.sbp.org.pk/Museum/coins_sikhs.htm"
+  - "https://library.gurmat.info/download/history-of-the-sikhs-the-sikh-lion-of-lahore-maharaja-ranjit-singh-1799-1839-volume-5-hari-ram-gupta.pdf"
+  - "https://www.wallacecollection.org/explore/explore-in-depth/the-sikh-empire/the-lahore-durbar-the-court-of-lahore/maharaja-ranjit-singh-lion-of-the-punjab/"
 ---
 
 # Calendarios y festividades del mundo
@@ -977,6 +982,8 @@ Bandi Chhor Divas recuerda la salida de [[sijismo/gurus/los-gurus-del-sexto-al-d
 
 La [[sijismo/estudios/la-khalsa-y-los-cinco-simbolos|fundación de la Khalsa]] en Vaisakhi de 1699 se conmemora con oraciones, procesiones y actos de servicio. El Amrit Sanchar se puede celebrar en otras fechas, según las condiciones de la congregación. En [[sijismo/estudios/persecuciones-y-martirios-sijs|la memoria del martirio de Arjan]], el reparto de chhabil, bebida fresca, expresa hospitalidad y recuerdo. El artículo sobre [[sijismo/estudios/el-templo-dorado|el Darbar Sahib]] sitúa lectura, iluminación y peregrinación en las celebraciones observadas en Amritsar. [353, 354, 356, 358, 360, 361, 362, 363, 364]
 
+La proclamación de Ranjit Singh como maharajá en 1801 ofrece un uso político de la reunión en torno a Vaisakhi. El artículo [[sijismo/estudios/el-imperio-sij|El Imperio sij]] sitúa ese acto después de la ocupación de Lahore de 1799. Se trata de un hito de fundación monárquica que se identifica por su año y contexto, mientras la conmemoración de la Khalsa remite al acto de Anandpur de 1699 y al calendario litúrgico de cada reunión. [360, 365, 366, 367, 368, 369]
+
 ## Fuentes
 
 - U.S. Naval Observatory. [Introduction to Calendars](https://aa.usno.navy.mil/faq/calendars).
@@ -1366,3 +1373,8 @@ La [[sijismo/estudios/la-khalsa-y-los-cinco-simbolos|fundación de la Khalsa]] e
 362. Charles M. Townsend. [The Darbar Sahib](https://academic.oup.com/edited-volume/34369/chapter-abstract/291508358).
 363. Louis E. Fenech. [Martyrdom and the Sikh Tradition](https://scholarworks.uni.edu/facpub/6276/).
 364. Louis E. Fenech. [The Tropics of Heroic Death: Martyrdom and the Sikh Tradition](https://academic.oup.com/book/34788/chapter-abstract/297613464).
+365. J. S. Grewal. [The Sikh empire, 1799–1849](https://www.cambridge.org/core/books/abs/sikhs-of-the-punjab/sikh-empire-17991849/F392B4CF5D691DA781A20C00CCF5DC2A).
+366. The Wallace Collection. [Exploring the Sikh Empire](https://www.wallacecollection.org/explore/explore-in-depth/the-sikh-empire/).
+367. State Bank of Pakistan Museum and Art Gallery. [Coins of the Sikhs](https://archive.sbp.org.pk/Museum/coins_sikhs.htm).
+368. Hari Ram Gupta. [History of the Sikhs, vol. 5, The Sikh Lion of Lahore, 1799–1839](https://library.gurmat.info/download/history-of-the-sikhs-the-sikh-lion-of-lahore-maharaja-ranjit-singh-1799-1839-volume-5-hari-ram-gupta.pdf).
+369. The Wallace Collection. [Maharaja Ranjit Singh: Lion of the Punjab](https://www.wallacecollection.org/explore/explore-in-depth/the-sikh-empire/the-lahore-durbar-the-court-of-lahore/maharaja-ranjit-singh-lion-of-the-punjab/).

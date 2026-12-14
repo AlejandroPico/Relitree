@@ -1,5 +1,9 @@
 # Relitree
 
+**Versión 1.8.67**
+
+La entrega 37.3 publica El Imperio sij, con la corte de Lahore, las provincias de Ranjit Singh, las guerras anglosijs y la anexión de 1849. Incorpora cuatro figuras, amplía los seis temas comparativos de E01 y reúne nueve de los doce artículos de Sijismo.
+
 **Versión 1.8.66**
 
 La entrega 37.2 publica El Gurú Granth Sahib, El Templo Dorado, La Khalsa y los cinco símbolos, y Persecuciones y martirios sijs. Incluye dieciséis figuras, amplía los seis temas comparativos de E01 y reúne ocho de los doce artículos de Sijismo.

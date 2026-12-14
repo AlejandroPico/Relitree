@@ -1,7 +1,7 @@
 ---
 estado: completo
 fase: E37
-palabras: 5071
+palabras: 5102
 orden: 4
 ficha_resumen: {"Primeros martirios de gurús": "Arjan (1606) y Tegh Bahadur (1675)", "Ghallugharas": "1746 y 1762", "Otros periodos estudiados": "Nankana Sahib, partición de 1947, Punjab y 1984, Oak Creek", "Fuentes": "Crónicas, archivos de reforma, informes y memoria oral"}
 fuentes:
@@ -60,6 +60,9 @@ fuentes:
   - "https://www.hindustantimes.com/cities/chandigarh-news/revisiting-golden-temple-40-years-after-op-bluestar-101717611504540.html"
   - "https://archives.fbi.gov/archives/milwaukee/press-releases/2013/healing-communities-and-remembering-the-victims-of-oak-creek"
   - "https://evers.wi.gov/Documents/080524_Proclamation_12th%20Anniversary%20of%20the%20Oak%20Creek%20Sikh%20Temple%20Shooting.pdf"
+  - "https://www.cambridge.org/core/books/abs/sikhs-of-the-punjab/sikh-empire-17991849/F392B4CF5D691DA781A20C00CCF5DC2A"
+  - "https://doi.org/10.1002/9781118455074.wbeoe314"
+  - "https://www.wallacecollection.org/explore/explore-in-depth/the-sikh-empire/"
 ---
 
 # Persecuciones y martirios sijs
@@ -187,6 +190,8 @@ Los dos *ghallugharas* ocurrieron en décadas próximas pero bajo actores difere
 ### De la persecución a nuevas instituciones
 
 En la segunda mitad del siglo XVIII las *misls* ganaron control de territorios y la comunidad reanudó la construcción de sus centros. Ese cambio de posición política no impidió que la persecución permaneciera en la memoria. Amritsar, rehabilitada en varias etapas, volvió a reunir congregaciones y grupos que reconocían allí una sede común. La presencia de *bungas* patrocinadas por distintos jefes permite estudiar las formas en que recursos y autoridad se redistribuyeron tras las matanzas. La memoria y las reconstrucciones materiales tomaron ritmos diferentes que convergieron en el uso renovado del santuario. [1, 21, 38, 39, 40, 41, 47]
+
+[[sijismo/estudios/el-imperio-sij|El Imperio sij]] sigue la generación posterior a las misls y la concentración de recursos que permitió a Ranjit Singh sostener una corte en Lahore y ampliar su patronazgo de Amritsar. [21, 40, 56, 57, 58]
 
 ## Nankana Sahib y el movimiento de reforma, 1921
 
@@ -320,3 +325,6 @@ Una práctica de lectura especialmente útil consiste en anotar, junto al nombre
 53. Hindustan Times. [Revisiting Golden Temple 40 years after Op Bluestar, reconstrucción y testimonios](https://www.hindustantimes.com/cities/chandigarh-news/revisiting-golden-temple-40-years-after-op-bluestar-101717611504540.html).
 54. Federal Bureau of Investigation. [Healing Communities and Remembering the Victims of Oak Creek, 2013](https://archives.fbi.gov/archives/milwaukee/press-releases/2013/healing-communities-and-remembering-the-victims-of-oak-creek).
 55. Gobierno de Wisconsin. [Proclamación del duodécimo aniversario de Oak Creek, 2024](https://evers.wi.gov/Documents/080524_Proclamation_12th%20Anniversary%20of%20the%20Oak%20Creek%20Sikh%20Temple%20Shooting.pdf).
+56. J. S. Grewal. [The Sikh empire, 1799–1849](https://www.cambridge.org/core/books/abs/sikhs-of-the-punjab/sikh-empire-17991849/F392B4CF5D691DA781A20C00CCF5DC2A).
+57. Wiley, The Encyclopedia of Empire. [Sikh Empire](https://doi.org/10.1002/9781118455074.wbeoe314).
+58. The Wallace Collection. [Exploring the Sikh Empire](https://www.wallacecollection.org/explore/explore-in-depth/the-sikh-empire/).

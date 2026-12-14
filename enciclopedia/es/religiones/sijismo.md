@@ -1,7 +1,7 @@
 ---
 estado: completo
 fase: E37
-palabras: 10137
+palabras: 10181
 ficha_resumen: {"Origen": "Punyab, finales del siglo XV", "Primer gurú": "Nanak, 1469–1539", "Gurú permanente": "Gurú Granth Sahib, reconocido desde 1708", "Vida comunitaria": "Gurdwara, canto devocional, langar y sevā"}
 fuentes:
   - "https://doi.org/10.1017/CHOL9780521268844"
@@ -62,6 +62,11 @@ fuentes:
   - "https://library.gurmat.info/download/history-of-the-sikhs-evolution-of-sikh-confederacies-1707-69-volume-2-hari-ram-gupta.pdf"
   - "https://www.cambridge.org/core/books/abs/sikhs-of-the-punjab/in-the-struggle-for-freedom-19201947/33DAB65C6FABA13297732C2674ABA2FE"
   - "https://www.hrw.org/news/2014/10/29/india-no-justice-1984-anti-sikh-bloodshed"
+  - "https://doi.org/10.1002/9781118455074.wbeoe314"
+  - "https://www.wallacecollection.org/explore/explore-in-depth/the-sikh-empire/the-lahore-durbar-the-court-of-lahore/"
+  - "https://searchcollection.asianart.org/objects/14075/coin"
+  - "https://www.nam.ac.uk/explore/first-sikh-war"
+  - "https://www.nam.ac.uk/explore/second-sikh-war"
 ---
 
 # Sijismo
@@ -399,6 +404,8 @@ El trabajo de J. S. Grewal sitúa las obras de los gurús y las instituciones en
 
 [[sijismo/estudios/el-guru-granth-sahib|El Gurú Granth Sahib]] sigue la historia del texto y su lectura. [[sijismo/estudios/el-templo-dorado|El Templo Dorado]] recorre el santuario, el estanque, el Akal Takht y la ciudad de Amritsar. [[sijismo/estudios/la-khalsa-y-los-cinco-simbolos|La Khalsa y los cinco símbolos]] documenta la iniciación y sus artículos de fe. [[sijismo/estudios/persecuciones-y-martirios-sijs|Persecuciones y martirios sijs]] enlaza el estudio de los martirios de los gurús con las matanzas del siglo XVIII y los episodios contemporáneos. [4, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58]
 
+[[sijismo/estudios/el-imperio-sij|El Imperio sij]] sigue el tránsito de las misls a la corte de Lahore, la expansión hacia Multán, Cachemira y Peshawar, y la anexión por la Compañía de las Indias Orientales en 1849. Incluye la administración, la moneda y el patronazgo de Ranjit Singh. [30, 31, 51, 59, 60, 61, 62, 63]
+
 ## Un caso de continuidad entre territorios
 
 ### Una lectura en Amritsar y otra en Cataluña
@@ -481,3 +488,8 @@ Para profundizar en el origen de la red, una ruta de lectura sigue primero los p
 56. Hari Ram Gupta. [History of the Sikhs, vol. 2, The Evolution of Sikh Confederacies, 1707–69](https://library.gurmat.info/download/history-of-the-sikhs-evolution-of-sikh-confederacies-1707-69-volume-2-hari-ram-gupta.pdf).
 57. J. S. Grewal. [In the struggle for freedom, 1920–1947](https://www.cambridge.org/core/books/abs/sikhs-of-the-punjab/in-the-struggle-for-freedom-19201947/33DAB65C6FABA13297732C2674ABA2FE).
 58. Human Rights Watch. [India: No Justice for 1984 Anti-Sikh Bloodshed](https://www.hrw.org/news/2014/10/29/india-no-justice-1984-anti-sikh-bloodshed).
+59. Wiley, The Encyclopedia of Empire. [Sikh Empire](https://doi.org/10.1002/9781118455074.wbeoe314).
+60. The Wallace Collection. [The Lahore Durbar: The Court of Lahore](https://www.wallacecollection.org/explore/explore-in-depth/the-sikh-empire/the-lahore-durbar-the-court-of-lahore/).
+61. Asian Art Museum, San Francisco. [Moneda de plata de Amritsar, 1800–1839](https://searchcollection.asianart.org/objects/14075/coin).
+62. National Army Museum, Reino Unido. [First Sikh War, 1845–1846](https://www.nam.ac.uk/explore/first-sikh-war).
+63. National Army Museum, Reino Unido. [Second Sikh War, 1848–1849](https://www.nam.ac.uk/explore/second-sikh-war).

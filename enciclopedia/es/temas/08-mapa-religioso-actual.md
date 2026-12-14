@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 6626
+palabras: 6687
 fuentes:
   - "https://www.pewresearch.org/religion/2025/06/09/hindu-population-change/"
   - "https://pluralism.org/hinduism"
@@ -436,6 +436,13 @@ fuentes:
   - "https://new.sgpc.net/sri-harmandir-sahib/"
   - "https://archives.fbi.gov/archives/milwaukee/press-releases/2013/healing-communities-and-remembering-the-victims-of-oak-creek"
   - "https://evers.wi.gov/Documents/080524_Proclamation_12th%20Anniversary%20of%20the%20Oak%20Creek%20Sikh%20Temple%20Shooting.pdf"
+  - "https://www.cambridge.org/core/books/abs/sikhs-of-the-punjab/sikh-empire-17991849/F392B4CF5D691DA781A20C00CCF5DC2A"
+  - "https://doi.org/10.1002/9781118455074.wbeoe314"
+  - "https://eos.learnpunjabi.org/ANGLO-SIKH%20TREATY%20%28AMRITSAR%2C%201809%29.html"
+  - "https://archivenepal.s3.amazonaws.com/digitalhimalaya/collections/journals/ebhr/pdf/EBHR_25%2626_full.pdf#page=72"
+  - "https://ignca.gov.in/Asi_data/63964.pdf#page=184"
+  - "https://ignca.gov.in/Asi_data/63964.pdf#page=189"
+  - "https://academic.oup.com/book/60796/chapter/528783454"
 ---
 
 # Mapa religioso actual: demografía y tendencias
@@ -1027,6 +1034,8 @@ Los lugares de [[sijismo/gurus/guru-nanak|Nanak]] quedaron repartidos entre Indi
 
 El [[sijismo/estudios/el-templo-dorado|Templo Dorado]] es un centro de culto situado en la ciudad de Amritsar, distinto del conjunto demográfico que se mide en el distrito o en el estado del Punyab. La [[sijismo/estudios/la-khalsa-y-los-cinco-simbolos|iniciación khalsa]] es un compromiso religioso y no se deduce de los censos de afiliación publicados para India, Inglaterra y Gales o Canadá. El caso de Oak Creek descrito en [[sijismo/estudios/persecuciones-y-martirios-sijs|Persecuciones y martirios sijs]] documenta un gurdwara y su función en Wisconsin. Es un caso local y su valor es histórico y comunitario, con una unidad de análisis distinta del censo. [408, 409, 411, 413, 414, 415, 416, 417, 418]
 
+[[sijismo/estudios/el-imperio-sij|El Imperio sij]] reconstruye Lahore, Multán, Cachemira y Peshawar como sedes vinculadas en momentos y bajo arreglos de gobierno diferentes. Su extensión histórica no sirve para estimar la afiliación contemporánea. Los censos de India, Inglaterra y Gales o Canadá cuentan poblaciones con coberturas propias. Los tratados de 1809 y 1846 y la anexión de 1849 ofrecen coordenadas políticas de otro periodo. [409, 411, 419, 420, 421, 422, 423, 424, 425]
+
 ## Fuentes
 
 - Conrad Hackett y colaboradores. [How the Global Religious Landscape Changed From 2010 to 2020](https://www.pewresearch.org/religion/2025/06/09/how-the-global-religious-landscape-changed-from-2010-to-2020/). Pew Research Center, 2025.
@@ -1474,3 +1483,10 @@ El [[sijismo/estudios/el-templo-dorado|Templo Dorado]] es un centro de culto sit
 416. Shiromani Gurdwara Parbandhak Committee. [Sri Harmandir Sahib](https://new.sgpc.net/sri-harmandir-sahib/).
 417. Federal Bureau of Investigation. [Healing Communities and Remembering the Victims of Oak Creek, 2013](https://archives.fbi.gov/archives/milwaukee/press-releases/2013/healing-communities-and-remembering-the-victims-of-oak-creek).
 418. Gobierno de Wisconsin. [Proclamación del duodécimo aniversario de Oak Creek, 2024](https://evers.wi.gov/Documents/080524_Proclamation_12th%20Anniversary%20of%20the%20Oak%20Creek%20Sikh%20Temple%20Shooting.pdf).
+419. J. S. Grewal. [The Sikh empire, 1799–1849](https://www.cambridge.org/core/books/abs/sikhs-of-the-punjab/sikh-empire-17991849/F392B4CF5D691DA781A20C00CCF5DC2A).
+420. Wiley, The Encyclopedia of Empire. [Sikh Empire](https://doi.org/10.1002/9781118455074.wbeoe314).
+421. Harbans Singh, ed., The Encyclopaedia of Sikhism. [Anglo-Sikh Treaty, Amritsar, 1809, con el texto del tratado](https://eos.learnpunjabi.org/ANGLO-SIKH%20TREATY%20%28AMRITSAR%2C%201809%29.html).
+422. European Bulletin of Himalayan Research. [Estudio histórico sobre Cachemira, el gobierno sij y el arreglo de 1846](https://archivenepal.s3.amazonaws.com/digitalhimalaya/collections/journals/ebhr/pdf/EBHR_25%2626_full.pdf#page=72).
+423. Indira Gandhi National Centre for the Arts, archivo digital. [Texto del Tratado de Lahore, celebrado el 9 de marzo de 1846](https://ignca.gov.in/Asi_data/63964.pdf#page=184).
+424. Indira Gandhi National Centre for the Arts, archivo digital. [Texto del Tratado de Amritsar, celebrado el 16 de marzo de 1846](https://ignca.gov.in/Asi_data/63964.pdf#page=189).
+425. Oxford Academic, Empire and the Peasant Proprietor. [Annexation of Punjab and Land Tenure](https://academic.oup.com/book/60796/chapter/528783454).

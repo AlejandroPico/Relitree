@@ -4,6 +4,8 @@ El registro de entregas recoge el trabajo incorporado. Las fases pendientes deta
 
 ## Registro de entregas
 
+- [x] Relitree 1.8.67. Entrega 37.3 con [El Imperio sij](enciclopedia/es/religiones/sijismo/estudios/el-imperio-sij.md). Nueve de doce artículos de E37. E01 actualizado en textos, simbología, calendarios, mapa, historiografía y glosario. La siguiente entrada es La partición de 1947 y 1984.
+
 - [x] Relitree 1.8.66. Entrega 37.2 con [El Gurú Granth Sahib](enciclopedia/es/religiones/sijismo/estudios/el-guru-granth-sahib.md), [El Templo Dorado](enciclopedia/es/religiones/sijismo/estudios/el-templo-dorado.md), [La Khalsa y los cinco símbolos](enciclopedia/es/religiones/sijismo/estudios/la-khalsa-y-los-cinco-simbolos.md), [Persecuciones y martirios sijs](enciclopedia/es/religiones/sijismo/estudios/persecuciones-y-martirios-sijs.md). Ocho de doce artículos de E37. E01 actualizado en textos, simbología, calendarios, mapa, historiografía y glosario. La siguiente entrada es El Imperio sij.
 
 - [x] Relitree 1.8.65. Entrega 37.1 con [Sijismo](enciclopedia/es/religiones/sijismo.md), [Gurú Nanak](enciclopedia/es/religiones/sijismo/gurus/guru-nanak.md), [Los gurús del segundo al quinto](enciclopedia/es/religiones/sijismo/gurus/los-gurus-del-segundo-al-quinto.md), [Los gurús del sexto al décimo](enciclopedia/es/religiones/sijismo/gurus/los-gurus-del-sexto-al-decimo.md). Cuatro de doce artículos de E37. E01 actualizado en textos, simbología, calendarios, mapa, historiografía y glosario. La siguiente entrada es El Gurú Granth Sahib.

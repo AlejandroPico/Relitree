@@ -1,7 +1,7 @@
 ---
 estado: completo
 fase: E37
-palabras: 5064
+palabras: 5097
 orden: 2
 ficha_resumen: {"Nombre": "Harmandir Sahib o Darbar Sahib", "Lugar": "Amritsar, Punyab indio", "Instalación del Adi Granth": "1604", "Conjunto": "Estanque, santuario, Akal Takht y langar"}
 fuentes:
@@ -48,6 +48,9 @@ fuentes:
   - "https://www.hrw.org/news/2014/10/29/india-no-justice-1984-anti-sikh-bloodshed"
   - "https://www.cambridge.org/core/books/abs/sikhs-of-the-punjab/epilogue/8F3C421A4FE0241B8675B3905DBA8FA4"
   - "https://www.hindustantimes.com/cities/chandigarh-news/revisiting-golden-temple-40-years-after-op-bluestar-101717611504540.html"
+  - "https://www.wallacecollection.org/explore/explore-in-depth/the-sikh-empire/the-lahore-durbar-the-court-of-lahore/"
+  - "https://pu.edu.pk/images/journal/history/PDF-FILES/12_58_2_21.pdf"
+  - "https://pjss.puchd.ac.in/issues/pjss-vol-ix-2022.pdf#page=106"
 ---
 
 # El Templo Dorado
@@ -161,6 +164,8 @@ Comprender la reconstrucción requiere atender a la escala de la ciudad. Los mer
 Ranjit Singh incorporó Amritsar a su ámbito de control a comienzos del siglo XIX, después de establecer su capital en Lahore. Su patrocinio y el de otras figuras contribuyeron a revestir de mármol parte del edificio y a aplicar láminas de metal dorado a las superficies altas. En la tradición moderna, el sobrenombre Golden Temple quedó ligado al resultado visible de esos trabajos. Las concesiones, aportaciones y fases de ejecución deben distinguirse si se asigna a una persona el patronazgo de una pieza concreta. La historia de las artes del complejo incluye el trabajo de talleres con especialidades distintas y las reparaciones que siguieron a la primera intervención. [1, 13, 16, 31, 32, 33, 34]
 
 La cúpula y la parte alta del edificio son hoy los rasgos más reconocibles desde la orilla. El término dorado describe un acabado sobre una estructura construida con otros materiales. La cubierta, el soporte, las placas y la capa exterior pueden requerir intervenciones diferentes de conservación. Si se compara una fotografía del siglo XIX y una actual, el brillo varía también por exposición, hora y punto de vista. La evidencia física principal para fechar un acabado viene del examen de la pieza y de los registros de intervención que pueden vincularse con ella. [13, 31, 32, 33, 34, 36]
+
+[[sijismo/estudios/el-imperio-sij|El Imperio sij]] sitúa el patronazgo del Darbar Sahib junto a las concesiones a instituciones religiosas, la instalación de la corte en Lahore y los trabajos de los talleres vinculados a Ranjit Singh. [13, 16, 31, 32, 44, 45, 46]
 
 ### Una acuarela y lo que deja ver
 
@@ -288,3 +293,6 @@ La visita nocturna ofrece otro ejemplo. El reflejo y la iluminación cambian la 
 41. Human Rights Watch. [India: No Justice for 1984 Anti-Sikh Bloodshed](https://www.hrw.org/news/2014/10/29/india-no-justice-1984-anti-sikh-bloodshed).
 42. J. S. Grewal. [Epílogo de The Sikhs of the Punjab](https://www.cambridge.org/core/books/abs/sikhs-of-the-punjab/epilogue/8F3C421A4FE0241B8675B3905DBA8FA4).
 43. Hindustan Times. [Revisiting Golden Temple 40 years after Op Bluestar, reconstrucción y testimonios](https://www.hindustantimes.com/cities/chandigarh-news/revisiting-golden-temple-40-years-after-op-bluestar-101717611504540.html).
+44. The Wallace Collection. [The Lahore Durbar: The Court of Lahore](https://www.wallacecollection.org/explore/explore-in-depth/the-sikh-empire/the-lahore-durbar-the-court-of-lahore/).
+45. Khola Cheema y Tohid Ahmad. [Maharaja Ranjit Singh, Court, and Culture of Lahore Darbar](https://pu.edu.pk/images/journal/history/PDF-FILES/12_58_2_21.pdf).
+46. Panjab University, Panjab Journal of Sikh Studies. [Estudio de los dharmarth, concesiones religiosas de los gobiernos del Punyab](https://pjss.puchd.ac.in/issues/pjss-vol-ix-2022.pdf#page=106).

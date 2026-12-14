@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 6634
+palabras: 6711
 fuentes:
   - "https://fid4sa-repository.ub.uni-heidelberg.de/110/1/VedicCanon_1997.pdf"
   - "https://ich.unesco.org/en/RL/vedic-chanting-00062"
@@ -511,6 +511,16 @@ fuentes:
   - "https://scholarworks.uni.edu/facpub/6276/"
   - "https://scholarworks.uni.edu/facpub/6275/"
   - "https://academic.oup.com/book/34788/chapter-abstract/297613464"
+  - "https://www.cambridge.org/core/books/abs/sikhs-of-the-punjab/sikh-empire-17991849/F392B4CF5D691DA781A20C00CCF5DC2A"
+  - "https://www.wallacecollection.org/explore/explore-in-depth/the-sikh-empire/the-lahore-durbar-the-court-of-lahore/"
+  - "https://pu.edu.pk/images/journal/history/PDF-FILES/12_58_2_21.pdf"
+  - "https://searchcollection.asianart.org/objects/14075/coin"
+  - "https://eos.learnpunjabi.org/ANGLO-SIKH%20TREATY%20%28AMRITSAR%2C%201809%29.html"
+  - "https://ignca.gov.in/Asi_data/63964.pdf#page=184"
+  - "https://ignca.gov.in/Asi_data/63964.pdf#page=189"
+  - "https://pjhc.nihcr.edu.pk/wp-content/uploads/2020/09/6.-FINAL-20-07-20-Sarkar-e-Khalsa-Robina-and-Bilal-formated.pdf"
+  - "https://books.google.com/books/about/Agrarian_System_of_the_Sikhs.html?id=HgIkyAEACAAJ"
+  - "https://academic.oup.com/book/60796/chapter/528783454"
 ---
 
 # Historia del estudio de las religiones
@@ -1122,6 +1132,8 @@ Gurinder Singh Mann y Pashaura Singh han estudiado la formación del canon sij c
 
 El estudio del [[sijismo/estudios/el-guru-granth-sahib|Gurú Granth Sahib]] amplía la comparación de manuscritos de Gurinder Singh Mann y Pashaura Singh. La historia de [[sijismo/estudios/la-khalsa-y-los-cinco-simbolos|la Khalsa]] coteja el relato temprano de Sainapat, los análisis de Purnima Dhavan y Louis Fenech y la formulación normativa moderna. Fenech estudia también la formación del lenguaje del martirio y su aplicación a Arjan en fuentes de distintas épocas; el [[sijismo/estudios/persecuciones-y-martirios-sijs|recorrido de persecuciones]] contrasta esas lecturas con documentos de gobierno, archivos y memoria oral. [[sijismo/estudios/el-templo-dorado|El Templo Dorado]] incorpora la descripción de Charles M. Townsend y la documentación patrimonial de Amritsar. [468, 473, 476, 478, 479, 480, 481, 482, 483, 484, 485, 486, 487, 488, 489]
 
+[[sijismo/estudios/el-imperio-sij|El Imperio sij]] coteja el relato del Estado de Lahore de J. S. Grewal con la historia agraria de Indu Banga, las colecciones numismáticas y las reproducciones de los tratados de Amritsar de 1809 y 1846 y de Lahore de 1846. La crónica de corte, escrita en persa, permite seguir actos, embajadas y nombramientos con la perspectiva de sus escribas. La moneda y los archivos de tierras completan el examen mediante fuentes cuya finalidad original era diferente. [490, 491, 492, 493, 494, 495, 496, 497, 498, 499]
+
 ## Fuentes
 
 - Talal Asad. [Genealogies of Religion](https://www.press.jhu.edu/books/title/1644/genealogies-religion). Johns Hopkins University Press, 1993.
@@ -1643,3 +1655,13 @@ El estudio del [[sijismo/estudios/el-guru-granth-sahib|Gurú Granth Sahib]] ampl
 487. Louis E. Fenech. [Martyrdom and the Sikh Tradition](https://scholarworks.uni.edu/facpub/6276/).
 488. Louis E. Fenech. [Martyrdom and the Execution of Guru Arjan in Early Sikh Sources](https://scholarworks.uni.edu/facpub/6275/).
 489. Louis E. Fenech. [The Tropics of Heroic Death: Martyrdom and the Sikh Tradition](https://academic.oup.com/book/34788/chapter-abstract/297613464).
+490. J. S. Grewal. [The Sikh empire, 1799–1849](https://www.cambridge.org/core/books/abs/sikhs-of-the-punjab/sikh-empire-17991849/F392B4CF5D691DA781A20C00CCF5DC2A).
+491. The Wallace Collection. [The Lahore Durbar: The Court of Lahore](https://www.wallacecollection.org/explore/explore-in-depth/the-sikh-empire/the-lahore-durbar-the-court-of-lahore/).
+492. Khola Cheema y Tohid Ahmad. [Maharaja Ranjit Singh, Court, and Culture of Lahore Darbar](https://pu.edu.pk/images/journal/history/PDF-FILES/12_58_2_21.pdf).
+493. Asian Art Museum, San Francisco. [Moneda de plata de Amritsar, 1800–1839](https://searchcollection.asianart.org/objects/14075/coin).
+494. Harbans Singh, ed., The Encyclopaedia of Sikhism. [Anglo-Sikh Treaty, Amritsar, 1809, con el texto del tratado](https://eos.learnpunjabi.org/ANGLO-SIKH%20TREATY%20%28AMRITSAR%2C%201809%29.html).
+495. Indira Gandhi National Centre for the Arts, archivo digital. [Texto del Tratado de Lahore, celebrado el 9 de marzo de 1846](https://ignca.gov.in/Asi_data/63964.pdf#page=184).
+496. Indira Gandhi National Centre for the Arts, archivo digital. [Texto del Tratado de Amritsar, celebrado el 16 de marzo de 1846](https://ignca.gov.in/Asi_data/63964.pdf#page=189).
+497. Robina Shoeb y Muhammad Bilal. [Sarkar-e-Khalsa: Status and Role of Muslim Courtiers, 1799–1849](https://pjhc.nihcr.edu.pk/wp-content/uploads/2020/09/6.-FINAL-20-07-20-Sarkar-e-Khalsa-Robina-and-Bilal-formated.pdf).
+498. Indu Banga. [Agrarian System of the Sikhs: Late Eighteenth and Early Nineteenth Century](https://books.google.com/books/about/Agrarian_System_of_the_Sikhs.html?id=HgIkyAEACAAJ).
+499. Oxford Academic, Empire and the Peasant Proprietor. [Annexation of Punjab and Land Tenure](https://academic.oup.com/book/60796/chapter/528783454).

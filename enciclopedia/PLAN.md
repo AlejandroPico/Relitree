@@ -717,15 +717,17 @@ Las primeras entregas cubren los movimientos judíos modernos. Los Saduceos se s
 
 **Entrega 37.2.** Relitree 1.8.66. Ocho de doce artículos completos. Actualizados los seis temas comparativos de E01.
 
-- [x] [Sijismo (artículo principal)](es/religiones/sijismo.md). 10.137 palabras de cuerpo y 10 figuras documentadas.
+**Entrega 37.3.** Relitree 1.8.67. Nueve de doce artículos completos. El Imperio sij y actualización de los seis temas comparativos de E01.
+
+- [x] [Sijismo (artículo principal)](es/religiones/sijismo.md). 10.181 palabras de cuerpo y 10 figuras documentadas.
 - [x] [Gurú Nanak](es/religiones/sijismo/gurus/guru-nanak.md). 5.038 palabras de cuerpo y 4 figuras documentadas.
 - [x] [Los gurús del segundo al quinto](es/religiones/sijismo/gurus/los-gurus-del-segundo-al-quinto.md). 5.084 palabras de cuerpo y 4 figuras documentadas.
 - [x] [Los gurús del sexto al décimo](es/religiones/sijismo/gurus/los-gurus-del-sexto-al-decimo.md). 5.057 palabras de cuerpo y 4 figuras documentadas.
 - [x] [El Gurú Granth Sahib](es/religiones/sijismo/estudios/el-guru-granth-sahib.md). 5.031 palabras de cuerpo y 4 figuras documentadas.
-- [x] [El Templo Dorado](es/religiones/sijismo/estudios/el-templo-dorado.md). 5.064 palabras de cuerpo y 4 figuras documentadas.
+- [x] [El Templo Dorado](es/religiones/sijismo/estudios/el-templo-dorado.md). 5.097 palabras de cuerpo y 4 figuras documentadas.
 - [x] [La Khalsa y los cinco símbolos](es/religiones/sijismo/estudios/la-khalsa-y-los-cinco-simbolos.md). 5.062 palabras de cuerpo y 4 figuras documentadas.
-- [x] [Persecuciones y martirios sijs](es/religiones/sijismo/estudios/persecuciones-y-martirios-sijs.md). 5.071 palabras de cuerpo y 4 figuras documentadas.
-- El Imperio sij
+- [x] [Persecuciones y martirios sijs](es/religiones/sijismo/estudios/persecuciones-y-martirios-sijs.md). 5.102 palabras de cuerpo y 4 figuras documentadas.
+- [x] [El Imperio sij](es/religiones/sijismo/estudios/el-imperio-sij.md). 5.048 palabras de cuerpo y 4 figuras documentadas.
 - La partición de 1947 y 1984
 - Prácticas y festividades sijs
 - El sijismo hoy

@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 6805
+palabras: 6858
 fuentes:
   - "https://fid4sa-repository.ub.uni-heidelberg.de/110/1/VedicCanon_1997.pdf"
   - "https://vedicheritage.gov.in/introduction/"
@@ -466,6 +466,15 @@ fuentes:
   - "https://academic.oup.com/book/34788/chapter-abstract/297613464"
   - "https://library.gurmat.info/download/history-of-the-sikhs-evolution-of-sikh-confederacies-1707-69-volume-2-hari-ram-gupta.pdf"
   - "https://www.thesikhencyclopedia.com/https/wwwthesikhencyclopediacom/sikh-struggle-against-mughal-empire-1708-1799/chhota-ghallughara/"
+  - "https://www.cambridge.org/core/books/abs/sikhs-of-the-punjab/rise-to-political-power-17081799/832A55666B8A8966093418C4CB1190BD"
+  - "https://www.cambridge.org/core/books/abs/sikhs-of-the-punjab/sikh-empire-17991849/F392B4CF5D691DA781A20C00CCF5DC2A"
+  - "https://www.wallacecollection.org/explore/explore-in-depth/the-sikh-empire/the-lahore-durbar-the-court-of-lahore/"
+  - "https://archive.sbp.org.pk/Museum/coins_sikhs.htm"
+  - "https://www.rbi.org.in/scripts/mc_colonial.aspx"
+  - "https://searchcollection.asianart.org/objects/14075/coin"
+  - "https://library.gurmat.info/download/history-of-the-sikhs-the-sikh-lion-of-lahore-maharaja-ranjit-singh-1799-1839-volume-5-hari-ram-gupta.pdf"
+  - "https://books.google.com/books/about/Agrarian_System_of_the_Sikhs.html?id=HgIkyAEACAAJ"
+  - "https://pjss.puchd.ac.in/issues/pjss-vol-ix-2022.pdf#page=106"
 ---
 
 # Glosario general
@@ -1203,6 +1212,8 @@ En [[hinduismo/deidades-i/brahma-y-sarasvati|Brahma y Sarasvati]] se distingue e
 **Rahit o rehat.** Disciplina que asume la persona iniciada. **Amrit Sanchar.** Ceremonia de iniciación de la [[sijismo/estudios/la-khalsa-y-los-cinco-simbolos|Khalsa]]. **Panj Piare.** Los cinco primeros iniciados en el relato de 1699 y, por extensión, las cinco personas que desempeñan esa función en una ceremonia. **Mahalā.** Indicación del gurú autor de una composición en el [[sijismo/estudios/el-guru-granth-sahib|Gurú Granth Sahib]]. **Prakāsh y sukhāsan.** Apertura ceremonial y disposición para el reposo del volumen. [424, 427, 433, 435, 436, 439, 440]
 **Sarovar.** Estanque de un recinto religioso, como el de [[sijismo/estudios/el-templo-dorado|Amritsar]]. **Parikramā.** Recorrido de circunvalación, en ese complejo alrededor del estanque. **Shahīdī.** Martirio y su conmemoración. **Ghallughara.** Devastación o matanza; en la [[sijismo/estudios/persecuciones-y-martirios-sijs|memoria sij]] identifica en particular los episodios de 1746 y 1762. [424, 437, 438, 441, 442, 443, 444]
 
+**Sarkār-i Khālsa.** Fórmula de legitimidad del gobierno de [[sijismo/estudios/el-imperio-sij|Lahore]] en relación con la Khalsa. **Darbar.** Corte o audiencia, según el contexto. **Jāgīr.** Asignación de ingresos de tierras en un marco de servicio o recompensa. **Dharmārth.** Concesión destinada a personas o instituciones religiosas. **Nanakshahi.** Denominación de series monetarias sijs con referencias a los gurús. [445, 446, 447, 448, 449, 450, 451, 452, 453]
+
 ## Fuentes
 
 - Relitree. [Guía para agentes y colaboradores](https://github.com/AlejandroPico/Relitree/blob/main/agentes.md).
@@ -1681,3 +1692,12 @@ En [[hinduismo/deidades-i/brahma-y-sarasvati|Brahma y Sarasvati]] se distingue e
 442. Louis E. Fenech. [The Tropics of Heroic Death: Martyrdom and the Sikh Tradition](https://academic.oup.com/book/34788/chapter-abstract/297613464).
 443. Hari Ram Gupta. [History of the Sikhs, vol. 2, The Evolution of Sikh Confederacies, 1707–69](https://library.gurmat.info/download/history-of-the-sikhs-evolution-of-sikh-confederacies-1707-69-volume-2-hari-ram-gupta.pdf).
 444. The Sikh Encyclopedia. [Chhota Ghallughara](https://www.thesikhencyclopedia.com/https/wwwthesikhencyclopediacom/sikh-struggle-against-mughal-empire-1708-1799/chhota-ghallughara/).
+445. J. S. Grewal. [Rise to political power, 1708–1799](https://www.cambridge.org/core/books/abs/sikhs-of-the-punjab/rise-to-political-power-17081799/832A55666B8A8966093418C4CB1190BD).
+446. J. S. Grewal. [The Sikh empire, 1799–1849](https://www.cambridge.org/core/books/abs/sikhs-of-the-punjab/sikh-empire-17991849/F392B4CF5D691DA781A20C00CCF5DC2A).
+447. The Wallace Collection. [The Lahore Durbar: The Court of Lahore](https://www.wallacecollection.org/explore/explore-in-depth/the-sikh-empire/the-lahore-durbar-the-court-of-lahore/).
+448. State Bank of Pakistan Museum and Art Gallery. [Coins of the Sikhs](https://archive.sbp.org.pk/Museum/coins_sikhs.htm).
+449. Reserve Bank of India, Monetary Museum. [Coins of the Sikhs en sus colecciones coloniales](https://www.rbi.org.in/scripts/mc_colonial.aspx).
+450. Asian Art Museum, San Francisco. [Moneda de plata de Amritsar, 1800–1839](https://searchcollection.asianart.org/objects/14075/coin).
+451. Hari Ram Gupta. [History of the Sikhs, vol. 5, The Sikh Lion of Lahore, 1799–1839](https://library.gurmat.info/download/history-of-the-sikhs-the-sikh-lion-of-lahore-maharaja-ranjit-singh-1799-1839-volume-5-hari-ram-gupta.pdf).
+452. Indu Banga. [Agrarian System of the Sikhs: Late Eighteenth and Early Nineteenth Century](https://books.google.com/books/about/Agrarian_System_of_the_Sikhs.html?id=HgIkyAEACAAJ).
+453. Panjab University, Panjab Journal of Sikh Studies. [Estudio de los dharmarth, concesiones religiosas de los gobiernos del Punyab](https://pjss.puchd.ac.in/issues/pjss-vol-ix-2022.pdf#page=106).

@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 7065
+palabras: 7132
 fuentes:
   - "https://obnb.uk/p16707532-the-rigveda-the-earliest-religious-poetry-of-india"
   - "https://fid4sa-repository.ub.uni-heidelberg.de/110/1/VedicCanon_1997.pdf"
@@ -437,6 +437,12 @@ fuentes:
   - "https://academic.oup.com/book/10787/chapter-abstract/158919311"
   - "https://academic.oup.com/book/10787/chapter-abstract/158923267"
   - "https://academic.oup.com/book/10787/chapter/158927008"
+  - "https://www.cambridge.org/core/books/abs/sikhs-of-the-punjab/sikh-empire-17991849/F392B4CF5D691DA781A20C00CCF5DC2A"
+  - "https://new.sgpc.net/sri-harmandir-sahib/"
+  - "https://www.wallacecollection.org/explore/explore-in-depth/the-sikh-empire/the-lahore-durbar-the-court-of-lahore/"
+  - "https://pu.edu.pk/images/journal/history/PDF-FILES/12_58_2_21.pdf"
+  - "https://pjhc.nihcr.edu.pk/wp-content/uploads/2020/09/6.-FINAL-20-07-20-Sarkar-e-Khalsa-Robina-and-Bilal-formated.pdf"
+  - "https://pjss.puchd.ac.in/issues/pjss-vol-ix-2022.pdf#page=106"
 ---
 
 # Textos sagrados del mundo comparados
@@ -1068,6 +1074,8 @@ La biografía de [[sijismo/gurus/guru-nanak|Nanak]] examina el Japji, el diálog
 
 [[sijismo/estudios/el-guru-granth-sahib|El Gurú Granth Sahib]] distingue los pothis vinculados a Goindval, la compilación instalada en 1604, las recensiones manuscritas y la edición impresa de referencia. Los términos ang, rāg y mahalā ofrecen coordenadas diferentes: página común, sección melódica e indicación de autoría. El capítulo compara la escritura continua larīvār y la presentación con palabras separadas, y explica cómo una congregación usa el volumen para el canto, la lectura de orientación y la recitación íntegra. [409, 410, 412, 416, 417, 418, 419, 420, 421]
 
+Durante [[sijismo/estudios/el-imperio-sij|el Imperio sij]], el patronazgo del Harmandir Sahib sostuvo el espacio en el que se leía y cantaba la escritura. La crónica de corte en persa, las órdenes de concesión y las inscripciones de moneda documentan otras actividades del mismo gobierno. Citar una crónica para un nombramiento y el Gurú Granth Sahib para una composición preserva las funciones distintas del documento administrativo y del corpus sagrado. [417, 421, 422, 423, 424, 425, 426, 427]
+
 ## Fuentes
 
 - UNESCO. [Tradition of Vedic chanting](https://ich.unesco.org/en/RL/vedic-chanting-00062).
@@ -1516,3 +1524,9 @@ La biografía de [[sijismo/gurus/guru-nanak|Nanak]] examina el Japji, el diálog
 419. Pashaura Singh. [A Survey of Early Manuscripts](https://academic.oup.com/book/10787/chapter-abstract/158919311).
 420. Pashaura Singh. [Raga Organization of the Adi Granth](https://academic.oup.com/book/10787/chapter-abstract/158923267).
 421. Pashaura Singh. [The Guru Granth Sahib: The Place of Scripture in the Sikh Tradition](https://academic.oup.com/book/10787/chapter/158927008).
+422. J. S. Grewal. [The Sikh empire, 1799–1849](https://www.cambridge.org/core/books/abs/sikhs-of-the-punjab/sikh-empire-17991849/F392B4CF5D691DA781A20C00CCF5DC2A).
+423. Shiromani Gurdwara Parbandhak Committee. [Sri Harmandir Sahib](https://new.sgpc.net/sri-harmandir-sahib/).
+424. The Wallace Collection. [The Lahore Durbar: The Court of Lahore](https://www.wallacecollection.org/explore/explore-in-depth/the-sikh-empire/the-lahore-durbar-the-court-of-lahore/).
+425. Khola Cheema y Tohid Ahmad. [Maharaja Ranjit Singh, Court, and Culture of Lahore Darbar](https://pu.edu.pk/images/journal/history/PDF-FILES/12_58_2_21.pdf).
+426. Robina Shoeb y Muhammad Bilal. [Sarkar-e-Khalsa: Status and Role of Muslim Courtiers, 1799–1849](https://pjhc.nihcr.edu.pk/wp-content/uploads/2020/09/6.-FINAL-20-07-20-Sarkar-e-Khalsa-Robina-and-Bilal-formated.pdf).
+427. Panjab University, Panjab Journal of Sikh Studies. [Estudio de los dharmarth, concesiones religiosas de los gobiernos del Punyab](https://pjss.puchd.ac.in/issues/pjss-vol-ix-2022.pdf#page=106).
