@@ -1,5 +1,9 @@
 # Relitree
 
+**Versión 1.8.65**
+
+La entrega 37.1 abre Sijismo con el artículo general, Gurú Nanak, Los gurús del segundo al quinto y Los gurús del sexto al décimo. La entrega incluye 22 figuras y amplía los seis temas comparativos de E01. Los estudios se abren desde Sijismo → Los diez gurús.
+
 **Versión 1.8.64**
 
 La entrega 36.3 cierra Deidades hindúes (II) con doce estudios y publica Diosas de aldea del sur, Garuda, Nandi y los vahanas, Nagas, yakshas, gandharvas y apsaras, y Asuras, rakshasas y demonios. Los cuatro estudios incorporan dieciséis esquemas y amplían los seis temas comparativos de E01.

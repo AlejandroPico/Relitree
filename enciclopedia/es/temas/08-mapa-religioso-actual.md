@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 6383
+palabras: 6534
 fuentes:
   - "https://www.pewresearch.org/religion/2025/06/09/hindu-population-change/"
   - "https://pluralism.org/hinduism"
@@ -422,6 +422,14 @@ fuentes:
   - "https://apsaraauthority.gov.kh/2021/06/14/angkor-wat/"
   - "https://whc.unesco.org/en/list/668"
   - "https://www.wmf.org/projects/churning-ocean-milk-gallery-conservation-project"
+  - "https://www.partitionmuseum.org/partition-museum"
+  - "https://www.pib.gov.in/Pressreleaseshare.aspx?PRID=1589022&lang=2&reg=48"
+  - "https://academic.oup.com/edited-volume/34369/chapter-abstract/291510384"
+  - "https://www.ons.gov.uk/peoplepopulationandcommunity/culturalidentity/religion/articles/sikhidentityenglandandwales/census2021"
+  - "https://censusindia.gov.in/nada/index.php/catalog/11361/study-description"
+  - "https://censusindia.gov.in/nada/index.php/catalog/11389/"
+  - "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=9810035301"
+  - "https://afersreligiosos.gencat.cat/web/.content/02_que-oferim/recursos-gestio-diversitat-religiosa/mitjans-de-comunicacio/recomendaciones-religion.pdf"
 ---
 
 # Mapa religioso actual: demografía y tendencias
@@ -1006,6 +1014,10 @@ El circuito de los [[hinduismo/deidades-ii/los-navagraha|Navagraha]] enlaza temp
 
 Samayapuram y Saundatti son centros de peregrinación de las [[hinduismo/deidades-ii/diosas-de-aldea-del-sur|diosas Māriyammaṉ y Yellamma]]. Las imágenes de [[hinduismo/deidades-ii/garuda-nandi-y-los-vahanas|Viṣṇu y Garuḍa]] se documentan también en el valle de Katmandú. En Angkor, los programas escultóricos presentan [[hinduismo/deidades-ii/nagas-yakshas-gandharvas-y-apsaras|nāga y figuras celestes]] y un relieve de la cooperación de [[hinduismo/deidades-ii/asuras-rakshasas-y-demonios|devas y asuras]] en el océano de leche. [397, 398, 399, 400, 401, 402, 403, 404]
 
+## Afiliación sij en el Punyab y la diáspora
+
+El censo indio de 2011 registró unos 20,8 millones de personas en la categoría religiosa [[sijismo|sij]], de las cuales unos dieciséis millones vivían en el estado del Punyab, cerca del 58 % de la población del estado. Inglaterra y Gales registraron 524.140 residentes habituales de religión sij en 2021 y 525.865 personas si se incluyen quienes se identificaron como sijs solo por grupo étnico. Canadá estimó 771.790 personas de religión sij sobre 36.328.480 personas en hogares privados, también en 2021. Cada fuente define su cobertura y pregunta. [408, 409, 410, 411]
+Los lugares de [[sijismo/gurus/guru-nanak|Nanak]] quedaron repartidos entre India y Pakistán en 1947. El acceso a Kartarpur desde territorio indio se modificó con el acuerdo de corredor de 2019. En Cataluña, la Generalitat sitúa la primera implantación en Barcelona en el contexto de la migración de fines del siglo XX. El recuento de lugares de culto mide una infraestructura comunitaria. [405, 406, 407, 412]
 
 ## Fuentes
 
@@ -1440,3 +1452,11 @@ Samayapuram y Saundatti son centros de peregrinación de las [[hinduismo/deidade
 402. APSARA National Authority. [Angkor Wat, sitio y repertorio escultórico](https://apsaraauthority.gov.kh/2021/06/14/angkor-wat/).
 403. UNESCO World Heritage Centre. [Angkor](https://whc.unesco.org/en/list/668).
 404. World Monuments Fund. [Churning of the Ocean of Milk Gallery Conservation Project](https://www.wmf.org/projects/churning-ocean-milk-gallery-conservation-project).
+405. Partition Museum. [Amritsar y Delhi, exposiciones sobre la partición de 1947](https://www.partitionmuseum.org/partition-museum).
+406. Press Information Bureau, Gobierno de India. [Acuerdo sobre el corredor de Kartarpur, 24 de octubre de 2019](https://www.pib.gov.in/Pressreleaseshare.aspx?PRID=1589022&lang=2&reg=48).
+407. Darshan Singh Tatla. [The Sikh Diaspora](https://academic.oup.com/edited-volume/34369/chapter-abstract/291510384).
+408. Office for National Statistics. [Sikh identity, England and Wales, Census 2021](https://www.ons.gov.uk/peoplepopulationandcommunity/culturalidentity/religion/articles/sikhidentityenglandandwales/census2021).
+409. Office of the Registrar General and Census Commissioner, India. [C-01, población por comunidad religiosa, India, censo de 2011](https://censusindia.gov.in/nada/index.php/catalog/11361/study-description).
+410. Office of the Registrar General and Census Commissioner, India. [C-01, población por comunidad religiosa, Punyab, censo de 2011](https://censusindia.gov.in/nada/index.php/catalog/11389/).
+411. Statistics Canada. [Religion by gender and age, Census of Population 2021, tabla 98-10-0353-01](https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=9810035301).
+412. Generalitat de Catalunya. [Recomendaciones sobre el tratamiento informativo del hecho religioso, apartado sobre el sijismo](https://afersreligiosos.gencat.cat/web/.content/02_que-oferim/recursos-gestio-diversitat-religiosa/mitjans-de-comunicacio/recomendaciones-religion.pdf).

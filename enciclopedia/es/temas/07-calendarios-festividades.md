@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 6235
+palabras: 6346
 fuentes:
   - "https://books.google.com/books?vid=ISBN0521438780"
   - "https://academic.oup.com/book/36659"
@@ -364,6 +364,14 @@ fuentes:
   - "https://ich.unesco.org/en/RL/mudiyettu-ritual-theatre-and-dance-drama-of-kerala-00345"
   - "https://news.tirumala.org/garuda-seva-held-with-utmost-religious-fervour/"
   - "https://www.keralatourism.org/onam/history/mahabali-legend"
+  - "https://publication.sgpc.net/assets/publication_pdf/other_publication_pdf/Sikh_Rehat_Maryada_English.pdf"
+  - "https://pluralism.org/sikhism"
+  - "https://www.cambridge.org/core/books/abs/sikhs-of-the-punjab/transformation-of-the-sikh-panth-16061708/0F6C71B4060350DA873A39029AC23668"
+  - "https://www.qmul.ac.uk/faith/media/faith/documents/Sikhism.pdf"
+  - "https://www.sikhmissionarysociety.org/sms/smspublications/JanamsakhiTraditionAnAnalyticalStudy.pdf"
+  - "https://academic.oup.com/book/4017"
+  - "https://academic.oup.com/book/4017/chapter-abstract/145673953"
+  - "https://academic.oup.com/book/36926/chapter-abstract/322204187"
 ---
 
 # Calendarios y festividades del mundo
@@ -958,6 +966,10 @@ Los siete primeros [[hinduismo/deidades-ii/los-navagraha|Navagraha]] dan nombre 
 
 En Kerala, el Mudiyettu representa la lucha de Bhadrakālī, una de las tradiciones examinadas en [[hinduismo/deidades-ii/diosas-de-aldea-del-sur|Diosas de aldea del sur]]. En Tirumala, [[hinduismo/deidades-ii/garuda-nandi-y-los-vahanas|Garuḍa]] lleva una imagen procesional en jornadas anunciadas. En Onam se recuerda el retorno de [[hinduismo/deidades-ii/asuras-rakshasas-y-demonios|Mahābali]], y las Ramlilas representan el conflicto entre Rāma y Rāvaṇa. [319, 349, 350, 351, 352]
 
+## Vaisakhi, los gurpurabs y Bandi Chhor
+
+Vaisakhi conmemora en el [[sijismo|sijismo]] el establecimiento de la Khalsa en Anandpur en 1699 y coincide con el mes solar de Vaisakh. En varios calendarios de uso sij, el gurpurab del nacimiento de [[sijismo/gurus/guru-nanak|Gurú Nanak]] se observa en la luna llena de Kattak. El día conmemorado y la fecha histórica del nacimiento se documentan por separado. [353, 354, 356, 357, 360]
+Bandi Chhor Divas recuerda la salida de [[sijismo/gurus/los-gurus-del-sexto-al-decimo|Hargobind]] del fuerte de Gwalior y suele coincidir con Diwali. Entre los aniversarios del martirio figura el de [[sijismo/gurus/los-gurus-del-segundo-al-quinto|Gurú Arjan]]. Para dar una fecha gregoriana de estos actos se debe identificar el calendario que anuncia la congregación en ese año, tanto en el Punyab como en la diáspora. [354, 355, 356, 358, 359]
 
 ## Fuentes
 
@@ -1336,3 +1348,11 @@ En Kerala, el Mudiyettu representa la lucha de Bhadrakālī, una de las tradicio
 350. UNESCO. [Mudiyettu, Ritual Theatre and Dance Drama of Kerala](https://ich.unesco.org/en/RL/mudiyettu-ritual-theatre-and-dance-drama-of-kerala-00345).
 351. Tirumala Tirupati Devasthanams. [Garuda Seva Held with Utmost Religious Fervour](https://news.tirumala.org/garuda-seva-held-with-utmost-religious-fervour/).
 352. Kerala Tourism. [The Legend of Mahabali and Onam](https://www.keralatourism.org/onam/history/mahabali-legend).
+353. Shiromani Gurdwara Parbandhak Committee. [Sikh Rehat Maryada, código de conducta](https://publication.sgpc.net/assets/publication_pdf/other_publication_pdf/Sikh_Rehat_Maryada_English.pdf).
+354. Harvard University, The Pluralism Project. [Sikhism, introducción y comunidades](https://pluralism.org/sikhism).
+355. J. S. Grewal. [Transformation of the Sikh Panth, 1606–1708](https://www.cambridge.org/core/books/abs/sikhs-of-the-punjab/transformation-of-the-sikh-panth-16061708/0F6C71B4060350DA873A39029AC23668).
+356. Queen Mary University of London. [Sikhism faith guide, calendario y celebraciones](https://www.qmul.ac.uk/faith/media/faith/documents/Sikhism.pdf).
+357. Kirpal Singh. [Janamsakhi Tradition: An Analytical Study](https://www.sikhmissionarysociety.org/sms/smspublications/JanamsakhiTraditionAnAnalyticalStudy.pdf).
+358. Pashaura Singh. [Life and Work of Guru Arjan](https://academic.oup.com/book/4017).
+359. Pashaura Singh. [The Martyrdom of Guru Arjan](https://academic.oup.com/book/4017/chapter-abstract/145673953).
+360. J. S. Grewal. [The Baisakhi of 1699](https://academic.oup.com/book/36926/chapter-abstract/322204187).

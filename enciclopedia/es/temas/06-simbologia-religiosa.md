@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 6342
+palabras: 6466
 fuentes:
   - "https://academic.oup.com/book/50014/chapter-abstract/422709244"
   - "https://gretil.sub.uni-goettingen.de/gretil.htm"
@@ -392,6 +392,14 @@ fuentes:
   - "https://rubinmuseum.org/projecthimalayanart/essays/vishnu-riding-on-garuda/"
   - "https://www.metmuseum.org/art/collection/search/39100"
   - "https://www.clevelandart.org/art/1961.419"
+  - "https://publication.sgpc.net/assets/publication_pdf/other_publication_pdf/Sikh_Rehat_Maryada_English.pdf"
+  - "https://gurugranthsahib.io/"
+  - "https://www.si.edu/object/janamsakhi-paintings-guru-nanak-early-sikh-art-nikky-guninder-kaur-singh%3Asiris_sil_1169110"
+  - "https://doi.org/10.1080/17448727.2019.1702836"
+  - "https://pluralism.org/sikhism"
+  - "https://www.cambridge.org/core/books/abs/sikhs-of-the-punjab/transformation-of-the-sikh-panth-16061708/0F6C71B4060350DA873A39029AC23668"
+  - "https://www.sikhcoalition.org/about-sikhs/identity/"
+  - "https://www.rct.uk/collection/925202/guru-nanak-the-first-sikh-guru"
 ---
 
 # Simbología religiosa comparada
@@ -978,6 +986,10 @@ Un dintel de los [[hinduismo/deidades-ii/los-navagraha|Navagraha]] reúne los nu
 
 Las [[hinduismo/deidades-ii/diosas-de-aldea-del-sur|diosas de aldea]] reciben ofrendas cuyo soporte y destino se conocen a partir del lugar. [[hinduismo/deidades-ii/garuda-nandi-y-los-vahanas|Garuḍa y Nandi]] representan formas de transporte, servicio y orientación. Las capuchas distinguen a un [[hinduismo/deidades-ii/nagas-yakshas-gandharvas-y-apsaras|nāga]] en escenas diferentes, y el búfalo de [[hinduismo/deidades-ii/asuras-rakshasas-y-demonios|Mahiṣa]] identifica el episodio de Durgā. [330, 353, 372, 373, 374, 375, 376, 377, 378]
 
+## Signos de la escritura y emblemas sijs
+
+En el [[sijismo|sijismo]], ੴ, Ik Oankar, remite al comienzo del Gurú Granth Sahib. El khanda es un emblema de espada central, aro y dos hojas curvas. El Nishan Sahib es la bandera del gurdwara. Los artículos de la Khalsa son el cabello sin cortar, peine, brazalete, prenda y kirpán. El turbante protege y cubre el cabello y ofrece otra forma visible de identificación. [379, 380, 383, 385]
+Los relatos de [[sijismo/gurus/los-gurus-del-sexto-al-decimo|Hargobind]] recuerdan dos espadas como expresión de autoridad temporal y espiritual. Los retratos de [[sijismo/gurus/guru-nanak|Nanak]] y Mardana transmitidos por manuscritos y colecciones utilizan otros recursos visuales. Una pintura conservada en la Royal Collection Trust, datada entre 1800 y 1840, distingue a ambos por rótulos en gurmukhi y por la presencia del rabāb. Su época documenta la recepción artística. [381, 382, 384, 386]
 
 ## Fuentes
 
@@ -1383,3 +1395,11 @@ Las [[hinduismo/deidades-ii/diosas-de-aldea-del-sur|diosas de aldea]] reciben of
 376. Rubin Museum, Project Himalayan Art. [Vishnu Riding on Garuda](https://rubinmuseum.org/projecthimalayanart/essays/vishnu-riding-on-garuda/).
 377. The Metropolitan Museum of Art. [Buddha Sheltered by a Naga](https://www.metmuseum.org/art/collection/search/39100).
 378. Cleveland Museum of Art. [Parshva, escultura jaina](https://www.clevelandart.org/art/1961.419).
+379. Shiromani Gurdwara Parbandhak Committee. [Sikh Rehat Maryada, código de conducta](https://publication.sgpc.net/assets/publication_pdf/other_publication_pdf/Sikh_Rehat_Maryada_English.pdf).
+380. Sikh Research Institute. [Guru Granth Sahib, edición de estudio y traducciones](https://gurugranthsahib.io/).
+381. Nikky-Guninder Kaur Singh. [Janamsakhi: Paintings of Guru Nanak in Early Sikh Art, registro Smithsonian Libraries](https://www.si.edu/object/janamsakhi-paintings-guru-nanak-early-sikh-art-nikky-guninder-kaur-singh%3Asiris_sil_1169110).
+382. Sikh Formations. [Early Sikh imagery in Janam-sakhi painting: A comparison of the B-40, the Guler and the Unbound set](https://doi.org/10.1080/17448727.2019.1702836).
+383. Harvard University, The Pluralism Project. [Sikhism, introducción y comunidades](https://pluralism.org/sikhism).
+384. J. S. Grewal. [Transformation of the Sikh Panth, 1606–1708](https://www.cambridge.org/core/books/abs/sikhs-of-the-punjab/transformation-of-the-sikh-panth-16061708/0F6C71B4060350DA873A39029AC23668).
+385. Sikh Coalition. [Identity, artículos de fe y turbante](https://www.sikhcoalition.org/about-sikhs/identity/).
+386. Royal Collection Trust. [Guru Nanak, pintura de 1800–1840 con Bhai Mardana](https://www.rct.uk/collection/925202/guru-nanak-the-first-sikh-guru).

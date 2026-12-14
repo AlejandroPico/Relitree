@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 6840
+palabras: 6992
 fuentes:
   - "https://obnb.uk/p16707532-the-rigveda-the-earliest-religious-poetry-of-india"
   - "https://fid4sa-repository.ub.uni-heidelberg.de/110/1/VedicCanon_1997.pdf"
@@ -424,6 +424,13 @@ fuentes:
   - "https://press.uchicago.edu/ucp/books/book/chicago/C/bo3639377.html"
   - "https://gretil.sub.uni-goettingen.de/gret_utfbk.htm"
   - "https://books.google.com/books?id=AkYKhnvBpHkC"
+  - "https://academic.oup.com/book/25839"
+  - "https://publication.sgpc.net/assets/publication_pdf/other_publication_pdf/Sikh_Rehat_Maryada_English.pdf"
+  - "https://academic.oup.com/edited-volume/34369"
+  - "https://gurugranthsahib.io/"
+  - "https://gurugranthsahib.io/bani/introduction/74/HistoricalDimension"
+  - "https://academic.oup.com/book/10787"
+  - "https://academic.oup.com/book/36926/chapter-abstract/322209919"
 ---
 
 # Textos sagrados del mundo comparados
@@ -486,7 +493,7 @@ En [[valentinianismo|Valentinianismo]], el *Evangelio de la Verdad*, el *Tratado
 
 ## Nota editorial
 
-La ampliación comparará tradiciones judías, cristianas, musulmanas, hindúes, budistas, jainas y sijs, con atención a la pluralidad interna. Se enlazará con [[cristianismo|Cristianismo]], [[que-es-una-religion|Qué es una religión]] y el [[glosario-general|Glosario general]].
+La ampliación comparará tradiciones judías, cristianas, musulmanas, hindúes, budistas y jainas, con atención a la pluralidad interna. Se enlazará con [[cristianismo|Cristianismo]], [[que-es-una-religion|Qué es una religión]] y el [[glosario-general|Glosario general]].
 
 ### Las recensiones del *Libro secreto de Juan*
 
@@ -1048,6 +1055,10 @@ Los [[hinduismo/deidades-ii/los-navagraha|Navagraha]] se documentan en tratados 
 
 Las tradiciones de [[hinduismo/deidades-ii/diosas-de-aldea-del-sur|Draupadī Amman]] reelaboran la epopeya en festivales locales. El *Mahabharata* cuenta la búsqueda de néctar de [[hinduismo/deidades-ii/garuda-nandi-y-los-vahanas|Garuḍa]] y el interrogatorio del [[hinduismo/deidades-ii/nagas-yakshas-gandharvas-y-apsaras|yakṣa del estanque]]. El *Ramayana* da nombre y trayectoria propia a varios [[hinduismo/deidades-ii/asuras-rakshasas-y-demonios|rākṣasa]] de Laṅkā. [371, 373, 405, 406, 407, 408]
 
+## El Gurú Granth Sahib, del manuscrito a la lectura
+
+En el [[sijismo|sijismo]], la colección instalada en el Harmandir Sahib en 1604 se conoce como Adi Granth. Su organización por modos musicales permite leer juntos himnos de diferentes autorías. La forma recibida del Gurú Granth Sahib conserva obras de seis gurús, de otros autores devocionales y de bardos. La historia de la compilación, el reconocimiento de la escritura como gurú permanente y su instalación ceremonial en cada gurdwara son momentos diferentes de la transmisión. [409, 410, 412, 414]
+La biografía de [[sijismo/gurus/guru-nanak|Nanak]] examina el Japji, el diálogo Siddh Gosht y los himnos que evocan las conquistas de Babur. El estudio [[sijismo/gurus/los-gurus-del-segundo-al-quinto|de Angad a Arjan]] relaciona el uso de gurmukhi, los manuscritos de Goindval y la recopilación de 1604. El estudio [[sijismo/gurus/los-gurus-del-sexto-al-decimo|de Hargobind a Gobind Singh]] sitúa los poemas de Tegh Bahadur y la autoridad final de la escritura. Un ang localiza el himno, un rāg organiza la lectura musical y el encabezado mahalā señala al gurú autor. [409, 411, 412, 413, 414, 415]
 
 ## Fuentes
 
@@ -1484,3 +1495,10 @@ Las tradiciones de [[hinduismo/deidades-ii/diosas-de-aldea-del-sur|Draupadī Amm
 406. Alf Hiltebeitel. [The Cult of Draupadi, Volume 2: On Hindu Ritual and the Goddess](https://press.uchicago.edu/ucp/books/book/chicago/C/bo3639377.html).
 407. Muneo Tokunaga y GRETIL. [Mahābhārata, corpus sánscrito, libros I–XVIII](https://gretil.sub.uni-goettingen.de/gret_utfbk.htm).
 408. Gail Hinich Sutherland. [The Disguises of the Demon: The Development of the Yakṣa in Hinduism and Buddhism](https://books.google.com/books?id=AkYKhnvBpHkC).
+409. Gurinder Singh Mann. [The Making of Sikh Scripture](https://academic.oup.com/book/25839).
+410. Shiromani Gurdwara Parbandhak Committee. [Sikh Rehat Maryada, código de conducta](https://publication.sgpc.net/assets/publication_pdf/other_publication_pdf/Sikh_Rehat_Maryada_English.pdf).
+411. Pashaura Singh y Louis E. Fenech, eds. [The Oxford Handbook of Sikh Studies](https://academic.oup.com/edited-volume/34369).
+412. Sikh Research Institute. [Guru Granth Sahib, edición de estudio y traducciones](https://gurugranthsahib.io/).
+413. Sikh Research Institute. [Bābar-vāṇī, estudio del contexto histórico y acceso a las composiciones](https://gurugranthsahib.io/bani/introduction/74/HistoricalDimension).
+414. Pashaura Singh. [The Guru Granth Sahib: Canon, Meaning and Authority](https://academic.oup.com/book/10787).
+415. J. S. Grewal. [The Last Commandment](https://academic.oup.com/book/36926/chapter-abstract/322209919).

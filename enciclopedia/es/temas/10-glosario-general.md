@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 6562
+palabras: 6697
 fuentes:
   - "https://fid4sa-repository.ub.uni-heidelberg.de/110/1/VedicCanon_1997.pdf"
   - "https://vedicheritage.gov.in/introduction/"
@@ -444,6 +444,18 @@ fuentes:
   - "https://books.google.com/books?id=AkYKhnvBpHkC"
   - "https://academic.oup.com/book/55908"
   - "https://gretil.sub.uni-goettingen.de/gretil_elib/Mac897__Macdonell_VedicMythology.pdf"
+  - "https://academic.oup.com/book/25839"
+  - "https://publication.sgpc.net/assets/publication_pdf/other_publication_pdf/Sikh_Rehat_Maryada_English.pdf"
+  - "https://www.sikhcoalition.org/about-sikhs/beliefs/"
+  - "https://academic.oup.com/edited-volume/34369"
+  - "https://gurugranthsahib.io/"
+  - "https://www.si.edu/object/janamsakhi-paintings-guru-nanak-early-sikh-art-nikky-guninder-kaur-singh%3Asiris_sil_1169110"
+  - "https://pluralism.org/sikhism"
+  - "https://www.cambridge.org/core/books/abs/sikhs-of-the-punjab/transformation-of-the-sikh-panth-16061708/0F6C71B4060350DA873A39029AC23668"
+  - "https://www.cambridge.org/core/books/abs/religion-war-and-ethics/sikh-tradition/3C618385BAB30F0DBC9C58E15374294A"
+  - "https://academic.oup.com/book/10787"
+  - "https://academic.oup.com/book/36926/chapter-abstract/322204187"
+  - "https://academic.oup.com/book/36926/chapter-abstract/322209919"
 ---
 
 # Glosario general
@@ -1172,6 +1184,11 @@ En [[hinduismo/deidades-i/brahma-y-sarasvati|Brahma y Sarasvati]] se distingue e
 
 **Grāmadevatā** es una deidad de ámbito local en el estudio de las [[hinduismo/deidades-ii/diosas-de-aldea-del-sur|diosas de aldea]]. **Vāhana** designa el [[hinduismo/deidades-ii/garuda-nandi-y-los-vahanas|vehículo o montura divina]]. **Nāga** y **yakṣa** nombran clases de [[hinduismo/deidades-ii/nagas-yakshas-gandharvas-y-apsaras|seres asociados a custodia, aguas o riqueza]]. **Asura** puede expresar un [[hinduismo/deidades-ii/asuras-rakshasas-y-demonios|título de poder o un grupo rival]] según la época y la fuente. [404, 412, 415, 416, 417, 418, 419, 420, 421, 422]
 
+## Vocabulario sij
+
+**Adi Granth.** Compilación instalada en Amritsar en 1604 bajo el quinto gurú, Arjan. El [[sijismo|Gurú Granth Sahib]] es la escritura reconocida como gurú permanente. **Ang.** Unidad de paginación de su edición estándar. **Gurmukhi.** Escritura usada para transmitir el canon. **Rāg.** Marco musical que organiza gran parte de sus composiciones. [423, 424, 427, 432]
+**Sangat.** Congregación reunida en torno al gurú. **Pangat.** Fila de comensales en la comida común. **Langar.** Cocina y comida comunitaria abierta a visitantes. **Sevā.** Servicio voluntario, como preparar o servir alimentos. **Hukam.** Mandato u orden divino. Estos términos se estudian desde la comunidad de [[sijismo/gurus/guru-nanak|Kartarpur]] hasta la vida del gurdwara actual. [424, 425, 426, 429]
+**Khalsa.** Comunidad de iniciados instituida por [[sijismo/gurus/los-gurus-del-sexto-al-decimo|Gobind Singh]] en 1699. **Panth.** Camino y, por extensión, colectividad sij. **Mīrī-pīrī.** Conjunción de autoridad temporal y espiritual asociada a Hargobind. **Janamsakhi.** Relato devocional de la vida de Nanak. [424, 428, 430, 431, 433, 434]
 
 ## Fuentes
 
@@ -1629,3 +1646,15 @@ En [[hinduismo/deidades-i/brahma-y-sarasvati|Brahma y Sarasvati]] se distingue e
 420. Gail Hinich Sutherland. [The Disguises of the Demon: The Development of the Yakṣa in Hinduism and Buddhism](https://books.google.com/books?id=AkYKhnvBpHkC).
 421. Thomas Oberlies. [The Religion of the Ṛgveda](https://academic.oup.com/book/55908).
 422. Arthur Anthony Macdonell. [Vedic Mythology](https://gretil.sub.uni-goettingen.de/gretil_elib/Mac897__Macdonell_VedicMythology.pdf).
+423. Gurinder Singh Mann. [The Making of Sikh Scripture](https://academic.oup.com/book/25839).
+424. Shiromani Gurdwara Parbandhak Committee. [Sikh Rehat Maryada, código de conducta](https://publication.sgpc.net/assets/publication_pdf/other_publication_pdf/Sikh_Rehat_Maryada_English.pdf).
+425. Sikh Coalition. [Beliefs](https://www.sikhcoalition.org/about-sikhs/beliefs/).
+426. Pashaura Singh y Louis E. Fenech, eds. [The Oxford Handbook of Sikh Studies](https://academic.oup.com/edited-volume/34369).
+427. Sikh Research Institute. [Guru Granth Sahib, edición de estudio y traducciones](https://gurugranthsahib.io/).
+428. Nikky-Guninder Kaur Singh. [Janamsakhi: Paintings of Guru Nanak in Early Sikh Art, registro Smithsonian Libraries](https://www.si.edu/object/janamsakhi-paintings-guru-nanak-early-sikh-art-nikky-guninder-kaur-singh%3Asiris_sil_1169110).
+429. Harvard University, The Pluralism Project. [Sikhism, introducción y comunidades](https://pluralism.org/sikhism).
+430. J. S. Grewal. [Transformation of the Sikh Panth, 1606–1708](https://www.cambridge.org/core/books/abs/sikhs-of-the-punjab/transformation-of-the-sikh-panth-16061708/0F6C71B4060350DA873A39029AC23668).
+431. Torkel Brekke. [Sikh Tradition, en Religion, War, and Ethics](https://www.cambridge.org/core/books/abs/religion-war-and-ethics/sikh-tradition/3C618385BAB30F0DBC9C58E15374294A).
+432. Pashaura Singh. [The Guru Granth Sahib: Canon, Meaning and Authority](https://academic.oup.com/book/10787).
+433. J. S. Grewal. [The Baisakhi of 1699](https://academic.oup.com/book/36926/chapter-abstract/322204187).
+434. J. S. Grewal. [The Last Commandment](https://academic.oup.com/book/36926/chapter-abstract/322209919).

@@ -206,6 +206,8 @@ La entrega 36.2 incorpora Los Navagraha, Los Dikpala, Las Matrikas y diosas madr
 
 La entrega 36.3 publica Diosas de aldea del sur, Garuda, Nandi y los vahanas, Nagas, yakshas, gandharvas y apsaras, y Asuras, rakshasas y demonios en Relitree 1.8.64. Deidades hindúes (II) queda completa con doce estudios. El siguiente paso es E37, Sijismo, empezando por su artículo principal.
 
+La entrega 37.1 abre E37 en Relitree 1.8.65 con Sijismo, Gurú Nanak, Los gurús del segundo al quinto y Los gurús del sexto al décimo. Hay cuatro artículos completos de doce. La siguiente entrada es El Gurú Granth Sahib.
+
 ## Mantenimiento acumulativo de E01
 
 **Aplicación obligatoria en la misma entrega.** Quien añada una tradición a la enciclopedia o revise de manera sustancial una tradición existente, aunque el cambio se haga en un subartículo, debe revisar los seis temas comparativos de E01. Se considera sustancial un cambio que aporta información nueva, corrige una interpretación o sustituye un dato o una fuente relevante. Aplicar también el procedimiento al corregir, renombrar, fusionar o retirar una tradición si ello afecta a sus referencias en E01. Los ajustes de ortografía o presentación se benefician de una corrección directa cuando también afectan a una entrada comparativa.

@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 6423
+palabras: 6542
 fuentes:
   - "https://fid4sa-repository.ub.uni-heidelberg.de/110/1/VedicCanon_1997.pdf"
   - "https://ich.unesco.org/en/RL/vedic-chanting-00062"
@@ -489,6 +489,16 @@ fuentes:
   - "https://books.google.com/books?id=AkYKhnvBpHkC"
   - "https://academic.oup.com/book/55908"
   - "https://www.iranicaonline.org/articles/ahura-1-type-of-deity/"
+  - "https://academic.oup.com/book/25839"
+  - "https://www.si.edu/object/janamsakhi-paintings-guru-nanak-early-sikh-art-nikky-guninder-kaur-singh%3Asiris_sil_1169110"
+  - "https://doi.org/10.1080/17448727.2019.1702836"
+  - "https://www.sikhmissionarysociety.org/sms/smspublications/JanamsakhiTraditionAnAnalyticalStudy.pdf"
+  - "https://obnb.uk/p12601745-early-sikh-tradition-a-study-of-the-janam-sakhis"
+  - "https://academic.oup.com/book/10787"
+  - "https://academic.oup.com/book/4017"
+  - "https://academic.oup.com/book/4017/chapter-abstract/145673953"
+  - "https://persian.packhum.org/text/011001081/all"
+  - "https://academic.oup.com/book/12104"
 ---
 
 # Historia del estudio de las religiones
@@ -1093,6 +1103,10 @@ Los estudios comparativos de los [[hinduismo/deidades-ii/los-navagraha|Navagraha
 
 Las etnografías de [[hinduismo/deidades-ii/diosas-de-aldea-del-sur|diosas del sur]] documentan santuarios, peregrinos y responsabilidades de culto. El pilar de Besnagar documenta un [[hinduismo/deidades-ii/garuda-nandi-y-los-vahanas|estandarte de Garuḍa]]. Los estudios de los [[hinduismo/deidades-ii/nagas-yakshas-gandharvas-y-apsaras|yakṣa]] cotejan textos e iconografía. La comparación de *asura* y *ahura* permite seguir el vocabulario de [[hinduismo/deidades-ii/asuras-rakshasas-y-demonios|autoridad y rivalidad divina]] en tradiciones distintas. [421, 459, 460, 461, 462, 463, 464, 465, 466, 467]
 
+## Relatos de Nanak, códices y documentos imperiales
+
+Las janamsakhis de [[sijismo/gurus/guru-nanak|Nanak]] se conservan en familias narrativas que difieren en itinerarios y escenas. Kirpal Singh las coteja con la obra de Bhai Gurdas y distingue sus variantes. El manuscrito ilustrado B-40 permite estudiar la forma visual que adquirió esa memoria en el siglo XVIII. [469, 470, 471, 472]
+Gurinder Singh Mann y Pashaura Singh han estudiado la formación del canon sij cotejando manuscritos y mecanismos de autoridad. [[sijismo/gurus/los-gurus-del-segundo-al-quinto|El estudio hasta Arjan]] sitúa ese trabajo junto al relato imperial de Jahangir sobre la rebelión de Khusrau en 1606. Para [[sijismo/gurus/los-gurus-del-sexto-al-decimo|Gobind Singh]], Louis Fenech analiza la carta en verso a Aurangzeb dentro de una tradición literaria persa. Un códice, una memoria imperial y una epístola poética ofrecen evidencias de género y alcance diferentes. [468, 473, 474, 475, 476, 477]
 
 ## Fuentes
 
@@ -1593,3 +1607,13 @@ Las etnografías de [[hinduismo/deidades-ii/diosas-de-aldea-del-sur|diosas del s
 465. Gail Hinich Sutherland. [The Disguises of the Demon: The Development of the Yakṣa in Hinduism and Buddhism](https://books.google.com/books?id=AkYKhnvBpHkC).
 466. Thomas Oberlies. [The Religion of the Ṛgveda](https://academic.oup.com/book/55908).
 467. Encyclopaedia Iranica. [Ahura, tipo de deidad](https://www.iranicaonline.org/articles/ahura-1-type-of-deity/).
+468. Gurinder Singh Mann. [The Making of Sikh Scripture](https://academic.oup.com/book/25839).
+469. Nikky-Guninder Kaur Singh. [Janamsakhi: Paintings of Guru Nanak in Early Sikh Art, registro Smithsonian Libraries](https://www.si.edu/object/janamsakhi-paintings-guru-nanak-early-sikh-art-nikky-guninder-kaur-singh%3Asiris_sil_1169110).
+470. Sikh Formations. [Early Sikh imagery in Janam-sakhi painting: A comparison of the B-40, the Guler and the Unbound set](https://doi.org/10.1080/17448727.2019.1702836).
+471. Kirpal Singh. [Janamsakhi Tradition: An Analytical Study](https://www.sikhmissionarysociety.org/sms/smspublications/JanamsakhiTraditionAnAnalyticalStudy.pdf).
+472. W. H. McLeod. [Early Sikh Tradition: A Study of the Janam-sākhis, ficha bibliográfica](https://obnb.uk/p12601745-early-sikh-tradition-a-study-of-the-janam-sakhis).
+473. Pashaura Singh. [The Guru Granth Sahib: Canon, Meaning and Authority](https://academic.oup.com/book/10787).
+474. Pashaura Singh. [Life and Work of Guru Arjan](https://academic.oup.com/book/4017).
+475. Pashaura Singh. [The Martyrdom of Guru Arjan](https://academic.oup.com/book/4017/chapter-abstract/145673953).
+476. Jahangir, trad. Alexander Rogers, ed. Henry Beveridge. [Memoirs of Jahangir, vol. I, capítulo de la huida de Khusrau](https://persian.packhum.org/text/011001081/all).
+477. Louis E. Fenech. [The Sikh Zafar-nāmah of Guru Gobind Singh](https://academic.oup.com/book/12104).

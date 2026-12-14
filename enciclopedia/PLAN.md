@@ -713,10 +713,12 @@ Las primeras entregas cubren los movimientos judíos modernos. Los Saduceos se s
 
 ## Fase E37 · Hinduismo y sijismo · Sijismo
 
-- Sijismo (artículo principal)
-- Gurú Nanak
-- Los gurús del segundo al quinto
-- Los gurús del sexto al décimo
+**Entrega 37.1.** Relitree 1.8.65. Cuatro de doce artículos completos. Actualizados los seis temas comparativos de E01.
+
+- [x] [Sijismo (artículo principal)](es/religiones/sijismo.md). 10.072 palabras de cuerpo y 10 figuras documentadas.
+- [x] [Gurú Nanak](es/religiones/sijismo/gurus/guru-nanak.md). 5.038 palabras de cuerpo y 4 figuras documentadas.
+- [x] [Los gurús del segundo al quinto](es/religiones/sijismo/gurus/los-gurus-del-segundo-al-quinto.md). 5.029 palabras de cuerpo y 4 figuras documentadas.
+- [x] [Los gurús del sexto al décimo](es/religiones/sijismo/gurus/los-gurus-del-sexto-al-decimo.md). 5.003 palabras de cuerpo y 4 figuras documentadas.
 - El Gurú Granth Sahib
 - El Templo Dorado
 - La Khalsa y los cinco símbolos

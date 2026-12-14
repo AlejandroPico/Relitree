@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="256" viewBox="0 0 900 256" role="img" aria-labelledby="tit desc">
+<title id="tit">Tres registros de afiliación</title><desc id="desc">Cada censo usa su propia población de referencia y su propio año.</desc>
+<rect width="900" height="256" fill="#f8f6ef"/>
+<path d="M37 80H863" stroke="#825126" stroke-width="2"/>
+<text x="39" y="58" fill="#22252c" font-family="Georgia, serif" font-size="29">Tres registros de afiliación</text>
+<path d="M40 104v122" stroke="#825126" stroke-width="3"/>
+<text x="52" y="121" fill="#825126" font-family="Arial, sans-serif" font-size="13" font-weight="bold">INDIA, 2011</text>
+<text x="52" y="150" fill="#22252c" font-family="Georgia, serif" font-size="18">20,8 millones</text>
+<text x="52" y="174" fill="#373a45" font-family="Arial, sans-serif" font-size="15">Categoría religiosa sij del</text>
+<text x="52" y="191" fill="#373a45" font-family="Arial, sans-serif" font-size="15">C-01</text>
+<path d="M320 104v122" stroke="#825126" stroke-width="3"/>
+<text x="332" y="121" fill="#825126" font-family="Arial, sans-serif" font-size="13" font-weight="bold">INGLATERRA Y GALES, 2021</text>
+<text x="332" y="150" fill="#22252c" font-family="Georgia, serif" font-size="18">524.140 personas</text>
+<text x="332" y="174" fill="#373a45" font-family="Arial, sans-serif" font-size="15">Declaración de religión sij</text>
+<path d="M600 104v122" stroke="#825126" stroke-width="3"/>
+<text x="612" y="121" fill="#825126" font-family="Arial, sans-serif" font-size="13" font-weight="bold">CANADÁ, 2021</text>
+<text x="612" y="150" fill="#22252c" font-family="Georgia, serif" font-size="18">771.790 personas</text>
+<text x="612" y="174" fill="#373a45" font-family="Arial, sans-serif" font-size="15">Estimación en hogares privados</text>
+</svg>
