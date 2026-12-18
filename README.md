@@ -1,5 +1,9 @@
 # Relitree
 
+**Versión 1.8.73**
+
+La entrega 38.4 completa las doce entradas de E38. La enciclopedia incorpora Shaivismo, Pashupata, Tantrismo, Shaiva siddhanta, Shivaísmo de Cachemira y Tradición nath. Cada nodo abre su estudio con diez figuras y bibliografía. El buscador del árbol reconoce variantes como «Shivaísmo», «Pāśupata» y «Nātha Sampradāya».
+
 **Versión 1.8.72**
 
 La entrega 38.3 publica Hinduismo clásico. La ficha de Hinduismo enlaza el nuevo estudio de Fundamentos, con seis figuras y fuentes sobre las epopeyas, las inscripciones y la arquitectura de los santuarios. E38 reúne seis fichas completas.

@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="238" viewBox="0 0 960 238" role="img" aria-labelledby="tit desc">
+<title id="tit">Tres monasterios en la frontera</title><desc id="desc">Lugares vinculados por la peregrinación y por disputas de autoridad.</desc>
+<rect width="960" height="238" fill="#faf8f2"/>
+<text x="36" y="49" font-family="Georgia, serif" font-size="30" font-weight="400" fill="#77551c">Tres monasterios en la frontera</text>
+<path d="M36 74L924 74" stroke="#77551c" stroke-width="2"/>
+<text x="36" y="106" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#77551c">CAUGHERA</text>
+<text x="36" y="138" font-family="Georgia, serif" font-size="23" font-weight="400" fill="#202b32">Valle de Dang, Nepal</text>
+<text x="36" y="174" font-family="Arial, sans-serif" font-size="18" font-weight="400" fill="#384851">Archivo de los joguis y sede</text>
+<text x="36" y="197" font-family="Arial, sans-serif" font-size="18" font-weight="400" fill="#384851">monástica</text>
+<text x="338" y="106" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#77551c">DEVĪ PĀTAN</text>
+<text x="338" y="138" font-family="Georgia, serif" font-size="23" font-weight="400" fill="#202b32">Santuario de la Diosa</text>
+<text x="338" y="174" font-family="Arial, sans-serif" font-size="18" font-weight="400" fill="#384851">Relatos de fundación de</text>
+<text x="338" y="197" font-family="Arial, sans-serif" font-size="18" font-weight="400" fill="#384851">Ratannāth</text>
+<text x="640" y="106" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#77551c">GORAKHPUR</text>
+<text x="640" y="138" font-family="Georgia, serif" font-size="23" font-weight="400" fill="#202b32">Uttar Pradesh, India</text>
+<text x="640" y="174" font-family="Arial, sans-serif" font-size="18" font-weight="400" fill="#384851">Autoridad sobre el centro de</text>
+<text x="640" y="197" font-family="Arial, sans-serif" font-size="18" font-weight="400" fill="#384851">Devī Pātan</text>
+<path d="M321 92L321 205" stroke="#c9cac1" stroke-width="1"/>
+<path d="M623 92L623 205" stroke="#c9cac1" stroke-width="1"/>
+</svg>

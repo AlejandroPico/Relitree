@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="268" viewBox="0 0 960 268" role="img" aria-labelledby="tit desc">
+<title id="tit">Tres repertorios y sus usos</title><desc id="desc">Los siete libros del Tēvāram forman parte de los doce del Tirumuṟai.</desc>
+<rect width="960" height="268" fill="#faf8f2"/>
+<text x="36" y="49" font-family="Georgia, serif" font-size="30" font-weight="400" fill="#24625e">Tres repertorios y sus usos</text>
+<path d="M36 74L924 74" stroke="#24625e" stroke-width="2"/>
+<text x="36" y="106" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#24625e">SÁNSCRITO</text>
+<text x="36" y="138" font-family="Georgia, serif" font-size="23" font-weight="400" fill="#202b32">Veintiocho āgamas</text>
+<text x="36" y="174" font-family="Arial, sans-serif" font-size="18" font-weight="400" fill="#384851">Escrituras de doctrina y culto</text>
+<text x="338" y="106" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#24625e">TAMIL</text>
+<text x="338" y="138" font-family="Georgia, serif" font-size="23" font-weight="400" fill="#202b32">Doce libros del</text>
+<text x="338" y="168" font-family="Georgia, serif" font-size="23" font-weight="400" fill="#202b32">Tirumuṟai</text>
+<text x="338" y="204" font-family="Arial, sans-serif" font-size="18" font-weight="400" fill="#384851">Himnos y memoria de los</text>
+<text x="338" y="227" font-family="Arial, sans-serif" font-size="18" font-weight="400" fill="#384851">santos</text>
+<text x="640" y="106" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#24625e">TAMIL</text>
+<text x="640" y="138" font-family="Georgia, serif" font-size="23" font-weight="400" fill="#202b32">Catorce tratados</text>
+<text x="640" y="174" font-family="Arial, sans-serif" font-size="18" font-weight="400" fill="#384851">Exposiciones de la escuela</text>
+<text x="640" y="197" font-family="Arial, sans-serif" font-size="18" font-weight="400" fill="#384851">de Meykaṇṭār</text>
+<path d="M321 92L321 235" stroke="#c9cac1" stroke-width="1"/>
+<path d="M623 92L623 235" stroke="#c9cac1" stroke-width="1"/>
+</svg>

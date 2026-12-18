@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="311" viewBox="0 0 960 311" role="img" aria-labelledby="tit desc">
+<title id="tit">Distintivos de los yoguis</title><desc id="desc">Signos de pertenencia en los testimonios de la orden y en la pintura.</desc>
+<rect width="960" height="311" fill="#faf8f2"/>
+<text x="36" y="49" font-family="Georgia, serif" font-size="30" font-weight="400" fill="#77551c">Distintivos de los yoguis</text>
+<path d="M36 74L924 74" stroke="#77551c" stroke-width="2"/>
+<text x="36" y="106" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#77551c">CABELLO</text>
+<text x="244" y="106" font-family="Georgia, serif" font-size="21" font-weight="400" fill="#202b32">Corte ritual</text>
+<text x="558" y="106" font-family="Arial, sans-serif" font-size="18" font-weight="400" fill="#384851">Nueva filiación junto al maestro</text>
+<path d="M36 132L924 132" stroke="#c9cac1" stroke-width="1"/>
+<text x="36" y="159" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#77551c">CORDÓN</text>
+<text x="244" y="159" font-family="Georgia, serif" font-size="21" font-weight="400" fill="#202b32">Hilo al cuello</text>
+<text x="558" y="159" font-family="Arial, sans-serif" font-size="18" font-weight="400" fill="#384851">Sostiene el instrumento sonoro</text>
+<path d="M36 185L924 185" stroke="#c9cac1" stroke-width="1"/>
+<text x="36" y="212" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#77551c">SIṄGĪ</text>
+<text x="244" y="212" font-family="Georgia, serif" font-size="21" font-weight="400" fill="#202b32">Cuerno</text>
+<text x="558" y="212" font-family="Arial, sans-serif" font-size="18" font-weight="400" fill="#384851">Su forma cambia a lo largo del tiempo</text>
+<path d="M36 238L924 238" stroke="#c9cac1" stroke-width="1"/>
+<text x="36" y="265" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#77551c">PENDIENTES</text>
+<text x="244" y="265" font-family="Georgia, serif" font-size="21" font-weight="400" fill="#202b32">Grandes aros</text>
+<text x="558" y="265" font-family="Arial, sans-serif" font-size="18" font-weight="400" fill="#384851">Identifican al iniciado darśanī</text>
+</svg>

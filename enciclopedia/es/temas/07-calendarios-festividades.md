@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 6626
+palabras: 6749
 fuentes:
   - "https://books.google.com/books?vid=ISBN0521438780"
   - "https://academic.oup.com/book/36659"
@@ -397,6 +397,10 @@ fuentes:
   - "https://dharmalekha.info/texts/INSSiddham00156"
   - "https://dharmalekha.info/texts/INSSiddham00040"
   - "https://academic.oup.com/book/49774"
+  - "https://academic.oup.com/reference/62357/reference-article-abstract/554520322"
+  - "https://censusindia.gov.in/nada/index.php/catalog/30151/download/33332/22182_1961_MED.pdf#page=149"
+  - "https://pluralism.org/the-great-night-of-shiva"
+  - "https://academic.oup.com/book/26946"
 ---
 
 # Calendarios y festividades del mundo
@@ -965,6 +969,12 @@ En los calendarios del [[hinduismo|hinduismo]], el *tithi* es una unidad definid
 
 [[hinduismo/fundamentos/hinduismo-clasico|Hinduismo clásico]] compara cómputos conservados en la carta de Pune y en la inscripción del templo solar de Mandsaur. Distingue la fecha consignada para una donación o reparación de las fechas que ordenan una secuencia ritual. [314, 383, 384, 385]
 
+### La noche de Śiva y las fiestas de templo
+
+El inventario de festividades de Medak del censo indio de 1961 sitúa Mahāśivarātri en el decimocuarto día lunar de la quincena menguante de Māgha según el calendario local. Registra ayuno, vigilia y culto nocturno al *liṅga*. En el templo de Ganesha de Nueva York, el Pluralism Project documentó cómo se alternan los himnos, las ofrendas sobre el liṅga y los enjuagues con agua durante la vigilia del [[shivaismo|Shaivismo]]. [387, 388]
+
+El *Mahotsavavidhi* de Aghoraśiva, terminado en 1157, presenta otra manera de organizar el tiempo. Este manual del [[shaiva-siddhanta|Shaiva siddhanta]] guía al sacerdote durante nueve días de fiesta en un templo. La duración corresponde al programa ritual descrito en la obra. Para conocer las fechas de una celebración concreta se necesita además la convocatoria del santuario. [386, 389]
+
 ## La epopeya representada y la fecha del voto
 
 La *Ramlila* adapta el [[hinduismo/fundamentos/el-ramayana|Ramayana]] a ciclos locales de representación que se relacionan en muchos casos con Dussehra. Secciones de [[hinduismo/fundamentos/los-puranas|los Puranas]] explican observancias para momentos determinados y ofrecen relatos que se escuchan durante el rito. El día del calendario, la duración de la función y el episodio representado son datos distintos al comparar una fiesta. [318, 319, 320, 321]
@@ -1418,3 +1428,7 @@ La proclamación de Ranjit Singh como maharajá en 1801 ofrece un uso político 
 383. Proyecto DHARMA. [Carta de Pune de Prabhāvatīguptā](https://dharmalekha.info/texts/INSSiddham00156).
 384. Proyecto DHARMA. [Inscripción de los tejedores de seda de Mandsaur](https://dharmalekha.info/texts/INSSiddham00040).
 385. Richard Salomon. [Indian Epigraphy](https://academic.oup.com/book/49774).
+386. Ginni Ishimatsu. [Shaiva Siddhanta](https://academic.oup.com/reference/62357/reference-article-abstract/554520322).
+387. Census of India, 1961. [Fairs and Festivals, Andhra Pradesh, parte VII-B, distrito de Medak](https://censusindia.gov.in/nada/index.php/catalog/30151/download/33332/22182_1961_MED.pdf#page=149).
+388. The Pluralism Project, Harvard University. [The Great Night of Shiva](https://pluralism.org/the-great-night-of-shiva).
+389. Richard H. Davis. [A Priest’s Guide for the Great Festival. Aghoraśiva’s Mahotsavavidhi](https://academic.oup.com/book/26946).

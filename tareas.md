@@ -4,6 +4,12 @@ El registro de entregas recoge el trabajo incorporado. Las fases pendientes deta
 
 ## Registro de entregas
 
+- [x] Relitree 1.8.73. Entrega 38.4 y cierre de E38 con [Shaivismo](enciclopedia/es/religiones/shivaismo.md), [Pashupata](enciclopedia/es/religiones/pashupata.md), [Tantrismo](enciclopedia/es/religiones/tantra.md), [Shaiva siddhanta](enciclopedia/es/religiones/shaiva-siddhanta.md), [Shivaísmo de Cachemira](enciclopedia/es/religiones/cachemir.md) y [Tradición nath](enciclopedia/es/religiones/nath.md). Las seis fichas reúnen 63.107 palabras de cuerpo y 60 figuras. Se actualizaron los resúmenes y alias en español y las remisiones desde Hinduismo, Shiva y Parvati y Yoga clásico.
+  - E01, textos y símbolos. Canon y manuales de culto de Pondicherry, comentarios de Cachemira, Naṭarāja y mandala de Hevajra del Metropolitan Museum, pendientes de los nath en los estudios de Bouillier.
+  - E01, calendario y mapa. Vigilia de Medak y Nueva York, fiesta de Aghoraśiva según Davis, encuesta de Pew de 2021 y redes monásticas estudiadas por Kasturi.
+  - E01, historiografía y glosario. Geografía de los pāśupatas según Cecil, historia del haṭha yoga y vocabulario śaiva, del reconocimiento y de los linajes nath.
+  - La fase E39 comienza con Lingayatismo.
+
 - [x] Relitree 1.8.72. Entrega 38.3 con [Hinduismo clásico](enciclopedia/es/religiones/hinduismo/fundamentos/hinduismo-clasico.md). Seis de doce fichas de E38 y actualización de los seis temas comparativos de E01. La siguiente entrada es Shaivismo.
 
 - [x] Relitree 1.8.71. Entrega 38.2 con [Yoga clásico](enciclopedia/es/religiones/yoga.md), [Mimamsa](enciclopedia/es/religiones/mimamsa.md). Cinco de doce fichas de E38 y actualización de los seis temas comparativos de E01. La siguiente entrada es Hinduismo clásico.

@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 6849
+palabras: 6994
 fuentes:
   - "https://www.pewresearch.org/religion/2025/06/09/hindu-population-change/"
   - "https://pluralism.org/hinduism"
@@ -465,6 +465,9 @@ fuentes:
   - "https://dharmalekha.info/texts/INSSiddham00040"
   - "https://academic.oup.com/reference/62357/reference-article-abstract/554507905"
   - "https://academic.oup.com/book/49774"
+  - "https://www.pewresearch.org/religion/2021/06/29/beliefs-about-god-in-india/"
+  - "https://academic.oup.com/jhs/article-abstract/14/2/121/6410784"
+  - "https://www.routledge.com/Monastic-Wanderers-Nath-Yogi-Ascetics-in-Modern-South-Asia/Bouillier/p/book/9781138095397"
 ---
 
 # Mapa religioso actual: demografía y tendencias
@@ -1023,6 +1026,12 @@ El alcance contemporáneo del yoga se documenta mediante centros de enseñanza, 
 
 La distribución histórica de los cultos se estudia con testimonios fechados. [[hinduismo/fundamentos/hinduismo-clasico|Hinduismo clásico]] compara qué puede documentar una dedicatoria en Besnagar, una concesión en Pune y una inscripción de gremio en Mandsaur. [443, 444, 445, 446, 447]
 
+### Cercanía a Śiva y pertenencia a un linaje
+
+En la encuesta sobre la India publicada por Pew Research Center en 2021, el 44 % de los adultos hindúes eligió a Śiva entre las deidades a las que se sentía más cercano. La pregunta se hacía a quienes declaraban creer en Dios y admitía hasta tres respuestas. Una misma persona podía expresar cercanía a otras deidades. Para medir afiliación a una escuela del [[shivaismo|Shaivismo]] haría falta preguntar además por la pertenencia a esa comunidad. [448]
+
+Los estudios de [[nath|los nath]] permiten cartografiar relaciones de otro tipo. En 2021, Malavika Kasturi documentó la relación del monasterio y templo de Devī Pātan, junto a la frontera indo-nepalesa, con el monasterio de Gorakhpur. Los santuarios vinculados a Pīr Ratannāth atraen a personas de procedencias religiosas diversas. Un mapa de esos lugares recoge los recorridos de devotos y ascetas, mientras que los registros de iniciación abarcarían un colectivo más restringido. [449, 450]
+
 ## Población, adscripción social y tradición religiosa
 
 El estudio de [[hinduismo/fundamentos/castas-y-varnas|castas y varnas]] distingue el esquema de cuatro órdenes, las comunidades de nacimiento y las categorías oficiales de India. Una encuesta de identidad de casta y otra de pertenencia religiosa responden preguntas diferentes. Para combinar resultados es necesario indicar lugar, año, modo de identificación y población de referencia, especialmente cuando el estudio incluye varias religiones. [365, 366, 367]
@@ -1542,3 +1551,6 @@ El [[sijismo/estudios/el-templo-dorado|Templo Dorado]] es un centro de culto sit
 445. Proyecto DHARMA. [Inscripción de los tejedores de seda de Mandsaur](https://dharmalekha.info/texts/INSSiddham00040).
 446. Oxford Bibliographies in Hinduism. [Early Historic Inscriptions](https://academic.oup.com/reference/62357/reference-article-abstract/554507905).
 447. Richard Salomon. [Indian Epigraphy](https://academic.oup.com/book/49774).
+448. Pew Research Center. [Religion in India. Beliefs about God in India (2021)](https://www.pewresearch.org/religion/2021/06/29/beliefs-about-god-in-india/).
+449. Malavika Kasturi. [Pīr Ratannāth in Devī Pātan. Nāthyogīs, Monastic Networks and Historical Memories Along the Anglo-Gorkha Border (2021)](https://academic.oup.com/jhs/article-abstract/14/2/121/6410784).
+450. Véronique Bouillier. [Monastic Wanderers. Nāth Yogī Ascetics in Modern South Asia](https://www.routledge.com/Monastic-Wanderers-Nath-Yogi-Ascetics-in-Modern-South-Asia/Bouillier/p/book/9781138095397).

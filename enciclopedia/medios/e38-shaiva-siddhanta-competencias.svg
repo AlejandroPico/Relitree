@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="330" viewBox="0 0 960 330" role="img" aria-labelledby="tit desc">
+<title id="tit">Funciones dentro de la comunidad iniciática</title><desc id="desc">Los manuales diferencian compromisos, fines y competencias adquiridas por consagración.</desc>
+<rect width="960" height="330" fill="#faf8f2"/>
+<text x="36" y="49" font-family="Georgia, serif" font-size="30" font-weight="400" fill="#24625e">Funciones dentro de la comunidad iniciática</text>
+<path d="M36 74L924 74" stroke="#24625e" stroke-width="2"/>
+<text x="36" y="106" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#24625e">SAMAYIN</text>
+<text x="244" y="106" font-family="Georgia, serif" font-size="21" font-weight="400" fill="#202b32">Compromisos de ingreso</text>
+<text x="558" y="106" font-family="Arial, sans-serif" font-size="18" font-weight="400" fill="#384851">Acceso al estudio y a la práctica</text>
+<path d="M36 132L924 132" stroke="#c9cac1" stroke-width="1"/>
+<text x="36" y="159" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#24625e">PUTRAKA</text>
+<text x="244" y="159" font-family="Georgia, serif" font-size="21" font-weight="400" fill="#202b32">Filiación espiritual</text>
+<text x="558" y="159" font-family="Arial, sans-serif" font-size="18" font-weight="400" fill="#384851">Iniciación orientada a la liberación</text>
+<path d="M36 185L924 185" stroke="#c9cac1" stroke-width="1"/>
+<text x="36" y="212" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#24625e">ĀCĀRYA</text>
+<text x="244" y="212" font-family="Georgia, serif" font-size="21" font-weight="400" fill="#202b32">Maestro</text>
+<text x="558" y="212" font-family="Arial, sans-serif" font-size="18" font-weight="400" fill="#384851">Autoridad para enseñar e iniciar</text>
+<path d="M36 238L924 238" stroke="#c9cac1" stroke-width="1"/>
+<text x="36" y="265" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#24625e">SĀDHAKA</text>
+<text x="244" y="265" font-family="Georgia, serif" font-size="21" font-weight="400" fill="#202b32">Especialista en prácticas</text>
+<text x="558" y="265" font-family="Arial, sans-serif" font-size="18" font-weight="400" fill="#384851">Búsqueda de facultades</text>
+<text x="558" y="288" font-family="Arial, sans-serif" font-size="18" font-weight="400" fill="#384851">extraordinarias</text>
+</svg>

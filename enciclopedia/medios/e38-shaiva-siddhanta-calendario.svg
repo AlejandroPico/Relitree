@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="394" viewBox="0 0 960 394" role="img" aria-labelledby="tit desc">
+<title id="tit">La fiesta que delimita una bandera</title><desc id="desc">Intervalos de la disciplina de los oficiantes según el Mahotsavavidhi de 1157.</desc>
+<rect width="960" height="394" fill="#faf8f2"/>
+<text x="36" y="49" font-family="Georgia, serif" font-size="30" font-weight="400" fill="#24625e">La fiesta que delimita una bandera</text>
+<path d="M36 74L924 74" stroke="#24625e" stroke-width="2"/>
+<text x="36" y="106" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#24625e">VÍSPERA</text>
+<text x="290" y="106" font-family="Georgia, serif" font-size="22" font-weight="400" fill="#202b32">Preparación</text>
+<text x="290" y="134" font-family="Arial, sans-serif" font-size="18" font-weight="400" fill="#384851">Comienzan las ceremonias preliminares</text>
+<text x="36" y="181" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#24625e">INICIO</text>
+<text x="290" y="181" font-family="Georgia, serif" font-size="22" font-weight="400" fill="#202b32">Izado de la bandera</text>
+<text x="290" y="209" font-family="Arial, sans-serif" font-size="18" font-weight="400" fill="#384851">Entran en vigor las restricciones</text>
+<text x="36" y="256" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#24625e">NUEVE DÍAS</text>
+<text x="290" y="256" font-family="Georgia, serif" font-size="22" font-weight="400" fill="#202b32">Celebración</text>
+<text x="290" y="284" font-family="Arial, sans-serif" font-size="18" font-weight="400" fill="#384851">Una comida diaria y descanso en el suelo</text>
+<text x="36" y="331" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#24625e">FINAL</text>
+<text x="290" y="331" font-family="Georgia, serif" font-size="22" font-weight="400" fill="#202b32">Descenso de la bandera</text>
+<text x="290" y="359" font-family="Arial, sans-serif" font-size="18" font-weight="400" fill="#384851">Concluye el período de observancia</text>
+<path d="M265 100L265 325" stroke="#24625e" stroke-width="2"/>
+<circle cx="265" cy="100" r="6" fill="#24625e" stroke="#faf8f2" stroke-width="2"/>
+<circle cx="265" cy="175" r="6" fill="#24625e" stroke="#faf8f2" stroke-width="2"/>
+<circle cx="265" cy="250" r="6" fill="#24625e" stroke="#faf8f2" stroke-width="2"/>
+<circle cx="265" cy="325" r="6" fill="#24625e" stroke="#faf8f2" stroke-width="2"/>
+</svg>

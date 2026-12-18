@@ -1,7 +1,7 @@
 ---
 estado: completo
 fase: E34
-palabras: 10808
+palabras: 10878
 titulo_indice: Hinduismo
 ficha_resumen: {"Atlas": "Hinduismo clásico y continuidad por épocas", "Marco histórico": "Subcontinente indio y redes regionales y transnacionales", "Textos": "Vedas, Upanishads, epopeyas, Puranas y tradiciones de culto", "Formas de práctica": "Ritual doméstico y de templo, peregrinación, yoga y devoción", "Afiliación mundial": "Cerca de 1.200 millones en 2020, según Pew Research Center"}
 fuentes:
@@ -132,6 +132,15 @@ fuentes:
   - "https://dharmalekha.info/texts/INSSiddham00009"
   - "https://commons.wikimedia.org/wiki/File:Varaha_at_Udayagiri.jpg"
   - "https://commons.wikimedia.org/wiki/Category:Dashavatara_Temple,_Deogarh"
+  - "https://academic.oup.com/reference/62357/reference-article-abstract/554516049"
+  - "https://academic.oup.com/jhs/article-abstract/11/3/285/5039695"
+  - "https://www.degruyterbrill.com/document/isbn/9789004424425/html"
+  - "https://academic.oup.com/reference/62357/reference-article-abstract/554520421"
+  - "https://academic.oup.com/edited-volume/44001/chapter-abstract/393496901"
+  - "https://academic.oup.com/reference/62357/reference-article-abstract/554520322"
+  - "https://iep.utm.edu/kashmiri/"
+  - "https://academic.oup.com/reference/62357/reference-article-abstract/554519687"
+  - "https://www.routledge.com/Monastic-Wanderers-Nath-Yogi-Ascetics-in-Modern-South-Asia/Bouillier/p/book/9781138095397"
 ---
 
 # El hinduismo por épocas
@@ -461,6 +470,8 @@ Se pueden seguir en el atlas las entradas [[vedica|Religión védica]], [[brahma
 
 [[hinduismo/fundamentos/hinduismo-clasico|Hinduismo clásico]] reúne cronología, textos e inscripciones para seguir el desarrollo de los cultos y santuarios entre el cambio de era y los primeros siglos medievales.
 
+El [[shivaismo|Shaivismo]] permite seguir la vida de los templos y la diversidad de quienes veneran a Śiva. [[pashupata|Pashupata]] rastrea las primeras redes ascéticas y [[tantra|Tantrismo]] estudia la iniciación y los mantras en varias tradiciones. El [[shaiva-siddhanta|Shaiva siddhanta]] explica la relación del alma con sus ataduras. El [[cachemir|Shivaísmo de Cachemira]] examina el reconocimiento de la conciencia y la [[nath|Tradición nath]] sigue la transmisión del yoga entre maestros, ascetas itinerantes y monasterios. [128, 129, 130, 131, 132, 133, 134, 135, 136]
+
 ## Deidades hindúes (I)
 
 [[hinduismo/deidades-i/brahma-y-sarasvati|Brahma y Sarasvati]] reúne los relatos de creación y la relación de Sarasvatī con el río, la palabra y el aprendizaje. [[hinduismo/deidades-i/vishnu-y-lakshmi|Vishnu y Lakshmi]] presenta sus manifestaciones, imágenes y cultos de templo y hogar. [[hinduismo/deidades-i/shiva-y-parvati|Shiva y Parvati]] sigue la ascesis, el matrimonio, las formas de la Diosa y las imágenes que reúnen a la pareja. [53, 54, 55, 56, 57, 58]
@@ -606,3 +617,12 @@ Se pueden seguir en el atlas las entradas [[vedica|Religión védica]], [[brahma
 125. Proyecto DHARMA. [Inscripción de la cueva 6 de Udayagiri bajo Candragupta II](https://dharmalekha.info/texts/INSSiddham00009).
 126. Iti Dubey, Wikimedia Commons. [Varāha en Udayagiri, fotografía de la cueva 5](https://commons.wikimedia.org/wiki/File:Varaha_at_Udayagiri.jpg).
 127. Wikimedia Commons. [Galería del templo de Deogarh, planos y relieves](https://commons.wikimedia.org/wiki/Category:Dashavatara_Temple,_Deogarh).
+128. Peter Bisschop. [Shaivism](https://academic.oup.com/reference/62357/reference-article-abstract/554516049).
+129. Elizabeth A. Cecil. [Mapping the Pāśupata Landscape. Narrative, Tradition, and the Geographic Imaginary (2018)](https://academic.oup.com/jhs/article-abstract/11/3/285/5039695).
+130. Elizabeth A. Cecil. [Mapping the Pāśupata Landscape. Narrative, Place, and the Śaiva Imaginary in Early Medieval North India (2020)](https://www.degruyterbrill.com/document/isbn/9789004424425/html).
+131. Glen A. Hayes. [Tantra](https://academic.oup.com/reference/62357/reference-article-abstract/554520421).
+132. Dominic Goodall. [Śaiva Tantra: Toward a History](https://academic.oup.com/edited-volume/44001/chapter-abstract/393496901).
+133. Ginni Ishimatsu. [Shaiva Siddhanta](https://academic.oup.com/reference/62357/reference-article-abstract/554520322).
+134. David Peter Lawrence. [Kashmiri Shaiva Philosophy](https://iep.utm.edu/kashmiri/).
+135. Adrián Muñoz. [Nātha Sampradāya](https://academic.oup.com/reference/62357/reference-article-abstract/554519687).
+136. Véronique Bouillier. [Monastic Wanderers. Nāth Yogī Ascetics in Modern South Asia](https://www.routledge.com/Monastic-Wanderers-Nath-Yogi-Ascetics-in-Modern-South-Asia/Bouillier/p/book/9781138095397).

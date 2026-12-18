@@ -216,6 +216,8 @@ La entrega 37.4 completa los doce artículos de E37 en Relitree 1.8.68. La sigui
 
 La entrega 38.1 publica Religión védica, Brahmanismo y Samkhya en Relitree 1.8.69. Hay tres fichas completas de doce en E38. La siguiente entrada es Yoga clásico. E03 cuenta con las 24 fichas publicadas, ocho completas y dieciséis en ampliación, con el registro actualizado.
 
+La entrega 38.4 completa E38 en Relitree 1.8.73. Las doce entradas están marcadas en el plan. Los seis estudios finales se abren desde sus nodos y se han revisado los seis temas comparativos de E01. El siguiente artículo es Lingayatismo (`lingayat`), al comienzo de E39.
+
 ## Mantenimiento acumulativo de E01
 
 **Aplicación obligatoria en la misma entrega.** Quien añada una tradición a la enciclopedia o revise de manera sustancial una tradición existente, aunque el cambio se haga en un subartículo, debe revisar los seis temas comparativos de E01. Se considera sustancial un cambio que aporta información nueva, corrige una interpretación o sustituye un dato o una fuente relevante. Aplicar también el procedimiento al corregir, renombrar, fusionar o retirar una tradición si ello afecta a sus referencias en E01. Los ajustes de ortografía o presentación se benefician de una corrección directa cuando también afectan a una entrada comparativa.

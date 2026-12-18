@@ -656,7 +656,7 @@ Las primeras entregas cubren los movimientos judíos modernos. Los Saduceos se s
 
 **Entrega 34.3.** Las seis escuelas filosóficas, Templos y arquitectura sagrada, Festividades hindúes y Simbología hindú. Relitree 1.8.58. Cierra E34 con sus doce artículos completos. Actualizados los seis temas de E01.
 
-- [x] [Hinduismo (artículo principal, por épocas)](es/religiones/hinduismo.md). 10.808 palabras de cuerpo y 12 figuras documentadas.
+- [x] [Hinduismo (artículo principal, por épocas)](es/religiones/hinduismo.md). 10.878 palabras de cuerpo y 12 figuras documentadas.
 - [x] [Los Vedas](es/religiones/hinduismo/fundamentos/los-vedas.md). 5.259 palabras de cuerpo y 3 figuras documentadas.
 - [x] [Las Upanishads](es/religiones/hinduismo/fundamentos/las-upanishads.md). 5.241 palabras de cuerpo y 3 figuras documentadas.
 - [x] [El Mahabharata y la Bhagavad Gita](es/religiones/hinduismo/fundamentos/mahabharata-y-bhagavad-gita.md). 5.247 palabras de cuerpo y 3 figuras documentadas.
@@ -736,24 +736,28 @@ Las primeras entregas cubren los movimientos judíos modernos. Los Saduceos se s
 
 ## Fase E38 · Hinduismo y sijismo · tradiciones (1/4)
 
+**Fase completada.** 12 de 12 entradas completas. Hinduismo clásico se consulta desde el artículo general y desde Fundamentos.
+
 **Entrega 38.1.** Relitree 1.8.69. Tres de doce fichas completas. Religión védica, Brahmanismo y Samkhya se abren desde sus nodos y el índice. Actualizados los seis temas comparativos de E01.
 
 **Entrega 38.2.** Relitree 1.8.71. Cinco de doce fichas completas. Yoga clásico y Mimamsa incorporan diez figuras por ficha y se enlazan desde Hinduismo y los seis temas comparativos de E01.
 
 **Entrega 38.3.** Relitree 1.8.72. Seis de doce fichas completas. Hinduismo clásico se abre desde el nodo de Hinduismo y desde Fundamentos. Actualizados los seis temas comparativos de E01.
 
+**Entrega 38.4.** Relitree 1.8.73. Los seis estudios que completan E38 suman 63.107 palabras de cuerpo y 60 figuras. Los seis temas comparativos de E01 incorporan ejemplos de estas tradiciones.
+
 - [x] [Religión védica](es/religiones/vedica.md). 10.094 palabras de cuerpo y 10 figuras documentadas.
 - [x] [Brahmanismo](es/religiones/brahmanismo.md). 10.052 palabras de cuerpo y 10 figuras documentadas.
 - [x] [Samkhya](es/religiones/samkhya.md). 10.054 palabras de cuerpo y 10 figuras documentadas.
-- [x] [Yoga clásico](es/religiones/yoga.md). 10.065 palabras de cuerpo y 10 figuras documentadas.
+- [x] [Yoga clásico](es/religiones/yoga.md). 10.119 palabras de cuerpo y 10 figuras documentadas.
 - [x] [Mimamsa](es/religiones/mimamsa.md). 10.068 palabras de cuerpo y 10 figuras documentadas.
 - [x] [Hinduismo clásico](es/religiones/hinduismo/fundamentos/hinduismo-clasico.md). 5.113 palabras de cuerpo y 6 figuras documentadas. Enlazado desde la [ficha del nodo Hinduismo](es/religiones/hinduismo.md).
-- Shaivismo (`shivaismo`)
-- Pashupata (`pashupata`)
-- Tantrismo (`tantra`)
-- Shaiva siddhanta (`shaiva-siddhanta`)
-- Shivaísmo de Cachemira (`cachemir`)
-- Tradición nath (`nath`)
+- [x] [Shaivismo](es/religiones/shivaismo.md). 10.574 palabras de cuerpo y 10 figuras documentadas.
+- [x] [Pashupata](es/religiones/pashupata.md). 10.389 palabras de cuerpo y 10 figuras documentadas.
+- [x] [Tantrismo](es/religiones/tantra.md). 10.473 palabras de cuerpo y 10 figuras documentadas.
+- [x] [Shaiva siddhanta](es/religiones/shaiva-siddhanta.md). 10.639 palabras de cuerpo y 10 figuras documentadas.
+- [x] [Shivaísmo de Cachemira](es/religiones/cachemir.md). 10.484 palabras de cuerpo y 10 figuras documentadas.
+- [x] [Tradición nath](es/religiones/nath.md). 10.548 palabras de cuerpo y 10 figuras documentadas.
 
 ## Fase E39 · Hinduismo y sijismo · tradiciones (2/4)
 

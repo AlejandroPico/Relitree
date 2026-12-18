@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="544" viewBox="0 0 960 544" role="img" aria-labelledby="tit desc">
+<title id="tit">El śrīcakra de fuera hacia dentro</title><desc id="desc">La secuencia distingue los lotos, cinco grupos de triángulos y el punto central.</desc>
+<rect width="960" height="544" fill="#faf8f2"/>
+<text x="36" y="49" font-family="Georgia, serif" font-size="30" font-weight="400" fill="#69466f">El śrīcakra de fuera hacia dentro</text>
+<path d="M36 74L924 74" stroke="#69466f" stroke-width="2"/>
+<text x="36" y="106" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#69466f">RECINTO 1</text>
+<text x="290" y="106" font-family="Georgia, serif" font-size="22" font-weight="400" fill="#202b32">Cuadrado exterior</text>
+<text x="290" y="134" font-family="Arial, sans-serif" font-size="18" font-weight="400" fill="#384851">Cuatro accesos</text>
+<text x="36" y="181" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#69466f">RECINTOS 2 Y 3</text>
+<text x="290" y="181" font-family="Georgia, serif" font-size="22" font-weight="400" fill="#202b32">Dos lotos</text>
+<text x="290" y="209" font-family="Arial, sans-serif" font-size="18" font-weight="400" fill="#384851">Dieciséis y ocho pétalos</text>
+<text x="36" y="256" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#69466f">RECINTO 4</text>
+<text x="290" y="256" font-family="Georgia, serif" font-size="22" font-weight="400" fill="#202b32">Corona exterior</text>
+<text x="290" y="284" font-family="Arial, sans-serif" font-size="18" font-weight="400" fill="#384851">Catorce triángulos</text>
+<text x="36" y="331" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#69466f">RECINTOS 5 Y 6</text>
+<text x="290" y="331" font-family="Georgia, serif" font-size="22" font-weight="400" fill="#202b32">Dos coronas</text>
+<text x="290" y="359" font-family="Arial, sans-serif" font-size="18" font-weight="400" fill="#384851">Diez triángulos en cada una</text>
+<text x="36" y="406" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#69466f">RECINTOS 7 Y 8</text>
+<text x="290" y="406" font-family="Georgia, serif" font-size="22" font-weight="400" fill="#202b32">Zona interior</text>
+<text x="290" y="434" font-family="Arial, sans-serif" font-size="18" font-weight="400" fill="#384851">Ocho triángulos y uno central</text>
+<text x="36" y="481" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#69466f">RECINTO 9</text>
+<text x="290" y="481" font-family="Georgia, serif" font-size="22" font-weight="400" fill="#202b32">Bindu</text>
+<text x="290" y="509" font-family="Arial, sans-serif" font-size="18" font-weight="400" fill="#384851">Punto central</text>
+<path d="M265 100L265 475" stroke="#69466f" stroke-width="2"/>
+<circle cx="265" cy="100" r="6" fill="#69466f" stroke="#faf8f2" stroke-width="2"/>
+<circle cx="265" cy="175" r="6" fill="#69466f" stroke="#faf8f2" stroke-width="2"/>
+<circle cx="265" cy="250" r="6" fill="#69466f" stroke="#faf8f2" stroke-width="2"/>
+<circle cx="265" cy="325" r="6" fill="#69466f" stroke="#faf8f2" stroke-width="2"/>
+<circle cx="265" cy="400" r="6" fill="#69466f" stroke="#faf8f2" stroke-width="2"/>
+<circle cx="265" cy="475" r="6" fill="#69466f" stroke="#faf8f2" stroke-width="2"/>
+</svg>

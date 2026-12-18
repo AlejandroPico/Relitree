@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 6828
+palabras: 6989
 fuentes:
   - "https://fid4sa-repository.ub.uni-heidelberg.de/110/1/VedicCanon_1997.pdf"
   - "https://ich.unesco.org/en/RL/vedic-chanting-00062"
@@ -540,6 +540,12 @@ fuentes:
   - "https://www.oeaw.ac.at/en/ikga/publikationen/sachgebiete/indologie/duty-language-and-exegesis-in-prabhakara-mimamsa"
   - "https://ge.nii.ac.jp/ncid/BA01292685"
   - "https://academic.oup.com/book/49774"
+  - "https://academic.oup.com/jhs/article-abstract/11/3/285/5039695"
+  - "https://www.degruyterbrill.com/document/isbn/9789004424425/html"
+  - "https://academic.oup.com/reference/62357/reference-article-abstract/554519687"
+  - "https://compass.onlinelibrary.wiley.com/doi/10.1111/rec3.12041"
+  - "https://publications.efeo.fr/en/livres/966_the-am-tasiddhi-and-am-tasiddhim-la"
+  - "https://eprints.soas.ac.uk/42266/1/Westoby_2024.pdf#page=43"
 ---
 
 # Historia del estudio de las religiones
@@ -1121,6 +1127,12 @@ La edición crítica del [[hinduismo/fundamentos/mahabharata-y-bhagavad-gita|Mah
 ## Testimonios, categorías y comparaciones en el hinduismo
 
 La edición crítica de [[hinduismo/fundamentos/el-ramayana|El Ramayana]], los manuscritos de [[hinduismo/fundamentos/los-puranas|Los Puranas]] y las fuentes de [[hinduismo/fundamentos/castas-y-varnas|Castas y varnas]] ilustran tres problemas de método. Una variante textual depende de su testimonio. Un pasaje de una compilación necesita fecharse por separado. Una regla jerárquica se coteja con archivos y experiencias situadas para valorar sus efectos históricos. [410, 411, 412, 413, 414, 415]
+
+### Cómo se reconstruyen una red ascética y una técnica de yoga
+
+En un artículo de 2018, Elizabeth A. Cecil estudió la distribución de los cuatro discípulos de Śiva en el *Skandapurāṇa* antiguo. La narración sitúa a los maestros en Ujjain, Mathura, Jambumarga y Kanauj. Al vincular las ciudades con una enseñanza, los autores construyen una geografía de autoridad para los [[pashupata|pāśupatas]]. En su monografía de 2020, Cecil confrontó esos relatos con inscripciones, monumentos e imágenes. La variación entre los lugares que privilegia el relato y los que documenta la arqueología forma parte de la historia del movimiento. [519, 520]
+
+La autoría que un linaje atribuye a un maestro plantea un problema parecido. Bouillier examinó en 2013 las tradiciones sobre Gorakhnāth junto con la literatura vernácula y la organización de los [[nath|nath]]. La edición de la *Amṛtasiddhi* y la *Amṛtasiddhimūla* por Mallinson y Szántó permite seguir un antecedente budista de varias técnicas corporales que aparecen en la literatura del haṭha yoga. La historia de una técnica y la constitución de una orden requieren cronologías propias. [521, 522, 523, 524]
 
 ## Cómo comparar escuelas e interpretar edificios
 
@@ -1711,3 +1723,9 @@ El estudio del [[sijismo/estudios/el-guru-granth-sahib|Gurú Granth Sahib]] ampl
 516. Elisa Freschi. [Duty, Language and Exegesis in Prābhākara Mīmāṃsā](https://www.oeaw.ac.at/en/ikga/publikationen/sachgebiete/indologie/duty-language-and-exegesis-in-prabhakara-mimamsa).
 517. Ganganatha Jha, traductor. [Śābara-bhāṣya, ficha de la traducción](https://ge.nii.ac.jp/ncid/BA01292685).
 518. Richard Salomon. [Indian Epigraphy](https://academic.oup.com/book/49774).
+519. Elizabeth A. Cecil. [Mapping the Pāśupata Landscape. Narrative, Tradition, and the Geographic Imaginary (2018)](https://academic.oup.com/jhs/article-abstract/11/3/285/5039695).
+520. Elizabeth A. Cecil. [Mapping the Pāśupata Landscape. Narrative, Place, and the Śaiva Imaginary in Early Medieval North India (2020)](https://www.degruyterbrill.com/document/isbn/9789004424425/html).
+521. Adrián Muñoz. [Nātha Sampradāya](https://academic.oup.com/reference/62357/reference-article-abstract/554519687).
+522. Véronique Bouillier. [A Survey of Current Researches on India’s Nāth Yogīs](https://compass.onlinelibrary.wiley.com/doi/10.1111/rec3.12041).
+523. James Mallinson y Péter-Dániel Szántó, eds. [The Amṛtasiddhi and Amṛtasiddhimūla. The Earliest Texts of the Haṭhayoga Tradition](https://publications.efeo.fr/en/livres/966_the-am-tasiddhi-and-am-tasiddhim-la).
+524. Ruth Westoby. [The Body in Early Haṭha Yoga, tesis doctoral, SOAS (2024)](https://eprints.soas.ac.uk/42266/1/Westoby_2024.pdf#page=43).

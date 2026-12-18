@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="319" viewBox="0 0 960 319" role="img" aria-labelledby="tit desc">
+<title id="tit">Testimonios del Siddhānta en varias regiones</title><desc id="desc">Tres momentos de la transmisión documentados por manuscritos y tratados de naturaleza distinta.</desc>
+<rect width="960" height="319" fill="#faf8f2"/>
+<text x="36" y="49" font-family="Georgia, serif" font-size="30" font-weight="400" fill="#24625e">Testimonios del Siddhānta en varias regiones</text>
+<path d="M36 74L924 74" stroke="#24625e" stroke-width="2"/>
+<text x="36" y="106" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#24625e">SIGLO IX</text>
+<text x="290" y="106" font-family="Georgia, serif" font-size="22" font-weight="400" fill="#202b32">Nepal</text>
+<text x="290" y="134" font-family="Arial, sans-serif" font-size="18" font-weight="400" fill="#384851">Copia que conserva el Niśvāsa</text>
+<text x="36" y="181" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#24625e">SIGLO X</text>
+<text x="290" y="181" font-family="Georgia, serif" font-size="22" font-weight="400" fill="#202b32">Cachemira</text>
+<text x="290" y="209" font-family="Arial, sans-serif" font-size="18" font-weight="400" fill="#384851">Rāmakaṇṭha comenta a Sadyojyotis</text>
+<text x="36" y="256" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#24625e">SIGLO XII</text>
+<text x="290" y="256" font-family="Georgia, serif" font-size="22" font-weight="400" fill="#202b32">Sur de la India</text>
+<text x="290" y="284" font-family="Arial, sans-serif" font-size="18" font-weight="400" fill="#384851">Aghoraśiva organiza la gran fiesta</text>
+<path d="M265 100L265 250" stroke="#24625e" stroke-width="2"/>
+<circle cx="265" cy="100" r="6" fill="#24625e" stroke="#faf8f2" stroke-width="2"/>
+<circle cx="265" cy="175" r="6" fill="#24625e" stroke="#faf8f2" stroke-width="2"/>
+<circle cx="265" cy="250" r="6" fill="#24625e" stroke="#faf8f2" stroke-width="2"/>
+</svg>

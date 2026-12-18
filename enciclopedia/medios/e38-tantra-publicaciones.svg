@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="319" viewBox="0 0 960 319" role="img" aria-labelledby="tit desc">
+<title id="tit">Vías de circulación pública</title><desc id="desc">Tres contextos de recepción del tantra entre la época colonial y la contracultura.</desc>
+<rect width="960" height="319" fill="#faf8f2"/>
+<text x="36" y="49" font-family="Georgia, serif" font-size="30" font-weight="400" fill="#69466f">Vías de circulación pública</text>
+<path d="M36 74L924 74" stroke="#69466f" stroke-width="2"/>
+<text x="36" y="106" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#69466f">SIGLO XIX</text>
+<text x="290" y="106" font-family="Georgia, serif" font-size="22" font-weight="400" fill="#202b32">Debates en Bengala</text>
+<text x="290" y="134" font-family="Arial, sans-serif" font-size="18" font-weight="400" fill="#384851">Eruditos, misioneros y orientalistas</text>
+<text x="36" y="181" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#69466f">INICIOS DEL SIGLO XX</text>
+<text x="290" y="181" font-family="Georgia, serif" font-size="22" font-weight="400" fill="#202b32">Arthur Avalon</text>
+<text x="290" y="209" font-family="Arial, sans-serif" font-size="18" font-weight="400" fill="#384851">Ediciones y traducciones en colaboración</text>
+<text x="36" y="256" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#69466f">AÑOS SESENTA Y</text>
+<text x="36" y="278" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#69466f">SETENTA</text>
+<text x="290" y="256" font-family="Georgia, serif" font-size="22" font-weight="400" fill="#202b32">Neotantra</text>
+<text x="290" y="284" font-family="Arial, sans-serif" font-size="18" font-weight="400" fill="#384851">Contracultura y transformación de la intimidad</text>
+<path d="M265 100L265 250" stroke="#69466f" stroke-width="2"/>
+<circle cx="265" cy="100" r="6" fill="#69466f" stroke="#faf8f2" stroke-width="2"/>
+<circle cx="265" cy="175" r="6" fill="#69466f" stroke="#faf8f2" stroke-width="2"/>
+<circle cx="265" cy="250" r="6" fill="#69466f" stroke="#faf8f2" stroke-width="2"/>
+</svg>

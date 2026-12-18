@@ -1,7 +1,7 @@
 ---
 estado: completo
 fase: E38
-palabras: 10065
+palabras: 10119
 ficha_resumen: {"Texto central": "Pātañjalayogaśāstra, sūtras y comentario antiguo", "Disciplina": "Ocho miembros de conducta, atención y absorción", "Distinción": "Conciencia testigo y actividad de la mente", "Meta": "Kaivalya o independencia por discernimiento"}
 fuentes:
   - "https://www.gretil.uni-goettingen.de/gretil/corpustei/transformations/html/sa_pataJjali-yogasUtra-with-bhASya.htm"
@@ -30,6 +30,11 @@ fuentes:
   - "https://plato.stanford.edu/archives/spr2017/entries/epistemology-india/"
   - "https://doi.org/10.1017/CBO9780511800820"
   - "https://www.cambridge.org/core/journals/bulletin-of-the-school-of-oriental-and-african-studies/article/abs/albirunis-arabic-version-of-patanjalis-yogasutra-a-translation-of-the-fourth-chapter-and-a-comparison-with-related-texts/A1A057F788DC5DA85EA22703A242178D"
+  - "https://academic.oup.com/reference/62357/reference-article-abstract/554520421"
+  - "https://academic.oup.com/reference/62357/reference-article-abstract/554519687"
+  - "https://compass.onlinelibrary.wiley.com/doi/10.1111/rec3.12041"
+  - "https://publications.efeo.fr/en/livres/966_the-am-tasiddhi-and-am-tasiddhim-la"
+  - "https://eprints.soas.ac.uk/42266/1/Westoby_2024.pdf#page=43"
 ---
 
 # Yoga clásico
@@ -284,6 +289,8 @@ Las publicaciones de Pines y Gelblum ayudan a cotejar partes de la versión con 
   <figcaption>El vocabulario compartido no fija por sí solo el método de cada época. Elaboración de Relitree. [1, 3, 5, 6, 14, 15]</figcaption>
 </figure>
 
+La [[nath|Tradición nath]] conserva relatos que atribuyen a Gorakhnāth un papel fundador en la enseñanza del haṭha yoga. Para seguir la historia de sus métodos corporales se puede comparar la literatura nath con la *Amṛtasiddhi*, una obra de procedencia budista tántrica. En [[tantra|Tantrismo]] se estudian las condiciones en que circularon estas prácticas entre linajes. [27, 28, 29, 30, 31]
+
 ### Haṭhayoga y orden de la práctica corporal
 
 La historia de *haṭhayoga* sigue textos y redes de enseñanza que dieron protagonismo a la manipulación de aliento, energías, sellos y disposiciones corporales. El término se aplica a redes medievales y posteriores con materiales de procedencias distintas, incluidos desarrollos compartidos con ambientes budistas esotéricos y ascéticos. Algunos textos integran el resultado contemplativo en marcos que lo relacionan con *rājayoga*. Usar esa relación para explicar sus aspiraciones permite conservar una continuidad de fines sin reducir sus métodos a los que describe Patañjali. [3, 5, 9, 15]
@@ -410,3 +417,8 @@ La lectura de una regla contemplativa se puede contrastar con sus resultados den
 24. Stanford Encyclopedia of Philosophy. [Epistemology in Classical Indian Philosophy](https://plato.stanford.edu/archives/spr2017/entries/epistemology-india/).
 25. Gavin Flood. [An Introduction to Hinduism](https://doi.org/10.1017/CBO9780511800820).
 26. Shlomo Pines y Tuvia Gelblum. [Al-Bīrūnī’s Arabic Version of Patañjali’s Yogasūtra, cuarto capítulo](https://www.cambridge.org/core/journals/bulletin-of-the-school-of-oriental-and-african-studies/article/abs/albirunis-arabic-version-of-patanjalis-yogasutra-a-translation-of-the-fourth-chapter-and-a-comparison-with-related-texts/A1A057F788DC5DA85EA22703A242178D).
+27. Glen A. Hayes. [Tantra](https://academic.oup.com/reference/62357/reference-article-abstract/554520421).
+28. Adrián Muñoz. [Nātha Sampradāya](https://academic.oup.com/reference/62357/reference-article-abstract/554519687).
+29. Véronique Bouillier. [A Survey of Current Researches on India’s Nāth Yogīs](https://compass.onlinelibrary.wiley.com/doi/10.1111/rec3.12041).
+30. James Mallinson y Péter-Dániel Szántó, eds. [The Amṛtasiddhi and Amṛtasiddhimūla. The Earliest Texts of the Haṭhayoga Tradition](https://publications.efeo.fr/en/livres/966_the-am-tasiddhi-and-am-tasiddhim-la).
+31. Ruth Westoby. [The Body in Early Haṭha Yoga, tesis doctoral, SOAS (2024)](https://eprints.soas.ac.uk/42266/1/Westoby_2024.pdf#page=43).

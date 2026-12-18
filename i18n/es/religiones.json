@@ -1347,8 +1347,8 @@
  },
  "shivaismo": {
   "nombre": "Shaivismo",
-  "alias": [],
-  "resumen": "Tradiciones centradas en Shiva, desde el ascetismo yóguico hasta el culto en grandes templos."
+  "alias": ["Shivaísmo", "Śaivismo", "Śaivism", "Shaivism"],
+  "resumen": "Tradiciones que veneran a Shiva como Señor supremo, desde los linajes ascéticos hasta la devoción de los templos y los hogares."
  },
  "shugendo": {
   "nombre": "Shugendō",
@@ -1432,8 +1432,8 @@
  },
  "tantra": {
   "nombre": "Tantrismo",
-  "alias": [],
-  "resumen": "Corrientes rituales y esotéricas que emplean mantras, diagramas y el cuerpo como vía de liberación."
+  "alias": ["Tantra", "Tantrismo hindú", "Tantrismo budista", "Tradiciones tántricas"],
+  "resumen": "Tradiciones de iniciación, mantras y rituales presentes en ámbitos hindúes y budistas, con distintas ideas sobre el cuerpo y la liberación."
  },
  "taoismo": {
   "nombre": "Taoísmo",
@@ -2314,8 +2314,8 @@
  },
  "pashupata": {
   "nombre": "Pashupata",
-  "alias": [],
-  "resumen": "La más antigua orden ascética shivaíta."
+  "alias": ["Pāśupata", "Pāśupatas", "Pasupata", "Lakulisha", "Lakulīśa"],
+  "resumen": "Una de las primeras tradiciones ascéticas organizadas del shivaísmo, dedicada a Paśupati y asociada a la figura de Lakulīśa."
  },
  "madhyamaka": {
   "nombre": "Madhyamaka",
@@ -2329,18 +2329,18 @@
  },
  "shaiva-siddhanta": {
   "nombre": "Shaiva siddhanta",
-  "alias": [],
-  "resumen": "Shivaísmo devocional y ritual del sur de la India."
+  "alias": ["Śaiva Siddhānta", "Śaivasiddhānta", "Saiva Siddhanta", "Shaivasiddhanta", "Caiva Cittāntam"],
+  "resumen": "Escuela de doctrina y ritual de Shiva basada en los āgamas, extendida por la India medieval y arraigada en las comunidades tamiles."
  },
  "cachemir": {
   "nombre": "Shivaísmo de Cachemira",
-  "alias": [],
-  "resumen": "Tradición no dualista de Abhinavagupta: todo es la conciencia de Shiva."
+  "alias": ["Shaivismo de Cachemira", "Shaivismo de Kashmir", "Trika", "Pratyabhijñā", "Spanda", "Abhinavagupta"],
+  "resumen": "Corrientes no dualistas de Cachemira que exploran la conciencia, la libertad de Shiva y el reconocimiento de la propia naturaleza."
  },
  "nath": {
   "nombre": "Tradición nath",
-  "alias": [],
-  "resumen": "Yoguis seguidores de Gorakhnath, creadores del hatha yoga."
+  "alias": ["Nāth", "Nātha Sampradāya", "Nath Panth", "Gorakhnath", "Gorakṣanātha", "Matsyendranath"],
+  "resumen": "Linajes de yoguis vinculados a Matsyendranāth y Gorakhnāth, con ascetas itinerantes, comunidades monásticas y una larga historia de enseñanza del haṭha yoga."
  },
  "sri-vaishnavismo": {
   "nombre": "Sri vaishnavismo",

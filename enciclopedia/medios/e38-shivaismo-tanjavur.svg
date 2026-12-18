@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="268" viewBox="0 0 960 268" role="img" aria-labelledby="tit desc">
+<title id="tit">Dos ejes en el templo de Rajarajesvara</title><desc id="desc">La disposición del recinto permite relacionar la imagen del santuario con la torre visible desde el exterior.</desc>
+<rect width="960" height="268" fill="#faf8f2"/>
+<text x="36" y="49" font-family="Georgia, serif" font-size="30" font-weight="400" fill="#823e28">Dos ejes en el templo de Rajarajesvara</text>
+<path d="M36 74L924 74" stroke="#823e28" stroke-width="2"/>
+<text x="36" y="106" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#823e28">APROXIMACIÓN</text>
+<text x="36" y="138" font-family="Georgia, serif" font-size="23" font-weight="400" fill="#202b32">Puertas, patio y toro</text>
+<text x="36" y="168" font-family="Georgia, serif" font-size="23" font-weight="400" fill="#202b32">Nandi</text>
+<text x="36" y="204" font-family="Arial, sans-serif" font-size="18" font-weight="400" fill="#384851">La mirada del toro se dirige a</text>
+<text x="36" y="227" font-family="Arial, sans-serif" font-size="18" font-weight="400" fill="#384851">la cámara</text>
+<text x="338" y="106" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#823e28">INTERSECCIÓN</text>
+<text x="338" y="138" font-family="Georgia, serif" font-size="23" font-weight="400" fill="#202b32">Liṅga del santuario</text>
+<text x="338" y="174" font-family="Arial, sans-serif" font-size="18" font-weight="400" fill="#384851">El visitante alcanza el centro</text>
+<text x="338" y="197" font-family="Arial, sans-serif" font-size="18" font-weight="400" fill="#384851">del culto</text>
+<text x="640" y="106" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#823e28">ELEVACIÓN</text>
+<text x="640" y="138" font-family="Georgia, serif" font-size="23" font-weight="400" fill="#202b32">Torre sobre la cámara</text>
+<text x="640" y="174" font-family="Arial, sans-serif" font-size="18" font-weight="400" fill="#384851">Su cima se alza a unos 66</text>
+<text x="640" y="197" font-family="Arial, sans-serif" font-size="18" font-weight="400" fill="#384851">metros del suelo</text>
+<path d="M321 92L321 235" stroke="#c9cac1" stroke-width="1"/>
+<path d="M623 92L623 235" stroke="#c9cac1" stroke-width="1"/>
+</svg>

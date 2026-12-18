@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 6781
+palabras: 6972
 fuentes:
   - "https://academic.oup.com/book/50014/chapter-abstract/422709244"
   - "https://gretil.sub.uni-goettingen.de/gretil.htm"
@@ -431,6 +431,11 @@ fuentes:
   - "https://ignca.gov.in/Asi_data/4803.pdf"
   - "https://commons.wikimedia.org/wiki/File:Varaha_at_Udayagiri.jpg"
   - "https://commons.wikimedia.org/wiki/Category:Dashavatara_Temple,_Deogarh"
+  - "https://academic.oup.com/reference/62357/reference-article-abstract/554516049"
+  - "https://academic.oup.com/reference/62357/reference-article-abstract/554520421"
+  - "https://compass.onlinelibrary.wiley.com/doi/10.1111/rec3.12041"
+  - "https://www.metmuseum.org/art/collection/search/692123"
+  - "https://www.routledge.com/Monastic-Wanderers-Nath-Yogi-Ascetics-in-Modern-South-Asia/Bouillier/p/book/9781138095397"
 ---
 
 # Simbología religiosa comparada
@@ -1015,6 +1020,14 @@ El *vajra* identifica la victoria de [[hinduismo/deidades-ii/indra-y-los-dioses-
 
 Los relieves de Varāha en Udayagiri y del templo de Deogarh permiten estudiar cómo cambia una imagen al pasar de un abrigo tallado en roca a los muros de un santuario exento. [[hinduismo/fundamentos/hinduismo-clasico|Hinduismo clásico]] presenta ambos conjuntos y sus referencias visuales. [414, 415, 416, 417]
 
+## El cuerpo que danza y el espacio del mandala
+
+Un bronce del Tamil Nadu de finales del siglo XI representa a Śiva Naṭarāja. Su mano superior derecha sostiene el tambor asociado con la creación y la izquierda, el fuego de la destrucción. El pie derecho domina a la figura de Apasmāra. La lectura de ambos lados se hace desde el cuerpo de la deidad. La ficha de [[shivaismo|Shaivismo]] sitúa estas imágenes en la historia del culto. [326, 418]
+
+En una pintura tibetana del siglo XV, Hevajra y Nairātmyā danzan en el cruce de los ejes de cuatro puertas. Más allá del palacio se representan ocho campos de cremación. El centro, los accesos y la periferia organizan la mirada del observador. Esta obra del [[tantra|tantrismo budista]] se vincula al *Hevajra Tantra* y a la tradición sakya. El museo identifica como probable la participación de un artista newar de Nepal. [419, 421]
+
+También el cuerpo de un practicante puede indicar una pertenencia. En la [[nath|tradición nath]], los grandes pendientes de los ascetas que han recibido la iniciación correspondiente permiten reconocer una etapa de su incorporación a la comunidad. La investigación etnográfica relaciona ese signo con la autoridad del maestro y con la vida itinerante o monástica. [420, 422]
+
 ## Plantas de templo, hileras y portadas
 
 Un dintel de los [[hinduismo/deidades-ii/los-navagraha|Navagraha]] reúne los nueve grahas. En los [[hinduismo/deidades-ii/los-dikpala|Dikpala]], la orientación se coteja con monturas y atributos. Las [[hinduismo/deidades-ii/las-matrikas-y-diosas-madres|Matrikas]] suelen reconocerse por atributos compartidos con otros dioses y por el orden del panel. En las jambas, el *makara* y la tortuga ayudan a identificar a [[hinduismo/deidades-ii/rios-sagrados-ganga-yamuna-sarasvati|Gaṅgā y Yamunā]]. [364, 365, 366, 367, 368, 369, 370, 371]
@@ -1477,3 +1490,8 @@ En [[sijismo/estudios/practicas-y-festividades-sijs|Prácticas y festividades si
 415. Indira Gandhi National Centre for the Arts. [The Gupta Temple at Deogarh](https://ignca.gov.in/Asi_data/4803.pdf).
 416. Iti Dubey, Wikimedia Commons. [Varāha en Udayagiri, fotografía de la cueva 5](https://commons.wikimedia.org/wiki/File:Varaha_at_Udayagiri.jpg).
 417. Wikimedia Commons. [Galería del templo de Deogarh, planos y relieves](https://commons.wikimedia.org/wiki/Category:Dashavatara_Temple,_Deogarh).
+418. Peter Bisschop. [Shaivism](https://academic.oup.com/reference/62357/reference-article-abstract/554516049).
+419. Glen A. Hayes. [Tantra](https://academic.oup.com/reference/62357/reference-article-abstract/554520421).
+420. Véronique Bouillier. [A Survey of Current Researches on India’s Nāth Yogīs](https://compass.onlinelibrary.wiley.com/doi/10.1111/rec3.12041).
+421. The Metropolitan Museum of Art. [Hevajra Mandala, Tíbet, siglo XV](https://www.metmuseum.org/art/collection/search/692123).
+422. Véronique Bouillier. [Monastic Wanderers. Nāth Yogī Ascetics in Modern South Asia](https://www.routledge.com/Monastic-Wanderers-Nath-Yogi-Ascetics-in-Modern-South-Asia/Bouillier/p/book/9781138095397).

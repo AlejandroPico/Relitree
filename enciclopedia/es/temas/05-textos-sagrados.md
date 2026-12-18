@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 7278
+palabras: 7441
 fuentes:
   - "https://obnb.uk/p16707532-the-rigveda-the-earliest-religious-poetry-of-india"
   - "https://fid4sa-repository.ub.uni-heidelberg.de/110/1/VedicCanon_1997.pdf"
@@ -457,6 +457,13 @@ fuentes:
   - "https://www.gretil.uni-goettingen.de/gretil/corpustei/transformations/html/sa_jaimini-mImAMsAsUtra.htm"
   - "https://www.oeaw.ac.at/en/ikga/publikationen/sachgebiete/indologie/duty-language-and-exegesis-in-prabhakara-mimamsa"
   - "https://www.degruyterbrill.com/de/document/isbn/9789004492677/html"
+  - "https://academic.oup.com/reference/62357/reference-article-abstract/554520421"
+  - "https://academic.oup.com/edited-volume/44001/chapter-abstract/393496901"
+  - "https://academic.oup.com/reference/62357/reference-article-abstract/554520322"
+  - "https://ifpindia.org/resources/manuscripts/"
+  - "https://ifpindia.org/bookstore/ci159/"
+  - "https://iep.utm.edu/kashmiri/"
+  - "https://academic.oup.com/edited-volume/27982/chapter-abstract/211671490"
 ---
 
 # Textos sagrados del mundo comparados
@@ -1079,6 +1086,12 @@ Los himnos a [[hinduismo/deidades-ii/indra-y-los-dioses-vedicos|Indra]] recuerda
 
 [[hinduismo/fundamentos/hinduismo-clasico|Hinduismo clásico]] sitúa la Bhagavad Gita dentro del Mahābhārata y distingue la fecha de un episodio, el trabajo de una edición crítica y la transmisión de las versiones del texto. [368, 369, 441]
 
+## Escritura, manual de culto y comentario śaiva
+
+En el [[shaiva-siddhanta|Shaiva siddhanta]], los veintiocho *āgamas* reconocidos como revelación forman un canon en sánscrito. Una *paddhati* ordena para el oficiante instrucciones procedentes de ese repertorio. La de Rāmanāthaśiva, compuesta a mediados del siglo XI en la región tamil, dedica una parte a los ritos cotidianos. Su edición crítica permite comparar decisiones del editor con las lecturas transmitidas por las copias. El Instituto Francés de Pondicherry empezó a reunir en 1956 manuscritos de los āgamas y de la literatura relacionada con ellos. Esa fecha corresponde a la historia de la colección. [444, 445, 446]
+
+La palabra *tantra* puede figurar en el título de una escritura. En [[tantra|Tantrismo]] designa también un campo de estudio que incluye diversas comunidades. El *Niśvāsatattvasaṃhitā* conserva una clasificación śaiva en la que aparece el camino de los mantras. En el [[cachemir|Shivaísmo de Cachemira]], los textos del reconocimiento ofrecen un ejemplo distinto de autoridad intelectual. Utpaladeva formula en versos argumentos sobre la conciencia y Abhinavagupta los comenta, reconstruye objeciones y desarrolla las respuestas. [442, 443, 447, 448]
+
 ## Astros, Madres y ríos en los textos hindúes
 
 Los [[hinduismo/deidades-ii/los-navagraha|Navagraha]] se documentan en tratados astrales y textos de culto. El *Devīmāhātmya* presenta las potencias reunidas que se estudian en [[hinduismo/deidades-ii/las-matrikas-y-diosas-madres|Las Matrikas y diosas madres]]. El *Rigveda* nombra a [[hinduismo/deidades-ii/rios-sagrados-ganga-yamuna-sarasvati|Gaṅgā, Yamunā y Sarasvatī]], cuyas historias se amplían en epopeyas y Puranas. [371, 381, 396, 401, 402, 403, 404]
@@ -1566,3 +1579,10 @@ Durante [[sijismo/estudios/el-imperio-sij|el Imperio sij]], el patronazgo del Ha
 439. Jaimini, edición electrónica GRETIL. [Mīmāṃsāsūtra](https://www.gretil.uni-goettingen.de/gretil/corpustei/transformations/html/sa_jaimini-mImAMsAsUtra.htm).
 440. Elisa Freschi. [Duty, Language and Exegesis in Prābhākara Mīmāṃsā](https://www.oeaw.ac.at/en/ikga/publikationen/sachgebiete/indologie/duty-language-and-exegesis-in-prabhakara-mimamsa).
 441. John Brockington. [The Sanskrit Epics](https://www.degruyterbrill.com/de/document/isbn/9789004492677/html).
+442. Glen A. Hayes. [Tantra](https://academic.oup.com/reference/62357/reference-article-abstract/554520421).
+443. Dominic Goodall. [Śaiva Tantra: Toward a History](https://academic.oup.com/edited-volume/44001/chapter-abstract/393496901).
+444. Ginni Ishimatsu. [Shaiva Siddhanta](https://academic.oup.com/reference/62357/reference-article-abstract/554520322).
+445. Institut français de Pondichéry. [Manuscripts](https://ifpindia.org/resources/manuscripts/).
+446. Institut français de Pondichéry. [Naṭarājapaddhati of Rāmanāthaśiva, vol. 1. Nityavidhi](https://ifpindia.org/bookstore/ci159/).
+447. David Peter Lawrence. [Kashmiri Shaiva Philosophy](https://iep.utm.edu/kashmiri/).
+448. Isabelle Ratié. [Utpaladeva and Abhinavagupta on the Freedom of Consciousness](https://academic.oup.com/edited-volume/27982/chapter-abstract/211671490).

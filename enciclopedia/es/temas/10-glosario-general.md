@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 7015
+palabras: 7158
 fuentes:
   - "https://fid4sa-repository.ub.uni-heidelberg.de/110/1/VedicCanon_1997.pdf"
   - "https://vedicheritage.gov.in/introduction/"
@@ -497,6 +497,15 @@ fuentes:
   - "https://academic.oup.com/reference/62357/reference-article-abstract/554507905"
   - "https://academic.oup.com/book/49774"
   - "https://commons.wikimedia.org/wiki/File:Plate_XLV_-_The_Garuda_Pillar_of_Besnagar.jpg"
+  - "https://academic.oup.com/reference/62357/reference-article-abstract/554516049"
+  - "https://academic.oup.com/jhs/article-abstract/11/3/285/5039695"
+  - "https://www.degruyterbrill.com/document/isbn/9789004424425/html"
+  - "https://academic.oup.com/reference/62357/reference-article-abstract/554520421"
+  - "https://academic.oup.com/edited-volume/44001/chapter-abstract/393496901"
+  - "https://academic.oup.com/reference/62357/reference-article-abstract/554520322"
+  - "https://iep.utm.edu/kashmiri/"
+  - "https://academic.oup.com/edited-volume/27982/chapter-abstract/211671490"
+  - "https://academic.oup.com/reference/62357/reference-article-abstract/554519687"
 ---
 
 # Glosario general
@@ -1223,6 +1232,14 @@ En [[brahmanismo|Brahmanismo]], *brāhmaṇa* designa una clase de prosa ritual,
 
 En [[hinduismo/fundamentos/hinduismo-clasico|Hinduismo clásico]], *bhāgavata* se examina a partir de la autodenominación de Heliodoro en su dedicación a Vāsudeva. *Praśasti* identifica un elogio que puede preservar también datos sobre sus comitentes, como ocurre con los tejedores de Mandsaur. [472, 473, 474, 475]
 
+## Términos de las tradiciones de Śiva
+
+**Śaiva** (shivaíta) designa a quien sigue a Śiva o a lo que pertenece a su culto. En [[shivaismo|Shaivismo]] abarca tanto la devoción de quienes mantienen un hogar como vías ascéticas. **Pāśupata** identifica una tradición concreta de seguidores de Paśupati, el Señor de los seres, cuyos relatos de origen se estudian en [[pashupata|Pashupata]]. [476, 477, 478]
+
+**Mantramārga** significa «camino de los mantras». El término aparece en fuentes śaivas tempranas y sirve para estudiar una parte del campo más extenso del [[tantra|Tantrismo]]. **Pati**, **paśu** y **pāśa** nombran al Señor, al alma ligada y a las ataduras en la exposición del [[shaiva-siddhanta|Shaiva siddhanta]]. [479, 480, 481]
+
+**Pratyabhijñā** significa «reconocimiento». En la escuela de Utpaladeva del [[cachemir|Shivaísmo de Cachemira]], el sujeto reconoce como propia la conciencia universal de Śiva. **Nātha** puede significar señor, protector o maestro. Su uso como título tiene un alcance mayor que la pertenencia a la [[nath|tradición nath]] de Gorakhnāth. [482, 483, 484]
+
 ## Graha, dikpāla, mātṛkā y saṅgam
 
 **Graha** designa una potencia astral en la serie de los [[hinduismo/deidades-ii/los-navagraha|Navagraha]]. **Dikpāla** significa [[hinduismo/deidades-ii/los-dikpala|guardián de una dirección]]. **Mātṛkā** es un nombre de las [[hinduismo/deidades-ii/las-matrikas-y-diosas-madres|diosas madres]] en repertorios concretos. **Saṅgam** significa confluencia y **tīrtha** puede designar un vado o [[hinduismo/deidades-ii/rios-sagrados-ganga-yamuna-sarasvati|lugar de peregrinación]]. [408, 409, 410, 411, 412, 413, 414]
@@ -1753,3 +1770,12 @@ En [[hinduismo/fundamentos/hinduismo-clasico|Hinduismo clásico]], *bhāgavata* 
 473. Oxford Bibliographies in Hinduism. [Early Historic Inscriptions](https://academic.oup.com/reference/62357/reference-article-abstract/554507905).
 474. Richard Salomon. [Indian Epigraphy](https://academic.oup.com/book/49774).
 475. Wikimedia Commons. [El pilar de Garuḍa en Besnagar, fotografía de hacia 1908–1909](https://commons.wikimedia.org/wiki/File:Plate_XLV_-_The_Garuda_Pillar_of_Besnagar.jpg).
+476. Peter Bisschop. [Shaivism](https://academic.oup.com/reference/62357/reference-article-abstract/554516049).
+477. Elizabeth A. Cecil. [Mapping the Pāśupata Landscape. Narrative, Tradition, and the Geographic Imaginary (2018)](https://academic.oup.com/jhs/article-abstract/11/3/285/5039695).
+478. Elizabeth A. Cecil. [Mapping the Pāśupata Landscape. Narrative, Place, and the Śaiva Imaginary in Early Medieval North India (2020)](https://www.degruyterbrill.com/document/isbn/9789004424425/html).
+479. Glen A. Hayes. [Tantra](https://academic.oup.com/reference/62357/reference-article-abstract/554520421).
+480. Dominic Goodall. [Śaiva Tantra: Toward a History](https://academic.oup.com/edited-volume/44001/chapter-abstract/393496901).
+481. Ginni Ishimatsu. [Shaiva Siddhanta](https://academic.oup.com/reference/62357/reference-article-abstract/554520322).
+482. David Peter Lawrence. [Kashmiri Shaiva Philosophy](https://iep.utm.edu/kashmiri/).
+483. Isabelle Ratié. [Utpaladeva and Abhinavagupta on the Freedom of Consciousness](https://academic.oup.com/edited-volume/27982/chapter-abstract/211671490).
+484. Adrián Muñoz. [Nātha Sampradāya](https://academic.oup.com/reference/62357/reference-article-abstract/554519687).

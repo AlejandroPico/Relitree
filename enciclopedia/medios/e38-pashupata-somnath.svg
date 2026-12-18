@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="319" viewBox="0 0 960 319" role="img" aria-labelledby="tit desc">
+<title id="tit">Tres momentos de la memoria de Somanātha</title><desc id="desc">La selección de episodios cambia según el género y el propósito del relato.</desc>
+<rect width="960" height="319" fill="#faf8f2"/>
+<text x="36" y="49" font-family="Georgia, serif" font-size="30" font-weight="400" fill="#4d6247">Tres momentos de la memoria de Somanātha</text>
+<path d="M36 74L924 74" stroke="#4d6247" stroke-width="2"/>
+<text x="36" y="106" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#4d6247">1026</text>
+<text x="290" y="106" font-family="Georgia, serif" font-size="22" font-weight="400" fill="#202b32">Incursión de Maḥmūd de Gazni</text>
+<text x="290" y="134" font-family="Arial, sans-serif" font-size="18" font-weight="400" fill="#384851">Saqueo y destrucción de la imagen</text>
+<text x="36" y="181" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#4d6247">SIGLO XII</text>
+<text x="290" y="181" font-family="Georgia, serif" font-size="22" font-weight="400" fill="#202b32">Obras de Kumārapāla</text>
+<text x="290" y="209" font-family="Arial, sans-serif" font-size="18" font-weight="400" fill="#384851">El maestro reivindica su intervención</text>
+<text x="36" y="256" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#4d6247">HISTORIOGRAFÍA</text>
+<text x="290" y="256" font-family="Georgia, serif" font-size="22" font-weight="400" fill="#202b32">Estudio de Romila Thapar</text>
+<text x="290" y="284" font-family="Arial, sans-serif" font-size="18" font-weight="400" fill="#384851">Comparación de crónicas e inscripciones</text>
+<path d="M265 100L265 250" stroke="#4d6247" stroke-width="2"/>
+<circle cx="265" cy="100" r="6" fill="#4d6247" stroke="#faf8f2" stroke-width="2"/>
+<circle cx="265" cy="175" r="6" fill="#4d6247" stroke="#faf8f2" stroke-width="2"/>
+<circle cx="265" cy="250" r="6" fill="#4d6247" stroke="#faf8f2" stroke-width="2"/>
+</svg>

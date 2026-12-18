@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="469" viewBox="0 0 960 469" role="img" aria-labelledby="tit desc">
+<title id="tit">El ciclo doméstico de Herath</title><desc id="desc">La descripción de Advaitavadini Kaul sitúa el comienzo en la quincena menguante de Phālguna.</desc>
+<rect width="960" height="469" fill="#faf8f2"/>
+<text x="36" y="49" font-family="Georgia, serif" font-size="30" font-weight="400" fill="#344c78">El ciclo doméstico de Herath</text>
+<path d="M36 74L924 74" stroke="#344c78" stroke-width="2"/>
+<text x="36" y="106" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#344c78">DÍA 1</text>
+<text x="290" y="106" font-family="Georgia, serif" font-size="22" font-weight="400" fill="#202b32">La casa</text>
+<text x="290" y="134" font-family="Arial, sans-serif" font-size="18" font-weight="400" fill="#384851">Comienza la limpieza</text>
+<text x="36" y="181" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#344c78">DÍA 8</text>
+<text x="290" y="181" font-family="Georgia, serif" font-size="22" font-weight="400" fill="#202b32">Hari Parbat</text>
+<text x="290" y="209" font-family="Arial, sans-serif" font-size="18" font-weight="400" fill="#384851">Visita al templo de Śārikā</text>
+<text x="36" y="256" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#344c78">DÍA 13</text>
+<text x="290" y="256" font-family="Georgia, serif" font-size="22" font-weight="400" fill="#202b32">Vaṭukanātha Bhairava</text>
+<text x="290" y="284" font-family="Arial, sans-serif" font-size="18" font-weight="400" fill="#384851">Agua y nueces en los recipientes de culto</text>
+<text x="36" y="331" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#344c78">LUNA NUEVA</text>
+<text x="290" y="331" font-family="Georgia, serif" font-size="22" font-weight="400" fill="#202b32">Las ofrendas</text>
+<text x="290" y="359" font-family="Arial, sans-serif" font-size="18" font-weight="400" fill="#384851">Culto a las nueces antes de su distribución</text>
+<text x="36" y="406" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#344c78">DÍA 8 DEL NUEVO</text>
+<text x="36" y="428" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#344c78">CICLO</text>
+<text x="290" y="406" font-family="Georgia, serif" font-size="22" font-weight="400" fill="#202b32">El río Vitastā</text>
+<text x="290" y="434" font-family="Arial, sans-serif" font-size="18" font-weight="400" fill="#384851">Flores y lámparas sobre el agua</text>
+<path d="M265 100L265 400" stroke="#344c78" stroke-width="2"/>
+<circle cx="265" cy="100" r="6" fill="#344c78" stroke="#faf8f2" stroke-width="2"/>
+<circle cx="265" cy="175" r="6" fill="#344c78" stroke="#faf8f2" stroke-width="2"/>
+<circle cx="265" cy="250" r="6" fill="#344c78" stroke="#faf8f2" stroke-width="2"/>
+<circle cx="265" cy="325" r="6" fill="#344c78" stroke="#faf8f2" stroke-width="2"/>
+<circle cx="265" cy="400" r="6" fill="#344c78" stroke="#faf8f2" stroke-width="2"/>
+</svg>

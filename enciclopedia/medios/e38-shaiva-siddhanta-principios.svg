@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="364" viewBox="0 0 960 364" role="img" aria-labelledby="tit desc">
+<title id="tit">Cinco condiciones de la experiencia</title><desc id="desc">Los nombres kāla y kalā se distinguen por la posición de la vocal larga.</desc>
+<rect width="960" height="364" fill="#faf8f2"/>
+<text x="36" y="49" font-family="Georgia, serif" font-size="30" font-weight="400" fill="#24625e">Cinco condiciones de la experiencia</text>
+<path d="M36 74L924 74" stroke="#24625e" stroke-width="2"/>
+<text x="36" y="106" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#24625e">KĀLA</text>
+<text x="244" y="106" font-family="Georgia, serif" font-size="21" font-weight="400" fill="#202b32">Tiempo</text>
+<text x="558" y="106" font-family="Arial, sans-serif" font-size="18" font-weight="400" fill="#384851">Distinguir un antes y un después</text>
+<path d="M36 132L924 132" stroke="#c9cac1" stroke-width="1"/>
+<text x="36" y="159" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#24625e">NIYATI</text>
+<text x="244" y="159" font-family="Georgia, serif" font-size="21" font-weight="400" fill="#202b32">Orden</text>
+<text x="558" y="159" font-family="Arial, sans-serif" font-size="18" font-weight="400" fill="#384851">Actuar en circunstancias determinadas</text>
+<path d="M36 185L924 185" stroke="#c9cac1" stroke-width="1"/>
+<text x="36" y="212" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#24625e">KALĀ</text>
+<text x="244" y="212" font-family="Georgia, serif" font-size="21" font-weight="400" fill="#202b32">Capacidad</text>
+<text x="558" y="212" font-family="Arial, sans-serif" font-size="18" font-weight="400" fill="#384851">Poder ejecutar una acción concreta</text>
+<path d="M36 238L924 238" stroke="#c9cac1" stroke-width="1"/>
+<text x="36" y="265" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#24625e">VIDYĀ</text>
+<text x="244" y="265" font-family="Georgia, serif" font-size="21" font-weight="400" fill="#202b32">Conocimiento</text>
+<text x="558" y="265" font-family="Arial, sans-serif" font-size="18" font-weight="400" fill="#384851">Conocer un objeto particular</text>
+<path d="M36 291L924 291" stroke="#c9cac1" stroke-width="1"/>
+<text x="36" y="318" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#24625e">RĀGA</text>
+<text x="244" y="318" font-family="Georgia, serif" font-size="21" font-weight="400" fill="#202b32">Deseo</text>
+<text x="558" y="318" font-family="Arial, sans-serif" font-size="18" font-weight="400" fill="#384851">Dirigir el interés hacia un objeto</text>
+</svg>
