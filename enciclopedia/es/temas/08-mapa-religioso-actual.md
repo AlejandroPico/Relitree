@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 6994
+palabras: 7088
 fuentes:
   - "https://www.pewresearch.org/religion/2025/06/09/hindu-population-change/"
   - "https://pluralism.org/hinduism"
@@ -468,6 +468,8 @@ fuentes:
   - "https://www.pewresearch.org/religion/2021/06/29/beliefs-about-god-in-india/"
   - "https://academic.oup.com/jhs/article-abstract/14/2/121/6410784"
   - "https://www.routledge.com/Monastic-Wanderers-Nath-Yogi-Ascetics-in-Modern-South-Asia/Bouillier/p/book/9781138095397"
+  - "https://blogs.lse.ac.uk/southasia/2018/04/18/examining-the-kalburgi-thesis-on-the-origin-of-the-lingayats/"
+  - "https://sansad.in/getFile/loksabhaquestions/annex/14/AU5412.pdf?source=pqals#page=1"
 ---
 
 # Mapa religioso actual: demografía y tendencias
@@ -1026,6 +1028,12 @@ El alcance contemporáneo del yoga se documenta mediante centros de enseñanza, 
 
 La distribución histórica de los cultos se estudia con testimonios fechados. [[hinduismo/fundamentos/hinduismo-clasico|Hinduismo clásico]] compara qué puede documentar una dedicatoria en Besnagar, una concesión en Pune y una inscripción de gremio en Mandsaur. [443, 444, 445, 446, 447]
 
+### Autodefinición lingayat y respuesta sobre deidades
+
+El debate acerca del [[lingayat|Lingayatismo]] requiere distinguir la autodefinición de una comunidad, su clasificación en las estadísticas y su reconocimiento administrativo. La respuesta a una pregunta parlamentaria de 2018 sobre dicha comunidad constituye una fuente oficial fechada, no un recuento actual de todos sus miembros. [451, 452]
+
+La encuesta de Pew publicada en 2021 documenta que el 46 % de los adultos hindúes del nordeste de la India eligió Krishna al expresar cercanía religiosa a determinadas deidades. La pregunta admitía varias respuestas. No mide por sí sola la afiliación al [[visnuismo|Vaishnavismo]] ni a cualquiera de sus escuelas. [448]
+
 ### Cercanía a Śiva y pertenencia a un linaje
 
 En la encuesta sobre la India publicada por Pew Research Center en 2021, el 44 % de los adultos hindúes eligió a Śiva entre las deidades a las que se sentía más cercano. La pregunta se hacía a quienes declaraban creer en Dios y admitía hasta tres respuestas. Una misma persona podía expresar cercanía a otras deidades. Para medir afiliación a una escuela del [[shivaismo|Shaivismo]] haría falta preguntar además por la pertenencia a esa comunidad. [448]
@@ -1554,3 +1562,5 @@ El [[sijismo/estudios/el-templo-dorado|Templo Dorado]] es un centro de culto sit
 448. Pew Research Center. [Religion in India. Beliefs about God in India (2021)](https://www.pewresearch.org/religion/2021/06/29/beliefs-about-god-in-india/).
 449. Malavika Kasturi. [Pīr Ratannāth in Devī Pātan. Nāthyogīs, Monastic Networks and Historical Memories Along the Anglo-Gorkha Border (2021)](https://academic.oup.com/jhs/article-abstract/14/2/121/6410784).
 450. Véronique Bouillier. [Monastic Wanderers. Nāth Yogī Ascetics in Modern South Asia](https://www.routledge.com/Monastic-Wanderers-Nath-Yogi-Ascetics-in-Modern-South-Asia/Bouillier/p/book/9781138095397).
+451. South Asia at LSE. [Examining the Kalburgi thesis on the origin of the Lingayats](https://blogs.lse.ac.uk/southasia/2018/04/18/examining-the-kalburgi-thesis-on-the-origin-of-the-lingayats/).
+452. Gobierno de India, Lok Sabha. [Respuesta a la pregunta 5412 sobre el reconocimiento de la comunidad (2018)](https://sansad.in/getFile/loksabhaquestions/annex/14/AU5412.pdf?source=pqals#page=1).

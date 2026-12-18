@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 7441
+palabras: 7523
 fuentes:
   - "https://obnb.uk/p16707532-the-rigveda-the-earliest-religious-poetry-of-india"
   - "https://fid4sa-repository.ub.uni-heidelberg.de/110/1/VedicCanon_1997.pdf"
@@ -464,6 +464,11 @@ fuentes:
   - "https://ifpindia.org/bookstore/ci159/"
   - "https://iep.utm.edu/kashmiri/"
   - "https://academic.oup.com/edited-volume/27982/chapter-abstract/211671490"
+  - "https://onlinelibrary.wiley.com/doi/abs/10.1002/9781118635193.ctwl0064"
+  - "https://www.penguin.co.uk/books/34926/speaking-of-siva-by-trans-ak-ramanujan/9780140442700"
+  - "https://www.sahapedia.org/the-vachanas-of-akkamahadevi-0"
+  - "https://academic.oup.com/book/58948"
+  - "https://ignca.gov.in/isvarasamhita/"
 ---
 
 # Textos sagrados del mundo comparados
@@ -1086,6 +1091,10 @@ Los himnos a [[hinduismo/deidades-ii/indra-y-los-dioses-vedicos|Indra]] recuerda
 
 [[hinduismo/fundamentos/hinduismo-clasico|Hinduismo clásico]] sitúa la Bhagavad Gita dentro del Mahābhārata y distingue la fecha de un episodio, el trabajo de una edición crítica y la transmisión de las versiones del texto. [368, 369, 441]
 
+## Poesía devocional y ritual vaishnava
+
+Los vacanas en kannada transmiten las voces de los santos del [[lingayat|Lingayatismo]], entre ellos Basava, Allama Prabhu y Akka Mahādevī. Sus poemas se emplean para pensar el trabajo, la entrega y los vínculos con Shiva. En el [[visnuismo|Vaishnavismo]] el *Bhāgavata Purāṇa* relaciona las narraciones de Krishna con la reflexión acerca de la devoción. La *Īśvarasaṃhitā* pertenece en cambio al repertorio ritual del Pāñcarātra y contiene disposiciones sobre el culto. Son fuentes de distintos géneros cuya autoridad se interpreta dentro de las comunidades. [449, 450, 451, 452, 453]
+
 ## Escritura, manual de culto y comentario śaiva
 
 En el [[shaiva-siddhanta|Shaiva siddhanta]], los veintiocho *āgamas* reconocidos como revelación forman un canon en sánscrito. Una *paddhati* ordena para el oficiante instrucciones procedentes de ese repertorio. La de Rāmanāthaśiva, compuesta a mediados del siglo XI en la región tamil, dedica una parte a los ritos cotidianos. Su edición crítica permite comparar decisiones del editor con las lecturas transmitidas por las copias. El Instituto Francés de Pondicherry empezó a reunir en 1956 manuscritos de los āgamas y de la literatura relacionada con ellos. Esa fecha corresponde a la historia de la colección. [444, 445, 446]
@@ -1586,3 +1595,8 @@ Durante [[sijismo/estudios/el-imperio-sij|el Imperio sij]], el patronazgo del Ha
 446. Institut français de Pondichéry. [Naṭarājapaddhati of Rāmanāthaśiva, vol. 1. Nityavidhi](https://ifpindia.org/bookstore/ci159/).
 447. David Peter Lawrence. [Kashmiri Shaiva Philosophy](https://iep.utm.edu/kashmiri/).
 448. Isabelle Ratié. [Utpaladeva and Abhinavagupta on the Freedom of Consciousness](https://academic.oup.com/edited-volume/27982/chapter-abstract/211671490).
+449. Gil Ben-Herut. [The Devotional Poetry of Basavanna](https://onlinelibrary.wiley.com/doi/abs/10.1002/9781118635193.ctwl0064).
+450. A. K. Ramanujan, trad. [Speaking of Siva](https://www.penguin.co.uk/books/34926/speaking-of-siva-by-trans-ak-ramanujan/9780140442700).
+451. Sahapedia. [The Vachanas of Akkamahadevi](https://www.sahapedia.org/the-vachanas-of-akkamahadevi-0).
+452. Anand Venkatkrishnan. [Love in the Time of Scholarship: The Bhagavata Purana in Indian Intellectual History](https://academic.oup.com/book/58948).
+453. Indira Gandhi National Centre for the Arts. [Īśvarasaṃhitā](https://ignca.gov.in/isvarasamhita/).

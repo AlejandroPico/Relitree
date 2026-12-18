@@ -656,7 +656,7 @@ Las primeras entregas cubren los movimientos judíos modernos. Los Saduceos se s
 
 **Entrega 34.3.** Las seis escuelas filosóficas, Templos y arquitectura sagrada, Festividades hindúes y Simbología hindú. Relitree 1.8.58. Cierra E34 con sus doce artículos completos. Actualizados los seis temas de E01.
 
-- [x] [Hinduismo (artículo principal, por épocas)](es/religiones/hinduismo.md). 10.878 palabras de cuerpo y 12 figuras documentadas.
+- [x] [Hinduismo (artículo principal, por épocas)](es/religiones/hinduismo.md). 10.921 palabras de cuerpo y 12 figuras documentadas.
 - [x] [Los Vedas](es/religiones/hinduismo/fundamentos/los-vedas.md). 5.259 palabras de cuerpo y 3 figuras documentadas.
 - [x] [Las Upanishads](es/religiones/hinduismo/fundamentos/las-upanishads.md). 5.241 palabras de cuerpo y 3 figuras documentadas.
 - [x] [El Mahabharata y la Bhagavad Gita](es/religiones/hinduismo/fundamentos/mahabharata-y-bhagavad-gita.md). 5.247 palabras de cuerpo y 3 figuras documentadas.
@@ -678,7 +678,7 @@ Las primeras entregas cubren los movimientos judíos modernos. Los Saduceos se s
 **Entrega 35.3.** Kartikeya (Murugan), Hanuman, Durga, Kali y Las Mahavidyas. Relitree 1.8.61. E35 completa con doce estudios. Actualizados los seis temas de E01.
 
 - [x] [Brahma y Sarasvati](es/religiones/hinduismo/deidades-i/brahma-y-sarasvati.md). 5.058 palabras de cuerpo y 4 figuras documentadas.
-- [x] [Vishnu y Lakshmi](es/religiones/hinduismo/deidades-i/vishnu-y-lakshmi.md). 5.121 palabras de cuerpo y 4 figuras documentadas.
+- [x] [Vishnu y Lakshmi](es/religiones/hinduismo/deidades-i/vishnu-y-lakshmi.md). 5.163 palabras de cuerpo y 4 figuras documentadas.
 - [x] [Shiva y Parvati](es/religiones/hinduismo/deidades-i/shiva-y-parvati.md). 5.100 palabras de cuerpo y 4 figuras documentadas.
 - [x] [Los diez avatares de Vishnu](es/religiones/hinduismo/deidades-i/los-diez-avatares-de-vishnu.md). 5.021 palabras de cuerpo y 4 figuras documentadas.
 - [x] [Krishna](es/religiones/hinduismo/deidades-i/krishna.md). 5.103 palabras de cuerpo y 4 figuras documentadas.
@@ -761,8 +761,10 @@ Las primeras entregas cubren los movimientos judíos modernos. Los Saduceos se s
 
 ## Fase E39 · Hinduismo y sijismo · tradiciones (2/4)
 
-- Lingayatismo (`lingayat`)
-- Vaishnavismo (`visnuismo`)
+**Entrega 39.1.** Relitree 1.8.74. Dos de doce fichas completas: Lingayatismo y Vaishnavismo, con 20.607 palabras de cuerpo y 20 figuras. Actualizados los seis temas comparativos de E01.
+
+- [x] [Lingayatismo](es/religiones/lingayat.md). 10.081 palabras de cuerpo y 10 figuras documentadas.
+- [x] [Vaishnavismo](es/religiones/visnuismo.md). 10.526 palabras de cuerpo y 10 figuras documentadas.
 - Movimiento bhakti (`bhakti`)
 - Tradición varkari (`varkari`)
 - Vaishnavismo gaudiya (`gaudiya`)

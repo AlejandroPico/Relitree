@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="394" viewBox="0 0 960 394" role="img" aria-labelledby="tit desc">
+<title id="tit">Distintas épocas de difusión</title><desc id="desc">Lugares y acontecimientos que ilustran la expansión del culto sin implicar continuidad entre todos ellos</desc>
+<rect width="960" height="394" fill="#faf8f2"/>
+<text x="36" y="49" font-family="Georgia, serif" font-size="30" font-weight="400" fill="#36588c">Distintas épocas de difusión</text>
+<path d="M36 74L924 74" stroke="#36588c" stroke-width="2"/>
+<text x="36" y="106" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#36588c">JAVA CENTRAL</text>
+<text x="290" y="106" font-family="Georgia, serif" font-size="22" font-weight="400" fill="#202b32">Vishnu y Garuḍa</text>
+<text x="290" y="134" font-family="Arial, sans-serif" font-size="18" font-weight="400" fill="#384851">Iconografía conservada en esculturas de la región.</text>
+<text x="36" y="181" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#36588c">SIGLO XII</text>
+<text x="290" y="181" font-family="Georgia, serif" font-size="22" font-weight="400" fill="#202b32">Angkor Wat</text>
+<text x="290" y="209" font-family="Arial, sans-serif" font-size="18" font-weight="400" fill="#384851">Templo de origen vinculado a Vishnu.</text>
+<text x="36" y="256" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#36588c">SIGLO XIX</text>
+<text x="290" y="256" font-family="Georgia, serif" font-size="22" font-weight="400" fill="#202b32">Swaminarayan</text>
+<text x="290" y="284" font-family="Arial, sans-serif" font-size="18" font-weight="400" fill="#384851">Desarrollo del movimiento en Gujarat.</text>
+<text x="36" y="331" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#36588c">1966</text>
+<text x="290" y="331" font-family="Georgia, serif" font-size="22" font-weight="400" fill="#202b32">ISKCON</text>
+<text x="290" y="359" font-family="Arial, sans-serif" font-size="18" font-weight="400" fill="#384851">Fundación de la asociación en Nueva York.</text>
+<path d="M265 100L265 325" stroke="#36588c" stroke-width="2"/>
+<circle cx="265" cy="100" r="6" fill="#36588c" stroke="#faf8f2" stroke-width="2"/>
+<circle cx="265" cy="175" r="6" fill="#36588c" stroke="#faf8f2" stroke-width="2"/>
+<circle cx="265" cy="250" r="6" fill="#36588c" stroke="#faf8f2" stroke-width="2"/>
+<circle cx="265" cy="325" r="6" fill="#36588c" stroke="#faf8f2" stroke-width="2"/>
+</svg>

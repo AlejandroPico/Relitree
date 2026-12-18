@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 7158
+palabras: 7235
 fuentes:
   - "https://fid4sa-repository.ub.uni-heidelberg.de/110/1/VedicCanon_1997.pdf"
   - "https://vedicheritage.gov.in/introduction/"
@@ -506,6 +506,13 @@ fuentes:
   - "https://iep.utm.edu/kashmiri/"
   - "https://academic.oup.com/edited-volume/27982/chapter-abstract/211671490"
   - "https://academic.oup.com/reference/62357/reference-article-abstract/554519687"
+  - "https://academic.oup.com/reference/62357/reference-article-abstract/554510832"
+  - "https://onlinelibrary.wiley.com/doi/abs/10.1002/9781118635193.ctwl0064"
+  - "https://www.penguin.co.uk/books/34926/speaking-of-siva-by-trans-ak-ramanujan/9780140442700"
+  - "https://vsnachicago.org/wp-content/uploads/Baandhavya_March2018.pdf#page=13"
+  - "https://www.ncertbooks.net/textbook/pdf/lehs202.pdf#page=8"
+  - "https://ignca.gov.in/isvarasamhita/"
+  - "https://iep.utm.edu/ramanuja/"
 ---
 
 # Glosario general
@@ -1232,6 +1239,12 @@ En [[brahmanismo|Brahmanismo]], *brāhmaṇa* designa una clase de prosa ritual,
 
 En [[hinduismo/fundamentos/hinduismo-clasico|Hinduismo clásico]], *bhāgavata* se examina a partir de la autodenominación de Heliodoro en su dedicación a Vāsudeva. *Praśasti* identifica un elogio que puede preservar también datos sobre sus comitentes, como ocurre con los tejedores de Mandsaur. [472, 473, 474, 475]
 
+## Términos de lingayats y vaishnavas
+
+**Iṣṭaliṅga** es el liṅga personal que recibe el practicante del [[lingayat|Lingayatismo]]. **Kāyaka** vincula trabajo y devoción; **dāsoha** expresa el servicio y el compartir los recursos. **Vacana** identifica un tipo de composición poética en lengua kannada. [485, 486, 487, 488, 489]
+
+**Vyūha** designa formas de emanación divina en la teología del Pāñcarātra. **Arcā** se asocia a la presencia divina en la imagen venerada. **Prapatti** es la entrega o búsqueda de refugio en el Señor, de especial importancia en el [[visnuismo|Vaishnavismo]] de tradición śrīvaiṣṇava. [387, 490, 491]
+
 ## Términos de las tradiciones de Śiva
 
 **Śaiva** (shivaíta) designa a quien sigue a Śiva o a lo que pertenece a su culto. En [[shivaismo|Shaivismo]] abarca tanto la devoción de quienes mantienen un hogar como vías ascéticas. **Pāśupata** identifica una tradición concreta de seguidores de Paśupati, el Señor de los seres, cuyos relatos de origen se estudian en [[pashupata|Pashupata]]. [476, 477, 478]
@@ -1779,3 +1792,10 @@ En [[hinduismo/fundamentos/hinduismo-clasico|Hinduismo clásico]], *bhāgavata* 
 482. David Peter Lawrence. [Kashmiri Shaiva Philosophy](https://iep.utm.edu/kashmiri/).
 483. Isabelle Ratié. [Utpaladeva and Abhinavagupta on the Freedom of Consciousness](https://academic.oup.com/edited-volume/27982/chapter-abstract/211671490).
 484. Adrián Muñoz. [Nātha Sampradāya](https://academic.oup.com/reference/62357/reference-article-abstract/554519687).
+485. R. Blake Michael. [Virashaivism](https://academic.oup.com/reference/62357/reference-article-abstract/554510832).
+486. Gil Ben-Herut. [The Devotional Poetry of Basavanna](https://onlinelibrary.wiley.com/doi/abs/10.1002/9781118635193.ctwl0064).
+487. A. K. Ramanujan, trad. [Speaking of Siva](https://www.penguin.co.uk/books/34926/speaking-of-siva-by-trans-ak-ramanujan/9780140442700).
+488. Veerashaiva Samaja of North America. [Ashtavarana, Baandhavya (marzo de 2018)](https://vsnachicago.org/wp-content/uploads/Baandhavya_March2018.pdf#page=13).
+489. National Council of Educational Research and Training. [Bhakti-Sufi Traditions](https://www.ncertbooks.net/textbook/pdf/lehs202.pdf#page=8).
+490. Indira Gandhi National Centre for the Arts. [Īśvarasaṃhitā](https://ignca.gov.in/isvarasamhita/).
+491. Shyam Ranganathan. [Rāmānuja](https://iep.utm.edu/ramanuja/).

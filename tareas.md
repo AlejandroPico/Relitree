@@ -4,6 +4,12 @@ El registro de entregas recoge el trabajo incorporado. Las fases pendientes deta
 
 ## Registro de entregas
 
+- [x] Relitree 1.8.74. Entrega 39.1, con [Lingayatismo](enciclopedia/es/religiones/lingayat.md) y [Vaishnavismo](enciclopedia/es/religiones/visnuismo.md). Dos de doce fichas de E39, 20.607 palabras de cuerpo y 20 figuras.
+  - E01, textos y símbolos. Vacanas, Bhāgavata, manual pāñcarātrika, iṣṭaliṅga y atributos de Vishnu.
+  - E01, calendario y mapa. Basava Jayanti, Ratha Yatra, distinción entre reconocimiento e identidad, y encuesta de Pew de 2021.
+  - E01, historiografía y glosario. Fuentes hagiográficas y epigráficas, kāyaka, dāsoha, vyūha, arcā y prapatti.
+  - La siguiente ficha es Movimiento bhakti.
+
 - [x] Relitree 1.8.73. Entrega 38.4 y cierre de E38 con [Shaivismo](enciclopedia/es/religiones/shivaismo.md), [Pashupata](enciclopedia/es/religiones/pashupata.md), [Tantrismo](enciclopedia/es/religiones/tantra.md), [Shaiva siddhanta](enciclopedia/es/religiones/shaiva-siddhanta.md), [Shivaísmo de Cachemira](enciclopedia/es/religiones/cachemir.md) y [Tradición nath](enciclopedia/es/religiones/nath.md). Las seis fichas reúnen 63.107 palabras de cuerpo y 60 figuras. Se actualizaron los resúmenes y alias en español y las remisiones desde Hinduismo, Shiva y Parvati y Yoga clásico.
   - E01, textos y símbolos. Canon y manuales de culto de Pondicherry, comentarios de Cachemira, Naṭarāja y mandala de Hevajra del Metropolitan Museum, pendientes de los nath en los estudios de Bouillier.
   - E01, calendario y mapa. Vigilia de Medak y Nueva York, fiesta de Aghoraśiva según Davis, encuesta de Pew de 2021 y redes monásticas estudiadas por Kasturi.

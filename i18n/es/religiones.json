@@ -804,8 +804,8 @@
  },
  "lingayat": {
   "nombre": "Lingayatismo",
-  "alias": [],
-  "resumen": "Movimiento de Basava, devoto de Shiva, que rechazó castas y rituales de templo."
+  "alias": ["Liṅgāyata", "Lingayat", "Vīraśaivismo", "Virashaivismo", "Basavanna"],
+  "resumen": "Tradiciones de devoción a Shiva vinculadas a Basava y a los śaraṇas del Decán, caracterizadas por el liṅga personal, los vacanas y la ética del trabajo y el servicio."
  },
  "llanuras": {
   "nombre": "Religiones de las Grandes Llanuras",
@@ -1586,8 +1586,8 @@
  },
  "visnuismo": {
   "nombre": "Vaishnavismo",
-  "alias": [],
-  "resumen": "Devoción a Vishnu y sus avatares, en especial Krishna y Rama."
+  "alias": ["Visnuismo", "Vishnuismo", "Vaiṣṇavismo", "Vaiṣṇava", "Vaishnavism"],
+  "resumen": "Tradiciones devocionales en las que Vishnu o sus manifestaciones, como Krishna y Rama, ocupan el lugar supremo, con diversas escuelas teológicas y rituales."
  },
  "vodun": {
   "nombre": "Vodún de África occidental",

@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 6972
+palabras: 7059
 fuentes:
   - "https://academic.oup.com/book/50014/chapter-abstract/422709244"
   - "https://gretil.sub.uni-goettingen.de/gretil.htm"
@@ -436,6 +436,11 @@ fuentes:
   - "https://compass.onlinelibrary.wiley.com/doi/10.1111/rec3.12041"
   - "https://www.metmuseum.org/art/collection/search/692123"
   - "https://www.routledge.com/Monastic-Wanderers-Nath-Yogi-Ascetics-in-Modern-South-Asia/Bouillier/p/book/9781138095397"
+  - "https://academic.oup.com/reference/62357/reference-article-abstract/554510832"
+  - "https://vsnachicago.org/wp-content/uploads/Baandhavya_March2018.pdf#page=13"
+  - "https://www.metmuseum.org/art/collection/search/38146"
+  - "https://artmuseum.princeton.edu/art/collections/objects/28869"
+  - "https://collections.lacma.org/object/30788"
 ---
 
 # Simbología religiosa comparada
@@ -1020,6 +1025,12 @@ El *vajra* identifica la victoria de [[hinduismo/deidades-ii/indra-y-los-dioses-
 
 Los relieves de Varāha en Udayagiri y del templo de Deogarh permiten estudiar cómo cambia una imagen al pasar de un abrigo tallado en roca a los muros de un santuario exento. [[hinduismo/fundamentos/hinduismo-clasico|Hinduismo clásico]] presenta ambos conjuntos y sus referencias visuales. [414, 415, 416, 417]
 
+## El liṅga personal y los atributos de Vishnu
+
+El [[lingayat|Lingayatismo]] concede especial significado al *iṣṭaliṅga* que recibe y porta el devoto. Las cuentas de rudrākṣa, la ceniza y el mantra integran, junto al liṅga y otros elementos, el conjunto de ocho protecciones llamadas aṣṭāvaraṇa. [423, 424]
+
+En las esculturas vinculadas al [[visnuismo|Vaishnavismo]] suelen reconocerse la caracola, el disco, la maza y el loto. Una estela conservada en Princeton permite examinar los atributos y acompañantes de Vishnu; una escultura de Java central muestra al dios sobre Garuḍa. La imagen necesita interpretarse según su procedencia y su programa iconográfico. [425, 426, 427]
+
 ## El cuerpo que danza y el espacio del mandala
 
 Un bronce del Tamil Nadu de finales del siglo XI representa a Śiva Naṭarāja. Su mano superior derecha sostiene el tambor asociado con la creación y la izquierda, el fuego de la destrucción. El pie derecho domina a la figura de Apasmāra. La lectura de ambos lados se hace desde el cuerpo de la deidad. La ficha de [[shivaismo|Shaivismo]] sitúa estas imágenes en la historia del culto. [326, 418]
@@ -1495,3 +1506,8 @@ En [[sijismo/estudios/practicas-y-festividades-sijs|Prácticas y festividades si
 420. Véronique Bouillier. [A Survey of Current Researches on India’s Nāth Yogīs](https://compass.onlinelibrary.wiley.com/doi/10.1111/rec3.12041).
 421. The Metropolitan Museum of Art. [Hevajra Mandala, Tíbet, siglo XV](https://www.metmuseum.org/art/collection/search/692123).
 422. Véronique Bouillier. [Monastic Wanderers. Nāth Yogī Ascetics in Modern South Asia](https://www.routledge.com/Monastic-Wanderers-Nath-Yogi-Ascetics-in-Modern-South-Asia/Bouillier/p/book/9781138095397).
+423. R. Blake Michael. [Virashaivism](https://academic.oup.com/reference/62357/reference-article-abstract/554510832).
+424. Veerashaiva Samaja of North America. [Ashtavarana, Baandhavya (marzo de 2018)](https://vsnachicago.org/wp-content/uploads/Baandhavya_March2018.pdf#page=13).
+425. The Metropolitan Museum of Art. [Vishnu, Punjab, siglos X–XI](https://www.metmuseum.org/art/collection/search/38146).
+426. Princeton University Art Museum. [Stele of Vishnu and attendants](https://artmuseum.princeton.edu/art/collections/objects/28869).
+427. Los Angeles County Museum of Art. [The Hindu God Vishnu on His Mount Garuda, Java central](https://collections.lacma.org/object/30788).

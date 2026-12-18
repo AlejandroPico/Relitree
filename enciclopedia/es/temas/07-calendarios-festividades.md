@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 6749
+palabras: 6857
 fuentes:
   - "https://books.google.com/books?vid=ISBN0521438780"
   - "https://academic.oup.com/book/36659"
@@ -401,6 +401,9 @@ fuentes:
   - "https://censusindia.gov.in/nada/index.php/catalog/30151/download/33332/22182_1961_MED.pdf#page=149"
   - "https://pluralism.org/the-great-night-of-shiva"
   - "https://academic.oup.com/book/26946"
+  - "https://karnatakatourism.org/en/attractions/kudalasangama/"
+  - "https://www.alliance.edu.in/wp-content/uploads/2026/02/list-of-holidays.pdf#page=1"
+  - "https://www.utsav.gov.in/public/view-event/ratha-yatra-puri-odisha-1"
 ---
 
 # Calendarios y festividades del mundo
@@ -969,6 +972,12 @@ En los calendarios del [[hinduismo|hinduismo]], el *tithi* es una unidad definid
 
 [[hinduismo/fundamentos/hinduismo-clasico|Hinduismo clásico]] compara cómputos conservados en la carta de Pune y en la inscripción del templo solar de Mandsaur. Distingue la fecha consignada para una donación o reparación de las fechas que ordenan una secuencia ritual. [314, 383, 384, 385]
 
+### Basava Jayanti y la fiesta de los carros de Puri
+
+Basava Jayanti es la conmemoración del nacimiento del maestro del [[lingayat|Lingayatismo]]. Un calendario de Alliance University de Karnataka para 2026 la recoge junto con Akṣaya Tṛtīyā. En el santuario de Kudalasangama se relacionan los poemas de Basava y la memoria del lugar de confluencia. [390, 391]
+
+En la Ratha Yatra de Puri, tres imágenes salen del santuario de Jagannatha para ser trasladadas en carros. El calendario local sitúa la fiesta en el segundo día de la quincena creciente de Āṣāḍha. Su fecha gregoriana varía. La ficha de [[visnuismo|Vaishnavismo]] estudia el modo en que la ceremonia ocupa el espacio de la ciudad y multiplica las oportunidades de encuentro con las deidades. [323, 392]
+
 ### La noche de Śiva y las fiestas de templo
 
 El inventario de festividades de Medak del censo indio de 1961 sitúa Mahāśivarātri en el decimocuarto día lunar de la quincena menguante de Māgha según el calendario local. Registra ayuno, vigilia y culto nocturno al *liṅga*. En el templo de Ganesha de Nueva York, el Pluralism Project documentó cómo se alternan los himnos, las ofrendas sobre el liṅga y los enjuagues con agua durante la vigilia del [[shivaismo|Shaivismo]]. [387, 388]
@@ -1432,3 +1441,6 @@ La proclamación de Ranjit Singh como maharajá en 1801 ofrece un uso político 
 387. Census of India, 1961. [Fairs and Festivals, Andhra Pradesh, parte VII-B, distrito de Medak](https://censusindia.gov.in/nada/index.php/catalog/30151/download/33332/22182_1961_MED.pdf#page=149).
 388. The Pluralism Project, Harvard University. [The Great Night of Shiva](https://pluralism.org/the-great-night-of-shiva).
 389. Richard H. Davis. [A Priest’s Guide for the Great Festival. Aghoraśiva’s Mahotsavavidhi](https://academic.oup.com/book/26946).
+390. Karnataka Tourism. [Kudalasangama](https://karnatakatourism.org/en/attractions/kudalasangama/).
+391. Alliance University. [List of Holidays, 2026](https://www.alliance.edu.in/wp-content/uploads/2026/02/list-of-holidays.pdf#page=1).
+392. Ministerio de Turismo de India. [Ratha Yatra, Puri, Odisha](https://www.utsav.gov.in/public/view-event/ratha-yatra-puri-odisha-1).

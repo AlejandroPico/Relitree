@@ -1,7 +1,7 @@
 ---
 estado: completo
 fase: E35
-palabras: 5121
+palabras: 5163
 orden: 2
 ficha_resumen: {"Viṣṇu": "Tres pasos védicos, manifestaciones y culto de templo", "Lakṣmī o Śrī": "Prosperidad, dignidad, auspicio y gracia", "Santuarios": "Srirangam, Tirumala y Tiruchanur"}
 fuentes:
@@ -25,6 +25,7 @@ fuentes:
   - "https://ucrisportal.univie.ac.at/en/publications/vai%E1%B9%A3%E1%B9%87ava-p%C4%81%C3%B1car%C4%81tra/"
   - "https://www.tirumala.org/PatAtThiruchanoorSevas.aspx"
   - "https://www.keralatourism.org/onam"
+  - "https://academic.oup.com/book/36659/chapter-abstract/321680057"
 ---
 
 # Vishnu y Lakshmi
@@ -129,6 +130,8 @@ Se conocen repertorios donde aparecen Śrī y Bhū, asociada a la Tierra, como d
   <figcaption>Escalas de relación doméstica, procesional y doctrinal. [7, 8, 10, 12, 17] Elaboración de Relitree.</figcaption>
 </figure>
 
+La ficha general de [[visnuismo|Vaishnavismo]] sitúa a Vishnu y Lakshmi en la historia de las tradiciones devocionales y analiza el papel de Śrī en la teología de Rāmānuja, la relación con los avatāras y el servicio de las imágenes en los templos. [1, 7, 21]
+
 ### Reposo, aparición y procesión
 
 El reposo de Viṣṇu sobre Ananta coloca a Lakṣmī y Brahmā en posiciones legibles desde el perfil de la figura principal. La aparición de Śrī del océano, en cambio, reúne a deidades y adversarios alrededor de un recurso disputado y unas condiciones de trabajo conjunto. Una pareja de pie en un recinto ritual participa de un acto actual de visita y ofrenda. Cada escena representa una forma de relación y una ocasión de verla. La comparación comienza por identificar lo que permanece entre ellas y qué elemento de la acción adquiere más peso, como la aparición, el sostén o el cuidado. [3, 4, 6, 10, 14]
@@ -231,3 +234,4 @@ La combinación de historia textual y observación de culto ayuda también a ent
 18. Universidad de Viena. [Vaiṣṇava Pāñcarātra, ficha bibliográfica especializada](https://ucrisportal.univie.ac.at/en/publications/vai%E1%B9%A3%E1%B9%87ava-p%C4%81%C3%B1car%C4%81tra/).
 19. Tirumala Tirupati Devasthanams. [Padmavathi Ammavari Temple at Tiruchanoor: Sevas](https://www.tirumala.org/PatAtThiruchanoorSevas.aspx).
 20. Kerala Tourism. [Onam](https://www.keralatourism.org/onam).
+21. Rembert Lutjeharms. [Vaiṣṇava Practice](https://academic.oup.com/book/36659/chapter-abstract/321680057).

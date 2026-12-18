@@ -1,7 +1,7 @@
 ---
 estado: completo
 fase: E34
-palabras: 10878
+palabras: 10921
 titulo_indice: Hinduismo
 ficha_resumen: {"Atlas": "Hinduismo clásico y continuidad por épocas", "Marco histórico": "Subcontinente indio y redes regionales y transnacionales", "Textos": "Vedas, Upanishads, epopeyas, Puranas y tradiciones de culto", "Formas de práctica": "Ritual doméstico y de templo, peregrinación, yoga y devoción", "Afiliación mundial": "Cerca de 1.200 millones en 2020, según Pew Research Center"}
 fuentes:
@@ -141,6 +141,12 @@ fuentes:
   - "https://iep.utm.edu/kashmiri/"
   - "https://academic.oup.com/reference/62357/reference-article-abstract/554519687"
   - "https://www.routledge.com/Monastic-Wanderers-Nath-Yogi-Ascetics-in-Modern-South-Asia/Bouillier/p/book/9781138095397"
+  - "https://academic.oup.com/reference/62357/reference-article-abstract/554510832"
+  - "https://onlinelibrary.wiley.com/doi/abs/10.1002/9781118635193.ctwl0064"
+  - "https://www.cambridge.org/core/journals/journal-of-asian-studies/article/abs/foundation-myths-of-the-two-denominations-of-virasaivism-viraktas-and-gurusthalins/B051889C6786A7382C3500B01ADAD1BE"
+  - "https://academic.oup.com/book/36659/chapter-abstract/321680057"
+  - "https://onlinelibrary.wiley.com/doi/10.1002/9781119144892.ch12"
+  - "https://www.saet.ac.uk/Hinduism/Bhakti"
 ---
 
 # El hinduismo por épocas
@@ -472,6 +478,8 @@ Se pueden seguir en el atlas las entradas [[vedica|Religión védica]], [[brahma
 
 El [[shivaismo|Shaivismo]] permite seguir la vida de los templos y la diversidad de quienes veneran a Śiva. [[pashupata|Pashupata]] rastrea las primeras redes ascéticas y [[tantra|Tantrismo]] estudia la iniciación y los mantras en varias tradiciones. El [[shaiva-siddhanta|Shaiva siddhanta]] explica la relación del alma con sus ataduras. El [[cachemir|Shivaísmo de Cachemira]] examina el reconocimiento de la conciencia y la [[nath|Tradición nath]] sigue la transmisión del yoga entre maestros, ascetas itinerantes y monasterios. [128, 129, 130, 131, 132, 133, 134, 135, 136]
 
+El [[lingayat|Lingayatismo]] aborda los vacanas, el culto personal a Shiva y los debates sobre la pertenencia comunitaria. En el [[visnuismo|Vaishnavismo]] se estudian la formación de los cultos a Vishnu, Krishna y Rama, las escrituras y los modos de servicio de sus distintas escuelas. [55, 137, 138, 139, 140, 141, 142]
+
 ## Deidades hindúes (I)
 
 [[hinduismo/deidades-i/brahma-y-sarasvati|Brahma y Sarasvati]] reúne los relatos de creación y la relación de Sarasvatī con el río, la palabra y el aprendizaje. [[hinduismo/deidades-i/vishnu-y-lakshmi|Vishnu y Lakshmi]] presenta sus manifestaciones, imágenes y cultos de templo y hogar. [[hinduismo/deidades-i/shiva-y-parvati|Shiva y Parvati]] sigue la ascesis, el matrimonio, las formas de la Diosa y las imágenes que reúnen a la pareja. [53, 54, 55, 56, 57, 58]
@@ -626,3 +634,9 @@ El [[shivaismo|Shaivismo]] permite seguir la vida de los templos y la diversidad
 134. David Peter Lawrence. [Kashmiri Shaiva Philosophy](https://iep.utm.edu/kashmiri/).
 135. Adrián Muñoz. [Nātha Sampradāya](https://academic.oup.com/reference/62357/reference-article-abstract/554519687).
 136. Véronique Bouillier. [Monastic Wanderers. Nāth Yogī Ascetics in Modern South Asia](https://www.routledge.com/Monastic-Wanderers-Nath-Yogi-Ascetics-in-Modern-South-Asia/Bouillier/p/book/9781138095397).
+137. R. Blake Michael. [Virashaivism](https://academic.oup.com/reference/62357/reference-article-abstract/554510832).
+138. Gil Ben-Herut. [The Devotional Poetry of Basavanna](https://onlinelibrary.wiley.com/doi/abs/10.1002/9781118635193.ctwl0064).
+139. R. Blake Michael. [Foundation Myths of the Two Denominations of Vīraśaivism](https://www.cambridge.org/core/journals/journal-of-asian-studies/article/abs/foundation-myths-of-the-two-denominations-of-virasaivism-viraktas-and-gurusthalins/B051889C6786A7382C3500B01ADAD1BE).
+140. Rembert Lutjeharms. [Vaiṣṇava Practice](https://academic.oup.com/book/36659/chapter-abstract/321680057).
+141. Gérard Colas. [History of Vaiṣṇava Traditions: An Esquisse](https://onlinelibrary.wiley.com/doi/10.1002/9781119144892.ch12).
+142. St Andrews Encyclopaedia of Theology. [Bhakti](https://www.saet.ac.uk/Hinduism/Bhakti).

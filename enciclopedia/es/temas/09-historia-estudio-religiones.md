@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 6989
+palabras: 7079
 fuentes:
   - "https://fid4sa-repository.ub.uni-heidelberg.de/110/1/VedicCanon_1997.pdf"
   - "https://ich.unesco.org/en/RL/vedic-chanting-00062"
@@ -546,6 +546,11 @@ fuentes:
   - "https://compass.onlinelibrary.wiley.com/doi/10.1111/rec3.12041"
   - "https://publications.efeo.fr/en/livres/966_the-am-tasiddhi-and-am-tasiddhim-la"
   - "https://eprints.soas.ac.uk/42266/1/Westoby_2024.pdf#page=43"
+  - "https://academic.oup.com/book/2328/chapter-abstract/142475424"
+  - "https://academic.oup.com/book/60739/chapter-abstract/528375361"
+  - "https://academic.oup.com/jhs/article-abstract/15/1/1/6525014"
+  - "https://onlinelibrary.wiley.com/doi/10.1002/9781119144892.ch12"
+  - "https://www.carc.ox.ac.uk/XDB/DMS/Classical%20Art%20and%20Ancient%20India%20e-Book.pdf#page=48"
 ---
 
 # Historia del estudio de las religiones
@@ -1127,6 +1132,12 @@ La edición crítica del [[hinduismo/fundamentos/mahabharata-y-bhagavad-gita|Mah
 ## Testimonios, categorías y comparaciones en el hinduismo
 
 La edición crítica de [[hinduismo/fundamentos/el-ramayana|El Ramayana]], los manuscritos de [[hinduismo/fundamentos/los-puranas|Los Puranas]] y las fuentes de [[hinduismo/fundamentos/castas-y-varnas|Castas y varnas]] ilustran tres problemas de método. Una variante textual depende de su testimonio. Un pasaje de una compilación necesita fecharse por separado. Una regla jerárquica se coteja con archivos y experiencias situadas para valorar sus efectos históricos. [410, 411, 412, 413, 414, 415]
+
+### Dos formas de comprobar el pasado devocional
+
+Gil Ben-Herut estudió los relatos de santos en kannada y el modo en que textos medievales permiten reconstruir formas de pertenencia al [[lingayat|Lingayatismo]]. La narración de la corte y de los maestros pertenece a un género religioso cuya selección de acontecimientos debe distinguirse de un registro administrativo. [525, 526, 527]
+
+El pilar de Heliodoro de Besnagar documenta la dedicación a Vāsudeva en una inscripción de la Antigüedad. Para la historia del [[visnuismo|Vaishnavismo]], el epígrafe permite situar una devoción en un contexto datable, sin atribuir al donante todas las doctrinas de las escuelas posteriores. [528, 529]
 
 ### Cómo se reconstruyen una red ascética y una técnica de yoga
 
@@ -1729,3 +1740,8 @@ El estudio del [[sijismo/estudios/el-guru-granth-sahib|Gurú Granth Sahib]] ampl
 522. Véronique Bouillier. [A Survey of Current Researches on India’s Nāth Yogīs](https://compass.onlinelibrary.wiley.com/doi/10.1111/rec3.12041).
 523. James Mallinson y Péter-Dániel Szántó, eds. [The Amṛtasiddhi and Amṛtasiddhimūla. The Earliest Texts of the Haṭhayoga Tradition](https://publications.efeo.fr/en/livres/966_the-am-tasiddhi-and-am-tasiddhim-la).
 524. Ruth Westoby. [The Body in Early Haṭha Yoga, tesis doctoral, SOAS (2024)](https://eprints.soas.ac.uk/42266/1/Westoby_2024.pdf#page=43).
+525. Gil Ben-Herut. [Siva’s Saints: Introduction](https://academic.oup.com/book/2328/chapter-abstract/142475424).
+526. Gil Ben-Herut y R. V. S. Sundaram. [The Divine Lord Basava: Leader, Saint, and Poet](https://academic.oup.com/book/60739/chapter-abstract/528375361).
+527. Gil Ben-Herut. [Brahmin or Vīraśaiva? The Kannada Poet Rāghavāṅka between Idioms of Power and Devotion](https://academic.oup.com/jhs/article-abstract/15/1/1/6525014).
+528. Gérard Colas. [History of Vaiṣṇava Traditions: An Esquisse](https://onlinelibrary.wiley.com/doi/10.1002/9781119144892.ch12).
+529. University of Oxford, Classical Art Research Centre. [Classical Art and Ancient India, pilar de Heliodoro](https://www.carc.ox.ac.uk/XDB/DMS/Classical%20Art%20and%20Ancient%20India%20e-Book.pdf#page=48).

@@ -1,5 +1,9 @@
 # Relitree
 
+**Versión 1.8.74**
+
+La entrega 39.1 abre E39 con Lingayatismo y Vaishnavismo. Las dos fichas incorporan veinte figuras, nuevos alias de búsqueda y enlaces desde los seis temas comparativos de E01. El plan recoge dos de las doce entradas completas.
+
 **Versión 1.8.73**
 
 La entrega 38.4 completa las doce entradas de E38. La enciclopedia incorpora Shaivismo, Pashupata, Tantrismo, Shaiva siddhanta, Shivaísmo de Cachemira y Tradición nath. Cada nodo abre su estudio con diez figuras y bibliografía. El buscador del árbol reconoce variantes como «Shivaísmo», «Pāśupata» y «Nātha Sampradāya».
