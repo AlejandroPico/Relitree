@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="238" viewBox="0 0 960 238" role="img" aria-labelledby="tit desc">
+<title id="tit">Signos del peregrino y del santo</title><desc id="desc">Objetos y signos que expresan pertenencia y memoria en la peregrinación</desc>
+<rect width="960" height="238" fill="#faf8f2"/>
+<text x="36" y="49" font-family="Georgia, serif" font-size="30" font-weight="400" fill="#59693b">Signos del peregrino y del santo</text>
+<path d="M36 74L924 74" stroke="#59693b" stroke-width="2"/>
+<text x="36" y="106" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#59693b">MĀḶĀ</text>
+<text x="36" y="138" font-family="Georgia, serif" font-size="23" font-weight="400" fill="#202b32">Collar de tulasī</text>
+<text x="36" y="174" font-family="Arial, sans-serif" font-size="18" font-weight="400" fill="#384851">Signo de pertenencia y</text>
+<text x="36" y="197" font-family="Arial, sans-serif" font-size="18" font-weight="400" fill="#384851">compromiso religioso.</text>
+<text x="338" y="106" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#59693b">BANDERA</text>
+<text x="338" y="138" font-family="Georgia, serif" font-size="23" font-weight="400" fill="#202b32">Identificación</text>
+<text x="338" y="174" font-family="Arial, sans-serif" font-size="18" font-weight="400" fill="#384851">Permite reconocer los grupos</text>
+<text x="338" y="197" font-family="Arial, sans-serif" font-size="18" font-weight="400" fill="#384851">en el recorrido.</text>
+<text x="640" y="106" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#59693b">PĀDUKĀ Y PĀLKHĪ</text>
+<text x="640" y="138" font-family="Georgia, serif" font-size="23" font-weight="400" fill="#202b32">Memoria del santo</text>
+<text x="640" y="174" font-family="Arial, sans-serif" font-size="18" font-weight="400" fill="#384851">Pies simbólicos y palanquín</text>
+<text x="640" y="197" font-family="Arial, sans-serif" font-size="18" font-weight="400" fill="#384851">que los transporta.</text>
+<path d="M321 92L321 205" stroke="#c9cac1" stroke-width="1"/>
+<path d="M623 92L623 205" stroke="#c9cac1" stroke-width="1"/>
+</svg>

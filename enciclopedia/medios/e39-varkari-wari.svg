@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="268" viewBox="0 0 960 268" role="img" aria-labelledby="tit desc">
+<title id="tit">Dos rutas hacia Pandharpur</title><desc id="desc">Esquema de los principales puntos de origen y destino, no un trazado geográfico a escala</desc>
+<rect width="960" height="268" fill="#faf8f2"/>
+<text x="36" y="49" font-family="Georgia, serif" font-size="30" font-weight="400" fill="#59693b">Dos rutas hacia Pandharpur</text>
+<path d="M36 74L924 74" stroke="#59693b" stroke-width="2"/>
+<text x="36" y="106" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#59693b">ALANDI</text>
+<text x="36" y="138" font-family="Georgia, serif" font-size="23" font-weight="400" fill="#202b32">Palkhi de Jñāneśvara</text>
+<text x="36" y="174" font-family="Arial, sans-serif" font-size="18" font-weight="400" fill="#384851">Sale del centro de culto del</text>
+<text x="36" y="197" font-family="Arial, sans-serif" font-size="18" font-weight="400" fill="#384851">maestro.</text>
+<text x="338" y="106" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#59693b">DEHU</text>
+<text x="338" y="138" font-family="Georgia, serif" font-size="23" font-weight="400" fill="#202b32">Palkhi de Tukārām</text>
+<text x="338" y="174" font-family="Arial, sans-serif" font-size="18" font-weight="400" fill="#384851">Sale de la localidad asociada</text>
+<text x="338" y="197" font-family="Arial, sans-serif" font-size="18" font-weight="400" fill="#384851">al poeta.</text>
+<text x="640" y="106" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#59693b">PANDHARPUR</text>
+<text x="640" y="138" font-family="Georgia, serif" font-size="23" font-weight="400" fill="#202b32">Viṭṭhala y</text>
+<text x="640" y="168" font-family="Georgia, serif" font-size="23" font-weight="400" fill="#202b32">Chandrabhaga</text>
+<text x="640" y="204" font-family="Arial, sans-serif" font-size="18" font-weight="400" fill="#384851">El destino de los grupos de</text>
+<text x="640" y="227" font-family="Arial, sans-serif" font-size="18" font-weight="400" fill="#384851">peregrinos.</text>
+<path d="M321 92L321 235" stroke="#c9cac1" stroke-width="1"/>
+<path d="M623 92L623 235" stroke="#c9cac1" stroke-width="1"/>
+</svg>

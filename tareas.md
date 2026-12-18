@@ -4,6 +4,12 @@ El registro de entregas recoge el trabajo incorporado. Las fases pendientes deta
 
 ## Registro de entregas
 
+- [x] Relitree 1.8.75. Entrega 39.2, con [Movimiento bhakti](enciclopedia/es/religiones/bhakti.md) y [Tradición varkari](enciclopedia/es/religiones/varkari.md). Cuatro de doce fichas de E39, 20.626 palabras de cuerpo nuevas y 20 figuras.
+  - E01, textos y símbolos. Tēvāram y Divya Prabandham, Jñāneśvarī y abhangas; pintura de Govardhana, iconografía de Viṭṭhala y pādukās.
+  - E01, calendario y mapa. Mārgaḻi, Āṣāḍha y Kārttika; sattras y namghars de Assam, afluencia de Pandharpur de 2025 diferenciada de la afiliación.
+  - E01, historiografía y glosario. Hawley, Novetzke y Keune; las formas de bhakti y los términos relativos a la peregrinación varkari.
+  - La siguiente ficha es Vaishnavismo gaudiya.
+
 - [x] Relitree 1.8.74. Entrega 39.1, con [Lingayatismo](enciclopedia/es/religiones/lingayat.md) y [Vaishnavismo](enciclopedia/es/religiones/visnuismo.md). Dos de doce fichas de E39, 20.607 palabras de cuerpo y 20 figuras.
   - E01, textos y símbolos. Vacanas, Bhāgavata, manual pāñcarātrika, iṣṭaliṅga y atributos de Vishnu.
   - E01, calendario y mapa. Basava Jayanti, Ratha Yatra, distinción entre reconocimiento e identidad, y encuesta de Pew de 2021.

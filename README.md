@@ -1,5 +1,9 @@
 # Relitree
 
+**Versión 1.8.75**
+
+La entrega 39.2 publica Movimiento bhakti y Tradición varkari. Los nodos abren estudios de las corrientes devocionales de la India y de los santos, escrituras y peregrinaciones de Pandharpur, con veinte figuras y referencias desde E01. E39 reúne cuatro fichas completas de doce.
+
 **Versión 1.8.74**
 
 La entrega 39.1 abre E39 con Lingayatismo y Vaishnavismo. Las dos fichas incorporan veinte figuras, nuevos alias de búsqueda y enlaces desde los seis temas comparativos de E01. El plan recoge dos de las doce entradas completas.

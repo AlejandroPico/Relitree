@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 7088
+palabras: 7186
 fuentes:
   - "https://www.pewresearch.org/religion/2025/06/09/hindu-population-change/"
   - "https://pluralism.org/hinduism"
@@ -470,6 +470,9 @@ fuentes:
   - "https://www.routledge.com/Monastic-Wanderers-Nath-Yogi-Ascetics-in-Modern-South-Asia/Bouillier/p/book/9781138095397"
   - "https://blogs.lse.ac.uk/southasia/2018/04/18/examining-the-kalburgi-thesis-on-the-origin-of-the-lingayats/"
   - "https://sansad.in/getFile/loksabhaquestions/annex/14/AU5412.pdf?source=pqals#page=1"
+  - "https://www.ncert.nic.in/pdf/publication/otherpublications/tinei101.pdf#page=52"
+  - "https://assamtourism.gov.in/pdf/Majuli_Tourism_2025.pdf#page=5"
+  - "https://timesofindia.indiatimes.com/city/kolhapur/over-27l-warkaris-visit-pandharpur-for-ashadi-ekadashi/articleshow/122328079.cms"
 ---
 
 # Mapa religioso actual: demografía y tendencias
@@ -1028,6 +1031,12 @@ El alcance contemporáneo del yoga se documenta mediante centros de enseñanza, 
 
 La distribución histórica de los cultos se estudia con testimonios fechados. [[hinduismo/fundamentos/hinduismo-clasico|Hinduismo clásico]] compara qué puede documentar una dedicatoria en Besnagar, una concesión en Pune y una inscripción de gremio en Mandsaur. [443, 444, 445, 446, 447]
 
+### Devoción, centros religiosos y asistencia a la Wari
+
+La bhakti no es una categoría censal única. En Assam, los *sattras* y los *namghars* permiten localizar instituciones de una tradición concreta relacionada con Krishna. En la ficha de [[bhakti|Movimiento bhakti]] se distingue el mapa de centros de la medida de pertenencia religiosa. [448, 453, 454]
+
+En julio de 2025, un informe de prensa recogió una estimación superior a 2,7 millones de visitantes durante la concentración de Āṣāḍha en Pandharpur, basada en los procedimientos de recuento de la administración distrital de Solapur. Se trata de afluencia a una ocasión concreta, no de adeptos únicos del conjunto de la [[varkari|Tradición varkari]]. [455]
+
 ### Autodefinición lingayat y respuesta sobre deidades
 
 El debate acerca del [[lingayat|Lingayatismo]] requiere distinguir la autodefinición de una comunidad, su clasificación en las estadísticas y su reconocimiento administrativo. La respuesta a una pregunta parlamentaria de 2018 sobre dicha comunidad constituye una fuente oficial fechada, no un recuento actual de todos sus miembros. [451, 452]
@@ -1564,3 +1573,6 @@ El [[sijismo/estudios/el-templo-dorado|Templo Dorado]] es un centro de culto sit
 450. Véronique Bouillier. [Monastic Wanderers. Nāth Yogī Ascetics in Modern South Asia](https://www.routledge.com/Monastic-Wanderers-Nath-Yogi-Ascetics-in-Modern-South-Asia/Bouillier/p/book/9781138095397).
 451. South Asia at LSE. [Examining the Kalburgi thesis on the origin of the Lingayats](https://blogs.lse.ac.uk/southasia/2018/04/18/examining-the-kalburgi-thesis-on-the-origin-of-the-lingayats/).
 452. Gobierno de India, Lok Sabha. [Respuesta a la pregunta 5412 sobre el reconocimiento de la comunidad (2018)](https://sansad.in/getFile/loksabhaquestions/annex/14/AU5412.pdf?source=pqals#page=1).
+453. NCERT. [North East India: People, History and Culture](https://www.ncert.nic.in/pdf/publication/otherpublications/tinei101.pdf#page=52).
+454. Assam Tourism. [Majuli, guía de los sattras](https://assamtourism.gov.in/pdf/Majuli_Tourism_2025.pdf#page=5).
+455. The Times of India. [Información del distrito de Solapur sobre el recuento de visitantes en julio de 2025](https://timesofindia.indiatimes.com/city/kolhapur/over-27l-warkaris-visit-pandharpur-for-ashadi-ekadashi/articleshow/122328079.cms).

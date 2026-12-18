@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 6857
+palabras: 6945
 fuentes:
   - "https://books.google.com/books?vid=ISBN0521438780"
   - "https://academic.oup.com/book/36659"
@@ -404,6 +404,11 @@ fuentes:
   - "https://karnatakatourism.org/en/attractions/kudalasangama/"
   - "https://www.alliance.edu.in/wp-content/uploads/2026/02/list-of-holidays.pdf#page=1"
   - "https://www.utsav.gov.in/public/view-event/ratha-yatra-puri-odisha-1"
+  - "https://www.saet.ac.uk/Hinduism/Bhakti"
+  - "https://indianlit.org/book/the-secret-garland-antals-tiruppavai-and-nacciyar-tirumoli/"
+  - "https://www.incredibleindia.gov.in/en/festivals-and-events/maharashtra/pandhrichi-vaari"
+  - "https://mahaces.maharashtra.gov.in/files/report/Dehu%20Aalandi%20report.pdf#page=83"
+  - "https://nirc.nanzan-u.ac.jp/journal/6/article/733/pdf/download"
 ---
 
 # Calendarios y festividades del mundo
@@ -972,6 +977,12 @@ En los calendarios del [[hinduismo|hinduismo]], el *tithi* es una unidad definid
 
 [[hinduismo/fundamentos/hinduismo-clasico|Hinduismo clásico]] compara cómputos conservados en la carta de Pune y en la inscripción del templo solar de Mandsaur. Distingue la fecha consignada para una donación o reparación de las fechas que ordenan una secuencia ritual. [314, 383, 384, 385]
 
+### Recitación de Āṇṭāḷ y las dos Wari de mayor importancia
+
+Las treinta estrofas del *Tiruppāvai* de Āṇṭāḷ se asocian a las actividades devocionales del mes tamil Mārgaḻi. El [[bhakti|Movimiento bhakti]] permite relacionar el tiempo festivo y el uso de este poema. [393, 394]
+
+Las principales visitas de la [[varkari|Tradición varkari]] a Pandharpur culminan en el undécimo día lunar de la quincena creciente, respectivamente de Āṣāḍha y Kārttika. El informe de Maharashtra distingue la duración del viaje de ida, la estancia y el regreso. Las dos rutas más conocidas parten de Alandi y Dehu y llevan palanquines de Jñāneśvara y Tukārām. [395, 396, 397]
+
 ### Basava Jayanti y la fiesta de los carros de Puri
 
 Basava Jayanti es la conmemoración del nacimiento del maestro del [[lingayat|Lingayatismo]]. Un calendario de Alliance University de Karnataka para 2026 la recoge junto con Akṣaya Tṛtīyā. En el santuario de Kudalasangama se relacionan los poemas de Basava y la memoria del lugar de confluencia. [390, 391]
@@ -1444,3 +1455,8 @@ La proclamación de Ranjit Singh como maharajá en 1801 ofrece un uso político 
 390. Karnataka Tourism. [Kudalasangama](https://karnatakatourism.org/en/attractions/kudalasangama/).
 391. Alliance University. [List of Holidays, 2026](https://www.alliance.edu.in/wp-content/uploads/2026/02/list-of-holidays.pdf#page=1).
 392. Ministerio de Turismo de India. [Ratha Yatra, Puri, Odisha](https://www.utsav.gov.in/public/view-event/ratha-yatra-puri-odisha-1).
+393. St Andrews Encyclopaedia of Theology. [Bhakti](https://www.saet.ac.uk/Hinduism/Bhakti).
+394. Archana Venkatesan, trad. [The Secret Garland: Āṇṭāḷ's Tiruppāvai and Nācciyār Tirumoḻi](https://indianlit.org/book/the-secret-garland-antals-tiruppavai-and-nacciyar-tirumoli/).
+395. Ministerio de Turismo de India. [Pandharichi Wari](https://www.incredibleindia.gov.in/en/festivals-and-events/maharashtra/pandhrichi-vaari).
+396. Gobierno de Maharashtra. [Evaluation Report of Development Plan for Dehu, Alandi, Bhandara Hills, Sudumbare, Pandharpur, Satara, Nevasa, Palkhi Tals](https://mahaces.maharashtra.gov.in/files/report/Dehu%20Aalandi%20report.pdf#page=83).
+397. Shima Iwao. [The Viṭhobā Faith of Mahārāṣṭra (1988)](https://nirc.nanzan-u.ac.jp/journal/6/article/733/pdf/download).

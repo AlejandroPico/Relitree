@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="330" viewBox="0 0 960 330" role="img" aria-labelledby="tit desc">
+<title id="tit">La jornada de Viṭṭhala</title><desc id="desc">Etapas del servicio cotidiano descrito en la ley de 1973 y el programa del templo</desc>
+<rect width="960" height="330" fill="#faf8f2"/>
+<text x="36" y="49" font-family="Georgia, serif" font-size="30" font-weight="400" fill="#59693b">La jornada de Viṭṭhala</text>
+<path d="M36 74L924 74" stroke="#59693b" stroke-width="2"/>
+<text x="36" y="106" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#59693b">MAÑANA</text>
+<text x="244" y="106" font-family="Georgia, serif" font-size="21" font-weight="400" fill="#202b32">Kākad ārati y pūjā</text>
+<text x="558" y="106" font-family="Arial, sans-serif" font-size="18" font-weight="400" fill="#384851">Presentación de la llama, baño y</text>
+<text x="558" y="129" font-family="Arial, sans-serif" font-size="18" font-weight="400" fill="#384851">vestido.</text>
+<path d="M36 151L924 151" stroke="#c9cac1" stroke-width="1"/>
+<text x="36" y="178" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#59693b">MEDIODÍA</text>
+<text x="244" y="178" font-family="Georgia, serif" font-size="21" font-weight="400" fill="#202b32">Mahānaivedya</text>
+<text x="558" y="178" font-family="Arial, sans-serif" font-size="18" font-weight="400" fill="#384851">Ofrenda principal de alimento.</text>
+<path d="M36 204L924 204" stroke="#c9cac1" stroke-width="1"/>
+<text x="36" y="231" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#59693b">TARDE</text>
+<text x="244" y="231" font-family="Georgia, serif" font-size="21" font-weight="400" fill="#202b32">Poshakh y dhūp ārati</text>
+<text x="558" y="231" font-family="Arial, sans-serif" font-size="18" font-weight="400" fill="#384851">Atención al vestido e incienso.</text>
+<path d="M36 257L924 257" stroke="#c9cac1" stroke-width="1"/>
+<text x="36" y="284" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#59693b">NOCHE</text>
+<text x="244" y="284" font-family="Georgia, serif" font-size="21" font-weight="400" fill="#202b32">Śej ārati</text>
+<text x="558" y="284" font-family="Arial, sans-serif" font-size="18" font-weight="400" fill="#384851">Servicio relacionado con el descanso.</text>
+</svg>

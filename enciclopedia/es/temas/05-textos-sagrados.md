@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 7523
+palabras: 7621
 fuentes:
   - "https://obnb.uk/p16707532-the-rigveda-the-earliest-religious-poetry-of-india"
   - "https://fid4sa-repository.ub.uni-heidelberg.de/110/1/VedicCanon_1997.pdf"
@@ -469,6 +469,11 @@ fuentes:
   - "https://www.sahapedia.org/the-vachanas-of-akkamahadevi-0"
   - "https://academic.oup.com/book/58948"
   - "https://ignca.gov.in/isvarasamhita/"
+  - "https://www.saet.ac.uk/Hinduism/Bhakti"
+  - "https://press.princeton.edu/books/hardcover/9780691637587/poems-to-siva"
+  - "https://cup.columbia.edu/book/the-quotidian-revolution/9780231542418/"
+  - "https://paperwall.in/best-indian-book-store-online/poetrywala/says-tuka-selected-poems-of-tukaram/"
+  - "https://www.tukaram.com/english/lang_english"
 ---
 
 # Textos sagrados del mundo comparados
@@ -1091,6 +1096,12 @@ Los himnos a [[hinduismo/deidades-ii/indra-y-los-dioses-vedicos|Indra]] recuerda
 
 [[hinduismo/fundamentos/hinduismo-clasico|Hinduismo clásico]] sitúa la Bhagavad Gita dentro del Mahābhārata y distingue la fecha de un episodio, el trabajo de una edición crítica y la transmisión de las versiones del texto. [368, 369, 441]
 
+## Himnos tamiles, canciones marathis y comentario
+
+El *Tēvāram* transmite himnos de tres poetas śaivas tamiles del periodo comprendido aproximadamente entre los siglos VI y VIII. La colección de poemas vaishnavas llamada *Divya Prabandham* adquirió autoridad en los templos śrīvaiṣṇavas junto a textos sánscritos. Los cánones de poesía en lenguas regionales se estudian en [[bhakti|Movimiento bhakti]]. [454, 455]
+
+La *Jñāneśvarī* de 1290 explica la Bhagavad Gītā en marathi. En la [[varkari|Tradición varkari]], los repertorios de *abhaṅgas* (poemas de devoción), entre ellos los atribuidos a Tukārām, se transmiten junto a la literatura de comentario. Sus manuscritos, ediciones, traducciones y usos musicales no constituyen una única clase de fuente. [456, 457, 458]
+
 ## Poesía devocional y ritual vaishnava
 
 Los vacanas en kannada transmiten las voces de los santos del [[lingayat|Lingayatismo]], entre ellos Basava, Allama Prabhu y Akka Mahādevī. Sus poemas se emplean para pensar el trabajo, la entrega y los vínculos con Shiva. En el [[visnuismo|Vaishnavismo]] el *Bhāgavata Purāṇa* relaciona las narraciones de Krishna con la reflexión acerca de la devoción. La *Īśvarasaṃhitā* pertenece en cambio al repertorio ritual del Pāñcarātra y contiene disposiciones sobre el culto. Son fuentes de distintos géneros cuya autoridad se interpreta dentro de las comunidades. [449, 450, 451, 452, 453]
@@ -1600,3 +1611,8 @@ Durante [[sijismo/estudios/el-imperio-sij|el Imperio sij]], el patronazgo del Ha
 451. Sahapedia. [The Vachanas of Akkamahadevi](https://www.sahapedia.org/the-vachanas-of-akkamahadevi-0).
 452. Anand Venkatkrishnan. [Love in the Time of Scholarship: The Bhagavata Purana in Indian Intellectual History](https://academic.oup.com/book/58948).
 453. Indira Gandhi National Centre for the Arts. [Īśvarasaṃhitā](https://ignca.gov.in/isvarasamhita/).
+454. St Andrews Encyclopaedia of Theology. [Bhakti](https://www.saet.ac.uk/Hinduism/Bhakti).
+455. Indira Viswanathan Peterson. [Poems to Siva: The Hymns of the Tamil Saints](https://press.princeton.edu/books/hardcover/9780691637587/poems-to-siva).
+456. Christian Lee Novetzke. [The Quotidian Revolution](https://cup.columbia.edu/book/the-quotidian-revolution/9780231542418/).
+457. Tukārām, trad. Dilip Chitre. [Says Tuka: Selected Poetry of Tukaram](https://paperwall.in/best-indian-book-store-online/poetrywala/says-tuka-selected-poems-of-tukaram/).
+458. Dilip Chitre. [Introducción y bibliografía de Says Tuka](https://www.tukaram.com/english/lang_english).

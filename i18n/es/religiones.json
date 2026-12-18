@@ -236,8 +236,8 @@
  },
  "bhakti": {
   "nombre": "Movimiento bhakti",
-  "alias": [],
-  "resumen": "Oleada de devoción personal y poesía en lenguas vernáculas, abierta a todas las castas."
+  "alias": ["Bhakti", "Bhakti yoga", "Bhaktiyoga", "Bhakti āndolan", "Movimiento devocional hindú"],
+  "resumen": "Conjunto histórico de tradiciones de devoción a lo divino, con poesía, canto y culto en diferentes lenguas, regiones y escuelas de la India."
  },
  "bogomilismo": {
   "nombre": "Bogomilismo",
@@ -2354,8 +2354,8 @@
  },
  "varkari": {
   "nombre": "Tradición varkari",
-  "alias": [],
-  "resumen": "Devoción marathi a Vithoba, con grandes peregrinaciones a pie."
+  "alias": ["Vārkarī", "Warkari", "Varakari", "Vārakarī", "Varkari Sampradaya", "Vithoba", "Vitthal", "Pandharpur"],
+  "resumen": "Tradición devocional marathi centrada en Viṭṭhala, las obras de maestros como Jñāneśvara y Tukārām y las peregrinaciones regulares a Pandharpur."
  },
  "ramanandi": {
   "nombre": "Tradición ramanandi",

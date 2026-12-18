@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 7079
+palabras: 7185
 fuentes:
   - "https://fid4sa-repository.ub.uni-heidelberg.de/110/1/VedicCanon_1997.pdf"
   - "https://ich.unesco.org/en/RL/vedic-chanting-00062"
@@ -551,6 +551,11 @@ fuentes:
   - "https://academic.oup.com/jhs/article-abstract/15/1/1/6525014"
   - "https://onlinelibrary.wiley.com/doi/10.1002/9781119144892.ch12"
   - "https://www.carc.ox.ac.uk/XDB/DMS/Classical%20Art%20and%20Ancient%20India%20e-Book.pdf#page=48"
+  - "https://www.jstor.org/stable/j.ctt1c84d6f"
+  - "https://bulletin.hds.harvard.edu/bhakti-across-the-colonial-divide/"
+  - "https://cup.columbia.edu/book/religion-and-public-memory/9780231512565/"
+  - "https://academic.oup.com/book/39382"
+  - "https://academic.oup.com/book/39382/chapter-abstract/339063270"
 ---
 
 # Historia del estudio de las religiones
@@ -1132,6 +1137,12 @@ La edición crítica del [[hinduismo/fundamentos/mahabharata-y-bhagavad-gita|Mah
 ## Testimonios, categorías y comparaciones en el hinduismo
 
 La edición crítica de [[hinduismo/fundamentos/el-ramayana|El Ramayana]], los manuscritos de [[hinduismo/fundamentos/los-puranas|Los Puranas]] y las fuentes de [[hinduismo/fundamentos/castas-y-varnas|Castas y varnas]] ilustran tres problemas de método. Una variante textual depende de su testimonio. Un pasaje de una compilación necesita fecharse por separado. Una regla jerárquica se coteja con archivos y experiencias situadas para valorar sus efectos históricos. [410, 411, 412, 413, 414, 415]
+
+### El movimiento y la historia de una memoria devocional
+
+John Stratton Hawley examinó en 2015 cómo se formuló en época moderna la idea de un movimiento bhakti unitario. Su distinción entre la historia de los poetas y la historia de esa interpretación permite leer el nodo [[bhakti|Movimiento bhakti]] como una categoría comparativa, no como una organización fundada en el siglo VII. [530, 531]
+
+Christian Lee Novetzke estudió las maneras en que se ha recordado a Nāmdev en públicos distintos y Jon Keune examinó en 2021 los relatos marathis de comida compartida. En la [[varkari|Tradición varkari]], ambos estudios ayudan a distinguir la práctica histórica de la recepción de una hagiografía y de las valoraciones modernas de la igualdad. [532, 533, 534]
 
 ### Dos formas de comprobar el pasado devocional
 
@@ -1745,3 +1756,8 @@ El estudio del [[sijismo/estudios/el-guru-granth-sahib|Gurú Granth Sahib]] ampl
 527. Gil Ben-Herut. [Brahmin or Vīraśaiva? The Kannada Poet Rāghavāṅka between Idioms of Power and Devotion](https://academic.oup.com/jhs/article-abstract/15/1/1/6525014).
 528. Gérard Colas. [History of Vaiṣṇava Traditions: An Esquisse](https://onlinelibrary.wiley.com/doi/10.1002/9781119144892.ch12).
 529. University of Oxford, Classical Art Research Centre. [Classical Art and Ancient India, pilar de Heliodoro](https://www.carc.ox.ac.uk/XDB/DMS/Classical%20Art%20and%20Ancient%20India%20e-Book.pdf#page=48).
+530. John Stratton Hawley. [A Storm of Songs: India and the Idea of the Bhakti Movement (2015)](https://www.jstor.org/stable/j.ctt1c84d6f).
+531. Anne Monius. [Bhakti across the Colonial Divide](https://bulletin.hds.harvard.edu/bhakti-across-the-colonial-divide/).
+532. Christian Lee Novetzke. [Religion and Public Memory](https://cup.columbia.edu/book/religion-and-public-memory/9780231512565/).
+533. Jon Keune. [Shared Devotion, Shared Food](https://academic.oup.com/book/39382).
+534. Jon Keune. [Memories of Transgressive Commensality](https://academic.oup.com/book/39382/chapter-abstract/339063270).

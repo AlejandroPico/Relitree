@@ -1,7 +1,7 @@
 ---
 estado: completo
 fase: E39
-palabras: 10526
+palabras: 10582
 ficha_resumen: {"Centro del culto": "Vishnu, Krishna, Rama y otras formas divinas", "Textos": "Vedas, epopeyas, Purāṇas y repertorios rituales", "Escuelas": "Sri vaishnavismo, Dvaita y tradiciones regionales", "Prácticas": "Bhakti, pūjā, recitación y peregrinación"}
 fuentes:
   - "https://academic.oup.com/reference/62357/reference-article-abstract/554505118"
@@ -53,6 +53,9 @@ fuentes:
   - "https://collections.lacma.org/object/27445"
   - "https://www.utsav.gov.in/public/view-event/ratha-yatra-puri-odisha-1"
   - "https://www.cambridge.org/core/books/an-introduction-to-swaminarayan-hinduism/A49F573A17FFC89F88DBD7BB3F5D3774"
+  - "https://vedabase.io/en/library/sb/7/5/23-24/"
+  - "https://cup.columbia.edu/book/the-quotidian-revolution/9780231542418/"
+  - "https://www.incredibleindia.gov.in/en/festivals-and-events/maharashtra/pandhrichi-vaari"
 ---
 
 # Vaishnavismo
@@ -148,6 +151,8 @@ La prapatti o śaraṇāgati, entrega o toma de refugio, desempeña un papel esp
 La existencia de diversas tradiciones teístas no impide reconocer prácticas compartidas. En un estudio de 2020, Rembert Lutjeharms aborda cuatro ámbitos que los Puranas vaishnavas vinculan a las edades cósmicas, el sacrificio, la veneración de la imagen, la alabanza y la meditación. Su relación puede examinarse desde el propósito de mantener la atención en la divinidad. Según las condiciones de transmisión y las preferencias de una comunidad, el maestro puede explicar la necesidad de determinados modos de conducta. La concepción de los fines religiosos ayuda a comprender por qué se reúnen prácticas de una historia tan amplia. [2]
 
 Al hablar de liberación, mokṣa, las fuentes vaishnavas suelen atribuir una gran importancia a la continuidad de la relación con el Señor. Algunos autores desarrollan qué lugar ocupan las almas liberadas en la morada divina y en qué consiste su conocimiento. Otros dan prioridad a la experiencia del amor y la posibilidad de servir al Señor. Las expresiones empleadas en los poemas pueden formular ese anhelo mediante imágenes de cercanía, presencia y reunión. Las definiciones filosóficas establecen cómo se comprende el estatuto del individuo cuando ha quedado libre de las condiciones que limitaban su experiencia. [1, 2, 16, 17, 18, 19]
+
+La clasificación de nueve modos de devoción en *Bhāgavata Purāṇa* 7.5.23–24 incluye la escucha, el canto, el recuerdo, el culto y distintos modos de entrega. [[bhakti|Movimiento bhakti]] estudia su significado, sus contextos históricos y los repertorios de otras tradiciones religiosas. [[varkari|Tradición varkari]] desarrolla la devoción a Viṭṭhala y el comentario marathi de Jñāneśvara. [50, 51, 52]
 
 ## Formas de presencia según los repertorios rituales
 
@@ -276,7 +281,7 @@ En la historia de la bhakti vaishnava se reconocen múltiples medios regionales,
 
 En Maharashtra, la veneración de Viṭṭhala o Vithobā se articula en torno a Pandharpur y a una cultura de peregrinación en lengua marathi. El término vārkarī se utiliza para personas que realizan regularmente ese recorrido religioso. En las fechas de celebración, se forman grupos que pueden viajar juntos con signos de la comunidad, cantar y transportar objetos que recuerdan el vínculo con sus santos. El viaje plantea obligaciones de vida compartida que permiten comprender la devoción tanto por los actos de los viajeros como por lo que esperan contemplar al llegar. [2, 20]
 
-Las composiciones de Jñāneśvara, Nāmdev, Eknāth y Tukārām ocupan posiciones significativas en los repertorios vārkarīs. El comentario que establece contacto con la enseñanza del Bhagavad Gītā, los cantos de alabanza y la poesía que expresa la crítica de la vanidad tienen funciones distintas. Su transmisión mediante la recitación y el canto ayuda a que el recuerdo de los santos esté presente en el recorrido de los grupos de peregrinos. El artículo de [[varkari|Tradición varkari]] ampliará la relación entre el santuario, las comunidades y sus composiciones. [3, 15, 20]
+Las composiciones de Jñāneśvara, Nāmdev, Eknāth y Tukārām ocupan posiciones significativas en los repertorios vārkarīs. El comentario que establece contacto con la enseñanza del Bhagavad Gītā, los cantos de alabanza y la poesía que expresa la crítica de la vanidad tienen funciones distintas. Su transmisión mediante la recitación y el canto ayuda a que el recuerdo de los santos esté presente en el recorrido de los grupos de peregrinos. El artículo de [[varkari|Tradición varkari]] amplía la relación entre el santuario, las comunidades y sus composiciones. [3, 15, 20]
 
 Las historias de figuras como Janābāī y Cokhāmeḷā permiten analizar qué sucede cuando la expresión de cercanía al dios se formula desde condiciones de vida marcadas por género y jerarquía social. El devoto puede hablar de su relación con Viṭṭhala a través de ocupaciones de servicio y de las limitaciones que experimenta al intentar acercarse al santuario. La fuerza religiosa de la palabra que se le reconoce plantea la cuestión de cómo se organiza el acceso de otras personas en condiciones parecidas. Las comunidades de peregrinos proporcionan espacios en los que pueden hacerse presentes esas memorias. [15, 20]
 
@@ -431,3 +436,6 @@ La diversidad de textos, formas de enseñanza y manifestaciones de Vishnu explic
 47. Los Angeles County Museum of Art. [The Hindu God Vishnu, bronce procesional](https://collections.lacma.org/object/27445).
 48. Ministerio de Turismo de India. [Ratha Yatra, Puri, Odisha](https://www.utsav.gov.in/public/view-event/ratha-yatra-puri-odisha-1).
 49. Raymond Brady Williams. [An Introduction to Swaminarayan Hinduism, tercera edición](https://www.cambridge.org/core/books/an-introduction-to-swaminarayan-hinduism/A49F573A17FFC89F88DBD7BB3F5D3774).
+50. Bhaktivedanta Book Trust. [Bhāgavata Purāṇa 7.5.23–24, texto sánscrito e interpretación gaudiya](https://vedabase.io/en/library/sb/7/5/23-24/).
+51. Christian Lee Novetzke. [The Quotidian Revolution](https://cup.columbia.edu/book/the-quotidian-revolution/9780231542418/).
+52. Ministerio de Turismo de India. [Pandharichi Wari](https://www.incredibleindia.gov.in/en/festivals-and-events/maharashtra/pandhrichi-vaari).

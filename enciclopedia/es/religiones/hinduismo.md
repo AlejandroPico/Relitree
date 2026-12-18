@@ -1,7 +1,7 @@
 ---
 estado: completo
 fase: E34
-palabras: 10921
+palabras: 10970
 titulo_indice: Hinduismo
 ficha_resumen: {"Atlas": "Hinduismo clásico y continuidad por épocas", "Marco histórico": "Subcontinente indio y redes regionales y transnacionales", "Textos": "Vedas, Upanishads, epopeyas, Puranas y tradiciones de culto", "Formas de práctica": "Ritual doméstico y de templo, peregrinación, yoga y devoción", "Afiliación mundial": "Cerca de 1.200 millones en 2020, según Pew Research Center"}
 fuentes:
@@ -147,6 +147,9 @@ fuentes:
   - "https://academic.oup.com/book/36659/chapter-abstract/321680057"
   - "https://onlinelibrary.wiley.com/doi/10.1002/9781119144892.ch12"
   - "https://www.saet.ac.uk/Hinduism/Bhakti"
+  - "https://www.jstor.org/stable/j.ctt1c84d6f"
+  - "https://cup.columbia.edu/book/the-quotidian-revolution/9780231542418/"
+  - "https://www.incredibleindia.gov.in/en/festivals-and-events/maharashtra/pandhrichi-vaari"
 ---
 
 # El hinduismo por épocas
@@ -480,6 +483,8 @@ El [[shivaismo|Shaivismo]] permite seguir la vida de los templos y la diversidad
 
 El [[lingayat|Lingayatismo]] aborda los vacanas, el culto personal a Shiva y los debates sobre la pertenencia comunitaria. En el [[visnuismo|Vaishnavismo]] se estudian la formación de los cultos a Vishnu, Krishna y Rama, las escrituras y los modos de servicio de sus distintas escuelas. [55, 137, 138, 139, 140, 141, 142]
 
+El [[bhakti|Movimiento bhakti]] reúne testimonios del desarrollo de la devoción en las tradiciones tamiles, kannada, marathis y septentrionales, así como debates acerca de su definición histórica. La [[varkari|Tradición varkari]] permite seguir un caso regional en profundidad, con Pandharpur, Viṭṭhala, el corpus de Jñāneśvara y las peregrinaciones de los santos. [142, 143, 144, 145]
+
 ## Deidades hindúes (I)
 
 [[hinduismo/deidades-i/brahma-y-sarasvati|Brahma y Sarasvati]] reúne los relatos de creación y la relación de Sarasvatī con el río, la palabra y el aprendizaje. [[hinduismo/deidades-i/vishnu-y-lakshmi|Vishnu y Lakshmi]] presenta sus manifestaciones, imágenes y cultos de templo y hogar. [[hinduismo/deidades-i/shiva-y-parvati|Shiva y Parvati]] sigue la ascesis, el matrimonio, las formas de la Diosa y las imágenes que reúnen a la pareja. [53, 54, 55, 56, 57, 58]
@@ -640,3 +645,6 @@ El [[lingayat|Lingayatismo]] aborda los vacanas, el culto personal a Shiva y los
 140. Rembert Lutjeharms. [Vaiṣṇava Practice](https://academic.oup.com/book/36659/chapter-abstract/321680057).
 141. Gérard Colas. [History of Vaiṣṇava Traditions: An Esquisse](https://onlinelibrary.wiley.com/doi/10.1002/9781119144892.ch12).
 142. St Andrews Encyclopaedia of Theology. [Bhakti](https://www.saet.ac.uk/Hinduism/Bhakti).
+143. John Stratton Hawley. [A Storm of Songs: India and the Idea of the Bhakti Movement (2015)](https://www.jstor.org/stable/j.ctt1c84d6f).
+144. Christian Lee Novetzke. [The Quotidian Revolution](https://cup.columbia.edu/book/the-quotidian-revolution/9780231542418/).
+145. Ministerio de Turismo de India. [Pandharichi Wari](https://www.incredibleindia.gov.in/en/festivals-and-events/maharashtra/pandhrichi-vaari).

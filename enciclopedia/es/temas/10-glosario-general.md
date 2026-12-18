@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 7235
+palabras: 7331
 fuentes:
   - "https://fid4sa-repository.ub.uni-heidelberg.de/110/1/VedicCanon_1997.pdf"
   - "https://vedicheritage.gov.in/introduction/"
@@ -513,6 +513,11 @@ fuentes:
   - "https://www.ncertbooks.net/textbook/pdf/lehs202.pdf#page=8"
   - "https://ignca.gov.in/isvarasamhita/"
   - "https://iep.utm.edu/ramanuja/"
+  - "https://vedabase.io/en/library/sb/7/5/23-24/"
+  - "https://academic.oup.com/reference/62357/reference-article-abstract/554515612"
+  - "https://paperwall.in/best-indian-book-store-online/poetrywala/says-tuka-selected-poems-of-tukaram/"
+  - "https://www.incredibleindia.gov.in/en/festivals-and-events/maharashtra/pandhrichi-vaari"
+  - "https://nirc.nanzan-u.ac.jp/journal/6/article/733/pdf/download"
 ---
 
 # Glosario general
@@ -1239,6 +1244,12 @@ En [[brahmanismo|Brahmanismo]], *brāhmaṇa* designa una clase de prosa ritual,
 
 En [[hinduismo/fundamentos/hinduismo-clasico|Hinduismo clásico]], *bhāgavata* se examina a partir de la autodenominación de Heliodoro en su dedicación a Vāsudeva. *Praśasti* identifica un elogio que puede preservar también datos sobre sus comitentes, como ocurre con los tejedores de Mandsaur. [472, 473, 474, 475]
 
+## Devoción, poesía y peregrinación marathi
+
+**Śravaṇa**, escucha; **kīrtana**, canto o proclamación de las alabanzas; y **smaraṇa**, recuerdo, son tres de los nueve modos de devoción a Vishnu enumerados en *Bhāgavata Purāṇa* 7.5.23–24. La ficha de [[bhakti|Movimiento bhakti]] explica las nueve expresiones y sus usos. [492]
+
+**Abhaṅga** (abhang) es una forma de poema marathi de especial importancia en la [[varkari|Tradición varkari]]. **Vārī** designa el viaje periódico a Pandharpur, **diṇḍī** el grupo de participantes y **pālkhī** el palanquín. **Pādukā** nombra el objeto que evoca los pies del maestro; su transporte en una pālkhī contribuye a la memoria ritual de los santos. [493, 494, 495, 496]
+
 ## Términos de lingayats y vaishnavas
 
 **Iṣṭaliṅga** es el liṅga personal que recibe el practicante del [[lingayat|Lingayatismo]]. **Kāyaka** vincula trabajo y devoción; **dāsoha** expresa el servicio y el compartir los recursos. **Vacana** identifica un tipo de composición poética en lengua kannada. [485, 486, 487, 488, 489]
@@ -1799,3 +1810,8 @@ En [[hinduismo/fundamentos/hinduismo-clasico|Hinduismo clásico]], *bhāgavata* 
 489. National Council of Educational Research and Training. [Bhakti-Sufi Traditions](https://www.ncertbooks.net/textbook/pdf/lehs202.pdf#page=8).
 490. Indira Gandhi National Centre for the Arts. [Īśvarasaṃhitā](https://ignca.gov.in/isvarasamhita/).
 491. Shyam Ranganathan. [Rāmānuja](https://iep.utm.edu/ramanuja/).
+492. Bhaktivedanta Book Trust. [Bhāgavata Purāṇa 7.5.23–24, texto sánscrito e interpretación gaudiya](https://vedabase.io/en/library/sb/7/5/23-24/).
+493. Aditya Malik, Chandan Bose y Tuhina Ganguly. [Varkaris](https://academic.oup.com/reference/62357/reference-article-abstract/554515612).
+494. Tukārām, trad. Dilip Chitre. [Says Tuka: Selected Poetry of Tukaram](https://paperwall.in/best-indian-book-store-online/poetrywala/says-tuka-selected-poems-of-tukaram/).
+495. Ministerio de Turismo de India. [Pandharichi Wari](https://www.incredibleindia.gov.in/en/festivals-and-events/maharashtra/pandhrichi-vaari).
+496. Shima Iwao. [The Viṭhobā Faith of Mahārāṣṭra (1988)](https://nirc.nanzan-u.ac.jp/journal/6/article/733/pdf/download).

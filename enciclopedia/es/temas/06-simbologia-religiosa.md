@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 7059
+palabras: 7171
 fuentes:
   - "https://academic.oup.com/book/50014/chapter-abstract/422709244"
   - "https://gretil.sub.uni-goettingen.de/gretil.htm"
@@ -441,6 +441,10 @@ fuentes:
   - "https://www.metmuseum.org/art/collection/search/38146"
   - "https://artmuseum.princeton.edu/art/collections/objects/28869"
   - "https://collections.lacma.org/object/30788"
+  - "https://academic.oup.com/book/36659/chapter-abstract/321680057"
+  - "https://academic.oup.com/reference/62357/reference-article-abstract/554519640"
+  - "https://www.incredibleindia.gov.in/en/festivals-and-events/maharashtra/pandhrichi-vaari"
+  - "https://rammuseum.org.uk/wp-content/uploads/2022/05/GCUC-World-Cultures-Hinduism.pdf#page=6"
 ---
 
 # Simbología religiosa comparada
@@ -1025,6 +1029,12 @@ El *vajra* identifica la victoria de [[hinduismo/deidades-ii/indra-y-los-dioses-
 
 Los relieves de Varāha en Udayagiri y del templo de Deogarh permiten estudiar cómo cambia una imagen al pasar de un abrigo tallado en roca a los muros de un santuario exento. [[hinduismo/fundamentos/hinduismo-clasico|Hinduismo clásico]] presenta ambos conjuntos y sus referencias visuales. [414, 415, 416, 417]
 
+## Figuras de los santos y atributos de Viṭṭhala
+
+El [[bhakti|Movimiento bhakti]] reúne tradiciones que utilizan distintos signos de culto, entre ellos las marcas de la frente de los vaishnavas y las representaciones propias de los santuarios. En el caso de Krishna, la pintura de la escena del monte Govardhana permite reconocer la protección atribuida al dios mediante un relato concreto. [346, 428]
+
+En la [[varkari|Tradición varkari]], el ladrillo bajo la imagen de Viṭṭhala evoca la leyenda de Puṇḍalīka, quien atiende a sus padres antes de acudir al Señor. Una figura de Viṭṭhala descrita por el Royal Albert Memorial Museum presenta también una caracola y un tocado alto. Los peregrinos trasladan los objetos que evocan los pies de los santos, *pādukās*, en palanquines. [429, 430, 431]
+
 ## El liṅga personal y los atributos de Vishnu
 
 El [[lingayat|Lingayatismo]] concede especial significado al *iṣṭaliṅga* que recibe y porta el devoto. Las cuentas de rudrākṣa, la ceniza y el mantra integran, junto al liṅga y otros elementos, el conjunto de ocho protecciones llamadas aṣṭāvaraṇa. [423, 424]
@@ -1511,3 +1521,7 @@ En [[sijismo/estudios/practicas-y-festividades-sijs|Prácticas y festividades si
 425. The Metropolitan Museum of Art. [Vishnu, Punjab, siglos X–XI](https://www.metmuseum.org/art/collection/search/38146).
 426. Princeton University Art Museum. [Stele of Vishnu and attendants](https://artmuseum.princeton.edu/art/collections/objects/28869).
 427. Los Angeles County Museum of Art. [The Hindu God Vishnu on His Mount Garuda, Java central](https://collections.lacma.org/object/30788).
+428. Rembert Lutjeharms. [Vaiṣṇava Practice](https://academic.oup.com/book/36659/chapter-abstract/321680057).
+429. Erik Reenberg Sand. [Pandharpur and Vitthal](https://academic.oup.com/reference/62357/reference-article-abstract/554519640).
+430. Ministerio de Turismo de India. [Pandharichi Wari](https://www.incredibleindia.gov.in/en/festivals-and-events/maharashtra/pandhrichi-vaari).
+431. Royal Albert Memorial Museum. [World Cultures: Hinduism, objeto 9 Vithoba](https://rammuseum.org.uk/wp-content/uploads/2022/05/GCUC-World-Cultures-Hinduism.pdf#page=6).
