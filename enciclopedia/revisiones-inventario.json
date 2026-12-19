@@ -70,5 +70,11 @@
     "clave": "relacion:influencia:neoplatonismo:sabeos-harran",
     "motivo": "El posible establecimiento de filósofos neoplatónicos en Harrán sigue siendo una hipótesis discutida. Se mantiene la comparación textual en la ficha y las relaciones que tienen respaldo histórico para la etapa correspondiente.",
     "fuente": "https://www.cambridge.org/core/books/the-cambridge-history-of-philosophy-in-late-antiquity/4F1B203EAF5AF6E5D4B0EC8D66446AE1"
+  },
+  {
+    "base": "6f21b36a3bbc500433f3f5d14273d5da89083996",
+    "clave": "relacion:derivacion:indo:dravidica:principal",
+    "motivo": "La escritura harappense no está descifrada y la hipótesis lingüística dravídica no acredita una derivación religiosa directa. La ficha de cultos locales meridionales documenta sus tradiciones y las analogías históricas como hipótesis, no como filiación demostrada.",
+    "fuente": "https://doi.org/10.1093/acprof:oso/9780190226909.003.0005"
   }
 ]
