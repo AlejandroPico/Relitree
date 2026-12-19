@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 8205
+palabras: 8276
 fuentes:
   - "https://fid4sa-repository.ub.uni-heidelberg.de/110/1/VedicCanon_1997.pdf"
   - "https://ich.unesco.org/en/RL/vedic-chanting-00062"
@@ -633,6 +633,12 @@ fuentes:
   - "https://doi.org/10.1086/462999"
   - "https://press.uchicago.edu/ucp/books/book/chicago/C/bo3626877.html"
   - "https://doi.org/10.1002/9781119144892.ch16"
+  - "https://doi.org/10.1016/j.quageo.2023.101472"
+  - "https://www.mdpi.com/2076-0752/2/2/46"
+  - "https://www.iranicaonline.org/articles/indo-iranian-religion/"
+  - "https://academic.oup.com/book/27664/chapter-abstract/197781434"
+  - "https://academic.oup.com/book/9305"
+  - "https://api.pageplace.de/preview/DT0400.9781136119941_A26887098/preview-9781136119941_A26887098.pdf"
 ---
 
 # Historia del estudio de las religiones
@@ -1333,6 +1339,10 @@ La investigación del [[indo|Indo]] distingue descripción material, contexto ar
 
 Las fuentes antiguas en tamil ofrecen testimonios de algunas divinidades y paisajes; los estudios de Blackburn y Doss investigan los héroes y la divinización. Hiltebeitel analiza la tradición de Draupadi, Freeman la práctica del theyyam, y Ramberg examina género, parentesco y religión en cultos de Karnataka. Las investigaciones describen tradiciones diversas y transformaciones documentadas, no una única religión dravídica anterior al hinduismo que hubiera permanecido invariable. [607, 608, 609, 610, 611, 612]
 
+### Tres métodos para tres categorías históricas
+
+Para [[sasia-pre|la prehistoria del sur de Asia]] se distinguen datación, contexto y atribución ritual, especialmente al interpretar imágenes rupestres y enterramientos. El estudio [[indo-irania|indoiranio]] compara correspondencias lingüísticas, métricas y litúrgicas: la identificación arqueológica con una población específica no es automática. En [[sant-mat|la tradición sant]], las variantes orales de Kabir, la transmisión de compilaciones y el análisis de hagiografías muestran la importancia de distinguir al poeta histórico de su recepción comunitaria posterior. [613, 614, 615, 616, 617, 618]
+
 
 ## Fuentes
 
@@ -1979,3 +1989,10 @@ Las fuentes antiguas en tamil ofrecen testimonios de algunas divinidades y paisa
 610. [Hiltebeitel, Alf. The Cult of Draupadi, vol. 1: Mythologies: From Gingee to Kuruksetra (1988)](https://press.uchicago.edu/ucp/books/book/chicago/C/bo3626877.html).
 611. [Ramberg, Lucinda. Given to the Goddess: South Indian Devadasis and the Sexuality of Religion (2014)](https://www.dukeupress.edu/given-to-the-goddess).
 612. [Freeman, Rich. The Teyyam Tradition of Kerala, Wiley (2022)](https://doi.org/10.1002/9781119144892.ch16).
+
+613. [Polymeris et al. Constraining the minimum age of Daraki-Chattan rock art in India by OSL dating and petrographic analyses (2023)](https://doi.org/10.1016/j.quageo.2023.101472).
+614. [Bednarik. Pleistocene Palaeoart of Asia, Arts (2013)](https://www.mdpi.com/2076-0752/2/2/46).
+615. [Encyclopaedia Iranica. Indo-Iranian Religion](https://www.iranicaonline.org/articles/indo-iranian-religion/).
+616. [Parpola. Early Indo-Iranians on the Eurasian Steppes](https://academic.oup.com/book/27664/chapter-abstract/197781434).
+617. [Hess. Bodies of Song: Kabir Oral Traditions and Performative Worlds in Northern India](https://academic.oup.com/book/9305).
+618. [Early Hindi hagiographies by Anantadās (introducción crítica)](https://api.pageplace.de/preview/DT0400.9781136119941_A26887098/preview-9781136119941_A26887098.pdf).

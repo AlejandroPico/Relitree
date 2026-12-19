@@ -661,8 +661,8 @@
  },
  "indo-irania": {
   "nombre": "Religión indoirania",
-  "alias": [],
-  "resumen": "Religión de las estepas de Asia central, tronco común de los Vedas y del Avesta."
+  "alias": ["Religión protoindoirania", "Tradición aria antigua", "Religión indoirania reconstruida"],
+  "resumen": "Reconstrucción comparativa de la religión ancestral de las ramas indoaria e irania mediante Rigveda, Avesta, testimonios históricos y arqueología; periodo aproximado, no una confesión documentada directamente."
  },
  "inuit": {
   "nombre": "Religión inuit",
@@ -1277,8 +1277,8 @@
  },
  "sant-mat": {
   "nombre": "Tradición sant",
-  "alias": [],
-  "resumen": "Poetas santos del norte de la India, como Kabir, que predicaron un dios sin forma más allá de hindúes y musulmanes."
+  "alias": ["Tradición de los sants", "Sants", "Sant Mat", "Poesía devocional sant"],
+  "resumen": "Tradición devocional plural del sur de Asia, con Kabir, Ravidas, Namdev y otros poetas; transmisión oral, nombre divino y maestro. Distinción entre sants medievales y movimientos modernos Sant Mat."
  },
  "santa-muerte": {
   "nombre": "Culto a la Santa Muerte",
@@ -1297,8 +1297,8 @@
  },
  "sasia-pre": {
   "nombre": "Tradiciones prehistóricas del sur de Asia",
-  "alias": [],
-  "resumen": "Arte rupestre de Bhimbetka y cultos aldeanos tempranos como Mehrgarh, sustrato de las religiones posteriores del subcontinente."
+  "alias": ["Prehistoria de Asia meridional", "Arte rupestre de Bhimbetka", "Prehistoria del subcontinente indio"],
+  "resumen": "Prácticas simbólicas y potencialmente ritualizadas del sur de Asia prehistórico, documentadas por arqueología. Fechas orientativas; no se acredita un panteón ni una filiación religiosa directa."
  },
  "satanismo": {
   "nombre": "Satanismo moderno",

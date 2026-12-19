@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="565" viewBox="0 0 1080 565" role="img" aria-labelledby="title desc"><title id="title">Métodos para un registro fragmentario</title><desc id="desc">Distintos procedimientos responden a distintas preguntas. Radiocarbono: Cronología de materia orgánica; Luminiscencia: Eventos de exposición o enterramiento; Tafonomía: Procesos que alteran los restos; Mineralogía: Composición de pigmentos y roca; Arqueobotánica: Plantas y prácticas productivas; Análisis espacial: Distribución, asociación y uso</desc>
+<rect width="1080" height="565" fill="#f3f5f2"/>
+<rect width="1080" height="99" fill="#203d46"/>
+<text x="32" y="43" font-family="Arial, Helvetica, sans-serif" font-size="32" fill="#fff" font-weight="700">Métodos para un registro fragmentario</text>
+<text x="32" y="76" font-family="Arial, Helvetica, sans-serif" font-size="20" fill="#d3e6e2">Distintos procedimientos responden a distintas preguntas</text>
+<rect x="32" y="118" width="328" height="164" rx="3" fill="#e2ece9" stroke="#45796f" stroke-width="2"/>
+<rect x="32" y="118" width="7" height="164" fill="#45796f"/>
+<text x="52" y="147" font-family="Arial, Helvetica, sans-serif" font-size="21" fill="#203d46" font-weight="700">Radiocarbono</text>
+<text x="52" y="176" font-family="Arial, Helvetica, sans-serif" font-size="19" fill="#233d46">Cronología de materia</text>
+<text x="52" y="199" font-family="Arial, Helvetica, sans-serif" font-size="19" fill="#233d46">orgánica</text>
+<rect x="376" y="118" width="328" height="164" rx="3" fill="#e2ece9" stroke="#45796f" stroke-width="2"/>
+<rect x="376" y="118" width="7" height="164" fill="#45796f"/>
+<text x="396" y="147" font-family="Arial, Helvetica, sans-serif" font-size="21" fill="#203d46" font-weight="700">Luminiscencia</text>
+<text x="396" y="176" font-family="Arial, Helvetica, sans-serif" font-size="19" fill="#233d46">Eventos de exposición o</text>
+<text x="396" y="199" font-family="Arial, Helvetica, sans-serif" font-size="19" fill="#233d46">enterramiento</text>
+<rect x="720" y="118" width="328" height="164" rx="3" fill="#e2ece9" stroke="#45796f" stroke-width="2"/>
+<rect x="720" y="118" width="7" height="164" fill="#45796f"/>
+<text x="740" y="147" font-family="Arial, Helvetica, sans-serif" font-size="21" fill="#203d46" font-weight="700">Tafonomía</text>
+<text x="740" y="176" font-family="Arial, Helvetica, sans-serif" font-size="19" fill="#233d46">Procesos que alteran los</text>
+<text x="740" y="199" font-family="Arial, Helvetica, sans-serif" font-size="19" fill="#233d46">restos</text>
+<rect x="32" y="299" width="328" height="164" rx="3" fill="#f7ebd8" stroke="#a36b36" stroke-width="2"/>
+<rect x="32" y="299" width="7" height="164" fill="#a36b36"/>
+<text x="52" y="328" font-family="Arial, Helvetica, sans-serif" font-size="21" fill="#203d46" font-weight="700">Mineralogía</text>
+<text x="52" y="357" font-family="Arial, Helvetica, sans-serif" font-size="19" fill="#233d46">Composición de pigmentos y</text>
+<text x="52" y="380" font-family="Arial, Helvetica, sans-serif" font-size="19" fill="#233d46">roca</text>
+<rect x="376" y="299" width="328" height="164" rx="3" fill="#f7ebd8" stroke="#a36b36" stroke-width="2"/>
+<rect x="376" y="299" width="7" height="164" fill="#a36b36"/>
+<text x="396" y="328" font-family="Arial, Helvetica, sans-serif" font-size="21" fill="#203d46" font-weight="700">Arqueobotánica</text>
+<text x="396" y="357" font-family="Arial, Helvetica, sans-serif" font-size="19" fill="#233d46">Plantas y prácticas</text>
+<text x="396" y="380" font-family="Arial, Helvetica, sans-serif" font-size="19" fill="#233d46">productivas</text>
+<rect x="720" y="299" width="328" height="164" rx="3" fill="#f7ebd8" stroke="#a36b36" stroke-width="2"/>
+<rect x="720" y="299" width="7" height="164" fill="#a36b36"/>
+<text x="740" y="328" font-family="Arial, Helvetica, sans-serif" font-size="21" fill="#203d46" font-weight="700">Análisis espacial</text>
+<text x="740" y="357" font-family="Arial, Helvetica, sans-serif" font-size="19" fill="#233d46">Distribución, asociación y</text>
+<text x="740" y="380" font-family="Arial, Helvetica, sans-serif" font-size="19" fill="#233d46">uso</text>
+<path d="M32 487H1048" stroke="#90a5a1" stroke-width="1"/>
+<text x="32" y="520" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#385451">Relitree · esquema comparativo de elaboración propia</text>
+</svg>

@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 8168
+palabras: 8247
 fuentes:
   - "https://academic.oup.com/book/50014/chapter-abstract/422709244"
   - "https://gretil.sub.uni-goettingen.de/gretil.htm"
@@ -508,6 +508,13 @@ fuentes:
   - "https://sacredgroves.cpreec.org/sacred-grove-detail/?grove=Karamanikuppam+Aiyanar&grove_id=321"
   - "https://imp-art.org/articles/theyyam/"
   - "https://imp-art.org/articles/bhuta-kola/"
+  - "https://whc.unesco.org/en/list/925/"
+  - "https://www.mdpi.com/2076-0752/2/2/46"
+  - "https://www.iranicaonline.org/articles/indo-iranian-religion/"
+  - "https://www.iranicaonline.org/articles/haoma-i/"
+  - "https://academic.oup.com/book/3420"
+  - "https://academic.oup.com/book/9305"
+  - "https://plato.stanford.edu/archives/sum2026/entries/sikh-philosophy/"
 ---
 
 # Simbología religiosa comparada
@@ -1192,6 +1199,10 @@ En el [[indo|Indo]] destacan los sellos con animales, el unicornio, las figurill
 
 Los caballos votivos de Aiyanar, las figuras guardianas, las ofrendas a Amman y la indumentaria del theyyam y del bhuta kola ilustran la pluralidad de los [[dravidica|cultos locales meridionales]]. El kolam de puntos es un motivo cultural representativo utilizado por Relitree, no un símbolo obligatorio de las comunidades ni un emblema institucional. [492, 493, 494, 495]
 
+### Arte rupestre, motivos indoiranios y poesía devocional
+
+Los motivos de Bhimbetka pertenecen a distintas fases: la representación de animales en el nodo [[sasia-pre|prehistórico]] no equivale a un emblema confesional. Para [[indo-irania|la reconstrucción indoirania]], el fuego y las plantas rituales se conocen por comparación entre textos, sin un emblema arqueológico universal. El libro abierto y ondas de canto de [[sant-mat|la tradición sant]] constituyen un dibujo propio que evoca la transmisión de poesía, no el Ik Onkar específico del sijismo ni un símbolo obligatorio de las diversas comunidades. [496, 497, 498, 499, 500, 501, 502]
+
 
 ## Fuentes
 
@@ -1715,3 +1726,11 @@ Los caballos votivos de Aiyanar, las figuras guardianas, las ofrendas a Amman y 
 493. [Indira Gandhi National Centre for the Arts. From Earth to Earth: Devotion and Terracotta Offerings in Tamil Nadu](https://ignca.gov.in/invitations/20thFeb_Exhibition_details.pdf).
 494. [Impart Encyclopedia. Theyyam, ritual practice](https://imp-art.org/articles/theyyam/).
 495. [Impart Encyclopedia. Bhuta Kola, ritual practice](https://imp-art.org/articles/bhuta-kola/).
+
+496. [UNESCO. Rock Shelters of Bhimbetka](https://whc.unesco.org/en/list/925/).
+497. [Bednarik. Pleistocene Palaeoart of Asia, Arts (2013)](https://www.mdpi.com/2076-0752/2/2/46).
+498. [Encyclopaedia Iranica. Indo-Iranian Religion](https://www.iranicaonline.org/articles/indo-iranian-religion/).
+499. [Encyclopaedia Iranica. Haoma I: Botany](https://www.iranicaonline.org/articles/haoma-i/).
+500. [Pashaura Singh. The Bhagats of the Guru Granth Sahib, Oxford University Press (2003)](https://academic.oup.com/book/3420).
+501. [Hess. Bodies of Song: Kabir Oral Traditions and Performative Worlds in Northern India](https://academic.oup.com/book/9305).
+502. [Stanford Encyclopedia of Philosophy. Sikh Philosophy](https://plato.stanford.edu/archives/sum2026/entries/sikh-philosophy/).

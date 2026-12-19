@@ -1298,7 +1298,15 @@ def _():
 
 
 
+@motivo("libro_canto_sant", "Libro abierto y ondas de canto")
+def _():
+    libro = P("M12 43Q31 36 50 49Q69 36 88 43V76Q69 69 50 82Q31 69 12 76ZM50 49V82")
+    ondas = P("M34 30Q50 17 66 30M23 18Q50 0 77 18", 'stroke-width="4"')
+    return libro + ondas
+
+
 ASIGNACION = {
+    "sant-mat": "libro_canto_sant",
     "fenicia": "moneda_clava_melqart",
     "beta-israel": "orit_altura_beta_israel",
     "judaismo-ortodoxo": "tora_libro_ortodoxia_moderna",

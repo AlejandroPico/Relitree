@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="565" viewBox="0 0 1080 565" role="img" aria-labelledby="title desc"><title id="title">Paisajes del subcontinente</title><desc id="desc">Localización regional, sin escala cartográfica. Noroeste: Mehrgarh y cuencas del Indo; Norte: Belan y llanuras gangéticas; Centro: Bhimbetka, Dhaba y Daraki-Chattan; Península: Jwalapuram y Attirampakkam; Sri Lanka: Fa-Hien Lena y Kebella-lena; Decán: Kupgal y montículos neolíticos posteriores</desc>
+<rect width="1080" height="565" fill="#f3f5f2"/>
+<rect width="1080" height="99" fill="#203d46"/>
+<text x="32" y="43" font-family="Arial, Helvetica, sans-serif" font-size="32" fill="#fff" font-weight="700">Paisajes del subcontinente</text>
+<text x="32" y="76" font-family="Arial, Helvetica, sans-serif" font-size="20" fill="#d3e6e2">Localización regional, sin escala cartográfica</text>
+<rect x="32" y="118" width="328" height="164" rx="3" fill="#e2ece9" stroke="#45796f" stroke-width="2"/>
+<rect x="32" y="118" width="7" height="164" fill="#45796f"/>
+<text x="52" y="147" font-family="Arial, Helvetica, sans-serif" font-size="21" fill="#203d46" font-weight="700">Noroeste</text>
+<text x="52" y="176" font-family="Arial, Helvetica, sans-serif" font-size="19" fill="#233d46">Mehrgarh y cuencas del</text>
+<text x="52" y="199" font-family="Arial, Helvetica, sans-serif" font-size="19" fill="#233d46">Indo</text>
+<rect x="376" y="118" width="328" height="164" rx="3" fill="#e2ece9" stroke="#45796f" stroke-width="2"/>
+<rect x="376" y="118" width="7" height="164" fill="#45796f"/>
+<text x="396" y="147" font-family="Arial, Helvetica, sans-serif" font-size="21" fill="#203d46" font-weight="700">Norte</text>
+<text x="396" y="176" font-family="Arial, Helvetica, sans-serif" font-size="19" fill="#233d46">Belan y llanuras</text>
+<text x="396" y="199" font-family="Arial, Helvetica, sans-serif" font-size="19" fill="#233d46">gangéticas</text>
+<rect x="720" y="118" width="328" height="164" rx="3" fill="#e2ece9" stroke="#45796f" stroke-width="2"/>
+<rect x="720" y="118" width="7" height="164" fill="#45796f"/>
+<text x="740" y="147" font-family="Arial, Helvetica, sans-serif" font-size="21" fill="#203d46" font-weight="700">Centro</text>
+<text x="740" y="176" font-family="Arial, Helvetica, sans-serif" font-size="19" fill="#233d46">Bhimbetka, Dhaba y</text>
+<text x="740" y="199" font-family="Arial, Helvetica, sans-serif" font-size="19" fill="#233d46">Daraki-Chattan</text>
+<rect x="32" y="299" width="328" height="164" rx="3" fill="#f7ebd8" stroke="#a36b36" stroke-width="2"/>
+<rect x="32" y="299" width="7" height="164" fill="#a36b36"/>
+<text x="52" y="328" font-family="Arial, Helvetica, sans-serif" font-size="21" fill="#203d46" font-weight="700">Península</text>
+<text x="52" y="357" font-family="Arial, Helvetica, sans-serif" font-size="19" fill="#233d46">Jwalapuram y Attirampakkam</text>
+<rect x="376" y="299" width="328" height="164" rx="3" fill="#f7ebd8" stroke="#a36b36" stroke-width="2"/>
+<rect x="376" y="299" width="7" height="164" fill="#a36b36"/>
+<text x="396" y="328" font-family="Arial, Helvetica, sans-serif" font-size="21" fill="#203d46" font-weight="700">Sri Lanka</text>
+<text x="396" y="357" font-family="Arial, Helvetica, sans-serif" font-size="19" fill="#233d46">Fa-Hien Lena y</text>
+<text x="396" y="380" font-family="Arial, Helvetica, sans-serif" font-size="19" fill="#233d46">Kebella-lena</text>
+<rect x="720" y="299" width="328" height="164" rx="3" fill="#f7ebd8" stroke="#a36b36" stroke-width="2"/>
+<rect x="720" y="299" width="7" height="164" fill="#a36b36"/>
+<text x="740" y="328" font-family="Arial, Helvetica, sans-serif" font-size="21" fill="#203d46" font-weight="700">Decán</text>
+<text x="740" y="357" font-family="Arial, Helvetica, sans-serif" font-size="19" fill="#233d46">Kupgal y montículos</text>
+<text x="740" y="380" font-family="Arial, Helvetica, sans-serif" font-size="19" fill="#233d46">neolíticos posteriores</text>
+<path d="M32 487H1048" stroke="#90a5a1" stroke-width="1"/>
+<text x="32" y="520" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#385451">Relitree · esquema comparativo de elaboración propia</text>
+</svg>

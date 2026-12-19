@@ -1,7 +1,7 @@
 ---
 estado: completo
 fase: E34
-palabras: 11606
+palabras: 11706
 titulo_indice: Hinduismo
 ficha_resumen: {"Atlas": "Hinduismo clásico y continuidad por épocas", "Marco histórico": "Subcontinente indio y redes regionales y transnacionales", "Textos": "Vedas, Upanishads, epopeyas, Puranas y tradiciones de culto", "Formas de práctica": "Ritual doméstico y de templo, peregrinación, yoga y devoción", "Afiliación mundial": "Cerca de 1.200 millones en 2020, según Pew Research Center"}
 fuentes:
@@ -205,6 +205,14 @@ fuentes:
   - "https://www.cambridge.org/core/books/abs/thaipusam-in-malaysia/murugan-a-tamil-deity/3ABFC5A852A68CADBEBCD55A71A63900"
   - "https://press.uchicago.edu/ucp/books/book/chicago/C/bo3626877.html"
   - "https://doi.org/10.1002/9781119144892.ch16"
+  - "https://whc.unesco.org/en/list/925/"
+  - "https://www.mdpi.com/2076-0752/2/2/46"
+  - "https://www.iranicaonline.org/articles/indo-iranian-religion/"
+  - "https://www.mlbd.in/products/the-sants-studies-in-a-devotional-tradition-of-india-by-karine-schomer-w-h-mcleod-9788120802773-8120802772"
+  - "https://egyankosh.ac.in/bitstream/123456789/68926/3/Unit-16.pdf"
+  - "https://academic.oup.com/book/9305"
+  - "https://doi.org/10.1093/obo/9780195399318-0203"
+  - "https://link.springer.com/article/10.1186/s40613-017-0058-8"
 ---
 
 # El hinduismo por épocas
@@ -590,6 +598,10 @@ El [[sri-vaishnavismo|Sri vaishnavismo]] estudia la síntesis de Ramanuja, los a
 
 El [[indo|mundo harappense]] ofrece sellos, figurillas, instalaciones de agua y restos funerarios. Ciertas analogías con imágenes hindúes han sido investigadas, pero la escritura del Indo sigue sin descifrarse y el nombre de sus seres divinos es desconocido. No puede demostrarse la identidad de la figura cornuda con Shiva, ni un culto uniforme a una diosa madre. La [[dravidica|religión popular dravídica]] agrupa tradiciones de Amman, Aiyanar, guardianes, héroes y otros cultos que se articulan con devociones hindúes de distintos modos. El tamil antiguo, el culto a Murugan, las relecturas del Mahabharata a través de Draupadi y las tradiciones regionales permiten documentar esas interacciones sin afirmar una derivación directa demostrada desde el Indo. La familia lingüística dravídica no equivale a una confesión separada. [194, 195, 196, 197, 198, 199, 200, 201]
 
+### De la prehistoria a la devoción: evidencias y transmisiones diferentes
+
+Las [[sasia-pre|tradiciones prehistóricas del sur de Asia]] permiten examinar la larga historia de prácticas simbólicas mediante arqueología, sin atribuirles retrospectivamente un hinduismo constituido. El parentesco [[indo-irania|indoiranio]] de formas rituales y lingüísticas ayuda a contextualizar la tradición védica, aunque no constituye una religión única conservada intacta. En el periodo medieval la [[sant-mat|tradición sant]] comprende voces como Kabir, Ravidas, Dadú y Namdev, con distintas concepciones de la devoción y el nombre divino. La transmisión oral, las líneas de maestros y los contactos con sufismo y sijismo se estudian en sus contextos históricos, distinguiendo los sants medievales de los movimientos modernos Sant Mat. [202, 203, 204, 205, 206, 207, 208, 209, 210]
+
 
 ## Fuentes
 
@@ -795,3 +807,13 @@ El [[indo|mundo harappense]] ofrece sellos, figurillas, instalaciones de agua y 
 199. [Belle, Carl Vadivella. Murugan: A Tamil Deity, Thaipusam in Malaysia (2018)](https://www.cambridge.org/core/books/abs/thaipusam-in-malaysia/murugan-a-tamil-deity/3ABFC5A852A68CADBEBCD55A71A63900).
 200. [Hiltebeitel, Alf. The Cult of Draupadi, vol. 1: Mythologies: From Gingee to Kuruksetra (1988)](https://press.uchicago.edu/ucp/books/book/chicago/C/bo3626877.html).
 201. [Freeman, Rich. The Teyyam Tradition of Kerala, Wiley (2022)](https://doi.org/10.1002/9781119144892.ch16).
+
+202. [UNESCO. Rock Shelters of Bhimbetka](https://whc.unesco.org/en/list/925/).
+203. [Bednarik. Pleistocene Palaeoart of Asia, Arts (2013)](https://www.mdpi.com/2076-0752/2/2/46).
+204. [Encyclopaedia Iranica. Indo-Iranian Religion](https://www.iranicaonline.org/articles/indo-iranian-religion/).
+205. [Jamison y Brereton. The Rigveda, Oxford Academic](https://academic.oup.com/book/33632).
+206. [Schomer y McLeod (eds.). The Sants: Studies in a Devotional Tradition of India](https://www.mlbd.in/products/the-sants-studies-in-a-devotional-tradition-of-india-by-karine-schomer-w-h-mcleod-9788120802773-8120802772).
+207. [IGNOU. Bhakti and Sufi Traditions, Unit 16](https://egyankosh.ac.in/bitstream/123456789/68926/3/Unit-16.pdf).
+208. [Hess. Bodies of Song: Kabir Oral Traditions and Performative Worlds in Northern India](https://academic.oup.com/book/9305).
+209. [Juergensmeyer y Lane. Radhasoami Tradition, Oxford Bibliographies (2018)](https://doi.org/10.1093/obo/9780195399318-0203).
+210. [The modern monastic Santmat movement of Bihar: building bridges between Sanātana Dharma and Sant-Mat (2017)](https://link.springer.com/article/10.1186/s40613-017-0058-8).

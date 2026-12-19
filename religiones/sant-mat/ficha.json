@@ -16,8 +16,9 @@
   ],
   "icono": {
     "archivo": "icono.svg",
-    "fuente": "https://commons.wikimedia.org/wiki/File:Ek_onkar.svg",
-    "licencia": "CC0",
-    "autor": "Original:  Sukh Vector:  Mrmw"
+    "fuente": "propio",
+    "motivo": "Libro abierto y ondas de canto",
+    "licencia": "Dibujo original de Relitree",
+    "autor": "Relitree"
   }
 }

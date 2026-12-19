@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 8263
+palabras: 8345
 fuentes:
   - "https://fid4sa-repository.ub.uni-heidelberg.de/110/1/VedicCanon_1997.pdf"
   - "https://vedicheritage.gov.in/introduction/"
@@ -585,6 +585,12 @@ fuentes:
   - "https://vmis.in/arceexhibitions/arc-exhibition/17"
   - "https://doi.org/10.1002/9781119144892.ch16"
   - "https://imp-art.org/articles/bhuta-kola/"
+  - "https://www.ifrao.com/wp-content/uploads/2015/02/Auditorium96.pdf"
+  - "https://www.iranicaonline.org/articles/indo-iranian-religion/"
+  - "https://www.iranicaonline.org/articles/haoma-i/"
+  - "https://www.mlbd.in/products/the-sants-studies-in-a-devotional-tradition-of-india-by-karine-schomer-w-h-mcleod-9788120802773-8120802772"
+  - "https://plato.stanford.edu/archives/sum2026/entries/sikh-philosophy/"
+  - "https://link.springer.com/article/10.1186/s40613-017-0058-8"
 ---
 
 # Glosario general
@@ -1415,6 +1421,10 @@ En [[gaudiya|Vaishnavismo gaudiya]], **rasa** designa el sabor afectivo de la re
 
 **Gramadevata:** deidad tutelar de la localidad. **Kuladeivam:** deidad vinculada a un linaje o grupo familiar. **Amman:** título reverente de diversas diosas. **Natukal:** piedra conmemorativa de un héroe o fallecido. **Aiyanar:** guardián de numerosas localidades tamiles. **Villuppattu:** canto del arco, forma narrativa oral. **Theyyam y bhuta kola:** tradiciones regionales de manifestación de entidades mediante especialistas. Véase [[dravidica|religión popular dravídica]]. [559, 560, 561, 562, 563, 564]
 
+### Prehistoria, indoiranio y tradición sant
+
+**Cúpula rupestre:** pequeña depresión artificial en roca, cuya función puede ser discutida. **Microlito:** instrumento lítico pequeño. **Indoiranio:** rama lingüística indoeuropea y categoría religiosa comparativa histórica. **Soma/haoma:** nombres emparentados de plantas y preparados rituales en tradiciones védicas e iranias. **Sant:** persona santa o realizada, en tradiciones devocionales del sur de Asia. **Nirguna:** sin atributos; **saguna:** con atributos. **Satsang:** reunión en torno a la verdad o al maestro. **Shabad:** palabra o canto espiritual en distintos contextos. Véanse [[sasia-pre|prehistoria]], [[indo-irania|religión indoirania]] y [[sant-mat|tradición sant]]. [565, 566, 567, 568, 569, 570]
+
 
 ## Fuentes
 
@@ -2015,3 +2025,10 @@ En [[gaudiya|Vaishnavismo gaudiya]], **rasa** designa el sabor afectivo de la re
 562. [Archives and Research Centre for Ethnomusicology. Villupattu – the bow song tradition (archivo y exposición)](https://vmis.in/arceexhibitions/arc-exhibition/17).
 563. [Freeman, Rich. The Teyyam Tradition of Kerala, Wiley (2022)](https://doi.org/10.1002/9781119144892.ch16).
 564. [Impart Encyclopedia. Bhuta Kola, ritual practice](https://imp-art.org/articles/bhuta-kola/).
+
+565. [Bednarik. The cupules on Chief’s Rock, Auditorium Cave, Bhimbetka](https://www.ifrao.com/wp-content/uploads/2015/02/Auditorium96.pdf).
+566. [Encyclopaedia Iranica. Indo-Iranian Religion](https://www.iranicaonline.org/articles/indo-iranian-religion/).
+567. [Encyclopaedia Iranica. Haoma I: Botany](https://www.iranicaonline.org/articles/haoma-i/).
+568. [Schomer y McLeod (eds.). The Sants: Studies in a Devotional Tradition of India](https://www.mlbd.in/products/the-sants-studies-in-a-devotional-tradition-of-india-by-karine-schomer-w-h-mcleod-9788120802773-8120802772).
+569. [Stanford Encyclopedia of Philosophy. Sikh Philosophy](https://plato.stanford.edu/archives/sum2026/entries/sikh-philosophy/).
+570. [The modern monastic Santmat movement of Bihar: building bridges between Sanātana Dharma and Sant-Mat (2017)](https://link.springer.com/article/10.1186/s40613-017-0058-8).

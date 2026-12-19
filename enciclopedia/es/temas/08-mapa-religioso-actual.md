@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 8104
+palabras: 8176
 fuentes:
   - "https://www.pewresearch.org/religion/2025/06/09/hindu-population-change/"
   - "https://pluralism.org/hinduism"
@@ -547,6 +547,14 @@ fuentes:
   - "https://imp-art.org/articles/bhuta-kola/"
   - "https://mmca-srilanka.org/on-view/encounters/gallery/554/2223"
   - "https://www.visitsingapore.com/neighbourhood/featured-neighbourhood/chinatown/sri-mariamman-temple/"
+  - "https://whc.unesco.org/en/list/925/"
+  - "https://pmc.ncbi.nlm.nih.gov/articles/PMC6774521/"
+  - "https://whc.unesco.org/en/tentativelists/1876"
+  - "https://academic.oup.com/book/27664/chapter-abstract/197781434"
+  - "https://profiles.si.edu/display/sro_152413"
+  - "https://doi.org/10.1093/obo/9780195399318-0203"
+  - "https://link.springer.com/article/10.1186/s40613-017-0058-8"
+  - "https://academic.oup.com/book/27793/chapter-abstract/198051688"
 ---
 
 # Mapa religioso actual: demografía y tendencias
@@ -1227,6 +1235,10 @@ Harappa, Mohenjo-Daro, Dholavira, Rakhigarhi y otros yacimientos del [[indo|Indo
 
 La [[dravidica|religión popular dravídica]] es una agrupación cultural de cultos locales y regionales, muchos integrados en la diversidad hindú. Como ejemplos cartográficos: Aiyanar y Mariamman en Tamil Nadu, theyyam en el norte de Kerala, bhuta kola en Tulu Nadu, Yellamma en Karnataka y Bonalu en Telangana. Sri Lanka documenta tradiciones de Kannaki/Pattini; Singapur, el templo Sri Mariamman. No se suma una población confesional separada a partir de lenguas o domicilios. [522, 523, 524, 525, 526, 527, 528, 529]
 
+### Yacimientos y tradiciones históricas; redes vivas de los sants
+
+Bhimbetka, Mehrgarh y Fa-Hien Lena cartografían evidencias [[sasia-pre|prehistóricas]] en territorios actuales, no afiliaciones vigentes. La [[indo-irania|religión indoirania]] designa una reconstrucción histórica en el contexto de estepas y Asia central, con posteriores tradiciones védicas e iranias: no es una población actual censable. Los repertorios devocionales de la [[sant-mat|tradición sant]] se transmiten hoy en comunidades de India y la diáspora mediante linajes y afiliaciones diversas, que no deben sumarse como una única confesión universal. [530, 531, 532, 533, 534, 535, 536, 537]
+
 
 ## Fuentes
 
@@ -1787,3 +1799,12 @@ La [[dravidica|religión popular dravídica]] es una agrupación cultural de cul
 527. [Impart Encyclopedia. Bhuta Kola, ritual practice](https://imp-art.org/articles/bhuta-kola/).
 528. [Museum of Modern and Contemporary Art Sri Lanka. Kannagi, catálogo sobre su veneración y Obeyesekere](https://mmca-srilanka.org/on-view/encounters/gallery/554/2223).
 529. [Singapore Tourism Board. Sri Mariamman Temple (historia y festividad Theemithi)](https://www.visitsingapore.com/neighbourhood/featured-neighbourhood/chinatown/sri-mariamman-temple/).
+
+530. [UNESCO. Rock Shelters of Bhimbetka](https://whc.unesco.org/en/list/925/).
+531. [Microliths in the South Asian rainforest ~45–4 ka: Fa-Hien Lena Cave, Sri Lanka](https://pmc.ncbi.nlm.nih.gov/articles/PMC6774521/).
+532. [UNESCO. Archaeological Site of Mehrgarh (lista indicativa)](https://whc.unesco.org/en/tentativelists/1876).
+533. [Parpola. Early Indo-Iranians on the Eurasian Steppes](https://academic.oup.com/book/27664/chapter-abstract/197781434).
+534. [Narasimhan et al. The formation of human populations in South and Central Asia, Science (2019), Smithsonian bibliography](https://profiles.si.edu/display/sro_152413).
+535. [Juergensmeyer y Lane. Radhasoami Tradition, Oxford Bibliographies (2018)](https://doi.org/10.1093/obo/9780195399318-0203).
+536. [The modern monastic Santmat movement of Bihar: building bridges between Sanātana Dharma and Sant-Mat (2017)](https://link.springer.com/article/10.1186/s40613-017-0058-8).
+537. [Takhar. We Are Not Sikhs or Hindus: Issues of Identity Among the Valmikis and Ravidasis in Britain (2011)](https://academic.oup.com/book/27793/chapter-abstract/198051688).

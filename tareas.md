@@ -4,6 +4,9 @@ El registro de entregas recoge el trabajo incorporado. Las fases pendientes deta
 
 ## Registro de entregas
 
+- [x] Relitree 1.8.86. Entrega 41.1: [Tradiciones prehistóricas del sur de Asia](enciclopedia/es/religiones/sasia-pre.md), [Religión indoirania](enciclopedia/es/religiones/indo-irania.md), [Tradición sant](enciclopedia/es/religiones/sant-mat.md). E41.1: 30.282 palabras de cuerpo, 47 figuras (12 fotografías o reproducciones acreditadas, 35 esquemas originales) y 88 referencias bibliográficas. Tres de nueve fichas completas; mantenimiento de los seis temas comparativos de E01 y del tema de los orígenes, además del artículo principal de hinduismo. Retirada la filiación directa no demostrada Levante-Asia meridional prehistórica y sustituido el icono de la tradición sant por un motivo propio. Pendiente específico de fotografía documental de E40.1.
+  - Próximos artículos E41: Sijismo, Khalsa y Namdhari.
+
 - [x] Relitree 1.8.85. Entrega 40.6: [Religión del valle del Indo](enciclopedia/es/religiones/indo.md) y [Religión popular dravídica](enciclopedia/es/religiones/dravidica.md). E40.6: 21.041 palabras de cuerpo, 29 figuras (12 fotografías o reproducciones acreditadas y 17 esquemas originales), 50 referencias bibliográficas. Once de once fichas completas; mantenimiento de los seis temas de E01. Retirada la filiación directa no demostrada Indo–dravídica. Pendiente específico de fotografía documental de E40.1.
   - E01: escritura no descifrada y tradición oral; iconografía harappense y símbolos locales; calendarios desconocidos y fiestas regionales; yacimientos y redes de culto, historiografía y glosario.
   - Próximos artículos E41: Tradiciones prehistóricas del sur de Asia y Religión indoirania.

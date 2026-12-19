@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="565" viewBox="0 0 1080 565" role="img" aria-labelledby="title desc"><title id="title">Lo conocido y lo desconocido</title><desc id="desc">Separar las escalas de certeza. Evidencia: Tecnologías y algunos adornos; Evidencia: Tratamientos funerarios; Evidencia: Pinturas de distintas fases; Debate: Funciones rituales de acciones; Desconocido: Festividades o calendarios concretos; Desconocido: Sacerdocios, mitos y normas</desc>
+<rect width="1080" height="565" fill="#f3f5f2"/>
+<rect width="1080" height="99" fill="#203d46"/>
+<text x="32" y="43" font-family="Arial, Helvetica, sans-serif" font-size="32" fill="#fff" font-weight="700">Lo conocido y lo desconocido</text>
+<text x="32" y="76" font-family="Arial, Helvetica, sans-serif" font-size="20" fill="#d3e6e2">Separar las escalas de certeza</text>
+<rect x="32" y="118" width="328" height="164" rx="3" fill="#e2ece9" stroke="#45796f" stroke-width="2"/>
+<rect x="32" y="118" width="7" height="164" fill="#45796f"/>
+<text x="52" y="147" font-family="Arial, Helvetica, sans-serif" font-size="21" fill="#203d46" font-weight="700">Evidencia</text>
+<text x="52" y="176" font-family="Arial, Helvetica, sans-serif" font-size="19" fill="#233d46">Tecnologías y algunos</text>
+<text x="52" y="199" font-family="Arial, Helvetica, sans-serif" font-size="19" fill="#233d46">adornos</text>
+<rect x="376" y="118" width="328" height="164" rx="3" fill="#e2ece9" stroke="#45796f" stroke-width="2"/>
+<rect x="376" y="118" width="7" height="164" fill="#45796f"/>
+<text x="396" y="147" font-family="Arial, Helvetica, sans-serif" font-size="21" fill="#203d46" font-weight="700">Evidencia</text>
+<text x="396" y="176" font-family="Arial, Helvetica, sans-serif" font-size="19" fill="#233d46">Tratamientos funerarios</text>
+<rect x="720" y="118" width="328" height="164" rx="3" fill="#e2ece9" stroke="#45796f" stroke-width="2"/>
+<rect x="720" y="118" width="7" height="164" fill="#45796f"/>
+<text x="740" y="147" font-family="Arial, Helvetica, sans-serif" font-size="21" fill="#203d46" font-weight="700">Evidencia</text>
+<text x="740" y="176" font-family="Arial, Helvetica, sans-serif" font-size="19" fill="#233d46">Pinturas de distintas</text>
+<text x="740" y="199" font-family="Arial, Helvetica, sans-serif" font-size="19" fill="#233d46">fases</text>
+<rect x="32" y="299" width="328" height="164" rx="3" fill="#f7ebd8" stroke="#a36b36" stroke-width="2"/>
+<rect x="32" y="299" width="7" height="164" fill="#a36b36"/>
+<text x="52" y="328" font-family="Arial, Helvetica, sans-serif" font-size="21" fill="#203d46" font-weight="700">Debate</text>
+<text x="52" y="357" font-family="Arial, Helvetica, sans-serif" font-size="19" fill="#233d46">Funciones rituales de</text>
+<text x="52" y="380" font-family="Arial, Helvetica, sans-serif" font-size="19" fill="#233d46">acciones</text>
+<rect x="376" y="299" width="328" height="164" rx="3" fill="#f7ebd8" stroke="#a36b36" stroke-width="2"/>
+<rect x="376" y="299" width="7" height="164" fill="#a36b36"/>
+<text x="396" y="328" font-family="Arial, Helvetica, sans-serif" font-size="21" fill="#203d46" font-weight="700">Desconocido</text>
+<text x="396" y="357" font-family="Arial, Helvetica, sans-serif" font-size="19" fill="#233d46">Festividades o calendarios</text>
+<text x="396" y="380" font-family="Arial, Helvetica, sans-serif" font-size="19" fill="#233d46">concretos</text>
+<rect x="720" y="299" width="328" height="164" rx="3" fill="#f7ebd8" stroke="#a36b36" stroke-width="2"/>
+<rect x="720" y="299" width="7" height="164" fill="#a36b36"/>
+<text x="740" y="328" font-family="Arial, Helvetica, sans-serif" font-size="21" fill="#203d46" font-weight="700">Desconocido</text>
+<text x="740" y="357" font-family="Arial, Helvetica, sans-serif" font-size="19" fill="#233d46">Sacerdocios, mitos y</text>
+<text x="740" y="380" font-family="Arial, Helvetica, sans-serif" font-size="19" fill="#233d46">normas</text>
+<path d="M32 487H1048" stroke="#90a5a1" stroke-width="1"/>
+<text x="32" y="520" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#385451">Relitree · esquema comparativo de elaboración propia</text>
+</svg>

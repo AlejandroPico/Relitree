@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 8619
+palabras: 8686
 fuentes:
   - "https://obnb.uk/p16707532-the-rigveda-the-earliest-religious-poetry-of-india"
   - "https://fid4sa-repository.ub.uni-heidelberg.de/110/1/VedicCanon_1997.pdf"
@@ -542,6 +542,12 @@ fuentes:
   - "https://doi.org/10.1093/obo/9780195399318-0049"
   - "https://asianethnology.org/downloads/ae/pdf/a1625.pdf"
   - "https://vmis.in/arceexhibitions/arc-exhibition/17"
+  - "https://whc.unesco.org/en/list/925/"
+  - "https://www.iranicaonline.org/articles/indo-iranian-religion/"
+  - "https://www.iranicaonline.org/articles/avesta-holy-book/"
+  - "https://academic.oup.com/book/12866"
+  - "https://academic.oup.com/book/3420"
+  - "https://academic.oup.com/book/9305"
 ---
 
 # Textos sagrados del mundo comparados
@@ -1260,6 +1266,10 @@ El corpus de sellos y tablillas del [[indo|valle del Indo]] no tiene un descifra
 
 La [[dravidica|religión popular dravídica]] no posee un corpus canónico compartido por todas las comunidades. La poesía tamil Sangam, las versiones locales de las epopeyas y el villuppattu documentan diferentes ámbitos de transmisión. Draupadi Amman ejemplifica la reelaboración ritual de una narración épica; los cantos de los especialistas pueden preservar historias particulares de los guardianes de una localidad. [524, 525, 526, 527]
 
+### Testimonios prehistóricos, poesía ritual y cantos de los sants
+
+Las [[sasia-pre|tradiciones prehistóricas de Asia meridional]] carecen de textos sagrados identificables. La [[indo-irania|religión indoirania]] se reconstruye comparando principalmente Rigveda y Avesta, fuentes históricamente diferenciadas, no un canon único conservado. La [[sant-mat|tradición sant]] se transmite mediante versos cantados, colecciones como el Bijak y la Panchvani, poesía maratí y composiciones de los bhagats incorporadas al Guru Granth Sahib. La forma oral de transmisión no implica uniformidad textual ni institucional. [528, 529, 530, 531, 532, 533, 534]
+
 
 ## Fuentes
 
@@ -1816,3 +1826,11 @@ La [[dravidica|religión popular dravídica]] no posee un corpus canónico compa
 525. [Hiltebeitel, Alf. The Cult of Draupadi, vol. 1: Mythologies: From Gingee to Kuruksetra (1988)](https://press.uchicago.edu/ucp/books/book/chicago/C/bo3626877.html).
 526. [John, S. Simon. Ritual Performers of Tamil Nadu, South India, Asian Ethnology 67 (2008)](https://asianethnology.org/downloads/ae/pdf/a1625.pdf).
 527. [Archives and Research Centre for Ethnomusicology. Villupattu – the bow song tradition (archivo y exposición)](https://vmis.in/arceexhibitions/arc-exhibition/17).
+
+528. [UNESCO. Rock Shelters of Bhimbetka](https://whc.unesco.org/en/list/925/).
+529. [Encyclopaedia Iranica. Indo-Iranian Religion](https://www.iranicaonline.org/articles/indo-iranian-religion/).
+530. [Encyclopaedia Iranica. Avesta: Survey of the history and contents of the book](https://www.iranicaonline.org/articles/avesta-holy-book/).
+531. [Jamison y Brereton. The Rigveda, Oxford Academic](https://academic.oup.com/book/33632).
+532. [Hess y Singh. The Bijak of Kabir, Oxford University Press (2002)](https://academic.oup.com/book/12866).
+533. [Pashaura Singh. The Bhagats of the Guru Granth Sahib, Oxford University Press (2003)](https://academic.oup.com/book/3420).
+534. [Hess. Bodies of Song: Kabir Oral Traditions and Performative Worlds in Northern India](https://academic.oup.com/book/9305).

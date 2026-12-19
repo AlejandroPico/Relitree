@@ -76,5 +76,11 @@
     "clave": "relacion:derivacion:indo:dravidica:principal",
     "motivo": "La escritura harappense no está descifrada y la hipótesis lingüística dravídica no acredita una derivación religiosa directa. La ficha de cultos locales meridionales documenta sus tradiciones y las analogías históricas como hipótesis, no como filiación demostrada.",
     "fuente": "https://doi.org/10.1093/acprof:oso/9780190226909.003.0005"
+  },
+  {
+    "base": "121dd03f4832f91248c5a8d78119cce27dad4ad6",
+    "clave": "relacion:derivacion:levante-paleo:sasia-pre:principal",
+    "motivo": "Las evidencias arqueológicas de movilidad y ocupación humana no acreditan una derivación religiosa desde el Paleolítico levantino. La ficha documenta las evidencias prehistóricas regionales y los límites de su interpretación.",
+    "fuente": "https://www.nature.com/articles/s41467-020-14668-4"
   }
 ]

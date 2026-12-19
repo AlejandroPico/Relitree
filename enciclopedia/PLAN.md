@@ -814,9 +814,12 @@ Las primeras entregas cubren los movimientos judíos modernos. Los Saduceos se s
 
 ## Fase E41 · Hinduismo y sijismo · tradiciones (4/4)
 
-- Tradiciones prehistóricas del sur de Asia (`sasia-pre`)
-- Religión indoirania (`indo-irania`)
-- Tradición sant (`sant-mat`)
+**Entrega 41.1.** Relitree 1.8.86. E41.1: 30.282 palabras de cuerpo, 47 figuras (12 fotografías o reproducciones acreditadas, 35 esquemas originales) y 88 referencias bibliográficas. Tres de nueve fichas completas; mantenimiento de los seis temas comparativos de E01 y del tema de los orígenes, además del artículo principal de hinduismo. Retirada la filiación directa no demostrada Levante-Asia meridional prehistórica y sustituido el icono de la tradición sant por un motivo propio. Pendiente específico de fotografía documental de E40.1.
+
+
+- [x] [Tradiciones prehistóricas del sur de Asia](es/religiones/sasia-pre.md). 10.057 palabras de cuerpo, 11 esquemas y 4 fotografías o reproducciones.
+- [x] [Religión indoirania](es/religiones/indo-irania.md). 10.091 palabras de cuerpo, 12 esquemas y 4 fotografías o reproducciones.
+- [x] [Tradición sant](es/religiones/sant-mat.md). 10.134 palabras de cuerpo, 12 esquemas y 4 fotografías o reproducciones.
 - Sijismo (`sijismo`)
 - Khalsa (`khalsa`)
 - Namdhari (`namdhari`)

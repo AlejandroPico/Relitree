@@ -242,6 +242,9 @@ La entrega 40.5 publica Arya Samaj en Relitree 1.8.84. Nueve de once fichas comp
 
 La entrega 40.6 publica ambas fichas finales en Relitree 1.8.85. E40.6: 21.041 palabras de cuerpo, 29 figuras (12 fotografías o reproducciones acreditadas y 17 esquemas originales), 50 referencias bibliográficas. Once de once fichas completas; mantenimiento de los seis temas de E01. Retirada la filiación directa no demostrada Indo–dravídica. Pendiente específico de fotografía documental de E40.1. La siguiente fase E41 comienza con Tradiciones prehistóricas del sur de Asia (sasia-pre) y Religión indoirania (indo-irania).
 
+La entrega 41.1 publica tres fichas en Relitree 1.8.86. E41.1: 30.282 palabras de cuerpo, 47 figuras (12 fotografías o reproducciones acreditadas, 35 esquemas originales) y 88 referencias bibliográficas. Tres de nueve fichas completas; mantenimiento de los seis temas comparativos de E01 y del tema de los orígenes, además del artículo principal de hinduismo. Retirada la filiación directa no demostrada Levante-Asia meridional prehistórica y sustituido el icono de la tradición sant por un motivo propio. Pendiente específico de fotografía documental de E40.1. Siguientes: Sijismo (sijismo), Khalsa (khalsa), Namdhari (namdhari).
+
+
 
 ## Mantenimiento acumulativo de E01
 

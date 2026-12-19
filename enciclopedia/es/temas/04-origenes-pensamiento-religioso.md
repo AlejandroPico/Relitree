@@ -1,7 +1,7 @@
 ---
 estado: completo
 fase: E01
-palabras: 5124
+palabras: 5203
 ficha_resumen: {"Objeto": "Evidencias arqueológicas anteriores a los testimonios escritos", "Casos": "África meridional, Asia occidental y sudoriental y Europa", "Método": "Contexto, datación e interpretación"}
 fuentes:
   - "https://humanorigins.si.edu/evidence/behavior/burial"
@@ -20,6 +20,9 @@ fuentes:
   - "https://doi.org/10.1017/RDC.2020.41"
   - "https://www.repository.cam.ac.uk/items/0be5f0c5-bf74-4d8d-a5ee-cb430940c229"
   - "https://www.cambridge.org/core/journals/antiquity/article/div-classtitlethe-role-of-cult-and-feasting-in-the-emergence-of-neolithic-communities-new-evidence-from-gobekli-tepe-south-eastern-turkeydiv/A1AA4FB20657599F859860D94CCD090E"
+  - "https://whc.unesco.org/en/list/925/"
+  - "https://pmc.ncbi.nlm.nih.gov/articles/PMC7292635/"
+  - "https://www.nature.com/articles/s41598-025-92621-5"
 ---
 
 # Los orígenes del pensamiento religioso en la prehistoria
@@ -188,6 +191,11 @@ Las discontinuidades obligan a precisar la unidad que se compara. Para estudiar 
 
 Publicar un rango, el tipo de prueba y una interpretación revisable permite incorporar nuevos hallazgos con precisión. Si se obtiene una serie de fechas para un sector, se podrá reemplazar el intervalo general por varios episodios. Si se reconstruye una distribución perdida de restos, será posible defender o descartar ciertas explicaciones del contexto. La comparación a gran escala se beneficia de conservar esta información en sitios bien elegidos. Así se puede decidir qué resultados hablan del uso de una cámara, de la trayectoria de un asentamiento o de un cambio regional suficientemente documentado.
 
+### Asia meridional: evidencias discontinuas
+
+Los abrigos de Bhimbetka y las evidencias de adornos y actividades humanas en Sri Lanka permiten estudiar prácticas materiales y simbólicas, pero no una religión común demostrada. La fecha inicial del nodo [[sasia-pre|tradiciones prehistóricas del sur de Asia]] es una referencia gráfica; los yacimientos tienen sus propias cronologías. Las recientes dataciones del esmalte dental de Mehrgarh plantean una revisión de la cronología de su primera ocupación agrícola. No se asigna a estas poblaciones una genealogía religiosa procedente del Levante. [17, 18, 19]
+
+
 ## Fuentes
 
 1. Smithsonian Institution, Human Origins Program. [Burial](https://humanorigins.si.edu/evidence/behavior/burial).
@@ -206,3 +214,7 @@ Publicar un rango, el tipo de prueba y una interpretación revisable permite inc
 14. Paula J. Reimer y colaboradores. [The IntCal20 Northern Hemisphere Radiocarbon Age Calibration Curve](https://doi.org/10.1017/RDC.2020.41). *Radiocarbon*, 2020.
 15. Emma Pomeroy y colaboradores. [New Neanderthal remains associated with the ‘flower burial’ at Shanidar Cave](https://www.repository.cam.ac.uk/items/0be5f0c5-bf74-4d8d-a5ee-cb430940c229). *Antiquity*, 2020.
 16. Oliver Dietrich y colaboradores. [The role of cult and feasting in the emergence of Neolithic communities](https://www.cambridge.org/core/journals/antiquity/article/div-classtitlethe-role-of-cult-and-feasting-in-the-emergence-of-neolithic-communities-new-evidence-from-gobekli-tepe-south-eastern-turkeydiv/A1AA4FB20657599F859860D94CCD090E). *Antiquity*, 2012.
+
+17. [UNESCO. Rock Shelters of Bhimbetka](https://whc.unesco.org/en/list/925/).
+18. [Langley et al. Bows and arrows and complex symbolic displays 48,000 years ago in the South Asian tropics, Science Advances (2020)](https://pmc.ncbi.nlm.nih.gov/articles/PMC7292635/).
+19. [New radiocarbon dates of human tooth enamel reveal a late appearance of farming life in the Indus Valley, Scientific Reports (2025)](https://www.nature.com/articles/s41598-025-92621-5).

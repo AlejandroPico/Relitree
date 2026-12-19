@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 7863
+palabras: 7923
 fuentes:
   - "https://books.google.com/books?vid=ISBN0521438780"
   - "https://academic.oup.com/book/36659"
@@ -461,6 +461,11 @@ fuentes:
   - "https://press.uchicago.edu/ucp/books/book/chicago/C/bo3639377.html"
   - "https://doi.org/10.1002/9781119144892.ch16"
   - "https://www.visitsingapore.com/neighbourhood/featured-neighbourhood/chinatown/sri-mariamman-temple/"
+  - "https://www.sciencedirect.com/science/article/pii/S0277379125000216"
+  - "https://www.iranicaonline.org/articles/indo-iranian-religion/"
+  - "https://www.iranicaonline.org/articles/yasna/"
+  - "https://egyankosh.ac.in/bitstream/123456789/48764/1/Block-2.pdf"
+  - "https://academic.oup.com/reference/62357/reference-article-abstract/554515612"
 ---
 
 # Calendarios y festividades del mundo
@@ -1153,6 +1158,10 @@ Los objetos y espacios del [[indo|Indo]] permiten estudiar actividades simbólic
 
 Los cultos de la [[dravidica|religión popular dravídica]] se organizan con calendarios de cada santuario y comunidad. Mulaippari aparece documentado en una fiesta de Mariamman en Tamil Nadu. Bonalu se vincula a la madre divina en Telangana; el timiti de Draupadi tiene una historia de transmisión tamil y presencia en Singapur. Las temporadas de theyyam en Kerala se organizan según centros de culto y repertorios propios. No forman un calendario confesional uniforme. [445, 446, 447, 448, 449, 450]
 
+### Calendarios no conservados y peregrinaciones devocionales
+
+En [[sasia-pre|Asia meridional prehistórica]], la estacionalidad de un asentamiento no acredita un calendario de fiestas. Los repertorios litúrgicos de las ramas [[indo-irania|indoiranias]] permiten comparar ofrendas y recitaciones, no reconstruir sin más un calendario común completo. En las comunidades de [[sant-mat|tradición sant]], los aniversarios de maestros, cantos colectivos y las peregrinaciones varkari a Pandharpur responden a trayectorias locales y calendarios propios. [451, 452, 453, 454, 455]
+
 
 ## Fuentes
 
@@ -1630,3 +1639,9 @@ Los cultos de la [[dravidica|religión popular dravídica]] se organizan con cal
 448. [Hiltebeitel, Alf. The Cult of Draupadi, vol. 2: On Hindu Ritual and the Goddess (1991)](https://press.uchicago.edu/ucp/books/book/chicago/C/bo3639377.html).
 449. [Freeman, Rich. The Teyyam Tradition of Kerala, Wiley (2022)](https://doi.org/10.1002/9781119144892.ch16).
 450. [Singapore Tourism Board. Sri Mariamman Temple (historia y festividad Theemithi)](https://www.visitsingapore.com/neighbourhood/featured-neighbourhood/chinatown/sri-mariamman-temple/).
+
+451. [Terminal Pleistocene to mid-Holocene rainforest foragers in Sri Lanka: Kebella-lena, Quaternary Science Reviews (2025)](https://www.sciencedirect.com/science/article/pii/S0277379125000216).
+452. [Encyclopaedia Iranica. Indo-Iranian Religion](https://www.iranicaonline.org/articles/indo-iranian-religion/).
+453. [Encyclopaedia Iranica. Yasna](https://www.iranicaonline.org/articles/yasna/).
+454. [IGNOU. Saint Poetic Tradition of Maharashtra](https://egyankosh.ac.in/bitstream/123456789/48764/1/Block-2.pdf).
+455. [Ganguly. Varkaris, Oxford Bibliographies](https://academic.oup.com/reference/62357/reference-article-abstract/554515612).
