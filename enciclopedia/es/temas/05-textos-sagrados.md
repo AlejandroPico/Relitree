@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 7887
+palabras: 7960
 fuentes:
   - "https://obnb.uk/p16707532-the-rigveda-the-earliest-religious-poetry-of-india"
   - "https://fid4sa-repository.ub.uni-heidelberg.de/110/1/VedicCanon_1997.pdf"
@@ -500,6 +500,17 @@ fuentes:
   - "https://academic.oup.com/book/44843"
   - "https://academic.oup.com/book/44843/chapter-abstract/384415570"
   - "https://pushtimarg.net/personalities/mahaprabhu-shri-vallabhacharyaji/"
+  - "https://doi.org/10.1093/obo/9780195399318-0289"
+  - "https://www.baps.org/Spiritual-Living/Scriptures/Central-Swaminarayan-Scriptures/Vachanamrut.aspx"
+  - "https://www.svg.org/literature/scripture/shikshapatri/"
+  - "https://www.baps.org/EnlighteningEssays/2019/The-Vachanamrut--An-Introduction-%28Part-1%29-16429.aspx"
+  - "https://www.baps.org/Spiritual-Living/Scriptures/Central-Swaminarayan-Scriptures/Shikshapatri.aspx"
+  - "https://bodreader.web.ox.ac.uk/about/media/2026/mar/shikshapatri-uk-tour"
+  - "https://books.google.com/books?id=EMSkPAAACAAJ"
+  - "https://nidan.ukzn.ac.za/wp-content/uploads/2022/10/Nidan-Volume-26-July-2014_2-min.pdf#page=77"
+  - "https://scholar.uoc.ac.in/server/api/core/bitstreams/39a951b5-713f-48b5-9803-f82ad1fdb1d1/content"
+  - "https://orimssku.in/wp-content/uploads/2024/08/3_merged.pdf#page=201"
+  - "https://ayyavaikundaranubandham.com/books/"
 ---
 
 # Textos sagrados del mundo comparados
@@ -1122,6 +1133,12 @@ Los himnos a [[hinduismo/deidades-ii/indra-y-los-dioses-vedicos|Indra]] recuerda
 
 [[hinduismo/fundamentos/hinduismo-clasico|Hinduismo clásico]] sitúa la Bhagavad Gita dentro del Mahābhārata y distingue la fecha de un episodio, el trabajo de una edición crítica y la transmisión de las versiones del texto. [368, 369, 441]
 
+## Vachanamrut, Shikshapatri y Akilam
+
+[[swaminarayan|Swaminarayan]] se orienta mediante el Vachanamrut (discursos de 1819–1829) y la Shikshapatri de 1826, carta de 212 versos que establece normas religiosas. A ellos se añaden obras de sus discípulos y comentarios a fuentes vedánticas. [485, 486, 487, 488, 489, 490]
+
+En [[ayyavazhi|Ayyavazhi]], el Akilattirattu Ammanai, atribuido a Hari Gopalan Citar y compuesto hacia 1841, reinterpreta la historia cósmica en tamil; el Arul Nool recoge oraciones, pronunciamientos e instrucciones. Las ediciones y la conversión de fechas presentan variantes. [491, 492, 493, 494, 495]
+
 ## Bhaktamal, Ramcharitmanas y las lecturas del Pushtimarg
 
 [[ramanandi|Tradición ramanandi]] estudia el Ramayana, el Ramcharitmanas de Tulsidas y el Bhaktamal de Nabhadas, además de distinguir los escritos atribuidos a Ramananda y los documentos que testimonian su transmisión. La composición de Ramanand conservada en el Guru Granth Sahib, ang 1195, informa de la circulación de la poesía devocional. [476, 477, 478, 479, 480]
@@ -1686,3 +1703,14 @@ Durante [[sijismo/estudios/el-imperio-sij|el Imperio sij]], el patronazgo del Ha
 482. Emilia Bachrach. [Religious Reading and Everyday Lives in Devotional Hinduism (2022)](https://academic.oup.com/book/44843).
 483. Emilia Bachrach. [Dialogical Reading: The Pushtimarg’s Performative Canon](https://academic.oup.com/book/44843/chapter-abstract/384415570).
 484. Pushtimarg.net. [Mahaprabhu Shri Vallabhacharyaji: relación confesional de obras](https://pushtimarg.net/personalities/mahaprabhu-shri-vallabhacharyaji/).
+485. Avni Chag y Bhakti Mamtora. [Swaminarayan, Oxford Bibliographies (2024)](https://doi.org/10.1093/obo/9780195399318-0289).
+486. BAPS. [Vachanamrut (introducción a la escritura)](https://www.baps.org/Spiritual-Living/Scriptures/Central-Swaminarayan-Scriptures/Vachanamrut.aspx).
+487. Swaminarayan Vadtal Gadi. [Shikshapatri (fuente confesional)](https://www.svg.org/literature/scripture/shikshapatri/).
+488. BAPS. [The Vachanamrut: An Introduction, Part 1 (2019)](https://www.baps.org/EnlighteningEssays/2019/The-Vachanamrut--An-Introduction-%28Part-1%29-16429.aspx).
+489. BAPS. [Shikshapatri (introducción a la escritura)](https://www.baps.org/Spiritual-Living/Scriptures/Central-Swaminarayan-Scriptures/Shikshapatri.aspx).
+490. Bodleian Libraries, University of Oxford. [Bodleian Libraries send sacred Hindu text Shikshapatri on UK tour to mark bicentenary (2026)](https://bodreader.web.ox.ac.uk/about/media/2026/mar/shikshapatri-uk-tour).
+491. G. Patrick. [Religion and Subaltern Agency: A Case-study of Ayyā Val̲i (2003)](https://books.google.com/books?id=EMSkPAAACAAJ).
+492. James Ponniah. [Alternative Discourses of Kali Yuga in Ayyā Vaḷi (2014), Niḍān 26(1), pp. 65–87](https://nidan.ukzn.ac.za/wp-content/uploads/2022/10/Nidan-Volume-26-July-2014_2-min.pdf#page=77).
+493. Harikrishnan, University of Calicut. [Estudio académico del Akilathirattu Ammanai y Arul Nool, pp. 116–121](https://scholar.uoc.ac.in/server/api/core/bitstreams/39a951b5-713f-48b5-9803-f82ad1fdb1d1/content).
+494. Journal of Manuscript Studies. [Arulnool, estudio de forma y contenido](https://orimssku.in/wp-content/uploads/2024/08/3_merged.pdf#page=201).
+495. Ayya Vaikundar Anubandham. [Books, Akilathirattu Ammanai y Arul Nool (fuente confesional)](https://ayyavaikundaranubandham.com/books/).

@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 7416
+palabras: 7488
 fuentes:
   - "https://www.pewresearch.org/religion/2025/06/09/hindu-population-change/"
   - "https://pluralism.org/hinduism"
@@ -497,6 +497,16 @@ fuentes:
   - "https://digital.soas.ac.uk/content/AA/00/00/03/01/00001/PDF_TXT.pdf"
   - "https://academic.oup.com/book/44843"
   - "https://asia.si.edu/whats-on/blog/posts/from-india-to-america-pushtimarg-as-a-global-religion/"
+  - "https://doi.org/10.1093/obo/9780195399318-0289"
+  - "https://www.cambridge.org/core/books/an-introduction-to-swaminarayan-hinduism/A49F573A17FFC89F88DBD7BB3F5D3774"
+  - "https://ecommons.cornell.edu/server/api/core/bitstreams/e2e60cab-ec0a-44fa-9c5b-0123f41becec/content"
+  - "https://www.svg.org/about-us/"
+  - "https://www.swaminarayan.org/introduction/history/"
+  - "https://books.google.com/books?id=EMSkPAAACAAJ"
+  - "https://ayyavazhi.org/pancha-pathis/"
+  - "https://kanniyakumari.nic.in/tourist-place/temples/"
+  - "https://www.censusindia.gov.in/nada/index.php/catalog/11361"
+  - "https://censusindia.gov.in/nada/index.php/catalog/11397/study-description"
 ---
 
 # Mapa religioso actual: demografía y tendencias
@@ -1054,6 +1064,12 @@ Las prácticas de recitación descritas en [[vedica|Religión védica]] se docum
 El alcance contemporáneo del yoga se documenta mediante centros de enseñanza, traducciones y estudios de práctica. La ficha de Patrimonio Cultural Inmaterial de 2016 registra una tradición amplia. [[yoga|Yoga clásico]] sitúa el tratado de Patañjali en su cronología y distingue su recepción de otros repertorios practicados hoy. [438, 439, 440, 441, 442]
 
 La distribución histórica de los cultos se estudia con testimonios fechados. [[hinduismo/fundamentos/hinduismo-clasico|Hinduismo clásico]] compara qué puede documentar una dedicatoria en Besnagar, una concesión en Pune y una inscripción de gremio en Mandsaur. [443, 444, 445, 446, 447]
+
+### El occidente gujaratí y el extremo sur tamil
+
+Las redes de [[swaminarayan|Swaminarayan]] parten de Gujarat, con las sedes de Ahmedabad y Vadtal y otras organizaciones como BAPS. La emigración a África oriental, Reino Unido, América del Norte y otros destinos amplió la implantación institucional. [480, 481, 482, 483, 484]
+
+[[ayyavazhi|Ayyavazhi]] tiene su centro de referencia en Swamithope, en Kanyakumari, y se extiende por Tamil Nadu meridional y Kerala. La agrupación censal bajo categorías amplias no permite reconstruir de forma fiable una cifra total de adherentes. [485, 486, 487, 488, 489]
 
 ### Redes del culto a Rama y Krishna
 
@@ -1642,3 +1658,13 @@ El [[sijismo/estudios/el-templo-dorado|Templo Dorado]] es un centro de culto sit
 477. Alan W. Entwistle. [Braj: Centre of Krishna Pilgrimage (1987), edición digital SOAS](https://digital.soas.ac.uk/content/AA/00/00/03/01/00001/PDF_TXT.pdf).
 478. Emilia Bachrach. [Religious Reading and Everyday Lives in Devotional Hinduism (2022)](https://academic.oup.com/book/44843).
 479. Allen Richardson, Smithsonian Institution. [From India to America: Pushtimarg as a Global Religion](https://asia.si.edu/whats-on/blog/posts/from-india-to-america-pushtimarg-as-a-global-religion/).
+480. Avni Chag y Bhakti Mamtora. [Swaminarayan, Oxford Bibliographies (2024)](https://doi.org/10.1093/obo/9780195399318-0289).
+481. Raymond Brady Williams. [An Introduction to Swaminarayan Hinduism, tercera edición (2018)](https://www.cambridge.org/core/books/an-introduction-to-swaminarayan-hinduism/A49F573A17FFC89F88DBD7BB3F5D3774).
+482. Cornell University eCommons. [Estudio etnográfico de BAPS y sus relaciones de género, introducción](https://ecommons.cornell.edu/server/api/core/bitstreams/e2e60cab-ec0a-44fa-9c5b-0123f41becec/content).
+483. Swaminarayan Vadtal Gadi. [About Swaminarayan Sampraday (fuente institucional)](https://www.svg.org/about-us/).
+484. BAPS. [History of BAPS (fuente institucional)](https://www.swaminarayan.org/introduction/history/).
+485. G. Patrick. [Religion and Subaltern Agency: A Case-study of Ayyā Val̲i (2003)](https://books.google.com/books?id=EMSkPAAACAAJ).
+486. Ayyavazhi.org. [Pancha Pathis (información confesional)](https://ayyavazhi.org/pancha-pathis/).
+487. Gobierno del distrito de Kanniyakumari. [Temples / Churches / Masjids, descripción de Ayya Vaikundar Temple](https://kanniyakumari.nic.in/tourist-place/temples/).
+488. Office of the Registrar General & Census Commissioner, India. [C-01: Population by religious community, India – 2011](https://www.censusindia.gov.in/nada/index.php/catalog/11361).
+489. Office of the Registrar General & Census Commissioner, India. [C-01 Annexure: Details of sects/religions clubbed under specific religious community – 2011](https://censusindia.gov.in/nada/index.php/catalog/11397/study-description).

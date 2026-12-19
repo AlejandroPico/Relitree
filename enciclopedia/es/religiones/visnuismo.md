@@ -1,7 +1,7 @@
 ---
 estado: completo
 fase: E39
-palabras: 10732
+palabras: 10777
 ficha_resumen: {"Centro del culto": "Vishnu, Krishna, Rama y otras formas divinas", "Textos": "Vedas, epopeyas, Purāṇas y repertorios rituales", "Escuelas": "Sri vaishnavismo, Dvaita y tradiciones regionales", "Prácticas": "Bhakti, pūjā, recitación y peregrinación"}
 fuentes:
   - "https://academic.oup.com/reference/62357/reference-article-abstract/554505118"
@@ -70,6 +70,12 @@ fuentes:
   - "https://ebooks.inflibnet.ac.in/icp03/chapter/bhakti-vedanta-of-vallabha-and-sri-krsna-caitanya/"
   - "https://www.philtar.ac.uk/encyclopedia/hindu/devot/vallab.html"
   - "https://publishing.cdlib.org/ucpressebooks/public/book/divine-passions-the-social-construction-of-emotion-in-india.html"
+  - "https://doi.org/10.1093/obo/9780195399318-0289"
+  - "https://doi.org/10.1093/acprof:oso/9780199938704.003.0012"
+  - "https://doi.org/10.1093/acprof:oso/9780199463749.003.0010"
+  - "https://books.google.com/books?id=EMSkPAAACAAJ"
+  - "https://nidan.ukzn.ac.za/wp-content/uploads/2022/10/Nidan-Volume-26-July-2014_2-min.pdf#page=77"
+  - "https://scholar.uoc.ac.in/server/api/core/bitstreams/39a951b5-713f-48b5-9803-f82ad1fdb1d1/content"
 ---
 
 # Vaishnavismo
@@ -173,6 +179,8 @@ En la tradición de [[gaudiya|Vaishnavismo gaudiya]], Krishna se interpreta como
 Dentro de las tradiciones vaishnavas, [[sri-vaishnavismo|Sri vaishnavismo]] articula la dependencia de las almas y el mundo mediante la unidad cualificada de Brahman, y [[dvaita|Dvaita vedanta]] subraya sus diferencias reales respecto a Vishnu. Ambas desarrollan la devoción y la gracia, pero no comparten una única ontología. [16, 17, 58, 59, 60]
 
 En la [[ramanandi|Tradición ramanandi]], la entrega al Señor toma forma en el nombre y el culto a Sita-Ram y en variadas orientaciones de renuncia y contemplación afectiva. El [[pushtimarg|Pushtimarg]] interpreta la gracia como nutrición de la devoción, cultiva la sevá y organiza la transmisión de autoridad en las familias de los preceptores vinculadas a Vallabha. [21, 61, 62, 63, 64, 65, 66]
+
+[[swaminarayan|Swaminarayan]] reúne la devoción, la conducta recta, el conocimiento y el desapego; BAPS interpreta la relación entre Akshar y Purushottam y el papel particular del maestro. [[ayyavazhi|Ayyavazhi]] reinterpreta las narraciones de Narayana, las encarnaciones y Kali dentro de su propia historia sagrada, centrada en Vaikundar. [49, 67, 68, 69, 70, 71, 72]
 
 ## Formas de presencia según los repertorios rituales
 
@@ -473,3 +481,9 @@ La diversidad de textos, formas de enseñanza y manifestaciones de Vishnu explic
 64. T. Seshasayee, INFLIBNET. [Bhakti Vedānta of Vallabha and Śrī Kṛṣṇa Caitanya](https://ebooks.inflibnet.ac.in/icp03/chapter/bhakti-vedanta-of-vallabha-and-sri-krsna-caitanya/).
 65. PHILTAR, University of Cumbria. [Vallabhas: doctrina, historia y centros](https://www.philtar.ac.uk/encyclopedia/hindu/devot/vallab.html).
 66. Owen M. Lynch (ed.). [Divine Passions: The Social Construction of Emotion in India (1990)](https://publishing.cdlib.org/ucpressebooks/public/book/divine-passions-the-social-construction-of-emotion-in-india.html).
+67. Avni Chag y Bhakti Mamtora. [Swaminarayan, Oxford Bibliographies (2024)](https://doi.org/10.1093/obo/9780195399318-0289).
+68. Hanna H. Kim. [Svāminārāyaṇa: Bhaktiyoga and the Akṣarabrahman Guru (2013)](https://doi.org/10.1093/acprof:oso/9780199938704.003.0012).
+69. Smit Gadhia. [Akshara and Its Four Forms in Swaminarayan’s Doctrine (2016)](https://doi.org/10.1093/acprof:oso/9780199463749.003.0010).
+70. G. Patrick. [Religion and Subaltern Agency: A Case-study of Ayyā Val̲i (2003)](https://books.google.com/books?id=EMSkPAAACAAJ).
+71. James Ponniah. [Alternative Discourses of Kali Yuga in Ayyā Vaḷi (2014), Niḍān 26(1), pp. 65–87](https://nidan.ukzn.ac.za/wp-content/uploads/2022/10/Nidan-Volume-26-July-2014_2-min.pdf#page=77).
+72. Harikrishnan, University of Calicut. [Estudio académico del Akilathirattu Ammanai y Arul Nool, pp. 116–121](https://scholar.uoc.ac.in/server/api/core/bitstreams/39a951b5-713f-48b5-9803-f82ad1fdb1d1/content).

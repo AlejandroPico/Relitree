@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 7542
+palabras: 7602
 fuentes:
   - "https://fid4sa-repository.ub.uni-heidelberg.de/110/1/VedicCanon_1997.pdf"
   - "https://vedicheritage.gov.in/introduction/"
@@ -537,6 +537,15 @@ fuentes:
   - "https://academic.oup.com/book/44843"
   - "https://www.nathdwaratemple.org/"
   - "https://publishing.cdlib.org/ucpressebooks/public/book/divine-passions-the-social-construction-of-emotion-in-india.html"
+  - "https://doi.org/10.1093/obo/9780195399318-0289"
+  - "https://www.cambridge.org/core/books/an-introduction-to-swaminarayan-hinduism/A49F573A17FFC89F88DBD7BB3F5D3774"
+  - "https://doi.org/10.1093/acprof:oso/9780199938704.003.0012"
+  - "https://doi.org/10.1093/acprof:oso/9780199463749.003.0010"
+  - "https://www.svg.org/about-us/"
+  - "https://books.google.com/books?id=EMSkPAAACAAJ"
+  - "https://nidan.ukzn.ac.za/wp-content/uploads/2022/10/Nidan-Volume-26-July-2014_2-min.pdf#page=77"
+  - "https://ayyavazhi.org/pancha-pathis/"
+  - "https://ayyavazhi.org/social-reforms/"
 ---
 
 # Glosario general
@@ -1263,6 +1272,12 @@ En [[brahmanismo|Brahmanismo]], *brāhmaṇa* designa una clase de prosa ritual,
 
 En [[hinduismo/fundamentos/hinduismo-clasico|Hinduismo clásico]], *bhāgavata* se examina a partir de la autodenominación de Heliodoro en su dedicación a Vāsudeva. *Praśasti* identifica un elogio que puede preservar también datos sobre sus comitentes, como ocurre con los tejedores de Mandsaur. [472, 473, 474, 475]
 
+## Satsang, gadi, pathi y Dharma Yukam
+
+En [[swaminarayan|Swaminarayan]], **satsang** es la asociación religiosa devocional; **gadi**, una sede de autoridad; **ekantika dharma**, el ideal integral de rectitud, conocimiento, desapego y devoción. [516, 517, 518, 519, 520]
+
+En [[ayyavazhi|Ayyavazhi]], **pathi** es un centro vinculado a la historia sagrada de Vaikundar, **nizhal thangal** un núcleo local de culto y enseñanza, **Kali Yukam** la edad de injusticia y **Dharma Yukam** la edad esperada de rectitud. [521, 522, 523, 524]
+
 ## Renuncia, sevā y camino de la gracia
 
 En [[ramanandi|Tradición ramanandi]], **tyāgī** remite a la orientación de desapego, **akhāṛā** a una organización de ascetas y sus instalaciones, y **rasik** al cultivo de la sensibilidad devocional hacia Sita y Rama. No son categorías totalmente estancas. [508, 509, 510]
@@ -1871,3 +1886,12 @@ En [[gaudiya|Vaishnavismo gaudiya]], **rasa** designa el sabor afectivo de la re
 513. Emilia Bachrach. [Religious Reading and Everyday Lives in Devotional Hinduism (2022)](https://academic.oup.com/book/44843).
 514. Shrinathji Temple Board. [Sitio institucional del templo de Nathdwara: historia, darshan y festividades](https://www.nathdwaratemple.org/).
 515. Owen M. Lynch (ed.). [Divine Passions: The Social Construction of Emotion in India (1990)](https://publishing.cdlib.org/ucpressebooks/public/book/divine-passions-the-social-construction-of-emotion-in-india.html).
+516. Avni Chag y Bhakti Mamtora. [Swaminarayan, Oxford Bibliographies (2024)](https://doi.org/10.1093/obo/9780195399318-0289).
+517. Raymond Brady Williams. [An Introduction to Swaminarayan Hinduism, tercera edición (2018)](https://www.cambridge.org/core/books/an-introduction-to-swaminarayan-hinduism/A49F573A17FFC89F88DBD7BB3F5D3774).
+518. Hanna H. Kim. [Svāminārāyaṇa: Bhaktiyoga and the Akṣarabrahman Guru (2013)](https://doi.org/10.1093/acprof:oso/9780199938704.003.0012).
+519. Smit Gadhia. [Akshara and Its Four Forms in Swaminarayan’s Doctrine (2016)](https://doi.org/10.1093/acprof:oso/9780199463749.003.0010).
+520. Swaminarayan Vadtal Gadi. [About Swaminarayan Sampraday (fuente institucional)](https://www.svg.org/about-us/).
+521. G. Patrick. [Religion and Subaltern Agency: A Case-study of Ayyā Val̲i (2003)](https://books.google.com/books?id=EMSkPAAACAAJ).
+522. James Ponniah. [Alternative Discourses of Kali Yuga in Ayyā Vaḷi (2014), Niḍān 26(1), pp. 65–87](https://nidan.ukzn.ac.za/wp-content/uploads/2022/10/Nidan-Volume-26-July-2014_2-min.pdf#page=77).
+523. Ayyavazhi.org. [Pancha Pathis (información confesional)](https://ayyavazhi.org/pancha-pathis/).
+524. Ayyavazhi.org. [Social Reforms (memoria confesional)](https://ayyavazhi.org/social-reforms/).

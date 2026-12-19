@@ -42,6 +42,7 @@ export class App {
   readonly leyendaFijada = signal(false);
   readonly leyendaConEje = computed(() => this.estado.porTerritorios() && this.estado.capaEjeTiempo());
   private readonly contextual = viewChild<ElementRef<HTMLElement>>('contextual');
+  private readonly acercaDialog = viewChild<ElementRef<HTMLDialogElement>>('acercaDialog');
   private readonly cono = viewChild(Cono);
   private readonly espacioAtlas = viewChild(EspacioAtlas);
   private readonly comparacionAtlas = viewChild(ComparacionAtlas);
@@ -93,7 +94,20 @@ export class App {
   }
 
   abrir(p: Panel) { this.panel.set(this.panel() === p ? null : p); if (p === 'buscar') setTimeout(() => document.querySelector<HTMLInputElement>('.buscador input')?.focus()); }
-  info(e: MouseEvent) { this.abrir(e.altKey ? 'herramientas' : 'acerca'); }
+  info(e: MouseEvent) {
+    if (e.altKey) { this.abrir('herramientas'); return; }
+    this.cerrarContexto();
+    const dialog = this.acercaDialog()?.nativeElement;
+    if (dialog && !dialog.open) { this.panel.set('acerca'); dialog.showModal(); }
+  }
+  cerrarAcerca(): void { this.acercaDialog()?.nativeElement.close(); }
+  alCerrarAcerca(): void { if (this.panel() === 'acerca') this.panel.set(null); }
+  clicAcerca(e: MouseEvent): void {
+    if (e.target === this.acercaDialog()?.nativeElement) this.cerrarAcerca();
+  }
+  fechaVersion(): string {
+    return new Intl.DateTimeFormat(this.i18n.idioma, { dateStyle: 'long' }).format(new Date(2026, 11, 19));
+  }
   ir(r: Religion) { this.panel.set(null); this.consulta.set(''); this.estado.elegir(r, this.estado.esLienzo()); }
   color(r: Religion) { return this.estado.color(r); }
   cambiarVista(vista: Visualizacion) {
@@ -242,6 +256,7 @@ export class App {
 
 
   @HostListener('window:keydown', ['$event']) tecla(e: KeyboardEvent) {
+    if (this.acercaDialog()?.nativeElement.open) return;
     if (e.key === 'Escape') {
       this.cerrarContexto();
       this.panel.set(null);

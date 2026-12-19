@@ -17,7 +17,7 @@
     <button class="ico" [title]="i18n.t('enciclopedia')" (click)="estado.abrirArticulo(estado.seleccion() ?? 'tema:como-leer')"><svg viewBox="0 0 24 24"><path [attr.d]="ui['libro']"/></svg></button>
     <button class="ico" [class.activo]="panel() === 'visualizaciones'" [title]="i18n.t('visualizaciones')" [attr.aria-label]="i18n.t('visualizaciones')" [attr.aria-expanded]="panel() === 'visualizaciones'" aria-controls="menu-vistas" (click)="abrir('visualizaciones')"><svg viewBox="0 0 24 24" aria-hidden="true"><path [attr.d]="ui['visualizaciones']"/></svg></button>
     <button class="ico" [class.activo]="panel() === 'tema'" [title]="i18n.t('tema')" (click)="abrir('tema')"><svg viewBox="0 0 24 24"><path [attr.d]="ui[tema()]"/></svg></button>
-    <button class="ico" [class.activo]="panel() === 'acerca' || panel() === 'herramientas'" [title]="i18n.t('acerca')" (click)="info($event)"><svg viewBox="0 0 24 24"><path [attr.d]="ui['info']"/></svg></button>
+    <button class="ico" [class.activo]="panel() === 'acerca' || panel() === 'herramientas'" [title]="i18n.t('acerca')" (click)="info($event)" aria-haspopup="dialog" aria-controls="acerca-dialog" [attr.aria-expanded]="panel() === 'acerca'" [attr.aria-label]="i18n.t('acerca')"><svg viewBox="0 0 24 24"><path [attr.d]="ui['info']"/></svg></button>
   </header>
 
   @if (leyendaFijada()) {
@@ -314,17 +314,57 @@
         <a href="datos/relitree.sqlite" download><svg viewBox="0 0 24 24"><path [attr.d]="ui['descargar']"/></svg>relitree.sqlite</a>
       </div>
     }
-    @case ('acerca') {
-      <div class="flotante acerca">
-        <div class="marca"><img src="favicon.svg" alt=""/><div><h3>Relitree</h3><small>{{ i18n.t('version') }} {{ datos.meta['version'] }}</small></div></div>
-        <p>{{ i18n.t('descripcion') }}</p>
-        @if (instalable()) { <a (click)="instalar()"><svg viewBox="0 0 24 24"><path [attr.d]="ui['descargar']"/></svg>{{ i18n.t('instalar') }}</a> }
-        <a [href]="repo" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path [attr.d]="ui['enlace']"/></svg>{{ i18n.t('repo') }}</a>
-        <a [href]="portfolio" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path [attr.d]="ui['enlace']"/></svg>{{ i18n.t('portfolio') }}</a>
-        <small class="autor">{{ i18n.t('autor') }}: Alejandro Pico Pérez</small>
-      </div>
-    }
+
   }
+
+  <dialog #acercaDialog id="acerca-dialog" class="about-dialog" aria-labelledby="about-title"
+          (click)="clicAcerca($event)" (close)="alCerrarAcerca()">
+    <button class="about-close ico" type="button" [attr.aria-label]="i18n.t('cerrar')" [title]="i18n.t('cerrar')" (click)="cerrarAcerca()">
+      <svg viewBox="0 0 24 24"><path [attr.d]="ui['cerrar']"/></svg>
+    </button>
+    <header class="about-header">
+      <div class="about-project-icon"><img src="favicon.svg" alt=""/></div>
+      <div class="about-heading">
+        <p>{{ i18n.t('aboutProyecto') }}</p>
+        <h2 id="about-title" aria-label="Relitree">reli<span>tree</span></h2>
+      </div>
+    </header>
+    <div class="about-layout">
+      <aside class="about-index">
+        <h3>{{ i18n.t('aboutElProyecto') }}</h3>
+        <dl>
+          <div><dt>{{ i18n.t('version') }}</dt><dd>{{ datos.meta['version'] }}</dd></div>
+          <div><dt>{{ i18n.t('aboutActualizacion') }}</dt><dd>{{ fechaVersion() }}</dd></div>
+          <div><dt>{{ i18n.t('aboutTradiciones') }}</dt><dd>{{ datos.religiones.length.toLocaleString(i18n.idioma) }}</dd></div>
+          <div><dt>{{ i18n.t('territorios') }}</dt><dd>{{ datos.regiones.length }}</dd></div>
+          <div><dt>{{ i18n.t('autor') }}</dt><dd>Alejandro Pico Pérez</dd></div>
+        </dl>
+      </aside>
+      <section class="about-copy">
+        <p class="about-lead">{{ i18n.t('aboutLead') }}</p>
+        <p>{{ i18n.t('descripcion') }}</p>
+        <div class="about-purpose">
+          <h3>{{ i18n.t('aboutExplorar') }}</h3>
+          <div><strong>{{ i18n.t('aboutArbol') }}</strong><span>{{ i18n.t('aboutArbolDesc') }}</span></div>
+          <div><strong>{{ i18n.t('aboutCronologia') }}</strong><span>{{ i18n.t('aboutCronologiaDesc') }}</span></div>
+          <div><strong>{{ i18n.t('enciclopedia') }}</strong><span>{{ i18n.t('aboutEncDesc') }}</span></div>
+        </div>
+        <details class="about-history">
+          <summary>{{ i18n.t('aboutHistorial') }}</summary>
+          <p><strong>1.8.79</strong> · {{ i18n.t('aboutActual') }}</p>
+          <p><strong>1.8.78</strong> · {{ i18n.t('aboutAnterior') }}</p>
+          <a [href]="repo + '#relitree'" target="_blank" rel="noopener">{{ i18n.t('aboutHistorialCompleto') }} ↗</a>
+        </details>
+        <p class="about-note">{{ i18n.t('aboutNota') }}</p>
+        @if (instalable()) { <button type="button" class="about-install" (click)="instalar()">{{ i18n.t('instalar') }}</button> }
+      </section>
+    </div>
+    <footer class="about-links">
+      <a [href]="portfolio" target="_blank" rel="noopener"><span>{{ i18n.t('autor') }}</span><strong>{{ i18n.t('portfolio') }}</strong><b aria-hidden="true">↗</b></a>
+      <a [href]="repo" target="_blank" rel="noopener"><span>GitHub</span><strong>{{ i18n.t('repo') }}</strong><b aria-hidden="true">↗</b></a>
+    </footer>
+    <div class="about-spectrum" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
+  </dialog>
 
   @if (sel(); as r) {
     <aside class="detalle">

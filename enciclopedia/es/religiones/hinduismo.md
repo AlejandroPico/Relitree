@@ -1,7 +1,7 @@
 ---
 estado: completo
 fase: E34
-palabras: 11102
+palabras: 11155
 titulo_indice: Hinduismo
 ficha_resumen: {"Atlas": "Hinduismo clásico y continuidad por épocas", "Marco histórico": "Subcontinente indio y redes regionales y transnacionales", "Textos": "Vedas, Upanishads, epopeyas, Puranas y tradiciones de culto", "Formas de práctica": "Ritual doméstico y de templo, peregrinación, yoga y devoción", "Afiliación mundial": "Cerca de 1.200 millones en 2020, según Pew Research Center"}
 fuentes:
@@ -171,6 +171,12 @@ fuentes:
   - "https://www.philtar.ac.uk/encyclopedia/hindu/devot/vallab.html"
   - "https://digital.soas.ac.uk/content/AA/00/00/03/01/00001/PDF_TXT.pdf"
   - "https://academic.oup.com/book/44843"
+  - "https://doi.org/10.1093/obo/9780195399318-0289"
+  - "https://www.cambridge.org/core/books/an-introduction-to-swaminarayan-hinduism/A49F573A17FFC89F88DBD7BB3F5D3774"
+  - "https://doi.org/10.1093/acprof:oso/9780199463749.003.0001"
+  - "https://books.google.com/books?id=EMSkPAAACAAJ"
+  - "https://nidan.ukzn.ac.za/wp-content/uploads/2022/10/Nidan-Volume-26-July-2014_2-min.pdf#page=77"
+  - "https://doi.org/10.26812/caste.v1i1.96"
 ---
 
 # El hinduismo por épocas
@@ -512,6 +518,8 @@ El [[sri-vaishnavismo|Sri vaishnavismo]] estudia la síntesis de Ramanuja, los a
 
 [[ramanandi|Tradición ramanandi]] aborda el culto a Sita y Rama, las genealogías de Ramananda y los linajes monásticos, las prácticas tyagi, naga y rasik. [[pushtimarg|Pushtimarg]] estudia la escuela de Vallabha, la no dualidad pura y el servicio doméstico y en templos a Krishna niño. [157, 158, 159, 160, 161, 162, 163, 164, 165, 166]
 
+[[swaminarayan|Swaminarayan]] estudia la comunidad vaishnava organizada por Sahajanand Swami en Gujarat, las dos gadis y las ramas contemporáneas. [[ayyavazhi|Ayyavazhi]] aborda la tradición tamil de Ayya Vaikundar, la reinterpretación de los yugas y las prácticas de reconocimiento y justicia en el sur de Travancore. Sus seguidores mantienen posiciones distintas acerca de su clasificación religiosa. [167, 168, 169, 170, 171, 172]
+
 ## Deidades hindúes (I)
 
 [[hinduismo/deidades-i/brahma-y-sarasvati|Brahma y Sarasvati]] reúne los relatos de creación y la relación de Sarasvatī con el río, la palabra y el aprendizaje. [[hinduismo/deidades-i/vishnu-y-lakshmi|Vishnu y Lakshmi]] presenta sus manifestaciones, imágenes y cultos de templo y hogar. [[hinduismo/deidades-i/shiva-y-parvati|Shiva y Parvati]] sigue la ascesis, el matrimonio, las formas de la Diosa y las imágenes que reúnen a la pareja. [53, 54, 55, 56, 57, 58]
@@ -696,3 +704,9 @@ El [[sri-vaishnavismo|Sri vaishnavismo]] estudia la síntesis de Ramanuja, los a
 164. PHILTAR, University of Cumbria. [Vallabhas: doctrina, historia y centros](https://www.philtar.ac.uk/encyclopedia/hindu/devot/vallab.html).
 165. Alan W. Entwistle. [Braj: Centre of Krishna Pilgrimage (1987), edición digital SOAS](https://digital.soas.ac.uk/content/AA/00/00/03/01/00001/PDF_TXT.pdf).
 166. Emilia Bachrach. [Religious Reading and Everyday Lives in Devotional Hinduism (2022)](https://academic.oup.com/book/44843).
+167. Avni Chag y Bhakti Mamtora. [Swaminarayan, Oxford Bibliographies (2024)](https://doi.org/10.1093/obo/9780195399318-0289).
+168. Raymond Brady Williams. [An Introduction to Swaminarayan Hinduism, tercera edición (2018)](https://www.cambridge.org/core/books/an-introduction-to-swaminarayan-hinduism/A49F573A17FFC89F88DBD7BB3F5D3774).
+169. Raymond Brady Williams. [Introduction to History, Swaminarayan Hinduism: Tradition, Adaptation, and Identity (2016)](https://doi.org/10.1093/acprof:oso/9780199463749.003.0001).
+170. G. Patrick. [Religion and Subaltern Agency: A Case-study of Ayyā Val̲i (2003)](https://books.google.com/books?id=EMSkPAAACAAJ).
+171. James Ponniah. [Alternative Discourses of Kali Yuga in Ayyā Vaḷi (2014), Niḍān 26(1), pp. 65–87](https://nidan.ukzn.ac.za/wp-content/uploads/2022/10/Nidan-Volume-26-July-2014_2-min.pdf#page=77).
+172. Vivek V. Narayan. [Mirrors of the Soul: Performative Egalitarianisms and Genealogies of the Human in Colonial-era Travancore, 1854–1927 (2020)](https://doi.org/10.26812/caste.v1i1.96).

@@ -704,3 +704,74 @@ app-root { --alto-barra-explorador: 48px; }
   .atlas-controles { column-gap: 7px; }
   .atlas-controles button { min-width: 32px; }
 }
+
+/* Acerca de: composición editorial compartida con Historicmap. */
+.about-dialog {
+  --about-line: color-mix(in srgb, var(--texto) 15%, transparent);
+  width: min(840px, calc(100vw - 40px)); max-width: none; max-height: calc(100dvh - 40px);
+  padding: 0; margin: auto; overflow: auto; color: var(--texto); background: var(--fondo);
+  border: 1px solid var(--about-line); border-radius: 0; box-shadow: var(--sombra);
+  font-family: var(--fuente);
+}
+.about-dialog::backdrop { background: rgba(0,0,0,.62); backdrop-filter: blur(4px); }
+.about-dialog .about-close { position: absolute; right: 18px; top: 18px; z-index: 2; border-radius: 0; }
+.about-header { display: grid; grid-template-columns: 64px 1fr; align-items: center; gap: 20px; padding: 26px 72px 26px 28px; border-bottom: 1px solid var(--about-line); }
+.about-project-icon { width: 64px; height: 64px; display: grid; place-items: center; }
+.about-project-icon img { display: block; width: 100%; height: 100%; object-fit: contain; }
+.about-heading p { margin: 0 0 7px; color: var(--acento); font-size: 9px; letter-spacing: 1.5px; font-weight: 500; text-transform: uppercase; }
+.about-heading h2 { margin: 0; font-size: 33px; font-weight: 600; letter-spacing: -1.2px; line-height: 1.12; }
+.about-heading h2 span { color: var(--acento); font-weight: 400; }
+.about-layout { display: grid; grid-template-columns: 205px minmax(0,1fr); }
+.about-index { padding: 26px 24px; background: var(--barra); border-right: 1px solid var(--about-line); }
+.about-index h3,.about-purpose h3 { margin: 0 0 16px; color: var(--acento); font-size: 10px; font-weight: 500; letter-spacing: 1.4px; text-transform: uppercase; }
+.about-index dl { margin: 0; }
+.about-index dl div { padding: 15px 0; border-top: 1px solid var(--about-line); }
+.about-index dt { font-size: 10px; color: var(--tenue); letter-spacing: .7px; text-transform: uppercase; margin-bottom: 7px; }
+.about-index dd { margin: 0; font-size: 13px; line-height: 1.6; overflow-wrap: anywhere; }
+.about-copy { padding: 26px 30px; min-width: 0; }
+.about-copy .about-lead { margin: 0 0 12px; font-family: var(--serif); font-size: 29px; line-height: 1.2; color: var(--texto); }
+.about-copy > p { margin: 0 0 21px; font-size: 13px; line-height: 1.75; }
+.about-purpose { border-top: 1px solid var(--about-line); }
+.about-purpose h3 { padding-top: 17px; margin-bottom: 12px; }
+.about-purpose > div { display: grid; grid-template-columns: minmax(94px,auto) 1fr; gap: 14px; padding: 11px 0; border-top: 1px solid var(--about-line); font-size: 12px; line-height: 1.7; }
+.about-purpose strong { font-weight: 550; color: var(--texto); overflow-wrap: anywhere; }
+.about-purpose span { color: var(--tenue); }
+.about-history { border-top: 1px solid var(--about-line); font-size: 12px; }
+.about-history summary { cursor: pointer; color: var(--acento); padding: 12px 0; font-weight: 500; }
+.about-history p { margin: 5px 0 8px; line-height: 1.65; }
+.about-history a { color: var(--acento); text-decoration: underline; }
+.about-copy > .about-note { font-size: 11px; color: var(--tenue); line-height: 1.7; margin: 14px 0 0; }
+.about-install { margin-top: 14px; padding: 7px 12px; border: 1px solid var(--about-line); background: var(--barra); cursor: pointer; }
+.about-links { display: grid; grid-template-columns: 1fr 1fr; border-top: 1px solid var(--about-line); }
+.about-links a { display: grid; grid-template-columns: 1fr auto; align-items: center; gap: 7px 12px; padding: 18px 24px; min-height: 78px; border-right: 1px solid var(--about-line); }
+.about-links a:last-child { border-right: 0; }
+.about-links a:hover { background: color-mix(in srgb, var(--acento) 6%, transparent); }
+.about-links span { grid-column: 1; color: var(--tenue); font-size: 10px; letter-spacing: 1px; text-transform: uppercase; }
+.about-links strong { grid-column: 1; color: var(--texto); font-size: 12px; font-weight: 500; overflow-wrap: anywhere; }
+.about-links b { grid-column: 2; grid-row: 1/3; color: var(--acento); font-weight: 400; font-size: 17px; }
+.about-spectrum { display: grid; grid-template-columns: repeat(5,1fr); height: 3px; }
+.about-spectrum i:nth-child(1) { background: #78938a; }
+.about-spectrum i:nth-child(2) { background: #af9c77; }
+.about-spectrum i:nth-child(3) { background: #658e98; }
+.about-spectrum i:nth-child(4) { background: #9c887a; }
+.about-spectrum i:nth-child(5) { background: #9ba783; }
+.about-dialog :focus-visible { outline: 2px solid var(--acento); outline-offset: -2px; }
+@media (max-width: 760px) {
+  .about-dialog { width: calc(100vw - 20px); max-height: calc(100dvh - 20px); }
+  .about-dialog .about-close { right: 9px; top: 12px; }
+  .about-header { grid-template-columns: 46px 1fr; gap: 12px; padding: 20px 46px 20px 18px; }
+  .about-project-icon { width: 46px; height: 46px; }
+  .about-heading h2 { font-size: 27px; }
+  .about-heading p { font-size: 8px; letter-spacing: .8px; }
+  .about-layout { grid-template-columns: 1fr; }
+  .about-index { padding: 18px; border-right: 0; border-bottom: 1px solid var(--about-line); }
+  .about-index h3 { display: none; }
+  .about-index dl { display: grid; grid-template-columns: 1fr 1fr; gap: 0 18px; }
+  .about-index dl div { padding: 10px 0; }
+  .about-index dl div:nth-child(-n+2) { border-top: 0; }
+  .about-index dd { font-size: 12px; }
+  .about-copy { padding: 21px 18px; }
+  .about-copy .about-lead { font-size: 27px; }
+  .about-purpose > div { grid-template-columns: minmax(86px,auto) 1fr; gap: 12px; }
+  .about-links a { padding: 15px 16px; min-height: 78px; gap: 6px; }
+}

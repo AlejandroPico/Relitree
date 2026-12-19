@@ -233,5 +233,21 @@
   "capasApariencia": "Appearance",
   "capasVisibilidad": "Visibility",
   "quitarEspacio": "Reclaim space",
-  "sinAgrupar": "No grouping"
+  "sinAgrupar": "No grouping",
+  "aboutProyecto": "Educational project",
+  "aboutElProyecto": "The project",
+  "aboutActualizacion": "Updated",
+  "aboutTradiciones": "Traditions",
+  "aboutLead": "A history of human beliefs.",
+  "aboutExplorar": "Explore Relitree",
+  "aboutArbol": "Tree",
+  "aboutArbolDesc": "Browse relationships of origin, kinship and influence between traditions.",
+  "aboutCronologia": "Timeline",
+  "aboutCronologiaDesc": "Compare territories, periods and the historical continuity of beliefs.",
+  "aboutEncDesc": "Read documented articles, photographs, diagrams and cross-references.",
+  "aboutHistorial": "Version history",
+  "aboutActual": "Swaminarayan, Ayyavazhi and completion of E39; redesigned About.",
+  "aboutAnterior": "Ramanandi tradition and Pushtimarg.",
+  "aboutHistorialCompleto": "View full history",
+  "aboutNota": "Independent educational project. Connections and dates represent historical interpretations; sources are detailed in the encyclopedia."
 }

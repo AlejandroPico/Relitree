@@ -1,5 +1,9 @@
 # Relitree
 
+**Versión 1.8.79**
+
+La entrega 39.6 completa E39 con Swaminarayan y Ayyavazhi: doce fichas de doce. Las dos nuevas fichas contienen 22.127 palabras de cuerpo, diez fotografías documentales con licencia y diez esquemas originales. Incluyen enlaces desde E01. El botón de información abre ahora un cuadro de Acerca de con el diseño editorial de Historicmap, adaptable a móvil y a los temas de Relitree.
+
 **Versión 1.8.78**
 
 La entrega 39.5 publica Tradición ramanandi y Pushtimarg. Recorre los linajes de Ramananda y Vallabha, sus doctrinas y prácticas, centros de peregrinación, controversias históricas y festividades. Incluye diez fotografías documentales con licencia y diez esquemas originales, además de referencias desde E01. E39 reúne diez fichas completas de doce.

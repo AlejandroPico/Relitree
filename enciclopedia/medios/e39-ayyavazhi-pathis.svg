@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="364" viewBox="0 0 960 364" role="img" aria-labelledby="tit desc">
+<title id="tit">Los Pancha Pathis</title><desc id="desc">Cinco centros primarios en la geografía de Kanyakumari; no es un mapa a escala ni una jerarquía civil</desc>
+<rect width="960" height="364" fill="#faf8f2"/>
+<text x="36" y="49" font-family="Georgia, serif" font-size="30" font-weight="400" fill="#8b8051">Los Pancha Pathis</text>
+<path d="M36 74L924 74" stroke="#8b8051" stroke-width="2"/>
+<text x="36" y="106" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#8b8051">SWAMITHOPE</text>
+<text x="244" y="106" font-family="Georgia, serif" font-size="21" font-weight="400" fill="#202b32">Centro principal</text>
+<text x="558" y="106" font-family="Arial, sans-serif" font-size="18" font-weight="400" fill="#384851">Tavam, Palliyarai y pozo sagrado.</text>
+<path d="M36 132L924 132" stroke="#c9cac1" stroke-width="1"/>
+<text x="36" y="159" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#8b8051">MUTTAPPATHI</text>
+<text x="244" y="159" font-family="Georgia, serif" font-size="21" font-weight="400" fill="#202b32">Memoria de la misión</text>
+<text x="558" y="159" font-family="Arial, sans-serif" font-size="18" font-weight="400" fill="#384851">Episodios de la encarnación y la costa.</text>
+<path d="M36 185L924 185" stroke="#c9cac1" stroke-width="1"/>
+<text x="36" y="212" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#8b8051">AMBALAPPATHI</text>
+<text x="244" y="212" font-family="Georgia, serif" font-size="21" font-weight="400" fill="#202b32">Potencias divinas</text>
+<text x="558" y="212" font-family="Arial, sans-serif" font-size="18" font-weight="400" fill="#384851">Integración en la misión de Vaikundar.</text>
+<path d="M36 238L924 238" stroke="#c9cac1" stroke-width="1"/>
+<text x="36" y="265" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#8b8051">POOPPATHI</text>
+<text x="244" y="265" font-family="Georgia, serif" font-size="21" font-weight="400" fill="#202b32">Unión divina</text>
+<text x="558" y="265" font-family="Arial, sans-serif" font-size="18" font-weight="400" fill="#384851">Relatos asociados con Bhoomadevi.</text>
+<path d="M36 291L924 291" stroke="#c9cac1" stroke-width="1"/>
+<text x="36" y="318" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#8b8051">VAKAIPPATHI</text>
+<text x="244" y="318" font-family="Georgia, serif" font-size="21" font-weight="400" fill="#202b32">Disciplina colectiva</text>
+<text x="558" y="318" font-family="Arial, sans-serif" font-size="18" font-weight="400" fill="#384851">Memoria de Thuvayal Thavasu.</text>
+</svg>

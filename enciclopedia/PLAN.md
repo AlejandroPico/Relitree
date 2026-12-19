@@ -656,7 +656,7 @@ Las primeras entregas cubren los movimientos judíos modernos. Los Saduceos se s
 
 **Entrega 34.3.** Las seis escuelas filosóficas, Templos y arquitectura sagrada, Festividades hindúes y Simbología hindú. Relitree 1.8.58. Cierra E34 con sus doce artículos completos. Actualizados los seis temas de E01.
 
-- [x] [Hinduismo (artículo principal, por épocas)](es/religiones/hinduismo.md). 11.102 palabras de cuerpo y 12 figuras documentadas.
+- [x] [Hinduismo (artículo principal, por épocas)](es/religiones/hinduismo.md). 11.155 palabras de cuerpo y 12 figuras documentadas.
 - [x] [Los Vedas](es/religiones/hinduismo/fundamentos/los-vedas.md). 5.259 palabras de cuerpo y 3 figuras documentadas.
 - [x] [Las Upanishads](es/religiones/hinduismo/fundamentos/las-upanishads.md). 5.241 palabras de cuerpo y 3 figuras documentadas.
 - [x] [El Mahabharata y la Bhagavad Gita](es/religiones/hinduismo/fundamentos/mahabharata-y-bhagavad-gita.md). 5.247 palabras de cuerpo y 3 figuras documentadas.
@@ -771,8 +771,10 @@ Las primeras entregas cubren los movimientos judíos modernos. Los Saduceos se s
 
 **Entrega 39.5.** Relitree 1.8.78. Diez de doce fichas completas. Tradición ramanandi y Pushtimarg aportan 21.719 palabras de cuerpo y 20 figuras (10 fotografías y 10 esquemas). Actualizados los seis temas comparativos de E01.
 
+**Entrega 39.6.** Relitree 1.8.79. Fase E39 completada: doce de doce fichas. Swaminarayan y Ayyavazhi aportan 22.127 palabras de cuerpo y 20 figuras (10 fotografías y 10 esquemas). Actualizados los seis temas comparativos de E01.
+
 - [x] [Lingayatismo](es/religiones/lingayat.md). 10.081 palabras de cuerpo y 10 figuras documentadas.
-- [x] [Vaishnavismo](es/religiones/visnuismo.md). 10.732 palabras de cuerpo y 10 figuras documentadas.
+- [x] [Vaishnavismo](es/religiones/visnuismo.md). 10.777 palabras de cuerpo y 10 figuras documentadas.
 - [x] [Movimiento bhakti](es/religiones/bhakti.md). 10.048 palabras de cuerpo y 10 figuras documentadas.
 - [x] [Tradición varkari](es/religiones/varkari.md). 10.578 palabras de cuerpo y 10 figuras documentadas.
 - [x] [Vaishnavismo gaudiya](es/religiones/gaudiya.md). 11.149 palabras de cuerpo y 10 figuras documentadas.
@@ -781,8 +783,8 @@ Las primeras entregas cubren los movimientos judíos modernos. Los Saduceos se s
 - [x] [Dvaita vedanta](es/religiones/dvaita.md). 11.125 palabras de cuerpo y 10 figuras documentadas.
 - [x] [Tradición ramanandi](es/religiones/ramanandi.md). 10.361 palabras de cuerpo y 10 figuras documentadas.
 - [x] [Pushtimarg](es/religiones/pushtimarg.md). 11.358 palabras de cuerpo y 10 figuras documentadas.
-- Swaminarayan (`swaminarayan`)
-- Ayyavazhi (`ayyavazhi`)
+- [x] [Swaminarayan](es/religiones/swaminarayan.md). 10.881 palabras de cuerpo y 10 figuras documentadas.
+- [x] [Ayyavazhi](es/religiones/ayyavazhi.md). 11.246 palabras de cuerpo y 10 figuras documentadas.
 
 ## Fase E40 · Hinduismo y sijismo · tradiciones (3/4)
 
@@ -796,7 +798,6 @@ Las primeras entregas cubren los movimientos judíos modernos. Los Saduceos se s
 - Brahmo Samaj (`brahmo`)
 - Arya Samaj (`arya-samaj`)
 - Religión del valle del Indo (`indo`)
-- Religión popular dravídica (`dravidica`)
 - Religión popular dravídica (`dravidica`)
 
 ## Fase E41 · Hinduismo y sijismo · tradiciones (4/4)

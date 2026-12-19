@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 7442
+palabras: 7527
 fuentes:
   - "https://academic.oup.com/book/50014/chapter-abstract/422709244"
   - "https://gretil.sub.uni-goettingen.de/gretil.htm"
@@ -471,6 +471,14 @@ fuentes:
   - "https://www.metmuseum.org/essays/poetic-allusions-in-the-rajput-and-pahari-painting-of-india"
   - "https://commons.wikimedia.org/wiki/File:Dwarkadhish_Kankroli.jpg"
   - "https://commons.wikimedia.org/wiki/File:Painter_at_work,_Nathdwara.jpg"
+  - "https://doi.org/10.1093/obo/9780195399318-0289"
+  - "https://www.cambridge.org/core/books/an-introduction-to-swaminarayan-hinduism/A49F573A17FFC89F88DBD7BB3F5D3774"
+  - "https://doi.org/10.1093/acprof:oso/9780199938704.003.0012"
+  - "https://doi.org/10.1093/acprof:oso/9780199463749.003.0010"
+  - "https://www.baps.org/global/explore/baps-activities/global-learn/what-is-hinduism/global-learn/swaminarayan-and-baps"
+  - "https://books.google.com/books?id=EMSkPAAACAAJ"
+  - "https://doi.org/10.26812/caste.v1i1.96"
+  - "https://ayyavazhi.org/social-reforms/"
 ---
 
 # Simbología religiosa comparada
@@ -1055,6 +1063,12 @@ El *vajra* identifica la victoria de [[hinduismo/deidades-ii/indra-y-los-dioses-
 
 Los relieves de Varāha en Udayagiri y del templo de Deogarh permiten estudiar cómo cambia una imagen al pasar de un abrigo tallado en roca a los muros de un santuario exento. [[hinduismo/fundamentos/hinduismo-clasico|Hinduismo clásico]] presenta ambos conjuntos y sus referencias visuales. [414, 415, 416, 417]
 
+## Tilak, chandlo, loto y llama
+
+En [[swaminarayan|Swaminarayan]] son frecuentes el tilak vertical y el chandlo circular y la kanthi de tulasi; la instalación conjunta de Akshar y Purushottam expresa la doctrina particular de BAPS. No todos los centros de la sampradaya presentan idéntica disposición icónica. [458, 459, 460, 461, 462]
+
+El loto con llama, el namam frontal y el espejo en el culto de [[ayyavazhi|Ayyavazhi]] permiten entender la presencia divina y la dignidad del devoto en relación con su historia. La colocación de un símbolo por sí sola no determina la filiación de una persona. [463, 464, 465]
+
 ## Sita-Ram, Shrinathji y las imágenes de servicio
 
 En [[ramanandi|Tradición ramanandi]], el arco de Rama, la pareja Sita-Ram y la figura de Hanuman permiten distinguir significados dentro de un mismo conjunto de culto. El tilaka frontal vertical posee variantes y no certifica por sí solo la afiliación de quien lo lleva. [447, 448, 449, 450, 451]
@@ -1595,3 +1609,11 @@ En [[sijismo/estudios/practicas-y-festividades-sijs|Prácticas y festividades si
 455. The Metropolitan Museum of Art. [Poetic Allusions in the Rajput and Pahari Painting of India](https://www.metmuseum.org/essays/poetic-allusions-in-the-rajput-and-pahari-painting-of-india).
 456. History quester, Wikimedia Commons. [Fotografía de la representación de Dwarkadhish de Kankroli](https://commons.wikimedia.org/wiki/File:Dwarkadhish_Kankroli.jpg).
 457. Prakhar Amba, Wikimedia Commons. [Fotografía de un pintor de Nathdwara (2003)](https://commons.wikimedia.org/wiki/File:Painter_at_work,_Nathdwara.jpg).
+458. Avni Chag y Bhakti Mamtora. [Swaminarayan, Oxford Bibliographies (2024)](https://doi.org/10.1093/obo/9780195399318-0289).
+459. Raymond Brady Williams. [An Introduction to Swaminarayan Hinduism, tercera edición (2018)](https://www.cambridge.org/core/books/an-introduction-to-swaminarayan-hinduism/A49F573A17FFC89F88DBD7BB3F5D3774).
+460. Hanna H. Kim. [Svāminārāyaṇa: Bhaktiyoga and the Akṣarabrahman Guru (2013)](https://doi.org/10.1093/acprof:oso/9780199938704.003.0012).
+461. Smit Gadhia. [Akshara and Its Four Forms in Swaminarayan’s Doctrine (2016)](https://doi.org/10.1093/acprof:oso/9780199463749.003.0010).
+462. BAPS. [Swaminarayan and BAPS (exposición doctrinal propia)](https://www.baps.org/global/explore/baps-activities/global-learn/what-is-hinduism/global-learn/swaminarayan-and-baps).
+463. G. Patrick. [Religion and Subaltern Agency: A Case-study of Ayyā Val̲i (2003)](https://books.google.com/books?id=EMSkPAAACAAJ).
+464. Vivek V. Narayan. [Mirrors of the Soul: Performative Egalitarianisms and Genealogies of the Human in Colonial-era Travancore, 1854–1927 (2020)](https://doi.org/10.26812/caste.v1i1.96).
+465. Ayyavazhi.org. [Social Reforms (memoria confesional)](https://ayyavazhi.org/social-reforms/).

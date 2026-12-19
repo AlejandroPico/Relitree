@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 7433
+palabras: 7514
 fuentes:
   - "https://fid4sa-repository.ub.uni-heidelberg.de/110/1/VedicCanon_1997.pdf"
   - "https://ich.unesco.org/en/RL/vedic-chanting-00062"
@@ -582,6 +582,15 @@ fuentes:
   - "https://academic.oup.com/book/25385/chapter-abstract/192491028"
   - "https://upload.wikimedia.org/wikipedia/commons/0/0c/The_Bombay_Gazette%2C_29_April_1862_%28IA_dli.granth.21509%29.pdf"
   - "https://www.academia.edu/6412719/Luther_in_the_Tropics_Karsandas_Mulji_and_the_Colonial_Reformation_of_Hinduism_Journal_of_the_American_Academy_of_Religion_"
+  - "https://www.cambridge.org/core/books/an-introduction-to-swaminarayan-hinduism/A49F573A17FFC89F88DBD7BB3F5D3774"
+  - "https://doi.org/10.1093/acprof:oso/9780199463749.003.0001"
+  - "https://doi.org/10.1093/acprof:oso/9780199463749.003.0004"
+  - "https://academic.oup.com/jaar/article-abstract/91/1/14/7408048"
+  - "https://doi.org/10.5958/2231-4555.2018.00008.6"
+  - "https://books.google.com/books?id=EMSkPAAACAAJ"
+  - "https://digitalcommons.butler.edu/jhcs/vol29/iss1/7/"
+  - "https://nidan.ukzn.ac.za/wp-content/uploads/2022/10/Nidan-Volume-26-July-2014_2-min.pdf#page=77"
+  - "https://doi.org/10.26812/caste.v1i1.96"
 ---
 
 # Historia del estudio de las religiones
@@ -1163,6 +1172,12 @@ La edición crítica del [[hinduismo/fundamentos/mahabharata-y-bhagavad-gita|Mah
 ## Testimonios, categorías y comparaciones en el hinduismo
 
 La edición crítica de [[hinduismo/fundamentos/el-ramayana|El Ramayana]], los manuscritos de [[hinduismo/fundamentos/los-puranas|Los Puranas]] y las fuentes de [[hinduismo/fundamentos/castas-y-varnas|Castas y varnas]] ilustran tres problemas de método. Una variante textual depende de su testimonio. Un pasaje de una compilación necesita fecharse por separado. Una regla jerárquica se coteja con archivos y experiencias situadas para valorar sus efectos históricos. [410, 411, 412, 413, 414, 415]
+
+### Tradiciones emergentes en el siglo XIX
+
+Williams, Mallison y Patel estudian la formación de [[swaminarayan|Swaminarayan]] en la época de reorganización del poder regional, junto a la expansión de la Compañía de las Indias Orientales. La investigación distingue la memoria confesional, los documentos de autoridad y las condiciones sociales de la reforma. [561, 562, 563, 564, 565]
+
+Patrick, Ponniah y Narayan examinan [[ayyavazhi|Ayyavazhi]] desde la agencia de los grupos subordinados, el significado de Kali y las prácticas de dignidad y reconocimiento en Travancore. Su clasificación religiosa no debe imponerse a todos los seguidores. [566, 567, 568, 569]
 
 ### Genealogías, hagiografías y autoridad pública
 
@@ -1831,3 +1846,12 @@ El estudio del [[sijismo/estudios/el-guru-granth-sahib|Gurú Granth Sahib]] ampl
 558. Shandip Saha. [Muslims as Devotees and Outsiders: Attitudes toward Muslims in the Vārtā Literature of the Vallabha Sampradāya](https://academic.oup.com/book/25385/chapter-abstract/192491028).
 559. The Bombay Gazette. [The Maharajah Libel Case: Judgment, 29 abril 1862 (fuente histórica)](https://upload.wikimedia.org/wikipedia/commons/0/0c/The_Bombay_Gazette%2C_29_April_1862_%28IA_dli.granth.21509%29.pdf).
 560. Barton Scott. [Luther in the Tropics: Karsandas Mulji and the Colonial “Reformation” of Hinduism](https://www.academia.edu/6412719/Luther_in_the_Tropics_Karsandas_Mulji_and_the_Colonial_Reformation_of_Hinduism_Journal_of_the_American_Academy_of_Religion_).
+561. Raymond Brady Williams. [An Introduction to Swaminarayan Hinduism, tercera edición (2018)](https://www.cambridge.org/core/books/an-introduction-to-swaminarayan-hinduism/A49F573A17FFC89F88DBD7BB3F5D3774).
+562. Raymond Brady Williams. [Introduction to History, Swaminarayan Hinduism: Tradition, Adaptation, and Identity (2016)](https://doi.org/10.1093/acprof:oso/9780199463749.003.0001).
+563. Françoise Mallison. [Gujarati Socio-religious Context of Swaminarayan Devotion and Doctrine (2016)](https://doi.org/10.1093/acprof:oso/9780199463749.003.0004).
+564. Shruti Patel. [Networks of Power in the Nineteenth Century: The Sampradaya, Princely States and Company Rule (2023)](https://academic.oup.com/jaar/article-abstract/91/1/14/7408048).
+565. Shailaja Menon. [The Swaminarayan Sect: Contested Reforms (2018)](https://doi.org/10.5958/2231-4555.2018.00008.6).
+566. G. Patrick. [Religion and Subaltern Agency: A Case-study of Ayyā Val̲i (2003)](https://books.google.com/books?id=EMSkPAAACAAJ).
+567. James Ponniah. [Agency in the Subaltern Encounter of Evil (2016)](https://digitalcommons.butler.edu/jhcs/vol29/iss1/7/).
+568. James Ponniah. [Alternative Discourses of Kali Yuga in Ayyā Vaḷi (2014), Niḍān 26(1), pp. 65–87](https://nidan.ukzn.ac.za/wp-content/uploads/2022/10/Nidan-Volume-26-July-2014_2-min.pdf#page=77).
+569. Vivek V. Narayan. [Mirrors of the Soul: Performative Egalitarianisms and Genealogies of the Human in Colonial-era Travancore, 1854–1927 (2020)](https://doi.org/10.26812/caste.v1i1.96).

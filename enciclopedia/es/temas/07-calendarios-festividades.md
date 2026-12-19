@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 7157
+palabras: 7215
 fuentes:
   - "https://books.google.com/books?vid=ISBN0521438780"
   - "https://academic.oup.com/book/36659"
@@ -427,6 +427,12 @@ fuentes:
   - "https://artsandculture.google.com/story/6gVBMaDSAPGtIw"
   - "https://www.nathdwaratemple.org/"
   - "https://www.nathdwaratemple.org/Upload/ContentImages/AdmnReport%202010-2011.pdf"
+  - "https://doi.org/10.1093/obo/9780195399318-0289"
+  - "https://www.cambridge.org/core/books/an-introduction-to-swaminarayan-hinduism/A49F573A17FFC89F88DBD7BB3F5D3774"
+  - "https://www.baps.org/About-BAPS/WhoWeAre/HistoryandMilestones.aspx"
+  - "https://ayyavazhi.org/pancha-pathis/"
+  - "https://zenodo.org/records/6433432"
+  - "https://ayyavazhi.org/festivals/"
 ---
 
 # Calendarios y festividades del mundo
@@ -995,6 +1001,12 @@ En los calendarios del [[hinduismo|hinduismo]], el *tithi* es una unidad definid
 
 [[hinduismo/fundamentos/hinduismo-clasico|Hinduismo clásico]] compara cómputos conservados en la carta de Pune y en la inscripción del templo solar de Mandsaur. Distingue la fecha consignada para una donación o reparación de las fechas que ordenan una secuencia ritual. [314, 383, 384, 385]
 
+### Rama Navami, Annakut y Ayya Vaikunda Avataram
+
+[[swaminarayan|Swaminarayan]] recuerda al fundador en Rama Navami y celebra Janmashtami, Annakut y aniversarios de templos y maestros. Los días civiles cambian según el calendario lunisolar. [416, 417, 418]
+
+[[ayyavazhi|Ayyavazhi]] conmemora la manifestación de Vaikundar el 20 del mes tamil Masi; las peregrinaciones hacia Swamithope reúnen a devotos de diversos lugares. Los ciclos de elevación de bandera y recitación poseen calendarios locales. [419, 420, 421]
+
 ### Rama Navami, Ramlila y el año litúrgico de Krishna
 
 [[ramanandi|Tradición ramanandi]] relaciona Rama Navami con el nacimiento de Rama, Vivaha Panchami con la boda de Sita y Rama y Ramlila con la representación de la epopeya. Los akharas vaishnavas participan también en reuniones del Kumbh Mela, compartidas por distintas órdenes y peregrinos. [315, 408, 409, 410]
@@ -1514,3 +1526,9 @@ La proclamación de Ranjit Singh como maharajá en 1801 ofrece un uso político 
 413. Museum of Art & Photography. [The Pichwai Tradition: Tapestries of Krishna](https://artsandculture.google.com/story/6gVBMaDSAPGtIw).
 414. Shrinathji Temple Board. [Sitio institucional del templo de Nathdwara: historia, darshan y festividades](https://www.nathdwaratemple.org/).
 415. Shrinathji Temple Board. [Informe administrativo 2010–2011: ocho darshans](https://www.nathdwaratemple.org/Upload/ContentImages/AdmnReport%202010-2011.pdf).
+416. Avni Chag y Bhakti Mamtora. [Swaminarayan, Oxford Bibliographies (2024)](https://doi.org/10.1093/obo/9780195399318-0289).
+417. Raymond Brady Williams. [An Introduction to Swaminarayan Hinduism, tercera edición (2018)](https://www.cambridge.org/core/books/an-introduction-to-swaminarayan-hinduism/A49F573A17FFC89F88DBD7BB3F5D3774).
+418. BAPS. [History and Milestones (cronología institucional)](https://www.baps.org/About-BAPS/WhoWeAre/HistoryandMilestones.aspx).
+419. Ayyavazhi.org. [Pancha Pathis (información confesional)](https://ayyavazhi.org/pancha-pathis/).
+420. Zenodo. [Ayya Vaikundar Avatharam (2022)](https://zenodo.org/records/6433432).
+421. Ayyavazhi.org. [Festivals (fuente confesional)](https://ayyavazhi.org/festivals/).

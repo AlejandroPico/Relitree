@@ -4,6 +4,14 @@ El registro de entregas recoge el trabajo incorporado. Las fases pendientes deta
 
 ## Registro de entregas
 
+- [x] Relitree 1.8.79. Entrega 39.6: [Swaminarayan](enciclopedia/es/religiones/swaminarayan.md) y [Ayyavazhi](enciclopedia/es/religiones/ayyavazhi.md). Doce de doce fichas de E39, 22.127 palabras de cuerpo nuevas, 10 fotografías y 10 esquemas.
+  - E01, textos y símbolos. Vachanamrut, Shikshapatri, Akilam, Arul Nool, tilak, chandlo, namam, loto y llama.
+  - E01, calendario y mapa. Swaminarayan Jayanti, Annakut, Ayya Vaikunda Avataram, Gujarat, diásporas y Travancore.
+  - E01, historia y glosario. Reformas, agencia social, satsang, gadi, pathi, thangal y Dharma Yukam.
+  - Acerca de adopta el modelo editorial de Historicmap, con diálogo modal, temas y siete idiomas.
+  - E39 cerrada. La siguiente fase es E40; corregida la línea duplicada de Religión popular dravídica en el plan.
+
+
 - [x] Relitree 1.8.78. Entrega 39.5, con [Tradición ramanandi](enciclopedia/es/religiones/ramanandi.md) y [Pushtimarg](enciclopedia/es/religiones/pushtimarg.md). Diez de doce fichas de E39, 21.719 palabras de cuerpo nuevas, 10 fotografías y 10 esquemas.
   - E01, textos y símbolos. Bhaktamal, Ramcharitmanas, escritos de Vallabha, Sita-Ram y las formas de Krishna.
   - E01, calendario y mapa. Rama Navami, Ramlila, ocho darshans, Annakut, centros monásticos y havelis.

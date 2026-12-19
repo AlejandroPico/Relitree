@@ -191,8 +191,8 @@
  },
  "ayyavazhi": {
   "nombre": "Ayyavazhi",
-  "alias": [],
-  "resumen": "Tradición del sur de la India nacida de las enseñanzas de Ayya Vaikundar."
+  "alias": ["Ayyā Vaḻi", "Ayya Vazhi", "Ayyavali", "அய்யாவழி", "Ayya Vaikundar", "Vaikuntar", "Vaigundar", "Muthukutty", "Akilattirattu Ammanai", "Akilam"],
+  "resumen": "Tradición religiosa tamil surgida en el sur de Travancore en el siglo XIX en torno a Ayya Vaikundar, la derrota de Kali y la esperanza de Dharma Yukam; su clasificación como religión diferenciada o tradición hindú es discutida."
  },
  "babilonica": {
   "nombre": "Religión babilónica",
@@ -1407,8 +1407,8 @@
  },
  "swaminarayan": {
   "nombre": "Swaminarayan",
-  "alias": [],
-  "resumen": "Movimiento devocional y reformista del Guyarat."
+  "alias": ["Svāminārāyaṇa", "Swaminarayan Sampradaya", "Sahajanand Swami", "Ghanshyam", "Nilkanth Varni", "BAPS", "Akshar Purushottam", "Akshar-Purushottam Darshan", "Uddhav Sampradaya"],
+  "resumen": "Tradición vaishnava surgida en Gujarat a comienzos del siglo XIX en torno a Sahajanand Swami, con disciplina ética, culto, dos gadis históricas y otras sucesiones como BAPS."
  },
  "swedenborg": {
   "nombre": "Nueva Iglesia (swedenborgianismo)",

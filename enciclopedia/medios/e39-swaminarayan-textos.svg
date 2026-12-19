@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="364" viewBox="0 0 960 364" role="img" aria-labelledby="tit desc">
+<title id="tit">Escrituras y géneros de enseñanza</title><desc id="desc">Textos centrales y colecciones de discursos diferenciados por su función</desc>
+<rect width="960" height="364" fill="#faf8f2"/>
+<text x="36" y="49" font-family="Georgia, serif" font-size="30" font-weight="400" fill="#a36e3e">Escrituras y géneros de enseñanza</text>
+<path d="M36 74L924 74" stroke="#a36e3e" stroke-width="2"/>
+<text x="36" y="106" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#a36e3e">VACANAMRUT</text>
+<text x="244" y="106" font-family="Georgia, serif" font-size="21" font-weight="400" fill="#202b32">Discursos</text>
+<text x="558" y="106" font-family="Arial, sans-serif" font-size="18" font-weight="400" fill="#384851">Recopilación de 1819–1829.</text>
+<path d="M36 132L924 132" stroke="#c9cac1" stroke-width="1"/>
+<text x="36" y="159" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#a36e3e">SHIKSHAPATRI</text>
+<text x="244" y="159" font-family="Georgia, serif" font-size="21" font-weight="400" fill="#202b32">Instrucciones</text>
+<text x="558" y="159" font-family="Arial, sans-serif" font-size="18" font-weight="400" fill="#384851">212 versos, compuestos en 1826.</text>
+<path d="M36 185L924 185" stroke="#c9cac1" stroke-width="1"/>
+<text x="36" y="212" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#a36e3e">SWAMINI VATO</text>
+<text x="244" y="212" font-family="Georgia, serif" font-size="21" font-weight="400" fill="#202b32">Palabras de Gunatitanand</text>
+<text x="558" y="212" font-family="Arial, sans-serif" font-size="18" font-weight="400" fill="#384851">Relieve particular en BAPS.</text>
+<path d="M36 238L924 238" stroke="#c9cac1" stroke-width="1"/>
+<text x="36" y="265" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#a36e3e">LITERATURA</text>
+<text x="244" y="265" font-family="Georgia, serif" font-size="21" font-weight="400" fill="#202b32">Biografías y poemas</text>
+<text x="558" y="265" font-family="Arial, sans-serif" font-size="18" font-weight="400" fill="#384851">Memoria, instrucción y canto.</text>
+<path d="M36 291L924 291" stroke="#c9cac1" stroke-width="1"/>
+<text x="36" y="318" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#a36e3e">VEDANTA</text>
+<text x="244" y="318" font-family="Georgia, serif" font-size="21" font-weight="400" fill="#202b32">Fuentes anteriores</text>
+<text x="558" y="318" font-family="Arial, sans-serif" font-size="18" font-weight="400" fill="#384851">Gita, Upanishad y Bhagavata Purana.</text>
+</svg>

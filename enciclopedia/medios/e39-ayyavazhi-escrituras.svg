@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="349" viewBox="0 0 960 349" role="img" aria-labelledby="tit desc">
+<title id="tit">Dos corpus centrales</title><desc id="desc">Los relatos y oraciones se explican mutuamente; existen variantes de transmisión</desc>
+<rect width="960" height="349" fill="#faf8f2"/>
+<text x="36" y="49" font-family="Georgia, serif" font-size="30" font-weight="400" fill="#8b8051">Dos corpus centrales</text>
+<path d="M36 74L924 74" stroke="#8b8051" stroke-width="2"/>
+<text x="36" y="106" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#8b8051">AKILAM</text>
+<text x="244" y="106" font-family="Georgia, serif" font-size="21" font-weight="400" fill="#202b32">Akilattirattu Ammanai</text>
+<text x="558" y="106" font-family="Arial, sans-serif" font-size="18" font-weight="400" fill="#384851">Historia cósmica y misión de</text>
+<text x="558" y="129" font-family="Arial, sans-serif" font-size="18" font-weight="400" fill="#384851">Vaikundar.</text>
+<path d="M36 151L924 151" stroke="#c9cac1" stroke-width="1"/>
+<text x="36" y="178" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#8b8051">ARUL NOOL</text>
+<text x="244" y="178" font-family="Georgia, serif" font-size="21" font-weight="400" fill="#202b32">Colección de enseñanzas</text>
+<text x="558" y="178" font-family="Arial, sans-serif" font-size="18" font-weight="400" fill="#384851">Oraciones, instrucciones y mensajes</text>
+<text x="558" y="201" font-family="Arial, sans-serif" font-size="18" font-weight="400" fill="#384851">religiosos.</text>
+<path d="M36 223L924 223" stroke="#c9cac1" stroke-width="1"/>
+<text x="36" y="250" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#8b8051">RECITACIÓN</text>
+<text x="244" y="250" font-family="Georgia, serif" font-size="21" font-weight="400" fill="#202b32">Lectura pública</text>
+<text x="558" y="250" font-family="Arial, sans-serif" font-size="18" font-weight="400" fill="#384851">La escucha reúne a la comunidad.</text>
+<path d="M36 276L924 276" stroke="#c9cac1" stroke-width="1"/>
+<text x="36" y="303" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#8b8051">INTERPRETACIÓN</text>
+<text x="244" y="303" font-family="Georgia, serif" font-size="21" font-weight="400" fill="#202b32">Maestros y lectores</text>
+<text x="558" y="303" font-family="Arial, sans-serif" font-size="18" font-weight="400" fill="#384851">Explican pasajes y contextos.</text>
+</svg>
