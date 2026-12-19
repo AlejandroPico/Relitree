@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 7327
+palabras: 7416
 fuentes:
   - "https://www.pewresearch.org/religion/2025/06/09/hindu-population-change/"
   - "https://pluralism.org/hinduism"
@@ -487,6 +487,16 @@ fuentes:
   - "https://karnatakatourism.org/en/events/udupi-paryaya-festival/"
   - "https://shrikrishnamatha.org/history"
   - "https://www.srsmatha.org/mathahistory.php"
+  - "https://www.cambridge.org/core/journals/modern-asian-studies/article/reinventing-ramanand-caste-and-history-in-gangetic-india/C83D7F1B4785742DDA9A087CC49B5505"
+  - "https://soas-repository.worktribe.com/output/422508"
+  - "https://www.routledge.com/Gods-on-Earth-The-Management-of-Religious-Experience-and-Identity-in-a-North-Indian-Pilgrimage-Centre/van-der-Veer/p/book/9781003136163"
+  - "https://www.tourism.rajasthan.gov.in/jaipur.html"
+  - "https://trade.ntb.gov.np/tourist-destination/janakput"
+  - "https://chitrakoot.nic.in/places-of-interest/"
+  - "https://www.philtar.ac.uk/encyclopedia/hindu/devot/vallab.html"
+  - "https://digital.soas.ac.uk/content/AA/00/00/03/01/00001/PDF_TXT.pdf"
+  - "https://academic.oup.com/book/44843"
+  - "https://asia.si.edu/whats-on/blog/posts/from-india-to-america-pushtimarg-as-a-global-religion/"
 ---
 
 # Mapa religioso actual: demografía y tendencias
@@ -1044,6 +1054,12 @@ Las prácticas de recitación descritas en [[vedica|Religión védica]] se docum
 El alcance contemporáneo del yoga se documenta mediante centros de enseñanza, traducciones y estudios de práctica. La ficha de Patrimonio Cultural Inmaterial de 2016 registra una tradición amplia. [[yoga|Yoga clásico]] sitúa el tratado de Patañjali en su cronología y distingue su recepción de otros repertorios practicados hoy. [438, 439, 440, 441, 442]
 
 La distribución histórica de los cultos se estudia con testimonios fechados. [[hinduismo/fundamentos/hinduismo-clasico|Hinduismo clásico]] compara qué puede documentar una dedicatoria en Besnagar, una concesión en Pune y una inscripción de gremio en Mandsaur. [443, 444, 445, 446, 447]
+
+### Redes del culto a Rama y Krishna
+
+Los centros de [[ramanandi|Tradición ramanandi]] se extienden por el norte de India y sus áreas de influencia: Varanasi, Ayodhya y Galta, además de los vínculos de peregrinación con Chitrakoot y Janakpur en Nepal. La amplitud del culto regional a Rama no equivale al número de iniciados ramanandis. [470, 471, 472, 473, 474, 475]
+
+La implantación del [[pushtimarg|Pushtimarg]] incluye Braj, Nathdwara, Gujarat y comunidades de la diáspora; la transmisión hereditaria de los preceptores y el servicio doméstico ayudan a entender sus redes. Un directorio de santuarios no proporciona por sí solo una cifra mundial de fieles. [476, 477, 478, 479]
 
 ### Redes de templos y maṭhas del sur de India
 
@@ -1616,3 +1632,13 @@ El [[sijismo/estudios/el-templo-dorado|Templo Dorado]] es un centro de culto sit
 467. Karnataka Tourism. [Udupi Paryaya Festival](https://karnatakatourism.org/en/events/udupi-paryaya-festival/).
 468. Udupi Shri Krishna Matha. [Historia institucional y los ocho mathas](https://shrikrishnamatha.org/history).
 469. Sri Raghavendra Swamy Matha. [Historia y linaje de Mantralayam](https://www.srsmatha.org/mathahistory.php).
+470. William R. Pinch. [Reinventing Ramanand: Caste and History in Gangetic India (1996)](https://www.cambridge.org/core/journals/modern-asian-studies/article/reinventing-ramanand-caste-and-history-in-gangetic-india/C83D7F1B4785742DDA9A087CC49B5505).
+471. Daniela Bevilacqua. [Modern Hindu Traditionalism in Contemporary India: The Śrī Maṭh and the Jagadguru Rāmānandācārya (2018)](https://soas-repository.worktribe.com/output/422508).
+472. Peter van der Veer. [Gods on Earth: The Management of Religious Experience and Identity in a North Indian Pilgrimage Centre (1988)](https://www.routledge.com/Gods-on-Earth-The-Management-of-Religious-Experience-and-Identity-in-a-North-Indian-Pilgrimage-Centre/van-der-Veer/p/book/9781003136163).
+473. Gobierno de Rajasthan. [Jaipur: Galtaji](https://www.tourism.rajasthan.gov.in/jaipur.html).
+474. Nepal Tourism Board. [Janakpur](https://trade.ntb.gov.np/tourist-destination/janakput).
+475. Gobierno de Uttar Pradesh, distrito de Chitrakoot. [Places of Interest: Ram Ghat y Kamadgiri](https://chitrakoot.nic.in/places-of-interest/).
+476. PHILTAR, University of Cumbria. [Vallabhas: doctrina, historia y centros](https://www.philtar.ac.uk/encyclopedia/hindu/devot/vallab.html).
+477. Alan W. Entwistle. [Braj: Centre of Krishna Pilgrimage (1987), edición digital SOAS](https://digital.soas.ac.uk/content/AA/00/00/03/01/00001/PDF_TXT.pdf).
+478. Emilia Bachrach. [Religious Reading and Everyday Lives in Devotional Hinduism (2022)](https://academic.oup.com/book/44843).
+479. Allen Richardson, Smithsonian Institution. [From India to America: Pushtimarg as a Global Religion](https://asia.si.edu/whats-on/blog/posts/from-india-to-america-pushtimarg-as-a-global-religion/).

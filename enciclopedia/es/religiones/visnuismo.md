@@ -1,7 +1,7 @@
 ---
 estado: completo
 fase: E39
-palabras: 10677
+palabras: 10732
 ficha_resumen: {"Centro del culto": "Vishnu, Krishna, Rama y otras formas divinas", "Textos": "Vedas, epopeyas, Purāṇas y repertorios rituales", "Escuelas": "Sri vaishnavismo, Dvaita y tradiciones regionales", "Prácticas": "Bhakti, pūjā, recitación y peregrinación"}
 fuentes:
   - "https://academic.oup.com/reference/62357/reference-article-abstract/554505118"
@@ -64,6 +64,12 @@ fuentes:
   - "https://ebooks.inflibnet.ac.in/icp03/chapter/visistadvaita/"
   - "https://www.routledge.com/self-surrender-prapatti-to-god-in-shrivaishnavism-tamil-cats-or-sanskrit/raman/p/book/9780415391856"
   - "https://www.routledge.com/An-Introduction-to-Madhva-Vedanta/Sarma/p/book/9781315262666"
+  - "https://soas-repository.worktribe.com/output/422508"
+  - "https://www.routledge.com/Gods-on-Earth-The-Management-of-Religious-Experience-and-Identity-in-a-North-Indian-Pilgrimage-Centre/van-der-Veer/p/book/9781003136163"
+  - "https://escholarship.org/uc/item/5mf8v9nj"
+  - "https://ebooks.inflibnet.ac.in/icp03/chapter/bhakti-vedanta-of-vallabha-and-sri-krsna-caitanya/"
+  - "https://www.philtar.ac.uk/encyclopedia/hindu/devot/vallab.html"
+  - "https://publishing.cdlib.org/ucpressebooks/public/book/divine-passions-the-social-construction-of-emotion-in-india.html"
 ---
 
 # Vaishnavismo
@@ -165,6 +171,8 @@ La clasificación de nueve modos de devoción en *Bhāgavata Purāṇa* 7.5.23�
 En la tradición de [[gaudiya|Vaishnavismo gaudiya]], Krishna se interpreta como Bhagavan mismo, y la relación de Radha con Krishna es paradigmática de la devoción. En [[iskcon|Hare Krishna (ISKCON)]] puede seguirse cómo una organización contemporánea del linaje gaudiya emplea la recitación, los libros y el culto para desarrollar su misión internacional. [53, 54, 55, 56, 57]
 
 Dentro de las tradiciones vaishnavas, [[sri-vaishnavismo|Sri vaishnavismo]] articula la dependencia de las almas y el mundo mediante la unidad cualificada de Brahman, y [[dvaita|Dvaita vedanta]] subraya sus diferencias reales respecto a Vishnu. Ambas desarrollan la devoción y la gracia, pero no comparten una única ontología. [16, 17, 58, 59, 60]
+
+En la [[ramanandi|Tradición ramanandi]], la entrega al Señor toma forma en el nombre y el culto a Sita-Ram y en variadas orientaciones de renuncia y contemplación afectiva. El [[pushtimarg|Pushtimarg]] interpreta la gracia como nutrición de la devoción, cultiva la sevá y organiza la transmisión de autoridad en las familias de los preceptores vinculadas a Vallabha. [21, 61, 62, 63, 64, 65, 66]
 
 ## Formas de presencia según los repertorios rituales
 
@@ -459,3 +467,9 @@ La diversidad de textos, formas de enseñanza y manifestaciones de Vishnu explic
 58. INFLIBNET Centre. [Viśiṣṭādvaita, Indian Religion and Philosophy](https://ebooks.inflibnet.ac.in/icp03/chapter/visistadvaita/).
 59. Srilata Raman. [Self-Surrender (prapatti) to God in Shrivaishnavism (2007)](https://www.routledge.com/self-surrender-prapatti-to-god-in-shrivaishnavism-tamil-cats-or-sanskrit/raman/p/book/9780415391856).
 60. Deepak Sarma. [An Introduction to Madhva Vedanta (2003)](https://www.routledge.com/An-Introduction-to-Madhva-Vedanta/Sarma/p/book/9781315262666).
+61. Daniela Bevilacqua. [Modern Hindu Traditionalism in Contemporary India: The Śrī Maṭh and the Jagadguru Rāmānandācārya (2018)](https://soas-repository.worktribe.com/output/422508).
+62. Peter van der Veer. [Gods on Earth: The Management of Religious Experience and Identity in a North Indian Pilgrimage Centre (1988)](https://www.routledge.com/Gods-on-Earth-The-Management-of-Religious-Experience-and-Identity-in-a-North-Indian-Pilgrimage-Centre/van-der-Veer/p/book/9781003136163).
+63. Hunter John Hill. [Siddhānt Paṭal: A Foundation Text of Rāmānandī ‘Yogic Asceticism’ (2025)](https://escholarship.org/uc/item/5mf8v9nj).
+64. T. Seshasayee, INFLIBNET. [Bhakti Vedānta of Vallabha and Śrī Kṛṣṇa Caitanya](https://ebooks.inflibnet.ac.in/icp03/chapter/bhakti-vedanta-of-vallabha-and-sri-krsna-caitanya/).
+65. PHILTAR, University of Cumbria. [Vallabhas: doctrina, historia y centros](https://www.philtar.ac.uk/encyclopedia/hindu/devot/vallab.html).
+66. Owen M. Lynch (ed.). [Divine Passions: The Social Construction of Emotion in India (1990)](https://publishing.cdlib.org/ucpressebooks/public/book/divine-passions-the-social-construction-of-emotion-in-india.html).

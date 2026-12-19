@@ -2359,13 +2359,13 @@
  },
  "ramanandi": {
   "nombre": "Tradición ramanandi",
-  "alias": [],
-  "resumen": "La mayor orden ascética de la India, devota de Rama."
+  "alias": ["Ramanandi", "Rāmānandī", "Ramanandi Sampradaya", "Ramananda", "Rāmānanda", "Ramanandacharya", "Bairagi", "Vairagi", "Sita-Ram"],
+  "resumen": "Tradición vaishnava del norte de India vinculada a Ramananda, centrada en Sita y Rama, la entrega devocional y una extensa red de linajes ascéticos y templos."
  },
  "pushtimarg": {
   "nombre": "Pushtimarg",
-  "alias": [],
-  "resumen": "«Camino de la gracia» de Vallabha, centrado en Krishna niño."
+  "alias": ["Pushti Marg", "Puṣṭimārga", "Pushti Marga", "Vallabha Sampradaya", "Vallabhacharya", "Vallabha", "Śuddhādvaita", "Shuddhadvaita", "Shrinathji", "Nathdwara"],
+  "resumen": "Camino vaishnava de la gracia fundado por Vallabha, basado en la no dualidad pura, el servicio amoroso a Krishna niño y linajes hereditarios de preceptores."
  },
  "kabir-panth": {
   "nombre": "Kabir Panth",

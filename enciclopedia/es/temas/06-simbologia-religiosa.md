@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 7349
+palabras: 7442
 fuentes:
   - "https://academic.oup.com/book/50014/chapter-abstract/422709244"
   - "https://gretil.sub.uni-goettingen.de/gretil.htm"
@@ -460,6 +460,17 @@ fuentes:
   - "https://shrikrishnamatha.org/history"
   - "https://www.udupitourism.com/explore/heritage/sri-krishna-temple-udupi/"
   - "https://commons.wikimedia.org/wiki/File:Kanakana_kindi,_Udupi.jpg"
+  - "https://soas-repository.worktribe.com/output/422508"
+  - "https://www.routledge.com/Gods-on-Earth-The-Management-of-Religious-Experience-and-Identity-in-a-North-Indian-Pilgrimage-Centre/van-der-Veer/p/book/9781003136163"
+  - "https://www.ucpress.edu/books/the-life-of-a-text/hardcover"
+  - "https://publishing.cdlib.org/ucpressebooks/public/book/many-ramayanas-the-diversity-of-a-narrative-tradition-in-south-asia.html"
+  - "https://ayodhya.nic.in/tourist-place/hanuman-garhi/"
+  - "https://asia.si.edu/whats-on/exhibitions/delighting-krishna/"
+  - "https://imp-art.org/articles/pichhwai/"
+  - "https://artsandculture.google.com/story/6gVBMaDSAPGtIw"
+  - "https://www.metmuseum.org/essays/poetic-allusions-in-the-rajput-and-pahari-painting-of-india"
+  - "https://commons.wikimedia.org/wiki/File:Dwarkadhish_Kankroli.jpg"
+  - "https://commons.wikimedia.org/wiki/File:Painter_at_work,_Nathdwara.jpg"
 ---
 
 # Simbología religiosa comparada
@@ -1044,6 +1055,12 @@ El *vajra* identifica la victoria de [[hinduismo/deidades-ii/indra-y-los-dioses-
 
 Los relieves de Varāha en Udayagiri y del templo de Deogarh permiten estudiar cómo cambia una imagen al pasar de un abrigo tallado en roca a los muros de un santuario exento. [[hinduismo/fundamentos/hinduismo-clasico|Hinduismo clásico]] presenta ambos conjuntos y sus referencias visuales. [414, 415, 416, 417]
 
+## Sita-Ram, Shrinathji y las imágenes de servicio
+
+En [[ramanandi|Tradición ramanandi]], el arco de Rama, la pareja Sita-Ram y la figura de Hanuman permiten distinguir significados dentro de un mismo conjunto de culto. El tilaka frontal vertical posee variantes y no certifica por sí solo la afiliación de quien lo lleva. [447, 448, 449, 450, 451]
+
+[[pushtimarg|Pushtimarg]] utiliza la imagen de Shrinathji, Krishna con el brazo izquierdo alzado, y pinturas de fondo o pichhwais que transforman el espacio de la sevá conforme al calendario. Las fotografías del taller de un pintor de Nathdwara y de una representación de Dwarkadhish de Kankroli permiten analizar el trabajo visual. [452, 453, 454, 455, 456, 457]
+
 ## Narayana, Sri y las devociones de Udupi
 
 [[sri-vaishnavismo|Sri vaishnavismo]] otorga especial relevancia a Sri (Lakshmi) en su relación con Narayana, a los signos del linaje y a las imágenes de culto. La arquitectura de Srirangam muestra la escala espacial del culto y las procesiones, no solo el simbolismo de una imagen aislada. [438, 439, 440, 441, 442]
@@ -1567,3 +1584,14 @@ En [[sijismo/estudios/practicas-y-festividades-sijs|Prácticas y festividades si
 444. Udupi Shri Krishna Matha. [Historia institucional y los ocho mathas](https://shrikrishnamatha.org/history).
 445. Udupi Tourism. [Sri Krishna Temple, Udupi y Kanakana Kindi](https://www.udupitourism.com/explore/heritage/sri-krishna-temple-udupi/).
 446. Masruby123, Wikimedia Commons. [Fotografía de Kanakana kindi, Udupi](https://commons.wikimedia.org/wiki/File:Kanakana_kindi,_Udupi.jpg).
+447. Daniela Bevilacqua. [Modern Hindu Traditionalism in Contemporary India: The Śrī Maṭh and the Jagadguru Rāmānandācārya (2018)](https://soas-repository.worktribe.com/output/422508).
+448. Peter van der Veer. [Gods on Earth: The Management of Religious Experience and Identity in a North Indian Pilgrimage Centre (1988)](https://www.routledge.com/Gods-on-Earth-The-Management-of-Religious-Experience-and-Identity-in-a-North-Indian-Pilgrimage-Centre/van-der-Veer/p/book/9781003136163).
+449. Philip Lutgendorf. [The Life of a Text: Performing the Ramcaritmanas of Tulsidas (1991)](https://www.ucpress.edu/books/the-life-of-a-text/hardcover).
+450. Philip Lutgendorf. [The Secret Life of Rāmcandra of Ayodhya, en Many Ramayanas (1991)](https://publishing.cdlib.org/ucpressebooks/public/book/many-ramayanas-the-diversity-of-a-narrative-tradition-in-south-asia.html).
+451. Gobierno de Uttar Pradesh, distrito de Ayodhya. [Hanuman Garhi](https://ayodhya.nic.in/tourist-place/hanuman-garhi/).
+452. National Museum of Asian Art, Smithsonian Institution. [Delighting Krishna: Paintings of the Child-God](https://asia.si.edu/whats-on/exhibitions/delighting-krishna/).
+453. Impart Encyclopedia of Art. [Pichhwai](https://imp-art.org/articles/pichhwai/).
+454. Museum of Art & Photography. [The Pichwai Tradition: Tapestries of Krishna](https://artsandculture.google.com/story/6gVBMaDSAPGtIw).
+455. The Metropolitan Museum of Art. [Poetic Allusions in the Rajput and Pahari Painting of India](https://www.metmuseum.org/essays/poetic-allusions-in-the-rajput-and-pahari-painting-of-india).
+456. History quester, Wikimedia Commons. [Fotografía de la representación de Dwarkadhish de Kankroli](https://commons.wikimedia.org/wiki/File:Dwarkadhish_Kankroli.jpg).
+457. Prakhar Amba, Wikimedia Commons. [Fotografía de un pintor de Nathdwara (2003)](https://commons.wikimedia.org/wiki/File:Painter_at_work,_Nathdwara.jpg).

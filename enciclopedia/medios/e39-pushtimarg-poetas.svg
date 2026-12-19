@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="365" viewBox="0 0 960 365" role="img" aria-labelledby="tit desc">
+<title id="tit">Los ocho poetas del Ashtachap</title><desc id="desc">Agrupación tradicional de autores asociados a Vallabha y Vitthalnath</desc>
+<rect width="960" height="365" fill="#faf8f2"/>
+<text x="36" y="49" font-family="Georgia, serif" font-size="30" font-weight="400" fill="#a3662d">Los ocho poetas del Ashtachap</text>
+<path d="M36 74L924 74" stroke="#a3662d" stroke-width="2"/>
+<text x="36" y="106" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#a3662d">VALLABHA</text>
+<text x="244" y="106" font-family="Georgia, serif" font-size="21" font-weight="400" fill="#202b32">Surdas y Kumbhandas</text>
+<text x="558" y="106" font-family="Arial, sans-serif" font-size="18" font-weight="400" fill="#384851">Poesía de Krishna.</text>
+<path d="M36 132L924 132" stroke="#c9cac1" stroke-width="1"/>
+<text x="36" y="159" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#a3662d">VALLABHA</text>
+<text x="244" y="159" font-family="Georgia, serif" font-size="21" font-weight="400" fill="#202b32">Paramananddas y</text>
+<text x="244" y="186" font-family="Georgia, serif" font-size="21" font-weight="400" fill="#202b32">Krishnadas</text>
+<text x="558" y="159" font-family="Arial, sans-serif" font-size="18" font-weight="400" fill="#384851">Repertorios de devoción.</text>
+<path d="M36 212L924 212" stroke="#c9cac1" stroke-width="1"/>
+<text x="36" y="239" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#a3662d">VITTHALNATH</text>
+<text x="244" y="239" font-family="Georgia, serif" font-size="21" font-weight="400" fill="#202b32">Nanddas y Chhitswami</text>
+<text x="558" y="239" font-family="Arial, sans-serif" font-size="18" font-weight="400" fill="#384851">Poesía de Braj.</text>
+<path d="M36 265L924 265" stroke="#c9cac1" stroke-width="1"/>
+<text x="36" y="292" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#a3662d">VITTHALNATH</text>
+<text x="244" y="292" font-family="Georgia, serif" font-size="21" font-weight="400" fill="#202b32">Govindswami y</text>
+<text x="244" y="319" font-family="Georgia, serif" font-size="21" font-weight="400" fill="#202b32">Chaturbhujdas</text>
+<text x="558" y="292" font-family="Arial, sans-serif" font-size="18" font-weight="400" fill="#384851">Cantos vinculados al culto.</text>
+</svg>

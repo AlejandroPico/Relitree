@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="330" viewBox="0 0 960 330" role="img" aria-labelledby="tit desc">
+<title id="tit">Celebraciones e historias</title><desc id="desc">Calendario temático; las fechas civiles y programas cambian de año y de lugar</desc>
+<rect width="960" height="330" fill="#faf8f2"/>
+<text x="36" y="49" font-family="Georgia, serif" font-size="30" font-weight="400" fill="#a25e38">Celebraciones e historias</text>
+<path d="M36 74L924 74" stroke="#a25e38" stroke-width="2"/>
+<text x="36" y="106" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#a25e38">CHAITRA</text>
+<text x="244" y="106" font-family="Georgia, serif" font-size="21" font-weight="400" fill="#202b32">Rama Navami</text>
+<text x="558" y="106" font-family="Arial, sans-serif" font-size="18" font-weight="400" fill="#384851">Nacimiento de Rama.</text>
+<path d="M36 132L924 132" stroke="#c9cac1" stroke-width="1"/>
+<text x="36" y="159" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#a25e38">OTOÑO</text>
+<text x="244" y="159" font-family="Georgia, serif" font-size="21" font-weight="400" fill="#202b32">Ramlila y Dussehra</text>
+<text x="558" y="159" font-family="Arial, sans-serif" font-size="18" font-weight="400" fill="#384851">Representación de la epopeya.</text>
+<path d="M36 185L924 185" stroke="#c9cac1" stroke-width="1"/>
+<text x="36" y="212" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#a25e38">MARGASHIRSHA</text>
+<text x="244" y="212" font-family="Georgia, serif" font-size="21" font-weight="400" fill="#202b32">Vivaha Panchami</text>
+<text x="558" y="212" font-family="Arial, sans-serif" font-size="18" font-weight="400" fill="#384851">Matrimonio de Sita y Rama.</text>
+<path d="M36 238L924 238" stroke="#c9cac1" stroke-width="1"/>
+<text x="36" y="265" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#a25e38">CÍCLICO</text>
+<text x="244" y="265" font-family="Georgia, serif" font-size="21" font-weight="400" fill="#202b32">Kumbh Mela</text>
+<text x="558" y="265" font-family="Arial, sans-serif" font-size="18" font-weight="400" fill="#384851">Encuentro de peregrinos y órdenes</text>
+<text x="558" y="288" font-family="Arial, sans-serif" font-size="18" font-weight="400" fill="#384851">ascéticas.</text>
+</svg>

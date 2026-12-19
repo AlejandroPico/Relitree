@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="542" viewBox="0 0 960 542" role="img" aria-labelledby="tit desc">
+<title id="tit">Ocho momentos de darshan</title><desc id="desc">Secuencia temática de Nathdwara; horarios y variantes propios del santuario</desc>
+<rect width="960" height="542" fill="#faf8f2"/>
+<text x="36" y="49" font-family="Georgia, serif" font-size="30" font-weight="400" fill="#a3662d">Ocho momentos de darshan</text>
+<path d="M36 74L924 74" stroke="#a3662d" stroke-width="2"/>
+<text x="36" y="106" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#a3662d">MANGLA</text>
+<text x="244" y="106" font-family="Georgia, serif" font-size="21" font-weight="400" fill="#202b32">Despertar</text>
+<text x="558" y="106" font-family="Arial, sans-serif" font-size="18" font-weight="400" fill="#384851">Primer encuentro auspicioso.</text>
+<path d="M36 132L924 132" stroke="#c9cac1" stroke-width="1"/>
+<text x="36" y="159" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#a3662d">SHRINGAR</text>
+<text x="244" y="159" font-family="Georgia, serif" font-size="21" font-weight="400" fill="#202b32">Adorno</text>
+<text x="558" y="159" font-family="Arial, sans-serif" font-size="18" font-weight="400" fill="#384851">Preparar y contemplar la vestimenta.</text>
+<path d="M36 185L924 185" stroke="#c9cac1" stroke-width="1"/>
+<text x="36" y="212" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#a3662d">GWAL</text>
+<text x="244" y="212" font-family="Georgia, serif" font-size="21" font-weight="400" fill="#202b32">Pastoreo</text>
+<text x="558" y="212" font-family="Arial, sans-serif" font-size="18" font-weight="400" fill="#384851">Salida hacia las actividades</text>
+<text x="558" y="235" font-family="Arial, sans-serif" font-size="18" font-weight="400" fill="#384851">pastoriles.</text>
+<path d="M36 257L924 257" stroke="#c9cac1" stroke-width="1"/>
+<text x="36" y="284" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#a3662d">RAJBHOG</text>
+<text x="244" y="284" font-family="Georgia, serif" font-size="21" font-weight="400" fill="#202b32">Comida principal</text>
+<text x="558" y="284" font-family="Arial, sans-serif" font-size="18" font-weight="400" fill="#384851">Ofrenda de media jornada.</text>
+<path d="M36 310L924 310" stroke="#c9cac1" stroke-width="1"/>
+<text x="36" y="337" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#a3662d">UTTHAPAN</text>
+<text x="244" y="337" font-family="Georgia, serif" font-size="21" font-weight="400" fill="#202b32">Levantarse</text>
+<text x="558" y="337" font-family="Arial, sans-serif" font-size="18" font-weight="400" fill="#384851">Regreso tras el reposo.</text>
+<path d="M36 363L924 363" stroke="#c9cac1" stroke-width="1"/>
+<text x="36" y="390" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#a3662d">BHOG</text>
+<text x="244" y="390" font-family="Georgia, serif" font-size="21" font-weight="400" fill="#202b32">Alimento</text>
+<text x="558" y="390" font-family="Arial, sans-serif" font-size="18" font-weight="400" fill="#384851">Ofrenda de la tarde.</text>
+<path d="M36 416L924 416" stroke="#c9cac1" stroke-width="1"/>
+<text x="36" y="443" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#a3662d">SANDHYA</text>
+<text x="244" y="443" font-family="Georgia, serif" font-size="21" font-weight="400" fill="#202b32">Ārati vespertina</text>
+<text x="558" y="443" font-family="Arial, sans-serif" font-size="18" font-weight="400" fill="#384851">Encuentro al anochecer.</text>
+<path d="M36 469L924 469" stroke="#c9cac1" stroke-width="1"/>
+<text x="36" y="496" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#a3662d">SHAYAN</text>
+<text x="244" y="496" font-family="Georgia, serif" font-size="21" font-weight="400" fill="#202b32">Sueño</text>
+<text x="558" y="496" font-family="Arial, sans-serif" font-size="18" font-weight="400" fill="#384851">Preparación del descanso.</text>
+</svg>

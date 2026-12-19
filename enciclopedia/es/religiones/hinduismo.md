@@ -1,7 +1,7 @@
 ---
 estado: completo
 fase: E34
-palabras: 11059
+palabras: 11102
 titulo_indice: Hinduismo
 ficha_resumen: {"Atlas": "Hinduismo clásico y continuidad por épocas", "Marco histórico": "Subcontinente indio y redes regionales y transnacionales", "Textos": "Vedas, Upanishads, epopeyas, Puranas y tradiciones de culto", "Formas de práctica": "Ritual doméstico y de templo, peregrinación, yoga y devoción", "Afiliación mundial": "Cerca de 1.200 millones en 2020, según Pew Research Center"}
 fuentes:
@@ -161,6 +161,16 @@ fuentes:
   - "https://iep.utm.edu/madhva/"
   - "https://www.routledge.com/An-Introduction-to-Madhva-Vedanta/Sarma/p/book/9781315262666"
   - "https://shrikrishnamatha.org/history"
+  - "https://www.cambridge.org/core/journals/modern-asian-studies/article/reinventing-ramanand-caste-and-history-in-gangetic-india/C83D7F1B4785742DDA9A087CC49B5505"
+  - "https://publishing.cdlib.org/ucpressebooks/public/book/peasants-and-monks-in-british-india.html"
+  - "https://doi.org/10.2307/481036"
+  - "https://soas-repository.worktribe.com/output/422508"
+  - "https://www.routledge.com/Gods-on-Earth-The-Management-of-Religious-Experience-and-Identity-in-a-North-Indian-Pilgrimage-Centre/van-der-Veer/p/book/9781003136163"
+  - "https://escholarship.org/uc/item/5mf8v9nj"
+  - "https://ebooks.inflibnet.ac.in/icp03/chapter/bhakti-vedanta-of-vallabha-and-sri-krsna-caitanya/"
+  - "https://www.philtar.ac.uk/encyclopedia/hindu/devot/vallab.html"
+  - "https://digital.soas.ac.uk/content/AA/00/00/03/01/00001/PDF_TXT.pdf"
+  - "https://academic.oup.com/book/44843"
 ---
 
 # El hinduismo por épocas
@@ -500,6 +510,8 @@ El [[gaudiya|Vaishnavismo gaudiya]] desarrolla la teología de Radha y Krishna, 
 
 El [[sri-vaishnavismo|Sri vaishnavismo]] estudia la síntesis de Ramanuja, los alvars y las instituciones de culto a Narayana y Sri. [[dvaita|Dvaita vedanta]] aborda el pluralismo realista de Madhva, su crítica de la identidad absoluta y la organización de los maṭhas de Udupi. [38, 151, 152, 153, 154, 155, 156]
 
+[[ramanandi|Tradición ramanandi]] aborda el culto a Sita y Rama, las genealogías de Ramananda y los linajes monásticos, las prácticas tyagi, naga y rasik. [[pushtimarg|Pushtimarg]] estudia la escuela de Vallabha, la no dualidad pura y el servicio doméstico y en templos a Krishna niño. [157, 158, 159, 160, 161, 162, 163, 164, 165, 166]
+
 ## Deidades hindúes (I)
 
 [[hinduismo/deidades-i/brahma-y-sarasvati|Brahma y Sarasvati]] reúne los relatos de creación y la relación de Sarasvatī con el río, la palabra y el aprendizaje. [[hinduismo/deidades-i/vishnu-y-lakshmi|Vishnu y Lakshmi]] presenta sus manifestaciones, imágenes y cultos de templo y hogar. [[hinduismo/deidades-i/shiva-y-parvati|Shiva y Parvati]] sigue la ascesis, el matrimonio, las formas de la Diosa y las imágenes que reúnen a la pareja. [53, 54, 55, 56, 57, 58]
@@ -674,3 +686,13 @@ El [[sri-vaishnavismo|Sri vaishnavismo]] estudia la síntesis de Ramanuja, los a
 154. Deepak Sarma. [Madhva, Internet Encyclopedia of Philosophy](https://iep.utm.edu/madhva/).
 155. Deepak Sarma. [An Introduction to Madhva Vedanta (2003)](https://www.routledge.com/An-Introduction-to-Madhva-Vedanta/Sarma/p/book/9781315262666).
 156. Udupi Shri Krishna Matha. [Historia institucional y los ocho mathas](https://shrikrishnamatha.org/history).
+157. William R. Pinch. [Reinventing Ramanand: Caste and History in Gangetic India (1996)](https://www.cambridge.org/core/journals/modern-asian-studies/article/reinventing-ramanand-caste-and-history-in-gangetic-india/C83D7F1B4785742DDA9A087CC49B5505).
+158. William R. Pinch. [Peasants and Monks in British India (1996), edición abierta](https://publishing.cdlib.org/ucpressebooks/public/book/peasants-and-monks-in-british-india.html).
+159. Richard Burghart. [The Founding of the Ramanandi Sect, Ethnohistory 25 (1978)](https://doi.org/10.2307/481036).
+160. Daniela Bevilacqua. [Modern Hindu Traditionalism in Contemporary India: The Śrī Maṭh and the Jagadguru Rāmānandācārya (2018)](https://soas-repository.worktribe.com/output/422508).
+161. Peter van der Veer. [Gods on Earth: The Management of Religious Experience and Identity in a North Indian Pilgrimage Centre (1988)](https://www.routledge.com/Gods-on-Earth-The-Management-of-Religious-Experience-and-Identity-in-a-North-Indian-Pilgrimage-Centre/van-der-Veer/p/book/9781003136163).
+162. Hunter John Hill. [Siddhānt Paṭal: A Foundation Text of Rāmānandī ‘Yogic Asceticism’ (2025)](https://escholarship.org/uc/item/5mf8v9nj).
+163. T. Seshasayee, INFLIBNET. [Bhakti Vedānta of Vallabha and Śrī Kṛṣṇa Caitanya](https://ebooks.inflibnet.ac.in/icp03/chapter/bhakti-vedanta-of-vallabha-and-sri-krsna-caitanya/).
+164. PHILTAR, University of Cumbria. [Vallabhas: doctrina, historia y centros](https://www.philtar.ac.uk/encyclopedia/hindu/devot/vallab.html).
+165. Alan W. Entwistle. [Braj: Centre of Krishna Pilgrimage (1987), edición digital SOAS](https://digital.soas.ac.uk/content/AA/00/00/03/01/00001/PDF_TXT.pdf).
+166. Emilia Bachrach. [Religious Reading and Everyday Lives in Devotional Hinduism (2022)](https://academic.oup.com/book/44843).

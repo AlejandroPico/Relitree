@@ -226,6 +226,8 @@ La entrega 39.3 publica Vaishnavismo gaudiya y Hare Krishna (ISKCON) en Relitree
 
 La entrega 39.4 publica Sri vaishnavismo y Dvaita vedanta en Relitree 1.8.77. Ocho de las doce entradas de E39 están completas. Cada nueva ficha incorpora cinco fotografías reales y cinco esquemas originales. El siguiente artículo es Tradición ramanandi (`ramanandi`).
 
+La entrega 39.5 publica Tradición ramanandi y Pushtimarg en Relitree 1.8.78. Diez de las doce entradas de E39 están completas. Cada nueva ficha incorpora cinco fotografías reales y cinco esquemas originales. Los siguientes artículos son Swaminarayan (`swaminarayan`) y Ayyavazhi (`ayyavazhi`).
+
 ## Mantenimiento acumulativo de E01
 
 **Aplicación obligatoria en la misma entrega.** Quien añada una tradición a la enciclopedia o revise de manera sustancial una tradición existente, aunque el cambio se haga en un subartículo, debe revisar los seis temas comparativos de E01. Se considera sustancial un cambio que aporta información nueva, corrige una interpretación o sustituye un dato o una fuente relevante. Aplicar también el procedimiento al corregir, renombrar, fusionar o retirar una tradición si ello afecta a sus referencias en E01. Los ajustes de ortografía o presentación se benefician de una corrección directa cuando también afectan a una entrada comparativa.

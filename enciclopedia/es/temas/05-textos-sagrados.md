@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 7795
+palabras: 7887
 fuentes:
   - "https://obnb.uk/p16707532-the-rigveda-the-earliest-religious-poetry-of-india"
   - "https://fid4sa-repository.ub.uni-heidelberg.de/110/1/VedicCanon_1997.pdf"
@@ -491,6 +491,15 @@ fuentes:
   - "https://www.routledge.com/An-Introduction-to-Madhva-Vedanta/Sarma/p/book/9781315262666"
   - "https://betaportal.textgrid.d.sub.uni-goettingen.de/browse/49nt3.0"
   - "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/6_sastra/3_phil/vedanta/nysu__1u.htm"
+  - "https://www.cambridge.org/core/journals/modern-asian-studies/article/reinventing-ramanand-caste-and-history-in-gangetic-india/C83D7F1B4785742DDA9A087CC49B5505"
+  - "https://doi.org/10.2307/481036"
+  - "https://www.srigranth.org/servlet/gurbani.gurbani?Action=KeertanPage&K=1195&L=15&id=51659"
+  - "https://www.ucpress.edu/books/the-life-of-a-text/hardcover"
+  - "https://bdr.parisnanterre.fr/theses/internet/2015PA100050/2015PA100050_1.pdf"
+  - "https://ebooks.inflibnet.ac.in/icp03/chapter/bhakti-vedanta-of-vallabha-and-sri-krsna-caitanya/"
+  - "https://academic.oup.com/book/44843"
+  - "https://academic.oup.com/book/44843/chapter-abstract/384415570"
+  - "https://pushtimarg.net/personalities/mahaprabhu-shri-vallabhacharyaji/"
 ---
 
 # Textos sagrados del mundo comparados
@@ -1113,6 +1122,12 @@ Los himnos a [[hinduismo/deidades-ii/indra-y-los-dioses-vedicos|Indra]] recuerda
 
 [[hinduismo/fundamentos/hinduismo-clasico|Hinduismo clásico]] sitúa la Bhagavad Gita dentro del Mahābhārata y distingue la fecha de un episodio, el trabajo de una edición crítica y la transmisión de las versiones del texto. [368, 369, 441]
 
+## Bhaktamal, Ramcharitmanas y las lecturas del Pushtimarg
+
+[[ramanandi|Tradición ramanandi]] estudia el Ramayana, el Ramcharitmanas de Tulsidas y el Bhaktamal de Nabhadas, además de distinguir los escritos atribuidos a Ramananda y los documentos que testimonian su transmisión. La composición de Ramanand conservada en el Guru Granth Sahib, ang 1195, informa de la circulación de la poesía devocional. [476, 477, 478, 479, 480]
+
+[[pushtimarg|Pushtimarg]] interpreta el Vedanta y el Bhagavata Purana mediante obras de Vallabha como el Anubhashya y la Subodhini. Las colecciones de relatos de 84 y 252 vaishnavas se leen y comentan comunitariamente. Los dieciséis textos breves del fundador sirven igualmente de orientación religiosa. [481, 482, 483, 484]
+
 ## Dos lecturas vedánticas de las escrituras
 
 [[sri-vaishnavismo|Sri vaishnavismo]] vincula el estudio de las Upanishads, la Bhagavad Gita y los Brahma Sutras con los himnos tamiles de los alvars. El Śrībhāṣya de Ramanuja constituye una interpretación de los sutras que desarrolla la unidad de Brahman con distinciones reales. [467, 468, 469, 470, 471]
@@ -1662,3 +1677,12 @@ Durante [[sijismo/estudios/el-imperio-sij|el Imperio sij]], el patronazgo del Ha
 473. Deepak Sarma. [An Introduction to Madhva Vedanta (2003)](https://www.routledge.com/An-Introduction-to-Madhva-Vedanta/Sarma/p/book/9781315262666).
 474. Madhva. [Anuvyākhyāna, edición digital GRETIL/TextGrid](https://betaportal.textgrid.d.sub.uni-goettingen.de/browse/49nt3.0).
 475. Jayatirtha. [Nyāyasudhā, edición digital GRETIL, capítulo 1](https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/6_sastra/3_phil/vedanta/nysu__1u.htm).
+476. William R. Pinch. [Reinventing Ramanand: Caste and History in Gangetic India (1996)](https://www.cambridge.org/core/journals/modern-asian-studies/article/reinventing-ramanand-caste-and-history-in-gangetic-india/C83D7F1B4785742DDA9A087CC49B5505).
+477. Richard Burghart. [The Founding of the Ramanandi Sect, Ethnohistory 25 (1978)](https://doi.org/10.2307/481036).
+478. Sri Guru Granth Sahib. [Composición de Ramanand, ang 1195, edición digital](https://www.srigranth.org/servlet/gurbani.gurbani?Action=KeertanPage&K=1195&L=15&id=51659).
+479. Philip Lutgendorf. [The Life of a Text: Performing the Ramcaritmanas of Tulsidas (1991)](https://www.ucpress.edu/books/the-life-of-a-text/hardcover).
+480. Daniela Bevilacqua. [A Past for the Present: The Role of the Śrī Maṭh and the Jagadgurū in the Evolution of the Rāmānandī Sampradāya (tesis, 2015)](https://bdr.parisnanterre.fr/theses/internet/2015PA100050/2015PA100050_1.pdf).
+481. T. Seshasayee, INFLIBNET. [Bhakti Vedānta of Vallabha and Śrī Kṛṣṇa Caitanya](https://ebooks.inflibnet.ac.in/icp03/chapter/bhakti-vedanta-of-vallabha-and-sri-krsna-caitanya/).
+482. Emilia Bachrach. [Religious Reading and Everyday Lives in Devotional Hinduism (2022)](https://academic.oup.com/book/44843).
+483. Emilia Bachrach. [Dialogical Reading: The Pushtimarg’s Performative Canon](https://academic.oup.com/book/44843/chapter-abstract/384415570).
+484. Pushtimarg.net. [Mahaprabhu Shri Vallabhacharyaji: relación confesional de obras](https://pushtimarg.net/personalities/mahaprabhu-shri-vallabhacharyaji/).

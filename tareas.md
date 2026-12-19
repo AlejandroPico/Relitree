@@ -4,6 +4,13 @@ El registro de entregas recoge el trabajo incorporado. Las fases pendientes deta
 
 ## Registro de entregas
 
+- [x] Relitree 1.8.78. Entrega 39.5, con [Tradición ramanandi](enciclopedia/es/religiones/ramanandi.md) y [Pushtimarg](enciclopedia/es/religiones/pushtimarg.md). Diez de doce fichas de E39, 21.719 palabras de cuerpo nuevas, 10 fotografías y 10 esquemas.
+  - E01, textos y símbolos. Bhaktamal, Ramcharitmanas, escritos de Vallabha, Sita-Ram y las formas de Krishna.
+  - E01, calendario y mapa. Rama Navami, Ramlila, ocho darshans, Annakut, centros monásticos y havelis.
+  - E01, historiografía y glosario. Genealogías ramanandis, lecturas de las vartas, tyagi, rasik, Śuddhādvaita, sevā y gracia.
+  - Restan Swaminarayan y Ayyavazhi para cerrar E39.
+
+
 - [x] Relitree 1.8.77. Entrega 39.4, con [Sri vaishnavismo](enciclopedia/es/religiones/sri-vaishnavismo.md) y [Dvaita vedanta](enciclopedia/es/religiones/dvaita.md). Ocho de doce fichas de E39, 22.923 palabras de cuerpo nuevas, 10 fotografías y 10 esquemas.
   - E01, textos y símbolos. Canon tamil, comentarios vedánticos, Narayana, Sri y Krishna de Udupi.
   - E01, calendario y mapa. Vairamudi, Paryaya, templos del sur de India y maṭhas.

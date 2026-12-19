@@ -1,5 +1,9 @@
 # Relitree
 
+**Versión 1.8.78**
+
+La entrega 39.5 publica Tradición ramanandi y Pushtimarg. Recorre los linajes de Ramananda y Vallabha, sus doctrinas y prácticas, centros de peregrinación, controversias históricas y festividades. Incluye diez fotografías documentales con licencia y diez esquemas originales, además de referencias desde E01. E39 reúne diez fichas completas de doce.
+
 **Versión 1.8.77**
 
 La entrega 39.4 publica Sri vaishnavismo y Dvaita vedanta. Examina la poesía de los alvars, el Vedanta de Ramanuja y Madhva, los linajes, templos y festividades; incorpora diez fotografías documentales con licencia y diez esquemas originales, además de referencias desde E01. E39 reúne ocho fichas completas de doce.

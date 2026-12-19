@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 7473
+palabras: 7542
 fuentes:
   - "https://fid4sa-repository.ub.uni-heidelberg.de/110/1/VedicCanon_1997.pdf"
   - "https://vedicheritage.gov.in/introduction/"
@@ -529,6 +529,14 @@ fuentes:
   - "https://iep.utm.edu/madhva/"
   - "https://www.routledge.com/An-Introduction-to-Madhva-Vedanta/Sarma/p/book/9781315262666"
   - "https://cs.rkmvu.ac.in/~tamal/learn/iks/darshanas/vedanta/dvaita.html"
+  - "https://soas-repository.worktribe.com/output/422508"
+  - "https://www.routledge.com/Gods-on-Earth-The-Management-of-Religious-Experience-and-Identity-in-a-North-Indian-Pilgrimage-Centre/van-der-Veer/p/book/9781003136163"
+  - "https://escholarship.org/uc/item/5mf8v9nj"
+  - "https://ebooks.inflibnet.ac.in/icp03/chapter/bhakti-vedanta-of-vallabha-and-sri-krsna-caitanya/"
+  - "https://www.philtar.ac.uk/encyclopedia/hindu/devot/vallab.html"
+  - "https://academic.oup.com/book/44843"
+  - "https://www.nathdwaratemple.org/"
+  - "https://publishing.cdlib.org/ucpressebooks/public/book/divine-passions-the-social-construction-of-emotion-in-india.html"
 ---
 
 # Glosario general
@@ -1255,6 +1263,12 @@ En [[brahmanismo|Brahmanismo]], *brāhmaṇa* designa una clase de prosa ritual,
 
 En [[hinduismo/fundamentos/hinduismo-clasico|Hinduismo clásico]], *bhāgavata* se examina a partir de la autodenominación de Heliodoro en su dedicación a Vāsudeva. *Praśasti* identifica un elogio que puede preservar también datos sobre sus comitentes, como ocurre con los tejedores de Mandsaur. [472, 473, 474, 475]
 
+## Renuncia, sevā y camino de la gracia
+
+En [[ramanandi|Tradición ramanandi]], **tyāgī** remite a la orientación de desapego, **akhāṛā** a una organización de ascetas y sus instalaciones, y **rasik** al cultivo de la sensibilidad devocional hacia Sita y Rama. No son categorías totalmente estancas. [508, 509, 510]
+
+En [[pushtimarg|Pushtimarg]], **puṣṭi** significa nutrición por la gracia, **Śuddhādvaita** no dualidad pura, **Brahmasambandha** la relación de entrega a Krishna, **sevā** el servicio y **haveli** el recinto concebido como residencia de la forma divina. [511, 512, 513, 514, 515]
+
 ## Viśiṣṭādvaita, prapatti y pañcabheda
 
 **Viśiṣṭādvaita** denomina la no dualidad cualificada en el [[sri-vaishnavismo|Sri vaishnavismo]]; **prapatti** es la entrega a la protección divina y **ubhayavedānta** alude a la autoridad de las tradiciones escriturarias sánscrita y tamil. [491, 502, 503, 504]
@@ -1849,3 +1863,11 @@ En [[gaudiya|Vaishnavismo gaudiya]], **rasa** designa el sabor afectivo de la re
 505. Deepak Sarma. [Madhva, Internet Encyclopedia of Philosophy](https://iep.utm.edu/madhva/).
 506. Deepak Sarma. [An Introduction to Madhva Vedanta (2003)](https://www.routledge.com/An-Introduction-to-Madhva-Vedanta/Sarma/p/book/9781315262666).
 507. Ramakrishna Mission Vivekananda Educational and Research Institute. [Dvaita: introducción a las cinco diferencias](https://cs.rkmvu.ac.in/~tamal/learn/iks/darshanas/vedanta/dvaita.html).
+508. Daniela Bevilacqua. [Modern Hindu Traditionalism in Contemporary India: The Śrī Maṭh and the Jagadguru Rāmānandācārya (2018)](https://soas-repository.worktribe.com/output/422508).
+509. Peter van der Veer. [Gods on Earth: The Management of Religious Experience and Identity in a North Indian Pilgrimage Centre (1988)](https://www.routledge.com/Gods-on-Earth-The-Management-of-Religious-Experience-and-Identity-in-a-North-Indian-Pilgrimage-Centre/van-der-Veer/p/book/9781003136163).
+510. Hunter John Hill. [Siddhānt Paṭal: A Foundation Text of Rāmānandī ‘Yogic Asceticism’ (2025)](https://escholarship.org/uc/item/5mf8v9nj).
+511. T. Seshasayee, INFLIBNET. [Bhakti Vedānta of Vallabha and Śrī Kṛṣṇa Caitanya](https://ebooks.inflibnet.ac.in/icp03/chapter/bhakti-vedanta-of-vallabha-and-sri-krsna-caitanya/).
+512. PHILTAR, University of Cumbria. [Vallabhas: doctrina, historia y centros](https://www.philtar.ac.uk/encyclopedia/hindu/devot/vallab.html).
+513. Emilia Bachrach. [Religious Reading and Everyday Lives in Devotional Hinduism (2022)](https://academic.oup.com/book/44843).
+514. Shrinathji Temple Board. [Sitio institucional del templo de Nathdwara: historia, darshan y festividades](https://www.nathdwaratemple.org/).
+515. Owen M. Lynch (ed.). [Divine Passions: The Social Construction of Emotion in India (1990)](https://publishing.cdlib.org/ucpressebooks/public/book/divine-passions-the-social-construction-of-emotion-in-india.html).

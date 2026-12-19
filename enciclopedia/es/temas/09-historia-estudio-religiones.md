@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 7340
+palabras: 7433
 fuentes:
   - "https://fid4sa-repository.ub.uni-heidelberg.de/110/1/VedicCanon_1997.pdf"
   - "https://ich.unesco.org/en/RL/vedic-chanting-00062"
@@ -568,6 +568,20 @@ fuentes:
   - "https://www.routledge.com/An-Introduction-to-Madhva-Vedanta/Sarma/p/book/9781315262666"
   - "https://www.ucpress.edu/books/polemics-and-patronage-in-the-city-of-victory/paper"
   - "https://www.tandfonline.com/doi/full/10.1080/19472498.2014.969014"
+  - "https://www.cambridge.org/core/journals/modern-asian-studies/article/reinventing-ramanand-caste-and-history-in-gangetic-india/C83D7F1B4785742DDA9A087CC49B5505"
+  - "https://publishing.cdlib.org/ucpressebooks/public/book/peasants-and-monks-in-british-india.html"
+  - "https://doi.org/10.2307/481036"
+  - "https://soas-repository.worktribe.com/output/422508"
+  - "https://www.routledge.com/Gods-on-Earth-The-Management-of-Religious-Experience-and-Identity-in-a-North-Indian-Pilgrimage-Centre/van-der-Veer/p/book/9781003136163"
+  - "https://bdr.parisnanterre.fr/theses/internet/2015PA100050/2015PA100050_1.pdf"
+  - "https://academic.oup.com/book/44843"
+  - "https://academic.oup.com/book/44843/chapter-abstract/384415570"
+  - "https://academic.oup.com/book/44843/chapter-abstract/384417380"
+  - "https://academic.oup.com/book/44843/chapter-abstract/384415908"
+  - "https://journals.sagepub.com/doi/10.1177/026272800702700302"
+  - "https://academic.oup.com/book/25385/chapter-abstract/192491028"
+  - "https://upload.wikimedia.org/wikipedia/commons/0/0c/The_Bombay_Gazette%2C_29_April_1862_%28IA_dli.granth.21509%29.pdf"
+  - "https://www.academia.edu/6412719/Luther_in_the_Tropics_Karsandas_Mulji_and_the_Colonial_Reformation_of_Hinduism_Journal_of_the_American_Academy_of_Religion_"
 ---
 
 # Historia del estudio de las religiones
@@ -1149,6 +1163,12 @@ La edición crítica del [[hinduismo/fundamentos/mahabharata-y-bhagavad-gita|Mah
 ## Testimonios, categorías y comparaciones en el hinduismo
 
 La edición crítica de [[hinduismo/fundamentos/el-ramayana|El Ramayana]], los manuscritos de [[hinduismo/fundamentos/los-puranas|Los Puranas]] y las fuentes de [[hinduismo/fundamentos/castas-y-varnas|Castas y varnas]] ilustran tres problemas de método. Una variante textual depende de su testimonio. Un pasaje de una compilación necesita fecharse por separado. Una regla jerárquica se coteja con archivos y experiencias situadas para valorar sus efectos históricos. [410, 411, 412, 413, 414, 415]
+
+### Genealogías, hagiografías y autoridad pública
+
+Richard Burghart, William Pinch, Peter van der Veer y Daniela Bevilacqua permiten analizar la formación histórica de [[ramanandi|Tradición ramanandi]] mediante genealogías, debates de casta, estudios de la vida monástica y las instituciones de época contemporánea. Una atribución tardía a Ramananda no es necesariamente una prueba medieval. [547, 548, 549, 550, 551, 552]
+
+[[pushtimarg|Pushtimarg]] permite estudiar la lectura religiosa contemporánea junto a las formas de patronazgo, las controversias de sucesión y el proceso por libelo de 1862. Bachrach y Saha distinguen la autoridad de los relatos de devotos, su uso social y las relaciones de poder de los centros religiosos. [553, 554, 555, 556, 557, 558, 559, 560]
 
 ### Historia de las escuelas vedánticas
 
@@ -1797,3 +1817,17 @@ El estudio del [[sijismo/estudios/el-guru-granth-sahib|Gurú Granth Sahib]] ampl
 544. Deepak Sarma. [An Introduction to Madhva Vedanta (2003)](https://www.routledge.com/An-Introduction-to-Madhva-Vedanta/Sarma/p/book/9781315262666).
 545. Valerie Stoker. [Polemics and Patronage in the City of Victory: Vyasatirtha, Hindu Sectarianism and the Sixteenth-Century Vijayanagara Court (2016)](https://www.ucpress.edu/books/polemics-and-patronage-in-the-city-of-victory/paper).
 546. Valerie Stoker. [Darbār, maṭha, devasthānam: the politics of intellectual commitment and religious organization in sixteenth-century South India](https://www.tandfonline.com/doi/full/10.1080/19472498.2014.969014).
+547. William R. Pinch. [Reinventing Ramanand: Caste and History in Gangetic India (1996)](https://www.cambridge.org/core/journals/modern-asian-studies/article/reinventing-ramanand-caste-and-history-in-gangetic-india/C83D7F1B4785742DDA9A087CC49B5505).
+548. William R. Pinch. [Peasants and Monks in British India (1996), edición abierta](https://publishing.cdlib.org/ucpressebooks/public/book/peasants-and-monks-in-british-india.html).
+549. Richard Burghart. [The Founding of the Ramanandi Sect, Ethnohistory 25 (1978)](https://doi.org/10.2307/481036).
+550. Daniela Bevilacqua. [Modern Hindu Traditionalism in Contemporary India: The Śrī Maṭh and the Jagadguru Rāmānandācārya (2018)](https://soas-repository.worktribe.com/output/422508).
+551. Peter van der Veer. [Gods on Earth: The Management of Religious Experience and Identity in a North Indian Pilgrimage Centre (1988)](https://www.routledge.com/Gods-on-Earth-The-Management-of-Religious-Experience-and-Identity-in-a-North-Indian-Pilgrimage-Centre/van-der-Veer/p/book/9781003136163).
+552. Daniela Bevilacqua. [A Past for the Present: The Role of the Śrī Maṭh and the Jagadgurū in the Evolution of the Rāmānandī Sampradāya (tesis, 2015)](https://bdr.parisnanterre.fr/theses/internet/2015PA100050/2015PA100050_1.pdf).
+553. Emilia Bachrach. [Religious Reading and Everyday Lives in Devotional Hinduism (2022)](https://academic.oup.com/book/44843).
+554. Emilia Bachrach. [Dialogical Reading: The Pushtimarg’s Performative Canon](https://academic.oup.com/book/44843/chapter-abstract/384415570).
+555. Emilia Bachrach. [Women’s Reading: Navigating Family, Gender, and Devotion](https://academic.oup.com/book/44843/chapter-abstract/384417380).
+556. Emilia Bachrach. [Commentarial Reading: Historicizing Hagiography and Making Modern Readers](https://academic.oup.com/book/44843/chapter-abstract/384415908).
+557. Shandip Saha. [The Darbār, the British, and the Runaway Mahārāja (2007)](https://journals.sagepub.com/doi/10.1177/026272800702700302).
+558. Shandip Saha. [Muslims as Devotees and Outsiders: Attitudes toward Muslims in the Vārtā Literature of the Vallabha Sampradāya](https://academic.oup.com/book/25385/chapter-abstract/192491028).
+559. The Bombay Gazette. [The Maharajah Libel Case: Judgment, 29 abril 1862 (fuente histórica)](https://upload.wikimedia.org/wikipedia/commons/0/0c/The_Bombay_Gazette%2C_29_April_1862_%28IA_dli.granth.21509%29.pdf).
+560. Barton Scott. [Luther in the Tropics: Karsandas Mulji and the Colonial “Reformation” of Hinduism](https://www.academia.edu/6412719/Luther_in_the_Tropics_Karsandas_Mulji_and_the_Colonial_Reformation_of_Hinduism_Journal_of_the_American_Academy_of_Religion_).

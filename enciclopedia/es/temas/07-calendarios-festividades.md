@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 7078
+palabras: 7157
 fuentes:
   - "https://books.google.com/books?vid=ISBN0521438780"
   - "https://academic.oup.com/book/36659"
@@ -419,6 +419,14 @@ fuentes:
   - "https://timesofindia.indiatimes.com/astrology/horoscope/srirangam-mohini-alankaram-today-vaikunta-ekadasi-tithi-starts-tonight-at-1009-pm/articleshow/136828156.cms"
   - "https://karnatakatourism.org/en/events/udupi-paryaya-festival/"
   - "https://shrikrishnamatha.org/history"
+  - "https://www.ucpress.edu/books/the-life-of-a-text/hardcover"
+  - "https://ich.unesco.org/es/RL/ramlila-representacion-tradicional-del-ramayana-00110"
+  - "https://trade.ntb.gov.np/tourist-destination/janakput"
+  - "https://asia.si.edu/whats-on/exhibitions/delighting-krishna/"
+  - "https://imp-art.org/articles/pichhwai/"
+  - "https://artsandculture.google.com/story/6gVBMaDSAPGtIw"
+  - "https://www.nathdwaratemple.org/"
+  - "https://www.nathdwaratemple.org/Upload/ContentImages/AdmnReport%202010-2011.pdf"
 ---
 
 # Calendarios y festividades del mundo
@@ -987,6 +995,12 @@ En los calendarios del [[hinduismo|hinduismo]], el *tithi* es una unidad definid
 
 [[hinduismo/fundamentos/hinduismo-clasico|Hinduismo clásico]] compara cómputos conservados en la carta de Pune y en la inscripción del templo solar de Mandsaur. Distingue la fecha consignada para una donación o reparación de las fechas que ordenan una secuencia ritual. [314, 383, 384, 385]
 
+### Rama Navami, Ramlila y el año litúrgico de Krishna
+
+[[ramanandi|Tradición ramanandi]] relaciona Rama Navami con el nacimiento de Rama, Vivaha Panchami con la boda de Sita y Rama y Ramlila con la representación de la epopeya. Los akharas vaishnavas participan también en reuniones del Kumbh Mela, compartidas por distintas órdenes y peregrinos. [315, 408, 409, 410]
+
+En [[pushtimarg|Pushtimarg]], la secuencia de ocho darshans de Nathdwara ordena el culto cotidiano; Janmashtami, Annakut, Gopashtami e Hindola transforman su disposición según el calendario. Los horarios concretos y las modalidades del servicio dependen de cada templo. [411, 412, 413, 414, 415]
+
 ### Recitación tamil, Vairamudi y Paryaya
 
 [[sri-vaishnavismo|Sri vaishnavismo]] cuenta con ciclos de recitación y festividades propias de sus templos, como Adhyayana Utsavam en Srirangam y Vairamudi en Melukote. Los calendarios concretos dependen del santuario. [402, 403, 404, 405]
@@ -1492,3 +1506,11 @@ La proclamación de Ranjit Singh como maharajá en 1801 ofrece un uso político 
 405. Times of India. [Adhyayana Utsavam y Araiyar Sevai, Srirangam](https://timesofindia.indiatimes.com/astrology/horoscope/srirangam-mohini-alankaram-today-vaikunta-ekadasi-tithi-starts-tonight-at-1009-pm/articleshow/136828156.cms).
 406. Karnataka Tourism. [Udupi Paryaya Festival](https://karnatakatourism.org/en/events/udupi-paryaya-festival/).
 407. Udupi Shri Krishna Matha. [Historia institucional y los ocho mathas](https://shrikrishnamatha.org/history).
+408. Philip Lutgendorf. [The Life of a Text: Performing the Ramcaritmanas of Tulsidas (1991)](https://www.ucpress.edu/books/the-life-of-a-text/hardcover).
+409. UNESCO. [Ramlila, representación tradicional del Ramayana](https://ich.unesco.org/es/RL/ramlila-representacion-tradicional-del-ramayana-00110).
+410. Nepal Tourism Board. [Janakpur](https://trade.ntb.gov.np/tourist-destination/janakput).
+411. National Museum of Asian Art, Smithsonian Institution. [Delighting Krishna: Paintings of the Child-God](https://asia.si.edu/whats-on/exhibitions/delighting-krishna/).
+412. Impart Encyclopedia of Art. [Pichhwai](https://imp-art.org/articles/pichhwai/).
+413. Museum of Art & Photography. [The Pichwai Tradition: Tapestries of Krishna](https://artsandculture.google.com/story/6gVBMaDSAPGtIw).
+414. Shrinathji Temple Board. [Sitio institucional del templo de Nathdwara: historia, darshan y festividades](https://www.nathdwaratemple.org/).
+415. Shrinathji Temple Board. [Informe administrativo 2010–2011: ocho darshans](https://www.nathdwaratemple.org/Upload/ContentImages/AdmnReport%202010-2011.pdf).
