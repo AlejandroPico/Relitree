@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 7488
+palabras: 7630
 fuentes:
   - "https://www.pewresearch.org/religion/2025/06/09/hindu-population-change/"
   - "https://pluralism.org/hinduism"
@@ -507,6 +507,12 @@ fuentes:
   - "https://kanniyakumari.nic.in/tourist-place/temples/"
   - "https://www.censusindia.gov.in/nada/index.php/catalog/11361"
   - "https://censusindia.gov.in/nada/index.php/catalog/11397/study-description"
+  - "https://bali.bps.go.id/id/statistics-table/1/MTMzIzE%3D/population-by-religion-and-regency-city-in-bali-based-on-2010-population-census.html"
+  - "https://peraturan.bpk.go.id/Download/252253/PerguLampiran%202-2020.pdf#page=20"
+  - "https://bali.bps.go.id/en/statistics-table/1/MjAxIzE%3D/jumlah-penduduk-menurut-agama-dan-kabupaten-kota-di-provinsi-bali-hasil-registrasi-2024-dan-2025.html"
+  - "https://databoks.katadata.co.id/en/demographics/statistics/3f7a042c5684228/865-of-balis-population-is-hindu"
+  - "https://doi.org/10.1017/S0022463400003258"
+  - "https://spectrum.library.concordia.ca/id/eprint/992023/1/Mai_PhD_S2023.pdf"
 ---
 
 # Mapa religioso actual: demografía y tendencias
@@ -1150,6 +1156,13 @@ El [[sijismo/estudios/el-templo-dorado|Templo Dorado]] es un centro de culto sit
 
 [[sijismo/estudios/el-sijismo-hoy|El sijismo hoy]] incorpora los censos de India (2011), Canadá, Inglaterra y Gales y Australia (2021), y Pakistán (2023). Añade los directorios catalán y español para estudiar lugares de culto. [[sijismo/estudios/la-particion-de-1947-y-1984|La partición de 1947 y 1984]] documenta el desplazamiento que transformó la distribución del Punyab. [229, 408, 409, 411, 426, 427, 428, 429, 430, 431]
 
+
+## Indonesia, Bali y continuidades religiosas del Sudeste Asiático
+
+El censo de Indonesia de 2010 registró en la provincia de Bali 3.247.283 personas hindúes, el 83,46 % de los habitantes censados. Los datos del Ministerio de Asuntos Religiosos recogidos por Databoks para el cierre de 2024 indican alrededor de 3,77 millones de afiliados hindúes. El registro administrativo y el censo tienen distinta metodología y no equivalen a recuentos de práctica religiosa. La categoría administrativa hindú incluye varias tradiciones y no identifica por sí sola a todos los fieles de [[bali|hinduismo balinés]]. [490, 491, 492, 493]
+
+En [[hindu-sea|el Sudeste Asiático]], las comunidades tengger de Java oriental y chám Ahiér de Vietnam ilustran otras trayectorias locales, mientras que las diásporas de origen surasiático de las ciudades de Malasia y Singapur proceden de otras historias migratorias. Los monumentos antiguos de Angkor, Champa y Java central son evidencia de presencia histórica, no estimaciones de afiliación contemporánea. [494, 495]
+
 ## Fuentes
 
 - Conrad Hackett y colaboradores. [How the Global Religious Landscape Changed From 2010 to 2020](https://www.pewresearch.org/religion/2025/06/09/how-the-global-religious-landscape-changed-from-2010-to-2020/). Pew Research Center, 2025.
@@ -1668,3 +1681,9 @@ El [[sijismo/estudios/el-templo-dorado|Templo Dorado]] es un centro de culto sit
 487. Gobierno del distrito de Kanniyakumari. [Temples / Churches / Masjids, descripción de Ayya Vaikundar Temple](https://kanniyakumari.nic.in/tourist-place/temples/).
 488. Office of the Registrar General & Census Commissioner, India. [C-01: Population by religious community, India – 2011](https://www.censusindia.gov.in/nada/index.php/catalog/11361).
 489. Office of the Registrar General & Census Commissioner, India. [C-01 Annexure: Details of sects/religions clubbed under specific religious community – 2011](https://censusindia.gov.in/nada/index.php/catalog/11397/study-description).
+490. BPS Provinsi Bali. [Population by religion and regency/city in Bali based on 2010 population census](https://bali.bps.go.id/id/statistics-table/1/MTMzIzE%3D/population-by-religion-and-regency-city-in-bali-based-on-2010-population-census.html).
+491. Gobierno provincial de Bali / BPK. [Reglamento y datos demográficos, anexo 2 (2020), resultados del censo de 2010](https://peraturan.bpk.go.id/Download/252253/PerguLampiran%202-2020.pdf#page=20).
+492. BPS Provinsi Bali. [Number of Population by Religion and Regency/Municipality in Bali Province: Registration Results, 2024 and 2025](https://bali.bps.go.id/en/statistics-table/1/MjAxIzE%3D/jumlah-penduduk-menurut-agama-dan-kabupaten-kota-di-provinsi-bali-hasil-registrasi-2024-dan-2025.html).
+493. Katadata, Databoks. [Bali population by religion, data del Ministerio de Asuntos Religiosos, cierre de 2024 (fuente secundaria)](https://databoks.katadata.co.id/en/demographics/statistics/3f7a042c5684228/865-of-balis-population-is-hindu).
+494. Nancy J. Smith-Hefner. [The Litany of ‘The World's Beginning’: A Hindu-Javanese Purification Text](https://doi.org/10.1017/S0022463400003258).
+495. Mai Bui Dieu Linh. [Identity and Religion among the Contemporary Cham Ahiér in Vietnam (2023), tesis doctoral](https://spectrum.library.concordia.ca/id/eprint/992023/1/Mai_PhD_S2023.pdf).

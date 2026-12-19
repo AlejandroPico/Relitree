@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 7215
+palabras: 7361
 fuentes:
   - "https://books.google.com/books?vid=ISBN0521438780"
   - "https://academic.oup.com/book/36659"
@@ -433,6 +433,10 @@ fuentes:
   - "https://ayyavazhi.org/pancha-pathis/"
   - "https://zenodo.org/records/6433432"
   - "https://ayyavazhi.org/festivals/"
+  - "https://doi.org/10.1017/CBO9781107051119.015"
+  - "https://www.indonesia.travel/id/id/travel-ideas/culture/upacara-keagamaan-bali"
+  - "https://whc.unesco.org/en/list/1194/"
+  - "https://www.cambridge.org/core/books/abs/early-interactions-between-south-and-southeast-asia/spread-of-sanskrit-in-southeast-asia/1BD7B8481D9B9AF7D1661A8D51C9EF49"
 ---
 
 # Calendarios y festividades del mundo
@@ -1086,6 +1090,15 @@ La proclamación de Ranjit Singh como maharajá en 1801 ofrece un uso político 
 
 [[sijismo/estudios/practicas-y-festividades-sijs|Prácticas y festividades sijs]] distingue el calendario publicado por la SGPC, la propuesta Mool Nanakshahi y la convocatoria local. La SGPC situó Vaisakhi el 14 de abril en 2026. Conviene conservar el año y el calendario cuando se cite esa equivalencia. [370, 371, 372]
 
+
+## Pawukon, Saka y la pluralidad de calendarios de Bali
+
+En [[hindu-sea|la historia religiosa del Sudeste Asiático]], las dataciones en la era Śaka y los elementos lunares y calendáricos de las inscripciones son testimonios de usos históricos. No deben convertirse en un calendario único para todas las comunidades actuales. [425]
+
+El [[bali|hinduismo balinés]] emplea Pawukon, de 210 días, con treinta *wuku* y varios ciclos simultáneos. Galungan se celebra Buda Kliwon Dungulan y Kuningan diez días después, Saniscara Kliwon Kuningan. Nyepi, en cambio, es el año nuevo del sistema lunisolar Saka; se sitúa en una secuencia que incluye Melasti, Tawur Kesanga y Ngembak Geni. Los aniversarios *odalan* de un templo siguen su propia regla y el *otonan* se vincula al ciclo Pawukon de la fecha de nacimiento. [422, 423]
+
+El calendario agrícola se relaciona asimismo con los acuerdos de los subak y los templos de agua. Las fechas rituales no equivalen automáticamente a cambios de mes o año civil gregoriano. [424, 422]
+
 ## Fuentes
 
 - U.S. Naval Observatory. [Introduction to Calendars](https://aa.usno.navy.mil/faq/calendars).
@@ -1532,3 +1545,7 @@ La proclamación de Ranjit Singh como maharajá en 1801 ofrece un uso político 
 419. Ayyavazhi.org. [Pancha Pathis (información confesional)](https://ayyavazhi.org/pancha-pathis/).
 420. Zenodo. [Ayya Vaikundar Avatharam (2022)](https://zenodo.org/records/6433432).
 421. Ayyavazhi.org. [Festivals (fuente confesional)](https://ayyavazhi.org/festivals/).
+422. Nachum Dershowitz y Edward M. Reingold. [The Balinese Pawukon Calendar, Calendrical Calculations](https://doi.org/10.1017/CBO9781107051119.015).
+423. Indonesia Travel, organismo de turismo de Indonesia. [Upacara Keagamaan Bali: Galungan, Kuningan, Nyepi y otras ceremonias](https://www.indonesia.travel/id/id/travel-ideas/culture/upacara-keagamaan-bali).
+424. UNESCO. [Cultural Landscape of Bali Province: the Subak System as a Manifestation of the Tri Hita Karana Philosophy (2012)](https://whc.unesco.org/en/list/1194/).
+425. Johannes Bronkhorst. [The Spread of Sanskrit in Southeast Asia (2015)](https://www.cambridge.org/core/books/abs/early-interactions-between-south-and-southeast-asia/spread-of-sanskrit-in-southeast-asia/1BD7B8481D9B9AF7D1661A8D51C9EF49).

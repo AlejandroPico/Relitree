@@ -4,6 +4,12 @@ El registro de entregas recoge el trabajo incorporado. Las fases pendientes deta
 
 ## Registro de entregas
 
+- [x] Relitree 1.8.80. Entrega 40.1: [Hinduismo del Sudeste Asiático](enciclopedia/es/religiones/hindu-sea.md) y [Hinduismo balinés](enciclopedia/es/religiones/bali.md). Dos de once fichas de E40, 25.520 palabras de cuerpo y 21 esquemas originales.
+  - E01, textos y símbolos: sánscrito, kakawin, lontar, Harihara, templete, meru, penjor y poleng.
+  - E01, calendario y mapa: Pawukon, Saka, Galungan, Kuningan, Nyepi, subak y datos del censo de Bali de 2010.
+  - E01, historiografía y glosario: indianización, Picard, Geertz, Lansing, adat, Panca Sraddha y Panca Yadnya.
+  - La próxima tanda de E40 comprende Shaktismo y Vedanta advaita. Fotografías de archivo locales pendientes de incorporación; los recursos de esta entrega son esquemas propios.
+
 - [x] Relitree 1.8.79. Entrega 39.6: [Swaminarayan](enciclopedia/es/religiones/swaminarayan.md) y [Ayyavazhi](enciclopedia/es/religiones/ayyavazhi.md). Doce de doce fichas de E39, 22.127 palabras de cuerpo nuevas, 10 fotografías y 10 esquemas.
   - E01, textos y símbolos. Vachanamrut, Shikshapatri, Akilam, Arul Nool, tilak, chandlo, namam, loto y llama.
   - E01, calendario y mapa. Swaminarayan Jayanti, Annakut, Ayya Vaikunda Avataram, Gujarat, diásporas y Travancore.

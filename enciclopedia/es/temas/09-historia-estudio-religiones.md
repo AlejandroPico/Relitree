@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 7514
+palabras: 7646
 fuentes:
   - "https://fid4sa-repository.ub.uni-heidelberg.de/110/1/VedicCanon_1997.pdf"
   - "https://ich.unesco.org/en/RL/vedic-chanting-00062"
@@ -591,6 +591,13 @@ fuentes:
   - "https://digitalcommons.butler.edu/jhcs/vol29/iss1/7/"
   - "https://nidan.ukzn.ac.za/wp-content/uploads/2022/10/Nidan-Volume-26-July-2014_2-min.pdf#page=77"
   - "https://doi.org/10.26812/caste.v1i1.96"
+  - "https://www.cambridge.org/core/journals/journal-of-southeast-asian-studies/article/abs/indianization-of-southeast-asia-reflections-on-the-historical-sources/E70DF10D33A2F7C60CDD38D6313CFC1D"
+  - "https://www.cambridge.org/core/books/abs/early-interactions-between-south-and-southeast-asia/spread-of-sanskrit-in-southeast-asia/1BD7B8481D9B9AF7D1661A8D51C9EF49"
+  - "https://doi.org/10.1093/oxfordhb/9780199355358.013.34"
+  - "https://doi.org/10.7591/cornell/9781501760433.003.0010"
+  - "https://press.princeton.edu/books/paperback/9780691007786/negara"
+  - "https://press.princeton.edu/books/paperback/9780691130668/priests-and-programmers"
+  - "https://www.mdpi.com/2077-1444/12/8/668"
 ---
 
 # Historia del estudio de las religiones
@@ -1254,6 +1261,13 @@ El estudio del [[sijismo/estudios/el-guru-granth-sahib|Gurú Granth Sahib]] ampl
 
 [[sijismo/estudios/la-particion-de-1947-y-1984|La partición de 1947 y 1984]] relaciona los textos que fijaron la frontera con testimonios de quienes huyeron. Para 1984, el artículo identifica el alcance de los recuentos, las comisiones y la sentencia de Raj Nagar de 2018. [500, 501, 502, 503, 504]
 
+
+## De la indianización a la historia de las instituciones balinesas
+
+I. W. Mabbett planteó el problema de la indianización atendiendo a los límites de las fuentes históricas. Johannes Bronkhorst estudia la expansión del sánscrito y William Southworth la arqueología de Champa. [[hindu-sea|Hinduismo del Sudeste Asiático]] compara testimonios epigráficos, esculturas, conjuntos arqueológicos y literatura, distinguiendo influencia, apropiación y extensión social del culto. [570, 571, 572]
+
+En [[bali|Hinduismo balinés]], Clifford Geertz estudió en *Negara* (1980) la dimensión ceremonial de la autoridad del siglo XIX; J. Stephen Lansing analiza los sistemas de coordinación agrícola y templos del agua. Michel Picard examina cómo se formularon los nombres de la religión ante las instituciones de Indonesia. Meghan Hynson estudia el paisaje sonoro moderno de la Puja Tri Sandhya. Los enfoques no describen un único instante histórico: realeza, riego, debates de reconocimiento y comunicación contemporánea son ámbitos complementarios con evidencias propias. [574, 575, 573, 576]
+
 ## Fuentes
 
 - Talal Asad. [Genealogies of Religion](https://www.press.jhu.edu/books/title/1644/genealogies-religion). Johns Hopkins University Press, 1993.
@@ -1855,3 +1869,10 @@ El estudio del [[sijismo/estudios/el-guru-granth-sahib|Gurú Granth Sahib]] ampl
 567. James Ponniah. [Agency in the Subaltern Encounter of Evil (2016)](https://digitalcommons.butler.edu/jhcs/vol29/iss1/7/).
 568. James Ponniah. [Alternative Discourses of Kali Yuga in Ayyā Vaḷi (2014), Niḍān 26(1), pp. 65–87](https://nidan.ukzn.ac.za/wp-content/uploads/2022/10/Nidan-Volume-26-July-2014_2-min.pdf#page=77).
 569. Vivek V. Narayan. [Mirrors of the Soul: Performative Egalitarianisms and Genealogies of the Human in Colonial-era Travancore, 1854–1927 (2020)](https://doi.org/10.26812/caste.v1i1.96).
+570. I. W. Mabbett. [The ‘Indianization’ of Southeast Asia: Reflections on the Historical Sources](https://www.cambridge.org/core/journals/journal-of-southeast-asian-studies/article/abs/indianization-of-southeast-asia-reflections-on-the-historical-sources/E70DF10D33A2F7C60CDD38D6313CFC1D).
+571. Johannes Bronkhorst. [The Spread of Sanskrit in Southeast Asia (2015)](https://www.cambridge.org/core/books/abs/early-interactions-between-south-and-southeast-asia/spread-of-sanskrit-in-southeast-asia/1BD7B8481D9B9AF7D1661A8D51C9EF49).
+572. William A. Southworth. [Champa, The Oxford Handbook of Early Southeast Asia (2022)](https://doi.org/10.1093/oxfordhb/9780199355358.013.34).
+573. Michel Picard. [Agama Hindu Under Pressure From Muslim and Christian Proselytizing (2021)](https://doi.org/10.7591/cornell/9781501760433.003.0010).
+574. Clifford Geertz. [Negara: The Theatre State in Nineteenth-Century Bali (1980)](https://press.princeton.edu/books/paperback/9780691007786/negara).
+575. J. Stephen Lansing. [Priests and Programmers: Technologies of Power in the Engineered Landscape of Bali](https://press.princeton.edu/books/paperback/9780691130668/priests-and-programmers).
+576. Meghan Hynson. [A Balinese ‘Call to Prayer’: Sounding Religious Nationalism and Local Identity in the Puja Tri Sandhya (2021)](https://www.mdpi.com/2077-1444/12/8/668).

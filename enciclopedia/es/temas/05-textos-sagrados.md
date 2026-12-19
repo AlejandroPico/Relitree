@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 7960
+palabras: 8113
 fuentes:
   - "https://obnb.uk/p16707532-the-rigveda-the-earliest-religious-poetry-of-india"
   - "https://fid4sa-repository.ub.uni-heidelberg.de/110/1/VedicCanon_1997.pdf"
@@ -511,6 +511,12 @@ fuentes:
   - "https://scholar.uoc.ac.in/server/api/core/bitstreams/39a951b5-713f-48b5-9803-f82ad1fdb1d1/content"
   - "https://orimssku.in/wp-content/uploads/2024/08/3_merged.pdf#page=201"
   - "https://ayyavaikundaranubandham.com/books/"
+  - "https://www.cambridge.org/core/books/abs/early-interactions-between-south-and-southeast-asia/spread-of-sanskrit-in-southeast-asia/1BD7B8481D9B9AF7D1661A8D51C9EF49"
+  - "https://www.cambridge.org/core/journals/journal-of-southeast-asian-studies/article/abs/medieval-tamillanguage-inscriptions-in-southeast-asia-and-china/AE040EECE2065D89B3E37C5B52D9DF42"
+  - "https://ich.unesco.org/en/RL/wayang-00063"
+  - "https://penerbit.brin.go.id/press/catalog/book/2132"
+  - "https://ejournal1.unud.ac.id/index.php/kajianbali/article/view/3884"
+  - "https://www.mdpi.com/2077-1444/12/8/668"
 ---
 
 # Textos sagrados del mundo comparados
@@ -1192,6 +1198,13 @@ Durante [[sijismo/estudios/el-imperio-sij|el Imperio sij]], el patronazgo del Ha
 
 [[sijismo/estudios/practicas-y-festividades-sijs|Prácticas y festividades sijs]] sigue un servicio público desde el canto hasta el hukam y describe el lugar de la escritura en el nombre, el enlace matrimonial y la despedida. Las secuencias de lectura y las traducciones se pueden cotejar con el archivo de hukamnamas del Harmandir Sahib. [428, 429, 430, 431]
 
+
+## Sánscrito, antiguo javanés y manuscritos lontar
+
+En [[hindu-sea|Hinduismo del Sudeste Asiático]], las consagraciones en sánscrito del primer milenio de nuestra era y las inscripciones en lenguas locales permiten distinguir el elogio, la dedicación y la gestión de bienes de un templo. Los testimonios tamiles medievales documentan además redes de comerciantes. Las versiones del Ramayana y del Mahabharata conservadas y recreadas en el archipiélago tienen funciones literarias, teatrales y religiosas, sin constituir un canon único compartido por todas las comunidades. [496, 497, 498]
+
+En [[bali|Hinduismo balinés]], los lontar de hoja de palma conservan repertorios del antiguo javanés y el balinés, entre otras lenguas: tattwa, kakawin, cómputos, rituales y textos no religiosos. Los manuscritos concretos, sus copias y su proceso de edición son diferentes del momento de composición de la obra. El estudio de la oración Puja Tri Sandhya y de los mantras tántricos muestra además dos formas distintas de transmisión del conocimiento, una de alcance público contemporáneo y otra vinculada a procedimientos especializados. [499, 500, 501]
+
 ## Fuentes
 
 - UNESCO. [Tradition of Vedic chanting](https://ich.unesco.org/en/RL/vedic-chanting-00062).
@@ -1714,3 +1727,9 @@ Durante [[sijismo/estudios/el-imperio-sij|el Imperio sij]], el patronazgo del Ha
 493. Harikrishnan, University of Calicut. [Estudio académico del Akilathirattu Ammanai y Arul Nool, pp. 116–121](https://scholar.uoc.ac.in/server/api/core/bitstreams/39a951b5-713f-48b5-9803-f82ad1fdb1d1/content).
 494. Journal of Manuscript Studies. [Arulnool, estudio de forma y contenido](https://orimssku.in/wp-content/uploads/2024/08/3_merged.pdf#page=201).
 495. Ayya Vaikundar Anubandham. [Books, Akilathirattu Ammanai y Arul Nool (fuente confesional)](https://ayyavaikundaranubandham.com/books/).
+496. Johannes Bronkhorst. [The Spread of Sanskrit in Southeast Asia (2015)](https://www.cambridge.org/core/books/abs/early-interactions-between-south-and-southeast-asia/spread-of-sanskrit-in-southeast-asia/1BD7B8481D9B9AF7D1661A8D51C9EF49).
+497. Jan Wisseman Christie. [The Medieval Tamil-language Inscriptions in Southeast Asia and China (1998)](https://www.cambridge.org/core/journals/journal-of-southeast-asian-studies/article/abs/medieval-tamillanguage-inscriptions-in-southeast-asia-and-china/AE040EECE2065D89B3E37C5B52D9DF42).
+498. UNESCO. [Wayang puppet theatre, patrimonio cultural inmaterial](https://ich.unesco.org/en/RL/wayang-00063).
+499. Prima Dona Hapsari. [Gerakan Sosial Baru Membaca Naskah Lontar Bali](https://penerbit.brin.go.id/press/catalog/book/2132).
+500. Ida Bagus Putu Suamba. [Tantric Elements in Balinese Hindu Rituals, Jurnal Kajian Bali](https://ejournal1.unud.ac.id/index.php/kajianbali/article/view/3884).
+501. Meghan Hynson. [A Balinese ‘Call to Prayer’: Sounding Religious Nationalism and Local Identity in the Puja Tri Sandhya (2021)](https://www.mdpi.com/2077-1444/12/8/668).

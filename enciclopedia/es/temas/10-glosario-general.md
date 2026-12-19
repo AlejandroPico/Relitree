@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 7602
+palabras: 7780
 fuentes:
   - "https://fid4sa-repository.ub.uni-heidelberg.de/110/1/VedicCanon_1997.pdf"
   - "https://vedicheritage.gov.in/introduction/"
@@ -546,6 +546,14 @@ fuentes:
   - "https://nidan.ukzn.ac.za/wp-content/uploads/2022/10/Nidan-Volume-26-July-2014_2-min.pdf#page=77"
   - "https://ayyavazhi.org/pancha-pathis/"
   - "https://ayyavazhi.org/social-reforms/"
+  - "https://www.metmuseum.org/art/collection/search/38162"
+  - "https://doi.org/10.1017/CBO9781107051119.015"
+  - "https://whc.unesco.org/en/list/1194/"
+  - "https://doi.org/10.7591/cornell/9781501760433.003.0010"
+  - "https://penerbit.brin.go.id/press/catalog/book/2132"
+  - "https://www.spafajournal.org/index.php/spafa1991journal/article/download/149/137"
+  - "https://link.springer.com/article/10.1007/s44213-025-00043-w"
+  - "https://e-journal.iahn-gdepudja.ac.id/index.php/SD/article/download/366/221/"
 ---
 
 # Glosario general
@@ -1337,6 +1345,15 @@ En [[gaudiya|Vaishnavismo gaudiya]], **rasa** designa el sabor afectivo de la re
 
 *Hukamnama* designa aquí el pasaje leído como orientación. *Kirtan* es el canto devocional y *seva* el servicio. *Sangat* designa a la congregación. [[sijismo/estudios/practicas-y-festividades-sijs|Prácticas y festividades sijs]] sitúa esos términos en contextos de uso, y [[sijismo/estudios/el-sijismo-hoy|El sijismo hoy]] muestra su empleo en varias comunidades de la diáspora. [454, 455, 456, 457, 458, 459]
 
+
+## Vocabulario de las tradiciones hindúes sudorientales
+
+**Harihara.** Figura conjunta de Hari (Vishnu) y Hara (Shiva). Tiene representaciones preangkorianas específicas en [[hindu-sea|Camboya y Vietnam]]. **Cosmópolis sánscrita.** Marco historiográfico para la circulación de la lengua y formas literarias de prestigio en diferentes poderes políticos; no equivale a un imperio territorial. [525]
+
+**Agama.** En Indonesia, categoría religiosa de identificación pública e institucional; no coincide necesariamente con todos los usos históricos de la voz sánscrita. **Adat.** Conjunto de prácticas y normas comunitarias. **Lontar.** Manuscrito de hojas de palma de diversos contenidos, incluidos textos religiosos y de enseñanza. **Panca Sraddha.** Cinco principios de fe en enseñanza hindú balinesa (Widhi, Atman, Karma Phala, Punarbhawa y Moksha). [528, 529, 532]
+
+**Pura.** Templo hindú balinés. **Tri Mandala.** Organización espacial de tres ámbitos con grados diferenciados de sacralidad. **Panca Yadnya.** Cinquena de ámbitos ceremoniales: divinidades, especialistas, antepasados, etapas de la vida y potencias del mundo. **Pawukon.** Ciclo ritual de 210 días. **Wuku.** Semana de siete días en ese ciclo. **Subak.** Asociación de regantes con dimensiones religiosas, técnicas y comunitarias. **Tri Hita Karana.** Tres relaciones del bienestar: divinidad, personas y entorno. Sus ejemplos se explican en [[bali|Hinduismo balinés]]. [530, 531, 526, 527]
+
 ## Fuentes
 
 - Relitree. [Guía para agentes y colaboradores](https://github.com/AlejandroPico/Relitree/blob/main/agentes.md).
@@ -1895,3 +1912,11 @@ En [[gaudiya|Vaishnavismo gaudiya]], **rasa** designa el sabor afectivo de la re
 522. James Ponniah. [Alternative Discourses of Kali Yuga in Ayyā Vaḷi (2014), Niḍān 26(1), pp. 65–87](https://nidan.ukzn.ac.za/wp-content/uploads/2022/10/Nidan-Volume-26-July-2014_2-min.pdf#page=77).
 523. Ayyavazhi.org. [Pancha Pathis (información confesional)](https://ayyavazhi.org/pancha-pathis/).
 524. Ayyavazhi.org. [Social Reforms (memoria confesional)](https://ayyavazhi.org/social-reforms/).
+525. Metropolitan Museum of Art. [Harihara, finales del siglo VII o principios del VIII, n.º 1977.241](https://www.metmuseum.org/art/collection/search/38162).
+526. Nachum Dershowitz y Edward M. Reingold. [The Balinese Pawukon Calendar, Calendrical Calculations](https://doi.org/10.1017/CBO9781107051119.015).
+527. UNESCO. [Cultural Landscape of Bali Province: the Subak System as a Manifestation of the Tri Hita Karana Philosophy (2012)](https://whc.unesco.org/en/list/1194/).
+528. Michel Picard. [Agama Hindu Under Pressure From Muslim and Christian Proselytizing (2021)](https://doi.org/10.7591/cornell/9781501760433.003.0010).
+529. Prima Dona Hapsari. [Gerakan Sosial Baru Membaca Naskah Lontar Bali](https://penerbit.brin.go.id/press/catalog/book/2132).
+530. SPAFA Journal. [Estudio de la performance de topeng en las ceremonias Panca Yadnya](https://www.spafajournal.org/index.php/spafa1991journal/article/download/149/137).
+531. City and Built Environment. [Contemporary urban design in Denpasar based on Balinese local culture and architecture (2025)](https://link.springer.com/article/10.1007/s44213-025-00043-w).
+532. Ni Putu Sudewi Budhawati. [Konsep Ketuhanan dalam Sistem Kepercayaan Masyarakat Bali Beragama Hindu di Lombok](https://e-journal.iahn-gdepudja.ac.id/index.php/SD/article/download/366/221/).

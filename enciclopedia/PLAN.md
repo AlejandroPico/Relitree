@@ -788,8 +788,10 @@ Las primeras entregas cubren los movimientos judíos modernos. Los Saduceos se s
 
 ## Fase E40 · Hinduismo y sijismo · tradiciones (3/4)
 
-- Hinduismo del Sudeste Asiático (`hindu-sea`)
-- Hinduismo balinés (`bali`)
+**Entrega 40.1.** Relitree 1.8.80. Dos de once fichas completas con 25.520 palabras de cuerpo y 21 esquemas propios. Actualizados los seis temas comparativos de E01.
+
+- [x] [Hinduismo del Sudeste Asiático](es/religiones/hindu-sea.md). 11.759 palabras de cuerpo y 10 figuras.
+- [x] [Hinduismo balinés](es/religiones/bali.md). 13.761 palabras de cuerpo y 11 figuras.
 - Shaktismo (`shaktismo`)
 - Vedanta advaita (`advaita`)
 - Tradición smarta (`smarta`)

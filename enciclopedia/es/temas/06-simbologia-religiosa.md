@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 7527
+palabras: 7664
 fuentes:
   - "https://academic.oup.com/book/50014/chapter-abstract/422709244"
   - "https://gretil.sub.uni-goettingen.de/gretil.htm"
@@ -479,6 +479,11 @@ fuentes:
   - "https://books.google.com/books?id=EMSkPAAACAAJ"
   - "https://doi.org/10.26812/caste.v1i1.96"
   - "https://ayyavazhi.org/social-reforms/"
+  - "https://www.metmuseum.org/art/collection/search/38162"
+  - "https://whc.unesco.org/en/list/642"
+  - "https://whc.unesco.org/en/list/668/"
+  - "https://link.springer.com/article/10.1007/s44213-025-00043-w"
+  - "https://unstats.un.org/unsd/ungegn/working_groups/training/Bali_Indonesia/documents/Day2/4_Cultural%20Heritage%20in%20Bali.pdf"
 ---
 
 # Simbología religiosa comparada
@@ -1126,6 +1131,13 @@ Las acuñaciones estudiadas en [[sijismo/estudios/el-imperio-sij|El Imperio sij]
 
 En [[sijismo/estudios/practicas-y-festividades-sijs|Prácticas y festividades sijs]], el *nishan sahib* señala el gurdwara y las cinco K corresponden a la disciplina de iniciación. [[sijismo/estudios/el-sijismo-hoy|El sijismo hoy]] muestra cómo la visibilidad de estos signos se trata en escuelas y espacios públicos de distintas diásporas. [397, 398, 399, 400, 401]
 
+
+## Harihara y la arquitectura sagrada balinesa
+
+La imagen preangkoriana de Harihara, que combina atributos de Shiva (Hara) y Vishnu (Hari), conserva una diferenciación visible en el tocado y en el tercer ojo. El ejemplo estudiado en [[hindu-sea|el Sudeste Asiático]] se sitúa a finales del siglo VII o principios del VIII; el motivo no permite reconstruir por sí solo un sistema teológico completo. Los conjuntos de Angkor y Prambanan muestran relaciones espaciales distintas entre santuarios, montañas sagradas y otras divinidades. [466, 467, 468]
+
+En [[bali|Bali]], el esquema Tri Mandala distingue los ámbitos exterior, intermedio e interior de numerosos recintos. La puerta partida *candi bentar*, el meru de cubierta escalonada y el altar padmasana corresponden a formas arquitectónicas diferentes. El tejido poleng, el penjor y otros motivos adquieren funciones concretas según la ceremonia y el lugar. Las fichas incorporan esquemas propios, distinguidos expresamente de reproducciones de objetos históricos. [469, 470]
+
 ## Fuentes
 
 - The Metropolitan Museum of Art. [The Art of South and Southeast Asia: A Resource for Educators](https://resources.metmuseum.org/resources/metpublications/pdf/The_Art_of_South_and_Southeast_Asia_A_Resource_for_Educators.pdf). Apartados de iconografía budista.
@@ -1617,3 +1629,8 @@ En [[sijismo/estudios/practicas-y-festividades-sijs|Prácticas y festividades si
 463. G. Patrick. [Religion and Subaltern Agency: A Case-study of Ayyā Val̲i (2003)](https://books.google.com/books?id=EMSkPAAACAAJ).
 464. Vivek V. Narayan. [Mirrors of the Soul: Performative Egalitarianisms and Genealogies of the Human in Colonial-era Travancore, 1854–1927 (2020)](https://doi.org/10.26812/caste.v1i1.96).
 465. Ayyavazhi.org. [Social Reforms (memoria confesional)](https://ayyavazhi.org/social-reforms/).
+466. Metropolitan Museum of Art. [Harihara, finales del siglo VII o principios del VIII, n.º 1977.241](https://www.metmuseum.org/art/collection/search/38162).
+467. UNESCO. [Prambanan Temple Compounds](https://whc.unesco.org/en/list/642).
+468. UNESCO. [Angkor, patrimonio mundial](https://whc.unesco.org/en/list/668/).
+469. City and Built Environment. [Contemporary urban design in Denpasar based on Balinese local culture and architecture (2025)](https://link.springer.com/article/10.1007/s44213-025-00043-w).
+470. United Nations Statistics Division. [Cultural Heritage in Bali, documentación sobre Tri Mandala](https://unstats.un.org/unsd/ungegn/working_groups/training/Bali_Indonesia/documents/Day2/4_Cultural%20Heritage%20in%20Bali.pdf).

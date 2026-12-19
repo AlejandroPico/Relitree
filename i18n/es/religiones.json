@@ -211,8 +211,8 @@
  },
  "bali": {
   "nombre": "Hinduismo balinés",
-  "alias": [],
-  "resumen": "Agama Hindu Dharma: hinduismo isleño fundido con culto a antepasados y espíritus locales."
+  "alias": ["Agama Hindu Bali","Agama Hindu Dharma","Agama Tirtha","Hindu Dharma","Hinduismo de Bali"],
+  "resumen": "Tradición religiosa viva de Bali, con culto a divinidades y antepasados, templos comunitarios, agua sagrada, Panca Yadnya, calendarios Pawukon y Saka y redes de subak."
  },
  "baltica": {
   "nombre": "Religión báltica",
@@ -601,8 +601,8 @@
  },
  "hindu-sea": {
   "nombre": "Hinduismo del Sudeste Asiático",
-  "alias": [],
-  "resumen": "Reinos indianizados como Funan, Champa, Angkor y Majapahit, con templos a Shiva y Vishnu."
+  "alias": ["Hinduismo indochino","Hinduismo del Sudeste de Asia","Hinduismo jemer","Hinduismo cham","Hinduismo javanés","Hinduismo del Sureste Asiático"],
+  "resumen": "Tradiciones hindúes históricas y actuales del Sudeste Asiático: intercambios marítimos, cultos de Champa, Angkor y Java, textos, templos y continuidades regionales."
  },
  "hinduismo": {
   "nombre": "Hinduismo clásico",

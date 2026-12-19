@@ -1,5 +1,9 @@
 # Relitree
 
+**Versión 1.8.80**
+
+La entrega 40.1 abre E40 con Hinduismo del Sudeste Asiático y Hinduismo balinés: dos de once fichas. Contienen 25.520 palabras de cuerpo y 21 esquemas originales; incluyen estudios de Funan, Champa, Angkor, Java, las instituciones religiosas, los calendarios de Bali y sus prácticas. Actualizados los seis temas comparativos de E01.
+
 **Versión 1.8.79**
 
 La entrega 39.6 completa E39 con Swaminarayan y Ayyavazhi: doce fichas de doce. Las dos nuevas fichas contienen 22.127 palabras de cuerpo, diez fotografías documentales con licencia y diez esquemas originales. Incluyen enlaces desde E01. El botón de información abre ahora un cuadro de Acerca de con el diseño editorial de Historicmap, adaptable a móvil y a los temas de Relitree.
