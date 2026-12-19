@@ -656,7 +656,7 @@ Las primeras entregas cubren los movimientos judíos modernos. Los Saduceos se s
 
 **Entrega 34.3.** Las seis escuelas filosóficas, Templos y arquitectura sagrada, Festividades hindúes y Simbología hindú. Relitree 1.8.58. Cierra E34 con sus doce artículos completos. Actualizados los seis temas de E01.
 
-- [x] [Hinduismo (artículo principal, por épocas)](es/religiones/hinduismo.md). 10.970 palabras de cuerpo y 12 figuras documentadas.
+- [x] [Hinduismo (artículo principal, por épocas)](es/religiones/hinduismo.md). 11.018 palabras de cuerpo y 12 figuras documentadas.
 - [x] [Los Vedas](es/religiones/hinduismo/fundamentos/los-vedas.md). 5.259 palabras de cuerpo y 3 figuras documentadas.
 - [x] [Las Upanishads](es/religiones/hinduismo/fundamentos/las-upanishads.md). 5.241 palabras de cuerpo y 3 figuras documentadas.
 - [x] [El Mahabharata y la Bhagavad Gita](es/religiones/hinduismo/fundamentos/mahabharata-y-bhagavad-gita.md). 5.247 palabras de cuerpo y 3 figuras documentadas.
@@ -765,12 +765,14 @@ Las primeras entregas cubren los movimientos judíos modernos. Los Saduceos se s
 
 **Entrega 39.2.** Relitree 1.8.75. Cuatro de doce fichas completas. Movimiento bhakti y Tradición varkari aportan 20.626 palabras de cuerpo y 20 figuras. Actualizados los seis temas comparativos de E01.
 
+**Entrega 39.3.** Relitree 1.8.76. Seis de doce fichas completas. Vaishnavismo gaudiya y Hare Krishna (ISKCON) aportan 21.597 palabras de cuerpo y 20 figuras (9 fotografías y 11 esquemas). Actualizados los seis temas comparativos de E01.
+
 - [x] [Lingayatismo](es/religiones/lingayat.md). 10.081 palabras de cuerpo y 10 figuras documentadas.
-- [x] [Vaishnavismo](es/religiones/visnuismo.md). 10.582 palabras de cuerpo y 10 figuras documentadas.
+- [x] [Vaishnavismo](es/religiones/visnuismo.md). 10.632 palabras de cuerpo y 10 figuras documentadas.
 - [x] [Movimiento bhakti](es/religiones/bhakti.md). 10.048 palabras de cuerpo y 10 figuras documentadas.
 - [x] [Tradición varkari](es/religiones/varkari.md). 10.578 palabras de cuerpo y 10 figuras documentadas.
-- Vaishnavismo gaudiya (`gaudiya`)
-- Hare Krishna (ISKCON) (`iskcon`)
+- [x] [Vaishnavismo gaudiya](es/religiones/gaudiya.md). 11.149 palabras de cuerpo y 10 figuras documentadas.
+- [x] [Hare Krishna (ISKCON)](es/religiones/iskcon.md). 10.448 palabras de cuerpo y 10 figuras documentadas.
 - Sri vaishnavismo (`sri-vaishnavismo`)
 - Dvaita vedanta (`dvaita`)
 - Tradición ramanandi (`ramanandi`)

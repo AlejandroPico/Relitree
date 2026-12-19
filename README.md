@@ -1,5 +1,9 @@
 # Relitree
 
+**Versión 1.8.76**
+
+La entrega 39.3 publica Vaishnavismo gaudiya y Hare Krishna (ISKCON). Incluye los maestros y teología gaudiya, la historia institucional de ISKCON, nueve fotografías documentales con licencia y once esquemas originales, además de referencias desde E01. E39 reúne seis fichas completas de doce.
+
 **Versión 1.8.75**
 
 La entrega 39.2 publica Movimiento bhakti y Tradición varkari. Los nodos abren estudios de las corrientes devocionales de la India y de los santos, escrituras y peregrinaciones de Pandharpur, con veinte figuras y referencias desde E01. E39 reúne cuatro fichas completas de doce.

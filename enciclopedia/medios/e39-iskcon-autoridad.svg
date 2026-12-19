@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="349" viewBox="0 0 960 349" role="img" aria-labelledby="tit desc">
+<title id="tit">Tipos de autoridad en ISKCON</title><desc id="desc">Las funciones de fundador, gobierno y servicio local no son equivalentes</desc>
+<rect width="960" height="349" fill="#faf8f2"/>
+<text x="36" y="49" font-family="Georgia, serif" font-size="30" font-weight="400" fill="#9e6331">Tipos de autoridad en ISKCON</text>
+<path d="M36 74L924 74" stroke="#9e6331" stroke-width="2"/>
+<text x="36" y="106" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#9e6331">FUNDADOR</text>
+<text x="244" y="106" font-family="Georgia, serif" font-size="21" font-weight="400" fill="#202b32">Prabhupada</text>
+<text x="558" y="106" font-family="Arial, sans-serif" font-size="18" font-weight="400" fill="#384851">Referencia doctrinal y maestro común.</text>
+<path d="M36 132L924 132" stroke="#c9cac1" stroke-width="1"/>
+<text x="36" y="159" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#9e6331">GBC</text>
+<text x="244" y="159" font-family="Georgia, serif" font-size="21" font-weight="400" fill="#202b32">Dirección colegiada</text>
+<text x="558" y="159" font-family="Arial, sans-serif" font-size="18" font-weight="400" fill="#384851">Aprobación de resoluciones y</text>
+<text x="558" y="182" font-family="Arial, sans-serif" font-size="18" font-weight="400" fill="#384851">coordinación.</text>
+<path d="M36 204L924 204" stroke="#c9cac1" stroke-width="1"/>
+<text x="36" y="231" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#9e6331">GURUS</text>
+<text x="244" y="231" font-family="Georgia, serif" font-size="21" font-weight="400" fill="#202b32">Maestros</text>
+<text x="558" y="231" font-family="Arial, sans-serif" font-size="18" font-weight="400" fill="#384851">Iniciación o instrucción según los</text>
+<text x="558" y="254" font-family="Arial, sans-serif" font-size="18" font-weight="400" fill="#384851">procedimientos.</text>
+<path d="M36 276L924 276" stroke="#c9cac1" stroke-width="1"/>
+<text x="36" y="303" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#9e6331">CENTROS</text>
+<text x="244" y="303" font-family="Georgia, serif" font-size="21" font-weight="400" fill="#202b32">Responsables locales</text>
+<text x="558" y="303" font-family="Arial, sans-serif" font-size="18" font-weight="400" fill="#384851">Culto, atención y administración.</text>
+</svg>

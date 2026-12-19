@@ -4,6 +4,12 @@ El registro de entregas recoge el trabajo incorporado. Las fases pendientes deta
 
 ## Registro de entregas
 
+- [x] Relitree 1.8.76. Entrega 39.3, con [Vaishnavismo gaudiya](enciclopedia/es/religiones/gaudiya.md) y [Hare Krishna (ISKCON)](enciclopedia/es/religiones/iskcon.md). Seis de doce fichas de E39, 21.597 palabras de cuerpo nuevas, 9 fotografías y 11 esquemas.
+  - E01, textos y símbolos. Canon de Caitanya, Sandarbhas, traducciones de Prabhupada y signos de culto gaudiyas.
+  - E01, calendario y mapa. Gaura Purnima, Ratha Yatra, linajes históricos y centros internacionales de ISKCON.
+  - E01, historiografía y glosario. Stewart, Okita y Rochford; rasa, prema, acintya-bhedabheda y GBC.
+  - La siguiente ficha es Sri vaishnavismo.
+
 - [x] Relitree 1.8.75. Entrega 39.2, con [Movimiento bhakti](enciclopedia/es/religiones/bhakti.md) y [Tradición varkari](enciclopedia/es/religiones/varkari.md). Cuatro de doce fichas de E39, 20.626 palabras de cuerpo nuevas y 20 figuras.
   - E01, textos y símbolos. Tēvāram y Divya Prabandham, Jñāneśvarī y abhangas; pintura de Govardhana, iconografía de Viṭṭhala y pādukās.
   - E01, calendario y mapa. Mārgaḻi, Āṣāḍha y Kārttika; sattras y namghars de Assam, afluencia de Pandharpur de 2025 diferenciada de la afiliación.

@@ -1,7 +1,7 @@
 ---
 estado: completo
 fase: E34
-palabras: 10970
+palabras: 11018
 titulo_indice: Hinduismo
 ficha_resumen: {"Atlas": "Hinduismo clásico y continuidad por épocas", "Marco histórico": "Subcontinente indio y redes regionales y transnacionales", "Textos": "Vedas, Upanishads, epopeyas, Puranas y tradiciones de culto", "Formas de práctica": "Ritual doméstico y de templo, peregrinación, yoga y devoción", "Afiliación mundial": "Cerca de 1.200 millones en 2020, según Pew Research Center"}
 fuentes:
@@ -150,6 +150,11 @@ fuentes:
   - "https://www.jstor.org/stable/j.ctt1c84d6f"
   - "https://cup.columbia.edu/book/the-quotidian-revolution/9780231542418/"
   - "https://www.incredibleindia.gov.in/en/festivals-and-events/maharashtra/pandhrichi-vaari"
+  - "https://academic.oup.com/reference/62357/reference-article-abstract/554513461"
+  - "https://vedabase.io/en/library/cc/"
+  - "https://www.routledge.com/The-Chaitanya-Vaishnava-Vedanta-of-Jiva-Gosvami-When-Knowledge-Meets-Devotion/Gupta/p/book/9780203500682"
+  - "https://academic.oup.com/reference/62357/reference-article-abstract/554511045"
+  - "https://opensquare.nyupress.org/books/9780814769072/"
 ---
 
 # El hinduismo por épocas
@@ -485,6 +490,8 @@ El [[lingayat|Lingayatismo]] aborda los vacanas, el culto personal a Shiva y los
 
 El [[bhakti|Movimiento bhakti]] reúne testimonios del desarrollo de la devoción en las tradiciones tamiles, kannada, marathis y septentrionales, así como debates acerca de su definición histórica. La [[varkari|Tradición varkari]] permite seguir un caso regional en profundidad, con Pandharpur, Viṭṭhala, el corpus de Jñāneśvara y las peregrinaciones de los santos. [142, 143, 144, 145]
 
+El [[gaudiya|Vaishnavismo gaudiya]] desarrolla la teología de Radha y Krishna, los maestros de Vrindavan, el canto de los nombres y los linajes de Caitanya. [[iskcon|Hare Krishna (ISKCON)]] estudia una de sus ramas contemporáneas, con el proyecto editorial de Prabhupada, la expansión internacional y las reformas de su organización. [146, 147, 148, 149, 150]
+
 ## Deidades hindúes (I)
 
 [[hinduismo/deidades-i/brahma-y-sarasvati|Brahma y Sarasvati]] reúne los relatos de creación y la relación de Sarasvatī con el río, la palabra y el aprendizaje. [[hinduismo/deidades-i/vishnu-y-lakshmi|Vishnu y Lakshmi]] presenta sus manifestaciones, imágenes y cultos de templo y hogar. [[hinduismo/deidades-i/shiva-y-parvati|Shiva y Parvati]] sigue la ascesis, el matrimonio, las formas de la Diosa y las imágenes que reúnen a la pareja. [53, 54, 55, 56, 57, 58]
@@ -648,3 +655,8 @@ El [[bhakti|Movimiento bhakti]] reúne testimonios del desarrollo de la devoció
 143. John Stratton Hawley. [A Storm of Songs: India and the Idea of the Bhakti Movement (2015)](https://www.jstor.org/stable/j.ctt1c84d6f).
 144. Christian Lee Novetzke. [The Quotidian Revolution](https://cup.columbia.edu/book/the-quotidian-revolution/9780231542418/).
 145. Ministerio de Turismo de India. [Pandharichi Wari](https://www.incredibleindia.gov.in/en/festivals-and-events/maharashtra/pandhrichi-vaari).
+146. Ravi M. Gupta. [Gauḍīya Vaiṣṇavism, Oxford Bibliographies](https://academic.oup.com/reference/62357/reference-article-abstract/554513461).
+147. Kṛṣṇadāsa Kavirāja; traducción y comentario A. C. Bhaktivedanta Swami. [Śrī Caitanya-caritāmṛta, edición confesional](https://vedabase.io/en/library/cc/).
+148. Ravi M. Gupta. [The Chaitanya Vaishnava Vedanta of Jiva Gosvami](https://www.routledge.com/The-Chaitanya-Vaishnava-Vedanta-of-Jiva-Gosvami-When-Knowledge-Meets-Devotion/Gupta/p/book/9780203500682).
+149. Kenneth R. Valpey. [International Society for Krishna Consciousness, Oxford Bibliographies](https://academic.oup.com/reference/62357/reference-article-abstract/554511045).
+150. E. Burke Rochford Jr. [Hare Krishna Transformed (2007), acceso abierto](https://opensquare.nyupress.org/books/9780814769072/).

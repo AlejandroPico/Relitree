@@ -1,7 +1,7 @@
 ---
 estado: completo
 fase: E39
-palabras: 10582
+palabras: 10632
 ficha_resumen: {"Centro del culto": "Vishnu, Krishna, Rama y otras formas divinas", "Textos": "Vedas, epopeyas, Purāṇas y repertorios rituales", "Escuelas": "Sri vaishnavismo, Dvaita y tradiciones regionales", "Prácticas": "Bhakti, pūjā, recitación y peregrinación"}
 fuentes:
   - "https://academic.oup.com/reference/62357/reference-article-abstract/554505118"
@@ -56,6 +56,11 @@ fuentes:
   - "https://vedabase.io/en/library/sb/7/5/23-24/"
   - "https://cup.columbia.edu/book/the-quotidian-revolution/9780231542418/"
   - "https://www.incredibleindia.gov.in/en/festivals-and-events/maharashtra/pandhrichi-vaari"
+  - "https://vedabase.io/en/library/cc/"
+  - "https://www.routledge.com/The-Chaitanya-Vaishnava-Vedanta-of-Jiva-Gosvami-When-Knowledge-Meets-Devotion/Gupta/p/book/9780203500682"
+  - "https://vedabase.io/en/library/sb/1/3/28/"
+  - "https://academic.oup.com/reference/62357/reference-article-abstract/554511045"
+  - "https://academic.oup.com/book/35280/chapter-abstract/299879717"
 ---
 
 # Vaishnavismo
@@ -153,6 +158,8 @@ La existencia de diversas tradiciones teístas no impide reconocer prácticas co
 Al hablar de liberación, mokṣa, las fuentes vaishnavas suelen atribuir una gran importancia a la continuidad de la relación con el Señor. Algunos autores desarrollan qué lugar ocupan las almas liberadas en la morada divina y en qué consiste su conocimiento. Otros dan prioridad a la experiencia del amor y la posibilidad de servir al Señor. Las expresiones empleadas en los poemas pueden formular ese anhelo mediante imágenes de cercanía, presencia y reunión. Las definiciones filosóficas establecen cómo se comprende el estatuto del individuo cuando ha quedado libre de las condiciones que limitaban su experiencia. [1, 2, 16, 17, 18, 19]
 
 La clasificación de nueve modos de devoción en *Bhāgavata Purāṇa* 7.5.23–24 incluye la escucha, el canto, el recuerdo, el culto y distintos modos de entrega. [[bhakti|Movimiento bhakti]] estudia su significado, sus contextos históricos y los repertorios de otras tradiciones religiosas. [[varkari|Tradición varkari]] desarrolla la devoción a Viṭṭhala y el comentario marathi de Jñāneśvara. [50, 51, 52]
+
+En la tradición de [[gaudiya|Vaishnavismo gaudiya]], Krishna se interpreta como Bhagavan mismo, y la relación de Radha con Krishna es paradigmática de la devoción. En [[iskcon|Hare Krishna (ISKCON)]] puede seguirse cómo una organización contemporánea del linaje gaudiya emplea la recitación, los libros y el culto para desarrollar su misión internacional. [53, 54, 55, 56, 57]
 
 ## Formas de presencia según los repertorios rituales
 
@@ -439,3 +446,8 @@ La diversidad de textos, formas de enseñanza y manifestaciones de Vishnu explic
 50. Bhaktivedanta Book Trust. [Bhāgavata Purāṇa 7.5.23–24, texto sánscrito e interpretación gaudiya](https://vedabase.io/en/library/sb/7/5/23-24/).
 51. Christian Lee Novetzke. [The Quotidian Revolution](https://cup.columbia.edu/book/the-quotidian-revolution/9780231542418/).
 52. Ministerio de Turismo de India. [Pandharichi Wari](https://www.incredibleindia.gov.in/en/festivals-and-events/maharashtra/pandhrichi-vaari).
+53. Kṛṣṇadāsa Kavirāja; traducción y comentario A. C. Bhaktivedanta Swami. [Śrī Caitanya-caritāmṛta, edición confesional](https://vedabase.io/en/library/cc/).
+54. Ravi M. Gupta. [The Chaitanya Vaishnava Vedanta of Jiva Gosvami](https://www.routledge.com/The-Chaitanya-Vaishnava-Vedanta-of-Jiva-Gosvami-When-Knowledge-Meets-Devotion/Gupta/p/book/9780203500682).
+55. Bhāgavata Purāṇa 1.3.28; edición BBT. [Kṛṣṇa como Bhagavān](https://vedabase.io/en/library/sb/1/3/28/).
+56. Kenneth R. Valpey. [International Society for Krishna Consciousness, Oxford Bibliographies](https://academic.oup.com/reference/62357/reference-article-abstract/554511045).
+57. Ferdinando Sardella. [Bhaktisiddhānta Sarasvatī and ISKCON](https://academic.oup.com/book/35280/chapter-abstract/299879717).

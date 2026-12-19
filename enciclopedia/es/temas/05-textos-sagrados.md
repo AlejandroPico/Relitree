@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 7621
+palabras: 7714
 fuentes:
   - "https://obnb.uk/p16707532-the-rigveda-the-earliest-religious-poetry-of-india"
   - "https://fid4sa-repository.ub.uni-heidelberg.de/110/1/VedicCanon_1997.pdf"
@@ -474,6 +474,14 @@ fuentes:
   - "https://cup.columbia.edu/book/the-quotidian-revolution/9780231542418/"
   - "https://paperwall.in/best-indian-book-store-online/poetrywala/says-tuka-selected-poems-of-tukaram/"
   - "https://www.tukaram.com/english/lang_english"
+  - "https://academic.oup.com/book/32857"
+  - "https://vedabase.io/en/library/cc/"
+  - "https://www.routledge.com/The-Chaitanya-Vaishnava-Vedanta-of-Jiva-Gosvami-When-Knowledge-Meets-Devotion/Gupta/p/book/9780203500682"
+  - "https://ci.nii.ac.jp/ncid/BA51468568?l=en"
+  - "https://academic.oup.com/reference/62357/reference-article-abstract/554511045"
+  - "https://iskcon.org/history/"
+  - "https://vedabase.io/en/library/bg/"
+  - "https://vedabase.io/en/library/sb/"
 ---
 
 # Textos sagrados del mundo comparados
@@ -1096,6 +1104,12 @@ Los himnos a [[hinduismo/deidades-ii/indra-y-los-dioses-vedicos|Indra]] recuerda
 
 [[hinduismo/fundamentos/hinduismo-clasico|Hinduismo clásico]] sitúa la Bhagavad Gita dentro del Mahābhārata y distingue la fecha de un episodio, el trabajo de una edición crítica y la transmisión de las versiones del texto. [368, 369, 441]
 
+## Canon gaudiya y traducciones de Prabhupada
+
+Los seis *Sandarbhas* de Jiva Gosvami organizan la lectura del Bhagavata Purana desde los medios de conocer hasta el amor devocional. El *Caitanya-caritamrita* de Krishna Dasa Kaviraja integra memoria de Caitanya y elaboración teológica en bengalí y sánscrito. [[gaudiya|Vaishnavismo gaudiya]] distingue la hagiografía y el tratado. [459, 460, 461, 462]
+
+[[iskcon|Hare Krishna (ISKCON)]] estudia la exposición de la Bhagavad Gita, el Bhagavata y el Caitanya-caritamrita en las traducciones y comentarios de Prabhupada, así como la expansión editorial del Bhaktivedanta Book Trust. Una edición confesional informa sobre la interpretación de quien la publica; no sustituye una edición crítica. [460, 463, 464, 465, 466]
+
 ## Himnos tamiles, canciones marathis y comentario
 
 El *Tēvāram* transmite himnos de tres poetas śaivas tamiles del periodo comprendido aproximadamente entre los siglos VI y VIII. La colección de poemas vaishnavas llamada *Divya Prabandham* adquirió autoridad en los templos śrīvaiṣṇavas junto a textos sánscritos. Los cánones de poesía en lenguas regionales se estudian en [[bhakti|Movimiento bhakti]]. [454, 455]
@@ -1616,3 +1630,11 @@ Durante [[sijismo/estudios/el-imperio-sij|el Imperio sij]], el patronazgo del Ha
 456. Christian Lee Novetzke. [The Quotidian Revolution](https://cup.columbia.edu/book/the-quotidian-revolution/9780231542418/).
 457. Tukārām, trad. Dilip Chitre. [Says Tuka: Selected Poetry of Tukaram](https://paperwall.in/best-indian-book-store-online/poetrywala/says-tuka-selected-poems-of-tukaram/).
 458. Dilip Chitre. [Introducción y bibliografía de Says Tuka](https://www.tukaram.com/english/lang_english).
+459. Tony K. Stewart. [The Final Word: The Caitanya Caritamrta and the Grammar of Religious Tradition (2010)](https://academic.oup.com/book/32857).
+460. Kṛṣṇadāsa Kavirāja; traducción y comentario A. C. Bhaktivedanta Swami. [Śrī Caitanya-caritāmṛta, edición confesional](https://vedabase.io/en/library/cc/).
+461. Ravi M. Gupta. [The Chaitanya Vaishnava Vedanta of Jiva Gosvami](https://www.routledge.com/The-Chaitanya-Vaishnava-Vedanta-of-Jiva-Gosvami-When-Knowledge-Meets-Devotion/Gupta/p/book/9780203500682).
+462. Edward C. Dimock Jr. y Tony K. Stewart. [The Caitanya Caritamrta of Krsnadasa Kaviraja (Harvard Oriental Series, 1999)](https://ci.nii.ac.jp/ncid/BA51468568?l=en).
+463. Kenneth R. Valpey. [International Society for Krishna Consciousness, Oxford Bibliographies](https://academic.oup.com/reference/62357/reference-article-abstract/554511045).
+464. ISKCON. [History, relato institucional](https://iskcon.org/history/).
+465. A. C. Bhaktivedanta Swami Prabhupāda / BBT. [Bhagavad-gītā As It Is, edición confesional](https://vedabase.io/en/library/bg/).
+466. A. C. Bhaktivedanta Swami Prabhupāda / BBT. [Śrīmad-Bhāgavatam, edición y comentario](https://vedabase.io/en/library/sb/).

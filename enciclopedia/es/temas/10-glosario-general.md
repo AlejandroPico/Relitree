@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 7331
+palabras: 7407
 fuentes:
   - "https://fid4sa-repository.ub.uni-heidelberg.de/110/1/VedicCanon_1997.pdf"
   - "https://vedicheritage.gov.in/introduction/"
@@ -518,6 +518,11 @@ fuentes:
   - "https://paperwall.in/best-indian-book-store-online/poetrywala/says-tuka-selected-poems-of-tukaram/"
   - "https://www.incredibleindia.gov.in/en/festivals-and-events/maharashtra/pandhrichi-vaari"
   - "https://nirc.nanzan-u.ac.jp/journal/6/article/733/pdf/download"
+  - "https://www.routledge.com/The-Chaitanya-Vaishnava-Vedanta-of-Jiva-Gosvami-When-Knowledge-Meets-Devotion/Gupta/p/book/9780203500682"
+  - "https://religiousstudies.indiana.edu/research/publications/faculty-publications/2003-bhaktirasamrtasindhu.html"
+  - "https://iskcon.org/history/"
+  - "https://gbc.iskcon.org/what-is-iskcon/"
+  - "https://gbc.iskcon.org/"
 ---
 
 # Glosario general
@@ -1244,6 +1249,12 @@ En [[brahmanismo|Brahmanismo]], *brāhmaṇa* designa una clase de prosa ritual,
 
 En [[hinduismo/fundamentos/hinduismo-clasico|Hinduismo clásico]], *bhāgavata* se examina a partir de la autodenominación de Heliodoro en su dedicación a Vāsudeva. *Praśasti* identifica un elogio que puede preservar también datos sobre sus comitentes, como ocurre con los tejedores de Mandsaur. [472, 473, 474, 475]
 
+## Rasa, saṅkīrtana y fundador-ācārya
+
+En [[gaudiya|Vaishnavismo gaudiya]], **rasa** designa el sabor afectivo de la relación con Krishna articulado mediante la teoría estética, **acintya-bhedābheda** la diferencia y no diferencia inconcebibles y **prema** el amor espiritual que se busca alcanzar. [497, 498]
+
+**Saṅkīrtana** es la proclamación colectiva de los nombres de Dios; en [[iskcon|Hare Krishna (ISKCON)]] se utiliza también para actividades de difusión. **GBC** es la comisión de gobierno establecida en 1970 y **fundador-ācārya** designa la posición particular de Prabhupada dentro de la organización. [499, 500, 501]
+
 ## Devoción, poesía y peregrinación marathi
 
 **Śravaṇa**, escucha; **kīrtana**, canto o proclamación de las alabanzas; y **smaraṇa**, recuerdo, son tres de los nueve modos de devoción a Vishnu enumerados en *Bhāgavata Purāṇa* 7.5.23–24. La ficha de [[bhakti|Movimiento bhakti]] explica las nueve expresiones y sus usos. [492]
@@ -1815,3 +1826,8 @@ En [[hinduismo/fundamentos/hinduismo-clasico|Hinduismo clásico]], *bhāgavata* 
 494. Tukārām, trad. Dilip Chitre. [Says Tuka: Selected Poetry of Tukaram](https://paperwall.in/best-indian-book-store-online/poetrywala/says-tuka-selected-poems-of-tukaram/).
 495. Ministerio de Turismo de India. [Pandharichi Wari](https://www.incredibleindia.gov.in/en/festivals-and-events/maharashtra/pandhrichi-vaari).
 496. Shima Iwao. [The Viṭhobā Faith of Mahārāṣṭra (1988)](https://nirc.nanzan-u.ac.jp/journal/6/article/733/pdf/download).
+497. Ravi M. Gupta. [The Chaitanya Vaishnava Vedanta of Jiva Gosvami](https://www.routledge.com/The-Chaitanya-Vaishnava-Vedanta-of-Jiva-Gosvami-When-Knowledge-Meets-Devotion/Gupta/p/book/9780203500682).
+498. David L. Haberman (trad.). [The Bhaktirasamrtasindhu of Rupa Gosvamin](https://religiousstudies.indiana.edu/research/publications/faculty-publications/2003-bhaktirasamrtasindhu.html).
+499. ISKCON. [History, relato institucional](https://iskcon.org/history/).
+500. Governing Body Commission. [What is ISKCON?](https://gbc.iskcon.org/what-is-iskcon/).
+501. Governing Body Commission. [Resoluciones del GBC](https://gbc.iskcon.org/).

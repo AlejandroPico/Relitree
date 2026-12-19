@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 7185
+palabras: 7274
 fuentes:
   - "https://fid4sa-repository.ub.uni-heidelberg.de/110/1/VedicCanon_1997.pdf"
   - "https://ich.unesco.org/en/RL/vedic-chanting-00062"
@@ -556,6 +556,12 @@ fuentes:
   - "https://cup.columbia.edu/book/religion-and-public-memory/9780231512565/"
   - "https://academic.oup.com/book/39382"
   - "https://academic.oup.com/book/39382/chapter-abstract/339063270"
+  - "https://academic.oup.com/book/32857"
+  - "https://academic.oup.com/book/1512"
+  - "https://academic.oup.com/book/1512/chapter-abstract/140952132"
+  - "https://opensquare.nyupress.org/books/9780814769072/"
+  - "https://www.iskconcp.org/history/"
+  - "https://gbc.iskcon.org/new-child-protection-policies-approved-by-iskcon-authorities/"
 ---
 
 # Historia del estudio de las religiones
@@ -1137,6 +1143,12 @@ La edición crítica del [[hinduismo/fundamentos/mahabharata-y-bhagavad-gita|Mah
 ## Testimonios, categorías y comparaciones en el hinduismo
 
 La edición crítica de [[hinduismo/fundamentos/el-ramayana|El Ramayana]], los manuscritos de [[hinduismo/fundamentos/los-puranas|Los Puranas]] y las fuentes de [[hinduismo/fundamentos/castas-y-varnas|Castas y varnas]] ilustran tres problemas de método. Una variante textual depende de su testimonio. Un pasaje de una compilación necesita fecharse por separado. Una regla jerárquica se coteja con archivos y experiencias situadas para valorar sus efectos históricos. [410, 411, 412, 413, 414, 415]
+
+### Hagiografía, genealogía y estudio de una asociación moderna
+
+Tony Stewart examinó cómo el Caitanya-caritamrita integró doctrinas y memorias de los primeros seguidores; Kiyokazu Okita estudió las disputas de genealogía religiosa en el marco del patronazgo de Jai Singh II. [[gaudiya|Vaishnavismo gaudiya]] separa la afirmación de una sucesión espiritual y la documentación histórica. [535, 536, 537]
+
+La investigación sociológica de Burke Rochford aporta otro enfoque: estudia la transformación de hogares, relaciones de género y educación en [[iskcon|Hare Krishna (ISKCON)]]. La documentación de la oficina de protección infantil permite contrastar la cronología de medidas institucionales con el reconocimiento de denuncias de supervivientes. [538, 539, 540]
 
 ### El movimiento y la historia de una memoria devocional
 
@@ -1761,3 +1773,9 @@ El estudio del [[sijismo/estudios/el-guru-granth-sahib|Gurú Granth Sahib]] ampl
 532. Christian Lee Novetzke. [Religion and Public Memory](https://cup.columbia.edu/book/religion-and-public-memory/9780231512565/).
 533. Jon Keune. [Shared Devotion, Shared Food](https://academic.oup.com/book/39382).
 534. Jon Keune. [Memories of Transgressive Commensality](https://academic.oup.com/book/39382/chapter-abstract/339063270).
+535. Tony K. Stewart. [The Final Word: The Caitanya Caritamrta and the Grammar of Religious Tradition (2010)](https://academic.oup.com/book/32857).
+536. Kiyokazu Okita. [Hindu Theology in Early Modern South Asia: The Rise of Devotionalism and the Politics of Genealogy](https://academic.oup.com/book/1512).
+537. Kiyokazu Okita. [Baladeva Vidyābhūṣaṇa and the Govindabhāṣya](https://academic.oup.com/book/1512/chapter-abstract/140952132).
+538. E. Burke Rochford Jr. [Hare Krishna Transformed (2007), acceso abierto](https://opensquare.nyupress.org/books/9780814769072/).
+539. ISKCON Child Protection Office. [History](https://www.iskconcp.org/history/).
+540. Governing Body Commission. [New Child Protection Policies Approved by ISKCON Authorities](https://gbc.iskcon.org/new-child-protection-policies-approved-by-iskcon-authorities/).

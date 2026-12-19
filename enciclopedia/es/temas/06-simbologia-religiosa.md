@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 7171
+palabras: 7269
 fuentes:
   - "https://academic.oup.com/book/50014/chapter-abstract/422709244"
   - "https://gretil.sub.uni-goettingen.de/gretil.htm"
@@ -445,6 +445,12 @@ fuentes:
   - "https://academic.oup.com/reference/62357/reference-article-abstract/554519640"
   - "https://www.incredibleindia.gov.in/en/festivals-and-events/maharashtra/pandhrichi-vaari"
   - "https://rammuseum.org.uk/wp-content/uploads/2022/05/GCUC-World-Cultures-Hinduism.pdf#page=6"
+  - "https://academic.oup.com/book/32857/chapter-abstract/275887466"
+  - "https://vedabase.io/en/library/cc/"
+  - "https://commons.wikimedia.org/wiki/File:CaitanyaMayapur.jpg"
+  - "https://academic.oup.com/reference/62357/reference-article-abstract/554511045"
+  - "https://opensquare.nyupress.org/books/9780814769072/"
+  - "https://commons.wikimedia.org/wiki/File:1972_England_Hare_Krishna.jpg"
 ---
 
 # Simbología religiosa comparada
@@ -1029,6 +1035,12 @@ El *vajra* identifica la victoria de [[hinduismo/deidades-ii/indra-y-los-dioses-
 
 Los relieves de Varāha en Udayagiri y del templo de Deogarh permiten estudiar cómo cambia una imagen al pasar de un abrigo tallado en roca a los muros de un santuario exento. [[hinduismo/fundamentos/hinduismo-clasico|Hinduismo clásico]] presenta ambos conjuntos y sus referencias visuales. [414, 415, 416, 417]
 
+## Radha-Krishna, Gaura y los signos de culto
+
+En [[gaudiya|Vaishnavismo gaudiya]], la figura de Krishna flautista con Radha tiene relación con el amor de Vraja; la representación de Caitanya como Gaura alude a su apariencia dorada y a la transmisión del saṅkīrtana. Una imagen de culto de Mayapur fotografiada en 2012 permite examinar los adornos y flores de Caitanya. [428, 432, 433, 434]
+
+En [[iskcon|Hare Krishna (ISKCON)]], el tilaka vertical, las cuentas de tulasi y determinados estilos de ropa se relacionan con el linaje gaudiya. Un retrato de los seguidores de Londres en 1972 documenta una fase de la organización sin representar la indumentaria cotidiana de todos sus miembros actuales. [435, 436, 437]
+
 ## Figuras de los santos y atributos de Viṭṭhala
 
 El [[bhakti|Movimiento bhakti]] reúne tradiciones que utilizan distintos signos de culto, entre ellos las marcas de la frente de los vaishnavas y las representaciones propias de los santuarios. En el caso de Krishna, la pintura de la escena del monte Govardhana permite reconocer la protección atribuida al dios mediante un relato concreto. [346, 428]
@@ -1525,3 +1537,9 @@ En [[sijismo/estudios/practicas-y-festividades-sijs|Prácticas y festividades si
 429. Erik Reenberg Sand. [Pandharpur and Vitthal](https://academic.oup.com/reference/62357/reference-article-abstract/554519640).
 430. Ministerio de Turismo de India. [Pandharichi Wari](https://www.incredibleindia.gov.in/en/festivals-and-events/maharashtra/pandhrichi-vaari).
 431. Royal Albert Memorial Museum. [World Cultures: Hinduism, objeto 9 Vithoba](https://rammuseum.org.uk/wp-content/uploads/2022/05/GCUC-World-Cultures-Hinduism.pdf#page=6).
+432. Tony K. Stewart. [The Rhetoric of Primer, Commentary, and Canon](https://academic.oup.com/book/32857/chapter-abstract/275887466).
+433. Kṛṣṇadāsa Kavirāja; traducción y comentario A. C. Bhaktivedanta Swami. [Śrī Caitanya-caritāmṛta, edición confesional](https://vedabase.io/en/library/cc/).
+434. Andrev108, Wikimedia Commons. [Fotografía: CaitanyaMayapur.jpg](https://commons.wikimedia.org/wiki/File:CaitanyaMayapur.jpg).
+435. Kenneth R. Valpey. [International Society for Krishna Consciousness, Oxford Bibliographies](https://academic.oup.com/reference/62357/reference-article-abstract/554511045).
+436. E. Burke Rochford Jr. [Hare Krishna Transformed (2007), acceso abierto](https://opensquare.nyupress.org/books/9780814769072/).
+437. Monster4711, Wikimedia Commons. [Fotografía: 1972 England Hare Krishna.jpg](https://commons.wikimedia.org/wiki/File:1972_England_Hare_Krishna.jpg).

@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 7186
+palabras: 7261
 fuentes:
   - "https://www.pewresearch.org/religion/2025/06/09/hindu-population-change/"
   - "https://pluralism.org/hinduism"
@@ -473,6 +473,12 @@ fuentes:
   - "https://www.ncert.nic.in/pdf/publication/otherpublications/tinei101.pdf#page=52"
   - "https://assamtourism.gov.in/pdf/Majuli_Tourism_2025.pdf#page=5"
   - "https://timesofindia.indiatimes.com/city/kolhapur/over-27l-warkaris-visit-pandharpur-for-ashadi-ekadashi/articleshow/122328079.cms"
+  - "https://academic.oup.com/reference/62357/reference-article-abstract/554513461"
+  - "https://academic.oup.com/book/35280/chapter-abstract/299879717"
+  - "https://academic.oup.com/reference/62357/reference-article-abstract/554511045"
+  - "https://www.cambridge.org/core/elements/abs/hare-krishna-in-the-twentyfirst-century/3BA00D71FACBFEE180E13F70EB2EEEEC"
+  - "https://iskcon-nvm.com/quienes-somos/"
+  - "https://centers.iskcon.org/center/?id=76"
 ---
 
 # Mapa religioso actual: demografía y tendencias
@@ -1031,6 +1037,12 @@ El alcance contemporáneo del yoga se documenta mediante centros de enseñanza, 
 
 La distribución histórica de los cultos se estudia con testimonios fechados. [[hinduismo/fundamentos/hinduismo-clasico|Hinduismo clásico]] compara qué puede documentar una dedicatoria en Besnagar, una concesión en Pune y una inscripción de gremio en Mandsaur. [443, 444, 445, 446, 447]
 
+### Tradición bengalí y organización internacional
+
+La red de centros gaudiyas se extiende desde Bengala, Odisha y Vraja a regiones de diversos continentes. [[gaudiya|Vaishnavismo gaudiya]] distingue linajes históricos, comunidades de retiro y organizaciones surgidas de la misión de Bhaktisiddhanta. [373, 456, 457]
+
+[[iskcon|Hare Krishna (ISKCON)]] comienza como asociación constituida en Nueva York en 1966, pero su presencia posterior incluye importantes centros en India y congregaciones internacionales, como la comunidad de Brihuega en España. El directorio de centros no equivale a un censo de adherentes. [458, 459, 460, 461]
+
 ### Devoción, centros religiosos y asistencia a la Wari
 
 La bhakti no es una categoría censal única. En Assam, los *sattras* y los *namghars* permiten localizar instituciones de una tradición concreta relacionada con Krishna. En la ficha de [[bhakti|Movimiento bhakti]] se distingue el mapa de centros de la medida de pertenencia religiosa. [448, 453, 454]
@@ -1576,3 +1588,9 @@ El [[sijismo/estudios/el-templo-dorado|Templo Dorado]] es un centro de culto sit
 453. NCERT. [North East India: People, History and Culture](https://www.ncert.nic.in/pdf/publication/otherpublications/tinei101.pdf#page=52).
 454. Assam Tourism. [Majuli, guía de los sattras](https://assamtourism.gov.in/pdf/Majuli_Tourism_2025.pdf#page=5).
 455. The Times of India. [Información del distrito de Solapur sobre el recuento de visitantes en julio de 2025](https://timesofindia.indiatimes.com/city/kolhapur/over-27l-warkaris-visit-pandharpur-for-ashadi-ekadashi/articleshow/122328079.cms).
+456. Ravi M. Gupta. [Gauḍīya Vaiṣṇavism, Oxford Bibliographies](https://academic.oup.com/reference/62357/reference-article-abstract/554513461).
+457. Ferdinando Sardella. [Bhaktisiddhānta Sarasvatī and ISKCON](https://academic.oup.com/book/35280/chapter-abstract/299879717).
+458. Kenneth R. Valpey. [International Society for Krishna Consciousness, Oxford Bibliographies](https://academic.oup.com/reference/62357/reference-article-abstract/554511045).
+459. Angela R. Burt. [Hare Krishna in the Twenty-first Century (2023)](https://www.cambridge.org/core/elements/abs/hare-krishna-in-the-twentyfirst-century/3BA00D71FACBFEE180E13F70EB2EEEEC).
+460. Nueva Vrajamandala. [Quiénes somos, comunidad de Brihuega](https://iskcon-nvm.com/quienes-somos/).
+461. ISKCON Centers. [ISKCON Brihuega](https://centers.iskcon.org/center/?id=76).

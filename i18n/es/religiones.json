@@ -546,8 +546,8 @@
  },
  "gaudiya": {
   "nombre": "Vaishnavismo gaudiya",
-  "alias": [],
-  "resumen": "Devoción extática a Krishna y Radha difundida por Chaitanya en Bengala."
+  "alias": ["Gaudiya Vaishnavism", "Gauḍīya Vaiṣṇavism", "Gaudiya Vaisnavismo", "Caitanya", "Chaitanya", "Gaura", "Mahaprabhu", "Acintya bhedabheda", "Nityananda"],
+  "resumen": "Tradición vaishnava surgida en Bengala en torno a Caitanya, que sitúa a Krishna y Radha en el centro del culto, el canto devocional y una teología de diferencia y no diferencia inconcebibles."
  },
  "gelug": {
   "nombre": "Escuela gelug",
@@ -681,8 +681,8 @@
  },
  "iskcon": {
   "nombre": "Hare Krishna (ISKCON)",
-  "alias": [],
-  "resumen": "Sociedad fundada en Nueva York por Prabhupada que llevó el krishnaísmo a Occidente."
+  "alias": ["Hare Krishna", "ISKCON", "International Society for Krishna Consciousness", "Sociedad Internacional para la Conciencia de Krishna", "Prabhupada", "Bhaktivedanta Swami", "Movimiento Hare Krishna"],
+  "resumen": "Sociedad religiosa gaudiya fundada por A. C. Bhaktivedanta Swami Prabhupada en Nueva York en 1966, conocida por el canto de los nombres de Krishna, el culto y la difusión de escrituras devocionales."
  },
  "islam": {
   "nombre": "Islam",

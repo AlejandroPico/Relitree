@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="394" viewBox="0 0 960 394" role="img" aria-labelledby="tit desc">
+<title id="tit">Caitanya y los principales periodos de su vida</title><desc id="desc">Cronología convencional según las biografías y los estudios históricos</desc>
+<rect width="960" height="394" fill="#faf8f2"/>
+<text x="36" y="49" font-family="Georgia, serif" font-size="30" font-weight="400" fill="#985a30">Caitanya y los principales periodos de su vida</text>
+<path d="M36 74L924 74" stroke="#985a30" stroke-width="2"/>
+<text x="36" y="106" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#985a30">1486</text>
+<text x="290" y="106" font-family="Georgia, serif" font-size="22" font-weight="400" fill="#202b32">Nacimiento</text>
+<text x="290" y="134" font-family="Arial, sans-serif" font-size="18" font-weight="400" fill="#384851">Navadvipa, en Bengala.</text>
+<text x="36" y="181" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#985a30">HACIA 1510</text>
+<text x="290" y="181" font-family="Georgia, serif" font-size="22" font-weight="400" fill="#202b32">Renuncia</text>
+<text x="290" y="209" font-family="Arial, sans-serif" font-size="18" font-weight="400" fill="#384851">Adopción de la condición de sannyasin y viaje a Puri.</text>
+<text x="36" y="256" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#985a30">SIGLO XVI</text>
+<text x="290" y="256" font-family="Georgia, serif" font-size="22" font-weight="400" fill="#202b32">Viajes y enseñanza</text>
+<text x="290" y="284" font-family="Arial, sans-serif" font-size="18" font-weight="400" fill="#384851">Recorridos y encuentros con devotos y teólogos.</text>
+<text x="36" y="331" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#985a30">1533</text>
+<text x="290" y="331" font-family="Georgia, serif" font-size="22" font-weight="400" fill="#202b32">Desaparición</text>
+<text x="290" y="359" font-family="Arial, sans-serif" font-size="18" font-weight="400" fill="#384851">Final de la vida según la cronología convencional.</text>
+<path d="M265 100L265 325" stroke="#985a30" stroke-width="2"/>
+<circle cx="265" cy="100" r="6" fill="#985a30" stroke="#faf8f2" stroke-width="2"/>
+<circle cx="265" cy="175" r="6" fill="#985a30" stroke="#faf8f2" stroke-width="2"/>
+<circle cx="265" cy="250" r="6" fill="#985a30" stroke="#faf8f2" stroke-width="2"/>
+<circle cx="265" cy="325" r="6" fill="#985a30" stroke="#faf8f2" stroke-width="2"/>
+</svg>

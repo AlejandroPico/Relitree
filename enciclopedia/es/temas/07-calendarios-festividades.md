@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 6945
+palabras: 7023
 fuentes:
   - "https://books.google.com/books?vid=ISBN0521438780"
   - "https://academic.oup.com/book/36659"
@@ -409,6 +409,10 @@ fuentes:
   - "https://www.incredibleindia.gov.in/en/festivals-and-events/maharashtra/pandhrichi-vaari"
   - "https://mahaces.maharashtra.gov.in/files/report/Dehu%20Aalandi%20report.pdf#page=83"
   - "https://nirc.nanzan-u.ac.jp/journal/6/article/733/pdf/download"
+  - "https://academic.oup.com/reference/62357/reference-article-abstract/554520112"
+  - "https://mayapur.com/festivals/Gaura-Purnima"
+  - "https://iskcon.org/history/"
+  - "https://commons.wikimedia.org/wiki/File:London_Rathayatra.JPG"
 ---
 
 # Calendarios y festividades del mundo
@@ -977,6 +981,12 @@ En los calendarios del [[hinduismo|hinduismo]], el *tithi* es una unidad definid
 
 [[hinduismo/fundamentos/hinduismo-clasico|Hinduismo clásico]] compara cómputos conservados en la carta de Pune y en la inscripción del templo solar de Mandsaur. Distingue la fecha consignada para una donación o reparación de las fechas que ordenan una secuencia ritual. [314, 383, 384, 385]
 
+### Gaura Purnima y las procesiones de Jagannath
+
+Gaura Purnima, luna llena de Phalguna, recuerda la aparición de Caitanya. [[gaudiya|Vaishnavismo gaudiya]] distingue la fiesta de Mayapur de Janmashtami, centrada en Krishna, y de la fiesta de los carros de Jagannath de Puri. [331, 392, 398, 399]
+
+[[iskcon|Hare Krishna (ISKCON)]] adaptó Ratha Yatra a los espacios públicos de ciudades fuera de India. San Francisco celebró una procesión en 1967; una fotografía de Londres de 2008 presenta un carro en circulación. Las fechas locales no deben equipararse automáticamente a la de Puri. [392, 400, 401]
+
 ### Recitación de Āṇṭāḷ y las dos Wari de mayor importancia
 
 Las treinta estrofas del *Tiruppāvai* de Āṇṭāḷ se asocian a las actividades devocionales del mes tamil Mārgaḻi. El [[bhakti|Movimiento bhakti]] permite relacionar el tiempo festivo y el uso de este poema. [393, 394]
@@ -1460,3 +1470,7 @@ La proclamación de Ranjit Singh como maharajá en 1801 ofrece un uso político 
 395. Ministerio de Turismo de India. [Pandharichi Wari](https://www.incredibleindia.gov.in/en/festivals-and-events/maharashtra/pandhrichi-vaari).
 396. Gobierno de Maharashtra. [Evaluation Report of Development Plan for Dehu, Alandi, Bhandara Hills, Sudumbare, Pandharpur, Satara, Nevasa, Palkhi Tals](https://mahaces.maharashtra.gov.in/files/report/Dehu%20Aalandi%20report.pdf#page=83).
 397. Shima Iwao. [The Viṭhobā Faith of Mahārāṣṭra (1988)](https://nirc.nanzan-u.ac.jp/journal/6/article/733/pdf/download).
+398. Tony K. Stewart. [Caitanya, Oxford Bibliographies](https://academic.oup.com/reference/62357/reference-article-abstract/554520112).
+399. Mayapur. [Gaura Purnima](https://mayapur.com/festivals/Gaura-Purnima).
+400. ISKCON. [History, relato institucional](https://iskcon.org/history/).
+401. Dsvyas, Wikimedia Commons. [Fotografía: London Rathayatra.JPG](https://commons.wikimedia.org/wiki/File:London_Rathayatra.JPG).

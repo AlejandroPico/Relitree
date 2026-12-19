@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="383" viewBox="0 0 960 383" role="img" aria-labelledby="tit desc">
+<title id="tit">Cinco figuras, cinco funciones</title><desc id="desc">Representación teológica gaudiya de Caitanya y sus compañeros</desc>
+<rect width="960" height="383" fill="#faf8f2"/>
+<text x="36" y="49" font-family="Georgia, serif" font-size="30" font-weight="400" fill="#985a30">Cinco figuras, cinco funciones</text>
+<path d="M36 74L924 74" stroke="#985a30" stroke-width="2"/>
+<text x="36" y="106" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#985a30">GAURA</text>
+<text x="244" y="106" font-family="Georgia, serif" font-size="21" font-weight="400" fill="#202b32">Caitanya</text>
+<text x="558" y="106" font-family="Arial, sans-serif" font-size="18" font-weight="400" fill="#384851">Dios como devoto.</text>
+<path d="M36 132L924 132" stroke="#c9cac1" stroke-width="1"/>
+<text x="36" y="159" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#985a30">NITYANANDA</text>
+<text x="244" y="159" font-family="Georgia, serif" font-size="21" font-weight="400" fill="#202b32">Expansión divina</text>
+<text x="558" y="159" font-family="Arial, sans-serif" font-size="18" font-weight="400" fill="#384851">Asociada a Balarama.</text>
+<path d="M36 185L924 185" stroke="#c9cac1" stroke-width="1"/>
+<text x="36" y="212" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#985a30">ADVAITA</text>
+<text x="244" y="212" font-family="Georgia, serif" font-size="21" font-weight="400" fill="#202b32">Manifestación</text>
+<text x="558" y="212" font-family="Arial, sans-serif" font-size="18" font-weight="400" fill="#384851">Invoca la venida del Señor.</text>
+<path d="M36 238L924 238" stroke="#c9cac1" stroke-width="1"/>
+<text x="36" y="265" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#985a30">GADADHARA</text>
+<text x="244" y="265" font-family="Georgia, serif" font-size="21" font-weight="400" fill="#202b32">Potencia interna</text>
+<text x="558" y="265" font-family="Arial, sans-serif" font-size="18" font-weight="400" fill="#384851">Asociado a la potencia devocional.</text>
+<path d="M36 291L924 291" stroke="#c9cac1" stroke-width="1"/>
+<text x="36" y="318" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#985a30">SRIVASA</text>
+<text x="244" y="318" font-family="Georgia, serif" font-size="21" font-weight="400" fill="#202b32">Devoto</text>
+<text x="558" y="318" font-family="Arial, sans-serif" font-size="18" font-weight="400" fill="#384851">Representa a la comunidad de</text>
+<text x="558" y="341" font-family="Arial, sans-serif" font-size="18" font-weight="400" fill="#384851">seguidores.</text>
+</svg>
