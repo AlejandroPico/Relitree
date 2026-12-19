@@ -1,7 +1,7 @@
 ---
 estado: completo
 fase: E34
-palabras: 11485
+palabras: 11606
 titulo_indice: Hinduismo
 ficha_resumen: {"Atlas": "Hinduismo clásico y continuidad por épocas", "Marco histórico": "Subcontinente indio y redes regionales y transnacionales", "Textos": "Vedas, Upanishads, epopeyas, Puranas y tradiciones de culto", "Formas de práctica": "Ritual doméstico y de templo, peregrinación, yoga y devoción", "Afiliación mundial": "Cerca de 1.200 millones en 2020, según Pew Research Center"}
 fuentes:
@@ -197,6 +197,14 @@ fuentes:
   - "https://doi.org/10.1093/acprof:oso/9780198078012.003.0044"
   - "https://www.gkv.ac.in/"
   - "https://digitalcommons.oberlin.edu/faculty_schol/136/"
+  - "https://academic.oup.com/edited-volume/61643/chapter-abstract/539821734"
+  - "https://doi.org/10.1093/acprof:oso/9780190226909.003.0005"
+  - "https://doi.org/10.1080/00438243.1986.9979979"
+  - "https://doi.org/10.1093/oxfordhb/9780197610411.013.2"
+  - "https://doi.org/10.1093/obo/9780195399318-0049"
+  - "https://www.cambridge.org/core/books/abs/thaipusam-in-malaysia/murugan-a-tamil-deity/3ABFC5A852A68CADBEBCD55A71A63900"
+  - "https://press.uchicago.edu/ucp/books/book/chicago/C/bo3626877.html"
+  - "https://doi.org/10.1002/9781119144892.ch16"
 ---
 
 # El hinduismo por épocas
@@ -578,6 +586,11 @@ El [[sri-vaishnavismo|Sri vaishnavismo]] estudia la síntesis de Ramanuja, los a
 
 [[arya-samaj|Arya Samaj]] estudia la reforma de Dayananda Sarasvati, la fundación de 1875, los diez principios, la autoridad de los Vedas, el culto sin imágenes, el havan, las redes DAV y Gurukula Kangri y la controversia de shuddhi. Se distingue del [[brahmo|Brahmo Samaj]] por su concepción de autoridad védica; su expansión educativa y transoceánica no convierte a todos los alumnos de sus instituciones en miembros religiosos. [188, 189, 190, 191, 192, 193]
 
+### Religiones del Indo y cultos locales del sur: continuidad y límites
+
+El [[indo|mundo harappense]] ofrece sellos, figurillas, instalaciones de agua y restos funerarios. Ciertas analogías con imágenes hindúes han sido investigadas, pero la escritura del Indo sigue sin descifrarse y el nombre de sus seres divinos es desconocido. No puede demostrarse la identidad de la figura cornuda con Shiva, ni un culto uniforme a una diosa madre. La [[dravidica|religión popular dravídica]] agrupa tradiciones de Amman, Aiyanar, guardianes, héroes y otros cultos que se articulan con devociones hindúes de distintos modos. El tamil antiguo, el culto a Murugan, las relecturas del Mahabharata a través de Draupadi y las tradiciones regionales permiten documentar esas interacciones sin afirmar una derivación directa demostrada desde el Indo. La familia lingüística dravídica no equivale a una confesión separada. [194, 195, 196, 197, 198, 199, 200, 201]
+
+
 ## Fuentes
 
 1. Gavin Flood. [An Introduction to Hinduism](https://books.google.com/books?vid=ISBN0521438780).
@@ -773,3 +786,12 @@ El [[sri-vaishnavismo|Sri vaishnavismo]] estudia la síntesis de Ramanuja, los a
 191. [Adcock, C. S. Brave Converts in the Arya Samaj: The Case of Dharm Pal, en Punjab Reconsidered (2012)](https://doi.org/10.1093/acprof:oso/9780198078012.003.0044).
 192. [Gurukula Kangri: historia institucional (fundación en 1902 y educación femenina)](https://www.gkv.ac.in/).
 193. [Richman, Paula. The Arya Samaj and the Aftermath of Indenture in Natal and Trinidad (2008)](https://digitalcommons.oberlin.edu/faculty_schol/136/).
+
+194. [The Archaeology of Hinduism, Oxford Research Encyclopedia of Anthropology (2023)](https://academic.oup.com/edited-volume/61643/chapter-abstract/539821734).
+195. [Parpola, Asko. The Indus Religion and the Indus Script, The Roots of Hinduism (2015)](https://doi.org/10.1093/acprof:oso/9780190226909.003.0005).
+196. [Parpola, Asko. The Indus script: A challenging puzzle, World Archaeology (1986)](https://doi.org/10.1080/00438243.1986.9979979).
+197. [Kolichala, Suresh. The Dravidian Languages: An Overview, Oxford Handbook of Dravidian Languages (2024)](https://doi.org/10.1093/oxfordhb/9780197610411.013.2).
+198. [Venkatesan, Archana. Tamil Nadu, Oxford Bibliographies in Hinduism (2014)](https://doi.org/10.1093/obo/9780195399318-0049).
+199. [Belle, Carl Vadivella. Murugan: A Tamil Deity, Thaipusam in Malaysia (2018)](https://www.cambridge.org/core/books/abs/thaipusam-in-malaysia/murugan-a-tamil-deity/3ABFC5A852A68CADBEBCD55A71A63900).
+200. [Hiltebeitel, Alf. The Cult of Draupadi, vol. 1: Mythologies: From Gingee to Kuruksetra (1988)](https://press.uchicago.edu/ucp/books/book/chicago/C/bo3626877.html).
+201. [Freeman, Rich. The Teyyam Tradition of Kerala, Wiley (2022)](https://doi.org/10.1002/9781119144892.ch16).

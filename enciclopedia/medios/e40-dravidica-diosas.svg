@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="570" viewBox="0 0 1080 570" role="img" aria-labelledby="title desc"><title id="title">Diosas: diversidad de culto</title><desc id="desc">Ejemplos regionales, no panteón obligatorio; Las genealogías, ofrendas y significados varían entre templos y comunidades.</desc>
+<rect width="1080" height="570" fill="#f3f5f2"/>
+<rect x="0" y="0" width="1080" height="99" fill="#203d46"/>
+<text x="32" y="43" font-family="Arial, Helvetica, sans-serif" font-size="32" fill="#ffffff" font-weight="700">Diosas: diversidad de culto</text>
+<text x="32" y="76" font-family="Arial, Helvetica, sans-serif" font-size="20" fill="#d3e6e2">Ejemplos regionales, no panteón obligatorio</text>
+<rect x="32" y="118" width="328" height="164" rx="3" fill="#e2ece9" stroke="#45796f" stroke-width="2"/>
+<rect x="32" y="118" width="7" height="164" fill="#45796f"/>
+<text x="52" y="147" font-family="Arial, Helvetica, sans-serif" font-size="21" fill="#203d46" font-weight="700">Mariamman</text>
+<text x="52" y="178" font-family="Arial, Helvetica, sans-serif" font-size="19" fill="#233d46">Bienestar, protección,</text>
+<text x="52" y="201" font-family="Arial, Helvetica, sans-serif" font-size="19" fill="#233d46">peticiones y votos</text>
+<rect x="376" y="118" width="328" height="164" rx="3" fill="#e2ece9" stroke="#45796f" stroke-width="2"/>
+<rect x="376" y="118" width="7" height="164" fill="#45796f"/>
+<text x="396" y="147" font-family="Arial, Helvetica, sans-serif" font-size="21" fill="#203d46" font-weight="700">Otras Amman</text>
+<text x="396" y="178" font-family="Arial, Helvetica, sans-serif" font-size="19" fill="#233d46">Formas locales, linajes y</text>
+<text x="396" y="201" font-family="Arial, Helvetica, sans-serif" font-size="19" fill="#233d46">protección materna</text>
+<rect x="720" y="118" width="328" height="164" rx="3" fill="#e2ece9" stroke="#45796f" stroke-width="2"/>
+<rect x="720" y="118" width="7" height="164" fill="#45796f"/>
+<text x="740" y="147" font-family="Arial, Helvetica, sans-serif" font-size="21" fill="#203d46" font-weight="700">Draupadi</text>
+<text x="740" y="178" font-family="Arial, Helvetica, sans-serif" font-size="19" fill="#233d46">Mahabharata,</text>
+<text x="740" y="201" font-family="Arial, Helvetica, sans-serif" font-size="19" fill="#233d46">representación épica y</text>
+<text x="740" y="224" font-family="Arial, Helvetica, sans-serif" font-size="19" fill="#233d46">festividades</text>
+<rect x="32" y="299" width="328" height="164" rx="3" fill="#f7ebd8" stroke="#a36b36" stroke-width="2"/>
+<rect x="32" y="299" width="7" height="164" fill="#a36b36"/>
+<text x="52" y="328" font-family="Arial, Helvetica, sans-serif" font-size="21" fill="#203d46" font-weight="700">Bonalu</text>
+<text x="52" y="359" font-family="Arial, Helvetica, sans-serif" font-size="19" fill="#233d46">Pochamma, Poleramma,</text>
+<text x="52" y="382" font-family="Arial, Helvetica, sans-serif" font-size="19" fill="#233d46">Mahakali y otras formas</text>
+<rect x="376" y="299" width="328" height="164" rx="3" fill="#f7ebd8" stroke="#a36b36" stroke-width="2"/>
+<rect x="376" y="299" width="7" height="164" fill="#a36b36"/>
+<text x="396" y="328" font-family="Arial, Helvetica, sans-serif" font-size="21" fill="#203d46" font-weight="700">Yellamma</text>
+<text x="396" y="359" font-family="Arial, Helvetica, sans-serif" font-size="19" fill="#233d46">Renuka, peregrinación y</text>
+<text x="396" y="382" font-family="Arial, Helvetica, sans-serif" font-size="19" fill="#233d46">tradiciones regionales</text>
+<rect x="720" y="299" width="328" height="164" rx="3" fill="#f7ebd8" stroke="#a36b36" stroke-width="2"/>
+<rect x="720" y="299" width="7" height="164" fill="#a36b36"/>
+<text x="740" y="328" font-family="Arial, Helvetica, sans-serif" font-size="21" fill="#203d46" font-weight="700">Kannaki/Pattini</text>
+<text x="740" y="359" font-family="Arial, Helvetica, sans-serif" font-size="19" fill="#233d46">Memoria épica, Tamil Nadu</text>
+<text x="740" y="382" font-family="Arial, Helvetica, sans-serif" font-size="19" fill="#233d46">y Sri Lanka</text>
+<path d="M32 487H1048" stroke="#90a5a1" stroke-width="1"/>
+<text x="32" y="513" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#385451">Las genealogías, ofrendas y significados varían entre templos y comunidades.</text>
+</svg>

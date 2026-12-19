@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 8059
+palabras: 8205
 fuentes:
   - "https://fid4sa-repository.ub.uni-heidelberg.de/110/1/VedicCanon_1997.pdf"
   - "https://ich.unesco.org/en/RL/vedic-chanting-00062"
@@ -623,6 +623,16 @@ fuentes:
   - "https://www.cambridge.org/core/journals/journal-of-asian-studies/article/abs/communalism-in-the-punjab-the-arya-samaj-contribution/C4AE2B7DB73A69A7F63ACA028BD35086"
   - "https://doi.org/10.1093/acprof:oso/9780198078012.003.0044"
   - "https://doi.org/10.1093/acprof:oso/9780199995431.001.0001"
+  - "https://academic.oup.com/edited-volume/61643/chapter-abstract/539821734"
+  - "https://doi.org/10.1007/s10814-020-09147-9"
+  - "https://doi.org/10.1093/acprof:oso/9780190226909.003.0005"
+  - "https://hasp.ub.uni-heidelberg.de/journals/ejvs/article/download/620/612/1254"
+  - "https://doi.org/10.1016/j.cell.2019.08.048"
+  - "https://doi.org/10.1093/obo/9780195399318-0049"
+  - "https://www.researchgate.net/publication/325649169_Gods_of_the_Soil_An_Exploration_into_the_Origins_of_the_Folk_Deities_of_Tamil_Nadu"
+  - "https://doi.org/10.1086/462999"
+  - "https://press.uchicago.edu/ucp/books/book/chicago/C/bo3626877.html"
+  - "https://doi.org/10.1002/9781119144892.ch16"
 ---
 
 # Historia del estudio de las religiones
@@ -1315,6 +1325,15 @@ El [[brahmo|Brahmo Samaj]] permite estudiar la cultura de la reforma moderna de 
 
 Vanya Vaidehi Bhargav estudia el [[arya-samaj|Arya Samaj]] como una importante reforma del hinduismo moderno. Kenneth W. Jones examinó las instituciones y las relaciones comunitarias de Punjab; C. S. Adcock reconsideró el shuddhi desde la agencia de los participantes y los debates de libertad religiosa. Los escritos de Dayananda y Lajpat Rai son fuentes internas históricas, no criterios neutrales para valorar las religiones con las que mantuvieron controversias. [596, 597, 598, 599, 600, 601]
 
+### El Indo: interpretación de la arqueología y debate sobre continuidad
+
+La investigación del [[indo|Indo]] distingue descripción material, contexto arqueológico e hipótesis religiosas. Marshall popularizó la lectura del sello cornudo como proto-Shiva; su identificación está discutida. Parpola investigó la escritura y sus posibles vínculos dravídicos; Farmer, Sproat y Witzel cuestionan su carácter lingüístico. Green estudia modelos de poder sin dar por probado un sacerdote-rey. El ADN antiguo de Rakhigarhi no permite asignar una lengua ni una religión. La ausencia de una derivación acreditada impide convertir las posibles continuidades en filiaciones seguras. [602, 603, 604, 605, 606]
+
+### Religiosidades locales meridionales: literatura, sociedad y etnografía
+
+Las fuentes antiguas en tamil ofrecen testimonios de algunas divinidades y paisajes; los estudios de Blackburn y Doss investigan los héroes y la divinización. Hiltebeitel analiza la tradición de Draupadi, Freeman la práctica del theyyam, y Ramberg examina género, parentesco y religión en cultos de Karnataka. Las investigaciones describen tradiciones diversas y transformaciones documentadas, no una única religión dravídica anterior al hinduismo que hubiera permanecido invariable. [607, 608, 609, 610, 611, 612]
+
+
 ## Fuentes
 
 - Talal Asad. [Genealogies of Religion](https://www.press.jhu.edu/books/title/1644/genealogies-religion). Johns Hopkins University Press, 1993.
@@ -1948,3 +1967,15 @@ Vanya Vaidehi Bhargav estudia el [[arya-samaj|Arya Samaj]] como una importante r
 599. [Jones, Kenneth W. Communalism in the Punjab: The Arya Samaj Contribution, Journal of Asian Studies](https://www.cambridge.org/core/journals/journal-of-asian-studies/article/abs/communalism-in-the-punjab-the-arya-samaj-contribution/C4AE2B7DB73A69A7F63ACA028BD35086).
 600. [Adcock, C. S. Brave Converts in the Arya Samaj: The Case of Dharm Pal, en Punjab Reconsidered (2012)](https://doi.org/10.1093/acprof:oso/9780198078012.003.0044).
 601. [Adcock, C. S. The Limits of Tolerance: Indian Secularism and the Politics of Religious Freedom, Oxford University Press (2013)](https://doi.org/10.1093/acprof:oso/9780199995431.001.0001).
+
+602. [The Archaeology of Hinduism, Oxford Research Encyclopedia of Anthropology (2023)](https://academic.oup.com/edited-volume/61643/chapter-abstract/539821734).
+603. [Green, Adam S. Killing the Priest-King: Addressing Egalitarianism in the Indus Civilization, Journal of Archaeological Research](https://doi.org/10.1007/s10814-020-09147-9).
+604. [Parpola, Asko. The Indus Religion and the Indus Script, The Roots of Hinduism (2015)](https://doi.org/10.1093/acprof:oso/9780190226909.003.0005).
+605. [Farmer, S.; Sproat, R.; Witzel, M. The Collapse of the Indus-Script Thesis (hipótesis alternativa sobre el sistema de signos)](https://hasp.ub.uni-heidelberg.de/journals/ejvs/article/download/620/612/1254).
+606. [Shinde, V. et al. An Ancient Harappan Genome Lacks Ancestry from Steppe Pastoralists or Iranian Farmers, Cell (2019)](https://doi.org/10.1016/j.cell.2019.08.048).
+607. [Venkatesan, Archana. Tamil Nadu, Oxford Bibliographies in Hinduism (2014)](https://doi.org/10.1093/obo/9780195399318-0049).
+608. [Doss, Mohan. Gods of the Soil: An Exploration into the Origins of the Folk Deities of Tamil Nadu](https://www.researchgate.net/publication/325649169_Gods_of_the_Soil_An_Exploration_into_the_Origins_of_the_Folk_Deities_of_Tamil_Nadu).
+609. [Blackburn, Stuart H. Death and Deification: Folk Cults in Hinduism, History of Religions (1985)](https://doi.org/10.1086/462999).
+610. [Hiltebeitel, Alf. The Cult of Draupadi, vol. 1: Mythologies: From Gingee to Kuruksetra (1988)](https://press.uchicago.edu/ucp/books/book/chicago/C/bo3626877.html).
+611. [Ramberg, Lucinda. Given to the Goddess: South Indian Devadasis and the Sexuality of Religion (2014)](https://www.dukeupress.edu/given-to-the-goddess).
+612. [Freeman, Rich. The Teyyam Tradition of Kerala, Wiley (2022)](https://doi.org/10.1002/9781119144892.ch16).

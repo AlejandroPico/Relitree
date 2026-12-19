@@ -788,6 +788,8 @@ Las primeras entregas cubren los movimientos judíos modernos. Los Saduceos se s
 
 ## Fase E40 · Hinduismo y sijismo · tradiciones (3/4)
 
+**Entrega 40.6.** Relitree 1.8.85. E40.6: 21.041 palabras de cuerpo, 29 figuras (12 fotografías o reproducciones acreditadas y 17 esquemas originales), 50 referencias bibliográficas. Once de once fichas completas; mantenimiento de los seis temas de E01. Retirada la filiación directa no demostrada Indo–dravídica. Pendiente específico de fotografía documental de E40.1.
+
 **Entrega 40.5.** Relitree 1.8.84. Nueve de once fichas completas; 10.607 palabras de cuerpo, seis fotografías o reproducciones y nueve esquemas; actualizados los seis temas de E01.
 
 **Entrega 40.4.** Relitree 1.8.83. Ocho de once fichas completas, 20.465 palabras de cuerpo, 10 fotografías o reproducciones y 15 esquemas; actualizados los seis temas de E01.
@@ -807,8 +809,8 @@ Las primeras entregas cubren los movimientos judíos modernos. Los Saduceos se s
 - [x] [Meditación Trascendental](es/religiones/meditacion-t.md). 10.254 palabras de cuerpo, 7 esquemas y 5 fotografías o reproducciones.
 - [x] [Brahmo Samaj](es/religiones/brahmo.md). 10.211 palabras de cuerpo, 8 esquemas y 5 fotografías o reproducciones.
 - [x] [Arya Samaj](es/religiones/arya-samaj.md). 10.607 palabras de cuerpo, 9 esquemas y 6 fotografías o reproducciones.
-- Religión del valle del Indo (`indo`)
-- Religión popular dravídica (`dravidica`)
+- [x] [Religión del valle del Indo](es/religiones/indo.md). 10.283 palabras de cuerpo, 9 esquemas y 6 fotografías o reproducciones.
+- [x] [Religión popular dravídica](es/religiones/dravidica.md). 10.758 palabras de cuerpo, 8 esquemas y 6 fotografías o reproducciones.
 
 ## Fase E41 · Hinduismo y sijismo · tradiciones (4/4)
 

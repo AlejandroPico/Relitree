@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="570" viewBox="0 0 1080 570" role="img" aria-labelledby="title desc"><title id="title">Cronología harappense</title><desc id="desc">Periodización orientativa · fechas a. C.; Las fronteras cronológicas cambian según el yacimiento; no datan una fundación religiosa.</desc>
+<rect width="1080" height="570" fill="#f3f5f2"/>
+<rect x="0" y="0" width="1080" height="99" fill="#203d46"/>
+<text x="32" y="43" font-family="Arial, Helvetica, sans-serif" font-size="32" fill="#ffffff" font-weight="700">Cronología harappense</text>
+<text x="32" y="76" font-family="Arial, Helvetica, sans-serif" font-size="20" fill="#d3e6e2">Periodización orientativa · fechas a. C.</text>
+<rect x="32" y="118" width="500" height="164" rx="3" fill="#e2ece9" stroke="#45796f" stroke-width="2"/>
+<rect x="32" y="118" width="7" height="164" fill="#45796f"/>
+<text x="52" y="147" font-family="Arial, Helvetica, sans-serif" font-size="21" fill="#203d46" font-weight="700">7000–3300 aprox.</text>
+<text x="52" y="178" font-family="Arial, Helvetica, sans-serif" font-size="19" fill="#233d46">Asentamientos agrícolas y antecedentes</text>
+<text x="52" y="201" font-family="Arial, Helvetica, sans-serif" font-size="19" fill="#233d46">regionales</text>
+<rect x="548" y="118" width="500" height="164" rx="3" fill="#e2ece9" stroke="#45796f" stroke-width="2"/>
+<rect x="548" y="118" width="7" height="164" fill="#45796f"/>
+<text x="568" y="147" font-family="Arial, Helvetica, sans-serif" font-size="21" fill="#203d46" font-weight="700">3300–2600</text>
+<text x="568" y="178" font-family="Arial, Helvetica, sans-serif" font-size="19" fill="#233d46">Harappense temprano; diversificación regional</text>
+<rect x="32" y="299" width="500" height="164" rx="3" fill="#f7ebd8" stroke="#a36b36" stroke-width="2"/>
+<rect x="32" y="299" width="7" height="164" fill="#a36b36"/>
+<text x="52" y="328" font-family="Arial, Helvetica, sans-serif" font-size="21" fill="#203d46" font-weight="700">2600–1900</text>
+<text x="52" y="359" font-family="Arial, Helvetica, sans-serif" font-size="19" fill="#233d46">Harappense maduro; principales ciudades y</text>
+<text x="52" y="382" font-family="Arial, Helvetica, sans-serif" font-size="19" fill="#233d46">sellos</text>
+<rect x="548" y="299" width="500" height="164" rx="3" fill="#f7ebd8" stroke="#a36b36" stroke-width="2"/>
+<rect x="548" y="299" width="7" height="164" fill="#a36b36"/>
+<text x="568" y="328" font-family="Arial, Helvetica, sans-serif" font-size="21" fill="#203d46" font-weight="700">1900–1300 aprox.</text>
+<text x="568" y="359" font-family="Arial, Helvetica, sans-serif" font-size="19" fill="#233d46">Fases tardías; transformación regional</text>
+<path d="M32 487H1048" stroke="#90a5a1" stroke-width="1"/>
+<text x="32" y="513" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#385451">Las fronteras cronológicas cambian según el yacimiento; no datan una fundación religiosa.</text>
+</svg>

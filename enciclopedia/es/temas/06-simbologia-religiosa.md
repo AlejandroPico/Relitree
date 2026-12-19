@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 8053
+palabras: 8168
 fuentes:
   - "https://academic.oup.com/book/50014/chapter-abstract/422709244"
   - "https://gretil.sub.uni-goettingen.de/gretil.htm"
@@ -500,6 +500,14 @@ fuentes:
   - "https://www.encyclopedia.com/philosophy-and-religion/eastern-religions/hinduism/arya-samaj"
   - "https://commons.wikimedia.org/wiki/File:The_Arya_samaj%3B_an_account_of_its_origin%2C_doctrines%2C_and_activities%2C_with_a_biographical_sketch_of_the_founder_%28IA_aryasamajaccount00lajpuoft%29.pdf"
   - "https://www.davcollegeabohar.com/about-us/principles-of-arya-samaj"
+  - "https://academic.oup.com/edited-volume/61643/chapter-abstract/539821734"
+  - "https://doi.org/10.1093/acprof:oso/9780190226909.003.0005"
+  - "https://www.metmuseum.org/art/collection/search/324062"
+  - "https://smarthistory.org/indus-seal/"
+  - "https://doi.org/10.1093/oxfordhb/9780199675616.013.024"
+  - "https://sacredgroves.cpreec.org/sacred-grove-detail/?grove=Karamanikuppam+Aiyanar&grove_id=321"
+  - "https://imp-art.org/articles/theyyam/"
+  - "https://imp-art.org/articles/bhuta-kola/"
 ---
 
 # Simbología religiosa comparada
@@ -1176,6 +1184,15 @@ El [[brahmo|Brahmo Samaj]] estableció mediante la escritura de 1830 un espacio 
 
 El [[arya-samaj|Arya Samaj]] rechaza el culto a imágenes divinas y concede especial relevancia a Om, la recitación védica y el fuego ritual del havan o yajna. Om es un motivo de numerosas tradiciones indias, y no un emblema exclusivo del movimiento. El retrato de Dayananda Sarasvati cumple una función biográfica y conmemorativa. La casa de reunión combina culto no icónico, enseñanza y actividades de la asociación. [484, 485, 486]
 
+### Imágenes harappenses y atribuciones modernas
+
+En el [[indo|Indo]] destacan los sellos con animales, el unicornio, las figurillas, el tocado cornudo del llamado Pashupati y los motivos vegetales. No se conocen los nombres antiguos de las entidades representadas. El motivo propio del nodo, sello con hoja de pipal, evoca el repertorio arqueológico, y no está acreditado como emblema confesional universal. El nombre Pashupati no prueba una identificación con Shiva. [487, 488, 489, 490, 491]
+
+### Caballos votivos, guardianes y kolam
+
+Los caballos votivos de Aiyanar, las figuras guardianas, las ofrendas a Amman y la indumentaria del theyyam y del bhuta kola ilustran la pluralidad de los [[dravidica|cultos locales meridionales]]. El kolam de puntos es un motivo cultural representativo utilizado por Relitree, no un símbolo obligatorio de las comunidades ni un emblema institucional. [492, 493, 494, 495]
+
+
 ## Fuentes
 
 - The Metropolitan Museum of Art. [The Art of South and Southeast Asia: A Resource for Educators](https://resources.metmuseum.org/resources/metpublications/pdf/The_Art_of_South_and_Southeast_Asia_A_Resource_for_Educators.pdf). Apartados de iconografía budista.
@@ -1688,3 +1705,13 @@ El [[arya-samaj|Arya Samaj]] rechaza el culto a imágenes divinas y concede espe
 484. [Encyclopedia of Religion: Arya Samaj (Encyclopedia.com)](https://www.encyclopedia.com/philosophy-and-religion/eastern-religions/hinduism/arya-samaj).
 485. [Lajpat Rai, Lala. The Arya Samaj: An Account of its Origin, Doctrines, and Activities (1915, fuente histórica interna)](https://commons.wikimedia.org/wiki/File:The_Arya_samaj%3B_an_account_of_its_origin%2C_doctrines%2C_and_activities%2C_with_a_biographical_sketch_of_the_founder_%28IA_aryasamajaccount00lajpuoft%29.pdf).
 486. [DAV College Abohar: Principles of Arya Samaj (fuente institucional)](https://www.davcollegeabohar.com/about-us/principles-of-arya-samaj).
+
+487. [The Archaeology of Hinduism, Oxford Research Encyclopedia of Anthropology (2023)](https://academic.oup.com/edited-volume/61643/chapter-abstract/539821734).
+488. [Parpola, Asko. The Indus Religion and the Indus Script, The Roots of Hinduism (2015)](https://doi.org/10.1093/acprof:oso/9780190226909.003.0005).
+489. [Metropolitan Museum of Art. Stamp seal and modern impression: unicorn and incense burner (?)](https://www.metmuseum.org/art/collection/search/324062).
+490. [Smarthistory. An Indus Seal (análisis de la pieza de Mohenjo-Daro)](https://smarthistory.org/indus-seal/).
+491. [Clark, Sharri R.; Kenoyer, Jonathan Mark. South Asia—Indus Civilization, The Oxford Handbook of Prehistoric Figurines (2017)](https://doi.org/10.1093/oxfordhb/9780199675616.013.024).
+492. [CPREEC EIACP. Karamanikuppam Aiyanar Sacred Grove (inventario de lugar de culto)](https://sacredgroves.cpreec.org/sacred-grove-detail/?grove=Karamanikuppam+Aiyanar&grove_id=321).
+493. [Indira Gandhi National Centre for the Arts. From Earth to Earth: Devotion and Terracotta Offerings in Tamil Nadu](https://ignca.gov.in/invitations/20thFeb_Exhibition_details.pdf).
+494. [Impart Encyclopedia. Theyyam, ritual practice](https://imp-art.org/articles/theyyam/).
+495. [Impart Encyclopedia. Bhuta Kola, ritual practice](https://imp-art.org/articles/bhuta-kola/).

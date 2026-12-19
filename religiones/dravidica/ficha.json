@@ -5,12 +5,7 @@
   "fin": null,
   "tipo": "ani",
   "importancia": 2,
-  "padres": [
-    {
-      "id": "indo",
-      "relacion": "derivacion"
-    }
-  ],
+  "padres": [],
   "influencias": [],
   "icono": {
     "archivo": "icono.svg",

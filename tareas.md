@@ -4,6 +4,10 @@ El registro de entregas recoge el trabajo incorporado. Las fases pendientes deta
 
 ## Registro de entregas
 
+- [x] Relitree 1.8.85. Entrega 40.6: [Religión del valle del Indo](enciclopedia/es/religiones/indo.md) y [Religión popular dravídica](enciclopedia/es/religiones/dravidica.md). E40.6: 21.041 palabras de cuerpo, 29 figuras (12 fotografías o reproducciones acreditadas y 17 esquemas originales), 50 referencias bibliográficas. Once de once fichas completas; mantenimiento de los seis temas de E01. Retirada la filiación directa no demostrada Indo–dravídica. Pendiente específico de fotografía documental de E40.1.
+  - E01: escritura no descifrada y tradición oral; iconografía harappense y símbolos locales; calendarios desconocidos y fiestas regionales; yacimientos y redes de culto, historiografía y glosario.
+  - Próximos artículos E41: Tradiciones prehistóricas del sur de Asia y Religión indoirania.
+
 - [x] Relitree 1.8.84. Entrega 40.5: [Arya Samaj](enciclopedia/es/religiones/arya-samaj.md). Nueve de once fichas de E40; 10.607 palabras de cuerpo, 6 fotografías y reproducciones acreditadas, 9 esquemas originales.
   - E01: cuatro Vedas y Satyarth Prakash; Om, havan y sanskaras; Rishi Nirvan Divas; DAV, Gurukula Kangri y comunidades de diáspora; estudios de Bhargav, Jones y Adcock; glosario de shuddhi.
   - Próximos artículos: Religión del valle del Indo y Religión popular dravídica. E40.1 conserva su pendiente específico de fotografía documental.

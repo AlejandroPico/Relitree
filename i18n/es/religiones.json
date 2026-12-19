@@ -441,8 +441,8 @@
  },
  "dravidica": {
   "nombre": "Religión popular dravídica",
-  "alias": [],
-  "resumen": "Cultos de aldea del sur de la India a diosas madres, héroes y espíritus, luego integrados en el hinduismo."
+  "alias": ["Cultos de aldea del sur de India", "Religiosidad popular dravídica", "Cultos tamil", "Aiyanar", "Mariamman"],
+  "resumen": "Conjunto plural de cultos familiares, aldeanos y regionales de zonas de lenguas dravídicas, muchos vinculados al hinduismo; guardianes, diosas, héroes y tradiciones orales. Cronología orientativa, sin filiación directa demostrada con el Indo."
  },
  "druidismo": {
   "nombre": "Neodruidismo",
@@ -656,8 +656,8 @@
  },
  "indo": {
   "nombre": "Religión del valle del Indo",
-  "alias": [],
-  "resumen": "Civilización de Harappa y Mohenjo-Daro: baños rituales, sellos con animales y figurillas, sin textos descifrados."
+  "alias": ["Civilización del Indo", "Religión harappense", "Harappa", "Mohenjo-Daro"],
+  "resumen": "Tradiciones rituales de la civilización harappense (fase madura c. 2600–1900 a. C.): sellos, figurillas, agua y cementerios; escritura no descifrada y vínculos religiosos posteriores debatidos."
  },
  "indo-irania": {
   "nombre": "Religión indoirania",

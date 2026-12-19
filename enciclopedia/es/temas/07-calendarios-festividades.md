@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 7737
+palabras: 7863
 fuentes:
   - "https://books.google.com/books?vid=ISBN0521438780"
   - "https://academic.oup.com/book/36659"
@@ -451,6 +451,16 @@ fuentes:
   - "https://www.encyclopedia.com/philosophy-and-religion/eastern-religions/hinduism/arya-samaj"
   - "https://commons.wikimedia.org/wiki/File:The_Arya_samaj%3B_an_account_of_its_origin%2C_doctrines%2C_and_activities%2C_with_a_biographical_sketch_of_the_founder_%28IA_aryasamajaccount00lajpuoft%29.pdf"
   - "https://www.aryasamaj.com/enews/2011/nov/3.htm"
+  - "https://whc.unesco.org/en/list/138/"
+  - "https://whc.unesco.org/en/list/1645/"
+  - "https://doi.org/10.1002/9781119055280.ch10"
+  - "https://doi.org/10.1073/pnas.1112743109"
+  - "https://doi.org/10.1093/0195140443.003.0009"
+  - "https://hyderabad.telangana.gov.in/festival/bonalu/"
+  - "https://pmc.ncbi.nlm.nih.gov/articles/PMC5998092/"
+  - "https://press.uchicago.edu/ucp/books/book/chicago/C/bo3639377.html"
+  - "https://doi.org/10.1002/9781119144892.ch16"
+  - "https://www.visitsingapore.com/neighbourhood/featured-neighbourhood/chinatown/sri-mariamman-temple/"
 ---
 
 # Calendarios y festividades del mundo
@@ -1135,6 +1145,15 @@ Las asociaciones del [[brahmo|Brahmo Samaj]] recuerdan su fundación de agosto d
 
 El calendario del [[arya-samaj|Arya Samaj]] incluye aniversarios del fundador, entre ellos el Rishi Nirvan Divas, que recuerda su fallecimiento en Ajmer en 1883 durante Diwali. Estas conmemoraciones conviven con reuniones, recitación y celebraciones domésticas como los sanskaras. Las fechas concretas de aniversarios dependen de festividades móviles y del calendario adoptado por cada comunidad. [438, 439, 440]
 
+### El calendario desconocido del mundo harappense
+
+Los objetos y espacios del [[indo|Indo]] permiten estudiar actividades simbólicas potencialmente rituales, pero no se dispone de fechas festivas descifradas. La periodización arqueológica de las ocupaciones y las estaciones de los paisajes fluviales no identifican un calendario religioso. El Gran Baño y los cementerios registran diferentes dimensiones de la vida social, no días sagrados conocidos. [441, 442, 443, 444]
+
+### Fiestas locales: Mariamman, Bonalu, Draupadi y theyyam
+
+Los cultos de la [[dravidica|religión popular dravídica]] se organizan con calendarios de cada santuario y comunidad. Mulaippari aparece documentado en una fiesta de Mariamman en Tamil Nadu. Bonalu se vincula a la madre divina en Telangana; el timiti de Draupadi tiene una historia de transmisión tamil y presencia en Singapur. Las temporadas de theyyam en Kerala se organizan según centros de culto y repertorios propios. No forman un calendario confesional uniforme. [445, 446, 447, 448, 449, 450]
+
+
 ## Fuentes
 
 - U.S. Naval Observatory. [Introduction to Calendars](https://aa.usno.navy.mil/faq/calendars).
@@ -1600,3 +1619,14 @@ El calendario del [[arya-samaj|Arya Samaj]] incluye aniversarios del fundador, e
 438. [Encyclopedia of Religion: Arya Samaj (Encyclopedia.com)](https://www.encyclopedia.com/philosophy-and-religion/eastern-religions/hinduism/arya-samaj).
 439. [Lajpat Rai, Lala. The Arya Samaj: An Account of its Origin, Doctrines, and Activities (1915, fuente histórica interna)](https://commons.wikimedia.org/wiki/File:The_Arya_samaj%3B_an_account_of_its_origin%2C_doctrines%2C_and_activities%2C_with_a_biographical_sketch_of_the_founder_%28IA_aryasamajaccount00lajpuoft%29.pdf).
 440. [Arya Samaj: Rishi Nirvan Divas (memoria institucional)](https://www.aryasamaj.com/enews/2011/nov/3.htm).
+
+441. [UNESCO. Archaeological Ruins at Moenjodaro, patrimonio mundial](https://whc.unesco.org/en/list/138/).
+442. [UNESCO. Dholavira: a Harappan City, patrimonio mundial](https://whc.unesco.org/en/list/1645/).
+443. [Kenoyer, J. M.; Meadow, R. H. Excavations at Harappa, 1986–2010: New Insights on the Indus Civilization and Harappan Burial Traditions (2016)](https://doi.org/10.1002/9781119055280.ch10).
+444. [Giosan, L. et al. Fluvial landscapes of the Harappan civilization, PNAS (2012)](https://doi.org/10.1073/pnas.1112743109).
+445. [Younger, Paul. Dance and Trance in the Presence of Māriyammaṉ: The Festival of Māriyammaṉ of Samayapuram (2001)](https://doi.org/10.1093/0195140443.003.0009).
+446. [Government of Telangana, Hyderabad District. Bonalu (descripción institucional)](https://hyderabad.telangana.gov.in/festival/bonalu/).
+447. [Collective ritual and social support networks in rural South India, Proceedings of the Royal Society B (2018)](https://pmc.ncbi.nlm.nih.gov/articles/PMC5998092/).
+448. [Hiltebeitel, Alf. The Cult of Draupadi, vol. 2: On Hindu Ritual and the Goddess (1991)](https://press.uchicago.edu/ucp/books/book/chicago/C/bo3639377.html).
+449. [Freeman, Rich. The Teyyam Tradition of Kerala, Wiley (2022)](https://doi.org/10.1002/9781119144892.ch16).
+450. [Singapore Tourism Board. Sri Mariamman Temple (historia y festividad Theemithi)](https://www.visitsingapore.com/neighbourhood/featured-neighbourhood/chinatown/sri-mariamman-temple/).

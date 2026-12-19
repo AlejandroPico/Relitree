@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="570" viewBox="0 0 1080 570" role="img" aria-labelledby="title desc"><title id="title">Sellos: imagen e inscripción</title><desc id="desc">Qué se observa y qué no se conoce; Las imágenes y las inscripciones son evidencias distintas aunque ocupen un mismo soporte.</desc>
+<rect width="1080" height="570" fill="#f3f5f2"/>
+<rect x="0" y="0" width="1080" height="99" fill="#203d46"/>
+<text x="32" y="43" font-family="Arial, Helvetica, sans-serif" font-size="32" fill="#ffffff" font-weight="700">Sellos: imagen e inscripción</text>
+<text x="32" y="76" font-family="Arial, Helvetica, sans-serif" font-size="20" fill="#d3e6e2">Qué se observa y qué no se conoce</text>
+<rect x="32" y="118" width="328" height="164" rx="3" fill="#e2ece9" stroke="#45796f" stroke-width="2"/>
+<rect x="32" y="118" width="7" height="164" fill="#45796f"/>
+<text x="52" y="147" font-family="Arial, Helvetica, sans-serif" font-size="21" fill="#203d46" font-weight="700">Unicornio</text>
+<text x="52" y="178" font-family="Arial, Helvetica, sans-serif" font-size="19" fill="#233d46">Motivo animal recurrente;</text>
+<text x="52" y="201" font-family="Arial, Helvetica, sans-serif" font-size="19" fill="#233d46">elemento delante de la</text>
+<text x="52" y="224" font-family="Arial, Helvetica, sans-serif" font-size="19" fill="#233d46">figura</text>
+<rect x="376" y="118" width="328" height="164" rx="3" fill="#e2ece9" stroke="#45796f" stroke-width="2"/>
+<rect x="376" y="118" width="7" height="164" fill="#45796f"/>
+<text x="396" y="147" font-family="Arial, Helvetica, sans-serif" font-size="21" fill="#203d46" font-weight="700">Figura cornuda</text>
+<text x="396" y="178" font-family="Arial, Helvetica, sans-serif" font-size="19" fill="#233d46">Personaje sentado, tocado</text>
+<text x="396" y="201" font-family="Arial, Helvetica, sans-serif" font-size="19" fill="#233d46">y animales</text>
+<rect x="720" y="118" width="328" height="164" rx="3" fill="#e2ece9" stroke="#45796f" stroke-width="2"/>
+<rect x="720" y="118" width="7" height="164" fill="#45796f"/>
+<text x="740" y="147" font-family="Arial, Helvetica, sans-serif" font-size="21" fill="#203d46" font-weight="700">Signos</text>
+<text x="740" y="178" font-family="Arial, Helvetica, sans-serif" font-size="19" fill="#233d46">Secuencias breves</text>
+<text x="740" y="201" font-family="Arial, Helvetica, sans-serif" font-size="19" fill="#233d46">repetidas sobre soportes</text>
+<text x="740" y="224" font-family="Arial, Helvetica, sans-serif" font-size="19" fill="#233d46">diversos</text>
+<rect x="32" y="299" width="328" height="164" rx="3" fill="#f7ebd8" stroke="#a36b36" stroke-width="2"/>
+<rect x="32" y="299" width="7" height="164" fill="#a36b36"/>
+<text x="52" y="328" font-family="Arial, Helvetica, sans-serif" font-size="21" fill="#203d46" font-weight="700">Uso posible</text>
+<text x="52" y="359" font-family="Arial, Helvetica, sans-serif" font-size="19" fill="#233d46">Identificación, improntas</text>
+<text x="52" y="382" font-family="Arial, Helvetica, sans-serif" font-size="19" fill="#233d46">y administración</text>
+<rect x="376" y="299" width="328" height="164" rx="3" fill="#f7ebd8" stroke="#a36b36" stroke-width="2"/>
+<rect x="376" y="299" width="7" height="164" fill="#a36b36"/>
+<text x="396" y="328" font-family="Arial, Helvetica, sans-serif" font-size="21" fill="#203d46" font-weight="700">Debate iconográfico</text>
+<text x="396" y="359" font-family="Arial, Helvetica, sans-serif" font-size="19" fill="#233d46">Proto-Shiva es una</text>
+<text x="396" y="382" font-family="Arial, Helvetica, sans-serif" font-size="19" fill="#233d46">identificación hipotética</text>
+<rect x="720" y="299" width="328" height="164" rx="3" fill="#f7ebd8" stroke="#a36b36" stroke-width="2"/>
+<rect x="720" y="299" width="7" height="164" fill="#a36b36"/>
+<text x="740" y="328" font-family="Arial, Helvetica, sans-serif" font-size="21" fill="#203d46" font-weight="700">Sin traducción</text>
+<text x="740" y="359" font-family="Arial, Helvetica, sans-serif" font-size="19" fill="#233d46">No se conoce el nombre de</text>
+<text x="740" y="382" font-family="Arial, Helvetica, sans-serif" font-size="19" fill="#233d46">una divinidad ni la</text>
+<text x="740" y="405" font-family="Arial, Helvetica, sans-serif" font-size="19" fill="#233d46">lectura</text>
+<path d="M32 487H1048" stroke="#90a5a1" stroke-width="1"/>
+<text x="32" y="513" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#385451">Las imágenes y las inscripciones son evidencias distintas aunque ocupen un mismo soporte.</text>
+</svg>

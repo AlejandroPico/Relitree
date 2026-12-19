@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 7987
+palabras: 8104
 fuentes:
   - "https://www.pewresearch.org/religion/2025/06/09/hindu-population-change/"
   - "https://pluralism.org/hinduism"
@@ -535,6 +535,18 @@ fuentes:
   - "https://www.degruyterbrill.com/document/doi/10.1515/9780520970762-006/html"
   - "https://www.aryasamaj.org.fj/ASinfiji.aspx"
   - "https://doi.org/10.1007/s12115-026-01221-0"
+  - "https://www.metmuseum.org/de/toah/ht/02/ssa.html"
+  - "https://whc.unesco.org/en/list/138/"
+  - "https://whc.unesco.org/en/list/1645/"
+  - "https://ehrafarchaeology.yale.edu/traditions/aq45/summary"
+  - "https://doi.org/10.1093/oxfordhb/9780197610411.013.2"
+  - "https://hyderabad.telangana.gov.in/festival/bonalu/"
+  - "https://www.dukeupress.edu/given-to-the-goddess"
+  - "https://sacredgroves.cpreec.org/sacred-grove-detail/?grove=Karamanikuppam+Aiyanar&grove_id=321"
+  - "https://doi.org/10.1002/9781119144892.ch16"
+  - "https://imp-art.org/articles/bhuta-kola/"
+  - "https://mmca-srilanka.org/on-view/encounters/gallery/554/2223"
+  - "https://www.visitsingapore.com/neighbourhood/featured-neighbourhood/chinatown/sri-mariamman-temple/"
 ---
 
 # Mapa religioso actual: demografía y tendencias
@@ -1207,6 +1219,15 @@ El [[brahmo|Brahmo Samaj]] tuvo su origen en Kolkata, desplegó asociaciones en 
 
 El [[arya-samaj|Arya Samaj]] se fundó en Mumbai en 1875 y adquirió especial importancia en Lahore y Punjab a partir de 1877. Gurukula Kangri, en Haridwar, representa un segundo modelo educativo. Natal, Trinidad, Mauricio y Fiyi documentan la extensión entre comunidades de origen indio. Los centros DAV y las escuelas de diáspora pueden contar con estudiantes de varias religiones; no deben equipararse las matrículas con afiliación confesional. [512, 513, 514, 515, 516, 517]
 
+### Lugares patrimoniales del Indo, no afiliaciones contemporáneas
+
+Harappa, Mohenjo-Daro, Dholavira, Rakhigarhi y otros yacimientos del [[indo|Indo]] pertenecen a distintas regiones actuales de Pakistán e India. El Gran Baño y las instalaciones hidráulicas documentan la antigua vida urbana. El nodo es una categoría histórica, no una organización religiosa viva con una cifra de seguidores. [518, 519, 520, 521]
+
+### Redes protectoras del sur de India y su diáspora
+
+La [[dravidica|religión popular dravídica]] es una agrupación cultural de cultos locales y regionales, muchos integrados en la diversidad hindú. Como ejemplos cartográficos: Aiyanar y Mariamman en Tamil Nadu, theyyam en el norte de Kerala, bhuta kola en Tulu Nadu, Yellamma en Karnataka y Bonalu en Telangana. Sri Lanka documenta tradiciones de Kannaki/Pattini; Singapur, el templo Sri Mariamman. No se suma una población confesional separada a partir de lenguas o domicilios. [522, 523, 524, 525, 526, 527, 528, 529]
+
+
 ## Fuentes
 
 - Conrad Hackett y colaboradores. [How the Global Religious Landscape Changed From 2010 to 2020](https://www.pewresearch.org/religion/2025/06/09/how-the-global-religious-landscape-changed-from-2010-to-2020/). Pew Research Center, 2025.
@@ -1753,3 +1774,16 @@ El [[arya-samaj|Arya Samaj]] se fundó en Mumbai en 1875 y adquirió especial im
 515. [Aspirations in Transnational Religious Networks (capítulo sobre redes transnacionales y Mauricio)](https://www.degruyterbrill.com/document/doi/10.1515/9780520970762-006/html).
 516. [Arya Pratinidhi Sabha of Fiji: historia y programa educativo (fuente institucional)](https://www.aryasamaj.org.fj/ASinfiji.aspx).
 517. [Hindu Culture in the Pacific: Fiji—from Indenture to Inheritance, Society (2026)](https://doi.org/10.1007/s12115-026-01221-0).
+
+518. [Metropolitan Museum of Art. South Asia, 8000–2000 B.C. Heilbrunn Timeline of Art History](https://www.metmuseum.org/de/toah/ht/02/ssa.html).
+519. [UNESCO. Archaeological Ruins at Moenjodaro, patrimonio mundial](https://whc.unesco.org/en/list/138/).
+520. [UNESCO. Dholavira: a Harappan City, patrimonio mundial](https://whc.unesco.org/en/list/1645/).
+521. [Yale University, eHRAF Archaeology. Mature Indus – Summary](https://ehrafarchaeology.yale.edu/traditions/aq45/summary).
+522. [Kolichala, Suresh. The Dravidian Languages: An Overview, Oxford Handbook of Dravidian Languages (2024)](https://doi.org/10.1093/oxfordhb/9780197610411.013.2).
+523. [Government of Telangana, Hyderabad District. Bonalu (descripción institucional)](https://hyderabad.telangana.gov.in/festival/bonalu/).
+524. [Ramberg, Lucinda. Given to the Goddess: South Indian Devadasis and the Sexuality of Religion (2014)](https://www.dukeupress.edu/given-to-the-goddess).
+525. [CPREEC EIACP. Karamanikuppam Aiyanar Sacred Grove (inventario de lugar de culto)](https://sacredgroves.cpreec.org/sacred-grove-detail/?grove=Karamanikuppam+Aiyanar&grove_id=321).
+526. [Freeman, Rich. The Teyyam Tradition of Kerala, Wiley (2022)](https://doi.org/10.1002/9781119144892.ch16).
+527. [Impart Encyclopedia. Bhuta Kola, ritual practice](https://imp-art.org/articles/bhuta-kola/).
+528. [Museum of Modern and Contemporary Art Sri Lanka. Kannagi, catálogo sobre su veneración y Obeyesekere](https://mmca-srilanka.org/on-view/encounters/gallery/554/2223).
+529. [Singapore Tourism Board. Sri Mariamman Temple (historia y festividad Theemithi)](https://www.visitsingapore.com/neighbourhood/featured-neighbourhood/chinatown/sri-mariamman-temple/).

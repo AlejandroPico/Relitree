@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 8145
+palabras: 8263
 fuentes:
   - "https://fid4sa-repository.ub.uni-heidelberg.de/110/1/VedicCanon_1997.pdf"
   - "https://vedicheritage.gov.in/introduction/"
@@ -575,6 +575,16 @@ fuentes:
   - "https://dp.la/item/e84464b58c7af9696bee49abb3fbe54d"
   - "https://doi.org/10.1093/acprof:oso/9780198078012.003.0044"
   - "https://www.gkv.ac.in/"
+  - "https://whc.unesco.org/en/list/138/"
+  - "https://whc.unesco.org/en/list/1645/"
+  - "https://doi.org/10.1093/acprof:oso/9780190226909.003.0005"
+  - "https://hasp.ub.uni-heidelberg.de/journals/ejvs/article/download/620/612/1254"
+  - "https://www.researchgate.net/publication/325649169_Gods_of_the_Soil_An_Exploration_into_the_Origins_of_the_Folk_Deities_of_Tamil_Nadu"
+  - "https://www.tnarch.gov.in/hero-stones-site-museum-dharmapuri"
+  - "https://sacredgroves.cpreec.org/sacred-grove-detail/?grove=Karamanikuppam+Aiyanar&grove_id=321"
+  - "https://vmis.in/arceexhibitions/arc-exhibition/17"
+  - "https://doi.org/10.1002/9781119144892.ch16"
+  - "https://imp-art.org/articles/bhuta-kola/"
 ---
 
 # Glosario general
@@ -1397,6 +1407,15 @@ En [[gaudiya|Vaishnavismo gaudiya]], **rasa** designa el sabor afectivo de la re
 
 **Arya Samaj:** asociación de reforma védica fundada por Dayananda Sarasvati en 1875. **Satyarth Prakash:** tratado del fundador, conocido como Luz de la verdad. **Havan:** rito con fuego y recitación. **Shuddhi:** purificación; en el movimiento puede designar admisión o reincorporación religiosa, con distintos sentidos históricos. **DAV:** red Dayanand Anglo-Vedic. **Gurukula Kangri:** institución educativa fundada por Shraddhanand en 1902. [550, 551, 552, 553, 554]
 
+### Vocabulario del Indo
+
+**Harappense:** relativo a la civilización antigua identificada a partir de Harappa. **Gran Baño:** nombre de la instalación hidráulica de Mohenjo-Daro, de posible uso ceremonial. **Cenotafio:** monumento conmemorativo sin cuerpo depositado en él. **Pashupati:** denominación convencional del sello cornudo, de atribución discutida. **Escritura del Indo:** sistema de signos no descifrado (su carácter lingüístico está debatido). Véase [[indo|religión del valle del Indo]]. [555, 556, 557, 558]
+
+### Vocabulario de cultos locales dravídicos
+
+**Gramadevata:** deidad tutelar de la localidad. **Kuladeivam:** deidad vinculada a un linaje o grupo familiar. **Amman:** título reverente de diversas diosas. **Natukal:** piedra conmemorativa de un héroe o fallecido. **Aiyanar:** guardián de numerosas localidades tamiles. **Villuppattu:** canto del arco, forma narrativa oral. **Theyyam y bhuta kola:** tradiciones regionales de manifestación de entidades mediante especialistas. Véase [[dravidica|religión popular dravídica]]. [559, 560, 561, 562, 563, 564]
+
+
 ## Fuentes
 
 - Relitree. [Guía para agentes y colaboradores](https://github.com/AlejandroPico/Relitree/blob/main/agentes.md).
@@ -1985,3 +2004,14 @@ En [[gaudiya|Vaishnavismo gaudiya]], **rasa** designa el sabor afectivo de la re
 552. [Dayananda Sarasvati. Light of truth, traducción de Satyarth Prakash por Chiranjiva Bharadwaja (1915; registro DPLA / University of Minnesota)](https://dp.la/item/e84464b58c7af9696bee49abb3fbe54d).
 553. [Adcock, C. S. Brave Converts in the Arya Samaj: The Case of Dharm Pal, en Punjab Reconsidered (2012)](https://doi.org/10.1093/acprof:oso/9780198078012.003.0044).
 554. [Gurukula Kangri: historia institucional (fundación en 1902 y educación femenina)](https://www.gkv.ac.in/).
+
+555. [UNESCO. Archaeological Ruins at Moenjodaro, patrimonio mundial](https://whc.unesco.org/en/list/138/).
+556. [UNESCO. Dholavira: a Harappan City, patrimonio mundial](https://whc.unesco.org/en/list/1645/).
+557. [Parpola, Asko. The Indus Religion and the Indus Script, The Roots of Hinduism (2015)](https://doi.org/10.1093/acprof:oso/9780190226909.003.0005).
+558. [Farmer, S.; Sproat, R.; Witzel, M. The Collapse of the Indus-Script Thesis (hipótesis alternativa sobre el sistema de signos)](https://hasp.ub.uni-heidelberg.de/journals/ejvs/article/download/620/612/1254).
+559. [Doss, Mohan. Gods of the Soil: An Exploration into the Origins of the Folk Deities of Tamil Nadu](https://www.researchgate.net/publication/325649169_Gods_of_the_Soil_An_Exploration_into_the_Origins_of_the_Folk_Deities_of_Tamil_Nadu).
+560. [Tamil Nadu Department of Archaeology. Hero Stones Site Museum, Dharmapuri](https://www.tnarch.gov.in/hero-stones-site-museum-dharmapuri).
+561. [CPREEC EIACP. Karamanikuppam Aiyanar Sacred Grove (inventario de lugar de culto)](https://sacredgroves.cpreec.org/sacred-grove-detail/?grove=Karamanikuppam+Aiyanar&grove_id=321).
+562. [Archives and Research Centre for Ethnomusicology. Villupattu – the bow song tradition (archivo y exposición)](https://vmis.in/arceexhibitions/arc-exhibition/17).
+563. [Freeman, Rich. The Teyyam Tradition of Kerala, Wiley (2022)](https://doi.org/10.1002/9781119144892.ch16).
+564. [Impart Encyclopedia. Bhuta Kola, ritual practice](https://imp-art.org/articles/bhuta-kola/).

@@ -1,5 +1,9 @@
 # Relitree
 
+**Versión 1.8.85**
+
+La entrega 40.6 publica Religión del valle del Indo y Religión popular dravídica. E40.6: 21.041 palabras de cuerpo, 29 figuras (12 fotografías o reproducciones acreditadas y 17 esquemas originales), 50 referencias bibliográficas. Once de once fichas completas; mantenimiento de los seis temas de E01. Retirada la filiación directa no demostrada Indo–dravídica. Pendiente específico de fotografía documental de E40.1.
+
 **Versión 1.8.84**
 
 La entrega 40.5 publica Arya Samaj, con 10.607 palabras de cuerpo y 15 figuras: seis fotografías y reproducciones documentales acreditadas y nueve esquemas originales. Nueve de las once fichas de E40 están completas. Actualizados los seis temas comparativos de E01.

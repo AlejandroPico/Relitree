@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 8506
+palabras: 8619
 fuentes:
   - "https://obnb.uk/p16707532-the-rigveda-the-earliest-religious-poetry-of-india"
   - "https://fid4sa-repository.ub.uni-heidelberg.de/110/1/VedicCanon_1997.pdf"
@@ -535,6 +535,13 @@ fuentes:
   - "https://www.encyclopedia.com/philosophy-and-religion/eastern-religions/hinduism/arya-samaj"
   - "https://dp.la/item/e84464b58c7af9696bee49abb3fbe54d"
   - "https://www.davcollegeabohar.com/about-us/principles-of-arya-samaj"
+  - "https://doi.org/10.1093/acprof:oso/9780190226909.003.0005"
+  - "https://doi.org/10.1080/00438243.1986.9979979"
+  - "https://hasp.ub.uni-heidelberg.de/journals/ejvs/article/download/620/612/1254"
+  - "https://www.cambridge.org/core/journals/antiquity/article/abs/dravidian-and-the-decipherment-of-the-indus-script/95829F98B2E723C5331A58DAD09BDFEE"
+  - "https://doi.org/10.1093/obo/9780195399318-0049"
+  - "https://asianethnology.org/downloads/ae/pdf/a1625.pdf"
+  - "https://vmis.in/arceexhibitions/arc-exhibition/17"
 ---
 
 # Textos sagrados del mundo comparados
@@ -1245,6 +1252,15 @@ El [[brahmo|Brahmo Samaj]] surgió mediante la lectura y traducción de textos p
 
 El [[arya-samaj|Arya Samaj]] considera los cuatro Vedas revelación normativa y fuente de conocimiento verdadero. Dayananda Sarasvati desarrolló una exégesis monoteísta en sus comentarios y en Satyarth Prakash, obra publicada en 1875. El tratado y los diez principios son formulaciones modernas de la asociación y no pertenecen al canon védico antiguo. La historia filológica de los Vedas y la valoración confesional de su revelación plantean preguntas distintas. [516, 517, 518, 519]
 
+### Los signos del Indo y el límite de la lectura
+
+El corpus de sellos y tablillas del [[indo|valle del Indo]] no tiene un desciframiento consensuado. Los signos muestran regularidades, pero se discute su naturaleza lingüística y no hay un bilingüe reconocido. No se asigna a la civilización un canon, ni se afirma que sus inscripciones contengan los Vedas. La hipótesis de una lengua dravídica sigue abierta. [520, 521, 522, 523]
+
+### Oralidad, literatura y cultos regionales del sur de India
+
+La [[dravidica|religión popular dravídica]] no posee un corpus canónico compartido por todas las comunidades. La poesía tamil Sangam, las versiones locales de las epopeyas y el villuppattu documentan diferentes ámbitos de transmisión. Draupadi Amman ejemplifica la reelaboración ritual de una narración épica; los cantos de los especialistas pueden preservar historias particulares de los guardianes de una localidad. [524, 525, 526, 527]
+
+
 ## Fuentes
 
 - UNESCO. [Tradition of Vedic chanting](https://ich.unesco.org/en/RL/vedic-chanting-00062).
@@ -1791,3 +1807,12 @@ El [[arya-samaj|Arya Samaj]] considera los cuatro Vedas revelación normativa y 
 517. [Encyclopedia of Religion: Arya Samaj (Encyclopedia.com)](https://www.encyclopedia.com/philosophy-and-religion/eastern-religions/hinduism/arya-samaj).
 518. [Dayananda Sarasvati. Light of truth, traducción de Satyarth Prakash por Chiranjiva Bharadwaja (1915; registro DPLA / University of Minnesota)](https://dp.la/item/e84464b58c7af9696bee49abb3fbe54d).
 519. [DAV College Abohar: Principles of Arya Samaj (fuente institucional)](https://www.davcollegeabohar.com/about-us/principles-of-arya-samaj).
+
+520. [Parpola, Asko. The Indus Religion and the Indus Script, The Roots of Hinduism (2015)](https://doi.org/10.1093/acprof:oso/9780190226909.003.0005).
+521. [Parpola, Asko. The Indus script: A challenging puzzle, World Archaeology (1986)](https://doi.org/10.1080/00438243.1986.9979979).
+522. [Farmer, S.; Sproat, R.; Witzel, M. The Collapse of the Indus-Script Thesis (hipótesis alternativa sobre el sistema de signos)](https://hasp.ub.uni-heidelberg.de/journals/ejvs/article/download/620/612/1254).
+523. [Parpola, Asko. Dravidian and the Decipherment of the Indus Script, Antiquity (hipótesis lingüística)](https://www.cambridge.org/core/journals/antiquity/article/abs/dravidian-and-the-decipherment-of-the-indus-script/95829F98B2E723C5331A58DAD09BDFEE).
+524. [Venkatesan, Archana. Tamil Nadu, Oxford Bibliographies in Hinduism (2014)](https://doi.org/10.1093/obo/9780195399318-0049).
+525. [Hiltebeitel, Alf. The Cult of Draupadi, vol. 1: Mythologies: From Gingee to Kuruksetra (1988)](https://press.uchicago.edu/ucp/books/book/chicago/C/bo3626877.html).
+526. [John, S. Simon. Ritual Performers of Tamil Nadu, South India, Asian Ethnology 67 (2008)](https://asianethnology.org/downloads/ae/pdf/a1625.pdf).
+527. [Archives and Research Centre for Ethnomusicology. Villupattu – the bow song tradition (archivo y exposición)](https://vmis.in/arceexhibitions/arc-exhibition/17).
