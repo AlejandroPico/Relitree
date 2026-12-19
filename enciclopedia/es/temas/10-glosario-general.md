@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 7905
+palabras: 7976
 fuentes:
   - "https://fid4sa-repository.ub.uni-heidelberg.de/110/1/VedicCanon_1997.pdf"
   - "https://vedicheritage.gov.in/introduction/"
@@ -558,6 +558,12 @@ fuentes:
   - "https://www.ucpress.edu/books/tantric-visions-of-the-divine-feminine/paper"
   - "https://search.worldcat.org/title/24376970"
   - "https://iep.utm.edu/advaita-vedanta/"
+  - "https://doi.org/10.1080/0048721X.2017.1312740"
+  - "https://www.kamakoti.org/hindudharma/part22/chap5.htm"
+  - "https://www.sanskrit.nic.in/about_sanskrit.php"
+  - "https://doi.org/10.1093/obo/9780195399318-0298"
+  - "https://belurmath.org/about-us/"
+  - "https://www.ramakrishna.org.sg/page/sri-ramakrishna"
 ---
 
 # Glosario general
@@ -1364,6 +1370,12 @@ En [[gaudiya|Vaishnavismo gaudiya]], **rasa** designa el sabor afectivo de la re
 
 **Advaita.** No dualidad. **Ātman.** Sí mismo esencial. **Brahman.** Realidad última, no confundir con Brahma, la deidad. **Avidyā.** Ignorancia fundamental. **Adhyāsa.** Superposición de atributos. **Mithyā.** Aquello cuya realidad no es absoluta. **Pramāṇa.** Medio de conocimiento válido. **Mahāvākya.** Gran sentencia upanishádica. **Jīvanmukti.** Liberación en vida. **Turīya.** El cuarto, no reducido a otro estado ordinario. **Prasthānatrayī.** Los tres conjuntos de escrituras de referencia vedántica. **Maṭha.** Establecimiento religioso o monástico. Véase [[advaita|Vedanta advaita]]. [536, 537]
 
+### Smarta, pañcāyatana, seva y Math
+
+**Smṛti**: tradición recordada. **Pañcāyatana**: culto de cinco deidades y, en arquitectura, disposición de cinco santuarios. **Iṣṭadevatā**: deidad especialmente escogida o querida. Estos conceptos ayudan a leer la [[smarta|tradición smarta]]. [538, 539, 540]
+
+**Sevā**: servicio. En la [[ramakrishna|Misión Ramakrishna]] se interpreta en el marco del Vedanta práctico. **Math (maṭha)**: establecimiento u orden monástica; en este movimiento el Ramakrishna Math se diferencia jurídicamente de la Mission. **Kathamrita**: conjunto de conversaciones de Ramakrishna anotadas por Mahendranath Gupta. [541, 542, 543]
+
 ## Fuentes
 
 - Relitree. [Guía para agentes y colaboradores](https://github.com/AlejandroPico/Relitree/blob/main/agentes.md).
@@ -1935,3 +1947,9 @@ En [[gaudiya|Vaishnavismo gaudiya]], **rasa** designa el sabor afectivo de la re
 535. [Douglas Renfrew Brooks, Auspicious Wisdom: The Texts and Traditions of Srividya Sakta Tantrism in South India (1992)](https://search.worldcat.org/title/24376970).
 536. [Stanford Encyclopedia of Philosophy, Śaṅkara (2021)](https://plato.stanford.edu/entries/shankara/).
 537. [Internet Encyclopedia of Philosophy, Advaita Vedanta](https://iep.utm.edu/advaita-vedanta/).
+538. [Mikael Aktor, The Hindu pañcāyatanapūjā in the aniconism spectrum (2017)](https://doi.org/10.1080/0048721X.2017.1312740).
+539. [Kanchi Kamakoti Peetham, Hindu Dharma: Puja (fuente institucional)](https://www.kamakoti.org/hindudharma/part22/chap5.htm).
+540. [Central Sanskrit University, About Sanskrit: Dharmashastra (introducción institucional)](https://www.sanskrit.nic.in/about_sanskrit.php).
+541. [Gwilym Beckerlegge, The Ramakrishna Math and Ramakrishna Mission, Oxford Bibliographies (2024)](https://doi.org/10.1093/obo/9780195399318-0298).
+542. [Belur Math, About Us (fuente institucional)](https://belurmath.org/about-us/).
+543. [Ramakrishna Mission, Singapore, Sri Ramakrishna (biografía institucional)](https://www.ramakrishna.org.sg/page/sri-ramakrishna).

@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 7734
+palabras: 7809
 fuentes:
   - "https://www.pewresearch.org/religion/2025/06/09/hindu-population-change/"
   - "https://pluralism.org/hinduism"
@@ -517,6 +517,12 @@ fuentes:
   - "https://assamtourism.gov.in/Kamakhya-Temple1.php"
   - "https://www.sringeri.net/temples/sri-shankaracharya"
   - "https://belurmath.org/swami-vivekananda/"
+  - "https://www.ucpress.edu/book/9780520293014/hindu-pluralism"
+  - "https://sringerisharadapeetham.org/history"
+  - "https://press.uchicago.edu/ucp/books/book/chicago/T/bo18241312.html"
+  - "https://doi.org/10.1093/obo/9780195399318-0298"
+  - "https://belurmath.org/about-us/"
+  - "https://belurmath.org/activities/"
 ---
 
 # Mapa religioso actual: demografía y tendencias
@@ -1173,6 +1179,12 @@ El [[shaktismo|Shaktismo]] cuenta con destacados focos de culto en Bengala, Odis
 
 Las sedes tradicionales vinculadas a Shankara de Sringeri, Puri, Dvaraka y Jyotirmath son centros históricos y educativos del [[advaita|Vedanta advaita]], además de existir otros centros. Las asociaciones modernas de Vedanta han difundido la enseñanza internacionalmente; no constituyen una categoría censal independiente en todos los países. [498, 499]
 
+### Redes smarta y Belur Math
+
+La [[smarta|tradición smarta]] tiene implantación histórica en el sur de India y centros de enseñanza como Sringeri, en Karnataka. Las identidades sociales, la devoción doméstica y las conexiones con instituciones vedánticas no constituyen categorías censales equivalentes. [500, 501, 502]
+
+La [[ramakrishna|Misión Ramakrishna]] tiene su sede de referencia en Belur Math (Bengala Occidental) y una red de centros en India y otros países. Un registro de estudiantes, pacientes, visitantes o beneficiarios no equivale a una cifra de adherentes religiosos. [503, 504, 505]
+
 ## Fuentes
 
 - Conrad Hackett y colaboradores. [How the Global Religious Landscape Changed From 2010 to 2020](https://www.pewresearch.org/religion/2025/06/09/how-the-global-religious-landscape-changed-from-2010-to-2020/). Pew Research Center, 2025.
@@ -1701,3 +1713,9 @@ Las sedes tradicionales vinculadas a Shankara de Sringeri, Puri, Dvaraka y Jyoti
 497. [Gobierno de Assam, Kamakhya Temple](https://assamtourism.gov.in/Kamakhya-Temple1.php).
 498. [Sringeri Sharada Peetham, Sri Adi Shankaracharya (testimonio institucional)](https://www.sringeri.net/temples/sri-shankaracharya).
 499. [Belur Math, Swami Vivekananda y Ramakrishna Mission (fuente institucional)](https://belurmath.org/swami-vivekananda/).
+500. [Elaine M. Fisher, Hindu Pluralism: Religion and the Public Sphere in Early Modern South India (2017)](https://www.ucpress.edu/book/9780520293014/hindu-pluralism).
+501. [Sringeri Sharada Peetham, History (memoria institucional)](https://sringerisharadapeetham.org/history).
+502. [C. J. Fuller y Haripriya Narasimhan, Tamil Brahmans: The Making of a Middle-Class Caste (2014)](https://press.uchicago.edu/ucp/books/book/chicago/T/bo18241312.html).
+503. [Gwilym Beckerlegge, The Ramakrishna Math and Ramakrishna Mission, Oxford Bibliographies (2024)](https://doi.org/10.1093/obo/9780195399318-0298).
+504. [Belur Math, About Us (fuente institucional)](https://belurmath.org/about-us/).
+505. [Belur Math, Service as a Way of Life (actividades institucionales)](https://belurmath.org/activities/).

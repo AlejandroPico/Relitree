@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 8223
+palabras: 8316
 fuentes:
   - "https://obnb.uk/p16707532-the-rigveda-the-earliest-religious-poetry-of-india"
   - "https://fid4sa-repository.ub.uni-heidelberg.de/110/1/VedicCanon_1997.pdf"
@@ -521,6 +521,11 @@ fuentes:
   - "https://www.jstor.org/stable/jj.18255550"
   - "https://plato.stanford.edu/entries/shankara/"
   - "https://doi.org/10.1093/oxfordhb/9780195328998.003.0015"
+  - "https://www.sanskrit.nic.in/about_sanskrit.php"
+  - "https://doi.org/10.1080/0048721X.2017.1312740"
+  - "https://www.ramakrishna.org.sg/page/sri-ramakrishna"
+  - "https://istore.chennaimath.org/products/the-gospel-of-sri-ramakrishna-royal-edition/3690041000102333352"
+  - "https://belurmath.org/our-publications/"
 ---
 
 # Textos sagrados del mundo comparados
@@ -1215,6 +1220,12 @@ En el [[shaktismo|shaktismo]], el Devī Māhātmya, integrado en el Markandeya P
 
 El [[advaita|Vedanta advaita]] comparte con otras escuelas vedánticas la prasthānatrayī: Upanishad, Bhagavad Gītā y Brahma Sūtra. Los comentarios de Shankara, el Upadeśasāhasrī y las Kārikā de Gaudapada ocupan posiciones diferentes en esa literatura. Las cuatro grandes sentencias destacan la identidad de Brahman y ātman en la lectura no dualista. [504, 505]
 
+### Smriti, Kathamrita y las obras de Vivekananda
+
+En la [[smarta|tradición smarta]], smṛti designa el corpus de tradición recordada, que comprende géneros narrativos y normativos, y se distingue de śruti, revelación védica. El estudio del culto doméstico exige diferenciar los manuales de ritual, los comentarios y la práctica efectiva. [506, 507]
+
+El Sri Sri Ramakrishna Kathamrita recoge conversaciones anotadas por Mahendranath Gupta, M. Su traducción inglesa, The Gospel of Sri Ramakrishna (1942), y las obras reunidas de Vivekananda tienen una función central en la transmisión de la [[ramakrishna|Misión Ramakrishna]]. Difieren en género y autoría; una conversación transcrita no equivale a un tratado sistemático. [508, 509, 510]
+
 ## Fuentes
 
 - UNESCO. [Tradition of Vedic chanting](https://ich.unesco.org/en/RL/vedic-chanting-00062).
@@ -1747,3 +1758,8 @@ El [[advaita|Vedanta advaita]] comparte con otras escuelas vedánticas la prasth
 503. [C. Mackenzie Brown, The Devī Gītā: The Song of the Goddess (traducción y comentario)](https://www.jstor.org/stable/jj.18255550).
 504. [Stanford Encyclopedia of Philosophy, Śaṅkara (2021)](https://plato.stanford.edu/entries/shankara/).
 505. [John Taber, Vedānta, The Oxford Handbook of World Philosophy (2011)](https://doi.org/10.1093/oxfordhb/9780195328998.003.0015).
+506. [Central Sanskrit University, About Sanskrit: Dharmashastra (introducción institucional)](https://www.sanskrit.nic.in/about_sanskrit.php).
+507. [Mikael Aktor, The Hindu pañcāyatanapūjā in the aniconism spectrum (2017)](https://doi.org/10.1080/0048721X.2017.1312740).
+508. [Ramakrishna Mission, Singapore, Sri Ramakrishna (biografía institucional)](https://www.ramakrishna.org.sg/page/sri-ramakrishna).
+509. [Sri Ramakrishna Math, The Gospel of Sri Ramakrishna (ficha editorial)](https://istore.chennaimath.org/products/the-gospel-of-sri-ramakrishna-royal-edition/3690041000102333352).
+510. [Belur Math, Our Publications (catálogo institucional)](https://belurmath.org/our-publications/).

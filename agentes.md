@@ -234,6 +234,8 @@ La entrega 40.1 abre E40 en Relitree 1.8.80: Hinduismo del Sudeste Asiático y H
 
 La entrega 40.2 publica Shaktismo y Vedanta advaita en Relitree 1.8.81. Cuatro de once fichas de E40 completas; 21.620 palabras de cuerpo nuevas, 10 fotografías o reproducciones documentales con licencia y 26 esquemas originales. Actualizados los seis temas de E01. Próximos artículos: Tradición smarta (`smarta`) y Misión Ramakrishna (`ramakrishna`). Continúa pendiente completar la fotografía documental en E40.1.
 
+La entrega 40.3 publica Tradición smarta y Misión Ramakrishna en Relitree 1.8.82. Seis de once fichas completas; 20.992 palabras de cuerpo y 24 figuras. Actualizados los seis temas de E01. Próximos artículos: Meditación Trascendental (`meditacion-t`) y Brahmo Samaj (`brahmo`). Continúa pendiente la fotografía documental en E40.1.
+
 ## Mantenimiento acumulativo de E01
 
 **Aplicación obligatoria en la misma entrega.** Quien añada una tradición a la enciclopedia o revise de manera sustancial una tradición existente, aunque el cambio se haga en un subartículo, debe revisar los seis temas comparativos de E01. Se considera sustancial un cambio que aporta información nueva, corrige una interpretación o sustituye un dato o una fuente relevante. Aplicar también el procedimiento al corregir, renombrar, fusionar o retirar una tradición si ello afecta a sus referencias en E01. Los ajustes de ortografía o presentación se benefician de una corrección directa cuando también afectan a una entrada comparativa.

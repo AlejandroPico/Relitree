@@ -656,7 +656,7 @@ Las primeras entregas cubren los movimientos judíos modernos. Los Saduceos se s
 
 **Entrega 34.3.** Las seis escuelas filosóficas, Templos y arquitectura sagrada, Festividades hindúes y Simbología hindú. Relitree 1.8.58. Cierra E34 con sus doce artículos completos. Actualizados los seis temas de E01.
 
-- [x] [Hinduismo (artículo principal, por épocas)](es/religiones/hinduismo.md). 11.155 palabras de cuerpo y 12 figuras documentadas.
+- [x] [Hinduismo (artículo principal, por épocas)](es/religiones/hinduismo.md). 11.312 palabras de cuerpo y 12 figuras documentadas.
 - [x] [Los Vedas](es/religiones/hinduismo/fundamentos/los-vedas.md). 5.259 palabras de cuerpo y 3 figuras documentadas.
 - [x] [Las Upanishads](es/religiones/hinduismo/fundamentos/las-upanishads.md). 5.241 palabras de cuerpo y 3 figuras documentadas.
 - [x] [El Mahabharata y la Bhagavad Gita](es/religiones/hinduismo/fundamentos/mahabharata-y-bhagavad-gita.md). 5.247 palabras de cuerpo y 3 figuras documentadas.
@@ -788,6 +788,8 @@ Las primeras entregas cubren los movimientos judíos modernos. Los Saduceos se s
 
 ## Fase E40 · Hinduismo y sijismo · tradiciones (3/4)
 
+**Entrega 40.3.** Relitree 1.8.82. Seis de once fichas completas, 20.992 palabras de cuerpo, 10 fotografías o reproducciones y 14 esquemas; actualizados los seis temas de E01.
+
 **Entrega 40.2.** Relitree 1.8.81. Cuatro de once fichas completas; mantenimiento de E01 y diez recursos documentales en esta tanda.
 
 **Entrega 40.1.** Relitree 1.8.80. Dos de once fichas completas con 25.520 palabras de cuerpo y 21 esquemas propios. Actualizados los seis temas comparativos de E01.
@@ -796,8 +798,8 @@ Las primeras entregas cubren los movimientos judíos modernos. Los Saduceos se s
 - [x] [Hinduismo balinés](es/religiones/bali.md). 13.761 palabras de cuerpo y 11 figuras.
 - [x] [Shaktismo](es/religiones/shaktismo.md). 10.501 palabras de cuerpo, 11 esquemas y 5 fotografías o reproducciones.
 - [x] [Vedanta advaita](es/religiones/advaita.md). 11.119 palabras de cuerpo, 15 esquemas y 5 fotografías o reproducciones.
-- Tradición smarta (`smarta`)
-- Misión Ramakrishna (`ramakrishna`)
+- [x] [Tradición smarta](es/religiones/smarta.md). 10.370 palabras de cuerpo, 7 esquemas y 5 fotografías o reproducciones.
+- [x] [Misión Ramakrishna](es/religiones/ramakrishna.md). 10.622 palabras de cuerpo, 7 esquemas y 5 fotografías o reproducciones.
 - Meditación Trascendental (`meditacion-t`)
 - Brahmo Samaj (`brahmo`)
 - Arya Samaj (`arya-samaj`)

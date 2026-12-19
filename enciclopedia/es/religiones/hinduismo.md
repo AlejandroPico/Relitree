@@ -1,7 +1,7 @@
 ---
 estado: completo
 fase: E34
-palabras: 11249
+palabras: 11312
 titulo_indice: Hinduismo
 ficha_resumen: {"Atlas": "Hinduismo clásico y continuidad por épocas", "Marco histórico": "Subcontinente indio y redes regionales y transnacionales", "Textos": "Vedas, Upanishads, epopeyas, Puranas y tradiciones de culto", "Formas de práctica": "Ritual doméstico y de templo, peregrinación, yoga y devoción", "Afiliación mundial": "Cerca de 1.200 millones en 2020, según Pew Research Center"}
 fuentes:
@@ -180,6 +180,11 @@ fuentes:
   - "https://doi.org/10.1093/obo/9780195399318-0085"
   - "https://doi.org/10.1093/obo/9780195399318-0250"
   - "https://doi.org/10.1093/oxfordhb/9780195328998.003.0015"
+  - "https://www.ucpress.edu/book/9780520293014/hindu-pluralism"
+  - "https://doi.org/10.1080/0048721X.2017.1312740"
+  - "https://doi.org/10.1093/obo/9780195399318-0298"
+  - "https://belurmath.org/swami-vivekananda/"
+  - "https://india.oup.com/product/swami-vivekanandas-legacy-of-service-9780195673883"
 ---
 
 # El hinduismo por épocas
@@ -545,6 +550,12 @@ El [[sri-vaishnavismo|Sri vaishnavismo]] estudia la síntesis de Ramanuja, los a
 
 [[advaita|Vedanta advaita]] desarrolla la interpretación de la prasthānatrayī, Gaudapada y Shankara, la no dualidad de Brahman y ātman, los debates de Bhāmatī y Vivaraṇa y los centros de transmisión. Su tesis difiere de las lecturas de [[sri-vaishnavismo|Ramanuja]] y [[dvaita|Madhva]], aunque las tres escuelas comparten textos de referencia. [175, 176]
 
+### Tradición smarta y movimiento Ramakrishna
+
+[[smarta|Tradición smarta]] estudia la conexión entre tradición recordada, deber ritual, Advaita y culto de cinco deidades; distingue la cronología de Shankara de la consolidación social posterior de las identidades smarta. [177, 178, 22]
+
+[[ramakrishna|Misión Ramakrishna]] examina el legado de Ramakrishna, Sarada Devi y Vivekananda, la fundación de 1897, la distinción entre Math monástico y Mission, el Vedanta práctico y la expansión de actividades educativas y sociales. [179, 180, 181]
+
 ## Fuentes
 
 1. Gavin Flood. [An Introduction to Hinduism](https://books.google.com/books?vid=ISBN0521438780).
@@ -723,3 +734,8 @@ El [[sri-vaishnavismo|Sri vaishnavismo]] estudia la síntesis de Ramanuja, los a
 174. [Raj Balkaran, Devī Māhātmya (2022)](https://doi.org/10.1093/obo/9780195399318-0250).
 175. [Stanford Encyclopedia of Philosophy, Śaṅkara (2021)](https://plato.stanford.edu/entries/shankara/).
 176. [John Taber, Vedānta, The Oxford Handbook of World Philosophy (2011)](https://doi.org/10.1093/oxfordhb/9780195328998.003.0015).
+177. [Elaine M. Fisher, Hindu Pluralism: Religion and the Public Sphere in Early Modern South India (2017)](https://www.ucpress.edu/book/9780520293014/hindu-pluralism).
+178. [Mikael Aktor, The Hindu pañcāyatanapūjā in the aniconism spectrum (2017)](https://doi.org/10.1080/0048721X.2017.1312740).
+179. [Gwilym Beckerlegge, The Ramakrishna Math and Ramakrishna Mission, Oxford Bibliographies (2024)](https://doi.org/10.1093/obo/9780195399318-0298).
+180. [Belur Math, Swami Vivekananda (biografía institucional)](https://belurmath.org/swami-vivekananda/).
+181. [Gwilym Beckerlegge, Swami Vivekananda’s Legacy of Service: A Study of the Ramakrishna Math and Mission (2006)](https://india.oup.com/product/swami-vivekanandas-legacy-of-service-9780195673883).

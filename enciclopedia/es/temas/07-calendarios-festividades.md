@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 7495
+palabras: 7579
 fuentes:
   - "https://books.google.com/books?vid=ISBN0521438780"
   - "https://academic.oup.com/book/36659"
@@ -439,6 +439,11 @@ fuentes:
   - "https://www.cambridge.org/core/books/abs/early-interactions-between-south-and-southeast-asia/spread-of-sanskrit-in-southeast-asia/1BD7B8481D9B9AF7D1661A8D51C9EF49"
   - "https://assamtourism.gov.in/Kamakhya-Temple1.php"
   - "https://www.sringeri.net/temples/sri-shankaracharya"
+  - "https://doi.org/10.1093/acprof:oso/9780195343021.003.0010"
+  - "https://www.academia.edu/37807472/_A_Tradition_in_Need_of_How_To_Books_The_Revitalization_of_Traditional_Rituals_and_Lifestyle_among_Sm%C4%81rta_Brahmins_of_South_India_"
+  - "https://belurmath.org/swami-vivekananda/"
+  - "https://belurmath.org/sri-sarada-devi/"
+  - "https://belurmath.org/about-us/"
 ---
 
 # Calendarios y festividades del mundo
@@ -1107,6 +1112,12 @@ Navaratri significa nueve noches; el ciclo otoñal de Ashvina se calcula en fech
 
 En los centros de [[advaita|Vedanta advaita]], Guru Purnima (luna llena de Ashadha) honra a los maestros dentro de una festividad hindú compartida. Muchas comunidades observan Shankara Jayanti en la quinta fecha lunar de la quincena clara de Vaishakha. Los programas monásticos de cada año no equivalen a un calendario universal de afiliados. [428]
 
+### Devociones smarta y conmemoraciones de Ramakrishna
+
+Las casas de la [[smarta|tradición smarta]] celebran festividades de distintas deidades, con preferencias familiares y calendarios regionales. La investigación de Axel Michaels documenta la relevancia de Mahashivaratri entre hindúes smarta del entorno de Deopatan (Nepal); no es un acontecimiento exclusivo de esta corriente. [429, 430]
+
+Los centros de la [[ramakrishna|Misión Ramakrishna]] conmemoran a Ramakrishna, Sarada Devi y Vivekananda. Algunas celebraciones siguen cómputos lunares y los programas dependen de la sede; el nacimiento civil de Vivekananda, el 12 de enero, tiene además una conmemoración pública en India. [431, 432, 433]
+
 ## Fuentes
 
 - U.S. Naval Observatory. [Introduction to Calendars](https://aa.usno.navy.mil/faq/calendars).
@@ -1560,3 +1571,8 @@ En los centros de [[advaita|Vedanta advaita]], Guru Purnima (luna llena de Ashad
 426. [UNESCO, Durga Puja in Kolkata (inscripción de 2021)](https://ich.unesco.org/en/RL/durga-puja-in-kolkata-00703).
 427. [Gobierno de Assam, Kamakhya Temple](https://assamtourism.gov.in/Kamakhya-Temple1.php).
 428. [Sringeri Sharada Peetham, Sri Adi Shankaracharya (testimonio institucional)](https://www.sringeri.net/temples/sri-shankaracharya).
+429. [Axel Michaels, The Great Night of Śiva (Mahāśivarātri), Siva in Trouble (2008)](https://doi.org/10.1093/acprof:oso/9780195343021.003.0010).
+430. [Mikael Aktor, A Tradition in Need of How-To Books: The Revitalization of Traditional Rituals and Lifestyle among Smārta Brahmins of South India (2018)](https://www.academia.edu/37807472/_A_Tradition_in_Need_of_How_To_Books_The_Revitalization_of_Traditional_Rituals_and_Lifestyle_among_Sm%C4%81rta_Brahmins_of_South_India_).
+431. [Belur Math, Swami Vivekananda (biografía institucional)](https://belurmath.org/swami-vivekananda/).
+432. [Belur Math, Sri Sarada Devi (biografía institucional)](https://belurmath.org/sri-sarada-devi/).
+433. [Belur Math, About Us (fuente institucional)](https://belurmath.org/about-us/).

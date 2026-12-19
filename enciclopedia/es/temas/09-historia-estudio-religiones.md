@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 7764
+palabras: 7864
 fuentes:
   - "https://fid4sa-repository.ub.uni-heidelberg.de/110/1/VedicCanon_1997.pdf"
   - "https://ich.unesco.org/en/RL/vedic-chanting-00062"
@@ -604,6 +604,13 @@ fuentes:
   - "https://plato.stanford.edu/entries/shankara/"
   - "https://doi.org/10.1093/oso/9780195124354.001.0001"
   - "https://www.routledge.com/Samkaras-Advaita-Vedanta-A-Way-of-Teaching/Suthren-Hirst/p/book/9780415355490"
+  - "https://www.ucpress.edu/book/9780520293014/hindu-pluralism"
+  - "https://doi.org/10.1080/0048721X.2017.1312740"
+  - "https://www.academia.edu/37807472/_A_Tradition_in_Need_of_How_To_Books_The_Revitalization_of_Traditional_Rituals_and_Lifestyle_among_Sm%C4%81rta_Brahmins_of_South_India_"
+  - "https://doi.org/10.1093/obo/9780195399318-0298"
+  - "https://india.oup.com/product/swami-vivekanandas-legacy-of-service-9780195673883"
+  - "https://doi.org/10.1093/acprof:oso/9780195655391.003.0005"
+  - "https://doi.org/10.1093/019925236X.003.0002"
 ---
 
 # Historia del estudio de las religiones
@@ -1280,6 +1287,12 @@ David Kinsley comparó los cultos a las diosas hindúes y analizó el retrato de
 
 Para el [[advaita|Vedanta advaita]], la datación de Shankara no se resuelve tomando sus hagiografías como testimonios contemporáneos. Patrick Olivelle aporta la edición crítica y traducción filológica de Upanishad tempranas, mientras Jacqueline Suthren Hirst analiza cómo se transmite la enseñanza en los comentarios de Shankara. Conviene distinguir autoría, método de interpretación y recepción de los linajes modernos. [580, 581, 582]
 
+### Pluralismo temprano moderno y modernización religiosa bengalí
+
+Elaine Fisher ha estudiado la cultura religiosa smarta-shaiva del sur de India de época tempranomoderna; Mikael Aktor examina las cinco piedras rituales y su revitalización contemporánea. Sus investigaciones permiten diferenciar la memoria de Shankara y la cronología de las comunidades de la [[smarta|tradición smarta]]. [583, 584, 585]
+
+Gwilym Beckerlegge estudia la transición desde el círculo de Ramakrishna a la orden y organización de servicio fundada por Vivekananda. Amiya Sen y Torkel Brekke examinan el contexto de la reforma y el pensamiento religioso bengalí. Diferenciar las fuentes confesionales y las reconstrucciones analíticas resulta necesario para situar la [[ramakrishna|Misión Ramakrishna]] en el largo desarrollo del Vedanta. [586, 587, 588, 589]
+
 ## Fuentes
 
 - Talal Asad. [Genealogies of Religion](https://www.press.jhu.edu/books/title/1644/genealogies-religion). Johns Hopkins University Press, 1993.
@@ -1894,3 +1907,10 @@ Para el [[advaita|Vedanta advaita]], la datación de Shankara no se resuelve tom
 580. [Stanford Encyclopedia of Philosophy, Śaṅkara (2021)](https://plato.stanford.edu/entries/shankara/).
 581. [Patrick Olivelle, The Early Upanisads: Annotated Text and Translation (1998)](https://doi.org/10.1093/oso/9780195124354.001.0001).
 582. [Jacqueline Suthren Hirst, Samkara's Advaita Vedanta: A Way of Teaching (2005)](https://www.routledge.com/Samkaras-Advaita-Vedanta-A-Way-of-Teaching/Suthren-Hirst/p/book/9780415355490).
+583. [Elaine M. Fisher, Hindu Pluralism: Religion and the Public Sphere in Early Modern South India (2017)](https://www.ucpress.edu/book/9780520293014/hindu-pluralism).
+584. [Mikael Aktor, The Hindu pañcāyatanapūjā in the aniconism spectrum (2017)](https://doi.org/10.1080/0048721X.2017.1312740).
+585. [Mikael Aktor, A Tradition in Need of How-To Books: The Revitalization of Traditional Rituals and Lifestyle among Smārta Brahmins of South India (2018)](https://www.academia.edu/37807472/_A_Tradition_in_Need_of_How_To_Books_The_Revitalization_of_Traditional_Rituals_and_Lifestyle_among_Sm%C4%81rta_Brahmins_of_South_India_).
+586. [Gwilym Beckerlegge, The Ramakrishna Math and Ramakrishna Mission, Oxford Bibliographies (2024)](https://doi.org/10.1093/obo/9780195399318-0298).
+587. [Gwilym Beckerlegge, Swami Vivekananda’s Legacy of Service: A Study of the Ramakrishna Math and Mission (2006)](https://india.oup.com/product/swami-vivekanandas-legacy-of-service-9780195673883).
+588. [Amiya P. Sen, Vedanta and the Revitalization of Indian Life, Hindu Revivalism in Bengal c.1872-1905 (2001)](https://doi.org/10.1093/acprof:oso/9780195655391.003.0005).
+589. [Torkel Brekke, Defining Hinduism, Makers of Modern Indian Religion in the Late Nineteenth Century (2002)](https://doi.org/10.1093/019925236X.003.0002).

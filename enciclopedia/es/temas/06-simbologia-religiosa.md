@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 7779
+palabras: 7867
 fuentes:
   - "https://academic.oup.com/book/50014/chapter-abstract/422709244"
   - "https://gretil.sub.uni-goettingen.de/gretil.htm"
@@ -488,6 +488,10 @@ fuentes:
   - "https://www.ucpress.edu/books/tantric-visions-of-the-divine-feminine/paper"
   - "https://search.worldcat.org/title/24376970"
   - "https://iep.utm.edu/gau%E1%B8%8Dapad/"
+  - "https://doi.org/10.1080/0048721X.2017.1312740"
+  - "https://www.kamakoti.org/hindudharma/part22/chap5.htm"
+  - "https://smarthistory.org/dashavatara-temple-deogarh"
+  - "https://belurmath.org/emblem/"
 ---
 
 # Simbología religiosa comparada
@@ -1148,6 +1152,12 @@ Durga Mahishasuramardini se reconoce por la escena de victoria sobre Mahisha; lo
 
 En [[advaita|Vedanta advaita]] se analiza la sílaba Om en la Mandukya Upanishad como clave de enseñanza. No es un emblema exclusivo de la escuela. Las imágenes de Shankara como renunciante y maestro documentan recepciones posteriores; no constituyen retratos contemporáneos. [474]
 
+### Cinco deidades y emblema de la Orden Ramakrishna
+
+En el pañcāyatana de la [[smarta|tradición smarta]] se veneran Shiva, Vishnu, Devi, Ganesha y Surya. Las formas anicónicas documentadas comprenden linga, salagrama y otras piedras sagradas. La disposición del altar y la planta arquitectónica de cinco santuarios no constituyen una prueba de filiación por sí mismas. [475, 476, 477]
+
+El emblema de la [[ramakrishna|Misión Ramakrishna]], atribuido a Vivekananda, reúne agua, loto, sol, serpiente y cisne. La interpretación oficial relaciona sus elementos con la acción, devoción, conocimiento, yoga y realidad suprema. El motivo aislado no identifica la organización; importa la combinación institucional. [478]
+
 ## Fuentes
 
 - The Metropolitan Museum of Art. [The Art of South and Southeast Asia: A Resource for Educators](https://resources.metmuseum.org/resources/metpublications/pdf/The_Art_of_South_and_Southeast_Asia_A_Resource_for_Educators.pdf). Apartados de iconografía budista.
@@ -1648,3 +1658,7 @@ En [[advaita|Vedanta advaita]] se analiza la sílaba Om en la Mandukya Upanishad
 472. [David Kinsley, Tantric Visions of the Divine Feminine: The Ten Mahavidyas (1997)](https://www.ucpress.edu/books/tantric-visions-of-the-divine-feminine/paper).
 473. [Douglas Renfrew Brooks, Auspicious Wisdom: The Texts and Traditions of Srividya Sakta Tantrism in South India (1992)](https://search.worldcat.org/title/24376970).
 474. [Internet Encyclopedia of Philosophy, Gauḍapāda](https://iep.utm.edu/gau%E1%B8%8Dapad/).
+475. [Mikael Aktor, The Hindu pañcāyatanapūjā in the aniconism spectrum (2017)](https://doi.org/10.1080/0048721X.2017.1312740).
+476. [Kanchi Kamakoti Peetham, Hindu Dharma: Puja (fuente institucional)](https://www.kamakoti.org/hindudharma/part22/chap5.htm).
+477. [Smarthistory, Dashavatara Temple, Deogarh](https://smarthistory.org/dashavatara-temple-deogarh).
+478. [Belur Math, Emblem (interpretación institucional)](https://belurmath.org/emblem/).

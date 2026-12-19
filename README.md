@@ -1,5 +1,9 @@
 # Relitree
 
+**Versión 1.8.82**
+
+La entrega 40.3 publica Tradición smarta y Misión Ramakrishna, con 20.992 palabras de cuerpo y 24 figuras: diez fotografías y reproducciones documentales acreditadas (cinco nuevas y cinco reutilizadas pertinentes) y catorce esquemas originales. Seis de las once fichas de E40 están completas. Actualizados los seis temas comparativos de E01.
+
 **Versión 1.8.81**
 
 La entrega 40.2 publica Shaktismo y Vedanta advaita, con 21.620 palabras de cuerpo, diez fotografías y reproducciones documentales acreditadas y 26 esquemas originales. Cuatro de las once fichas de E40 están completas. Se actualizan textos, símbolos, calendarios, mapa, historiografía y glosario de E01.

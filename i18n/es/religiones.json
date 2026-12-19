@@ -1212,8 +1212,8 @@
  },
  "ramakrishna": {
   "nombre": "Misión Ramakrishna",
-  "alias": [],
-  "resumen": "Orden fundada por Vivekananda, que presentó el vedanta como religión universal."
+  "alias": ["Ramakrishna Mission","Ramakrishna Math","Movimiento Ramakrishna","Sri Ramakrishna","Swami Vivekananda","Sarada Devi","Vedanta práctico","Practical Vedanta"],
+  "resumen": "Movimiento religioso inspirado por Ramakrishna y Sarada Devi; Vivekananda fundó la Misión en 1897 para la enseñanza vedántica y el servicio, junto al Math monástico."
  },
  "rapanui": {
   "nombre": "Religión rapanui",
@@ -1372,8 +1372,8 @@
  },
  "smarta": {
   "nombre": "Tradición smarta",
-  "alias": [],
-  "resumen": "Corriente que venera cinco deidades como formas de un mismo absoluto."
+  "alias": ["Smārta","Smartismo","Smartism","Panchayatana","Pañcāyatana","Shanmata","Smarta Shaiva"],
+  "resumen": "Tradición vinculada al dharma y el Advaita, con culto de cinco deidades, devociones domésticas y linajes monásticos; no tiene una fundación única."
  },
  "soka": {
   "nombre": "Soka Gakkai",

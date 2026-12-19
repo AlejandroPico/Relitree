@@ -4,6 +4,12 @@ El registro de entregas recoge el trabajo incorporado. Las fases pendientes deta
 
 ## Registro de entregas
 
+- [x] Relitree 1.8.82. Entrega 40.3: [Tradición smarta](enciclopedia/es/religiones/smarta.md) y [Misión Ramakrishna](enciclopedia/es/religiones/ramakrishna.md). Seis de once fichas de E40; 20.992 palabras de cuerpo, 10 fotografías y reproducciones con créditos y licencia, 14 esquemas originales.
+  - E01, textos y símbolos: smriti, Kathamrita, obras de Vivekananda, pañcāyatana y emblema de la orden.
+  - E01, calendario y mapa: Mahashivaratri, aniversarios, Sringeri y Belur Math; sin cifras de afiliación injustificadas.
+  - E01, historiografía y glosario: Fisher, Aktor, Beckerlegge, Sen, seva, Math y Mission.
+  - Próximos artículos: Meditación Trascendental y Brahmo Samaj. E40.1 conserva su pendiente específico de fotografía documental.
+
 - [x] Relitree 1.8.81. Entrega 40.2: [Shaktismo](enciclopedia/es/religiones/shaktismo.md) y [Vedanta advaita](enciclopedia/es/religiones/advaita.md). Cuatro de once fichas de E40; 21.620 palabras de cuerpo nuevas, 10 fotografías y reproducciones documentales acreditadas, 26 esquemas originales.
   - E01, textos y símbolos: Devī Māhātmya, Devī Gītā, Śrīvidyā, Mahavidyas, Sri Chakra, prasthānatrayī y Om.
   - E01, calendario y mapa: Navaratri, Kali Puja, Kamakhya, Guru Purnima, Shankara Jayanti y los centros monásticos tradicionales; sin estimaciones de afiliación injustificadas.
