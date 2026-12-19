@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 8088
+palabras: 8145
 fuentes:
   - "https://fid4sa-repository.ub.uni-heidelberg.de/110/1/VedicCanon_1997.pdf"
   - "https://vedicheritage.gov.in/introduction/"
@@ -570,6 +570,11 @@ fuentes:
   - "https://brahmosamaj.org/brief-history/"
   - "https://thesadharanbrahmosamaj.org/aboutus.php"
   - "https://en.banglapedia.org/index.php?title=Datta%2C_Akshay_Kumar"
+  - "https://doi.org/10.1093/obo/9780195399318-0302"
+  - "https://commons.wikimedia.org/wiki/File:The_Arya_samaj%3B_an_account_of_its_origin%2C_doctrines%2C_and_activities%2C_with_a_biographical_sketch_of_the_founder_%28IA_aryasamajaccount00lajpuoft%29.pdf"
+  - "https://dp.la/item/e84464b58c7af9696bee49abb3fbe54d"
+  - "https://doi.org/10.1093/acprof:oso/9780198078012.003.0044"
+  - "https://www.gkv.ac.in/"
 ---
 
 # Glosario general
@@ -1388,6 +1393,10 @@ En [[gaudiya|Vaishnavismo gaudiya]], **rasa** designa el sabor afectivo de la re
 
 **Samaj:** sociedad o asociación en el contexto de la reforma india. **Brahmo Samaj:** corriente teísta iniciada en la Calcuta de 1828. **Adi:** original, en la rama vinculada a Debendranath. **Sadharan:** general o común, en la sociedad constituida en 1878. **Navavidhan:** Nueva Dispensación, proyecto de Keshab Chandra Sen. **Tattvabodhini Patrika:** publicación asociada con el estudio y difusión de la reforma. [546, 547, 548, 549]
 
+### Vocabulario del Arya Samaj
+
+**Arya Samaj:** asociación de reforma védica fundada por Dayananda Sarasvati en 1875. **Satyarth Prakash:** tratado del fundador, conocido como Luz de la verdad. **Havan:** rito con fuego y recitación. **Shuddhi:** purificación; en el movimiento puede designar admisión o reincorporación religiosa, con distintos sentidos históricos. **DAV:** red Dayanand Anglo-Vedic. **Gurukula Kangri:** institución educativa fundada por Shraddhanand en 1902. [550, 551, 552, 553, 554]
+
 ## Fuentes
 
 - Relitree. [Guía para agentes y colaboradores](https://github.com/AlejandroPico/Relitree/blob/main/agentes.md).
@@ -1971,3 +1980,8 @@ En [[gaudiya|Vaishnavismo gaudiya]], **rasa** designa el sabor afectivo de la re
 547. [Brahmo Samaj: Brief History (fuente institucional)](https://brahmosamaj.org/brief-history/).
 548. [Sadharan Brahmo Samaj: About Us (fuente institucional)](https://thesadharanbrahmosamaj.org/aboutus.php).
 549. [Banglapedia: Datta, Akshay Kumar](https://en.banglapedia.org/index.php?title=Datta%2C_Akshay_Kumar).
+550. [Bhargav, Vanya Vaidehi. Arya Samaj, Oxford Bibliographies in Hinduism (2025)](https://doi.org/10.1093/obo/9780195399318-0302).
+551. [Lajpat Rai, Lala. The Arya Samaj: An Account of its Origin, Doctrines, and Activities (1915, fuente histórica interna)](https://commons.wikimedia.org/wiki/File:The_Arya_samaj%3B_an_account_of_its_origin%2C_doctrines%2C_and_activities%2C_with_a_biographical_sketch_of_the_founder_%28IA_aryasamajaccount00lajpuoft%29.pdf).
+552. [Dayananda Sarasvati. Light of truth, traducción de Satyarth Prakash por Chiranjiva Bharadwaja (1915; registro DPLA / University of Minnesota)](https://dp.la/item/e84464b58c7af9696bee49abb3fbe54d).
+553. [Adcock, C. S. Brave Converts in the Arya Samaj: The Case of Dharm Pal, en Punjab Reconsidered (2012)](https://doi.org/10.1093/acprof:oso/9780198078012.003.0044).
+554. [Gurukula Kangri: historia institucional (fundación en 1902 y educación femenina)](https://www.gkv.ac.in/).

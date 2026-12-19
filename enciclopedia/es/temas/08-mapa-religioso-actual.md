@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 7921
+palabras: 7987
 fuentes:
   - "https://www.pewresearch.org/religion/2025/06/09/hindu-population-change/"
   - "https://pluralism.org/hinduism"
@@ -529,6 +529,12 @@ fuentes:
   - "https://en.banglapedia.org/index.php?title=Brahma_Sabha"
   - "https://brahmosamaj.org/brief-history/"
   - "https://whc.unesco.org/es/list/1375"
+  - "https://doi.org/10.1093/obo/9780195399318-0302"
+  - "https://www.gkv.ac.in/"
+  - "https://digitalcommons.oberlin.edu/faculty_schol/136/"
+  - "https://www.degruyterbrill.com/document/doi/10.1515/9780520970762-006/html"
+  - "https://www.aryasamaj.org.fj/ASinfiji.aspx"
+  - "https://doi.org/10.1007/s12115-026-01221-0"
 ---
 
 # Mapa religioso actual: demografía y tendencias
@@ -1197,6 +1203,10 @@ La [[meditacion-t|Meditación Trascendental]] se difundió desde India mediante 
 
 El [[brahmo|Brahmo Samaj]] tuvo su origen en Kolkata, desplegó asociaciones en Bengala y mantuvo conexiones con grupos de otras regiones como el Prarthana Samaj de Bombay. Santiniketan y Bristol constituyen lugares de memoria, con funciones históricas diferentes de las congregaciones. Las fronteras de India y Bangladesh y las redes del siglo XIX no son intercambiables como unidades cartográficas. [509, 510, 511]
 
+### Redes de educación y diáspora del Arya Samaj
+
+El [[arya-samaj|Arya Samaj]] se fundó en Mumbai en 1875 y adquirió especial importancia en Lahore y Punjab a partir de 1877. Gurukula Kangri, en Haridwar, representa un segundo modelo educativo. Natal, Trinidad, Mauricio y Fiyi documentan la extensión entre comunidades de origen indio. Los centros DAV y las escuelas de diáspora pueden contar con estudiantes de varias religiones; no deben equipararse las matrículas con afiliación confesional. [512, 513, 514, 515, 516, 517]
+
 ## Fuentes
 
 - Conrad Hackett y colaboradores. [How the Global Religious Landscape Changed From 2010 to 2020](https://www.pewresearch.org/religion/2025/06/09/how-the-global-religious-landscape-changed-from-2010-to-2020/). Pew Research Center, 2025.
@@ -1737,3 +1747,9 @@ El [[brahmo|Brahmo Samaj]] tuvo su origen en Kolkata, desplegó asociaciones en 
 509. [Banglapedia: Brahma Sabha](https://en.banglapedia.org/index.php?title=Brahma_Sabha).
 510. [Brahmo Samaj: Brief History (fuente institucional)](https://brahmosamaj.org/brief-history/).
 511. [UNESCO: Santiniketan, Lista del Patrimonio Mundial (2023)](https://whc.unesco.org/es/list/1375).
+512. [Bhargav, Vanya Vaidehi. Arya Samaj, Oxford Bibliographies in Hinduism (2025)](https://doi.org/10.1093/obo/9780195399318-0302).
+513. [Gurukula Kangri: historia institucional (fundación en 1902 y educación femenina)](https://www.gkv.ac.in/).
+514. [Richman, Paula. The Arya Samaj and the Aftermath of Indenture in Natal and Trinidad (2008)](https://digitalcommons.oberlin.edu/faculty_schol/136/).
+515. [Aspirations in Transnational Religious Networks (capítulo sobre redes transnacionales y Mauricio)](https://www.degruyterbrill.com/document/doi/10.1515/9780520970762-006/html).
+516. [Arya Pratinidhi Sabha of Fiji: historia y programa educativo (fuente institucional)](https://www.aryasamaj.org.fj/ASinfiji.aspx).
+517. [Hindu Culture in the Pacific: Fiji—from Indenture to Inheritance, Society (2026)](https://doi.org/10.1007/s12115-026-01221-0).

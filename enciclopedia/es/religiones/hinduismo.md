@@ -1,7 +1,7 @@
 ---
 estado: completo
 fase: E34
-palabras: 11420
+palabras: 11485
 titulo_indice: Hinduismo
 ficha_resumen: {"Atlas": "Hinduismo clásico y continuidad por épocas", "Marco histórico": "Subcontinente indio y redes regionales y transnacionales", "Textos": "Vedas, Upanishads, epopeyas, Puranas y tradiciones de culto", "Formas de práctica": "Ritual doméstico y de templo, peregrinación, yoga y devoción", "Afiliación mundial": "Cerca de 1.200 millones en 2020, según Pew Research Center"}
 fuentes:
@@ -191,6 +191,12 @@ fuentes:
   - "https://en.banglapedia.org/index.php?title=Brahma_Sabha"
   - "https://doi.org/10.1093/acprof:oso/9780195655391.003.0002"
   - "https://doi.org/10.1017/S0026749X02001075"
+  - "https://doi.org/10.1093/obo/9780195399318-0302"
+  - "https://www.encyclopedia.com/philosophy-and-religion/eastern-religions/hinduism/arya-samaj"
+  - "https://www.davcollegeabohar.com/about-us/principles-of-arya-samaj"
+  - "https://doi.org/10.1093/acprof:oso/9780198078012.003.0044"
+  - "https://www.gkv.ac.in/"
+  - "https://digitalcommons.oberlin.edu/faculty_schol/136/"
 ---
 
 # El hinduismo por épocas
@@ -568,6 +574,10 @@ El [[sri-vaishnavismo|Sri vaishnavismo]] estudia la síntesis de Ramanuja, los a
 
 [[brahmo|Brahmo Samaj]] recorre la reforma monoteísta de Rammohun Roy, la escritura de 1830, Debendranath Tagore y Keshab Chandra Sen, la educación, el debate matrimonial y las ramas Adi, Bharatvarshiya y Sadharan. Su diálogo con cristianos [[unitarismo|unitarios]] constituyó una influencia intelectual; la relación con el hinduismo es histórica y reformista, no una identidad confesional uniforme. [184, 185, 186, 187]
 
+### Arya Samaj
+
+[[arya-samaj|Arya Samaj]] estudia la reforma de Dayananda Sarasvati, la fundación de 1875, los diez principios, la autoridad de los Vedas, el culto sin imágenes, el havan, las redes DAV y Gurukula Kangri y la controversia de shuddhi. Se distingue del [[brahmo|Brahmo Samaj]] por su concepción de autoridad védica; su expansión educativa y transoceánica no convierte a todos los alumnos de sus instituciones en miembros religiosos. [188, 189, 190, 191, 192, 193]
+
 ## Fuentes
 
 1. Gavin Flood. [An Introduction to Hinduism](https://books.google.com/books?vid=ISBN0521438780).
@@ -757,3 +767,9 @@ El [[sri-vaishnavismo|Sri vaishnavismo]] estudia la síntesis de Ramanuja, los a
 185. [Banglapedia: Brahma Sabha](https://en.banglapedia.org/index.php?title=Brahma_Sabha).
 186. [Sen, Amiya P. Hindu–Brahmo Relations (1870–1905), en Hindu Revivalism in Bengal, Oxford (2001)](https://doi.org/10.1093/acprof:oso/9780195655391.003.0002).
 187. [Mody, Perveez. Love and the Law: Love-Marriage in Delhi, Modern Asian Studies (2002)](https://doi.org/10.1017/S0026749X02001075).
+188. [Bhargav, Vanya Vaidehi. Arya Samaj, Oxford Bibliographies in Hinduism (2025)](https://doi.org/10.1093/obo/9780195399318-0302).
+189. [Encyclopedia of Religion: Arya Samaj (Encyclopedia.com)](https://www.encyclopedia.com/philosophy-and-religion/eastern-religions/hinduism/arya-samaj).
+190. [DAV College Abohar: Principles of Arya Samaj (fuente institucional)](https://www.davcollegeabohar.com/about-us/principles-of-arya-samaj).
+191. [Adcock, C. S. Brave Converts in the Arya Samaj: The Case of Dharm Pal, en Punjab Reconsidered (2012)](https://doi.org/10.1093/acprof:oso/9780198078012.003.0044).
+192. [Gurukula Kangri: historia institucional (fundación en 1902 y educación femenina)](https://www.gkv.ac.in/).
+193. [Richman, Paula. The Arya Samaj and the Aftermath of Indenture in Natal and Trinidad (2008)](https://digitalcommons.oberlin.edu/faculty_schol/136/).

@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 7684
+palabras: 7737
 fuentes:
   - "https://books.google.com/books?vid=ISBN0521438780"
   - "https://academic.oup.com/book/36659"
@@ -448,6 +448,9 @@ fuentes:
   - "https://www.tm.org/what-is-tm"
   - "https://brahmosamaj.in/"
   - "https://brahmosamaj.org/brief-history/"
+  - "https://www.encyclopedia.com/philosophy-and-religion/eastern-religions/hinduism/arya-samaj"
+  - "https://commons.wikimedia.org/wiki/File:The_Arya_samaj%3B_an_account_of_its_origin%2C_doctrines%2C_and_activities%2C_with_a_biographical_sketch_of_the_founder_%28IA_aryasamajaccount00lajpuoft%29.pdf"
+  - "https://www.aryasamaj.com/enews/2011/nov/3.htm"
 ---
 
 # Calendarios y festividades del mundo
@@ -1128,6 +1131,10 @@ La [[meditacion-t|Meditación Trascendental]] se caracteriza por una práctica c
 
 Las asociaciones del [[brahmo|Brahmo Samaj]] recuerdan su fundación de agosto de 1828 mediante Bhadrotsav y la inauguración de la casa de culto en enero de 1830 mediante Maghotsav. Los nombres hacen referencia a meses del calendario bengalí. Las reuniones pueden incluir oración, canto y memoria institucional; conviene distinguir el hito histórico conmemorado de los detalles concretos de cada celebración anual. [436, 437]
 
+### Rishi Nirvan Divas y ritos de paso del Arya Samaj
+
+El calendario del [[arya-samaj|Arya Samaj]] incluye aniversarios del fundador, entre ellos el Rishi Nirvan Divas, que recuerda su fallecimiento en Ajmer en 1883 durante Diwali. Estas conmemoraciones conviven con reuniones, recitación y celebraciones domésticas como los sanskaras. Las fechas concretas de aniversarios dependen de festividades móviles y del calendario adoptado por cada comunidad. [438, 439, 440]
+
 ## Fuentes
 
 - U.S. Naval Observatory. [Introduction to Calendars](https://aa.usno.navy.mil/faq/calendars).
@@ -1590,3 +1597,6 @@ Las asociaciones del [[brahmo|Brahmo Samaj]] recuerdan su fundación de agosto d
 435. [Transcendental Meditation: What is TM? (autodescripción institucional)](https://www.tm.org/what-is-tm).
 436. [Brahmo Samaj: memoria fundacional, escritura y conmemoraciones (fuente institucional)](https://brahmosamaj.in/).
 437. [Brahmo Samaj: Brief History (fuente institucional)](https://brahmosamaj.org/brief-history/).
+438. [Encyclopedia of Religion: Arya Samaj (Encyclopedia.com)](https://www.encyclopedia.com/philosophy-and-religion/eastern-religions/hinduism/arya-samaj).
+439. [Lajpat Rai, Lala. The Arya Samaj: An Account of its Origin, Doctrines, and Activities (1915, fuente histórica interna)](https://commons.wikimedia.org/wiki/File:The_Arya_samaj%3B_an_account_of_its_origin%2C_doctrines%2C_and_activities%2C_with_a_biographical_sketch_of_the_founder_%28IA_aryasamajaccount00lajpuoft%29.pdf).
+440. [Arya Samaj: Rishi Nirvan Divas (memoria institucional)](https://www.aryasamaj.com/enews/2011/nov/3.htm).

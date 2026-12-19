@@ -656,7 +656,7 @@ Las primeras entregas cubren los movimientos judíos modernos. Los Saduceos se s
 
 **Entrega 34.3.** Las seis escuelas filosóficas, Templos y arquitectura sagrada, Festividades hindúes y Simbología hindú. Relitree 1.8.58. Cierra E34 con sus doce artículos completos. Actualizados los seis temas de E01.
 
-- [x] [Hinduismo (artículo principal, por épocas)](es/religiones/hinduismo.md). 11.420 palabras de cuerpo y 12 figuras documentadas.
+- [x] [Hinduismo (artículo principal, por épocas)](es/religiones/hinduismo.md). 11.485 palabras de cuerpo y 12 figuras documentadas.
 - [x] [Los Vedas](es/religiones/hinduismo/fundamentos/los-vedas.md). 5.259 palabras de cuerpo y 3 figuras documentadas.
 - [x] [Las Upanishads](es/religiones/hinduismo/fundamentos/las-upanishads.md). 5.241 palabras de cuerpo y 3 figuras documentadas.
 - [x] [El Mahabharata y la Bhagavad Gita](es/religiones/hinduismo/fundamentos/mahabharata-y-bhagavad-gita.md). 5.247 palabras de cuerpo y 3 figuras documentadas.
@@ -788,6 +788,8 @@ Las primeras entregas cubren los movimientos judíos modernos. Los Saduceos se s
 
 ## Fase E40 · Hinduismo y sijismo · tradiciones (3/4)
 
+**Entrega 40.5.** Relitree 1.8.84. Nueve de once fichas completas; 10.607 palabras de cuerpo, seis fotografías o reproducciones y nueve esquemas; actualizados los seis temas de E01.
+
 **Entrega 40.4.** Relitree 1.8.83. Ocho de once fichas completas, 20.465 palabras de cuerpo, 10 fotografías o reproducciones y 15 esquemas; actualizados los seis temas de E01.
 
 **Entrega 40.3.** Relitree 1.8.82. Seis de once fichas completas, 20.992 palabras de cuerpo, 10 fotografías o reproducciones y 14 esquemas; actualizados los seis temas de E01.
@@ -804,7 +806,7 @@ Las primeras entregas cubren los movimientos judíos modernos. Los Saduceos se s
 - [x] [Misión Ramakrishna](es/religiones/ramakrishna.md). 10.622 palabras de cuerpo, 7 esquemas y 5 fotografías o reproducciones.
 - [x] [Meditación Trascendental](es/religiones/meditacion-t.md). 10.254 palabras de cuerpo, 7 esquemas y 5 fotografías o reproducciones.
 - [x] [Brahmo Samaj](es/religiones/brahmo.md). 10.211 palabras de cuerpo, 8 esquemas y 5 fotografías o reproducciones.
-- Arya Samaj (`arya-samaj`)
+- [x] [Arya Samaj](es/religiones/arya-samaj.md). 10.607 palabras de cuerpo, 9 esquemas y 6 fotografías o reproducciones.
 - Religión del valle del Indo (`indo`)
 - Religión popular dravídica (`dravidica`)
 

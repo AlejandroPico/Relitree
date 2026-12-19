@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 7987
+palabras: 8053
 fuentes:
   - "https://academic.oup.com/book/50014/chapter-abstract/422709244"
   - "https://gretil.sub.uni-goettingen.de/gretil.htm"
@@ -497,6 +497,9 @@ fuentes:
   - "https://brahmosamaj.in/"
   - "https://www.rarebooksocietyofindia.org/book_archive/196174216674_10151884742636675.pdf#page=249"
   - "https://whc.unesco.org/es/list/1375"
+  - "https://www.encyclopedia.com/philosophy-and-religion/eastern-religions/hinduism/arya-samaj"
+  - "https://commons.wikimedia.org/wiki/File:The_Arya_samaj%3B_an_account_of_its_origin%2C_doctrines%2C_and_activities%2C_with_a_biographical_sketch_of_the_founder_%28IA_aryasamajaccount00lajpuoft%29.pdf"
+  - "https://www.davcollegeabohar.com/about-us/principles-of-arya-samaj"
 ---
 
 # Simbología religiosa comparada
@@ -1169,6 +1172,10 @@ En la [[meditacion-t|Meditación Trascendental]], el homenaje ritual a Guru Dev 
 
 El [[brahmo|Brahmo Samaj]] estableció mediante la escritura de 1830 un espacio de culto a la realidad divina única sin imágenes ni sacrificios, con un principio de respeto hacia los objetos de culto de otras comunidades. Fotografías, retratos históricos y ornamentos arquitectónicos no equivalen a ídolos rituales. La casa de oración de Santiniketan permite observar una expresión material de la espiritualidad vinculada a los Tagore. [481, 482, 483]
 
+### Om, el havan y el mandir arya
+
+El [[arya-samaj|Arya Samaj]] rechaza el culto a imágenes divinas y concede especial relevancia a Om, la recitación védica y el fuego ritual del havan o yajna. Om es un motivo de numerosas tradiciones indias, y no un emblema exclusivo del movimiento. El retrato de Dayananda Sarasvati cumple una función biográfica y conmemorativa. La casa de reunión combina culto no icónico, enseñanza y actividades de la asociación. [484, 485, 486]
+
 ## Fuentes
 
 - The Metropolitan Museum of Art. [The Art of South and Southeast Asia: A Resource for Educators](https://resources.metmuseum.org/resources/metpublications/pdf/The_Art_of_South_and_Southeast_Asia_A_Resource_for_Educators.pdf). Apartados de iconografía budista.
@@ -1678,3 +1685,6 @@ El [[brahmo|Brahmo Samaj]] estableció mediante la escritura de 1830 un espacio 
 481. [Brahmo Samaj: memoria fundacional, escritura y conmemoraciones (fuente institucional)](https://brahmosamaj.in/).
 482. [Rare Book Society of India: reproducción de la escritura constitutiva de 1830](https://www.rarebooksocietyofindia.org/book_archive/196174216674_10151884742636675.pdf#page=249).
 483. [UNESCO: Santiniketan, Lista del Patrimonio Mundial (2023)](https://whc.unesco.org/es/list/1375).
+484. [Encyclopedia of Religion: Arya Samaj (Encyclopedia.com)](https://www.encyclopedia.com/philosophy-and-religion/eastern-religions/hinduism/arya-samaj).
+485. [Lajpat Rai, Lala. The Arya Samaj: An Account of its Origin, Doctrines, and Activities (1915, fuente histórica interna)](https://commons.wikimedia.org/wiki/File:The_Arya_samaj%3B_an_account_of_its_origin%2C_doctrines%2C_and_activities%2C_with_a_biographical_sketch_of_the_founder_%28IA_aryasamajaccount00lajpuoft%29.pdf).
+486. [DAV College Abohar: Principles of Arya Samaj (fuente institucional)](https://www.davcollegeabohar.com/about-us/principles-of-arya-samaj).

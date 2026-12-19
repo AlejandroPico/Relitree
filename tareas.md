@@ -4,6 +4,10 @@ El registro de entregas recoge el trabajo incorporado. Las fases pendientes deta
 
 ## Registro de entregas
 
+- [x] Relitree 1.8.84. Entrega 40.5: [Arya Samaj](enciclopedia/es/religiones/arya-samaj.md). Nueve de once fichas de E40; 10.607 palabras de cuerpo, 6 fotografías y reproducciones acreditadas, 9 esquemas originales.
+  - E01: cuatro Vedas y Satyarth Prakash; Om, havan y sanskaras; Rishi Nirvan Divas; DAV, Gurukula Kangri y comunidades de diáspora; estudios de Bhargav, Jones y Adcock; glosario de shuddhi.
+  - Próximos artículos: Religión del valle del Indo y Religión popular dravídica. E40.1 conserva su pendiente específico de fotografía documental.
+
 - [x] Relitree 1.8.83. Entrega 40.4: [Meditación Trascendental](enciclopedia/es/religiones/meditacion-t.md) y [Brahmo Samaj](enciclopedia/es/religiones/brahmo.md). Ocho de once fichas de E40; 20.465 palabras de cuerpo, 10 fotografías y reproducciones nuevas con créditos y licencia, 15 esquemas originales.
   - E01, textos y símbolos: mantras y linaje de Guru Dev; Brahmo Dharma, Tattvabodhini Patrika y culto sin imágenes.
   - E01, calendario y mapa: práctica cotidiana de MT, Bhadrotsav y Maghotsav, Fairfield, Rishikesh y redes brahmos, sin estimaciones de afiliación injustificadas.

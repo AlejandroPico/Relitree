@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 7992
+palabras: 8059
 fuentes:
   - "https://fid4sa-repository.ub.uni-heidelberg.de/110/1/VedicCanon_1997.pdf"
   - "https://ich.unesco.org/en/RL/vedic-chanting-00062"
@@ -617,6 +617,12 @@ fuentes:
   - "https://doi.org/10.1093/obo/9780195399318-0052"
   - "https://doi.org/10.1093/acprof:oso/9780195655391.003.0002"
   - "https://doi.org/10.7208/chicago/9780226368702.003.0004"
+  - "https://doi.org/10.1093/obo/9780195399318-0302"
+  - "https://commons.wikimedia.org/wiki/File:The_Arya_samaj%3B_an_account_of_its_origin%2C_doctrines%2C_and_activities%2C_with_a_biographical_sketch_of_the_founder_%28IA_aryasamajaccount00lajpuoft%29.pdf"
+  - "https://doi.org/10.1017/CHOL9780521249867.005"
+  - "https://www.cambridge.org/core/journals/journal-of-asian-studies/article/abs/communalism-in-the-punjab-the-arya-samaj-contribution/C4AE2B7DB73A69A7F63ACA028BD35086"
+  - "https://doi.org/10.1093/acprof:oso/9780198078012.003.0044"
+  - "https://doi.org/10.1093/acprof:oso/9780199995431.001.0001"
 ---
 
 # Historia del estudio de las religiones
@@ -1305,6 +1311,10 @@ Dana Sawyer y Cynthia Humes sitúan la [[meditacion-t|Meditación Trascendental]
 
 El [[brahmo|Brahmo Samaj]] permite estudiar la cultura de la reforma moderna de Bengala, la esfera impresa y el diálogo transoceánico. Polly Hazarika analiza las revisiones historiográficas de Roy; Amiya P. Sen examina las relaciones hindú-brahmo y la formación de identidades. J. Barton Scott sitúa a Keshab en las redes internacionales de reforma. Las escisiones de 1866 y 1878 no se entienden como simples cambios de doctrina aislados de las cuestiones sociales. [593, 594, 595]
 
+### Interpretación védica, reforma y shuddhi
+
+Vanya Vaidehi Bhargav estudia el [[arya-samaj|Arya Samaj]] como una importante reforma del hinduismo moderno. Kenneth W. Jones examinó las instituciones y las relaciones comunitarias de Punjab; C. S. Adcock reconsideró el shuddhi desde la agencia de los participantes y los debates de libertad religiosa. Los escritos de Dayananda y Lajpat Rai son fuentes internas históricas, no criterios neutrales para valorar las religiones con las que mantuvieron controversias. [596, 597, 598, 599, 600, 601]
+
 ## Fuentes
 
 - Talal Asad. [Genealogies of Religion](https://www.press.jhu.edu/books/title/1644/genealogies-religion). Johns Hopkins University Press, 1993.
@@ -1932,3 +1942,9 @@ El [[brahmo|Brahmo Samaj]] permite estudiar la cultura de la reforma moderna de 
 593. [Hazarika, Polly. Rammohun Roy, Oxford Bibliographies in Hinduism (2015)](https://doi.org/10.1093/obo/9780195399318-0052).
 594. [Sen, Amiya P. Hindu–Brahmo Relations (1870–1905), en Hindu Revivalism in Bengal, Oxford (2001)](https://doi.org/10.1093/acprof:oso/9780195655391.003.0002).
 595. [Scott, J. Barton. Three Reform Affinities, en Spiritual Despots, University of Chicago Press (2016)](https://doi.org/10.7208/chicago/9780226368702.003.0004).
+596. [Bhargav, Vanya Vaidehi. Arya Samaj, Oxford Bibliographies in Hinduism (2025)](https://doi.org/10.1093/obo/9780195399318-0302).
+597. [Lajpat Rai, Lala. The Arya Samaj: An Account of its Origin, Doctrines, and Activities (1915, fuente histórica interna)](https://commons.wikimedia.org/wiki/File:The_Arya_samaj%3B_an_account_of_its_origin%2C_doctrines%2C_and_activities%2C_with_a_biographical_sketch_of_the_founder_%28IA_aryasamajaccount00lajpuoft%29.pdf).
+598. [Kenneth W. Jones. Socio-religious reform movements in British India: Punjab and the Northwest, Cambridge History](https://doi.org/10.1017/CHOL9780521249867.005).
+599. [Jones, Kenneth W. Communalism in the Punjab: The Arya Samaj Contribution, Journal of Asian Studies](https://www.cambridge.org/core/journals/journal-of-asian-studies/article/abs/communalism-in-the-punjab-the-arya-samaj-contribution/C4AE2B7DB73A69A7F63ACA028BD35086).
+600. [Adcock, C. S. Brave Converts in the Arya Samaj: The Case of Dharm Pal, en Punjab Reconsidered (2012)](https://doi.org/10.1093/acprof:oso/9780198078012.003.0044).
+601. [Adcock, C. S. The Limits of Tolerance: Indian Secularism and the Politics of Religious Freedom, Oxford University Press (2013)](https://doi.org/10.1093/acprof:oso/9780199995431.001.0001).

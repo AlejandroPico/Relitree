@@ -1,5 +1,9 @@
 # Relitree
 
+**Versión 1.8.84**
+
+La entrega 40.5 publica Arya Samaj, con 10.607 palabras de cuerpo y 15 figuras: seis fotografías y reproducciones documentales acreditadas y nueve esquemas originales. Nueve de las once fichas de E40 están completas. Actualizados los seis temas comparativos de E01.
+
 **Versión 1.8.83**
 
 La entrega 40.4 publica Meditación Trascendental y Brahmo Samaj, con 20.465 palabras de cuerpo y 25 figuras: diez fotografías y reproducciones documentales nuevas acreditadas y quince esquemas originales. Ocho de las once fichas de E40 están completas. Actualizados los seis temas comparativos de E01.

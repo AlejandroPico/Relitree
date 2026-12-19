@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 8440
+palabras: 8506
 fuentes:
   - "https://obnb.uk/p16707532-the-rigveda-the-earliest-religious-poetry-of-india"
   - "https://fid4sa-repository.ub.uni-heidelberg.de/110/1/VedicCanon_1997.pdf"
@@ -531,6 +531,10 @@ fuentes:
   - "https://doi.org/10.1093/obo/9780195399318-0052"
   - "https://en.banglapedia.org/index.php?title=Brahma_Sabha"
   - "https://en.banglapedia.org/index.php?title=Datta%2C_Akshay_Kumar"
+  - "https://doi.org/10.1093/obo/9780195399318-0302"
+  - "https://www.encyclopedia.com/philosophy-and-religion/eastern-religions/hinduism/arya-samaj"
+  - "https://dp.la/item/e84464b58c7af9696bee49abb3fbe54d"
+  - "https://www.davcollegeabohar.com/about-us/principles-of-arya-samaj"
 ---
 
 # Textos sagrados del mundo comparados
@@ -1237,6 +1241,10 @@ La [[meditacion-t|Meditación Trascendental]] transmite un mantra mental mediant
 
 El [[brahmo|Brahmo Samaj]] surgió mediante la lectura y traducción de textos por Rammohun Roy, incluida una selección de enseñanzas de Jesús y las Upanishads. La posterior Tattvabodhini Patrika difundió debates en bengalí, y el Brahmo Dharma de Debendranath sistematizó aspectos de la enseñanza. La discusión sobre la infalibilidad védica diferenció la reforma de corrientes que concedieron a los Vedas una autoridad normativa distinta. [513, 514, 515]
 
+### La autoridad védica en el Arya Samaj
+
+El [[arya-samaj|Arya Samaj]] considera los cuatro Vedas revelación normativa y fuente de conocimiento verdadero. Dayananda Sarasvati desarrolló una exégesis monoteísta en sus comentarios y en Satyarth Prakash, obra publicada en 1875. El tratado y los diez principios son formulaciones modernas de la asociación y no pertenecen al canon védico antiguo. La historia filológica de los Vedas y la valoración confesional de su revelación plantean preguntas distintas. [516, 517, 518, 519]
+
 ## Fuentes
 
 - UNESCO. [Tradition of Vedic chanting](https://ich.unesco.org/en/RL/vedic-chanting-00062).
@@ -1779,3 +1787,7 @@ El [[brahmo|Brahmo Samaj]] surgió mediante la lectura y traducción de textos p
 513. [Hazarika, Polly. Rammohun Roy, Oxford Bibliographies in Hinduism (2015)](https://doi.org/10.1093/obo/9780195399318-0052).
 514. [Banglapedia: Brahma Sabha](https://en.banglapedia.org/index.php?title=Brahma_Sabha).
 515. [Banglapedia: Datta, Akshay Kumar](https://en.banglapedia.org/index.php?title=Datta%2C_Akshay_Kumar).
+516. [Bhargav, Vanya Vaidehi. Arya Samaj, Oxford Bibliographies in Hinduism (2025)](https://doi.org/10.1093/obo/9780195399318-0302).
+517. [Encyclopedia of Religion: Arya Samaj (Encyclopedia.com)](https://www.encyclopedia.com/philosophy-and-religion/eastern-religions/hinduism/arya-samaj).
+518. [Dayananda Sarasvati. Light of truth, traducción de Satyarth Prakash por Chiranjiva Bharadwaja (1915; registro DPLA / University of Minnesota)](https://dp.la/item/e84464b58c7af9696bee49abb3fbe54d).
+519. [DAV College Abohar: Principles of Arya Samaj (fuente institucional)](https://www.davcollegeabohar.com/about-us/principles-of-arya-samaj).
