@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 7361
+palabras: 7495
 fuentes:
   - "https://books.google.com/books?vid=ISBN0521438780"
   - "https://academic.oup.com/book/36659"
@@ -437,6 +437,8 @@ fuentes:
   - "https://www.indonesia.travel/id/id/travel-ideas/culture/upacara-keagamaan-bali"
   - "https://whc.unesco.org/en/list/1194/"
   - "https://www.cambridge.org/core/books/abs/early-interactions-between-south-and-southeast-asia/spread-of-sanskrit-in-southeast-asia/1BD7B8481D9B9AF7D1661A8D51C9EF49"
+  - "https://assamtourism.gov.in/Kamakhya-Temple1.php"
+  - "https://www.sringeri.net/temples/sri-shankaracharya"
 ---
 
 # Calendarios y festividades del mundo
@@ -1099,6 +1101,12 @@ El [[bali|hinduismo balinés]] emplea Pawukon, de 210 días, con treinta *wuku* 
 
 El calendario agrícola se relaciona asimismo con los acuerdos de los subak y los templos de agua. Las fechas rituales no equivalen automáticamente a cambios de mes o año civil gregoriano. [424, 422]
 
+### Navaratri, Ambubachi y conmemoraciones de maestros
+
+Navaratri significa nueve noches; el ciclo otoñal de Ashvina se calcula en fechas lunares. En Kolkata la Durga Puja incluye la confección de imágenes y pandals, culto y cierre mediante la inmersión de imágenes; la UNESCO inscribió esta práctica en 2021. Kali Puja se asocia especialmente al periodo de luna nueva de Diwali en Bengala; Ambubachi, celebrado en Kamakhya, se vincula al comienzo del monzón y al ciclo generativo de la Diosa. No existe una única observancia shakta para todo el subcontinente. [426, 427]
+
+En los centros de [[advaita|Vedanta advaita]], Guru Purnima (luna llena de Ashadha) honra a los maestros dentro de una festividad hindú compartida. Muchas comunidades observan Shankara Jayanti en la quinta fecha lunar de la quincena clara de Vaishakha. Los programas monásticos de cada año no equivalen a un calendario universal de afiliados. [428]
+
 ## Fuentes
 
 - U.S. Naval Observatory. [Introduction to Calendars](https://aa.usno.navy.mil/faq/calendars).
@@ -1549,3 +1557,6 @@ El calendario agrícola se relaciona asimismo con los acuerdos de los subak y lo
 423. Indonesia Travel, organismo de turismo de Indonesia. [Upacara Keagamaan Bali: Galungan, Kuningan, Nyepi y otras ceremonias](https://www.indonesia.travel/id/id/travel-ideas/culture/upacara-keagamaan-bali).
 424. UNESCO. [Cultural Landscape of Bali Province: the Subak System as a Manifestation of the Tri Hita Karana Philosophy (2012)](https://whc.unesco.org/en/list/1194/).
 425. Johannes Bronkhorst. [The Spread of Sanskrit in Southeast Asia (2015)](https://www.cambridge.org/core/books/abs/early-interactions-between-south-and-southeast-asia/spread-of-sanskrit-in-southeast-asia/1BD7B8481D9B9AF7D1661A8D51C9EF49).
+426. [UNESCO, Durga Puja in Kolkata (inscripción de 2021)](https://ich.unesco.org/en/RL/durga-puja-in-kolkata-00703).
+427. [Gobierno de Assam, Kamakhya Temple](https://assamtourism.gov.in/Kamakhya-Temple1.php).
+428. [Sringeri Sharada Peetham, Sri Adi Shankaracharya (testimonio institucional)](https://www.sringeri.net/temples/sri-shankaracharya).

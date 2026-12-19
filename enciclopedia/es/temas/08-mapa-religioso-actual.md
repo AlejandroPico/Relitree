@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 7630
+palabras: 7734
 fuentes:
   - "https://www.pewresearch.org/religion/2025/06/09/hindu-population-change/"
   - "https://pluralism.org/hinduism"
@@ -513,6 +513,10 @@ fuentes:
   - "https://databoks.katadata.co.id/en/demographics/statistics/3f7a042c5684228/865-of-balis-population-is-hindu"
   - "https://doi.org/10.1017/S0022463400003258"
   - "https://spectrum.library.concordia.ca/id/eprint/992023/1/Mai_PhD_S2023.pdf"
+  - "https://doi.org/10.1093/obo/9780195399318-0085"
+  - "https://assamtourism.gov.in/Kamakhya-Temple1.php"
+  - "https://www.sringeri.net/temples/sri-shankaracharya"
+  - "https://belurmath.org/swami-vivekananda/"
 ---
 
 # Mapa religioso actual: demografía y tendencias
@@ -1163,6 +1167,12 @@ El censo de Indonesia de 2010 registró en la provincia de Bali 3.247.283 person
 
 En [[hindu-sea|el Sudeste Asiático]], las comunidades tengger de Java oriental y chám Ahiér de Vietnam ilustran otras trayectorias locales, mientras que las diásporas de origen surasiático de las ciudades de Malasia y Singapur proceden de otras historias migratorias. Los monumentos antiguos de Angkor, Champa y Java central son evidencia de presencia histórica, no estimaciones de afiliación contemporánea. [494, 495]
 
+### Redes shaktas y centros de Vedanta advaita
+
+El [[shaktismo|Shaktismo]] cuenta con destacados focos de culto en Bengala, Odisha y Assam, además de tradiciones del sur de India y comunidades de otros países. Kolkata y Kamakhya son ejemplos de centros que reciben peregrinos de distintas identidades religiosas. La asistencia a Durga Puja y el número de visitantes de un templo no permiten un recuento inequívoco de shaktas. [496, 497]
+
+Las sedes tradicionales vinculadas a Shankara de Sringeri, Puri, Dvaraka y Jyotirmath son centros históricos y educativos del [[advaita|Vedanta advaita]], además de existir otros centros. Las asociaciones modernas de Vedanta han difundido la enseñanza internacionalmente; no constituyen una categoría censal independiente en todos los países. [498, 499]
+
 ## Fuentes
 
 - Conrad Hackett y colaboradores. [How the Global Religious Landscape Changed From 2010 to 2020](https://www.pewresearch.org/religion/2025/06/09/how-the-global-religious-landscape-changed-from-2010-to-2020/). Pew Research Center, 2025.
@@ -1687,3 +1697,7 @@ En [[hindu-sea|el Sudeste Asiático]], las comunidades tengger de Java oriental 
 493. Katadata, Databoks. [Bali population by religion, data del Ministerio de Asuntos Religiosos, cierre de 2024 (fuente secundaria)](https://databoks.katadata.co.id/en/demographics/statistics/3f7a042c5684228/865-of-balis-population-is-hindu).
 494. Nancy J. Smith-Hefner. [The Litany of ‘The World's Beginning’: A Hindu-Javanese Purification Text](https://doi.org/10.1017/S0022463400003258).
 495. Mai Bui Dieu Linh. [Identity and Religion among the Contemporary Cham Ahiér in Vietnam (2023), tesis doctoral](https://spectrum.library.concordia.ca/id/eprint/992023/1/Mai_PhD_S2023.pdf).
+496. [June McDaniel, Shaktism, Oxford Bibliographies (2011)](https://doi.org/10.1093/obo/9780195399318-0085).
+497. [Gobierno de Assam, Kamakhya Temple](https://assamtourism.gov.in/Kamakhya-Temple1.php).
+498. [Sringeri Sharada Peetham, Sri Adi Shankaracharya (testimonio institucional)](https://www.sringeri.net/temples/sri-shankaracharya).
+499. [Belur Math, Swami Vivekananda y Ramakrishna Mission (fuente institucional)](https://belurmath.org/swami-vivekananda/).

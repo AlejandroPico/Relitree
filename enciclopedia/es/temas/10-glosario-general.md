@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 7780
+palabras: 7905
 fuentes:
   - "https://fid4sa-repository.ub.uni-heidelberg.de/110/1/VedicCanon_1997.pdf"
   - "https://vedicheritage.gov.in/introduction/"
@@ -554,6 +554,10 @@ fuentes:
   - "https://www.spafajournal.org/index.php/spafa1991journal/article/download/149/137"
   - "https://link.springer.com/article/10.1007/s44213-025-00043-w"
   - "https://e-journal.iahn-gdepudja.ac.id/index.php/SD/article/download/366/221/"
+  - "https://doi.org/10.1093/obo/9780195399318-0085"
+  - "https://www.ucpress.edu/books/tantric-visions-of-the-divine-feminine/paper"
+  - "https://search.worldcat.org/title/24376970"
+  - "https://iep.utm.edu/advaita-vedanta/"
 ---
 
 # Glosario general
@@ -1354,6 +1358,12 @@ En [[gaudiya|Vaishnavismo gaudiya]], **rasa** designa el sabor afectivo de la re
 
 **Pura.** Templo hindú balinés. **Tri Mandala.** Organización espacial de tres ámbitos con grados diferenciados de sacralidad. **Panca Yadnya.** Cinquena de ámbitos ceremoniales: divinidades, especialistas, antepasados, etapas de la vida y potencias del mundo. **Pawukon.** Ciclo ritual de 210 días. **Wuku.** Semana de siete días en ese ciclo. **Subak.** Asociación de regantes con dimensiones religiosas, técnicas y comunitarias. **Tri Hita Karana.** Tres relaciones del bienestar: divinidad, personas y entorno. Sus ejemplos se explican en [[bali|Hinduismo balinés]]. [530, 531, 526, 527]
 
+### Shakti, no dualidad y vías de conocimiento
+
+**Shakti.** Potencia divina; en teologías shaktas, principio supremo. **Devī.** Diosa. **Mahāvidyā.** Gran saber o forma de la Diosa en el conjunto tántrico de diez. **Śakti Pīṭha.** Lugar sagrado asociado en las tradiciones a Sati. **Śrīvidyā.** Tradición de Tripurasundari. **Yantra.** Configuración visual religiosa; no todos son Sri Chakra. **Dīkṣā.** Iniciación. Los usos y variantes aparecen en [[shaktismo|Shaktismo]]. [533, 534, 535]
+
+**Advaita.** No dualidad. **Ātman.** Sí mismo esencial. **Brahman.** Realidad última, no confundir con Brahma, la deidad. **Avidyā.** Ignorancia fundamental. **Adhyāsa.** Superposición de atributos. **Mithyā.** Aquello cuya realidad no es absoluta. **Pramāṇa.** Medio de conocimiento válido. **Mahāvākya.** Gran sentencia upanishádica. **Jīvanmukti.** Liberación en vida. **Turīya.** El cuarto, no reducido a otro estado ordinario. **Prasthānatrayī.** Los tres conjuntos de escrituras de referencia vedántica. **Maṭha.** Establecimiento religioso o monástico. Véase [[advaita|Vedanta advaita]]. [536, 537]
+
 ## Fuentes
 
 - Relitree. [Guía para agentes y colaboradores](https://github.com/AlejandroPico/Relitree/blob/main/agentes.md).
@@ -1920,3 +1930,8 @@ En [[gaudiya|Vaishnavismo gaudiya]], **rasa** designa el sabor afectivo de la re
 530. SPAFA Journal. [Estudio de la performance de topeng en las ceremonias Panca Yadnya](https://www.spafajournal.org/index.php/spafa1991journal/article/download/149/137).
 531. City and Built Environment. [Contemporary urban design in Denpasar based on Balinese local culture and architecture (2025)](https://link.springer.com/article/10.1007/s44213-025-00043-w).
 532. Ni Putu Sudewi Budhawati. [Konsep Ketuhanan dalam Sistem Kepercayaan Masyarakat Bali Beragama Hindu di Lombok](https://e-journal.iahn-gdepudja.ac.id/index.php/SD/article/download/366/221/).
+533. [June McDaniel, Shaktism, Oxford Bibliographies (2011)](https://doi.org/10.1093/obo/9780195399318-0085).
+534. [David Kinsley, Tantric Visions of the Divine Feminine: The Ten Mahavidyas (1997)](https://www.ucpress.edu/books/tantric-visions-of-the-divine-feminine/paper).
+535. [Douglas Renfrew Brooks, Auspicious Wisdom: The Texts and Traditions of Srividya Sakta Tantrism in South India (1992)](https://search.worldcat.org/title/24376970).
+536. [Stanford Encyclopedia of Philosophy, Śaṅkara (2021)](https://plato.stanford.edu/entries/shankara/).
+537. [Internet Encyclopedia of Philosophy, Advaita Vedanta](https://iep.utm.edu/advaita-vedanta/).

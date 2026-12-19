@@ -16,8 +16,8 @@
  },
  "advaita": {
   "nombre": "Vedanta advaita",
-  "alias": [],
-  "resumen": "Filosofía no dualista de Shankara: el yo y el absoluto son una sola realidad."
+  "alias": ["Advaita Vedānta", "Shankara", "No dualidad"],
+  "resumen": "Escuela vedántica no dualista: la realidad esencial del sí mismo, ātman, es Brahman; el conocimiento elimina la ignorancia que oculta esa identidad."
  },
  "adventismo": {
   "nombre": "Adventismo",
@@ -1327,8 +1327,8 @@
  },
  "shaktismo": {
   "nombre": "Shaktismo",
-  "alias": [],
-  "resumen": "Culto a la Diosa como energía suprema, en formas como Durga y Kali."
+  "alias": ["Śāktismo", "Shakti", "Devī"],
+  "resumen": "Tradiciones hindúes centradas en la potencia divina femenina, la Gran Diosa y sus formas, como Durga, Kali y Lalita."
  },
  "shang": {
   "nombre": "Religión Shang",

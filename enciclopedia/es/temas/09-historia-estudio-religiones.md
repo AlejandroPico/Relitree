@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 7646
+palabras: 7764
 fuentes:
   - "https://fid4sa-repository.ub.uni-heidelberg.de/110/1/VedicCanon_1997.pdf"
   - "https://ich.unesco.org/en/RL/vedic-chanting-00062"
@@ -598,6 +598,12 @@ fuentes:
   - "https://press.princeton.edu/books/paperback/9780691007786/negara"
   - "https://press.princeton.edu/books/paperback/9780691130668/priests-and-programmers"
   - "https://www.mdpi.com/2077-1444/12/8/668"
+  - "https://www.ucpress.edu/books/hindu-goddesses/paper"
+  - "https://doi.org/10.1002/9781119144892.ch13"
+  - "https://doi.org/10.1093/0195134354.003.0003"
+  - "https://plato.stanford.edu/entries/shankara/"
+  - "https://doi.org/10.1093/oso/9780195124354.001.0001"
+  - "https://www.routledge.com/Samkaras-Advaita-Vedanta-A-Way-of-Teaching/Suthren-Hirst/p/book/9780415355490"
 ---
 
 # Historia del estudio de las religiones
@@ -1268,6 +1274,12 @@ I. W. Mabbett planteó el problema de la indianización atendiendo a los límite
 
 En [[bali|Hinduismo balinés]], Clifford Geertz estudió en *Negara* (1980) la dimensión ceremonial de la autoridad del siglo XIX; J. Stephen Lansing analiza los sistemas de coordinación agrícola y templos del agua. Michel Picard examina cómo se formularon los nombres de la religión ante las instituciones de Indonesia. Meghan Hynson estudia el paisaje sonoro moderno de la Puja Tri Sandhya. Los enfoques no describen un único instante histórico: realeza, riego, debates de reconocimiento y comunicación contemporánea son ámbitos complementarios con evidencias propias. [574, 575, 573, 576]
 
+### Investigación de la Diosa y de la no dualidad
+
+David Kinsley comparó los cultos a las diosas hindúes y analizó el retrato de Devī en el Devī Māhātmya. Bjarne Wernicke-Olesen estudia la distinción entre tradiciones shaivas, shaktas y tántricas; Rachel Fell McDermott combina manuscritos, poesía y testimonios biográficos para investigar la recepción de Ramprasad Sen. El [[shaktismo|Shaktismo]] requiere separar el registro arqueológico, el relato sagrado y la organización del culto. [577, 578, 579]
+
+Para el [[advaita|Vedanta advaita]], la datación de Shankara no se resuelve tomando sus hagiografías como testimonios contemporáneos. Patrick Olivelle aporta la edición crítica y traducción filológica de Upanishad tempranas, mientras Jacqueline Suthren Hirst analiza cómo se transmite la enseñanza en los comentarios de Shankara. Conviene distinguir autoría, método de interpretación y recepción de los linajes modernos. [580, 581, 582]
+
 ## Fuentes
 
 - Talal Asad. [Genealogies of Religion](https://www.press.jhu.edu/books/title/1644/genealogies-religion). Johns Hopkins University Press, 1993.
@@ -1876,3 +1888,9 @@ En [[bali|Hinduismo balinés]], Clifford Geertz estudió en *Negara* (1980) la d
 574. Clifford Geertz. [Negara: The Theatre State in Nineteenth-Century Bali (1980)](https://press.princeton.edu/books/paperback/9780691007786/negara).
 575. J. Stephen Lansing. [Priests and Programmers: Technologies of Power in the Engineered Landscape of Bali](https://press.princeton.edu/books/paperback/9780691130668/priests-and-programmers).
 576. Meghan Hynson. [A Balinese ‘Call to Prayer’: Sounding Religious Nationalism and Local Identity in the Puja Tri Sandhya (2021)](https://www.mdpi.com/2077-1444/12/8/668).
+577. [David Kinsley, Hindu Goddesses: Visions of the Divine Feminine (1986)](https://www.ucpress.edu/books/hindu-goddesses/paper).
+578. [Bjarne Wernicke-Olesen, Hinduism and the Goddess: Śākta Traditions (2022)](https://doi.org/10.1002/9781119144892.ch13).
+579. [Rachel Fell McDermott, Building Fences With Kālī: Rāmprasād Sen and the Popularization of the Tantric Goddess (2001)](https://doi.org/10.1093/0195134354.003.0003).
+580. [Stanford Encyclopedia of Philosophy, Śaṅkara (2021)](https://plato.stanford.edu/entries/shankara/).
+581. [Patrick Olivelle, The Early Upanisads: Annotated Text and Translation (1998)](https://doi.org/10.1093/oso/9780195124354.001.0001).
+582. [Jacqueline Suthren Hirst, Samkara's Advaita Vedanta: A Way of Teaching (2005)](https://www.routledge.com/Samkaras-Advaita-Vedanta-A-Way-of-Teaching/Suthren-Hirst/p/book/9780415355490).

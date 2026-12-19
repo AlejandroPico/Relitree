@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 8113
+palabras: 8223
 fuentes:
   - "https://obnb.uk/p16707532-the-rigveda-the-earliest-religious-poetry-of-india"
   - "https://fid4sa-repository.ub.uni-heidelberg.de/110/1/VedicCanon_1997.pdf"
@@ -517,6 +517,10 @@ fuentes:
   - "https://penerbit.brin.go.id/press/catalog/book/2132"
   - "https://ejournal1.unud.ac.id/index.php/kajianbali/article/view/3884"
   - "https://www.mdpi.com/2077-1444/12/8/668"
+  - "https://doi.org/10.1093/obo/9780195399318-0250"
+  - "https://www.jstor.org/stable/jj.18255550"
+  - "https://plato.stanford.edu/entries/shankara/"
+  - "https://doi.org/10.1093/oxfordhb/9780195328998.003.0015"
 ---
 
 # Textos sagrados del mundo comparados
@@ -1205,6 +1209,12 @@ En [[hindu-sea|Hinduismo del Sudeste Asiático]], las consagraciones en sánscri
 
 En [[bali|Hinduismo balinés]], los lontar de hoja de palma conservan repertorios del antiguo javanés y el balinés, entre otras lenguas: tattwa, kakawin, cómputos, rituales y textos no religiosos. Los manuscritos concretos, sus copias y su proceso de edición son diferentes del momento de composición de la obra. El estudio de la oración Puja Tri Sandhya y de los mantras tántricos muestra además dos formas distintas de transmisión del conocimiento, una de alcance público contemporáneo y otra vinculada a procedimientos especializados. [499, 500, 501]
 
+### Devī Māhātmya y la interpretación vedántica
+
+En el [[shaktismo|shaktismo]], el Devī Māhātmya, integrado en el Markandeya Purana, reúne trece capítulos y tres ciclos de gestas de la Diosa. Se conoce también como Durgā Saptaśatī o Caṇḍī Pāṭha en contextos rituales. El Devī Bhāgavata Purāṇa y su Devī Gītā desarrollan distintas cuestiones teológicas; los mil nombres de Lalita constituyen un género de alabanza diferente de la narración puránica. [502, 503]
+
+El [[advaita|Vedanta advaita]] comparte con otras escuelas vedánticas la prasthānatrayī: Upanishad, Bhagavad Gītā y Brahma Sūtra. Los comentarios de Shankara, el Upadeśasāhasrī y las Kārikā de Gaudapada ocupan posiciones diferentes en esa literatura. Las cuatro grandes sentencias destacan la identidad de Brahman y ātman en la lectura no dualista. [504, 505]
+
 ## Fuentes
 
 - UNESCO. [Tradition of Vedic chanting](https://ich.unesco.org/en/RL/vedic-chanting-00062).
@@ -1733,3 +1743,7 @@ En [[bali|Hinduismo balinés]], los lontar de hoja de palma conservan repertorio
 499. Prima Dona Hapsari. [Gerakan Sosial Baru Membaca Naskah Lontar Bali](https://penerbit.brin.go.id/press/catalog/book/2132).
 500. Ida Bagus Putu Suamba. [Tantric Elements in Balinese Hindu Rituals, Jurnal Kajian Bali](https://ejournal1.unud.ac.id/index.php/kajianbali/article/view/3884).
 501. Meghan Hynson. [A Balinese ‘Call to Prayer’: Sounding Religious Nationalism and Local Identity in the Puja Tri Sandhya (2021)](https://www.mdpi.com/2077-1444/12/8/668).
+502. [Raj Balkaran, Devī Māhātmya (2022)](https://doi.org/10.1093/obo/9780195399318-0250).
+503. [C. Mackenzie Brown, The Devī Gītā: The Song of the Goddess (traducción y comentario)](https://www.jstor.org/stable/jj.18255550).
+504. [Stanford Encyclopedia of Philosophy, Śaṅkara (2021)](https://plato.stanford.edu/entries/shankara/).
+505. [John Taber, Vedānta, The Oxford Handbook of World Philosophy (2011)](https://doi.org/10.1093/oxfordhb/9780195328998.003.0015).

@@ -1,5 +1,9 @@
 # Relitree
 
+**Versión 1.8.81**
+
+La entrega 40.2 publica Shaktismo y Vedanta advaita, con 21.620 palabras de cuerpo, diez fotografías y reproducciones documentales acreditadas y 26 esquemas originales. Cuatro de las once fichas de E40 están completas. Se actualizan textos, símbolos, calendarios, mapa, historiografía y glosario de E01.
+
 **Versión 1.8.80**
 
 La entrega 40.1 abre E40 con Hinduismo del Sudeste Asiático y Hinduismo balinés: dos de once fichas. Contienen 25.520 palabras de cuerpo y 21 esquemas originales; incluyen estudios de Funan, Champa, Angkor, Java, las instituciones religiosas, los calendarios de Bali y sus prácticas. Actualizados los seis temas comparativos de E01.

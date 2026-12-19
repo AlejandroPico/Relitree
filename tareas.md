@@ -4,6 +4,12 @@ El registro de entregas recoge el trabajo incorporado. Las fases pendientes deta
 
 ## Registro de entregas
 
+- [x] Relitree 1.8.81. Entrega 40.2: [Shaktismo](enciclopedia/es/religiones/shaktismo.md) y [Vedanta advaita](enciclopedia/es/religiones/advaita.md). Cuatro de once fichas de E40; 21.620 palabras de cuerpo nuevas, 10 fotografías y reproducciones documentales acreditadas, 26 esquemas originales.
+  - E01, textos y símbolos: Devī Māhātmya, Devī Gītā, Śrīvidyā, Mahavidyas, Sri Chakra, prasthānatrayī y Om.
+  - E01, calendario y mapa: Navaratri, Kali Puja, Kamakhya, Guru Purnima, Shankara Jayanti y los centros monásticos tradicionales; sin estimaciones de afiliación injustificadas.
+  - E01, historiografía y glosario: Kinsley, McDermott, Olivelle y Hirst; Shakti, Brahman, atman, avidya, adhyasa, jivanmukti y pramanas.
+  - Siguiente tanda: Tradición smarta y Misión Ramakrishna. E40.1 conserva su pendiente específico de fotografía documental.
+
 - [x] Relitree 1.8.80. Entrega 40.1: [Hinduismo del Sudeste Asiático](enciclopedia/es/religiones/hindu-sea.md) y [Hinduismo balinés](enciclopedia/es/religiones/bali.md). Dos de once fichas de E40, 25.520 palabras de cuerpo y 21 esquemas originales.
   - E01, textos y símbolos: sánscrito, kakawin, lontar, Harihara, templete, meru, penjor y poleng.
   - E01, calendario y mapa: Pawukon, Saka, Galungan, Kuningan, Nyepi, subak y datos del censo de Bali de 2010.

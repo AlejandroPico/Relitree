@@ -1,7 +1,7 @@
 ---
 estado: completo
 fase: E34
-palabras: 11155
+palabras: 11249
 titulo_indice: Hinduismo
 ficha_resumen: {"Atlas": "Hinduismo clásico y continuidad por épocas", "Marco histórico": "Subcontinente indio y redes regionales y transnacionales", "Textos": "Vedas, Upanishads, epopeyas, Puranas y tradiciones de culto", "Formas de práctica": "Ritual doméstico y de templo, peregrinación, yoga y devoción", "Afiliación mundial": "Cerca de 1.200 millones en 2020, según Pew Research Center"}
 fuentes:
@@ -177,6 +177,9 @@ fuentes:
   - "https://books.google.com/books?id=EMSkPAAACAAJ"
   - "https://nidan.ukzn.ac.za/wp-content/uploads/2022/10/Nidan-Volume-26-July-2014_2-min.pdf#page=77"
   - "https://doi.org/10.26812/caste.v1i1.96"
+  - "https://doi.org/10.1093/obo/9780195399318-0085"
+  - "https://doi.org/10.1093/obo/9780195399318-0250"
+  - "https://doi.org/10.1093/oxfordhb/9780195328998.003.0015"
 ---
 
 # El hinduismo por épocas
@@ -536,6 +539,12 @@ El [[sri-vaishnavismo|Sri vaishnavismo]] estudia la síntesis de Ramanuja, los a
 
 [[hinduismo/deidades-ii/diosas-de-aldea-del-sur|Diosas de aldea del sur]] estudia santuarios, cultos territoriales y fiestas de Tamil Nadu, Telangana, Karnataka y Kerala. [[hinduismo/deidades-ii/garuda-nandi-y-los-vahanas|Garuda, Nandi y los vahanas]] recorre las monturas divinas, sus relatos y usos de templo. [[hinduismo/deidades-ii/nagas-yakshas-gandharvas-y-apsaras|Nagas, yakshas, gandharvas y apsaras]] compara sus funciones en textos e imágenes. [[hinduismo/deidades-ii/asuras-rakshasas-y-demonios|Asuras, rakshasas y demonios]] sigue el vocabulario védico, las genealogías y sus funciones en las epopeyas y los Puranas. [41, 43, 69, 73, 91, 92, 93, 94, 95, 96, 97, 98, 99, 100, 101, 102]
 
+### Shaktismo y Vedanta advaita
+
+[[shaktismo|Shaktismo]] estudia la centralidad de Shakti y la teología de la Gran Diosa: Devī Māhātmya, Devī Gītā, Śrīvidyā, las redes de peregrinación (Kamakhya, Bengala, Odisha y sur de India), Navaratri y Durga Puja. Las formas de culto a una diosa no constituyen necesariamente una confesión shakta exclusiva. [173, 174]
+
+[[advaita|Vedanta advaita]] desarrolla la interpretación de la prasthānatrayī, Gaudapada y Shankara, la no dualidad de Brahman y ātman, los debates de Bhāmatī y Vivaraṇa y los centros de transmisión. Su tesis difiere de las lecturas de [[sri-vaishnavismo|Ramanuja]] y [[dvaita|Madhva]], aunque las tres escuelas comparten textos de referencia. [175, 176]
+
 ## Fuentes
 
 1. Gavin Flood. [An Introduction to Hinduism](https://books.google.com/books?vid=ISBN0521438780).
@@ -710,3 +719,7 @@ El [[sri-vaishnavismo|Sri vaishnavismo]] estudia la síntesis de Ramanuja, los a
 170. G. Patrick. [Religion and Subaltern Agency: A Case-study of Ayyā Val̲i (2003)](https://books.google.com/books?id=EMSkPAAACAAJ).
 171. James Ponniah. [Alternative Discourses of Kali Yuga in Ayyā Vaḷi (2014), Niḍān 26(1), pp. 65–87](https://nidan.ukzn.ac.za/wp-content/uploads/2022/10/Nidan-Volume-26-July-2014_2-min.pdf#page=77).
 172. Vivek V. Narayan. [Mirrors of the Soul: Performative Egalitarianisms and Genealogies of the Human in Colonial-era Travancore, 1854–1927 (2020)](https://doi.org/10.26812/caste.v1i1.96).
+173. [June McDaniel, Shaktism, Oxford Bibliographies (2011)](https://doi.org/10.1093/obo/9780195399318-0085).
+174. [Raj Balkaran, Devī Māhātmya (2022)](https://doi.org/10.1093/obo/9780195399318-0250).
+175. [Stanford Encyclopedia of Philosophy, Śaṅkara (2021)](https://plato.stanford.edu/entries/shankara/).
+176. [John Taber, Vedānta, The Oxford Handbook of World Philosophy (2011)](https://doi.org/10.1093/oxfordhb/9780195328998.003.0015).

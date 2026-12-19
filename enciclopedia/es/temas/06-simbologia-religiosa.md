@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 7664
+palabras: 7779
 fuentes:
   - "https://academic.oup.com/book/50014/chapter-abstract/422709244"
   - "https://gretil.sub.uni-goettingen.de/gretil.htm"
@@ -484,6 +484,10 @@ fuentes:
   - "https://whc.unesco.org/en/list/668/"
   - "https://link.springer.com/article/10.1007/s44213-025-00043-w"
   - "https://unstats.un.org/unsd/ungegn/working_groups/training/Bali_Indonesia/documents/Day2/4_Cultural%20Heritage%20in%20Bali.pdf"
+  - "https://www.metmuseum.org/art/collection/search/38418"
+  - "https://www.ucpress.edu/books/tantric-visions-of-the-divine-feminine/paper"
+  - "https://search.worldcat.org/title/24376970"
+  - "https://iep.utm.edu/gau%E1%B8%8Dapad/"
 ---
 
 # Simbología religiosa comparada
@@ -1138,6 +1142,12 @@ La imagen preangkoriana de Harihara, que combina atributos de Shiva (Hara) y Vis
 
 En [[bali|Bali]], el esquema Tri Mandala distingue los ámbitos exterior, intermedio e interior de numerosos recintos. La puerta partida *candi bentar*, el meru de cubierta escalonada y el altar padmasana corresponden a formas arquitectónicas diferentes. El tejido poleng, el penjor y otros motivos adquieren funciones concretas según la ceremonia y el lugar. Las fichas incorporan esquemas propios, distinguidos expresamente de reproducciones de objetos históricos. [469, 470]
 
+### Iconografía shakta y símbolos de la enseñanza advaita
+
+Durga Mahishasuramardini se reconoce por la escena de victoria sobre Mahisha; los atributos y número de brazos varían. Las formas de Kali y Chamunda presentan repertorios terribles; el conjunto de las diez Mahavidyas y el de las Matrikas no deben identificarse como una única agrupación. El Sri Chakra, empleado en Śrīvidyā, integra nueve triángulos principales y un centro o bindu. Estos motivos se documentan en [[shaktismo|Shaktismo]], con fotografías y esquemas explicativos que no constituyen objetos consagrados. [471, 472, 473]
+
+En [[advaita|Vedanta advaita]] se analiza la sílaba Om en la Mandukya Upanishad como clave de enseñanza. No es un emblema exclusivo de la escuela. Las imágenes de Shankara como renunciante y maestro documentan recepciones posteriores; no constituyen retratos contemporáneos. [474]
+
 ## Fuentes
 
 - The Metropolitan Museum of Art. [The Art of South and Southeast Asia: A Resource for Educators](https://resources.metmuseum.org/resources/metpublications/pdf/The_Art_of_South_and_Southeast_Asia_A_Resource_for_Educators.pdf). Apartados de iconografía budista.
@@ -1634,3 +1644,7 @@ En [[bali|Bali]], el esquema Tri Mandala distingue los ámbitos exterior, interm
 468. UNESCO. [Angkor, patrimonio mundial](https://whc.unesco.org/en/list/668/).
 469. City and Built Environment. [Contemporary urban design in Denpasar based on Balinese local culture and architecture (2025)](https://link.springer.com/article/10.1007/s44213-025-00043-w).
 470. United Nations Statistics Division. [Cultural Heritage in Bali, documentación sobre Tri Mandala](https://unstats.un.org/unsd/ungegn/working_groups/training/Bali_Indonesia/documents/Day2/4_Cultural%20Heritage%20in%20Bali.pdf).
+471. [Metropolitan Museum of Art, Durga Mahishasuramardini, Rajasthan, siglo X](https://www.metmuseum.org/art/collection/search/38418).
+472. [David Kinsley, Tantric Visions of the Divine Feminine: The Ten Mahavidyas (1997)](https://www.ucpress.edu/books/tantric-visions-of-the-divine-feminine/paper).
+473. [Douglas Renfrew Brooks, Auspicious Wisdom: The Texts and Traditions of Srividya Sakta Tantrism in South India (1992)](https://search.worldcat.org/title/24376970).
+474. [Internet Encyclopedia of Philosophy, Gauḍapāda](https://iep.utm.edu/gau%E1%B8%8Dapad/).
