@@ -4,6 +4,12 @@ El registro de entregas recoge el trabajo incorporado. Las fases pendientes deta
 
 ## Registro de entregas
 
+- [x] Relitree 1.8.83. Entrega 40.4: [Meditación Trascendental](enciclopedia/es/religiones/meditacion-t.md) y [Brahmo Samaj](enciclopedia/es/religiones/brahmo.md). Ocho de once fichas de E40; 20.465 palabras de cuerpo, 10 fotografías y reproducciones nuevas con créditos y licencia, 15 esquemas originales.
+  - E01, textos y símbolos: mantras y linaje de Guru Dev; Brahmo Dharma, Tattvabodhini Patrika y culto sin imágenes.
+  - E01, calendario y mapa: práctica cotidiana de MT, Bhadrotsav y Maghotsav, Fairfield, Rishikesh y redes brahmos, sin estimaciones de afiliación injustificadas.
+  - E01, historiografía y glosario: Sawyer y Humes, Malnak, Hazarika, Sen, Scott, TM-Sidhi, Adi, Sadharan y Navavidhan.
+  - Próximos artículos: Arya Samaj y Religión del valle del Indo. E40.1 conserva su pendiente específico de fotografía documental.
+
 - [x] Relitree 1.8.82. Entrega 40.3: [Tradición smarta](enciclopedia/es/religiones/smarta.md) y [Misión Ramakrishna](enciclopedia/es/religiones/ramakrishna.md). Seis de once fichas de E40; 20.992 palabras de cuerpo, 10 fotografías y reproducciones con créditos y licencia, 14 esquemas originales.
   - E01, textos y símbolos: smriti, Kathamrita, obras de Vivekananda, pañcāyatana y emblema de la orden.
   - E01, calendario y mapa: Mahashivaratri, aniversarios, Sringeri y Belur Math; sin cifras de afiliación injustificadas.

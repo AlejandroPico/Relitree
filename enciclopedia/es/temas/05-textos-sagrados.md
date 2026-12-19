@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 8316
+palabras: 8440
 fuentes:
   - "https://obnb.uk/p16707532-the-rigveda-the-earliest-religious-poetry-of-india"
   - "https://fid4sa-repository.ub.uni-heidelberg.de/110/1/VedicCanon_1997.pdf"
@@ -526,6 +526,11 @@ fuentes:
   - "https://www.ramakrishna.org.sg/page/sri-ramakrishna"
   - "https://istore.chennaimath.org/products/the-gospel-of-sri-ramakrishna-royal-edition/3690041000102333352"
   - "https://belurmath.org/our-publications/"
+  - "https://doi.org/10.1017/9781009365482"
+  - "https://www.tm.org/what-is-tm"
+  - "https://doi.org/10.1093/obo/9780195399318-0052"
+  - "https://en.banglapedia.org/index.php?title=Brahma_Sabha"
+  - "https://en.banglapedia.org/index.php?title=Datta%2C_Akshay_Kumar"
 ---
 
 # Textos sagrados del mundo comparados
@@ -1226,6 +1231,12 @@ En la [[smarta|tradición smarta]], smṛti designa el corpus de tradición reco
 
 El Sri Sri Ramakrishna Kathamrita recoge conversaciones anotadas por Mahendranath Gupta, M. Su traducción inglesa, The Gospel of Sri Ramakrishna (1942), y las obras reunidas de Vivekananda tienen una función central en la transmisión de la [[ramakrishna|Misión Ramakrishna]]. Difieren en género y autoría; una conversación transcrita no equivale a un tratado sistemático. [508, 509, 510]
 
+### Mantras de transmisión personal y escrituras brahmos
+
+La [[meditacion-t|Meditación Trascendental]] transmite un mantra mental mediante instructores y reivindica el linaje de Brahmananda Saraswati. A partir de mediados del siglo XX, Maharishi Mahesh Yogi elaboró materiales de enseñanza y reinterpretó nociones del vedanta. El mantra recibido en un curso no equivale a un canon de escrituras; la técnica y la doctrina institucional han de distinguirse de las Upanishads antiguas. [511, 512]
+
+El [[brahmo|Brahmo Samaj]] surgió mediante la lectura y traducción de textos por Rammohun Roy, incluida una selección de enseñanzas de Jesús y las Upanishads. La posterior Tattvabodhini Patrika difundió debates en bengalí, y el Brahmo Dharma de Debendranath sistematizó aspectos de la enseñanza. La discusión sobre la infalibilidad védica diferenció la reforma de corrientes que concedieron a los Vedas una autoridad normativa distinta. [513, 514, 515]
+
 ## Fuentes
 
 - UNESCO. [Tradition of Vedic chanting](https://ich.unesco.org/en/RL/vedic-chanting-00062).
@@ -1763,3 +1774,8 @@ El Sri Sri Ramakrishna Kathamrita recoge conversaciones anotadas por Mahendranat
 508. [Ramakrishna Mission, Singapore, Sri Ramakrishna (biografía institucional)](https://www.ramakrishna.org.sg/page/sri-ramakrishna).
 509. [Sri Ramakrishna Math, The Gospel of Sri Ramakrishna (ficha editorial)](https://istore.chennaimath.org/products/the-gospel-of-sri-ramakrishna-royal-edition/3690041000102333352).
 510. [Belur Math, Our Publications (catálogo institucional)](https://belurmath.org/our-publications/).
+511. [Sawyer, Dana y Humes, Cynthia. The Transcendental Meditation Movement (Cambridge University Press, 2023)](https://doi.org/10.1017/9781009365482).
+512. [Transcendental Meditation: What is TM? (autodescripción institucional)](https://www.tm.org/what-is-tm).
+513. [Hazarika, Polly. Rammohun Roy, Oxford Bibliographies in Hinduism (2015)](https://doi.org/10.1093/obo/9780195399318-0052).
+514. [Banglapedia: Brahma Sabha](https://en.banglapedia.org/index.php?title=Brahma_Sabha).
+515. [Banglapedia: Datta, Akshay Kumar](https://en.banglapedia.org/index.php?title=Datta%2C_Akshay_Kumar).

@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 7867
+palabras: 7987
 fuentes:
   - "https://academic.oup.com/book/50014/chapter-abstract/422709244"
   - "https://gretil.sub.uni-goettingen.de/gretil.htm"
@@ -492,6 +492,11 @@ fuentes:
   - "https://www.kamakoti.org/hindudharma/part22/chap5.htm"
   - "https://smarthistory.org/dashavatara-temple-deogarh"
   - "https://belurmath.org/emblem/"
+  - "https://doi.org/10.1017/9781009365482"
+  - "https://law.justia.com/cases/federal/appellate-courts/F2/592/197/258756/"
+  - "https://brahmosamaj.in/"
+  - "https://www.rarebooksocietyofindia.org/book_archive/196174216674_10151884742636675.pdf#page=249"
+  - "https://whc.unesco.org/es/list/1375"
 ---
 
 # Simbología religiosa comparada
@@ -1158,6 +1163,12 @@ En el pañcāyatana de la [[smarta|tradición smarta]] se veneran Shiva, Vishnu,
 
 El emblema de la [[ramakrishna|Misión Ramakrishna]], atribuido a Vivekananda, reúne agua, loto, sol, serpiente y cisne. La interpretación oficial relaciona sus elementos con la acción, devoción, conocimiento, yoga y realidad suprema. El motivo aislado no identifica la organización; importa la combinación institucional. [478]
 
+### Retratos de maestros y culto sin imágenes
+
+En la [[meditacion-t|Meditación Trascendental]], el homenaje ritual a Guru Dev en determinadas formas de instrucción remite al linaje espiritual reivindicado por Maharishi. El símbolo y su interpretación no determinan por sí mismos las creencias individuales de cada participante. La sentencia Malnak de 1979 documentó el significado jurídico de aquella ceremonia en un programa escolar público específico. [479, 480]
+
+El [[brahmo|Brahmo Samaj]] estableció mediante la escritura de 1830 un espacio de culto a la realidad divina única sin imágenes ni sacrificios, con un principio de respeto hacia los objetos de culto de otras comunidades. Fotografías, retratos históricos y ornamentos arquitectónicos no equivalen a ídolos rituales. La casa de oración de Santiniketan permite observar una expresión material de la espiritualidad vinculada a los Tagore. [481, 482, 483]
+
 ## Fuentes
 
 - The Metropolitan Museum of Art. [The Art of South and Southeast Asia: A Resource for Educators](https://resources.metmuseum.org/resources/metpublications/pdf/The_Art_of_South_and_Southeast_Asia_A_Resource_for_Educators.pdf). Apartados de iconografía budista.
@@ -1662,3 +1673,8 @@ El emblema de la [[ramakrishna|Misión Ramakrishna]], atribuido a Vivekananda, r
 476. [Kanchi Kamakoti Peetham, Hindu Dharma: Puja (fuente institucional)](https://www.kamakoti.org/hindudharma/part22/chap5.htm).
 477. [Smarthistory, Dashavatara Temple, Deogarh](https://smarthistory.org/dashavatara-temple-deogarh).
 478. [Belur Math, Emblem (interpretación institucional)](https://belurmath.org/emblem/).
+479. [Sawyer, Dana y Humes, Cynthia. The Transcendental Meditation Movement (Cambridge University Press, 2023)](https://doi.org/10.1017/9781009365482).
+480. [Malnak v. Yogi, 592 F.2d 197 (3d Cir. 1979), texto de la resolución](https://law.justia.com/cases/federal/appellate-courts/F2/592/197/258756/).
+481. [Brahmo Samaj: memoria fundacional, escritura y conmemoraciones (fuente institucional)](https://brahmosamaj.in/).
+482. [Rare Book Society of India: reproducción de la escritura constitutiva de 1830](https://www.rarebooksocietyofindia.org/book_archive/196174216674_10151884742636675.pdf#page=249).
+483. [UNESCO: Santiniketan, Lista del Patrimonio Mundial (2023)](https://whc.unesco.org/es/list/1375).

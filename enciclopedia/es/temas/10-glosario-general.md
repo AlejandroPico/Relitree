@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 7976
+palabras: 8088
 fuentes:
   - "https://fid4sa-repository.ub.uni-heidelberg.de/110/1/VedicCanon_1997.pdf"
   - "https://vedicheritage.gov.in/introduction/"
@@ -564,6 +564,12 @@ fuentes:
   - "https://doi.org/10.1093/obo/9780195399318-0298"
   - "https://belurmath.org/about-us/"
   - "https://www.ramakrishna.org.sg/page/sri-ramakrishna"
+  - "https://doi.org/10.1017/9781009365482"
+  - "https://www.tm.org/what-is-tm"
+  - "https://en.banglapedia.org/index.php?title=Brahma_Sabha"
+  - "https://brahmosamaj.org/brief-history/"
+  - "https://thesadharanbrahmosamaj.org/aboutus.php"
+  - "https://en.banglapedia.org/index.php?title=Datta%2C_Akshay_Kumar"
 ---
 
 # Glosario general
@@ -1376,6 +1382,12 @@ En [[gaudiya|Vaishnavismo gaudiya]], **rasa** designa el sabor afectivo de la re
 
 **Sevā**: servicio. En la [[ramakrishna|Misión Ramakrishna]] se interpreta en el marco del Vedanta práctico. **Math (maṭha)**: establecimiento u orden monástica; en este movimiento el Ramakrishna Math se diferencia jurídicamente de la Mission. **Kathamrita**: conjunto de conversaciones de Ramakrishna anotadas por Mahendranath Gupta. [541, 542, 543]
 
+### Términos de Meditación Trascendental y Brahmo Samaj
+
+**Meditación Trascendental (MT):** técnica con mantra organizado por Maharishi Mahesh Yogi y el movimiento que la transmite desde mediados del siglo XX; no significa cualquier meditación ni equivale al conjunto del vedanta. **Guru Dev:** denominación de Brahmananda Saraswati en el linaje del movimiento. **TM-Sidhi:** denominación de sus programas superiores, no del curso introductorio. [544, 545]
+
+**Samaj:** sociedad o asociación en el contexto de la reforma india. **Brahmo Samaj:** corriente teísta iniciada en la Calcuta de 1828. **Adi:** original, en la rama vinculada a Debendranath. **Sadharan:** general o común, en la sociedad constituida en 1878. **Navavidhan:** Nueva Dispensación, proyecto de Keshab Chandra Sen. **Tattvabodhini Patrika:** publicación asociada con el estudio y difusión de la reforma. [546, 547, 548, 549]
+
 ## Fuentes
 
 - Relitree. [Guía para agentes y colaboradores](https://github.com/AlejandroPico/Relitree/blob/main/agentes.md).
@@ -1953,3 +1965,9 @@ En [[gaudiya|Vaishnavismo gaudiya]], **rasa** designa el sabor afectivo de la re
 541. [Gwilym Beckerlegge, The Ramakrishna Math and Ramakrishna Mission, Oxford Bibliographies (2024)](https://doi.org/10.1093/obo/9780195399318-0298).
 542. [Belur Math, About Us (fuente institucional)](https://belurmath.org/about-us/).
 543. [Ramakrishna Mission, Singapore, Sri Ramakrishna (biografía institucional)](https://www.ramakrishna.org.sg/page/sri-ramakrishna).
+544. [Sawyer, Dana y Humes, Cynthia. The Transcendental Meditation Movement (Cambridge University Press, 2023)](https://doi.org/10.1017/9781009365482).
+545. [Transcendental Meditation: What is TM? (autodescripción institucional)](https://www.tm.org/what-is-tm).
+546. [Banglapedia: Brahma Sabha](https://en.banglapedia.org/index.php?title=Brahma_Sabha).
+547. [Brahmo Samaj: Brief History (fuente institucional)](https://brahmosamaj.org/brief-history/).
+548. [Sadharan Brahmo Samaj: About Us (fuente institucional)](https://thesadharanbrahmosamaj.org/aboutus.php).
+549. [Banglapedia: Datta, Akshay Kumar](https://en.banglapedia.org/index.php?title=Datta%2C_Akshay_Kumar).

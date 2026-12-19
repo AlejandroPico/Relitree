@@ -1,7 +1,7 @@
 ---
 estado: completo
 fase: E34
-palabras: 11312
+palabras: 11420
 titulo_indice: Hinduismo
 ficha_resumen: {"Atlas": "Hinduismo clásico y continuidad por épocas", "Marco histórico": "Subcontinente indio y redes regionales y transnacionales", "Textos": "Vedas, Upanishads, epopeyas, Puranas y tradiciones de culto", "Formas de práctica": "Ritual doméstico y de templo, peregrinación, yoga y devoción", "Afiliación mundial": "Cerca de 1.200 millones en 2020, según Pew Research Center"}
 fuentes:
@@ -185,6 +185,12 @@ fuentes:
   - "https://doi.org/10.1093/obo/9780195399318-0298"
   - "https://belurmath.org/swami-vivekananda/"
   - "https://india.oup.com/product/swami-vivekanandas-legacy-of-service-9780195673883"
+  - "https://doi.org/10.1017/9781009365482"
+  - "https://www.tm.org/what-is-tm"
+  - "https://doi.org/10.1093/obo/9780195399318-0052"
+  - "https://en.banglapedia.org/index.php?title=Brahma_Sabha"
+  - "https://doi.org/10.1093/acprof:oso/9780195655391.003.0002"
+  - "https://doi.org/10.1017/S0026749X02001075"
 ---
 
 # El hinduismo por épocas
@@ -556,6 +562,12 @@ El [[sri-vaishnavismo|Sri vaishnavismo]] estudia la síntesis de Ramanuja, los a
 
 [[ramakrishna|Misión Ramakrishna]] examina el legado de Ramakrishna, Sarada Devi y Vivekananda, la fundación de 1897, la distinción entre Math monástico y Mission, el Vedanta práctico y la expansión de actividades educativas y sociales. [179, 180, 181]
 
+### Meditación Trascendental y Brahmo Samaj
+
+[[meditacion-t|Meditación Trascendental]] estudia la genealogía vinculada a Brahmananda Saraswati, Maharishi Mahesh Yogi, la expansión internacional a partir de los años cincuenta, el mantra, las instituciones educativas y las diferencias entre doctrina y evidencia científica. La práctica se presenta también como no confesional y no convierte automáticamente a sus participantes en adeptos de una religión. [182, 183]
+
+[[brahmo|Brahmo Samaj]] recorre la reforma monoteísta de Rammohun Roy, la escritura de 1830, Debendranath Tagore y Keshab Chandra Sen, la educación, el debate matrimonial y las ramas Adi, Bharatvarshiya y Sadharan. Su diálogo con cristianos [[unitarismo|unitarios]] constituyó una influencia intelectual; la relación con el hinduismo es histórica y reformista, no una identidad confesional uniforme. [184, 185, 186, 187]
+
 ## Fuentes
 
 1. Gavin Flood. [An Introduction to Hinduism](https://books.google.com/books?vid=ISBN0521438780).
@@ -739,3 +751,9 @@ El [[sri-vaishnavismo|Sri vaishnavismo]] estudia la síntesis de Ramanuja, los a
 179. [Gwilym Beckerlegge, The Ramakrishna Math and Ramakrishna Mission, Oxford Bibliographies (2024)](https://doi.org/10.1093/obo/9780195399318-0298).
 180. [Belur Math, Swami Vivekananda (biografía institucional)](https://belurmath.org/swami-vivekananda/).
 181. [Gwilym Beckerlegge, Swami Vivekananda’s Legacy of Service: A Study of the Ramakrishna Math and Mission (2006)](https://india.oup.com/product/swami-vivekanandas-legacy-of-service-9780195673883).
+182. [Sawyer, Dana y Humes, Cynthia. The Transcendental Meditation Movement (Cambridge University Press, 2023)](https://doi.org/10.1017/9781009365482).
+183. [Transcendental Meditation: What is TM? (autodescripción institucional)](https://www.tm.org/what-is-tm).
+184. [Hazarika, Polly. Rammohun Roy, Oxford Bibliographies in Hinduism (2015)](https://doi.org/10.1093/obo/9780195399318-0052).
+185. [Banglapedia: Brahma Sabha](https://en.banglapedia.org/index.php?title=Brahma_Sabha).
+186. [Sen, Amiya P. Hindu–Brahmo Relations (1870–1905), en Hindu Revivalism in Bengal, Oxford (2001)](https://doi.org/10.1093/acprof:oso/9780195655391.003.0002).
+187. [Mody, Perveez. Love and the Law: Love-Marriage in Delhi, Modern Asian Studies (2002)](https://doi.org/10.1017/S0026749X02001075).

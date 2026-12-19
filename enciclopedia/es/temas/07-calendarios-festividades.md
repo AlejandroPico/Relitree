@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 7579
+palabras: 7684
 fuentes:
   - "https://books.google.com/books?vid=ISBN0521438780"
   - "https://academic.oup.com/book/36659"
@@ -444,6 +444,10 @@ fuentes:
   - "https://belurmath.org/swami-vivekananda/"
   - "https://belurmath.org/sri-sarada-devi/"
   - "https://belurmath.org/about-us/"
+  - "https://macdonald.hartsem.edu/ency/TM.htm"
+  - "https://www.tm.org/what-is-tm"
+  - "https://brahmosamaj.in/"
+  - "https://brahmosamaj.org/brief-history/"
 ---
 
 # Calendarios y festividades del mundo
@@ -1118,6 +1122,12 @@ Las casas de la [[smarta|tradición smarta]] celebran festividades de distintas 
 
 Los centros de la [[ramakrishna|Misión Ramakrishna]] conmemoran a Ramakrishna, Sarada Devi y Vivekananda. Algunas celebraciones siguen cómputos lunares y los programas dependen de la sede; el nacimiento civil de Vivekananda, el 12 de enero, tiene además una conmemoración pública en India. [431, 432, 433]
 
+### Práctica cotidiana, Bhadrotsav y Maghotsav
+
+La [[meditacion-t|Meditación Trascendental]] se caracteriza por una práctica cotidiana personal, generalmente presentada como dos sesiones breves. Los actos relacionados con la memoria de sus maestros pertenecen a la vida de las instituciones que los promueven; aprender el método no exige adoptar un nuevo calendario confesional. [434, 435]
+
+Las asociaciones del [[brahmo|Brahmo Samaj]] recuerdan su fundación de agosto de 1828 mediante Bhadrotsav y la inauguración de la casa de culto en enero de 1830 mediante Maghotsav. Los nombres hacen referencia a meses del calendario bengalí. Las reuniones pueden incluir oración, canto y memoria institucional; conviene distinguir el hito histórico conmemorado de los detalles concretos de cada celebración anual. [436, 437]
+
 ## Fuentes
 
 - U.S. Naval Observatory. [Introduction to Calendars](https://aa.usno.navy.mil/faq/calendars).
@@ -1576,3 +1586,7 @@ Los centros de la [[ramakrishna|Misión Ramakrishna]] conmemoran a Ramakrishna, 
 431. [Belur Math, Swami Vivekananda (biografía institucional)](https://belurmath.org/swami-vivekananda/).
 432. [Belur Math, Sri Sarada Devi (biografía institucional)](https://belurmath.org/sri-sarada-devi/).
 433. [Belur Math, About Us (fuente institucional)](https://belurmath.org/about-us/).
+434. [Encyclopedia of Religion and Society: Transcendental Meditation](https://macdonald.hartsem.edu/ency/TM.htm).
+435. [Transcendental Meditation: What is TM? (autodescripción institucional)](https://www.tm.org/what-is-tm).
+436. [Brahmo Samaj: memoria fundacional, escritura y conmemoraciones (fuente institucional)](https://brahmosamaj.in/).
+437. [Brahmo Samaj: Brief History (fuente institucional)](https://brahmosamaj.org/brief-history/).

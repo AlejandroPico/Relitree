@@ -1,5 +1,9 @@
 # Relitree
 
+**Versión 1.8.83**
+
+La entrega 40.4 publica Meditación Trascendental y Brahmo Samaj, con 20.465 palabras de cuerpo y 25 figuras: diez fotografías y reproducciones documentales nuevas acreditadas y quince esquemas originales. Ocho de las once fichas de E40 están completas. Actualizados los seis temas comparativos de E01.
+
 **Versión 1.8.82**
 
 La entrega 40.3 publica Tradición smarta y Misión Ramakrishna, con 20.992 palabras de cuerpo y 24 figuras: diez fotografías y reproducciones documentales acreditadas (cinco nuevas y cinco reutilizadas pertinentes) y catorce esquemas originales. Seis de las once fichas de E40 están completas. Actualizados los seis temas comparativos de E01.

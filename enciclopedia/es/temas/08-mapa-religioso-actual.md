@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 7809
+palabras: 7921
 fuentes:
   - "https://www.pewresearch.org/religion/2025/06/09/hindu-population-change/"
   - "https://pluralism.org/hinduism"
@@ -523,6 +523,12 @@ fuentes:
   - "https://doi.org/10.1093/obo/9780195399318-0298"
   - "https://belurmath.org/about-us/"
   - "https://belurmath.org/activities/"
+  - "https://doi.org/10.1017/9781009365482"
+  - "https://www.miu.edu/about-miu"
+  - "https://www.hlcommission.org/institution/1770/"
+  - "https://en.banglapedia.org/index.php?title=Brahma_Sabha"
+  - "https://brahmosamaj.org/brief-history/"
+  - "https://whc.unesco.org/es/list/1375"
 ---
 
 # Mapa religioso actual: demografía y tendencias
@@ -1185,6 +1191,12 @@ La [[smarta|tradición smarta]] tiene implantación histórica en el sur de Indi
 
 La [[ramakrishna|Misión Ramakrishna]] tiene su sede de referencia en Belur Math (Bengala Occidental) y una red de centros en India y otros países. Un registro de estudiantes, pacientes, visitantes o beneficiarios no equivale a una cifra de adherentes religiosos. [503, 504, 505]
 
+### Redes de Meditación Trascendental y de las asociaciones brahmos
+
+La [[meditacion-t|Meditación Trascendental]] se difundió desde India mediante centros de instrucción, actividades internacionales y formación de instructores. Rishikesh conserva un legado histórico; Fairfield (Iowa) alberga la Maharishi International University, y Vlodrop fue centro de actividad del fundador. No es adecuado convertir el número histórico de alumnos de cursos en cifra de afiliación religiosa actual. [506, 507, 508]
+
+El [[brahmo|Brahmo Samaj]] tuvo su origen en Kolkata, desplegó asociaciones en Bengala y mantuvo conexiones con grupos de otras regiones como el Prarthana Samaj de Bombay. Santiniketan y Bristol constituyen lugares de memoria, con funciones históricas diferentes de las congregaciones. Las fronteras de India y Bangladesh y las redes del siglo XIX no son intercambiables como unidades cartográficas. [509, 510, 511]
+
 ## Fuentes
 
 - Conrad Hackett y colaboradores. [How the Global Religious Landscape Changed From 2010 to 2020](https://www.pewresearch.org/religion/2025/06/09/how-the-global-religious-landscape-changed-from-2010-to-2020/). Pew Research Center, 2025.
@@ -1719,3 +1731,9 @@ La [[ramakrishna|Misión Ramakrishna]] tiene su sede de referencia en Belur Math
 503. [Gwilym Beckerlegge, The Ramakrishna Math and Ramakrishna Mission, Oxford Bibliographies (2024)](https://doi.org/10.1093/obo/9780195399318-0298).
 504. [Belur Math, About Us (fuente institucional)](https://belurmath.org/about-us/).
 505. [Belur Math, Service as a Way of Life (actividades institucionales)](https://belurmath.org/activities/).
+506. [Sawyer, Dana y Humes, Cynthia. The Transcendental Meditation Movement (Cambridge University Press, 2023)](https://doi.org/10.1017/9781009365482).
+507. [Maharishi International University: About MIU (autodescripción institucional)](https://www.miu.edu/about-miu).
+508. [Higher Learning Commission: acreditación de Maharishi International University](https://www.hlcommission.org/institution/1770/).
+509. [Banglapedia: Brahma Sabha](https://en.banglapedia.org/index.php?title=Brahma_Sabha).
+510. [Brahmo Samaj: Brief History (fuente institucional)](https://brahmosamaj.org/brief-history/).
+511. [UNESCO: Santiniketan, Lista del Patrimonio Mundial (2023)](https://whc.unesco.org/es/list/1375).

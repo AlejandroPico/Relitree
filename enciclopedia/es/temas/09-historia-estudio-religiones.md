@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 7864
+palabras: 7992
 fuentes:
   - "https://fid4sa-repository.ub.uni-heidelberg.de/110/1/VedicCanon_1997.pdf"
   - "https://ich.unesco.org/en/RL/vedic-chanting-00062"
@@ -611,6 +611,12 @@ fuentes:
   - "https://india.oup.com/product/swami-vivekanandas-legacy-of-service-9780195673883"
   - "https://doi.org/10.1093/acprof:oso/9780195655391.003.0005"
   - "https://doi.org/10.1093/019925236X.003.0002"
+  - "https://doi.org/10.1017/9781009365482"
+  - "https://doi.org/10.1093/oso/9780198805687.003.0003"
+  - "https://law.justia.com/cases/federal/appellate-courts/F2/592/197/258756/"
+  - "https://doi.org/10.1093/obo/9780195399318-0052"
+  - "https://doi.org/10.1093/acprof:oso/9780195655391.003.0002"
+  - "https://doi.org/10.7208/chicago/9780226368702.003.0004"
 ---
 
 # Historia del estudio de las religiones
@@ -1293,6 +1299,12 @@ Elaine Fisher ha estudiado la cultura religiosa smarta-shaiva del sur de India d
 
 Gwilym Beckerlegge estudia la transición desde el círculo de Ramakrishna a la orden y organización de servicio fundada por Vivekananda. Amiya Sen y Torkel Brekke examinan el contexto de la reforma y el pensamiento religioso bengalí. Diferenciar las fuentes confesionales y las reconstrucciones analíticas resulta necesario para situar la [[ramakrishna|Misión Ramakrishna]] en el largo desarrollo del Vedanta. [586, 587, 588, 589]
 
+### Reforma, secularización e interpretación de la ciencia
+
+Dana Sawyer y Cynthia Humes sitúan la [[meditacion-t|Meditación Trascendental]] en su historia de expansión internacional; Steve Bruce la analiza desde la secularización. Es importante distinguir la autodefinición de una práctica como secular, el linaje religioso y la comprobación independiente de afirmaciones clínicas. Malnak v. Yogi muestra que la clasificación jurídica depende del programa y el contexto concretos. [590, 591, 592]
+
+El [[brahmo|Brahmo Samaj]] permite estudiar la cultura de la reforma moderna de Bengala, la esfera impresa y el diálogo transoceánico. Polly Hazarika analiza las revisiones historiográficas de Roy; Amiya P. Sen examina las relaciones hindú-brahmo y la formación de identidades. J. Barton Scott sitúa a Keshab en las redes internacionales de reforma. Las escisiones de 1866 y 1878 no se entienden como simples cambios de doctrina aislados de las cuestiones sociales. [593, 594, 595]
+
 ## Fuentes
 
 - Talal Asad. [Genealogies of Religion](https://www.press.jhu.edu/books/title/1644/genealogies-religion). Johns Hopkins University Press, 1993.
@@ -1914,3 +1926,9 @@ Gwilym Beckerlegge estudia la transición desde el círculo de Ramakrishna a la 
 587. [Gwilym Beckerlegge, Swami Vivekananda’s Legacy of Service: A Study of the Ramakrishna Math and Mission (2006)](https://india.oup.com/product/swami-vivekanandas-legacy-of-service-9780195673883).
 588. [Amiya P. Sen, Vedanta and the Revitalization of Indian Life, Hindu Revivalism in Bengal c.1872-1905 (2001)](https://doi.org/10.1093/acprof:oso/9780195655391.003.0005).
 589. [Torkel Brekke, Defining Hinduism, Makers of Modern Indian Religion in the Late Nineteenth Century (2002)](https://doi.org/10.1093/019925236X.003.0002).
+590. [Sawyer, Dana y Humes, Cynthia. The Transcendental Meditation Movement (Cambridge University Press, 2023)](https://doi.org/10.1017/9781009365482).
+591. [Bruce, Steve. Análisis de la Meditación Trascendental en el contexto de la secularización](https://doi.org/10.1093/oso/9780198805687.003.0003).
+592. [Malnak v. Yogi, 592 F.2d 197 (3d Cir. 1979), texto de la resolución](https://law.justia.com/cases/federal/appellate-courts/F2/592/197/258756/).
+593. [Hazarika, Polly. Rammohun Roy, Oxford Bibliographies in Hinduism (2015)](https://doi.org/10.1093/obo/9780195399318-0052).
+594. [Sen, Amiya P. Hindu–Brahmo Relations (1870–1905), en Hindu Revivalism in Bengal, Oxford (2001)](https://doi.org/10.1093/acprof:oso/9780195655391.003.0002).
+595. [Scott, J. Barton. Three Reform Affinities, en Spiritual Despots, University of Chicago Press (2016)](https://doi.org/10.7208/chicago/9780226368702.003.0004).

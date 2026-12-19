@@ -256,8 +256,8 @@
  },
  "brahmo": {
   "nombre": "Brahmo Samaj",
-  "alias": [],
-  "resumen": "Reforma monoteísta bengalí que rechazó imágenes y castas."
+  "alias": ["Brahma Samaj","Brahma Sabha","Brahmoísmo","Rammohun Roy","Rammohan Roy"],
+  "resumen": "Movimiento teísta reformista de Bengala fundado en 1828 por Rammohun Roy; oración sin imágenes, crítica de castas y reformas sociales."
  },
  "budismo": {
   "nombre": "Budismo",
@@ -904,8 +904,8 @@
  },
  "meditacion-t": {
   "nombre": "Meditación Trascendental",
-  "alias": [],
-  "resumen": "Técnica de meditación con mantra difundida por Maharishi Mahesh Yogi."
+  "alias": ["Meditación trascendente","Transcendental Meditation","MT","TM","Maharishi Mahesh Yogi"],
+  "resumen": "Técnica con mantra y movimiento internacional difundido por Maharishi Mahesh Yogi desde mediados del siglo XX, vinculado al vedanta."
  },
  "melanesia": {
   "nombre": "Religiones melanesias",
