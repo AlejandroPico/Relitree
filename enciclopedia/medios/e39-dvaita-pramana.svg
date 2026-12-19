@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="238" viewBox="0 0 960 238" role="img" aria-labelledby="tit desc">
+<title id="tit">Tres medios de conocimiento</title><desc id="desc">Los medios válidos se complementan; el error requiere análisis de las condiciones</desc>
+<rect width="960" height="238" fill="#faf8f2"/>
+<text x="36" y="49" font-family="Georgia, serif" font-size="30" font-weight="400" fill="#935b2e">Tres medios de conocimiento</text>
+<path d="M36 74L924 74" stroke="#935b2e" stroke-width="2"/>
+<text x="36" y="106" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#935b2e">PRATYAKṢA</text>
+<text x="36" y="138" font-family="Georgia, serif" font-size="23" font-weight="400" fill="#202b32">Percepción</text>
+<text x="36" y="174" font-family="Arial, sans-serif" font-size="18" font-weight="400" fill="#384851">Contacto cognoscitivo con</text>
+<text x="36" y="197" font-family="Arial, sans-serif" font-size="18" font-weight="400" fill="#384851">aquello que existe.</text>
+<text x="338" y="106" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#935b2e">ANUMĀNA</text>
+<text x="338" y="138" font-family="Georgia, serif" font-size="23" font-weight="400" fill="#202b32">Inferencia</text>
+<text x="338" y="174" font-family="Arial, sans-serif" font-size="18" font-weight="400" fill="#384851">Conclusión a partir de una</text>
+<text x="338" y="197" font-family="Arial, sans-serif" font-size="18" font-weight="400" fill="#384851">relación justificable.</text>
+<text x="640" y="106" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#935b2e">ĀGAMA / ŚABDA</text>
+<text x="640" y="138" font-family="Georgia, serif" font-size="23" font-weight="400" fill="#202b32">Testimonio</text>
+<text x="640" y="174" font-family="Arial, sans-serif" font-size="18" font-weight="400" fill="#384851">Autoridad verbal, incluidas</text>
+<text x="640" y="197" font-family="Arial, sans-serif" font-size="18" font-weight="400" fill="#384851">las escrituras.</text>
+<path d="M321 92L321 205" stroke="#c9cac1" stroke-width="1"/>
+<path d="M623 92L623 205" stroke="#c9cac1" stroke-width="1"/>
+</svg>

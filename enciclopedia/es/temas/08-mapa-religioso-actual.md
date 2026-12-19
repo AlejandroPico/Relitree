@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 7261
+palabras: 7327
 fuentes:
   - "https://www.pewresearch.org/religion/2025/06/09/hindu-population-change/"
   - "https://pluralism.org/hinduism"
@@ -479,6 +479,14 @@ fuentes:
   - "https://www.cambridge.org/core/elements/abs/hare-krishna-in-the-twentyfirst-century/3BA00D71FACBFEE180E13F70EB2EEEEC"
   - "https://iskcon-nvm.com/quienes-somos/"
   - "https://centers.iskcon.org/center/?id=76"
+  - "https://onlinelibrary.wiley.com/doi/10.1002/9781119144892.ch12"
+  - "https://whc.unesco.org/en/tentativelists/5894/"
+  - "https://whc.unesco.org/en/tentativelists/6528/"
+  - "https://karnatakatourism.org/en/destinations/melukote/"
+  - "https://books.google.com/books/about/History_of_the_Dvaita_School_of_Vedanta.html?id=twftDwAAQBAJ"
+  - "https://karnatakatourism.org/en/events/udupi-paryaya-festival/"
+  - "https://shrikrishnamatha.org/history"
+  - "https://www.srsmatha.org/mathahistory.php"
 ---
 
 # Mapa religioso actual: demografía y tendencias
@@ -1037,6 +1045,12 @@ El alcance contemporáneo del yoga se documenta mediante centros de enseñanza, 
 
 La distribución histórica de los cultos se estudia con testimonios fechados. [[hinduismo/fundamentos/hinduismo-clasico|Hinduismo clásico]] compara qué puede documentar una dedicatoria en Besnagar, una concesión en Pune y una inscripción de gremio en Mandsaur. [443, 444, 445, 446, 447]
 
+### Redes de templos y maṭhas del sur de India
+
+[[sri-vaishnavismo|Sri vaishnavismo]] tiene centros históricos en Tamil Nadu y Karnataka, entre ellos Srirangam, Kanchipuram, Srivilliputtur y Melukote. Las tradiciones de cada templo no coinciden necesariamente con una sola organización centralizada. [462, 463, 464, 465]
+
+[[dvaita|Dvaita vedanta]] se asocia especialmente al centro de Udupi y a diversas instituciones monásticas, entre ellas la de Mantralayam. Los mapas de centros no deben confundirse con censos de fieles ni con fronteras rígidas entre comunidades. [466, 467, 468, 469]
+
 ### Tradición bengalí y organización internacional
 
 La red de centros gaudiyas se extiende desde Bengala, Odisha y Vraja a regiones de diversos continentes. [[gaudiya|Vaishnavismo gaudiya]] distingue linajes históricos, comunidades de retiro y organizaciones surgidas de la misión de Bhaktisiddhanta. [373, 456, 457]
@@ -1594,3 +1608,11 @@ El [[sijismo/estudios/el-templo-dorado|Templo Dorado]] es un centro de culto sit
 459. Angela R. Burt. [Hare Krishna in the Twenty-first Century (2023)](https://www.cambridge.org/core/elements/abs/hare-krishna-in-the-twentyfirst-century/3BA00D71FACBFEE180E13F70EB2EEEEC).
 460. Nueva Vrajamandala. [Quiénes somos, comunidad de Brihuega](https://iskcon-nvm.com/quienes-somos/).
 461. ISKCON Centers. [ISKCON Brihuega](https://centers.iskcon.org/center/?id=76).
+462. Gérard Colas. [History of Vaiṣṇava Traditions, The Blackwell Companion to Hinduism](https://onlinelibrary.wiley.com/doi/10.1002/9781119144892.ch12).
+463. Permanent Delegation of India to UNESCO. [Sri Ranganathaswamy Temple, Srirangam (lista indicativa)](https://whc.unesco.org/en/tentativelists/5894/).
+464. Permanent Delegation of India to UNESCO. [Temples of Kanchipuram (lista indicativa)](https://whc.unesco.org/en/tentativelists/6528/).
+465. Karnataka Tourism. [Melukote: Cheluvanarayana Swamy Temple](https://karnatakatourism.org/en/destinations/melukote/).
+466. B. N. K. Sharma. [History of the Dvaita School of Vedanta and Its Literature (2000)](https://books.google.com/books/about/History_of_the_Dvaita_School_of_Vedanta.html?id=twftDwAAQBAJ).
+467. Karnataka Tourism. [Udupi Paryaya Festival](https://karnatakatourism.org/en/events/udupi-paryaya-festival/).
+468. Udupi Shri Krishna Matha. [Historia institucional y los ocho mathas](https://shrikrishnamatha.org/history).
+469. Sri Raghavendra Swamy Matha. [Historia y linaje de Mantralayam](https://www.srsmatha.org/mathahistory.php).

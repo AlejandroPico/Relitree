@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 7407
+palabras: 7473
 fuentes:
   - "https://fid4sa-repository.ub.uni-heidelberg.de/110/1/VedicCanon_1997.pdf"
   - "https://vedicheritage.gov.in/introduction/"
@@ -523,6 +523,12 @@ fuentes:
   - "https://iskcon.org/history/"
   - "https://gbc.iskcon.org/what-is-iskcon/"
   - "https://gbc.iskcon.org/"
+  - "https://ebooks.inflibnet.ac.in/icp03/chapter/visistadvaita/"
+  - "https://press.uchicago.edu/ucp/books/book/chicago/T/bo3630033.html"
+  - "https://www.routledge.com/self-surrender-prapatti-to-god-in-shrivaishnavism-tamil-cats-or-sanskrit/raman/p/book/9780415391856"
+  - "https://iep.utm.edu/madhva/"
+  - "https://www.routledge.com/An-Introduction-to-Madhva-Vedanta/Sarma/p/book/9781315262666"
+  - "https://cs.rkmvu.ac.in/~tamal/learn/iks/darshanas/vedanta/dvaita.html"
 ---
 
 # Glosario general
@@ -1249,6 +1255,12 @@ En [[brahmanismo|Brahmanismo]], *brāhmaṇa* designa una clase de prosa ritual,
 
 En [[hinduismo/fundamentos/hinduismo-clasico|Hinduismo clásico]], *bhāgavata* se examina a partir de la autodenominación de Heliodoro en su dedicación a Vāsudeva. *Praśasti* identifica un elogio que puede preservar también datos sobre sus comitentes, como ocurre con los tejedores de Mandsaur. [472, 473, 474, 475]
 
+## Viśiṣṭādvaita, prapatti y pañcabheda
+
+**Viśiṣṭādvaita** denomina la no dualidad cualificada en el [[sri-vaishnavismo|Sri vaishnavismo]]; **prapatti** es la entrega a la protección divina y **ubhayavedānta** alude a la autoridad de las tradiciones escriturarias sánscrita y tamil. [491, 502, 503, 504]
+
+**Tattvavāda** es otra denominación del [[dvaita|Dvaita vedanta]]; **pañcabheda** alude a las cinco diferencias reales y **svatantra** a la independencia absoluta que esta escuela atribuye a Vishnu, frente a la condición dependiente de los demás seres. [505, 506, 507]
+
 ## Rasa, saṅkīrtana y fundador-ācārya
 
 En [[gaudiya|Vaishnavismo gaudiya]], **rasa** designa el sabor afectivo de la relación con Krishna articulado mediante la teoría estética, **acintya-bhedābheda** la diferencia y no diferencia inconcebibles y **prema** el amor espiritual que se busca alcanzar. [497, 498]
@@ -1831,3 +1843,9 @@ En [[gaudiya|Vaishnavismo gaudiya]], **rasa** designa el sabor afectivo de la re
 499. ISKCON. [History, relato institucional](https://iskcon.org/history/).
 500. Governing Body Commission. [What is ISKCON?](https://gbc.iskcon.org/what-is-iskcon/).
 501. Governing Body Commission. [Resoluciones del GBC](https://gbc.iskcon.org/).
+502. INFLIBNET Centre. [Viśiṣṭādvaita, Indian Religion and Philosophy](https://ebooks.inflibnet.ac.in/icp03/chapter/visistadvaita/).
+503. John B. Carman y Vasudha Narayanan. [The Tamil Veda: Pillan's Interpretation of the Tiruvaymoli (1989)](https://press.uchicago.edu/ucp/books/book/chicago/T/bo3630033.html).
+504. Srilata Raman. [Self-Surrender (prapatti) to God in Shrivaishnavism (2007)](https://www.routledge.com/self-surrender-prapatti-to-god-in-shrivaishnavism-tamil-cats-or-sanskrit/raman/p/book/9780415391856).
+505. Deepak Sarma. [Madhva, Internet Encyclopedia of Philosophy](https://iep.utm.edu/madhva/).
+506. Deepak Sarma. [An Introduction to Madhva Vedanta (2003)](https://www.routledge.com/An-Introduction-to-Madhva-Vedanta/Sarma/p/book/9781315262666).
+507. Ramakrishna Mission Vivekananda Educational and Research Institute. [Dvaita: introducción a las cinco diferencias](https://cs.rkmvu.ac.in/~tamal/learn/iks/darshanas/vedanta/dvaita.html).

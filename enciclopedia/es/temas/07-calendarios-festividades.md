@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 7023
+palabras: 7078
 fuentes:
   - "https://books.google.com/books?vid=ISBN0521438780"
   - "https://academic.oup.com/book/36659"
@@ -413,6 +413,12 @@ fuentes:
   - "https://mayapur.com/festivals/Gaura-Purnima"
   - "https://iskcon.org/history/"
   - "https://commons.wikimedia.org/wiki/File:London_Rathayatra.JPG"
+  - "https://whc.unesco.org/en/tentativelists/5894/"
+  - "https://karnatakatourism.org/en/destinations/melukote/"
+  - "https://karnatakatourism.org/en/experiences/vairamudi-festival/"
+  - "https://timesofindia.indiatimes.com/astrology/horoscope/srirangam-mohini-alankaram-today-vaikunta-ekadasi-tithi-starts-tonight-at-1009-pm/articleshow/136828156.cms"
+  - "https://karnatakatourism.org/en/events/udupi-paryaya-festival/"
+  - "https://shrikrishnamatha.org/history"
 ---
 
 # Calendarios y festividades del mundo
@@ -981,6 +987,12 @@ En los calendarios del [[hinduismo|hinduismo]], el *tithi* es una unidad definid
 
 [[hinduismo/fundamentos/hinduismo-clasico|Hinduismo clásico]] compara cómputos conservados en la carta de Pune y en la inscripción del templo solar de Mandsaur. Distingue la fecha consignada para una donación o reparación de las fechas que ordenan una secuencia ritual. [314, 383, 384, 385]
 
+### Recitación tamil, Vairamudi y Paryaya
+
+[[sri-vaishnavismo|Sri vaishnavismo]] cuenta con ciclos de recitación y festividades propias de sus templos, como Adhyayana Utsavam en Srirangam y Vairamudi en Melukote. Los calendarios concretos dependen del santuario. [402, 403, 404, 405]
+
+[[dvaita|Dvaita vedanta]] tiene en Udupi una institución ritual específica: Paryaya marca la transferencia periódica del servicio y la responsabilidad del templo de Krishna entre los ocho maṭhas. [406, 407]
+
 ### Gaura Purnima y las procesiones de Jagannath
 
 Gaura Purnima, luna llena de Phalguna, recuerda la aparición de Caitanya. [[gaudiya|Vaishnavismo gaudiya]] distingue la fiesta de Mayapur de Janmashtami, centrada en Krishna, y de la fiesta de los carros de Jagannath de Puri. [331, 392, 398, 399]
@@ -1474,3 +1486,9 @@ La proclamación de Ranjit Singh como maharajá en 1801 ofrece un uso político 
 399. Mayapur. [Gaura Purnima](https://mayapur.com/festivals/Gaura-Purnima).
 400. ISKCON. [History, relato institucional](https://iskcon.org/history/).
 401. Dsvyas, Wikimedia Commons. [Fotografía: London Rathayatra.JPG](https://commons.wikimedia.org/wiki/File:London_Rathayatra.JPG).
+402. Permanent Delegation of India to UNESCO. [Sri Ranganathaswamy Temple, Srirangam (lista indicativa)](https://whc.unesco.org/en/tentativelists/5894/).
+403. Karnataka Tourism. [Melukote: Cheluvanarayana Swamy Temple](https://karnatakatourism.org/en/destinations/melukote/).
+404. Karnataka Tourism. [Vairamudi Festival](https://karnatakatourism.org/en/experiences/vairamudi-festival/).
+405. Times of India. [Adhyayana Utsavam y Araiyar Sevai, Srirangam](https://timesofindia.indiatimes.com/astrology/horoscope/srirangam-mohini-alankaram-today-vaikunta-ekadasi-tithi-starts-tonight-at-1009-pm/articleshow/136828156.cms).
+406. Karnataka Tourism. [Udupi Paryaya Festival](https://karnatakatourism.org/en/events/udupi-paryaya-festival/).
+407. Udupi Shri Krishna Matha. [Historia institucional y los ocho mathas](https://shrikrishnamatha.org/history).

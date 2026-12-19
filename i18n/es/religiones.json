@@ -2344,13 +2344,13 @@
  },
  "sri-vaishnavismo": {
   "nombre": "Sri vaishnavismo",
-  "alias": [],
-  "resumen": "Tradición de Ramanuja, que une devoción y no dualismo cualificado."
+  "alias": ["Sri Vaishnavism", "Śrīvaiṣṇavismo", "Srivaishnavismo", "Ramanuja", "Rāmānuja", "Vishishtadvaita", "Viśiṣṭādvaita", "Vadakalai", "Tenkalai"],
+  "resumen": "Tradición vaishnava del sur de India que reúne la poesía tamil de los alvars, la filosofía de Ramanuja, la devoción a Narayana y Sri, y la entrega a la gracia divina."
  },
  "dvaita": {
   "nombre": "Dvaita vedanta",
-  "alias": [],
-  "resumen": "Escuela dualista de Madhva: Dios y las almas son eternamente distintos."
+  "alias": ["Dvaita", "Dvaita Vedānta", "Madhva", "Madhvacharya", "Anandatirtha", "Tattvavada", "Tattvavāda", "Madhva Vedanta", "Panchabheda"],
+  "resumen": "Escuela vedántica vinculada a Madhva que sostiene la distinción real entre Vishnu, las almas y el mundo, articulada en cinco diferencias, una epistemología realista y la devoción."
  },
  "varkari": {
   "nombre": "Tradición varkari",

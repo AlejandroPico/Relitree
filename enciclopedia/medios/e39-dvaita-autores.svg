@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="394" viewBox="0 0 960 394" role="img" aria-labelledby="tit desc">
+<title id="tit">Una tradición de argumentación continua</title><desc id="desc">Autores y obras que muestran continuidad y nuevas controversias</desc>
+<rect width="960" height="394" fill="#faf8f2"/>
+<text x="36" y="49" font-family="Georgia, serif" font-size="30" font-weight="400" fill="#935b2e">Una tradición de argumentación continua</text>
+<path d="M36 74L924 74" stroke="#935b2e" stroke-width="2"/>
+<text x="36" y="106" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#935b2e">SIGLO XIII</text>
+<text x="290" y="106" font-family="Georgia, serif" font-size="22" font-weight="400" fill="#202b32">Madhva</text>
+<text x="290" y="134" font-family="Arial, sans-serif" font-size="18" font-weight="400" fill="#384851">Brahmasutrabhashya y Anuvyakhyana.</text>
+<text x="36" y="181" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#935b2e">SIGLO XIV</text>
+<text x="290" y="181" font-family="Georgia, serif" font-size="22" font-weight="400" fill="#202b32">Jayatirtha</text>
+<text x="290" y="209" font-family="Arial, sans-serif" font-size="18" font-weight="400" fill="#384851">Nyayasudha y Tattvaprakashika.</text>
+<text x="36" y="256" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#935b2e">SIGLOS XV–XVI</text>
+<text x="290" y="256" font-family="Georgia, serif" font-size="22" font-weight="400" fill="#202b32">Vyasatirtha</text>
+<text x="290" y="284" font-family="Arial, sans-serif" font-size="18" font-weight="400" fill="#384851">Nyayamrita y Tarkatandava.</text>
+<text x="36" y="331" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#935b2e">SIGLOS XVI–XVII</text>
+<text x="290" y="331" font-family="Georgia, serif" font-size="22" font-weight="400" fill="#202b32">Comentaristas posteriores</text>
+<text x="290" y="359" font-family="Arial, sans-serif" font-size="18" font-weight="400" fill="#384851">Nuevas respuestas y expansión de instituciones.</text>
+<path d="M265 100L265 325" stroke="#935b2e" stroke-width="2"/>
+<circle cx="265" cy="100" r="6" fill="#935b2e" stroke="#faf8f2" stroke-width="2"/>
+<circle cx="265" cy="175" r="6" fill="#935b2e" stroke="#faf8f2" stroke-width="2"/>
+<circle cx="265" cy="250" r="6" fill="#935b2e" stroke="#faf8f2" stroke-width="2"/>
+<circle cx="265" cy="325" r="6" fill="#935b2e" stroke="#faf8f2" stroke-width="2"/>
+</svg>

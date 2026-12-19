@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 7274
+palabras: 7340
 fuentes:
   - "https://fid4sa-repository.ub.uni-heidelberg.de/110/1/VedicCanon_1997.pdf"
   - "https://ich.unesco.org/en/RL/vedic-chanting-00062"
@@ -562,6 +562,12 @@ fuentes:
   - "https://opensquare.nyupress.org/books/9780814769072/"
   - "https://www.iskconcp.org/history/"
   - "https://gbc.iskcon.org/new-child-protection-policies-approved-by-iskcon-authorities/"
+  - "https://press.uchicago.edu/ucp/books/book/chicago/T/bo3630033.html"
+  - "https://www.routledge.com/self-surrender-prapatti-to-god-in-shrivaishnavism-tamil-cats-or-sanskrit/raman/p/book/9780415391856"
+  - "https://search.worldcat.org/title/The-Srivaisava-theological-dispute-%3A-Maavaamamuni-and-Vedanta-Desika/oclc/19920204"
+  - "https://www.routledge.com/An-Introduction-to-Madhva-Vedanta/Sarma/p/book/9781315262666"
+  - "https://www.ucpress.edu/books/polemics-and-patronage-in-the-city-of-victory/paper"
+  - "https://www.tandfonline.com/doi/full/10.1080/19472498.2014.969014"
 ---
 
 # Historia del estudio de las religiones
@@ -1143,6 +1149,12 @@ La edición crítica del [[hinduismo/fundamentos/mahabharata-y-bhagavad-gita|Mah
 ## Testimonios, categorías y comparaciones en el hinduismo
 
 La edición crítica de [[hinduismo/fundamentos/el-ramayana|El Ramayana]], los manuscritos de [[hinduismo/fundamentos/los-puranas|Los Puranas]] y las fuentes de [[hinduismo/fundamentos/castas-y-varnas|Castas y varnas]] ilustran tres problemas de método. Una variante textual depende de su testimonio. Un pasaje de una compilación necesita fecharse por separado. Una regla jerárquica se coteja con archivos y experiencias situadas para valorar sus efectos históricos. [410, 411, 412, 413, 414, 415]
+
+### Historia de las escuelas vedánticas
+
+Los estudios de John Carman, Vasudha Narayanan, Srilata Raman y Patricia Mumme permiten distinguir los textos tamiles, la teología de Ramanuja y la formación posterior de distintas líneas dentro del [[sri-vaishnavismo|Sri vaishnavismo]]. [541, 542, 543]
+
+En [[dvaita|Dvaita vedanta]], Deepak Sarma estudia los problemas filosóficos y epistemológicos de Madhva, mientras Valerie Stoker analiza el patronazgo y la producción intelectual de Vyasatirtha en Vijayanagara. Son enfoques complementarios, no simples biografías devocionales. [544, 545, 546]
 
 ### Hagiografía, genealogía y estudio de una asociación moderna
 
@@ -1779,3 +1791,9 @@ El estudio del [[sijismo/estudios/el-guru-granth-sahib|Gurú Granth Sahib]] ampl
 538. E. Burke Rochford Jr. [Hare Krishna Transformed (2007), acceso abierto](https://opensquare.nyupress.org/books/9780814769072/).
 539. ISKCON Child Protection Office. [History](https://www.iskconcp.org/history/).
 540. Governing Body Commission. [New Child Protection Policies Approved by ISKCON Authorities](https://gbc.iskcon.org/new-child-protection-policies-approved-by-iskcon-authorities/).
+541. John B. Carman y Vasudha Narayanan. [The Tamil Veda: Pillan's Interpretation of the Tiruvaymoli (1989)](https://press.uchicago.edu/ucp/books/book/chicago/T/bo3630033.html).
+542. Srilata Raman. [Self-Surrender (prapatti) to God in Shrivaishnavism (2007)](https://www.routledge.com/self-surrender-prapatti-to-god-in-shrivaishnavism-tamil-cats-or-sanskrit/raman/p/book/9780415391856).
+543. Patricia Y. Mumme. [The Śrīvaiṣṇava Theological Dispute: Maṇavāḷamāmuni and Vedānta Deśika (1988)](https://search.worldcat.org/title/The-Srivaisava-theological-dispute-%3A-Maavaamamuni-and-Vedanta-Desika/oclc/19920204).
+544. Deepak Sarma. [An Introduction to Madhva Vedanta (2003)](https://www.routledge.com/An-Introduction-to-Madhva-Vedanta/Sarma/p/book/9781315262666).
+545. Valerie Stoker. [Polemics and Patronage in the City of Victory: Vyasatirtha, Hindu Sectarianism and the Sixteenth-Century Vijayanagara Court (2016)](https://www.ucpress.edu/books/polemics-and-patronage-in-the-city-of-victory/paper).
+546. Valerie Stoker. [Darbār, maṭha, devasthānam: the politics of intellectual commitment and religious organization in sixteenth-century South India](https://www.tandfonline.com/doi/full/10.1080/19472498.2014.969014).

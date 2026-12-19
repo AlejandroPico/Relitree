@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 7269
+palabras: 7349
 fuentes:
   - "https://academic.oup.com/book/50014/chapter-abstract/422709244"
   - "https://gretil.sub.uni-goettingen.de/gretil.htm"
@@ -451,6 +451,15 @@ fuentes:
   - "https://academic.oup.com/reference/62357/reference-article-abstract/554511045"
   - "https://opensquare.nyupress.org/books/9780814769072/"
   - "https://commons.wikimedia.org/wiki/File:1972_England_Hare_Krishna.jpg"
+  - "https://www.routledge.com/self-surrender-prapatti-to-god-in-shrivaishnavism-tamil-cats-or-sanskrit/raman/p/book/9780415391856"
+  - "https://search.worldcat.org/title/The-Srivaisava-theological-dispute-%3A-Maavaamamuni-and-Vedanta-Desika/oclc/19920204"
+  - "https://onlinelibrary.wiley.com/doi/10.1002/9781119144892.ch12"
+  - "https://whc.unesco.org/en/tentativelists/5894/"
+  - "https://commons.wikimedia.org/wiki/File:Srirangam_Temple_Gopuram_View.jpg"
+  - "https://iep.utm.edu/madhva/"
+  - "https://shrikrishnamatha.org/history"
+  - "https://www.udupitourism.com/explore/heritage/sri-krishna-temple-udupi/"
+  - "https://commons.wikimedia.org/wiki/File:Kanakana_kindi,_Udupi.jpg"
 ---
 
 # Simbología religiosa comparada
@@ -1035,6 +1044,12 @@ El *vajra* identifica la victoria de [[hinduismo/deidades-ii/indra-y-los-dioses-
 
 Los relieves de Varāha en Udayagiri y del templo de Deogarh permiten estudiar cómo cambia una imagen al pasar de un abrigo tallado en roca a los muros de un santuario exento. [[hinduismo/fundamentos/hinduismo-clasico|Hinduismo clásico]] presenta ambos conjuntos y sus referencias visuales. [414, 415, 416, 417]
 
+## Narayana, Sri y las devociones de Udupi
+
+[[sri-vaishnavismo|Sri vaishnavismo]] otorga especial relevancia a Sri (Lakshmi) en su relación con Narayana, a los signos del linaje y a las imágenes de culto. La arquitectura de Srirangam muestra la escala espacial del culto y las procesiones, no solo el simbolismo de una imagen aislada. [438, 439, 440, 441, 442]
+
+En [[dvaita|Dvaita vedanta]], Vishnu es el único ser absolutamente independiente. La tradición cultual de Udupi gira en torno a Krishna; la ventana asociada a Kanakadasa recuerda un relato religioso de devoción y acceso al culto. [443, 444, 445, 446]
+
 ## Radha-Krishna, Gaura y los signos de culto
 
 En [[gaudiya|Vaishnavismo gaudiya]], la figura de Krishna flautista con Radha tiene relación con el amor de Vraja; la representación de Caitanya como Gaura alude a su apariencia dorada y a la transmisión del saṅkīrtana. Una imagen de culto de Mayapur fotografiada en 2012 permite examinar los adornos y flores de Caitanya. [428, 432, 433, 434]
@@ -1543,3 +1558,12 @@ En [[sijismo/estudios/practicas-y-festividades-sijs|Prácticas y festividades si
 435. Kenneth R. Valpey. [International Society for Krishna Consciousness, Oxford Bibliographies](https://academic.oup.com/reference/62357/reference-article-abstract/554511045).
 436. E. Burke Rochford Jr. [Hare Krishna Transformed (2007), acceso abierto](https://opensquare.nyupress.org/books/9780814769072/).
 437. Monster4711, Wikimedia Commons. [Fotografía: 1972 England Hare Krishna.jpg](https://commons.wikimedia.org/wiki/File:1972_England_Hare_Krishna.jpg).
+438. Srilata Raman. [Self-Surrender (prapatti) to God in Shrivaishnavism (2007)](https://www.routledge.com/self-surrender-prapatti-to-god-in-shrivaishnavism-tamil-cats-or-sanskrit/raman/p/book/9780415391856).
+439. Patricia Y. Mumme. [The Śrīvaiṣṇava Theological Dispute: Maṇavāḷamāmuni and Vedānta Deśika (1988)](https://search.worldcat.org/title/The-Srivaisava-theological-dispute-%3A-Maavaamamuni-and-Vedanta-Desika/oclc/19920204).
+440. Gérard Colas. [History of Vaiṣṇava Traditions, The Blackwell Companion to Hinduism](https://onlinelibrary.wiley.com/doi/10.1002/9781119144892.ch12).
+441. Permanent Delegation of India to UNESCO. [Sri Ranganathaswamy Temple, Srirangam (lista indicativa)](https://whc.unesco.org/en/tentativelists/5894/).
+442. Writer hit, Wikimedia Commons. [Fotografía de Srirangam Temple Gopuram View](https://commons.wikimedia.org/wiki/File:Srirangam_Temple_Gopuram_View.jpg).
+443. Deepak Sarma. [Madhva, Internet Encyclopedia of Philosophy](https://iep.utm.edu/madhva/).
+444. Udupi Shri Krishna Matha. [Historia institucional y los ocho mathas](https://shrikrishnamatha.org/history).
+445. Udupi Tourism. [Sri Krishna Temple, Udupi y Kanakana Kindi](https://www.udupitourism.com/explore/heritage/sri-krishna-temple-udupi/).
+446. Masruby123, Wikimedia Commons. [Fotografía de Kanakana kindi, Udupi](https://commons.wikimedia.org/wiki/File:Kanakana_kindi,_Udupi.jpg).

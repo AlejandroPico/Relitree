@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 7714
+palabras: 7795
 fuentes:
   - "https://obnb.uk/p16707532-the-rigveda-the-earliest-religious-poetry-of-india"
   - "https://fid4sa-repository.ub.uni-heidelberg.de/110/1/VedicCanon_1997.pdf"
@@ -482,6 +482,15 @@ fuentes:
   - "https://iskcon.org/history/"
   - "https://vedabase.io/en/library/bg/"
   - "https://vedabase.io/en/library/sb/"
+  - "https://academic.oup.com/reference/62357/reference-article-abstract/554516782"
+  - "https://iep.utm.edu/ramanuja/"
+  - "https://ebooks.inflibnet.ac.in/icp03/chapter/visistadvaita/"
+  - "https://press.uchicago.edu/ucp/books/book/chicago/T/bo3630033.html"
+  - "https://www.ramanuja.org/sri/web/sribhashyaOverview"
+  - "https://iep.utm.edu/madhva/"
+  - "https://www.routledge.com/An-Introduction-to-Madhva-Vedanta/Sarma/p/book/9781315262666"
+  - "https://betaportal.textgrid.d.sub.uni-goettingen.de/browse/49nt3.0"
+  - "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/6_sastra/3_phil/vedanta/nysu__1u.htm"
 ---
 
 # Textos sagrados del mundo comparados
@@ -1104,6 +1113,12 @@ Los himnos a [[hinduismo/deidades-ii/indra-y-los-dioses-vedicos|Indra]] recuerda
 
 [[hinduismo/fundamentos/hinduismo-clasico|Hinduismo clásico]] sitúa la Bhagavad Gita dentro del Mahābhārata y distingue la fecha de un episodio, el trabajo de una edición crítica y la transmisión de las versiones del texto. [368, 369, 441]
 
+## Dos lecturas vedánticas de las escrituras
+
+[[sri-vaishnavismo|Sri vaishnavismo]] vincula el estudio de las Upanishads, la Bhagavad Gita y los Brahma Sutras con los himnos tamiles de los alvars. El Śrībhāṣya de Ramanuja constituye una interpretación de los sutras que desarrolla la unidad de Brahman con distinciones reales. [467, 468, 469, 470, 471]
+
+[[dvaita|Dvaita vedanta]] comparte el estudio de esos textos, pero los interpreta defendiendo la diferencia real entre Vishnu, el mundo y las almas. El Anuvyākhyāna de Madhva y la Nyāyasudhā de Jayatirtha son dos eslabones de la elaboración filosófica del linaje. [472, 473, 474, 475]
+
 ## Canon gaudiya y traducciones de Prabhupada
 
 Los seis *Sandarbhas* de Jiva Gosvami organizan la lectura del Bhagavata Purana desde los medios de conocer hasta el amor devocional. El *Caitanya-caritamrita* de Krishna Dasa Kaviraja integra memoria de Caitanya y elaboración teológica en bengalí y sánscrito. [[gaudiya|Vaishnavismo gaudiya]] distingue la hagiografía y el tratado. [459, 460, 461, 462]
@@ -1638,3 +1653,12 @@ Durante [[sijismo/estudios/el-imperio-sij|el Imperio sij]], el patronazgo del Ha
 464. ISKCON. [History, relato institucional](https://iskcon.org/history/).
 465. A. C. Bhaktivedanta Swami Prabhupāda / BBT. [Bhagavad-gītā As It Is, edición confesional](https://vedabase.io/en/library/bg/).
 466. A. C. Bhaktivedanta Swami Prabhupāda / BBT. [Śrīmad-Bhāgavatam, edición y comentario](https://vedabase.io/en/library/sb/).
+467. Martin Ganeri. [Ramanuja, Oxford Bibliographies in Hinduism](https://academic.oup.com/reference/62357/reference-article-abstract/554516782).
+468. Shyam Ranganathan. [Ramanuja, Internet Encyclopedia of Philosophy](https://iep.utm.edu/ramanuja/).
+469. INFLIBNET Centre. [Viśiṣṭādvaita, Indian Religion and Philosophy](https://ebooks.inflibnet.ac.in/icp03/chapter/visistadvaita/).
+470. John B. Carman y Vasudha Narayanan. [The Tamil Veda: Pillan's Interpretation of the Tiruvaymoli (1989)](https://press.uchicago.edu/ucp/books/book/chicago/T/bo3630033.html).
+471. Ramanuja.org. [Sribhashya: An Introduction, introducción confesional](https://www.ramanuja.org/sri/web/sribhashyaOverview).
+472. Deepak Sarma. [Madhva, Internet Encyclopedia of Philosophy](https://iep.utm.edu/madhva/).
+473. Deepak Sarma. [An Introduction to Madhva Vedanta (2003)](https://www.routledge.com/An-Introduction-to-Madhva-Vedanta/Sarma/p/book/9781315262666).
+474. Madhva. [Anuvyākhyāna, edición digital GRETIL/TextGrid](https://betaportal.textgrid.d.sub.uni-goettingen.de/browse/49nt3.0).
+475. Jayatirtha. [Nyāyasudhā, edición digital GRETIL, capítulo 1](https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/6_sastra/3_phil/vedanta/nysu__1u.htm).

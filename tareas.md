@@ -4,6 +4,12 @@ El registro de entregas recoge el trabajo incorporado. Las fases pendientes deta
 
 ## Registro de entregas
 
+- [x] Relitree 1.8.77. Entrega 39.4, con [Sri vaishnavismo](enciclopedia/es/religiones/sri-vaishnavismo.md) y [Dvaita vedanta](enciclopedia/es/religiones/dvaita.md). Ocho de doce fichas de E39, 22.923 palabras de cuerpo nuevas, 10 fotografías y 10 esquemas.
+  - E01, textos y símbolos. Canon tamil, comentarios vedánticos, Narayana, Sri y Krishna de Udupi.
+  - E01, calendario y mapa. Vairamudi, Paryaya, templos del sur de India y maṭhas.
+  - E01, historiografía y glosario. Estudios de Ramanuja y Madhva, viśiṣṭādvaita, prapatti, tattvavāda y pañcabheda.
+  - La siguiente ficha es Tradición ramanandi.
+
 - [x] Relitree 1.8.76. Entrega 39.3, con [Vaishnavismo gaudiya](enciclopedia/es/religiones/gaudiya.md) y [Hare Krishna (ISKCON)](enciclopedia/es/religiones/iskcon.md). Seis de doce fichas de E39, 21.597 palabras de cuerpo nuevas, 9 fotografías y 11 esquemas.
   - E01, textos y símbolos. Canon de Caitanya, Sandarbhas, traducciones de Prabhupada y signos de culto gaudiyas.
   - E01, calendario y mapa. Gaura Purnima, Ratha Yatra, linajes históricos y centros internacionales de ISKCON.

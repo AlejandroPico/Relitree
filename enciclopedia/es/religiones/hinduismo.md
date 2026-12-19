@@ -1,7 +1,7 @@
 ---
 estado: completo
 fase: E34
-palabras: 11018
+palabras: 11059
 titulo_indice: Hinduismo
 ficha_resumen: {"Atlas": "Hinduismo clásico y continuidad por épocas", "Marco histórico": "Subcontinente indio y redes regionales y transnacionales", "Textos": "Vedas, Upanishads, epopeyas, Puranas y tradiciones de culto", "Formas de práctica": "Ritual doméstico y de templo, peregrinación, yoga y devoción", "Afiliación mundial": "Cerca de 1.200 millones en 2020, según Pew Research Center"}
 fuentes:
@@ -155,6 +155,12 @@ fuentes:
   - "https://www.routledge.com/The-Chaitanya-Vaishnava-Vedanta-of-Jiva-Gosvami-When-Knowledge-Meets-Devotion/Gupta/p/book/9780203500682"
   - "https://academic.oup.com/reference/62357/reference-article-abstract/554511045"
   - "https://opensquare.nyupress.org/books/9780814769072/"
+  - "https://academic.oup.com/reference/62357/reference-article-abstract/554516782"
+  - "https://ebooks.inflibnet.ac.in/icp03/chapter/visistadvaita/"
+  - "https://press.uchicago.edu/ucp/books/book/chicago/T/bo3630033.html"
+  - "https://iep.utm.edu/madhva/"
+  - "https://www.routledge.com/An-Introduction-to-Madhva-Vedanta/Sarma/p/book/9781315262666"
+  - "https://shrikrishnamatha.org/history"
 ---
 
 # El hinduismo por épocas
@@ -492,6 +498,8 @@ El [[bhakti|Movimiento bhakti]] reúne testimonios del desarrollo de la devoció
 
 El [[gaudiya|Vaishnavismo gaudiya]] desarrolla la teología de Radha y Krishna, los maestros de Vrindavan, el canto de los nombres y los linajes de Caitanya. [[iskcon|Hare Krishna (ISKCON)]] estudia una de sus ramas contemporáneas, con el proyecto editorial de Prabhupada, la expansión internacional y las reformas de su organización. [146, 147, 148, 149, 150]
 
+El [[sri-vaishnavismo|Sri vaishnavismo]] estudia la síntesis de Ramanuja, los alvars y las instituciones de culto a Narayana y Sri. [[dvaita|Dvaita vedanta]] aborda el pluralismo realista de Madhva, su crítica de la identidad absoluta y la organización de los maṭhas de Udupi. [38, 151, 152, 153, 154, 155, 156]
+
 ## Deidades hindúes (I)
 
 [[hinduismo/deidades-i/brahma-y-sarasvati|Brahma y Sarasvati]] reúne los relatos de creación y la relación de Sarasvatī con el río, la palabra y el aprendizaje. [[hinduismo/deidades-i/vishnu-y-lakshmi|Vishnu y Lakshmi]] presenta sus manifestaciones, imágenes y cultos de templo y hogar. [[hinduismo/deidades-i/shiva-y-parvati|Shiva y Parvati]] sigue la ascesis, el matrimonio, las formas de la Diosa y las imágenes que reúnen a la pareja. [53, 54, 55, 56, 57, 58]
@@ -660,3 +668,9 @@ El [[gaudiya|Vaishnavismo gaudiya]] desarrolla la teología de Radha y Krishna, 
 148. Ravi M. Gupta. [The Chaitanya Vaishnava Vedanta of Jiva Gosvami](https://www.routledge.com/The-Chaitanya-Vaishnava-Vedanta-of-Jiva-Gosvami-When-Knowledge-Meets-Devotion/Gupta/p/book/9780203500682).
 149. Kenneth R. Valpey. [International Society for Krishna Consciousness, Oxford Bibliographies](https://academic.oup.com/reference/62357/reference-article-abstract/554511045).
 150. E. Burke Rochford Jr. [Hare Krishna Transformed (2007), acceso abierto](https://opensquare.nyupress.org/books/9780814769072/).
+151. Martin Ganeri. [Ramanuja, Oxford Bibliographies in Hinduism](https://academic.oup.com/reference/62357/reference-article-abstract/554516782).
+152. INFLIBNET Centre. [Viśiṣṭādvaita, Indian Religion and Philosophy](https://ebooks.inflibnet.ac.in/icp03/chapter/visistadvaita/).
+153. John B. Carman y Vasudha Narayanan. [The Tamil Veda: Pillan's Interpretation of the Tiruvaymoli (1989)](https://press.uchicago.edu/ucp/books/book/chicago/T/bo3630033.html).
+154. Deepak Sarma. [Madhva, Internet Encyclopedia of Philosophy](https://iep.utm.edu/madhva/).
+155. Deepak Sarma. [An Introduction to Madhva Vedanta (2003)](https://www.routledge.com/An-Introduction-to-Madhva-Vedanta/Sarma/p/book/9781315262666).
+156. Udupi Shri Krishna Matha. [Historia institucional y los ocho mathas](https://shrikrishnamatha.org/history).
