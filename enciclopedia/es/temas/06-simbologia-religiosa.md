@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 8651
+palabras: 8738
 fuentes:
   - "https://academic.oup.com/book/50014/chapter-abstract/422709244"
   - "https://gretil.sub.uni-goettingen.de/gretil.htm"
@@ -533,6 +533,9 @@ fuentes:
   - "https://jainpedia.org/article/themes/principles/holy-symbols/emblems-of-the-24-jinas/"
   - "https://hasp.ub.uni-heidelberg.de/catalog/view/1363/2333/109137#page=2"
   - "https://www.metmuseum.org/essays/jain-sculpture"
+  - "https://www.metmuseum.org/pt/exhibitions/bodhisattvas-wisdom-compassion-power"
+  - "https://www.bl.uk/stories/blogs/posts/28-buddhas"
+  - "https://www.metmuseum.org/art/collection/search/854905"
 ---
 
 # Simbología religiosa comparada
@@ -1239,6 +1242,10 @@ El Dhammacakkappavattana Sutta vincula la puesta en movimiento de la rueda con e
 
 Los veinticuatro maestros del ciclo presente se distinguen en el arte por sus emblemas o lanchanas: toro de Rishabha, caracola de Nemi, serpiente de Parshva y león de Mahavira, entre otros. Los repertorios pueden variar entre digambaras y svetambaras: por ejemplo Shitala (shrivatsa o árbol), Ara (nandyavarta o pez) y Ananta (ave de presa u oso). No debe identificarse una figura sin signo o inscripción por analogía superficial. La esvástica de Suparshva y la esvástica auspiciosa jainista tienen significados religiosos indios antiguos. Véase [[jainismo/figuras/tirthankaras|Los veinticuatro tirthankaras]]. [518, 519, 520]
 
+## Bodhisattvas, árboles de despertar y símbolos mauryas
+
+En [[budismo/figuras/bodhisattvas|Bodhisattvas]] se explican el loto y las múltiples formas de Avalokiteshvara, espada y libro de Manjushri, vajra de Vajrapani, bastón de Jizo y distintas iconografías de Maitreya y Tara. Los atributos deben interpretarse con su contexto y no como identificadores universales. [[budismo/figuras/budas-pasado-futuro|Budas del pasado y del futuro]] diferencia las listas de veintiocho, siete y cinco Budas del ciclo presente de las familias de cinco Tathagatas. [[budismo/historia/ashoka|Ashoka]] distingue el capitel conservado de Sarnath de la reconstrucción de su rueda superior y de los usos modernos del emblema. [513, 521, 522, 523]
+
 ## Fuentes
 
 - The Metropolitan Museum of Art. [The Art of South and Southeast Asia: A Resource for Educators](https://resources.metmuseum.org/resources/metpublications/pdf/The_Art_of_South_and_Southeast_Asia_A_Resource_for_Educators.pdf). Apartados de iconografía budista.
@@ -1790,3 +1797,6 @@ Los veinticuatro maestros del ciclo presente se distinguen en el arte por sus em
 518. [JAINpedia, Emblems of the 24 Jinas](https://jainpedia.org/article/themes/principles/holy-symbols/emblems-of-the-24-jinas/).
 519. [Heidelberg Asian Studies Publishing, Jaina Temple Architecture, apéndice de emblemas](https://hasp.ub.uni-heidelberg.de/catalog/view/1363/2333/109137#page=2).
 520. [Metropolitan Museum of Art, Jain Sculpture](https://www.metmuseum.org/essays/jain-sculpture).
+521. [The Metropolitan Museum of Art, Bodhisattvas: Wisdom, Compassion, and Power](https://www.metmuseum.org/pt/exhibitions/bodhisattvas-wisdom-compassion-power).
+522. [British Library, 28 Buddhas, manuscritos birmanos ilustrados](https://www.bl.uk/stories/blogs/posts/28-buddhas).
+523. [The Metropolitan Museum of Art, The Transcendent Buddha Akshobhya, conjunto de cinco Budas](https://www.metmuseum.org/art/collection/search/854905).

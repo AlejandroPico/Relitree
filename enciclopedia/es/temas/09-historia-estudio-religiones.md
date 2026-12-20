@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 8659
+palabras: 8755
 fuentes:
   - "https://fid4sa-repository.ub.uni-heidelberg.de/110/1/VedicCanon_1997.pdf"
   - "https://ich.unesco.org/en/RL/vedic-chanting-00062"
@@ -665,6 +665,11 @@ fuentes:
   - "https://www.metmuseum.org/art/collection/search/38574"
   - "https://jainpedia.org/manuscript/ras-todms34-049/"
   - "https://jainpedia.org/article/themes/people/jina/parsva/"
+  - "https://suttacentral.net/edition/pli-tv-vi/brahmali/bu-vb-2-introduction/kd-2-introduction"
+  - "https://mahavamsa.org/mahavamsa/original-version/05-third-council/"
+  - "https://accesstoinsight.org/lib/authors/dhammika/wheel386"
+  - "https://press.princeton.edu/books/paperback/9780691605074/the-legend-of-king-asoka"
+  - "https://www.iranicaonline.org/articles/kandahar-pre-islamic-monuments-and-remains/"
 ---
 
 # Historia del estudio de las religiones
@@ -1387,6 +1392,10 @@ Los estudios [[budismo/fundamentos/vida-del-buda|La vida del Buda]], [[budismo/t
 
 Los 24 tirthankaras de la fase presente no forman una cronología histórica de reinos documentados. Mahavira se sitúa hacia el siglo V a. C. según la investigación; las fechas tradicionales 599–527 a. C. se presentan como tales. Parshva es una figura probablemente histórica con cronología incierta. MN 56 conserva un punto de vista externo de la tradición budista acerca de Nigantha Nataputta; los folios iluminados del Kalpa Sutra y las esculturas medievales documentan recepciones posteriores. Los estudios [[jainismo/figuras/mahavira|Mahavira]] y [[jainismo/figuras/tirthankaras|Los veinticuatro tirthankaras]] diferencian estos niveles de evidencia. [643, 644, 645, 646]
 
+## Concilios y realeza maurya: naturaleza de la evidencia
+
+[[budismo/historia/concilios|Los concilios budistas]] separa los relatos de diferentes Vinayas, las crónicas insulares, las tradiciones septentrionales y los testimonios monumentales modernos. Los dos cuartos concilios de Sri Lanka y Cachemira corresponden a tradiciones de numeración distintas. [[budismo/historia/ashoka|Ashoka]] distingue el programa epigráfico contemporáneo de dhamma, la tradición del tercer concilio y las leyendas del Ashokavadana; la inscripción de Nigali Sagar testimonia veneración de un Buda anterior, no su biografía histórica. Los edictos en escrituras brahmi y kharoshthi y los testimonios griegos y arameos exigen cotejo lingüístico. La inscripción directa no acredita automáticamente los episodios narrativos que no menciona. [647, 648, 649, 650, 651]
+
 ## Fuentes
 
 - Talal Asad. [Genealogies of Religion](https://www.press.jhu.edu/books/title/1644/genealogies-religion). Johns Hopkins University Press, 1993.
@@ -2070,3 +2079,8 @@ Los 24 tirthankaras de la fase presente no forman una cronología histórica de 
 644. [Metropolitan Museum of Art, Jain Svetambara Tirthankara in Meditation](https://www.metmuseum.org/art/collection/search/38574).
 645. [JAINpedia y Royal Asiatic Society, Kalpa-sūtra – section on Mahāvīra](https://jainpedia.org/manuscript/ras-todms34-049/).
 646. [JAINpedia, Pārśva](https://jainpedia.org/article/themes/people/jina/parsva/).
+647. [Bhikkhu Brahmali, introducción a los Khandhakas y comparación de las tradiciones del Vinaya](https://suttacentral.net/edition/pli-tv-vi/brahmali/bu-vb-2-introduction/kd-2-introduction).
+648. [Mahavamsa, capítulo V, Third Council, traducción histórica de Wilhelm Geiger](https://mahavamsa.org/mahavamsa/original-version/05-third-council/).
+649. [S. Dhammika, The Edicts of King Asoka, traducción de las inscripciones](https://accesstoinsight.org/lib/authors/dhammika/wheel386).
+650. [John S. Strong, The Legend of King Asoka, edición y análisis del Ashokavadana, Princeton University Press](https://press.princeton.edu/books/paperback/9780691605074/the-legend-of-king-asoka).
+651. [Encyclopaedia Iranica, Kandahar: pre-Islamic monuments and remains](https://www.iranicaonline.org/articles/kandahar-pre-islamic-monuments-and-remains/).

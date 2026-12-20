@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 8726
+palabras: 8830
 fuentes:
   - "https://fid4sa-repository.ub.uni-heidelberg.de/110/1/VedicCanon_1997.pdf"
   - "https://vedicheritage.gov.in/introduction/"
@@ -613,6 +613,12 @@ fuentes:
   - "https://plato.stanford.edu/entries/jaina-philosophy/"
   - "https://jainpedia.org/article/themes/principles/jain-universe/"
   - "https://jainpedia.org/article/themes/principles/holy-symbols/emblems-of-the-24-jinas/"
+  - "https://suttacentral.net/pli-tv-kd21/en/brahmali"
+  - "https://accesstoinsight.org/lib/authors/dhammika/wheel386"
+  - "https://plato.stanford.edu/entries/shantideva/"
+  - "https://84000.co/translation/toh44-31.pdf"
+  - "https://suttacentral.net/dn26/en/sujato"
+  - "https://www.encyclopediaofbuddhism.org/wiki/Trikaya"
 ---
 
 # Glosario general
@@ -1465,6 +1471,10 @@ En [[gaudiya|Vaishnavismo gaudiya]], **rasa** designa el sabor afectivo de la re
 
 **Jina:** vencedor espiritual. **Tirthankara:** maestro que abre un vado a la emancipación. **Jiva:** alma individual consciente. **Ajiva:** sustancias no vivas. **Pudgala:** materia; el karma se describe en términos de materia sutil. **Asrava** y **bandha:** afluencia y vínculo kármico; **samvara** y **nirjara:** contención y eliminación. **Loka** y **aloka:** espacio cósmico habitado y espacio exterior. **Anekantavada:** doctrina de múltiples aspectos de la realidad, no mera equivalencia de todas las afirmaciones. **Siddha:** alma liberada. Véase [[jainismo/doctrina/cosmologia|Cosmología jainista]]. [592, 593, 594]
 
+## Vocabulario de concilios y figuras budistas
+
+**Sangiti:** recitación concordante. **Dhamma:** enseñanza y verdad en contextos religiosos; en las proclamaciones generales de Ashoka, programa de conducta y convivencia. **Bodhisatta/bodhisattva:** ser orientado al despertar; Gotama antes de la iluminación en fuentes pali, ideal de aspiración al beneficio de los seres en numerosas tradiciones mahayana. **Bhumi:** tierra o nivel de realización. **Paramita:** perfección. **Kappa/kalpa:** unidad cosmológica de duración muy grande, cuyo significado depende del corpus. **Buddhakshetra:** campo de Buda. **Metteyya/Maitreya:** futuro Buda de la secuencia de Gotama. **Trikaya:** dimensiones de la condición de Buda en ciertas enseñanzas mahayana. Véanse [[budismo/historia/concilios|Los concilios budistas]], [[budismo/figuras/bodhisattvas|Bodhisattvas]] y [[budismo/figuras/budas-pasado-futuro|Budas del pasado y del futuro]]. [595, 596, 597, 598, 599, 600]
+
 ## Fuentes
 
 - Relitree. [Guía para agentes y colaboradores](https://github.com/AlejandroPico/Relitree/blob/main/agentes.md).
@@ -2098,3 +2108,9 @@ En [[gaudiya|Vaishnavismo gaudiya]], **rasa** designa el sabor afectivo de la re
 592. [Stanford Encyclopedia of Philosophy, Jaina Philosophy](https://plato.stanford.edu/entries/jaina-philosophy/).
 593. [JAINpedia, Jain universe](https://jainpedia.org/article/themes/principles/jain-universe/).
 594. [JAINpedia, Emblems of the 24 Jinas](https://jainpedia.org/article/themes/principles/holy-symbols/emblems-of-the-24-jinas/).
+595. [Vinaya, Pañcasatikakkhandhaka, recitación de los quinientos, traducción de Bhikkhu Brahmali](https://suttacentral.net/pli-tv-kd21/en/brahmali).
+596. [S. Dhammika, The Edicts of King Asoka, traducción de las inscripciones](https://accesstoinsight.org/lib/authors/dhammika/wheel386).
+597. [Stanford Encyclopedia of Philosophy, Shantideva, ética del bodhisattva, sabiduría y compasión](https://plato.stanford.edu/entries/shantideva/).
+598. [84000, The Ten Bhumis, Dashabhumika, traducción y notas](https://84000.co/translation/toh44-31.pdf).
+599. [Digha Nikaya 26, Chakkavatti Sihanada Sutta, traducción de Bhikkhu Sujato](https://suttacentral.net/dn26/en/sujato).
+600. [Encyclopedia of Buddhism, Trikaya, explicación y bibliografía](https://www.encyclopediaofbuddhism.org/wiki/Trikaya).

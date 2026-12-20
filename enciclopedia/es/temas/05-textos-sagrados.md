@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 9107
+palabras: 9202
 fuentes:
   - "https://obnb.uk/p16707532-the-rigveda-the-earliest-religious-poetry-of-india"
   - "https://fid4sa-repository.ub.uni-heidelberg.de/110/1/VedicCanon_1997.pdf"
@@ -570,6 +570,11 @@ fuentes:
   - "https://jainpedia.org/article/themes/principles/sacred-writings/"
   - "https://jainpedia.org/manuscript/ras-todms34-049/"
   - "https://jainpedia.org/article/themes/principles/jain-universe/writings-on-the-universe/"
+  - "https://suttacentral.net/pli-tv-kd21/en/brahmali"
+  - "https://suttacentral.net/pli-tv-kd22/en/brahmali"
+  - "https://suttacentral.net/dn14/en/sujato"
+  - "https://static.sirimangalo.org/pdf/buddhavamsa.pdf"
+  - "https://accesstoinsight.org/lib/authors/thanissaro/asoka.html"
 ---
 
 # Textos sagrados del mundo comparados
@@ -1310,6 +1315,10 @@ La distinción se desarrolla con el inventario de las tres cestas, los cinco nik
 
 [[jainismo|Jainismo]] distingue las colecciones de Agamas reconocidas por distintos grupos svetambaras y los tratados recibidos por los digambaras. El Tattvartha Sutra ofrece una síntesis doctrinal aceptada por ambas tradiciones, sin borrar las diferencias de comentarios y recensiones. El Kalpa Sutra, con las vidas de jinas, cobra especial importancia en la lectura litúrgica de Paryushana. En [[jainismo/figuras/mahavira|Mahavira]] se explica la diferencia entre fecha de un manuscrito, composición del relato y época del personaje. [555, 556, 557]
 
+## La recitación y los textos de los Budas anteriores
+
+[[budismo/historia/concilios|Los concilios budistas]] distingue recitación oral, controversia disciplinaria, consignación escrita y edición monumental y digital. Los relatos de los quinientos y los setecientos pertenecen al Vinaya; los testimonios de la escritura del canon en Sri Lanka y las recitaciones de Myanmar no deben confundirse con un proceso unitario de creación de todo el canon. El Buddhavamsa y el Mahapadana Sutta ofrecen repertorios distintos de Budas anteriores, examinados en [[budismo/figuras/budas-pasado-futuro|Budas del pasado y del futuro]]. Los edictos de Ashoka constituyen testimonios epigráficos, y la recomendación de lecturas de Bhabru documenta un interés temprano por textos específicos. [558, 559, 560, 561, 562]
+
 ## Fuentes
 
 - UNESCO. [Tradition of Vedic chanting](https://ich.unesco.org/en/RL/vedic-chanting-00062).
@@ -1899,3 +1908,8 @@ La distinción se desarrolla con el inventario de las tres cestas, los cinco nik
 555. [JAINpedia, Sacred writings](https://jainpedia.org/article/themes/principles/sacred-writings/).
 556. [JAINpedia y Royal Asiatic Society, Kalpa-sūtra – section on Mahāvīra](https://jainpedia.org/manuscript/ras-todms34-049/).
 557. [JAINpedia, Writings on the universe](https://jainpedia.org/article/themes/principles/jain-universe/writings-on-the-universe/).
+558. [Vinaya, Pañcasatikakkhandhaka, recitación de los quinientos, traducción de Bhikkhu Brahmali](https://suttacentral.net/pli-tv-kd21/en/brahmali).
+559. [Vinaya, Sattasatikakkhandhaka, recitación de los setecientos, traducción de Bhikkhu Brahmali](https://suttacentral.net/pli-tv-kd22/en/brahmali).
+560. [Digha Nikaya 14, Mahapadana Sutta, traducción de Bhikkhu Sujato](https://suttacentral.net/dn14/en/sujato).
+561. [Richard Morris, The Buddhavamsa, edición del texto pali, Pali Text Society](https://static.sirimangalo.org/pdf/buddhavamsa.pdf).
+562. [Thanissaro Bhikkhu, That the True Dhamma Might Last a Long Time: Readings Selected by King Asoka](https://accesstoinsight.org/lib/authors/thanissaro/asoka.html).

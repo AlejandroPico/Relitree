@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="467" viewBox="0 0 1080 467" role="img" aria-labelledby="title desc"><title id="title">Lenguas y escrituras de los edictos</title><desc id="desc">Prácritos · brahmi: Amplia distribución en el territorio maurya.; Prácritos · kharoshthi: Testimonios noroccidentales.; Griego: Traducción y adaptación de vocabulario ético.; Arameo: Comunicación en contextos de tradición administrativa occidental.</desc><rect width="1080" height="467" fill="#f5f3ed"/><rect width="1080" height="95" fill="#203d46"/>
+<text x="32" y="42" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="31" fill="#fff" font-weight="700">Lenguas y escrituras de los edictos</text>
+<text x="32" y="73" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="20" fill="#d3e6e2">Las grafías no equivalen a lenguas; ejemplos de transmisión regional.</text>
+<rect x="32" y="113" width="500" height="129" rx="5" fill="#dceae6" stroke="#45796f" stroke-width="2"/>
+<text x="47" y="142" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="21" fill="#203d46" font-weight="700">Prácritos · brahmi</text>
+<text x="47" y="171" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="19" fill="#203d46">Amplia distribución en el territorio maurya.</text>
+<rect x="548" y="113" width="500" height="129" rx="5" fill="#dceae6" stroke="#45796f" stroke-width="2"/>
+<text x="563" y="142" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="21" fill="#203d46" font-weight="700">Prácritos · kharoshthi</text>
+<text x="563" y="171" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="19" fill="#203d46">Testimonios noroccidentales.</text>
+<rect x="32" y="258" width="500" height="129" rx="5" fill="#f4e3c9" stroke="#45796f" stroke-width="2"/>
+<text x="47" y="287" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="21" fill="#203d46" font-weight="700">Griego</text>
+<text x="47" y="316" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="19" fill="#203d46">Traducción y adaptación de vocabulario</text>
+<text x="47" y="339" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="19" fill="#203d46">ético.</text>
+<rect x="548" y="258" width="500" height="129" rx="5" fill="#f4e3c9" stroke="#45796f" stroke-width="2"/>
+<text x="563" y="287" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="21" fill="#203d46" font-weight="700">Arameo</text>
+<text x="563" y="316" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="19" fill="#203d46">Comunicación en contextos de tradición</text>
+<text x="563" y="339" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="19" fill="#203d46">administrativa occidental.</text>
+<path d="M32 418H1048" stroke="#90a5a1"/>
+<text x="32" y="446" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#385451">Relitree · Elaboración propia</text>
+</svg>

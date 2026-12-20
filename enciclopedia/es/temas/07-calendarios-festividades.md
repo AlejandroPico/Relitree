@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 8252
+palabras: 8328
 fuentes:
   - "https://books.google.com/books?vid=ISBN0521438780"
   - "https://academic.oup.com/book/36659"
@@ -485,6 +485,8 @@ fuentes:
   - "https://jainpedia.org/article/themes/practices/festivals/paryusan/"
   - "https://jainpedia.org/article/themes/practices/festivals/dasa-laksana-parvan/"
   - "https://jainpedia.org/article/themes/practices/festivals/divali/"
+  - "https://accesstoinsight.org/lib/authors/mahasi/wheel298.html"
+  - "https://suttacentral.net/dn26/en/sujato"
 ---
 
 # Calendarios y festividades del mundo
@@ -1199,6 +1201,10 @@ En muchas comunidades del [[budismo|budismo]] [[theravada|theravada]], Vesak con
 
 Paryushana, de ocho días en el ámbito svetambara, y Dashalakshana, de diez días en el ámbito digambara, intensifican la observancia y la reflexión ética. Diwali conmemora en el jainismo el nirvana de Mahavira; Mahavir Jayanti, su nacimiento. La fecha gregoriana de las fiestas se mueve con el calendario lunisolar, y no permite fechar históricamente los episodios. [[jainismo|Jainismo]] y [[jainismo/figuras/mahavira|Mahavira]] desarrollan el significado de estas conmemoraciones. [472, 473, 474]
 
+## Conmemoración del parinirvana, era budista y expectativas futuras
+
+La celebración del final del sexto concilio en Yangon en 1956 se relacionó con el aniversario de 2.500 años de la era budista de la tradición theravada local. La fecha conmemorativa es un dato moderno verificable, pero no permite deducir sin discusión el año histórico del parinirvana. El DN 26 describe las condiciones cosmológicas de la futura aparición de Metteyya; no ofrece fecha gregoriana. Véanse [[budismo/historia/concilios|Los concilios budistas]] y [[budismo/figuras/budas-pasado-futuro|Budas del pasado y del futuro]]. [475, 476]
+
 ## Fuentes
 
 - U.S. Naval Observatory. [Introduction to Calendars](https://aa.usno.navy.mil/faq/calendars).
@@ -1703,3 +1709,5 @@ Paryushana, de ocho días en el ámbito svetambara, y Dashalakshana, de diez dí
 472. [JAINpedia, Paryuṣaṇ](https://jainpedia.org/article/themes/practices/festivals/paryusan/).
 473. [JAINpedia, Daśa-lakṣaṇa-parvan](https://jainpedia.org/article/themes/practices/festivals/dasa-laksana-parvan/).
 474. [JAINpedia, Dīvālī](https://jainpedia.org/article/themes/practices/festivals/divali/).
+475. [Mahasi Sayadaw, Thoughts on the Dhamma, introducción biográfica y sexto concilio](https://accesstoinsight.org/lib/authors/mahasi/wheel298.html).
+476. [Digha Nikaya 26, Chakkavatti Sihanada Sutta, traducción de Bhikkhu Sujato](https://suttacentral.net/dn26/en/sujato).
