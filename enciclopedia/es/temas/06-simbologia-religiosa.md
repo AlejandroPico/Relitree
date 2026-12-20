@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 8987
+palabras: 9051
 fuentes:
   - "https://academic.oup.com/book/50014/chapter-abstract/422709244"
   - "https://gretil.sub.uni-goettingen.de/gretil.htm"
@@ -552,6 +552,9 @@ fuentes:
   - "https://commons.wikimedia.org/wiki/File:Barabar_caves_inscriptions_of_Ashoka.jpg"
   - "https://www.metmuseum.org/art/collection/search/38574"
   - "https://doi.org/10.7135/UPO9780857289926"
+  - "https://www.metmuseum.org/art/collection/search/39438"
+  - "https://jainpedia.org/article/themes/principles/sects/svetambara-stanaka-vasin/"
+  - "https://jainpedia.org/article/themes/principles/sects/svetambara-terapanthin/"
 ---
 
 # Simbología religiosa comparada
@@ -1278,6 +1281,10 @@ El círculo de pincel enso y los retratos tradicionales de Daruma forman parte d
 
 No existe un símbolo shramánico universal ni una iconografía charvaka verificable. Las imágenes de jina y Buda pertenecen a convenciones de tradiciones específicas. Las inscripciones de Barabar acreditan destinatarios ajivikas de donaciones mauryas; no permiten adjudicar todos los epígrafes del conjunto a la cueva de Lomas Rishi. Véanse [[sramana|Movimientos shramánicos]] y [[charvaka|Charvaka]]. [536, 537, 538, 539]
 
+## Variación iconográfica entre las ramas jainistas
+
+La desnudez de los jinas en imágenes digambaras y la ornamentación de muchas imágenes shvetambaras expresan estilos históricos diferenciados; para clasificar una escultura antigua se examinan también inscripción, procedencia y atributos. La ausencia de imágenes de culto en Sthanakvasi y Terapanth no implica rechazo de los jinas. Véanse [[digambara|Jainismo digambara]] y [[svetambara|Jainismo shvetambara]]; la escobilla y las convenciones del paño bucal varían entre linajes. [529, 538, 540, 541, 542]
+
 ## Fuentes
 
 - The Metropolitan Museum of Art. [The Art of South and Southeast Asia: A Resource for Educators](https://resources.metmuseum.org/resources/metpublications/pdf/The_Art_of_South_and_Southeast_Asia_A_Resource_for_Educators.pdf). Apartados de iconografía budista.
@@ -1848,3 +1855,6 @@ No existe un símbolo shramánico universal ni una iconografía charvaka verific
 537. [Eugen Hultzsch, edición de inscripciones de Ashoka, reproducción epigráfica de las cuevas de Barabar](https://commons.wikimedia.org/wiki/File:Barabar_caves_inscriptions_of_Ashoka.jpg).
 538. [Metropolitan Museum of Art, Jain Svetambara Tirthankara in Meditation](https://www.metmuseum.org/art/collection/search/38574).
 539. [Ramkrishna Bhattacharya, Studies on the Cārvāka/Lokāyata (Anthem, 2011)](https://doi.org/10.7135/UPO9780857289926).
+540. [Metropolitan Museum of Art, Jain Digambara Tirthankara Standing in Kayotsarga Meditation Posture, 1995.423](https://www.metmuseum.org/art/collection/search/39438).
+541. [JAINpedia, Śvetāmbara Sthānaka-vāsin](https://jainpedia.org/article/themes/principles/sects/svetambara-stanaka-vasin/).
+542. [JAINpedia, Śvetāmbara Terāpanthin](https://jainpedia.org/article/themes/principles/sects/svetambara-terapanthin/).

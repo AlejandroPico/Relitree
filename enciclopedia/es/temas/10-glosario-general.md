@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 9129
+palabras: 9200
 fuentes:
   - "https://fid4sa-repository.ub.uni-heidelberg.de/110/1/VedicCanon_1997.pdf"
   - "https://vedicheritage.gov.in/introduction/"
@@ -641,6 +641,13 @@ fuentes:
   - "https://suttacentral.net/dn2/en/sujato"
   - "https://academic.oup.com/book/10893"
   - "https://plato.stanford.edu/entries/perception-india/"
+  - "https://jainpedia.org/article/themes/principles/sects/digambara/"
+  - "https://jainpedia.org/article/themes/principles/sacred-writings/digambara-canon/"
+  - "https://jainpedia.org/glossary/bha%E1%B9%AD%E1%B9%ADaraka/"
+  - "https://jainpedia.org/article/themes/principles/sects/svetambara/"
+  - "https://jainpedia.org/article/themes/people/jina/malli/"
+  - "https://jainpedia.org/article/themes/practices/monks-and-nuns/mendicant-orders/"
+  - "https://jainpedia.org/article/themes/practices/festivals/paryusan/"
 ---
 
 # Glosario general
@@ -1513,6 +1520,10 @@ En [[gaudiya|Vaishnavismo gaudiya]], **rasa** designa el sabor afectivo de la re
 
 **Śramaṇa / samaṇa:** especialista de esfuerzo y renuncia, diversas doctrinas. **Āśrama:** modalidad de vida legitimada en el ámbito brahmánico. **Niyati:** necesidad o destino, central en reconstrucciones de Ajivika. **Akriyāvāda:** posiciones sobre ineficacia moral de la acción. **Lokāyata / Cārvāka:** denominaciones históricas vinculadas al materialismo con sentidos variables. **Pramāṇa:** medio de conocimiento válido; **pratyakṣa:** percepción; **vyāpti:** concomitancia discutida en teorías de inferencia. Véanse [[sramana|Movimientos shramánicos]] y [[charvaka|Charvaka]]. [618, 619, 620, 621, 622]
 
+## Vocabulario de las tradiciones jainistas
+
+**Digambara:** literalmente vestido de espacio; tradición que reconoce la desnudez de los munis plenos. **Śvetāmbara:** vestido de blanco; tradición de renunciantes con prendas regladas. **Bhaṭṭāraka:** autoridad residente digambara, distinta de muni desnudo. **Gaccha:** agrupación o linaje docente shvetambara. **Āgama:** escritura transmitida. **Anuyoga:** modalidad de exposición o clasificación textual. **Pratikramaṇa:** revisión de faltas. **Malli:** jina 19, mujer en la tradición shvetambara y varón en la digambara. Véanse [[digambara|Jainismo digambara]] y [[svetambara|Jainismo shvetambara]]. [623, 624, 625, 626, 627, 628, 629]
+
 ## Fuentes
 
 - Relitree. [Guía para agentes y colaboradores](https://github.com/AlejandroPico/Relitree/blob/main/agentes.md).
@@ -2174,3 +2185,10 @@ En [[gaudiya|Vaishnavismo gaudiya]], **rasa** designa el sabor afectivo de la re
 620. [Dīgha Nikāya 2, Sāmaññaphala Sutta, traducción de Bhikkhu Sujato](https://suttacentral.net/dn2/en/sujato).
 621. [Pradeep P. Gokhale, Lokāyata/Cārvāka: A Philosophical Inquiry (Oxford, 2015)](https://academic.oup.com/book/10893).
 622. [Perceptual Experience and Concepts in Classical Indian Philosophy, Stanford Encyclopedia of Philosophy](https://plato.stanford.edu/entries/perception-india/).
+623. [JAINpedia, Digambara](https://jainpedia.org/article/themes/principles/sects/digambara/).
+624. [JAINpedia, Digambara Canon](https://jainpedia.org/article/themes/principles/sacred-writings/digambara-canon/).
+625. [JAINpedia, Bhaṭṭāraka](https://jainpedia.org/glossary/bha%E1%B9%AD%E1%B9%ADaraka/).
+626. [JAINpedia, Śvetāmbara](https://jainpedia.org/article/themes/principles/sects/svetambara/).
+627. [JAINpedia, Malli](https://jainpedia.org/article/themes/people/jina/malli/).
+628. [JAINpedia, Mendicant Orders](https://jainpedia.org/article/themes/practices/monks-and-nuns/mendicant-orders/).
+629. [JAINpedia, Paryuṣaṇ](https://jainpedia.org/article/themes/practices/festivals/paryusan/).

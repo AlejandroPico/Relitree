@@ -1,5 +1,9 @@
 # Relitree
 
+**Versión 1.8.97**
+
+E44.2: Jainismo digambara y Jainismo shvetambara completados (20.948 palabras de cuerpo, 47 figuras: 18 fotografías/reproducciones acreditadas, con cinco archivos documentales nuevos, y 29 esquemas originales; 52 referencias acumuladas por ficha). E44 alcanza seis de doce entradas completas, incluidas las dos matrices publicadas anteriormente; quedan seis tradiciones pendientes. E42 y E43 siguen cerradas. Jainismo digambara: 10.448 palabras, 9 fotografías/reproducciones, 14 esquemas, 25 fuentes; Jainismo shvetambara: 10.500 palabras, 9 fotografías/reproducciones, 15 esquemas, 27 fuentes. Revisión acumulativa de E01 (05, 06, 07, 08, 09 y 10) y de la matriz Jainismo. Se distinguen tradición y evidencia histórica en la separación de las ramas; no se asignan cifras demográficas individuales sin un censo desglosado.
+
 **Versión 1.8.96**
 
 E44.1: Movimientos shramánicos y Charvaka completados (20.681 palabras de cuerpo, 46 figuras: 16 fotografías/reproducciones acreditadas, con dos archivos documentales de Barabar nuevos, y 30 esquemas originales; 40 referencias acumuladas por ficha). E44 alcanza cuatro de doce entradas completas, incluidas las dos matrices ya publicadas; quedan ocho tradiciones pendientes. E42 y E43 siguen cerradas. Movimientos shramánicos: 10.365 palabras, 13 fotografías/reproducciones, 13 esquemas, 22 fuentes; Charvaka: 10.316 palabras, 3 fotografías/reproducciones, 17 esquemas, 18 fuentes. Revisión acumulativa de E01 (05, 06, 07, 08, 09 y 10) y de las matrices Budismo y Jainismo. No se asignan cifras demográficas ni iconografía institucional a corrientes antiguas sin documentación.

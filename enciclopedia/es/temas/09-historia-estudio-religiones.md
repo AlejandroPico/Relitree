@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 9016
+palabras: 9074
 fuentes:
   - "https://fid4sa-repository.ub.uni-heidelberg.de/110/1/VedicCanon_1997.pdf"
   - "https://ich.unesco.org/en/RL/vedic-chanting-00062"
@@ -693,6 +693,10 @@ fuentes:
   - "https://ignca.gov.in/Asi_data/83463.pdf"
   - "https://plato.stanford.edu/entries/jayaraasi/"
   - "https://www.cambridge.org/core/books/abs/studies-on-the-carvakalokayata/carvaka-fragments-a-new-collection/BB5364785B853C560F846D50402AA51B"
+  - "https://jainpedia.org/article/themes/places/jain-holy-places/sravana-belgola/"
+  - "https://www.routledge.com/The-Jains-2nd-Edition/Dundas/p/book/9780415266062"
+  - "https://jainpedia.org/article/themes/principles/sects/svetambara/devarddhi-gani/"
+  - "https://www.metmuseum.org/essays/jain-manuscript-painting"
 ---
 
 # Historia del estudio de las religiones
@@ -1435,6 +1439,10 @@ Los 24 tirthankaras de la fase presente no forman una cronología histórica de 
 
 En [[sramana|Movimientos shramánicos]] se confrontan discursos transmitidos, prescripciones y registros epigráficos; en [[charvaka|Charvaka]] se comparan las citas de Purandara, otros comentaristas y la recuperación del manuscrito de Jayarasi, identificado en 1926 y publicado en 1940. La cantidad de páginas polémicas no equivale a población de una escuela ni prueba una filiación institucional. [671, 672, 673, 674]
 
+## Tradición de separación y evidencia histórica jainista
+
+En [[digambara|Jainismo digambara]] y [[svetambara|Jainismo shvetambara]] se distinguen los relatos de una migración vinculada a Bhadrabahu y Chandragupta, las inscripciones posteriores, las cronologías tradicionales de Valabhi y la historia de las colecciones manuscritas. No existe un acta contemporánea de un cisma único. Los colofones documentan la producción de ejemplares, no necesariamente la fecha de composición del texto copiado. [675, 676, 677, 678]
+
 ## Fuentes
 
 - Talal Asad. [Genealogies of Religion](https://www.press.jhu.edu/books/title/1644/genealogies-religion). Johns Hopkins University Press, 1993.
@@ -2146,3 +2154,7 @@ En [[sramana|Movimientos shramánicos]] se confrontan discursos transmitidos, pr
 672. [Inscriptions of the Mauryan Period, catálogo epigráfico digitalizado por IGNCA](https://ignca.gov.in/Asi_data/83463.pdf).
 673. [Piotr Balcerowicz, Jayarāśi, Stanford Encyclopedia of Philosophy](https://plato.stanford.edu/entries/jayaraasi/).
 674. [Ramkrishna Bhattacharya, Cārvāka Fragments: A New Collection](https://www.cambridge.org/core/books/abs/studies-on-the-carvakalokayata/carvaka-fragments-a-new-collection/BB5364785B853C560F846D50402AA51B).
+675. [JAINpedia, Śravaṇa Beḷgoḷa](https://jainpedia.org/article/themes/places/jain-holy-places/sravana-belgola/).
+676. [Paul Dundas, The Jains, 2.ª edición, Routledge, 2002](https://www.routledge.com/The-Jains-2nd-Edition/Dundas/p/book/9780415266062).
+677. [JAINpedia, Devarddhi Gaṇi](https://jainpedia.org/article/themes/principles/sects/svetambara/devarddhi-gani/).
+678. [Metropolitan Museum of Art, Jain Manuscript Painting](https://www.metmuseum.org/essays/jain-manuscript-painting).

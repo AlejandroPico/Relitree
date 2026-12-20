@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 8680
+palabras: 8743
 fuentes:
   - "https://www.pewresearch.org/religion/2025/06/09/hindu-population-change/"
   - "https://pluralism.org/hinduism"
@@ -575,6 +575,8 @@ fuentes:
   - "https://ignca.gov.in/Asi_data/2179.pdf"
   - "https://academic.oup.com/book/10893"
   - "https://doi.org/10.7135/UPO9780857289926"
+  - "https://jainpedia.org/article/themes/principles/sects/digambara/"
+  - "https://jainpedia.org/article/themes/principles/sects/svetambara/"
 ---
 
 # Mapa religioso actual: demografía y tendencias
@@ -1283,6 +1285,10 @@ Se mantiene la estimación de 324 millones de personas identificadas como budist
 
 No se añaden cifras para [[sramana|Movimientos shramánicos]] como conjunto, pues esa categoría histórica no corresponde a una afiliación religiosa mundial única. De los ajivikas antiguos y [[charvaka|Charvaka]] no hay un censo demográfico fiable; no se identifican sus seguidores con todos los ateos o racionalistas contemporáneos. Se mantienen las estimaciones actuales separadas de Budismo y Jainismo. [556, 557, 558]
 
+## Afiliaciones jainistas y límites del dato disponible
+
+El censo de India de 2011 registra alrededor de 4,45 millones de jainistas en su tabla religiosa general; no se incorpora una estimación separada para [[digambara|digambaras]] y [[svetambara|shvetambaras]] sin un desglose fiable. La presencia histórica en distintas regiones no debe confundirse con un mapa censal contemporáneo, y la diáspora puede mantener congregaciones compartidas. Se conserva el dato agregado de Jainismo sin modificaciones. [538, 559, 560]
+
 ## Fuentes
 
 - Conrad Hackett y colaboradores. [How the Global Religious Landscape Changed From 2010 to 2020](https://www.pewresearch.org/religion/2025/06/09/how-the-global-religious-landscape-changed-from-2010-to-2020/). Pew Research Center, 2025.
@@ -1875,3 +1881,5 @@ No se añaden cifras para [[sramana|Movimientos shramánicos]] como conjunto, pu
 556. [A. L. Basham, History and Doctrines of the Ājīvikas (1951), digitalización IGNCA](https://ignca.gov.in/Asi_data/2179.pdf).
 557. [Pradeep P. Gokhale, Lokāyata/Cārvāka: A Philosophical Inquiry (Oxford, 2015)](https://academic.oup.com/book/10893).
 558. [Ramkrishna Bhattacharya, Studies on the Cārvāka/Lokāyata (Anthem, 2011)](https://doi.org/10.7135/UPO9780857289926).
+559. [JAINpedia, Digambara](https://jainpedia.org/article/themes/principles/sects/digambara/).
+560. [JAINpedia, Śvetāmbara](https://jainpedia.org/article/themes/principles/sects/svetambara/).

@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 9452
+palabras: 9520
 fuentes:
   - "https://obnb.uk/p16707532-the-rigveda-the-earliest-religious-poetry-of-india"
   - "https://fid4sa-repository.ub.uni-heidelberg.de/110/1/VedicCanon_1997.pdf"
@@ -595,6 +595,12 @@ fuentes:
   - "https://plato.stanford.edu/entries/jayaraasi/"
   - "https://doi.org/10.7135/UPO9780857289926"
   - "https://www.cambridge.org/core/books/abs/studies-on-the-carvakalokayata/carvaka-fragments-a-new-collection/BB5364785B853C560F846D50402AA51B"
+  - "https://jainpedia.org/article/themes/principles/sacred-writings/digambara-canon/"
+  - "https://jainpedia.org/article/themes/principles/sacred-writings/tattvartha-sutra/"
+  - "https://jainpedia.org/reading/satkhandagama-with-virasenas-dhavalatika/"
+  - "https://jainpedia.org/article/themes/principles/sects/svetambara/devarddhi-gani/"
+  - "https://jainpedia.org/article/themes/principles/sacred-writings/svetambara-canon/"
+  - "https://jainpedia.org/manuscript/ras-todms34-102/"
 ---
 
 # Textos sagrados del mundo comparados
@@ -1355,6 +1361,10 @@ La distinción se desarrolla con el inventario de las tres cestas, los cinco nik
 
 La ficha de [[sramana|Movimientos shramánicos]] distingue el testimonio de DN 2 sobre seis maestros, las escrituras propias de las tradiciones supervivientes y los documentos mauryas. En [[charvaka|Charvaka]], los sutras atribuidos a Brihaspati no se conservan íntegramente; se estudian fragmentos citados por autores rivales, la presentación doxográfica medieval y el Tattvopaplavasimha de Jayarasi, cuya adscripción estricta es discutida. [579, 580, 581, 582]
 
+## Transmisión de escrituras digambaras y shvetambaras
+
+Las dos ramas jainistas reconocen la pérdida de conocimiento antiguo, pero no identifican el mismo corpus como canónico. [[digambara|Jainismo digambara]] desarrolla el Ṣaṭkhaṇḍāgama, Kaṣāyapāhuḍa, sus comentarios y los cuatro anuyogas. [[svetambara|Jainismo shvetambara]] distingue las once Angas conservadas de la duodécima perdida, la transmisión vinculada a Valabhi, los inventarios de 45 o 32 escrituras y el Kalpasūtra. El Tattvārthasūtra posee autoridad en ambas ramas, con variantes y comentarios propios. [583, 584, 585, 586, 587, 588]
+
 ## Fuentes
 
 - UNESCO. [Tradition of Vedic chanting](https://ich.unesco.org/en/RL/vedic-chanting-00062).
@@ -1969,3 +1979,9 @@ La ficha de [[sramana|Movimientos shramánicos]] distingue el testimonio de DN 2
 580. [Piotr Balcerowicz, Jayarāśi, Stanford Encyclopedia of Philosophy](https://plato.stanford.edu/entries/jayaraasi/).
 581. [Ramkrishna Bhattacharya, Studies on the Cārvāka/Lokāyata (Anthem, 2011)](https://doi.org/10.7135/UPO9780857289926).
 582. [Ramkrishna Bhattacharya, Cārvāka Fragments: A New Collection](https://www.cambridge.org/core/books/abs/studies-on-the-carvakalokayata/carvaka-fragments-a-new-collection/BB5364785B853C560F846D50402AA51B).
+583. [JAINpedia, Digambara Canon](https://jainpedia.org/article/themes/principles/sacred-writings/digambara-canon/).
+584. [JAINpedia, Tattvārtha-sūtra](https://jainpedia.org/article/themes/principles/sacred-writings/tattvartha-sutra/).
+585. [JAINpedia, Ṣaṭkhaṇḍāgama with Virasena’s Dhavalatikā](https://jainpedia.org/reading/satkhandagama-with-virasenas-dhavalatika/).
+586. [JAINpedia, Devarddhi Gaṇi](https://jainpedia.org/article/themes/principles/sects/svetambara/devarddhi-gani/).
+587. [JAINpedia, Śvetāmbara Canon](https://jainpedia.org/article/themes/principles/sacred-writings/svetambara-canon/).
+588. [JAINpedia / Royal Asiatic Society, Kalpa-sūtra, sección sobre Pārśva, Tod MS 34, folio 64 verso](https://jainpedia.org/manuscript/ras-todms34-102/).

@@ -4,6 +4,11 @@ El registro de entregas recoge el trabajo incorporado. Las fases pendientes deta
 
 ## Registro de entregas
 
+- [x] Relitree 1.8.97. E44.2: Jainismo digambara y Jainismo shvetambara completados (20.948 palabras de cuerpo, 47 figuras: 18 fotografías/reproducciones acreditadas, con cinco archivos documentales nuevos, y 29 esquemas originales; 52 referencias acumuladas por ficha). E44 alcanza seis de doce entradas completas, incluidas las dos matrices publicadas anteriormente; quedan seis tradiciones pendientes. E42 y E43 siguen cerradas.
+  - [Jainismo digambara](enciclopedia/es/religiones/digambara.md): 10.448 palabras, 23 figuras, 25 fuentes.
+  - [Jainismo shvetambara](enciclopedia/es/religiones/svetambara.md): 10.500 palabras, 24 figuras, 27 fuentes.
+  - Revisión acumulativa de E01 (05, 06, 07, 08, 09 y 10) y de la matriz Jainismo. Se distinguen tradición y evidencia histórica en la separación de las ramas; no se asignan cifras demográficas individuales sin un censo desglosado. Siguientes: Sthanakvasi y Terapanth. Se conserva el pendiente específico de fotografía documental de E40.1.
+
 - [x] Relitree 1.8.96. E44.1: Movimientos shramánicos y Charvaka completados (20.681 palabras de cuerpo, 46 figuras: 16 fotografías/reproducciones acreditadas, con dos archivos documentales de Barabar nuevos, y 30 esquemas originales; 40 referencias acumuladas por ficha). E44 alcanza cuatro de doce entradas completas, incluidas las dos matrices ya publicadas; quedan ocho tradiciones pendientes. E42 y E43 siguen cerradas.
   - [Movimientos shramánicos](enciclopedia/es/religiones/sramana.md): 10.365 palabras, 26 figuras, 22 fuentes.
   - [Charvaka](enciclopedia/es/religiones/charvaka.md): 10.316 palabras, 20 figuras, 18 fuentes.

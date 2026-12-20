@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 8565
+palabras: 8627
 fuentes:
   - "https://books.google.com/books?vid=ISBN0521438780"
   - "https://academic.oup.com/book/36659"
@@ -495,6 +495,8 @@ fuentes:
   - "https://www.hongwanji.or.jp/english/teaching/"
   - "https://www.cambridge.org/core/books/abs/ascetics-and-brahmins/introduction-to-renunciation-in-the-hindu-traditions/15684ED456732475B16E82149E240A57"
   - "https://doi.org/10.7135/UPO9780857289926"
+  - "https://jainpedia.org/article/themes/practices/festivals/"
+  - "https://jainpedia.org/manuscript/ras-todms34-102/"
 ---
 
 # Calendarios y festividades del mundo
@@ -1229,6 +1231,10 @@ El reconocimiento internacional de Vesak por Naciones Unidas data de 1999. No de
 
 En el contexto de [[sramana|Movimientos shramánicos]], los retiros en temporada de lluvias se estudian conforme a las reglas de cada tradición de renuncia, no como calendario único. No existe una festividad charvaka común comprobada: [[charvaka|Charvaka]] se estudia como tradición filosófica a partir de testimonios y controversias. [466, 483, 484]
 
+## Festividades de las grandes ramas jainistas
+
+En [[digambara|Jainismo digambara]], Daśalakṣaṇa Parvan se centra en diez virtudes y se asocia a la petición de perdón de Kṣamāvaṇī. La rama [[svetambara|shvetambara]] observa habitualmente ocho días de Paryushan y el pratikramaṇa anual de Saṃvatsarī; la lectura del Kalpasūtra caracteriza a muchas comunidades murtipujakas. Los dos ciclos siguen el calendario lunar, y la conmemoración del nirvana de Mahavira en Diwali es compartida. [472, 473, 485, 486]
+
 ## Fuentes
 
 - U.S. Naval Observatory. [Introduction to Calendars](https://aa.usno.navy.mil/faq/calendars).
@@ -1743,3 +1749,5 @@ En el contexto de [[sramana|Movimientos shramánicos]], los retiros en temporada
 482. [Jodo Shinshu Hongwanji-ha, Teachings (fuente institucional)](https://www.hongwanji.or.jp/english/teaching/).
 483. [Patrick Olivelle, Introduction to Renunciation in the Hindu Traditions, Ascetics and Brahmins](https://www.cambridge.org/core/books/abs/ascetics-and-brahmins/introduction-to-renunciation-in-the-hindu-traditions/15684ED456732475B16E82149E240A57).
 484. [Ramkrishna Bhattacharya, Studies on the Cārvāka/Lokāyata (Anthem, 2011)](https://doi.org/10.7135/UPO9780857289926).
+485. [JAINpedia, Festivals](https://jainpedia.org/article/themes/practices/festivals/).
+486. [JAINpedia / Royal Asiatic Society, Kalpa-sūtra, sección sobre Pārśva, Tod MS 34, folio 64 verso](https://jainpedia.org/manuscript/ras-todms34-102/).
