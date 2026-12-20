@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 8935
+palabras: 8987
 fuentes:
   - "https://academic.oup.com/book/50014/chapter-abstract/422709244"
   - "https://gretil.sub.uni-goettingen.de/gretil.htm"
@@ -548,6 +548,10 @@ fuentes:
   - "https://www.metmuseum.org/fr/essays/zen-buddhism"
   - "https://www.metmuseum.org/art/collection/search/39669"
   - "https://www.metmuseum.org/art/collection/search/40282"
+  - "https://ignca.gov.in/Asi_data/83463.pdf"
+  - "https://commons.wikimedia.org/wiki/File:Barabar_caves_inscriptions_of_Ashoka.jpg"
+  - "https://www.metmuseum.org/art/collection/search/38574"
+  - "https://doi.org/10.7135/UPO9780857289926"
 ---
 
 # Simbología religiosa comparada
@@ -1270,6 +1274,10 @@ La mano jainista que incorpora una rueda representa la no violencia en un emblem
 
 El círculo de pincel enso y los retratos tradicionales de Daruma forman parte de la cultura visual desarrollada por círculos Zen. Los jardines de templos tienen historias propias y no existe una interpretación única demostrada de sus elementos. [[budismo/doctrina/tierra-pura|Budismo de la Tierra Pura]] diferencia el raigo, las imágenes de bienvenida de Amitabha y su séquito, y el mandala de Taima, asociado a la escritura de contemplación. Véase también [[budismo/historia/zen-historia-koans|Zen: historia y koans]]. [531, 532, 533, 534, 535]
 
+## Iconografía y evidencia material de la renuncia antigua
+
+No existe un símbolo shramánico universal ni una iconografía charvaka verificable. Las imágenes de jina y Buda pertenecen a convenciones de tradiciones específicas. Las inscripciones de Barabar acreditan destinatarios ajivikas de donaciones mauryas; no permiten adjudicar todos los epígrafes del conjunto a la cueva de Lomas Rishi. Véanse [[sramana|Movimientos shramánicos]] y [[charvaka|Charvaka]]. [536, 537, 538, 539]
+
 ## Fuentes
 
 - The Metropolitan Museum of Art. [The Art of South and Southeast Asia: A Resource for Educators](https://resources.metmuseum.org/resources/metpublications/pdf/The_Art_of_South_and_Southeast_Asia_A_Resource_for_Educators.pdf). Apartados de iconografía budista.
@@ -1354,7 +1362,7 @@ El círculo de pincel enso y los retratos tradicionales de Daruma forman parte d
 67. [Goetheanum, historia de la Sociedad Antropos?fica](https://goetheanum.ch/es/sociedad/historia).
 68. [Anthroposophie Schweiz, arquitectura del primer y segundo Goetheanum](https://www.anthroposophie.ch/en/anthroposophy/topics/articles/goetheanum/architecture-of-the-first-and-second-goetheanum.html).
 69. [Erika Doss, ?The Chart of the Magic Presence?, Yale MAVCOR](https://mavcor.yale.edu/conversations/object-narratives/chart-magic-presence).
-70. [Saint Germain Foundation, �The Violet Consuming Flame�](https://www.saintgermainfoundation.org/the-violet-consuming-flame).
+70. [Saint Germain Foundation, «The Violet Consuming Flame»](https://www.saintgermainfoundation.org/the-violet-consuming-flame).
 71. [Wouter J. Hanegraaff, New Age Religion and Western Culture, JSTOR](https://www.jstor.org/stable/jj.18255037).
 72. [Marilyn Ferguson, The Aquarian Conspiracy, ficha del cat?logo AGRIS](https://agris.fao.org/search/en/providers/122535/records/65ddee8f63b8185d9ca5cd0a).
 73. [Robert P. Flaherty, International Raëlian Movement, Centre for the Critical Study of Apocalyptic and Millenarian Movements](https://www.cdamm.org/articles/international-raelian-movement).
@@ -1836,3 +1844,7 @@ El círculo de pincel enso y los retratos tradicionales de Daruma forman parte d
 533. [The Metropolitan Museum of Art, Zen Buddhism](https://www.metmuseum.org/fr/essays/zen-buddhism).
 534. [The Metropolitan Museum of Art, Taima Mandala](https://www.metmuseum.org/art/collection/search/39669).
 535. [The Metropolitan Museum of Art, Buddha Amitabha Descending from his Pure Land](https://www.metmuseum.org/art/collection/search/40282).
+536. [Inscriptions of the Mauryan Period, catálogo epigráfico digitalizado por IGNCA](https://ignca.gov.in/Asi_data/83463.pdf).
+537. [Eugen Hultzsch, edición de inscripciones de Ashoka, reproducción epigráfica de las cuevas de Barabar](https://commons.wikimedia.org/wiki/File:Barabar_caves_inscriptions_of_Ashoka.jpg).
+538. [Metropolitan Museum of Art, Jain Svetambara Tirthankara in Meditation](https://www.metmuseum.org/art/collection/search/38574).
+539. [Ramkrishna Bhattacharya, Studies on the Cārvāka/Lokāyata (Anthem, 2011)](https://doi.org/10.7135/UPO9780857289926).

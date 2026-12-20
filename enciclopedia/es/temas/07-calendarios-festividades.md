@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 8519
+palabras: 8565
 fuentes:
   - "https://books.google.com/books?vid=ISBN0521438780"
   - "https://academic.oup.com/book/36659"
@@ -493,6 +493,8 @@ fuentes:
   - "https://rubinmuseum.org/projecthimalayanart/glossary/tibetan-buddhism/"
   - "https://www.hongwanji.or.jp/english/teaching/shinran.html"
   - "https://www.hongwanji.or.jp/english/teaching/"
+  - "https://www.cambridge.org/core/books/abs/ascetics-and-brahmins/introduction-to-renunciation-in-the-hindu-traditions/15684ED456732475B16E82149E240A57"
+  - "https://doi.org/10.7135/UPO9780857289926"
 ---
 
 # Calendarios y festividades del mundo
@@ -1223,6 +1225,10 @@ La celebración del final del sexto concilio en Yangon en 1956 se relacionó con
 
 El reconocimiento internacional de Vesak por Naciones Unidas data de 1999. No debe suponerse un solo calendario gregoriano de las tradiciones budistas ni que todos los países conmemoren los acontecimientos de la vida del Buda en una misma fecha. En Jodo Shinshu, Hoonko conmemora a Shinran mediante servicios de gratitud por la enseñanza; las fechas y prácticas dependen de la rama. Véanse [[budismo/doctrina/tierra-pura|Budismo de la Tierra Pura]] y [[budismo/historia/budismo-hoy|El budismo hoy]]. [469, 481, 482]
 
+## Movilidad, estación lluviosa y límites documentales
+
+En el contexto de [[sramana|Movimientos shramánicos]], los retiros en temporada de lluvias se estudian conforme a las reglas de cada tradición de renuncia, no como calendario único. No existe una festividad charvaka común comprobada: [[charvaka|Charvaka]] se estudia como tradición filosófica a partir de testimonios y controversias. [466, 483, 484]
+
 ## Fuentes
 
 - U.S. Naval Observatory. [Introduction to Calendars](https://aa.usno.navy.mil/faq/calendars).
@@ -1296,13 +1302,13 @@ El reconocimiento internacional de Vesak por Naciones Unidas data de 1999. No de
 57. [Franz Michael y Chung-li Chang, The Taiping Rebellion: History and Documents, catálogo de la Smithsonian Institution](https://www.si.edu/object/taiping-rebellion-history-and-documents-franz-michael-collaboration-zhongli-zhang-translations%3Asiris_sil_832012).
 58. [«Questioning ‘Linear Christianity versus Cyclical China’», International Bulletin of Mission Research](https://journals.sagepub.com/doi/10.1177/23969393251343569).
 59. [Stephen J. Stein, The Shaker Experience in America, Yale University Press](https://yalebooks.yale.edu/book/9780300059335/the-shaker-experience-in-america/).
-60. [New York State Library, cat�logo de la colecci�n shaker](https://nysl.nysed.gov/msscfa/sc20330).
+60. [New York State Library, catálogo de la colección shaker](https://nysl.nysed.gov/msscfa/sc20330).
 61. [Sabbathday Lake Shaker Village, The Shakers](https://www.shakers.org/about-us/the-shakers/).
 62. [Sabbathday Lake Shaker Village, visita a la comunidad](https://www.shakers.org/).
 63. [Smithsonian Magazine, ?The Fox Sisters and the Rap on Spiritualism?](https://www.smithsonianmag.com/history/the-fox-sisters-and-the-rap-on-spiritualism-99663697/).
 64. [National Spiritualist Association of Churches, historia del lugar de Hydesville](https://nsac.org/hydesville-park-history/).
-65. [C�mara dos Deputados de Brasil, Ley 14.354 de 30 de mayo de 2022](https://www2.camara.leg.br/legin/fed/lei/2022/lei-14354-30-maio-2022-792739-publicacaooriginal-165401-pl.html).
-66. [Senado Federal de Brasil, noticia sobre el D�a Nacional del Espiritismo](https://www12.senado.leg.br/noticias/materias/2022/05/31/lei-institui-18-de-abril-como-dia-nacional-do-espiritismo).
+65. [Câmara dos Deputados de Brasil, Ley 14.354 de 30 de mayo de 2022](https://www2.camara.leg.br/legin/fed/lei/2022/lei-14354-30-maio-2022-792739-publicacaooriginal-165401-pl.html).
+66. [Senado Federal de Brasil, noticia sobre el Día Nacional del Espiritismo](https://www12.senado.leg.br/noticias/materias/2022/05/31/lei-institui-18-de-abril-como-dia-nacional-do-espiritismo).
 67. [Theosophy World, White Lotus Day](https://www.theosophy.world/encyclopedia/white-lotus-day).
 68. [Rudolf Steiner Archive, Calendario del alma](https://rsarchive.org/COTS/index.php).
 69. [Saint Germain Foundation, actividades y lugares](https://www.saintgermainfoundation.org/our-activities).
@@ -1735,3 +1741,5 @@ El reconocimiento internacional de Vesak por Naciones Unidas data de 1999. No de
 480. [Rubin Museum of Himalayan Art, Project Himalayan Art, Tibetan Buddhism](https://rubinmuseum.org/projecthimalayanart/glossary/tibetan-buddhism/).
 481. [Jodo Shinshu Hongwanji-ha, Shinran Shonin (fuente institucional)](https://www.hongwanji.or.jp/english/teaching/shinran.html).
 482. [Jodo Shinshu Hongwanji-ha, Teachings (fuente institucional)](https://www.hongwanji.or.jp/english/teaching/).
+483. [Patrick Olivelle, Introduction to Renunciation in the Hindu Traditions, Ascetics and Brahmins](https://www.cambridge.org/core/books/abs/ascetics-and-brahmins/introduction-to-renunciation-in-the-hindu-traditions/15684ED456732475B16E82149E240A57).
+484. [Ramkrishna Bhattacharya, Studies on the Cārvāka/Lokāyata (Anthem, 2011)](https://doi.org/10.7135/UPO9780857289926).

@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 9065
+palabras: 9129
 fuentes:
   - "https://fid4sa-repository.ub.uni-heidelberg.de/110/1/VedicCanon_1997.pdf"
   - "https://vedicheritage.gov.in/introduction/"
@@ -636,6 +636,11 @@ fuentes:
   - "https://www.bdkamerica.org/product/the-three-pure-land-sutras/"
   - "https://www.hongwanji.or.jp/english/teaching/shinran.html"
   - "https://www.umassmed.edu/contentassets/df303ddceb3c4fcd84283d5e2aee9970/mindfulness-and-health.pdf"
+  - "https://www.cambridge.org/core/books/abs/ascetics-and-brahmins/introduction-to-renunciation-in-the-hindu-traditions/15684ED456732475B16E82149E240A57"
+  - "https://academic.oup.com/book/49854"
+  - "https://suttacentral.net/dn2/en/sujato"
+  - "https://academic.oup.com/book/10893"
+  - "https://plato.stanford.edu/entries/perception-india/"
 ---
 
 # Glosario general
@@ -1504,6 +1509,10 @@ En [[gaudiya|Vaishnavismo gaudiya]], **rasa** designa el sabor afectivo de la re
 
 **Chan/Zen/Seon/Thiền:** nombres en distintas lenguas de la tradición de meditación de Asia oriental. **Koan/gong’an:** caso público de enseñanza. **Huatou/hwadu:** frase de indagación. **Shikantaza:** práctica del solamente sentarse. **Sukhavati:** campo búdico de Amitabha. **Nenbutsu/nianfo:** recuerdo e invocación del Buda. **Shinjin:** confianza en la tradición Shin. **Tariki:** poder de otro, actividad compasiva del voto de Amida. **Raigo:** representación de la venida de Amida. **Mindfulness:** término moderno de uso secular y religioso diverso, que no equivale por sí solo a sati. Véanse los cuatro estudios nuevos de E43. [612, 613, 614, 615, 616, 617]
 
+## Vocabulario shramánico y materialista
+
+**Śramaṇa / samaṇa:** especialista de esfuerzo y renuncia, diversas doctrinas. **Āśrama:** modalidad de vida legitimada en el ámbito brahmánico. **Niyati:** necesidad o destino, central en reconstrucciones de Ajivika. **Akriyāvāda:** posiciones sobre ineficacia moral de la acción. **Lokāyata / Cārvāka:** denominaciones históricas vinculadas al materialismo con sentidos variables. **Pramāṇa:** medio de conocimiento válido; **pratyakṣa:** percepción; **vyāpti:** concomitancia discutida en teorías de inferencia. Véanse [[sramana|Movimientos shramánicos]] y [[charvaka|Charvaka]]. [618, 619, 620, 621, 622]
+
 ## Fuentes
 
 - Relitree. [Guía para agentes y colaboradores](https://github.com/AlejandroPico/Relitree/blob/main/agentes.md).
@@ -1585,7 +1594,7 @@ En [[gaudiya|Vaishnavismo gaudiya]], **rasa** designa el sabor afectivo de la re
 56. [«The Religious Program of the Heavenly Kingdom of Great Peace», Oxford University Press](https://academic.oup.com/edited-volume/62249/chapter-abstract/551419960).
 57. [Museo de la Guerra y la Defensa de Hong Kong, objetos del Reino Celestial Taiping](https://hk.waranddefence.museum/en/web/mcd/cultural-relics-of-the-taiping-heavenly-kingdom.html).
 58. [Frederick W. Evans, Shakers: Compendium, 1859, Tufts Digital Library](https://dl.tufts.edu/concern/pdfs/0c483w757).
-59. [New York State Library, cat�logo de la colecci�n shaker](https://nysl.nysed.gov/msscfa/sc20330).
+59. [New York State Library, catálogo de la colección shaker](https://nysl.nysed.gov/msscfa/sc20330).
 60. [American Folk Art Museum, Anything but Simple: Gift Drawings and the Shaker Aesthetic](https://folkartmuseum.org/exhibitions/anything-but-simple-gift-drawings-and-the-shaker-aesthetic/).
 61. [National Spiritualist Association of Churches, principios y fines confesionales](https://nsac.org/religion-principles-and-objects/).
 62. [University of Cambridge Library, archivo de la Society for Psychical Research](https://libguides.cam.ac.uk/manuscripts/spr).
@@ -2160,3 +2169,8 @@ En [[gaudiya|Vaishnavismo gaudiya]], **rasa** designa el sabor afectivo de la re
 615. [BDK America, The Three Pure Land Sutras](https://www.bdkamerica.org/product/the-three-pure-land-sutras/).
 616. [Jodo Shinshu Hongwanji-ha, Shinran Shonin (fuente institucional)](https://www.hongwanji.or.jp/english/teaching/shinran.html).
 617. [UMass Medical School, Mindfulness and Health, documento institucional](https://www.umassmed.edu/contentassets/df303ddceb3c4fcd84283d5e2aee9970/mindfulness-and-health.pdf).
+618. [Patrick Olivelle, Introduction to Renunciation in the Hindu Traditions, Ascetics and Brahmins](https://www.cambridge.org/core/books/abs/ascetics-and-brahmins/introduction-to-renunciation-in-the-hindu-traditions/15684ED456732475B16E82149E240A57).
+619. [Patrick Olivelle, The Āśrama System (Oxford, 1993)](https://academic.oup.com/book/49854).
+620. [Dīgha Nikāya 2, Sāmaññaphala Sutta, traducción de Bhikkhu Sujato](https://suttacentral.net/dn2/en/sujato).
+621. [Pradeep P. Gokhale, Lokāyata/Cārvāka: A Philosophical Inquiry (Oxford, 2015)](https://academic.oup.com/book/10893).
+622. [Perceptual Experience and Concepts in Classical Indian Philosophy, Stanford Encyclopedia of Philosophy](https://plato.stanford.edu/entries/perception-india/).

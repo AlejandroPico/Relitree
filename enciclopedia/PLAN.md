@@ -847,7 +847,7 @@ Las primeras entregas cubren los movimientos judíos modernos. Los Saduceos se s
 **Entrega 42.1.** Relitree 1.8.89. E42.1: artículo matriz Budismo por épocas, 16.932 palabras de cuerpo, 46 figuras (25 fotografías y reproducciones acreditadas, 21 esquemas originales) y 61 referencias bibliográficas. Una de doce entradas de E42 completada. Once estudios internos en borrador, organizados bajo el índice de Budismo y con mínimo previsto de 5.000 palabras de cuerpo. Mantenimiento de los seis temas comparativos E01 y de las fichas de hinduismo y movimientos shramánicos. Pendiente específico anterior de fotografía documental de E40.1.
 
 
-- [x] [Budismo (artículo principal, por épocas)](es/religiones/budismo.md). 17.008 palabras de cuerpo (tras actualizar las remisiones en E43.3), 25 fotografías y reproducciones acreditadas y 21 esquemas originales.
+- [x] [Budismo (artículo principal, por épocas)](es/religiones/budismo.md). 17.054 palabras de cuerpo (tras actualizar las remisiones en E44.1), 25 fotografías y reproducciones acreditadas y 21 esquemas originales.
 - [x] [La vida del Buda](es/religiones/budismo/fundamentos/vida-del-buda.md). 5.744 palabras de cuerpo, 9 fotografías/reproducciones acreditadas, 4 esquemas y 22 referencias.
 - [x] [Las cuatro nobles verdades y el óctuple sendero](es/religiones/budismo/fundamentos/cuatro-nobles-verdades.md). 5.266 palabras de cuerpo, 6 fotografías/reproducciones acreditadas, 8 esquemas y 24 referencias.
 - [x] [El canon pali](es/religiones/budismo/textos/canon-pali.md). 5.306 palabras de cuerpo, 7 fotografías/reproducciones acreditadas, 7 esquemas y 23 referencias.
@@ -871,7 +871,7 @@ Las primeras entregas cubren los movimientos judíos modernos. Los Saduceos se s
 **Entrega 43.1.** Relitree 1.8.91. E43.1: artículo matriz de Jainismo y tres estudios internos completados (27.162 palabras de cuerpo, 68 figuras: 32 fotografías/reproducciones acreditadas, con 15 archivos documentales nuevos reutilizados según pertinencia, y 36 esquemas originales; 75 referencias acumuladas por artículo). Cuatro de doce entradas de E43 completadas; E42 conserva cinco de doce entradas completas y siete pendientes. Mantenimiento acumulativo de los seis temas E01.
 
 
-- [x] [Jainismo](es/religiones/jainismo.md). 11.008 palabras de cuerpo, 15 fotografías/reproducciones acreditadas, 12 esquemas y 27 referencias.
+- [x] [Jainismo](es/religiones/jainismo.md). 11.056 palabras de cuerpo (tras actualizar las remisiones en E44.1), 15 fotografías/reproducciones acreditadas, 12 esquemas y 27 referencias.
 - [x] [Mahavira](es/religiones/jainismo/figuras/mahavira.md). 5.108 palabras de cuerpo, 8 fotografías/reproducciones acreditadas, 5 esquemas y 17 referencias.
 - [x] [Los veinticuatro tirthankaras](es/religiones/jainismo/figuras/tirthankaras.md). 5.316 palabras de cuerpo, 7 fotografías/reproducciones acreditadas, 7 esquemas y 18 referencias.
 - [x] [Cosmología jainista](es/religiones/jainismo/doctrina/cosmologia.md). 5.730 palabras de cuerpo, 2 fotografías/reproducciones acreditadas, 12 esquemas y 13 referencias.
@@ -886,18 +886,20 @@ Las primeras entregas cubren los movimientos judíos modernos. Los Saduceos se s
 
 ## Fase E44 · Budismo y jainismo · tradiciones (1/5)
 
-- Movimientos shramánicos (`sramana`)
-- Charvaka (`charvaka`)
-- [x] [Jainismo (`jainismo`)](es/religiones/jainismo.md) — ficha matriz desarrollada en E43.1; revisar coherencia acumulativa al llegar a E44.
-- Jainismo digambara (`digambara`)
-- Jainismo shvetambara (`svetambara`)
-- Sthanakvasi (`sthanakvasi`)
-- Terapanth (`terapanth`)
-- Ajivika (`ajivika`)
-- [x] [Budismo (`budismo`)](es/religiones/budismo.md) — ficha matriz desarrollada en E42.1; revisar coherencia acumulativa al llegar a E44.
-- Escuelas budistas tempranas (`escuelas-tempranas`)
-- Sarvastivada (`sarvastivada`)
-- Budismo de Gandhara (`gandhara`)
+**Entrega 44.1.** Relitree 1.8.96. E44.1: Movimientos shramánicos y Charvaka completados (20.681 palabras de cuerpo, 46 figuras: 16 fotografías/reproducciones acreditadas, con dos archivos documentales de Barabar nuevos, y 30 esquemas originales; 40 referencias acumuladas por ficha). E44 alcanza cuatro de doce entradas completas, incluidas las dos matrices ya publicadas; quedan ocho tradiciones pendientes. E42 y E43 siguen cerradas. Revisión acumulativa de E01 (05, 06, 07, 08, 09 y 10) y de las matrices Budismo y Jainismo. No se asignan cifras demográficas ni iconografía institucional a corrientes antiguas sin documentación. Siguientes: Jainismo digambara y Jainismo shvetambara. Se conserva el pendiente específico de fotografía documental de E40.1.
+
+- [x] [Movimientos shramánicos (`sramana`)](es/religiones/sramana.md) — 10.365 palabras de cuerpo, 13 fotografías/reproducciones acreditadas, 13 esquemas originales y 22 fuentes.
+- [x] [Charvaka (`charvaka`)](es/religiones/charvaka.md) — 10.316 palabras de cuerpo, 3 fotografías/reproducciones acreditadas, 17 esquemas originales y 18 fuentes.
+- [x] [Jainismo (`jainismo`)](es/religiones/jainismo.md) — ficha matriz desarrollada en E43.1; coherencia acumulativa revisada en E44.1.
+- [ ] [Jainismo digambara (`digambara`)](es/religiones/digambara.md) — pendiente de desarrollar (≥ 10.000 palabras de cuerpo).
+- [ ] [Jainismo shvetambara (`svetambara`)](es/religiones/svetambara.md) — pendiente de desarrollar (≥ 10.000 palabras de cuerpo).
+- [ ] [Sthanakvasi (`sthanakvasi`)](es/religiones/sthanakvasi.md) — pendiente de desarrollar (≥ 10.000 palabras de cuerpo).
+- [ ] [Terapanth (`terapanth`)](es/religiones/terapanth.md) — pendiente de desarrollar (≥ 10.000 palabras de cuerpo).
+- [ ] [Ajivika (`ajivika`)](es/religiones/ajivika.md) — pendiente de desarrollar (≥ 10.000 palabras de cuerpo).
+- [x] [Budismo (`budismo`)](es/religiones/budismo.md) — ficha matriz desarrollada en E42.1; coherencia acumulativa revisada en E44.1.
+- [ ] [Escuelas budistas tempranas (`escuelas-tempranas`)](es/religiones/escuelas-tempranas.md) — pendiente de desarrollar (≥ 10.000 palabras de cuerpo).
+- [ ] [Sarvastivada (`sarvastivada`)](es/religiones/sarvastivada.md) — pendiente de desarrollar (≥ 10.000 palabras de cuerpo).
+- [ ] [Budismo de Gandhara (`gandhara`)](es/religiones/gandhara.md) — pendiente de desarrollar (≥ 10.000 palabras de cuerpo).
 
 ## Fase E45 · Budismo y jainismo · tradiciones (2/5)
 

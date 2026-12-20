@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 8964
+palabras: 9016
 fuentes:
   - "https://fid4sa-repository.ub.uni-heidelberg.de/110/1/VedicCanon_1997.pdf"
   - "https://ich.unesco.org/en/RL/vedic-chanting-00062"
@@ -689,6 +689,10 @@ fuentes:
   - "https://pluralism.org/at-the-1893-world%E2%80%99s-parliament-of-religions"
   - "https://www.pewresearch.org/religion/2025/06/09/buddhist-population-change/"
   - "https://www.pewresearch.org/religion/2024/06/17/religious-landscape-and-change-in-east-asia/"
+  - "https://www.cambridge.org/core/books/abs/ascetics-and-brahmins/introduction-to-renunciation-in-the-hindu-traditions/15684ED456732475B16E82149E240A57"
+  - "https://ignca.gov.in/Asi_data/83463.pdf"
+  - "https://plato.stanford.edu/entries/jayaraasi/"
+  - "https://www.cambridge.org/core/books/abs/studies-on-the-carvakalokayata/carvaka-fragments-a-new-collection/BB5364785B853C560F846D50402AA51B"
 ---
 
 # Historia del estudio de las religiones
@@ -1427,6 +1431,10 @@ Los 24 tirthankaras de la fase presente no forman una cronología histórica de 
 
 [[budismo/historia/occidente|El budismo en Occidente]] distingue comunidades migrantes, ediciones filológicas y nuevas instituciones de práctica. El Parlamento Mundial de Religiones de Chicago de 1893 es un hito de visibilidad, no el inicio de la presencia budista americana. [[budismo/historia/zen-historia-koans|Zen: historia y koans]] distingue documentos históricos y genealogías retrospectivas. Las estadísticas actuales se interpretan según la población, la fecha de medición y la pregunta utilizada. [665, 666, 667, 668, 669, 670]
 
+## Doxografía y crítica de fuentes en India
+
+En [[sramana|Movimientos shramánicos]] se confrontan discursos transmitidos, prescripciones y registros epigráficos; en [[charvaka|Charvaka]] se comparan las citas de Purandara, otros comentaristas y la recuperación del manuscrito de Jayarasi, identificado en 1926 y publicado en 1940. La cantidad de páginas polémicas no equivale a población de una escuela ni prueba una filiación institucional. [671, 672, 673, 674]
+
 ## Fuentes
 
 - Talal Asad. [Genealogies of Religion](https://www.press.jhu.edu/books/title/1644/genealogies-religion). Johns Hopkins University Press, 1993.
@@ -1515,7 +1523,7 @@ Los 24 tirthankaras de la fase presente no forman una cronología histórica de 
 65. [Franz Michael y Chung-li Chang, The Taiping Rebellion: History and Documents, catálogo de la Smithsonian Institution](https://www.si.edu/object/taiping-rebellion-history-and-documents-franz-michael-collaboration-zhongli-zhang-translations%3Asiris_sil_832012).
 66. [Tobie Meyer-Fong, What Remains: Coming to Terms with Civil War in 19th Century China, Stanford University Press](https://academic.oup.com/stanford-scholarship-online/book/19256).
 67. [Stephen J. Stein, The Shaker Experience in America, Yale University Press](https://yalebooks.yale.edu/book/9780300059335/the-shaker-experience-in-america/).
-68. [New York State Library, cat�logo de la colecci�n shaker](https://nysl.nysed.gov/msscfa/sc20330).
+68. [New York State Library, catálogo de la colección shaker](https://nysl.nysed.gov/msscfa/sc20330).
 69. [Jean McMahon Humez, ed., Gifts of Power: The Writings of Rebecca Jackson](https://www.ubcpress.ca/gifts-of-power).
 70. [University of Cambridge Library, archivo de la Society for Psychical Research](https://libguides.cam.ac.uk/manuscripts/spr).
 71. [Society for Psychical Research, historia institucional](https://www.spr.ac.uk/about/our-history).
@@ -2134,3 +2142,7 @@ Los 24 tirthankaras de la fase presente no forman una cronología histórica de 
 668. [Harvard Pluralism Project, At the 1893 World’s Parliament of Religions](https://pluralism.org/at-the-1893-world%E2%80%99s-parliament-of-religions).
 669. [Pew Research Center, Buddhist population change, 2010–2020, publicado el 9 de junio de 2025](https://www.pewresearch.org/religion/2025/06/09/buddhist-population-change/).
 670. [Pew Research Center, Religious landscape and change in East Asia, 2024](https://www.pewresearch.org/religion/2024/06/17/religious-landscape-and-change-in-east-asia/).
+671. [Patrick Olivelle, Introduction to Renunciation in the Hindu Traditions, Ascetics and Brahmins](https://www.cambridge.org/core/books/abs/ascetics-and-brahmins/introduction-to-renunciation-in-the-hindu-traditions/15684ED456732475B16E82149E240A57).
+672. [Inscriptions of the Mauryan Period, catálogo epigráfico digitalizado por IGNCA](https://ignca.gov.in/Asi_data/83463.pdf).
+673. [Piotr Balcerowicz, Jayarāśi, Stanford Encyclopedia of Philosophy](https://plato.stanford.edu/entries/jayaraasi/).
+674. [Ramkrishna Bhattacharya, Cārvāka Fragments: A New Collection](https://www.cambridge.org/core/books/abs/studies-on-the-carvakalokayata/carvaka-fragments-a-new-collection/BB5364785B853C560F846D50402AA51B).

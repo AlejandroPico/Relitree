@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 9395
+palabras: 9452
 fuentes:
   - "https://obnb.uk/p16707532-the-rigveda-the-earliest-religious-poetry-of-india"
   - "https://fid4sa-repository.ub.uni-heidelberg.de/110/1/VedicCanon_1997.pdf"
@@ -591,6 +591,10 @@ fuentes:
   - "https://www.bdkamerica.org/product/the-three-pure-land-sutras/"
   - "https://www.bdkamerica.org/product/senchaku-hongan-nembutsu-shu-a-collection-of-passages-on-the-nembutsu/"
   - "https://www.bdkamerica.org/product/kyogyoshinsho-on-teaching-practice-faith-and-enlightenment/"
+  - "https://suttacentral.net/dn2/en/sujato"
+  - "https://plato.stanford.edu/entries/jayaraasi/"
+  - "https://doi.org/10.7135/UPO9780857289926"
+  - "https://www.cambridge.org/core/books/abs/studies-on-the-carvakalokayata/carvaka-fragments-a-new-collection/BB5364785B853C560F846D50402AA51B"
 ---
 
 # Textos sagrados del mundo comparados
@@ -1347,6 +1351,10 @@ La distinción se desarrolla con el inventario de las tres cestas, los cinco nik
 
 [[budismo/historia/zen-historia-koans|Zen: historia y koans]] distingue el Sutra de la Plataforma de las colecciones medievales de casos: Registro del Acantilado Azul, Barrera sin puerta y Libro de la Serenidad. No todos los diálogos atribuidos a maestros Tang fueron registrados en su época. [[budismo/doctrina/tierra-pura|Budismo de la Tierra Pura]] explica el corpus japonés de tres sutras y los tratados de Honen y Shinran. [[budismo/historia/budismo-hoy|El budismo hoy]] contextualiza los proyectos de traducción digital, incluido 84000. [572, 573, 574, 575, 576, 577, 578]
 
+## Textos, fragmentos y el archivo shramánico
+
+La ficha de [[sramana|Movimientos shramánicos]] distingue el testimonio de DN 2 sobre seis maestros, las escrituras propias de las tradiciones supervivientes y los documentos mauryas. En [[charvaka|Charvaka]], los sutras atribuidos a Brihaspati no se conservan íntegramente; se estudian fragmentos citados por autores rivales, la presentación doxográfica medieval y el Tattvopaplavasimha de Jayarasi, cuya adscripción estricta es discutida. [579, 580, 581, 582]
+
 ## Fuentes
 
 - UNESCO. [Tradition of Vedic chanting](https://ich.unesco.org/en/RL/vedic-chanting-00062).
@@ -1423,7 +1431,7 @@ La distinción se desarrolla con el inventario de las tres cestas, los cinco nik
 58. [Carl S. Kilcourse, Taiping Theology, Palgrave Macmillan](https://link.springer.com/book/10.1057/978-1-137-53728-7).
 59. [Stephen J. Stein, The Shaker Experience in America, Yale University Press](https://yalebooks.yale.edu/book/9780300059335/the-shaker-experience-in-america/).
 60. [Frederick W. Evans, Shakers: Compendium, 1859, Tufts Digital Library](https://dl.tufts.edu/concern/pdfs/0c483w757).
-61. [New York State Library, cat�logo de la colecci�n shaker](https://nysl.nysed.gov/msscfa/sc20330).
+61. [New York State Library, catálogo de la colección shaker](https://nysl.nysed.gov/msscfa/sc20330).
 62. [National Spiritualist Association of Churches, principios y fines confesionales](https://nsac.org/religion-principles-and-objects/).
 63. [Spiritualists' National Union, The Seven Principles](https://snu.org.uk/about-us/about-spiritualism/the-seven-principles/).
 64. [Biblioth?que nationale de France, Le Livre des esprits, registro bibliogr?fico](https://catalogue.bnf.fr/ark%3A/12148/cb30010955b).
@@ -1957,3 +1965,7 @@ La distinción se desarrolla con el inventario de las tres cestas, los cinco nik
 576. [BDK America, The Three Pure Land Sutras](https://www.bdkamerica.org/product/the-three-pure-land-sutras/).
 577. [BDK America, Senchaku Hongan Nembutsu Shū, obra de Hōnen](https://www.bdkamerica.org/product/senchaku-hongan-nembutsu-shu-a-collection-of-passages-on-the-nembutsu/).
 578. [BDK America, Kyōgyōshinshō: On Teaching, Practice, Faith, and Enlightenment](https://www.bdkamerica.org/product/kyogyoshinsho-on-teaching-practice-faith-and-enlightenment/).
+579. [Dīgha Nikāya 2, Sāmaññaphala Sutta, traducción de Bhikkhu Sujato](https://suttacentral.net/dn2/en/sujato).
+580. [Piotr Balcerowicz, Jayarāśi, Stanford Encyclopedia of Philosophy](https://plato.stanford.edu/entries/jayaraasi/).
+581. [Ramkrishna Bhattacharya, Studies on the Cārvāka/Lokāyata (Anthem, 2011)](https://doi.org/10.7135/UPO9780857289926).
+582. [Ramkrishna Bhattacharya, Cārvāka Fragments: A New Collection](https://www.cambridge.org/core/books/abs/studies-on-the-carvakalokayata/carvaka-fragments-a-new-collection/BB5364785B853C560F846D50402AA51B).

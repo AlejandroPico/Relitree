@@ -1,5 +1,9 @@
 # Relitree
 
+**Versión 1.8.96**
+
+E44.1: Movimientos shramánicos y Charvaka completados (20.681 palabras de cuerpo, 46 figuras: 16 fotografías/reproducciones acreditadas, con dos archivos documentales de Barabar nuevos, y 30 esquemas originales; 40 referencias acumuladas por ficha). E44 alcanza cuatro de doce entradas completas, incluidas las dos matrices ya publicadas; quedan ocho tradiciones pendientes. E42 y E43 siguen cerradas. Movimientos shramánicos: 10.365 palabras, 13 fotografías/reproducciones, 13 esquemas, 22 fuentes; Charvaka: 10.316 palabras, 3 fotografías/reproducciones, 17 esquemas, 18 fuentes. Revisión acumulativa de E01 (05, 06, 07, 08, 09 y 10) y de las matrices Budismo y Jainismo. No se asignan cifras demográficas ni iconografía institucional a corrientes antiguas sin documentación.
+
 **Versión 1.8.95**
 
 E43.3: cuatro estudios internos de Budismo completados (21.846 palabras de cuerpo, 108 figuras: 59 fotografías/reproducciones acreditadas, con 21 archivos documentales nuevos, y 49 esquemas originales; 73 referencias bibliográficas por artículo acumuladas). Fase E43 cerrada: doce de doce entradas completas. E42 permanece cerrada. Se actualizan los seis temas E01, manteniendo las estimaciones demográficas de referencia y distinguiendo medidas alternativas. Zen: historia y koans: 5.824 palabras, 21 figuras; Budismo de la Tierra Pura: 5.562 palabras, 25 figuras; El budismo en Occidente: 5.265 palabras, 27 figuras; El budismo hoy: 5.195 palabras, 35 figuras.

@@ -1,7 +1,7 @@
 ---
 estado: completo
 fase: E42
-palabras: 17008
+palabras: 17054
 titulo_indice: Budismo
 ficha_resumen: {"Cronología":"Desde aproximadamente 450 a. C.; actividad de Gautama","Origen":"Norte del subcontinente indio; medio shramánico","Enseñanzas":"Cuatro nobles verdades, sendero óctuple, karma, no-yo y liberación","Textos":"Canon pali, colecciones chinas y tibetanas, sutras y tratados","Tradiciones":"Theravada, mahayana y vajrayana; linajes y escuelas diversos","Comunidades":"Sangha monástica y laica; redes internacionales","Población":"324 millones de afiliados estimados en 2020 (Pew, 2025)"}
 fuentes:
@@ -733,6 +733,8 @@ La continuidad de la religión depende de múltiples formas de transmisión. Un 
 Desde el punto de vista de la historia comparada, el budismo permite observar la formación de una comunidad de vida religiosa en una época sin corpus escrito contemporáneo conservado; la institucionalización mediante patrocinio, reglas de transmisión y compilación; la reinterpretación de textos al trasladarlos entre lenguas; la creación de culturas visuales, filosóficas y devocionales; las rupturas producidas por cambios políticos y la capacidad de comunidades migrantes para crear instituciones nuevas. La doctrina de impermanencia no elimina por sí sola la preocupación por continuidad histórica: al contrario, los monasterios, asociaciones, bibliotecas y familias han desarrollado numerosos mecanismos para sostener sus enseñanzas en condiciones cambiantes. La continuidad del budismo se explica mediante la combinación de memoria, prácticas y adaptación, y no mediante la idea de que todos los budistas deban profesar idénticas interpretaciones.
 
 Esta ficha matriz remite a los estudios específicos de las fases E42 a E48. El desarrollo de la vida del Buda, los fundamentos doctrinales y los corpus ofrecerá un nivel de detalle textual mayor; el estudio de las escuelas desarrollará las biografías, instituciones y controversias de cada linaje. El lector puede distinguir ya los puntos de contacto entre esas historias sin perder la perspectiva del arco temporal que va desde los shramanas de la India antigua hasta las comunidades planetarias contemporáneas.
+
+La ficha de [[sramana|Movimientos shramánicos]] desarrolla el ambiente del Ganges medio, las seis respuestas de los maestros en DN 2 y los testimonios mauryas. [[charvaka|Charvaka]] analiza por separado las objeciones materialistas al renacimiento y la autoridad védica, que no equivalen a la doctrina budista del no-yo.
 
 ## Fuentes
 

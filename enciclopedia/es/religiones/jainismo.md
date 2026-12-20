@@ -2,7 +2,7 @@
 estado: completo
 fase: E43
 titulo_indice: Jainismo
-palabras: 11008
+palabras: 11056
 ficha_resumen: {"Cronología":"Primer milenio a. C.; Mahavira hacia el siglo V a. C.","Origen":"Norte del subcontinente indio; medio shramánico","Enseñanzas":"Ahimsa, tres joyas, cinco votos, jiva y karma","Textos":"Agamas svetambaras, tratados digambaras, Tattvartha Sutra","Tradiciones":"Digambara y svetambara, con diversos linajes","Población":"4.451.753 en India, censo de 2011; no cifra mundial actual"}
 fuentes:
   - "https://plato.stanford.edu/entries/jaina-philosophy/"
@@ -428,6 +428,8 @@ El análisis histórico y doctrinal muestra una tradición que no se agota en la
 Una última distinción sirve para orientar la lectura de la enciclopedia: la reconstrucción histórica de una institución, el significado que los fieles conceden a sus relatos, y el análisis filosófico de sus argumentos son perspectivas complementarias pero no intercambiables. Un lector puede apreciar el valor del ideal de no violencia sin aceptar la geografía cosmológica como descripción científica del universo; otro puede estudiar las formas artísticas sin creer en la doctrina de la liberación. Las fuentes permiten a ambos comprender que los templos, esculturas, libros y ceremonias pertenecen a comunidades vivas que han conservado y debatido sus enseñanzas durante mucho tiempo.
 
 Para profundizar en el árbol, consúltense [[digambara|Digambara]], [[svetambara|Svetambara]], [[sthanakvasi|Sthanakavasis]] y [[terapanth|Terapanth]], además de los estudios monográficos de [[jainismo/figuras/mahavira|Mahavira]], [[jainismo/figuras/tirthankaras|Los veinticuatro tirthankaras]] y [[jainismo/doctrina/cosmologia|Cosmología jainista]]. El estudio específico de ahimsa y ascetismo continúa pendiente de desarrollo.
+
+Para situar el contexto de la renuncia antigua, véase [[sramana|Movimientos shramánicos]], que distingue los testimonios del canon pali, la memoria jainista y las inscripciones de Barabar. La crítica materialista de [[charvaka|Charvaka]] no comparte la teoría jainista del alma ni la retribución kármica, aunque discuta también la autoridad védica.
 
 ## Fuentes
 

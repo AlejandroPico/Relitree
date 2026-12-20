@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 8625
+palabras: 8680
 fuentes:
   - "https://www.pewresearch.org/religion/2025/06/09/hindu-population-change/"
   - "https://pluralism.org/hinduism"
@@ -572,6 +572,9 @@ fuentes:
   - "https://www.pewresearch.org/religion/2024/06/17/religious-landscape-and-change-in-east-asia/"
   - "https://www.pewresearch.org/religion/2024/06/17/religion-as-a-way-of-life/"
   - "https://www.pewresearch.org/religion/2024/08/19/buddhist-migrants-around-the-world/"
+  - "https://ignca.gov.in/Asi_data/2179.pdf"
+  - "https://academic.oup.com/book/10893"
+  - "https://doi.org/10.7135/UPO9780857289926"
 ---
 
 # Mapa religioso actual: demografía y tendencias
@@ -1276,6 +1279,10 @@ El censo indio de 2011 registró 4.451.753 jainas (aproximadamente el 0,4 % de l
 
 Se mantiene la estimación de 324 millones de personas identificadas como budistas en 2020 de Pew Research Center, publicada en 2025. El estudio complementario de 2026 examina el descenso de afiliación en Asia oriental. La investigación publicada en 2024 informa resultados de autoidentificación de adultos para Japón (46 %), Vietnam (38 %), Taiwán (28 %), Corea del Sur y Hong Kong (14 % cada uno); no son nuevos totales de población mundial. Las preguntas de encuestas chinas de 2018 sobre identificación budista y creencia en budas o bodhisattvas dan indicadores distintos (aproximadamente 4 % y 33 % de adultos respectivamente). No se deben sumar ni convertir en población formal. Véanse [[budismo/historia/budismo-hoy|El budismo hoy]] y [[budismo/historia/occidente|El budismo en Occidente]]. [548, 551, 552, 553, 554, 555]
 
+## Corrientes antiguas y ausencia de censos contemporáneos
+
+No se añaden cifras para [[sramana|Movimientos shramánicos]] como conjunto, pues esa categoría histórica no corresponde a una afiliación religiosa mundial única. De los ajivikas antiguos y [[charvaka|Charvaka]] no hay un censo demográfico fiable; no se identifican sus seguidores con todos los ateos o racionalistas contemporáneos. Se mantienen las estimaciones actuales separadas de Budismo y Jainismo. [556, 557, 558]
+
 ## Fuentes
 
 - Conrad Hackett y colaboradores. [How the Global Religious Landscape Changed From 2010 to 2020](https://www.pewresearch.org/religion/2025/06/09/how-the-global-religious-landscape-changed-from-2010-to-2020/). Pew Research Center, 2025.
@@ -1865,3 +1872,6 @@ Se mantiene la estimación de 324 millones de personas identificadas como budist
 553. [Pew Research Center, Religious landscape and change in East Asia, 2024](https://www.pewresearch.org/religion/2024/06/17/religious-landscape-and-change-in-east-asia/).
 554. [Pew Research Center, Religion as a way of life in East Asia and Vietnam, 2024](https://www.pewresearch.org/religion/2024/06/17/religion-as-a-way-of-life/).
 555. [Pew Research Center, Buddhist migrants around the world, 2024](https://www.pewresearch.org/religion/2024/08/19/buddhist-migrants-around-the-world/).
+556. [A. L. Basham, History and Doctrines of the Ājīvikas (1951), digitalización IGNCA](https://ignca.gov.in/Asi_data/2179.pdf).
+557. [Pradeep P. Gokhale, Lokāyata/Cārvāka: A Philosophical Inquiry (Oxford, 2015)](https://academic.oup.com/book/10893).
+558. [Ramkrishna Bhattacharya, Studies on the Cārvāka/Lokāyata (Anthem, 2011)](https://doi.org/10.7135/UPO9780857289926).
