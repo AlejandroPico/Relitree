@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="620" viewBox="0 0 1080 620" role="img"><title>Organización espacial de un mandala</title><desc>Diagrama conceptual, no un mandala de iniciación</desc><rect width="1080" height="620" fill="#f5f3ed"/><rect width="1080" height="95" fill="#203d46"/>
+<text x="32" y="42" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="31" fill="#fff" font-weight="700">Organización espacial de un mandala</text>
+<text x="32" y="73" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="20" fill="#d3e6e2">Diagrama conceptual, no un mandala de iniciación</text>
+<circle cx="430" cy="335" r="205" fill="#e6d9bb" stroke="#45796f" stroke-width="2"/>
+<circle cx="430" cy="335" r="185" fill="#dceae6" stroke="#45796f" stroke-width="2"/>
+<circle cx="430" cy="335" r="160" fill="#f5f3ed" stroke="#45796f" stroke-width="2"/>
+<rect x="315" y="220" width="230" height="230" fill="#f4e3c9" stroke="#a36b36" stroke-width="2"/>
+<rect x="410" y="185" width="40" height="35" fill="#45796f" stroke="none" stroke-width="2"/>
+<rect x="410" y="450" width="40" height="35" fill="#45796f" stroke="none" stroke-width="2"/>
+<rect x="280" y="315" width="35" height="40" fill="#45796f" stroke="none" stroke-width="2"/>
+<rect x="545" y="315" width="35" height="40" fill="#45796f" stroke="none" stroke-width="2"/>
+<circle cx="430" cy="335" r="53" fill="#dceae6" stroke="#45796f" stroke-width="2"/>
+<circle cx="430" cy="335" r="12" fill="#a36b36" stroke="#45796f" stroke-width="2"/>
+<text x="700" y="160" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="23" fill="#203d46" font-weight="700">Centro</text>
+<text x="700" y="189" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#203d46">Figura o principio central</text>
+<text x="700" y="250" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="23" fill="#203d46" font-weight="700">Palacio</text>
+<text x="700" y="279" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#203d46">Recinto interior</text>
+<text x="700" y="340" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="23" fill="#203d46" font-weight="700">Cuatro puertas</text>
+<text x="700" y="369" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#203d46">Orientaciones</text>
+<text x="700" y="430" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="23" fill="#203d46" font-weight="700">Círculos exteriores</text>
+<text x="700" y="459" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#203d46">Límites simbólicos</text>
+<path d="M32 571H1048" stroke="#90a5a1"/>
+<text x="32" y="599" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#385451">Relitree · Elaboración propia</text>
+</svg>

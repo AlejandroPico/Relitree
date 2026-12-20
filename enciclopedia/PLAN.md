@@ -835,6 +835,9 @@ Las primeras entregas cubren los movimientos judíos modernos. Los Saduceos se s
 
 ## Fase E42 · Budismo y jainismo · Fundamentos
 
+**Entrega 42.4.** Relitree 1.8.93. E42.4: tres estudios internos de Budismo completados (19.938 palabras de cuerpo, 87 figuras: 58 fotografías/reproducciones acreditadas, con 28 archivos documentales nuevos, y 29 esquemas originales; 74 referencias bibliográficas por artículo acumuladas). Fase E42 cerrada: doce de doce entradas completas. Se actualizan cinco temas E01 y se revisa el sexto sin modificar datos demográficos. E43 conserva cuatro de doce entradas completas.
+
+
 **Entrega 42.3.** Relitree 1.8.92. E42.3: cuatro estudios internos de Budismo completados (22.254 palabras de cuerpo, 60 figuras: 34 fotografías/reproducciones acreditadas, con 15 archivos documentales nuevos, y 26 esquemas originales; 61 referencias bibliográficas por artículo acumuladas). Nueve de doce entradas de E42 completadas; tres pendientes. Se actualizan cinco temas E01 y se revisa el sexto sin modificar datos demográficos. E43 conserva cuatro de doce entradas completas.
 
 
@@ -844,7 +847,7 @@ Las primeras entregas cubren los movimientos judíos modernos. Los Saduceos se s
 **Entrega 42.1.** Relitree 1.8.89. E42.1: artículo matriz Budismo por épocas, 16.932 palabras de cuerpo, 46 figuras (25 fotografías y reproducciones acreditadas, 21 esquemas originales) y 61 referencias bibliográficas. Una de doce entradas de E42 completada. Once estudios internos en borrador, organizados bajo el índice de Budismo y con mínimo previsto de 5.000 palabras de cuerpo. Mantenimiento de los seis temas comparativos E01 y de las fichas de hinduismo y movimientos shramánicos. Pendiente específico anterior de fotografía documental de E40.1.
 
 
-- [x] [Budismo (artículo principal, por épocas)](es/religiones/budismo.md). 16.952 palabras de cuerpo (tras actualizar las remisiones en E42.3), 25 fotografías y reproducciones acreditadas y 21 esquemas originales.
+- [x] [Budismo (artículo principal, por épocas)](es/religiones/budismo.md). 16.945 palabras de cuerpo (tras actualizar las remisiones en E42.4), 25 fotografías y reproducciones acreditadas y 21 esquemas originales.
 - [x] [La vida del Buda](es/religiones/budismo/fundamentos/vida-del-buda.md). 5.744 palabras de cuerpo, 9 fotografías/reproducciones acreditadas, 4 esquemas y 22 referencias.
 - [x] [Las cuatro nobles verdades y el óctuple sendero](es/religiones/budismo/fundamentos/cuatro-nobles-verdades.md). 5.266 palabras de cuerpo, 6 fotografías/reproducciones acreditadas, 8 esquemas y 24 referencias.
 - [x] [El canon pali](es/religiones/budismo/textos/canon-pali.md). 5.306 palabras de cuerpo, 7 fotografías/reproducciones acreditadas, 7 esquemas y 23 referencias.
@@ -853,9 +856,9 @@ Las primeras entregas cubren los movimientos judíos modernos. Los Saduceos se s
 - [x] [Ashoka](es/religiones/budismo/historia/ashoka.md). 5.560 palabras de cuerpo, 8 fotografías/reproducciones acreditadas, 6 esquemas y 14 referencias.
 - [x] [Bodhisattvas](es/religiones/budismo/figuras/bodhisattvas.md). 5.237 palabras de cuerpo, 8 fotografías/reproducciones acreditadas, 7 esquemas y 15 referencias.
 - [x] [Budas del pasado y del futuro](es/religiones/budismo/figuras/budas-pasado-futuro.md). 5.853 palabras de cuerpo, 8 fotografías/reproducciones acreditadas, 6 esquemas y 19 referencias.
-- [ ] [Monacato budista](es/religiones/budismo/practicas/monacato.md) — pendiente de desarrollar (≥ 5.000 palabras).
-- [ ] [Expansión del budismo por Asia](es/religiones/budismo/historia/expansion-asia.md) — pendiente de desarrollar (≥ 5.000 palabras).
-- [ ] [Simbología budista](es/religiones/budismo/practicas/simbologia.md) — pendiente de desarrollar (≥ 5.000 palabras).
+- [x] [Monacato budista](es/religiones/budismo/practicas/monacato.md). 6.484 palabras de cuerpo, 12 fotografías/reproducciones acreditadas, 9 esquemas y 18 referencias.
+- [x] [Expansión del budismo por Asia](es/religiones/budismo/historia/expansion-asia.md). 6.895 palabras de cuerpo, 24 fotografías/reproducciones acreditadas, 8 esquemas y 31 referencias.
+- [x] [Simbología budista](es/religiones/budismo/practicas/simbologia.md). 6.559 palabras de cuerpo, 22 fotografías/reproducciones acreditadas, 12 esquemas y 25 referencias.
 
 ## Fase E43 · Budismo y jainismo · Jainismo y conceptos
 

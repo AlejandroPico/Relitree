@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 8755
+palabras: 8836
 fuentes:
   - "https://fid4sa-repository.ub.uni-heidelberg.de/110/1/VedicCanon_1997.pdf"
   - "https://ich.unesco.org/en/RL/vedic-chanting-00062"
@@ -670,6 +670,12 @@ fuentes:
   - "https://accesstoinsight.org/lib/authors/dhammika/wheel386"
   - "https://press.princeton.edu/books/paperback/9780691605074/the-legend-of-king-asoka"
   - "https://www.iranicaonline.org/articles/kandahar-pre-islamic-monuments-and-remains/"
+  - "https://en.unesco.org/silkroad/sites/default/files/knowledge-bank-article/the%20paths%20of%20new%20beliefs.pdf"
+  - "https://uwapress.uw.edu/book/9780295992365/gandharan-buddhist-reliquaries/"
+  - "https://whc.unesco.org/en/list/1081"
+  - "https://www.metmuseum.org/exhibitions/listings/2014/lost-kingdoms"
+  - "https://nagpur.gov.in/history/"
+  - "https://whc.unesco.org/en/list/139/"
 ---
 
 # Historia del estudio de las religiones
@@ -1396,6 +1402,10 @@ Los 24 tirthankaras de la fase presente no forman una cronología histórica de 
 
 [[budismo/historia/concilios|Los concilios budistas]] separa los relatos de diferentes Vinayas, las crónicas insulares, las tradiciones septentrionales y los testimonios monumentales modernos. Los dos cuartos concilios de Sri Lanka y Cachemira corresponden a tradiciones de numeración distintas. [[budismo/historia/ashoka|Ashoka]] distingue el programa epigráfico contemporáneo de dhamma, la tradición del tercer concilio y las leyendas del Ashokavadana; la inscripción de Nigali Sagar testimonia veneración de un Buda anterior, no su biografía histórica. Los edictos en escrituras brahmi y kharoshthi y los testimonios griegos y arameos exigen cotejo lingüístico. La inscripción directa no acredita automáticamente los episodios narrativos que no menciona. [647, 648, 649, 650, 651]
 
+## Redes históricas y fuentes del budismo asiático
+
+[[budismo/historia/expansion-asia|Expansión del budismo por Asia]] sigue redes terrestres y marítimas, con Sri Lanka, Gandhara, la cuenca del Tarim, China, Corea, Japón, Himalayas, Mongolia y el sudeste asiático. Se distingue el origen narrado por crónicas, los testimonios epigráficos y materiales y la reconstrucción académica posterior. Los monasterios documentan patronazgo y práctica, no afiliación universal de la población circundante. El caso de la conversión de Ambedkar en Nagpur en 1956 ejemplifica una transformación moderna, no la mera continuidad de los antiguos monasterios indios. [652, 653, 654, 655, 656, 657]
+
 ## Fuentes
 
 - Talal Asad. [Genealogies of Religion](https://www.press.jhu.edu/books/title/1644/genealogies-religion). Johns Hopkins University Press, 1993.
@@ -2084,3 +2094,9 @@ Los 24 tirthankaras de la fase presente no forman una cronología histórica de 
 649. [S. Dhammika, The Edicts of King Asoka, traducción de las inscripciones](https://accesstoinsight.org/lib/authors/dhammika/wheel386).
 650. [John S. Strong, The Legend of King Asoka, edición y análisis del Ashokavadana, Princeton University Press](https://press.princeton.edu/books/paperback/9780691605074/the-legend-of-king-asoka).
 651. [Encyclopaedia Iranica, Kandahar: pre-Islamic monuments and remains](https://www.iranicaonline.org/articles/kandahar-pre-islamic-monuments-and-remains/).
+652. [UNESCO, The Paths of New Beliefs along the Silk Roads](https://en.unesco.org/silkroad/sites/default/files/knowledge-bank-article/the%20paths%20of%20new%20beliefs.pdf).
+653. [David Jongeward et al., Gandharan Buddhist Reliquaries, University of Washington Press](https://uwapress.uw.edu/book/9780295992365/gandharan-buddhist-reliquaries/).
+654. [UNESCO, Orkhon Valley Cultural Landscape](https://whc.unesco.org/en/list/1081).
+655. [The Metropolitan Museum of Art, Lost Kingdoms: Hindu-Buddhist Sculpture of Early Southeast Asia](https://www.metmuseum.org/exhibitions/listings/2014/lost-kingdoms).
+656. [Distrito de Nagpur, Gobierno de Maharashtra, History](https://nagpur.gov.in/history/).
+657. [UNESCO, Taxila](https://whc.unesco.org/en/list/139/).

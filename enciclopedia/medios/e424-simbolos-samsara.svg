@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="620" viewBox="0 0 1080 620" role="img"><title>Rueda de la existencia</title><desc>Anillos concéntricos de la representación tradicional</desc><rect width="1080" height="620" fill="#f5f3ed"/><rect width="1080" height="95" fill="#203d46"/>
+<text x="32" y="42" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="31" fill="#fff" font-weight="700">Rueda de la existencia</text>
+<text x="32" y="73" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="20" fill="#d3e6e2">Anillos concéntricos de la representación tradicional</text>
+<circle cx="430" cy="335" r="205" fill="#e0cba9" stroke="#45796f" stroke-width="2"/>
+<circle cx="430" cy="335" r="174" fill="#dceae6" stroke="#45796f" stroke-width="2"/>
+<circle cx="430" cy="335" r="104" fill="#f4e3c9" stroke="#45796f" stroke-width="2"/>
+<circle cx="430" cy="335" r="60" fill="#f5f3ed" stroke="#45796f" stroke-width="2"/>
+<path d="M604.0 335.0L635.0 335.0" stroke="#45796f" stroke-width="2" fill="none"/>
+<path d="M580.6884202584923 422.0L607.5352077758099 437.5" stroke="#45796f" stroke-width="2" fill="none"/>
+<path d="M517.0 485.68842025849233L532.5 512.5352077758099" stroke="#45796f" stroke-width="2" fill="none"/>
+<path d="M430.0 509.0L430.0 540.0" stroke="#45796f" stroke-width="2" fill="none"/>
+<path d="M343.00000000000006 485.68842025849233L327.50000000000006 512.5352077758099" stroke="#45796f" stroke-width="2" fill="none"/>
+<path d="M279.31157974150767 422.0L252.46479222419006 437.5" stroke="#45796f" stroke-width="2" fill="none"/>
+<path d="M256.0 335.0L225.0 335.0" stroke="#45796f" stroke-width="2" fill="none"/>
+<path d="M279.31157974150767 248.00000000000006L252.46479222419003 232.50000000000006" stroke="#45796f" stroke-width="2" fill="none"/>
+<path d="M342.99999999999994 184.3115797415077L327.4999999999999 157.46479222419012" stroke="#45796f" stroke-width="2" fill="none"/>
+<path d="M429.99999999999994 161.0L429.99999999999994 130.0" stroke="#45796f" stroke-width="2" fill="none"/>
+<path d="M517.0 184.31157974150767L532.5 157.4647922241901" stroke="#45796f" stroke-width="2" fill="none"/>
+<path d="M580.6884202584922 247.99999999999994L607.5352077758099 232.49999999999991" stroke="#45796f" stroke-width="2" fill="none"/>
+<path d="M534.0 335.0L604.0 335.0" stroke="#45796f" stroke-width="2" fill="none"/>
+<path d="M482.0 425.0666419935816L517.0 485.68842025849233" stroke="#45796f" stroke-width="2" fill="none"/>
+<path d="M378.0 425.06664199358164L343.00000000000006 485.68842025849233" stroke="#45796f" stroke-width="2" fill="none"/>
+<path d="M326.0 335.0L256.0 335.0" stroke="#45796f" stroke-width="2" fill="none"/>
+<path d="M377.99999999999994 244.93335800641842L342.99999999999994 184.3115797415077" stroke="#45796f" stroke-width="2" fill="none"/>
+<path d="M482.0 244.9333580064184L517.0 184.31157974150767" stroke="#45796f" stroke-width="2" fill="none"/>
+<path d="M490.0 335.0L534.0 335.0" stroke="#45796f" stroke-width="2" fill="none"/>
+<path d="M370.0 335.0L326.0 335.0" stroke="#45796f" stroke-width="2" fill="none"/>
+<text x="430" y="341" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="30" fill="#203d46" font-weight="700">3</text>
+<text x="700" y="158" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="23" fill="#203d46" font-weight="700">Centro</text>
+<text x="700" y="187" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#203d46">Tres venenos</text>
+<text x="700" y="246" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="23" fill="#203d46" font-weight="700">Segundo anillo</text>
+<text x="700" y="275" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#203d46">Karma y destinos</text>
+<text x="700" y="334" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="23" fill="#203d46" font-weight="700">Tercer anillo</text>
+<text x="700" y="363" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#203d46">Seis ámbitos</text>
+<text x="700" y="422" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="23" fill="#203d46" font-weight="700">Anillo exterior</text>
+<text x="700" y="451" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#203d46">Doce eslabones causales</text>
+<path d="M32 571H1048" stroke="#90a5a1"/>
+<text x="32" y="599" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#385451">Relitree · Elaboración propia</text>
+</svg>

@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 8830
+palabras: 8892
 fuentes:
   - "https://fid4sa-repository.ub.uni-heidelberg.de/110/1/VedicCanon_1997.pdf"
   - "https://vedicheritage.gov.in/introduction/"
@@ -619,6 +619,12 @@ fuentes:
   - "https://84000.co/translation/toh44-31.pdf"
   - "https://suttacentral.net/dn26/en/sujato"
   - "https://www.encyclopediaofbuddhism.org/wiki/Trikaya"
+  - "https://suttacentral.net/edition/pli-tv-vi/en/brahmali/introduction"
+  - "https://www.dhammatalks.org/vinaya/bmc/Section0000.html"
+  - "https://suttacentral.net/sn56.11/en/sujato"
+  - "https://www.britishmuseum.org/sites/default/files/2021-05/large_print_guide_room_95_chinese_ceramics.pdf#page=139"
+  - "https://rubinmuseum.org/projecthimalayanart/exhibition/living-practices/ritual/vajra-and-bell/"
+  - "https://rubinmuseum.org/mindfulness-meditation-life-after-with-elaine-retholtz/"
 ---
 
 # Glosario general
@@ -1475,6 +1481,10 @@ En [[gaudiya|Vaishnavismo gaudiya]], **rasa** designa el sabor afectivo de la re
 
 **Sangiti:** recitación concordante. **Dhamma:** enseñanza y verdad en contextos religiosos; en las proclamaciones generales de Ashoka, programa de conducta y convivencia. **Bodhisatta/bodhisattva:** ser orientado al despertar; Gotama antes de la iluminación en fuentes pali, ideal de aspiración al beneficio de los seres en numerosas tradiciones mahayana. **Bhumi:** tierra o nivel de realización. **Paramita:** perfección. **Kappa/kalpa:** unidad cosmológica de duración muy grande, cuyo significado depende del corpus. **Buddhakshetra:** campo de Buda. **Metteyya/Maitreya:** futuro Buda de la secuencia de Gotama. **Trikaya:** dimensiones de la condición de Buda en ciertas enseñanzas mahayana. Véanse [[budismo/historia/concilios|Los concilios budistas]], [[budismo/figuras/bodhisattvas|Bodhisattvas]] y [[budismo/figuras/budas-pasado-futuro|Budas del pasado y del futuro]]. [595, 596, 597, 598, 599, 600]
 
+## Vocabulario de disciplina, transmisión y símbolos budistas
+
+**Vinaya:** corpus de disciplina monástica. **Patimokkha/Pratimoksha:** repertorio de reglas de recitación disciplinaria. **Upasampada:** ordenación plena. **Vassa:** retiro de lluvias. **Dharmachakra:** rueda de la enseñanza. **Bhavachakra:** rueda de la existencia condicionada. **Mudra:** gesto convencional o ritual. **Ashtamangala:** ocho signos auspiciosos. **Mandala:** espacio ritual ordenado. **Vajra:** implemento ritual relacionado con la indestructibilidad. Véanse [[budismo/practicas/monacato|Monacato budista]], [[budismo/historia/expansion-asia|Expansión del budismo por Asia]] y [[budismo/practicas/simbologia|Simbología budista]]. [601, 602, 603, 604, 605, 606]
+
 ## Fuentes
 
 - Relitree. [Guía para agentes y colaboradores](https://github.com/AlejandroPico/Relitree/blob/main/agentes.md).
@@ -2114,3 +2124,9 @@ En [[gaudiya|Vaishnavismo gaudiya]], **rasa** designa el sabor afectivo de la re
 598. [84000, The Ten Bhumis, Dashabhumika, traducción y notas](https://84000.co/translation/toh44-31.pdf).
 599. [Digha Nikaya 26, Chakkavatti Sihanada Sutta, traducción de Bhikkhu Sujato](https://suttacentral.net/dn26/en/sujato).
 600. [Encyclopedia of Buddhism, Trikaya, explicación y bibliografía](https://www.encyclopediaofbuddhism.org/wiki/Trikaya).
+601. [SuttaCentral, Bhikkhu Brahmali, Introduction to the Vinaya](https://suttacentral.net/edition/pli-tv-vi/en/brahmali/introduction).
+602. [Thanissaro Bhikkhu, The Buddhist Monastic Code, vols. I y II](https://www.dhammatalks.org/vinaya/bmc/Section0000.html).
+603. [SN 56.11, Dhammacakkappavattana Sutta, trad. Bhikkhu Sujato](https://suttacentral.net/sn56.11/en/sujato).
+604. [British Museum, guía de la sala 95: cerámica china (signos auspiciosos)](https://www.britishmuseum.org/sites/default/files/2021-05/large_print_guide_room_95_chinese_ceramics.pdf#page=139).
+605. [Rubin Museum of Himalayan Art, Vajra and Bell](https://rubinmuseum.org/projecthimalayanart/exhibition/living-practices/ritual/vajra-and-bell/).
+606. [Rubin Museum of Himalayan Art, Wheel of Life, en Life After with Elaine Retholtz](https://rubinmuseum.org/mindfulness-meditation-life-after-with-elaine-retholtz/).

@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="620" viewBox="0 0 1080 620" role="img"><title>Partes de la estupa</title><desc>Esquema de una estupa de tipo indio, no modelo universal</desc><rect width="1080" height="620" fill="#f5f3ed"/><rect width="1080" height="95" fill="#203d46"/>
+<text x="32" y="42" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="31" fill="#fff" font-weight="700">Partes de la estupa</text>
+<text x="32" y="73" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="20" fill="#d3e6e2">Esquema de una estupa de tipo indio, no modelo universal</text>
+<rect x="190" y="497" width="480" height="22" fill="#a36b36" stroke="none" stroke-width="2"/>
+<rect x="220" y="465" width="420" height="32" fill="#e0cba9" stroke="#a36b36" stroke-width="2"/>
+<path d="M265 465V430a165 165 0 0 1 330 0v35Z" fill="#f4e3c9" stroke="#a36b36" stroke-width="3"/>
+<rect x="385" y="244" width="90" height="30" fill="#dceae6" stroke="#45796f" stroke-width="2"/>
+<path d="M430 244L430 149" stroke="#a36b36" stroke-width="7" fill="none"/>
+<path d="M395.0 175 Q430 151 465.0 175Z" fill="#cfa870" stroke="#a36b36" stroke-width="2"/>
+<path d="M380.0 198 Q430 174 480.0 198Z" fill="#cfa870" stroke="#a36b36" stroke-width="2"/>
+<path d="M365.0 221 Q430 197 495.0 221Z" fill="#cfa870" stroke="#a36b36" stroke-width="2"/>
+<path d="M475 178L695 178" stroke="#203d46" stroke-width="2" fill="none"/>
+<text x="700" y="169" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="23" fill="#203d46" font-weight="700">Chattra</text>
+<text x="700" y="198" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#203d46">Sombrillas</text>
+<path d="M475 260L695 260" stroke="#203d46" stroke-width="2" fill="none"/>
+<text x="700" y="251" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="23" fill="#203d46" font-weight="700">Harmika</text>
+<text x="700" y="280" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#203d46">Recinto superior</text>
+<path d="M565 350L695 350" stroke="#203d46" stroke-width="2" fill="none"/>
+<text x="700" y="341" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="23" fill="#203d46" font-weight="700">Anda</text>
+<text x="700" y="370" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#203d46">Cúpula</text>
+<path d="M640 492L695 492" stroke="#203d46" stroke-width="2" fill="none"/>
+<text x="700" y="483" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="23" fill="#203d46" font-weight="700">Basamento</text>
+<text x="700" y="512" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#203d46">Plataforma de apoyo</text>
+<path d="M32 571H1048" stroke="#90a5a1"/>
+<text x="32" y="599" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#385451">Relitree · Elaboración propia</text>
+</svg>

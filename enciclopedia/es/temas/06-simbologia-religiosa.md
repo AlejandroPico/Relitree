@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 8738
+palabras: 8800
 fuentes:
   - "https://academic.oup.com/book/50014/chapter-abstract/422709244"
   - "https://gretil.sub.uni-goettingen.de/gretil.htm"
@@ -536,6 +536,11 @@ fuentes:
   - "https://www.metmuseum.org/pt/exhibitions/bodhisattvas-wisdom-compassion-power"
   - "https://www.bl.uk/stories/blogs/posts/28-buddhas"
   - "https://www.metmuseum.org/art/collection/search/854905"
+  - "https://www.metmuseum.org/es/exhibitions/tree-and-serpent/visiting-guide"
+  - "https://suttacentral.net/sn56.11/en/sujato"
+  - "https://www.britishmuseum.org/sites/default/files/2021-05/large_print_guide_room_95_chinese_ceramics.pdf#page=139"
+  - "https://rubinmuseum.org/projecthimalayanart/exhibition/living-practices/ritual/vajra-and-bell/"
+  - "https://rubinmuseum.org/mindfulness-meditation-life-after-with-elaine-retholtz/"
 ---
 
 # Simbología religiosa comparada
@@ -1246,6 +1251,10 @@ Los veinticuatro maestros del ciclo presente se distinguen en el arte por sus em
 
 En [[budismo/figuras/bodhisattvas|Bodhisattvas]] se explican el loto y las múltiples formas de Avalokiteshvara, espada y libro de Manjushri, vajra de Vajrapani, bastón de Jizo y distintas iconografías de Maitreya y Tara. Los atributos deben interpretarse con su contexto y no como identificadores universales. [[budismo/figuras/budas-pasado-futuro|Budas del pasado y del futuro]] diferencia las listas de veintiocho, siete y cinco Budas del ciclo presente de las familias de cinco Tathagatas. [[budismo/historia/ashoka|Ashoka]] distingue el capitel conservado de Sarnath de la reconstrucción de su rueda superior y de los usos modernos del emblema. [513, 521, 522, 523]
 
+## Ruedas, gestos y espacios de la tradición budista
+
+[[budismo/practicas/simbologia|Simbología budista]] distingue la rueda del Dharma, la rueda de la existencia y las ruedas rituales de oración. Desarrolla las Tres Joyas, el loto, las huellas, la estupa, los mudras, los ocho signos auspiciosos, el vajra, la campana y el mandala. Las imágenes históricas deben interpretarse según su procedencia y uso; los emblemas modernos no pueden atribuirse indiscriminadamente a las comunidades antiguas. [524, 525, 526, 527, 528]
+
 ## Fuentes
 
 - The Metropolitan Museum of Art. [The Art of South and Southeast Asia: A Resource for Educators](https://resources.metmuseum.org/resources/metpublications/pdf/The_Art_of_South_and_Southeast_Asia_A_Resource_for_Educators.pdf). Apartados de iconografía budista.
@@ -1800,3 +1809,8 @@ En [[budismo/figuras/bodhisattvas|Bodhisattvas]] se explican el loto y las múlt
 521. [The Metropolitan Museum of Art, Bodhisattvas: Wisdom, Compassion, and Power](https://www.metmuseum.org/pt/exhibitions/bodhisattvas-wisdom-compassion-power).
 522. [British Library, 28 Buddhas, manuscritos birmanos ilustrados](https://www.bl.uk/stories/blogs/posts/28-buddhas).
 523. [The Metropolitan Museum of Art, The Transcendent Buddha Akshobhya, conjunto de cinco Budas](https://www.metmuseum.org/art/collection/search/854905).
+524. [The Metropolitan Museum of Art, Tree and Serpent: Early Buddhist Art in India, guía](https://www.metmuseum.org/es/exhibitions/tree-and-serpent/visiting-guide).
+525. [SN 56.11, Dhammacakkappavattana Sutta, trad. Bhikkhu Sujato](https://suttacentral.net/sn56.11/en/sujato).
+526. [British Museum, guía de la sala 95: cerámica china (signos auspiciosos)](https://www.britishmuseum.org/sites/default/files/2021-05/large_print_guide_room_95_chinese_ceramics.pdf#page=139).
+527. [Rubin Museum of Himalayan Art, Vajra and Bell](https://rubinmuseum.org/projecthimalayanart/exhibition/living-practices/ritual/vajra-and-bell/).
+528. [Rubin Museum of Himalayan Art, Wheel of Life, en Life After with Elaine Retholtz](https://rubinmuseum.org/mindfulness-meditation-life-after-with-elaine-retholtz/).

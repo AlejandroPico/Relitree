@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 9202
+palabras: 9261
 fuentes:
   - "https://obnb.uk/p16707532-the-rigveda-the-earliest-religious-poetry-of-india"
   - "https://fid4sa-repository.ub.uni-heidelberg.de/110/1/VedicCanon_1997.pdf"
@@ -575,6 +575,10 @@ fuentes:
   - "https://suttacentral.net/dn14/en/sujato"
   - "https://static.sirimangalo.org/pdf/buddhavamsa.pdf"
   - "https://accesstoinsight.org/lib/authors/thanissaro/asoka.html"
+  - "https://suttacentral.net/edition/pli-tv-vi/en/brahmali/introduction"
+  - "https://suttacentral.net/pli-tv-bu-pm/en/brahmali"
+  - "https://84000.co/news/a-one-hundred-year-vision-clearly-within-reach"
+  - "https://whc.unesco.org/en/list/737"
 ---
 
 # Textos sagrados del mundo comparados
@@ -1319,6 +1323,10 @@ La distinción se desarrolla con el inventario de las tres cestas, los cinco nik
 
 [[budismo/historia/concilios|Los concilios budistas]] distingue recitación oral, controversia disciplinaria, consignación escrita y edición monumental y digital. Los relatos de los quinientos y los setecientos pertenecen al Vinaya; los testimonios de la escritura del canon en Sri Lanka y las recitaciones de Myanmar no deben confundirse con un proceso unitario de creación de todo el canon. El Buddhavamsa y el Mahapadana Sutta ofrecen repertorios distintos de Budas anteriores, examinados en [[budismo/figuras/budas-pasado-futuro|Budas del pasado y del futuro]]. Los edictos de Ashoka constituyen testimonios epigráficos, y la recomendación de lecturas de Bhabru documenta un interés temprano por textos específicos. [558, 559, 560, 561, 562]
 
+## Disciplina monástica, recitación y traducción en Asia
+
+[[budismo/practicas/monacato|Monacato budista]] desarrolla las tres tradiciones de Vinaya conservadas y el papel disciplinario del Patimokkha. [[budismo/historia/expansion-asia|Expansión del budismo por Asia]] explica cómo la recitación, los proyectos de traducción y los soportes materiales dieron lugar a repertorios chinos y tibetanos y a testimonios como los bloques del Tripitaka Koreana. Las tradiciones de ordenación no equivalen a tres cánones doctrinales cerrados. [553, 563, 564, 565, 566]
+
 ## Fuentes
 
 - UNESCO. [Tradition of Vedic chanting](https://ich.unesco.org/en/RL/vedic-chanting-00062).
@@ -1913,3 +1921,7 @@ La distinción se desarrolla con el inventario de las tres cestas, los cinco nik
 560. [Digha Nikaya 14, Mahapadana Sutta, traducción de Bhikkhu Sujato](https://suttacentral.net/dn14/en/sujato).
 561. [Richard Morris, The Buddhavamsa, edición del texto pali, Pali Text Society](https://static.sirimangalo.org/pdf/buddhavamsa.pdf).
 562. [Thanissaro Bhikkhu, That the True Dhamma Might Last a Long Time: Readings Selected by King Asoka](https://accesstoinsight.org/lib/authors/thanissaro/asoka.html).
+563. [SuttaCentral, Bhikkhu Brahmali, Introduction to the Vinaya](https://suttacentral.net/edition/pli-tv-vi/en/brahmali/introduction).
+564. [Vinaya pali, Bhikkhu Patimokkha, SuttaCentral](https://suttacentral.net/pli-tv-bu-pm/en/brahmali).
+565. [84000: Translating the Words of the Buddha, A One Hundred Year Vision Clearly Within Reach](https://84000.co/news/a-one-hundred-year-vision-clearly-within-reach).
+566. [UNESCO, Haeinsa Temple Janggyeong Panjeon, the Depositories for the Tripitaka Koreana Woodblocks](https://whc.unesco.org/en/list/737).

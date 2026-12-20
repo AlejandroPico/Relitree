@@ -256,6 +256,9 @@ Relitree 1.8.91. E43.1: artículo matriz de Jainismo y tres estudios internos co
 
 Relitree 1.8.92. E42.3: cuatro estudios internos de Budismo completados (22.254 palabras de cuerpo, 60 figuras: 34 fotografías/reproducciones acreditadas, con 15 archivos documentales nuevos, y 26 esquemas originales; 61 referencias bibliográficas por artículo acumuladas). Nueve de doce entradas de E42 completadas; tres pendientes. Se actualizan cinco temas E01 y se revisa el sexto sin modificar datos demográficos. E43 conserva cuatro de doce entradas completas. Los concilios budistas: 5.604 palabras, 17 figuras; Ashoka: 5.560 palabras, 14 figuras; Bodhisattvas: 5.237 palabras, 15 figuras; Budas del pasado y del futuro: 5.853 palabras, 14 figuras. Pendientes de E42: Monacato budista, Expansión del budismo por Asia y Simbología budista (al menos 5.000 palabras de cuerpo cada uno). En E43 sigue Ahimsa y ascetismo jainista y las otras siete entradas pendientes; se conserva el pendiente específico de fotografía documental de E40.1.
 
+Relitree 1.8.93. E42.4: tres estudios internos de Budismo completados (19.938 palabras de cuerpo, 87 figuras: 58 fotografías/reproducciones acreditadas, con 28 archivos documentales nuevos, y 29 esquemas originales; 74 referencias bibliográficas por artículo acumuladas). Fase E42 cerrada: doce de doce entradas completas. Se actualizan cinco temas E01 y se revisa el sexto sin modificar datos demográficos. E43 conserva cuatro de doce entradas completas. Monacato budista: 6.484 palabras, 21 figuras; Expansión del budismo por Asia: 6.895 palabras, 32 figuras; Simbología budista: 6.559 palabras, 34 figuras. Siguiente estudio de E43: Ahimsa y ascetismo jainista; quedan ocho entradas pendientes en E43. Se conserva el pendiente específico de fotografía documental de E40.1.
+
+
 
 
 

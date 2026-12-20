@@ -4,6 +4,12 @@ El registro de entregas recoge el trabajo incorporado. Las fases pendientes deta
 
 ## Registro de entregas
 
+- [x] Relitree 1.8.93. E42.4: tres estudios internos de Budismo completados (19.938 palabras de cuerpo, 87 figuras: 58 fotografías/reproducciones acreditadas, con 28 archivos documentales nuevos, y 29 esquemas originales; 74 referencias bibliográficas por artículo acumuladas). Fase E42 cerrada: doce de doce entradas completas. Se actualizan cinco temas E01 y se revisa el sexto sin modificar datos demográficos. E43 conserva cuatro de doce entradas completas.
+  - [Monacato budista](enciclopedia/es/religiones/budismo/practicas/monacato.md): 6.484 palabras, 21 figuras, 18 fuentes.
+  - [Expansión del budismo por Asia](enciclopedia/es/religiones/budismo/historia/expansion-asia.md): 6.895 palabras, 32 figuras, 31 fuentes.
+  - [Simbología budista](enciclopedia/es/religiones/budismo/practicas/simbologia.md): 6.559 palabras, 34 figuras, 25 fuentes.
+  - Temas E01: 05, 06, 07, 09 y 10 actualizados; 08 revisado sin nuevas estimaciones. Siguiente estudio de E43: Ahimsa y ascetismo jainista; quedan ocho entradas pendientes en E43. Se conserva el pendiente específico de fotografía documental de E40.1.
+
 - [x] Relitree 1.8.92. E42.3: cuatro estudios internos de Budismo completados (22.254 palabras de cuerpo, 60 figuras: 34 fotografías/reproducciones acreditadas, con 15 archivos documentales nuevos, y 26 esquemas originales; 61 referencias bibliográficas por artículo acumuladas). Nueve de doce entradas de E42 completadas; tres pendientes. Se actualizan cinco temas E01 y se revisa el sexto sin modificar datos demográficos. E43 conserva cuatro de doce entradas completas.
   - [Los concilios budistas](enciclopedia/es/religiones/budismo/historia/concilios.md): 5.604 palabras, 17 figuras, 13 fuentes.
   - [Ashoka](enciclopedia/es/religiones/budismo/historia/ashoka.md): 5.560 palabras, 14 figuras, 14 fuentes.
