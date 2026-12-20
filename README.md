@@ -1,5 +1,9 @@
 # Relitree
 
+**Versión 1.8.95**
+
+E43.3: cuatro estudios internos de Budismo completados (21.846 palabras de cuerpo, 108 figuras: 59 fotografías/reproducciones acreditadas, con 21 archivos documentales nuevos, y 49 esquemas originales; 73 referencias bibliográficas por artículo acumuladas). Fase E43 cerrada: doce de doce entradas completas. E42 permanece cerrada. Se actualizan los seis temas E01, manteniendo las estimaciones demográficas de referencia y distinguiendo medidas alternativas. Zen: historia y koans: 5.824 palabras, 21 figuras; Budismo de la Tierra Pura: 5.562 palabras, 25 figuras; El budismo en Occidente: 5.265 palabras, 27 figuras; El budismo hoy: 5.195 palabras, 35 figuras.
+
 **Versión 1.8.94**
 
 E43.2: cuatro estudios internos de Jainismo y Budismo completados (22.594 palabras de cuerpo, 101 figuras: 52 fotografías/reproducciones acreditadas, con 22 archivos documentales nuevos, y 49 esquemas originales; 87 referencias bibliográficas por artículo acumuladas). E43 alcanza ocho de doce entradas completas; E42 permanece cerrada. Se actualizan cinco temas E01 y se revisa el sexto sin modificar datos demográficos. Ahimsa y ascetismo jainista: 5.566 palabras, 20 figuras; Vacuidad y no-yo: 5.413 palabras, 21 figuras; Meditación budista: 5.567 palabras, 27 figuras; El budismo tibetano y los dalái lamas: 6.048 palabras, 33 figuras.

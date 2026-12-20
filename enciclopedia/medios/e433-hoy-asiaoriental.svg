@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="635" viewBox="0 0 1080 635" role="img"><title>Afiliación budista en Asia oriental</title><desc>Encuesta de adultos; porcentajes redondeados. Fuente: Pew, 2024.; [(&#x27;Japón&#x27;, 46), (&#x27;Vietnam&#x27;, 38), (&#x27;Taiwán&#x27;, 28), (&#x27;Hong Kong&#x27;, 14), (&#x27;Corea del Sur&#x27;, 14)]</desc><rect width="1080" height="635" fill="#f5f3ed"/><rect width="1080" height="95" fill="#203d46"/>
+<text x="32" y="43" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="31" fill="#fff" font-weight="700">Afiliación budista en Asia oriental</text>
+<text x="32" y="73" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="20" fill="#d3e6e2">Encuesta de adultos; porcentajes redondeados. Fuente: Pew, 2024.</text>
+<path d="M350.0 112V486" stroke="#c3cfca"/>
+<text x="350.0" y="513" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="19" fill="#203d46">0</text>
+<path d="M477.0 112V486" stroke="#c3cfca"/>
+<text x="477.0" y="513" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="19" fill="#203d46">10</text>
+<path d="M604.0 112V486" stroke="#c3cfca"/>
+<text x="604.0" y="513" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="19" fill="#203d46">20</text>
+<path d="M731.0 112V486" stroke="#c3cfca"/>
+<text x="731.0" y="513" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="19" fill="#203d46">30</text>
+<path d="M858.0 112V486" stroke="#c3cfca"/>
+<text x="858.0" y="513" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="19" fill="#203d46">40</text>
+<path d="M985.0 112V486" stroke="#c3cfca"/>
+<text x="985.0" y="513" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="19" fill="#203d46">50</text>
+<text x="32" y="145" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="20" fill="#203d46" font-weight="700">Japón</text>
+<rect x="350" y="125" width="584.2" height="40" fill="#45796f"/>
+<text x="943.2" y="152" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="20" fill="#203d46" font-weight="700">46 %</text>
+<text x="32" y="217" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="20" fill="#203d46" font-weight="700">Vietnam</text>
+<rect x="350" y="197" width="482.6" height="40" fill="#45796f"/>
+<text x="841.6" y="224" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="20" fill="#203d46" font-weight="700">38 %</text>
+<text x="32" y="289" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="20" fill="#203d46" font-weight="700">Taiwán</text>
+<rect x="350" y="269" width="355.6" height="40" fill="#45796f"/>
+<text x="714.6" y="296" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="20" fill="#203d46" font-weight="700">28 %</text>
+<text x="32" y="361" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="20" fill="#203d46" font-weight="700">Hong Kong</text>
+<rect x="350" y="341" width="177.8" height="40" fill="#45796f"/>
+<text x="536.8" y="368" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="20" fill="#203d46" font-weight="700">14 %</text>
+<text x="32" y="433" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="20" fill="#203d46" font-weight="700">Corea del Sur</text>
+<rect x="350" y="413" width="177.8" height="40" fill="#45796f"/>
+<text x="536.8" y="440" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="20" fill="#203d46" font-weight="700">14 %</text>
+<text x="985" y="544" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#203d46">%</text>
+<text x="32" y="617" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#203d46">Relitree · Elaboración propia con datos de Pew Research Center</text>
+</svg>

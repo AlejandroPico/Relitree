@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 8513
+palabras: 8625
 fuentes:
   - "https://www.pewresearch.org/religion/2025/06/09/hindu-population-change/"
   - "https://pluralism.org/hinduism"
@@ -567,6 +567,11 @@ fuentes:
   - "https://www.pewresearch.org/religion/2025/06/09/buddhist-population-change/"
   - "https://www.pewresearch.org/religious-landscape-study/2023/08/30/buddhism/"
   - "https://www.pewresearch.org/short-reads/2026/03/11/why-is-buddhism-shrinking-worldwide/"
+  - "https://www.pewresearch.org/religion/2026/03/11/buddhisms-recent-decline-in-east-asia/"
+  - "https://www.pewresearch.org/religion/2023/08/30/buddhism/"
+  - "https://www.pewresearch.org/religion/2024/06/17/religious-landscape-and-change-in-east-asia/"
+  - "https://www.pewresearch.org/religion/2024/06/17/religion-as-a-way-of-life/"
+  - "https://www.pewresearch.org/religion/2024/08/19/buddhist-migrants-around-the-world/"
 ---
 
 # Mapa religioso actual: demografía y tendencias
@@ -1267,6 +1272,10 @@ La estimación del Pew Research Center publicada en 2025 sitúa al [[budismo]] e
 
 El censo indio de 2011 registró 4.451.753 jainas (aproximadamente el 0,4 % de la población del país). Se presenta esa cifra en la ficha demográfica como recuento nacional fechado, no como una estimación mundial de afiliación contemporánea. La presencia de santuarios en Gujarat, Rajasthan, Maharashtra, Karnataka y otros territorios no implica mayoría religiosa local. Las diásporas y las redes de peregrinación requieren distinguir distribución de residentes, patrimonio religioso e instituciones. Véase [[jainismo|Jainismo]]. [538]
 
+## Budismo: afiliación y prácticas en la medición contemporánea
+
+Se mantiene la estimación de 324 millones de personas identificadas como budistas en 2020 de Pew Research Center, publicada en 2025. El estudio complementario de 2026 examina el descenso de afiliación en Asia oriental. La investigación publicada en 2024 informa resultados de autoidentificación de adultos para Japón (46 %), Vietnam (38 %), Taiwán (28 %), Corea del Sur y Hong Kong (14 % cada uno); no son nuevos totales de población mundial. Las preguntas de encuestas chinas de 2018 sobre identificación budista y creencia en budas o bodhisattvas dan indicadores distintos (aproximadamente 4 % y 33 % de adultos respectivamente). No se deben sumar ni convertir en población formal. Véanse [[budismo/historia/budismo-hoy|El budismo hoy]] y [[budismo/historia/occidente|El budismo en Occidente]]. [548, 551, 552, 553, 554, 555]
+
 ## Fuentes
 
 - Conrad Hackett y colaboradores. [How the Global Religious Landscape Changed From 2010 to 2020](https://www.pewresearch.org/religion/2025/06/09/how-the-global-religious-landscape-changed-from-2010-to-2020/). Pew Research Center, 2025.
@@ -1851,3 +1860,8 @@ El censo indio de 2011 registró 4.451.753 jainas (aproximadamente el 0,4 % de l
 548. [Pew Research Center, Buddhist population change, 2010–2020 (2025)](https://www.pewresearch.org/religion/2025/06/09/buddhist-population-change/).
 549. [Pew Research Center, Buddhism in China: identificación y práctica (2023)](https://www.pewresearch.org/religious-landscape-study/2023/08/30/buddhism/).
 550. [Pew Research Center, Why is Buddhism shrinking worldwide? (2026)](https://www.pewresearch.org/short-reads/2026/03/11/why-is-buddhism-shrinking-worldwide/).
+551. [Pew Research Center, Buddhism’s Recent Decline in East Asia, publicado el 11 de marzo de 2026](https://www.pewresearch.org/religion/2026/03/11/buddhisms-recent-decline-in-east-asia/).
+552. [Pew Research Center, Measuring Religion in China: Buddhism, 2023](https://www.pewresearch.org/religion/2023/08/30/buddhism/).
+553. [Pew Research Center, Religious landscape and change in East Asia, 2024](https://www.pewresearch.org/religion/2024/06/17/religious-landscape-and-change-in-east-asia/).
+554. [Pew Research Center, Religion as a way of life in East Asia and Vietnam, 2024](https://www.pewresearch.org/religion/2024/06/17/religion-as-a-way-of-life/).
+555. [Pew Research Center, Buddhist migrants around the world, 2024](https://www.pewresearch.org/religion/2024/08/19/buddhist-migrants-around-the-world/).

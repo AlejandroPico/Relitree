@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 8863
+palabras: 8935
 fuentes:
   - "https://academic.oup.com/book/50014/chapter-abstract/422709244"
   - "https://gretil.sub.uni-goettingen.de/gretil.htm"
@@ -543,6 +543,11 @@ fuentes:
   - "https://rubinmuseum.org/mindfulness-meditation-life-after-with-elaine-retholtz/"
   - "https://jainpedia.org/article/themes/practices/monks-and-nuns/monastic-equipment/"
   - "https://www.metmuseum.org/essays/arts-of-the-greater-himalayas"
+  - "https://www.metmuseum.org/art/collection/search/78147"
+  - "https://whc.unesco.org/document/154031"
+  - "https://www.metmuseum.org/fr/essays/zen-buddhism"
+  - "https://www.metmuseum.org/art/collection/search/39669"
+  - "https://www.metmuseum.org/art/collection/search/40282"
 ---
 
 # Simbología religiosa comparada
@@ -1261,6 +1266,10 @@ En [[budismo/figuras/bodhisattvas|Bodhisattvas]] se explican el loto y las múlt
 
 La mano jainista que incorpora una rueda representa la no violencia en un emblema moderno. El plumero ascético tiene significados y usos concretos según la comunidad. [[jainismo/doctrina/ahimsa-ascetismo|Ahimsa y ascetismo jainista]] diferencia objetos rituales de rasgos universales; [[budismo/practicas/meditacion|Meditación budista]] y [[budismo/historia/tibetano-dalai-lamas|El budismo tibetano y los dalái lamas]] explican la diversidad de prácticas y funciones de imágenes, mandalas y pinturas devocionales en las tradiciones himaláyicas. [520, 529, 530]
 
+## Representaciones zen y del campo búdico de Amitabha
+
+El círculo de pincel enso y los retratos tradicionales de Daruma forman parte de la cultura visual desarrollada por círculos Zen. Los jardines de templos tienen historias propias y no existe una interpretación única demostrada de sus elementos. [[budismo/doctrina/tierra-pura|Budismo de la Tierra Pura]] diferencia el raigo, las imágenes de bienvenida de Amitabha y su séquito, y el mandala de Taima, asociado a la escritura de contemplación. Véase también [[budismo/historia/zen-historia-koans|Zen: historia y koans]]. [531, 532, 533, 534, 535]
+
 ## Fuentes
 
 - The Metropolitan Museum of Art. [The Art of South and Southeast Asia: A Resource for Educators](https://resources.metmuseum.org/resources/metpublications/pdf/The_Art_of_South_and_Southeast_Asia_A_Resource_for_Educators.pdf). Apartados de iconografía budista.
@@ -1822,3 +1831,8 @@ La mano jainista que incorpora una rueda representa la no violencia en un emblem
 528. [Rubin Museum of Himalayan Art, Wheel of Life, en Life After with Elaine Retholtz](https://rubinmuseum.org/mindfulness-meditation-life-after-with-elaine-retholtz/).
 529. [Jainpedia, Monastic Equipment](https://jainpedia.org/article/themes/practices/monks-and-nuns/monastic-equipment/).
 530. [The Metropolitan Museum of Art, Arts of the Greater Himalayas: Kashmir, Tibet, and Nepal](https://www.metmuseum.org/essays/arts-of-the-greater-himalayas).
+531. [The Metropolitan Museum of Art, Fūgai Ekun, Portrait of Daruma](https://www.metmuseum.org/art/collection/search/78147).
+532. [UNESCO, Historic Monuments of Ancient Kyoto, documentación patrimonial](https://whc.unesco.org/document/154031).
+533. [The Metropolitan Museum of Art, Zen Buddhism](https://www.metmuseum.org/fr/essays/zen-buddhism).
+534. [The Metropolitan Museum of Art, Taima Mandala](https://www.metmuseum.org/art/collection/search/39669).
+535. [The Metropolitan Museum of Art, Buddha Amitabha Descending from his Pure Land](https://www.metmuseum.org/art/collection/search/40282).

@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 8974
+palabras: 9065
 fuentes:
   - "https://fid4sa-repository.ub.uni-heidelberg.de/110/1/VedicCanon_1997.pdf"
   - "https://vedicheritage.gov.in/introduction/"
@@ -630,6 +630,12 @@ fuentes:
   - "https://plato.stanford.edu/entries/nagarjuna/"
   - "https://scholar.84000.co/article/what-are-the-kangyur-and-tengyur"
   - "https://treasuryoflives.org/en/incarnation/Dalai-Lama"
+  - "https://plato.stanford.edu/entries/buddhism-chan/"
+  - "https://plato.stanford.edu/entries/japanese-zen/"
+  - "https://plato.stanford.edu/entries/japanese-pure-land/"
+  - "https://www.bdkamerica.org/product/the-three-pure-land-sutras/"
+  - "https://www.hongwanji.or.jp/english/teaching/shinran.html"
+  - "https://www.umassmed.edu/contentassets/df303ddceb3c4fcd84283d5e2aee9970/mindfulness-and-health.pdf"
 ---
 
 # Glosario general
@@ -1494,6 +1500,10 @@ En [[gaudiya|Vaishnavismo gaudiya]], **rasa** designa el sabor afectivo de la re
 
 **Ahimsa:** no violencia. **Mahavrata:** gran voto ascético jainista. **Anuvrata:** voto laico de alcance limitado. **Aparigraha:** no posesión o no apego posesivo. **Anatta:** no-yo en pali. **Shunyata:** vacuidad. **Svabhava:** naturaleza propia, examinada críticamente en Madhyamaka. **Jhana:** absorción meditativa. **Sati:** atención o recuerdo consciente, según contexto. **Tulku:** maestro reconocido como manifestación o renacimiento de un predecesor. **Kangyur y Tengyur:** colecciones tibetanas de enseñanzas traducidas y tratados. Véanse [[jainismo/doctrina/ahimsa-ascetismo|Ahimsa y ascetismo jainista]], [[budismo/doctrina/vacuidad-no-yo|Vacuidad y no-yo]], [[budismo/practicas/meditacion|Meditación budista]] y [[budismo/historia/tibetano-dalai-lamas|El budismo tibetano y los dalái lamas]]. [583, 588, 607, 608, 609, 610, 611]
 
+## Vocabulario del Chan, Tierra Pura y recepción moderna
+
+**Chan/Zen/Seon/Thiền:** nombres en distintas lenguas de la tradición de meditación de Asia oriental. **Koan/gong’an:** caso público de enseñanza. **Huatou/hwadu:** frase de indagación. **Shikantaza:** práctica del solamente sentarse. **Sukhavati:** campo búdico de Amitabha. **Nenbutsu/nianfo:** recuerdo e invocación del Buda. **Shinjin:** confianza en la tradición Shin. **Tariki:** poder de otro, actividad compasiva del voto de Amida. **Raigo:** representación de la venida de Amida. **Mindfulness:** término moderno de uso secular y religioso diverso, que no equivale por sí solo a sati. Véanse los cuatro estudios nuevos de E43. [612, 613, 614, 615, 616, 617]
+
 ## Fuentes
 
 - Relitree. [Guía para agentes y colaboradores](https://github.com/AlejandroPico/Relitree/blob/main/agentes.md).
@@ -2144,3 +2154,9 @@ En [[gaudiya|Vaishnavismo gaudiya]], **rasa** designa el sabor afectivo de la re
 609. [Stanford Encyclopedia of Philosophy, Nagarjuna](https://plato.stanford.edu/entries/nagarjuna/).
 610. [84000, What Are the Kangyur and the Tengyur?](https://scholar.84000.co/article/what-are-the-kangyur-and-tengyur).
 611. [The Treasury of Lives, Dalai Lama, repertorio de biografías del linaje](https://treasuryoflives.org/en/incarnation/Dalai-Lama).
+612. [Stanford Encyclopedia of Philosophy, Chan Buddhism](https://plato.stanford.edu/entries/buddhism-chan/).
+613. [Stanford Encyclopedia of Philosophy, Japanese Zen Buddhist Philosophy](https://plato.stanford.edu/entries/japanese-zen/).
+614. [Stanford Encyclopedia of Philosophy, Japanese Pure Land Philosophy](https://plato.stanford.edu/entries/japanese-pure-land/).
+615. [BDK America, The Three Pure Land Sutras](https://www.bdkamerica.org/product/the-three-pure-land-sutras/).
+616. [Jodo Shinshu Hongwanji-ha, Shinran Shonin (fuente institucional)](https://www.hongwanji.or.jp/english/teaching/shinran.html).
+617. [UMass Medical School, Mindfulness and Health, documento institucional](https://www.umassmed.edu/contentassets/df303ddceb3c4fcd84283d5e2aee9970/mindfulness-and-health.pdf).

@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 8902
+palabras: 8964
 fuentes:
   - "https://fid4sa-repository.ub.uni-heidelberg.de/110/1/VedicCanon_1997.pdf"
   - "https://ich.unesco.org/en/RL/vedic-chanting-00062"
@@ -683,6 +683,12 @@ fuentes:
   - "https://www.dalailama.com/the-dalai-lama/biography-and-daily-life/reincarnation/statement-affirming-the-continuation-of-the-institution-of-dalai-lama-july-2-2025"
   - "https://www.reuters.com/world/china/dalai-lama-says-institution-dalai-lama-will-continue-2025-07-02/"
   - "https://www.fmprc.gov.cn/wjdt_674879/zwbd_674895/202507/t20250702_11663484.shtml"
+  - "https://plato.stanford.edu/entries/buddhism-chan/"
+  - "https://pluralism.org/buddhists-in-the-american-west"
+  - "https://palitextsociety.org/presidents-of-the-pts/"
+  - "https://pluralism.org/at-the-1893-world%E2%80%99s-parliament-of-religions"
+  - "https://www.pewresearch.org/religion/2025/06/09/buddhist-population-change/"
+  - "https://www.pewresearch.org/religion/2024/06/17/religious-landscape-and-change-in-east-asia/"
 ---
 
 # Historia del estudio de las religiones
@@ -1417,6 +1423,10 @@ Los 24 tirthankaras de la fase presente no forman una cronología histórica de 
 
 [[budismo/doctrina/vacuidad-no-yo|Vacuidad y no-yo]] diferencia el discurso atribuido a la monja Vajira, las formulaciones de Nagarjuna y las interpretaciones posteriores. [[budismo/historia/tibetano-dalai-lamas|El budismo tibetano y los dalái lamas]] distingue historia documentada e interpretación religiosa de los reconocimientos de los linajes. La declaración de continuidad del 2 de julio de 2025 y las distintas posiciones sobre el reconocimiento futuro exigen separar hechos fechados, declaraciones institucionales y pronósticos no verificables. [658, 659, 660, 661, 662, 663, 664]
 
+## Fuentes y organizaciones de la recepción contemporánea del budismo
+
+[[budismo/historia/occidente|El budismo en Occidente]] distingue comunidades migrantes, ediciones filológicas y nuevas instituciones de práctica. El Parlamento Mundial de Religiones de Chicago de 1893 es un hito de visibilidad, no el inicio de la presencia budista americana. [[budismo/historia/zen-historia-koans|Zen: historia y koans]] distingue documentos históricos y genealogías retrospectivas. Las estadísticas actuales se interpretan según la población, la fecha de medición y la pregunta utilizada. [665, 666, 667, 668, 669, 670]
+
 ## Fuentes
 
 - Talal Asad. [Genealogies of Religion](https://www.press.jhu.edu/books/title/1644/genealogies-religion). Johns Hopkins University Press, 1993.
@@ -2118,3 +2128,9 @@ Los 24 tirthankaras de la fase presente no forman una cronología histórica de 
 662. [Oficina del dalái lama, Statement Affirming the Continuation of the Institution of Dalai Lama, 2 de julio de 2025](https://www.dalailama.com/the-dalai-lama/biography-and-daily-life/reincarnation/statement-affirming-the-continuation-of-the-institution-of-dalai-lama-july-2-2025).
 663. [Reuters, Dalai Lama says he will be reincarnated, Trust will identify successor, 2 de julio de 2025](https://www.reuters.com/world/china/dalai-lama-says-institution-dalai-lama-will-continue-2025-07-02/).
 664. [Ministerio de Asuntos Exteriores de China, artículo sobre la reencarnación del dalái lama, 2 de julio de 2025 (posición oficial china)](https://www.fmprc.gov.cn/wjdt_674879/zwbd_674895/202507/t20250702_11663484.shtml).
+665. [Stanford Encyclopedia of Philosophy, Chan Buddhism](https://plato.stanford.edu/entries/buddhism-chan/).
+666. [Harvard Pluralism Project, Buddhists in the American West](https://pluralism.org/buddhists-in-the-american-west).
+667. [Pali Text Society, Presidents of the PTS](https://palitextsociety.org/presidents-of-the-pts/).
+668. [Harvard Pluralism Project, At the 1893 World’s Parliament of Religions](https://pluralism.org/at-the-1893-world%E2%80%99s-parliament-of-religions).
+669. [Pew Research Center, Buddhist population change, 2010–2020, publicado el 9 de junio de 2025](https://www.pewresearch.org/religion/2025/06/09/buddhist-population-change/).
+670. [Pew Research Center, Religious landscape and change in East Asia, 2024](https://www.pewresearch.org/religion/2024/06/17/religious-landscape-and-change-in-east-asia/).

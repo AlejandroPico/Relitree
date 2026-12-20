@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 8448
+palabras: 8519
 fuentes:
   - "https://books.google.com/books?vid=ISBN0521438780"
   - "https://academic.oup.com/book/36659"
@@ -491,6 +491,8 @@ fuentes:
   - "https://www.dhammatalks.org/vinaya/bmc/Section0000.html"
   - "https://jainpedia.org/manuscript/text-10ef90d976/"
   - "https://rubinmuseum.org/projecthimalayanart/glossary/tibetan-buddhism/"
+  - "https://www.hongwanji.or.jp/english/teaching/shinran.html"
+  - "https://www.hongwanji.or.jp/english/teaching/"
 ---
 
 # Calendarios y festividades del mundo
@@ -1217,6 +1219,10 @@ La celebración del final del sexto concilio en Yangon en 1956 se relacionó con
 
 [[jainismo/doctrina/ahimsa-ascetismo|Ahimsa y ascetismo jainista]] distingue Paryushan y Dasha Lakshana, observancias vinculadas al examen ético y a prácticas comunitarias; pratikramana no se limita a estas fiestas. En [[budismo/historia/tibetano-dalai-lamas|El budismo tibetano y los dalái lamas]], los ciclos de culto, peregrinación y festividades se sitúan en contextos regionales. No debe inferirse una fecha gregoriana universal de una denominación religiosa o de un calendario lunar. [472, 473, 479, 480]
 
+## Vesak y conmemoraciones de Tierra Pura
+
+El reconocimiento internacional de Vesak por Naciones Unidas data de 1999. No debe suponerse un solo calendario gregoriano de las tradiciones budistas ni que todos los países conmemoren los acontecimientos de la vida del Buda en una misma fecha. En Jodo Shinshu, Hoonko conmemora a Shinran mediante servicios de gratitud por la enseñanza; las fechas y prácticas dependen de la rama. Véanse [[budismo/doctrina/tierra-pura|Budismo de la Tierra Pura]] y [[budismo/historia/budismo-hoy|El budismo hoy]]. [469, 481, 482]
+
 ## Fuentes
 
 - U.S. Naval Observatory. [Introduction to Calendars](https://aa.usno.navy.mil/faq/calendars).
@@ -1727,3 +1733,5 @@ La celebración del final del sexto concilio en Yangon en 1956 se relacionó con
 478. [Thanissaro Bhikkhu, The Buddhist Monastic Code, vols. I y II](https://www.dhammatalks.org/vinaya/bmc/Section0000.html).
 479. [Jainpedia, comentario documental sobre pratikramana, gupti y samiti](https://jainpedia.org/manuscript/text-10ef90d976/).
 480. [Rubin Museum of Himalayan Art, Project Himalayan Art, Tibetan Buddhism](https://rubinmuseum.org/projecthimalayanart/glossary/tibetan-buddhism/).
+481. [Jodo Shinshu Hongwanji-ha, Shinran Shonin (fuente institucional)](https://www.hongwanji.or.jp/english/teaching/shinran.html).
+482. [Jodo Shinshu Hongwanji-ha, Teachings (fuente institucional)](https://www.hongwanji.or.jp/english/teaching/).

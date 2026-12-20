@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 9324
+palabras: 9395
 fuentes:
   - "https://obnb.uk/p16707532-the-rigveda-the-earliest-religious-poetry-of-india"
   - "https://fid4sa-repository.ub.uni-heidelberg.de/110/1/VedicCanon_1997.pdf"
@@ -585,6 +585,12 @@ fuentes:
   - "https://www.84000.co/translation/toh21.pdf"
   - "https://scholar.84000.co/article/what-are-the-kangyur-and-tengyur"
   - "https://scholar.84000.co/article/facts-and-figures-about-the-kangyur-and-tengyur"
+  - "https://www.bdk.or.jp/document/dgtl-dl/dBET_T2008_PlatformSutra_2000.pdf"
+  - "https://www.bdkamerica.org/product/the-blue-cliff-record/"
+  - "https://www.bdkamerica.org/product/three-chan-classics/"
+  - "https://www.bdkamerica.org/product/the-three-pure-land-sutras/"
+  - "https://www.bdkamerica.org/product/senchaku-hongan-nembutsu-shu-a-collection-of-passages-on-the-nembutsu/"
+  - "https://www.bdkamerica.org/product/kyogyoshinsho-on-teaching-practice-faith-and-enlightenment/"
 ---
 
 # Textos sagrados del mundo comparados
@@ -1337,6 +1343,10 @@ La distinción se desarrolla con el inventario de las tres cestas, los cinco nik
 
 [[jainismo/doctrina/ahimsa-ascetismo|Ahimsa y ascetismo jainista]] explica la relación entre votos monásticos, votos laicos y textos de examen ritual. [[budismo/doctrina/vacuidad-no-yo|Vacuidad y no-yo]] distingue los discursos sobre el no-yo del desarrollo de la literatura de la perfección de la sabiduría. [[budismo/historia/tibetano-dalai-lamas|El budismo tibetano y los dalái lamas]] presenta el Kangyur y el Tengyur y la variación entre sus ediciones; no son títulos de un único libro. [567, 568, 569, 570, 571, 572]
 
+## Colecciones de casos Chan y sutras de la Tierra Pura
+
+[[budismo/historia/zen-historia-koans|Zen: historia y koans]] distingue el Sutra de la Plataforma de las colecciones medievales de casos: Registro del Acantilado Azul, Barrera sin puerta y Libro de la Serenidad. No todos los diálogos atribuidos a maestros Tang fueron registrados en su época. [[budismo/doctrina/tierra-pura|Budismo de la Tierra Pura]] explica el corpus japonés de tres sutras y los tratados de Honen y Shinran. [[budismo/historia/budismo-hoy|El budismo hoy]] contextualiza los proyectos de traducción digital, incluido 84000. [572, 573, 574, 575, 576, 577, 578]
+
 ## Fuentes
 
 - UNESCO. [Tradition of Vedic chanting](https://ich.unesco.org/en/RL/vedic-chanting-00062).
@@ -1941,3 +1951,9 @@ La distinción se desarrolla con el inventario de las tres cestas, los cinco nik
 570. [84000, The Heart of the Perfection of Wisdom, the Blessed Mother, Toh 21](https://www.84000.co/translation/toh21.pdf).
 571. [84000, What Are the Kangyur and the Tengyur?](https://scholar.84000.co/article/what-are-the-kangyur-and-tengyur).
 572. [84000, Facts and Figures About the Kangyur and Tengyur](https://scholar.84000.co/article/facts-and-figures-about-the-kangyur-and-tengyur).
+573. [BDK, The Platform Sutra, traducción e introducción histórica](https://www.bdk.or.jp/document/dgtl-dl/dBET_T2008_PlatformSutra_2000.pdf).
+574. [BDK America, The Blue Cliff Record](https://www.bdkamerica.org/product/the-blue-cliff-record/).
+575. [BDK America, Three Chan Classics (incluye Wumen’s Gate)](https://www.bdkamerica.org/product/three-chan-classics/).
+576. [BDK America, The Three Pure Land Sutras](https://www.bdkamerica.org/product/the-three-pure-land-sutras/).
+577. [BDK America, Senchaku Hongan Nembutsu Shū, obra de Hōnen](https://www.bdkamerica.org/product/senchaku-hongan-nembutsu-shu-a-collection-of-passages-on-the-nembutsu/).
+578. [BDK America, Kyōgyōshinshō: On Teaching, Practice, Faith, and Enlightenment](https://www.bdkamerica.org/product/kyogyoshinsho-on-teaching-practice-faith-and-enlightenment/).

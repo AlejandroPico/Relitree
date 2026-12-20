@@ -4,6 +4,13 @@ El registro de entregas recoge el trabajo incorporado. Las fases pendientes deta
 
 ## Registro de entregas
 
+- [x] Relitree 1.8.95. E43.3: cuatro estudios internos de Budismo completados (21.846 palabras de cuerpo, 108 figuras: 59 fotografías/reproducciones acreditadas, con 21 archivos documentales nuevos, y 49 esquemas originales; 73 referencias bibliográficas por artículo acumuladas). Fase E43 cerrada: doce de doce entradas completas. E42 permanece cerrada. Se actualizan los seis temas E01, manteniendo las estimaciones demográficas de referencia y distinguiendo medidas alternativas.
+  - [Zen: historia y koans](enciclopedia/es/religiones/budismo/historia/zen-historia-koans.md): 5.824 palabras, 21 figuras, 17 fuentes.
+  - [Budismo de la Tierra Pura](enciclopedia/es/religiones/budismo/doctrina/tierra-pura.md): 5.562 palabras, 25 figuras, 15 fuentes.
+  - [El budismo en Occidente](enciclopedia/es/religiones/budismo/historia/occidente.md): 5.265 palabras, 27 figuras, 20 fuentes.
+  - [El budismo hoy](enciclopedia/es/religiones/budismo/historia/budismo-hoy.md): 5.195 palabras, 35 figuras, 21 fuentes.
+  - Temas E01: 05, 06, 07, 08, 09 y 10 actualizados; se mantienen las estimaciones mundiales de referencia. Siguiente fase E44: tradiciones de Budismo y Jainismo (1/5). Las dos fichas matrices ya desarrolladas se revisarán en E44; quedan diez fichas de tradición por desarrollar. Se conserva el pendiente específico de fotografía documental de E40.1.
+
 - [x] Relitree 1.8.94. E43.2: cuatro estudios internos de Jainismo y Budismo completados (22.594 palabras de cuerpo, 101 figuras: 52 fotografías/reproducciones acreditadas, con 22 archivos documentales nuevos, y 49 esquemas originales; 87 referencias bibliográficas por artículo acumuladas). E43 alcanza ocho de doce entradas completas; E42 permanece cerrada. Se actualizan cinco temas E01 y se revisa el sexto sin modificar datos demográficos.
   - [Ahimsa y ascetismo jainista](enciclopedia/es/religiones/jainismo/doctrina/ahimsa-ascetismo.md): 5.566 palabras, 20 figuras, 21 fuentes.
   - [Vacuidad y no-yo](enciclopedia/es/religiones/budismo/doctrina/vacuidad-no-yo.md): 5.413 palabras, 21 figuras, 22 fuentes.
