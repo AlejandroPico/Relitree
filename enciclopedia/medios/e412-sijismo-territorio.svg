@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="565" viewBox="0 0 1080 565" role="img" aria-labelledby="title desc"><title id="title">Lugares de la tradición</title><desc id="desc">Centros de peregrinación y memoria. Nankana y Kartarpur: Nacimiento y comunidad de Nanak.; Amritsar: Harimandir y Akal Takht.; Anandpur: Takht Kesgarh y memoria de 1699.; Patna: Nacimiento de Gobind Singh.; Nanded: Takht Hazur y memoria de 1708.; Talwandi Sabo: Takht Damdama y escritura.</desc>
+<rect width="1080" height="565" fill="#f3f5f2"/>
+<rect width="1080" height="99" fill="#203d46"/>
+<text x="32" y="43" font-family="Arial, Helvetica, sans-serif" font-size="32" fill="#fff" font-weight="700">Lugares de la tradición</text>
+<text x="32" y="76" font-family="Arial, Helvetica, sans-serif" font-size="20" fill="#d3e6e2">Centros de peregrinación y memoria</text>
+<rect x="32" y="118" width="328" height="164" rx="3" fill="#e2ece9" stroke="#45796f" stroke-width="2"/>
+<rect x="32" y="118" width="7" height="164" fill="#45796f"/>
+<text x="52" y="147" font-family="Arial, Helvetica, sans-serif" font-size="21" fill="#203d46" font-weight="700">Nankana y Kartarpur</text>
+<text x="52" y="176" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#233d46">Nacimiento y comunidad de</text>
+<text x="52" y="197" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#233d46">Nanak.</text>
+<rect x="376" y="118" width="328" height="164" rx="3" fill="#e2ece9" stroke="#45796f" stroke-width="2"/>
+<rect x="376" y="118" width="7" height="164" fill="#45796f"/>
+<text x="396" y="147" font-family="Arial, Helvetica, sans-serif" font-size="21" fill="#203d46" font-weight="700">Amritsar</text>
+<text x="396" y="176" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#233d46">Harimandir y Akal Takht.</text>
+<rect x="720" y="118" width="328" height="164" rx="3" fill="#e2ece9" stroke="#45796f" stroke-width="2"/>
+<rect x="720" y="118" width="7" height="164" fill="#45796f"/>
+<text x="740" y="147" font-family="Arial, Helvetica, sans-serif" font-size="21" fill="#203d46" font-weight="700">Anandpur</text>
+<text x="740" y="176" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#233d46">Takht Kesgarh y memoria de</text>
+<text x="740" y="197" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#233d46">1699.</text>
+<rect x="32" y="299" width="328" height="164" rx="3" fill="#f7ebd8" stroke="#a36b36" stroke-width="2"/>
+<rect x="32" y="299" width="7" height="164" fill="#a36b36"/>
+<text x="52" y="328" font-family="Arial, Helvetica, sans-serif" font-size="21" fill="#203d46" font-weight="700">Patna</text>
+<text x="52" y="357" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#233d46">Nacimiento de Gobind Singh.</text>
+<rect x="376" y="299" width="328" height="164" rx="3" fill="#f7ebd8" stroke="#a36b36" stroke-width="2"/>
+<rect x="376" y="299" width="7" height="164" fill="#a36b36"/>
+<text x="396" y="328" font-family="Arial, Helvetica, sans-serif" font-size="21" fill="#203d46" font-weight="700">Nanded</text>
+<text x="396" y="357" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#233d46">Takht Hazur y memoria de 1708.</text>
+<rect x="720" y="299" width="328" height="164" rx="3" fill="#f7ebd8" stroke="#a36b36" stroke-width="2"/>
+<rect x="720" y="299" width="7" height="164" fill="#a36b36"/>
+<text x="740" y="328" font-family="Arial, Helvetica, sans-serif" font-size="21" fill="#203d46" font-weight="700">Talwandi Sabo</text>
+<text x="740" y="357" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#233d46">Takht Damdama y escritura.</text>
+<path d="M32 487H1048" stroke="#90a5a1" stroke-width="1"/>
+<text x="32" y="520" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#385451">Relitree · esquema comparativo de elaboración propia</text>
+</svg>

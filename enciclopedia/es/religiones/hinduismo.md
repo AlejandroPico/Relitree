@@ -1,7 +1,7 @@
 ---
 estado: completo
 fase: E34
-palabras: 11706
+palabras: 11774
 titulo_indice: Hinduismo
 ficha_resumen: {"Atlas": "Hinduismo clásico y continuidad por épocas", "Marco histórico": "Subcontinente indio y redes regionales y transnacionales", "Textos": "Vedas, Upanishads, epopeyas, Puranas y tradiciones de culto", "Formas de práctica": "Ritual doméstico y de templo, peregrinación, yoga y devoción", "Afiliación mundial": "Cerca de 1.200 millones en 2020, según Pew Research Center"}
 fuentes:
@@ -213,6 +213,11 @@ fuentes:
   - "https://academic.oup.com/book/9305"
   - "https://doi.org/10.1093/obo/9780195399318-0203"
   - "https://link.springer.com/article/10.1186/s40613-017-0058-8"
+  - "https://academic.oup.com/edited-volume/34369"
+  - "https://plato.stanford.edu/entries/sikh-philosophy/"
+  - "https://academic.oup.com/book/3420"
+  - "https://eos.learnpunjabi.org/KHALSA.html"
+  - "https://punjab.global.ucsb.edu/sites/default/files/sitefiles/journals/volume21/21_2/3-Joginder%20Singh%2021.2.pdf"
 ---
 
 # El hinduismo por épocas
@@ -602,6 +607,10 @@ El [[indo|mundo harappense]] ofrece sellos, figurillas, instalaciones de agua y 
 
 Las [[sasia-pre|tradiciones prehistóricas del sur de Asia]] permiten examinar la larga historia de prácticas simbólicas mediante arqueología, sin atribuirles retrospectivamente un hinduismo constituido. El parentesco [[indo-irania|indoiranio]] de formas rituales y lingüísticas ayuda a contextualizar la tradición védica, aunque no constituye una religión única conservada intacta. En el periodo medieval la [[sant-mat|tradición sant]] comprende voces como Kabir, Ravidas, Dadú y Namdev, con distintas concepciones de la devoción y el nombre divino. La transmisión oral, las líneas de maestros y los contactos con sufismo y sijismo se estudian en sus contextos históricos, distinguiendo los sants medievales de los movimientos modernos Sant Mat. [202, 203, 204, 205, 206, 207, 208, 209, 210]
 
+### El sijismo en su contexto surasiático
+
+La formación del [[sijismo]] se estudia junto a la tradición devocional sant y otros repertorios del Panyab, sin reducirla a una derivación del hinduismo ni del islam. La propia tradición de gurús, el Guru Granth Sahib, las instituciones comunitarias y la [[khalsa]] constituyen elementos de una trayectoria diferenciada. El movimiento [[namdhari]] surgió posteriormente en el interior del mundo sij, con una concepción propia de la sucesión de gurús. [211, 212, 213, 214, 215]
+
 
 ## Fuentes
 
@@ -817,3 +826,9 @@ Las [[sasia-pre|tradiciones prehistóricas del sur de Asia]] permiten examinar l
 208. [Hess. Bodies of Song: Kabir Oral Traditions and Performative Worlds in Northern India](https://academic.oup.com/book/9305).
 209. [Juergensmeyer y Lane. Radhasoami Tradition, Oxford Bibliographies (2018)](https://doi.org/10.1093/obo/9780195399318-0203).
 210. [The modern monastic Santmat movement of Bihar: building bridges between Sanātana Dharma and Sant-Mat (2017)](https://link.springer.com/article/10.1186/s40613-017-0058-8).
+
+211. [P. Singh y L. Fenech, eds. The Oxford Handbook of Sikh Studies](https://academic.oup.com/edited-volume/34369).
+212. [Stanford Encyclopedia of Philosophy. Sikh Philosophy](https://plato.stanford.edu/entries/sikh-philosophy/).
+213. [Pashaura Singh. The Bhagats of the Guru Granth Sahib](https://academic.oup.com/book/3420).
+214. [Encyclopaedia of Sikhism, Punjabi University. Khalsa](https://eos.learnpunjabi.org/KHALSA.html).
+215. [Joginder Singh. Namdhari Sikhs of Punjab: Historical Profile](https://punjab.global.ucsb.edu/sites/default/files/sitefiles/journals/volume21/21_2/3-Joginder%20Singh%2021.2.pdf).

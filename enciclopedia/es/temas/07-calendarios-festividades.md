@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 7923
+palabras: 7981
 fuentes:
   - "https://books.google.com/books?vid=ISBN0521438780"
   - "https://academic.oup.com/book/36659"
@@ -466,6 +466,11 @@ fuentes:
   - "https://www.iranicaonline.org/articles/yasna/"
   - "https://egyankosh.ac.in/bitstream/123456789/48764/1/Block-2.pdf"
   - "https://academic.oup.com/reference/62357/reference-article-abstract/554515612"
+  - "https://academic.oup.com/book/568"
+  - "https://religionmediacentre.org.uk/factsheets/sikh-vaisakhi/"
+  - "https://www.sikhpa.com/campaigns/sikhvaisakhi/"
+  - "https://www.sribhainisahib.com/"
+  - "https://doi.org/10.7208/chicago/9780226845944.001.0001"
 ---
 
 # Calendarios y festividades del mundo
@@ -1162,6 +1167,10 @@ Los cultos de la [[dravidica|religión popular dravídica]] se organizan con cal
 
 En [[sasia-pre|Asia meridional prehistórica]], la estacionalidad de un asentamiento no acredita un calendario de fiestas. Los repertorios litúrgicos de las ramas [[indo-irania|indoiranias]] permiten comparar ofrendas y recitaciones, no reconstruir sin más un calendario común completo. En las comunidades de [[sant-mat|tradición sant]], los aniversarios de maestros, cantos colectivos y las peregrinaciones varkari a Pandharpur responden a trayectorias locales y calendarios propios. [451, 452, 453, 454, 455]
 
+### Vaisakhi y memoria de las comunidades sijs
+
+El [[sijismo]] conmemora los aniversarios de los gurús y otras fechas de su historia. Vaisakhi recuerda de manera destacada la institución de la [[khalsa]] en 1699, además del contexto estacional punyabí. En la tradición [[namdhari]] también se recuerda la organización de 1857 y se celebran encuentros musicales de primavera, con prácticas litúrgicas y calendarios propios de las congregaciones. [456, 457, 458, 459, 460]
+
 
 ## Fuentes
 
@@ -1645,3 +1654,9 @@ En [[sasia-pre|Asia meridional prehistórica]], la estacionalidad de un asentami
 453. [Encyclopaedia Iranica. Yasna](https://www.iranicaonline.org/articles/yasna/).
 454. [IGNOU. Saint Poetic Tradition of Maharashtra](https://egyankosh.ac.in/bitstream/123456789/48764/1/Block-2.pdf).
 455. [Ganguly. Varkaris, Oxford Bibliographies](https://academic.oup.com/reference/62357/reference-article-abstract/554515612).
+
+456. [Eleanor Nesbitt. Sikhism: A Very Short Introduction (2.ª ed., 2016)](https://academic.oup.com/book/568).
+457. [Religion Media Centre. Factsheet: Vaisakhi](https://religionmediacentre.org.uk/factsheets/sikh-vaisakhi/).
+458. [Sikh Press Association. The Sikh Vaisakhi](https://www.sikhpa.com/campaigns/sikhvaisakhi/).
+459. [Sri Bhaini Sahib. Sitio institucional, archivos religiosos y culturales](https://www.sribhainisahib.com/).
+460. [Gurminder Kaur Bhogal. Sikh Kirtan and Its Journeys: Instruments, Theories, Technologies (2025)](https://doi.org/10.7208/chicago/9780226845944.001.0001).

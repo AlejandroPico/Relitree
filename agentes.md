@@ -244,6 +244,9 @@ La entrega 40.6 publica ambas fichas finales en Relitree 1.8.85. E40.6: 21.041 p
 
 La entrega 41.1 publica tres fichas en Relitree 1.8.86. E41.1: 30.282 palabras de cuerpo, 47 figuras (12 fotografías o reproducciones acreditadas, 35 esquemas originales) y 88 referencias bibliográficas. Tres de nueve fichas completas; mantenimiento de los seis temas comparativos de E01 y del tema de los orígenes, además del artículo principal de hinduismo. Retirada la filiación directa no demostrada Levante-Asia meridional prehistórica y sustituido el icono de la tradición sant por un motivo propio. Pendiente específico de fotografía documental de E40.1. Siguientes: Sijismo (sijismo), Khalsa (khalsa), Namdhari (namdhari).
 
+La entrega 41.2 publica tres fichas en Relitree 1.8.87. E41.2: 32.140 palabras de cuerpo, 49 figuras (15 fotografías o reproducciones acreditadas, 34 esquemas originales) y 89 referencias bibliográficas. Seis de nueve fichas completas; mantenimiento de los seis temas comparativos de E01 y de las fichas de tradición sant e hinduismo. Reclasificada la relación sant-sijismo como influencia y la corriente namdhari como reforma sij. La Khalsa se mantiene como institución de origen sij; sin doble recuento poblacional. Pendiente específico de fotografía documental de E40.1. Siguientes: Kabir Panth (kabir-panth), Radha Soami (radhasoami) y Ravidassia (ravidassia).
+
+
 
 
 ## Mantenimiento acumulativo de E01

@@ -1362,8 +1362,8 @@
  },
  "sijismo": {
   "nombre": "Sijismo",
-  "alias": [],
-  "resumen": "Fe fundada por Gurú Nanak en el Panyab: un solo Dios, igualdad y servicio, guiada hoy por el Gurú Granth Sahib."
+  "alias": ["Sikhismo", "Sikh", "Sikhi", "Sij"],
+  "resumen": "Religión de origen punyabí, con Guru Nanak y los sucesores, Guru Granth Sahib como gurú permanente, unidad divina, servicio y comunidad. Religión diferenciada, en contacto histórico con la tradición sant."
  },
  "siriaca": {
   "nombre": "Iglesia ortodoxa siríaca",
@@ -2379,8 +2379,8 @@
  },
  "khalsa": {
   "nombre": "Khalsa",
-  "alias": [],
-  "resumen": "Orden de sijs iniciados creada por Gurú Gobind Singh, con sus cinco símbolos."
+  "alias": ["Khālsā", "Panth Khalsa"],
+  "resumen": "Institución iniciática sij instituida por Guru Gobind Singh en 1699. Amrit Sanchar, cinco K, rahit y responsabilidad colectiva; no confesión independiente del sijismo."
  },
  "terapanth": {
   "nombre": "Terapanth",
@@ -2389,8 +2389,8 @@
  },
  "namdhari": {
   "nombre": "Namdhari",
-  "alias": [],
-  "resumen": "Rama sij que reconoce una línea de gurús vivos."
+  "alias": ["Namdhari Sikh", "Namdharis", "Kuka", "Kukas"],
+  "resumen": "Corriente reformista sij organizada por Ram Singh en 1857, con antecedentes en Balak Singh, nombre divino, disciplina, música y sucesión propia de gurús vivos."
  },
  "ravidassia": {
   "nombre": "Ravidassia",

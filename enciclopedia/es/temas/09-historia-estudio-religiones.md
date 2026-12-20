@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 8276
+palabras: 8338
 fuentes:
   - "https://fid4sa-repository.ub.uni-heidelberg.de/110/1/VedicCanon_1997.pdf"
   - "https://ich.unesco.org/en/RL/vedic-chanting-00062"
@@ -639,6 +639,10 @@ fuentes:
   - "https://academic.oup.com/book/27664/chapter-abstract/197781434"
   - "https://academic.oup.com/book/9305"
   - "https://api.pageplace.de/preview/DT0400.9781136119941_A26887098/preview-9781136119941_A26887098.pdf"
+  - "https://academic.oup.com/edited-volume/34369/chapter-abstract/291503396"
+  - "https://punjab.global.ucsb.edu/sites/default/files/sitefiles/journals/volume21/21_2/3-Joginder%20Singh%2021.2.pdf"
+  - "https://academic.oup.com/book/59026/chapter-abstract/496233939"
+  - "https://doi.org/10.7208/chicago/9780226845944.001.0001"
 ---
 
 # Historia del estudio de las religiones
@@ -1343,6 +1347,10 @@ Las fuentes antiguas en tamil ofrecen testimonios de algunas divinidades y paisa
 
 Para [[sasia-pre|la prehistoria del sur de Asia]] se distinguen datación, contexto y atribución ritual, especialmente al interpretar imágenes rupestres y enterramientos. El estudio [[indo-irania|indoiranio]] compara correspondencias lingüísticas, métricas y litúrgicas: la identificación arqueológica con una población específica no es automática. En [[sant-mat|la tradición sant]], las variantes orales de Kabir, la transmisión de compilaciones y el análisis de hagiografías muestran la importancia de distinguir al poeta histórico de su recepción comunitaria posterior. [613, 614, 615, 616, 617, 618]
 
+### Historiografía sij: fuentes, memoria e instituciones
+
+El estudio del [[sijismo]] distingue las composiciones de los gurús, relatos de vida y fuentes institucionales; la historiografía de la [[khalsa]] compara versiones diversas sobre 1699 y la evolución del rahit. El movimiento [[namdhari]] se examina mediante fuentes coloniales, memoria comunitaria, historia social y estudios de música devocional. La cronología crítica y el respeto por la autocomprensión de las comunidades son compatibles. [619, 620, 621, 622, 623, 624]
+
 
 ## Fuentes
 
@@ -1996,3 +2004,10 @@ Para [[sasia-pre|la prehistoria del sur de Asia]] se distinguen datación, conte
 616. [Parpola. Early Indo-Iranians on the Eurasian Steppes](https://academic.oup.com/book/27664/chapter-abstract/197781434).
 617. [Hess. Bodies of Song: Kabir Oral Traditions and Performative Worlds in Northern India](https://academic.oup.com/book/9305).
 618. [Early Hindi hagiographies by Anantadās (introducción crítica)](https://api.pageplace.de/preview/DT0400.9781136119941_A26887098/preview-9781136119941_A26887098.pdf).
+
+619. [P. Singh y L. Fenech, eds. The Oxford Handbook of Sikh Studies](https://academic.oup.com/edited-volume/34369).
+620. [Louis E. Fenech. The Khalsa and the Rahit](https://academic.oup.com/edited-volume/34369/chapter-abstract/291503396).
+621. [Purnima Dhavan. Early Narratives of the Last Guru and the Creation of the Khalsa](https://academic.oup.com/book/34589/chapter-abstract/294152193).
+622. [Joginder Singh. Namdhari Sikhs of Punjab: Historical Profile](https://punjab.global.ucsb.edu/sites/default/files/sitefiles/journals/volume21/21_2/3-Joginder%20Singh%2021.2.pdf).
+623. [Janice Protopapas. Hale da Divan: Trance, Historical Consciousness, and the Ecstasy of Separation in Namdhari Sikh Services](https://academic.oup.com/book/59026/chapter-abstract/496233939).
+624. [Gurminder Kaur Bhogal. Sikh Kirtan and Its Journeys: Instruments, Theories, Technologies (2025)](https://doi.org/10.7208/chicago/9780226845944.001.0001).

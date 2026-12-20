@@ -82,5 +82,17 @@
     "clave": "relacion:derivacion:levante-paleo:sasia-pre:principal",
     "motivo": "Las evidencias arqueológicas de movilidad y ocupación humana no acreditan una derivación religiosa desde el Paleolítico levantino. La ficha documenta las evidencias prehistóricas regionales y los límites de su interpretación.",
     "fuente": "https://www.nature.com/articles/s41467-020-14668-4"
+  },
+  {
+    "base": "6da13a45f34c9ef9823a8b1503d9a2ff167a0d1c",
+    "clave": "relacion:derivacion:sant-mat:sijismo:principal",
+    "motivo": "La diversidad de los sants no constituye una institución matriz única. El contacto devocional y textual se recoge como influencia, no como una genealogía religiosa directa.",
+    "fuente": "https://academic.oup.com/book/3420"
+  },
+  {
+    "base": "6da13a45f34c9ef9823a8b1503d9a2ff167a0d1c",
+    "clave": "relacion:cisma:sijismo:namdhari:principal",
+    "motivo": "El movimiento organizado por Ram Singh en 1857 se estudia como reforma interna del sijismo con una autoridad propia, no como acto formal de cisma.",
+    "fuente": "https://academic.oup.com/book/40079/chapter-abstract/340996456"
   }
 ]

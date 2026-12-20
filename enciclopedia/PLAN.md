@@ -814,15 +814,18 @@ Las primeras entregas cubren los movimientos judíos modernos. Los Saduceos se s
 
 ## Fase E41 · Hinduismo y sijismo · tradiciones (4/4)
 
+**Entrega 41.2.** Relitree 1.8.87. E41.2: 32.140 palabras de cuerpo, 49 figuras (15 fotografías o reproducciones acreditadas, 34 esquemas originales) y 89 referencias bibliográficas. Seis de nueve fichas completas; mantenimiento de los seis temas comparativos de E01 y de las fichas de tradición sant e hinduismo. Reclasificada la relación sant-sijismo como influencia y la corriente namdhari como reforma sij. La Khalsa se mantiene como institución de origen sij; sin doble recuento poblacional. Pendiente específico de fotografía documental de E40.1.
+
+
 **Entrega 41.1.** Relitree 1.8.86. E41.1: 30.282 palabras de cuerpo, 47 figuras (12 fotografías o reproducciones acreditadas, 35 esquemas originales) y 88 referencias bibliográficas. Tres de nueve fichas completas; mantenimiento de los seis temas comparativos de E01 y del tema de los orígenes, además del artículo principal de hinduismo. Retirada la filiación directa no demostrada Levante-Asia meridional prehistórica y sustituido el icono de la tradición sant por un motivo propio. Pendiente específico de fotografía documental de E40.1.
 
 
 - [x] [Tradiciones prehistóricas del sur de Asia](es/religiones/sasia-pre.md). 10.057 palabras de cuerpo, 11 esquemas y 4 fotografías o reproducciones.
 - [x] [Religión indoirania](es/religiones/indo-irania.md). 10.091 palabras de cuerpo, 12 esquemas y 4 fotografías o reproducciones.
 - [x] [Tradición sant](es/religiones/sant-mat.md). 10.134 palabras de cuerpo, 12 esquemas y 4 fotografías o reproducciones.
-- Sijismo (`sijismo`)
-- Khalsa (`khalsa`)
-- Namdhari (`namdhari`)
+- [x] [Sijismo](es/religiones/sijismo.md). 11.076 palabras de cuerpo, 9 esquemas y 6 fotografías o reproducciones.
+- [x] [Khalsa](es/religiones/khalsa.md). 10.177 palabras de cuerpo, 12 esquemas y 4 fotografías o reproducciones.
+- [x] [Namdhari](es/religiones/namdhari.md). 10.887 palabras de cuerpo, 13 esquemas y 5 fotografías o reproducciones.
 - Kabir Panth (`kabir-panth`)
 - Radha Soami (`radhasoami`)
 - Ravidassia (`ravidassia`)

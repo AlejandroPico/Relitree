@@ -1,7 +1,7 @@
 ---
 estado: completo
 fase: E41
-palabras: 10134
+palabras: 10208
 ficha_resumen: {"Cronología":"Desde fines del siglo XIII y el XIV; trayectorias posteriores diversas","Ámbito":"Norte de India, Punjab, Maharashtra y diásporas","Figuras":"Kabir, Ravidas, Namdev, Dadú y otros sants","Enseñanzas":"Devoción, nombre, maestro; tradiciones nirguṇa y saguṇa","Textos":"Bijak, Panchvani, poesía maratí; bhagat bani del Guru Granth Sahib","Organización":"Comunidades y linajes distintos; no religión institucional unificada"}
 fuentes:
   - "https://www.mlbd.in/products/the-sants-studies-in-a-devotional-tradition-of-india-by-karine-schomer-w-h-mcleod-9788120802773-8120802772"
@@ -34,6 +34,10 @@ fuentes:
   - "https://academic.oup.com/book/27793/chapter-abstract/198051688"
   - "https://www.mdpi.com/2077-1444/10/4/230"
   - "https://researchportal.murdoch.edu.au/esploro/outputs/bookChapter/Two-truths-are-told-Tagores-Kabir/991005541185207891"
+  - "https://academic.oup.com/edited-volume/34369"
+  - "https://plato.stanford.edu/entries/sikh-philosophy/"
+  - "https://eos.learnpunjabi.org/KHALSA.html"
+  - "https://punjab.global.ucsb.edu/sites/default/files/sitefiles/journals/volume21/21_2/3-Joginder%20Singh%2021.2.pdf"
 ---
 
 # Tradición sant
@@ -496,6 +500,11 @@ Las formas de transmisión de la poesía sant plantean una cuestión especialmen
 
 En la lectura comparada, las fichas de cada comunidad ofrecen la oportunidad de conocer esas diferencias. Un lector interesado por la figura de Ravidas puede pasar al estudio de las instituciones que preservan su memoria; quien estudie a Guru Nanak puede abrir las tradiciones históricas del sijismo y sus formas de autoridad escritural. El itinerario no convierte la tradición sant en una confesión única. Muestra cómo se relacionan obras de poesía, las prácticas religiosas de sus transmisores y movimientos de distintos orígenes que se han desarrollado durante varios siglos.
 
+### Relación histórica con el sijismo
+
+La [[sant-mat|tradición sant]] y el [[sijismo]] comparten un medio devocional y textual de gran diversidad. El Guru Granth Sahib incluye composiciones de Kabir, Ravidas, Namdev y otros bhagats; ello no convierte el sijismo en una rama institucional de una religión sant única. Relitree registra esta relación como influencia y proximidad histórica, diferenciándola de la genealogía de los propios gurús sijs. La [[khalsa]] es una institución sij y los [[namdhari|namdharis]] constituyen una corriente reformista posterior. [31, 32, 7, 33, 34]
+
+
 ## Fuentes
 
 1. [Schomer y McLeod (eds.). The Sants: Studies in a Devotional Tradition of India](https://www.mlbd.in/products/the-sants-studies-in-a-devotional-tradition-of-india-by-karine-schomer-w-h-mcleod-9788120802773-8120802772).
@@ -528,3 +537,8 @@ En la lectura comparada, las fichas de cada comunidad ofrecen la oportunidad de 
 28. [Takhar. We Are Not Sikhs or Hindus: Issues of Identity Among the Valmikis and Ravidasis in Britain (2011)](https://academic.oup.com/book/27793/chapter-abstract/198051688).
 29. [Divine Light and Melodies Lead the Way: The Santmat Tradition of Bihar, Religions (2019)](https://www.mdpi.com/2077-1444/10/4/230).
 30. [Two truths are told: Tagore’s Kabir, Murdoch University bibliography](https://researchportal.murdoch.edu.au/esploro/outputs/bookChapter/Two-truths-are-told-Tagores-Kabir/991005541185207891).
+
+31. [P. Singh y L. Fenech, eds. The Oxford Handbook of Sikh Studies](https://academic.oup.com/edited-volume/34369).
+32. [Stanford Encyclopedia of Philosophy. Sikh Philosophy](https://plato.stanford.edu/entries/sikh-philosophy/).
+33. [Encyclopaedia of Sikhism, Punjabi University. Khalsa](https://eos.learnpunjabi.org/KHALSA.html).
+34. [Joginder Singh. Namdhari Sikhs of Punjab: Historical Profile](https://punjab.global.ucsb.edu/sites/default/files/sitefiles/journals/volume21/21_2/3-Joginder%20Singh%2021.2.pdf).

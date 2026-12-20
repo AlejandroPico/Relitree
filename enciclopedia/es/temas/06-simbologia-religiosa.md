@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 8247
+palabras: 8323
 fuentes:
   - "https://academic.oup.com/book/50014/chapter-abstract/422709244"
   - "https://gretil.sub.uni-goettingen.de/gretil.htm"
@@ -515,6 +515,10 @@ fuentes:
   - "https://academic.oup.com/book/3420"
   - "https://academic.oup.com/book/9305"
   - "https://plato.stanford.edu/archives/sum2026/entries/sikh-philosophy/"
+  - "https://plato.stanford.edu/entries/sikh-philosophy/"
+  - "https://eos.learnpunjabi.org/FIVE%20SYMBOLS.html"
+  - "https://pluralism.org/sites/g/files/omnuum10836/files/pluralism/files/the_five_ks.pdf"
+  - "https://www.philtar.ac.uk/encyclopedia/sikhism/namdha.html"
 ---
 
 # Simbología religiosa comparada
@@ -1203,6 +1207,10 @@ Los caballos votivos de Aiyanar, las figuras guardianas, las ofrendas a Amman y 
 
 Los motivos de Bhimbetka pertenecen a distintas fases: la representación de animales en el nodo [[sasia-pre|prehistórico]] no equivale a un emblema confesional. Para [[indo-irania|la reconstrucción indoirania]], el fuego y las plantas rituales se conocen por comparación entre textos, sin un emblema arqueológico universal. El libro abierto y ondas de canto de [[sant-mat|la tradición sant]] constituyen un dibujo propio que evoca la transmisión de poesía, no el Ik Onkar específico del sijismo ni un símbolo obligatorio de las diversas comunidades. [496, 497, 498, 499, 500, 501, 502]
 
+### Símbolos sijs y observancia iniciática
+
+El Ik Onkar expresa la unidad divina en el [[sijismo]]. Khanda y Nishan Sahib se reconocen en contextos comunitarios; los cinco artículos de fe de la [[khalsa]] son kesh, kangha, kara, kirpan y kachhera. No equivalen a una lista de cinco imágenes ni obligan a considerar que todo sij está iniciado. La indumentaria blanca y el turbante tradicional de los [[namdhari|namdharis]] acompañan su disciplina, sin que deban presentarse como un emblema exclusivo acreditado de la comunidad. [503, 504, 505, 506]
+
 
 ## Fuentes
 
@@ -1734,3 +1742,8 @@ Los motivos de Bhimbetka pertenecen a distintas fases: la representación de ani
 500. [Pashaura Singh. The Bhagats of the Guru Granth Sahib, Oxford University Press (2003)](https://academic.oup.com/book/3420).
 501. [Hess. Bodies of Song: Kabir Oral Traditions and Performative Worlds in Northern India](https://academic.oup.com/book/9305).
 502. [Stanford Encyclopedia of Philosophy. Sikh Philosophy](https://plato.stanford.edu/archives/sum2026/entries/sikh-philosophy/).
+
+503. [Stanford Encyclopedia of Philosophy. Sikh Philosophy](https://plato.stanford.edu/entries/sikh-philosophy/).
+504. [Encyclopaedia of Sikhism. Five Symbols](https://eos.learnpunjabi.org/FIVE%20SYMBOLS.html).
+505. [The Pluralism Project, Harvard University. The Five K’s](https://pluralism.org/sites/g/files/omnuum10836/files/pluralism/files/the_five_ks.pdf).
+506. [University of Cumbria, Philtar. Namdharis](https://www.philtar.ac.uk/encyclopedia/sikhism/namdha.html).

@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 8686
+palabras: 8762
 fuentes:
   - "https://obnb.uk/p16707532-the-rigveda-the-earliest-religious-poetry-of-india"
   - "https://fid4sa-repository.ub.uni-heidelberg.de/110/1/VedicCanon_1997.pdf"
@@ -548,6 +548,9 @@ fuentes:
   - "https://academic.oup.com/book/12866"
   - "https://academic.oup.com/book/3420"
   - "https://academic.oup.com/book/9305"
+  - "https://academic.oup.com/edited-volume/34369/chapter-abstract/291499834"
+  - "https://punjab.global.ucsb.edu/sites/default/files/sitefiles/journals/volume21/21_2/3-Joginder%20Singh%2021.2.pdf"
+  - "https://pure.southwales.ac.uk/ws/portalfiles/portal/2267634/O._K._Takhar_2001_1836068.pdf"
 ---
 
 # Textos sagrados del mundo comparados
@@ -1270,6 +1273,10 @@ La [[dravidica|religión popular dravídica]] no posee un corpus canónico compa
 
 Las [[sasia-pre|tradiciones prehistóricas de Asia meridional]] carecen de textos sagrados identificables. La [[indo-irania|religión indoirania]] se reconstruye comparando principalmente Rigveda y Avesta, fuentes históricamente diferenciadas, no un canon único conservado. La [[sant-mat|tradición sant]] se transmite mediante versos cantados, colecciones como el Bijak y la Panchvani, poesía maratí y composiciones de los bhagats incorporadas al Guru Granth Sahib. La forma oral de transmisión no implica uniformidad textual ni institucional. [528, 529, 530, 531, 532, 533, 534]
 
+### Escritura sij y diferencias de autoridad
+
+El [[sijismo|Guru Granth Sahib]], que reúne composiciones de los gurús y de otros autores, es reconocido como gurú permanente de la comunidad desde 1708. La [[khalsa|Khalsa]] desarrolla el compromiso iniciático y la disciplina sin establecer un canon independiente. Los [[namdhari|namdharis]] veneran las escrituras sijs, también conceden especial relevancia al Dasam Granth y reconocen una sucesión de gurús vivos. No debe confundirse la veneración de la escritura con una identidad de concepciones acerca de la autoridad religiosa. [535, 533, 536, 537, 538]
+
 
 ## Fuentes
 
@@ -1834,3 +1841,8 @@ Las [[sasia-pre|tradiciones prehistóricas de Asia meridional]] carecen de texto
 532. [Hess y Singh. The Bijak of Kabir, Oxford University Press (2002)](https://academic.oup.com/book/12866).
 533. [Pashaura Singh. The Bhagats of the Guru Granth Sahib, Oxford University Press (2003)](https://academic.oup.com/book/3420).
 534. [Hess. Bodies of Song: Kabir Oral Traditions and Performative Worlds in Northern India](https://academic.oup.com/book/9305).
+
+535. [Pashaura Singh. The Guru Granth Sahib](https://academic.oup.com/edited-volume/34369/chapter-abstract/291499834).
+536. [SGPC. Sikh Rehat Maryada (traducción inglesa)](https://sgpc.net/wp-content/uploads/2025/06/Sikh-Rehat-Maryada-English-n.pdf).
+537. [Joginder Singh. Namdhari Sikhs of Punjab: Historical Profile](https://punjab.global.ucsb.edu/sites/default/files/sitefiles/journals/volume21/21_2/3-Joginder%20Singh%2021.2.pdf).
+538. [Opinderjit Kaur Takhar. Sikh identity: an exploration of groups amongst Sikhs, tesis](https://pure.southwales.ac.uk/ws/portalfiles/portal/2267634/O._K._Takhar_2001_1836068.pdf).

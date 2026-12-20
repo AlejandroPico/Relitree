@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="565" viewBox="0 0 1080 565" role="img" aria-labelledby="title desc"><title id="title">Celebraciones y signos públicos</title><desc id="desc">Calendario y memoria de la Khalsa. Vaisakhi: Fundación de 1699.; Hola Mohalla: Memoria, peregrinación y servicio.; Nagar Kirtan: Canto en procesión.; Nishan Sahib: Bandera de la comunidad.; Ik Onkar: Expresa la unidad divina.; Khanda: Emblema compartido por los sijs.</desc>
+<rect width="1080" height="565" fill="#f3f5f2"/>
+<rect width="1080" height="99" fill="#203d46"/>
+<text x="32" y="43" font-family="Arial, Helvetica, sans-serif" font-size="32" fill="#fff" font-weight="700">Celebraciones y signos públicos</text>
+<text x="32" y="76" font-family="Arial, Helvetica, sans-serif" font-size="20" fill="#d3e6e2">Calendario y memoria de la Khalsa</text>
+<rect x="32" y="118" width="328" height="164" rx="3" fill="#e2ece9" stroke="#45796f" stroke-width="2"/>
+<rect x="32" y="118" width="7" height="164" fill="#45796f"/>
+<text x="52" y="147" font-family="Arial, Helvetica, sans-serif" font-size="21" fill="#203d46" font-weight="700">Vaisakhi</text>
+<text x="52" y="176" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#233d46">Fundación de 1699.</text>
+<rect x="376" y="118" width="328" height="164" rx="3" fill="#e2ece9" stroke="#45796f" stroke-width="2"/>
+<rect x="376" y="118" width="7" height="164" fill="#45796f"/>
+<text x="396" y="147" font-family="Arial, Helvetica, sans-serif" font-size="21" fill="#203d46" font-weight="700">Hola Mohalla</text>
+<text x="396" y="176" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#233d46">Memoria, peregrinación y</text>
+<text x="396" y="197" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#233d46">servicio.</text>
+<rect x="720" y="118" width="328" height="164" rx="3" fill="#e2ece9" stroke="#45796f" stroke-width="2"/>
+<rect x="720" y="118" width="7" height="164" fill="#45796f"/>
+<text x="740" y="147" font-family="Arial, Helvetica, sans-serif" font-size="21" fill="#203d46" font-weight="700">Nagar Kirtan</text>
+<text x="740" y="176" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#233d46">Canto en procesión.</text>
+<rect x="32" y="299" width="328" height="164" rx="3" fill="#f7ebd8" stroke="#a36b36" stroke-width="2"/>
+<rect x="32" y="299" width="7" height="164" fill="#a36b36"/>
+<text x="52" y="328" font-family="Arial, Helvetica, sans-serif" font-size="21" fill="#203d46" font-weight="700">Nishan Sahib</text>
+<text x="52" y="357" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#233d46">Bandera de la comunidad.</text>
+<rect x="376" y="299" width="328" height="164" rx="3" fill="#f7ebd8" stroke="#a36b36" stroke-width="2"/>
+<rect x="376" y="299" width="7" height="164" fill="#a36b36"/>
+<text x="396" y="328" font-family="Arial, Helvetica, sans-serif" font-size="21" fill="#203d46" font-weight="700">Ik Onkar</text>
+<text x="396" y="357" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#233d46">Expresa la unidad divina.</text>
+<rect x="720" y="299" width="328" height="164" rx="3" fill="#f7ebd8" stroke="#a36b36" stroke-width="2"/>
+<rect x="720" y="299" width="7" height="164" fill="#a36b36"/>
+<text x="740" y="328" font-family="Arial, Helvetica, sans-serif" font-size="21" fill="#203d46" font-weight="700">Khanda</text>
+<text x="740" y="357" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#233d46">Emblema compartido por los</text>
+<text x="740" y="378" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#233d46">sijs.</text>
+<path d="M32 487H1048" stroke="#90a5a1" stroke-width="1"/>
+<text x="32" y="520" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#385451">Relitree · esquema comparativo de elaboración propia</text>
+</svg>

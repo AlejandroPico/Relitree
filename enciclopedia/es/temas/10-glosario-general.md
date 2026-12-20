@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 8345
+palabras: 8403
 fuentes:
   - "https://fid4sa-repository.ub.uni-heidelberg.de/110/1/VedicCanon_1997.pdf"
   - "https://vedicheritage.gov.in/introduction/"
@@ -591,6 +591,9 @@ fuentes:
   - "https://www.mlbd.in/products/the-sants-studies-in-a-devotional-tradition-of-india-by-karine-schomer-w-h-mcleod-9788120802773-8120802772"
   - "https://plato.stanford.edu/archives/sum2026/entries/sikh-philosophy/"
   - "https://link.springer.com/article/10.1186/s40613-017-0058-8"
+  - "https://academic.oup.com/book/568"
+  - "https://eos.learnpunjabi.org/PAHUL.html"
+  - "https://www.encyclopedia.com/religion/dictionaries-thesauruses-pictures-and-press-releases/namdhari"
 ---
 
 # Glosario general
@@ -1425,6 +1428,10 @@ En [[gaudiya|Vaishnavismo gaudiya]], **rasa** designa el sabor afectivo de la re
 
 **Cúpula rupestre:** pequeña depresión artificial en roca, cuya función puede ser discutida. **Microlito:** instrumento lítico pequeño. **Indoiranio:** rama lingüística indoeuropea y categoría religiosa comparativa histórica. **Soma/haoma:** nombres emparentados de plantas y preparados rituales en tradiciones védicas e iranias. **Sant:** persona santa o realizada, en tradiciones devocionales del sur de Asia. **Nirguna:** sin atributos; **saguna:** con atributos. **Satsang:** reunión en torno a la verdad o al maestro. **Shabad:** palabra o canto espiritual en distintos contextos. Véanse [[sasia-pre|prehistoria]], [[indo-irania|religión indoirania]] y [[sant-mat|tradición sant]]. [565, 566, 567, 568, 569, 570]
 
+### Vocabulario sij e iniciático
+
+**Ik Onkar:** fórmula de unidad divina. **Gurdwara:** lugar de reunión y culto en torno a la escritura. **Sangat:** congregación. **Langar:** comida comunitaria ofrecida sin distinción. **Seva:** servicio. **Rahit:** norma de conducta. **Amrit Sanchar:** ceremonia de ingreso en la Khalsa. **Panj Piare:** cinco amados. **Namdhari:** tradición sij reformista con linaje propio de gurús. Véan­se [[sijismo]], [[khalsa]] y [[namdhari]]. [571, 572, 573, 574, 575]
+
 
 ## Fuentes
 
@@ -2032,3 +2039,9 @@ En [[gaudiya|Vaishnavismo gaudiya]], **rasa** designa el sabor afectivo de la re
 568. [Schomer y McLeod (eds.). The Sants: Studies in a Devotional Tradition of India](https://www.mlbd.in/products/the-sants-studies-in-a-devotional-tradition-of-india-by-karine-schomer-w-h-mcleod-9788120802773-8120802772).
 569. [Stanford Encyclopedia of Philosophy. Sikh Philosophy](https://plato.stanford.edu/archives/sum2026/entries/sikh-philosophy/).
 570. [The modern monastic Santmat movement of Bihar: building bridges between Sanātana Dharma and Sant-Mat (2017)](https://link.springer.com/article/10.1186/s40613-017-0058-8).
+
+571. [Eleanor Nesbitt. Sikhism: A Very Short Introduction (2.ª ed., 2016)](https://academic.oup.com/book/568).
+572. [Shiromani Gurdwara Parbandhak Committee. Sikh Rehat Maryada, código normativo](https://sgpc.net/wp-content/uploads/2025/06/Sikh-Rehat-Maryada-English-n.pdf).
+573. [Louis E. Fenech. The Cherished Five in Sikh History](https://academic.oup.com/book/39691).
+574. [Encyclopaedia of Sikhism. Pahul](https://eos.learnpunjabi.org/PAHUL.html).
+575. [Concise Oxford Dictionary of World Religions. Namdhari](https://www.encyclopedia.com/religion/dictionaries-thesauruses-pictures-and-press-releases/namdhari).

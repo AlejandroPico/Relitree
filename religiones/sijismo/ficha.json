@@ -5,13 +5,10 @@
   "fin": null,
   "tipo": "mon",
   "importancia": 4,
-  "padres": [
-    {
-      "id": "sant-mat",
-      "relacion": "derivacion"
-    }
+  "padres": [],
+  "influencias": [
+    "sant-mat"
   ],
-  "influencias": [],
   "icono": {
     "archivo": "icono.svg",
     "fuente": "https://commons.wikimedia.org/wiki/File:Khanda.svg",
@@ -19,5 +16,5 @@
     "autor": "Self-made"
   },
   "fieles": 26000000,
-  "fieles_fuente": "Wikipedia, List of religious populations"
+  "fieles_fuente": "Giorgio Shani, LSE Religion and Global Society, 2023, https://blogs.lse.ac.uk/religionglobalsociety/2023/01/rethinking-religion-and-nationalism-the-case-of-the-sikhs/ (estimación mundial)"
 }

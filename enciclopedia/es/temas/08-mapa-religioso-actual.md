@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 8176
+palabras: 8243
 fuentes:
   - "https://www.pewresearch.org/religion/2025/06/09/hindu-population-change/"
   - "https://pluralism.org/hinduism"
@@ -555,6 +555,11 @@ fuentes:
   - "https://doi.org/10.1093/obo/9780195399318-0203"
   - "https://link.springer.com/article/10.1186/s40613-017-0058-8"
   - "https://academic.oup.com/book/27793/chapter-abstract/198051688"
+  - "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1797307&lang=2&reg=48"
+  - "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=9810035301&request_locale=en"
+  - "https://blogs.lse.ac.uk/religionglobalsociety/2023/01/rethinking-religion-and-nationalism-the-case-of-the-sikhs/"
+  - "https://eos.learnpunjabi.org/KHALSA.html"
+  - "https://pure.southwales.ac.uk/ws/portalfiles/portal/2267634/O._K._Takhar_2001_1836068.pdf"
 ---
 
 # Mapa religioso actual: demografía y tendencias
@@ -1239,6 +1244,10 @@ La [[dravidica|religión popular dravídica]] es una agrupación cultural de cul
 
 Bhimbetka, Mehrgarh y Fa-Hien Lena cartografían evidencias [[sasia-pre|prehistóricas]] en territorios actuales, no afiliaciones vigentes. La [[indo-irania|religión indoirania]] designa una reconstrucción histórica en el contexto de estepas y Asia central, con posteriores tradiciones védicas e iranias: no es una población actual censable. Los repertorios devocionales de la [[sant-mat|tradición sant]] se transmiten hoy en comunidades de India y la diáspora mediante linajes y afiliaciones diversas, que no deben sumarse como una única confesión universal. [530, 531, 532, 533, 534, 535, 536, 537]
 
+### Sijismo: estimaciones y unidades que no deben duplicarse
+
+El [[sijismo]] tiene su principal concentración en el Panyab indio y comunidades internacionales. Giorgio Shani ofrecía en 2023 una estimación mundial de unos 26 millones; los censos de India, Canadá e Inglaterra y Gales presentan años y definiciones diferentes. La [[khalsa]] pertenece al sijismo y no constituye una población que se pueda sumar a esa cifra; no existe una estimación mundial independiente verificable para la comunidad [[namdhari]]. [538, 539, 540, 541, 542, 543]
+
 
 ## Fuentes
 
@@ -1808,3 +1817,10 @@ Bhimbetka, Mehrgarh y Fa-Hien Lena cartografían evidencias [[sasia-pre|prehist�
 535. [Juergensmeyer y Lane. Radhasoami Tradition, Oxford Bibliographies (2018)](https://doi.org/10.1093/obo/9780195399318-0203).
 536. [The modern monastic Santmat movement of Bihar: building bridges between Sanātana Dharma and Sant-Mat (2017)](https://link.springer.com/article/10.1186/s40613-017-0058-8).
 537. [Takhar. We Are Not Sikhs or Hindus: Issues of Identity Among the Valmikis and Ravidasis in Britain (2011)](https://academic.oup.com/book/27793/chapter-abstract/198051688).
+
+538. [Gobierno de India. Población de minorías: censo de 2011](https://www.pib.gov.in/PressReleasePage.aspx?PRID=1797307&lang=2&reg=48).
+539. [Statistics Canada. Religion by gender and age, Census 2021](https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=9810035301&request_locale=en).
+540. [Office for National Statistics. Sikh identity, England and Wales: Census 2021](https://www.ons.gov.uk/peoplepopulationandcommunity/culturalidentity/religion/articles/sikhidentityenglandandwales/census2021).
+541. [Giorgio Shani. Rethinking religion and nationalism: The case of the Sikhs, LSE (2023)](https://blogs.lse.ac.uk/religionglobalsociety/2023/01/rethinking-religion-and-nationalism-the-case-of-the-sikhs/).
+542. [Encyclopaedia of Sikhism, Punjabi University. Khalsa](https://eos.learnpunjabi.org/KHALSA.html).
+543. [Opinderjit Kaur Takhar. Sikh identity: an exploration of groups amongst Sikhs, tesis](https://pure.southwales.ac.uk/ws/portalfiles/portal/2267634/O._K._Takhar_2001_1836068.pdf).
