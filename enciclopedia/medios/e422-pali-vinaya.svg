@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="359" viewBox="0 0 1080 359" role="img" aria-labelledby="title desc"><title id="title">Estructura del Vinaya pali</title><desc id="desc">Suttavibhanga: Reglas del Patimokkha y sus casos; Khandhaka: Mahavagga y Cullavagga: procedimientos; Parivara: Recapitulación para estudio y examen</desc><rect width="1080" height="359" fill="#f5f3ed"/><rect width="1080" height="95" fill="#203d46"/>
+<text x="32" y="42" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="31" fill="#fff" font-weight="700">Estructura del Vinaya pali</text>
+<text x="32" y="73" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="20" fill="#d3e6e2">Tres grandes conjuntos de textos disciplinarios</text>
+<rect x="32" y="113" width="328" height="166" rx="5" fill="#dceae6" stroke="#45796f" stroke-width="2"/>
+<text x="47" y="142" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="21" fill="#203d46" font-weight="700">Suttavibhanga</text>
+<text x="47" y="171" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="19" fill="#203d46">Reglas del Patimokkha y sus</text>
+<text x="47" y="194" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="19" fill="#203d46">casos</text>
+<rect x="376" y="113" width="328" height="166" rx="5" fill="#dceae6" stroke="#45796f" stroke-width="2"/>
+<text x="391" y="142" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="21" fill="#203d46" font-weight="700">Khandhaka</text>
+<text x="391" y="171" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="19" fill="#203d46">Mahavagga y Cullavagga:</text>
+<text x="391" y="194" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="19" fill="#203d46">procedimientos</text>
+<rect x="720" y="113" width="328" height="166" rx="5" fill="#f4e3c9" stroke="#45796f" stroke-width="2"/>
+<text x="735" y="142" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="21" fill="#203d46" font-weight="700">Parivara</text>
+<text x="735" y="171" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="19" fill="#203d46">Recapitulación para estudio</text>
+<text x="735" y="194" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="19" fill="#203d46">y examen</text>
+<path d="M32 310H1048" stroke="#90a5a1"/>
+<text x="32" y="338" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#385451">Relitree · Elaboración propia</text>
+</svg>

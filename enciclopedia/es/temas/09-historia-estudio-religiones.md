@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 8493
+palabras: 8571
 fuentes:
   - "https://fid4sa-repository.ub.uni-heidelberg.de/110/1/VedicCanon_1997.pdf"
   - "https://ich.unesco.org/en/RL/vedic-chanting-00062"
@@ -657,6 +657,10 @@ fuentes:
   - "https://whc.unesco.org/en/list/440/"
   - "https://academic.oup.com/book/26057/chapter-abstract/194000522"
   - "https://academic.oup.com/book/7301/chapter-abstract/152036987"
+  - "https://www.cambridge.org/core/books/abs/buddha/stories-of-the-buddha/0077AAD1050ECE6DE523B011C54D6997"
+  - "https://asian.washington.edu/early-buddhist-manuscripts-project"
+  - "https://idp.bl.uk/learn/dunhuang/collection-items/cave-17-the-library-cave/"
+  - "https://suttacentral.net/sn45.8/en/sujato"
 ---
 
 # Historia del estudio de las religiones
@@ -1373,7 +1377,7 @@ Los estudios de Kabir y Ravidas comparan testimonios poéticos, relatos devocion
 
 El estudio del [[budismo]] distingue las narraciones de la vida de Gautama de la datación prudente de su actividad; los edictos de Ashoka aportan una referencia epigráfica del siglo III a. C., mientras Lumbini, Sanchi, Ajanta, Nalanda y Mogao documentan capas de historia material. La comparación de manuscritos gandharis, nikayas pali, Agamas chinos y colecciones tibetanas permite investigar transmisión oral y escrita. La periodización del atlas no debe confundirse con una cronología exacta ni con una filiación institucional uniforme de todas las escuelas. [630, 631, 632, 633, 634, 635, 636, 637, 638]
 
-
+Los estudios [[budismo/fundamentos/vida-del-buda|La vida del Buda]], [[budismo/textos/canon-pali|El canon pali]] y [[budismo/textos/sutras-mahayana|Los sutras mahayana]] desarrollan tres niveles documentales: relatos y discursos transmitidos, datos epigráficos y arqueológicos, e historia de manuscritos y traducciones. Los versos canónicos de los Jataka deben diferenciarse de su marco comentarial. Los manuscritos gandharis permiten comparar tradiciones; la copia datada del Diamante en 868 documenta impresión y circulación, no el año de composición. Los ocho factores en SN 45.8 ilustran la comparación entre fórmulas relacionadas. [637, 639, 640, 641, 642]
 ## Fuentes
 
 - Talal Asad. [Genealogies of Religion](https://www.press.jhu.edu/books/title/1644/genealogies-religion). Johns Hopkins University Press, 1993.
@@ -2049,3 +2053,7 @@ El estudio del [[budismo]] distingue las narraciones de la vida de Gautama de la
 636. [UNESCO, Mogao Caves](https://whc.unesco.org/en/list/440/).
 637. [Richard Salomon, Recent Discoveries of Early Buddhist Manuscripts (2006)](https://academic.oup.com/book/26057/chapter-abstract/194000522).
 638. [Lars Fogelin, The Consolidation and Collapse of Monastic Buddhism: c. 600–1400 CE (2015)](https://academic.oup.com/book/7301/chapter-abstract/152036987).
+639. [Philip C. Almond, Stories of the Buddha, The Buddha: Life and Afterlife Between East and West (Cambridge, 2023)](https://www.cambridge.org/core/books/abs/buddha/stories-of-the-buddha/0077AAD1050ECE6DE523B011C54D6997).
+640. [University of Washington, Early Buddhist Manuscripts Project](https://asian.washington.edu/early-buddhist-manuscripts-project).
+641. [British Library, International Dunhuang Programme, Cave 17: the Library Cave](https://idp.bl.uk/learn/dunhuang/collection-items/cave-17-the-library-cave/).
+642. [SN 45.8, Análisis del sendero, SuttaCentral, traducción de Bhikkhu Sujato](https://suttacentral.net/sn45.8/en/sujato).

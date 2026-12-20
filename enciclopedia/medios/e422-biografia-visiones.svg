@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="485" viewBox="0 0 1080 485" role="img" aria-labelledby="title desc"><title id="title">Las cuatro visiones</title><desc id="desc">Ancianidad: Inestabilidad del vigor; Enfermedad: Vulnerabilidad corporal; Muerte: Fin de la vida condicionada; Renunciante: Posibilidad de una búsqueda liberadora</desc><rect width="1080" height="485" fill="#f5f3ed"/><rect width="1080" height="95" fill="#203d46"/>
+<text x="32" y="42" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="31" fill="#fff" font-weight="700">Las cuatro visiones</text>
+<text x="32" y="73" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="20" fill="#d3e6e2">Relato tradicional de la motivación de la renuncia</text>
+<rect x="32" y="113" width="500" height="138" rx="5" fill="#dceae6" stroke="#45796f" stroke-width="2"/>
+<text x="47" y="142" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="21" fill="#203d46" font-weight="700">Ancianidad</text>
+<text x="47" y="171" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="19" fill="#203d46">Inestabilidad del vigor</text>
+<path d="M532 182h14l-4 -4m4 4l-4 4" fill="none" stroke="#a36b36" stroke-width="2"/>
+<rect x="548" y="113" width="500" height="138" rx="5" fill="#dceae6" stroke="#45796f" stroke-width="2"/>
+<text x="563" y="142" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="21" fill="#203d46" font-weight="700">Enfermedad</text>
+<text x="563" y="171" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="19" fill="#203d46">Vulnerabilidad corporal</text>
+<path d="M798 252v12l-4 -5m4 5l4 -5" fill="none" stroke="#a36b36" stroke-width="2.5"/>
+<rect x="548" y="267" width="500" height="138" rx="5" fill="#f4e3c9" stroke="#45796f" stroke-width="2"/>
+<text x="563" y="296" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="21" fill="#203d46" font-weight="700">Muerte</text>
+<text x="563" y="325" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="19" fill="#203d46">Fin de la vida condicionada</text>
+<path d="M548 336h-14l4 -4m-4 4l4 4" fill="none" stroke="#a36b36" stroke-width="2"/>
+<rect x="32" y="267" width="500" height="138" rx="5" fill="#f4e3c9" stroke="#45796f" stroke-width="2"/>
+<text x="47" y="296" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="21" fill="#203d46" font-weight="700">Renunciante</text>
+<text x="47" y="325" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="19" fill="#203d46">Posibilidad de una búsqueda liberadora</text>
+<path d="M32 436H1048" stroke="#90a5a1"/>
+<text x="32" y="464" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#385451">Relitree · Elaboración propia</text>
+</svg>

@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 8932
+palabras: 9035
 fuentes:
   - "https://obnb.uk/p16707532-the-rigveda-the-earliest-religious-poetry-of-india"
   - "https://fid4sa-repository.ub.uni-heidelberg.de/110/1/VedicCanon_1997.pdf"
@@ -562,6 +562,11 @@ fuentes:
   - "https://cbeta.org/en/about"
   - "https://lib.uwest.edu/resources/topic/buddhist-studies/theravada-buddhism/pali-canon"
   - "https://academic.oup.com/book/26057/chapter-abstract/194000522"
+  - "https://palitextsociety.org/the-books-of-the-pali-canon/"
+  - "https://academic.oup.com/reference/62340/reference-article-abstract/554134298"
+  - "https://academic.oup.com/reference/62340/reference-article-abstract/554142072"
+  - "https://idp.bl.uk/learn/dunhuang/collection-items/cave-17-the-library-cave/"
+  - "https://www.bdkamerica.org/product/the-lotus-sutra-revised-second-edition/"
 ---
 
 # Textos sagrados del mundo comparados
@@ -1294,9 +1299,9 @@ El [[kabir-panth|Kabir Panth]] concede especial autoridad al Bijak, sin que toda
 
 ### Cánones budistas y transmisión entre lenguas
 
-El [[budismo|Budismo]] permite distinguir tres grandes ámbitos de colección: el Tipitaka pali en el theravada (Vinaya, Sutta y Abhidhamma), los cánones chinos (que conservan Agamas, Vinayas, sutras mahayana y tratados de varias escuelas) y el canon tibetano (Kangyur y Tengyur). No son simples traducciones completas de un original único. Los paralelos de SuttaCentral, las ediciones de CBETA y las traducciones de 84000 permiten el cotejo y acceso, sin reemplazar las autoridades religiosas de cada linaje. Los estudios de [[budismo/textos/canon-pali|El canon pali]] y [[budismo/textos/sutras-mahayana|Los sutras mahayana]] ampliarán este panorama. [543, 544, 545, 546, 547, 548, 549]
+El [[budismo|Budismo]] permite distinguir tres grandes ámbitos de colección: el Tipitaka pali en el theravada (Vinaya, Sutta y Abhidhamma), los cánones chinos (que conservan Agamas, Vinayas, sutras mahayana y tratados de varias escuelas) y el canon tibetano (Kangyur y Tengyur). No son simples traducciones completas de un original único. Los paralelos de SuttaCentral, las ediciones de CBETA y las traducciones de 84000 permiten el cotejo y acceso, sin reemplazar las autoridades religiosas de cada linaje. Los estudios de [[budismo/textos/canon-pali|El canon pali]] y [[budismo/textos/sutras-mahayana|Los sutras mahayana]] amplían este panorama. [543, 544, 545, 546, 547, 548, 549]
 
-
+La distinción se desarrolla con el inventario de las tres cestas, los cinco nikayas y siete tratados del Abhidhamma en [[budismo/textos/canon-pali|El canon pali]]; el estudio diferencia, además, los comentarios, las listas regionales del Khuddaka, los manuscritos y las ediciones modernas. [[budismo/textos/sutras-mahayana|Los sutras mahayana]] analiza las familias Prajnaparamita, Loto, Avatamsaka y Tierra Pura, los diálogos de Vimalakirti, las doctrinas de naturaleza de Buda y los proyectos de traducción. No hay un único canon mahayana ni una cronología universal de sus sutras. La identificación de la copia china del Diamante de 868 con su ficha de British Library permite distinguir fecha de impresión de composición.  [550, 551, 552, 553, 554]
 ## Fuentes
 
 - UNESCO. [Tradition of Vedic chanting](https://ich.unesco.org/en/RL/vedic-chanting-00062).
@@ -1878,3 +1883,8 @@ El [[budismo|Budismo]] permite distinguir tres grandes ámbitos de colección: e
 547. [CBETA Foundation, About Us](https://cbeta.org/en/about).
 548. [Lewis R. Lancaster Research Library, Pali Canon y recursos comparativos](https://lib.uwest.edu/resources/topic/buddhist-studies/theravada-buddhism/pali-canon).
 549. [Richard Salomon, Recent Discoveries of Early Buddhist Manuscripts (2006)](https://academic.oup.com/book/26057/chapter-abstract/194000522).
+550. [Pali Text Society, The works of the Pali canon: inventario de obras](https://palitextsociety.org/the-books-of-the-pali-canon/).
+551. [Daniel Veidlinger, History of the Buddhist Canon, Oxford Bibliographies (2010)](https://academic.oup.com/reference/62340/reference-article-abstract/554134298).
+552. [David Drewes, Early Mahayana, Oxford Bibliographies (2013; revisión 2021)](https://academic.oup.com/reference/62340/reference-article-abstract/554142072).
+553. [British Library, International Dunhuang Programme, Cave 17: the Library Cave](https://idp.bl.uk/learn/dunhuang/collection-items/cave-17-the-library-cave/).
+554. [BDK America, The Lotus Sutra, T 262, traducción Kubo y Yuyama](https://www.bdkamerica.org/product/the-lotus-sutra-revised-second-edition/).

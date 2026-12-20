@@ -1,5 +1,9 @@
 # Relitree
 
+**Versión 1.8.90**
+
+E42.2: cuatro estudios internos de Budismo completados (21.605 palabras de cuerpo, 58 figuras: 30 fotografías y reproducciones acreditadas, incluidas cuatro nuevas, y 28 esquemas originales; 97 referencias bibliográficas por artículo acumuladas). Cinco de doce entradas de E42 completadas; siete pendientes. Se revisan los seis temas E01, sin modificación de las estimaciones demográficas. Se conserva el pendiente específico de fotografía documental de E40.1. La vida del Buda: 5.744 palabras, 13 figuras; Las cuatro nobles verdades y el óctuple sendero: 5.266 palabras, 14 figuras; El canon pali: 5.306 palabras, 14 figuras; Los sutras mahayana: 5.289 palabras, 17 figuras.
+
 **Versión 1.8.89**
 
 La entrega 42.1 publica Budismo (artículo principal, por épocas). E42.1: artículo matriz Budismo por épocas, 16.932 palabras de cuerpo, 46 figuras (25 fotografías y reproducciones acreditadas, 21 esquemas originales) y 61 referencias bibliográficas. Una de doce entradas de E42 completada. Once estudios internos en borrador, organizados bajo el índice de Budismo y con mínimo previsto de 5.000 palabras de cuerpo. Mantenimiento de los seis temas comparativos E01 y de las fichas de hinduismo y movimientos shramánicos. Pendiente específico anterior de fotografía documental de E40.1.

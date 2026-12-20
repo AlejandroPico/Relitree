@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="475" viewBox="0 0 1080 475" role="img" aria-labelledby="title desc"><title id="title">Tres fases de cada verdad</title><desc id="desc">Dukkha: Reconocida | Comprender | Comprendida; Samudaya: Reconocida | Abandonar | Abandonado; Nirodha: Reconocida | Realizar | Realizado; Magga: Reconocida | Cultivar | Cultivado</desc><rect width="1080" height="475" fill="#f5f3ed"/><rect width="1080" height="95" fill="#203d46"/>
+<text x="32" y="42" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="31" fill="#fff" font-weight="700">Tres fases de cada verdad</text>
+<text x="32" y="73" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="20" fill="#d3e6e2">Conocer, saber qué hacer y reconocer su cumplimiento</text>
+<text x="43" y="128" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="19" fill="#203d46" font-weight="700">Verdad</text>
+<text x="287" y="128" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="19" fill="#203d46" font-weight="700">Conocimiento</text>
+<text x="548" y="128" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="19" fill="#203d46" font-weight="700">Tarea</text>
+<text x="809" y="128" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="19" fill="#203d46" font-weight="700">Realización</text>
+<rect x="32" y="141" width="1016" height="51" rx="5" fill="#dceae6" stroke="#45796f" stroke-width="2"/>
+<text x="44" y="173" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="20" fill="#203d46" font-weight="700">Dukkha</text>
+<text x="288" y="173" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="20" fill="#203d46">Reconocida</text>
+<text x="549" y="173" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="20" fill="#203d46">Comprender</text>
+<text x="810" y="173" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="20" fill="#203d46">Comprendida</text>
+<rect x="32" y="202" width="1016" height="51" rx="5" fill="#f4e3c9" stroke="#45796f" stroke-width="2"/>
+<text x="44" y="234" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="20" fill="#203d46" font-weight="700">Samudaya</text>
+<text x="288" y="234" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="20" fill="#203d46">Reconocida</text>
+<text x="549" y="234" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="20" fill="#203d46">Abandonar</text>
+<text x="810" y="234" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="20" fill="#203d46">Abandonado</text>
+<rect x="32" y="263" width="1016" height="51" rx="5" fill="#dceae6" stroke="#45796f" stroke-width="2"/>
+<text x="44" y="295" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="20" fill="#203d46" font-weight="700">Nirodha</text>
+<text x="288" y="295" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="20" fill="#203d46">Reconocida</text>
+<text x="549" y="295" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="20" fill="#203d46">Realizar</text>
+<text x="810" y="295" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="20" fill="#203d46">Realizado</text>
+<rect x="32" y="324" width="1016" height="51" rx="5" fill="#f4e3c9" stroke="#45796f" stroke-width="2"/>
+<text x="44" y="356" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="20" fill="#203d46" font-weight="700">Magga</text>
+<text x="288" y="356" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="20" fill="#203d46">Reconocida</text>
+<text x="549" y="356" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="20" fill="#203d46">Cultivar</text>
+<text x="810" y="356" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="20" fill="#203d46">Cultivado</text>
+<path d="M32 426H1048" stroke="#90a5a1"/>
+<text x="32" y="454" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#385451">Relitree · Elaboración propia</text>
+</svg>

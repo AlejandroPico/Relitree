@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 8568
+palabras: 8652
 fuentes:
   - "https://fid4sa-repository.ub.uni-heidelberg.de/110/1/VedicCanon_1997.pdf"
   - "https://vedicheritage.gov.in/introduction/"
@@ -606,6 +606,10 @@ fuentes:
   - "https://whc.unesco.org/en/list/524"
   - "https://academic.oup.com/reference/62340/reference-article-abstract/554140598"
   - "https://idp.bl.uk/discover/learning/buddhism-on-the-silk-roads/articles/about-buddhism/development-of-buddhist-beliefs/"
+  - "https://suttacentral.net/sn45.8/en/sujato"
+  - "https://palitextsociety.org/the-books-of-the-pali-canon/"
+  - "https://www.bdkamerica.org/product/the-lotus-sutra-revised-second-edition/"
+  - "https://www.bdkamerica.org/product/the-sutra-of-queen-srimala-of-the-lions-roar-and-the-vimalakirti-sutra/"
 ---
 
 # Glosario general
@@ -1452,7 +1456,7 @@ En [[gaudiya|Vaishnavismo gaudiya]], **rasa** designa el sabor afectivo de la re
 
 **Dharma (dhamma):** enseñanza del Buda y realidad que procura esclarecer, entre otras acepciones, distinta según el contexto de la acepción hindú de deber y orden. **Karma (kamma):** acción intencional y sus consecuencias en el sentido budista. **Saṃsāra:** ciclo de existencia condicionada. **Dukkha:** aflicción o insatisfacción de esa existencia. **Nirvāṇa (nibbāna):** liberación, cesación de las causas de aflicción. **Anātman (anattā):** ausencia de un yo permanente e independiente. **Sangha:** comunidad ordenada, comunidad de discípulos nobles o comunidad de práctica según el contexto. **Bodhisattva:** ser orientado al despertar; en mahayana, ideal de budeidad en beneficio de otros. **Vinaya:** disciplina monástica. **Stūpa:** monumento relicario o conmemorativo. Véase [[budismo]]. [581, 582, 583, 584, 585, 586, 587]
 
-
+**Tanha:** sed que favorece el aferramiento; no todo propósito o aspiración. **Upadana:** apropiación o aferramiento. **Sati:** atención y memoria de lo pertinente en un marco de práctica. **Tipitaka:** tres cestas de la colección theravada. **Nikaya:** colección de textos. **Prajnaparamita:** perfección de sabiduría y familia de escrituras mahayana. **Bodhicitta:** orientación al despertar en beneficio de los seres. **Upaya:** medios hábiles. **Tathagatagarbha:** naturaleza, matriz o embrión del Buda, según interpretaciones. Véanse [[budismo/fundamentos/cuatro-nobles-verdades|Las cuatro nobles verdades y el óctuple sendero]], [[budismo/textos/canon-pali|El canon pali]] y [[budismo/textos/sutras-mahayana|Los sutras mahayana]]. [582, 588, 589, 590, 591]
 ## Fuentes
 
 - Relitree. [Guía para agentes y colaboradores](https://github.com/AlejandroPico/Relitree/blob/main/agentes.md).
@@ -2079,3 +2083,7 @@ En [[gaudiya|Vaishnavismo gaudiya]], **rasa** designa el sabor afectivo de la re
 585. [UNESCO, Buddhist Monuments at Sanchi](https://whc.unesco.org/en/list/524).
 586. [Daniel Boucher, Mahayana, Oxford Bibliographies in Buddhism (actualización 2021)](https://academic.oup.com/reference/62340/reference-article-abstract/554140598).
 587. [International Dunhuang Programme, Development of Buddhist beliefs](https://idp.bl.uk/discover/learning/buddhism-on-the-silk-roads/articles/about-buddhism/development-of-buddhist-beliefs/).
+588. [SN 45.8, Análisis del sendero, SuttaCentral, traducción de Bhikkhu Sujato](https://suttacentral.net/sn45.8/en/sujato).
+589. [Pali Text Society, The works of the Pali canon: inventario de obras](https://palitextsociety.org/the-books-of-the-pali-canon/).
+590. [BDK America, The Lotus Sutra, T 262, traducción Kubo y Yuyama](https://www.bdkamerica.org/product/the-lotus-sutra-revised-second-edition/).
+591. [BDK America, The Sutra of Queen Śrīmālā of the Lion’s Roar and The Vimalakīrti Sutra](https://www.bdkamerica.org/product/the-sutra-of-queen-srimala-of-the-lions-roar-and-the-vimalakirti-sutra/).

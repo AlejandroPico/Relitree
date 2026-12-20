@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="541" viewBox="0 0 1080 541" role="img" aria-labelledby="title desc"><title id="title">Estratos de autoridad textual</title><desc id="desc">Tipitaka: Canon de la tradición theravada; Atthakatha: Comentarios explicativos; Tika: Subcomentarios; Manuales: Sistematización y aprendizaje; Crónicas: Memoria institucional y política; Ediciones: Testigos y decisiones de editores</desc><rect width="1080" height="541" fill="#f5f3ed"/><rect width="1080" height="95" fill="#203d46"/>
+<text x="32" y="42" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="31" fill="#fff" font-weight="700">Estratos de autoridad textual</text>
+<text x="32" y="73" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="20" fill="#d3e6e2">No todo texto influyente es parte de las tres cestas</text>
+<rect x="32" y="113" width="328" height="166" rx="5" fill="#dceae6" stroke="#45796f" stroke-width="2"/>
+<text x="47" y="142" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="21" fill="#203d46" font-weight="700">Tipitaka</text>
+<text x="47" y="171" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="19" fill="#203d46">Canon de la tradición</text>
+<text x="47" y="194" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="19" fill="#203d46">theravada</text>
+<rect x="376" y="113" width="328" height="166" rx="5" fill="#dceae6" stroke="#45796f" stroke-width="2"/>
+<text x="391" y="142" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="21" fill="#203d46" font-weight="700">Atthakatha</text>
+<text x="391" y="171" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="19" fill="#203d46">Comentarios explicativos</text>
+<rect x="720" y="113" width="328" height="166" rx="5" fill="#dceae6" stroke="#45796f" stroke-width="2"/>
+<text x="735" y="142" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="21" fill="#203d46" font-weight="700">Tika</text>
+<text x="735" y="171" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="19" fill="#203d46">Subcomentarios</text>
+<rect x="32" y="295" width="328" height="166" rx="5" fill="#f4e3c9" stroke="#45796f" stroke-width="2"/>
+<text x="47" y="324" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="21" fill="#203d46" font-weight="700">Manuales</text>
+<text x="47" y="353" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="19" fill="#203d46">Sistematización y</text>
+<text x="47" y="376" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="19" fill="#203d46">aprendizaje</text>
+<rect x="376" y="295" width="328" height="166" rx="5" fill="#f4e3c9" stroke="#45796f" stroke-width="2"/>
+<text x="391" y="324" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="21" fill="#203d46" font-weight="700">Crónicas</text>
+<text x="391" y="353" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="19" fill="#203d46">Memoria institucional y</text>
+<text x="391" y="376" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="19" fill="#203d46">política</text>
+<rect x="720" y="295" width="328" height="166" rx="5" fill="#f4e3c9" stroke="#45796f" stroke-width="2"/>
+<text x="735" y="324" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="21" fill="#203d46" font-weight="700">Ediciones</text>
+<text x="735" y="353" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="19" fill="#203d46">Testigos y decisiones de</text>
+<text x="735" y="376" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="19" fill="#203d46">editores</text>
+<path d="M32 492H1048" stroke="#90a5a1"/>
+<text x="32" y="520" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#385451">Relitree · Elaboración propia</text>
+</svg>

@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="485" viewBox="0 0 1080 485" role="img" aria-labelledby="title desc"><title id="title">Cuatro verdades: diagnóstico y camino</title><desc id="desc">Dukkha: Comprender la aflicción; Samudaya: Abandonar su causa; Nirodha: Realizar su cese; Magga: Cultivar el sendero</desc><rect width="1080" height="485" fill="#f5f3ed"/><rect width="1080" height="95" fill="#203d46"/>
+<text x="32" y="42" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="31" fill="#fff" font-weight="700">Cuatro verdades: diagnóstico y camino</text>
+<text x="32" y="73" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="20" fill="#d3e6e2">Cada verdad tiene una tarea correspondiente (SN 56.11)</text>
+<rect x="32" y="113" width="500" height="138" rx="5" fill="#dceae6" stroke="#45796f" stroke-width="2"/>
+<text x="47" y="142" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="21" fill="#203d46" font-weight="700">Dukkha</text>
+<text x="47" y="171" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="19" fill="#203d46">Comprender la aflicción</text>
+<path d="M532 182h14l-4 -4m4 4l-4 4" fill="none" stroke="#a36b36" stroke-width="2"/>
+<rect x="548" y="113" width="500" height="138" rx="5" fill="#dceae6" stroke="#45796f" stroke-width="2"/>
+<text x="563" y="142" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="21" fill="#203d46" font-weight="700">Samudaya</text>
+<text x="563" y="171" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="19" fill="#203d46">Abandonar su causa</text>
+<path d="M798 252v12l-4 -5m4 5l4 -5" fill="none" stroke="#a36b36" stroke-width="2.5"/>
+<rect x="548" y="267" width="500" height="138" rx="5" fill="#f4e3c9" stroke="#45796f" stroke-width="2"/>
+<text x="563" y="296" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="21" fill="#203d46" font-weight="700">Nirodha</text>
+<text x="563" y="325" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="19" fill="#203d46">Realizar su cese</text>
+<path d="M548 336h-14l4 -4m-4 4l4 4" fill="none" stroke="#a36b36" stroke-width="2"/>
+<rect x="32" y="267" width="500" height="138" rx="5" fill="#f4e3c9" stroke="#45796f" stroke-width="2"/>
+<text x="47" y="296" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="21" fill="#203d46" font-weight="700">Magga</text>
+<text x="47" y="325" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="19" fill="#203d46">Cultivar el sendero</text>
+<path d="M32 436H1048" stroke="#90a5a1"/>
+<text x="32" y="464" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#385451">Relitree · Elaboración propia</text>
+</svg>

@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 8474
+palabras: 8565
 fuentes:
   - "https://academic.oup.com/book/50014/chapter-abstract/422709244"
   - "https://gretil.sub.uni-goettingen.de/gretil.htm"
@@ -1230,7 +1230,7 @@ El Har Nishaan es un distintivo documentado de la identidad [[ravidassia]] procl
 
 En el [[budismo]], la rueda del Dharma se relaciona con la enseñanza; los ocho radios, en su variante habitual, con los ocho factores del sendero. La estupa representa distintos tipos de monumento conmemorativo y relicario; el loto, las huellas, el árbol de Bodh Gaya y los gestos codificados de las imágenes conservan significados que dependen de su época y soporte. Los mandalas y las thangkas de determinadas tradiciones tienen funciones específicas y no son emblemas intercambiables con la rueda. La bandera internacional de origen moderno tampoco debe confundirse con las banderas de plegaria himaláyicas. Véase [[budismo/practicas/simbologia|Simbología budista]]. [512, 513, 514, 515, 516, 517]
 
-
+El Dhammacakkappavattana Sutta vincula la puesta en movimiento de la rueda con el discurso de Sarnath; el esquema de ocho radios evoca los ocho factores sin convertir todos los motivos de rueda en símbolos idénticos. [[budismo/fundamentos/cuatro-nobles-verdades|Las cuatro nobles verdades y el óctuple sendero]] examina su contenido. [[budismo/fundamentos/vida-del-buda|La vida del Buda]] distingue los gestos de tocar la tierra, enseñanza y meditación, y el uso narrativo de árbol, asiento y estupa. La reconstrucción de la rueda sobre el capitel de Ashoka en Sarnath que presenta el estudio doctrinal está explícitamente identificada como reconstrucción. [512, 514]
 ## Fuentes
 
 - The Metropolitan Museum of Art. [The Art of South and Southeast Asia: A Resource for Educators](https://resources.metmuseum.org/resources/metpublications/pdf/The_Art_of_South_and_Southeast_Asia_A_Resource_for_Educators.pdf). Apartados de iconografía budista.

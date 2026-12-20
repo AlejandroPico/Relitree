@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="500" viewBox="0 0 1080 500" role="img" aria-labelledby="title desc"><title id="title">Ocho factores, tres entrenamientos</title><desc id="desc">Sabiduría: Visión correcta | Intención correcta; Conducta: Palabra correcta | Acción correcta | Sustento correcto; Concentración: Esfuerzo correcto | Atención correcta | Concentración correcta</desc><rect width="1080" height="500" fill="#f5f3ed"/><rect width="1080" height="95" fill="#203d46"/>
+<text x="32" y="42" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="31" fill="#fff" font-weight="700">Ocho factores, tres entrenamientos</text>
+<text x="32" y="73" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="20" fill="#d3e6e2">Los factores se apoyan mutuamente</text>
+<rect x="32" y="122" width="328" height="296" rx="5" fill="#dceae6" stroke="#45796f" stroke-width="2"/>
+<text x="50" y="158" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="25" fill="#203d46" font-weight="700">Sabiduría</text>
+<rect x="48" y="179" width="296" height="58" rx="5" fill="#fff" stroke="#90a5a1" stroke-width="2"/>
+<text x="58" y="213" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="20" fill="#203d46">Visión correcta</text>
+<rect x="48" y="249" width="296" height="58" rx="5" fill="#fff" stroke="#90a5a1" stroke-width="2"/>
+<text x="58" y="283" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="20" fill="#203d46">Intención correcta</text>
+<rect x="376" y="122" width="328" height="296" rx="5" fill="#f4e3c9" stroke="#45796f" stroke-width="2"/>
+<text x="394" y="158" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="25" fill="#203d46" font-weight="700">Conducta</text>
+<rect x="392" y="179" width="296" height="58" rx="5" fill="#fff" stroke="#90a5a1" stroke-width="2"/>
+<text x="402" y="213" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="20" fill="#203d46">Palabra correcta</text>
+<rect x="392" y="249" width="296" height="58" rx="5" fill="#fff" stroke="#90a5a1" stroke-width="2"/>
+<text x="402" y="283" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="20" fill="#203d46">Acción correcta</text>
+<rect x="392" y="319" width="296" height="58" rx="5" fill="#fff" stroke="#90a5a1" stroke-width="2"/>
+<text x="402" y="353" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="20" fill="#203d46">Sustento correcto</text>
+<rect x="720" y="122" width="328" height="296" rx="5" fill="#dceae6" stroke="#45796f" stroke-width="2"/>
+<text x="738" y="158" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="25" fill="#203d46" font-weight="700">Concentración</text>
+<rect x="736" y="179" width="296" height="58" rx="5" fill="#fff" stroke="#90a5a1" stroke-width="2"/>
+<text x="746" y="213" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="20" fill="#203d46">Esfuerzo correcto</text>
+<rect x="736" y="249" width="296" height="58" rx="5" fill="#fff" stroke="#90a5a1" stroke-width="2"/>
+<text x="746" y="283" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="20" fill="#203d46">Atención correcta</text>
+<rect x="736" y="319" width="296" height="58" rx="5" fill="#fff" stroke="#90a5a1" stroke-width="2"/>
+<text x="746" y="353" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="20" fill="#203d46">Concentración correcta</text>
+<path d="M32 451H1048" stroke="#90a5a1"/>
+<text x="32" y="479" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#385451">Relitree · Elaboración propia</text>
+</svg>
