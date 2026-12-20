@@ -847,7 +847,7 @@ Las primeras entregas cubren los movimientos judíos modernos. Los Saduceos se s
 **Entrega 42.1.** Relitree 1.8.89. E42.1: artículo matriz Budismo por épocas, 16.932 palabras de cuerpo, 46 figuras (25 fotografías y reproducciones acreditadas, 21 esquemas originales) y 61 referencias bibliográficas. Una de doce entradas de E42 completada. Once estudios internos en borrador, organizados bajo el índice de Budismo y con mínimo previsto de 5.000 palabras de cuerpo. Mantenimiento de los seis temas comparativos E01 y de las fichas de hinduismo y movimientos shramánicos. Pendiente específico anterior de fotografía documental de E40.1.
 
 
-- [x] [Budismo (artículo principal, por épocas)](es/religiones/budismo.md). 16.945 palabras de cuerpo (tras actualizar las remisiones en E42.4), 25 fotografías y reproducciones acreditadas y 21 esquemas originales.
+- [x] [Budismo (artículo principal, por épocas)](es/religiones/budismo.md). 16.971 palabras de cuerpo (tras actualizar las remisiones en E43.2), 25 fotografías y reproducciones acreditadas y 21 esquemas originales.
 - [x] [La vida del Buda](es/religiones/budismo/fundamentos/vida-del-buda.md). 5.744 palabras de cuerpo, 9 fotografías/reproducciones acreditadas, 4 esquemas y 22 referencias.
 - [x] [Las cuatro nobles verdades y el óctuple sendero](es/religiones/budismo/fundamentos/cuatro-nobles-verdades.md). 5.266 palabras de cuerpo, 6 fotografías/reproducciones acreditadas, 8 esquemas y 24 referencias.
 - [x] [El canon pali](es/religiones/budismo/textos/canon-pali.md). 5.306 palabras de cuerpo, 7 fotografías/reproducciones acreditadas, 7 esquemas y 23 referencias.
@@ -862,6 +862,9 @@ Las primeras entregas cubren los movimientos judíos modernos. Los Saduceos se s
 
 ## Fase E43 · Budismo y jainismo · Jainismo y conceptos
 
+**Entrega 43.2.** Relitree 1.8.94. E43.2: cuatro estudios internos de Jainismo y Budismo completados (22.594 palabras de cuerpo, 101 figuras: 52 fotografías/reproducciones acreditadas, con 22 archivos documentales nuevos, y 49 esquemas originales; 87 referencias bibliográficas por artículo acumuladas). E43 alcanza ocho de doce entradas completas; E42 permanece cerrada. Se actualizan cinco temas E01 y se revisa el sexto sin modificar datos demográficos.
+
+
 **Entrega 43.1.** Relitree 1.8.91. E43.1: artículo matriz de Jainismo y tres estudios internos completados (27.162 palabras de cuerpo, 68 figuras: 32 fotografías/reproducciones acreditadas, con 15 archivos documentales nuevos reutilizados según pertinencia, y 36 esquemas originales; 75 referencias acumuladas por artículo). Cuatro de doce entradas de E43 completadas; E42 conserva cinco de doce entradas completas y siete pendientes. Mantenimiento acumulativo de los seis temas E01.
 
 
@@ -869,14 +872,14 @@ Las primeras entregas cubren los movimientos judíos modernos. Los Saduceos se s
 - [x] [Mahavira](es/religiones/jainismo/figuras/mahavira.md). 5.108 palabras de cuerpo, 8 fotografías/reproducciones acreditadas, 5 esquemas y 17 referencias.
 - [x] [Los veinticuatro tirthankaras](es/religiones/jainismo/figuras/tirthankaras.md). 5.316 palabras de cuerpo, 7 fotografías/reproducciones acreditadas, 7 esquemas y 18 referencias.
 - [x] [Cosmología jainista](es/religiones/jainismo/doctrina/cosmologia.md). 5.730 palabras de cuerpo, 2 fotografías/reproducciones acreditadas, 12 esquemas y 13 referencias.
-- [ ] [Ahimsa y ascetismo jainista](es/religiones/jainismo/doctrina/ahimsa-ascetismo.md) — pendiente de desarrollar (≥ 5.000 palabras de cuerpo).
-- Vacuidad y no-yo
-- Meditación budista
-- El budismo tibetano y los dalái lamas
-- Zen: historia y koans
-- Budismo de la Tierra Pura
-- El budismo en Occidente
-- El budismo hoy
+- [x] [Ahimsa y ascetismo jainista](es/religiones/jainismo/doctrina/ahimsa-ascetismo.md). 5.566 palabras de cuerpo, 9 fotografías/reproducciones acreditadas, 11 esquemas y 21 referencias.
+- [x] [Vacuidad y no-yo](es/religiones/budismo/doctrina/vacuidad-no-yo.md). 5.413 palabras de cuerpo, 9 fotografías/reproducciones acreditadas, 12 esquemas y 22 referencias.
+- [x] [Meditación budista](es/religiones/budismo/practicas/meditacion.md). 5.567 palabras de cuerpo, 14 fotografías/reproducciones acreditadas, 13 esquemas y 22 referencias.
+- [x] [El budismo tibetano y los dalái lamas](es/religiones/budismo/historia/tibetano-dalai-lamas.md). 6.048 palabras de cuerpo, 20 fotografías/reproducciones acreditadas, 13 esquemas y 22 referencias.
+- [ ] Zen: historia y koans
+- [ ] Budismo de la Tierra Pura
+- [ ] El budismo en Occidente
+- [ ] El budismo hoy
 
 ## Fase E44 · Budismo y jainismo · tradiciones (1/5)
 

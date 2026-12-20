@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 8836
+palabras: 8902
 fuentes:
   - "https://fid4sa-repository.ub.uni-heidelberg.de/110/1/VedicCanon_1997.pdf"
   - "https://ich.unesco.org/en/RL/vedic-chanting-00062"
@@ -676,6 +676,13 @@ fuentes:
   - "https://www.metmuseum.org/exhibitions/listings/2014/lost-kingdoms"
   - "https://nagpur.gov.in/history/"
   - "https://whc.unesco.org/en/list/139/"
+  - "https://suttacentral.net/SN5.10/en/bodhi"
+  - "https://plato.stanford.edu/entries/nagarjuna/"
+  - "https://treasuryoflives.org/en/incarnation/Dalai-Lama"
+  - "https://www.ucpress.edu/books/a-history-of-modern-tibet-1913-1951"
+  - "https://www.dalailama.com/the-dalai-lama/biography-and-daily-life/reincarnation/statement-affirming-the-continuation-of-the-institution-of-dalai-lama-july-2-2025"
+  - "https://www.reuters.com/world/china/dalai-lama-says-institution-dalai-lama-will-continue-2025-07-02/"
+  - "https://www.fmprc.gov.cn/wjdt_674879/zwbd_674895/202507/t20250702_11663484.shtml"
 ---
 
 # Historia del estudio de las religiones
@@ -1406,6 +1413,10 @@ Los 24 tirthankaras de la fase presente no forman una cronología histórica de 
 
 [[budismo/historia/expansion-asia|Expansión del budismo por Asia]] sigue redes terrestres y marítimas, con Sri Lanka, Gandhara, la cuenca del Tarim, China, Corea, Japón, Himalayas, Mongolia y el sudeste asiático. Se distingue el origen narrado por crónicas, los testimonios epigráficos y materiales y la reconstrucción académica posterior. Los monasterios documentan patronazgo y práctica, no afiliación universal de la población circundante. El caso de la conversión de Ambedkar en Nagpur en 1956 ejemplifica una transformación moderna, no la mera continuidad de los antiguos monasterios indios. [652, 653, 654, 655, 656, 657]
 
+## Filosofía budista y contextualización histórica del linaje tibetano
+
+[[budismo/doctrina/vacuidad-no-yo|Vacuidad y no-yo]] diferencia el discurso atribuido a la monja Vajira, las formulaciones de Nagarjuna y las interpretaciones posteriores. [[budismo/historia/tibetano-dalai-lamas|El budismo tibetano y los dalái lamas]] distingue historia documentada e interpretación religiosa de los reconocimientos de los linajes. La declaración de continuidad del 2 de julio de 2025 y las distintas posiciones sobre el reconocimiento futuro exigen separar hechos fechados, declaraciones institucionales y pronósticos no verificables. [658, 659, 660, 661, 662, 663, 664]
+
 ## Fuentes
 
 - Talal Asad. [Genealogies of Religion](https://www.press.jhu.edu/books/title/1644/genealogies-religion). Johns Hopkins University Press, 1993.
@@ -2100,3 +2111,10 @@ Los 24 tirthankaras de la fase presente no forman una cronología histórica de 
 655. [The Metropolitan Museum of Art, Lost Kingdoms: Hindu-Buddhist Sculpture of Early Southeast Asia](https://www.metmuseum.org/exhibitions/listings/2014/lost-kingdoms).
 656. [Distrito de Nagpur, Gobierno de Maharashtra, History](https://nagpur.gov.in/history/).
 657. [UNESCO, Taxila](https://whc.unesco.org/en/list/139/).
+658. [SN 5.10, Vajira Sutta, trad. Bhikkhu Bodhi](https://suttacentral.net/SN5.10/en/bodhi).
+659. [Stanford Encyclopedia of Philosophy, Nagarjuna](https://plato.stanford.edu/entries/nagarjuna/).
+660. [The Treasury of Lives, Dalai Lama, repertorio de biografías del linaje](https://treasuryoflives.org/en/incarnation/Dalai-Lama).
+661. [Melvyn C. Goldstein, A History of Modern Tibet, 1913–1951, University of California Press](https://www.ucpress.edu/books/a-history-of-modern-tibet-1913-1951).
+662. [Oficina del dalái lama, Statement Affirming the Continuation of the Institution of Dalai Lama, 2 de julio de 2025](https://www.dalailama.com/the-dalai-lama/biography-and-daily-life/reincarnation/statement-affirming-the-continuation-of-the-institution-of-dalai-lama-july-2-2025).
+663. [Reuters, Dalai Lama says he will be reincarnated, Trust will identify successor, 2 de julio de 2025](https://www.reuters.com/world/china/dalai-lama-says-institution-dalai-lama-will-continue-2025-07-02/).
+664. [Ministerio de Asuntos Exteriores de China, artículo sobre la reencarnación del dalái lama, 2 de julio de 2025 (posición oficial china)](https://www.fmprc.gov.cn/wjdt_674879/zwbd_674895/202507/t20250702_11663484.shtml).

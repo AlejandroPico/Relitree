@@ -258,6 +258,9 @@ Relitree 1.8.92. E42.3: cuatro estudios internos de Budismo completados (22.254 
 
 Relitree 1.8.93. E42.4: tres estudios internos de Budismo completados (19.938 palabras de cuerpo, 87 figuras: 58 fotografías/reproducciones acreditadas, con 28 archivos documentales nuevos, y 29 esquemas originales; 74 referencias bibliográficas por artículo acumuladas). Fase E42 cerrada: doce de doce entradas completas. Se actualizan cinco temas E01 y se revisa el sexto sin modificar datos demográficos. E43 conserva cuatro de doce entradas completas. Monacato budista: 6.484 palabras, 21 figuras; Expansión del budismo por Asia: 6.895 palabras, 32 figuras; Simbología budista: 6.559 palabras, 34 figuras. Siguiente estudio de E43: Ahimsa y ascetismo jainista; quedan ocho entradas pendientes en E43. Se conserva el pendiente específico de fotografía documental de E40.1.
 
+Relitree 1.8.94. E43.2: cuatro estudios internos de Jainismo y Budismo completados (22.594 palabras de cuerpo, 101 figuras: 52 fotografías/reproducciones acreditadas, con 22 archivos documentales nuevos, y 49 esquemas originales; 87 referencias bibliográficas por artículo acumuladas). E43 alcanza ocho de doce entradas completas; E42 permanece cerrada. Se actualizan cinco temas E01 y se revisa el sexto sin modificar datos demográficos. Ahimsa y ascetismo jainista: 5.566 palabras, 20 figuras; Vacuidad y no-yo: 5.413 palabras, 21 figuras; Meditación budista: 5.567 palabras, 27 figuras; El budismo tibetano y los dalái lamas: 6.048 palabras, 33 figuras. Pendientes de E43: Zen: historia y koans, Budismo de la Tierra Pura, El budismo en Occidente y El budismo hoy. E42 permanece cerrada. Se conserva el pendiente específico de fotografía documental de E40.1.
+
+
 
 
 

@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 8892
+palabras: 8974
 fuentes:
   - "https://fid4sa-repository.ub.uni-heidelberg.de/110/1/VedicCanon_1997.pdf"
   - "https://vedicheritage.gov.in/introduction/"
@@ -625,6 +625,11 @@ fuentes:
   - "https://www.britishmuseum.org/sites/default/files/2021-05/large_print_guide_room_95_chinese_ceramics.pdf#page=139"
   - "https://rubinmuseum.org/projecthimalayanart/exhibition/living-practices/ritual/vajra-and-bell/"
   - "https://rubinmuseum.org/mindfulness-meditation-life-after-with-elaine-retholtz/"
+  - "https://jainpedia.org/article/themes/principles/jain-beliefs/vows/"
+  - "https://jainpedia.org/article/themes/principles/jain-beliefs/vows/five-fundamental-vows/"
+  - "https://plato.stanford.edu/entries/nagarjuna/"
+  - "https://scholar.84000.co/article/what-are-the-kangyur-and-tengyur"
+  - "https://treasuryoflives.org/en/incarnation/Dalai-Lama"
 ---
 
 # Glosario general
@@ -1485,6 +1490,10 @@ En [[gaudiya|Vaishnavismo gaudiya]], **rasa** designa el sabor afectivo de la re
 
 **Vinaya:** corpus de disciplina monástica. **Patimokkha/Pratimoksha:** repertorio de reglas de recitación disciplinaria. **Upasampada:** ordenación plena. **Vassa:** retiro de lluvias. **Dharmachakra:** rueda de la enseñanza. **Bhavachakra:** rueda de la existencia condicionada. **Mudra:** gesto convencional o ritual. **Ashtamangala:** ocho signos auspiciosos. **Mandala:** espacio ritual ordenado. **Vajra:** implemento ritual relacionado con la indestructibilidad. Véanse [[budismo/practicas/monacato|Monacato budista]], [[budismo/historia/expansion-asia|Expansión del budismo por Asia]] y [[budismo/practicas/simbologia|Simbología budista]]. [601, 602, 603, 604, 605, 606]
 
+## Ética ascética, vacuidad y contemplación
+
+**Ahimsa:** no violencia. **Mahavrata:** gran voto ascético jainista. **Anuvrata:** voto laico de alcance limitado. **Aparigraha:** no posesión o no apego posesivo. **Anatta:** no-yo en pali. **Shunyata:** vacuidad. **Svabhava:** naturaleza propia, examinada críticamente en Madhyamaka. **Jhana:** absorción meditativa. **Sati:** atención o recuerdo consciente, según contexto. **Tulku:** maestro reconocido como manifestación o renacimiento de un predecesor. **Kangyur y Tengyur:** colecciones tibetanas de enseñanzas traducidas y tratados. Véanse [[jainismo/doctrina/ahimsa-ascetismo|Ahimsa y ascetismo jainista]], [[budismo/doctrina/vacuidad-no-yo|Vacuidad y no-yo]], [[budismo/practicas/meditacion|Meditación budista]] y [[budismo/historia/tibetano-dalai-lamas|El budismo tibetano y los dalái lamas]]. [583, 588, 607, 608, 609, 610, 611]
+
 ## Fuentes
 
 - Relitree. [Guía para agentes y colaboradores](https://github.com/AlejandroPico/Relitree/blob/main/agentes.md).
@@ -2130,3 +2139,8 @@ En [[gaudiya|Vaishnavismo gaudiya]], **rasa** designa el sabor afectivo de la re
 604. [British Museum, guía de la sala 95: cerámica china (signos auspiciosos)](https://www.britishmuseum.org/sites/default/files/2021-05/large_print_guide_room_95_chinese_ceramics.pdf#page=139).
 605. [Rubin Museum of Himalayan Art, Vajra and Bell](https://rubinmuseum.org/projecthimalayanart/exhibition/living-practices/ritual/vajra-and-bell/).
 606. [Rubin Museum of Himalayan Art, Wheel of Life, en Life After with Elaine Retholtz](https://rubinmuseum.org/mindfulness-meditation-life-after-with-elaine-retholtz/).
+607. [Jainpedia, Vows](https://jainpedia.org/article/themes/principles/jain-beliefs/vows/).
+608. [Jainpedia, Five fundamental vows](https://jainpedia.org/article/themes/principles/jain-beliefs/vows/five-fundamental-vows/).
+609. [Stanford Encyclopedia of Philosophy, Nagarjuna](https://plato.stanford.edu/entries/nagarjuna/).
+610. [84000, What Are the Kangyur and the Tengyur?](https://scholar.84000.co/article/what-are-the-kangyur-and-tengyur).
+611. [The Treasury of Lives, Dalai Lama, repertorio de biografías del linaje](https://treasuryoflives.org/en/incarnation/Dalai-Lama).

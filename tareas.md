@@ -4,6 +4,13 @@ El registro de entregas recoge el trabajo incorporado. Las fases pendientes deta
 
 ## Registro de entregas
 
+- [x] Relitree 1.8.94. E43.2: cuatro estudios internos de Jainismo y Budismo completados (22.594 palabras de cuerpo, 101 figuras: 52 fotografías/reproducciones acreditadas, con 22 archivos documentales nuevos, y 49 esquemas originales; 87 referencias bibliográficas por artículo acumuladas). E43 alcanza ocho de doce entradas completas; E42 permanece cerrada. Se actualizan cinco temas E01 y se revisa el sexto sin modificar datos demográficos.
+  - [Ahimsa y ascetismo jainista](enciclopedia/es/religiones/jainismo/doctrina/ahimsa-ascetismo.md): 5.566 palabras, 20 figuras, 21 fuentes.
+  - [Vacuidad y no-yo](enciclopedia/es/religiones/budismo/doctrina/vacuidad-no-yo.md): 5.413 palabras, 21 figuras, 22 fuentes.
+  - [Meditación budista](enciclopedia/es/religiones/budismo/practicas/meditacion.md): 5.567 palabras, 27 figuras, 22 fuentes.
+  - [El budismo tibetano y los dalái lamas](enciclopedia/es/religiones/budismo/historia/tibetano-dalai-lamas.md): 6.048 palabras, 33 figuras, 22 fuentes.
+  - Temas E01: 05, 06, 07, 09 y 10 actualizados; 08 revisado sin nuevas estimaciones. Pendientes de E43: Zen: historia y koans, Budismo de la Tierra Pura, El budismo en Occidente y El budismo hoy. E42 permanece cerrada. Se conserva el pendiente específico de fotografía documental de E40.1.
+
 - [x] Relitree 1.8.93. E42.4: tres estudios internos de Budismo completados (19.938 palabras de cuerpo, 87 figuras: 58 fotografías/reproducciones acreditadas, con 28 archivos documentales nuevos, y 29 esquemas originales; 74 referencias bibliográficas por artículo acumuladas). Fase E42 cerrada: doce de doce entradas completas. Se actualizan cinco temas E01 y se revisa el sexto sin modificar datos demográficos. E43 conserva cuatro de doce entradas completas.
   - [Monacato budista](enciclopedia/es/religiones/budismo/practicas/monacato.md): 6.484 palabras, 21 figuras, 18 fuentes.
   - [Expansión del budismo por Asia](enciclopedia/es/religiones/budismo/historia/expansion-asia.md): 6.895 palabras, 32 figuras, 31 fuentes.

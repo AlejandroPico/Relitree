@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 8800
+palabras: 8863
 fuentes:
   - "https://academic.oup.com/book/50014/chapter-abstract/422709244"
   - "https://gretil.sub.uni-goettingen.de/gretil.htm"
@@ -541,6 +541,8 @@ fuentes:
   - "https://www.britishmuseum.org/sites/default/files/2021-05/large_print_guide_room_95_chinese_ceramics.pdf#page=139"
   - "https://rubinmuseum.org/projecthimalayanart/exhibition/living-practices/ritual/vajra-and-bell/"
   - "https://rubinmuseum.org/mindfulness-meditation-life-after-with-elaine-retholtz/"
+  - "https://jainpedia.org/article/themes/practices/monks-and-nuns/monastic-equipment/"
+  - "https://www.metmuseum.org/essays/arts-of-the-greater-himalayas"
 ---
 
 # Simbología religiosa comparada
@@ -1255,6 +1257,10 @@ En [[budismo/figuras/bodhisattvas|Bodhisattvas]] se explican el loto y las múlt
 
 [[budismo/practicas/simbologia|Simbología budista]] distingue la rueda del Dharma, la rueda de la existencia y las ruedas rituales de oración. Desarrolla las Tres Joyas, el loto, las huellas, la estupa, los mudras, los ocho signos auspiciosos, el vajra, la campana y el mandala. Las imágenes históricas deben interpretarse según su procedencia y uso; los emblemas modernos no pueden atribuirse indiscriminadamente a las comunidades antiguas. [524, 525, 526, 527, 528]
 
+## Símbolos y objetos de la vida ascética y contemplativa
+
+La mano jainista que incorpora una rueda representa la no violencia en un emblema moderno. El plumero ascético tiene significados y usos concretos según la comunidad. [[jainismo/doctrina/ahimsa-ascetismo|Ahimsa y ascetismo jainista]] diferencia objetos rituales de rasgos universales; [[budismo/practicas/meditacion|Meditación budista]] y [[budismo/historia/tibetano-dalai-lamas|El budismo tibetano y los dalái lamas]] explican la diversidad de prácticas y funciones de imágenes, mandalas y pinturas devocionales en las tradiciones himaláyicas. [520, 529, 530]
+
 ## Fuentes
 
 - The Metropolitan Museum of Art. [The Art of South and Southeast Asia: A Resource for Educators](https://resources.metmuseum.org/resources/metpublications/pdf/The_Art_of_South_and_Southeast_Asia_A_Resource_for_Educators.pdf). Apartados de iconografía budista.
@@ -1814,3 +1820,5 @@ En [[budismo/figuras/bodhisattvas|Bodhisattvas]] se explican el loto y las múlt
 526. [British Museum, guía de la sala 95: cerámica china (signos auspiciosos)](https://www.britishmuseum.org/sites/default/files/2021-05/large_print_guide_room_95_chinese_ceramics.pdf#page=139).
 527. [Rubin Museum of Himalayan Art, Vajra and Bell](https://rubinmuseum.org/projecthimalayanart/exhibition/living-practices/ritual/vajra-and-bell/).
 528. [Rubin Museum of Himalayan Art, Wheel of Life, en Life After with Elaine Retholtz](https://rubinmuseum.org/mindfulness-meditation-life-after-with-elaine-retholtz/).
+529. [Jainpedia, Monastic Equipment](https://jainpedia.org/article/themes/practices/monks-and-nuns/monastic-equipment/).
+530. [The Metropolitan Museum of Art, Arts of the Greater Himalayas: Kashmir, Tibet, and Nepal](https://www.metmuseum.org/essays/arts-of-the-greater-himalayas).

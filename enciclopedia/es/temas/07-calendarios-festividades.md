@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 8387
+palabras: 8448
 fuentes:
   - "https://books.google.com/books?vid=ISBN0521438780"
   - "https://academic.oup.com/book/36659"
@@ -489,6 +489,8 @@ fuentes:
   - "https://suttacentral.net/dn26/en/sujato"
   - "https://suttacentral.net/edition/pli-tv-vi/brahmali/kd-1-introduction?lang=en"
   - "https://www.dhammatalks.org/vinaya/bmc/Section0000.html"
+  - "https://jainpedia.org/manuscript/text-10ef90d976/"
+  - "https://rubinmuseum.org/projecthimalayanart/glossary/tibetan-buddhism/"
 ---
 
 # Calendarios y festividades del mundo
@@ -1211,6 +1213,10 @@ La celebración del final del sexto concilio en Yangon en 1956 se relacionó con
 
 [[budismo/practicas/monacato|Monacato budista]] distingue uposatha, observancia en días lunares con recitación disciplinaria; vassa, retiro de lluvias; pavarana, invitación a recibir correcciones al final del retiro; y kathina, ofrenda comunitaria de tela en tradiciones que la celebran. El ciclo y sus fechas dependen de la recensión y del calendario regional; no es una lista universal de festividades para todas las escuelas. [477, 478]
 
+## Observancias jainistas y vida religiosa en el Himalaya
+
+[[jainismo/doctrina/ahimsa-ascetismo|Ahimsa y ascetismo jainista]] distingue Paryushan y Dasha Lakshana, observancias vinculadas al examen ético y a prácticas comunitarias; pratikramana no se limita a estas fiestas. En [[budismo/historia/tibetano-dalai-lamas|El budismo tibetano y los dalái lamas]], los ciclos de culto, peregrinación y festividades se sitúan en contextos regionales. No debe inferirse una fecha gregoriana universal de una denominación religiosa o de un calendario lunar. [472, 473, 479, 480]
+
 ## Fuentes
 
 - U.S. Naval Observatory. [Introduction to Calendars](https://aa.usno.navy.mil/faq/calendars).
@@ -1719,3 +1725,5 @@ La celebración del final del sexto concilio en Yangon en 1956 se relacionó con
 476. [Digha Nikaya 26, Chakkavatti Sihanada Sutta, traducción de Bhikkhu Sujato](https://suttacentral.net/dn26/en/sujato).
 477. [Bhikkhu Brahmali, Introduction to the Khandhakas](https://suttacentral.net/edition/pli-tv-vi/brahmali/kd-1-introduction?lang=en).
 478. [Thanissaro Bhikkhu, The Buddhist Monastic Code, vols. I y II](https://www.dhammatalks.org/vinaya/bmc/Section0000.html).
+479. [Jainpedia, comentario documental sobre pratikramana, gupti y samiti](https://jainpedia.org/manuscript/text-10ef90d976/).
+480. [Rubin Museum of Himalayan Art, Project Himalayan Art, Tibetan Buddhism](https://rubinmuseum.org/projecthimalayanart/glossary/tibetan-buddhism/).

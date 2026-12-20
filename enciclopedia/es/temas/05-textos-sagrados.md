@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 9261
+palabras: 9324
 fuentes:
   - "https://obnb.uk/p16707532-the-rigveda-the-earliest-religious-poetry-of-india"
   - "https://fid4sa-repository.ub.uni-heidelberg.de/110/1/VedicCanon_1997.pdf"
@@ -579,6 +579,12 @@ fuentes:
   - "https://suttacentral.net/pli-tv-bu-pm/en/brahmali"
   - "https://84000.co/news/a-one-hundred-year-vision-clearly-within-reach"
   - "https://whc.unesco.org/en/list/737"
+  - "https://jainpedia.org/article/themes/principles/jain-beliefs/vows/"
+  - "https://jainpedia.org/manuscript/text-10ef90d976/"
+  - "https://suttacentral.net/SN22.59/en/bodhi"
+  - "https://www.84000.co/translation/toh21.pdf"
+  - "https://scholar.84000.co/article/what-are-the-kangyur-and-tengyur"
+  - "https://scholar.84000.co/article/facts-and-figures-about-the-kangyur-and-tengyur"
 ---
 
 # Textos sagrados del mundo comparados
@@ -1327,6 +1333,10 @@ La distinción se desarrolla con el inventario de las tres cestas, los cinco nik
 
 [[budismo/practicas/monacato|Monacato budista]] desarrolla las tres tradiciones de Vinaya conservadas y el papel disciplinario del Patimokkha. [[budismo/historia/expansion-asia|Expansión del budismo por Asia]] explica cómo la recitación, los proyectos de traducción y los soportes materiales dieron lugar a repertorios chinos y tibetanos y a testimonios como los bloques del Tripitaka Koreana. Las tradiciones de ordenación no equivalen a tres cánones doctrinales cerrados. [553, 563, 564, 565, 566]
 
+## Disciplina jainista y repertorios budistas de doctrina
+
+[[jainismo/doctrina/ahimsa-ascetismo|Ahimsa y ascetismo jainista]] explica la relación entre votos monásticos, votos laicos y textos de examen ritual. [[budismo/doctrina/vacuidad-no-yo|Vacuidad y no-yo]] distingue los discursos sobre el no-yo del desarrollo de la literatura de la perfección de la sabiduría. [[budismo/historia/tibetano-dalai-lamas|El budismo tibetano y los dalái lamas]] presenta el Kangyur y el Tengyur y la variación entre sus ediciones; no son títulos de un único libro. [567, 568, 569, 570, 571, 572]
+
 ## Fuentes
 
 - UNESCO. [Tradition of Vedic chanting](https://ich.unesco.org/en/RL/vedic-chanting-00062).
@@ -1925,3 +1935,9 @@ La distinción se desarrolla con el inventario de las tres cestas, los cinco nik
 564. [Vinaya pali, Bhikkhu Patimokkha, SuttaCentral](https://suttacentral.net/pli-tv-bu-pm/en/brahmali).
 565. [84000: Translating the Words of the Buddha, A One Hundred Year Vision Clearly Within Reach](https://84000.co/news/a-one-hundred-year-vision-clearly-within-reach).
 566. [UNESCO, Haeinsa Temple Janggyeong Panjeon, the Depositories for the Tripitaka Koreana Woodblocks](https://whc.unesco.org/en/list/737).
+567. [Jainpedia, Vows](https://jainpedia.org/article/themes/principles/jain-beliefs/vows/).
+568. [Jainpedia, comentario documental sobre pratikramana, gupti y samiti](https://jainpedia.org/manuscript/text-10ef90d976/).
+569. [SN 22.59, Anattalakkhana Sutta, trad. Bhikkhu Bodhi, SuttaCentral](https://suttacentral.net/SN22.59/en/bodhi).
+570. [84000, The Heart of the Perfection of Wisdom, the Blessed Mother, Toh 21](https://www.84000.co/translation/toh21.pdf).
+571. [84000, What Are the Kangyur and the Tengyur?](https://scholar.84000.co/article/what-are-the-kangyur-and-tengyur).
+572. [84000, Facts and Figures About the Kangyur and Tengyur](https://scholar.84000.co/article/facts-and-figures-about-the-kangyur-and-tengyur).
