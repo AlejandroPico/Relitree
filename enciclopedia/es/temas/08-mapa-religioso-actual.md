@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 8341
+palabras: 8439
 fuentes:
   - "https://www.pewresearch.org/religion/2025/06/09/hindu-population-change/"
   - "https://pluralism.org/hinduism"
@@ -564,6 +564,9 @@ fuentes:
   - "https://academic.oup.com/reference/62357/reference-article-abstract/554516588"
   - "https://www.ons.gov.uk/peoplepopulationandcommunity/populationandmigration/populationestimates/bulletins/smallpopulationsenglandandwales/census2021"
   - "https://www.ons.gov.uk/census/census2021dictionary/variablesbytopic/ethnicgroupnationalidentitylanguageandreligionvariablescensus2021/ravidassiaidentity"
+  - "https://www.pewresearch.org/religion/2025/06/09/buddhist-population-change/"
+  - "https://www.pewresearch.org/religious-landscape-study/2023/08/30/buddhism/"
+  - "https://www.pewresearch.org/short-reads/2026/03/11/why-is-buddhism-shrinking-worldwide/"
 ---
 
 # Mapa religioso actual: demografía y tendencias
@@ -1256,6 +1259,10 @@ El [[sijismo]] tiene su principal concentración en el Panyab indio y comunidade
 
 Oxford Bibliographies recoge una estimación histórica de aproximadamente 9,6 millones de kabirpanthis en 2003 y alrededor de dos millones de iniciados de Beas como aproximación publicada en 2018. No son cifras contemporáneas directamente comparables ni recuentos de todas las ramas de [[radhasoami|Radha Soami]]. La ONS identifica unas 9.700 personas Ravidassia en Inglaterra y Gales en 2021: 8.200 solo por religión, 1.400 por religión y etnia y 100 solo por etnia, cifras redondeadas. No se trata de la población mundial ni de un total sumable sin más a cifras sijs. Véanse [[kabir-panth]], [[radhasoami]] y [[ravidassia]]. [544, 545, 546, 547]
 
+### Budismo: afiliación mundial y práctica no exclusiva
+
+La estimación del Pew Research Center publicada en 2025 sitúa al [[budismo]] en 324 millones de personas identificadas en 2020, frente a 343 millones estimadas en 2010 (aproximadamente 4,1 % y 4,9 % de la población mundial, respectivamente). Unos 316 millones en Asia y el Pacífico, cinco millones en Norteamérica y 2,5 millones en Europa en 2020. La encuesta religiosa en China muestra por qué es preciso distinguir afiliación declarada de prácticas compartidas con otras tradiciones. El total mundial no se debe sumar a las ramas theravada, mahayana y vajrayana, ni tratar como cifra en tiempo real. [548, 549, 550]
+
 
 ## Fuentes
 
@@ -1837,3 +1844,7 @@ Oxford Bibliographies recoge una estimación histórica de aproximadamente 9,6 m
 545. [Mark Juergensmeyer y David Christopher Lane. Radhasoami Tradition, Oxford Bibliographies (2018)](https://academic.oup.com/reference/62357/reference-article-abstract/554516588).
 546. [Office for National Statistics. Small populations, England and Wales: Census 2021](https://www.ons.gov.uk/peoplepopulationandcommunity/populationandmigration/populationestimates/bulletins/smallpopulationsenglandandwales/census2021).
 547. [ONS. Ravidassia identity variable: Census 2021](https://www.ons.gov.uk/census/census2021dictionary/variablesbytopic/ethnicgroupnationalidentitylanguageandreligionvariablescensus2021/ravidassiaidentity).
+
+548. [Pew Research Center, Buddhist population change, 2010–2020 (2025)](https://www.pewresearch.org/religion/2025/06/09/buddhist-population-change/).
+549. [Pew Research Center, Buddhism in China: identificación y práctica (2023)](https://www.pewresearch.org/religious-landscape-study/2023/08/30/buddhism/).
+550. [Pew Research Center, Why is Buddhism shrinking worldwide? (2026)](https://www.pewresearch.org/short-reads/2026/03/11/why-is-buddhism-shrinking-worldwide/).

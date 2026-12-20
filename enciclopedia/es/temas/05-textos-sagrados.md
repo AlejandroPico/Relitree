@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 8844
+palabras: 8932
 fuentes:
   - "https://obnb.uk/p16707532-the-rigveda-the-earliest-religious-poetry-of-india"
   - "https://fid4sa-repository.ub.uni-heidelberg.de/110/1/VedicCanon_1997.pdf"
@@ -555,6 +555,13 @@ fuentes:
   - "https://rssb.org/audio-spiritual-letters.html"
   - "https://eos.learnpunjabi.org/RAVIDAS.html"
   - "https://shrigururavidasji.com/site/articles_books/ravidasji/ravidas_a_b_quick_facts.php"
+  - "https://suttacentral.net/general-guide-sujato?lang=en"
+  - "https://academic.oup.com/book/63592/chapter-abstract/583564486"
+  - "https://idp.bl.uk/discover/learning/buddhism-on-the-silk-roads/articles/about-buddhism/development-of-buddhist-beliefs/"
+  - "https://84000.co/about/faq"
+  - "https://cbeta.org/en/about"
+  - "https://lib.uwest.edu/resources/topic/buddhist-studies/theravada-buddhism/pali-canon"
+  - "https://academic.oup.com/book/26057/chapter-abstract/194000522"
 ---
 
 # Textos sagrados del mundo comparados
@@ -1285,6 +1292,10 @@ El [[sijismo|Guru Granth Sahib]], que reúne composiciones de los gurús y de ot
 
 El [[kabir-panth|Kabir Panth]] concede especial autoridad al Bijak, sin que todas las colecciones ni las variantes orales de Kabir formen un único canon. En [[radhasoami|Radha Soami]], Sar Bachan y las cartas y discursos de los maestros se transmiten en ramas diferentes. La proclamación [[ravidassia|Ravidassia]] de 2010 reconoce el Amritbani Guru Ravidass Ji; las composiciones de Ravidas presentes en el Guru Granth Sahib siguen siendo parte de la escritura sij. No se debe equiparar el repertorio poético compartido con una única autoridad institucional. [532, 534, 539, 540, 541, 542]
 
+### Cánones budistas y transmisión entre lenguas
+
+El [[budismo|Budismo]] permite distinguir tres grandes ámbitos de colección: el Tipitaka pali en el theravada (Vinaya, Sutta y Abhidhamma), los cánones chinos (que conservan Agamas, Vinayas, sutras mahayana y tratados de varias escuelas) y el canon tibetano (Kangyur y Tengyur). No son simples traducciones completas de un original único. Los paralelos de SuttaCentral, las ediciones de CBETA y las traducciones de 84000 permiten el cotejo y acceso, sin reemplazar las autoridades religiosas de cada linaje. Los estudios de [[budismo/textos/canon-pali|El canon pali]] y [[budismo/textos/sutras-mahayana|Los sutras mahayana]] ampliarán este panorama. [543, 544, 545, 546, 547, 548, 549]
+
 
 ## Fuentes
 
@@ -1859,3 +1870,11 @@ El [[kabir-panth|Kabir Panth]] concede especial autoridad al Bijak, sin que toda
 540. [RSSB. Spiritual Letters, cartas de Jaimal Singh](https://rssb.org/audio-spiritual-letters.html).
 541. [Punjabi University. Encyclopaedia of Sikhism: Ravidās](https://eos.learnpunjabi.org/RAVIDAS.html).
 542. [Shri Guru Ravidas Ji. Quick Facts, principios del Ravidassia Dharm](https://shrigururavidasji.com/site/articles_books/ravidasji/ravidas_a_b_quick_facts.php).
+
+543. [Bhikkhu Sujato, SuttaCentral: guía general para los suttas pali](https://suttacentral.net/general-guide-sujato?lang=en).
+544. [Rupert Gethin, The Development of Abhidharma Literature (2026)](https://academic.oup.com/book/63592/chapter-abstract/583564486).
+545. [International Dunhuang Programme, Development of Buddhist beliefs](https://idp.bl.uk/discover/learning/buddhism-on-the-silk-roads/articles/about-buddhism/development-of-buddhist-beliefs/).
+546. [84000: Translating the Words of the Buddha, FAQ sobre el Kangyur y el Tengyur](https://84000.co/about/faq).
+547. [CBETA Foundation, About Us](https://cbeta.org/en/about).
+548. [Lewis R. Lancaster Research Library, Pali Canon y recursos comparativos](https://lib.uwest.edu/resources/topic/buddhist-studies/theravada-buddhism/pali-canon).
+549. [Richard Salomon, Recent Discoveries of Early Buddhist Manuscripts (2006)](https://academic.oup.com/book/26057/chapter-abstract/194000522).

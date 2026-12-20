@@ -1,7 +1,7 @@
 ---
 estado: completo
 fase: E34
-palabras: 11832
+palabras: 11927
 titulo_indice: Hinduismo
 ficha_resumen: {"Atlas": "Hinduismo clásico y continuidad por épocas", "Marco histórico": "Subcontinente indio y redes regionales y transnacionales", "Textos": "Vedas, Upanishads, epopeyas, Puranas y tradiciones de culto", "Formas de práctica": "Ritual doméstico y de templo, peregrinación, yoga y devoción", "Afiliación mundial": "Cerca de 1.200 millones en 2020, según Pew Research Center"}
 fuentes:
@@ -222,6 +222,11 @@ fuentes:
   - "https://academic.oup.com/reference/62357/reference-article-abstract/554516588"
   - "https://doi.org/10.1017/S0021911808001800"
   - "https://timesofindia.indiatimes.com/india/punjab-sect-declares-new-religion/articleshow/5521656.cms"
+  - "https://buddhiststudies.stanford.edu/book-3"
+  - "https://plato.stanford.edu/entries/buddha/"
+  - "https://suttacentral.net/SN22.59/en/bodhi"
+  - "https://www.cambridge.org/core/books/abs/cambridge-world-history/spread-of-buddhism/3FDC0DD76C76AF2CFA056ACD9E620C66"
+  - "https://academic.oup.com/book/7301/chapter-abstract/152036987"
 ---
 
 # El hinduismo por épocas
@@ -619,6 +624,10 @@ La formación del [[sijismo]] se estudia junto a la tradición devocional sant y
 
 El [[kabir-panth|Kabir Panth]], [[radhasoami|Radha Soami]] y [[ravidassia|Ravidassia]] muestran distintas recepciones del medio sant del norte de India. Las tradiciones de Kabir, la constitución de comunidades Radhasoami en el siglo XIX y la proclamación Ravidassia en 2010 tienen instituciones y autocomprensiones diferentes. La proximidad histórica a repertorios hindúes y sijs no justifica borrar las identidades que las comunidades reclaman. [216, 217, 218, 219]
 
+### Budismo y horizonte shramánico: historia compartida y diferenciación
+
+El [[budismo]] comenzó en el norte del subcontinente hacia el siglo V a. C. en el amplio medio shramánico, en contacto y discusión con tradiciones brahmánicas, jainistas y otras. Karma, saṃsāra y renuncia son términos y problemas parcialmente compartidos, no doctrinas idénticas. La vía budista rechaza la identificación de los procesos condicionados con un yo permanente y desarrolla su propia Sangha y transmisión. La expansión de la religión y el declive medieval de parte de sus instituciones indias se estudian en el artículo principal de Budismo, sin reducirlos a una sustitución simple por otra tradición. [220, 221, 222, 223, 224]
+
 
 ## Fuentes
 
@@ -845,3 +854,9 @@ El [[kabir-panth|Kabir Panth]], [[radhasoami|Radha Soami]] y [[ravidassia|Ravida
 217. [Mark Juergensmeyer y David Christopher Lane. Radhasoami Tradition, Oxford Bibliographies (2018)](https://academic.oup.com/reference/62357/reference-article-abstract/554516588).
 218. [Ronki Ram. Ravidass Deras and Social Protest (2008)](https://doi.org/10.1017/S0021911808001800).
 219. [The Times of India. Punjab sect declares new religion (1-2-2010)](https://timesofindia.indiatimes.com/india/punjab-sect-declares-new-religion/articleshow/5521656.cms).
+
+220. [Rupert Gethin, The Foundations of Buddhism (Oxford, 1998), referencia bibliográfica Stanford](https://buddhiststudies.stanford.edu/book-3).
+221. [Mark Siderits, Buddha, Stanford Encyclopedia of Philosophy](https://plato.stanford.edu/entries/buddha/).
+222. [Anattalakkhaṇa Sutta, SN 22.59, SuttaCentral, traducción de Bhikkhu Bodhi](https://suttacentral.net/SN22.59/en/bodhi).
+223. [Tansen Sen, The spread of Buddhism, The Cambridge World History (2015)](https://www.cambridge.org/core/books/abs/cambridge-world-history/spread-of-buddhism/3FDC0DD76C76AF2CFA056ACD9E620C66).
+224. [Lars Fogelin, The Consolidation and Collapse of Monastic Buddhism: c. 600–1400 CE (2015)](https://academic.oup.com/book/7301/chapter-abstract/152036987).

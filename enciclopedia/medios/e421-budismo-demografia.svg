@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="550" viewBox="0 0 1080 550" role="img" aria-labelledby="title desc"><title id="title">Población budista mundial: afiliación estimada</title><desc id="desc">2010: 343 millones. 2020: 324 millones. Menos 19 millones; aproximadamente -5 %. Asia y Pacífico: 316 millones en 2020.</desc>
+<rect width="1080" height="550" fill="#f5f3ed"/>
+<rect width="1080" height="98" fill="#203d46"/>
+<text x="32" y="43" font-family="Arial, Helvetica, sans-serif" font-size="32" fill="#fff" text-anchor="start" font-weight="700">Población budista mundial: afiliación estimada</text>
+<text x="32" y="76" font-family="Arial, Helvetica, sans-serif" font-size="20" fill="#d3e6e2" text-anchor="start">Pew Research Center, estimaciones para 2010 y 2020 publicadas en 2025</text>
+<text x="32" y="183" font-family="Arial, Helvetica, sans-serif" font-size="25" fill="#203d46" text-anchor="start" font-weight="700">2010</text>
+<rect x="154" y="145" width="643.12" height="58" fill="#45796f"/>
+<text x="809.125" y="183" font-family="Arial, Helvetica, sans-serif" font-size="25" fill="#203d46" text-anchor="start" font-weight="700">343 M</text>
+<text x="32" y="293" font-family="Arial, Helvetica, sans-serif" font-size="25" fill="#203d46" text-anchor="start" font-weight="700">2020</text>
+<rect x="154" y="255" width="607.50" height="58" fill="#a36b36"/>
+<text x="773.5" y="293" font-family="Arial, Helvetica, sans-serif" font-size="25" fill="#203d46" text-anchor="start" font-weight="700">324 M</text>
+<text x="154" y="340" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#203d46" text-anchor="start">0</text>
+<text x="904" y="340" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#203d46" text-anchor="end">400 millones</text>
+<path d="M154 322H904" stroke="#78918d"/>
+<text x="32" y="395" font-family="Arial, Helvetica, sans-serif" font-size="24" fill="#203d46" text-anchor="start" font-weight="700">−19 millones de personas entre 2010 y 2020 (≈ −5 %).</text>
+<text x="32" y="435" font-family="Arial, Helvetica, sans-serif" font-size="19" fill="#233d46" text-anchor="start">En Asia y el Pacífico: ≈316 millones en 2020. No es recuento en tiempo real.</text>
+<path d="M32 484H1048" stroke="#90a5a1" stroke-width="1"/>
+<text x="32" y="520" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#385451" text-anchor="start">Relitree · elaboración propia</text>
+</svg>

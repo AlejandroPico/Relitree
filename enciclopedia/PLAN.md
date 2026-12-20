@@ -835,18 +835,21 @@ Las primeras entregas cubren los movimientos judíos modernos. Los Saduceos se s
 
 ## Fase E42 · Budismo y jainismo · Fundamentos
 
-- Budismo (artículo principal, por épocas)
-- La vida del Buda
-- Las cuatro nobles verdades y el óctuple sendero
-- El canon pali
-- Los sutras mahayana
-- Los concilios budistas
-- Ashoka
-- Bodhisattvas
-- Budas del pasado y del futuro
-- Monacato budista
-- Expansión del budismo por Asia
-- Simbología budista
+**Entrega 42.1.** Relitree 1.8.89. E42.1: artículo matriz Budismo por épocas, 16.932 palabras de cuerpo, 46 figuras (25 fotografías y reproducciones acreditadas, 21 esquemas originales) y 61 referencias bibliográficas. Una de doce entradas de E42 completada. Once estudios internos en borrador, organizados bajo el índice de Budismo y con mínimo previsto de 5.000 palabras de cuerpo. Mantenimiento de los seis temas comparativos E01 y de las fichas de hinduismo y movimientos shramánicos. Pendiente específico anterior de fotografía documental de E40.1.
+
+
+- [x] [Budismo (artículo principal, por épocas)](es/religiones/budismo.md). 16.932 palabras de cuerpo, 25 fotografías y reproducciones acreditadas y 21 esquemas originales.
+- [ ] [La vida del Buda](es/religiones/budismo/fundamentos/vida-del-buda.md) — pendiente de desarrollar (≥ 5.000 palabras).
+- [ ] [Las cuatro nobles verdades y el óctuple sendero](es/religiones/budismo/fundamentos/cuatro-nobles-verdades.md) — pendiente de desarrollar (≥ 5.000 palabras).
+- [ ] [El canon pali](es/religiones/budismo/textos/canon-pali.md) — pendiente de desarrollar (≥ 5.000 palabras).
+- [ ] [Los sutras mahayana](es/religiones/budismo/textos/sutras-mahayana.md) — pendiente de desarrollar (≥ 5.000 palabras).
+- [ ] [Los concilios budistas](es/religiones/budismo/historia/concilios.md) — pendiente de desarrollar (≥ 5.000 palabras).
+- [ ] [Ashoka](es/religiones/budismo/historia/ashoka.md) — pendiente de desarrollar (≥ 5.000 palabras).
+- [ ] [Bodhisattvas](es/religiones/budismo/figuras/bodhisattvas.md) — pendiente de desarrollar (≥ 5.000 palabras).
+- [ ] [Budas del pasado y del futuro](es/religiones/budismo/figuras/budas-pasado-futuro.md) — pendiente de desarrollar (≥ 5.000 palabras).
+- [ ] [Monacato budista](es/religiones/budismo/practicas/monacato.md) — pendiente de desarrollar (≥ 5.000 palabras).
+- [ ] [Expansión del budismo por Asia](es/religiones/budismo/historia/expansion-asia.md) — pendiente de desarrollar (≥ 5.000 palabras).
+- [ ] [Simbología budista](es/religiones/budismo/practicas/simbologia.md) — pendiente de desarrollar (≥ 5.000 palabras).
 
 ## Fase E43 · Budismo y jainismo · Jainismo y conceptos
 
@@ -873,7 +876,7 @@ Las primeras entregas cubren los movimientos judíos modernos. Los Saduceos se s
 - Sthanakvasi (`sthanakvasi`)
 - Terapanth (`terapanth`)
 - Ajivika (`ajivika`)
-- Budismo (`budismo`)
+- [x] [Budismo (`budismo`)](es/religiones/budismo.md) — ficha matriz desarrollada en E42.1; revisar coherencia acumulativa al llegar a E44.
 - Escuelas budistas tempranas (`escuelas-tempranas`)
 - Sarvastivada (`sarvastivada`)
 - Budismo de Gandhara (`gandhara`)

@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="565" viewBox="0 0 1080 565" role="img" aria-labelledby="title desc"><title id="title">Vida religiosa y comunidad</title><desc id="desc">Actividades que no se reducen a un rito. Refugio: Buda, Dharma, Sangha; Dāna: Generosidad y apoyo; Veneración y ofrendas: Gratitud y veneración; Práctica contemplativa: Recitación y meditación; Memoria: Duelos y dedicación de mérito; Peregrinación: Circuitos regionales</desc>
+<rect width="1080" height="565" fill="#f5f3ed"/>
+<rect width="1080" height="98" fill="#203d46"/>
+<text x="32" y="43" font-family="Arial, Helvetica, sans-serif" font-size="32" fill="#fff" text-anchor="start" font-weight="700">Vida religiosa y comunidad</text>
+<text x="32" y="76" font-family="Arial, Helvetica, sans-serif" font-size="20" fill="#d3e6e2" text-anchor="start">Actividades que no se reducen a un rito</text>
+<rect x="32" y="118" width="328" height="164" rx="4" fill="#dceae6" stroke="#45796f" stroke-width="2"/>
+<rect x="32" y="118" width="7" height="164" fill="#45796f"/>
+<text x="52" y="147" font-family="Arial, Helvetica, sans-serif" font-size="21" fill="#203d46" text-anchor="start" font-weight="700">Refugio</text>
+<text x="52" y="176" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#203d46" text-anchor="start">Buda, Dharma, Sangha</text>
+<rect x="376" y="118" width="328" height="164" rx="4" fill="#dceae6" stroke="#45796f" stroke-width="2"/>
+<rect x="376" y="118" width="7" height="164" fill="#45796f"/>
+<text x="396" y="147" font-family="Arial, Helvetica, sans-serif" font-size="21" fill="#203d46" text-anchor="start" font-weight="700">Dāna</text>
+<text x="396" y="176" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#203d46" text-anchor="start">Generosidad y apoyo</text>
+<rect x="720" y="118" width="328" height="164" rx="4" fill="#dceae6" stroke="#45796f" stroke-width="2"/>
+<rect x="720" y="118" width="7" height="164" fill="#45796f"/>
+<text x="740" y="147" font-family="Arial, Helvetica, sans-serif" font-size="21" fill="#203d46" text-anchor="start" font-weight="700">Veneración y ofrendas</text>
+<text x="740" y="176" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#203d46" text-anchor="start">Gratitud y veneración</text>
+<rect x="32" y="299" width="328" height="164" rx="4" fill="#f4e3c9" stroke="#a36b36" stroke-width="2"/>
+<rect x="32" y="299" width="7" height="164" fill="#a36b36"/>
+<text x="52" y="328" font-family="Arial, Helvetica, sans-serif" font-size="21" fill="#203d46" text-anchor="start" font-weight="700">Práctica contemplativa</text>
+<text x="52" y="357" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#203d46" text-anchor="start">Recitación y meditación</text>
+<rect x="376" y="299" width="328" height="164" rx="4" fill="#f4e3c9" stroke="#a36b36" stroke-width="2"/>
+<rect x="376" y="299" width="7" height="164" fill="#a36b36"/>
+<text x="396" y="328" font-family="Arial, Helvetica, sans-serif" font-size="21" fill="#203d46" text-anchor="start" font-weight="700">Memoria</text>
+<text x="396" y="357" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#203d46" text-anchor="start">Duelos y dedicación de mérito</text>
+<rect x="720" y="299" width="328" height="164" rx="4" fill="#f4e3c9" stroke="#a36b36" stroke-width="2"/>
+<rect x="720" y="299" width="7" height="164" fill="#a36b36"/>
+<text x="740" y="328" font-family="Arial, Helvetica, sans-serif" font-size="21" fill="#203d46" text-anchor="start" font-weight="700">Peregrinación</text>
+<text x="740" y="357" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#203d46" text-anchor="start">Circuitos regionales</text>
+<path d="M32 499H1048" stroke="#90a5a1" stroke-width="1"/>
+<text x="32" y="535" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#385451" text-anchor="start">Relitree · elaboración propia</text>
+</svg>

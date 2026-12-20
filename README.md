@@ -1,5 +1,9 @@
 # Relitree
 
+**Versión 1.8.89**
+
+La entrega 42.1 publica Budismo (artículo principal, por épocas). E42.1: artículo matriz Budismo por épocas, 16.932 palabras de cuerpo, 46 figuras (25 fotografías y reproducciones acreditadas, 21 esquemas originales) y 61 referencias bibliográficas. Una de doce entradas de E42 completada. Once estudios internos en borrador, organizados bajo el índice de Budismo y con mínimo previsto de 5.000 palabras de cuerpo. Mantenimiento de los seis temas comparativos E01 y de las fichas de hinduismo y movimientos shramánicos. Pendiente específico anterior de fotografía documental de E40.1.
+
 **Versión 1.8.88**
 
 La entrega 41.3 publica Kabir Panth, Radha Soami y Ravidassia. E41.3: 31.438 palabras de cuerpo, 57 figuras (14 fotografías o reproducciones acreditadas, 43 esquemas originales) y 72 referencias bibliográficas. Fase E41 cerrada: nueve de nueve fichas completas, 93.860 palabras de cuerpo, 153 figuras y 249 referencias bibliográficas en las tres entregas. Mantenimiento de los seis temas comparativos E01 y de las fichas de tradición sant, hinduismo y sijismo. Emblema Har Nishaan acreditado para Ravidassia. Pendiente específico de fotografía documental de E40.1.

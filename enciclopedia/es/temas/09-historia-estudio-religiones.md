@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 8410
+palabras: 8493
 fuentes:
   - "https://fid4sa-repository.ub.uni-heidelberg.de/110/1/VedicCanon_1997.pdf"
   - "https://ich.unesco.org/en/RL/vedic-chanting-00062"
@@ -648,6 +648,15 @@ fuentes:
   - "https://wellcomecollection.org/works/y9q4x9dj"
   - "https://doi.org/10.3390/rel16070922"
   - "https://www.eui.eu/documents/departmentscentres/sps/thesesdefended2011/lumphdabstract.pdf"
+  - "https://plato.stanford.edu/entries/buddha/"
+  - "https://academic.oup.com/book/62805/chapter-abstract/565031782"
+  - "https://whc.unesco.org/en/list/666"
+  - "https://www.worldhistory.org/Edicts_of_Ashoka/"
+  - "https://academic.oup.com/book/63592/chapter-abstract/583564486"
+  - "https://whc.unesco.org/en/list/1502"
+  - "https://whc.unesco.org/en/list/440/"
+  - "https://academic.oup.com/book/26057/chapter-abstract/194000522"
+  - "https://academic.oup.com/book/7301/chapter-abstract/152036987"
 ---
 
 # Historia del estudio de las religiones
@@ -1360,6 +1369,10 @@ El estudio del [[sijismo]] distingue las composiciones de los gurús, relatos de
 
 Los estudios de Kabir y Ravidas comparan testimonios poéticos, relatos devocionales posteriores y transmisión oral, sin atribuirles fechas biográficas exactas cuando hay desacuerdo. La historia de [[radhasoami|Radha Soami]] requiere contrastar los linajes de Agra y Beas. La investigación de la identidad [[ravidassia]] compara historia de los deras, autodefinición, censos y etnografías de diáspora, incluyendo Cataluña e Italia. No se confunde el comienzo de instituciones contemporáneas con el origen de sus maestros medievales. [625, 617, 626, 627, 628, 629]
 
+### Historiografía budista: discurso, inscripción, arqueología y traducción
+
+El estudio del [[budismo]] distingue las narraciones de la vida de Gautama de la datación prudente de su actividad; los edictos de Ashoka aportan una referencia epigráfica del siglo III a. C., mientras Lumbini, Sanchi, Ajanta, Nalanda y Mogao documentan capas de historia material. La comparación de manuscritos gandharis, nikayas pali, Agamas chinos y colecciones tibetanas permite investigar transmisión oral y escrita. La periodización del atlas no debe confundirse con una cronología exacta ni con una filiación institucional uniforme de todas las escuelas. [630, 631, 632, 633, 634, 635, 636, 637, 638]
+
 
 ## Fuentes
 
@@ -2026,3 +2039,13 @@ Los estudios de Kabir y Ravidas comparan testimonios poéticos, relatos devocion
 627. [Winand M. Callewaert y Peter G. Friedlander. The Life and Works of Raidās (1992)](https://wellcomecollection.org/works/y9q4x9dj).
 628. [The Ravidassia in Italy: History, Geography, and Identity Politics (2025)](https://doi.org/10.3390/rel16070922).
 629. [Kathryn Lum. How Caste Works: Forging New Identities in a Punjabi Ex-Untouchable Community in Catalonia, Spain (EUI, 2011)](https://www.eui.eu/documents/departmentscentres/sps/thesesdefended2011/lumphdabstract.pdf).
+
+630. [Mark Siderits, Buddha, Stanford Encyclopedia of Philosophy](https://plato.stanford.edu/entries/buddha/).
+631. [Dale S. Wright, Origins and Early History, Buddhism: What Everyone Needs to Know (2020)](https://academic.oup.com/book/62805/chapter-abstract/565031782).
+632. [UNESCO, Lumbini, the Birthplace of the Lord Buddha](https://whc.unesco.org/en/list/666).
+633. [The Edicts of Ashoka the Great, World History Encyclopedia](https://www.worldhistory.org/Edicts_of_Ashoka/).
+634. [Rupert Gethin, The Development of Abhidharma Literature (2026)](https://academic.oup.com/book/63592/chapter-abstract/583564486).
+635. [UNESCO, Archaeological Site of Nalanda Mahavihara](https://whc.unesco.org/en/list/1502).
+636. [UNESCO, Mogao Caves](https://whc.unesco.org/en/list/440/).
+637. [Richard Salomon, Recent Discoveries of Early Buddhist Manuscripts (2006)](https://academic.oup.com/book/26057/chapter-abstract/194000522).
+638. [Lars Fogelin, The Consolidation and Collapse of Monastic Buddhism: c. 600–1400 CE (2015)](https://academic.oup.com/book/7301/chapter-abstract/152036987).

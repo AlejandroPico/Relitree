@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="500" viewBox="0 0 1080 500" role="img" aria-labelledby="title desc"><title id="title">Las cuatro nobles verdades</title><desc id="desc">Dukkha / Reconocer la insatisfacción / Comprender; Samudaya / La sed y el aferramiento / Abandonar su causa; Nirodha / La cesación de esa dinámica / Realizar; Magga / El sendero de ocho factores / Cultivar</desc>
+<rect width="1080" height="500" fill="#f5f3ed"/>
+<rect width="1080" height="98" fill="#203d46"/>
+<text x="32" y="43" font-family="Arial, Helvetica, sans-serif" font-size="32" fill="#fff" text-anchor="start" font-weight="700">Las cuatro nobles verdades</text>
+<text x="32" y="76" font-family="Arial, Helvetica, sans-serif" font-size="20" fill="#d3e6e2" text-anchor="start">Del reconocimiento de dukkha a su cesación</text>
+<rect x="32" y="165" width="234" height="203" rx="4" fill="#dceae6" stroke="#45796f" stroke-width="2"/>
+<text x="48" y="203" font-family="Arial, Helvetica, sans-serif" font-size="24" fill="#203d46" text-anchor="start" font-weight="700">Dukkha</text>
+<text x="48" y="247" font-family="Arial, Helvetica, sans-serif" font-size="19" fill="#203d46" text-anchor="start">Reconocer la</text>
+<text x="48" y="270" font-family="Arial, Helvetica, sans-serif" font-size="19" fill="#203d46" text-anchor="start">insatisfacción</text>
+<text x="48" y="329" font-family="Arial, Helvetica, sans-serif" font-size="17" fill="#203d46" text-anchor="start" font-weight="700">Comprender</text>
+<path d="M268 266h16l-7 -6m7 6l-7 6" fill="none" stroke="#a36b36" stroke-width="3"/>
+<rect x="291" y="165" width="234" height="203" rx="4" fill="#f4e3c9" stroke="#45796f" stroke-width="2"/>
+<text x="307" y="203" font-family="Arial, Helvetica, sans-serif" font-size="24" fill="#203d46" text-anchor="start" font-weight="700">Samudaya</text>
+<text x="307" y="247" font-family="Arial, Helvetica, sans-serif" font-size="19" fill="#203d46" text-anchor="start">La sed y el</text>
+<text x="307" y="270" font-family="Arial, Helvetica, sans-serif" font-size="19" fill="#203d46" text-anchor="start">aferramiento</text>
+<text x="307" y="329" font-family="Arial, Helvetica, sans-serif" font-size="17" fill="#203d46" text-anchor="start" font-weight="700">Abandonar su causa</text>
+<path d="M527 266h16l-7 -6m7 6l-7 6" fill="none" stroke="#a36b36" stroke-width="3"/>
+<rect x="550" y="165" width="234" height="203" rx="4" fill="#f4e3c9" stroke="#45796f" stroke-width="2"/>
+<text x="566" y="203" font-family="Arial, Helvetica, sans-serif" font-size="24" fill="#203d46" text-anchor="start" font-weight="700">Nirodha</text>
+<text x="566" y="247" font-family="Arial, Helvetica, sans-serif" font-size="19" fill="#203d46" text-anchor="start">La cesación de esa</text>
+<text x="566" y="270" font-family="Arial, Helvetica, sans-serif" font-size="19" fill="#203d46" text-anchor="start">dinámica</text>
+<text x="566" y="329" font-family="Arial, Helvetica, sans-serif" font-size="17" fill="#203d46" text-anchor="start" font-weight="700">Realizar</text>
+<path d="M786 266h16l-7 -6m7 6l-7 6" fill="none" stroke="#a36b36" stroke-width="3"/>
+<rect x="809" y="165" width="234" height="203" rx="4" fill="#dceae6" stroke="#45796f" stroke-width="2"/>
+<text x="825" y="203" font-family="Arial, Helvetica, sans-serif" font-size="24" fill="#203d46" text-anchor="start" font-weight="700">Magga</text>
+<text x="825" y="247" font-family="Arial, Helvetica, sans-serif" font-size="19" fill="#203d46" text-anchor="start">El sendero de ocho</text>
+<text x="825" y="270" font-family="Arial, Helvetica, sans-serif" font-size="19" fill="#203d46" text-anchor="start">factores</text>
+<text x="825" y="329" font-family="Arial, Helvetica, sans-serif" font-size="17" fill="#203d46" text-anchor="start" font-weight="700">Cultivar</text>
+<path d="M32 434H1048" stroke="#90a5a1" stroke-width="1"/>
+<text x="32" y="470" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#385451" text-anchor="start">Relitree · elaboración propia</text>
+</svg>

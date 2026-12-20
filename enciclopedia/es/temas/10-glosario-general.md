@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 8464
+palabras: 8568
 fuentes:
   - "https://fid4sa-repository.ub.uni-heidelberg.de/110/1/VedicCanon_1997.pdf"
   - "https://vedicheritage.gov.in/introduction/"
@@ -599,6 +599,13 @@ fuentes:
   - "https://rssb.org/seekers-en.html"
   - "https://shrigururavidasji.com/site/articles_books/ravidasji/ravidas_a_b_quick_facts.php"
   - "https://navayana.org/products/seeking-begumpura/"
+  - "https://buddhiststudies.stanford.edu/book-3"
+  - "https://suttacentral.net/sn56.11/en/bodhi"
+  - "https://suttacentral.net/SN22.59/en/bodhi"
+  - "https://plato.stanford.edu/entries/mind-indian-buddhism/"
+  - "https://whc.unesco.org/en/list/524"
+  - "https://academic.oup.com/reference/62340/reference-article-abstract/554140598"
+  - "https://idp.bl.uk/discover/learning/buddhism-on-the-silk-roads/articles/about-buddhism/development-of-buddhist-beliefs/"
 ---
 
 # Glosario general
@@ -1441,6 +1448,10 @@ En [[gaudiya|Vaishnavismo gaudiya]], **rasa** designa el sabor afectivo de la re
 
 **Bijak:** colección de composiciones atribuidas a Kabir. **Mahant:** responsable religioso de un centro o linaje. **Nirgun:** lo divino sin atributos. **Surat shabd yoga:** vía espiritual que vincula atención y palabra o sonido divino. **Simran:** recuerdo devocional. **Begampura:** ciudad sin pena evocada por Ravidas. **Amritbani:** escritura de la tradición Ravidassia proclamada. **Har Nishaan:** distintivo de esta identidad. Véanse [[kabir-panth]], [[radhasoami]] y [[ravidassia]]. [576, 577, 578, 579, 580]
 
+### Vocabulario budista y acepciones comparadas
+
+**Dharma (dhamma):** enseñanza del Buda y realidad que procura esclarecer, entre otras acepciones, distinta según el contexto de la acepción hindú de deber y orden. **Karma (kamma):** acción intencional y sus consecuencias en el sentido budista. **Saṃsāra:** ciclo de existencia condicionada. **Dukkha:** aflicción o insatisfacción de esa existencia. **Nirvāṇa (nibbāna):** liberación, cesación de las causas de aflicción. **Anātman (anattā):** ausencia de un yo permanente e independiente. **Sangha:** comunidad ordenada, comunidad de discípulos nobles o comunidad de práctica según el contexto. **Bodhisattva:** ser orientado al despertar; en mahayana, ideal de budeidad en beneficio de otros. **Vinaya:** disciplina monástica. **Stūpa:** monumento relicario o conmemorativo. Véase [[budismo]]. [581, 582, 583, 584, 585, 586, 587]
+
 
 ## Fuentes
 
@@ -2060,3 +2071,11 @@ En [[gaudiya|Vaishnavismo gaudiya]], **rasa** designa el sabor afectivo de la re
 578. [RSSB. Seekers’ Guide, cuatro compromisos](https://rssb.org/seekers-en.html).
 579. [Shri Guru Ravidas Ji. Quick Facts, principios del Ravidassia Dharm](https://shrigururavidasji.com/site/articles_books/ravidasji/ravidas_a_b_quick_facts.php).
 580. [Gail Omvedt. Seeking Begumpura: The Social Vision of Anticaste Intellectuals](https://navayana.org/products/seeking-begumpura/).
+
+581. [Rupert Gethin, The Foundations of Buddhism (Oxford, 1998), referencia bibliográfica Stanford](https://buddhiststudies.stanford.edu/book-3).
+582. [Dhammacakkappavattana Sutta, SN 56.11, SuttaCentral, traducción de Bhikkhu Bodhi](https://suttacentral.net/sn56.11/en/bodhi).
+583. [Anattalakkhaṇa Sutta, SN 22.59, SuttaCentral, traducción de Bhikkhu Bodhi](https://suttacentral.net/SN22.59/en/bodhi).
+584. [Mind in Indian Buddhist Philosophy, Stanford Encyclopedia of Philosophy](https://plato.stanford.edu/entries/mind-indian-buddhism/).
+585. [UNESCO, Buddhist Monuments at Sanchi](https://whc.unesco.org/en/list/524).
+586. [Daniel Boucher, Mahayana, Oxford Bibliographies in Buddhism (actualización 2021)](https://academic.oup.com/reference/62340/reference-article-abstract/554140598).
+587. [International Dunhuang Programme, Development of Buddhist beliefs](https://idp.bl.uk/discover/learning/buddhism-on-the-silk-roads/articles/about-buddhism/development-of-buddhist-beliefs/).

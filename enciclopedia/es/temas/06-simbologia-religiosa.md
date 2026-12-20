@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 8377
+palabras: 8474
 fuentes:
   - "https://academic.oup.com/book/50014/chapter-abstract/422709244"
   - "https://gretil.sub.uni-goettingen.de/gretil.htm"
@@ -524,6 +524,12 @@ fuentes:
   - "https://openresearch-repository.anu.edu.au/server/api/core/bitstreams/7aa9017d-f995-4a8f-a937-92c9f081afcc/content"
   - "https://academic.oup.com/reference/62357/reference-article-abstract/554516588"
   - "https://rssb.org/aboutus.html"
+  - "https://suttacentral.net/sn56.11/en/bodhi"
+  - "https://whc.unesco.org/en/list/524"
+  - "https://asia.si.edu/education/educator-resources/encountering-religion-in-asian-art/timelines/encountering-religion-in-asian-art/"
+  - "https://whc.unesco.org/en/list/242/"
+  - "https://whc.unesco.org/en/list/736"
+  - "https://wesak.org.my/learn-about-the-buddhist-flag/"
 ---
 
 # Simbología religiosa comparada
@@ -1220,6 +1226,10 @@ El Ik Onkar expresa la unidad divina en el [[sijismo]]. Khanda y Nishan Sahib se
 
 El Har Nishaan es un distintivo documentado de la identidad [[ravidassia]] proclamada en 2010. El emblema acreditado utilizado por Relitree no identifica a todos los devotos de Ravidas. El [[kabir-panth|Kabir Panth]] y [[radhasoami|Radha Soami]] presentan signos, imágenes y repertorios propios de sus linajes, sin un emblema universal que deba imponerse a todas sus instituciones. [507, 508, 509, 510, 511]
 
+### Rueda del Dharma, estupa, loto y mandala
+
+En el [[budismo]], la rueda del Dharma se relaciona con la enseñanza; los ocho radios, en su variante habitual, con los ocho factores del sendero. La estupa representa distintos tipos de monumento conmemorativo y relicario; el loto, las huellas, el árbol de Bodh Gaya y los gestos codificados de las imágenes conservan significados que dependen de su época y soporte. Los mandalas y las thangkas de determinadas tradiciones tienen funciones específicas y no son emblemas intercambiables con la rueda. La bandera internacional de origen moderno tampoco debe confundirse con las banderas de plegaria himaláyicas. Véase [[budismo/practicas/simbologia|Simbología budista]]. [512, 513, 514, 515, 516, 517]
+
 
 ## Fuentes
 
@@ -1762,3 +1772,10 @@ El Har Nishaan es un distintivo documentado de la identidad [[ravidassia]] procl
 509. [Peter Friedlander. Ritual and Reform in the Kabir Panth (2010)](https://openresearch-repository.anu.edu.au/server/api/core/bitstreams/7aa9017d-f995-4a8f-a937-92c9f081afcc/content).
 510. [Mark Juergensmeyer y David Christopher Lane. Radhasoami Tradition, Oxford Bibliographies (2018)](https://academic.oup.com/reference/62357/reference-article-abstract/554516588).
 511. [Radha Soami Satsang Beas. About Us](https://rssb.org/aboutus.html).
+
+512. [Dhammacakkappavattana Sutta, SN 56.11, SuttaCentral, traducción de Bhikkhu Bodhi](https://suttacentral.net/sn56.11/en/bodhi).
+513. [UNESCO, Buddhist Monuments at Sanchi](https://whc.unesco.org/en/list/524).
+514. [National Museum of Asian Art, Encountering Religion in Asian Art](https://asia.si.edu/education/educator-resources/encountering-religion-in-asian-art/timelines/encountering-religion-in-asian-art/).
+515. [UNESCO, Ajanta Caves](https://whc.unesco.org/en/list/242/).
+516. [UNESCO, Seokguram Grotto and Bulguksa Temple](https://whc.unesco.org/en/list/736).
+517. [Buddha Day, historia de la bandera budista (fuente comunitaria)](https://wesak.org.my/learn-about-the-buddhist-flag/).

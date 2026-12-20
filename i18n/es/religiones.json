@@ -261,8 +261,8 @@
  },
  "budismo": {
   "nombre": "Budismo",
-  "alias": [],
-  "resumen": "Camino enseñado por Siddhartha Gautama para extinguir el sufrimiento: cuatro nobles verdades y óctuple sendero."
+  "alias": ["Buddhism", "Buddha Dharma", "Buddhadharma"],
+  "resumen": "Familia de tradiciones originada en la enseñanza de Gautama en el norte de India hacia el siglo V a. C. Cuatro nobles verdades, sendero óctuple, disciplina, cultivo mental y liberación. Theravada, mahayana, vajrayana y numerosos linajes."
  },
  "budismo-chino": {
   "nombre": "Budismo chino",

@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 8032
+palabras: 8119
 fuentes:
   - "https://books.google.com/books?vid=ISBN0521438780"
   - "https://academic.oup.com/book/36659"
@@ -476,6 +476,10 @@ fuentes:
   - "https://radhasoamifaith.org/Books/NE10/English/RS%20Faith-A_Brief_Introduction.pdf"
   - "https://shrigururavidasji.com/site/resources/dera_ballan/janam_asthan_mandir.php"
   - "https://shrigururavidasji.com/site/articles_books/ravidasji/ravidas_a_b_quick_facts.php"
+  - "https://buddhiststudies.stanford.edu/book-3"
+  - "https://academic.oup.com/reference/62340/reference-article-abstract/554139961"
+  - "https://academic.oup.com/hawaii-scholarship-online/book/16524/chapter-abstract/171734996"
+  - "https://www.un.org/es/observances/vesak-day"
 ---
 
 # Calendarios y festividades del mundo
@@ -1180,6 +1184,10 @@ El [[sijismo]] conmemora los aniversarios de los gurús y otras fechas de su his
 
 Kabir Jayanti se celebra habitualmente en la luna llena de Jyeshtha. Las ramas de [[radhasoami|Radha Soami]] conmemoran aniversarios de sus respectivos maestros, con Basant destacado en Agra. Guru Ravidas Jayanti, en Magh Purnima, moviliza peregrinos a Seer Goverdhanpur, sin restringir esta celebración a quienes se identifican como [[ravidassia]]. Véase también [[kabir-panth]]. [461, 462, 463, 464, 465]
 
+### Vesak y la pluralidad de calendarios budistas
+
+En muchas comunidades del [[budismo|budismo]] [[theravada|theravada]], Vesak conmemora nacimiento, despertar y parinirvana del Buda, según el cómputo de la luna llena del mes de Vesakha; la equivalencia civil depende de año y región. La resolución 54/115 de la ONU reconoce la observancia internacional. Las tradiciones de Asia oriental pueden separar celebraciones y las tibetanas tienen sus propios cómputos; también son relevantes el retiro de lluvias, las ofrendas de kathina y las peregrinaciones. No se convierte la fecha litúrgica tradicional en una datación histórica exacta de Gautama. [466, 467, 468, 469]
+
 
 ## Fuentes
 
@@ -1675,3 +1683,8 @@ Kabir Jayanti se celebra habitualmente en la luna llena de Jyeshtha. Las ramas d
 463. [Radhasoami Faith, A Brief Introduction (documento confesional)](https://radhasoamifaith.org/Books/NE10/English/RS%20Faith-A_Brief_Introduction.pdf).
 464. [Shri Guru Ravidas Ji. Janam Asthan Mandir](https://shrigururavidasji.com/site/resources/dera_ballan/janam_asthan_mandir.php).
 465. [Shri Guru Ravidas Ji. Quick Facts, principios del Ravidassia Dharm](https://shrigururavidasji.com/site/articles_books/ravidasji/ravidas_a_b_quick_facts.php).
+
+466. [Rupert Gethin, The Foundations of Buddhism (Oxford, 1998), referencia bibliográfica Stanford](https://buddhiststudies.stanford.edu/book-3).
+467. [Justin McDaniel, Theravada, Oxford Bibliographies in Buddhism](https://academic.oup.com/reference/62340/reference-article-abstract/554139961).
+468. [The Traditional Theravada World, Theravada Buddhism: The View of the Elders](https://academic.oup.com/hawaii-scholarship-online/book/16524/chapter-abstract/171734996).
+469. [Naciones Unidas, Día de Vesak, resolución 54/115 y observancia internacional](https://www.un.org/es/observances/vesak-day).
