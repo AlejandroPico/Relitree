@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 8762
+palabras: 8844
 fuentes:
   - "https://obnb.uk/p16707532-the-rigveda-the-earliest-religious-poetry-of-india"
   - "https://fid4sa-repository.ub.uni-heidelberg.de/110/1/VedicCanon_1997.pdf"
@@ -551,6 +551,10 @@ fuentes:
   - "https://academic.oup.com/edited-volume/34369/chapter-abstract/291499834"
   - "https://punjab.global.ucsb.edu/sites/default/files/sitefiles/journals/volume21/21_2/3-Joginder%20Singh%2021.2.pdf"
   - "https://pure.southwales.ac.uk/ws/portalfiles/portal/2267634/O._K._Takhar_2001_1836068.pdf"
+  - "https://rssb.org/audio-sar-bachan-poetry.html"
+  - "https://rssb.org/audio-spiritual-letters.html"
+  - "https://eos.learnpunjabi.org/RAVIDAS.html"
+  - "https://shrigururavidasji.com/site/articles_books/ravidasji/ravidas_a_b_quick_facts.php"
 ---
 
 # Textos sagrados del mundo comparados
@@ -1277,6 +1281,10 @@ Las [[sasia-pre|tradiciones prehistóricas de Asia meridional]] carecen de texto
 
 El [[sijismo|Guru Granth Sahib]], que reúne composiciones de los gurús y de otros autores, es reconocido como gurú permanente de la comunidad desde 1708. La [[khalsa|Khalsa]] desarrolla el compromiso iniciático y la disciplina sin establecer un canon independiente. Los [[namdhari|namdharis]] veneran las escrituras sijs, también conceden especial relevancia al Dasam Granth y reconocen una sucesión de gurús vivos. No debe confundirse la veneración de la escritura con una identidad de concepciones acerca de la autoridad religiosa. [535, 533, 536, 537, 538]
 
+### Textos de las tradiciones sant posteriores
+
+El [[kabir-panth|Kabir Panth]] concede especial autoridad al Bijak, sin que todas las colecciones ni las variantes orales de Kabir formen un único canon. En [[radhasoami|Radha Soami]], Sar Bachan y las cartas y discursos de los maestros se transmiten en ramas diferentes. La proclamación [[ravidassia|Ravidassia]] de 2010 reconoce el Amritbani Guru Ravidass Ji; las composiciones de Ravidas presentes en el Guru Granth Sahib siguen siendo parte de la escritura sij. No se debe equiparar el repertorio poético compartido con una única autoridad institucional. [532, 534, 539, 540, 541, 542]
+
 
 ## Fuentes
 
@@ -1846,3 +1854,8 @@ El [[sijismo|Guru Granth Sahib]], que reúne composiciones de los gurús y de ot
 536. [SGPC. Sikh Rehat Maryada (traducción inglesa)](https://sgpc.net/wp-content/uploads/2025/06/Sikh-Rehat-Maryada-English-n.pdf).
 537. [Joginder Singh. Namdhari Sikhs of Punjab: Historical Profile](https://punjab.global.ucsb.edu/sites/default/files/sitefiles/journals/volume21/21_2/3-Joginder%20Singh%2021.2.pdf).
 538. [Opinderjit Kaur Takhar. Sikh identity: an exploration of groups amongst Sikhs, tesis](https://pure.southwales.ac.uk/ws/portalfiles/portal/2267634/O._K._Takhar_2001_1836068.pdf).
+
+539. [RSSB. Sar Bachan Poetry](https://rssb.org/audio-sar-bachan-poetry.html).
+540. [RSSB. Spiritual Letters, cartas de Jaimal Singh](https://rssb.org/audio-spiritual-letters.html).
+541. [Punjabi University. Encyclopaedia of Sikhism: Ravidās](https://eos.learnpunjabi.org/RAVIDAS.html).
+542. [Shri Guru Ravidas Ji. Quick Facts, principios del Ravidassia Dharm](https://shrigururavidasji.com/site/articles_books/ravidasji/ravidas_a_b_quick_facts.php).

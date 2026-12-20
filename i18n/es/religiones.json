@@ -1202,8 +1202,8 @@
  },
  "radhasoami": {
   "nombre": "Radha Soami",
-  "alias": [],
-  "resumen": "Movimiento de meditación en el sonido interior bajo la guía de un maestro vivo."
+  "alias": ["Radhasoami", "Radha Swami", "Radha Soami Satsang", "RSSB"],
+  "resumen": "Familia de tradiciones sant con origen público en Agra en 1861, linajes autónomos posteriores, maestro vivo y surat shabd yoga."
  },
  "raelismo": {
   "nombre": "Movimiento raeliano",
@@ -2369,8 +2369,8 @@
  },
  "kabir-panth": {
   "nombre": "Kabir Panth",
-  "alias": [],
-  "resumen": "Seguidores del poeta Kabir, críticos con castas y ritos."
+  "alias": ["Kabirpanth", "Kabirpanthi", "Kabir Panthis"],
+  "resumen": "Linajes devocionales vinculados a Kabir, poeta sant del siglo XV. Bijak, canto y devoción nirgun; la fecha del atlas es aproximada y no corresponde a una fundación única."
  },
  "sthanakvasi": {
   "nombre": "Sthanakvasi",
@@ -2394,8 +2394,8 @@
  },
  "ravidassia": {
   "nombre": "Ravidassia",
-  "alias": [],
-  "resumen": "Religión de los seguidores del santo Ravidas, separada formalmente del sijismo en 2010."
+  "alias": ["Ravidassia Dharm", "Ravidasia", "Ravidassias"],
+  "resumen": "Identidad religiosa proclamada en 2010 en torno a Guru Ravidas, maestro sant medieval, con antecedentes de devoción, afirmación social y recepción sij. Amritbani Guru Ravidass Ji y Har Nishaan."
  },
  "gandhara": {
   "nombre": "Budismo de Gandhara",

@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 8403
+palabras: 8464
 fuentes:
   - "https://fid4sa-repository.ub.uni-heidelberg.de/110/1/VedicCanon_1997.pdf"
   - "https://vedicheritage.gov.in/introduction/"
@@ -594,6 +594,11 @@ fuentes:
   - "https://academic.oup.com/book/568"
   - "https://eos.learnpunjabi.org/PAHUL.html"
   - "https://www.encyclopedia.com/religion/dictionaries-thesauruses-pictures-and-press-releases/namdhari"
+  - "https://academic.oup.com/book/12866"
+  - "https://academic.oup.com/reference/62357/reference-article-abstract/554516588"
+  - "https://rssb.org/seekers-en.html"
+  - "https://shrigururavidasji.com/site/articles_books/ravidasji/ravidas_a_b_quick_facts.php"
+  - "https://navayana.org/products/seeking-begumpura/"
 ---
 
 # Glosario general
@@ -1432,6 +1437,10 @@ En [[gaudiya|Vaishnavismo gaudiya]], **rasa** designa el sabor afectivo de la re
 
 **Ik Onkar:** fórmula de unidad divina. **Gurdwara:** lugar de reunión y culto en torno a la escritura. **Sangat:** congregación. **Langar:** comida comunitaria ofrecida sin distinción. **Seva:** servicio. **Rahit:** norma de conducta. **Amrit Sanchar:** ceremonia de ingreso en la Khalsa. **Panj Piare:** cinco amados. **Namdhari:** tradición sij reformista con linaje propio de gurús. Véan­se [[sijismo]], [[khalsa]] y [[namdhari]]. [571, 572, 573, 574, 575]
 
+### Vocabulario de Kabir Panth, Radha Soami y Ravidassia
+
+**Bijak:** colección de composiciones atribuidas a Kabir. **Mahant:** responsable religioso de un centro o linaje. **Nirgun:** lo divino sin atributos. **Surat shabd yoga:** vía espiritual que vincula atención y palabra o sonido divino. **Simran:** recuerdo devocional. **Begampura:** ciudad sin pena evocada por Ravidas. **Amritbani:** escritura de la tradición Ravidassia proclamada. **Har Nishaan:** distintivo de esta identidad. Véanse [[kabir-panth]], [[radhasoami]] y [[ravidassia]]. [576, 577, 578, 579, 580]
+
 
 ## Fuentes
 
@@ -2045,3 +2054,9 @@ En [[gaudiya|Vaishnavismo gaudiya]], **rasa** designa el sabor afectivo de la re
 573. [Louis E. Fenech. The Cherished Five in Sikh History](https://academic.oup.com/book/39691).
 574. [Encyclopaedia of Sikhism. Pahul](https://eos.learnpunjabi.org/PAHUL.html).
 575. [Concise Oxford Dictionary of World Religions. Namdhari](https://www.encyclopedia.com/religion/dictionaries-thesauruses-pictures-and-press-releases/namdhari).
+
+576. [Linda Hess y Shukdeo Singh. The Bijak of Kabir](https://academic.oup.com/book/12866).
+577. [Mark Juergensmeyer y David Christopher Lane. Radhasoami Tradition, Oxford Bibliographies (2018)](https://academic.oup.com/reference/62357/reference-article-abstract/554516588).
+578. [RSSB. Seekers’ Guide, cuatro compromisos](https://rssb.org/seekers-en.html).
+579. [Shri Guru Ravidas Ji. Quick Facts, principios del Ravidassia Dharm](https://shrigururavidasji.com/site/articles_books/ravidasji/ravidas_a_b_quick_facts.php).
+580. [Gail Omvedt. Seeking Begumpura: The Social Vision of Anticaste Intellectuals](https://navayana.org/products/seeking-begumpura/).

@@ -14,5 +14,10 @@
   "influencias": [
     "sijismo"
   ],
-  "icono": null
+  "icono": {
+    "archivo": "icono.svg",
+    "fuente": "https://commons.wikimedia.org/wiki/File:HarrNishaan2.png",
+    "licencia": "CC BY-SA 3.0",
+    "autor": "Superiorfaither; Phoenix7777"
+  }
 }

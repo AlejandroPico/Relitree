@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 8338
+palabras: 8410
 fuentes:
   - "https://fid4sa-repository.ub.uni-heidelberg.de/110/1/VedicCanon_1997.pdf"
   - "https://ich.unesco.org/en/RL/vedic-chanting-00062"
@@ -643,6 +643,11 @@ fuentes:
   - "https://punjab.global.ucsb.edu/sites/default/files/sitefiles/journals/volume21/21_2/3-Joginder%20Singh%2021.2.pdf"
   - "https://academic.oup.com/book/59026/chapter-abstract/496233939"
   - "https://doi.org/10.7208/chicago/9780226845944.001.0001"
+  - "https://mitpressbookstore.mit.edu/book/9780791404621"
+  - "https://books.google.com/books/about/Radhasoami_Reality.html?id=i-A9DwAAQBAJ"
+  - "https://wellcomecollection.org/works/y9q4x9dj"
+  - "https://doi.org/10.3390/rel16070922"
+  - "https://www.eui.eu/documents/departmentscentres/sps/thesesdefended2011/lumphdabstract.pdf"
 ---
 
 # Historia del estudio de las religiones
@@ -1351,6 +1356,10 @@ Para [[sasia-pre|la prehistoria del sur de Asia]] se distinguen datación, conte
 
 El estudio del [[sijismo]] distingue las composiciones de los gurús, relatos de vida y fuentes institucionales; la historiografía de la [[khalsa]] compara versiones diversas sobre 1699 y la evolución del rahit. El movimiento [[namdhari]] se examina mediante fuentes coloniales, memoria comunitaria, historia social y estudios de música devocional. La cronología crítica y el respeto por la autocomprensión de las comunidades son compatibles. [619, 620, 621, 622, 623, 624]
 
+### Hagiografía, oralidad e identidad institucional
+
+Los estudios de Kabir y Ravidas comparan testimonios poéticos, relatos devocionales posteriores y transmisión oral, sin atribuirles fechas biográficas exactas cuando hay desacuerdo. La historia de [[radhasoami|Radha Soami]] requiere contrastar los linajes de Agra y Beas. La investigación de la identidad [[ravidassia]] compara historia de los deras, autodefinición, censos y etnografías de diáspora, incluyendo Cataluña e Italia. No se confunde el comienzo de instituciones contemporáneas con el origen de sus maestros medievales. [625, 617, 626, 627, 628, 629]
+
 
 ## Fuentes
 
@@ -2011,3 +2020,9 @@ El estudio del [[sijismo]] distingue las composiciones de los gurús, relatos de
 622. [Joginder Singh. Namdhari Sikhs of Punjab: Historical Profile](https://punjab.global.ucsb.edu/sites/default/files/sitefiles/journals/volume21/21_2/3-Joginder%20Singh%2021.2.pdf).
 623. [Janice Protopapas. Hale da Divan: Trance, Historical Consciousness, and the Ecstasy of Separation in Namdhari Sikh Services](https://academic.oup.com/book/59026/chapter-abstract/496233939).
 624. [Gurminder Kaur Bhogal. Sikh Kirtan and Its Journeys: Instruments, Theories, Technologies (2025)](https://doi.org/10.7208/chicago/9780226845944.001.0001).
+
+625. [David N. Lorenzen. Kabir Legends and Ananta-Das’s Kabir Parachai](https://mitpressbookstore.mit.edu/book/9780791404621).
+626. [Mark Juergensmeyer. Radhasoami Reality: The Logic of a Modern Faith](https://books.google.com/books/about/Radhasoami_Reality.html?id=i-A9DwAAQBAJ).
+627. [Winand M. Callewaert y Peter G. Friedlander. The Life and Works of Raidās (1992)](https://wellcomecollection.org/works/y9q4x9dj).
+628. [The Ravidassia in Italy: History, Geography, and Identity Politics (2025)](https://doi.org/10.3390/rel16070922).
+629. [Kathryn Lum. How Caste Works: Forging New Identities in a Punjabi Ex-Untouchable Community in Catalonia, Spain (EUI, 2011)](https://www.eui.eu/documents/departmentscentres/sps/thesesdefended2011/lumphdabstract.pdf).

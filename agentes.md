@@ -246,6 +246,9 @@ La entrega 41.1 publica tres fichas en Relitree 1.8.86. E41.1: 30.282 palabras d
 
 La entrega 41.2 publica tres fichas en Relitree 1.8.87. E41.2: 32.140 palabras de cuerpo, 49 figuras (15 fotografías o reproducciones acreditadas, 34 esquemas originales) y 89 referencias bibliográficas. Seis de nueve fichas completas; mantenimiento de los seis temas comparativos de E01 y de las fichas de tradición sant e hinduismo. Reclasificada la relación sant-sijismo como influencia y la corriente namdhari como reforma sij. La Khalsa se mantiene como institución de origen sij; sin doble recuento poblacional. Pendiente específico de fotografía documental de E40.1. Siguientes: Kabir Panth (kabir-panth), Radha Soami (radhasoami) y Ravidassia (ravidassia).
 
+La entrega 41.3 publica tres fichas en Relitree 1.8.88. E41.3: 31.438 palabras de cuerpo, 57 figuras (14 fotografías o reproducciones acreditadas, 43 esquemas originales) y 72 referencias bibliográficas. Fase E41 cerrada: nueve de nueve fichas completas, 93.860 palabras de cuerpo, 153 figuras y 249 referencias bibliográficas en las tres entregas. Mantenimiento de los seis temas comparativos E01 y de las fichas de tradición sant, hinduismo y sijismo. Emblema Har Nishaan acreditado para Ravidassia. Pendiente específico de fotografía documental de E40.1. Siguiente fase E42: Budismo (artículo principal, por épocas), La vida del Buda y Las cuatro nobles verdades y el óctuple sendero.
+
+
 
 
 

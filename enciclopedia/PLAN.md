@@ -814,6 +814,9 @@ Las primeras entregas cubren los movimientos judíos modernos. Los Saduceos se s
 
 ## Fase E41 · Hinduismo y sijismo · tradiciones (4/4)
 
+**Entrega 41.3.** Relitree 1.8.88. E41.3: 31.438 palabras de cuerpo, 57 figuras (14 fotografías o reproducciones acreditadas, 43 esquemas originales) y 72 referencias bibliográficas. Fase E41 cerrada: nueve de nueve fichas completas, 93.860 palabras de cuerpo, 153 figuras y 249 referencias bibliográficas en las tres entregas. Mantenimiento de los seis temas comparativos E01 y de las fichas de tradición sant, hinduismo y sijismo. Emblema Har Nishaan acreditado para Ravidassia. Pendiente específico de fotografía documental de E40.1.
+
+
 **Entrega 41.2.** Relitree 1.8.87. E41.2: 32.140 palabras de cuerpo, 49 figuras (15 fotografías o reproducciones acreditadas, 34 esquemas originales) y 89 referencias bibliográficas. Seis de nueve fichas completas; mantenimiento de los seis temas comparativos de E01 y de las fichas de tradición sant e hinduismo. Reclasificada la relación sant-sijismo como influencia y la corriente namdhari como reforma sij. La Khalsa se mantiene como institución de origen sij; sin doble recuento poblacional. Pendiente específico de fotografía documental de E40.1.
 
 
@@ -826,9 +829,9 @@ Las primeras entregas cubren los movimientos judíos modernos. Los Saduceos se s
 - [x] [Sijismo](es/religiones/sijismo.md). 11.076 palabras de cuerpo, 9 esquemas y 6 fotografías o reproducciones.
 - [x] [Khalsa](es/religiones/khalsa.md). 10.177 palabras de cuerpo, 12 esquemas y 4 fotografías o reproducciones.
 - [x] [Namdhari](es/religiones/namdhari.md). 10.887 palabras de cuerpo, 13 esquemas y 5 fotografías o reproducciones.
-- Kabir Panth (`kabir-panth`)
-- Radha Soami (`radhasoami`)
-- Ravidassia (`ravidassia`)
+- [x] [Kabir Panth](es/religiones/kabir-panth.md). 10.435 palabras de cuerpo, 14 esquemas y 4 fotografías o reproducciones.
+- [x] [Radha Soami](es/religiones/radhasoami.md). 10.539 palabras de cuerpo, 14 esquemas y 4 fotografías o reproducciones.
+- [x] [Ravidassia](es/religiones/ravidassia.md). 10.464 palabras de cuerpo, 15 esquemas y 6 fotografías o reproducciones.
 
 ## Fase E42 · Budismo y jainismo · Fundamentos
 

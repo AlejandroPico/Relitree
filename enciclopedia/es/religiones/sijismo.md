@@ -1,7 +1,7 @@
 ---
 estado: completo
 fase: E41
-palabras: 11076
+palabras: 11167
 ficha_resumen: {"Cronología":"Desde fines del siglo XV, Guru Nanak (1469-1539)","Ámbito":"Panyab, India, Pakistán y diásporas","Enseñanzas":"Ik Onkar, naam, seva, vida honesta y compartir","Textos":"Guru Granth Sahib, autoridad gurú desde 1708","Instituciones":"Sangat, gurdwara, langar, Khalsa","Población":"Unos 26 millones; estimación mundial de 2023"}
 fuentes:
   - "https://academic.oup.com/edited-volume/34369"
@@ -41,6 +41,11 @@ fuentes:
   - "https://blogs.lse.ac.uk/religionglobalsociety/2023/01/rethinking-religion-and-nationalism-the-case-of-the-sikhs/"
   - "https://academic.oup.com/book/3615/chapter-abstract/144918917"
   - "https://academic.oup.com/edited-volume/34369/chapter-abstract/291505221"
+  - "https://academic.oup.com/book/3420/chapter-abstract/144540544"
+  - "https://eos.learnpunjabi.org/RAVIDAS.html"
+  - "https://doi.org/10.1017/S0021911808001800"
+  - "https://timesofindia.indiatimes.com/india/punjab-sect-declares-new-religion/articleshow/5521656.cms"
+  - "https://academic.oup.com/book/40079/chapter-abstract/340996456"
 ---
 
 # Sijismo
@@ -442,6 +447,11 @@ El estudio del sijismo combina la filología de los manuscritos, la edición de 
 
 La relación de origen de Nanak con las corrientes de bhakti y de los sants se explica por conexiones intelectuales, repertorio devocional y contexto social. En lugar de afirmar una organización sant unificada de la cual se separase formalmente, Relitree registra la influencia documentada de esas corrientes y conserva la singularidad del desarrollo del Panth. Las interacciones con el sufismo, el pensamiento y la poesía medieval se estudian asimismo a partir de sus contactos y de las voces que aparecen en la escritura. La [[khalsa|Khalsa]] es una institución histórica e iniciática del propio sijismo, no una confesión mutuamente excluyente. Los [[namdhari|namdharis]] constituyen una tradición del siglo XIX con un concepto propio de la sucesión humana del gurú. Las cifras de seguidores de esos nodos, cuando existen, no deben agregarse como si fueran tres poblaciones internacionales separadas. [1, 3, 5, 6]
 
+### Kabir, Ravidas y las comunidades contemporáneas
+
+El Guru Granth Sahib conserva himnos de Kabir y Ravidas. Su presencia en la escritura sij no significa que los [[kabir-panth|kabirpanthis]] sean una denominación sij, ni que todas las congregaciones vinculadas a Ravidas compartan una sola identificación. La proclamación [[ravidassia|Ravidassia]] de 2010 constituyó una formulación de identidad religiosa diferenciada con Amritbani propio, mientras otras congregaciones preservan filiaciones sijs o usos litúrgicos de la escritura sij. La familia [[radhasoami|Radha Soami]] se inscribe en el horizonte sant, y algunas ramas tienen contactos históricos con el Panyab sij, sin constituir una rama del sijismo. [38, 39, 40, 41, 42]
+
+
 ## Fuentes
 
 1. [P. Singh y L. Fenech, eds. The Oxford Handbook of Sikh Studies](https://academic.oup.com/edited-volume/34369).
@@ -481,3 +491,9 @@ La relación de origen de Nanak con las corrientes de bhakti y de los sants se e
 35. [Giorgio Shani. Rethinking religion and nationalism: The case of the Sikhs, LSE (2023)](https://blogs.lse.ac.uk/religionglobalsociety/2023/01/rethinking-religion-and-nationalism-the-case-of-the-sikhs/).
 36. [J. S. Grewal. Colonial Rule and the Sikhs (1849–1919)](https://academic.oup.com/book/3615/chapter-abstract/144918917).
 37. [Michael Hawley. Sikh Institutions](https://academic.oup.com/edited-volume/34369/chapter-abstract/291505221).
+
+38. [Pashaura Singh. Bani Bhagat Kabir Ji Ki](https://academic.oup.com/book/3420/chapter-abstract/144540544).
+39. [Punjabi University. Encyclopaedia of Sikhism: Ravidās](https://eos.learnpunjabi.org/RAVIDAS.html).
+40. [Ronki Ram. Ravidass Deras and Social Protest (2008)](https://doi.org/10.1017/S0021911808001800).
+41. [The Times of India. Punjab sect declares new religion (1-2-2010)](https://timesofindia.indiatimes.com/india/punjab-sect-declares-new-religion/articleshow/5521656.cms).
+42. [Khushwant Singh. Religious Movements, A History of the Sikhs, vol. 2](https://academic.oup.com/book/40079/chapter-abstract/340996456).

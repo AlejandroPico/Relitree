@@ -1,7 +1,7 @@
 ---
 estado: completo
 fase: E34
-palabras: 11774
+palabras: 11832
 titulo_indice: Hinduismo
 ficha_resumen: {"Atlas": "Hinduismo clásico y continuidad por épocas", "Marco histórico": "Subcontinente indio y redes regionales y transnacionales", "Textos": "Vedas, Upanishads, epopeyas, Puranas y tradiciones de culto", "Formas de práctica": "Ritual doméstico y de templo, peregrinación, yoga y devoción", "Afiliación mundial": "Cerca de 1.200 millones en 2020, según Pew Research Center"}
 fuentes:
@@ -218,6 +218,10 @@ fuentes:
   - "https://academic.oup.com/book/3420"
   - "https://eos.learnpunjabi.org/KHALSA.html"
   - "https://punjab.global.ucsb.edu/sites/default/files/sitefiles/journals/volume21/21_2/3-Joginder%20Singh%2021.2.pdf"
+  - "https://academic.oup.com/reference/62357/reference-article-abstract/554518400"
+  - "https://academic.oup.com/reference/62357/reference-article-abstract/554516588"
+  - "https://doi.org/10.1017/S0021911808001800"
+  - "https://timesofindia.indiatimes.com/india/punjab-sect-declares-new-religion/articleshow/5521656.cms"
 ---
 
 # El hinduismo por épocas
@@ -611,6 +615,10 @@ Las [[sasia-pre|tradiciones prehistóricas del sur de Asia]] permiten examinar l
 
 La formación del [[sijismo]] se estudia junto a la tradición devocional sant y otros repertorios del Panyab, sin reducirla a una derivación del hinduismo ni del islam. La propia tradición de gurús, el Guru Granth Sahib, las instituciones comunitarias y la [[khalsa]] constituyen elementos de una trayectoria diferenciada. El movimiento [[namdhari]] surgió posteriormente en el interior del mundo sij, con una concepción propia de la sucesión de gurús. [211, 212, 213, 214, 215]
 
+### El legado sant y las identidades posteriores
+
+El [[kabir-panth|Kabir Panth]], [[radhasoami|Radha Soami]] y [[ravidassia|Ravidassia]] muestran distintas recepciones del medio sant del norte de India. Las tradiciones de Kabir, la constitución de comunidades Radhasoami en el siglo XIX y la proclamación Ravidassia en 2010 tienen instituciones y autocomprensiones diferentes. La proximidad histórica a repertorios hindúes y sijs no justifica borrar las identidades que las comunidades reclaman. [216, 217, 218, 219]
+
 
 ## Fuentes
 
@@ -832,3 +840,8 @@ La formación del [[sijismo]] se estudia junto a la tradición devocional sant y
 213. [Pashaura Singh. The Bhagats of the Guru Granth Sahib](https://academic.oup.com/book/3420).
 214. [Encyclopaedia of Sikhism, Punjabi University. Khalsa](https://eos.learnpunjabi.org/KHALSA.html).
 215. [Joginder Singh. Namdhari Sikhs of Punjab: Historical Profile](https://punjab.global.ucsb.edu/sites/default/files/sitefiles/journals/volume21/21_2/3-Joginder%20Singh%2021.2.pdf).
+
+216. [Vinay Dharwadkar. Kabir/Kabir Panth, Oxford Bibliographies (2024)](https://academic.oup.com/reference/62357/reference-article-abstract/554518400).
+217. [Mark Juergensmeyer y David Christopher Lane. Radhasoami Tradition, Oxford Bibliographies (2018)](https://academic.oup.com/reference/62357/reference-article-abstract/554516588).
+218. [Ronki Ram. Ravidass Deras and Social Protest (2008)](https://doi.org/10.1017/S0021911808001800).
+219. [The Times of India. Punjab sect declares new religion (1-2-2010)](https://timesofindia.indiatimes.com/india/punjab-sect-declares-new-religion/articleshow/5521656.cms).

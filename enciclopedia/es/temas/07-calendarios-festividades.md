@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 7981
+palabras: 8032
 fuentes:
   - "https://books.google.com/books?vid=ISBN0521438780"
   - "https://academic.oup.com/book/36659"
@@ -471,6 +471,11 @@ fuentes:
   - "https://www.sikhpa.com/campaigns/sikhvaisakhi/"
   - "https://www.sribhainisahib.com/"
   - "https://doi.org/10.7208/chicago/9780226845944.001.0001"
+  - "https://sknagar.nic.in/tourist-place/magahar-sant-kabir-chaura/"
+  - "https://radhasoamisatsang.org/chronology?lang=en"
+  - "https://radhasoamifaith.org/Books/NE10/English/RS%20Faith-A_Brief_Introduction.pdf"
+  - "https://shrigururavidasji.com/site/resources/dera_ballan/janam_asthan_mandir.php"
+  - "https://shrigururavidasji.com/site/articles_books/ravidasji/ravidas_a_b_quick_facts.php"
 ---
 
 # Calendarios y festividades del mundo
@@ -1171,6 +1176,10 @@ En [[sasia-pre|Asia meridional prehistórica]], la estacionalidad de un asentami
 
 El [[sijismo]] conmemora los aniversarios de los gurús y otras fechas de su historia. Vaisakhi recuerda de manera destacada la institución de la [[khalsa]] en 1699, además del contexto estacional punyabí. En la tradición [[namdhari]] también se recuerda la organización de 1857 y se celebran encuentros musicales de primavera, con prácticas litúrgicas y calendarios propios de las congregaciones. [456, 457, 458, 459, 460]
 
+### Memorias de Kabir y Ravidas y ciclos de Radha Soami
+
+Kabir Jayanti se celebra habitualmente en la luna llena de Jyeshtha. Las ramas de [[radhasoami|Radha Soami]] conmemoran aniversarios de sus respectivos maestros, con Basant destacado en Agra. Guru Ravidas Jayanti, en Magh Purnima, moviliza peregrinos a Seer Goverdhanpur, sin restringir esta celebración a quienes se identifican como [[ravidassia]]. Véase también [[kabir-panth]]. [461, 462, 463, 464, 465]
+
 
 ## Fuentes
 
@@ -1660,3 +1669,9 @@ El [[sijismo]] conmemora los aniversarios de los gurús y otras fechas de su his
 458. [Sikh Press Association. The Sikh Vaisakhi](https://www.sikhpa.com/campaigns/sikhvaisakhi/).
 459. [Sri Bhaini Sahib. Sitio institucional, archivos religiosos y culturales](https://www.sribhainisahib.com/).
 460. [Gurminder Kaur Bhogal. Sikh Kirtan and Its Journeys: Instruments, Theories, Technologies (2025)](https://doi.org/10.7208/chicago/9780226845944.001.0001).
+
+461. [Distrito Sant Kabir Nagar, Uttar Pradesh. Magahar (Sant Kabir Chaura)](https://sknagar.nic.in/tourist-place/magahar-sant-kabir-chaura/).
+462. [Radhasoami Satsang Hazuri Bhawan. Cronología](https://radhasoamisatsang.org/chronology?lang=en).
+463. [Radhasoami Faith, A Brief Introduction (documento confesional)](https://radhasoamifaith.org/Books/NE10/English/RS%20Faith-A_Brief_Introduction.pdf).
+464. [Shri Guru Ravidas Ji. Janam Asthan Mandir](https://shrigururavidasji.com/site/resources/dera_ballan/janam_asthan_mandir.php).
+465. [Shri Guru Ravidas Ji. Quick Facts, principios del Ravidassia Dharm](https://shrigururavidasji.com/site/articles_books/ravidasji/ravidas_a_b_quick_facts.php).

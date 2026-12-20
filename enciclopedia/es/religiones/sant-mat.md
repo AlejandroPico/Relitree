@@ -1,7 +1,7 @@
 ---
 estado: completo
 fase: E41
-palabras: 10208
+palabras: 10281
 ficha_resumen: {"Cronología":"Desde fines del siglo XIII y el XIV; trayectorias posteriores diversas","Ámbito":"Norte de India, Punjab, Maharashtra y diásporas","Figuras":"Kabir, Ravidas, Namdev, Dadú y otros sants","Enseñanzas":"Devoción, nombre, maestro; tradiciones nirguṇa y saguṇa","Textos":"Bijak, Panchvani, poesía maratí; bhagat bani del Guru Granth Sahib","Organización":"Comunidades y linajes distintos; no religión institucional unificada"}
 fuentes:
   - "https://www.mlbd.in/products/the-sants-studies-in-a-devotional-tradition-of-india-by-karine-schomer-w-h-mcleod-9788120802773-8120802772"
@@ -38,6 +38,11 @@ fuentes:
   - "https://plato.stanford.edu/entries/sikh-philosophy/"
   - "https://eos.learnpunjabi.org/KHALSA.html"
   - "https://punjab.global.ucsb.edu/sites/default/files/sitefiles/journals/volume21/21_2/3-Joginder%20Singh%2021.2.pdf"
+  - "https://academic.oup.com/reference/62357/reference-article-abstract/554518400"
+  - "https://academic.oup.com/book/12866/chapter-abstract/163154533"
+  - "https://academic.oup.com/reference/62357/reference-article-abstract/554516588"
+  - "https://doi.org/10.1017/S0021911808001800"
+  - "https://timesofindia.indiatimes.com/india/punjab-sect-declares-new-religion/articleshow/5521656.cms"
 ---
 
 # Tradición sant
@@ -504,6 +509,10 @@ En la lectura comparada, las fichas de cada comunidad ofrecen la oportunidad de 
 
 La [[sant-mat|tradición sant]] y el [[sijismo]] comparten un medio devocional y textual de gran diversidad. El Guru Granth Sahib incluye composiciones de Kabir, Ravidas, Namdev y otros bhagats; ello no convierte el sijismo en una rama institucional de una religión sant única. Relitree registra esta relación como influencia y proximidad histórica, diferenciándola de la genealogía de los propios gurús sijs. La [[khalsa]] es una institución sij y los [[namdhari|namdharis]] constituyen una corriente reformista posterior. [31, 32, 7, 33, 34]
 
+### Comunidades posteriores y recepciones diferenciadas
+
+El [[kabir-panth|Kabir Panth]] reúne linajes vinculados a la palabra y memoria devocional de Kabir; [[radhasoami|Radha Soami]] constituye una familia de movimientos cuyo primer satsang público se fecha en 1861, con ramas autónomas posteriores. [[ravidassia|Ravidassia]] se refiere aquí a la identidad religiosa proclamada en 2010 en torno a Ravidas, con antecedentes devocionales y asociativos y con influencia sij. Las tres relaciones con la tradición sant expresan filiaciones devocionales y no una única institución madre. [35, 36, 37, 38, 39]
+
 
 ## Fuentes
 
@@ -542,3 +551,9 @@ La [[sant-mat|tradición sant]] y el [[sijismo]] comparten un medio devocional y
 32. [Stanford Encyclopedia of Philosophy. Sikh Philosophy](https://plato.stanford.edu/entries/sikh-philosophy/).
 33. [Encyclopaedia of Sikhism, Punjabi University. Khalsa](https://eos.learnpunjabi.org/KHALSA.html).
 34. [Joginder Singh. Namdhari Sikhs of Punjab: Historical Profile](https://punjab.global.ucsb.edu/sites/default/files/sitefiles/journals/volume21/21_2/3-Joginder%20Singh%2021.2.pdf).
+
+35. [Vinay Dharwadkar. Kabir/Kabir Panth, Oxford Bibliographies (2024)](https://academic.oup.com/reference/62357/reference-article-abstract/554518400).
+36. [Hess y Singh. Preface: formación y diversidad del Kabir Panth](https://academic.oup.com/book/12866/chapter-abstract/163154533).
+37. [Mark Juergensmeyer y David Christopher Lane. Radhasoami Tradition, Oxford Bibliographies (2018)](https://academic.oup.com/reference/62357/reference-article-abstract/554516588).
+38. [Ronki Ram. Ravidass Deras and Social Protest (2008)](https://doi.org/10.1017/S0021911808001800).
+39. [The Times of India. Punjab sect declares new religion (1-2-2010)](https://timesofindia.indiatimes.com/india/punjab-sect-declares-new-religion/articleshow/5521656.cms).

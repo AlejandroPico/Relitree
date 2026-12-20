@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 8243
+palabras: 8341
 fuentes:
   - "https://www.pewresearch.org/religion/2025/06/09/hindu-population-change/"
   - "https://pluralism.org/hinduism"
@@ -560,6 +560,10 @@ fuentes:
   - "https://blogs.lse.ac.uk/religionglobalsociety/2023/01/rethinking-religion-and-nationalism-the-case-of-the-sikhs/"
   - "https://eos.learnpunjabi.org/KHALSA.html"
   - "https://pure.southwales.ac.uk/ws/portalfiles/portal/2267634/O._K._Takhar_2001_1836068.pdf"
+  - "https://academic.oup.com/reference/62357/reference-article-abstract/554518400"
+  - "https://academic.oup.com/reference/62357/reference-article-abstract/554516588"
+  - "https://www.ons.gov.uk/peoplepopulationandcommunity/populationandmigration/populationestimates/bulletins/smallpopulationsenglandandwales/census2021"
+  - "https://www.ons.gov.uk/census/census2021dictionary/variablesbytopic/ethnicgroupnationalidentitylanguageandreligionvariablescensus2021/ravidassiaidentity"
 ---
 
 # Mapa religioso actual: demografía y tendencias
@@ -1248,6 +1252,10 @@ Bhimbetka, Mehrgarh y Fa-Hien Lena cartografían evidencias [[sasia-pre|prehist�
 
 El [[sijismo]] tiene su principal concentración en el Panyab indio y comunidades internacionales. Giorgio Shani ofrecía en 2023 una estimación mundial de unos 26 millones; los censos de India, Canadá e Inglaterra y Gales presentan años y definiciones diferentes. La [[khalsa]] pertenece al sijismo y no constituye una población que se pueda sumar a esa cifra; no existe una estimación mundial independiente verificable para la comunidad [[namdhari]]. [538, 539, 540, 541, 542, 543]
 
+### Identidades sant contemporáneas: advertencias demográficas
+
+Oxford Bibliographies recoge una estimación histórica de aproximadamente 9,6 millones de kabirpanthis en 2003 y alrededor de dos millones de iniciados de Beas como aproximación publicada en 2018. No son cifras contemporáneas directamente comparables ni recuentos de todas las ramas de [[radhasoami|Radha Soami]]. La ONS identifica unas 9.700 personas Ravidassia en Inglaterra y Gales en 2021: 8.200 solo por religión, 1.400 por religión y etnia y 100 solo por etnia, cifras redondeadas. No se trata de la población mundial ni de un total sumable sin más a cifras sijs. Véanse [[kabir-panth]], [[radhasoami]] y [[ravidassia]]. [544, 545, 546, 547]
+
 
 ## Fuentes
 
@@ -1824,3 +1832,8 @@ El [[sijismo]] tiene su principal concentración en el Panyab indio y comunidade
 541. [Giorgio Shani. Rethinking religion and nationalism: The case of the Sikhs, LSE (2023)](https://blogs.lse.ac.uk/religionglobalsociety/2023/01/rethinking-religion-and-nationalism-the-case-of-the-sikhs/).
 542. [Encyclopaedia of Sikhism, Punjabi University. Khalsa](https://eos.learnpunjabi.org/KHALSA.html).
 543. [Opinderjit Kaur Takhar. Sikh identity: an exploration of groups amongst Sikhs, tesis](https://pure.southwales.ac.uk/ws/portalfiles/portal/2267634/O._K._Takhar_2001_1836068.pdf).
+
+544. [Vinay Dharwadkar. Kabir/Kabir Panth, Oxford Bibliographies (2024)](https://academic.oup.com/reference/62357/reference-article-abstract/554518400).
+545. [Mark Juergensmeyer y David Christopher Lane. Radhasoami Tradition, Oxford Bibliographies (2018)](https://academic.oup.com/reference/62357/reference-article-abstract/554516588).
+546. [Office for National Statistics. Small populations, England and Wales: Census 2021](https://www.ons.gov.uk/peoplepopulationandcommunity/populationandmigration/populationestimates/bulletins/smallpopulationsenglandandwales/census2021).
+547. [ONS. Ravidassia identity variable: Census 2021](https://www.ons.gov.uk/census/census2021dictionary/variablesbytopic/ethnicgroupnationalidentitylanguageandreligionvariablescensus2021/ravidassiaidentity).
