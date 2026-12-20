@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 8571
+palabras: 8659
 fuentes:
   - "https://fid4sa-repository.ub.uni-heidelberg.de/110/1/VedicCanon_1997.pdf"
   - "https://ich.unesco.org/en/RL/vedic-chanting-00062"
@@ -661,6 +661,10 @@ fuentes:
   - "https://asian.washington.edu/early-buddhist-manuscripts-project"
   - "https://idp.bl.uk/learn/dunhuang/collection-items/cave-17-the-library-cave/"
   - "https://suttacentral.net/sn45.8/en/sujato"
+  - "https://www.dhammatalks.org/suttas/MN/MN56.html"
+  - "https://www.metmuseum.org/art/collection/search/38574"
+  - "https://jainpedia.org/manuscript/ras-todms34-049/"
+  - "https://jainpedia.org/article/themes/people/jina/parsva/"
 ---
 
 # Historia del estudio de las religiones
@@ -1378,6 +1382,11 @@ Los estudios de Kabir y Ravidas comparan testimonios poéticos, relatos devocion
 El estudio del [[budismo]] distingue las narraciones de la vida de Gautama de la datación prudente de su actividad; los edictos de Ashoka aportan una referencia epigráfica del siglo III a. C., mientras Lumbini, Sanchi, Ajanta, Nalanda y Mogao documentan capas de historia material. La comparación de manuscritos gandharis, nikayas pali, Agamas chinos y colecciones tibetanas permite investigar transmisión oral y escrita. La periodización del atlas no debe confundirse con una cronología exacta ni con una filiación institucional uniforme de todas las escuelas. [630, 631, 632, 633, 634, 635, 636, 637, 638]
 
 Los estudios [[budismo/fundamentos/vida-del-buda|La vida del Buda]], [[budismo/textos/canon-pali|El canon pali]] y [[budismo/textos/sutras-mahayana|Los sutras mahayana]] desarrollan tres niveles documentales: relatos y discursos transmitidos, datos epigráficos y arqueológicos, e historia de manuscritos y traducciones. Los versos canónicos de los Jataka deben diferenciarse de su marco comentarial. Los manuscritos gandharis permiten comparar tradiciones; la copia datada del Diamante en 868 documenta impresión y circulación, no el año de composición. Los ocho factores en SN 45.8 ilustran la comparación entre fórmulas relacionadas. [637, 639, 640, 641, 642]
+
+## Historiografía del jainismo: relatos sagrados, memoria y documento
+
+Los 24 tirthankaras de la fase presente no forman una cronología histórica de reinos documentados. Mahavira se sitúa hacia el siglo V a. C. según la investigación; las fechas tradicionales 599–527 a. C. se presentan como tales. Parshva es una figura probablemente histórica con cronología incierta. MN 56 conserva un punto de vista externo de la tradición budista acerca de Nigantha Nataputta; los folios iluminados del Kalpa Sutra y las esculturas medievales documentan recepciones posteriores. Los estudios [[jainismo/figuras/mahavira|Mahavira]] y [[jainismo/figuras/tirthankaras|Los veinticuatro tirthankaras]] diferencian estos niveles de evidencia. [643, 644, 645, 646]
+
 ## Fuentes
 
 - Talal Asad. [Genealogies of Religion](https://www.press.jhu.edu/books/title/1644/genealogies-religion). Johns Hopkins University Press, 1993.
@@ -2057,3 +2066,7 @@ Los estudios [[budismo/fundamentos/vida-del-buda|La vida del Buda]], [[budismo/t
 640. [University of Washington, Early Buddhist Manuscripts Project](https://asian.washington.edu/early-buddhist-manuscripts-project).
 641. [British Library, International Dunhuang Programme, Cave 17: the Library Cave](https://idp.bl.uk/learn/dunhuang/collection-items/cave-17-the-library-cave/).
 642. [SN 45.8, Análisis del sendero, SuttaCentral, traducción de Bhikkhu Sujato](https://suttacentral.net/sn45.8/en/sujato).
+643. [Majjhima Nikāya 56, Upālivāda Sutta (traducción de Thanissaro Bhikkhu)](https://www.dhammatalks.org/suttas/MN/MN56.html).
+644. [Metropolitan Museum of Art, Jain Svetambara Tirthankara in Meditation](https://www.metmuseum.org/art/collection/search/38574).
+645. [JAINpedia y Royal Asiatic Society, Kalpa-sūtra – section on Mahāvīra](https://jainpedia.org/manuscript/ras-todms34-049/).
+646. [JAINpedia, Pārśva](https://jainpedia.org/article/themes/people/jina/parsva/).

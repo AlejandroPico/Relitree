@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 8652
+palabras: 8726
 fuentes:
   - "https://fid4sa-repository.ub.uni-heidelberg.de/110/1/VedicCanon_1997.pdf"
   - "https://vedicheritage.gov.in/introduction/"
@@ -610,6 +610,9 @@ fuentes:
   - "https://palitextsociety.org/the-books-of-the-pali-canon/"
   - "https://www.bdkamerica.org/product/the-lotus-sutra-revised-second-edition/"
   - "https://www.bdkamerica.org/product/the-sutra-of-queen-srimala-of-the-lions-roar-and-the-vimalakirti-sutra/"
+  - "https://plato.stanford.edu/entries/jaina-philosophy/"
+  - "https://jainpedia.org/article/themes/principles/jain-universe/"
+  - "https://jainpedia.org/article/themes/principles/holy-symbols/emblems-of-the-24-jinas/"
 ---
 
 # Glosario general
@@ -1457,6 +1460,11 @@ En [[gaudiya|Vaishnavismo gaudiya]], **rasa** designa el sabor afectivo de la re
 **Dharma (dhamma):** enseñanza del Buda y realidad que procura esclarecer, entre otras acepciones, distinta según el contexto de la acepción hindú de deber y orden. **Karma (kamma):** acción intencional y sus consecuencias en el sentido budista. **Saṃsāra:** ciclo de existencia condicionada. **Dukkha:** aflicción o insatisfacción de esa existencia. **Nirvāṇa (nibbāna):** liberación, cesación de las causas de aflicción. **Anātman (anattā):** ausencia de un yo permanente e independiente. **Sangha:** comunidad ordenada, comunidad de discípulos nobles o comunidad de práctica según el contexto. **Bodhisattva:** ser orientado al despertar; en mahayana, ideal de budeidad en beneficio de otros. **Vinaya:** disciplina monástica. **Stūpa:** monumento relicario o conmemorativo. Véase [[budismo]]. [581, 582, 583, 584, 585, 586, 587]
 
 **Tanha:** sed que favorece el aferramiento; no todo propósito o aspiración. **Upadana:** apropiación o aferramiento. **Sati:** atención y memoria de lo pertinente en un marco de práctica. **Tipitaka:** tres cestas de la colección theravada. **Nikaya:** colección de textos. **Prajnaparamita:** perfección de sabiduría y familia de escrituras mahayana. **Bodhicitta:** orientación al despertar en beneficio de los seres. **Upaya:** medios hábiles. **Tathagatagarbha:** naturaleza, matriz o embrión del Buda, según interpretaciones. Véanse [[budismo/fundamentos/cuatro-nobles-verdades|Las cuatro nobles verdades y el óctuple sendero]], [[budismo/textos/canon-pali|El canon pali]] y [[budismo/textos/sutras-mahayana|Los sutras mahayana]]. [582, 588, 589, 590, 591]
+
+## Vocabulario jainista
+
+**Jina:** vencedor espiritual. **Tirthankara:** maestro que abre un vado a la emancipación. **Jiva:** alma individual consciente. **Ajiva:** sustancias no vivas. **Pudgala:** materia; el karma se describe en términos de materia sutil. **Asrava** y **bandha:** afluencia y vínculo kármico; **samvara** y **nirjara:** contención y eliminación. **Loka** y **aloka:** espacio cósmico habitado y espacio exterior. **Anekantavada:** doctrina de múltiples aspectos de la realidad, no mera equivalencia de todas las afirmaciones. **Siddha:** alma liberada. Véase [[jainismo/doctrina/cosmologia|Cosmología jainista]]. [592, 593, 594]
+
 ## Fuentes
 
 - Relitree. [Guía para agentes y colaboradores](https://github.com/AlejandroPico/Relitree/blob/main/agentes.md).
@@ -2087,3 +2095,6 @@ En [[gaudiya|Vaishnavismo gaudiya]], **rasa** designa el sabor afectivo de la re
 589. [Pali Text Society, The works of the Pali canon: inventario de obras](https://palitextsociety.org/the-books-of-the-pali-canon/).
 590. [BDK America, The Lotus Sutra, T 262, traducción Kubo y Yuyama](https://www.bdkamerica.org/product/the-lotus-sutra-revised-second-edition/).
 591. [BDK America, The Sutra of Queen Śrīmālā of the Lion’s Roar and The Vimalakīrti Sutra](https://www.bdkamerica.org/product/the-sutra-of-queen-srimala-of-the-lions-roar-and-the-vimalakirti-sutra/).
+592. [Stanford Encyclopedia of Philosophy, Jaina Philosophy](https://plato.stanford.edu/entries/jaina-philosophy/).
+593. [JAINpedia, Jain universe](https://jainpedia.org/article/themes/principles/jain-universe/).
+594. [JAINpedia, Emblems of the 24 Jinas](https://jainpedia.org/article/themes/principles/holy-symbols/emblems-of-the-24-jinas/).

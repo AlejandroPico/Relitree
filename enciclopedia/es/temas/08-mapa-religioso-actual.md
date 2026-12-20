@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 8439
+palabras: 8513
 fuentes:
   - "https://www.pewresearch.org/religion/2025/06/09/hindu-population-change/"
   - "https://pluralism.org/hinduism"
@@ -1263,6 +1263,9 @@ Oxford Bibliographies recoge una estimación histórica de aproximadamente 9,6 m
 
 La estimación del Pew Research Center publicada en 2025 sitúa al [[budismo]] en 324 millones de personas identificadas en 2020, frente a 343 millones estimadas en 2010 (aproximadamente 4,1 % y 4,9 % de la población mundial, respectivamente). Unos 316 millones en Asia y el Pacífico, cinco millones en Norteamérica y 2,5 millones en Europa en 2020. La encuesta religiosa en China muestra por qué es preciso distinguir afiliación declarada de prácticas compartidas con otras tradiciones. El total mundial no se debe sumar a las ramas theravada, mahayana y vajrayana, ni tratar como cifra en tiempo real. [548, 549, 550]
 
+## Jainismo: censo de India y alcance del recuento
+
+El censo indio de 2011 registró 4.451.753 jainas (aproximadamente el 0,4 % de la población del país). Se presenta esa cifra en la ficha demográfica como recuento nacional fechado, no como una estimación mundial de afiliación contemporánea. La presencia de santuarios en Gujarat, Rajasthan, Maharashtra, Karnataka y otros territorios no implica mayoría religiosa local. Las diásporas y las redes de peregrinación requieren distinguir distribución de residentes, patrimonio religioso e instituciones. Véase [[jainismo|Jainismo]]. [538]
 
 ## Fuentes
 

@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="620" viewBox="0 0 1080 620" role="img" aria-labelledby="title desc"><title id="title">Ciclo de las seis aras</title><desc id="desc">1: Bienestar extremo; 2: Bienestar; 3: Bienestar y sufrimiento; 4: Sufrimiento y bienestar; 5: Sufrimiento; 6: Sufrimiento extremo</desc><rect width="1080" height="620" fill="#f5f3ed"/><rect width="1080" height="95" fill="#203d46"/>
+<text x="32" y="42" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="31" fill="#fff" font-weight="700">Ciclo de las seis aras</text>
+<text x="32" y="73" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="19" fill="#d3e6e2">Dos mitades inversas; esquema sin escala cronológica</text>
+<text x="39" y="136" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="26" fill="#203d46" font-weight="700">Mitad descendente · avasarpini</text>
+<text x="39" y="350" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="26" fill="#203d46" font-weight="700">Mitad ascendente · utsarpini</text>
+<rect x="33" y="161" width="155" height="148" rx="5" fill="#80b7ab" stroke="#6b8a83" stroke-width="2"/>
+<text x="110" y="192" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="27" fill="#203d46" font-weight="700">1</text>
+<text x="43" y="226" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#203d46">Bienestar</text>
+<text x="43" y="249" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#203d46">extremo</text>
+<path d="M188 235h13l-6 -5m6 5l-6 5" fill="none" stroke="#203d46" stroke-width="2"/>
+<rect x="202" y="161" width="155" height="148" rx="5" fill="#a8ccae" stroke="#6b8a83" stroke-width="2"/>
+<text x="279" y="192" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="27" fill="#203d46" font-weight="700">2</text>
+<text x="212" y="226" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#203d46">Bienestar</text>
+<path d="M357 235h13l-6 -5m6 5l-6 5" fill="none" stroke="#203d46" stroke-width="2"/>
+<rect x="371" y="161" width="155" height="148" rx="5" fill="#c9d4a0" stroke="#6b8a83" stroke-width="2"/>
+<text x="448" y="192" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="27" fill="#203d46" font-weight="700">3</text>
+<text x="381" y="226" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#203d46">Bienestar y</text>
+<text x="381" y="249" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#203d46">sufrimiento</text>
+<path d="M526 235h13l-6 -5m6 5l-6 5" fill="none" stroke="#203d46" stroke-width="2"/>
+<rect x="540" y="161" width="155" height="148" rx="5" fill="#e3c180" stroke="#6b8a83" stroke-width="2"/>
+<text x="617" y="192" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="27" fill="#203d46" font-weight="700">4</text>
+<text x="550" y="226" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#203d46">Sufrimiento y</text>
+<text x="550" y="249" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#203d46">bienestar</text>
+<path d="M695 235h13l-6 -5m6 5l-6 5" fill="none" stroke="#203d46" stroke-width="2"/>
+<rect x="709" y="161" width="155" height="148" rx="5" fill="#d8a083" stroke="#6b8a83" stroke-width="2"/>
+<text x="786" y="192" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="27" fill="#203d46" font-weight="700">5</text>
+<text x="719" y="226" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#203d46">Sufrimiento</text>
+<path d="M864 235h13l-6 -5m6 5l-6 5" fill="none" stroke="#203d46" stroke-width="2"/>
+<rect x="878" y="161" width="155" height="148" rx="5" fill="#c98672" stroke="#6b8a83" stroke-width="2"/>
+<text x="955" y="192" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="27" fill="#203d46" font-weight="700">6</text>
+<text x="888" y="226" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#203d46">Sufrimiento</text>
+<text x="888" y="249" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#203d46">extremo</text>
+<rect x="33" y="375" width="155" height="148" rx="5" fill="#c98672" stroke="#6b8a83" stroke-width="2"/>
+<text x="110" y="406" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="27" fill="#203d46" font-weight="700">6</text>
+<text x="43" y="440" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#203d46">Sufrimiento</text>
+<text x="43" y="463" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#203d46">extremo</text>
+<path d="M188 449h13l-6 -5m6 5l-6 5" fill="none" stroke="#203d46" stroke-width="2"/>
+<rect x="202" y="375" width="155" height="148" rx="5" fill="#d8a083" stroke="#6b8a83" stroke-width="2"/>
+<text x="279" y="406" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="27" fill="#203d46" font-weight="700">5</text>
+<text x="212" y="440" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#203d46">Sufrimiento</text>
+<path d="M357 449h13l-6 -5m6 5l-6 5" fill="none" stroke="#203d46" stroke-width="2"/>
+<rect x="371" y="375" width="155" height="148" rx="5" fill="#e3c180" stroke="#6b8a83" stroke-width="2"/>
+<text x="448" y="406" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="27" fill="#203d46" font-weight="700">4</text>
+<text x="381" y="440" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#203d46">Sufrimiento y</text>
+<text x="381" y="463" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#203d46">bienestar</text>
+<path d="M526 449h13l-6 -5m6 5l-6 5" fill="none" stroke="#203d46" stroke-width="2"/>
+<rect x="540" y="375" width="155" height="148" rx="5" fill="#c9d4a0" stroke="#6b8a83" stroke-width="2"/>
+<text x="617" y="406" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="27" fill="#203d46" font-weight="700">3</text>
+<text x="550" y="440" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#203d46">Bienestar y</text>
+<text x="550" y="463" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#203d46">sufrimiento</text>
+<path d="M695 449h13l-6 -5m6 5l-6 5" fill="none" stroke="#203d46" stroke-width="2"/>
+<rect x="709" y="375" width="155" height="148" rx="5" fill="#a8ccae" stroke="#6b8a83" stroke-width="2"/>
+<text x="786" y="406" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="27" fill="#203d46" font-weight="700">2</text>
+<text x="719" y="440" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#203d46">Bienestar</text>
+<path d="M864 449h13l-6 -5m6 5l-6 5" fill="none" stroke="#203d46" stroke-width="2"/>
+<rect x="878" y="375" width="155" height="148" rx="5" fill="#80b7ab" stroke="#6b8a83" stroke-width="2"/>
+<text x="955" y="406" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="27" fill="#203d46" font-weight="700">1</text>
+<text x="888" y="440" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#203d46">Bienestar</text>
+<text x="888" y="463" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#203d46">extremo</text>
+<path d="M32 571H1048" stroke="#90a5a1"/>
+<text x="32" y="599" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#385451">Relitree · Elaboración propia</text>
+</svg>

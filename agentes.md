@@ -252,6 +252,9 @@ La entrega 42.1 abre E42 con Budismo en Relitree 1.8.89. E42.1: artículo matriz
 
 Relitree 1.8.90. E42.2: cuatro estudios internos de Budismo completados (21.605 palabras de cuerpo, 58 figuras: 30 fotografías y reproducciones acreditadas, incluidas cuatro nuevas, y 28 esquemas originales; 97 referencias bibliográficas por artículo acumuladas). Cinco de doce entradas de E42 completadas; siete pendientes. Se revisan los seis temas E01, sin modificación de las estimaciones demográficas. Se conserva el pendiente específico de fotografía documental de E40.1. La vida del Buda: 5.744 palabras, 13 figuras; Las cuatro nobles verdades y el óctuple sendero: 5.266 palabras, 14 figuras; El canon pali: 5.306 palabras, 14 figuras; Los sutras mahayana: 5.289 palabras, 17 figuras. Siguientes: Los concilios budistas y Ashoka; después Bodhisattvas y Budas del pasado y del futuro. Todos los estudios internos requieren al menos 5.000 palabras de cuerpo.
 
+Relitree 1.8.91. E43.1: artículo matriz de Jainismo y tres estudios internos completados (27.162 palabras de cuerpo, 68 figuras: 32 fotografías/reproducciones acreditadas, con 15 archivos documentales nuevos reutilizados según pertinencia, y 36 esquemas originales; 75 referencias acumuladas por artículo). Cuatro de doce entradas de E43 completadas; E42 conserva cinco de doce entradas completas y siete pendientes. Mantenimiento acumulativo de los seis temas E01. Jainismo: 11.008 palabras, 27 figuras; Mahavira: 5.108 palabras, 13 figuras; Los veinticuatro tirthankaras: 5.316 palabras, 14 figuras; Cosmología jainista: 5.730 palabras, 14 figuras. Siguiente en E43: Ahimsa y ascetismo jainista; además continúan pendientes los siete estudios de E42 y las otras siete entradas de E43. No se cierran esas fases todavía.
+
+
 
 
 

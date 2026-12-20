@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="483" viewBox="0 0 1080 483" role="img" aria-labelledby="title desc"><title id="title">Escala de perfección</title><desc id="desc">1–3: Visión oscurecida y transiciones; 4–5: Visión correcta y votos parciales; 6–7: Disciplina ascética; 8–10: Reducción de pasiones; 11–12: Supresión o eliminación de pasiones; 13–14: Omnisciencia y cese de actividad</desc><rect width="1080" height="483" fill="#f5f3ed"/><rect width="1080" height="95" fill="#203d46"/>
+<text x="32" y="42" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="31" fill="#fff" font-weight="700">Escala de perfección</text>
+<text x="32" y="73" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="19" fill="#d3e6e2">Agrupación orientativa de los catorce estados</text>
+<rect x="32" y="113" width="328" height="138" rx="5" fill="#dceae6" stroke="#45796f" stroke-width="2"/>
+<text x="47" y="143" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="22" fill="#203d46" font-weight="700">1–3</text>
+<text x="47" y="176" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="20" fill="#203d46">Visión oscurecida y</text>
+<text x="47" y="200" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="20" fill="#203d46">transiciones</text>
+<path d="M360 182h14l-4 -4m4 4l-4 4" fill="none" stroke="#a36b36" stroke-width="2"/>
+<rect x="376" y="113" width="328" height="138" rx="5" fill="#dceae6" stroke="#45796f" stroke-width="2"/>
+<text x="391" y="143" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="22" fill="#203d46" font-weight="700">4–5</text>
+<text x="391" y="176" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="20" fill="#203d46">Visión correcta y votos</text>
+<text x="391" y="200" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="20" fill="#203d46">parciales</text>
+<path d="M704 182h14l-4 -4m4 4l-4 4" fill="none" stroke="#a36b36" stroke-width="2"/>
+<rect x="720" y="113" width="328" height="138" rx="5" fill="#dceae6" stroke="#45796f" stroke-width="2"/>
+<text x="735" y="143" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="22" fill="#203d46" font-weight="700">6–7</text>
+<text x="735" y="176" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="20" fill="#203d46">Disciplina ascética</text>
+<path d="M884 252v12l-4 -5m4 5l4 -5" fill="none" stroke="#a36b36" stroke-width="2.5"/>
+<rect x="720" y="267" width="328" height="138" rx="5" fill="#f4e3c9" stroke="#45796f" stroke-width="2"/>
+<text x="735" y="297" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="22" fill="#203d46" font-weight="700">8–10</text>
+<text x="735" y="330" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="20" fill="#203d46">Reducción de pasiones</text>
+<path d="M720 336h-14l4 -4m-4 4l4 4" fill="none" stroke="#a36b36" stroke-width="2"/>
+<rect x="376" y="267" width="328" height="138" rx="5" fill="#f4e3c9" stroke="#45796f" stroke-width="2"/>
+<text x="391" y="297" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="22" fill="#203d46" font-weight="700">11–12</text>
+<text x="391" y="330" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="20" fill="#203d46">Supresión o eliminación de</text>
+<text x="391" y="354" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="20" fill="#203d46">pasiones</text>
+<path d="M376 336h-14l4 -4m-4 4l4 4" fill="none" stroke="#a36b36" stroke-width="2"/>
+<rect x="32" y="267" width="328" height="138" rx="5" fill="#f4e3c9" stroke="#45796f" stroke-width="2"/>
+<text x="47" y="297" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="22" fill="#203d46" font-weight="700">13–14</text>
+<text x="47" y="330" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="20" fill="#203d46">Omnisciencia y cese de</text>
+<text x="47" y="354" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="20" fill="#203d46">actividad</text>
+<path d="M32 434H1048" stroke="#90a5a1"/>
+<text x="32" y="462" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#385451">Relitree · Elaboración propia</text>
+</svg>

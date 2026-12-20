@@ -4,6 +4,13 @@ El registro de entregas recoge el trabajo incorporado. Las fases pendientes deta
 
 ## Registro de entregas
 
+- [x] Relitree 1.8.91. E43.1: artículo matriz de Jainismo y tres estudios internos completados (27.162 palabras de cuerpo, 68 figuras: 32 fotografías/reproducciones acreditadas, con 15 archivos documentales nuevos reutilizados según pertinencia, y 36 esquemas originales; 75 referencias acumuladas por artículo). Cuatro de doce entradas de E43 completadas; E42 conserva cinco de doce entradas completas y siete pendientes. Mantenimiento acumulativo de los seis temas E01.
+  - [Jainismo](enciclopedia/es/religiones/jainismo.md): 11.008 palabras, 27 figuras, 27 fuentes.
+  - [Mahavira](enciclopedia/es/religiones/jainismo/figuras/mahavira.md): 5.108 palabras, 13 figuras, 17 fuentes.
+  - [Los veinticuatro tirthankaras](enciclopedia/es/religiones/jainismo/figuras/tirthankaras.md): 5.316 palabras, 14 figuras, 18 fuentes.
+  - [Cosmología jainista](enciclopedia/es/religiones/jainismo/doctrina/cosmologia.md): 5.730 palabras, 14 figuras, 13 fuentes.
+  - Temas E01: 05, 06, 07, 08, 09 y 10 actualizados; cifra de India censal de 2011. Siguiente en E43: Ahimsa y ascetismo jainista; además continúan pendientes los siete estudios de E42 y las otras siete entradas de E43. No se cierran esas fases todavía.
+
 - [x] Relitree 1.8.90. E42.2: cuatro estudios internos de Budismo completados (21.605 palabras de cuerpo, 58 figuras: 30 fotografías y reproducciones acreditadas, incluidas cuatro nuevas, y 28 esquemas originales; 97 referencias bibliográficas por artículo acumuladas). Cinco de doce entradas de E42 completadas; siete pendientes. Se revisan los seis temas E01, sin modificación de las estimaciones demográficas. Se conserva el pendiente específico de fotografía documental de E40.1.
   - [La vida del Buda](enciclopedia/es/religiones/budismo/fundamentos/vida-del-buda.md): 5.744 palabras, 13 figuras, 22 fuentes.
   - [Las cuatro nobles verdades y el óctuple sendero](enciclopedia/es/religiones/budismo/fundamentos/cuatro-nobles-verdades.md): 5.266 palabras, 14 figuras, 24 fuentes.

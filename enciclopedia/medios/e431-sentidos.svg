@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="483" viewBox="0 0 1080 483" role="img" aria-labelledby="title desc"><title id="title">Clasificación de seres</title><desc id="desc">Un sentido: Tierra, agua, fuego, aire, plantas; Dos sentidos: Tacto y gusto; Tres sentidos: Añade olfato; Cuatro sentidos: Añade visión; Cinco sentidos: Añade audición</desc><rect width="1080" height="483" fill="#f5f3ed"/><rect width="1080" height="95" fill="#203d46"/>
+<text x="32" y="42" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="31" fill="#fff" font-weight="700">Clasificación de seres</text>
+<text x="32" y="73" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="19" fill="#d3e6e2">Taxonomía doctrinal, no clasificación biológica moderna</text>
+<rect x="32" y="113" width="328" height="138" rx="5" fill="#dceae6" stroke="#45796f" stroke-width="2"/>
+<text x="47" y="143" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="22" fill="#203d46" font-weight="700">Un sentido</text>
+<text x="47" y="176" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="20" fill="#203d46">Tierra, agua, fuego, aire,</text>
+<text x="47" y="200" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="20" fill="#203d46">plantas</text>
+<rect x="376" y="113" width="328" height="138" rx="5" fill="#dceae6" stroke="#45796f" stroke-width="2"/>
+<text x="391" y="143" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="22" fill="#203d46" font-weight="700">Dos sentidos</text>
+<text x="391" y="176" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="20" fill="#203d46">Tacto y gusto</text>
+<rect x="720" y="113" width="328" height="138" rx="5" fill="#dceae6" stroke="#45796f" stroke-width="2"/>
+<text x="735" y="143" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="22" fill="#203d46" font-weight="700">Tres sentidos</text>
+<text x="735" y="176" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="20" fill="#203d46">Añade olfato</text>
+<rect x="32" y="267" width="328" height="138" rx="5" fill="#f4e3c9" stroke="#45796f" stroke-width="2"/>
+<text x="47" y="297" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="22" fill="#203d46" font-weight="700">Cuatro sentidos</text>
+<text x="47" y="330" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="20" fill="#203d46">Añade visión</text>
+<rect x="376" y="267" width="328" height="138" rx="5" fill="#f4e3c9" stroke="#45796f" stroke-width="2"/>
+<text x="391" y="297" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="22" fill="#203d46" font-weight="700">Cinco sentidos</text>
+<text x="391" y="330" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="20" fill="#203d46">Añade audición</text>
+<path d="M32 434H1048" stroke="#90a5a1"/>
+<text x="32" y="462" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#385451">Relitree · Elaboración propia</text>
+</svg>

@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 8565
+palabras: 8651
 fuentes:
   - "https://academic.oup.com/book/50014/chapter-abstract/422709244"
   - "https://gretil.sub.uni-goettingen.de/gretil.htm"
@@ -530,6 +530,9 @@ fuentes:
   - "https://whc.unesco.org/en/list/242/"
   - "https://whc.unesco.org/en/list/736"
   - "https://wesak.org.my/learn-about-the-buddhist-flag/"
+  - "https://jainpedia.org/article/themes/principles/holy-symbols/emblems-of-the-24-jinas/"
+  - "https://hasp.ub.uni-heidelberg.de/catalog/view/1363/2333/109137#page=2"
+  - "https://www.metmuseum.org/essays/jain-sculpture"
 ---
 
 # Simbología religiosa comparada
@@ -1231,6 +1234,11 @@ El Har Nishaan es un distintivo documentado de la identidad [[ravidassia]] procl
 En el [[budismo]], la rueda del Dharma se relaciona con la enseñanza; los ocho radios, en su variante habitual, con los ocho factores del sendero. La estupa representa distintos tipos de monumento conmemorativo y relicario; el loto, las huellas, el árbol de Bodh Gaya y los gestos codificados de las imágenes conservan significados que dependen de su época y soporte. Los mandalas y las thangkas de determinadas tradiciones tienen funciones específicas y no son emblemas intercambiables con la rueda. La bandera internacional de origen moderno tampoco debe confundirse con las banderas de plegaria himaláyicas. Véase [[budismo/practicas/simbologia|Simbología budista]]. [512, 513, 514, 515, 516, 517]
 
 El Dhammacakkappavattana Sutta vincula la puesta en movimiento de la rueda con el discurso de Sarnath; el esquema de ocho radios evoca los ocho factores sin convertir todos los motivos de rueda en símbolos idénticos. [[budismo/fundamentos/cuatro-nobles-verdades|Las cuatro nobles verdades y el óctuple sendero]] examina su contenido. [[budismo/fundamentos/vida-del-buda|La vida del Buda]] distingue los gestos de tocar la tierra, enseñanza y meditación, y el uso narrativo de árbol, asiento y estupa. La reconstrucción de la rueda sobre el capitel de Ashoka en Sarnath que presenta el estudio doctrinal está explícitamente identificada como reconstrucción. [512, 514]
+
+## Los emblemas de los tirthankaras
+
+Los veinticuatro maestros del ciclo presente se distinguen en el arte por sus emblemas o lanchanas: toro de Rishabha, caracola de Nemi, serpiente de Parshva y león de Mahavira, entre otros. Los repertorios pueden variar entre digambaras y svetambaras: por ejemplo Shitala (shrivatsa o árbol), Ara (nandyavarta o pez) y Ananta (ave de presa u oso). No debe identificarse una figura sin signo o inscripción por analogía superficial. La esvástica de Suparshva y la esvástica auspiciosa jainista tienen significados religiosos indios antiguos. Véase [[jainismo/figuras/tirthankaras|Los veinticuatro tirthankaras]]. [518, 519, 520]
+
 ## Fuentes
 
 - The Metropolitan Museum of Art. [The Art of South and Southeast Asia: A Resource for Educators](https://resources.metmuseum.org/resources/metpublications/pdf/The_Art_of_South_and_Southeast_Asia_A_Resource_for_Educators.pdf). Apartados de iconografía budista.
@@ -1779,3 +1787,6 @@ El Dhammacakkappavattana Sutta vincula la puesta en movimiento de la rueda con e
 515. [UNESCO, Ajanta Caves](https://whc.unesco.org/en/list/242/).
 516. [UNESCO, Seokguram Grotto and Bulguksa Temple](https://whc.unesco.org/en/list/736).
 517. [Buddha Day, historia de la bandera budista (fuente comunitaria)](https://wesak.org.my/learn-about-the-buddhist-flag/).
+518. [JAINpedia, Emblems of the 24 Jinas](https://jainpedia.org/article/themes/principles/holy-symbols/emblems-of-the-24-jinas/).
+519. [Heidelberg Asian Studies Publishing, Jaina Temple Architecture, apéndice de emblemas](https://hasp.ub.uni-heidelberg.de/catalog/view/1363/2333/109137#page=2).
+520. [Metropolitan Museum of Art, Jain Sculpture](https://www.metmuseum.org/essays/jain-sculpture).

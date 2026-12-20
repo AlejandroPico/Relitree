@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="329" viewBox="0 0 1080 329" role="img" aria-labelledby="title desc"><title id="title">Las tres joyas</title><desc id="desc">Visión correcta: Samyag-darshana; Conocimiento correcto: Samyag-jnana; Conducta correcta: Samyag-charitra</desc><rect width="1080" height="329" fill="#f5f3ed"/><rect width="1080" height="95" fill="#203d46"/>
+<text x="32" y="42" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="31" fill="#fff" font-weight="700">Las tres joyas</text>
+<text x="32" y="73" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="19" fill="#d3e6e2">Una vía integrada, no tres opciones alternativas</text>
+<rect x="32" y="113" width="328" height="138" rx="5" fill="#dceae6" stroke="#45796f" stroke-width="2"/>
+<text x="47" y="143" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="22" fill="#203d46" font-weight="700">Visión correcta</text>
+<text x="47" y="176" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="20" fill="#203d46">Samyag-darshana</text>
+<rect x="376" y="113" width="328" height="138" rx="5" fill="#dceae6" stroke="#45796f" stroke-width="2"/>
+<text x="391" y="143" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="22" fill="#203d46" font-weight="700">Conocimiento correcto</text>
+<text x="391" y="176" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="20" fill="#203d46">Samyag-jnana</text>
+<rect x="720" y="113" width="328" height="138" rx="5" fill="#f4e3c9" stroke="#45796f" stroke-width="2"/>
+<text x="735" y="143" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="22" fill="#203d46" font-weight="700">Conducta correcta</text>
+<text x="735" y="176" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="20" fill="#203d46">Samyag-charitra</text>
+<path d="M32 280H1048" stroke="#90a5a1"/>
+<text x="32" y="308" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#385451">Relitree · Elaboración propia</text>
+</svg>

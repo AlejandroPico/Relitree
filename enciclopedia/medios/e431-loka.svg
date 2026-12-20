@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="640" viewBox="0 0 1080 640" role="img" aria-labelledby="title desc"><title id="title">Loka y aloka</title><desc id="desc">Siddhashila: Liberados; Urdhva-loka: Cielos; Madhya-loka: Mundo medio; Adho-loka: Siete regiones inferiores</desc><rect width="1080" height="640" fill="#f5f3ed"/><rect width="1080" height="95" fill="#203d46"/>
+<text x="32" y="42" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="31" fill="#fff" font-weight="700">Loka y aloka</text>
+<text x="32" y="73" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="19" fill="#d3e6e2">Esquema simbólico sin escala</text>
+<path d="M296 150L416 150L470 250L406 349L498 541L214 541L306 349L242 250Z" fill="#dceae6" stroke="#203d46" stroke-width="3"/>
+<path d="M242 250L470 250L406 337L306 337Z" fill="#81b5a9"/>
+<path d="M302 337H410V365H302Z" fill="#d9b787" stroke="#203d46" stroke-width="2"/>
+<path d="M306 365L406 365L498 541H214Z" fill="#bc907b" stroke="#203d46" stroke-width="2"/>
+<path d="M310 148Q356 180 402 148" fill="none" stroke="#ad7936" stroke-width="9"/>
+<text x="145" y="133" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="23" fill="#203d46" font-weight="700">Aloka: espacio exterior</text>
+<text x="360" y="272" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="24" fill="#203d46" font-weight="700">Loka</text>
+<path d="M410 170H530L575 173" fill="none" stroke="#45796f" stroke-width="2"/>
+<rect x="575" y="145" width="465" height="83" rx="5" fill="#fff" stroke="#90a5a1" stroke-width="2"/>
+<text x="590" y="175" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="23" fill="#203d46" font-weight="700">Siddhashila</text>
+<text x="590" y="207" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="20" fill="#203d46">Liberados</text>
+<path d="M470 270H530L575 277" fill="none" stroke="#45796f" stroke-width="2"/>
+<rect x="575" y="249" width="465" height="83" rx="5" fill="#fff" stroke="#90a5a1" stroke-width="2"/>
+<text x="590" y="279" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="23" fill="#203d46" font-weight="700">Urdhva-loka</text>
+<text x="590" y="311" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="20" fill="#203d46">Cielos</text>
+<path d="M410 350H530L575 381" fill="none" stroke="#45796f" stroke-width="2"/>
+<rect x="575" y="353" width="465" height="83" rx="5" fill="#fff" stroke="#90a5a1" stroke-width="2"/>
+<text x="590" y="383" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="23" fill="#203d46" font-weight="700">Madhya-loka</text>
+<text x="590" y="415" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="20" fill="#203d46">Mundo medio</text>
+<path d="M465 474H530L575 485" fill="none" stroke="#45796f" stroke-width="2"/>
+<rect x="575" y="457" width="465" height="83" rx="5" fill="#fff" stroke="#90a5a1" stroke-width="2"/>
+<text x="590" y="487" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="23" fill="#203d46" font-weight="700">Adho-loka</text>
+<text x="590" y="519" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="20" fill="#203d46">Siete regiones inferiores</text>
+<path d="M32 591H1048" stroke="#90a5a1"/>
+<text x="32" y="619" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#385451">Relitree · Elaboración propia</text>
+</svg>

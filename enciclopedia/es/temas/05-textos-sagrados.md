@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 9035
+palabras: 9107
 fuentes:
   - "https://obnb.uk/p16707532-the-rigveda-the-earliest-religious-poetry-of-india"
   - "https://fid4sa-repository.ub.uni-heidelberg.de/110/1/VedicCanon_1997.pdf"
@@ -567,6 +567,9 @@ fuentes:
   - "https://academic.oup.com/reference/62340/reference-article-abstract/554142072"
   - "https://idp.bl.uk/learn/dunhuang/collection-items/cave-17-the-library-cave/"
   - "https://www.bdkamerica.org/product/the-lotus-sutra-revised-second-edition/"
+  - "https://jainpedia.org/article/themes/principles/sacred-writings/"
+  - "https://jainpedia.org/manuscript/ras-todms34-049/"
+  - "https://jainpedia.org/article/themes/principles/jain-universe/writings-on-the-universe/"
 ---
 
 # Textos sagrados del mundo comparados
@@ -1302,6 +1305,11 @@ El [[kabir-panth|Kabir Panth]] concede especial autoridad al Bijak, sin que toda
 El [[budismo|Budismo]] permite distinguir tres grandes ámbitos de colección: el Tipitaka pali en el theravada (Vinaya, Sutta y Abhidhamma), los cánones chinos (que conservan Agamas, Vinayas, sutras mahayana y tratados de varias escuelas) y el canon tibetano (Kangyur y Tengyur). No son simples traducciones completas de un original único. Los paralelos de SuttaCentral, las ediciones de CBETA y las traducciones de 84000 permiten el cotejo y acceso, sin reemplazar las autoridades religiosas de cada linaje. Los estudios de [[budismo/textos/canon-pali|El canon pali]] y [[budismo/textos/sutras-mahayana|Los sutras mahayana]] amplían este panorama. [543, 544, 545, 546, 547, 548, 549]
 
 La distinción se desarrolla con el inventario de las tres cestas, los cinco nikayas y siete tratados del Abhidhamma en [[budismo/textos/canon-pali|El canon pali]]; el estudio diferencia, además, los comentarios, las listas regionales del Khuddaka, los manuscritos y las ediciones modernas. [[budismo/textos/sutras-mahayana|Los sutras mahayana]] analiza las familias Prajnaparamita, Loto, Avatamsaka y Tierra Pura, los diálogos de Vimalakirti, las doctrinas de naturaleza de Buda y los proyectos de traducción. No hay un único canon mahayana ni una cronología universal de sus sutras. La identificación de la copia china del Diamante de 868 con su ficha de British Library permite distinguir fecha de impresión de composición.  [550, 551, 552, 553, 554]
+
+## Textos jainistas: transmisión y diversidad de cánones
+
+[[jainismo|Jainismo]] distingue las colecciones de Agamas reconocidas por distintos grupos svetambaras y los tratados recibidos por los digambaras. El Tattvartha Sutra ofrece una síntesis doctrinal aceptada por ambas tradiciones, sin borrar las diferencias de comentarios y recensiones. El Kalpa Sutra, con las vidas de jinas, cobra especial importancia en la lectura litúrgica de Paryushana. En [[jainismo/figuras/mahavira|Mahavira]] se explica la diferencia entre fecha de un manuscrito, composición del relato y época del personaje. [555, 556, 557]
+
 ## Fuentes
 
 - UNESCO. [Tradition of Vedic chanting](https://ich.unesco.org/en/RL/vedic-chanting-00062).
@@ -1888,3 +1896,6 @@ La distinción se desarrolla con el inventario de las tres cestas, los cinco nik
 552. [David Drewes, Early Mahayana, Oxford Bibliographies (2013; revisión 2021)](https://academic.oup.com/reference/62340/reference-article-abstract/554142072).
 553. [British Library, International Dunhuang Programme, Cave 17: the Library Cave](https://idp.bl.uk/learn/dunhuang/collection-items/cave-17-the-library-cave/).
 554. [BDK America, The Lotus Sutra, T 262, traducción Kubo y Yuyama](https://www.bdkamerica.org/product/the-lotus-sutra-revised-second-edition/).
+555. [JAINpedia, Sacred writings](https://jainpedia.org/article/themes/principles/sacred-writings/).
+556. [JAINpedia y Royal Asiatic Society, Kalpa-sūtra – section on Mahāvīra](https://jainpedia.org/manuscript/ras-todms34-049/).
+557. [JAINpedia, Writings on the universe](https://jainpedia.org/article/themes/principles/jain-universe/writings-on-the-universe/).

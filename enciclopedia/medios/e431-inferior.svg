@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="550" viewBox="0 0 1080 550" role="img" aria-labelledby="title desc"><title id="title">Siete niveles inferiores</title><desc id="desc">1 Ratnaprabha: Primera región; 2 Sharkaraprabha: Segunda región; 3 Valukaprabha: Tercera región; 4 Pankaprabha: Cuarta región; 5 Dhumaprabha: Quinta región; 6 Tamahprabha: Sexta región; 7 Mahatamahprabha: Séptima región</desc><rect width="1080" height="550" fill="#f5f3ed"/><rect width="1080" height="95" fill="#203d46"/>
+<text x="32" y="42" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="31" fill="#fff" font-weight="700">Siete niveles inferiores</text>
+<text x="32" y="73" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="19" fill="#d3e6e2">Graduación tradicional del sufrimiento</text>
+<rect x="50" y="108" width="975" height="45" rx="5" fill="#eadfca" stroke="#765c54" stroke-width="2"/>
+<text x="68" y="137" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="21" fill="#2d2726" font-weight="700">1 Ratnaprabha</text>
+<text x="790" y="136" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#2d2726">Primera región</text>
+<rect x="75" y="163" width="925" height="45" rx="5" fill="#e5cdb6" stroke="#765c54" stroke-width="2"/>
+<text x="93" y="192" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="21" fill="#2d2726" font-weight="700">2 Sharkaraprabha</text>
+<text x="782" y="191" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#2d2726">Segunda región</text>
+<rect x="100" y="218" width="875" height="45" rx="5" fill="#dab69e" stroke="#765c54" stroke-width="2"/>
+<text x="118" y="247" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="21" fill="#2d2726" font-weight="700">3 Valukaprabha</text>
+<text x="774" y="246" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#2d2726">Tercera región</text>
+<rect x="125" y="273" width="825" height="45" rx="5" fill="#c5a08b" stroke="#765c54" stroke-width="2"/>
+<text x="143" y="302" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="21" fill="#2d2726" font-weight="700">4 Pankaprabha</text>
+<text x="766" y="301" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#2d2726">Cuarta región</text>
+<rect x="150" y="328" width="775" height="45" rx="5" fill="#b98d7a" stroke="#765c54" stroke-width="2"/>
+<text x="168" y="357" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="21" fill="#2d2726" font-weight="700">5 Dhumaprabha</text>
+<text x="758" y="356" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#2d2726">Quinta región</text>
+<rect x="175" y="383" width="725" height="45" rx="5" fill="#ae7d70" stroke="#765c54" stroke-width="2"/>
+<text x="193" y="412" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="21" fill="#2d2726" font-weight="700">6 Tamahprabha</text>
+<text x="750" y="411" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#2d2726">Sexta región</text>
+<rect x="200" y="438" width="675" height="45" rx="5" fill="#95665c" stroke="#765c54" stroke-width="2"/>
+<text x="218" y="467" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="21" fill="#2d2726" font-weight="700">7 Mahatamahprabha</text>
+<text x="742" y="466" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#2d2726">Séptima región</text>
+<path d="M32 501H1048" stroke="#90a5a1"/>
+<text x="32" y="529" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#385451">Relitree · Elaboración propia</text>
+</svg>

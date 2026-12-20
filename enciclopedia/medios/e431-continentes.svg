@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="660" viewBox="0 0 1080 660" role="img" aria-labelledby="title desc"><title id="title">Los dos continentes y medio</title><desc id="desc">Jambudvipa: Continente central; Meru; Océano: Lavanoda; Dhatakikhanda: Segundo continente; Océano: Kalodadhi; Pushkaradvipa: Parte interior hasta Manushottara</desc><rect width="1080" height="660" fill="#f5f3ed"/><rect width="1080" height="95" fill="#203d46"/>
+<text x="32" y="42" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="31" fill="#fff" font-weight="700">Los dos continentes y medio</text>
+<text x="32" y="73" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="19" fill="#d3e6e2">Mapa esquemático del ámbito humano, no a escala</text>
+<circle cx="302" cy="350" r="230" fill="#a9c5a1" stroke="#203d46" stroke-width="1.5"/>
+<circle cx="302" cy="350" r="194" fill="#7cabc6" stroke="#203d46" stroke-width="1.5"/>
+<circle cx="302" cy="350" r="150" fill="#d4c591" stroke="#203d46" stroke-width="1.5"/>
+<circle cx="302" cy="350" r="105" fill="#7cabc6" stroke="#203d46" stroke-width="1.5"/>
+<circle cx="302" cy="350" r="64" fill="#e8c88c" stroke="#203d46" stroke-width="1.5"/>
+<circle cx="302" cy="350" r="13" fill="#a96c3a" stroke="#203d46"/>
+<text x="302" y="385" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="17" fill="#203d46" font-weight="700">Meru</text>
+<rect x="570" y="130" width="465" height="74" rx="5" fill="#fff" stroke="#90a5a1" stroke-width="2"/>
+<text x="586" y="157" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="22" fill="#203d46" font-weight="700">Jambudvipa</text>
+<text x="586" y="183" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="19" fill="#203d46">Continente central; Meru</text>
+<rect x="570" y="217" width="465" height="74" rx="5" fill="#fff" stroke="#90a5a1" stroke-width="2"/>
+<text x="586" y="244" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="22" fill="#203d46" font-weight="700">Océano</text>
+<text x="586" y="270" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="19" fill="#203d46">Lavanoda</text>
+<rect x="570" y="304" width="465" height="74" rx="5" fill="#fff" stroke="#90a5a1" stroke-width="2"/>
+<text x="586" y="331" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="22" fill="#203d46" font-weight="700">Dhatakikhanda</text>
+<text x="586" y="357" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="19" fill="#203d46">Segundo continente</text>
+<rect x="570" y="391" width="465" height="74" rx="5" fill="#fff" stroke="#90a5a1" stroke-width="2"/>
+<text x="586" y="418" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="22" fill="#203d46" font-weight="700">Océano</text>
+<text x="586" y="444" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="19" fill="#203d46">Kalodadhi</text>
+<rect x="570" y="478" width="465" height="74" rx="5" fill="#fff" stroke="#90a5a1" stroke-width="2"/>
+<text x="586" y="505" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="22" fill="#203d46" font-weight="700">Pushkaradvipa</text>
+<text x="586" y="531" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="19" fill="#203d46">Parte interior hasta Manushottara</text>
+<text x="302" y="594" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#203d46">Límite exterior: Manushottara (esquemático)</text>
+<path d="M32 611H1048" stroke="#90a5a1"/>
+<text x="32" y="639" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#385451">Relitree · Elaboración propia</text>
+</svg>

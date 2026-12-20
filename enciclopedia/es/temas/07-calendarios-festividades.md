@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 8187
+palabras: 8252
 fuentes:
   - "https://books.google.com/books?vid=ISBN0521438780"
   - "https://academic.oup.com/book/36659"
@@ -482,6 +482,9 @@ fuentes:
   - "https://www.un.org/es/observances/vesak-day"
   - "https://suttacentral.net/dn16/en/brahmali"
   - "https://www.cambridge.org/core/books/abs/buddha/stories-of-the-buddha/0077AAD1050ECE6DE523B011C54D6997"
+  - "https://jainpedia.org/article/themes/practices/festivals/paryusan/"
+  - "https://jainpedia.org/article/themes/practices/festivals/dasa-laksana-parvan/"
+  - "https://jainpedia.org/article/themes/practices/festivals/divali/"
 ---
 
 # Calendarios y festividades del mundo
@@ -1191,6 +1194,11 @@ Kabir Jayanti se celebra habitualmente en la luna llena de Jyeshtha. Las ramas d
 En muchas comunidades del [[budismo|budismo]] [[theravada|theravada]], Vesak conmemora nacimiento, despertar y parinirvana del Buda, según el cómputo de la luna llena del mes de Vesakha; la equivalencia civil depende de año y región. La resolución 54/115 de la ONU reconoce la observancia internacional. Las tradiciones de Asia oriental pueden separar celebraciones y las tibetanas tienen sus propios cómputos; también son relevantes el retiro de lluvias, las ofrendas de kathina y las peregrinaciones. No se convierte la fecha litúrgica tradicional en una datación histórica exacta de Gautama. [466, 467, 468, 469]
 
 [[budismo/fundamentos/vida-del-buda|La vida del Buda]] detalla la diferencia entre las cronologías del individuo histórico y la conmemoración litúrgica del nacimiento, despertar y parinirvana. El DN 16 relaciona la memoria de estos acontecimientos y la primera enseñanza con los lugares de peregrinación de Lumbini, Bodh Gaya, Sarnath y Kushinagar. Los calendarios pueden reunir o separar las fiestas; no se obtiene una fecha biográfica exacta de la fecha tradicional de Vesak. [469, 470, 471]
+
+## El calendario jainista
+
+Paryushana, de ocho días en el ámbito svetambara, y Dashalakshana, de diez días en el ámbito digambara, intensifican la observancia y la reflexión ética. Diwali conmemora en el jainismo el nirvana de Mahavira; Mahavir Jayanti, su nacimiento. La fecha gregoriana de las fiestas se mueve con el calendario lunisolar, y no permite fechar históricamente los episodios. [[jainismo|Jainismo]] y [[jainismo/figuras/mahavira|Mahavira]] desarrollan el significado de estas conmemoraciones. [472, 473, 474]
+
 ## Fuentes
 
 - U.S. Naval Observatory. [Introduction to Calendars](https://aa.usno.navy.mil/faq/calendars).
@@ -1692,3 +1700,6 @@ En muchas comunidades del [[budismo|budismo]] [[theravada|theravada]], Vesak con
 469. [Naciones Unidas, Día de Vesak, resolución 54/115 y observancia internacional](https://www.un.org/es/observances/vesak-day).
 470. [Mahāparinibbāna Sutta, DN 16, SuttaCentral](https://suttacentral.net/dn16/en/brahmali).
 471. [Philip C. Almond, Stories of the Buddha, The Buddha: Life and Afterlife Between East and West (Cambridge, 2023)](https://www.cambridge.org/core/books/abs/buddha/stories-of-the-buddha/0077AAD1050ECE6DE523B011C54D6997).
+472. [JAINpedia, Paryuṣaṇ](https://jainpedia.org/article/themes/practices/festivals/paryusan/).
+473. [JAINpedia, Daśa-lakṣaṇa-parvan](https://jainpedia.org/article/themes/practices/festivals/dasa-laksana-parvan/).
+474. [JAINpedia, Dīvālī](https://jainpedia.org/article/themes/practices/festivals/divali/).

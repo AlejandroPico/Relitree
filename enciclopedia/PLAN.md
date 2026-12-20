@@ -856,11 +856,14 @@ Las primeras entregas cubren los movimientos judíos modernos. Los Saduceos se s
 
 ## Fase E43 · Budismo y jainismo · Jainismo y conceptos
 
-- Jainismo (artículo principal)
-- Mahavira
-- Los veinticuatro tirthankaras
-- Cosmología jainista
-- Ahimsa y ascetismo jainista
+**Entrega 43.1.** Relitree 1.8.91. E43.1: artículo matriz de Jainismo y tres estudios internos completados (27.162 palabras de cuerpo, 68 figuras: 32 fotografías/reproducciones acreditadas, con 15 archivos documentales nuevos reutilizados según pertinencia, y 36 esquemas originales; 75 referencias acumuladas por artículo). Cuatro de doce entradas de E43 completadas; E42 conserva cinco de doce entradas completas y siete pendientes. Mantenimiento acumulativo de los seis temas E01.
+
+
+- [x] [Jainismo](es/religiones/jainismo.md). 11.008 palabras de cuerpo, 15 fotografías/reproducciones acreditadas, 12 esquemas y 27 referencias.
+- [x] [Mahavira](es/religiones/jainismo/figuras/mahavira.md). 5.108 palabras de cuerpo, 8 fotografías/reproducciones acreditadas, 5 esquemas y 17 referencias.
+- [x] [Los veinticuatro tirthankaras](es/religiones/jainismo/figuras/tirthankaras.md). 5.316 palabras de cuerpo, 7 fotografías/reproducciones acreditadas, 7 esquemas y 18 referencias.
+- [x] [Cosmología jainista](es/religiones/jainismo/doctrina/cosmologia.md). 5.730 palabras de cuerpo, 2 fotografías/reproducciones acreditadas, 12 esquemas y 13 referencias.
+- [ ] [Ahimsa y ascetismo jainista](es/religiones/jainismo/doctrina/ahimsa-ascetismo.md) — pendiente de desarrollar (≥ 5.000 palabras de cuerpo).
 - Vacuidad y no-yo
 - Meditación budista
 - El budismo tibetano y los dalái lamas
@@ -873,7 +876,7 @@ Las primeras entregas cubren los movimientos judíos modernos. Los Saduceos se s
 
 - Movimientos shramánicos (`sramana`)
 - Charvaka (`charvaka`)
-- Jainismo (`jainismo`)
+- [x] [Jainismo (`jainismo`)](es/religiones/jainismo.md) — ficha matriz desarrollada en E43.1; revisar coherencia acumulativa al llegar a E44.
 - Jainismo digambara (`digambara`)
 - Jainismo shvetambara (`svetambara`)
 - Sthanakvasi (`sthanakvasi`)
