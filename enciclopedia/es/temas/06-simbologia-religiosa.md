@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 10169
+palabras: 10225
 fuentes:
   - "https://academic.oup.com/book/50014/chapter-abstract/422709244"
   - "https://gretil.sub.uni-goettingen.de/gretil.htm"
@@ -601,6 +601,9 @@ fuentes:
   - "https://whc.unesco.org/en/list/1732/"
   - "https://whc.unesco.org/en/list/678/"
   - "https://whc.unesco.org/en/activities/322/"
+  - "https://cms.religion.vn/upload/documents/29_08_2023/dowload-2023-08-29-17-19-06.pdf"
+  - "https://www.chuagiacngo.com/sites/default/files/huong-dan/book_tnt/cac_he_phai_phat_giao_va_ton_giao_moi_tai_vung_nam_bo_-_final_24_12_2020.pdf"
+  - "https://hoahao.org/a3377/hoi-long-hoa"
 ---
 
 # Simbología religiosa comparada
@@ -1383,6 +1386,10 @@ La iconografía de Bodhidharma en China y Japón presenta un maestro cuya figura
 
 Yên Tử conserva una memoria religiosa ligada a Trần Nhân Tông y Trúc Lâm. El complejo con Vĩnh Nghiêm, Côn Sơn y Kiếp Bạc, inscrito en la Lista del Patrimonio Mundial en 2025, incluye paisajes y elementos arquitectónicos de fases diferentes. Una fotografía actual no documenta por sí sola el estado medieval de un monasterio. Las imágenes de Amitābha y los bodhisattvas tampoco identifican por sí solas su linaje. [586, 587, 588]
 
+### Bửu Sơn Kỳ Hương: sencillez y memoria
+
+La tradición del delta del Mekong conserva el uso de trần điều, tela de tono rojizo, en espacios de culto. El símbolo se interpreta en su contexto religioso, no como criterio visual universal de afiliación. Maitreya (Di Lặc) pertenece además a un patrimonio budista amplio; su asociación con Hội Long Hoa debe diferenciarse de otras devociones. [589, 590, 591]
+
 ## Fuentes
 
 - The Metropolitan Museum of Art. [The Art of South and Southeast Asia: A Resource for Educators](https://resources.metmuseum.org/resources/metpublications/pdf/The_Art_of_South_and_Southeast_Asia_A_Resource_for_Educators.pdf). Apartados de iconografía budista.
@@ -2041,3 +2048,9 @@ Yên Tử conserva una memoria religiosa ligada a Trần Nhân Tông y Trúc Lâ
 587. [UNESCO. Complex of Hué Monuments](https://whc.unesco.org/en/list/678/).
 
 588. [UNESCO. Complex of the Celestial Lady (Thien Mu), documentación de conservación](https://whc.unesco.org/en/activities/322/).
+
+589. [Comité Gubernamental de Asuntos Religiosos de Vietnam. Religions and Religious Policy in Vietnam (2023), pp. 52–54, estadísticas de diciembre de 2021](https://cms.religion.vn/upload/documents/29_08_2023/dowload-2023-08-29-17-19-06.pdf).
+
+590. [Các hệ phái Phật giáo và tôn giáo mới tại vùng Nam Bộ. Actas y estudios de tradición budista del sur de Vietnam, capítulo comparativo sobre Bửu Sơn Kỳ Hương y Tứ Ân Hiếu Nghĩa](https://www.chuagiacngo.com/sites/default/files/huong-dan/book_tnt/cac_he_phai_phat_giao_va_ton_giao_moi_tai_vung_nam_bo_-_final_24_12_2020.pdf).
+
+591. [Bửu Sơn Kỳ Hương: Hội Long Hoa. Publicación de tradición Hòa Hảo, fuente confesional comparativa](https://hoahao.org/a3377/hoi-long-hoa).

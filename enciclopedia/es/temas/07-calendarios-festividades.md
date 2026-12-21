@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 9705
+palabras: 9771
 fuentes:
   - "https://books.google.com/books?vid=ISBN0521438780"
   - "https://academic.oup.com/book/36659"
@@ -529,6 +529,9 @@ fuentes:
   - "https://ddmspanish.ddm.org.tw/portal_c4.php"
   - "https://uhpress.hawaii.edu/title/the-buddha-side-gender-power-and-buddhist-practice-in-vietnam/"
   - "https://religion.vn/religious-life-and-style/custom-of-worshipping-full-moon-days-in-folk-culture-post05q0QpAnZ8.html"
+  - "https://uhpress.hawaii.edu/title/goddess-on-the-rise-pilgrimage-and-popular-religion-in-vietnam/"
+  - "https://ich.unesco.org/en/decisions/19.COM/7.B.16"
+  - "https://angiang.nssc.gov.vn/le-gio-duc-phat-thay-tay-an-doan-minh-huyen-tai-chua-tay/"
 ---
 
 # Calendarios y festividades del mundo
@@ -1319,6 +1322,10 @@ La meditación, las recitaciones y las conmemoraciones de patriarcas pueden coex
 
 La celebración de Phật Đản se relaciona con la luna llena del cuarto mes lunar, y Vu Lan, vinculada a la gratitud familiar y dedicación de méritos, con la del séptimo. Las fechas gregorianas cambian con el calendario. Son observancias budistas de amplio alcance vietnamita, no festividades exclusivas de Thiền. Los retiros y conmemoraciones de los linajes tienen además calendarios institucionales propios. [517, 518]
 
+### Conmemoración de Phật Thầy Tây An
+
+Las conmemoraciones del fundador de [[buu-son|Bửu Sơn Kỳ Hương]], entre ellas la memoria de su fallecimiento en Tây An, se relacionan con establecimientos y tradiciones locales. No equivalen al festival de Bà Chúa Xứ del monte Sam (patrimonio de UNESCO desde 2024), aunque ambos se sitúen en un paisaje de peregrinación del sur vietnamita. Las fechas lunares no se trasladan automáticamente a un mismo día gregoriano. [519, 520, 521]
+
 ## Fuentes
 
 - U.S. Naval Observatory. [Introduction to Calendars](https://aa.usno.navy.mil/faq/calendars).
@@ -1892,3 +1899,9 @@ La celebración de Phật Đản se relaciona con la luna llena del cuarto mes l
 517. [Alexander Soucy. The Buddha Side: Gender, Power, and Buddhist Practice in Vietnam. University of Hawai‘i Press, 2012](https://uhpress.hawaii.edu/title/the-buddha-side-gender-power-and-buddhist-practice-in-vietnam/).
 
 518. [Vietnam Government Committee for Religious Affairs. Custom of worshipping full-moon days in folk culture](https://religion.vn/religious-life-and-style/custom-of-worshipping-full-moon-days-in-folk-culture-post05q0QpAnZ8.html).
+
+519. [Philip Taylor. Goddess on the Rise: Pilgrimage and Popular Religion in Vietnam. University of Hawai‘i Press, 2004](https://uhpress.hawaii.edu/title/goddess-on-the-rise-pilgrimage-and-popular-religion-in-vietnam/).
+
+520. [UNESCO. Festival de Bà Chúa Xứ en el monte Sam, decisión 19.COM 7.B.16 (2024); patrimonio regional distinto de la tradición objeto de la ficha](https://ich.unesco.org/en/decisions/19.COM/7.B.16).
+
+521. [NSSC An Giang. Lễ giỗ Đức Phật Thầy Tây An Đoàn Minh Huyên tại chùa Tây An, documentación local de la conmemoración](https://angiang.nssc.gov.vn/le-gio-duc-phat-thay-tay-an-doan-minh-huyen-tai-chua-tay/).

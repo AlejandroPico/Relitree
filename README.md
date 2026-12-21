@@ -1,5 +1,9 @@
 # Relitree
 
+**Versión 1.8.111**
+
+E46.1a: Bửu Sơn Kỳ Hương completado (10.891 palabras de cuerpo, 14 figuras: 2 reproducciones acreditadas reutilizadas como contexto comparativo y 12 esquemas originales; 21 fuentes). E46 alcanza una de doce entradas completas; quedan once. Revisión acumulativa de E01 (05, 06, 07, 08, 09 y 10), Budismo, Budismo mahayana y Budismo vietnamita (thiền). Se distinguen la fundación de 1849, las cuatro gratitudes, Hội Long Hoa, la diversidad de tradiciones del delta y el dato administrativo de diciembre de 2021, sin sumar las poblaciones de corrientes relacionadas. Las fuentes patrimoniales y documentales nuevas se enlazan; no se incorporan archivos fotográficos nuevos. Se conserva el pendiente específico de fotografía documental de E40.1. Siguiente: Hòa Hảo (E46.1b).
+
 **Versión 1.8.110**
 
 E45.6b: Budismo vietnamita (thiền) completado (11.223 palabras de cuerpo, 16 figuras: 4 fotografías/reproducciones acreditadas reutilizadas, 12 esquemas originales; 30 fuentes). E45 queda completa: doce de doce entradas desarrolladas, sin fichas pendientes de esta fase. Revisión acumulativa de E01 (05, 06, 07, 08, 09 y 10), Budismo, Budismo mahayana, Budismo chino, Budismo chan, Tierra Pura, Theravada del Sudeste Asiático y el estudio histórico de Zen y koans (E43). Se distinguen los primeros contactos budistas, las genealogías tradicionales, Trúc Lâm y el patrimonio de Yên Tử, la renovación de Thích Thanh Từ, Thích Nhất Hạnh y las diásporas. Se conservan las definiciones no equivalentes del censo de 2019 y la encuesta de Pew de 2024, sin estimar una afiliación específica de Thiền. Se enlazan nuevas fichas documentales institucionales de UNESCO y del patrimonio xilográfico, sin incorporar archivos fotográficos nuevos por falta de conexión de descarga. Se conserva el pendiente específico de fotografía documental de E40.1. E42, E43 y E44 siguen cerradas. Próxima fase: E46.

@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 10238
+palabras: 10298
 fuentes:
   - "https://fid4sa-repository.ub.uni-heidelberg.de/110/1/VedicCanon_1997.pdf"
   - "https://ich.unesco.org/en/RL/vedic-chanting-00062"
@@ -754,6 +754,9 @@ fuentes:
   - "https://doi.org/10.1093/oxfordhb/9780199362387.013.11"
   - "https://uhpress.hawaii.edu/title/zen-conquests-buddhist-transformations-in-contemporary-vietnam/"
   - "https://www.mdpi.com/2077-1444/15/3/352"
+  - "https://hhtai.scholars.harvard.edu/publications/millenarianism-and-peasant-politics-vietnam"
+  - "https://uwapress.uw.edu/book/9780295991993/quagmire/"
+  - "https://vjol.info.vn/khxh/en/article/view/45208/"
 ---
 
 # Historia del estudio de las religiones
@@ -1551,6 +1554,10 @@ La reconstrucción del Chan temprano distingue la fecha de las personas de la co
 ### Thiền y la historiografía de las tradiciones vietnamitas
 
 El análisis de Cuong Tu Nguyen del Thiền Uyển Tập Anh distingue la construcción de genealogías medievales y la documentación sobre personas de épocas anteriores. Alexander Soucy estudia la práctica contemporánea y las iniciativas de renovación de Trúc Lâm vinculadas a la modernidad budista global. Ambas perspectivas permiten evitar que una genealogía religiosa o una identidad moderna se proyecte retrospectivamente sobre todo el budismo vietnamita. [732, 733, 734, 735]
+
+### Milenarismo y sociedad del delta del Mekong
+
+La obra de Hue-Tam Ho Tai permite estudiar Bửu Sơn Kỳ Hương y los movimientos relacionados en la historia campesina del sur vietnamita. La documentación local y las investigaciones contemporáneas distinguen la figura fundadora de Đoàn Minh Huyên, las variantes regionales y los desarrollos posteriores. Las esperanzas de renovación y los compromisos de gratitud no identifican una única organización política. [736, 737, 738]
 
 ## Fuentes
 
@@ -2370,3 +2377,9 @@ El análisis de Cuong Tu Nguyen del Thiền Uyển Tập Anh distingue la constr
 734. [Alexander Soucy. Zen Conquests: Buddhist Transformations in Contemporary Vietnam. University of Hawai‘i Press, 2022](https://uhpress.hawaii.edu/title/zen-conquests-buddhist-transformations-in-contemporary-vietnam/).
 
 735. [(Re-)invented Chan Lineage, Unique Vietnamese Meditation School, or Both? Thích Thanh Từ’s “Revived” Trúc Lâm Tradition of Thiền Tông. Religions, 2024](https://www.mdpi.com/2077-1444/15/3/352).
+
+736. [Hue-Tam Ho Tai. Millenarianism and Peasant Politics in Vietnam. 1983, registro de la autora, Harvard University](https://hhtai.scholars.harvard.edu/publications/millenarianism-and-peasant-politics-vietnam).
+
+737. [David Andrew Biggs. Quagmire: Nation-Building and Nature in the Mekong Delta. University of Washington Press](https://uwapress.uw.edu/book/9780295991993/quagmire/).
+
+738. [Nguyễn Trung Hiếu y Mai Thị Minh Thy. Preliminary Research on Bửu Sơn Kỳ Hương Religion in Việt Nam’s Southwestern Region. Tạp chí Khoa học Xã hội, 2019](https://vjol.info.vn/khxh/en/article/view/45208/).

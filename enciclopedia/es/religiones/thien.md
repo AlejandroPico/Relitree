@@ -1,7 +1,7 @@
 ---
 estado: completo
 fase: E45
-palabras: 11223
+palabras: 11290
 ficha_resumen: {"Ámbito":"Vietnam y diásporas internacionales","Cronología":"Budismo temprano en el delta del río Rojo; linajes medievales; renovaciones modernas","Tipo":"Familia de tradiciones Mahāyāna de meditación, no conjunto de todo el budismo vietnamita","Maestros":"Khương Tăng Hội (antecedente), Trần Nhân Tông, Thích Thanh Từ, Thích Nhất Hạnh","Linajes":"Vinītaruci, Vô Ngôn Thông, Thảo Đường (tradicionales); Trúc Lâm y Lâm Tế","Textos":"Thiền Uyển Tập Anh, patrimonio Hán-Nôm y enseñanzas modernas","Demografía":"Sin desglose fiable de Thiền; censo y encuesta nacionales no equivalentes"}
 fuentes:
   - "https://doi.org/10.1093/obo/9780195393521-0015"
@@ -34,6 +34,9 @@ fuentes:
   - "https://www.mdpi.com/2077-1444/15/3/352"
   - "https://so03.tci-thaijo.org/index.php/ibsc/article/download/284895/187717/1240973"
   - "https://chuahue.vn/en/kham-pha/nhan-vat"
+  - "https://religion.vn/religious-life-and-style/buu-son-ky-huong-faith-in-vietnam-south-post81nP5E3R34.html"
+  - "https://cms.religion.vn/upload/documents/29_08_2023/dowload-2023-08-29-17-19-06.pdf"
+  - "https://chuagiacngo.com/sites/default/files/huong-dan/book_tnt/phat_giao_vung_mekong_y_thuc_moi_truong.pdf"
 ---
 # Budismo vietnamita (thiền)
 
@@ -487,6 +490,10 @@ Para evitar una falsa precisión demográfica, se conserva la ausencia de una es
   <figcaption>Medición de la religión en Vietnam. Porcentajes de universos y métodos diferentes; ninguno estima Thiền. Esquema original de Relitree.</figcaption>
 </figure>
 
+### Bửu Sơn Kỳ Hương y las corrientes del sur vietnamita
+
+La formación de [[buu-son|Bửu Sơn Kỳ Hương]] en 1849 se explica en el paisaje del delta del Mekong y en relación con la enseñanza de Đoàn Minh Huyên. Sus prácticas laicas y las cuatro gratitudes integran elementos de origen budista y de ética vietnamita. No se debe identificar esta tradición con una casa de Thiền ni incluir automáticamente a sus seguidores en otras cifras de afiliación budista. [31, 32, 1, 33]
+
 ## Fuentes
 
 1. [Elise Anne DeVido. Buddhism in Vietnam. Oxford Bibliographies, 2012](https://doi.org/10.1093/obo/9780195393521-0015).
@@ -548,3 +555,9 @@ Para evitar una falsa precisión demográfica, se conserva la ausencia de una es
 29. [Estudio de Tuệ Trung Thượng Sĩ y Trúc Lâm. Journal of International Buddhist Studies College, 2025](https://so03.tci-thaijo.org/index.php/ibsc/article/download/284895/187717/1240973).
 
 30. [ChuaHue. Hue Buddhist figure: Zen Master Lieu Quan, descripción patrimonial y religiosa local](https://chuahue.vn/en/kham-pha/nhan-vat).
+
+31. [Comité Gubernamental de Asuntos Religiosos de Vietnam. Buu Son Ky Huong Faith in Vietnam South (2019), descripción institucional](https://religion.vn/religious-life-and-style/buu-son-ky-huong-faith-in-vietnam-south-post81nP5E3R34.html).
+
+32. [Comité Gubernamental de Asuntos Religiosos de Vietnam. Religions and Religious Policy in Vietnam (2023), pp. 52–54, estadísticas de diciembre de 2021](https://cms.religion.vn/upload/documents/29_08_2023/dowload-2023-08-29-17-19-06.pdf).
+
+33. [Phật giáo vùng Mê-kông: ý thức môi trường. Estudio de Nguyễn Thoại Linh sobre la dimensión budista de nuevos movimientos religiosos del delta](https://chuagiacngo.com/sites/default/files/huong-dan/book_tnt/phat_giao_vung_mekong_y_thuc_moi_truong.pdf).

@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 9860
+palabras: 9920
 fuentes:
   - "https://www.pewresearch.org/religion/2025/06/09/hindu-population-change/"
   - "https://pluralism.org/hinduism"
@@ -608,6 +608,7 @@ fuentes:
   - "https://doi.org/10.1093/oxfordhb/9780199935420.013.006"
   - "https://www.pewresearch.org/religion/2024/06/17/religion-and-spirituality-in-east-asian-societies/"
   - "https://2021-2025.state.gov/reports/2022-report-on-international-religious-freedom/vietnam/"
+  - "https://cms.religion.vn/upload/documents/29_08_2023/dowload-2023-08-29-17-19-06.pdf"
 ---
 
 # Mapa religioso actual: demografía y tendencias
@@ -1372,6 +1373,10 @@ El [[chan|budismo chan]] posee diversas genealogías y programas de práctica. L
 
 El censo vietnamita de 2019 registraba alrededor del 5 % de la población como budista, según el resumen del informe estadounidense de 2022; Pew (2024) encontró un 38 % de adultos que se identificaban como budistas. Los sistemas de medición y universos son distintos, por lo que la diferencia no prueba un crecimiento y ninguno ofrece un recuento de Thiền. Se conserva la ausencia de cifra específica fiable de este linaje. [590, 553, 591]
 
+### Bửu Sơn Kỳ Hương: dato administrativo fechado
+
+El libro blanco vietnamita de 2023 recoge aproximadamente 10.000 adherentes de Bửu Sơn Kỳ Hương en diciembre de 2021 y ocho lugares con registro de actividad. Esta cifra no representa una estimación mundial actual ni agrega a los fieles de Hòa Hảo y Tứ Ân Hiếu Nghĩa. Las encuestas de identidad religiosa y los registros administrativos miden fenómenos distintos. [592, 590]
+
 ## Fuentes
 
 - Conrad Hackett y colaboradores. [How the Global Religious Landscape Changed From 2010 to 2020](https://www.pewresearch.org/religion/2025/06/09/how-the-global-religious-landscape-changed-from-2010-to-2020/). Pew Research Center, 2025.
@@ -2020,3 +2025,5 @@ El censo vietnamita de 2019 registraba alrededor del 5 % de la población como b
 590. [Pew Research Center. Religion and Spirituality in East Asian Societies, 2024](https://www.pewresearch.org/religion/2024/06/17/religion-and-spirituality-in-east-asian-societies/).
 
 591. [U.S. Department of State. 2022 Report on International Religious Freedom: Vietnam, datos del censo de 2019](https://2021-2025.state.gov/reports/2022-report-on-international-religious-freedom/vietnam/).
+
+592. [Comité Gubernamental de Asuntos Religiosos de Vietnam. Religions and Religious Policy in Vietnam (2023), pp. 52–54, estadísticas de diciembre de 2021](https://cms.religion.vn/upload/documents/29_08_2023/dowload-2023-08-29-17-19-06.pdf).

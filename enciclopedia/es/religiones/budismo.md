@@ -1,7 +1,7 @@
 ---
 estado: completo
 fase: E42
-palabras: 18260
+palabras: 18322
 titulo_indice: Budismo
 ficha_resumen: {"Cronología":"Desde aproximadamente 450 a. C.; actividad de Gautama","Origen":"Norte del subcontinente indio; medio shramánico","Enseñanzas":"Cuatro nobles verdades, sendero óctuple, karma, no-yo y liberación","Textos":"Canon pali, colecciones chinas y tibetanas, sutras y tratados","Tradiciones":"Theravada, mahayana y vajrayana; linajes y escuelas diversos","Comunidades":"Sangha monástica y laica; redes internacionales","Población":"324 millones de afiliados estimados en 2020 (Pew, 2025)"}
 fuentes:
@@ -123,6 +123,10 @@ fuentes:
   - "https://whc.unesco.org/en/list/1732/"
   - "https://uhpress.hawaii.edu/title/zen-conquests-buddhist-transformations-in-contemporary-vietnam/"
   - "https://plumvillage.org/about/thich-nhat-hanh/biography"
+  - "https://religion.vn/religious-life-and-style/buu-son-ky-huong-faith-in-vietnam-south-post81nP5E3R34.html"
+  - "https://cms.religion.vn/upload/documents/29_08_2023/dowload-2023-08-29-17-19-06.pdf"
+  - "https://hhtai.scholars.harvard.edu/publications/millenarianism-and-peasant-politics-vietnam"
+  - "https://vjol.info.vn/khxh/en/article/view/45208/"
 ---
 
 # Budismo
@@ -839,6 +843,10 @@ La ficha [[chan|Budismo chan]] sigue la formación de los primeros círculos de 
 
 La ficha [[thien|Budismo vietnamita (thiền)]] distingue los primeros contactos budistas del delta del río Rojo de las genealogías medievales, la formación de Trúc Lâm y las renovaciones modernas vinculadas a Thích Thanh Từ y Thích Nhất Hạnh. Su historia se desarrolla dentro del Mahāyāna vietnamita y de las relaciones de recepción de Chan, no como una clasificación exclusiva de todos los budistas de Vietnam. [114, 115, 116, 117, 118]
 
+### Bửu Sơn Kỳ Hương y la práctica religiosa laica
+
+La ficha [[buu-son|Bửu Sơn Kỳ Hương]] desarrolla una tradición surgida en el sur vietnamita en 1849, vinculada a Đoàn Minh Huyên. Su enseñanza articula los refugios y preceptos budistas, el cultivo de la persona, las cuatro gratitudes y expectativas de renovación. La cercanía doctrinal a Hòa Hảo y Tứ Ân Hiếu Nghĩa no equivale a una única administración de centros y seguidores. [119, 120, 121, 122]
+
 ## Fuentes
 
 1. [Rupert Gethin, The Foundations of Buddhism (Oxford, 1998), referencia bibliográfica Stanford](https://buddhiststudies.stanford.edu/book-3).
@@ -1012,3 +1020,11 @@ La ficha [[thien|Budismo vietnamita (thiền)]] distingue los primeros contactos
 117. [Alexander Soucy. Zen Conquests: Buddhist Transformations in Contemporary Vietnam. University of Hawai‘i Press, 2022](https://uhpress.hawaii.edu/title/zen-conquests-buddhist-transformations-in-contemporary-vietnam/).
 
 118. [Plum Village. The Life Story of Thich Nhat Hanh, biografía institucional](https://plumvillage.org/about/thich-nhat-hanh/biography).
+
+119. [Comité Gubernamental de Asuntos Religiosos de Vietnam. Buu Son Ky Huong Faith in Vietnam South (2019), descripción institucional](https://religion.vn/religious-life-and-style/buu-son-ky-huong-faith-in-vietnam-south-post81nP5E3R34.html).
+
+120. [Comité Gubernamental de Asuntos Religiosos de Vietnam. Religions and Religious Policy in Vietnam (2023), pp. 52–54, estadísticas de diciembre de 2021](https://cms.religion.vn/upload/documents/29_08_2023/dowload-2023-08-29-17-19-06.pdf).
+
+121. [Hue-Tam Ho Tai. Millenarianism and Peasant Politics in Vietnam. 1983, registro de la autora, Harvard University](https://hhtai.scholars.harvard.edu/publications/millenarianism-and-peasant-politics-vietnam).
+
+122. [Nguyễn Trung Hiếu y Mai Thị Minh Thy. Preliminary Research on Bửu Sơn Kỳ Hương Religion in Việt Nam’s Southwestern Region. Tạp chí Khoa học Xã hội, 2019](https://vjol.info.vn/khxh/en/article/view/45208/).

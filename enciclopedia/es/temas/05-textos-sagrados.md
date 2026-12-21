@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 10732
+palabras: 10787
 fuentes:
   - "https://obnb.uk/p16707532-the-rigveda-the-earliest-religious-poetry-of-india"
   - "https://fid4sa-repository.ub.uni-heidelberg.de/110/1/VedicCanon_1997.pdf"
@@ -650,6 +650,10 @@ fuentes:
   - "https://doi.org/10.1093/obo/9780195393521-0015"
   - "https://search.worldcat.org/title/Zen-in-medieval-Vietnam-%3A-a-study-and-translation-of-the-Thien-uyen-tap-anh/oclc/48138476"
   - "https://www.mowcapunesco.org/register/woodblocks-at-vinh-nghiem-pagoda-bac-giang-province/"
+  - "https://religion.vn/religious-life-and-style/buu-son-ky-huong-faith-in-vietnam-south-post81nP5E3R34.html"
+  - "https://cms.religion.vn/upload/documents/29_08_2023/dowload-2023-08-29-17-19-06.pdf"
+  - "https://dongthap.gov.vn/chi-tiet-bai-viet-nvls?id=6735784"
+  - "https://vnforb.org/wp-content/uploads/sites/5/2024/04/HOAHAO-BUDDHISM-by-NGUYEN-LONG-THANH-NAM.pdf"
 ---
 
 # Textos sagrados del mundo comparados
@@ -1468,6 +1472,10 @@ El [[chan|budismo chan]] utiliza textos mahayana de circulación amplia y obras 
 
 La recopilación medieval Thiền Uyển Tập Anh transmite genealogías y vidas de maestros mediante un género emparentado con los registros chinos de transmisión. Su datación no equivale a la de cada biografía. En Vĩnh Nghiêm se conservan matrices xilográficas de 1871–1932, reconocidas en el registro regional de Memoria del Mundo, relativas a textos budistas y Trúc Lâm; las escrituras Hán y Nôm forman parte de un patrimonio literario que no se reduce a la meditación. [635, 636, 637]
 
+### La transmisión religiosa de Bửu Sơn Kỳ Hương
+
+El movimiento de Đoàn Minh Huyên desarrolló una enseñanza orientada a la población laica del delta. Los relatos acerca del fundador, los signos de vinculación llamados lòng phái y las formulaciones de tu nhân học Phật son materiales históricamente distintos del canon budista. Deben distinguirse de los textos propios de movimientos posteriores como Hòa Hảo. [638, 639, 640, 641]
+
 ## Fuentes
 
 - UNESCO. [Tradition of Vedic chanting](https://ich.unesco.org/en/RL/vedic-chanting-00062).
@@ -2178,3 +2186,11 @@ La recopilación medieval Thiền Uyển Tập Anh transmite genealogías y vida
 636. [Cuong Tu Nguyen. Zen in Medieval Vietnam: A Study and Translation of the Thiền Uyển Tập Anh. University of Hawai‘i Press, 1997](https://search.worldcat.org/title/Zen-in-medieval-Vietnam-%3A-a-study-and-translation-of-the-Thien-uyen-tap-anh/oclc/48138476).
 
 637. [Memory of the World Committee for Asia and the Pacific. Woodblocks at Vinh Nghiem Pagoda, Bac Giang Province (2012)](https://www.mowcapunesco.org/register/woodblocks-at-vinh-nghiem-pagoda-bac-giang-province/).
+
+638. [Comité Gubernamental de Asuntos Religiosos de Vietnam. Buu Son Ky Huong Faith in Vietnam South (2019), descripción institucional](https://religion.vn/religious-life-and-style/buu-son-ky-huong-faith-in-vietnam-south-post81nP5E3R34.html).
+
+639. [Comité Gubernamental de Asuntos Religiosos de Vietnam. Religions and Religious Policy in Vietnam (2023), pp. 52–54, estadísticas de diciembre de 2021](https://cms.religion.vn/upload/documents/29_08_2023/dowload-2023-08-29-17-19-06.pdf).
+
+640. [Provincia de Đồng Tháp. Reseña biográfica de Đoàn Minh Huyên, patrimonio local](https://dongthap.gov.vn/chi-tiet-bai-viet-nvls?id=6735784).
+
+641. [Nguyễn Long Thành Nam. Hòa Hảo Buddhism in the Course of Vietnam’s National History, narración confesional retrospectiva](https://vnforb.org/wp-content/uploads/sites/5/2024/04/HOAHAO-BUDDHISM-by-NGUYEN-LONG-THANH-NAM.pdf).

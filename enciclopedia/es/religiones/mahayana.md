@@ -1,7 +1,7 @@
 ---
 estado: completo
 fase: E45
-palabras: 10527
+palabras: 10579
 ficha_resumen: {"Ámbito":"India histórica, Asia oriental, Himalaya y redes internacionales","Cronología":"Documentación desde los primeros siglos de nuestra era","Tipo":"Familia de tradiciones budistas","Ideal":"Camino del bodhisattva y aspiración a la budeidad","Textos":"Sutras mahayana, tratados y comentarios","Filosofías":"Madhyamaka, Yogācāra y desarrollos regionales","Demografía":"Sin recuento universal desglosado por escuela"}
 fuentes:
   - "https://doi.org/10.1093/obo/9780195393521-0145"
@@ -47,6 +47,10 @@ fuentes:
   - "https://whc.unesco.org/en/list/1732/"
   - "https://doi.org/10.1093/oxfordhb/9780199362387.013.11"
   - "https://plumvillage.org/community/order-of-interbeing"
+  - "https://religion.vn/religious-life-and-style/buu-son-ky-huong-faith-in-vietnam-south-post81nP5E3R34.html"
+  - "https://cms.religion.vn/upload/documents/29_08_2023/dowload-2023-08-29-17-19-06.pdf"
+  - "https://www.chuagiacngo.com/sites/default/files/huong-dan/book_tnt/cac_he_phai_phat_giao_va_ton_giao_moi_tai_vung_nam_bo_-_final_24_12_2020.pdf"
+  - "https://uhpress.hawaii.edu/title/chinese-pure-land-buddhism-understanding-a-tradition-of-practice/?attribute_pa_format=paperback"
 ---
 # Budismo mahayana
 
@@ -461,6 +465,10 @@ La tradición [[chan|Chan]] interpreta la relación entre práctica y despertar 
 
 El [[thien|Thiền vietnamita]] examina el encuentro de tradiciones mahayana de transmisión china con el patrimonio religioso y político vietnamita, la formación de Trúc Lâm en época Trần y las reelaboraciones modernas. El ideal del bodhisattva informa asimismo propuestas de acción social como la Orden del Interser. La devoción de Tierra Pura, el entrenamiento meditativo y la disciplina pueden coexistir en un templo. [40, 41, 42, 43]
 
+### Una tradición de cultivo laico en el Mekong
+
+Bửu Sơn Kỳ Hương combina elementos de formación moral de raíz budista y prácticas laicas del sur de Vietnam. El recuerdo de Amitābha y las expectativas relacionadas con Maitreya tienen funciones diferentes en su repertorio. La [[buu-son|ficha monográfica]] presenta las cuatro gratitudes sin equiparar el movimiento a una orden monástica mahayana histórica. [44, 45, 46, 47]
+
 ## Fuentes
 
 1. [David Drewes, Early Mahayana, Oxford Bibliographies in Buddhism](https://doi.org/10.1093/obo/9780195393521-0145).
@@ -548,3 +556,11 @@ El [[thien|Thiền vietnamita]] examina el encuentro de tradiciones mahayana de 
 42. [Alexander Soucy. Contemporary Vietnamese Buddhism. Oxford Handbook, 2016](https://doi.org/10.1093/oxfordhb/9780199362387.013.11).
 
 43. [Plum Village. The Order of Interbeing, autodescripción institucional](https://plumvillage.org/community/order-of-interbeing).
+
+44. [Comité Gubernamental de Asuntos Religiosos de Vietnam. Buu Son Ky Huong Faith in Vietnam South (2019), descripción institucional](https://religion.vn/religious-life-and-style/buu-son-ky-huong-faith-in-vietnam-south-post81nP5E3R34.html).
+
+45. [Comité Gubernamental de Asuntos Religiosos de Vietnam. Religions and Religious Policy in Vietnam (2023), pp. 52–54, estadísticas de diciembre de 2021](https://cms.religion.vn/upload/documents/29_08_2023/dowload-2023-08-29-17-19-06.pdf).
+
+46. [Các hệ phái Phật giáo và tôn giáo mới tại vùng Nam Bộ. Actas y estudios de tradición budista del sur de Vietnam, capítulo comparativo sobre Bửu Sơn Kỳ Hương y Tứ Ân Hiếu Nghĩa](https://www.chuagiacngo.com/sites/default/files/huong-dan/book_tnt/cac_he_phai_phat_giao_va_ton_giao_moi_tai_vung_nam_bo_-_final_24_12_2020.pdf).
+
+47. [Charles B. Jones. Chinese Pure Land Buddhism: Understanding a Tradition of Practice. University of Hawai‘i Press, 2019](https://uhpress.hawaii.edu/title/chinese-pure-land-buddhism-understanding-a-tradition-of-practice/?attribute_pa_format=paperback).

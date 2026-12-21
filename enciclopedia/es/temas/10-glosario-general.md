@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 10247
+palabras: 10310
 fuentes:
   - "https://fid4sa-repository.ub.uni-heidelberg.de/110/1/VedicCanon_1997.pdf"
   - "https://vedicheritage.gov.in/introduction/"
@@ -699,6 +699,9 @@ fuentes:
   - "https://whc.unesco.org/en/list/1732/"
   - "https://uhpress.hawaii.edu/title/zen-conquests-buddhist-transformations-in-contemporary-vietnam/"
   - "https://plumvillage.org/community/order-of-interbeing"
+  - "https://religion.vn/religious-life-and-style/buu-son-ky-huong-faith-in-vietnam-south-post81nP5E3R34.html"
+  - "https://cms.religion.vn/upload/documents/29_08_2023/dowload-2023-08-29-17-19-06.pdf"
+  - "https://hoahao.org/a3377/hoi-long-hoa"
 ---
 
 # Glosario general
@@ -1627,6 +1630,10 @@ Chan (chán, 禪) procede de la transliteración china de dhyāna, meditación. 
 
 Thiền es la lectura vietnamita del carácter chino 禪 y, según contexto, meditación o tradición de transmisión. Trúc Lâm significa bosque de bambú y nombra una corriente vinculada a la dinastía Trần; chùa designa un templo o pagoda, thiền viện un centro de práctica meditativa y niệm Phật el recuerdo del Buda. Tiếp Hiện es el nombre vietnamita de la Orden del Interser, fundada en 1966. [677, 678, 679, 680, 612]
 
+### Tu nhân học Phật, Tứ ân y Hội Long Hoa
+
+Tu nhân học Phật designa el cultivo de la persona y aprendizaje del Buda; Tứ ân, las cuatro grandes gratitudes (familia y antepasados, país, Tres Joyas, humanidad, en su formulación posterior); Hội Long Hoa, la Asamblea de la Flor del Dragón, imagen de renovación religiosa relacionada con Maitreya. Son conceptos importantes para Bửu Sơn Kỳ Hương y corrientes afines del sur de Vietnam. [681, 682, 683]
+
 ## Fuentes
 
 - Relitree. [Guía para agentes y colaboradores](https://github.com/AlejandroPico/Relitree/blob/main/agentes.md).
@@ -2386,3 +2393,9 @@ Thiền es la lectura vietnamita del carácter chino 禪 y, según contexto, med
 679. [Alexander Soucy. Zen Conquests: Buddhist Transformations in Contemporary Vietnam. University of Hawai‘i Press, 2022](https://uhpress.hawaii.edu/title/zen-conquests-buddhist-transformations-in-contemporary-vietnam/).
 
 680. [Plum Village. The Order of Interbeing, autodescripción institucional](https://plumvillage.org/community/order-of-interbeing).
+
+681. [Comité Gubernamental de Asuntos Religiosos de Vietnam. Buu Son Ky Huong Faith in Vietnam South (2019), descripción institucional](https://religion.vn/religious-life-and-style/buu-son-ky-huong-faith-in-vietnam-south-post81nP5E3R34.html).
+
+682. [Comité Gubernamental de Asuntos Religiosos de Vietnam. Religions and Religious Policy in Vietnam (2023), pp. 52–54, estadísticas de diciembre de 2021](https://cms.religion.vn/upload/documents/29_08_2023/dowload-2023-08-29-17-19-06.pdf).
+
+683. [Bửu Sơn Kỳ Hương: Hội Long Hoa. Publicación de tradición Hòa Hảo, fuente confesional comparativa](https://hoahao.org/a3377/hoi-long-hoa).

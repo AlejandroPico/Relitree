@@ -847,7 +847,7 @@ Las primeras entregas cubren los movimientos judíos modernos. Los Saduceos se s
 **Entrega 42.1.** Relitree 1.8.89. E42.1: artículo matriz Budismo por épocas, 16.932 palabras de cuerpo, 46 figuras (25 fotografías y reproducciones acreditadas, 21 esquemas originales) y 61 referencias bibliográficas. Una de doce entradas de E42 completada. Once estudios internos en borrador, organizados bajo el índice de Budismo y con mínimo previsto de 5.000 palabras de cuerpo. Mantenimiento de los seis temas comparativos E01 y de las fichas de hinduismo y movimientos shramánicos. Pendiente específico anterior de fotografía documental de E40.1.
 
 
-- [x] [Budismo (artículo principal, por épocas)](es/religiones/budismo.md). 18.260 palabras de cuerpo (tras actualizar las remisiones en E45.6b), 25 fotografías y reproducciones acreditadas y 21 esquemas originales.
+- [x] [Budismo (artículo principal, por épocas)](es/religiones/budismo.md). 18.322 palabras de cuerpo (tras actualizar las remisiones en E46.1a), 25 fotografías y reproducciones acreditadas y 21 esquemas originales.
 - [x] [La vida del Buda](es/religiones/budismo/fundamentos/vida-del-buda.md). 5.744 palabras de cuerpo, 9 fotografías/reproducciones acreditadas, 4 esquemas y 22 referencias.
 - [x] [Las cuatro nobles verdades y el óctuple sendero](es/religiones/budismo/fundamentos/cuatro-nobles-verdades.md). 5.266 palabras de cuerpo, 6 fotografías/reproducciones acreditadas, 8 esquemas y 24 referencias.
 - [x] [El canon pali](es/religiones/budismo/textos/canon-pali.md). 5.306 palabras de cuerpo, 7 fotografías/reproducciones acreditadas, 7 esquemas y 23 referencias.
@@ -902,7 +902,7 @@ Las primeras entregas cubren los movimientos judíos modernos. Los Saduceos se s
 - [x] [Sthanakvasi (`sthanakvasi`)](es/religiones/sthanakvasi.md) — 10.992 palabras de cuerpo, 4 fotografías/reproducciones acreditadas reutilizadas, 9 esquemas originales y 20 fuentes.
 - [x] [Terapanth (`terapanth`)](es/religiones/terapanth.md) — 10.532 palabras de cuerpo, 3 fotografías/reproducciones acreditadas reutilizadas, 10 esquemas originales y 22 fuentes.
 - [x] [Ajivika (`ajivika`)](es/religiones/ajivika.md) — 10.736 palabras de cuerpo, 4 fotografías/reproducciones acreditadas reutilizadas, 10 esquemas originales y 20 fuentes.
-- [x] [Budismo (`budismo`)](es/religiones/budismo.md) — ficha matriz desarrollada en E42.1; coherencia acumulativa revisada en E45.6b.
+- [x] [Budismo (`budismo`)](es/religiones/budismo.md) — ficha matriz desarrollada en E42.1; coherencia acumulativa revisada en E46.1a.
 - [x] [Escuelas budistas tempranas (`escuelas-tempranas`)](es/religiones/escuelas-tempranas.md) — 10.312 palabras de cuerpo, 4 fotografías/reproducciones acreditadas reutilizadas, 10 esquemas originales y 23 fuentes (revisión E45.4a).
 - [x] [Sarvastivada (`sarvastivada`)](es/religiones/sarvastivada.md) — 10.176 palabras de cuerpo, 4 fotografías/reproducciones acreditadas reutilizadas, 10 esquemas originales y 18 fuentes (revisión E45.4a).
 - [x] [Budismo de Gandhara (`gandhara`)](es/religiones/gandhara.md) — 10.422 palabras de cuerpo, 4 fotografías/reproducciones acreditadas reutilizadas, 11 esquemas originales y 22 fuentes (revisión E45.4a).
@@ -939,27 +939,31 @@ Las primeras entregas cubren los movimientos judíos modernos. Los Saduceos se s
 - [x] [Movimiento vipassana (`vipassana`)](es/religiones/vipassana.md) — 10.497 palabras de cuerpo, 4 fotografías/reproducciones acreditadas reutilizadas, 12 esquemas originales y 29 fuentes (revisión E45.3a).
 - [x] [Dhammakaya (`dhammakaya`)](es/religiones/dhammakaya.md) — 10.252 palabras de cuerpo, 3 fotografías/reproducciones acreditadas reutilizadas, 12 esquemas originales y 23 fuentes.
 - [x] [Budismo navayana (`navayana`)](es/religiones/navayana.md) — 11.857 palabras de cuerpo, 4 fotografías/reproducciones acreditadas reutilizadas, 13 esquemas originales y 23 fuentes.
-- [x] [Budismo mahayana (`mahayana`)](es/religiones/mahayana.md) — 10.527 palabras de cuerpo, 9 fotografías/reproducciones acreditadas reutilizadas, 12 esquemas originales y 43 fuentes (revisión E45.6b).
+- [x] [Budismo mahayana (`mahayana`)](es/religiones/mahayana.md) — 10.579 palabras de cuerpo, 9 fotografías/reproducciones acreditadas reutilizadas, 12 esquemas originales y 47 fuentes (revisión E46.1a).
 - [x] [Budismo chino (`budismo-chino`)](es/religiones/budismo-chino.md) — 10.449 palabras de cuerpo, 6 fotografías/reproducciones acreditadas reutilizadas, 12 esquemas originales y 47 fuentes (revisión E45.6b).
 - [x] [Budismo de la Tierra Pura (`tierra-pura`)](es/religiones/tierra-pura.md) — 10.282 palabras de cuerpo, 12 fotografías/reproducciones acreditadas reutilizadas, 12 esquemas originales y 33 fuentes (revisión E45.6b).
 - [x] [Sociedades del Loto Blanco (`loto-blanco`)](es/religiones/loto-blanco.md) — 10.088 palabras de cuerpo, 4 fotografías/reproducciones acreditadas reutilizadas, 12 esquemas originales y 22 fuentes.
 - [x] [Budismo chan (`chan`)](es/religiones/chan.md) — 10.760 palabras de cuerpo, 8 fotografías/reproducciones acreditadas reutilizadas, 12 esquemas originales y 32 fuentes (revisión E45.6b).
-- [x] [Budismo vietnamita (thiền) (`thien`)](es/religiones/thien.md) — 11.223 palabras de cuerpo, 4 fotografías/reproducciones acreditadas reutilizadas, 12 esquemas originales y 30 fuentes.
+- [x] [Budismo vietnamita (thiền) (`thien`)](es/religiones/thien.md) — 11.290 palabras de cuerpo, 4 fotografías/reproducciones acreditadas reutilizadas, 12 esquemas originales y 33 fuentes (revisión E46.1a).
 
 ## Fase E46 · Budismo y jainismo · tradiciones (3/5)
 
-- Bửu Sơn Kỳ Hương (`buu-son`)
-- Hòa Hảo (`hoa-hao`)
-- Budismo coreano (seon) (`seon`)
-- Budismo won (`won`)
-- Zen (`zen`)
-- Sōtō (`soto`)
-- Luoísmo (`luoismo`)
-- Xiantiandao (`xiantiandao`)
-- Yiguandao (`yiguandao`)
-- Tiantai (`tiantai`)
-- Tendai (`tendai`)
-- Jōdo-shū y Jōdo Shinshū (`jodo`)
+**Estado parcial.** Una de doce entradas completa. Quedan once pendientes.
+
+**Entrega 46.1a.** Relitree 1.8.111. E46.1a: Bửu Sơn Kỳ Hương completado (10.891 palabras de cuerpo, 14 figuras: 2 reproducciones acreditadas reutilizadas como contexto comparativo y 12 esquemas originales; 21 fuentes). E46 alcanza una de doce entradas completas; quedan once. Revisión acumulativa de E01 (05, 06, 07, 08, 09 y 10), Budismo, Budismo mahayana y Budismo vietnamita (thiền). Se distinguen la fundación de 1849, las cuatro gratitudes, Hội Long Hoa, la diversidad de tradiciones del delta y el dato administrativo de diciembre de 2021, sin sumar las poblaciones de corrientes relacionadas. Las fuentes patrimoniales y documentales nuevas se enlazan; no se incorporan archivos fotográficos nuevos. Se conserva el pendiente específico de fotografía documental de E40.1. Siguiente: Hòa Hảo (E46.1b).
+
+- [x] [Bửu Sơn Kỳ Hương (`buu-son`)](es/religiones/buu-son.md) — 10.891 palabras de cuerpo, 2 reproducciones acreditadas reutilizadas, 12 esquemas originales y 21 fuentes.
+- [ ] [Hòa Hảo (`hoa-hao`)](es/religiones/hoa-hao.md) — pendiente de desarrollar (≥ 10.000 palabras de cuerpo).
+- [ ] [Budismo coreano (seon) (`seon`)](es/religiones/seon.md) — pendiente de desarrollar (≥ 10.000 palabras de cuerpo).
+- [ ] [Budismo won (`won`)](es/religiones/won.md) — pendiente de desarrollar (≥ 10.000 palabras de cuerpo).
+- [ ] [Zen (`zen`)](es/religiones/zen.md) — pendiente de desarrollar (≥ 10.000 palabras de cuerpo).
+- [ ] [Sōtō (`soto`)](es/religiones/soto.md) — pendiente de desarrollar (≥ 10.000 palabras de cuerpo).
+- [ ] [Luoísmo (`luoismo`)](es/religiones/luoismo.md) — pendiente de desarrollar (≥ 10.000 palabras de cuerpo).
+- [ ] [Xiantiandao (`xiantiandao`)](es/religiones/xiantiandao.md) — pendiente de desarrollar (≥ 10.000 palabras de cuerpo).
+- [ ] [Yiguandao (`yiguandao`)](es/religiones/yiguandao.md) — pendiente de desarrollar (≥ 10.000 palabras de cuerpo).
+- [ ] [Tiantai (`tiantai`)](es/religiones/tiantai.md) — pendiente de desarrollar (≥ 10.000 palabras de cuerpo).
+- [ ] [Tendai (`tendai`)](es/religiones/tendai.md) — pendiente de desarrollar (≥ 10.000 palabras de cuerpo).
+- [ ] [Jōdo-shū y Jōdo Shinshū (`jodo`)](es/religiones/jodo.md) — pendiente de desarrollar (≥ 10.000 palabras de cuerpo).
 
 ## Fase E47 · Budismo y jainismo · tradiciones (4/5)
 
