@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 10656
+palabras: 10732
 fuentes:
   - "https://obnb.uk/p16707532-the-rigveda-the-earliest-religious-poetry-of-india"
   - "https://fid4sa-repository.ub.uni-heidelberg.de/110/1/VedicCanon_1997.pdf"
@@ -647,6 +647,9 @@ fuentes:
   - "https://www.bdkamerica.org/product/the-platform-sutra-of-the-sixth-patriarch/"
   - "https://academic.oup.com/book/1886"
   - "https://uhpress.hawaii.edu/title/the-origins-of-buddhist-monastic-codes-in-china-an-annotated-translation-and-study-of-the-chanyuan-qinggui/?attribute_pa_format=paperback"
+  - "https://doi.org/10.1093/obo/9780195393521-0015"
+  - "https://search.worldcat.org/title/Zen-in-medieval-Vietnam-%3A-a-study-and-translation-of-the-Thien-uyen-tap-anh/oclc/48138476"
+  - "https://www.mowcapunesco.org/register/woodblocks-at-vinh-nghiem-pagoda-bac-giang-province/"
 ---
 
 # Textos sagrados del mundo comparados
@@ -1461,6 +1464,10 @@ Los baojuan o rollos preciosos de la China tardía forman un género de textos d
 
 El [[chan|budismo chan]] utiliza textos mahayana de circulación amplia y obras chinas como el Sutra de la Plataforma, los yulu o registros de dichos, las recopilaciones de transmisión de la lámpara, los códigos de pureza y los gong'an. La producción de estos géneros no contradice por sí sola el énfasis en la realización que no se reduce a palabras: se distinguen la escritura, el comentario y la transmisión en el contexto de la práctica. [631, 632, 633, 634]
 
+### Patrimonio de los textos de Thiền vietnamita
+
+La recopilación medieval Thiền Uyển Tập Anh transmite genealogías y vidas de maestros mediante un género emparentado con los registros chinos de transmisión. Su datación no equivale a la de cada biografía. En Vĩnh Nghiêm se conservan matrices xilográficas de 1871–1932, reconocidas en el registro regional de Memoria del Mundo, relativas a textos budistas y Trúc Lâm; las escrituras Hán y Nôm forman parte de un patrimonio literario que no se reduce a la meditación. [635, 636, 637]
+
 ## Fuentes
 
 - UNESCO. [Tradition of Vedic chanting](https://ich.unesco.org/en/RL/vedic-chanting-00062).
@@ -2165,3 +2172,9 @@ El [[chan|budismo chan]] utiliza textos mahayana de circulación amplia y obras 
 633. [Steven Heine y Dale S. Wright (eds.). The Zen Canon: Understanding the Classic Texts. Oxford University Press, 2004](https://academic.oup.com/book/1886).
 
 634. [Yifa. The Origins of Buddhist Monastic Codes in China: An Annotated Translation and Study of the Chanyuan qinggui. University of Hawai‘i Press](https://uhpress.hawaii.edu/title/the-origins-of-buddhist-monastic-codes-in-china-an-annotated-translation-and-study-of-the-chanyuan-qinggui/?attribute_pa_format=paperback).
+
+635. [Elise Anne DeVido. Buddhism in Vietnam. Oxford Bibliographies, 2012](https://doi.org/10.1093/obo/9780195393521-0015).
+
+636. [Cuong Tu Nguyen. Zen in Medieval Vietnam: A Study and Translation of the Thiền Uyển Tập Anh. University of Hawai‘i Press, 1997](https://search.worldcat.org/title/Zen-in-medieval-Vietnam-%3A-a-study-and-translation-of-the-Thien-uyen-tap-anh/oclc/48138476).
+
+637. [Memory of the World Committee for Asia and the Pacific. Woodblocks at Vinh Nghiem Pagoda, Bac Giang Province (2012)](https://www.mowcapunesco.org/register/woodblocks-at-vinh-nghiem-pagoda-bac-giang-province/).

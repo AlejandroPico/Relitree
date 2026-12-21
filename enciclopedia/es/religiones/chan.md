@@ -1,7 +1,7 @@
 ---
 estado: completo
 fase: E45
-palabras: 10695
+palabras: 10760
 ficha_resumen: {"Ámbito":"China y redes transregionales de Asia oriental","Cronología":"Desde los siglos VI–VII; expansión Tang y consolidación Song","Tipo":"Familia de tradiciones Mahāyāna de transmisión y meditación","Maestros":"Bodhidharma, Huineng, Mazu, Linji, Hongzhi, Dahui","Textos":"Sutra de la Plataforma, yulu, registros de lámpara y gong’an","Linajes":"Guiyang, Linji, Caodong, Yunmen, Fayan","Demografía":"Sin estimación homogénea por linaje o práctica"}
 fuentes:
   - "https://plato.stanford.edu/entries/buddhism-chan/"
@@ -30,6 +30,12 @@ fuentes:
   - "https://academic.oup.com/hawaii-scholarship-online/book/20227"
   - "https://pluralism.org/building-%E2%80%9Camerican-buddhism%E2%80%9D"
   - "https://www.metmuseum.org/fr/essays/zen-buddhism"
+  - "https://doi.org/10.1093/obo/9780195393521-0015"
+  - "https://search.worldcat.org/title/Zen-in-medieval-Vietnam-%3A-a-study-and-translation-of-the-Thien-uyen-tap-anh/oclc/48138476"
+  - "https://whc.unesco.org/en/list/1732/"
+  - "https://uhpress.hawaii.edu/title/zen-conquests-buddhist-transformations-in-contemporary-vietnam/"
+  - "https://plumvillage.org/community/order-of-interbeing"
+  - "https://www.mdpi.com/2077-1444/15/3/352"
 ---
 # Budismo chan
 
@@ -473,6 +479,10 @@ La ficha conserva sin estimar las magnitudes numéricas de la tradición cuando 
   <figcaption>Genealogía y demografía. Los datos no permiten asignar una población global de Chan. Esquema original de Relitree.</figcaption>
 </figure>
 
+### Thiền y la recepción vietnamita de Chan
+
+El nodo [[thien|Budismo vietnamita (thiền)]] distingue genealogías medievales, Trúc Lâm en la dinastía Trần y la renovación moderna de Thích Thanh Từ. La Orden del Interser de Thích Nhất Hạnh se presenta en relación con la genealogía Lâm Tế y las enseñanzas del bodhisattva. La recepción de Chan se estudia como un proceso de transformación local y no como reproducción íntegra de las casas chinas. [27, 28, 29, 30, 31, 32]
+
 ## Fuentes
 
 1. [Peter D. Hershock. Chan Buddhism. Stanford Encyclopedia of Philosophy](https://plato.stanford.edu/entries/buddhism-chan/).
@@ -526,3 +536,15 @@ La ficha conserva sin estimar las magnitudes numéricas de la tradición cuando 
 25. [Harvard Pluralism Project. Building American Buddhism](https://pluralism.org/building-%E2%80%9Camerican-buddhism%E2%80%9D).
 
 26. [Metropolitan Museum of Art. Zen Buddhism, ensayo de arte](https://www.metmuseum.org/fr/essays/zen-buddhism).
+
+27. [Elise Anne DeVido. Buddhism in Vietnam. Oxford Bibliographies, 2012](https://doi.org/10.1093/obo/9780195393521-0015).
+
+28. [Cuong Tu Nguyen. Zen in Medieval Vietnam: A Study and Translation of the Thiền Uyển Tập Anh. University of Hawai‘i Press, 1997](https://search.worldcat.org/title/Zen-in-medieval-Vietnam-%3A-a-study-and-translation-of-the-Thien-uyen-tap-anh/oclc/48138476).
+
+29. [UNESCO. Yen Tu-Vinh Nghiem-Con Son, Kiep Bac Complex of Monuments and Landscapes](https://whc.unesco.org/en/list/1732/).
+
+30. [Alexander Soucy. Zen Conquests: Buddhist Transformations in Contemporary Vietnam. University of Hawai‘i Press, 2022](https://uhpress.hawaii.edu/title/zen-conquests-buddhist-transformations-in-contemporary-vietnam/).
+
+31. [Plum Village. The Order of Interbeing, autodescripción institucional](https://plumvillage.org/community/order-of-interbeing).
+
+32. [(Re-)invented Chan Lineage, Unique Vietnamese Meditation School, or Both? Thích Thanh Từ’s “Revived” Trúc Lâm Tradition of Thiền Tông. Religions, 2024](https://www.mdpi.com/2077-1444/15/3/352).

@@ -1,7 +1,7 @@
 ---
 estado: completo
 fase: E45
-palabras: 10465
+palabras: 10527
 ficha_resumen: {"Ámbito":"India histórica, Asia oriental, Himalaya y redes internacionales","Cronología":"Documentación desde los primeros siglos de nuestra era","Tipo":"Familia de tradiciones budistas","Ideal":"Camino del bodhisattva y aspiración a la budeidad","Textos":"Sutras mahayana, tratados y comentarios","Filosofías":"Madhyamaka, Yogācāra y desarrollos regionales","Demografía":"Sin recuento universal desglosado por escuela"}
 fuentes:
   - "https://doi.org/10.1093/obo/9780195393521-0145"
@@ -43,6 +43,10 @@ fuentes:
   - "https://www.ucpress.edu/books/seeing-through-zen"
   - "https://www.bdkamerica.org/product/the-platform-sutra-of-the-sixth-patriarch/"
   - "https://academic.oup.com/book/1886"
+  - "https://doi.org/10.1093/obo/9780195393521-0015"
+  - "https://whc.unesco.org/en/list/1732/"
+  - "https://doi.org/10.1093/oxfordhb/9780199362387.013.11"
+  - "https://plumvillage.org/community/order-of-interbeing"
 ---
 # Budismo mahayana
 
@@ -453,6 +457,10 @@ La [[tierra-pura|Tierra Pura]] se inscribe en la literatura mahayana de campos d
 
 La tradición [[chan|Chan]] interpreta la relación entre práctica y despertar en contextos chinos que incluyen la naturaleza de buda, la crítica al aferramiento conceptual y la ética del bodhisattva. Su literatura de casos y genealogías no reemplazó todas las escrituras Mahāyāna ni el conjunto de la disciplina. Los debates históricos sobre despertar súbito y cultivo gradual requieren distinguir niveles de interpretación. [22, 37, 38, 39]
 
+### Recepción y transformación de Mahāyāna en Vietnam
+
+El [[thien|Thiền vietnamita]] examina el encuentro de tradiciones mahayana de transmisión china con el patrimonio religioso y político vietnamita, la formación de Trúc Lâm en época Trần y las reelaboraciones modernas. El ideal del bodhisattva informa asimismo propuestas de acción social como la Orden del Interser. La devoción de Tierra Pura, el entrenamiento meditativo y la disciplina pueden coexistir en un templo. [40, 41, 42, 43]
+
 ## Fuentes
 
 1. [David Drewes, Early Mahayana, Oxford Bibliographies in Buddhism](https://doi.org/10.1093/obo/9780195393521-0145).
@@ -532,3 +540,11 @@ La tradición [[chan|Chan]] interpreta la relación entre práctica y despertar 
 38. [Sutra de la Plataforma del Sexto Patriarca. Traducción inglesa de John R. McRae. BDK](https://www.bdkamerica.org/product/the-platform-sutra-of-the-sixth-patriarch/).
 
 39. [Steven Heine y Dale S. Wright (eds.). The Zen Canon: Understanding the Classic Texts. Oxford University Press, 2004](https://academic.oup.com/book/1886).
+
+40. [Elise Anne DeVido. Buddhism in Vietnam. Oxford Bibliographies, 2012](https://doi.org/10.1093/obo/9780195393521-0015).
+
+41. [UNESCO. Yen Tu-Vinh Nghiem-Con Son, Kiep Bac Complex of Monuments and Landscapes](https://whc.unesco.org/en/list/1732/).
+
+42. [Alexander Soucy. Contemporary Vietnamese Buddhism. Oxford Handbook, 2016](https://doi.org/10.1093/oxfordhb/9780199362387.013.11).
+
+43. [Plum Village. The Order of Interbeing, autodescripción institucional](https://plumvillage.org/community/order-of-interbeing).

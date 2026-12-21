@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 10181
+palabras: 10247
 fuentes:
   - "https://fid4sa-repository.ub.uni-heidelberg.de/110/1/VedicCanon_1997.pdf"
   - "https://vedicheritage.gov.in/introduction/"
@@ -695,6 +695,10 @@ fuentes:
   - "https://academic.oup.com/hawaii-scholarship-online/book/18392"
   - "https://academic.oup.com/book/1886"
   - "https://uhpress.hawaii.edu/title/the-origins-of-buddhist-monastic-codes-in-china-an-annotated-translation-and-study-of-the-chanyuan-qinggui/?attribute_pa_format=paperback"
+  - "https://doi.org/10.1093/obo/9780195393521-0015"
+  - "https://whc.unesco.org/en/list/1732/"
+  - "https://uhpress.hawaii.edu/title/zen-conquests-buddhist-transformations-in-contemporary-vietnam/"
+  - "https://plumvillage.org/community/order-of-interbeing"
 ---
 
 # Glosario general
@@ -1619,6 +1623,10 @@ Báiliánshè designa una sociedad del Loto Blanco; báiliánjiào, enseñanzas 
 
 Chan (chán, 禪) procede de la transliteración china de dhyāna, meditación. Gong'an designa un caso público de enseñanza, huatou la cabeza o frase significativa de una expresión, yulu un registro de dichos y qinggui un conjunto de reglas de pureza monástica. Zen, Seon y Thiền son lecturas regionales relacionadas del carácter chino, que designan tradiciones históricas diferenciadas. [612, 674, 675, 676]
 
+### Thiền, Trúc Lâm, chùa, thiền viện y niệm Phật
+
+Thiền es la lectura vietnamita del carácter chino 禪 y, según contexto, meditación o tradición de transmisión. Trúc Lâm significa bosque de bambú y nombra una corriente vinculada a la dinastía Trần; chùa designa un templo o pagoda, thiền viện un centro de práctica meditativa y niệm Phật el recuerdo del Buda. Tiếp Hiện es el nombre vietnamita de la Orden del Interser, fundada en 1966. [677, 678, 679, 680, 612]
+
 ## Fuentes
 
 - Relitree. [Guía para agentes y colaboradores](https://github.com/AlejandroPico/Relitree/blob/main/agentes.md).
@@ -2370,3 +2378,11 @@ Chan (chán, 禪) procede de la transliteración china de dhyāna, meditación. 
 675. [Steven Heine y Dale S. Wright (eds.). The Zen Canon: Understanding the Classic Texts. Oxford University Press, 2004](https://academic.oup.com/book/1886).
 
 676. [Yifa. The Origins of Buddhist Monastic Codes in China: An Annotated Translation and Study of the Chanyuan qinggui. University of Hawai‘i Press](https://uhpress.hawaii.edu/title/the-origins-of-buddhist-monastic-codes-in-china-an-annotated-translation-and-study-of-the-chanyuan-qinggui/?attribute_pa_format=paperback).
+
+677. [Elise Anne DeVido. Buddhism in Vietnam. Oxford Bibliographies, 2012](https://doi.org/10.1093/obo/9780195393521-0015).
+
+678. [UNESCO. Yen Tu-Vinh Nghiem-Con Son, Kiep Bac Complex of Monuments and Landscapes](https://whc.unesco.org/en/list/1732/).
+
+679. [Alexander Soucy. Zen Conquests: Buddhist Transformations in Contemporary Vietnam. University of Hawai‘i Press, 2022](https://uhpress.hawaii.edu/title/zen-conquests-buddhist-transformations-in-contemporary-vietnam/).
+
+680. [Plum Village. The Order of Interbeing, autodescripción institucional](https://plumvillage.org/community/order-of-interbeing).

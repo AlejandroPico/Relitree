@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 9643
+palabras: 9705
 fuentes:
   - "https://books.google.com/books?vid=ISBN0521438780"
   - "https://academic.oup.com/book/36659"
@@ -527,6 +527,8 @@ fuentes:
   - "https://uhpress.hawaii.edu/title/the-origins-of-buddhist-monastic-codes-in-china-an-annotated-translation-and-study-of-the-chanyuan-qinggui/?attribute_pa_format=paperback"
   - "https://academic.oup.com/book/49831"
   - "https://ddmspanish.ddm.org.tw/portal_c4.php"
+  - "https://uhpress.hawaii.edu/title/the-buddha-side-gender-power-and-buddhist-practice-in-vietnam/"
+  - "https://religion.vn/religious-life-and-style/custom-of-worshipping-full-moon-days-in-folk-culture-post05q0QpAnZ8.html"
 ---
 
 # Calendarios y festividades del mundo
@@ -1313,6 +1315,10 @@ No se conoce un calendario unitario de las sociedades históricas clasificadas c
 
 La meditación, las recitaciones y las conmemoraciones de patriarcas pueden coexistir en los calendarios de instituciones de Chan. Los períodos intensivos de formación se organizan según cada monasterio o centro; no existe una fecha universal ni una duración única que identifique por sí sola un retiro de todos los linajes de Asia oriental. Los códigos monásticos de época Song aportan información histórica sobre la organización de las actividades. [514, 515, 516]
 
+### Phật Đản y Vu Lan en Vietnam
+
+La celebración de Phật Đản se relaciona con la luna llena del cuarto mes lunar, y Vu Lan, vinculada a la gratitud familiar y dedicación de méritos, con la del séptimo. Las fechas gregorianas cambian con el calendario. Son observancias budistas de amplio alcance vietnamita, no festividades exclusivas de Thiền. Los retiros y conmemoraciones de los linajes tienen además calendarios institucionales propios. [517, 518]
+
 ## Fuentes
 
 - U.S. Naval Observatory. [Introduction to Calendars](https://aa.usno.navy.mil/faq/calendars).
@@ -1882,3 +1888,7 @@ La meditación, las recitaciones y las conmemoraciones de patriarcas pueden coex
 515. [Sheng Yen. Hoofprint of the Ox: Principles of the Chan Buddhist Path as Taught by a Modern Chinese Master. Oxford University Press, 2001](https://academic.oup.com/book/49831).
 
 516. [Dharma Drum Mountain. Dharma Drum Mountain Lineage, exposición institucional de Sheng Yen](https://ddmspanish.ddm.org.tw/portal_c4.php).
+
+517. [Alexander Soucy. The Buddha Side: Gender, Power, and Buddhist Practice in Vietnam. University of Hawai‘i Press, 2012](https://uhpress.hawaii.edu/title/the-buddha-side-gender-power-and-buddhist-practice-in-vietnam/).
+
+518. [Vietnam Government Committee for Religious Affairs. Custom of worshipping full-moon days in folk culture](https://religion.vn/religious-life-and-style/custom-of-worshipping-full-moon-days-in-folk-culture-post05q0QpAnZ8.html).

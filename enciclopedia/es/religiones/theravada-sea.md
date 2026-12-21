@@ -1,7 +1,7 @@
 ---
 estado: completo
 fase: E45
-palabras: 10737
+palabras: 10802
 ficha_resumen: {"Ámbito":"Myanmar, Tailandia, Laos, Camboya y sur de Vietnam","Cronología":"Testimonios del primer milenio; consolidaciones medievales y reformas modernas","Textos":"Canon pali y tradiciones vernáculas","Organización":"Saṅghas y linajes regionales","Prácticas":"Donaciones, ordenación, calendarios lunares, estudio y meditación"}
 fuentes:
   - "https://www.cambridge.org/core/books/abs/buddhism-across-asia/theravada-buddhist-ecumene-in-the-fifteenth-century-intellectual-foundations-and-material-representations/BC2EEA3875E67D987B99EA2D739E8B83"
@@ -39,6 +39,9 @@ fuentes:
   - "https://www.routledge.com/New-Buddhist-Movements-in-Thailand/Mackenzie/p/book/9780415650410"
   - "https://doi.org/10.1016/j.religion.2006.10.001"
   - "https://image.mfa.go.th/mfa/0/nrpgTpGLMX/migrate_directory/news-20170301-104415-334989.pdf"
+  - "https://doi.org/10.1093/obo/9780195393521-0015"
+  - "https://www.pewresearch.org/religion/2024/06/17/religion-and-spirituality-in-east-asian-societies/"
+  - "https://www.pewresearch.org/religion/2024/06/17/religious-landscape-and-change-in-east-asia/"
 ---
 
 # Theravada del Sudeste Asiático
@@ -483,6 +486,10 @@ El estudio [[vipassana|Movimiento vipassana]] profundiza en la respuesta religio
 
 La tradición de Sodh Candasaro y el movimiento de [[dhammakaya|Wat Phra Dhammakaya]] ilustran la expansión de centros de meditación modernos en el Theravāda tailandés. El templo de Pathum Thani surgió en 1970 con Chand Khonnokyoong, Dhammajayo y otros discípulos. Su crecimiento a través de grupos universitarios, propaganda religiosa, proyectos educativos y monumentos se relacionó con transformaciones socioeconómicas de Tailandia. Los debates de 1998–1999 y las investigaciones de 2016–2017 se deben situar en sus contextos y diferenciar alegaciones y resoluciones. Las relaciones de enseñanza con Wat Paknam no convierten los distintos templos en una misma entidad. [32, 33, 34, 35]
 
+### Vietnam: Theravāda y Thiền no son categorías equivalentes
+
+Las comunidades theravada de Vietnam incluyen población jemer del delta del Mekong y otros grupos de formación moderna. La tradición [[thien|Thiền]] pertenece en cambio al ámbito histórico mahayana de meditación, con relaciones de recepción de Chan. El censo nacional y la encuesta de Pew sobre identidad religiosa no desglosan universalmente las diversas tradiciones y no permiten asignar una estimación a partir de sus porcentajes totales. [36, 37, 38]
+
 ## Fuentes
 
 1. [Tilman Frasch, The Theravada Buddhist Ecumene in the Fifteenth Century.](https://www.cambridge.org/core/books/abs/buddhism-across-asia/theravada-buddhist-ecumene-in-the-fifteenth-century-intellectual-foundations-and-material-representations/BC2EEA3875E67D987B99EA2D739E8B83)
@@ -554,3 +561,9 @@ La tradición de Sodh Candasaro y el movimiento de [[dhammakaya|Wat Phra Dhammak
 34. [Rachelle M. Scott, A New Buddhist Sect? The Dhammakāya Temple and the Politics of Religious Difference, Religion 36 (2006).](https://doi.org/10.1016/j.religion.2006.10.001).
 
 35. [Ministerio de Asuntos Exteriores de Tailandia, Legal Cases and Latest Situation Regarding Dhammakaya Temple, comunicado de 2017 (posición gubernamental).](https://image.mfa.go.th/mfa/0/nrpgTpGLMX/migrate_directory/news-20170301-104415-334989.pdf).
+
+36. [Elise Anne DeVido. Buddhism in Vietnam. Oxford Bibliographies, 2012](https://doi.org/10.1093/obo/9780195393521-0015).
+
+37. [Pew Research Center. Religion and Spirituality in East Asian Societies, 2024](https://www.pewresearch.org/religion/2024/06/17/religion-and-spirituality-in-east-asian-societies/).
+
+38. [Pew Research Center. Religious landscape and change in East Asia and Vietnam, 2024](https://www.pewresearch.org/religion/2024/06/17/religious-landscape-and-change-in-east-asia/).

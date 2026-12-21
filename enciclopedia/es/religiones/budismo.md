@@ -1,7 +1,7 @@
 ---
 estado: completo
 fase: E42
-palabras: 18196
+palabras: 18260
 titulo_indice: Budismo
 ficha_resumen: {"Cronología":"Desde aproximadamente 450 a. C.; actividad de Gautama","Origen":"Norte del subcontinente indio; medio shramánico","Enseñanzas":"Cuatro nobles verdades, sendero óctuple, karma, no-yo y liberación","Textos":"Canon pali, colecciones chinas y tibetanas, sutras y tratados","Tradiciones":"Theravada, mahayana y vajrayana; linajes y escuelas diversos","Comunidades":"Sangha monástica y laica; redes internacionales","Población":"324 millones de afiliados estimados en 2020 (Pew, 2025)"}
 fuentes:
@@ -118,6 +118,11 @@ fuentes:
   - "https://academic.oup.com/book/36053"
   - "https://academic.oup.com/hawaii-scholarship-online/book/18392"
   - "https://doi.org/10.1093/oxfordhb/9780199935420.013.006"
+  - "https://doi.org/10.1093/obo/9780195393521-0015"
+  - "https://search.worldcat.org/title/Zen-in-medieval-Vietnam-%3A-a-study-and-translation-of-the-Thien-uyen-tap-anh/oclc/48138476"
+  - "https://whc.unesco.org/en/list/1732/"
+  - "https://uhpress.hawaii.edu/title/zen-conquests-buddhist-transformations-in-contemporary-vietnam/"
+  - "https://plumvillage.org/about/thich-nhat-hanh/biography"
 ---
 
 # Budismo
@@ -830,6 +835,10 @@ La ficha [[loto-blanco|Sociedades del Loto Blanco]] distingue la asociación bud
 
 La ficha [[chan|Budismo chan]] sigue la formación de los primeros círculos de práctica, las genealogías de Huineng, la corriente Hongzhou, los registros literarios y las casas de época Song. Explica las relaciones entre realización, disciplina y meditación, las distintas recepciones de la enseñanza en Asia oriental y la creación moderna de linajes, sin identificar genealogías con poblaciones mutuamente exclusivas. [99, 110, 111, 112, 113]
 
+### Thiền vietnamita y tradiciones de Asia oriental
+
+La ficha [[thien|Budismo vietnamita (thiền)]] distingue los primeros contactos budistas del delta del río Rojo de las genealogías medievales, la formación de Trúc Lâm y las renovaciones modernas vinculadas a Thích Thanh Từ y Thích Nhất Hạnh. Su historia se desarrolla dentro del Mahāyāna vietnamita y de las relaciones de recepción de Chan, no como una clasificación exclusiva de todos los budistas de Vietnam. [114, 115, 116, 117, 118]
+
 ## Fuentes
 
 1. [Rupert Gethin, The Foundations of Buddhism (Oxford, 1998), referencia bibliográfica Stanford](https://buddhiststudies.stanford.edu/book-3).
@@ -993,3 +1002,13 @@ La ficha [[chan|Budismo chan]] sigue la formación de los primeros círculos de 
 112. [Morten Schlütter. How Zen Became Zen: The Dispute over Enlightenment and the Formation of Chan Buddhism in Song-Dynasty China. University of Hawai‘i Press, 2008](https://academic.oup.com/hawaii-scholarship-online/book/18392).
 
 113. [Jimmy Yu. A New Chan (Zen) School in Taiwan: Dharma Drum Lineage of Chan Buddhism. Oxford Handbook, 2014](https://doi.org/10.1093/oxfordhb/9780199935420.013.006).
+
+114. [Elise Anne DeVido. Buddhism in Vietnam. Oxford Bibliographies, 2012](https://doi.org/10.1093/obo/9780195393521-0015).
+
+115. [Cuong Tu Nguyen. Zen in Medieval Vietnam: A Study and Translation of the Thiền Uyển Tập Anh. University of Hawai‘i Press, 1997](https://search.worldcat.org/title/Zen-in-medieval-Vietnam-%3A-a-study-and-translation-of-the-Thien-uyen-tap-anh/oclc/48138476).
+
+116. [UNESCO. Yen Tu-Vinh Nghiem-Con Son, Kiep Bac Complex of Monuments and Landscapes](https://whc.unesco.org/en/list/1732/).
+
+117. [Alexander Soucy. Zen Conquests: Buddhist Transformations in Contemporary Vietnam. University of Hawai‘i Press, 2022](https://uhpress.hawaii.edu/title/zen-conquests-buddhist-transformations-in-contemporary-vietnam/).
+
+118. [Plum Village. The Life Story of Thich Nhat Hanh, biografía institucional](https://plumvillage.org/about/thich-nhat-hanh/biography).

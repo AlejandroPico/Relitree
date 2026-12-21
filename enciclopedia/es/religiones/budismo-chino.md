@@ -1,7 +1,7 @@
 ---
 estado: completo
 fase: E45
-palabras: 10375
+palabras: 10449
 ficha_resumen: {"Ámbito":"China y redes culturales siníticas e internacionales","Cronología":"Traducciones documentadas desde el siglo II","Tipo":"Familia de tradiciones budistas predominantemente mahayana","Escuelas":"Tiantai, Huayan, Sanlun, Faxiang, Chan, Tierra Pura y otras","Textos":"Canon budista chino, sutras, vinayas y tratados","Patrimonio":"Mogao, Yungang, Longmen y montañas sagradas","Demografía":"Medidas de identificación y creencia diferenciadas"}
 fuentes:
   - "https://doi.org/10.1093/obo/9780199920082-0166"
@@ -47,6 +47,10 @@ fuentes:
   - "https://academic.oup.com/hawaii-scholarship-online/book/18392"
   - "https://uhpress.hawaii.edu/title/the-origins-of-buddhist-monastic-codes-in-china-an-annotated-translation-and-study-of-the-chanyuan-qinggui/?attribute_pa_format=paperback"
   - "https://doi.org/10.1093/oxfordhb/9780199935420.013.006"
+  - "https://doi.org/10.1093/obo/9780195393521-0015"
+  - "https://search.worldcat.org/title/Zen-in-medieval-Vietnam-%3A-a-study-and-translation-of-the-Thien-uyen-tap-anh/oclc/48138476"
+  - "https://ir.uwest.edu/s/index/item/811"
+  - "https://dlbs.liberal.ntu.edu.tw/DLMBS/en/search/search_detail.jsp?seq=657222"
 ---
 # Budismo chino
 
@@ -454,6 +458,10 @@ La historia budista china incluye la sociedad laica de Loto Blanco de Mao Ziyuan
 
 La ficha [[chan|Budismo chan]] distingue la pluralidad de primeros círculos de práctica, la difusión de Hongzhou y la posterior clasificación en cinco casas y siete corrientes. El desarrollo de los códigos de pureza, la literatura de casos públicos y la controversia sobre la iluminación silenciosa y el huatou se explican en su entorno monástico. En época moderna se documentan reconfiguraciones como el linaje Dharma Drum. [39, 40, 41, 42, 43]
 
+### Relaciones de transmisión entre China y Vietnam
+
+La figura de Khương Tăng Hội, activo en el siglo III, ilustra la circulación budista desde la región del delta del río Rojo hacia China. Las genealogías vietnamitas de Thiền y las transmisiones de Lâm Tế y Tào Động muestran relaciones posteriores que no se reducen a un flujo unilateral de enseñanzas. La ficha [[thien|Budismo vietnamita]] desarrolla los contextos específicos y advierte contra la identificación de una filiación religiosa con dependencia política o administrativa. [44, 45, 46, 47]
+
 ## Fuentes
 
 1. [Christoph Anderl, Bart Dessein y Ann Heirman, Buddhism, Oxford Bibliographies in Chinese Studies](https://doi.org/10.1093/obo/9780199920082-0166).
@@ -541,3 +549,11 @@ La ficha [[chan|Budismo chan]] distingue la pluralidad de primeros círculos de 
 42. [Yifa. The Origins of Buddhist Monastic Codes in China: An Annotated Translation and Study of the Chanyuan qinggui. University of Hawai‘i Press](https://uhpress.hawaii.edu/title/the-origins-of-buddhist-monastic-codes-in-china-an-annotated-translation-and-study-of-the-chanyuan-qinggui/?attribute_pa_format=paperback).
 
 43. [Jimmy Yu. A New Chan (Zen) School in Taiwan: Dharma Drum Lineage of Chan Buddhism. Oxford Handbook, 2014](https://doi.org/10.1093/oxfordhb/9780199935420.013.006).
+
+44. [Elise Anne DeVido. Buddhism in Vietnam. Oxford Bibliographies, 2012](https://doi.org/10.1093/obo/9780195393521-0015).
+
+45. [Cuong Tu Nguyen. Zen in Medieval Vietnam: A Study and Translation of the Thiền Uyển Tập Anh. University of Hawai‘i Press, 1997](https://search.worldcat.org/title/Zen-in-medieval-Vietnam-%3A-a-study-and-translation-of-the-Thien-uyen-tap-anh/oclc/48138476).
+
+46. [The early development of Buddhism in the Red River Delta basin, Jiaozhi, and Southern China: the case of a Sogdian-Jiaozhi Buddhist monk Kang Senghui. UWest Institutional Repository](https://ir.uwest.edu/s/index/item/811).
+
+47. [Truong Phuoc Thanh (Nguyen Tuu). A Study of the Origin and Development of Zen Buddhism in Vietnam. Registro bibliográfico de National Taiwan University](https://dlbs.liberal.ntu.edu.tw/DLMBS/en/search/search_detail.jsp?seq=657222).

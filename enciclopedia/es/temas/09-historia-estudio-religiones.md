@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 10173
+palabras: 10238
 fuentes:
   - "https://fid4sa-repository.ub.uni-heidelberg.de/110/1/VedicCanon_1997.pdf"
   - "https://ich.unesco.org/en/RL/vedic-chanting-00062"
@@ -750,6 +750,10 @@ fuentes:
   - "https://www.ucpress.edu/books/seeing-through-zen"
   - "https://academic.oup.com/book/36053"
   - "https://academic.oup.com/hawaii-scholarship-online/book/18392"
+  - "https://search.worldcat.org/title/Zen-in-medieval-Vietnam-%3A-a-study-and-translation-of-the-Thien-uyen-tap-anh/oclc/48138476"
+  - "https://doi.org/10.1093/oxfordhb/9780199362387.013.11"
+  - "https://uhpress.hawaii.edu/title/zen-conquests-buddhist-transformations-in-contemporary-vietnam/"
+  - "https://www.mdpi.com/2077-1444/15/3/352"
 ---
 
 # Historia del estudio de las religiones
@@ -1543,6 +1547,10 @@ Barend ter Haar distingue el movimiento budista laico medieval y el uso posterio
 ### Genealogías de Chan y controversias de Song
 
 La reconstrucción del Chan temprano distingue la fecha de las personas de la composición de sus biografías y de los registros de transmisión. Los estudios de John McRae y Mario Poceski analizan los primeros linajes y la expansión Tang; Morten Schlütter estudia las instituciones Song y la controversia de Dahui con los enfoques de iluminación silenciosa. Las genealogías religiosas son fuentes históricas cuyo contexto de redacción importa. [729, 730, 731]
+
+### Thiền y la historiografía de las tradiciones vietnamitas
+
+El análisis de Cuong Tu Nguyen del Thiền Uyển Tập Anh distingue la construcción de genealogías medievales y la documentación sobre personas de épocas anteriores. Alexander Soucy estudia la práctica contemporánea y las iniciativas de renovación de Trúc Lâm vinculadas a la modernidad budista global. Ambas perspectivas permiten evitar que una genealogía religiosa o una identidad moderna se proyecte retrospectivamente sobre todo el budismo vietnamita. [732, 733, 734, 735]
 
 ## Fuentes
 
@@ -2354,3 +2362,11 @@ La reconstrucción del Chan temprano distingue la fecha de las personas de la co
 730. [Mario Poceski. Ordinary Mind as the Way: The Hongzhou School and the Growth of Chan Buddhism. Oxford University Press, 2007](https://academic.oup.com/book/36053).
 
 731. [Morten Schlütter. How Zen Became Zen: The Dispute over Enlightenment and the Formation of Chan Buddhism in Song-Dynasty China. University of Hawai‘i Press, 2008](https://academic.oup.com/hawaii-scholarship-online/book/18392).
+
+732. [Cuong Tu Nguyen. Zen in Medieval Vietnam: A Study and Translation of the Thiền Uyển Tập Anh. University of Hawai‘i Press, 1997](https://search.worldcat.org/title/Zen-in-medieval-Vietnam-%3A-a-study-and-translation-of-the-Thien-uyen-tap-anh/oclc/48138476).
+
+733. [Alexander Soucy. Contemporary Vietnamese Buddhism. Oxford Handbook, 2016](https://doi.org/10.1093/oxfordhb/9780199362387.013.11).
+
+734. [Alexander Soucy. Zen Conquests: Buddhist Transformations in Contemporary Vietnam. University of Hawai‘i Press, 2022](https://uhpress.hawaii.edu/title/zen-conquests-buddhist-transformations-in-contemporary-vietnam/).
+
+735. [(Re-)invented Chan Lineage, Unique Vietnamese Meditation School, or Both? Thích Thanh Từ’s “Revived” Trúc Lâm Tradition of Thiền Tông. Religions, 2024](https://www.mdpi.com/2077-1444/15/3/352).

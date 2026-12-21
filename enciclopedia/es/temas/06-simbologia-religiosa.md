@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 10100
+palabras: 10169
 fuentes:
   - "https://academic.oup.com/book/50014/chapter-abstract/422709244"
   - "https://gretil.sub.uni-goettingen.de/gretil.htm"
@@ -598,6 +598,9 @@ fuentes:
   - "https://academic.oup.com/book/49831"
   - "https://www.metmuseum.org/art/collection/search/76769?searchField=All"
   - "https://www.metmuseum.org/art/collection/search/41504"
+  - "https://whc.unesco.org/en/list/1732/"
+  - "https://whc.unesco.org/en/list/678/"
+  - "https://whc.unesco.org/en/activities/322/"
 ---
 
 # Simbología religiosa comparada
@@ -1376,6 +1379,10 @@ La imagen del loto tiene significados muy extendidos en la iconografía budista;
 
 La iconografía de Bodhidharma en China y Japón presenta un maestro cuya figura religiosa fue reelaborada a lo largo de los siglos. Las imágenes de diversas épocas no son retratos coetáneos de una persona de los primeros linajes. La serie de la doma del buey, con variantes y contextos diversos, sirve además como recurso de exposición de la vía meditativa. [583, 584, 585]
 
+### Paisaje y patrimonio simbólico vietnamita
+
+Yên Tử conserva una memoria religiosa ligada a Trần Nhân Tông y Trúc Lâm. El complejo con Vĩnh Nghiêm, Côn Sơn y Kiếp Bạc, inscrito en la Lista del Patrimonio Mundial en 2025, incluye paisajes y elementos arquitectónicos de fases diferentes. Una fotografía actual no documenta por sí sola el estado medieval de un monasterio. Las imágenes de Amitābha y los bodhisattvas tampoco identifican por sí solas su linaje. [586, 587, 588]
+
 ## Fuentes
 
 - The Metropolitan Museum of Art. [The Art of South and Southeast Asia: A Resource for Educators](https://resources.metmuseum.org/resources/metpublications/pdf/The_Art_of_South_and_Southeast_Asia_A_Resource_for_Educators.pdf). Apartados de iconografía budista.
@@ -2028,3 +2035,9 @@ La iconografía de Bodhidharma en China y Japón presenta un maestro cuya figura
 584. [Metropolitan Museum of Art. Buddhist monk Bodhidharma (Chinese: Damo), finales de Ming y comienzos de Qing](https://www.metmuseum.org/art/collection/search/76769?searchField=All).
 
 585. [Metropolitan Museum of Art. Wang Zhen, Buddhist Sage](https://www.metmuseum.org/art/collection/search/41504).
+
+586. [UNESCO. Yen Tu-Vinh Nghiem-Con Son, Kiep Bac Complex of Monuments and Landscapes](https://whc.unesco.org/en/list/1732/).
+
+587. [UNESCO. Complex of Hué Monuments](https://whc.unesco.org/en/list/678/).
+
+588. [UNESCO. Complex of the Celestial Lady (Thien Mu), documentación de conservación](https://whc.unesco.org/en/activities/322/).

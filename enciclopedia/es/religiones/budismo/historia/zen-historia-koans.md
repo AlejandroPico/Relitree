@@ -2,7 +2,7 @@
 estado: completo
 fase: E43
 orden: 5
-palabras: 5887
+palabras: 5946
 ficha_resumen: {"Tradición":"Chan, Seon, Zen y Thiền","Historia":"China Tang y Song; Japón Kamakura y Edo","Textos":"Sutra de la Plataforma; colecciones de casos","Prácticas":"Zazen, koan, shikantaza y huatou","Alcance":"China, Japón, Corea, Vietnam y diáspora"}
 fuentes:
   - "https://plato.stanford.edu/entries/buddhism-chan/"
@@ -27,6 +27,11 @@ fuentes:
   - "https://academic.oup.com/hawaii-scholarship-online/book/18392"
   - "https://uhpress.hawaii.edu/title/the-origins-of-buddhist-monastic-codes-in-china-an-annotated-translation-and-study-of-the-chanyuan-qinggui/?attribute_pa_format=paperback"
   - "https://cup.columbia.edu/book/the-renewal-of-buddhism-in-china/9780231198530/"
+  - "https://doi.org/10.1093/obo/9780195393521-0015"
+  - "https://search.worldcat.org/title/Zen-in-medieval-Vietnam-%3A-a-study-and-translation-of-the-Thien-uyen-tap-anh/oclc/48138476"
+  - "https://whc.unesco.org/en/list/1732/"
+  - "https://uhpress.hawaii.edu/title/zen-conquests-buddhist-transformations-in-contemporary-vietnam/"
+  - "https://plumvillage.org/about/thich-nhat-hanh/biography"
 ---
 
 # Zen: historia y koans
@@ -336,6 +341,10 @@ Así, un método de lectura históricamente informado comienza por identificar l
 
 La ficha [[chan|Budismo chan]] desarrolla de manera monográfica la crítica de las genealogías, las enseñanzas atribuidas a Huineng, Hongzhou y las instituciones de época Song. La lectura de casos y la formación del huatou se distinguen de la historia de su recepción en Japón y otros lugares. Se incluyen las reglas de pureza monástica y las síntesis Chan-Tierra Pura de la China tardía. [18, 19, 20, 21, 22]
 
+### Ampliación de la historia del Thiền vietnamita
+
+La ficha [[thien|Budismo vietnamita (thiền)]] desarrolla el problema histórico de las genealogías de Vinītaruci, Vô Ngôn Thông y Thảo Đường, Trúc Lâm de Yên Tử y la recepción contemporánea en la red de Thích Thanh Từ y Plum Village. Las categorías de transmisión no representan por sí solas el conjunto de las prácticas rituales, devocionales y meditativas de Vietnam. [23, 24, 25, 26, 27]
+
 ## Fuentes
 
 1. [Stanford Encyclopedia of Philosophy, Chan Buddhism](https://plato.stanford.edu/entries/buddhism-chan/).
@@ -365,3 +374,13 @@ La ficha [[chan|Budismo chan]] desarrolla de manera monográfica la crítica de 
 21. [Yifa. The Origins of Buddhist Monastic Codes in China: An Annotated Translation and Study of the Chanyuan qinggui. University of Hawai‘i Press](https://uhpress.hawaii.edu/title/the-origins-of-buddhist-monastic-codes-in-china-an-annotated-translation-and-study-of-the-chanyuan-qinggui/?attribute_pa_format=paperback).
 
 22. [Chün-fang Yü. The Renewal of Buddhism in China: Zhuhong and the Late Ming Synthesis. Columbia University Press](https://cup.columbia.edu/book/the-renewal-of-buddhism-in-china/9780231198530/).
+
+23. [Elise Anne DeVido. Buddhism in Vietnam. Oxford Bibliographies, 2012](https://doi.org/10.1093/obo/9780195393521-0015).
+
+24. [Cuong Tu Nguyen. Zen in Medieval Vietnam: A Study and Translation of the Thiền Uyển Tập Anh. University of Hawai‘i Press, 1997](https://search.worldcat.org/title/Zen-in-medieval-Vietnam-%3A-a-study-and-translation-of-the-Thien-uyen-tap-anh/oclc/48138476).
+
+25. [UNESCO. Yen Tu-Vinh Nghiem-Con Son, Kiep Bac Complex of Monuments and Landscapes](https://whc.unesco.org/en/list/1732/).
+
+26. [Alexander Soucy. Zen Conquests: Buddhist Transformations in Contemporary Vietnam. University of Hawai‘i Press, 2022](https://uhpress.hawaii.edu/title/zen-conquests-buddhist-transformations-in-contemporary-vietnam/).
+
+27. [Plum Village. The Life Story of Thich Nhat Hanh, biografía institucional](https://plumvillage.org/about/thich-nhat-hanh/biography).

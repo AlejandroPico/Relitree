@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 9791
+palabras: 9860
 fuentes:
   - "https://www.pewresearch.org/religion/2025/06/09/hindu-population-change/"
   - "https://pluralism.org/hinduism"
@@ -606,6 +606,8 @@ fuentes:
   - "https://www.degruyterbrill.com/document/isbn/9789004488069/html"
   - "https://doi.org/10.1093/oso/9780197529133.001.0001"
   - "https://doi.org/10.1093/oxfordhb/9780199935420.013.006"
+  - "https://www.pewresearch.org/religion/2024/06/17/religion-and-spirituality-in-east-asian-societies/"
+  - "https://2021-2025.state.gov/reports/2022-report-on-international-religious-freedom/vietnam/"
 ---
 
 # Mapa religioso actual: demografía y tendencias
@@ -1366,6 +1368,10 @@ Las sociedades del Loto Blanco no forman una categoría censal contemporánea un
 
 El [[chan|budismo chan]] posee diversas genealogías y programas de práctica. Las encuestas en China y Asia oriental recogen respuestas de identificación religiosa y de prácticas o creencias que no son equivalentes entre sí y no desglosan universalmente las casas de Chan. Tampoco una cifra de asistentes a retiros equivale a un censo de religiosos ordenados o de seguidores que se identifiquen con el linaje. [589, 552, 553]
 
+### Vietnam: censo y encuesta, sin desglose de Thiền
+
+El censo vietnamita de 2019 registraba alrededor del 5 % de la población como budista, según el resumen del informe estadounidense de 2022; Pew (2024) encontró un 38 % de adultos que se identificaban como budistas. Los sistemas de medición y universos son distintos, por lo que la diferencia no prueba un crecimiento y ninguno ofrece un recuento de Thiền. Se conserva la ausencia de cifra específica fiable de este linaje. [590, 553, 591]
+
 ## Fuentes
 
 - Conrad Hackett y colaboradores. [How the Global Religious Landscape Changed From 2010 to 2020](https://www.pewresearch.org/religion/2025/06/09/how-the-global-religious-landscape-changed-from-2010-to-2020/). Pew Research Center, 2025.
@@ -2010,3 +2016,7 @@ El [[chan|budismo chan]] posee diversas genealogías y programas de práctica. L
 588. [Sébastien Billioud. Reclaiming the Wilderness: Contemporary Dynamics of the Yiguandao. Oxford University Press, 2020](https://doi.org/10.1093/oso/9780197529133.001.0001).
 
 589. [Jimmy Yu. A New Chan (Zen) School in Taiwan: Dharma Drum Lineage of Chan Buddhism. Oxford Handbook, 2014](https://doi.org/10.1093/oxfordhb/9780199935420.013.006).
+
+590. [Pew Research Center. Religion and Spirituality in East Asian Societies, 2024](https://www.pewresearch.org/religion/2024/06/17/religion-and-spirituality-in-east-asian-societies/).
+
+591. [U.S. Department of State. 2022 Report on International Religious Freedom: Vietnam, datos del censo de 2019](https://2021-2025.state.gov/reports/2022-report-on-international-religious-freedom/vietnam/).
