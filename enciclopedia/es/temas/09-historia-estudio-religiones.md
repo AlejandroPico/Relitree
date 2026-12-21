@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 9487
+palabras: 9583
 fuentes:
   - "https://fid4sa-repository.ub.uni-heidelberg.de/110/1/VedicCanon_1997.pdf"
   - "https://ich.unesco.org/en/RL/vedic-chanting-00062"
@@ -715,6 +715,9 @@ fuentes:
   - "https://doi.org/10.1017/CBO9780511558184.012"
   - "https://www.cambridge.org/core/books/abs/buddhism-legitimation-and-conflict/state-control-of-the-sangha-in-the-twentieth-century/5539594C8551A9608A950351FC684514"
   - "https://doi.org/10.1017/S0026749X25101613"
+  - "https://doi.org/10.7208/chicago/9780226000947.001.0001"
+  - "https://www.jstor.org/stable/j.ctt1rfspg6"
+  - "https://www.insightmeditationcenter.org/books-articles/insight-meditation-in-the-united-states-life-liberty-and-the-pursuit-of-happiness/"
 ---
 
 # Historia del estudio de las religiones
@@ -1477,6 +1480,10 @@ El estudio de [[theravada|Theravāda]] exige distinguir las genealogías de los 
 
 La historia de [[dhammayuttika|Dhammayuttika]] permite examinar la relación entre disciplinas de ordenación, cultura manuscrita, imprenta y construcción de una jerarquía nacional. Durante el siglo XIX Mongkut reformó un círculo de monjes de Siam mediante el estudio del pali y el contacto con maestros mon; después del ascenso al trono pudo ampliar su patronazgo. La ley de 1902 y las reorganizaciones de 1941 y 1962 constituyen fases diferentes de la administración. Los casos de resistencia regional, como el de Khruba Srivichai, advierten que las leyes y las memorias de los promotores no reflejan por sí solas la totalidad de la vida religiosa. [694, 695, 696]
 
+### Meditación laica y modernidad budista en Myanmar
+
+El estudio de [[vipassana|vipassana]] examina cómo la difusión del Abhidhamma y el proyecto de preservación del sāsana de Ledi Sayadaw contribuyeron al crecimiento de las redes laicas durante la dominación británica. Ingrid Jordt analiza la relación de la meditación extendida con la autoridad cultural y política en la Birmania independiente. Las líneas de Mahāsi y U Ba Khin dieron lugar a instituciones y formas de enseñanza distintas; los centros estadounidenses incorporaron aportaciones de varios maestros asiáticos. Se distingue la antigüedad de las nociones de vipassanā y sati de la cronología de los centros modernos de retiro. [697, 698, 699]
+
 ## Fuentes
 
 - Talal Asad. [Genealogies of Religion](https://www.press.jhu.edu/books/title/1644/genealogies-religion). Johns Hopkins University Press, 1993.
@@ -2217,3 +2224,9 @@ La historia de [[dhammayuttika|Dhammayuttika]] permite examinar la relación ent
 695. [Peter A. Jackson, State Control of the Sangha in the Twentieth Century, en Buddhism, Legitimation, and Conflict.](https://www.cambridge.org/core/books/abs/buddhism-legitimation-and-conflict/state-control-of-the-sangha-in-the-twentieth-century/5539594C8551A9608A950351FC684514).
 
 696. [Katherine A. Bowie, Erasure: The largest forcible mass disrobing of monks in modern Thai history, Modern Asian Studies.](https://doi.org/10.1017/S0026749X25101613).
+
+697. [Erik Braun, The Birth of Insight: Meditation, Modern Buddhism, and the Burmese Monk Ledi Sayadaw, University of Chicago Press (2013).](https://doi.org/10.7208/chicago/9780226000947.001.0001).
+
+698. [Ingrid Jordt, Burma’s Mass Lay Meditation Movement: Buddhism and the Cultural Construction of Power, Ohio University Press (2007), acceso abierto.](https://www.jstor.org/stable/j.ctt1rfspg6).
+
+699. [Gil Fronsdal, Insight Meditation in the United States: Life, Liberty, and the Pursuit of Happiness, en The Faces of Buddhism in America, University of California Press (1998).](https://www.insightmeditationcenter.org/books-articles/insight-meditation-in-the-united-states-life-liberty-and-the-pursuit-of-happiness/).

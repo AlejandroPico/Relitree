@@ -1,7 +1,7 @@
 ---
 estado: completo
 fase: E45
-palabras: 10490
+palabras: 10585
 ficha_resumen: {"Ámbito":"Sri Lanka, Sudeste Asiático y diásporas","Cronología":"Raíces antiguas; consolidación en Sri Lanka y redes medievales","Textos":"Tipiṭaka pali, Aṭṭhakathā y manuales","Doctrina":"Cuatro verdades, originación dependiente, no-yo y nibbāna","Organización":"Linajes monásticos, comunidades laicas y centros de estudio"}
 fuentes:
   - "https://assets.cambridge.org/97805213/64287/sample/9780521364287ws.pdf"
@@ -27,6 +27,11 @@ fuentes:
   - "https://suttacentral.net/an6.63/en/sujato"
   - "https://tile.loc.gov/storage-services/master/frd/frdcstdy/th/thailandcountrys00lepo/thailandcountrys00lepo.pdf"
   - "https://dhammatalks.net/accesstoinsight/html/lib/authors/thanissaro/customs.html"
+  - "https://doi.org/10.7208/chicago/9780226000947.001.0001"
+  - "https://www.bps.lk/book/the-progress-of-insight"
+  - "https://www.shambhala.com/products/s-n-goenka-emissary-of-insight"
+  - "https://www.paaukforestmonastery.org/"
+  - "https://api.pageplace.de/preview/DT0400.9781351050746_A39737655/preview-9781351050746_A39737655.pdf"
 ---
 
 # Budismo theravada
@@ -460,6 +465,10 @@ Relitree diferencia esta tradición general de los movimientos particulares [[dh
 
 [[dhammayuttika|Dhammayuttika]] surgió en Siam en el siglo XIX. Mongkut no introdujo una cuarta cesta en el canon pali ni una nueva vía doctrinal de liberación, sino una fraternidad identificada por la reforma de la observancia, la ordenación y el aprendizaje. Su historia permite distinguir el Vinaya de las leyes que organizan la administración nacional. El movimiento mantuvo lazos con maestros mon y posteriormente alcanzó destacada posición en el patrocinio real y en las redes internacionales de enseñanza. Tiene relaciones con la tradición de meditación del bosque, que incluye también ramas pertenecientes al Mahānikāya. [18, 22, 23]
 
+### Vipassana como movimiento moderno
+
+[[vipassana|Movimiento vipassana]] designa una historia de redes de enseñanza de visión interior y acceso de laicos a la práctica intensiva, desarrollada especialmente en Myanmar durante los siglos XIX y XX. No equivale al concepto pali vipassanā en todos sus usos anteriores. Ledi Sayadaw vinculó el conocimiento del Abhidhamma y la preservación del sāsana; U Ba Khin y Goenka y la línea de Mahāsi difundieron modelos diferentes. Otros centros como Pa-Auk combinan explícitamente serenidad y discernimiento. Las conexiones internacionales con programas de mindfulness deben distinguir sus objetivos educativos o clínicos de los fines religiosos de liberación. [24, 25, 26, 27, 28]
+
 ## Fuentes
 
 1. [Mohan Wijayaratna, Buddhist Monastic Life (Cambridge University Press), introducción.](https://assets.cambridge.org/97805213/64287/sample/9780521364287ws.pdf)
@@ -507,3 +516,13 @@ Relitree diferencia esta tradición general de los movimientos particulares [[dh
 22. [Library of Congress, Thailand: A Country Study, sección sobre budismo y organización del saṅgha.](https://tile.loc.gov/storage-services/master/frd/frdcstdy/th/thailandcountrys00lepo/thailandcountrys00lepo.pdf).
 
 23. [Ṭhānissaro Bhikkhu, The Customs of the Noble Ones, testimonio de la tradición forestal.](https://dhammatalks.net/accesstoinsight/html/lib/authors/thanissaro/customs.html).
+
+24. [Erik Braun, The Birth of Insight: Meditation, Modern Buddhism, and the Burmese Monk Ledi Sayadaw, University of Chicago Press (2013).](https://doi.org/10.7208/chicago/9780226000947.001.0001).
+
+25. [Mahasi Sayadaw, The Progress of Insight, Buddhist Publication Society.](https://www.bps.lk/book/the-progress-of-insight).
+
+26. [Daniel M. Stuart, S. N. Goenka: Emissary of Insight (2020).](https://www.shambhala.com/products/s-n-goenka-emissary-of-insight).
+
+27. [Pa-Auk Tawya Meditation Centre, enseñanza y condiciones de formación, sitio institucional.](https://www.paaukforestmonastery.org/).
+
+28. [Routledge Handbook of Yoga and Meditation Studies, muestra editorial, capítulo sobre antecedentes budistas de enfoques contemporáneos de mindfulness.](https://api.pageplace.de/preview/DT0400.9781351050746_A39737655/preview-9781351050746_A39737655.pdf).

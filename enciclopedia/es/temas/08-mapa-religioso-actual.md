@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 9142
+palabras: 9231
 fuentes:
   - "https://www.pewresearch.org/religion/2025/06/09/hindu-population-change/"
   - "https://pluralism.org/hinduism"
@@ -590,6 +590,10 @@ fuentes:
   - "https://ora.ox.ac.uk/objects/uuid%3A8da96d37-deb8-4604-acb7-3574bd078ec7/files/dsb3979233"
   - "https://bict.moe.go.th/wp-content/uploads/2025/11/%E0%B8%AB%E0%B8%99%E0%B8%B1%E0%B8%87%E0%B8%AA%E0%B8%B7%E0%B8%AD%E0%B8%AA%E0%B8%96%E0%B8%B4%E0%B8%95%E0%B8%B4-2567.pdf"
   - "https://www.cambridge.org/core/books/buddhism-and-comparative-constitutional-law/reconstituting-the-divided-sangha/9A273EC21BA3EE644855A32F416C9726"
+  - "https://www.jstor.org/stable/j.ctt1rfspg6"
+  - "https://www.shambhala.com/products/s-n-goenka-emissary-of-insight"
+  - "https://www.dharma.org/about-us/ims-history/"
+  - "https://www.insightmeditationcenter.org/books-articles/insight-meditation-in-the-united-states-life-liberty-and-the-pursuit-of-happiness/"
 ---
 
 # Mapa religioso actual: demografía y tendencias
@@ -1318,6 +1322,10 @@ Las principales concentraciones históricas de [[theravada|Theravāda]] están e
 
 El caso de [[dhammayuttika|Dhammayuttika]] muestra por qué la demografía debe separar la organización monástica de la pertenencia laica. Un registro tailandés de julio de 2022 distinguía 4.427 templos Thammayut y 38.680 Mahanikai. El compendio del Ministerio de Educación de 2024 identificaba 32.552 monjes Dhammayut y 218.603 Mahanikaya. Esas cifras describen templos y residentes en registros y fechas concretos; no pueden convertirse automáticamente en números de fieles ni sumarse a los datos del Theravāda sin doble contabilidad. La orden también tiene raíces en Camboya y comunidades internacionales. [571, 572, 573]
 
+### Vipassana: redes transnacionales sin padrón unitario
+
+El [[vipassana|movimiento vipassana]] tiene sus principales orígenes modernos en Myanmar y desarrolló importantes centros y redes en India, Europa y Norteamérica. Sus organizaciones incluyen monasterios, asociaciones laicas y centros de retiro. Las estadísticas de cursos, estancias y donaciones contabilizan actividades y participantes, no siempre personas únicas ni una pertenencia confesional exclusiva. Quien practica vipassana puede identificarse como budista de diversos linajes, adherirse a otra religión o no declararse afiliado. No debe sumarse un posible recuento institucional al de todos los budistas como si constituyera una categoría de censo independiente. [574, 575, 576, 577]
+
 ## Fuentes
 
 - Conrad Hackett y colaboradores. [How the Global Religious Landscape Changed From 2010 to 2020](https://www.pewresearch.org/religion/2025/06/09/how-the-global-religious-landscape-changed-from-2010-to-2020/). Pew Research Center, 2025.
@@ -1930,3 +1938,11 @@ El caso de [[dhammayuttika|Dhammayuttika]] muestra por qué la demografía debe 
 572. [Ministerio de Educación de Tailandia, Geographical, Economic, Political and Social Data 2024, tabla de asuntos religiosos.](https://bict.moe.go.th/wp-content/uploads/2025/11/%E0%B8%AB%E0%B8%99%E0%B8%B1%E0%B8%87%E0%B8%AA%E0%B8%B7%E0%B8%AD%E0%B8%AA%E0%B8%96%E0%B8%B4%E0%B8%95%E0%B8%B4-2567.pdf).
 
 573. [Reconstituting the Divided Sangha, en Buddhism and Comparative Constitutional Law, Cambridge University Press.](https://www.cambridge.org/core/books/buddhism-and-comparative-constitutional-law/reconstituting-the-divided-sangha/9A273EC21BA3EE644855A32F416C9726).
+
+574. [Ingrid Jordt, Burma’s Mass Lay Meditation Movement: Buddhism and the Cultural Construction of Power, Ohio University Press (2007), acceso abierto.](https://www.jstor.org/stable/j.ctt1rfspg6).
+
+575. [Daniel M. Stuart, S. N. Goenka: Emissary of Insight (2020).](https://www.shambhala.com/products/s-n-goenka-emissary-of-insight).
+
+576. [Insight Meditation Society, IMS History, cronología institucional.](https://www.dharma.org/about-us/ims-history/).
+
+577. [Gil Fronsdal, Insight Meditation in the United States: Life, Liberty, and the Pursuit of Happiness, en The Faces of Buddhism in America, University of California Press (1998).](https://www.insightmeditationcenter.org/books-articles/insight-meditation-in-the-united-states-life-liberty-and-the-pursuit-of-happiness/).

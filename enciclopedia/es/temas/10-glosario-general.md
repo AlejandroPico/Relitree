@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 9611
+palabras: 9699
 fuentes:
   - "https://fid4sa-repository.ub.uni-heidelberg.de/110/1/VedicCanon_1997.pdf"
   - "https://vedicheritage.gov.in/introduction/"
@@ -666,6 +666,9 @@ fuentes:
   - "https://suttacentral.net/edition/pli-tv-vi/brahmali/bu-vb-2-introduction/kd-2-introduction"
   - "https://dhammatalks.net/accesstoinsight/html/lib/authors/thanissaro/customs.html"
   - "https://www.dhammatalks.org/"
+  - "https://suttacentral.net/mn10/en/sujato"
+  - "https://www.bps.lk/book/practical-insight-meditation"
+  - "https://www.insightmeditationcenter.org/books-articles/insight-meditation-in-the-united-states-life-liberty-and-the-pursuit-of-happiness/"
 ---
 
 # Glosario general
@@ -1558,6 +1561,10 @@ En [[gaudiya|Vaishnavismo gaudiya]], **rasa** designa el sabor afectivo de la re
 
 **Dhammayuttika (Thammayut):** fraternidad theravāda reformada por Mongkut en Siam en la década de 1830. **Mahānikāya:** agrupación monástica mayoritaria en Tailandia. **Upasampadā:** ordenación plena. **Sīmā:** límite comunitario para determinados actos del Vinaya. **Pātimokkha:** conjunto de reglas disciplinarias objeto de recitación. **Dhutaṅga:** prácticas voluntarias de austeridad. **Kammaṭṭhāna:** base de trabajo meditativo y, en un sentido histórico, nombre de una corriente forestal asociada a Sao y Mun. **Ajahn:** maestro, título de respeto en el entorno tailandés. Véase [[dhammayuttika|Dhammayuttika]]. [645, 646, 647]
 
+### Vocabulario del movimiento vipassana
+
+**Vipassanā:** discernimiento o visión interior; también denominación de un movimiento moderno de meditación. **Samatha:** calma o serenidad. **Sati:** atención consciente, memoria o presencia de ánimo según contexto. **Satipaṭṭhāna:** establecimiento de la atención en cuerpo, sensaciones, mente y categorías de la enseñanza. **Vedanā:** tono afectivo agradable, desagradable o neutro. **Mettā:** benevolencia. **Noting:** recurso de reconocimiento breve en el método asociado a Mahāsi. **Sayadaw:** título de respeto de maestros monásticos en Myanmar. **Sāsana:** continuidad de la enseñanza y sus instituciones. **Insight meditation:** denominación de diversas redes internacionales. Véase [[vipassana|Movimiento vipassana]]. [648, 649, 650]
+
 ## Fuentes
 
 - Relitree. [Guía para agentes y colaboradores](https://github.com/AlejandroPico/Relitree/blob/main/agentes.md).
@@ -2251,3 +2258,9 @@ En [[gaudiya|Vaishnavismo gaudiya]], **rasa** designa el sabor afectivo de la re
 646. [Ṭhānissaro Bhikkhu, The Customs of the Noble Ones, testimonio de la tradición forestal.](https://dhammatalks.net/accesstoinsight/html/lib/authors/thanissaro/customs.html).
 
 647. [Dhammatalks.org, archivo de enseñanzas y biografías de maestros de la tradición Kammaṭṭhāna.](https://www.dhammatalks.org/).
+
+648. [Majjhima Nikāya 10, Satipaṭṭhāna Sutta, SuttaCentral.](https://suttacentral.net/mn10/en/sujato).
+
+649. [Mahasi Sayadaw, Practical Insight Meditation, Buddhist Publication Society.](https://www.bps.lk/book/practical-insight-meditation).
+
+650. [Gil Fronsdal, Insight Meditation in the United States: Life, Liberty, and the Pursuit of Happiness, en The Faces of Buddhism in America, University of California Press (1998).](https://www.insightmeditationcenter.org/books-articles/insight-meditation-in-the-united-states-life-liberty-and-the-pursuit-of-happiness/).

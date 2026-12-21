@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 9019
+palabras: 9105
 fuentes:
   - "https://books.google.com/books?vid=ISBN0521438780"
   - "https://academic.oup.com/book/36659"
@@ -509,6 +509,9 @@ fuentes:
   - "https://doi.org/10.1093/acrefore/9780199340378.013.968"
   - "https://bic.moe.go.th/images/stories/pdf/His_Majesty_King_Mongkut.pdf"
   - "https://suttacentral.net/edition/pli-tv-vi/brahmali/bu-vb-2-introduction/kd-2-introduction"
+  - "https://es.dhamma.org/reference-material/code-of-discipline/"
+  - "https://www.paaukforestmonastery.org/"
+  - "https://www.dharma.org/about-us/ims-history/"
 ---
 
 # Calendarios y festividades del mundo
@@ -1263,6 +1266,10 @@ Las comunidades de [[theravada|Theravāda]] observan días de uposatha asociados
 
 En el ámbito tailandés, el círculo de Mongkut se relacionó con el impulso de celebraciones como Māgha Pūjā, mientras que los monasterios [[dhammayuttika|Dhammayuttika]] comparten con otras fraternidades la observancia de uposatha, Vesak, vassa y las ofrendas de kathina. Las reglas de residencia monástica y las condiciones de una ceremonia de ofrendas son cuestiones disciplinarias específicas, diferentes de la fecha de una celebración nacional, que puede modificarse por el calendario civil. Las actividades en templos reales y los centros forestales pueden adquirir distinta solemnidad sin formar dos calendarios canónicos independientes. [494, 497, 498]
 
+### Retiros y calendarios de meditación
+
+El [[vipassana|movimiento vipassana]] moderno organiza retiros de diversas duraciones; la red de Goenka utiliza de manera destacada cursos introductorios de diez días. El calendario de cursos de una red no es un calendario litúrgico exclusivo del movimiento. En monasterios de orientación theravāda se mantienen observancias lunares, festividades como Vesak y actividades relacionadas con vassa y kathina, mientras que los centros no monásticos pueden ofrecer programas adaptados a las responsabilidades de sus asistentes. Ninguna duración de un curso certifica por sí sola el progreso espiritual del participante. [499, 500, 501]
+
 ## Fuentes
 
 - U.S. Naval Observatory. [Introduction to Calendars](https://aa.usno.navy.mil/faq/calendars).
@@ -1796,3 +1803,9 @@ En el ámbito tailandés, el círculo de Mongkut se relacionó con el impulso de
 497. [Ministerio de Educación de Tailandia, His Majesty King Mongkut’s Works and Achievements, biografía institucional.](https://bic.moe.go.th/images/stories/pdf/His_Majesty_King_Mongkut.pdf).
 
 498. [Bhikkhu Brahmali, introducción al Vinaya pali, SuttaCentral.](https://suttacentral.net/edition/pli-tv-vi/brahmali/bu-vb-2-introduction/kd-2-introduction).
+
+499. [Dhamma.org, Code of Discipline, información institucional sobre los cursos y financiación.](https://es.dhamma.org/reference-material/code-of-discipline/).
+
+500. [Pa-Auk Tawya Meditation Centre, enseñanza y condiciones de formación, sitio institucional.](https://www.paaukforestmonastery.org/).
+
+501. [Insight Meditation Society, IMS History, cronología institucional.](https://www.dharma.org/about-us/ims-history/).

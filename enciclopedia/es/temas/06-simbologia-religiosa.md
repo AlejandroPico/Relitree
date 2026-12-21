@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 9449
+palabras: 9538
 fuentes:
   - "https://academic.oup.com/book/50014/chapter-abstract/422709244"
   - "https://gretil.sub.uni-goettingen.de/gretil.htm"
@@ -568,6 +568,8 @@ fuentes:
   - "https://whc.unesco.org/en/list/479/"
   - "https://watbowon.org/the-history-of-wat-bowonniwet-vihara/history-2/"
   - "https://assets.cambridge.org/97805213/64287/sample/9780521364287ws.pdf"
+  - "https://www.vridhamma.org/The-Global-Vipassana-Pagoda"
+  - "https://commons.wikimedia.org/wiki/File:Global_Vipassana_Pagoda_1.jpg"
 ---
 
 # Simbología religiosa comparada
@@ -1314,6 +1316,10 @@ La rueda del dhamma, el árbol bodhi, las huellas del Buda, las escenas de los j
 
 Los recintos de [[dhammayuttika|Dhammayuttika]] incluyen símbolos y edificios compartidos con otros budismos theravāda: imágenes del Buda, estupas, cuencos de ofrendas y marcadores de sīmā vinculados a los límites rituales. El comportamiento de un religioso, el uso de los hábitos y la recepción de alimentos pueden mostrar su compromiso con una determinada interpretación de la disciplina, pero no permiten por sí solos identificar el linaje. Wat Bowonniwet de Bangkok se reconoce por su historia institucional y la relación con Mongkut, no por una equivalencia universal entre su arquitectura y la orden. [554, 555]
 
+### Simbología en las redes modernas de vipassana
+
+La meditación de [[vipassana|vipassana]] se difunde en redes que conservan signos del patrimonio budista y utilizan identificadores institucionales propios. La rueda del dhamma y la figura del Buda sentado no son emblemas exclusivos de una técnica. La Global Vipassana Pagoda, inaugurada en Mumbai en 2009, se vincula específicamente con el proyecto de S. N. Goenka y evoca la arquitectura de Shwedagon en Myanmar. Su rueda del dhamma y las reliquias atribuidas al Buda expresan memoria religiosa y agradecimiento. No es sede de todos los centros de meditación del mundo. [556, 557]
+
 ## Fuentes
 
 - The Metropolitan Museum of Art. [The Art of South and Southeast Asia: A Resource for Educators](https://resources.metmuseum.org/resources/metpublications/pdf/The_Art_of_South_and_Southeast_Asia_A_Resource_for_Educators.pdf). Apartados de iconografía budista.
@@ -1906,3 +1912,7 @@ Los recintos de [[dhammayuttika|Dhammayuttika]] incluyen símbolos y edificios c
 554. [Wat Bowonniwet Vihara, historia oficial del monasterio.](https://watbowon.org/the-history-of-wat-bowonniwet-vihara/history-2/).
 
 555. [Mohan Wijayaratna, Buddhist Monastic Life, Cambridge University Press (introducción).](https://assets.cambridge.org/97805213/64287/sample/9780521364287ws.pdf).
+
+556. [Vipassana Research Institute, Global Vipassana Pagoda, historia institucional del monumento.](https://www.vridhamma.org/The-Global-Vipassana-Pagoda).
+
+557. [Wikimedia Commons, Global Vipassana Pagoda, fotografía de la construcción del monumento (ficha documental).](https://commons.wikimedia.org/wiki/File:Global_Vipassana_Pagoda_1.jpg).

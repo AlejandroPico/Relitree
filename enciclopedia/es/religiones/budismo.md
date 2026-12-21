@@ -1,7 +1,7 @@
 ---
 estado: completo
 fase: E42
-palabras: 17403
+palabras: 17501
 titulo_indice: Budismo
 ficha_resumen: {"Cronología":"Desde aproximadamente 450 a. C.; actividad de Gautama","Origen":"Norte del subcontinente indio; medio shramánico","Enseñanzas":"Cuatro nobles verdades, sendero óctuple, karma, no-yo y liberación","Textos":"Canon pali, colecciones chinas y tibetanas, sutras y tratados","Tradiciones":"Theravada, mahayana y vajrayana; linajes y escuelas diversos","Comunidades":"Sangha monástica y laica; redes internacionales","Población":"324 millones de afiliados estimados en 2020 (Pew, 2025)"}
 fuentes:
@@ -78,6 +78,10 @@ fuentes:
   - "https://doi.org/10.1017/CBO9780511558184.012"
   - "https://dhammatalks.net/accesstoinsight/html/lib/authors/thanissaro/customs.html"
   - "https://www.cambridge.org/core/books/buddhism-and-comparative-constitutional-law/reconstituting-the-divided-sangha/9A273EC21BA3EE644855A32F416C9726"
+  - "https://doi.org/10.7208/chicago/9780226000947.001.0001"
+  - "https://www.jstor.org/stable/j.ctt1rfspg6"
+  - "https://www.shambhala.com/products/s-n-goenka-emissary-of-insight"
+  - "https://www.insightmeditationcenter.org/books-articles/insight-meditation-in-the-united-states-life-liberty-and-the-pursuit-of-happiness/"
 ---
 
 # Budismo
@@ -758,6 +762,10 @@ La tradición de los ancianos está desarrollada en dos fichas complementarias: 
 
 En la historia moderna del [[theravada|Theravāda]], un caso significativo de reorganización de la disciplina es [[dhammayuttika|Dhammayuttika]], fraternidad surgida en la década de 1830 bajo la dirección del príncipe Mongkut, futuro Rama IV. El estudio del canon pali, el contacto con monjes mon y la observancia del Vinaya precedieron al patronazgo de su reinado. La ley de 1902 integró las instituciones del reino en una jerarquía nacional, conservando dos grandes agrupaciones theravāda. La tradición forestal de Sao y Mun representa una destacada línea de enseñanza relacionada con Dhammayuttika, pero la meditación forestal tailandesa en su conjunto es más amplia que la fraternidad. El Thammayut camboyano tiene una historia institucional propia desde 1853. [70, 71, 72, 73]
 
+### El movimiento moderno de meditación vipassana
+
+La ficha [[vipassana|Movimiento vipassana]] desarrolla la expansión de la instrucción meditativa laica en Myanmar, la importancia del proyecto de Ledi Sayadaw, el crecimiento de Mahāsi Sāsana Yeiktha, la enseñanza de U Ba Khin y la red internacional de S. N. Goenka. El concepto clásico vipassanā es anterior al movimiento moderno; las formas de retiro, evaluación pedagógica y financiación de los centros surgieron en circunstancias históricas concretas. Las instituciones internacionales incluyen redes monásticas y no monásticas que presentan distintos énfasis, y los programas seculares de mindfulness no deben confundirse con una afiliación religiosa ni con toda la práctica theravāda. [74, 75, 76, 77]
+
 ## Fuentes
 
 1. [Rupert Gethin, The Foundations of Buddhism (Oxford, 1998), referencia bibliográfica Stanford](https://buddhiststudies.stanford.edu/book-3).
@@ -841,3 +849,11 @@ En la historia moderna del [[theravada|Theravāda]], un caso significativo de re
 72. [Ṭhānissaro Bhikkhu, The Customs of the Noble Ones, testimonio de la tradición forestal.](https://dhammatalks.net/accesstoinsight/html/lib/authors/thanissaro/customs.html).
 
 73. [Reconstituting the Divided Sangha, en Buddhism and Comparative Constitutional Law, Cambridge University Press.](https://www.cambridge.org/core/books/buddhism-and-comparative-constitutional-law/reconstituting-the-divided-sangha/9A273EC21BA3EE644855A32F416C9726).
+
+74. [Erik Braun, The Birth of Insight: Meditation, Modern Buddhism, and the Burmese Monk Ledi Sayadaw, University of Chicago Press (2013).](https://doi.org/10.7208/chicago/9780226000947.001.0001).
+
+75. [Ingrid Jordt, Burma’s Mass Lay Meditation Movement: Buddhism and the Cultural Construction of Power, Ohio University Press (2007), acceso abierto.](https://www.jstor.org/stable/j.ctt1rfspg6).
+
+76. [Daniel M. Stuart, S. N. Goenka: Emissary of Insight (2020).](https://www.shambhala.com/products/s-n-goenka-emissary-of-insight).
+
+77. [Gil Fronsdal, Insight Meditation in the United States: Life, Liberty, and the Pursuit of Happiness, en The Faces of Buddhism in America, University of California Press (1998).](https://www.insightmeditationcenter.org/books-articles/insight-meditation-in-the-united-states-life-liberty-and-the-pursuit-of-happiness/).

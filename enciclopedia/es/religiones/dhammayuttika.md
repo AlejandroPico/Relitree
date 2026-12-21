@@ -1,7 +1,7 @@
 ---
 estado: completo
 fase: E45
-palabras: 10518
+palabras: 10613
 ficha_resumen: {"Ámbito":"Tailandia, Camboya y redes internacionales","Fundación":"Década de 1830, príncipe Mongkut","Tipo":"Fraternidad monástica Theravāda","Centro histórico":"Wat Bowonniwet Vihara, Bangkok","Textos":"Canon pali, Vinaya y comentarios","Tradición":"Disciplina reformada, estudio y corrientes forestales"}
 fuentes:
   - "https://tile.loc.gov/storage-services/master/frd/frdcstdy/th/thailandcountrys00lepo/thailandcountrys00lepo.pdf"
@@ -27,6 +27,9 @@ fuentes:
   - "https://atbu.org/node/30"
   - "https://commons.wikimedia.org/wiki/File:Mongkut_portrait.jpg"
   - "https://suttacentral.net/"
+  - "https://www.dharma.org/about-us/ims-history/"
+  - "https://www.insightmeditationcenter.org/books-articles/insight-meditation-in-the-united-states-life-liberty-and-the-pursuit-of-happiness/"
+  - "https://api.pageplace.de/preview/DT0400.9781351050746_A39737655/preview-9781351050746_A39737655.pdf"
 ---
 
 # Dhammayuttika
@@ -420,6 +423,10 @@ El peso institucional de una corriente no se deduce exclusivamente de su porcent
   <figcaption>Templos por afiliación en Tailandia. Registro de julio de 2022; instituciones, no personas. Esquema original de Relitree.</figcaption>
 </figure>
 
+### Relación con las redes de vipassanā
+
+El [[vipassana|movimiento vipassana]] moderno tiene una importante raíz birmana y no constituye una suborden de Dhammayuttika. Algunos maestros occidentales de meditación han combinado aprendizajes de líneas de visión interior y de maestros forestales de Tailandia. La circulación de enseñanzas no identifica por sí sola la ordenación de los instructores. Las ramas forestales de Ajahn Sao y Ajahn Mun se vinculan con Dhammayuttika, mientras que la de Ajahn Chah pertenece al Mahānikāya; ambas han contribuido a relaciones de enseñanza internacionales diferentes. Los propósitos del discernimiento y de la concentración pueden compartirse sin uniformidad institucional ni técnica. [24, 25, 26]
+
 ## Fuentes
 
 1. [Library of Congress, Thailand: A Country Study, sección sobre budismo y organización del saṅgha.](https://tile.loc.gov/storage-services/master/frd/frdcstdy/th/thailandcountrys00lepo/thailandcountrys00lepo.pdf)
@@ -467,3 +474,9 @@ El peso institucional de una corriente no se deduce exclusivamente de su porcent
 22. [Wikimedia Commons, retrato de Mongkut, autor desconocido, realizado entre 1851 y 1868, de dominio público en Tailandia (reproducción documental).](https://commons.wikimedia.org/wiki/File:Mongkut_portrait.jpg)
 
 23. [SuttaCentral, corpus y correspondencias de las escrituras tempranas.](https://suttacentral.net/)
+
+24. [Insight Meditation Society, IMS History, cronología institucional.](https://www.dharma.org/about-us/ims-history/).
+
+25. [Gil Fronsdal, Insight Meditation in the United States: Life, Liberty, and the Pursuit of Happiness, en The Faces of Buddhism in America, University of California Press (1998).](https://www.insightmeditationcenter.org/books-articles/insight-meditation-in-the-united-states-life-liberty-and-the-pursuit-of-happiness/).
+
+26. [Routledge Handbook of Yoga and Meditation Studies, muestra editorial, capítulo sobre antecedentes budistas de enfoques contemporáneos de mindfulness.](https://api.pageplace.de/preview/DT0400.9781351050746_A39737655/preview-9781351050746_A39737655.pdf).

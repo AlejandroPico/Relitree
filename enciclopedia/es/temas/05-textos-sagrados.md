@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 9939
+palabras: 10031
 fuentes:
   - "https://obnb.uk/p16707532-the-rigveda-the-earliest-religious-poetry-of-india"
   - "https://fid4sa-repository.ub.uni-heidelberg.de/110/1/VedicCanon_1997.pdf"
@@ -615,6 +615,10 @@ fuentes:
   - "https://www.lib.kmutt.ac.th/en/kingmongkutstudy-masterylearning/"
   - "https://suttacentral.net/edition/pli-tv-vi/brahmali/bu-vb-2-introduction/kd-2-introduction"
   - "https://atbu.org/node/30"
+  - "https://doi.org/10.7208/chicago/9780226000947.001.0001"
+  - "https://suttacentral.net/mn10/en/sujato"
+  - "https://www.bps.lk/book/practical-insight-meditation"
+  - "https://www.bps.lk/book/the-progress-of-insight"
 ---
 
 # Textos sagrados del mundo comparados
@@ -1397,6 +1401,10 @@ En [[theravada|Budismo theravada]], las tres colecciones se distinguen por su fu
 
 [[dhammayuttika|Dhammayuttika]] constituye un ejemplo moderno de reforma sobre el mismo canon pali empleado por la tradición theravāda general. Mongkut recurrió al estudio de textos y al contacto con linajes mon para examinar las normas de la vida monástica. La creación de centros de formación, la difusión de los libros mediante imprenta y la organización de programas educativos extendieron las interpretaciones de la disciplina. El Vinaya no se identifica con las leyes civiles del Estado ni con las convenciones voluntarias de un monasterio. El Pātimokkha de los monjes theravāda, con 227 reglas, forma parte de este patrimonio disciplinario; las trece austeridades dhutaṅga son prácticas voluntarias y no otras trece reglas añadidas. [600, 601, 602]
 
+### Textos antiguos y manuales modernos de vipassanā
+
+El [[vipassana|movimiento vipassana]] moderno remite al Satipaṭṭhāna Sutta (MN 10), a su exposición relacionada en DN 22 y a la tradición de comentarios, entre ellos el Visuddhimagga de Buddhaghosa. Las exposiciones modernas de Ledi Sayadaw, Mahāsi y otros maestros utilizan este patrimonio, pero sus manuales no son sutras antiguos ni constituyen una nueva cesta canónica. La técnica de reconocimiento de Mahāsi y las enseñanzas de U Ba Khin y Goenka organizan ejercicios de modo diferente. La comparación debe diferenciar los discursos pali conservados, la sistematización de los comentarios y la instrucción contemporánea. [603, 604, 605, 606]
+
 ## Fuentes
 
 - UNESCO. [Tradition of Vedic chanting](https://ich.unesco.org/en/RL/vedic-chanting-00062).
@@ -2037,3 +2045,11 @@ En [[theravada|Budismo theravada]], las tres colecciones se distinguen por su fu
 601. [Bhikkhu Brahmali, introducción al Vinaya pali, SuttaCentral.](https://suttacentral.net/edition/pli-tv-vi/brahmali/bu-vb-2-introduction/kd-2-introduction).
 
 602. [International Association of Theravāda Buddhist Universities, Mahamakut Buddhist University, historia institucional.](https://atbu.org/node/30).
+
+603. [Erik Braun, The Birth of Insight: Meditation, Modern Buddhism, and the Burmese Monk Ledi Sayadaw, University of Chicago Press (2013).](https://doi.org/10.7208/chicago/9780226000947.001.0001).
+
+604. [Majjhima Nikāya 10, Satipaṭṭhāna Sutta, SuttaCentral.](https://suttacentral.net/mn10/en/sujato).
+
+605. [Mahasi Sayadaw, Practical Insight Meditation, Buddhist Publication Society.](https://www.bps.lk/book/practical-insight-meditation).
+
+606. [Mahasi Sayadaw, The Progress of Insight, Buddhist Publication Society.](https://www.bps.lk/book/the-progress-of-insight).

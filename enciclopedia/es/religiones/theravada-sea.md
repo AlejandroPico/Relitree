@@ -1,7 +1,7 @@
 ---
 estado: completo
 fase: E45
-palabras: 10553
+palabras: 10640
 ficha_resumen: {"Ámbito":"Myanmar, Tailandia, Laos, Camboya y sur de Vietnam","Cronología":"Testimonios del primer milenio; consolidaciones medievales y reformas modernas","Textos":"Canon pali y tradiciones vernáculas","Organización":"Saṅghas y linajes regionales","Prácticas":"Donaciones, ordenación, calendarios lunares, estudio y meditación"}
 fuentes:
   - "https://www.cambridge.org/core/books/abs/buddhism-across-asia/theravada-buddhist-ecumene-in-the-fifteenth-century-intellectual-foundations-and-material-representations/BC2EEA3875E67D987B99EA2D739E8B83"
@@ -31,6 +31,10 @@ fuentes:
   - "https://doi.org/10.1017/S0026749X25101613"
   - "https://dhammatalks.net/accesstoinsight/html/lib/authors/thanissaro/customs.html"
   - "https://bict.moe.go.th/wp-content/uploads/2025/11/%E0%B8%AB%E0%B8%99%E0%B8%B1%E0%B8%87%E0%B8%AA%E0%B8%B7%E0%B8%AD%E0%B8%AA%E0%B8%96%E0%B8%B4%E0%B8%95%E0%B8%B4-2567.pdf"
+  - "https://doi.org/10.7208/chicago/9780226000947.001.0001"
+  - "https://www.jstor.org/stable/j.ctt1rfspg6"
+  - "https://www.shambhala.com/products/s-n-goenka-emissary-of-insight"
+  - "https://www.insightmeditationcenter.org/books-articles/insight-meditation-in-the-united-states-life-liberty-and-the-pursuit-of-happiness/"
 ---
 
 # Theravada del Sudeste Asiático
@@ -467,6 +471,10 @@ El mapa de Relitree debe representar la relación como una red histórica, no co
 
 El caso de [[dhammayuttika|Dhammayuttika]] muestra las conexiones regionales y los cambios de gobierno del saṅgha. Mongkut constituyó una fraternidad en Siam mediante el estudio del Vinaya y el contacto con maestros mon; en 1853 se desarrolló una rama Thammayut en Camboya, relacionada con el patronazgo real. Las leyes tailandesas de 1902, 1941 y 1962 y la reconstrucción camboyana después de 1979 pertenecen a contextos diferentes. Las comunidades forestales vinculadas a Ajahn Sao y Ajahn Mun se extendieron por la región; no todos los centros de meditación del bosque pertenecen a Dhammayuttika. Los datos de monasterios y residentes de las dos órdenes deben distinguirse de un censo de fieles. [18, 24, 25, 26, 27]
 
+### Myanmar y la formación de un movimiento internacional de meditación
+
+El estudio [[vipassana|Movimiento vipassana]] profundiza en la respuesta religiosa a las transformaciones coloniales de Myanmar, con Ledi Sayadaw y sus proyectos de aprendizaje del Abhidhamma, las instituciones de Mahāsi y U Ba Khin y la llegada de Goenka a India en 1969. Las prácticas de visión interior no eran nuevas en sí mismas; su extensión institucional entre laicos, los manuales y los centros especializados sí adoptaron modelos históricos recientes. Las relaciones con enseñanzas forestales tailandesas y centros internacionales no convierten los diversos linajes en una sola organización. [28, 29, 30, 31]
+
 ## Fuentes
 
 1. [Tilman Frasch, The Theravada Buddhist Ecumene in the Fifteenth Century.](https://www.cambridge.org/core/books/abs/buddhism-across-asia/theravada-buddhist-ecumene-in-the-fifteenth-century-intellectual-foundations-and-material-representations/BC2EEA3875E67D987B99EA2D739E8B83)
@@ -522,3 +530,11 @@ El caso de [[dhammayuttika|Dhammayuttika]] muestra las conexiones regionales y l
 26. [Ṭhānissaro Bhikkhu, The Customs of the Noble Ones, testimonio de la tradición forestal.](https://dhammatalks.net/accesstoinsight/html/lib/authors/thanissaro/customs.html).
 
 27. [Ministerio de Educación de Tailandia, Geographical, Economic, Political and Social Data 2024, tabla de asuntos religiosos.](https://bict.moe.go.th/wp-content/uploads/2025/11/%E0%B8%AB%E0%B8%99%E0%B8%B1%E0%B8%87%E0%B8%AA%E0%B8%B7%E0%B8%AD%E0%B8%AA%E0%B8%96%E0%B8%B4%E0%B8%95%E0%B8%B4-2567.pdf).
+
+28. [Erik Braun, The Birth of Insight: Meditation, Modern Buddhism, and the Burmese Monk Ledi Sayadaw, University of Chicago Press (2013).](https://doi.org/10.7208/chicago/9780226000947.001.0001).
+
+29. [Ingrid Jordt, Burma’s Mass Lay Meditation Movement: Buddhism and the Cultural Construction of Power, Ohio University Press (2007), acceso abierto.](https://www.jstor.org/stable/j.ctt1rfspg6).
+
+30. [Daniel M. Stuart, S. N. Goenka: Emissary of Insight (2020).](https://www.shambhala.com/products/s-n-goenka-emissary-of-insight).
+
+31. [Gil Fronsdal, Insight Meditation in the United States: Life, Liberty, and the Pursuit of Happiness, en The Faces of Buddhism in America, University of California Press (1998).](https://www.insightmeditationcenter.org/books-articles/insight-meditation-in-the-united-states-life-liberty-and-the-pursuit-of-happiness/).
