@@ -1,5 +1,9 @@
 # Relitree
 
+**Versión 1.8.113**
+
+E46.2a: Budismo coreano (seon) completado (10.776 palabras de cuerpo, 15 figuras: una fotografía acreditada reutilizada como contexto de Silla y 14 esquemas originales; 30 fuentes). E46 alcanza tres de doce entradas completas; quedan nueve. Revisión acumulativa de E01 (05–10), Budismo, Budismo mahayana y Budismo chan. Se desarrollan la implantación en las Nueve Montañas, Jinul y el debate súbito/gradual, la investigación del hwadu, el patrimonio textual de Goryeo, la transformación institucional, las comunidades femeninas y el calendario. Se incorporan los datos censales de Corea del Sur de 2025 publicados en 2026, sin atribuirlos a Seon. Pendiente específico de fotografía documental de E40.1. Siguiente: Budismo won (E46.2b).
+
 **Versión 1.8.112**
 
 E46.1b: Hòa Hảo completado (11.615 palabras de cuerpo, 14 figuras: 2 reproducciones acreditadas reutilizadas como contexto comparativo y 12 esquemas originales; 27 fuentes). E46 alcanza dos de doce entradas completas; quedan diez. Revisión acumulativa de E01 (05, 06, 07, 08, 09 y 10), Budismo, Budismo mahayana, Budismo vietnamita (thiền) y Bửu Sơn Kỳ Hương (11.009 palabras de cuerpo y 23 fuentes tras ampliar la comparación demográfica). Se distinguen el corpus de seis libros, las cuatro gratitudes, el culto doméstico, la historia institucional y las comunidades independientes. Se contrastan las categorías separadas del censo vietnamita de 2019 y las cifras administrativas de diciembre de 2021, sin inferir crecimiento ni sumar poblaciones. Se enlazan nuevas fuentes documentales y confesionales; no se incorporan archivos fotográficos nuevos. Se conserva el pendiente específico de fotografía documental de E40.1. Siguiente: Budismo coreano (seon), E46.2a.

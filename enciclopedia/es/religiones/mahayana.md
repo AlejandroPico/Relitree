@@ -1,7 +1,7 @@
 ---
 estado: completo
 fase: E45
-palabras: 10642
+palabras: 10702
 ficha_resumen: {"Ámbito":"India histórica, Asia oriental, Himalaya y redes internacionales","Cronología":"Documentación desde los primeros siglos de nuestra era","Tipo":"Familia de tradiciones budistas","Ideal":"Camino del bodhisattva y aspiración a la budeidad","Textos":"Sutras mahayana, tratados y comentarios","Filosofías":"Madhyamaka, Yogācāra y desarrollos regionales","Demografía":"Sin recuento universal desglosado por escuela"}
 fuentes:
   - "https://doi.org/10.1093/obo/9780195393521-0145"
@@ -54,6 +54,9 @@ fuentes:
   - "https://hhtai.scholars.harvard.edu/publications/millenarianism-and-peasant-politics-vietnam"
   - "https://rw-ktf.univie.ac.at/en/research/drittmittelforschung/poetic-instructions-on-prophecy"
   - "https://religion.vn/religion/hoa-hao-buddhism-post1XR2O0Za4N.html"
+  - "https://plato.stanford.edu/entries/korean-buddhism/"
+  - "https://uhpress.hawaii.edu/title/numinous-awareness-is-never-dark-the-korean-buddhist-master-chinuls-excerpts-on-zen-practice/"
+  - "https://www.mods.go.kr/boardDownload.es?bid=203&list_no=448072&seq=1#page=46"
 ---
 # Budismo mahayana
 
@@ -476,6 +479,10 @@ Bửu Sơn Kỳ Hương combina elementos de formación moral de raíz budista y
 
 La tradición [[hoa-hao|Hòa Hảo]] se vincula a la historia devocional y reformista vietnamita a través de [[buu-son|Bửu Sơn Kỳ Hương]], el cultivo laico, la gratitud y las expectativas acerca de Maitreya. Este parentesco histórico y doctrinal no implica la subordinación a una orden de Thiền o de Tierra Pura. Los textos vietnamitas del fundador y la historia institucional ofrecen criterios adicionales de identificación. [48, 49, 50]
 
+### El seon coreano y la recepción de Chan
+
+[[seon|Seon]] implantó linajes meditativos en la península coreana desde Silla tardía, y Jinul elaboró una síntesis del cultivo de la mente que dialogaba con el pensamiento Hwaeom. El patronazgo, la disciplina, la lectura de sutras y la formación contemplativa coexistieron en monasterios coreanos. Las cifras de budistas de Corea del Sur no proporcionan un desglose por orden o práctica específica. [51, 52, 53]
+
 ## Fuentes
 
 1. [David Drewes, Early Mahayana, Oxford Bibliographies in Buddhism](https://doi.org/10.1093/obo/9780195393521-0145).
@@ -577,3 +584,9 @@ La tradición [[hoa-hao|Hòa Hảo]] se vincula a la historia devocional y refor
 49. [Universidad de Viena, Poetic Instructions on Prophecy: proyecto de investigación sobre la literatura religiosa de Hòa Hảo](https://rw-ktf.univie.ac.at/en/research/drittmittelforschung/poetic-instructions-on-prophecy).
 
 50. [Comité Gubernamental de Asuntos Religiosos de Vietnam, Hòa Hảo Buddhism (descripción institucional)](https://religion.vn/religion/hoa-hao-buddhism-post1XR2O0Za4N.html).
+
+51. [Korean Buddhism, Stanford Encyclopedia of Philosophy](https://plato.stanford.edu/entries/korean-buddhism/).
+
+52. [Robert E. Buswell Jr., Numinous Awareness Is Never Dark: The Korean Buddhist Master Chinul’s Excerpts on Zen Practice, University of Hawaiʻi Press](https://uhpress.hawaii.edu/title/numinous-awareness-is-never-dark-the-korean-buddhist-master-chinuls-excerpts-on-zen-practice/).
+
+53. [Ministry of Data and Statistics, censo de población y vivienda de 2025, tablas 31–32 y anexos de religión (publicado en 2026)](https://www.mods.go.kr/boardDownload.es?bid=203&list_no=448072&seq=1#page=46).

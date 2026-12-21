@@ -1,7 +1,7 @@
 ---
 estado: completo
 fase: E45
-palabras: 10760
+palabras: 10826
 ficha_resumen: {"Ámbito":"China y redes transregionales de Asia oriental","Cronología":"Desde los siglos VI–VII; expansión Tang y consolidación Song","Tipo":"Familia de tradiciones Mahāyāna de transmisión y meditación","Maestros":"Bodhidharma, Huineng, Mazu, Linji, Hongzhi, Dahui","Textos":"Sutra de la Plataforma, yulu, registros de lámpara y gong’an","Linajes":"Guiyang, Linji, Caodong, Yunmen, Fayan","Demografía":"Sin estimación homogénea por linaje o práctica"}
 fuentes:
   - "https://plato.stanford.edu/entries/buddhism-chan/"
@@ -36,6 +36,8 @@ fuentes:
   - "https://uhpress.hawaii.edu/title/zen-conquests-buddhist-transformations-in-contemporary-vietnam/"
   - "https://plumvillage.org/community/order-of-interbeing"
   - "https://www.mdpi.com/2077-1444/15/3/352"
+  - "https://jokb.org/bbs/content.php?co_id=103020"
+  - "https://jokb.org/bbs/content.php?co_id=3050"
 ---
 # Budismo chan
 
@@ -483,6 +485,10 @@ La ficha conserva sin estimar las magnitudes numéricas de la tradición cuando 
 
 El nodo [[thien|Budismo vietnamita (thiền)]] distingue genealogías medievales, Trúc Lâm en la dinastía Trần y la renovación moderna de Thích Thanh Từ. La Orden del Interser de Thích Nhất Hạnh se presenta en relación con la genealogía Lâm Tế y las enseñanzas del bodhisattva. La recepción de Chan se estudia como un proceso de transformación local y no como reproducción íntegra de las casas chinas. [27, 28, 29, 30, 31, 32]
 
+### Seon y los linajes coreanos
+
+La formación histórica de [[seon|Seon]], desde la recepción de linajes chinos en Silla tardía hasta la articulación de las Nueve Montañas y la reforma de Jinul, ejemplifica la adaptación de Chan a instituciones y contextos regionales distintos. La investigación de hwadu se relaciona con Dahui y con el problema de la naturaleza búdica; la actual orden Jogye preserva esa herencia junto con otros ámbitos de formación. [17, 33, 34]
+
 ## Fuentes
 
 1. [Peter D. Hershock. Chan Buddhism. Stanford Encyclopedia of Philosophy](https://plato.stanford.edu/entries/buddhism-chan/).
@@ -548,3 +554,7 @@ El nodo [[thien|Budismo vietnamita (thiền)]] distingue genealogías medievales
 31. [Plum Village. The Order of Interbeing, autodescripción institucional](https://plumvillage.org/community/order-of-interbeing).
 
 32. [(Re-)invented Chan Lineage, Unique Vietnamese Meditation School, or Both? Thích Thanh Từ’s “Revived” Trúc Lâm Tradition of Thiền Tông. Religions, 2024](https://www.mdpi.com/2077-1444/15/3/352).
+
+33. [Jogye Order, The Jogye Order of Korean Buddhism (historia institucional)](https://jokb.org/bbs/content.php?co_id=103020).
+
+34. [Jogye Order, Ganhwa Seon of Korean Buddhism](https://jokb.org/bbs/content.php?co_id=3050).

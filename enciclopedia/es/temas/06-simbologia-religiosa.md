@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 10294
+palabras: 10351
 fuentes:
   - "https://academic.oup.com/book/50014/chapter-abstract/422709244"
   - "https://gretil.sub.uni-goettingen.de/gretil.htm"
@@ -607,6 +607,8 @@ fuentes:
   - "https://religion.vn/religion/hoa-hao-buddhism-post1XR2O0Za4N.html"
   - "https://pghh.org.vn/news/?CatID=21&ID=90"
   - "https://vnforb.org/wp-content/uploads/sites/5/2024/04/HOAHAO-BUDDHISM-by-NGUYEN-LONG-THANH-NAM.pdf"
+  - "https://jokb.org/bbs/content.php?co_id=3050"
+  - "https://www.jokb.org/bbs/content.php?co_id=202030"
 ---
 
 # Simbología religiosa comparada
@@ -1397,6 +1399,10 @@ La tradición del delta del Mekong conserva el uso de trần điều, tela de to
 
 La tela parda o trần dà de Hòa Hảo se integra en una práctica doméstica que valora la sencillez material y las ofrendas austeras. No es equivalente a una imagen figurativa de Amitābha o de Maitreya ni basta su color para identificar la afiliación de un espacio religioso. Las cuatro gratitudes y el recuerdo del Buda articulan relaciones entre estos referentes simbólicos y la ética cotidiana. Véase [[hoa-hao|Hòa Hảo]]. [592, 593, 594]
 
+### Simbología y patrimonio del seon coreano
+
+Los monasterios de [[seon|Seon]] comparten símbolos budistas como la rueda del Dharma y el loto, junto a referencias de transmisión y ceremonias de memoria. El nombre Jogye remite a Caoxi, asociado a Huineng. La representación de los Tres Tesoros se vincula asimismo a Tongdosa, Haeinsa y Songgwangsa; no son emblemas privativos de un solo linaje de meditación. [595, 596]
+
 ## Fuentes
 
 - The Metropolitan Museum of Art. [The Art of South and Southeast Asia: A Resource for Educators](https://resources.metmuseum.org/resources/metpublications/pdf/The_Art_of_South_and_Southeast_Asia_A_Resource_for_Educators.pdf). Apartados de iconografía budista.
@@ -2067,3 +2073,7 @@ La tela parda o trần dà de Hòa Hảo se integra en una práctica doméstica 
 593. [Giáo hội Phật giáo Hòa Hảo, Cách tu hiền và sự ăn ở của một người bổn đạo (fuente primaria)](https://pghh.org.vn/news/?CatID=21&ID=90).
 
 594. [Nguyễn Long Thành Nam, Hòa Hảo Buddhism in the Course of Vietnam's National History (perspectiva confesional)](https://vnforb.org/wp-content/uploads/sites/5/2024/04/HOAHAO-BUDDHISM-by-NGUYEN-LONG-THANH-NAM.pdf).
+
+595. [Jogye Order, Ganhwa Seon of Korean Buddhism](https://jokb.org/bbs/content.php?co_id=3050).
+
+596. [Jogye Order, Three Jewel Temples](https://www.jokb.org/bbs/content.php?co_id=202030).

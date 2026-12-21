@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 9831
+palabras: 9885
 fuentes:
   - "https://books.google.com/books?vid=ISBN0521438780"
   - "https://academic.oup.com/book/36659"
@@ -535,6 +535,8 @@ fuentes:
   - "https://religion.vn/religion/ceremony-marks-105th-birthday-of-hoa-hao-buddhisms-founder-postGYn4PYznXl.html"
   - "https://tracuu-sdttg.angiang.gov.vn/trang/TinTuc/111/1409/So-Dan-toc-va-Ton-giao-tinh-tham-hoi--chuc-mung-dai-le-ky-niem-lan-thu-86-nam-ngay-duc-Huynh-Giao-Chu-khai-sang-dao-Phat-giao-Hoa-Hao.html"
   - "https://indochine.uqam.ca/en/historical-dictionary/652-hunh-phu-s-19201947.html"
+  - "https://jokb.org/bbs/content.php?co_id=3040"
+  - "https://ich.unesco.org/en/RL/yeondeunghoe-lantern-lighting-festival-in-the-republic-of-korea-00882"
 ---
 
 # Calendarios y festividades del mundo
@@ -1333,6 +1335,10 @@ Las conmemoraciones del fundador de [[buu-son|Bửu Sơn Kỳ Hương]], entre e
 
 El aniversario de la fundación de Hòa Hảo se conmemora el día 18 del quinto mes del calendario lunisolar vietnamita (1939), mientras que el nacimiento de Huỳnh Phú Sổ se conmemora el día 25 del undécimo mes lunar (1919). Parte de la historiografía utiliza 1920 en el calendario gregoriano. La equivalencia de las celebraciones varía cada año. Véase [[hoa-hao|Hòa Hảo]]. [522, 523, 524]
 
+### Calendario budista coreano y retiros de Seon
+
+En Corea el nacimiento de Gautama se celebra en torno al octavo día del cuarto mes lunar, con la fiesta de faroles Yeondeunghoe, reconocida por UNESCO en 2020. Los retiros de verano e invierno de comunidades [[seon|Seon]] tienen una función formativa distinta de las celebraciones colectivas y devocionales; sus convocatorias dependen de la institución. [525, 526]
+
 ## Fuentes
 
 - U.S. Naval Observatory. [Introduction to Calendars](https://aa.usno.navy.mil/faq/calendars).
@@ -1918,3 +1924,7 @@ El aniversario de la fundación de Hòa Hảo se conmemora el día 18 del quinto
 523. [Provincia de An Giang, conmemoración del 86.º aniversario de la fundación (2025)](https://tracuu-sdttg.angiang.gov.vn/trang/TinTuc/111/1409/So-Dan-toc-va-Ton-giao-tinh-tham-hoi--chuc-mung-dai-le-ky-niem-lan-thu-86-nam-ngay-duc-Huynh-Giao-Chu-khai-sang-dao-Phat-giao-Hoa-Hao.html).
 
 524. [Historical Dictionary of Indochina, Huỳnh Phú Sổ (1920–1947), UQAM](https://indochine.uqam.ca/en/historical-dictionary/652-hunh-phu-s-19201947.html).
+
+525. [Jogye Order, Course of Practice at Seon Center](https://jokb.org/bbs/content.php?co_id=3040).
+
+526. [UNESCO, Yeondeunghoe, lantern lighting festival](https://ich.unesco.org/en/RL/yeondeunghoe-lantern-lighting-festival-in-the-republic-of-korea-00882).

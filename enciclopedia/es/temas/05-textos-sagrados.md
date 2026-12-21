@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 10853
+palabras: 10919
 fuentes:
   - "https://obnb.uk/p16707532-the-rigveda-the-earliest-religious-poetry-of-india"
   - "https://fid4sa-repository.ub.uni-heidelberg.de/110/1/VedicCanon_1997.pdf"
@@ -657,6 +657,9 @@ fuentes:
   - "https://rw-ktf.univie.ac.at/en/research/drittmittelforschung/poetic-instructions-on-prophecy"
   - "https://www.hoahao.org/a4419/hoa-hao-sacred-texts"
   - "https://pghh.org.vn/news/?CatID=21&ID=90"
+  - "https://uhpress.hawaii.edu/title/numinous-awareness-is-never-dark-the-korean-buddhist-master-chinuls-excerpts-on-zen-practice/"
+  - "https://www.unesco.org/en/memory-world/printing-woodblocks-tripitaka-koreana-and-miscellaneous-buddhist-scriptures"
+  - "https://www.unesco.org/en/memory-world/baegun-hwasang-chorok-buljo-jikji-simche-yojeol-volii-second-volume-anthology-great-buddhist-priests"
 ---
 
 # Textos sagrados del mundo comparados
@@ -1483,6 +1486,10 @@ El movimiento de Đoàn Minh Huyên desarrolló una enseñanza orientada a la po
 
 El corpus de seis libros Sấm Giảng Thi Văn atribuido a Huỳnh Phú Sổ (1939–1945) combina enseñanza budista, lenguaje profético, formas poéticas vietnamitas y pautas de conducta. La última obra, en prosa, expone de manera especial las obligaciones del practicante y el culto. La investigación y traducción anotada del corpus obliga a distinguir ediciones, versiones confesionales y el patrimonio canónico budista general. Véase [[hoa-hao|Hòa Hảo]]. [642, 643, 644]
 
+### Seon y la cultura escrita coreana
+
+En [[seon|Seon]] la enseñanza directa de la mente coexiste con una extensa cultura textual. El volumen Jikji impreso con tipos metálicos en 1377 es una antología meditativa; la Tripitaka Koreana contiene una colección canónica grabada en madera. Los tratados de Jinul elaboran la relación entre el estudio doctrinal y la práctica. Son géneros y soportes que no deben identificarse como un único canon exclusivo de Seon. [645, 646, 647]
+
 ## Fuentes
 
 - UNESCO. [Tradition of Vedic chanting](https://ich.unesco.org/en/RL/vedic-chanting-00062).
@@ -2207,3 +2214,9 @@ El corpus de seis libros Sấm Giảng Thi Văn atribuido a Huỳnh Phú Sổ (1
 643. [HoaHao.org, Hoa Hao Sacred Texts (fuente confesional)](https://www.hoahao.org/a4419/hoa-hao-sacred-texts).
 
 644. [Giáo hội Phật giáo Hòa Hảo, Cách tu hiền và sự ăn ở của một người bổn đạo (fuente primaria)](https://pghh.org.vn/news/?CatID=21&ID=90).
+
+645. [Robert E. Buswell Jr., Numinous Awareness Is Never Dark: The Korean Buddhist Master Chinul’s Excerpts on Zen Practice, University of Hawaiʻi Press](https://uhpress.hawaii.edu/title/numinous-awareness-is-never-dark-the-korean-buddhist-master-chinuls-excerpts-on-zen-practice/).
+
+646. [UNESCO, Printing Woodblocks of the Tripitaka Koreana](https://www.unesco.org/en/memory-world/printing-woodblocks-tripitaka-koreana-and-miscellaneous-buddhist-scriptures).
+
+647. [UNESCO, Jikji, registro Memoria del Mundo](https://www.unesco.org/en/memory-world/baegun-hwasang-chorok-buljo-jikji-simche-yojeol-volii-second-volume-anthology-great-buddhist-priests).

@@ -1,7 +1,7 @@
 ---
 estado: completo
 fase: E42
-palabras: 18402
+palabras: 18477
 titulo_indice: Budismo
 ficha_resumen: {"Cronología":"Desde aproximadamente 450 a. C.; actividad de Gautama","Origen":"Norte del subcontinente indio; medio shramánico","Enseñanzas":"Cuatro nobles verdades, sendero óctuple, karma, no-yo y liberación","Textos":"Canon pali, colecciones chinas y tibetanas, sutras y tratados","Tradiciones":"Theravada, mahayana y vajrayana; linajes y escuelas diversos","Comunidades":"Sangha monástica y laica; redes internacionales","Población":"324 millones de afiliados estimados en 2020 (Pew, 2025)"}
 fuentes:
@@ -129,6 +129,9 @@ fuentes:
   - "https://vjol.info.vn/khxh/en/article/view/45208/"
   - "https://rw-ktf.univie.ac.at/en/research/drittmittelforschung/poetic-instructions-on-prophecy"
   - "https://tongdieutradanso.vn/uploads/data/6/files/files/Population%20and%20Housing%20Census%202019_final%20report.pdf#page=162"
+  - "https://plato.stanford.edu/entries/korean-buddhism/"
+  - "https://jokb.org/bbs/content.php?co_id=103020"
+  - "https://www.mods.go.kr/boardDownload.es?bid=203&list_no=448072&seq=1#page=46"
 ---
 
 # Budismo
@@ -853,6 +856,10 @@ La ficha [[buu-son|Bửu Sơn Kỳ Hương]] desarrolla una tradición surgida e
 
 [[hoa-hao|Hòa Hảo]], fundado en 1939 por Huỳnh Phú Sổ, comparte el horizonte de cultivo laico y responsabilidad ética de [[buu-son|Bửu Sơn Kỳ Hương]] y desarrolla un corpus propio de seis libros. Su devoción budista y sus concepciones de renovación se inscriben en un contexto vietnamita plural, no en una escuela monástica única. El censo de 2019 identifica 983.079 personas por separado de la categoría general de budismo. El dato administrativo posterior del libro blanco no es una medida equivalente. [121, 123, 124, 120]
 
+### Seon: tradición contemplativa coreana
+
+La recepción coreana de Chan durante Silla tardía dio lugar a las Nueve Montañas. [[seon|Seon]] desarrolló instituciones diferenciadas, entre ellas la moderna orden Jogye, y formas de síntesis doctrinal como la de Jinul (1158–1210). La investigación de hwadu comparte antecedentes chinos; la formación incluye también escrituras y disciplinas comunitarias. El censo surcoreano de 2025 ofrece 5,184 millones de personas en la categoría de budismo general, sin separar Seon; distingue la afiliación a Won. [125, 126, 127]
+
 ## Fuentes
 
 1. [Rupert Gethin, The Foundations of Buddhism (Oxford, 1998), referencia bibliográfica Stanford](https://buddhiststudies.stanford.edu/book-3).
@@ -1038,3 +1045,9 @@ La ficha [[buu-son|Bửu Sơn Kỳ Hương]] desarrolla una tradición surgida e
 123. [Universidad de Viena, Poetic Instructions on Prophecy: proyecto de investigación sobre la literatura religiosa de Hòa Hảo](https://rw-ktf.univie.ac.at/en/research/drittmittelforschung/poetic-instructions-on-prophecy).
 
 124. [General Statistics Office, Completed Results of the 2019 Viet Nam Population and Housing Census, tabla de población por religión y residencia](https://tongdieutradanso.vn/uploads/data/6/files/files/Population%20and%20Housing%20Census%202019_final%20report.pdf#page=162).
+
+125. [Korean Buddhism, Stanford Encyclopedia of Philosophy](https://plato.stanford.edu/entries/korean-buddhism/).
+
+126. [Jogye Order, The Jogye Order of Korean Buddhism (historia institucional)](https://jokb.org/bbs/content.php?co_id=103020).
+
+127. [Ministry of Data and Statistics, censo de población y vivienda de 2025, tablas 31–32 y anexos de religión (publicado en 2026)](https://www.mods.go.kr/boardDownload.es?bid=203&list_no=448072&seq=1#page=46).

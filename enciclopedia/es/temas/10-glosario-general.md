@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 10373
+palabras: 10425
 fuentes:
   - "https://fid4sa-repository.ub.uni-heidelberg.de/110/1/VedicCanon_1997.pdf"
   - "https://vedicheritage.gov.in/introduction/"
@@ -705,6 +705,10 @@ fuentes:
   - "https://rw-ktf.univie.ac.at/en/research/drittmittelforschung/poetic-instructions-on-prophecy"
   - "https://pghh.org.vn/news/?CatID=21&ID=90"
   - "https://vnforb.org/wp-content/uploads/sites/5/2024/04/HOAHAO-BUDDHISM-by-NGUYEN-LONG-THANH-NAM.pdf"
+  - "https://plato.stanford.edu/entries/korean-buddhism/"
+  - "https://jokb.org/bbs/content.php?co_id=103020"
+  - "https://jokb.org/bbs/content.php?co_id=3050"
+  - "https://encyclopediaofbuddhism.org/wiki/Nine_Mountains_school_of_Seon"
 ---
 
 # Glosario general
@@ -1641,6 +1645,10 @@ Tu nhân học Phật designa el cultivo de la persona y aprendizaje del Buda; T
 
 Sấm Giảng Thi Văn: corpus de enseñanzas y composiciones poéticas atribuidas a Huỳnh Phú Sổ. Trần dà: tela parda de uso devocional en Hòa Hảo. Tứ Ân: cuatro gratitudes, compartidas con diversas tradiciones del delta. Tu nhân học Phật: cultivo de la persona y aprendizaje de las enseñanzas budistas. Ninguno de estos términos debe aplicarse únicamente por semejanza lingüística para deducir afiliaciones organizativas. [684, 685, 686, 681]
 
+### Vocabulario del seon coreano
+
+**Seon:** lectura coreana de 禪, tradición emparentada con Chan. **Ganhwa seon:** investigación meditativa de una expresión crítica o hwadu, relacionada con el huatou chino. **Gusan seonmun:** Nueve Escuelas de Montaña. **Jogye:** orden budista coreana que reconoce el patrimonio de esos linajes. La ficha [[seon|Seon]] desarrolla las diferencias de sentido histórico e institucional. [687, 688, 689, 690]
+
 ## Fuentes
 
 - Relitree. [Guía para agentes y colaboradores](https://github.com/AlejandroPico/Relitree/blob/main/agentes.md).
@@ -2412,3 +2420,11 @@ Sấm Giảng Thi Văn: corpus de enseñanzas y composiciones poéticas atribuid
 685. [Giáo hội Phật giáo Hòa Hảo, Cách tu hiền và sự ăn ở của một người bổn đạo (fuente primaria)](https://pghh.org.vn/news/?CatID=21&ID=90).
 
 686. [Nguyễn Long Thành Nam, Hòa Hảo Buddhism in the Course of Vietnam's National History (perspectiva confesional)](https://vnforb.org/wp-content/uploads/sites/5/2024/04/HOAHAO-BUDDHISM-by-NGUYEN-LONG-THANH-NAM.pdf).
+
+687. [Korean Buddhism, Stanford Encyclopedia of Philosophy](https://plato.stanford.edu/entries/korean-buddhism/).
+
+688. [Jogye Order, The Jogye Order of Korean Buddhism (historia institucional)](https://jokb.org/bbs/content.php?co_id=103020).
+
+689. [Jogye Order, Ganhwa Seon of Korean Buddhism](https://jokb.org/bbs/content.php?co_id=3050).
+
+690. [Princeton Dictionary of Buddhism, referencia a las Nueve Montañas, Encyclopedia of Buddhism](https://encyclopediaofbuddhism.org/wiki/Nine_Mountains_school_of_Seon).

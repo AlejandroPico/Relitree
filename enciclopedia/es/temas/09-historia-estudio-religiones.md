@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 10379
+palabras: 10438
 fuentes:
   - "https://fid4sa-repository.ub.uni-heidelberg.de/110/1/VedicCanon_1997.pdf"
   - "https://ich.unesco.org/en/RL/vedic-chanting-00062"
@@ -761,6 +761,10 @@ fuentes:
   - "https://indochine.uqam.ca/en/historical-dictionary/604-hoa-ho.html"
   - "https://doi.org/10.7591/cornell/9780801450617.003.0005"
   - "https://religion.vn/religion/hoa-hao-buddhism-post1XR2O0Za4N.html"
+  - "https://plato.stanford.edu/entries/korean-buddhism/"
+  - "https://jokb.org/bbs/content.php?co_id=103020"
+  - "https://onlinelibrary.wiley.com/doi/10.1002/9781118610398.ch23"
+  - "https://www.cambridge.org/core/books/buddhism-and-comparative-constitutional-law/buddhist-constitutional-battlegrounds/BFCA5F107D4F7C653E187BE51C8CC267"
 ---
 
 # Historia del estudio de las religiones
@@ -1566,6 +1570,10 @@ La obra de Hue-Tam Ho Tai permite estudiar Bửu Sơn Kỳ Hương y los movimie
 ### Hòa Hảo: historia religiosa, organización y política
 
 La fundación de Hòa Hảo en 1939 y la muerte de Huỳnh Phú Sổ en 1947 se inscriben en las transformaciones del Vietnam meridional de la guerra mundial y la descolonización. Sus expresiones políticas de mediados del siglo XX no agotan la historia de la religión: hay que estudiar también las obras del fundador, la continuidad de las prácticas familiares, la reorganización posterior y la Iglesia reconocida desde 1999. Las investigaciones históricas y etnográficas permiten contrastar las perspectivas confesionales e institucionales. [736, 739, 740, 741, 742]
+
+### Seon: linajes de montaña y transformación institucional
+
+La investigación de [[seon|Seon]] confronta testimonios de transmisión de las Nueve Montañas, obras de Jinul y vestigios de monasterios. La formación de la orden Jogye contemporánea responde también a los procesos coloniales y poscoloniales, incluidos los conflictos en torno al celibato y la vida monástica. La memoria espiritual de un linaje no constituye una cronología jurídica de la orden. [743, 744, 745, 746]
 
 ## Fuentes
 
@@ -2399,3 +2407,11 @@ La fundación de Hòa Hảo en 1939 y la muerte de Huỳnh Phú Sổ en 1947 se 
 741. [Jessica M. Chapman, Cauldron of Resistance, capítulo sobre la crisis de 1955 (2013)](https://doi.org/10.7591/cornell/9780801450617.003.0005).
 
 742. [Comité Gubernamental de Asuntos Religiosos de Vietnam, Hòa Hảo Buddhism (descripción institucional)](https://religion.vn/religion/hoa-hao-buddhism-post1XR2O0Za4N.html).
+
+743. [Korean Buddhism, Stanford Encyclopedia of Philosophy](https://plato.stanford.edu/entries/korean-buddhism/).
+
+744. [Jogye Order, The Jogye Order of Korean Buddhism (historia institucional)](https://jokb.org/bbs/content.php?co_id=103020).
+
+745. [Buddhism in Modern Korea, en A Companion to Buddhist Studies](https://onlinelibrary.wiley.com/doi/10.1002/9781118610398.ch23).
+
+746. [Buddhist Constitutional Battlegrounds, Cambridge University Press](https://www.cambridge.org/core/books/buddhism-and-comparative-constitutional-law/buddhist-constitutional-battlegrounds/BFCA5F107D4F7C653E187BE51C8CC267).

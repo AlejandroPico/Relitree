@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 10017
+palabras: 10091
 fuentes:
   - "https://www.pewresearch.org/religion/2025/06/09/hindu-population-change/"
   - "https://pluralism.org/hinduism"
@@ -610,6 +610,7 @@ fuentes:
   - "https://2021-2025.state.gov/reports/2022-report-on-international-religious-freedom/vietnam/"
   - "https://cms.religion.vn/upload/documents/29_08_2023/dowload-2023-08-29-17-19-06.pdf"
   - "https://tongdieutradanso.vn/uploads/data/6/files/files/Population%20and%20Housing%20Census%202019_final%20report.pdf#page=162"
+  - "https://www.mods.go.kr/boardDownload.es?bid=203&list_no=448072&seq=1#page=46"
 ---
 
 # Mapa religioso actual: demografía y tendencias
@@ -1382,6 +1383,10 @@ El libro blanco vietnamita de 2023 recoge aproximadamente 10.000 adherentes de B
 
 La tabla censal de 2019 registra 983.079 personas en la categoría de Hòa Hảo (754.750 rurales y 228.329 urbanas); 2.975 en Bửu Sơn Kỳ Hương (2.726 rurales y 249 urbanas); y 30.416 en Tứ Ân Hiếu Nghĩa. El libro blanco de 2023 recoge más de 1,5 millones de seguidores de Hòa Hảo y alrededor de 10.000 de Bửu Sơn Kỳ Hương a diciembre de 2021. No procede calcular el crecimiento entre estos valores: las definiciones censales y administrativas no son equivalentes. Véanse [[hoa-hao|Hòa Hảo]] y [[buu-son|Bửu Sơn Kỳ Hương]]. [593, 592]
 
+### Corea del Sur: budismo y budismo won diferenciados
+
+En el censo muestral surcoreano de 2025, publicado en 2026, 5,184 millones de personas (10,5 %) se identifican con el budismo general, 84.373 (aproximadamente 0,2 %) con Won y 65,2 % no declaran religión. Esta fuente no permite estimar separadamente [[seon|Seon]], Jogye o los participantes regulares de retiros. La encuesta de adultos de Pew publicada en 2024 utiliza un marco distinto, por lo que su 14 % de budistas no es directamente equivalente. [594, 590]
+
 ## Fuentes
 
 - Conrad Hackett y colaboradores. [How the Global Religious Landscape Changed From 2010 to 2020](https://www.pewresearch.org/religion/2025/06/09/how-the-global-religious-landscape-changed-from-2010-to-2020/). Pew Research Center, 2025.
@@ -2034,3 +2039,5 @@ La tabla censal de 2019 registra 983.079 personas en la categoría de Hòa Hảo
 592. [Comité Gubernamental de Asuntos Religiosos de Vietnam. Religions and Religious Policy in Vietnam (2023), pp. 52–54, estadísticas de diciembre de 2021](https://cms.religion.vn/upload/documents/29_08_2023/dowload-2023-08-29-17-19-06.pdf).
 
 593. [General Statistics Office, Completed Results of the 2019 Viet Nam Population and Housing Census, tabla de población por religión y residencia](https://tongdieutradanso.vn/uploads/data/6/files/files/Population%20and%20Housing%20Census%202019_final%20report.pdf#page=162).
+
+594. [Ministry of Data and Statistics, censo de población y vivienda de 2025, tablas 31–32 y anexos de religión (publicado en 2026)](https://www.mods.go.kr/boardDownload.es?bid=203&list_no=448072&seq=1#page=46).
