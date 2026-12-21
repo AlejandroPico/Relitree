@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 9051
+palabras: 9143
 fuentes:
   - "https://academic.oup.com/book/50014/chapter-abstract/422709244"
   - "https://gretil.sub.uni-goettingen.de/gretil.htm"
@@ -555,6 +555,9 @@ fuentes:
   - "https://www.metmuseum.org/art/collection/search/39438"
   - "https://jainpedia.org/article/themes/principles/sects/svetambara-stanaka-vasin/"
   - "https://jainpedia.org/article/themes/principles/sects/svetambara-terapanthin/"
+  - "https://whc.unesco.org/en/tentativelists/7065/"
+  - "https://indike.org/pramana/inp.epigraphy.asoka.cave.barabar1%2Abarabar~en-hultzsch"
+  - "https://indike.org/pramana/inp.epigraphy.asoka.cave.barabar2%2Abarabar~en-hultzsch"
 ---
 
 # Simbología religiosa comparada
@@ -1285,6 +1288,10 @@ No existe un símbolo shramánico universal ni una iconografía charvaka verific
 
 La desnudez de los jinas en imágenes digambaras y la ornamentación de muchas imágenes shvetambaras expresan estilos históricos diferenciados; para clasificar una escultura antigua se examinan también inscripción, procedencia y atributos. La ausencia de imágenes de culto en Sthanakvasi y Terapanth no implica rechazo de los jinas. Véanse [[digambara|Jainismo digambara]] y [[svetambara|Jainismo shvetambara]]; la escobilla y las convenciones del paño bucal varían entre linajes. [529, 538, 540, 541, 542]
 
+## Aniconismo jainista y arqueología ajivika
+
+En [[sthanakvasi|Sthanakvasi]] y [[terapanth|Terapanth]], la muhapatti sostenida ante la boca y la sala de predicación remiten a la disciplina y no a la veneración de imágenes consagradas. La prenda no identifica por sí sola cuál de ambas órdenes aparece en una fotografía. Los samaṇas y samaṇīs terapanthis poseen reglas y usos diferenciados. En [[ajivika|Ajivika]], las cuevas e inscripciones de Barabar y Nagarjuni constituyen documentación arqueológica; no se ha identificado un emblema común ni un programa iconográfico completo. Lomas Rishi carece de una dedicatoria maurya explícita equivalente a las de Sudama y Visvakarma. [541, 542, 543, 544, 545]
+
 ## Fuentes
 
 - The Metropolitan Museum of Art. [The Art of South and Southeast Asia: A Resource for Educators](https://resources.metmuseum.org/resources/metpublications/pdf/The_Art_of_South_and_Southeast_Asia_A_Resource_for_Educators.pdf). Apartados de iconografía budista.
@@ -1858,3 +1865,6 @@ La desnudez de los jinas en imágenes digambaras y la ornamentación de muchas i
 540. [Metropolitan Museum of Art, Jain Digambara Tirthankara Standing in Kayotsarga Meditation Posture, 1995.423](https://www.metmuseum.org/art/collection/search/39438).
 541. [JAINpedia, Śvetāmbara Sthānaka-vāsin](https://jainpedia.org/article/themes/principles/sects/svetambara-stanaka-vasin/).
 542. [JAINpedia, Śvetāmbara Terāpanthin](https://jainpedia.org/article/themes/principles/sects/svetambara-terapanthin/).
+543. [UNESCO. The Rock-cut Caves of Barabar and Nagarjuni Hills (lista indicativa, descripción y contexto).](https://whc.unesco.org/en/tentativelists/7065/).
+544. [Eugen Hultzsch. Barābar cave inscription I, Inscriptions of Asoka, 1925 (transcripción y traducción histórica).](https://indike.org/pramana/inp.epigraphy.asoka.cave.barabar1%2Abarabar~en-hultzsch).
+545. [Eugen Hultzsch. Barābar cave inscription II, Inscriptions of Asoka, 1925.](https://indike.org/pramana/inp.epigraphy.asoka.cave.barabar2%2Abarabar~en-hultzsch).

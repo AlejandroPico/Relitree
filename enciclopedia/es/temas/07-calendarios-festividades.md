@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 8627
+palabras: 8712
 fuentes:
   - "https://books.google.com/books?vid=ISBN0521438780"
   - "https://academic.oup.com/book/36659"
@@ -497,6 +497,9 @@ fuentes:
   - "https://doi.org/10.7135/UPO9780857289926"
   - "https://jainpedia.org/article/themes/practices/festivals/"
   - "https://jainpedia.org/manuscript/ras-todms34-102/"
+  - "https://jainpedia.org/article/themes/principles/sects/svetambara-terapanthin/"
+  - "https://soas-repository.worktribe.com/output/451620/the-ritual-circle-of-the-terapanth-svetambara-jains"
+  - "https://whc.unesco.org/en/tentativelists/7065/"
 ---
 
 # Calendarios y festividades del mundo
@@ -1235,6 +1238,10 @@ En el contexto de [[sramana|Movimientos shramánicos]], los retiros en temporada
 
 En [[digambara|Jainismo digambara]], Daśalakṣaṇa Parvan se centra en diez virtudes y se asocia a la petición de perdón de Kṣamāvaṇī. La rama [[svetambara|shvetambara]] observa habitualmente ocho días de Paryushan y el pratikramaṇa anual de Saṃvatsarī; la lectura del Kalpasūtra caracteriza a muchas comunidades murtipujakas. Los dos ciclos siguen el calendario lunar, y la conmemoración del nirvana de Mahavira en Diwali es compartida. [472, 473, 485, 486]
 
+## Ritmos anicónicos, Maryādā Mahotsava y calendarios no conservados
+
+Los fieles de [[sthanakvasi|Sthanakvasi]] y [[terapanth|Terapanth]] participan en el Paryushan shvetambara y en Saṃvatsarī con énfasis en recitación, estudio, arrepentimiento y perdón sin culto icónico. Sus fechas dependen del calendario y de convenciones comunitarias. El Maryādā Mahotsava de Terapanth, instituido en 1864 bajo Jayācārya, se celebra habitualmente en enero o febrero y reúne a la orden para reafirmar la disciplina y coordinar grupos. No se conserva un calendario festivo ajivika comprobado; el refugio de lluvias atestiguado en Barabar no permite reconstruir un ciclo ritual completo. [485, 487, 488, 489]
+
 ## Fuentes
 
 - U.S. Naval Observatory. [Introduction to Calendars](https://aa.usno.navy.mil/faq/calendars).
@@ -1751,3 +1758,6 @@ En [[digambara|Jainismo digambara]], Daśalakṣaṇa Parvan se centra en diez v
 484. [Ramkrishna Bhattacharya, Studies on the Cārvāka/Lokāyata (Anthem, 2011)](https://doi.org/10.7135/UPO9780857289926).
 485. [JAINpedia, Festivals](https://jainpedia.org/article/themes/practices/festivals/).
 486. [JAINpedia / Royal Asiatic Society, Kalpa-sūtra, sección sobre Pārśva, Tod MS 34, folio 64 verso](https://jainpedia.org/manuscript/ras-todms34-102/).
+487. [Peter Flügel. Śvetāmbara Terāpanthin. Jainpedia (doctrina e historia; la lista de sucesión requiere contraste).](https://jainpedia.org/article/themes/principles/sects/svetambara-terapanthin/).
+488. [Peter Flügel. The Ritual Circle of the Terāpanth Śvetāmbara Jains.](https://soas-repository.worktribe.com/output/451620/the-ritual-circle-of-the-terapanth-svetambara-jains).
+489. [UNESCO. The Rock-cut Caves of Barabar and Nagarjuni Hills (lista indicativa, descripción y contexto).](https://whc.unesco.org/en/tentativelists/7065/).

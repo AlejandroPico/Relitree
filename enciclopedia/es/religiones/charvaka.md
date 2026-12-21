@@ -1,7 +1,7 @@
 ---
 estado: completo
 fase: E44
-palabras: 10316
+palabras: 10360
 ficha_resumen: {"Tipo":"Familia filosófica materialista de India","Cronología":"Precursores antiguos; sistematización clásica y medieval","Autores":"Ajita (precursor); Purandara, Udbhata; Jayarasi (relación debatida)","Doctrina":"Materialidad de la conciencia; crítica del más allá, karma ultraterreno y autoridad védica","Fuentes":"Fragmentos y testimonios rivales; no se conserva el corpus íntegro"}
 fuentes:
   - "https://iep.utm.edu/indmat/"
@@ -22,6 +22,8 @@ fuentes:
   - "https://www.cambridge.org/core/books/abs/studies-on-the-carvakalokayata/carvaka-fragments-a-new-collection/BB5364785B853C560F846D50402AA51B"
   - "https://charvaka.net/lokayata-materialism-classification-of-source-materials/"
   - "https://www.rep.routledge.com/articles/thematic/materialism-indian-school-of/v-1/sections/the-classical-materialistic-philosophy"
+  - "https://suttacentral.net/dn2/en/sujato?highlight=false&lang=en&layout=linebyline&notes=none&reference=none&script=latin"
+  - "https://soas-repository.worktribe.com/output/406308/history-and-doctrines-of-the-ajivikas-a-study-in-ancient-indian-heterodoxy"
 ---
 
 # Charvaka
@@ -447,6 +449,10 @@ Entre las hipótesis razonadas se encuentran el modo de relacionar las designaci
 
 En el árbol conviene recorrer, como complemento, las fichas [[budismo|Budismo]], [[jainismo|Jainismo]] y [[hinduismo|Hinduismo]], que describen tradiciones cuyos autores desarrollaron y transmitieron debates propios sobre las acciones, el conocimiento y la identidad. El lugar de Charvaka dentro de esa red no es el de una rama uniforme de ninguna de ellas. Es el de una familia de críticas y posicionamientos intelectuales que ofrece una perspectiva indispensable para comprender la pluralidad de las sociedades y filosofías indias.
 
+## Comparación con otras corrientes no védicas
+
+El estudio de [[ajivika|Ajivika]] distingue el destino atribuido a Gosāla y la transmigración de la posición materialista atribuida a Ajita Kesakambala. Su pertenencia al mismo entorno shramánico no convierte ambas teorías en una doctrina única; cada sistema se reconstruye mediante archivos de naturaleza parcial. [19, 20]
+
 ## Fuentes
 
 1. [Internet Encyclopedia of Philosophy, Lokāyata/Cārvāka—Indian Materialism](https://iep.utm.edu/indmat/).
@@ -467,3 +473,5 @@ En el árbol conviene recorrer, como complemento, las fichas [[budismo|Budismo]]
 16. [Ramkrishna Bhattacharya, Cārvāka Fragments: A New Collection](https://www.cambridge.org/core/books/abs/studies-on-the-carvakalokayata/carvaka-fragments-a-new-collection/BB5364785B853C560F846D50402AA51B).
 17. [Ramkrishna Bhattacharya, Lokāyata Materialism: Classification of Source Materials](https://charvaka.net/lokayata-materialism-classification-of-source-materials/).
 18. [Routledge Encyclopedia of Philosophy, Materialism, Indian school of](https://www.rep.routledge.com/articles/thematic/materialism-indian-school-of/v-1/sections/the-classical-materialistic-philosophy).
+19. [Dīgha Nikāya 2. Sāmaññaphalasutta, texto pāli y traducción de Bhikkhu Sujato, SuttaCentral.](https://suttacentral.net/dn2/en/sujato?highlight=false&lang=en&layout=linebyline&notes=none&reference=none&script=latin).
+20. [A. L. Basham. History and doctrines of the Ajivikas: A study in ancient Indian heterodoxy (tesis, 1948; investigación publicada en libro en 1951). SOAS.](https://soas-repository.worktribe.com/output/406308/history-and-doctrines-of-the-ajivikas-a-study-in-ancient-indian-heterodoxy).

@@ -1,7 +1,7 @@
 ---
 estado: completo
 fase: E44
-palabras: 10500
+palabras: 10555
 ficha_resumen: {"Ámbito": "India; especialmente Gujarat y Rajasthan; diáspora", "Origen": "Diferenciación antigua; transmisión de Valabhi en el siglo V d. C. según la tradición", "Corrientes": "Murtipujaka, Sthanakvasi y Terapanth", "Textos": "Ágamas shvetambaras; inventarios de 45 o 32 obras; Kalpasūtra", "Celebración": "Paryushan; Saṃvatsarī"}
 fuentes:
   - "https://jainpedia.org/article/themes/principles/sects/svetambara/"
@@ -31,6 +31,7 @@ fuentes:
   - "https://soas-repository.worktribe.com/OutputFile/451588"
   - "https://jainpedia.org/article/themes/practices/festivals/festivals-of-knowledge/"
   - "https://www.metmuseum.org/art/collection/search/37840"
+  - "https://soas-repository.worktribe.com/output/451585/the-codes-of-conduct-of-the-terapanth-saman-order"
 ---
 
 # Jainismo shvetambara
@@ -408,6 +409,10 @@ La multiplicidad de gacchas, el movimiento crítico de las imágenes y la organi
 
 Para ampliar las biografías y la cosmología compartida, véanse [[jainismo/figuras/mahavira|Mahavira]], [[jainismo/figuras/tirthankaras|Los veinticuatro tirthankaras]] y [[jainismo/doctrina/cosmologia|Cosmología jainista]]. La ficha del [[digambara|jainismo digambara]] desarrolla la teoría de pérdida de los Ágamas, la literatura de Kundakunda y la disciplina sin vestido de sus munis. Los nodos [[sthanakvasi|Sthanakvasi]] y [[terapanth|Terapanth]] permiten acceder al estudio específico de esas dos orientaciones no icónicas shvetambaras. Su comprensión exige, en cada caso, distinguir el patrimonio común de la historia singular de maestros, instituciones y fieles.
 
+## Estudios específicos de las ramas anicónicas
+
+Las dos fichas ya desarrolladas de [[sthanakvasi|Sthanakvasi]] y [[terapanth|Terapanth]] ofrecen la historia de Loṅkā y los cinco linajes, la separación de Bhikṣu y la comparación entre linajes sthanakvasis y la dirección única terapanth. Las dos ramas aceptan 32 escrituras; las reglas de autoridad, las prácticas cívicas y la valoración del mérito se examinan por separado. [17, 18, 28]
+
 ## Fuentes
 
 1. [JAINpedia, Śvetāmbara](https://jainpedia.org/article/themes/principles/sects/svetambara/).
@@ -437,3 +442,4 @@ Para ampliar las biografías y la cosmología compartida, véanse [[jainismo/fig
 25. [Peter Flügel, estudio sobre las reglas del orden samaṇ del Terāpanth, South Asia Research, 2003](https://soas-repository.worktribe.com/OutputFile/451588).
 26. [JAINpedia, Festivals of Knowledge](https://jainpedia.org/article/themes/practices/festivals/festivals-of-knowledge/).
 27. [Metropolitan Museum of Art, Tonsure of Mahavira, folio del Kalpasūtra, 1461, 18.104.4](https://www.metmuseum.org/art/collection/search/37840).
+28. [Peter Flügel. The Codes of Conduct of the Terāpanth Samaṇ Order (2003).](https://soas-repository.worktribe.com/output/451585/the-codes-of-conduct-of-the-terapanth-saman-order).

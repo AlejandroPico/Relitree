@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 8743
+palabras: 8818
 fuentes:
   - "https://www.pewresearch.org/religion/2025/06/09/hindu-population-change/"
   - "https://pluralism.org/hinduism"
@@ -577,6 +577,10 @@ fuentes:
   - "https://doi.org/10.7135/UPO9780857289926"
   - "https://jainpedia.org/article/themes/principles/sects/digambara/"
   - "https://jainpedia.org/article/themes/principles/sects/svetambara/"
+  - "https://jainpedia.org/article/themes/principles/sects/svetambara-stanaka-vasin/"
+  - "https://soas-repository.worktribe.com/output/452528/protestantische-und-post-protestantische-jaina-reformbewegungen-zur-geschichte-und-organisation-der-sthanakavasi-ii"
+  - "https://jvbharati.org/Services/SamaniKendra/"
+  - "https://api.unil.ch/iris/server/api/core/bitstreams/6bbb1774-8f0c-4425-8bb9-d561d00fd85c/content"
 ---
 
 # Mapa religioso actual: demografía y tendencias
@@ -1289,6 +1293,10 @@ No se añaden cifras para [[sramana|Movimientos shramánicos]] como conjunto, pu
 
 El censo de India de 2011 registra alrededor de 4,45 millones de jainistas en su tabla religiosa general; no se incorpora una estimación separada para [[digambara|digambaras]] y [[svetambara|shvetambaras]] sin un desglose fiable. La presencia histórica en distintas regiones no debe confundirse con un mapa censal contemporáneo, y la diáspora puede mantener congregaciones compartidas. Se conserva el dato agregado de Jainismo sin modificaciones. [538, 559, 560]
 
+## Comunidades no icónicas y presencia histórica ajivika
+
+[[sthanakvasi|Sthanakvasi]] tiene presencia documentada en Gujarat y regiones septentrionales de India, con órdenes autónomas y el Śramaṇa-saṅgha constituido en 1952. [[terapanth|Terapanth]] tiene un núcleo histórico en Rajasthan y redes de enseñanza en la diáspora mediante samaṇas y samaṇīs. La afiliación religiosa de la población no se infiere de estadísticas de ascetas, sedes o participantes de Aṇuvrat. [[ajivika|Ajivika]] se representa como tradición histórica: testimonios mauryas septentrionales y referencias meridionales posteriores; no hay una población contemporánea comprobada. [561, 562, 563, 556, 564]
+
 ## Fuentes
 
 - Conrad Hackett y colaboradores. [How the Global Religious Landscape Changed From 2010 to 2020](https://www.pewresearch.org/religion/2025/06/09/how-the-global-religious-landscape-changed-from-2010-to-2020/). Pew Research Center, 2025.
@@ -1883,3 +1891,7 @@ El censo de India de 2011 registra alrededor de 4,45 millones de jainistas en su
 558. [Ramkrishna Bhattacharya, Studies on the Cārvāka/Lokāyata (Anthem, 2011)](https://doi.org/10.7135/UPO9780857289926).
 559. [JAINpedia, Digambara](https://jainpedia.org/article/themes/principles/sects/digambara/).
 560. [JAINpedia, Śvetāmbara](https://jainpedia.org/article/themes/principles/sects/svetambara/).
+561. [Peter Flügel. Sthānaka-vāsin shvetambara. Jainpedia (historia, órdenes, canon y prácticas).](https://jainpedia.org/article/themes/principles/sects/svetambara-stanaka-vasin/).
+562. [Peter Flügel. Protestantische und Post-Protestantische Jaina-Reformbewegungen: Zur Geschichte und Organisation der Sthānakavāsī II (historia y organización).](https://soas-repository.worktribe.com/output/452528/protestantische-und-post-protestantische-jaina-reformbewegungen-zur-geschichte-und-organisation-der-sthanakavasi-ii).
+563. [Jain Vishva Bharati. Samani Kendra Vyavastha (formación y viajes).](https://jvbharati.org/Services/SamaniKendra/).
+564. [Johannes Bronkhorst. Ājīvika (estudio enciclopédico).](https://api.unil.ch/iris/server/api/core/bitstreams/6bbb1774-8f0c-4425-8bb9-d561d00fd85c/content).

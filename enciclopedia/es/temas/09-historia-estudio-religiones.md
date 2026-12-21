@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 9074
+palabras: 9160
 fuentes:
   - "https://fid4sa-repository.ub.uni-heidelberg.de/110/1/VedicCanon_1997.pdf"
   - "https://ich.unesco.org/en/RL/vedic-chanting-00062"
@@ -697,6 +697,12 @@ fuentes:
   - "https://www.routledge.com/The-Jains-2nd-Edition/Dundas/p/book/9780415266062"
   - "https://jainpedia.org/article/themes/principles/sects/svetambara/devarddhi-gani/"
   - "https://www.metmuseum.org/essays/jain-manuscript-painting"
+  - "https://soas-repository.worktribe.com/output/452528/protestantische-und-post-protestantische-jaina-reformbewegungen-zur-geschichte-und-organisation-der-sthanakavasi-ii"
+  - "https://soas-repository.worktribe.com/output/451585/the-codes-of-conduct-of-the-terapanth-saman-order"
+  - "https://www.jstor.org/stable/10.3138/9781442675544"
+  - "https://soas-repository.worktribe.com/output/406308/history-and-doctrines-of-the-ajivikas-a-study-in-ancient-indian-heterodoxy"
+  - "https://www.routledge.com/Early-Asceticism-in-India-Ajivikism-and-Jainism/Balcerowicz/p/book/9781315726977"
+  - "https://api.unil.ch/iris/server/api/core/bitstreams/6bbb1774-8f0c-4425-8bb9-d561d00fd85c/content"
 ---
 
 # Historia del estudio de las religiones
@@ -1098,6 +1104,10 @@ Commins sigue los vínculos entre la misión y las instituciones saudíes. Bunze
 ## Estudiar la historia islámica y la interioridad javanesa
 
 Laffan estudia cómo se escribió la historia sufí del [[islam-nusantara|Islam del archipiélago malayo]]. Los estudios de Woodward y Beatty sitúan ritos y explicaciones del [[kejawen|Kejawèn]] en contextos de corte y de vecindad. Geels coteja la biografía del fundador de [[subud|Subud]], los relatos de sus participantes y repertorios javaneses de vida interior. [287, 311, 312, 313]
+
+## Reforma jainista y reconstrucción del ajivikismo
+
+Peter Flügel estudia los linajes de [[sthanakvasi|Sthanakvasi]] y su organización de 1952 mediante fuentes históricas y etnográficas; su estudio de las normas del orden samaṇ y los trabajos de Anne Vallely permiten situar [[terapanth|Terapanth]] en relación con la renuncia y la vida cotidiana. Para [[ajivika|Ajivika]], Basham (1951) reunió testimonios dispersos; Balcerowicz (2016) reexaminó la relación de las tradiciones ascéticas, y Bronkhorst advierte sobre los distintos usos de la denominación ājīvika. Los documentos mauryas y las versiones de discursos de rivales no poseen el mismo valor probatorio. [679, 680, 681, 682, 683, 684]
 
 ## Fuentes e instituciones de procedencia desigual
 
@@ -2158,3 +2168,9 @@ En [[digambara|Jainismo digambara]] y [[svetambara|Jainismo shvetambara]] se dis
 676. [Paul Dundas, The Jains, 2.ª edición, Routledge, 2002](https://www.routledge.com/The-Jains-2nd-Edition/Dundas/p/book/9780415266062).
 677. [JAINpedia, Devarddhi Gaṇi](https://jainpedia.org/article/themes/principles/sects/svetambara/devarddhi-gani/).
 678. [Metropolitan Museum of Art, Jain Manuscript Painting](https://www.metmuseum.org/essays/jain-manuscript-painting).
+679. [Peter Flügel. Protestantische und Post-Protestantische Jaina-Reformbewegungen: Zur Geschichte und Organisation der Sthānakavāsī II (historia y organización).](https://soas-repository.worktribe.com/output/452528/protestantische-und-post-protestantische-jaina-reformbewegungen-zur-geschichte-und-organisation-der-sthanakavasi-ii).
+680. [Peter Flügel. The Codes of Conduct of the Terāpanth Samaṇ Order (2003).](https://soas-repository.worktribe.com/output/451585/the-codes-of-conduct-of-the-terapanth-saman-order).
+681. [Anne Vallely. Guardians of the Transcendent: An Ethnography of a Jain Ascetic Community. University of Toronto Press, 2002.](https://www.jstor.org/stable/10.3138/9781442675544).
+682. [A. L. Basham. History and doctrines of the Ajivikas: A study in ancient Indian heterodoxy (tesis, 1948; investigación publicada en libro en 1951). SOAS.](https://soas-repository.worktribe.com/output/406308/history-and-doctrines-of-the-ajivikas-a-study-in-ancient-indian-heterodoxy).
+683. [Piotr Balcerowicz. Early Asceticism in India: Ājīvikism and Jainism. Routledge, 2016.](https://www.routledge.com/Early-Asceticism-in-India-Ajivikism-and-Jainism/Balcerowicz/p/book/9781315726977).
+684. [Johannes Bronkhorst. Ājīvika (estudio enciclopédico).](https://api.unil.ch/iris/server/api/core/bitstreams/6bbb1774-8f0c-4425-8bb9-d561d00fd85c/content).

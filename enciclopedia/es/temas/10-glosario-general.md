@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 9200
+palabras: 9306
 fuentes:
   - "https://fid4sa-repository.ub.uni-heidelberg.de/110/1/VedicCanon_1997.pdf"
   - "https://vedicheritage.gov.in/introduction/"
@@ -648,6 +648,12 @@ fuentes:
   - "https://jainpedia.org/article/themes/people/jina/malli/"
   - "https://jainpedia.org/article/themes/practices/monks-and-nuns/mendicant-orders/"
   - "https://jainpedia.org/article/themes/practices/festivals/paryusan/"
+  - "https://soas-repository.worktribe.com/output/452528/protestantische-und-post-protestantische-jaina-reformbewegungen-zur-geschichte-und-organisation-der-sthanakavasi-ii"
+  - "https://soas-repository.worktribe.com/output/451585/the-codes-of-conduct-of-the-terapanth-saman-order"
+  - "https://jainpedia.org/article/themes/principles/sects/non-sectarian-movements/anuvrat-movement/"
+  - "https://www.jvbi.ac.in/p/meditation-yoga"
+  - "https://suttacentral.net/dn2/en/sujato?highlight=false&lang=en&layout=linebyline&notes=none&reference=none&script=latin"
+  - "https://api.unil.ch/iris/server/api/core/bitstreams/6bbb1774-8f0c-4425-8bb9-d561d00fd85c/content"
 ---
 
 # Glosario general
@@ -737,6 +743,10 @@ Tawhid designa la unicidad divina y bid‘a la innovación religiosa, dos térmi
 ## Pegon, rasa y latihan kejiwaan
 
 Pegon designa una adaptación de la escritura de base árabe, empleada entre otros usos para el javanés. Se relaciona con la transmisión de textos del [[islam-nusantara|Islam del archipiélago malayo]]. Rasa puede significar sensación o discernimiento en repertorios de [[kejawen|Kejawèn]]. Latihan kejiwaan es el nombre indonesio del ejercicio espiritual de [[subud|Subud]]. [283, 284, 285, 286, 287]
+
+## Vocabulario de Sthanakvasi, Terapanth y Ajivika
+
+**Sthānaka:** sala de reunión y estancia de renunciantes; en [[sthanakvasi|Sthanakvasi]], se contrapone al templo de culto icónico. **Śramaṇa-saṅgha:** unión parcial de órdenes sthanakvasis formada en 1952. **Maryādā:** norma de conducta; en [[terapanth|Terapanth]], delimita la disciplina colectiva. **Samaṇa / samaṇī:** en este contexto moderno, categoría específica de renunciantes con autorizaciones de viaje distintas de la renuncia plena; no equivale automáticamente al uso antiguo general de śramaṇa. **Aṇuvrat:** voto menor; además, movimiento ético abierto impulsado por Tulsi en 1949. **Prekṣā dhyāna:** programa meditativo sistematizado en el siglo XX. **Niyati:** necesidad o destino, central en el pensamiento atribuido a [[ajivika|Ajivika]]; no se confunde sin más con el determinismo causal moderno. [630, 631, 632, 633, 634, 635]
 
 ## Fuentes y población
 
@@ -2192,3 +2202,9 @@ En [[gaudiya|Vaishnavismo gaudiya]], **rasa** designa el sabor afectivo de la re
 627. [JAINpedia, Malli](https://jainpedia.org/article/themes/people/jina/malli/).
 628. [JAINpedia, Mendicant Orders](https://jainpedia.org/article/themes/practices/monks-and-nuns/mendicant-orders/).
 629. [JAINpedia, Paryuṣaṇ](https://jainpedia.org/article/themes/practices/festivals/paryusan/).
+630. [Peter Flügel. Protestantische und Post-Protestantische Jaina-Reformbewegungen: Zur Geschichte und Organisation der Sthānakavāsī II (historia y organización).](https://soas-repository.worktribe.com/output/452528/protestantische-und-post-protestantische-jaina-reformbewegungen-zur-geschichte-und-organisation-der-sthanakavasi-ii).
+631. [Peter Flügel. The Codes of Conduct of the Terāpanth Samaṇ Order (2003).](https://soas-repository.worktribe.com/output/451585/the-codes-of-conduct-of-the-terapanth-saman-order).
+632. [Jainpedia. Aṇuvrat Movement.](https://jainpedia.org/article/themes/principles/sects/non-sectarian-movements/anuvrat-movement/).
+633. [Jain Vishva Bharati Institute. Meditation and Yoga (programa institucional, no comprobación clínica).](https://www.jvbi.ac.in/p/meditation-yoga).
+634. [Dīgha Nikāya 2. Sāmaññaphalasutta, texto pāli y traducción de Bhikkhu Sujato, SuttaCentral.](https://suttacentral.net/dn2/en/sujato?highlight=false&lang=en&layout=linebyline&notes=none&reference=none&script=latin).
+635. [Johannes Bronkhorst. Ājīvika (estudio enciclopédico).](https://api.unil.ch/iris/server/api/core/bitstreams/6bbb1774-8f0c-4425-8bb9-d561d00fd85c/content).

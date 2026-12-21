@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 9520
+palabras: 9591
 fuentes:
   - "https://obnb.uk/p16707532-the-rigveda-the-earliest-religious-poetry-of-india"
   - "https://fid4sa-repository.ub.uni-heidelberg.de/110/1/VedicCanon_1997.pdf"
@@ -601,6 +601,10 @@ fuentes:
   - "https://jainpedia.org/article/themes/principles/sects/svetambara/devarddhi-gani/"
   - "https://jainpedia.org/article/themes/principles/sacred-writings/svetambara-canon/"
   - "https://jainpedia.org/manuscript/ras-todms34-102/"
+  - "https://jainpedia.org/article/themes/principles/sects/svetambara-stanaka-vasin/"
+  - "https://jainpedia.org/article/themes/principles/sects/svetambara-terapanthin/"
+  - "https://soas-repository.worktribe.com/output/406308/history-and-doctrines-of-the-ajivikas-a-study-in-ancient-indian-heterodoxy"
+  - "https://suttacentral.net/dn2/en/sujato?highlight=false&lang=en&layout=linebyline&notes=none&reference=none&script=latin"
 ---
 
 # Textos sagrados del mundo comparados
@@ -939,7 +943,13 @@ El artículo de *Astounding Science Fiction* y el libro *Dianetics* tuvieron pú
 
 ## Religión romana y revisión del inventario
 
-### Fuentes de la religión romana
+#
+
+## Canon no icónico shvetambara y escrituras ajivikas perdidas
+
+[[sthanakvasi|Sthanakvasi]] y [[terapanth|Terapanth]] reconocen treinta y dos obras del canon shvetambara: once Aṅgas, doce Upāṅgas, cuatro Chedasūtras, cuatro Mūlasūtras y Nandīsūtra. Distinguen canon y comentarios, incluidas ediciones modernas en lenguas vernáculas. Las colecciones de 45 títulos de otras líneas no constituyen su inventario. En [[ajivika|Ajivika]] no subsiste un corpus canónico propio: DN 2, la Bhagavatī jainista y textos tamiles transmiten atribuciones externas; las dedicatorias mauryas son fuentes epigráficas, no escrituras doctrinales. [589, 590, 587, 591, 592]
+
+## Fuentes de la religión romana
 
 Los cultos de la [[romana|religión romana antigua]] se estudian con calendarios, literatura, inscripciones, imágenes y restos de santuarios. Estos documentos describen o regulan prácticas situadas en épocas y lugares distintos. [146, 147]
 
@@ -1985,3 +1995,7 @@ Las dos ramas jainistas reconocen la pérdida de conocimiento antiguo, pero no i
 586. [JAINpedia, Devarddhi Gaṇi](https://jainpedia.org/article/themes/principles/sects/svetambara/devarddhi-gani/).
 587. [JAINpedia, Śvetāmbara Canon](https://jainpedia.org/article/themes/principles/sacred-writings/svetambara-canon/).
 588. [JAINpedia / Royal Asiatic Society, Kalpa-sūtra, sección sobre Pārśva, Tod MS 34, folio 64 verso](https://jainpedia.org/manuscript/ras-todms34-102/).
+589. [Peter Flügel. Sthānaka-vāsin shvetambara. Jainpedia (historia, órdenes, canon y prácticas).](https://jainpedia.org/article/themes/principles/sects/svetambara-stanaka-vasin/).
+590. [Peter Flügel. Śvetāmbara Terāpanthin. Jainpedia (doctrina e historia; la lista de sucesión requiere contraste).](https://jainpedia.org/article/themes/principles/sects/svetambara-terapanthin/).
+591. [A. L. Basham. History and doctrines of the Ajivikas: A study in ancient Indian heterodoxy (tesis, 1948; investigación publicada en libro en 1951). SOAS.](https://soas-repository.worktribe.com/output/406308/history-and-doctrines-of-the-ajivikas-a-study-in-ancient-indian-heterodoxy).
+592. [Dīgha Nikāya 2. Sāmaññaphalasutta, texto pāli y traducción de Bhikkhu Sujato, SuttaCentral.](https://suttacentral.net/dn2/en/sujato?highlight=false&lang=en&layout=linebyline&notes=none&reference=none&script=latin).

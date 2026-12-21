@@ -871,7 +871,7 @@ Las primeras entregas cubren los movimientos judíos modernos. Los Saduceos se s
 **Entrega 43.1.** Relitree 1.8.91. E43.1: artículo matriz de Jainismo y tres estudios internos completados (27.162 palabras de cuerpo, 68 figuras: 32 fotografías/reproducciones acreditadas, con 15 archivos documentales nuevos reutilizados según pertinencia, y 36 esquemas originales; 75 referencias acumuladas por artículo). Cuatro de doce entradas de E43 completadas; E42 conserva cinco de doce entradas completas y siete pendientes. Mantenimiento acumulativo de los seis temas E01.
 
 
-- [x] [Jainismo](es/religiones/jainismo.md). 11.132 palabras de cuerpo (tras actualizar las remisiones en E44.2), 15 fotografías/reproducciones acreditadas, 12 esquemas y 27 referencias.
+- [x] [Jainismo](es/religiones/jainismo.md). 11.195 palabras de cuerpo (tras actualizar las remisiones en E44.3), 15 fotografías/reproducciones acreditadas, 12 esquemas y 31 referencias.
 - [x] [Mahavira](es/religiones/jainismo/figuras/mahavira.md). 5.108 palabras de cuerpo, 8 fotografías/reproducciones acreditadas, 5 esquemas y 17 referencias.
 - [x] [Los veinticuatro tirthankaras](es/religiones/jainismo/figuras/tirthankaras.md). 5.316 palabras de cuerpo, 7 fotografías/reproducciones acreditadas, 7 esquemas y 18 referencias.
 - [x] [Cosmología jainista](es/religiones/jainismo/doctrina/cosmologia.md). 5.730 palabras de cuerpo, 2 fotografías/reproducciones acreditadas, 12 esquemas y 13 referencias.
@@ -886,18 +886,20 @@ Las primeras entregas cubren los movimientos judíos modernos. Los Saduceos se s
 
 ## Fase E44 · Budismo y jainismo · tradiciones (1/5)
 
+**Entrega 44.3.** Relitree 1.8.98. E44.3: Sthanakvasi, Terapanth y Ajivika completados (32.260 palabras de cuerpo, 40 figuras: 11 fotografías/reproducciones acreditadas reutilizadas del repositorio y 29 esquemas originales; 62 referencias acumuladas por ficha). E44 alcanza nueve de doce entradas completas, incluidas las dos matrices publicadas anteriormente; quedan tres tradiciones pendientes: Escuelas budistas tempranas, Sarvastivada y Budismo de Gandhara. E42 y E43 siguen cerradas. Sthanakvasi: 10.992 palabras, 4 fotografías/reproducciones, 9 esquemas, 20 fuentes; Terapanth: 10.532 palabras, 3 fotografías/reproducciones, 10 esquemas, 22 fuentes; Ajivika: 10.736 palabras, 4 fotografías/reproducciones, 10 esquemas, 20 fuentes. Revisión acumulativa de E01 (05, 06, 07, 08, 09 y 10) y de Jainismo, Jainismo shvetambara, Movimientos shramánicos y Charvaka. Se separan las tradiciones jainas de los homónimos, los testimonios directos de Ajivika de la literatura polémica y los datos agregados de los censos de las estimaciones por corriente. Las fotografías nuevas se enlazan documentalmente, sin incorporarlas al repositorio porque no se pudo descargar los archivos; se conserva el pendiente específico de fotografía documental de E40.1.
+
 **Entrega 44.2.** Relitree 1.8.97. E44.2: Jainismo digambara y Jainismo shvetambara completados (20.948 palabras de cuerpo, 47 figuras: 18 fotografías/reproducciones acreditadas, con cinco archivos documentales nuevos, y 29 esquemas originales; 52 referencias acumuladas por ficha). E44 alcanza seis de doce entradas completas, incluidas las dos matrices publicadas anteriormente; quedan seis tradiciones pendientes. E42 y E43 siguen cerradas. Revisión acumulativa de E01 (05, 06, 07, 08, 09 y 10) y de la matriz Jainismo. Se distinguen tradición y evidencia histórica en la separación de las ramas; no se asignan cifras demográficas individuales sin un censo desglosado. Siguientes: Sthanakvasi y Terapanth. Se conserva el pendiente específico de fotografía documental de E40.1.
 
 **Entrega 44.1.** Relitree 1.8.96. E44.1: Movimientos shramánicos y Charvaka completados (20.681 palabras de cuerpo, 46 figuras: 16 fotografías/reproducciones acreditadas, con dos archivos documentales de Barabar nuevos, y 30 esquemas originales; 40 referencias acumuladas por ficha). E44 alcanza cuatro de doce entradas completas, incluidas las dos matrices ya publicadas; quedan ocho tradiciones pendientes. E42 y E43 siguen cerradas. Revisión acumulativa de E01 (05, 06, 07, 08, 09 y 10) y de las matrices Budismo y Jainismo. No se asignan cifras demográficas ni iconografía institucional a corrientes antiguas sin documentación. Siguientes: Jainismo digambara y Jainismo shvetambara. Se conserva el pendiente específico de fotografía documental de E40.1.
 
-- [x] [Movimientos shramánicos (`sramana`)](es/religiones/sramana.md) — 10.365 palabras de cuerpo, 13 fotografías/reproducciones acreditadas, 13 esquemas originales y 22 fuentes.
-- [x] [Charvaka (`charvaka`)](es/religiones/charvaka.md) — 10.316 palabras de cuerpo, 3 fotografías/reproducciones acreditadas, 17 esquemas originales y 18 fuentes.
-- [x] [Jainismo (`jainismo`)](es/religiones/jainismo.md) — ficha matriz desarrollada en E43.1; coherencia acumulativa revisada en E44.2.
+- [x] [Movimientos shramánicos (`sramana`)](es/religiones/sramana.md) — 10.417 palabras de cuerpo, 13 fotografías/reproducciones acreditadas, 13 esquemas originales y 25 fuentes (revisión E44.3).
+- [x] [Charvaka (`charvaka`)](es/religiones/charvaka.md) — 10.360 palabras de cuerpo, 3 fotografías/reproducciones acreditadas, 17 esquemas originales y 20 fuentes (revisión E44.3).
+- [x] [Jainismo (`jainismo`)](es/religiones/jainismo.md) — ficha matriz desarrollada en E43.1; coherencia acumulativa revisada en E44.3.
 - [x] [Jainismo digambara (`digambara`)](es/religiones/digambara.md) — 10.448 palabras de cuerpo, 9 fotografías/reproducciones acreditadas, 14 esquemas originales y 25 fuentes.
-- [x] [Jainismo shvetambara (`svetambara`)](es/religiones/svetambara.md) — 10.500 palabras de cuerpo, 9 fotografías/reproducciones acreditadas, 15 esquemas originales y 27 fuentes.
-- [ ] [Sthanakvasi (`sthanakvasi`)](es/religiones/sthanakvasi.md) — pendiente de desarrollar (≥ 10.000 palabras de cuerpo).
-- [ ] [Terapanth (`terapanth`)](es/religiones/terapanth.md) — pendiente de desarrollar (≥ 10.000 palabras de cuerpo).
-- [ ] [Ajivika (`ajivika`)](es/religiones/ajivika.md) — pendiente de desarrollar (≥ 10.000 palabras de cuerpo).
+- [x] [Jainismo shvetambara (`svetambara`)](es/religiones/svetambara.md) — 10.555 palabras de cuerpo, 9 fotografías/reproducciones acreditadas, 15 esquemas originales y 28 fuentes (revisión E44.3).
+- [x] [Sthanakvasi (`sthanakvasi`)](es/religiones/sthanakvasi.md) — 10.992 palabras de cuerpo, 4 fotografías/reproducciones acreditadas reutilizadas, 9 esquemas originales y 20 fuentes.
+- [x] [Terapanth (`terapanth`)](es/religiones/terapanth.md) — 10.532 palabras de cuerpo, 3 fotografías/reproducciones acreditadas reutilizadas, 10 esquemas originales y 22 fuentes.
+- [x] [Ajivika (`ajivika`)](es/religiones/ajivika.md) — 10.736 palabras de cuerpo, 4 fotografías/reproducciones acreditadas reutilizadas, 10 esquemas originales y 20 fuentes.
 - [x] [Budismo (`budismo`)](es/religiones/budismo.md) — ficha matriz desarrollada en E42.1; coherencia acumulativa revisada en E44.1.
 - [ ] [Escuelas budistas tempranas (`escuelas-tempranas`)](es/religiones/escuelas-tempranas.md) — pendiente de desarrollar (≥ 10.000 palabras de cuerpo).
 - [ ] [Sarvastivada (`sarvastivada`)](es/religiones/sarvastivada.md) — pendiente de desarrollar (≥ 10.000 palabras de cuerpo).

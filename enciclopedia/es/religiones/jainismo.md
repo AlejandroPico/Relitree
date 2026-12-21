@@ -2,7 +2,7 @@
 estado: completo
 fase: E43
 titulo_indice: Jainismo
-palabras: 11132
+palabras: 11195
 ficha_resumen: {"Cronología":"Primer milenio a. C.; Mahavira hacia el siglo V a. C.","Origen":"Norte del subcontinente indio; medio shramánico","Enseñanzas":"Ahimsa, tres joyas, cinco votos, jiva y karma","Textos":"Agamas svetambaras, tratados digambaras, Tattvartha Sutra","Tradiciones":"Digambara y svetambara, con diversos linajes","Población":"4.451.753 en India, censo de 2011; no cifra mundial actual"}
 fuentes:
   - "https://plato.stanford.edu/entries/jaina-philosophy/"
@@ -32,6 +32,10 @@ fuentes:
   - "https://plato.stanford.edu/entries/personhood-india/"
   - "https://jainpedia.org/article/themes/people/studying-jainism/henry-thomas-colebrooke-and-the-jain-tradition/"
   - "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1797307&lang=2&reg=48"
+  - "https://jainpedia.org/article/themes/principles/sects/svetambara-stanaka-vasin/"
+  - "https://jainpedia.org/article/themes/principles/sects/svetambara-terapanthin/"
+  - "https://www.abtyp.org/acharyas"
+  - "https://www.routledge.com/Early-Asceticism-in-India-Ajivikism-and-Jainism/Balcerowicz/p/book/9781315726977"
 ---
 
 # Jainismo
@@ -433,6 +437,10 @@ Para situar el contexto de la renuncia antigua, véase [[sramana|Movimientos shr
 
 Las fichas desarrolladas de [[digambara|Jainismo digambara]] y [[svetambara|Jainismo shvetambara]] comparan la historia de la transmisión, la pérdida o conservación parcial de las escrituras antiguas, las formas de renuncia y la controversia sobre la emancipación desde un cuerpo femenino. También distinguen los cuatro anuyogas de las colecciones canónicas shvetambaras, las sedes de bhattarakas y los gacchas, y los movimientos homónimos de Terapanth de las dos ramas.
 
+## Remisiones E44.3: reforma no icónica y ajivikismo
+
+Las fichas de [[sthanakvasi|Sthanakvasi]] y [[terapanth|Terapanth]] desarrollan el canon de 32 obras, las genealogías de Loṅkā, la unión parcial de 1952, la fundación terapanth de 1760, su conjunto de once ācāryas y sus innovaciones modernas. La comparación con [[ajivika|Ajivika]] distingue las atribuciones a Gosāla de las inscripciones mauryas, sin identificar su doctrina del destino con la teoría jainista de la eliminación del karma. [28, 29, 30, 31]
+
 ## Fuentes
 
 1. [Stanford Encyclopedia of Philosophy, Jaina Philosophy](https://plato.stanford.edu/entries/jaina-philosophy/).
@@ -462,3 +470,7 @@ Las fichas desarrolladas de [[digambara|Jainismo digambara]] y [[svetambara|Jain
 25. [Stanford Encyclopedia of Philosophy, Personhood in Classical Indian Philosophy](https://plato.stanford.edu/entries/personhood-india/).
 26. [JAINpedia, Henry Thomas Colebrooke and the Jain tradition](https://jainpedia.org/article/themes/people/studying-jainism/henry-thomas-colebrooke-and-the-jain-tradition/).
 27. [Gobierno de India, Press Information Bureau, población por religión según el censo 2011](https://www.pib.gov.in/PressReleasePage.aspx?PRID=1797307&lang=2&reg=48).
+28. [Peter Flügel. Sthānaka-vāsin shvetambara. Jainpedia (historia, órdenes, canon y prácticas).](https://jainpedia.org/article/themes/principles/sects/svetambara-stanaka-vasin/).
+29. [Peter Flügel. Śvetāmbara Terāpanthin. Jainpedia (doctrina e historia; la lista de sucesión requiere contraste).](https://jainpedia.org/article/themes/principles/sects/svetambara-terapanthin/).
+30. [Akhil Bhartiya Terapanth Yuvak Parishad. Acharyas of Terapanth (lista institucional de los once dirigentes).](https://www.abtyp.org/acharyas).
+31. [Piotr Balcerowicz. Early Asceticism in India: Ājīvikism and Jainism. Routledge, 2016.](https://www.routledge.com/Early-Asceticism-in-India-Ajivikism-and-Jainism/Balcerowicz/p/book/9781315726977).

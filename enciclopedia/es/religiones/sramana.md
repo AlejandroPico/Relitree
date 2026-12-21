@@ -1,7 +1,7 @@
 ---
 estado: completo
 fase: E44
-palabras: 10365
+palabras: 10417
 ficha_resumen: {"Ámbito":"India antigua; llanura gangética y regiones relacionadas","Cronología":"Horizonte formativo de mediados del I milenio a. C.; sin fundador único","Corrientes":"Budismo, Jainismo, Ajivika y movimientos diversos","Conceptos":"Renuncia, karma, samsara, liberación, destino y conocimiento","Fuentes":"Canon pali, escritos jainistas y brahmánicos, inscripciones mauryas"}
 fuentes:
   - "https://www.cambridge.org/core/books/abs/ascetics-and-brahmins/introduction-to-renunciation-in-the-hindu-traditions/15684ED456732475B16E82149E240A57"
@@ -26,6 +26,9 @@ fuentes:
   - "https://accesstoinsight.org/lib/authors/dhammika/wheel386"
   - "https://academic.oup.com/book/33066/chapter-abstract/281715493"
   - "https://whc.unesco.org/en/list/666"
+  - "https://whc.unesco.org/en/tentativelists/7065/"
+  - "https://www.routledge.com/Early-Asceticism-in-India-Ajivikism-and-Jainism/Balcerowicz/p/book/9781315726977"
+  - "https://api.unil.ch/iris/server/api/core/bitstreams/6bbb1774-8f0c-4425-8bb9-d561d00fd85c/content"
 ---
 
 # Movimientos shramánicos
@@ -479,6 +482,10 @@ El árbol no afirma que todas estas tradiciones se originen en un punto geográf
 
 Por último, conviene recordar la asimetría documental al comparar la transformación de las religiones que cuentan con comunidades hasta el presente con la desaparición de otras escrituras. La abundancia de fuentes propias del budismo y del jainismo posibilita corregir ciertas caricaturas de sus adversarios. La pérdida de obras materialistas y ajivikas obliga a reconstrucciones más cautas. No resulta legítimo compensar esa pérdida inventando discursos, ritos, calendarios o fundadores. Esta diferencia de evidencia, en lugar de ser un inconveniente que deba ocultarse, constituye una parte esencial de la historia de cómo conocemos la pluralidad religiosa e intelectual de la India antigua.
 
+## Remisión ampliada a Ajivika
+
+La ficha de [[ajivika|Ajivika]] desarrolla por separado la evidencia directa de las donaciones de Aśoka y Dasharatha y las atribuciones textuales a Gosāla. La atribución de Lomas Rishi al contexto del conjunto no equivale a una dedicatoria explícita. Los testimonios tamiles posteriores se identifican como recepciones que requieren su propio análisis histórico. [23, 24, 25]
+
 ## Fuentes
 
 1. [Patrick Olivelle, Introduction to Renunciation in the Hindu Traditions, Ascetics and Brahmins](https://www.cambridge.org/core/books/abs/ascetics-and-brahmins/introduction-to-renunciation-in-the-hindu-traditions/15684ED456732475B16E82149E240A57).
@@ -503,3 +510,6 @@ Por último, conviene recordar la asimetría documental al comparar la transform
 20. [S. Dhammika, The Edicts of King Asoka, traducción de las inscripciones](https://accesstoinsight.org/lib/authors/dhammika/wheel386).
 21. [Romila Thapar, The Policy of Dhamma, Aśoka and the Decline of the Mauryas](https://academic.oup.com/book/33066/chapter-abstract/281715493).
 22. [UNESCO, Lumbini, the Birthplace of the Lord Buddha](https://whc.unesco.org/en/list/666).
+23. [UNESCO. The Rock-cut Caves of Barabar and Nagarjuni Hills (lista indicativa, descripción y contexto).](https://whc.unesco.org/en/tentativelists/7065/).
+24. [Piotr Balcerowicz. Early Asceticism in India: Ājīvikism and Jainism. Routledge, 2016.](https://www.routledge.com/Early-Asceticism-in-India-Ajivikism-and-Jainism/Balcerowicz/p/book/9781315726977).
+25. [Johannes Bronkhorst. Ājīvika (estudio enciclopédico).](https://api.unil.ch/iris/server/api/core/bitstreams/6bbb1774-8f0c-4425-8bb9-d561d00fd85c/content).
