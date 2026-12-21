@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 10582
+palabras: 10656
 fuentes:
   - "https://obnb.uk/p16707532-the-rigveda-the-earliest-religious-poetry-of-india"
   - "https://fid4sa-repository.ub.uni-heidelberg.de/110/1/VedicCanon_1997.pdf"
@@ -643,6 +643,10 @@ fuentes:
   - "https://www.jstor.org/stable/j.ctt1dnnbj9"
   - "https://ora.ox.ac.uk/objects/uuid%3Ad22a3d77-eefd-48bd-bf90-71af92e535f5"
   - "https://doi.org/10.1080/23729988.2025.2532285"
+  - "https://www.ucpress.edu/books/seeing-through-zen"
+  - "https://www.bdkamerica.org/product/the-platform-sutra-of-the-sixth-patriarch/"
+  - "https://academic.oup.com/book/1886"
+  - "https://uhpress.hawaii.edu/title/the-origins-of-buddhist-monastic-codes-in-china-an-annotated-translation-and-study-of-the-chanyuan-qinggui/?attribute_pa_format=paperback"
 ---
 
 # Textos sagrados del mundo comparados
@@ -1453,6 +1457,10 @@ Los escritos principales del [[tierra-pura|budismo de la Tierra Pura]] incluyen 
 
 Los baojuan o rollos preciosos de la China tardía forman un género de textos de transmisión y recitación, de contenido budista y popular diverso. Deben analizarse por obra y comunidad: los escritos de Luo Qing, por ejemplo, no son el canon universal de todas las agrupaciones a las que se aplicó la etiqueta [[loto-blanco|Loto Blanco]]. Es distinto un género textual de una genealogía institucional. [627, 628, 629, 630]
 
+### Literatura chan: sutras, dichos y casos
+
+El [[chan|budismo chan]] utiliza textos mahayana de circulación amplia y obras chinas como el Sutra de la Plataforma, los yulu o registros de dichos, las recopilaciones de transmisión de la lámpara, los códigos de pureza y los gong'an. La producción de estos géneros no contradice por sí sola el énfasis en la realización que no se reduce a palabras: se distinguen la escritura, el comentario y la transmisión en el contexto de la práctica. [631, 632, 633, 634]
+
 ## Fuentes
 
 - UNESCO. [Tradition of Vedic chanting](https://ich.unesco.org/en/RL/vedic-chanting-00062).
@@ -2149,3 +2157,11 @@ Los baojuan o rollos preciosos de la China tardía forman un género de textos d
 629. [Barend J. ter Haar. Patriarch Luo as a writer and reader](https://ora.ox.ac.uk/objects/uuid%3Ad22a3d77-eefd-48bd-bf90-71af92e535f5).
 
 630. [Barend J. ter Haar. Legitimacy and canonicity for the texts of late Ming new religious groups](https://doi.org/10.1080/23729988.2025.2532285).
+
+631. [John R. McRae. Seeing through Zen: Encounter, Transformation, and Genealogy in Chinese Chan Buddhism. University of California Press, 2004](https://www.ucpress.edu/books/seeing-through-zen).
+
+632. [Sutra de la Plataforma del Sexto Patriarca. Traducción inglesa de John R. McRae. BDK](https://www.bdkamerica.org/product/the-platform-sutra-of-the-sixth-patriarch/).
+
+633. [Steven Heine y Dale S. Wright (eds.). The Zen Canon: Understanding the Classic Texts. Oxford University Press, 2004](https://academic.oup.com/book/1886).
+
+634. [Yifa. The Origins of Buddhist Monastic Codes in China: An Annotated Translation and Study of the Chanyuan qinggui. University of Hawai‘i Press](https://uhpress.hawaii.edu/title/the-origins-of-buddhist-monastic-codes-in-china-an-annotated-translation-and-study-of-the-chanyuan-qinggui/?attribute_pa_format=paperback).

@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 10106
+palabras: 10173
 fuentes:
   - "https://fid4sa-repository.ub.uni-heidelberg.de/110/1/VedicCanon_1997.pdf"
   - "https://ich.unesco.org/en/RL/vedic-chanting-00062"
@@ -747,6 +747,9 @@ fuentes:
   - "https://www.degruyterbrill.com/document/isbn/9789004488069/html"
   - "https://doi.org/10.1093/obo/9780199920082-0151"
   - "https://uwapress.uw.edu/book/9780295745459/the-white-lotus-war/"
+  - "https://www.ucpress.edu/books/seeing-through-zen"
+  - "https://academic.oup.com/book/36053"
+  - "https://academic.oup.com/hawaii-scholarship-online/book/18392"
 ---
 
 # Historia del estudio de las religiones
@@ -1536,6 +1539,10 @@ La investigación del [[tierra-pura|budismo de Tierra Pura]] distingue los oríg
 ### Loto Blanco y crítica de las categorías históricas
 
 Barend ter Haar distingue el movimiento budista laico medieval y el uso posterior de denominaciones de Loto Blanco como etiqueta aplicada a actividades diversas. El estudio de asociaciones, enseñanzas y textos se beneficia de comparar su autodenominación con las categorías de los expedientes imperiales. Las monografías sobre conflictos tardíos de época Qing, como la de Yingcong Dai, examinan su contexto político y social sin convertir la etiqueta en una prueba de uniformidad religiosa. [726, 727, 728]
+
+### Genealogías de Chan y controversias de Song
+
+La reconstrucción del Chan temprano distingue la fecha de las personas de la composición de sus biografías y de los registros de transmisión. Los estudios de John McRae y Mario Poceski analizan los primeros linajes y la expansión Tang; Morten Schlütter estudia las instituciones Song y la controversia de Dahui con los enfoques de iluminación silenciosa. Las genealogías religiosas son fuentes históricas cuyo contexto de redacción importa. [729, 730, 731]
 
 ## Fuentes
 
@@ -2341,3 +2348,9 @@ Barend ter Haar distingue el movimiento budista laico medieval y el uso posterio
 727. [Barend J. ter Haar. White Lotus Teachings. Oxford Bibliographies](https://doi.org/10.1093/obo/9780199920082-0151).
 
 728. [Yingcong Dai. The White Lotus War: Rebellion and Suppression in Late Imperial China. University of Washington Press, 2019](https://uwapress.uw.edu/book/9780295745459/the-white-lotus-war/).
+
+729. [John R. McRae. Seeing through Zen: Encounter, Transformation, and Genealogy in Chinese Chan Buddhism. University of California Press, 2004](https://www.ucpress.edu/books/seeing-through-zen).
+
+730. [Mario Poceski. Ordinary Mind as the Way: The Hongzhou School and the Growth of Chan Buddhism. Oxford University Press, 2007](https://academic.oup.com/book/36053).
+
+731. [Morten Schlütter. How Zen Became Zen: The Dispute over Enlightenment and the Formation of Chan Buddhism in Song-Dynasty China. University of Hawai‘i Press, 2008](https://academic.oup.com/hawaii-scholarship-online/book/18392).

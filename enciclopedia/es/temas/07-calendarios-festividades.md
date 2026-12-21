@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 9575
+palabras: 9643
 fuentes:
   - "https://books.google.com/books?vid=ISBN0521438780"
   - "https://academic.oup.com/book/36659"
@@ -524,6 +524,9 @@ fuentes:
   - "https://www.degruyterbrill.com/document/isbn/9789004488069/html"
   - "https://uwapress.uw.edu/book/9780295742526/many-faces-of-mulian/"
   - "https://sealionplus.iseas.edu.sg/nodes/view/27203"
+  - "https://uhpress.hawaii.edu/title/the-origins-of-buddhist-monastic-codes-in-china-an-annotated-translation-and-study-of-the-chanyuan-qinggui/?attribute_pa_format=paperback"
+  - "https://academic.oup.com/book/49831"
+  - "https://ddmspanish.ddm.org.tw/portal_c4.php"
 ---
 
 # Calendarios y festividades del mundo
@@ -1306,6 +1309,10 @@ Las tradiciones de [[tierra-pura|Tierra Pura]] comparten diversos días del cale
 
 No se conoce un calendario unitario de las sociedades históricas clasificadas como [[loto-blanco|Loto Blanco]]. Las reuniones para recitar escrituras y las observancias vegetarianas de una asociación se deben documentar localmente, sin atribuirles automáticamente todas las festividades de la Tierra Pura ni identificar las fechas de celebración de una comunidad con las de otras agrupaciones. [511, 512, 513]
 
+### Retiros y observancias en centros chan
+
+La meditación, las recitaciones y las conmemoraciones de patriarcas pueden coexistir en los calendarios de instituciones de Chan. Los períodos intensivos de formación se organizan según cada monasterio o centro; no existe una fecha universal ni una duración única que identifique por sí sola un retiro de todos los linajes de Asia oriental. Los códigos monásticos de época Song aportan información histórica sobre la organización de las actividades. [514, 515, 516]
+
 ## Fuentes
 
 - U.S. Naval Observatory. [Introduction to Calendars](https://aa.usno.navy.mil/faq/calendars).
@@ -1869,3 +1876,9 @@ No se conoce un calendario unitario de las sociedades históricas clasificadas c
 512. [Rostislav Berezkin. Many Faces of Mulian: The Precious Scrolls of Late Imperial China. University of Washington Press, 2017](https://uwapress.uw.edu/book/9780295742526/many-faces-of-mulian/).
 
 513. [Show Ying Ruo. Chinese Buddhist Vegetarian Halls (Zhaitang) in Southeast Asia: Their Origins and Historical Implications. NSC Working Paper 28, 2018](https://sealionplus.iseas.edu.sg/nodes/view/27203).
+
+514. [Yifa. The Origins of Buddhist Monastic Codes in China: An Annotated Translation and Study of the Chanyuan qinggui. University of Hawai‘i Press](https://uhpress.hawaii.edu/title/the-origins-of-buddhist-monastic-codes-in-china-an-annotated-translation-and-study-of-the-chanyuan-qinggui/?attribute_pa_format=paperback).
+
+515. [Sheng Yen. Hoofprint of the Ox: Principles of the Chan Buddhist Path as Taught by a Modern Chinese Master. Oxford University Press, 2001](https://academic.oup.com/book/49831).
+
+516. [Dharma Drum Mountain. Dharma Drum Mountain Lineage, exposición institucional de Sheng Yen](https://ddmspanish.ddm.org.tw/portal_c4.php).

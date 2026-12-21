@@ -1,7 +1,7 @@
 ---
 estado: completo
 fase: E45
-palabras: 10404
+palabras: 10465
 ficha_resumen: {"Ámbito":"India histórica, Asia oriental, Himalaya y redes internacionales","Cronología":"Documentación desde los primeros siglos de nuestra era","Tipo":"Familia de tradiciones budistas","Ideal":"Camino del bodhisattva y aspiración a la budeidad","Textos":"Sutras mahayana, tratados y comentarios","Filosofías":"Madhyamaka, Yogācāra y desarrollos regionales","Demografía":"Sin recuento universal desglosado por escuela"}
 fuentes:
   - "https://doi.org/10.1093/obo/9780195393521-0145"
@@ -40,6 +40,9 @@ fuentes:
   - "https://doi.org/10.1093/obo/9780195393521-0131"
   - "https://plato.stanford.edu/entries/japanese-pure-land/"
   - "https://guides.library.illinois.edu/pureland/korea"
+  - "https://www.ucpress.edu/books/seeing-through-zen"
+  - "https://www.bdkamerica.org/product/the-platform-sutra-of-the-sixth-patriarch/"
+  - "https://academic.oup.com/book/1886"
 ---
 # Budismo mahayana
 
@@ -446,6 +449,10 @@ El [[budismo-chino|budismo chino]] es una de las grandes áreas de recepción hi
 
 La [[tierra-pura|Tierra Pura]] se inscribe en la literatura mahayana de campos de buda y en las concepciones del itinerario del bodhisattva. La aspiración a Sukhāvatī ofrece condiciones de progreso asociadas a los votos de Amitābha. Los tres sutras básicos, la recitación y la contemplación han adquirido interpretaciones distintas en China, Japón, Corea, Vietnam y los ámbitos tibetanos. No se debe equiparar toda devoción a Amitābha con una afiliación institucional a Jōdo shū o Jōdo Shinshū, ni reducir las reflexiones acerca del otro poder a una identidad con categorías religiosas no budistas. [33, 34, 7, 35, 36]
 
+### Chan y la naturaleza de buda
+
+La tradición [[chan|Chan]] interpreta la relación entre práctica y despertar en contextos chinos que incluyen la naturaleza de buda, la crítica al aferramiento conceptual y la ética del bodhisattva. Su literatura de casos y genealogías no reemplazó todas las escrituras Mahāyāna ni el conjunto de la disciplina. Los debates históricos sobre despertar súbito y cultivo gradual requieren distinguir niveles de interpretación. [22, 37, 38, 39]
+
 ## Fuentes
 
 1. [David Drewes, Early Mahayana, Oxford Bibliographies in Buddhism](https://doi.org/10.1093/obo/9780195393521-0145).
@@ -519,3 +526,9 @@ La [[tierra-pura|Tierra Pura]] se inscribe en la literatura mahayana de campos d
 35. [Stanford Encyclopedia of Philosophy, Japanese Pure Land Philosophy](https://plato.stanford.edu/entries/japanese-pure-land/).
 
 36. [University of Illinois Library, Pure Land Buddhism Research: Korea](https://guides.library.illinois.edu/pureland/korea).
+
+37. [John R. McRae. Seeing through Zen: Encounter, Transformation, and Genealogy in Chinese Chan Buddhism. University of California Press, 2004](https://www.ucpress.edu/books/seeing-through-zen).
+
+38. [Sutra de la Plataforma del Sexto Patriarca. Traducción inglesa de John R. McRae. BDK](https://www.bdkamerica.org/product/the-platform-sutra-of-the-sixth-patriarch/).
+
+39. [Steven Heine y Dale S. Wright (eds.). The Zen Canon: Understanding the Classic Texts. Oxford University Press, 2004](https://academic.oup.com/book/1886).

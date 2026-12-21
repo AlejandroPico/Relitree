@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 9727
+palabras: 9791
 fuentes:
   - "https://www.pewresearch.org/religion/2025/06/09/hindu-population-change/"
   - "https://pluralism.org/hinduism"
@@ -605,6 +605,7 @@ fuentes:
   - "https://uhpress.hawaii.edu/title/chinese-pure-land-buddhism-understanding-a-tradition-of-practice/?attribute_pa_format=paperback"
   - "https://www.degruyterbrill.com/document/isbn/9789004488069/html"
   - "https://doi.org/10.1093/oso/9780197529133.001.0001"
+  - "https://doi.org/10.1093/oxfordhb/9780199935420.013.006"
 ---
 
 # Mapa religioso actual: demografía y tendencias
@@ -1361,6 +1362,10 @@ El [[tierra-pura|budismo de la Tierra Pura]] comprende prácticas ampliamente co
 
 Las sociedades del Loto Blanco no forman una categoría censal contemporánea universal. Las estimaciones de budistas en China por afiliación o preguntas relativas a creencias y prácticas no desglosan el conjunto de grupos designados mediante nombres históricos de este tipo. Tampoco se pueden sumar los participantes de movimientos de salvación modernos y asignar el resultado a un supuesto linaje único. [587, 588, 552]
 
+### Chan y los límites de las cifras de afiliación
+
+El [[chan|budismo chan]] posee diversas genealogías y programas de práctica. Las encuestas en China y Asia oriental recogen respuestas de identificación religiosa y de prácticas o creencias que no son equivalentes entre sí y no desglosan universalmente las casas de Chan. Tampoco una cifra de asistentes a retiros equivale a un censo de religiosos ordenados o de seguidores que se identifiquen con el linaje. [589, 552, 553]
+
 ## Fuentes
 
 - Conrad Hackett y colaboradores. [How the Global Religious Landscape Changed From 2010 to 2020](https://www.pewresearch.org/religion/2025/06/09/how-the-global-religious-landscape-changed-from-2010-to-2020/). Pew Research Center, 2025.
@@ -2003,3 +2008,5 @@ Las sociedades del Loto Blanco no forman una categoría censal contemporánea un
 587. [Barend J. ter Haar. The White Lotus Teachings in Chinese Religious History. Brill, 1992](https://www.degruyterbrill.com/document/isbn/9789004488069/html).
 
 588. [Sébastien Billioud. Reclaiming the Wilderness: Contemporary Dynamics of the Yiguandao. Oxford University Press, 2020](https://doi.org/10.1093/oso/9780197529133.001.0001).
+
+589. [Jimmy Yu. A New Chan (Zen) School in Taiwan: Dharma Drum Lineage of Chan Buddhism. Oxford Handbook, 2014](https://doi.org/10.1093/oxfordhb/9780199935420.013.006).

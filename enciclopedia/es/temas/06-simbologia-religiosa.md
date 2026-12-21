@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 10040
+palabras: 10100
 fuentes:
   - "https://academic.oup.com/book/50014/chapter-abstract/422709244"
   - "https://gretil.sub.uni-goettingen.de/gretil.htm"
@@ -595,6 +595,9 @@ fuentes:
   - "https://www.jstor.org/stable/j.ctt1dnnbj9"
   - "https://mingqing.sinica.edu.tw/conference/2021/files/2021_mingqing_conference_program%20book.pdf#page=235"
   - "https://www.metmuseum.org/art/collection/search/42711"
+  - "https://academic.oup.com/book/49831"
+  - "https://www.metmuseum.org/art/collection/search/76769?searchField=All"
+  - "https://www.metmuseum.org/art/collection/search/41504"
 ---
 
 # Simbología religiosa comparada
@@ -1369,6 +1372,10 @@ Los motivos iconográficos del [[tierra-pura|budismo de la Tierra Pura]] compren
 
 La imagen del loto tiene significados muy extendidos en la iconografía budista; no identifica por sí sola a las sociedades llamadas Loto Blanco. Maitreya es el buda futuro de una tradición extensísima, mientras que la Madre no nacida (Wusheng laomu) aparece en determinados textos religiosos chinos posteriores. Su estudio exige separar la descripción del objeto, la fecha, la procedencia y la recepción por comunidades documentadas. [579, 580, 581, 582]
 
+### Bodhidharma y las imágenes de la transmisión chan
+
+La iconografía de Bodhidharma en China y Japón presenta un maestro cuya figura religiosa fue reelaborada a lo largo de los siglos. Las imágenes de diversas épocas no son retratos coetáneos de una persona de los primeros linajes. La serie de la doma del buey, con variantes y contextos diversos, sirve además como recurso de exposición de la vía meditativa. [583, 584, 585]
+
 ## Fuentes
 
 - The Metropolitan Museum of Art. [The Art of South and Southeast Asia: A Resource for Educators](https://resources.metmuseum.org/resources/metpublications/pdf/The_Art_of_South_and_Southeast_Asia_A_Resource_for_Educators.pdf). Apartados de iconografía budista.
@@ -2015,3 +2022,9 @@ La imagen del loto tiene significados muy extendidos en la iconografía budista;
 581. [Andrea Kreuzpointner. The goddess Wusheng laomu as an epithet of Xiwangmu? A re-evaluation. Resumen de comunicación, 2021](https://mingqing.sinica.edu.tw/conference/2021/files/2021_mingqing_conference_program%20book.pdf#page=235).
 
 582. [Metropolitan Museum of Art. Catálogo de Maitreya; contexto iconográfico](https://www.metmuseum.org/art/collection/search/42711).
+
+583. [Sheng Yen. Hoofprint of the Ox: Principles of the Chan Buddhist Path as Taught by a Modern Chinese Master. Oxford University Press, 2001](https://academic.oup.com/book/49831).
+
+584. [Metropolitan Museum of Art. Buddhist monk Bodhidharma (Chinese: Damo), finales de Ming y comienzos de Qing](https://www.metmuseum.org/art/collection/search/76769?searchField=All).
+
+585. [Metropolitan Museum of Art. Wang Zhen, Buddhist Sage](https://www.metmuseum.org/art/collection/search/41504).

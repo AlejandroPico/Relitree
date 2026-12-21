@@ -1,7 +1,7 @@
 ---
 estado: completo
 fase: E42
-palabras: 18137
+palabras: 18196
 titulo_indice: Budismo
 ficha_resumen: {"Cronología":"Desde aproximadamente 450 a. C.; actividad de Gautama","Origen":"Norte del subcontinente indio; medio shramánico","Enseñanzas":"Cuatro nobles verdades, sendero óctuple, karma, no-yo y liberación","Textos":"Canon pali, colecciones chinas y tibetanas, sutras y tratados","Tradiciones":"Theravada, mahayana y vajrayana; linajes y escuelas diversos","Comunidades":"Sangha monástica y laica; redes internacionales","Población":"324 millones de afiliados estimados en 2020 (Pew, 2025)"}
 fuentes:
@@ -114,6 +114,10 @@ fuentes:
   - "https://www.degruyterbrill.com/document/isbn/9789004488069/html"
   - "https://ibc-elibrary.thanhsiang.org/files/private/Buddhism%20in%20China_A%20Historical%20Survey%20by%20Kenneth%20Ch%27en_Compiled%20by%20Boondham.pdf#page=437"
   - "https://uwapress.uw.edu/book/9780295745459/the-white-lotus-war/"
+  - "https://www.ucpress.edu/books/seeing-through-zen"
+  - "https://academic.oup.com/book/36053"
+  - "https://academic.oup.com/hawaii-scholarship-online/book/18392"
+  - "https://doi.org/10.1093/oxfordhb/9780199935420.013.006"
 ---
 
 # Budismo
@@ -822,6 +826,10 @@ El [[tierra-pura|budismo de la Tierra Pura]] desarrolla la aspiración a Sukhāv
 
 La ficha [[loto-blanco|Sociedades del Loto Blanco]] distingue la asociación budista de época Song vinculada a Mao Ziyuan, los cambios históricos posteriores y el uso de nombres relacionados como clasificación externa por las autoridades. La tradición de Tierra Pura proporcionó antecedentes de recitación y de vida devocional laica, pero la existencia de temas comunes de salvación no documenta una única institución medieval y moderna. Las fuentes sobre conflictos imperiales y sobre prácticas religiosas deben leerse en sus contextos específicos. [107, 108, 109]
 
+### Chan: una corriente china y sus transformaciones
+
+La ficha [[chan|Budismo chan]] sigue la formación de los primeros círculos de práctica, las genealogías de Huineng, la corriente Hongzhou, los registros literarios y las casas de época Song. Explica las relaciones entre realización, disciplina y meditación, las distintas recepciones de la enseñanza en Asia oriental y la creación moderna de linajes, sin identificar genealogías con poblaciones mutuamente exclusivas. [99, 110, 111, 112, 113]
+
 ## Fuentes
 
 1. [Rupert Gethin, The Foundations of Buddhism (Oxford, 1998), referencia bibliográfica Stanford](https://buddhiststudies.stanford.edu/book-3).
@@ -977,3 +985,11 @@ La ficha [[loto-blanco|Sociedades del Loto Blanco]] distingue la asociación bud
 108. [Kenneth Ch’en. Buddhism in China: A Historical Survey. Princeton University Press, 1964](https://ibc-elibrary.thanhsiang.org/files/private/Buddhism%20in%20China_A%20Historical%20Survey%20by%20Kenneth%20Ch%27en_Compiled%20by%20Boondham.pdf#page=437).
 
 109. [Yingcong Dai. The White Lotus War: Rebellion and Suppression in Late Imperial China. University of Washington Press, 2019](https://uwapress.uw.edu/book/9780295745459/the-white-lotus-war/).
+
+110. [John R. McRae. Seeing through Zen: Encounter, Transformation, and Genealogy in Chinese Chan Buddhism. University of California Press, 2004](https://www.ucpress.edu/books/seeing-through-zen).
+
+111. [Mario Poceski. Ordinary Mind as the Way: The Hongzhou School and the Growth of Chan Buddhism. Oxford University Press, 2007](https://academic.oup.com/book/36053).
+
+112. [Morten Schlütter. How Zen Became Zen: The Dispute over Enlightenment and the Formation of Chan Buddhism in Song-Dynasty China. University of Hawai‘i Press, 2008](https://academic.oup.com/hawaii-scholarship-online/book/18392).
+
+113. [Jimmy Yu. A New Chan (Zen) School in Taiwan: Dharma Drum Lineage of Chan Buddhism. Oxford Handbook, 2014](https://doi.org/10.1093/oxfordhb/9780199935420.013.006).

@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 10124
+palabras: 10181
 fuentes:
   - "https://fid4sa-repository.ub.uni-heidelberg.de/110/1/VedicCanon_1997.pdf"
   - "https://vedicheritage.gov.in/introduction/"
@@ -692,6 +692,9 @@ fuentes:
   - "https://www.degruyterbrill.com/document/isbn/9789004488069/html"
   - "https://www.jstor.org/stable/j.ctt1dnnbj9"
   - "https://mingqing.sinica.edu.tw/conference/2021/files/2021_mingqing_conference_program%20book.pdf#page=235"
+  - "https://academic.oup.com/hawaii-scholarship-online/book/18392"
+  - "https://academic.oup.com/book/1886"
+  - "https://uhpress.hawaii.edu/title/the-origins-of-buddhist-monastic-codes-in-china-an-annotated-translation-and-study-of-the-chanyuan-qinggui/?attribute_pa_format=paperback"
 ---
 
 # Glosario general
@@ -1612,6 +1615,10 @@ En [[gaudiya|Vaishnavismo gaudiya]], **rasa** designa el sabor afectivo de la re
 
 Báiliánshè designa una sociedad del Loto Blanco; báiliánjiào, enseñanzas del Loto Blanco o una categoría atribuida a grupos religiosos en ciertos documentos. Baojuan significa rollo precioso y designa un género de literatura religiosa china; Wusheng laomu es la Madre no nacida que figura en determinadas tradiciones posteriores. El milenarismo es una categoría comparativa relativa a esperanzas de renovación colectiva, no un sinónimo de todas las devociones budistas ni de los movimientos etiquetados como Loto Blanco. [671, 672, 673]
 
+### Chan, gong'an, huatou, yulu y qinggui
+
+Chan (chán, 禪) procede de la transliteración china de dhyāna, meditación. Gong'an designa un caso público de enseñanza, huatou la cabeza o frase significativa de una expresión, yulu un registro de dichos y qinggui un conjunto de reglas de pureza monástica. Zen, Seon y Thiền son lecturas regionales relacionadas del carácter chino, que designan tradiciones históricas diferenciadas. [612, 674, 675, 676]
+
 ## Fuentes
 
 - Relitree. [Guía para agentes y colaboradores](https://github.com/AlejandroPico/Relitree/blob/main/agentes.md).
@@ -2357,3 +2364,9 @@ Báiliánshè designa una sociedad del Loto Blanco; báiliánjiào, enseñanzas 
 672. [Daniel L. Overmyer. Precious Volumes: An Introduction to Chinese Sectarian Scriptures from the Sixteenth and Seventeenth Centuries. Harvard University Asia Center, 1999](https://www.jstor.org/stable/j.ctt1dnnbj9).
 
 673. [Andrea Kreuzpointner. The goddess Wusheng laomu as an epithet of Xiwangmu? A re-evaluation. Resumen de comunicación, 2021](https://mingqing.sinica.edu.tw/conference/2021/files/2021_mingqing_conference_program%20book.pdf#page=235).
+
+674. [Morten Schlütter. How Zen Became Zen: The Dispute over Enlightenment and the Formation of Chan Buddhism in Song-Dynasty China. University of Hawai‘i Press, 2008](https://academic.oup.com/hawaii-scholarship-online/book/18392).
+
+675. [Steven Heine y Dale S. Wright (eds.). The Zen Canon: Understanding the Classic Texts. Oxford University Press, 2004](https://academic.oup.com/book/1886).
+
+676. [Yifa. The Origins of Buddhist Monastic Codes in China: An Annotated Translation and Study of the Chanyuan qinggui. University of Hawai‘i Press](https://uhpress.hawaii.edu/title/the-origins-of-buddhist-monastic-codes-in-china-an-annotated-translation-and-study-of-the-chanyuan-qinggui/?attribute_pa_format=paperback).

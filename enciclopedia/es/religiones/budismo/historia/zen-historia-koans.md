@@ -2,7 +2,7 @@
 estado: completo
 fase: E43
 orden: 5
-palabras: 5824
+palabras: 5887
 ficha_resumen: {"Tradición":"Chan, Seon, Zen y Thiền","Historia":"China Tang y Song; Japón Kamakura y Edo","Textos":"Sutra de la Plataforma; colecciones de casos","Prácticas":"Zazen, koan, shikantaza y huatou","Alcance":"China, Japón, Corea, Vietnam y diáspora"}
 fuentes:
   - "https://plato.stanford.edu/entries/buddhism-chan/"
@@ -22,6 +22,11 @@ fuentes:
   - "https://www.metmuseum.org/fr/essays/zen-buddhism"
   - "https://pluralism.org/building-%E2%80%9Camerican-buddhism%E2%80%9D"
   - "https://www.metmuseum.org/art/collection/search/852552"
+  - "https://www.ucpress.edu/books/seeing-through-zen"
+  - "https://academic.oup.com/book/36053"
+  - "https://academic.oup.com/hawaii-scholarship-online/book/18392"
+  - "https://uhpress.hawaii.edu/title/the-origins-of-buddhist-monastic-codes-in-china-an-annotated-translation-and-study-of-the-chanyuan-qinggui/?attribute_pa_format=paperback"
+  - "https://cup.columbia.edu/book/the-renewal-of-buddhism-in-china/9780231198530/"
 ---
 
 # Zen: historia y koans
@@ -327,6 +332,10 @@ Naturaleza de Buda no es un término transparente que pueda trasladarse en todas
 
 Así, un método de lectura históricamente informado comienza por identificar la colección y la época de la versión; después atiende al vocabulario técnico y a la estructura de comentarios. Esto permite apreciar tensiones internas del texto: un poeta y un comentarista pueden ofrecer puntos de vista divergentes. Por último, distingue la importancia que ha tenido el caso para una comunidad de la interpretación personal que propone un lector actual. Esta separación es útil tanto para el estudio comparativo como para comprender el alcance de una tradición religiosa.
 
+### Ampliación de la historia del Chan chino
+
+La ficha [[chan|Budismo chan]] desarrolla de manera monográfica la crítica de las genealogías, las enseñanzas atribuidas a Huineng, Hongzhou y las instituciones de época Song. La lectura de casos y la formación del huatou se distinguen de la historia de su recepción en Japón y otros lugares. Se incluyen las reglas de pureza monástica y las síntesis Chan-Tierra Pura de la China tardía. [18, 19, 20, 21, 22]
+
 ## Fuentes
 
 1. [Stanford Encyclopedia of Philosophy, Chan Buddhism](https://plato.stanford.edu/entries/buddhism-chan/).
@@ -346,3 +355,13 @@ Así, un método de lectura históricamente informado comienza por identificar l
 15. [The Metropolitan Museum of Art, Zen Buddhism](https://www.metmuseum.org/fr/essays/zen-buddhism).
 16. [Harvard Pluralism Project, Building American Buddhism](https://pluralism.org/building-%E2%80%9Camerican-buddhism%E2%80%9D).
 17. [The Metropolitan Museum of Art, Handscroll of Calligraphy by Ōbaku Zen Monks](https://www.metmuseum.org/art/collection/search/852552).
+
+18. [John R. McRae. Seeing through Zen: Encounter, Transformation, and Genealogy in Chinese Chan Buddhism. University of California Press, 2004](https://www.ucpress.edu/books/seeing-through-zen).
+
+19. [Mario Poceski. Ordinary Mind as the Way: The Hongzhou School and the Growth of Chan Buddhism. Oxford University Press, 2007](https://academic.oup.com/book/36053).
+
+20. [Morten Schlütter. How Zen Became Zen: The Dispute over Enlightenment and the Formation of Chan Buddhism in Song-Dynasty China. University of Hawai‘i Press, 2008](https://academic.oup.com/hawaii-scholarship-online/book/18392).
+
+21. [Yifa. The Origins of Buddhist Monastic Codes in China: An Annotated Translation and Study of the Chanyuan qinggui. University of Hawai‘i Press](https://uhpress.hawaii.edu/title/the-origins-of-buddhist-monastic-codes-in-china-an-annotated-translation-and-study-of-the-chanyuan-qinggui/?attribute_pa_format=paperback).
+
+22. [Chün-fang Yü. The Renewal of Buddhism in China: Zhuhong and the Late Ming Synthesis. Columbia University Press](https://cup.columbia.edu/book/the-renewal-of-buddhism-in-china/9780231198530/).

@@ -1,7 +1,7 @@
 ---
 estado: completo
 fase: E45
-palabras: 10160
+palabras: 10220
 ficha_resumen: {"Ámbito":"Asia oriental, Himalaya y redes internacionales","Cronología":"Raíces indias antiguas; tradiciones chinas y japonesas posteriores","Tipo":"Familia de prácticas y tradiciones Mahāyāna","Figura":"Amitābha / Amitāyus","Meta":"Aspiración a Sukhāvatī y al despertar","Textos":"Sutras extenso, breve y de la contemplación; tratados y comentarios","Escuelas":"Jìngtǔ, Jōdo shū, Jōdo Shinshū, Ji shū y otras","Demografía":"Sin recuento universal por práctica o afiliación"}
 fuentes:
   - "https://doi.org/10.1093/obo/9780195393521-0132"
@@ -32,6 +32,8 @@ fuentes:
   - "https://www.degruyterbrill.com/document/isbn/9789004488069/html"
   - "https://doi.org/10.1093/obo/9780199920082-0151"
   - "https://ibc-elibrary.thanhsiang.org/files/private/Buddhism%20in%20China_A%20Historical%20Survey%20by%20Kenneth%20Ch%27en_Compiled%20by%20Boondham.pdf#page=437"
+  - "https://cup.columbia.edu/book/the-renewal-of-buddhism-in-china/9780231198530/"
+  - "https://academic.oup.com/book/49831"
 ---
 # Budismo de la Tierra Pura
 
@@ -461,6 +463,10 @@ La representación de la Tierra Pura en Relitree debe, por tanto, distinguir las
 
 La memoria de Huiyuan y la actividad de Mao Ziyuan en época Song ilustran las posibilidades de vida religiosa laica vinculada con la devoción a Amitābha. Sin embargo, la denominación Loto Blanco en documentos posteriores puede responder a otros contextos sociales y religiosos. La ficha [[loto-blanco|Sociedades del Loto Blanco]] explica las diferencias entre asociación devocional, clasificaciones estatales, agrupaciones de salvación y géneros textuales, sin identificar la totalidad de la Tierra Pura con tales categorías. [26, 27, 28, 4]
 
+### Chan y Tierra Pura: repertorios compartidos
+
+Las prácticas de recuerdo de Amitābha coexistieron con instrucción y genealogías de [[chan|Chan]] en diversos centros del budismo chino. La síntesis de Zhuhong en época Ming se estudia en su contexto de reforma monástica, preceptos y enseñanza laica, sin afirmar que todas las casas adoptasen una combinación fija de técnicas. Los nombres de las tradiciones tampoco delimitan necesariamente poblaciones disjuntas. [29, 30, 4]
+
 ## Fuentes
 
 1. [Jeff Wilson, Pure Land Sūtras, Oxford Bibliographies in Buddhism](https://doi.org/10.1093/obo/9780195393521-0132).
@@ -518,3 +524,7 @@ La memoria de Huiyuan y la actividad de Mao Ziyuan en época Song ilustran las p
 27. [Barend J. ter Haar. White Lotus Teachings. Oxford Bibliographies](https://doi.org/10.1093/obo/9780199920082-0151).
 
 28. [Kenneth Ch’en. Buddhism in China: A Historical Survey. Princeton University Press, 1964](https://ibc-elibrary.thanhsiang.org/files/private/Buddhism%20in%20China_A%20Historical%20Survey%20by%20Kenneth%20Ch%27en_Compiled%20by%20Boondham.pdf#page=437).
+
+29. [Chün-fang Yü. The Renewal of Buddhism in China: Zhuhong and the Late Ming Synthesis. Columbia University Press](https://cup.columbia.edu/book/the-renewal-of-buddhism-in-china/9780231198530/).
+
+30. [Sheng Yen. Hoofprint of the Ox: Principles of the Chan Buddhist Path as Taught by a Modern Chinese Master. Oxford University Press, 2001](https://academic.oup.com/book/49831).

@@ -1,7 +1,7 @@
 ---
 estado: completo
 fase: E45
-palabras: 10310
+palabras: 10375
 ficha_resumen: {"Ámbito":"China y redes culturales siníticas e internacionales","Cronología":"Traducciones documentadas desde el siglo II","Tipo":"Familia de tradiciones budistas predominantemente mahayana","Escuelas":"Tiantai, Huayan, Sanlun, Faxiang, Chan, Tierra Pura y otras","Textos":"Canon budista chino, sutras, vinayas y tratados","Patrimonio":"Mogao, Yungang, Longmen y montañas sagradas","Demografía":"Medidas de identificación y creencia diferenciadas"}
 fuentes:
   - "https://doi.org/10.1093/obo/9780199920082-0166"
@@ -42,6 +42,11 @@ fuentes:
   - "https://doi.org/10.1093/obo/9780199920082-0151"
   - "https://www.jstor.org/stable/j.ctt1dnnbj9"
   - "https://sealionplus.iseas.edu.sg/nodes/view/27203"
+  - "https://www.ucpress.edu/books/seeing-through-zen"
+  - "https://academic.oup.com/book/36053"
+  - "https://academic.oup.com/hawaii-scholarship-online/book/18392"
+  - "https://uhpress.hawaii.edu/title/the-origins-of-buddhist-monastic-codes-in-china-an-annotated-translation-and-study-of-the-chanyuan-qinggui/?attribute_pa_format=paperback"
+  - "https://doi.org/10.1093/oxfordhb/9780199935420.013.006"
 ---
 # Budismo chino
 
@@ -445,6 +450,10 @@ El [[tierra-pura|budismo de la Tierra Pura]] en China se desarrolló mediante te
 
 La historia budista china incluye la sociedad laica de Loto Blanco de Mao Ziyuan en época Song y los contextos muy distintos en que nombres relacionados se utilizaron posteriormente. La ficha [[loto-blanco|Sociedades del Loto Blanco]] examina el problema historiográfico de las etiquetas externas, la recepción de la doctrina de Tierra Pura, los baojuan y las prácticas de asociaciones laicas. No atribuye una continuidad general de organización al conjunto de los grupos ni los identifica automáticamente como budistas. [35, 36, 37, 38]
 
+### La institucionalización de Chan en la China Tang y Song
+
+La ficha [[chan|Budismo chan]] distingue la pluralidad de primeros círculos de práctica, la difusión de Hongzhou y la posterior clasificación en cinco casas y siete corrientes. El desarrollo de los códigos de pureza, la literatura de casos públicos y la controversia sobre la iluminación silenciosa y el huatou se explican en su entorno monástico. En época moderna se documentan reconfiguraciones como el linaje Dharma Drum. [39, 40, 41, 42, 43]
+
 ## Fuentes
 
 1. [Christoph Anderl, Bart Dessein y Ann Heirman, Buddhism, Oxford Bibliographies in Chinese Studies](https://doi.org/10.1093/obo/9780199920082-0166).
@@ -522,3 +531,13 @@ La historia budista china incluye la sociedad laica de Loto Blanco de Mao Ziyuan
 37. [Daniel L. Overmyer. Precious Volumes: An Introduction to Chinese Sectarian Scriptures from the Sixteenth and Seventeenth Centuries. Harvard University Asia Center, 1999](https://www.jstor.org/stable/j.ctt1dnnbj9).
 
 38. [Show Ying Ruo. Chinese Buddhist Vegetarian Halls (Zhaitang) in Southeast Asia: Their Origins and Historical Implications. NSC Working Paper 28, 2018](https://sealionplus.iseas.edu.sg/nodes/view/27203).
+
+39. [John R. McRae. Seeing through Zen: Encounter, Transformation, and Genealogy in Chinese Chan Buddhism. University of California Press, 2004](https://www.ucpress.edu/books/seeing-through-zen).
+
+40. [Mario Poceski. Ordinary Mind as the Way: The Hongzhou School and the Growth of Chan Buddhism. Oxford University Press, 2007](https://academic.oup.com/book/36053).
+
+41. [Morten Schlütter. How Zen Became Zen: The Dispute over Enlightenment and the Formation of Chan Buddhism in Song-Dynasty China. University of Hawai‘i Press, 2008](https://academic.oup.com/hawaii-scholarship-online/book/18392).
+
+42. [Yifa. The Origins of Buddhist Monastic Codes in China: An Annotated Translation and Study of the Chanyuan qinggui. University of Hawai‘i Press](https://uhpress.hawaii.edu/title/the-origins-of-buddhist-monastic-codes-in-china-an-annotated-translation-and-study-of-the-chanyuan-qinggui/?attribute_pa_format=paperback).
+
+43. [Jimmy Yu. A New Chan (Zen) School in Taiwan: Dharma Drum Lineage of Chan Buddhism. Oxford Handbook, 2014](https://doi.org/10.1093/oxfordhb/9780199935420.013.006).
