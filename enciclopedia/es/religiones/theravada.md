@@ -1,7 +1,7 @@
 ---
 estado: completo
 fase: E45
-palabras: 10397
+palabras: 10490
 ficha_resumen: {"Ámbito":"Sri Lanka, Sudeste Asiático y diásporas","Cronología":"Raíces antiguas; consolidación en Sri Lanka y redes medievales","Textos":"Tipiṭaka pali, Aṭṭhakathā y manuales","Doctrina":"Cuatro verdades, originación dependiente, no-yo y nibbāna","Organización":"Linajes monásticos, comunidades laicas y centros de estudio"}
 fuentes:
   - "https://assets.cambridge.org/97805213/64287/sample/9780521364287ws.pdf"
@@ -25,6 +25,8 @@ fuentes:
   - "https://suttacentral.net/sn12.2/en/sujato"
   - "https://suttacentral.net/mn10/en/sujato"
   - "https://suttacentral.net/an6.63/en/sujato"
+  - "https://tile.loc.gov/storage-services/master/frd/frdcstdy/th/thailandcountrys00lepo/thailandcountrys00lepo.pdf"
+  - "https://dhammatalks.net/accesstoinsight/html/lib/authors/thanissaro/customs.html"
 ---
 
 # Budismo theravada
@@ -454,6 +456,10 @@ La tradición se mantiene viva mediante una combinación de prácticas monástic
 
 Relitree diferencia esta tradición general de los movimientos particulares [[dhammayuttika|Dhammayuttika]], [[vipassana|vipassana]] y [[dhammakaya|Dhammakaya]], entre otros. Cada uno requiere estudiar su propia historia en vez de utilizarlo como representante de la totalidad del Theravāda. La diversidad de instituciones y prácticas no elimina el fondo compartido de los refugios y de la transmisión de las enseñanzas, pero sí obliga a explicar las diferencias de organización, enfoque y contexto que caracterizan a las comunidades concretas.
 
+### Dhammayuttika: un ejemplo de reforma moderna
+
+[[dhammayuttika|Dhammayuttika]] surgió en Siam en el siglo XIX. Mongkut no introdujo una cuarta cesta en el canon pali ni una nueva vía doctrinal de liberación, sino una fraternidad identificada por la reforma de la observancia, la ordenación y el aprendizaje. Su historia permite distinguir el Vinaya de las leyes que organizan la administración nacional. El movimiento mantuvo lazos con maestros mon y posteriormente alcanzó destacada posición en el patrocinio real y en las redes internacionales de enseñanza. Tiene relaciones con la tradición de meditación del bosque, que incluye también ramas pertenecientes al Mahānikāya. [18, 22, 23]
+
 ## Fuentes
 
 1. [Mohan Wijayaratna, Buddhist Monastic Life (Cambridge University Press), introducción.](https://assets.cambridge.org/97805213/64287/sample/9780521364287ws.pdf)
@@ -497,3 +503,7 @@ Relitree diferencia esta tradición general de los movimientos particulares [[dh
 20. [Majjhima Nikāya 10, Satipaṭṭhāna Sutta, SuttaCentral.](https://suttacentral.net/mn10/en/sujato)
 
 21. [Aṅguttara Nikāya 6.63, Nibbedhika Sutta, SuttaCentral.](https://suttacentral.net/an6.63/en/sujato)
+
+22. [Library of Congress, Thailand: A Country Study, sección sobre budismo y organización del saṅgha.](https://tile.loc.gov/storage-services/master/frd/frdcstdy/th/thailandcountrys00lepo/thailandcountrys00lepo.pdf).
+
+23. [Ṭhānissaro Bhikkhu, The Customs of the Noble Ones, testimonio de la tradición forestal.](https://dhammatalks.net/accesstoinsight/html/lib/authors/thanissaro/customs.html).

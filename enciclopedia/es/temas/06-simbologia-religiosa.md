@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 9359
+palabras: 9449
 fuentes:
   - "https://academic.oup.com/book/50014/chapter-abstract/422709244"
   - "https://gretil.sub.uni-goettingen.de/gretil.htm"
@@ -566,6 +566,8 @@ fuentes:
   - "https://whc.unesco.org/en/list/1588/"
   - "https://whc.unesco.org/en/list/574/"
   - "https://whc.unesco.org/en/list/479/"
+  - "https://watbowon.org/the-history-of-wat-bowonniwet-vihara/history-2/"
+  - "https://assets.cambridge.org/97805213/64287/sample/9780521364287ws.pdf"
 ---
 
 # Simbología religiosa comparada
@@ -1308,6 +1310,10 @@ Las [[escuelas-tempranas|primeras escuelas]] no tienen un repertorio verificable
 
 La rueda del dhamma, el árbol bodhi, las huellas del Buda, las escenas de los jātakas y las estupas aparecen en numerosos contextos budistas, no solo en [[theravada|Theravāda]]. Las imágenes y gestos varían según las escuelas artísticas: el Buda caminante de Sukhothai es emblemático de un repertorio regional, pero no constituye un logotipo de todo el Theravāda. La estupa Ruwanwelisaya de Anurādhapura, los templos de Bagan y las construcciones del Mekong remiten a contextos históricos y cultuales específicos. En [[theravada-sea|el Sudeste Asiático]] los relatos de vidas anteriores se transmiten por pinturas murales, textiles y recitación. Para identificar un símbolo institucional debe comprobarse su uso por la comunidad concreta, no inferirlo de una figura genérica de Buda o de motivos tradicionales. [550, 551, 552, 553]
 
+### Identidad material de la fraternidad Dhammayuttika
+
+Los recintos de [[dhammayuttika|Dhammayuttika]] incluyen símbolos y edificios compartidos con otros budismos theravāda: imágenes del Buda, estupas, cuencos de ofrendas y marcadores de sīmā vinculados a los límites rituales. El comportamiento de un religioso, el uso de los hábitos y la recepción de alimentos pueden mostrar su compromiso con una determinada interpretación de la disciplina, pero no permiten por sí solos identificar el linaje. Wat Bowonniwet de Bangkok se reconoce por su historia institucional y la relación con Mongkut, no por una equivalencia universal entre su arquitectura y la orden. [554, 555]
+
 ## Fuentes
 
 - The Metropolitan Museum of Art. [The Art of South and Southeast Asia: A Resource for Educators](https://resources.metmuseum.org/resources/metpublications/pdf/The_Art_of_South_and_Southeast_Asia_A_Resource_for_Educators.pdf). Apartados de iconografía budista.
@@ -1896,3 +1902,7 @@ La rueda del dhamma, el árbol bodhi, las huellas del Buda, las escenas de los j
 552. [UNESCO World Heritage Centre, Historic Town of Sukhothai and Associated Historic Towns.](https://whc.unesco.org/en/list/574/).
 
 553. [UNESCO World Heritage Centre, Town of Luang Prabang.](https://whc.unesco.org/en/list/479/).
+
+554. [Wat Bowonniwet Vihara, historia oficial del monasterio.](https://watbowon.org/the-history-of-wat-bowonniwet-vihara/history-2/).
+
+555. [Mohan Wijayaratna, Buddhist Monastic Life, Cambridge University Press (introducción).](https://assets.cambridge.org/97805213/64287/sample/9780521364287ws.pdf).

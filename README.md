@@ -1,5 +1,9 @@
 # Relitree
 
+**Versión 1.8.101**
+
+E45.2a: Dhammayuttika completado (10.518 palabras de cuerpo, 15 figuras: 3 fotografías/reproducciones acreditadas reutilizadas y 12 esquemas originales; 23 fuentes). E45 alcanza tres de doce entradas completas; quedan nueve. Revisión acumulativa de E01 (05, 06, 07, 08, 09 y 10) y de Budismo, Budismo theravada y Theravada del Sudeste Asiático. Se distingue la organización del linaje y de los templos de las estimaciones de afiliación laica, y la corriente forestal del conjunto de la fraternidad. No fue posible descargar fotografías nuevas, incluido el retrato documental de Mongkut, cuya ficha se enlaza en las fuentes. Se conserva el pendiente específico de fotografía documental de E40.1. Siguiente: Movimiento vipassana (E45.2b).
+
 **Versión 1.8.100**
 
 E45.1: Budismo theravada y Theravada del Sudeste Asiático completados (20.842 palabras de cuerpo, 32 figuras: 11 usos de fotografías/reproducciones acreditadas del repositorio y 21 esquemas originales; 44 referencias acumuladas entre ambas fichas). E45 alcanza dos de doce entradas completas; E42, E43 y E44 siguen cerradas. Budismo theravada: 10.397 palabras, 7 fotografías/reproducciones, 10 esquemas y 21 fuentes; Theravada del Sudeste Asiático: 10.445 palabras, 4 fotografías/reproducciones, 11 esquemas y 23 fuentes. Revisión acumulativa de E01 (05, 06, 07, 08, 09 y 10), Budismo (17.292 palabras) y Escuelas budistas tempranas (10.225 palabras, 21 fuentes). Se distinguen el canon pali, las controversias de ordenación y las historias regionales; las cifras nacionales de budistas no se extrapolan a escuelas individuales. Las nuevas fuentes documentales de patrimonio se enlazan, sin incorporar fotografías nuevas por falta de acceso de descarga. Se conserva el pendiente específico de fotografía documental de E40.1. Siguientes: Dhammayuttika y Movimiento vipassana.

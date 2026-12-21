@@ -1,7 +1,7 @@
 ---
 estado: completo
 fase: E42
-palabras: 17292
+palabras: 17403
 titulo_indice: Budismo
 ficha_resumen: {"Cronología":"Desde aproximadamente 450 a. C.; actividad de Gautama","Origen":"Norte del subcontinente indio; medio shramánico","Enseñanzas":"Cuatro nobles verdades, sendero óctuple, karma, no-yo y liberación","Textos":"Canon pali, colecciones chinas y tibetanas, sutras y tratados","Tradiciones":"Theravada, mahayana y vajrayana; linajes y escuelas diversos","Comunidades":"Sangha monástica y laica; redes internacionales","Población":"324 millones de afiliados estimados en 2020 (Pew, 2025)"}
 fuentes:
@@ -74,6 +74,10 @@ fuentes:
   - "https://www.cambridge.org/core/books/abs/buddhism-across-asia/theravada-buddhist-ecumene-in-the-fifteenth-century-intellectual-foundations-and-material-representations/BC2EEA3875E67D987B99EA2D739E8B83"
   - "https://journals.ub.uni-heidelberg.de/index.php/jiabs/article/download/8854/2761"
   - "https://www.buddhismuskunde.uni-hamburg.de/pdf/5-personen/analayo/bhikkhuni-controversy.pdf"
+  - "https://tile.loc.gov/storage-services/master/frd/frdcstdy/th/thailandcountrys00lepo/thailandcountrys00lepo.pdf"
+  - "https://doi.org/10.1017/CBO9780511558184.012"
+  - "https://dhammatalks.net/accesstoinsight/html/lib/authors/thanissaro/customs.html"
+  - "https://www.cambridge.org/core/books/buddhism-and-comparative-constitutional-law/reconstituting-the-divided-sangha/9A273EC21BA3EE644855A32F416C9726"
 ---
 
 # Budismo
@@ -750,6 +754,10 @@ La entrega E44.4 desarrolla [[escuelas-tempranas|Escuelas budistas tempranas]], 
 
 La tradición de los ancianos está desarrollada en dos fichas complementarias: [[theravada|Budismo theravada]], centrada en los orígenes, la historia insular de Sri Lanka, el canon, los comentarios, las cuatro verdades, la disciplina, la ética y la práctica; y [[theravada-sea|Theravada del Sudeste Asiático]], centrada en los centros pyu, Bagan, los reinos tai, Laos, Camboya, las comunidades jemeres de Vietnam y las reformas de los siglos modernos. Aunque la transmisión pali se vincula a los linajes de los ancianos, no todas las antiguas escuelas Sthavira fueron Theravāda en sentido actual. Esta tradición no es una autoridad centralizada ni una forma de budismo exclusivamente monástica o meditativa. Los vínculos de ordenación y estudio entre la isla y el continente se renovaron repetidamente, y las diferencias de lengua, calendario y formas de patronazgo forman parte de su historia. Las cifras nacionales de budistas tampoco constituyen censos exclusivos de sus distintas escuelas. [66, 67, 68, 69]
 
+### Reforma disciplinaria en Siam
+
+En la historia moderna del [[theravada|Theravāda]], un caso significativo de reorganización de la disciplina es [[dhammayuttika|Dhammayuttika]], fraternidad surgida en la década de 1830 bajo la dirección del príncipe Mongkut, futuro Rama IV. El estudio del canon pali, el contacto con monjes mon y la observancia del Vinaya precedieron al patronazgo de su reinado. La ley de 1902 integró las instituciones del reino en una jerarquía nacional, conservando dos grandes agrupaciones theravāda. La tradición forestal de Sao y Mun representa una destacada línea de enseñanza relacionada con Dhammayuttika, pero la meditación forestal tailandesa en su conjunto es más amplia que la fraternidad. El Thammayut camboyano tiene una historia institucional propia desde 1853. [70, 71, 72, 73]
+
 ## Fuentes
 
 1. [Rupert Gethin, The Foundations of Buddhism (Oxford, 1998), referencia bibliográfica Stanford](https://buddhiststudies.stanford.edu/book-3).
@@ -825,3 +833,11 @@ La tradición de los ancianos está desarrollada en dos fichas complementarias: 
 68. [Peter Skilling, The Advent of Theravāda Buddhism to Mainland South-east Asia, Journal of the International Association of Buddhist Studies.](https://journals.ub.uni-heidelberg.de/index.php/jiabs/article/download/8854/2761).
 
 69. [Bhikkhu Anālayo, On the Bhikkhunī Ordination Controversy, Numata Center for Buddhist Studies.](https://www.buddhismuskunde.uni-hamburg.de/pdf/5-personen/analayo/bhikkhuni-controversy.pdf).
+
+70. [Library of Congress, Thailand: A Country Study, sección sobre budismo y organización del saṅgha.](https://tile.loc.gov/storage-services/master/frd/frdcstdy/th/thailandcountrys00lepo/thailandcountrys00lepo.pdf).
+
+71. [S. J. Tambiah, The Sangha Acts of 1902, 1941, and 1963, en World Conqueror and World Renouncer, Cambridge University Press.](https://doi.org/10.1017/CBO9780511558184.012).
+
+72. [Ṭhānissaro Bhikkhu, The Customs of the Noble Ones, testimonio de la tradición forestal.](https://dhammatalks.net/accesstoinsight/html/lib/authors/thanissaro/customs.html).
+
+73. [Reconstituting the Divided Sangha, en Buddhism and Comparative Constitutional Law, Cambridge University Press.](https://www.cambridge.org/core/books/buddhism-and-comparative-constitutional-law/reconstituting-the-divided-sangha/9A273EC21BA3EE644855A32F416C9726).

@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 8930
+palabras: 9019
 fuentes:
   - "https://books.google.com/books?vid=ISBN0521438780"
   - "https://academic.oup.com/book/36659"
@@ -507,6 +507,8 @@ fuentes:
   - "https://assets.cambridge.org/97805213/64287/sample/9780521364287ws.pdf"
   - "https://lib.ncdd.gov.kh/storage/app/public/library_backend/CAT_21463_1/2005-Buddhism-en.pdf"
   - "https://doi.org/10.1093/acrefore/9780199340378.013.968"
+  - "https://bic.moe.go.th/images/stories/pdf/His_Majesty_King_Mongkut.pdf"
+  - "https://suttacentral.net/edition/pli-tv-vi/brahmali/bu-vb-2-introduction/kd-2-introduction"
 ---
 
 # Calendarios y festividades del mundo
@@ -1257,6 +1259,10 @@ El calendario de las primeras escuelas se articula, entre otros elementos, en to
 
 Las comunidades de [[theravada|Theravāda]] observan días de uposatha asociados a las fases lunares. Vesak conmemora de manera habitual el nacimiento, despertar y parinibbāna del Buda; la fecha civil no tiene por qué coincidir en todos los países. La residencia monástica de las lluvias (vassa) y las ofrendas de kathina constituyen un ciclo diferente de los calendarios de Año Nuevo. [[theravada-sea|Theravada del Sudeste Asiático]] describe el Songkran tailandés, el Pi Mai lao, el equivalente camboyano y Thingyan en Myanmar, así como Pchum Ben en Camboya, la memoria de antepasados y distintas fiestas de luces. No todos los usos regionales obedecen a un único precepto canónico, y las celebraciones combinan prácticas monásticas, domésticas y públicas. [494, 495, 496]
 
+### Dhammayuttika y ciclos compartidos
+
+En el ámbito tailandés, el círculo de Mongkut se relacionó con el impulso de celebraciones como Māgha Pūjā, mientras que los monasterios [[dhammayuttika|Dhammayuttika]] comparten con otras fraternidades la observancia de uposatha, Vesak, vassa y las ofrendas de kathina. Las reglas de residencia monástica y las condiciones de una ceremonia de ofrendas son cuestiones disciplinarias específicas, diferentes de la fecha de una celebración nacional, que puede modificarse por el calendario civil. Las actividades en templos reales y los centros forestales pueden adquirir distinta solemnidad sin formar dos calendarios canónicos independientes. [494, 497, 498]
+
 ## Fuentes
 
 - U.S. Naval Observatory. [Introduction to Calendars](https://aa.usno.navy.mil/faq/calendars).
@@ -1786,3 +1792,7 @@ Las comunidades de [[theravada|Theravāda]] observan días de uposatha asociados
 495. [Ian Harris, Cambodian Buddhism: History and Practice (2005).](https://lib.ncdd.gov.kh/storage/app/public/library_backend/CAT_21463_1/2005-Buddhism-en.pdf).
 
 496. [Mavis L. Fenn, Global Theravada Buddhism: Asian Foundations, Oxford Research Encyclopedia of Religion (2022).](https://doi.org/10.1093/acrefore/9780199340378.013.968).
+
+497. [Ministerio de Educación de Tailandia, His Majesty King Mongkut’s Works and Achievements, biografía institucional.](https://bic.moe.go.th/images/stories/pdf/His_Majesty_King_Mongkut.pdf).
+
+498. [Bhikkhu Brahmali, introducción al Vinaya pali, SuttaCentral.](https://suttacentral.net/edition/pli-tv-vi/brahmali/bu-vb-2-introduction/kd-2-introduction).

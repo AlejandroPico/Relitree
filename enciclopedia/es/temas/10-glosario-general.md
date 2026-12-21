@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 9536
+palabras: 9611
 fuentes:
   - "https://fid4sa-repository.ub.uni-heidelberg.de/110/1/VedicCanon_1997.pdf"
   - "https://vedicheritage.gov.in/introduction/"
@@ -663,6 +663,9 @@ fuentes:
   - "https://suttacentral.net/"
   - "https://www.buddhismuskunde.uni-hamburg.de/pdf/5-personen/analayo/bhikkhuni-controversy.pdf"
   - "https://doi.org/10.1093/acrefore/9780199340378.013.968"
+  - "https://suttacentral.net/edition/pli-tv-vi/brahmali/bu-vb-2-introduction/kd-2-introduction"
+  - "https://dhammatalks.net/accesstoinsight/html/lib/authors/thanissaro/customs.html"
+  - "https://www.dhammatalks.org/"
 ---
 
 # Glosario general
@@ -1551,6 +1554,10 @@ En [[gaudiya|Vaishnavismo gaudiya]], **rasa** designa el sabor afectivo de la re
 
 **Theravāda**: enseñanza de los ancianos, denominación de una tradición de canon pali, no sinónimo de todos los Sthavira antiguos. **Tipiṭaka**: tres colecciones canónicas. **Nikāya**: colección textual o agrupación monástica según contexto. **Bhikkhu / bhikkhunī**: monje y monja plenamente ordenados. **Sāmaṇera / sāmaṇerī**: novicios. **Pātimokkha**: conjunto de reglas recitadas en la disciplina. **Dāna**: donación o generosidad. **Dukkha**: sufrimiento e insatisfacción de lo condicionado. **Anattā**: ausencia de un yo permanente en los fenómenos. **Paṭiccasamuppāda**: originación dependiente. **Sīla, samādhi, paññā**: conducta, concentración y sabiduría. **Nibbāna**: liberación y cesación del sufrimiento. **Vassa**: residencia monástica durante la estación de lluvias. **Kathina**: ofrenda monástica posterior a vassa. **Wat**: denominación del conjunto religioso en varias lenguas del continente. Véanse [[theravada|Budismo theravada]] y [[theravada-sea|Theravada del Sudeste Asiático]]; los términos locales de renuncia femenina no equivalen automáticamente a bhikkhunī. [641, 642, 643, 644]
 
+### Vocabulario de la reforma monástica tailandesa
+
+**Dhammayuttika (Thammayut):** fraternidad theravāda reformada por Mongkut en Siam en la década de 1830. **Mahānikāya:** agrupación monástica mayoritaria en Tailandia. **Upasampadā:** ordenación plena. **Sīmā:** límite comunitario para determinados actos del Vinaya. **Pātimokkha:** conjunto de reglas disciplinarias objeto de recitación. **Dhutaṅga:** prácticas voluntarias de austeridad. **Kammaṭṭhāna:** base de trabajo meditativo y, en un sentido histórico, nombre de una corriente forestal asociada a Sao y Mun. **Ajahn:** maestro, título de respeto en el entorno tailandés. Véase [[dhammayuttika|Dhammayuttika]]. [645, 646, 647]
+
 ## Fuentes
 
 - Relitree. [Guía para agentes y colaboradores](https://github.com/AlejandroPico/Relitree/blob/main/agentes.md).
@@ -2238,3 +2245,9 @@ En [[gaudiya|Vaishnavismo gaudiya]], **rasa** designa el sabor afectivo de la re
 643. [Bhikkhu Anālayo, On the Bhikkhunī Ordination Controversy, Numata Center for Buddhist Studies.](https://www.buddhismuskunde.uni-hamburg.de/pdf/5-personen/analayo/bhikkhuni-controversy.pdf).
 
 644. [Mavis L. Fenn, Global Theravada Buddhism: Asian Foundations, Oxford Research Encyclopedia of Religion (2022).](https://doi.org/10.1093/acrefore/9780199340378.013.968).
+
+645. [Bhikkhu Brahmali, introducción al Vinaya pali, SuttaCentral.](https://suttacentral.net/edition/pli-tv-vi/brahmali/bu-vb-2-introduction/kd-2-introduction).
+
+646. [Ṭhānissaro Bhikkhu, The Customs of the Noble Ones, testimonio de la tradición forestal.](https://dhammatalks.net/accesstoinsight/html/lib/authors/thanissaro/customs.html).
+
+647. [Dhammatalks.org, archivo de enseñanzas y biografías de maestros de la tradición Kammaṭṭhāna.](https://www.dhammatalks.org/).

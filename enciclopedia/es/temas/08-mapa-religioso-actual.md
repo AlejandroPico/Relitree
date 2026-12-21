@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 9052
+palabras: 9142
 fuentes:
   - "https://www.pewresearch.org/religion/2025/06/09/hindu-population-change/"
   - "https://pluralism.org/hinduism"
@@ -587,6 +587,9 @@ fuentes:
   - "https://whc.unesco.org/en/list/140/"
   - "https://doi.org/10.1093/acrefore/9780199340378.013.968"
   - "https://lib.ncdd.gov.kh/storage/app/public/library_backend/CAT_21463_1/2005-Buddhism-en.pdf"
+  - "https://ora.ox.ac.uk/objects/uuid%3A8da96d37-deb8-4604-acb7-3574bd078ec7/files/dsb3979233"
+  - "https://bict.moe.go.th/wp-content/uploads/2025/11/%E0%B8%AB%E0%B8%99%E0%B8%B1%E0%B8%87%E0%B8%AA%E0%B8%B7%E0%B8%AD%E0%B8%AA%E0%B8%96%E0%B8%B4%E0%B8%95%E0%B8%B4-2567.pdf"
+  - "https://www.cambridge.org/core/books/buddhism-and-comparative-constitutional-law/reconstituting-the-divided-sangha/9A273EC21BA3EE644855A32F416C9726"
 ---
 
 # Mapa religioso actual: demografía y tendencias
@@ -1311,6 +1314,10 @@ La fórmula tradicional de las dieciocho escuelas no ofrece un censo. Los testim
 
 Las principales concentraciones históricas de [[theravada|Theravāda]] están en Sri Lanka y en [[theravada-sea|el Sudeste Asiático continental]], especialmente Tailandia, Myanmar, Camboya y Laos; existen comunidades de tradición pali entre los jemeres del sur de Vietnam y en otros países. Los estudios comparativos de afiliación budista nacional no siempre identifican escuelas o linajes, de modo que no deben interpretarse automáticamente como recuentos específicos de Theravāda. Tampoco se pueden sumar los fieles de las ramas del árbol a la cifra de su matriz sin riesgo de doble contabilidad. Distinguir estimaciones estadísticas para 2020 de la fecha de publicación de Pew en 2025, censos de población, pertenencia monástica formal y participación ritual. La emigración y los centros de meditación introducen afiliaciones y redes que exceden los límites de los Estados. [548, 569, 570]
 
+### Dhammayuttika: estadística de instituciones, no de fieles
+
+El caso de [[dhammayuttika|Dhammayuttika]] muestra por qué la demografía debe separar la organización monástica de la pertenencia laica. Un registro tailandés de julio de 2022 distinguía 4.427 templos Thammayut y 38.680 Mahanikai. El compendio del Ministerio de Educación de 2024 identificaba 32.552 monjes Dhammayut y 218.603 Mahanikaya. Esas cifras describen templos y residentes en registros y fechas concretos; no pueden convertirse automáticamente en números de fieles ni sumarse a los datos del Theravāda sin doble contabilidad. La orden también tiene raíces en Camboya y comunidades internacionales. [571, 572, 573]
+
 ## Fuentes
 
 - Conrad Hackett y colaboradores. [How the Global Religious Landscape Changed From 2010 to 2020](https://www.pewresearch.org/religion/2025/06/09/how-the-global-religious-landscape-changed-from-2010-to-2020/). Pew Research Center, 2025.
@@ -1917,3 +1924,9 @@ Las principales concentraciones históricas de [[theravada|Theravāda]] están e
 569. [Mavis L. Fenn, Global Theravada Buddhism: Asian Foundations, Oxford Research Encyclopedia of Religion (2022).](https://doi.org/10.1093/acrefore/9780199340378.013.968).
 
 570. [Ian Harris, Cambodian Buddhism: History and Practice (2005).](https://lib.ncdd.gov.kh/storage/app/public/library_backend/CAT_21463_1/2005-Buddhism-en.pdf).
+
+571. [Understanding Buddhist Temples in Thailand, estudio depositado en Oxford Research Archive, tabla de julio de 2022.](https://ora.ox.ac.uk/objects/uuid%3A8da96d37-deb8-4604-acb7-3574bd078ec7/files/dsb3979233).
+
+572. [Ministerio de Educación de Tailandia, Geographical, Economic, Political and Social Data 2024, tabla de asuntos religiosos.](https://bict.moe.go.th/wp-content/uploads/2025/11/%E0%B8%AB%E0%B8%99%E0%B8%B1%E0%B8%87%E0%B8%AA%E0%B8%B7%E0%B8%AD%E0%B8%AA%E0%B8%96%E0%B8%B4%E0%B8%95%E0%B8%B4-2567.pdf).
+
+573. [Reconstituting the Divided Sangha, en Buddhism and Comparative Constitutional Law, Cambridge University Press.](https://www.cambridge.org/core/books/buddhism-and-comparative-constitutional-law/reconstituting-the-divided-sangha/9A273EC21BA3EE644855A32F416C9726).

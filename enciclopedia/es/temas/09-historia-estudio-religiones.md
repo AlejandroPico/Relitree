@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 9386
+palabras: 9487
 fuentes:
   - "https://fid4sa-repository.ub.uni-heidelberg.de/110/1/VedicCanon_1997.pdf"
   - "https://ich.unesco.org/en/RL/vedic-chanting-00062"
@@ -712,6 +712,9 @@ fuentes:
   - "https://tile.loc.gov/storage-services/master/gdc/gdcebookspublic/20/21/75/89/05/2021758905/2021758905.pdf"
   - "https://whc.unesco.org/en/list/1444/"
   - "https://www.cambridge.org/core/books/abs/buddhism-across-asia/theravada-buddhist-ecumene-in-the-fifteenth-century-intellectual-foundations-and-material-representations/BC2EEA3875E67D987B99EA2D739E8B83"
+  - "https://doi.org/10.1017/CBO9780511558184.012"
+  - "https://www.cambridge.org/core/books/abs/buddhism-legitimation-and-conflict/state-control-of-the-sangha-in-the-twentieth-century/5539594C8551A9608A950351FC684514"
+  - "https://doi.org/10.1017/S0026749X25101613"
 ---
 
 # Historia del estudio de las religiones
@@ -1470,6 +1473,10 @@ La comparación entre crónicas pali y el Samayabhedoparacanacakra de Vasumitra 
 
 El estudio de [[theravada|Theravāda]] exige distinguir las genealogías de los concilios transmitidas en las crónicas pali de la evidencia epigráfica y arqueológica. El Mahāvihāra de Sri Lanka y las reformas de ordenación medievales no representan una secuencia institucional completamente uniforme. Para [[theravada-sea|el Sudeste Asiático]], Peter Skilling examina los testimonios de transmisión temprana; Michael Aung-Thwin cuestiona la interpretación habitual del relato de Thaton; los vestigios pyu y el paisaje de Bagan permiten reconocer la historicidad de las comunidades sin aceptar automáticamente cada narración tardía. El estudio textual, la historia de la arquitectura, la antropología de las prácticas rituales y el análisis de las jerarquías nacionales son herramientas complementarias. La adscripción lingüística de una inscripción y la identificación de una escuela doctrinal son problemas distintos. [690, 691, 692, 693]
 
+### Reforma religiosa y administración en Siam
+
+La historia de [[dhammayuttika|Dhammayuttika]] permite examinar la relación entre disciplinas de ordenación, cultura manuscrita, imprenta y construcción de una jerarquía nacional. Durante el siglo XIX Mongkut reformó un círculo de monjes de Siam mediante el estudio del pali y el contacto con maestros mon; después del ascenso al trono pudo ampliar su patronazgo. La ley de 1902 y las reorganizaciones de 1941 y 1962 constituyen fases diferentes de la administración. Los casos de resistencia regional, como el de Khruba Srivichai, advierten que las leyes y las memorias de los promotores no reflejan por sí solas la totalidad de la vida religiosa. [694, 695, 696]
+
 ## Fuentes
 
 - Talal Asad. [Genealogies of Religion](https://www.press.jhu.edu/books/title/1644/genealogies-religion). Johns Hopkins University Press, 1993.
@@ -2204,3 +2211,9 @@ El estudio de [[theravada|Theravāda]] exige distinguir las genealogías de los 
 692. [UNESCO World Heritage Centre, Pyu Ancient Cities.](https://whc.unesco.org/en/list/1444/).
 
 693. [Tilman Frasch, The Theravada Buddhist Ecumene in the Fifteenth Century.](https://www.cambridge.org/core/books/abs/buddhism-across-asia/theravada-buddhist-ecumene-in-the-fifteenth-century-intellectual-foundations-and-material-representations/BC2EEA3875E67D987B99EA2D739E8B83).
+
+694. [S. J. Tambiah, The Sangha Acts of 1902, 1941, and 1963, en World Conqueror and World Renouncer, Cambridge University Press.](https://doi.org/10.1017/CBO9780511558184.012).
+
+695. [Peter A. Jackson, State Control of the Sangha in the Twentieth Century, en Buddhism, Legitimation, and Conflict.](https://www.cambridge.org/core/books/abs/buddhism-legitimation-and-conflict/state-control-of-the-sangha-in-the-twentieth-century/5539594C8551A9608A950351FC684514).
+
+696. [Katherine A. Bowie, Erasure: The largest forcible mass disrobing of monks in modern Thai history, Modern Asian Studies.](https://doi.org/10.1017/S0026749X25101613).

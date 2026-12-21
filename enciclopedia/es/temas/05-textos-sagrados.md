@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 9829
+palabras: 9939
 fuentes:
   - "https://obnb.uk/p16707532-the-rigveda-the-earliest-religious-poetry-of-india"
   - "https://fid4sa-repository.ub.uni-heidelberg.de/110/1/VedicCanon_1997.pdf"
@@ -612,6 +612,9 @@ fuentes:
   - "https://suttacentral.net/"
   - "https://journals.ub.uni-heidelberg.de/index.php/jiabs/article/download/8854/2761"
   - "https://uvhw.de/files/3_uvHW_Leseproben/uvHW-268-4_READING_SAMPLE.pdf"
+  - "https://www.lib.kmutt.ac.th/en/kingmongkutstudy-masterylearning/"
+  - "https://suttacentral.net/edition/pli-tv-vi/brahmali/bu-vb-2-introduction/kd-2-introduction"
+  - "https://atbu.org/node/30"
 ---
 
 # Textos sagrados del mundo comparados
@@ -1390,6 +1393,10 @@ Las [[escuelas-tempranas|escuelas budistas tempranas]] transmitieron discursos y
 
 En [[theravada|Budismo theravada]], las tres colecciones se distinguen por su función: el Vinaya contiene normas y procedimientos, el Sutta discursos organizados en cinco Nikāyas, y el Abhidhamma siete tratados de análisis. El Visuddhimagga de Buddhaghosa y la literatura de comentarios y subcomentarios poseen gran autoridad interpretativa, pero no constituyen una cuarta cesta. Los manuscritos en hojas de palma de distintas regiones, las ediciones impresas y las versiones digitales documentan etapas de transmisión; un soporte conservado no demuestra que todos los textos se compusieran en esa fecha. [[theravada-sea|Theravada del Sudeste Asiático]] explica cómo la misma lengua canónica se enseñó con escrituras, pronunciaciones y lenguas de explicación diferentes. Las primeras inscripciones pali del continente no prueban por sí solas la existencia de una organización moderna idéntica a la de Sri Lanka. [597, 598, 599]
 
+### Vinaya y reforma religiosa de Mongkut
+
+[[dhammayuttika|Dhammayuttika]] constituye un ejemplo moderno de reforma sobre el mismo canon pali empleado por la tradición theravāda general. Mongkut recurrió al estudio de textos y al contacto con linajes mon para examinar las normas de la vida monástica. La creación de centros de formación, la difusión de los libros mediante imprenta y la organización de programas educativos extendieron las interpretaciones de la disciplina. El Vinaya no se identifica con las leyes civiles del Estado ni con las convenciones voluntarias de un monasterio. El Pātimokkha de los monjes theravāda, con 227 reglas, forma parte de este patrimonio disciplinario; las trece austeridades dhutaṅga son prácticas voluntarias y no otras trece reglas añadidas. [600, 601, 602]
+
 ## Fuentes
 
 - UNESCO. [Tradition of Vedic chanting](https://ich.unesco.org/en/RL/vedic-chanting-00062).
@@ -2024,3 +2031,9 @@ En [[theravada|Budismo theravada]], las tres colecciones se distinguen por su fu
 598. [Peter Skilling, The Advent of Theravāda Buddhism to Mainland South-east Asia, Journal of the International Association of Buddhist Studies.](https://journals.ub.uni-heidelberg.de/index.php/jiabs/article/download/8854/2761).
 
 599. [Buddhaghosa, His Sources and Buddhist Others, muestra de la edición académica.](https://uvhw.de/files/3_uvHW_Leseproben/uvHW-268-4_READING_SAMPLE.pdf).
+
+600. [King Mongkut’s University of Technology Thonburi, Royal Genius in Learning, formación religiosa del fundador.](https://www.lib.kmutt.ac.th/en/kingmongkutstudy-masterylearning/).
+
+601. [Bhikkhu Brahmali, introducción al Vinaya pali, SuttaCentral.](https://suttacentral.net/edition/pli-tv-vi/brahmali/bu-vb-2-introduction/kd-2-introduction).
+
+602. [International Association of Theravāda Buddhist Universities, Mahamakut Buddhist University, historia institucional.](https://atbu.org/node/30).
