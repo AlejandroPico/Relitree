@@ -1,5 +1,9 @@
 # Relitree
 
+**Versión 1.8.104**
+
+E45.3b: Budismo navayana completado (11.857 palabras de cuerpo, 17 figuras: 4 fotografías/reproducciones acreditadas reutilizadas y 13 esquemas originales; 23 fuentes). E45 alcanza seis de doce entradas completas; quedan seis. Revisión acumulativa de E01 (05, 06, 07, 08, 09 y 10) y de Budismo. Se explica la conversión de Nagpur, la crítica anticastas, la lectura del Dhamma y las relaciones con el budismo preexistente. Se distinguen las cifras oficiales de budistas de India y Maharashtra en 2011 de las de Navayana, sin desglose por escuela. Nuevas fichas documentales de Deekshabhoomi y Chaitya Bhoomi enlazadas; no se incorporan archivos fotográficos nuevos por falta de conexión de descarga. Se conserva el pendiente específico de fotografía documental de E40.1. Siguiente: Budismo mahayana (E45.4a).
+
 **Versión 1.8.103**
 
 E45.3a: Dhammakaya completado (10.252 palabras de cuerpo, 15 figuras: 3 fotografías/reproducciones acreditadas reutilizadas y 12 esquemas originales; 23 fuentes). E45 alcanza cinco de doce entradas completas; quedan siete. Revisión acumulativa de E01 (05, 06, 07, 08, 09 y 10) y de Budismo, Budismo theravada, Theravada del Sudeste Asiático, Dhammayuttika y Movimiento vipassana. Se distingue la tradición de Sodh de la administración de Wat Phra Dhammakaya y otros centros; las controversias doctrinales y los procedimientos jurídicos se tratan por separado, con atribución y cronología. Las fotografías nuevas del gran cetiya se enlazan mediante sus fichas documentales, sin incorporar archivos por falta de conexión de descarga. Se conserva el pendiente específico de fotografía documental de E40.1. Siguiente: Budismo navayana (E45.3b).

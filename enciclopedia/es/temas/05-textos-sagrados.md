@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 10121
+palabras: 10234
 fuentes:
   - "https://obnb.uk/p16707532-the-rigveda-the-earliest-religious-poetry-of-india"
   - "https://fid4sa-repository.ub.uni-heidelberg.de/110/1/VedicCanon_1997.pdf"
@@ -623,6 +623,10 @@ fuentes:
   - "https://en.dhammakaya.net/meditation-wisdom/lets-practice/"
   - "https://doi.org/10.25501/SOAS.00007499"
   - "https://doi.org/10.1016/j.religion.2006.10.001"
+  - "https://doi.org/10.1093/obo/9780195393521-0189"
+  - "https://scholar.baws.in/EN/Volume_11/"
+  - "https://academic.oup.com/book/33054/chapter-abstract/281606907"
+  - "https://academic.oup.com/book/33054/chapter-abstract/281605612"
 ---
 
 # Textos sagrados del mundo comparados
@@ -1413,6 +1417,10 @@ El [[vipassana|movimiento vipassana]] moderno remite al Satipaṭṭhāna Sutta 
 
 El estudio de [[dhammakaya|Dhammakaya]] distingue el término pali presente en el Aggañña Sutta (DN 27) de su interpretación específica en la tradición de Sodh Candasaro. La existencia antigua de la expresión no prueba que cada instrucción publicada en los centros modernos de vijjā dhammakāya corresponda literalmente a prácticas de la comunidad antigua. Los textos de presentación de la meditación desarrollada en Wat Paknam y otras ramas son materiales de enseñanza de sus linajes, no un nuevo canon. Las controversias sobre anattā y nibbāna requieren comparar pasajes y contextos de interpretación. [607, 608, 609, 610]
 
+### Navayana: interpretación moderna del Dhamma
+
+En el [[navayana|budismo navayana]], *The Buddha and His Dhamma*, publicado póstumamente en 1957, reorganiza episodios y enseñanzas transmitidos por fuentes budistas según el proyecto intelectual y moral de B. R. Ambedkar. No constituye un nuevo testimonio antiguo de la vida de Gautama, ni reemplaza los cánones de las demás escuelas. Su lectura crítica de la autoridad religiosa, el karma y la relación entre moral y Dhamma debe situarse en el contexto de la discriminación por castas y de la búsqueda deliberada de una comunidad igualitaria. Para investigar la recepción de la obra hay que distinguir la edición del texto, sus traducciones y el uso que se hace de él en congregaciones y asociaciones. [611, 612, 613, 614]
+
 ## Fuentes
 
 - UNESCO. [Tradition of Vedic chanting](https://ich.unesco.org/en/RL/vedic-chanting-00062).
@@ -2069,3 +2077,11 @@ El estudio de [[dhammakaya|Dhammakaya]] distingue el término pali presente en e
 609. [Catherine Newell, Monks, Meditation and Missing Links: Continuity, Orthodoxy and the Vijjā Dhammakāya in Thai Buddhism, tesis doctoral SOAS (2008).](https://doi.org/10.25501/SOAS.00007499).
 
 610. [Rachelle M. Scott, A New Buddhist Sect? The Dhammakāya Temple and the Politics of Religious Difference, Religion 36 (2006).](https://doi.org/10.1016/j.religion.2006.10.001).
+
+611. [Christopher S. Queen, «Ambedkar Buddhism», Oxford Bibliographies](https://doi.org/10.1093/obo/9780195393521-0189).
+
+612. [B. R. Ambedkar, The Buddha and His Dhamma, Writings and Speeches, vol. 11](https://scholar.baws.in/EN/Volume_11/).
+
+613. [B. R. Ambedkar, The Buddha and His Dhamma, ed. Aakash Singh Rathore y Ajay Verma, libro IV, Oxford University Press](https://academic.oup.com/book/33054/chapter-abstract/281606907).
+
+614. [B. R. Ambedkar, The Buddha and His Dhamma, libro III, Oxford University Press](https://academic.oup.com/book/33054/chapter-abstract/281605612).

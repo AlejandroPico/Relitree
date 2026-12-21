@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 9626
+palabras: 9719
 fuentes:
   - "https://academic.oup.com/book/50014/chapter-abstract/422709244"
   - "https://gretil.sub.uni-goettingen.de/gretil.htm"
@@ -573,6 +573,9 @@ fuentes:
   - "https://en.dhammakaya.net/about-us/foundation/the-great-dhammakaya-cetiya/"
   - "https://commons.wikimedia.org/wiki/File:The_Dhammakaya_Cetiya.jpg"
   - "https://en.dhammakaya.net/meditation-wisdom/lets-practice/"
+  - "https://daic.gov.in/panchteerth.html"
+  - "https://indiacinehub.gov.in/index.php/location/deeksha-bhoomi"
+  - "https://commons.wikimedia.org/wiki/File:Diksha_Bhumi.jpg"
 ---
 
 # Simbología religiosa comparada
@@ -1327,6 +1330,10 @@ La meditación de [[vipassana|vipassana]] se difunde en redes que conservan sign
 
 El gran monumento de Pathum Thani, cuya construcción comenzó en 1995, emplea una silueta abovedada y numerosas imágenes de Buda. Sus promotores señalan la relación formal con Sanchi y lo presentan como símbolo de paz y veneración. La esfera luminosa se relaciona con la técnica de meditación en la corriente de Sodh. Los motivos tradicionales del Buda sentado y de la estupa no identifican de manera exclusiva a [[dhammakaya|Dhammakaya]], y el cetiya de Pathum Thani no es el edificio principal de todos los templos que enseñan vijjā dhammakāya. [558, 559, 560]
 
+### Navayana: rueda, memoria y escritura
+
+La rueda del Dhamma y las representaciones del Buda enlazan al [[navayana|Navayana]] con un patrimonio simbólico budista compartido; el retrato de Ambedkar acompañado de libros o documentos remite además a una memoria moderna de formación, actividad política y emancipación. La presencia de dichos retratos en actos civiles no identifica por sí sola el credo de todos los asistentes. La forma de estupa de Deekshabhoomi, en Nagpur, incorpora un lenguaje arquitectónico antiguo a un edificio construido para recordar una conversión del siglo XX. No debe confundirse con un resto arqueológico de una escuela antigua. [561, 562, 563]
+
 ## Fuentes
 
 - The Metropolitan Museum of Art. [The Art of South and Southeast Asia: A Resource for Educators](https://resources.metmuseum.org/resources/metpublications/pdf/The_Art_of_South_and_Southeast_Asia_A_Resource_for_Educators.pdf). Apartados de iconografía budista.
@@ -1929,3 +1936,9 @@ El gran monumento de Pathum Thani, cuya construcción comenzó en 1995, emplea u
 559. [Wikimedia Commons, The Dhammakaya Cetiya.jpg, Honey Kochphon Onshawee, fotografía CC0 de 2010 (ficha documental).](https://commons.wikimedia.org/wiki/File:The_Dhammakaya_Cetiya.jpg).
 
 560. [Dhammakaya Foundation, Dhammakaya Meditation, descripción de la enseñanza por la propia institución.](https://en.dhammakaya.net/meditation-wisdom/lets-practice/).
+
+561. [Dr. Ambedkar International Centre, Panchteerth: lugares de memoria](https://daic.gov.in/panchteerth.html).
+
+562. [India Cine Hub, Deeksha Bhoomi, patrimonio y conmemoración](https://indiacinehub.gov.in/index.php/location/deeksha-bhoomi).
+
+563. [Koshy Koshy, fotografía de Deeksha Bhoomi (2007), ficha documental de Wikimedia Commons; enlace sin reproducción local nueva](https://commons.wikimedia.org/wiki/File:Diksha_Bhumi.jpg).

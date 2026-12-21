@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 9313
+palabras: 9416
 fuentes:
   - "https://www.pewresearch.org/religion/2025/06/09/hindu-population-change/"
   - "https://pluralism.org/hinduism"
@@ -597,6 +597,9 @@ fuentes:
   - "https://www.cambridge.org/core/books/abs/buddhism-legitimation-and-conflict/wat-phra-thammakaay-movement/2EAE72BC8EC26957EA2C74C02073CB6D"
   - "https://www.routledge.com/New-Buddhist-Movements-in-Thailand/Mackenzie/p/book/9780415650410"
   - "https://doi.org/10.25501/SOAS.00007499"
+  - "https://eparlib.sansad.in/bitstream/123456789/983301/1/AU1489.pdf"
+  - "https://des2.mahaonline.gov.in/files/publication/HBS_2022.pdf"
+  - "https://www.censusindia.gov.in/nada/index.php/catalog/11382"
 ---
 
 # Mapa religioso actual: demografía y tendencias
@@ -1333,6 +1336,10 @@ El [[vipassana|movimiento vipassana]] tiene sus principales orígenes modernos e
 
 El movimiento de [[dhammakaya|Wat Phra Dhammakaya]] se originó en Tailandia y tiene redes de centros internacionales. Wat Paknam y otros establecimientos transmiten enseñanzas relacionadas con Sodh, pero no son una única administración. Las cifras publicadas por una fundación sobre asistentes a celebraciones, centros, monjes o seguidores describen categorías distintas; no constituyen un censo mundial independiente de todo el Dhammakaya ni pueden agregarse como si fueran fieles exclusivos. La afiliación monástica del templo de Pathum Thani está en el Mahānikāya, dentro del Theravāda. [578, 579, 580]
 
+### Navayana: el censo budista de India y sus límites
+
+Para contextualizar la implantación del [[navayana|budismo navayana]], el censo indio de 2011 registró 8.442.972 budistas en India y 6.531.200 en Maharashtra. El estado concentraba entonces aproximadamente el 77,36 % de los budistas censados en el país; en relación con su población estatal, los budistas representaban cerca del 5,81 %. Estos datos corresponden a **todos los budistas** en cada unidad territorial y a la fecha de aquel censo. No miden por separado las corrientes Navayana ni permiten atribuir a esta escuela la totalidad del agregado estatal o nacional. Se mantiene la distinción entre censo confesional y estudios de movimientos religiosos. [581, 582, 583, 428]
+
 ## Fuentes
 
 - Conrad Hackett y colaboradores. [How the Global Religious Landscape Changed From 2010 to 2020](https://www.pewresearch.org/religion/2025/06/09/how-the-global-religious-landscape-changed-from-2010-to-2020/). Pew Research Center, 2025.
@@ -1959,3 +1966,9 @@ El movimiento de [[dhammakaya|Wat Phra Dhammakaya]] se originó en Tailandia y t
 579. [Rory Mackenzie, New Buddhist Movements in Thailand: Towards an Understanding of Wat Phra Dhammakaya and Santi Asoke, Routledge (2007).](https://www.routledge.com/New-Buddhist-Movements-in-Thailand/Mackenzie/p/book/9780415650410).
 
 580. [Catherine Newell, Monks, Meditation and Missing Links: Continuity, Orthodoxy and the Vijjā Dhammakāya in Thai Buddhism, tesis doctoral SOAS (2008).](https://doi.org/10.25501/SOAS.00007499).
+
+581. [Parliament of India, respuesta parlamentaria sobre población budista, censo de 2011](https://eparlib.sansad.in/bitstream/123456789/983301/1/AU1489.pdf).
+
+582. [Government of Maharashtra, Handbook of Basic Statistics 2022](https://des2.mahaonline.gov.in/files/publication/HBS_2022.pdf).
+
+583. [Census of India, C-01: Population by religious community, 2011](https://www.censusindia.gov.in/nada/index.php/catalog/11382).

@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 9181
+palabras: 9276
 fuentes:
   - "https://books.google.com/books?vid=ISBN0521438780"
   - "https://academic.oup.com/book/36659"
@@ -515,6 +515,8 @@ fuentes:
   - "https://www.dhammakaya.net/about-us/dhammakaya-temple-history"
   - "https://en.dhammakaya.net/our-activities/dhammachai-day/"
   - "https://en.dhammakaya.net/about-us/foundation/the-great-dhammakaya-cetiya/"
+  - "https://daic.gov.in/panchteerth.html"
+  - "https://indiacinehub.gov.in/index.php/location/deeksha-bhoomi"
 ---
 
 # Calendarios y festividades del mundo
@@ -1277,6 +1279,10 @@ El [[vipassana|movimiento vipassana]] moderno organiza retiros de diversas durac
 
 Wat Phra Dhammakaya asocia el comienzo de su actividad el 20 de febrero de 1970 a la celebración de Māgha Pūjā. El templo comparte las fiestas religiosas theravāda y organiza grandes actos de veneración, recitación y ofrendas, así como actividades que recuerdan a sus fundadores. Las celebraciones propias de la institución no constituyen un calendario canónico separado de Vesak, uposatha, vassa y kathina. [[dhammakaya|Dhammakaya]] explica la combinación de eventos públicos, práctica de meditación y memoria institucional. [502, 503, 504]
 
+### Conmemoraciones del movimiento ambedkariano
+
+El calendario de las comunidades [[navayana|Navayana]] incluye Ambedkar Jayanti (14 de abril, nacimiento del fundador), Mahaparinirvan Din (6 de diciembre, fallecimiento) y Dhammachakra Pravartan Din, asociado con la festividad de Ashoka Vijayadashami y con la conversión del 14 de octubre de 1956. La festividad ritual y el aniversario gregoriano no tienen por qué coincidir cada año. Nagpur, escenario de la conversión, y Mumbai, donde tuvo lugar su cremación, son lugares diferentes de conmemoración. La participación en los actos de aniversario puede extenderse más allá de la comunidad religiosa; Vesak se comparte con otras tradiciones budistas. [505, 506]
+
 ## Fuentes
 
 - U.S. Naval Observatory. [Introduction to Calendars](https://aa.usno.navy.mil/faq/calendars).
@@ -1822,3 +1828,7 @@ Wat Phra Dhammakaya asocia el comienzo de su actividad el 20 de febrero de 1970 
 503. [Dhammakaya Foundation, Dhammachai Day, conmemoración y relato institucional.](https://en.dhammakaya.net/our-activities/dhammachai-day/).
 
 504. [Dhammakaya Foundation, The Great Dhammakaya Cetiya, descripción institucional del monumento.](https://en.dhammakaya.net/about-us/foundation/the-great-dhammakaya-cetiya/).
+
+505. [Dr. Ambedkar International Centre, Panchteerth: lugares de memoria](https://daic.gov.in/panchteerth.html).
+
+506. [India Cine Hub, Deeksha Bhoomi, patrimonio y conmemoración](https://indiacinehub.gov.in/index.php/location/deeksha-bhoomi).

@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 9671
+palabras: 9782
 fuentes:
   - "https://fid4sa-repository.ub.uni-heidelberg.de/110/1/VedicCanon_1997.pdf"
   - "https://ich.unesco.org/en/RL/vedic-chanting-00062"
@@ -722,6 +722,13 @@ fuentes:
   - "https://www.jstor.org/stable/jj.18253487"
   - "https://doi.org/10.1016/j.religion.2006.10.001"
   - "https://image.mfa.go.th/mfa/0/nrpgTpGLMX/migrate_directory/news-20170301-104415-334989.pdf"
+  - "https://doi.org/10.1093/obo/9780195393521-0189"
+  - "https://online-exhibitions.library.columbia.edu/exhibits/show/ambedkar/columbia"
+  - "https://www.legislative.gov.in/static/uploads/2025/07/359f70a69695affb9d72f8393102bd2e.pdf"
+  - "https://daic.gov.in/panchteerth.html"
+  - "https://scholar.baws.in/EN/Volume_11/"
+  - "https://iucat.iu.edu/iusb/927964"
+  - "https://navayana.org/products/buddhism-in-india/?v=14169eaccff3"
 ---
 
 # Historia del estudio de las religiones
@@ -1492,6 +1499,10 @@ El estudio de [[vipassana|vipassana]] examina cómo la difusión del Abhidhamma 
 
 [[dhammakaya|Dhammakaya]] requiere distinguir las redes de enseñanza de Sodh, la fundación de Wat Phra Dhammakaya en 1970 y su expansión posterior. Catherine Newell investiga las posibles continuidades con tradiciones de meditación tai anteriores a las reformas de Bangkok; Rachelle Scott estudia los debates de 1998–1999 en torno a mérito, riqueza y autoridad religiosa tras la crisis asiática de 1997. Las controversias doctrinales y los expedientes civiles o penales de distintas épocas plantean preguntas diferentes; los informes gubernamentales y las declaraciones de las partes deben atribuirse como tales. [700, 701, 702, 703]
 
+### Ambedkar y la recepción moderna del budismo en India
+
+El origen moderno del [[navayana|Navayana]] se explica mediante la combinación de fuentes intelectuales y sociales: los estudios de Ambedkar, sus campañas contra la discriminación, su intervención en los trabajos constitucionales, la búsqueda de una nueva pertenencia religiosa y la conversión pública de 1956. Su proyecto no surge de una escisión administrativa identificable con los concilios budistas antiguos. Tampoco cabe reducirlo a una adscripción partidaria. Las cifras de la ceremonia varían entre relatos y estimaciones; el investigador debe distinguir asistentes, convertidos y poblaciones censadas posteriormente. La obra póstuma y los estudios de Eleanor Zelliot y Gail Omvedt ayudan a examinar por separado el pensamiento del fundador y la continuidad de las comunidades. [704, 705, 706, 707, 708, 709, 710]
+
 ## Fuentes
 
 - Talal Asad. [Genealogies of Religion](https://www.press.jhu.edu/books/title/1644/genealogies-religion). Johns Hopkins University Press, 1993.
@@ -2246,3 +2257,17 @@ El estudio de [[vipassana|vipassana]] examina cómo la difusión del Abhidhamma 
 702. [Rachelle M. Scott, A New Buddhist Sect? The Dhammakāya Temple and the Politics of Religious Difference, Religion 36 (2006).](https://doi.org/10.1016/j.religion.2006.10.001).
 
 703. [Ministerio de Asuntos Exteriores de Tailandia, Legal Cases and Latest Situation Regarding Dhammakaya Temple, comunicado de 2017 (posición gubernamental).](https://image.mfa.go.th/mfa/0/nrpgTpGLMX/migrate_directory/news-20170301-104415-334989.pdf).
+
+704. [Christopher S. Queen, «Ambedkar Buddhism», Oxford Bibliographies](https://doi.org/10.1093/obo/9780195393521-0189).
+
+705. [Columbia University Libraries, Ambedkar at Columbia](https://online-exhibitions.library.columbia.edu/exhibits/show/ambedkar/columbia).
+
+706. [Gobierno de India, Constitution of India, texto oficial](https://www.legislative.gov.in/static/uploads/2025/07/359f70a69695affb9d72f8393102bd2e.pdf).
+
+707. [Dr. Ambedkar International Centre, Panchteerth: lugares de memoria](https://daic.gov.in/panchteerth.html).
+
+708. [B. R. Ambedkar, The Buddha and His Dhamma, Writings and Speeches, vol. 11](https://scholar.baws.in/EN/Volume_11/).
+
+709. [Eleanor Zelliot, From Untouchable to Dalit: Essays on the Ambedkar Movement, ficha bibliográfica de Indiana University Libraries](https://iucat.iu.edu/iusb/927964).
+
+710. [Gail Omvedt, Buddhism in India: Challenging Brahmanism and Caste, ficha editorial](https://navayana.org/products/buddhism-in-india/?v=14169eaccff3).

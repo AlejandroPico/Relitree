@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 9778
+palabras: 9857
 fuentes:
   - "https://fid4sa-repository.ub.uni-heidelberg.de/110/1/VedicCanon_1997.pdf"
   - "https://vedicheritage.gov.in/introduction/"
@@ -673,6 +673,9 @@ fuentes:
   - "https://en.dhammakaya.net/meditation-wisdom/lets-practice/"
   - "https://en.dhammakaya.net/about-us/temple/"
   - "https://www.dhammacenter.org/page-view/sub-main/monastery/biography/33"
+  - "https://scholar.baws.in/EN/Volume_11/"
+  - "https://academic.oup.com/book/33054/chapter-abstract/281606907"
+  - "https://indiacinehub.gov.in/index.php/location/deeksha-bhoomi"
 ---
 
 # Glosario general
@@ -1573,6 +1576,10 @@ En [[gaudiya|Vaishnavismo gaudiya]], **rasa** designa el sabor afectivo de la re
 
 **Dhammakāya:** cuerpo del dhamma; término pali con diferentes acepciones históricas. **Vijjā dhammakāya:** enseñanza meditativa relacionada con Sodh Candasaro. **Sammā arahaṃ:** expresión de recitación mental utilizada en el método. **Wat Paknam:** monasterio histórico de Sodh en Bangkok. **Wat Phra Dhammakaya:** templo de Pathum Thani fundado en 1970. **Cetiya:** monumento religioso de veneración, entre ellos la estupa. **Dāna y puñña:** generosidad y mérito según la tradición budista. **Mae chi:** forma de renuncia femenina tailandesa distinta de la ordenación plena. Véase [[dhammakaya|Dhammakaya]]. [651, 652, 653, 654]
 
+### Navayāna, Dhamma y Deekshabhoomi
+
+**Navayāna**: denominación del movimiento budista moderno relacionado con B. R. Ambedkar y la conversión pública de 1956. **Dhamma**: voz pali cuyo alcance doctrinal y ético es amplio; en esta particular relectura, Ambedkar subraya la orientación moral de las relaciones humanas. **Deekshabhoomi**: lugar de Nagpur asociado con la conversión y monumento de memoria posterior. **Dhammachakra Pravartan Din**: conmemoración de la adopción del budismo en Nagpur. Véase [[navayana|Navayana]] para distinguir el contexto moderno de los usos anteriores de la terminología budista. [655, 656, 657]
+
 ## Fuentes
 
 - Relitree. [Guía para agentes y colaboradores](https://github.com/AlejandroPico/Relitree/blob/main/agentes.md).
@@ -2280,3 +2287,9 @@ En [[gaudiya|Vaishnavismo gaudiya]], **rasa** designa el sabor afectivo de la re
 653. [Dhammakaya Foundation, Wat Phra Dhammakaya, historia del recinto.](https://en.dhammakaya.net/about-us/temple/).
 
 654. [Dhamma Center, Biography of Luang Phor Sodh, biografía institucional.](https://www.dhammacenter.org/page-view/sub-main/monastery/biography/33).
+
+655. [B. R. Ambedkar, The Buddha and His Dhamma, Writings and Speeches, vol. 11](https://scholar.baws.in/EN/Volume_11/).
+
+656. [B. R. Ambedkar, The Buddha and His Dhamma, ed. Aakash Singh Rathore y Ajay Verma, libro IV, Oxford University Press](https://academic.oup.com/book/33054/chapter-abstract/281606907).
+
+657. [India Cine Hub, Deeksha Bhoomi, patrimonio y conmemoración](https://indiacinehub.gov.in/index.php/location/deeksha-bhoomi).
