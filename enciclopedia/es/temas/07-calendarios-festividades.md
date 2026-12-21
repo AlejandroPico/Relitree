@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 9521
+palabras: 9575
 fuentes:
   - "https://books.google.com/books?vid=ISBN0521438780"
   - "https://academic.oup.com/book/36659"
@@ -521,6 +521,9 @@ fuentes:
   - "https://doi.org/10.1093/actrade/9780199663835.003.0006"
   - "https://oak.go.kr/central/journallist/journaldetail.do?article_seq=18335"
   - "https://www.hongwanji.or.jp/english/history/chrono.html"
+  - "https://www.degruyterbrill.com/document/isbn/9789004488069/html"
+  - "https://uwapress.uw.edu/book/9780295742526/many-faces-of-mulian/"
+  - "https://sealionplus.iseas.edu.sg/nodes/view/27203"
 ---
 
 # Calendarios y festividades del mundo
@@ -1299,6 +1302,10 @@ En numerosas tradiciones del [[budismo-chino|budismo chino]], el nacimiento del 
 
 Las tradiciones de [[tierra-pura|Tierra Pura]] comparten diversos días del calendario budista y mantienen conmemoraciones de sus maestros. El Hōonkō de las comunidades de Shinran rememora y expresa gratitud por su enseñanza: la cronología de Hongwanji registra la elaboración de su ceremonial en una etapa posterior a la vida de Shinran. Las fechas concretas de realización dependen de la organización local y del calendario aplicado. Los servicios funerarios y memoriales vinculados al nembutsu poseen significados propios; no constituyen una única festividad universal de todo el Mahayana. [481, 510]
 
+### Observancias de las asociaciones laicas chinas
+
+No se conoce un calendario unitario de las sociedades históricas clasificadas como [[loto-blanco|Loto Blanco]]. Las reuniones para recitar escrituras y las observancias vegetarianas de una asociación se deben documentar localmente, sin atribuirles automáticamente todas las festividades de la Tierra Pura ni identificar las fechas de celebración de una comunidad con las de otras agrupaciones. [511, 512, 513]
+
 ## Fuentes
 
 - U.S. Naval Observatory. [Introduction to Calendars](https://aa.usno.navy.mil/faq/calendars).
@@ -1856,3 +1863,9 @@ Las tradiciones de [[tierra-pura|Tierra Pura]] comparten diversos días del cale
 509. [Buddhist Influence on Chinese Religions and Popular Beliefs, artículo académico](https://oak.go.kr/central/journallist/journaldetail.do?article_seq=18335).
 
 510. [Jōdo Shinshū Hongwanji-ha, Chronology](https://www.hongwanji.or.jp/english/history/chrono.html).
+
+511. [Barend J. ter Haar. The White Lotus Teachings in Chinese Religious History. Brill, 1992](https://www.degruyterbrill.com/document/isbn/9789004488069/html).
+
+512. [Rostislav Berezkin. Many Faces of Mulian: The Precious Scrolls of Late Imperial China. University of Washington Press, 2017](https://uwapress.uw.edu/book/9780295742526/many-faces-of-mulian/).
+
+513. [Show Ying Ruo. Chinese Buddhist Vegetarian Halls (Zhaitang) in Southeast Asia: Their Origins and Historical Implications. NSC Working Paper 28, 2018](https://sealionplus.iseas.edu.sg/nodes/view/27203).

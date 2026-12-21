@@ -1,7 +1,7 @@
 ---
 estado: completo
 fase: E45
-palabras: 10233
+palabras: 10310
 ficha_resumen: {"Ámbito":"China y redes culturales siníticas e internacionales","Cronología":"Traducciones documentadas desde el siglo II","Tipo":"Familia de tradiciones budistas predominantemente mahayana","Escuelas":"Tiantai, Huayan, Sanlun, Faxiang, Chan, Tierra Pura y otras","Textos":"Canon budista chino, sutras, vinayas y tratados","Patrimonio":"Mogao, Yungang, Longmen y montañas sagradas","Demografía":"Medidas de identificación y creencia diferenciadas"}
 fuentes:
   - "https://doi.org/10.1093/obo/9780199920082-0166"
@@ -38,6 +38,10 @@ fuentes:
   - "https://uhpress.hawaii.edu/title/chinese-pure-land-buddhism-understanding-a-tradition-of-practice/?attribute_pa_format=paperback"
   - "https://brill.com/display/book/9789004533004/BP000015.pdf"
   - "https://knowledge.uchicago.edu/record/1604/files/Feng_uchicago_0330D_14503.pdf?ln=en"
+  - "https://www.degruyterbrill.com/document/isbn/9789004488069/html"
+  - "https://doi.org/10.1093/obo/9780199920082-0151"
+  - "https://www.jstor.org/stable/j.ctt1dnnbj9"
+  - "https://sealionplus.iseas.edu.sg/nodes/view/27203"
 ---
 # Budismo chino
 
@@ -437,6 +441,10 @@ Finalmente, el estudio de lugares como Wutai y Mogao permite examinar relaciones
 
 El [[tierra-pura|budismo de la Tierra Pura]] en China se desarrolló mediante textos, prácticas de recitación y contemplación y obras de maestros como Huiyuan, Tanluan, Daochuo y Shandao. Las genealogías posteriores reconocen su importancia doctrinal y religiosa, pero no demuestran una única administración mantenida desde su época. Jìngtǔ se encuentra también en instituciones que enseñan Chan u otros repertorios. Las características de las escuelas japonesas Jōdo shū y Jōdo Shinshū no deben utilizarse como criterios universales para clasificar la práctica y la organización institucional del budismo chino. [31, 32, 33, 34]
 
+### Sociedades laicas y categorías de religión popular
+
+La historia budista china incluye la sociedad laica de Loto Blanco de Mao Ziyuan en época Song y los contextos muy distintos en que nombres relacionados se utilizaron posteriormente. La ficha [[loto-blanco|Sociedades del Loto Blanco]] examina el problema historiográfico de las etiquetas externas, la recepción de la doctrina de Tierra Pura, los baojuan y las prácticas de asociaciones laicas. No atribuye una continuidad general de organización al conjunto de los grupos ni los identifica automáticamente como budistas. [35, 36, 37, 38]
+
 ## Fuentes
 
 1. [Christoph Anderl, Bart Dessein y Ann Heirman, Buddhism, Oxford Bibliographies in Chinese Studies](https://doi.org/10.1093/obo/9780199920082-0166).
@@ -506,3 +514,11 @@ El [[tierra-pura|budismo de la Tierra Pura]] en China se desarrolló mediante te
 33. [Japanese Buddhist Concepts of Faith (shin), capítulo académico en Brill](https://brill.com/display/book/9789004533004/BP000015.pdf).
 
 34. [Feng, estudio de Shandao y la cultura visual de Tierra Pura, tesis doctoral University of Chicago](https://knowledge.uchicago.edu/record/1604/files/Feng_uchicago_0330D_14503.pdf?ln=en).
+
+35. [Barend J. ter Haar. The White Lotus Teachings in Chinese Religious History. Brill, 1992](https://www.degruyterbrill.com/document/isbn/9789004488069/html).
+
+36. [Barend J. ter Haar. White Lotus Teachings. Oxford Bibliographies](https://doi.org/10.1093/obo/9780199920082-0151).
+
+37. [Daniel L. Overmyer. Precious Volumes: An Introduction to Chinese Sectarian Scriptures from the Sixteenth and Seventeenth Centuries. Harvard University Asia Center, 1999](https://www.jstor.org/stable/j.ctt1dnnbj9).
+
+38. [Show Ying Ruo. Chinese Buddhist Vegetarian Halls (Zhaitang) in Southeast Asia: Their Origins and Historical Implications. NSC Working Paper 28, 2018](https://sealionplus.iseas.edu.sg/nodes/view/27203).

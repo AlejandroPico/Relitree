@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 10518
+palabras: 10582
 fuentes:
   - "https://obnb.uk/p16707532-the-rigveda-the-earliest-religious-poetry-of-india"
   - "https://fid4sa-repository.ub.uni-heidelberg.de/110/1/VedicCanon_1997.pdf"
@@ -639,6 +639,10 @@ fuentes:
   - "https://uhpress.hawaii.edu/title/chinese-pure-land-buddhism-understanding-a-tradition-of-practice/?attribute_pa_format=paperback"
   - "https://doi.org/10.21313/hawaii/9780824872489.001.0001"
   - "https://plato.stanford.edu/entries/japanese-pure-land/"
+  - "https://www.degruyterbrill.com/document/isbn/9789004488069/html"
+  - "https://www.jstor.org/stable/j.ctt1dnnbj9"
+  - "https://ora.ox.ac.uk/objects/uuid%3Ad22a3d77-eefd-48bd-bf90-71af92e535f5"
+  - "https://doi.org/10.1080/23729988.2025.2532285"
 ---
 
 # Textos sagrados del mundo comparados
@@ -1445,6 +1449,10 @@ La recepción del [[budismo-chino|budismo chino]] desarrolló proyectos de tradu
 
 Los escritos principales del [[tierra-pura|budismo de la Tierra Pura]] incluyen los dos Sukhāvatīvyūha, extenso y breve, y el Sutra de la contemplación. Se distinguen las variantes de sus testimonios, entre ellas la diferente enumeración de votos de Dharmākara, y su posterior selección e interpretación en sistemas propios de Asia oriental. Los comentarios de Tanluan, Shandao, Genshin, Hōnen y Shinran no pertenecen todos a la misma etapa ni cumplen idéntica función. La recepción histórica de una obra en una institución no proporciona la fecha de su composición original. [623, 576, 624, 625, 626]
 
+### Loto Blanco y rollos preciosos de China
+
+Los baojuan o rollos preciosos de la China tardía forman un género de textos de transmisión y recitación, de contenido budista y popular diverso. Deben analizarse por obra y comunidad: los escritos de Luo Qing, por ejemplo, no son el canon universal de todas las agrupaciones a las que se aplicó la etiqueta [[loto-blanco|Loto Blanco]]. Es distinto un género textual de una genealogía institucional. [627, 628, 629, 630]
+
 ## Fuentes
 
 - UNESCO. [Tradition of Vedic chanting](https://ich.unesco.org/en/RL/vedic-chanting-00062).
@@ -2133,3 +2141,11 @@ Los escritos principales del [[tierra-pura|budismo de la Tierra Pura]] incluyen 
 625. [Robert F. Rhodes, Genshin's Ōjōyōshū and the Construction of Pure Land Discourse in Heian Japan](https://doi.org/10.21313/hawaii/9780824872489.001.0001).
 
 626. [Stanford Encyclopedia of Philosophy, Japanese Pure Land Philosophy](https://plato.stanford.edu/entries/japanese-pure-land/).
+
+627. [Barend J. ter Haar. The White Lotus Teachings in Chinese Religious History. Brill, 1992](https://www.degruyterbrill.com/document/isbn/9789004488069/html).
+
+628. [Daniel L. Overmyer. Precious Volumes: An Introduction to Chinese Sectarian Scriptures from the Sixteenth and Seventeenth Centuries. Harvard University Asia Center, 1999](https://www.jstor.org/stable/j.ctt1dnnbj9).
+
+629. [Barend J. ter Haar. Patriarch Luo as a writer and reader](https://ora.ox.ac.uk/objects/uuid%3Ad22a3d77-eefd-48bd-bf90-71af92e535f5).
+
+630. [Barend J. ter Haar. Legitimacy and canonicity for the texts of late Ming new religious groups](https://doi.org/10.1080/23729988.2025.2532285).

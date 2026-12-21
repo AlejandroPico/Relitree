@@ -1,7 +1,7 @@
 ---
 estado: completo
 fase: E42
-palabras: 18059
+palabras: 18137
 titulo_indice: Budismo
 ficha_resumen: {"Cronología":"Desde aproximadamente 450 a. C.; actividad de Gautama","Origen":"Norte del subcontinente indio; medio shramánico","Enseñanzas":"Cuatro nobles verdades, sendero óctuple, karma, no-yo y liberación","Textos":"Canon pali, colecciones chinas y tibetanas, sutras y tratados","Tradiciones":"Theravada, mahayana y vajrayana; linajes y escuelas diversos","Comunidades":"Sangha monástica y laica; redes internacionales","Población":"324 millones de afiliados estimados en 2020 (Pew, 2025)"}
 fuentes:
@@ -111,6 +111,9 @@ fuentes:
   - "https://uhpress.hawaii.edu/title/chinese-pure-land-buddhism-understanding-a-tradition-of-practice/?attribute_pa_format=paperback"
   - "https://plato.stanford.edu/entries/japanese-pure-land/"
   - "https://english.jodoshuna.org/faq/"
+  - "https://www.degruyterbrill.com/document/isbn/9789004488069/html"
+  - "https://ibc-elibrary.thanhsiang.org/files/private/Buddhism%20in%20China_A%20Historical%20Survey%20by%20Kenneth%20Ch%27en_Compiled%20by%20Boondham.pdf#page=437"
+  - "https://uwapress.uw.edu/book/9780295745459/the-white-lotus-war/"
 ---
 
 # Budismo
@@ -815,6 +818,10 @@ El [[budismo-chino|budismo chino]] desarrolló desde los primeros siglos de nues
 
 El [[tierra-pura|budismo de la Tierra Pura]] desarrolla la aspiración a Sukhāvatī en relación con los votos de Amitābha, las escrituras y las prácticas de recuerdo, recitación y contemplación. La amplia recepción en China y su combinación con otros repertorios no debe confundirse con las escuelas de Japón constituidas con gobierno y enseñanzas particulares, entre ellas Jōdo shū y Jōdo Shinshū. Los significados de confianza, dedicación de méritos, poder propio y otro poder requieren atender a la doctrina de cada autor. Las actividades de otras comunidades relacionadas con Amitābha no se pueden interpretar automáticamente mediante los criterios de una sola escuela japonesa. [101, 102, 103, 104, 105, 106]
 
+### Asociaciones laicas y el problema de la denominación Loto Blanco
+
+La ficha [[loto-blanco|Sociedades del Loto Blanco]] distingue la asociación budista de época Song vinculada a Mao Ziyuan, los cambios históricos posteriores y el uso de nombres relacionados como clasificación externa por las autoridades. La tradición de Tierra Pura proporcionó antecedentes de recitación y de vida devocional laica, pero la existencia de temas comunes de salvación no documenta una única institución medieval y moderna. Las fuentes sobre conflictos imperiales y sobre prácticas religiosas deben leerse en sus contextos específicos. [107, 108, 109]
+
 ## Fuentes
 
 1. [Rupert Gethin, The Foundations of Buddhism (Oxford, 1998), referencia bibliográfica Stanford](https://buddhiststudies.stanford.edu/book-3).
@@ -964,3 +971,9 @@ El [[tierra-pura|budismo de la Tierra Pura]] desarrolla la aspiración a Sukhāv
 105. [Stanford Encyclopedia of Philosophy, Japanese Pure Land Philosophy](https://plato.stanford.edu/entries/japanese-pure-land/).
 
 106. [Jodo Shu North America Buddhist Missions, FAQ: Jōdo shū y Hōnen](https://english.jodoshuna.org/faq/).
+
+107. [Barend J. ter Haar. The White Lotus Teachings in Chinese Religious History. Brill, 1992](https://www.degruyterbrill.com/document/isbn/9789004488069/html).
+
+108. [Kenneth Ch’en. Buddhism in China: A Historical Survey. Princeton University Press, 1964](https://ibc-elibrary.thanhsiang.org/files/private/Buddhism%20in%20China_A%20Historical%20Survey%20by%20Kenneth%20Ch%27en_Compiled%20by%20Boondham.pdf#page=437).
+
+109. [Yingcong Dai. The White Lotus War: Rebellion and Suppression in Late Imperial China. University of Washington Press, 2019](https://uwapress.uw.edu/book/9780295745459/the-white-lotus-war/).

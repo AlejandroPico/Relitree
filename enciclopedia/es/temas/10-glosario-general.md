@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 10049
+palabras: 10124
 fuentes:
   - "https://fid4sa-repository.ub.uni-heidelberg.de/110/1/VedicCanon_1997.pdf"
   - "https://vedicheritage.gov.in/introduction/"
@@ -689,6 +689,9 @@ fuentes:
   - "https://doi.org/10.1093/obo/9780195393521-0132"
   - "https://doi.org/10.1093/obo/9780195393521-0131"
   - "https://www.metmuseum.org/art/collection/search/44602"
+  - "https://www.degruyterbrill.com/document/isbn/9789004488069/html"
+  - "https://www.jstor.org/stable/j.ctt1dnnbj9"
+  - "https://mingqing.sinica.edu.tw/conference/2021/files/2021_mingqing_conference_program%20book.pdf#page=235"
 ---
 
 # Glosario general
@@ -1605,6 +1608,10 @@ En [[gaudiya|Vaishnavismo gaudiya]], **rasa** designa el sabor afectivo de la re
 
 **Sukhāvatī**: campo de buda asociado con Amitābha. **Buddhānusmṛti**: recuerdo del Buda; en contextos de Tierra Pura se relaciona con niànfó chino y nembutsu japonés. **Jiriki** y **tariki**: poder propio y otro poder; distinción interpretada de formas particulares en las tradiciones japonesas. **Raigō**: motivo iconográfico de la recepción o descenso de Amida. Los términos no identifican por sí mismos una adscripción institucional única. Véase [[tierra-pura|Tierra Pura]]. [668, 669, 614, 670]
 
+### Báiliánshè, báiliánjiào, baojuan y Wusheng laomu
+
+Báiliánshè designa una sociedad del Loto Blanco; báiliánjiào, enseñanzas del Loto Blanco o una categoría atribuida a grupos religiosos en ciertos documentos. Baojuan significa rollo precioso y designa un género de literatura religiosa china; Wusheng laomu es la Madre no nacida que figura en determinadas tradiciones posteriores. El milenarismo es una categoría comparativa relativa a esperanzas de renovación colectiva, no un sinónimo de todas las devociones budistas ni de los movimientos etiquetados como Loto Blanco. [671, 672, 673]
+
 ## Fuentes
 
 - Relitree. [Guía para agentes y colaboradores](https://github.com/AlejandroPico/Relitree/blob/main/agentes.md).
@@ -2344,3 +2351,9 @@ En [[gaudiya|Vaishnavismo gaudiya]], **rasa** designa el sabor afectivo de la re
 669. [Galen Amstutz, Pure Land Buddhism, Oxford Bibliographies in Buddhism](https://doi.org/10.1093/obo/9780195393521-0131).
 
 670. [Metropolitan Museum of Art, Welcoming Descent of Amida Buddha and Twenty-five Bodhisattvas, Japón, Edo](https://www.metmuseum.org/art/collection/search/44602).
+
+671. [Barend J. ter Haar. The White Lotus Teachings in Chinese Religious History. Brill, 1992](https://www.degruyterbrill.com/document/isbn/9789004488069/html).
+
+672. [Daniel L. Overmyer. Precious Volumes: An Introduction to Chinese Sectarian Scriptures from the Sixteenth and Seventeenth Centuries. Harvard University Asia Center, 1999](https://www.jstor.org/stable/j.ctt1dnnbj9).
+
+673. [Andrea Kreuzpointner. The goddess Wusheng laomu as an epithet of Xiwangmu? A re-evaluation. Resumen de comunicación, 2021](https://mingqing.sinica.edu.tw/conference/2021/files/2021_mingqing_conference_program%20book.pdf#page=235).

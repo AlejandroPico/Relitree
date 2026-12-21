@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 10033
+palabras: 10106
 fuentes:
   - "https://fid4sa-repository.ub.uni-heidelberg.de/110/1/VedicCanon_1997.pdf"
   - "https://ich.unesco.org/en/RL/vedic-chanting-00062"
@@ -744,6 +744,9 @@ fuentes:
   - "https://doi.org/10.21313/hawaii/9780824872489.001.0001"
   - "https://plato.stanford.edu/entries/japanese-pure-land/"
   - "https://www.kyohaku.go.jp/old/eng/special/koremade/jishu_2019.html"
+  - "https://www.degruyterbrill.com/document/isbn/9789004488069/html"
+  - "https://doi.org/10.1093/obo/9780199920082-0151"
+  - "https://uwapress.uw.edu/book/9780295745459/the-white-lotus-war/"
 ---
 
 # Historia del estudio de las religiones
@@ -1529,6 +1532,10 @@ El estudio del [[budismo-chino|budismo chino]] relaciona los primeros proyectos 
 ### Tierra Pura: de los sutras a las escuelas regionales
 
 La investigación del [[tierra-pura|budismo de Tierra Pura]] distingue los orígenes indios y centroasiáticos de la literatura de Sukhāvatī, la recepción china de maestros como Huiyuan, Tanluan, Daochuo y Shandao y la posterior formación de tradiciones japonesas como Jōdo shū, Jōdo Shinshū y Ji shū. La inclusión de una figura en una genealogía posterior no equivale por sí sola a una sucesión administrativa documentada. Los contextos chinos y japoneses desarrollaron interpretaciones diferentes de los votos, la recitación y el papel de los méritos. [719, 720, 721, 722, 723, 724, 725]
+
+### Loto Blanco y crítica de las categorías históricas
+
+Barend ter Haar distingue el movimiento budista laico medieval y el uso posterior de denominaciones de Loto Blanco como etiqueta aplicada a actividades diversas. El estudio de asociaciones, enseñanzas y textos se beneficia de comparar su autodenominación con las categorías de los expedientes imperiales. Las monografías sobre conflictos tardíos de época Qing, como la de Yingcong Dai, examinan su contexto político y social sin convertir la etiqueta en una prueba de uniformidad religiosa. [726, 727, 728]
 
 ## Fuentes
 
@@ -2328,3 +2335,9 @@ La investigación del [[tierra-pura|budismo de Tierra Pura]] distingue los oríg
 724. [Stanford Encyclopedia of Philosophy, Japanese Pure Land Philosophy](https://plato.stanford.edu/entries/japanese-pure-land/).
 
 725. [Kyoto National Museum, Art of the Ji Shū, exposición conmemorativa](https://www.kyohaku.go.jp/old/eng/special/koremade/jishu_2019.html).
+
+726. [Barend J. ter Haar. The White Lotus Teachings in Chinese Religious History. Brill, 1992](https://www.degruyterbrill.com/document/isbn/9789004488069/html).
+
+727. [Barend J. ter Haar. White Lotus Teachings. Oxford Bibliographies](https://doi.org/10.1093/obo/9780199920082-0151).
+
+728. [Yingcong Dai. The White Lotus War: Rebellion and Suppression in Late Imperial China. University of Washington Press, 2019](https://uwapress.uw.edu/book/9780295745459/the-white-lotus-war/).

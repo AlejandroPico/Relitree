@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 9667
+palabras: 9727
 fuentes:
   - "https://www.pewresearch.org/religion/2025/06/09/hindu-population-change/"
   - "https://pluralism.org/hinduism"
@@ -603,6 +603,8 @@ fuentes:
   - "https://www.pewresearch.org/short-reads/2024/06/17/6-facts-about-religion-and-spirituality-in-east-asian-societies/"
   - "https://doi.org/10.1093/obo/9780195393521-0131"
   - "https://uhpress.hawaii.edu/title/chinese-pure-land-buddhism-understanding-a-tradition-of-practice/?attribute_pa_format=paperback"
+  - "https://www.degruyterbrill.com/document/isbn/9789004488069/html"
+  - "https://doi.org/10.1093/oso/9780197529133.001.0001"
 ---
 
 # Mapa religioso actual: demografía y tendencias
@@ -1355,6 +1357,10 @@ Para contextualizar el [[budismo-chino|budismo chino]], Pew Research Center dist
 
 El [[tierra-pura|budismo de la Tierra Pura]] comprende prácticas ampliamente compartidas en China y otros contextos de Asia oriental, además de escuelas japonesas institucionalmente identificables. La identificación religiosa, la vinculación familiar a un templo y las actividades de recitación y culto constituyen medidas diferentes. Las encuestas de Asia oriental de Pew distinguen la identificación budista agregada y otras categorías de práctica o creencia; no proporcionan un recuento universal desglosado de Tierra Pura. No se asignan las cifras nacionales de budistas a una sola escuela. [585, 586, 553, 552, 548]
 
+### Loto Blanco: una categoría histórica sin censo actual común
+
+Las sociedades del Loto Blanco no forman una categoría censal contemporánea universal. Las estimaciones de budistas en China por afiliación o preguntas relativas a creencias y prácticas no desglosan el conjunto de grupos designados mediante nombres históricos de este tipo. Tampoco se pueden sumar los participantes de movimientos de salvación modernos y asignar el resultado a un supuesto linaje único. [587, 588, 552]
+
 ## Fuentes
 
 - Conrad Hackett y colaboradores. [How the Global Religious Landscape Changed From 2010 to 2020](https://www.pewresearch.org/religion/2025/06/09/how-the-global-religious-landscape-changed-from-2010-to-2020/). Pew Research Center, 2025.
@@ -1993,3 +1999,7 @@ El [[tierra-pura|budismo de la Tierra Pura]] comprende prácticas ampliamente co
 585. [Galen Amstutz, Pure Land Buddhism, Oxford Bibliographies in Buddhism](https://doi.org/10.1093/obo/9780195393521-0131).
 
 586. [Charles B. Jones, Chinese Pure Land Buddhism: Understanding a Tradition of Practice, University of Hawaiʻi Press](https://uhpress.hawaii.edu/title/chinese-pure-land-buddhism-understanding-a-tradition-of-practice/?attribute_pa_format=paperback).
+
+587. [Barend J. ter Haar. The White Lotus Teachings in Chinese Religious History. Brill, 1992](https://www.degruyterbrill.com/document/isbn/9789004488069/html).
+
+588. [Sébastien Billioud. Reclaiming the Wilderness: Contemporary Dynamics of the Yiguandao. Oxford University Press, 2020](https://doi.org/10.1093/oso/9780197529133.001.0001).

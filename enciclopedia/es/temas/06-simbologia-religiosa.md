@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 9975
+palabras: 10040
 fuentes:
   - "https://academic.oup.com/book/50014/chapter-abstract/422709244"
   - "https://gretil.sub.uni-goettingen.de/gretil.htm"
@@ -591,6 +591,10 @@ fuentes:
   - "https://www.metmuseum.org/art/collection/search/44602"
   - "https://www.byodoin.or.jp/en/learn/architecture/"
   - "https://whc.unesco.org/en/list/1277/"
+  - "https://www.degruyterbrill.com/document/isbn/9789004488069/html"
+  - "https://www.jstor.org/stable/j.ctt1dnnbj9"
+  - "https://mingqing.sinica.edu.tw/conference/2021/files/2021_mingqing_conference_program%20book.pdf#page=235"
+  - "https://www.metmuseum.org/art/collection/search/42711"
 ---
 
 # Simbología religiosa comparada
@@ -1361,6 +1365,10 @@ En el [[budismo-chino|budismo chino]], Avalokiteśvara adquiere la denominación
 
 Los motivos iconográficos del [[tierra-pura|budismo de la Tierra Pura]] comprenden imágenes de Amitābha, sus bodhisattvas acompañantes y representaciones de Sukhāvatī. El raigō japonés representa la recepción de los devotos por Amida y su séquito; los jardines y estanques de Byōdō-in o Hiraizumi traducen motivos religiosos a formas del paisaje. Las imágenes chinas, japonesas y tibetanas tienen historias materiales y convenciones distintas. Las representaciones de un lugar purificado no son descripciones cartográficas ni identifican automáticamente la afiliación institucional de sus donantes. [574, 575, 576, 577, 578]
 
+### El loto y las figuras de salvación en China
+
+La imagen del loto tiene significados muy extendidos en la iconografía budista; no identifica por sí sola a las sociedades llamadas Loto Blanco. Maitreya es el buda futuro de una tradición extensísima, mientras que la Madre no nacida (Wusheng laomu) aparece en determinados textos religiosos chinos posteriores. Su estudio exige separar la descripción del objeto, la fecha, la procedencia y la recepción por comunidades documentadas. [579, 580, 581, 582]
+
 ## Fuentes
 
 - The Metropolitan Museum of Art. [The Art of South and Southeast Asia: A Resource for Educators](https://resources.metmuseum.org/resources/metpublications/pdf/The_Art_of_South_and_Southeast_Asia_A_Resource_for_Educators.pdf). Apartados de iconografía budista.
@@ -1999,3 +2007,11 @@ Los motivos iconográficos del [[tierra-pura|budismo de la Tierra Pura]] compren
 577. [Byōdō-in, Architecture, ficha institucional de la Sala del Fénix](https://www.byodoin.or.jp/en/learn/architecture/).
 
 578. [UNESCO, Hiraizumi – Temples, Gardens and Archaeological Sites Representing the Buddhist Pure Land](https://whc.unesco.org/en/list/1277/).
+
+579. [Barend J. ter Haar. The White Lotus Teachings in Chinese Religious History. Brill, 1992](https://www.degruyterbrill.com/document/isbn/9789004488069/html).
+
+580. [Daniel L. Overmyer. Precious Volumes: An Introduction to Chinese Sectarian Scriptures from the Sixteenth and Seventeenth Centuries. Harvard University Asia Center, 1999](https://www.jstor.org/stable/j.ctt1dnnbj9).
+
+581. [Andrea Kreuzpointner. The goddess Wusheng laomu as an epithet of Xiwangmu? A re-evaluation. Resumen de comunicación, 2021](https://mingqing.sinica.edu.tw/conference/2021/files/2021_mingqing_conference_program%20book.pdf#page=235).
+
+582. [Metropolitan Museum of Art. Catálogo de Maitreya; contexto iconográfico](https://www.metmuseum.org/art/collection/search/42711).

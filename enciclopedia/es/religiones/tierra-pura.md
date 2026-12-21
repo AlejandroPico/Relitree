@@ -1,7 +1,7 @@
 ---
 estado: completo
 fase: E45
-palabras: 10086
+palabras: 10160
 ficha_resumen: {"Ámbito":"Asia oriental, Himalaya y redes internacionales","Cronología":"Raíces indias antiguas; tradiciones chinas y japonesas posteriores","Tipo":"Familia de prácticas y tradiciones Mahāyāna","Figura":"Amitābha / Amitāyus","Meta":"Aspiración a Sukhāvatī y al despertar","Textos":"Sutras extenso, breve y de la contemplación; tratados y comentarios","Escuelas":"Jìngtǔ, Jōdo shū, Jōdo Shinshū, Ji shū y otras","Demografía":"Sin recuento universal por práctica o afiliación"}
 fuentes:
   - "https://doi.org/10.1093/obo/9780195393521-0132"
@@ -29,6 +29,9 @@ fuentes:
   - "https://academic.oup.com/reference/62340/reference-article-abstract/554145433"
   - "https://www.pewresearch.org/religion/2025/06/09/buddhist-population-change/"
   - "https://www.metmuseum.org/art/collection/search/40282"
+  - "https://www.degruyterbrill.com/document/isbn/9789004488069/html"
+  - "https://doi.org/10.1093/obo/9780199920082-0151"
+  - "https://ibc-elibrary.thanhsiang.org/files/private/Buddhism%20in%20China_A%20Historical%20Survey%20by%20Kenneth%20Ch%27en_Compiled%20by%20Boondham.pdf#page=437"
 ---
 # Budismo de la Tierra Pura
 
@@ -454,6 +457,10 @@ La representación de la Tierra Pura en Relitree debe, por tanto, distinguir las
   <figcaption>Qué puede medirse. Las categorías no definen una población exclusiva de Tierra Pura. Esquema original de Relitree.</figcaption>
 </figure>
 
+### Loto Blanco y los antecedentes de asociación budista
+
+La memoria de Huiyuan y la actividad de Mao Ziyuan en época Song ilustran las posibilidades de vida religiosa laica vinculada con la devoción a Amitābha. Sin embargo, la denominación Loto Blanco en documentos posteriores puede responder a otros contextos sociales y religiosos. La ficha [[loto-blanco|Sociedades del Loto Blanco]] explica las diferencias entre asociación devocional, clasificaciones estatales, agrupaciones de salvación y géneros textuales, sin identificar la totalidad de la Tierra Pura con tales categorías. [26, 27, 28, 4]
+
 ## Fuentes
 
 1. [Jeff Wilson, Pure Land Sūtras, Oxford Bibliographies in Buddhism](https://doi.org/10.1093/obo/9780195393521-0132).
@@ -505,3 +512,9 @@ La representación de la Tierra Pura en Relitree debe, por tanto, distinguir las
 24. [Pew Research Center, Buddhist Population Change (2025)](https://www.pewresearch.org/religion/2025/06/09/buddhist-population-change/).
 
 25. [Metropolitan Museum of Art, Buddha Amitabha Descending from his Pure Land, atribución y estudio de inscripción](https://www.metmuseum.org/art/collection/search/40282).
+
+26. [Barend J. ter Haar. The White Lotus Teachings in Chinese Religious History. Brill, 1992](https://www.degruyterbrill.com/document/isbn/9789004488069/html).
+
+27. [Barend J. ter Haar. White Lotus Teachings. Oxford Bibliographies](https://doi.org/10.1093/obo/9780199920082-0151).
+
+28. [Kenneth Ch’en. Buddhism in China: A Historical Survey. Princeton University Press, 1964](https://ibc-elibrary.thanhsiang.org/files/private/Buddhism%20in%20China_A%20Historical%20Survey%20by%20Kenneth%20Ch%27en_Compiled%20by%20Boondham.pdf#page=437).
