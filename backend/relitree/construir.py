@@ -8,6 +8,7 @@ from datetime import date
 from html import escape
 from html.parser import HTMLParser
 from pathlib import Path
+from urllib.parse import unquote, urlsplit
 import markdown
 from . import modelo, trazado, escala
 from .integridad import verificar_sqlite
@@ -266,6 +267,35 @@ def insertar_subarticulos(bd, idioma, carpeta, prefijo, grupo, padre, nombres):
     return total
 
 
+class ImagenesLocales(HTMLParser):
+    """Recoge los medios locales del HTML que se entregará al lector."""
+
+    def __init__(self) -> None:
+        super().__init__(convert_charrefs=True)
+        self.rutas: set[str] = set()
+
+    def handle_starttag(self, tag: str, attrs: list[tuple[str, str | None]]) -> None:
+        if tag != "img":
+            return
+        src = dict(attrs).get("src") or ""
+        if src.startswith("datos/medios/"):
+            self.rutas.add(unquote(urlsplit(src).path.removeprefix("datos/medios/")))
+
+
+def verificar_medios_publicados(bd: sqlite3.Connection, origen: Path, salida: Path) -> None:
+    """Evita publicar figuras cuyo fichero no se copiará a datos/medios."""
+    errores = set()
+    for idioma, identidad, html in bd.execute("SELECT idioma, id, html FROM articulos WHERE html IS NOT NULL"):
+        parser = ImagenesLocales()
+        parser.feed(html)
+        parser.close()
+        for ruta in parser.rutas:
+            if not (origen / ruta).is_file() or not (salida / ruta).is_file():
+                errores.add(f"{idioma}/{identidad}: {ruta}")
+    if errores:
+        raise ValueError("Medios de enciclopedia ausentes en origen o salida: " + " | ".join(sorted(errores)))
+
+
 def main() -> int:
     religiones = modelo.cargar()
     errores = modelo.validar(religiones)
@@ -366,6 +396,7 @@ def main() -> int:
     if invalidos:
         raise ValueError(f"Enlaces de índice sin un artículo de destino: {invalidos}")
     verificar_sqlite(bd, religiones, DIR_ENCICLOPEDIA)
+    verificar_medios_publicados(bd, medios, SALIDA / "medios")
     bd.commit(); bd.execute("VACUUM"); bd.close()
     tmp.replace(bd_ruta)
     print(f"{len(religiones)} religiones, {n_articulos} articulos; lienzo {plano['ancho_total']:.0f}x{escala.ALTO_TOTAL:.0f}; {bd_ruta.relative_to(RAIZ)}")

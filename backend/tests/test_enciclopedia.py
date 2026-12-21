@@ -3,7 +3,7 @@ import sqlite3
 
 import pytest
 
-from relitree.construir import ESQUEMA, a_html, insertar_articulo, metadatos_articulo, palabras_de_cuerpo
+from relitree.construir import ESQUEMA, a_html, insertar_articulo, metadatos_articulo, palabras_de_cuerpo, verificar_medios_publicados
 
 
 def test_indices_y_citas_enlazadas():
@@ -120,3 +120,22 @@ def test_ficha_principal_e18_requiere_extension_y_figuras_distintas(tmp_path):
     articulo = amplio + "\n\n" + fotos + "\n\n## Fuentes\n\n1. Una referencia."
     assert json.loads(metadatos_articulo(cabecera, articulo, ficha))["palabras"] == 10000
     assert json.loads(metadatos_articulo(cabecera, breve, ficha.parent / "tradicion" / "tema.md"))["palabras"] == 5000
+
+
+def test_medios_locales_deben_existir_en_origen_y_publicacion(tmp_path):
+    origen = tmp_path / "enciclopedia" / "medios"
+    salida = tmp_path / "public" / "datos" / "medios"
+    origen.mkdir(parents=True)
+    salida.mkdir(parents=True)
+    with sqlite3.connect(":memory:") as bd:
+        bd.execute("CREATE TABLE articulos (idioma TEXT, id TEXT, html TEXT)")
+        bd.execute("INSERT INTO articulos VALUES (?, ?, ?)", (
+            "es", "bali", '<figure><img src="datos/medios/templo.jpg" alt="Templo"></figure>'
+        ))
+        with pytest.raises(ValueError, match="es/bali: templo.jpg"):
+            verificar_medios_publicados(bd, origen, salida)
+        (origen / "templo.jpg").write_bytes(b"foto")
+        with pytest.raises(ValueError, match="es/bali: templo.jpg"):
+            verificar_medios_publicados(bd, origen, salida)
+        (salida / "templo.jpg").write_bytes(b"foto")
+        verificar_medios_publicados(bd, origen, salida)

@@ -1,5 +1,9 @@
 # Relitree
 
+**Versión 1.8.116**
+
+Corrección de publicación del complemento E40.1: los ocho JPEG se sitúan en `enciclopedia/medios`, la carpeta fuente que la compilación copia a `public/datos/medios`. Se mantiene la ruta pública `datos/medios/` de las figuras. La compilación comprueba que las imágenes locales de los artículos existen tanto en el origen como en la salida. Las dos fichas conservan sus 25.520 palabras de cuerpo, 21 esquemas originales y ocho fotografías. E40: 11/11; E46: 4/12. Siguiente: Zen (E46.3a).
+
 **Versión 1.8.115**
 
 Complemento documental E40.1 cerrado: se incorporan ocho fotografías reales de Wikimedia Commons al repositorio, verificadas y acreditadas con autoría, procedencia, licencia y dimensiones. Hinduismo del Sudeste Asiático: 11.759 palabras de cuerpo, 14 figuras (10 esquemas y 4 fotografías de Mỹ Sơn, Prambanan y Angkor Wat), 29 fuentes. Hinduismo balinés: 13.761 palabras de cuerpo, 15 figuras (11 esquemas y 4 fotografías de Besakih, Tirta Empul, canang sari y Jatiluwih), 33 fuentes. Los textos y las estimaciones previas no cambian. E40 permanece completa (11/11); E46 mantiene cuatro de doce entradas completas. Siguiente: Zen (E46.3a).
