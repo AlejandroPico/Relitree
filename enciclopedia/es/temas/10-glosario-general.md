@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 10425
+palabras: 10483
 fuentes:
   - "https://fid4sa-repository.ub.uni-heidelberg.de/110/1/VedicCanon_1997.pdf"
   - "https://vedicheritage.gov.in/introduction/"
@@ -709,6 +709,12 @@ fuentes:
   - "https://jokb.org/bbs/content.php?co_id=103020"
   - "https://jokb.org/bbs/content.php?co_id=3050"
   - "https://encyclopediaofbuddhism.org/wiki/Nine_Mountains_school_of_Seon"
+  - "https://wonbuddhism.org/teachings/"
+  - "https://wonbuddhism.org/the-fourfold-grace/"
+  - "https://wonbuddhism.org/the-four-great-principles/"
+  - "https://wonbuddhism.org/practices/"
+  - "https://static1.squarespace.com/static/56f6b50122482e2318747de7/t/577c55a6cd0f68144d28f7a8/1467766189018/the%2BScriptures%2Bof%2BWon%2BBuddhism.pdf"
+  - "https://www.cesnur.org/2011/dan-baker.pdf"
 ---
 
 # Glosario general
@@ -1649,6 +1655,10 @@ Sấm Giảng Thi Văn: corpus de enseñanzas y composiciones poéticas atribuid
 
 **Seon:** lectura coreana de 禪, tradición emparentada con Chan. **Ganhwa seon:** investigación meditativa de una expresión crítica o hwadu, relacionada con el huatou chino. **Gusan seonmun:** Nueve Escuelas de Montaña. **Jogye:** orden budista coreana que reconoce el patrimonio de esos linajes. La ficha [[seon|Seon]] desarrolla las diferencias de sentido histórico e institucional. [687, 688, 689, 690]
 
+### Vocabulario del budismo won
+
+**Il-Won-Sang:** imagen circular del dharmakāya y modelo de vida religiosa. **Cuatro Gracias:** relaciones de dependencia del cielo y tierra, padres, demás seres y leyes. **Triple Estudio:** cultivo de la mente, investigación y elección en la acción. **Kyodang:** establecimiento de enseñanza de [[won|Won]]. No deben confundirse las Cuatro Gracias con los Cuatro Principios Esenciales o los Cuatro Grandes Principios. [691, 692, 693, 694, 695, 696]
+
 ## Fuentes
 
 - Relitree. [Guía para agentes y colaboradores](https://github.com/AlejandroPico/Relitree/blob/main/agentes.md).
@@ -2428,3 +2438,15 @@ Sấm Giảng Thi Văn: corpus de enseñanzas y composiciones poéticas atribuid
 689. [Jogye Order, Ganhwa Seon of Korean Buddhism](https://jokb.org/bbs/content.php?co_id=3050).
 
 690. [Princeton Dictionary of Buddhism, referencia a las Nueve Montañas, Encyclopedia of Buddhism](https://encyclopediaofbuddhism.org/wiki/Nine_Mountains_school_of_Seon).
+
+691. [Won Buddhism, Teachings (doctrina del Il-Won)](https://wonbuddhism.org/teachings/).
+
+692. [Won Buddhism, The Fourfold Grace](https://wonbuddhism.org/the-fourfold-grace/).
+
+693. [Won Buddhism, The Four Great Principles](https://wonbuddhism.org/the-four-great-principles/).
+
+694. [Won Buddhism, Practices](https://wonbuddhism.org/practices/).
+
+695. [The Scriptures of Won Buddhism, traducción institucional de los textos (edición digital)](https://static1.squarespace.com/static/56f6b50122482e2318747de7/t/577c55a6cd0f68144d28f7a8/1467766189018/the%2BScriptures%2Bof%2BWon%2BBuddhism.pdf).
+
+696. [Donald Baker, Won Buddhism as a Korean New Religion, ponencia CESNUR (2011)](https://www.cesnur.org/2011/dan-baker.pdf).

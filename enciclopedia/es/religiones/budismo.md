@@ -1,7 +1,7 @@
 ---
 estado: completo
 fase: E42
-palabras: 18477
+palabras: 18553
 titulo_indice: Budismo
 ficha_resumen: {"Cronología":"Desde aproximadamente 450 a. C.; actividad de Gautama","Origen":"Norte del subcontinente indio; medio shramánico","Enseñanzas":"Cuatro nobles verdades, sendero óctuple, karma, no-yo y liberación","Textos":"Canon pali, colecciones chinas y tibetanas, sutras y tratados","Tradiciones":"Theravada, mahayana y vajrayana; linajes y escuelas diversos","Comunidades":"Sangha monástica y laica; redes internacionales","Población":"324 millones de afiliados estimados en 2020 (Pew, 2025)"}
 fuentes:
@@ -132,6 +132,8 @@ fuentes:
   - "https://plato.stanford.edu/entries/korean-buddhism/"
   - "https://jokb.org/bbs/content.php?co_id=103020"
   - "https://www.mods.go.kr/boardDownload.es?bid=203&list_no=448072&seq=1#page=46"
+  - "https://uhpress.hawaii.edu/title/the-scriptures-of-won-buddhism-a-translation-of-wonbulgyo-kyojon-with-introduction/"
+  - "https://data.un.org/Data.aspx?d=POP&f=tableCode%3A28%3BcountryCode%3A410"
 ---
 
 # Budismo
@@ -860,6 +862,10 @@ La ficha [[buu-son|Bửu Sơn Kỳ Hương]] desarrolla una tradición surgida e
 
 La recepción coreana de Chan durante Silla tardía dio lugar a las Nueve Montañas. [[seon|Seon]] desarrolló instituciones diferenciadas, entre ellas la moderna orden Jogye, y formas de síntesis doctrinal como la de Jinul (1158–1210). La investigación de hwadu comparte antecedentes chinos; la formación incluye también escrituras y disciplinas comunitarias. El censo surcoreano de 2025 ofrece 5,184 millones de personas en la categoría de budismo general, sin separar Seon; distingue la afiliación a Won. [125, 126, 127]
 
+### Won: reforma moderna y comunidad con canon propio
+
+[[won|Budismo won]] surgió en Corea en 1916 con la actividad de Sotaesan y consolidó una organización propia tras fundarse la sociedad de investigación del Dharma en 1924. Su Il-Won-Sang, el Triple Estudio y las Cuatro Gracias se relacionan con el patrimonio budista, pero tienen una elaboración característica. El canon de 1943 fue reelaborado en 1962. Los censos surcoreanos registran 84.141 afiliados en 2015 y 84.373 en 2025, en una categoría distinta de budismo general. [125, 128, 127, 129]
+
 ## Fuentes
 
 1. [Rupert Gethin, The Foundations of Buddhism (Oxford, 1998), referencia bibliográfica Stanford](https://buddhiststudies.stanford.edu/book-3).
@@ -1051,3 +1057,7 @@ La recepción coreana de Chan durante Silla tardía dio lugar a las Nueve Monta�
 126. [Jogye Order, The Jogye Order of Korean Buddhism (historia institucional)](https://jokb.org/bbs/content.php?co_id=103020).
 
 127. [Ministry of Data and Statistics, censo de población y vivienda de 2025, tablas 31–32 y anexos de religión (publicado en 2026)](https://www.mods.go.kr/boardDownload.es?bid=203&list_no=448072&seq=1#page=46).
+
+128. [Bongkil Chung, The Scriptures of Won Buddhism: A Translation of Wonbulgyo kyojon with Introduction, University of Hawaiʻi Press](https://uhpress.hawaii.edu/title/the-scriptures-of-won-buddhism-a-translation-of-wonbulgyo-kyojon-with-introduction/).
+
+129. [United Nations Statistics Division, Population by religion: Republic of Korea, censo de 2015](https://data.un.org/Data.aspx?d=POP&f=tableCode%3A28%3BcountryCode%3A410).

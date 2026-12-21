@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 10091
+palabras: 10157
 fuentes:
   - "https://www.pewresearch.org/religion/2025/06/09/hindu-population-change/"
   - "https://pluralism.org/hinduism"
@@ -611,6 +611,7 @@ fuentes:
   - "https://cms.religion.vn/upload/documents/29_08_2023/dowload-2023-08-29-17-19-06.pdf"
   - "https://tongdieutradanso.vn/uploads/data/6/files/files/Population%20and%20Housing%20Census%202019_final%20report.pdf#page=162"
   - "https://www.mods.go.kr/boardDownload.es?bid=203&list_no=448072&seq=1#page=46"
+  - "https://data.un.org/Data.aspx?d=POP&f=tableCode%3A28%3BcountryCode%3A410"
 ---
 
 # Mapa religioso actual: demografía y tendencias
@@ -1387,6 +1388,10 @@ La tabla censal de 2019 registra 983.079 personas en la categoría de Hòa Hảo
 
 En el censo muestral surcoreano de 2025, publicado en 2026, 5,184 millones de personas (10,5 %) se identifican con el budismo general, 84.373 (aproximadamente 0,2 %) con Won y 65,2 % no declaran religión. Esta fuente no permite estimar separadamente [[seon|Seon]], Jogye o los participantes regulares de retiros. La encuesta de adultos de Pew publicada en 2024 utiliza un marco distinto, por lo que su 14 % de budistas no es directamente equivalente. [594, 590]
 
+### Won: categoría censal específica y límites comparativos
+
+Para [[won|Won]], la recopilación de Naciones Unidas registra 84.141 personas en el censo surcoreano de 2015. El censo muestral de 2025 publicado en 2026 registra 84.373 declarantes (aproximadamente 0,2 %). La escasa diferencia no permite inferir un crecimiento preciso, un total mundial ni el número de miembros de un registro interno de la orden. Los datos no deben intercambiarse con la categoría budismo general. [594, 595]
+
 ## Fuentes
 
 - Conrad Hackett y colaboradores. [How the Global Religious Landscape Changed From 2010 to 2020](https://www.pewresearch.org/religion/2025/06/09/how-the-global-religious-landscape-changed-from-2010-to-2020/). Pew Research Center, 2025.
@@ -2041,3 +2046,5 @@ En el censo muestral surcoreano de 2025, publicado en 2026, 5,184 millones de pe
 593. [General Statistics Office, Completed Results of the 2019 Viet Nam Population and Housing Census, tabla de población por religión y residencia](https://tongdieutradanso.vn/uploads/data/6/files/files/Population%20and%20Housing%20Census%202019_final%20report.pdf#page=162).
 
 594. [Ministry of Data and Statistics, censo de población y vivienda de 2025, tablas 31–32 y anexos de religión (publicado en 2026)](https://www.mods.go.kr/boardDownload.es?bid=203&list_no=448072&seq=1#page=46).
+
+595. [United Nations Statistics Division, Population by religion: Republic of Korea, censo de 2015](https://data.un.org/Data.aspx?d=POP&f=tableCode%3A28%3BcountryCode%3A410).

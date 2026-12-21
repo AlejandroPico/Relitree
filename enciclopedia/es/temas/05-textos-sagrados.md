@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 10919
+palabras: 10977
 fuentes:
   - "https://obnb.uk/p16707532-the-rigveda-the-earliest-religious-poetry-of-india"
   - "https://fid4sa-repository.ub.uni-heidelberg.de/110/1/VedicCanon_1997.pdf"
@@ -660,6 +660,9 @@ fuentes:
   - "https://uhpress.hawaii.edu/title/numinous-awareness-is-never-dark-the-korean-buddhist-master-chinuls-excerpts-on-zen-practice/"
   - "https://www.unesco.org/en/memory-world/printing-woodblocks-tripitaka-koreana-and-miscellaneous-buddhist-scriptures"
   - "https://www.unesco.org/en/memory-world/baegun-hwasang-chorok-buljo-jikji-simche-yojeol-volii-second-volume-anthology-great-buddhist-priests"
+  - "https://uhpress.hawaii.edu/title/the-scriptures-of-won-buddhism-a-translation-of-wonbulgyo-kyojon-with-introduction/"
+  - "https://static1.squarespace.com/static/56f6b50122482e2318747de7/t/577c55a6cd0f68144d28f7a8/1467766189018/the%2BScriptures%2Bof%2BWon%2BBuddhism.pdf"
+  - "https://mitpressbookstore.mit.edu/book/9781438440231"
 ---
 
 # Textos sagrados del mundo comparados
@@ -1490,6 +1493,10 @@ El corpus de seis libros Sấm Giảng Thi Văn atribuido a Huỳnh Phú Sổ (1
 
 En [[seon|Seon]] la enseñanza directa de la mente coexiste con una extensa cultura textual. El volumen Jikji impreso con tipos metálicos en 1377 es una antología meditativa; la Tripitaka Koreana contiene una colección canónica grabada en madera. Los tratados de Jinul elaboran la relación entre el estudio doctrinal y la práctica. Son géneros y soportes que no deben identificarse como un único canon exclusivo de Seon. [645, 646, 647]
 
+### Won: canon moderno y redacción posterior
+
+[[won|Won]] dispone de un canon propio: el Pulgyo chŏngjŏn publicado en 1943 fue reelaborado en la edición de 1962. El Libro Principal sistematiza la doctrina y la práctica; la Escritura del Fundador recoge discursos y episodios atribuidos a Sotaesan. Las ediciones y la literatura de Chongsan permiten examinar la evolución de la comunidad después del periodo de fundación. [648, 649, 650]
+
 ## Fuentes
 
 - UNESCO. [Tradition of Vedic chanting](https://ich.unesco.org/en/RL/vedic-chanting-00062).
@@ -2220,3 +2227,9 @@ En [[seon|Seon]] la enseñanza directa de la mente coexiste con una extensa cult
 646. [UNESCO, Printing Woodblocks of the Tripitaka Koreana](https://www.unesco.org/en/memory-world/printing-woodblocks-tripitaka-koreana-and-miscellaneous-buddhist-scriptures).
 
 647. [UNESCO, Jikji, registro Memoria del Mundo](https://www.unesco.org/en/memory-world/baegun-hwasang-chorok-buljo-jikji-simche-yojeol-volii-second-volume-anthology-great-buddhist-priests).
+
+648. [Bongkil Chung, The Scriptures of Won Buddhism: A Translation of Wonbulgyo kyojon with Introduction, University of Hawaiʻi Press](https://uhpress.hawaii.edu/title/the-scriptures-of-won-buddhism-a-translation-of-wonbulgyo-kyojon-with-introduction/).
+
+649. [The Scriptures of Won Buddhism, traducción institucional de los textos (edición digital)](https://static1.squarespace.com/static/56f6b50122482e2318747de7/t/577c55a6cd0f68144d28f7a8/1467766189018/the%2BScriptures%2Bof%2BWon%2BBuddhism.pdf).
+
+650. [Bongkil Chung, The Dharma Master Chongsan of Won Buddhism: Analects and Writings, SUNY Press](https://mitpressbookstore.mit.edu/book/9781438440231).

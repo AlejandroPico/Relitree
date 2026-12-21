@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 10438
+palabras: 10504
 fuentes:
   - "https://fid4sa-repository.ub.uni-heidelberg.de/110/1/VedicCanon_1997.pdf"
   - "https://ich.unesco.org/en/RL/vedic-chanting-00062"
@@ -765,6 +765,11 @@ fuentes:
   - "https://jokb.org/bbs/content.php?co_id=103020"
   - "https://onlinelibrary.wiley.com/doi/10.1002/9781118610398.ch23"
   - "https://www.cambridge.org/core/books/buddhism-and-comparative-constitutional-law/buddhist-constitutional-battlegrounds/BFCA5F107D4F7C653E187BE51C8CC267"
+  - "https://uhpress.hawaii.edu/title/the-scriptures-of-won-buddhism-a-translation-of-wonbulgyo-kyojon-with-introduction/"
+  - "https://escholarship.org/uc/item/0fn7757j"
+  - "https://www.accesson.kr/kj/v.65/4/74/58105"
+  - "https://hub.won.or.kr/dictionary/view/2971"
+  - "https://www.mdpi.com/2077-1444/14/5/637"
 ---
 
 # Historia del estudio de las religiones
@@ -1574,6 +1579,10 @@ La fundación de Hòa Hảo en 1939 y la muerte de Huỳnh Phú Sổ en 1947 se 
 ### Seon: linajes de montaña y transformación institucional
 
 La investigación de [[seon|Seon]] confronta testimonios de transmisión de las Nueve Montañas, obras de Jinul y vestigios de monasterios. La formación de la orden Jogye contemporánea responde también a los procesos coloniales y poscoloniales, incluidos los conflictos en torno al celibato y la vida monástica. La memoria espiritual de un linaje no constituye una cronología jurídica de la orden. [743, 744, 745, 746]
+
+### Won: formación de una comunidad moderna
+
+El estudio de [[won|Won]] contextualiza la actividad de Sotaesan durante el periodo colonial, la historia de la Sociedad de Investigación del Dharma (1924), el canon de 1943 y la reorganización de posguerra en 1947–1948. Las investigaciones de la primera generación de mujeres en la comunidad aportan información sobre el programa de educación y derechos, que se debe distinguir de las experiencias individuales de cada participante. [747, 748, 749, 750, 751]
 
 ## Fuentes
 
@@ -2415,3 +2424,13 @@ La investigación de [[seon|Seon]] confronta testimonios de transmisión de las 
 745. [Buddhism in Modern Korea, en A Companion to Buddhist Studies](https://onlinelibrary.wiley.com/doi/10.1002/9781118610398.ch23).
 
 746. [Buddhist Constitutional Battlegrounds, Cambridge University Press](https://www.cambridge.org/core/books/buddhism-and-comparative-constitutional-law/buddhist-constitutional-battlegrounds/BFCA5F107D4F7C653E187BE51C8CC267).
+
+747. [Bongkil Chung, The Scriptures of Won Buddhism: A Translation of Wonbulgyo kyojon with Introduction, University of Hawaiʻi Press](https://uhpress.hawaii.edu/title/the-scriptures-of-won-buddhism-a-translation-of-wonbulgyo-kyojon-with-introduction/).
+
+748. [Making a ‘Congregation of a Thousand Buddhas and a Million Bodhisattvas’: The Formation of Wŏn Buddhism, University of California](https://escholarship.org/uc/item/0fn7757j).
+
+749. [The Transformation of Buddhist Thought and Religious Modernity in Early 20th-Century Korea: The Case of Won Buddhism, Korea Journal](https://www.accesson.kr/kj/v.65/4/74/58105).
+
+750. [원불교 교명의 변천, Diccionario de Won Buddhism (evolución del nombre)](https://hub.won.or.kr/dictionary/view/2971).
+
+751. [Female Practitioners’ Religious Lives: The First Generation of Female Wŏn Buddhist Clerics, Religions (2023)](https://www.mdpi.com/2077-1444/14/5/637).

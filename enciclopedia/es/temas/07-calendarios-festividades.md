@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 9885
+palabras: 9952
 fuentes:
   - "https://books.google.com/books?vid=ISBN0521438780"
   - "https://academic.oup.com/book/36659"
@@ -537,6 +537,9 @@ fuentes:
   - "https://indochine.uqam.ca/en/historical-dictionary/652-hunh-phu-s-19201947.html"
   - "https://jokb.org/bbs/content.php?co_id=3040"
   - "https://ich.unesco.org/en/RL/yeondeunghoe-lantern-lighting-festival-in-the-republic-of-korea-00882"
+  - "https://wonbuddhism.org/sotaesan/"
+  - "https://daegak.won.or.kr/about"
+  - "https://wondharmacenter.org/spiritual-thanksgiving-service-2/"
 ---
 
 # Calendarios y festividades del mundo
@@ -1339,6 +1342,10 @@ El aniversario de la fundación de Hòa Hảo se conmemora el día 18 del quinto
 
 En Corea el nacimiento de Gautama se celebra en torno al octavo día del cuarto mes lunar, con la fiesta de faroles Yeondeunghoe, reconocida por UNESCO en 2020. Los retiros de verano e invierno de comunidades [[seon|Seon]] tienen una función formativa distinta de las celebraciones colectivas y devocionales; sus convocatorias dependen de la institución. [525, 526]
 
+### Won: conmemoraciones de la comunidad
+
+[[won|Won]] celebra el 28 de abril la experiencia fundacional de Sotaesan en 1916. La era de Won comienza ese mismo año; en 2026 se celebra el año 111. El 1 de junio de 1943 corresponde a la muerte del fundador y el 1 de diciembre figura como fecha de acción de gracias espiritual y recuerdo de personas fallecidas. Los centros programan sus reuniones según las circunstancias locales. [527, 528, 529]
+
 ## Fuentes
 
 - U.S. Naval Observatory. [Introduction to Calendars](https://aa.usno.navy.mil/faq/calendars).
@@ -1928,3 +1935,9 @@ En Corea el nacimiento de Gautama se celebra en torno al octavo día del cuarto 
 525. [Jogye Order, Course of Practice at Seon Center](https://jokb.org/bbs/content.php?co_id=3040).
 
 526. [UNESCO, Yeondeunghoe, lantern lighting festival](https://ich.unesco.org/en/RL/yeondeunghoe-lantern-lighting-festival-in-the-republic-of-korea-00882).
+
+527. [Won Buddhism, Sotaesan (biografía institucional)](https://wonbuddhism.org/sotaesan/).
+
+528. [Won Buddhism, Great Enlightenment Day, 28 de abril (fuente institucional coreana)](https://daegak.won.or.kr/about).
+
+529. [Won Dharma Center, Spiritual Thanksgiving Service](https://wondharmacenter.org/spiritual-thanksgiving-service-2/).

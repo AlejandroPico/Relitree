@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 10351
+palabras: 10409
 fuentes:
   - "https://academic.oup.com/book/50014/chapter-abstract/422709244"
   - "https://gretil.sub.uni-goettingen.de/gretil.htm"
@@ -609,6 +609,9 @@ fuentes:
   - "https://vnforb.org/wp-content/uploads/sites/5/2024/04/HOAHAO-BUDDHISM-by-NGUYEN-LONG-THANH-NAM.pdf"
   - "https://jokb.org/bbs/content.php?co_id=3050"
   - "https://www.jokb.org/bbs/content.php?co_id=202030"
+  - "https://plato.stanford.edu/entries/korean-buddhism/"
+  - "https://wonbuddhism.org/teachings/"
+  - "https://static1.squarespace.com/static/56f6b50122482e2318747de7/t/577c55a6cd0f68144d28f7a8/1467766189018/the%2BScriptures%2Bof%2BWon%2BBuddhism.pdf"
 ---
 
 # Simbología religiosa comparada
@@ -1403,6 +1406,10 @@ La tela parda o trần dà de Hòa Hảo se integra en una práctica doméstica 
 
 Los monasterios de [[seon|Seon]] comparten símbolos budistas como la rueda del Dharma y el loto, junto a referencias de transmisión y ceremonias de memoria. El nombre Jogye remite a Caoxi, asociado a Huineng. La representación de los Tres Tesoros se vincula asimismo a Tongdosa, Haeinsa y Songgwangsa; no son emblemas privativos de un solo linaje de meditación. [595, 596]
 
+### Won y el círculo Il-Won-Sang
+
+El símbolo central del [[won|budismo won]] es el Il-Won-Sang, círculo que representa el dharmakāya y sirve como objeto de fe y modelo de práctica. Su uso destacado en el altar no equivale a negar a Gautama como maestro de la tradición. La coincidencia visual con otros círculos budistas y no budistas no prueba que posean una identidad doctrinal. [597, 598, 599]
+
 ## Fuentes
 
 - The Metropolitan Museum of Art. [The Art of South and Southeast Asia: A Resource for Educators](https://resources.metmuseum.org/resources/metpublications/pdf/The_Art_of_South_and_Southeast_Asia_A_Resource_for_Educators.pdf). Apartados de iconografía budista.
@@ -2077,3 +2084,9 @@ Los monasterios de [[seon|Seon]] comparten símbolos budistas como la rueda del 
 595. [Jogye Order, Ganhwa Seon of Korean Buddhism](https://jokb.org/bbs/content.php?co_id=3050).
 
 596. [Jogye Order, Three Jewel Temples](https://www.jokb.org/bbs/content.php?co_id=202030).
+
+597. [Korean Buddhism, Stanford Encyclopedia of Philosophy, apartado sobre Won Buddhism](https://plato.stanford.edu/entries/korean-buddhism/).
+
+598. [Won Buddhism, Teachings (doctrina del Il-Won)](https://wonbuddhism.org/teachings/).
+
+599. [The Scriptures of Won Buddhism, traducción institucional de los textos (edición digital)](https://static1.squarespace.com/static/56f6b50122482e2318747de7/t/577c55a6cd0f68144d28f7a8/1467766189018/the%2BScriptures%2Bof%2BWon%2BBuddhism.pdf).

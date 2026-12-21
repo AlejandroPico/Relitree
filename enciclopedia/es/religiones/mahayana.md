@@ -1,7 +1,7 @@
 ---
 estado: completo
 fase: E45
-palabras: 10702
+palabras: 10756
 ficha_resumen: {"Ámbito":"India histórica, Asia oriental, Himalaya y redes internacionales","Cronología":"Documentación desde los primeros siglos de nuestra era","Tipo":"Familia de tradiciones budistas","Ideal":"Camino del bodhisattva y aspiración a la budeidad","Textos":"Sutras mahayana, tratados y comentarios","Filosofías":"Madhyamaka, Yogācāra y desarrollos regionales","Demografía":"Sin recuento universal desglosado por escuela"}
 fuentes:
   - "https://doi.org/10.1093/obo/9780195393521-0145"
@@ -57,6 +57,8 @@ fuentes:
   - "https://plato.stanford.edu/entries/korean-buddhism/"
   - "https://uhpress.hawaii.edu/title/numinous-awareness-is-never-dark-the-korean-buddhist-master-chinuls-excerpts-on-zen-practice/"
   - "https://www.mods.go.kr/boardDownload.es?bid=203&list_no=448072&seq=1#page=46"
+  - "https://uhpress.hawaii.edu/title/the-scriptures-of-won-buddhism-a-translation-of-wonbulgyo-kyojon-with-introduction/"
+  - "https://onlinelibrary.wiley.com/doi/10.1111/j.1540-6253.1988.tb00606.x"
 ---
 # Budismo mahayana
 
@@ -483,6 +485,10 @@ La tradición [[hoa-hao|Hòa Hảo]] se vincula a la historia devocional y refor
 
 [[seon|Seon]] implantó linajes meditativos en la península coreana desde Silla tardía, y Jinul elaboró una síntesis del cultivo de la mente que dialogaba con el pensamiento Hwaeom. El patronazgo, la disciplina, la lectura de sutras y la formación contemplativa coexistieron en monasterios coreanos. Las cifras de budistas de Corea del Sur no proporcionan un desglose por orden o práctica específica. [51, 52, 53]
 
+### Won: reforma budista de Corea en el siglo XX
+
+[[won|Won]] reelabora las nociones de dharmakāya, naturaleza búdica y responsabilidad hacia todos los seres mediante el símbolo Il-Won-Sang y un sistema de gratitud, estudio y acción. La doctrina de Sotaesan posee un corpus propio cuya primera edición se publicó en 1943; sus instituciones no se identifican con las de los linajes clásicos de meditación. [51, 54, 55]
+
 ## Fuentes
 
 1. [David Drewes, Early Mahayana, Oxford Bibliographies in Buddhism](https://doi.org/10.1093/obo/9780195393521-0145).
@@ -590,3 +596,7 @@ La tradición [[hoa-hao|Hòa Hảo]] se vincula a la historia devocional y refor
 52. [Robert E. Buswell Jr., Numinous Awareness Is Never Dark: The Korean Buddhist Master Chinul’s Excerpts on Zen Practice, University of Hawaiʻi Press](https://uhpress.hawaii.edu/title/numinous-awareness-is-never-dark-the-korean-buddhist-master-chinuls-excerpts-on-zen-practice/).
 
 53. [Ministry of Data and Statistics, censo de población y vivienda de 2025, tablas 31–32 y anexos de religión (publicado en 2026)](https://www.mods.go.kr/boardDownload.es?bid=203&list_no=448072&seq=1#page=46).
+
+54. [Bongkil Chung, The Scriptures of Won Buddhism: A Translation of Wonbulgyo kyojon with Introduction, University of Hawaiʻi Press](https://uhpress.hawaii.edu/title/the-scriptures-of-won-buddhism-a-translation-of-wonbulgyo-kyojon-with-introduction/).
+
+55. [Bongkil Chung, Won Buddhism: A Synthesis of the Moral Systems of Confucianism and Buddhism](https://onlinelibrary.wiley.com/doi/10.1111/j.1540-6253.1988.tb00606.x).

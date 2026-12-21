@@ -1,7 +1,7 @@
 ---
 estado: completo
 fase: E46
-palabras: 10776
+palabras: 10855
 ficha_resumen: {"Ámbito":"Península coreana y redes internacionales","Cronología":"Implantación en Silla tardía, siglos VII–IX; Nueve Montañas; síntesis de Goryeo","Figuras":"Doui, Jinul (1158–1210), Taego Bou, Gyeongheo, Seongcheol","Doctrina":"Naturaleza búdica; despertar súbito y cultivo gradual (Jinul); samādhi y prajñā","Práctica":"Ganhwa seon, investigación del hwadu, disciplina, sutras y culto","Instituciones":"Jogye, Taego y otros linajes y centros","Demografía":"Sin desglose fiable de Seon; censo surcoreano 2025: budismo general 5,184 millones (10,5 %)"}
 fuentes:
   - "https://plato.stanford.edu/entries/korean-buddhism/"
@@ -34,6 +34,7 @@ fuentes:
   - "https://www.jokb.org/bbs/content.php?co_id=1020"
   - "https://encyclopediaofbuddhism.org/wiki/Nine_Mountains_school_of_Seon"
   - "https://2021-2025.state.gov/wp-content/uploads/2024/04/547499-KOREA-DEM-REP-2023-INTERNATIONAL-RELIGIOUS-FREEDOM-REPORT.pdf"
+  - "https://uhpress.hawaii.edu/title/the-scriptures-of-won-buddhism-a-translation-of-wonbulgyo-kyojon-with-introduction/"
 ---
 # Budismo coreano (seon)
 
@@ -441,6 +442,10 @@ El [[won|budismo won]] surgió en Corea en el siglo XX con un programa de renova
 
 Por último, seon y las demás tradiciones del budismo de Corea ofrecen un ejemplo de cómo una religión establece vínculos entre transmisión de textos, ejercicio contemplativo, trabajo cotidiano, instituciones de enseñanza y celebraciones. El análisis histórico no verifica ni refuta por sí mismo la verdad de una experiencia espiritual proclamada por un autor. Sí permite reconocer las condiciones en las que se transmite el relato, el papel que desempeña en la comunidad y los testimonios que pueden corroborar fechas, lugares y acciones. En ese marco, las memorias religiosas, las fuentes arqueológicas, los datos estadísticos y los estudios filosóficos se complementan sin ser intercambiables.
 
+### Won y la diferenciación institucional y doctrinal
+
+La historia de [[won|Won]] parte del despertar atribuido a Sotaesan en 1916 y de su posterior estudio de textos budistas. El fundador no recibió formación monástica formal en un linaje seon; su movimiento desarrolla una doctrina, un programa de práctica cotidiana y una organización independientes. En la tabla censal de 2025 Won registra 84.373 declarantes por separado del budismo general; no se debe deducir de esa cifra el número de miembros de Jogye ni la población de Seon. [1, 31, 23]
+
 ## Fuentes
 
 1. [Korean Buddhism, Stanford Encyclopedia of Philosophy](https://plato.stanford.edu/entries/korean-buddhism/).
@@ -502,3 +507,5 @@ Por último, seon y las demás tradiciones del budismo de Corea ofrecen un ejemp
 29. [Princeton Dictionary of Buddhism, referencia a las Nueve Montañas, Encyclopedia of Buddhism](https://encyclopediaofbuddhism.org/wiki/Nine_Mountains_school_of_Seon).
 
 30. [US Department of State, 2023 International Religious Freedom Report: DPRK](https://2021-2025.state.gov/wp-content/uploads/2024/04/547499-KOREA-DEM-REP-2023-INTERNATIONAL-RELIGIOUS-FREEDOM-REPORT.pdf).
+
+31. [Bongkil Chung, The Scriptures of Won Buddhism: A Translation of Wonbulgyo kyojon with Introduction, University of Hawaiʻi Press](https://uhpress.hawaii.edu/title/the-scriptures-of-won-buddhism-a-translation-of-wonbulgyo-kyojon-with-introduction/).
