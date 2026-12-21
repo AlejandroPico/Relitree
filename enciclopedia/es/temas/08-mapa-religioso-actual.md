@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 8926
+palabras: 9052
 fuentes:
   - "https://www.pewresearch.org/religion/2025/06/09/hindu-population-change/"
   - "https://pluralism.org/hinduism"
@@ -585,6 +585,8 @@ fuentes:
   - "https://scholar.84000.co/authority/entity-46815"
   - "https://scholar.84000.co/article/discipline"
   - "https://whc.unesco.org/en/list/140/"
+  - "https://doi.org/10.1093/acrefore/9780199340378.013.968"
+  - "https://lib.ncdd.gov.kh/storage/app/public/library_backend/CAT_21463_1/2005-Buddhism-en.pdf"
 ---
 
 # Mapa religioso actual: demografía y tendencias
@@ -1305,6 +1307,10 @@ El censo de India de 2011 registra alrededor de 4,45 millones de jainistas en su
 
 La fórmula tradicional de las dieciocho escuelas no ofrece un censo. Los testimonios doxográficos conocen numerosas denominaciones y los peregrinos registraron comunidades en etapas concretas; las cifras históricas de monásticos no son estadísticas de afiliación actual. [[sarvastivada|Sarvāstivāda]] conserva una gran herencia textual, sin una población moderna independiente que pueda estimarse por separado. El código Mūlasarvāstivāda en el budismo tibetano no identifica toda su filosofía con la antigua escuela; tampoco la ordenación Dharmaguptaka convierte a todos los budistas de Asia oriental en miembros de una institución india antigua. [[gandhara|Gandhara]] es un ámbito regional de múltiples tradiciones, no una categoría demográfica contemporánea. Se mantienen los datos mundiales agregados del tema. [565, 566, 567, 568]
 
+### Distribución del Theravāda y límites de las cifras
+
+Las principales concentraciones históricas de [[theravada|Theravāda]] están en Sri Lanka y en [[theravada-sea|el Sudeste Asiático continental]], especialmente Tailandia, Myanmar, Camboya y Laos; existen comunidades de tradición pali entre los jemeres del sur de Vietnam y en otros países. Los estudios comparativos de afiliación budista nacional no siempre identifican escuelas o linajes, de modo que no deben interpretarse automáticamente como recuentos específicos de Theravāda. Tampoco se pueden sumar los fieles de las ramas del árbol a la cifra de su matriz sin riesgo de doble contabilidad. Distinguir estimaciones estadísticas para 2020 de la fecha de publicación de Pew en 2025, censos de población, pertenencia monástica formal y participación ritual. La emigración y los centros de meditación introducen afiliaciones y redes que exceden los límites de los Estados. [548, 569, 570]
+
 ## Fuentes
 
 - Conrad Hackett y colaboradores. [How the Global Religious Landscape Changed From 2010 to 2020](https://www.pewresearch.org/religion/2025/06/09/how-the-global-religious-landscape-changed-from-2010-to-2020/). Pew Research Center, 2025.
@@ -1907,3 +1913,7 @@ La fórmula tradicional de las dieciocho escuelas no ofrece un censo. Los testim
 566. [84000, mūlasarvāstivāda: nota sobre la identificación histórica del linaje.](https://scholar.84000.co/authority/entity-46815).
 567. [84000, Discipline: Vinaya del Kangyur y tradiciones de ordenación.](https://scholar.84000.co/article/discipline).
 568. [UNESCO, Buddhist Ruins of Takht-i-Bahi and Neighbouring City Remains at Sahr-i-Bahlol, n.º 140.](https://whc.unesco.org/en/list/140/).
+
+569. [Mavis L. Fenn, Global Theravada Buddhism: Asian Foundations, Oxford Research Encyclopedia of Religion (2022).](https://doi.org/10.1093/acrefore/9780199340378.013.968).
+
+570. [Ian Harris, Cambodian Buddhism: History and Practice (2005).](https://lib.ncdd.gov.kh/storage/app/public/library_backend/CAT_21463_1/2005-Buddhism-en.pdf).

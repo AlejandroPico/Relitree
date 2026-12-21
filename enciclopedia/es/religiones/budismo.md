@@ -1,7 +1,7 @@
 ---
 estado: completo
 fase: E42
-palabras: 17145
+palabras: 17292
 titulo_indice: Budismo
 ficha_resumen: {"Cronología":"Desde aproximadamente 450 a. C.; actividad de Gautama","Origen":"Norte del subcontinente indio; medio shramánico","Enseñanzas":"Cuatro nobles verdades, sendero óctuple, karma, no-yo y liberación","Textos":"Canon pali, colecciones chinas y tibetanas, sutras y tratados","Tradiciones":"Theravada, mahayana y vajrayana; linajes y escuelas diversos","Comunidades":"Sangha monástica y laica; redes internacionales","Población":"324 millones de afiliados estimados en 2020 (Pew, 2025)"}
 fuentes:
@@ -70,6 +70,10 @@ fuentes:
   - "https://doi.org/10.1093/acrefore/9780199340378.013.682"
   - "https://scholar.84000.co/authority/entity-46815"
   - "https://asian.washington.edu/british-library-kharosthi-fragments"
+  - "https://doi.org/10.1093/acrefore/9780199340378.013.968"
+  - "https://www.cambridge.org/core/books/abs/buddhism-across-asia/theravada-buddhist-ecumene-in-the-fifteenth-century-intellectual-foundations-and-material-representations/BC2EEA3875E67D987B99EA2D739E8B83"
+  - "https://journals.ub.uni-heidelberg.de/index.php/jiabs/article/download/8854/2761"
+  - "https://www.buddhismuskunde.uni-hamburg.de/pdf/5-personen/analayo/bhikkhuni-controversy.pdf"
 ---
 
 # Budismo
@@ -742,6 +746,10 @@ La ficha de [[sramana|Movimientos shramánicos]] desarrolla el ambiente del Gang
 
 La entrega E44.4 desarrolla [[escuelas-tempranas|Escuelas budistas tempranas]], [[sarvastivada|Sarvāstivāda]] y [[gandhara|Budismo de Gandhara]]. Las genealogías de los nikāyas no constituyen una lista única de dieciocho comunidades ni se identifican con Mahāyāna y Theravāda modernos. Sarvāstivāda analiza la realidad de los dharmas en los tres tiempos con distinción de la actividad presente; la continuidad del vinaya Mūlasarvāstivāda no implica identidad filosófica completa. Gandhara fue un ámbito plural de intercambio, con monumentos, relicarios, imágenes del Buda y manuscritos en gāndhārī y kharoṣṭhī; la cronología de las primeras imágenes figurativas debe contrastarse con Mathura. [62, 63, 64, 48, 65]
 
+### La continuidad Theravāda y su diversidad regional
+
+La tradición de los ancianos está desarrollada en dos fichas complementarias: [[theravada|Budismo theravada]], centrada en los orígenes, la historia insular de Sri Lanka, el canon, los comentarios, las cuatro verdades, la disciplina, la ética y la práctica; y [[theravada-sea|Theravada del Sudeste Asiático]], centrada en los centros pyu, Bagan, los reinos tai, Laos, Camboya, las comunidades jemeres de Vietnam y las reformas de los siglos modernos. Aunque la transmisión pali se vincula a los linajes de los ancianos, no todas las antiguas escuelas Sthavira fueron Theravāda en sentido actual. Esta tradición no es una autoridad centralizada ni una forma de budismo exclusivamente monástica o meditativa. Los vínculos de ordenación y estudio entre la isla y el continente se renovaron repetidamente, y las diferencias de lengua, calendario y formas de patronazgo forman parte de su historia. Las cifras nacionales de budistas tampoco constituyen censos exclusivos de sus distintas escuelas. [66, 67, 68, 69]
+
 ## Fuentes
 
 1. [Rupert Gethin, The Foundations of Buddhism (Oxford, 1998), referencia bibliográfica Stanford](https://buddhiststudies.stanford.edu/book-3).
@@ -809,3 +817,11 @@ La entrega E44.4 desarrolla [[escuelas-tempranas|Escuelas budistas tempranas]], 
 63. [K. L. Dhammajoti, Sarvāstivāda Abhidharma, Oxford Research Encyclopedia of Religion (2020).](https://doi.org/10.1093/acrefore/9780199340378.013.682).
 64. [84000, mūlasarvāstivāda: nota sobre la identificación histórica del linaje.](https://scholar.84000.co/authority/entity-46815).
 65. [University of Washington, The British Library Kharoṣṭhī Fragments.](https://asian.washington.edu/british-library-kharosthi-fragments).
+
+66. [Mavis L. Fenn, Global Theravada Buddhism: Asian Foundations, Oxford Research Encyclopedia of Religion (2022).](https://doi.org/10.1093/acrefore/9780199340378.013.968).
+
+67. [Tilman Frasch, The Theravada Buddhist Ecumene in the Fifteenth Century.](https://www.cambridge.org/core/books/abs/buddhism-across-asia/theravada-buddhist-ecumene-in-the-fifteenth-century-intellectual-foundations-and-material-representations/BC2EEA3875E67D987B99EA2D739E8B83).
+
+68. [Peter Skilling, The Advent of Theravāda Buddhism to Mainland South-east Asia, Journal of the International Association of Buddhist Studies.](https://journals.ub.uni-heidelberg.de/index.php/jiabs/article/download/8854/2761).
+
+69. [Bhikkhu Anālayo, On the Bhikkhunī Ordination Controversy, Numata Center for Buddhist Studies.](https://www.buddhismuskunde.uni-hamburg.de/pdf/5-personen/analayo/bhikkhuni-controversy.pdf).

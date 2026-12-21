@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 9263
+palabras: 9386
 fuentes:
   - "https://fid4sa-repository.ub.uni-heidelberg.de/110/1/VedicCanon_1997.pdf"
   - "https://ich.unesco.org/en/RL/vedic-chanting-00062"
@@ -708,6 +708,10 @@ fuentes:
   - "https://iep.utm.edu/sarvastivada-buddhism/"
   - "https://asian.washington.edu/british-library-kharosthi-fragments"
   - "https://uw.manifoldapp.org/projects/three-early-mahayana-treatises-from-gandhara"
+  - "https://journals.ub.uni-heidelberg.de/index.php/jiabs/article/download/8854/2761"
+  - "https://tile.loc.gov/storage-services/master/gdc/gdcebookspublic/20/21/75/89/05/2021758905/2021758905.pdf"
+  - "https://whc.unesco.org/en/list/1444/"
+  - "https://www.cambridge.org/core/books/abs/buddhism-across-asia/theravada-buddhist-ecumene-in-the-fifteenth-century-intellectual-foundations-and-material-representations/BC2EEA3875E67D987B99EA2D739E8B83"
 ---
 
 # Historia del estudio de las religiones
@@ -1462,6 +1466,10 @@ En [[digambara|Jainismo digambara]] y [[svetambara|Jainismo shvetambara]] se dis
 
 La comparación entre crónicas pali y el Samayabhedoparacanacakra de Vasumitra muestra que las genealogías de las [[escuelas-tempranas|escuelas tempranas]] transmiten perspectivas distintas sobre la división de la comunidad. El estudio de [[sarvastivada|Sarvāstivāda]] debe diferenciar las tesis de los tratados canónicos, la exégesis Vaibhāṣika y las críticas de Vasubandhu frente a las respuestas de Saṃghabhadra, preservadas en chino. Los hallazgos de [[gandhara|Gandhara]] ilustran la diferencia entre filología y arqueología: los rollos son testimonios textuales de gran antigüedad, pero el lugar de hallazgo de la colección de la British Library no se conoce de manera exacta. La colección de Bajaur aporta además testimonios del Mahāyāna temprano. [685, 686, 687, 688, 689]
 
+### Crónicas, arqueología y ecosistema textual Theravāda
+
+El estudio de [[theravada|Theravāda]] exige distinguir las genealogías de los concilios transmitidas en las crónicas pali de la evidencia epigráfica y arqueológica. El Mahāvihāra de Sri Lanka y las reformas de ordenación medievales no representan una secuencia institucional completamente uniforme. Para [[theravada-sea|el Sudeste Asiático]], Peter Skilling examina los testimonios de transmisión temprana; Michael Aung-Thwin cuestiona la interpretación habitual del relato de Thaton; los vestigios pyu y el paisaje de Bagan permiten reconocer la historicidad de las comunidades sin aceptar automáticamente cada narración tardía. El estudio textual, la historia de la arquitectura, la antropología de las prácticas rituales y el análisis de las jerarquías nacionales son herramientas complementarias. La adscripción lingüística de una inscripción y la identificación de una escuela doctrinal son problemas distintos. [690, 691, 692, 693]
+
 ## Fuentes
 
 - Talal Asad. [Genealogies of Religion](https://www.press.jhu.edu/books/title/1644/genealogies-religion). Johns Hopkins University Press, 1993.
@@ -2188,3 +2196,11 @@ La comparación entre crónicas pali y el Samayabhedoparacanacakra de Vasumitra 
 687. [Sarvāstivāda Buddhism, Internet Encyclopedia of Philosophy.](https://iep.utm.edu/sarvastivada-buddhism/).
 688. [University of Washington, The British Library Kharoṣṭhī Fragments.](https://asian.washington.edu/british-library-kharosthi-fragments).
 689. [Andrea Schlosser, Three Early Mahāyāna Treatises from Gandhāra (2022), edición abierta.](https://uw.manifoldapp.org/projects/three-early-mahayana-treatises-from-gandhara).
+
+690. [Peter Skilling, The Advent of Theravāda Buddhism to Mainland South-east Asia, Journal of the International Association of Buddhist Studies.](https://journals.ub.uni-heidelberg.de/index.php/jiabs/article/download/8854/2761).
+
+691. [Michael Aung-Thwin, The Mists of Rāmañña: The Legend That Was Lower Burma (2005).](https://tile.loc.gov/storage-services/master/gdc/gdcebookspublic/20/21/75/89/05/2021758905/2021758905.pdf).
+
+692. [UNESCO World Heritage Centre, Pyu Ancient Cities.](https://whc.unesco.org/en/list/1444/).
+
+693. [Tilman Frasch, The Theravada Buddhist Ecumene in the Fifteenth Century.](https://www.cambridge.org/core/books/abs/buddhism-across-asia/theravada-buddhist-ecumene-in-the-fifteenth-century-intellectual-foundations-and-material-representations/BC2EEA3875E67D987B99EA2D739E8B83).

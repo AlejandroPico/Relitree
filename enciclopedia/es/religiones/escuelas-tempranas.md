@@ -1,7 +1,7 @@
 ---
 estado: completo
 fase: E44
-palabras: 10123
+palabras: 10225
 ficha_resumen: {"Ámbito":"India, Sri Lanka, Asia central y oriental","Cronología":"Siglos posteriores al parinirvāṇa; diversidad durante el primer milenio de nuestra era","Familias":"Sthavira y Mahāsāṃghika","Fuentes":"Vinayas, āgamas, doxografías, crónicas, inscripciones","Herencia":"Linajes Theravāda, Dharmaguptaka y Mūlasarvāstivāda"}
 fuentes:
   - "https://santifm.org/santipada/wp-content/uploads/2012/08/Sects__Sectarianism_Bhikkhu_Sujato.html"
@@ -22,6 +22,9 @@ fuentes:
   - "https://www.metmuseum.org/es/essays/buddhism-and-buddhist-art"
   - "https://suttacentral.net/"
   - "https://whc.unesco.org/en/list/140/"
+  - "https://doi.org/10.1093/acrefore/9780199340378.013.968"
+  - "https://www.cambridge.org/core/books/abs/buddhism-across-asia/theravada-buddhist-ecumene-in-the-fifteenth-century-intellectual-foundations-and-material-representations/BC2EEA3875E67D987B99EA2D739E8B83"
+  - "https://journals.ub.uni-heidelberg.de/index.php/jiabs/article/download/8854/2761"
 ---
 
 # Escuelas budistas tempranas
@@ -446,6 +449,10 @@ El lector puede reconstruir el mundo de las escuelas mediante un método sencill
 
 El propósito de una ficha general no consiste en sustituir las monografías sobre comunidades particulares. Las relaciones expuestas aquí sirven para navegar desde la figura del Buda hasta las historias de las ramas, y de allí a la expansión regional. En el futuro, nuevas ediciones de manuscritos pueden permitir precisar la afiliación de textos, la antigüedad de fórmulas o la presencia de grupos en lugares donde antes no estaban documentados. En ese sentido, la historia de las primeras escuelas sigue siendo un campo abierto, y una representación adecuada debe poder corregirse sin perder los testimonios de versiones alternativas.
 
+### Relación con el Theravāda contemporáneo
+
+La tradición [[theravada|Theravāda]] conservada hasta nuestros días presenta una relación histórica específica con Sri Lanka, su canon pali y el desarrollo de linajes derivados de las comunidades insulares. Esta continuidad permite comparar la disciplina, los discursos y las elaboraciones de Abhidhamma de varias escuelas antiguas, pero no identifica automáticamente a todos los Sthavira con una única escuela posterior. La ficha [[theravada-sea|Theravada del Sudeste Asiático]] distingue testimonios epigráficos tempranos, intercambios monásticos medievales y reformas contemporáneas. La existencia de una fórmula pali antigua no prueba una jurisdicción monástica unificada; las conexiones del árbol representan relaciones históricas interpretadas a partir de evidencias de distinto grado. [19, 20, 21]
+
 ## Fuentes
 
 1. [Bhikkhu Sujato, Sects & Sectarianism: The Origins of Buddhist Schools (ed. revisada, 2012).](https://santifm.org/santipada/wp-content/uploads/2012/08/Sects__Sectarianism_Bhikkhu_Sujato.html)
@@ -483,3 +490,9 @@ El propósito de una ficha general no consiste en sustituir las monografías sob
 17. [SuttaCentral, corpus y correspondencias de las escrituras tempranas.](https://suttacentral.net/)
 
 18. [UNESCO World Heritage Centre, Buddhist Ruins of Takht-i-Bahi and Neighbouring City Remains at Sahr-i-Bahlol.](https://whc.unesco.org/en/list/140/)
+
+19. [Mavis L. Fenn, Global Theravada Buddhism: Asian Foundations, Oxford Research Encyclopedia of Religion (2022).](https://doi.org/10.1093/acrefore/9780199340378.013.968).
+
+20. [Tilman Frasch, The Theravada Buddhist Ecumene in the Fifteenth Century.](https://www.cambridge.org/core/books/abs/buddhism-across-asia/theravada-buddhist-ecumene-in-the-fifteenth-century-intellectual-foundations-and-material-representations/BC2EEA3875E67D987B99EA2D739E8B83).
+
+21. [Peter Skilling, The Advent of Theravāda Buddhism to Mainland South-east Asia, Journal of the International Association of Buddhist Studies.](https://journals.ub.uni-heidelberg.de/index.php/jiabs/article/download/8854/2761).

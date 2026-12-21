@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 9408
+palabras: 9536
 fuentes:
   - "https://fid4sa-repository.ub.uni-heidelberg.de/110/1/VedicCanon_1997.pdf"
   - "https://vedicheritage.gov.in/introduction/"
@@ -659,6 +659,10 @@ fuentes:
   - "https://plato.stanford.edu/archives/spr2026/entries/abhidharma/"
   - "https://gandhari.org/main/plugins/corpus/"
   - "https://asian.washington.edu/ebmp-publications"
+  - "https://assets.cambridge.org/97805213/64287/sample/9780521364287ws.pdf"
+  - "https://suttacentral.net/"
+  - "https://www.buddhismuskunde.uni-hamburg.de/pdf/5-personen/analayo/bhikkhuni-controversy.pdf"
+  - "https://doi.org/10.1093/acrefore/9780199340378.013.968"
 ---
 
 # Glosario general
@@ -1543,6 +1547,10 @@ En [[gaudiya|Vaishnavismo gaudiya]], **rasa** designa el sabor afectivo de la re
 
 **Nikāya:** agrupación o colección según el contexto; en la historia de [[escuelas-tempranas|las primeras escuelas]] designa especialmente tradiciones monásticas, sin equivaler de modo necesario a una filosofía única. **Vaibhāṣika:** corriente vinculada a grandes comentarios de [[sarvastivada|Sarvāstivāda]], especialmente Kashmir. **Sarvam asti:** tesis de la realidad de los dharmas en pasado, presente y futuro, diferenciando su actividad temporal. **Pudgala:** persona o individuo; su estatuto fue tema de debate de las escuelas personalistas. **Gāndhārī:** lengua indoaria media del noroeste. **Kharoṣṭhī:** escritura habitualmente de derecha a izquierda utilizada en los manuscritos e inscripciones de [[gandhara|Gandhara]]. **Avadāna:** relato edificante, a menudo vinculado con la acción y sus frutos. [636, 637, 638, 639, 640]
 
+### Vocabulario pali y regional
+
+**Theravāda**: enseñanza de los ancianos, denominación de una tradición de canon pali, no sinónimo de todos los Sthavira antiguos. **Tipiṭaka**: tres colecciones canónicas. **Nikāya**: colección textual o agrupación monástica según contexto. **Bhikkhu / bhikkhunī**: monje y monja plenamente ordenados. **Sāmaṇera / sāmaṇerī**: novicios. **Pātimokkha**: conjunto de reglas recitadas en la disciplina. **Dāna**: donación o generosidad. **Dukkha**: sufrimiento e insatisfacción de lo condicionado. **Anattā**: ausencia de un yo permanente en los fenómenos. **Paṭiccasamuppāda**: originación dependiente. **Sīla, samādhi, paññā**: conducta, concentración y sabiduría. **Nibbāna**: liberación y cesación del sufrimiento. **Vassa**: residencia monástica durante la estación de lluvias. **Kathina**: ofrenda monástica posterior a vassa. **Wat**: denominación del conjunto religioso en varias lenguas del continente. Véanse [[theravada|Budismo theravada]] y [[theravada-sea|Theravada del Sudeste Asiático]]; los términos locales de renuncia femenina no equivalen automáticamente a bhikkhunī. [641, 642, 643, 644]
+
 ## Fuentes
 
 - Relitree. [Guía para agentes y colaboradores](https://github.com/AlejandroPico/Relitree/blob/main/agentes.md).
@@ -2222,3 +2230,11 @@ En [[gaudiya|Vaishnavismo gaudiya]], **rasa** designa el sabor afectivo de la re
 638. [Abhidharma, Stanford Encyclopedia of Philosophy.](https://plato.stanford.edu/archives/spr2026/entries/abhidharma/).
 639. [Stefan Baums y Andrew Glass, Corpus of Gāndhārī Texts (repertorio en actualización).](https://gandhari.org/main/plugins/corpus/).
 640. [University of Washington, Early Buddhist Manuscripts Project: publicaciones y ediciones, incluido R. Salomon, Ancient Buddhist Scrolls from Gandhāra.](https://asian.washington.edu/ebmp-publications).
+
+641. [Mohan Wijayaratna, Buddhist Monastic Life (Cambridge University Press), introducción.](https://assets.cambridge.org/97805213/64287/sample/9780521364287ws.pdf).
+
+642. [SuttaCentral, corpus comparado de escrituras budistas y traducciones.](https://suttacentral.net/).
+
+643. [Bhikkhu Anālayo, On the Bhikkhunī Ordination Controversy, Numata Center for Buddhist Studies.](https://www.buddhismuskunde.uni-hamburg.de/pdf/5-personen/analayo/bhikkhuni-controversy.pdf).
+
+644. [Mavis L. Fenn, Global Theravada Buddhism: Asian Foundations, Oxford Research Encyclopedia of Religion (2022).](https://doi.org/10.1093/acrefore/9780199340378.013.968).

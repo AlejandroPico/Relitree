@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 8817
+palabras: 8930
 fuentes:
   - "https://books.google.com/books?vid=ISBN0521438780"
   - "https://academic.oup.com/book/36659"
@@ -504,6 +504,9 @@ fuentes:
   - "https://84000.co/translation/toh1-4.pdf"
   - "https://scholar.84000.co/authority/entity-46815"
   - "https://asian.washington.edu/british-library-kharosthi-fragments"
+  - "https://assets.cambridge.org/97805213/64287/sample/9780521364287ws.pdf"
+  - "https://lib.ncdd.gov.kh/storage/app/public/library_backend/CAT_21463_1/2005-Buddhism-en.pdf"
+  - "https://doi.org/10.1093/acrefore/9780199340378.013.968"
 ---
 
 # Calendarios y festividades del mundo
@@ -1250,6 +1253,10 @@ Los fieles de [[sthanakvasi|Sthanakvasi]] y [[terapanth|Terapanth]] participan e
 
 El calendario de las primeras escuelas se articula, entre otros elementos, en torno a las reuniones de recitación de la disciplina y a la residencia de las lluvias. El final de esta residencia se relaciona con procedimientos definidos en los vinayas. Las reglas no son idénticas entre códigos conservados; por tanto, no es correcto trasladar un calendario local moderno a todas las comunidades de [[escuelas-tempranas|las primeras escuelas]] o de [[sarvastivada|Sarvāstivāda]]. Mūlasarvāstivāda se identifica de manera especial por su vinaya y constituye la base de ordenación de la tradición tibetana. En los centros de [[gandhara|Gandhara]] coexistieron varios linajes: la pertenencia regional no determina una liturgia exclusiva. [490, 491, 492, 493]
 
+### Calendario lunar, residencia de las lluvias y fiestas regionales
+
+Las comunidades de [[theravada|Theravāda]] observan días de uposatha asociados a las fases lunares. Vesak conmemora de manera habitual el nacimiento, despertar y parinibbāna del Buda; la fecha civil no tiene por qué coincidir en todos los países. La residencia monástica de las lluvias (vassa) y las ofrendas de kathina constituyen un ciclo diferente de los calendarios de Año Nuevo. [[theravada-sea|Theravada del Sudeste Asiático]] describe el Songkran tailandés, el Pi Mai lao, el equivalente camboyano y Thingyan en Myanmar, así como Pchum Ben en Camboya, la memoria de antepasados y distintas fiestas de luces. No todos los usos regionales obedecen a un único precepto canónico, y las celebraciones combinan prácticas monásticas, domésticas y públicas. [494, 495, 496]
+
 ## Fuentes
 
 - U.S. Naval Observatory. [Introduction to Calendars](https://aa.usno.navy.mil/faq/calendars).
@@ -1773,3 +1780,9 @@ El calendario de las primeras escuelas se articula, entre otros elementos, en to
 491. [84000, The Chapter on the Rains (Toh 1-4), traducción del Vinaya.](https://84000.co/translation/toh1-4.pdf).
 492. [84000, mūlasarvāstivāda: nota sobre la identificación histórica del linaje.](https://scholar.84000.co/authority/entity-46815).
 493. [University of Washington, The British Library Kharoṣṭhī Fragments.](https://asian.washington.edu/british-library-kharosthi-fragments).
+
+494. [Mohan Wijayaratna, Buddhist Monastic Life (Cambridge University Press), introducción.](https://assets.cambridge.org/97805213/64287/sample/9780521364287ws.pdf).
+
+495. [Ian Harris, Cambodian Buddhism: History and Practice (2005).](https://lib.ncdd.gov.kh/storage/app/public/library_backend/CAT_21463_1/2005-Buddhism-en.pdf).
+
+496. [Mavis L. Fenn, Global Theravada Buddhism: Asian Foundations, Oxford Research Encyclopedia of Religion (2022).](https://doi.org/10.1093/acrefore/9780199340378.013.968).

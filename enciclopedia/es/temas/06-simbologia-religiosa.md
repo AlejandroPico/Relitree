@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 9239
+palabras: 9359
 fuentes:
   - "https://academic.oup.com/book/50014/chapter-abstract/422709244"
   - "https://gretil.sub.uni-goettingen.de/gretil.htm"
@@ -562,6 +562,10 @@ fuentes:
   - "https://www.metmuseum.org/es/essays/buddhism-and-buddhist-art"
   - "https://www.metmuseum.org/art/collection/search/38474"
   - "https://doi.org/10.1093/obo/9780195393521-0121"
+  - "https://whc.unesco.org/en/list/200/"
+  - "https://whc.unesco.org/en/list/1588/"
+  - "https://whc.unesco.org/en/list/574/"
+  - "https://whc.unesco.org/en/list/479/"
 ---
 
 # Simbología religiosa comparada
@@ -1300,6 +1304,10 @@ En [[sthanakvasi|Sthanakvasi]] y [[terapanth|Terapanth]], la muhapatti sostenida
 
 Las [[escuelas-tempranas|primeras escuelas]] no tienen un repertorio verificable de dieciocho emblemas institucionales. La rueda del Dharma, el árbol, los lugares de peregrinación y la estupa son motivos compartidos. [[gandhara|Gandhara]] desarrolló imágenes figurativas con convenciones regionales y contactos helenísticos, iranios e indios; también Mathura elaboró imágenes humanas del Buda. No se debe identificar una afiliación jurídica por el tratamiento del cabello o los pliegues de una túnica. Maitreya puede reconocerse en determinadas esculturas por el recipiente de agua y otros atributos. Las inscripciones y los contextos de hallazgo tienen mayor valor para precisar quién dedicó la imagen. [546, 547, 548, 549]
 
+### Estupas, imágenes y símbolos en el Theravāda
+
+La rueda del dhamma, el árbol bodhi, las huellas del Buda, las escenas de los jātakas y las estupas aparecen en numerosos contextos budistas, no solo en [[theravada|Theravāda]]. Las imágenes y gestos varían según las escuelas artísticas: el Buda caminante de Sukhothai es emblemático de un repertorio regional, pero no constituye un logotipo de todo el Theravāda. La estupa Ruwanwelisaya de Anurādhapura, los templos de Bagan y las construcciones del Mekong remiten a contextos históricos y cultuales específicos. En [[theravada-sea|el Sudeste Asiático]] los relatos de vidas anteriores se transmiten por pinturas murales, textiles y recitación. Para identificar un símbolo institucional debe comprobarse su uso por la comunidad concreta, no inferirlo de una figura genérica de Buda o de motivos tradicionales. [550, 551, 552, 553]
+
 ## Fuentes
 
 - The Metropolitan Museum of Art. [The Art of South and Southeast Asia: A Resource for Educators](https://resources.metmuseum.org/resources/metpublications/pdf/The_Art_of_South_and_Southeast_Asia_A_Resource_for_Educators.pdf). Apartados de iconografía budista.
@@ -1880,3 +1888,11 @@ Las [[escuelas-tempranas|primeras escuelas]] no tienen un repertorio verificable
 547. [The Metropolitan Museum of Art, Buddhism and Buddhist Art.](https://www.metmuseum.org/es/essays/buddhism-and-buddhist-art).
 548. [Metropolitan Museum of Art, Standing Bodhisattva Maitreya, 1991.75, ca. siglo III; imagen de dominio público.](https://www.metmuseum.org/art/collection/search/38474).
 549. [Bart Dessein, Mahāsāṃghika, Oxford Bibliographies in Buddhism.](https://doi.org/10.1093/obo/9780195393521-0121).
+
+550. [UNESCO World Heritage Centre, Sacred City of Anuradhapura.](https://whc.unesco.org/en/list/200/).
+
+551. [UNESCO World Heritage Centre, Bagan.](https://whc.unesco.org/en/list/1588/).
+
+552. [UNESCO World Heritage Centre, Historic Town of Sukhothai and Associated Historic Towns.](https://whc.unesco.org/en/list/574/).
+
+553. [UNESCO World Heritage Centre, Town of Luang Prabang.](https://whc.unesco.org/en/list/479/).

@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 9700
+palabras: 9829
 fuentes:
   - "https://obnb.uk/p16707532-the-rigveda-the-earliest-religious-poetry-of-india"
   - "https://fid4sa-repository.ub.uni-heidelberg.de/110/1/VedicCanon_1997.pdf"
@@ -609,6 +609,9 @@ fuentes:
   - "https://iep.utm.edu/sarvastivada-buddhism/"
   - "https://asian.washington.edu/british-library-kharosthi-fragments"
   - "https://uw.manifoldapp.org/projects/three-early-mahayana-treatises-from-gandhara"
+  - "https://suttacentral.net/"
+  - "https://journals.ub.uni-heidelberg.de/index.php/jiabs/article/download/8854/2761"
+  - "https://uvhw.de/files/3_uvHW_Leseproben/uvHW-268-4_READING_SAMPLE.pdf"
 ---
 
 # Textos sagrados del mundo comparados
@@ -1383,6 +1386,10 @@ Las dos ramas jainistas reconocen la pérdida de conocimiento antiguo, pero no i
 
 Las [[escuelas-tempranas|escuelas budistas tempranas]] transmitieron discursos y reglas con grandes semejanzas, pero no poseyeron un único canon fijado libro por libro. Las colecciones de Abhidharma pali y de [[sarvastivada|Sarvāstivāda]] comprenden siete tratados cada una sin ser versiones equivalentes: los de esta última incluyen el Jñānaprasthāna, Dharmaskandha, Saṅgītiparyāya, Prajñapti, Vijñānakāya, Prakaraṇapāda y Dhātukāya. La Mahāvibhāṣā y el Abhidharmakośa pertenecen a la historia de su comentario y sistematización, no al mismo inventario de siete tratados. El [[gandhara|budismo de Gandhara]] añade rollos de corteza de abedul en gāndhārī y kharoṣṭhī: sutras, versos, avadānas, comentarios y testimonios tempranos del Mahāyāna. La fecha del soporte no equivale automáticamente a la de composición del texto. [593, 594, 595, 596]
 
+### El Tipiṭaka pali en las redes Theravāda
+
+En [[theravada|Budismo theravada]], las tres colecciones se distinguen por su función: el Vinaya contiene normas y procedimientos, el Sutta discursos organizados en cinco Nikāyas, y el Abhidhamma siete tratados de análisis. El Visuddhimagga de Buddhaghosa y la literatura de comentarios y subcomentarios poseen gran autoridad interpretativa, pero no constituyen una cuarta cesta. Los manuscritos en hojas de palma de distintas regiones, las ediciones impresas y las versiones digitales documentan etapas de transmisión; un soporte conservado no demuestra que todos los textos se compusieran en esa fecha. [[theravada-sea|Theravada del Sudeste Asiático]] explica cómo la misma lengua canónica se enseñó con escrituras, pronunciaciones y lenguas de explicación diferentes. Las primeras inscripciones pali del continente no prueban por sí solas la existencia de una organización moderna idéntica a la de Sri Lanka. [597, 598, 599]
+
 ## Fuentes
 
 - UNESCO. [Tradition of Vedic chanting](https://ich.unesco.org/en/RL/vedic-chanting-00062).
@@ -2011,3 +2018,9 @@ Las [[escuelas-tempranas|escuelas budistas tempranas]] transmitieron discursos y
 594. [Sarvāstivāda Buddhism, Internet Encyclopedia of Philosophy.](https://iep.utm.edu/sarvastivada-buddhism/).
 595. [University of Washington, The British Library Kharoṣṭhī Fragments.](https://asian.washington.edu/british-library-kharosthi-fragments).
 596. [Andrea Schlosser, Three Early Mahāyāna Treatises from Gandhāra (2022), edición abierta.](https://uw.manifoldapp.org/projects/three-early-mahayana-treatises-from-gandhara).
+
+597. [SuttaCentral, corpus comparado de escrituras budistas y traducciones.](https://suttacentral.net/).
+
+598. [Peter Skilling, The Advent of Theravāda Buddhism to Mainland South-east Asia, Journal of the International Association of Buddhist Studies.](https://journals.ub.uni-heidelberg.de/index.php/jiabs/article/download/8854/2761).
+
+599. [Buddhaghosa, His Sources and Buddhist Others, muestra de la edición académica.](https://uvhw.de/files/3_uvHW_Leseproben/uvHW-268-4_READING_SAMPLE.pdf).
