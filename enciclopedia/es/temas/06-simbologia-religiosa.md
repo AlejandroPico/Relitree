@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 10409
+palabras: 10476
 fuentes:
   - "https://academic.oup.com/book/50014/chapter-abstract/422709244"
   - "https://gretil.sub.uni-goettingen.de/gretil.htm"
@@ -612,6 +612,8 @@ fuentes:
   - "https://plato.stanford.edu/entries/korean-buddhism/"
   - "https://wonbuddhism.org/teachings/"
   - "https://static1.squarespace.com/static/56f6b50122482e2318747de7/t/577c55a6cd0f68144d28f7a8/1467766189018/the%2BScriptures%2Bof%2BWon%2BBuddhism.pdf"
+  - "https://commons.wikimedia.org/wiki/File:EnsoZen.png"
+  - "https://commons.wikimedia.org/wiki/File:Enso.svg"
 ---
 
 # Simbología religiosa comparada
@@ -1333,6 +1335,8 @@ La mano jainista que incorpora una rueda representa la no violencia en un emblem
 ## Representaciones zen y del campo búdico de Amitabha
 
 El círculo de pincel enso y los retratos tradicionales de Daruma forman parte de la cultura visual desarrollada por círculos Zen. Los jardines de templos tienen historias propias y no existe una interpretación única demostrada de sus elementos. [[budismo/doctrina/tierra-pura|Budismo de la Tierra Pura]] diferencia el raigo, las imágenes de bienvenida de Amitabha y su séquito, y el mandala de Taima, asociado a la escritura de contemplación. Véase también [[budismo/historia/zen-historia-koans|Zen: historia y koans]]. [531, 532, 533, 534, 535]
+
+La ficha de [[zen|Zen]] distingue el *ensō* como motivo caligráfico de los emblemas institucionales. La obra sobre papel de Kanjuro Shibata XX, reproducida por Jordan Langelier con licencia CC BY-SA 3.0, y el icono vectorial de Kendrick Shaw (CC0) son ejemplos diferentes del uso del círculo. Los retratos de Daruma testimonian tradiciones visuales posteriores al patriarca, como muestra la pintura japonesa de Fūgai Ekun (1568–1654). [533, 600, 601, 602]
 
 ## Iconografía y evidencia material de la renuncia antigua
 
@@ -2090,3 +2094,9 @@ El símbolo central del [[won|budismo won]] es el Il-Won-Sang, círculo que repr
 598. [Won Buddhism, Teachings (doctrina del Il-Won)](https://wonbuddhism.org/teachings/).
 
 599. [The Scriptures of Won Buddhism, traducción institucional de los textos (edición digital)](https://static1.squarespace.com/static/56f6b50122482e2318747de7/t/577c55a6cd0f68144d28f7a8/1467766189018/the%2BScriptures%2Bof%2BWon%2BBuddhism.pdf).
+
+600. [Kanjuro Shibata XX y Jordan Langelier, EnsoZen.png, Wikimedia Commons, CC BY-SA 3.0](https://commons.wikimedia.org/wiki/File:EnsoZen.png)
+
+601. [Kendrick Shaw, Enso.svg, Wikimedia Commons, CC0](https://commons.wikimedia.org/wiki/File:Enso.svg)
+
+602. [The Metropolitan Museum of Art, Fūgai Ekun, Portrait of Daruma](https://www.metmuseum.org/art/collection/search/78147)

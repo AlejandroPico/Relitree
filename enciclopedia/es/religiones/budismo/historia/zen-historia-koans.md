@@ -2,7 +2,7 @@
 estado: completo
 fase: E43
 orden: 5
-palabras: 5946
+palabras: 5973
 ficha_resumen: {"Tradición":"Chan, Seon, Zen y Thiền","Historia":"China Tang y Song; Japón Kamakura y Edo","Textos":"Sutra de la Plataforma; colecciones de casos","Prácticas":"Zazen, koan, shikantaza y huatou","Alcance":"China, Japón, Corea, Vietnam y diáspora"}
 fuentes:
   - "https://plato.stanford.edu/entries/buddhism-chan/"
@@ -35,6 +35,8 @@ fuentes:
 ---
 
 # Zen: historia y koans
+
+La ficha de [[zen|Zen japonés]] amplía la historia de sus escuelas, los templos y la práctica cotidiana en Japón y en las comunidades vinculadas a esa tradición.
 
 El zen pertenece al conjunto de tradiciones del budismo de Asia oriental que reivindican la experiencia del despertar transmitida de maestro a discípulo. El nombre japonés zen procede de la lectura de un carácter chino, 禪, que en mandarín se pronuncia chan. A su vez, el término chino se relaciona con el sánscrito dhyana, cuyo campo semántico comprende la meditación y la concentración. En Corea se habla de seon y en Vietnam de thiền. Estas denominaciones remiten a genealogías entrelazadas; no significan que todas las comunidades posean la misma organización, liturgia o doctrina.
 

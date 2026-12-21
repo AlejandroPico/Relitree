@@ -950,7 +950,7 @@ Las primeras entregas cubren los movimientos judíos modernos. Los Saduceos se s
 
 ## Fase E46 · Budismo y jainismo · tradiciones (3/5)
 
-**Estado parcial.** Cuatro de doce entradas completas. Quedan ocho pendientes.
+**Estado parcial.** Cinco de doce entradas completas. Quedan siete pendientes.
 
 **Entrega 46.1a.** Relitree 1.8.111. E46.1a: Bửu Sơn Kỳ Hương completado (10.891 palabras de cuerpo, 14 figuras: 2 reproducciones acreditadas reutilizadas como contexto comparativo y 12 esquemas originales; 21 fuentes). E46 alcanza una de doce entradas completas; quedan once. Revisión acumulativa de E01 (05, 06, 07, 08, 09 y 10), Budismo, Budismo mahayana y Budismo vietnamita (thiền). Se distinguen la fundación de 1849, las cuatro gratitudes, Hội Long Hoa, la diversidad de tradiciones del delta y el dato administrativo de diciembre de 2021, sin sumar las poblaciones de corrientes relacionadas. Las fuentes patrimoniales y documentales nuevas se enlazan; no se incorporan archivos fotográficos nuevos. Se conserva el pendiente específico de fotografía documental de E40.1. Siguiente: Hòa Hảo (E46.1b).
 
@@ -960,11 +960,13 @@ Las primeras entregas cubren los movimientos judíos modernos. Los Saduceos se s
 
 **Entrega 46.2b.** Relitree 1.8.114. E46.2b: Budismo won completado (11.732 palabras de cuerpo, 17 figuras: 16 esquemas originales y reproducción sin modificar del emblema acreditado; 32 fuentes). E46 alcanza cuatro de doce entradas completas; quedan ocho. Revisión acumulativa de E01 (05–10), Budismo, Budismo mahayana y Seon (10.855 palabras, 31 fuentes). Se desarrollan la fundación en 1916, la evolución institucional, Sotaesan y Chongsan, Il-Won-Sang, Cuatro Gracias, Cuatro Principios Esenciales, Triple Estudio, Ocho Artículos, canon, culto y presencia internacional. Se distinguen las cifras censales surcoreanas de 2015 (84.141) y 2025 (84.373), sin inferir un crecimiento preciso. Pendiente específico de fotografía documental de E40.1 en el momento de esta entrega, resuelto en 1.8.115–1.8.116. Siguiente: Zen (E46.3a).
 
+**Entrega 46.3a.** Relitree 1.8.117. E46.3a completa Zen con 10.208 palabras de cuerpo, 11 figuras reutilizadas (siete fotografías o reproducciones acreditadas y cuatro esquemas de Relitree) y 36 referencias. Se distinguen la implantación medieval, los linajes Rinzai, Sōtō y Ōbaku, el registro de los hogares, la liturgia, la simbología y la recepción internacional. Se revisan E01 (05–10), Budismo, Budismo chan y Zen: historia y koans. El año 1191 se mantiene como hito de transmisión y se documentan las limitaciones de las cifras de afiliación. E46 alcanza cinco de doce entradas completas. Siguiente entrega E46.3b, Sōtō.
+
 - [x] [Bửu Sơn Kỳ Hương (`buu-son`)](es/religiones/buu-son.md) — 11.009 palabras de cuerpo, 2 reproducciones acreditadas reutilizadas, 12 esquemas originales y 23 fuentes (revisión E46.1b).
 - [x] [Hòa Hảo (`hoa-hao`)](es/religiones/hoa-hao.md) — 11.615 palabras de cuerpo, 2 reproducciones acreditadas reutilizadas, 12 esquemas originales y 27 fuentes.
 - [x] [Budismo coreano (seon) (`seon`)](es/religiones/seon.md) — 10.855 palabras de cuerpo, una fotografía acreditada reutilizada, 14 esquemas originales y 31 fuentes (revisión E46.2b).
 - [x] [Budismo won (`won`)](es/religiones/won.md) — 11.732 palabras de cuerpo, 16 esquemas originales, una reproducción acreditada del símbolo y 32 fuentes.
-- [ ] [Zen (`zen`)](es/religiones/zen.md) — pendiente de desarrollar (≥ 10.000 palabras de cuerpo).
+- [x] [Zen (`zen`)](es/religiones/zen.md) — 10.208 palabras de cuerpo, siete fotografías o reproducciones acreditadas, cuatro esquemas y 36 referencias.
 - [ ] [Sōtō (`soto`)](es/religiones/soto.md) — pendiente de desarrollar (≥ 10.000 palabras de cuerpo).
 - [ ] [Luoísmo (`luoismo`)](es/religiones/luoismo.md) — pendiente de desarrollar (≥ 10.000 palabras de cuerpo).
 - [ ] [Xiantiandao (`xiantiandao`)](es/religiones/xiantiandao.md) — pendiente de desarrollar (≥ 10.000 palabras de cuerpo).

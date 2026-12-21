@@ -1,5 +1,9 @@
 # Relitree
 
+**Versión 1.8.117**
+
+E46.3a completa Zen con 10.208 palabras de cuerpo, 11 figuras reutilizadas (siete fotografías o reproducciones acreditadas y cuatro esquemas de Relitree) y 36 referencias. Se distinguen la implantación medieval, los linajes Rinzai, Sōtō y Ōbaku, el registro de los hogares, la liturgia, la simbología y la recepción internacional. Se revisan E01 (05–10), Budismo, Budismo chan y Zen: historia y koans. El año 1191 se mantiene como hito de transmisión y se documentan las limitaciones de las cifras de afiliación. E46 alcanza cinco de doce entradas completas. Siguiente entrega E46.3b, Sōtō.
+
 **Versión 1.8.116**
 
 Corrección de publicación del complemento E40.1: los ocho JPEG se sitúan en `enciclopedia/medios`, la carpeta fuente que la compilación copia a `public/datos/medios`. Se mantiene la ruta pública `datos/medios/` de las figuras. La compilación comprueba que las imágenes locales de los artículos existen tanto en el origen como en la salida. Las dos fichas conservan sus 25.520 palabras de cuerpo, 21 esquemas originales y ocho fotografías. E40: 11/11; E46: 4/12. Siguiente: Zen (E46.3a).

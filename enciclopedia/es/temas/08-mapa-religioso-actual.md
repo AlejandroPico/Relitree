@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 10157
+palabras: 10234
 fuentes:
   - "https://www.pewresearch.org/religion/2025/06/09/hindu-population-change/"
   - "https://pluralism.org/hinduism"
@@ -612,6 +612,7 @@ fuentes:
   - "https://tongdieutradanso.vn/uploads/data/6/files/files/Population%20and%20Housing%20Census%202019_final%20report.pdf#page=162"
   - "https://www.mods.go.kr/boardDownload.es?bid=203&list_no=448072&seq=1#page=46"
   - "https://data.un.org/Data.aspx?d=POP&f=tableCode%3A28%3BcountryCode%3A410"
+  - "https://www.bunka.go.jp/tokei_hakusho_shuppan/hakusho_nenjihokokusho/shukyo_nenkan/"
 ---
 
 # Mapa religioso actual: demografía y tendencias
@@ -1392,6 +1393,10 @@ En el censo muestral surcoreano de 2025, publicado en 2026, 5,184 millones de pe
 
 Para [[won|Won]], la recopilación de Naciones Unidas registra 84.141 personas en el censo surcoreano de 2015. El censo muestral de 2025 publicado en 2026 registra 84.373 declarantes (aproximadamente 0,2 %). La escasa diferencia no permite inferir un crecimiento preciso, un total mundial ni el número de miembros de un registro interno de la orden. Los datos no deben intercambiarse con la categoría budismo general. [594, 595]
 
+### Japón: registros de templos y pertenencia religiosa
+
+El *Shūkyō nenkan* de la Agencia para Asuntos Culturales reúne estadísticas administrativas por organizaciones. Para el [[zen|Zen japonés]], el año y la definición de las categorías de cada una de sus ramas deben verificarse antes de comparar sus datos. Los hogares vinculados a un templo, las personas que asisten a retiros y quienes declaran una identidad religiosa en una encuesta son poblaciones medidas mediante criterios diferentes. La ficha de Zen mantiene sin cuantificar el total de practicantes. [596]
+
 ## Fuentes
 
 - Conrad Hackett y colaboradores. [How the Global Religious Landscape Changed From 2010 to 2020](https://www.pewresearch.org/religion/2025/06/09/how-the-global-religious-landscape-changed-from-2010-to-2020/). Pew Research Center, 2025.
@@ -2048,3 +2053,5 @@ Para [[won|Won]], la recopilación de Naciones Unidas registra 84.141 personas e
 594. [Ministry of Data and Statistics, censo de población y vivienda de 2025, tablas 31–32 y anexos de religión (publicado en 2026)](https://www.mods.go.kr/boardDownload.es?bid=203&list_no=448072&seq=1#page=46).
 
 595. [United Nations Statistics Division, Population by religion: Republic of Korea, censo de 2015](https://data.un.org/Data.aspx?d=POP&f=tableCode%3A28%3BcountryCode%3A410).
+
+596. [Agencia para Asuntos Culturales de Japón, Shūkyō nenkan (anuario religioso)](https://www.bunka.go.jp/tokei_hakusho_shuppan/hakusho_nenjihokokusho/shukyo_nenkan/)

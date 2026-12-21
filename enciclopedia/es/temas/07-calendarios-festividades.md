@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 9952
+palabras: 10023
 fuentes:
   - "https://books.google.com/books?vid=ISBN0521438780"
   - "https://academic.oup.com/book/36659"
@@ -540,6 +540,7 @@ fuentes:
   - "https://wonbuddhism.org/sotaesan/"
   - "https://daegak.won.or.kr/about"
   - "https://wondharmacenter.org/spiritual-thanksgiving-service-2/"
+  - "https://www.sotozen.com/eng/"
 ---
 
 # Calendarios y festividades del mundo
@@ -1346,6 +1347,10 @@ En Corea el nacimiento de Gautama se celebra en torno al octavo día del cuarto 
 
 [[won|Won]] celebra el 28 de abril la experiencia fundacional de Sotaesan en 1916. La era de Won comienza ese mismo año; en 2026 se celebra el año 111. El 1 de junio de 1943 corresponde a la muerte del fundador y el 1 de diciembre figura como fecha de acción de gracias espiritual y recuerdo de personas fallecidas. Los centros programan sus reuniones según las circunstancias locales. [527, 528, 529]
 
+### Zen en Japón: nacimiento, despertar y parinirvāṇa
+
+En templos japoneses de [[zen|Zen]], *Hana Matsuri* o *Kanbutsue* se observa generalmente el 8 de abril con el baño de una imagen infantil del Buda. *Rōhatsu* culmina el 8 de diciembre, fecha litúrgica del despertar que puede cerrar un retiro de varios días. *Nehan-e* conmemora el parinirvāṇa, generalmente el 15 de febrero. Estas son fechas del calendario japonés moderno. El programa de retiros, oficios y visitas de cada centro puede variar. [530]
+
 ## Fuentes
 
 - U.S. Naval Observatory. [Introduction to Calendars](https://aa.usno.navy.mil/faq/calendars).
@@ -1941,3 +1946,5 @@ En Corea el nacimiento de Gautama se celebra en torno al octavo día del cuarto 
 528. [Won Buddhism, Great Enlightenment Day, 28 de abril (fuente institucional coreana)](https://daegak.won.or.kr/about).
 
 529. [Won Dharma Center, Spiritual Thanksgiving Service](https://wondharmacenter.org/spiritual-thanksgiving-service-2/).
+
+530. [Sōtō Zen, portal institucional, observancias anuales y práctica](https://www.sotozen.com/eng/)

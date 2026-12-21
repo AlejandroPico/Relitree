@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 10504
+palabras: 10583
 fuentes:
   - "https://fid4sa-repository.ub.uni-heidelberg.de/110/1/VedicCanon_1997.pdf"
   - "https://ich.unesco.org/en/RL/vedic-chanting-00062"
@@ -770,6 +770,7 @@ fuentes:
   - "https://www.accesson.kr/kj/v.65/4/74/58105"
   - "https://hub.won.or.kr/dictionary/view/2971"
   - "https://www.mdpi.com/2077-1444/14/5/637"
+  - "https://uhpress.hawaii.edu/title/soto-zen-in-medieval-japan/"
 ---
 
 # Historia del estudio de las religiones
@@ -1503,6 +1504,8 @@ Los 24 tirthankaras de la fase presente no forman una cronología histórica de 
 ## Redes históricas y fuentes del budismo asiático
 
 [[budismo/historia/expansion-asia|Expansión del budismo por Asia]] sigue redes terrestres y marítimas, con Sri Lanka, Gandhara, la cuenca del Tarim, China, Corea, Japón, Himalayas, Mongolia y el sudeste asiático. Se distingue el origen narrado por crónicas, los testimonios epigráficos y materiales y la reconstrucción académica posterior. Los monasterios documentan patronazgo y práctica, no afiliación universal de la población circundante. El caso de la conversión de Ambedkar en Nagpur en 1956 ejemplifica una transformación moderna, no la mera continuidad de los antiguos monasterios indios. [652, 653, 654, 655, 656, 657]
+
+En los estudios de [[zen|Zen japonés]], Martin Collcutt (1981) reconstruye la jerarquía y el patronazgo de las Cinco Montañas. William Bodiford (1993) indaga la expansión medieval de Sōtō mediante transmisión, fuentes de templos y ritual. Duncan Ryūken Williams (2005) examina los servicios religiosos de los templos Tokugawa y sus vínculos con los hogares. El rango de un monasterio, la formación de una red de filiales y la realización de funerales son evidencias que corresponden a escalas distintas de investigación. [752, 753, 754]
 
 ## Filosofía budista y contextualización histórica del linaje tibetano
 
@@ -2434,3 +2437,9 @@ El estudio de [[won|Won]] contextualiza la actividad de Sotaesan durante el peri
 750. [원불교 교명의 변천, Diccionario de Won Buddhism (evolución del nombre)](https://hub.won.or.kr/dictionary/view/2971).
 
 751. [Female Practitioners’ Religious Lives: The First Generation of Female Wŏn Buddhist Clerics, Religions (2023)](https://www.mdpi.com/2077-1444/14/5/637).
+
+752. Martin Collcutt, Five Mountains: The Rinzai Zen Monastic Institution in Medieval Japan, Harvard University Press, 1981.
+
+753. [William M. Bodiford, Sōtō Zen in Medieval Japan, University of Hawaiʻi Press, 1993](https://uhpress.hawaii.edu/title/soto-zen-in-medieval-japan/)
+
+754. Duncan Ryūken Williams, The Other Side of Zen: A Social History of Sōtō Zen Buddhism in Tokugawa Japan, Princeton University Press, 2005.

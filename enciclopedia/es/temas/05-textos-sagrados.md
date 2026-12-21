@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 10977
+palabras: 11054
 fuentes:
   - "https://obnb.uk/p16707532-the-rigveda-the-earliest-religious-poetry-of-india"
   - "https://fid4sa-repository.ub.uni-heidelberg.de/110/1/VedicCanon_1997.pdf"
@@ -663,6 +663,7 @@ fuentes:
   - "https://uhpress.hawaii.edu/title/the-scriptures-of-won-buddhism-a-translation-of-wonbulgyo-kyojon-with-introduction/"
   - "https://static1.squarespace.com/static/56f6b50122482e2318747de7/t/577c55a6cd0f68144d28f7a8/1467766189018/the%2BScriptures%2Bof%2BWon%2BBuddhism.pdf"
   - "https://mitpressbookstore.mit.edu/book/9781438440231"
+  - "https://www.bdkamerica.org/product/shobogenzo-the-true-dharma-eye-treasury-volume-i/"
 ---
 
 # Textos sagrados del mundo comparados
@@ -1424,6 +1425,8 @@ La distinción se desarrolla con el inventario de las tres cestas, los cinco nik
 ## Colecciones de casos Chan y sutras de la Tierra Pura
 
 [[budismo/historia/zen-historia-koans|Zen: historia y koans]] distingue el Sutra de la Plataforma de las colecciones medievales de casos: Registro del Acantilado Azul, Barrera sin puerta y Libro de la Serenidad. No todos los diálogos atribuidos a maestros Tang fueron registrados en su época. [[budismo/doctrina/tierra-pura|Budismo de la Tierra Pura]] explica el corpus japonés de tres sutras y los tratados de Honen y Shinran. [[budismo/historia/budismo-hoy|El budismo hoy]] contextualiza los proyectos de traducción digital, incluido 84000. [572, 573, 574, 575, 576, 577, 578]
+
+En el [[zen|Zen japonés]], el *Shōbōgenzō* de fascículos de Dōgen se ha transmitido en varias ordenaciones y se distingue de la colección de casos en chino que lleva el mismo título. Las antologías de casos de origen chino se usan en la formación con diferentes énfasis. El Sutra del Corazón cumple también una función litúrgica. La traducción para el estudio, la edición de un corpus y su recitación en una ceremonia corresponden a formas distintas de transmisión. [633, 651]
 
 ## Textos, fragmentos y el archivo shramánico
 
@@ -2233,3 +2236,5 @@ En [[seon|Seon]] la enseñanza directa de la mente coexiste con una extensa cult
 649. [The Scriptures of Won Buddhism, traducción institucional de los textos (edición digital)](https://static1.squarespace.com/static/56f6b50122482e2318747de7/t/577c55a6cd0f68144d28f7a8/1467766189018/the%2BScriptures%2Bof%2BWon%2BBuddhism.pdf).
 
 650. [Bongkil Chung, The Dharma Master Chongsan of Won Buddhism: Analects and Writings, SUNY Press](https://mitpressbookstore.mit.edu/book/9781438440231).
+
+651. [Dōgen, Shōbōgenzō: The True Dharma-Eye Treasury, vol. I, BDK America](https://www.bdkamerica.org/product/shobogenzo-the-true-dharma-eye-treasury-volume-i/)

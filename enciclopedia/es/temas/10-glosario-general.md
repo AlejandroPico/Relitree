@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 10483
+palabras: 10563
 fuentes:
   - "https://fid4sa-repository.ub.uni-heidelberg.de/110/1/VedicCanon_1997.pdf"
   - "https://vedicheritage.gov.in/introduction/"
@@ -715,6 +715,8 @@ fuentes:
   - "https://wonbuddhism.org/practices/"
   - "https://static1.squarespace.com/static/56f6b50122482e2318747de7/t/577c55a6cd0f68144d28f7a8/1467766189018/the%2BScriptures%2Bof%2BWon%2BBuddhism.pdf"
   - "https://www.cesnur.org/2011/dan-baker.pdf"
+  - "https://www.sotozen.com/eng/"
+  - "https://www.metmuseum.org/fr/essays/zen-buddhism"
 ---
 
 # Glosario general
@@ -1587,6 +1589,8 @@ En [[gaudiya|Vaishnavismo gaudiya]], **rasa** designa el sabor afectivo de la re
 
 **Chan/Zen/Seon/Thiền:** nombres en distintas lenguas de la tradición de meditación de Asia oriental. **Koan/gong’an:** caso público de enseñanza. **Huatou/hwadu:** frase de indagación. **Shikantaza:** práctica del solamente sentarse. **Sukhavati:** campo búdico de Amitabha. **Nenbutsu/nianfo:** recuerdo e invocación del Buda. **Shinjin:** confianza en la tradición Shin. **Tariki:** poder de otro, actividad compasiva del voto de Amida. **Raigo:** representación de la venida de Amida. **Mindfulness:** término moderno de uso secular y religioso diverso, que no equivale por sí solo a sati. Véanse los cuatro estudios nuevos de E43. [612, 613, 614, 615, 616, 617]
 
+En el [[zen|Zen japonés]], **zazen** (坐禅) es meditación sentada y **kinhin** (経行), marcha meditativa organizada en el tiempo de práctica. **Shikantaza** (只管打坐), «solo sentarse», designa un modo de zazen particularmente asociado a Sōtō. **Kōan** (公案) es la lectura japonesa de *gong’an*; puede servir como ejercicio de formación o como texto de comentario. **Sesshin** (接心) designa un retiro concentrado cuya duración depende del centro. **Ensō** (円相) es un motivo circular de pincel que se interpreta según la obra y su contexto. [613, 697, 698]
+
 ## Vocabulario shramánico y materialista
 
 **Śramaṇa / samaṇa:** especialista de esfuerzo y renuncia, diversas doctrinas. **Āśrama:** modalidad de vida legitimada en el ámbito brahmánico. **Niyati:** necesidad o destino, central en reconstrucciones de Ajivika. **Akriyāvāda:** posiciones sobre ineficacia moral de la acción. **Lokāyata / Cārvāka:** denominaciones históricas vinculadas al materialismo con sentidos variables. **Pramāṇa:** medio de conocimiento válido; **pratyakṣa:** percepción; **vyāpti:** concomitancia discutida en teorías de inferencia. Véanse [[sramana|Movimientos shramánicos]] y [[charvaka|Charvaka]]. [618, 619, 620, 621, 622]
@@ -2450,3 +2454,7 @@ Sấm Giảng Thi Văn: corpus de enseñanzas y composiciones poéticas atribuid
 695. [The Scriptures of Won Buddhism, traducción institucional de los textos (edición digital)](https://static1.squarespace.com/static/56f6b50122482e2318747de7/t/577c55a6cd0f68144d28f7a8/1467766189018/the%2BScriptures%2Bof%2BWon%2BBuddhism.pdf).
 
 696. [Donald Baker, Won Buddhism as a Korean New Religion, ponencia CESNUR (2011)](https://www.cesnur.org/2011/dan-baker.pdf).
+
+697. [Sōtō Zen, portal institucional, enseñanza y práctica](https://www.sotozen.com/eng/)
+
+698. [The Metropolitan Museum of Art, Zen Buddhism, ensayo de historia del arte](https://www.metmuseum.org/fr/essays/zen-buddhism)
