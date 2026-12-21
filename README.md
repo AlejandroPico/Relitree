@@ -1,5 +1,9 @@
 # Relitree
 
+**Versión 1.8.105**
+
+E45.4a: Budismo mahayana completado (10.216 palabras de cuerpo, 21 figuras: 9 fotografías/reproducciones acreditadas reutilizadas y 12 esquemas originales; 30 fuentes). E45 alcanza siete de doce entradas completas; quedan cinco. Revisión acumulativa de E01 (05, 06, 07, 08, 09 y 10) y de Budismo, Escuelas budistas tempranas, Sarvastivada y Budismo de Gandhara. Se distinguen las evidencias de los orígenes, el camino del bodhisattva, las familias textuales, Madhyamaka, Yogācāra, los linajes de ordenación y las formas regionales. Se contextualizan las cifras de población budista agregada sin atribuirlas a Mahayana. Se enlazan nuevas fichas documentales institucionales del Metropolitan Museum, sin incorporar archivos fotográficos nuevos por falta de conexión de descarga. Se conserva el pendiente específico de fotografía documental de E40.1. Siguiente: Budismo chino (E45.4b).
+
 **Versión 1.8.104**
 
 E45.3b: Budismo navayana completado (11.857 palabras de cuerpo, 17 figuras: 4 fotografías/reproducciones acreditadas reutilizadas y 13 esquemas originales; 23 fuentes). E45 alcanza seis de doce entradas completas; quedan seis. Revisión acumulativa de E01 (05, 06, 07, 08, 09 y 10) y de Budismo. Se explica la conversión de Nagpur, la crítica anticastas, la lectura del Dhamma y las relaciones con el budismo preexistente. Se distinguen las cifras oficiales de budistas de India y Maharashtra en 2011 de las de Navayana, sin desglose por escuela. Nuevas fichas documentales de Deekshabhoomi y Chaitya Bhoomi enlazadas; no se incorporan archivos fotográficos nuevos por falta de conexión de descarga. Se conserva el pendiente específico de fotografía documental de E40.1. Siguiente: Budismo mahayana (E45.4a).

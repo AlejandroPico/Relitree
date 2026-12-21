@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 10234
+palabras: 10336
 fuentes:
   - "https://obnb.uk/p16707532-the-rigveda-the-earliest-religious-poetry-of-india"
   - "https://fid4sa-repository.ub.uni-heidelberg.de/110/1/VedicCanon_1997.pdf"
@@ -627,6 +627,11 @@ fuentes:
   - "https://scholar.baws.in/EN/Volume_11/"
   - "https://academic.oup.com/book/33054/chapter-abstract/281606907"
   - "https://academic.oup.com/book/33054/chapter-abstract/281605612"
+  - "https://doi.org/10.1093/obo/9780195393521-0145"
+  - "https://84000.co/translation/b43ac3f8-f616-4db3-a6ff-cbce4e6ad6dc?right=open%3Aendnotes%3A84fcf4b5-f95f-421f-8f45-e95189da9d3c"
+  - "https://84000.co/translation/7711a098-9c12-4bf6-aecf-0cae08f05026?main=open%3Atranslation%3Afc869b31-91ad-4f6d-9cb4-c8c0dbbeb8fe"
+  - "https://scholar.84000.co/article/publishing-translations-from-the-tengyur"
+  - "https://archive2.cbeta.org/cbreader/help/copyright_e.htm"
 ---
 
 # Textos sagrados del mundo comparados
@@ -1421,6 +1426,10 @@ El estudio de [[dhammakaya|Dhammakaya]] distingue el término pali presente en e
 
 En el [[navayana|budismo navayana]], *The Buddha and His Dhamma*, publicado póstumamente en 1957, reorganiza episodios y enseñanzas transmitidos por fuentes budistas según el proyecto intelectual y moral de B. R. Ambedkar. No constituye un nuevo testimonio antiguo de la vida de Gautama, ni reemplaza los cánones de las demás escuelas. Su lectura crítica de la autoridad religiosa, el karma y la relación entre moral y Dhamma debe situarse en el contexto de la discriminación por castas y de la búsqueda deliberada de una comunidad igualitaria. Para investigar la recepción de la obra hay que distinguir la edición del texto, sus traducciones y el uso que se hace de él en congregaciones y asociaciones. [611, 612, 613, 614]
 
+### Mahāyāna: sutras, tratados y cánones
+
+La literatura del [[mahayana|Mahāyāna]] incluye familias de sutras como Prajñāpāramitā, el Loto, Avataṃsaka y los vinculados a las tierras de buda. Sus historias textuales no equivalen a una nueva colección única promulgada en un acto fundacional. Los tratados de Madhyamaka y Yogācāra y las traducciones a lenguas como el chino y tibetano constituyen otros niveles de transmisión. Las ediciones del canon chino incorporan además vinayas, discursos tempranos y obras no exclusivamente mahayana; el Kangyur y el Tengyur tibetanos distinguen escrituras y tratados. Se debe distinguir la atribución religiosa de un texto al Buda de la datación de sus testimonios escritos y traducciones. [615, 616, 617, 618, 619]
+
 ## Fuentes
 
 - UNESCO. [Tradition of Vedic chanting](https://ich.unesco.org/en/RL/vedic-chanting-00062).
@@ -2085,3 +2094,13 @@ En el [[navayana|budismo navayana]], *The Buddha and His Dhamma*, publicado pós
 613. [B. R. Ambedkar, The Buddha and His Dhamma, ed. Aakash Singh Rathore y Ajay Verma, libro IV, Oxford University Press](https://academic.oup.com/book/33054/chapter-abstract/281606907).
 
 614. [B. R. Ambedkar, The Buddha and His Dhamma, libro III, Oxford University Press](https://academic.oup.com/book/33054/chapter-abstract/281605612).
+
+615. [David Drewes, Early Mahayana, Oxford Bibliographies in Buddhism](https://doi.org/10.1093/obo/9780195393521-0145).
+
+616. [84000, The Transcendent State of Wisdom in Eight Thousand Lines, Toh 12](https://84000.co/translation/b43ac3f8-f616-4db3-a6ff-cbce4e6ad6dc?right=open%3Aendnotes%3A84fcf4b5-f95f-421f-8f45-e95189da9d3c).
+
+617. [84000, The White Lotus of the Good Dharma, Toh 113](https://84000.co/translation/7711a098-9c12-4bf6-aecf-0cae08f05026?main=open%3Atranslation%3Afc869b31-91ad-4f6d-9cb4-c8c0dbbeb8fe).
+
+618. [84000, Publishing Translations from the Tengyur](https://scholar.84000.co/article/publishing-translations-from-the-tengyur).
+
+619. [CBETA, Chinese Electronic Tripiṭaka Collection](https://archive2.cbeta.org/cbreader/help/copyright_e.htm).

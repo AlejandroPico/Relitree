@@ -1,7 +1,7 @@
 ---
 estado: completo
 fase: E42
-palabras: 17747
+palabras: 17854
 titulo_indice: Budismo
 ficha_resumen: {"Cronología":"Desde aproximadamente 450 a. C.; actividad de Gautama","Origen":"Norte del subcontinente indio; medio shramánico","Enseñanzas":"Cuatro nobles verdades, sendero óctuple, karma, no-yo y liberación","Textos":"Canon pali, colecciones chinas y tibetanas, sutras y tratados","Tradiciones":"Theravada, mahayana y vajrayana; linajes y escuelas diversos","Comunidades":"Sangha monástica y laica; redes internacionales","Población":"324 millones de afiliados estimados en 2020 (Pew, 2025)"}
 fuentes:
@@ -92,6 +92,13 @@ fuentes:
   - "https://iucat.iu.edu/iusb/927964"
   - "https://academic.oup.com/book/33054/chapter-abstract/281606907"
   - "https://www.ncm.nic.in/home/pdf/statistical%20report/minority_population.pdf"
+  - "https://doi.org/10.1093/obo/9780195393521-0145"
+  - "https://plato.stanford.edu/entries/madhyamaka/"
+  - "https://plato.stanford.edu/entries/yogacara/"
+  - "https://www.buddhismuskunde.uni-hamburg.de/pdf/5-personen/analayo/theravadavinaya.pdf"
+  - "https://doi.org/10.1093/obo/9780195393521-0069"
+  - "https://doi.org/10.1093/obo/9780195393521-0160"
+  - "https://doi.org/10.1093/actrade/9780199663835.003.0006"
 ---
 
 # Budismo
@@ -784,6 +791,10 @@ La ficha [[vipassana|Movimiento vipassana]] desarrolla la expansión de la instr
 
 La incorporación pública de B. R. Ambedkar y sus seguidores al budismo el 14 de octubre de 1956, en Nagpur, constituye un episodio singular de la historia del budismo moderno. [[navayana|Navayana]] emplea el lenguaje del Dhamma, los refugios y los preceptos, y los relaciona de forma característica con la crítica a la exclusión por castas, la educación y el ideal de igualdad. El encuentro con el monje Bhante Chandramani enlaza la conversión con instituciones budistas existentes; la interpretación doctrinal elaborada por Ambedkar no se identifica, sin embargo, con el conjunto de sus enseñanzas. *The Buddha and His Dhamma*, publicada en 1957, es la obra fundamental del fundador. La importancia de Maharashtra en los registros censales budistas de India en 2011 no equivale a disponer de un recuento individual de esta corriente. Los centros conmemorativos de Nagpur y Mumbai ilustran el desarrollo de una nueva geografía religiosa junto al patrimonio budista antiguo. [82, 83, 84, 85, 86, 87]
 
+### Mahayana: continuidad doctrinal y diferenciación regional
+
+El [[mahayana|Mahayana]] se documenta mediante textos tempranos, manuscritos y traducciones conservadas, sin que estos testimonios permitan fijar un fundador individual ni una separación institucional única. Su literatura articula el camino del bodhisattva, las perfecciones, la sabiduría y la compasión, con importantes desarrollos de Madhyamaka, Yogācāra, la naturaleza de buda y los campos de budas. Los linajes de ordenación Dharmaguptaka y Mūlasarvāstivāda muestran que el criterio institucional de Vinaya se distingue de la historia del Mahāyāna. La recepción china, coreana, japonesa, vietnamita e himaláyica dio lugar a nuevas escuelas y combinaciones de prácticas. Los agregados demográficos mundiales de budistas no deben leerse como población exclusiva del gran vehículo. [88, 89, 90, 91, 92, 93, 94]
+
 ## Fuentes
 
 1. [Rupert Gethin, The Foundations of Buddhism (Oxford, 1998), referencia bibliográfica Stanford](https://buddhiststudies.stanford.edu/book-3).
@@ -895,3 +906,17 @@ La incorporación pública de B. R. Ambedkar y sus seguidores al budismo el 14 d
 86. [B. R. Ambedkar, The Buddha and His Dhamma, ed. Aakash Singh Rathore y Ajay Verma, libro IV, Oxford University Press](https://academic.oup.com/book/33054/chapter-abstract/281606907).
 
 87. [National Commission for Minorities, Minority Population (2011 Census), tabla nacional y estatal](https://www.ncm.nic.in/home/pdf/statistical%20report/minority_population.pdf).
+
+88. [David Drewes, Early Mahayana, Oxford Bibliographies in Buddhism](https://doi.org/10.1093/obo/9780195393521-0145).
+
+89. [Stanford Encyclopedia of Philosophy, Madhyamaka](https://plato.stanford.edu/entries/madhyamaka/).
+
+90. [Stanford Encyclopedia of Philosophy, Yogācāra](https://plato.stanford.edu/entries/yogacara/).
+
+91. [Bhikkhu Anālayo, Theravāda Vinaya and Bhikkhunī Ordination, estudios comparados](https://www.buddhismuskunde.uni-hamburg.de/pdf/5-personen/analayo/theravadavinaya.pdf).
+
+92. [Ruben L. F. Habito, Three Bodies of the Buddha (Trikāya), Oxford Bibliographies](https://doi.org/10.1093/obo/9780195393521-0069).
+
+93. [Matthew Kapstein, Tathāgatagarbha, Oxford Bibliographies](https://doi.org/10.1093/obo/9780195393521-0160).
+
+94. [Damien Keown, The Spread of Buddhism, Oxford University Press (2013)](https://doi.org/10.1093/actrade/9780199663835.003.0006).

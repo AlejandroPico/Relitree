@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 9416
+palabras: 9494
 fuentes:
   - "https://www.pewresearch.org/religion/2025/06/09/hindu-population-change/"
   - "https://pluralism.org/hinduism"
@@ -600,6 +600,7 @@ fuentes:
   - "https://eparlib.sansad.in/bitstream/123456789/983301/1/AU1489.pdf"
   - "https://des2.mahaonline.gov.in/files/publication/HBS_2022.pdf"
   - "https://www.censusindia.gov.in/nada/index.php/catalog/11382"
+  - "https://www.pewresearch.org/short-reads/2024/06/17/6-facts-about-religion-and-spirituality-in-east-asian-societies/"
 ---
 
 # Mapa religioso actual: demografía y tendencias
@@ -1340,6 +1341,10 @@ El movimiento de [[dhammakaya|Wat Phra Dhammakaya]] se originó en Tailandia y t
 
 Para contextualizar la implantación del [[navayana|budismo navayana]], el censo indio de 2011 registró 8.442.972 budistas en India y 6.531.200 en Maharashtra. El estado concentraba entonces aproximadamente el 77,36 % de los budistas censados en el país; en relación con su población estatal, los budistas representaban cerca del 5,81 %. Estos datos corresponden a **todos los budistas** en cada unidad territorial y a la fecha de aquel censo. No miden por separado las corrientes Navayana ni permiten atribuir a esta escuela la totalidad del agregado estatal o nacional. Se mantiene la distinción entre censo confesional y estudios de movimientos religiosos. [581, 582, 583, 428]
 
+### Mahayana, identidad y mediciones de Asia oriental
+
+Pew Research Center estimó en su informe de 2025 aproximadamente 343 millones de budistas en el mundo en 2010 y 324 millones en 2020, incluyendo todas las ramas. Las cifras no son estimaciones exclusivas de [[mahayana|Mahayana]]. Las encuestas de Asia oriental muestran la importancia de distinguir la identificación religiosa declarada de la participación en ceremonias y otras prácticas. Se mantienen los agregados y las estimaciones alternativas con sus respectivos métodos, sin distribuir automáticamente los totales nacionales entre escuelas. [548, 584, 551]
+
 ## Fuentes
 
 - Conrad Hackett y colaboradores. [How the Global Religious Landscape Changed From 2010 to 2020](https://www.pewresearch.org/religion/2025/06/09/how-the-global-religious-landscape-changed-from-2010-to-2020/). Pew Research Center, 2025.
@@ -1972,3 +1977,5 @@ Para contextualizar la implantación del [[navayana|budismo navayana]], el censo
 582. [Government of Maharashtra, Handbook of Basic Statistics 2022](https://des2.mahaonline.gov.in/files/publication/HBS_2022.pdf).
 
 583. [Census of India, C-01: Population by religious community, 2011](https://www.censusindia.gov.in/nada/index.php/catalog/11382).
+
+584. [Pew Research Center, Key Facts About Religion and Spirituality in East Asian Societies (2024)](https://www.pewresearch.org/short-reads/2024/06/17/6-facts-about-religion-and-spirituality-in-east-asian-societies/).

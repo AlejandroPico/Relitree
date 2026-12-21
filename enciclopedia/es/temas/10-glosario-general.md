@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 9857
+palabras: 9922
 fuentes:
   - "https://fid4sa-repository.ub.uni-heidelberg.de/110/1/VedicCanon_1997.pdf"
   - "https://vedicheritage.gov.in/introduction/"
@@ -676,6 +676,10 @@ fuentes:
   - "https://scholar.baws.in/EN/Volume_11/"
   - "https://academic.oup.com/book/33054/chapter-abstract/281606907"
   - "https://indiacinehub.gov.in/index.php/location/deeksha-bhoomi"
+  - "https://doi.org/10.1093/actrade/9780199663835.003.0005"
+  - "https://plato.stanford.edu/entries/madhyamaka/"
+  - "https://doi.org/10.1093/obo/9780195393521-0069"
+  - "https://doi.org/10.1093/obo/9780195393521-0160"
 ---
 
 # Glosario general
@@ -1580,6 +1584,10 @@ En [[gaudiya|Vaishnavismo gaudiya]], **rasa** designa el sabor afectivo de la re
 
 **Navayāna**: denominación del movimiento budista moderno relacionado con B. R. Ambedkar y la conversión pública de 1956. **Dhamma**: voz pali cuyo alcance doctrinal y ético es amplio; en esta particular relectura, Ambedkar subraya la orientación moral de las relaciones humanas. **Deekshabhoomi**: lugar de Nagpur asociado con la conversión y monumento de memoria posterior. **Dhammachakra Pravartan Din**: conmemoración de la adopción del budismo en Nagpur. Véase [[navayana|Navayana]] para distinguir el contexto moderno de los usos anteriores de la terminología budista. [655, 656, 657]
 
+### Mahayana: vehículo, bodhicitta, vacuidad y cuerpos del Buda
+
+**Mahāyāna**: gran vehículo; familia de tradiciones y textos budistas. **Bodhicitta**: aspiración al despertar orientada al beneficio de los seres. **Pāramitā**: perfección cultivada en ese itinerario. **Śūnyatā**: vacuidad, cuyo sentido analítico no equivale a vacío físico ni a inexistencia absoluta. **Trikāya**: doctrina de tres dimensiones o cuerpos de la budeidad. **Tathāgatagarbha**: término ligado a la naturaleza o potencial de budeidad, interpretado de modos diversos. Véase [[mahayana|Mahayana]]. [658, 597, 659, 660, 661]
+
 ## Fuentes
 
 - Relitree. [Guía para agentes y colaboradores](https://github.com/AlejandroPico/Relitree/blob/main/agentes.md).
@@ -2293,3 +2301,11 @@ En [[gaudiya|Vaishnavismo gaudiya]], **rasa** designa el sabor afectivo de la re
 656. [B. R. Ambedkar, The Buddha and His Dhamma, ed. Aakash Singh Rathore y Ajay Verma, libro IV, Oxford University Press](https://academic.oup.com/book/33054/chapter-abstract/281606907).
 
 657. [India Cine Hub, Deeksha Bhoomi, patrimonio y conmemoración](https://indiacinehub.gov.in/index.php/location/deeksha-bhoomi).
+
+658. [Damien Keown, The Mahāyāna, Buddhism: A Very Short Introduction, Oxford University Press (2013)](https://doi.org/10.1093/actrade/9780199663835.003.0005).
+
+659. [Stanford Encyclopedia of Philosophy, Madhyamaka](https://plato.stanford.edu/entries/madhyamaka/).
+
+660. [Ruben L. F. Habito, Three Bodies of the Buddha (Trikāya), Oxford Bibliographies](https://doi.org/10.1093/obo/9780195393521-0069).
+
+661. [Matthew Kapstein, Tathāgatagarbha, Oxford Bibliographies](https://doi.org/10.1093/obo/9780195393521-0160).

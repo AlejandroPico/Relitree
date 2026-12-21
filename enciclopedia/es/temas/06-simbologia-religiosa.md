@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 9719
+palabras: 9814
 fuentes:
   - "https://academic.oup.com/book/50014/chapter-abstract/422709244"
   - "https://gretil.sub.uni-goettingen.de/gretil.htm"
@@ -576,6 +576,10 @@ fuentes:
   - "https://daic.gov.in/panchteerth.html"
   - "https://indiacinehub.gov.in/index.php/location/deeksha-bhoomi"
   - "https://commons.wikimedia.org/wiki/File:Diksha_Bhumi.jpg"
+  - "https://www.bdkamerica.org/product/the-three-pure-land-sutras/"
+  - "https://www.metmuseum.org/art/collection/search/42725"
+  - "https://www.metmuseum.org/exhibitions/bodhisattvas-wisdom-compassion-power"
+  - "https://www.metmuseum.org/art/collection/search/38177"
 ---
 
 # Simbología religiosa comparada
@@ -1334,6 +1338,10 @@ El gran monumento de Pathum Thani, cuya construcción comenzó en 1995, emplea u
 
 La rueda del Dhamma y las representaciones del Buda enlazan al [[navayana|Navayana]] con un patrimonio simbólico budista compartido; el retrato de Ambedkar acompañado de libros o documentos remite además a una memoria moderna de formación, actividad política y emancipación. La presencia de dichos retratos en actos civiles no identifica por sí sola el credo de todos los asistentes. La forma de estupa de Deekshabhoomi, en Nagpur, incorpora un lenguaje arquitectónico antiguo a un edificio construido para recordar una conversión del siglo XX. No debe confundirse con un resto arqueológico de una escuela antigua. [561, 562, 563]
 
+### Iconografía mahayana y pluralidad de representaciones
+
+El [[mahayana|Mahayana]] desarrolló un repertorio de imágenes de budas y bodhisattvas. Avalokiteśvara representa de manera destacada la compasión y su recepción como Guanyin ofrece un ejemplo de transformación iconográfica en China. Las imágenes de Mañjuśrī remiten a la sabiduría; la rueda y el loto son símbolos budistas compartidos. Las representaciones de Amitābha y los motivos de sus campos de buda deben situarse en sus propios contextos iconográficos y textuales. La apariencia de una estatua no permite establecer una afiliación institucional sin considerar el lugar, la fecha, los demás atributos y el uso de la obra. [564, 565, 566, 567]
+
 ## Fuentes
 
 - The Metropolitan Museum of Art. [The Art of South and Southeast Asia: A Resource for Educators](https://resources.metmuseum.org/resources/metpublications/pdf/The_Art_of_South_and_Southeast_Asia_A_Resource_for_Educators.pdf). Apartados de iconografía budista.
@@ -1942,3 +1950,11 @@ La rueda del Dhamma y las representaciones del Buda enlazan al [[navayana|Navaya
 562. [India Cine Hub, Deeksha Bhoomi, patrimonio y conmemoración](https://indiacinehub.gov.in/index.php/location/deeksha-bhoomi).
 
 563. [Koshy Koshy, fotografía de Deeksha Bhoomi (2007), ficha documental de Wikimedia Commons; enlace sin reproducción local nueva](https://commons.wikimedia.org/wiki/File:Diksha_Bhumi.jpg).
+
+564. [BDK America, The Three Pure Land Sutras](https://www.bdkamerica.org/product/the-three-pure-land-sutras/).
+
+565. [Metropolitan Museum of Art, Bodhisattva Avalokiteshvara (Guanyin), China, siglos X–XI](https://www.metmuseum.org/art/collection/search/42725).
+
+566. [Metropolitan Museum of Art, Bodhisattvas of Wisdom, Compassion, and Power](https://www.metmuseum.org/exhibitions/bodhisattvas-wisdom-compassion-power).
+
+567. [Metropolitan Museum of Art, Bodhisattva Avalokiteshvara, sur de Tailandia](https://www.metmuseum.org/art/collection/search/38177).

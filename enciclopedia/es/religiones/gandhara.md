@@ -1,7 +1,7 @@
 ---
 estado: completo
 fase: E44
-palabras: 10340
+palabras: 10422
 ficha_resumen: {"Ámbito":"Noroeste de Pakistán y Afganistán oriental; Gran Gandhara","Período":"Especial desarrollo en los primeros siglos de nuestra era","Tradiciones":"Pluralidad de nikāyas y literatura Mahāyāna","Lengua y escritura":"Gāndhārī y kharoṣṭhī, entre otras","Patrimonio":"Taxila, Takht-i-Bahi, Swat, Hadda; estupas, esculturas y manuscritos"}
 fuentes:
   - "https://www.metmuseum.org/met-publications/the-art-of-gandhara-in-the-metropolitan-museum-of-art"
@@ -24,6 +24,8 @@ fuentes:
   - "https://uwapress.uw.edu/book/9780295750736/three-early-mahayana-treatises-from-gandhara/"
   - "https://www.metmuseum.org/art/collection/search/38428"
   - "https://www.metmuseum.org/art/collection/search/38112"
+  - "https://doi.org/10.1093/obo/9780195393521-0145"
+  - "https://84000.co/translation/b43ac3f8-f616-4db3-a6ff-cbce4e6ad6dc?right=open%3Aendnotes%3A84fcf4b5-f95f-421f-8f45-e95189da9d3c"
 ---
 
 # Budismo de Gandhara
@@ -478,6 +480,10 @@ La ficha identifica reparaciones antiguas en el recipiente. Esta característica
 
 La comparación de las cinco obras enseña a no confundir un catálogo visual de esculturas con una historia doctrinal completa del budismo regional. Las figuras y los depósitos documentan decisiones de taller, posibilidades materiales y gestos de devoción; las inscripciones y manuscritos son necesarios para reconstruir las afiliaciones de comunidades y sus programas de enseñanza. Las reproducciones digitales con licencia abierta facilitan este estudio comparativo, mientras que los números de inventario permiten regresar a la documentación institucional exacta.
 
+### Gandhara y testimonios tempranos del Mahayana
+
+Los primeros manuscritos mahayana conservados constituyen una de las líneas de evidencia para el estudio del [[mahayana|Mahayana]] inicial. Entre ellos hay testimonios de Prajñāpāramitā en gandhari de los primeros siglos de nuestra era. La datación del objeto material establece una evidencia de circulación del texto, pero no determina por sí sola el lugar inicial y la fecha exacta de composición. La diversidad de la escultura gandhárica exige asimismo distinguir contexto regional, atributos iconográficos e identidad doctrinal de un eventual donante o lector. [21, 22]
+
 ## Fuentes
 
 1. [Kurt A. Behrendt, The Art of Gandhara in The Metropolitan Museum of Art (2007).](https://www.metmuseum.org/met-publications/the-art-of-gandhara-in-the-metropolitan-museum-of-art)
@@ -519,3 +525,7 @@ La comparación de las cinco obras enseña a no confundir un catálogo visual de
 19. [Metropolitan Museum of Art, Reliquary, 1987.142.47a, b; ca. siglos I–III.](https://www.metmuseum.org/art/collection/search/38428)
 
 20. [Metropolitan Museum of Art, Reliquary, 1987.142.208a–i; ca. siglos I–III.](https://www.metmuseum.org/art/collection/search/38112)
+
+21. [David Drewes, Early Mahayana, Oxford Bibliographies in Buddhism](https://doi.org/10.1093/obo/9780195393521-0145).
+
+22. [84000, The Transcendent State of Wisdom in Eight Thousand Lines, Toh 12](https://84000.co/translation/b43ac3f8-f616-4db3-a6ff-cbce4e6ad6dc?right=open%3Aendnotes%3A84fcf4b5-f95f-421f-8f45-e95189da9d3c).

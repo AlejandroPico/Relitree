@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 9782
+palabras: 9857
 fuentes:
   - "https://fid4sa-repository.ub.uni-heidelberg.de/110/1/VedicCanon_1997.pdf"
   - "https://ich.unesco.org/en/RL/vedic-chanting-00062"
@@ -729,6 +729,8 @@ fuentes:
   - "https://scholar.baws.in/EN/Volume_11/"
   - "https://iucat.iu.edu/iusb/927964"
   - "https://navayana.org/products/buddhism-in-india/?v=14169eaccff3"
+  - "https://doi.org/10.1093/obo/9780195393521-0145"
+  - "https://www.buddhismuskunde.uni-hamburg.de/pdf/5-personen/analayo/theravadavinaya.pdf"
 ---
 
 # Historia del estudio de las religiones
@@ -1503,6 +1505,10 @@ El estudio de [[vipassana|vipassana]] examina cómo la difusión del Abhidhamma 
 
 El origen moderno del [[navayana|Navayana]] se explica mediante la combinación de fuentes intelectuales y sociales: los estudios de Ambedkar, sus campañas contra la discriminación, su intervención en los trabajos constitucionales, la búsqueda de una nueva pertenencia religiosa y la conversión pública de 1956. Su proyecto no surge de una escisión administrativa identificable con los concilios budistas antiguos. Tampoco cabe reducirlo a una adscripción partidaria. Las cifras de la ceremonia varían entre relatos y estimaciones; el investigador debe distinguir asistentes, convertidos y poblaciones censadas posteriormente. La obra póstuma y los estudios de Eleanor Zelliot y Gail Omvedt ayudan a examinar por separado el pensamiento del fundador y la continuidad de las comunidades. [704, 705, 706, 707, 708, 709, 710]
 
+### Mahayana: crítica de los relatos de origen único
+
+El estudio moderno de los orígenes del [[mahayana|Mahāyāna]] diferencia transmisión manuscrita, producción de sutras, ideales del bodhisattva, prácticas devocionales y linajes monásticos. Las hipótesis que lo explicaban exclusivamente como una protesta del laicado o una derivación directa de una escuela antigua no abarcan las evidencias disponibles. Los contextos arqueológicos de Gandhara, Nalanda y Dunhuang representan momentos y ámbitos distintos; la fecha de un manuscrito conservado no equivale automáticamente a la de composición de la obra. [711, 635, 636, 712]
+
 ## Fuentes
 
 - Talal Asad. [Genealogies of Religion](https://www.press.jhu.edu/books/title/1644/genealogies-religion). Johns Hopkins University Press, 1993.
@@ -2271,3 +2277,7 @@ El origen moderno del [[navayana|Navayana]] se explica mediante la combinación 
 709. [Eleanor Zelliot, From Untouchable to Dalit: Essays on the Ambedkar Movement, ficha bibliográfica de Indiana University Libraries](https://iucat.iu.edu/iusb/927964).
 
 710. [Gail Omvedt, Buddhism in India: Challenging Brahmanism and Caste, ficha editorial](https://navayana.org/products/buddhism-in-india/?v=14169eaccff3).
+
+711. [David Drewes, Early Mahayana, Oxford Bibliographies in Buddhism](https://doi.org/10.1093/obo/9780195393521-0145).
+
+712. [Bhikkhu Anālayo, Theravāda Vinaya and Bhikkhunī Ordination, estudios comparados](https://www.buddhismuskunde.uni-hamburg.de/pdf/5-personen/analayo/theravadavinaya.pdf).

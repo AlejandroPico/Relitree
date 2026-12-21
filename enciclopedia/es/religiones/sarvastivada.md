@@ -1,7 +1,7 @@
 ---
 estado: completo
 fase: E44
-palabras: 10098
+palabras: 10176
 ficha_resumen: {"Ámbito":"Noroeste de India, Kashmir, Gandhara y Asia central","Doctrina":"Existencia de los dharmas en los tres tiempos; actividad presente diferenciada","Textos":"Siete tratados de Abhidharma, Mahāvibhāṣā y Kośa","Maestros":"Kātyāyanīputra, Vasubandhu y Saṃghabhadra","Herencia":"Abhidharma y continuidad textual; Mūlasarvāstivāda debe distinguirse"}
 fuentes:
   - "https://doi.org/10.1093/acrefore/9780199340378.013.682"
@@ -20,6 +20,8 @@ fuentes:
   - "https://iep.utm.edu/pudgalavada-buddhist-philosophy/"
   - "https://suttacentral.net/"
   - "https://84000.co/post/vinaya-in-action-a-monastic-training-program"
+  - "https://plato.stanford.edu/entries/yogacara/"
+  - "https://www.buddhismuskunde.uni-hamburg.de/pdf/5-personen/analayo/theravadavinaya.pdf"
 ---
 
 # Sarvāstivāda
@@ -459,6 +461,10 @@ No hay una estadística actual de población perteneciente al Sarvāstivāda ant
 
 La investigación continúa afinando las atribuciones de manuscritos, relaciones entre versiones y contextos de los tratados. Algunos problemas importantes permanecen abiertos: la secuencia exacta de las primeras filiaciones, las circunstancias históricas de la compilación Vibhāṣā y la relación de las tradiciones Sarvāstivāda y Mūlasarvāstivāda. Estas incertidumbres no reducen la relevancia de su aportación. Muestran, por el contrario, la necesidad de un estudio que combine historia de las instituciones, filología, filosofía y arqueología. La contribución más profunda de la escuela fue estudiar de manera sistemática cómo pueden comprenderse los fenómenos condicionados sin abandonar la finalidad religiosa de superar las causas del sufrimiento.
 
+### Sarvastivada y desarrollos mahayana
+
+Los pensadores del [[mahayana|Mahāyāna]] trabajaron en un campo doctrinal en que circulaban categorías abhidharma y argumentos relacionados con escuelas antiguas, como Sarvastivada. El estudio y la crítica de una teoría anterior no equivalen a la pertenencia a una misma organización. Las tradiciones de Vinaya relacionadas con Mūlasarvāstivāda, transmitidas en contextos tibetanos, tampoco implican una adopción homogénea de todas las posiciones vaibhāṣika. Las obras vinculadas a Vasubandhu permiten examinar problemas de atribución y recepción entre ámbitos abhidharma y Yogācāra. [17, 18]
+
 ## Fuentes
 
 1. [K. L. Dhammajoti, Sarvāstivāda Abhidharma, Oxford Research Encyclopedia of Religion (2020).](https://doi.org/10.1093/acrefore/9780199340378.013.682)
@@ -492,3 +498,7 @@ La investigación continúa afinando las atribuciones de manuscritos, relaciones
 15. [SuttaCentral, colecciones comparables de discursos tempranos.](https://suttacentral.net/)
 
 16. [84000, Vinaya in Action: A Monastic Training Program.](https://84000.co/post/vinaya-in-action-a-monastic-training-program)
+
+17. [Stanford Encyclopedia of Philosophy, Yogācāra](https://plato.stanford.edu/entries/yogacara/).
+
+18. [Bhikkhu Anālayo, Theravāda Vinaya and Bhikkhunī Ordination, estudios comparados](https://www.buddhismuskunde.uni-hamburg.de/pdf/5-personen/analayo/theravadavinaya.pdf).

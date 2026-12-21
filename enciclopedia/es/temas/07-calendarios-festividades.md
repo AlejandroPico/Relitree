@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 9276
+palabras: 9357
 fuentes:
   - "https://books.google.com/books?vid=ISBN0521438780"
   - "https://academic.oup.com/book/36659"
@@ -517,6 +517,8 @@ fuentes:
   - "https://en.dhammakaya.net/about-us/foundation/the-great-dhammakaya-cetiya/"
   - "https://daic.gov.in/panchteerth.html"
   - "https://indiacinehub.gov.in/index.php/location/deeksha-bhoomi"
+  - "https://www.pewresearch.org/short-reads/2024/06/17/6-facts-about-religion-and-spirituality-in-east-asian-societies/"
+  - "https://doi.org/10.1093/actrade/9780199663835.003.0006"
 ---
 
 # Calendarios y festividades del mundo
@@ -1283,6 +1285,10 @@ Wat Phra Dhammakaya asocia el comienzo de su actividad el 20 de febrero de 1970 
 
 El calendario de las comunidades [[navayana|Navayana]] incluye Ambedkar Jayanti (14 de abril, nacimiento del fundador), Mahaparinirvan Din (6 de diciembre, fallecimiento) y Dhammachakra Pravartan Din, asociado con la festividad de Ashoka Vijayadashami y con la conversión del 14 de octubre de 1956. La festividad ritual y el aniversario gregoriano no tienen por qué coincidir cada año. Nagpur, escenario de la conversión, y Mumbai, donde tuvo lugar su cremación, son lugares diferentes de conmemoración. La participación en los actos de aniversario puede extenderse más allá de la comunidad religiosa; Vesak se comparte con otras tradiciones budistas. [505, 506]
 
+### Calendarios mahayana: diversidad regional
+
+Las tradiciones [[mahayana|mahayana]] participan de diversas conmemoraciones de la vida de Gautama, y en Asia oriental y el Himalaya se articulan además con aniversarios de maestros, cultos de bodhisattvas y festividades familiares. El calendario lunisolar, las adaptaciones a calendarios civiles y el repertorio regional de celebraciones producen variaciones. Para documentar una festividad concreta hay que identificar la institución y el calendario que emplea. El respeto a los difuntos o la visita familiar al templo no indican necesariamente una adscripción religiosa exclusiva. [507, 508]
+
 ## Fuentes
 
 - U.S. Naval Observatory. [Introduction to Calendars](https://aa.usno.navy.mil/faq/calendars).
@@ -1832,3 +1838,7 @@ El calendario de las comunidades [[navayana|Navayana]] incluye Ambedkar Jayanti 
 505. [Dr. Ambedkar International Centre, Panchteerth: lugares de memoria](https://daic.gov.in/panchteerth.html).
 
 506. [India Cine Hub, Deeksha Bhoomi, patrimonio y conmemoración](https://indiacinehub.gov.in/index.php/location/deeksha-bhoomi).
+
+507. [Pew Research Center, Key Facts About Religion and Spirituality in East Asian Societies (2024)](https://www.pewresearch.org/short-reads/2024/06/17/6-facts-about-religion-and-spirituality-in-east-asian-societies/).
+
+508. [Damien Keown, The Spread of Buddhism, Oxford University Press (2013)](https://doi.org/10.1093/actrade/9780199663835.003.0006).
