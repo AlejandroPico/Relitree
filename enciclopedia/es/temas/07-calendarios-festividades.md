@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 9105
+palabras: 9181
 fuentes:
   - "https://books.google.com/books?vid=ISBN0521438780"
   - "https://academic.oup.com/book/36659"
@@ -512,6 +512,9 @@ fuentes:
   - "https://es.dhamma.org/reference-material/code-of-discipline/"
   - "https://www.paaukforestmonastery.org/"
   - "https://www.dharma.org/about-us/ims-history/"
+  - "https://www.dhammakaya.net/about-us/dhammakaya-temple-history"
+  - "https://en.dhammakaya.net/our-activities/dhammachai-day/"
+  - "https://en.dhammakaya.net/about-us/foundation/the-great-dhammakaya-cetiya/"
 ---
 
 # Calendarios y festividades del mundo
@@ -1270,6 +1273,10 @@ En el ámbito tailandés, el círculo de Mongkut se relacionó con el impulso de
 
 El [[vipassana|movimiento vipassana]] moderno organiza retiros de diversas duraciones; la red de Goenka utiliza de manera destacada cursos introductorios de diez días. El calendario de cursos de una red no es un calendario litúrgico exclusivo del movimiento. En monasterios de orientación theravāda se mantienen observancias lunares, festividades como Vesak y actividades relacionadas con vassa y kathina, mientras que los centros no monásticos pueden ofrecer programas adaptados a las responsabilidades de sus asistentes. Ninguna duración de un curso certifica por sí sola el progreso espiritual del participante. [499, 500, 501]
 
+### Dhammakaya y conmemoraciones institucionales
+
+Wat Phra Dhammakaya asocia el comienzo de su actividad el 20 de febrero de 1970 a la celebración de Māgha Pūjā. El templo comparte las fiestas religiosas theravāda y organiza grandes actos de veneración, recitación y ofrendas, así como actividades que recuerdan a sus fundadores. Las celebraciones propias de la institución no constituyen un calendario canónico separado de Vesak, uposatha, vassa y kathina. [[dhammakaya|Dhammakaya]] explica la combinación de eventos públicos, práctica de meditación y memoria institucional. [502, 503, 504]
+
 ## Fuentes
 
 - U.S. Naval Observatory. [Introduction to Calendars](https://aa.usno.navy.mil/faq/calendars).
@@ -1809,3 +1816,9 @@ El [[vipassana|movimiento vipassana]] moderno organiza retiros de diversas durac
 500. [Pa-Auk Tawya Meditation Centre, enseñanza y condiciones de formación, sitio institucional.](https://www.paaukforestmonastery.org/).
 
 501. [Insight Meditation Society, IMS History, cronología institucional.](https://www.dharma.org/about-us/ims-history/).
+
+502. [Dhammakaya Foundation, History of the Dhammakaya Temple, historia institucional.](https://www.dhammakaya.net/about-us/dhammakaya-temple-history).
+
+503. [Dhammakaya Foundation, Dhammachai Day, conmemoración y relato institucional.](https://en.dhammakaya.net/our-activities/dhammachai-day/).
+
+504. [Dhammakaya Foundation, The Great Dhammakaya Cetiya, descripción institucional del monumento.](https://en.dhammakaya.net/about-us/foundation/the-great-dhammakaya-cetiya/).

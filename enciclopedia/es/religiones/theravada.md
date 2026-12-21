@@ -1,7 +1,7 @@
 ---
 estado: completo
 fase: E45
-palabras: 10585
+palabras: 10679
 ficha_resumen: {"Ámbito":"Sri Lanka, Sudeste Asiático y diásporas","Cronología":"Raíces antiguas; consolidación en Sri Lanka y redes medievales","Textos":"Tipiṭaka pali, Aṭṭhakathā y manuales","Doctrina":"Cuatro verdades, originación dependiente, no-yo y nibbāna","Organización":"Linajes monásticos, comunidades laicas y centros de estudio"}
 fuentes:
   - "https://assets.cambridge.org/97805213/64287/sample/9780521364287ws.pdf"
@@ -32,6 +32,10 @@ fuentes:
   - "https://www.shambhala.com/products/s-n-goenka-emissary-of-insight"
   - "https://www.paaukforestmonastery.org/"
   - "https://api.pageplace.de/preview/DT0400.9781351050746_A39737655/preview-9781351050746_A39737655.pdf"
+  - "https://www.cambridge.org/core/books/abs/buddhism-legitimation-and-conflict/wat-phra-thammakaay-movement/2EAE72BC8EC26957EA2C74C02073CB6D"
+  - "https://doi.org/10.25501/SOAS.00007499"
+  - "https://suttacentral.net/dn27/en/sujato"
+  - "https://doi.org/10.1016/j.religion.2006.10.001"
 ---
 
 # Budismo theravada
@@ -469,6 +473,10 @@ Relitree diferencia esta tradición general de los movimientos particulares [[dh
 
 [[vipassana|Movimiento vipassana]] designa una historia de redes de enseñanza de visión interior y acceso de laicos a la práctica intensiva, desarrollada especialmente en Myanmar durante los siglos XIX y XX. No equivale al concepto pali vipassanā en todos sus usos anteriores. Ledi Sayadaw vinculó el conocimiento del Abhidhamma y la preservación del sāsana; U Ba Khin y Goenka y la línea de Mahāsi difundieron modelos diferentes. Otros centros como Pa-Auk combinan explícitamente serenidad y discernimiento. Las conexiones internacionales con programas de mindfulness deben distinguir sus objetivos educativos o clínicos de los fines religiosos de liberación. [24, 25, 26, 27, 28]
 
+### Dhammakaya en el budismo tailandés contemporáneo
+
+[[dhammakaya|Dhammakaya]] reúne una enseñanza de meditación relacionada con Sodh en Wat Paknam y, de manera específica, el movimiento asociado al centro de Pathum Thani iniciado en 1970. El uso del término pali dhammakāya tiene antecedentes en textos como DN 27, pero no prueba la identidad de todos los elementos de la técnica moderna con la práctica antigua. La controversia sobre nibbāna y anattā constituye una cuestión de interpretación que no debe confundirse con procedimientos patrimoniales o penales. El movimiento se encuentra en el contexto Mahānikāya, y otros establecimientos vinculados a Sodh tienen historias propias. [29, 30, 31, 32]
+
 ## Fuentes
 
 1. [Mohan Wijayaratna, Buddhist Monastic Life (Cambridge University Press), introducción.](https://assets.cambridge.org/97805213/64287/sample/9780521364287ws.pdf)
@@ -526,3 +534,11 @@ Relitree diferencia esta tradición general de los movimientos particulares [[dh
 27. [Pa-Auk Tawya Meditation Centre, enseñanza y condiciones de formación, sitio institucional.](https://www.paaukforestmonastery.org/).
 
 28. [Routledge Handbook of Yoga and Meditation Studies, muestra editorial, capítulo sobre antecedentes budistas de enfoques contemporáneos de mindfulness.](https://api.pageplace.de/preview/DT0400.9781351050746_A39737655/preview-9781351050746_A39737655.pdf).
+
+29. [Peter A. Jackson, Wat Phra Thammakaay Movement, en Buddhism, Legitimation, and Conflict, Cambridge University Press.](https://www.cambridge.org/core/books/abs/buddhism-legitimation-and-conflict/wat-phra-thammakaay-movement/2EAE72BC8EC26957EA2C74C02073CB6D).
+
+30. [Catherine Newell, Monks, Meditation and Missing Links: Continuity, Orthodoxy and the Vijjā Dhammakāya in Thai Buddhism, tesis doctoral SOAS (2008).](https://doi.org/10.25501/SOAS.00007499).
+
+31. [Dīgha Nikāya 27, Aggañña Sutta, SuttaCentral.](https://suttacentral.net/dn27/en/sujato).
+
+32. [Rachelle M. Scott, A New Buddhist Sect? The Dhammakāya Temple and the Politics of Religious Difference, Religion 36 (2006).](https://doi.org/10.1016/j.religion.2006.10.001).

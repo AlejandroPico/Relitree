@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 10031
+palabras: 10121
 fuentes:
   - "https://obnb.uk/p16707532-the-rigveda-the-earliest-religious-poetry-of-india"
   - "https://fid4sa-repository.ub.uni-heidelberg.de/110/1/VedicCanon_1997.pdf"
@@ -619,6 +619,10 @@ fuentes:
   - "https://suttacentral.net/mn10/en/sujato"
   - "https://www.bps.lk/book/practical-insight-meditation"
   - "https://www.bps.lk/book/the-progress-of-insight"
+  - "https://suttacentral.net/dn27/en/sujato"
+  - "https://en.dhammakaya.net/meditation-wisdom/lets-practice/"
+  - "https://doi.org/10.25501/SOAS.00007499"
+  - "https://doi.org/10.1016/j.religion.2006.10.001"
 ---
 
 # Textos sagrados del mundo comparados
@@ -1405,6 +1409,10 @@ En [[theravada|Budismo theravada]], las tres colecciones se distinguen por su fu
 
 El [[vipassana|movimiento vipassana]] moderno remite al Satipaṭṭhāna Sutta (MN 10), a su exposición relacionada en DN 22 y a la tradición de comentarios, entre ellos el Visuddhimagga de Buddhaghosa. Las exposiciones modernas de Ledi Sayadaw, Mahāsi y otros maestros utilizan este patrimonio, pero sus manuales no son sutras antiguos ni constituyen una nueva cesta canónica. La técnica de reconocimiento de Mahāsi y las enseñanzas de U Ba Khin y Goenka organizan ejercicios de modo diferente. La comparación debe diferenciar los discursos pali conservados, la sistematización de los comentarios y la instrucción contemporánea. [603, 604, 605, 606]
 
+### Dhammakāya: término canónico y enseñanza moderna
+
+El estudio de [[dhammakaya|Dhammakaya]] distingue el término pali presente en el Aggañña Sutta (DN 27) de su interpretación específica en la tradición de Sodh Candasaro. La existencia antigua de la expresión no prueba que cada instrucción publicada en los centros modernos de vijjā dhammakāya corresponda literalmente a prácticas de la comunidad antigua. Los textos de presentación de la meditación desarrollada en Wat Paknam y otras ramas son materiales de enseñanza de sus linajes, no un nuevo canon. Las controversias sobre anattā y nibbāna requieren comparar pasajes y contextos de interpretación. [607, 608, 609, 610]
+
 ## Fuentes
 
 - UNESCO. [Tradition of Vedic chanting](https://ich.unesco.org/en/RL/vedic-chanting-00062).
@@ -2053,3 +2061,11 @@ El [[vipassana|movimiento vipassana]] moderno remite al Satipaṭṭhāna Sutta 
 605. [Mahasi Sayadaw, Practical Insight Meditation, Buddhist Publication Society.](https://www.bps.lk/book/practical-insight-meditation).
 
 606. [Mahasi Sayadaw, The Progress of Insight, Buddhist Publication Society.](https://www.bps.lk/book/the-progress-of-insight).
+
+607. [Dīgha Nikāya 27, Aggañña Sutta, SuttaCentral.](https://suttacentral.net/dn27/en/sujato).
+
+608. [Dhammakaya Foundation, Dhammakaya Meditation, descripción de la enseñanza por la propia institución.](https://en.dhammakaya.net/meditation-wisdom/lets-practice/).
+
+609. [Catherine Newell, Monks, Meditation and Missing Links: Continuity, Orthodoxy and the Vijjā Dhammakāya in Thai Buddhism, tesis doctoral SOAS (2008).](https://doi.org/10.25501/SOAS.00007499).
+
+610. [Rachelle M. Scott, A New Buddhist Sect? The Dhammakāya Temple and the Politics of Religious Difference, Religion 36 (2006).](https://doi.org/10.1016/j.religion.2006.10.001).

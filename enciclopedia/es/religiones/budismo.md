@@ -1,7 +1,7 @@
 ---
 estado: completo
 fase: E42
-palabras: 17501
+palabras: 17596
 titulo_indice: Budismo
 ficha_resumen: {"Cronología":"Desde aproximadamente 450 a. C.; actividad de Gautama","Origen":"Norte del subcontinente indio; medio shramánico","Enseñanzas":"Cuatro nobles verdades, sendero óctuple, karma, no-yo y liberación","Textos":"Canon pali, colecciones chinas y tibetanas, sutras y tratados","Tradiciones":"Theravada, mahayana y vajrayana; linajes y escuelas diversos","Comunidades":"Sangha monástica y laica; redes internacionales","Población":"324 millones de afiliados estimados en 2020 (Pew, 2025)"}
 fuentes:
@@ -82,6 +82,10 @@ fuentes:
   - "https://www.jstor.org/stable/j.ctt1rfspg6"
   - "https://www.shambhala.com/products/s-n-goenka-emissary-of-insight"
   - "https://www.insightmeditationcenter.org/books-articles/insight-meditation-in-the-united-states-life-liberty-and-the-pursuit-of-happiness/"
+  - "https://www.cambridge.org/core/books/abs/buddhism-legitimation-and-conflict/wat-phra-thammakaay-movement/2EAE72BC8EC26957EA2C74C02073CB6D"
+  - "https://www.jstor.org/stable/jj.18253487"
+  - "https://doi.org/10.25501/SOAS.00007499"
+  - "https://en.dhammakaya.net/about-us/temple/"
 ---
 
 # Budismo
@@ -766,6 +770,10 @@ En la historia moderna del [[theravada|Theravāda]], un caso significativo de re
 
 La ficha [[vipassana|Movimiento vipassana]] desarrolla la expansión de la instrucción meditativa laica en Myanmar, la importancia del proyecto de Ledi Sayadaw, el crecimiento de Mahāsi Sāsana Yeiktha, la enseñanza de U Ba Khin y la red internacional de S. N. Goenka. El concepto clásico vipassanā es anterior al movimiento moderno; las formas de retiro, evaluación pedagógica y financiación de los centros surgieron en circunstancias históricas concretas. Las instituciones internacionales incluyen redes monásticas y no monásticas que presentan distintos énfasis, y los programas seculares de mindfulness no deben confundirse con una afiliación religiosa ni con toda la práctica theravāda. [74, 75, 76, 77]
 
+### Dhammakaya y la urbanización religiosa de Tailandia
+
+[[dhammakaya|Dhammakaya]] desarrolla la historia de la tradición de meditación de Sodh Candasaro en Wat Paknam y la formación posterior de Wat Phra Dhammakaya por Chand Khonnokyoong, Dhammajayo y otros discípulos en 1970. No representa todos los sentidos de dhammakāya en el budismo ni todos los centros que siguen al fundador. El templo de Pathum Thani se relaciona con el Mahānikāya; su historia permite examinar redes laicas, visualización meditativa, grandes monumentos, enseñanza, donaciones y controversias sobre autoridad, doctrina y patrimonio. Las imágenes y denominaciones de la institución no se atribuyen automáticamente a toda la tradición theravāda. [78, 79, 80, 81]
+
 ## Fuentes
 
 1. [Rupert Gethin, The Foundations of Buddhism (Oxford, 1998), referencia bibliográfica Stanford](https://buddhiststudies.stanford.edu/book-3).
@@ -857,3 +865,11 @@ La ficha [[vipassana|Movimiento vipassana]] desarrolla la expansión de la instr
 76. [Daniel M. Stuart, S. N. Goenka: Emissary of Insight (2020).](https://www.shambhala.com/products/s-n-goenka-emissary-of-insight).
 
 77. [Gil Fronsdal, Insight Meditation in the United States: Life, Liberty, and the Pursuit of Happiness, en The Faces of Buddhism in America, University of California Press (1998).](https://www.insightmeditationcenter.org/books-articles/insight-meditation-in-the-united-states-life-liberty-and-the-pursuit-of-happiness/).
+
+78. [Peter A. Jackson, Wat Phra Thammakaay Movement, en Buddhism, Legitimation, and Conflict, Cambridge University Press.](https://www.cambridge.org/core/books/abs/buddhism-legitimation-and-conflict/wat-phra-thammakaay-movement/2EAE72BC8EC26957EA2C74C02073CB6D).
+
+79. [Rachelle M. Scott, Nirvana for Sale? Buddhism, Wealth, and the Dhammakāya Temple in Contemporary Thailand, SUNY Press (2009).](https://www.jstor.org/stable/jj.18253487).
+
+80. [Catherine Newell, Monks, Meditation and Missing Links: Continuity, Orthodoxy and the Vijjā Dhammakāya in Thai Buddhism, tesis doctoral SOAS (2008).](https://doi.org/10.25501/SOAS.00007499).
+
+81. [Dhammakaya Foundation, Wat Phra Dhammakaya, historia del recinto.](https://en.dhammakaya.net/about-us/temple/).

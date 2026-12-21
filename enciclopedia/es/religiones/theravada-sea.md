@@ -1,7 +1,7 @@
 ---
 estado: completo
 fase: E45
-palabras: 10640
+palabras: 10737
 ficha_resumen: {"Ámbito":"Myanmar, Tailandia, Laos, Camboya y sur de Vietnam","Cronología":"Testimonios del primer milenio; consolidaciones medievales y reformas modernas","Textos":"Canon pali y tradiciones vernáculas","Organización":"Saṅghas y linajes regionales","Prácticas":"Donaciones, ordenación, calendarios lunares, estudio y meditación"}
 fuentes:
   - "https://www.cambridge.org/core/books/abs/buddhism-across-asia/theravada-buddhist-ecumene-in-the-fifteenth-century-intellectual-foundations-and-material-representations/BC2EEA3875E67D987B99EA2D739E8B83"
@@ -35,6 +35,10 @@ fuentes:
   - "https://www.jstor.org/stable/j.ctt1rfspg6"
   - "https://www.shambhala.com/products/s-n-goenka-emissary-of-insight"
   - "https://www.insightmeditationcenter.org/books-articles/insight-meditation-in-the-united-states-life-liberty-and-the-pursuit-of-happiness/"
+  - "https://www.cambridge.org/core/books/abs/buddhism-legitimation-and-conflict/wat-phra-thammakaay-movement/2EAE72BC8EC26957EA2C74C02073CB6D"
+  - "https://www.routledge.com/New-Buddhist-Movements-in-Thailand/Mackenzie/p/book/9780415650410"
+  - "https://doi.org/10.1016/j.religion.2006.10.001"
+  - "https://image.mfa.go.th/mfa/0/nrpgTpGLMX/migrate_directory/news-20170301-104415-334989.pdf"
 ---
 
 # Theravada del Sudeste Asiático
@@ -475,6 +479,10 @@ El caso de [[dhammayuttika|Dhammayuttika]] muestra las conexiones regionales y l
 
 El estudio [[vipassana|Movimiento vipassana]] profundiza en la respuesta religiosa a las transformaciones coloniales de Myanmar, con Ledi Sayadaw y sus proyectos de aprendizaje del Abhidhamma, las instituciones de Mahāsi y U Ba Khin y la llegada de Goenka a India en 1969. Las prácticas de visión interior no eran nuevas en sí mismas; su extensión institucional entre laicos, los manuales y los centros especializados sí adoptaron modelos históricos recientes. Las relaciones con enseñanzas forestales tailandesas y centros internacionales no convierten los diversos linajes en una sola organización. [28, 29, 30, 31]
 
+### Dhammakaya y modernidad en Tailandia
+
+La tradición de Sodh Candasaro y el movimiento de [[dhammakaya|Wat Phra Dhammakaya]] ilustran la expansión de centros de meditación modernos en el Theravāda tailandés. El templo de Pathum Thani surgió en 1970 con Chand Khonnokyoong, Dhammajayo y otros discípulos. Su crecimiento a través de grupos universitarios, propaganda religiosa, proyectos educativos y monumentos se relacionó con transformaciones socioeconómicas de Tailandia. Los debates de 1998–1999 y las investigaciones de 2016–2017 se deben situar en sus contextos y diferenciar alegaciones y resoluciones. Las relaciones de enseñanza con Wat Paknam no convierten los distintos templos en una misma entidad. [32, 33, 34, 35]
+
 ## Fuentes
 
 1. [Tilman Frasch, The Theravada Buddhist Ecumene in the Fifteenth Century.](https://www.cambridge.org/core/books/abs/buddhism-across-asia/theravada-buddhist-ecumene-in-the-fifteenth-century-intellectual-foundations-and-material-representations/BC2EEA3875E67D987B99EA2D739E8B83)
@@ -538,3 +546,11 @@ El estudio [[vipassana|Movimiento vipassana]] profundiza en la respuesta religio
 30. [Daniel M. Stuart, S. N. Goenka: Emissary of Insight (2020).](https://www.shambhala.com/products/s-n-goenka-emissary-of-insight).
 
 31. [Gil Fronsdal, Insight Meditation in the United States: Life, Liberty, and the Pursuit of Happiness, en The Faces of Buddhism in America, University of California Press (1998).](https://www.insightmeditationcenter.org/books-articles/insight-meditation-in-the-united-states-life-liberty-and-the-pursuit-of-happiness/).
+
+32. [Peter A. Jackson, Wat Phra Thammakaay Movement, en Buddhism, Legitimation, and Conflict, Cambridge University Press.](https://www.cambridge.org/core/books/abs/buddhism-legitimation-and-conflict/wat-phra-thammakaay-movement/2EAE72BC8EC26957EA2C74C02073CB6D).
+
+33. [Rory Mackenzie, New Buddhist Movements in Thailand: Towards an Understanding of Wat Phra Dhammakaya and Santi Asoke, Routledge (2007).](https://www.routledge.com/New-Buddhist-Movements-in-Thailand/Mackenzie/p/book/9780415650410).
+
+34. [Rachelle M. Scott, A New Buddhist Sect? The Dhammakāya Temple and the Politics of Religious Difference, Religion 36 (2006).](https://doi.org/10.1016/j.religion.2006.10.001).
+
+35. [Ministerio de Asuntos Exteriores de Tailandia, Legal Cases and Latest Situation Regarding Dhammakaya Temple, comunicado de 2017 (posición gubernamental).](https://image.mfa.go.th/mfa/0/nrpgTpGLMX/migrate_directory/news-20170301-104415-334989.pdf).

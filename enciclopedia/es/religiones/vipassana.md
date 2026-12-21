@@ -1,7 +1,7 @@
 ---
 estado: completo
 fase: E45
-palabras: 10409
+palabras: 10497
 ficha_resumen: {"Ámbito":"Myanmar, India y redes internacionales","Cronología":"Desde finales del siglo XIX","Tipo":"Movimientos de meditación del contexto Theravāda","Maestros":"Ledi Sayadaw, Saya Thetgyi, U Ba Khin, Mahāsi Sayadaw, S. N. Goenka y otros","Textos":"Discursos pali, Abhidhamma, comentarios y manuales","Acceso":"Monásticos y laicos; instituciones diversas"}
 fuentes:
   - "https://doi.org/10.7208/chicago/9780226000947.001.0001"
@@ -30,6 +30,9 @@ fuentes:
   - "https://api.pageplace.de/preview/DT0400.9781351050746_A39737655/preview-9781351050746_A39737655.pdf"
   - "https://commons.wikimedia.org/wiki/File:Global_Vipassana_Pagoda_1.jpg"
   - "https://commons.wikimedia.org/wiki/File:Der_ehrwuerdige_sayadaw.jpg"
+  - "https://doi.org/10.25501/SOAS.00007499"
+  - "https://en.dhammakaya.net/meditation-wisdom/lets-practice/"
+  - "https://en.dhammakaya.net/our-activities/international-ordination/"
 ---
 
 # Movimiento vipassana
@@ -444,6 +447,10 @@ Las tradiciones de Ledi, Mahāsi y U Ba Khin muestran que la historia moderna de
   <figcaption>Participación no equivale a afiliación. No sumar automáticamente estas unidades de registro. Esquema original de Relitree.</figcaption>
 </figure>
 
+### Comparación con Dhammakaya
+
+El [[dhammakaya|movimiento Dhammakaya]] es una corriente tailandesa moderna vinculada a Sodh Candasaro. Sus métodos recurren a imágenes de una esfera luminosa y a la concentración en el centro del cuerpo; no constituyen una rama automática de las redes Mahāsi o U Ba Khin. Aunque comparten categorías del budismo theravāda como samatha, vipassanā, mérito y formación ética, tienen diferentes genealogías y programas pedagógicos. Wat Phra Dhammakaya, fundado en 1970, posee una trayectoria institucional propia. Esta comparación describe formas de enseñanza y no evalúa los resultados personales de los ejercicios. [27, 28, 29]
+
 ## Fuentes
 
 1. [Erik Braun, The Birth of Insight: Meditation, Modern Buddhism, and the Burmese Monk Ledi Sayadaw, University of Chicago Press (2013).](https://doi.org/10.7208/chicago/9780226000947.001.0001)
@@ -497,3 +504,9 @@ Las tradiciones de Ledi, Mahāsi y U Ba Khin muestran que la historia moderna de
 25. [Wikimedia Commons, Global Vipassana Pagoda, fotografía de la construcción del monumento (ficha documental).](https://commons.wikimedia.org/wiki/File:Global_Vipassana_Pagoda_1.jpg)
 
 26. [Wikimedia Commons, Der ehrwuerdige sayadaw.jpg, reproducción fotográfica de Mahāsi conservada en el centro homónimo, Klaus Rettich (ficha documental).](https://commons.wikimedia.org/wiki/File:Der_ehrwuerdige_sayadaw.jpg)
+
+27. [Catherine Newell, Monks, Meditation and Missing Links: Continuity, Orthodoxy and the Vijjā Dhammakāya in Thai Buddhism, tesis doctoral SOAS (2008).](https://doi.org/10.25501/SOAS.00007499).
+
+28. [Dhammakaya Foundation, Dhammakaya Meditation, descripción de la enseñanza por la propia institución.](https://en.dhammakaya.net/meditation-wisdom/lets-practice/).
+
+29. [Dhammakaya Foundation, International Dhammadayada Ordination Program, fuente institucional.](https://en.dhammakaya.net/our-activities/international-ordination/).

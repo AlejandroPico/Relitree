@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 9231
+palabras: 9313
 fuentes:
   - "https://www.pewresearch.org/religion/2025/06/09/hindu-population-change/"
   - "https://pluralism.org/hinduism"
@@ -594,6 +594,9 @@ fuentes:
   - "https://www.shambhala.com/products/s-n-goenka-emissary-of-insight"
   - "https://www.dharma.org/about-us/ims-history/"
   - "https://www.insightmeditationcenter.org/books-articles/insight-meditation-in-the-united-states-life-liberty-and-the-pursuit-of-happiness/"
+  - "https://www.cambridge.org/core/books/abs/buddhism-legitimation-and-conflict/wat-phra-thammakaay-movement/2EAE72BC8EC26957EA2C74C02073CB6D"
+  - "https://www.routledge.com/New-Buddhist-Movements-in-Thailand/Mackenzie/p/book/9780415650410"
+  - "https://doi.org/10.25501/SOAS.00007499"
 ---
 
 # Mapa religioso actual: demografía y tendencias
@@ -1326,6 +1329,10 @@ El caso de [[dhammayuttika|Dhammayuttika]] muestra por qué la demografía debe 
 
 El [[vipassana|movimiento vipassana]] tiene sus principales orígenes modernos en Myanmar y desarrolló importantes centros y redes en India, Europa y Norteamérica. Sus organizaciones incluyen monasterios, asociaciones laicas y centros de retiro. Las estadísticas de cursos, estancias y donaciones contabilizan actividades y participantes, no siempre personas únicas ni una pertenencia confesional exclusiva. Quien practica vipassana puede identificarse como budista de diversos linajes, adherirse a otra religión o no declararse afiliado. No debe sumarse un posible recuento institucional al de todos los budistas como si constituyera una categoría de censo independiente. [574, 575, 576, 577]
 
+### Dhammakaya: presencia institucional y participación
+
+El movimiento de [[dhammakaya|Wat Phra Dhammakaya]] se originó en Tailandia y tiene redes de centros internacionales. Wat Paknam y otros establecimientos transmiten enseñanzas relacionadas con Sodh, pero no son una única administración. Las cifras publicadas por una fundación sobre asistentes a celebraciones, centros, monjes o seguidores describen categorías distintas; no constituyen un censo mundial independiente de todo el Dhammakaya ni pueden agregarse como si fueran fieles exclusivos. La afiliación monástica del templo de Pathum Thani está en el Mahānikāya, dentro del Theravāda. [578, 579, 580]
+
 ## Fuentes
 
 - Conrad Hackett y colaboradores. [How the Global Religious Landscape Changed From 2010 to 2020](https://www.pewresearch.org/religion/2025/06/09/how-the-global-religious-landscape-changed-from-2010-to-2020/). Pew Research Center, 2025.
@@ -1946,3 +1953,9 @@ El [[vipassana|movimiento vipassana]] tiene sus principales orígenes modernos e
 576. [Insight Meditation Society, IMS History, cronología institucional.](https://www.dharma.org/about-us/ims-history/).
 
 577. [Gil Fronsdal, Insight Meditation in the United States: Life, Liberty, and the Pursuit of Happiness, en The Faces of Buddhism in America, University of California Press (1998).](https://www.insightmeditationcenter.org/books-articles/insight-meditation-in-the-united-states-life-liberty-and-the-pursuit-of-happiness/).
+
+578. [Peter A. Jackson, Wat Phra Thammakaay Movement, en Buddhism, Legitimation, and Conflict, Cambridge University Press.](https://www.cambridge.org/core/books/abs/buddhism-legitimation-and-conflict/wat-phra-thammakaay-movement/2EAE72BC8EC26957EA2C74C02073CB6D).
+
+579. [Rory Mackenzie, New Buddhist Movements in Thailand: Towards an Understanding of Wat Phra Dhammakaya and Santi Asoke, Routledge (2007).](https://www.routledge.com/New-Buddhist-Movements-in-Thailand/Mackenzie/p/book/9780415650410).
+
+580. [Catherine Newell, Monks, Meditation and Missing Links: Continuity, Orthodoxy and the Vijjā Dhammakāya in Thai Buddhism, tesis doctoral SOAS (2008).](https://doi.org/10.25501/SOAS.00007499).

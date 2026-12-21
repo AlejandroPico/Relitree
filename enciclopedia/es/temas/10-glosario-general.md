@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 9699
+palabras: 9778
 fuentes:
   - "https://fid4sa-repository.ub.uni-heidelberg.de/110/1/VedicCanon_1997.pdf"
   - "https://vedicheritage.gov.in/introduction/"
@@ -669,6 +669,10 @@ fuentes:
   - "https://suttacentral.net/mn10/en/sujato"
   - "https://www.bps.lk/book/practical-insight-meditation"
   - "https://www.insightmeditationcenter.org/books-articles/insight-meditation-in-the-united-states-life-liberty-and-the-pursuit-of-happiness/"
+  - "https://suttacentral.net/dn27/en/sujato"
+  - "https://en.dhammakaya.net/meditation-wisdom/lets-practice/"
+  - "https://en.dhammakaya.net/about-us/temple/"
+  - "https://www.dhammacenter.org/page-view/sub-main/monastery/biography/33"
 ---
 
 # Glosario general
@@ -1565,6 +1569,10 @@ En [[gaudiya|Vaishnavismo gaudiya]], **rasa** designa el sabor afectivo de la re
 
 **Vipassanā:** discernimiento o visión interior; también denominación de un movimiento moderno de meditación. **Samatha:** calma o serenidad. **Sati:** atención consciente, memoria o presencia de ánimo según contexto. **Satipaṭṭhāna:** establecimiento de la atención en cuerpo, sensaciones, mente y categorías de la enseñanza. **Vedanā:** tono afectivo agradable, desagradable o neutro. **Mettā:** benevolencia. **Noting:** recurso de reconocimiento breve en el método asociado a Mahāsi. **Sayadaw:** título de respeto de maestros monásticos en Myanmar. **Sāsana:** continuidad de la enseñanza y sus instituciones. **Insight meditation:** denominación de diversas redes internacionales. Véase [[vipassana|Movimiento vipassana]]. [648, 649, 650]
 
+### Dhammakāya, linajes y centros tailandeses
+
+**Dhammakāya:** cuerpo del dhamma; término pali con diferentes acepciones históricas. **Vijjā dhammakāya:** enseñanza meditativa relacionada con Sodh Candasaro. **Sammā arahaṃ:** expresión de recitación mental utilizada en el método. **Wat Paknam:** monasterio histórico de Sodh en Bangkok. **Wat Phra Dhammakaya:** templo de Pathum Thani fundado en 1970. **Cetiya:** monumento religioso de veneración, entre ellos la estupa. **Dāna y puñña:** generosidad y mérito según la tradición budista. **Mae chi:** forma de renuncia femenina tailandesa distinta de la ordenación plena. Véase [[dhammakaya|Dhammakaya]]. [651, 652, 653, 654]
+
 ## Fuentes
 
 - Relitree. [Guía para agentes y colaboradores](https://github.com/AlejandroPico/Relitree/blob/main/agentes.md).
@@ -2264,3 +2272,11 @@ En [[gaudiya|Vaishnavismo gaudiya]], **rasa** designa el sabor afectivo de la re
 649. [Mahasi Sayadaw, Practical Insight Meditation, Buddhist Publication Society.](https://www.bps.lk/book/practical-insight-meditation).
 
 650. [Gil Fronsdal, Insight Meditation in the United States: Life, Liberty, and the Pursuit of Happiness, en The Faces of Buddhism in America, University of California Press (1998).](https://www.insightmeditationcenter.org/books-articles/insight-meditation-in-the-united-states-life-liberty-and-the-pursuit-of-happiness/).
+
+651. [Dīgha Nikāya 27, Aggañña Sutta, SuttaCentral.](https://suttacentral.net/dn27/en/sujato).
+
+652. [Dhammakaya Foundation, Dhammakaya Meditation, descripción de la enseñanza por la propia institución.](https://en.dhammakaya.net/meditation-wisdom/lets-practice/).
+
+653. [Dhammakaya Foundation, Wat Phra Dhammakaya, historia del recinto.](https://en.dhammakaya.net/about-us/temple/).
+
+654. [Dhamma Center, Biography of Luang Phor Sodh, biografía institucional.](https://www.dhammacenter.org/page-view/sub-main/monastery/biography/33).

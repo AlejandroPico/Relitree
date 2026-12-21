@@ -1,7 +1,7 @@
 ---
 estado: completo
 fase: E45
-palabras: 10613
+palabras: 10692
 ficha_resumen: {"Ámbito":"Tailandia, Camboya y redes internacionales","Fundación":"Década de 1830, príncipe Mongkut","Tipo":"Fraternidad monástica Theravāda","Centro histórico":"Wat Bowonniwet Vihara, Bangkok","Textos":"Canon pali, Vinaya y comentarios","Tradición":"Disciplina reformada, estudio y corrientes forestales"}
 fuentes:
   - "https://tile.loc.gov/storage-services/master/frd/frdcstdy/th/thailandcountrys00lepo/thailandcountrys00lepo.pdf"
@@ -30,6 +30,8 @@ fuentes:
   - "https://www.dharma.org/about-us/ims-history/"
   - "https://www.insightmeditationcenter.org/books-articles/insight-meditation-in-the-united-states-life-liberty-and-the-pursuit-of-happiness/"
   - "https://api.pageplace.de/preview/DT0400.9781351050746_A39737655/preview-9781351050746_A39737655.pdf"
+  - "https://www.cambridge.org/core/books/abs/buddhism-legitimation-and-conflict/wat-phra-thammakaay-movement/2EAE72BC8EC26957EA2C74C02073CB6D"
+  - "https://doi.org/10.25501/SOAS.00007499"
 ---
 
 # Dhammayuttika
@@ -427,6 +429,10 @@ El peso institucional de una corriente no se deduce exclusivamente de su porcent
 
 El [[vipassana|movimiento vipassana]] moderno tiene una importante raíz birmana y no constituye una suborden de Dhammayuttika. Algunos maestros occidentales de meditación han combinado aprendizajes de líneas de visión interior y de maestros forestales de Tailandia. La circulación de enseñanzas no identifica por sí sola la ordenación de los instructores. Las ramas forestales de Ajahn Sao y Ajahn Mun se vinculan con Dhammayuttika, mientras que la de Ajahn Chah pertenece al Mahānikāya; ambas han contribuido a relaciones de enseñanza internacionales diferentes. Los propósitos del discernimiento y de la concentración pueden compartirse sin uniformidad institucional ni técnica. [24, 25, 26]
 
+### Distinción entre Dhammayuttika y Dhammakaya
+
+La denominación de [[dhammakaya|Dhammakaya]] no identifica una rama de Dhammayuttika. Sodh Candasaro perteneció a la tradición Mahānikāya y Wat Phra Dhammakaya, fundado en 1970, se encuentra históricamente en la misma agrupación monástica. Los científicos de las religiones han investigado las posibles raíces anteriores a las reformas siamesas de algunos procedimientos de visualización que se conservan en su entorno. Deben distinguirse por tanto las genealogías de ordenación, las formas de enseñanza de meditación y la estructura administrativa de movimientos contemporáneos. [27, 28]
+
 ## Fuentes
 
 1. [Library of Congress, Thailand: A Country Study, sección sobre budismo y organización del saṅgha.](https://tile.loc.gov/storage-services/master/frd/frdcstdy/th/thailandcountrys00lepo/thailandcountrys00lepo.pdf)
@@ -480,3 +486,7 @@ El [[vipassana|movimiento vipassana]] moderno tiene una importante raíz birmana
 25. [Gil Fronsdal, Insight Meditation in the United States: Life, Liberty, and the Pursuit of Happiness, en The Faces of Buddhism in America, University of California Press (1998).](https://www.insightmeditationcenter.org/books-articles/insight-meditation-in-the-united-states-life-liberty-and-the-pursuit-of-happiness/).
 
 26. [Routledge Handbook of Yoga and Meditation Studies, muestra editorial, capítulo sobre antecedentes budistas de enfoques contemporáneos de mindfulness.](https://api.pageplace.de/preview/DT0400.9781351050746_A39737655/preview-9781351050746_A39737655.pdf).
+
+27. [Peter A. Jackson, Wat Phra Thammakaay Movement, en Buddhism, Legitimation, and Conflict, Cambridge University Press.](https://www.cambridge.org/core/books/abs/buddhism-legitimation-and-conflict/wat-phra-thammakaay-movement/2EAE72BC8EC26957EA2C74C02073CB6D).
+
+28. [Catherine Newell, Monks, Meditation and Missing Links: Continuity, Orthodoxy and the Vijjā Dhammakāya in Thai Buddhism, tesis doctoral SOAS (2008).](https://doi.org/10.25501/SOAS.00007499).

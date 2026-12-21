@@ -1,5 +1,9 @@
 # Relitree
 
+**Versión 1.8.103**
+
+E45.3a: Dhammakaya completado (10.252 palabras de cuerpo, 15 figuras: 3 fotografías/reproducciones acreditadas reutilizadas y 12 esquemas originales; 23 fuentes). E45 alcanza cinco de doce entradas completas; quedan siete. Revisión acumulativa de E01 (05, 06, 07, 08, 09 y 10) y de Budismo, Budismo theravada, Theravada del Sudeste Asiático, Dhammayuttika y Movimiento vipassana. Se distingue la tradición de Sodh de la administración de Wat Phra Dhammakaya y otros centros; las controversias doctrinales y los procedimientos jurídicos se tratan por separado, con atribución y cronología. Las fotografías nuevas del gran cetiya se enlazan mediante sus fichas documentales, sin incorporar archivos por falta de conexión de descarga. Se conserva el pendiente específico de fotografía documental de E40.1. Siguiente: Budismo navayana (E45.3b).
+
 **Versión 1.8.102**
 
 E45.2b: Movimiento vipassana completado (10.409 palabras de cuerpo, 16 figuras: 4 fotografías/reproducciones acreditadas reutilizadas y 12 esquemas originales; 26 fuentes). E45 alcanza cuatro de doce entradas completas; quedan ocho. Revisión acumulativa de E01 (05, 06, 07, 08, 09 y 10) y de Budismo, Budismo theravada, Theravada del Sudeste Asiático y Dhammayuttika. Se distinguen el discernimiento canónico, las redes modernas de meditación laica, los diversos linajes birmanos y los programas seculares de mindfulness; no se asigna a vipassana un censo confesional inexistente. Los documentos visuales de la Global Vipassana Pagoda y el retrato de Mahāsi se enlazan, al no estar disponible la descarga de nuevas fotografías. Se conserva el pendiente específico de fotografía documental de E40.1. Siguientes: Dhammakaya y Budismo navayana.

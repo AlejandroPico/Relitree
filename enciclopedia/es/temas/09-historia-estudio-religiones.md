@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 9583
+palabras: 9671
 fuentes:
   - "https://fid4sa-repository.ub.uni-heidelberg.de/110/1/VedicCanon_1997.pdf"
   - "https://ich.unesco.org/en/RL/vedic-chanting-00062"
@@ -718,6 +718,10 @@ fuentes:
   - "https://doi.org/10.7208/chicago/9780226000947.001.0001"
   - "https://www.jstor.org/stable/j.ctt1rfspg6"
   - "https://www.insightmeditationcenter.org/books-articles/insight-meditation-in-the-united-states-life-liberty-and-the-pursuit-of-happiness/"
+  - "https://doi.org/10.25501/SOAS.00007499"
+  - "https://www.jstor.org/stable/jj.18253487"
+  - "https://doi.org/10.1016/j.religion.2006.10.001"
+  - "https://image.mfa.go.th/mfa/0/nrpgTpGLMX/migrate_directory/news-20170301-104415-334989.pdf"
 ---
 
 # Historia del estudio de las religiones
@@ -1484,6 +1488,10 @@ La historia de [[dhammayuttika|Dhammayuttika]] permite examinar la relación ent
 
 El estudio de [[vipassana|vipassana]] examina cómo la difusión del Abhidhamma y el proyecto de preservación del sāsana de Ledi Sayadaw contribuyeron al crecimiento de las redes laicas durante la dominación británica. Ingrid Jordt analiza la relación de la meditación extendida con la autoridad cultural y política en la Birmania independiente. Las líneas de Mahāsi y U Ba Khin dieron lugar a instituciones y formas de enseñanza distintas; los centros estadounidenses incorporaron aportaciones de varios maestros asiáticos. Se distingue la antigüedad de las nociones de vipassanā y sati de la cronología de los centros modernos de retiro. [697, 698, 699]
 
+### Dhammakaya y las controversias de la modernidad religiosa
+
+[[dhammakaya|Dhammakaya]] requiere distinguir las redes de enseñanza de Sodh, la fundación de Wat Phra Dhammakaya en 1970 y su expansión posterior. Catherine Newell investiga las posibles continuidades con tradiciones de meditación tai anteriores a las reformas de Bangkok; Rachelle Scott estudia los debates de 1998–1999 en torno a mérito, riqueza y autoridad religiosa tras la crisis asiática de 1997. Las controversias doctrinales y los expedientes civiles o penales de distintas épocas plantean preguntas diferentes; los informes gubernamentales y las declaraciones de las partes deben atribuirse como tales. [700, 701, 702, 703]
+
 ## Fuentes
 
 - Talal Asad. [Genealogies of Religion](https://www.press.jhu.edu/books/title/1644/genealogies-religion). Johns Hopkins University Press, 1993.
@@ -2230,3 +2238,11 @@ El estudio de [[vipassana|vipassana]] examina cómo la difusión del Abhidhamma 
 698. [Ingrid Jordt, Burma’s Mass Lay Meditation Movement: Buddhism and the Cultural Construction of Power, Ohio University Press (2007), acceso abierto.](https://www.jstor.org/stable/j.ctt1rfspg6).
 
 699. [Gil Fronsdal, Insight Meditation in the United States: Life, Liberty, and the Pursuit of Happiness, en The Faces of Buddhism in America, University of California Press (1998).](https://www.insightmeditationcenter.org/books-articles/insight-meditation-in-the-united-states-life-liberty-and-the-pursuit-of-happiness/).
+
+700. [Catherine Newell, Monks, Meditation and Missing Links: Continuity, Orthodoxy and the Vijjā Dhammakāya in Thai Buddhism, tesis doctoral SOAS (2008).](https://doi.org/10.25501/SOAS.00007499).
+
+701. [Rachelle M. Scott, Nirvana for Sale? Buddhism, Wealth, and the Dhammakāya Temple in Contemporary Thailand, SUNY Press (2009).](https://www.jstor.org/stable/jj.18253487).
+
+702. [Rachelle M. Scott, A New Buddhist Sect? The Dhammakāya Temple and the Politics of Religious Difference, Religion 36 (2006).](https://doi.org/10.1016/j.religion.2006.10.001).
+
+703. [Ministerio de Asuntos Exteriores de Tailandia, Legal Cases and Latest Situation Regarding Dhammakaya Temple, comunicado de 2017 (posición gubernamental).](https://image.mfa.go.th/mfa/0/nrpgTpGLMX/migrate_directory/news-20170301-104415-334989.pdf).

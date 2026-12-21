@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 9538
+palabras: 9626
 fuentes:
   - "https://academic.oup.com/book/50014/chapter-abstract/422709244"
   - "https://gretil.sub.uni-goettingen.de/gretil.htm"
@@ -570,6 +570,9 @@ fuentes:
   - "https://assets.cambridge.org/97805213/64287/sample/9780521364287ws.pdf"
   - "https://www.vridhamma.org/The-Global-Vipassana-Pagoda"
   - "https://commons.wikimedia.org/wiki/File:Global_Vipassana_Pagoda_1.jpg"
+  - "https://en.dhammakaya.net/about-us/foundation/the-great-dhammakaya-cetiya/"
+  - "https://commons.wikimedia.org/wiki/File:The_Dhammakaya_Cetiya.jpg"
+  - "https://en.dhammakaya.net/meditation-wisdom/lets-practice/"
 ---
 
 # Simbología religiosa comparada
@@ -1320,6 +1323,10 @@ Los recintos de [[dhammayuttika|Dhammayuttika]] incluyen símbolos y edificios c
 
 La meditación de [[vipassana|vipassana]] se difunde en redes que conservan signos del patrimonio budista y utilizan identificadores institucionales propios. La rueda del dhamma y la figura del Buda sentado no son emblemas exclusivos de una técnica. La Global Vipassana Pagoda, inaugurada en Mumbai en 2009, se vincula específicamente con el proyecto de S. N. Goenka y evoca la arquitectura de Shwedagon en Myanmar. Su rueda del dhamma y las reliquias atribuidas al Buda expresan memoria religiosa y agradecimiento. No es sede de todos los centros de meditación del mundo. [556, 557]
 
+### El cetiya de Wat Phra Dhammakaya
+
+El gran monumento de Pathum Thani, cuya construcción comenzó en 1995, emplea una silueta abovedada y numerosas imágenes de Buda. Sus promotores señalan la relación formal con Sanchi y lo presentan como símbolo de paz y veneración. La esfera luminosa se relaciona con la técnica de meditación en la corriente de Sodh. Los motivos tradicionales del Buda sentado y de la estupa no identifican de manera exclusiva a [[dhammakaya|Dhammakaya]], y el cetiya de Pathum Thani no es el edificio principal de todos los templos que enseñan vijjā dhammakāya. [558, 559, 560]
+
 ## Fuentes
 
 - The Metropolitan Museum of Art. [The Art of South and Southeast Asia: A Resource for Educators](https://resources.metmuseum.org/resources/metpublications/pdf/The_Art_of_South_and_Southeast_Asia_A_Resource_for_Educators.pdf). Apartados de iconografía budista.
@@ -1916,3 +1923,9 @@ La meditación de [[vipassana|vipassana]] se difunde en redes que conservan sign
 556. [Vipassana Research Institute, Global Vipassana Pagoda, historia institucional del monumento.](https://www.vridhamma.org/The-Global-Vipassana-Pagoda).
 
 557. [Wikimedia Commons, Global Vipassana Pagoda, fotografía de la construcción del monumento (ficha documental).](https://commons.wikimedia.org/wiki/File:Global_Vipassana_Pagoda_1.jpg).
+
+558. [Dhammakaya Foundation, The Great Dhammakaya Cetiya, descripción institucional del monumento.](https://en.dhammakaya.net/about-us/foundation/the-great-dhammakaya-cetiya/).
+
+559. [Wikimedia Commons, The Dhammakaya Cetiya.jpg, Honey Kochphon Onshawee, fotografía CC0 de 2010 (ficha documental).](https://commons.wikimedia.org/wiki/File:The_Dhammakaya_Cetiya.jpg).
+
+560. [Dhammakaya Foundation, Dhammakaya Meditation, descripción de la enseñanza por la propia institución.](https://en.dhammakaya.net/meditation-wisdom/lets-practice/).
