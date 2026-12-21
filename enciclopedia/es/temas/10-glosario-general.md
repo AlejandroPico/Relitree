@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 9984
+palabras: 10049
 fuentes:
   - "https://fid4sa-repository.ub.uni-heidelberg.de/110/1/VedicCanon_1997.pdf"
   - "https://vedicheritage.gov.in/introduction/"
@@ -686,6 +686,9 @@ fuentes:
   - "https://www.metmuseum.org/art/collection/search/54207"
   - "https://oak.go.kr/central/journallist/journaldetail.do?article_seq=18335"
   - "https://plato.stanford.edu/entries/yogacara/"
+  - "https://doi.org/10.1093/obo/9780195393521-0132"
+  - "https://doi.org/10.1093/obo/9780195393521-0131"
+  - "https://www.metmuseum.org/art/collection/search/44602"
 ---
 
 # Glosario general
@@ -1598,6 +1601,10 @@ En [[gaudiya|Vaishnavismo gaudiya]], **rasa** designa el sabor afectivo de la re
 
 **Fojiao** (佛教): denominación china del budismo. **Faxiang**: tradición de estudio relacionada con la recepción de Yogācāra. **Huayan**: escuela de interpretación del corpus Avataṃsaka. **Guanyin**: denominación china de Avalokiteśvara. **Yulanpen**: celebración vinculada con la memoria de los fallecidos y la dedicación de méritos. **CBETA**: proyecto de edición electrónica de colecciones del canon budista chino. Véase [[budismo-chino|Budismo chino]] para el contexto de la terminología. [662, 663, 664, 665, 666, 667]
 
+### Sukhāvatī, nembutsu, jiriki y tariki
+
+**Sukhāvatī**: campo de buda asociado con Amitābha. **Buddhānusmṛti**: recuerdo del Buda; en contextos de Tierra Pura se relaciona con niànfó chino y nembutsu japonés. **Jiriki** y **tariki**: poder propio y otro poder; distinción interpretada de formas particulares en las tradiciones japonesas. **Raigō**: motivo iconográfico de la recepción o descenso de Amida. Los términos no identifican por sí mismos una adscripción institucional única. Véase [[tierra-pura|Tierra Pura]]. [668, 669, 614, 670]
+
 ## Fuentes
 
 - Relitree. [Guía para agentes y colaboradores](https://github.com/AlejandroPico/Relitree/blob/main/agentes.md).
@@ -2331,3 +2338,9 @@ En [[gaudiya|Vaishnavismo gaudiya]], **rasa** designa el sabor afectivo de la re
 666. [Buddhist Influence on Chinese Religions and Popular Beliefs, artículo académico](https://oak.go.kr/central/journallist/journaldetail.do?article_seq=18335).
 
 667. [Stanford Encyclopedia of Philosophy, Yogācāra](https://plato.stanford.edu/entries/yogacara/).
+
+668. [Jeff Wilson, Pure Land Sūtras, Oxford Bibliographies in Buddhism](https://doi.org/10.1093/obo/9780195393521-0132).
+
+669. [Galen Amstutz, Pure Land Buddhism, Oxford Bibliographies in Buddhism](https://doi.org/10.1093/obo/9780195393521-0131).
+
+670. [Metropolitan Museum of Art, Welcoming Descent of Amida Buddha and Twenty-five Bodhisattvas, Japón, Edo](https://www.metmuseum.org/art/collection/search/44602).

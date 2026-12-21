@@ -1,7 +1,7 @@
 ---
 estado: completo
 fase: E45
-palabras: 10147
+palabras: 10233
 ficha_resumen: {"Ámbito":"China y redes culturales siníticas e internacionales","Cronología":"Traducciones documentadas desde el siglo II","Tipo":"Familia de tradiciones budistas predominantemente mahayana","Escuelas":"Tiantai, Huayan, Sanlun, Faxiang, Chan, Tierra Pura y otras","Textos":"Canon budista chino, sutras, vinayas y tratados","Patrimonio":"Mogao, Yungang, Longmen y montañas sagradas","Demografía":"Medidas de identificación y creencia diferenciadas"}
 fuentes:
   - "https://doi.org/10.1093/obo/9780199920082-0166"
@@ -34,6 +34,10 @@ fuentes:
   - "https://plato.stanford.edu/entries/madhyamaka/"
   - "https://plato.stanford.edu/entries/yogacara/"
   - "https://www.metmuseum.org/art/collection/search/42725"
+  - "https://doi.org/10.1093/obo/9780195393521-0132"
+  - "https://uhpress.hawaii.edu/title/chinese-pure-land-buddhism-understanding-a-tradition-of-practice/?attribute_pa_format=paperback"
+  - "https://brill.com/display/book/9789004533004/BP000015.pdf"
+  - "https://knowledge.uchicago.edu/record/1604/files/Feng_uchicago_0330D_14503.pdf?ln=en"
 ---
 # Budismo chino
 
@@ -429,6 +433,10 @@ Un problema comparable afecta a los textos. La conservación de la traducción d
 
 Finalmente, el estudio de lugares como Wutai y Mogao permite examinar relaciones entre diversos territorios y tradiciones sin tratarlas como exclusivas. La construcción y ornamentación de establecimientos, la adquisición de fondos bibliográficos y la presencia de viajeros de distinta procedencia documentan aspectos complementarios de las conexiones asiáticas. El conocimiento histórico gana precisión cuando identifica quién realizó cada actividad, cuándo pudo realizarla y qué grado de continuidad puede establecerse. Las fichas dedicadas a las distintas escuelas amplían estos problemas y proporcionan un marco comparativo para comprender el patrimonio del budismo chino. [8, 14]
 
+### La recepción china de las prácticas de Tierra Pura
+
+El [[tierra-pura|budismo de la Tierra Pura]] en China se desarrolló mediante textos, prácticas de recitación y contemplación y obras de maestros como Huiyuan, Tanluan, Daochuo y Shandao. Las genealogías posteriores reconocen su importancia doctrinal y religiosa, pero no demuestran una única administración mantenida desde su época. Jìngtǔ se encuentra también en instituciones que enseñan Chan u otros repertorios. Las características de las escuelas japonesas Jōdo shū y Jōdo Shinshū no deben utilizarse como criterios universales para clasificar la práctica y la organización institucional del budismo chino. [31, 32, 33, 34]
+
 ## Fuentes
 
 1. [Christoph Anderl, Bart Dessein y Ann Heirman, Buddhism, Oxford Bibliographies in Chinese Studies](https://doi.org/10.1093/obo/9780199920082-0166).
@@ -490,3 +498,11 @@ Finalmente, el estudio de lugares como Wutai y Mogao permite examinar relaciones
 29. [Stanford Encyclopedia of Philosophy, Yogācāra](https://plato.stanford.edu/entries/yogacara/).
 
 30. [Metropolitan Museum of Art, Avalokiteshvara (Guanyin), posiblemente Song del Norte](https://www.metmuseum.org/art/collection/search/42725).
+
+31. [Jeff Wilson, Pure Land Sūtras, Oxford Bibliographies in Buddhism](https://doi.org/10.1093/obo/9780195393521-0132).
+
+32. [Charles B. Jones, Chinese Pure Land Buddhism: Understanding a Tradition of Practice, University of Hawaiʻi Press](https://uhpress.hawaii.edu/title/chinese-pure-land-buddhism-understanding-a-tradition-of-practice/?attribute_pa_format=paperback).
+
+33. [Japanese Buddhist Concepts of Faith (shin), capítulo académico en Brill](https://brill.com/display/book/9789004533004/BP000015.pdf).
+
+34. [Feng, estudio de Shandao y la cultura visual de Tierra Pura, tesis doctoral University of Chicago](https://knowledge.uchicago.edu/record/1604/files/Feng_uchicago_0330D_14503.pdf?ln=en).

@@ -1,7 +1,7 @@
 ---
 estado: completo
 fase: E42
-palabras: 17958
+palabras: 18059
 titulo_indice: Budismo
 ficha_resumen: {"Cronología":"Desde aproximadamente 450 a. C.; actividad de Gautama","Origen":"Norte del subcontinente indio; medio shramánico","Enseñanzas":"Cuatro nobles verdades, sendero óctuple, karma, no-yo y liberación","Textos":"Canon pali, colecciones chinas y tibetanas, sutras y tratados","Tradiciones":"Theravada, mahayana y vajrayana; linajes y escuelas diversos","Comunidades":"Sangha monástica y laica; redes internacionales","Población":"324 millones de afiliados estimados en 2020 (Pew, 2025)"}
 fuentes:
@@ -105,6 +105,12 @@ fuentes:
   - "https://plato.stanford.edu/entries/buddhism-huayan/"
   - "https://plato.stanford.edu/entries/buddhism-chan/"
   - "https://academic.oup.com/edited-volume/61799/chapter-abstract/546285487"
+  - "https://doi.org/10.1093/obo/9780195393521-0132"
+  - "https://doi.org/10.1093/obo/9780195393521-0131"
+  - "https://www.bdkamerica.org/product/the-three-pure-land-sutras/"
+  - "https://uhpress.hawaii.edu/title/chinese-pure-land-buddhism-understanding-a-tradition-of-practice/?attribute_pa_format=paperback"
+  - "https://plato.stanford.edu/entries/japanese-pure-land/"
+  - "https://english.jodoshuna.org/faq/"
 ---
 
 # Budismo
@@ -805,6 +811,10 @@ El [[mahayana|Mahayana]] se documenta mediante textos tempranos, manuscritos y t
 
 El [[budismo-chino|budismo chino]] desarrolló desde los primeros siglos de nuestra era proyectos de traducción, linajes de ordenación, corpus de comentarios y escuelas filosóficas propias. Las peregrinaciones de Faxian, Xuanzang y Yijing muestran diferentes conexiones con India y Asia meridional. La recepción de Huayan, Tiantai, Chan y Tierra Pura tuvo una amplia influencia en Corea, Japón y Vietnam, sin que todas sus instituciones se identifiquen con un único gobierno religioso. Las mediciones contemporáneas de la afiliación budista formal y de la creencia en figuras budistas en China difieren según las preguntas utilizadas, de modo que los datos demográficos no se pueden distribuir automáticamente por escuelas. [95, 96, 97, 98, 99, 100]
 
+### Tierra Pura: campos de buda y escuelas
+
+El [[tierra-pura|budismo de la Tierra Pura]] desarrolla la aspiración a Sukhāvatī en relación con los votos de Amitābha, las escrituras y las prácticas de recuerdo, recitación y contemplación. La amplia recepción en China y su combinación con otros repertorios no debe confundirse con las escuelas de Japón constituidas con gobierno y enseñanzas particulares, entre ellas Jōdo shū y Jōdo Shinshū. Los significados de confianza, dedicación de méritos, poder propio y otro poder requieren atender a la doctrina de cada autor. Las actividades de otras comunidades relacionadas con Amitābha no se pueden interpretar automáticamente mediante los criterios de una sola escuela japonesa. [101, 102, 103, 104, 105, 106]
+
 ## Fuentes
 
 1. [Rupert Gethin, The Foundations of Buddhism (Oxford, 1998), referencia bibliográfica Stanford](https://buddhiststudies.stanford.edu/book-3).
@@ -942,3 +952,15 @@ El [[budismo-chino|budismo chino]] desarrolló desde los primeros siglos de nues
 99. [Stanford Encyclopedia of Philosophy, Chan Buddhism](https://plato.stanford.edu/entries/buddhism-chan/).
 
 100. [Oxford Research Encyclopedia of Asian History, Chinese Buddhist Travelers: Faxian, Xuanzang, and Yijing](https://academic.oup.com/edited-volume/61799/chapter-abstract/546285487).
+
+101. [Jeff Wilson, Pure Land Sūtras, Oxford Bibliographies in Buddhism](https://doi.org/10.1093/obo/9780195393521-0132).
+
+102. [Galen Amstutz, Pure Land Buddhism, Oxford Bibliographies in Buddhism](https://doi.org/10.1093/obo/9780195393521-0131).
+
+103. [BDK America, The Three Pure Land Sutras, traducción de Hisao Inagaki](https://www.bdkamerica.org/product/the-three-pure-land-sutras/).
+
+104. [Charles B. Jones, Chinese Pure Land Buddhism: Understanding a Tradition of Practice, University of Hawaiʻi Press](https://uhpress.hawaii.edu/title/chinese-pure-land-buddhism-understanding-a-tradition-of-practice/?attribute_pa_format=paperback).
+
+105. [Stanford Encyclopedia of Philosophy, Japanese Pure Land Philosophy](https://plato.stanford.edu/entries/japanese-pure-land/).
+
+106. [Jodo Shu North America Buddhist Missions, FAQ: Jōdo shū y Hōnen](https://english.jodoshuna.org/faq/).

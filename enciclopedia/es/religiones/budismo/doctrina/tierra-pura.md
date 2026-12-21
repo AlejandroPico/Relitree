@@ -2,7 +2,7 @@
 estado: completo
 fase: E43
 orden: 2
-palabras: 5562
+palabras: 5650
 ficha_resumen: {"Buda":"Amitabha / Amida","Campo búdico":"Sukhavati","Textos":"Tres sutras de la Tierra Pura","Doctrina":"Votos, confianza, recuerdo y renacimiento","Escuelas":"Devoción de Asia oriental; Jodo-shu y Jodo Shinshu"}
 fuentes:
   - "https://plato.stanford.edu/entries/japanese-pure-land/"
@@ -20,6 +20,9 @@ fuentes:
   - "https://www.metmuseum.org/art/collection/search/40282"
   - "https://pluralism.org/buddhist-churches-america"
   - "https://www.hongwanji.or.jp/english/teaching/"
+  - "https://doi.org/10.1093/obo/9780195393521-0131"
+  - "https://uhpress.hawaii.edu/title/chinese-pure-land-buddhism-understanding-a-tradition-of-practice/?attribute_pa_format=paperback"
+  - "https://www.kyohaku.go.jp/old/eng/special/koremade/jishu_2019.html"
 ---
 
 # Budismo de la Tierra Pura
@@ -327,6 +330,10 @@ Este artículo general proporciona el contexto de la Tierra Pura y sus fundament
 
 Las fuentes directas incluyen los tres sutras y textos de maestros chinos, coreanos y japoneses. La investigación histórica incorpora manuscritos, esculturas, pinturas, monumentos y documentación de instituciones contemporáneas. Ninguna de estas clases de testimonios sustituye a las restantes: los textos explican una aspiración religiosa, las imágenes documentan modos de representar esa aspiración y las encuestas describen formas de identificación. En conjunto permiten comprender la diversidad de prácticas y relaciones que el nombre de la Tierra Pura engloba.
 
+### De la doctrina al estudio de las tradiciones históricas
+
+Véase también la ficha de [[tierra-pura|la tradición budista de la Tierra Pura]], que amplía la historia de su recepción regional, sus comunidades e instituciones y sus formas de culto. El análisis doctrinal de esta entrada interna distingue los votos, el campo de buda y la aspiración, mientras que la ficha de tradición documenta además las diferencias institucionales entre Jìngtǔ, Jōdo shū, Jōdo Shinshū y Ji shū. Las dos perspectivas son complementarias y no suponen atribuir una sola organización a todas las personas que practican la recitación de Amitābha. [16, 17, 1, 18]
+
 ## Fuentes
 
 1. [Stanford Encyclopedia of Philosophy, Japanese Pure Land Philosophy](https://plato.stanford.edu/entries/japanese-pure-land/).
@@ -344,3 +351,9 @@ Las fuentes directas incluyen los tres sutras y textos de maestros chinos, corea
 13. [The Metropolitan Museum of Art, Buddha Amitabha Descending from his Pure Land](https://www.metmuseum.org/art/collection/search/40282).
 14. [Harvard Pluralism Project, Buddhist Churches of America](https://pluralism.org/buddhist-churches-america).
 15. [Jodo Shinshu Hongwanji-ha, Teachings (fuente institucional)](https://www.hongwanji.or.jp/english/teaching/).
+
+16. [Galen Amstutz, Pure Land Buddhism, Oxford Bibliographies in Buddhism](https://doi.org/10.1093/obo/9780195393521-0131).
+
+17. [Charles B. Jones, Chinese Pure Land Buddhism: Understanding a Tradition of Practice, University of Hawaiʻi Press](https://uhpress.hawaii.edu/title/chinese-pure-land-buddhism-understanding-a-tradition-of-practice/?attribute_pa_format=paperback).
+
+18. [Kyoto National Museum, Art of the Ji Shū, exposición conmemorativa](https://www.kyohaku.go.jp/old/eng/special/koremade/jishu_2019.html).

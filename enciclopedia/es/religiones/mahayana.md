@@ -1,7 +1,7 @@
 ---
 estado: completo
 fase: E45
-palabras: 10313
+palabras: 10404
 ficha_resumen: {"Ámbito":"India histórica, Asia oriental, Himalaya y redes internacionales","Cronología":"Documentación desde los primeros siglos de nuestra era","Tipo":"Familia de tradiciones budistas","Ideal":"Camino del bodhisattva y aspiración a la budeidad","Textos":"Sutras mahayana, tratados y comentarios","Filosofías":"Madhyamaka, Yogācāra y desarrollos regionales","Demografía":"Sin recuento universal desglosado por escuela"}
 fuentes:
   - "https://doi.org/10.1093/obo/9780195393521-0145"
@@ -36,6 +36,10 @@ fuentes:
   - "https://www.pewresearch.org/religion/2026/03/11/buddhisms-recent-decline-in-east-asia/"
   - "https://doi.org/10.1093/obo/9780199920082-0166"
   - "https://www.pewresearch.org/religion/2023/08/30/buddhism/"
+  - "https://doi.org/10.1093/obo/9780195393521-0132"
+  - "https://doi.org/10.1093/obo/9780195393521-0131"
+  - "https://plato.stanford.edu/entries/japanese-pure-land/"
+  - "https://guides.library.illinois.edu/pureland/korea"
 ---
 # Budismo mahayana
 
@@ -438,6 +442,10 @@ En Relitree, la relación entre el artículo general Mahayana y los dedicados a 
 
 El [[budismo-chino|budismo chino]] es una de las grandes áreas de recepción histórica del Mahāyāna. Los proyectos de traducción y exégesis chinos propiciaron desarrollos característicos como Tiantai, Huayan, Sanlun, Faxiang y Chan junto a la amplia difusión de prácticas de Tierra Pura. Estas denominaciones responden a criterios diferentes (filosofía, repertorio textual, transmisión de maestros y práctica) y pueden compartir instituciones. La tradición del Vinaya Dharmaguptaka desempeña un papel importante en el contexto de ordenación de Asia oriental. Las encuestas de afiliación formal china no miden necesariamente las prácticas combinadas ni permiten calcular poblaciones separadas de todas estas tradiciones. [31, 32, 20, 21, 22, 19]
 
+### Tierra Pura como dimensión del Mahayana
+
+La [[tierra-pura|Tierra Pura]] se inscribe en la literatura mahayana de campos de buda y en las concepciones del itinerario del bodhisattva. La aspiración a Sukhāvatī ofrece condiciones de progreso asociadas a los votos de Amitābha. Los tres sutras básicos, la recitación y la contemplación han adquirido interpretaciones distintas en China, Japón, Corea, Vietnam y los ámbitos tibetanos. No se debe equiparar toda devoción a Amitābha con una afiliación institucional a Jōdo shū o Jōdo Shinshū, ni reducir las reflexiones acerca del otro poder a una identidad con categorías religiosas no budistas. [33, 34, 7, 35, 36]
+
 ## Fuentes
 
 1. [David Drewes, Early Mahayana, Oxford Bibliographies in Buddhism](https://doi.org/10.1093/obo/9780195393521-0145).
@@ -503,3 +511,11 @@ El [[budismo-chino|budismo chino]] es una de las grandes áreas de recepción hi
 31. [Christoph Anderl, Bart Dessein y Ann Heirman, Buddhism, Oxford Bibliographies in Chinese Studies](https://doi.org/10.1093/obo/9780199920082-0166).
 
 32. [Pew Research Center, Measuring Religion in China: Buddhism (2023)](https://www.pewresearch.org/religion/2023/08/30/buddhism/).
+
+33. [Jeff Wilson, Pure Land Sūtras, Oxford Bibliographies in Buddhism](https://doi.org/10.1093/obo/9780195393521-0132).
+
+34. [Galen Amstutz, Pure Land Buddhism, Oxford Bibliographies in Buddhism](https://doi.org/10.1093/obo/9780195393521-0131).
+
+35. [Stanford Encyclopedia of Philosophy, Japanese Pure Land Philosophy](https://plato.stanford.edu/entries/japanese-pure-land/).
+
+36. [University of Illinois Library, Pure Land Buddhism Research: Korea](https://guides.library.illinois.edu/pureland/korea).

@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 9895
+palabras: 9975
 fuentes:
   - "https://academic.oup.com/book/50014/chapter-abstract/422709244"
   - "https://gretil.sub.uni-goettingen.de/gretil.htm"
@@ -586,6 +586,11 @@ fuentes:
   - "https://whc.unesco.org/en/list/440/"
   - "https://whc.unesco.org/en/list/1039/"
   - "https://whc.unesco.org/en/list/1003"
+  - "https://www.metmuseum.org/art/collection/search/72419"
+  - "https://www.metmuseum.org/art/collection/search/40448"
+  - "https://www.metmuseum.org/art/collection/search/44602"
+  - "https://www.byodoin.or.jp/en/learn/architecture/"
+  - "https://whc.unesco.org/en/list/1277/"
 ---
 
 # Simbología religiosa comparada
@@ -1352,6 +1357,10 @@ El [[mahayana|Mahayana]] desarrolló un repertorio de imágenes de budas y bodhi
 
 En el [[budismo-chino|budismo chino]], Avalokiteśvara adquiere la denominación Guanyin y muy diversas formas iconográficas, incluidas manifestaciones femeninas difundidas en etapas posteriores. No se debe trasladar automáticamente dicha iconografía a las representaciones indias anteriores ni identificar cualquier escultura de apariencia femenina como Guanyin. Las evidencias de Mogao, Yungang, Longmen y Dazu reúnen diversos períodos de talla, pintura y restauración: constituyen testimonios patrimoniales, no un registro uniforme de una única escuela. Las inscripciones, atributos, materiales y contextos complementan la identificación de las imágenes. [568, 569, 570, 571, 572, 573]
 
+### Amitābha y los paisajes de la Tierra Pura
+
+Los motivos iconográficos del [[tierra-pura|budismo de la Tierra Pura]] comprenden imágenes de Amitābha, sus bodhisattvas acompañantes y representaciones de Sukhāvatī. El raigō japonés representa la recepción de los devotos por Amida y su séquito; los jardines y estanques de Byōdō-in o Hiraizumi traducen motivos religiosos a formas del paisaje. Las imágenes chinas, japonesas y tibetanas tienen historias materiales y convenciones distintas. Las representaciones de un lugar purificado no son descripciones cartográficas ni identifican automáticamente la afiliación institucional de sus donantes. [574, 575, 576, 577, 578]
+
 ## Fuentes
 
 - The Metropolitan Museum of Art. [The Art of South and Southeast Asia: A Resource for Educators](https://resources.metmuseum.org/resources/metpublications/pdf/The_Art_of_South_and_Southeast_Asia_A_Resource_for_Educators.pdf). Apartados de iconografía budista.
@@ -1980,3 +1989,13 @@ En el [[budismo-chino|budismo chino]], Avalokiteśvara adquiere la denominación
 572. [UNESCO, Yungang Grottoes](https://whc.unesco.org/en/list/1039/).
 
 573. [UNESCO, Longmen Grottoes](https://whc.unesco.org/en/list/1003).
+
+574. [Metropolitan Museum of Art, Amitabha, the Buddha of the Western Pure Land, Tíbet central, ca. 1700](https://www.metmuseum.org/art/collection/search/72419).
+
+575. [Metropolitan Museum of Art, Buddha Amitabha Descending from His Pure Land, China, finales del siglo XIII](https://www.metmuseum.org/art/collection/search/40448).
+
+576. [Metropolitan Museum of Art, Welcoming Descent of Amida Buddha and Twenty-five Bodhisattvas, Japón, Edo](https://www.metmuseum.org/art/collection/search/44602).
+
+577. [Byōdō-in, Architecture, ficha institucional de la Sala del Fénix](https://www.byodoin.or.jp/en/learn/architecture/).
+
+578. [UNESCO, Hiraizumi – Temples, Gardens and Archaeological Sites Representing the Buddhist Pure Land](https://whc.unesco.org/en/list/1277/).

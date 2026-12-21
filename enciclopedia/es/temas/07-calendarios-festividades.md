@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 9436
+palabras: 9521
 fuentes:
   - "https://books.google.com/books?vid=ISBN0521438780"
   - "https://academic.oup.com/book/36659"
@@ -520,6 +520,7 @@ fuentes:
   - "https://www.pewresearch.org/short-reads/2024/06/17/6-facts-about-religion-and-spirituality-in-east-asian-societies/"
   - "https://doi.org/10.1093/actrade/9780199663835.003.0006"
   - "https://oak.go.kr/central/journallist/journaldetail.do?article_seq=18335"
+  - "https://www.hongwanji.or.jp/english/history/chrono.html"
 ---
 
 # Calendarios y festividades del mundo
@@ -1294,6 +1295,10 @@ Las tradiciones [[mahayana|mahayana]] participan de diversas conmemoraciones de 
 
 En numerosas tradiciones del [[budismo-chino|budismo chino]], el nacimiento del Buda se conmemora el octavo día del cuarto mes lunar, y el Yulanpen o Ullambana, asociado a la dedicación de méritos y recuerdo familiar, el decimoquinto día del séptimo mes lunar. La equivalencia gregoriana varía cada año. Los calendarios templarios pueden incluir además diversas jornadas vinculadas a Guanyin y a fundadores de linajes, de modo que no todos los actos de un santuario son comunes al conjunto del budismo chino. [509]
 
+### Tierra Pura: aniversarios y servicios de recuerdo
+
+Las tradiciones de [[tierra-pura|Tierra Pura]] comparten diversos días del calendario budista y mantienen conmemoraciones de sus maestros. El Hōonkō de las comunidades de Shinran rememora y expresa gratitud por su enseñanza: la cronología de Hongwanji registra la elaboración de su ceremonial en una etapa posterior a la vida de Shinran. Las fechas concretas de realización dependen de la organización local y del calendario aplicado. Los servicios funerarios y memoriales vinculados al nembutsu poseen significados propios; no constituyen una única festividad universal de todo el Mahayana. [481, 510]
+
 ## Fuentes
 
 - U.S. Naval Observatory. [Introduction to Calendars](https://aa.usno.navy.mil/faq/calendars).
@@ -1849,3 +1854,5 @@ En numerosas tradiciones del [[budismo-chino|budismo chino]], el nacimiento del 
 508. [Damien Keown, The Spread of Buddhism, Oxford University Press (2013)](https://doi.org/10.1093/actrade/9780199663835.003.0006).
 
 509. [Buddhist Influence on Chinese Religions and Popular Beliefs, artículo académico](https://oak.go.kr/central/journallist/journaldetail.do?article_seq=18335).
+
+510. [Jōdo Shinshū Hongwanji-ha, Chronology](https://www.hongwanji.or.jp/english/history/chrono.html).

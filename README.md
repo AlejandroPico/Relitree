@@ -1,5 +1,9 @@
 # Relitree
 
+**Versión 1.8.107**
+
+E45.5a: Budismo de la Tierra Pura completado (10.086 palabras de cuerpo, 24 figuras: 12 fotografías/reproducciones acreditadas reutilizadas y 12 esquemas originales; 25 fuentes). E45 alcanza nueve de doce entradas completas; quedan tres. Revisión acumulativa de E01 (05, 06, 07, 08, 09 y 10), Budismo, Budismo mahayana, Budismo chino y el estudio doctrinal interno de Tierra Pura (E43). Se distinguen los sutras, los votos y las prácticas chinas compartidas de las instituciones japonesas, los diversos linajes y el patrimonio de Asia oriental. No se asigna un total demográfico a la tradición sin desglose por práctica o afiliación. Se enlazan fichas documentales institucionales del Metropolitan Museum, Byōdō-in y UNESCO, sin incorporar archivos fotográficos nuevos por falta de conexión de descarga. Se conserva el pendiente específico de fotografía documental de E40.1. Siguiente: Sociedades del Loto Blanco (E45.5b).
+
 **Versión 1.8.106**
 
 E45.4b: Budismo chino completado (10.147 palabras de cuerpo, 18 figuras: 6 fotografías/reproducciones acreditadas reutilizadas y 12 esquemas originales; 30 fuentes). E45 alcanza ocho de doce entradas completas; quedan cuatro. Revisión acumulativa de E01 (05, 06, 07, 08, 09 y 10) y de Budismo y Budismo mahayana. Se distinguen las tradiciones han del conjunto de budistas de China, los proyectos de traducción, las escuelas y los linajes de ordenación, y las medidas de afiliación formal y creencia en las encuestas de 2018. Se enlazan nuevas fichas documentales institucionales del Metropolitan Museum, British Library y UNESCO, sin incorporar archivos fotográficos nuevos por falta de conexión de descarga. Se conserva el pendiente específico de fotografía documental de E40.1. Siguiente: Budismo de la Tierra Pura (E45.5a).

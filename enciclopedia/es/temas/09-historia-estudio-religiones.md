@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 9951
+palabras: 10033
 fuentes:
   - "https://fid4sa-repository.ub.uni-heidelberg.de/110/1/VedicCanon_1997.pdf"
   - "https://ich.unesco.org/en/RL/vedic-chanting-00062"
@@ -737,6 +737,13 @@ fuentes:
   - "https://doi.org/10.20716/rsjars.94.2_81"
   - "https://academic.oup.com/edited-volume/61799/chapter-abstract/546285487"
   - "https://doi.org/10.1093/oxfordhb/9780199362387.013.15"
+  - "https://doi.org/10.1093/obo/9780195393521-0132"
+  - "https://doi.org/10.1093/obo/9780195393521-0131"
+  - "https://uhpress.hawaii.edu/title/chinese-pure-land-buddhism-understanding-a-tradition-of-practice/?attribute_pa_format=paperback"
+  - "https://brill.com/display/book/9789004533004/BP000015.pdf"
+  - "https://doi.org/10.21313/hawaii/9780824872489.001.0001"
+  - "https://plato.stanford.edu/entries/japanese-pure-land/"
+  - "https://www.kyohaku.go.jp/old/eng/special/koremade/jishu_2019.html"
 ---
 
 # Historia del estudio de las religiones
@@ -1518,6 +1525,10 @@ El estudio moderno de los orígenes del [[mahayana|Mahāyāna]] diferencia trans
 ### Budismo chino: traducción, patronazgo y recepción institucional
 
 El estudio del [[budismo-chino|budismo chino]] relaciona los primeros proyectos de traducción, las peregrinaciones de Faxian, Xuanzang y Yijing, los centros de enseñanza y los cambios de patronazgo en las sucesivas dinastías. El desarrollo de Tiantai, Huayan, Chan y otras tradiciones muestra la elaboración local de formas de interpretar y transmitir el patrimonio indio. Las grutas y manuscritos conservados permiten distinguir la fecha de un objeto de los relatos de origen de una tradición. El budismo humanista moderno debe estudiarse en su contexto de reforma y no como una institución idéntica a las escuelas medievales. [713, 714, 715, 716, 717, 718]
+
+### Tierra Pura: de los sutras a las escuelas regionales
+
+La investigación del [[tierra-pura|budismo de Tierra Pura]] distingue los orígenes indios y centroasiáticos de la literatura de Sukhāvatī, la recepción china de maestros como Huiyuan, Tanluan, Daochuo y Shandao y la posterior formación de tradiciones japonesas como Jōdo shū, Jōdo Shinshū y Ji shū. La inclusión de una figura en una genealogía posterior no equivale por sí sola a una sucesión administrativa documentada. Los contextos chinos y japoneses desarrollaron interpretaciones diferentes de los votos, la recitación y el papel de los méritos. [719, 720, 721, 722, 723, 724, 725]
 
 ## Fuentes
 
@@ -2303,3 +2314,17 @@ El estudio del [[budismo-chino|budismo chino]] relaciona los primeros proyectos 
 717. [Oxford Research Encyclopedia of Asian History, Chinese Buddhist Travelers: Faxian, Xuanzang, and Yijing](https://academic.oup.com/edited-volume/61799/chapter-abstract/546285487).
 
 718. [Mario Poceski, Contemporary Chinese Buddhist Traditions, Oxford Handbook of Contemporary Buddhism](https://doi.org/10.1093/oxfordhb/9780199362387.013.15).
+
+719. [Jeff Wilson, Pure Land Sūtras, Oxford Bibliographies in Buddhism](https://doi.org/10.1093/obo/9780195393521-0132).
+
+720. [Galen Amstutz, Pure Land Buddhism, Oxford Bibliographies in Buddhism](https://doi.org/10.1093/obo/9780195393521-0131).
+
+721. [Charles B. Jones, Chinese Pure Land Buddhism: Understanding a Tradition of Practice, University of Hawaiʻi Press](https://uhpress.hawaii.edu/title/chinese-pure-land-buddhism-understanding-a-tradition-of-practice/?attribute_pa_format=paperback).
+
+722. [Japanese Buddhist Concepts of Faith (shin), capítulo académico en Brill](https://brill.com/display/book/9789004533004/BP000015.pdf).
+
+723. [Robert F. Rhodes, Genshin's Ōjōyōshū and the Construction of Pure Land Discourse in Heian Japan](https://doi.org/10.21313/hawaii/9780824872489.001.0001).
+
+724. [Stanford Encyclopedia of Philosophy, Japanese Pure Land Philosophy](https://plato.stanford.edu/entries/japanese-pure-land/).
+
+725. [Kyoto National Museum, Art of the Ji Shū, exposición conmemorativa](https://www.kyohaku.go.jp/old/eng/special/koremade/jishu_2019.html).

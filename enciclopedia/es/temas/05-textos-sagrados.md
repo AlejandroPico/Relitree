@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 10431
+palabras: 10518
 fuentes:
   - "https://obnb.uk/p16707532-the-rigveda-the-earliest-religious-poetry-of-india"
   - "https://fid4sa-repository.ub.uni-heidelberg.de/110/1/VedicCanon_1997.pdf"
@@ -635,6 +635,10 @@ fuentes:
   - "https://doi.org/10.1093/obo/9780199920082-0166"
   - "https://idp.bl.uk/collection/51FDAEAFB4A24E2E9981692A98130BC8/"
   - "https://academic.oup.com/edited-volume/61799/chapter-abstract/546285487"
+  - "https://doi.org/10.1093/obo/9780195393521-0132"
+  - "https://uhpress.hawaii.edu/title/chinese-pure-land-buddhism-understanding-a-tradition-of-practice/?attribute_pa_format=paperback"
+  - "https://doi.org/10.21313/hawaii/9780824872489.001.0001"
+  - "https://plato.stanford.edu/entries/japanese-pure-land/"
 ---
 
 # Textos sagrados del mundo comparados
@@ -1437,6 +1441,10 @@ La literatura del [[mahayana|Mahāyāna]] incluye familias de sutras como Prajñ
 
 La recepción del [[budismo-chino|budismo chino]] desarrolló proyectos de traducción desde el siglo II, asociados más tarde con figuras como Kumārajīva y Xuanzang. El canon chino conserva textos de diferentes procedencias, incluidos vinayas, sutras tempranos y mahayana, tratados y obras elaboradas en China. Sus ediciones y catálogos no son idénticos. El impreso del Sutra del Diamante de Dunhuang, que conserva una traducción vinculada a Kumārajīva y una fecha de producción de 868, ilustra la distinción entre composición de una obra, traducción y fabricación de una copia. CBETA facilita la consulta de diferentes ediciones y sus referencias. [620, 619, 621, 622]
 
+### Tierra Pura: diversidad de sutras y comentarios
+
+Los escritos principales del [[tierra-pura|budismo de la Tierra Pura]] incluyen los dos Sukhāvatīvyūha, extenso y breve, y el Sutra de la contemplación. Se distinguen las variantes de sus testimonios, entre ellas la diferente enumeración de votos de Dharmākara, y su posterior selección e interpretación en sistemas propios de Asia oriental. Los comentarios de Tanluan, Shandao, Genshin, Hōnen y Shinran no pertenecen todos a la misma etapa ni cumplen idéntica función. La recepción histórica de una obra en una institución no proporciona la fecha de su composición original. [623, 576, 624, 625, 626]
+
 ## Fuentes
 
 - UNESCO. [Tradition of Vedic chanting](https://ich.unesco.org/en/RL/vedic-chanting-00062).
@@ -2117,3 +2125,11 @@ La recepción del [[budismo-chino|budismo chino]] desarrolló proyectos de tradu
 621. [British Library, International Dunhuang Programme, copia del Sutra del Diamante, Or.8210/P.2](https://idp.bl.uk/collection/51FDAEAFB4A24E2E9981692A98130BC8/).
 
 622. [Oxford Research Encyclopedia of Asian History, Chinese Buddhist Travelers: Faxian, Xuanzang, and Yijing](https://academic.oup.com/edited-volume/61799/chapter-abstract/546285487).
+
+623. [Jeff Wilson, Pure Land Sūtras, Oxford Bibliographies in Buddhism](https://doi.org/10.1093/obo/9780195393521-0132).
+
+624. [Charles B. Jones, Chinese Pure Land Buddhism: Understanding a Tradition of Practice, University of Hawaiʻi Press](https://uhpress.hawaii.edu/title/chinese-pure-land-buddhism-understanding-a-tradition-of-practice/?attribute_pa_format=paperback).
+
+625. [Robert F. Rhodes, Genshin's Ōjōyōshū and the Construction of Pure Land Discourse in Heian Japan](https://doi.org/10.21313/hawaii/9780824872489.001.0001).
+
+626. [Stanford Encyclopedia of Philosophy, Japanese Pure Land Philosophy](https://plato.stanford.edu/entries/japanese-pure-land/).

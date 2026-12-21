@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 9584
+palabras: 9667
 fuentes:
   - "https://www.pewresearch.org/religion/2025/06/09/hindu-population-change/"
   - "https://pluralism.org/hinduism"
@@ -601,6 +601,8 @@ fuentes:
   - "https://des2.mahaonline.gov.in/files/publication/HBS_2022.pdf"
   - "https://www.censusindia.gov.in/nada/index.php/catalog/11382"
   - "https://www.pewresearch.org/short-reads/2024/06/17/6-facts-about-religion-and-spirituality-in-east-asian-societies/"
+  - "https://doi.org/10.1093/obo/9780195393521-0131"
+  - "https://uhpress.hawaii.edu/title/chinese-pure-land-buddhism-understanding-a-tradition-of-practice/?attribute_pa_format=paperback"
 ---
 
 # Mapa religioso actual: demografía y tendencias
@@ -1349,6 +1351,10 @@ Pew Research Center estimó en su informe de 2025 aproximadamente 343 millones d
 
 Para contextualizar el [[budismo-chino|budismo chino]], Pew Research Center distingue dos medidas de encuestas de 2018: la CGSS situaba la identificación formal budista en aproximadamente el 4 % de adultos chinos (42 millones), mientras la CFPS registraba la creencia en el Buda o un bodhisattva en alrededor del 33 % (362 millones de adultos). Las cifras no son sumables, no corresponden a una misma definición de afiliación ni desglosan las escuelas han, tibetanas o Theravāda. Se mantienen los distintos criterios de estimación, sin convertir la categoría más amplia en un recuento confesional exclusivo. [552]
 
+### Tierra Pura: participación y organización institucional
+
+El [[tierra-pura|budismo de la Tierra Pura]] comprende prácticas ampliamente compartidas en China y otros contextos de Asia oriental, además de escuelas japonesas institucionalmente identificables. La identificación religiosa, la vinculación familiar a un templo y las actividades de recitación y culto constituyen medidas diferentes. Las encuestas de Asia oriental de Pew distinguen la identificación budista agregada y otras categorías de práctica o creencia; no proporcionan un recuento universal desglosado de Tierra Pura. No se asignan las cifras nacionales de budistas a una sola escuela. [585, 586, 553, 552, 548]
+
 ## Fuentes
 
 - Conrad Hackett y colaboradores. [How the Global Religious Landscape Changed From 2010 to 2020](https://www.pewresearch.org/religion/2025/06/09/how-the-global-religious-landscape-changed-from-2010-to-2020/). Pew Research Center, 2025.
@@ -1983,3 +1989,7 @@ Para contextualizar el [[budismo-chino|budismo chino]], Pew Research Center dist
 583. [Census of India, C-01: Population by religious community, 2011](https://www.censusindia.gov.in/nada/index.php/catalog/11382).
 
 584. [Pew Research Center, Key Facts About Religion and Spirituality in East Asian Societies (2024)](https://www.pewresearch.org/short-reads/2024/06/17/6-facts-about-religion-and-spirituality-in-east-asian-societies/).
+
+585. [Galen Amstutz, Pure Land Buddhism, Oxford Bibliographies in Buddhism](https://doi.org/10.1093/obo/9780195393521-0131).
+
+586. [Charles B. Jones, Chinese Pure Land Buddhism: Understanding a Tradition of Practice, University of Hawaiʻi Press](https://uhpress.hawaii.edu/title/chinese-pure-land-buddhism-understanding-a-tradition-of-practice/?attribute_pa_format=paperback).
