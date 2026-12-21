@@ -33,6 +33,10 @@ fuentes:
   - "https://www.persee.fr/doc/arch_0044-8613_1978_num_16_1_1425"
   - "https://www.sciencedirect.com/org/science/article/pii/S0006229414000501"
   - "https://ojs.uhnsugriwa.ac.id/index.php/VS/article/download/1993/1271/4771"
+  - "https://commons.wikimedia.org/wiki/File:Mother_Temple_of_Besakih.jpg"
+  - "https://commons.wikimedia.org/wiki/File:Canang_sari_1.jpg"
+  - "https://commons.wikimedia.org/wiki/File:013_Purification_Tirta,_Pura_Tirta_Empul,_Gyanyar,_Bali,_photograph_by_Anandajoti_Bhikkhu.jpg"
+  - "https://commons.wikimedia.org/wiki/File:Rice_fields_at_Jatiluwih._Bali,_Indonesia.JPG"
 ---
 
 # Hinduismo balinés
@@ -301,6 +305,11 @@ El banjar actúa como un ámbito de organización vecinal. Sus responsabilidades
 
 Pura Besakih es un conjunto de templos situado en las laderas del monte Agung y uno de los centros religiosos más importantes de Bali. Comprende distintos santuarios y formas de pertenencia ritual. Penataran Agung constituye un recinto especialmente destacado. La relación con la montaña sagrada, las genealogías de quienes se vinculan al lugar y las celebraciones colectivas aportan diferentes dimensiones a su importancia. Las tradiciones acerca de su origen, entre ellas las que lo relacionan con Resi Markandeya, forman parte de la memoria religiosa de los fieles y no deben emplearse sin contraste como una fecha arqueológica precisa. [11]
 
+<figure>
+  <img src="datos/medios/e401-bali-besakih.jpg" alt="Portal partido y edificios rituales de Pura Besakih bajo un cielo azul" width="800" height="533" loading="lazy" decoding="async">
+  <figcaption>Pura Besakih, conjunto de templos asociado al monte Agung. La fotografía documenta la arquitectura de los santuarios balineses. Fotografía: Xeviro, <a href="https://commons.wikimedia.org/wiki/File:Mother_Temple_of_Besakih.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>. Archivo original, sin modificaciones. [30]</figcaption>
+</figure>
+
 Las peregrinaciones expresan un vínculo con un centro cuya relevancia supera a un solo grupo de parentesco o población. El hecho de compartir su carácter sagrado no implica que todos los peregrinos deban dirigirse exactamente a los mismos recintos o realizar idénticas ofrendas. Los sacerdotes y custodios orientan el sentido de los diferentes itinerarios. Quien participa en una ceremonia junto con representantes de muchas localidades puede experimentar al mismo tiempo su pertenencia a un linaje particular y a un paisaje religioso común.
 
 El Agung ha sufrido episodios de actividad volcánica que transformaron la vida de las poblaciones cercanas. Las erupciones plantean preguntas materiales acerca de la seguridad, el abastecimiento y la conservación de los edificios. Los relatos e interpretaciones religiosas de tales acontecimientos constituyen parte de la historia de las comunidades, pero no sustituyen a las explicaciones geológicas ni a las indicaciones de los equipos responsables de la seguridad. Distinguir esas explicaciones permite comprender la diversidad de relaciones que una persona puede mantener simultáneamente con su entorno.
@@ -336,6 +345,11 @@ Banten constituye una denominación de gran alcance para las ofrendas preparadas
 
 El canang sari es una de las ofrendas más reconocibles en las actividades cotidianas. Su base de material vegetal y sus componentes preparados expresan una acción de gratitud, atención y reconocimiento religioso. Muchas familias las colocan en lugares asociados al culto de la casa y en otros ámbitos de su vida cotidiana. Diferentes tipos de ofrendas se destinan a diferentes receptores y relaciones. Observar su posición permite reconocer que no todos los depósitos materiales que tienen apariencia semejante han sido realizados con la misma intención.
 
+<figure>
+  <img src="datos/medios/e401-bali-canang-sari.jpg" alt="Dos pequeñas ofrendas canang sari con flores y hojas en una playa de Canggu" width="960" height="773" loading="lazy" decoding="async">
+  <figcaption>Dos canang sari en la playa de Canggu, Bali (2019): ofrendas depositadas en un espacio de la vida cotidiana. Fotografía: Mx. Granger, <a href="https://commons.wikimedia.org/wiki/File:Canang_sari_1.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0 1.0</a>. Versión de 960 px de Wikimedia Commons. [31]</figcaption>
+</figure>
+
 El aprendizaje de la preparación de banten incluye la elección y el tratamiento de los materiales, la organización espacial de los objetos y la comprensión de las ocasiones adecuadas para cada forma. Históricamente, muchas mujeres desempeñan una función muy importante en esa actividad. El conocimiento de las ofrendas constituye un ámbito de competencia religiosa cuya transmisión no debe subestimarse por el hecho de no estar asociada a un libro doctrinal. Personas de ambos sexos intervienen asimismo en el trabajo de preparación, transporte y organización, según las funciones convenidas en el lugar.
 
 La fabricación comercial de ofrendas y la modificación del tiempo disponible en las familias han producido nuevas relaciones económicas. Adquirir una ofrenda preparada puede facilitar la participación de una persona con un trabajo que le deja poco tiempo, generar ingresos para quienes dominan la actividad y provocar debates acerca de la importancia de la preparación personal. Las opiniones religiosas al respecto varían. La valoración de una práctica debe distinguir su finalidad de la forma económica a través de la cual la familia consigue llevarla a cabo.
@@ -343,6 +357,11 @@ La fabricación comercial de ofrendas y la modificación del tiempo disponible e
 ### Tirtha y los actos de purificación
 
 El agua sagrada, tirtha o tirta, constituye un medio importante de numerosas ceremonias. Su carácter se vincula, según el contexto, a la fuente de donde procede, a las invocaciones realizadas por los especialistas y a su empleo ritual. El agua puede utilizarse para asperjar a las personas, a las ofrendas y a los elementos del recinto. El acto de recibirla expresa una relación que no depende simplemente de sus cualidades químicas ordinarias.
+
+<figure>
+  <img src="datos/medios/e401-bali-tirta-empul.jpg" alt="Estanque ritual de Pura Tirta Empul con surtidores de agua y una figura de piedra" width="960" height="640" loading="lazy" decoding="async">
+  <figcaption>Estanque y surtidores de purificación ritual en Pura Tirta Empul, Gianyar (2022). El uso del agua sagrada es parte de las prácticas rituales del hinduismo balinés. Fotografía: Anandajoti Bhikkhu, <a href="https://commons.wikimedia.org/wiki/File:013_Purification_Tirta,_Pura_Tirta_Empul,_Gyanyar,_Bali,_photograph_by_Anandajoti_Bhikkhu.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>. Versión de 960 px de Wikimedia Commons. [32]</figcaption>
+</figure>
 
 Las formas de preparar el agua ritual por parte de los especialistas constituyen un ámbito de aprendizaje religioso propio. En la tradición de los pedanda, determinados mantras y procedimientos vinculan el agua al repertorio de divinidades y potencias invocadas. De manera paralela, algunos lugares sagrados poseen manantiales a los que las comunidades acuden para obtener agua según sus reglas. La categoría de tirtha puede abarcar funciones diferentes, cuyo conocimiento requiere atender a la finalidad de cada ceremonia.
 
@@ -439,6 +458,11 @@ Los Tumpek se producen en posiciones particulares de la coincidencia de ciclos. 
 ### Cómo se coordina el riego
 
 Subak es una asociación organizada en relación con sistemas de cultivo irrigado. Las unidades agrícolas necesitan compartir recursos: las decisiones acerca de la derivación de agua realizadas más arriba pueden afectar a las plantas de otras parcelas. Las variaciones de caudal y el estado de canales, compuertas y terrazas requieren tareas colectivas. Los miembros del subak participan en relaciones que tienen dimensiones económicas, técnicas, jurídicas y religiosas. Las normas precisas dependen de los recursos del territorio y de la organización de cada asociación.
+
+<figure>
+  <img src="datos/medios/e401-bali-subak-jatiluwih.jpg" alt="Terrazas verdes de arrozales irrigados en Jatiluwih, Bali" width="960" height="640" loading="lazy" decoding="async">
+  <figcaption>Terrazas de arroz en Jatiluwih (2014), paisaje asociado a las asociaciones de regantes subak y sus instituciones rituales de agua. Fotografía: Paxson Woelber, <a href="https://commons.wikimedia.org/wiki/File:Rice_fields_at_Jatiluwih._Bali,_Indonesia.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>. Versión de 960 px de Wikimedia Commons. [33]</figcaption>
+</figure>
 
 Las instituciones de los templos de agua vinculan comunidades agrícolas entre sí y con centros sagrados de mayor alcance. La coordinación de los tiempos de cultivo puede ayudar a regular el uso simultáneo de los canales y a gestionar problemas agrícolas compartidos. El hecho de que una decisión tenga una dimensión práctica no elimina el significado de los actos de culto que la acompañan. Inversamente, la descripción religiosa no permite sustituir por una explicación cosmológica la necesidad de conocer los volúmenes de agua, los materiales y las condiciones agrícolas reales.
 
@@ -563,3 +587,7 @@ El estudio de Bali revela la importancia de la distinción entre creencias formu
 27. Archipel. [The Ancient Capital of Bali (1978)](https://www.persee.fr/doc/arch_0044-8613_1978_num_16_1_1425).
 28. ScienceDirect. [Kamasan Art in Museum Collections, historia de las cortes de Gelgel y Klungkung](https://www.sciencedirect.com/org/science/article/pii/S0006229414000501).
 29. Universitas Hindu Negeri I Gusti Bagus Sugriwa. [Estudio de los cinco principios de Panca Sraddha](https://ojs.uhnsugriwa.ac.id/index.php/VS/article/download/1993/1271/4771).
+30. Xeviro [Pura Besakih (fotografía documental)](https://commons.wikimedia.org/wiki/File:Mother_Temple_of_Besakih.jpg). Wikimedia Commons, [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/).
+31. Mx. Granger [Canang sari en Canggu (fotografía documental)](https://commons.wikimedia.org/wiki/File:Canang_sari_1.jpg). Wikimedia Commons, [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/).
+32. Anandajoti Bhikkhu [Purificación ritual en Tirta Empul (fotografía documental)](https://commons.wikimedia.org/wiki/File:013_Purification_Tirta,_Pura_Tirta_Empul,_Gyanyar,_Bali,_photograph_by_Anandajoti_Bhikkhu.jpg). Wikimedia Commons, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
+33. Paxson Woelber [Arrozales de Jatiluwih (fotografía documental)](https://commons.wikimedia.org/wiki/File:Rice_fields_at_Jatiluwih._Bali,_Indonesia.JPG). Wikimedia Commons, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).

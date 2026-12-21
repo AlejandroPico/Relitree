@@ -4,6 +4,8 @@ El registro de entregas recoge el trabajo incorporado. Las fases pendientes deta
 
 ## Registro de entregas
 
+- [x] Relitree 1.8.115. Complemento documental E40.1 cerrado: se incorporan ocho fotografías reales de Wikimedia Commons al repositorio, verificadas y acreditadas con autoría, procedencia, licencia y dimensiones. Hinduismo del Sudeste Asiático: 11.759 palabras de cuerpo, 14 figuras (10 esquemas y 4 fotografías de Mỹ Sơn, Prambanan y Angkor Wat), 29 fuentes. Hinduismo balinés: 13.761 palabras de cuerpo, 15 figuras (11 esquemas y 4 fotografías de Besakih, Tirta Empul, canang sari y Jatiluwih), 33 fuentes. Los textos y las estimaciones previas no cambian. E40 permanece completa (11/11); E46 mantiene cuatro de doce entradas completas. Siguiente: Zen (E46.3a).
+
 - [x] Relitree 1.8.114. E46.2b: Budismo won completado (11.732 palabras de cuerpo, 17 figuras: 16 esquemas originales y reproducción sin modificar del emblema acreditado; 32 fuentes). E46 alcanza cuatro de doce entradas completas; quedan ocho. Revisión acumulativa de E01 (05–10), Budismo, Budismo mahayana y Seon (10.855 palabras, 31 fuentes). Se desarrollan la fundación en 1916, la evolución institucional, Sotaesan y Chongsan, Il-Won-Sang, Cuatro Gracias, Cuatro Principios Esenciales, Triple Estudio, Ocho Artículos, canon, culto y presencia internacional. Se distinguen las cifras censales surcoreanas de 2015 (84.141) y 2025 (84.373), sin inferir un crecimiento preciso. Pendiente específico de fotografía documental de E40.1. Siguiente: Zen (E46.3a).
 
 - [x] Relitree 1.8.113. E46.2a: Budismo coreano (seon) completado (10.776 palabras de cuerpo, 15 figuras: una fotografía acreditada reutilizada como contexto de Silla y 14 esquemas originales; 30 fuentes). E46 alcanza tres de doce entradas completas; quedan nueve. Revisión acumulativa de E01 (05–10), Budismo, Budismo mahayana y Budismo chan. Se desarrollan la implantación en las Nueve Montañas, Jinul y el debate súbito/gradual, la investigación del hwadu, el patrimonio textual de Goryeo, la transformación institucional, las comunidades femeninas y el calendario. Se incorporan los datos censales de Corea del Sur de 2025 publicados en 2026, sin atribuirlos a Seon. Pendiente específico de fotografía documental de E40.1. Siguiente: Budismo won (E46.2b).
@@ -133,7 +135,7 @@ El registro de entregas recoge el trabajo incorporado. Las fases pendientes deta
   - E01, textos y símbolos: sánscrito, kakawin, lontar, Harihara, templete, meru, penjor y poleng.
   - E01, calendario y mapa: Pawukon, Saka, Galungan, Kuningan, Nyepi, subak y datos del censo de Bali de 2010.
   - E01, historiografía y glosario: indianización, Picard, Geertz, Lansing, adat, Panca Sraddha y Panca Yadnya.
-  - La próxima tanda de E40 comprende Shaktismo y Vedanta advaita. Fotografías de archivo locales pendientes de incorporación; los recursos de esta entrega son esquemas propios.
+  - La próxima tanda de E40 comprende Shaktismo y Vedanta advaita. En esta entrega los recursos eran esquemas propios; el complemento de ocho fotografías locales se completó en 1.8.115.
 
 - [x] Relitree 1.8.79. Entrega 39.6: [Swaminarayan](enciclopedia/es/religiones/swaminarayan.md) y [Ayyavazhi](enciclopedia/es/religiones/ayyavazhi.md). Doce de doce fichas de E39, 22.127 palabras de cuerpo nuevas, 10 fotografías y 10 esquemas.
   - E01, textos y símbolos. Vachanamrut, Shikshapatri, Akilam, Arul Nool, tilak, chandlo, namam, loto y llama.

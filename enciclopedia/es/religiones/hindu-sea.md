@@ -29,6 +29,10 @@ fuentes:
   - "https://www.metmuseum.org/art/collection/search/38618"
   - "https://spectrum.library.concordia.ca/id/eprint/992023/1/Mai_PhD_S2023.pdf"
   - "https://resources.metmuseum.org/resources/metpublications/pdf/Lost_Kingdoms_Hindu_Buddhist_Sculpture_of_Early_Southeast_Asia.pdf"
+  - "https://commons.wikimedia.org/wiki/File:2024_-_M%E1%BB%B9_S%C6%A1n_Sanctuary_Temple_E7_-_img_01.jpg"
+  - "https://commons.wikimedia.org/wiki/File:Angkor_Wat_Aerial_View_Siem_Reap_Cambodia_2011.jpg"
+  - "https://commons.wikimedia.org/wiki/File:Angkor_wat_temple.jpg"
+  - "https://commons.wikimedia.org/wiki/File:Prambanan_Complex_1.jpg"
 ---
 
 # Hinduismo del Sudeste Asiático
@@ -126,6 +130,11 @@ A lo largo del litoral del actual centro de Vietnam se desarrollaron poderes que
 
 Mỹ Sơn es uno de los lugares privilegiados para estudiar el culto a Shiva. Sus conjuntos de santuarios de ladrillo constituyeron importantes centros políticos y religiosos durante un periodo de aproximadamente un milenio, con especial documentación de los siglos IV al XIII. Las autoridades que patrocinaron el lugar lo relacionaron con la protección de la comunidad y el mantenimiento de su poder. Las torres no deben considerarse una única construcción: sus estilos, accesos, decoraciones y reparaciones informan acerca de cambios sucesivos. La historia de su conservación se extiende hasta el presente. [8]
 
+<figure>
+  <img src="datos/medios/e401-sea-my-son.jpg" alt="Santuario E7 de ladrillo en el conjunto arqueológico de Mỹ Sơn, Vietnam" width="960" height="720" loading="lazy" decoding="async">
+  <figcaption>Santuario E7 de Mỹ Sơn, Vietnam, fotografiado en 2024. El ladrillo conservado permite acercarse a la tradición arquitectónica de Champa. Fotografía: Chainwit. — <a href="https://commons.wikimedia.org/wiki/File:2024_-_M%E1%BB%B9_S%C6%A1n_Sanctuary_Temple_E7_-_img_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Versión de 960 px de Wikimedia Commons. [26]</figcaption>
+</figure>
+
 La divinidad Bhadreshvara, asociada al nombre del soberano Bhadravarman, permite examinar la relación entre el nombre divino y la autoridad política. Una advocación de Shiva podía incorporar una referencia local o el nombre de un patrono, de tal forma que el lugar de culto quedaba unido a la memoria de una fundación. La elección de un nombre no significa que se negara la existencia del Shiva venerado en otros territorios. Las tradiciones de este tipo admitían multiplicidad de manifestaciones. Había expedientes de consagración, actividades de mantenimiento y ceremonias cuya reconstrucción requiere acudir al estudio epigráfico detallado.
 
 También se conservan obras escultóricas procedentes de Champa cuya identificación precisa está abierta. Un guardián de templo y el propio Shiva pueden presentar aspectos iconográficos que se parecen cuando una figura ha perdido los atributos que sostenía. El catálogo del Metropolitan conserva esta incertidumbre en la identificación de una figura antigua. Es una advertencia útil contra la práctica de asignar un nombre rotundo a toda escultura únicamente por su apariencia general. Las piezas de los museos son fuentes que deben evaluarse, no ilustraciones intercambiables.
@@ -148,6 +157,11 @@ Los templos estatales fueron una forma de poner de manifiesto la autoridad. El r
 
 Los arquitectos emplearon diversos recursos para representar un universo ordenado. En ciertos templos la composición escalonada evoca la montaña central de la cosmología india, Meru, y la relación de esta con los ámbitos que la rodean. La elevación de un santuario respecto a otros recintos permite experimentar físicamente diferencias de proximidad a la divinidad y de restricción del acceso. Los caminos, puentes y galerías vinculan unas dependencias con otras. El propio recorrido puede hacer visible una jerarquía que la imagen situada al final condensa.
 
+<figure>
+  <img src="datos/medios/e401-sea-angkor-aerea.jpg" alt="Vista aérea del templo de Angkor Wat, sus recintos y el paisaje circundante" width="960" height="637" loading="lazy" decoding="async">
+  <figcaption>Vista aérea de Angkor Wat, Siem Reap (2011). Permite apreciar la disposición de los recintos, las torres y la relación espacial del santuario con su entorno. Fotografía: Mark Fischer, <a href="https://commons.wikimedia.org/wiki/File:Angkor_Wat_Aerial_View_Siem_Reap_Cambodia_2011.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0/">CC BY-SA 2.0</a>. Versión de 960 px de Wikimedia Commons. [27]</figcaption>
+</figure>
+
 El templo-montaña no fue el único tipo de santuario. Los conjuntos se construyeron también con disposiciones de torres en plantas más horizontales. Un recinto podía agrupar varios cultos, utilizar materiales diferentes y recibir ampliaciones. El empleo de una terminología cosmológica al interpretar la arquitectura no debe ocultar estas variaciones, ni autoriza a identificar un simbolismo exacto para cada elemento que compone las ruinas. La interpretación resulta más firme cuando es coherente con la orientación, la disposición y las referencias documentales disponibles.
 
 <figure>
@@ -168,6 +182,11 @@ Los edificios decorados de esta manera también ponen de relieve la relación en
 ### Angkor Wat: un templo dedicado a Vishnu
 
 Durante el siglo XII se levantó Angkor Wat, vinculado a Suryavarman II. Su culto original se asocia a Vishnu, lo cual resulta significativo en un entorno donde muchos edificios anteriores habían tenido un patrocinio shaiva. Las galerías de relieves incluyen escenas de las epopeyas, de los relatos cosmológicos y de acontecimientos que se relacionan con el mundo político del fundador. La orientación occidental del conjunto, que ha suscitado interpretaciones religiosas y funerarias diversas, forma parte de su singularidad arquitectónica. Ninguna explicación acerca de esa orientación debe presentarse como una conclusión indiscutible cuando la literatura especializada ha propuesto más de una. [9]
+
+<figure>
+  <img src="datos/medios/e401-sea-angkor-wat.jpg" alt="Vista del templo de Angkor Wat con sus torres escalonadas" width="448" height="336" loading="lazy" decoding="async">
+  <figcaption>El templo de Angkor Wat, Camboya. Su dedicación original a Vishnu precede a su devenir como santuario budista. Fotografía: Andrew Lih (Fuzheado), <a href="https://commons.wikimedia.org/wiki/File:Angkor_wat_temple.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0/">CC BY-SA 2.0</a>. Archivo original, sin modificaciones. [28]</figcaption>
+</figure>
 
 Los extensos relieves del batido del océano de leche ilustran una narración en la que grupos enfrentados cooperan para obtener la sustancia de inmortalidad. En las versiones indias de este relato se emplea una montaña como eje y una serpiente como cuerda; Vishnu interviene en la empresa. La representación monumental convierte una secuencia narrativa en una línea extensa de figuras que el visitante recorre. El lenguaje visual organiza conjuntos opuestos, un centro y relaciones de fuerza. Junto al valor religioso de la composición, existe un problema artístico de ritmo y escala.
 
@@ -228,6 +247,11 @@ La expresión imperio de Srivijaya requiere especial cautela cuando se proyectan
 En Java central prosperaron distintos centros asociados a la formación del reino de Mataram antiguo o Medang, nociones historiográficas que abarcan trayectorias complejas. Entre los siglos VIII y X se construyeron algunos de los edificios más importantes de la historia del arte insular. Al lado de lugares asociados a la devoción budista existen monumentos de dedicación hindú. Las relaciones entre sus patrocinios han sido debatidas, entre otras razones porque las fuentes no ofrecen una secuencia inequívoca de todos los grupos dinásticos y sus opciones religiosas.
 
 Los conjuntos estudiados como candi incluyen edificaciones con formas variadas. Algunos son santuarios de dimensiones relativamente reducidas y otros están organizados en recintos de gran extensión. Su construcción puede estar relacionada con un relieve natural o con un asentamiento que hoy ha cambiado profundamente. El vocabulario moderno que los clasifica como templos no debe impedir que se investigue si un edificio concreto tuvo funciones conmemorativas, de culto, funerarias o combinadas. Las asociaciones deben establecerse mediante las evidencias del sitio.
+
+<figure>
+  <img src="datos/medios/e401-sea-prambanan.jpg" alt="Torres de piedra del complejo hinduista de Prambanan en Java" width="960" height="733" loading="lazy" decoding="async">
+  <figcaption>Prambanan, Java. El conjunto de templos de la Trimurti se organiza en torno a las torres dedicadas a Shiva, Brahma y Vishnu. Fotografía: Gunawan Kartapranata, <a href="https://commons.wikimedia.org/wiki/File:Prambanan_Complex_1.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>. Versión de 960 px de Wikimedia Commons. [29]</figcaption>
+</figure>
 
 Prambanan presenta un ejemplo clásico de complejo dedicado a divinidades hindúes. El recinto principal incluye grandes templos asociados a Shiva, Vishnu y Brahma y otros edificios relacionados con sus vehículos. La torre de Shiva ocupa una posición dominante y alberga diversas imágenes relacionadas con su culto. La composición arquitectónica establece una relación entre los edificios principales y las figuras colocadas frente a ellos. Los seres que acompañan a los dioses —el toro Nandi, Garuda y el ave asociada a Brahma— constituyen un vocabulario de identificación con larga trayectoria religiosa.
 
@@ -471,3 +495,7 @@ La tabla compara tipologías y fuentes, no cifras de afiliación incompatibles.
 23. Metropolitan Museum of Art. [Seated Divine Sage Agastya, Angkor](https://www.metmuseum.org/art/collection/search/38618).
 24. Mai Bui Dieu Linh. [Identity and Religion among the Contemporary Cham Ahiér in Vietnam (2023), tesis doctoral](https://spectrum.library.concordia.ca/id/eprint/992023/1/Mai_PhD_S2023.pdf).
 25. Metropolitan Museum of Art. [Lost Kingdoms, catálogo completo, investigación arqueológica y escultórica](https://resources.metmuseum.org/resources/metpublications/pdf/Lost_Kingdoms_Hindu_Buddhist_Sculpture_of_Early_Southeast_Asia.pdf).
+26. Chainwit. [Santuario E7 de Mỹ Sơn (fotografía documental)](https://commons.wikimedia.org/wiki/File:2024_-_M%E1%BB%B9_S%C6%A1n_Sanctuary_Temple_E7_-_img_01.jpg). Wikimedia Commons, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+27. Mark Fischer [Vista aérea de Angkor Wat (fotografía documental)](https://commons.wikimedia.org/wiki/File:Angkor_Wat_Aerial_View_Siem_Reap_Cambodia_2011.jpg). Wikimedia Commons, [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/).
+28. Andrew Lih (Fuzheado) [Angkor Wat, Camboya (fotografía documental)](https://commons.wikimedia.org/wiki/File:Angkor_wat_temple.jpg). Wikimedia Commons, [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/).
+29. Gunawan Kartapranata [Complejo de Prambanan (fotografía documental)](https://commons.wikimedia.org/wiki/File:Prambanan_Complex_1.jpg). Wikimedia Commons, [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/).
