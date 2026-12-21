@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 9591
+palabras: 9700
 fuentes:
   - "https://obnb.uk/p16707532-the-rigveda-the-earliest-religious-poetry-of-india"
   - "https://fid4sa-repository.ub.uni-heidelberg.de/110/1/VedicCanon_1997.pdf"
@@ -605,6 +605,10 @@ fuentes:
   - "https://jainpedia.org/article/themes/principles/sects/svetambara-terapanthin/"
   - "https://soas-repository.worktribe.com/output/406308/history-and-doctrines-of-the-ajivikas-a-study-in-ancient-indian-heterodoxy"
   - "https://suttacentral.net/dn2/en/sujato?highlight=false&lang=en&layout=linebyline&notes=none&reference=none&script=latin"
+  - "https://doi.org/10.1093/acrefore/9780199340378.013.682"
+  - "https://iep.utm.edu/sarvastivada-buddhism/"
+  - "https://asian.washington.edu/british-library-kharosthi-fragments"
+  - "https://uw.manifoldapp.org/projects/three-early-mahayana-treatises-from-gandhara"
 ---
 
 # Textos sagrados del mundo comparados
@@ -1375,6 +1379,10 @@ La ficha de [[sramana|Movimientos shramánicos]] distingue el testimonio de DN 2
 
 Las dos ramas jainistas reconocen la pérdida de conocimiento antiguo, pero no identifican el mismo corpus como canónico. [[digambara|Jainismo digambara]] desarrolla el Ṣaṭkhaṇḍāgama, Kaṣāyapāhuḍa, sus comentarios y los cuatro anuyogas. [[svetambara|Jainismo shvetambara]] distingue las once Angas conservadas de la duodécima perdida, la transmisión vinculada a Valabhi, los inventarios de 45 o 32 escrituras y el Kalpasūtra. El Tattvārthasūtra posee autoridad en ambas ramas, con variantes y comentarios propios. [583, 584, 585, 586, 587, 588]
 
+## Disciplinas, colecciones y manuscritos del budismo temprano
+
+Las [[escuelas-tempranas|escuelas budistas tempranas]] transmitieron discursos y reglas con grandes semejanzas, pero no poseyeron un único canon fijado libro por libro. Las colecciones de Abhidharma pali y de [[sarvastivada|Sarvāstivāda]] comprenden siete tratados cada una sin ser versiones equivalentes: los de esta última incluyen el Jñānaprasthāna, Dharmaskandha, Saṅgītiparyāya, Prajñapti, Vijñānakāya, Prakaraṇapāda y Dhātukāya. La Mahāvibhāṣā y el Abhidharmakośa pertenecen a la historia de su comentario y sistematización, no al mismo inventario de siete tratados. El [[gandhara|budismo de Gandhara]] añade rollos de corteza de abedul en gāndhārī y kharoṣṭhī: sutras, versos, avadānas, comentarios y testimonios tempranos del Mahāyāna. La fecha del soporte no equivale automáticamente a la de composición del texto. [593, 594, 595, 596]
+
 ## Fuentes
 
 - UNESCO. [Tradition of Vedic chanting](https://ich.unesco.org/en/RL/vedic-chanting-00062).
@@ -1999,3 +2007,7 @@ Las dos ramas jainistas reconocen la pérdida de conocimiento antiguo, pero no i
 590. [Peter Flügel. Śvetāmbara Terāpanthin. Jainpedia (doctrina e historia; la lista de sucesión requiere contraste).](https://jainpedia.org/article/themes/principles/sects/svetambara-terapanthin/).
 591. [A. L. Basham. History and doctrines of the Ajivikas: A study in ancient Indian heterodoxy (tesis, 1948; investigación publicada en libro en 1951). SOAS.](https://soas-repository.worktribe.com/output/406308/history-and-doctrines-of-the-ajivikas-a-study-in-ancient-indian-heterodoxy).
 592. [Dīgha Nikāya 2. Sāmaññaphalasutta, texto pāli y traducción de Bhikkhu Sujato, SuttaCentral.](https://suttacentral.net/dn2/en/sujato?highlight=false&lang=en&layout=linebyline&notes=none&reference=none&script=latin).
+593. [K. L. Dhammajoti, Sarvāstivāda Abhidharma, Oxford Research Encyclopedia of Religion (2020).](https://doi.org/10.1093/acrefore/9780199340378.013.682).
+594. [Sarvāstivāda Buddhism, Internet Encyclopedia of Philosophy.](https://iep.utm.edu/sarvastivada-buddhism/).
+595. [University of Washington, The British Library Kharoṣṭhī Fragments.](https://asian.washington.edu/british-library-kharosthi-fragments).
+596. [Andrea Schlosser, Three Early Mahāyāna Treatises from Gandhāra (2022), edición abierta.](https://uw.manifoldapp.org/projects/three-early-mahayana-treatises-from-gandhara).

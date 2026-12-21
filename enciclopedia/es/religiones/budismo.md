@@ -1,7 +1,7 @@
 ---
 estado: completo
 fase: E42
-palabras: 17054
+palabras: 17145
 titulo_indice: Budismo
 ficha_resumen: {"Cronología":"Desde aproximadamente 450 a. C.; actividad de Gautama","Origen":"Norte del subcontinente indio; medio shramánico","Enseñanzas":"Cuatro nobles verdades, sendero óctuple, karma, no-yo y liberación","Textos":"Canon pali, colecciones chinas y tibetanas, sutras y tratados","Tradiciones":"Theravada, mahayana y vajrayana; linajes y escuelas diversos","Comunidades":"Sangha monástica y laica; redes internacionales","Población":"324 millones de afiliados estimados en 2020 (Pew, 2025)"}
 fuentes:
@@ -66,6 +66,10 @@ fuentes:
   - "https://academic.oup.com/edited-volume/28241/chapter-abstract/213341044"
   - "https://www.nichirenlibrary.org/en/dic/Content/H/70"
   - "https://academic.oup.com/edited-volume/41330/chapter/352329676"
+  - "https://santifm.org/santipada/wp-content/uploads/2012/08/Sects__Sectarianism_Bhikkhu_Sujato.html"
+  - "https://doi.org/10.1093/acrefore/9780199340378.013.682"
+  - "https://scholar.84000.co/authority/entity-46815"
+  - "https://asian.washington.edu/british-library-kharosthi-fragments"
 ---
 
 # Budismo
@@ -736,6 +740,8 @@ Esta ficha matriz remite a los estudios específicos de las fases E42 a E48. El 
 
 La ficha de [[sramana|Movimientos shramánicos]] desarrolla el ambiente del Ganges medio, las seis respuestas de los maestros en DN 2 y los testimonios mauryas. [[charvaka|Charvaka]] analiza por separado las objeciones materialistas al renacimiento y la autoridad védica, que no equivalen a la doctrina budista del no-yo.
 
+La entrega E44.4 desarrolla [[escuelas-tempranas|Escuelas budistas tempranas]], [[sarvastivada|Sarvāstivāda]] y [[gandhara|Budismo de Gandhara]]. Las genealogías de los nikāyas no constituyen una lista única de dieciocho comunidades ni se identifican con Mahāyāna y Theravāda modernos. Sarvāstivāda analiza la realidad de los dharmas en los tres tiempos con distinción de la actividad presente; la continuidad del vinaya Mūlasarvāstivāda no implica identidad filosófica completa. Gandhara fue un ámbito plural de intercambio, con monumentos, relicarios, imágenes del Buda y manuscritos en gāndhārī y kharoṣṭhī; la cronología de las primeras imágenes figurativas debe contrastarse con Mathura. [62, 63, 64, 48, 65]
+
 ## Fuentes
 
 1. [Rupert Gethin, The Foundations of Buddhism (Oxford, 1998), referencia bibliográfica Stanford](https://buddhiststudies.stanford.edu/book-3).
@@ -799,3 +805,7 @@ La ficha de [[sramana|Movimientos shramánicos]] desarrolla el ambiente del Gang
 59. [Korean Buddhist Philosophy, Oxford Academic](https://academic.oup.com/edited-volume/28241/chapter-abstract/213341044).
 60. [Nichiren Buddhism Library, Hui-ch’ang Persecution (fuente de referencia confesional)](https://www.nichirenlibrary.org/en/dic/Content/H/70).
 61. [Violence against Catholics in East Asia: Japan, China, and Korea from the Late Sixteenth Century to the Early Twentieth Century, Oxford Academic](https://academic.oup.com/edited-volume/41330/chapter/352329676).
+62. [Bhikkhu Sujato, Sects & Sectarianism: The Origins of Buddhist Schools (ed. revisada, 2012).](https://santifm.org/santipada/wp-content/uploads/2012/08/Sects__Sectarianism_Bhikkhu_Sujato.html).
+63. [K. L. Dhammajoti, Sarvāstivāda Abhidharma, Oxford Research Encyclopedia of Religion (2020).](https://doi.org/10.1093/acrefore/9780199340378.013.682).
+64. [84000, mūlasarvāstivāda: nota sobre la identificación histórica del linaje.](https://scholar.84000.co/authority/entity-46815).
+65. [University of Washington, The British Library Kharoṣṭhī Fragments.](https://asian.washington.edu/british-library-kharosthi-fragments).

@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 9143
+palabras: 9239
 fuentes:
   - "https://academic.oup.com/book/50014/chapter-abstract/422709244"
   - "https://gretil.sub.uni-goettingen.de/gretil.htm"
@@ -558,6 +558,10 @@ fuentes:
   - "https://whc.unesco.org/en/tentativelists/7065/"
   - "https://indike.org/pramana/inp.epigraphy.asoka.cave.barabar1%2Abarabar~en-hultzsch"
   - "https://indike.org/pramana/inp.epigraphy.asoka.cave.barabar2%2Abarabar~en-hultzsch"
+  - "https://www.metmuseum.org/met-publications/the-art-of-gandhara-in-the-metropolitan-museum-of-art"
+  - "https://www.metmuseum.org/es/essays/buddhism-and-buddhist-art"
+  - "https://www.metmuseum.org/art/collection/search/38474"
+  - "https://doi.org/10.1093/obo/9780195393521-0121"
 ---
 
 # Simbología religiosa comparada
@@ -1292,6 +1296,10 @@ La desnudez de los jinas en imágenes digambaras y la ornamentación de muchas i
 
 En [[sthanakvasi|Sthanakvasi]] y [[terapanth|Terapanth]], la muhapatti sostenida ante la boca y la sala de predicación remiten a la disciplina y no a la veneración de imágenes consagradas. La prenda no identifica por sí sola cuál de ambas órdenes aparece en una fotografía. Los samaṇas y samaṇīs terapanthis poseen reglas y usos diferenciados. En [[ajivika|Ajivika]], las cuevas e inscripciones de Barabar y Nagarjuni constituyen documentación arqueológica; no se ha identificado un emblema común ni un programa iconográfico completo. Lomas Rishi carece de una dedicatoria maurya explícita equivalente a las de Sudama y Visvakarma. [541, 542, 543, 544, 545]
 
+## Iconografía antigua y artes de Gandhara
+
+Las [[escuelas-tempranas|primeras escuelas]] no tienen un repertorio verificable de dieciocho emblemas institucionales. La rueda del Dharma, el árbol, los lugares de peregrinación y la estupa son motivos compartidos. [[gandhara|Gandhara]] desarrolló imágenes figurativas con convenciones regionales y contactos helenísticos, iranios e indios; también Mathura elaboró imágenes humanas del Buda. No se debe identificar una afiliación jurídica por el tratamiento del cabello o los pliegues de una túnica. Maitreya puede reconocerse en determinadas esculturas por el recipiente de agua y otros atributos. Las inscripciones y los contextos de hallazgo tienen mayor valor para precisar quién dedicó la imagen. [546, 547, 548, 549]
+
 ## Fuentes
 
 - The Metropolitan Museum of Art. [The Art of South and Southeast Asia: A Resource for Educators](https://resources.metmuseum.org/resources/metpublications/pdf/The_Art_of_South_and_Southeast_Asia_A_Resource_for_Educators.pdf). Apartados de iconografía budista.
@@ -1868,3 +1876,7 @@ En [[sthanakvasi|Sthanakvasi]] y [[terapanth|Terapanth]], la muhapatti sostenida
 543. [UNESCO. The Rock-cut Caves of Barabar and Nagarjuni Hills (lista indicativa, descripción y contexto).](https://whc.unesco.org/en/tentativelists/7065/).
 544. [Eugen Hultzsch. Barābar cave inscription I, Inscriptions of Asoka, 1925 (transcripción y traducción histórica).](https://indike.org/pramana/inp.epigraphy.asoka.cave.barabar1%2Abarabar~en-hultzsch).
 545. [Eugen Hultzsch. Barābar cave inscription II, Inscriptions of Asoka, 1925.](https://indike.org/pramana/inp.epigraphy.asoka.cave.barabar2%2Abarabar~en-hultzsch).
+546. [Kurt A. Behrendt, The Art of Gandhara in The Metropolitan Museum of Art (2007).](https://www.metmuseum.org/met-publications/the-art-of-gandhara-in-the-metropolitan-museum-of-art).
+547. [The Metropolitan Museum of Art, Buddhism and Buddhist Art.](https://www.metmuseum.org/es/essays/buddhism-and-buddhist-art).
+548. [Metropolitan Museum of Art, Standing Bodhisattva Maitreya, 1991.75, ca. siglo III; imagen de dominio público.](https://www.metmuseum.org/art/collection/search/38474).
+549. [Bart Dessein, Mahāsāṃghika, Oxford Bibliographies in Buddhism.](https://doi.org/10.1093/obo/9780195393521-0121).

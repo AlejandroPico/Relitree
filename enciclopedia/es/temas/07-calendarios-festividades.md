@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 8712
+palabras: 8817
 fuentes:
   - "https://books.google.com/books?vid=ISBN0521438780"
   - "https://academic.oup.com/book/36659"
@@ -500,6 +500,10 @@ fuentes:
   - "https://jainpedia.org/article/themes/principles/sects/svetambara-terapanthin/"
   - "https://soas-repository.worktribe.com/output/451620/the-ritual-circle-of-the-terapanth-svetambara-jains"
   - "https://whc.unesco.org/en/tentativelists/7065/"
+  - "https://scholar.84000.co/article/discipline"
+  - "https://84000.co/translation/toh1-4.pdf"
+  - "https://scholar.84000.co/authority/entity-46815"
+  - "https://asian.washington.edu/british-library-kharosthi-fragments"
 ---
 
 # Calendarios y festividades del mundo
@@ -1242,6 +1246,10 @@ En [[digambara|Jainismo digambara]], Daśalakṣaṇa Parvan se centra en diez v
 
 Los fieles de [[sthanakvasi|Sthanakvasi]] y [[terapanth|Terapanth]] participan en el Paryushan shvetambara y en Saṃvatsarī con énfasis en recitación, estudio, arrepentimiento y perdón sin culto icónico. Sus fechas dependen del calendario y de convenciones comunitarias. El Maryādā Mahotsava de Terapanth, instituido en 1864 bajo Jayācārya, se celebra habitualmente en enero o febrero y reúne a la orden para reafirmar la disciplina y coordinar grupos. No se conserva un calendario festivo ajivika comprobado; el refugio de lluvias atestiguado en Barabar no permite reconstruir un ciclo ritual completo. [485, 487, 488, 489]
 
+## Residencia monástica y recitación en los nikāyas
+
+El calendario de las primeras escuelas se articula, entre otros elementos, en torno a las reuniones de recitación de la disciplina y a la residencia de las lluvias. El final de esta residencia se relaciona con procedimientos definidos en los vinayas. Las reglas no son idénticas entre códigos conservados; por tanto, no es correcto trasladar un calendario local moderno a todas las comunidades de [[escuelas-tempranas|las primeras escuelas]] o de [[sarvastivada|Sarvāstivāda]]. Mūlasarvāstivāda se identifica de manera especial por su vinaya y constituye la base de ordenación de la tradición tibetana. En los centros de [[gandhara|Gandhara]] coexistieron varios linajes: la pertenencia regional no determina una liturgia exclusiva. [490, 491, 492, 493]
+
 ## Fuentes
 
 - U.S. Naval Observatory. [Introduction to Calendars](https://aa.usno.navy.mil/faq/calendars).
@@ -1761,3 +1769,7 @@ Los fieles de [[sthanakvasi|Sthanakvasi]] y [[terapanth|Terapanth]] participan e
 487. [Peter Flügel. Śvetāmbara Terāpanthin. Jainpedia (doctrina e historia; la lista de sucesión requiere contraste).](https://jainpedia.org/article/themes/principles/sects/svetambara-terapanthin/).
 488. [Peter Flügel. The Ritual Circle of the Terāpanth Śvetāmbara Jains.](https://soas-repository.worktribe.com/output/451620/the-ritual-circle-of-the-terapanth-svetambara-jains).
 489. [UNESCO. The Rock-cut Caves of Barabar and Nagarjuni Hills (lista indicativa, descripción y contexto).](https://whc.unesco.org/en/tentativelists/7065/).
+490. [84000, Discipline: Vinaya del Kangyur y tradiciones de ordenación.](https://scholar.84000.co/article/discipline).
+491. [84000, The Chapter on the Rains (Toh 1-4), traducción del Vinaya.](https://84000.co/translation/toh1-4.pdf).
+492. [84000, mūlasarvāstivāda: nota sobre la identificación histórica del linaje.](https://scholar.84000.co/authority/entity-46815).
+493. [University of Washington, The British Library Kharoṣṭhī Fragments.](https://asian.washington.edu/british-library-kharosthi-fragments).

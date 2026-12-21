@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 9160
+palabras: 9263
 fuentes:
   - "https://fid4sa-repository.ub.uni-heidelberg.de/110/1/VedicCanon_1997.pdf"
   - "https://ich.unesco.org/en/RL/vedic-chanting-00062"
@@ -703,6 +703,11 @@ fuentes:
   - "https://soas-repository.worktribe.com/output/406308/history-and-doctrines-of-the-ajivikas-a-study-in-ancient-indian-heterodoxy"
   - "https://www.routledge.com/Early-Asceticism-in-India-Ajivikism-and-Jainism/Balcerowicz/p/book/9781315726977"
   - "https://api.unil.ch/iris/server/api/core/bitstreams/6bbb1774-8f0c-4425-8bb9-d561d00fd85c/content"
+  - "https://www.bdk.or.jp/document/dgtl-dl/dBET_KnowableElucidation-SchismaticDoctrine_2004.pdf"
+  - "https://www.tci-thaijo.org/en/articles/social01-160735"
+  - "https://iep.utm.edu/sarvastivada-buddhism/"
+  - "https://asian.washington.edu/british-library-kharosthi-fragments"
+  - "https://uw.manifoldapp.org/projects/three-early-mahayana-treatises-from-gandhara"
 ---
 
 # Historia del estudio de las religiones
@@ -1453,6 +1458,10 @@ En [[sramana|Movimientos shramánicos]] se confrontan discursos transmitidos, pr
 
 En [[digambara|Jainismo digambara]] y [[svetambara|Jainismo shvetambara]] se distinguen los relatos de una migración vinculada a Bhadrabahu y Chandragupta, las inscripciones posteriores, las cronologías tradicionales de Valabhi y la historia de las colecciones manuscritas. No existe un acta contemporánea de un cisma único. Los colofones documentan la producción de ejemplares, no necesariamente la fecha de composición del texto copiado. [675, 676, 677, 678]
 
+## Doxografías, traducciones y arqueología de las escuelas budistas
+
+La comparación entre crónicas pali y el Samayabhedoparacanacakra de Vasumitra muestra que las genealogías de las [[escuelas-tempranas|escuelas tempranas]] transmiten perspectivas distintas sobre la división de la comunidad. El estudio de [[sarvastivada|Sarvāstivāda]] debe diferenciar las tesis de los tratados canónicos, la exégesis Vaibhāṣika y las críticas de Vasubandhu frente a las respuestas de Saṃghabhadra, preservadas en chino. Los hallazgos de [[gandhara|Gandhara]] ilustran la diferencia entre filología y arqueología: los rollos son testimonios textuales de gran antigüedad, pero el lugar de hallazgo de la colección de la British Library no se conoce de manera exacta. La colección de Bajaur aporta además testimonios del Mahāyāna temprano. [685, 686, 687, 688, 689]
+
 ## Fuentes
 
 - Talal Asad. [Genealogies of Religion](https://www.press.jhu.edu/books/title/1644/genealogies-religion). Johns Hopkins University Press, 1993.
@@ -2174,3 +2183,8 @@ En [[digambara|Jainismo digambara]] y [[svetambara|Jainismo shvetambara]] se dis
 682. [A. L. Basham. History and doctrines of the Ajivikas: A study in ancient Indian heterodoxy (tesis, 1948; investigación publicada en libro en 1951). SOAS.](https://soas-repository.worktribe.com/output/406308/history-and-doctrines-of-the-ajivikas-a-study-in-ancient-indian-heterodoxy).
 683. [Piotr Balcerowicz. Early Asceticism in India: Ājīvikism and Jainism. Routledge, 2016.](https://www.routledge.com/Early-Asceticism-in-India-Ajivikism-and-Jainism/Balcerowicz/p/book/9781315726977).
 684. [Johannes Bronkhorst. Ājīvika (estudio enciclopédico).](https://api.unil.ch/iris/server/api/core/bitstreams/6bbb1774-8f0c-4425-8bb9-d561d00fd85c/content).
+685. [Vasumitra, Cycle of the Formation of Schismatic Doctrines (Samayabhedoparacanacakra), traducción de BDK, Taishō 2031.](https://www.bdk.or.jp/document/dgtl-dl/dBET_KnowableElucidation-SchismaticDoctrine_2004.pdf).
+686. [Vasumitra, Samayabhedoparacanacakra: traducción anotada y comparación de testimonios (Dhammadhara, 2018).](https://www.tci-thaijo.org/en/articles/social01-160735).
+687. [Sarvāstivāda Buddhism, Internet Encyclopedia of Philosophy.](https://iep.utm.edu/sarvastivada-buddhism/).
+688. [University of Washington, The British Library Kharoṣṭhī Fragments.](https://asian.washington.edu/british-library-kharosthi-fragments).
+689. [Andrea Schlosser, Three Early Mahāyāna Treatises from Gandhāra (2022), edición abierta.](https://uw.manifoldapp.org/projects/three-early-mahayana-treatises-from-gandhara).

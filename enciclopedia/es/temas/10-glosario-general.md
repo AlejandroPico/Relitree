@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 9306
+palabras: 9408
 fuentes:
   - "https://fid4sa-repository.ub.uni-heidelberg.de/110/1/VedicCanon_1997.pdf"
   - "https://vedicheritage.gov.in/introduction/"
@@ -654,6 +654,11 @@ fuentes:
   - "https://www.jvbi.ac.in/p/meditation-yoga"
   - "https://suttacentral.net/dn2/en/sujato?highlight=false&lang=en&layout=linebyline&notes=none&reference=none&script=latin"
   - "https://api.unil.ch/iris/server/api/core/bitstreams/6bbb1774-8f0c-4425-8bb9-d561d00fd85c/content"
+  - "https://iep.utm.edu/pudgalavada-buddhist-philosophy/"
+  - "https://doi.org/10.1093/acrefore/9780199340378.013.682"
+  - "https://plato.stanford.edu/archives/spr2026/entries/abhidharma/"
+  - "https://gandhari.org/main/plugins/corpus/"
+  - "https://asian.washington.edu/ebmp-publications"
 ---
 
 # Glosario general
@@ -1534,6 +1539,10 @@ En [[gaudiya|Vaishnavismo gaudiya]], **rasa** designa el sabor afectivo de la re
 
 **Digambara:** literalmente vestido de espacio; tradición que reconoce la desnudez de los munis plenos. **Śvetāmbara:** vestido de blanco; tradición de renunciantes con prendas regladas. **Bhaṭṭāraka:** autoridad residente digambara, distinta de muni desnudo. **Gaccha:** agrupación o linaje docente shvetambara. **Āgama:** escritura transmitida. **Anuyoga:** modalidad de exposición o clasificación textual. **Pratikramaṇa:** revisión de faltas. **Malli:** jina 19, mujer en la tradición shvetambara y varón en la digambara. Véanse [[digambara|Jainismo digambara]] y [[svetambara|Jainismo shvetambara]]. [623, 624, 625, 626, 627, 628, 629]
 
+## Nikāya, dharma y gāndhārī
+
+**Nikāya:** agrupación o colección según el contexto; en la historia de [[escuelas-tempranas|las primeras escuelas]] designa especialmente tradiciones monásticas, sin equivaler de modo necesario a una filosofía única. **Vaibhāṣika:** corriente vinculada a grandes comentarios de [[sarvastivada|Sarvāstivāda]], especialmente Kashmir. **Sarvam asti:** tesis de la realidad de los dharmas en pasado, presente y futuro, diferenciando su actividad temporal. **Pudgala:** persona o individuo; su estatuto fue tema de debate de las escuelas personalistas. **Gāndhārī:** lengua indoaria media del noroeste. **Kharoṣṭhī:** escritura habitualmente de derecha a izquierda utilizada en los manuscritos e inscripciones de [[gandhara|Gandhara]]. **Avadāna:** relato edificante, a menudo vinculado con la acción y sus frutos. [636, 637, 638, 639, 640]
+
 ## Fuentes
 
 - Relitree. [Guía para agentes y colaboradores](https://github.com/AlejandroPico/Relitree/blob/main/agentes.md).
@@ -2208,3 +2217,8 @@ En [[gaudiya|Vaishnavismo gaudiya]], **rasa** designa el sabor afectivo de la re
 633. [Jain Vishva Bharati Institute. Meditation and Yoga (programa institucional, no comprobación clínica).](https://www.jvbi.ac.in/p/meditation-yoga).
 634. [Dīgha Nikāya 2. Sāmaññaphalasutta, texto pāli y traducción de Bhikkhu Sujato, SuttaCentral.](https://suttacentral.net/dn2/en/sujato?highlight=false&lang=en&layout=linebyline&notes=none&reference=none&script=latin).
 635. [Johannes Bronkhorst. Ājīvika (estudio enciclopédico).](https://api.unil.ch/iris/server/api/core/bitstreams/6bbb1774-8f0c-4425-8bb9-d561d00fd85c/content).
+636. [Pudgalavada Buddhist Philosophy, Internet Encyclopedia of Philosophy.](https://iep.utm.edu/pudgalavada-buddhist-philosophy/).
+637. [K. L. Dhammajoti, Sarvāstivāda Abhidharma, Oxford Research Encyclopedia of Religion (2020).](https://doi.org/10.1093/acrefore/9780199340378.013.682).
+638. [Abhidharma, Stanford Encyclopedia of Philosophy.](https://plato.stanford.edu/archives/spr2026/entries/abhidharma/).
+639. [Stefan Baums y Andrew Glass, Corpus of Gāndhārī Texts (repertorio en actualización).](https://gandhari.org/main/plugins/corpus/).
+640. [University of Washington, Early Buddhist Manuscripts Project: publicaciones y ediciones, incluido R. Salomon, Ancient Buddhist Scrolls from Gandhāra.](https://asian.washington.edu/ebmp-publications).

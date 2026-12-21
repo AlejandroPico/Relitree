@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 8818
+palabras: 8926
 fuentes:
   - "https://www.pewresearch.org/religion/2025/06/09/hindu-population-change/"
   - "https://pluralism.org/hinduism"
@@ -581,6 +581,10 @@ fuentes:
   - "https://soas-repository.worktribe.com/output/452528/protestantische-und-post-protestantische-jaina-reformbewegungen-zur-geschichte-und-organisation-der-sthanakavasi-ii"
   - "https://jvbharati.org/Services/SamaniKendra/"
   - "https://api.unil.ch/iris/server/api/core/bitstreams/6bbb1774-8f0c-4425-8bb9-d561d00fd85c/content"
+  - "https://santifm.org/santipada/wp-content/uploads/2012/08/Sects__Sectarianism_Bhikkhu_Sujato.html"
+  - "https://scholar.84000.co/authority/entity-46815"
+  - "https://scholar.84000.co/article/discipline"
+  - "https://whc.unesco.org/en/list/140/"
 ---
 
 # Mapa religioso actual: demografía y tendencias
@@ -1297,6 +1301,10 @@ El censo de India de 2011 registra alrededor de 4,45 millones de jainistas en su
 
 [[sthanakvasi|Sthanakvasi]] tiene presencia documentada en Gujarat y regiones septentrionales de India, con órdenes autónomas y el Śramaṇa-saṅgha constituido en 1952. [[terapanth|Terapanth]] tiene un núcleo histórico en Rajasthan y redes de enseñanza en la diáspora mediante samaṇas y samaṇīs. La afiliación religiosa de la población no se infiere de estadísticas de ascetas, sedes o participantes de Aṇuvrat. [[ajivika|Ajivika]] se representa como tradición histórica: testimonios mauryas septentrionales y referencias meridionales posteriores; no hay una población contemporánea comprobada. [561, 562, 563, 556, 564]
 
+## Distribución histórica y continuidad de las escuelas budistas
+
+La fórmula tradicional de las dieciocho escuelas no ofrece un censo. Los testimonios doxográficos conocen numerosas denominaciones y los peregrinos registraron comunidades en etapas concretas; las cifras históricas de monásticos no son estadísticas de afiliación actual. [[sarvastivada|Sarvāstivāda]] conserva una gran herencia textual, sin una población moderna independiente que pueda estimarse por separado. El código Mūlasarvāstivāda en el budismo tibetano no identifica toda su filosofía con la antigua escuela; tampoco la ordenación Dharmaguptaka convierte a todos los budistas de Asia oriental en miembros de una institución india antigua. [[gandhara|Gandhara]] es un ámbito regional de múltiples tradiciones, no una categoría demográfica contemporánea. Se mantienen los datos mundiales agregados del tema. [565, 566, 567, 568]
+
 ## Fuentes
 
 - Conrad Hackett y colaboradores. [How the Global Religious Landscape Changed From 2010 to 2020](https://www.pewresearch.org/religion/2025/06/09/how-the-global-religious-landscape-changed-from-2010-to-2020/). Pew Research Center, 2025.
@@ -1895,3 +1903,7 @@ El censo de India de 2011 registra alrededor de 4,45 millones de jainistas en su
 562. [Peter Flügel. Protestantische und Post-Protestantische Jaina-Reformbewegungen: Zur Geschichte und Organisation der Sthānakavāsī II (historia y organización).](https://soas-repository.worktribe.com/output/452528/protestantische-und-post-protestantische-jaina-reformbewegungen-zur-geschichte-und-organisation-der-sthanakavasi-ii).
 563. [Jain Vishva Bharati. Samani Kendra Vyavastha (formación y viajes).](https://jvbharati.org/Services/SamaniKendra/).
 564. [Johannes Bronkhorst. Ājīvika (estudio enciclopédico).](https://api.unil.ch/iris/server/api/core/bitstreams/6bbb1774-8f0c-4425-8bb9-d561d00fd85c/content).
+565. [Bhikkhu Sujato, Sects & Sectarianism: The Origins of Buddhist Schools (ed. revisada, 2012).](https://santifm.org/santipada/wp-content/uploads/2012/08/Sects__Sectarianism_Bhikkhu_Sujato.html).
+566. [84000, mūlasarvāstivāda: nota sobre la identificación histórica del linaje.](https://scholar.84000.co/authority/entity-46815).
+567. [84000, Discipline: Vinaya del Kangyur y tradiciones de ordenación.](https://scholar.84000.co/article/discipline).
+568. [UNESCO, Buddhist Ruins of Takht-i-Bahi and Neighbouring City Remains at Sahr-i-Bahlol, n.º 140.](https://whc.unesco.org/en/list/140/).
