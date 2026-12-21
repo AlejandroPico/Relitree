@@ -948,7 +948,7 @@ Las primeras entregas cubren los movimientos judíos modernos. Los Saduceos se s
 
 ## Fase E46 · Budismo y jainismo · tradiciones (3/5)
 
-**Estado parcial.** Una de doce entradas completa. Quedan once pendientes.
+**Estado parcial.** Dos de doce entradas completas. Quedan diez pendientes.
 
 **Entrega 46.1a.** Relitree 1.8.111. E46.1a: Bửu Sơn Kỳ Hương completado (10.891 palabras de cuerpo, 14 figuras: 2 reproducciones acreditadas reutilizadas como contexto comparativo y 12 esquemas originales; 21 fuentes). E46 alcanza una de doce entradas completas; quedan once. Revisión acumulativa de E01 (05, 06, 07, 08, 09 y 10), Budismo, Budismo mahayana y Budismo vietnamita (thiền). Se distinguen la fundación de 1849, las cuatro gratitudes, Hội Long Hoa, la diversidad de tradiciones del delta y el dato administrativo de diciembre de 2021, sin sumar las poblaciones de corrientes relacionadas. Las fuentes patrimoniales y documentales nuevas se enlazan; no se incorporan archivos fotográficos nuevos. Se conserva el pendiente específico de fotografía documental de E40.1. Siguiente: Hòa Hảo (E46.1b).
 
