@@ -1,7 +1,7 @@
 ---
 estado: completo
 fase: E42
-palabras: 18322
+palabras: 18402
 titulo_indice: Budismo
 ficha_resumen: {"Cronología":"Desde aproximadamente 450 a. C.; actividad de Gautama","Origen":"Norte del subcontinente indio; medio shramánico","Enseñanzas":"Cuatro nobles verdades, sendero óctuple, karma, no-yo y liberación","Textos":"Canon pali, colecciones chinas y tibetanas, sutras y tratados","Tradiciones":"Theravada, mahayana y vajrayana; linajes y escuelas diversos","Comunidades":"Sangha monástica y laica; redes internacionales","Población":"324 millones de afiliados estimados en 2020 (Pew, 2025)"}
 fuentes:
@@ -127,6 +127,8 @@ fuentes:
   - "https://cms.religion.vn/upload/documents/29_08_2023/dowload-2023-08-29-17-19-06.pdf"
   - "https://hhtai.scholars.harvard.edu/publications/millenarianism-and-peasant-politics-vietnam"
   - "https://vjol.info.vn/khxh/en/article/view/45208/"
+  - "https://rw-ktf.univie.ac.at/en/research/drittmittelforschung/poetic-instructions-on-prophecy"
+  - "https://tongdieutradanso.vn/uploads/data/6/files/files/Population%20and%20Housing%20Census%202019_final%20report.pdf#page=162"
 ---
 
 # Budismo
@@ -847,6 +849,10 @@ La ficha [[thien|Budismo vietnamita (thiền)]] distingue los primeros contactos
 
 La ficha [[buu-son|Bửu Sơn Kỳ Hương]] desarrolla una tradición surgida en el sur vietnamita en 1849, vinculada a Đoàn Minh Huyên. Su enseñanza articula los refugios y preceptos budistas, el cultivo de la persona, las cuatro gratitudes y expectativas de renovación. La cercanía doctrinal a Hòa Hảo y Tứ Ân Hiếu Nghĩa no equivale a una única administración de centros y seguidores. [119, 120, 121, 122]
 
+### Hòa Hảo en la historia del budismo vietnamita moderno
+
+[[hoa-hao|Hòa Hảo]], fundado en 1939 por Huỳnh Phú Sổ, comparte el horizonte de cultivo laico y responsabilidad ética de [[buu-son|Bửu Sơn Kỳ Hương]] y desarrolla un corpus propio de seis libros. Su devoción budista y sus concepciones de renovación se inscriben en un contexto vietnamita plural, no en una escuela monástica única. El censo de 2019 identifica 983.079 personas por separado de la categoría general de budismo. El dato administrativo posterior del libro blanco no es una medida equivalente. [121, 123, 124, 120]
+
 ## Fuentes
 
 1. [Rupert Gethin, The Foundations of Buddhism (Oxford, 1998), referencia bibliográfica Stanford](https://buddhiststudies.stanford.edu/book-3).
@@ -1028,3 +1034,7 @@ La ficha [[buu-son|Bửu Sơn Kỳ Hương]] desarrolla una tradición surgida e
 121. [Hue-Tam Ho Tai. Millenarianism and Peasant Politics in Vietnam. 1983, registro de la autora, Harvard University](https://hhtai.scholars.harvard.edu/publications/millenarianism-and-peasant-politics-vietnam).
 
 122. [Nguyễn Trung Hiếu y Mai Thị Minh Thy. Preliminary Research on Bửu Sơn Kỳ Hương Religion in Việt Nam’s Southwestern Region. Tạp chí Khoa học Xã hội, 2019](https://vjol.info.vn/khxh/en/article/view/45208/).
+
+123. [Universidad de Viena, Poetic Instructions on Prophecy: proyecto de investigación sobre la literatura religiosa de Hòa Hảo](https://rw-ktf.univie.ac.at/en/research/drittmittelforschung/poetic-instructions-on-prophecy).
+
+124. [General Statistics Office, Completed Results of the 2019 Viet Nam Population and Housing Census, tabla de población por religión y residencia](https://tongdieutradanso.vn/uploads/data/6/files/files/Population%20and%20Housing%20Census%202019_final%20report.pdf#page=162).

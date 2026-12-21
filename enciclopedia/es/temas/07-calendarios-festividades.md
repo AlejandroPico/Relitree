@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 9771
+palabras: 9831
 fuentes:
   - "https://books.google.com/books?vid=ISBN0521438780"
   - "https://academic.oup.com/book/36659"
@@ -532,6 +532,9 @@ fuentes:
   - "https://uhpress.hawaii.edu/title/goddess-on-the-rise-pilgrimage-and-popular-religion-in-vietnam/"
   - "https://ich.unesco.org/en/decisions/19.COM/7.B.16"
   - "https://angiang.nssc.gov.vn/le-gio-duc-phat-thay-tay-an-doan-minh-huyen-tai-chua-tay/"
+  - "https://religion.vn/religion/ceremony-marks-105th-birthday-of-hoa-hao-buddhisms-founder-postGYn4PYznXl.html"
+  - "https://tracuu-sdttg.angiang.gov.vn/trang/TinTuc/111/1409/So-Dan-toc-va-Ton-giao-tinh-tham-hoi--chuc-mung-dai-le-ky-niem-lan-thu-86-nam-ngay-duc-Huynh-Giao-Chu-khai-sang-dao-Phat-giao-Hoa-Hao.html"
+  - "https://indochine.uqam.ca/en/historical-dictionary/652-hunh-phu-s-19201947.html"
 ---
 
 # Calendarios y festividades del mundo
@@ -1326,6 +1329,10 @@ La celebración de Phật Đản se relaciona con la luna llena del cuarto mes l
 
 Las conmemoraciones del fundador de [[buu-son|Bửu Sơn Kỳ Hương]], entre ellas la memoria de su fallecimiento en Tây An, se relacionan con establecimientos y tradiciones locales. No equivalen al festival de Bà Chúa Xứ del monte Sam (patrimonio de UNESCO desde 2024), aunque ambos se sitúen en un paisaje de peregrinación del sur vietnamita. Las fechas lunares no se trasladan automáticamente a un mismo día gregoriano. [519, 520, 521]
 
+### Hòa Hảo: fechas lunares de fundación y nacimiento
+
+El aniversario de la fundación de Hòa Hảo se conmemora el día 18 del quinto mes del calendario lunisolar vietnamita (1939), mientras que el nacimiento de Huỳnh Phú Sổ se conmemora el día 25 del undécimo mes lunar (1919). Parte de la historiografía utiliza 1920 en el calendario gregoriano. La equivalencia de las celebraciones varía cada año. Véase [[hoa-hao|Hòa Hảo]]. [522, 523, 524]
+
 ## Fuentes
 
 - U.S. Naval Observatory. [Introduction to Calendars](https://aa.usno.navy.mil/faq/calendars).
@@ -1905,3 +1912,9 @@ Las conmemoraciones del fundador de [[buu-son|Bửu Sơn Kỳ Hương]], entre e
 520. [UNESCO. Festival de Bà Chúa Xứ en el monte Sam, decisión 19.COM 7.B.16 (2024); patrimonio regional distinto de la tradición objeto de la ficha](https://ich.unesco.org/en/decisions/19.COM/7.B.16).
 
 521. [NSSC An Giang. Lễ giỗ Đức Phật Thầy Tây An Đoàn Minh Huyên tại chùa Tây An, documentación local de la conmemoración](https://angiang.nssc.gov.vn/le-gio-duc-phat-thay-tay-an-doan-minh-huyen-tai-chua-tay/).
+
+522. [Comité Gubernamental de Asuntos Religiosos, conmemoración del 105.º aniversario natal del fundador](https://religion.vn/religion/ceremony-marks-105th-birthday-of-hoa-hao-buddhisms-founder-postGYn4PYznXl.html).
+
+523. [Provincia de An Giang, conmemoración del 86.º aniversario de la fundación (2025)](https://tracuu-sdttg.angiang.gov.vn/trang/TinTuc/111/1409/So-Dan-toc-va-Ton-giao-tinh-tham-hoi--chuc-mung-dai-le-ky-niem-lan-thu-86-nam-ngay-duc-Huynh-Giao-Chu-khai-sang-dao-Phat-giao-Hoa-Hao.html).
+
+524. [Historical Dictionary of Indochina, Huỳnh Phú Sổ (1920–1947), UQAM](https://indochine.uqam.ca/en/historical-dictionary/652-hunh-phu-s-19201947.html).

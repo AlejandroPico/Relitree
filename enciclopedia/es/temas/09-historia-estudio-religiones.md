@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 10298
+palabras: 10379
 fuentes:
   - "https://fid4sa-repository.ub.uni-heidelberg.de/110/1/VedicCanon_1997.pdf"
   - "https://ich.unesco.org/en/RL/vedic-chanting-00062"
@@ -757,6 +757,10 @@ fuentes:
   - "https://hhtai.scholars.harvard.edu/publications/millenarianism-and-peasant-politics-vietnam"
   - "https://uwapress.uw.edu/book/9780295991993/quagmire/"
   - "https://vjol.info.vn/khxh/en/article/view/45208/"
+  - "https://doi.org/10.1111/j.1835-9310.2001.tb00082.x"
+  - "https://indochine.uqam.ca/en/historical-dictionary/604-hoa-ho.html"
+  - "https://doi.org/10.7591/cornell/9780801450617.003.0005"
+  - "https://religion.vn/religion/hoa-hao-buddhism-post1XR2O0Za4N.html"
 ---
 
 # Historia del estudio de las religiones
@@ -1558,6 +1562,10 @@ El análisis de Cuong Tu Nguyen del Thiền Uyển Tập Anh distingue la constr
 ### Milenarismo y sociedad del delta del Mekong
 
 La obra de Hue-Tam Ho Tai permite estudiar Bửu Sơn Kỳ Hương y los movimientos relacionados en la historia campesina del sur vietnamita. La documentación local y las investigaciones contemporáneas distinguen la figura fundadora de Đoàn Minh Huyên, las variantes regionales y los desarrollos posteriores. Las esperanzas de renovación y los compromisos de gratitud no identifican una única organización política. [736, 737, 738]
+
+### Hòa Hảo: historia religiosa, organización y política
+
+La fundación de Hòa Hảo en 1939 y la muerte de Huỳnh Phú Sổ en 1947 se inscriben en las transformaciones del Vietnam meridional de la guerra mundial y la descolonización. Sus expresiones políticas de mediados del siglo XX no agotan la historia de la religión: hay que estudiar también las obras del fundador, la continuidad de las prácticas familiares, la reorganización posterior y la Iglesia reconocida desde 1999. Las investigaciones históricas y etnográficas permiten contrastar las perspectivas confesionales e institucionales. [736, 739, 740, 741, 742]
 
 ## Fuentes
 
@@ -2383,3 +2391,11 @@ La obra de Hue-Tam Ho Tai permite estudiar Bửu Sơn Kỳ Hương y los movimie
 737. [David Andrew Biggs. Quagmire: Nation-Building and Nature in the Mekong Delta. University of Washington Press](https://uwapress.uw.edu/book/9780295991993/quagmire/).
 
 738. [Nguyễn Trung Hiếu y Mai Thị Minh Thy. Preliminary Research on Bửu Sơn Kỳ Hương Religion in Việt Nam’s Southwestern Region. Tạp chí Khoa học Xã hội, 2019](https://vjol.info.vn/khxh/en/article/view/45208/).
+
+739. [Philip Taylor, Apocalypse Now? Hoa Hao Buddhism Emerging from the Shadows of War (2001)](https://doi.org/10.1111/j.1835-9310.2001.tb00082.x).
+
+740. [Historical Dictionary of Indochina, Hoa Hao, UQAM](https://indochine.uqam.ca/en/historical-dictionary/604-hoa-ho.html).
+
+741. [Jessica M. Chapman, Cauldron of Resistance, capítulo sobre la crisis de 1955 (2013)](https://doi.org/10.7591/cornell/9780801450617.003.0005).
+
+742. [Comité Gubernamental de Asuntos Religiosos de Vietnam, Hòa Hảo Buddhism (descripción institucional)](https://religion.vn/religion/hoa-hao-buddhism-post1XR2O0Za4N.html).

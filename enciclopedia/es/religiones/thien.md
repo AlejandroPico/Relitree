@@ -1,7 +1,7 @@
 ---
 estado: completo
 fase: E45
-palabras: 11290
+palabras: 11369
 ficha_resumen: {"Ámbito":"Vietnam y diásporas internacionales","Cronología":"Budismo temprano en el delta del río Rojo; linajes medievales; renovaciones modernas","Tipo":"Familia de tradiciones Mahāyāna de meditación, no conjunto de todo el budismo vietnamita","Maestros":"Khương Tăng Hội (antecedente), Trần Nhân Tông, Thích Thanh Từ, Thích Nhất Hạnh","Linajes":"Vinītaruci, Vô Ngôn Thông, Thảo Đường (tradicionales); Trúc Lâm y Lâm Tế","Textos":"Thiền Uyển Tập Anh, patrimonio Hán-Nôm y enseñanzas modernas","Demografía":"Sin desglose fiable de Thiền; censo y encuesta nacionales no equivalentes"}
 fuentes:
   - "https://doi.org/10.1093/obo/9780195393521-0015"
@@ -37,6 +37,10 @@ fuentes:
   - "https://religion.vn/religious-life-and-style/buu-son-ky-huong-faith-in-vietnam-south-post81nP5E3R34.html"
   - "https://cms.religion.vn/upload/documents/29_08_2023/dowload-2023-08-29-17-19-06.pdf"
   - "https://chuagiacngo.com/sites/default/files/huong-dan/book_tnt/phat_giao_vung_mekong_y_thuc_moi_truong.pdf"
+  - "https://hhtai.scholars.harvard.edu/publications/millenarianism-and-peasant-politics-vietnam"
+  - "https://rw-ktf.univie.ac.at/en/research/drittmittelforschung/poetic-instructions-on-prophecy"
+  - "https://tongdieutradanso.vn/uploads/data/6/files/files/Population%20and%20Housing%20Census%202019_final%20report.pdf#page=162"
+  - "https://pghh.org.vn/news/?CatID=21&ID=90"
 ---
 # Budismo vietnamita (thiền)
 
@@ -494,6 +498,10 @@ Para evitar una falsa precisión demográfica, se conserva la ausencia de una es
 
 La formación de [[buu-son|Bửu Sơn Kỳ Hương]] en 1849 se explica en el paisaje del delta del Mekong y en relación con la enseñanza de Đoàn Minh Huyên. Sus prácticas laicas y las cuatro gratitudes integran elementos de origen budista y de ética vietnamita. No se debe identificar esta tradición con una casa de Thiền ni incluir automáticamente a sus seguidores en otras cifras de afiliación budista. [31, 32, 1, 33]
 
+### Budismo Hòa Hảo en el delta del Mekong
+
+La fundación de [[hoa-hao|Hòa Hảo]] en 1939 corresponde a una renovación religiosa propia del sur de Vietnam. Los seis libros atribuidos a Huỳnh Phú Sổ, el cultivo laico, las cuatro gratitudes y la devoción doméstica constituyen una tradición relacionada con Bửu Sơn Kỳ Hương. Las similitudes con otros budismos de Vietnam no autorizan a clasificar automáticamente a sus seguidores como monjes o miembros de una línea de transmisión de Thiền. El censo de 2019 la registra como categoría diferenciada. [34, 35, 36, 37]
+
 ## Fuentes
 
 1. [Elise Anne DeVido. Buddhism in Vietnam. Oxford Bibliographies, 2012](https://doi.org/10.1093/obo/9780195393521-0015).
@@ -561,3 +569,11 @@ La formación de [[buu-son|Bửu Sơn Kỳ Hương]] en 1849 se explica en el pa
 32. [Comité Gubernamental de Asuntos Religiosos de Vietnam. Religions and Religious Policy in Vietnam (2023), pp. 52–54, estadísticas de diciembre de 2021](https://cms.religion.vn/upload/documents/29_08_2023/dowload-2023-08-29-17-19-06.pdf).
 
 33. [Phật giáo vùng Mê-kông: ý thức môi trường. Estudio de Nguyễn Thoại Linh sobre la dimensión budista de nuevos movimientos religiosos del delta](https://chuagiacngo.com/sites/default/files/huong-dan/book_tnt/phat_giao_vung_mekong_y_thuc_moi_truong.pdf).
+
+34. [Hue-Tam Ho Tai, Millenarianism and Peasant Politics in Vietnam (1983)](https://hhtai.scholars.harvard.edu/publications/millenarianism-and-peasant-politics-vietnam).
+
+35. [Universidad de Viena, Poetic Instructions on Prophecy: proyecto de investigación sobre la literatura religiosa de Hòa Hảo](https://rw-ktf.univie.ac.at/en/research/drittmittelforschung/poetic-instructions-on-prophecy).
+
+36. [General Statistics Office, Completed Results of the 2019 Viet Nam Population and Housing Census, tabla de población por religión y residencia](https://tongdieutradanso.vn/uploads/data/6/files/files/Population%20and%20Housing%20Census%202019_final%20report.pdf#page=162).
+
+37. [Giáo hội Phật giáo Hòa Hảo, Cách tu hiền và sự ăn ở của một người bổn đạo (fuente primaria)](https://pghh.org.vn/news/?CatID=21&ID=90).

@@ -1,8 +1,8 @@
 ---
 estado: completo
 fase: E46
-palabras: 10891
-ficha_resumen: {"Ámbito":"Delta del Mekong, sur de Vietnam","Cronología":"1849 (fundación)","Fundador":"Đoàn Minh Huyên, Phật Thầy Tây An","Tipo":"Tradición budista de cultivo laico y renovación religiosa","Doctrina":"Tu nhân học Phật; cuatro gratitudes; tres refugios y preceptos; Hội Long Hoa","Organización":"Pagodas y comunidades locales","Demografía":"Alrededor de 10.000 seguidores en diciembre de 2021 (libro blanco de 2023, Vietnam)"}
+palabras: 11009
+ficha_resumen: {"Ámbito":"Delta del Mekong, sur de Vietnam","Cronología":"1849 (fundación)","Fundador":"Đoàn Minh Huyên, Phật Thầy Tây An","Tipo":"Tradición budista de cultivo laico y renovación religiosa","Doctrina":"Tu nhân học Phật; cuatro gratitudes; tres refugios y preceptos; Hội Long Hoa","Organización":"Pagodas y comunidades locales","Demografía":"2.975 en el censo de 2019; alrededor de 10.000 en diciembre de 2021 (libro blanco de 2023; definiciones distintas)"}
 fuentes:
   - "https://religion.vn/religious-life-and-style/buu-son-ky-huong-faith-in-vietnam-south-post81nP5E3R34.html"
   - "https://cms.religion.vn/upload/documents/29_08_2023/dowload-2023-08-29-17-19-06.pdf"
@@ -25,6 +25,8 @@ fuentes:
   - "https://angiang.nssc.gov.vn/le-gio-duc-phat-thay-tay-an-doan-minh-huyen-tai-chua-tay/"
   - "https://hoahao.org/a3377/hoi-long-hoa"
   - "https://www.uscirf.gov/sites/default/files/2024-09/2024%20USCIRF%20State%20Controlled%20Religion%20in%20Vietnam.pdf"
+  - "https://tongdieutradanso.vn/uploads/data/6/files/files/Population%20and%20Housing%20Census%202019_final%20report.pdf#page=162"
+  - "https://rw-ktf.univie.ac.at/en/research/drittmittelforschung/poetic-instructions-on-prophecy"
 ---
 # Bửu Sơn Kỳ Hương
 
@@ -488,6 +490,10 @@ La descripción de las cuatro gratitudes, la devoción de la Tierra Pura, el cul
   <figcaption>Demografía: categorías distintas. Libro blanco de 2023, datos de diciembre de 2021. Esquema original de Relitree.</figcaption>
 </figure>
 
+### Hòa Hảo y la diferenciación histórica y demográfica
+
+[[hoa-hao|Hòa Hảo]], fundado en 1939 por Huỳnh Phú Sổ, desarrolla en un contexto nuevo elementos del patrimonio religioso de Bửu Sơn Kỳ Hương, entre ellos las cuatro gratitudes, la práctica laica y el horizonte de renovación. La tabla censal vietnamita de 2019 registra categorías distintas: 2.975 personas de Bửu Sơn Kỳ Hương (2.726 rurales y 249 urbanas), 983.079 de Hòa Hảo y 30.416 de Tứ Ân Hiếu Nghĩa. La estimación administrativa de alrededor de 10.000 seguidores de Bửu Sơn Kỳ Hương a diciembre de 2021, ya descrita en la ficha, no autoriza a deducir crecimiento respecto del censo. Los referentes doctrinales comunes no permiten sumar las poblaciones ni atribuirles una sola representación institucional. [22, 3, 23, 2]
+
 ## Fuentes
 
 1. [Comité Gubernamental de Asuntos Religiosos de Vietnam. Buu Son Ky Huong Faith in Vietnam South (2019), descripción institucional](https://religion.vn/religious-life-and-style/buu-son-ky-huong-faith-in-vietnam-south-post81nP5E3R34.html).
@@ -531,3 +537,7 @@ La descripción de las cuatro gratitudes, la devoción de la Tierra Pura, el cul
 20. [Bửu Sơn Kỳ Hương: Hội Long Hoa. Publicación de tradición Hòa Hảo, fuente confesional comparativa](https://hoahao.org/a3377/hoi-long-hoa).
 
 21. [U.S. Commission on International Religious Freedom. State-Controlled Religion and Religious Freedom in Vietnam, 2024, perspectiva externa](https://www.uscirf.gov/sites/default/files/2024-09/2024%20USCIRF%20State%20Controlled%20Religion%20in%20Vietnam.pdf).
+
+22. [General Statistics Office, Completed Results of the 2019 Viet Nam Population and Housing Census, tabla de población por religión y residencia](https://tongdieutradanso.vn/uploads/data/6/files/files/Population%20and%20Housing%20Census%202019_final%20report.pdf#page=162).
+
+23. [Universidad de Viena, Poetic Instructions on Prophecy: proyecto de investigación sobre la literatura religiosa de Hòa Hảo](https://rw-ktf.univie.ac.at/en/research/drittmittelforschung/poetic-instructions-on-prophecy).

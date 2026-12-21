@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 10787
+palabras: 10853
 fuentes:
   - "https://obnb.uk/p16707532-the-rigveda-the-earliest-religious-poetry-of-india"
   - "https://fid4sa-repository.ub.uni-heidelberg.de/110/1/VedicCanon_1997.pdf"
@@ -654,6 +654,9 @@ fuentes:
   - "https://cms.religion.vn/upload/documents/29_08_2023/dowload-2023-08-29-17-19-06.pdf"
   - "https://dongthap.gov.vn/chi-tiet-bai-viet-nvls?id=6735784"
   - "https://vnforb.org/wp-content/uploads/sites/5/2024/04/HOAHAO-BUDDHISM-by-NGUYEN-LONG-THANH-NAM.pdf"
+  - "https://rw-ktf.univie.ac.at/en/research/drittmittelforschung/poetic-instructions-on-prophecy"
+  - "https://www.hoahao.org/a4419/hoa-hao-sacred-texts"
+  - "https://pghh.org.vn/news/?CatID=21&ID=90"
 ---
 
 # Textos sagrados del mundo comparados
@@ -1476,6 +1479,10 @@ La recopilación medieval Thiền Uyển Tập Anh transmite genealogías y vida
 
 El movimiento de Đoàn Minh Huyên desarrolló una enseñanza orientada a la población laica del delta. Los relatos acerca del fundador, los signos de vinculación llamados lòng phái y las formulaciones de tu nhân học Phật son materiales históricamente distintos del canon budista. Deben distinguirse de los textos propios de movimientos posteriores como Hòa Hảo. [638, 639, 640, 641]
 
+### Hòa Hảo: seis libros y enseñanza vernácula
+
+El corpus de seis libros Sấm Giảng Thi Văn atribuido a Huỳnh Phú Sổ (1939–1945) combina enseñanza budista, lenguaje profético, formas poéticas vietnamitas y pautas de conducta. La última obra, en prosa, expone de manera especial las obligaciones del practicante y el culto. La investigación y traducción anotada del corpus obliga a distinguir ediciones, versiones confesionales y el patrimonio canónico budista general. Véase [[hoa-hao|Hòa Hảo]]. [642, 643, 644]
+
 ## Fuentes
 
 - UNESCO. [Tradition of Vedic chanting](https://ich.unesco.org/en/RL/vedic-chanting-00062).
@@ -2194,3 +2201,9 @@ El movimiento de Đoàn Minh Huyên desarrolló una enseñanza orientada a la po
 640. [Provincia de Đồng Tháp. Reseña biográfica de Đoàn Minh Huyên, patrimonio local](https://dongthap.gov.vn/chi-tiet-bai-viet-nvls?id=6735784).
 
 641. [Nguyễn Long Thành Nam. Hòa Hảo Buddhism in the Course of Vietnam’s National History, narración confesional retrospectiva](https://vnforb.org/wp-content/uploads/sites/5/2024/04/HOAHAO-BUDDHISM-by-NGUYEN-LONG-THANH-NAM.pdf).
+
+642. [Universidad de Viena, Poetic Instructions on Prophecy: proyecto de investigación sobre la literatura religiosa de Hòa Hảo](https://rw-ktf.univie.ac.at/en/research/drittmittelforschung/poetic-instructions-on-prophecy).
+
+643. [HoaHao.org, Hoa Hao Sacred Texts (fuente confesional)](https://www.hoahao.org/a4419/hoa-hao-sacred-texts).
+
+644. [Giáo hội Phật giáo Hòa Hảo, Cách tu hiền và sự ăn ở của một người bổn đạo (fuente primaria)](https://pghh.org.vn/news/?CatID=21&ID=90).

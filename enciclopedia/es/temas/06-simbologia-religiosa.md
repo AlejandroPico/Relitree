@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 10225
+palabras: 10294
 fuentes:
   - "https://academic.oup.com/book/50014/chapter-abstract/422709244"
   - "https://gretil.sub.uni-goettingen.de/gretil.htm"
@@ -604,6 +604,9 @@ fuentes:
   - "https://cms.religion.vn/upload/documents/29_08_2023/dowload-2023-08-29-17-19-06.pdf"
   - "https://www.chuagiacngo.com/sites/default/files/huong-dan/book_tnt/cac_he_phai_phat_giao_va_ton_giao_moi_tai_vung_nam_bo_-_final_24_12_2020.pdf"
   - "https://hoahao.org/a3377/hoi-long-hoa"
+  - "https://religion.vn/religion/hoa-hao-buddhism-post1XR2O0Za4N.html"
+  - "https://pghh.org.vn/news/?CatID=21&ID=90"
+  - "https://vnforb.org/wp-content/uploads/sites/5/2024/04/HOAHAO-BUDDHISM-by-NGUYEN-LONG-THANH-NAM.pdf"
 ---
 
 # Simbología religiosa comparada
@@ -1390,6 +1393,10 @@ Yên Tử conserva una memoria religiosa ligada a Trần Nhân Tông y Trúc Lâ
 
 La tradición del delta del Mekong conserva el uso de trần điều, tela de tono rojizo, en espacios de culto. El símbolo se interpreta en su contexto religioso, no como criterio visual universal de afiliación. Maitreya (Di Lặc) pertenece además a un patrimonio budista amplio; su asociación con Hội Long Hoa debe diferenciarse de otras devociones. [589, 590, 591]
 
+### Hòa Hảo: tela parda y austeridad ritual
+
+La tela parda o trần dà de Hòa Hảo se integra en una práctica doméstica que valora la sencillez material y las ofrendas austeras. No es equivalente a una imagen figurativa de Amitābha o de Maitreya ni basta su color para identificar la afiliación de un espacio religioso. Las cuatro gratitudes y el recuerdo del Buda articulan relaciones entre estos referentes simbólicos y la ética cotidiana. Véase [[hoa-hao|Hòa Hảo]]. [592, 593, 594]
+
 ## Fuentes
 
 - The Metropolitan Museum of Art. [The Art of South and Southeast Asia: A Resource for Educators](https://resources.metmuseum.org/resources/metpublications/pdf/The_Art_of_South_and_Southeast_Asia_A_Resource_for_Educators.pdf). Apartados de iconografía budista.
@@ -2054,3 +2061,9 @@ La tradición del delta del Mekong conserva el uso de trần điều, tela de to
 590. [Các hệ phái Phật giáo và tôn giáo mới tại vùng Nam Bộ. Actas y estudios de tradición budista del sur de Vietnam, capítulo comparativo sobre Bửu Sơn Kỳ Hương y Tứ Ân Hiếu Nghĩa](https://www.chuagiacngo.com/sites/default/files/huong-dan/book_tnt/cac_he_phai_phat_giao_va_ton_giao_moi_tai_vung_nam_bo_-_final_24_12_2020.pdf).
 
 591. [Bửu Sơn Kỳ Hương: Hội Long Hoa. Publicación de tradición Hòa Hảo, fuente confesional comparativa](https://hoahao.org/a3377/hoi-long-hoa).
+
+592. [Comité Gubernamental de Asuntos Religiosos de Vietnam, Hòa Hảo Buddhism (descripción institucional)](https://religion.vn/religion/hoa-hao-buddhism-post1XR2O0Za4N.html).
+
+593. [Giáo hội Phật giáo Hòa Hảo, Cách tu hiền và sự ăn ở của một người bổn đạo (fuente primaria)](https://pghh.org.vn/news/?CatID=21&ID=90).
+
+594. [Nguyễn Long Thành Nam, Hòa Hảo Buddhism in the Course of Vietnam's National History (perspectiva confesional)](https://vnforb.org/wp-content/uploads/sites/5/2024/04/HOAHAO-BUDDHISM-by-NGUYEN-LONG-THANH-NAM.pdf).

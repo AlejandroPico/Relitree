@@ -1,7 +1,7 @@
 ---
 estado: completo
 fase: E45
-palabras: 10579
+palabras: 10642
 ficha_resumen: {"Ámbito":"India histórica, Asia oriental, Himalaya y redes internacionales","Cronología":"Documentación desde los primeros siglos de nuestra era","Tipo":"Familia de tradiciones budistas","Ideal":"Camino del bodhisattva y aspiración a la budeidad","Textos":"Sutras mahayana, tratados y comentarios","Filosofías":"Madhyamaka, Yogācāra y desarrollos regionales","Demografía":"Sin recuento universal desglosado por escuela"}
 fuentes:
   - "https://doi.org/10.1093/obo/9780195393521-0145"
@@ -51,6 +51,9 @@ fuentes:
   - "https://cms.religion.vn/upload/documents/29_08_2023/dowload-2023-08-29-17-19-06.pdf"
   - "https://www.chuagiacngo.com/sites/default/files/huong-dan/book_tnt/cac_he_phai_phat_giao_va_ton_giao_moi_tai_vung_nam_bo_-_final_24_12_2020.pdf"
   - "https://uhpress.hawaii.edu/title/chinese-pure-land-buddhism-understanding-a-tradition-of-practice/?attribute_pa_format=paperback"
+  - "https://hhtai.scholars.harvard.edu/publications/millenarianism-and-peasant-politics-vietnam"
+  - "https://rw-ktf.univie.ac.at/en/research/drittmittelforschung/poetic-instructions-on-prophecy"
+  - "https://religion.vn/religion/hoa-hao-buddhism-post1XR2O0Za4N.html"
 ---
 # Budismo mahayana
 
@@ -469,6 +472,10 @@ El [[thien|Thiền vietnamita]] examina el encuentro de tradiciones mahayana de 
 
 Bửu Sơn Kỳ Hương combina elementos de formación moral de raíz budista y prácticas laicas del sur de Vietnam. El recuerdo de Amitābha y las expectativas relacionadas con Maitreya tienen funciones diferentes en su repertorio. La [[buu-son|ficha monográfica]] presenta las cuatro gratitudes sin equiparar el movimiento a una orden monástica mahayana histórica. [44, 45, 46, 47]
 
+### Hòa Hảo: una genealogía local de orientación budista
+
+La tradición [[hoa-hao|Hòa Hảo]] se vincula a la historia devocional y reformista vietnamita a través de [[buu-son|Bửu Sơn Kỳ Hương]], el cultivo laico, la gratitud y las expectativas acerca de Maitreya. Este parentesco histórico y doctrinal no implica la subordinación a una orden de Thiền o de Tierra Pura. Los textos vietnamitas del fundador y la historia institucional ofrecen criterios adicionales de identificación. [48, 49, 50]
+
 ## Fuentes
 
 1. [David Drewes, Early Mahayana, Oxford Bibliographies in Buddhism](https://doi.org/10.1093/obo/9780195393521-0145).
@@ -564,3 +571,9 @@ Bửu Sơn Kỳ Hương combina elementos de formación moral de raíz budista y
 46. [Các hệ phái Phật giáo và tôn giáo mới tại vùng Nam Bộ. Actas y estudios de tradición budista del sur de Vietnam, capítulo comparativo sobre Bửu Sơn Kỳ Hương y Tứ Ân Hiếu Nghĩa](https://www.chuagiacngo.com/sites/default/files/huong-dan/book_tnt/cac_he_phai_phat_giao_va_ton_giao_moi_tai_vung_nam_bo_-_final_24_12_2020.pdf).
 
 47. [Charles B. Jones. Chinese Pure Land Buddhism: Understanding a Tradition of Practice. University of Hawai‘i Press, 2019](https://uhpress.hawaii.edu/title/chinese-pure-land-buddhism-understanding-a-tradition-of-practice/?attribute_pa_format=paperback).
+
+48. [Hue-Tam Ho Tai, Millenarianism and Peasant Politics in Vietnam (1983)](https://hhtai.scholars.harvard.edu/publications/millenarianism-and-peasant-politics-vietnam).
+
+49. [Universidad de Viena, Poetic Instructions on Prophecy: proyecto de investigación sobre la literatura religiosa de Hòa Hảo](https://rw-ktf.univie.ac.at/en/research/drittmittelforschung/poetic-instructions-on-prophecy).
+
+50. [Comité Gubernamental de Asuntos Religiosos de Vietnam, Hòa Hảo Buddhism (descripción institucional)](https://religion.vn/religion/hoa-hao-buddhism-post1XR2O0Za4N.html).

@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 10310
+palabras: 10373
 fuentes:
   - "https://fid4sa-repository.ub.uni-heidelberg.de/110/1/VedicCanon_1997.pdf"
   - "https://vedicheritage.gov.in/introduction/"
@@ -702,6 +702,9 @@ fuentes:
   - "https://religion.vn/religious-life-and-style/buu-son-ky-huong-faith-in-vietnam-south-post81nP5E3R34.html"
   - "https://cms.religion.vn/upload/documents/29_08_2023/dowload-2023-08-29-17-19-06.pdf"
   - "https://hoahao.org/a3377/hoi-long-hoa"
+  - "https://rw-ktf.univie.ac.at/en/research/drittmittelforschung/poetic-instructions-on-prophecy"
+  - "https://pghh.org.vn/news/?CatID=21&ID=90"
+  - "https://vnforb.org/wp-content/uploads/sites/5/2024/04/HOAHAO-BUDDHISM-by-NGUYEN-LONG-THANH-NAM.pdf"
 ---
 
 # Glosario general
@@ -1634,6 +1637,10 @@ Thiền es la lectura vietnamita del carácter chino 禪 y, según contexto, med
 
 Tu nhân học Phật designa el cultivo de la persona y aprendizaje del Buda; Tứ ân, las cuatro grandes gratitudes (familia y antepasados, país, Tres Joyas, humanidad, en su formulación posterior); Hội Long Hoa, la Asamblea de la Flor del Dragón, imagen de renovación religiosa relacionada con Maitreya. Son conceptos importantes para Bửu Sơn Kỳ Hương y corrientes afines del sur de Vietnam. [681, 682, 683]
 
+### Hòa Hảo: terminología religiosa vietnamita
+
+Sấm Giảng Thi Văn: corpus de enseñanzas y composiciones poéticas atribuidas a Huỳnh Phú Sổ. Trần dà: tela parda de uso devocional en Hòa Hảo. Tứ Ân: cuatro gratitudes, compartidas con diversas tradiciones del delta. Tu nhân học Phật: cultivo de la persona y aprendizaje de las enseñanzas budistas. Ninguno de estos términos debe aplicarse únicamente por semejanza lingüística para deducir afiliaciones organizativas. [684, 685, 686, 681]
+
 ## Fuentes
 
 - Relitree. [Guía para agentes y colaboradores](https://github.com/AlejandroPico/Relitree/blob/main/agentes.md).
@@ -2399,3 +2406,9 @@ Tu nhân học Phật designa el cultivo de la persona y aprendizaje del Buda; T
 682. [Comité Gubernamental de Asuntos Religiosos de Vietnam. Religions and Religious Policy in Vietnam (2023), pp. 52–54, estadísticas de diciembre de 2021](https://cms.religion.vn/upload/documents/29_08_2023/dowload-2023-08-29-17-19-06.pdf).
 
 683. [Bửu Sơn Kỳ Hương: Hội Long Hoa. Publicación de tradición Hòa Hảo, fuente confesional comparativa](https://hoahao.org/a3377/hoi-long-hoa).
+
+684. [Universidad de Viena, Poetic Instructions on Prophecy: proyecto de investigación sobre la literatura religiosa de Hòa Hảo](https://rw-ktf.univie.ac.at/en/research/drittmittelforschung/poetic-instructions-on-prophecy).
+
+685. [Giáo hội Phật giáo Hòa Hảo, Cách tu hiền và sự ăn ở của một người bổn đạo (fuente primaria)](https://pghh.org.vn/news/?CatID=21&ID=90).
+
+686. [Nguyễn Long Thành Nam, Hòa Hảo Buddhism in the Course of Vietnam's National History (perspectiva confesional)](https://vnforb.org/wp-content/uploads/sites/5/2024/04/HOAHAO-BUDDHISM-by-NGUYEN-LONG-THANH-NAM.pdf).

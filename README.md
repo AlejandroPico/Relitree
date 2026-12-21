@@ -1,5 +1,9 @@
 # Relitree
 
+**Versión 1.8.112**
+
+E46.1b: Hòa Hảo completado (11.615 palabras de cuerpo, 14 figuras: 2 reproducciones acreditadas reutilizadas como contexto comparativo y 12 esquemas originales; 27 fuentes). E46 alcanza dos de doce entradas completas; quedan diez. Revisión acumulativa de E01 (05, 06, 07, 08, 09 y 10), Budismo, Budismo mahayana, Budismo vietnamita (thiền) y Bửu Sơn Kỳ Hương (11.009 palabras de cuerpo y 23 fuentes tras ampliar la comparación demográfica). Se distinguen el corpus de seis libros, las cuatro gratitudes, el culto doméstico, la historia institucional y las comunidades independientes. Se contrastan las categorías separadas del censo vietnamita de 2019 y las cifras administrativas de diciembre de 2021, sin inferir crecimiento ni sumar poblaciones. Se enlazan nuevas fuentes documentales y confesionales; no se incorporan archivos fotográficos nuevos. Se conserva el pendiente específico de fotografía documental de E40.1. Siguiente: Budismo coreano (seon), E46.2a.
+
 **Versión 1.8.111**
 
 E46.1a: Bửu Sơn Kỳ Hương completado (10.891 palabras de cuerpo, 14 figuras: 2 reproducciones acreditadas reutilizadas como contexto comparativo y 12 esquemas originales; 21 fuentes). E46 alcanza una de doce entradas completas; quedan once. Revisión acumulativa de E01 (05, 06, 07, 08, 09 y 10), Budismo, Budismo mahayana y Budismo vietnamita (thiền). Se distinguen la fundación de 1849, las cuatro gratitudes, Hội Long Hoa, la diversidad de tradiciones del delta y el dato administrativo de diciembre de 2021, sin sumar las poblaciones de corrientes relacionadas. Las fuentes patrimoniales y documentales nuevas se enlazan; no se incorporan archivos fotográficos nuevos. Se conserva el pendiente específico de fotografía documental de E40.1. Siguiente: Hòa Hảo (E46.1b).
