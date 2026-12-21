@@ -1,7 +1,7 @@
 ---
 estado: completo
 fase: E42
-palabras: 17854
+palabras: 17958
 titulo_indice: Budismo
 ficha_resumen: {"Cronología":"Desde aproximadamente 450 a. C.; actividad de Gautama","Origen":"Norte del subcontinente indio; medio shramánico","Enseñanzas":"Cuatro nobles verdades, sendero óctuple, karma, no-yo y liberación","Textos":"Canon pali, colecciones chinas y tibetanas, sutras y tratados","Tradiciones":"Theravada, mahayana y vajrayana; linajes y escuelas diversos","Comunidades":"Sangha monástica y laica; redes internacionales","Población":"324 millones de afiliados estimados en 2020 (Pew, 2025)"}
 fuentes:
@@ -99,6 +99,12 @@ fuentes:
   - "https://doi.org/10.1093/obo/9780195393521-0069"
   - "https://doi.org/10.1093/obo/9780195393521-0160"
   - "https://doi.org/10.1093/actrade/9780199663835.003.0006"
+  - "https://doi.org/10.1093/obo/9780199920082-0166"
+  - "https://www.pewresearch.org/religion/2023/08/30/buddhism/"
+  - "https://plato.stanford.edu/entries/buddhism-tiantai/"
+  - "https://plato.stanford.edu/entries/buddhism-huayan/"
+  - "https://plato.stanford.edu/entries/buddhism-chan/"
+  - "https://academic.oup.com/edited-volume/61799/chapter-abstract/546285487"
 ---
 
 # Budismo
@@ -795,6 +801,10 @@ La incorporación pública de B. R. Ambedkar y sus seguidores al budismo el 14 d
 
 El [[mahayana|Mahayana]] se documenta mediante textos tempranos, manuscritos y traducciones conservadas, sin que estos testimonios permitan fijar un fundador individual ni una separación institucional única. Su literatura articula el camino del bodhisattva, las perfecciones, la sabiduría y la compasión, con importantes desarrollos de Madhyamaka, Yogācāra, la naturaleza de buda y los campos de budas. Los linajes de ordenación Dharmaguptaka y Mūlasarvāstivāda muestran que el criterio institucional de Vinaya se distingue de la historia del Mahāyāna. La recepción china, coreana, japonesa, vietnamita e himaláyica dio lugar a nuevas escuelas y combinaciones de prácticas. Los agregados demográficos mundiales de budistas no deben leerse como población exclusiva del gran vehículo. [88, 89, 90, 91, 92, 93, 94]
 
+### Budismo chino: una recepción plurilingüe y regional
+
+El [[budismo-chino|budismo chino]] desarrolló desde los primeros siglos de nuestra era proyectos de traducción, linajes de ordenación, corpus de comentarios y escuelas filosóficas propias. Las peregrinaciones de Faxian, Xuanzang y Yijing muestran diferentes conexiones con India y Asia meridional. La recepción de Huayan, Tiantai, Chan y Tierra Pura tuvo una amplia influencia en Corea, Japón y Vietnam, sin que todas sus instituciones se identifiquen con un único gobierno religioso. Las mediciones contemporáneas de la afiliación budista formal y de la creencia en figuras budistas en China difieren según las preguntas utilizadas, de modo que los datos demográficos no se pueden distribuir automáticamente por escuelas. [95, 96, 97, 98, 99, 100]
+
 ## Fuentes
 
 1. [Rupert Gethin, The Foundations of Buddhism (Oxford, 1998), referencia bibliográfica Stanford](https://buddhiststudies.stanford.edu/book-3).
@@ -920,3 +930,15 @@ El [[mahayana|Mahayana]] se documenta mediante textos tempranos, manuscritos y t
 93. [Matthew Kapstein, Tathāgatagarbha, Oxford Bibliographies](https://doi.org/10.1093/obo/9780195393521-0160).
 
 94. [Damien Keown, The Spread of Buddhism, Oxford University Press (2013)](https://doi.org/10.1093/actrade/9780199663835.003.0006).
+
+95. [Christoph Anderl, Bart Dessein y Ann Heirman, Buddhism, Oxford Bibliographies in Chinese Studies](https://doi.org/10.1093/obo/9780199920082-0166).
+
+96. [Pew Research Center, Measuring Religion in China: Buddhism (2023)](https://www.pewresearch.org/religion/2023/08/30/buddhism/).
+
+97. [Stanford Encyclopedia of Philosophy, Tiantai Buddhism](https://plato.stanford.edu/entries/buddhism-tiantai/).
+
+98. [Stanford Encyclopedia of Philosophy, Huayan Buddhism](https://plato.stanford.edu/entries/buddhism-huayan/).
+
+99. [Stanford Encyclopedia of Philosophy, Chan Buddhism](https://plato.stanford.edu/entries/buddhism-chan/).
+
+100. [Oxford Research Encyclopedia of Asian History, Chinese Buddhist Travelers: Faxian, Xuanzang, and Yijing](https://academic.oup.com/edited-volume/61799/chapter-abstract/546285487).

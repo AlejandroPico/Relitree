@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 9814
+palabras: 9895
 fuentes:
   - "https://academic.oup.com/book/50014/chapter-abstract/422709244"
   - "https://gretil.sub.uni-goettingen.de/gretil.htm"
@@ -580,6 +580,12 @@ fuentes:
   - "https://www.metmuseum.org/art/collection/search/42725"
   - "https://www.metmuseum.org/exhibitions/bodhisattvas-wisdom-compassion-power"
   - "https://www.metmuseum.org/art/collection/search/38177"
+  - "https://www.metmuseum.org/art/collection/search/54207"
+  - "https://www.metmuseum.org/art/collection/search/42718"
+  - "https://www.metmuseum.org/art/collection/search/51236"
+  - "https://whc.unesco.org/en/list/440/"
+  - "https://whc.unesco.org/en/list/1039/"
+  - "https://whc.unesco.org/en/list/1003"
 ---
 
 # Simbología religiosa comparada
@@ -1342,6 +1348,10 @@ La rueda del Dhamma y las representaciones del Buda enlazan al [[navayana|Navaya
 
 El [[mahayana|Mahayana]] desarrolló un repertorio de imágenes de budas y bodhisattvas. Avalokiteśvara representa de manera destacada la compasión y su recepción como Guanyin ofrece un ejemplo de transformación iconográfica en China. Las imágenes de Mañjuśrī remiten a la sabiduría; la rueda y el loto son símbolos budistas compartidos. Las representaciones de Amitābha y los motivos de sus campos de buda deben situarse en sus propios contextos iconográficos y textuales. La apariencia de una estatua no permite establecer una afiliación institucional sin considerar el lugar, la fecha, los demás atributos y el uso de la obra. [564, 565, 566, 567]
 
+### Iconografía del budismo chino: Guanyin y patrimonios rupestres
+
+En el [[budismo-chino|budismo chino]], Avalokiteśvara adquiere la denominación Guanyin y muy diversas formas iconográficas, incluidas manifestaciones femeninas difundidas en etapas posteriores. No se debe trasladar automáticamente dicha iconografía a las representaciones indias anteriores ni identificar cualquier escultura de apariencia femenina como Guanyin. Las evidencias de Mogao, Yungang, Longmen y Dazu reúnen diversos períodos de talla, pintura y restauración: constituyen testimonios patrimoniales, no un registro uniforme de una única escuela. Las inscripciones, atributos, materiales y contextos complementan la identificación de las imágenes. [568, 569, 570, 571, 572, 573]
+
 ## Fuentes
 
 - The Metropolitan Museum of Art. [The Art of South and Southeast Asia: A Resource for Educators](https://resources.metmuseum.org/resources/metpublications/pdf/The_Art_of_South_and_Southeast_Asia_A_Resource_for_Educators.pdf). Apartados de iconografía budista.
@@ -1958,3 +1968,15 @@ El [[mahayana|Mahayana]] desarrolló un repertorio de imágenes de budas y bodhi
 566. [Metropolitan Museum of Art, Bodhisattvas of Wisdom, Compassion, and Power](https://www.metmuseum.org/exhibitions/bodhisattvas-wisdom-compassion-power).
 
 567. [Metropolitan Museum of Art, Bodhisattva Avalokiteshvara, sur de Tailandia](https://www.metmuseum.org/art/collection/search/38177).
+
+568. [Metropolitan Museum of Art, Guanyin, dinastía Tang, siglo VIII](https://www.metmuseum.org/art/collection/search/54207).
+
+569. [Metropolitan Museum of Art, bodhisattva probablemente Avalokiteśvara, dinastía Qi del Norte](https://www.metmuseum.org/art/collection/search/42718).
+
+570. [Metropolitan Museum of Art, Bodhisattva Guanyin, dinastía Qing](https://www.metmuseum.org/art/collection/search/51236).
+
+571. [UNESCO, Mogao Caves](https://whc.unesco.org/en/list/440/).
+
+572. [UNESCO, Yungang Grottoes](https://whc.unesco.org/en/list/1039/).
+
+573. [UNESCO, Longmen Grottoes](https://whc.unesco.org/en/list/1003).

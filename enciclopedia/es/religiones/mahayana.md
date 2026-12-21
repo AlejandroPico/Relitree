@@ -1,7 +1,7 @@
 ---
 estado: completo
 fase: E45
-palabras: 10216
+palabras: 10313
 ficha_resumen: {"Ámbito":"India histórica, Asia oriental, Himalaya y redes internacionales","Cronología":"Documentación desde los primeros siglos de nuestra era","Tipo":"Familia de tradiciones budistas","Ideal":"Camino del bodhisattva y aspiración a la budeidad","Textos":"Sutras mahayana, tratados y comentarios","Filosofías":"Madhyamaka, Yogācāra y desarrollos regionales","Demografía":"Sin recuento universal desglosado por escuela"}
 fuentes:
   - "https://doi.org/10.1093/obo/9780195393521-0145"
@@ -34,6 +34,8 @@ fuentes:
   - "https://www.84000.co/translation/toh21.pdf"
   - "https://dlbs.liberal.ntu.edu.tw/search/search_detail.jsp?seq=570090"
   - "https://www.pewresearch.org/religion/2026/03/11/buddhisms-recent-decline-in-east-asia/"
+  - "https://doi.org/10.1093/obo/9780199920082-0166"
+  - "https://www.pewresearch.org/religion/2023/08/30/buddhism/"
 ---
 # Budismo mahayana
 
@@ -432,6 +434,10 @@ En Relitree, la relación entre el artículo general Mahayana y los dedicados a 
   <figcaption>Templo Hsi Lai de Hacienda Heights, California, ejemplo de institución budista en América; fotografía de 2011. PLawrence99cx; <a href="https://commons.wikimedia.org/wiki/File:Hsi_Lai_Temple_Hacienda_Heights%2C_CA%2C_USA.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>. Reproducción local a resolución de vista previa.</figcaption>
 </figure>
 
+### Recepción china y diversidad de tradiciones
+
+El [[budismo-chino|budismo chino]] es una de las grandes áreas de recepción histórica del Mahāyāna. Los proyectos de traducción y exégesis chinos propiciaron desarrollos característicos como Tiantai, Huayan, Sanlun, Faxiang y Chan junto a la amplia difusión de prácticas de Tierra Pura. Estas denominaciones responden a criterios diferentes (filosofía, repertorio textual, transmisión de maestros y práctica) y pueden compartir instituciones. La tradición del Vinaya Dharmaguptaka desempeña un papel importante en el contexto de ordenación de Asia oriental. Las encuestas de afiliación formal china no miden necesariamente las prácticas combinadas ni permiten calcular poblaciones separadas de todas estas tradiciones. [31, 32, 20, 21, 22, 19]
+
 ## Fuentes
 
 1. [David Drewes, Early Mahayana, Oxford Bibliographies in Buddhism](https://doi.org/10.1093/obo/9780195393521-0145).
@@ -493,3 +499,7 @@ En Relitree, la relación entre el artículo general Mahayana y los dedicados a 
 29. [Jampa Tsedroen, Buddhist Nuns’ Ordination in the Mūlasarvāstivāda Vinaya Tradition, ficha académica](https://dlbs.liberal.ntu.edu.tw/search/search_detail.jsp?seq=570090).
 
 30. [Pew Research Center, Buddhism’s Recent Decline in East Asia (2026)](https://www.pewresearch.org/religion/2026/03/11/buddhisms-recent-decline-in-east-asia/).
+
+31. [Christoph Anderl, Bart Dessein y Ann Heirman, Buddhism, Oxford Bibliographies in Chinese Studies](https://doi.org/10.1093/obo/9780199920082-0166).
+
+32. [Pew Research Center, Measuring Religion in China: Buddhism (2023)](https://www.pewresearch.org/religion/2023/08/30/buddhism/).

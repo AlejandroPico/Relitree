@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 9922
+palabras: 9984
 fuentes:
   - "https://fid4sa-repository.ub.uni-heidelberg.de/110/1/VedicCanon_1997.pdf"
   - "https://vedicheritage.gov.in/introduction/"
@@ -680,6 +680,12 @@ fuentes:
   - "https://plato.stanford.edu/entries/madhyamaka/"
   - "https://doi.org/10.1093/obo/9780195393521-0069"
   - "https://doi.org/10.1093/obo/9780195393521-0160"
+  - "https://doi.org/10.1093/obo/9780199920082-0166"
+  - "https://plato.stanford.edu/entries/buddhism-huayan/"
+  - "https://archive2.cbeta.org/cbreader/help/copyright_e.htm"
+  - "https://www.metmuseum.org/art/collection/search/54207"
+  - "https://oak.go.kr/central/journallist/journaldetail.do?article_seq=18335"
+  - "https://plato.stanford.edu/entries/yogacara/"
 ---
 
 # Glosario general
@@ -1588,6 +1594,10 @@ En [[gaudiya|Vaishnavismo gaudiya]], **rasa** designa el sabor afectivo de la re
 
 **Mahāyāna**: gran vehículo; familia de tradiciones y textos budistas. **Bodhicitta**: aspiración al despertar orientada al beneficio de los seres. **Pāramitā**: perfección cultivada en ese itinerario. **Śūnyatā**: vacuidad, cuyo sentido analítico no equivale a vacío físico ni a inexistencia absoluta. **Trikāya**: doctrina de tres dimensiones o cuerpos de la budeidad. **Tathāgatagarbha**: término ligado a la naturaleza o potencial de budeidad, interpretado de modos diversos. Véase [[mahayana|Mahayana]]. [658, 597, 659, 660, 661]
 
+### Fojiao, Faxiang, Huayan y Yulanpen
+
+**Fojiao** (佛教): denominación china del budismo. **Faxiang**: tradición de estudio relacionada con la recepción de Yogācāra. **Huayan**: escuela de interpretación del corpus Avataṃsaka. **Guanyin**: denominación china de Avalokiteśvara. **Yulanpen**: celebración vinculada con la memoria de los fallecidos y la dedicación de méritos. **CBETA**: proyecto de edición electrónica de colecciones del canon budista chino. Véase [[budismo-chino|Budismo chino]] para el contexto de la terminología. [662, 663, 664, 665, 666, 667]
+
 ## Fuentes
 
 - Relitree. [Guía para agentes y colaboradores](https://github.com/AlejandroPico/Relitree/blob/main/agentes.md).
@@ -2309,3 +2319,15 @@ En [[gaudiya|Vaishnavismo gaudiya]], **rasa** designa el sabor afectivo de la re
 660. [Ruben L. F. Habito, Three Bodies of the Buddha (Trikāya), Oxford Bibliographies](https://doi.org/10.1093/obo/9780195393521-0069).
 
 661. [Matthew Kapstein, Tathāgatagarbha, Oxford Bibliographies](https://doi.org/10.1093/obo/9780195393521-0160).
+
+662. [Christoph Anderl, Bart Dessein y Ann Heirman, Buddhism, Oxford Bibliographies in Chinese Studies](https://doi.org/10.1093/obo/9780199920082-0166).
+
+663. [Stanford Encyclopedia of Philosophy, Huayan Buddhism](https://plato.stanford.edu/entries/buddhism-huayan/).
+
+664. [CBETA, Chinese Electronic Tripiṭaka Collection](https://archive2.cbeta.org/cbreader/help/copyright_e.htm).
+
+665. [Metropolitan Museum of Art, Guanyin, dinastía Tang, siglo VIII](https://www.metmuseum.org/art/collection/search/54207).
+
+666. [Buddhist Influence on Chinese Religions and Popular Beliefs, artículo académico](https://oak.go.kr/central/journallist/journaldetail.do?article_seq=18335).
+
+667. [Stanford Encyclopedia of Philosophy, Yogācāra](https://plato.stanford.edu/entries/yogacara/).

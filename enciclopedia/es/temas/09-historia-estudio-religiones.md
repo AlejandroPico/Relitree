@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 9857
+palabras: 9951
 fuentes:
   - "https://fid4sa-repository.ub.uni-heidelberg.de/110/1/VedicCanon_1997.pdf"
   - "https://ich.unesco.org/en/RL/vedic-chanting-00062"
@@ -731,6 +731,12 @@ fuentes:
   - "https://navayana.org/products/buddhism-in-india/?v=14169eaccff3"
   - "https://doi.org/10.1093/obo/9780195393521-0145"
   - "https://www.buddhismuskunde.uni-hamburg.de/pdf/5-personen/analayo/theravadavinaya.pdf"
+  - "https://doi.org/10.1093/obo/9780199920082-0166"
+  - "https://whc.unesco.org/en/list/1279/"
+  - "https://doi.org/10.1093/obo/9780195393521-0260"
+  - "https://doi.org/10.20716/rsjars.94.2_81"
+  - "https://academic.oup.com/edited-volume/61799/chapter-abstract/546285487"
+  - "https://doi.org/10.1093/oxfordhb/9780199362387.013.15"
 ---
 
 # Historia del estudio de las religiones
@@ -1509,6 +1515,10 @@ El origen moderno del [[navayana|Navayana]] se explica mediante la combinación 
 
 El estudio moderno de los orígenes del [[mahayana|Mahāyāna]] diferencia transmisión manuscrita, producción de sutras, ideales del bodhisattva, prácticas devocionales y linajes monásticos. Las hipótesis que lo explicaban exclusivamente como una protesta del laicado o una derivación directa de una escuela antigua no abarcan las evidencias disponibles. Los contextos arqueológicos de Gandhara, Nalanda y Dunhuang representan momentos y ámbitos distintos; la fecha de un manuscrito conservado no equivale automáticamente a la de composición de la obra. [711, 635, 636, 712]
 
+### Budismo chino: traducción, patronazgo y recepción institucional
+
+El estudio del [[budismo-chino|budismo chino]] relaciona los primeros proyectos de traducción, las peregrinaciones de Faxian, Xuanzang y Yijing, los centros de enseñanza y los cambios de patronazgo en las sucesivas dinastías. El desarrollo de Tiantai, Huayan, Chan y otras tradiciones muestra la elaboración local de formas de interpretar y transmitir el patrimonio indio. Las grutas y manuscritos conservados permiten distinguir la fecha de un objeto de los relatos de origen de una tradición. El budismo humanista moderno debe estudiarse en su contexto de reforma y no como una institución idéntica a las escuelas medievales. [713, 714, 715, 716, 717, 718]
+
 ## Fuentes
 
 - Talal Asad. [Genealogies of Religion](https://www.press.jhu.edu/books/title/1644/genealogies-religion). Johns Hopkins University Press, 1993.
@@ -2281,3 +2291,15 @@ El estudio moderno de los orígenes del [[mahayana|Mahāyāna]] diferencia trans
 711. [David Drewes, Early Mahayana, Oxford Bibliographies in Buddhism](https://doi.org/10.1093/obo/9780195393521-0145).
 
 712. [Bhikkhu Anālayo, Theravāda Vinaya and Bhikkhunī Ordination, estudios comparados](https://www.buddhismuskunde.uni-hamburg.de/pdf/5-personen/analayo/theravadavinaya.pdf).
+
+713. [Christoph Anderl, Bart Dessein y Ann Heirman, Buddhism, Oxford Bibliographies in Chinese Studies](https://doi.org/10.1093/obo/9780199920082-0166).
+
+714. [UNESCO, Mount Wutai](https://whc.unesco.org/en/list/1279/).
+
+715. [Charles B. Jones, Taixu, Oxford Bibliographies in Buddhism](https://doi.org/10.1093/obo/9780195393521-0260).
+
+716. [Yan-sheng He, Humanistic Buddhism in the Chinese-Speaking World, Journal of Religious Studies (2020)](https://doi.org/10.20716/rsjars.94.2_81).
+
+717. [Oxford Research Encyclopedia of Asian History, Chinese Buddhist Travelers: Faxian, Xuanzang, and Yijing](https://academic.oup.com/edited-volume/61799/chapter-abstract/546285487).
+
+718. [Mario Poceski, Contemporary Chinese Buddhist Traditions, Oxford Handbook of Contemporary Buddhism](https://doi.org/10.1093/oxfordhb/9780199362387.013.15).

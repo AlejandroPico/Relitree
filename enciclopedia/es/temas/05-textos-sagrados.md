@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 10336
+palabras: 10431
 fuentes:
   - "https://obnb.uk/p16707532-the-rigveda-the-earliest-religious-poetry-of-india"
   - "https://fid4sa-repository.ub.uni-heidelberg.de/110/1/VedicCanon_1997.pdf"
@@ -632,6 +632,9 @@ fuentes:
   - "https://84000.co/translation/7711a098-9c12-4bf6-aecf-0cae08f05026?main=open%3Atranslation%3Afc869b31-91ad-4f6d-9cb4-c8c0dbbeb8fe"
   - "https://scholar.84000.co/article/publishing-translations-from-the-tengyur"
   - "https://archive2.cbeta.org/cbreader/help/copyright_e.htm"
+  - "https://doi.org/10.1093/obo/9780199920082-0166"
+  - "https://idp.bl.uk/collection/51FDAEAFB4A24E2E9981692A98130BC8/"
+  - "https://academic.oup.com/edited-volume/61799/chapter-abstract/546285487"
 ---
 
 # Textos sagrados del mundo comparados
@@ -1430,6 +1433,10 @@ En el [[navayana|budismo navayana]], *The Buddha and His Dhamma*, publicado pós
 
 La literatura del [[mahayana|Mahāyāna]] incluye familias de sutras como Prajñāpāramitā, el Loto, Avataṃsaka y los vinculados a las tierras de buda. Sus historias textuales no equivalen a una nueva colección única promulgada en un acto fundacional. Los tratados de Madhyamaka y Yogācāra y las traducciones a lenguas como el chino y tibetano constituyen otros niveles de transmisión. Las ediciones del canon chino incorporan además vinayas, discursos tempranos y obras no exclusivamente mahayana; el Kangyur y el Tengyur tibetanos distinguen escrituras y tratados. Se debe distinguir la atribución religiosa de un texto al Buda de la datación de sus testimonios escritos y traducciones. [615, 616, 617, 618, 619]
 
+### Budismo chino: traducciones y ediciones del Tripiṭaka
+
+La recepción del [[budismo-chino|budismo chino]] desarrolló proyectos de traducción desde el siglo II, asociados más tarde con figuras como Kumārajīva y Xuanzang. El canon chino conserva textos de diferentes procedencias, incluidos vinayas, sutras tempranos y mahayana, tratados y obras elaboradas en China. Sus ediciones y catálogos no son idénticos. El impreso del Sutra del Diamante de Dunhuang, que conserva una traducción vinculada a Kumārajīva y una fecha de producción de 868, ilustra la distinción entre composición de una obra, traducción y fabricación de una copia. CBETA facilita la consulta de diferentes ediciones y sus referencias. [620, 619, 621, 622]
+
 ## Fuentes
 
 - UNESCO. [Tradition of Vedic chanting](https://ich.unesco.org/en/RL/vedic-chanting-00062).
@@ -2104,3 +2111,9 @@ La literatura del [[mahayana|Mahāyāna]] incluye familias de sutras como Prajñ
 618. [84000, Publishing Translations from the Tengyur](https://scholar.84000.co/article/publishing-translations-from-the-tengyur).
 
 619. [CBETA, Chinese Electronic Tripiṭaka Collection](https://archive2.cbeta.org/cbreader/help/copyright_e.htm).
+
+620. [Christoph Anderl, Bart Dessein y Ann Heirman, Buddhism, Oxford Bibliographies in Chinese Studies](https://doi.org/10.1093/obo/9780199920082-0166).
+
+621. [British Library, International Dunhuang Programme, copia del Sutra del Diamante, Or.8210/P.2](https://idp.bl.uk/collection/51FDAEAFB4A24E2E9981692A98130BC8/).
+
+622. [Oxford Research Encyclopedia of Asian History, Chinese Buddhist Travelers: Faxian, Xuanzang, and Yijing](https://academic.oup.com/edited-volume/61799/chapter-abstract/546285487).

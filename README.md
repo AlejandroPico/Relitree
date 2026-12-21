@@ -1,5 +1,9 @@
 # Relitree
 
+**Versión 1.8.106**
+
+E45.4b: Budismo chino completado (10.147 palabras de cuerpo, 18 figuras: 6 fotografías/reproducciones acreditadas reutilizadas y 12 esquemas originales; 30 fuentes). E45 alcanza ocho de doce entradas completas; quedan cuatro. Revisión acumulativa de E01 (05, 06, 07, 08, 09 y 10) y de Budismo y Budismo mahayana. Se distinguen las tradiciones han del conjunto de budistas de China, los proyectos de traducción, las escuelas y los linajes de ordenación, y las medidas de afiliación formal y creencia en las encuestas de 2018. Se enlazan nuevas fichas documentales institucionales del Metropolitan Museum, British Library y UNESCO, sin incorporar archivos fotográficos nuevos por falta de conexión de descarga. Se conserva el pendiente específico de fotografía documental de E40.1. Siguiente: Budismo de la Tierra Pura (E45.5a).
+
 **Versión 1.8.105**
 
 E45.4a: Budismo mahayana completado (10.216 palabras de cuerpo, 21 figuras: 9 fotografías/reproducciones acreditadas reutilizadas y 12 esquemas originales; 30 fuentes). E45 alcanza siete de doce entradas completas; quedan cinco. Revisión acumulativa de E01 (05, 06, 07, 08, 09 y 10) y de Budismo, Escuelas budistas tempranas, Sarvastivada y Budismo de Gandhara. Se distinguen las evidencias de los orígenes, el camino del bodhisattva, las familias textuales, Madhyamaka, Yogācāra, los linajes de ordenación y las formas regionales. Se contextualizan las cifras de población budista agregada sin atribuirlas a Mahayana. Se enlazan nuevas fichas documentales institucionales del Metropolitan Museum, sin incorporar archivos fotográficos nuevos por falta de conexión de descarga. Se conserva el pendiente específico de fotografía documental de E40.1. Siguiente: Budismo chino (E45.4b).

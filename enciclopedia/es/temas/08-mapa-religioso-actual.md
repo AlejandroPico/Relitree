@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 9494
+palabras: 9584
 fuentes:
   - "https://www.pewresearch.org/religion/2025/06/09/hindu-population-change/"
   - "https://pluralism.org/hinduism"
@@ -1344,6 +1344,10 @@ Para contextualizar la implantación del [[navayana|budismo navayana]], el censo
 ### Mahayana, identidad y mediciones de Asia oriental
 
 Pew Research Center estimó en su informe de 2025 aproximadamente 343 millones de budistas en el mundo en 2010 y 324 millones en 2020, incluyendo todas las ramas. Las cifras no son estimaciones exclusivas de [[mahayana|Mahayana]]. Las encuestas de Asia oriental muestran la importancia de distinguir la identificación religiosa declarada de la participación en ceremonias y otras prácticas. Se mantienen los agregados y las estimaciones alternativas con sus respectivos métodos, sin distribuir automáticamente los totales nacionales entre escuelas. [548, 584, 551]
+
+### China: afiliación formal y creencia en figuras budistas
+
+Para contextualizar el [[budismo-chino|budismo chino]], Pew Research Center distingue dos medidas de encuestas de 2018: la CGSS situaba la identificación formal budista en aproximadamente el 4 % de adultos chinos (42 millones), mientras la CFPS registraba la creencia en el Buda o un bodhisattva en alrededor del 33 % (362 millones de adultos). Las cifras no son sumables, no corresponden a una misma definición de afiliación ni desglosan las escuelas han, tibetanas o Theravāda. Se mantienen los distintos criterios de estimación, sin convertir la categoría más amplia en un recuento confesional exclusivo. [552]
 
 ## Fuentes
 
