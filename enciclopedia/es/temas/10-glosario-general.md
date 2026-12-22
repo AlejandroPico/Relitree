@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 10740
+palabras: 10787
 fuentes:
   - "https://fid4sa-repository.ub.uni-heidelberg.de/110/1/VedicCanon_1997.pdf"
   - "https://vedicheritage.gov.in/introduction/"
@@ -718,6 +718,7 @@ fuentes:
   - "https://www.sotozen.com/eng/"
   - "https://www.metmuseum.org/fr/essays/zen-buddhism"
   - "https://plato.stanford.edu/entries/buddhism-tiantai/"
+  - "https://uhpress.hawaii.edu/title/saicho-the-establishment-of-the-japanese-tendai-school/"
 ---
 
 # Glosario general
@@ -1673,6 +1674,11 @@ Sấm Giảng Thi Văn: corpus de enseñanzas y composiciones poéticas atribuid
 
 **Zhiguan**: calma y contemplación. **Yixin sanguan**: contemplación de las tres verdades en una mente. **Yinian sanqian**: tres mil ámbitos en un instante de pensamiento; fórmula sobre la mutua inclusión de los estados, no número de universos físicos. **Panjiao**: clasificación de enseñanzas. Véase [[tiantai|Tiantai]].
 
+
+### Vocabulario Tendai
+
+**Shikan**: calma y contemplación, correspondiente al zhiguan chino. **Taimitsu**: esoterismo Tendai, distinguido del Tōmitsu de Shingon. **Hongaku**: despertar original, noción históricamente interpretada de distintas maneras. **Sanmon y Jimon**: linajes asociados a Hiei y Onjō-ji. **Honji suijaku**: marco de interpretación de las presencias locales como manifestaciones. Véase [[tendai|Tendai]].
+
 ## Fuentes
 
 - Relitree. [Guía para agentes y colaboradores](https://github.com/AlejandroPico/Relitree/blob/main/agentes.md).
@@ -2469,3 +2475,4 @@ Sấm Giảng Thi Văn: corpus de enseñanzas y composiciones poéticas atribuid
 
 698. [The Metropolitan Museum of Art, Zen Buddhism, ensayo de historia del arte](https://www.metmuseum.org/fr/essays/zen-buddhism)
 699. [Brook Ziporyn, Tiantai Buddhism, Stanford Encyclopedia of Philosophy](https://plato.stanford.edu/entries/buddhism-tiantai/).
+700. [Paul Groner, Saichō: The Establishment of the Japanese Tendai School](https://uhpress.hawaii.edu/title/saicho-the-establishment-of-the-japanese-tendai-school/).

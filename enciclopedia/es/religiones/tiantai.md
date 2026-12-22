@@ -1,7 +1,7 @@
 ---
 estado: completo
 fase: E46
-palabras: 10425
+palabras: 10481
 ficha_resumen: "Tradición budista china sistematizada por Zhiyi en el siglo VI, centrada en el Sutra del Loto, las tres verdades y la calma y contemplación; antecedente del Tendai japonés y transmitida asimismo a Corea."
 fuentes:
   - "https://plato.stanford.edu/entries/buddhism-tiantai/"
@@ -21,6 +21,7 @@ fuentes:
   - "https://commons.wikimedia.org/wiki/File:Lotus_Sutra_Or.8210_S.1058.jpg"
   - "https://commons.wikimedia.org/wiki/File:Guoqingsi001r.jpg"
   - "https://commons.wikimedia.org/wiki/File:Tiantai_Guoqing_Temple_(One_of_the_Seven_Buddha_Pagoda).jpg"
+  - "https://uhpress.hawaii.edu/title/saicho-the-establishment-of-the-japanese-tendai-school/"
 ---
 # Tiantai
 
@@ -442,6 +443,11 @@ La influencia histórica del sistema de Zhiyi es reconocible en la literatura, l
 
 Tiantai proporciona una perspectiva para comprender el desarrollo del mahayana que evita reducirlo a una enumeración de sutras inconexos. Su doctrina propone interpretar el sentido de los diferentes modos de enseñanza, reconocer las relaciones entre los fenómenos y vincular el aprendizaje con la transformación religiosa. Los desacuerdos de los comentadores, las renovaciones posteriores y la transmisión internacional muestran que esa tradición no quedó fijada en el siglo VI. El lector puede continuar en las fichas de [[mahayana|Mahayana]], [[tierra-pura|Tierra Pura]], [[tendai|Tendai]], [[chan|Chan]] y [[jodo|Jōdo-shū y Jōdo Shinshū]], conservando en cada caso su especificidad histórica.
 
+
+### Tendai como recepción japonesa diferenciada
+
+La constitución institucional de [[tendai|Tendai]] se vinculó al viaje de Saichō a China (804–805) y al reconocimiento cortesano de 806. La plataforma independiente de ordenación Mahāyāna fue autorizada en 822. Ennin, Enchin y Annen ampliaron sus transmisiones; el esoterismo Taimitsu, las ramificaciones Sanmon y Jimon y el culto Sannō en Hie requieren un tratamiento independiente.
+
 ## Fuentes
 
 1. [Brook Ziporyn, Tiantai Buddhism, Stanford Encyclopedia of Philosophy](https://plato.stanford.edu/entries/buddhism-tiantai/).
@@ -464,3 +470,4 @@ Tiantai proporciona una perspectiva para comprender el desarrollo del mahayana q
 18. [Fragmento del Sutra del Loto, British Library, Or.8210/S.1058](https://commons.wikimedia.org/wiki/File:Lotus_Sutra_Or.8210_S.1058.jpg).
 19. [Joshtinho, templo Guoqing, 2006, registro de procedencia y licencia](https://commons.wikimedia.org/wiki/File:Guoqingsi001r.jpg).
 20. [Tokiwa Daijō, pagoda de Guoqing, 1922, registro de procedencia y licencia](https://commons.wikimedia.org/wiki/File:Tiantai_Guoqing_Temple_(One_of_the_Seven_Buddha_Pagoda).jpg).
+21. [Paul Groner, Saichō: The Establishment of the Japanese Tendai School](https://uhpress.hawaii.edu/title/saicho-the-establishment-of-the-japanese-tendai-school/).

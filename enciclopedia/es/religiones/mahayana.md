@@ -1,7 +1,7 @@
 ---
 estado: completo
 fase: E45
-palabras: 10840
+palabras: 10884
 ficha_resumen: {"Ámbito":"India histórica, Asia oriental, Himalaya y redes internacionales","Cronología":"Documentación desde los primeros siglos de nuestra era","Tipo":"Familia de tradiciones budistas","Ideal":"Camino del bodhisattva y aspiración a la budeidad","Textos":"Sutras mahayana, tratados y comentarios","Filosofías":"Madhyamaka, Yogācāra y desarrollos regionales","Demografía":"Sin recuento universal desglosado por escuela"}
 fuentes:
   - "https://doi.org/10.1093/obo/9780195393521-0145"
@@ -59,6 +59,7 @@ fuentes:
   - "https://www.mods.go.kr/boardDownload.es?bid=203&list_no=448072&seq=1#page=46"
   - "https://uhpress.hawaii.edu/title/the-scriptures-of-won-buddhism-a-translation-of-wonbulgyo-kyojon-with-introduction/"
   - "https://onlinelibrary.wiley.com/doi/10.1111/j.1540-6253.1988.tb00606.x"
+  - "https://uhpress.hawaii.edu/title/saicho-the-establishment-of-the-japanese-tendai-school/"
 ---
 # Budismo mahayana
 
@@ -494,6 +495,11 @@ La tradición [[hoa-hao|Hòa Hảo]] se vincula a la historia devocional y refor
 
 [[tiantai|Tiantai]] comprende la diversidad de discursos como medios adaptados a diferentes capacidades. El esquema de los cinco periodos y las ocho enseñanzas pertenece a la historia de la exégesis china, no a una datación independiente de la redacción de los sutras. Su relación con el Loto y Madhyamaka permite comparar distintas formas de interpretar la vacuidad.
 
+
+### Tendai y la recepción del Vehículo Único
+
+[[tendai|Tendai]] integra la interpretación del Loto y la aspiración universal a la budeidad con preceptos, contemplación y repertorios esotéricos. El reconocimiento de la escuela en 806, los debates con Hossō y el desarrollo del hongaku en la Edad Media muestran una trayectoria institucional propia.
+
 ## Fuentes
 
 1. [David Drewes, Early Mahayana, Oxford Bibliographies in Buddhism](https://doi.org/10.1093/obo/9780195393521-0145).
@@ -605,3 +611,4 @@ La tradición [[hoa-hao|Hòa Hảo]] se vincula a la historia devocional y refor
 54. [Bongkil Chung, The Scriptures of Won Buddhism: A Translation of Wonbulgyo kyojon with Introduction, University of Hawaiʻi Press](https://uhpress.hawaii.edu/title/the-scriptures-of-won-buddhism-a-translation-of-wonbulgyo-kyojon-with-introduction/).
 
 55. [Bongkil Chung, Won Buddhism: A Synthesis of the Moral Systems of Confucianism and Buddhism](https://onlinelibrary.wiley.com/doi/10.1111/j.1540-6253.1988.tb00606.x).
+56. [Paul Groner, Saichō: The Establishment of the Japanese Tendai School](https://uhpress.hawaii.edu/title/saicho-the-establishment-of-the-japanese-tendai-school/).

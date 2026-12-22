@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 10190
+palabras: 10228
 fuentes:
   - "https://books.google.com/books?vid=ISBN0521438780"
   - "https://academic.oup.com/book/36659"
@@ -542,6 +542,7 @@ fuentes:
   - "https://wondharmacenter.org/spiritual-thanksgiving-service-2/"
   - "https://www.sotozen.com/eng/"
   - "https://plato.stanford.edu/entries/buddhism-tiantai/"
+  - "https://uhpress.hawaii.edu/title/saicho-the-establishment-of-the-japanese-tendai-school/"
 ---
 
 # Calendarios y festividades del mundo
@@ -1361,6 +1362,11 @@ En templos japoneses de [[zen|Zen]], *Hana Matsuri* o *Kanbutsue* se observa gen
 
 En las comunidades de [[tiantai|Tiantai]] se combinan observancias del calendario budista chino, conmemoraciones locales y liturgias vinculadas al Loto. Los cuatro samādhis clasifican repertorios históricos de contemplación, no cuatro fiestas ni un calendario uniforme de laicos y monjes.
 
+
+### Tendai: el Sange-e
+
+La escuela [[tendai|Tendai]] conmemora a Saichō mediante el Sange-e, tradicionalmente el 4 de junio. El calendario institucional incluye también fechas del ciclo budista japonés como Hana Matsuri y Obon; conviene distinguir fechas premodernas, aniversarios contemporáneos y observancias locales.
+
 ## Fuentes
 
 - U.S. Naval Observatory. [Introduction to Calendars](https://aa.usno.navy.mil/faq/calendars).
@@ -1959,3 +1965,4 @@ En las comunidades de [[tiantai|Tiantai]] se combinan observancias del calendari
 
 530. [Sōtō Zen, portal institucional, observancias anuales y práctica](https://www.sotozen.com/eng/)
 531. [Brook Ziporyn, Tiantai Buddhism, Stanford Encyclopedia of Philosophy](https://plato.stanford.edu/entries/buddhism-tiantai/).
+532. [Paul Groner, Saichō: The Establishment of the Japanese Tendai School](https://uhpress.hawaii.edu/title/saicho-the-establishment-of-the-japanese-tendai-school/).

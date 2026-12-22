@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 10798
+palabras: 10858
 fuentes:
   - "https://fid4sa-repository.ub.uni-heidelberg.de/110/1/VedicCanon_1997.pdf"
   - "https://ich.unesco.org/en/RL/vedic-chanting-00062"
@@ -772,6 +772,7 @@ fuentes:
   - "https://www.mdpi.com/2077-1444/14/5/637"
   - "https://uhpress.hawaii.edu/title/soto-zen-in-medieval-japan/"
   - "https://plato.stanford.edu/entries/buddhism-tiantai/"
+  - "https://uhpress.hawaii.edu/title/saicho-the-establishment-of-the-japanese-tendai-school/"
 ---
 
 # Historia del estudio de las religiones
@@ -1596,6 +1597,11 @@ El estudio de [[won|Won]] contextualiza la actividad de Sotaesan durante el peri
 ### Tiantai: formación y transmisión de un sistema
 
 La historiografía de [[tiantai|Tiantai]] distingue las genealogías retrospectivas de transmisión doctrinal, la actividad de Zhiyi durante el siglo VI y la conservación de sus lecciones por Guanding. La elección de 575 en el árbol se refiere a su retiro en la montaña, no a una ceremonia de fundación; las recuperaciones textuales de Song y los contactos con Corea revelan una historia posterior compleja.
+
+
+### Tendai: reconocimiento y ordenación
+
+En [[tendai|Tendai]], 806 señala el reconocimiento de la escuela bajo el sistema de cupos de formación, mientras que la plataforma independiente de preceptos Mahāyāna se autorizó en 822 tras la muerte de Saichō. Los documentos de Ennin y Enchin, las controversias rituales, las redes de Hiei y la posterior relación con las escuelas de Kamakura explican etapas distintas del proceso.
 
 ## Fuentes
 
@@ -2454,3 +2460,4 @@ La historiografía de [[tiantai|Tiantai]] distingue las genealogías retrospecti
 
 754. Duncan Ryūken Williams, The Other Side of Zen: A Social History of Sōtō Zen Buddhism in Tokugawa Japan, Princeton University Press, 2005.
 755. [Brook Ziporyn, Tiantai Buddhism, Stanford Encyclopedia of Philosophy](https://plato.stanford.edu/entries/buddhism-tiantai/).
+756. [Paul Groner, Saichō: The Establishment of the Japanese Tendai School](https://uhpress.hawaii.edu/title/saicho-the-establishment-of-the-japanese-tendai-school/).

@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 10699
+palabras: 10748
 fuentes:
   - "https://academic.oup.com/book/50014/chapter-abstract/422709244"
   - "https://gretil.sub.uni-goettingen.de/gretil.htm"
@@ -615,6 +615,7 @@ fuentes:
   - "https://commons.wikimedia.org/wiki/File:EnsoZen.png"
   - "https://commons.wikimedia.org/wiki/File:Enso.svg"
   - "https://plato.stanford.edu/entries/buddhism-tiantai/"
+  - "https://uhpress.hawaii.edu/title/saicho-the-establishment-of-the-japanese-tendai-school/"
 ---
 
 # Simbología religiosa comparada
@@ -1426,6 +1427,11 @@ El símbolo central del [[won|budismo won]] es el Il-Won-Sang, círculo que repr
 
 El loto posee una función literaria e iconográfica en [[tiantai|Tiantai]], pero también está presente en numerosas tradiciones budistas. El templo Guoqing y sus pagodas constituyen referencias patrimoniales concretas; una imagen budista genérica no debe presentarse como emblema exclusivo de la escuela.
 
+
+### Tendai: patrimonio de Hiei
+
+En [[tendai|Tendai]], la imagen de Yakushi y la lámpara del Konpon Chūdō de Enryaku-ji se relacionan con el recuerdo de Saichō. Las representaciones de mandalas, budas y kami, incluidas las vinculadas con Sannō, expresan repertorios compartidos y relaciones históricas. No constituyen un único símbolo exclusivo de toda la escuela.
+
 ## Fuentes
 
 - The Metropolitan Museum of Art. [The Art of South and Southeast Asia: A Resource for Educators](https://resources.metmuseum.org/resources/metpublications/pdf/The_Art_of_South_and_Southeast_Asia_A_Resource_for_Educators.pdf). Apartados de iconografía budista.
@@ -2113,3 +2119,4 @@ El loto posee una función literaria e iconográfica en [[tiantai|Tiantai]], per
 
 602. [The Metropolitan Museum of Art, Fūgai Ekun, Portrait of Daruma](https://www.metmuseum.org/art/collection/search/78147)
 603. [Brook Ziporyn, Tiantai Buddhism, Stanford Encyclopedia of Philosophy](https://plato.stanford.edu/entries/buddhism-tiantai/).
+604. [Paul Groner, Saichō: The Establishment of the Japanese Tendai School](https://uhpress.hawaii.edu/title/saicho-the-establishment-of-the-japanese-tendai-school/).

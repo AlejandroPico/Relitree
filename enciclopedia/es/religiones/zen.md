@@ -1,7 +1,7 @@
 ---
 estado: completo
 fase: E46
-palabras: 10214
+palabras: 10265
 ficha_resumen: {"Nombre":"Zen (禪; en grafía japonesa moderna, 禅)","Familia":"Budismo mahayana; recepción japonesa del Chan","Hito en el atlas":"1191, regreso de Eisai de China; hubo contactos anteriores","Escuelas":"Rinzai, Sōtō y Ōbaku; diversas ramas y redes de templos","Prácticas":"Zazen, estudio de casos, preceptos, liturgia y servicio comunitario","Textos":"Sutras mahayana, colecciones de casos, escritos de maestros y reglas monásticas","Lugares":"Kennin-ji, Eihei-ji, Sōji-ji, Manpuku-ji y otros centros","Demografía":"Sin una cifra única comparable de practicantes; distinguir registros de templos, hogares y encuestas"}
 fuentes:
   - "https://plato.stanford.edu/entries/japanese-zen/"
@@ -40,6 +40,7 @@ fuentes:
   - "https://commons.wikimedia.org/wiki/File:EnsoZen.png"
   - "https://zen-branding.komazawa-u.ac.jp/en/contents/1561/"
   - "https://www.sfzc.org/"
+  - "https://uhpress.hawaii.edu/title/saicho-the-establishment-of-the-japanese-tendai-school/"
 ---
 # Zen
 
@@ -386,6 +387,11 @@ En el estudio del siglo XX, una presentación del Zen basada en experiencias per
 
 La relación entre fuente y práctica se aprecia también durante una visita. En la sala de un museo, un rollo con un retrato permite leer de cerca una dedicatoria, pero la posición original del rollo en un rito dependía del calendario y de las personas que podían entrar en la sala. El archivo, los manuales y la procedencia de la pieza permiten reconstruir parte de ese uso. A la inversa, el objeto aporta información sobre materiales, escala y modos de colgarlo que tal vez falten en el reglamento. Contar con ambos testimonios transforma una asociación estética general en una descripción comprobable de quién hizo qué, dónde y con qué finalidad. [8, 10, 17, 24]
 
+
+### Tendai y los antecedentes de los linajes Zen japoneses
+
+[[tendai|Tendai]] constituye un medio importante para estudiar los itinerarios formativos de Eisai y Dōgen. La recepción de Chan y las variadas prácticas existentes en Japón no se reducen a un único linaje de Hiei, y el shikan de Tiantai/Tendai no es idéntico a las prácticas de las escuelas Zen posteriores.
+
 ## Fuentes
 
 1. Shigenori Nagatomo, [*Japanese Zen Buddhist Philosophy*](https://plato.stanford.edu/entries/japanese-zen/), Stanford Encyclopedia of Philosophy.
@@ -459,3 +465,4 @@ La relación entre fuente y práctica se aprecia también durante una visita. En
 35. Universidad de Komazawa, [*The History of Zen: Discovering the Roots of Sōtō Zen*](https://zen-branding.komazawa-u.ac.jp/en/contents/1561/), material de divulgación universitaria.
 
 36. San Francisco Zen Center, [portal institucional](https://www.sfzc.org/), historia de la comunidad y documentación sobre conducta ética.
+37. [Paul Groner, Saichō: The Establishment of the Japanese Tendai School](https://uhpress.hawaii.edu/title/saicho-the-establishment-of-the-japanese-tendai-school/).

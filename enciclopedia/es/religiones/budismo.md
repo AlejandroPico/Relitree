@@ -1,7 +1,7 @@
 ---
 estado: completo
 fase: E42
-palabras: 18643
+palabras: 18683
 titulo_indice: Budismo
 ficha_resumen: {"Cronología":"Desde aproximadamente 450 a. C.; actividad de Gautama","Origen":"Norte del subcontinente indio; medio shramánico","Enseñanzas":"Cuatro nobles verdades, sendero óctuple, karma, no-yo y liberación","Textos":"Canon pali, colecciones chinas y tibetanas, sutras y tratados","Tradiciones":"Theravada, mahayana y vajrayana; linajes y escuelas diversos","Comunidades":"Sangha monástica y laica; redes internacionales","Población":"324 millones de afiliados estimados en 2020 (Pew, 2025)"}
 fuentes:
@@ -134,6 +134,7 @@ fuentes:
   - "https://www.mods.go.kr/boardDownload.es?bid=203&list_no=448072&seq=1#page=46"
   - "https://uhpress.hawaii.edu/title/the-scriptures-of-won-buddhism-a-translation-of-wonbulgyo-kyojon-with-introduction/"
   - "https://data.un.org/Data.aspx?d=POP&f=tableCode%3A28%3BcountryCode%3A410"
+  - "https://uhpress.hawaii.edu/title/saicho-the-establishment-of-the-japanese-tendai-school/"
 ---
 
 # Budismo
@@ -871,6 +872,11 @@ La recepción coreana de Chan durante Silla tardía dio lugar a las Nueve Monta�
 
 [[tiantai|Tiantai]] articula el Vehículo Único del Sutra del Loto, las tres verdades de vacuidad, provisionalidad y medio, y la disciplina de calma y contemplación. La tradición asociada con Zhiyi y Guanding desarrolló un lenguaje interpretativo que influyó en múltiples linajes de Asia oriental.
 
+
+### Tendai y la reforma de la ordenación japonesa
+
+[[tendai|Tendai]] actualiza en Japón el marco doctrinal Tiantai y articula diversas prácticas. Saichō defendió una ordenación fundada en los preceptos Mahāyāna; la autorización de 822 y el desarrollo de múltiples transmisiones posteriores transformaron la historia de la disciplina monástica japonesa.
+
 ## Fuentes
 
 1. [Rupert Gethin, The Foundations of Buddhism (Oxford, 1998), referencia bibliográfica Stanford](https://buddhiststudies.stanford.edu/book-3).
@@ -1066,3 +1072,4 @@ La recepción coreana de Chan durante Silla tardía dio lugar a las Nueve Monta�
 128. [Bongkil Chung, The Scriptures of Won Buddhism: A Translation of Wonbulgyo kyojon with Introduction, University of Hawaiʻi Press](https://uhpress.hawaii.edu/title/the-scriptures-of-won-buddhism-a-translation-of-wonbulgyo-kyojon-with-introduction/).
 
 129. [United Nations Statistics Division, Population by religion: Republic of Korea, censo de 2015](https://data.un.org/Data.aspx?d=POP&f=tableCode%3A28%3BcountryCode%3A410).
+130. [Paul Groner, Saichō: The Establishment of the Japanese Tendai School](https://uhpress.hawaii.edu/title/saicho-the-establishment-of-the-japanese-tendai-school/).

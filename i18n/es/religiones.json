@@ -1442,8 +1442,12 @@
  },
  "tendai": {
   "nombre": "Tendai",
-  "alias": [],
-  "resumen": "Versión japonesa del Tiantai, con sede en el monte Hiei."
+  "alias": [
+   "Tendai-shū",
+   "天台宗",
+   "Escuela Tendai"
+  ],
+  "resumen": "Escuela budista japonesa fundada por Saichō y reconocida en 806, heredera de Tiantai. Combina el Sutra del Loto, contemplación, preceptos del bodhisattva y esoterismo; su centro histórico es Enryaku-ji, en el monte Hiei."
  },
  "tengri": {
   "nombre": "Tengrismo",

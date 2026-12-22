@@ -1,7 +1,7 @@
 ---
 estado: completo
 fase: E45
-palabras: 10327
+palabras: 10376
 ficha_resumen: {"Ámbito":"Asia oriental, Himalaya y redes internacionales","Cronología":"Raíces indias antiguas; tradiciones chinas y japonesas posteriores","Tipo":"Familia de prácticas y tradiciones Mahāyāna","Figura":"Amitābha / Amitāyus","Meta":"Aspiración a Sukhāvatī y al despertar","Textos":"Sutras extenso, breve y de la contemplación; tratados y comentarios","Escuelas":"Jìngtǔ, Jōdo shū, Jōdo Shinshū, Ji shū y otras","Demografía":"Sin recuento universal por práctica o afiliación"}
 fuentes:
   - "https://doi.org/10.1093/obo/9780195393521-0132"
@@ -38,6 +38,7 @@ fuentes:
   - "https://doi.org/10.1093/oxfordhb/9780199362387.013.11"
   - "https://uhpress.hawaii.edu/title/the-buddha-side-gender-power-and-buddhist-practice-in-vietnam/"
   - "https://plato.stanford.edu/entries/buddhism-tiantai/"
+  - "https://uhpress.hawaii.edu/title/saicho-the-establishment-of-the-japanese-tendai-school/"
 ---
 # Budismo de la Tierra Pura
 
@@ -480,6 +481,11 @@ En el budismo vietnamita, niệm Phật puede remitir de manera particular al re
 
 La contemplación de buda y determinadas prácticas de arrepentimiento y recitación forman parte de los repertorios de [[tiantai|Tiantai]], sin convertir la escuela en una rama de una sola institución de la Tierra Pura. Estas interacciones ayudan a comprender la posterior integración de prácticas en Tendai.
 
+
+### Tendai, Genshin y Tierra Pura
+
+Dentro de [[tendai|Tendai]], la obra Ōjōyōshū de Genshin (985) desarrolló una organización de textos sobre el nacimiento en la Tierra Pura y el nembutsu. Hōnen y Shinran se formaron en Hiei y establecieron corrientes con doctrinas y organizaciones propias; su genealogía de aprendizaje no debe confundirse con dependencia administrativa.
+
 ## Fuentes
 
 1. [Jeff Wilson, Pure Land Sūtras, Oxford Bibliographies in Buddhism](https://doi.org/10.1093/obo/9780195393521-0132).
@@ -548,3 +554,4 @@ La contemplación de buda y determinadas prácticas de arrepentimiento y recitac
 
 33. [Alexander Soucy. The Buddha Side: Gender, Power, and Buddhist Practice in Vietnam. University of Hawai‘i Press, 2012](https://uhpress.hawaii.edu/title/the-buddha-side-gender-power-and-buddhist-practice-in-vietnam/).
 34. [Brook Ziporyn, Tiantai Buddhism, Stanford Encyclopedia of Philosophy](https://plato.stanford.edu/entries/buddhism-tiantai/).
+35. [Paul Groner, Saichō: The Establishment of the Japanese Tendai School](https://uhpress.hawaii.edu/title/saicho-the-establishment-of-the-japanese-tendai-school/).

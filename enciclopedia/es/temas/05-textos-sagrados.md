@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 11241
+palabras: 11298
 fuentes:
   - "https://obnb.uk/p16707532-the-rigveda-the-earliest-religious-poetry-of-india"
   - "https://fid4sa-repository.ub.uni-heidelberg.de/110/1/VedicCanon_1997.pdf"
@@ -665,6 +665,7 @@ fuentes:
   - "https://mitpressbookstore.mit.edu/book/9781438440231"
   - "https://www.bdkamerica.org/product/shobogenzo-the-true-dharma-eye-treasury-volume-i/"
   - "https://plato.stanford.edu/entries/buddhism-tiantai/"
+  - "https://uhpress.hawaii.edu/title/saicho-the-establishment-of-the-japanese-tendai-school/"
 ---
 
 # Textos sagrados del mundo comparados
@@ -1510,6 +1511,11 @@ En [[seon|Seon]] la enseñanza directa de la mente coexiste con una extensa cult
 
 La escuela [[tiantai|Tiantai]] distingue el Sutra del Loto de los comentarios de Zhiyi y su conservación editorial por Guanding. El Fahua xuanyi organiza los significados doctrinales, el Fahua wenju comenta los pasajes y el Mohe zhiguan integra la calma y la contemplación. Conviene distinguir las escrituras canónicas y sus comentarios, así como la trilogía litúrgica del Loto (Significados infinitos, Loto y Contemplación de Samantabhadra).
 
+
+### Tendai: textos y transmisión japonesa
+
+[[tendai|Tendai]] hereda el Sutra del Loto y los comentarios de Zhiyi. Las normas Sange gakushō shiki y el Kenkairon de Saichō documentan el debate de ordenación; el diario de Ennin y los escritos de Annen muestran una tradición en transformación. El Ōjōyōshū de Genshin constituye una referencia histórica para estudiar la devoción a Amida dentro de Tendai.
+
 ## Fuentes
 
 - UNESCO. [Tradition of Vedic chanting](https://ich.unesco.org/en/RL/vedic-chanting-00062).
@@ -2249,3 +2255,4 @@ La escuela [[tiantai|Tiantai]] distingue el Sutra del Loto de los comentarios de
 
 651. [Dōgen, Shōbōgenzō: The True Dharma-Eye Treasury, vol. I, BDK America](https://www.bdkamerica.org/product/shobogenzo-the-true-dharma-eye-treasury-volume-i/)
 652. [Brook Ziporyn, Tiantai Buddhism, Stanford Encyclopedia of Philosophy](https://plato.stanford.edu/entries/buddhism-tiantai/).
+653. [Paul Groner, Saichō: The Establishment of the Japanese Tendai School](https://uhpress.hawaii.edu/title/saicho-the-establishment-of-the-japanese-tendai-school/).

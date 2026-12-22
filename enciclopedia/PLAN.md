@@ -950,7 +950,7 @@ Las primeras entregas cubren los movimientos judíos modernos. Los Saduceos se s
 
 ## Fase E46 · Budismo y jainismo · tradiciones (3/5)
 
-**Estado parcial.** Diez de doce entradas completas. Quedan dos pendientes.
+**Estado parcial.** Once de doce entradas completas. Queda una pendiente.
 
 **Entrega 46.1a.** Relitree 1.8.111. E46.1a: Bửu Sơn Kỳ Hương completado (10.891 palabras de cuerpo, 14 figuras: 2 reproducciones acreditadas reutilizadas como contexto comparativo y 12 esquemas originales; 21 fuentes). E46 alcanza una de doce entradas completas; quedan once. Revisión acumulativa de E01 (05, 06, 07, 08, 09 y 10), Budismo, Budismo mahayana y Budismo vietnamita (thiền). Se distinguen la fundación de 1849, las cuatro gratitudes, Hội Long Hoa, la diversidad de tradiciones del delta y el dato administrativo de diciembre de 2021, sin sumar las poblaciones de corrientes relacionadas. Las fuentes patrimoniales y documentales nuevas se enlazan; no se incorporan archivos fotográficos nuevos. Se conserva el pendiente específico de fotografía documental de E40.1. Siguiente: Hòa Hảo (E46.1b).
 
@@ -968,6 +968,8 @@ Las primeras entregas cubren los movimientos judíos modernos. Los Saduceos se s
 
 **Entrega 46.5b.** Relitree 1.8.122. E46.5b completa Tiantai con 10.425 palabras de cuerpo, 13 figuras (dos fotografías nuevas acreditadas, una reutilizada y diez esquemas originales) y 20 referencias. Se estudian Zhiyi, Guanding, el Sutra del Loto, las tres verdades, los tres mil ámbitos, las cinco etapas, las ocho enseñanzas, los cuatro samādhis, la recuperación Song y las transmisiones a Corea y Japón. Se conserva 575 como referencia histórica del retiro de Zhiyi en Tiantai y se mantiene desconocida la demografía. Revisión acumulativa de E01 (05–10), Budismo, Mahayana, Budismo chino, Chan y Tierra Pura. E46: diez de doce entradas; quedan dos. Siguiente: Tendai (E46.6a).
 
+**Entrega 46.6a.** Relitree 1.8.123. E46.6a completa Tendai con 10.185 palabras de cuerpo, 13 figuras (una fotografía nueva acreditada, una reutilizada y once esquemas originales) y 25 referencias. Se estudian Saichō, la ordenación Mahāyāna, Ennin, Enchin, Annen, Sanmon y Jimon, Genshin, hongaku, Taimitsu, Hiei, Sannō y las reconstrucciones modernas. Se distingue 806 como reconocimiento administrativo de la escuela y 822 como aprobación de sus procedimientos de ordenación. Revisión acumulativa de E01 (05–10), Budismo, Mahayana, Tiantai, Tierra Pura y Zen. E46: once de doce entradas; queda una. Siguiente: Jōdo-shū y Jōdo Shinshū (E46.6b).
+
 - [x] [Bửu Sơn Kỳ Hương (`buu-son`)](es/religiones/buu-son.md) — 11.009 palabras de cuerpo, 2 reproducciones acreditadas reutilizadas, 12 esquemas originales y 23 fuentes (revisión E46.1b).
 - [x] [Hòa Hảo (`hoa-hao`)](es/religiones/hoa-hao.md) — 11.615 palabras de cuerpo, 2 reproducciones acreditadas reutilizadas, 12 esquemas originales y 27 fuentes.
 - [x] [Budismo coreano (seon) (`seon`)](es/religiones/seon.md) — 10.855 palabras de cuerpo, una fotografía acreditada reutilizada, 14 esquemas originales y 31 fuentes (revisión E46.2b).
@@ -982,7 +984,7 @@ Las primeras entregas cubren los movimientos judíos modernos. Los Saduceos se s
 - [x] [Xiantiandao (`xiantiandao`)](es/religiones/xiantiandao.md) — 10.463 palabras de cuerpo, dos fotografías patrimoniales nuevas, una reutilizada, nueve esquemas originales y 22 referencias.
 - [x] [Yiguandao (`yiguandao`)](es/religiones/yiguandao.md) — 10.493 palabras de cuerpo, cuatro fotografías nuevas acreditadas, ocho esquemas originales y 22 referencias.
 - [x] [Tiantai (`tiantai`)](es/religiones/tiantai.md) — 10.425 palabras de cuerpo, 13 figuras y 20 fuentes (revisión E46.5b).
-- [ ] [Tendai (`tendai`)](es/religiones/tendai.md) — pendiente de desarrollar (≥ 10.000 palabras de cuerpo).
+- [x] [Tendai (`tendai`)](es/religiones/tendai.md) — 10.185 palabras de cuerpo, 13 figuras y 25 fuentes (revisión E46.6a).
 - [ ] [Jōdo-shū y Jōdo Shinshū (`jodo`)](es/religiones/jodo.md) — pendiente de desarrollar (≥ 10.000 palabras de cuerpo).
 
 ## Fase E47 · Budismo y jainismo · tradiciones (4/5)
