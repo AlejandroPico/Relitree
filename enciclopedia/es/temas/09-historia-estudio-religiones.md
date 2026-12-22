@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 11054
+palabras: 11102
 fuentes:
   - "https://fid4sa-repository.ub.uni-heidelberg.de/110/1/VedicCanon_1997.pdf"
   - "https://ich.unesco.org/en/RL/vedic-chanting-00062"
@@ -775,6 +775,7 @@ fuentes:
   - "https://uhpress.hawaii.edu/title/saicho-the-establishment-of-the-japanese-tendai-school/"
   - "https://doi.org/10.1093/acrefore/9780199340378.013.575"
   - "https://www2.kokugakuin.ac.jp/ijcc/wp/cpjr/newreligions/komoto.html"
+  - "https://nirc.nanzan-u.ac.jp/journal/6/issue/148/article/880"
 ---
 
 # Historia del estudio de las religiones
@@ -1619,6 +1620,11 @@ La proclamación de 1253 en Seichō-ji constituye la fecha de [[nichiren|Nichire
 ### Reiyūkai y las asociaciones budistas japonesas
 
 Los antecedentes de [[reiyukai|Reiyūkai]] se sitúan en los círculos de seguidores del Loto de comienzos de los años veinte, con Kubo Kakutarō y Kotani Kimi como protagonistas de la institución, el volumen azul en 1928 y ceremonia formal en 1930. Las diferencias entre génesis y constitución explican el empleo de varias fechas en las fuentes. Risshō Kōsei Kai se independizó en 1938 y otras divisiones se produjeron en la posguerra.
+
+
+### Risshō Kōsei Kai y la reforma de 1958
+
+[[rissho|Risshō Kōsei Kai]] surgió el 5 de marzo de 1938 tras la separación de Reiyūkai. La crisis Yomiuri de 1956 y el fallecimiento de Naganuma en 1957 precedieron la Manifestación de la Verdad de 1958. La posterior cooperación interreligiosa se refleja en la asamblea de Kioto de 1970.
 
 ## Fuentes
 
@@ -2480,3 +2486,4 @@ Los antecedentes de [[reiyukai|Reiyūkai]] se sitúan en los círculos de seguid
 756. [Paul Groner, Saichō: The Establishment of the Japanese Tendai School](https://uhpress.hawaii.edu/title/saicho-the-establishment-of-the-japanese-tendai-school/).
 757. [Jacqueline I. Stone, Nichiren, Oxford Research Encyclopedia of Religion](https://doi.org/10.1093/acrefore/9780199340378.013.575).
 758. [Komoto Mitsugi, The Place of Ancestors in the New Religions: The Case of Reiyukai-Derived Groups, Kokugakuin University](https://www2.kokugakuin.ac.jp/ijcc/wp/cpjr/newreligions/komoto.html).
+759. [Attacks on the New Religions: Risshō Kōseikai and the Yomiuri Affair, Japanese Journal of Religious Studies](https://nirc.nanzan-u.ac.jp/journal/6/issue/148/article/880).

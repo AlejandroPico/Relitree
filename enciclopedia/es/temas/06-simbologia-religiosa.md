@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 10925
+palabras: 10967
 fuentes:
   - "https://academic.oup.com/book/50014/chapter-abstract/422709244"
   - "https://gretil.sub.uni-goettingen.de/gretil.htm"
@@ -619,6 +619,7 @@ fuentes:
   - "https://plato.stanford.edu/entries/japanese-pure-land/"
   - "https://nichirenlibrary.org/en/wnd-1/Content/39"
   - "https://www2.kokugakuin.ac.jp/ijcc/wp/cpjr/newreligions/komoto.html"
+  - "https://commons.wikimedia.org/wiki/File:Rissho_Kosei-kai_(principal_image_of_the_Great_Sacred_Hall).jpg"
 ---
 
 # Simbología religiosa comparada
@@ -1450,6 +1451,11 @@ Los mandalas del [[nichiren|budismo nichiren]] inscriben el título del Sutra de
 
 En [[reiyukai|Reiyūkai]] la memoria familiar bilateral se expresa mediante el sōkaimyō, nombre póstumo budista colectivo, además del recuerdo de fallecidos concretos. Los registros y las inscripciones tienen funciones rituales, no son logotipos universales. Miroku (Maitreya) y Śākyamuni aparecen en la denominación de centros, sin que estos motivos se reduzcan a una sola insignia institucional.
 
+
+### Imagen de Śākyamuni eterno en Risshō Kōsei Kai
+
+En [[rissho|Risshō Kōsei Kai]] la representación central de Śākyamuni eterno tiene función de honzon, objeto venerado. La imagen principal del Daiseidō no se identifica con un mandala caligráfico de Nichiren Shōshū. El loto pertenece al repertorio panbudista; no es un logotipo exclusivo.
+
 ## Fuentes
 
 - The Metropolitan Museum of Art. [The Art of South and Southeast Asia: A Resource for Educators](https://resources.metmuseum.org/resources/metpublications/pdf/The_Art_of_South_and_Southeast_Asia_A_Resource_for_Educators.pdf). Apartados de iconografía budista.
@@ -2141,3 +2147,4 @@ En [[reiyukai|Reiyūkai]] la memoria familiar bilateral se expresa mediante el s
 605. [Dennis Hirota, Japanese Pure Land Philosophy, Stanford Encyclopedia of Philosophy](https://plato.stanford.edu/entries/japanese-pure-land/).
 606. [Nichiren, Kanjin honzon shō, traducción de Nichiren Buddhism Library](https://nichirenlibrary.org/en/wnd-1/Content/39).
 607. [Komoto Mitsugi, The Place of Ancestors in the New Religions: The Case of Reiyukai-Derived Groups, Kokugakuin University](https://www2.kokugakuin.ac.jp/ijcc/wp/cpjr/newreligions/komoto.html).
+608. [Lombroso, imagen principal del Daiseidō, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Rissho_Kosei-kai_(principal_image_of_the_Great_Sacred_Hall).jpg).

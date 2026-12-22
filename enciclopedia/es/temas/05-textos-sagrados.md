@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 11485
+palabras: 11531
 fuentes:
   - "https://obnb.uk/p16707532-the-rigveda-the-earliest-religious-poetry-of-india"
   - "https://fid4sa-repository.ub.uni-heidelberg.de/110/1/VedicCanon_1997.pdf"
@@ -667,6 +667,7 @@ fuentes:
   - "https://plato.stanford.edu/entries/buddhism-tiantai/"
   - "https://uhpress.hawaii.edu/title/saicho-the-establishment-of-the-japanese-tendai-school/"
   - "https://media.reiyukai.jp/magazine/myreiyukai/invariant_precepts/2/export.pdf"
+  - "https://rk-world.org/shop/the-threefold-lotus-sutra-a-modern-translation-for-contemporary-readers"
 ---
 
 # Textos sagrados del mundo comparados
@@ -1532,6 +1533,11 @@ El [[nichiren|budismo nichiren]] ofrece un ejemplo de relectura de una escritura
 
 La asociación laica [[reiyukai|Reiyūkai]] preparó en 1928 el Aokyōkan o volumen azul. Selecciona pasajes de las escrituras del Loto y dispone cantos de transferencia de mérito y aspiración en un contexto de recuerdo de antepasados. Un manual litúrgico no constituye necesariamente una nueva escritura canónica: su estructura responde a los fines de una práctica religiosa concreta.
 
+
+### La triple escritura del Loto en Risshō Kōsei Kai
+
+[[rissho|Risshō Kōsei Kai]] estudia el Sutra de los Significados Innumerables, el Sutra del Loto y el Sutra de la Contemplación de Samantabhadra como conjunto. Distingue la escritura antigua, el comentario de Niwano y la selección litúrgica. La traducción inglesa conjunta de 1975 favoreció la formación internacional.
+
 ## Fuentes
 
 - UNESCO. [Tradition of Vedic chanting](https://ich.unesco.org/en/RL/vedic-chanting-00062).
@@ -2273,3 +2279,4 @@ La asociación laica [[reiyukai|Reiyūkai]] preparó en 1928 el Aokyōkan o volu
 652. [Brook Ziporyn, Tiantai Buddhism, Stanford Encyclopedia of Philosophy](https://plato.stanford.edu/entries/buddhism-tiantai/).
 653. [Paul Groner, Saichō: The Establishment of the Japanese Tendai School](https://uhpress.hawaii.edu/title/saicho-the-establishment-of-the-japanese-tendai-school/).
 654. [Reiyūkai, publicación sobre el volumen azul y la práctica](https://media.reiyukai.jp/magazine/myreiyukai/invariant_precepts/2/export.pdf).
+655. [The Threefold Lotus Sutra: A Modern Translation for Contemporary Readers, Kosei Publishing](https://rk-world.org/shop/the-threefold-lotus-sutra-a-modern-translation-for-contemporary-readers).

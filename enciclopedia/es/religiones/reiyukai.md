@@ -1,7 +1,7 @@
 ---
 estado: completo
 fase: E47
-palabras: 10842
+palabras: 10896
 ficha_resumen: {"Ámbito":"Japón y comunidades internacionales","Cronología":"1925: formación; 13 de julio de 1930: constitución formal","Fundadores":"Kubo Kakutarō y Kotani Kimi; participación de Kubo Yasukichi","Tipo":"Movimiento budista laico del Loto","Textos":"Sutra del Loto; Aokyōkan o volumen azul","Práctica":"Recitación, recuerdo bilateral de antepasados y reflexión","Centros":"Shakaden (Tokio) y Mirokusan (Shizuoka)","Demografía":"Sin agregado mundial comparable"}
 fuentes:
   - "https://www2.kokugakuin.ac.jp/ijcc/wp/cpjr/newreligions/komoto.html"
@@ -25,6 +25,7 @@ fuentes:
   - "https://commons.wikimedia.org/wiki/File:Reiyukai-Shakaden-01.jpg"
   - "https://commons.wikimedia.org/wiki/File:Mt._Miroku_Facilities.jpg"
   - "https://commons.wikimedia.org/wiki/File:Lotus_Sutra_Or.8210_S.1058.jpg"
+  - "https://rk-world.org/history"
 ---
 # Reiyūkai
 
@@ -399,6 +400,11 @@ Reconocer que varias organizaciones nacieron a partir de Reiyūkai permite prese
 
 Por último, las fuentes institucionales explican qué objetivos da el movimiento a su enseñanza; las monografías etnográficas permiten conocer cómo miembros de períodos y localidades concretos han realizado o interpretado la práctica; los documentos históricos muestran las circunstancias de su desarrollo y sus transformaciones. La relación crítica entre estos materiales hace posible comprender Reiyūkai desde la historia del budismo japonés y desde la historia social del mundo moderno, sin convertir la descripción de una creencia en una afirmación empírica que deba aceptarse para estudiar la religión.
 
+
+### Separación de 1938 y transformación doctrinal
+
+Niwano Nikkyō y Naganuma Myōkō fundaron [[rissho|Risshō Kōsei Kai]] el 5 de marzo de 1938. Retuvieron la memoria bilateral de antepasados y el Sutra del Loto, pero desarrollaron formas propias de veneración y hōza. La reforma de 1958 reforzó la exposición doctrinal budista; la posterior cooperación interreligiosa no se atribuye en bloque a Reiyūkai.
+
 ## Fuentes
 
 1. [Komoto Mitsugi, The Place of Ancestors in the New Religions: The Case of Reiyukai-Derived Groups, Kokugakuin University](https://www2.kokugakuin.ac.jp/ijcc/wp/cpjr/newreligions/komoto.html).
@@ -422,3 +428,4 @@ Por último, las fuentes institucionales explican qué objetivos da el movimient
 19. [Rs1421, Reiyukai Shakaden, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Reiyukai-Shakaden-01.jpg).
 20. [Souka Kinmei, Mt. Miroku Facilities, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Mt._Miroku_Facilities.jpg).
 21. [British Library, fragmento del Sutra del Loto, vía Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Lotus_Sutra_Or.8210_S.1058.jpg).
+22. [Rissho Kosei-kai, History, cronología institucional](https://rk-world.org/history).

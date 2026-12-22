@@ -1,7 +1,7 @@
 ---
 estado: completo
 fase: E45
-palabras: 11059
+palabras: 11108
 ficha_resumen: {"Ámbito":"India histórica, Asia oriental, Himalaya y redes internacionales","Cronología":"Documentación desde los primeros siglos de nuestra era","Tipo":"Familia de tradiciones budistas","Ideal":"Camino del bodhisattva y aspiración a la budeidad","Textos":"Sutras mahayana, tratados y comentarios","Filosofías":"Madhyamaka, Yogācāra y desarrollos regionales","Demografía":"Sin recuento universal desglosado por escuela"}
 fuentes:
   - "https://doi.org/10.1093/obo/9780195393521-0145"
@@ -62,6 +62,7 @@ fuentes:
   - "https://uhpress.hawaii.edu/title/saicho-the-establishment-of-the-japanese-tendai-school/"
   - "https://doi.org/10.1093/acrefore/9780199340378.013.575"
   - "https://media.reiyukai.jp/magazine/myreiyukai/invariant_precepts/2/export.pdf"
+  - "https://rk-world.org/lotus-sutra/"
 ---
 # Budismo mahayana
 
@@ -517,6 +518,11 @@ La reinterpretación medieval japonesa del Loto en [[nichiren|Nichiren]] privile
 
 [[reiyukai|Reiyūkai]] ilustra la recepción moderna del Sutra del Loto en un marco laico. Su volumen azul (1928) contiene selecciones de la triple escritura del Loto y cantos de dedicatoria y aspiración. El sōkaimyō permite expresar el recuerdo de los antepasados de las ramas materna y paterna. Estas prácticas reinterpretan materiales mahāyāna, sin caracterizar a todas las escuelas.
 
+
+### Bodhisattva y círculos del Dharma en Risshō Kōsei Kai
+
+[[rissho|Risshō Kōsei Kai]] es una recepción laica moderna del Sutra del Loto. La veneración del Buda eterno y el reconocimiento de la naturaleza de Buda conectan la escritura con la recitación, el estudio y los círculos hōza. La triple escritura incluye los Significados Innumerables y la Contemplación de Samantabhadra.
+
 ## Fuentes
 
 1. [David Drewes, Early Mahayana, Oxford Bibliographies in Buddhism](https://doi.org/10.1093/obo/9780195393521-0145).
@@ -631,3 +637,4 @@ La reinterpretación medieval japonesa del Loto en [[nichiren|Nichiren]] privile
 56. [Paul Groner, Saichō: The Establishment of the Japanese Tendai School](https://uhpress.hawaii.edu/title/saicho-the-establishment-of-the-japanese-tendai-school/).
 57. [Jacqueline I. Stone, Nichiren, Oxford Research Encyclopedia of Religion](https://doi.org/10.1093/acrefore/9780199340378.013.575).
 58. [Reiyūkai, publicación sobre el volumen azul y la práctica](https://media.reiyukai.jp/magazine/myreiyukai/invariant_precepts/2/export.pdf).
+59. [Rissho Kosei-kai, Lotus Sutra](https://rk-world.org/lotus-sutra/).

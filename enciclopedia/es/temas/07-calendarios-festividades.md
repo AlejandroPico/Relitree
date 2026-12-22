@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 10384
+palabras: 10427
 fuentes:
   - "https://books.google.com/books?vid=ISBN0521438780"
   - "https://academic.oup.com/book/36659"
@@ -546,6 +546,7 @@ fuentes:
   - "https://plato.stanford.edu/entries/japanese-pure-land/"
   - "https://www.nichirenshoshu.or.jp/eng/ceremonies.html"
   - "https://reiyukai.jp/topics/news/2017/072501"
+  - "https://rk-world.org/events"
 ---
 
 # Calendarios y festividades del mundo
@@ -1385,6 +1386,11 @@ El nacimiento de Nichiren, la proclamación de Seichō-ji (28 de abril) y su mue
 
 La constitución formal de [[reiyukai|Reiyūkai]] el 13 de julio de 1930 se conmemora mediante actividades cercanas a esa fecha; 1925 es un hito de formación anterior. Las prácticas memoriales domésticas se relacionan además con fechas propias de cada familia y con la recitación cotidiana del volumen azul.
 
+
+### Calendario de Risshō Kōsei Kai
+
+El 5 de marzo conmemora la fundación de [[rissho|Risshō Kōsei Kai]] en 1938. Los días mensuales 1, 4, 10 y 15 se dedican al comienzo de mes, Niwano, Naganuma y el nirvāṇa de Śākyamuni, respectivamente. Conviven con conmemoraciones familiares y fechas budistas comunes.
+
 ## Fuentes
 
 - U.S. Naval Observatory. [Introduction to Calendars](https://aa.usno.navy.mil/faq/calendars).
@@ -1987,3 +1993,4 @@ La constitución formal de [[reiyukai|Reiyūkai]] el 13 de julio de 1930 se conm
 533. [Dennis Hirota, Japanese Pure Land Philosophy, Stanford Encyclopedia of Philosophy](https://plato.stanford.edu/entries/japanese-pure-land/).
 534. [Nichiren Shōshū, ceremonias](https://www.nichirenshoshu.or.jp/eng/ceremonies.html).
 535. [Reiyūkai, aniversario de la fundación y JOY Fes 2017](https://reiyukai.jp/topics/news/2017/072501).
+536. [Rissho Kosei-kai, Events](https://rk-world.org/events).

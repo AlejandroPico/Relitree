@@ -904,7 +904,7 @@ Las primeras entregas cubren los movimientos judíos modernos. Los Saduceos se s
 - [x] [Sthanakvasi (`sthanakvasi`)](es/religiones/sthanakvasi.md) — 10.992 palabras de cuerpo, 4 fotografías/reproducciones acreditadas reutilizadas, 9 esquemas originales y 20 fuentes.
 - [x] [Terapanth (`terapanth`)](es/religiones/terapanth.md) — 10.532 palabras de cuerpo, 3 fotografías/reproducciones acreditadas reutilizadas, 10 esquemas originales y 22 fuentes.
 - [x] [Ajivika (`ajivika`)](es/religiones/ajivika.md) — 10.736 palabras de cuerpo, 4 fotografías/reproducciones acreditadas reutilizadas, 10 esquemas originales y 20 fuentes.
-- [x] [Budismo (`budismo`)](es/religiones/budismo.md) — 18.844 palabras de cuerpo, 46 figuras y 132 fuentes (revisión acumulativa E47.1b).
+- [x] [Budismo (`budismo`)](es/religiones/budismo.md) — 18.890 palabras de cuerpo, 46 figuras y 133 fuentes (revisión acumulativa E47.2a).
 - [x] [Escuelas budistas tempranas (`escuelas-tempranas`)](es/religiones/escuelas-tempranas.md) — 10.312 palabras de cuerpo, 4 fotografías/reproducciones acreditadas reutilizadas, 10 esquemas originales y 23 fuentes (revisión E45.4a).
 - [x] [Sarvastivada (`sarvastivada`)](es/religiones/sarvastivada.md) — 10.176 palabras de cuerpo, 4 fotografías/reproducciones acreditadas reutilizadas, 10 esquemas originales y 18 fuentes (revisión E45.4a).
 - [x] [Budismo de Gandhara (`gandhara`)](es/religiones/gandhara.md) — 10.422 palabras de cuerpo, 4 fotografías/reproducciones acreditadas reutilizadas, 11 esquemas originales y 22 fuentes (revisión E45.4a).
@@ -941,7 +941,7 @@ Las primeras entregas cubren los movimientos judíos modernos. Los Saduceos se s
 - [x] [Movimiento vipassana (`vipassana`)](es/religiones/vipassana.md) — 10.497 palabras de cuerpo, 4 fotografías/reproducciones acreditadas reutilizadas, 12 esquemas originales y 29 fuentes (revisión E45.3a).
 - [x] [Dhammakaya (`dhammakaya`)](es/religiones/dhammakaya.md) — 10.252 palabras de cuerpo, 3 fotografías/reproducciones acreditadas reutilizadas, 12 esquemas originales y 23 fuentes.
 - [x] [Budismo navayana (`navayana`)](es/religiones/navayana.md) — 11.857 palabras de cuerpo, 4 fotografías/reproducciones acreditadas reutilizadas, 13 esquemas originales y 23 fuentes.
-- [x] [Budismo mahayana (`mahayana`)](es/religiones/mahayana.md) — 11.059 palabras de cuerpo, 21 figuras y 58 fuentes (revisión acumulativa E47.1b).
+- [x] [Budismo mahayana (`mahayana`)](es/religiones/mahayana.md) — 11.108 palabras de cuerpo, 21 figuras y 59 fuentes (revisión acumulativa E47.2a).
 - [x] [Budismo chino (`budismo-chino`)](es/religiones/budismo-chino.md) — 10.449 palabras de cuerpo, 6 fotografías/reproducciones acreditadas reutilizadas, 12 esquemas originales y 47 fuentes (revisión E45.6b).
 - [x] [Budismo de la Tierra Pura (`tierra-pura`)](es/religiones/tierra-pura.md) — 10.282 palabras de cuerpo, 12 fotografías/reproducciones acreditadas reutilizadas, 12 esquemas originales y 33 fuentes (revisión E45.6b).
 - [x] [Sociedades del Loto Blanco (`loto-blanco`)](es/religiones/loto-blanco.md) — 10.088 palabras de cuerpo, 4 fotografías/reproducciones acreditadas reutilizadas, 12 esquemas originales y 22 fuentes.
@@ -991,15 +991,17 @@ Las primeras entregas cubren los movimientos judíos modernos. Los Saduceos se s
 
 ## Fase E47 · Budismo y jainismo · tradiciones (4/5)
 
-**Estado parcial.** Dos de doce entradas completas.
+**Estado parcial.** Tres de doce entradas completas.
 
 **Entrega 47.1a.** Relitree 1.8.125. E47.1a completa Budismo nichiren con 11.241 palabras de cuerpo, 15 figuras (dos reproducciones nuevas acreditadas, dos reutilizadas y once esquemas originales) y 28 referencias. Se estudian Nichiren, Kamakura, Minobu, el Sutra del Loto, mappō, ichinen sanzen, daimoku, honzon, las tres grandes leyes, las transmisiones y movimientos modernos. Se conserva 1253 como fecha de proclamación, no como fecha jurídica común de las escuelas. Revisión acumulativa de E01 (05–10), Budismo, Mahayana, Tiantai, Tendai y Tierra Pura japonesa. E47: una de doce entradas; quedan once. Siguiente: Reiyūkai (E47.1b).
 
 **Entrega 47.1b.** Relitree 1.8.126. E47.1b completa Reiyūkai con 10.842 palabras de cuerpo, 14 figuras (dos fotografías nuevas acreditadas, una reutilizada y once esquemas originales) y 21 referencias. Se estudian Kubo Kakutarō, Kubo Yasukichi y Kotani Kimi, los círculos precursores, el volumen azul, el sōkaimyō, los antepasados de ambas ramas, la práctica laica y las divisiones, Mirokusan y Shakaden, la presencia internacional y la cautela demográfica. Se conserva 1925 como hito inicial y se distingue la constitución formal de 1930. Revisión acumulativa de E01 (05–10), Budismo, Mahayana, Nichiren y Tendai. E47: dos de doce entradas; quedan diez. Siguiente: Risshō Kōsei Kai (E47.2a).
 
-- [x] [Budismo nichiren (`nichiren`)](es/religiones/nichiren.md) — 11.315 palabras de cuerpo, 15 figuras y 29 fuentes (revisión acumulativa E47.1b).
-- [x] [Reiyūkai (`reiyukai`)](es/religiones/reiyukai.md) — 10.842 palabras de cuerpo, 14 figuras y 21 fuentes.
-- [ ] [Risshō Kōsei Kai (`rissho`)](es/religiones/rissho.md) — pendiente de desarrollar (≥ 10.000 palabras de cuerpo).
+**Entrega 47.2a.** Relitree 1.8.127. E47.2a completa Risshō Kōsei Kai con 10.660 palabras de cuerpo, 13 figuras (dos fotografías nuevas acreditadas, una reutilizada y diez esquemas originales) y 24 referencias. Se estudian Niwano y Naganuma, separación de Reiyūkai en 1938, crisis Yomiuri, reforma de 1958, la triple escritura del Loto, Śākyamuni eterno, hōza, memoria bilateral, Daiseidō y cooperación interreligiosa. Se distinguen los hogares declarados de individuos. Revisión acumulativa de E01 (05–10), Budismo, Mahayana, Nichiren y Reiyūkai. E47: tres de doce entradas; quedan nueve. Siguiente: Soka Gakkai (E47.2b).
+
+- [x] [Budismo nichiren (`nichiren`)](es/religiones/nichiren.md) — 11.363 palabras de cuerpo, 15 figuras y 30 fuentes (revisión acumulativa E47.2a).
+- [x] [Reiyūkai (`reiyukai`)](es/religiones/reiyukai.md) — 10.896 palabras de cuerpo, 14 figuras y 22 fuentes (revisión acumulativa E47.2a).
+- [x] [Risshō Kōsei Kai (`rissho`)](es/religiones/rissho.md) — 10.660 palabras de cuerpo, 13 figuras y 24 fuentes.
 - [ ] [Soka Gakkai (`soka`)](es/religiones/soka.md) — pendiente de desarrollar (≥ 10.000 palabras de cuerpo).
 - [ ] [Huayan (`huayan`)](es/religiones/huayan.md) — pendiente de desarrollar (≥ 10.000 palabras de cuerpo).
 - [ ] [Kegon (`kegon`)](es/religiones/kegon.md) — pendiente de desarrollar (≥ 10.000 palabras de cuerpo).

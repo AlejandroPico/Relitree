@@ -1,7 +1,7 @@
 ---
 estado: completo
 fase: E47
-palabras: 11315
+palabras: 11363
 ficha_resumen: {"Ámbito":"Japón y comunidades internacionales","Cronología":"1253: proclamación; desarrollo plural desde 1282","Maestro":"Nichiren (1222–1282)","Tipo":"Familia de tradiciones Mahāyāna del Loto","Textos":"Sutra del Loto y escritos de Nichiren","Práctica":"Daimoku, recitación y estudio; formas diferenciadas","Centros":"Minobu, Ikegami, Seichō-ji, Taiseki-ji y otros","Demografía":"Sin agregado mundial comparable"}
 fuentes:
   - "https://www.nichiren.or.jp/english/teachings/nichiren/"
@@ -33,6 +33,7 @@ fuentes:
   - "https://thenonviolenceproject.wisc.edu/2022/08/16/nichidatsu-fujii-a-buddhist-pacifist/"
   - "https://www.500yojanas.org/cms/wp-content/uploads/2026/05/Tanaka-Chigaku-on-the-Age-of-Unification-2019.pdf"
   - "https://www2.kokugakuin.ac.jp/ijcc/wp/cpjr/newreligions/komoto.html"
+  - "https://archive.kosei-kai.or.jp/en/kaiso/3"
 ---
 # Budismo nichiren
 
@@ -418,6 +419,11 @@ En definitiva, el nombre de la tradición designa una familia históricamente di
 
 La historia de [[reiyukai|Reiyūkai]] debe diferenciar los círculos iniciales del Loto, el hito de 1925, el volumen azul de 1928 y la constitución formal del 13 de julio de 1930. La asociación de Kubo Kakutarō y Kotani Kimi no constituye un linaje sacerdotal de Nichiren-shū o Nichiren Shōshū. Su práctica del recuerdo de los antepasados de ambas ramas familiares y las divisiones posteriores ofrecen un ejemplo de transformación moderna de la recepción del Loto.
 
+
+### Risshō Kōsei Kai y el pluralismo de las recepciones modernas
+
+La asociación [[rissho|Risshō Kōsei Kai]], independiente desde 1938, comparte la recepción del Loto pero no el sistema sacerdotal ni la identificación del objeto venerado propios de todas las ramas nichirenistas. La transformación de 1958 y la actividad de Niwano en el diálogo interreligioso ilustran la diversidad de interpretaciones.
+
 ## Fuentes
 
 1. [Nichiren-shū, biografía de Nichiren](https://www.nichiren.or.jp/english/teachings/nichiren/).
@@ -449,3 +455,4 @@ La historia de [[reiyukai|Reiyūkai]] debe diferenciar los círculos iniciales d
 27. [University of Wisconsin–Madison, Nichidatsu Fujii: A Buddhist Pacifist?](https://thenonviolenceproject.wisc.edu/2022/08/16/nichidatsu-fujii-a-buddhist-pacifist/).
 28. [Jacqueline I. Stone, Tanaka Chigaku on the Age of Unification](https://www.500yojanas.org/cms/wp-content/uploads/2026/05/Tanaka-Chigaku-on-the-Age-of-Unification-2019.pdf).
 29. [Komoto Mitsugi, The Place of Ancestors in the New Religions: The Case of Reiyukai-Derived Groups, Kokugakuin University](https://www2.kokugakuin.ac.jp/ijcc/wp/cpjr/newreligions/komoto.html).
+30. [Rissho Kosei-kai, archivo digital, Era of the Manifestation of the Truth](https://archive.kosei-kai.or.jp/en/kaiso/3).
