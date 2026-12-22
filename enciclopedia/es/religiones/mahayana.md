@@ -1,7 +1,7 @@
 ---
 estado: completo
 fase: E45
-palabras: 11002
+palabras: 11059
 ficha_resumen: {"Ámbito":"India histórica, Asia oriental, Himalaya y redes internacionales","Cronología":"Documentación desde los primeros siglos de nuestra era","Tipo":"Familia de tradiciones budistas","Ideal":"Camino del bodhisattva y aspiración a la budeidad","Textos":"Sutras mahayana, tratados y comentarios","Filosofías":"Madhyamaka, Yogācāra y desarrollos regionales","Demografía":"Sin recuento universal desglosado por escuela"}
 fuentes:
   - "https://doi.org/10.1093/obo/9780195393521-0145"
@@ -61,6 +61,7 @@ fuentes:
   - "https://onlinelibrary.wiley.com/doi/10.1111/j.1540-6253.1988.tb00606.x"
   - "https://uhpress.hawaii.edu/title/saicho-the-establishment-of-the-japanese-tendai-school/"
   - "https://doi.org/10.1093/acrefore/9780199340378.013.575"
+  - "https://media.reiyukai.jp/magazine/myreiyukai/invariant_precepts/2/export.pdf"
 ---
 # Budismo mahayana
 
@@ -511,6 +512,11 @@ La tradición [[hoa-hao|Hòa Hảo]] se vincula a la historia devocional y refor
 
 La reinterpretación medieval japonesa del Loto en [[nichiren|Nichiren]] privilegia el capítulo decimosexto y la práctica del daimoku en mappō. El potencial universal del despertar y la inclusión mutua de los mundos se vinculan a una determinada lectura de la edad final. Las escuelas discuten la identidad del Buda original y el papel de Nichiren, por lo que su respuesta no es representativa de todo Mahāyāna.
 
+
+### El Loto y la memoria bilateral en Reiyūkai
+
+[[reiyukai|Reiyūkai]] ilustra la recepción moderna del Sutra del Loto en un marco laico. Su volumen azul (1928) contiene selecciones de la triple escritura del Loto y cantos de dedicatoria y aspiración. El sōkaimyō permite expresar el recuerdo de los antepasados de las ramas materna y paterna. Estas prácticas reinterpretan materiales mahāyāna, sin caracterizar a todas las escuelas.
+
 ## Fuentes
 
 1. [David Drewes, Early Mahayana, Oxford Bibliographies in Buddhism](https://doi.org/10.1093/obo/9780195393521-0145).
@@ -624,3 +630,4 @@ La reinterpretación medieval japonesa del Loto en [[nichiren|Nichiren]] privile
 55. [Bongkil Chung, Won Buddhism: A Synthesis of the Moral Systems of Confucianism and Buddhism](https://onlinelibrary.wiley.com/doi/10.1111/j.1540-6253.1988.tb00606.x).
 56. [Paul Groner, Saichō: The Establishment of the Japanese Tendai School](https://uhpress.hawaii.edu/title/saicho-the-establishment-of-the-japanese-tendai-school/).
 57. [Jacqueline I. Stone, Nichiren, Oxford Research Encyclopedia of Religion](https://doi.org/10.1093/acrefore/9780199340378.013.575).
+58. [Reiyūkai, publicación sobre el volumen azul y la práctica](https://media.reiyukai.jp/magazine/myreiyukai/invariant_precepts/2/export.pdf).

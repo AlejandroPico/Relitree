@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 10578
+palabras: 10631
 fuentes:
   - "https://www.pewresearch.org/religion/2025/06/09/hindu-population-change/"
   - "https://pluralism.org/hinduism"
@@ -617,6 +617,7 @@ fuentes:
   - "https://uhpress.hawaii.edu/title/saicho-the-establishment-of-the-japanese-tendai-school/"
   - "https://plato.stanford.edu/entries/japanese-pure-land/"
   - "https://www.bunka.go.jp/tokei_hakusho_shuppan/hakusho_nenjihokokusho/shukyo_nenkan/pdf/r06nenkan.pdf"
+  - "https://www.kokugakuin.ac.jp/assets/uploads/2017/06/JapaneseNewReligions.pdf"
 ---
 
 # Mapa religioso actual: demografía y tendencias
@@ -1425,6 +1426,11 @@ La ficha [[jodo|Jōdo-shū y Jōdo Shinshū]] reúne dos trayectorias por conven
 
 [[nichiren|Budismo nichiren]] no es sinónimo de una única organización. Nichiren-shū, Nichiren Shōshū, Honmon Butsuryū-shū y movimientos modernos como Sōka Gakkai mantienen redes propias. Las cifras de hogares, miembros inscritos y asistentes no se agregan sin unidades comparables. Los anuarios administrativos japoneses no equivalen a un censo mundial.
 
+
+### Reiyūkai: del Japón a las redes internacionales
+
+[[reiyukai|Reiyūkai]] inició actividades internacionales organizadas desde mediados de los años setenta, con centros de América, Europa y Asia. Las organizaciones derivadas, como Risshō Kōsei Kai, no se suman automáticamente a Reiyūkai. Los registros de miembros y los censos tienen unidades diferentes y la participación doméstica no puede deducirse de una cifra sin contexto.
+
 ## Fuentes
 
 - Conrad Hackett y colaboradores. [How the Global Religious Landscape Changed From 2010 to 2020](https://www.pewresearch.org/religion/2025/06/09/how-the-global-religious-landscape-changed-from-2010-to-2020/). Pew Research Center, 2025.
@@ -2087,3 +2093,4 @@ La ficha [[jodo|Jōdo-shū y Jōdo Shinshū]] reúne dos trayectorias por conven
 598. [Paul Groner, Saichō: The Establishment of the Japanese Tendai School](https://uhpress.hawaii.edu/title/saicho-the-establishment-of-the-japanese-tendai-school/).
 599. [Dennis Hirota, Japanese Pure Land Philosophy, Stanford Encyclopedia of Philosophy](https://plato.stanford.edu/entries/japanese-pure-land/).
 600. [Agencia de Asuntos Culturales de Japón, anuario de religiones 2024](https://www.bunka.go.jp/tokei_hakusho_shuppan/hakusho_nenjihokokusho/shukyo_nenkan/pdf/r06nenkan.pdf).
+601. [Inoue Nobutaka y colaboradores, Japanese New Religions, Kokugakuin University](https://www.kokugakuin.ac.jp/assets/uploads/2017/06/JapaneseNewReligions.pdf).

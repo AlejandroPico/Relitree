@@ -1,5 +1,9 @@
 # Relitree
 
+**Versión 1.8.126**
+
+E47.1b completa Reiyūkai con 10.842 palabras de cuerpo, 14 figuras (dos fotografías nuevas acreditadas, una reutilizada y once esquemas originales) y 21 referencias. Se estudian Kubo Kakutarō, Kubo Yasukichi y Kotani Kimi, los círculos precursores, el volumen azul, el sōkaimyō, los antepasados de ambas ramas, la práctica laica y las divisiones, Mirokusan y Shakaden, la presencia internacional y la cautela demográfica. Se conserva 1925 como hito inicial y se distingue la constitución formal de 1930. Revisión acumulativa de E01 (05–10), Budismo, Mahayana, Nichiren y Tendai. E47: dos de doce entradas; quedan diez. Siguiente: Risshō Kōsei Kai (E47.2a).
+
 **Versión 1.8.125**
 
 E47.1a completa Budismo nichiren con 11.241 palabras de cuerpo, 15 figuras (dos reproducciones nuevas acreditadas, dos reutilizadas y once esquemas originales) y 28 referencias. Se estudian Nichiren, Kamakura, Minobu, el Sutra del Loto, mappō, ichinen sanzen, daimoku, honzon, las tres grandes leyes, las transmisiones y movimientos modernos. Se conserva 1253 como fecha de proclamación, no como fecha jurídica común de las escuelas. Revisión acumulativa de E01 (05–10), Budismo, Mahayana, Tiantai, Tendai y Tierra Pura japonesa. E47: una de doce entradas; quedan once. Siguiente: Reiyūkai (E47.1b).

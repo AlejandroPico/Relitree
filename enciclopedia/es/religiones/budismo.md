@@ -1,7 +1,7 @@
 ---
 estado: completo
 fase: E42
-palabras: 18785
+palabras: 18844
 titulo_indice: Budismo
 ficha_resumen: {"Cronología":"Desde aproximadamente 450 a. C.; actividad de Gautama","Origen":"Norte del subcontinente indio; medio shramánico","Enseñanzas":"Cuatro nobles verdades, sendero óctuple, karma, no-yo y liberación","Textos":"Canon pali, colecciones chinas y tibetanas, sutras y tratados","Tradiciones":"Theravada, mahayana y vajrayana; linajes y escuelas diversos","Comunidades":"Sangha monástica y laica; redes internacionales","Población":"324 millones de afiliados estimados en 2020 (Pew, 2025)"}
 fuentes:
@@ -136,6 +136,7 @@ fuentes:
   - "https://data.un.org/Data.aspx?d=POP&f=tableCode%3A28%3BcountryCode%3A410"
   - "https://uhpress.hawaii.edu/title/saicho-the-establishment-of-the-japanese-tendai-school/"
   - "https://doi.org/10.1093/acrefore/9780199340378.013.575"
+  - "https://www2.kokugakuin.ac.jp/ijcc/wp/cpjr/newreligions/komoto.html"
 ---
 
 # Budismo
@@ -888,6 +889,11 @@ La recepción coreana de Chan durante Silla tardía dio lugar a las Nueve Monta�
 
 En Japón el maestro [[nichiren|Nichiren]] (1222–1282) propuso en 1253 la primacía del Loto y su título como forma de práctica. Su herencia de Tendai incluye el vehículo único y los tres mil ámbitos en un instante de pensamiento. La posterior diversidad de linajes, templos y asociaciones laicas impide reducir este movimiento a una sola organización contemporánea.
 
+
+### Reiyūkai y el budismo laico del Loto
+
+La organización japonesa [[reiyukai|Reiyūkai]], surgida en la década de 1920 y constituida formalmente en 1930, integró la recitación del Loto, el recuerdo de ambas ramas de la familia y la reflexión personal en un marco de organización laica. Risshō Kōsei Kai se separó en 1938 y otras asociaciones aparecieron después. Sus relaciones no implican identidad institucional ni poblaciones sumables.
+
 ## Fuentes
 
 1. [Rupert Gethin, The Foundations of Buddhism (Oxford, 1998), referencia bibliográfica Stanford](https://buddhiststudies.stanford.edu/book-3).
@@ -1085,3 +1091,4 @@ En Japón el maestro [[nichiren|Nichiren]] (1222–1282) propuso en 1253 la prim
 129. [United Nations Statistics Division, Population by religion: Republic of Korea, censo de 2015](https://data.un.org/Data.aspx?d=POP&f=tableCode%3A28%3BcountryCode%3A410).
 130. [Paul Groner, Saichō: The Establishment of the Japanese Tendai School](https://uhpress.hawaii.edu/title/saicho-the-establishment-of-the-japanese-tendai-school/).
 131. [Jacqueline I. Stone, Nichiren, Oxford Research Encyclopedia of Religion](https://doi.org/10.1093/acrefore/9780199340378.013.575).
+132. [Komoto Mitsugi, The Place of Ancestors in the New Religions: The Case of Reiyukai-Derived Groups, Kokugakuin University](https://www2.kokugakuin.ac.jp/ijcc/wp/cpjr/newreligions/komoto.html).

@@ -1,7 +1,7 @@
 ---
 estado: completo
 fase: E47
-palabras: 11241
+palabras: 11315
 ficha_resumen: {"Ámbito":"Japón y comunidades internacionales","Cronología":"1253: proclamación; desarrollo plural desde 1282","Maestro":"Nichiren (1222–1282)","Tipo":"Familia de tradiciones Mahāyāna del Loto","Textos":"Sutra del Loto y escritos de Nichiren","Práctica":"Daimoku, recitación y estudio; formas diferenciadas","Centros":"Minobu, Ikegami, Seichō-ji, Taiseki-ji y otros","Demografía":"Sin agregado mundial comparable"}
 fuentes:
   - "https://www.nichiren.or.jp/english/teachings/nichiren/"
@@ -32,6 +32,7 @@ fuentes:
   - "https://web.tohoku.ac.jp/modern-japan/wp-content/uploads/Otani-Buddhism-and-Kokutai-in-Modern-Japan-2002-copy.pdf"
   - "https://thenonviolenceproject.wisc.edu/2022/08/16/nichidatsu-fujii-a-buddhist-pacifist/"
   - "https://www.500yojanas.org/cms/wp-content/uploads/2026/05/Tanaka-Chigaku-on-the-Age-of-Unification-2019.pdf"
+  - "https://www2.kokugakuin.ac.jp/ijcc/wp/cpjr/newreligions/komoto.html"
 ---
 # Budismo nichiren
 
@@ -412,6 +413,11 @@ La estrecha vinculación con Tendai aconseja examinar las fichas [[tiantai|Tiant
 
 En definitiva, el nombre de la tradición designa una familia históricamente diferenciada de linajes, movimientos y comunidades. Su estudio exige mantener juntos los niveles de la historia social, la exégesis de las escrituras y la experiencia religiosa. El reconocimiento de la gran capacidad de difusión de la recitación del daimoku no implica que todos sus practicantes entiendan del mismo modo qué transformación aspiran a alcanzar. Esa combinación de continuidad ritual y diversidad institucional es uno de los rasgos más relevantes del budismo del Loto surgido en torno a Nichiren.
 
+
+### Reiyūkai: fechas y particularidades de la recepción laica
+
+La historia de [[reiyukai|Reiyūkai]] debe diferenciar los círculos iniciales del Loto, el hito de 1925, el volumen azul de 1928 y la constitución formal del 13 de julio de 1930. La asociación de Kubo Kakutarō y Kotani Kimi no constituye un linaje sacerdotal de Nichiren-shū o Nichiren Shōshū. Su práctica del recuerdo de los antepasados de ambas ramas familiares y las divisiones posteriores ofrecen un ejemplo de transformación moderna de la recepción del Loto.
+
 ## Fuentes
 
 1. [Nichiren-shū, biografía de Nichiren](https://www.nichiren.or.jp/english/teachings/nichiren/).
@@ -442,3 +448,4 @@ En definitiva, el nombre de la tradición designa una familia históricamente di
 26. [Ōtani Eiichi, Buddhism and kokutai in Modern Japan](https://web.tohoku.ac.jp/modern-japan/wp-content/uploads/Otani-Buddhism-and-Kokutai-in-Modern-Japan-2002-copy.pdf).
 27. [University of Wisconsin–Madison, Nichidatsu Fujii: A Buddhist Pacifist?](https://thenonviolenceproject.wisc.edu/2022/08/16/nichidatsu-fujii-a-buddhist-pacifist/).
 28. [Jacqueline I. Stone, Tanaka Chigaku on the Age of Unification](https://www.500yojanas.org/cms/wp-content/uploads/2026/05/Tanaka-Chigaku-on-the-Age-of-Unification-2019.pdf).
+29. [Komoto Mitsugi, The Place of Ancestors in the New Religions: The Case of Reiyukai-Derived Groups, Kokugakuin University](https://www2.kokugakuin.ac.jp/ijcc/wp/cpjr/newreligions/komoto.html).

@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 10871
+palabras: 10925
 fuentes:
   - "https://academic.oup.com/book/50014/chapter-abstract/422709244"
   - "https://gretil.sub.uni-goettingen.de/gretil.htm"
@@ -618,6 +618,7 @@ fuentes:
   - "https://uhpress.hawaii.edu/title/saicho-the-establishment-of-the-japanese-tendai-school/"
   - "https://plato.stanford.edu/entries/japanese-pure-land/"
   - "https://nichirenlibrary.org/en/wnd-1/Content/39"
+  - "https://www2.kokugakuin.ac.jp/ijcc/wp/cpjr/newreligions/komoto.html"
 ---
 
 # Simbología religiosa comparada
@@ -1444,6 +1445,11 @@ En [[jodo|Jōdo-shū y Jōdo Shinshū]], las imágenes de Amida y las caligrafí
 
 Los mandalas del [[nichiren|budismo nichiren]] inscriben el título del Sutra del Loto y nombres de personajes de su asamblea. El honzon desempeña una función ritual que no se identifica con un emblema gráfico universal. Hay variantes entre los testimonios medievales y las ramas modernas; un dibujo nuevo de Relitree no constituiría un objeto autorizado de veneración. El loto es un motivo panbudista y no un símbolo exclusivo.
 
+
+### Nombres colectivos de antepasados
+
+En [[reiyukai|Reiyūkai]] la memoria familiar bilateral se expresa mediante el sōkaimyō, nombre póstumo budista colectivo, además del recuerdo de fallecidos concretos. Los registros y las inscripciones tienen funciones rituales, no son logotipos universales. Miroku (Maitreya) y Śākyamuni aparecen en la denominación de centros, sin que estos motivos se reduzcan a una sola insignia institucional.
+
 ## Fuentes
 
 - The Metropolitan Museum of Art. [The Art of South and Southeast Asia: A Resource for Educators](https://resources.metmuseum.org/resources/metpublications/pdf/The_Art_of_South_and_Southeast_Asia_A_Resource_for_Educators.pdf). Apartados de iconografía budista.
@@ -2134,3 +2140,4 @@ Los mandalas del [[nichiren|budismo nichiren]] inscriben el título del Sutra de
 604. [Paul Groner, Saichō: The Establishment of the Japanese Tendai School](https://uhpress.hawaii.edu/title/saicho-the-establishment-of-the-japanese-tendai-school/).
 605. [Dennis Hirota, Japanese Pure Land Philosophy, Stanford Encyclopedia of Philosophy](https://plato.stanford.edu/entries/japanese-pure-land/).
 606. [Nichiren, Kanjin honzon shō, traducción de Nichiren Buddhism Library](https://nichirenlibrary.org/en/wnd-1/Content/39).
+607. [Komoto Mitsugi, The Place of Ancestors in the New Religions: The Case of Reiyukai-Derived Groups, Kokugakuin University](https://www2.kokugakuin.ac.jp/ijcc/wp/cpjr/newreligions/komoto.html).

@@ -2536,8 +2536,8 @@
  },
  "reiyukai": {
   "nombre": "Reiyūkai",
-  "alias": [],
-  "resumen": "Movimiento laico que une el Sutra del Loto y el culto a los antepasados."
+  "alias": ["Reiyukai", "霊友会"],
+  "resumen": "Movimiento budista laico japonés de la tradición del Loto, gestado en los años veinte y constituido formalmente en 1930. Une el sutra azul, el recuerdo bilateral de antepasados y la reflexión sobre la conducta."
  },
  "seicho": {
   "nombre": "Seichō-no-Ie",

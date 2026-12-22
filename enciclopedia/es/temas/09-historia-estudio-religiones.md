@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 10984
+palabras: 11054
 fuentes:
   - "https://fid4sa-repository.ub.uni-heidelberg.de/110/1/VedicCanon_1997.pdf"
   - "https://ich.unesco.org/en/RL/vedic-chanting-00062"
@@ -774,6 +774,7 @@ fuentes:
   - "https://plato.stanford.edu/entries/buddhism-tiantai/"
   - "https://uhpress.hawaii.edu/title/saicho-the-establishment-of-the-japanese-tendai-school/"
   - "https://doi.org/10.1093/acrefore/9780199340378.013.575"
+  - "https://www2.kokugakuin.ac.jp/ijcc/wp/cpjr/newreligions/komoto.html"
 ---
 
 # Historia del estudio de las religiones
@@ -1613,6 +1614,11 @@ El año 1175 de [[jodo|Jōdo-shū y Jōdo Shinshū]] remite al inicio histórico
 ### Nichiren y el Japón de Kamakura
 
 La proclamación de 1253 en Seichō-ji constituye la fecha de [[nichiren|Nichiren]] en el árbol, no la fundación jurídica de todos los linajes. La herencia de Tiantai y Tendai, los tratados de 1260–1276 y la pluralidad de transmisiones tras 1282 explican la formación de una familia de tradiciones. Las reorganizaciones de Meiji y los movimientos laicos del siglo XX introdujeron nuevas divisiones.
+
+
+### Reiyūkai y las asociaciones budistas japonesas
+
+Los antecedentes de [[reiyukai|Reiyūkai]] se sitúan en los círculos de seguidores del Loto de comienzos de los años veinte, con Kubo Kakutarō y Kotani Kimi como protagonistas de la institución, el volumen azul en 1928 y ceremonia formal en 1930. Las diferencias entre génesis y constitución explican el empleo de varias fechas en las fuentes. Risshō Kōsei Kai se independizó en 1938 y otras divisiones se produjeron en la posguerra.
 
 ## Fuentes
 
@@ -2473,3 +2479,4 @@ La proclamación de 1253 en Seichō-ji constituye la fecha de [[nichiren|Nichire
 755. [Brook Ziporyn, Tiantai Buddhism, Stanford Encyclopedia of Philosophy](https://plato.stanford.edu/entries/buddhism-tiantai/).
 756. [Paul Groner, Saichō: The Establishment of the Japanese Tendai School](https://uhpress.hawaii.edu/title/saicho-the-establishment-of-the-japanese-tendai-school/).
 757. [Jacqueline I. Stone, Nichiren, Oxford Research Encyclopedia of Religion](https://doi.org/10.1093/acrefore/9780199340378.013.575).
+758. [Komoto Mitsugi, The Place of Ancestors in the New Religions: The Case of Reiyukai-Derived Groups, Kokugakuin University](https://www2.kokugakuin.ac.jp/ijcc/wp/cpjr/newreligions/komoto.html).

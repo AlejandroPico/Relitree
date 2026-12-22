@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 10337
+palabras: 10384
 fuentes:
   - "https://books.google.com/books?vid=ISBN0521438780"
   - "https://academic.oup.com/book/36659"
@@ -545,6 +545,7 @@ fuentes:
   - "https://uhpress.hawaii.edu/title/saicho-the-establishment-of-the-japanese-tendai-school/"
   - "https://plato.stanford.edu/entries/japanese-pure-land/"
   - "https://www.nichirenshoshu.or.jp/eng/ceremonies.html"
+  - "https://reiyukai.jp/topics/news/2017/072501"
 ---
 
 # Calendarios y festividades del mundo
@@ -1379,6 +1380,11 @@ La escuela [[tendai|Tendai]] conmemora a Saichō mediante el Sange-e, tradiciona
 
 El nacimiento de Nichiren, la proclamación de Seichō-ji (28 de abril) y su muerte (13 de octubre) tienen conmemoraciones en diversas comunidades del [[nichiren|budismo nichiren]]. Oeshiki es el recuerdo de su fallecimiento. Las celebraciones de Taiseki-ji en noviembre ilustran diferencias de calendario entre instituciones. Las fechas convencionales deben distinguirse de las conversiones del calendario japonés histórico.
 
+
+### El aniversario de Reiyūkai
+
+La constitución formal de [[reiyukai|Reiyūkai]] el 13 de julio de 1930 se conmemora mediante actividades cercanas a esa fecha; 1925 es un hito de formación anterior. Las prácticas memoriales domésticas se relacionan además con fechas propias de cada familia y con la recitación cotidiana del volumen azul.
+
 ## Fuentes
 
 - U.S. Naval Observatory. [Introduction to Calendars](https://aa.usno.navy.mil/faq/calendars).
@@ -1980,3 +1986,4 @@ El nacimiento de Nichiren, la proclamación de Seichō-ji (28 de abril) y su mue
 532. [Paul Groner, Saichō: The Establishment of the Japanese Tendai School](https://uhpress.hawaii.edu/title/saicho-the-establishment-of-the-japanese-tendai-school/).
 533. [Dennis Hirota, Japanese Pure Land Philosophy, Stanford Encyclopedia of Philosophy](https://plato.stanford.edu/entries/japanese-pure-land/).
 534. [Nichiren Shōshū, ceremonias](https://www.nichirenshoshu.or.jp/eng/ceremonies.html).
+535. [Reiyūkai, aniversario de la fundación y JOY Fes 2017](https://reiyukai.jp/topics/news/2017/072501).

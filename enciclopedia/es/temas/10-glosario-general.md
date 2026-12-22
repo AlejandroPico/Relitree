@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 10904
+palabras: 10957
 fuentes:
   - "https://fid4sa-repository.ub.uni-heidelberg.de/110/1/VedicCanon_1997.pdf"
   - "https://vedicheritage.gov.in/introduction/"
@@ -720,6 +720,7 @@ fuentes:
   - "https://plato.stanford.edu/entries/buddhism-tiantai/"
   - "https://uhpress.hawaii.edu/title/saicho-the-establishment-of-the-japanese-tendai-school/"
   - "https://nichirenlibrary.org/en/wnd-1/Content/39"
+  - "https://www2.kokugakuin.ac.jp/ijcc/wp/cpjr/newreligions/komoto.html"
 ---
 
 # Glosario general
@@ -1690,6 +1691,11 @@ Sấm Giảng Thi Văn: corpus de enseñanzas y composiciones poéticas atribuid
 
 Daimoku es el título del Sutra del Loto y su recitación; honzon, el objeto central de veneración; kaidan, el lugar o marco de establecimiento de la práctica, con interpretaciones institucionales diferenciadas. Mappō es la edad final del Dharma según una periodización budista. Ichinen sanzen designa los tres mil ámbitos en un instante de pensamiento. Véase [[nichiren|budismo nichiren]].
 
+
+### Aokyōkan, sōkaimyō y kakochō
+
+Aokyōkan: volumen azul de recitación en [[reiyukai|Reiyūkai]]. Sōkaimyō: nombre póstumo budista colectivo que permite expresar el recuerdo de los antepasados de ambas ramas de una familia. Kakochō: registro de personas fallecidas para la memoria ritual. Kaimyō: denominación budista asociada, entre otros contextos, a los ritos de fallecimiento. Las convenciones varían según las escuelas.
+
 ## Fuentes
 
 - Relitree. [Guía para agentes y colaboradores](https://github.com/AlejandroPico/Relitree/blob/main/agentes.md).
@@ -2488,3 +2494,4 @@ Daimoku es el título del Sutra del Loto y su recitación; honzon, el objeto cen
 699. [Brook Ziporyn, Tiantai Buddhism, Stanford Encyclopedia of Philosophy](https://plato.stanford.edu/entries/buddhism-tiantai/).
 700. [Paul Groner, Saichō: The Establishment of the Japanese Tendai School](https://uhpress.hawaii.edu/title/saicho-the-establishment-of-the-japanese-tendai-school/).
 701. [Nichiren, Kanjin honzon shō, traducción de Nichiren Buddhism Library](https://nichirenlibrary.org/en/wnd-1/Content/39).
+702. [Komoto Mitsugi, The Place of Ancestors in the New Religions: The Case of Reiyukai-Derived Groups, Kokugakuin University](https://www2.kokugakuin.ac.jp/ijcc/wp/cpjr/newreligions/komoto.html).

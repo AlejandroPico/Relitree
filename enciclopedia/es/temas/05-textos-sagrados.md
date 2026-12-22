@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 11429
+palabras: 11485
 fuentes:
   - "https://obnb.uk/p16707532-the-rigveda-the-earliest-religious-poetry-of-india"
   - "https://fid4sa-repository.ub.uni-heidelberg.de/110/1/VedicCanon_1997.pdf"
@@ -666,6 +666,7 @@ fuentes:
   - "https://www.bdkamerica.org/product/shobogenzo-the-true-dharma-eye-treasury-volume-i/"
   - "https://plato.stanford.edu/entries/buddhism-tiantai/"
   - "https://uhpress.hawaii.edu/title/saicho-the-establishment-of-the-japanese-tendai-school/"
+  - "https://media.reiyukai.jp/magazine/myreiyukai/invariant_precepts/2/export.pdf"
 ---
 
 # Textos sagrados del mundo comparados
@@ -1526,6 +1527,11 @@ Las dos tradiciones de [[jodo|Tierra Pura japonesa]] utilizan los sutras mayor, 
 
 El [[nichiren|budismo nichiren]] ofrece un ejemplo de relectura de una escritura preexistente. La traducción de Kumārajīva en veintiocho capítulos, transmitida por Tiantai y Tendai, fundamenta la centralidad del daimoku; el capítulo segundo expone los medios hábiles y el decimosexto la vida del Tathāgata. Los escritos de Nichiren incluyen tratados y cartas de diversa naturaleza, con problemas propios de transmisión y autenticidad. No deben confundirse con un nuevo sutra ni reducirse a una sola edición institucional.
 
+
+### Reiyūkai y el volumen azul
+
+La asociación laica [[reiyukai|Reiyūkai]] preparó en 1928 el Aokyōkan o volumen azul. Selecciona pasajes de las escrituras del Loto y dispone cantos de transferencia de mérito y aspiración en un contexto de recuerdo de antepasados. Un manual litúrgico no constituye necesariamente una nueva escritura canónica: su estructura responde a los fines de una práctica religiosa concreta.
+
 ## Fuentes
 
 - UNESCO. [Tradition of Vedic chanting](https://ich.unesco.org/en/RL/vedic-chanting-00062).
@@ -2266,3 +2272,4 @@ El [[nichiren|budismo nichiren]] ofrece un ejemplo de relectura de una escritura
 651. [Dōgen, Shōbōgenzō: The True Dharma-Eye Treasury, vol. I, BDK America](https://www.bdkamerica.org/product/shobogenzo-the-true-dharma-eye-treasury-volume-i/)
 652. [Brook Ziporyn, Tiantai Buddhism, Stanford Encyclopedia of Philosophy](https://plato.stanford.edu/entries/buddhism-tiantai/).
 653. [Paul Groner, Saichō: The Establishment of the Japanese Tendai School](https://uhpress.hawaii.edu/title/saicho-the-establishment-of-the-japanese-tendai-school/).
+654. [Reiyūkai, publicación sobre el volumen azul y la práctica](https://media.reiyukai.jp/magazine/myreiyukai/invariant_precepts/2/export.pdf).

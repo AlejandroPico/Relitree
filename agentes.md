@@ -130,7 +130,7 @@ Antes de retomar una fase, consultar el reparto y las casillas de `enciclopedia/
 
 ### Punto de relevo
 
-**Relevo actual (1.8.125).** Budismo nichiren (E47.1a) completo; E47 1/12. Siguiente Reiyūkai (E47.1b).
+**Relevo actual (1.8.126).** Reiyūkai (E47.1b) completo; E47 2/12. Siguiente Risshō Kōsei Kai (E47.2a).
 
 En la versión 1.7.51 está completa la fase E14, entregas 14.1–14.6. Sus doce entradas se abren desde sus entidades en el árbol. Los seis artículos de 14.4–14.6 tienen entre 5.000 y 5.500 palabras de cuerpo y dos esquemas cada uno. El objetivo de ampliación editorial sigue siendo 10.000 palabras por artículo. El glosario y los cinco temas comparativos de E01 recogen la fase. El índice de la Enciclopedia destaca en negrita los artículos con estado completo a partir de E14.
 
@@ -397,3 +397,5 @@ Relitree 1.8.123. E46.6a completa Tendai con 10.185 palabras de cuerpo, 13 figur
 Relitree 1.8.124. E46.6b completa Jōdo-shū y Jōdo Shinshū con 10.434 palabras de cuerpo, 18 figuras (una fotografía nueva acreditada, seis reutilizadas y once esquemas originales) y 37 referencias. Se estudian Hōnen y Shinran, los tres sutras y los Votos de Amida, la selección del nembutsu, shinjin y tariki, Eshinni y Kakushinni, las ramas Chinzei y Seizan, Kyōgyōshinshō y Tannishō, los siete patriarcas, Rennyo y la diferenciación de los Honganji en 1602. Se conserva 1175 como referencia de Jōdo-shū, sin confundir las dos escuelas ni sumar sus poblaciones declaradas. Revisión acumulativa de E01 (05–10), Budismo, Mahayana, Tierra Pura, Tendai y Tiantai. E46: doce de doce entradas completas; fase cerrada. Siguiente: Budismo nichiren (E47).
 
 Relitree 1.8.125. E47.1a completa Budismo nichiren con 11.241 palabras de cuerpo, 15 figuras (dos reproducciones nuevas acreditadas, dos reutilizadas y once esquemas originales) y 28 referencias. Se estudian Nichiren, Kamakura, Minobu, el Sutra del Loto, mappō, ichinen sanzen, daimoku, honzon, las tres grandes leyes, las transmisiones y movimientos modernos. Se conserva 1253 como fecha de proclamación, no como fecha jurídica común de las escuelas. Revisión acumulativa de E01 (05–10), Budismo, Mahayana, Tiantai, Tendai y Tierra Pura japonesa. E47: una de doce entradas; quedan once. Siguiente: Reiyūkai (E47.1b).
+
+Relitree 1.8.126. E47.1b completa Reiyūkai con 10.842 palabras de cuerpo, 14 figuras (dos fotografías nuevas acreditadas, una reutilizada y once esquemas originales) y 21 referencias. Se estudian Kubo Kakutarō, Kubo Yasukichi y Kotani Kimi, los círculos precursores, el volumen azul, el sōkaimyō, los antepasados de ambas ramas, la práctica laica y las divisiones, Mirokusan y Shakaden, la presencia internacional y la cautela demográfica. Se conserva 1925 como hito inicial y se distingue la constitución formal de 1930. Revisión acumulativa de E01 (05–10), Budismo, Mahayana, Nichiren y Tendai. E47: dos de doce entradas; quedan diez. Siguiente: Risshō Kōsei Kai (E47.2a).
