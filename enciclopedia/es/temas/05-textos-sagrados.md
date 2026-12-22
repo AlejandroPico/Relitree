@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 11054
+palabras: 11083
 fuentes:
   - "https://obnb.uk/p16707532-the-rigveda-the-earliest-religious-poetry-of-india"
   - "https://fid4sa-repository.ub.uni-heidelberg.de/110/1/VedicCanon_1997.pdf"
@@ -1426,7 +1426,7 @@ La distinción se desarrolla con el inventario de las tres cestas, los cinco nik
 
 [[budismo/historia/zen-historia-koans|Zen: historia y koans]] distingue el Sutra de la Plataforma de las colecciones medievales de casos: Registro del Acantilado Azul, Barrera sin puerta y Libro de la Serenidad. No todos los diálogos atribuidos a maestros Tang fueron registrados en su época. [[budismo/doctrina/tierra-pura|Budismo de la Tierra Pura]] explica el corpus japonés de tres sutras y los tratados de Honen y Shinran. [[budismo/historia/budismo-hoy|El budismo hoy]] contextualiza los proyectos de traducción digital, incluido 84000. [572, 573, 574, 575, 576, 577, 578]
 
-En el [[zen|Zen japonés]], el *Shōbōgenzō* de fascículos de Dōgen se ha transmitido en varias ordenaciones y se distingue de la colección de casos en chino que lleva el mismo título. Las antologías de casos de origen chino se usan en la formación con diferentes énfasis. El Sutra del Corazón cumple también una función litúrgica. La traducción para el estudio, la edición de un corpus y su recitación en una ceremonia corresponden a formas distintas de transmisión. [633, 651]
+En el [[zen|Zen japonés]], el *Shōbōgenzō* de fascículos de Dōgen se ha transmitido en varias ordenaciones y se distingue de la colección de casos en chino que lleva el mismo título. Las antologías de casos de origen chino se usan en la formación con diferentes énfasis. El Sutra del Corazón cumple también una función litúrgica. La traducción para el estudio, la edición de un corpus y su recitación en una ceremonia corresponden a formas distintas de transmisión. La entrada de [[soto|Sōtō]] desarrolla también el Fukanzazengi, los reglamentos Eihei Shingi, el Denkōroku de Keizan y el Shushōgi, compilado en época Meiji a partir de textos de Dōgen. [633, 651]
 
 ## Textos, fragmentos y el archivo shramánico
 

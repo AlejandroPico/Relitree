@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 10583
+palabras: 10605
 fuentes:
   - "https://fid4sa-repository.ub.uni-heidelberg.de/110/1/VedicCanon_1997.pdf"
   - "https://ich.unesco.org/en/RL/vedic-chanting-00062"
@@ -1505,7 +1505,7 @@ Los 24 tirthankaras de la fase presente no forman una cronología histórica de 
 
 [[budismo/historia/expansion-asia|Expansión del budismo por Asia]] sigue redes terrestres y marítimas, con Sri Lanka, Gandhara, la cuenca del Tarim, China, Corea, Japón, Himalayas, Mongolia y el sudeste asiático. Se distingue el origen narrado por crónicas, los testimonios epigráficos y materiales y la reconstrucción académica posterior. Los monasterios documentan patronazgo y práctica, no afiliación universal de la población circundante. El caso de la conversión de Ambedkar en Nagpur en 1956 ejemplifica una transformación moderna, no la mera continuidad de los antiguos monasterios indios. [652, 653, 654, 655, 656, 657]
 
-En los estudios de [[zen|Zen japonés]], Martin Collcutt (1981) reconstruye la jerarquía y el patronazgo de las Cinco Montañas. William Bodiford (1993) indaga la expansión medieval de Sōtō mediante transmisión, fuentes de templos y ritual. Duncan Ryūken Williams (2005) examina los servicios religiosos de los templos Tokugawa y sus vínculos con los hogares. El rango de un monasterio, la formación de una red de filiales y la realización de funerales son evidencias que corresponden a escalas distintas de investigación. [752, 753, 754]
+En los estudios de [[zen|Zen japonés]], Martin Collcutt (1981) reconstruye la jerarquía y el patronazgo de las Cinco Montañas. William Bodiford (1993) indaga la expansión medieval de [[soto|Sōtō]] mediante transmisión, fuentes de templos y ritual. La ficha especializada distingue el retorno de Dōgen en 1227 de la expansión de Keizan y la configuración moderna de la denominación. Duncan Ryūken Williams (2005) examina los servicios religiosos de los templos Tokugawa y sus vínculos con los hogares. El rango de un monasterio, la formación de una red de filiales y la realización de funerales son evidencias que corresponden a escalas distintas de investigación. [752, 753, 754]
 
 ## Filosofía budista y contextualización histórica del linaje tibetano
 

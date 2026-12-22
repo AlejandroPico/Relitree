@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 10563
+palabras: 10602
 fuentes:
   - "https://fid4sa-repository.ub.uni-heidelberg.de/110/1/VedicCanon_1997.pdf"
   - "https://vedicheritage.gov.in/introduction/"
@@ -1589,7 +1589,7 @@ En [[gaudiya|Vaishnavismo gaudiya]], **rasa** designa el sabor afectivo de la re
 
 **Chan/Zen/Seon/Thiền:** nombres en distintas lenguas de la tradición de meditación de Asia oriental. **Koan/gong’an:** caso público de enseñanza. **Huatou/hwadu:** frase de indagación. **Shikantaza:** práctica del solamente sentarse. **Sukhavati:** campo búdico de Amitabha. **Nenbutsu/nianfo:** recuerdo e invocación del Buda. **Shinjin:** confianza en la tradición Shin. **Tariki:** poder de otro, actividad compasiva del voto de Amida. **Raigo:** representación de la venida de Amida. **Mindfulness:** término moderno de uso secular y religioso diverso, que no equivale por sí solo a sati. Véanse los cuatro estudios nuevos de E43. [612, 613, 614, 615, 616, 617]
 
-En el [[zen|Zen japonés]], **zazen** (坐禅) es meditación sentada y **kinhin** (経行), marcha meditativa organizada en el tiempo de práctica. **Shikantaza** (只管打坐), «solo sentarse», designa un modo de zazen particularmente asociado a Sōtō. **Kōan** (公案) es la lectura japonesa de *gong’an*; puede servir como ejercicio de formación o como texto de comentario. **Sesshin** (接心) designa un retiro concentrado cuya duración depende del centro. **Ensō** (円相) es un motivo circular de pincel que se interpreta según la obra y su contexto. [613, 697, 698]
+En el [[zen|Zen japonés]], **zazen** (坐禅) es meditación sentada y **kinhin** (経行), marcha meditativa organizada en el tiempo de práctica. **Shikantaza** (只管打坐), «solo sentarse», designa un modo de zazen particularmente asociado a [[soto|Sōtō]]. **Shushō ittō** expresa la inseparabilidad de práctica y realización; **hi-shiryō** se interpreta en la instrucción del zazen sin identificarlo con inconsciencia. **Tenzo** designa el cargo de cocinero; **ōryōki**, el uso ritual de los cuencos; **shiho**, la transmisión del Dharma. **Kōan** (公案) es la lectura japonesa de *gong’an*; puede servir como ejercicio de formación o como texto de comentario. **Sesshin** (接心) designa un retiro concentrado cuya duración depende del centro. **Ensō** (円相) es un motivo circular de pincel que se interpreta según la obra y su contexto. [613, 697, 698]
 
 ## Vocabulario shramánico y materialista
 

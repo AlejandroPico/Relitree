@@ -1,7 +1,7 @@
 ---
 estado: completo
 fase: E45
-palabras: 10838
+palabras: 10873
 ficha_resumen: {"Ámbito":"China y redes transregionales de Asia oriental","Cronología":"Desde los siglos VI–VII; expansión Tang y consolidación Song","Tipo":"Familia de tradiciones Mahāyāna de transmisión y meditación","Maestros":"Bodhidharma, Huineng, Mazu, Linji, Hongzhi, Dahui","Textos":"Sutra de la Plataforma, yulu, registros de lámpara y gong’an","Linajes":"Guiyang, Linji, Caodong, Yunmen, Fayan","Demografía":"Sin estimación homogénea por linaje o práctica"}
 fuentes:
   - "https://plato.stanford.edu/entries/buddhism-chan/"
@@ -398,7 +398,7 @@ En dicha trayectoria conviene distinguir la fecha de creación de una instituci�
 
 ### 9.1. Zen japonés, Seon coreano y Thiền vietnamita
 
-La recepción de tradiciones Chan en Japón se relaciona con los desplazamientos de religiosos entre China y Japón y con las condiciones del budismo japonés de épocas Kamakura y posteriores. Eisai se vincula comúnmente con procesos de consolidación de la enseñanza Rinzai y Dōgen con la recepción de enseñanzas asociadas a Caodong, de las que partieron las tradiciones japonesas Sōtō. Ambos fueron agentes de desarrollos con particularidades japonesas que no pueden reconstruirse únicamente a partir de genealogías chinas. La entrada de [[zen|Zen japonés]] sigue también la recepción de Yinyuan Longqi y la fundación de Manpuku-ji en 1661, una nueva transmisión de tradiciones chinas en época Tokugawa. [16]
+La recepción de tradiciones Chan en Japón se relaciona con los desplazamientos de religiosos entre China y Japón y con las condiciones del budismo japonés de épocas Kamakura y posteriores. Eisai se vincula comúnmente con procesos de consolidación de la enseñanza Rinzai y Dōgen con la recepción de enseñanzas asociadas a Caodong, de las que partieron las tradiciones japonesas [[soto|Sōtō]]. El retorno de Dōgen en 1227 sirve de anclaje al nodo japonés; la expansión de las redes medievales de Keizan, sus liturgias y la constitución denominacional posterior no se reducen a los precedentes de Caodong. Ambos fueron agentes de desarrollos con particularidades japonesas que no pueden reconstruirse únicamente a partir de genealogías chinas. La entrada de [[zen|Zen japonés]] sigue también la recepción de Yinyuan Longqi y la fundación de Manpuku-ji en 1661, una nueva transmisión de tradiciones chinas en época Tokugawa. [16]
 
 En Corea, Seon integra la herencia de los maestros y criterios de transmisión de la tradición continental con distintas modalidades de organización budista. Jinul (1158–1210) desempeña una importante función en la recepción y reelaboración de las relaciones entre estudio, despertar y cultivo. El estudio de las tradiciones coreanas debe tener en cuenta sus instituciones, los debates que se desarrollaron en ellas y la circulación de obras de origen chino. No todos los budistas coreanos deben identificarse con un linaje chan chino incluso cuando sus prácticas incorporan material de origen similar. [17]
 

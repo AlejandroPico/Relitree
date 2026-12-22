@@ -2454,8 +2454,8 @@
  },
  "soto": {
   "nombre": "Sōtō",
-  "alias": [],
-  "resumen": "La mayor escuela zen de Japón, fundada por Dōgen: simplemente sentarse."
+  "alias": ["Soto Zen", "Sōtō-shū", "曹洞宗"],
+  "resumen": "Escuela japonesa del zen, vinculada al regreso de Dōgen de China en 1227 y expandida por Keizan. Sus dos monasterios principales son Eihei-ji y Sōji-ji; cultiva shikantaza, preceptos, estudio, liturgia y vida común."
  },
  "zhengyi": {
   "nombre": "Taoísmo Zhengyi",

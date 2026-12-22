@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 10476
+palabras: 10529
 fuentes:
   - "https://academic.oup.com/book/50014/chapter-abstract/422709244"
   - "https://gretil.sub.uni-goettingen.de/gretil.htm"
@@ -1337,6 +1337,8 @@ La mano jainista que incorpora una rueda representa la no violencia en un emblem
 El círculo de pincel enso y los retratos tradicionales de Daruma forman parte de la cultura visual desarrollada por círculos Zen. Los jardines de templos tienen historias propias y no existe una interpretación única demostrada de sus elementos. [[budismo/doctrina/tierra-pura|Budismo de la Tierra Pura]] diferencia el raigo, las imágenes de bienvenida de Amitabha y su séquito, y el mandala de Taima, asociado a la escritura de contemplación. Véase también [[budismo/historia/zen-historia-koans|Zen: historia y koans]]. [531, 532, 533, 534, 535]
 
 La ficha de [[zen|Zen]] distingue el *ensō* como motivo caligráfico de los emblemas institucionales. La obra sobre papel de Kanjuro Shibata XX, reproducida por Jordan Langelier con licencia CC BY-SA 3.0, y el icono vectorial de Kendrick Shaw (CC0) son ejemplos diferentes del uso del círculo. Los retratos de Daruma testimonian tradiciones visuales posteriores al patriarca, como muestra la pintura japonesa de Fūgai Ekun (1568–1654). [533, 600, 601, 602]
+
+En [[soto|Sōtō]], la vestidura kesa, el rakusu, los retratos de Dōgen y Keizan, el mokugyo y el gesto gasshō se estudian en el marco de las ordenaciones, la vida común y la liturgia. No se asigna al nodo el ensō como marca oficial: se conserva la distinción entre motivo caligráfico y emblema propio.
 
 ## Iconografía y evidencia material de la renuncia antigua
 

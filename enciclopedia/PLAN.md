@@ -962,12 +962,14 @@ Las primeras entregas cubren los movimientos judíos modernos. Los Saduceos se s
 
 **Entrega 46.3a.** Relitree 1.8.117. E46.3a completa Zen con 10.208 palabras de cuerpo, 11 figuras reutilizadas (siete fotografías o reproducciones acreditadas y cuatro esquemas de Relitree) y 36 referencias. Se distinguen la implantación medieval, los linajes Rinzai, Sōtō y Ōbaku, el registro de los hogares, la liturgia, la simbología y la recepción internacional. Se revisan E01 (05–10), Budismo, Budismo chan y Zen: historia y koans. El año 1191 se mantiene como hito de transmisión y se documentan las limitaciones de las cifras de afiliación. E46 alcanza cinco de doce entradas completas. Siguiente entrega E46.3b, Sōtō.
 
+**Entrega 46.3b.** Relitree 1.8.118. E46.3b completa Sōtō con 12.017 palabras de cuerpo, 12 figuras (cuatro fotografías o reproducciones acreditadas nuevas de Dōgen, Keizan y Sōji-ji, dos reutilizadas y seis esquemas originales) y 33 referencias. Se desarrollan la transmisión Caodong, Dōgen y Keizan, los dos monasterios principales, shikantaza, práctica-realización, preceptos, corpus textual, disciplina, culto familiar, festividades, simbología, mujeres y difusión internacional. Se mantiene 1227 como hito de retorno de Dōgen; la cifra mundial de fieles permanece desconocida. Revisión acumulativa de E01 (05–10), Budismo, Budismo mahayana, Budismo chan, Zen y Zen: historia y koans. E46 alcanza seis de doce entradas completas; quedan seis. Siguiente: Luoísmo (E46.4a).
+
 - [x] [Bửu Sơn Kỳ Hương (`buu-son`)](es/religiones/buu-son.md) — 11.009 palabras de cuerpo, 2 reproducciones acreditadas reutilizadas, 12 esquemas originales y 23 fuentes (revisión E46.1b).
 - [x] [Hòa Hảo (`hoa-hao`)](es/religiones/hoa-hao.md) — 11.615 palabras de cuerpo, 2 reproducciones acreditadas reutilizadas, 12 esquemas originales y 27 fuentes.
 - [x] [Budismo coreano (seon) (`seon`)](es/religiones/seon.md) — 10.855 palabras de cuerpo, una fotografía acreditada reutilizada, 14 esquemas originales y 31 fuentes (revisión E46.2b).
 - [x] [Budismo won (`won`)](es/religiones/won.md) — 11.732 palabras de cuerpo, 16 esquemas originales, una reproducción acreditada del símbolo y 32 fuentes.
-- [x] [Zen (`zen`)](es/religiones/zen.md) — 10.208 palabras de cuerpo, siete fotografías o reproducciones acreditadas, cuatro esquemas y 36 referencias.
-- [ ] [Sōtō (`soto`)](es/religiones/soto.md) — pendiente de desarrollar (≥ 10.000 palabras de cuerpo).
+- [x] [Zen (`zen`)](es/religiones/zen.md) — 10.214 palabras de cuerpo, siete fotografías o reproducciones acreditadas, cuatro esquemas y 36 referencias (revisión E46.3b).
+- [x] [Sōtō (`soto`)](es/religiones/soto.md) — 12.017 palabras de cuerpo, seis fotografías o reproducciones acreditadas (cuatro nuevas, dos reutilizadas), seis esquemas originales y 33 referencias.
 - [ ] [Luoísmo (`luoismo`)](es/religiones/luoismo.md) — pendiente de desarrollar (≥ 10.000 palabras de cuerpo).
 - [ ] [Xiantiandao (`xiantiandao`)](es/religiones/xiantiandao.md) — pendiente de desarrollar (≥ 10.000 palabras de cuerpo).
 - [ ] [Yiguandao (`yiguandao`)](es/religiones/yiguandao.md) — pendiente de desarrollar (≥ 10.000 palabras de cuerpo).

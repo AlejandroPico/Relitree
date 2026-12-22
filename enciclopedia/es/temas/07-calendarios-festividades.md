@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 10023
+palabras: 10052
 fuentes:
   - "https://books.google.com/books?vid=ISBN0521438780"
   - "https://academic.oup.com/book/36659"
@@ -1349,7 +1349,7 @@ En Corea el nacimiento de Gautama se celebra en torno al octavo día del cuarto 
 
 ### Zen en Japón: nacimiento, despertar y parinirvāṇa
 
-En templos japoneses de [[zen|Zen]], *Hana Matsuri* o *Kanbutsue* se observa generalmente el 8 de abril con el baño de una imagen infantil del Buda. *Rōhatsu* culmina el 8 de diciembre, fecha litúrgica del despertar que puede cerrar un retiro de varios días. *Nehan-e* conmemora el parinirvāṇa, generalmente el 15 de febrero. Estas son fechas del calendario japonés moderno. El programa de retiros, oficios y visitas de cada centro puede variar. [530]
+En templos japoneses de [[zen|Zen]], *Hana Matsuri* o *Kanbutsue* se observa generalmente el 8 de abril con el baño de una imagen infantil del Buda. *Rōhatsu* culmina el 8 de diciembre, fecha litúrgica del despertar que puede cerrar un retiro de varios días. *Nehan-e* conmemora el parinirvāṇa, generalmente el 15 de febrero. Estas son fechas del calendario japonés moderno. El programa de retiros, oficios y visitas de cada centro puede variar. La ficha de [[soto|Sōtō]] desarrolla también Higan, en torno a los equinoccios, Obon con fechas regionales, servicios memoriales familiares y conmemoraciones de sus dos grandes ancestros Dōgen y Keizan. [530]
 
 ## Fuentes
 

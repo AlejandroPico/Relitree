@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 10234
+palabras: 10264
 fuentes:
   - "https://www.pewresearch.org/religion/2025/06/09/hindu-population-change/"
   - "https://pluralism.org/hinduism"
@@ -1395,7 +1395,7 @@ Para [[won|Won]], la recopilación de Naciones Unidas registra 84.141 personas e
 
 ### Japón: registros de templos y pertenencia religiosa
 
-El *Shūkyō nenkan* de la Agencia para Asuntos Culturales reúne estadísticas administrativas por organizaciones. Para el [[zen|Zen japonés]], el año y la definición de las categorías de cada una de sus ramas deben verificarse antes de comparar sus datos. Los hogares vinculados a un templo, las personas que asisten a retiros y quienes declaran una identidad religiosa en una encuesta son poblaciones medidas mediante criterios diferentes. La ficha de Zen mantiene sin cuantificar el total de practicantes. [596]
+El *Shūkyō nenkan* de la Agencia para Asuntos Culturales reúne estadísticas administrativas por organizaciones. Para el [[zen|Zen japonés]], el año y la definición de las categorías de cada una de sus ramas deben verificarse antes de comparar sus datos. Los hogares vinculados a un templo, las personas que asisten a retiros y quienes declaran una identidad religiosa en una encuesta son poblaciones medidas mediante criterios diferentes. Las fichas de Zen y [[soto|Sōtō]] mantienen sin cuantificar el total mundial de practicantes: los directorios de centros y los anuarios japoneses identifican entidades y relaciones administrativas, no una población de individuos distintos comparable con todos los demás nodos del atlas. [596]
 
 ## Fuentes
 

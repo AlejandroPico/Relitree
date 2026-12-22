@@ -1,7 +1,7 @@
 ---
 estado: completo
 fase: E46
-palabras: 10208
+palabras: 10214
 ficha_resumen: {"Nombre":"Zen (禪; en grafía japonesa moderna, 禅)","Familia":"Budismo mahayana; recepción japonesa del Chan","Hito en el atlas":"1191, regreso de Eisai de China; hubo contactos anteriores","Escuelas":"Rinzai, Sōtō y Ōbaku; diversas ramas y redes de templos","Prácticas":"Zazen, estudio de casos, preceptos, liturgia y servicio comunitario","Textos":"Sutras mahayana, colecciones de casos, escritos de maestros y reglas monásticas","Lugares":"Kennin-ji, Eihei-ji, Sōji-ji, Manpuku-ji y otros centros","Demografía":"Sin una cifra única comparable de practicantes; distinguir registros de templos, hogares y encuestas"}
 fuentes:
   - "https://plato.stanford.edu/entries/japanese-zen/"
@@ -106,7 +106,7 @@ La continuidad de la comunidad después de Dōgen dependió de religiosos como E
 
 La expansión medieval de Sōtō se apoyó en vínculos locales. Un templo podía sostenerse mediante terrenos o aportaciones de señores y aldeas, hacerse cargo de ritos de difuntos y formar a los religiosos que asumirían nuevas casas. La relación entre sede y filial daba a una comunidad pequeña acceso a un linaje de ordenación y a modelos litúrgicos. A los patronos les ofrecía continuidad del memorial, educación y prestigio local. El trabajo monográfico de William Bodiford muestra cómo las trayectorias regionales y los rituales ayudan a explicar una expansión que se vuelve difícil de entender si solo se examinan las enseñanzas atribuidas al fundador. [4]
 
-Las instituciones actuales de Sōtō recuerdan a Dōgen y a Keizan conjuntamente, con Eihei-ji y Sōji-ji como sus dos templos principales. Sōji-ji se trasladó a Yokohama a comienzos del siglo XX después de un incendio en la sede de Noto. En el recorrido histórico hay, por ello, lugares asociados a la fundación y lugares donde se desarrolló la actividad institucional posterior. Para quien peregrina, estudia archivos o visita el edificio, la distinción cambia el sentido de la visita. Un lugar puede conservar una memoria fundacional aunque la administración principal y la formación regular hayan pasado a otro. La entrada de [[soto|Sōtō]] corresponde a una entrega propia del plan. [4, 15, 21]
+Las instituciones actuales de Sōtō recuerdan a Dōgen y a Keizan conjuntamente, con Eihei-ji y Sōji-ji como sus dos templos principales. Sōji-ji se trasladó a Yokohama a comienzos del siglo XX después de un incendio en la sede de Noto. En el recorrido histórico hay, por ello, lugares asociados a la fundación y lugares donde se desarrolló la actividad institucional posterior. Para quien peregrina, estudia archivos o visita el edificio, la distinción cambia el sentido de la visita. Un lugar puede conservar una memoria fundacional aunque la administración principal y la formación regular hayan pasado a otro. La entrada de [[soto|Sōtō]] desarrolla su historia, transmisión, textos y formación y documenta sus dos monasterios principales. [4, 15, 21]
 
 ## 4. Kamakura, Kioto y las redes de Rinzai
 

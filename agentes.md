@@ -130,7 +130,7 @@ Antes de retomar una fase, consultar el reparto y las casillas de `enciclopedia/
 
 ### Punto de relevo
 
-**Relevo actual (1.8.117).** Zen (E46.3a) está completo. E46 lleva cinco de doce entradas. La siguiente entrega es Sōtō (E46.3b).
+**Relevo actual (1.8.118).** Zen (E46.3a) y Sōtō (E46.3b) están completos. E46 lleva seis de doce entradas. La siguiente entrega es Luoísmo (E46.4a).
 
 En la versión 1.7.51 está completa la fase E14, entregas 14.1–14.6. Sus doce entradas se abren desde sus entidades en el árbol. Los seis artículos de 14.4–14.6 tienen entre 5.000 y 5.500 palabras de cuerpo y dos esquemas cada uno. El objetivo de ampliación editorial sigue siendo 10.000 palabras por artículo. El glosario y los cinco temas comparativos de E01 recogen la fase. El índice de la Enciclopedia destaca en negrita los artículos con estado completo a partir de E14.
 
@@ -379,3 +379,6 @@ Relitree 1.8.115. Complemento documental E40.1 cerrado: se incorporan ocho fotog
 Relitree 1.8.116. Corrección de publicación del complemento E40.1: los ocho JPEG se sitúan en `enciclopedia/medios`, la carpeta fuente que la compilación copia a `public/datos/medios`. Se mantiene la ruta pública `datos/medios/` de las figuras. La compilación comprueba que las imágenes locales de los artículos existen tanto en el origen como en la salida. Las dos fichas conservan sus 25.520 palabras de cuerpo, 21 esquemas originales y ocho fotografías. E40: 11/11; E46: 4/12. Siguiente: Zen (E46.3a).
 
 Relitree 1.8.117. E46.3a completa Zen con 10.208 palabras de cuerpo, 11 figuras reutilizadas (siete fotografías o reproducciones acreditadas y cuatro esquemas de Relitree) y 36 referencias. Se distinguen la implantación medieval, los linajes Rinzai, Sōtō y Ōbaku, el registro de los hogares, la liturgia, la simbología y la recepción internacional. Se revisan E01 (05–10), Budismo, Budismo chan y Zen: historia y koans. El año 1191 se mantiene como hito de transmisión y se documentan las limitaciones de las cifras de afiliación. E46 alcanza cinco de doce entradas completas. Siguiente entrega E46.3b, Sōtō.
+
+
+Relitree 1.8.118. E46.3b completa Sōtō con 12.017 palabras de cuerpo, 12 figuras (cuatro fotografías o reproducciones acreditadas nuevas de Dōgen, Keizan y Sōji-ji, dos reutilizadas y seis esquemas originales) y 33 referencias. Se desarrollan la transmisión Caodong, Dōgen y Keizan, los dos monasterios principales, shikantaza, práctica-realización, preceptos, corpus textual, disciplina, culto familiar, festividades, simbología, mujeres y difusión internacional. Se mantiene 1227 como hito de retorno de Dōgen; la cifra mundial de fieles permanece desconocida. Revisión acumulativa de E01 (05–10), Budismo, Budismo mahayana, Budismo chan, Zen y Zen: historia y koans. E46 alcanza seis de doce entradas completas; quedan seis. Siguiente: Luoísmo (E46.4a).

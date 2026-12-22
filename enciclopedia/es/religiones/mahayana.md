@@ -1,7 +1,7 @@
 ---
 estado: completo
 fase: E45
-palabras: 10756
+palabras: 10784
 ficha_resumen: {"Ámbito":"India histórica, Asia oriental, Himalaya y redes internacionales","Cronología":"Documentación desde los primeros siglos de nuestra era","Tipo":"Familia de tradiciones budistas","Ideal":"Camino del bodhisattva y aspiración a la budeidad","Textos":"Sutras mahayana, tratados y comentarios","Filosofías":"Madhyamaka, Yogācāra y desarrollos regionales","Demografía":"Sin recuento universal desglosado por escuela"}
 fuentes:
   - "https://doi.org/10.1093/obo/9780195393521-0145"
@@ -413,7 +413,7 @@ La dedicación de méritos en favor de los fallecidos adquiere formas adaptadas 
 
 ### 8.3. Meditación y ritual
 
-Los métodos de meditación del Mahāyāna varían. Los escritos de formación filosófica desarrollan investigaciones acerca de la impermanencia y la vacuidad. Las prácticas de atención, concentración y contemplación se enseñan de acuerdo con tradiciones que pueden incluir el uso de objetos visuales o formulaciones mentales. En las escuelas Chan y Zen existen modalidades de asiento y trabajo con encuentros o casos de maestros; el hecho de que compartan antecedentes no determina que sus técnicas y su forma de instrucción sean idénticas. Las enseñanzas de Tierra Pura incluyen formas de recitación y de contemplación que pueden combinarse con otros ejercicios.
+Los métodos de meditación del Mahāyāna varían. Los escritos de formación filosófica desarrollan investigaciones acerca de la impermanencia y la vacuidad. Las prácticas de atención, concentración y contemplación se enseñan de acuerdo con tradiciones que pueden incluir el uso de objetos visuales o formulaciones mentales. En las escuelas Chan y Zen existen modalidades de asiento y trabajo con encuentros o casos de maestros; el hecho de que compartan antecedentes no determina que sus técnicas y su forma de instrucción sean idénticas. En [[soto|Sōtō]], la formulación de práctica-realización de Dōgen, la práctica de shikantaza y los dieciséis preceptos del bodhisattva se desarrollan en un contexto de enseñanza y vida comunitaria. Las enseñanzas de Tierra Pura incluyen formas de recitación y de contemplación que pueden combinarse con otros ejercicios.
 
 La recitación de una dhāraṇī, fórmula extensa transmitida con una función religiosa, merece distinguirse del estudio de un tratado o de una instrucción meditativa. Los textos pueden emplear estas fórmulas en relación con la protección, la memoria y la realización de determinadas prácticas. Algunas adquieren presencia en oficios monásticos y contextos laicos. La categoría no coincide necesariamente con la de tantra. Comparar manuscritos, traducciones y usos litúrgicos ayuda a explicar cómo una fórmula cuya pronunciación se transmite conservando parte de los sonidos de una lengua antigua se integra en servicios realizados en otra lengua.
 
