@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 10922
+palabras: 10984
 fuentes:
   - "https://fid4sa-repository.ub.uni-heidelberg.de/110/1/VedicCanon_1997.pdf"
   - "https://ich.unesco.org/en/RL/vedic-chanting-00062"
@@ -773,6 +773,7 @@ fuentes:
   - "https://uhpress.hawaii.edu/title/soto-zen-in-medieval-japan/"
   - "https://plato.stanford.edu/entries/buddhism-tiantai/"
   - "https://uhpress.hawaii.edu/title/saicho-the-establishment-of-the-japanese-tendai-school/"
+  - "https://doi.org/10.1093/acrefore/9780199340378.013.575"
 ---
 
 # Historia del estudio de las religiones
@@ -1607,6 +1608,11 @@ En [[tendai|Tendai]], 806 señala el reconocimiento de la escuela bajo el sistem
 ### Jōdo-shū y Jōdo Shinshū: formación y desarrollo
 
 El año 1175 de [[jodo|Jōdo-shū y Jōdo Shinshū]] remite al inicio histórico de la enseñanza escogida de Hōnen; Shinran se vinculó a ella en 1201 y la desarrolló de manera particular. La actividad de Eshinni y Kakushinni, la labor posterior de Rennyo y la diferenciación de los dos Honganji en 1602 muestran que la historia institucional no es idéntica a la biografía del fundador.
+
+
+### Nichiren y el Japón de Kamakura
+
+La proclamación de 1253 en Seichō-ji constituye la fecha de [[nichiren|Nichiren]] en el árbol, no la fundación jurídica de todos los linajes. La herencia de Tiantai y Tendai, los tratados de 1260–1276 y la pluralidad de transmisiones tras 1282 explican la formación de una familia de tradiciones. Las reorganizaciones de Meiji y los movimientos laicos del siglo XX introdujeron nuevas divisiones.
 
 ## Fuentes
 
@@ -2466,3 +2472,4 @@ El año 1175 de [[jodo|Jōdo-shū y Jōdo Shinshū]] remite al inicio histórico
 754. Duncan Ryūken Williams, The Other Side of Zen: A Social History of Sōtō Zen Buddhism in Tokugawa Japan, Princeton University Press, 2005.
 755. [Brook Ziporyn, Tiantai Buddhism, Stanford Encyclopedia of Philosophy](https://plato.stanford.edu/entries/buddhism-tiantai/).
 756. [Paul Groner, Saichō: The Establishment of the Japanese Tendai School](https://uhpress.hawaii.edu/title/saicho-the-establishment-of-the-japanese-tendai-school/).
+757. [Jacqueline I. Stone, Nichiren, Oxford Research Encyclopedia of Religion](https://doi.org/10.1093/acrefore/9780199340378.013.575).

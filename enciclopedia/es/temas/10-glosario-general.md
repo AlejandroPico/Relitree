@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 10847
+palabras: 10904
 fuentes:
   - "https://fid4sa-repository.ub.uni-heidelberg.de/110/1/VedicCanon_1997.pdf"
   - "https://vedicheritage.gov.in/introduction/"
@@ -719,6 +719,7 @@ fuentes:
   - "https://www.metmuseum.org/fr/essays/zen-buddhism"
   - "https://plato.stanford.edu/entries/buddhism-tiantai/"
   - "https://uhpress.hawaii.edu/title/saicho-the-establishment-of-the-japanese-tendai-school/"
+  - "https://nichirenlibrary.org/en/wnd-1/Content/39"
 ---
 
 # Glosario general
@@ -1684,6 +1685,11 @@ Sấm Giảng Thi Văn: corpus de enseñanzas y composiciones poéticas atribuid
 
 **Senju nembutsu**: práctica escogida del recuerdo de Amida. **Shinjin**: corazón confiado, interpretado por Shinran como recibido del Voto. **Tariki**: otro poder, distinto del cálculo del poder propio. **Ōsō ekō y gensō ekō**: dedicación que se relaciona con ir a la Tierra Pura y retornar en beneficio de los seres. **Hōonkō**: conmemoración de gratitud por Shinran. Véase [[jodo|Jōdo-shū y Jōdo Shinshū]].
 
+
+### Daimoku, honzon, kaidan y mappō
+
+Daimoku es el título del Sutra del Loto y su recitación; honzon, el objeto central de veneración; kaidan, el lugar o marco de establecimiento de la práctica, con interpretaciones institucionales diferenciadas. Mappō es la edad final del Dharma según una periodización budista. Ichinen sanzen designa los tres mil ámbitos en un instante de pensamiento. Véase [[nichiren|budismo nichiren]].
+
 ## Fuentes
 
 - Relitree. [Guía para agentes y colaboradores](https://github.com/AlejandroPico/Relitree/blob/main/agentes.md).
@@ -2481,3 +2487,4 @@ Sấm Giảng Thi Văn: corpus de enseñanzas y composiciones poéticas atribuid
 698. [The Metropolitan Museum of Art, Zen Buddhism, ensayo de historia del arte](https://www.metmuseum.org/fr/essays/zen-buddhism)
 699. [Brook Ziporyn, Tiantai Buddhism, Stanford Encyclopedia of Philosophy](https://plato.stanford.edu/entries/buddhism-tiantai/).
 700. [Paul Groner, Saichō: The Establishment of the Japanese Tendai School](https://uhpress.hawaii.edu/title/saicho-the-establishment-of-the-japanese-tendai-school/).
+701. [Nichiren, Kanjin honzon shō, traducción de Nichiren Buddhism Library](https://nichirenlibrary.org/en/wnd-1/Content/39).

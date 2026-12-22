@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 10804
+palabras: 10871
 fuentes:
   - "https://academic.oup.com/book/50014/chapter-abstract/422709244"
   - "https://gretil.sub.uni-goettingen.de/gretil.htm"
@@ -617,6 +617,7 @@ fuentes:
   - "https://plato.stanford.edu/entries/buddhism-tiantai/"
   - "https://uhpress.hawaii.edu/title/saicho-the-establishment-of-the-japanese-tendai-school/"
   - "https://plato.stanford.edu/entries/japanese-pure-land/"
+  - "https://nichirenlibrary.org/en/wnd-1/Content/39"
 ---
 
 # Simbología religiosa comparada
@@ -1438,6 +1439,11 @@ En [[tendai|Tendai]], la imagen de Yakushi y la lámpara del Konpon Chūdō de E
 
 En [[jodo|Jōdo-shū y Jōdo Shinshū]], las imágenes de Amida y las caligrafías del nombre se relacionan con el Voto. El raigō representa su llegada con el séquito; las figuras de Hōnen y Shinran y los recintos de Chion-in y Honganji tienen significados históricos distintos. Byōdō-in ilustra la cultura Heian de Tierra Pura anterior a ambas escuelas.
 
+
+### Mandala caligráfico y cultura visual de Nichiren
+
+Los mandalas del [[nichiren|budismo nichiren]] inscriben el título del Sutra del Loto y nombres de personajes de su asamblea. El honzon desempeña una función ritual que no se identifica con un emblema gráfico universal. Hay variantes entre los testimonios medievales y las ramas modernas; un dibujo nuevo de Relitree no constituiría un objeto autorizado de veneración. El loto es un motivo panbudista y no un símbolo exclusivo.
+
 ## Fuentes
 
 - The Metropolitan Museum of Art. [The Art of South and Southeast Asia: A Resource for Educators](https://resources.metmuseum.org/resources/metpublications/pdf/The_Art_of_South_and_Southeast_Asia_A_Resource_for_Educators.pdf). Apartados de iconografía budista.
@@ -2127,3 +2133,4 @@ En [[jodo|Jōdo-shū y Jōdo Shinshū]], las imágenes de Amida y las caligrafí
 603. [Brook Ziporyn, Tiantai Buddhism, Stanford Encyclopedia of Philosophy](https://plato.stanford.edu/entries/buddhism-tiantai/).
 604. [Paul Groner, Saichō: The Establishment of the Japanese Tendai School](https://uhpress.hawaii.edu/title/saicho-the-establishment-of-the-japanese-tendai-school/).
 605. [Dennis Hirota, Japanese Pure Land Philosophy, Stanford Encyclopedia of Philosophy](https://plato.stanford.edu/entries/japanese-pure-land/).
+606. [Nichiren, Kanjin honzon shō, traducción de Nichiren Buddhism Library](https://nichirenlibrary.org/en/wnd-1/Content/39).

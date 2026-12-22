@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 10531
+palabras: 10578
 fuentes:
   - "https://www.pewresearch.org/religion/2025/06/09/hindu-population-change/"
   - "https://pluralism.org/hinduism"
@@ -616,6 +616,7 @@ fuentes:
   - "https://plato.stanford.edu/entries/buddhism-tiantai/"
   - "https://uhpress.hawaii.edu/title/saicho-the-establishment-of-the-japanese-tendai-school/"
   - "https://plato.stanford.edu/entries/japanese-pure-land/"
+  - "https://www.bunka.go.jp/tokei_hakusho_shuppan/hakusho_nenjihokokusho/shukyo_nenkan/pdf/r06nenkan.pdf"
 ---
 
 # Mapa religioso actual: demografía y tendencias
@@ -1419,6 +1420,11 @@ El [[tendai|Tendai]] japonés comprende instituciones cuya historia remite a Hie
 
 La ficha [[jodo|Jōdo-shū y Jōdo Shinshū]] reúne dos trayectorias por conveniencia genealógica, no una organización común. Los datos del anuario japonés distinguen organizaciones y recuentos administrativos que no equivalen a personas únicas. Las ramas de Shinshū y las organizaciones derivadas de Hōnen mantienen criterios propios y no se suman automáticamente como un dato de población.
 
+
+### Pluralidad institucional nichirenista
+
+[[nichiren|Budismo nichiren]] no es sinónimo de una única organización. Nichiren-shū, Nichiren Shōshū, Honmon Butsuryū-shū y movimientos modernos como Sōka Gakkai mantienen redes propias. Las cifras de hogares, miembros inscritos y asistentes no se agregan sin unidades comparables. Los anuarios administrativos japoneses no equivalen a un censo mundial.
+
 ## Fuentes
 
 - Conrad Hackett y colaboradores. [How the Global Religious Landscape Changed From 2010 to 2020](https://www.pewresearch.org/religion/2025/06/09/how-the-global-religious-landscape-changed-from-2010-to-2020/). Pew Research Center, 2025.
@@ -2080,3 +2086,4 @@ La ficha [[jodo|Jōdo-shū y Jōdo Shinshū]] reúne dos trayectorias por conven
 597. [Brook Ziporyn, Tiantai Buddhism, Stanford Encyclopedia of Philosophy](https://plato.stanford.edu/entries/buddhism-tiantai/).
 598. [Paul Groner, Saichō: The Establishment of the Japanese Tendai School](https://uhpress.hawaii.edu/title/saicho-the-establishment-of-the-japanese-tendai-school/).
 599. [Dennis Hirota, Japanese Pure Land Philosophy, Stanford Encyclopedia of Philosophy](https://plato.stanford.edu/entries/japanese-pure-land/).
+600. [Agencia de Asuntos Culturales de Japón, anuario de religiones 2024](https://www.bunka.go.jp/tokei_hakusho_shuppan/hakusho_nenjihokokusho/shukyo_nenkan/pdf/r06nenkan.pdf).

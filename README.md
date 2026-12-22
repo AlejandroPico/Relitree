@@ -1,5 +1,9 @@
 # Relitree
 
+**Versión 1.8.125**
+
+E47.1a completa Budismo nichiren con 11.241 palabras de cuerpo, 15 figuras (dos reproducciones nuevas acreditadas, dos reutilizadas y once esquemas originales) y 28 referencias. Se estudian Nichiren, Kamakura, Minobu, el Sutra del Loto, mappō, ichinen sanzen, daimoku, honzon, las tres grandes leyes, las transmisiones y movimientos modernos. Se conserva 1253 como fecha de proclamación, no como fecha jurídica común de las escuelas. Revisión acumulativa de E01 (05–10), Budismo, Mahayana, Tiantai, Tendai y Tierra Pura japonesa. E47: una de doce entradas; quedan once. Siguiente: Reiyūkai (E47.1b).
+
 **Versión 1.8.124**
 
 E46.6b completa Jōdo-shū y Jōdo Shinshū con 10.434 palabras de cuerpo, 18 figuras (una fotografía nueva acreditada, seis reutilizadas y once esquemas originales) y 37 referencias. Se estudian Hōnen y Shinran, los tres sutras y los Votos de Amida, la selección del nembutsu, shinjin y tariki, Eshinni y Kakushinni, las ramas Chinzei y Seizan, Kyōgyōshinshō y Tannishō, los siete patriarcas, Rennyo y la diferenciación de los Honganji en 1602. Se conserva 1175 como referencia de Jōdo-shū, sin confundir las dos escuelas ni sumar sus poblaciones declaradas. Revisión acumulativa de E01 (05–10), Budismo, Mahayana, Tierra Pura, Tendai y Tiantai. E46: doce de doce entradas completas; fase cerrada. Siguiente: Budismo nichiren (E47).

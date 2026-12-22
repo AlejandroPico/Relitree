@@ -1,7 +1,7 @@
 ---
 estado: completo
 fase: E46
-palabras: 10243
+palabras: 10308
 ficha_resumen: {"Ámbito":"Japón y comunidades internacionales","Cronología":"806: reconocimiento escolar; 822: aprobación de la ordenación Mahāyāna","Fundador":"Saichō (766/767–822)","Tipo":"Escuela budista Mahāyāna","Textos":"Sutra del Loto, comentarios Tiantai, tratados Tendai","Doctrina":"Vehículo Único, preceptos del bodhisattva, Taimitsu y shikan","Patrimonio":"Enryaku-ji, monte Hiei; Mii-dera; Kan’ei-ji","Ramas históricas":"Sanmon y Jimon","Demografía":"Sin recuento mundial compatible"}
 fuentes:
   - "https://www.tendai.or.jp/english/"
@@ -30,6 +30,7 @@ fuentes:
   - "https://commons.wikimedia.org/wiki/File:Konponchudo,_Enryakuji_-_IMG_6201.JPG"
   - "https://commons.wikimedia.org/wiki/File:Lotus_Sutra_Or.8210_S.1058.jpg"
   - "https://plato.stanford.edu/entries/japanese-pure-land/"
+  - "https://www.princeton.edu/~jstone/Articles%20on%20the%20Lotus%20Sutra%20Tendai%20and%20Nichiren%20Buddhism/Medieval%20Tendai%20Thought%20and%20the%20New%20Kamakura%20Buddhism%20-%20A%20Rec.pdf"
 ---
 # Tendai
 
@@ -419,6 +420,11 @@ En conjunto, Tendai muestra cómo una tradición budista puede integrar la inter
 
 La formación de Hōnen y Shinran en Hiei y el papel precedente de Genshin permiten comprender los antecedentes Tendai de la [[jodo|Tierra Pura japonesa]]. Las comunidades de los dos maestros se desarrollaron de forma diferenciada. El nembutsu de Hōnen y la confianza expresada como shinjin de Shinran no son una mera repetición de la clasificación contemplativa de Zhiyi.
 
+
+### Nichiren y la continuidad doctrinal
+
+La proclamación de [[nichiren|Nichiren]] en 1253 se apoya en una larga formación y recepción de las categorías de Tendai. La distinción entre shakumon y honmon, así como ichinen sanzen y el interés en la época final, ofrecen claves de continuidad. La selección exclusiva de la enseñanza del Loto y el énfasis en su daimoku explican también el carácter de polémica y reforma del nuevo movimiento.
+
 ## Fuentes
 
 1. [Tendai-shū, Dengyō Daishi’s Life and Teaching](https://www.tendai.or.jp/english/).
@@ -447,3 +453,4 @@ La formación de Hōnen y Shinran en Hiei y el papel precedente de Genshin permi
 24. [Daderot, Konpon Chūdō, 2010, registro de procedencia y licencia](https://commons.wikimedia.org/wiki/File:Konponchudo,_Enryakuji_-_IMG_6201.JPG).
 25. [Fragmento del Sutra del Loto, British Library, Or.8210/S.1058](https://commons.wikimedia.org/wiki/File:Lotus_Sutra_Or.8210_S.1058.jpg).
 26. [Dennis Hirota, Japanese Pure Land Philosophy, Stanford Encyclopedia of Philosophy](https://plato.stanford.edu/entries/japanese-pure-land/).
+27. [Jacqueline I. Stone, Medieval Tendai Thought and the New Kamakura Buddhism: A Reconsideration](https://www.princeton.edu/~jstone/Articles%20on%20the%20Lotus%20Sutra%20Tendai%20and%20Nichiren%20Buddhism/Medieval%20Tendai%20Thought%20and%20the%20New%20Kamakura%20Buddhism%20-%20A%20Rec.pdf).

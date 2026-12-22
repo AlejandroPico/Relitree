@@ -1,7 +1,7 @@
 ---
 estado: completo
 fase: E46
-palabras: 10434
+palabras: 10499
 ficha_resumen: {"Ámbito":"Japón y redes internacionales","Cronología":"1175: enseñanza de Hōnen; Shinran desde 1201; Honganji posterior","Maestros":"Hōnen y Shinran","Tipo":"Dos escuelas japonesas de Tierra Pura","Textos":"Tres sutras de la Tierra Pura; Senchakushū; Kyōgyōshinshō; Tannishō","Doctrina":"Voto de Amida, nembutsu, shinjin y tariki","Centros":"Chion-in y Zōjō-ji (Jōdo-shū); Honganji oriental y occidental y otras ramas (Shinshū)","Demografía":"No se agregan recuentos incompatibles"}
 fuentes:
   - "https://www.bdkamerica.org/product/the-three-pure-land-sutras/"
@@ -41,6 +41,7 @@ fuentes:
   - "https://commons.wikimedia.org/wiki/File:Byodoin.jpg"
   - "https://www.bdkamerica.org/product/senchaku-hongan-nembutsu-shu-a-collection-of-passages-on-the-nembutsu/"
   - "https://www.chion-in.or.jp/en/event/event/372/"
+  - "https://doi.org/10.1093/acrefore/9780199340378.013.575"
 ---
 # Jōdo-shū y Jōdo Shinshū
 
@@ -463,6 +464,11 @@ Jōdo-shū y las ramas de Jōdo Shinshū se reconocen mediante categorías que n
 El árbol de Relitree utiliza 1175 como hito de la formulación histórica del camino de Hōnen, no como una fecha única de fundación de todas las ramas de Tierra Pura japonesa. La trayectoria de Shinran, la posterior expansión de Honganji, la diferenciación institucional de 1602 y los linajes de Seizan, Chinzei, Takada y Bukkōji muestran etapas distintas. En su conjunto, las dos escuelas ofrecen una perspectiva sobre el significado del Voto, la experiencia del ser humano ordinario y las maneras en que la confianza y la práctica religiosa pueden relacionarse sin caer en la pretensión de autosuficiencia. El lector puede ampliar la comparación en [[tierra-pura|Budismo de la Tierra Pura]] y [[tendai|Tendai]], conservando las diferencias institucionales y doctrinales estudiadas aquí.
 
 
+
+### La respuesta de Nichiren a mappō
+
+[[nichiren|Nichiren]] y los maestros de Tierra Pura de Kamakura partieron de una discusión sobre la eficacia de la enseñanza en un mundo marcado por mappō. Sus respuestas fueron diferentes: Nichiren juzgó definitiva la práctica del título del Loto y polemizó con la selección del nembutsu. Las formulaciones de Hōnen y Shinran deben leerse en su propio horizonte, no solo a través de la crítica nichirenista.
+
 ## Fuentes
 
 1. [Hisao Inagaki (trad.), The Three Pure Land Sutras, BDK America](https://www.bdkamerica.org/product/the-three-pure-land-sutras/).
@@ -502,3 +508,4 @@ El árbol de Relitree utiliza 1175 como hito de la formulación histórica del c
 35. [Registro de procedencia y licencia de la ilustración reutilizada: byodoin](https://commons.wikimedia.org/wiki/File:Byodoin.jpg).
 36. [Hōnen, Senchaku Hongan Nembutsu Shū, trad. Morris Augustine y Tesshō Kondō, BDK America](https://www.bdkamerica.org/product/senchaku-hongan-nembutsu-shu-a-collection-of-passages-on-the-nembutsu/).
 37. [Chion-in, Gyoki Dai-e: memorial de Hōnen y calendario anual](https://www.chion-in.or.jp/en/event/event/372/).
+38. [Jacqueline I. Stone, Nichiren, Oxford Research Encyclopedia of Religion](https://doi.org/10.1093/acrefore/9780199340378.013.575).

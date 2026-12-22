@@ -1,7 +1,7 @@
 ---
 estado: completo
 fase: E45
-palabras: 10937
+palabras: 11002
 ficha_resumen: {"Ámbito":"India histórica, Asia oriental, Himalaya y redes internacionales","Cronología":"Documentación desde los primeros siglos de nuestra era","Tipo":"Familia de tradiciones budistas","Ideal":"Camino del bodhisattva y aspiración a la budeidad","Textos":"Sutras mahayana, tratados y comentarios","Filosofías":"Madhyamaka, Yogācāra y desarrollos regionales","Demografía":"Sin recuento universal desglosado por escuela"}
 fuentes:
   - "https://doi.org/10.1093/obo/9780195393521-0145"
@@ -60,6 +60,7 @@ fuentes:
   - "https://uhpress.hawaii.edu/title/the-scriptures-of-won-buddhism-a-translation-of-wonbulgyo-kyojon-with-introduction/"
   - "https://onlinelibrary.wiley.com/doi/10.1111/j.1540-6253.1988.tb00606.x"
   - "https://uhpress.hawaii.edu/title/saicho-the-establishment-of-the-japanese-tendai-school/"
+  - "https://doi.org/10.1093/acrefore/9780199340378.013.575"
 ---
 # Budismo mahayana
 
@@ -505,6 +506,11 @@ La tradición [[hoa-hao|Hòa Hảo]] se vincula a la historia devocional y refor
 
 [[jodo|Jōdo-shū y Jōdo Shinshū]] constituyen dos tradiciones Mahāyāna cuya comprensión de Amida y la aspiración a Sukhāvatī enlaza las escrituras y los comentarios de Asia oriental. Hōnen seleccionó el nembutsu conforme al Voto; Shinran profundizó en la confianza recibida y la gratitud, sin negar la importancia ética y comunitaria de la vida diaria.
 
+
+### El Sutra del Loto en la obra de Nichiren
+
+La reinterpretación medieval japonesa del Loto en [[nichiren|Nichiren]] privilegia el capítulo decimosexto y la práctica del daimoku en mappō. El potencial universal del despertar y la inclusión mutua de los mundos se vinculan a una determinada lectura de la edad final. Las escuelas discuten la identidad del Buda original y el papel de Nichiren, por lo que su respuesta no es representativa de todo Mahāyāna.
+
 ## Fuentes
 
 1. [David Drewes, Early Mahayana, Oxford Bibliographies in Buddhism](https://doi.org/10.1093/obo/9780195393521-0145).
@@ -617,3 +623,4 @@ La tradición [[hoa-hao|Hòa Hảo]] se vincula a la historia devocional y refor
 
 55. [Bongkil Chung, Won Buddhism: A Synthesis of the Moral Systems of Confucianism and Buddhism](https://onlinelibrary.wiley.com/doi/10.1111/j.1540-6253.1988.tb00606.x).
 56. [Paul Groner, Saichō: The Establishment of the Japanese Tendai School](https://uhpress.hawaii.edu/title/saicho-the-establishment-of-the-japanese-tendai-school/).
+57. [Jacqueline I. Stone, Nichiren, Oxford Research Encyclopedia of Religion](https://doi.org/10.1093/acrefore/9780199340378.013.575).

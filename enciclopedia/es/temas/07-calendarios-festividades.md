@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 10281
+palabras: 10337
 fuentes:
   - "https://books.google.com/books?vid=ISBN0521438780"
   - "https://academic.oup.com/book/36659"
@@ -544,6 +544,7 @@ fuentes:
   - "https://plato.stanford.edu/entries/buddhism-tiantai/"
   - "https://uhpress.hawaii.edu/title/saicho-the-establishment-of-the-japanese-tendai-school/"
   - "https://plato.stanford.edu/entries/japanese-pure-land/"
+  - "https://www.nichirenshoshu.or.jp/eng/ceremonies.html"
 ---
 
 # Calendarios y festividades del mundo
@@ -1373,6 +1374,11 @@ La escuela [[tendai|Tendai]] conmemora a Saichō mediante el Sange-e, tradiciona
 
 [[jodo|Jōdo-shū y Jōdo Shinshū]] poseen calendarios particulares: Chion-in celebra Gyoki Dai-e del 18 al 25 de abril; Nishi Honganji celebra Hōonkō del 9 al 16 de enero e Higashi Honganji del 21 al 28 de noviembre. Los templos locales organizan también sus propias fechas de celebración, además de observancias como Higan y Obon.
 
+
+### Conmemoraciones de Nichiren
+
+El nacimiento de Nichiren, la proclamación de Seichō-ji (28 de abril) y su muerte (13 de octubre) tienen conmemoraciones en diversas comunidades del [[nichiren|budismo nichiren]]. Oeshiki es el recuerdo de su fallecimiento. Las celebraciones de Taiseki-ji en noviembre ilustran diferencias de calendario entre instituciones. Las fechas convencionales deben distinguirse de las conversiones del calendario japonés histórico.
+
 ## Fuentes
 
 - U.S. Naval Observatory. [Introduction to Calendars](https://aa.usno.navy.mil/faq/calendars).
@@ -1973,3 +1979,4 @@ La escuela [[tendai|Tendai]] conmemora a Saichō mediante el Sange-e, tradiciona
 531. [Brook Ziporyn, Tiantai Buddhism, Stanford Encyclopedia of Philosophy](https://plato.stanford.edu/entries/buddhism-tiantai/).
 532. [Paul Groner, Saichō: The Establishment of the Japanese Tendai School](https://uhpress.hawaii.edu/title/saicho-the-establishment-of-the-japanese-tendai-school/).
 533. [Dennis Hirota, Japanese Pure Land Philosophy, Stanford Encyclopedia of Philosophy](https://plato.stanford.edu/entries/japanese-pure-land/).
+534. [Nichiren Shōshū, ceremonias](https://www.nichirenshoshu.or.jp/eng/ceremonies.html).

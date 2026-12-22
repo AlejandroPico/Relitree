@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 11354
+palabras: 11429
 fuentes:
   - "https://obnb.uk/p16707532-the-rigveda-the-earliest-religious-poetry-of-india"
   - "https://fid4sa-repository.ub.uni-heidelberg.de/110/1/VedicCanon_1997.pdf"
@@ -1520,6 +1520,11 @@ La escuela [[tiantai|Tiantai]] distingue el Sutra del Loto de los comentarios de
 ### Jōdo-shū y Jōdo Shinshū: corpus de Tierra Pura
 
 Las dos tradiciones de [[jodo|Tierra Pura japonesa]] utilizan los sutras mayor, de la Contemplación y menor. Hōnen argumenta la práctica seleccionada en el Senchakushū; Shinran expone la enseñanza, práctica, shinjin y realización en el Kyōgyōshinshō. El Tannishō es atribuido a Yuien, que recuerda palabras de Shinran y discute divergencias: no es una obra autógrafa del maestro.
+
+
+### El Loto y el corpus de Nichiren
+
+El [[nichiren|budismo nichiren]] ofrece un ejemplo de relectura de una escritura preexistente. La traducción de Kumārajīva en veintiocho capítulos, transmitida por Tiantai y Tendai, fundamenta la centralidad del daimoku; el capítulo segundo expone los medios hábiles y el decimosexto la vida del Tathāgata. Los escritos de Nichiren incluyen tratados y cartas de diversa naturaleza, con problemas propios de transmisión y autenticidad. No deben confundirse con un nuevo sutra ni reducirse a una sola edición institucional.
 
 ## Fuentes
 
