@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 10606
+palabras: 10658
 fuentes:
   - "https://academic.oup.com/book/50014/chapter-abstract/422709244"
   - "https://gretil.sub.uni-goettingen.de/gretil.htm"
@@ -1393,6 +1393,8 @@ Los motivos iconográficos del [[tierra-pura|budismo de la Tierra Pura]] compren
 La imagen del loto tiene significados muy extendidos en la iconografía budista; no identifica por sí sola a las sociedades llamadas Loto Blanco. Maitreya es el buda futuro de una tradición extensísima, mientras que la Madre no nacida (Wusheng laomu) aparece en determinados textos religiosos chinos posteriores. Su estudio exige separar la descripción del objeto, la fecha, la procedencia y la recepción por comunidades documentadas. [579, 580, 581, 582] En [[luoismo|Luoísmo]], el rollo de escrituras es un motivo descriptivo propio de Relitree, no un emblema oficial. La crítica de las imágenes en Wuweijiao se distingue de los altares de ramas posteriores.
 
 En [[xiantiandao|Xiantiandao]], la Madre sin nacimiento, el Cielo Anterior, los Tres Soles y el simbolismo de la luz articulan el relato de retorno. La lámpara de Relitree no pretende ser un emblema oficial. La estela de Chengyuan Tang (1890) ofrece evidencia local de su historia.
+
+En [[yiguandao|Yiguandao]], la luz del altar evoca el principio y la Madre Eterna; Maitreya, Ji Gong y Yue Hui tienen papeles distintivos. Las Tres Joyas del Dao (portal misterioso, fórmula oral y sello manual) no son el triple refugio budista. La iconografía se documenta por templo, no como prueba de pertenencia aislada.
 
 ### Bodhidharma y las imágenes de la transmisión chan
 

@@ -1,7 +1,7 @@
 ---
 estado: completo
 fase: E45
-palabras: 10902
+palabras: 10936
 ficha_resumen: {"Ámbito":"China y redes transregionales de Asia oriental","Cronología":"Desde los siglos VI–VII; expansión Tang y consolidación Song","Tipo":"Familia de tradiciones Mahāyāna de transmisión y meditación","Maestros":"Bodhidharma, Huineng, Mazu, Linji, Hongzhi, Dahui","Textos":"Sutra de la Plataforma, yulu, registros de lámpara y gong’an","Linajes":"Guiyang, Linji, Caodong, Yunmen, Fayan","Demografía":"Sin estimación homogénea por linaje o práctica"}
 fuentes:
   - "https://plato.stanford.edu/entries/buddhism-chan/"
@@ -367,6 +367,8 @@ La importancia de enseñanza y patronazgo de figuras como Yunqi Zhuhong (雲棲�
 También se encuentran casos de prácticas chan y de Tierra Pura en agrupaciones laicas sin una identificación institucional equivalente a la de un gran monasterio. El estudio de Barend ter Haar acerca de [[luoismo|Luo Qing y la enseñanza Wuweijiao]] muestra un contexto particular de lectura, recitación y disciplina, que debe diferenciarse de otras agrupaciones religiosas chinas a las que se aplicaron etiquetas generalizadoras. La ficha [[loto-blanco|Sociedades del Loto Blanco]] desarrolla estas precauciones. [24]
 
 Las genealogías de [[xiantiandao|Xiantiandao]] incorporaron retrospectivamente nombres de maestros Chan y a Luo Qing; se distingue el significado de esta memoria religiosa de una sucesión personal históricamente acreditada.
+
+Las genealogías religiosas anteriores al [[yiguandao|Yiguandao]] y sus sucesiones de maestros incorporan a Bodhidharma y Huineng en el relato del mandato de la Vía, sin que esto constituya una continuidad institucional documentada del Chan.
 
 ### 8.2. Actividad budista en la China Qing y republicana
 

@@ -1,7 +1,7 @@
 ---
 estado: completo
 fase: E46
-palabras: 10632
+palabras: 10671
 ficha_resumen: {"Tradición":"Enseñanzas de Luo / Wuweijiao y redes emparentadas","Origen":"1509, primera publicación del Wubu liuce","Maestro":"Patriarca Luo, habitualmente Luo Qing (fechas y detalles biográficos discutidos)","Textos":"Cinco libros en seis fascículos y comentarios","Prácticas":"Lectura y recitación, reflexión, vegetarianismo y vida laica; diversidad entre ramas","Lugares":"Bajo Yangzi, Zhejiang, redes de transporte y tradiciones meridionales","Demografía":"Sin cifra mundial de fieles comparable"}
 fuentes:
   - "https://academic.oup.com/hawaii-scholarship-online/book/20227"
@@ -41,6 +41,8 @@ El artículo distingue dos niveles de análisis. El primero corresponde a las en
 La expresión «no acción» (wuwei) posee antecedentes muy antiguos en el vocabulario filosófico y religioso de China. En este contexto no quiere decir que la persona fiel deba permanecer inactiva, evitar el trabajo cotidiano o desprenderse de sus responsabilidades hacia la comunidad. El nombre participa de una crítica a ciertas maneras de buscar la liberación mediante prácticas concebidas como acumulaciones externas al despertar. La semejanza terminológica con el taoísmo no constituye prueba suficiente de que la comunidad fuese una orden de sacerdotes taoístas. La investigación de Barend ter Haar pone precisamente de relieve las raíces y prácticas budistas de la Enseñanza de la No Acción. [1, 2]
 
 Relitree fija el inicio en 1509, año de publicación del corpus. La vida y la enseñanza del autor son anteriores; la carta fundacional de una asociación moderna y la impresión de un conjunto de escrituras son acontecimientos de diferente naturaleza. El árbol conecta el nodo con el [[chan|budismo Chan]] debido a las relaciones documentadas con su pensamiento y literatura. La relación con [[tierra-pura|Tierra Pura]] y con el vocabulario de otras tradiciones chinas se explica en la ficha. La rama hacia [[xiantiandao|Xiantiandao]] representa una evolución posterior en el medio de las religiones populares de salvación y no la subordinación perpetua de todos sus practicantes a una institución luoísta. El vínculo de [[yiguandao|Yiguandao]] con ese medio precisa todavía otros desarrollos históricos.
+
+El [[yiguandao|Yiguandao]] desarrolla en una etapa posterior una síntesis de cinco enseñanzas, una iniciación específica y redes de fotang en distintos países. Sus doctrinas modernas y su cronología no se atribuyen retroactivamente al corpus de Luo Qing de 1509.
 
 El concepto occidental de secta aparece con frecuencia en la bibliografía especializada sobre China imperial. En español posee connotaciones peyorativas que no deben trasladarse automáticamente a las personas estudiadas. Las autoridades dinásticas utilizaron expresiones como xiejiao para clasificar y reprimir movimientos no autorizados; otros grupos emplearon nombres propios que indicaban ortodoxia o autoridad religiosa. La categoría analítica de religión popular de salvación sirve para señalar ciertos repertorios y objetivos, pero no define unívocamente su carácter jurídico, organización, conducta o grado de relación con monasterios. La historia de cada red requiere fuentes particulares.
 

@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 10322
+palabras: 10374
 fuentes:
   - "https://www.pewresearch.org/religion/2025/06/09/hindu-population-change/"
   - "https://pluralism.org/hinduism"
@@ -1370,6 +1370,8 @@ El [[tierra-pura|budismo de la Tierra Pura]] comprende prácticas ampliamente co
 Las sociedades del Loto Blanco no forman una categoría censal contemporánea universal. Las estimaciones de budistas en China por afiliación o preguntas relativas a creencias y prácticas no desglosan el conjunto de grupos designados mediante nombres históricos de este tipo. Tampoco se pueden sumar los participantes de movimientos de salvación modernos y asignar el resultado a un supuesto linaje único. La ficha de [[luoismo|Luoísmo]] mantiene desconocida la afiliación mundial; una sala Longhua o un centro de Xiantiandao no representa un individuo de Wuweijiao. [587, 588, 552]
 
 [[xiantiandao|Xiantiandao]] se documenta históricamente en Jiangxi, y en redes de Taiwán, Singapur y Malasia. Los salones de Zhaijiao no forman una categoría censal exclusivamente Xiantian: no se dispone de una cifra comparable de sus fieles.
+
+[[yiguandao|Yiguandao]] constituye una religión transnacional con importante base en Taiwán y fotang en Asia, Europa, América y África. Un análisis de Taiwan Social Change Survey (2015, 2.034 casos) recoge 1,5 % de afiliación declarada; no es una cifra actual ni un censo global, que sigue sin estimarse. Véanse sus fuentes metodológicas.
 
 ### Chan y los límites de las cifras de afiliación
 

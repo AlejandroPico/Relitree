@@ -1,7 +1,7 @@
 ---
 estado: completo
 fase: E46
-palabras: 10405
+palabras: 10463
 ficha_resumen: {"Tradición":"Vía del Cielo Anterior / red de linajes chinos","Origen":"1650, fecha convencional del atlas; constitución documentada en el siglo XVIII (Jiangxi)","Maestros":"Huang Dehui en las genealogías de transmisión","Doctrina":"Madre sin nacimiento, retorno, Tres Enseñanzas y tres edades","Prácticas":"Cultivo moral, vegetarianismo religioso, transmisión, escritura inspirada en ciertos grupos","Patrimonio":"Salas de Zhaijiao en Taiwán y del Sudeste Asiático","Demografía":"Sin cifra mundial de fieles comparable"}
 fuentes:
   - "https://thearda.com/data-archive/religion-resource-single-item?resourceInternalName=DRH_2233_XIANTIANDAO"
@@ -98,6 +98,8 @@ Los conceptos de clandestinidad y esoterismo también deben diferenciarse. Ciert
 ## 5. De las comunidades locales a las vías de salvación modernas
 
 A finales del siglo XIX y durante la República de China, varias redes religiosas adoptaron nombres, estructuras y programas que la historiografía estudia bajo la categoría de sociedades redentoras. Entre las vinculadas al Cielo Anterior destacan [[yiguandao|Yiguandao]], Tongshanshe (同善社, Sociedad de la Bondad Compartida) y Guigendao (歸根道, Vía del Retorno a la Raíz). La fragmentación de maestros y grupos del siglo XIX proporciona el contexto de estas relaciones. No todas las organizaciones se separaron simultáneamente ni todas desarrollaron del mismo modo sus programas morales, iniciaciones y usos de la revelación.
+
+La ficha de [[yiguandao|Yiguandao]] analiza el papel de Wang Jueyi (1877), la posterior adopción del nombre y la reorganización de Zhang Tianran y Sun Suzhen (1930), así como sus Tres Joyas, las cinco enseñanzas, las ramas modernas y el desarrollo de su actividad en Taiwán. Los linajes de Xiantiandao que permanecieron autónomos no se contabilizan como organizaciones de Yiguandao.
 
 La fundación de una asociación moderna añade mecanismos administrativos. La propiedad de edificios, la capacidad de abrir filiales, la relación con la prensa o la coordinación de colectas cambian el modo en que se sostiene una religión. Ser una organización burocráticamente pequeña no significa carecer de coherencia doctrinal, del mismo modo que establecer una federación no elimina de inmediato las diferencias de linaje. En la historia de Yiguandao estas cuestiones reaparecerán con fuerza durante la expansión del siglo XX. El parentesco entre ambas tradiciones es importante para comprender la adaptación de la cosmología a nuevas escalas de difusión.
 

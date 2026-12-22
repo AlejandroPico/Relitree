@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 11133
+palabras: 11177
 fuentes:
   - "https://obnb.uk/p16707532-the-rigveda-the-earliest-religious-poetry-of-india"
   - "https://fid4sa-repository.ub.uni-heidelberg.de/110/1/VedicCanon_1997.pdf"
@@ -1477,6 +1477,8 @@ Los escritos principales del [[tierra-pura|budismo de la Tierra Pura]] incluyen 
 Los baojuan o rollos preciosos de la China tardía forman un género de textos de transmisión y recitación, de contenido budista y popular diverso. Deben analizarse por obra y comunidad: los escritos de Luo Qing, estudiados en [[luoismo|Luoísmo]], son los Cinco libros en seis fascículos (1509, tercera obra dividida en dos). No constituyen el canon universal de todas las agrupaciones a las que se aplicó la etiqueta [[loto-blanco|Loto Blanco]]. Es distinto un género textual de una genealogía institucional. [627, 628, 629, 630]
 
 El [[xiantiandao|Xiantiandao]] combina repertorios de las Tres Enseñanzas, escritos de linaje, instrucciones y escritura inspirada; el género baojuan o el empleo de fuji no garantizan la afiliación. No se le atribuye un canon cerrado y universal.
+
+El [[yiguandao|Yiguandao]] interpreta las Analectas (4.15), otros clásicos de las Cinco Enseñanzas y escritos de patriarcas como el Yiguan tanyuan de Wang Jueyi. Manuales de transmisión y compilaciones de escritura inspirada tienen funciones distintas; no existe un canon que sume literalmente cinco religiones.
 
 ### Literatura chan: sutras, dichos y casos
 

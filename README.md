@@ -1,5 +1,9 @@
 # Relitree
 
+**Versión 1.8.121**
+
+E46.5a completa Yiguandao con 10.493 palabras de cuerpo, 12 figuras (cuatro fotografías nuevas acreditadas y ocho esquemas originales) y 22 referencias. Se estudian Wang Jueyi, Liu Qingxu, Zhang Tianran y Sun Suzhen, la Madre Eterna, los tres ámbitos, las cinco enseñanzas, las Tres Joyas, la organización laica, los fotang, la etapa taiwanesa, el levantamiento de la prohibición de transmisión en 1987 y la asociación general de 1988, las redes internacionales y la cautela demográfica. Revisión acumulativa de E01 (05–10), Budismo chino, Chan, Sociedades del Loto Blanco, Luoísmo y Xiantiandao. E46: nueve de doce entradas; quedan tres. Siguiente: Tiantai (E46.5b).
+
 **Versión 1.8.120**
 
 E46.4b completa Xiantiandao con 10.405 palabras de cuerpo, 12 figuras (dos fotografías patrimoniales nuevas, una reutilizada y nueve esquemas originales) y 22 referencias. Se estudian Huang Dehui, la cronología discutida, la Madre sin nacimiento, las tres edades, las Tres Enseñanzas, el cultivo, los salones de Zhaijiao, Penghu y las redes de migración del Sudeste Asiático. Se distingue 1650 como referencia convencional de la constitución histórica en Jiangxi durante el siglo XVIII y se mantiene desconocida la demografía. Revisión acumulativa de E01 (05–10), Budismo chino, Chan, Sociedades del Loto Blanco y Luoísmo. E46: ocho de doce entradas; quedan cuatro. Siguiente: Yiguandao (E46.5a).
