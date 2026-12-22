@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 10787
+palabras: 10847
 fuentes:
   - "https://fid4sa-repository.ub.uni-heidelberg.de/110/1/VedicCanon_1997.pdf"
   - "https://vedicheritage.gov.in/introduction/"
@@ -1678,6 +1678,11 @@ Sấm Giảng Thi Văn: corpus de enseñanzas y composiciones poéticas atribuid
 ### Vocabulario Tendai
 
 **Shikan**: calma y contemplación, correspondiente al zhiguan chino. **Taimitsu**: esoterismo Tendai, distinguido del Tōmitsu de Shingon. **Hongaku**: despertar original, noción históricamente interpretada de distintas maneras. **Sanmon y Jimon**: linajes asociados a Hiei y Onjō-ji. **Honji suijaku**: marco de interpretación de las presencias locales como manifestaciones. Véase [[tendai|Tendai]].
+
+
+### Vocabulario de Jōdo-shū y Jōdo Shinshū
+
+**Senju nembutsu**: práctica escogida del recuerdo de Amida. **Shinjin**: corazón confiado, interpretado por Shinran como recibido del Voto. **Tariki**: otro poder, distinto del cálculo del poder propio. **Ōsō ekō y gensō ekō**: dedicación que se relaciona con ir a la Tierra Pura y retornar en beneficio de los seres. **Hōonkō**: conmemoración de gratitud por Shinran. Véase [[jodo|Jōdo-shū y Jōdo Shinshū]].
 
 ## Fuentes
 

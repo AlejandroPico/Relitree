@@ -725,8 +725,16 @@
  },
  "jodo": {
   "nombre": "Jōdo-shū y Jōdo Shinshū",
-  "alias": [],
-  "resumen": "Escuelas japonesas de la Tierra Pura, de Hōnen y Shinran: confianza total en el buda Amida."
+  "alias": [
+   "Jodo-shu",
+   "Jōdo-shū",
+   "Jōdo Shinshū",
+   "Jodo Shinshu",
+   "Budismo Shin",
+   "浄土宗",
+   "浄土真宗"
+  ],
+  "resumen": "Dos escuelas japonesas de la Tierra Pura: Jōdo-shū de Hōnen (1175), centrada en el nembutsu conforme al Voto de Amida, y Jōdo Shinshū de Shinran, que subraya el shinjin recibido y la gratitud; poseen linajes e instituciones propias."
  },
  "john-frum": {
   "nombre": "Movimiento John Frum",

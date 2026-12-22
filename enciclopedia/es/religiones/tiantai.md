@@ -1,8 +1,8 @@
 ---
 estado: completo
 fase: E46
-palabras: 10481
-ficha_resumen: "Tradición budista china sistematizada por Zhiyi en el siglo VI, centrada en el Sutra del Loto, las tres verdades y la calma y contemplación; antecedente del Tendai japonés y transmitida asimismo a Corea."
+palabras: 10525
+ficha_resumen: {"Ámbito":"China, transmisión a Corea y Japón","Cronología":"575: retiro de Zhiyi en Tiantai; formación en el siglo VI","Maestros":"Zhiyi, Guanding, Zhanran y Zhili","Tipo":"Escuela budista Mahāyāna","Textos":"Sutra del Loto, Fahua xuanyi, Fahua wenju, Mohe zhiguan","Doctrina":"Tres verdades, tres mil ámbitos, cinco periodos y ocho enseñanzas","Práctica":"Calma y contemplación; cuatro samādhis","Centro histórico":"Guoqing, Zhejiang","Demografía":"Sin recuento compatible"}
 fuentes:
   - "https://plato.stanford.edu/entries/buddhism-tiantai/"
   - "https://doi.org/10.1093/obo/9780195393521-0062"
@@ -22,6 +22,7 @@ fuentes:
   - "https://commons.wikimedia.org/wiki/File:Guoqingsi001r.jpg"
   - "https://commons.wikimedia.org/wiki/File:Tiantai_Guoqing_Temple_(One_of_the_Seven_Buddha_Pagoda).jpg"
   - "https://uhpress.hawaii.edu/title/saicho-the-establishment-of-the-japanese-tendai-school/"
+  - "https://plato.stanford.edu/entries/japanese-pure-land/"
 ---
 # Tiantai
 
@@ -448,6 +449,11 @@ Tiantai proporciona una perspectiva para comprender el desarrollo del mahayana q
 
 La constitución institucional de [[tendai|Tendai]] se vinculó al viaje de Saichō a China (804–805) y al reconocimiento cortesano de 806. La plataforma independiente de ordenación Mahāyāna fue autorizada en 822. Ennin, Enchin y Annen ampliaron sus transmisiones; el esoterismo Taimitsu, las ramificaciones Sanmon y Jimon y el culto Sannō en Hie requieren un tratamiento independiente.
 
+
+### Recepción de Tierra Pura y escuelas japonesas
+
+La integración de distintos repertorios en Tiantai y Tendai explica el contexto anterior de algunos maestros japoneses de Tierra Pura, pero [[jodo|Jōdo-shū y Jōdo Shinshū]] se constituyeron a partir de las interpretaciones de Hōnen y Shinran, con fuentes propias y una historia institucional posterior.
+
 ## Fuentes
 
 1. [Brook Ziporyn, Tiantai Buddhism, Stanford Encyclopedia of Philosophy](https://plato.stanford.edu/entries/buddhism-tiantai/).
@@ -471,3 +477,4 @@ La constitución institucional de [[tendai|Tendai]] se vinculó al viaje de Saic
 19. [Joshtinho, templo Guoqing, 2006, registro de procedencia y licencia](https://commons.wikimedia.org/wiki/File:Guoqingsi001r.jpg).
 20. [Tokiwa Daijō, pagoda de Guoqing, 1922, registro de procedencia y licencia](https://commons.wikimedia.org/wiki/File:Tiantai_Guoqing_Temple_(One_of_the_Seven_Buddha_Pagoda).jpg).
 21. [Paul Groner, Saichō: The Establishment of the Japanese Tendai School](https://uhpress.hawaii.edu/title/saicho-the-establishment-of-the-japanese-tendai-school/).
+22. [Dennis Hirota, Japanese Pure Land Philosophy, Stanford Encyclopedia of Philosophy](https://plato.stanford.edu/entries/japanese-pure-land/).

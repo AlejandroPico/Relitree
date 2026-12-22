@@ -1,5 +1,9 @@
 # Relitree
 
+**Versión 1.8.124**
+
+E46.6b completa Jōdo-shū y Jōdo Shinshū con 10.434 palabras de cuerpo, 18 figuras (una fotografía nueva acreditada, seis reutilizadas y once esquemas originales) y 37 referencias. Se estudian Hōnen y Shinran, los tres sutras y los Votos de Amida, la selección del nembutsu, shinjin y tariki, Eshinni y Kakushinni, las ramas Chinzei y Seizan, Kyōgyōshinshō y Tannishō, los siete patriarcas, Rennyo y la diferenciación de los Honganji en 1602. Se conserva 1175 como referencia de Jōdo-shū, sin confundir las dos escuelas ni sumar sus poblaciones declaradas. Revisión acumulativa de E01 (05–10), Budismo, Mahayana, Tierra Pura, Tendai y Tiantai. E46: doce de doce entradas completas; fase cerrada. Siguiente: Budismo nichiren (E47).
+
 **Versión 1.8.123**
 
 E46.6a completa Tendai con 10.185 palabras de cuerpo, 13 figuras (una fotografía nueva acreditada, una reutilizada y once esquemas originales) y 25 referencias. Se estudian Saichō, la ordenación Mahāyāna, Ennin, Enchin, Annen, Sanmon y Jimon, Genshin, hongaku, Taimitsu, Hiei, Sannō y las reconstrucciones modernas. Se distingue 806 como reconocimiento administrativo de la escuela y 822 como aprobación de sus procedimientos de ordenación. Revisión acumulativa de E01 (05–10), Budismo, Mahayana, Tiantai, Tierra Pura y Zen. E46: once de doce entradas; queda una. Siguiente: Jōdo-shū y Jōdo Shinshū (E46.6b).

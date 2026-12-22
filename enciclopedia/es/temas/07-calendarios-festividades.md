@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 10228
+palabras: 10281
 fuentes:
   - "https://books.google.com/books?vid=ISBN0521438780"
   - "https://academic.oup.com/book/36659"
@@ -543,6 +543,7 @@ fuentes:
   - "https://www.sotozen.com/eng/"
   - "https://plato.stanford.edu/entries/buddhism-tiantai/"
   - "https://uhpress.hawaii.edu/title/saicho-the-establishment-of-the-japanese-tendai-school/"
+  - "https://plato.stanford.edu/entries/japanese-pure-land/"
 ---
 
 # Calendarios y festividades del mundo
@@ -1367,6 +1368,11 @@ En las comunidades de [[tiantai|Tiantai]] se combinan observancias del calendari
 
 La escuela [[tendai|Tendai]] conmemora a Saichō mediante el Sange-e, tradicionalmente el 4 de junio. El calendario institucional incluye también fechas del ciclo budista japonés como Hana Matsuri y Obon; conviene distinguir fechas premodernas, aniversarios contemporáneos y observancias locales.
 
+
+### Conmemoraciones de Hōnen y Shinran
+
+[[jodo|Jōdo-shū y Jōdo Shinshū]] poseen calendarios particulares: Chion-in celebra Gyoki Dai-e del 18 al 25 de abril; Nishi Honganji celebra Hōonkō del 9 al 16 de enero e Higashi Honganji del 21 al 28 de noviembre. Los templos locales organizan también sus propias fechas de celebración, además de observancias como Higan y Obon.
+
 ## Fuentes
 
 - U.S. Naval Observatory. [Introduction to Calendars](https://aa.usno.navy.mil/faq/calendars).
@@ -1966,3 +1972,4 @@ La escuela [[tendai|Tendai]] conmemora a Saichō mediante el Sange-e, tradiciona
 530. [Sōtō Zen, portal institucional, observancias anuales y práctica](https://www.sotozen.com/eng/)
 531. [Brook Ziporyn, Tiantai Buddhism, Stanford Encyclopedia of Philosophy](https://plato.stanford.edu/entries/buddhism-tiantai/).
 532. [Paul Groner, Saichō: The Establishment of the Japanese Tendai School](https://uhpress.hawaii.edu/title/saicho-the-establishment-of-the-japanese-tendai-school/).
+533. [Dennis Hirota, Japanese Pure Land Philosophy, Stanford Encyclopedia of Philosophy](https://plato.stanford.edu/entries/japanese-pure-land/).

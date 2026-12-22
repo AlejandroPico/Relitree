@@ -1,7 +1,7 @@
 ---
 estado: completo
 fase: E45
-palabras: 10376
+palabras: 10449
 ficha_resumen: {"Ámbito":"Asia oriental, Himalaya y redes internacionales","Cronología":"Raíces indias antiguas; tradiciones chinas y japonesas posteriores","Tipo":"Familia de prácticas y tradiciones Mahāyāna","Figura":"Amitābha / Amitāyus","Meta":"Aspiración a Sukhāvatī y al despertar","Textos":"Sutras extenso, breve y de la contemplación; tratados y comentarios","Escuelas":"Jìngtǔ, Jōdo shū, Jōdo Shinshū, Ji shū y otras","Demografía":"Sin recuento universal por práctica o afiliación"}
 fuentes:
   - "https://doi.org/10.1093/obo/9780195393521-0132"
@@ -485,6 +485,11 @@ La contemplación de buda y determinadas prácticas de arrepentimiento y recitac
 ### Tendai, Genshin y Tierra Pura
 
 Dentro de [[tendai|Tendai]], la obra Ōjōyōshū de Genshin (985) desarrolló una organización de textos sobre el nacimiento en la Tierra Pura y el nembutsu. Hōnen y Shinran se formaron en Hiei y establecieron corrientes con doctrinas y organizaciones propias; su genealogía de aprendizaje no debe confundirse con dependencia administrativa.
+
+
+### Jōdo-shū y Jōdo Shinshū: comparación ampliada
+
+[[jodo|Jōdo-shū y Jōdo Shinshū]] se estudian de manera diferenciada en su propia ficha. Ambas recurren a los tres sutras y al Voto de Amida; se distinguen la selección de Hōnen, la interpretación de Shinran del corazón confiado, las ramas Chinzei y Seizan, y la historia de Honganji con sus sedes oriental y occidental y otras ramas. 1175 corresponde al comienzo de la enseñanza de Hōnen, no al nacimiento de todas las instituciones Shin.
 
 ## Fuentes
 

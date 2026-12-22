@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 11298
+palabras: 11354
 fuentes:
   - "https://obnb.uk/p16707532-the-rigveda-the-earliest-religious-poetry-of-india"
   - "https://fid4sa-repository.ub.uni-heidelberg.de/110/1/VedicCanon_1997.pdf"
@@ -1515,6 +1515,11 @@ La escuela [[tiantai|Tiantai]] distingue el Sutra del Loto de los comentarios de
 ### Tendai: textos y transmisión japonesa
 
 [[tendai|Tendai]] hereda el Sutra del Loto y los comentarios de Zhiyi. Las normas Sange gakushō shiki y el Kenkairon de Saichō documentan el debate de ordenación; el diario de Ennin y los escritos de Annen muestran una tradición en transformación. El Ōjōyōshū de Genshin constituye una referencia histórica para estudiar la devoción a Amida dentro de Tendai.
+
+
+### Jōdo-shū y Jōdo Shinshū: corpus de Tierra Pura
+
+Las dos tradiciones de [[jodo|Tierra Pura japonesa]] utilizan los sutras mayor, de la Contemplación y menor. Hōnen argumenta la práctica seleccionada en el Senchakushū; Shinran expone la enseñanza, práctica, shinjin y realización en el Kyōgyōshinshō. El Tannishō es atribuido a Yuien, que recuerda palabras de Shinran y discute divergencias: no es una obra autógrafa del maestro.
 
 ## Fuentes
 

@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 10858
+palabras: 10922
 fuentes:
   - "https://fid4sa-repository.ub.uni-heidelberg.de/110/1/VedicCanon_1997.pdf"
   - "https://ich.unesco.org/en/RL/vedic-chanting-00062"
@@ -1602,6 +1602,11 @@ La historiografía de [[tiantai|Tiantai]] distingue las genealogías retrospecti
 ### Tendai: reconocimiento y ordenación
 
 En [[tendai|Tendai]], 806 señala el reconocimiento de la escuela bajo el sistema de cupos de formación, mientras que la plataforma independiente de preceptos Mahāyāna se autorizó en 822 tras la muerte de Saichō. Los documentos de Ennin y Enchin, las controversias rituales, las redes de Hiei y la posterior relación con las escuelas de Kamakura explican etapas distintas del proceso.
+
+
+### Jōdo-shū y Jōdo Shinshū: formación y desarrollo
+
+El año 1175 de [[jodo|Jōdo-shū y Jōdo Shinshū]] remite al inicio histórico de la enseñanza escogida de Hōnen; Shinran se vinculó a ella en 1201 y la desarrolló de manera particular. La actividad de Eshinni y Kakushinni, la labor posterior de Rennyo y la diferenciación de los dos Honganji en 1602 muestran que la historia institucional no es idéntica a la biografía del fundador.
 
 ## Fuentes
 

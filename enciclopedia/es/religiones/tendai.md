@@ -1,8 +1,8 @@
 ---
 estado: completo
 fase: E46
-palabras: 10185
-ficha_resumen: "Escuela budista japonesa fundada por Saichō y reconocida en 806, heredera de Tiantai. Combina el Sutra del Loto, contemplación, preceptos del bodhisattva y esoterismo; su centro histórico es Enryaku-ji, en el monte Hiei."
+palabras: 10243
+ficha_resumen: {"Ámbito":"Japón y comunidades internacionales","Cronología":"806: reconocimiento escolar; 822: aprobación de la ordenación Mahāyāna","Fundador":"Saichō (766/767–822)","Tipo":"Escuela budista Mahāyāna","Textos":"Sutra del Loto, comentarios Tiantai, tratados Tendai","Doctrina":"Vehículo Único, preceptos del bodhisattva, Taimitsu y shikan","Patrimonio":"Enryaku-ji, monte Hiei; Mii-dera; Kan’ei-ji","Ramas históricas":"Sanmon y Jimon","Demografía":"Sin recuento mundial compatible"}
 fuentes:
   - "https://www.tendai.or.jp/english/"
   - "https://www.kyohaku.go.jp/eng/exhibitions/special/saicho_2022/"
@@ -29,6 +29,7 @@ fuentes:
   - "https://www.keihan.co.jp/travel/en/sightseeing/itineraries/mount-hiei-lake-biwa.html"
   - "https://commons.wikimedia.org/wiki/File:Konponchudo,_Enryakuji_-_IMG_6201.JPG"
   - "https://commons.wikimedia.org/wiki/File:Lotus_Sutra_Or.8210_S.1058.jpg"
+  - "https://plato.stanford.edu/entries/japanese-pure-land/"
 ---
 # Tendai
 
@@ -413,6 +414,11 @@ La relación de Tendai con [[tiantai|Tiantai]] es de transmisión y reelaboraci�
 En conjunto, Tendai muestra cómo una tradición budista puede integrar la interpretación de escrituras, las prácticas contemplativas y litúrgicas, la disciplina ética y la relación con un paisaje de culto. Su historia no se agota en la biografía de Saichō ni en la idea de que los fundadores de otras escuelas estudiaron en Hiei. La reconstrucción de textos, la continuidad de diferentes linajes y la adaptación de las instituciones hasta la actualidad permiten comprenderla como una tradición viva, cuya influencia histórica supera su afiliación institucional sin que ambas deban confundirse.
 
 
+
+### Los itinerarios de Hōnen y Shinran
+
+La formación de Hōnen y Shinran en Hiei y el papel precedente de Genshin permiten comprender los antecedentes Tendai de la [[jodo|Tierra Pura japonesa]]. Las comunidades de los dos maestros se desarrollaron de forma diferenciada. El nembutsu de Hōnen y la confianza expresada como shinjin de Shinran no son una mera repetición de la clasificación contemplativa de Zhiyi.
+
 ## Fuentes
 
 1. [Tendai-shū, Dengyō Daishi’s Life and Teaching](https://www.tendai.or.jp/english/).
@@ -440,3 +446,4 @@ En conjunto, Tendai muestra cómo una tradición budista puede integrar la inter
 23. [Keihan Electric Railway, Enryaku-ji y Sakamoto, edificio Konpon Chūdō](https://www.keihan.co.jp/travel/en/sightseeing/itineraries/mount-hiei-lake-biwa.html).
 24. [Daderot, Konpon Chūdō, 2010, registro de procedencia y licencia](https://commons.wikimedia.org/wiki/File:Konponchudo,_Enryakuji_-_IMG_6201.JPG).
 25. [Fragmento del Sutra del Loto, British Library, Or.8210/S.1058](https://commons.wikimedia.org/wiki/File:Lotus_Sutra_Or.8210_S.1058.jpg).
+26. [Dennis Hirota, Japanese Pure Land Philosophy, Stanford Encyclopedia of Philosophy](https://plato.stanford.edu/entries/japanese-pure-land/).

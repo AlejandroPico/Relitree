@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 10476
+palabras: 10531
 fuentes:
   - "https://www.pewresearch.org/religion/2025/06/09/hindu-population-change/"
   - "https://pluralism.org/hinduism"
@@ -615,6 +615,7 @@ fuentes:
   - "https://www.bunka.go.jp/tokei_hakusho_shuppan/hakusho_nenjihokokusho/shukyo_nenkan/"
   - "https://plato.stanford.edu/entries/buddhism-tiantai/"
   - "https://uhpress.hawaii.edu/title/saicho-the-establishment-of-the-japanese-tendai-school/"
+  - "https://plato.stanford.edu/entries/japanese-pure-land/"
 ---
 
 # Mapa religioso actual: demografía y tendencias
@@ -1413,6 +1414,11 @@ La influencia del [[tiantai|Tiantai]] sobre el budismo chino, el [[tendai|Tendai
 
 El [[tendai|Tendai]] japonés comprende instituciones cuya historia remite a Hiei y otras ramas históricas. Los recuentos de templos, clérigos y creyentes declarados del anuario japonés de religión no son equivalentes a una encuesta de identificación personal. El mapa no agrega automáticamente los datos de organizaciones diferentes ni contabiliza a todos los seguidores de escuelas posteriores como Tendai.
 
+
+### Escuelas de Tierra Pura japonesa: categorías distintas
+
+La ficha [[jodo|Jōdo-shū y Jōdo Shinshū]] reúne dos trayectorias por conveniencia genealógica, no una organización común. Los datos del anuario japonés distinguen organizaciones y recuentos administrativos que no equivalen a personas únicas. Las ramas de Shinshū y las organizaciones derivadas de Hōnen mantienen criterios propios y no se suman automáticamente como un dato de población.
+
 ## Fuentes
 
 - Conrad Hackett y colaboradores. [How the Global Religious Landscape Changed From 2010 to 2020](https://www.pewresearch.org/religion/2025/06/09/how-the-global-religious-landscape-changed-from-2010-to-2020/). Pew Research Center, 2025.
@@ -2073,3 +2079,4 @@ El [[tendai|Tendai]] japonés comprende instituciones cuya historia remite a Hie
 596. [Agencia para Asuntos Culturales de Japón, Shūkyō nenkan (anuario religioso)](https://www.bunka.go.jp/tokei_hakusho_shuppan/hakusho_nenjihokokusho/shukyo_nenkan/)
 597. [Brook Ziporyn, Tiantai Buddhism, Stanford Encyclopedia of Philosophy](https://plato.stanford.edu/entries/buddhism-tiantai/).
 598. [Paul Groner, Saichō: The Establishment of the Japanese Tendai School](https://uhpress.hawaii.edu/title/saicho-the-establishment-of-the-japanese-tendai-school/).
+599. [Dennis Hirota, Japanese Pure Land Philosophy, Stanford Encyclopedia of Philosophy](https://plato.stanford.edu/entries/japanese-pure-land/).

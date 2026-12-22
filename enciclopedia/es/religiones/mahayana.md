@@ -1,7 +1,7 @@
 ---
 estado: completo
 fase: E45
-palabras: 10884
+palabras: 10937
 ficha_resumen: {"Ámbito":"India histórica, Asia oriental, Himalaya y redes internacionales","Cronología":"Documentación desde los primeros siglos de nuestra era","Tipo":"Familia de tradiciones budistas","Ideal":"Camino del bodhisattva y aspiración a la budeidad","Textos":"Sutras mahayana, tratados y comentarios","Filosofías":"Madhyamaka, Yogācāra y desarrollos regionales","Demografía":"Sin recuento universal desglosado por escuela"}
 fuentes:
   - "https://doi.org/10.1093/obo/9780195393521-0145"
@@ -499,6 +499,11 @@ La tradición [[hoa-hao|Hòa Hảo]] se vincula a la historia devocional y refor
 ### Tendai y la recepción del Vehículo Único
 
 [[tendai|Tendai]] integra la interpretación del Loto y la aspiración universal a la budeidad con preceptos, contemplación y repertorios esotéricos. El reconocimiento de la escuela en 806, los debates con Hossō y el desarrollo del hongaku en la Edad Media muestran una trayectoria institucional propia.
+
+
+### Las escuelas japonesas de Tierra Pura
+
+[[jodo|Jōdo-shū y Jōdo Shinshū]] constituyen dos tradiciones Mahāyāna cuya comprensión de Amida y la aspiración a Sukhāvatī enlaza las escrituras y los comentarios de Asia oriental. Hōnen seleccionó el nembutsu conforme al Voto; Shinran profundizó en la confianza recibida y la gratitud, sin negar la importancia ética y comunitaria de la vida diaria.
 
 ## Fuentes
 

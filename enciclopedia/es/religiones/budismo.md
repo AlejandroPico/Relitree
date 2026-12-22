@@ -1,7 +1,7 @@
 ---
 estado: completo
 fase: E42
-palabras: 18683
+palabras: 18728
 titulo_indice: Budismo
 ficha_resumen: {"Cronología":"Desde aproximadamente 450 a. C.; actividad de Gautama","Origen":"Norte del subcontinente indio; medio shramánico","Enseñanzas":"Cuatro nobles verdades, sendero óctuple, karma, no-yo y liberación","Textos":"Canon pali, colecciones chinas y tibetanas, sutras y tratados","Tradiciones":"Theravada, mahayana y vajrayana; linajes y escuelas diversos","Comunidades":"Sangha monástica y laica; redes internacionales","Población":"324 millones de afiliados estimados en 2020 (Pew, 2025)"}
 fuentes:
@@ -876,6 +876,11 @@ La recepción coreana de Chan durante Silla tardía dio lugar a las Nueve Monta�
 ### Tendai y la reforma de la ordenación japonesa
 
 [[tendai|Tendai]] actualiza en Japón el marco doctrinal Tiantai y articula diversas prácticas. Saichō defendió una ordenación fundada en los preceptos Mahāyāna; la autorización de 822 y el desarrollo de múltiples transmisiones posteriores transformaron la historia de la disciplina monástica japonesa.
+
+
+### Jōdo-shū y Jōdo Shinshū en Japón
+
+[[jodo|Jōdo-shū y Jōdo Shinshū]] comparten el Voto de Amida, los tres sutras y el nembutsu, con diferencias en la comprensión de la práctica seleccionada por Hōnen y el shinjin recibido que desarrolla Shinran. Las respectivas organizaciones se consolidaron después de la actividad de estos maestros.
 
 ## Fuentes
 
