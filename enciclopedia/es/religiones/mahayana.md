@@ -1,7 +1,7 @@
 ---
 estado: completo
 fase: E45
-palabras: 10784
+palabras: 10840
 ficha_resumen: {"Ámbito":"India histórica, Asia oriental, Himalaya y redes internacionales","Cronología":"Documentación desde los primeros siglos de nuestra era","Tipo":"Familia de tradiciones budistas","Ideal":"Camino del bodhisattva y aspiración a la budeidad","Textos":"Sutras mahayana, tratados y comentarios","Filosofías":"Madhyamaka, Yogācāra y desarrollos regionales","Demografía":"Sin recuento universal desglosado por escuela"}
 fuentes:
   - "https://doi.org/10.1093/obo/9780195393521-0145"
@@ -488,6 +488,11 @@ La tradición [[hoa-hao|Hòa Hảo]] se vincula a la historia devocional y refor
 ### Won: reforma budista de Corea en el siglo XX
 
 [[won|Won]] reelabora las nociones de dharmakāya, naturaleza búdica y responsabilidad hacia todos los seres mediante el símbolo Il-Won-Sang y un sistema de gratitud, estudio y acción. La doctrina de Sotaesan posee un corpus propio cuya primera edición se publicó en 1943; sus instituciones no se identifican con las de los linajes clásicos de meditación. [51, 54, 55]
+
+
+### Tiantai y la integración del Mahāyāna
+
+[[tiantai|Tiantai]] comprende la diversidad de discursos como medios adaptados a diferentes capacidades. El esquema de los cinco periodos y las ocho enseñanzas pertenece a la historia de la exégesis china, no a una datación independiente de la redacción de los sutras. Su relación con el Loto y Madhyamaka permite comparar distintas formas de interpretar la vacuidad.
 
 ## Fuentes
 

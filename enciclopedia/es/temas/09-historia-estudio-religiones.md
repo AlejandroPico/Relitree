@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 10735
+palabras: 10798
 fuentes:
   - "https://fid4sa-repository.ub.uni-heidelberg.de/110/1/VedicCanon_1997.pdf"
   - "https://ich.unesco.org/en/RL/vedic-chanting-00062"
@@ -771,6 +771,7 @@ fuentes:
   - "https://hub.won.or.kr/dictionary/view/2971"
   - "https://www.mdpi.com/2077-1444/14/5/637"
   - "https://uhpress.hawaii.edu/title/soto-zen-in-medieval-japan/"
+  - "https://plato.stanford.edu/entries/buddhism-tiantai/"
 ---
 
 # Historia del estudio de las religiones
@@ -1590,6 +1591,11 @@ La investigación de [[seon|Seon]] confronta testimonios de transmisión de las 
 ### Won: formación de una comunidad moderna
 
 El estudio de [[won|Won]] contextualiza la actividad de Sotaesan durante el periodo colonial, la historia de la Sociedad de Investigación del Dharma (1924), el canon de 1943 y la reorganización de posguerra en 1947–1948. Las investigaciones de la primera generación de mujeres en la comunidad aportan información sobre el programa de educación y derechos, que se debe distinguir de las experiencias individuales de cada participante. [747, 748, 749, 750, 751]
+
+
+### Tiantai: formación y transmisión de un sistema
+
+La historiografía de [[tiantai|Tiantai]] distingue las genealogías retrospectivas de transmisión doctrinal, la actividad de Zhiyi durante el siglo VI y la conservación de sus lecciones por Guanding. La elección de 575 en el árbol se refiere a su retiro en la montaña, no a una ceremonia de fundación; las recuperaciones textuales de Song y los contactos con Corea revelan una historia posterior compleja.
 
 ## Fuentes
 
@@ -2447,3 +2453,4 @@ El estudio de [[won|Won]] contextualiza la actividad de Sotaesan durante el peri
 753. [William M. Bodiford, Sōtō Zen in Medieval Japan, University of Hawaiʻi Press, 1993](https://uhpress.hawaii.edu/title/soto-zen-in-medieval-japan/)
 
 754. Duncan Ryūken Williams, The Other Side of Zen: A Social History of Sōtō Zen Buddhism in Tokugawa Japan, Princeton University Press, 2005.
+755. [Brook Ziporyn, Tiantai Buddhism, Stanford Encyclopedia of Philosophy](https://plato.stanford.edu/entries/buddhism-tiantai/).

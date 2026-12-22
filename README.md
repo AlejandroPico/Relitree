@@ -1,5 +1,9 @@
 # Relitree
 
+**Versión 1.8.122**
+
+E46.5b completa Tiantai con 10.425 palabras de cuerpo, 13 figuras (dos fotografías nuevas acreditadas, una reutilizada y diez esquemas originales) y 20 referencias. Se estudian Zhiyi, Guanding, el Sutra del Loto, las tres verdades, los tres mil ámbitos, las cinco etapas, las ocho enseñanzas, los cuatro samādhis, la recuperación Song y las transmisiones a Corea y Japón. Se conserva 575 como referencia histórica del retiro de Zhiyi en Tiantai y se mantiene desconocida la demografía. Revisión acumulativa de E01 (05–10), Budismo, Mahayana, Budismo chino, Chan y Tierra Pura. E46: diez de doce entradas; quedan dos. Siguiente: Tendai (E46.6a).
+
 **Versión 1.8.121**
 
 E46.5a completa Yiguandao con 10.493 palabras de cuerpo, 12 figuras (cuatro fotografías nuevas acreditadas y ocho esquemas originales) y 22 referencias. Se estudian Wang Jueyi, Liu Qingxu, Zhang Tianran y Sun Suzhen, la Madre Eterna, los tres ámbitos, las cinco enseñanzas, las Tres Joyas, la organización laica, los fotang, la etapa taiwanesa, el levantamiento de la prohibición de transmisión en 1987 y la asociación general de 1988, las redes internacionales y la cautela demográfica. Revisión acumulativa de E01 (05–10), Budismo chino, Chan, Sociedades del Loto Blanco, Luoísmo y Xiantiandao. E46: nueve de doce entradas; quedan tres. Siguiente: Tiantai (E46.5b).

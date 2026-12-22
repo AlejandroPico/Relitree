@@ -950,7 +950,7 @@ Las primeras entregas cubren los movimientos judíos modernos. Los Saduceos se s
 
 ## Fase E46 · Budismo y jainismo · tradiciones (3/5)
 
-**Estado parcial.** Cinco de doce entradas completas. Quedan siete pendientes.
+**Estado parcial.** Diez de doce entradas completas. Quedan dos pendientes.
 
 **Entrega 46.1a.** Relitree 1.8.111. E46.1a: Bửu Sơn Kỳ Hương completado (10.891 palabras de cuerpo, 14 figuras: 2 reproducciones acreditadas reutilizadas como contexto comparativo y 12 esquemas originales; 21 fuentes). E46 alcanza una de doce entradas completas; quedan once. Revisión acumulativa de E01 (05, 06, 07, 08, 09 y 10), Budismo, Budismo mahayana y Budismo vietnamita (thiền). Se distinguen la fundación de 1849, las cuatro gratitudes, Hội Long Hoa, la diversidad de tradiciones del delta y el dato administrativo de diciembre de 2021, sin sumar las poblaciones de corrientes relacionadas. Las fuentes patrimoniales y documentales nuevas se enlazan; no se incorporan archivos fotográficos nuevos. Se conserva el pendiente específico de fotografía documental de E40.1. Siguiente: Hòa Hảo (E46.1b).
 
@@ -966,6 +966,8 @@ Las primeras entregas cubren los movimientos judíos modernos. Los Saduceos se s
 
 **Entrega 46.4a.** Relitree 1.8.119. E46.4a completa Luoísmo con 10.581 palabras de cuerpo, 12 figuras (tres documentos visuales nuevos acreditados y nueve esquemas originales) y 25 referencias. Se estudian Luo Qing, la edición de 1509 y los cinco libros en seis fascículos, Wuweijiao, los antecedentes Chan y Tierra Pura, los transportistas del Gran Canal, las prohibiciones, Longhua y las salas de abstinencia de Taiwán. Se conserva la incertidumbre biográfica y demográfica. Revisión acumulativa de E01 (05–10), Budismo chino, Chan y Sociedades del Loto Blanco. E46: siete de doce entradas; quedan cinco. Siguiente: Xiantiandao (E46.4b).
 
+**Entrega 46.5b.** Relitree 1.8.122. E46.5b completa Tiantai con 10.425 palabras de cuerpo, 13 figuras (dos fotografías nuevas acreditadas, una reutilizada y diez esquemas originales) y 20 referencias. Se estudian Zhiyi, Guanding, el Sutra del Loto, las tres verdades, los tres mil ámbitos, las cinco etapas, las ocho enseñanzas, los cuatro samādhis, la recuperación Song y las transmisiones a Corea y Japón. Se conserva 575 como referencia histórica del retiro de Zhiyi en Tiantai y se mantiene desconocida la demografía. Revisión acumulativa de E01 (05–10), Budismo, Mahayana, Budismo chino, Chan y Tierra Pura. E46: diez de doce entradas; quedan dos. Siguiente: Tendai (E46.6a).
+
 - [x] [Bửu Sơn Kỳ Hương (`buu-son`)](es/religiones/buu-son.md) — 11.009 palabras de cuerpo, 2 reproducciones acreditadas reutilizadas, 12 esquemas originales y 23 fuentes (revisión E46.1b).
 - [x] [Hòa Hảo (`hoa-hao`)](es/religiones/hoa-hao.md) — 11.615 palabras de cuerpo, 2 reproducciones acreditadas reutilizadas, 12 esquemas originales y 27 fuentes.
 - [x] [Budismo coreano (seon) (`seon`)](es/religiones/seon.md) — 10.855 palabras de cuerpo, una fotografía acreditada reutilizada, 14 esquemas originales y 31 fuentes (revisión E46.2b).
@@ -979,7 +981,7 @@ Las primeras entregas cubren los movimientos judíos modernos. Los Saduceos se s
 - [x] [Luoísmo (`luoismo`)](es/religiones/luoismo.md) — 10.671 palabras de cuerpo, tres documentos visuales nuevos acreditados, nueve esquemas originales y 25 referencias.
 - [x] [Xiantiandao (`xiantiandao`)](es/religiones/xiantiandao.md) — 10.463 palabras de cuerpo, dos fotografías patrimoniales nuevas, una reutilizada, nueve esquemas originales y 22 referencias.
 - [x] [Yiguandao (`yiguandao`)](es/religiones/yiguandao.md) — 10.493 palabras de cuerpo, cuatro fotografías nuevas acreditadas, ocho esquemas originales y 22 referencias.
-- [ ] [Tiantai (`tiantai`)](es/religiones/tiantai.md) — pendiente de desarrollar (≥ 10.000 palabras de cuerpo).
+- [x] [Tiantai (`tiantai`)](es/religiones/tiantai.md) — 10.425 palabras de cuerpo, 13 figuras y 20 fuentes (revisión E46.5b).
 - [ ] [Tendai (`tendai`)](es/religiones/tendai.md) — pendiente de desarrollar (≥ 10.000 palabras de cuerpo).
 - [ ] [Jōdo-shū y Jōdo Shinshū (`jodo`)](es/religiones/jodo.md) — pendiente de desarrollar (≥ 10.000 palabras de cuerpo).
 

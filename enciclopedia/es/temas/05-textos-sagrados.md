@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 11177
+palabras: 11241
 fuentes:
   - "https://obnb.uk/p16707532-the-rigveda-the-earliest-religious-poetry-of-india"
   - "https://fid4sa-repository.ub.uni-heidelberg.de/110/1/VedicCanon_1997.pdf"
@@ -664,6 +664,7 @@ fuentes:
   - "https://static1.squarespace.com/static/56f6b50122482e2318747de7/t/577c55a6cd0f68144d28f7a8/1467766189018/the%2BScriptures%2Bof%2BWon%2BBuddhism.pdf"
   - "https://mitpressbookstore.mit.edu/book/9781438440231"
   - "https://www.bdkamerica.org/product/shobogenzo-the-true-dharma-eye-treasury-volume-i/"
+  - "https://plato.stanford.edu/entries/buddhism-tiantai/"
 ---
 
 # Textos sagrados del mundo comparados
@@ -1504,6 +1505,11 @@ En [[seon|Seon]] la enseñanza directa de la mente coexiste con una extensa cult
 
 [[won|Won]] dispone de un canon propio: el Pulgyo chŏngjŏn publicado en 1943 fue reelaborado en la edición de 1962. El Libro Principal sistematiza la doctrina y la práctica; la Escritura del Fundador recoge discursos y episodios atribuidos a Sotaesan. Las ediciones y la literatura de Chongsan permiten examinar la evolución de la comunidad después del periodo de fundación. [648, 649, 650]
 
+
+### El Loto y la exégesis Tiantai
+
+La escuela [[tiantai|Tiantai]] distingue el Sutra del Loto de los comentarios de Zhiyi y su conservación editorial por Guanding. El Fahua xuanyi organiza los significados doctrinales, el Fahua wenju comenta los pasajes y el Mohe zhiguan integra la calma y la contemplación. Conviene distinguir las escrituras canónicas y sus comentarios, así como la trilogía litúrgica del Loto (Significados infinitos, Loto y Contemplación de Samantabhadra).
+
 ## Fuentes
 
 - UNESCO. [Tradition of Vedic chanting](https://ich.unesco.org/en/RL/vedic-chanting-00062).
@@ -2242,3 +2248,4 @@ En [[seon|Seon]] la enseñanza directa de la mente coexiste con una extensa cult
 650. [Bongkil Chung, The Dharma Master Chongsan of Won Buddhism: Analects and Writings, SUNY Press](https://mitpressbookstore.mit.edu/book/9781438440231).
 
 651. [Dōgen, Shōbōgenzō: The True Dharma-Eye Treasury, vol. I, BDK America](https://www.bdkamerica.org/product/shobogenzo-the-true-dharma-eye-treasury-volume-i/)
+652. [Brook Ziporyn, Tiantai Buddhism, Stanford Encyclopedia of Philosophy](https://plato.stanford.edu/entries/buddhism-tiantai/).

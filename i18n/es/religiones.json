@@ -1492,8 +1492,13 @@
  },
  "tiantai": {
   "nombre": "Tiantai",
-  "alias": [],
-  "resumen": "Escuela del Sutra del Loto, que ordenó todas las enseñanzas budistas en un sistema."
+  "alias": [
+   "Tiāntái",
+   "Tiāntái zōng",
+   "天台宗",
+   "T’ien-t’ai"
+  ],
+  "resumen": "Tradición budista china sistematizada por Zhiyi en el siglo VI, centrada en el Sutra del Loto, las tres verdades y la calma y contemplación; antecedente del Tendai japonés y transmitida asimismo a Corea."
  },
  "tibetano": {
   "nombre": "Budismo tibetano",

@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 10697
+palabras: 10740
 fuentes:
   - "https://fid4sa-repository.ub.uni-heidelberg.de/110/1/VedicCanon_1997.pdf"
   - "https://vedicheritage.gov.in/introduction/"
@@ -717,6 +717,7 @@ fuentes:
   - "https://www.cesnur.org/2011/dan-baker.pdf"
   - "https://www.sotozen.com/eng/"
   - "https://www.metmuseum.org/fr/essays/zen-buddhism"
+  - "https://plato.stanford.edu/entries/buddhism-tiantai/"
 ---
 
 # Glosario general
@@ -1667,6 +1668,11 @@ Sấm Giảng Thi Văn: corpus de enseñanzas y composiciones poéticas atribuid
 
 **Il-Won-Sang:** imagen circular del dharmakāya y modelo de vida religiosa. **Cuatro Gracias:** relaciones de dependencia del cielo y tierra, padres, demás seres y leyes. **Triple Estudio:** cultivo de la mente, investigación y elección en la acción. **Kyodang:** establecimiento de enseñanza de [[won|Won]]. No deben confundirse las Cuatro Gracias con los Cuatro Principios Esenciales o los Cuatro Grandes Principios. [691, 692, 693, 694, 695, 696]
 
+
+### Vocabulario Tiantai
+
+**Zhiguan**: calma y contemplación. **Yixin sanguan**: contemplación de las tres verdades en una mente. **Yinian sanqian**: tres mil ámbitos en un instante de pensamiento; fórmula sobre la mutua inclusión de los estados, no número de universos físicos. **Panjiao**: clasificación de enseñanzas. Véase [[tiantai|Tiantai]].
+
 ## Fuentes
 
 - Relitree. [Guía para agentes y colaboradores](https://github.com/AlejandroPico/Relitree/blob/main/agentes.md).
@@ -2462,3 +2468,4 @@ Sấm Giảng Thi Văn: corpus de enseñanzas y composiciones poéticas atribuid
 697. [Sōtō Zen, portal institucional, enseñanza y práctica](https://www.sotozen.com/eng/)
 
 698. [The Metropolitan Museum of Art, Zen Buddhism, ensayo de historia del arte](https://www.metmuseum.org/fr/essays/zen-buddhism)
+699. [Brook Ziporyn, Tiantai Buddhism, Stanford Encyclopedia of Philosophy](https://plato.stanford.edu/entries/buddhism-tiantai/).

@@ -1,7 +1,7 @@
 ---
 estado: completo
 fase: E45
-palabras: 10572
+palabras: 10627
 ficha_resumen: {"Ámbito":"China y redes culturales siníticas e internacionales","Cronología":"Traducciones documentadas desde el siglo II","Tipo":"Familia de tradiciones budistas predominantemente mahayana","Escuelas":"Tiantai, Huayan, Sanlun, Faxiang, Chan, Tierra Pura y otras","Textos":"Canon budista chino, sutras, vinayas y tratados","Patrimonio":"Mogao, Yungang, Longmen y montañas sagradas","Demografía":"Medidas de identificación y creencia diferenciadas"}
 fuentes:
   - "https://doi.org/10.1093/obo/9780199920082-0166"
@@ -465,6 +465,11 @@ La ficha [[chan|Budismo chan]] distingue la pluralidad de primeros círculos de 
 ### Relaciones de transmisión entre China y Vietnam
 
 La figura de Khương Tăng Hội, activo en el siglo III, ilustra la circulación budista desde la región del delta del río Rojo hacia China. Las genealogías vietnamitas de Thiền y las transmisiones de Lâm Tế y Tào Động muestran relaciones posteriores que no se reducen a un flujo unilateral de enseñanzas. La ficha [[thien|Budismo vietnamita]] desarrolla los contextos específicos y advierte contra la identificación de una filiación religiosa con dependencia política o administrativa. [44, 45, 46, 47]
+
+
+### Tiantai: de Zhiyi a la renovación Song
+
+[[tiantai|Tiantai]] se relaciona con la labor de Zhiyi en Jinling y la montaña Tiantai, la edición de Guanding, la renovación de Zhanran y las disputas de la época Song. Tres verdades, tres mil ámbitos y calma y contemplación integran perspectivas doctrinales y prácticas. La transmisión coreana y japonesa no equivale a una afiliación institucional única.
 
 ## Fuentes
 

@@ -1,7 +1,7 @@
 ---
 estado: completo
 fase: E45
-palabras: 10936
+palabras: 10977
 ficha_resumen: {"Ámbito":"China y redes transregionales de Asia oriental","Cronología":"Desde los siglos VI–VII; expansión Tang y consolidación Song","Tipo":"Familia de tradiciones Mahāyāna de transmisión y meditación","Maestros":"Bodhidharma, Huineng, Mazu, Linji, Hongzhi, Dahui","Textos":"Sutra de la Plataforma, yulu, registros de lámpara y gong’an","Linajes":"Guiyang, Linji, Caodong, Yunmen, Fayan","Demografía":"Sin estimación homogénea por linaje o práctica"}
 fuentes:
   - "https://plato.stanford.edu/entries/buddhism-chan/"
@@ -38,6 +38,7 @@ fuentes:
   - "https://www.mdpi.com/2077-1444/15/3/352"
   - "https://jokb.org/bbs/content.php?co_id=103020"
   - "https://jokb.org/bbs/content.php?co_id=3050"
+  - "https://plato.stanford.edu/entries/buddhism-tiantai/"
 ---
 # Budismo chan
 
@@ -493,6 +494,11 @@ El nodo [[thien|Budismo vietnamita (thiền)]] distingue genealogías medievales
 
 La formación histórica de [[seon|Seon]], desde la recepción de linajes chinos en Silla tardía hasta la articulación de las Nueve Montañas y la reforma de Jinul, ejemplifica la adaptación de Chan a instituciones y contextos regionales distintos. La investigación de hwadu se relaciona con Dahui y con el problema de la naturaleza búdica; la actual orden Jogye preserva esa herencia junto con otros ámbitos de formación. [17, 33, 34]
 
+
+### Tiantai y Chan: repertorios contemplativos
+
+[[tiantai|Tiantai]] y Chan comparten el contexto monástico chino y la recepción de escrituras mahayana; el zhiguan de Zhiyi, con su clasificación de los samādhis y su exégesis del Loto, no debe confundirse con los métodos desarrollados posteriormente por las comunidades Chan.
+
 ## Fuentes
 
 1. [Peter D. Hershock. Chan Buddhism. Stanford Encyclopedia of Philosophy](https://plato.stanford.edu/entries/buddhism-chan/).
@@ -562,3 +568,4 @@ La formación histórica de [[seon|Seon]], desde la recepción de linajes chinos
 33. [Jogye Order, The Jogye Order of Korean Buddhism (historia institucional)](https://jokb.org/bbs/content.php?co_id=103020).
 
 34. [Jogye Order, Ganhwa Seon of Korean Buddhism](https://jokb.org/bbs/content.php?co_id=3050).
+35. [Brook Ziporyn, Tiantai Buddhism, Stanford Encyclopedia of Philosophy](https://plato.stanford.edu/entries/buddhism-tiantai/).

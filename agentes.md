@@ -130,7 +130,7 @@ Antes de retomar una fase, consultar el reparto y las casillas de `enciclopedia/
 
 ### Punto de relevo
 
-**Relevo actual (1.8.121).** Yiguandao (E46.5a) completo; E46 lleva nueve de doce. Siguiente Tiantai (E46.5b).
+**Relevo actual (1.8.122).** Tiantai (E46.5b) completo; E46 lleva diez de doce. Siguiente Tendai (E46.6a).
 
 En la versión 1.7.51 está completa la fase E14, entregas 14.1–14.6. Sus doce entradas se abren desde sus entidades en el árbol. Los seis artículos de 14.4–14.6 tienen entre 5.000 y 5.500 palabras de cuerpo y dos esquemas cada uno. El objetivo de ampliación editorial sigue siendo 10.000 palabras por artículo. El glosario y los cinco temas comparativos de E01 recogen la fase. El índice de la Enciclopedia destaca en negrita los artículos con estado completo a partir de E14.
 
@@ -389,3 +389,5 @@ Relitree 1.8.119. E46.4a completa Luoísmo con 10.581 palabras de cuerpo, 12 fig
 Relitree 1.8.120. E46.4b completa Xiantiandao con 10.405 palabras de cuerpo, 12 figuras (dos fotografías patrimoniales nuevas, una reutilizada y nueve esquemas originales) y 22 referencias. Se estudian Huang Dehui, la cronología discutida, la Madre sin nacimiento, las tres edades, las Tres Enseñanzas, el cultivo, los salones de Zhaijiao, Penghu y las redes de migración del Sudeste Asiático. Se distingue 1650 como referencia convencional de la constitución histórica en Jiangxi durante el siglo XVIII y se mantiene desconocida la demografía. Revisión acumulativa de E01 (05–10), Budismo chino, Chan, Sociedades del Loto Blanco y Luoísmo. E46: ocho de doce entradas; quedan cuatro. Siguiente: Yiguandao (E46.5a).
 
 Relitree 1.8.121. E46.5a completa Yiguandao con 10.493 palabras de cuerpo, 12 figuras (cuatro fotografías nuevas acreditadas y ocho esquemas originales) y 22 referencias. Se estudian Wang Jueyi, Liu Qingxu, Zhang Tianran y Sun Suzhen, la Madre Eterna, los tres ámbitos, las cinco enseñanzas, las Tres Joyas, la organización laica, los fotang, la etapa taiwanesa, el levantamiento de la prohibición de transmisión en 1987 y la asociación general de 1988, las redes internacionales y la cautela demográfica. Revisión acumulativa de E01 (05–10), Budismo chino, Chan, Sociedades del Loto Blanco, Luoísmo y Xiantiandao. E46: nueve de doce entradas; quedan tres. Siguiente: Tiantai (E46.5b).
+
+Relitree 1.8.122. E46.5b completa Tiantai con 10.425 palabras de cuerpo, 13 figuras (dos fotografías nuevas acreditadas, una reutilizada y diez esquemas originales) y 20 referencias. Se estudian Zhiyi, Guanding, el Sutra del Loto, las tres verdades, los tres mil ámbitos, las cinco etapas, las ocho enseñanzas, los cuatro samādhis, la recuperación Song y las transmisiones a Corea y Japón. Se conserva 575 como referencia histórica del retiro de Zhiyi en Tiantai y se mantiene desconocida la demografía. Revisión acumulativa de E01 (05–10), Budismo, Mahayana, Budismo chino, Chan y Tierra Pura. E46: diez de doce entradas; quedan dos. Siguiente: Tendai (E46.6a).

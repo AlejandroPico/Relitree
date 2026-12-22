@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 10374
+palabras: 10419
 fuentes:
   - "https://www.pewresearch.org/religion/2025/06/09/hindu-population-change/"
   - "https://pluralism.org/hinduism"
@@ -613,6 +613,7 @@ fuentes:
   - "https://www.mods.go.kr/boardDownload.es?bid=203&list_no=448072&seq=1#page=46"
   - "https://data.un.org/Data.aspx?d=POP&f=tableCode%3A28%3BcountryCode%3A410"
   - "https://www.bunka.go.jp/tokei_hakusho_shuppan/hakusho_nenjihokokusho/shukyo_nenkan/"
+  - "https://plato.stanford.edu/entries/buddhism-tiantai/"
 ---
 
 # Mapa religioso actual: demografía y tendencias
@@ -1401,6 +1402,11 @@ Para [[won|Won]], la recopilación de Naciones Unidas registra 84.141 personas e
 
 El *Shūkyō nenkan* de la Agencia para Asuntos Culturales reúne estadísticas administrativas por organizaciones. Para el [[zen|Zen japonés]], el año y la definición de las categorías de cada una de sus ramas deben verificarse antes de comparar sus datos. Los hogares vinculados a un templo, las personas que asisten a retiros y quienes declaran una identidad religiosa en una encuesta son poblaciones medidas mediante criterios diferentes. Las fichas de Zen y [[soto|Sōtō]] mantienen sin cuantificar el total mundial de practicantes: los directorios de centros y los anuarios japoneses identifican entidades y relaciones administrativas, no una población de individuos distintos comparable con todos los demás nodos del atlas. [596]
 
+
+### Tiantai y alcance de un linaje
+
+La influencia del [[tiantai|Tiantai]] sobre el budismo chino, el [[tendai|Tendai]] japonés y Cheontae coreano no permite sumar creyentes como si constituyeran una sola iglesia. Las encuestas sobre afiliación budista en China no miden necesariamente los linajes doctrinales. El árbol mantiene desconocida la población de Tiantai.
+
 ## Fuentes
 
 - Conrad Hackett y colaboradores. [How the Global Religious Landscape Changed From 2010 to 2020](https://www.pewresearch.org/religion/2025/06/09/how-the-global-religious-landscape-changed-from-2010-to-2020/). Pew Research Center, 2025.
@@ -2059,3 +2065,4 @@ El *Shūkyō nenkan* de la Agencia para Asuntos Culturales reúne estadísticas 
 595. [United Nations Statistics Division, Population by religion: Republic of Korea, censo de 2015](https://data.un.org/Data.aspx?d=POP&f=tableCode%3A28%3BcountryCode%3A410).
 
 596. [Agencia para Asuntos Culturales de Japón, Shūkyō nenkan (anuario religioso)](https://www.bunka.go.jp/tokei_hakusho_shuppan/hakusho_nenjihokokusho/shukyo_nenkan/)
+597. [Brook Ziporyn, Tiantai Buddhism, Stanford Encyclopedia of Philosophy](https://plato.stanford.edu/entries/buddhism-tiantai/).

@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 10658
+palabras: 10699
 fuentes:
   - "https://academic.oup.com/book/50014/chapter-abstract/422709244"
   - "https://gretil.sub.uni-goettingen.de/gretil.htm"
@@ -614,6 +614,7 @@ fuentes:
   - "https://static1.squarespace.com/static/56f6b50122482e2318747de7/t/577c55a6cd0f68144d28f7a8/1467766189018/the%2BScriptures%2Bof%2BWon%2BBuddhism.pdf"
   - "https://commons.wikimedia.org/wiki/File:EnsoZen.png"
   - "https://commons.wikimedia.org/wiki/File:Enso.svg"
+  - "https://plato.stanford.edu/entries/buddhism-tiantai/"
 ---
 
 # Simbología religiosa comparada
@@ -1420,6 +1421,11 @@ Los monasterios de [[seon|Seon]] comparten símbolos budistas como la rueda del 
 
 El símbolo central del [[won|budismo won]] es el Il-Won-Sang, círculo que representa el dharmakāya y sirve como objeto de fe y modelo de práctica. Su uso destacado en el altar no equivale a negar a Gautama como maestro de la tradición. La coincidencia visual con otros círculos budistas y no budistas no prueba que posean una identidad doctrinal. [597, 598, 599]
 
+
+### Tiantai: loto y patrimonio
+
+El loto posee una función literaria e iconográfica en [[tiantai|Tiantai]], pero también está presente en numerosas tradiciones budistas. El templo Guoqing y sus pagodas constituyen referencias patrimoniales concretas; una imagen budista genérica no debe presentarse como emblema exclusivo de la escuela.
+
 ## Fuentes
 
 - The Metropolitan Museum of Art. [The Art of South and Southeast Asia: A Resource for Educators](https://resources.metmuseum.org/resources/metpublications/pdf/The_Art_of_South_and_Southeast_Asia_A_Resource_for_Educators.pdf). Apartados de iconografía budista.
@@ -2106,3 +2112,4 @@ El símbolo central del [[won|budismo won]] es el Il-Won-Sang, círculo que repr
 601. [Kendrick Shaw, Enso.svg, Wikimedia Commons, CC0](https://commons.wikimedia.org/wiki/File:Enso.svg)
 
 602. [The Metropolitan Museum of Art, Fūgai Ekun, Portrait of Daruma](https://www.metmuseum.org/art/collection/search/78147)
+603. [Brook Ziporyn, Tiantai Buddhism, Stanford Encyclopedia of Philosophy](https://plato.stanford.edu/entries/buddhism-tiantai/).

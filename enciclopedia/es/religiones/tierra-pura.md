@@ -1,7 +1,7 @@
 ---
 estado: completo
 fase: E45
-palabras: 10282
+palabras: 10327
 ficha_resumen: {"Ámbito":"Asia oriental, Himalaya y redes internacionales","Cronología":"Raíces indias antiguas; tradiciones chinas y japonesas posteriores","Tipo":"Familia de prácticas y tradiciones Mahāyāna","Figura":"Amitābha / Amitāyus","Meta":"Aspiración a Sukhāvatī y al despertar","Textos":"Sutras extenso, breve y de la contemplación; tratados y comentarios","Escuelas":"Jìngtǔ, Jōdo shū, Jōdo Shinshū, Ji shū y otras","Demografía":"Sin recuento universal por práctica o afiliación"}
 fuentes:
   - "https://doi.org/10.1093/obo/9780195393521-0132"
@@ -37,6 +37,7 @@ fuentes:
   - "https://doi.org/10.1093/obo/9780195393521-0015"
   - "https://doi.org/10.1093/oxfordhb/9780199362387.013.11"
   - "https://uhpress.hawaii.edu/title/the-buddha-side-gender-power-and-buddhist-practice-in-vietnam/"
+  - "https://plato.stanford.edu/entries/buddhism-tiantai/"
 ---
 # Budismo de la Tierra Pura
 
@@ -474,6 +475,11 @@ Las prácticas de recuerdo de Amitābha coexistieron con instrucción y genealog
 
 En el budismo vietnamita, niệm Phật puede remitir de manera particular al recuerdo de Amitābha (A Di Đà). Las modalidades devocionales y la instrucción vinculada a [[thien|Thiền]] han coexistido en numerosos contextos mahayana. Las prioridades de cada centro se documentan localmente, sin atribuir de forma automática una pertenencia sectaria exclusiva a cada participante ni proyectar sobre Vietnam la estructura de denominaciones japonesas. [31, 32, 33, 4]
 
+
+### Tiantai y prácticas de recuerdo del Buda
+
+La contemplación de buda y determinadas prácticas de arrepentimiento y recitación forman parte de los repertorios de [[tiantai|Tiantai]], sin convertir la escuela en una rama de una sola institución de la Tierra Pura. Estas interacciones ayudan a comprender la posterior integración de prácticas en Tendai.
+
 ## Fuentes
 
 1. [Jeff Wilson, Pure Land Sūtras, Oxford Bibliographies in Buddhism](https://doi.org/10.1093/obo/9780195393521-0132).
@@ -541,3 +547,4 @@ En el budismo vietnamita, niệm Phật puede remitir de manera particular al re
 32. [Alexander Soucy. Contemporary Vietnamese Buddhism. Oxford Handbook, 2016](https://doi.org/10.1093/oxfordhb/9780199362387.013.11).
 
 33. [Alexander Soucy. The Buddha Side: Gender, Power, and Buddhist Practice in Vietnam. University of Hawai‘i Press, 2012](https://uhpress.hawaii.edu/title/the-buddha-side-gender-power-and-buddhist-practice-in-vietnam/).
+34. [Brook Ziporyn, Tiantai Buddhism, Stanford Encyclopedia of Philosophy](https://plato.stanford.edu/entries/buddhism-tiantai/).

@@ -1,7 +1,7 @@
 ---
 estado: completo
 fase: E42
-palabras: 18600
+palabras: 18643
 titulo_indice: Budismo
 ficha_resumen: {"Cronología":"Desde aproximadamente 450 a. C.; actividad de Gautama","Origen":"Norte del subcontinente indio; medio shramánico","Enseñanzas":"Cuatro nobles verdades, sendero óctuple, karma, no-yo y liberación","Textos":"Canon pali, colecciones chinas y tibetanas, sutras y tratados","Tradiciones":"Theravada, mahayana y vajrayana; linajes y escuelas diversos","Comunidades":"Sangha monástica y laica; redes internacionales","Población":"324 millones de afiliados estimados en 2020 (Pew, 2025)"}
 fuentes:
@@ -865,6 +865,11 @@ La recepción coreana de Chan durante Silla tardía dio lugar a las Nueve Monta�
 ### Won: reforma moderna y comunidad con canon propio
 
 [[won|Budismo won]] surgió en Corea en 1916 con la actividad de Sotaesan y consolidó una organización propia tras fundarse la sociedad de investigación del Dharma en 1924. Su Il-Won-Sang, el Triple Estudio y las Cuatro Gracias se relacionan con el patrimonio budista, pero tienen una elaboración característica. El canon de 1943 fue reelaborado en 1962. Los censos surcoreanos registran 84.141 afiliados en 2015 y 84.373 en 2025, en una categoría distinta de budismo general. [125, 128, 127, 129]
+
+
+### Tiantai y la sistematización china
+
+[[tiantai|Tiantai]] articula el Vehículo Único del Sutra del Loto, las tres verdades de vacuidad, provisionalidad y medio, y la disciplina de calma y contemplación. La tradición asociada con Zhiyi y Guanding desarrolló un lenguaje interpretativo que influyó en múltiples linajes de Asia oriental.
 
 ## Fuentes
 

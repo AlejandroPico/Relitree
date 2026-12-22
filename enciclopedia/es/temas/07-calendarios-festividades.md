@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 10152
+palabras: 10190
 fuentes:
   - "https://books.google.com/books?vid=ISBN0521438780"
   - "https://academic.oup.com/book/36659"
@@ -541,6 +541,7 @@ fuentes:
   - "https://daegak.won.or.kr/about"
   - "https://wondharmacenter.org/spiritual-thanksgiving-service-2/"
   - "https://www.sotozen.com/eng/"
+  - "https://plato.stanford.edu/entries/buddhism-tiantai/"
 ---
 
 # Calendarios y festividades del mundo
@@ -1355,6 +1356,11 @@ En Corea el nacimiento de Gautama se celebra en torno al octavo día del cuarto 
 
 En templos japoneses de [[zen|Zen]], *Hana Matsuri* o *Kanbutsue* se observa generalmente el 8 de abril con el baño de una imagen infantil del Buda. *Rōhatsu* culmina el 8 de diciembre, fecha litúrgica del despertar que puede cerrar un retiro de varios días. *Nehan-e* conmemora el parinirvāṇa, generalmente el 15 de febrero. Estas son fechas del calendario japonés moderno. El programa de retiros, oficios y visitas de cada centro puede variar. La ficha de [[soto|Sōtō]] desarrolla también Higan, en torno a los equinoccios, Obon con fechas regionales, servicios memoriales familiares y conmemoraciones de sus dos grandes ancestros Dōgen y Keizan. [530]
 
+
+### Tiantai: conmemoraciones y prácticas
+
+En las comunidades de [[tiantai|Tiantai]] se combinan observancias del calendario budista chino, conmemoraciones locales y liturgias vinculadas al Loto. Los cuatro samādhis clasifican repertorios históricos de contemplación, no cuatro fiestas ni un calendario uniforme de laicos y monjes.
+
 ## Fuentes
 
 - U.S. Naval Observatory. [Introduction to Calendars](https://aa.usno.navy.mil/faq/calendars).
@@ -1952,3 +1958,4 @@ En templos japoneses de [[zen|Zen]], *Hana Matsuri* o *Kanbutsue* se observa gen
 529. [Won Dharma Center, Spiritual Thanksgiving Service](https://wondharmacenter.org/spiritual-thanksgiving-service-2/).
 
 530. [Sōtō Zen, portal institucional, observancias anuales y práctica](https://www.sotozen.com/eng/)
+531. [Brook Ziporyn, Tiantai Buddhism, Stanford Encyclopedia of Philosophy](https://plato.stanford.edu/entries/buddhism-tiantai/).
