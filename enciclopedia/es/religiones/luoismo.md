@@ -1,7 +1,7 @@
 ---
 estado: completo
 fase: E46
-palabras: 10581
+palabras: 10632
 ficha_resumen: {"Tradición":"Enseñanzas de Luo / Wuweijiao y redes emparentadas","Origen":"1509, primera publicación del Wubu liuce","Maestro":"Patriarca Luo, habitualmente Luo Qing (fechas y detalles biográficos discutidos)","Textos":"Cinco libros en seis fascículos y comentarios","Prácticas":"Lectura y recitación, reflexión, vegetarianismo y vida laica; diversidad entre ramas","Lugares":"Bajo Yangzi, Zhejiang, redes de transporte y tradiciones meridionales","Demografía":"Sin cifra mundial de fieles comparable"}
 fuentes:
   - "https://academic.oup.com/hawaii-scholarship-online/book/20227"
@@ -131,6 +131,8 @@ Estudiados en conjunto, los cinco libros contienen voces, formas literarias y as
 ## 6. Baojuan: género, práctica de lectura y canon
 
 El término baojuan (寶卷) se utiliza en la investigación para identificar un amplio campo de literatura religiosa popular china. Sus antecedentes enlazan con maneras en que los textos budistas narraban acontecimientos ejemplares, daban a conocer enseñanzas a personas que no dominaban la literatura clásica y combinaban géneros de expresión escrita. El desarrollo de este repertorio no depende de un solo movimiento. Ciertos volúmenes relatan vidas y actos de figuras veneradas; otros describen una ruta de salvación, exponen instrucciones o recogen una revelación atribuida a una figura divina. Existen textos producidos para contextos rituales y lecturas colectivas que no forman parte del legado de Luo. [4, 6, 8]
+
+La ficha de [[xiantiandao|Xiantiandao]] desarrolla por separado la consolidación documentada del Cielo Anterior en Jiangxi durante el siglo XVIII, la genealogía tradicional de Huang Dehui, la cosmología de las tres edades y el patrimonio de las salas vegetarianas. No presupone una sucesión personal demostrada entre cada patriarca ni identifica ambas comunidades.
 
 Un concepto de libro exclusivamente moderno resulta insuficiente para caracterizar el empleo de esos materiales. El soporte podía ser objeto de conservación reverente, la composición podía ser leída en voz alta y partes de ella podían memorizarse o cantarse. Una inscripción de donación podía relacionar la producción de ejemplares con un deseo de beneficiar a otras personas. A través de la impresión, quienes no eran autores del escrito original intervenían en su transmisión y establecían vínculos religiosos y sociales con otras generaciones.
 

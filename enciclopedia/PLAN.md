@@ -972,8 +972,10 @@ Las primeras entregas cubren los movimientos judíos modernos. Los Saduceos se s
 - [x] [Budismo won (`won`)](es/religiones/won.md) — 11.732 palabras de cuerpo, 16 esquemas originales, una reproducción acreditada del símbolo y 32 fuentes.
 - [x] [Zen (`zen`)](es/religiones/zen.md) — 10.214 palabras de cuerpo, siete fotografías o reproducciones acreditadas, cuatro esquemas y 36 referencias (revisión E46.3b).
 - [x] [Sōtō (`soto`)](es/religiones/soto.md) — 12.017 palabras de cuerpo, seis fotografías o reproducciones acreditadas (cuatro nuevas, dos reutilizadas), seis esquemas originales y 33 referencias.
+**Entrega 46.4b.** Relitree 1.8.120. E46.4b completa Xiantiandao con 10.405 palabras de cuerpo, 12 figuras (dos fotografías patrimoniales nuevas, una reutilizada y nueve esquemas originales) y 22 referencias. Se estudian Huang Dehui, la cronología discutida, la Madre sin nacimiento, las tres edades, las Tres Enseñanzas, el cultivo, los salones de Zhaijiao, Penghu y las redes de migración del Sudeste Asiático. Se distingue 1650 como referencia convencional de la constitución histórica en Jiangxi durante el siglo XVIII y se mantiene desconocida la demografía. Revisión acumulativa de E01 (05–10), Budismo chino, Chan, Sociedades del Loto Blanco y Luoísmo. E46: ocho de doce entradas; quedan cuatro. Siguiente: Yiguandao (E46.5a).
+
 - [x] [Luoísmo (`luoismo`)](es/religiones/luoismo.md) — 10.581 palabras de cuerpo, tres documentos visuales nuevos acreditados, nueve esquemas originales y 25 referencias.
-- [ ] [Xiantiandao (`xiantiandao`)](es/religiones/xiantiandao.md) — pendiente de desarrollar (≥ 10.000 palabras de cuerpo).
+- [x] [Xiantiandao (`xiantiandao`)](es/religiones/xiantiandao.md) — 10.405 palabras de cuerpo, dos fotografías patrimoniales nuevas, una reutilizada, nueve esquemas originales y 22 referencias.
 - [ ] [Yiguandao (`yiguandao`)](es/religiones/yiguandao.md) — pendiente de desarrollar (≥ 10.000 palabras de cuerpo).
 - [ ] [Tiantai (`tiantai`)](es/religiones/tiantai.md) — pendiente de desarrollar (≥ 10.000 palabras de cuerpo).
 - [ ] [Tendai (`tendai`)](es/religiones/tendai.md) — pendiente de desarrollar (≥ 10.000 palabras de cuerpo).

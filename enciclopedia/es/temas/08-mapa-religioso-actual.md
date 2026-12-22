@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 10287
+palabras: 10322
 fuentes:
   - "https://www.pewresearch.org/religion/2025/06/09/hindu-population-change/"
   - "https://pluralism.org/hinduism"
@@ -1368,6 +1368,8 @@ El [[tierra-pura|budismo de la Tierra Pura]] comprende prácticas ampliamente co
 ### Loto Blanco: una categoría histórica sin censo actual común
 
 Las sociedades del Loto Blanco no forman una categoría censal contemporánea universal. Las estimaciones de budistas en China por afiliación o preguntas relativas a creencias y prácticas no desglosan el conjunto de grupos designados mediante nombres históricos de este tipo. Tampoco se pueden sumar los participantes de movimientos de salvación modernos y asignar el resultado a un supuesto linaje único. La ficha de [[luoismo|Luoísmo]] mantiene desconocida la afiliación mundial; una sala Longhua o un centro de Xiantiandao no representa un individuo de Wuweijiao. [587, 588, 552]
+
+[[xiantiandao|Xiantiandao]] se documenta históricamente en Jiangxi, y en redes de Taiwán, Singapur y Malasia. Los salones de Zhaijiao no forman una categoría censal exclusivamente Xiantian: no se dispone de una cifra comparable de sus fieles.
 
 ### Chan y los límites de las cifras de afiliación
 

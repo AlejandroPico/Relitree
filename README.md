@@ -1,5 +1,9 @@
 # Relitree
 
+**Versión 1.8.120**
+
+E46.4b completa Xiantiandao con 10.405 palabras de cuerpo, 12 figuras (dos fotografías patrimoniales nuevas, una reutilizada y nueve esquemas originales) y 22 referencias. Se estudian Huang Dehui, la cronología discutida, la Madre sin nacimiento, las tres edades, las Tres Enseñanzas, el cultivo, los salones de Zhaijiao, Penghu y las redes de migración del Sudeste Asiático. Se distingue 1650 como referencia convencional de la constitución histórica en Jiangxi durante el siglo XVIII y se mantiene desconocida la demografía. Revisión acumulativa de E01 (05–10), Budismo chino, Chan, Sociedades del Loto Blanco y Luoísmo. E46: ocho de doce entradas; quedan cuatro. Siguiente: Yiguandao (E46.5a).
+
 **Versión 1.8.119**
 
 E46.4a completa Luoísmo con 10.581 palabras de cuerpo, 12 figuras (tres documentos visuales nuevos acreditados y nueve esquemas originales) y 25 referencias. Se estudian Luo Qing, la edición de 1509 y los cinco libros en seis fascículos, Wuweijiao, los antecedentes Chan y Tierra Pura, los transportistas del Gran Canal, las prohibiciones, Longhua y las salas de abstinencia de Taiwán. Se conserva la incertidumbre biográfica y demográfica. Revisión acumulativa de E01 (05–10), Budismo chino, Chan y Sociedades del Loto Blanco. E46: siete de doce entradas; quedan cinco. Siguiente: Xiantiandao (E46.4b).

@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 10624
+palabras: 10654
 fuentes:
   - "https://fid4sa-repository.ub.uni-heidelberg.de/110/1/VedicCanon_1997.pdf"
   - "https://vedicheritage.gov.in/introduction/"
@@ -1638,6 +1638,8 @@ En el [[zen|Zen japonés]], **zazen** (坐禅) es meditación sentada y **kinhin
 ### Báiliánshè, báiliánjiào, baojuan y Wusheng laomu
 
 Báiliánshè designa una sociedad del Loto Blanco; báiliánjiào, enseñanzas del Loto Blanco o una categoría atribuida a grupos religiosos en ciertos documentos. Baojuan significa rollo precioso y designa un género de literatura religiosa china; **Wubu liuce**, cinco libros en seis fascículos, identifica el corpus del [[luoismo|Patriarca Luo]], y **Wuweijiao** designa la Enseñanza de la No Acción. Wusheng laomu es la Madre no nacida que figura en determinadas tradiciones posteriores. El milenarismo es una categoría comparativa relativa a esperanzas de renovación colectiva, no un sinónimo de todas las devociones budistas ni de los movimientos etiquetados como Loto Blanco. [671, 672, 673]
+
+**Xiantian** (Cielo Anterior) se contrapone a **houtian** (Cielo Posterior); **Zhaijiao**, enseñanzas vegetarianas; **zhaitang**, sala de práctica y abstinencia; **fuji** o **fuluan**, modalidades de escritura inspirada; **Baiyang**, Sol Blanco. Véase [[xiantiandao|Xiantiandao]].
 
 ### Chan, gong'an, huatou, yulu y qinggui
 
