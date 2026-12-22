@@ -1385,8 +1385,8 @@
  },
  "soka": {
   "nombre": "Soka Gakkai",
-  "alias": [],
-  "resumen": "Movimiento laico nichiren, de gran difusión internacional."
+  "alias": ["Sōka Gakkai","SGI","創価学会"],
+  "resumen": "Movimiento laico japonés de Nichiren, surgido en 1930 como asociación educativa. Daimoku, Gohonzon, creación de valor y revolución humana; SGI desde 1975 e independencia de Nichiren Shōshū desde 1991."
  },
  "sramana": {
   "nombre": "Movimientos shramánicos",

@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 11000
+palabras: 11037
 fuentes:
   - "https://fid4sa-repository.ub.uni-heidelberg.de/110/1/VedicCanon_1997.pdf"
   - "https://vedicheritage.gov.in/introduction/"
@@ -722,6 +722,7 @@ fuentes:
   - "https://nichirenlibrary.org/en/wnd-1/Content/39"
   - "https://www2.kokugakuin.ac.jp/ijcc/wp/cpjr/newreligions/komoto.html"
   - "https://rk-world.org/daily-practices/participating-in-dharma-circles/"
+  - "https://doi.org/10.1093/acrefore/9780199340378.013.196"
 ---
 
 # Glosario general
@@ -1702,6 +1703,11 @@ Aokyōkan: volumen azul de recitación en [[reiyukai|Reiyūkai]]. Sōkaimyō: no
 
 Hōza designa los círculos de Dharma de [[rissho|Risshō Kōsei Kai]], dedicados a la reflexión sobre experiencias mediante enseñanzas budistas. Shinjitsu kengen, Manifestación de la Verdad, es la denominación de la reforma doctrinal de 1958. El hōza es práctica religiosa, no terapia clínica profesional.
 
+
+### Sōka, kōsen-rufu y revolución humana
+
+Sōka significa creación de valor; kōsen-rufu, difusión amplia de la enseñanza del Loto. La revolución humana es la transformación interior que [[soka|Soka Gakkai]] relaciona con la acción social. Zadankai designa reuniones locales de diálogo; gongyō, ejercicio litúrgico.
+
 ## Fuentes
 
 - Relitree. [Guía para agentes y colaboradores](https://github.com/AlejandroPico/Relitree/blob/main/agentes.md).
@@ -2502,3 +2508,4 @@ Hōza designa los círculos de Dharma de [[rissho|Risshō Kōsei Kai]], dedicado
 701. [Nichiren, Kanjin honzon shō, traducción de Nichiren Buddhism Library](https://nichirenlibrary.org/en/wnd-1/Content/39).
 702. [Komoto Mitsugi, The Place of Ancestors in the New Religions: The Case of Reiyukai-Derived Groups, Kokugakuin University](https://www2.kokugakuin.ac.jp/ijcc/wp/cpjr/newreligions/komoto.html).
 703. [Rissho Kosei-kai, Participating in Dharma Circles](https://rk-world.org/daily-practices/participating-in-dharma-circles/).
+704. [Andrew Gebert, Sōka Gakkai, Oxford Research Encyclopedia of Religion](https://doi.org/10.1093/acrefore/9780199340378.013.196).

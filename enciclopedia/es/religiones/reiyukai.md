@@ -1,7 +1,7 @@
 ---
 estado: completo
 fase: E47
-palabras: 10896
+palabras: 10938
 ficha_resumen: {"Ámbito":"Japón y comunidades internacionales","Cronología":"1925: formación; 13 de julio de 1930: constitución formal","Fundadores":"Kubo Kakutarō y Kotani Kimi; participación de Kubo Yasukichi","Tipo":"Movimiento budista laico del Loto","Textos":"Sutra del Loto; Aokyōkan o volumen azul","Práctica":"Recitación, recuerdo bilateral de antepasados y reflexión","Centros":"Shakaden (Tokio) y Mirokusan (Shizuoka)","Demografía":"Sin agregado mundial comparable"}
 fuentes:
   - "https://www2.kokugakuin.ac.jp/ijcc/wp/cpjr/newreligions/komoto.html"
@@ -26,6 +26,7 @@ fuentes:
   - "https://commons.wikimedia.org/wiki/File:Mt._Miroku_Facilities.jpg"
   - "https://commons.wikimedia.org/wiki/File:Lotus_Sutra_Or.8210_S.1058.jpg"
   - "https://rk-world.org/history"
+  - "https://doi.org/10.1093/acrefore/9780199340378.013.196"
 ---
 # Reiyūkai
 
@@ -405,6 +406,11 @@ Por último, las fuentes institucionales explican qué objetivos da el movimient
 
 Niwano Nikkyō y Naganuma Myōkō fundaron [[rissho|Risshō Kōsei Kai]] el 5 de marzo de 1938. Retuvieron la memoria bilateral de antepasados y el Sutra del Loto, pero desarrollaron formas propias de veneración y hōza. La reforma de 1958 reforzó la exposición doctrinal budista; la posterior cooperación interreligiosa no se atribuye en bloque a Reiyūkai.
 
+
+### Diferencia entre Reiyūkai y Soka Gakkai
+
+[[soka|Soka Gakkai]] no es una escisión de Reiyūkai: se originó en una asociación educativa vinculada a Nichiren Shōshū. Aunque comparte el Loto y la organización laica, sus prácticas de Gohonzon, daimoku y gongyō no equivalen al Aokyōkan y sōkaimyō característicos de Reiyūkai.
+
 ## Fuentes
 
 1. [Komoto Mitsugi, The Place of Ancestors in the New Religions: The Case of Reiyukai-Derived Groups, Kokugakuin University](https://www2.kokugakuin.ac.jp/ijcc/wp/cpjr/newreligions/komoto.html).
@@ -429,3 +435,4 @@ Niwano Nikkyō y Naganuma Myōkō fundaron [[rissho|Risshō Kōsei Kai]] el 5 de
 20. [Souka Kinmei, Mt. Miroku Facilities, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Mt._Miroku_Facilities.jpg).
 21. [British Library, fragmento del Sutra del Loto, vía Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Lotus_Sutra_Or.8210_S.1058.jpg).
 22. [Rissho Kosei-kai, History, cronología institucional](https://rk-world.org/history).
+23. [Andrew Gebert, Sōka Gakkai, Oxford Research Encyclopedia of Religion](https://doi.org/10.1093/acrefore/9780199340378.013.196).

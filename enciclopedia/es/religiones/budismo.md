@@ -1,7 +1,7 @@
 ---
 estado: completo
 fase: E42
-palabras: 18890
+palabras: 18941
 titulo_indice: Budismo
 ficha_resumen: {"Cronología":"Desde aproximadamente 450 a. C.; actividad de Gautama","Origen":"Norte del subcontinente indio; medio shramánico","Enseñanzas":"Cuatro nobles verdades, sendero óctuple, karma, no-yo y liberación","Textos":"Canon pali, colecciones chinas y tibetanas, sutras y tratados","Tradiciones":"Theravada, mahayana y vajrayana; linajes y escuelas diversos","Comunidades":"Sangha monástica y laica; redes internacionales","Población":"324 millones de afiliados estimados en 2020 (Pew, 2025)"}
 fuentes:
@@ -138,6 +138,7 @@ fuentes:
   - "https://doi.org/10.1093/acrefore/9780199340378.013.575"
   - "https://www2.kokugakuin.ac.jp/ijcc/wp/cpjr/newreligions/komoto.html"
   - "https://rk-world.org/history"
+  - "https://doi.org/10.1093/acrefore/9780199340378.013.196"
 ---
 
 # Budismo
@@ -900,6 +901,11 @@ La organización japonesa [[reiyukai|Reiyūkai]], surgida en la década de 1920 
 
 [[rissho|Risshō Kōsei Kai]] se formó en 1938 en Japón y desarrolló un sistema de recitación, estudio, memoria familiar y círculos del Dharma. La orientación de 1958 acentuó el estudio doctrinal y Śākyamuni eterno. Niwano participó en la constitución de Religions for Peace en Kioto en 1970.
 
+
+### Soka Gakkai y la organización laica moderna
+
+[[soka|Soka Gakkai]], surgida como asociación pedagógica en 1930, relaciona el daimoku y el Gohonzon con la creación de valor y la revolución humana. La vinculación inicial a Nichiren Shōshū terminó en 1991. Su expansión mediante SGI desde 1975 y sus instituciones educativas y culturales ilustran el carácter plural del budismo contemporáneo.
+
 ## Fuentes
 
 1. [Rupert Gethin, The Foundations of Buddhism (Oxford, 1998), referencia bibliográfica Stanford](https://buddhiststudies.stanford.edu/book-3).
@@ -1099,3 +1105,4 @@ La organización japonesa [[reiyukai|Reiyūkai]], surgida en la década de 1920 
 131. [Jacqueline I. Stone, Nichiren, Oxford Research Encyclopedia of Religion](https://doi.org/10.1093/acrefore/9780199340378.013.575).
 132. [Komoto Mitsugi, The Place of Ancestors in the New Religions: The Case of Reiyukai-Derived Groups, Kokugakuin University](https://www2.kokugakuin.ac.jp/ijcc/wp/cpjr/newreligions/komoto.html).
 133. [Rissho Kosei-kai, History, cronología institucional](https://rk-world.org/history).
+134. [Andrew Gebert, Sōka Gakkai, Oxford Research Encyclopedia of Religion](https://doi.org/10.1093/acrefore/9780199340378.013.196).

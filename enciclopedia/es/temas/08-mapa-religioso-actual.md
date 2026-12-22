@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 10674
+palabras: 10722
 fuentes:
   - "https://www.pewresearch.org/religion/2025/06/09/hindu-population-change/"
   - "https://pluralism.org/hinduism"
@@ -619,6 +619,7 @@ fuentes:
   - "https://www.bunka.go.jp/tokei_hakusho_shuppan/hakusho_nenjihokokusho/shukyo_nenkan/pdf/r06nenkan.pdf"
   - "https://www.kokugakuin.ac.jp/assets/uploads/2017/06/JapaneseNewReligions.pdf"
   - "https://rk-world.org/basic-information"
+  - "https://www.sokaglobal.org/about-the-soka-gakkai/at-a-glance/a-global-organization.html"
 ---
 
 # Mapa religioso actual: demografía y tendencias
@@ -1437,6 +1438,11 @@ La ficha [[jodo|Jōdo-shū y Jōdo Shinshū]] reúne dos trayectorias por conven
 
 La ficha internacional de [[rissho|Risshō Kōsei Kai]] declara aproximadamente un millón de hogares en Japón y centros y encuentros internacionales. Hogares, personas y sedes son unidades diferentes. No se suma esta población a Reiyūkai ni se multiplica por un tamaño medio de hogar.
 
+
+### Cifras de afiliación de Soka Gakkai
+
+[[soka|Soka Gakkai]] declara presencia en 192 países y territorios, 8,27 millones de hogares en Japón y alrededor de tres millones de miembros fuera. No se suman hogares e individuos ni se deduce de los registros una intensidad de práctica. Las estadísticas institucionales se distinguen de las encuestas.
+
 ## Fuentes
 
 - Conrad Hackett y colaboradores. [How the Global Religious Landscape Changed From 2010 to 2020](https://www.pewresearch.org/religion/2025/06/09/how-the-global-religious-landscape-changed-from-2010-to-2020/). Pew Research Center, 2025.
@@ -2101,3 +2107,4 @@ La ficha internacional de [[rissho|Risshō Kōsei Kai]] declara aproximadamente 
 600. [Agencia de Asuntos Culturales de Japón, anuario de religiones 2024](https://www.bunka.go.jp/tokei_hakusho_shuppan/hakusho_nenjihokokusho/shukyo_nenkan/pdf/r06nenkan.pdf).
 601. [Inoue Nobutaka y colaboradores, Japanese New Religions, Kokugakuin University](https://www.kokugakuin.ac.jp/assets/uploads/2017/06/JapaneseNewReligions.pdf).
 602. [Rissho Kosei-kai, Basic Information, datos institucionales](https://rk-world.org/basic-information).
+603. [Soka Gakkai, presencia global y cifras propias](https://www.sokaglobal.org/about-the-soka-gakkai/at-a-glance/a-global-organization.html).

@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 11102
+palabras: 11157
 fuentes:
   - "https://fid4sa-repository.ub.uni-heidelberg.de/110/1/VedicCanon_1997.pdf"
   - "https://ich.unesco.org/en/RL/vedic-chanting-00062"
@@ -776,6 +776,7 @@ fuentes:
   - "https://doi.org/10.1093/acrefore/9780199340378.013.575"
   - "https://www2.kokugakuin.ac.jp/ijcc/wp/cpjr/newreligions/komoto.html"
   - "https://nirc.nanzan-u.ac.jp/journal/6/issue/148/article/880"
+  - "https://doi.org/10.1515/9780824877897"
 ---
 
 # Historia del estudio de las religiones
@@ -1625,6 +1626,11 @@ Los antecedentes de [[reiyukai|Reiyūkai]] se sitúan en los círculos de seguid
 ### Risshō Kōsei Kai y la reforma de 1958
 
 [[rissho|Risshō Kōsei Kai]] surgió el 5 de marzo de 1938 tras la separación de Reiyūkai. La crisis Yomiuri de 1956 y el fallecimiento de Naganuma en 1957 precedieron la Manifestación de la Verdad de 1958. La posterior cooperación interreligiosa se refleja en la asamblea de Kioto de 1970.
+
+
+### Soka Gakkai: educación, política e independencia laica
+
+La asociación de Makiguchi y Toda de 1930 se reconstruyó tras el encarcelamiento de 1943 y la muerte de Makiguchi. [[soka|Soka Gakkai]] promovió Kōmeitō en 1964, con separación organizativa en 1970; SGI se constituyó en 1975 y la relación sacerdotal con Nichiren Shōshū terminó en 1991. Kōmeitō abandonó la coalición con el PLD en 2025.
 
 ## Fuentes
 
@@ -2487,3 +2493,4 @@ Los antecedentes de [[reiyukai|Reiyūkai]] se sitúan en los círculos de seguid
 757. [Jacqueline I. Stone, Nichiren, Oxford Research Encyclopedia of Religion](https://doi.org/10.1093/acrefore/9780199340378.013.575).
 758. [Komoto Mitsugi, The Place of Ancestors in the New Religions: The Case of Reiyukai-Derived Groups, Kokugakuin University](https://www2.kokugakuin.ac.jp/ijcc/wp/cpjr/newreligions/komoto.html).
 759. [Attacks on the New Religions: Risshō Kōseikai and the Yomiuri Affair, Japanese Journal of Religious Studies](https://nirc.nanzan-u.ac.jp/journal/6/issue/148/article/880).
+760. [Levi McLaughlin, Soka Gakkai’s Human Revolution: The Rise of a Mimetic Nation in Modern Japan](https://doi.org/10.1515/9780824877897).

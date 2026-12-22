@@ -130,7 +130,7 @@ Antes de retomar una fase, consultar el reparto y las casillas de `enciclopedia/
 
 ### Punto de relevo
 
-**Relevo actual (1.8.127).** Risshō Kōsei Kai (E47.2a) completo; E47 3/12. Siguiente Soka Gakkai (E47.2b).
+**Relevo actual (1.8.128).** Soka Gakkai (E47.2b) completo; E47 4/12. Siguiente Huayan (E47.3a).
 
 En la versión 1.7.51 está completa la fase E14, entregas 14.1–14.6. Sus doce entradas se abren desde sus entidades en el árbol. Los seis artículos de 14.4–14.6 tienen entre 5.000 y 5.500 palabras de cuerpo y dos esquemas cada uno. El objetivo de ampliación editorial sigue siendo 10.000 palabras por artículo. El glosario y los cinco temas comparativos de E01 recogen la fase. El índice de la Enciclopedia destaca en negrita los artículos con estado completo a partir de E14.
 
@@ -401,3 +401,5 @@ Relitree 1.8.125. E47.1a completa Budismo nichiren con 11.241 palabras de cuerpo
 Relitree 1.8.126. E47.1b completa Reiyūkai con 10.842 palabras de cuerpo, 14 figuras (dos fotografías nuevas acreditadas, una reutilizada y once esquemas originales) y 21 referencias. Se estudian Kubo Kakutarō, Kubo Yasukichi y Kotani Kimi, los círculos precursores, el volumen azul, el sōkaimyō, los antepasados de ambas ramas, la práctica laica y las divisiones, Mirokusan y Shakaden, la presencia internacional y la cautela demográfica. Se conserva 1925 como hito inicial y se distingue la constitución formal de 1930. Revisión acumulativa de E01 (05–10), Budismo, Mahayana, Nichiren y Tendai. E47: dos de doce entradas; quedan diez. Siguiente: Risshō Kōsei Kai (E47.2a).
 
 Relitree 1.8.127. E47.2a completa Risshō Kōsei Kai con 10.660 palabras de cuerpo, 13 figuras (dos fotografías nuevas acreditadas, una reutilizada y diez esquemas originales) y 24 referencias. Se estudian Niwano y Naganuma, separación de Reiyūkai en 1938, crisis Yomiuri, reforma de 1958, la triple escritura del Loto, Śākyamuni eterno, hōza, memoria bilateral, Daiseidō y cooperación interreligiosa. Se distinguen los hogares declarados de individuos. Revisión acumulativa de E01 (05–10), Budismo, Mahayana, Nichiren y Reiyūkai. E47: tres de doce entradas; quedan nueve. Siguiente: Soka Gakkai (E47.2b).
+
+Relitree 1.8.128. E47.2b completa Soka Gakkai con 10.608 palabras de cuerpo, 13 figuras (dos fotografías nuevas acreditadas, una reutilizada y diez esquemas originales) y 28 referencias. Se estudian Makiguchi, Toda e Ikeda, creación de valor, encarcelamiento de 1943, expansión de posguerra, Kōmeitō y reorganizaciones de 2025–2026, ruptura de 1991, daimoku, Gohonzon, revolución humana, SGI y paz. No se agregan hogares e individuos. Revisión acumulativa de E01 (05–10), Budismo, Mahayana, Nichiren, Reiyūkai y Risshō Kōsei Kai. E47: cuatro de doce entradas; quedan ocho. Siguiente: Huayan (E47.3a).

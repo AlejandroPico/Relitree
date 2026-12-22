@@ -1,7 +1,7 @@
 ---
 estado: completo
 fase: E47
-palabras: 10660
+palabras: 10708
 ficha_resumen: {"Ámbito":"Japón y comunidades internacionales","Cronología":"5 de marzo de 1938; reforma en 1958","Fundadores":"Niwano Nikkyō y Naganuma Myōkō","Tipo":"Movimiento budista laico del Loto","Textos":"Triple escritura del Loto y comentarios de Niwano","Práctica":"Recitación, hōza, estudio y veneración de antepasados","Centro":"Daiseidō, Suginami, Tokio","Demografía":"Aproximadamente un millón de hogares según la institución; no equivale a individuos"}
 fuentes:
   - "https://rk-world.org/history"
@@ -28,6 +28,7 @@ fuentes:
   - "https://commons.wikimedia.org/wiki/File:Rissho_Kosei-kai_(Great_Sacred_Hall).jpg"
   - "https://commons.wikimedia.org/wiki/File:Rissho_Kosei-kai_(principal_image_of_the_Great_Sacred_Hall).jpg"
   - "https://commons.wikimedia.org/wiki/File:Lotus_Sutra_Or.8210_S.1058.jpg"
+  - "https://doi.org/10.1093/acrefore/9780199340378.013.196"
 ---
 # Risshō Kōsei Kai
 
@@ -388,6 +389,11 @@ La comparación con [[reiyukai|Reiyūkai]] puede partir de los elementos comunes
 
 El estudio del movimiento requiere mantener una distinción entre las escrituras antiguas, las formulaciones de los fundadores, las respuestas institucionales a conflictos históricos y los modos de participación de sus miembros en contextos contemporáneos. Esta perspectiva resulta especialmente relevante para una religión que describe sus prácticas mediante el reconocimiento de los demás y el examen de la propia existencia. La reconstrucción histórica permite comprender el alcance que han tenido esos principios sin sustituir el análisis independiente de las actividades, las relaciones y los resultados de la organización.
 
+
+### Risshō Kōsei Kai y Soka Gakkai: comparación
+
+[[soka|Soka Gakkai]] se desarrolló desde 1930 en relación con Nichiren Shōshū; Risshō Kōsei Kai nació en 1938 de Reiyūkai. Ambas realizan actividades de paz y educación, pero emplean focos de veneración, textos litúrgicos, círculos de reunión y estructuras organizativas propios. Sus relaciones políticas y afiliaciones no se agregan.
+
 ## Fuentes
 
 1. [Rissho Kosei-kai, History, cronología institucional](https://rk-world.org/history).
@@ -414,3 +420,4 @@ El estudio del movimiento requiere mantener una distinción entre las escrituras
 22. [Lombroso, Daiseidō, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Rissho_Kosei-kai_(Great_Sacred_Hall).jpg).
 23. [Lombroso, imagen principal del Daiseidō, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Rissho_Kosei-kai_(principal_image_of_the_Great_Sacred_Hall).jpg).
 24. [British Library, fragmento del Sutra del Loto, vía Commons](https://commons.wikimedia.org/wiki/File:Lotus_Sutra_Or.8210_S.1058.jpg).
+25. [Andrew Gebert, Sōka Gakkai, Oxford Research Encyclopedia of Religion](https://doi.org/10.1093/acrefore/9780199340378.013.196).

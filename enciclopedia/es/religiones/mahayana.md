@@ -1,7 +1,7 @@
 ---
 estado: completo
 fase: E45
-palabras: 11108
+palabras: 11157
 ficha_resumen: {"Ámbito":"India histórica, Asia oriental, Himalaya y redes internacionales","Cronología":"Documentación desde los primeros siglos de nuestra era","Tipo":"Familia de tradiciones budistas","Ideal":"Camino del bodhisattva y aspiración a la budeidad","Textos":"Sutras mahayana, tratados y comentarios","Filosofías":"Madhyamaka, Yogācāra y desarrollos regionales","Demografía":"Sin recuento universal desglosado por escuela"}
 fuentes:
   - "https://doi.org/10.1093/obo/9780195393521-0145"
@@ -63,6 +63,7 @@ fuentes:
   - "https://doi.org/10.1093/acrefore/9780199340378.013.575"
   - "https://media.reiyukai.jp/magazine/myreiyukai/invariant_precepts/2/export.pdf"
   - "https://rk-world.org/lotus-sutra/"
+  - "https://doi.org/10.1515/9780824877897"
 ---
 # Budismo mahayana
 
@@ -523,6 +524,11 @@ La reinterpretación medieval japonesa del Loto en [[nichiren|Nichiren]] privile
 
 [[rissho|Risshō Kōsei Kai]] es una recepción laica moderna del Sutra del Loto. La veneración del Buda eterno y el reconocimiento de la naturaleza de Buda conectan la escritura con la recitación, el estudio y los círculos hōza. La triple escritura incluye los Significados Innumerables y la Contemplación de Samantabhadra.
 
+
+### El Loto y la revolución humana
+
+[[soka|Soka Gakkai]] recibe la interpretación de Nichiren de los diez mundos, la inclusión mutua y el potencial de la condición de Buda. La noción moderna de revolución humana relaciona la transformación de la conducta con las relaciones sociales. No representa una doctrina compartida indistintamente por todas las escuelas Mahāyāna.
+
 ## Fuentes
 
 1. [David Drewes, Early Mahayana, Oxford Bibliographies in Buddhism](https://doi.org/10.1093/obo/9780195393521-0145).
@@ -638,3 +644,4 @@ La reinterpretación medieval japonesa del Loto en [[nichiren|Nichiren]] privile
 57. [Jacqueline I. Stone, Nichiren, Oxford Research Encyclopedia of Religion](https://doi.org/10.1093/acrefore/9780199340378.013.575).
 58. [Reiyūkai, publicación sobre el volumen azul y la práctica](https://media.reiyukai.jp/magazine/myreiyukai/invariant_precepts/2/export.pdf).
 59. [Rissho Kosei-kai, Lotus Sutra](https://rk-world.org/lotus-sutra/).
+60. [Levi McLaughlin, Soka Gakkai’s Human Revolution: The Rise of a Mimetic Nation in Modern Japan](https://doi.org/10.1515/9780824877897).

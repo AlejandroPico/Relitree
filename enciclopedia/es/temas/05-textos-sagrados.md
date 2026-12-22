@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 11531
+palabras: 11583
 fuentes:
   - "https://obnb.uk/p16707532-the-rigveda-the-earliest-religious-poetry-of-india"
   - "https://fid4sa-repository.ub.uni-heidelberg.de/110/1/VedicCanon_1997.pdf"
@@ -668,6 +668,7 @@ fuentes:
   - "https://uhpress.hawaii.edu/title/saicho-the-establishment-of-the-japanese-tendai-school/"
   - "https://media.reiyukai.jp/magazine/myreiyukai/invariant_precepts/2/export.pdf"
   - "https://rk-world.org/shop/the-threefold-lotus-sutra-a-modern-translation-for-contemporary-readers"
+  - "https://www.sokaglobal.org/es/practicing-buddhism/daily-practice.html"
 ---
 
 # Textos sagrados del mundo comparados
@@ -1538,6 +1539,11 @@ La asociación laica [[reiyukai|Reiyūkai]] preparó en 1928 el Aokyōkan o volu
 
 [[rissho|Risshō Kōsei Kai]] estudia el Sutra de los Significados Innumerables, el Sutra del Loto y el Sutra de la Contemplación de Samantabhadra como conjunto. Distingue la escritura antigua, el comentario de Niwano y la selección litúrgica. La traducción inglesa conjunta de 1975 favoreció la formación internacional.
 
+
+### Loto y escritos de Nichiren en Soka Gakkai
+
+[[soka|Soka Gakkai]] utiliza pasajes de los capítulos segundo y decimosexto del Sutra del Loto en el gongyō, junto con el daimoku. El estudio de escritos de Nichiren y materiales pedagógicos de los presidentes complementa la práctica. Las novelas de Ikeda son materiales narrativos de memoria institucional, no escrituras antiguas ni actas históricas.
+
 ## Fuentes
 
 - UNESCO. [Tradition of Vedic chanting](https://ich.unesco.org/en/RL/vedic-chanting-00062).
@@ -2280,3 +2286,4 @@ La asociación laica [[reiyukai|Reiyūkai]] preparó en 1928 el Aokyōkan o volu
 653. [Paul Groner, Saichō: The Establishment of the Japanese Tendai School](https://uhpress.hawaii.edu/title/saicho-the-establishment-of-the-japanese-tendai-school/).
 654. [Reiyūkai, publicación sobre el volumen azul y la práctica](https://media.reiyukai.jp/magazine/myreiyukai/invariant_precepts/2/export.pdf).
 655. [The Threefold Lotus Sutra: A Modern Translation for Contemporary Readers, Kosei Publishing](https://rk-world.org/shop/the-threefold-lotus-sutra-a-modern-translation-for-contemporary-readers).
+656. [Soka Gakkai, práctica diaria](https://www.sokaglobal.org/es/practicing-buddhism/daily-practice.html).

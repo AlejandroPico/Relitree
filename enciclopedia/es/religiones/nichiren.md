@@ -1,7 +1,7 @@
 ---
 estado: completo
 fase: E47
-palabras: 11363
+palabras: 11417
 ficha_resumen: {"Ámbito":"Japón y comunidades internacionales","Cronología":"1253: proclamación; desarrollo plural desde 1282","Maestro":"Nichiren (1222–1282)","Tipo":"Familia de tradiciones Mahāyāna del Loto","Textos":"Sutra del Loto y escritos de Nichiren","Práctica":"Daimoku, recitación y estudio; formas diferenciadas","Centros":"Minobu, Ikegami, Seichō-ji, Taiseki-ji y otros","Demografía":"Sin agregado mundial comparable"}
 fuentes:
   - "https://www.nichiren.or.jp/english/teachings/nichiren/"
@@ -34,6 +34,7 @@ fuentes:
   - "https://www.500yojanas.org/cms/wp-content/uploads/2026/05/Tanaka-Chigaku-on-the-Age-of-Unification-2019.pdf"
   - "https://www2.kokugakuin.ac.jp/ijcc/wp/cpjr/newreligions/komoto.html"
   - "https://archive.kosei-kai.or.jp/en/kaiso/3"
+  - "https://sokaspirit.org/wp-content/uploads/2013/12/15_UHFS_Chapter_15.pdf"
 ---
 # Budismo nichiren
 
@@ -424,6 +425,11 @@ La historia de [[reiyukai|Reiyūkai]] debe diferenciar los círculos iniciales d
 
 La asociación [[rissho|Risshō Kōsei Kai]], independiente desde 1938, comparte la recepción del Loto pero no el sistema sacerdotal ni la identificación del objeto venerado propios de todas las ramas nichirenistas. La transformación de 1958 y la actividad de Niwano en el diálogo interreligioso ilustran la diversidad de interpretaciones.
 
+
+### Soka Gakkai: filiación histórica e independencia
+
+[[soka|Soka Gakkai]] nació en 1930 como asociación pedagógica vinculada a Nichiren Shōshū. Tras el crecimiento de posguerra y la presidencia de Ikeda, el desacuerdo con el sacerdocio culminó en noviembre de 1991. Desde 1993 se desarrolló la entrega independiente del Gohonzon. Se distingue la autoridad de cada rama y su interpretación de la transmisión.
+
 ## Fuentes
 
 1. [Nichiren-shū, biografía de Nichiren](https://www.nichiren.or.jp/english/teachings/nichiren/).
@@ -456,3 +462,4 @@ La asociación [[rissho|Risshō Kōsei Kai]], independiente desde 1938, comparte
 28. [Jacqueline I. Stone, Tanaka Chigaku on the Age of Unification](https://www.500yojanas.org/cms/wp-content/uploads/2026/05/Tanaka-Chigaku-on-the-Age-of-Unification-2019.pdf).
 29. [Komoto Mitsugi, The Place of Ancestors in the New Religions: The Case of Reiyukai-Derived Groups, Kokugakuin University](https://www2.kokugakuin.ac.jp/ijcc/wp/cpjr/newreligions/komoto.html).
 30. [Rissho Kosei-kai, archivo digital, Era of the Manifestation of the Truth](https://archive.kosei-kai.or.jp/en/kaiso/3).
+31. [Soka Spirit, The SGI's Conferral of the Gohonzon, versión institucional de la entrega de 1993](https://sokaspirit.org/wp-content/uploads/2013/12/15_UHFS_Chapter_15.pdf).
