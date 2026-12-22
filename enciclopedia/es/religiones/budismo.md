@@ -1,7 +1,7 @@
 ---
 estado: completo
 fase: E42
-palabras: 18941
+palabras: 19003
 titulo_indice: Budismo
 ficha_resumen: {"Cronología":"Desde aproximadamente 450 a. C.; actividad de Gautama","Origen":"Norte del subcontinente indio; medio shramánico","Enseñanzas":"Cuatro nobles verdades, sendero óctuple, karma, no-yo y liberación","Textos":"Canon pali, colecciones chinas y tibetanas, sutras y tratados","Tradiciones":"Theravada, mahayana y vajrayana; linajes y escuelas diversos","Comunidades":"Sangha monástica y laica; redes internacionales","Población":"324 millones de afiliados estimados en 2020 (Pew, 2025)"}
 fuentes:
@@ -905,6 +905,11 @@ La organización japonesa [[reiyukai|Reiyūkai]], surgida en la década de 1920 
 ### Soka Gakkai y la organización laica moderna
 
 [[soka|Soka Gakkai]], surgida como asociación pedagógica en 1930, relaciona el daimoku y el Gohonzon con la creación de valor y la revolución humana. La vinculación inicial a Nichiren Shōshū terminó en 1991. Su expansión mediante SGI desde 1975 y sus instituciones educativas y culturales ilustran el carácter plural del budismo contemporáneo.
+
+
+### La interpretación huayan de la originación dependiente
+
+[[huayan|Huayan]] desarrolló en China una interpretación mahāyāna del Avataṃsaka que vincula la vacuidad y la originación dependiente con la inclusión recíproca de los fenómenos. Las seis características de Fazang y las cuatro perspectivas del ámbito del Dharma no niegan las diferencias ordinarias ni describen un mecanismo físico. Su legado se extiende a Hwaeom y Kegon y a otras tradiciones de Asia oriental.
 
 ## Fuentes
 

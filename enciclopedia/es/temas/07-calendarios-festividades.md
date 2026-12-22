@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 10484
+palabras: 10538
 fuentes:
   - "https://books.google.com/books?vid=ISBN0521438780"
   - "https://academic.oup.com/book/36659"
@@ -548,6 +548,7 @@ fuentes:
   - "https://reiyukai.jp/topics/news/2017/072501"
   - "https://rk-world.org/events"
   - "https://www.sokaglobal.org/resources/study-materials/commemorative-dates/november-18-soka-gakkai-founding-day.html"
+  - "https://knmdb.kyohaku.go.jp/eng/3157.html"
 ---
 
 # Calendarios y festividades del mundo
@@ -1397,6 +1398,11 @@ El 5 de marzo conmemora la fundación de [[rissho|Risshō Kōsei Kai]] en 1938. 
 
 [[soka|Soka Gakkai]] conmemora el 18 de noviembre (fundación de 1930 y muerte de Makiguchi en 1944), el 3 de mayo (presidencias de Toda e Ikeda), el 26 de enero (SGI en 1975), el 8 de septiembre (declaración de Toda de 1957) y el 28 de noviembre (ruptura de 1991). No son fechas comunes de todo budismo nichiren.
 
+
+### Huayan: recitaciones y celebraciones locales
+
+[[huayan|Huayan]] comparte prácticas y observancias budistas de Asia oriental. Los votos de Samantabhadra y la recitación del Avataṃsaka pueden integrarse en liturgias de comunidades diferentes; no consta un calendario mundial independiente de Huayan. La veneración de Mañjuśrī y Samantabhadra y las peregrinaciones se vinculan también a fechas locales, sin reducirse a una sola escuela.
+
 ## Fuentes
 
 - U.S. Naval Observatory. [Introduction to Calendars](https://aa.usno.navy.mil/faq/calendars).
@@ -2001,3 +2007,4 @@ El 5 de marzo conmemora la fundación de [[rissho|Risshō Kōsei Kai]] en 1938. 
 535. [Reiyūkai, aniversario de la fundación y JOY Fes 2017](https://reiyukai.jp/topics/news/2017/072501).
 536. [Rissho Kosei-kai, Events](https://rk-world.org/events).
 537. [Soka Gakkai, 18 de noviembre y fundación](https://www.sokaglobal.org/resources/study-materials/commemorative-dates/november-18-soka-gakkai-founding-day.html).
+538. [Kyoto National Museum, prácticas y votos de Samantabhadra](https://knmdb.kyohaku.go.jp/eng/3157.html).

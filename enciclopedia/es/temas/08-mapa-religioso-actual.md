@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 10722
+palabras: 10781
 fuentes:
   - "https://www.pewresearch.org/religion/2025/06/09/hindu-population-change/"
   - "https://pluralism.org/hinduism"
@@ -620,6 +620,7 @@ fuentes:
   - "https://www.kokugakuin.ac.jp/assets/uploads/2017/06/JapaneseNewReligions.pdf"
   - "https://rk-world.org/basic-information"
   - "https://www.sokaglobal.org/about-the-soka-gakkai/at-a-glance/a-global-organization.html"
+  - "https://plato.stanford.edu/entries/buddhism-huayan/"
 ---
 
 # Mapa religioso actual: demografía y tendencias
@@ -1443,6 +1444,11 @@ La ficha internacional de [[rissho|Risshō Kōsei Kai]] declara aproximadamente 
 
 [[soka|Soka Gakkai]] declara presencia en 192 países y territorios, 8,27 millones de hogares en Japón y alrededor de tres millones de miembros fuera. No se suman hogares e individuos ni se deduce de los registros una intensidad de práctica. Las estadísticas institucionales se distinguen de las encuestas.
 
+
+### Huayan: China, Corea y Japón
+
+La tradición china [[huayan|Huayan]] se transmitió a Corea como Hwaeom y a Japón como Kegon. En China y Corea su pensamiento y escrituras se integraron ampliamente en otras formas de budismo; no se dispone de una cifra independiente y comparable de adeptos actuales. No deben sumarse los miembros de instituciones Kegon a un censo supuesto de la escuela china.
+
 ## Fuentes
 
 - Conrad Hackett y colaboradores. [How the Global Religious Landscape Changed From 2010 to 2020](https://www.pewresearch.org/religion/2025/06/09/how-the-global-religious-landscape-changed-from-2010-to-2020/). Pew Research Center, 2025.
@@ -2108,3 +2114,4 @@ La ficha internacional de [[rissho|Risshō Kōsei Kai]] declara aproximadamente 
 601. [Inoue Nobutaka y colaboradores, Japanese New Religions, Kokugakuin University](https://www.kokugakuin.ac.jp/assets/uploads/2017/06/JapaneseNewReligions.pdf).
 602. [Rissho Kosei-kai, Basic Information, datos institucionales](https://rk-world.org/basic-information).
 603. [Soka Gakkai, presencia global y cifras propias](https://www.sokaglobal.org/about-the-soka-gakkai/at-a-glance/a-global-organization.html).
+604. [Stanford Encyclopedia of Philosophy, Huayan Buddhism](https://plato.stanford.edu/entries/buddhism-huayan/).

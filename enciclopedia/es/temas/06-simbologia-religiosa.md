@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 11010
+palabras: 11072
 fuentes:
   - "https://academic.oup.com/book/50014/chapter-abstract/422709244"
   - "https://gretil.sub.uni-goettingen.de/gretil.htm"
@@ -621,6 +621,7 @@ fuentes:
   - "https://www2.kokugakuin.ac.jp/ijcc/wp/cpjr/newreligions/komoto.html"
   - "https://commons.wikimedia.org/wiki/File:Rissho_Kosei-kai_(principal_image_of_the_Great_Sacred_Hall).jpg"
   - "https://sokaspirit.org/wp-content/uploads/2013/12/15_UHFS_Chapter_15.pdf"
+  - "https://www.mdpi.com/2077-1444/15/4/482"
 ---
 
 # Simbología religiosa comparada
@@ -1462,6 +1463,11 @@ En [[rissho|Risshō Kōsei Kai]] la representación central de Śākyamuni etern
 
 El Gohonzon de [[soka|Soka Gakkai]] es un mandala caligráfico de referencia de la práctica. Después de la ruptura de 1991 comenzó a entregarse de forma independiente en 1993. No se identifica con un emblema moderno ni se reproduce artificialmente como icono del árbol.
 
+
+### Huayan: el león y la red de Indra
+
+La red de Indra con joyas que se reflejan mutuamente y el león de oro de Fazang son metáforas doctrinales de [[huayan|Huayan]], no sellos institucionales. Se utilizan para entender la inclusión recíproca y el vínculo entre manifestaciones y principio. Vairocana, Mañjuśrī y Samantabhadra aparecen conjuntamente en determinadas composiciones devocionales; su iconografía debe identificarse por el contexto y la procedencia de la obra.
+
 ## Fuentes
 
 - The Metropolitan Museum of Art. [The Art of South and Southeast Asia: A Resource for Educators](https://resources.metmuseum.org/resources/metpublications/pdf/The_Art_of_South_and_Southeast_Asia_A_Resource_for_Educators.pdf). Apartados de iconografía budista.
@@ -2155,3 +2161,4 @@ El Gohonzon de [[soka|Soka Gakkai]] es un mandala caligráfico de referencia de 
 607. [Komoto Mitsugi, The Place of Ancestors in the New Religions: The Case of Reiyukai-Derived Groups, Kokugakuin University](https://www2.kokugakuin.ac.jp/ijcc/wp/cpjr/newreligions/komoto.html).
 608. [Lombroso, imagen principal del Daiseidō, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Rissho_Kosei-kai_(principal_image_of_the_Great_Sacred_Hall).jpg).
 609. [Soka Spirit, The SGI's Conferral of the Gohonzon, versión institucional de la entrega de 1993](https://sokaspirit.org/wp-content/uploads/2013/12/15_UHFS_Chapter_15.pdf).
+610. [Treatise of the Golden Lion: An Exploration of the Doctrine of the Infinite Dependent Arising of Dharmadhātu, Religions 15 (2024)](https://www.mdpi.com/2077-1444/15/4/482).

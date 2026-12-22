@@ -1,7 +1,7 @@
 ---
 estado: completo
 fase: E45
-palabras: 11157
+palabras: 11217
 ficha_resumen: {"Ámbito":"India histórica, Asia oriental, Himalaya y redes internacionales","Cronología":"Documentación desde los primeros siglos de nuestra era","Tipo":"Familia de tradiciones budistas","Ideal":"Camino del bodhisattva y aspiración a la budeidad","Textos":"Sutras mahayana, tratados y comentarios","Filosofías":"Madhyamaka, Yogācāra y desarrollos regionales","Demografía":"Sin recuento universal desglosado por escuela"}
 fuentes:
   - "https://doi.org/10.1093/obo/9780195393521-0145"
@@ -64,6 +64,7 @@ fuentes:
   - "https://media.reiyukai.jp/magazine/myreiyukai/invariant_precepts/2/export.pdf"
   - "https://rk-world.org/lotus-sutra/"
   - "https://doi.org/10.1515/9780824877897"
+  - "https://doi.org/10.1093/obo/9780195393521-0253"
 ---
 # Budismo mahayana
 
@@ -529,6 +530,11 @@ La reinterpretación medieval japonesa del Loto en [[nichiren|Nichiren]] privile
 
 [[soka|Soka Gakkai]] recibe la interpretación de Nichiren de los diez mundos, la inclusión mutua y el potencial de la condición de Buda. La noción moderna de revolución humana relaciona la transformación de la conducta con las relaciones sociales. No representa una doctrina compartida indistintamente por todas las escuelas Mahāyāna.
 
+
+### Huayan y el Sutra del Ornamento Floral
+
+[[huayan|Huayan]] reconoce en el Avataṃsaka un paradigma de la enseñanza perfecta y del vehículo único. El itinerario de Sudhana, los votos de Samantabhadra y la exégesis de las diez etapas vinculan la doctrina de interpenetración no obstruida de los fenómenos a la actividad del bodhisattva. La clasificación interna de Fazang no es una taxonomía histórica neutral del conjunto del Mahāyāna.
+
 ## Fuentes
 
 1. [David Drewes, Early Mahayana, Oxford Bibliographies in Buddhism](https://doi.org/10.1093/obo/9780195393521-0145).
@@ -645,3 +651,4 @@ La reinterpretación medieval japonesa del Loto en [[nichiren|Nichiren]] privile
 58. [Reiyūkai, publicación sobre el volumen azul y la práctica](https://media.reiyukai.jp/magazine/myreiyukai/invariant_precepts/2/export.pdf).
 59. [Rissho Kosei-kai, Lotus Sutra](https://rk-world.org/lotus-sutra/).
 60. [Levi McLaughlin, Soka Gakkai’s Human Revolution: The Rise of a Mimetic Nation in Modern Japan](https://doi.org/10.1515/9780824877897).
+61. [Oxford Bibliographies, Avataṃsaka Sutra](https://doi.org/10.1093/obo/9780195393521-0253).

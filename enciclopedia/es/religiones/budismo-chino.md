@@ -1,7 +1,7 @@
 ---
 estado: completo
 fase: E45
-palabras: 10627
+palabras: 10688
 ficha_resumen: {"Ámbito":"China y redes culturales siníticas e internacionales","Cronología":"Traducciones documentadas desde el siglo II","Tipo":"Familia de tradiciones budistas predominantemente mahayana","Escuelas":"Tiantai, Huayan, Sanlun, Faxiang, Chan, Tierra Pura y otras","Textos":"Canon budista chino, sutras, vinayas y tratados","Patrimonio":"Mogao, Yungang, Longmen y montañas sagradas","Demografía":"Medidas de identificación y creencia diferenciadas"}
 fuentes:
   - "https://doi.org/10.1093/obo/9780199920082-0166"
@@ -470,6 +470,11 @@ La figura de Khương Tăng Hội, activo en el siglo III, ilustra la circulaci�
 ### Tiantai: de Zhiyi a la renovación Song
 
 [[tiantai|Tiantai]] se relaciona con la labor de Zhiyi en Jinling y la montaña Tiantai, la edición de Guanding, la renovación de Zhanran y las disputas de la época Song. Tres verdades, tres mil ámbitos y calma y contemplación integran perspectivas doctrinales y prácticas. La transmisión coreana y japonesa no equivale a una afiliación institucional única.
+
+
+### La tradición Huayan y sus transmisiones
+
+[[huayan|Huayan]] se consolidó durante los Tang a partir del estudio del Huayan jing. Su genealogía tradicional recuerda a Dushun, Zhiyan, Fazang, Chengguan y Zongmi. La recuperación de textos en época Song y los intercambios con Corea permiten entender la continuidad del legado incluso cuando se difuminó la organización autónoma de la escuela. Hwaeom, Kegon y Chan representan transmisiones e influencias distintas.
 
 ## Fuentes
 

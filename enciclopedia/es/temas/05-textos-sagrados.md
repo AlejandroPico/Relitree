@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 11583
+palabras: 11658
 fuentes:
   - "https://obnb.uk/p16707532-the-rigveda-the-earliest-religious-poetry-of-india"
   - "https://fid4sa-repository.ub.uni-heidelberg.de/110/1/VedicCanon_1997.pdf"
@@ -669,6 +669,7 @@ fuentes:
   - "https://media.reiyukai.jp/magazine/myreiyukai/invariant_precepts/2/export.pdf"
   - "https://rk-world.org/shop/the-threefold-lotus-sutra-a-modern-translation-for-contemporary-readers"
   - "https://www.sokaglobal.org/es/practicing-buddhism/daily-practice.html"
+  - "https://doi.org/10.1093/obo/9780195393521-0253"
 ---
 
 # Textos sagrados del mundo comparados
@@ -1544,6 +1545,11 @@ La asociación laica [[reiyukai|Reiyūkai]] preparó en 1928 el Aokyōkan o volu
 
 [[soka|Soka Gakkai]] utiliza pasajes de los capítulos segundo y decimosexto del Sutra del Loto en el gongyō, junto con el daimoku. El estudio de escritos de Nichiren y materiales pedagógicos de los presidentes complementa la práctica. Las novelas de Ikeda son materiales narrativos de memoria institucional, no escrituras antiguas ni actas históricas.
 
+
+### Huayan: las traducciones del Avataṃsaka
+
+[[huayan|Huayan]] se funda en el Avataṃsaka o Sutra del Ornamento Floral, colección de escrituras mahāyāna transmitida en versiones de sesenta fascículos (T 278, Buddhabhadra, hacia 418–420) y ochenta (T 279, Śikṣānanda, 695–699). Los cuarenta fascículos de Prajñā (T 293, hacia 798) traducen la sección final extensa, no toda la colección. El Daśabhūmika y el Gaṇḍavyūha ofrecen desarrollos del camino del bodhisattva; el capítulo de votos de Samantabhadra tiene una recepción litúrgica especialmente amplia.
+
 ## Fuentes
 
 - UNESCO. [Tradition of Vedic chanting](https://ich.unesco.org/en/RL/vedic-chanting-00062).
@@ -2287,3 +2293,4 @@ La asociación laica [[reiyukai|Reiyūkai]] preparó en 1928 el Aokyōkan o volu
 654. [Reiyūkai, publicación sobre el volumen azul y la práctica](https://media.reiyukai.jp/magazine/myreiyukai/invariant_precepts/2/export.pdf).
 655. [The Threefold Lotus Sutra: A Modern Translation for Contemporary Readers, Kosei Publishing](https://rk-world.org/shop/the-threefold-lotus-sutra-a-modern-translation-for-contemporary-readers).
 656. [Soka Gakkai, práctica diaria](https://www.sokaglobal.org/es/practicing-buddhism/daily-practice.html).
+657. [Oxford Bibliographies, Avataṃsaka Sutra](https://doi.org/10.1093/obo/9780195393521-0253).

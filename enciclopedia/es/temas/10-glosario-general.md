@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 11037
+palabras: 11103
 fuentes:
   - "https://fid4sa-repository.ub.uni-heidelberg.de/110/1/VedicCanon_1997.pdf"
   - "https://vedicheritage.gov.in/introduction/"
@@ -1707,6 +1707,11 @@ Hōza designa los círculos de Dharma de [[rissho|Risshō Kōsei Kai]], dedicado
 ### Sōka, kōsen-rufu y revolución humana
 
 Sōka significa creación de valor; kōsen-rufu, difusión amplia de la enseñanza del Loto. La revolución humana es la transformación interior que [[soka|Soka Gakkai]] relaciona con la acción social. Zadankai designa reuniones locales de diálogo; gongyō, ejercicio litúrgico.
+
+
+### Huayan: dharmadhātu, li, shi y wu’ai
+
+En [[huayan|Huayan]], dharmadhātu (fajie) es el ámbito del Dharma. Li designa el principio y shi los fenómenos; wu’ai expresa la ausencia de obstáculos. Las cuatro perspectivas de Chengguan comprenden los fenómenos, el principio, la no obstrucción entre ambos y entre los fenómenos mismos. Panjiao es una clasificación doctrinal; ekayāna, vehículo único. La metáfora de la red de Indra no equivale a una afirmación de física experimental.
 
 ## Fuentes
 

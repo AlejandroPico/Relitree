@@ -1,5 +1,9 @@
 # Relitree
 
+**Versión 1.8.129**
+
+E47.3a completa Huayan con 11.725 palabras de cuerpo, 13 figuras (dos fotografías documentales nuevas acreditadas y once esquemas originales) y 26 referencias. Se estudian Dushun, Zhiyan, Fazang, Chengguan, Zongmi, Li Tongxuan, las tres versiones chinas del Avataṃsaka, los cuatro ámbitos, la red de Indra, el león de oro, las seis características, las cinco enseñanzas, Sudhana, los votos de Samantabhadra, Hwaeom, Kegon y la recuperación Song. Fecha 600 aproximada; sin censo independiente ni símbolo institucional inventado. Revisión acumulativa de E01 (05–10), Budismo, Mahayana, Budismo chino y Tiantai. E47: cinco de doce entradas; quedan siete. Siguiente: Kegon (E47.3b).
+
 **Versión 1.8.128**
 
 E47.2b completa Soka Gakkai con 10.608 palabras de cuerpo, 13 figuras (dos fotografías nuevas acreditadas, una reutilizada y diez esquemas originales) y 28 referencias. Se estudian Makiguchi, Toda e Ikeda, creación de valor, encarcelamiento de 1943, expansión de posguerra, Kōmeitō y reorganizaciones de 2025–2026, ruptura de 1991, daimoku, Gohonzon, revolución humana, SGI y paz. No se agregan hogares e individuos. Revisión acumulativa de E01 (05–10), Budismo, Mahayana, Nichiren, Reiyūkai y Risshō Kōsei Kai. E47: cuatro de doce entradas; quedan ocho. Siguiente: Huayan (E47.3a).

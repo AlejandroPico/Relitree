@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 11157
+palabras: 11220
 fuentes:
   - "https://fid4sa-repository.ub.uni-heidelberg.de/110/1/VedicCanon_1997.pdf"
   - "https://ich.unesco.org/en/RL/vedic-chanting-00062"
@@ -777,6 +777,7 @@ fuentes:
   - "https://www2.kokugakuin.ac.jp/ijcc/wp/cpjr/newreligions/komoto.html"
   - "https://nirc.nanzan-u.ac.jp/journal/6/issue/148/article/880"
   - "https://doi.org/10.1515/9780824877897"
+  - "https://www.mdpi.com/2077-1444/13/11/1099"
 ---
 
 # Historia del estudio de las religiones
@@ -1631,6 +1632,11 @@ Los antecedentes de [[reiyukai|Reiyūkai]] se sitúan en los círculos de seguid
 ### Soka Gakkai: educación, política e independencia laica
 
 La asociación de Makiguchi y Toda de 1930 se reconstruyó tras el encarcelamiento de 1943 y la muerte de Makiguchi. [[soka|Soka Gakkai]] promovió Kōmeitō en 1964, con separación organizativa en 1970; SGI se constituyó en 1975 y la relación sacerdotal con Nichiren Shōshū terminó en 1991. Kōmeitō abandonó la coalición con el PLD en 2025.
+
+
+### Huayan: genealogías e intercambios
+
+La escuela [[huayan|Huayan]] tomó forma durante la transición Sui–Tang. Dushun, Zhiyan, Fazang, Chengguan y Zongmi constituyen su genealogía tradicional, no una organización fundada jurídicamente en 600. La traducción bajo Wu Zetian, la obra del laico Li Tongxuan y la circulación de comentarios entre Uicheon de Goryeo y Jingyuan de Song muestran que la historia docente y la historia institucional no son idénticas.
 
 ## Fuentes
 
@@ -2494,3 +2500,4 @@ La asociación de Makiguchi y Toda de 1930 se reconstruyó tras el encarcelamien
 758. [Komoto Mitsugi, The Place of Ancestors in the New Religions: The Case of Reiyukai-Derived Groups, Kokugakuin University](https://www2.kokugakuin.ac.jp/ijcc/wp/cpjr/newreligions/komoto.html).
 759. [Attacks on the New Religions: Risshō Kōseikai and the Yomiuri Affair, Japanese Journal of Religious Studies](https://nirc.nanzan-u.ac.jp/journal/6/issue/148/article/880).
 760. [Levi McLaughlin, Soka Gakkai’s Human Revolution: The Rise of a Mimetic Nation in Modern Japan](https://doi.org/10.1515/9780824877897).
+761. [A Study of Chinese Commentaries on the Sutra of Perfect Enlightenment, Religions (2022), Jingyuan y Uicheon](https://www.mdpi.com/2077-1444/13/11/1099).
