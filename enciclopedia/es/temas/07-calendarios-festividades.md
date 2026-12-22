@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 10052
+palabras: 10072
 fuentes:
   - "https://books.google.com/books?vid=ISBN0521438780"
   - "https://academic.oup.com/book/36659"
@@ -1321,7 +1321,7 @@ Las tradiciones de [[tierra-pura|Tierra Pura]] comparten diversos días del cale
 
 ### Observancias de las asociaciones laicas chinas
 
-No se conoce un calendario unitario de las sociedades históricas clasificadas como [[loto-blanco|Loto Blanco]]. Las reuniones para recitar escrituras y las observancias vegetarianas de una asociación se deben documentar localmente, sin atribuirles automáticamente todas las festividades de la Tierra Pura ni identificar las fechas de celebración de una comunidad con las de otras agrupaciones. [511, 512, 513]
+No se conoce un calendario unitario de las sociedades históricas clasificadas como [[loto-blanco|Loto Blanco]]. Las reuniones para recitar escrituras y las observancias vegetarianas de una asociación se deben documentar localmente, sin atribuirles automáticamente todas las festividades de la Tierra Pura ni identificar las fechas de celebración de una comunidad con las de otras agrupaciones. El [[luoismo|Luoísmo]] no tiene un calendario unitario documentado: las reuniones y prácticas de abstinencia se contrastan por red y edificio. [511, 512, 513]
 
 ### Retiros y observancias en centros chan
 

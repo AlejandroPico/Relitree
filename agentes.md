@@ -130,7 +130,7 @@ Antes de retomar una fase, consultar el reparto y las casillas de `enciclopedia/
 
 ### Punto de relevo
 
-**Relevo actual (1.8.118).** Zen (E46.3a) y Sōtō (E46.3b) están completos. E46 lleva seis de doce entradas. La siguiente entrega es Luoísmo (E46.4a).
+**Relevo actual (1.8.119).** Luoísmo (E46.4a) completo; E46 lleva siete de doce. Siguiente Xiantiandao (E46.4b).
 
 En la versión 1.7.51 está completa la fase E14, entregas 14.1–14.6. Sus doce entradas se abren desde sus entidades en el árbol. Los seis artículos de 14.4–14.6 tienen entre 5.000 y 5.500 palabras de cuerpo y dos esquemas cada uno. El objetivo de ampliación editorial sigue siendo 10.000 palabras por artículo. El glosario y los cinco temas comparativos de E01 recogen la fase. El índice de la Enciclopedia destaca en negrita los artículos con estado completo a partir de E14.
 
@@ -382,3 +382,6 @@ Relitree 1.8.117. E46.3a completa Zen con 10.208 palabras de cuerpo, 11 figuras 
 
 
 Relitree 1.8.118. E46.3b completa Sōtō con 12.017 palabras de cuerpo, 12 figuras (cuatro fotografías o reproducciones acreditadas nuevas de Dōgen, Keizan y Sōji-ji, dos reutilizadas y seis esquemas originales) y 33 referencias. Se desarrollan la transmisión Caodong, Dōgen y Keizan, los dos monasterios principales, shikantaza, práctica-realización, preceptos, corpus textual, disciplina, culto familiar, festividades, simbología, mujeres y difusión internacional. Se mantiene 1227 como hito de retorno de Dōgen; la cifra mundial de fieles permanece desconocida. Revisión acumulativa de E01 (05–10), Budismo, Budismo mahayana, Budismo chan, Zen y Zen: historia y koans. E46 alcanza seis de doce entradas completas; quedan seis. Siguiente: Luoísmo (E46.4a).
+
+
+Relitree 1.8.119. E46.4a completa Luoísmo con 10.581 palabras de cuerpo, 12 figuras (tres documentos visuales nuevos acreditados y nueve esquemas originales) y 25 referencias. Se estudian Luo Qing, la edición de 1509 y los cinco libros en seis fascículos, Wuweijiao, los antecedentes Chan y Tierra Pura, los transportistas del Gran Canal, las prohibiciones, Longhua y las salas de abstinencia de Taiwán. Se conserva la incertidumbre biográfica y demográfica. Revisión acumulativa de E01 (05–10), Budismo chino, Chan y Sociedades del Loto Blanco. E46: siete de doce entradas; quedan cinco. Siguiente: Xiantiandao (E46.4b).

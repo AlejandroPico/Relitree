@@ -1,7 +1,7 @@
 ---
 estado: completo
 fase: E45
-palabras: 10088
+palabras: 10121
 ficha_resumen: {"Ámbito":"China imperial y redes regionales posteriores","Cronología":"Asociaciones Song; categorías posteriores hasta época Qing","Tipo":"Categoría histórica de asociaciones religiosas diversas","Figura":"Mao Ziyuan (época Song)","Tradiciones":"Devoción budista laica; tradiciones posteriores diferenciadas","Textos":"Fuentes históricas, escrituras de Tierra Pura, baojuan de diversos grupos","Demografía":"Sin desglose fiable ni afiliación global común"}
 fuentes:
   - "https://www.degruyterbrill.com/document/isbn/9789004488069/html"
@@ -330,7 +330,7 @@ Las actividades de una asociación moderna y la documentación sobre su aparici�
 
 Yiguandao, cuyo nombre se relaciona con la idea del camino que atraviesa o integra la unidad, ofrece un ejemplo de movimiento moderno que adquirió gran importancia en el mundo cultural chino del siglo XX. Se ha estudiado su historia como una de las sociedades redentoras importantes de la época republicana y su posterior desarrollo transnacional. Las obras de Sébastien Billioud ponen de manifiesto que conocer el movimiento requiere estudiar la organización de su liderazgo, su recepción en diversas regiones y su actividad religiosa contemporánea. [17]
 
-Las relaciones entre algunos motivos de la tradición y otros movimientos de salvación pueden investigarse mediante el análisis de sus escrituras y sus narraciones de transmisión. Sin embargo, la presencia de dichos motivos no autoriza a presentar a Yiguandao como si fuera simplemente la continuación institucional de la sociedad de Mao Ziyuan del siglo XII. Es importante preservar el nombre, las circunstancias de formación y los criterios de pertenencia de las organizaciones modernas. Las categorías de clasificación elaboradas para la época Ming no se trasladan sin modificación a una encuesta contemporánea.
+Las relaciones entre algunos motivos de la tradición y otros movimientos de salvación pueden investigarse mediante el análisis de sus escrituras y sus narraciones de transmisión. La ficha de [[luoismo|Luoísmo]] aborda la distinción formulada por Ter Haar entre Wuweijiao y las etiquetas genéricas de Loto Blanco: no cabe atribuir a los Cinco libros un milenarismo característico de otros movimientos. Sin embargo, la presencia de dichos motivos no autoriza a presentar a Yiguandao como si fuera simplemente la continuación institucional de la sociedad de Mao Ziyuan del siglo XII. Es importante preservar el nombre, las circunstancias de formación y los criterios de pertenencia de las organizaciones modernas. Las categorías de clasificación elaboradas para la época Ming no se trasladan sin modificación a una encuesta contemporánea.
 
 El estudio de las políticas de los gobiernos hacia las sociedades redentoras de mediados del siglo XX proporciona asimismo un marco para examinar los cambios de significado de las clasificaciones oficiales. Las preocupaciones acerca de sus actividades y los modos de regularlas se relacionaron con transformaciones de los regímenes políticos y de la vida asociativa. Los estudios históricos del período distinguen la actuación de diferentes organizaciones y sus relaciones con las autoridades. Una clasificación administrativa puede concentrarse en los rasgos que considera preocupantes y omitir otros programas religiosos u organizativos de las asociaciones. [18]
 

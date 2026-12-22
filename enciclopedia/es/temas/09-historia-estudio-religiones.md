@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 10605
+palabras: 10636
 fuentes:
   - "https://fid4sa-repository.ub.uni-heidelberg.de/110/1/VedicCanon_1997.pdf"
   - "https://ich.unesco.org/en/RL/vedic-chanting-00062"
@@ -1561,7 +1561,7 @@ La investigación del [[tierra-pura|budismo de Tierra Pura]] distingue los oríg
 
 ### Loto Blanco y crítica de las categorías históricas
 
-Barend ter Haar distingue el movimiento budista laico medieval y el uso posterior de denominaciones de Loto Blanco como etiqueta aplicada a actividades diversas. El estudio de asociaciones, enseñanzas y textos se beneficia de comparar su autodenominación con las categorías de los expedientes imperiales. Las monografías sobre conflictos tardíos de época Qing, como la de Yingcong Dai, examinan su contexto político y social sin convertir la etiqueta en una prueba de uniformidad religiosa. [726, 727, 728]
+Barend ter Haar distingue el movimiento budista laico medieval y el uso posterior de denominaciones de Loto Blanco como etiqueta aplicada a actividades diversas. El estudio de asociaciones, enseñanzas y textos se beneficia de comparar su autodenominación con las categorías de los expedientes imperiales. En la ficha de [[luoismo|Luoísmo]] se examinan por separado la historia de los Cinco libros de Luo Qing, la enseñanza laica de Wuweijiao y los grupos de trabajadores del Gran Canal. Las monografías sobre conflictos tardíos de época Qing, como la de Yingcong Dai, examinan su contexto político y social sin convertir la etiqueta en una prueba de uniformidad religiosa. [726, 727, 728]
 
 ### Genealogías de Chan y controversias de Song
 

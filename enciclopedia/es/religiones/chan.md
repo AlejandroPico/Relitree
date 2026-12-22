@@ -1,7 +1,7 @@
 ---
 estado: completo
 fase: E45
-palabras: 10873
+palabras: 10874
 ficha_resumen: {"Ámbito":"China y redes transregionales de Asia oriental","Cronología":"Desde los siglos VI–VII; expansión Tang y consolidación Song","Tipo":"Familia de tradiciones Mahāyāna de transmisión y meditación","Maestros":"Bodhidharma, Huineng, Mazu, Linji, Hongzhi, Dahui","Textos":"Sutra de la Plataforma, yulu, registros de lámpara y gong’an","Linajes":"Guiyang, Linji, Caodong, Yunmen, Fayan","Demografía":"Sin estimación homogénea por linaje o práctica"}
 fuentes:
   - "https://plato.stanford.edu/entries/buddhism-chan/"
@@ -364,7 +364,7 @@ La cuestión de cómo se relacionan los enfoques doctrinales adquiere sentido cu
 
 La importancia de enseñanza y patronazgo de figuras como Yunqi Zhuhong (雲棲袾宏, 1535–1615) en época Ming se entiende a partir de un contexto en que varios religiosos buscaban revitalizar las instituciones budistas y responder a las necesidades de los seguidores laicos. Chün-fang Yü ha examinado la trayectoria de Zhuhong en relación con la reforma de la vida monástica y las síntesis doctrinales de aquella época. Tales trayectorias permiten analizar cómo determinados maestros combinaron el entrenamiento, los preceptos y las modalidades de devoción sin imponer a todas las comunidades una respuesta común. [9]
 
-También se encuentran casos de prácticas chan y de Tierra Pura en agrupaciones laicas sin una identificación institucional equivalente a la de un gran monasterio. El estudio de Barend ter Haar acerca del movimiento relacionado con Luo Qing muestra un contexto particular de lectura, recitación y disciplina, que debe diferenciarse de otras agrupaciones religiosas chinas a las que se aplicaron etiquetas generalizadoras. La ficha [[loto-blanco|Sociedades del Loto Blanco]] desarrolla estas precauciones. [24]
+También se encuentran casos de prácticas chan y de Tierra Pura en agrupaciones laicas sin una identificación institucional equivalente a la de un gran monasterio. El estudio de Barend ter Haar acerca de [[luoismo|Luo Qing y la enseñanza Wuweijiao]] muestra un contexto particular de lectura, recitación y disciplina, que debe diferenciarse de otras agrupaciones religiosas chinas a las que se aplicaron etiquetas generalizadoras. La ficha [[loto-blanco|Sociedades del Loto Blanco]] desarrolla estas precauciones. [24]
 
 ### 8.2. Actividad budista en la China Qing y republicana
 

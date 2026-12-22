@@ -1,5 +1,9 @@
 # Relitree
 
+**Versión 1.8.119**
+
+E46.4a completa Luoísmo con 10.581 palabras de cuerpo, 12 figuras (tres documentos visuales nuevos acreditados y nueve esquemas originales) y 25 referencias. Se estudian Luo Qing, la edición de 1509 y los cinco libros en seis fascículos, Wuweijiao, los antecedentes Chan y Tierra Pura, los transportistas del Gran Canal, las prohibiciones, Longhua y las salas de abstinencia de Taiwán. Se conserva la incertidumbre biográfica y demográfica. Revisión acumulativa de E01 (05–10), Budismo chino, Chan y Sociedades del Loto Blanco. E46: siete de doce entradas; quedan cinco. Siguiente: Xiantiandao (E46.4b).
+
 **Versión 1.8.118**
 
 E46.3b completa Sōtō con 12.017 palabras de cuerpo, 12 figuras (cuatro fotografías o reproducciones acreditadas nuevas de Dōgen, Keizan y Sōji-ji, dos reutilizadas y seis esquemas originales) y 33 referencias. Se desarrollan la transmisión Caodong, Dōgen y Keizan, los dos monasterios principales, shikantaza, práctica-realización, preceptos, corpus textual, disciplina, culto familiar, festividades, simbología, mujeres y difusión internacional. Se mantiene 1227 como hito de retorno de Dōgen; la cifra mundial de fieles permanece desconocida. Revisión acumulativa de E01 (05–10), Budismo, Budismo mahayana, Budismo chan, Zen y Zen: historia y koans. E46 alcanza seis de doce entradas completas; quedan seis. Siguiente: Luoísmo (E46.4a).

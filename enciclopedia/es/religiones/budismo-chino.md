@@ -1,7 +1,7 @@
 ---
 estado: completo
 fase: E45
-palabras: 10449
+palabras: 10474
 ficha_resumen: {"Ámbito":"China y redes culturales siníticas e internacionales","Cronología":"Traducciones documentadas desde el siglo II","Tipo":"Familia de tradiciones budistas predominantemente mahayana","Escuelas":"Tiantai, Huayan, Sanlun, Faxiang, Chan, Tierra Pura y otras","Textos":"Canon budista chino, sutras, vinayas y tratados","Patrimonio":"Mogao, Yungang, Longmen y montañas sagradas","Demografía":"Medidas de identificación y creencia diferenciadas"}
 fuentes:
   - "https://doi.org/10.1093/obo/9780199920082-0166"
@@ -452,7 +452,7 @@ El [[tierra-pura|budismo de la Tierra Pura]] en China se desarrolló mediante te
 
 ### Sociedades laicas y categorías de religión popular
 
-La historia budista china incluye la sociedad laica de Loto Blanco de Mao Ziyuan en época Song y los contextos muy distintos en que nombres relacionados se utilizaron posteriormente. La ficha [[loto-blanco|Sociedades del Loto Blanco]] examina el problema historiográfico de las etiquetas externas, la recepción de la doctrina de Tierra Pura, los baojuan y las prácticas de asociaciones laicas. No atribuye una continuidad general de organización al conjunto de los grupos ni los identifica automáticamente como budistas. [35, 36, 37, 38]
+La historia budista china incluye la sociedad laica de Loto Blanco de Mao Ziyuan en época Song y los contextos muy distintos en que nombres relacionados se utilizaron posteriormente. La ficha [[loto-blanco|Sociedades del Loto Blanco]] examina el problema historiográfico de las etiquetas externas, la recepción de la doctrina de Tierra Pura, los baojuan y las prácticas de asociaciones laicas. No atribuye una continuidad general de organización al conjunto de los grupos ni los identifica automáticamente como budistas. El [[luoismo|Luoísmo]] presenta el corpus de Luo Qing de 1509 y las redes budistas laicas de Wuweijiao en su contexto histórico, distinguiéndolas de elaboraciones posteriores. [35, 36, 37, 38]
 
 ### La institucionalización de Chan en la China Tang y Song
 

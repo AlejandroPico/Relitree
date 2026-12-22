@@ -2464,8 +2464,8 @@
  },
  "luoismo": {
   "nombre": "Luoísmo",
-  "alias": [],
-  "resumen": "Enseñanza de Luo Qing, matriz de muchas sectas populares chinas."
+  "alias": ["Luojiao", "Wuweijiao", "Enseñanza de Luo", "羅教"],
+  "resumen": "Tradiciones vinculadas a Luo Qing y los Cinco libros en seis fascículos (1509): enseñanzas budistas laicas, recitación, reflexión, abstinencia y redes religiosas de la China tardía."
  },
  "sanyi": {
   "nombre": "Enseñanza de las Tres en Una",

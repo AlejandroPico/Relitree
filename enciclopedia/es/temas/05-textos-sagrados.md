@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 11083
+palabras: 11097
 fuentes:
   - "https://obnb.uk/p16707532-the-rigveda-the-earliest-religious-poetry-of-india"
   - "https://fid4sa-repository.ub.uni-heidelberg.de/110/1/VedicCanon_1997.pdf"
@@ -1474,7 +1474,7 @@ Los escritos principales del [[tierra-pura|budismo de la Tierra Pura]] incluyen 
 
 ### Loto Blanco y rollos preciosos de China
 
-Los baojuan o rollos preciosos de la China tardía forman un género de textos de transmisión y recitación, de contenido budista y popular diverso. Deben analizarse por obra y comunidad: los escritos de Luo Qing, por ejemplo, no son el canon universal de todas las agrupaciones a las que se aplicó la etiqueta [[loto-blanco|Loto Blanco]]. Es distinto un género textual de una genealogía institucional. [627, 628, 629, 630]
+Los baojuan o rollos preciosos de la China tardía forman un género de textos de transmisión y recitación, de contenido budista y popular diverso. Deben analizarse por obra y comunidad: los escritos de Luo Qing, estudiados en [[luoismo|Luoísmo]], son los Cinco libros en seis fascículos (1509, tercera obra dividida en dos). No constituyen el canon universal de todas las agrupaciones a las que se aplicó la etiqueta [[loto-blanco|Loto Blanco]]. Es distinto un género textual de una genealogía institucional. [627, 628, 629, 630]
 
 ### Literatura chan: sutras, dichos y casos
 
