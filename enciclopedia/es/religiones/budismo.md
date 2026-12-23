@@ -1,7 +1,7 @@
 ---
 estado: completo
 fase: E42
-palabras: 19509
+palabras: 19595
 titulo_indice: Budismo
 ficha_resumen: {"Cronología":"Desde aproximadamente 450 a. C.; actividad de Gautama","Origen":"Norte del subcontinente indio; medio shramánico","Enseñanzas":"Cuatro nobles verdades, sendero óctuple, karma, no-yo y liberación","Textos":"Canon pali, colecciones chinas y tibetanas, sutras y tratados","Tradiciones":"Theravada, mahayana y vajrayana; linajes y escuelas diversos","Comunidades":"Sangha monástica y laica; redes internacionales","Población":"324 millones de afiliados estimados en 2020 (Pew, 2025)"}
 fuentes:
@@ -159,6 +159,11 @@ fuentes:
   - "https://treasuryoflives.org/bo/foundations/view/7"
   - "https://scholar.84000.co/article/what-are-the-kangyur-and-tengyur"
   - "https://rubinmuseum.org/projecthimalayanart/themes/religions/"
+  - "https://treasuryoflives.org/tradition/nyingma"
+  - "https://subjects.kmaps.virginia.edu/features/885/descriptions/281"
+  - "https://treasuryoflives.org/biographies/view/Longchenpa-Drime-Ozer/P1583"
+  - "https://texts.mandala.library.virginia.edu/book_pubreader/39491"
+  - "https://www.himalayanart.org/news/post.cfm?postID=328"
 ---
 
 # Budismo
@@ -963,6 +968,10 @@ El [[zhenyan|budismo esotérico chino]] del siglo VIII se desarrolló en redes d
 
 [[tibetano|Budismo tibetano]] se desarrolló a través de la difusión imperial y la segunda difusión de materiales, traducciones y maestros. Su literatura incluye Kangyur y Tengyur, colecciones que preservan escrituras y tratados, además de textos de transmisión propios. La identidad cultural tibetana no equivale a una escuela determinada: Nyingma, Kagyu, Sakya, Gelug y otras tradiciones poseen trayectorias diferenciadas. Los ideales mahayana, la disciplina Mūlasarvāstivāda y el repertorio vajrayana constituyen dimensiones relacionadas, no denominaciones intercambiables. Las relaciones con Bön incluyen contactos históricos que no borran su identidad diferenciada. Las instituciones mongolas y de la diáspora desarrollaron ámbitos propios. [150, 151, 152, 153, 154]
 
+## Nyingma: tradición antigua de traducción
+
+[[nyingma|La escuela nyingma]] vincula sus genealogías a las traducciones imperiales y a la figura de Padmasambhava. Su identidad diferenciada se consolidó de manera posterior frente a las nuevas traducciones. Las tradiciones de Kama y terma, la actividad de los reveladores, la recopilación del Nyingma Gyubum y los escritos de Longchenpa y otros maestros muestran una continuidad dinámica y no una organización inmutable desde el siglo VIII. Sus redes de grandes sedes, especialistas seglares y monasterios de la diáspora ilustran también la diversidad institucional del budismo tibetano. [155, 156, 157, 158, 159]
+
 ## Fuentes
 
 1. [Rupert Gethin, The Foundations of Buddhism (Oxford, 1998), referencia bibliográfica Stanford](https://buddhiststudies.stanford.edu/book-3).
@@ -1183,3 +1192,8 @@ El [[zhenyan|budismo esotérico chino]] del siglo VIII se desarrolló en redes d
 152. [The Treasury of Lives, Nyingma History of the Early Propagation](https://treasuryoflives.org/bo/foundations/view/7).
 153. [84000, What Are the Kangyur and the Tengyur?](https://scholar.84000.co/article/what-are-the-kangyur-and-tengyur).
 154. [Rubin Museum, Project Himalayan Art, Religions](https://rubinmuseum.org/projecthimalayanart/themes/religions/).
+155. [The Treasury of Lives, Nyingma (introducción histórica)](https://treasuryoflives.org/tradition/nyingma).
+156. [University of Virginia, Tibetan and Himalayan Library, descripción histórica de Nyingma](https://subjects.kmaps.virginia.edu/features/885/descriptions/281).
+157. [The Treasury of Lives, Longchenpa](https://treasuryoflives.org/biographies/view/Longchenpa-Drime-Ozer/P1583).
+158. [University of Virginia, Mandala, Nyingma Gyubum](https://texts.mandala.library.virginia.edu/book_pubreader/39491).
+159. [Himalayan Art Resources, Six Mother Monasteries of the Nyingma Tradition](https://www.himalayanart.org/news/post.cfm?postID=328).

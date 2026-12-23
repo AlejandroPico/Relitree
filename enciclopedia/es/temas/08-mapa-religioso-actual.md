@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 11265
+palabras: 11353
 fuentes:
   - "https://www.pewresearch.org/religion/2025/06/09/hindu-population-change/"
   - "https://pluralism.org/hinduism"
@@ -641,6 +641,10 @@ fuentes:
   - "https://88shikokuhenro.jp/en/pilgrimage/"
   - "https://academic.oup.com/book/626"
   - "https://academic.oup.com/reference/62340/reference-article-abstract/554143746"
+  - "https://www.himalayanart.org/news/post.cfm?postID=328"
+  - "https://treasuryoflives.org/biographies/view/Pema-Lingpa/TBRC_p1693"
+  - "https://shechen.org/spiritual-development/monasteries/shechen-tennyi-dargyeling-monastery-kathmandu-nepal/"
+  - "https://treasuryoflives.org/en/institution/Nyingma-Institute"
 ---
 
 # Mapa religioso actual: demografía y tendencias
@@ -1501,6 +1505,10 @@ La corriente [[yogachara|Yogachara]] se sistematiza en la India y se transmite m
 
 [[tibetano|Budismo tibetano]] designa un ámbito de transmisión que comprende Tíbet, Himalaya, Asia interior y comunidades internacionales. Las regiones históricas Ü-Tsang, Kham y Amdo no coinciden con las divisiones políticas actuales. El uso del tibetano ritual, la residencia en una región de implantación histórica, la asistencia a un centro y la afiliación declarada a un linaje son medidas distintas. Las redes de exilio tras 1959 contribuyeron a restablecer instituciones en India y Nepal y a crear comunidades en otras regiones. No se asigna un total mundial ni se suma el budismo mongol como población independiente a una estimación tibetana general. La distribución y la historia están documentadas, pero no existe en esta entrega un censo global comparable por escuela. [623, 624]
 
+## Nyingma: sedes regionales y transmisión transnacional
+
+Las seis grandes sedes históricas de [[nyingma|Nyingma]] incluyen Kathok, Dorje Drak, Palyul, Mindrolling, Dzogchen y Shechen en Tíbet central y Kham. Su fundación corresponde a varios siglos, no a una organización imperial única. En Bután existen fuertes tradiciones asociadas a Pema Lingpa. La refundación de Shechen en Nepal y el instituto Nyingma de Berkeley (1972) documentan modalidades distintas de expansión. Las redes de monasterios, asociaciones y linajes no constituyen un censo de adherentes: no se añade una cifra global separada ni se duplican los totales del budismo tibetano. [625, 626, 627, 628]
+
 ## Fuentes
 
 - Conrad Hackett y colaboradores. [How the Global Religious Landscape Changed From 2010 to 2020](https://www.pewresearch.org/religion/2025/06/09/how-the-global-religious-landscape-changed-from-2010-to-2020/). Pew Research Center, 2025.
@@ -2187,3 +2195,7 @@ La corriente [[yogachara|Yogachara]] se sistematiza en la India y se transmite m
 622. [Shikoku 88 Temple Pilgrimage, What is a pilgrimage? (fuente institucional)](https://88shikokuhenro.jp/en/pilgrimage/).
 623. [Kapstein, Tibetan Buddhism: A Very Short Introduction (Oxford University Press)](https://academic.oup.com/book/626).
 624. [Oxford Research Encyclopedia of Religion, Buddhism in Tibet](https://academic.oup.com/reference/62340/reference-article-abstract/554143746).
+625. [Himalayan Art Resources, Six Mother Monasteries of the Nyingma Tradition](https://www.himalayanart.org/news/post.cfm?postID=328).
+626. [The Treasury of Lives, Pema Lingpa](https://treasuryoflives.org/biographies/view/Pema-Lingpa/TBRC_p1693).
+627. [Shechen, Shechen Tennyi Dargyeling Monastery, Nepal (fuente institucional)](https://shechen.org/spiritual-development/monasteries/shechen-tennyi-dargyeling-monastery-kathmandu-nepal/).
+628. [The Treasury of Lives, Nyingma Institute, Berkeley](https://treasuryoflives.org/en/institution/Nyingma-Institute).

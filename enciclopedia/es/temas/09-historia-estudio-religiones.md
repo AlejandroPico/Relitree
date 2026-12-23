@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 11738
+palabras: 11823
 fuentes:
   - "https://fid4sa-repository.ub.uni-heidelberg.de/110/1/VedicCanon_1997.pdf"
   - "https://ich.unesco.org/en/RL/vedic-chanting-00062"
@@ -807,6 +807,11 @@ fuentes:
   - "https://treasuryoflives.org/tradition/Bon"
   - "https://rubinmuseum.org/projecthimalayanart/themes/religions/"
   - "https://www.bdrc.io/blog/2015/04/23/the-hunt-for-the-ragya-kangyur/"
+  - "https://treasuryoflives.org/biographies/view/Padmasambhava/7442"
+  - "https://subjects.kmaps.virginia.edu/features/885/descriptions/281"
+  - "https://poj.peeters-leuven.be/content.php?id=3290298&url=article"
+  - "https://www.mdpi.com/2077-1444/8/3/40"
+  - "https://www.bdrc.io/blog/2014/03/12/the-nyingma-kama-collections/"
 ---
 
 # Historia del estudio de las religiones
@@ -1696,6 +1701,10 @@ La historiografía de [[zhenyan|Zhenyan]] distingue los tres grandes maestros in
 ## Shingon: transmisión y memoria histórica
 
 La historia de [[shingon|Shingon]] distingue la formación de Kūkai en China en 804–805, el regreso de 806, la autorización de Kōyasan en 816 y Tō-ji en 823. La evidencia de escritos, catálogos y patrimonio se diferencia de narraciones devocionales de Kōbō Daishi. La clasificación de las diez moradas refleja la jerarquía doctrinal del autor, no un ranking moderno de religiones. [784, 785, 786]
+
+## Nyingma: distinguir genealogía, manuscrito y compilación
+
+La historiografía de [[nyingma|Nyingma]] diferencia las transmisiones atribuidas a la primera difusión imperial de la formación de una identidad diferenciada en la época posterior. Las biografías de Padmasambhava transmitidas por grandes reveladores son fuentes de memoria religiosa medieval; la fecha del maestro no es automáticamente la fecha de cada testimonio. Los manuscritos de Dunhuang permiten observar formas tempranas y diversas relacionadas con Mahayoga y Dzogchen. La documentación de sociedades, reglamentos de especialistas, recopilaciones de Kama y grandes sedes indica un desarrollo institucional de larga duración. [791, 792, 793, 794, 795]
 
 ## Fuentes
 
@@ -2589,3 +2598,8 @@ La historia de [[shingon|Shingon]] distingue la formación de Kūkai en China en
 788. [The Treasury of Lives, Bon](https://treasuryoflives.org/tradition/Bon).
 789. [Rubin Museum, Project Himalayan Art, Religions](https://rubinmuseum.org/projecthimalayanart/themes/religions/).
 790. [Buddhist Digital Resource Center, The Hunt for the Ragya Kangyur](https://www.bdrc.io/blog/2015/04/23/the-hunt-for-the-ragya-kangyur/).
+791. [Jacob Dalton, The Treasury of Lives, Padmasambhava](https://treasuryoflives.org/biographies/view/Padmasambhava/7442).
+792. [University of Virginia, Tibetan and Himalayan Library, descripción histórica de Nyingma](https://subjects.kmaps.virginia.edu/features/885/descriptions/281).
+793. [Negotiating the Absence of Ritual: Dzogchen in the Tantric Manuscripts of Dunhuang and Beyond, Journal of the International Association of Buddhist Studies](https://poj.peeters-leuven.be/content.php?id=3290298&url=article).
+794. [Constituting Canon and Community in Eleventh Century Tibet: The Extant Writings of Rongzom and His Charter of Mantrins, Religions (2017)](https://www.mdpi.com/2077-1444/8/3/40).
+795. [Buddhist Digital Resource Center, The Nyingma Kama Collections](https://www.bdrc.io/blog/2014/03/12/the-nyingma-kama-collections/).

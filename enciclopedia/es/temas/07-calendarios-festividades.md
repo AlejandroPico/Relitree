@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 10980
+palabras: 11071
 fuentes:
   - "https://books.google.com/books?vid=ISBN0521438780"
   - "https://academic.oup.com/book/36659"
@@ -563,6 +563,9 @@ fuentes:
   - "https://shikokuhenro.jp/en/about-en/history/"
   - "https://www.dalailama.com/news/2024/joining-the-mani-dhungdrub-the-recitation-of-om-mani-padm%C3%A9-hung"
   - "https://dalailama.com/news/2010/his-holiness-the-dalai-lama-attends-religious-ceremonies-on-tibetan-new-year"
+  - "https://rubinmuseum.org/projecthimalayanart/essays/padmasambhava-and-his-manifestations/"
+  - "https://rubinmuseum.org/projecthimalayanart/essays/ritual-dance-mask-of-guru-dorje-drolo/"
+  - "https://ich.unesco.org/en/RL/mask-dance-of-the-drums-from-drametse-00161"
 ---
 
 # Calendarios y festividades del mundo
@@ -1449,6 +1452,10 @@ El movimiento [[falun|Falun Gong]] conmemora el 13 de mayo como Día Mundial de 
 
 En [[tibetano|Budismo tibetano]], Losar marca el año nuevo del calendario tibetano; articula celebraciones familiares, comunitarias y litúrgicas que varían según la región. Saga Dawa corresponde al cuarto mes y conmemora acontecimientos de la vida de Śākyamuni, incluido su nacimiento, despertar y parinirvāṇa. La oficina del dalái lama documenta ceremonias de Losar en Dharamsala el 14 de febrero de 2010 y la recitación del Mani Dhungdrub el 11 de mayo de 2024 al iniciarse Saga Dawa. Estas fechas documentan eventos concretos y no deben convertirse en fechas gregorianas fijas de las respectivas celebraciones. [551, 552]
 
+## Nyingma: Guru Rinpoche y calendarios de linaje
+
+Las comunidades [[nyingma|Nyingma]] pueden conmemorar a Padmasambhava en el décimo día del mes lunar tibetano con ofrendas y recitaciones de su propio ciclo. Las fechas civiles se consultan en el calendario local y no se fijan en el décimo día de cada mes gregoriano. La danza de los tambores de Drametse en Bután, inscrita por UNESCO como patrimonio inmaterial, constituye un ejemplo localizado de culto a Guru Rinpoche mediante música y máscaras; no es una ceremonia obligatoria y uniforme de todas las comunidades Nyingma. Losar sigue siendo una festividad tibetana compartida. [553, 554, 555]
+
 ## Fuentes
 
 - U.S. Naval Observatory. [Introduction to Calendars](https://aa.usno.navy.mil/faq/calendars).
@@ -2068,3 +2075,6 @@ En [[tibetano|Budismo tibetano]], Losar marca el año nuevo del calendario tibet
 550. [Shikoku Henro, History of The Shikoku Pilgrimage](https://shikokuhenro.jp/en/about-en/history/).
 551. [Oficina del dalái lama, Joining the Mani Dhungdrub, 11 de mayo de 2024 (fuente institucional)](https://www.dalailama.com/news/2024/joining-the-mani-dhungdrub-the-recitation-of-om-mani-padm%C3%A9-hung).
 552. [Oficina del dalái lama, celebraciones religiosas de Losar en 2010 (fuente institucional)](https://dalailama.com/news/2010/his-holiness-the-dalai-lama-attends-religious-ceremonies-on-tibetan-new-year).
+553. [Rubin Museum, Padmasambhava and His Manifestations](https://rubinmuseum.org/projecthimalayanart/essays/padmasambhava-and-his-manifestations/).
+554. [Rubin Museum, Ritual Dance Mask of Guru Dorje Drolo](https://rubinmuseum.org/projecthimalayanart/essays/ritual-dance-mask-of-guru-dorje-drolo/).
+555. [UNESCO, Mask Dance of the Drums from Drametse](https://ich.unesco.org/en/RL/mask-dance-of-the-drums-from-drametse-00161).

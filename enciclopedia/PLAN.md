@@ -849,7 +849,7 @@ Las primeras entregas cubren los movimientos judíos modernos. Los Saduceos se s
 **Entrega 42.1.** Relitree 1.8.89. E42.1: artículo matriz Budismo por épocas, 16.932 palabras de cuerpo, 46 figuras (25 fotografías y reproducciones acreditadas, 21 esquemas originales) y 61 referencias bibliográficas. Una de doce entradas de E42 completada. Once estudios internos en borrador, organizados bajo el índice de Budismo y con mínimo previsto de 5.000 palabras de cuerpo. Mantenimiento de los seis temas comparativos E01 y de las fichas de hinduismo y movimientos shramánicos. Pendiente específico anterior de fotografía documental de E40.1.
 
 
-- [x] [Budismo (artículo principal, por épocas)](es/religiones/budismo.md). 19.509 palabras de cuerpo (revisión acumulativa E48.1a), 25 fotografías y reproducciones acreditadas, 21 esquemas originales y 154 referencias.
+- [x] [Budismo (artículo principal, por épocas)](es/religiones/budismo.md). 19.595 palabras de cuerpo (revisión acumulativa E48.1b), 25 fotografías y reproducciones acreditadas, 21 esquemas originales y 159 referencias.
 - [x] [La vida del Buda](es/religiones/budismo/fundamentos/vida-del-buda.md). 5.744 palabras de cuerpo, 9 fotografías/reproducciones acreditadas, 4 esquemas y 22 referencias.
 - [x] [Las cuatro nobles verdades y el óctuple sendero](es/religiones/budismo/fundamentos/cuatro-nobles-verdades.md). 5.266 palabras de cuerpo, 6 fotografías/reproducciones acreditadas, 8 esquemas y 24 referencias.
 - [x] [El canon pali](es/religiones/budismo/textos/canon-pali.md). 5.306 palabras de cuerpo, 7 fotografías/reproducciones acreditadas, 7 esquemas y 23 referencias.
@@ -880,7 +880,7 @@ Las primeras entregas cubren los movimientos judíos modernos. Los Saduceos se s
 - [x] [Ahimsa y ascetismo jainista](es/religiones/jainismo/doctrina/ahimsa-ascetismo.md). 5.566 palabras de cuerpo, 9 fotografías/reproducciones acreditadas, 11 esquemas y 21 referencias.
 - [x] [Vacuidad y no-yo](es/religiones/budismo/doctrina/vacuidad-no-yo.md). 5.413 palabras de cuerpo, 9 fotografías/reproducciones acreditadas, 12 esquemas y 22 referencias.
 - [x] [Meditación budista](es/religiones/budismo/practicas/meditacion.md). 5.567 palabras de cuerpo, 14 fotografías/reproducciones acreditadas, 13 esquemas y 22 referencias.
-- [x] [El budismo tibetano y los dalái lamas](es/religiones/budismo/historia/tibetano-dalai-lamas.md). 6.129 palabras de cuerpo, 20 fotografías/reproducciones acreditadas, 13 esquemas y 25 referencias (revisión E48.1a).
+- [x] [El budismo tibetano y los dalái lamas](es/religiones/budismo/historia/tibetano-dalai-lamas.md). 6.227 palabras de cuerpo, 20 fotografías/reproducciones acreditadas, 13 esquemas y 28 referencias (revisión acumulativa E48.1b).
 - [x] [Zen: historia y koans](es/religiones/budismo/historia/zen-historia-koans.md). 5.946 palabras de cuerpo, 10 fotografías/reproducciones acreditadas, 11 esquemas y 27 referencias. (revisión E45.6b).
 - [x] [Budismo de la Tierra Pura](es/religiones/budismo/doctrina/tierra-pura.md). 5.650 palabras de cuerpo, 12 fotografías/reproducciones acreditadas, 13 esquemas y 18 fuentes. (revisión E45.5a).
 - [x] [El budismo en Occidente](es/religiones/budismo/historia/occidente.md). 5.265 palabras de cuerpo, 16 fotografías/reproducciones acreditadas, 11 esquemas y 20 referencias.
@@ -904,7 +904,7 @@ Las primeras entregas cubren los movimientos judíos modernos. Los Saduceos se s
 - [x] [Sthanakvasi (`sthanakvasi`)](es/religiones/sthanakvasi.md) — 10.992 palabras de cuerpo, 4 fotografías/reproducciones acreditadas reutilizadas, 9 esquemas originales y 20 fuentes.
 - [x] [Terapanth (`terapanth`)](es/religiones/terapanth.md) — 10.532 palabras de cuerpo, 3 fotografías/reproducciones acreditadas reutilizadas, 10 esquemas originales y 22 fuentes.
 - [x] [Ajivika (`ajivika`)](es/religiones/ajivika.md) — 10.736 palabras de cuerpo, 4 fotografías/reproducciones acreditadas reutilizadas, 10 esquemas originales y 20 fuentes.
-- [x] [Budismo (`budismo`)](es/religiones/budismo.md) — 19.509 palabras de cuerpo, 46 figuras y 154 fuentes (revisión acumulativa E48.1a).
+- [x] [Budismo (`budismo`)](es/religiones/budismo.md) — 19.595 palabras de cuerpo, 46 figuras y 159 fuentes (revisión acumulativa E48.1b).
 - [x] [Escuelas budistas tempranas (`escuelas-tempranas`)](es/religiones/escuelas-tempranas.md) — 10.312 palabras de cuerpo, 4 fotografías/reproducciones acreditadas reutilizadas, 10 esquemas originales y 23 fuentes (revisión E45.4a).
 - [x] [Sarvastivada (`sarvastivada`)](es/religiones/sarvastivada.md) — 10.176 palabras de cuerpo, 4 fotografías/reproducciones acreditadas reutilizadas, 10 esquemas originales y 18 fuentes (revisión E45.4a).
 - [x] [Budismo de Gandhara (`gandhara`)](es/religiones/gandhara.md) — 10.422 palabras de cuerpo, 4 fotografías/reproducciones acreditadas reutilizadas, 11 esquemas originales y 22 fuentes (revisión E45.4a).
@@ -941,7 +941,7 @@ Las primeras entregas cubren los movimientos judíos modernos. Los Saduceos se s
 - [x] [Movimiento vipassana (`vipassana`)](es/religiones/vipassana.md) — 10.497 palabras de cuerpo, 4 fotografías/reproducciones acreditadas reutilizadas, 12 esquemas originales y 29 fuentes (revisión E45.3a).
 - [x] [Dhammakaya (`dhammakaya`)](es/religiones/dhammakaya.md) — 10.252 palabras de cuerpo, 3 fotografías/reproducciones acreditadas reutilizadas, 12 esquemas originales y 23 fuentes.
 - [x] [Budismo navayana (`navayana`)](es/religiones/navayana.md) — 11.857 palabras de cuerpo, 4 fotografías/reproducciones acreditadas reutilizadas, 13 esquemas originales y 23 fuentes.
-- [x] [Budismo mahayana (`mahayana`)](es/religiones/mahayana.md) — 11.605 palabras de cuerpo, 21 figuras y 76 fuentes (revisión acumulativa E48.1a).
+- [x] [Budismo mahayana (`mahayana`)](es/religiones/mahayana.md) — 11.687 palabras de cuerpo, 21 figuras y 78 fuentes (revisión acumulativa E48.1b).
 - [x] [Budismo chino (`budismo-chino`)](es/religiones/budismo-chino.md) — 10.976 palabras de cuerpo, 18 figuras y 63 fuentes (revisión acumulativa E47.6a).
 - [x] [Budismo de la Tierra Pura (`tierra-pura`)](es/religiones/tierra-pura.md) — 10.282 palabras de cuerpo, 12 fotografías/reproducciones acreditadas reutilizadas, 12 esquemas originales y 33 fuentes (revisión E45.6b).
 - [x] [Sociedades del Loto Blanco (`loto-blanco`)](es/religiones/loto-blanco.md) — 10.088 palabras de cuerpo, 4 fotografías/reproducciones acreditadas reutilizadas, 12 esquemas originales y 22 fuentes.
@@ -1026,23 +1026,27 @@ Las primeras entregas cubren los movimientos judíos modernos. Los Saduceos se s
 - [x] [Falun Gong (`falun`)](es/religiones/falun.md) — 11.947 palabras de cuerpo, 19 figuras y 35 fuentes.
 - [x] [Madhyamaka (`madhyamaka`)](es/religiones/madhyamaka.md) — 11.256 palabras de cuerpo, 16 figuras y 23 fuentes (revisión acumulativa E47.5a).
 - [x] [Yogachara (`yogachara`)](es/religiones/yogachara.md) — 12.043 palabras de cuerpo, 22 figuras y 25 fuentes.
-- [x] [Budismo vajrayana (`vajrayana`)](es/religiones/vajrayana.md) — 10.727 palabras de cuerpo, 22 figuras y 32 fuentes (revisión acumulativa E48.1a).
+- [x] [Budismo vajrayana (`vajrayana`)](es/religiones/vajrayana.md) — 10.808 palabras de cuerpo, 22 figuras y 36 fuentes (revisión acumulativa E48.1b).
 - [x] [Budismo esotérico chino (`zhenyan`)](es/religiones/zhenyan.md) — 10.338 palabras de cuerpo, 23 figuras y 21 fuentes (revisión acumulativa E47.6b).
 - [x] [Shingon (`shingon`)](es/religiones/shingon.md) — 10.415 palabras de cuerpo, 23 figuras y 27 fuentes.
 
 ## Fase E48 · Budismo y jainismo · tradiciones (5/5)
 
-**Estado: 1 de 7 entradas completas.** Siguiente: Escuela nyingma (E48.1b).
+**Estado: 2 de 7 entradas completas.** Siguiente: Movimiento rimé (E48.2a).
 
 **Entrega 48.1a.** Relitree 1.8.137. E48.1a completa Budismo tibetano con 11.130 palabras de cuerpo, 17 figuras (12 fotografías y reproducciones acreditadas reutilizadas, 4 esquemas originales reutilizados y 1 esquema original nuevo) y 31 referencias. Historia imperial y segunda difusión, fuentes de Dunhuang, relación con Bön, traducción y canon, doctrinas, panteón, transmisión tántrica, rituales, vida monástica y laica, mujeres, calendario, patrimonio e instituciones. Se conserva 775 como convención aproximada, el símbolo compartido del nudo infinito y la demografía sin estimación global. Revisión acumulativa de E01 (05–10), Budismo, Mahayana, Vajrayana y el estudio de los dalái lamas. E48: una de siete entradas completas; quedan seis. Siguiente: Escuela nyingma (E48.1b).
 
-- [x] [Budismo tibetano (`tibetano`)](es/religiones/tibetano.md) — 11.130 palabras de cuerpo, 17 figuras y 31 fuentes.
-- Escuela nyingma (`nyingma`)
+**Entrega 48.1b.** Relitree 1.8.138. E48.1b completa Escuela nyingma con 13.262 palabras de cuerpo, 15 figuras (5 fotografías y reproducciones acreditadas reutilizadas, 3 esquemas originales reutilizados y 7 esquemas originales nuevos) y 45 referencias. Orígenes y formación de la identidad Nyingma, Padmasambhava y Yeshe Tsogyal, Nyangrel, Guru Chowang, Longchenpa, Pema Lingpa, seis grandes sedes, Jigme Lingpa, Patrul, Mipham, Kama y terma, nueve vehículos, Dzogchen, iconografía, liturgia, vida monástica y seglar, mujeres, calendario y diáspora; sin estimación demográfica global. Revisión acumulativa de E01 (05–10), Budismo, Mahayana, Vajrayana, Budismo tibetano y el estudio de los dalái lamas. E48: dos de siete entradas completas; quedan cinco. Siguiente: Movimiento rimé (E48.2a).
+
+- [x] [Budismo tibetano (`tibetano`)](es/religiones/tibetano.md) — 11.220 palabras de cuerpo, 17 figuras y 36 fuentes (revisión acumulativa E48.1b).
+- [x] [Escuela nyingma (`nyingma`)](es/religiones/nyingma.md) — 13.262 palabras de cuerpo, 15 figuras y 45 fuentes.
 - Movimiento rimé (`rime`)
 - Escuela kagyu (`kagyu`)
 - Escuela sakya (`sakya`)
 - Escuela gelug (`gelug`)
 - Budismo mongol (`budismo-mongol`)
+
+**Ampliaciones internas pendientes de planificación (no contabilizadas como entradas de E48):** estudios propios de la vida de Padmasambhava y Yeshe Tsogyal, la historia de los tertones, las obras de Longchenpa y Jigme Lingpa, la Gran Perfección y la historia institucional de las seis sedes. Los contenidos correspondientes se introducen en la ficha principal Nyingma; cada futuro estudio interno deberá alcanzar el mínimo de 5.000 palabras de cuerpo.
 
 ## Fase E49 · China, Japón y Corea · Fundamentos
 

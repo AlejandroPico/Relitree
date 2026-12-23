@@ -1,5 +1,9 @@
 # Relitree
 
+**Versión 1.8.138**
+
+E48.1b completa Escuela nyingma con 13.262 palabras de cuerpo, 15 figuras (5 fotografías y reproducciones acreditadas reutilizadas, 3 esquemas originales reutilizados y 7 esquemas originales nuevos) y 45 referencias. Orígenes y formación de la identidad Nyingma, Padmasambhava y Yeshe Tsogyal, Nyangrel, Guru Chowang, Longchenpa, Pema Lingpa, seis grandes sedes, Jigme Lingpa, Patrul, Mipham, Kama y terma, nueve vehículos, Dzogchen, iconografía, liturgia, vida monástica y seglar, mujeres, calendario y diáspora; sin estimación demográfica global. Revisión acumulativa de E01 (05–10), Budismo, Mahayana, Vajrayana, Budismo tibetano y el estudio de los dalái lamas. E48: dos de siete entradas completas; quedan cinco. Siguiente: Movimiento rimé (E48.2a).
+
 **Versión 1.8.137**
 
 E48.1a completa Budismo tibetano con 11.130 palabras de cuerpo, 17 figuras (12 fotografías y reproducciones acreditadas reutilizadas, 4 esquemas originales reutilizados y 1 esquema original nuevo) y 31 referencias. Historia imperial y segunda difusión, fuentes de Dunhuang, relación con Bön, traducción y canon, doctrinas, panteón, transmisión tántrica, rituales, vida monástica y laica, mujeres, calendario, patrimonio e instituciones. Se conserva 775 como convención aproximada, el símbolo compartido del nudo infinito y la demografía sin estimación global. Revisión acumulativa de E01 (05–10), Budismo, Mahayana, Vajrayana y el estudio de los dalái lamas. E48: una de siete entradas completas; quedan seis. Siguiente: Escuela nyingma (E48.1b).

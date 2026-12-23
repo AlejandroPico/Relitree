@@ -2,7 +2,7 @@
 estado: completo
 fase: E43
 orden: 4
-palabras: 6129
+palabras: 6227
 ficha_resumen: {"Historia":"Difusión imperial y segunda difusión","Canon":"Kangyur y Tengyur","Escuelas":"Nyingma, Kagyu, Sakya y Gelug","Linaje":"Catorce dalái lamas, título desde 1578","Política":"Ganden Phodrang, exilio, retiro político y sucesión"}
 fuentes:
   - "https://rubinmuseum.org/projecthimalayanart/glossary/tibetan-buddhism/"
@@ -30,6 +30,9 @@ fuentes:
   - "https://academic.oup.com/book/626"
   - "https://treasuryoflives.org/tradition"
   - "https://idp.bl.uk/about/projects/tibetan-manuscripts/"
+  - "https://treasuryoflives.org/institution/Mindroling"
+  - "https://treasuryoflives.org/biographies/view/Mingyur-Peldron/9394"
+  - "https://treasuryoflives.org/biographies/view/Dudjom-Rinpoche/TBRC_P736"
 ---
 
 # El budismo tibetano y los dalái lamas
@@ -415,6 +418,10 @@ El estudio de la tradición tibetana ofrece así un ejemplo de la necesidad de a
 
 La ficha [[tibetano|Budismo tibetano]] ofrece el estudio general de la tradición: geografía cultural, fuentes imperiales y de Dunhuang, traducciones, formación del canon, doctrina, vida religiosa, iconografía y relaciones institucionales. Este artículo interno mantiene su propósito específico de contextualizar el linaje de los dalái lamas y presentar las vidas de sus titulares. Conviene distinguir las autoridades religiosas de escuelas diferentes y las formas de patronazgo de distintas épocas; el papel de Ganden Phodrang no agota el mapa histórico de las tradiciones tibetanas. [23, 24, 25]
 
+## Relaciones de patronazgo con Nyingma
+
+La formación de centros de [[nyingma|Nyingma]] en el siglo XVII muestra que la relación con el quinto dalái lama no debe reducirse a una oposición fija entre escuelas. Mindrolling, fundado en 1676 por Terdak Lingpa y su entorno, fue apoyado por el quinto dalái lama. Tras la destrucción asociada a la invasión dzungar, Mingyur Peldron contribuyó a su reconstrucción. En el siglo XX, la función representativa de Dudjom Rinpoche en la diáspora respondió a necesidades de preservación y no supone que Nyingma hubiese tenido una autoridad central equivalente a la institución de los dalái lamas desde su origen. [26, 27, 28]
+
 ## Fuentes
 
 1. [Rubin Museum of Himalayan Art, Project Himalayan Art, Tibetan Buddhism](https://rubinmuseum.org/projecthimalayanart/glossary/tibetan-buddhism/).
@@ -442,3 +449,6 @@ La ficha [[tibetano|Budismo tibetano]] ofrece el estudio general de la tradició
 23. [Kapstein, Tibetan Buddhism: A Very Short Introduction (Oxford University Press)](https://academic.oup.com/book/626).
 24. [Treasury of Lives, tradiciones](https://treasuryoflives.org/tradition).
 25. [International Dunhuang Programme, Tibetan Manuscripts Digitisation Project](https://idp.bl.uk/about/projects/tibetan-manuscripts/).
+26. [The Treasury of Lives, Mindroling](https://treasuryoflives.org/institution/Mindroling).
+27. [The Treasury of Lives, Mingyur Peldron](https://treasuryoflives.org/biographies/view/Mingyur-Peldron/9394).
+28. [The Treasury of Lives, Dudjom Rinpoche Jigdrel Yeshe Dorje](https://treasuryoflives.org/biographies/view/Dudjom-Rinpoche/TBRC_P736).

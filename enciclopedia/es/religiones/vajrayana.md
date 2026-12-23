@@ -1,7 +1,7 @@
 ---
 estado: completo
 fase: E47
-palabras: 10727
+palabras: 10808
 ficha_resumen: {"Ámbito":"India histórica; Himalaya, Asia oriental y redes internacionales","Cronología":"Desde ca. 600; sistemas indios de los siglos VII–XII","Tipo":"Familia de tradiciones esotéricas del Mahayana","Textos":"Mahāvairocanābhisaṃbodhi, Sarvatathāgatatattvasaṃgraha, Guhyasamāja, Hevajra, Cakrasaṃvara y Kālacakra","Doctrina":"Bodhicitta, vacuidad, integración de cuerpo, palabra y mente","Prácticas":"Iniciación, mantra, mudrā, maṇḍala y contemplación","Demografía":"Sin censo mundial independiente"}
 fuentes:
   - "https://cup.columbia.edu/book/indian-esoteric-buddhism/9780231126182/"
@@ -36,6 +36,10 @@ fuentes:
   - "https://academic.oup.com/reference/62340/reference-article-abstract/554143746"
   - "https://treasuryoflives.org/bo/foundations/view/7"
   - "https://treasuryoflives.org/tradition"
+  - "https://treasuryoflives.org/bo/foundations/view/8"
+  - "https://poj.peeters-leuven.be/content.php?id=3290298&url=article"
+  - "https://texts.mandala.library.virginia.edu/book_pubreader/39491"
+  - "https://www.bdrc.io/blog/2014/03/12/the-nyingma-kama-collections/"
 ---
 # Budismo vajrayana
 
@@ -441,6 +445,10 @@ La distinción entre tipos de fuentes también orienta las preguntas que un lect
 
 [[tibetano|Budismo tibetano]] integra las familias tántricas en sistemas de disciplina, estudio y práctica mahayana. La primera difusión y las nuevas traducciones posteriores contribuyeron a repertorios distintos: las categorías de nueve vehículos en Nyingma y de cuatro clases de tantras en tradiciones Sarma no son esquemas automáticamente equivalentes. Las instituciones y linajes conservaron textos, comentarios e instrucciones mediante modalidades diferenciadas como lung, tri y wang. No se asigna un censo al Vajrayana por extrapolación de nacionalidad, etnia o asistencia a centros. [29, 30, 31, 32]
 
+## Nyingma: antiguos tantras y modos de transmisión
+
+[[nyingma|Nyingma]] distingue Mahayoga, Anuyoga y Atiyoga como sus tres clases tántricas internas, junto a tres externas. La Gran Perfección presenta diversas series y ciclos que se desarrollaron históricamente; los manuscritos de Dunhuang muestran contextos Mahayoga y usos contemplativos tempranos. El Nyingma Gyubum preserva tantras antiguos, parte de los cuales quedaron fuera de los cánones compartidos. Kama y terma representan modalidades complementarias de continuidad y revelación. Ninguna de estas categorías equivale por sí misma a una instrucción pública para realizar prácticas reservadas. [33, 34, 35, 5, 36]
+
 ## Fuentes
 
 1. [Ronald M. Davidson, Indian Esoteric Buddhism (Columbia University Press)](https://cup.columbia.edu/book/indian-esoteric-buddhism/9780231126182/).
@@ -475,3 +483,7 @@ La distinción entre tipos de fuentes también orienta las preguntas que un lect
 30. [Oxford Research Encyclopedia of Religion, Buddhism in Tibet](https://academic.oup.com/reference/62340/reference-article-abstract/554143746).
 31. [The Treasury of Lives, Nyingma History of the Early Propagation](https://treasuryoflives.org/bo/foundations/view/7).
 32. [Treasury of Lives, tradiciones](https://treasuryoflives.org/tradition).
+33. [The Treasury of Lives, The Teachings of the Nyingma Tradition (exposición doctrinal tradicional)](https://treasuryoflives.org/bo/foundations/view/8).
+34. [Negotiating the Absence of Ritual: Dzogchen in the Tantric Manuscripts of Dunhuang and Beyond, Journal of the International Association of Buddhist Studies](https://poj.peeters-leuven.be/content.php?id=3290298&url=article).
+35. [University of Virginia, Mandala, Nyingma Gyubum](https://texts.mandala.library.virginia.edu/book_pubreader/39491).
+36. [Buddhist Digital Resource Center, The Nyingma Kama Collections](https://www.bdrc.io/blog/2014/03/12/the-nyingma-kama-collections/).

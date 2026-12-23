@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 11532
+palabras: 11609
 fuentes:
   - "https://academic.oup.com/book/50014/chapter-abstract/422709244"
   - "https://gretil.sub.uni-goettingen.de/gretil.htm"
@@ -641,6 +641,9 @@ fuentes:
   - "https://rubinmuseum.org/projecthimalayanart/glossary/thangka/"
   - "https://rubinmuseum.org/projecthimalayanart/exhibition/living-practices/art-in-context/"
   - "https://commons.wikimedia.org/wiki/File:EndlessKnot3d.svg"
+  - "https://rubinmuseum.org/projecthimalayanart/essays/padmasambhava-and-his-manifestations/"
+  - "https://rubinmuseum.org/projecthimalayanart/essays/ritual-dance-mask-of-guru-dorje-drolo/"
+  - "https://treasuryoflives.org/bo/foundations/view/8"
 ---
 
 # Simbología religiosa comparada
@@ -1519,6 +1522,10 @@ En [[zhenyan|Zhenyan]] se relacionan los materiales de Mahāvairocana y del rein
 
 [[tibetano|Budismo tibetano]] distingue la rueda de la existencia, el vajra y la campana, las imágenes de budas y bodhisattvas y los maṇḍalas de ciclos específicos. El nudo infinito del atlas es un signo auspicioso de amplia difusión, no un emblema exclusivo de una escuela ni de una institución unificada. La pintura thangka es un soporte portátil con convenciones iconográficas; puede reunir maestros, deidades, protectores y escenas de transmisión. Las imágenes de Tārā verde y blanca remiten a formas de su repertorio devocional, no a dos religiones diferentes. Para la atribución de cada pieza deben consultarse el texto, el soporte, la procedencia y sus datos de catálogo. [626, 627, 628, 629]
 
+## Nyingma: representaciones del maestro y mandalas
+
+En [[nyingma|Nyingma]], la iconografía de Guru Rinpoche y sus ocho manifestaciones relaciona biografías devocionales, liturgias, pinturas y danzas. La pareja de figuras primordiales Samantabhadra y Samantabhadrī debe distinguirse del bodhisattva mahayana homónimo. Los vajras, campanas, mandalas y signos auspiciosos se utilizan también en otras escuelas; el color de un sombrero ritual no basta para atribuir un objeto a Nyingma. Los catálogos del Rubin Museum documentan representaciones y máscaras concretas, no un emblema jurídico universal de la escuela. [630, 631, 632]
+
 ## Fuentes
 
 - The Metropolitan Museum of Art. [The Art of South and Southeast Asia: A Resource for Educators](https://resources.metmuseum.org/resources/metpublications/pdf/The_Art_of_South_and_Southeast_Asia_A_Resource_for_Educators.pdf). Apartados de iconografía budista.
@@ -2232,3 +2239,6 @@ En [[zhenyan|Zhenyan]] se relacionan los materiales de Mahāvairocana y del rein
 627. [Rubin Museum, Project Himalayan Art, Thangka](https://rubinmuseum.org/projecthimalayanart/glossary/thangka/).
 628. [Rubin Museum, Project Himalayan Art, Art in Context](https://rubinmuseum.org/projecthimalayanart/exhibition/living-practices/art-in-context/).
 629. [Wikimedia Commons, EndlessKnot3d.svg](https://commons.wikimedia.org/wiki/File:EndlessKnot3d.svg).
+630. [Rubin Museum, Padmasambhava and His Manifestations](https://rubinmuseum.org/projecthimalayanart/essays/padmasambhava-and-his-manifestations/).
+631. [Rubin Museum, Ritual Dance Mask of Guru Dorje Drolo](https://rubinmuseum.org/projecthimalayanart/essays/ritual-dance-mask-of-guru-dorje-drolo/).
+632. [The Treasury of Lives, The Teachings of the Nyingma Tradition (exposición doctrinal tradicional)](https://treasuryoflives.org/bo/foundations/view/8).

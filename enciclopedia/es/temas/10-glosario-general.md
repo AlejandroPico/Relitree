@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 11521
+palabras: 11587
 fuentes:
   - "https://fid4sa-repository.ub.uni-heidelberg.de/110/1/VedicCanon_1997.pdf"
   - "https://vedicheritage.gov.in/introduction/"
@@ -748,6 +748,10 @@ fuentes:
   - "https://explore.lib.virginia.edu/exhibits/show/dead/texts/transitions1"
   - "https://www.dalailama.com/news/2024/joining-the-mani-dhungdrub-the-recitation-of-om-mani-padm%C3%A9-hung"
   - "https://dalailama.com/news/2010/his-holiness-the-dalai-lama-attends-religious-ceremonies-on-tibetan-new-year"
+  - "https://treasuryoflives.org/tradition/nyingma"
+  - "https://treasuryoflives.org/bo/foundations/view/8"
+  - "https://academic.oup.com/reference/62340/reference-article-abstract/571451591"
+  - "https://texts.mandala.library.virginia.edu/book_pubreader/39491"
 ---
 
 # Glosario general
@@ -1768,6 +1772,10 @@ Qigong designa un conjunto diverso de prácticas de movimiento, respiración y a
 
 **Dainichi Nyorai:** Mahāvairocana. **Rokudai:** seis grandes elementos. **Shiman:** cuatro maṇḍalas. **Sanmitsu:** tres misterios. **Sokushin jōbutsu:** despertar en este propio cuerpo. **Kanjō:** consagración. **Goma:** ofrenda ritual de fuego. **Ajikan:** contemplación de la letra A. Véase [[shingon|Shingon]]. [723, 724, 725]
 
+## Nyingma: terminología de la transmisión y Gran Perfección
+
+**Nyingma:** antigua tradición tibetana de traducción. **Sarma:** tradiciones de nuevas traducciones. **Kama:** enseñanzas de transmisión continuada. **Terma:** tesoro religioso revelado. **Tertón:** revelador de tesoros. **Nyingma Gyubum:** colección de tantras antiguos. **Dzogchen o Atiyoga:** Gran Perfección, con series y ciclos diferenciados. **Rigpa:** conocimiento en sentido especializado en determinadas exposiciones de Dzogchen. **Ngagpa:** especialista de mantra, no necesariamente ordenado como monje. **Nyingthig:** esencia del corazón. Véase [[nyingma|Escuela nyingma]]. [730, 731, 732, 733]
+
 ## Fuentes
 
 - Relitree. [Guía para agentes y colaboradores](https://github.com/AlejandroPico/Relitree/blob/main/agentes.md).
@@ -2594,3 +2602,7 @@ Qigong designa un conjunto diverso de prácticas de movimiento, respiración y a
 727. [University of Virginia Library, Tibetan Book of the Dead, ritual texts and transitions](https://explore.lib.virginia.edu/exhibits/show/dead/texts/transitions1).
 728. [Oficina del dalái lama, Joining the Mani Dhungdrub, 11 de mayo de 2024 (fuente institucional)](https://www.dalailama.com/news/2024/joining-the-mani-dhungdrub-the-recitation-of-om-mani-padm%C3%A9-hung).
 729. [Oficina del dalái lama, celebraciones religiosas de Losar en 2010 (fuente institucional)](https://dalailama.com/news/2010/his-holiness-the-dalai-lama-attends-religious-ceremonies-on-tibetan-new-year).
+730. [The Treasury of Lives, Nyingma (introducción histórica)](https://treasuryoflives.org/tradition/nyingma).
+731. [The Treasury of Lives, The Teachings of the Nyingma Tradition (exposición doctrinal tradicional)](https://treasuryoflives.org/bo/foundations/view/8).
+732. [Oxford Bibliographies, Dzogchen (rDzogs chen)](https://academic.oup.com/reference/62340/reference-article-abstract/571451591).
+733. [University of Virginia, Mandala, Nyingma Gyubum](https://texts.mandala.library.virginia.edu/book_pubreader/39491).

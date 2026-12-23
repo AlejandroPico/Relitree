@@ -1,7 +1,7 @@
 ---
 estado: completo
 fase: E48
-palabras: 11130
+palabras: 11220
 ficha_resumen: {"Ámbito":"Tíbet, Himalaya, Asia interior y diáspora","Cronología":"Difusión imperial desde los siglos VII–IX y segunda difusión desde finales del siglo X","Tipo":"Tradiciones mahayana y vajrayana","Canon":"Kangyur y Tengyur; otros corpus de linaje","Escuelas":"Nyingma, Kagyu, Sakya, Gelug y otras transmisiones","Demografía":"Sin una cifra global comparable por tradición"}
 fuentes:
   - "https://academic.oup.com/book/626"
@@ -35,6 +35,11 @@ fuentes:
   - "https://www.dalailama.com/news/2024/joining-the-mani-dhungdrub-the-recitation-of-om-mani-padm%C3%A9-hung"
   - "https://dalailama.com/news/2010/his-holiness-the-dalai-lama-attends-religious-ceremonies-on-tibetan-new-year"
   - "https://commons.wikimedia.org/wiki/File:EndlessKnot3d.svg"
+  - "https://treasuryoflives.org/tradition/nyingma"
+  - "https://subjects.kmaps.virginia.edu/features/885/descriptions/281"
+  - "https://texts.mandala.library.virginia.edu/book_pubreader/39491"
+  - "https://www.himalayanart.org/news/post.cfm?postID=328"
+  - "https://treasuryoflives.org/en/institution/Shechen"
 ---
 # Budismo tibetano
 
@@ -499,6 +504,10 @@ La fase E48 desarrolla por separado [[nyingma|Nyingma]], [[rime|rimé]], [[kagyu
 
 Para seguir la comparación entre tradiciones, véanse [[tema:textos-sagrados|Textos sagrados]], [[tema:simbologia-religiosa|Simbología religiosa]], [[tema:calendarios-festividades|Calendarios y festividades]], [[tema:mapa-religioso-actual|Mapa religioso actual]], [[tema:historia-estudio-religiones|Historia del estudio de las religiones]] y [[tema:glosario-general|Glosario general]].
 
+## Nyingma: genealogías, colecciones y grandes sedes
+
+La ficha [[nyingma|Escuela nyingma]] desarrolla la identidad histórica de las antiguas traducciones, las figuras de Padmasambhava, Yeshe Tsogyal, Longchenpa y Jigme Lingpa, la tradición de los tesoros, el Nyingma Gyubum y los nueve vehículos. Esta escuela se consolidó después de la etapa imperial que sus genealogías reconocen como su origen. Sus seis grandes sedes corresponden a épocas distintas, desde Kathok (1159) hasta Shechen (1734–1735); no constituyen una administración única de todos los linajes. La actividad de maestras, especialistas seglares y centros transnacionales demuestra la diversidad de la transmisión Nyingma. [32, 33, 34, 35, 36]
+
 ## Fuentes
 
 1. [Matthew T. Kapstein, Tibetan Buddhism: A Very Short Introduction (Oxford University Press)](https://academic.oup.com/book/626).
@@ -532,4 +541,8 @@ Para seguir la comparación entre tradiciones, véanse [[tema:textos-sagrados|Te
 29. [Oficina del dalái lama, Joining the Mani Dhungdrub, 11 de mayo de 2024 (fuente institucional)](https://www.dalailama.com/news/2024/joining-the-mani-dhungdrub-the-recitation-of-om-mani-padm%C3%A9-hung).
 30. [Oficina del dalái lama, celebraciones religiosas de Losar en 2010 (fuente institucional)](https://dalailama.com/news/2010/his-holiness-the-dalai-lama-attends-religious-ceremonies-on-tibetan-new-year).
 31. [Wikimedia Commons, EndlessKnot3d.svg (icono del atlas y créditos)](https://commons.wikimedia.org/wiki/File:EndlessKnot3d.svg).
-
+32. [The Treasury of Lives, Nyingma (introducción histórica)](https://treasuryoflives.org/tradition/nyingma).
+33. [University of Virginia, Tibetan and Himalayan Library, descripción histórica de Nyingma](https://subjects.kmaps.virginia.edu/features/885/descriptions/281).
+34. [University of Virginia, Mandala, Nyingma Gyubum](https://texts.mandala.library.virginia.edu/book_pubreader/39491).
+35. [Himalayan Art Resources, Six Mother Monasteries of the Nyingma Tradition](https://www.himalayanart.org/news/post.cfm?postID=328).
+36. [The Treasury of Lives, Shechen](https://treasuryoflives.org/en/institution/Shechen).

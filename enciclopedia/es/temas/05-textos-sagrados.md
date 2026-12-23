@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 12136
+palabras: 12229
 fuentes:
   - "https://obnb.uk/p16707532-the-rigveda-the-earliest-religious-poetry-of-india"
   - "https://fid4sa-repository.ub.uni-heidelberg.de/110/1/VedicCanon_1997.pdf"
@@ -694,6 +694,11 @@ fuentes:
   - "https://www.bdkamerica.org/product/shingon-texts/"
   - "https://idp.bl.uk/about/projects/tibetan-manuscripts/"
   - "https://www.bdrc.io/blog/2015/04/23/the-hunt-for-the-ragya-kangyur/"
+  - "https://treasuryoflives.org/bo/foundations/view/8"
+  - "https://texts.mandala.library.virginia.edu/book_pubreader/39491"
+  - "https://scholar.84000.co/article/old-tantras-kangyur-section"
+  - "https://www.bdrc.io/blog/2014/03/12/the-nyingma-kama-collections/"
+  - "https://academic.oup.com/book/50280"
 ---
 
 # Textos sagrados del mundo comparados
@@ -1606,6 +1611,10 @@ El [[zhenyan|budismo esotérico chino]] desarrolló un corpus que incluye el Dà
 
 En [[tibetano|Budismo tibetano]] el Kangyur reúne escrituras reconocidas como enseñanzas autorizadas del Buda; el Tengyur, tratados y comentarios principalmente de autores indios. Sus ediciones presentan variantes de orden, extensión y lecturas. El repertorio canónico no agota manuscritos, comentarios y corpus propios de linajes, entre ellos las colecciones de tantras antiguos de Nyingma. Los manuscritos de Dunhuang documentan un ambiente plurilingüe y testimonios anteriores a la consolidación editorial de las recopilaciones. El registro digital del Ragya Kangyur muestra la importancia de preservar diferentes ediciones xilográficas. Una lectura pública, una transmisión oral y una iniciación no representan una misma modalidad de acceso. [571, 680, 681]
 
+## Nyingma: Kama, terma y los tantras antiguos
+
+[[nyingma|Nyingma]] distingue la transmisión de las enseñanzas antiguas (Kama), la revelación de tesoros (terma) y otros modos de recepción como las visiones puras. El Nyingma Gyubum reúne tantras que no aparecen en su totalidad en el Kangyur; algunas traducciones antiguas sí figuran en las colecciones comunes. El Longchen Nyingthig, asociado a Jigme Lingpa, es un ciclo revelado de finales del siglo XVIII, no una edición del canon imperial. El Bar do thos grol pertenece a un conjunto de textos asociados a Karma Lingpa; su denominación occidental no representa toda la literatura funeraria tibetana. [682, 683, 684, 685, 686]
+
 ## Fuentes
 
 - UNESCO. [Tradition of Vedic chanting](https://ich.unesco.org/en/RL/vedic-chanting-00062).
@@ -2374,3 +2383,8 @@ En [[tibetano|Budismo tibetano]] el Kangyur reúne escrituras reconocidas como e
 679. [BDK America, Shingon Texts (traducciones de obras doctrinales primarias)](https://www.bdkamerica.org/product/shingon-texts/).
 680. [International Dunhuang Programme, Tibetan Manuscripts Digitisation Project](https://idp.bl.uk/about/projects/tibetan-manuscripts/).
 681. [Buddhist Digital Resource Center, The Hunt for the Ragya Kangyur](https://www.bdrc.io/blog/2015/04/23/the-hunt-for-the-ragya-kangyur/).
+682. [The Treasury of Lives, The Teachings of the Nyingma Tradition (exposición doctrinal tradicional)](https://treasuryoflives.org/bo/foundations/view/8).
+683. [University of Virginia, Mandala, Nyingma Gyubum](https://texts.mandala.library.virginia.edu/book_pubreader/39491).
+684. [84000, Scholar's Room: Old Tantras, Kangyur section](https://scholar.84000.co/article/old-tantras-kangyur-section).
+685. [Buddhist Digital Resource Center, The Nyingma Kama Collections](https://www.bdrc.io/blog/2014/03/12/the-nyingma-kama-collections/).
+686. [Bryan J. Cuevas, The Hidden History of The Tibetan Book of the Dead (Oxford University Press)](https://academic.oup.com/book/50280).
