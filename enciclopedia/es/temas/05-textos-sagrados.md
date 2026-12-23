@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 11761
+palabras: 11816
 fuentes:
   - "https://obnb.uk/p16707532-the-rigveda-the-earliest-religious-poetry-of-india"
   - "https://fid4sa-repository.ub.uni-heidelberg.de/110/1/VedicCanon_1997.pdf"
@@ -675,6 +675,8 @@ fuentes:
   - "https://www.falundafa.org/eng/eng/zfl_2018.html"
   - "https://falundafa.org/eng/eng/zfl_2018_notes.html"
   - "https://falundafa.org/book/eng/pdf/dymf_en.pdf"
+  - "https://plato.stanford.edu/archives/spr2026/entries/madhyamaka/"
+  - "https://polyglotta.uio.no/index.php?page=volume&vid=1124"
 ---
 
 # Textos sagrados del mundo comparados
@@ -1563,6 +1565,10 @@ La asociación laica [[reiyukai|Reiyūkai]] preparó en 1928 el Aokyōkan o volu
 
 El texto principal de [[falun|Falun Gong]], Zhuan Falun, de Li Hongzhi, procede de sus enseñanzas orales difundidas desde 1992 y se publicó en los años noventa. La edición inglesa de 2018 documenta opciones de traducción; las conferencias posteriores y los manuales de ejercicios son fuentes de otras funciones. No pertenece al canon budista antiguo. [660, 661, 662]
 
+## Madhyamaka: tratado, comentario y perfección de la sabiduría
+
+En [[madhyamaka|Madhyamaka]] las MMK de Nāgārjuna (27 capítulos) son un tratado, no un sūtra atribuido directamente al Buda. Su transmisión en sánscrito, chino y tibetano se estudia junto a los comentarios de Buddhapālita, Bhāviveka y Candrakīrti. Los textos Prajñāpāramitā, incluido el Sūtra del Corazón, proporcionan otro registro, escritural y litúrgico, del examen de la vacuidad. [663, 664, 570]
+
 ## Fuentes
 
 - UNESCO. [Tradition of Vedic chanting](https://ich.unesco.org/en/RL/vedic-chanting-00062).
@@ -2312,3 +2318,5 @@ El texto principal de [[falun|Falun Gong]], Zhuan Falun, de Li Hongzhi, procede 
 660. [Li Hongzhi, Zhuan Falun, edición inglesa de 2018 (fuente primaria)](https://www.falundafa.org/eng/eng/zfl_2018.html).
 661. [Falun Dafa, notas a la traducción de Zhuan Falun (2018)](https://falundafa.org/eng/eng/zfl_2018_notes.html).
 662. [Li Hongzhi, Falun Dafa, manual de ejercicios (fuente primaria)](https://falundafa.org/book/eng/pdf/dymf_en.pdf).
+663. [Stanford Encyclopedia of Philosophy, Madhyamaka](https://plato.stanford.edu/archives/spr2026/entries/madhyamaka/).
+664. [Universidad de Oslo, Bibliotheca Polyglotta, Mūlamadhyamakakārikā (edición multilingüe y traducciones)](https://polyglotta.uio.no/index.php?page=volume&vid=1124).

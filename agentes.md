@@ -130,7 +130,7 @@ Antes de retomar una fase, consultar el reparto y las casillas de `enciclopedia/
 
 ### Punto de relevo
 
-**Relevo actual (1.8.131).** Falun Gong (E47.4a) completo; E47 7/12. Siguiente Madhyamaka (E47.4b).
+**Relevo actual (1.8.132).** Madhyamaka (E47.4b) completo; E47 8/12. Siguiente Yogachara (E47.5a).
 
 En la versión 1.7.51 está completa la fase E14, entregas 14.1–14.6. Sus doce entradas se abren desde sus entidades en el árbol. Los seis artículos de 14.4–14.6 tienen entre 5.000 y 5.500 palabras de cuerpo y dos esquemas cada uno. El objetivo de ampliación editorial sigue siendo 10.000 palabras por artículo. El glosario y los cinco temas comparativos de E01 recogen la fase. El índice de la Enciclopedia destaca en negrita los artículos con estado completo a partir de E14.
 
@@ -409,3 +409,5 @@ Relitree 1.8.129. E47.3a completa Huayan con 11.725 palabras de cuerpo, 13 figur
 Relitree 1.8.130. E47.3b completa Kegon con 11.738 palabras de cuerpo, 16 figuras (una reproducción documental acreditada reutilizada y quince esquemas originales) y 26 referencias. Se estudian Shinjō, Rōben, Shōmu, Vairocana y Tōdai-ji, el Avataṃsaka, el ámbito del Dharma, las seis características, Myōe, Gyōnen, Chōgen, Kōkei y Shuni-e. Se conserva 740 como referencia aproximada y no se asigna un censo ni un emblema exclusivo sin evidencia. Revisión acumulativa de E01 (05–10), Budismo, Mahayana, Huayan y Tendai. E47: seis de doce entradas; quedan seis. Siguiente: Falun Gong (E47.4a).
 
 Relitree 1.8.131. E47.4a completa Falun Gong con 11.947 palabras de cuerpo, 19 figuras originales y 35 referencias. Se estudian Li Hongzhi, qigong, Zhuan Falun, Zhen-Shan-Ren, ejercicios, distinción entre doctrina y evidencia clínica, prohibición de 1999, represión, denuncias de extracción forzada de órganos con contraste de fuentes, diáspora, Shen Yun, The Epoch Times y el estado de los datos demográficos. Sin censo contemporáneo independiente ni emblema sin licencia. Revisión acumulativa de E01 (05–10), Budismo, Budismo chino y enlace desde el borrador de Taoísmo. E47: siete de doce entradas; quedan cinco. Siguiente: Madhyamaka (E47.4b).
+
+- **Relitree 1.8.132:** E47.4b completa Madhyamaka con 11.190 palabras de cuerpo, 16 figuras (una fotografía acreditada reutilizada y quince esquemas originales) y 22 referencias. Análisis de Nāgārjuna, las MMK, naturaleza propia, origen dependiente, dos verdades, Āryadeva, Buddhapālita, Bhāviveka, Candrakīrti, Śāntarakṣita, Śāntideva, Sanlun, Sanron y recepción tibetana. Actualización acumulativa de E01 (05–10), Budismo, Mahayana, Budismo chino y Huayan. E47: ocho de doce entradas; quedan cuatro. Siguiente: Yogachara (E47.5a).

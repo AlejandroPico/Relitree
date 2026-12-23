@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 11214
+palabras: 11255
 fuentes:
   - "https://fid4sa-repository.ub.uni-heidelberg.de/110/1/VedicCanon_1997.pdf"
   - "https://vedicheritage.gov.in/introduction/"
@@ -730,6 +730,8 @@ fuentes:
   - "https://www.falundafa.org/eng/eng/zfl_2018.html"
   - "https://www.nccih.nih.gov/health/qigong-what-you-need-to-know"
   - "https://www.hrw.org/report/2002/02/07/dangerous-meditation/chinas-campaign-against-falungong"
+  - "https://plato.stanford.edu/archives/spr2026/entries/madhyamaka/"
+  - "https://plato.stanford.edu/entries/twotruths-india/"
 ---
 
 # Glosario general
@@ -1728,6 +1730,10 @@ Kegonkyō es el nombre japonés del Avataṃsaka; hokkai es el ámbito del Dharm
 
 Qigong designa un conjunto diverso de prácticas de movimiento, respiración y atención. Xinxing es el carácter moral en la doctrina de Li Hongzhi; Zhen, Shan y Ren se traducen como veracidad, compasión y tolerancia. Falun tiene un significado espiritual propio dentro de [[falun|Falun Gong]]. Xie jiao es una categoría de heterodoxia empleada por el Estado chino, no un diagnóstico ni una clasificación científica neutral. [708, 709, 710, 711]
 
+## Madhyamaka y dos verdades
+
+**Svabhāva:** naturaleza propia; en la crítica madhyamaka, existencia independiente de condiciones. **Śūnyatā:** ausencia de tal naturaleza, no aniquilación. **Pratītyasamutpāda:** origen dependiente. **Saṃvṛtisatya y paramārthasatya:** verdad convencional y última; distinción interpretada de diversas maneras. **Prāsaṅgika y Svātantrika:** denominaciones doxográficas tibetanas. Véase [[madhyamaka|Madhyamaka]]. [712, 713]
+
 ## Fuentes
 
 - Relitree. [Guía para agentes y colaboradores](https://github.com/AlejandroPico/Relitree/blob/main/agentes.md).
@@ -2536,3 +2542,5 @@ Qigong designa un conjunto diverso de prácticas de movimiento, respiración y a
 709. [Li Hongzhi, Zhuan Falun, edición inglesa de 2018 (fuente primaria)](https://www.falundafa.org/eng/eng/zfl_2018.html).
 710. [NCCIH, Qigong: What You Need To Know](https://www.nccih.nih.gov/health/qigong-what-you-need-to-know).
 711. [Human Rights Watch, Dangerous Meditation: China's Campaign Against Falungong (2002)](https://www.hrw.org/report/2002/02/07/dangerous-meditation/chinas-campaign-against-falungong).
+712. [Stanford Encyclopedia of Philosophy, Madhyamaka](https://plato.stanford.edu/archives/spr2026/entries/madhyamaka/).
+713. [Stanford Encyclopedia of Philosophy, The Theory of Two Truths in India](https://plato.stanford.edu/entries/twotruths-india/).

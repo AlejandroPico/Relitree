@@ -2336,8 +2336,8 @@
  },
  "madhyamaka": {
   "nombre": "Madhyamaka",
-  "alias": [],
-  "resumen": "Escuela de Nagarjuna: todo fenómeno está vacío de existencia propia."
+  "alias": ["Mādhyamaka", "Camino medio", "Madhyamika", "Sanlun", "Sanron"],
+  "resumen": "Tradición filosófica mahayana asociada a Nāgārjuna: origen dependiente, vacuidad de naturaleza propia, dos verdades y método del camino medio."
  },
  "yogachara": {
   "nombre": "Yogachara",

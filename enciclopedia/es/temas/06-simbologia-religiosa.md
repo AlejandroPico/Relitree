@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 11175
+palabras: 11229
 fuentes:
   - "https://academic.oup.com/book/50014/chapter-abstract/422709244"
   - "https://gretil.sub.uni-goettingen.de/gretil.htm"
@@ -626,6 +626,7 @@ fuentes:
   - "https://www.todaiji.or.jp/en/information/daibutsuden/"
   - "https://www.todaiji.or.jp/en/information/nandaimon/"
   - "https://www.falundafa.org/intro/0-falun.htm"
+  - "https://plato.stanford.edu/archives/spr2026/entries/madhyamaka/"
 ---
 
 # Simbología religiosa comparada
@@ -1480,6 +1481,10 @@ El Daibutsu de Tōdai-ji expresa la devoción a Vairocana en [[kegon|Kegon]]. La
 
 [[falun|Falun Gong]] utiliza una composición que combina motivos budistas wan y taoístas del yin-yang relacionados con su interpretación de la rueda. La fuente confesional identifica el significado que atribuye al emblema. No se confunde el wan asiático histórico con el símbolo nazi ni se toma un gráfico de estudio por un emblema institucional libre. [614]
 
+## Madhyamaka: icono editorial e iconografía de transmisión
+
+El círculo de vacuidad empleado en [[madhyamaka|Madhyamaka]] es un motivo original de Relitree, no un símbolo histórico oficial. Las figuras de Nāgārjuna pueden asociarse a nāga en narrativas e iconografías religiosas. El motivo remite a la transmisión tradicional de la sabiduría, no verifica históricamente esas narraciones ni identifica la vacuidad con un vacío físico. [615]
+
 ## Fuentes
 
 - The Metropolitan Museum of Art. [The Art of South and Southeast Asia: A Resource for Educators](https://resources.metmuseum.org/resources/metpublications/pdf/The_Art_of_South_and_Southeast_Asia_A_Resource_for_Educators.pdf). Apartados de iconografía budista.
@@ -2178,3 +2183,4 @@ El Daibutsu de Tōdai-ji expresa la devoción a Vairocana en [[kegon|Kegon]]. La
 612. [Tōdai-ji, Daibutsu-den](https://www.todaiji.or.jp/en/information/daibutsuden/).
 613. [Tōdai-ji, Nandai-mon](https://www.todaiji.or.jp/en/information/nandaimon/).
 614. [Falun Dafa, explicación institucional del emblema (fuente primaria)](https://www.falundafa.org/intro/0-falun.htm).
+615. [Stanford Encyclopedia of Philosophy, Madhyamaka](https://plato.stanford.edu/archives/spr2026/entries/madhyamaka/).

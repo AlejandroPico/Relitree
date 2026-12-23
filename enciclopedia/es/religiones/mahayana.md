@@ -1,7 +1,7 @@
 ---
 estado: completo
 fase: E45
-palabras: 11273
+palabras: 11330
 ficha_resumen: {"Ámbito":"India histórica, Asia oriental, Himalaya y redes internacionales","Cronología":"Documentación desde los primeros siglos de nuestra era","Tipo":"Familia de tradiciones budistas","Ideal":"Camino del bodhisattva y aspiración a la budeidad","Textos":"Sutras mahayana, tratados y comentarios","Filosofías":"Madhyamaka, Yogācāra y desarrollos regionales","Demografía":"Sin recuento universal desglosado por escuela"}
 fuentes:
   - "https://doi.org/10.1093/obo/9780195393521-0145"
@@ -67,6 +67,7 @@ fuentes:
   - "https://doi.org/10.1093/obo/9780195393521-0253"
   - "https://www.encyclopediaofbuddhism.org/wiki/Kegon"
   - "https://buddhiststudies.stanford.edu/publications/shingon-refractions-myoe-and-mantra-light"
+  - "https://plato.stanford.edu/archives/spr2026/entries/madhyamaka/"
 ---
 # Budismo mahayana
 
@@ -541,6 +542,10 @@ La reinterpretación medieval japonesa del Loto en [[nichiren|Nichiren]] privile
 
 En la tradición japonesa [[kegon|Kegon]], el Avataṃsaka, las perspectivas del ámbito del Dharma y la clasificación de las enseñanzas de Huayan se desarrollaron en diálogo con otras escuelas de Nara. La recepción de rituales esotéricos por Myōe muestra que la identidad doctrinal de una tradición y la amplitud de su repertorio práctico no son necesariamente idénticas. [62, 63]
 
+## Madhyamaka: vacuidad, comentario y método
+
+[[madhyamaka|Madhyamaka]] desarrolla una crítica de la existencia propia compatible con la eficacia convencional. Las MMK de Nāgārjuna, el itinerario de Candrakīrti y las estrofas de Śāntideva vinculan razonamiento y camino del bodhisattva. Los métodos y la interpretación de las dos verdades suscitaron importantes debates indios y tibetanos; no son una doctrina uniforme sobre la inexistencia del mundo. [64]
+
 ## Fuentes
 
 1. [David Drewes, Early Mahayana, Oxford Bibliographies in Buddhism](https://doi.org/10.1093/obo/9780195393521-0145).
@@ -660,3 +665,4 @@ En la tradición japonesa [[kegon|Kegon]], el Avataṃsaka, las perspectivas del
 61. [Oxford Bibliographies, Avataṃsaka Sutra](https://doi.org/10.1093/obo/9780195393521-0253).
 62. [Encyclopedia of Buddhism, Kegon](https://www.encyclopediaofbuddhism.org/wiki/Kegon).
 63. [Mark Unno, Shingon Refractions: Myōe and the Mantra of Light (2004)](https://buddhiststudies.stanford.edu/publications/shingon-refractions-myoe-and-mantra-light).
+64. [Stanford Encyclopedia of Philosophy, Madhyamaka](https://plato.stanford.edu/archives/spr2026/entries/madhyamaka/).

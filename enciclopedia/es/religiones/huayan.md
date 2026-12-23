@@ -1,7 +1,7 @@
 ---
 estado: completo
 fase: E47
-palabras: 11798
+palabras: 11846
 ficha_resumen: {"Ámbito":"China; transmisión a Corea y Japón","Cronología":"Hacia 600 (referencia aproximada), sistematización durante los Tang","Maestros":"Dushun, Zhiyan, Fazang, Chengguan y Zongmi; Li Tongxuan y Uisang","Tipo":"Escuela exegética y contemplativa del Mahāyāna","Textos":"Avataṃsaka (Huayan jing), Daśabhūmika, Gaṇḍavyūha y tratados de los maestros","Doctrina":"Originación dependiente, interpenetración sin obstáculos, cuatro ámbitos del Dharma, vehículo único","Práctica":"Estudio, contemplación, votos de Samantabhadra, recitación y ofrendas","Demografía":"No determinada de manera independiente"}
 fuentes:
   - "https://plato.stanford.edu/entries/buddhism-huayan/"
@@ -33,6 +33,7 @@ fuentes:
   - "https://www.encyclopediaofbuddhism.org/wiki/Kegon"
   - "https://cir.nii.ac.jp/crid/1390852252713688320"
   - "https://buddhiststudies.stanford.edu/publications/shingon-refractions-myoe-and-mantra-light"
+  - "https://plato.stanford.edu/archives/spr2026/entries/madhyamaka/"
 ---
 # Huayan
 
@@ -384,6 +385,10 @@ El interés de Huayan para una enciclopedia comparada reside en tres planos que 
 
 La recepción naraense del Avataṃsaka tuvo cauces chinos y coreanos. Shinjō y Rōben se sitúan en torno a 736–740 y se distinguen del acto de consagración del Gran Buda en 752. La continuidad posterior de Tōdai-ji, los cuadros comparativos de Gyōnen y la actividad de Myōe permiten observar la adaptación japonesa. Véase [[kegon|Kegon]], donde se describen las épocas de reconstrucción, la práctica ritual de Shuni-e y el contexto de las cinco enseñanzas. [27, 18, 28, 29]
 
+## Huayan y Madhyamaka: comparación de tradiciones
+
+La reflexión huayan sobre originación dependiente e interpenetración se relaciona con temas mahayana también tratados por [[madhyamaka|Madhyamaka]]. No debe confundirse la exposición de los cuatro ámbitos del Dharma y las lecturas del Avataṃsaka con la investigación de las MMK ni deducir una identidad escolar de un vocabulario compartido. [30]
+
 ## Fuentes
 
 1. [Stanford Encyclopedia of Philosophy, Huayan Buddhism](https://plato.stanford.edu/entries/buddhism-huayan/).
@@ -415,3 +420,4 @@ La recepción naraense del Avataṃsaka tuvo cauces chinos y coreanos. Shinjō y
 27. [Encyclopedia of Buddhism, Kegon](https://www.encyclopediaofbuddhism.org/wiki/Kegon).
 28. [Japanese Association of Indian and Buddhist Studies, estudio del Kegon gokyō kenjōshō de Gyōnen](https://cir.nii.ac.jp/crid/1390852252713688320).
 29. [Mark Unno, Shingon Refractions: Myōe and the Mantra of Light (2004)](https://buddhiststudies.stanford.edu/publications/shingon-refractions-myoe-and-mantra-light).
+30. [Stanford Encyclopedia of Philosophy, Madhyamaka](https://plato.stanford.edu/archives/spr2026/entries/madhyamaka/).

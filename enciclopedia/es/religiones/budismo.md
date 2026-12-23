@@ -1,7 +1,7 @@
 ---
 estado: completo
 fase: E42
-palabras: 19129
+palabras: 19195
 titulo_indice: Budismo
 ficha_resumen: {"Cronología":"Desde aproximadamente 450 a. C.; actividad de Gautama","Origen":"Norte del subcontinente indio; medio shramánico","Enseñanzas":"Cuatro nobles verdades, sendero óctuple, karma, no-yo y liberación","Textos":"Canon pali, colecciones chinas y tibetanas, sutras y tratados","Tradiciones":"Theravada, mahayana y vajrayana; linajes y escuelas diversos","Comunidades":"Sangha monástica y laica; redes internacionales","Población":"324 millones de afiliados estimados en 2020 (Pew, 2025)"}
 fuentes:
@@ -143,6 +143,7 @@ fuentes:
   - "https://www.todaiji.or.jp/en/history/"
   - "https://academic.oup.com/book/36117"
   - "https://doi.org/10.1093/acrefore/9780199340378.013.677"
+  - "https://plato.stanford.edu/archives/spr2026/entries/madhyamaka/"
 ---
 
 # Budismo
@@ -923,6 +924,10 @@ La tradición [[kegon|Kegon]] se vincula al Huayan continental y a las enseñanz
 
 [[falun|Falun Gong]], difundido por Li Hongzhi desde 1992, utiliza elementos del lenguaje budista y taoísta en una vía moderna de cultivo que surgió durante la expansión del qigong. Se distingue de las escuelas históricas y no se presenta como un linaje monástico budista documentado. La pertenencia religiosa y las responsabilidades de personas e instituciones vinculadas deben examinarse por separado. [137, 138]
 
+## Madhyamaka y la dependencia como crítica de naturaleza propia
+
+La [[madhyamaka|escuela Madhyamaka]], vinculada a Nāgārjuna (ca. 150–250), examina las consecuencias de atribuir a los factores de la experiencia existencia intrínseca. Las cuatro nobles verdades y el camino se consideran inteligibles en virtud del carácter condicionado de los fenómenos; vacuidad no significa inexistencia convencional. Esta corriente se desarrolló en el contexto de la perfección de la sabiduría y de debates indios con tradiciones de Abhidharma. [139]
+
 ## Fuentes
 
 1. [Rupert Gethin, The Foundations of Buddhism (Oxford, 1998), referencia bibliográfica Stanford](https://buddhiststudies.stanford.edu/book-3).
@@ -1127,3 +1132,4 @@ La tradición [[kegon|Kegon]] se vincula al Huayan continental y a las enseñanz
 136. [Tōdai-ji, historia institucional](https://www.todaiji.or.jp/en/history/).
 137. [David Ownby, Falun Gong and the Future of China (Oxford University Press, 2008)](https://academic.oup.com/book/36117).
 138. [James Lewis y Huang Chao, Falun Gong: Origins, Growth, Conflict (Oxford Research Encyclopedia of Religion, 2020)](https://doi.org/10.1093/acrefore/9780199340378.013.677).
+139. [Stanford Encyclopedia of Philosophy, Madhyamaka](https://plato.stanford.edu/archives/spr2026/entries/madhyamaka/).

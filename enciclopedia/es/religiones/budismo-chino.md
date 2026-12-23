@@ -1,7 +1,7 @@
 ---
 estado: completo
 fase: E45
-palabras: 10756
+palabras: 10814
 ficha_resumen: {"Ámbito":"China y redes culturales siníticas e internacionales","Cronología":"Traducciones documentadas desde el siglo II","Tipo":"Familia de tradiciones budistas predominantemente mahayana","Escuelas":"Tiantai, Huayan, Sanlun, Faxiang, Chan, Tierra Pura y otras","Textos":"Canon budista chino, sutras, vinayas y tratados","Patrimonio":"Mogao, Yungang, Longmen y montañas sagradas","Demografía":"Medidas de identificación y creencia diferenciadas"}
 fuentes:
   - "https://doi.org/10.1093/obo/9780199920082-0166"
@@ -54,6 +54,9 @@ fuentes:
   - "https://academic.oup.com/book/36117"
   - "https://doi.org/10.1093/acrefore/9780199340378.013.677"
   - "https://www.hrw.org/report/2002/02/07/dangerous-meditation/chinas-campaign-against-falungong"
+  - "https://plato.stanford.edu/archives/spr2026/entries/madhyamaka/"
+  - "https://www.mdpi.com/2077-1444/14/10/1221"
+  - "https://www.rep.routledge.com/articles/overview/buddhist-philosophy-chinese/v-1/sections/indian-transplants-madhyamaka-and-icchantikas"
 ---
 # Budismo chino
 
@@ -483,6 +486,10 @@ La figura de Khương Tăng Hội, activo en el siglo III, ilustra la circulaci�
 
 [[falun|Falun Gong]] apareció públicamente en China en 1992 en el contexto del auge del qigong. Utiliza motivos y términos budistas y taoístas, pero sus escritos corresponden al maestro moderno Li Hongzhi y no a una ordenación o escisión monástica documentada. La prohibición de 1999 y la represión posterior se estudian en su propia ficha; la clasificación del nuevo movimiento no se identifica con el rótulo estatal de heterodoxia. [48, 49, 50]
 
+## Sanlun y la recepción china de Madhyamaka
+
+Las traducciones vinculadas a Kumārajīva transmitieron el Zhōnglùn, el Shí'èr mén lùn y el Bǎilùn. El linaje de los tres tratados, asociado posteriormente a Jízàng (549–623), articuló la crítica de los extremos y las dos verdades. [[madhyamaka|Madhyamaka]] documenta esta recepción, la tradición japonesa Sanron y la necesidad de distinguir el corpus chino de las clasificaciones indo-tibetanas posteriores. [51, 52, 53]
+
 ## Fuentes
 
 1. [Christoph Anderl, Bart Dessein y Ann Heirman, Buddhism, Oxford Bibliographies in Chinese Studies](https://doi.org/10.1093/obo/9780199920082-0166).
@@ -581,3 +588,6 @@ La figura de Khương Tăng Hội, activo en el siglo III, ilustra la circulaci�
 48. [David Ownby, Falun Gong and the Future of China (Oxford University Press, 2008)](https://academic.oup.com/book/36117).
 49. [James Lewis y Huang Chao, Falun Gong: Origins, Growth, Conflict (Oxford Research Encyclopedia of Religion, 2020)](https://doi.org/10.1093/acrefore/9780199340378.013.677).
 50. [Human Rights Watch, Dangerous Meditation: China's Campaign Against Falungong (2002)](https://www.hrw.org/report/2002/02/07/dangerous-meditation/chinas-campaign-against-falungong).
+51. [Stanford Encyclopedia of Philosophy, Madhyamaka](https://plato.stanford.edu/archives/spr2026/entries/madhyamaka/).
+52. [Religions, estudio histórico sobre la transmisión temprana de Sanlun](https://www.mdpi.com/2077-1444/14/10/1221).
+53. [Routledge Encyclopedia of Philosophy, Indian Transplants: Madhyamaka and Icchantikas](https://www.rep.routledge.com/articles/overview/buddhist-philosophy-chinese/v-1/sections/indian-transplants-madhyamaka-and-icchantikas).

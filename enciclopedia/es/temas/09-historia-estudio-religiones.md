@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 11361
+palabras: 11420
 fuentes:
   - "https://fid4sa-repository.ub.uni-heidelberg.de/110/1/VedicCanon_1997.pdf"
   - "https://ich.unesco.org/en/RL/vedic-chanting-00062"
@@ -787,6 +787,10 @@ fuentes:
   - "https://www.hrw.org/report/2002/02/07/dangerous-meditation/chinas-campaign-against-falungong"
   - "https://www.amnesty.org/en/latest/news/2023/06/right-to-peaceful-protest-in-china-on-tiananmen-anniversary/"
   - "https://freedomhouse.org/report/2017/battle-china-spirit-falun-gong-religious-freedom"
+  - "https://plato.stanford.edu/archives/spr2026/entries/madhyamaka/"
+  - "https://www.mdpi.com/2077-1444/14/10/1221"
+  - "https://plato.stanford.edu/entries/tsongkhapa/"
+  - "https://plato.stanford.edu/entries/gorampa/"
 ---
 
 # Historia del estudio de las religiones
@@ -1654,6 +1658,10 @@ La recepción por Shinjō y Rōben hacia 736–740, la consagración de 752, la 
 ### Falun Gong: qigong, represión y documentación contemporánea
 
 David Ownby (2003 y 2008) relaciona [[falun|Falun Gong]] con la historia cultural del qigong y las tradiciones populares de salvación. Los informes independientes de Human Rights Watch (2002), Amnistía y Freedom House estudian la prohibición de 1999 y las violaciones de derechos. Deben diferenciarse la autodescripción, los pronunciamientos oficiales, los documentos judiciales, las alegaciones y el alcance de estudios médicos independientes. [766, 767, 768, 769, 770]
+
+## Madhyamaka: estratos de la historia intelectual
+
+La biografía de Nāgārjuna, activo aproximadamente entre los siglos II y III, no debe confundirse con su hagiografía. El análisis de manuscritos, traducciones y comentarios distingue los autores indios de las categorías doxográficas tibetanas posteriores, como Prāsaṅgika y Svātantrika. [[madhyamaka|La ficha extensa]] compara también la recepción de los tres tratados en China y Japón y el debate entre interpretaciones. [771, 772, 773, 774]
 
 ## Fuentes
 
@@ -2527,3 +2535,7 @@ David Ownby (2003 y 2008) relaciona [[falun|Falun Gong]] con la historia cultura
 768. [Human Rights Watch, Dangerous Meditation: China's Campaign Against Falungong (2002)](https://www.hrw.org/report/2002/02/07/dangerous-meditation/chinas-campaign-against-falungong).
 769. [Amnistía Internacional, The hidden history of China’s protest movement (2023)](https://www.amnesty.org/en/latest/news/2023/06/right-to-peaceful-protest-in-china-on-tiananmen-anniversary/).
 770. [Freedom House, The Battle for China's Spirit: Falun Gong (2017)](https://freedomhouse.org/report/2017/battle-china-spirit-falun-gong-religious-freedom).
+771. [Stanford Encyclopedia of Philosophy, Madhyamaka](https://plato.stanford.edu/archives/spr2026/entries/madhyamaka/).
+772. [Religions, estudio histórico sobre la transmisión temprana de Sanlun](https://www.mdpi.com/2077-1444/14/10/1221).
+773. [Stanford Encyclopedia of Philosophy, Tsongkhapa](https://plato.stanford.edu/entries/tsongkhapa/).
+774. [Stanford Encyclopedia of Philosophy, Gorampa](https://plato.stanford.edu/entries/gorampa/).

@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 10654
+palabras: 10700
 fuentes:
   - "https://books.google.com/books?vid=ISBN0521438780"
   - "https://academic.oup.com/book/36659"
@@ -552,6 +552,7 @@ fuentes:
   - "https://www.todaiji.or.jp/en/annual/event/shunie/"
   - "https://jp.faluninfo.net/may13"
   - "https://www.hrw.org/report/2002/02/07/dangerous-meditation/chinas-campaign-against-falungong"
+  - "https://plato.stanford.edu/archives/spr2026/entries/madhyamaka/"
 ---
 
 # Calendarios y festividades del mundo
@@ -1414,6 +1415,10 @@ El Shuni-e, que Tōdai-ji remonta a Jitchū en 752, se celebra actualmente en ma
 
 El movimiento [[falun|Falun Gong]] conmemora el 13 de mayo como Día Mundial de Falun Dafa, ligado a su presentación pública en 1992. El 20 de julio recuerda la prohibición y la represión de 1999; el 25 de abril, la concentración del mismo año. Son fechas gregorianas de memoria del movimiento, no un calendario de festividades budistas compartido. [540, 541]
 
+## Madhyamaka y calendarios compartidos
+
+[[madhyamaka|Madhyamaka]] carece de calendario festival propio universal: sus textos se estudian o recitan en contextos mahayana y tibetanos con calendarios, conmemoraciones y liturgias de cada región. Una recitación del Sūtra del Corazón no identifica por sí sola el método madhyamaka de interpretación adoptado por la comunidad. [542]
+
 ## Fuentes
 
 - U.S. Naval Observatory. [Introduction to Calendars](https://aa.usno.navy.mil/faq/calendars).
@@ -2022,3 +2027,4 @@ El movimiento [[falun|Falun Gong]] conmemora el 13 de mayo como Día Mundial de 
 539. [Tōdai-ji, Shuni-e](https://www.todaiji.or.jp/en/annual/event/shunie/).
 540. [Falun Dafa Information Center, día de Falun Dafa (fuente del movimiento)](https://jp.faluninfo.net/may13).
 541. [Human Rights Watch, Dangerous Meditation: China's Campaign Against Falungong (2002)](https://www.hrw.org/report/2002/02/07/dangerous-meditation/chinas-campaign-against-falungong).
+542. [Stanford Encyclopedia of Philosophy, Madhyamaka](https://plato.stanford.edu/archives/spr2026/entries/madhyamaka/).
