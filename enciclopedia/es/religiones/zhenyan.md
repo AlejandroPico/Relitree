@@ -1,7 +1,7 @@
 ---
 estado: completo
 fase: E47
-palabras: 10279
+palabras: 10338
 ficha_resumen: {"Ámbito":"China Tang; redes de India, Sri Lanka, Asia central y Japón","Cronología":"716–ca. 900 como referencia al episodio Tang; pervivencias posteriores","Tipo":"Tradiciones esotéricas del budismo Mahayana","Maestros":"Śubhakarasiṃha, Yixing, Vajrabodhi, Amoghavajra y Huiguo","Textos":"Dà rì jīng (T.848), textos Jin'gangding (T.865), Susiddhikara (T.893)","Doctrina":"Mahāvairocana, mantra, maṇḍalas y tres dimensiones de actividad","Prácticas":"Consagración, traducción, ritos de culto y protección","Demografía":"Sin censo mundial independiente"}
 fuentes:
   - "https://academic.oup.com/reference/62340/reference-article-abstract/554136224"
@@ -24,6 +24,7 @@ fuentes:
   - "https://commons.wikimedia.org/wiki/File:Mural_of_Buddha_in_Mogao_Caves%2C_Dunhuang.jpg"
   - "https://cup.columbia.edu/book/indian-esoteric-buddhism/9780231126182/"
   - "https://academic.oup.com/book/51700"
+  - "https://academic.oup.com/edited-volume/62249/chapter-abstract/551447947"
 ---
 # Budismo esotérico chino
 
@@ -422,6 +423,10 @@ En el árbol se conserva la referencia histórica 716–900 como convención par
 
 El lector puede consultar los estudios de [[tema:textos-sagrados|Textos sagrados]], [[tema:simbologia-religiosa|Simbología religiosa]] y el [[tema:glosario-general|Glosario general]] para comprender las equivalencias de términos y las diferencias entre tradiciones. El budismo esotérico chino no constituye un simple paso intermedio entre dos religiones nacionales. Fue una actividad intelectual, ritual e institucional situada en redes de traducción y patronazgo propias. Su historia contribuyó decisivamente al desarrollo del esoterismo de Asia oriental y muestra cómo los textos y prácticas pueden sobrevivir, transformarse y adquirir identificaciones nuevas incluso cuando las redes institucionales de un periodo dejan de existir en su forma anterior.
 
+## Recepción japonesa: Shingon y sus desarrollos
+
+[[shingon|Shingon]], lectura japonesa de 真言, recibe materiales de Huiguo a través de Kūkai y los reelabora en los escritos e instituciones japonesas posteriores a 806. La continuidad de los textos y consagraciones de los dos ámbitos no implica que toda la organización de Shingon haya existido en China Tang ni que la tradición china desapareciera al trasladarse a Japón. [12, 7, 21]
+
 ## Fuentes
 
 1. [Oxford Bibliographies, Esoteric Buddhism in China (Zhenyan and Mijiao)](https://academic.oup.com/reference/62340/reference-article-abstract/554136224).
@@ -444,3 +449,4 @@ El lector puede consultar los estudios de [[tema:textos-sagrados|Textos sagrados
 18. [Metropolitan Museum of Art, pintura de Mogao, dominio público (Wikimedia Commons)](https://commons.wikimedia.org/wiki/File:Mural_of_Buddha_in_Mogao_Caves%2C_Dunhuang.jpg).
 19. [Ronald M. Davidson, Indian Esoteric Buddhism (Columbia University Press)](https://cup.columbia.edu/book/indian-esoteric-buddhism/9780231126182/).
 20. [David B. Gray, The Buddhist Tantras: A Guide (Oxford University Press)](https://academic.oup.com/book/51700).
+21. [Oxford Research Encyclopedia of Religion, Tantric Buddhism in Japan: Shingon, Tendai, and the Esotericization of Japanese Buddhisms](https://academic.oup.com/edited-volume/62249/chapter-abstract/551447947).

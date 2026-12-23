@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 11361
+palabras: 11396
 fuentes:
   - "https://fid4sa-repository.ub.uni-heidelberg.de/110/1/VedicCanon_1997.pdf"
   - "https://vedicheritage.gov.in/introduction/"
@@ -741,6 +741,9 @@ fuentes:
   - "https://academic.oup.com/reference/62340/reference-article-abstract/554136224"
   - "https://www.degruyterbrill.com/document/isbn/9789004204010/html"
   - "https://www.bdkamerica.org/product/the-vairocanabhisambodhi-sutra/"
+  - "https://plato.stanford.edu/entries/kukai/"
+  - "https://www.bdkamerica.org/product/shingon-texts/"
+  - "https://www.koyasan.or.jp/en/experience/"
 ---
 
 # Glosario general
@@ -1755,6 +1758,10 @@ Qigong designa un conjunto diverso de prácticas de movimiento, respiración y a
 
 **Zhēnyán (真言):** palabra verdadera, mantra. **Mìjiào (密教):** enseñanza esotérica. **Guàndǐng (灌頂):** iniciación o consagración. **Dà rì jīng:** texto de Mahāvairocana. **Jin'gangding:** familia de textos de la cumbre vajra. Véase [[zhenyan|Zhenyan]]. [720, 721, 722]
 
+## Shingon: glosario doctrinal
+
+**Dainichi Nyorai:** Mahāvairocana. **Rokudai:** seis grandes elementos. **Shiman:** cuatro maṇḍalas. **Sanmitsu:** tres misterios. **Sokushin jōbutsu:** despertar en este propio cuerpo. **Kanjō:** consagración. **Goma:** ofrenda ritual de fuego. **Ajikan:** contemplación de la letra A. Véase [[shingon|Shingon]]. [723, 724, 725]
+
 ## Fuentes
 
 - Relitree. [Guía para agentes y colaboradores](https://github.com/AlejandroPico/Relitree/blob/main/agentes.md).
@@ -2574,3 +2581,6 @@ Qigong designa un conjunto diverso de prácticas de movimiento, respiración y a
 720. [Oxford Bibliographies, Esoteric Buddhism in China (Zhenyan and Mijiao)](https://academic.oup.com/reference/62340/reference-article-abstract/554136224).
 721. [Charles D. Orzech, Henrik H. Sørensen y Richard K. Payne (eds.), Esoteric Buddhism and the Tantras in East Asia (Brill)](https://www.degruyterbrill.com/document/isbn/9789004204010/html).
 722. [BDK America, The Vairocanābhisaṃbodhi Sutra (traducción del texto chino, fuente primaria)](https://www.bdkamerica.org/product/the-vairocanabhisambodhi-sutra/).
+723. [Stanford Encyclopedia of Philosophy, Kūkai](https://plato.stanford.edu/entries/kukai/).
+724. [BDK America, Shingon Texts (traducciones de obras doctrinales primarias)](https://www.bdkamerica.org/product/shingon-texts/).
+725. [Kōyasan Shingon Sect, Experience (fuente institucional sobre experiencias rituales)](https://www.koyasan.or.jp/en/experience/).

@@ -1,7 +1,7 @@
 ---
 estado: completo
 fase: E46
-palabras: 10416
+palabras: 10467
 ficha_resumen: {"Ámbito":"Japón y comunidades internacionales","Cronología":"806: reconocimiento escolar; 822: aprobación de la ordenación Mahāyāna","Fundador":"Saichō (766/767–822)","Tipo":"Escuela budista Mahāyāna","Textos":"Sutra del Loto, comentarios Tiantai, tratados Tendai","Doctrina":"Vehículo Único, preceptos del bodhisattva, Taimitsu y shikan","Patrimonio":"Enryaku-ji, monte Hiei; Mii-dera; Kan’ei-ji","Ramas históricas":"Sanmon y Jimon","Demografía":"Sin recuento mundial compatible"}
 fuentes:
   - "https://www.tendai.or.jp/english/"
@@ -34,6 +34,7 @@ fuentes:
   - "https://press.princeton.edu/books/paperback/9780691612492/lay-buddhism-in-contemporary-japan"
   - "https://www.encyclopediaofbuddhism.org/wiki/Kegon"
   - "https://academic.oup.com/edited-volume/62249/chapter-abstract/551447947"
+  - "https://plato.stanford.edu/entries/kukai/"
 ---
 # Tendai
 
@@ -437,6 +438,10 @@ Aunque [[reiyukai|Reiyūkai]] recibe la escritura que ocupó un lugar central en
 
 La centralidad del Sutra del Loto en Tendai y del Avataṃsaka en [[kegon|Kegon]] orienta sus respectivas clasificaciones de enseñanzas. El intercambio de prácticas esotéricas en Japón durante Heian y Kamakura advierte contra la idea de que los estudios y las prácticas de una comunidad se excluyeran necesariamente por pertenecer a distintas escuelas. [29, 30]
 
+## Shingon y Taimitsu: dos recepciones esotéricas
+
+[[shingon|Shingon]] y Tendai conservan enseñanzas esotéricas recibidas en redes chinas; Tōmitsu y Taimitsu distinguen tradiciones de transmisión japonesas. Kūkai, Saichō, Ennin y Enchin participaron en itinerarios diferentes. La clasificación de los diez estados de la mente de Kūkai no es una descripción neutral de la recepción Tendai del Sūtra del Loto. [31, 30]
+
 ## Fuentes
 
 1. [Tendai-shū, Dengyō Daishi’s Life and Teaching](https://www.tendai.or.jp/english/).
@@ -469,3 +474,4 @@ La centralidad del Sutra del Loto en Tendai y del Avataṃsaka en [[kegon|Kegon]
 28. [Helen Hardacre, Lay Buddhism in Contemporary Japan: Reiyūkai Kyōdan, Princeton University Press](https://press.princeton.edu/books/paperback/9780691612492/lay-buddhism-in-contemporary-japan).
 29. [Encyclopedia of Buddhism, Kegon](https://www.encyclopediaofbuddhism.org/wiki/Kegon).
 30. [Oxford Research Encyclopedia of Religion, Tantric Buddhism in Japan](https://academic.oup.com/edited-volume/62249/chapter-abstract/551447947).
+31. [Stanford Encyclopedia of Philosophy, Kūkai](https://plato.stanford.edu/entries/kukai/).

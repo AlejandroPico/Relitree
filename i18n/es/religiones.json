@@ -1345,8 +1345,8 @@
  },
  "shingon": {
   "nombre": "Shingon",
-  "alias": [],
-  "resumen": "Budismo esotérico japonés fundado por Kūkai."
+  "alias": ["Shingon-shū","Shingon shu","Shingon Buddhism","Tōmitsu","Budismo esotérico japonés de la palabra verdadera"],
+  "resumen": "Tradición esotérica japonesa del Mahayana vinculada a Kūkai y su transmisión desde China (806): Dainichi Nyorai, tres misterios, dos mandalas y despertar en este propio cuerpo."
  },
  "shinto": {
   "nombre": "Sintoísmo",

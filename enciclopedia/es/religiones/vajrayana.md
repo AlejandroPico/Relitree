@@ -1,7 +1,7 @@
 ---
 estado: completo
 fase: E47
-palabras: 10591
+palabras: 10647
 ficha_resumen: {"Ámbito":"India histórica; Himalaya, Asia oriental y redes internacionales","Cronología":"Desde ca. 600; sistemas indios de los siglos VII–XII","Tipo":"Familia de tradiciones esotéricas del Mahayana","Textos":"Mahāvairocanābhisaṃbodhi, Sarvatathāgatatattvasaṃgraha, Guhyasamāja, Hevajra, Cakrasaṃvara y Kālacakra","Doctrina":"Bodhicitta, vacuidad, integración de cuerpo, palabra y mente","Prácticas":"Iniciación, mantra, mudrā, maṇḍala y contemplación","Demografía":"Sin censo mundial independiente"}
 fuentes:
   - "https://cup.columbia.edu/book/indian-esoteric-buddhism/9780231126182/"
@@ -30,6 +30,8 @@ fuentes:
   - "https://commons.wikimedia.org/wiki/File:Vajra_symbol.svg"
   - "https://cup.columbia.edu/book/chinese-esoteric-buddhism/9780231194082/"
   - "https://www.degruyterbrill.com/document/isbn/9789004204010/html"
+  - "https://academic.oup.com/edited-volume/62249/chapter-abstract/551447947"
+  - "https://www.koyasan.or.jp/en/shingonshu/"
 ---
 # Budismo vajrayana
 
@@ -427,6 +429,10 @@ La distinción entre tipos de fuentes también orienta las preguntas que un lect
 
 [[zhenyan|Zhenyan]] transmite materiales de Mahāvairocana, la cumbre del vajra y Susiddhikara en China. Las redes de patronazgo, consagración y traducción de los Tang variaron tras las restricciones de 845. Las dos grandes familias de materiales tuvieron una recepción específica en Japón, mientras textos y prácticas continuaron también en China en otros ámbitos. [17, 25, 26]
 
+## Shingon: especificidad de la recepción japonesa
+
+[[shingon|Shingon]] articula los dos ámbitos de matriz y vajra, los seis elementos, los cuatro maṇḍalas y los tres misterios sobre la base de las transmisiones Tang recibidas por Kūkai. No debe hacerse corresponder automáticamente su corpus y su jerarquía con las taxonomías de los tantras tibetanos. Tō-ji, Kōyasan y las ramas posteriores ofrecen ambientes institucionales diversos. [18, 27, 28]
+
 ## Fuentes
 
 1. [Ronald M. Davidson, Indian Esoteric Buddhism (Columbia University Press)](https://cup.columbia.edu/book/indian-esoteric-buddhism/9780231126182/).
@@ -455,3 +461,5 @@ La distinción entre tipos de fuentes también orienta las preguntas que un lect
 24. [Christopher J. Fynn, Vajra symbol (CC BY-SA 4.0)](https://commons.wikimedia.org/wiki/File:Vajra_symbol.svg).
 25. [Geoffrey C. Goble, Chinese Esoteric Buddhism: Amoghavajra, the Ruling Elite, and the Emergence of a Tradition (Columbia University Press)](https://cup.columbia.edu/book/chinese-esoteric-buddhism/9780231194082/).
 26. [Charles D. Orzech, Henrik H. Sørensen y Richard K. Payne (eds.), Esoteric Buddhism and the Tantras in East Asia (Brill)](https://www.degruyterbrill.com/document/isbn/9789004204010/html).
+27. [Oxford Research Encyclopedia of Religion, Tantric Buddhism in Japan: Shingon, Tendai, and the Esotericization of Japanese Buddhisms](https://academic.oup.com/edited-volume/62249/chapter-abstract/551447947).
+28. [Kōyasan Shingon Sect, What is the Koyasan Shingon Sect? (fuente institucional)](https://www.koyasan.or.jp/en/shingonshu/).

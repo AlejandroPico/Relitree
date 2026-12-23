@@ -130,7 +130,7 @@ Antes de retomar una fase, consultar el reparto y las casillas de `enciclopedia/
 
 ### Punto de relevo
 
-**Relevo actual (1.8.135).** Budismo esotérico chino (E47.6a) completo; E47 11/12. Siguiente Shingon (E47.6b).
+**Relevo actual (1.8.136).** Shingon (E47.6b) completo; E47 12/12, fase cerrada. Siguiente E48: Budismo tibetano (`tibetano`).
 
 En la versión 1.7.51 está completa la fase E14, entregas 14.1–14.6. Sus doce entradas se abren desde sus entidades en el árbol. Los seis artículos de 14.4–14.6 tienen entre 5.000 y 5.500 palabras de cuerpo y dos esquemas cada uno. El objetivo de ampliación editorial sigue siendo 10.000 palabras por artículo. El glosario y los cinco temas comparativos de E01 recogen la fase. El índice de la Enciclopedia destaca en negrita los artículos con estado completo a partir de E14.
 
@@ -417,3 +417,5 @@ Relitree 1.8.131. E47.4a completa Falun Gong con 11.947 palabras de cuerpo, 19 f
 - **Relitree 1.8.134:** E47.5b completa Budismo vajrayana con 10.539 palabras de cuerpo, 22 figuras (3 reproducciones acreditadas reutilizadas y 19 esquemas originales) y 24 referencias. Historia india, corpus y taxonomías, iniciación y linaje, mantra, mandala, yoga de la deidad, Tíbet, Nepal, Mongolia y Asia oriental; distinción entre creencias, documentación y fisiología. Actualización acumulativa de E01 (05–10) y budismo, mahayana, budismo-chino. E47: diez de doce entradas; quedan dos. Siguiente: Budismo esotérico chino (E47.6a).
 
 - **Relitree 1.8.135:** E47.6a completa Budismo esotérico chino con 10.279 palabras de cuerpo, 23 figuras (1 reproducciones acreditadas reutilizadas y 22 esquemas originales) y 20 referencias. Estudio de los maestros Tang, textos T.848, T.865 y T.893, patronazgo imperial, dos ámbitos, Dunhuang, Huiguo, Japón, restricciones de 845 y continuidades posteriores; 900 es convención del episodio Tang, no extinción del esoterismo. Actualización acumulativa de E01 (05–10) y budismo, mahayana, budismo-chino, vajrayana, huayan. E47: once de doce entradas; queda una. Siguiente: Shingon (E47.6b).
+
+- **Relitree 1.8.136:** E47.6b completa Shingon con 10.415 palabras de cuerpo, 23 figuras (1 reproducciones acreditadas reutilizadas y 22 esquemas originales) y 27 referencias. Biografía y escritos de Kūkai, transmisión Tang, Kōyasan, Tō-ji, seis elementos, cuatro maṇḍalas, tres misterios, despertar en este cuerpo, diez moradas, rituales, Kakuban, ramas y Shikoku; sin censo agregado. Actualización acumulativa de E01 (05–10) y budismo, mahayana, vajrayana, zhenyan, tendai, kegon. E47 cerrada: doce de doce entradas. Siguiente fase E48: Budismo tibetano (`tibetano`).

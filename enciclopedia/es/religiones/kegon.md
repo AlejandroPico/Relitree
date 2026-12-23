@@ -1,7 +1,7 @@
 ---
 estado: completo
 fase: E47
-palabras: 11794
+palabras: 11845
 ficha_resumen: {"Ámbito":"Japón; intercambios con China y Corea","Cronología":"Hacia 736–740; consagración de Vairocana en 752","Maestros":"Shinjō, Rōben; Chōgen, Myōe, Sōshō, Gyōnen, Kōkei","Tipo":"Escuela japonesa del Mahāyāna derivada de Huayan","Textos":"Avataṃsaka (Kegonkyō), comentarios de Fazang y Chengguan, tratados japoneses","Doctrina":"Interdependencia, cuatro ámbitos del Dharma, seis características y clasificación de enseñanzas","Centro":"Tōdai-ji, Nara; Kōzan-ji, Kioto","Demografía":"Sin censo independiente comprobado"}
 fuentes:
   - "https://www.encyclopediaofbuddhism.org/wiki/Kegon"
@@ -33,6 +33,7 @@ fuentes:
   - "https://plato.stanford.edu/archives/win2025/entries/yogacara/"
   - "https://www.encyclopediaofbuddhism.org/wiki/Hoss%C5%8D"
   - "https://www.kohfukuji.com/english/"
+  - "https://plato.stanford.edu/entries/kukai/"
 ---
 # Kegon
 
@@ -382,6 +383,10 @@ La contribución específica de Kegon a la historia de la filosofía budista con
 
 La recepción de Faxiang en Japón, Hossō, se vincula a los tratados de [[yogachara|Yogachara]] y a la investigación de la conciencia. Tanto Hossō como Kegon pertenecen a la historia de las tradiciones de estudio de Nara, con ambientes de transmisión conectados a China y Corea; sus programas de comentario y sus modelos filosóficos no son idénticos. [27, 28, 29]
 
+## Kegon y Shingon: el lugar de Vairocana
+
+En [[shingon|Shingon]], Dainichi Nyorai se relaciona con los seis elementos y los tres misterios; en Kegon, Vairocana se interpreta mediante los textos del Avataṃsaka y la recepción de Huayan. La coincidencia del motivo no implica una sola doctrina. Los escritos de Kūkai clasifican Kegon desde la perspectiva de su sistema esotérico. [30, 17]
+
 ## Fuentes
 
 1. [Encyclopedia of Buddhism, Kegon](https://www.encyclopediaofbuddhism.org/wiki/Kegon).
@@ -413,3 +418,4 @@ La recepción de Faxiang en Japón, Hossō, se vincula a los tratados de [[yogac
 27. [Stanford Encyclopedia of Philosophy, Yogācāra](https://plato.stanford.edu/archives/win2025/entries/yogacara/).
 28. [Encyclopedia of Buddhism, East Asian Yogacara (Hossō)](https://www.encyclopediaofbuddhism.org/wiki/Hoss%C5%8D).
 29. [Kōfuku-ji, sitio institucional](https://www.kohfukuji.com/english/).
+30. [Stanford Encyclopedia of Philosophy, Kūkai](https://plato.stanford.edu/entries/kukai/).

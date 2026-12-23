@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 11375
+palabras: 11426
 fuentes:
   - "https://academic.oup.com/book/50014/chapter-abstract/422709244"
   - "https://gretil.sub.uni-goettingen.de/gretil.htm"
@@ -634,6 +634,9 @@ fuentes:
   - "https://www.degruyterbrill.com/document/isbn/9789004204010/html"
   - "https://www.bdkamerica.org/product/the-vairocanabhisambodhi-sutra/"
   - "https://www.saet.ac.uk/Buddhism/Kukai"
+  - "https://plato.stanford.edu/entries/kukai/"
+  - "https://www.kmuseum.pref.kagawa.lg.jp/en/collection-list/post-1797/"
+  - "https://commons.wikimedia.org/wiki/File:Siddham_a.svg"
 ---
 
 # Simbología religiosa comparada
@@ -1504,6 +1507,10 @@ El gráfico de ocho conciencias de [[yogachara|Yogachara]] es un motivo editoria
 
 En [[zhenyan|Zhenyan]] se relacionan los materiales de Mahāvairocana y del reino del vajra con maṇḍalas, mantras y gestos. Las formas japonesas posteriores no se deben proyectar sin matiz sobre todos los programas Tang. La ficha carece de un icono histórico exclusivo; los esquemas no constituyen objetos consagrados. [620, 621, 622]
 
+## Shingon: los dos ámbitos y la letra A
+
+[[shingon|Shingon]] utiliza maṇḍalas Taizōkai y Kongōkai, símbolos de las manifestaciones de Dainichi Nyorai. Los cuatro maṇḍalas doctrinales y los tres misterios constituyen clasificaciones distintas. El carácter siddhaṃ A del icono del árbol alude a su vocabulario de contemplación; no es una representación consagrada ni una marca exclusiva de todas las ramas. [623, 624, 625]
+
 ## Fuentes
 
 - The Metropolitan Museum of Art. [The Art of South and Southeast Asia: A Resource for Educators](https://resources.metmuseum.org/resources/metpublications/pdf/The_Art_of_South_and_Southeast_Asia_A_Resource_for_Educators.pdf). Apartados de iconografía budista.
@@ -2210,3 +2217,6 @@ En [[zhenyan|Zhenyan]] se relacionan los materiales de Mahāvairocana y del rein
 620. [Charles D. Orzech, Henrik H. Sørensen y Richard K. Payne (eds.), Esoteric Buddhism and the Tantras in East Asia (Brill)](https://www.degruyterbrill.com/document/isbn/9789004204010/html).
 621. [BDK America, The Vairocanābhisaṃbodhi Sutra (traducción del texto chino, fuente primaria)](https://www.bdkamerica.org/product/the-vairocanabhisambodhi-sutra/).
 622. [St Andrews Encyclopaedia of Theology, Kūkai (774–835)](https://www.saet.ac.uk/Buddhism/Kukai).
+623. [Stanford Encyclopedia of Philosophy, Kūkai](https://plato.stanford.edu/entries/kukai/).
+624. [The Kagawa Museum, Mandala of the Two Realms (ficha de colección)](https://www.kmuseum.pref.kagawa.lg.jp/en/collection-list/post-1797/).
+625. [Mhss, Siddham a (dominio público; icono de Relitree)](https://commons.wikimedia.org/wiki/File:Siddham_a.svg).

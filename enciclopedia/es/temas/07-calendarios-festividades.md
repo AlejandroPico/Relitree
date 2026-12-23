@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 10837
+palabras: 10888
 fuentes:
   - "https://books.google.com/books?vid=ISBN0521438780"
   - "https://academic.oup.com/book/36659"
@@ -558,6 +558,9 @@ fuentes:
   - "https://academic.oup.com/reference/62340/reference-article-abstract/554143746?login=false"
   - "https://academic.oup.com/reference/62340/reference-article-abstract/554136224"
   - "https://cup.columbia.edu/book/chinese-esoteric-buddhism/9780231194082/"
+  - "https://www.koyasan.or.jp/en/shingonshu/"
+  - "https://88shikokuhenro.jp/en/pilgrimage/"
+  - "https://shikokuhenro.jp/en/about-en/history/"
 ---
 
 # Calendarios y festividades del mundo
@@ -1436,6 +1439,10 @@ El movimiento [[falun|Falun Gong]] conmemora el 13 de mayo como Día Mundial de 
 
 [[zhenyan|Zhenyan]] no posee un calendario de fiestas mundial exclusivo. Las actividades de los templos Tang se articulaban con calendarios budistas tradicionales, patronazgo y programas locales; los ritos de Mañjuśrī en Wutai no son por sí solos exclusivos de la tradición esotérica. [546, 547]
 
+## Shingon: conmemoraciones y peregrinación japonesas
+
+[[shingon|Shingon]] celebra actividades de culto del fundador Kōbō Daishi, ceremonias de templo y jornadas de práctica conforme a calendarios japoneses. El circuito de ochenta y ocho templos de Shikoku y las rutas de Kōyasan se vinculan a su memoria, pero los templos del circuito no pertenecen todos a una misma rama. [548, 549, 550]
+
 ## Fuentes
 
 - U.S. Naval Observatory. [Introduction to Calendars](https://aa.usno.navy.mil/faq/calendars).
@@ -2050,3 +2057,6 @@ El movimiento [[falun|Falun Gong]] conmemora el 13 de mayo como Día Mundial de 
 545. [Oxford Bibliographies, Buddhism in Tibet](https://academic.oup.com/reference/62340/reference-article-abstract/554143746?login=false).
 546. [Oxford Bibliographies, Esoteric Buddhism in China (Zhenyan and Mijiao)](https://academic.oup.com/reference/62340/reference-article-abstract/554136224).
 547. [Geoffrey C. Goble, Chinese Esoteric Buddhism: Amoghavajra, the Ruling Elite, and the Emergence of a Tradition (Columbia University Press)](https://cup.columbia.edu/book/chinese-esoteric-buddhism/9780231194082/).
+548. [Kōyasan Shingon Sect, What is the Koyasan Shingon Sect? (fuente institucional)](https://www.koyasan.or.jp/en/shingonshu/).
+549. [Shikoku 88 Temple Pilgrimage, What is a pilgrimage? (fuente institucional)](https://88shikokuhenro.jp/en/pilgrimage/).
+550. [Shikoku Henro, History of The Shikoku Pilgrimage](https://shikokuhenro.jp/en/about-en/history/).

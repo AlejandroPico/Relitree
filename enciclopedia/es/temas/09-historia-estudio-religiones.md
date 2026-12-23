@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 11576
+palabras: 11637
 fuentes:
   - "https://fid4sa-repository.ub.uni-heidelberg.de/110/1/VedicCanon_1997.pdf"
   - "https://ich.unesco.org/en/RL/vedic-chanting-00062"
@@ -800,6 +800,9 @@ fuentes:
   - "https://cup.columbia.edu/book/chinese-esoteric-buddhism/9780231194082/"
   - "https://cup.columbia.edu/book/the-body-incantatory/9780231162715/"
   - "https://idp.bl.uk/blog/esoteric-buddhism-at-dunhuang/"
+  - "https://plato.stanford.edu/entries/kukai/"
+  - "https://www.saet.ac.uk/Buddhism/Kukai"
+  - "https://www.mlit.go.jp/tagengo-db/en/H30-00934.html"
 ---
 
 # Historia del estudio de las religiones
@@ -1683,6 +1686,10 @@ La referencia ca. 600 del árbol para [[vajrayana|Vajrayana]] indica una etapa a
 ## Zhenyan: instituciones, fuentes y cronología
 
 La historiografía de [[zhenyan|Zhenyan]] distingue los tres grandes maestros indios, la actividad de los equipos de traducción, el patronazgo de la corte, los testimonios de Dunhuang y la recepción japonesa. La fecha ca. 716–900 representa el episodio Tang; las restricciones de 845 no demuestran extinción del esoterismo chino. [781, 782, 783]
+
+## Shingon: transmisión y memoria histórica
+
+La historia de [[shingon|Shingon]] distingue la formación de Kūkai en China en 804–805, el regreso de 806, la autorización de Kōyasan en 816 y Tō-ji en 823. La evidencia de escritos, catálogos y patrimonio se diferencia de narraciones devocionales de Kōbō Daishi. La clasificación de las diez moradas refleja la jerarquía doctrinal del autor, no un ranking moderno de religiones. [784, 785, 786]
 
 ## Fuentes
 
@@ -2569,3 +2576,6 @@ La historiografía de [[zhenyan|Zhenyan]] distingue los tres grandes maestros in
 781. [Geoffrey C. Goble, Chinese Esoteric Buddhism: Amoghavajra, the Ruling Elite, and the Emergence of a Tradition (Columbia University Press)](https://cup.columbia.edu/book/chinese-esoteric-buddhism/9780231194082/).
 782. [Paul Copp, The Body Incantatory: Spells and the Ritual Imagination in Medieval Chinese Buddhism (Columbia University Press)](https://cup.columbia.edu/book/the-body-incantatory/9780231162715/).
 783. [International Dunhuang Programme, Esoteric Buddhism at Dunhuang](https://idp.bl.uk/blog/esoteric-buddhism-at-dunhuang/).
+784. [Stanford Encyclopedia of Philosophy, Kūkai](https://plato.stanford.edu/entries/kukai/).
+785. [St Andrews Encyclopaedia of Theology, Kūkai (774–835)](https://www.saet.ac.uk/Buddhism/Kukai).
+786. [Japan Tourism Agency, The History of Koyasan](https://www.mlit.go.jp/tagengo-db/en/H30-00934.html).

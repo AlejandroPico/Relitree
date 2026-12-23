@@ -1,7 +1,7 @@
 ---
 estado: completo
 fase: E42
-palabras: 19352
+palabras: 19413
 titulo_indice: Budismo
 ficha_resumen: {"Cronología":"Desde aproximadamente 450 a. C.; actividad de Gautama","Origen":"Norte del subcontinente indio; medio shramánico","Enseñanzas":"Cuatro nobles verdades, sendero óctuple, karma, no-yo y liberación","Textos":"Canon pali, colecciones chinas y tibetanas, sutras y tratados","Tradiciones":"Theravada, mahayana y vajrayana; linajes y escuelas diversos","Comunidades":"Sangha monástica y laica; redes internacionales","Población":"324 millones de afiliados estimados en 2020 (Pew, 2025)"}
 fuentes:
@@ -151,6 +151,9 @@ fuentes:
   - "https://academic.oup.com/reference/62340/reference-article-abstract/554136224"
   - "https://cup.columbia.edu/book/chinese-esoteric-buddhism/9780231194082/"
   - "https://idp.bl.uk/blog/esoteric-buddhism-at-dunhuang/"
+  - "https://plato.stanford.edu/entries/kukai/"
+  - "https://academic.oup.com/edited-volume/62249/chapter-abstract/551447947"
+  - "https://whc.unesco.org/en/list/1142"
 ---
 
 # Budismo
@@ -947,6 +950,10 @@ La corriente [[yogachara|Yogachara]], vinculada a Asaṅga y Vasubandhu, organiz
 
 El [[zhenyan|budismo esotérico chino]] del siglo VIII se desarrolló en redes de traducción y patronazgo Tang. Śubhakarasiṃha, Yixing, Vajrabodhi, Amoghavajra y Huiguo transmitieron y reelaboraron materiales esotéricos. La referencia 716–900 no afirma desaparición de las fórmulas y ritos chinos; se documentan transformaciones posteriores. [144, 145, 146]
 
+## Shingon y la recepción japonesa del esoterismo
+
+[[shingon|Shingon]] se vincula a la formación de Kūkai con Huiguo en Chang'an y a su regreso en 806. La doctrina de Dainichi, los tres misterios y el despertar en el propio cuerpo se articula en instituciones diversas; Kōyasan y Tō-ji no representan una sola administración de todas sus ramas. La peregrinación de Shikoku no es un recuento de fieles de Shingon. [147, 148, 149]
+
 ## Fuentes
 
 1. [Rupert Gethin, The Foundations of Buddhism (Oxford, 1998), referencia bibliográfica Stanford](https://buddhiststudies.stanford.edu/book-3).
@@ -1159,3 +1166,6 @@ El [[zhenyan|budismo esotérico chino]] del siglo VIII se desarrolló en redes d
 144. [Oxford Bibliographies, Esoteric Buddhism in China (Zhenyan and Mijiao)](https://academic.oup.com/reference/62340/reference-article-abstract/554136224).
 145. [Geoffrey C. Goble, Chinese Esoteric Buddhism: Amoghavajra, the Ruling Elite, and the Emergence of a Tradition (Columbia University Press)](https://cup.columbia.edu/book/chinese-esoteric-buddhism/9780231194082/).
 146. [International Dunhuang Programme, Esoteric Buddhism at Dunhuang](https://idp.bl.uk/blog/esoteric-buddhism-at-dunhuang/).
+147. [Stanford Encyclopedia of Philosophy, Kūkai](https://plato.stanford.edu/entries/kukai/).
+148. [Oxford Research Encyclopedia of Religion, Tantric Buddhism in Japan: Shingon, Tendai, and the Esotericization of Japanese Buddhisms](https://academic.oup.com/edited-volume/62249/chapter-abstract/551447947).
+149. [UNESCO, Sacred Sites and Pilgrimage Routes in the Kii Mountain Range](https://whc.unesco.org/en/list/1142).

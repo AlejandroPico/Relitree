@@ -1,7 +1,7 @@
 ---
 estado: completo
 fase: E45
-palabras: 11468
+palabras: 11516
 ficha_resumen: {"Ámbito":"India histórica, Asia oriental, Himalaya y redes internacionales","Cronología":"Documentación desde los primeros siglos de nuestra era","Tipo":"Familia de tradiciones budistas","Ideal":"Camino del bodhisattva y aspiración a la budeidad","Textos":"Sutras mahayana, tratados y comentarios","Filosofías":"Madhyamaka, Yogācāra y desarrollos regionales","Demografía":"Sin recuento universal desglosado por escuela"}
 fuentes:
   - "https://doi.org/10.1093/obo/9780195393521-0145"
@@ -74,6 +74,9 @@ fuentes:
   - "https://academic.oup.com/reference/62340/reference-article-abstract/554136224"
   - "https://www.degruyterbrill.com/document/isbn/9789004204010/html"
   - "https://www.bdkamerica.org/product/the-vairocanabhisambodhi-sutra/"
+  - "https://plato.stanford.edu/entries/kukai/"
+  - "https://academic.oup.com/edited-volume/62249/chapter-abstract/551447947"
+  - "https://www.bdkamerica.org/product/shingon-texts/"
 ---
 # Budismo mahayana
 
@@ -564,6 +567,10 @@ La literatura de [[yogachara|Yogachara]] vincula conciencia, impresiones, tres n
 
 El [[zhenyan|budismo esotérico chino]] desarrolló interpretaciones de Mahāvairocana en el marco mahayana y ritual. La pareja de ámbitos de matriz y vajra se articula a través de distintos textos y programas de transmisión; no equivale a toda interpretación de Vairocana en Huayan. [68, 69, 70]
 
+## Shingon: elaboración japonesa del Vajrayana
+
+[[shingon|Shingon]] desarrolla una concepción del cuerpo de realidad de Mahāvairocana y de los tres misterios con maṇḍalas, mantras y consagraciones. Sokushin jōbutsu expresa una posibilidad doctrinal de realización en el propio cuerpo, no una garantía de iluminación automática; se integra en un itinerario mahayana de comprensión y práctica. [71, 72, 73]
+
 ## Fuentes
 
 1. [David Drewes, Early Mahayana, Oxford Bibliographies in Buddhism](https://doi.org/10.1093/obo/9780195393521-0145).
@@ -690,3 +697,6 @@ El [[zhenyan|budismo esotérico chino]] desarrolló interpretaciones de Mahāvai
 68. [Oxford Bibliographies, Esoteric Buddhism in China (Zhenyan and Mijiao)](https://academic.oup.com/reference/62340/reference-article-abstract/554136224).
 69. [Charles D. Orzech, Henrik H. Sørensen y Richard K. Payne (eds.), Esoteric Buddhism and the Tantras in East Asia (Brill)](https://www.degruyterbrill.com/document/isbn/9789004204010/html).
 70. [BDK America, The Vairocanābhisaṃbodhi Sutra (traducción del texto chino, fuente primaria)](https://www.bdkamerica.org/product/the-vairocanabhisambodhi-sutra/).
+71. [Stanford Encyclopedia of Philosophy, Kūkai](https://plato.stanford.edu/entries/kukai/).
+72. [Oxford Research Encyclopedia of Religion, Tantric Buddhism in Japan: Shingon, Tendai, and the Esotericization of Japanese Buddhisms](https://academic.oup.com/edited-volume/62249/chapter-abstract/551447947).
+73. [BDK America, Shingon Texts (traducciones de obras doctrinales primarias)](https://www.bdkamerica.org/product/shingon-texts/).
