@@ -1,7 +1,7 @@
 ---
 estado: completo
 fase: E45
-palabras: 10688
+palabras: 10756
 ficha_resumen: {"Ámbito":"China y redes culturales siníticas e internacionales","Cronología":"Traducciones documentadas desde el siglo II","Tipo":"Familia de tradiciones budistas predominantemente mahayana","Escuelas":"Tiantai, Huayan, Sanlun, Faxiang, Chan, Tierra Pura y otras","Textos":"Canon budista chino, sutras, vinayas y tratados","Patrimonio":"Mogao, Yungang, Longmen y montañas sagradas","Demografía":"Medidas de identificación y creencia diferenciadas"}
 fuentes:
   - "https://doi.org/10.1093/obo/9780199920082-0166"
@@ -51,6 +51,9 @@ fuentes:
   - "https://search.worldcat.org/title/Zen-in-medieval-Vietnam-%3A-a-study-and-translation-of-the-Thien-uyen-tap-anh/oclc/48138476"
   - "https://ir.uwest.edu/s/index/item/811"
   - "https://dlbs.liberal.ntu.edu.tw/DLMBS/en/search/search_detail.jsp?seq=657222"
+  - "https://academic.oup.com/book/36117"
+  - "https://doi.org/10.1093/acrefore/9780199340378.013.677"
+  - "https://www.hrw.org/report/2002/02/07/dangerous-meditation/chinas-campaign-against-falungong"
 ---
 # Budismo chino
 
@@ -476,6 +479,10 @@ La figura de Khương Tăng Hội, activo en el siglo III, ilustra la circulaci�
 
 [[huayan|Huayan]] se consolidó durante los Tang a partir del estudio del Huayan jing. Su genealogía tradicional recuerda a Dushun, Zhiyan, Fazang, Chengguan y Zongmi. La recuperación de textos en época Song y los intercambios con Corea permiten entender la continuidad del legado incluso cuando se difuminó la organización autónoma de la escuela. Hwaeom, Kegon y Chan representan transmisiones e influencias distintas.
 
+### Falun Gong: religión nueva y antecedentes budistas
+
+[[falun|Falun Gong]] apareció públicamente en China en 1992 en el contexto del auge del qigong. Utiliza motivos y términos budistas y taoístas, pero sus escritos corresponden al maestro moderno Li Hongzhi y no a una ordenación o escisión monástica documentada. La prohibición de 1999 y la represión posterior se estudian en su propia ficha; la clasificación del nuevo movimiento no se identifica con el rótulo estatal de heterodoxia. [48, 49, 50]
+
 ## Fuentes
 
 1. [Christoph Anderl, Bart Dessein y Ann Heirman, Buddhism, Oxford Bibliographies in Chinese Studies](https://doi.org/10.1093/obo/9780199920082-0166).
@@ -571,3 +578,6 @@ La figura de Khương Tăng Hội, activo en el siglo III, ilustra la circulaci�
 46. [The early development of Buddhism in the Red River Delta basin, Jiaozhi, and Southern China: the case of a Sogdian-Jiaozhi Buddhist monk Kang Senghui. UWest Institutional Repository](https://ir.uwest.edu/s/index/item/811).
 
 47. [Truong Phuoc Thanh (Nguyen Tuu). A Study of the Origin and Development of Zen Buddhism in Vietnam. Registro bibliográfico de National Taiwan University](https://dlbs.liberal.ntu.edu.tw/DLMBS/en/search/search_detail.jsp?seq=657222).
+48. [David Ownby, Falun Gong and the Future of China (Oxford University Press, 2008)](https://academic.oup.com/book/36117).
+49. [James Lewis y Huang Chao, Falun Gong: Origins, Growth, Conflict (Oxford Research Encyclopedia of Religion, 2020)](https://doi.org/10.1093/acrefore/9780199340378.013.677).
+50. [Human Rights Watch, Dangerous Meditation: China's Campaign Against Falungong (2002)](https://www.hrw.org/report/2002/02/07/dangerous-meditation/chinas-campaign-against-falungong).

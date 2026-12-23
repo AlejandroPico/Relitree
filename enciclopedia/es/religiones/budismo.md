@@ -1,7 +1,7 @@
 ---
 estado: completo
 fase: E42
-palabras: 19070
+palabras: 19129
 titulo_indice: Budismo
 ficha_resumen: {"Cronología":"Desde aproximadamente 450 a. C.; actividad de Gautama","Origen":"Norte del subcontinente indio; medio shramánico","Enseñanzas":"Cuatro nobles verdades, sendero óctuple, karma, no-yo y liberación","Textos":"Canon pali, colecciones chinas y tibetanas, sutras y tratados","Tradiciones":"Theravada, mahayana y vajrayana; linajes y escuelas diversos","Comunidades":"Sangha monástica y laica; redes internacionales","Población":"324 millones de afiliados estimados en 2020 (Pew, 2025)"}
 fuentes:
@@ -141,6 +141,8 @@ fuentes:
   - "https://doi.org/10.1093/acrefore/9780199340378.013.196"
   - "https://www.encyclopediaofbuddhism.org/wiki/Kegon"
   - "https://www.todaiji.or.jp/en/history/"
+  - "https://academic.oup.com/book/36117"
+  - "https://doi.org/10.1093/acrefore/9780199340378.013.677"
 ---
 
 # Budismo
@@ -917,6 +919,10 @@ La organización japonesa [[reiyukai|Reiyūkai]], surgida en la década de 1920 
 
 La tradición [[kegon|Kegon]] se vincula al Huayan continental y a las enseñanzas que llegaron a Nara en el siglo VIII. El sistema provincial ordenado en 741 y la consagración de Vairocana en 752 son episodios institucionales distintos; la posición de Kegon entre las seis escuelas no implica que cada escuela monopolizara todas las actividades de sus monjes. El patrimonio y las restauraciones de Tōdai-ji documentan esa continuidad. [135, 136]
 
+### Movimientos modernos con antecedentes budistas
+
+[[falun|Falun Gong]], difundido por Li Hongzhi desde 1992, utiliza elementos del lenguaje budista y taoísta en una vía moderna de cultivo que surgió durante la expansión del qigong. Se distingue de las escuelas históricas y no se presenta como un linaje monástico budista documentado. La pertenencia religiosa y las responsabilidades de personas e instituciones vinculadas deben examinarse por separado. [137, 138]
+
 ## Fuentes
 
 1. [Rupert Gethin, The Foundations of Buddhism (Oxford, 1998), referencia bibliográfica Stanford](https://buddhiststudies.stanford.edu/book-3).
@@ -1119,3 +1125,5 @@ La tradición [[kegon|Kegon]] se vincula al Huayan continental y a las enseñanz
 134. [Andrew Gebert, Sōka Gakkai, Oxford Research Encyclopedia of Religion](https://doi.org/10.1093/acrefore/9780199340378.013.196).
 135. [Encyclopedia of Buddhism, Kegon](https://www.encyclopediaofbuddhism.org/wiki/Kegon).
 136. [Tōdai-ji, historia institucional](https://www.todaiji.or.jp/en/history/).
+137. [David Ownby, Falun Gong and the Future of China (Oxford University Press, 2008)](https://academic.oup.com/book/36117).
+138. [James Lewis y Huang Chao, Falun Gong: Origins, Growth, Conflict (Oxford Research Encyclopedia of Religion, 2020)](https://doi.org/10.1093/acrefore/9780199340378.013.677).

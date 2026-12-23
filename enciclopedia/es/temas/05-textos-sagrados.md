@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 11707
+palabras: 11761
 fuentes:
   - "https://obnb.uk/p16707532-the-rigveda-the-earliest-religious-poetry-of-india"
   - "https://fid4sa-repository.ub.uni-heidelberg.de/110/1/VedicCanon_1997.pdf"
@@ -672,6 +672,9 @@ fuentes:
   - "https://doi.org/10.1093/obo/9780195393521-0253"
   - "https://www.encyclopediaofbuddhism.org/wiki/Kegon"
   - "https://cir.nii.ac.jp/crid/1390852252713688320"
+  - "https://www.falundafa.org/eng/eng/zfl_2018.html"
+  - "https://falundafa.org/eng/eng/zfl_2018_notes.html"
+  - "https://falundafa.org/book/eng/pdf/dymf_en.pdf"
 ---
 
 # Textos sagrados del mundo comparados
@@ -1556,6 +1559,10 @@ La asociación laica [[reiyukai|Reiyūkai]] preparó en 1928 el Aokyōkan o volu
 
 [[kegon|Kegon]] recibe las versiones chinas del Avataṃsaka y los comentarios de Huayan por vías continentales; el manuscrito de Gyōnen estudiado en la biblioteca de Tōdai-ji documenta la elaboración escolástica japonesa. La composición del tratado, la fecha de la copia y el uso litúrgico de la escritura son acontecimientos distintos. [658, 659]
 
+### Falun Gong: escrituras contemporáneas del cultivo
+
+El texto principal de [[falun|Falun Gong]], Zhuan Falun, de Li Hongzhi, procede de sus enseñanzas orales difundidas desde 1992 y se publicó en los años noventa. La edición inglesa de 2018 documenta opciones de traducción; las conferencias posteriores y los manuales de ejercicios son fuentes de otras funciones. No pertenece al canon budista antiguo. [660, 661, 662]
+
 ## Fuentes
 
 - UNESCO. [Tradition of Vedic chanting](https://ich.unesco.org/en/RL/vedic-chanting-00062).
@@ -2302,3 +2309,6 @@ La asociación laica [[reiyukai|Reiyūkai]] preparó en 1928 el Aokyōkan o volu
 657. [Oxford Bibliographies, Avataṃsaka Sutra](https://doi.org/10.1093/obo/9780195393521-0253).
 658. [Encyclopedia of Buddhism, Kegon](https://www.encyclopediaofbuddhism.org/wiki/Kegon).
 659. [Japanese Association of Indian and Buddhist Studies, estudio del Kegon gokyō kenjōshō de Gyōnen](https://cir.nii.ac.jp/crid/1390852252713688320).
+660. [Li Hongzhi, Zhuan Falun, edición inglesa de 2018 (fuente primaria)](https://www.falundafa.org/eng/eng/zfl_2018.html).
+661. [Falun Dafa, notas a la traducción de Zhuan Falun (2018)](https://falundafa.org/eng/eng/zfl_2018_notes.html).
+662. [Li Hongzhi, Falun Dafa, manual de ejercicios (fuente primaria)](https://falundafa.org/book/eng/pdf/dymf_en.pdf).

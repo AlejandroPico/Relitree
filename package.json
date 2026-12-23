@@ -1,6 +1,6 @@
 {
   "name": "relitree",
-  "version": "1.8.130",
+  "version": "1.8.131",
   "scripts": {
     "datos": "cd backend && python -m relitree.construir",
     "start": "npm run datos && ng serve --open",

@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 11121
+palabras: 11175
 fuentes:
   - "https://academic.oup.com/book/50014/chapter-abstract/422709244"
   - "https://gretil.sub.uni-goettingen.de/gretil.htm"
@@ -625,6 +625,7 @@ fuentes:
   - "https://www.todaiji.or.jp/en/history/"
   - "https://www.todaiji.or.jp/en/information/daibutsuden/"
   - "https://www.todaiji.or.jp/en/information/nandaimon/"
+  - "https://www.falundafa.org/intro/0-falun.htm"
 ---
 
 # Simbología religiosa comparada
@@ -1475,6 +1476,10 @@ La red de Indra con joyas que se reflejan mutuamente y el león de oro de Fazang
 
 El Daibutsu de Tōdai-ji expresa la devoción a Vairocana en [[kegon|Kegon]]. La consagración inicial de 752 y las posteriores reparaciones de la imagen no identifican todos los elementos actuales con el siglo VIII. El loto, los guardianes y la red de Indra no son emblemas exclusivos de la escuela. [611, 612, 613]
 
+### Falun Gong: motivo de la rueda y su emblema moderno
+
+[[falun|Falun Gong]] utiliza una composición que combina motivos budistas wan y taoístas del yin-yang relacionados con su interpretación de la rueda. La fuente confesional identifica el significado que atribuye al emblema. No se confunde el wan asiático histórico con el símbolo nazi ni se toma un gráfico de estudio por un emblema institucional libre. [614]
+
 ## Fuentes
 
 - The Metropolitan Museum of Art. [The Art of South and Southeast Asia: A Resource for Educators](https://resources.metmuseum.org/resources/metpublications/pdf/The_Art_of_South_and_Southeast_Asia_A_Resource_for_Educators.pdf). Apartados de iconografía budista.
@@ -2172,3 +2177,4 @@ El Daibutsu de Tōdai-ji expresa la devoción a Vairocana en [[kegon|Kegon]]. La
 611. [Tōdai-ji, historia institucional](https://www.todaiji.or.jp/en/history/).
 612. [Tōdai-ji, Daibutsu-den](https://www.todaiji.or.jp/en/information/daibutsuden/).
 613. [Tōdai-ji, Nandai-mon](https://www.todaiji.or.jp/en/information/nandaimon/).
+614. [Falun Dafa, explicación institucional del emblema (fuente primaria)](https://www.falundafa.org/intro/0-falun.htm).

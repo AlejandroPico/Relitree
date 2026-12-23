@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 10831
+palabras: 10892
 fuentes:
   - "https://www.pewresearch.org/religion/2025/06/09/hindu-population-change/"
   - "https://pluralism.org/hinduism"
@@ -623,6 +623,10 @@ fuentes:
   - "https://plato.stanford.edu/entries/buddhism-huayan/"
   - "https://www.todaiji.or.jp/en/history/"
   - "https://whc.unesco.org/en/list/870/"
+  - "https://academic.oup.com/book/36117"
+  - "https://doi.org/10.1093/obo/9780199920082-0033"
+  - "https://freedomhouse.org/report/2017/battle-china-spirit-falun-gong-religious-freedom"
+  - "https://www.pewresearch.org/religious-landscape-study/2023/08/30/religious-change-in-china/"
 ---
 
 # Mapa religioso actual: demografía y tendencias
@@ -1455,6 +1459,10 @@ La tradición china [[huayan|Huayan]] se transmitió a Corea como Hwaeom y a Jap
 
 [[kegon|Kegon]] conserva en Japón su centro histórico en Tōdai-ji. El reconocimiento patrimonial del monumento en el conjunto de la antigua Nara documenta el lugar, no una cifra de adscritos. Se distinguen participación ritual, estudio de la doctrina y turismo; no se agrega población japonesa a un censo supuesto de Huayan. [605, 606]
 
+### Falun Gong: estimaciones y diáspora
+
+[[falun|Falun Gong]] apareció en China en 1992 y se expandió de modo internacional. Las estimaciones históricas de decenas de millones de participantes en los años noventa no representan un censo actual y la prohibición dificulta la encuesta independiente. Se distinguen las cifras declaradas, la existencia de grupos, las traducciones, la asistencia a actividades y los adeptos; no se suman medidas incompatibles. [607, 608, 609, 610]
+
 ## Fuentes
 
 - Conrad Hackett y colaboradores. [How the Global Religious Landscape Changed From 2010 to 2020](https://www.pewresearch.org/religion/2025/06/09/how-the-global-religious-landscape-changed-from-2010-to-2020/). Pew Research Center, 2025.
@@ -2123,3 +2131,7 @@ La tradición china [[huayan|Huayan]] se transmitió a Corea como Hwaeom y a Jap
 604. [Stanford Encyclopedia of Philosophy, Huayan Buddhism](https://plato.stanford.edu/entries/buddhism-huayan/).
 605. [Tōdai-ji, historia institucional](https://www.todaiji.or.jp/en/history/).
 606. [UNESCO, Monumentos históricos de la antigua Nara](https://whc.unesco.org/en/list/870/).
+607. [David Ownby, Falun Gong and the Future of China (Oxford University Press, 2008)](https://academic.oup.com/book/36117).
+608. [James Tong, The Falun Gong (Oxford Bibliographies, 2013)](https://doi.org/10.1093/obo/9780199920082-0033).
+609. [Freedom House, The Battle for China's Spirit: Falun Gong (2017)](https://freedomhouse.org/report/2017/battle-china-spirit-falun-gong-religious-freedom).
+610. [Pew Research Center, Religious change in China (2023)](https://www.pewresearch.org/religious-landscape-study/2023/08/30/religious-change-in-china/).

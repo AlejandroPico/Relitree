@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 10597
+palabras: 10654
 fuentes:
   - "https://books.google.com/books?vid=ISBN0521438780"
   - "https://academic.oup.com/book/36659"
@@ -550,6 +550,8 @@ fuentes:
   - "https://www.sokaglobal.org/resources/study-materials/commemorative-dates/november-18-soka-gakkai-founding-day.html"
   - "https://knmdb.kyohaku.go.jp/eng/3157.html"
   - "https://www.todaiji.or.jp/en/annual/event/shunie/"
+  - "https://jp.faluninfo.net/may13"
+  - "https://www.hrw.org/report/2002/02/07/dangerous-meditation/chinas-campaign-against-falungong"
 ---
 
 # Calendarios y festividades del mundo
@@ -1408,6 +1410,10 @@ El 5 de marzo conmemora la fundación de [[rissho|Risshō Kōsei Kai]] en 1938. 
 
 El Shuni-e, que Tōdai-ji remonta a Jitchū en 752, se celebra actualmente en marzo en el Nigatsu-dō. Es un servicio colectivo de confesión ante Kannon de once rostros. Omizutori designa el rito de obtención de agua y, popularmente, el conjunto de la celebración. El ámbito documentado es el templo de [[kegon|Kegon]] en Nara; no equivale a todas las comunidades. [539]
 
+### Falun Gong: memoria de origen y persecución
+
+El movimiento [[falun|Falun Gong]] conmemora el 13 de mayo como Día Mundial de Falun Dafa, ligado a su presentación pública en 1992. El 20 de julio recuerda la prohibición y la represión de 1999; el 25 de abril, la concentración del mismo año. Son fechas gregorianas de memoria del movimiento, no un calendario de festividades budistas compartido. [540, 541]
+
 ## Fuentes
 
 - U.S. Naval Observatory. [Introduction to Calendars](https://aa.usno.navy.mil/faq/calendars).
@@ -2014,3 +2020,5 @@ El Shuni-e, que Tōdai-ji remonta a Jitchū en 752, se celebra actualmente en ma
 537. [Soka Gakkai, 18 de noviembre y fundación](https://www.sokaglobal.org/resources/study-materials/commemorative-dates/november-18-soka-gakkai-founding-day.html).
 538. [Kyoto National Museum, prácticas y votos de Samantabhadra](https://knmdb.kyohaku.go.jp/eng/3157.html).
 539. [Tōdai-ji, Shuni-e](https://www.todaiji.or.jp/en/annual/event/shunie/).
+540. [Falun Dafa Information Center, día de Falun Dafa (fuente del movimiento)](https://jp.faluninfo.net/may13).
+541. [Human Rights Watch, Dangerous Meditation: China's Campaign Against Falungong (2002)](https://www.hrw.org/report/2002/02/07/dangerous-meditation/chinas-campaign-against-falungong).

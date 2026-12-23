@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 11150
+palabras: 11214
 fuentes:
   - "https://fid4sa-repository.ub.uni-heidelberg.de/110/1/VedicCanon_1997.pdf"
   - "https://vedicheritage.gov.in/introduction/"
@@ -726,6 +726,10 @@ fuentes:
   - "https://www.encyclopediaofbuddhism.org/wiki/Kegon"
   - "https://www.todaiji.or.jp/en/history/"
   - "https://www.todaiji.or.jp/en/annual/event/shunie/"
+  - "https://www.falundafa.org/eng/"
+  - "https://www.falundafa.org/eng/eng/zfl_2018.html"
+  - "https://www.nccih.nih.gov/health/qigong-what-you-need-to-know"
+  - "https://www.hrw.org/report/2002/02/07/dangerous-meditation/chinas-campaign-against-falungong"
 ---
 
 # Glosario general
@@ -1720,6 +1724,10 @@ En [[huayan|Huayan]], dharmadhātu (fajie) es el ámbito del Dharma. Li designa 
 
 Kegonkyō es el nombre japonés del Avataṃsaka; hokkai es el ámbito del Dharma. Daibutsu significa Gran Buda y en Nara designa la imagen de Vairocana del Tōdai-ji. Kanjin es una campaña religiosa de solicitud de contribuciones; Shuni-e, el rito anual de confesión de dicho templo. Véase [[kegon|Kegon]]. [705, 706, 707]
 
+### Falun Gong: qigong, xinxing y Zhen-Shan-Ren
+
+Qigong designa un conjunto diverso de prácticas de movimiento, respiración y atención. Xinxing es el carácter moral en la doctrina de Li Hongzhi; Zhen, Shan y Ren se traducen como veracidad, compasión y tolerancia. Falun tiene un significado espiritual propio dentro de [[falun|Falun Gong]]. Xie jiao es una categoría de heterodoxia empleada por el Estado chino, no un diagnóstico ni una clasificación científica neutral. [708, 709, 710, 711]
+
 ## Fuentes
 
 - Relitree. [Guía para agentes y colaboradores](https://github.com/AlejandroPico/Relitree/blob/main/agentes.md).
@@ -2524,3 +2532,7 @@ Kegonkyō es el nombre japonés del Avataṃsaka; hokkai es el ámbito del Dharm
 705. [Encyclopedia of Buddhism, Kegon](https://www.encyclopediaofbuddhism.org/wiki/Kegon).
 706. [Tōdai-ji, historia institucional](https://www.todaiji.or.jp/en/history/).
 707. [Tōdai-ji, Shuni-e](https://www.todaiji.or.jp/en/annual/event/shunie/).
+708. [Falun Dafa, sitio de la práctica (fuente confesional)](https://www.falundafa.org/eng/).
+709. [Li Hongzhi, Zhuan Falun, edición inglesa de 2018 (fuente primaria)](https://www.falundafa.org/eng/eng/zfl_2018.html).
+710. [NCCIH, Qigong: What You Need To Know](https://www.nccih.nih.gov/health/qigong-what-you-need-to-know).
+711. [Human Rights Watch, Dangerous Meditation: China's Campaign Against Falungong (2002)](https://www.hrw.org/report/2002/02/07/dangerous-meditation/chinas-campaign-against-falungong).

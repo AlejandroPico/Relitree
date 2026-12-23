@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 11300
+palabras: 11361
 fuentes:
   - "https://fid4sa-repository.ub.uni-heidelberg.de/110/1/VedicCanon_1997.pdf"
   - "https://ich.unesco.org/en/RL/vedic-chanting-00062"
@@ -782,6 +782,11 @@ fuentes:
   - "https://www.kyohaku.go.jp/eng/learn/home/dictio/kaiga/43kegon/"
   - "https://cir.nii.ac.jp/crid/1390852252713688320"
   - "https://buddhiststudies.stanford.edu/publications/shingon-refractions-myoe-and-mantra-light"
+  - "https://academic.oup.com/book/36117"
+  - "https://doi.org/10.1525/nr.2003.6.2.223"
+  - "https://www.hrw.org/report/2002/02/07/dangerous-meditation/chinas-campaign-against-falungong"
+  - "https://www.amnesty.org/en/latest/news/2023/06/right-to-peaceful-protest-in-china-on-tiananmen-anniversary/"
+  - "https://freedomhouse.org/report/2017/battle-china-spirit-falun-gong-religious-freedom"
 ---
 
 # Historia del estudio de las religiones
@@ -1645,6 +1650,10 @@ La escuela [[huayan|Huayan]] tomó forma durante la transición Sui–Tang. Dush
 ### Kegon: transmisión y pervivencia documental
 
 La recepción por Shinjō y Rōben hacia 736–740, la consagración de 752, la reforma de Myōe y el trabajo textual de Gyōnen corresponden a procesos distintos. Los rollos medievales estudiados por el Museo Nacional de Kioto muestran memoria narrativa, no una crónica contemporánea de Silla. Mark Unno (2004) relaciona el estudio doctrinal de Myōe con la práctica del mantra de luz; el manuscrito del tratado de Gyōnen fechado en 1277, copiado en 1368, permite estudiar la transmisión. Véase [[kegon|Kegon]]. [762, 763, 764, 765]
+
+### Falun Gong: qigong, represión y documentación contemporánea
+
+David Ownby (2003 y 2008) relaciona [[falun|Falun Gong]] con la historia cultural del qigong y las tradiciones populares de salvación. Los informes independientes de Human Rights Watch (2002), Amnistía y Freedom House estudian la prohibición de 1999 y las violaciones de derechos. Deben diferenciarse la autodescripción, los pronunciamientos oficiales, los documentos judiciales, las alegaciones y el alcance de estudios médicos independientes. [766, 767, 768, 769, 770]
 
 ## Fuentes
 
@@ -2513,3 +2522,8 @@ La recepción por Shinjō y Rōben hacia 736–740, la consagración de 752, la 
 763. [Kyoto National Museum, Legends of the Kegon Sect](https://www.kyohaku.go.jp/eng/learn/home/dictio/kaiga/43kegon/).
 764. [Japanese Association of Indian and Buddhist Studies, estudio del Kegon gokyō kenjōshō de Gyōnen](https://cir.nii.ac.jp/crid/1390852252713688320).
 765. [Mark Unno, Shingon Refractions: Myōe and the Mantra of Light (2004)](https://buddhiststudies.stanford.edu/publications/shingon-refractions-myoe-and-mantra-light).
+766. [David Ownby, Falun Gong and the Future of China (Oxford University Press, 2008)](https://academic.oup.com/book/36117).
+767. [David Ownby, A History for Falun Gong: Popular Religion and the Chinese State Since the Ming Dynasty (Nova Religio, 2003)](https://doi.org/10.1525/nr.2003.6.2.223).
+768. [Human Rights Watch, Dangerous Meditation: China's Campaign Against Falungong (2002)](https://www.hrw.org/report/2002/02/07/dangerous-meditation/chinas-campaign-against-falungong).
+769. [Amnistía Internacional, The hidden history of China’s protest movement (2023)](https://www.amnesty.org/en/latest/news/2023/06/right-to-peaceful-protest-in-china-on-tiananmen-anniversary/).
+770. [Freedom House, The Battle for China's Spirit: Falun Gong (2017)](https://freedomhouse.org/report/2017/battle-china-spirit-falun-gong-religious-freedom).
