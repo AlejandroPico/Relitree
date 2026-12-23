@@ -1,7 +1,7 @@
 ---
 estado: completo
 fase: E45
-palabras: 10869
+palabras: 10917
 ficha_resumen: {"Ámbito":"China y redes culturales siníticas e internacionales","Cronología":"Traducciones documentadas desde el siglo II","Tipo":"Familia de tradiciones budistas predominantemente mahayana","Escuelas":"Tiantai, Huayan, Sanlun, Faxiang, Chan, Tierra Pura y otras","Textos":"Canon budista chino, sutras, vinayas y tratados","Patrimonio":"Mogao, Yungang, Longmen y montañas sagradas","Demografía":"Medidas de identificación y creencia diferenciadas"}
 fuentes:
   - "https://doi.org/10.1093/obo/9780199920082-0166"
@@ -61,6 +61,8 @@ fuentes:
   - "https://iep.utm.edu/xuanzang/"
   - "https://journals.ub.uni-heidelberg.de/index.php/jiabs/article/download/8793/2700/8601"
   - "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002654382"
+  - "https://academic.oup.com/book/51700"
+  - "https://academic.oup.com/reference/62340/reference-article-abstract/554136224"
 ---
 # Budismo chino
 
@@ -498,6 +500,10 @@ Las traducciones vinculadas a Kumārajīva transmitieron el Zhōnglùn, el Shí'
 
 Antes de la síntesis de Xuanzang, Paramārtha transmitió textos yogācāra. El Chéng Wéishí Lùn organiza comentarios indios a las Treinta estrofas; Kuījī desarrolló interpretaciones asociadas a Faxiang y Wŏnch'ŭk comentó el Saṃdhinirmocana, con recepción posterior tibetana. [[yogachara|Yogachara]] aborda la pluralidad de interpretaciones de la conciencia, sus recepciones chinas y su relación con Hossō en Japón. [54, 55, 56, 57]
 
+## Vajrayana y los desarrollos esotéricos de los Tang
+
+El [[vajrayana|Vajrayana]] indio se transmitió a China en sucesivas redes de maestros y traducciones. Los textos de Mahāvairocana y los relacionados con el Sarvatathāgatatattvasaṃgraha tuvieron importancia en los Tang y en las recepciones japonesas; no se deben proyectar sobre estos sistemas todas las categorías tibetanas de tantra superior. [58, 59]
+
 ## Fuentes
 
 1. [Christoph Anderl, Bart Dessein y Ann Heirman, Buddhism, Oxford Bibliographies in Chinese Studies](https://doi.org/10.1093/obo/9780199920082-0166).
@@ -603,3 +609,5 @@ Antes de la síntesis de Xuanzang, Paramārtha transmitió textos yogācāra. El
 55. [Internet Encyclopedia of Philosophy, Xuanzang](https://iep.utm.edu/xuanzang/).
 56. [Journal of the International Association of Buddhist Studies, Lost in China, Found in Tibet: How Wonch'uk Became the Author of the Great Chinese Commentary](https://journals.ub.uni-heidelberg.de/index.php/jiabs/article/download/8793/2700/8601).
 57. [KCI, Bunhwang Wonhyo’s and Samjang Paramārtha’s understanding of the Mahāyānasaṃgraha](https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002654382).
+58. [David B. Gray, The Buddhist Tantras: A Guide (Oxford)](https://academic.oup.com/book/51700).
+59. [Oxford Bibliographies, Esoteric Buddhism in China (Zhenyan and Mijiao)](https://academic.oup.com/reference/62340/reference-article-abstract/554136224).

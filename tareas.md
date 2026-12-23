@@ -4,6 +4,8 @@ El registro de entregas recoge el trabajo incorporado. Las fases pendientes deta
 
 ## Registro de entregas
 
+- [x] Relitree 1.8.134. E47.5b completa Budismo vajrayana con 10.539 palabras de cuerpo, 22 figuras (3 reproducciones acreditadas reutilizadas y 19 esquemas originales) y 24 referencias. Historia india, corpus y taxonomías, iniciación y linaje, mantra, mandala, yoga de la deidad, Tíbet, Nepal, Mongolia y Asia oriental; distinción entre creencias, documentación y fisiología. Actualización acumulativa de E01 (05–10) y budismo, mahayana, budismo-chino. E47: diez de doce entradas; quedan dos. Siguiente: Budismo esotérico chino (E47.6a).
+
 - [x] Relitree 1.8.133. E47.5a completa Yogachara con 12.043 palabras de cuerpo, 22 figuras (una fotografía acreditada reutilizada y veintiún esquemas originales) y 25 referencias. Estudio de Asaṅga y Vasubandhu, corpus, ocho conciencias, semillas, tres naturalezas, sólo representación, transformación del soporte, epistemología, Paramārtha, Xuanzang, Faxiang y Hossō, debate con Madhyamaka y recepción tibetana. Actualización acumulativa de E01 (05–10), Budismo, Mahayana, Budismo chino, Madhyamaka y Kegon. E47: nueve de doce entradas; quedan tres. Siguiente: Vajrayana (E47.5b).
 
 - [x] Relitree 1.8.132. E47.4b completa Madhyamaka con 11.190 palabras de cuerpo, 16 figuras (una fotografía acreditada reutilizada y quince esquemas originales) y 22 referencias. Análisis de Nāgārjuna, las MMK, naturaleza propia, origen dependiente, dos verdades, Āryadeva, Buddhapālita, Bhāviveka, Candrakīrti, Śāntarakṣita, Śāntideva, Sanlun, Sanron y recepción tibetana. Actualización acumulativa de E01 (05–10), Budismo, Mahayana, Budismo chino y Huayan. E47: ocho de doce entradas; quedan cuatro. Siguiente: Yogachara (E47.5a).

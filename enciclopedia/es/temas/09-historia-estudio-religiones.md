@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 11480
+palabras: 11527
 fuentes:
   - "https://fid4sa-repository.ub.uni-heidelberg.de/110/1/VedicCanon_1997.pdf"
   - "https://ich.unesco.org/en/RL/vedic-chanting-00062"
@@ -794,6 +794,9 @@ fuentes:
   - "https://plato.stanford.edu/archives/win2025/entries/yogacara/"
   - "https://iep.utm.edu/xuanzang/"
   - "https://journals.ub.uni-heidelberg.de/index.php/jiabs/article/download/8793/2700/8601"
+  - "https://cup.columbia.edu/book/indian-esoteric-buddhism/9780231126182/"
+  - "https://academic.oup.com/edited-volume/62249/chapter-abstract/551403085"
+  - "https://whc.unesco.org/en/list/1502/"
 ---
 
 # Historia del estudio de las religiones
@@ -1669,6 +1672,10 @@ La biografía de Nāgārjuna, activo aproximadamente entre los siglos II y III, 
 ## Yogachara: corpus y hermenéutica histórica
 
 Los estudios de [[yogachara|Yogachara]] distinguen los estratos del Yogācārabhūmi, las atribuciones a Asaṅga, Maitreya y Vasubandhu, y las elaboraciones de los comentaristas indios, chinos y tibetanos. Los tres giros de la rueda del Dharma son una clasificación hermenéutica de las enseñanzas, no una cronología histórica de tres actos verificables. El debate moderno acerca del idealismo requiere distinguir argumentos y textos. [775, 776, 777]
+
+## Vajrayana: historia y transmisión
+
+La referencia ca. 600 del árbol para [[vajrayana|Vajrayana]] indica una etapa aproximada de formación, no fundación puntual. El estudio distingue antecedentes de dhāraṇī, desarrollo de escritos tántricos, redes monásticas y de adeptos, traducciones y hagiografías. La evidencia arqueológica y manuscrita complementa, sin verificar literalmente, las narraciones religiosas. [778, 779, 780]
 
 ## Fuentes
 
@@ -2549,3 +2556,6 @@ Los estudios de [[yogachara|Yogachara]] distinguen los estratos del Yogācārabh
 775. [Stanford Encyclopedia of Philosophy, Yogācāra](https://plato.stanford.edu/archives/win2025/entries/yogacara/).
 776. [Internet Encyclopedia of Philosophy, Xuanzang](https://iep.utm.edu/xuanzang/).
 777. [Journal of the International Association of Buddhist Studies, Lost in China, Found in Tibet: How Wonch'uk Became the Author of the Great Chinese Commentary](https://journals.ub.uni-heidelberg.de/index.php/jiabs/article/download/8793/2700/8601).
+778. [Ronald M. Davidson, Indian Esoteric Buddhism (Columbia University Press)](https://cup.columbia.edu/book/indian-esoteric-buddhism/9780231126182/).
+779. [David B. Gray, Tantra and the Tantric Traditions of Hinduism and Buddhism (Oxford)](https://academic.oup.com/edited-volume/62249/chapter-abstract/551403085).
+780. [UNESCO, Archaeological Site of Nalanda Mahavihara](https://whc.unesco.org/en/list/1502/).

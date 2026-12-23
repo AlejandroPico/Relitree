@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 10998
+palabras: 11046
 fuentes:
   - "https://www.pewresearch.org/religion/2025/06/09/hindu-population-change/"
   - "https://pluralism.org/hinduism"
@@ -629,6 +629,9 @@ fuentes:
   - "https://www.pewresearch.org/religious-landscape-study/2023/08/30/religious-change-in-china/"
   - "https://plato.stanford.edu/archives/spr2026/entries/madhyamaka/"
   - "https://plato.stanford.edu/archives/win2025/entries/yogacara/"
+  - "https://academic.oup.com/book/10185/chapter-abstract/157757443"
+  - "https://academic.oup.com/reference/62340/reference-article-abstract/554143746?login=false"
+  - "https://academic.oup.com/reference/62340/reference-article-abstract/554136224"
 ---
 
 # Mapa religioso actual: demografía y tendencias
@@ -1473,6 +1476,10 @@ La corriente [[madhyamaka|Madhyamaka]] se desarrolla inicialmente en la India; s
 
 La corriente [[yogachara|Yogachara]] se sistematiza en la India y se transmite mediante traducciones a China, Corea, Japón y el Tíbet. Faxiang y Hossō son desarrollos regionales, mientras los currículos tibetanos conservan textos y clasificaciones incluso en escuelas que priorizan Madhyamaka. No hay un censo global independiente de seguidores de la corriente. [612]
 
+## Vajrayana: geografía histórica y afiliación
+
+[[vajrayana|Vajrayana]] surgió mediante desarrollos indios y circuló por el Himalaya, Asia interior y Asia oriental, incluida la transmisión Tang a Japón. Sus redes actuales no coinciden con fronteras estatales ni categorías censales exclusivas. No existe una cifra mundial independiente de practicantes vajrayana que pueda deducirse sumando poblaciones budistas. [613, 614, 615]
+
 ## Fuentes
 
 - Conrad Hackett y colaboradores. [How the Global Religious Landscape Changed From 2010 to 2020](https://www.pewresearch.org/religion/2025/06/09/how-the-global-religious-landscape-changed-from-2010-to-2020/). Pew Research Center, 2025.
@@ -2147,3 +2154,6 @@ La corriente [[yogachara|Yogachara]] se sistematiza en la India y se transmite m
 610. [Pew Research Center, Religious change in China (2023)](https://www.pewresearch.org/religious-landscape-study/2023/08/30/religious-change-in-china/).
 611. [Stanford Encyclopedia of Philosophy, Madhyamaka](https://plato.stanford.edu/archives/spr2026/entries/madhyamaka/).
 612. [Stanford Encyclopedia of Philosophy, Yogācāra](https://plato.stanford.edu/archives/win2025/entries/yogacara/).
+613. [Oxford, Vajrayāna Traditions in Nepal](https://academic.oup.com/book/10185/chapter-abstract/157757443).
+614. [Oxford Bibliographies, Buddhism in Tibet](https://academic.oup.com/reference/62340/reference-article-abstract/554143746?login=false).
+615. [Oxford Bibliographies, Esoteric Buddhism in China (Zhenyan and Mijiao)](https://academic.oup.com/reference/62340/reference-article-abstract/554136224).

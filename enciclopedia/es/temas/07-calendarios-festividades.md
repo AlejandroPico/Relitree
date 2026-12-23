@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 10754
+palabras: 10796
 fuentes:
   - "https://books.google.com/books?vid=ISBN0521438780"
   - "https://academic.oup.com/book/36659"
@@ -554,6 +554,8 @@ fuentes:
   - "https://www.hrw.org/report/2002/02/07/dangerous-meditation/chinas-campaign-against-falungong"
   - "https://plato.stanford.edu/archives/spr2026/entries/madhyamaka/"
   - "https://plato.stanford.edu/archives/win2025/entries/yogacara/"
+  - "https://academic.oup.com/book/51700"
+  - "https://academic.oup.com/reference/62340/reference-article-abstract/554143746?login=false"
 ---
 
 # Calendarios y festividades del mundo
@@ -1424,6 +1426,10 @@ El movimiento [[falun|Falun Gong]] conmemora el 13 de mayo como Día Mundial de 
 
 [[yogachara|Yogachara]] no constituye un calendario festival autónomo universal. Sus textos forman parte de instituciones y linajes con celebraciones de maestros, fechas budistas y prácticas locales, en Asia oriental y el Tíbet. La presencia de Maitreya en conmemoraciones no identifica por sí sola el Yogachara, pues su devoción tiene un alcance budista mucho más amplio. [543]
 
+## Vajrayana: calendarios regionales
+
+[[vajrayana|Vajrayana]] no tiene calendario mundial independiente. Losar, conmemoraciones de maestros y ciclos de retiro pertenecen a calendarios e instituciones regionales; las celebraciones shingon, newar, tibetanas y mongolas siguen historias propias. Deben evitarse listas de fiestas atribuidas a todas las comunidades por igual. [544, 545]
+
 ## Fuentes
 
 - U.S. Naval Observatory. [Introduction to Calendars](https://aa.usno.navy.mil/faq/calendars).
@@ -2034,3 +2040,5 @@ El movimiento [[falun|Falun Gong]] conmemora el 13 de mayo como Día Mundial de 
 541. [Human Rights Watch, Dangerous Meditation: China's Campaign Against Falungong (2002)](https://www.hrw.org/report/2002/02/07/dangerous-meditation/chinas-campaign-against-falungong).
 542. [Stanford Encyclopedia of Philosophy, Madhyamaka](https://plato.stanford.edu/archives/spr2026/entries/madhyamaka/).
 543. [Stanford Encyclopedia of Philosophy, Yogācāra](https://plato.stanford.edu/archives/win2025/entries/yogacara/).
+544. [David B. Gray, The Buddhist Tantras: A Guide (Oxford)](https://academic.oup.com/book/51700).
+545. [Oxford Bibliographies, Buddhism in Tibet](https://academic.oup.com/reference/62340/reference-article-abstract/554143746?login=false).

@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 11280
+palabras: 11328
 fuentes:
   - "https://academic.oup.com/book/50014/chapter-abstract/422709244"
   - "https://gretil.sub.uni-goettingen.de/gretil.htm"
@@ -628,6 +628,9 @@ fuentes:
   - "https://www.falundafa.org/intro/0-falun.htm"
   - "https://plato.stanford.edu/archives/spr2026/entries/madhyamaka/"
   - "https://plato.stanford.edu/archives/win2025/entries/yogacara/"
+  - "https://rubinmuseum.org/collection/sc2022-3-2-1/?relatedview=all"
+  - "https://rubinmuseum.org/collection/sc2022-3-2-2/?relatedview=exhibition"
+  - "https://rubinmuseum.org/the-mandala-a-guide-to-transformation/"
 ---
 
 # Simbología religiosa comparada
@@ -1490,6 +1493,10 @@ El círculo de vacuidad empleado en [[madhyamaka|Madhyamaka]] es un motivo origi
 
 El gráfico de ocho conciencias de [[yogachara|Yogachara]] es un motivo editorial de Relitree, no un símbolo histórico universal ni un mapa anatómico. En contextos de Asia oriental y tibetanos se encuentran representaciones de Asaṅga, Vasubandhu y Maitreya; los motivos budistas comunes no permiten identificar una escuela filosófica concreta sin otros datos. [616]
 
+## Vajrayana: vajra, campana y maṇḍala
+
+[[vajrayana|Vajrayana]] usa motivos de vajra, campana, maṇḍalas y sílabas rituales con interpretaciones dependientes del ciclo. El vajra se vincula a firmeza y método, la campana a sabiduría en muchos contextos. Un esquema editorial no equivale a un maṇḍala ritual ni identifica un sistema de iniciación por sí solo. [617, 618, 619]
+
 ## Fuentes
 
 - The Metropolitan Museum of Art. [The Art of South and Southeast Asia: A Resource for Educators](https://resources.metmuseum.org/resources/metpublications/pdf/The_Art_of_South_and_Southeast_Asia_A_Resource_for_Educators.pdf). Apartados de iconografía budista.
@@ -2190,3 +2197,6 @@ El gráfico de ocho conciencias de [[yogachara|Yogachara]] es un motivo editoria
 614. [Falun Dafa, explicación institucional del emblema (fuente primaria)](https://www.falundafa.org/intro/0-falun.htm).
 615. [Stanford Encyclopedia of Philosophy, Madhyamaka](https://plato.stanford.edu/archives/spr2026/entries/madhyamaka/).
 616. [Stanford Encyclopedia of Philosophy, Yogācāra](https://plato.stanford.edu/archives/win2025/entries/yogacara/).
+617. [Rubin Museum, Vajra](https://rubinmuseum.org/collection/sc2022-3-2-1/?relatedview=all).
+618. [Rubin Museum, Bell](https://rubinmuseum.org/collection/sc2022-3-2-2/?relatedview=exhibition).
+619. [Rubin Museum, The Mandala: A Guide to Transformation](https://rubinmuseum.org/the-mandala-a-guide-to-transformation/).

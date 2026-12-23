@@ -1,7 +1,7 @@
 ---
 estado: completo
 fase: E42
-palabras: 19260
+palabras: 19308
 titulo_indice: Budismo
 ficha_resumen: {"Cronología":"Desde aproximadamente 450 a. C.; actividad de Gautama","Origen":"Norte del subcontinente indio; medio shramánico","Enseñanzas":"Cuatro nobles verdades, sendero óctuple, karma, no-yo y liberación","Textos":"Canon pali, colecciones chinas y tibetanas, sutras y tratados","Tradiciones":"Theravada, mahayana y vajrayana; linajes y escuelas diversos","Comunidades":"Sangha monástica y laica; redes internacionales","Población":"324 millones de afiliados estimados en 2020 (Pew, 2025)"}
 fuentes:
@@ -145,6 +145,9 @@ fuentes:
   - "https://doi.org/10.1093/acrefore/9780199340378.013.677"
   - "https://plato.stanford.edu/archives/spr2026/entries/madhyamaka/"
   - "https://plato.stanford.edu/archives/win2025/entries/yogacara/"
+  - "https://cup.columbia.edu/book/indian-esoteric-buddhism/9780231126182/"
+  - "https://academic.oup.com/book/51700"
+  - "https://academic.oup.com/book/10185/chapter-abstract/157757443"
 ---
 
 # Budismo
@@ -933,6 +936,10 @@ La [[madhyamaka|escuela Madhyamaka]], vinculada a Nāgārjuna (ca. 150–250), e
 
 La corriente [[yogachara|Yogachara]], vinculada a Asaṅga y Vasubandhu, organiza las seis conciencias sensoriales y mentales junto a manas afligido y ālayavijñāna. Su modelo de semillas y disposiciones explica continuidad sin establecer un yo permanente. Las tres naturalezas distinguen la imputación construida, el proceso dependiente y la ausencia de esa imputación en el proceso. Las interpretaciones sobre el estatuto de los objetos exteriores no son unánimes. [140]
 
+## Vajrayana: marco histórico y pluralidad ritual
+
+[[vajrayana|Vajrayana]] se desarrolla en India medieval mediante ciclos de tantra, consagración, maestro y maṇḍala en el marco del Mahayana. La fecha ca. 600 es aproximada; las taxonomías tibetanas, la transmisión newar y los sistemas de China y Japón son diferentes. No constituye una categoría demográfica excluyente del Mahayana. [141, 142, 143]
+
 ## Fuentes
 
 1. [Rupert Gethin, The Foundations of Buddhism (Oxford, 1998), referencia bibliográfica Stanford](https://buddhiststudies.stanford.edu/book-3).
@@ -1139,3 +1146,6 @@ La corriente [[yogachara|Yogachara]], vinculada a Asaṅga y Vasubandhu, organiz
 138. [James Lewis y Huang Chao, Falun Gong: Origins, Growth, Conflict (Oxford Research Encyclopedia of Religion, 2020)](https://doi.org/10.1093/acrefore/9780199340378.013.677).
 139. [Stanford Encyclopedia of Philosophy, Madhyamaka](https://plato.stanford.edu/archives/spr2026/entries/madhyamaka/).
 140. [Stanford Encyclopedia of Philosophy, Yogācāra](https://plato.stanford.edu/archives/win2025/entries/yogacara/).
+141. [Ronald M. Davidson, Indian Esoteric Buddhism (Columbia University Press)](https://cup.columbia.edu/book/indian-esoteric-buddhism/9780231126182/).
+142. [David B. Gray, The Buddhist Tantras: A Guide (Oxford)](https://academic.oup.com/book/51700).
+143. [Oxford, Vajrayāna Traditions in Nepal](https://academic.oup.com/book/10185/chapter-abstract/157757443).

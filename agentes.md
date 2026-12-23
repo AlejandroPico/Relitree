@@ -130,7 +130,7 @@ Antes de retomar una fase, consultar el reparto y las casillas de `enciclopedia/
 
 ### Punto de relevo
 
-**Relevo actual (1.8.133).** Yogachara (E47.5a) completo; E47 9/12. Siguiente Vajrayana (E47.5b).
+**Relevo actual (1.8.134).** Vajrayana (E47.5b) completo; E47 10/12. Siguiente Budismo esotérico chino (E47.6a).
 
 En la versión 1.7.51 está completa la fase E14, entregas 14.1–14.6. Sus doce entradas se abren desde sus entidades en el árbol. Los seis artículos de 14.4–14.6 tienen entre 5.000 y 5.500 palabras de cuerpo y dos esquemas cada uno. El objetivo de ampliación editorial sigue siendo 10.000 palabras por artículo. El glosario y los cinco temas comparativos de E01 recogen la fase. El índice de la Enciclopedia destaca en negrita los artículos con estado completo a partir de E14.
 
@@ -413,3 +413,5 @@ Relitree 1.8.131. E47.4a completa Falun Gong con 11.947 palabras de cuerpo, 19 f
 - **Relitree 1.8.132:** E47.4b completa Madhyamaka con 11.190 palabras de cuerpo, 16 figuras (una fotografía acreditada reutilizada y quince esquemas originales) y 22 referencias. Análisis de Nāgārjuna, las MMK, naturaleza propia, origen dependiente, dos verdades, Āryadeva, Buddhapālita, Bhāviveka, Candrakīrti, Śāntarakṣita, Śāntideva, Sanlun, Sanron y recepción tibetana. Actualización acumulativa de E01 (05–10), Budismo, Mahayana, Budismo chino y Huayan. E47: ocho de doce entradas; quedan cuatro. Siguiente: Yogachara (E47.5a).
 
 - **Relitree 1.8.133:** E47.5a completa Yogachara con 12.043 palabras de cuerpo, 22 figuras (una fotografía acreditada reutilizada y veintiún esquemas originales) y 25 referencias. Estudio de Asaṅga y Vasubandhu, corpus, ocho conciencias, semillas, tres naturalezas, sólo representación, transformación del soporte, epistemología, Paramārtha, Xuanzang, Faxiang y Hossō, debate con Madhyamaka y recepción tibetana. Actualización acumulativa de E01 (05–10), Budismo, Mahayana, Budismo chino, Madhyamaka y Kegon. E47: nueve de doce entradas; quedan tres. Siguiente: Vajrayana (E47.5b).
+
+- **Relitree 1.8.134:** E47.5b completa Budismo vajrayana con 10.539 palabras de cuerpo, 22 figuras (3 reproducciones acreditadas reutilizadas y 19 esquemas originales) y 24 referencias. Historia india, corpus y taxonomías, iniciación y linaje, mantra, mandala, yoga de la deidad, Tíbet, Nepal, Mongolia y Asia oriental; distinción entre creencias, documentación y fisiología. Actualización acumulativa de E01 (05–10) y budismo, mahayana, budismo-chino. E47: diez de doce entradas; quedan dos. Siguiente: Budismo esotérico chino (E47.6a).

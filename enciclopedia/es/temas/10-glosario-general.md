@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 11296
+palabras: 11331
 fuentes:
   - "https://fid4sa-repository.ub.uni-heidelberg.de/110/1/VedicCanon_1997.pdf"
   - "https://vedicheritage.gov.in/introduction/"
@@ -735,6 +735,9 @@ fuentes:
   - "https://plato.stanford.edu/archives/win2025/entries/yogacara/"
   - "https://plato.stanford.edu/entries/vasubandhu/"
   - "https://www.84000.co/translation/da0adcd3-4abf-406a-8021-b656a348fab8?main=open%3Atranslation%3Ab5e896be-5d43-411d-b81c-010c19d9ece7"
+  - "https://academic.oup.com/book/51700"
+  - "https://scholar.84000.co/article/yoga-tantras-kangyur-section"
+  - "https://rubinmuseum.org/the-mandala-a-guide-to-transformation/"
 ---
 
 # Glosario general
@@ -1741,6 +1744,10 @@ Qigong designa un conjunto diverso de prácticas de movimiento, respiración y a
 
 **Vijñaptimātra:** sólo representación o manifestación cognitiva. **Ālayavijñāna:** conciencia de base condicionada, relacionada con semillas (bīja). **Kliṣṭamanas:** apropiación mental afligida. **Parikalpita, paratantra, pariniṣpanna:** naturalezas imaginada, dependiente y consumada. **Āśrayaparāvṛtti:** transformación del soporte. Véase [[yogachara|Yogachara]]; estos términos no son categorías anatómicas o clínicas. [714, 715, 716]
 
+## Vajrayana: vocabulario de la práctica
+
+**Vajra:** instrumento y símbolo adamantino. **Abhiṣeka:** iniciación o consagración. **Samaya:** compromisos de transmisión. **Maṇḍala:** ámbito simbólico ritual. **Mantra y mudrā:** fórmula y gesto. **Sādhana:** procedimiento de práctica. **Yidam:** figura meditativa en tradiciones tibetanas. Véase [[vajrayana|Vajrayana]]. [717, 718, 719]
+
 ## Fuentes
 
 - Relitree. [Guía para agentes y colaboradores](https://github.com/AlejandroPico/Relitree/blob/main/agentes.md).
@@ -2554,3 +2561,6 @@ Qigong designa un conjunto diverso de prácticas de movimiento, respiración y a
 714. [Stanford Encyclopedia of Philosophy, Yogācāra](https://plato.stanford.edu/archives/win2025/entries/yogacara/).
 715. [Stanford Encyclopedia of Philosophy, Vasubandhu](https://plato.stanford.edu/entries/vasubandhu/).
 716. [84000, Unraveling the Intent (Saṃdhinirmocanasūtra, Toh 106, traducción de fuente primaria)](https://www.84000.co/translation/da0adcd3-4abf-406a-8021-b656a348fab8?main=open%3Atranslation%3Ab5e896be-5d43-411d-b81c-010c19d9ece7).
+717. [David B. Gray, The Buddhist Tantras: A Guide (Oxford)](https://academic.oup.com/book/51700).
+718. [84000, Yoga Tantras, sección del Kangyur](https://scholar.84000.co/article/yoga-tantras-kangyur-section).
+719. [Rubin Museum, The Mandala: A Guide to Transformation](https://rubinmuseum.org/the-mandala-a-guide-to-transformation/).

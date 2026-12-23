@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 11877
+palabras: 11923
 fuentes:
   - "https://obnb.uk/p16707532-the-rigveda-the-earliest-religious-poetry-of-india"
   - "https://fid4sa-repository.ub.uni-heidelberg.de/110/1/VedicCanon_1997.pdf"
@@ -681,6 +681,11 @@ fuentes:
   - "https://www.84000.co/translation/da0adcd3-4abf-406a-8021-b656a348fab8?main=open%3Atranslation%3Ab5e896be-5d43-411d-b81c-010c19d9ece7"
   - "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_vasubandhu-triMzikAvijJaptikArikA.htm"
   - "https://www.gretil.uni-goettingen.de/gretil/corpustei/transformations/html/sa_vasubandhu-viMzatikA-vijJaptimAtratAsiddhi.htm"
+  - "https://academic.oup.com/book/51700"
+  - "https://scholar.84000.co/article/yoga-tantras-kangyur-section"
+  - "https://scholar.84000.co/article/unexcelled-yoga-tantras-kangyur-section"
+  - "https://84000.co/canon/guhyasamaja-and-related-tantras"
+  - "https://84000.co/translation/621a141b-6c2f-4810-9dc6-96d6ea3ac757"
 ---
 
 # Textos sagrados del mundo comparados
@@ -1577,6 +1582,10 @@ En [[madhyamaka|Madhyamaka]] las MMK de Nāgārjuna (27 capítulos) son un trata
 
 El [[yogachara|Yogachara]] clásico articula el Saṃdhinirmocanasūtra con tratados de distinta extensión: Yogācārabhūmi, Mahāyānasaṃgraha, Viṃśatikā y Triṃśikā. Las atribuciones de los cinco tratados de Maitreya y la historia textual de las obras vinculadas a Asaṅga y Vasubandhu requieren cautela. El Chéng Wéishí Lùn chino de Xuanzang organiza comentarios indios a las Treinta estrofas; no es una versión literal de un solo comentario. [665, 666, 667, 668]
 
+## Vajrayana: escrituras y ciclos de transmisión
+
+[[vajrayana|Vajrayana]] reúne familias de tantras, sūtras con dhāraṇī, comentarios y sādhana. El Mahāvairocanābhisaṃbodhi y el Sarvatathāgatatattvasaṃgraha son fundamentales en Asia oriental; Guhyasamāja, Hevajra, Cakrasaṃvara y Kālacakra tienen especial importancia en ámbitos indotibetanos. Las categorías de los cánones y los linajes no constituyen una clasificación universal idéntica. [669, 670, 671, 672, 673]
+
 ## Fuentes
 
 - UNESCO. [Tradition of Vedic chanting](https://ich.unesco.org/en/RL/vedic-chanting-00062).
@@ -2332,3 +2341,8 @@ El [[yogachara|Yogachara]] clásico articula el Saṃdhinirmocanasūtra con trat
 666. [84000, Unraveling the Intent (Saṃdhinirmocanasūtra, Toh 106, traducción de fuente primaria)](https://www.84000.co/translation/da0adcd3-4abf-406a-8021-b656a348fab8?main=open%3Atranslation%3Ab5e896be-5d43-411d-b81c-010c19d9ece7).
 667. [Vasubandhu, Triṃśikāvijñaptikārikā (GRETIL, texto sánscrito, fuente primaria)](https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_vasubandhu-triMzikAvijJaptikArikA.htm).
 668. [Vasubandhu, Viṃśatikā vijñaptimātratāsiddhi (GRETIL, texto sánscrito, fuente primaria)](https://www.gretil.uni-goettingen.de/gretil/corpustei/transformations/html/sa_vasubandhu-viMzatikA-vijJaptimAtratAsiddhi.htm).
+669. [David B. Gray, The Buddhist Tantras: A Guide (Oxford)](https://academic.oup.com/book/51700).
+670. [84000, Yoga Tantras, sección del Kangyur](https://scholar.84000.co/article/yoga-tantras-kangyur-section).
+671. [84000, Unexcelled Yoga Tantras, sección del Kangyur](https://scholar.84000.co/article/unexcelled-yoga-tantras-kangyur-section).
+672. [84000, Guhyasamāja and Related Tantras](https://84000.co/canon/guhyasamaja-and-related-tantras).
+673. [84000, The Tantra of Siddhaikavīra (traducción de fuente primaria)](https://84000.co/translation/621a141b-6c2f-4810-9dc6-96d6ea3ac757).

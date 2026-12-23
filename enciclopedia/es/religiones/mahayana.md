@@ -1,7 +1,7 @@
 ---
 estado: completo
 fase: E45
-palabras: 11382
+palabras: 11426
 ficha_resumen: {"Ámbito":"India histórica, Asia oriental, Himalaya y redes internacionales","Cronología":"Documentación desde los primeros siglos de nuestra era","Tipo":"Familia de tradiciones budistas","Ideal":"Camino del bodhisattva y aspiración a la budeidad","Textos":"Sutras mahayana, tratados y comentarios","Filosofías":"Madhyamaka, Yogācāra y desarrollos regionales","Demografía":"Sin recuento universal desglosado por escuela"}
 fuentes:
   - "https://doi.org/10.1093/obo/9780195393521-0145"
@@ -69,6 +69,8 @@ fuentes:
   - "https://buddhiststudies.stanford.edu/publications/shingon-refractions-myoe-and-mantra-light"
   - "https://plato.stanford.edu/archives/spr2026/entries/madhyamaka/"
   - "https://plato.stanford.edu/archives/win2025/entries/yogacara/"
+  - "https://academic.oup.com/edited-volume/62249/chapter-abstract/551403085"
+  - "https://academic.oup.com/book/51700"
 ---
 # Budismo mahayana
 
@@ -551,6 +553,10 @@ En la tradición japonesa [[kegon|Kegon]], el Avataṃsaka, las perspectivas del
 
 La literatura de [[yogachara|Yogachara]] vincula conciencia, impresiones, tres naturalezas y transformación del soporte con el itinerario del bodhisattva. La clasificación de los tres giros del Dharma del Saṃdhinirmocana es una propuesta hermenéutica. Las relaciones con Madhyamaka incluyen controversia y síntesis, como en Śāntarakṣita; las categorías del árbol no agotan esas propuestas transversales. [65]
 
+## Vajrayana y el ideal del bodhisattva
+
+[[vajrayana|Vajrayana]] integra la bodhicitta, la vacuidad y las perfecciones con métodos iniciáticos y contemplativos. Las formas de transmisión, el yoga de la deidad y la organización de cuerpo, palabra y mente no sustituyen automáticamente la ética ni crean una afiliación mundial separada del Mahayana. [66, 67]
+
 ## Fuentes
 
 1. [David Drewes, Early Mahayana, Oxford Bibliographies in Buddhism](https://doi.org/10.1093/obo/9780195393521-0145).
@@ -672,3 +678,5 @@ La literatura de [[yogachara|Yogachara]] vincula conciencia, impresiones, tres n
 63. [Mark Unno, Shingon Refractions: Myōe and the Mantra of Light (2004)](https://buddhiststudies.stanford.edu/publications/shingon-refractions-myoe-and-mantra-light).
 64. [Stanford Encyclopedia of Philosophy, Madhyamaka](https://plato.stanford.edu/archives/spr2026/entries/madhyamaka/).
 65. [Stanford Encyclopedia of Philosophy, Yogācāra](https://plato.stanford.edu/archives/win2025/entries/yogacara/).
+66. [David B. Gray, Tantra and the Tantric Traditions of Hinduism and Buddhism (Oxford)](https://academic.oup.com/edited-volume/62249/chapter-abstract/551403085).
+67. [David B. Gray, The Buddhist Tantras: A Guide (Oxford)](https://academic.oup.com/book/51700).
