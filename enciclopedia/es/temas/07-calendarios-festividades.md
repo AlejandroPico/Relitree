@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 10700
+palabras: 10754
 fuentes:
   - "https://books.google.com/books?vid=ISBN0521438780"
   - "https://academic.oup.com/book/36659"
@@ -553,6 +553,7 @@ fuentes:
   - "https://jp.faluninfo.net/may13"
   - "https://www.hrw.org/report/2002/02/07/dangerous-meditation/chinas-campaign-against-falungong"
   - "https://plato.stanford.edu/archives/spr2026/entries/madhyamaka/"
+  - "https://plato.stanford.edu/archives/win2025/entries/yogacara/"
 ---
 
 # Calendarios y festividades del mundo
@@ -1419,6 +1420,10 @@ El movimiento [[falun|Falun Gong]] conmemora el 13 de mayo como Día Mundial de 
 
 [[madhyamaka|Madhyamaka]] carece de calendario festival propio universal: sus textos se estudian o recitan en contextos mahayana y tibetanos con calendarios, conmemoraciones y liturgias de cada región. Una recitación del Sūtra del Corazón no identifica por sí sola el método madhyamaka de interpretación adoptado por la comunidad. [542]
 
+## Yogachara: ritmos rituales compartidos
+
+[[yogachara|Yogachara]] no constituye un calendario festival autónomo universal. Sus textos forman parte de instituciones y linajes con celebraciones de maestros, fechas budistas y prácticas locales, en Asia oriental y el Tíbet. La presencia de Maitreya en conmemoraciones no identifica por sí sola el Yogachara, pues su devoción tiene un alcance budista mucho más amplio. [543]
+
 ## Fuentes
 
 - U.S. Naval Observatory. [Introduction to Calendars](https://aa.usno.navy.mil/faq/calendars).
@@ -2028,3 +2033,4 @@ El movimiento [[falun|Falun Gong]] conmemora el 13 de mayo como Día Mundial de 
 540. [Falun Dafa Information Center, día de Falun Dafa (fuente del movimiento)](https://jp.faluninfo.net/may13).
 541. [Human Rights Watch, Dangerous Meditation: China's Campaign Against Falungong (2002)](https://www.hrw.org/report/2002/02/07/dangerous-meditation/chinas-campaign-against-falungong).
 542. [Stanford Encyclopedia of Philosophy, Madhyamaka](https://plato.stanford.edu/archives/spr2026/entries/madhyamaka/).
+543. [Stanford Encyclopedia of Philosophy, Yogācāra](https://plato.stanford.edu/archives/win2025/entries/yogacara/).

@@ -2341,8 +2341,8 @@
  },
  "yogachara": {
   "nombre": "Yogachara",
-  "alias": [],
-  "resumen": "Escuela budista de «solo mente», de Asanga y Vasubandhu."
+  "alias": ["Yogācāra", "Yogacara", "Cittamātra", "Vijñaptimātra", "Faxiang", "Hossō"],
+  "resumen": "Tradición filosófica y contemplativa mahayana de Asaṅga y Vasubandhu: ocho conciencias, tres naturalezas, sólo representación y transformación del conocimiento."
  },
  "shaiva-siddhanta": {
   "nombre": "Shaiva siddhanta",

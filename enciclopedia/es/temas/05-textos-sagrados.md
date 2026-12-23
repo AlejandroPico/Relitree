@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 11816
+palabras: 11877
 fuentes:
   - "https://obnb.uk/p16707532-the-rigveda-the-earliest-religious-poetry-of-india"
   - "https://fid4sa-repository.ub.uni-heidelberg.de/110/1/VedicCanon_1997.pdf"
@@ -677,6 +677,10 @@ fuentes:
   - "https://falundafa.org/book/eng/pdf/dymf_en.pdf"
   - "https://plato.stanford.edu/archives/spr2026/entries/madhyamaka/"
   - "https://polyglotta.uio.no/index.php?page=volume&vid=1124"
+  - "https://plato.stanford.edu/archives/win2025/entries/yogacara/"
+  - "https://www.84000.co/translation/da0adcd3-4abf-406a-8021-b656a348fab8?main=open%3Atranslation%3Ab5e896be-5d43-411d-b81c-010c19d9ece7"
+  - "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_vasubandhu-triMzikAvijJaptikArikA.htm"
+  - "https://www.gretil.uni-goettingen.de/gretil/corpustei/transformations/html/sa_vasubandhu-viMzatikA-vijJaptimAtratAsiddhi.htm"
 ---
 
 # Textos sagrados del mundo comparados
@@ -1569,6 +1573,10 @@ El texto principal de [[falun|Falun Gong]], Zhuan Falun, de Li Hongzhi, procede 
 
 En [[madhyamaka|Madhyamaka]] las MMK de Nāgārjuna (27 capítulos) son un tratado, no un sūtra atribuido directamente al Buda. Su transmisión en sánscrito, chino y tibetano se estudia junto a los comentarios de Buddhapālita, Bhāviveka y Candrakīrti. Los textos Prajñāpāramitā, incluido el Sūtra del Corazón, proporcionan otro registro, escritural y litúrgico, del examen de la vacuidad. [663, 664, 570]
 
+## Yogachara: corpus, estrofas y traducciones
+
+El [[yogachara|Yogachara]] clásico articula el Saṃdhinirmocanasūtra con tratados de distinta extensión: Yogācārabhūmi, Mahāyānasaṃgraha, Viṃśatikā y Triṃśikā. Las atribuciones de los cinco tratados de Maitreya y la historia textual de las obras vinculadas a Asaṅga y Vasubandhu requieren cautela. El Chéng Wéishí Lùn chino de Xuanzang organiza comentarios indios a las Treinta estrofas; no es una versión literal de un solo comentario. [665, 666, 667, 668]
+
 ## Fuentes
 
 - UNESCO. [Tradition of Vedic chanting](https://ich.unesco.org/en/RL/vedic-chanting-00062).
@@ -2320,3 +2328,7 @@ En [[madhyamaka|Madhyamaka]] las MMK de Nāgārjuna (27 capítulos) son un trata
 662. [Li Hongzhi, Falun Dafa, manual de ejercicios (fuente primaria)](https://falundafa.org/book/eng/pdf/dymf_en.pdf).
 663. [Stanford Encyclopedia of Philosophy, Madhyamaka](https://plato.stanford.edu/archives/spr2026/entries/madhyamaka/).
 664. [Universidad de Oslo, Bibliotheca Polyglotta, Mūlamadhyamakakārikā (edición multilingüe y traducciones)](https://polyglotta.uio.no/index.php?page=volume&vid=1124).
+665. [Stanford Encyclopedia of Philosophy, Yogācāra](https://plato.stanford.edu/archives/win2025/entries/yogacara/).
+666. [84000, Unraveling the Intent (Saṃdhinirmocanasūtra, Toh 106, traducción de fuente primaria)](https://www.84000.co/translation/da0adcd3-4abf-406a-8021-b656a348fab8?main=open%3Atranslation%3Ab5e896be-5d43-411d-b81c-010c19d9ece7).
+667. [Vasubandhu, Triṃśikāvijñaptikārikā (GRETIL, texto sánscrito, fuente primaria)](https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_vasubandhu-triMzikAvijJaptikArikA.htm).
+668. [Vasubandhu, Viṃśatikā vijñaptimātratāsiddhi (GRETIL, texto sánscrito, fuente primaria)](https://www.gretil.uni-goettingen.de/gretil/corpustei/transformations/html/sa_vasubandhu-viMzatikA-vijJaptimAtratAsiddhi.htm).

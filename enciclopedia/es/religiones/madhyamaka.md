@@ -1,7 +1,7 @@
 ---
 estado: completo
 fase: E47
-palabras: 11190
+palabras: 11256
 ficha_resumen: {"Ámbito":"India histórica; recepción en Asia oriental y el Tíbet","Cronología":"Desde ca. 150; desarrollo indio y traducciones durante el primer milenio","Tipo":"Tradición filosófica del Mahayana","Maestros":"Nāgārjuna, Āryadeva, Buddhapālita, Bhāviveka, Candrakīrti, Śāntarakṣita, Śāntideva; Jízàng, Tsongkhapa y Gorampa","Textos":"Mūlamadhyamakakārikā, Catuḥśataka, Prasannapadā, Madhyamakāvatāra y Bodhicaryāvatāra","Doctrina":"Origen dependiente, vacuidad de naturaleza propia y dos verdades","Práctica":"Estudio, debate, meditación y ética del bodhisattva","Demografía":"Sin censo mundial independiente"}
 fuentes:
   - "https://plato.stanford.edu/entries/nagarjuna/"
@@ -26,6 +26,7 @@ fuentes:
   - "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/6_sastra/3_phil/buddh/nagmmk_u.htm"
   - "https://polyglotta.uio.no/index.php?page=volume&vid=1124"
   - "https://bodhicitta.tsadra.org/index.php/Texts/RKTST_3191"
+  - "https://plato.stanford.edu/archives/win2025/entries/yogacara/"
 ---
 # Madhyamaka
 
@@ -377,6 +378,10 @@ En el árbol de Relitree, Madhyamaka aparece como rama filosófica del Mahayana.
 
 El lector puede volver desde esta ficha al [[tema:textos-sagrados|estudio comparativo de los textos]], al [[tema:glosario-general|glosario general]] y a la exposición de [[mahayana|Mahayana]]. El rasgo decisivo de Madhyamaka no es una simple preferencia por una negación, sino el esfuerzo por no convertir ni la experiencia ordinaria ni la descripción de su carácter dependiente en una sustancia autosuficiente. Su historia ofrece un ejemplo notable de cómo la actividad argumentativa puede formar parte de un camino religioso cuyos objetivos incluyen sabiduría, responsabilidad y compasión.
 
+## Yogachara como interlocutor histórico
+
+[[yogachara|Yogachara]] desarrolla modelos de ocho conciencias, tres naturalezas y sólo representación. Una parte de los debates se refiere al estatuto de las apariencias y al riesgo de reificar la conciencia. La síntesis de Śāntarakṣita permite comprender cómo ciertos recursos yogācāra se articulan con la crítica última madhyamaka; no equivale a identificar todas las tesis de ambas tradiciones. Las interpretaciones regionales y los géneros textuales requieren distinguirse.  [23, 12]
+
 ## Fuentes
 
 1. [Stanford Encyclopedia of Philosophy, Nāgārjuna](https://plato.stanford.edu/entries/nagarjuna/).
@@ -401,3 +406,4 @@ El lector puede volver desde esta ficha al [[tema:textos-sagrados|estudio compar
 20. [GRETIL (Universidad de Gotinga), Mūlamadhyamakakārikā, texto en sánscrito (fuente primaria)](https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/6_sastra/3_phil/buddh/nagmmk_u.htm).
 21. [Universidad de Oslo, Bibliotheca Polyglotta, Mūlamadhyamakakārikā (edición multilingüe y traducciones)](https://polyglotta.uio.no/index.php?page=volume&vid=1124).
 22. [Tsadra Foundation, Catuḥśatakaśāstranāmakārikā, ficha bibliográfica](https://bodhicitta.tsadra.org/index.php/Texts/RKTST_3191).
+23. [Stanford Encyclopedia of Philosophy, Yogācāra](https://plato.stanford.edu/archives/win2025/entries/yogacara/).

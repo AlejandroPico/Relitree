@@ -1,5 +1,9 @@
 # Relitree
 
+**Versión 1.8.133**
+
+E47.5a completa Yogachara con 12.043 palabras de cuerpo, 22 figuras (una fotografía acreditada reutilizada y veintiún esquemas originales) y 25 referencias. Estudio de Asaṅga y Vasubandhu, corpus, ocho conciencias, semillas, tres naturalezas, sólo representación, transformación del soporte, epistemología, Paramārtha, Xuanzang, Faxiang y Hossō, debate con Madhyamaka y recepción tibetana. Actualización acumulativa de E01 (05–10), Budismo, Mahayana, Budismo chino, Madhyamaka y Kegon. E47: nueve de doce entradas; quedan tres. Siguiente: Vajrayana (E47.5b).
+
 **Versión 1.8.132**
 
 E47.4b completa Madhyamaka con 11.190 palabras de cuerpo, 16 figuras (una fotografía acreditada reutilizada y quince esquemas originales) y 22 referencias. Análisis de Nāgārjuna, las MMK, naturaleza propia, origen dependiente, dos verdades, Āryadeva, Buddhapālita, Bhāviveka, Candrakīrti, Śāntarakṣita, Śāntideva, Sanlun, Sanron y recepción tibetana. Actualización acumulativa de E01 (05–10), Budismo, Mahayana, Budismo chino y Huayan. E47: ocho de doce entradas; quedan cuatro. Siguiente: Yogachara (E47.5a).
@@ -609,3 +613,5 @@ Relitree 1.8.130. E47.3b completa Kegon con 11.738 palabras de cuerpo, 16 figura
 Relitree 1.8.131. E47.4a completa Falun Gong con 11.947 palabras de cuerpo, 19 figuras originales y 35 referencias. Se estudian Li Hongzhi, qigong, Zhuan Falun, Zhen-Shan-Ren, ejercicios, distinción entre doctrina y evidencia clínica, prohibición de 1999, represión, denuncias de extracción forzada de órganos con contraste de fuentes, diáspora, Shen Yun, The Epoch Times y el estado de los datos demográficos. Sin censo contemporáneo independiente ni emblema sin licencia. Revisión acumulativa de E01 (05–10), Budismo, Budismo chino y enlace desde el borrador de Taoísmo. E47: siete de doce entradas; quedan cinco. Siguiente: Madhyamaka (E47.4b).
 
 - **1.8.132:** E47.4b completa Madhyamaka con 11.190 palabras de cuerpo, 16 figuras (una fotografía acreditada reutilizada y quince esquemas originales) y 22 referencias. Análisis de Nāgārjuna, las MMK, naturaleza propia, origen dependiente, dos verdades, Āryadeva, Buddhapālita, Bhāviveka, Candrakīrti, Śāntarakṣita, Śāntideva, Sanlun, Sanron y recepción tibetana. Actualización acumulativa de E01 (05–10), Budismo, Mahayana, Budismo chino y Huayan. E47: ocho de doce entradas; quedan cuatro. Siguiente: Yogachara (E47.5a).
+
+- **1.8.133:** E47.5a completa Yogachara con 12.043 palabras de cuerpo, 22 figuras (una fotografía acreditada reutilizada y veintiún esquemas originales) y 25 referencias. Estudio de Asaṅga y Vasubandhu, corpus, ocho conciencias, semillas, tres naturalezas, sólo representación, transformación del soporte, epistemología, Paramārtha, Xuanzang, Faxiang y Hossō, debate con Madhyamaka y recepción tibetana. Actualización acumulativa de E01 (05–10), Budismo, Mahayana, Budismo chino, Madhyamaka y Kegon. E47: nueve de doce entradas; quedan tres. Siguiente: Vajrayana (E47.5b).

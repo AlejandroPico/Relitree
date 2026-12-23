@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 11420
+palabras: 11480
 fuentes:
   - "https://fid4sa-repository.ub.uni-heidelberg.de/110/1/VedicCanon_1997.pdf"
   - "https://ich.unesco.org/en/RL/vedic-chanting-00062"
@@ -791,6 +791,9 @@ fuentes:
   - "https://www.mdpi.com/2077-1444/14/10/1221"
   - "https://plato.stanford.edu/entries/tsongkhapa/"
   - "https://plato.stanford.edu/entries/gorampa/"
+  - "https://plato.stanford.edu/archives/win2025/entries/yogacara/"
+  - "https://iep.utm.edu/xuanzang/"
+  - "https://journals.ub.uni-heidelberg.de/index.php/jiabs/article/download/8793/2700/8601"
 ---
 
 # Historia del estudio de las religiones
@@ -1662,6 +1665,10 @@ David Ownby (2003 y 2008) relaciona [[falun|Falun Gong]] con la historia cultura
 ## Madhyamaka: estratos de la historia intelectual
 
 La biografía de Nāgārjuna, activo aproximadamente entre los siglos II y III, no debe confundirse con su hagiografía. El análisis de manuscritos, traducciones y comentarios distingue los autores indios de las categorías doxográficas tibetanas posteriores, como Prāsaṅgika y Svātantrika. [[madhyamaka|La ficha extensa]] compara también la recepción de los tres tratados en China y Japón y el debate entre interpretaciones. [771, 772, 773, 774]
+
+## Yogachara: corpus y hermenéutica histórica
+
+Los estudios de [[yogachara|Yogachara]] distinguen los estratos del Yogācārabhūmi, las atribuciones a Asaṅga, Maitreya y Vasubandhu, y las elaboraciones de los comentaristas indios, chinos y tibetanos. Los tres giros de la rueda del Dharma son una clasificación hermenéutica de las enseñanzas, no una cronología histórica de tres actos verificables. El debate moderno acerca del idealismo requiere distinguir argumentos y textos. [775, 776, 777]
 
 ## Fuentes
 
@@ -2539,3 +2546,6 @@ La biografía de Nāgārjuna, activo aproximadamente entre los siglos II y III, 
 772. [Religions, estudio histórico sobre la transmisión temprana de Sanlun](https://www.mdpi.com/2077-1444/14/10/1221).
 773. [Stanford Encyclopedia of Philosophy, Tsongkhapa](https://plato.stanford.edu/entries/tsongkhapa/).
 774. [Stanford Encyclopedia of Philosophy, Gorampa](https://plato.stanford.edu/entries/gorampa/).
+775. [Stanford Encyclopedia of Philosophy, Yogācāra](https://plato.stanford.edu/archives/win2025/entries/yogacara/).
+776. [Internet Encyclopedia of Philosophy, Xuanzang](https://iep.utm.edu/xuanzang/).
+777. [Journal of the International Association of Buddhist Studies, Lost in China, Found in Tibet: How Wonch'uk Became the Author of the Great Chinese Commentary](https://journals.ub.uni-heidelberg.de/index.php/jiabs/article/download/8793/2700/8601).

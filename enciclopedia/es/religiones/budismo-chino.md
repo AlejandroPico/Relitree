@@ -1,7 +1,7 @@
 ---
 estado: completo
 fase: E45
-palabras: 10814
+palabras: 10869
 ficha_resumen: {"Ámbito":"China y redes culturales siníticas e internacionales","Cronología":"Traducciones documentadas desde el siglo II","Tipo":"Familia de tradiciones budistas predominantemente mahayana","Escuelas":"Tiantai, Huayan, Sanlun, Faxiang, Chan, Tierra Pura y otras","Textos":"Canon budista chino, sutras, vinayas y tratados","Patrimonio":"Mogao, Yungang, Longmen y montañas sagradas","Demografía":"Medidas de identificación y creencia diferenciadas"}
 fuentes:
   - "https://doi.org/10.1093/obo/9780199920082-0166"
@@ -57,6 +57,10 @@ fuentes:
   - "https://plato.stanford.edu/archives/spr2026/entries/madhyamaka/"
   - "https://www.mdpi.com/2077-1444/14/10/1221"
   - "https://www.rep.routledge.com/articles/overview/buddhist-philosophy-chinese/v-1/sections/indian-transplants-madhyamaka-and-icchantikas"
+  - "https://plato.stanford.edu/archives/win2025/entries/yogacara/"
+  - "https://iep.utm.edu/xuanzang/"
+  - "https://journals.ub.uni-heidelberg.de/index.php/jiabs/article/download/8793/2700/8601"
+  - "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002654382"
 ---
 # Budismo chino
 
@@ -490,6 +494,10 @@ La figura de Khương Tăng Hội, activo en el siglo III, ilustra la circulaci�
 
 Las traducciones vinculadas a Kumārajīva transmitieron el Zhōnglùn, el Shí'èr mén lùn y el Bǎilùn. El linaje de los tres tratados, asociado posteriormente a Jízàng (549–623), articuló la crítica de los extremos y las dos verdades. [[madhyamaka|Madhyamaka]] documenta esta recepción, la tradición japonesa Sanron y la necesidad de distinguir el corpus chino de las clasificaciones indo-tibetanas posteriores. [51, 52, 53]
 
+## Yogachara en China: traducciones y Faxiang
+
+Antes de la síntesis de Xuanzang, Paramārtha transmitió textos yogācāra. El Chéng Wéishí Lùn organiza comentarios indios a las Treinta estrofas; Kuījī desarrolló interpretaciones asociadas a Faxiang y Wŏnch'ŭk comentó el Saṃdhinirmocana, con recepción posterior tibetana. [[yogachara|Yogachara]] aborda la pluralidad de interpretaciones de la conciencia, sus recepciones chinas y su relación con Hossō en Japón. [54, 55, 56, 57]
+
 ## Fuentes
 
 1. [Christoph Anderl, Bart Dessein y Ann Heirman, Buddhism, Oxford Bibliographies in Chinese Studies](https://doi.org/10.1093/obo/9780199920082-0166).
@@ -591,3 +599,7 @@ Las traducciones vinculadas a Kumārajīva transmitieron el Zhōnglùn, el Shí'
 51. [Stanford Encyclopedia of Philosophy, Madhyamaka](https://plato.stanford.edu/archives/spr2026/entries/madhyamaka/).
 52. [Religions, estudio histórico sobre la transmisión temprana de Sanlun](https://www.mdpi.com/2077-1444/14/10/1221).
 53. [Routledge Encyclopedia of Philosophy, Indian Transplants: Madhyamaka and Icchantikas](https://www.rep.routledge.com/articles/overview/buddhist-philosophy-chinese/v-1/sections/indian-transplants-madhyamaka-and-icchantikas).
+54. [Stanford Encyclopedia of Philosophy, Yogācāra](https://plato.stanford.edu/archives/win2025/entries/yogacara/).
+55. [Internet Encyclopedia of Philosophy, Xuanzang](https://iep.utm.edu/xuanzang/).
+56. [Journal of the International Association of Buddhist Studies, Lost in China, Found in Tibet: How Wonch'uk Became the Author of the Great Chinese Commentary](https://journals.ub.uni-heidelberg.de/index.php/jiabs/article/download/8793/2700/8601).
+57. [KCI, Bunhwang Wonhyo’s and Samjang Paramārtha’s understanding of the Mahāyānasaṃgraha](https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002654382).

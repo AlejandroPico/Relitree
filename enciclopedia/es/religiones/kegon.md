@@ -1,7 +1,7 @@
 ---
 estado: completo
 fase: E47
-palabras: 11738
+palabras: 11794
 ficha_resumen: {"Ámbito":"Japón; intercambios con China y Corea","Cronología":"Hacia 736–740; consagración de Vairocana en 752","Maestros":"Shinjō, Rōben; Chōgen, Myōe, Sōshō, Gyōnen, Kōkei","Tipo":"Escuela japonesa del Mahāyāna derivada de Huayan","Textos":"Avataṃsaka (Kegonkyō), comentarios de Fazang y Chengguan, tratados japoneses","Doctrina":"Interdependencia, cuatro ámbitos del Dharma, seis características y clasificación de enseñanzas","Centro":"Tōdai-ji, Nara; Kōzan-ji, Kioto","Demografía":"Sin censo independiente comprobado"}
 fuentes:
   - "https://www.encyclopediaofbuddhism.org/wiki/Kegon"
@@ -30,6 +30,9 @@ fuentes:
   - "https://doi.org/10.1093/obo/9780195393521-0253"
   - "https://doi.org/10.1080/09608788.2018.1563768"
   - "https://www.religion.uga.edu/sites/default/files/inline-files/japanese_buddhism.pdf"
+  - "https://plato.stanford.edu/archives/win2025/entries/yogacara/"
+  - "https://www.encyclopediaofbuddhism.org/wiki/Hoss%C5%8D"
+  - "https://www.kohfukuji.com/english/"
 ---
 # Kegon
 
@@ -375,6 +378,10 @@ El hilo común entre las enseñanzas, la antigua capital y las sucesivas restaur
 
 La contribución específica de Kegon a la historia de la filosofía budista consiste en la recepción y el desarrollo japonés de sistemas de análisis de lo uno y lo múltiple, la relación entre causalidad y vacuidad, y los modos en que un entramado de condiciones se hace inteligible en diversos puntos de vista. Su importancia para la historia social y artística procede de un conjunto documentado de prácticas, instituciones y monumentos. La comparación entre ambos terrenos impide reducir al Gran Buda a mera ilustración de una teoría o transformar la teoría en simple justificación de un edificio. Se trata de dos dimensiones que se interpretan recíprocamente, pero que también tienen historias propias.
 
+## Kegon y Hossō: tradiciones doctrinales de Nara
+
+La recepción de Faxiang en Japón, Hossō, se vincula a los tratados de [[yogachara|Yogachara]] y a la investigación de la conciencia. Tanto Hossō como Kegon pertenecen a la historia de las tradiciones de estudio de Nara, con ambientes de transmisión conectados a China y Corea; sus programas de comentario y sus modelos filosóficos no son idénticos. [27, 28, 29]
+
 ## Fuentes
 
 1. [Encyclopedia of Buddhism, Kegon](https://www.encyclopediaofbuddhism.org/wiki/Kegon).
@@ -403,3 +410,6 @@ La contribución específica de Kegon a la historia de la filosofía budista con
 24. [Oxford Bibliographies, Huayan Buddhism](https://doi.org/10.1093/obo/9780195393521-0253).
 25. [Nicholaos Jones, The Architecture of Fazang’s Six Characteristics, British Journal for the History of Philosophy (2019)](https://doi.org/10.1080/09608788.2018.1563768).
 26. [University of Georgia, The Foundations of Japanese Buddhism](https://www.religion.uga.edu/sites/default/files/inline-files/japanese_buddhism.pdf).
+27. [Stanford Encyclopedia of Philosophy, Yogācāra](https://plato.stanford.edu/archives/win2025/entries/yogacara/).
+28. [Encyclopedia of Buddhism, East Asian Yogacara (Hossō)](https://www.encyclopediaofbuddhism.org/wiki/Hoss%C5%8D).
+29. [Kōfuku-ji, sitio institucional](https://www.kohfukuji.com/english/).

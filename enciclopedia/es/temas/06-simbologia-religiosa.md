@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 11229
+palabras: 11280
 fuentes:
   - "https://academic.oup.com/book/50014/chapter-abstract/422709244"
   - "https://gretil.sub.uni-goettingen.de/gretil.htm"
@@ -627,6 +627,7 @@ fuentes:
   - "https://www.todaiji.or.jp/en/information/nandaimon/"
   - "https://www.falundafa.org/intro/0-falun.htm"
   - "https://plato.stanford.edu/archives/spr2026/entries/madhyamaka/"
+  - "https://plato.stanford.edu/archives/win2025/entries/yogacara/"
 ---
 
 # Simbología religiosa comparada
@@ -1485,6 +1486,10 @@ El Daibutsu de Tōdai-ji expresa la devoción a Vairocana en [[kegon|Kegon]]. La
 
 El círculo de vacuidad empleado en [[madhyamaka|Madhyamaka]] es un motivo original de Relitree, no un símbolo histórico oficial. Las figuras de Nāgārjuna pueden asociarse a nāga en narrativas e iconografías religiosas. El motivo remite a la transmisión tradicional de la sabiduría, no verifica históricamente esas narraciones ni identifica la vacuidad con un vacío físico. [615]
 
+## Yogachara: símbolos de conciencia y transmisión
+
+El gráfico de ocho conciencias de [[yogachara|Yogachara]] es un motivo editorial de Relitree, no un símbolo histórico universal ni un mapa anatómico. En contextos de Asia oriental y tibetanos se encuentran representaciones de Asaṅga, Vasubandhu y Maitreya; los motivos budistas comunes no permiten identificar una escuela filosófica concreta sin otros datos. [616]
+
 ## Fuentes
 
 - The Metropolitan Museum of Art. [The Art of South and Southeast Asia: A Resource for Educators](https://resources.metmuseum.org/resources/metpublications/pdf/The_Art_of_South_and_Southeast_Asia_A_Resource_for_Educators.pdf). Apartados de iconografía budista.
@@ -2184,3 +2189,4 @@ El círculo de vacuidad empleado en [[madhyamaka|Madhyamaka]] es un motivo origi
 613. [Tōdai-ji, Nandai-mon](https://www.todaiji.or.jp/en/information/nandaimon/).
 614. [Falun Dafa, explicación institucional del emblema (fuente primaria)](https://www.falundafa.org/intro/0-falun.htm).
 615. [Stanford Encyclopedia of Philosophy, Madhyamaka](https://plato.stanford.edu/archives/spr2026/entries/madhyamaka/).
+616. [Stanford Encyclopedia of Philosophy, Yogācāra](https://plato.stanford.edu/archives/win2025/entries/yogacara/).

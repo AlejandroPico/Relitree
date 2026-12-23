@@ -1,7 +1,7 @@
 ---
 estado: completo
 fase: E45
-palabras: 11330
+palabras: 11382
 ficha_resumen: {"Ámbito":"India histórica, Asia oriental, Himalaya y redes internacionales","Cronología":"Documentación desde los primeros siglos de nuestra era","Tipo":"Familia de tradiciones budistas","Ideal":"Camino del bodhisattva y aspiración a la budeidad","Textos":"Sutras mahayana, tratados y comentarios","Filosofías":"Madhyamaka, Yogācāra y desarrollos regionales","Demografía":"Sin recuento universal desglosado por escuela"}
 fuentes:
   - "https://doi.org/10.1093/obo/9780195393521-0145"
@@ -68,6 +68,7 @@ fuentes:
   - "https://www.encyclopediaofbuddhism.org/wiki/Kegon"
   - "https://buddhiststudies.stanford.edu/publications/shingon-refractions-myoe-and-mantra-light"
   - "https://plato.stanford.edu/archives/spr2026/entries/madhyamaka/"
+  - "https://plato.stanford.edu/archives/win2025/entries/yogacara/"
 ---
 # Budismo mahayana
 
@@ -546,6 +547,10 @@ En la tradición japonesa [[kegon|Kegon]], el Avataṃsaka, las perspectivas del
 
 [[madhyamaka|Madhyamaka]] desarrolla una crítica de la existencia propia compatible con la eficacia convencional. Las MMK de Nāgārjuna, el itinerario de Candrakīrti y las estrofas de Śāntideva vinculan razonamiento y camino del bodhisattva. Los métodos y la interpretación de las dos verdades suscitaron importantes debates indios y tibetanos; no son una doctrina uniforme sobre la inexistencia del mundo. [64]
 
+## Yogachara: sólo representación y etapas de cultivo
+
+La literatura de [[yogachara|Yogachara]] vincula conciencia, impresiones, tres naturalezas y transformación del soporte con el itinerario del bodhisattva. La clasificación de los tres giros del Dharma del Saṃdhinirmocana es una propuesta hermenéutica. Las relaciones con Madhyamaka incluyen controversia y síntesis, como en Śāntarakṣita; las categorías del árbol no agotan esas propuestas transversales. [65]
+
 ## Fuentes
 
 1. [David Drewes, Early Mahayana, Oxford Bibliographies in Buddhism](https://doi.org/10.1093/obo/9780195393521-0145).
@@ -666,3 +671,4 @@ En la tradición japonesa [[kegon|Kegon]], el Avataṃsaka, las perspectivas del
 62. [Encyclopedia of Buddhism, Kegon](https://www.encyclopediaofbuddhism.org/wiki/Kegon).
 63. [Mark Unno, Shingon Refractions: Myōe and the Mantra of Light (2004)](https://buddhiststudies.stanford.edu/publications/shingon-refractions-myoe-and-mantra-light).
 64. [Stanford Encyclopedia of Philosophy, Madhyamaka](https://plato.stanford.edu/archives/spr2026/entries/madhyamaka/).
+65. [Stanford Encyclopedia of Philosophy, Yogācāra](https://plato.stanford.edu/archives/win2025/entries/yogacara/).

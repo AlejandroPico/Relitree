@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 11255
+palabras: 11296
 fuentes:
   - "https://fid4sa-repository.ub.uni-heidelberg.de/110/1/VedicCanon_1997.pdf"
   - "https://vedicheritage.gov.in/introduction/"
@@ -732,6 +732,9 @@ fuentes:
   - "https://www.hrw.org/report/2002/02/07/dangerous-meditation/chinas-campaign-against-falungong"
   - "https://plato.stanford.edu/archives/spr2026/entries/madhyamaka/"
   - "https://plato.stanford.edu/entries/twotruths-india/"
+  - "https://plato.stanford.edu/archives/win2025/entries/yogacara/"
+  - "https://plato.stanford.edu/entries/vasubandhu/"
+  - "https://www.84000.co/translation/da0adcd3-4abf-406a-8021-b656a348fab8?main=open%3Atranslation%3Ab5e896be-5d43-411d-b81c-010c19d9ece7"
 ---
 
 # Glosario general
@@ -1734,6 +1737,10 @@ Qigong designa un conjunto diverso de prácticas de movimiento, respiración y a
 
 **Svabhāva:** naturaleza propia; en la crítica madhyamaka, existencia independiente de condiciones. **Śūnyatā:** ausencia de tal naturaleza, no aniquilación. **Pratītyasamutpāda:** origen dependiente. **Saṃvṛtisatya y paramārthasatya:** verdad convencional y última; distinción interpretada de diversas maneras. **Prāsaṅgika y Svātantrika:** denominaciones doxográficas tibetanas. Véase [[madhyamaka|Madhyamaka]]. [712, 713]
 
+## Yogachara: conciencia y tres naturalezas
+
+**Vijñaptimātra:** sólo representación o manifestación cognitiva. **Ālayavijñāna:** conciencia de base condicionada, relacionada con semillas (bīja). **Kliṣṭamanas:** apropiación mental afligida. **Parikalpita, paratantra, pariniṣpanna:** naturalezas imaginada, dependiente y consumada. **Āśrayaparāvṛtti:** transformación del soporte. Véase [[yogachara|Yogachara]]; estos términos no son categorías anatómicas o clínicas. [714, 715, 716]
+
 ## Fuentes
 
 - Relitree. [Guía para agentes y colaboradores](https://github.com/AlejandroPico/Relitree/blob/main/agentes.md).
@@ -2544,3 +2551,6 @@ Qigong designa un conjunto diverso de prácticas de movimiento, respiración y a
 711. [Human Rights Watch, Dangerous Meditation: China's Campaign Against Falungong (2002)](https://www.hrw.org/report/2002/02/07/dangerous-meditation/chinas-campaign-against-falungong).
 712. [Stanford Encyclopedia of Philosophy, Madhyamaka](https://plato.stanford.edu/archives/spr2026/entries/madhyamaka/).
 713. [Stanford Encyclopedia of Philosophy, The Theory of Two Truths in India](https://plato.stanford.edu/entries/twotruths-india/).
+714. [Stanford Encyclopedia of Philosophy, Yogācāra](https://plato.stanford.edu/archives/win2025/entries/yogacara/).
+715. [Stanford Encyclopedia of Philosophy, Vasubandhu](https://plato.stanford.edu/entries/vasubandhu/).
+716. [84000, Unraveling the Intent (Saṃdhinirmocanasūtra, Toh 106, traducción de fuente primaria)](https://www.84000.co/translation/da0adcd3-4abf-406a-8021-b656a348fab8?main=open%3Atranslation%3Ab5e896be-5d43-411d-b81c-010c19d9ece7).
