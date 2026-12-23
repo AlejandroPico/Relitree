@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 11923
+palabras: 11982
 fuentes:
   - "https://obnb.uk/p16707532-the-rigveda-the-earliest-religious-poetry-of-india"
   - "https://fid4sa-repository.ub.uni-heidelberg.de/110/1/VedicCanon_1997.pdf"
@@ -686,6 +686,10 @@ fuentes:
   - "https://scholar.84000.co/article/unexcelled-yoga-tantras-kangyur-section"
   - "https://84000.co/canon/guhyasamaja-and-related-tantras"
   - "https://84000.co/translation/621a141b-6c2f-4810-9dc6-96d6ea3ac757"
+  - "https://academic.oup.com/reference/62340/reference-article-abstract/554136224"
+  - "https://www.degruyterbrill.com/document/isbn/9789004204010/html"
+  - "https://www.bdkamerica.org/product/the-vairocanabhisambodhi-sutra/"
+  - "https://www.bdkamerica.org/product/two-esoteric-sutras/"
 ---
 
 # Textos sagrados del mundo comparados
@@ -1586,6 +1590,10 @@ El [[yogachara|Yogachara]] clásico articula el Saṃdhinirmocanasūtra con trat
 
 [[vajrayana|Vajrayana]] reúne familias de tantras, sūtras con dhāraṇī, comentarios y sādhana. El Mahāvairocanābhisaṃbodhi y el Sarvatathāgatatattvasaṃgraha son fundamentales en Asia oriental; Guhyasamāja, Hevajra, Cakrasaṃvara y Kālacakra tienen especial importancia en ámbitos indotibetanos. Las categorías de los cánones y los linajes no constituyen una clasificación universal idéntica. [669, 670, 671, 672, 673]
 
+## Zhenyan: traducciones esotéricas de los Tang
+
+El [[zhenyan|budismo esotérico chino]] desarrolló un corpus que incluye el Dà rì jīng (T.848), textos de la cumbre del vajra (T.865) y Susiddhikara (T.893). Las numeraciones son de la edición Taishō. Los equipos de traducción y los comentarios de Śubhakarasiṃha, Yixing, Vajrabodhi y Amoghavajra constituyen un proceso colectivo, no una composición simultánea de todos los tantras. [674, 675, 676, 677]
+
 ## Fuentes
 
 - UNESCO. [Tradition of Vedic chanting](https://ich.unesco.org/en/RL/vedic-chanting-00062).
@@ -2346,3 +2354,7 @@ El [[yogachara|Yogachara]] clásico articula el Saṃdhinirmocanasūtra con trat
 671. [84000, Unexcelled Yoga Tantras, sección del Kangyur](https://scholar.84000.co/article/unexcelled-yoga-tantras-kangyur-section).
 672. [84000, Guhyasamāja and Related Tantras](https://84000.co/canon/guhyasamaja-and-related-tantras).
 673. [84000, The Tantra of Siddhaikavīra (traducción de fuente primaria)](https://84000.co/translation/621a141b-6c2f-4810-9dc6-96d6ea3ac757).
+674. [Oxford Bibliographies, Esoteric Buddhism in China (Zhenyan and Mijiao)](https://academic.oup.com/reference/62340/reference-article-abstract/554136224).
+675. [Charles D. Orzech, Henrik H. Sørensen y Richard K. Payne (eds.), Esoteric Buddhism and the Tantras in East Asia (Brill)](https://www.degruyterbrill.com/document/isbn/9789004204010/html).
+676. [BDK America, The Vairocanābhisaṃbodhi Sutra (traducción del texto chino, fuente primaria)](https://www.bdkamerica.org/product/the-vairocanabhisambodhi-sutra/).
+677. [BDK America, Two Esoteric Sutras (traducciones de fuentes primarias)](https://www.bdkamerica.org/product/two-esoteric-sutras/).

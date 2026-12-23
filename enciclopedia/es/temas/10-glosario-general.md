@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 11331
+palabras: 11361
 fuentes:
   - "https://fid4sa-repository.ub.uni-heidelberg.de/110/1/VedicCanon_1997.pdf"
   - "https://vedicheritage.gov.in/introduction/"
@@ -738,6 +738,9 @@ fuentes:
   - "https://academic.oup.com/book/51700"
   - "https://scholar.84000.co/article/yoga-tantras-kangyur-section"
   - "https://rubinmuseum.org/the-mandala-a-guide-to-transformation/"
+  - "https://academic.oup.com/reference/62340/reference-article-abstract/554136224"
+  - "https://www.degruyterbrill.com/document/isbn/9789004204010/html"
+  - "https://www.bdkamerica.org/product/the-vairocanabhisambodhi-sutra/"
 ---
 
 # Glosario general
@@ -1748,6 +1751,10 @@ Qigong designa un conjunto diverso de prácticas de movimiento, respiración y a
 
 **Vajra:** instrumento y símbolo adamantino. **Abhiṣeka:** iniciación o consagración. **Samaya:** compromisos de transmisión. **Maṇḍala:** ámbito simbólico ritual. **Mantra y mudrā:** fórmula y gesto. **Sādhana:** procedimiento de práctica. **Yidam:** figura meditativa en tradiciones tibetanas. Véase [[vajrayana|Vajrayana]]. [717, 718, 719]
 
+## Zhenyan: términos de la transmisión china
+
+**Zhēnyán (真言):** palabra verdadera, mantra. **Mìjiào (密教):** enseñanza esotérica. **Guàndǐng (灌頂):** iniciación o consagración. **Dà rì jīng:** texto de Mahāvairocana. **Jin'gangding:** familia de textos de la cumbre vajra. Véase [[zhenyan|Zhenyan]]. [720, 721, 722]
+
 ## Fuentes
 
 - Relitree. [Guía para agentes y colaboradores](https://github.com/AlejandroPico/Relitree/blob/main/agentes.md).
@@ -2564,3 +2571,6 @@ Qigong designa un conjunto diverso de prácticas de movimiento, respiración y a
 717. [David B. Gray, The Buddhist Tantras: A Guide (Oxford)](https://academic.oup.com/book/51700).
 718. [84000, Yoga Tantras, sección del Kangyur](https://scholar.84000.co/article/yoga-tantras-kangyur-section).
 719. [Rubin Museum, The Mandala: A Guide to Transformation](https://rubinmuseum.org/the-mandala-a-guide-to-transformation/).
+720. [Oxford Bibliographies, Esoteric Buddhism in China (Zhenyan and Mijiao)](https://academic.oup.com/reference/62340/reference-article-abstract/554136224).
+721. [Charles D. Orzech, Henrik H. Sørensen y Richard K. Payne (eds.), Esoteric Buddhism and the Tantras in East Asia (Brill)](https://www.degruyterbrill.com/document/isbn/9789004204010/html).
+722. [BDK America, The Vairocanābhisaṃbodhi Sutra (traducción del texto chino, fuente primaria)](https://www.bdkamerica.org/product/the-vairocanabhisambodhi-sutra/).

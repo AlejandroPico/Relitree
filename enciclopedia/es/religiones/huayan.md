@@ -1,7 +1,7 @@
 ---
 estado: completo
 fase: E47
-palabras: 11846
+palabras: 11888
 ficha_resumen: {"Ámbito":"China; transmisión a Corea y Japón","Cronología":"Hacia 600 (referencia aproximada), sistematización durante los Tang","Maestros":"Dushun, Zhiyan, Fazang, Chengguan y Zongmi; Li Tongxuan y Uisang","Tipo":"Escuela exegética y contemplativa del Mahāyāna","Textos":"Avataṃsaka (Huayan jing), Daśabhūmika, Gaṇḍavyūha y tratados de los maestros","Doctrina":"Originación dependiente, interpenetración sin obstáculos, cuatro ámbitos del Dharma, vehículo único","Práctica":"Estudio, contemplación, votos de Samantabhadra, recitación y ofrendas","Demografía":"No determinada de manera independiente"}
 fuentes:
   - "https://plato.stanford.edu/entries/buddhism-huayan/"
@@ -34,6 +34,9 @@ fuentes:
   - "https://cir.nii.ac.jp/crid/1390852252713688320"
   - "https://buddhiststudies.stanford.edu/publications/shingon-refractions-myoe-and-mantra-light"
   - "https://plato.stanford.edu/archives/spr2026/entries/madhyamaka/"
+  - "https://academic.oup.com/reference/62340/reference-article-abstract/554136224"
+  - "https://www.degruyterbrill.com/document/isbn/9789004204010/html"
+  - "https://www.bdkamerica.org/product/the-vairocanabhisambodhi-sutra/"
 ---
 # Huayan
 
@@ -389,6 +392,10 @@ La recepción naraense del Avataṃsaka tuvo cauces chinos y coreanos. Shinjō y
 
 La reflexión huayan sobre originación dependiente e interpenetración se relaciona con temas mahayana también tratados por [[madhyamaka|Madhyamaka]]. No debe confundirse la exposición de los cuatro ámbitos del Dharma y las lecturas del Avataṃsaka con la investigación de las MMK ni deducir una identidad escolar de un vocabulario compartido. [30]
 
+## Zhenyan y Vairocana: proximidad sin identidad doctrinal
+
+[[zhenyan|El budismo esotérico chino]] relaciona a Mahāvairocana con programas de mantra, consagración y maṇḍala. La importancia de Vairocana en Huayan permite una comparación de marcos mahayana, pero la interpretación del Avataṃsaka y la interpenetración no se identifican con las transmisiones rituales Tang. [31, 32, 33]
+
 ## Fuentes
 
 1. [Stanford Encyclopedia of Philosophy, Huayan Buddhism](https://plato.stanford.edu/entries/buddhism-huayan/).
@@ -421,3 +428,6 @@ La reflexión huayan sobre originación dependiente e interpenetración se relac
 28. [Japanese Association of Indian and Buddhist Studies, estudio del Kegon gokyō kenjōshō de Gyōnen](https://cir.nii.ac.jp/crid/1390852252713688320).
 29. [Mark Unno, Shingon Refractions: Myōe and the Mantra of Light (2004)](https://buddhiststudies.stanford.edu/publications/shingon-refractions-myoe-and-mantra-light).
 30. [Stanford Encyclopedia of Philosophy, Madhyamaka](https://plato.stanford.edu/archives/spr2026/entries/madhyamaka/).
+31. [Oxford Bibliographies, Esoteric Buddhism in China (Zhenyan and Mijiao)](https://academic.oup.com/reference/62340/reference-article-abstract/554136224).
+32. [Charles D. Orzech, Henrik H. Sørensen y Richard K. Payne (eds.), Esoteric Buddhism and the Tantras in East Asia (Brill)](https://www.degruyterbrill.com/document/isbn/9789004204010/html).
+33. [BDK America, The Vairocanābhisaṃbodhi Sutra (traducción del texto chino, fuente primaria)](https://www.bdkamerica.org/product/the-vairocanabhisambodhi-sutra/).

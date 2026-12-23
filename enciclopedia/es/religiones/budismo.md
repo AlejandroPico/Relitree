@@ -1,7 +1,7 @@
 ---
 estado: completo
 fase: E42
-palabras: 19308
+palabras: 19352
 titulo_indice: Budismo
 ficha_resumen: {"Cronología":"Desde aproximadamente 450 a. C.; actividad de Gautama","Origen":"Norte del subcontinente indio; medio shramánico","Enseñanzas":"Cuatro nobles verdades, sendero óctuple, karma, no-yo y liberación","Textos":"Canon pali, colecciones chinas y tibetanas, sutras y tratados","Tradiciones":"Theravada, mahayana y vajrayana; linajes y escuelas diversos","Comunidades":"Sangha monástica y laica; redes internacionales","Población":"324 millones de afiliados estimados en 2020 (Pew, 2025)"}
 fuentes:
@@ -148,6 +148,9 @@ fuentes:
   - "https://cup.columbia.edu/book/indian-esoteric-buddhism/9780231126182/"
   - "https://academic.oup.com/book/51700"
   - "https://academic.oup.com/book/10185/chapter-abstract/157757443"
+  - "https://academic.oup.com/reference/62340/reference-article-abstract/554136224"
+  - "https://cup.columbia.edu/book/chinese-esoteric-buddhism/9780231194082/"
+  - "https://idp.bl.uk/blog/esoteric-buddhism-at-dunhuang/"
 ---
 
 # Budismo
@@ -940,6 +943,10 @@ La corriente [[yogachara|Yogachara]], vinculada a Asaṅga y Vasubandhu, organiz
 
 [[vajrayana|Vajrayana]] se desarrolla en India medieval mediante ciclos de tantra, consagración, maestro y maṇḍala en el marco del Mahayana. La fecha ca. 600 es aproximada; las taxonomías tibetanas, la transmisión newar y los sistemas de China y Japón son diferentes. No constituye una categoría demográfica excluyente del Mahayana. [141, 142, 143]
 
+## Zhenyan: formación y continuidad esotérica en China
+
+El [[zhenyan|budismo esotérico chino]] del siglo VIII se desarrolló en redes de traducción y patronazgo Tang. Śubhakarasiṃha, Yixing, Vajrabodhi, Amoghavajra y Huiguo transmitieron y reelaboraron materiales esotéricos. La referencia 716–900 no afirma desaparición de las fórmulas y ritos chinos; se documentan transformaciones posteriores. [144, 145, 146]
+
 ## Fuentes
 
 1. [Rupert Gethin, The Foundations of Buddhism (Oxford, 1998), referencia bibliográfica Stanford](https://buddhiststudies.stanford.edu/book-3).
@@ -1149,3 +1156,6 @@ La corriente [[yogachara|Yogachara]], vinculada a Asaṅga y Vasubandhu, organiz
 141. [Ronald M. Davidson, Indian Esoteric Buddhism (Columbia University Press)](https://cup.columbia.edu/book/indian-esoteric-buddhism/9780231126182/).
 142. [David B. Gray, The Buddhist Tantras: A Guide (Oxford)](https://academic.oup.com/book/51700).
 143. [Oxford, Vajrayāna Traditions in Nepal](https://academic.oup.com/book/10185/chapter-abstract/157757443).
+144. [Oxford Bibliographies, Esoteric Buddhism in China (Zhenyan and Mijiao)](https://academic.oup.com/reference/62340/reference-article-abstract/554136224).
+145. [Geoffrey C. Goble, Chinese Esoteric Buddhism: Amoghavajra, the Ruling Elite, and the Emergence of a Tradition (Columbia University Press)](https://cup.columbia.edu/book/chinese-esoteric-buddhism/9780231194082/).
+146. [International Dunhuang Programme, Esoteric Buddhism at Dunhuang](https://idp.bl.uk/blog/esoteric-buddhism-at-dunhuang/).

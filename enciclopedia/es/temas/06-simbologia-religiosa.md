@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 11328
+palabras: 11375
 fuentes:
   - "https://academic.oup.com/book/50014/chapter-abstract/422709244"
   - "https://gretil.sub.uni-goettingen.de/gretil.htm"
@@ -631,6 +631,9 @@ fuentes:
   - "https://rubinmuseum.org/collection/sc2022-3-2-1/?relatedview=all"
   - "https://rubinmuseum.org/collection/sc2022-3-2-2/?relatedview=exhibition"
   - "https://rubinmuseum.org/the-mandala-a-guide-to-transformation/"
+  - "https://www.degruyterbrill.com/document/isbn/9789004204010/html"
+  - "https://www.bdkamerica.org/product/the-vairocanabhisambodhi-sutra/"
+  - "https://www.saet.ac.uk/Buddhism/Kukai"
 ---
 
 # Simbología religiosa comparada
@@ -1497,6 +1500,10 @@ El gráfico de ocho conciencias de [[yogachara|Yogachara]] es un motivo editoria
 
 [[vajrayana|Vajrayana]] usa motivos de vajra, campana, maṇḍalas y sílabas rituales con interpretaciones dependientes del ciclo. El vajra se vincula a firmeza y método, la campana a sabiduría en muchos contextos. Un esquema editorial no equivale a un maṇḍala ritual ni identifica un sistema de iniciación por sí solo. [617, 618, 619]
 
+## Zhenyan: los dos ámbitos y la transmisión visual
+
+En [[zhenyan|Zhenyan]] se relacionan los materiales de Mahāvairocana y del reino del vajra con maṇḍalas, mantras y gestos. Las formas japonesas posteriores no se deben proyectar sin matiz sobre todos los programas Tang. La ficha carece de un icono histórico exclusivo; los esquemas no constituyen objetos consagrados. [620, 621, 622]
+
 ## Fuentes
 
 - The Metropolitan Museum of Art. [The Art of South and Southeast Asia: A Resource for Educators](https://resources.metmuseum.org/resources/metpublications/pdf/The_Art_of_South_and_Southeast_Asia_A_Resource_for_Educators.pdf). Apartados de iconografía budista.
@@ -2200,3 +2207,6 @@ El gráfico de ocho conciencias de [[yogachara|Yogachara]] es un motivo editoria
 617. [Rubin Museum, Vajra](https://rubinmuseum.org/collection/sc2022-3-2-1/?relatedview=all).
 618. [Rubin Museum, Bell](https://rubinmuseum.org/collection/sc2022-3-2-2/?relatedview=exhibition).
 619. [Rubin Museum, The Mandala: A Guide to Transformation](https://rubinmuseum.org/the-mandala-a-guide-to-transformation/).
+620. [Charles D. Orzech, Henrik H. Sørensen y Richard K. Payne (eds.), Esoteric Buddhism and the Tantras in East Asia (Brill)](https://www.degruyterbrill.com/document/isbn/9789004204010/html).
+621. [BDK America, The Vairocanābhisaṃbodhi Sutra (traducción del texto chino, fuente primaria)](https://www.bdkamerica.org/product/the-vairocanabhisambodhi-sutra/).
+622. [St Andrews Encyclopaedia of Theology, Kūkai (774–835)](https://www.saet.ac.uk/Buddhism/Kukai).

@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 11527
+palabras: 11576
 fuentes:
   - "https://fid4sa-repository.ub.uni-heidelberg.de/110/1/VedicCanon_1997.pdf"
   - "https://ich.unesco.org/en/RL/vedic-chanting-00062"
@@ -797,6 +797,9 @@ fuentes:
   - "https://cup.columbia.edu/book/indian-esoteric-buddhism/9780231126182/"
   - "https://academic.oup.com/edited-volume/62249/chapter-abstract/551403085"
   - "https://whc.unesco.org/en/list/1502/"
+  - "https://cup.columbia.edu/book/chinese-esoteric-buddhism/9780231194082/"
+  - "https://cup.columbia.edu/book/the-body-incantatory/9780231162715/"
+  - "https://idp.bl.uk/blog/esoteric-buddhism-at-dunhuang/"
 ---
 
 # Historia del estudio de las religiones
@@ -1676,6 +1679,10 @@ Los estudios de [[yogachara|Yogachara]] distinguen los estratos del Yogācārabh
 ## Vajrayana: historia y transmisión
 
 La referencia ca. 600 del árbol para [[vajrayana|Vajrayana]] indica una etapa aproximada de formación, no fundación puntual. El estudio distingue antecedentes de dhāraṇī, desarrollo de escritos tántricos, redes monásticas y de adeptos, traducciones y hagiografías. La evidencia arqueológica y manuscrita complementa, sin verificar literalmente, las narraciones religiosas. [778, 779, 780]
+
+## Zhenyan: instituciones, fuentes y cronología
+
+La historiografía de [[zhenyan|Zhenyan]] distingue los tres grandes maestros indios, la actividad de los equipos de traducción, el patronazgo de la corte, los testimonios de Dunhuang y la recepción japonesa. La fecha ca. 716–900 representa el episodio Tang; las restricciones de 845 no demuestran extinción del esoterismo chino. [781, 782, 783]
 
 ## Fuentes
 
@@ -2559,3 +2566,6 @@ La referencia ca. 600 del árbol para [[vajrayana|Vajrayana]] indica una etapa a
 778. [Ronald M. Davidson, Indian Esoteric Buddhism (Columbia University Press)](https://cup.columbia.edu/book/indian-esoteric-buddhism/9780231126182/).
 779. [David B. Gray, Tantra and the Tantric Traditions of Hinduism and Buddhism (Oxford)](https://academic.oup.com/edited-volume/62249/chapter-abstract/551403085).
 780. [UNESCO, Archaeological Site of Nalanda Mahavihara](https://whc.unesco.org/en/list/1502/).
+781. [Geoffrey C. Goble, Chinese Esoteric Buddhism: Amoghavajra, the Ruling Elite, and the Emergence of a Tradition (Columbia University Press)](https://cup.columbia.edu/book/chinese-esoteric-buddhism/9780231194082/).
+782. [Paul Copp, The Body Incantatory: Spells and the Ritual Imagination in Medieval Chinese Buddhism (Columbia University Press)](https://cup.columbia.edu/book/the-body-incantatory/9780231162715/).
+783. [International Dunhuang Programme, Esoteric Buddhism at Dunhuang](https://idp.bl.uk/blog/esoteric-buddhism-at-dunhuang/).

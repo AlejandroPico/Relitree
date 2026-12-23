@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 11046
+palabras: 11096
 fuentes:
   - "https://www.pewresearch.org/religion/2025/06/09/hindu-population-change/"
   - "https://pluralism.org/hinduism"
@@ -632,6 +632,9 @@ fuentes:
   - "https://academic.oup.com/book/10185/chapter-abstract/157757443"
   - "https://academic.oup.com/reference/62340/reference-article-abstract/554143746?login=false"
   - "https://academic.oup.com/reference/62340/reference-article-abstract/554136224"
+  - "https://idp.bl.uk/blog/esoteric-buddhism-at-dunhuang/"
+  - "https://brill.com/previewpdf/book/edcoll/9789004204010/Bej.9789004184916.i-1200_044.xml"
+  - "https://www.tandfonline.com/doi/abs/10.1080/23729988.2022.2080435"
 ---
 
 # Mapa religioso actual: demografía y tendencias
@@ -1480,6 +1483,10 @@ La corriente [[yogachara|Yogachara]] se sistematiza en la India y se transmite m
 
 [[vajrayana|Vajrayana]] surgió mediante desarrollos indios y circuló por el Himalaya, Asia interior y Asia oriental, incluida la transmisión Tang a Japón. Sus redes actuales no coinciden con fronteras estatales ni categorías censales exclusivas. No existe una cifra mundial independiente de practicantes vajrayana que pueda deducirse sumando poblaciones budistas. [613, 614, 615]
 
+## Zhenyan: redes históricas y pervivencias
+
+[[zhenyan|El budismo esotérico chino]] se desarrolló en redes Tang de Chang'an, rutas marítimas y ámbitos de circulación como Dunhuang. La transición ca. 900 no es desaparición de las dhāraṇī y los ritos de mantra. Las recepciones Song, Liao, tangut y posteriores muestran nuevos contextos; no hay censo independiente de Zhenyan. [616, 617, 618]
+
 ## Fuentes
 
 - Conrad Hackett y colaboradores. [How the Global Religious Landscape Changed From 2010 to 2020](https://www.pewresearch.org/religion/2025/06/09/how-the-global-religious-landscape-changed-from-2010-to-2020/). Pew Research Center, 2025.
@@ -2157,3 +2164,6 @@ La corriente [[yogachara|Yogachara]] se sistematiza en la India y se transmite m
 613. [Oxford, Vajrayāna Traditions in Nepal](https://academic.oup.com/book/10185/chapter-abstract/157757443).
 614. [Oxford Bibliographies, Buddhism in Tibet](https://academic.oup.com/reference/62340/reference-article-abstract/554143746?login=false).
 615. [Oxford Bibliographies, Esoteric Buddhism in China (Zhenyan and Mijiao)](https://academic.oup.com/reference/62340/reference-article-abstract/554136224).
+616. [International Dunhuang Programme, Esoteric Buddhism at Dunhuang](https://idp.bl.uk/blog/esoteric-buddhism-at-dunhuang/).
+617. [Brill, Esoteric Buddhism under the Liao](https://brill.com/previewpdf/book/edcoll/9789004204010/Bej.9789004184916.i-1200_044.xml).
+618. [On the integration of Chinese, Tibetan, exoteric and esoteric Buddhism in the Tangut Kingdom (Taylor & Francis)](https://www.tandfonline.com/doi/abs/10.1080/23729988.2022.2080435).

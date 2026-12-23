@@ -1,7 +1,7 @@
 ---
 estado: completo
 fase: E45
-palabras: 10917
+palabras: 10976
 ficha_resumen: {"Ámbito":"China y redes culturales siníticas e internacionales","Cronología":"Traducciones documentadas desde el siglo II","Tipo":"Familia de tradiciones budistas predominantemente mahayana","Escuelas":"Tiantai, Huayan, Sanlun, Faxiang, Chan, Tierra Pura y otras","Textos":"Canon budista chino, sutras, vinayas y tratados","Patrimonio":"Mogao, Yungang, Longmen y montañas sagradas","Demografía":"Medidas de identificación y creencia diferenciadas"}
 fuentes:
   - "https://doi.org/10.1093/obo/9780199920082-0166"
@@ -63,6 +63,10 @@ fuentes:
   - "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002654382"
   - "https://academic.oup.com/book/51700"
   - "https://academic.oup.com/reference/62340/reference-article-abstract/554136224"
+  - "https://cup.columbia.edu/book/chinese-esoteric-buddhism/9780231194082/"
+  - "https://www.degruyterbrill.com/document/isbn/9789004204010/html"
+  - "https://idp.bl.uk/blog/esoteric-buddhism-at-dunhuang/"
+  - "https://www.tandfonline.com/doi/abs/10.1080/23729988.2022.2080435"
 ---
 # Budismo chino
 
@@ -504,6 +508,10 @@ Antes de la síntesis de Xuanzang, Paramārtha transmitió textos yogācāra. El
 
 El [[vajrayana|Vajrayana]] indio se transmitió a China en sucesivas redes de maestros y traducciones. Los textos de Mahāvairocana y los relacionados con el Sarvatathāgatatattvasaṃgraha tuvieron importancia en los Tang y en las recepciones japonesas; no se deben proyectar sobre estos sistemas todas las categorías tibetanas de tantra superior. [58, 59]
 
+## Zhenyan: traducción, patronazgo y redes Tang
+
+[[zhenyan|Zhenyan]] reúne tradiciones esotéricas de los Tang vinculadas a los maestros Śubhakarasiṃha, Vajrabodhi y Amoghavajra. Los cultos, textos y ritos circularon también fuera de la corte; Huiguo y las redes de viajeros contribuyeron a Shingon y Taimitsu. El final convencional ca. 900 no significa extinción de los ritos esotéricos; la evidencia de Dunhuang y las recepciones posteriores lo matizan. [59, 60, 61, 62, 63]
+
 ## Fuentes
 
 1. [Christoph Anderl, Bart Dessein y Ann Heirman, Buddhism, Oxford Bibliographies in Chinese Studies](https://doi.org/10.1093/obo/9780199920082-0166).
@@ -611,3 +619,7 @@ El [[vajrayana|Vajrayana]] indio se transmitió a China en sucesivas redes de ma
 57. [KCI, Bunhwang Wonhyo’s and Samjang Paramārtha’s understanding of the Mahāyānasaṃgraha](https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002654382).
 58. [David B. Gray, The Buddhist Tantras: A Guide (Oxford)](https://academic.oup.com/book/51700).
 59. [Oxford Bibliographies, Esoteric Buddhism in China (Zhenyan and Mijiao)](https://academic.oup.com/reference/62340/reference-article-abstract/554136224).
+60. [Geoffrey C. Goble, Chinese Esoteric Buddhism: Amoghavajra, the Ruling Elite, and the Emergence of a Tradition (Columbia University Press)](https://cup.columbia.edu/book/chinese-esoteric-buddhism/9780231194082/).
+61. [Charles D. Orzech, Henrik H. Sørensen y Richard K. Payne (eds.), Esoteric Buddhism and the Tantras in East Asia (Brill)](https://www.degruyterbrill.com/document/isbn/9789004204010/html).
+62. [International Dunhuang Programme, Esoteric Buddhism at Dunhuang](https://idp.bl.uk/blog/esoteric-buddhism-at-dunhuang/).
+63. [On the integration of Chinese, Tibetan, exoteric and esoteric Buddhism in the Tangut Kingdom (Taylor & Francis)](https://www.tandfonline.com/doi/abs/10.1080/23729988.2022.2080435).

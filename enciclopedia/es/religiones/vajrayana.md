@@ -1,7 +1,7 @@
 ---
 estado: completo
 fase: E47
-palabras: 10539
+palabras: 10591
 ficha_resumen: {"Ámbito":"India histórica; Himalaya, Asia oriental y redes internacionales","Cronología":"Desde ca. 600; sistemas indios de los siglos VII–XII","Tipo":"Familia de tradiciones esotéricas del Mahayana","Textos":"Mahāvairocanābhisaṃbodhi, Sarvatathāgatatattvasaṃgraha, Guhyasamāja, Hevajra, Cakrasaṃvara y Kālacakra","Doctrina":"Bodhicitta, vacuidad, integración de cuerpo, palabra y mente","Prácticas":"Iniciación, mantra, mudrā, maṇḍala y contemplación","Demografía":"Sin censo mundial independiente"}
 fuentes:
   - "https://cup.columbia.edu/book/indian-esoteric-buddhism/9780231126182/"
@@ -28,6 +28,8 @@ fuentes:
   - "https://commons.wikimedia.org/wiki/File:Four_Mandalas.JPG"
   - "https://commons.wikimedia.org/wiki/File:Stupa_Candi_Borobudur.jpg"
   - "https://commons.wikimedia.org/wiki/File:Vajra_symbol.svg"
+  - "https://cup.columbia.edu/book/chinese-esoteric-buddhism/9780231194082/"
+  - "https://www.degruyterbrill.com/document/isbn/9789004204010/html"
 ---
 # Budismo vajrayana
 
@@ -421,6 +423,10 @@ Los catálogos de arte del Rubin Museum y de Himalayan Art Resources añaden otr
 
 La distinción entre tipos de fuentes también orienta las preguntas que un lector puede hacer. Para conocer las transformaciones de una institución moderna se necesitan testimonios de su organización, no sólo textos indios antiguos. Para examinar el uso de una fórmula heredada resulta pertinente comparar versiones y tradiciones de recitación. Para entender su papel en una ceremonia no basta con una transcripción aislada: interesa el contexto en que participa. Esta combinación de evidencias evita tanto una presentación exclusivamente textual como una lectura de imágenes rituales fuera de su historia.
 
+## La recepción esotérica Tang: Zhenyan
+
+[[zhenyan|Zhenyan]] transmite materiales de Mahāvairocana, la cumbre del vajra y Susiddhikara en China. Las redes de patronazgo, consagración y traducción de los Tang variaron tras las restricciones de 845. Las dos grandes familias de materiales tuvieron una recepción específica en Japón, mientras textos y prácticas continuaron también en China en otros ámbitos. [17, 25, 26]
+
 ## Fuentes
 
 1. [Ronald M. Davidson, Indian Esoteric Buddhism (Columbia University Press)](https://cup.columbia.edu/book/indian-esoteric-buddhism/9780231126182/).
@@ -447,3 +453,5 @@ La distinción entre tipos de fuentes también orienta las preguntas que un lect
 22. [Four Mandalas (obra tibetana del siglo XIV, dominio público)](https://commons.wikimedia.org/wiki/File:Four_Mandalas.JPG).
 23. [Istiadiningdyah, Stupa Candi Borobudur (CC BY-SA 4.0)](https://commons.wikimedia.org/wiki/File:Stupa_Candi_Borobudur.jpg).
 24. [Christopher J. Fynn, Vajra symbol (CC BY-SA 4.0)](https://commons.wikimedia.org/wiki/File:Vajra_symbol.svg).
+25. [Geoffrey C. Goble, Chinese Esoteric Buddhism: Amoghavajra, the Ruling Elite, and the Emergence of a Tradition (Columbia University Press)](https://cup.columbia.edu/book/chinese-esoteric-buddhism/9780231194082/).
+26. [Charles D. Orzech, Henrik H. Sørensen y Richard K. Payne (eds.), Esoteric Buddhism and the Tantras in East Asia (Brill)](https://www.degruyterbrill.com/document/isbn/9789004204010/html).

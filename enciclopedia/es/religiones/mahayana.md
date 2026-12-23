@@ -1,7 +1,7 @@
 ---
 estado: completo
 fase: E45
-palabras: 11426
+palabras: 11468
 ficha_resumen: {"Ámbito":"India histórica, Asia oriental, Himalaya y redes internacionales","Cronología":"Documentación desde los primeros siglos de nuestra era","Tipo":"Familia de tradiciones budistas","Ideal":"Camino del bodhisattva y aspiración a la budeidad","Textos":"Sutras mahayana, tratados y comentarios","Filosofías":"Madhyamaka, Yogācāra y desarrollos regionales","Demografía":"Sin recuento universal desglosado por escuela"}
 fuentes:
   - "https://doi.org/10.1093/obo/9780195393521-0145"
@@ -71,6 +71,9 @@ fuentes:
   - "https://plato.stanford.edu/archives/win2025/entries/yogacara/"
   - "https://academic.oup.com/edited-volume/62249/chapter-abstract/551403085"
   - "https://academic.oup.com/book/51700"
+  - "https://academic.oup.com/reference/62340/reference-article-abstract/554136224"
+  - "https://www.degruyterbrill.com/document/isbn/9789004204010/html"
+  - "https://www.bdkamerica.org/product/the-vairocanabhisambodhi-sutra/"
 ---
 # Budismo mahayana
 
@@ -557,6 +560,10 @@ La literatura de [[yogachara|Yogachara]] vincula conciencia, impresiones, tres n
 
 [[vajrayana|Vajrayana]] integra la bodhicitta, la vacuidad y las perfecciones con métodos iniciáticos y contemplativos. Las formas de transmisión, el yoga de la deidad y la organización de cuerpo, palabra y mente no sustituyen automáticamente la ética ni crean una afiliación mundial separada del Mahayana. [66, 67]
 
+## Zhenyan y las recepciones de Mahāvairocana
+
+El [[zhenyan|budismo esotérico chino]] desarrolló interpretaciones de Mahāvairocana en el marco mahayana y ritual. La pareja de ámbitos de matriz y vajra se articula a través de distintos textos y programas de transmisión; no equivale a toda interpretación de Vairocana en Huayan. [68, 69, 70]
+
 ## Fuentes
 
 1. [David Drewes, Early Mahayana, Oxford Bibliographies in Buddhism](https://doi.org/10.1093/obo/9780195393521-0145).
@@ -680,3 +687,6 @@ La literatura de [[yogachara|Yogachara]] vincula conciencia, impresiones, tres n
 65. [Stanford Encyclopedia of Philosophy, Yogācāra](https://plato.stanford.edu/archives/win2025/entries/yogacara/).
 66. [David B. Gray, Tantra and the Tantric Traditions of Hinduism and Buddhism (Oxford)](https://academic.oup.com/edited-volume/62249/chapter-abstract/551403085).
 67. [David B. Gray, The Buddhist Tantras: A Guide (Oxford)](https://academic.oup.com/book/51700).
+68. [Oxford Bibliographies, Esoteric Buddhism in China (Zhenyan and Mijiao)](https://academic.oup.com/reference/62340/reference-article-abstract/554136224).
+69. [Charles D. Orzech, Henrik H. Sørensen y Richard K. Payne (eds.), Esoteric Buddhism and the Tantras in East Asia (Brill)](https://www.degruyterbrill.com/document/isbn/9789004204010/html).
+70. [BDK America, The Vairocanābhisaṃbodhi Sutra (traducción del texto chino, fuente primaria)](https://www.bdkamerica.org/product/the-vairocanabhisambodhi-sutra/).
