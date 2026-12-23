@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 11396
+palabras: 11521
 fuentes:
   - "https://fid4sa-repository.ub.uni-heidelberg.de/110/1/VedicCanon_1997.pdf"
   - "https://vedicheritage.gov.in/introduction/"
@@ -744,6 +744,10 @@ fuentes:
   - "https://plato.stanford.edu/entries/kukai/"
   - "https://www.bdkamerica.org/product/shingon-texts/"
   - "https://www.koyasan.or.jp/en/experience/"
+  - "https://treasuryoflives.org/bo/foundations/view/7"
+  - "https://explore.lib.virginia.edu/exhibits/show/dead/texts/transitions1"
+  - "https://www.dalailama.com/news/2024/joining-the-mani-dhungdrub-the-recitation-of-om-mani-padm%C3%A9-hung"
+  - "https://dalailama.com/news/2010/his-holiness-the-dalai-lama-attends-religious-ceremonies-on-tibetan-new-year"
 ---
 
 # Glosario general
@@ -1610,7 +1614,9 @@ En [[gaudiya|Vaishnavismo gaudiya]], **rasa** designa el sabor afectivo de la re
 
 ## Ética ascética, vacuidad y contemplación
 
-**Ahimsa:** no violencia. **Mahavrata:** gran voto ascético jainista. **Anuvrata:** voto laico de alcance limitado. **Aparigraha:** no posesión o no apego posesivo. **Anatta:** no-yo en pali. **Shunyata:** vacuidad. **Svabhava:** naturaleza propia, examinada críticamente en Madhyamaka. **Jhana:** absorción meditativa. **Sati:** atención o recuerdo consciente, según contexto. **Tulku:** maestro reconocido como manifestación o renacimiento de un predecesor. **Kangyur y Tengyur:** colecciones tibetanas de enseñanzas traducidas y tratados. Véanse [[jainismo/doctrina/ahimsa-ascetismo|Ahimsa y ascetismo jainista]], [[budismo/doctrina/vacuidad-no-yo|Vacuidad y no-yo]], [[budismo/practicas/meditacion|Meditación budista]] y [[budismo/historia/tibetano-dalai-lamas|El budismo tibetano y los dalái lamas]]. [583, 588, 607, 608, 609, 610, 611]
+**Ahimsa:** no violencia. **Mahavrata:** gran voto ascético jainista. **Anuvrata:** voto laico de alcance limitado. **Aparigraha:** no posesión o no apego posesivo. **Anatta:** no-yo en pali. **Shunyata:** vacuidad. **Svabhava:** naturaleza propia, examinada críticamente en Madhyamaka. **Jhana:** absorción meditativa. **Sati:** atención o recuerdo consciente, según contexto. **Tulku (sprul sku):** maestro reconocido en el marco de un linaje de manifestación o renacimiento; no equivale automáticamente a un cargo de gobierno, abad o lama. **Kangyur (bka' 'gyur):** colección de escrituras consideradas enseñanzas autorizadas del Buda, traducidas al tibetano. **Tengyur (bstan 'gyur):** colección tibetana de tratados y comentarios, principalmente indios. Sus ediciones presentan variantes. Véanse [[jainismo/doctrina/ahimsa-ascetismo|Ahimsa y ascetismo jainista]], [[budismo/doctrina/vacuidad-no-yo|Vacuidad y no-yo]], [[budismo/practicas/meditacion|Meditación budista]] y [[budismo/historia/tibetano-dalai-lamas|El budismo tibetano y los dalái lamas]]. [583, 588, 607, 608, 609, 610, 611]
+
+**Bardo (bar do):** estado intermedio; determinadas clasificaciones consideran momentos de la vida, la contemplación, el morir y el tránsito posterior a la muerte. **Namthar (rnam thar):** biografía religiosa centrada en la trayectoria de realización de un maestro. **Wylie:** sistema de transliteración de grafías tibetanas, no una transcripción fonética. **Losar (lo gsar):** año nuevo tibetano. **Saga Dawa:** cuarto mes del calendario tibetano, con conmemoraciones de Śākyamuni. **Kama y terma:** transmisión continuada y tradición de tesoros revelados, particularmente relevantes en Nyingma; no equivalen a categorías documentales de datación arqueológica. Véase [[tibetano|Budismo tibetano]]. [726, 610, 727, 728, 729]
 
 ## Vocabulario del Chan, Tierra Pura y recepción moderna
 
@@ -2584,3 +2590,7 @@ Qigong designa un conjunto diverso de prácticas de movimiento, respiración y a
 723. [Stanford Encyclopedia of Philosophy, Kūkai](https://plato.stanford.edu/entries/kukai/).
 724. [BDK America, Shingon Texts (traducciones de obras doctrinales primarias)](https://www.bdkamerica.org/product/shingon-texts/).
 725. [Kōyasan Shingon Sect, Experience (fuente institucional sobre experiencias rituales)](https://www.koyasan.or.jp/en/experience/).
+726. [The Treasury of Lives, Nyingma History of the Early Propagation](https://treasuryoflives.org/bo/foundations/view/7).
+727. [University of Virginia Library, Tibetan Book of the Dead, ritual texts and transitions](https://explore.lib.virginia.edu/exhibits/show/dead/texts/transitions1).
+728. [Oficina del dalái lama, Joining the Mani Dhungdrub, 11 de mayo de 2024 (fuente institucional)](https://www.dalailama.com/news/2024/joining-the-mani-dhungdrub-the-recitation-of-om-mani-padm%C3%A9-hung).
+729. [Oficina del dalái lama, celebraciones religiosas de Losar en 2010 (fuente institucional)](https://dalailama.com/news/2010/his-holiness-the-dalai-lama-attends-religious-ceremonies-on-tibetan-new-year).

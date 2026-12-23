@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 11426
+palabras: 11532
 fuentes:
   - "https://academic.oup.com/book/50014/chapter-abstract/422709244"
   - "https://gretil.sub.uni-goettingen.de/gretil.htm"
@@ -637,6 +637,10 @@ fuentes:
   - "https://plato.stanford.edu/entries/kukai/"
   - "https://www.kmuseum.pref.kagawa.lg.jp/en/collection-list/post-1797/"
   - "https://commons.wikimedia.org/wiki/File:Siddham_a.svg"
+  - "https://rubinmuseum.org/projecthimalayanart/glossary/tara/"
+  - "https://rubinmuseum.org/projecthimalayanart/glossary/thangka/"
+  - "https://rubinmuseum.org/projecthimalayanart/exhibition/living-practices/art-in-context/"
+  - "https://commons.wikimedia.org/wiki/File:EndlessKnot3d.svg"
 ---
 
 # Simbología religiosa comparada
@@ -1511,6 +1515,10 @@ En [[zhenyan|Zhenyan]] se relacionan los materiales de Mahāvairocana y del rein
 
 [[shingon|Shingon]] utiliza maṇḍalas Taizōkai y Kongōkai, símbolos de las manifestaciones de Dainichi Nyorai. Los cuatro maṇḍalas doctrinales y los tres misterios constituyen clasificaciones distintas. El carácter siddhaṃ A del icono del árbol alude a su vocabulario de contemplación; no es una representación consagrada ni una marca exclusiva de todas las ramas. [623, 624, 625]
 
+## Budismo tibetano: signos compartidos, soportes y contexto
+
+[[tibetano|Budismo tibetano]] distingue la rueda de la existencia, el vajra y la campana, las imágenes de budas y bodhisattvas y los maṇḍalas de ciclos específicos. El nudo infinito del atlas es un signo auspicioso de amplia difusión, no un emblema exclusivo de una escuela ni de una institución unificada. La pintura thangka es un soporte portátil con convenciones iconográficas; puede reunir maestros, deidades, protectores y escenas de transmisión. Las imágenes de Tārā verde y blanca remiten a formas de su repertorio devocional, no a dos religiones diferentes. Para la atribución de cada pieza deben consultarse el texto, el soporte, la procedencia y sus datos de catálogo. [626, 627, 628, 629]
+
 ## Fuentes
 
 - The Metropolitan Museum of Art. [The Art of South and Southeast Asia: A Resource for Educators](https://resources.metmuseum.org/resources/metpublications/pdf/The_Art_of_South_and_Southeast_Asia_A_Resource_for_Educators.pdf). Apartados de iconografía budista.
@@ -2220,3 +2228,7 @@ En [[zhenyan|Zhenyan]] se relacionan los materiales de Mahāvairocana y del rein
 623. [Stanford Encyclopedia of Philosophy, Kūkai](https://plato.stanford.edu/entries/kukai/).
 624. [The Kagawa Museum, Mandala of the Two Realms (ficha de colección)](https://www.kmuseum.pref.kagawa.lg.jp/en/collection-list/post-1797/).
 625. [Mhss, Siddham a (dominio público; icono de Relitree)](https://commons.wikimedia.org/wiki/File:Siddham_a.svg).
+626. [Rubin Museum, Project Himalayan Art, Tara](https://rubinmuseum.org/projecthimalayanart/glossary/tara/).
+627. [Rubin Museum, Project Himalayan Art, Thangka](https://rubinmuseum.org/projecthimalayanart/glossary/thangka/).
+628. [Rubin Museum, Project Himalayan Art, Art in Context](https://rubinmuseum.org/projecthimalayanart/exhibition/living-practices/art-in-context/).
+629. [Wikimedia Commons, EndlessKnot3d.svg](https://commons.wikimedia.org/wiki/File:EndlessKnot3d.svg).

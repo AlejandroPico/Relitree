@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 10888
+palabras: 10980
 fuentes:
   - "https://books.google.com/books?vid=ISBN0521438780"
   - "https://academic.oup.com/book/36659"
@@ -561,6 +561,8 @@ fuentes:
   - "https://www.koyasan.or.jp/en/shingonshu/"
   - "https://88shikokuhenro.jp/en/pilgrimage/"
   - "https://shikokuhenro.jp/en/about-en/history/"
+  - "https://www.dalailama.com/news/2024/joining-the-mani-dhungdrub-the-recitation-of-om-mani-padm%C3%A9-hung"
+  - "https://dalailama.com/news/2010/his-holiness-the-dalai-lama-attends-religious-ceremonies-on-tibetan-new-year"
 ---
 
 # Calendarios y festividades del mundo
@@ -1443,6 +1445,10 @@ El movimiento [[falun|Falun Gong]] conmemora el 13 de mayo como Día Mundial de 
 
 [[shingon|Shingon]] celebra actividades de culto del fundador Kōbō Daishi, ceremonias de templo y jornadas de práctica conforme a calendarios japoneses. El circuito de ochenta y ocho templos de Shikoku y las rutas de Kōyasan se vinculan a su memoria, pero los templos del circuito no pertenecen todos a una misma rama. [548, 549, 550]
 
+## Budismo tibetano: Losar y Saga Dawa
+
+En [[tibetano|Budismo tibetano]], Losar marca el año nuevo del calendario tibetano; articula celebraciones familiares, comunitarias y litúrgicas que varían según la región. Saga Dawa corresponde al cuarto mes y conmemora acontecimientos de la vida de Śākyamuni, incluido su nacimiento, despertar y parinirvāṇa. La oficina del dalái lama documenta ceremonias de Losar en Dharamsala el 14 de febrero de 2010 y la recitación del Mani Dhungdrub el 11 de mayo de 2024 al iniciarse Saga Dawa. Estas fechas documentan eventos concretos y no deben convertirse en fechas gregorianas fijas de las respectivas celebraciones. [551, 552]
+
 ## Fuentes
 
 - U.S. Naval Observatory. [Introduction to Calendars](https://aa.usno.navy.mil/faq/calendars).
@@ -2060,3 +2066,5 @@ El movimiento [[falun|Falun Gong]] conmemora el 13 de mayo como Día Mundial de 
 548. [Kōyasan Shingon Sect, What is the Koyasan Shingon Sect? (fuente institucional)](https://www.koyasan.or.jp/en/shingonshu/).
 549. [Shikoku 88 Temple Pilgrimage, What is a pilgrimage? (fuente institucional)](https://88shikokuhenro.jp/en/pilgrimage/).
 550. [Shikoku Henro, History of The Shikoku Pilgrimage](https://shikokuhenro.jp/en/about-en/history/).
+551. [Oficina del dalái lama, Joining the Mani Dhungdrub, 11 de mayo de 2024 (fuente institucional)](https://www.dalailama.com/news/2024/joining-the-mani-dhungdrub-the-recitation-of-om-mani-padm%C3%A9-hung).
+552. [Oficina del dalái lama, celebraciones religiosas de Losar en 2010 (fuente institucional)](https://dalailama.com/news/2010/his-holiness-the-dalai-lama-attends-religious-ceremonies-on-tibetan-new-year).

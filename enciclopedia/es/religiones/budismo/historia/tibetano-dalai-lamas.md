@@ -2,7 +2,7 @@
 estado: completo
 fase: E43
 orden: 4
-palabras: 6048
+palabras: 6129
 ficha_resumen: {"Historia":"Difusión imperial y segunda difusión","Canon":"Kangyur y Tengyur","Escuelas":"Nyingma, Kagyu, Sakya y Gelug","Linaje":"Catorce dalái lamas, título desde 1578","Política":"Ganden Phodrang, exilio, retiro político y sucesión"}
 fuentes:
   - "https://rubinmuseum.org/projecthimalayanart/glossary/tibetan-buddhism/"
@@ -27,6 +27,9 @@ fuentes:
   - "https://www.dalailama.com/the-dalai-lama/biography-and-daily-life/reincarnation/statement-affirming-the-continuation-of-the-institution-of-dalai-lama-july-2-2025"
   - "https://www.reuters.com/world/china/dalai-lama-says-institution-dalai-lama-will-continue-2025-07-02/"
   - "https://spcommreports.ohchr.org/TMResultsBase/DownLoadPublicCommunicationFile?gId=30152"
+  - "https://academic.oup.com/book/626"
+  - "https://treasuryoflives.org/tradition"
+  - "https://idp.bl.uk/about/projects/tibetan-manuscripts/"
 ---
 
 # El budismo tibetano y los dalái lamas
@@ -408,6 +411,10 @@ En el árbol de Relitree, la relación de las escuelas nyingma, kagyu, sakya y g
 
 El estudio de la tradición tibetana ofrece así un ejemplo de la necesidad de articular niveles de descripción distintos: enseñanzas, órdenes, transmisiones de textos, linajes de reconocimiento, organizaciones estatales y geografías culturales. Una clasificación adecuada exige preservar sus relaciones sin suponer que la identidad espiritual impone una única organización política. La historia de los dalái lamas adquiere su significado cuando se la inserta en esa diversidad, que comenzó a formarse mucho antes de la atribución del título mongol y que continúa expresándose en sociedades distintas.
 
+## Relación con el artículo matriz del budismo tibetano
+
+La ficha [[tibetano|Budismo tibetano]] ofrece el estudio general de la tradición: geografía cultural, fuentes imperiales y de Dunhuang, traducciones, formación del canon, doctrina, vida religiosa, iconografía y relaciones institucionales. Este artículo interno mantiene su propósito específico de contextualizar el linaje de los dalái lamas y presentar las vidas de sus titulares. Conviene distinguir las autoridades religiosas de escuelas diferentes y las formas de patronazgo de distintas épocas; el papel de Ganden Phodrang no agota el mapa histórico de las tradiciones tibetanas. [23, 24, 25]
+
 ## Fuentes
 
 1. [Rubin Museum of Himalayan Art, Project Himalayan Art, Tibetan Buddhism](https://rubinmuseum.org/projecthimalayanart/glossary/tibetan-buddhism/).
@@ -432,3 +439,6 @@ El estudio de la tradición tibetana ofrece así un ejemplo de la necesidad de a
 20. [Oficina del dalái lama, Statement Affirming the Continuation of the Institution of Dalai Lama, 2 de julio de 2025](https://www.dalailama.com/the-dalai-lama/biography-and-daily-life/reincarnation/statement-affirming-the-continuation-of-the-institution-of-dalai-lama-july-2-2025).
 21. [Reuters, Dalai Lama says he will be reincarnated, Trust will identify successor, 2 de julio de 2025](https://www.reuters.com/world/china/dalai-lama-says-institution-dalai-lama-will-continue-2025-07-02/).
 22. [Naciones Unidas, procedimientos especiales, comunicación AL CHN 14/2025](https://spcommreports.ohchr.org/TMResultsBase/DownLoadPublicCommunicationFile?gId=30152).
+23. [Kapstein, Tibetan Buddhism: A Very Short Introduction (Oxford University Press)](https://academic.oup.com/book/626).
+24. [Treasury of Lives, tradiciones](https://treasuryoflives.org/tradition).
+25. [International Dunhuang Programme, Tibetan Manuscripts Digitisation Project](https://idp.bl.uk/about/projects/tibetan-manuscripts/).

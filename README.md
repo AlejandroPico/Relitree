@@ -1,5 +1,9 @@
 # Relitree
 
+**Versión 1.8.137**
+
+E48.1a completa Budismo tibetano con 11.130 palabras de cuerpo, 17 figuras (12 fotografías y reproducciones acreditadas reutilizadas, 4 esquemas originales reutilizados y 1 esquema original nuevo) y 31 referencias. Historia imperial y segunda difusión, fuentes de Dunhuang, relación con Bön, traducción y canon, doctrinas, panteón, transmisión tántrica, rituales, vida monástica y laica, mujeres, calendario, patrimonio e instituciones. Se conserva 775 como convención aproximada, el símbolo compartido del nudo infinito y la demografía sin estimación global. Revisión acumulativa de E01 (05–10), Budismo, Mahayana, Vajrayana y el estudio de los dalái lamas. E48: una de siete entradas completas; quedan seis. Siguiente: Escuela nyingma (E48.1b).
+
 **Versión 1.8.136**
 
 E47.6b completa Shingon con 10.415 palabras de cuerpo, 23 figuras (1 reproducciones acreditadas reutilizadas y 22 esquemas originales) y 27 referencias. Biografía y escritos de Kūkai, transmisión Tang, Kōyasan, Tō-ji, seis elementos, cuatro maṇḍalas, tres misterios, despertar en este cuerpo, diez moradas, rituales, Kakuban, ramas y Shikoku; sin censo agregado. Actualización acumulativa de E01 (05–10) y budismo, mahayana, vajrayana, zhenyan, tendai, kegon. E47 cerrada: doce de doce entradas. Siguiente fase E48: Budismo tibetano (`tibetano`).

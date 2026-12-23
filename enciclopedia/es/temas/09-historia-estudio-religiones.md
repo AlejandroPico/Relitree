@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 11637
+palabras: 11738
 fuentes:
   - "https://fid4sa-repository.ub.uni-heidelberg.de/110/1/VedicCanon_1997.pdf"
   - "https://ich.unesco.org/en/RL/vedic-chanting-00062"
@@ -803,6 +803,10 @@ fuentes:
   - "https://plato.stanford.edu/entries/kukai/"
   - "https://www.saet.ac.uk/Buddhism/Kukai"
   - "https://www.mlit.go.jp/tagengo-db/en/H30-00934.html"
+  - "https://idp.bl.uk/about/projects/tibetan-manuscripts/"
+  - "https://treasuryoflives.org/tradition/Bon"
+  - "https://rubinmuseum.org/projecthimalayanart/themes/religions/"
+  - "https://www.bdrc.io/blog/2015/04/23/the-hunt-for-the-ragya-kangyur/"
 ---
 
 # Historia del estudio de las religiones
@@ -1542,6 +1546,8 @@ En los estudios de [[zen|Zen japonés]], Martin Collcutt (1981) reconstruye la j
 ## Filosofía budista y contextualización histórica del linaje tibetano
 
 [[budismo/doctrina/vacuidad-no-yo|Vacuidad y no-yo]] diferencia el discurso atribuido a la monja Vajira, las formulaciones de Nagarjuna y las interpretaciones posteriores. [[budismo/historia/tibetano-dalai-lamas|El budismo tibetano y los dalái lamas]] distingue historia documentada e interpretación religiosa de los reconocimientos de los linajes. La declaración de continuidad del 2 de julio de 2025 y las distintas posiciones sobre el reconocimiento futuro exigen separar hechos fechados, declaraciones institucionales y pronósticos no verificables. [658, 659, 660, 661, 662, 663, 664]
+
+La ficha matriz de [[tibetano|Budismo tibetano]] amplía este análisis con los manuscritos de Dunhuang, el trabajo de catalogación, las variantes de ediciones canónicas y el registro de los autores de las nuevas traducciones. Los relatos namthar muestran concepciones religiosas y memorias biográficas que no son equivalentes a inscripciones imperiales o documentos coetáneos. Los proyectos British Library–International Dunhuang Programme y Buddhist Digital Resource Center conservan testimonios de manuscritos y ediciones; no establecen por sí solos la autenticidad histórica de cada atribución. La investigación de Bön distingue las prácticas prebudistas de la forma institucional posterior, atendiendo a contactos, fuentes e identidades diferenciadas. [787, 788, 789, 790]
 
 ## Fuentes y organizaciones de la recepción contemporánea del budismo
 
@@ -2579,3 +2585,7 @@ La historia de [[shingon|Shingon]] distingue la formación de Kūkai en China en
 784. [Stanford Encyclopedia of Philosophy, Kūkai](https://plato.stanford.edu/entries/kukai/).
 785. [St Andrews Encyclopaedia of Theology, Kūkai (774–835)](https://www.saet.ac.uk/Buddhism/Kukai).
 786. [Japan Tourism Agency, The History of Koyasan](https://www.mlit.go.jp/tagengo-db/en/H30-00934.html).
+787. [International Dunhuang Programme, Tibetan Manuscripts Digitisation Project](https://idp.bl.uk/about/projects/tibetan-manuscripts/).
+788. [The Treasury of Lives, Bon](https://treasuryoflives.org/tradition/Bon).
+789. [Rubin Museum, Project Himalayan Art, Religions](https://rubinmuseum.org/projecthimalayanart/themes/religions/).
+790. [Buddhist Digital Resource Center, The Hunt for the Ragya Kangyur](https://www.bdrc.io/blog/2015/04/23/the-hunt-for-the-ragya-kangyur/).

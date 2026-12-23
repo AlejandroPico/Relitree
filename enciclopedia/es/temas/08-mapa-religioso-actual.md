@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 11147
+palabras: 11265
 fuentes:
   - "https://www.pewresearch.org/religion/2025/06/09/hindu-population-change/"
   - "https://pluralism.org/hinduism"
@@ -639,6 +639,8 @@ fuentes:
   - "https://whc.unesco.org/en/list/1142"
   - "https://www.toji.or.jp/en/about/index.html"
   - "https://88shikokuhenro.jp/en/pilgrimage/"
+  - "https://academic.oup.com/book/626"
+  - "https://academic.oup.com/reference/62340/reference-article-abstract/554143746"
 ---
 
 # Mapa religioso actual: demografía y tendencias
@@ -1495,6 +1497,10 @@ La corriente [[yogachara|Yogachara]] se sistematiza en la India y se transmite m
 
 [[shingon|Shingon]] se estableció en Japón tras el regreso de Kūkai en 806, con Kōyasan y Tō-ji entre sus centros y diversas ramas posteriores. La peregrinación de Shikoku, las redes de templos y visitantes y la identidad religiosa no son equivalentes; no hay un recuento mundial independiente comparable de todas sus ramas. [619, 620, 621, 622]
 
+## Budismo tibetano: ámbito cultural, diásporas y límites estadísticos
+
+[[tibetano|Budismo tibetano]] designa un ámbito de transmisión que comprende Tíbet, Himalaya, Asia interior y comunidades internacionales. Las regiones históricas Ü-Tsang, Kham y Amdo no coinciden con las divisiones políticas actuales. El uso del tibetano ritual, la residencia en una región de implantación histórica, la asistencia a un centro y la afiliación declarada a un linaje son medidas distintas. Las redes de exilio tras 1959 contribuyeron a restablecer instituciones en India y Nepal y a crear comunidades en otras regiones. No se asigna un total mundial ni se suma el budismo mongol como población independiente a una estimación tibetana general. La distribución y la historia están documentadas, pero no existe en esta entrega un censo global comparable por escuela. [623, 624]
+
 ## Fuentes
 
 - Conrad Hackett y colaboradores. [How the Global Religious Landscape Changed From 2010 to 2020](https://www.pewresearch.org/religion/2025/06/09/how-the-global-religious-landscape-changed-from-2010-to-2020/). Pew Research Center, 2025.
@@ -2179,3 +2185,5 @@ La corriente [[yogachara|Yogachara]] se sistematiza en la India y se transmite m
 620. [UNESCO, Sacred Sites and Pilgrimage Routes in the Kii Mountain Range](https://whc.unesco.org/en/list/1142).
 621. [Tō-ji, About To-ji Temple (fuente institucional)](https://www.toji.or.jp/en/about/index.html).
 622. [Shikoku 88 Temple Pilgrimage, What is a pilgrimage? (fuente institucional)](https://88shikokuhenro.jp/en/pilgrimage/).
+623. [Kapstein, Tibetan Buddhism: A Very Short Introduction (Oxford University Press)](https://academic.oup.com/book/626).
+624. [Oxford Research Encyclopedia of Religion, Buddhism in Tibet](https://academic.oup.com/reference/62340/reference-article-abstract/554143746).

@@ -1,7 +1,7 @@
 ---
 estado: completo
 fase: E42
-palabras: 19413
+palabras: 19509
 titulo_indice: Budismo
 ficha_resumen: {"Cronología":"Desde aproximadamente 450 a. C.; actividad de Gautama","Origen":"Norte del subcontinente indio; medio shramánico","Enseñanzas":"Cuatro nobles verdades, sendero óctuple, karma, no-yo y liberación","Textos":"Canon pali, colecciones chinas y tibetanas, sutras y tratados","Tradiciones":"Theravada, mahayana y vajrayana; linajes y escuelas diversos","Comunidades":"Sangha monástica y laica; redes internacionales","Población":"324 millones de afiliados estimados en 2020 (Pew, 2025)"}
 fuentes:
@@ -154,6 +154,11 @@ fuentes:
   - "https://plato.stanford.edu/entries/kukai/"
   - "https://academic.oup.com/edited-volume/62249/chapter-abstract/551447947"
   - "https://whc.unesco.org/en/list/1142"
+  - "https://academic.oup.com/book/626"
+  - "https://academic.oup.com/reference/62340/reference-article-abstract/554143746"
+  - "https://treasuryoflives.org/bo/foundations/view/7"
+  - "https://scholar.84000.co/article/what-are-the-kangyur-and-tengyur"
+  - "https://rubinmuseum.org/projecthimalayanart/themes/religions/"
 ---
 
 # Budismo
@@ -954,6 +959,10 @@ El [[zhenyan|budismo esotérico chino]] del siglo VIII se desarrolló en redes d
 
 [[shingon|Shingon]] se vincula a la formación de Kūkai con Huiguo en Chang'an y a su regreso en 806. La doctrina de Dainichi, los tres misterios y el despertar en el propio cuerpo se articula en instituciones diversas; Kōyasan y Tō-ji no representan una sola administración de todas sus ramas. La peregrinación de Shikoku no es un recuento de fieles de Shingon. [147, 148, 149]
 
+## El budismo tibetano como tradición transregional
+
+[[tibetano|Budismo tibetano]] se desarrolló a través de la difusión imperial y la segunda difusión de materiales, traducciones y maestros. Su literatura incluye Kangyur y Tengyur, colecciones que preservan escrituras y tratados, además de textos de transmisión propios. La identidad cultural tibetana no equivale a una escuela determinada: Nyingma, Kagyu, Sakya, Gelug y otras tradiciones poseen trayectorias diferenciadas. Los ideales mahayana, la disciplina Mūlasarvāstivāda y el repertorio vajrayana constituyen dimensiones relacionadas, no denominaciones intercambiables. Las relaciones con Bön incluyen contactos históricos que no borran su identidad diferenciada. Las instituciones mongolas y de la diáspora desarrollaron ámbitos propios. [150, 151, 152, 153, 154]
+
 ## Fuentes
 
 1. [Rupert Gethin, The Foundations of Buddhism (Oxford, 1998), referencia bibliográfica Stanford](https://buddhiststudies.stanford.edu/book-3).
@@ -1169,3 +1178,8 @@ El [[zhenyan|budismo esotérico chino]] del siglo VIII se desarrolló en redes d
 147. [Stanford Encyclopedia of Philosophy, Kūkai](https://plato.stanford.edu/entries/kukai/).
 148. [Oxford Research Encyclopedia of Religion, Tantric Buddhism in Japan: Shingon, Tendai, and the Esotericization of Japanese Buddhisms](https://academic.oup.com/edited-volume/62249/chapter-abstract/551447947).
 149. [UNESCO, Sacred Sites and Pilgrimage Routes in the Kii Mountain Range](https://whc.unesco.org/en/list/1142).
+150. [Kapstein, Tibetan Buddhism: A Very Short Introduction (Oxford University Press)](https://academic.oup.com/book/626).
+151. [Oxford Research Encyclopedia of Religion, Buddhism in Tibet](https://academic.oup.com/reference/62340/reference-article-abstract/554143746).
+152. [The Treasury of Lives, Nyingma History of the Early Propagation](https://treasuryoflives.org/bo/foundations/view/7).
+153. [84000, What Are the Kangyur and the Tengyur?](https://scholar.84000.co/article/what-are-the-kangyur-and-tengyur).
+154. [Rubin Museum, Project Himalayan Art, Religions](https://rubinmuseum.org/projecthimalayanart/themes/religions/).

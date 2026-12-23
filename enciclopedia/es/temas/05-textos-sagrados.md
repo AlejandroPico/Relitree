@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 12036
+palabras: 12136
 fuentes:
   - "https://obnb.uk/p16707532-the-rigveda-the-earliest-religious-poetry-of-india"
   - "https://fid4sa-repository.ub.uni-heidelberg.de/110/1/VedicCanon_1997.pdf"
@@ -692,6 +692,8 @@ fuentes:
   - "https://www.bdkamerica.org/product/two-esoteric-sutras/"
   - "https://plato.stanford.edu/entries/kukai/"
   - "https://www.bdkamerica.org/product/shingon-texts/"
+  - "https://idp.bl.uk/about/projects/tibetan-manuscripts/"
+  - "https://www.bdrc.io/blog/2015/04/23/the-hunt-for-the-ragya-kangyur/"
 ---
 
 # Textos sagrados del mundo comparados
@@ -1600,6 +1602,10 @@ El [[zhenyan|budismo esotérico chino]] desarrolló un corpus que incluye el Dà
 
 [[shingon|Shingon]] desarrolla el Dainichikyō, Kongōchōgyō y Susiddhikara mediante la transmisión Tang, comentarios y escritos de Kūkai. El Shōrai mokuroku documenta materiales traídos de China; los tratados del fundador articulan los tres misterios, el despertar en el propio cuerpo y las diez moradas de la mente. Distinguir traducciones de textos indios y obras doctrinales japonesas. [678, 676, 679]
 
+## Budismo tibetano: canon, ediciones y transmisión
+
+En [[tibetano|Budismo tibetano]] el Kangyur reúne escrituras reconocidas como enseñanzas autorizadas del Buda; el Tengyur, tratados y comentarios principalmente de autores indios. Sus ediciones presentan variantes de orden, extensión y lecturas. El repertorio canónico no agota manuscritos, comentarios y corpus propios de linajes, entre ellos las colecciones de tantras antiguos de Nyingma. Los manuscritos de Dunhuang documentan un ambiente plurilingüe y testimonios anteriores a la consolidación editorial de las recopilaciones. El registro digital del Ragya Kangyur muestra la importancia de preservar diferentes ediciones xilográficas. Una lectura pública, una transmisión oral y una iniciación no representan una misma modalidad de acceso. [571, 680, 681]
+
 ## Fuentes
 
 - UNESCO. [Tradition of Vedic chanting](https://ich.unesco.org/en/RL/vedic-chanting-00062).
@@ -2366,3 +2372,5 @@ El [[zhenyan|budismo esotérico chino]] desarrolló un corpus que incluye el Dà
 677. [BDK America, Two Esoteric Sutras (traducciones de fuentes primarias)](https://www.bdkamerica.org/product/two-esoteric-sutras/).
 678. [Stanford Encyclopedia of Philosophy, Kūkai](https://plato.stanford.edu/entries/kukai/).
 679. [BDK America, Shingon Texts (traducciones de obras doctrinales primarias)](https://www.bdkamerica.org/product/shingon-texts/).
+680. [International Dunhuang Programme, Tibetan Manuscripts Digitisation Project](https://idp.bl.uk/about/projects/tibetan-manuscripts/).
+681. [Buddhist Digital Resource Center, The Hunt for the Ragya Kangyur](https://www.bdrc.io/blog/2015/04/23/the-hunt-for-the-ragya-kangyur/).

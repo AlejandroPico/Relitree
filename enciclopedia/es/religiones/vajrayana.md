@@ -1,7 +1,7 @@
 ---
 estado: completo
 fase: E47
-palabras: 10647
+palabras: 10727
 ficha_resumen: {"Ámbito":"India histórica; Himalaya, Asia oriental y redes internacionales","Cronología":"Desde ca. 600; sistemas indios de los siglos VII–XII","Tipo":"Familia de tradiciones esotéricas del Mahayana","Textos":"Mahāvairocanābhisaṃbodhi, Sarvatathāgatatattvasaṃgraha, Guhyasamāja, Hevajra, Cakrasaṃvara y Kālacakra","Doctrina":"Bodhicitta, vacuidad, integración de cuerpo, palabra y mente","Prácticas":"Iniciación, mantra, mudrā, maṇḍala y contemplación","Demografía":"Sin censo mundial independiente"}
 fuentes:
   - "https://cup.columbia.edu/book/indian-esoteric-buddhism/9780231126182/"
@@ -32,6 +32,10 @@ fuentes:
   - "https://www.degruyterbrill.com/document/isbn/9789004204010/html"
   - "https://academic.oup.com/edited-volume/62249/chapter-abstract/551447947"
   - "https://www.koyasan.or.jp/en/shingonshu/"
+  - "https://academic.oup.com/book/626"
+  - "https://academic.oup.com/reference/62340/reference-article-abstract/554143746"
+  - "https://treasuryoflives.org/bo/foundations/view/7"
+  - "https://treasuryoflives.org/tradition"
 ---
 # Budismo vajrayana
 
@@ -433,6 +437,10 @@ La distinción entre tipos de fuentes también orienta las preguntas que un lect
 
 [[shingon|Shingon]] articula los dos ámbitos de matriz y vajra, los seis elementos, los cuatro maṇḍalas y los tres misterios sobre la base de las transmisiones Tang recibidas por Kūkai. No debe hacerse corresponder automáticamente su corpus y su jerarquía con las taxonomías de los tantras tibetanos. Tō-ji, Kōyasan y las ramas posteriores ofrecen ambientes institucionales diversos. [18, 27, 28]
 
+## La recepción tibetana y sus genealogías
+
+[[tibetano|Budismo tibetano]] integra las familias tántricas en sistemas de disciplina, estudio y práctica mahayana. La primera difusión y las nuevas traducciones posteriores contribuyeron a repertorios distintos: las categorías de nueve vehículos en Nyingma y de cuatro clases de tantras en tradiciones Sarma no son esquemas automáticamente equivalentes. Las instituciones y linajes conservaron textos, comentarios e instrucciones mediante modalidades diferenciadas como lung, tri y wang. No se asigna un censo al Vajrayana por extrapolación de nacionalidad, etnia o asistencia a centros. [29, 30, 31, 32]
+
 ## Fuentes
 
 1. [Ronald M. Davidson, Indian Esoteric Buddhism (Columbia University Press)](https://cup.columbia.edu/book/indian-esoteric-buddhism/9780231126182/).
@@ -463,3 +471,7 @@ La distinción entre tipos de fuentes también orienta las preguntas que un lect
 26. [Charles D. Orzech, Henrik H. Sørensen y Richard K. Payne (eds.), Esoteric Buddhism and the Tantras in East Asia (Brill)](https://www.degruyterbrill.com/document/isbn/9789004204010/html).
 27. [Oxford Research Encyclopedia of Religion, Tantric Buddhism in Japan: Shingon, Tendai, and the Esotericization of Japanese Buddhisms](https://academic.oup.com/edited-volume/62249/chapter-abstract/551447947).
 28. [Kōyasan Shingon Sect, What is the Koyasan Shingon Sect? (fuente institucional)](https://www.koyasan.or.jp/en/shingonshu/).
+29. [Kapstein, Tibetan Buddhism: A Very Short Introduction (Oxford University Press)](https://academic.oup.com/book/626).
+30. [Oxford Research Encyclopedia of Religion, Buddhism in Tibet](https://academic.oup.com/reference/62340/reference-article-abstract/554143746).
+31. [The Treasury of Lives, Nyingma History of the Early Propagation](https://treasuryoflives.org/bo/foundations/view/7).
+32. [Treasury of Lives, tradiciones](https://treasuryoflives.org/tradition).
