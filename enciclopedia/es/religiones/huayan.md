@@ -1,7 +1,7 @@
 ---
 estado: completo
 fase: E47
-palabras: 11725
+palabras: 11798
 ficha_resumen: {"Ámbito":"China; transmisión a Corea y Japón","Cronología":"Hacia 600 (referencia aproximada), sistematización durante los Tang","Maestros":"Dushun, Zhiyan, Fazang, Chengguan y Zongmi; Li Tongxuan y Uisang","Tipo":"Escuela exegética y contemplativa del Mahāyāna","Textos":"Avataṃsaka (Huayan jing), Daśabhūmika, Gaṇḍavyūha y tratados de los maestros","Doctrina":"Originación dependiente, interpenetración sin obstáculos, cuatro ámbitos del Dharma, vehículo único","Práctica":"Estudio, contemplación, votos de Samantabhadra, recitación y ofrendas","Demografía":"No determinada de manera independiente"}
 fuentes:
   - "https://plato.stanford.edu/entries/buddhism-huayan/"
@@ -30,6 +30,9 @@ fuentes:
   - "https://commons.wikimedia.org/wiki/File:Main_Hall_of_Huayan_Temple_(Datong).jpg"
   - "https://en.chinaculture.org/a/202408/30/WS66d17f33a3108f29c1fc94f0_2.html"
   - "https://www.buddhisttexts.org/products/the-flower-adornment-sutra-vol-3"
+  - "https://www.encyclopediaofbuddhism.org/wiki/Kegon"
+  - "https://cir.nii.ac.jp/crid/1390852252713688320"
+  - "https://buddhiststudies.stanford.edu/publications/shingon-refractions-myoe-and-mantra-light"
 ---
 # Huayan
 
@@ -377,6 +380,10 @@ Tampoco puede establecerse sin datos una cifra independiente de adeptos actuales
 
 El interés de Huayan para una enciclopedia comparada reside en tres planos que deben preservarse diferenciados. Primero, constituye una escuela de interpretación del budismo mahāyāna, desarrollada por autores y comunidades en circunstancias históricas verificables. Segundo, presenta un conjunto exigente de reflexiones sobre identidad, dependencia, pluralidad y práctica que merece ser estudiado en sus propios términos. Tercero, su literatura y sus figuras religiosas han participado en la vida ritual, el arte y la organización de lugares sagrados a lo largo de los siglos. Reducirla a una única frase acerca de que todo está relacionado borraría las preguntas, los relatos, la diversidad regional y la disciplina concreta que hicieron posible su particular interpretación del despertar.
 
+### Recepción japonesa: Kegon
+
+La recepción naraense del Avataṃsaka tuvo cauces chinos y coreanos. Shinjō y Rōben se sitúan en torno a 736–740 y se distinguen del acto de consagración del Gran Buda en 752. La continuidad posterior de Tōdai-ji, los cuadros comparativos de Gyōnen y la actividad de Myōe permiten observar la adaptación japonesa. Véase [[kegon|Kegon]], donde se describen las épocas de reconstrucción, la práctica ritual de Shuni-e y el contexto de las cinco enseñanzas. [27, 18, 28, 29]
+
 ## Fuentes
 
 1. [Stanford Encyclopedia of Philosophy, Huayan Buddhism](https://plato.stanford.edu/entries/buddhism-huayan/).
@@ -405,3 +412,6 @@ El interés de Huayan para una enciclopedia comparada reside en tres planos que 
 24. [Dudva, Main Hall of Huayan Temple (Datong) (2025), Wikimedia Commons, CC0](https://commons.wikimedia.org/wiki/File:Main_Hall_of_Huayan_Temple_(Datong).jpg).
 25. [China Culture, patrimonio de Datong y templo Huayan](https://en.chinaculture.org/a/202408/30/WS66d17f33a3108f29c1fc94f0_2.html).
 26. [Buddhist Text Translation Society, The Flower Adornment Sutra, versión de Śikṣānanda (T 279)](https://www.buddhisttexts.org/products/the-flower-adornment-sutra-vol-3).
+27. [Encyclopedia of Buddhism, Kegon](https://www.encyclopediaofbuddhism.org/wiki/Kegon).
+28. [Japanese Association of Indian and Buddhist Studies, estudio del Kegon gokyō kenjōshō de Gyōnen](https://cir.nii.ac.jp/crid/1390852252713688320).
+29. [Mark Unno, Shingon Refractions: Myōe and the Mantra of Light (2004)](https://buddhiststudies.stanford.edu/publications/shingon-refractions-myoe-and-mantra-light).

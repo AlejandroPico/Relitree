@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 11103
+palabras: 11150
 fuentes:
   - "https://fid4sa-repository.ub.uni-heidelberg.de/110/1/VedicCanon_1997.pdf"
   - "https://vedicheritage.gov.in/introduction/"
@@ -723,6 +723,9 @@ fuentes:
   - "https://www2.kokugakuin.ac.jp/ijcc/wp/cpjr/newreligions/komoto.html"
   - "https://rk-world.org/daily-practices/participating-in-dharma-circles/"
   - "https://doi.org/10.1093/acrefore/9780199340378.013.196"
+  - "https://www.encyclopediaofbuddhism.org/wiki/Kegon"
+  - "https://www.todaiji.or.jp/en/history/"
+  - "https://www.todaiji.or.jp/en/annual/event/shunie/"
 ---
 
 # Glosario general
@@ -1713,6 +1716,10 @@ Sōka significa creación de valor; kōsen-rufu, difusión amplia de la enseñan
 
 En [[huayan|Huayan]], dharmadhātu (fajie) es el ámbito del Dharma. Li designa el principio y shi los fenómenos; wu’ai expresa la ausencia de obstáculos. Las cuatro perspectivas de Chengguan comprenden los fenómenos, el principio, la no obstrucción entre ambos y entre los fenómenos mismos. Panjiao es una clasificación doctrinal; ekayāna, vehículo único. La metáfora de la red de Indra no equivale a una afirmación de física experimental.
 
+### Kegon: Kegonkyō, hokkai, Daibutsu y Shuni-e
+
+Kegonkyō es el nombre japonés del Avataṃsaka; hokkai es el ámbito del Dharma. Daibutsu significa Gran Buda y en Nara designa la imagen de Vairocana del Tōdai-ji. Kanjin es una campaña religiosa de solicitud de contribuciones; Shuni-e, el rito anual de confesión de dicho templo. Véase [[kegon|Kegon]]. [705, 706, 707]
+
 ## Fuentes
 
 - Relitree. [Guía para agentes y colaboradores](https://github.com/AlejandroPico/Relitree/blob/main/agentes.md).
@@ -2514,3 +2521,6 @@ En [[huayan|Huayan]], dharmadhātu (fajie) es el ámbito del Dharma. Li designa 
 702. [Komoto Mitsugi, The Place of Ancestors in the New Religions: The Case of Reiyukai-Derived Groups, Kokugakuin University](https://www2.kokugakuin.ac.jp/ijcc/wp/cpjr/newreligions/komoto.html).
 703. [Rissho Kosei-kai, Participating in Dharma Circles](https://rk-world.org/daily-practices/participating-in-dharma-circles/).
 704. [Andrew Gebert, Sōka Gakkai, Oxford Research Encyclopedia of Religion](https://doi.org/10.1093/acrefore/9780199340378.013.196).
+705. [Encyclopedia of Buddhism, Kegon](https://www.encyclopediaofbuddhism.org/wiki/Kegon).
+706. [Tōdai-ji, historia institucional](https://www.todaiji.or.jp/en/history/).
+707. [Tōdai-ji, Shuni-e](https://www.todaiji.or.jp/en/annual/event/shunie/).

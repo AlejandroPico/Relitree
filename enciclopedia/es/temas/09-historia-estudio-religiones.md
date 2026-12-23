@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 11220
+palabras: 11300
 fuentes:
   - "https://fid4sa-repository.ub.uni-heidelberg.de/110/1/VedicCanon_1997.pdf"
   - "https://ich.unesco.org/en/RL/vedic-chanting-00062"
@@ -778,6 +778,10 @@ fuentes:
   - "https://nirc.nanzan-u.ac.jp/journal/6/issue/148/article/880"
   - "https://doi.org/10.1515/9780824877897"
   - "https://www.mdpi.com/2077-1444/13/11/1099"
+  - "https://www.encyclopediaofbuddhism.org/wiki/Kegon"
+  - "https://www.kyohaku.go.jp/eng/learn/home/dictio/kaiga/43kegon/"
+  - "https://cir.nii.ac.jp/crid/1390852252713688320"
+  - "https://buddhiststudies.stanford.edu/publications/shingon-refractions-myoe-and-mantra-light"
 ---
 
 # Historia del estudio de las religiones
@@ -1637,6 +1641,10 @@ La asociación de Makiguchi y Toda de 1930 se reconstruyó tras el encarcelamien
 ### Huayan: genealogías e intercambios
 
 La escuela [[huayan|Huayan]] tomó forma durante la transición Sui–Tang. Dushun, Zhiyan, Fazang, Chengguan y Zongmi constituyen su genealogía tradicional, no una organización fundada jurídicamente en 600. La traducción bajo Wu Zetian, la obra del laico Li Tongxuan y la circulación de comentarios entre Uicheon de Goryeo y Jingyuan de Song muestran que la historia docente y la historia institucional no son idénticas.
+
+### Kegon: transmisión y pervivencia documental
+
+La recepción por Shinjō y Rōben hacia 736–740, la consagración de 752, la reforma de Myōe y el trabajo textual de Gyōnen corresponden a procesos distintos. Los rollos medievales estudiados por el Museo Nacional de Kioto muestran memoria narrativa, no una crónica contemporánea de Silla. Mark Unno (2004) relaciona el estudio doctrinal de Myōe con la práctica del mantra de luz; el manuscrito del tratado de Gyōnen fechado en 1277, copiado en 1368, permite estudiar la transmisión. Véase [[kegon|Kegon]]. [762, 763, 764, 765]
 
 ## Fuentes
 
@@ -2501,3 +2509,7 @@ La escuela [[huayan|Huayan]] tomó forma durante la transición Sui–Tang. Dush
 759. [Attacks on the New Religions: Risshō Kōseikai and the Yomiuri Affair, Japanese Journal of Religious Studies](https://nirc.nanzan-u.ac.jp/journal/6/issue/148/article/880).
 760. [Levi McLaughlin, Soka Gakkai’s Human Revolution: The Rise of a Mimetic Nation in Modern Japan](https://doi.org/10.1515/9780824877897).
 761. [A Study of Chinese Commentaries on the Sutra of Perfect Enlightenment, Religions (2022), Jingyuan y Uicheon](https://www.mdpi.com/2077-1444/13/11/1099).
+762. [Encyclopedia of Buddhism, Kegon](https://www.encyclopediaofbuddhism.org/wiki/Kegon).
+763. [Kyoto National Museum, Legends of the Kegon Sect](https://www.kyohaku.go.jp/eng/learn/home/dictio/kaiga/43kegon/).
+764. [Japanese Association of Indian and Buddhist Studies, estudio del Kegon gokyō kenjōshō de Gyōnen](https://cir.nii.ac.jp/crid/1390852252713688320).
+765. [Mark Unno, Shingon Refractions: Myōe and the Mantra of Light (2004)](https://buddhiststudies.stanford.edu/publications/shingon-refractions-myoe-and-mantra-light).

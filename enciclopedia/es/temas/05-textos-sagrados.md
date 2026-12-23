@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 11658
+palabras: 11707
 fuentes:
   - "https://obnb.uk/p16707532-the-rigveda-the-earliest-religious-poetry-of-india"
   - "https://fid4sa-repository.ub.uni-heidelberg.de/110/1/VedicCanon_1997.pdf"
@@ -670,6 +670,8 @@ fuentes:
   - "https://rk-world.org/shop/the-threefold-lotus-sutra-a-modern-translation-for-contemporary-readers"
   - "https://www.sokaglobal.org/es/practicing-buddhism/daily-practice.html"
   - "https://doi.org/10.1093/obo/9780195393521-0253"
+  - "https://www.encyclopediaofbuddhism.org/wiki/Kegon"
+  - "https://cir.nii.ac.jp/crid/1390852252713688320"
 ---
 
 # Textos sagrados del mundo comparados
@@ -1550,6 +1552,10 @@ La asociación laica [[reiyukai|Reiyūkai]] preparó en 1928 el Aokyōkan o volu
 
 [[huayan|Huayan]] se funda en el Avataṃsaka o Sutra del Ornamento Floral, colección de escrituras mahāyāna transmitida en versiones de sesenta fascículos (T 278, Buddhabhadra, hacia 418–420) y ochenta (T 279, Śikṣānanda, 695–699). Los cuarenta fascículos de Prajñā (T 293, hacia 798) traducen la sección final extensa, no toda la colección. El Daśabhūmika y el Gaṇḍavyūha ofrecen desarrollos del camino del bodhisattva; el capítulo de votos de Samantabhadra tiene una recepción litúrgica especialmente amplia.
 
+### Kegon: recepción y lectura japonesa
+
+[[kegon|Kegon]] recibe las versiones chinas del Avataṃsaka y los comentarios de Huayan por vías continentales; el manuscrito de Gyōnen estudiado en la biblioteca de Tōdai-ji documenta la elaboración escolástica japonesa. La composición del tratado, la fecha de la copia y el uso litúrgico de la escritura son acontecimientos distintos. [658, 659]
+
 ## Fuentes
 
 - UNESCO. [Tradition of Vedic chanting](https://ich.unesco.org/en/RL/vedic-chanting-00062).
@@ -2294,3 +2300,5 @@ La asociación laica [[reiyukai|Reiyūkai]] preparó en 1928 el Aokyōkan o volu
 655. [The Threefold Lotus Sutra: A Modern Translation for Contemporary Readers, Kosei Publishing](https://rk-world.org/shop/the-threefold-lotus-sutra-a-modern-translation-for-contemporary-readers).
 656. [Soka Gakkai, práctica diaria](https://www.sokaglobal.org/es/practicing-buddhism/daily-practice.html).
 657. [Oxford Bibliographies, Avataṃsaka Sutra](https://doi.org/10.1093/obo/9780195393521-0253).
+658. [Encyclopedia of Buddhism, Kegon](https://www.encyclopediaofbuddhism.org/wiki/Kegon).
+659. [Japanese Association of Indian and Buddhist Studies, estudio del Kegon gokyō kenjōshō de Gyōnen](https://cir.nii.ac.jp/crid/1390852252713688320).

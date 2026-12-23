@@ -1,7 +1,7 @@
 ---
 estado: completo
 fase: E46
-palabras: 10364
+palabras: 10416
 ficha_resumen: {"Ámbito":"Japón y comunidades internacionales","Cronología":"806: reconocimiento escolar; 822: aprobación de la ordenación Mahāyāna","Fundador":"Saichō (766/767–822)","Tipo":"Escuela budista Mahāyāna","Textos":"Sutra del Loto, comentarios Tiantai, tratados Tendai","Doctrina":"Vehículo Único, preceptos del bodhisattva, Taimitsu y shikan","Patrimonio":"Enryaku-ji, monte Hiei; Mii-dera; Kan’ei-ji","Ramas históricas":"Sanmon y Jimon","Demografía":"Sin recuento mundial compatible"}
 fuentes:
   - "https://www.tendai.or.jp/english/"
@@ -32,6 +32,8 @@ fuentes:
   - "https://plato.stanford.edu/entries/japanese-pure-land/"
   - "https://www.princeton.edu/~jstone/Articles%20on%20the%20Lotus%20Sutra%20Tendai%20and%20Nichiren%20Buddhism/Medieval%20Tendai%20Thought%20and%20the%20New%20Kamakura%20Buddhism%20-%20A%20Rec.pdf"
   - "https://press.princeton.edu/books/paperback/9780691612492/lay-buddhism-in-contemporary-japan"
+  - "https://www.encyclopediaofbuddhism.org/wiki/Kegon"
+  - "https://academic.oup.com/edited-volume/62249/chapter-abstract/551447947"
 ---
 # Tendai
 
@@ -431,6 +433,10 @@ La proclamación de [[nichiren|Nichiren]] en 1253 se apoya en una larga formaci�
 
 Aunque [[reiyukai|Reiyūkai]] recibe la escritura que ocupó un lugar central en Tendai, su génesis corresponde al Japón del siglo XX. El volumen azul de 1928, las memorias de antepasados y la organización de dirigentes laicos responden a un sistema religioso posterior e independiente de los monasterios de Hiei. La relación textual no implica una pertenencia institucional.
 
+### Tendai y Kegon
+
+La centralidad del Sutra del Loto en Tendai y del Avataṃsaka en [[kegon|Kegon]] orienta sus respectivas clasificaciones de enseñanzas. El intercambio de prácticas esotéricas en Japón durante Heian y Kamakura advierte contra la idea de que los estudios y las prácticas de una comunidad se excluyeran necesariamente por pertenecer a distintas escuelas. [29, 30]
+
 ## Fuentes
 
 1. [Tendai-shū, Dengyō Daishi’s Life and Teaching](https://www.tendai.or.jp/english/).
@@ -461,3 +467,5 @@ Aunque [[reiyukai|Reiyūkai]] recibe la escritura que ocupó un lugar central en
 26. [Dennis Hirota, Japanese Pure Land Philosophy, Stanford Encyclopedia of Philosophy](https://plato.stanford.edu/entries/japanese-pure-land/).
 27. [Jacqueline I. Stone, Medieval Tendai Thought and the New Kamakura Buddhism: A Reconsideration](https://www.princeton.edu/~jstone/Articles%20on%20the%20Lotus%20Sutra%20Tendai%20and%20Nichiren%20Buddhism/Medieval%20Tendai%20Thought%20and%20the%20New%20Kamakura%20Buddhism%20-%20A%20Rec.pdf).
 28. [Helen Hardacre, Lay Buddhism in Contemporary Japan: Reiyūkai Kyōdan, Princeton University Press](https://press.princeton.edu/books/paperback/9780691612492/lay-buddhism-in-contemporary-japan).
+29. [Encyclopedia of Buddhism, Kegon](https://www.encyclopediaofbuddhism.org/wiki/Kegon).
+30. [Oxford Research Encyclopedia of Religion, Tantric Buddhism in Japan](https://academic.oup.com/edited-volume/62249/chapter-abstract/551447947).

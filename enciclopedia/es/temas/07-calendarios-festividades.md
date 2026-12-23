@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 10538
+palabras: 10597
 fuentes:
   - "https://books.google.com/books?vid=ISBN0521438780"
   - "https://academic.oup.com/book/36659"
@@ -549,6 +549,7 @@ fuentes:
   - "https://rk-world.org/events"
   - "https://www.sokaglobal.org/resources/study-materials/commemorative-dates/november-18-soka-gakkai-founding-day.html"
   - "https://knmdb.kyohaku.go.jp/eng/3157.html"
+  - "https://www.todaiji.or.jp/en/annual/event/shunie/"
 ---
 
 # Calendarios y festividades del mundo
@@ -1403,6 +1404,10 @@ El 5 de marzo conmemora la fundación de [[rissho|Risshō Kōsei Kai]] en 1938. 
 
 [[huayan|Huayan]] comparte prácticas y observancias budistas de Asia oriental. Los votos de Samantabhadra y la recitación del Avataṃsaka pueden integrarse en liturgias de comunidades diferentes; no consta un calendario mundial independiente de Huayan. La veneración de Mañjuśrī y Samantabhadra y las peregrinaciones se vinculan también a fechas locales, sin reducirse a una sola escuela.
 
+### Kegon: Shuni-e de Tōdai-ji
+
+El Shuni-e, que Tōdai-ji remonta a Jitchū en 752, se celebra actualmente en marzo en el Nigatsu-dō. Es un servicio colectivo de confesión ante Kannon de once rostros. Omizutori designa el rito de obtención de agua y, popularmente, el conjunto de la celebración. El ámbito documentado es el templo de [[kegon|Kegon]] en Nara; no equivale a todas las comunidades. [539]
+
 ## Fuentes
 
 - U.S. Naval Observatory. [Introduction to Calendars](https://aa.usno.navy.mil/faq/calendars).
@@ -2008,3 +2013,4 @@ El 5 de marzo conmemora la fundación de [[rissho|Risshō Kōsei Kai]] en 1938. 
 536. [Rissho Kosei-kai, Events](https://rk-world.org/events).
 537. [Soka Gakkai, 18 de noviembre y fundación](https://www.sokaglobal.org/resources/study-materials/commemorative-dates/november-18-soka-gakkai-founding-day.html).
 538. [Kyoto National Museum, prácticas y votos de Samantabhadra](https://knmdb.kyohaku.go.jp/eng/3157.html).
+539. [Tōdai-ji, Shuni-e](https://www.todaiji.or.jp/en/annual/event/shunie/).

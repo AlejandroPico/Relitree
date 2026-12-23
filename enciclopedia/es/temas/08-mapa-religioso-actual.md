@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 10781
+palabras: 10831
 fuentes:
   - "https://www.pewresearch.org/religion/2025/06/09/hindu-population-change/"
   - "https://pluralism.org/hinduism"
@@ -621,6 +621,8 @@ fuentes:
   - "https://rk-world.org/basic-information"
   - "https://www.sokaglobal.org/about-the-soka-gakkai/at-a-glance/a-global-organization.html"
   - "https://plato.stanford.edu/entries/buddhism-huayan/"
+  - "https://www.todaiji.or.jp/en/history/"
+  - "https://whc.unesco.org/en/list/870/"
 ---
 
 # Mapa religioso actual: demografía y tendencias
@@ -1449,6 +1451,10 @@ La ficha internacional de [[rissho|Risshō Kōsei Kai]] declara aproximadamente 
 
 La tradición china [[huayan|Huayan]] se transmitió a Corea como Hwaeom y a Japón como Kegon. En China y Corea su pensamiento y escrituras se integraron ampliamente en otras formas de budismo; no se dispone de una cifra independiente y comparable de adeptos actuales. No deben sumarse los miembros de instituciones Kegon a un censo supuesto de la escuela china.
 
+### Kegon: presencia documentada en Japón
+
+[[kegon|Kegon]] conserva en Japón su centro histórico en Tōdai-ji. El reconocimiento patrimonial del monumento en el conjunto de la antigua Nara documenta el lugar, no una cifra de adscritos. Se distinguen participación ritual, estudio de la doctrina y turismo; no se agrega población japonesa a un censo supuesto de Huayan. [605, 606]
+
 ## Fuentes
 
 - Conrad Hackett y colaboradores. [How the Global Religious Landscape Changed From 2010 to 2020](https://www.pewresearch.org/religion/2025/06/09/how-the-global-religious-landscape-changed-from-2010-to-2020/). Pew Research Center, 2025.
@@ -2115,3 +2121,5 @@ La tradición china [[huayan|Huayan]] se transmitió a Corea como Hwaeom y a Jap
 602. [Rissho Kosei-kai, Basic Information, datos institucionales](https://rk-world.org/basic-information).
 603. [Soka Gakkai, presencia global y cifras propias](https://www.sokaglobal.org/about-the-soka-gakkai/at-a-glance/a-global-organization.html).
 604. [Stanford Encyclopedia of Philosophy, Huayan Buddhism](https://plato.stanford.edu/entries/buddhism-huayan/).
+605. [Tōdai-ji, historia institucional](https://www.todaiji.or.jp/en/history/).
+606. [UNESCO, Monumentos históricos de la antigua Nara](https://whc.unesco.org/en/list/870/).

@@ -1,7 +1,7 @@
 ---
 estado: completo
 fase: E42
-palabras: 19003
+palabras: 19070
 titulo_indice: Budismo
 ficha_resumen: {"Cronología":"Desde aproximadamente 450 a. C.; actividad de Gautama","Origen":"Norte del subcontinente indio; medio shramánico","Enseñanzas":"Cuatro nobles verdades, sendero óctuple, karma, no-yo y liberación","Textos":"Canon pali, colecciones chinas y tibetanas, sutras y tratados","Tradiciones":"Theravada, mahayana y vajrayana; linajes y escuelas diversos","Comunidades":"Sangha monástica y laica; redes internacionales","Población":"324 millones de afiliados estimados en 2020 (Pew, 2025)"}
 fuentes:
@@ -139,6 +139,8 @@ fuentes:
   - "https://www2.kokugakuin.ac.jp/ijcc/wp/cpjr/newreligions/komoto.html"
   - "https://rk-world.org/history"
   - "https://doi.org/10.1093/acrefore/9780199340378.013.196"
+  - "https://www.encyclopediaofbuddhism.org/wiki/Kegon"
+  - "https://www.todaiji.or.jp/en/history/"
 ---
 
 # Budismo
@@ -911,6 +913,10 @@ La organización japonesa [[reiyukai|Reiyūkai]], surgida en la década de 1920 
 
 [[huayan|Huayan]] desarrolló en China una interpretación mahāyāna del Avataṃsaka que vincula la vacuidad y la originación dependiente con la inclusión recíproca de los fenómenos. Las seis características de Fazang y las cuatro perspectivas del ámbito del Dharma no niegan las diferencias ordinarias ni describen un mecanismo físico. Su legado se extiende a Hwaeom y Kegon y a otras tradiciones de Asia oriental.
 
+### Kegon en Japón
+
+La tradición [[kegon|Kegon]] se vincula al Huayan continental y a las enseñanzas que llegaron a Nara en el siglo VIII. El sistema provincial ordenado en 741 y la consagración de Vairocana en 752 son episodios institucionales distintos; la posición de Kegon entre las seis escuelas no implica que cada escuela monopolizara todas las actividades de sus monjes. El patrimonio y las restauraciones de Tōdai-ji documentan esa continuidad. [135, 136]
+
 ## Fuentes
 
 1. [Rupert Gethin, The Foundations of Buddhism (Oxford, 1998), referencia bibliográfica Stanford](https://buddhiststudies.stanford.edu/book-3).
@@ -1111,3 +1117,5 @@ La organización japonesa [[reiyukai|Reiyūkai]], surgida en la década de 1920 
 132. [Komoto Mitsugi, The Place of Ancestors in the New Religions: The Case of Reiyukai-Derived Groups, Kokugakuin University](https://www2.kokugakuin.ac.jp/ijcc/wp/cpjr/newreligions/komoto.html).
 133. [Rissho Kosei-kai, History, cronología institucional](https://rk-world.org/history).
 134. [Andrew Gebert, Sōka Gakkai, Oxford Research Encyclopedia of Religion](https://doi.org/10.1093/acrefore/9780199340378.013.196).
+135. [Encyclopedia of Buddhism, Kegon](https://www.encyclopediaofbuddhism.org/wiki/Kegon).
+136. [Tōdai-ji, historia institucional](https://www.todaiji.or.jp/en/history/).

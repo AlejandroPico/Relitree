@@ -130,7 +130,7 @@ Antes de retomar una fase, consultar el reparto y las casillas de `enciclopedia/
 
 ### Punto de relevo
 
-**Relevo actual (1.8.129).** Huayan (E47.3a) completo; E47 5/12. Siguiente Kegon (E47.3b).
+**Relevo actual (1.8.130).** Kegon (E47.3b) completo; E47 6/12. Siguiente Falun Gong (E47.4a).
 
 En la versión 1.7.51 está completa la fase E14, entregas 14.1–14.6. Sus doce entradas se abren desde sus entidades en el árbol. Los seis artículos de 14.4–14.6 tienen entre 5.000 y 5.500 palabras de cuerpo y dos esquemas cada uno. El objetivo de ampliación editorial sigue siendo 10.000 palabras por artículo. El glosario y los cinco temas comparativos de E01 recogen la fase. El índice de la Enciclopedia destaca en negrita los artículos con estado completo a partir de E14.
 
@@ -405,3 +405,5 @@ Relitree 1.8.127. E47.2a completa Risshō Kōsei Kai con 10.660 palabras de cuer
 Relitree 1.8.128. E47.2b completa Soka Gakkai con 10.608 palabras de cuerpo, 13 figuras (dos fotografías nuevas acreditadas, una reutilizada y diez esquemas originales) y 28 referencias. Se estudian Makiguchi, Toda e Ikeda, creación de valor, encarcelamiento de 1943, expansión de posguerra, Kōmeitō y reorganizaciones de 2025–2026, ruptura de 1991, daimoku, Gohonzon, revolución humana, SGI y paz. No se agregan hogares e individuos. Revisión acumulativa de E01 (05–10), Budismo, Mahayana, Nichiren, Reiyūkai y Risshō Kōsei Kai. E47: cuatro de doce entradas; quedan ocho. Siguiente: Huayan (E47.3a).
 
 Relitree 1.8.129. E47.3a completa Huayan con 11.725 palabras de cuerpo, 13 figuras (dos fotografías documentales nuevas acreditadas y once esquemas originales) y 26 referencias. Se estudian Dushun, Zhiyan, Fazang, Chengguan, Zongmi, Li Tongxuan, las tres versiones chinas del Avataṃsaka, los cuatro ámbitos, la red de Indra, el león de oro, las seis características, las cinco enseñanzas, Sudhana, los votos de Samantabhadra, Hwaeom, Kegon y la recuperación Song. Fecha 600 aproximada; sin censo independiente ni símbolo institucional inventado. Revisión acumulativa de E01 (05–10), Budismo, Mahayana, Budismo chino y Tiantai. E47: cinco de doce entradas; quedan siete. Siguiente: Kegon (E47.3b).
+
+Relitree 1.8.130. E47.3b completa Kegon con 11.738 palabras de cuerpo, 16 figuras (una reproducción documental acreditada reutilizada y quince esquemas originales) y 26 referencias. Se estudian Shinjō, Rōben, Shōmu, Vairocana y Tōdai-ji, el Avataṃsaka, el ámbito del Dharma, las seis características, Myōe, Gyōnen, Chōgen, Kōkei y Shuni-e. Se conserva 740 como referencia aproximada y no se asigna un censo ni un emblema exclusivo sin evidencia. Revisión acumulativa de E01 (05–10), Budismo, Mahayana, Huayan y Tendai. E47: seis de doce entradas; quedan seis. Siguiente: Falun Gong (E47.4a).

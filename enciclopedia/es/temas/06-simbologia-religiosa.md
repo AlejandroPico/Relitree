@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 11072
+palabras: 11121
 fuentes:
   - "https://academic.oup.com/book/50014/chapter-abstract/422709244"
   - "https://gretil.sub.uni-goettingen.de/gretil.htm"
@@ -622,6 +622,9 @@ fuentes:
   - "https://commons.wikimedia.org/wiki/File:Rissho_Kosei-kai_(principal_image_of_the_Great_Sacred_Hall).jpg"
   - "https://sokaspirit.org/wp-content/uploads/2013/12/15_UHFS_Chapter_15.pdf"
   - "https://www.mdpi.com/2077-1444/15/4/482"
+  - "https://www.todaiji.or.jp/en/history/"
+  - "https://www.todaiji.or.jp/en/information/daibutsuden/"
+  - "https://www.todaiji.or.jp/en/information/nandaimon/"
 ---
 
 # Simbología religiosa comparada
@@ -1468,6 +1471,10 @@ El Gohonzon de [[soka|Soka Gakkai]] es un mandala caligráfico de referencia de 
 
 La red de Indra con joyas que se reflejan mutuamente y el león de oro de Fazang son metáforas doctrinales de [[huayan|Huayan]], no sellos institucionales. Se utilizan para entender la inclusión recíproca y el vínculo entre manifestaciones y principio. Vairocana, Mañjuśrī y Samantabhadra aparecen conjuntamente en determinadas composiciones devocionales; su iconografía debe identificarse por el contexto y la procedencia de la obra.
 
+### Kegon: Vairocana en Nara
+
+El Daibutsu de Tōdai-ji expresa la devoción a Vairocana en [[kegon|Kegon]]. La consagración inicial de 752 y las posteriores reparaciones de la imagen no identifican todos los elementos actuales con el siglo VIII. El loto, los guardianes y la red de Indra no son emblemas exclusivos de la escuela. [611, 612, 613]
+
 ## Fuentes
 
 - The Metropolitan Museum of Art. [The Art of South and Southeast Asia: A Resource for Educators](https://resources.metmuseum.org/resources/metpublications/pdf/The_Art_of_South_and_Southeast_Asia_A_Resource_for_Educators.pdf). Apartados de iconografía budista.
@@ -2162,3 +2169,6 @@ La red de Indra con joyas que se reflejan mutuamente y el león de oro de Fazang
 608. [Lombroso, imagen principal del Daiseidō, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Rissho_Kosei-kai_(principal_image_of_the_Great_Sacred_Hall).jpg).
 609. [Soka Spirit, The SGI's Conferral of the Gohonzon, versión institucional de la entrega de 1993](https://sokaspirit.org/wp-content/uploads/2013/12/15_UHFS_Chapter_15.pdf).
 610. [Treatise of the Golden Lion: An Exploration of the Doctrine of the Infinite Dependent Arising of Dharmadhātu, Religions 15 (2024)](https://www.mdpi.com/2077-1444/15/4/482).
+611. [Tōdai-ji, historia institucional](https://www.todaiji.or.jp/en/history/).
+612. [Tōdai-ji, Daibutsu-den](https://www.todaiji.or.jp/en/information/daibutsuden/).
+613. [Tōdai-ji, Nandai-mon](https://www.todaiji.or.jp/en/information/nandaimon/).

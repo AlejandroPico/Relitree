@@ -2446,8 +2446,8 @@
  },
  "kegon": {
   "nombre": "Kegon",
-  "alias": [],
-  "resumen": "Versión japonesa del Huayan, con sede en el Tōdai-ji de Nara."
+  "alias": ["Kegon-shū","Escuela japonesa del Ornamento Floral","Escuela de la Guirnalda"],
+  "resumen": "Escuela japonesa mahāyāna del Avataṃsaka, derivada de Huayan por vías continentales; centro histórico en el Tōdai-ji de Nara."
  },
  "mazu": {
   "nombre": "Culto de Mazu",

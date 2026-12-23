@@ -4,6 +4,8 @@ El registro de entregas recoge el trabajo incorporado. Las fases pendientes deta
 
 ## Registro de entregas
 
+- [x] Relitree 1.8.130. E47.3b completa Kegon con 11.738 palabras de cuerpo, 16 figuras (una reproducción documental acreditada reutilizada y quince esquemas originales) y 26 referencias. Se estudian Shinjō, Rōben, Shōmu, Vairocana y Tōdai-ji, el Avataṃsaka, el ámbito del Dharma, las seis características, Myōe, Gyōnen, Chōgen, Kōkei y Shuni-e. Se conserva 740 como referencia aproximada y no se asigna un censo ni un emblema exclusivo sin evidencia. Revisión acumulativa de E01 (05–10), Budismo, Mahayana, Huayan y Tendai. E47: seis de doce entradas; quedan seis. Siguiente: Falun Gong (E47.4a).
+
 - [x] Relitree 1.8.129. E47.3a completa Huayan con 11.725 palabras de cuerpo, 13 figuras (dos fotografías documentales nuevas acreditadas y once esquemas originales) y 26 referencias. Se estudian Dushun, Zhiyan, Fazang, Chengguan, Zongmi, Li Tongxuan, las tres versiones chinas del Avataṃsaka, los cuatro ámbitos, la red de Indra, el león de oro, las seis características, las cinco enseñanzas, Sudhana, los votos de Samantabhadra, Hwaeom, Kegon y la recuperación Song. Fecha 600 aproximada; sin censo independiente ni símbolo institucional inventado. Revisión acumulativa de E01 (05–10), Budismo, Mahayana, Budismo chino y Tiantai. E47: cinco de doce entradas; quedan siete. Siguiente: Kegon (E47.3b).
 
 
