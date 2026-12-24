@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 12509
+palabras: 12665
 fuentes:
   - "https://obnb.uk/p16707532-the-rigveda-the-earliest-religious-poetry-of-india"
   - "https://fid4sa-repository.ub.uni-heidelberg.de/110/1/VedicCanon_1997.pdf"
@@ -711,6 +711,12 @@ fuentes:
   - "https://treasuryoflives.org/zh/foundations/view/12"
   - "https://www.unesco.org/en/memory-world/stone-stele-monument-mongolian-tanjur"
   - "https://soas-repository.worktribe.com/output/411946/indigenous-efforts-and-dimensions-of-mongolian-buddhism-exemplified-by-the-mergen-tradition"
+  - "https://religion.uga.edu/sites/default/files/inline-files/guodian.pdf#page=1"
+  - "https://zenodo.org/records/12573936"
+  - "https://plato.stanford.edu/entries/laozi/"
+  - "https://ctext.org/dao-de-jing"
+  - "https://plato.stanford.edu/entries/neo-daoism/"
+  - "https://www.degruyterbrill.com/document/doi/10.1525/9780520923126/html"
 ---
 
 # Textos sagrados del mundo comparados
@@ -1641,6 +1647,12 @@ En la [[kagyu|Escuela kagyu]], los relatos y cantos de Milarepa, las exposicione
 
 En el [[budismo-mongol|budismo mongol]], las traducciones del canon, las ediciones y la liturgia en lengua mongola constituyen aportaciones propias. La estela de transferencia de la colección Mongolian Tanjur, inscrita en Memoria del Mundo en 2017, complementa la inscripción del Tanjur de 2011. El repertorio Mergen en mongol ejemplifica creación litúrgica local sin negar las funciones del tibetano en otras comunidades. [697, 698]
 
+## Dao De Jing: transmisión, variantes y comentarios
+
+El [[taoismo/fundamentos/laozi-dao-de-jing|Dao De Jing]] es un clásico atribuido al maestro Laozi. Su edición recibida contiene 81 unidades: Dao jing (1–37) y De jing (38–81). Los grupos de tablillas de Guodian, procedentes de una tumba fechada hacia 300 a. C., conservan materiales parciales; los dos textos sobre seda de Mawangdui, en la tumba sellada en 168 a. C., sitúan los materiales del De antes de los del Dao. No cabe identificarlos con copias idénticas de la edición actual ni utilizarlos para datar de forma exacta la vida del maestro. [699, 700, 701]
+
+Las obras comentadas atribuidas a Heshang Gong y Wang Bi constituyen tradiciones textuales de gran influencia. El comentario Xiang'er, vinculado a los Maestros Celestiales, muestra una recepción religiosa temprana diferenciada. La guía de los 81 capítulos de la ficha utiliza el texto recibido y remite a la traducción de James Legge de 1891 en Chinese Text Project; no sustituye al original ni reproduce una versión moderna. [702, 703, 704]
+
 ## Fuentes
 
 - UNESCO. [Tradition of Vedic chanting](https://ich.unesco.org/en/RL/vedic-chanting-00062).
@@ -2426,3 +2438,9 @@ En el [[budismo-mongol|budismo mongol]], las traducciones del canon, las edicion
 696. [The Treasury of Lives, The Gelugpa Monastic Curriculum](https://treasuryoflives.org/zh/foundations/view/12).
 697. [UNESCO, Stone Stele Monument for Mongolian Tanjur](https://www.unesco.org/en/memory-world/stone-stele-monument-mongolian-tanjur).
 698. [SOAS, Indigenous Efforts and Dimensions of Mongolian Buddhism Exemplified by the Mergen Tradition](https://soas-repository.worktribe.com/output/411946/indigenous-efforts-and-dimensions-of-mongolian-buddhism-exemplified-by-the-mergen-tradition).
+699. [Mark Csikszentmihalyi, The Kuo-tien (Guodian) Lao-tzu Texts, University of Georgia](https://religion.uga.edu/sites/default/files/inline-files/guodian.pdf#page=1).
+700. [Mawangdui Laozi, documentación de los dos manuscritos sobre seda, Zenodo](https://zenodo.org/records/12573936).
+701. [Alan K. L. Chan, Laozi, Stanford Encyclopedia of Philosophy](https://plato.stanford.edu/entries/laozi/).
+702. [Dao De Jing, texto chino recibido y traducción de James Legge (Chinese Text Project)](https://ctext.org/dao-de-jing).
+703. [Stanford Encyclopedia of Philosophy, Neo-Daoism](https://plato.stanford.edu/entries/neo-daoism/).
+704. [Stephen R. Bokenkamp, Early Daoist Scriptures (1997), University of California Press](https://www.degruyterbrill.com/document/doi/10.1525/9780520923126/html).

@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 11587
+palabras: 11683
 fuentes:
   - "https://www.pewresearch.org/religion/2025/06/09/hindu-population-change/"
   - "https://pluralism.org/hinduism"
@@ -656,6 +656,8 @@ fuentes:
   - "https://academic.oup.com/reference/62340/reference-article-abstract/554132171?login=false"
   - "https://www.mdpi.com/2077-1444/15/10/1186"
   - "https://www.nso.mn/uploads/Census2020_Main_report_Eng.pdf"
+  - "https://plato.stanford.edu/entries/daoism-religion/"
+  - "https://www.pewresearch.org/religion/2023/08/30/confucianism-taoism-and-chinese-folk-religions/"
 ---
 
 # Mapa religioso actual: demografía y tendencias
@@ -1532,6 +1534,10 @@ Las adscripciones Sakya, Gelug y budismo mongol se solapan con las categorías t
 
 En Mongolia, el censo 2020 de la Oficina Nacional de Estadística, páginas 62–63 del informe principal, indica que el 59,4 % de las personas de quince años y más declaraba religión; entre quienes la declaraban, el 87,1 % indicaba budismo. El producto de ambos porcentajes redondeados equivale aproximadamente al 51,7 % del grupo de quince años y más, no a una medición de toda la población ni al total mundial de budistas mongoles. El 40,6 % de ese grupo no declaraba religión. Se preserva el denominador de cada dato. [639]
 
+## Laozi, el clásico y la medición del taoísmo
+
+La importancia cultural del [[taoismo/fundamentos/laozi-dao-de-jing|Dao De Jing]] y la veneración de Laozi no definen por sí mismas un grupo demográfico mundial. Leer ese libro, estudiar sus conceptos, venerar al Señor Lao e identificarse formalmente con una organización taoísta son variables distintas. Pew Research Center (2023) subraya, en el estudio de las tradiciones chinas, la distancia entre la afiliación religiosa declarada (zongjiao) y la participación en creencias y prácticas. No se asigna por ello un número de seguidores a Laozi, ni se suma el público lector del clásico al total de miembros de los linajes del taoísmo. [640, 641]
+
 ## Fuentes
 
 - Conrad Hackett y colaboradores. [How the Global Religious Landscape Changed From 2010 to 2020](https://www.pewresearch.org/religion/2025/06/09/how-the-global-religious-landscape-changed-from-2010-to-2020/). Pew Research Center, 2025.
@@ -2233,3 +2239,5 @@ En Mongolia, el censo 2020 de la Oficina Nacional de Estadística, páginas 62�
 637. [Vesna Wallace, Oxford Bibliographies, Buddhism in Mongolia](https://academic.oup.com/reference/62340/reference-article-abstract/554132171?login=false).
 638. [Religions, Monks, Blogs and Three Media Cases: Russian-Speaking Buddhist Communities in the Era of Social Media](https://www.mdpi.com/2077-1444/15/10/1186).
 639. [National Statistics Office of Mongolia, Population and Housing Census 2020, Main Report, pp. 62–63](https://www.nso.mn/uploads/Census2020_Main_report_Eng.pdf).
+640. [Fabrizio Pregadio, Religious Daoism, Stanford Encyclopedia of Philosophy](https://plato.stanford.edu/entries/daoism-religion/).
+641. [Pew Research Center, Confucianism, Taoism and Chinese folk religions, 2023](https://www.pewresearch.org/religion/2023/08/30/confucianism-taoism-and-chinese-folk-religions/).

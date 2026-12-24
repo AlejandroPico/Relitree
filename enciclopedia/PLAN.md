@@ -1054,7 +1054,11 @@ Las primeras entregas cubren los movimientos judíos modernos. Los Saduceos se s
 
 ## Fase E49 · China, Japón y Corea · Fundamentos
 
-- Laozi y el Dao De Jing
+**Estado: 1 de 12 entradas completas.** Siguiente: Zhuangzi (E49.1b).
+
+**Entrega 49.1a.** Relitree 1.8.141. E49.1a completa el estudio Laozi y el Dao De Jing con 12.127 palabras de cuerpo, 21 figuras (6 reproducciones documentales y fotografías acreditadas nuevas y 15 esquemas originales nuevos) y 29 referencias numeradas. Contexto Zhou, biografía tradicional e historicidad, encuentro con Confucio y Yin Xi, testimonios de Guodian y Mawangdui A y B, Beida, texto recibido, Dao, De, wu wei, ziran, sencillez, gobierno, guía de los 81 capítulos, tradición comentarial Heshang Gong, Wang Bi y Xiang’er, culto de Laojun, Maestros Celestiales, recepción Tang, iconografía, calendario, diálogo con las tres enseñanzas y traducciones. Se distingue la cronología de la figura tradicional, los manuscritos y la formación del taoísmo institucional. El estudio se abre desde Taoísmo → Fundamentos; la ficha principal de Taoísmo permanece como borrador para E52. Revisión acumulativa de E01 (05–10). E49: una de doce entradas completas. Siguiente: Zhuangzi (E49.1b).
+
+- [x] [Laozi y el Dao De Jing](es/religiones/taoismo/fundamentos/laozi-dao-de-jing.md) — 12.127 palabras de cuerpo, 21 figuras y 29 fuentes.
 - Zhuangzi
 - Confucio y las Analectas
 - El panteón chino

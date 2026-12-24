@@ -130,7 +130,7 @@ Antes de retomar una fase, consultar el reparto y las casillas de `enciclopedia/
 
 ### Punto de relevo
 
-**Relevo actual (1.8.140).** E48 cerrada (7/7): Budismo tibetano, Escuela nyingma, Movimiento rimé, Escuela kagyu, Escuela sakya, Escuela gelug y Budismo mongol completos. Siguiente fase: E49, Laozi y el Dao De Jing.
+**Relevo actual (1.8.141).** E48 cerrada (7/7). E49: 1/12, Laozi y el Dao De Jing (E49.1a) completo en Taoísmo → Fundamentos; la ficha principal de Taoísmo permanece en borrador hasta E52. Siguiente: Zhuangzi (E49.1b).
 
 En la versión 1.7.51 está completa la fase E14, entregas 14.1–14.6. Sus doce entradas se abren desde sus entidades en el árbol. Los seis artículos de 14.4–14.6 tienen entre 5.000 y 5.500 palabras de cuerpo y dos esquemas cada uno. El objetivo de ampliación editorial sigue siendo 10.000 palabras por artículo. El glosario y los cinco temas comparativos de E01 recogen la fase. El índice de la Enciclopedia destaca en negrita los artículos con estado completo a partir de E14.
 

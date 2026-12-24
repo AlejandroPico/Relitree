@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 11834
+palabras: 11964
 fuentes:
   - "https://fid4sa-repository.ub.uni-heidelberg.de/110/1/VedicCanon_1997.pdf"
   - "https://vedicheritage.gov.in/introduction/"
@@ -770,6 +770,11 @@ fuentes:
   - "https://eprints.soas.ac.uk/28766/1/10672934.pdf#page=155"
   - "https://artsandculture.google.com/story/IQXRxpdv6Rm7PA"
   - "https://ich.unesco.org/en/USL/mongolian-traditional-practices-of-worshipping-the-mountain-and-ovoo-00871"
+  - "https://plato.stanford.edu/entries/laozi/"
+  - "https://ctext.org/dao-de-jing"
+  - "https://plato.stanford.edu/entries/daoism/"
+  - "https://plato.stanford.edu/entries/daoism-religion/"
+  - "https://www.degruyterbrill.com/document/doi/10.1525/9780520923126/html"
 ---
 
 # Glosario general
@@ -1808,6 +1813,12 @@ Qigong designa un conjunto diverso de prácticas de movimiento, respiración y a
 
 **Jebtsundampa:** línea de encarnación relacionada con Jonang y Gelug, numerada en Mongolia desde Zanabazar. **Soyombo:** sistema de escritura asociado a Zanabazar; también nombre de un signo emblemático. **Tsagaan Sar:** año nuevo lunisolar mongol. **Tsam:** danza ritual, no una danza nacional de un repertorio único e invariable. **Ovoo:** estructura y lugar asociado a prácticas de veneración territorial de carácter diverso. [747, 748, 749, 750, 751]
 
+## Vocabulario del Dao De Jing
+
+**Laozi (老子):** Viejo Maestro; figura biográfica tradicional, nombre del clásico que se le atribuye y, en contextos religiosos, figura de autoridad divina. **Dao (道):** camino, curso u orientación; puede recibir una lectura cosmológica en el contexto del clásico. **De (德):** virtud, potencia o eficacia, según el pasaje. **Jing (經):** clásico o texto canónico. [752, 753]
+
+**Wu wei (無為):** no acción en sentido de actuar sin intervención forzada, concepto discutido que no equivale automáticamente a pasividad. **Ziran (自然):** aquello que es así por sí mismo, naturalidad o espontaneidad. **Pu (樸):** madera sin tallar, imagen de sencillez. **Sanqing (Tres Puros):** grupo de figuras del panteón taoísta, incluido Daode Tianzun, asociado a Taishang Laojun; distintos de los tres tesoros, capítulo 67. **Xiang'er:** comentario religioso temprano del Laozi vinculado a la tradición de los Maestros Celestiales. [753, 754, 755, 756]
+
 ## Fuentes
 
 - Relitree. [Guía para agentes y colaboradores](https://github.com/AlejandroPico/Relitree/blob/main/agentes.md).
@@ -2656,3 +2667,8 @@ Qigong designa un conjunto diverso de prácticas de movimiento, respiración y a
 749. [SOAS, Indigenous Efforts and Dimensions of Mongolian Buddhism, capítulo 6](https://eprints.soas.ac.uk/28766/1/10672934.pdf#page=155).
 750. [Fine Arts Zanabazar Museum, Mongol Tsam Dance](https://artsandculture.google.com/story/IQXRxpdv6Rm7PA).
 751. [UNESCO, Mongolian traditional practices of worshipping the sacred sites](https://ich.unesco.org/en/USL/mongolian-traditional-practices-of-worshipping-the-mountain-and-ovoo-00871).
+752. [Alan K. L. Chan, Laozi, Stanford Encyclopedia of Philosophy](https://plato.stanford.edu/entries/laozi/).
+753. [Dao De Jing, texto chino recibido y traducción de James Legge (Chinese Text Project)](https://ctext.org/dao-de-jing).
+754. [Stanford Encyclopedia of Philosophy, Daoism](https://plato.stanford.edu/entries/daoism/).
+755. [Fabrizio Pregadio, Religious Daoism, Stanford Encyclopedia of Philosophy](https://plato.stanford.edu/entries/daoism-religion/).
+756. [Stephen R. Bokenkamp, Early Daoist Scriptures (1997), University of California Press](https://www.degruyterbrill.com/document/doi/10.1525/9780520923126/html).

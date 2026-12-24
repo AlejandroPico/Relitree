@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 11286
+palabras: 11387
 fuentes:
   - "https://books.google.com/books?vid=ISBN0521438780"
   - "https://academic.oup.com/book/36659"
@@ -575,6 +575,9 @@ fuentes:
   - "https://soas-repository.worktribe.com/output/411946/indigenous-efforts-and-dimensions-of-mongolian-buddhism-exemplified-by-the-mergen-tradition"
   - "https://rubinmuseum.org/collection/c2006-25-1a-b/?relatedview=all"
   - "https://artsandculture.google.com/story/IQXRxpdv6Rm7PA"
+  - "https://plato.stanford.edu/entries/laozi/"
+  - "https://www2.siksikyuen.org.hk/zh-HK/religious-affairs/news/content/2016/04/14/7ca34819-23cc-47ae-bbcc-521c22b13ac9"
+  - "https://plato.stanford.edu/entries/daoism-religion/"
 ---
 
 # Calendarios y festividades del mundo
@@ -1477,6 +1480,10 @@ Las instituciones [[sakya|Sakya]] y [[gelug|Gelug]] comparten numerosos ciclos t
 
 En Mongolia, Tsagaan Sar —el Mes Blanco— integra la celebración lunisolar de año nuevo con prácticas familiares y religiosas de carácter variable. Los ciclos de Mergen documentan ceremonias del cuarto mes en recuerdo de Śākyamuni, servicios de año nuevo y conmemoraciones de Tsongkhapa. Las celebraciones Mayidari se relacionan con el futuro Buda Maitreya; tsam comprende tradiciones de danza ritual cuyas fechas dependen de la comunidad y el ciclo. Para un calendario anual se necesita el cómputo concreto de cada institución y año. [561, 562, 563, 564]
 
+## Conmemoración de Laozi en el calendario taoísta
+
+Diversas comunidades conmemoran a Taishang Laojun, el Altísimo Señor Lao, el día quince del segundo mes lunar. La fecha litúrgica tradicional no establece la fecha histórica del nacimiento del autor atribuido del [[taoismo/fundamentos/laozi-dao-de-jing|Dao De Jing]]. La organización Sik Sik Yuen documentó una ceremonia celebrada el 23 de marzo de 2016, fecha gregoriana correspondiente a ese día lunar en aquel año. Las actividades de otras comunidades, incluidos los festivales públicos celebrados en jornadas diferentes, deben documentarse según su calendario concreto y no extrapolar esa fecha gregoriana a otros años. El texto antiguo no instituye todas las celebraciones de las escuelas taoístas posteriores. [565, 566, 567]
+
 ## Fuentes
 
 - U.S. Naval Observatory. [Introduction to Calendars](https://aa.usno.navy.mil/faq/calendars).
@@ -2108,3 +2115,6 @@ En Mongolia, Tsagaan Sar —el Mes Blanco— integra la celebración lunisolar d
 562. [SOAS, Indigenous Efforts and Dimensions of Mongolian Buddhism Exemplified by the Mergen Tradition](https://soas-repository.worktribe.com/output/411946/indigenous-efforts-and-dimensions-of-mongolian-buddhism-exemplified-by-the-mergen-tradition).
 563. [Rubin Museum, Maitreya mongol](https://rubinmuseum.org/collection/c2006-25-1a-b/?relatedview=all).
 564. [Fine Arts Zanabazar Museum, Mongol Tsam Dance](https://artsandculture.google.com/story/IQXRxpdv6Rm7PA).
+565. [Alan K. L. Chan, Laozi, Stanford Encyclopedia of Philosophy](https://plato.stanford.edu/entries/laozi/).
+566. [Sik Sik Yuen, celebración de Taishang Daozu, 23 de marzo de 2016](https://www2.siksikyuen.org.hk/zh-HK/religious-affairs/news/content/2016/04/14/7ca34819-23cc-47ae-bbcc-521c22b13ac9).
+567. [Fabrizio Pregadio, Religious Daoism, Stanford Encyclopedia of Philosophy](https://plato.stanford.edu/entries/daoism-religion/).

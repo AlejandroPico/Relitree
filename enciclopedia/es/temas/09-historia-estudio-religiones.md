@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 12091
+palabras: 12245
 fuentes:
   - "https://fid4sa-repository.ub.uni-heidelberg.de/110/1/VedicCanon_1997.pdf"
   - "https://ich.unesco.org/en/RL/vedic-chanting-00062"
@@ -827,6 +827,12 @@ fuentes:
   - "https://academic.oup.com/reference/62340/reference-article-abstract/554132171?login=false"
   - "https://treasuryoflives.org/incarnation/Jebtsundampa"
   - "https://dalailama.com/news/2023/preliminary-procedures-for-the-chakrasamvara-empowerment"
+  - "https://ctext.org/shiji/lao-zi-han-fei-lie-zhuan"
+  - "https://religion.uga.edu/sites/default/files/inline-files/guodian.pdf#page=1"
+  - "https://zenodo.org/records/12573936"
+  - "https://plato.stanford.edu/entries/daoism-religion/"
+  - "https://www.degruyterbrill.com/document/doi/10.1525/9780520923126/html"
+  - "https://www.mdpi.com/2077-1444/13/4/347"
 ---
 
 # Historia del estudio de las religiones
@@ -1732,6 +1738,12 @@ El estudio de rimé en el siglo XIX requiere analizar la relación de Kongtrul, 
 La escuela [[sakya|Sakya]] se articula a partir de la fundación de 1073 y los cinco grandes maestros. Sakya Paṇḍita y Pakpa se relacionaron con poderes mongoles del siglo XIII; la participación de Sakya en el orden Yuan no debe retroproyectar la fundación de Gelug al mundo imperial. [[gelug|Gelug]], asociada a Tsongkhapa, se constituye convencionalmente en 1409 con Ganden y desarrolla una red de monasterios. El cargo Ganden Tripa y los linajes de dalái y panchen lama son realidades históricamente diferenciadas. [660, 804, 805, 806]
 
 El encuentro de Altan Kan y Sönam Gyatso en 1578 es un hito de difusión Gelug entre los mongoles, no el primer contacto con el budismo. Erdene Zuu se fundó hacia 1585–1586, inicialmente relacionado con Sakya. La línea Jebtsundampa desde Zanabazar muestra continuidades religiosas que atraviesan la transición del mundo Qing, la república popular, las restricciones del siglo XX y la reapertura desde 1990. El reconocimiento público de una nueva encarnación en Dharamsala en marzo de 2023 no implica la recuperación del cargo político del octavo Bogd Kan. [807, 808, 809, 810]
+
+## Laozi entre la biografía tradicional, la arqueología y la recepción
+
+La biografía de Laozi en el capítulo 63 del Shiji, asociado a Sima Qian, conserva tradiciones como la consulta de Confucio al sabio custodio de los archivos y la entrega del libro a Yin Xi. Registra asimismo incertidumbres de identidad. Las imágenes posteriores de estos relatos no establecen que las escenas ocurrieran de la forma exacta que presentan. El estudio [[taoismo/fundamentos/laozi-dao-de-jing|Laozi y el Dao De Jing]] distingue esas noticias de los testimonios de Guodian (tumba hacia 300 a. C.) y Mawangdui (tumba 3 cerrada en 168 a. C.) y de sus recepciones futuras. [811, 812, 813]
+
+La veneración religiosa de Laojun, la revelación tradicional a Zhang Daoling en 142 d. C., el comentario Xiang'er y la reivindicación genealógica de la casa imperial Tang se documentan en sus propios contextos. La historia de la filosofía y la de las instituciones religiosas se entrecruzan, sin que deban aplicarse las categorías posteriores a todos los lectores de los Estados Combatientes. [814, 815, 816]
 
 ## Fuentes
 
@@ -2645,3 +2657,9 @@ El encuentro de Altan Kan y Sönam Gyatso en 1578 es un hito de difusión Gelug 
 808. [Vesna Wallace, Oxford Bibliographies, Buddhism in Mongolia](https://academic.oup.com/reference/62340/reference-article-abstract/554132171?login=false).
 809. [The Treasury of Lives, Jebtsundampa incarnation line](https://treasuryoflives.org/incarnation/Jebtsundampa).
 810. [Oficina del dalái lama, ceremonia del 8 de marzo de 2023](https://dalailama.com/news/2023/preliminary-procedures-for-the-chakrasamvara-empowerment).
+811. [Sima Qian, Shiji, capítulo 63, texto chino (Chinese Text Project)](https://ctext.org/shiji/lao-zi-han-fei-lie-zhuan).
+812. [Mark Csikszentmihalyi, The Kuo-tien (Guodian) Lao-tzu Texts, University of Georgia](https://religion.uga.edu/sites/default/files/inline-files/guodian.pdf#page=1).
+813. [Mawangdui Laozi, documentación de los dos manuscritos sobre seda, Zenodo](https://zenodo.org/records/12573936).
+814. [Fabrizio Pregadio, Religious Daoism, Stanford Encyclopedia of Philosophy](https://plato.stanford.edu/entries/daoism-religion/).
+815. [Stephen R. Bokenkamp, Early Daoist Scriptures (1997), University of California Press](https://www.degruyterbrill.com/document/doi/10.1525/9780520923126/html).
+816. [Structure and Meaning in the Interpretation of the Laozi, Religions (2022)](https://www.mdpi.com/2077-1444/13/4/347).

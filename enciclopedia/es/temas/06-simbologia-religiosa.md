@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 11828
+palabras: 11986
 fuentes:
   - "https://academic.oup.com/book/50014/chapter-abstract/422709244"
   - "https://gretil.sub.uni-goettingen.de/gretil.htm"
@@ -655,6 +655,11 @@ fuentes:
   - "https://treasuryoflives.org/biographies/view/The-First-Jetsundampa%2C-Lobzang-Tenpai-Gyeltsen/P5779"
   - "https://artsandculture.google.com/story/IQXRxpdv6Rm7PA"
   - "https://ich.unesco.org/en/USL/mongolian-traditional-practices-of-worshipping-the-mountain-and-ovoo-00871"
+  - "https://ctext.org/dao-de-jing"
+  - "https://www.cambridge.org/core/books/abs/an-introduction-to-chinese-philosophy/early-daoist-philosophy-the-dao-de-jing-as-a-metaphysical-treatise/DBD3F495C2B976BBE8E1E2423BE9FC8A"
+  - "https://www.metmuseum.org/ko/essays/daoism-and-daoist-art"
+  - "https://www.metmuseum.org/art/collection/search/44239"
+  - "https://plato.stanford.edu/entries/daoism-religion/"
 ---
 
 # Simbología religiosa comparada
@@ -1549,6 +1554,12 @@ En [[sakya|Sakya]], los maṇḍalas de Hevajra y los repertorios asociados a La
 
 La escritura phakpa, relacionada con Pakpa y el mundo Yuan, debe distinguirse de soyombo, asociado a Zanabazar y al siglo XVII. El emblema soyombo adquirió también funciones nacionales en Mongolia. En el [[budismo-mongol|budismo mongol]], las máscaras de tsam, como las de protectores, documentan prácticas rituales y técnicas artesanales. No son equivalentes a una representación literal de crueldad. Las estructuras ovoo forman parte de un entorno de veneración territorial que no permite atribuir automáticamente a sus participantes una confesión determinada. [640, 641, 642, 643]
 
+## Metáforas de Laozi y su iconografía posterior
+
+El [[taoismo/fundamentos/laozi-dao-de-jing|Dao De Jing]] emplea el agua (capítulos 8 y 78), el valle, el infante y la madera sin tallar (pu) para desarrollar argumentos sobre la sencillez, la potencia de lo bajo y la flexibilidad. En el capítulo 11, el espacio libre de la rueda, el recipiente y la habitación expresa una relación entre ausencia y utilidad. El yin y el yang aparecen en el capítulo 42, pero no se identifican con el bien y el mal, y el diagrama taiji posterior no es una ilustración de aquellos manuscritos. [644, 645]
+
+El maestro que atraviesa la frontera en un bovino y la figura venerada como Taishang Laojun corresponden a recepciones artísticas y religiosas de Laozi. Un ejemplo es el relieve Qing de nefrita del Met (02.18.449), una obra muy posterior al periodo biográfico atribuido al maestro. Los Tres Puros del panteón taoísta no son los tres tesoros del capítulo 67 (compasión, frugalidad y renuncia al afán de precedencia). [646, 647, 648]
+
 ## Fuentes
 
 - The Metropolitan Museum of Art. [The Art of South and Southeast Asia: A Resource for Educators](https://resources.metmuseum.org/resources/metpublications/pdf/The_Art_of_South_and_Southeast_Asia_A_Resource_for_Educators.pdf). Apartados de iconografía budista.
@@ -2276,3 +2287,8 @@ La escritura phakpa, relacionada con Pakpa y el mundo Yuan, debe distinguirse de
 641. [The Treasury of Lives, The First Jetsundampa, Lobzang Tenpai Gyeltsen](https://treasuryoflives.org/biographies/view/The-First-Jetsundampa%2C-Lobzang-Tenpai-Gyeltsen/P5779).
 642. [Fine Arts Zanabazar Museum, Mongol Tsam Dance](https://artsandculture.google.com/story/IQXRxpdv6Rm7PA).
 643. [UNESCO, Mongolian traditional practices of worshipping the sacred sites](https://ich.unesco.org/en/USL/mongolian-traditional-practices-of-worshipping-the-mountain-and-ovoo-00871).
+644. [Dao De Jing, texto chino recibido y traducción de James Legge (Chinese Text Project)](https://ctext.org/dao-de-jing).
+645. [Karyn L. Lai, Early Daoist Philosophy: The Dao De Jing as a Metaphysical Treatise, Cambridge University Press](https://www.cambridge.org/core/books/abs/an-introduction-to-chinese-philosophy/early-daoist-philosophy-the-dao-de-jing-as-a-metaphysical-treatise/DBD3F495C2B976BBE8E1E2423BE9FC8A).
+646. [The Metropolitan Museum of Art, Daoism and Daoist Art](https://www.metmuseum.org/ko/essays/daoism-and-daoist-art).
+647. [The Metropolitan Museum of Art, Laozi crossing the Han Pass, 02.18.449](https://www.metmuseum.org/art/collection/search/44239).
+648. [Fabrizio Pregadio, Religious Daoism, Stanford Encyclopedia of Philosophy](https://plato.stanford.edu/entries/daoism-religion/).
