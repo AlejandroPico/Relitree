@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 12387
+palabras: 12523
 fuentes:
   - "https://fid4sa-repository.ub.uni-heidelberg.de/110/1/VedicCanon_1997.pdf"
   - "https://ich.unesco.org/en/RL/vedic-chanting-00062"
@@ -838,6 +838,14 @@ fuentes:
   - "https://philpapers.org/archive/VANCSE-4.pdf"
   - "https://afe.easia.columbia.edu/cosmos/prb/heavenly.htm"
   - "https://www.rom.on.ca/magazine/lost-companions"
+  - "https://asia-archive.si.edu/wp-content/uploads/2020/05/Art-and-Archaeology-of-Ancient-China.pdf#page=51"
+  - "https://asia.si.edu/whats-on/blog/posts/unseen-art-history-ancestor-portraits-prince-hongming-and-lady-wanyan/"
+  - "https://www.amo.gov.hk/en/heritage-trails/ping-shan-heritage-trail/tang-ancestral-hall/index.html"
+  - "https://www.cambridge.org/core/books/abs/christianity-and-human-rights-reconsidered/on-chinese-rites-and-rights/CB48C6F089D65C94853878DC813E9C5E"
+  - "https://kojiki.kokugakuin.ac.jp/wp-content/uploads/2025/03/00-Studies-on-the-Kojiki-Preface-to-the-English-Translation.pdf"
+  - "https://www.narahaku.go.jp/english/collection/v-1190-0_3.html"
+  - "https://www.kashikoken.jp/museum/assets/img/gaikokugo/pdf/en/asuka-nara_ono-yasumaro.pdf"
+  - "https://www.isejingu.or.jp/en/ritual/index.html"
 ---
 
 # Historia del estudio de las religiones
@@ -1755,6 +1763,12 @@ La veneración religiosa de Laojun, la revelación tradicional a Zhang Daoling e
 Sima Qian reúne las memorias biográficas de Zhuang Zhou en el capítulo 63 del Shiji y del maestro Kong en el 47. Los estudios de [[taoismo/fundamentos/zhuangzi|Zhuangzi]] y de [[confucianismo/fundamentos/confucio-analectas|Confucio y las Analectas]] distinguen la cronología biográfica tradicional, la selección editorial y las variantes manuscritas. El trabajo de Van Els sobre materiales Han permite examinar dichos transmitidos en bambú sin identificar automáticamente esos testimonios con cada versión bibliográfica de Lu, Qi o caracteres antiguos. [811, 817, 818, 819]
 
 El estudio del [[china-pop/fundamentos/panteon-chino|panteón chino]] separa modelos de administración celeste, cultos locales y recepción de tradiciones budistas y daoístas. El Royal Ontario Museum, al examinar pinturas parciales de los [[taoismo/fundamentos/ocho-inmortales|Ocho Inmortales]], conserva alternativas de identificación de una figura: una obra material no siempre aporta suficientes pruebas de qué personaje representa. La crítica de fuentes debe reconocer esas incertidumbres en lugar de tratar las leyendas como cronologías de acontecimientos comprobados. [820, 821]
+
+## Fuentes materiales y relatos de origen de Asia oriental
+
+Los bronces Shang y los documentos familiares son testimonios distintos de la veneración del [[china-pop/fundamentos/culto-antepasados|antepasado chino]]. El museo puede fechar una pintura de Hongming como 1767 o una copia posterior; la sala Tang de Ping Shan proporciona otro caso de tradición genealógica, restauración y continuidad documentada. La controversia de los ritos chinos muestra que definir una acción como religiosa fue también una cuestión histórica y política. [822, 823, 824, 825]
+
+Los manuscritos del [[shinto/fundamentos/kojiki-nihon-shoki|Kojiki y Nihon Shoki]] conservan testimonios de distinta antigüedad. Shinpukuji-bon data de 1371–1372, mientras el Tanaka del Nihon Shoki es del siglo IX. El epitafio de Yasumaro, descubierto en 1979, aporta evidencia independiente acerca del compilador, no sobre la historicidad literal de todas las genealogías de los kami. Debe separarse también la conservación de un estilo de santuario de la edad material de la madera reconstruida. [826, 827, 828, 829]
 
 ## Fuentes
 
@@ -2679,3 +2693,11 @@ El estudio del [[china-pop/fundamentos/panteon-chino|panteón chino]] separa mod
 819. [Paul van Els, Confucius’s Sayings Entombed](https://philpapers.org/archive/VANCSE-4.pdf).
 820. [Columbia University, Living in the Chinese Cosmos](https://afe.easia.columbia.edu/cosmos/prb/heavenly.htm).
 821. [Royal Ontario Museum, Lost Companions](https://www.rom.on.ca/magazine/lost-companions).
+822. [Smithsonian, The Art and Archaeology of Ancient China, Threads of Ancient Practice](https://asia-archive.si.edu/wp-content/uploads/2020/05/Art-and-Archaeology-of-Ancient-China.pdf#page=51).
+823. [Smithsonian, Unseen Art History: Ancestor Portraits—Prince Hongming and Lady Wanyan](https://asia.si.edu/whats-on/blog/posts/unseen-art-history-ancestor-portraits-prince-hongming-and-lady-wanyan/).
+824. [Hong Kong Antiquities and Monuments Office, Tang Ancestral Hall](https://www.amo.gov.hk/en/heritage-trails/ping-shan-heritage-trail/tang-ancestral-hall/index.html).
+825. [Albert Wu, On Chinese Rites and Rights (Cambridge University Press, 2020)](https://www.cambridge.org/core/books/abs/christianity-and-human-rights-reconsidered/on-chinese-rites-and-rights/CB48C6F089D65C94853878DC813E9C5E).
+826. [Kokugakuin University, Studies on the Kojiki: Preface to the English Translation](https://kojiki.kokugakuin.ac.jp/wp-content/uploads/2025/03/00-Studies-on-the-Kojiki-Preface-to-the-English-Translation.pdf).
+827. [Nara National Museum, Nihon Shoki, tesoro nacional](https://www.narahaku.go.jp/english/collection/v-1190-0_3.html).
+828. [Museum, Archaeological Institute of Kashihara, Ō no Yasumaro's grave](https://www.kashikoken.jp/museum/assets/img/gaikokugo/pdf/en/asuka-nara_ono-yasumaro.pdf).
+829. [Ise Jingū, Rituals and Ceremonies](https://www.isejingu.or.jp/en/ritual/index.html).

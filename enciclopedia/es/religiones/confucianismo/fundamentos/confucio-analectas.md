@@ -2,7 +2,7 @@
 estado: completo
 fase: E49
 orden: 1
-palabras: 5360
+palabras: 5383
 ficha_resumen: {"Identidad": "Kong Qiu, 551–479 a. C. (fechas tradicionales)", "Obra": "Lunyu, Analectas, 20 libros", "Contexto": "Estado de Lu; Primaveras y Otoños", "Conceptos": "Ren, yi, li, xiao, tian, de, junzi", "Recepción": "Comentarios, Cuatro Libros, santuarios y educación"}
 fuentes:
   - "https://plato.stanford.edu/entries/confucius/"
@@ -270,6 +270,8 @@ El legado confuciano no se reduce a una exhortación a la obediencia, como no se
 Las cifras actuales de afiliación requieren especial prudencia. Una encuesta que pregunta por pertenencia formal a una religión no captura necesariamente el uso de prácticas familiares, la consideración de Confucio como maestro, el interés por fragmentos de sus obras y la asistencia a ceremonias. Pew Research Center distingue entre varios tipos de preguntas cuando estudia religiones y creencias en China; sus indicadores no autorizan sumar afinidades éticas, creencia en deidades y visitas a templos para deducir una población confuciana homogénea. Relitree no asigna una cifra mundial a la lectura de las Analectas ni convierte a toda persona de cultura influida por el confucianismo en afiliada. [10]
 
 Al interpretar una sentencia aislada, conviene identificar primero quién habla y a quién responde. El juicio puede corresponder al maestro, al discípulo o al editor que transmite el episodio. Después se debe comparar el significado de las palabras con otras formulaciones de la colección. Hay desacuerdos de las tradiciones comentariales sobre la función de ciertos pasajes y diferencias entre una traducción que busca conservar la concisión y otra que explica el trasfondo ceremonial. Un tercer paso consiste en reconocer cuándo una conclusión del lector depende de las instituciones de época Han o Song y no del mundo de Lu. Este procedimiento no exige prescindir de los comentarios: permite aprovecharlos como interpretaciones fechadas. Por ejemplo, la incorporación de las Analectas a los Cuatro Libros bajo Zhu Xi explica por qué su orden de estudio y sus categorías de lectura pueden influir en una persona que abre hoy la obra. La historia de su autoridad no se agota en la pregunta por su autoría. [4, 8]
+
+La continuidad de la responsabilidad filial después de la muerte y sus formas rituales se estudian en [[china-pop/fundamentos/culto-antepasados|Culto a los antepasados en China]].
 
 ## Fuentes
 

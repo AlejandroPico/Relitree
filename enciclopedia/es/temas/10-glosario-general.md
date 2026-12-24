@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 12100
+palabras: 12218
 fuentes:
   - "https://fid4sa-repository.ub.uni-heidelberg.de/110/1/VedicCanon_1997.pdf"
   - "https://vedicheritage.gov.in/introduction/"
@@ -779,6 +779,15 @@ fuentes:
   - "https://ctext.org/analects"
   - "https://afe.easia.columbia.edu/cosmos/prb/heavenly.htm"
   - "https://www.heritagemuseum.gov.hk/documents/Exhibitions/Permanent/chineseart/TTTG_booklet_part2_MAR15.pdf"
+  - "https://afe.easia.columbia.edu/cosmos/prb/journey.htm"
+  - "https://www.amo.gov.hk/en/heritage-trails/ping-shan-heritage-trail/tang-ancestral-hall/index.html"
+  - "https://d-museum.kokugakuin.ac.jp/eos/detail/?id=9163"
+  - "https://d-museum.kokugakuin.ac.jp/eos/detail/id%3D9715"
+  - "https://d-museum.kokugakuin.ac.jp/eos/detail/?id=8746"
+  - "https://jinjahoncho.or.jp/en/assets/pdf/pamphlet/jinja_EN.pdf"
+  - "https://d-museum.kokugakuin.ac.jp/eos/detail/?id=9694"
+  - "https://d-museum.kokugakuin.ac.jp/eos/detail/?id=9698"
+  - "https://d-museum.kokugakuin.ac.jp/eos/detail/?id=9697"
 ---
 
 # Glosario general
@@ -1831,6 +1840,14 @@ Qigong designa un conjunto diverso de prácticas de movimiento, respiración y a
 
 **Shen (神):** divinidad o espíritu, de alcance variable. **Sanguan (三官):** los Tres Oficiales del cielo, tierra y aguas, distintos de Sanqing, los Tres Puros del [[china-pop/fundamentos/panteon-chino|panteón chino]]. **Xian (仙):** inmortal o trascendente, no afirmación biológica verificable. **Baxian (八仙):** los [[taoismo/fundamentos/ocho-inmortales|Ocho Inmortales]]. **An baxian:** atributos de los ocho sin la representación de sus portadores. [759, 760]
 
+## Vocabulario ancestral chino y sintoísta
+
+**Jizu (祭祖):** atención ritual a los ancestros; **zupu (族譜):** genealogía del linaje; **citang (祠堂):** sala ancestral; **hun (魂) y po (魄):** dimensiones del ser en concepciones tradicionales no uniformes. Véase [[china-pop/fundamentos/culto-antepasados|culto a los antepasados en China]]. [761, 762]
+
+**Kami (神):** presencia o potencia de veneración, no necesariamente un dios absoluto; **amatsukami y kunitsukami:** categorías de kami celestes y terrestres; **tenson kōrin:** descenso de Ninigi; **kuniyuzuri:** transferencia del territorio; **honji suijaku:** correspondencias entre figuras budistas y kami. Véase [[shinto/fundamentos/kami-mitologia-japonesa|kami y mitología japonesa]]. [763, 764, 765]
+
+**Jinja (神社):** santuario; **torii:** portal de transición; **honden:** lugar central de asiento del kami; **haiden:** sala de veneración; **heiden:** lugar de ofrendas o conexión; **shintai:** soporte sagrado; **matsuri:** celebración ritual; **mikoshi:** instalación portátil de presencia ceremonial. Véase [[shinto/fundamentos/santuarios-sintoistas|santuarios sintoístas]]. [766, 767, 768, 769]
+
 ## Fuentes
 
 - Relitree. [Guía para agentes y colaboradores](https://github.com/AlejandroPico/Relitree/blob/main/agentes.md).
@@ -2688,3 +2705,12 @@ Qigong designa un conjunto diverso de prácticas de movimiento, respiración y a
 758. [Chinese Text Project, Analectas](https://ctext.org/analects).
 759. [Columbia University, Living in the Chinese Cosmos](https://afe.easia.columbia.edu/cosmos/prb/heavenly.htm).
 760. [Hong Kong Heritage Museum, Discovering the Past, parte 2](https://www.heritagemuseum.gov.hk/documents/Exhibitions/Permanent/chineseart/TTTG_booklet_part2_MAR15.pdf).
+761. [Columbia University, Asia for Educators, Settling the Dead](https://afe.easia.columbia.edu/cosmos/prb/journey.htm).
+762. [Hong Kong Antiquities and Monuments Office, Tang Ancestral Hall](https://www.amo.gov.hk/en/heritage-trails/ping-shan-heritage-trail/tang-ancestral-hall/index.html).
+763. [Kokugakuin University, Encyclopedia of Shinto, Introduction: Kami](https://d-museum.kokugakuin.ac.jp/eos/detail/?id=9163).
+764. [Encyclopedia of Shinto, Combinatory Kami](https://d-museum.kokugakuin.ac.jp/eos/detail/id%3D9715).
+765. [Encyclopedia of Shinto, Tenson kōrin](https://d-museum.kokugakuin.ac.jp/eos/detail/?id=8746).
+766. [Jinja Honcho, Jinja (guía institucional en inglés)](https://jinjahoncho.or.jp/en/assets/pdf/pamphlet/jinja_EN.pdf).
+767. [Encyclopedia of Shinto, Honden](https://d-museum.kokugakuin.ac.jp/eos/detail/?id=9694).
+768. [Encyclopedia of Shinto, Haiden](https://d-museum.kokugakuin.ac.jp/eos/detail/?id=9698).
+769. [Encyclopedia of Shinto, Heiden](https://d-museum.kokugakuin.ac.jp/eos/detail/?id=9697).

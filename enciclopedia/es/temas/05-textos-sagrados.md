@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 12774
+palabras: 12914
 fuentes:
   - "https://obnb.uk/p16707532-the-rigveda-the-earliest-religious-poetry-of-india"
   - "https://fid4sa-repository.ub.uni-heidelberg.de/110/1/VedicCanon_1997.pdf"
@@ -723,6 +723,12 @@ fuentes:
   - "https://philpapers.org/archive/VANCSE-4.pdf"
   - "https://plato.stanford.edu/entries/zhu-xi/"
   - "https://en.daoinfo.org/index.php?mobileaction=toggle_view_desktop&title=The_Eight_Immortals"
+  - "https://en.wikisource.org/wiki/Kojiki_(Chamberlain,_1882)"
+  - "https://en.wikisource.org/wiki/Nihongi"
+  - "https://kojiki.kokugakuin.ac.jp/wp-content/uploads/2025/03/00-Studies-on-the-Kojiki-Preface-to-the-English-Translation.pdf"
+  - "https://d-museum.kokugakuin.ac.jp/eos/detail/?id=8557"
+  - "https://ctext.org/liji/ji-yi"
+  - "https://press.princeton.edu/books/paperback/9780691605289/chu-hsis-family-rituals"
 ---
 
 # Textos sagrados del mundo comparados
@@ -1665,6 +1671,12 @@ El [[taoismo/fundamentos/zhuangzi|Zhuangzi]] conserva 33 capítulos en la edici�
 
 Las [[confucianismo/fundamentos/confucio-analectas|Analectas]] (Lunyu) reúnen veinte libros en su forma recibida; los dichos, diálogos y recuerdos no son un autógrafo del maestro Kong. Los testimonios manuscritos Han de Dingzhou permiten estudiar variantes. Zhu Xi las integró en los Cuatro Libros durante Song. Las narraciones de los [[taoismo/fundamentos/ocho-inmortales|Ocho Inmortales]] circulan en registros, drama y literatura, incluido Dongyou ji; no constituyen una escritura canónica única de todo el [[china-pop/fundamentos/panteon-chino|panteón chino]]. [707, 708, 709, 710]
 
+## Textos clásicos japoneses y ritual familiar
+
+El [[shinto/fundamentos/kojiki-nihon-shoki|Kojiki y el Nihon Shoki]] se compilaron respectivamente en 712 y 720. El primero consta de tres libros y termina con Suiko; el segundo, treinta y hasta Jitō (697), presenta versiones alternativas en sus libros de la edad de los kami. Takamanohara, Yomi, la cueva de Amaterasu y el descenso de Ninigi pertenecen a los relatos de origen; las fechas de compilación y los testigos manuscritos pertenecen a otro plano de evidencia. Los norito del Engishiki son fórmulas litúrgicas, no capítulos de esas crónicas. [711, 712, 713, 714]
+
+En el [[china-pop/fundamentos/culto-antepasados|culto a los antepasados en China]], el Liji y los Ritos familiares de Zhu Xi proporcionan normas y modelos rituales. No constituyen una escritura de afiliación única para todas las familias. La diferencia entre un manual, un relato mítico, un calendario y el registro de una ceremonia es importante para entender ambas regiones. [715, 716]
+
 ## Fuentes
 
 - UNESCO. [Tradition of Vedic chanting](https://ich.unesco.org/en/RL/vedic-chanting-00062).
@@ -2462,3 +2474,9 @@ Las [[confucianismo/fundamentos/confucio-analectas|Analectas]] (Lunyu) reúnen v
 708. [Paul van Els, Confucius’s Sayings Entombed](https://philpapers.org/archive/VANCSE-4.pdf).
 709. [Stanford Encyclopedia of Philosophy, Zhu Xi](https://plato.stanford.edu/entries/zhu-xi/).
 710. [Daoist Culture Centre, The Eight Immortals](https://en.daoinfo.org/index.php?mobileaction=toggle_view_desktop&title=The_Eight_Immortals).
+711. [Kojiki, traducción de Basil Hall Chamberlain (1882)](https://en.wikisource.org/wiki/Kojiki_(Chamberlain,_1882)).
+712. [Nihongi, traducción de William George Aston (1896)](https://en.wikisource.org/wiki/Nihongi).
+713. [Kokugakuin University, Studies on the Kojiki: Preface to the English Translation](https://kojiki.kokugakuin.ac.jp/wp-content/uploads/2025/03/00-Studies-on-the-Kojiki-Preface-to-the-English-Translation.pdf).
+714. [Encyclopedia of Shinto, Engishiki norito kōgi](https://d-museum.kokugakuin.ac.jp/eos/detail/?id=8557).
+715. [Liji, Ji Yi (Chinese Text Project)](https://ctext.org/liji/ji-yi).
+716. [Zhu Xi, Family Rituals, edición y traducción de Patricia Buckley Ebrey (Princeton University Press)](https://press.princeton.edu/books/paperback/9780691605289/chu-hsis-family-rituals).

@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 11527
+palabras: 11636
 fuentes:
   - "https://books.google.com/books?vid=ISBN0521438780"
   - "https://academic.oup.com/book/36659"
@@ -584,6 +584,11 @@ fuentes:
   - "https://afe.easia.columbia.edu/cosmos/prb/earthly.htm"
   - "https://en.daoinfo.org/index.php?mobileaction=toggle_view_mobile&title=Eight_Immortals_Temple_%28Baxiangong%29_%2C_Xi%27an"
   - "https://whc.unesco.org/en/list/704"
+  - "https://asia-archive.si.edu/ancestors-day/"
+  - "https://ich.unesco.org/en/RL/twenty-four-solar-terms-knowledge-in-china-of-time-and-practices-developed-through-observation-of-the-suns-annual-motion-00647"
+  - "https://www.isejingu.or.jp/en/ritual/index.html"
+  - "https://izumooyashiro.or.jp/en/archives/religious/kamiari-festival-the-myriad-deities-arrive-at-izumo-oyashiro-shrine"
+  - "https://ich.unesco.org/en/news/new-inscriptions-to-the-representative-list-of-the-intangible-cultural-heritage-of-humanity-00217"
 ---
 
 # Calendarios y festividades del mundo
@@ -1496,6 +1501,12 @@ Los Tres Oficiales tienen conmemoraciones el día quince de los meses primero, s
 
 El monasterio de los [[taoismo/fundamentos/ocho-inmortales|Ocho Inmortales]] de Xi’an es un lugar de culto colectivo; no hay una fecha de nacimiento histórica compartida por los ocho. En Qufu existen instituciones de memoria ritual de [[confucianismo/fundamentos/confucio-analectas|Confucio]] cuyo calendario depende del acto y de su organización. El texto de [[taoismo/fundamentos/zhuangzi|Zhuangzi]] no establece por sí solo un calendario litúrgico de todas las comunidades daoístas. No se convierte ninguna fecha lunar a gregoriana sin especificar año. [572, 573]
 
+## Calendarios ancestrales y sintoístas
+
+El [[china-pop/fundamentos/culto-antepasados|culto ancestral chino]] se vincula con Qingming, término solar de principios de abril, normalmente el 4 o 5; no debe confundirse con el quince del séptimo mes lunar de Zhongyuan y Yulanpen. La visita a tumbas, las conmemoraciones particulares y la reunión familiar pueden seguir calendarios distintos. [574, 575]
+
+Los [[shinto/fundamentos/santuarios-sintoistas|santuarios sintoístas]] celebran ciclos propios. Ise renueva sus recintos por Shikinen Sengū cada veinte años (2013, próximo 2033); las fases preparatorias no son el traslado principal. Izumo celebra Kamiari durante el décimo mes lunar, y los festivales de carrozas yama, hoko y yatai muestran la diversidad regional. Hatsumōde puede ser la primera visita del año también a un templo budista. [576, 577, 578]
+
 ## Fuentes
 
 - U.S. Naval Observatory. [Introduction to Calendars](https://aa.usno.navy.mil/faq/calendars).
@@ -2136,3 +2147,8 @@ El monasterio de los [[taoismo/fundamentos/ocho-inmortales|Ocho Inmortales]] de 
 571. [Columbia University, The Earthly Domain](https://afe.easia.columbia.edu/cosmos/prb/earthly.htm).
 572. [Daoist Culture Centre, Eight Immortals Temple (Baxiangong), Xi’an](https://en.daoinfo.org/index.php?mobileaction=toggle_view_mobile&title=Eight_Immortals_Temple_%28Baxiangong%29_%2C_Xi%27an).
 573. [UNESCO, Qufu](https://whc.unesco.org/en/list/704).
+574. [Smithsonian, Ancestors Day (2016)](https://asia-archive.si.edu/ancestors-day/).
+575. [UNESCO, The Twenty-Four Solar Terms (2016)](https://ich.unesco.org/en/RL/twenty-four-solar-terms-knowledge-in-china-of-time-and-practices-developed-through-observation-of-the-suns-annual-motion-00647).
+576. [Ise Jingū, Rituals and Ceremonies](https://www.isejingu.or.jp/en/ritual/index.html).
+577. [Izumo Oyashiro Shrine, Kamiari Festival](https://izumooyashiro.or.jp/en/archives/religious/kamiari-festival-the-myriad-deities-arrive-at-izumo-oyashiro-shrine).
+578. [UNESCO, Yama, Hoko, Yatai float festivals (inscripciones 2016)](https://ich.unesco.org/en/news/new-inscriptions-to-the-representative-list-of-the-intangible-cultural-heritage-of-humanity-00217).

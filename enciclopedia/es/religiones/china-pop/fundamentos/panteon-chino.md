@@ -2,7 +2,7 @@
 estado: completo
 fase: E49
 orden: 1
-palabras: 6563
+palabras: 6592
 ficha_resumen: {"Alcance": "Repertorio abierto, no censo exhaustivo", "Ámbitos": "Cosmos, casa, territorio, profesiones, ultratumba", "Grupos": "Tres Puros, Tres Oficiales, Fu-Lu-Shou, Diez Reyes, Baxian", "Tradiciones": "Taoísmo, religión popular, budismo y confluencias", "Culto": "Templos regionales, altares familiares, calendario lunisolar"}
 fuentes:
   - "https://plato.stanford.edu/entries/daoism-religion/"
@@ -384,6 +384,8 @@ El calendario lunisolar ofrece ocasiones para hacer visibles determinados víncu
 El carácter abierto del conjunto exige evitar atribuciones demográficas falsas. Una familia puede acudir a distintos espacios de culto por motivos distintos; visitar un santuario o poseer una imagen de Fu, Lu y Shou no equivale necesariamente a declararse miembro de una confesión. Tampoco todos los participantes de un festival cultural expresan la misma posición religiosa. Los indicadores de encuestas que distinguen afiliación, prácticas familiares y creencias concretas ofrecen un modo más cuidadoso de estudiar este panorama. La inscripción de un culto en una lista patrimonial no constituye un censo de participantes. [43]
 
 La mejor manera de ampliar este repertorio es registrar nuevas divinidades regionales y especializadas mediante sus fuentes concretas: nombres y variantes, origen de la información, ámbito territorial, relato, objeto o atributo, lugares documentados, fecha y naturaleza de la conmemoración si se conocen. Los atributos identifican a una deidad solo de forma provisional hasta que se consideran inscripción, contexto visual y lugar. Esta ficha no sustituye los estudios de budismo chino, confucianismo y taoísmo institucional ni el futuro estudio de los antepasados. Proporciona un índice comparativo abierto, destinado a explicar por qué unas divinidades comparten funciones sin ser idénticas y otras poseen sentidos nuevos cuando un culto cambia de comunidad.
+
+La relación con los muertos propios se desarrolla en [[china-pop/fundamentos/culto-antepasados|Culto a los antepasados en China]], con atención a las diferencias entre destinatarios de culto, altares y ceremonias de linaje.
 
 ## Fuentes
 

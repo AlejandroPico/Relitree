@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 12115
+palabras: 12220
 fuentes:
   - "https://academic.oup.com/book/50014/chapter-abstract/422709244"
   - "https://gretil.sub.uni-goettingen.de/gretil.htm"
@@ -666,6 +666,10 @@ fuentes:
   - "https://www.heritagemuseum.gov.hk/documents/Exhibitions/Permanent/chineseart/TTTG_booklet_part2_MAR15.pdf"
   - "https://art.thewalters.org/object/35.70/"
   - "https://blogs.ashmolean.org/easternart/2018/03/16/chinese-new-year-prints/index.html"
+  - "https://asia.si.edu/whats-on/blog/posts/unseen-art-history-ancestor-portraits-prince-hongming-and-lady-wanyan/"
+  - "https://www.jinjahoncho.or.jp/en/assets/pdf/pamphlet/shinto_myths.pdf"
+  - "https://jinjahoncho.or.jp/en/assets/pdf/pamphlet/jinja_EN.pdf"
+  - "https://inari.jp/en/faq/"
 ---
 
 # Simbología religiosa comparada
@@ -1572,6 +1576,12 @@ La mariposa del capítulo 2, el gran pájaro Peng y el cocinero Ding del [[taois
 
 En el [[china-pop/fundamentos/panteon-chino|panteón chino]] se distinguen los Tres Puros, los protectores territoriales y domésticos y las figuras budistas. Los guardianes de puerta Qin Qiong y Yuchi Gong se representan en parejas de estampas de Año Nuevo. Los [[taoismo/fundamentos/ocho-inmortales|Ocho Inmortales]] se identifican habitualmente mediante muleta/calabaza, abanico, tambor de bambú, espada, loto, cesta, flauta y tablillas. Los Ocho Ocultos contienen los atributos sin sus portadores; la pintura de Zhu Wenxin de 1813 muestra que determinadas iconografías cambian. No son los ocho símbolos auspiciosos budistas. [651, 652, 653, 654]
 
+## Tablillas ancestrales, kami y santuarios
+
+Las tablillas inscritas y los retratos del [[china-pop/fundamentos/culto-antepasados|culto ancestral chino]] conservan identidades concretas de familiares muertos. Las imágenes de Hongming y Lady Wanyan conservadas en el Smithsonian ejemplifican la necesidad de distinguir el modelo pintado, la copia, la inscripción y el uso ceremonial. [655]
+
+En la mitología de los [[shinto/fundamentos/kami-mitologia-japonesa|kami]], el espejo, la espada y las joyas se vinculan con episodios de la cueva y del descenso celeste. El torii, shimenawa y shide de los [[shinto/fundamentos/santuarios-sintoistas|santuarios sintoístas]] establecen referencias rituales y espaciales; el zorro es mensajero en Fushimi Inari, no la propia divinidad. No se asigna a cada símbolo una función idéntica en todos los lugares. [656, 657, 658]
+
 ## Fuentes
 
 - The Metropolitan Museum of Art. [The Art of South and Southeast Asia: A Resource for Educators](https://resources.metmuseum.org/resources/metpublications/pdf/The_Art_of_South_and_Southeast_Asia_A_Resource_for_Educators.pdf). Apartados de iconografía budista.
@@ -2310,3 +2320,7 @@ En el [[china-pop/fundamentos/panteon-chino|panteón chino]] se distinguen los T
 652. [Hong Kong Heritage Museum, Discovering the Past, parte 2](https://www.heritagemuseum.gov.hk/documents/Exhibitions/Permanent/chineseart/TTTG_booklet_part2_MAR15.pdf).
 653. [Walters Art Museum, Zhu Wenxin, The Eight Immortals, 35.70 (1813)](https://art.thewalters.org/object/35.70/).
 654. [Ashmolean Museum, Chinese New Year Prints](https://blogs.ashmolean.org/easternart/2018/03/16/chinese-new-year-prints/index.html).
+655. [Smithsonian, Unseen Art History: Ancestor Portraits—Prince Hongming and Lady Wanyan](https://asia.si.edu/whats-on/blog/posts/unseen-art-history-ancestor-portraits-prince-hongming-and-lady-wanyan/).
+656. [Jinja Honcho, Shinto Myths](https://www.jinjahoncho.or.jp/en/assets/pdf/pamphlet/shinto_myths.pdf).
+657. [Jinja Honcho, Jinja (guía institucional en inglés)](https://jinjahoncho.or.jp/en/assets/pdf/pamphlet/jinja_EN.pdf).
+658. [Fushimi Inari Taisha, FAQ](https://inari.jp/en/faq/).

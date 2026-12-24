@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 11764
+palabras: 11904
 fuentes:
   - "https://www.pewresearch.org/religion/2025/06/09/hindu-population-change/"
   - "https://pluralism.org/hinduism"
@@ -659,6 +659,10 @@ fuentes:
   - "https://plato.stanford.edu/entries/daoism-religion/"
   - "https://www.pewresearch.org/religion/2023/08/30/confucianism-taoism-and-chinese-folk-religions/"
   - "https://lungshan.org.tw/en/about/deities"
+  - "https://www.pewresearch.org/religion/2023/08/30/non-religion/"
+  - "https://www.pewresearch.org/religion/2024/06/17/ancestor-veneration-funerals-and-afterlife-beliefs/"
+  - "https://izumooyashiro.or.jp/en/"
+  - "https://whc.unesco.org/en/list/1142/"
 ---
 
 # Mapa religioso actual: demografía y tendencias
@@ -1541,6 +1545,12 @@ La importancia cultural del [[taoismo/fundamentos/laozi-dao-de-jing|Dao De Jing]
 
 El mismo problema afecta a [[taoismo/fundamentos/zhuangzi|Zhuangzi]], [[confucianismo/fundamentos/confucio-analectas|Confucio y las Analectas]], el [[china-pop/fundamentos/panteon-chino|panteón chino]] y los [[taoismo/fundamentos/ocho-inmortales|Ocho Inmortales]]. Pew (2023) distingue identificación formal, creencias y prácticas en China. Un caso institucional concreto de coexistencia de devociones es el templo Lungshan en Taipei, donde la divinidad principal Guanyin convive con Mazu, Wenchang y otras figuras. El ejemplo documenta un lugar, no una proporción poblacional. No se estiman afiliados a un texto, figura venerada o panteón a partir del conjunto de visitantes de santuarios. [641, 642]
 
+## Visita, filiación y prácticas ancestrales en China y Japón
+
+Según Pew (2023), en datos de la CGSS de China continental de 2018, el 75 % de las personas sin afiliación y el 70 % de las afiliadas habían visitado tumbas familiares al menos una vez en el último año. Son proporciones por grupo, no cifras sumables de toda la población. El informe de 2024 sobre la veneración de antepasados en Japón, Corea del Sur, Taiwán, Hong Kong y Vietnam emplea otros universos de encuesta. Se distingue cada población y pregunta. Véase [[china-pop/fundamentos/culto-antepasados|culto a los antepasados en China]]. [643, 644]
+
+La visita a los [[shinto/fundamentos/santuarios-sintoistas|santuarios sintoístas]] y las devociones a los [[shinto/fundamentos/kami-mitologia-japonesa|kami]] pueden coexistir con prácticas budistas. Fushimi Inari, Ise, Izumo y Kumano testimonian lugares y redes de culto, no denominadores de personas exclusivamente afiliadas. No se calcula una población mundial de seguidores de cada kami ni a partir de visitantes de los lugares. [645, 646]
+
 ## Fuentes
 
 - Conrad Hackett y colaboradores. [How the Global Religious Landscape Changed From 2010 to 2020](https://www.pewresearch.org/religion/2025/06/09/how-the-global-religious-landscape-changed-from-2010-to-2020/). Pew Research Center, 2025.
@@ -2245,3 +2255,7 @@ El mismo problema afecta a [[taoismo/fundamentos/zhuangzi|Zhuangzi]], [[confucia
 640. [Fabrizio Pregadio, Religious Daoism, Stanford Encyclopedia of Philosophy](https://plato.stanford.edu/entries/daoism-religion/).
 641. [Pew Research Center, Confucianism, Taoism and Chinese folk religions, 2023](https://www.pewresearch.org/religion/2023/08/30/confucianism-taoism-and-chinese-folk-religions/).
 642. [Bangka Lungshan Temple, Explore the Deities](https://lungshan.org.tw/en/about/deities).
+643. [Pew Research Center, Non-religion in China (2023), CGSS de 2018](https://www.pewresearch.org/religion/2023/08/30/non-religion/).
+644. [Pew Research Center, Ancestor veneration, funerals and afterlife beliefs (2024)](https://www.pewresearch.org/religion/2024/06/17/ancestor-veneration-funerals-and-afterlife-beliefs/).
+645. [Izumo Oyashiro Shrine, presentación oficial](https://izumooyashiro.or.jp/en/).
+646. [UNESCO, Sacred Sites and Pilgrimage Routes in the Kii Mountain Range](https://whc.unesco.org/en/list/1142/).
