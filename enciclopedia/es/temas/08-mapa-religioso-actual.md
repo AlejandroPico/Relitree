@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 11904
+palabras: 12017
 fuentes:
   - "https://www.pewresearch.org/religion/2025/06/09/hindu-population-change/"
   - "https://pluralism.org/hinduism"
@@ -663,6 +663,11 @@ fuentes:
   - "https://www.pewresearch.org/religion/2024/06/17/ancestor-veneration-funerals-and-afterlife-beliefs/"
   - "https://izumooyashiro.or.jp/en/"
   - "https://whc.unesco.org/en/list/1142/"
+  - "https://uhpress.hawaii.edu/title/shamans-nostalgias-and-the-imf-south-korean-popular-religion-in-motion/"
+  - "https://iupress.org/9780253057181/contemporary-korean-shamanism/"
+  - "https://www.pewresearch.org/religion/2023/08/30/measuring-religion-in-china/"
+  - "https://www.uscirf.gov/sites/default/files/2025-04/China%202025%20USCIRF%20Annual%20Report.pdf"
+  - "https://laws.e-gov.go.jp/law/326AC0000000126"
 ---
 
 # Mapa religioso actual: demografía y tendencias
@@ -1551,6 +1556,12 @@ Según Pew (2023), en datos de la CGSS de China continental de 2018, el 75 % de 
 
 La visita a los [[shinto/fundamentos/santuarios-sintoistas|santuarios sintoístas]] y las devociones a los [[shinto/fundamentos/kami-mitologia-japonesa|kami]] pueden coexistir con prácticas budistas. Fushimi Inari, Ise, Izumo y Kumano testimonian lugares y redes de culto, no denominadores de personas exclusivamente afiliadas. No se calcula una población mundial de seguidores de cada kami ni a partir de visitantes de los lugares. [645, 646]
 
+### Corea, China y Japón: medir religión sin confundir registro y práctica
+
+Las consultas, las ceremonias familiares y los festivales patrimoniales del [[muismo/fundamentos/chamanismo-coreano|chamanismo coreano]] no se pueden sumar como si fueran un censo de adherentes exclusivos. Las investigaciones contemporáneas documentan transformaciones urbanas y nuevas formas de presentación; no ofrecen un recuento comparable de toda la península coreana. [647, 648]
+
+El sistema de cinco religiones reconocidas de China no abarca toda la religiosidad popular ni permite conocer por sí solo el alcance de las [[china-pop/fundamentos/persecuciones-religiosas-china|persecuciones religiosas en China]]. Pew explica los límites de las preguntas de identidad y afiliación. En [[shinto/fundamentos/religion-estado-japon|religión y Estado en Japón]], el estatuto de una corporación religiosa es un dato jurídico, no un número de creyentes. No se extrapolan cifras desde el registro institucional. [649, 650, 651]
+
 ## Fuentes
 
 - Conrad Hackett y colaboradores. [How the Global Religious Landscape Changed From 2010 to 2020](https://www.pewresearch.org/religion/2025/06/09/how-the-global-religious-landscape-changed-from-2010-to-2020/). Pew Research Center, 2025.
@@ -2259,3 +2270,8 @@ La visita a los [[shinto/fundamentos/santuarios-sintoistas|santuarios sintoísta
 644. [Pew Research Center, Ancestor veneration, funerals and afterlife beliefs (2024)](https://www.pewresearch.org/religion/2024/06/17/ancestor-veneration-funerals-and-afterlife-beliefs/).
 645. [Izumo Oyashiro Shrine, presentación oficial](https://izumooyashiro.or.jp/en/).
 646. [UNESCO, Sacred Sites and Pilgrimage Routes in the Kii Mountain Range](https://whc.unesco.org/en/list/1142/).
+647. [Laurel Kendall, Shamans, Nostalgias, and the IMF: South Korean Popular Religion in Motion (2009), University of Hawaiʻi Press](https://uhpress.hawaii.edu/title/shamans-nostalgias-and-the-imf-south-korean-popular-religion-in-motion/).
+648. [Liora Sarfati, Contemporary Korean Shamanism (2021), Indiana University Press](https://iupress.org/9780253057181/contemporary-korean-shamanism/).
+649. [Pew Research Center, Measuring Religion in China (2023)](https://www.pewresearch.org/religion/2023/08/30/measuring-religion-in-china/).
+650. [USCIRF, Annual Report 2025: China](https://www.uscirf.gov/sites/default/files/2025-04/China%202025%20USCIRF%20Annual%20Report.pdf).
+651. [e-Gov Japón, Ley de Corporaciones Religiosas, Ley 126 de 1951](https://laws.e-gov.go.jp/law/326AC0000000126).

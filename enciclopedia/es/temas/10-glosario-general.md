@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 12218
+palabras: 12322
 fuentes:
   - "https://fid4sa-repository.ub.uni-heidelberg.de/110/1/VedicCanon_1997.pdf"
   - "https://vedicheritage.gov.in/introduction/"
@@ -788,6 +788,16 @@ fuentes:
   - "https://d-museum.kokugakuin.ac.jp/eos/detail/?id=9694"
   - "https://d-museum.kokugakuin.ac.jp/eos/detail/?id=9698"
   - "https://d-museum.kokugakuin.ac.jp/eos/detail/?id=9697"
+  - "https://folkency.nfm.go.kr/en/topic/detail/11957"
+  - "https://folkency.nfm.go.kr/en/topic/detail/2100"
+  - "https://folkency.nfm.go.kr/en/topic/detail/1803"
+  - "https://folkency.nfm.go.kr/en/topic/detail/2751"
+  - "https://www.uscirf.gov/news-room/uscirf-spotlight/chinas-religious-freedom-violations-basis-article-300"
+  - "https://www.uscirf.gov/sites/default/files/2026-03/USCIRF%202026%20Annual%20Report%20China.pdf"
+  - "https://www.cambridge.org/core/books/abs/new-cambridge-history-of-japan/religion-in-the-tokugawa-period/11598B1FDD9D9927BB5DB18289B92C50"
+  - "https://d-museum.kokugakuin.ac.jp/eos/detail/?id=8851"
+  - "https://d-museum.kokugakuin.ac.jp/eos/detail/?id=8865"
+  - "https://www.courts.go.jp/english/Judgments/search/51/index.html"
 ---
 
 # Glosario general
@@ -1848,6 +1858,14 @@ Qigong designa un conjunto diverso de prácticas de movimiento, respiración y a
 
 **Jinja (神社):** santuario; **torii:** portal de transición; **honden:** lugar central de asiento del kami; **haiden:** sala de veneración; **heiden:** lugar de ofrendas o conexión; **shintai:** soporte sagrado; **matsuri:** celebración ritual; **mikoshi:** instalación portátil de presencia ceremonial. Véase [[shinto/fundamentos/santuarios-sintoistas|santuarios sintoístas]]. [766, 767, 768, 769]
 
+### Términos coreanos, chinos y japoneses del cierre de E49
+
+**Mudang:** especialista chamánico coreano; **gangsinmu:** especialista de tradición de llamada espiritual; **seseupmu:** especialista de transmisión hereditaria; **gut:** ceremonia de repertorio variable; **bonpuri:** relato de origen ritual. Véase [[muismo/fundamentos/chamanismo-coreano|chamanismo coreano]]. [770, 771, 772, 773]
+
+**Xiejiao:** categoría jurídico-política de enseñanzas prohibidas, no clasificación religiosa neutral; **sinización:** política oficial de adaptación de las religiones al contexto chino, con efectos debatidos. Véase [[china-pop/fundamentos/persecuciones-religiosas-china|persecuciones religiosas en China]]. [774, 775]
+
+**Danka:** vinculación de hogares a templos budistas durante Tokugawa; **shinbutsu bunri:** separación administrativa de kami y budas desde 1868; **Kokka Shintō:** sintoísmo de Estado, de alcance historiográfico variable; **jichinsai:** ceremonia de purificación de terreno, relevante en la sentencia de Tsu. Véase [[shinto/fundamentos/religion-estado-japon|religión y Estado en Japón]]. [776, 777, 778, 779]
+
 ## Fuentes
 
 - Relitree. [Guía para agentes y colaboradores](https://github.com/AlejandroPico/Relitree/blob/main/agentes.md).
@@ -2714,3 +2732,13 @@ Qigong designa un conjunto diverso de prácticas de movimiento, respiración y a
 767. [Encyclopedia of Shinto, Honden](https://d-museum.kokugakuin.ac.jp/eos/detail/?id=9694).
 768. [Encyclopedia of Shinto, Haiden](https://d-museum.kokugakuin.ac.jp/eos/detail/?id=9698).
 769. [Encyclopedia of Shinto, Heiden](https://d-museum.kokugakuin.ac.jp/eos/detail/?id=9697).
+770. [National Folk Museum of Korea, Encyclopedia of Korean Folk Culture: Mudang](https://folkency.nfm.go.kr/en/topic/detail/11957).
+771. [National Folk Museum of Korea: Shaman](https://folkency.nfm.go.kr/en/topic/detail/2100).
+772. [National Folk Museum of Korea: Shamanic Ritual](https://folkency.nfm.go.kr/en/topic/detail/1803).
+773. [National Folk Museum of Korea: Jeseokbonpuri](https://folkency.nfm.go.kr/en/topic/detail/2751).
+774. [USCIRF, China's Religious Freedom Violations on the Basis of Article 300](https://www.uscirf.gov/news-room/uscirf-spotlight/chinas-religious-freedom-violations-basis-article-300).
+775. [USCIRF, Annual Report 2026: China](https://www.uscirf.gov/sites/default/files/2026-03/USCIRF%202026%20Annual%20Report%20China.pdf).
+776. [Religion in the Tokugawa Period, The New Cambridge History of Japan](https://www.cambridge.org/core/books/abs/new-cambridge-history-of-japan/religion-in-the-tokugawa-period/11598B1FDD9D9927BB5DB18289B92C50).
+777. [Kokugakuin University, Encyclopedia of Shinto: Shinbutsu bunri](https://d-museum.kokugakuin.ac.jp/eos/detail/?id=8851).
+778. [Kokugakuin University, Encyclopedia of Shinto: State Shinto](https://d-museum.kokugakuin.ac.jp/eos/detail/?id=8865).
+779. [Tribunal Supremo de Japón, sentencia de Tsu (1977), traducción oficial](https://www.courts.go.jp/english/Judgments/search/51/index.html).

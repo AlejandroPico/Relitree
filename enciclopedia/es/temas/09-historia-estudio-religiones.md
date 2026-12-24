@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 12523
+palabras: 12627
 fuentes:
   - "https://fid4sa-repository.ub.uni-heidelberg.de/110/1/VedicCanon_1997.pdf"
   - "https://ich.unesco.org/en/RL/vedic-chanting-00062"
@@ -846,6 +846,15 @@ fuentes:
   - "https://www.narahaku.go.jp/english/collection/v-1190-0_3.html"
   - "https://www.kashikoken.jp/museum/assets/img/gaikokugo/pdf/en/asuka-nara_ono-yasumaro.pdf"
   - "https://www.isejingu.or.jp/en/ritual/index.html"
+  - "https://folkency.nfm.go.kr/en/topic/detail/1803"
+  - "https://www.cambridge.org/core/books/abs/by-means-of-performance/korean-shamans-role-playing-through-trance-possession/0EDDD0816D15351884777B893BC10C98"
+  - "https://www.jstage.jst.go.jp/article/religionandsociety/23/0/23_95/_article/-char/en"
+  - "https://eprints.soas.ac.uk/23582/1/Shi_4296.pdf"
+  - "https://www.ohchr.org/sites/default/files/documents/countries/2022-08-31/22-08-31-final-assessment.pdf"
+  - "https://www.ohchr.org/sites/default/files/documents/countries/2022-08-31/ANNEX_A.pdf"
+  - "https://d-museum.kokugakuin.ac.jp/eos/detail/?id=8865"
+  - "https://www.courts.go.jp/english/Judgments/search/51/index.html"
+  - "https://www.courts.go.jp/english/Judgments/search/312/index.html"
 ---
 
 # Historia del estudio de las religiones
@@ -1769,6 +1778,12 @@ El estudio del [[china-pop/fundamentos/panteon-chino|panteón chino]] separa mod
 Los bronces Shang y los documentos familiares son testimonios distintos de la veneración del [[china-pop/fundamentos/culto-antepasados|antepasado chino]]. El museo puede fechar una pintura de Hongming como 1767 o una copia posterior; la sala Tang de Ping Shan proporciona otro caso de tradición genealógica, restauración y continuidad documentada. La controversia de los ritos chinos muestra que definir una acción como religiosa fue también una cuestión histórica y política. [822, 823, 824, 825]
 
 Los manuscritos del [[shinto/fundamentos/kojiki-nihon-shoki|Kojiki y Nihon Shoki]] conservan testimonios de distinta antigüedad. Shinpukuji-bon data de 1371–1372, mientras el Tanaka del Nihon Shoki es del siglo IX. El epitafio de Yasumaro, descubierto en 1979, aporta evidencia independiente acerca del compilador, no sobre la historicidad literal de todas las genealogías de los kami. Debe separarse también la conservación de un estilo de santuario de la edad material de la madera reconstruida. [826, 827, 828, 829]
+
+### Fuentes históricas, etnografía y derecho religioso de Asia oriental
+
+El estudio del [[muismo/fundamentos/chamanismo-coreano|chamanismo coreano]] combina fuentes literarias como el poema de Yi Gyu-bo, etnografía de especialistas, fichas museísticas y documentación de patrimonio vivo. La observación de una actuación reciente no reconstruye automáticamente la práctica de la Antigüedad. [830, 831, 832]
+
+En las [[china-pop/fundamentos/persecuciones-religiosas-china|persecuciones religiosas en China]] se contrasta la historiografía de las campañas antibudistas con normas contemporáneas y evaluaciones de derechos humanos, entre ellas la de OHCHR sobre Xinjiang y la respuesta gubernamental. En [[shinto/fundamentos/religion-estado-japon|religión y Estado en Japón]], las categorías del sintoísmo estatal deben leerse en su contexto histórico, y las decisiones judiciales de Tsu y Ehime interpretarse en las circunstancias concretas de cada caso. [833, 834, 835, 836, 837, 838]
 
 ## Fuentes
 
@@ -2701,3 +2716,12 @@ Los manuscritos del [[shinto/fundamentos/kojiki-nihon-shoki|Kojiki y Nihon Shoki
 827. [Nara National Museum, Nihon Shoki, tesoro nacional](https://www.narahaku.go.jp/english/collection/v-1190-0_3.html).
 828. [Museum, Archaeological Institute of Kashihara, Ō no Yasumaro's grave](https://www.kashikoken.jp/museum/assets/img/gaikokugo/pdf/en/asuka-nara_ono-yasumaro.pdf).
 829. [Ise Jingū, Rituals and Ceremonies](https://www.isejingu.or.jp/en/ritual/index.html).
+830. [National Folk Museum of Korea: Shamanic Ritual](https://folkency.nfm.go.kr/en/topic/detail/1803).
+831. [Du-Hyun Lee, Korean Shamans: Role Playing through Trance Possession, Cambridge University Press](https://www.cambridge.org/core/books/abs/by-means-of-performance/korean-shamans-role-playing-through-trance-possession/0EDDD0816D15351884777B893BC10C98).
+832. [Religion and Society, estudio sobre el discurso de las supersticiones y el patrimonio en Corea (2017), J-STAGE](https://www.jstage.jst.go.jp/article/religionandsociety/23/0/23_95/_article/-char/en).
+833. [Longdu Shi, Buddhism and the State in Medieval China (2016), SOAS University of London](https://eprints.soas.ac.uk/23582/1/Shi_4296.pdf).
+834. [OHCHR, Assessment of Human Rights Concerns in the Xinjiang Uyghur Autonomous Region (31-08-2022)](https://www.ohchr.org/sites/default/files/documents/countries/2022-08-31/22-08-31-final-assessment.pdf).
+835. [Gobierno de la República Popular China, respuesta a la evaluación OHCHR de 2022 (anexo A)](https://www.ohchr.org/sites/default/files/documents/countries/2022-08-31/ANNEX_A.pdf).
+836. [Kokugakuin University, Encyclopedia of Shinto: State Shinto](https://d-museum.kokugakuin.ac.jp/eos/detail/?id=8865).
+837. [Tribunal Supremo de Japón, sentencia de Tsu (1977), traducción oficial](https://www.courts.go.jp/english/Judgments/search/51/index.html).
+838. [Tribunal Supremo de Japón, sentencia de Ehime, 02-04-1997](https://www.courts.go.jp/english/Judgments/search/312/index.html).

@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 11636
+palabras: 11754
 fuentes:
   - "https://books.google.com/books?vid=ISBN0521438780"
   - "https://academic.oup.com/book/36659"
@@ -589,6 +589,11 @@ fuentes:
   - "https://www.isejingu.or.jp/en/ritual/index.html"
   - "https://izumooyashiro.or.jp/en/archives/religious/kamiari-festival-the-myriad-deities-arrive-at-izumo-oyashiro-shrine"
   - "https://ich.unesco.org/en/news/new-inscriptions-to-the-representative-list-of-the-intangible-cultural-heritage-of-humanity-00217"
+  - "https://ich.unesco.org/en/RL/jeju-chilmeoridang-yeongdeunggut-00187"
+  - "https://ich.unesco.org/es/RL/el-festival-danoje-de-gangneung-00114"
+  - "https://english.www.gov.cn/archive/laws_regulations/201911/20/content_WS5ed8856ec6d0b3f0e9499913.html"
+  - "https://www.sara.gov.cn/static/content/xxgk/flfg/2018-10-08/1306305917129588736.html"
+  - "https://www.sangiin.go.jp/eng/law/tcoj/index.htm"
 ---
 
 # Calendarios y festividades del mundo
@@ -1507,6 +1512,12 @@ El [[china-pop/fundamentos/culto-antepasados|culto ancestral chino]] se vincula 
 
 Los [[shinto/fundamentos/santuarios-sintoistas|santuarios sintoístas]] celebran ciclos propios. Ise renueva sus recintos por Shikinen Sengū cada veinte años (2013, próximo 2033); las fases preparatorias no son el traslado principal. Izumo celebra Kamiari durante el décimo mes lunar, y los festivales de carrozas yama, hoko y yatai muestran la diversidad regional. Hatsumōde puede ser la primera visita del año también a un templo budista. [576, 577, 578]
 
+### Calendarios coreanos y libertad de participación
+
+En el [[muismo/fundamentos/chamanismo-coreano|chamanismo coreano]], el Danoje de Gangneung se relaciona con el quinto mes lunar y un ciclo comunal de actividades, y el Yeongdeunggut de Jeju con la visita estacional de la divinidad del viento durante el segundo mes lunar. Las inscripciones de la UNESCO corresponden a tradiciones concretas, no a todas las formas de gut. [579, 580]
+
+La posibilidad de participar voluntariamente o abstenerse del culto importa en cualquier calendario. Las controversias descritas en [[china-pop/fundamentos/persecuciones-religiosas-china|persecuciones religiosas en China]] incluyen restricciones sobre actividades religiosas; en [[shinto/fundamentos/religion-estado-japon|religión y Estado en Japón]] el artículo 20 garantiza la libertad y protege frente a la obligación de participar en ritos. Una festividad pública, una devoción privada y un acto religioso estatal no son equivalentes. [581, 582, 583]
+
 ## Fuentes
 
 - U.S. Naval Observatory. [Introduction to Calendars](https://aa.usno.navy.mil/faq/calendars).
@@ -2152,3 +2163,8 @@ Los [[shinto/fundamentos/santuarios-sintoistas|santuarios sintoístas]] celebran
 576. [Ise Jingū, Rituals and Ceremonies](https://www.isejingu.or.jp/en/ritual/index.html).
 577. [Izumo Oyashiro Shrine, Kamiari Festival](https://izumooyashiro.or.jp/en/archives/religious/kamiari-festival-the-myriad-deities-arrive-at-izumo-oyashiro-shrine).
 578. [UNESCO, Yama, Hoko, Yatai float festivals (inscripciones 2016)](https://ich.unesco.org/en/news/new-inscriptions-to-the-representative-list-of-the-intangible-cultural-heritage-of-humanity-00217).
+579. [UNESCO: Jeju Chilmeoridang Yeongdeunggut](https://ich.unesco.org/en/RL/jeju-chilmeoridang-yeongdeunggut-00187).
+580. [UNESCO: El festival Danoje de Gangneung](https://ich.unesco.org/es/RL/el-festival-danoje-de-gangneung-00114).
+581. [Consejo de Estado, Constitución de la República Popular China, artículo 36](https://english.www.gov.cn/archive/laws_regulations/201911/20/content_WS5ed8856ec6d0b3f0e9499913.html).
+582. [Administración Estatal de Asuntos Religiosos, Reglamento de Asuntos Religiosos (revisión en vigor desde 2018)](https://www.sara.gov.cn/static/content/xxgk/flfg/2018-10-08/1306305917129588736.html).
+583. [Cámara de Consejeros de Japón, Constitución de Japón (1946), arts. 1, 4, 14, 19, 20 y 89](https://www.sangiin.go.jp/eng/law/tcoj/index.htm).

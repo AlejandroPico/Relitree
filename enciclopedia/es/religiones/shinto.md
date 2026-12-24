@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E52
-palabras: 60
+palabras: 65
 fuentes:
   - "https://d-museum.kokugakuin.ac.jp/eos/detail/?id=9163"
   - "https://jinjahoncho.or.jp/en/faq/"
@@ -18,6 +18,7 @@ Tradición japonesa de reverencia a los kami, que incluye figuras míticas, pres
 - [[shinto/fundamentos/kami-mitologia-japonesa|Los kami y la mitología japonesa]]
 - [[shinto/fundamentos/kojiki-nihon-shoki|El Kojiki y el Nihon Shoki]]
 - [[shinto/fundamentos/santuarios-sintoistas|Santuarios sintoístas]]
+- [[shinto/fundamentos/religion-estado-japon|Religión y Estado en Japón]]
 
 ## Fuentes
 

@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 12914
+palabras: 13019
 fuentes:
   - "https://obnb.uk/p16707532-the-rigveda-the-earliest-religious-poetry-of-india"
   - "https://fid4sa-repository.ub.uni-heidelberg.de/110/1/VedicCanon_1997.pdf"
@@ -729,6 +729,12 @@ fuentes:
   - "https://d-museum.kokugakuin.ac.jp/eos/detail/?id=8557"
   - "https://ctext.org/liji/ji-yi"
   - "https://press.princeton.edu/books/paperback/9780691605289/chu-hsis-family-rituals"
+  - "https://folkency.nfm.go.kr/en/topic/detail/2132"
+  - "https://folkency.nfm.go.kr/en/topic/detail/2751"
+  - "https://www.sara.gov.cn/static/content/xxgk/flfg/2018-10-08/1306305917129588736.html"
+  - "https://www.ohchr.org/sites/default/files/documents/countries/2022-08-31/22-08-31-final-assessment.pdf"
+  - "https://dl.ndl.go.jp/view/prepareDownload?contentNo=1&itemId=info%3Andljp%2Fpid%2F9602130"
+  - "https://www.sangiin.go.jp/eng/law/tcoj/index.htm"
 ---
 
 # Textos sagrados del mundo comparados
@@ -1677,6 +1683,12 @@ El [[shinto/fundamentos/kojiki-nihon-shoki|Kojiki y el Nihon Shoki]] se compilar
 
 En el [[china-pop/fundamentos/culto-antepasados|culto a los antepasados en China]], el Liji y los Ritos familiares de Zhu Xi proporcionan normas y modelos rituales. No constituyen una escritura de afiliación única para todas las familias. La diferencia entre un manual, un relato mítico, un calendario y el registro de una ceremonia es importante para entender ambas regiones. [715, 716]
 
+### Textos rituales y documentos de autoridad en Corea, China y Japón
+
+En el [[muismo/fundamentos/chamanismo-coreano|chamanismo coreano]] los bonpuri son relatos de origen transmitidos durante ceremonias; las versiones de Bari y Jeseok expresan relaciones diferentes con los difuntos, el nacimiento y la prosperidad. No son partes de un canon central obligatorio. El texto fijado por un investigador debe distinguirse de su interpretación cantada ante una comunidad. [717, 718]
+
+En las [[china-pop/fundamentos/persecuciones-religiosas-china|persecuciones religiosas en China]], el reglamento estatal y la evaluación de derechos humanos son fuentes jurídicas y documentales, no textos sagrados. En [[shinto/fundamentos/religion-estado-japon|religión y Estado en Japón]], la Directiva de 1945 y la Constitución vigente tras 1947 documentan el fin del patrocinio estatal, no la eliminación religiosa de los kami. [719, 720, 721, 722]
+
 ## Fuentes
 
 - UNESCO. [Tradition of Vedic chanting](https://ich.unesco.org/en/RL/vedic-chanting-00062).
@@ -2480,3 +2492,9 @@ En el [[china-pop/fundamentos/culto-antepasados|culto a los antepasados en China
 714. [Encyclopedia of Shinto, Engishiki norito kōgi](https://d-museum.kokugakuin.ac.jp/eos/detail/?id=8557).
 715. [Liji, Ji Yi (Chinese Text Project)](https://ctext.org/liji/ji-yi).
 716. [Zhu Xi, Family Rituals, edición y traducción de Patricia Buckley Ebrey (Princeton University Press)](https://press.princeton.edu/books/paperback/9780691605289/chu-hsis-family-rituals).
+717. [National Folk Museum of Korea: Princess Bari](https://folkency.nfm.go.kr/en/topic/detail/2132).
+718. [National Folk Museum of Korea: Jeseokbonpuri](https://folkency.nfm.go.kr/en/topic/detail/2751).
+719. [Administración Estatal de Asuntos Religiosos, Reglamento de Asuntos Religiosos (revisión en vigor desde 2018)](https://www.sara.gov.cn/static/content/xxgk/flfg/2018-10-08/1306305917129588736.html).
+720. [OHCHR, Assessment of Human Rights Concerns in the Xinjiang Uyghur Autonomous Region (31-08-2022)](https://www.ohchr.org/sites/default/files/documents/countries/2022-08-31/22-08-31-final-assessment.pdf).
+721. [Directiva sobre el sintoísmo, 15-12-1945, reproducción de documento en National Diet Library](https://dl.ndl.go.jp/view/prepareDownload?contentNo=1&itemId=info%3Andljp%2Fpid%2F9602130).
+722. [Cámara de Consejeros de Japón, Constitución de Japón (1946), arts. 1, 4, 14, 19, 20 y 89](https://www.sangiin.go.jp/eng/law/tcoj/index.htm).

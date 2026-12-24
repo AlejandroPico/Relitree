@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 12220
+palabras: 12319
 fuentes:
   - "https://academic.oup.com/book/50014/chapter-abstract/422709244"
   - "https://gretil.sub.uni-goettingen.de/gretil.htm"
@@ -670,6 +670,11 @@ fuentes:
   - "https://www.jinjahoncho.or.jp/en/assets/pdf/pamphlet/shinto_myths.pdf"
   - "https://jinjahoncho.or.jp/en/assets/pdf/pamphlet/jinja_EN.pdf"
   - "https://inari.jp/en/faq/"
+  - "https://folkency.nfm.go.kr/en/topic/detail/1789"
+  - "https://folkency.nfm.go.kr/en/topic/detail/2262"
+  - "https://www.pewresearch.org/religion/2023/08/30/government-policy-toward-religion-in-the-peoples-republic-of-china-a-brief-history/"
+  - "https://d-museum.kokugakuin.ac.jp/eos/detail/?id=8851"
+  - "https://d-museum.kokugakuin.ac.jp/eos/detail/?id=8865"
 ---
 
 # Simbología religiosa comparada
@@ -1582,6 +1587,12 @@ Las tablillas inscritas y los retratos del [[china-pop/fundamentos/culto-antepas
 
 En la mitología de los [[shinto/fundamentos/kami-mitologia-japonesa|kami]], el espejo, la espada y las joyas se vinculan con episodios de la cueva y del descenso celeste. El torii, shimenawa y shide de los [[shinto/fundamentos/santuarios-sintoistas|santuarios sintoístas]] establecen referencias rituales y espaciales; el zorro es mensajero en Fushimi Inari, no la propia divinidad. No se asigna a cada símbolo una función idéntica en todos los lugares. [656, 657, 658]
 
+### Imagen ritual y símbolos de autoridad en Asia oriental
+
+Las pinturas musindo, expuestas en [[muismo/fundamentos/chamanismo-coreano|chamanismo coreano]], presentan divinidades como Sansin, figuras relacionadas con la casa y personajes históricos. Los atributos visuales ayudan a su identificación, pero dependen de la procedencia de la obra y del repertorio local. [659, 660]
+
+En China y Japón es imprescindible distinguir los símbolos religiosos de los emblemas que una autoridad política selecciona o regula. Los cambios sobre imágenes y espacios de culto en las [[china-pop/fundamentos/persecuciones-religiosas-china|persecuciones religiosas en China]] y la separación de kami y budas en [[shinto/fundamentos/religion-estado-japon|religión y Estado en Japón]] alteraron la cultura material sin que sus efectos fueran idénticos en todos los lugares. [661, 662, 663]
+
 ## Fuentes
 
 - The Metropolitan Museum of Art. [The Art of South and Southeast Asia: A Resource for Educators](https://resources.metmuseum.org/resources/metpublications/pdf/The_Art_of_South_and_Southeast_Asia_A_Resource_for_Educators.pdf). Apartados de iconografía budista.
@@ -2324,3 +2335,8 @@ En la mitología de los [[shinto/fundamentos/kami-mitologia-japonesa|kami]], el 
 656. [Jinja Honcho, Shinto Myths](https://www.jinjahoncho.or.jp/en/assets/pdf/pamphlet/shinto_myths.pdf).
 657. [Jinja Honcho, Jinja (guía institucional en inglés)](https://jinjahoncho.or.jp/en/assets/pdf/pamphlet/jinja_EN.pdf).
 658. [Fushimi Inari Taisha, FAQ](https://inari.jp/en/faq/).
+659. [National Folk Museum of Korea: Musindo (pinturas chamánicas)](https://folkency.nfm.go.kr/en/topic/detail/1789).
+660. [National Folk Museum of Korea: Sansin](https://folkency.nfm.go.kr/en/topic/detail/2262).
+661. [Pew Research Center, Government Policy Toward Religion in the People's Republic of China: A Brief History (2023)](https://www.pewresearch.org/religion/2023/08/30/government-policy-toward-religion-in-the-peoples-republic-of-china-a-brief-history/).
+662. [Kokugakuin University, Encyclopedia of Shinto: Shinbutsu bunri](https://d-museum.kokugakuin.ac.jp/eos/detail/?id=8851).
+663. [Kokugakuin University, Encyclopedia of Shinto: State Shinto](https://d-museum.kokugakuin.ac.jp/eos/detail/?id=8865).
