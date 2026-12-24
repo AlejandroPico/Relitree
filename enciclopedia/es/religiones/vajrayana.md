@@ -1,7 +1,7 @@
 ---
 estado: completo
 fase: E47
-palabras: 10808
+palabras: 10911
 ficha_resumen: {"Ámbito":"India histórica; Himalaya, Asia oriental y redes internacionales","Cronología":"Desde ca. 600; sistemas indios de los siglos VII–XII","Tipo":"Familia de tradiciones esotéricas del Mahayana","Textos":"Mahāvairocanābhisaṃbodhi, Sarvatathāgatatattvasaṃgraha, Guhyasamāja, Hevajra, Cakrasaṃvara y Kālacakra","Doctrina":"Bodhicitta, vacuidad, integración de cuerpo, palabra y mente","Prácticas":"Iniciación, mantra, mudrā, maṇḍala y contemplación","Demografía":"Sin censo mundial independiente"}
 fuentes:
   - "https://cup.columbia.edu/book/indian-esoteric-buddhism/9780231126182/"
@@ -40,6 +40,12 @@ fuentes:
   - "https://poj.peeters-leuven.be/content.php?id=3290298&url=article"
   - "https://texts.mandala.library.virginia.edu/book_pubreader/39491"
   - "https://www.bdrc.io/blog/2014/03/12/the-nyingma-kama-collections/"
+  - "https://academic.oup.com/reference/62340/reference-article-abstract/554137742"
+  - "https://treasuryoflives.org/en/tradition/Shangpa-Kagyu"
+  - "https://wisdomexperience.org/product/mahamudra/?attribute_pa_format=ebook&variation_id=36458"
+  - "https://www.himalayanart.org/search/set.cfm?setID=12250"
+  - "https://www.himalayanart.org/search/set.cfm?setID=2206"
+  - "https://rtz.tsadra.org/index.php/Kongtrul"
 ---
 # Budismo vajrayana
 
@@ -449,6 +455,12 @@ La distinción entre tipos de fuentes también orienta las preguntas que un lect
 
 [[nyingma|Nyingma]] distingue Mahayoga, Anuyoga y Atiyoga como sus tres clases tántricas internas, junto a tres externas. La Gran Perfección presenta diversas series y ciclos que se desarrollaron históricamente; los manuscritos de Dunhuang muestran contextos Mahayoga y usos contemplativos tempranos. El Nyingma Gyubum preserva tantras antiguos, parte de los cuales quedaron fuera de los cánones compartidos. Kama y terma representan modalidades complementarias de continuidad y revelación. Ninguna de estas categorías equivale por sí misma a una instrucción pública para realizar prácticas reservadas. [33, 34, 35, 5, 36]
 
+## Mahāmudrā, seis dharmas y conservación de linajes
+
+El Gran Sello y las transmisiones agrupadas como seis dharmas de Nāropa ocupan lugares destacados en la familia de tradiciones kagyu. Los marcos del sūtra y del tantra en la literatura de Mahāmudrā no se confunden con técnicas genéricas de atención. La tradición shangpa, vinculada también a maestras como Niguma y Sukhasiddhi, conserva sus propias genealogías y no es una de las ocho ramas posteriores de Dagpo. [37, 38, 39]
+
+La empresa bibliográfica de Kongtrul permite estudiar cómo ciertos repertorios tántricos kagyu, nyingma y de otras procedencias se conservaron dentro de colecciones y redes comunes, manteniendo sus condiciones de transmisión. Véanse [[rime|Movimiento rimé]] y [[kagyu|Escuela kagyu]]. [40, 41, 42]
+
 ## Fuentes
 
 1. [Ronald M. Davidson, Indian Esoteric Buddhism (Columbia University Press)](https://cup.columbia.edu/book/indian-esoteric-buddhism/9780231126182/).
@@ -487,3 +499,9 @@ La distinción entre tipos de fuentes también orienta las preguntas que un lect
 34. [Negotiating the Absence of Ritual: Dzogchen in the Tantric Manuscripts of Dunhuang and Beyond, Journal of the International Association of Buddhist Studies](https://poj.peeters-leuven.be/content.php?id=3290298&url=article).
 35. [University of Virginia, Mandala, Nyingma Gyubum](https://texts.mandala.library.virginia.edu/book_pubreader/39491).
 36. [Buddhist Digital Resource Center, The Nyingma Kama Collections](https://www.bdrc.io/blog/2014/03/12/the-nyingma-kama-collections/).
+37. [Oxford Bibliographies, Kagyu](https://academic.oup.com/reference/62340/reference-article-abstract/554137742).
+38. [The Treasury of Lives, Shangpa Kagyu](https://treasuryoflives.org/en/tradition/Shangpa-Kagyu).
+39. [Dakpo Tashi Namgyal, Mahāmudrā: The Moonlight—Quintessence of Mind and Meditation (Wisdom Publications)](https://wisdomexperience.org/product/mahamudra/?attribute_pa_format=ebook&variation_id=36458).
+40. [Himalayan Art Resources, Dam Ngag Dzo Summary](https://www.himalayanart.org/search/set.cfm?setID=12250).
+41. [Himalayan Art Resources, Kagyu Ngag Dzo](https://www.himalayanart.org/search/set.cfm?setID=2206).
+42. [Tsadra Foundation, Rinchen Terdzö, Kongtrul](https://rtz.tsadra.org/index.php/Kongtrul).

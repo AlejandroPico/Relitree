@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 11823
+palabras: 11922
 fuentes:
   - "https://fid4sa-repository.ub.uni-heidelberg.de/110/1/VedicCanon_1997.pdf"
   - "https://ich.unesco.org/en/RL/vedic-chanting-00062"
@@ -812,6 +812,14 @@ fuentes:
   - "https://poj.peeters-leuven.be/content.php?id=3290298&url=article"
   - "https://www.mdpi.com/2077-1444/8/3/40"
   - "https://www.bdrc.io/blog/2014/03/12/the-nyingma-kama-collections/"
+  - "https://treasuryoflives.org/zh/foundations/view/5"
+  - "https://treasuryoflives.org/biographies/view/Marpa-Chokyi-Lodro/P2636"
+  - "https://treasuryoflives.org/biographies/view/milarepa"
+  - "https://treasuryoflives.org/biographies/view/Gampopa-Sonam-Rinchen/P1844"
+  - "https://www.shambhala.com/products/life-of-jamgon-kongtrul-the-great"
+  - "https://treasuryoflives.org/biographies/view/Jamyang-Khyentse-Wangpo/P258"
+  - "https://treasuryoflives.org/biographies/view/Chokgyur-Lingpa/8181"
+  - "https://www.bdrc.io/blog/2025/03/14/its-a-miracle-the-derge-printing-house-and-a-temple-in-california-connected-through-twin-preservation-projects/?lang=zh-hans"
 ---
 
 # Historia del estudio de las religiones
@@ -1705,6 +1713,12 @@ La historia de [[shingon|Shingon]] distingue la formación de Kūkai en China en
 ## Nyingma: distinguir genealogía, manuscrito y compilación
 
 La historiografía de [[nyingma|Nyingma]] diferencia las transmisiones atribuidas a la primera difusión imperial de la formación de una identidad diferenciada en la época posterior. Las biografías de Padmasambhava transmitidas por grandes reveladores son fuentes de memoria religiosa medieval; la fecha del maestro no es automáticamente la fecha de cada testimonio. Los manuscritos de Dunhuang permiten observar formas tempranas y diversas relacionadas con Mahayoga y Dzogchen. La documentación de sociedades, reglamentos de especialistas, recopilaciones de Kama y grandes sedes indica un desarrollo institucional de larga duración. [791, 792, 793, 794, 795]
+
+## Genealogías kagyu y conservación rimé
+
+Las clasificaciones de Kagyu como cuatro ramas anteriores y ocho posteriores son categorías de genealogía e institución, no juicios sobre su importancia. Las biografías de Marpa, Milarepa y Gampopa permiten contrastar tradiciones narrativas con el desarrollo de instituciones y literatura. [796, 797, 798, 799]
+
+El estudio de rimé en el siglo XIX requiere analizar la relación de Kongtrul, Khyentse Wangpo y Chokgyur Lingpa con sedes, patronazgo e impresión en el ámbito de Derge. La conservación de una colección en papel o en formato digital no demuestra por sí sola la continuidad de todos sus linajes de instrucción. Véanse [[rime|Movimiento rimé]] y [[kagyu|Escuela kagyu]]. [800, 801, 802, 803]
 
 ## Fuentes
 
@@ -2603,3 +2617,11 @@ La historiografía de [[nyingma|Nyingma]] diferencia las transmisiones atribuida
 793. [Negotiating the Absence of Ritual: Dzogchen in the Tantric Manuscripts of Dunhuang and Beyond, Journal of the International Association of Buddhist Studies](https://poj.peeters-leuven.be/content.php?id=3290298&url=article).
 794. [Constituting Canon and Community in Eleventh Century Tibet: The Extant Writings of Rongzom and His Charter of Mantrins, Religions (2017)](https://www.mdpi.com/2077-1444/8/3/40).
 795. [Buddhist Digital Resource Center, The Nyingma Kama Collections](https://www.bdrc.io/blog/2014/03/12/the-nyingma-kama-collections/).
+796. [The Treasury of Lives, Outline of the Kagyu Traditions](https://treasuryoflives.org/zh/foundations/view/5).
+797. [The Treasury of Lives, Marpa Lotsāwa](https://treasuryoflives.org/biographies/view/Marpa-Chokyi-Lodro/P2636).
+798. [Andrew Quintman, The Treasury of Lives, Milarepa](https://treasuryoflives.org/biographies/view/milarepa).
+799. [The Treasury of Lives, Gampopa Sonam Rinchen](https://treasuryoflives.org/biographies/view/Gampopa-Sonam-Rinchen/P1844).
+800. [Alexander Gardner, The Life of Jamgon Kongtrul the Great (Shambhala, 2019)](https://www.shambhala.com/products/life-of-jamgon-kongtrul-the-great).
+801. [The Treasury of Lives, Jamyang Khyentse Wangpo](https://treasuryoflives.org/biographies/view/Jamyang-Khyentse-Wangpo/P258).
+802. [The Treasury of Lives, Chokgyur Lingpa](https://treasuryoflives.org/biographies/view/Chokgyur-Lingpa/8181).
+803. [Buddhist Digital Resource Center, Its a Miracle: twin preservation projects, Derge Printing House (2025)](https://www.bdrc.io/blog/2025/03/14/its-a-miracle-the-derge-printing-house-and-a-temple-in-california-connected-through-twin-preservation-projects/?lang=zh-hans).

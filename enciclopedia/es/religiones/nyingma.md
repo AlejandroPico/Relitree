@@ -1,7 +1,7 @@
 ---
 estado: completo
 fase: E48
-palabras: 13262
+palabras: 13329
 ficha_resumen: {"Origen":"Primera difusión del budismo en el Tíbet imperial; identidad diferenciada desde la segunda difusión","Tipo":"Escuela de las antiguas traducciones","Figuras":"Padmasambhava, Yeshe Tsogyal, Longchenpa, Jigme Lingpa y otros maestros","Textos":"Kama, terma, Nyingma Gyubum y ciclos de enseñanza","Doctrina":"Nueve vehículos y Dzogchen (Gran Perfección)","Instituciones":"Seis grandes sedes y redes monásticas y no monásticas","Demografía":"Sin censo mundial independiente y homogéneo"}
 fuentes:
   - "https://treasuryoflives.org/tradition/nyingma"
@@ -49,6 +49,10 @@ fuentes:
   - "https://rubinmuseum.org/projecthimalayanart/essays/portrait-of-ngadak-puntsok-rigdzin/"
   - "https://idp.bl.uk/about/projects/tibetan-manuscripts/"
   - "https://treasuryoflives.org/tradition/Bon"
+  - "https://treasuryoflives.org/biographies/view/Chokgyur-Lingpa/8181"
+  - "https://treasuryoflives.org/bo/biographies/view/Jamgon-Kongtrul/P264"
+  - "https://rtz.tsadra.org/index.php/Kongtrul"
+  - "https://www.himalayanart.org/search/set.cfm?setID=12250"
 ---
 # Escuela nyingma
 
@@ -533,6 +537,10 @@ La escuela antigua se comprende mejor atendiendo tanto a sus formas de moderniza
 
 Para ampliar el contexto, consultar [[budismo|Budismo]], [[mahayana|Budismo mahayana]], [[vajrayana|Budismo vajrayana]], [[tibetano|Budismo tibetano]] y [[budismo/historia/tibetano-dalai-lamas|El budismo tibetano y los dalái lamas]]. La comparativa temática se encuentra en [[tema:textos-sagrados|Textos sagrados]], [[tema:simbologia-religiosa|Simbología religiosa]], [[tema:calendarios-festividades|Calendarios y festividades]], [[tema:mapa-religioso-actual|Mapa religioso actual]], [[tema:historia-estudio-religiones|Historia del estudio de las religiones]] y [[tema:glosario-general|Glosario general]].
 
+## Preservación rimé de transmisiones antiguas y nuevas
+
+La actividad de Chokgyur Lingpa y su cooperación con Kongtrul y Khyentse Wangpo relacionaron los ciclos de terma con la preservación de otras transmisiones tibetanas. El Rinchen Terdzö constituye una referencia para el estudio de esa literatura; el Damngak Dzö organiza instrucciones de varias genealogías. El [[rime|Movimiento rimé]] no debe identificarse enteramente con Nyingma ni considerarse una fusión de sus corpus con los de la [[kagyu|Escuela kagyu]]. [46, 47, 48, 49]
+
 ## Fuentes
 
 1. [The Treasury of Lives, Nyingma (introducción histórica)](https://treasuryoflives.org/tradition/nyingma).
@@ -580,3 +588,7 @@ Para ampliar el contexto, consultar [[budismo|Budismo]], [[mahayana|Budismo maha
 43. [Rubin Museum, Portrait of Ngadak Puntsok Rigdzin](https://rubinmuseum.org/projecthimalayanart/essays/portrait-of-ngadak-puntsok-rigdzin/).
 44. [International Dunhuang Programme, Tibetan manuscripts digitisation project](https://idp.bl.uk/about/projects/tibetan-manuscripts/).
 45. [The Treasury of Lives, Bön](https://treasuryoflives.org/tradition/Bon).
+46. [The Treasury of Lives, Chokgyur Lingpa](https://treasuryoflives.org/biographies/view/Chokgyur-Lingpa/8181).
+47. [The Treasury of Lives, Jamgon Kongtrul Lodro Taye](https://treasuryoflives.org/bo/biographies/view/Jamgon-Kongtrul/P264).
+48. [Tsadra Foundation, Rinchen Terdzö, Kongtrul](https://rtz.tsadra.org/index.php/Kongtrul).
+49. [Himalayan Art Resources, Dam Ngag Dzo Summary](https://www.himalayanart.org/search/set.cfm?setID=12250).

@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 11071
+palabras: 11169
 fuentes:
   - "https://books.google.com/books?vid=ISBN0521438780"
   - "https://academic.oup.com/book/36659"
@@ -566,6 +566,9 @@ fuentes:
   - "https://rubinmuseum.org/projecthimalayanart/essays/padmasambhava-and-his-manifestations/"
   - "https://rubinmuseum.org/projecthimalayanart/essays/ritual-dance-mask-of-guru-dorje-drolo/"
   - "https://ich.unesco.org/en/RL/mask-dance-of-the-drums-from-drametse-00161"
+  - "https://www.kagyumonlam.org/index.php?Itemid=113&id=180&lang=en&option=com_content&view=article"
+  - "https://treasuryoflives.org/bo/biographies/view/Jamgon-Kongtrul/P264"
+  - "https://treasuryoflives.org/biographies/view/Chokgyur-Lingpa/8181"
 ---
 
 # Calendarios y festividades del mundo
@@ -1456,6 +1459,12 @@ En [[tibetano|Budismo tibetano]], Losar marca el año nuevo del calendario tibet
 
 Las comunidades [[nyingma|Nyingma]] pueden conmemorar a Padmasambhava en el décimo día del mes lunar tibetano con ofrendas y recitaciones de su propio ciclo. Las fechas civiles se consultan en el calendario local y no se fijan en el décimo día de cada mes gregoriano. La danza de los tambores de Drametse en Bután, inscrita por UNESCO como patrimonio inmaterial, constituye un ejemplo localizado de culto a Guru Rinpoche mediante música y máscaras; no es una ceremonia obligatoria y uniforme de todas las comunidades Nyingma. Losar sigue siendo una festividad tibetana compartida. [553, 554, 555]
 
+## Calendario kagyu y encuentros intertradicionales
+
+Las reuniones de plegaria del Kagyu Monlam en Bodhgaya se sitúan en la historia contemporánea de Karma Kagyu; los organizadores remontan la tradición de los encuentros indios a la actividad de Kalu Rinpoche y Bokar Rinpoche en 1983. Las fechas deben consultarse en la convocatoria anual y no confundirse con un calendario fijo gregoriano válido para todas las ramas. [556]
+
+Los grandes encuentros de transmisión vinculados al [[rime|Movimiento rimé]] y las liturgias de la [[kagyu|Escuela kagyu]] pueden incluir ceremonias públicas y enseñanzas restringidas a determinados destinatarios; la asistencia a un encuentro público no equivale a recibir todas sus transmisiones. [557, 558]
+
 ## Fuentes
 
 - U.S. Naval Observatory. [Introduction to Calendars](https://aa.usno.navy.mil/faq/calendars).
@@ -2078,3 +2087,6 @@ Las comunidades [[nyingma|Nyingma]] pueden conmemorar a Padmasambhava en el déc
 553. [Rubin Museum, Padmasambhava and His Manifestations](https://rubinmuseum.org/projecthimalayanart/essays/padmasambhava-and-his-manifestations/).
 554. [Rubin Museum, Ritual Dance Mask of Guru Dorje Drolo](https://rubinmuseum.org/projecthimalayanart/essays/ritual-dance-mask-of-guru-dorje-drolo/).
 555. [UNESCO, Mask Dance of the Drums from Drametse](https://ich.unesco.org/en/RL/mask-dance-of-the-drums-from-drametse-00161).
+556. [Kagyu Monlam, historia y descripción oficial del encuentro (fuente institucional)](https://www.kagyumonlam.org/index.php?Itemid=113&id=180&lang=en&option=com_content&view=article).
+557. [The Treasury of Lives, Jamgon Kongtrul Lodro Taye](https://treasuryoflives.org/bo/biographies/view/Jamgon-Kongtrul/P264).
+558. [The Treasury of Lives, Chokgyur Lingpa](https://treasuryoflives.org/biographies/view/Chokgyur-Lingpa/8181).

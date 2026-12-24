@@ -2,7 +2,7 @@
 estado: completo
 fase: E43
 orden: 4
-palabras: 6227
+palabras: 6327
 ficha_resumen: {"Historia":"Difusión imperial y segunda difusión","Canon":"Kangyur y Tengyur","Escuelas":"Nyingma, Kagyu, Sakya y Gelug","Linaje":"Catorce dalái lamas, título desde 1578","Política":"Ganden Phodrang, exilio, retiro político y sucesión"}
 fuentes:
   - "https://rubinmuseum.org/projecthimalayanart/glossary/tibetan-buddhism/"
@@ -33,6 +33,10 @@ fuentes:
   - "https://treasuryoflives.org/institution/Mindroling"
   - "https://treasuryoflives.org/biographies/view/Mingyur-Peldron/9394"
   - "https://treasuryoflives.org/biographies/view/Dudjom-Rinpoche/TBRC_P736"
+  - "https://treasuryoflives.org/biographies/view/Tenth-Karmapa/TBRC_p1382"
+  - "https://treasuryoflives.org/bo/biographies/view/Sonam-Chopel/P4436"
+  - "https://kagyuoffice.org/joint-statement-of-his-holiness-ogyen-trinley-dorje-and-his-holiness-trinley-thaye-dorje/"
+  - "https://phayul.com/2023/12/two-karmapas-to-jointly-recognise-the-reincarnation-of-shamar-rinpoche/"
 ---
 
 # El budismo tibetano y los dalái lamas
@@ -422,6 +426,12 @@ La ficha [[tibetano|Budismo tibetano]] ofrece el estudio general de la tradició
 
 La formación de centros de [[nyingma|Nyingma]] en el siglo XVII muestra que la relación con el quinto dalái lama no debe reducirse a una oposición fija entre escuelas. Mindrolling, fundado en 1676 por Terdak Lingpa y su entorno, fue apoyado por el quinto dalái lama. Tras la destrucción asociada a la invasión dzungar, Mingyur Peldron contribuyó a su reconstrucción. En el siglo XX, la función representativa de Dudjom Rinpoche en la diáspora respondió a necesidades de preservación y no supone que Nyingma hubiese tenido una autoridad central equivalente a la institución de los dalái lamas desde su origen. [26, 27, 28]
 
+## Karma Kagyu y otras sucesiones tibetanas
+
+La sucesión de los Karmapas y la institución de los dalái lamas son líneas diferenciadas de autoridad religiosa. El periodo de consolidación del gobierno del quinto dalái lama fue contemporáneo de importantes transformaciones en la historia del décimo Karmapa, Choying Dorje. Es importante distinguir los cambios de patronazgo político de los fundamentos religiosos de las genealogías de transmisión. [29, 30]
+
+Los documentos conjuntos de 2018 y 2023 relativos a los dos reconocimientos contemporáneos del decimoséptimo Karmapa testimonian esfuerzos de diálogo en Karma Kagyu, sin que deban interpretarse como una solución definitiva ni extrapolarse a los procedimientos del dalái lama. Véase [[kagyu|Escuela kagyu]]. [31, 32]
+
 ## Fuentes
 
 1. [Rubin Museum of Himalayan Art, Project Himalayan Art, Tibetan Buddhism](https://rubinmuseum.org/projecthimalayanart/glossary/tibetan-buddhism/).
@@ -452,3 +462,7 @@ La formación de centros de [[nyingma|Nyingma]] en el siglo XVII muestra que la 
 26. [The Treasury of Lives, Mindroling](https://treasuryoflives.org/institution/Mindroling).
 27. [The Treasury of Lives, Mingyur Peldron](https://treasuryoflives.org/biographies/view/Mingyur-Peldron/9394).
 28. [The Treasury of Lives, Dudjom Rinpoche Jigdrel Yeshe Dorje](https://treasuryoflives.org/biographies/view/Dudjom-Rinpoche/TBRC_P736).
+29. [Irmgard Mengele, The Treasury of Lives, tenth Karmapa Choying Dorje](https://treasuryoflives.org/biographies/view/Tenth-Karmapa/TBRC_p1382).
+30. [The Treasury of Lives, Sonam Chopel, contexto de la fundación de Bután y conflicto de Tsang](https://treasuryoflives.org/bo/biographies/view/Sonam-Chopel/P4436).
+31. [Joint Statement of Ogyen Trinley Dorje and Trinley Thaye Dorje, octubre de 2018 (fuente institucional)](https://kagyuoffice.org/joint-statement-of-his-holiness-ogyen-trinley-dorje-and-his-holiness-trinley-thaye-dorje/).
+32. [Phayul, acuerdo sobre el reconocimiento de Shamar Rinpoche, 5 diciembre de 2023](https://phayul.com/2023/12/two-karmapas-to-jointly-recognise-the-reincarnation-of-shamar-rinpoche/).

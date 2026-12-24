@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 11587
+palabras: 11675
 fuentes:
   - "https://fid4sa-repository.ub.uni-heidelberg.de/110/1/VedicCanon_1997.pdf"
   - "https://vedicheritage.gov.in/introduction/"
@@ -752,6 +752,12 @@ fuentes:
   - "https://treasuryoflives.org/bo/foundations/view/8"
   - "https://academic.oup.com/reference/62340/reference-article-abstract/571451591"
   - "https://texts.mandala.library.virginia.edu/book_pubreader/39491"
+  - "https://academic.oup.com/reference/62340/reference-article-abstract/554137742"
+  - "https://treasuryoflives.org/en/tradition/Shangpa-Kagyu"
+  - "https://wisdomexperience.org/product/mahamudra/?attribute_pa_format=ebook&variation_id=36458"
+  - "https://treasuryoflives.org/bo/biographies/view/Jamgon-Kongtrul/P264"
+  - "https://www.himalayanart.org/search/set.cfm?setID=12250"
+  - "https://www.kagyumonlam.org/index.php?Itemid=113&id=180&lang=en&option=com_content&view=article"
 ---
 
 # Glosario general
@@ -1776,6 +1782,12 @@ Qigong designa un conjunto diverso de prácticas de movimiento, respiración y a
 
 **Nyingma:** antigua tradición tibetana de traducción. **Sarma:** tradiciones de nuevas traducciones. **Kama:** enseñanzas de transmisión continuada. **Terma:** tesoro religioso revelado. **Tertón:** revelador de tesoros. **Nyingma Gyubum:** colección de tantras antiguos. **Dzogchen o Atiyoga:** Gran Perfección, con series y ciclos diferenciados. **Rigpa:** conocimiento en sentido especializado en determinadas exposiciones de Dzogchen. **Ngagpa:** especialista de mantra, no necesariamente ordenado como monje. **Nyingthig:** esencia del corazón. Véase [[nyingma|Escuela nyingma]]. [730, 731, 732, 733]
 
+## Vocabulario de Kagyu y rimé
+
+**Kagyu:** familia de tradiciones de transmisión tibetanas; en sentido amplio comprende genealogías distintas como Marpa Kagyu y Shangpa. **Mahāmudrā:** Gran Sello, nombre de presentaciones contemplativas relevantes en Kagyu, no emblema gráfico. **Seis dharmas de Nāropa:** conjunto de enseñanzas tántricas con clasificaciones variables, no seis ejercicios genéricos. [734, 735, 736]
+
+**Rimé (ris med):** orientación no sectaria vinculada a la preservación de enseñanzas de procedencias distintas. **Damngak Dzö:** colección de instrucciones de Kongtrul organizada en torno a diversas genealogías. **Monlam:** reunión o práctica de plegarias de aspiración. Véanse [[rime|Movimiento rimé]] y [[kagyu|Escuela kagyu]]. [737, 738, 739]
+
 ## Fuentes
 
 - Relitree. [Guía para agentes y colaboradores](https://github.com/AlejandroPico/Relitree/blob/main/agentes.md).
@@ -2606,3 +2618,9 @@ Qigong designa un conjunto diverso de prácticas de movimiento, respiración y a
 731. [The Treasury of Lives, The Teachings of the Nyingma Tradition (exposición doctrinal tradicional)](https://treasuryoflives.org/bo/foundations/view/8).
 732. [Oxford Bibliographies, Dzogchen (rDzogs chen)](https://academic.oup.com/reference/62340/reference-article-abstract/571451591).
 733. [University of Virginia, Mandala, Nyingma Gyubum](https://texts.mandala.library.virginia.edu/book_pubreader/39491).
+734. [Oxford Bibliographies, Kagyu](https://academic.oup.com/reference/62340/reference-article-abstract/554137742).
+735. [The Treasury of Lives, Shangpa Kagyu](https://treasuryoflives.org/en/tradition/Shangpa-Kagyu).
+736. [Dakpo Tashi Namgyal, Mahāmudrā: The Moonlight—Quintessence of Mind and Meditation (Wisdom Publications)](https://wisdomexperience.org/product/mahamudra/?attribute_pa_format=ebook&variation_id=36458).
+737. [The Treasury of Lives, Jamgon Kongtrul Lodro Taye](https://treasuryoflives.org/bo/biographies/view/Jamgon-Kongtrul/P264).
+738. [Himalayan Art Resources, Dam Ngag Dzo Summary](https://www.himalayanart.org/search/set.cfm?setID=12250).
+739. [Kagyu Monlam, historia y descripción oficial del encuentro (fuente institucional)](https://www.kagyumonlam.org/index.php?Itemid=113&id=180&lang=en&option=com_content&view=article).

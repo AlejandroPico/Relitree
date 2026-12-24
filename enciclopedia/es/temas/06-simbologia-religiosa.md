@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 11609
+palabras: 11700
 fuentes:
   - "https://academic.oup.com/book/50014/chapter-abstract/422709244"
   - "https://gretil.sub.uni-goettingen.de/gretil.htm"
@@ -644,6 +644,10 @@ fuentes:
   - "https://rubinmuseum.org/projecthimalayanart/essays/padmasambhava-and-his-manifestations/"
   - "https://rubinmuseum.org/projecthimalayanart/essays/ritual-dance-mask-of-guru-dorje-drolo/"
   - "https://treasuryoflives.org/bo/foundations/view/8"
+  - "https://rubinmuseum.org/collection/f1997-32-2/enlarge/altviews/2189/"
+  - "https://rubinmuseum.org/projecthimalayanart/essays/portrait-of-the-ninth-karmapa/"
+  - "https://rubinmuseum.org/collection/c2002-8-4/"
+  - "https://treasuryoflives.org/bo/biographies/view/Jamgon-Kongtrul/P264"
 ---
 
 # Simbología religiosa comparada
@@ -1526,6 +1530,12 @@ En [[zhenyan|Zhenyan]] se relacionan los materiales de Mahāvairocana y del rein
 
 En [[nyingma|Nyingma]], la iconografía de Guru Rinpoche y sus ocho manifestaciones relaciona biografías devocionales, liturgias, pinturas y danzas. La pareja de figuras primordiales Samantabhadra y Samantabhadrī debe distinguirse del bodhisattva mahayana homónimo. Los vajras, campanas, mandalas y signos auspiciosos se utilizan también en otras escuelas; el color de un sombrero ritual no basta para atribuir un objeto a Nyingma. Los catálogos del Rubin Museum documentan representaciones y máscaras concretas, no un emblema jurídico universal de la escuela. [630, 631, 632]
 
+## Insignias de linaje en el budismo tibetano
+
+La Corona Negra es una insignia asociada a la sucesión del Karmapa en Karma Kagyu, no un distintivo de todas las ramas de la [[kagyu|Escuela kagyu]]. Los estudios y catálogos de arte sobre retratos del Karmapa y Mahākāla muestran que una representación requiere identificar sus atributos, procedencia y contexto ritual. El vajra, la campana y los mandalas pertenecen a ambientes vajrayana más amplios. [633, 634, 635]
+
+El [[rime|Movimiento rimé]] reúne genealogías de enseñanza sin establecer un símbolo ritual obligatorio común. Los signos editoriales del árbol no deben interpretarse como emblemas oficiales de ese movimiento. [636]
+
 ## Fuentes
 
 - The Metropolitan Museum of Art. [The Art of South and Southeast Asia: A Resource for Educators](https://resources.metmuseum.org/resources/metpublications/pdf/The_Art_of_South_and_Southeast_Asia_A_Resource_for_Educators.pdf). Apartados de iconografía budista.
@@ -2242,3 +2252,7 @@ En [[nyingma|Nyingma]], la iconografía de Guru Rinpoche y sus ocho manifestacio
 630. [Rubin Museum, Padmasambhava and His Manifestations](https://rubinmuseum.org/projecthimalayanart/essays/padmasambhava-and-his-manifestations/).
 631. [Rubin Museum, Ritual Dance Mask of Guru Dorje Drolo](https://rubinmuseum.org/projecthimalayanart/essays/ritual-dance-mask-of-guru-dorje-drolo/).
 632. [The Treasury of Lives, The Teachings of the Nyingma Tradition (exposición doctrinal tradicional)](https://treasuryoflives.org/bo/foundations/view/8).
+633. [Rubin Museum, Karmapa with his Footprints](https://rubinmuseum.org/collection/f1997-32-2/enlarge/altviews/2189/).
+634. [Rubin Museum, Portrait of the Ninth Karmapa](https://rubinmuseum.org/projecthimalayanart/essays/portrait-of-the-ninth-karmapa/).
+635. [Rubin Museum, Black Cloak Mahakala](https://rubinmuseum.org/collection/c2002-8-4/).
+636. [The Treasury of Lives, Jamgon Kongtrul Lodro Taye](https://treasuryoflives.org/bo/biographies/view/Jamgon-Kongtrul/P264).

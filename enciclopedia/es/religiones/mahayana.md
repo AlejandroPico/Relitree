@@ -1,7 +1,7 @@
 ---
 estado: completo
 fase: E45
-palabras: 11687
+palabras: 11798
 ficha_resumen: {"Ámbito":"India histórica, Asia oriental, Himalaya y redes internacionales","Cronología":"Documentación desde los primeros siglos de nuestra era","Tipo":"Familia de tradiciones budistas","Ideal":"Camino del bodhisattva y aspiración a la budeidad","Textos":"Sutras mahayana, tratados y comentarios","Filosofías":"Madhyamaka, Yogācāra y desarrollos regionales","Demografía":"Sin recuento universal desglosado por escuela"}
 fuentes:
   - "https://doi.org/10.1093/obo/9780195393521-0145"
@@ -82,6 +82,10 @@ fuentes:
   - "https://plato.stanford.edu/entries/tsongkhapa/"
   - "https://treasuryoflives.org/bo/foundations/view/8"
   - "https://treasuryoflives.org/biographies/view/Mipham-Gyatso/TBRC_P252"
+  - "https://treasuryoflives.org/biographies/view/Gampopa-Sonam-Rinchen/P1844"
+  - "https://wisdomexperience.org/product/mahamudra/?attribute_pa_format=ebook&variation_id=36458"
+  - "https://treasuryoflives.org/bo/biographies/view/Jamgon-Kongtrul/P264"
+  - "https://treasuryoflives.org/biographies/view/Jamyang-Khyentse-Wangpo/P258"
 ---
 # Budismo mahayana
 
@@ -584,6 +588,12 @@ El [[tibetano|budismo tibetano]] conserva traducciones de una amplia literatura 
 
 La clasificación de nueve vehículos de [[nyingma|Nyingma]] articula tres vehículos no tántricos, incluido el de los bodhisattvas, con tres clases externas y tres internas de tantra. Las enseñanzas de Gran Perfección no sustituyen por sí mismas la conducta, la compasión y el estudio de la vacuidad. La producción intelectual de Mipham ilustra la importancia del debate filosófico mahayana y su relación con el pensamiento contemplativo Nyingma. Debe distinguirse la jerarquía propia de una doxografía de una clasificación universal de todas las escuelas. [77, 78]
 
+## El camino del bodhisattva en Kagyu y las redes rimé
+
+En las tradiciones kagyu, la integración de las enseñanzas recibidas por Gampopa con su formación kadam permite estudiar la continuidad entre la vía gradual mahayana y los sistemas de contemplación vajrayana. La bodichita, la ética y la comprensión de la vacuidad no quedan eliminadas por el lenguaje de realización directa del Gran Sello. La literatura de instrucción presenta estas relaciones de diferentes maneras, sin que deban entenderse como una doctrina idéntica en cada linaje. [79, 80]
+
+Las iniciativas de preservación rimé ponen de manifiesto la circulación de la literatura y la instrucción mahayana por redes intertradicionales, sin una nueva profesión de fe que sustituya a sus genealogías. Véanse [[kagyu|Escuela kagyu]] y [[rime|Movimiento rimé]]. [81, 82]
+
 ## Fuentes
 
 1. [David Drewes, Early Mahayana, Oxford Bibliographies in Buddhism](https://doi.org/10.1093/obo/9780195393521-0145).
@@ -718,3 +728,7 @@ La clasificación de nueve vehículos de [[nyingma|Nyingma]] articula tres vehí
 76. [Stanford Encyclopedia of Philosophy, Tsongkhapa](https://plato.stanford.edu/entries/tsongkhapa/).
 77. [The Treasury of Lives, The Teachings of the Nyingma Tradition (exposición doctrinal tradicional)](https://treasuryoflives.org/bo/foundations/view/8).
 78. [Douglas Duckworth, The Treasury of Lives, Mipam Gyatso](https://treasuryoflives.org/biographies/view/Mipham-Gyatso/TBRC_P252).
+79. [The Treasury of Lives, Gampopa Sonam Rinchen](https://treasuryoflives.org/biographies/view/Gampopa-Sonam-Rinchen/P1844).
+80. [Dakpo Tashi Namgyal, Mahāmudrā: The Moonlight—Quintessence of Mind and Meditation (Wisdom Publications)](https://wisdomexperience.org/product/mahamudra/?attribute_pa_format=ebook&variation_id=36458).
+81. [The Treasury of Lives, Jamgon Kongtrul Lodro Taye](https://treasuryoflives.org/bo/biographies/view/Jamgon-Kongtrul/P264).
+82. [The Treasury of Lives, Jamyang Khyentse Wangpo](https://treasuryoflives.org/biographies/view/Jamyang-Khyentse-Wangpo/P258).

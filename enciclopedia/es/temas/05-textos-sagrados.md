@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 12229
+palabras: 12335
 fuentes:
   - "https://obnb.uk/p16707532-the-rigveda-the-earliest-religious-poetry-of-india"
   - "https://fid4sa-repository.ub.uni-heidelberg.de/110/1/VedicCanon_1997.pdf"
@@ -699,6 +699,11 @@ fuentes:
   - "https://scholar.84000.co/article/old-tantras-kangyur-section"
   - "https://www.bdrc.io/blog/2014/03/12/the-nyingma-kama-collections/"
   - "https://academic.oup.com/book/50280"
+  - "https://encyclopediaofbuddhism.org/wiki/Five_Treasuries"
+  - "https://www.himalayanart.org/search/set.cfm?setID=12250"
+  - "https://rubinmuseum.org/projecthimalayanart/essays/earliest-extant-printed-edition-of-milarepas-life-story/"
+  - "https://treasuryoflives.org/biographies/view/Gampopa-Sonam-Rinchen/P1844"
+  - "https://wisdomexperience.org/product/mahamudra/?attribute_pa_format=ebook&variation_id=36458"
 ---
 
 # Textos sagrados del mundo comparados
@@ -1615,6 +1620,12 @@ En [[tibetano|Budismo tibetano]] el Kangyur reúne escrituras reconocidas como e
 
 [[nyingma|Nyingma]] distingue la transmisión de las enseñanzas antiguas (Kama), la revelación de tesoros (terma) y otros modos de recepción como las visiones puras. El Nyingma Gyubum reúne tantras que no aparecen en su totalidad en el Kangyur; algunas traducciones antiguas sí figuran en las colecciones comunes. El Longchen Nyingthig, asociado a Jigme Lingpa, es un ciclo revelado de finales del siglo XVIII, no una edición del canon imperial. El Bar do thos grol pertenece a un conjunto de textos asociados a Karma Lingpa; su denominación occidental no representa toda la literatura funeraria tibetana. [682, 683, 684, 685, 686]
 
+## Colecciones intertradicionales y literatura kagyu
+
+La compilación de los Cinco Tesoros de Jamgon Kongtrul ilustra que un repertorio de instrucciones puede abarcar linajes diferentes sin convertirlos en un único canon. El Damngak Dzö reúne tradiciones de práctica; el Rinchen Terdzö conserva ciclos de revelaciones; el Kagyu Ngak Dzö responde a un ámbito tántrico más específico. El [[rime|Movimiento rimé]] no produjo un canon propio obligatorio. [687, 688]
+
+En la [[kagyu|Escuela kagyu]], los relatos y cantos de Milarepa, las exposiciones del camino de Gampopa y los tratados de Mahāmudrā representan géneros diferenciados. La edición impresa de una biografía es una fuente para la historia de su recepción, no testimonio contemporáneo de todos los episodios narrados. [689, 690, 691]
+
 ## Fuentes
 
 - UNESCO. [Tradition of Vedic chanting](https://ich.unesco.org/en/RL/vedic-chanting-00062).
@@ -2388,3 +2399,8 @@ En [[tibetano|Budismo tibetano]] el Kangyur reúne escrituras reconocidas como e
 684. [84000, Scholar's Room: Old Tantras, Kangyur section](https://scholar.84000.co/article/old-tantras-kangyur-section).
 685. [Buddhist Digital Resource Center, The Nyingma Kama Collections](https://www.bdrc.io/blog/2014/03/12/the-nyingma-kama-collections/).
 686. [Bryan J. Cuevas, The Hidden History of The Tibetan Book of the Dead (Oxford University Press)](https://academic.oup.com/book/50280).
+687. [Encyclopedia of Buddhism, Five Treasuries (con remisión al Princeton Dictionary of Buddhism)](https://encyclopediaofbuddhism.org/wiki/Five_Treasuries).
+688. [Himalayan Art Resources, Dam Ngag Dzo Summary](https://www.himalayanart.org/search/set.cfm?setID=12250).
+689. [Rubin Museum, Earliest Extant Printed Edition of Milarepa’s Life Story](https://rubinmuseum.org/projecthimalayanart/essays/earliest-extant-printed-edition-of-milarepas-life-story/).
+690. [The Treasury of Lives, Gampopa Sonam Rinchen](https://treasuryoflives.org/biographies/view/Gampopa-Sonam-Rinchen/P1844).
+691. [Dakpo Tashi Namgyal, Mahāmudrā: The Moonlight—Quintessence of Mind and Meditation (Wisdom Publications)](https://wisdomexperience.org/product/mahamudra/?attribute_pa_format=ebook&variation_id=36458).

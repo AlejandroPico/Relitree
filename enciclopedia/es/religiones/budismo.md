@@ -1,7 +1,7 @@
 ---
 estado: completo
 fase: E42
-palabras: 19595
+palabras: 19711
 titulo_indice: Budismo
 ficha_resumen: {"Cronología":"Desde aproximadamente 450 a. C.; actividad de Gautama","Origen":"Norte del subcontinente indio; medio shramánico","Enseñanzas":"Cuatro nobles verdades, sendero óctuple, karma, no-yo y liberación","Textos":"Canon pali, colecciones chinas y tibetanas, sutras y tratados","Tradiciones":"Theravada, mahayana y vajrayana; linajes y escuelas diversos","Comunidades":"Sangha monástica y laica; redes internacionales","Población":"324 millones de afiliados estimados en 2020 (Pew, 2025)"}
 fuentes:
@@ -164,6 +164,12 @@ fuentes:
   - "https://treasuryoflives.org/biographies/view/Longchenpa-Drime-Ozer/P1583"
   - "https://texts.mandala.library.virginia.edu/book_pubreader/39491"
   - "https://www.himalayanart.org/news/post.cfm?postID=328"
+  - "https://academic.oup.com/reference/62340/reference-article-abstract/554137742"
+  - "https://treasuryoflives.org/zh/foundations/view/5"
+  - "https://treasuryoflives.org/en/tradition/Shangpa-Kagyu"
+  - "https://treasuryoflives.org/bo/biographies/view/Jamgon-Kongtrul/P264"
+  - "https://treasuryoflives.org/biographies/view/Jamyang-Khyentse-Wangpo/P258"
+  - "https://treasuryoflives.org/biographies/view/Chokgyur-Lingpa/8181"
 ---
 
 # Budismo
@@ -972,6 +978,12 @@ El [[zhenyan|budismo esotérico chino]] del siglo VIII se desarrolló en redes d
 
 [[nyingma|La escuela nyingma]] vincula sus genealogías a las traducciones imperiales y a la figura de Padmasambhava. Su identidad diferenciada se consolidó de manera posterior frente a las nuevas traducciones. Las tradiciones de Kama y terma, la actividad de los reveladores, la recopilación del Nyingma Gyubum y los escritos de Longchenpa y otros maestros muestran una continuidad dinámica y no una organización inmutable desde el siglo VIII. Sus redes de grandes sedes, especialistas seglares y monasterios de la diáspora ilustran también la diversidad institucional del budismo tibetano. [155, 156, 157, 158, 159]
 
+## Transmisiones kagyu y preservación no sectaria
+
+Dentro del ámbito tibetano, las tradiciones kagyu relacionan la segunda difusión budista con la transmisión de Marpa, Milarepa y Gampopa. De la actividad de Gampopa y sus sucesores surgieron diferentes ramas; la línea Shangpa tiene una genealogía diferenciada. La importancia de Mahāmudrā y los sistemas de Nāropa se combina con la ética, el estudio de la vía mahayana y el desarrollo de instituciones. [160, 161, 162]
+
+La cooperación de Kongtrul, Khyentse Wangpo y Chokgyur Lingpa en el siglo XIX puso de relieve que la preservación de repertorios no exige la eliminación de las diferencias entre escuelas. Rimé designa esa orientación y no una quinta escuela tibetana. Las relaciones históricas y doctrinales se desarrollan en [[rime|Movimiento rimé]] y [[kagyu|Escuela kagyu]]. [163, 164, 165]
+
 ## Fuentes
 
 1. [Rupert Gethin, The Foundations of Buddhism (Oxford, 1998), referencia bibliográfica Stanford](https://buddhiststudies.stanford.edu/book-3).
@@ -1197,3 +1209,9 @@ El [[zhenyan|budismo esotérico chino]] del siglo VIII se desarrolló en redes d
 157. [The Treasury of Lives, Longchenpa](https://treasuryoflives.org/biographies/view/Longchenpa-Drime-Ozer/P1583).
 158. [University of Virginia, Mandala, Nyingma Gyubum](https://texts.mandala.library.virginia.edu/book_pubreader/39491).
 159. [Himalayan Art Resources, Six Mother Monasteries of the Nyingma Tradition](https://www.himalayanart.org/news/post.cfm?postID=328).
+160. [Oxford Bibliographies, Kagyu](https://academic.oup.com/reference/62340/reference-article-abstract/554137742).
+161. [The Treasury of Lives, Outline of the Kagyu Traditions](https://treasuryoflives.org/zh/foundations/view/5).
+162. [The Treasury of Lives, Shangpa Kagyu](https://treasuryoflives.org/en/tradition/Shangpa-Kagyu).
+163. [The Treasury of Lives, Jamgon Kongtrul Lodro Taye](https://treasuryoflives.org/bo/biographies/view/Jamgon-Kongtrul/P264).
+164. [The Treasury of Lives, Jamyang Khyentse Wangpo](https://treasuryoflives.org/biographies/view/Jamyang-Khyentse-Wangpo/P258).
+165. [The Treasury of Lives, Chokgyur Lingpa](https://treasuryoflives.org/biographies/view/Chokgyur-Lingpa/8181).

@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 11353
+palabras: 11453
 fuentes:
   - "https://www.pewresearch.org/religion/2025/06/09/hindu-population-change/"
   - "https://pluralism.org/hinduism"
@@ -645,6 +645,12 @@ fuentes:
   - "https://treasuryoflives.org/biographies/view/Pema-Lingpa/TBRC_p1693"
   - "https://shechen.org/spiritual-development/monasteries/shechen-tennyi-dargyeling-monastery-kathmandu-nepal/"
   - "https://treasuryoflives.org/en/institution/Nyingma-Institute"
+  - "https://treasuryoflives.org/es/tradition/Karma-Kagyu"
+  - "https://academic.oup.com/reference/62340/reference-article-abstract/554134065?login=false"
+  - "https://treasuryoflives.org/tradition/Drukpa-Kagyu"
+  - "https://treasuryoflives.org/biographies/view/kalu-rinpoche"
+  - "https://treasuryoflives.org/bo/biographies/view/Jamgon-Kongtrul/P264"
+  - "https://treasuryoflives.org/biographies/view/Jamyang-Khyentse-Wangpo/P258"
 ---
 
 # Mapa religioso actual: demografía y tendencias
@@ -1509,6 +1515,12 @@ La corriente [[yogachara|Yogachara]] se sistematiza en la India y se transmite m
 
 Las seis grandes sedes históricas de [[nyingma|Nyingma]] incluyen Kathok, Dorje Drak, Palyul, Mindrolling, Dzogchen y Shechen en Tíbet central y Kham. Su fundación corresponde a varios siglos, no a una organización imperial única. En Bután existen fuertes tradiciones asociadas a Pema Lingpa. La refundación de Shechen en Nepal y el instituto Nyingma de Berkeley (1972) documentan modalidades distintas de expansión. Las redes de monasterios, asociaciones y linajes no constituyen un censo de adherentes: no se añade una cifra global separada ni se duplican los totales del budismo tibetano. [625, 626, 627, 628]
 
+## Kagyu y rimé: redes sin un censo agregado
+
+La distribución histórica de la [[kagyu|Escuela kagyu]] comprende ramas y redes diferentes, entre ellas Karma Kagyu, Drikung y Drukpa, esta última con una trayectoria especialmente importante en Bután. La reorganización de Karma Kagyu desde Rumtek tras la salida del decimosexto Karmapa y la actividad de maestros como Kalu Rinpoche favorecieron nuevas sedes de estudio y retiro. No existe aquí una estimación mundial homogénea por rama. [629, 630, 631, 632]
+
+El [[rime|Movimiento rimé]] expresa relaciones de preservación y cooperación entre transmisiones; no representa otra población religiosa que deba sumarse a Kagyu, Nyingma o Sakya. Las listas de monasterios o centros no son recuentos de individuos. [633, 634]
+
 ## Fuentes
 
 - Conrad Hackett y colaboradores. [How the Global Religious Landscape Changed From 2010 to 2020](https://www.pewresearch.org/religion/2025/06/09/how-the-global-religious-landscape-changed-from-2010-to-2020/). Pew Research Center, 2025.
@@ -2199,3 +2211,9 @@ Las seis grandes sedes históricas de [[nyingma|Nyingma]] incluyen Kathok, Dorje
 626. [The Treasury of Lives, Pema Lingpa](https://treasuryoflives.org/biographies/view/Pema-Lingpa/TBRC_p1693).
 627. [Shechen, Shechen Tennyi Dargyeling Monastery, Nepal (fuente institucional)](https://shechen.org/spiritual-development/monasteries/shechen-tennyi-dargyeling-monastery-kathmandu-nepal/).
 628. [The Treasury of Lives, Nyingma Institute, Berkeley](https://treasuryoflives.org/en/institution/Nyingma-Institute).
+629. [The Treasury of Lives, Karma Kagyu](https://treasuryoflives.org/es/tradition/Karma-Kagyu).
+630. [Oxford Bibliographies, Drigung Kagyu](https://academic.oup.com/reference/62340/reference-article-abstract/554134065?login=false).
+631. [The Treasury of Lives, Drukpa Kagyu](https://treasuryoflives.org/tradition/Drukpa-Kagyu).
+632. [The Treasury of Lives, Kalu Rinpoche](https://treasuryoflives.org/biographies/view/kalu-rinpoche).
+633. [The Treasury of Lives, Jamgon Kongtrul Lodro Taye](https://treasuryoflives.org/bo/biographies/view/Jamgon-Kongtrul/P264).
+634. [The Treasury of Lives, Jamyang Khyentse Wangpo](https://treasuryoflives.org/biographies/view/Jamyang-Khyentse-Wangpo/P258).

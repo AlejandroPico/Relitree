@@ -1,5 +1,9 @@
 # Relitree
 
+**Versión 1.8.139**
+
+E48.2a–b completa Movimiento rimé con 11.237 palabras de cuerpo, 14 figuras (4 reproducciones acreditadas reutilizadas, 1 esquema reutilizado y 9 originales nuevos) y 36 referencias, y Escuela kagyu con 11.972 palabras de cuerpo, 16 figuras (4 reproducciones acreditadas reutilizadas, 1 esquema reutilizado y 11 originales nuevos) y 43 referencias. Rimé: contexto de Derge, Kongtrul, Khyentse Wangpo, Chokgyur Lingpa, Cinco Tesoros, ocho corrientes de práctica, siete transmisiones, continuidad y preservación; no es una quinta escuela. Kagyu: Marpa, Milarepa, Gampopa, cuatro ramas anteriores y ocho posteriores, Shangpa, Karmapas, Drikung, Drukpa, Mahāmudrā, seis dharmas, liturgia, iconografía, Bután y diáspora; los reconocimientos rivales del decimoséptimo Karmapa se documentan sin declarar resuelta la controversia. Sin estimaciones demográficas agregadas. Actualización acumulativa de E01 (05–10), Budismo, Mahayana, Vajrayana, Budismo tibetano, Nyingma y el estudio de los dalái lamas. E48: cuatro de siete entradas completas; quedan tres. Siguiente: Escuela sakya (E48.3a).
+
 **Versión 1.8.138**
 
 E48.1b completa Escuela nyingma con 13.262 palabras de cuerpo, 15 figuras (5 fotografías y reproducciones acreditadas reutilizadas, 3 esquemas originales reutilizados y 7 esquemas originales nuevos) y 45 referencias. Orígenes y formación de la identidad Nyingma, Padmasambhava y Yeshe Tsogyal, Nyangrel, Guru Chowang, Longchenpa, Pema Lingpa, seis grandes sedes, Jigme Lingpa, Patrul, Mipham, Kama y terma, nueve vehículos, Dzogchen, iconografía, liturgia, vida monástica y seglar, mujeres, calendario y diáspora; sin estimación demográfica global. Revisión acumulativa de E01 (05–10), Budismo, Mahayana, Vajrayana, Budismo tibetano y el estudio de los dalái lamas. E48: dos de siete entradas completas; quedan cinco. Siguiente: Movimiento rimé (E48.2a).

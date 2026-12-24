@@ -1,7 +1,7 @@
 ---
 estado: completo
 fase: E48
-palabras: 11220
+palabras: 11339
 ficha_resumen: {"Ámbito":"Tíbet, Himalaya, Asia interior y diáspora","Cronología":"Difusión imperial desde los siglos VII–IX y segunda difusión desde finales del siglo X","Tipo":"Tradiciones mahayana y vajrayana","Canon":"Kangyur y Tengyur; otros corpus de linaje","Escuelas":"Nyingma, Kagyu, Sakya, Gelug y otras transmisiones","Demografía":"Sin una cifra global comparable por tradición"}
 fuentes:
   - "https://academic.oup.com/book/626"
@@ -40,6 +40,13 @@ fuentes:
   - "https://texts.mandala.library.virginia.edu/book_pubreader/39491"
   - "https://www.himalayanart.org/news/post.cfm?postID=328"
   - "https://treasuryoflives.org/en/institution/Shechen"
+  - "https://treasuryoflives.org/zh/foundations/view/5"
+  - "https://treasuryoflives.org/incarnation/Karmapa"
+  - "https://academic.oup.com/reference/62340/reference-article-abstract/554134065?login=false"
+  - "https://treasuryoflives.org/tradition/Drukpa-Kagyu"
+  - "https://treasuryoflives.org/bo/biographies/view/Jamgon-Kongtrul/P264"
+  - "https://treasuryoflives.org/biographies/view/Jamyang-Khyentse-Wangpo/P258"
+  - "https://treasuryoflives.org/biographies/view/Chokgyur-Lingpa/8181"
 ---
 # Budismo tibetano
 
@@ -508,6 +515,12 @@ Para seguir la comparación entre tradiciones, véanse [[tema:textos-sagrados|Te
 
 La ficha [[nyingma|Escuela nyingma]] desarrolla la identidad histórica de las antiguas traducciones, las figuras de Padmasambhava, Yeshe Tsogyal, Longchenpa y Jigme Lingpa, la tradición de los tesoros, el Nyingma Gyubum y los nueve vehículos. Esta escuela se consolidó después de la etapa imperial que sus genealogías reconocen como su origen. Sus seis grandes sedes corresponden a épocas distintas, desde Kathok (1159) hasta Shechen (1734–1735); no constituyen una administración única de todos los linajes. La actividad de maestras, especialistas seglares y centros transnacionales demuestra la diversidad de la transmisión Nyingma. [32, 33, 34, 35, 36]
 
+## Kagyu y rimé: diversidad de genealogías tibetanas
+
+La expresión Kagyu incluye ramas como Karma, Drikung y Drukpa, junto a genealogías diferenciadas como Shangpa. La clasificación de cuatro ramas anteriores y ocho posteriores se relaciona con la sucesión de discípulos de Gampopa y Pakmodrupa; no abarca todas las líneas de instrucción. La historia de los Karmapas, las instituciones Drukpa y las redes Drikung exige distinguirlas en el estudio de la evolución regional. [37, 38, 39, 40]
+
+El movimiento rimé se formó en redes del este tibetano y se relaciona principalmente con Kongtrul, Khyentse Wangpo y Chokgyur Lingpa. Sus Cinco Tesoros y otros proyectos de colecciones permiten documentar esfuerzos concretos de preservación. No constituye una quinta escuela independiente ni una población que se pueda contabilizar aparte. Véanse [[kagyu|Escuela kagyu]] y [[rime|Movimiento rimé]]. [41, 42, 43]
+
 ## Fuentes
 
 1. [Matthew T. Kapstein, Tibetan Buddhism: A Very Short Introduction (Oxford University Press)](https://academic.oup.com/book/626).
@@ -546,3 +559,10 @@ La ficha [[nyingma|Escuela nyingma]] desarrolla la identidad histórica de las a
 34. [University of Virginia, Mandala, Nyingma Gyubum](https://texts.mandala.library.virginia.edu/book_pubreader/39491).
 35. [Himalayan Art Resources, Six Mother Monasteries of the Nyingma Tradition](https://www.himalayanart.org/news/post.cfm?postID=328).
 36. [The Treasury of Lives, Shechen](https://treasuryoflives.org/en/institution/Shechen).
+37. [The Treasury of Lives, Outline of the Kagyu Traditions](https://treasuryoflives.org/zh/foundations/view/5).
+38. [The Treasury of Lives, Karmapa, sucesión y biografías](https://treasuryoflives.org/incarnation/Karmapa).
+39. [Oxford Bibliographies, Drigung Kagyu](https://academic.oup.com/reference/62340/reference-article-abstract/554134065?login=false).
+40. [The Treasury of Lives, Drukpa Kagyu](https://treasuryoflives.org/tradition/Drukpa-Kagyu).
+41. [The Treasury of Lives, Jamgon Kongtrul Lodro Taye](https://treasuryoflives.org/bo/biographies/view/Jamgon-Kongtrul/P264).
+42. [The Treasury of Lives, Jamyang Khyentse Wangpo](https://treasuryoflives.org/biographies/view/Jamyang-Khyentse-Wangpo/P258).
+43. [The Treasury of Lives, Chokgyur Lingpa](https://treasuryoflives.org/biographies/view/Chokgyur-Lingpa/8181).
