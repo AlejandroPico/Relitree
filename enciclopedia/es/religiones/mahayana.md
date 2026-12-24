@@ -1,7 +1,7 @@
 ---
 estado: completo
 fase: E45
-palabras: 11798
+palabras: 11931
 ficha_resumen: {"Ámbito":"India histórica, Asia oriental, Himalaya y redes internacionales","Cronología":"Documentación desde los primeros siglos de nuestra era","Tipo":"Familia de tradiciones budistas","Ideal":"Camino del bodhisattva y aspiración a la budeidad","Textos":"Sutras mahayana, tratados y comentarios","Filosofías":"Madhyamaka, Yogācāra y desarrollos regionales","Demografía":"Sin recuento universal desglosado por escuela"}
 fuentes:
   - "https://doi.org/10.1093/obo/9780195393521-0145"
@@ -86,6 +86,11 @@ fuentes:
   - "https://wisdomexperience.org/product/mahamudra/?attribute_pa_format=ebook&variation_id=36458"
   - "https://treasuryoflives.org/bo/biographies/view/Jamgon-Kongtrul/P264"
   - "https://treasuryoflives.org/biographies/view/Jamyang-Khyentse-Wangpo/P258"
+  - "https://www.lotsawahouse.org/es/topics/parting-from-four-attachments/"
+  - "https://plato.stanford.edu/entries/gorampa/"
+  - "https://treasuryoflives.org/incarnation/Jebtsundampa"
+  - "https://soas-repository.worktribe.com/output/411946/indigenous-efforts-and-dimensions-of-mongolian-buddhism-exemplified-by-the-mergen-tradition"
+  - "https://tnp.org/geshema-degree/"
 ---
 # Budismo mahayana
 
@@ -594,6 +599,12 @@ En las tradiciones kagyu, la integración de las enseñanzas recibidas por Gampo
 
 Las iniciativas de preservación rimé ponen de manifiesto la circulación de la literatura y la instrucción mahayana por redes intertradicionales, sin una nueva profesión de fe que sustituya a sus genealogías. Véanse [[kagyu|Escuela kagyu]] y [[rime|Movimiento rimé]]. [81, 82]
 
+## Mahayana en Sakya, Gelug y Mongolia
+
+[[sakya|Sakya]] y [[gelug|Gelug]] pertenecen al entorno tibetano en que se integran el ideal del bodhisattva, el análisis filosófico y los sistemas de práctica Vajrayana. Los cuatro apegos Sakya examinan, entre otros aspectos, la adhesión exclusiva al propio beneficio, mientras que el Lamrim de Tsongkhapa distingue varios alcances de motivación y enfatiza la bodhicitta en el mayor. Los sistemas de interpretación madhyamaka de Gorampa y Tsongkhapa presentan diferencias filosóficas dentro del marco compartido. [76, 83, 84]
+
+En el [[budismo-mongol|budismo mongol]] el predominio Gelug desde la edad moderna coexiste con la historia de otras transmisiones. La línea Jebtsundampa se relaciona con Jonang y Gelug, mientras la producción litúrgica en mongol de Mergen demuestra la adaptación cultural de repertorios mahayana. El desarrollo del grado Geshema y la educación monástica de mujeres constituye asimismo un ámbito de transformación institucional contemporánea. [85, 86, 87]
+
 ## Fuentes
 
 1. [David Drewes, Early Mahayana, Oxford Bibliographies in Buddhism](https://doi.org/10.1093/obo/9780195393521-0145).
@@ -732,3 +743,8 @@ Las iniciativas de preservación rimé ponen de manifiesto la circulación de la
 80. [Dakpo Tashi Namgyal, Mahāmudrā: The Moonlight—Quintessence of Mind and Meditation (Wisdom Publications)](https://wisdomexperience.org/product/mahamudra/?attribute_pa_format=ebook&variation_id=36458).
 81. [The Treasury of Lives, Jamgon Kongtrul Lodro Taye](https://treasuryoflives.org/bo/biographies/view/Jamgon-Kongtrul/P264).
 82. [The Treasury of Lives, Jamyang Khyentse Wangpo](https://treasuryoflives.org/biographies/view/Jamyang-Khyentse-Wangpo/P258).
+83. [Lotsawa House, Desprenderse de los Cuatro Apegos](https://www.lotsawahouse.org/es/topics/parting-from-four-attachments/).
+84. [Stanford Encyclopedia of Philosophy, Gorampa](https://plato.stanford.edu/entries/gorampa/).
+85. [The Treasury of Lives, Jebtsundampa incarnation line](https://treasuryoflives.org/incarnation/Jebtsundampa).
+86. [SOAS, Indigenous Efforts and Dimensions of Mongolian Buddhism Exemplified by the Mergen Tradition](https://soas-repository.worktribe.com/output/411946/indigenous-efforts-and-dimensions-of-mongolian-buddhism-exemplified-by-the-mergen-tradition).
+87. [Tibetan Nuns Project, Geshema Degree](https://tnp.org/geshema-degree/).

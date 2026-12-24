@@ -1,7 +1,7 @@
 ---
 estado: completo
 fase: E48
-palabras: 11339
+palabras: 11487
 ficha_resumen: {"Ámbito":"Tíbet, Himalaya, Asia interior y diáspora","Cronología":"Difusión imperial desde los siglos VII–IX y segunda difusión desde finales del siglo X","Tipo":"Tradiciones mahayana y vajrayana","Canon":"Kangyur y Tengyur; otros corpus de linaje","Escuelas":"Nyingma, Kagyu, Sakya, Gelug y otras transmisiones","Demografía":"Sin una cifra global comparable por tradición"}
 fuentes:
   - "https://academic.oup.com/book/626"
@@ -47,6 +47,14 @@ fuentes:
   - "https://treasuryoflives.org/bo/biographies/view/Jamgon-Kongtrul/P264"
   - "https://treasuryoflives.org/biographies/view/Jamyang-Khyentse-Wangpo/P258"
   - "https://treasuryoflives.org/biographies/view/Chokgyur-Lingpa/8181"
+  - "https://treasuryoflives.org/en/tradition/Sakya"
+  - "https://rubinmuseum.org/projecthimalayanart/glossary/lamdre/"
+  - "https://treasuryoflives.org/institution/Ganden"
+  - "https://treasuryoflives.org/zh/foundations/view/12"
+  - "https://treasuryoflives.org/incarnation/Panchen-Lama"
+  - "https://academic.oup.com/reference/62340/reference-article-abstract/554132171?login=false"
+  - "https://treasuryoflives.org/institution/Erdene-Zuu"
+  - "https://treasuryoflives.org/incarnation/Jebtsundampa"
 ---
 # Budismo tibetano
 
@@ -521,6 +529,12 @@ La expresión Kagyu incluye ramas como Karma, Drikung y Drukpa, junto a genealog
 
 El movimiento rimé se formó en redes del este tibetano y se relaciona principalmente con Kongtrul, Khyentse Wangpo y Chokgyur Lingpa. Sus Cinco Tesoros y otros proyectos de colecciones permiten documentar esfuerzos concretos de preservación. No constituye una quinta escuela independiente ni una población que se pueda contabilizar aparte. Véanse [[kagyu|Escuela kagyu]] y [[rime|Movimiento rimé]]. [41, 42, 43]
 
+## Síntesis histórica de Sakya, Gelug y el mundo mongol
+
+La ampliación [[sakya|Sakya]] distingue la fundación de 1073, los cinco patriarcas, las relaciones con Godan y Kublai Kan, el Lamdre y las líneas Ngor y Tsar. La ampliación [[gelug|Gelug]] diferencia la fundación de Ganden en 1409, las cinco grandes disciplinas, el trono de Ganden y las sucesiones del dalái y el panchen lama. La numeración de este último incorpora tres predecesores retrospectivos; no se confunde con los titulares del trono de Ganden. [44, 45, 46, 47, 48]
+
+En el [[budismo-mongol|budismo mongol]] se distinguen los contactos Sakya de época Yuan, el encuentro de Altan Kan y Sönam Gyatso en 1578 y las redes khalkhas y otras de la época moderna. Erdene Zuu tuvo una adscripción inicial Sakya antes de Gelug. El linaje Jebtsundampa numerado desde Zanabazar incluye la identificación con el anterior Tāranātha y vínculos tanto Jonang como Gelug. La República de Mongolia actual es solo una parte del mundo de las poblaciones mongólicas. [49, 50, 51]
+
 ## Fuentes
 
 1. [Matthew T. Kapstein, Tibetan Buddhism: A Very Short Introduction (Oxford University Press)](https://academic.oup.com/book/626).
@@ -566,3 +580,11 @@ El movimiento rimé se formó en redes del este tibetano y se relaciona principa
 41. [The Treasury of Lives, Jamgon Kongtrul Lodro Taye](https://treasuryoflives.org/bo/biographies/view/Jamgon-Kongtrul/P264).
 42. [The Treasury of Lives, Jamyang Khyentse Wangpo](https://treasuryoflives.org/biographies/view/Jamyang-Khyentse-Wangpo/P258).
 43. [The Treasury of Lives, Chokgyur Lingpa](https://treasuryoflives.org/biographies/view/Chokgyur-Lingpa/8181).
+44. [The Treasury of Lives, Sakya](https://treasuryoflives.org/en/tradition/Sakya).
+45. [Rubin Museum, Lamdre](https://rubinmuseum.org/projecthimalayanart/glossary/lamdre/).
+46. [The Treasury of Lives, Ganden](https://treasuryoflives.org/institution/Ganden).
+47. [The Treasury of Lives, The Gelugpa Monastic Curriculum](https://treasuryoflives.org/zh/foundations/view/12).
+48. [The Treasury of Lives, Panchen Lama](https://treasuryoflives.org/incarnation/Panchen-Lama).
+49. [Vesna Wallace, Oxford Bibliographies, Buddhism in Mongolia](https://academic.oup.com/reference/62340/reference-article-abstract/554132171?login=false).
+50. [The Treasury of Lives, Erdene Zuu](https://treasuryoflives.org/institution/Erdene-Zuu).
+51. [The Treasury of Lives, Jebtsundampa incarnation line](https://treasuryoflives.org/incarnation/Jebtsundampa).

@@ -1,7 +1,7 @@
 ---
 estado: completo
 fase: E48
-palabras: 11972
+palabras: 12035
 ficha_resumen: {"Origen":"Tíbet, segunda difusión (siglos XI–XII)","Tipo":"Familia de linajes del budismo tibetano","Figuras":"Marpa, Milarepa, Gampopa, Karmapas, Khyungpo Neljor y otros","Textos":"Cantos, Ornamento precioso de la liberación, tratados del Gran Sello e instrucciones","Doctrina":"Mahāmudrā, seis dharmas de Nāropa y camino progresivo mahayana","Instituciones":"Ramas Dagpo, Karma, Drikung, Drukpa y otras; genealogía Shangpa distinta","Demografía":"Sin censo mundial homogéneo por linaje"}
 fuentes:
   - "https://academic.oup.com/reference/62340/reference-article-abstract/554137742"
@@ -47,6 +47,8 @@ fuentes:
   - "https://treasuryoflives.org/biographies/view/machik-labdron/5644"
   - "https://treasuryoflives.org/institution/Tango"
   - "https://www.kagyumonlam.org/index.php?Itemid=113&id=180&lang=en&option=com_content&view=article"
+  - "https://treasuryoflives.org/biographies/view/Ninth-Jebtsundampa-Jampel-Namdrol-Chokyi-Gyeltsen/11437"
+  - "https://treasuryoflives.org/incarnation/Jebtsundampa"
 ---
 # Escuela kagyu
 
@@ -540,6 +542,10 @@ La tradición kagyu ejemplifica la relación entre genealogías de enseñanza, e
 
 En esta cartografía las relaciones más relevantes son con el [[tibetano|Budismo tibetano]], que ofrece el marco regional, doctrinal e institucional; con el [[vajrayana|Vajrayana]], que permite situar las prácticas tántricas; con el [[mahayana|Mahayana]], del que forman parte principios de compasión y vacuidad; y con la [[nyingma|Escuela nyingma]] y el [[rime|Movimiento rimé]], para el estudio de intercambios y preservación de linajes. La comparación con la [[sakya|Escuela sakya]] y la [[gelug|Escuela gelug]] exige distinguir periodos históricos y fuentes de autoridad concretas. Esta ficha no ha transformado las ramas internas en entidades independientes del árbol; las presenta como genealogías y redes históricas y deja abierto su estudio monográfico ulterior.
 
+## Intercambios con los linajes mongoles
+
+En la trayectoria del noveno Jebtsundampa se documentan relaciones con el decimosexto Karmapa y Kalu Rinpoche. La identificación de estas relaciones de maestro y discípulo no confunde la línea de los Karmapas con la sucesión mongola ni altera la afiliación histórica Jonang y Gelug de esta última. El ejemplo permite estudiar redes de transmisión personal más allá de los límites de una escuela. [44, 45]
+
 ## Fuentes
 
 1. [Oxford Bibliographies, Kagyu](https://academic.oup.com/reference/62340/reference-article-abstract/554137742).
@@ -585,3 +591,5 @@ En esta cartografía las relaciones más relevantes son con el [[tibetano|Budism
 41. [The Treasury of Lives, Machik Labdron](https://treasuryoflives.org/biographies/view/machik-labdron/5644).
 42. [The Treasury of Lives, Tango Monastery (Bután)](https://treasuryoflives.org/institution/Tango).
 43. [Kagyu Monlam, historia y descripción oficial del encuentro (fuente institucional)](https://www.kagyumonlam.org/index.php?Itemid=113&id=180&lang=en&option=com_content&view=article).
+44. [Lkhagvademchig Jadamba, The Ninth Jebtsundampa, The Treasury of Lives](https://treasuryoflives.org/biographies/view/Ninth-Jebtsundampa-Jampel-Namdrol-Chokyi-Gyeltsen/11437).
+45. [The Treasury of Lives, Jebtsundampa incarnation line](https://treasuryoflives.org/incarnation/Jebtsundampa).

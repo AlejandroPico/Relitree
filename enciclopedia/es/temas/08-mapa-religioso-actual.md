@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 11453
+palabras: 11587
 fuentes:
   - "https://www.pewresearch.org/religion/2025/06/09/hindu-population-change/"
   - "https://pluralism.org/hinduism"
@@ -651,6 +651,11 @@ fuentes:
   - "https://treasuryoflives.org/biographies/view/kalu-rinpoche"
   - "https://treasuryoflives.org/bo/biographies/view/Jamgon-Kongtrul/P264"
   - "https://treasuryoflives.org/biographies/view/Jamyang-Khyentse-Wangpo/P258"
+  - "https://treasuryoflives.org/en/tradition/Sakya"
+  - "https://treasuryoflives.org/bo/foundations/view/11"
+  - "https://academic.oup.com/reference/62340/reference-article-abstract/554132171?login=false"
+  - "https://www.mdpi.com/2077-1444/15/10/1186"
+  - "https://www.nso.mn/uploads/Census2020_Main_report_Eng.pdf"
 ---
 
 # Mapa religioso actual: demografía y tendencias
@@ -1521,6 +1526,12 @@ La distribución histórica de la [[kagyu|Escuela kagyu]] comprende ramas y rede
 
 El [[rime|Movimiento rimé]] expresa relaciones de preservación y cooperación entre transmisiones; no representa otra población religiosa que deba sumarse a Kagyu, Nyingma o Sakya. Las listas de monasterios o centros no son recuentos de individuos. [633, 634]
 
+## Mongolia y las filiaciones históricas Sakya y Gelug
+
+Las adscripciones Sakya, Gelug y budismo mongol se solapan con las categorías tibetano, Vajrayana y Mahayana; no existen en estas fichas estimaciones globales comparables que justifiquen sumar sus fieles. La tradición mongola abarca además comunidades con trayectorias diferenciadas en Mongolia Interior, Buriatia y Kalmukia. [635, 636, 637, 638]
+
+En Mongolia, el censo 2020 de la Oficina Nacional de Estadística, páginas 62–63 del informe principal, indica que el 59,4 % de las personas de quince años y más declaraba religión; entre quienes la declaraban, el 87,1 % indicaba budismo. El producto de ambos porcentajes redondeados equivale aproximadamente al 51,7 % del grupo de quince años y más, no a una medición de toda la población ni al total mundial de budistas mongoles. El 40,6 % de ese grupo no declaraba religión. Se preserva el denominador de cada dato. [639]
+
 ## Fuentes
 
 - Conrad Hackett y colaboradores. [How the Global Religious Landscape Changed From 2010 to 2020](https://www.pewresearch.org/religion/2025/06/09/how-the-global-religious-landscape-changed-from-2010-to-2020/). Pew Research Center, 2025.
@@ -2217,3 +2228,8 @@ El [[rime|Movimiento rimé]] expresa relaciones de preservación y cooperación 
 632. [The Treasury of Lives, Kalu Rinpoche](https://treasuryoflives.org/biographies/view/kalu-rinpoche).
 633. [The Treasury of Lives, Jamgon Kongtrul Lodro Taye](https://treasuryoflives.org/bo/biographies/view/Jamgon-Kongtrul/P264).
 634. [The Treasury of Lives, Jamyang Khyentse Wangpo](https://treasuryoflives.org/biographies/view/Jamyang-Khyentse-Wangpo/P258).
+635. [The Treasury of Lives, Sakya](https://treasuryoflives.org/en/tradition/Sakya).
+636. [The Treasury of Lives, The Gelug Tradition](https://treasuryoflives.org/bo/foundations/view/11).
+637. [Vesna Wallace, Oxford Bibliographies, Buddhism in Mongolia](https://academic.oup.com/reference/62340/reference-article-abstract/554132171?login=false).
+638. [Religions, Monks, Blogs and Three Media Cases: Russian-Speaking Buddhist Communities in the Era of Social Media](https://www.mdpi.com/2077-1444/15/10/1186).
+639. [National Statistics Office of Mongolia, Population and Housing Census 2020, Main Report, pp. 62–63](https://www.nso.mn/uploads/Census2020_Main_report_Eng.pdf).

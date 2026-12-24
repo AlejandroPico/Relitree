@@ -552,7 +552,7 @@
  "gelug": {
   "nombre": "Escuela gelug",
   "alias": [],
-  "resumen": "Orden reformada de Tsongkhapa, a la que pertenecen los dalái lamas."
+  "resumen": "Escuela tibetana fundada por Tsongkhapa en 1409, con formación filosófica, disciplina monástica y tradición del camino gradual; incluye los linajes de dalái y panchen lama."
  },
  "germanica": {
   "nombre": "Religión germánica",
@@ -2467,7 +2467,7 @@
  "sakya": {
   "nombre": "Escuela sakya",
   "alias": [],
-  "resumen": "Escuela que gobernó el Tíbet con el apoyo mongol."
+  "resumen": "Escuela tibetana fundada en 1073, vinculada a Lamdre y a los cinco grandes maestros; ejerció autoridad en el contexto del patronazgo mongol Yuan."
  },
  "soto": {
   "nombre": "Sōtō",
@@ -2492,7 +2492,7 @@
  "budismo-mongol": {
   "nombre": "Budismo mongol",
   "alias": [],
-  "resumen": "Budismo tibetano adoptado por los mongoles tras la conversión de Altan Kan."
+  "resumen": "Tradiciones budistas de las poblaciones mongolas, con antecedentes Sakya en el siglo XIII y difusión predominantemente Gelug desde el encuentro de Altan Kan y Sönam Gyatso en 1578."
  },
  "xiantiandao": {
   "nombre": "Xiantiandao",

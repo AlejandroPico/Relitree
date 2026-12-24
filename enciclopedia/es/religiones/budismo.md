@@ -1,7 +1,7 @@
 ---
 estado: completo
 fase: E42
-palabras: 19711
+palabras: 19930
 titulo_indice: Budismo
 ficha_resumen: {"Cronología":"Desde aproximadamente 450 a. C.; actividad de Gautama","Origen":"Norte del subcontinente indio; medio shramánico","Enseñanzas":"Cuatro nobles verdades, sendero óctuple, karma, no-yo y liberación","Textos":"Canon pali, colecciones chinas y tibetanas, sutras y tratados","Tradiciones":"Theravada, mahayana y vajrayana; linajes y escuelas diversos","Comunidades":"Sangha monástica y laica; redes internacionales","Población":"324 millones de afiliados estimados en 2020 (Pew, 2025)"}
 fuentes:
@@ -170,6 +170,15 @@ fuentes:
   - "https://treasuryoflives.org/bo/biographies/view/Jamgon-Kongtrul/P264"
   - "https://treasuryoflives.org/biographies/view/Jamyang-Khyentse-Wangpo/P258"
   - "https://treasuryoflives.org/biographies/view/Chokgyur-Lingpa/8181"
+  - "https://treasuryoflives.org/en/tradition/Sakya"
+  - "https://rubinmuseum.org/projecthimalayanart/glossary/lamdre/"
+  - "https://plato.stanford.edu/entries/gorampa/"
+  - "https://treasuryoflives.org/bo/foundations/view/11"
+  - "https://plato.stanford.edu/entries/tsongkhapa/"
+  - "https://academic.oup.com/reference/62340/reference-article-abstract/554132171?login=false"
+  - "https://treasuryoflives.org/institution/Erdene-Zuu"
+  - "https://soas-repository.worktribe.com/output/411946/indigenous-efforts-and-dimensions-of-mongolian-buddhism-exemplified-by-the-mergen-tradition"
+  - "https://www.nso.mn/uploads/Census2020_Main_report_Eng.pdf"
 ---
 
 # Budismo
@@ -984,6 +993,14 @@ Dentro del ámbito tibetano, las tradiciones kagyu relacionan la segunda difusi�
 
 La cooperación de Kongtrul, Khyentse Wangpo y Chokgyur Lingpa en el siglo XIX puso de relieve que la preservación de repertorios no exige la eliminación de las diferencias entre escuelas. Rimé designa esa orientación y no una quinta escuela tibetana. Las relaciones históricas y doctrinales se desarrollan en [[rime|Movimiento rimé]] y [[kagyu|Escuela kagyu]]. [163, 164, 165]
 
+## Desarrollo de Sakya, Gelug y budismo mongol
+
+En el mundo tibetano, los cinco grandes maestros de [[sakya|Sakya]] afianzaron sistemas de transmisión y aprendizaje desde la fundación de 1073. Entre los elementos de su tradición se cuentan Lamdre, los cuatro apegos y los sistemas de estudio filosófico asociados a maestros como Gorampa. En la tradición [[gelug|Gelug]], fundada en 1409, los escritos de Tsongkhapa, la formación literaria y filosófica y el orden monástico sostuvieron la organización de una red de instituciones que no se identifica exclusivamente con la línea del dalái lama. [166, 167, 168, 169, 170]
+
+El [[budismo-mongol|budismo mongol]] muestra la importancia de los procesos regionales de recepción. Sakya Paṇḍita y Pakpa fueron maestros relacionados con autoridades mongolas del periodo imperial; la difusión predominantemente Gelug de la edad moderna recibió un impulso fundamental con Altan Kan y Sönam Gyatso en 1578. El templo de Erdene Zuu presenta una trayectoria inicial Sakya y posterior Gelug. La producción de traducciones, los centros de estudio, los estilos artísticos y el caso de la liturgia Mergen muestran que la historia local no se limita al trasplante de una institución tibetana. [171, 172, 173]
+
+En Mongolia el censo de 2020 documenta un 87,1 % de budismo entre las personas de quince años y más con religión declarada, lo que equivale al 51,7 % aproximadamente de las personas de quince años y más. No es una cifra mundial del budismo mongol. [174]
+
 ## Fuentes
 
 1. [Rupert Gethin, The Foundations of Buddhism (Oxford, 1998), referencia bibliográfica Stanford](https://buddhiststudies.stanford.edu/book-3).
@@ -1215,3 +1232,12 @@ La cooperación de Kongtrul, Khyentse Wangpo y Chokgyur Lingpa en el siglo XIX p
 163. [The Treasury of Lives, Jamgon Kongtrul Lodro Taye](https://treasuryoflives.org/bo/biographies/view/Jamgon-Kongtrul/P264).
 164. [The Treasury of Lives, Jamyang Khyentse Wangpo](https://treasuryoflives.org/biographies/view/Jamyang-Khyentse-Wangpo/P258).
 165. [The Treasury of Lives, Chokgyur Lingpa](https://treasuryoflives.org/biographies/view/Chokgyur-Lingpa/8181).
+166. [The Treasury of Lives, Sakya](https://treasuryoflives.org/en/tradition/Sakya).
+167. [Rubin Museum, Lamdre](https://rubinmuseum.org/projecthimalayanart/glossary/lamdre/).
+168. [Stanford Encyclopedia of Philosophy, Gorampa](https://plato.stanford.edu/entries/gorampa/).
+169. [The Treasury of Lives, The Gelug Tradition](https://treasuryoflives.org/bo/foundations/view/11).
+170. [Stanford Encyclopedia of Philosophy, Tsongkhapa](https://plato.stanford.edu/entries/tsongkhapa/).
+171. [Vesna Wallace, Oxford Bibliographies, Buddhism in Mongolia](https://academic.oup.com/reference/62340/reference-article-abstract/554132171?login=false).
+172. [The Treasury of Lives, Erdene Zuu](https://treasuryoflives.org/institution/Erdene-Zuu).
+173. [SOAS, Indigenous Efforts and Dimensions of Mongolian Buddhism Exemplified by the Mergen Tradition](https://soas-repository.worktribe.com/output/411946/indigenous-efforts-and-dimensions-of-mongolian-buddhism-exemplified-by-the-mergen-tradition).
+174. [National Statistics Office of Mongolia, Population and Housing Census 2020, Main Report, pp. 62–63](https://www.nso.mn/uploads/Census2020_Main_report_Eng.pdf).

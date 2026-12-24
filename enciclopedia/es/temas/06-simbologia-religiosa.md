@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 11700
+palabras: 11828
 fuentes:
   - "https://academic.oup.com/book/50014/chapter-abstract/422709244"
   - "https://gretil.sub.uni-goettingen.de/gretil.htm"
@@ -648,6 +648,13 @@ fuentes:
   - "https://rubinmuseum.org/projecthimalayanart/essays/portrait-of-the-ninth-karmapa/"
   - "https://rubinmuseum.org/collection/c2002-8-4/"
   - "https://treasuryoflives.org/bo/biographies/view/Jamgon-Kongtrul/P264"
+  - "https://rubinmuseum.org/collection/f1996-1-8/"
+  - "https://rubinmuseum.org/projecthimalayanart/glossary/lamdre/"
+  - "https://treasuryoflives.org/bo/foundations/view/11"
+  - "https://www.metmuseum.org/art/collection/search/39624"
+  - "https://treasuryoflives.org/biographies/view/The-First-Jetsundampa%2C-Lobzang-Tenpai-Gyeltsen/P5779"
+  - "https://artsandculture.google.com/story/IQXRxpdv6Rm7PA"
+  - "https://ich.unesco.org/en/USL/mongolian-traditional-practices-of-worshipping-the-mountain-and-ovoo-00871"
 ---
 
 # Simbología religiosa comparada
@@ -1536,6 +1543,12 @@ La Corona Negra es una insignia asociada a la sucesión del Karmapa en Karma Kag
 
 El [[rime|Movimiento rimé]] reúne genealogías de enseñanza sin establecer un símbolo ritual obligatorio común. Los signos editoriales del árbol no deben interpretarse como emblemas oficiales de ese movimiento. [636]
 
+## Símbolos de Sakya, Gelug y el mundo mongol
+
+En [[sakya|Sakya]], los maṇḍalas de Hevajra y los repertorios asociados a Lamdre requieren una lectura por linaje; no constituyen una iconografía exclusiva de una sede geográfica. Las representaciones de Tsongkhapa y sus discípulos vinculan la iconografía de [[gelug|Gelug]] con su construcción histórica, junto a figuras compartidas con otras escuelas. [637, 638, 639]
+
+La escritura phakpa, relacionada con Pakpa y el mundo Yuan, debe distinguirse de soyombo, asociado a Zanabazar y al siglo XVII. El emblema soyombo adquirió también funciones nacionales en Mongolia. En el [[budismo-mongol|budismo mongol]], las máscaras de tsam, como las de protectores, documentan prácticas rituales y técnicas artesanales. No son equivalentes a una representación literal de crueldad. Las estructuras ovoo forman parte de un entorno de veneración territorial que no permite atribuir automáticamente a sus participantes una confesión determinada. [640, 641, 642, 643]
+
 ## Fuentes
 
 - The Metropolitan Museum of Art. [The Art of South and Southeast Asia: A Resource for Educators](https://resources.metmuseum.org/resources/metpublications/pdf/The_Art_of_South_and_Southeast_Asia_A_Resource_for_Educators.pdf). Apartados de iconografía budista.
@@ -2256,3 +2269,10 @@ El [[rime|Movimiento rimé]] reúne genealogías de enseñanza sin establecer un
 634. [Rubin Museum, Portrait of the Ninth Karmapa](https://rubinmuseum.org/projecthimalayanart/essays/portrait-of-the-ninth-karmapa/).
 635. [Rubin Museum, Black Cloak Mahakala](https://rubinmuseum.org/collection/c2002-8-4/).
 636. [The Treasury of Lives, Jamgon Kongtrul Lodro Taye](https://treasuryoflives.org/bo/biographies/view/Jamgon-Kongtrul/P264).
+637. [Rubin Museum, Mandala of Hevajra](https://rubinmuseum.org/collection/f1996-1-8/).
+638. [Rubin Museum, Lamdre](https://rubinmuseum.org/projecthimalayanart/glossary/lamdre/).
+639. [The Treasury of Lives, The Gelug Tradition](https://treasuryoflives.org/bo/foundations/view/11).
+640. [Metropolitan Museum, Safe Conduct Pass (Paiza) with Inscription in Phakpa Script](https://www.metmuseum.org/art/collection/search/39624).
+641. [The Treasury of Lives, The First Jetsundampa, Lobzang Tenpai Gyeltsen](https://treasuryoflives.org/biographies/view/The-First-Jetsundampa%2C-Lobzang-Tenpai-Gyeltsen/P5779).
+642. [Fine Arts Zanabazar Museum, Mongol Tsam Dance](https://artsandculture.google.com/story/IQXRxpdv6Rm7PA).
+643. [UNESCO, Mongolian traditional practices of worshipping the sacred sites](https://ich.unesco.org/en/USL/mongolian-traditional-practices-of-worshipping-the-mountain-and-ovoo-00871).

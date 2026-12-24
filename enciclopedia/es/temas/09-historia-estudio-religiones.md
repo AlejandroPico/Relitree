@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 11922
+palabras: 12091
 fuentes:
   - "https://fid4sa-repository.ub.uni-heidelberg.de/110/1/VedicCanon_1997.pdf"
   - "https://ich.unesco.org/en/RL/vedic-chanting-00062"
@@ -820,6 +820,13 @@ fuentes:
   - "https://treasuryoflives.org/biographies/view/Jamyang-Khyentse-Wangpo/P258"
   - "https://treasuryoflives.org/biographies/view/Chokgyur-Lingpa/8181"
   - "https://www.bdrc.io/blog/2025/03/14/its-a-miracle-the-derge-printing-house-and-a-temple-in-california-connected-through-twin-preservation-projects/?lang=zh-hans"
+  - "https://treasuryoflives.org/en/tradition/Sakya"
+  - "https://treasuryoflives.org/institution/Ganden"
+  - "https://treasuryoflives.org/incarnation/Panchen-Lama"
+  - "https://treasuryoflives.org/institution/Erdene-Zuu"
+  - "https://academic.oup.com/reference/62340/reference-article-abstract/554132171?login=false"
+  - "https://treasuryoflives.org/incarnation/Jebtsundampa"
+  - "https://dalailama.com/news/2023/preliminary-procedures-for-the-chakrasamvara-empowerment"
 ---
 
 # Historia del estudio de las religiones
@@ -1719,6 +1726,12 @@ La historiografía de [[nyingma|Nyingma]] diferencia las transmisiones atribuida
 Las clasificaciones de Kagyu como cuatro ramas anteriores y ocho posteriores son categorías de genealogía e institución, no juicios sobre su importancia. Las biografías de Marpa, Milarepa y Gampopa permiten contrastar tradiciones narrativas con el desarrollo de instituciones y literatura. [796, 797, 798, 799]
 
 El estudio de rimé en el siglo XIX requiere analizar la relación de Kongtrul, Khyentse Wangpo y Chokgyur Lingpa con sedes, patronazgo e impresión en el ámbito de Derge. La conservación de una colección en papel o en formato digital no demuestra por sí sola la continuidad de todos sus linajes de instrucción. Véanse [[rime|Movimiento rimé]] y [[kagyu|Escuela kagyu]]. [800, 801, 802, 803]
+
+## Segunda difusión tibetana, patronazgos mongoles y modernidad
+
+La escuela [[sakya|Sakya]] se articula a partir de la fundación de 1073 y los cinco grandes maestros. Sakya Paṇḍita y Pakpa se relacionaron con poderes mongoles del siglo XIII; la participación de Sakya en el orden Yuan no debe retroproyectar la fundación de Gelug al mundo imperial. [[gelug|Gelug]], asociada a Tsongkhapa, se constituye convencionalmente en 1409 con Ganden y desarrolla una red de monasterios. El cargo Ganden Tripa y los linajes de dalái y panchen lama son realidades históricamente diferenciadas. [660, 804, 805, 806]
+
+El encuentro de Altan Kan y Sönam Gyatso en 1578 es un hito de difusión Gelug entre los mongoles, no el primer contacto con el budismo. Erdene Zuu se fundó hacia 1585–1586, inicialmente relacionado con Sakya. La línea Jebtsundampa desde Zanabazar muestra continuidades religiosas que atraviesan la transición del mundo Qing, la república popular, las restricciones del siglo XX y la reapertura desde 1990. El reconocimiento público de una nueva encarnación en Dharamsala en marzo de 2023 no implica la recuperación del cargo político del octavo Bogd Kan. [807, 808, 809, 810]
 
 ## Fuentes
 
@@ -2625,3 +2638,10 @@ El estudio de rimé en el siglo XIX requiere analizar la relación de Kongtrul, 
 801. [The Treasury of Lives, Jamyang Khyentse Wangpo](https://treasuryoflives.org/biographies/view/Jamyang-Khyentse-Wangpo/P258).
 802. [The Treasury of Lives, Chokgyur Lingpa](https://treasuryoflives.org/biographies/view/Chokgyur-Lingpa/8181).
 803. [Buddhist Digital Resource Center, Its a Miracle: twin preservation projects, Derge Printing House (2025)](https://www.bdrc.io/blog/2025/03/14/its-a-miracle-the-derge-printing-house-and-a-temple-in-california-connected-through-twin-preservation-projects/?lang=zh-hans).
+804. [The Treasury of Lives, Sakya](https://treasuryoflives.org/en/tradition/Sakya).
+805. [The Treasury of Lives, Ganden](https://treasuryoflives.org/institution/Ganden).
+806. [The Treasury of Lives, Panchen Lama](https://treasuryoflives.org/incarnation/Panchen-Lama).
+807. [The Treasury of Lives, Erdene Zuu](https://treasuryoflives.org/institution/Erdene-Zuu).
+808. [Vesna Wallace, Oxford Bibliographies, Buddhism in Mongolia](https://academic.oup.com/reference/62340/reference-article-abstract/554132171?login=false).
+809. [The Treasury of Lives, Jebtsundampa incarnation line](https://treasuryoflives.org/incarnation/Jebtsundampa).
+810. [Oficina del dalái lama, ceremonia del 8 de marzo de 2023](https://dalailama.com/news/2023/preliminary-procedures-for-the-chakrasamvara-empowerment).

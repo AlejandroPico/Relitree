@@ -1,7 +1,7 @@
 ---
 estado: completo
 fase: E48
-palabras: 13329
+palabras: 13395
 ficha_resumen: {"Origen":"Primera difusión del budismo en el Tíbet imperial; identidad diferenciada desde la segunda difusión","Tipo":"Escuela de las antiguas traducciones","Figuras":"Padmasambhava, Yeshe Tsogyal, Longchenpa, Jigme Lingpa y otros maestros","Textos":"Kama, terma, Nyingma Gyubum y ciclos de enseñanza","Doctrina":"Nueve vehículos y Dzogchen (Gran Perfección)","Instituciones":"Seis grandes sedes y redes monásticas y no monásticas","Demografía":"Sin censo mundial independiente y homogéneo"}
 fuentes:
   - "https://treasuryoflives.org/tradition/nyingma"
@@ -53,6 +53,8 @@ fuentes:
   - "https://treasuryoflives.org/bo/biographies/view/Jamgon-Kongtrul/P264"
   - "https://rtz.tsadra.org/index.php/Kongtrul"
   - "https://www.himalayanart.org/search/set.cfm?setID=12250"
+  - "https://www.unesco.org/sites/default/files/medias/fichiers/2024/12/Final%20Report_%20Consultation%20meeting%20in%20South%20Gobi%20in%20Sep%202024_FINAL%20updated%202.pdf#page=43"
+  - "https://academic.oup.com/reference/62340/reference-article-abstract/554132171?login=false"
 ---
 # Escuela nyingma
 
@@ -541,6 +543,10 @@ Para ampliar el contexto, consultar [[budismo|Budismo]], [[mahayana|Budismo maha
 
 La actividad de Chokgyur Lingpa y su cooperación con Kongtrul y Khyentse Wangpo relacionaron los ciclos de terma con la preservación de otras transmisiones tibetanas. El Rinchen Terdzö constituye una referencia para el estudio de esa literatura; el Damngak Dzö organiza instrucciones de varias genealogías. El [[rime|Movimiento rimé]] no debe identificarse enteramente con Nyingma ni considerarse una fusión de sus corpus con los de la [[kagyu|Escuela kagyu]]. [46, 47, 48, 49]
 
+## La pluralidad de transmisiones en Mongolia
+
+La entrada [[budismo-mongol|Budismo mongol]] distingue la difusión predominantemente Gelug de las demás afiliaciones. En el Gobi, la trayectoria de Danzanravjaa y el establecimiento de centros como Khamar y Demchog durante el siglo XIX relacionan las tradiciones Nyingma con la literatura, la educación y el paisaje. Reconocer ese ámbito particular no convierte todo el budismo mongol en Nyingma, ni debe diluirlo en la clasificación Gelug del conjunto. [50, 51]
+
 ## Fuentes
 
 1. [The Treasury of Lives, Nyingma (introducción histórica)](https://treasuryoflives.org/tradition/nyingma).
@@ -592,3 +598,5 @@ La actividad de Chokgyur Lingpa y su cooperación con Kongtrul y Khyentse Wangpo
 47. [The Treasury of Lives, Jamgon Kongtrul Lodro Taye](https://treasuryoflives.org/bo/biographies/view/Jamgon-Kongtrul/P264).
 48. [Tsadra Foundation, Rinchen Terdzö, Kongtrul](https://rtz.tsadra.org/index.php/Kongtrul).
 49. [Himalayan Art Resources, Dam Ngag Dzo Summary](https://www.himalayanart.org/search/set.cfm?setID=12250).
+50. [UNESCO, Consultation Meeting in South Gobi 2024 (Demchog Monastery)](https://www.unesco.org/sites/default/files/medias/fichiers/2024/12/Final%20Report_%20Consultation%20meeting%20in%20South%20Gobi%20in%20Sep%202024_FINAL%20updated%202.pdf#page=43).
+51. [Vesna Wallace, Oxford Bibliographies, Buddhism in Mongolia](https://academic.oup.com/reference/62340/reference-article-abstract/554132171?login=false).

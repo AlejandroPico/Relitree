@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 12335
+palabras: 12509
 fuentes:
   - "https://obnb.uk/p16707532-the-rigveda-the-earliest-religious-poetry-of-india"
   - "https://fid4sa-repository.ub.uni-heidelberg.de/110/1/VedicCanon_1997.pdf"
@@ -704,6 +704,13 @@ fuentes:
   - "https://rubinmuseum.org/projecthimalayanart/essays/earliest-extant-printed-edition-of-milarepas-life-story/"
   - "https://treasuryoflives.org/biographies/view/Gampopa-Sonam-Rinchen/P1844"
   - "https://wisdomexperience.org/product/mahamudra/?attribute_pa_format=ebook&variation_id=36458"
+  - "https://www.lotsawahouse.org/topics/sakya-kabum/"
+  - "https://rubinmuseum.org/projecthimalayanart/glossary/lamdre/"
+  - "https://www.lotsawahouse.org/es/topics/parting-from-four-attachments/"
+  - "https://plato.stanford.edu/entries/tsongkhapa/"
+  - "https://treasuryoflives.org/zh/foundations/view/12"
+  - "https://www.unesco.org/en/memory-world/stone-stele-monument-mongolian-tanjur"
+  - "https://soas-repository.worktribe.com/output/411946/indigenous-efforts-and-dimensions-of-mongolian-buddhism-exemplified-by-the-mergen-tradition"
 ---
 
 # Textos sagrados del mundo comparados
@@ -1626,6 +1633,14 @@ La compilación de los Cinco Tesoros de Jamgon Kongtrul ilustra que un repertori
 
 En la [[kagyu|Escuela kagyu]], los relatos y cantos de Milarepa, las exposiciones del camino de Gampopa y los tratados de Mahāmudrā representan géneros diferenciados. La edición impresa de una biografía es una fuente para la historia de su recepción, no testimonio contemporáneo de todos los episodios narrados. [689, 690, 691]
 
+## Literatura Sakya, Gelug y mongola
+
+[[sakya|Sakya]] preserva un corpus de escritos de sus maestros, el Sakya Kabum, además de ciclos de transmisión como Lamdre, que integra Camino y Resultado. El texto y los comentarios sobre los cuatro apegos, asociados a Sachen Kunga Nyingpo, articulan el examen de la intención religiosa. El canon común tibetano no debe confundirse con esas colecciones particulares: las series de obras de maestros y los repertorios rituales poseen funciones textuales específicas. [692, 693, 694]
+
+[[gelug|Gelug]] organiza el aprendizaje mediante obras de Tsongkhapa como el Lamrim chenmo y el Ngagrim chenmo. Sus cinco grandes disciplinas —pramāṇa, Prajñāpāramitā, Madhyamaka, Vinaya y Abhidharma— combinan corpus de textos, comentarios y debate. Una institución puede organizar los itinerarios de estudio de modo particular. [695, 696]
+
+En el [[budismo-mongol|budismo mongol]], las traducciones del canon, las ediciones y la liturgia en lengua mongola constituyen aportaciones propias. La estela de transferencia de la colección Mongolian Tanjur, inscrita en Memoria del Mundo en 2017, complementa la inscripción del Tanjur de 2011. El repertorio Mergen en mongol ejemplifica creación litúrgica local sin negar las funciones del tibetano en otras comunidades. [697, 698]
+
 ## Fuentes
 
 - UNESCO. [Tradition of Vedic chanting](https://ich.unesco.org/en/RL/vedic-chanting-00062).
@@ -2404,3 +2419,10 @@ En la [[kagyu|Escuela kagyu]], los relatos y cantos de Milarepa, las exposicione
 689. [Rubin Museum, Earliest Extant Printed Edition of Milarepa’s Life Story](https://rubinmuseum.org/projecthimalayanart/essays/earliest-extant-printed-edition-of-milarepas-life-story/).
 690. [The Treasury of Lives, Gampopa Sonam Rinchen](https://treasuryoflives.org/biographies/view/Gampopa-Sonam-Rinchen/P1844).
 691. [Dakpo Tashi Namgyal, Mahāmudrā: The Moonlight—Quintessence of Mind and Meditation (Wisdom Publications)](https://wisdomexperience.org/product/mahamudra/?attribute_pa_format=ebook&variation_id=36458).
+692. [Lotsawa House, Sakya Kabum Series](https://www.lotsawahouse.org/topics/sakya-kabum/).
+693. [Rubin Museum, Lamdre](https://rubinmuseum.org/projecthimalayanart/glossary/lamdre/).
+694. [Lotsawa House, Desprenderse de los Cuatro Apegos](https://www.lotsawahouse.org/es/topics/parting-from-four-attachments/).
+695. [Stanford Encyclopedia of Philosophy, Tsongkhapa](https://plato.stanford.edu/entries/tsongkhapa/).
+696. [The Treasury of Lives, The Gelugpa Monastic Curriculum](https://treasuryoflives.org/zh/foundations/view/12).
+697. [UNESCO, Stone Stele Monument for Mongolian Tanjur](https://www.unesco.org/en/memory-world/stone-stele-monument-mongolian-tanjur).
+698. [SOAS, Indigenous Efforts and Dimensions of Mongolian Buddhism Exemplified by the Mergen Tradition](https://soas-repository.worktribe.com/output/411946/indigenous-efforts-and-dimensions-of-mongolian-buddhism-exemplified-by-the-mergen-tradition).

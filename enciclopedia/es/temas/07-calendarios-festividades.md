@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 11169
+palabras: 11286
 fuentes:
   - "https://books.google.com/books?vid=ISBN0521438780"
   - "https://academic.oup.com/book/36659"
@@ -569,6 +569,12 @@ fuentes:
   - "https://www.kagyumonlam.org/index.php?Itemid=113&id=180&lang=en&option=com_content&view=article"
   - "https://treasuryoflives.org/bo/biographies/view/Jamgon-Kongtrul/P264"
   - "https://treasuryoflives.org/biographies/view/Chokgyur-Lingpa/8181"
+  - "https://treasuryoflives.org/en/tradition/Sakya"
+  - "https://www.dalailama.com/news/celebrating-the-ganden-offering-of-the-twenty-fifth-day/"
+  - "https://eprints.soas.ac.uk/28766/1/10672934.pdf#page=155"
+  - "https://soas-repository.worktribe.com/output/411946/indigenous-efforts-and-dimensions-of-mongolian-buddhism-exemplified-by-the-mergen-tradition"
+  - "https://rubinmuseum.org/collection/c2006-25-1a-b/?relatedview=all"
+  - "https://artsandculture.google.com/story/IQXRxpdv6Rm7PA"
 ---
 
 # Calendarios y festividades del mundo
@@ -1465,6 +1471,12 @@ Las reuniones de plegaria del Kagyu Monlam en Bodhgaya se sitúan en la historia
 
 Los grandes encuentros de transmisión vinculados al [[rime|Movimiento rimé]] y las liturgias de la [[kagyu|Escuela kagyu]] pueden incluir ceremonias públicas y enseñanzas restringidas a determinados destinatarios; la asistencia a un encuentro público no equivale a recibir todas sus transmisiones. [557, 558]
 
+## Calendarios Sakya, Gelug y mongol
+
+Las instituciones [[sakya|Sakya]] y [[gelug|Gelug]] comparten numerosos ciclos tibetanos pero desarrollan conmemoraciones de sus maestros, fundaciones y transmisiones propias. En Gelug, Ganden Ngam-Chö rememora a Tsongkhapa: el cómputo tradicional y las fechas gregorianas deben distinguirse. [559, 560]
+
+En Mongolia, Tsagaan Sar —el Mes Blanco— integra la celebración lunisolar de año nuevo con prácticas familiares y religiosas de carácter variable. Los ciclos de Mergen documentan ceremonias del cuarto mes en recuerdo de Śākyamuni, servicios de año nuevo y conmemoraciones de Tsongkhapa. Las celebraciones Mayidari se relacionan con el futuro Buda Maitreya; tsam comprende tradiciones de danza ritual cuyas fechas dependen de la comunidad y el ciclo. Para un calendario anual se necesita el cómputo concreto de cada institución y año. [561, 562, 563, 564]
+
 ## Fuentes
 
 - U.S. Naval Observatory. [Introduction to Calendars](https://aa.usno.navy.mil/faq/calendars).
@@ -2090,3 +2102,9 @@ Los grandes encuentros de transmisión vinculados al [[rime|Movimiento rimé]] y
 556. [Kagyu Monlam, historia y descripción oficial del encuentro (fuente institucional)](https://www.kagyumonlam.org/index.php?Itemid=113&id=180&lang=en&option=com_content&view=article).
 557. [The Treasury of Lives, Jamgon Kongtrul Lodro Taye](https://treasuryoflives.org/bo/biographies/view/Jamgon-Kongtrul/P264).
 558. [The Treasury of Lives, Chokgyur Lingpa](https://treasuryoflives.org/biographies/view/Chokgyur-Lingpa/8181).
+559. [The Treasury of Lives, Sakya](https://treasuryoflives.org/en/tradition/Sakya).
+560. [Oficina del dalái lama, Ganden Ngam-Chö, 3 diciembre 2026](https://www.dalailama.com/news/celebrating-the-ganden-offering-of-the-twenty-fifth-day/).
+561. [SOAS, Indigenous Efforts and Dimensions of Mongolian Buddhism, capítulo 6](https://eprints.soas.ac.uk/28766/1/10672934.pdf#page=155).
+562. [SOAS, Indigenous Efforts and Dimensions of Mongolian Buddhism Exemplified by the Mergen Tradition](https://soas-repository.worktribe.com/output/411946/indigenous-efforts-and-dimensions-of-mongolian-buddhism-exemplified-by-the-mergen-tradition).
+563. [Rubin Museum, Maitreya mongol](https://rubinmuseum.org/collection/c2006-25-1a-b/?relatedview=all).
+564. [Fine Arts Zanabazar Museum, Mongol Tsam Dance](https://artsandculture.google.com/story/IQXRxpdv6Rm7PA).

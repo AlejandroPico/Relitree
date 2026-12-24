@@ -1,7 +1,7 @@
 ---
 estado: completo
 fase: E47
-palabras: 10911
+palabras: 11033
 ficha_resumen: {"Ámbito":"India histórica; Himalaya, Asia oriental y redes internacionales","Cronología":"Desde ca. 600; sistemas indios de los siglos VII–XII","Tipo":"Familia de tradiciones esotéricas del Mahayana","Textos":"Mahāvairocanābhisaṃbodhi, Sarvatathāgatatattvasaṃgraha, Guhyasamāja, Hevajra, Cakrasaṃvara y Kālacakra","Doctrina":"Bodhicitta, vacuidad, integración de cuerpo, palabra y mente","Prácticas":"Iniciación, mantra, mudrā, maṇḍala y contemplación","Demografía":"Sin censo mundial independiente"}
 fuentes:
   - "https://cup.columbia.edu/book/indian-esoteric-buddhism/9780231126182/"
@@ -46,6 +46,12 @@ fuentes:
   - "https://www.himalayanart.org/search/set.cfm?setID=12250"
   - "https://www.himalayanart.org/search/set.cfm?setID=2206"
   - "https://rtz.tsadra.org/index.php/Kongtrul"
+  - "https://rubinmuseum.org/projecthimalayanart/glossary/lamdre/"
+  - "https://rubinmuseum.org/collection/f1996-1-8/"
+  - "https://plato.stanford.edu/entries/tsongkhapa/"
+  - "https://treasuryoflives.org/zh/foundations/view/12"
+  - "https://soas-repository.worktribe.com/output/411946/indigenous-efforts-and-dimensions-of-mongolian-buddhism-exemplified-by-the-mergen-tradition"
+  - "https://artsandculture.google.com/story/IQXRxpdv6Rm7PA"
 ---
 # Budismo vajrayana
 
@@ -461,6 +467,12 @@ El Gran Sello y las transmisiones agrupadas como seis dharmas de Nāropa ocupan 
 
 La empresa bibliográfica de Kongtrul permite estudiar cómo ciertos repertorios tántricos kagyu, nyingma y de otras procedencias se conservaron dentro de colecciones y redes comunes, manteniendo sus condiciones de transmisión. Véanse [[rime|Movimiento rimé]] y [[kagyu|Escuela kagyu]]. [40, 41, 42]
 
+## Sistemas de transmisión de Sakya, Gelug y Mongolia
+
+En [[sakya|Sakya]], Lamdre, Camino y Resultado, integra las enseñanzas relacionadas con Hevajra en un sistema de transmisión que comprende las tres visiones y formulaciones de base, camino y resultado. Los mandalas de un ciclo expresan sus propios repertorios y no se deben intercambiar indiscriminadamente con los de otros sistemas. [43, 44]
+
+En [[gelug|Gelug]], Tsongkhapa dedicó también una gran exposición a las etapas del tantra; la especialización de los colegios tántricos complementa una formación filosófica y disciplinaria estructurada. La difusión del Vajrayana entre las comunidades mongolas muestra la circulación de estos conocimientos y la aparición de formas locales de enseñanza y ceremonia, entre ellas la liturgia Mergen y distintos ciclos de danza tsam. La comprensión histórica de las transmisiones no equivale a instrucciones para realizarlas. [45, 46, 47, 48]
+
 ## Fuentes
 
 1. [Ronald M. Davidson, Indian Esoteric Buddhism (Columbia University Press)](https://cup.columbia.edu/book/indian-esoteric-buddhism/9780231126182/).
@@ -505,3 +517,9 @@ La empresa bibliográfica de Kongtrul permite estudiar cómo ciertos repertorios
 40. [Himalayan Art Resources, Dam Ngag Dzo Summary](https://www.himalayanart.org/search/set.cfm?setID=12250).
 41. [Himalayan Art Resources, Kagyu Ngag Dzo](https://www.himalayanart.org/search/set.cfm?setID=2206).
 42. [Tsadra Foundation, Rinchen Terdzö, Kongtrul](https://rtz.tsadra.org/index.php/Kongtrul).
+43. [Rubin Museum, Lamdre](https://rubinmuseum.org/projecthimalayanart/glossary/lamdre/).
+44. [Rubin Museum, Mandala of Hevajra](https://rubinmuseum.org/collection/f1996-1-8/).
+45. [Stanford Encyclopedia of Philosophy, Tsongkhapa](https://plato.stanford.edu/entries/tsongkhapa/).
+46. [The Treasury of Lives, The Gelugpa Monastic Curriculum](https://treasuryoflives.org/zh/foundations/view/12).
+47. [SOAS, Indigenous Efforts and Dimensions of Mongolian Buddhism Exemplified by the Mergen Tradition](https://soas-repository.worktribe.com/output/411946/indigenous-efforts-and-dimensions-of-mongolian-buddhism-exemplified-by-the-mergen-tradition).
+48. [Fine Arts Zanabazar Museum, Mongol Tsam Dance](https://artsandculture.google.com/story/IQXRxpdv6Rm7PA).

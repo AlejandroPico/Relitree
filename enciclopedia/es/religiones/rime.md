@@ -1,7 +1,7 @@
 ---
 estado: completo
 fase: E48
-palabras: 11237
+palabras: 11313
 ficha_resumen: {"Origen":"Tíbet oriental, siglo XIX; especialmente Derge","Tipo":"Movimiento no sectario de preservación y transmisión; no una escuela independiente","Figuras":"Jamgon Kongtrul, Jamyang Khyentse Wangpo y Chokgyur Lingpa","Textos":"Cinco Tesoros de Kongtrul, Drubtab Kuntu y otros repertorios","Doctrina":"Respeto de la diversidad de linajes, sin unificación doctrinal","Instituciones":"Pelpung, Dzongsar y Tsadra Rinchen Drak; redes de maestros y discípulos","Demografía":"Sin censo mundial independiente"}
 fuentes:
   - "https://academic.oup.com/book/626"
@@ -40,6 +40,7 @@ fuentes:
   - "https://treasuryoflives.org/incarnation/Neten-Chokling"
   - "https://treasuryoflives.org/incarnation/Jamgon-Kongtrul"
   - "https://shechen.org/spiritual-development/monasteries/shechen-tennyi-dargyeling-monastery-kathmandu-nepal/"
+  - "https://treasuryoflives.org/biographies/view/Ninth-Jebtsundampa-Jampel-Namdrol-Chokyi-Gyeltsen/11437"
 ---
 # Movimiento rimé
 
@@ -448,6 +449,10 @@ La tradición [[kagyu|Kagyu]] es especialmente importante para la historia de Ko
 
 Véanse también [[budismo|Budismo]], [[mahayana|Budismo mahayana]], [[vajrayana|Budismo vajrayana]], [[tibetano|Budismo tibetano]], [[tema:textos-sagrados|Textos sagrados]], [[tema:simbologia-religiosa|Simbología religiosa]], [[tema:calendarios-festividades|Calendarios y festividades]], [[tema:mapa-religioso-actual|Mapa religioso actual]], [[tema:historia-estudio-religiones|Historia del estudio de las religiones]] y [[tema:glosario-general|Glosario general]].
 
+## Cruces con Sakya y con la continuidad mongola
+
+Jamyang Khyentse Wangpo tuvo una especial relación con las transmisiones Sakya, entre ellas Lamdre. Las afiliaciones y la circulación de repertorios que registra la ficha [[sakya|Sakya]] son compatibles con la labor no sectaria, sin que ello suprima el estatuto diferenciado de escuela, institución y transmisión. La formación interescuela del noveno Jebtsundampa, que incluye relaciones con maestros Gelug, Jonang y Kagyu, ofrece otro caso de circulación de enseñanzas, sin que toda relación interescuela pueda denominarse automáticamente Rimé. [20, 37]
+
 ## Fuentes
 
 1. [Matthew T. Kapstein, Tibetan Buddhism: A Very Short Introduction (Oxford University Press)](https://academic.oup.com/book/626).
@@ -486,3 +491,4 @@ Véanse también [[budismo|Budismo]], [[mahayana|Budismo mahayana]], [[vajrayana
 34. [The Treasury of Lives, Chokling incarnation line](https://treasuryoflives.org/incarnation/Neten-Chokling).
 35. [The Treasury of Lives, Jamgon Kongtrul incarnation line](https://treasuryoflives.org/incarnation/Jamgon-Kongtrul).
 36. [Shechen Tennyi Dargyeling Monastery, Nepal, fuente institucional](https://shechen.org/spiritual-development/monasteries/shechen-tennyi-dargyeling-monastery-kathmandu-nepal/).
+37. [Lkhagvademchig Jadamba, The Ninth Jebtsundampa, The Treasury of Lives](https://treasuryoflives.org/biographies/view/Ninth-Jebtsundampa-Jampel-Namdrol-Chokyi-Gyeltsen/11437).

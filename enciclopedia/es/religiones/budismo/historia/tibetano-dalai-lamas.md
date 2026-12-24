@@ -2,7 +2,7 @@
 estado: completo
 fase: E43
 orden: 4
-palabras: 6327
+palabras: 6486
 ficha_resumen: {"Historia":"Difusión imperial y segunda difusión","Canon":"Kangyur y Tengyur","Escuelas":"Nyingma, Kagyu, Sakya y Gelug","Linaje":"Catorce dalái lamas, título desde 1578","Política":"Ganden Phodrang, exilio, retiro político y sucesión"}
 fuentes:
   - "https://rubinmuseum.org/projecthimalayanart/glossary/tibetan-buddhism/"
@@ -37,6 +37,11 @@ fuentes:
   - "https://treasuryoflives.org/bo/biographies/view/Sonam-Chopel/P4436"
   - "https://kagyuoffice.org/joint-statement-of-his-holiness-ogyen-trinley-dorje-and-his-holiness-trinley-thaye-dorje/"
   - "https://phayul.com/2023/12/two-karmapas-to-jointly-recognise-the-reincarnation-of-shamar-rinpoche/"
+  - "https://treasuryoflives.org/institution/Ganden"
+  - "https://treasuryoflives.org/incarnation/Panchen-Lama"
+  - "https://treasuryoflives.org/incarnation/Jebtsundampa"
+  - "https://treasuryoflives.org/biographies/view/The-First-Jetsundampa%2C-Lobzang-Tenpai-Gyeltsen/P5779"
+  - "https://dalailama.com/news/2023/preliminary-procedures-for-the-chakrasamvara-empowerment"
 ---
 
 # El budismo tibetano y los dalái lamas
@@ -432,6 +437,12 @@ La sucesión de los Karmapas y la institución de los dalái lamas son líneas d
 
 Los documentos conjuntos de 2018 y 2023 relativos a los dos reconocimientos contemporáneos del decimoséptimo Karmapa testimonian esfuerzos de diálogo en Karma Kagyu, sin que deban interpretarse como una solución definitiva ni extrapolarse a los procedimientos del dalái lama. Véase [[kagyu|Escuela kagyu]]. [31, 32]
 
+## El título Dalái Lama ante las otras sucesiones y el mundo mongol
+
+[[gelug|Gelug]] tiene en el Ganden Tripa una autoridad docente que no coincide con la serie de los dalái lamas. El linaje de los panchen lamas vinculado a Tashilhunpo, cuyo cuarto titular según la numeración retrospectiva fue Lobzang Chokyi Gyeltsen, constituye otra serie. El reconocimiento de dos candidatos al undécimo panchen lama en 1995 no establece dos líneas históricas completamente independientes ni puede resolverse a través de la numeración. [33, 34]
+
+En [[budismo-mongol|Mongolia]], los Jebtsundampa forman una sucesión distinta, emparentada doctrinalmente con Jonang y Gelug. La aparición del título de dalái lama en el encuentro de 1578 precede a la vida de Zanabazar; los contactos de este último con el quinto dalái lama y el cuarto panchen forman parte de la historia de las instituciones mongolas. La noticia pública del 8 de marzo de 2023 sobre la nueva encarnación de Khalkha Jetsun Dhampa no es un anuncio de sucesor del decimocuarto dalái lama, ni una restauración de la monarquía del octavo Jebtsundampa. [35, 36, 37]
+
 ## Fuentes
 
 1. [Rubin Museum of Himalayan Art, Project Himalayan Art, Tibetan Buddhism](https://rubinmuseum.org/projecthimalayanart/glossary/tibetan-buddhism/).
@@ -466,3 +477,8 @@ Los documentos conjuntos de 2018 y 2023 relativos a los dos reconocimientos cont
 30. [The Treasury of Lives, Sonam Chopel, contexto de la fundación de Bután y conflicto de Tsang](https://treasuryoflives.org/bo/biographies/view/Sonam-Chopel/P4436).
 31. [Joint Statement of Ogyen Trinley Dorje and Trinley Thaye Dorje, octubre de 2018 (fuente institucional)](https://kagyuoffice.org/joint-statement-of-his-holiness-ogyen-trinley-dorje-and-his-holiness-trinley-thaye-dorje/).
 32. [Phayul, acuerdo sobre el reconocimiento de Shamar Rinpoche, 5 diciembre de 2023](https://phayul.com/2023/12/two-karmapas-to-jointly-recognise-the-reincarnation-of-shamar-rinpoche/).
+33. [The Treasury of Lives, Ganden](https://treasuryoflives.org/institution/Ganden).
+34. [The Treasury of Lives, Panchen Lama](https://treasuryoflives.org/incarnation/Panchen-Lama).
+35. [The Treasury of Lives, Jebtsundampa incarnation line](https://treasuryoflives.org/incarnation/Jebtsundampa).
+36. [The Treasury of Lives, The First Jetsundampa, Lobzang Tenpai Gyeltsen](https://treasuryoflives.org/biographies/view/The-First-Jetsundampa%2C-Lobzang-Tenpai-Gyeltsen/P5779).
+37. [Oficina del dalái lama, ceremonia del 8 de marzo de 2023](https://dalailama.com/news/2023/preliminary-procedures-for-the-chakrasamvara-empowerment).

@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 11675
+palabras: 11834
 fuentes:
   - "https://fid4sa-repository.ub.uni-heidelberg.de/110/1/VedicCanon_1997.pdf"
   - "https://vedicheritage.gov.in/introduction/"
@@ -758,6 +758,18 @@ fuentes:
   - "https://treasuryoflives.org/bo/biographies/view/Jamgon-Kongtrul/P264"
   - "https://www.himalayanart.org/search/set.cfm?setID=12250"
   - "https://www.kagyumonlam.org/index.php?Itemid=113&id=180&lang=en&option=com_content&view=article"
+  - "https://rubinmuseum.org/projecthimalayanart/glossary/lamdre/"
+  - "https://www.lotsawahouse.org/es/topics/parting-from-four-attachments/"
+  - "https://www.lotsawahouse.org/topics/sakya-kabum/"
+  - "https://treasuryoflives.org/institution/Ganden"
+  - "https://plato.stanford.edu/entries/tsongkhapa/"
+  - "https://tnp.org/geshema-degree/"
+  - "https://treasuryoflives.org/incarnation/Panchen-Lama"
+  - "https://treasuryoflives.org/incarnation/Jebtsundampa"
+  - "https://treasuryoflives.org/biographies/view/The-First-Jetsundampa%2C-Lobzang-Tenpai-Gyeltsen/P5779"
+  - "https://eprints.soas.ac.uk/28766/1/10672934.pdf#page=155"
+  - "https://artsandculture.google.com/story/IQXRxpdv6Rm7PA"
+  - "https://ich.unesco.org/en/USL/mongolian-traditional-practices-of-worshipping-the-mountain-and-ovoo-00871"
 ---
 
 # Glosario general
@@ -1788,6 +1800,14 @@ Qigong designa un conjunto diverso de prácticas de movimiento, respiración y a
 
 **Rimé (ris med):** orientación no sectaria vinculada a la preservación de enseñanzas de procedencias distintas. **Damngak Dzö:** colección de instrucciones de Kongtrul organizada en torno a diversas genealogías. **Monlam:** reunión o práctica de plegarias de aspiración. Véanse [[rime|Movimiento rimé]] y [[kagyu|Escuela kagyu]]. [737, 738, 739]
 
+## Vocabulario Sakya, Gelug y mongol
+
+**Lamdre:** Camino y Resultado; tradición central de Sakya, no una escuela distinta. **Cuatro apegos:** enseñanza sobre la orientación de la práctica, asociada a Sachen. **Sakya Kabum:** conjunto de escritos y enseñanzas de autores de la tradición. [740, 741, 742]
+
+**Ganden Tripa:** titular del trono de Ganden, posición de autoridad docente Gelug distinta de las líneas de dalái y panchen lama. **Lamrim:** exposición graduada de las etapas del camino. **Geshema:** grado académico que reciben mujeres según los programas de estudio y exámenes correspondientes; no es una encarnación. **Panchen lama:** línea relacionada con Tashilhunpo, cuya numeración retrospectiva distingue al cuarto panchen como primer titular histórico. [743, 744, 745, 746]
+
+**Jebtsundampa:** línea de encarnación relacionada con Jonang y Gelug, numerada en Mongolia desde Zanabazar. **Soyombo:** sistema de escritura asociado a Zanabazar; también nombre de un signo emblemático. **Tsagaan Sar:** año nuevo lunisolar mongol. **Tsam:** danza ritual, no una danza nacional de un repertorio único e invariable. **Ovoo:** estructura y lugar asociado a prácticas de veneración territorial de carácter diverso. [747, 748, 749, 750, 751]
+
 ## Fuentes
 
 - Relitree. [Guía para agentes y colaboradores](https://github.com/AlejandroPico/Relitree/blob/main/agentes.md).
@@ -2624,3 +2644,15 @@ Qigong designa un conjunto diverso de prácticas de movimiento, respiración y a
 737. [The Treasury of Lives, Jamgon Kongtrul Lodro Taye](https://treasuryoflives.org/bo/biographies/view/Jamgon-Kongtrul/P264).
 738. [Himalayan Art Resources, Dam Ngag Dzo Summary](https://www.himalayanart.org/search/set.cfm?setID=12250).
 739. [Kagyu Monlam, historia y descripción oficial del encuentro (fuente institucional)](https://www.kagyumonlam.org/index.php?Itemid=113&id=180&lang=en&option=com_content&view=article).
+740. [Rubin Museum, Lamdre](https://rubinmuseum.org/projecthimalayanart/glossary/lamdre/).
+741. [Lotsawa House, Desprenderse de los Cuatro Apegos](https://www.lotsawahouse.org/es/topics/parting-from-four-attachments/).
+742. [Lotsawa House, Sakya Kabum Series](https://www.lotsawahouse.org/topics/sakya-kabum/).
+743. [The Treasury of Lives, Ganden](https://treasuryoflives.org/institution/Ganden).
+744. [Stanford Encyclopedia of Philosophy, Tsongkhapa](https://plato.stanford.edu/entries/tsongkhapa/).
+745. [Tibetan Nuns Project, Geshema Degree](https://tnp.org/geshema-degree/).
+746. [The Treasury of Lives, Panchen Lama](https://treasuryoflives.org/incarnation/Panchen-Lama).
+747. [The Treasury of Lives, Jebtsundampa incarnation line](https://treasuryoflives.org/incarnation/Jebtsundampa).
+748. [The Treasury of Lives, The First Jetsundampa, Lobzang Tenpai Gyeltsen](https://treasuryoflives.org/biographies/view/The-First-Jetsundampa%2C-Lobzang-Tenpai-Gyeltsen/P5779).
+749. [SOAS, Indigenous Efforts and Dimensions of Mongolian Buddhism, capítulo 6](https://eprints.soas.ac.uk/28766/1/10672934.pdf#page=155).
+750. [Fine Arts Zanabazar Museum, Mongol Tsam Dance](https://artsandculture.google.com/story/IQXRxpdv6Rm7PA).
+751. [UNESCO, Mongolian traditional practices of worshipping the sacred sites](https://ich.unesco.org/en/USL/mongolian-traditional-practices-of-worshipping-the-mountain-and-ovoo-00871).
