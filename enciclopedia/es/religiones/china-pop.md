@@ -1,3 +1,23 @@
+---
+estado: borrador
+fase: E50
+palabras: 32
+fuentes:
+  - "https://afe.easia.columbia.edu/cosmos/prb/heavenly.htm"
+  - "https://www.pewresearch.org/religion/2023/08/30/confucianism-taoism-and-chinese-folk-religions/"
+---
+
 # Religión tradicional china
 
-Culto a los antepasados, a deidades locales y a los espíritus, tejido con elementos de las tres enseñanzas.
+> **Bloque en desarrollo.** La ficha principal de la tradición se completará en la fase E50. Los estudios de Fundamentos de E49 se incorporan al índice a medida que se publican.
+
+Culto a los antepasados, las divinidades locales, protectores, inmortales y espíritus, entretejido con elementos de las tres enseñanzas. No constituye una única institución ni un panteón cerrado y uniforme. [1, 2]
+
+## Fundamentos
+
+- [[china-pop/fundamentos/panteon-chino|El panteón chino]]
+
+## Fuentes
+
+1. [Columbia University, Living in the Chinese Cosmos](https://afe.easia.columbia.edu/cosmos/prb/heavenly.htm).
+2. [Pew Research Center, Confucianism, Taoism and Chinese Folk Religions (2023)](https://www.pewresearch.org/religion/2023/08/30/confucianism-taoism-and-chinese-folk-religions/).

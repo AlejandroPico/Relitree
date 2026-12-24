@@ -1054,15 +1054,17 @@ Las primeras entregas cubren los movimientos judíos modernos. Los Saduceos se s
 
 ## Fase E49 · China, Japón y Corea · Fundamentos
 
-**Estado: 1 de 12 entradas completas.** Siguiente: Zhuangzi (E49.1b).
+**Estado: 5 de 12 entradas completas.** Siguiente: Culto a los antepasados en China (E49.3b).
 
 **Entrega 49.1a.** Relitree 1.8.141. E49.1a completa el estudio Laozi y el Dao De Jing con 12.127 palabras de cuerpo, 21 figuras (6 reproducciones documentales y fotografías acreditadas nuevas y 15 esquemas originales nuevos) y 29 referencias numeradas. Contexto Zhou, biografía tradicional e historicidad, encuentro con Confucio y Yin Xi, testimonios de Guodian y Mawangdui A y B, Beida, texto recibido, Dao, De, wu wei, ziran, sencillez, gobierno, guía de los 81 capítulos, tradición comentarial Heshang Gong, Wang Bi y Xiang’er, culto de Laojun, Maestros Celestiales, recepción Tang, iconografía, calendario, diálogo con las tres enseñanzas y traducciones. Se distingue la cronología de la figura tradicional, los manuscritos y la formación del taoísmo institucional. El estudio se abre desde Taoísmo → Fundamentos; la ficha principal de Taoísmo permanece como borrador para E52. Revisión acumulativa de E01 (05–10). E49: una de doce entradas completas. Siguiente: Zhuangzi (E49.1b).
 
+**Entrega 49.1b, 49.2a–b y 49.3a.** Relitree 1.8.142. E49.1b, E49.2a–b y E49.3a completan Zhuangzi (5.576 palabras de cuerpo, 15 figuras y 9 referencias), Confucio y las Analectas (5.360 palabras, 16 figuras y 10 referencias), El panteón chino (6.563 palabras, 16 figuras y 45 referencias) y Los Ocho Inmortales (5.815 palabras, 17 figuras y 22 referencias). En conjunto: 23.314 palabras de cuerpo, 64 figuras (53 esquemas originales nuevos, 9 fotografías/reproducciones acreditadas nuevas y 2 documentos reutilizados) y 86 referencias numeradas por artículo acumuladas. Zhuangzi: contexto, autoría, transmisión de 33 capítulos, guía íntegra, motivos y comentarios. Confucio: biografía tradicional, manuscritos, ética y ritos, discípulos y guía de los veinte libros. Panteón: repertorio abierto, tres dominios, figuras cosmogónicas, Tres Puros, Tres Oficiales, protectores de hogar y territorio, Mazu, divinidades astrales, Diez Reyes y tradiciones budistas. Baxian: ocho perfiles individuales, Ocho Ocultos, cruce del mar, banquetes, iconografía y lugares de culto. Sin estimaciones de adeptos por figura. Las fichas principales de Taoísmo, Confucianismo y Religión tradicional china siguen como borradores hasta sus fases correspondientes. Revisión acumulativa de E01 (05–10). E49: cinco de doce entradas completas. Siguiente: Culto a los antepasados en China (E49.3b).
+
 - [x] [Laozi y el Dao De Jing](es/religiones/taoismo/fundamentos/laozi-dao-de-jing.md) — 12.127 palabras de cuerpo, 21 figuras y 29 fuentes.
-- Zhuangzi
-- Confucio y las Analectas
-- El panteón chino
-- Los Ocho Inmortales
+- [x] [Zhuangzi](es/religiones/taoismo/fundamentos/zhuangzi.md) — 5.576 palabras de cuerpo, 15 figuras y 9 fuentes.
+- [x] [Confucio y las Analectas](es/religiones/confucianismo/fundamentos/confucio-analectas.md) — 5.360 palabras de cuerpo, 16 figuras y 10 fuentes.
+- [x] [El panteón chino](es/religiones/china-pop/fundamentos/panteon-chino.md) — 6.563 palabras de cuerpo, 16 figuras y 45 fuentes.
+- [x] [Los Ocho Inmortales](es/religiones/taoismo/fundamentos/ocho-inmortales.md) — 5.815 palabras de cuerpo, 17 figuras y 22 fuentes.
 - Culto a los antepasados en China
 - Los kami y la mitología japonesa
 - El Kojiki y el Nihon Shoki

@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 11986
+palabras: 12115
 fuentes:
   - "https://academic.oup.com/book/50014/chapter-abstract/422709244"
   - "https://gretil.sub.uni-goettingen.de/gretil.htm"
@@ -660,6 +660,12 @@ fuentes:
   - "https://www.metmuseum.org/ko/essays/daoism-and-daoist-art"
   - "https://www.metmuseum.org/art/collection/search/44239"
   - "https://plato.stanford.edu/entries/daoism-religion/"
+  - "https://ctext.org/zhuangzi"
+  - "https://whc.unesco.org/en/list/704"
+  - "https://archive.artic.edu/taoism/glossary/three-purities.php"
+  - "https://www.heritagemuseum.gov.hk/documents/Exhibitions/Permanent/chineseart/TTTG_booklet_part2_MAR15.pdf"
+  - "https://art.thewalters.org/object/35.70/"
+  - "https://blogs.ashmolean.org/easternart/2018/03/16/chinese-new-year-prints/index.html"
 ---
 
 # Simbología religiosa comparada
@@ -1560,6 +1566,12 @@ El [[taoismo/fundamentos/laozi-dao-de-jing|Dao De Jing]] emplea el agua (capítu
 
 El maestro que atraviesa la frontera en un bovino y la figura venerada como Taishang Laojun corresponden a recepciones artísticas y religiosas de Laozi. Un ejemplo es el relieve Qing de nefrita del Met (02.18.449), una obra muy posterior al periodo biográfico atribuido al maestro. Los Tres Puros del panteón taoísta no son los tres tesoros del capítulo 67 (compasión, frugalidad y renuncia al afán de precedencia). [646, 647, 648]
 
+## Iconografía de los clásicos chinos y del panteón
+
+La mariposa del capítulo 2, el gran pájaro Peng y el cocinero Ding del [[taoismo/fundamentos/zhuangzi|Zhuangzi]] son imágenes narrativas, no emblemas institucionales. La iconografía ritual de [[confucianismo/fundamentos/confucio-analectas|Confucio]] se documenta en el conjunto histórico de Qufu y en representaciones del maestro, no en retratos comprobados de su vida. [649, 650]
+
+En el [[china-pop/fundamentos/panteon-chino|panteón chino]] se distinguen los Tres Puros, los protectores territoriales y domésticos y las figuras budistas. Los guardianes de puerta Qin Qiong y Yuchi Gong se representan en parejas de estampas de Año Nuevo. Los [[taoismo/fundamentos/ocho-inmortales|Ocho Inmortales]] se identifican habitualmente mediante muleta/calabaza, abanico, tambor de bambú, espada, loto, cesta, flauta y tablillas. Los Ocho Ocultos contienen los atributos sin sus portadores; la pintura de Zhu Wenxin de 1813 muestra que determinadas iconografías cambian. No son los ocho símbolos auspiciosos budistas. [651, 652, 653, 654]
+
 ## Fuentes
 
 - The Metropolitan Museum of Art. [The Art of South and Southeast Asia: A Resource for Educators](https://resources.metmuseum.org/resources/metpublications/pdf/The_Art_of_South_and_Southeast_Asia_A_Resource_for_Educators.pdf). Apartados de iconografía budista.
@@ -2292,3 +2304,9 @@ El maestro que atraviesa la frontera en un bovino y la figura venerada como Tais
 646. [The Metropolitan Museum of Art, Daoism and Daoist Art](https://www.metmuseum.org/ko/essays/daoism-and-daoist-art).
 647. [The Metropolitan Museum of Art, Laozi crossing the Han Pass, 02.18.449](https://www.metmuseum.org/art/collection/search/44239).
 648. [Fabrizio Pregadio, Religious Daoism, Stanford Encyclopedia of Philosophy](https://plato.stanford.edu/entries/daoism-religion/).
+649. [Chinese Text Project, Zhuangzi](https://ctext.org/zhuangzi).
+650. [UNESCO, templo y cementerio de Confucio y residencia Kong en Qufu](https://whc.unesco.org/en/list/704).
+651. [Art Institute of Chicago, Three Purities](https://archive.artic.edu/taoism/glossary/three-purities.php).
+652. [Hong Kong Heritage Museum, Discovering the Past, parte 2](https://www.heritagemuseum.gov.hk/documents/Exhibitions/Permanent/chineseart/TTTG_booklet_part2_MAR15.pdf).
+653. [Walters Art Museum, Zhu Wenxin, The Eight Immortals, 35.70 (1813)](https://art.thewalters.org/object/35.70/).
+654. [Ashmolean Museum, Chinese New Year Prints](https://blogs.ashmolean.org/easternart/2018/03/16/chinese-new-year-prints/index.html).

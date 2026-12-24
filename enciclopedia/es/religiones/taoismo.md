@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E52
-palabras: 117
+palabras: 143
 fuentes:
   - "https://plato.stanford.edu/entries/laozi/"
   - "https://plato.stanford.edu/entries/daoism-religion/"
@@ -17,6 +17,8 @@ Conjunto de tradiciones del pensamiento y la religión de China, relacionadas co
 ## Fundamentos
 
 - [[taoismo/fundamentos/laozi-dao-de-jing|Laozi y el Dao De Jing]]: figura del maestro, manuscritos de Guodian y Mawangdui, conceptos, guía de los 81 capítulos, tradición comentarial, deificación, iconografía y recepción.
+- [[taoismo/fundamentos/zhuangzi|Zhuangzi]]: identidad histórica, corpus recibido, conceptos, guía de los 33 capítulos, comentario y recepción.
+- [[taoismo/fundamentos/ocho-inmortales|Los Ocho Inmortales]]: ocho perfiles, transformación, cruce del mar, atributos y cultos.
 
 La cultura del cultivo corporal china ha influido también en nuevos movimientos. [[falun|Falun Gong]] surgió públicamente en el contexto del qigong en 1992 y reutiliza vocabulario taoísta y budista en sus propias enseñanzas; no acredita filiación formal con una orden taoísta. [3]
 

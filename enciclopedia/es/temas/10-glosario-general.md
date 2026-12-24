@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 11964
+palabras: 12100
 fuentes:
   - "https://fid4sa-repository.ub.uni-heidelberg.de/110/1/VedicCanon_1997.pdf"
   - "https://vedicheritage.gov.in/introduction/"
@@ -775,6 +775,10 @@ fuentes:
   - "https://plato.stanford.edu/entries/daoism/"
   - "https://plato.stanford.edu/entries/daoism-religion/"
   - "https://www.degruyterbrill.com/document/doi/10.1525/9780520923126/html"
+  - "https://ctext.org/zhuangzi"
+  - "https://ctext.org/analects"
+  - "https://afe.easia.columbia.edu/cosmos/prb/heavenly.htm"
+  - "https://www.heritagemuseum.gov.hk/documents/Exhibitions/Permanent/chineseart/TTTG_booklet_part2_MAR15.pdf"
 ---
 
 # Glosario general
@@ -1819,6 +1823,14 @@ Qigong designa un conjunto diverso de prácticas de movimiento, respiración y a
 
 **Wu wei (無為):** no acción en sentido de actuar sin intervención forzada, concepto discutido que no equivale automáticamente a pasividad. **Ziran (自然):** aquello que es así por sí mismo, naturalidad o espontaneidad. **Pu (樸):** madera sin tallar, imagen de sencillez. **Sanqing (Tres Puros):** grupo de figuras del panteón taoísta, incluido Daode Tianzun, asociado a Taishang Laojun; distintos de los tres tesoros, capítulo 67. **Xiang'er:** comentario religioso temprano del Laozi vinculado a la tradición de los Maestros Celestiales. [753, 754, 755, 756]
 
+## Vocabulario de Zhuangzi, las Analectas y el panteón
+
+**Hua (化):** transformación; en el [[taoismo/fundamentos/zhuangzi|Zhuangzi]], cambio entre formas de existencia. **Xinzhai (心齋):** ayuno del corazón-mente, capítulo 4; imagen de receptividad, no instrucción dietética. **Zuowang (坐忘):** sentarse y olvidar, capítulo 6; posteriormente reelaborado por tradiciones de cultivo. [757]
+
+**Ren (仁):** humanidad o sentido humano. **Yi (義):** rectitud. **Li (禮):** rito y corrección ceremonial. **Xiao (孝):** responsabilidad filial. **Junzi (君子):** noble o persona ejemplar en función del contexto; en las [[confucianismo/fundamentos/confucio-analectas|Analectas]] adquiere significación ética. **Zhengming (正名):** rectificación de los nombres, coherencia entre denominación y conducta. [758]
+
+**Shen (神):** divinidad o espíritu, de alcance variable. **Sanguan (三官):** los Tres Oficiales del cielo, tierra y aguas, distintos de Sanqing, los Tres Puros del [[china-pop/fundamentos/panteon-chino|panteón chino]]. **Xian (仙):** inmortal o trascendente, no afirmación biológica verificable. **Baxian (八仙):** los [[taoismo/fundamentos/ocho-inmortales|Ocho Inmortales]]. **An baxian:** atributos de los ocho sin la representación de sus portadores. [759, 760]
+
 ## Fuentes
 
 - Relitree. [Guía para agentes y colaboradores](https://github.com/AlejandroPico/Relitree/blob/main/agentes.md).
@@ -2672,3 +2684,7 @@ Qigong designa un conjunto diverso de prácticas de movimiento, respiración y a
 754. [Stanford Encyclopedia of Philosophy, Daoism](https://plato.stanford.edu/entries/daoism/).
 755. [Fabrizio Pregadio, Religious Daoism, Stanford Encyclopedia of Philosophy](https://plato.stanford.edu/entries/daoism-religion/).
 756. [Stephen R. Bokenkamp, Early Daoist Scriptures (1997), University of California Press](https://www.degruyterbrill.com/document/doi/10.1525/9780520923126/html).
+757. [Chinese Text Project, Zhuangzi](https://ctext.org/zhuangzi).
+758. [Chinese Text Project, Analectas](https://ctext.org/analects).
+759. [Columbia University, Living in the Chinese Cosmos](https://afe.easia.columbia.edu/cosmos/prb/heavenly.htm).
+760. [Hong Kong Heritage Museum, Discovering the Past, parte 2](https://www.heritagemuseum.gov.hk/documents/Exhibitions/Permanent/chineseart/TTTG_booklet_part2_MAR15.pdf).

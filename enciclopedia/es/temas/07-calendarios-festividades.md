@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 11387
+palabras: 11527
 fuentes:
   - "https://books.google.com/books?vid=ISBN0521438780"
   - "https://academic.oup.com/book/36659"
@@ -578,6 +578,12 @@ fuentes:
   - "https://plato.stanford.edu/entries/laozi/"
   - "https://www2.siksikyuen.org.hk/zh-HK/religious-affairs/news/content/2016/04/14/7ca34819-23cc-47ae-bbcc-521c22b13ac9"
   - "https://plato.stanford.edu/entries/daoism-religion/"
+  - "https://en.daoinfo.org/index.php?mobileaction=toggle_view_mobile&title=The_Three_Great_Emperor-Officials"
+  - "https://ich.unesco.org/en/RL/mazu-belief-and-customs-00227"
+  - "https://www.metmuseum.org/art/collection/search/679188"
+  - "https://afe.easia.columbia.edu/cosmos/prb/earthly.htm"
+  - "https://en.daoinfo.org/index.php?mobileaction=toggle_view_mobile&title=Eight_Immortals_Temple_%28Baxiangong%29_%2C_Xi%27an"
+  - "https://whc.unesco.org/en/list/704"
 ---
 
 # Calendarios y festividades del mundo
@@ -1484,6 +1490,12 @@ En Mongolia, Tsagaan Sar —el Mes Blanco— integra la celebración lunisolar d
 
 Diversas comunidades conmemoran a Taishang Laojun, el Altísimo Señor Lao, el día quince del segundo mes lunar. La fecha litúrgica tradicional no establece la fecha histórica del nacimiento del autor atribuido del [[taoismo/fundamentos/laozi-dao-de-jing|Dao De Jing]]. La organización Sik Sik Yuen documentó una ceremonia celebrada el 23 de marzo de 2016, fecha gregoriana correspondiente a ese día lunar en aquel año. Las actividades de otras comunidades, incluidos los festivales públicos celebrados en jornadas diferentes, deben documentarse según su calendario concreto y no extrapolar esa fecha gregoriana a otros años. El texto antiguo no instituye todas las celebraciones de las escuelas taoístas posteriores. [565, 566, 567]
 
+## Ocasiones de culto y calendarios chinos
+
+Los Tres Oficiales tienen conmemoraciones el día quince de los meses primero, séptimo y décimo del calendario lunar. En el [[china-pop/fundamentos/panteon-chino|panteón chino]], las costumbres vinculadas al final de año incluyen el viaje de Zaojun, dios del fogón; Qixi cae el séptimo día del séptimo mes, y Medio Otoño el quince del octavo mes, con relatos de Zhinu y Niulang, y de Chang'e, respectivamente. Meizhou documenta conmemoraciones propias de Mazu. [568, 569, 570, 571]
+
+El monasterio de los [[taoismo/fundamentos/ocho-inmortales|Ocho Inmortales]] de Xi’an es un lugar de culto colectivo; no hay una fecha de nacimiento histórica compartida por los ocho. En Qufu existen instituciones de memoria ritual de [[confucianismo/fundamentos/confucio-analectas|Confucio]] cuyo calendario depende del acto y de su organización. El texto de [[taoismo/fundamentos/zhuangzi|Zhuangzi]] no establece por sí solo un calendario litúrgico de todas las comunidades daoístas. No se convierte ninguna fecha lunar a gregoriana sin especificar año. [572, 573]
+
 ## Fuentes
 
 - U.S. Naval Observatory. [Introduction to Calendars](https://aa.usno.navy.mil/faq/calendars).
@@ -2118,3 +2130,9 @@ Diversas comunidades conmemoran a Taishang Laojun, el Altísimo Señor Lao, el d
 565. [Alan K. L. Chan, Laozi, Stanford Encyclopedia of Philosophy](https://plato.stanford.edu/entries/laozi/).
 566. [Sik Sik Yuen, celebración de Taishang Daozu, 23 de marzo de 2016](https://www2.siksikyuen.org.hk/zh-HK/religious-affairs/news/content/2016/04/14/7ca34819-23cc-47ae-bbcc-521c22b13ac9).
 567. [Fabrizio Pregadio, Religious Daoism, Stanford Encyclopedia of Philosophy](https://plato.stanford.edu/entries/daoism-religion/).
+568. [Daoist Culture Centre, The Three Great Emperor-Officials](https://en.daoinfo.org/index.php?mobileaction=toggle_view_mobile&title=The_Three_Great_Emperor-Officials).
+569. [UNESCO, Mazu belief and customs](https://ich.unesco.org/en/RL/mazu-belief-and-customs-00227).
+570. [Metropolitan Museum of Art, Three scenes from festivals of the twelve months](https://www.metmuseum.org/art/collection/search/679188).
+571. [Columbia University, The Earthly Domain](https://afe.easia.columbia.edu/cosmos/prb/earthly.htm).
+572. [Daoist Culture Centre, Eight Immortals Temple (Baxiangong), Xi’an](https://en.daoinfo.org/index.php?mobileaction=toggle_view_mobile&title=Eight_Immortals_Temple_%28Baxiangong%29_%2C_Xi%27an).
+573. [UNESCO, Qufu](https://whc.unesco.org/en/list/704).

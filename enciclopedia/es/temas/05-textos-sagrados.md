@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 12665
+palabras: 12774
 fuentes:
   - "https://obnb.uk/p16707532-the-rigveda-the-earliest-religious-poetry-of-india"
   - "https://fid4sa-repository.ub.uni-heidelberg.de/110/1/VedicCanon_1997.pdf"
@@ -717,6 +717,12 @@ fuentes:
   - "https://ctext.org/dao-de-jing"
   - "https://plato.stanford.edu/entries/neo-daoism/"
   - "https://www.degruyterbrill.com/document/doi/10.1525/9780520923126/html"
+  - "https://ctext.org/zhuangzi"
+  - "https://iep.utm.edu/daoismdaoist-philosophy/"
+  - "https://ctext.org/analects"
+  - "https://philpapers.org/archive/VANCSE-4.pdf"
+  - "https://plato.stanford.edu/entries/zhu-xi/"
+  - "https://en.daoinfo.org/index.php?mobileaction=toggle_view_desktop&title=The_Eight_Immortals"
 ---
 
 # Textos sagrados del mundo comparados
@@ -1653,6 +1659,12 @@ El [[taoismo/fundamentos/laozi-dao-de-jing|Dao De Jing]] es un clásico atribuid
 
 Las obras comentadas atribuidas a Heshang Gong y Wang Bi constituyen tradiciones textuales de gran influencia. El comentario Xiang'er, vinculado a los Maestros Celestiales, muestra una recepción religiosa temprana diferenciada. La guía de los 81 capítulos de la ficha utiliza el texto recibido y remite a la traducción de James Legge de 1891 en Chinese Text Project; no sustituye al original ni reproduce una versión moderna. [702, 703, 704]
 
+## Zhuangzi, Analectas y narraciones de inmortales
+
+El [[taoismo/fundamentos/zhuangzi|Zhuangzi]] conserva 33 capítulos en la edición transmitida de Guo Xiang: 7 interiores, 15 exteriores y 11 diversos; el inventario Han mencionaba 52. La clasificación distingue materiales recibidos de la atribución biográfica a Zhuang Zhou. No permite reconstruir los capítulos perdidos. [705, 706]
+
+Las [[confucianismo/fundamentos/confucio-analectas|Analectas]] (Lunyu) reúnen veinte libros en su forma recibida; los dichos, diálogos y recuerdos no son un autógrafo del maestro Kong. Los testimonios manuscritos Han de Dingzhou permiten estudiar variantes. Zhu Xi las integró en los Cuatro Libros durante Song. Las narraciones de los [[taoismo/fundamentos/ocho-inmortales|Ocho Inmortales]] circulan en registros, drama y literatura, incluido Dongyou ji; no constituyen una escritura canónica única de todo el [[china-pop/fundamentos/panteon-chino|panteón chino]]. [707, 708, 709, 710]
+
 ## Fuentes
 
 - UNESCO. [Tradition of Vedic chanting](https://ich.unesco.org/en/RL/vedic-chanting-00062).
@@ -2444,3 +2456,9 @@ Las obras comentadas atribuidas a Heshang Gong y Wang Bi constituyen tradiciones
 702. [Dao De Jing, texto chino recibido y traducción de James Legge (Chinese Text Project)](https://ctext.org/dao-de-jing).
 703. [Stanford Encyclopedia of Philosophy, Neo-Daoism](https://plato.stanford.edu/entries/neo-daoism/).
 704. [Stephen R. Bokenkamp, Early Daoist Scriptures (1997), University of California Press](https://www.degruyterbrill.com/document/doi/10.1525/9780520923126/html).
+705. [Zhuangzi, texto chino y traducción de James Legge (Chinese Text Project)](https://ctext.org/zhuangzi).
+706. [Internet Encyclopedia of Philosophy, Daoist Philosophy](https://iep.utm.edu/daoismdaoist-philosophy/).
+707. [Analectas, texto chino y traducción de James Legge (Chinese Text Project)](https://ctext.org/analects).
+708. [Paul van Els, Confucius’s Sayings Entombed](https://philpapers.org/archive/VANCSE-4.pdf).
+709. [Stanford Encyclopedia of Philosophy, Zhu Xi](https://plato.stanford.edu/entries/zhu-xi/).
+710. [Daoist Culture Centre, The Eight Immortals](https://en.daoinfo.org/index.php?mobileaction=toggle_view_desktop&title=The_Eight_Immortals).

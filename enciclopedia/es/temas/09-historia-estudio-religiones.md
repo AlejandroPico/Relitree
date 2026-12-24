@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 12245
+palabras: 12387
 fuentes:
   - "https://fid4sa-repository.ub.uni-heidelberg.de/110/1/VedicCanon_1997.pdf"
   - "https://ich.unesco.org/en/RL/vedic-chanting-00062"
@@ -833,6 +833,11 @@ fuentes:
   - "https://plato.stanford.edu/entries/daoism-religion/"
   - "https://www.degruyterbrill.com/document/doi/10.1525/9780520923126/html"
   - "https://www.mdpi.com/2077-1444/13/4/347"
+  - "https://ctext.org/shiji/kong-zi-shi-jia/zh"
+  - "https://plato.stanford.edu/entries/zhuangzi/"
+  - "https://philpapers.org/archive/VANCSE-4.pdf"
+  - "https://afe.easia.columbia.edu/cosmos/prb/heavenly.htm"
+  - "https://www.rom.on.ca/magazine/lost-companions"
 ---
 
 # Historia del estudio de las religiones
@@ -1744,6 +1749,12 @@ El encuentro de Altan Kan y Sönam Gyatso en 1578 es un hito de difusión Gelug 
 La biografía de Laozi en el capítulo 63 del Shiji, asociado a Sima Qian, conserva tradiciones como la consulta de Confucio al sabio custodio de los archivos y la entrega del libro a Yin Xi. Registra asimismo incertidumbres de identidad. Las imágenes posteriores de estos relatos no establecen que las escenas ocurrieran de la forma exacta que presentan. El estudio [[taoismo/fundamentos/laozi-dao-de-jing|Laozi y el Dao De Jing]] distingue esas noticias de los testimonios de Guodian (tumba hacia 300 a. C.) y Mawangdui (tumba 3 cerrada en 168 a. C.) y de sus recepciones futuras. [811, 812, 813]
 
 La veneración religiosa de Laojun, la revelación tradicional a Zhang Daoling en 142 d. C., el comentario Xiang'er y la reivindicación genealógica de la casa imperial Tang se documentan en sus propios contextos. La historia de la filosofía y la de las instituciones religiosas se entrecruzan, sin que deban aplicarse las categorías posteriores a todos los lectores de los Estados Combatientes. [814, 815, 816]
+
+## Formación literaria, variantes y documentos visuales de China
+
+Sima Qian reúne las memorias biográficas de Zhuang Zhou en el capítulo 63 del Shiji y del maestro Kong en el 47. Los estudios de [[taoismo/fundamentos/zhuangzi|Zhuangzi]] y de [[confucianismo/fundamentos/confucio-analectas|Confucio y las Analectas]] distinguen la cronología biográfica tradicional, la selección editorial y las variantes manuscritas. El trabajo de Van Els sobre materiales Han permite examinar dichos transmitidos en bambú sin identificar automáticamente esos testimonios con cada versión bibliográfica de Lu, Qi o caracteres antiguos. [811, 817, 818, 819]
+
+El estudio del [[china-pop/fundamentos/panteon-chino|panteón chino]] separa modelos de administración celeste, cultos locales y recepción de tradiciones budistas y daoístas. El Royal Ontario Museum, al examinar pinturas parciales de los [[taoismo/fundamentos/ocho-inmortales|Ocho Inmortales]], conserva alternativas de identificación de una figura: una obra material no siempre aporta suficientes pruebas de qué personaje representa. La crítica de fuentes debe reconocer esas incertidumbres en lugar de tratar las leyendas como cronologías de acontecimientos comprobados. [820, 821]
 
 ## Fuentes
 
@@ -2663,3 +2674,8 @@ La veneración religiosa de Laojun, la revelación tradicional a Zhang Daoling e
 814. [Fabrizio Pregadio, Religious Daoism, Stanford Encyclopedia of Philosophy](https://plato.stanford.edu/entries/daoism-religion/).
 815. [Stephen R. Bokenkamp, Early Daoist Scriptures (1997), University of California Press](https://www.degruyterbrill.com/document/doi/10.1525/9780520923126/html).
 816. [Structure and Meaning in the Interpretation of the Laozi, Religions (2022)](https://www.mdpi.com/2077-1444/13/4/347).
+817. [Sima Qian, Shiji, capítulo 47, Chinese Text Project](https://ctext.org/shiji/kong-zi-shi-jia/zh).
+818. [Stanford Encyclopedia of Philosophy, Zhuangzi](https://plato.stanford.edu/entries/zhuangzi/).
+819. [Paul van Els, Confucius’s Sayings Entombed](https://philpapers.org/archive/VANCSE-4.pdf).
+820. [Columbia University, Living in the Chinese Cosmos](https://afe.easia.columbia.edu/cosmos/prb/heavenly.htm).
+821. [Royal Ontario Museum, Lost Companions](https://www.rom.on.ca/magazine/lost-companions).
