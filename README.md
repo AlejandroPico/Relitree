@@ -1,6 +1,8 @@
 # Relitree
 
-**Versión 1.8.144**
+**Versión 1.8.145**
+
+E50.1 completa Ritos prehistóricos de Asia oriental (10.985 palabras de cuerpo, 17 esquemas originales y 29 referencias numeradas). Xiamabei, Shiyu, Zhoukoudian, Shuidonggou, Tianyuan, Sakitari, Shiraho-Saonetabaru, comparación con Denisova y Yana y transición al Holoceno. Se distinguen evidencias arqueológicas, prácticas funerarias e hipótesis religiosas; se retira la derivación no documentada desde sasia-pre. Revisión acumulativa de E01 (04–10). Las reproducciones documentales se enlazan mediante sus fichas institucionales y artículos científicos, sin descarga local. E50: una de doce fichas completas. Siguiente: Bon (E50.2, bon).
 
 E49.5b y E49.6a–b completan Chamanismo coreano (5.698 palabras de cuerpo, 12 figuras y 23 referencias), Persecuciones religiosas en China (5.584 palabras, 14 figuras y 22 referencias) y Religión y Estado en Japón (5.505 palabras, 15 figuras y 22 referencias). En conjunto: 16.787 palabras de cuerpo, 41 figuras (35 esquemas originales y seis reproducciones documentales acreditadas) y 67 referencias numeradas por artículo acumuladas. Corea: especialistas, historia, divinidades, gut, ritos de difuntos, celebraciones de Gangneung y Jeju, y patrimonio vivo. China: campañas antibudistas, misiones, época republicana, Revolución Cultural, regulación contemporánea, libertades religiosas y contraste de fuentes oficiales e independientes. Japón: corte antigua, sincretismo, Tokugawa, Meiji, sintoísmo estatal, Directiva de 1945, Constitución de 1946–1947 y jurisprudencia Tsu y Ehime. Revisión acumulativa de E01 (05–10). Las fichas principales de Religión tradicional china, Muismo coreano, Sintoísmo y Sintoísmo estatal conservan sus borradores E50, E51 y E52. E49 cerrada: doce de doce entradas completas. Siguiente: Ritos prehistóricos de Asia oriental (E50.1, aso-paleo).
 

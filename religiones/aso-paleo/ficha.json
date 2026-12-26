@@ -5,12 +5,7 @@
   "fin": -7000,
   "tipo": "rit",
   "importancia": 4,
-  "padres": [
-    {
-      "id": "sasia-pre",
-      "relacion": "derivacion"
-    }
-  ],
+  "padres": [],
   "influencias": [],
   "icono": {
     "archivo": "icono.svg",

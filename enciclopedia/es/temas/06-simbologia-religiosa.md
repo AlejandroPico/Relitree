@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 12319
+palabras: 12372
 fuentes:
   - "https://academic.oup.com/book/50014/chapter-abstract/422709244"
   - "https://gretil.sub.uni-goettingen.de/gretil.htm"
@@ -675,6 +675,8 @@ fuentes:
   - "https://www.pewresearch.org/religion/2023/08/30/government-policy-toward-religion-in-the-peoples-republic-of-china-a-brief-history/"
   - "https://d-museum.kokugakuin.ac.jp/eos/detail/?id=8851"
   - "https://d-museum.kokugakuin.ac.jp/eos/detail/?id=8865"
+  - "https://www.sciencedirect.com/science/article/pii/S0278416517300673"
+  - "https://pubmed.ncbi.nlm.nih.gov/34837740/"
 ---
 
 # Simbología religiosa comparada
@@ -1593,6 +1595,10 @@ Las pinturas musindo, expuestas en [[muismo/fundamentos/chamanismo-coreano|chama
 
 En China y Japón es imprescindible distinguir los símbolos religiosos de los emblemas que una autoridad política selecciona o regula. Los cambios sobre imágenes y espacios de culto en las [[china-pop/fundamentos/persecuciones-religiosas-china|persecuciones religiosas en China]] y la separación de kami y budas en [[shinto/fundamentos/religion-estado-japon|religión y Estado en Japón]] alteraron la cultura material sin que sus efectos fueran idénticos en todos los lugares. [661, 662, 663]
 
+### Adornos paleolíticos de Asia oriental
+
+En [[aso-paleo|Asia oriental prehistórica]], las cuentas de cáscara de huevo de avestruz de Shuidonggou conservan pigmentos y huellas de uso; los adornos de Zhoukoudian incluyen dientes y otros soportes con variantes regionales. La comparación de sus materiales, fabricación y montaje permite estudiar convenciones sociales sin identificar dioses ni reproducir un emblema religioso antiguo. [664, 665]
+
 ## Fuentes
 
 - The Metropolitan Museum of Art. [The Art of South and Southeast Asia: A Resource for Educators](https://resources.metmuseum.org/resources/metpublications/pdf/The_Art_of_South_and_Southeast_Asia_A_Resource_for_Educators.pdf). Apartados de iconografía budista.
@@ -2340,3 +2346,6 @@ En China y Japón es imprescindible distinguir los símbolos religiosos de los e
 661. [Pew Research Center, Government Policy Toward Religion in the People's Republic of China: A Brief History (2023)](https://www.pewresearch.org/religion/2023/08/30/government-policy-toward-religion-in-the-peoples-republic-of-china-a-brief-history/).
 662. [Kokugakuin University, Encyclopedia of Shinto: Shinbutsu bunri](https://d-museum.kokugakuin.ac.jp/eos/detail/?id=8851).
 663. [Kokugakuin University, Encyclopedia of Shinto: State Shinto](https://d-museum.kokugakuin.ac.jp/eos/detail/?id=8865).
+
+664. [Pitarch Martí et al. (2017), The earliest evidence of coloured ornaments in China](https://www.sciencedirect.com/science/article/pii/S0278416517300673).
+665. [d’Errico et al. (2021), Zhoukoudian Upper Cave personal ornaments and ochre: Rediscovery and reevaluation](https://pubmed.ncbi.nlm.nih.gov/34837740/).

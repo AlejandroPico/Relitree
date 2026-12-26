@@ -1079,7 +1079,9 @@ Las primeras entregas cubren los movimientos judíos modernos. Los Saduceos se s
 
 ## Fase E50 · China, Japón y Corea · tradiciones (1/3)
 
-- Ritos prehistóricos de Asia oriental (`aso-paleo`)
+**Entrega 50.1.** Relitree 1.8.145. E50.1 completa Ritos prehistóricos de Asia oriental (10.985 palabras de cuerpo, 17 esquemas originales y 29 referencias numeradas). Xiamabei, Shiyu, Zhoukoudian, Shuidonggou, Tianyuan, Sakitari, Shiraho-Saonetabaru, comparación con Denisova y Yana y transición al Holoceno. Se distinguen evidencias arqueológicas, prácticas funerarias e hipótesis religiosas; se retira la derivación no documentada desde sasia-pre. Revisión acumulativa de E01 (04–10). Las reproducciones documentales se enlazan mediante sus fichas institucionales y artículos científicos, sin descarga local. E50: una de doce fichas completas. Siguiente: Bon (E50.2, bon).
+
+- [x] [Ritos prehistóricos de Asia oriental](es/religiones/aso-paleo.md) — 10.985 palabras de cuerpo, 17 figuras y 29 fuentes.
 - Bon (`bon`)
 - Cheondoísmo (`cheondo`)
 - Cultos neolíticos de China (`china-neo`)

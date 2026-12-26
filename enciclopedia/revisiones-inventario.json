@@ -94,5 +94,11 @@
     "clave": "relacion:cisma:sijismo:namdhari:principal",
     "motivo": "El movimiento organizado por Ram Singh en 1857 se estudia como reforma interna del sijismo con una autoridad propia, no como acto formal de cisma.",
     "fuente": "https://academic.oup.com/book/40079/chapter-abstract/340996456"
+  },
+  {
+    "base": "dcd6c344e5d868232f1c6d0b4bb621a6de0bb217",
+    "clave": "relacion:derivacion:sasia-pre:aso-paleo:principal",
+    "motivo": "Los paralelos de ornamentación y las evidencias de movilidad y ocupación paleolítica no acreditan una derivación religiosa desde el sur de Asia. La ficha estudia evidencias y cronologías regionales sin postular una tradición matriz.",
+    "fuente": "https://www.nature.com/articles/s41559-023-02294-4"
   }
 ]

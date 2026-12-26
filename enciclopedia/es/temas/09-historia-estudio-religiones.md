@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 12627
+palabras: 12691
 fuentes:
   - "https://fid4sa-repository.ub.uni-heidelberg.de/110/1/VedicCanon_1997.pdf"
   - "https://ich.unesco.org/en/RL/vedic-chanting-00062"
@@ -855,6 +855,10 @@ fuentes:
   - "https://d-museum.kokugakuin.ac.jp/eos/detail/?id=8865"
   - "https://www.courts.go.jp/english/Judgments/search/51/index.html"
   - "https://www.courts.go.jp/english/Judgments/search/312/index.html"
+  - "https://ivpp.cas.cn/sourcedb/zw/lwk/201810/t20181015_5142366.html"
+  - "https://pubmed.ncbi.nlm.nih.gov/34837740/"
+  - "https://www.nature.com/articles/s41586-022-04445-2"
+  - "https://www.nature.com/articles/s41586-023-06035-2"
 ---
 
 # Historia del estudio de las religiones
@@ -1784,6 +1788,10 @@ Los manuscritos del [[shinto/fundamentos/kojiki-nihon-shoki|Kojiki y Nihon Shoki
 El estudio del [[muismo/fundamentos/chamanismo-coreano|chamanismo coreano]] combina fuentes literarias como el poema de Yi Gyu-bo, etnografía de especialistas, fichas museísticas y documentación de patrimonio vivo. La observación de una actuación reciente no reconstruye automáticamente la práctica de la Antigüedad. [830, 831, 832]
 
 En las [[china-pop/fundamentos/persecuciones-religiosas-china|persecuciones religiosas en China]] se contrasta la historiografía de las campañas antibudistas con normas contemporáneas y evaluaciones de derechos humanos, entre ellas la de OHCHR sobre Xinjiang y la respuesta gubernamental. En [[shinto/fundamentos/religion-estado-japon|religión y Estado en Japón]], las categorías del sintoísmo estatal deben leerse en su contexto histórico, y las decisiones judiciales de Tsu y Ehime interpretarse en las circunstancias concretas de cada caso. [833, 834, 835, 836, 837, 838]
+
+### Nuevos métodos en la prehistoria de Asia oriental
+
+La investigación de [[aso-paleo|los ritos prehistóricos de Asia oriental]] incluye la revisión cronológica de Zhoukoudian (2018), la reevaluación de sus adornos y ocre (2021), la documentación de la preparación de pigmentos de Xiamabei (2022) y la recuperación de ADN de un colgante de Denisova (2023). Datación, residuos y datos genéticos responden a preguntas diferentes; no permiten leer directamente el significado religioso de un artefacto. [839, 840, 841, 842]
 
 ## Fuentes
 
@@ -2725,3 +2733,8 @@ En las [[china-pop/fundamentos/persecuciones-religiosas-china|persecuciones reli
 836. [Kokugakuin University, Encyclopedia of Shinto: State Shinto](https://d-museum.kokugakuin.ac.jp/eos/detail/?id=8865).
 837. [Tribunal Supremo de Japón, sentencia de Tsu (1977), traducción oficial](https://www.courts.go.jp/english/Judgments/search/51/index.html).
 838. [Tribunal Supremo de Japón, sentencia de Ehime, 02-04-1997](https://www.courts.go.jp/english/Judgments/search/312/index.html).
+
+839. [Li et al. (2018), Re-dating Zhoukoudian Upper Cave](https://ivpp.cas.cn/sourcedb/zw/lwk/201810/t20181015_5142366.html).
+840. [d’Errico et al. (2021), Zhoukoudian Upper Cave personal ornaments and ochre: Rediscovery and reevaluation](https://pubmed.ncbi.nlm.nih.gov/34837740/).
+841. [Wang et al. (2022), Innovative ochre processing and tool use in China 40,000 years ago](https://www.nature.com/articles/s41586-022-04445-2).
+842. [Essel et al. (2023), Ancient human DNA recovered from a Palaeolithic pendant](https://www.nature.com/articles/s41586-023-06035-2).

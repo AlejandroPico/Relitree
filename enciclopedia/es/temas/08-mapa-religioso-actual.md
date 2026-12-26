@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 12017
+palabras: 12067
 fuentes:
   - "https://www.pewresearch.org/religion/2025/06/09/hindu-population-change/"
   - "https://pluralism.org/hinduism"
@@ -668,6 +668,8 @@ fuentes:
   - "https://www.pewresearch.org/religion/2023/08/30/measuring-religion-in-china/"
   - "https://www.uscirf.gov/sites/default/files/2025-04/China%202025%20USCIRF%20Annual%20Report.pdf"
   - "https://laws.e-gov.go.jp/law/326AC0000000126"
+  - "https://pmc.ncbi.nlm.nih.gov/articles/PMC3568306/"
+  - "https://www.jstage.jst.go.jp/article/asj/130/1/130_220414/_article/-char/en"
 ---
 
 # Mapa religioso actual: demografía y tendencias
@@ -1562,6 +1564,10 @@ Las consultas, las ceremonias familiares y los festivales patrimoniales del [[mu
 
 El sistema de cinco religiones reconocidas de China no abarca toda la religiosidad popular ni permite conocer por sí solo el alcance de las [[china-pop/fundamentos/persecuciones-religiosas-china|persecuciones religiosas en China]]. Pew explica los límites de las preguntas de identidad y afiliación. En [[shinto/fundamentos/religion-estado-japon|religión y Estado en Japón]], el estatuto de una corporación religiosa es un dato jurídico, no un número de creyentes. No se extrapolan cifras desde el registro institucional. [649, 650, 651]
 
+### Presencia prehistórica y ausencia de demografía confesional
+
+La ficha [[aso-paleo|Ritos prehistóricos de Asia oriental]] representa contextos arqueológicos del Pleistoceno tardío, no afiliaciones contemporáneas. Las afinidades genéticas del individuo de Tianyuan y el número mínimo de individuos recuperados en Shiraho informan sobre presencia y restos humanos, no sobre censos de fieles. No se asigna ninguna cifra de adeptos. [652, 653]
+
 ## Fuentes
 
 - Conrad Hackett y colaboradores. [How the Global Religious Landscape Changed From 2010 to 2020](https://www.pewresearch.org/religion/2025/06/09/how-the-global-religious-landscape-changed-from-2010-to-2020/). Pew Research Center, 2025.
@@ -2275,3 +2281,6 @@ El sistema de cinco religiones reconocidas de China no abarca toda la religiosid
 649. [Pew Research Center, Measuring Religion in China (2023)](https://www.pewresearch.org/religion/2023/08/30/measuring-religion-in-china/).
 650. [USCIRF, Annual Report 2025: China](https://www.uscirf.gov/sites/default/files/2025-04/China%202025%20USCIRF%20Annual%20Report.pdf).
 651. [e-Gov Japón, Ley de Corporaciones Religiosas, Ley 126 de 1951](https://laws.e-gov.go.jp/law/326AC0000000126).
+
+652. [Fu et al. (2013), DNA analysis of an early modern human from Tianyuan Cave, China](https://pmc.ncbi.nlm.nih.gov/articles/PMC3568306/).
+653. [Anthropological Science (2022), Shiraho-Saonetabaru: distribución de huesos humanos y procesos de deposición](https://www.jstage.jst.go.jp/article/asj/130/1/130_220414/_article/-char/en).

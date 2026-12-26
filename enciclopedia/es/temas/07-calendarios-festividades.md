@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 11754
+palabras: 11811
 fuentes:
   - "https://books.google.com/books?vid=ISBN0521438780"
   - "https://academic.oup.com/book/36659"
@@ -594,6 +594,8 @@ fuentes:
   - "https://english.www.gov.cn/archive/laws_regulations/201911/20/content_WS5ed8856ec6d0b3f0e9499913.html"
   - "https://www.sara.gov.cn/static/content/xxgk/flfg/2018-10-08/1306305917129588736.html"
   - "https://www.sangiin.go.jp/eng/law/tcoj/index.htm"
+  - "https://www.jstage.jst.go.jp/article/asj/130/1/130_220414/_article/-char/en"
+  - "https://ivpp.cas.cn/sourcedb/zw/lwk/201810/t20181015_5142366.html"
 ---
 
 # Calendarios y festividades del mundo
@@ -1518,6 +1520,10 @@ En el [[muismo/fundamentos/chamanismo-coreano|chamanismo coreano]], el Danoje de
 
 La posibilidad de participar voluntariamente o abstenerse del culto importa en cualquier calendario. Las controversias descritas en [[china-pop/fundamentos/persecuciones-religiosas-china|persecuciones religiosas en China]] incluyen restricciones sobre actividades religiosas; en [[shinto/fundamentos/religion-estado-japon|religión y Estado en Japón]] el artículo 20 garantiza la libertad y protege frente a la obligación de participar en ritos. Una festividad pública, una devoción privada y un acto religioso estatal no son equivalentes. [581, 582, 583]
 
+### Estacionalidad y calendario en prehistoria
+
+En [[aso-paleo|los ritos prehistóricos de Asia oriental]] la repetición de una actividad y su eventual estacionalidad arqueológica no prueban una festividad ni una regla calendárica. Los lugares funerarios y pigmentos conservados no permiten fijar el día, la duración o el significado de una ceremonia. Las cronologías de laboratorio tampoco equivalen a los calendarios de los grupos estudiados. [584, 585]
+
 ## Fuentes
 
 - U.S. Naval Observatory. [Introduction to Calendars](https://aa.usno.navy.mil/faq/calendars).
@@ -2168,3 +2174,6 @@ La posibilidad de participar voluntariamente o abstenerse del culto importa en c
 581. [Consejo de Estado, Constitución de la República Popular China, artículo 36](https://english.www.gov.cn/archive/laws_regulations/201911/20/content_WS5ed8856ec6d0b3f0e9499913.html).
 582. [Administración Estatal de Asuntos Religiosos, Reglamento de Asuntos Religiosos (revisión en vigor desde 2018)](https://www.sara.gov.cn/static/content/xxgk/flfg/2018-10-08/1306305917129588736.html).
 583. [Cámara de Consejeros de Japón, Constitución de Japón (1946), arts. 1, 4, 14, 19, 20 y 89](https://www.sangiin.go.jp/eng/law/tcoj/index.htm).
+
+584. [Anthropological Science (2022), Shiraho-Saonetabaru: distribución de huesos humanos y procesos de deposición](https://www.jstage.jst.go.jp/article/asj/130/1/130_220414/_article/-char/en).
+585. [Li et al. (2018), Re-dating Zhoukoudian Upper Cave](https://ivpp.cas.cn/sourcedb/zw/lwk/201810/t20181015_5142366.html).

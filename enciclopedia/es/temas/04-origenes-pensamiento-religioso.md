@@ -1,8 +1,8 @@
 ---
 estado: completo
 fase: E01
-palabras: 5203
-ficha_resumen: {"Objeto": "Evidencias arqueológicas anteriores a los testimonios escritos", "Casos": "África meridional, Asia occidental y sudoriental y Europa", "Método": "Contexto, datación e interpretación"}
+palabras: 5263
+ficha_resumen: {"Objeto": "Evidencias arqueológicas anteriores a los testimonios escritos", "Casos": "África meridional, Asia occidental, meridional, oriental y sudoriental; Europa", "Método": "Contexto, datación e interpretación"}
 fuentes:
   - "https://humanorigins.si.edu/evidence/behavior/burial"
   - "https://humanorigins.si.edu/evidence/behavior/burial/qafzeh-oldest-intentional-burial"
@@ -23,6 +23,10 @@ fuentes:
   - "https://whc.unesco.org/en/list/925/"
   - "https://pmc.ncbi.nlm.nih.gov/articles/PMC7292635/"
   - "https://www.nature.com/articles/s41598-025-92621-5"
+  - "https://www.nature.com/articles/s41586-022-04445-2"
+  - "https://pubmed.ncbi.nlm.nih.gov/34837740/"
+  - "https://www.sciencedirect.com/science/article/pii/S0278416517300673"
+  - "https://www.jstage.jst.go.jp/article/asj/130/1/130_220414/_article/-char/en"
 ---
 
 # Los orígenes del pensamiento religioso en la prehistoria
@@ -195,6 +199,9 @@ Publicar un rango, el tipo de prueba y una interpretación revisable permite inc
 
 Los abrigos de Bhimbetka y las evidencias de adornos y actividades humanas en Sri Lanka permiten estudiar prácticas materiales y simbólicas, pero no una religión común demostrada. La fecha inicial del nodo [[sasia-pre|tradiciones prehistóricas del sur de Asia]] es una referencia gráfica; los yacimientos tienen sus propias cronologías. Las recientes dataciones del esmalte dental de Mehrgarh plantean una revisión de la cronología de su primera ocupación agrícola. No se asigna a estas poblaciones una genealogía religiosa procedente del Levante. [17, 18, 19]
 
+### Asia oriental: pigmentos, ornamentos y contextos funerarios
+
+Los [[aso-paleo|ritos prehistóricos de Asia oriental]] aportan casos de Xiamabei, Zhoukoudian, Shuidonggou y Shiraho-Saonetabaru. La preparación de pigmentos hacia 40.000 años cal BP, las cuentas pigmentadas y la distribución de restos humanos son evidencias de índole distinta. Los procesos de formación del depósito y la revisión de las edades impiden atribuirles un credo único o una genealogía religiosa documentada. [20, 21, 22, 23]
 
 ## Fuentes
 
@@ -218,3 +225,8 @@ Los abrigos de Bhimbetka y las evidencias de adornos y actividades humanas en Sr
 17. [UNESCO. Rock Shelters of Bhimbetka](https://whc.unesco.org/en/list/925/).
 18. [Langley et al. Bows and arrows and complex symbolic displays 48,000 years ago in the South Asian tropics, Science Advances (2020)](https://pmc.ncbi.nlm.nih.gov/articles/PMC7292635/).
 19. [New radiocarbon dates of human tooth enamel reveal a late appearance of farming life in the Indus Valley, Scientific Reports (2025)](https://www.nature.com/articles/s41598-025-92621-5).
+
+20. [Wang et al. (2022), Innovative ochre processing and tool use in China 40,000 years ago](https://www.nature.com/articles/s41586-022-04445-2).
+21. [d’Errico et al. (2021), Zhoukoudian Upper Cave personal ornaments and ochre: Rediscovery and reevaluation](https://pubmed.ncbi.nlm.nih.gov/34837740/).
+22. [Pitarch Martí et al. (2017), The earliest evidence of coloured ornaments in China](https://www.sciencedirect.com/science/article/pii/S0278416517300673).
+23. [Anthropological Science (2022), Shiraho-Saonetabaru: distribución de huesos humanos y procesos de deposición](https://www.jstage.jst.go.jp/article/asj/130/1/130_220414/_article/-char/en).

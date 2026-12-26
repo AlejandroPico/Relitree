@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 13019
+palabras: 13073
 fuentes:
   - "https://obnb.uk/p16707532-the-rigveda-the-earliest-religious-poetry-of-india"
   - "https://fid4sa-repository.ub.uni-heidelberg.de/110/1/VedicCanon_1997.pdf"
@@ -735,6 +735,8 @@ fuentes:
   - "https://www.ohchr.org/sites/default/files/documents/countries/2022-08-31/22-08-31-final-assessment.pdf"
   - "https://dl.ndl.go.jp/view/prepareDownload?contentNo=1&itemId=info%3Andljp%2Fpid%2F9602130"
   - "https://www.sangiin.go.jp/eng/law/tcoj/index.htm"
+  - "https://www.nature.com/articles/s41586-022-04445-2"
+  - "https://pubmed.ncbi.nlm.nih.gov/34837740/"
 ---
 
 # Textos sagrados del mundo comparados
@@ -1689,6 +1691,10 @@ En el [[muismo/fundamentos/chamanismo-coreano|chamanismo coreano]] los bonpuri s
 
 En las [[china-pop/fundamentos/persecuciones-religiosas-china|persecuciones religiosas en China]], el reglamento estatal y la evaluación de derechos humanos son fuentes jurídicas y documentales, no textos sagrados. En [[shinto/fundamentos/religion-estado-japon|religión y Estado en Japón]], la Directiva de 1945 y la Constitución vigente tras 1947 documentan el fin del patrocinio estatal, no la eliminación religiosa de los kami. [719, 720, 721, 722]
 
+### Evidencias anteriores a los textos en Asia oriental
+
+Los [[aso-paleo|ritos prehistóricos de Asia oriental]] carecen de textos sagrados contemporáneos. Los adornos trabajados y las huellas de pigmento prueban formas de expresión material, no la existencia de un canon ni de una transmisión oral de contenidos identificables. La lectura de los contextos arqueológicos debe permanecer separada de las tradiciones escritas y etnográficas posteriores. [723, 724]
+
 ## Fuentes
 
 - UNESCO. [Tradition of Vedic chanting](https://ich.unesco.org/en/RL/vedic-chanting-00062).
@@ -2498,3 +2504,6 @@ En las [[china-pop/fundamentos/persecuciones-religiosas-china|persecuciones reli
 720. [OHCHR, Assessment of Human Rights Concerns in the Xinjiang Uyghur Autonomous Region (31-08-2022)](https://www.ohchr.org/sites/default/files/documents/countries/2022-08-31/22-08-31-final-assessment.pdf).
 721. [Directiva sobre el sintoísmo, 15-12-1945, reproducción de documento en National Diet Library](https://dl.ndl.go.jp/view/prepareDownload?contentNo=1&itemId=info%3Andljp%2Fpid%2F9602130).
 722. [Cámara de Consejeros de Japón, Constitución de Japón (1946), arts. 1, 4, 14, 19, 20 y 89](https://www.sangiin.go.jp/eng/law/tcoj/index.htm).
+
+723. [Wang et al. (2022), Innovative ochre processing and tool use in China 40,000 years ago](https://www.nature.com/articles/s41586-022-04445-2).
+724. [d’Errico et al. (2021), Zhoukoudian Upper Cave personal ornaments and ochre: Rediscovery and reevaluation](https://pubmed.ncbi.nlm.nih.gov/34837740/).

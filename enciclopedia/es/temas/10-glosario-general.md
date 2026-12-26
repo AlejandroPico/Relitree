@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 12322
+palabras: 12390
 fuentes:
   - "https://fid4sa-repository.ub.uni-heidelberg.de/110/1/VedicCanon_1997.pdf"
   - "https://vedicheritage.gov.in/introduction/"
@@ -798,6 +798,10 @@ fuentes:
   - "https://d-museum.kokugakuin.ac.jp/eos/detail/?id=8851"
   - "https://d-museum.kokugakuin.ac.jp/eos/detail/?id=8865"
   - "https://www.courts.go.jp/english/Judgments/search/51/index.html"
+  - "https://www.nature.com/articles/s41586-022-04445-2"
+  - "https://www.sciencedirect.com/science/article/pii/S0278416517300673"
+  - "https://www.jstage.jst.go.jp/article/asj/130/1/130_220414/_article/-char/en"
+  - "https://ivpp.cas.cn/sourcedb/zw/lwk/201810/t20181015_5142366.html"
 ---
 
 # Glosario general
@@ -1866,6 +1870,10 @@ Qigong designa un conjunto diverso de prácticas de movimiento, respiración y a
 
 **Danka:** vinculación de hogares a templos budistas durante Tokugawa; **shinbutsu bunri:** separación administrativa de kami y budas desde 1868; **Kokka Shintō:** sintoísmo de Estado, de alcance historiográfico variable; **jichinsai:** ceremonia de purificación de terreno, relevante en la sentencia de Tsu. Véase [[shinto/fundamentos/religion-estado-japon|religión y Estado en Japón]]. [776, 777, 778, 779]
 
+### Prehistoria oriental: materia y cronología
+
+**Ocre:** grupo de pigmentos minerales que pueden incorporar óxidos de hierro; el color no demuestra por sí solo intención ritual. **Cuenta ornamental:** pieza elaborada y perforada para una posible sujeción; el desgaste ayuda a estudiar su uso. **Cal BP:** años calibrados antes de 1950, distintos de a. C. **Número mínimo de individuos:** mínimo arqueológico compatible con los restos identificados, no población viva. Véase [[aso-paleo|Ritos prehistóricos de Asia oriental]]. [780, 781, 782, 783]
+
 ## Fuentes
 
 - Relitree. [Guía para agentes y colaboradores](https://github.com/AlejandroPico/Relitree/blob/main/agentes.md).
@@ -2742,3 +2750,8 @@ Qigong designa un conjunto diverso de prácticas de movimiento, respiración y a
 777. [Kokugakuin University, Encyclopedia of Shinto: Shinbutsu bunri](https://d-museum.kokugakuin.ac.jp/eos/detail/?id=8851).
 778. [Kokugakuin University, Encyclopedia of Shinto: State Shinto](https://d-museum.kokugakuin.ac.jp/eos/detail/?id=8865).
 779. [Tribunal Supremo de Japón, sentencia de Tsu (1977), traducción oficial](https://www.courts.go.jp/english/Judgments/search/51/index.html).
+
+780. [Wang et al. (2022), Innovative ochre processing and tool use in China 40,000 years ago](https://www.nature.com/articles/s41586-022-04445-2).
+781. [Pitarch Martí et al. (2017), The earliest evidence of coloured ornaments in China](https://www.sciencedirect.com/science/article/pii/S0278416517300673).
+782. [Anthropological Science (2022), Shiraho-Saonetabaru: distribución de huesos humanos y procesos de deposición](https://www.jstage.jst.go.jp/article/asj/130/1/130_220414/_article/-char/en).
+783. [Li et al. (2018), Re-dating Zhoukoudian Upper Cave](https://ivpp.cas.cn/sourcedb/zw/lwk/201810/t20181015_5142366.html).
