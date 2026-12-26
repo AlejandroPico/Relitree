@@ -203,6 +203,10 @@ Los abrigos de Bhimbetka y las evidencias de adornos y actividades humanas en Sr
 
 Los [[aso-paleo|ritos prehistóricos de Asia oriental]] aportan casos de Xiamabei, Zhoukoudian, Shuidonggou y Shiraho-Saonetabaru. La preparación de pigmentos hacia 40.000 años cal BP, las cuentas pigmentadas y la distribución de restos humanos son evidencias de índole distinta. Los procesos de formación del depósito y la revisión de las edades impiden atribuirles un credo único o una genealogía religiosa documentada. [20, 21, 22, 23]
 
+### Cultos neolíticos de China: evidencias regionales
+
+Los [[china-neo|cultos neolíticos de China]] abarcan Jiahu, Yangshao, Hongshan, Liangzhu, Dawenkou y otros complejos. Contextos funerarios, jades, cerámica e instalaciones ceremoniales proporcionan evidencias distintas; una continuidad cronológica respecto del Paleolítico no demuestra una filiación religiosa. En Liangzhu, la ingeniería hidráulica y la diferenciación funeraria ilustran la organización social. [24, 25, 26]
+
 ## Fuentes
 
 1. Smithsonian Institution, Human Origins Program. [Burial](https://humanorigins.si.edu/evidence/behavior/burial).
@@ -230,3 +234,7 @@ Los [[aso-paleo|ritos prehistóricos de Asia oriental]] aportan casos de Xiamabe
 21. [d’Errico et al. (2021), Zhoukoudian Upper Cave personal ornaments and ochre: Rediscovery and reevaluation](https://pubmed.ncbi.nlm.nih.gov/34837740/).
 22. [Pitarch Martí et al. (2017), The earliest evidence of coloured ornaments in China](https://www.sciencedirect.com/science/article/pii/S0278416517300673).
 23. [Anthropological Science (2022), Shiraho-Saonetabaru: distribución de huesos humanos y procesos de deposición](https://www.jstage.jst.go.jp/article/asj/130/1/130_220414/_article/-char/en).
+
+24. [PNAS, Hongshan chiefly communities in Neolithic northeastern China](https://pmc.ncbi.nlm.nih.gov/articles/PMC2851873/).
+25. [UNESCO, Archaeological Ruins of Liangzhu City](https://whc.unesco.org/en/list/1592).
+26. [Antiquity, Mortuary ritual and social identities during the late Dawenkou period in China](https://www.cambridge.org/core/journals/antiquity/article/mortuary-ritual-and-social-identities-during-the-late-dawenkou-period-in-china/B18013691670820F4D0004FFC7FF649B).

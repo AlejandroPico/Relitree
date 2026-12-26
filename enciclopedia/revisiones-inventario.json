@@ -112,5 +112,11 @@
     "clave": "relacion:derivacion:muismo:cheondo:principal",
     "motivo": "Donghak tiene un origen fundacional documentado en Choe Je-u (1860). Las conexiones con la religiosidad popular coreana y otras tradiciones constituyen un contexto de formación, no acreditan una derivación institucional desde muismo.",
     "fuente": "https://www.mdpi.com/2077-1444/13/12/1165"
+  },
+  {
+    "base": "337f2442ed379404ff3fb4693218b3a05340ad6c",
+    "clave": "relacion:derivacion:aso-paleo:china-neo:principal",
+    "motivo": "Los complejos neolíticos chinos ofrecen evidencias regionales plurales de transformación social y ceremonial. No se puede establecer una filiación religiosa unitaria desde los contextos paleolíticos de Asia oriental. Se mantienen fechas convencionales y comparaciones en los artículos.",
+    "fuente": "https://www.journals.uchicago.edu/doi/full/10.1086/659965"
   }
 ]

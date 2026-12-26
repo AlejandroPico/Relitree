@@ -5,12 +5,7 @@
   "fin": -1600,
   "tipo": "ant",
   "importancia": 4,
-  "padres": [
-    {
-      "id": "aso-paleo",
-      "relacion": "derivacion"
-    }
-  ],
+  "padres": [],
   "influencias": [],
   "icono": {
     "archivo": "icono.svg",

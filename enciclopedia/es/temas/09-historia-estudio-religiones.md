@@ -1805,6 +1805,10 @@ En [[bon|Bon]] la memoria tradicional de Zhangzhung, Tazik y Tönpa Shenrab debe
 
 [[cheondo|Cheondoísmo]] procede del movimiento Donghak fundado en 1860; el nombre Cheondogyo se adopta en 1905. Los archivos de la revolución campesina de 1894 (185 documentos) ingresaron en Memoria del Mundo en 2023. La historia de la religión, la movilización y su memoria posterior son planos diferentes. [847, 848, 849]
 
+### Arqueología del ritual neolítico chino
+
+En el estudio de los [[china-neo|cultos neolíticos de China]], los instrumentos de Jiahu, las sepulturas de Dawenkou, los monumentos de Hongshan, la ingeniería de Liangzhu y la evolución hacia Erlitou exigen combinar investigación arqueológica y crítica de las inferencias. No existe una sucesión confesional única ni un significado textual demostrado para cada objeto. [850, 851, 852]
+
 ## Fuentes
 
 - Talal Asad. [Genealogies of Religion](https://www.press.jhu.edu/books/title/1644/genealogies-religion). Johns Hopkins University Press, 1993.
@@ -2759,3 +2763,7 @@ En [[bon|Bon]] la memoria tradicional de Zhangzhung, Tazik y Tönpa Shenrab debe
 847. [UNESCO, Archives of the Donghak Peasant Revolution](https://www.unesco.org/en/memory-world/archives-donghak-peasant-revolution?hub=1081).
 848. [Eastern Bandits or Revolutionary Soldiers? The 1894 Tonghak Uprising in Korean History and Memory](https://compass.onlinelibrary.wiley.com/doi/10.1111/j.1478-0542.2010.00734.x).
 849. [Religions, Ecological Worldview of Donghak and Won Buddhism](https://www.mdpi.com/2077-1444/13/12/1165).
+
+850. [Nature (1999), Oldest playable musical instruments found at Jiahu](https://www.nature.com/articles/43865).
+851. [PNAS (2017), Earliest hydraulic enterprise in China, 5,100 years ago](https://pubmed.ncbi.nlm.nih.gov/29203672/).
+852. [Journal of Asian Studies, Erlitou and the Formation of Chinese Civilization](https://www.cambridge.org/core/journals/journal-of-asian-studies/article/abs/erlitou-and-the-formation-of-chinese-civilization-toward-a-new-paradigm/B7AFD45C4F40157E1C4FB2E671ED7F1E).

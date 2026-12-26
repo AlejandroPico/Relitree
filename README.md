@@ -1,6 +1,8 @@
 # Relitree
 
-**Versión 1.8.147**
+**Versión 1.8.148**
+
+E50.4 completa Cultos neolíticos de China (10.185 palabras de cuerpo, 28 esquemas originales y 33 referencias numeradas). Jiahu (flautas, signos y residuos), Yangshao (Banpo y vasija funeraria), Hongshan (Niuheliang y jades), Hemudu, Majiabang y Songze, Liangzhu (ciudad, hidráulica, bi y cong), Dawenkou (Liangwangcheng), Longshan, Taosi, Shimao y transición hacia Erlitou. Se distinguen contextos materiales, hipótesis ceremoniales y continuidades no demostradas; se retira la derivación directa desde aso-paleo y se mantiene el intervalo gráfico 7000–1600 a. e. c. Revisión acumulativa de E01 (04–10), enlaces con Shang y Religión tradicional china; las fotografías de catálogo se enlazan, sin descarga local. E50: cuatro de doce fichas completas. Siguiente: Religión tradicional china (E50.5, china-pop).
 
 E50.3 completa Cheondoísmo (10.433 palabras de cuerpo, 21 esquemas originales y 29 referencias numeradas). Donghak (1860), Suun, Haewol y Uiam, Donggyeong Daejeon y Yongdam Yusa, Hanullim, jigi, Innaecheon, cinco prácticas, revolución de 1894 y archivos UNESCO, nombre Cheondogyo (1905), movimiento del 1 de marzo de 1919, Yongdam, templo central de Seúl y movimiento infantil. Corea del Sur 2015: 65.964 personas (0,13 %); sin cifra global. Se retira la derivación no documentada desde muismo y se usa sincretismo como descriptor comparativo, sin reducir su doctrina a panteísmo. Revisión acumulativa de E01 (05–10) y enlaces recíprocos desde Muismo y Neoconfucianismo. Los documentos e imágenes patrimoniales se enlazan mediante sus catálogos, sin descarga local. E50: tres de doce fichas completas. Siguiente: Cultos neolíticos de China (E50.4, china-neo).
 

@@ -1610,6 +1610,10 @@ En [[bon|Yungdrung Bon]], el yungdrung de brazos acodados hacia la izquierda exp
 
 El símbolo de [[cheondo|Cheondogyo]], que figura en la sala central de culto de Seúl, representa mediante formas circulares el principio Innaecheon. La imagen se distingue de los retratos de los maestros y de los objetos rituales de otras tradiciones coreanas. [669]
 
+### Jades y cerámicas figurativas neolíticas
+
+Los [[china-neo|cultos neolíticos de China]] incluyen los motivos de rostro y pez de Banpo, los zhulong de Hongshan y los bi y cong de Liangzhu. El contexto arqueológico ofrece evidencia de usos funerarios; la equivalencia cosmológica posterior de círculo y cuadrado no demuestra el significado original neolítico. [670, 671, 672, 673]
+
 ## Fuentes
 
 - The Metropolitan Museum of Art. [The Art of South and Southeast Asia: A Resource for Educators](https://resources.metmuseum.org/resources/metpublications/pdf/The_Art_of_South_and_Southeast_Asia_A_Resource_for_Educators.pdf). Apartados de iconografía budista.
@@ -2366,3 +2370,8 @@ El símbolo de [[cheondo|Cheondogyo]], que figura en la sala central de culto de
 668. [Himalayan Art Resources, Painting Set: Four Transcendent Lords](https://www.himalayanart.org/search/set.cfm?setID=2363).
 
 669. [Academy of Korean Studies, Korean Religious Places](https://www.aks.ac.kr/ikorea/upload/intl/korean/UserFiles/UKS6_Korea_Religious_Places_eng.pdf).
+
+670. [National Museum of China, Painted Pottery Basin with Fish and Human Face Design](https://en.chnmuseum.cn/collections_577/collection_highlights_608/archaeological_discoveries_609/201911/t20191121_172534.html).
+671. [UNESCO, Archaeological discovery of the Hongshan culture jade dragons](https://www.unesco.org/en/articles/archaeological-discovery-hongshan-culture-jade-dragons).
+672. [Smithsonian, The Liangzhu Culture](https://asia-archive.si.edu/learn/ancient-chinese-jades/the-liangzhu-culture/).
+673. [Asian Art Museum, Ancient China: From the Neolithic Period to the Han Dynasty](https://education.asianart.org/wp-content/uploads/sites/6/2019/09/Ancient-China-Color-PDF.pdf).

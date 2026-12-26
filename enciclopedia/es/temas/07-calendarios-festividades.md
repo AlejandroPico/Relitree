@@ -1533,6 +1533,10 @@ En [[bon|Bon]] se celebran conmemoraciones de Tönpa Shenrab y maestros como Nya
 
 Las cinco prácticas de [[cheondo|Cheondogyo]] incluyen el servicio semanal (Siil, domingo), la oración especial, la invocación, el agua pura y la ofrenda de arroz. El día fundacional recuerda la experiencia de 1860; la conmemoración nacional del 1 de marzo de 1919 no equivale por sí misma a una fiesta litúrgica. [587, 588]
 
+### Taosi: hipótesis de observación astronómica
+
+En [[china-neo|Taosi]], la interpretación de una plataforma de tierra apisonada como observatorio continúa sometida a debate. No se convierte una posible orientación solar en prueba de un calendario litúrgico neolítico ni se reconstruyen fechas de festividades a partir de ella. [589]
+
 ## Fuentes
 
 - U.S. Naval Observatory. [Introduction to Calendars](https://aa.usno.navy.mil/faq/calendars).
@@ -2191,3 +2195,5 @@ Las cinco prácticas de [[cheondo|Cheondogyo]] incluyen el servicio semanal (Sii
 
 587. [Cheondogyo, Chondogyo Belief and Practice](https://www.chondogyo.or.kr/bbs/board.php?bo_table=sub13&sca=CHONDOGYO+BELIEF+AND+PRACTICE&wr_id=24).
 588. [Cheondogyo, The Founding Consciousness of Great Master Su-un](https://chondogyo.or.kr/bbs/board.php?bo_table=sub13&sca=TRACING+THE+ORIGINS+OF+CHONDOGYO&wr_id=15).
+
+589. [Huang (2025), A discussion of the astronomical observation relic at the Taosi site](https://www.sciencedirect.com/science/article/pii/S2352226725000273).

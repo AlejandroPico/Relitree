@@ -1885,6 +1885,10 @@ Qigong designa un conjunto diverso de prácticas de movimiento, respiración y a
 
 **Hanullim:** realidad divina, Cielo; **sicheonju:** servicio al Señor del Cielo; **sainyeocheon:** tratar al ser humano con la reverencia debida al Cielo; **Innaecheon:** identificación de humanidad y Cielo; **ogwan:** las cinco prácticas. Véase [[cheondo|Cheondoísmo]]. [787, 788]
 
+### Terminología arqueológica de China neolítica
+
+**Cong:** tubo de jade con exterior generalmente cuadrangular y perforación circular; **bi:** disco perforado de jade; **zhulong:** denominación iconográfica del dragón-cerdo enrollado de Hongshan; **mingqi:** bienes funerarios fabricados para el depósito, en contextos como algunos conjuntos tardíos de Dawenkou. Véase [[china-neo|Cultos neolíticos de China]]. [789, 790, 791, 792]
+
 ## Fuentes
 
 - Relitree. [Guía para agentes y colaboradores](https://github.com/AlejandroPico/Relitree/blob/main/agentes.md).
@@ -2773,3 +2777,8 @@ Qigong designa un conjunto diverso de prácticas de movimiento, respiración y a
 
 787. [Cheondogyo, God](https://www.chondogyo.or.kr/bbs/board.php?bo_table=sub13&sca=CHONDOGYO+VIEWED+THROUGH+CHURCH+DOCTRINE&wr_id=12).
 788. [Cheondogyo, Chondogyo Belief and Practice](https://www.chondogyo.or.kr/bbs/board.php?bo_table=sub13&sca=CHONDOGYO+BELIEF+AND+PRACTICE&wr_id=24).
+
+789. [Smithsonian, Three-tier tube (cong) with masks](https://publications.asia.si.edu/jades/object.php?q=8677).
+790. [Metropolitan Museum of Art, Annular disk (bi)](https://www.metmuseum.org/art/collection/search/49371).
+791. [National Palace Museum, Jade Pig-dragon](https://theme.npm.edu.tw/selection/Article.aspx?lang=2&sNo=04009160).
+792. [Antiquity, Mortuary ritual and social identities during the late Dawenkou period in China](https://www.cambridge.org/core/journals/antiquity/article/mortuary-ritual-and-social-identities-during-the-late-dawenkou-period-in-china/B18013691670820F4D0004FFC7FF649B).

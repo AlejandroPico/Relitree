@@ -1578,6 +1578,10 @@ En Nepal, el censo de 2021 tabuló 67.223 personas en la categoría [[bon|Bon]] 
 
 En Corea del Sur, el censo de 2015 registró 65.964 personas en la categoría [[cheondo|Cheondoísmo]] sobre 49.052.389 residentes (0,13 %). En Corea del Norte la representación oficial por el partido Cheondoísta Chongu no es un dato censal comparable. No se calcula un total mundial. [656, 657, 658]
 
+### China neolítica: distribución arqueológica, no demográfica
+
+Los [[china-neo|cultos neolíticos de China]] corresponden a complejos arqueológicos del río Amarillo, el nordeste, el bajo Yangtsé y la meseta de Loess. No hay un censo religioso de estas sociedades ni datos para estimar fieles contemporáneos. Los yacimientos patrimoniales son registros de prácticas históricas y no categorías de afiliación actual. [659, 660]
+
 ## Fuentes
 
 - Conrad Hackett y colaboradores. [How the Global Religious Landscape Changed From 2010 to 2020](https://www.pewresearch.org/religion/2025/06/09/how-the-global-religious-landscape-changed-from-2010-to-2020/). Pew Research Center, 2025.
@@ -2301,3 +2305,6 @@ En Corea del Sur, el censo de 2015 registró 65.964 personas en la categoría [[
 656. [UNdata, Population by religion, Republic of Korea](https://data.un.org/Data.aspx?d=POP&f=tableCode%3A28%3BcountryCode%3A410).
 657. [The Place of Cheondogyo in the Development of Korean New Religions](https://www.kci.go.kr/kciportal/mobile/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003195828).
 658. [USCIRF, Annual Report 2026, North Korea](https://www.uscirf.gov/sites/default/files/2026-03/USCIRF_2026_AR_online_22026_NEW%20%282%29.pdf).
+
+659. [UNESCO, Sites of Hongshan Culture, lista indicativa](https://whc.unesco.org/en/tentativelists/5804/).
+660. [UNESCO, Archaeological Ruins of Liangzhu City](https://whc.unesco.org/en/list/1592).

@@ -1706,6 +1706,10 @@ El [[bon|Bon]] distingue el Kangyur (bka' 'gyur), palabras autorizadas del funda
 
 En [[cheondo|Cheondoísmo]], Donggyeong Daejeon (en chino clásico) y Yongdam Yusa (en coreano y hangeul) transmiten enseñanzas del fundador Choe Je-u. La fórmula ritual de 21 caracteres se estudia en dos secciones de ocho y trece. No se confunden composición, compilación y traducción. [728, 729]
 
+### Jiahu: signos incisos y límites de la escritura
+
+En [[china-neo|Jiahu]], conchas de tortuga con signos incisos del séptimo milenio a. e. c. ofrecen evidencia de uso simbólico. El estudio de Antiquity considera su posible relación con prácticas rituales, pero no demuestra una escritura establecida ni un canon sagrado. Los testimonios alfabéticos o logográficos de períodos posteriores no pueden retrotraerse automáticamente a ese horizonte. [730]
+
 ## Fuentes
 
 - UNESCO. [Tradition of Vedic chanting](https://ich.unesco.org/en/RL/vedic-chanting-00062).
@@ -2525,3 +2529,5 @@ En [[cheondo|Cheondoísmo]], Donggyeong Daejeon (en chino clásico) y Yongdam Yu
 
 728. [Humanistic Egalitarianism in Donghak](https://anthony.sogang.ac.kr/transactions/VOL97/Vol.97_9_Choe%20Chong-dae_Humanistic%20Egalitarianism%20in%20Donghak.pdf).
 729. [The Mystic Universality and Ethicality of Donghak](https://www.mdpi.com/2077-1444/11/5/265).
+
+730. [Antiquity, The earliest writing? Sign use in the seventh millennium BC at Jiahu](https://www.cambridge.org/core/journals/antiquity/article/abs/earliest-writing-sign-use-in-the-seventh-millennium-bc-at-jiahu-henan-province-china/6DDB3E0583ACB6896B3DBCAC143FA846).
