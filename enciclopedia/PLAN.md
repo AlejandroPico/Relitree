@@ -1081,8 +1081,10 @@ Las primeras entregas cubren los movimientos judíos modernos. Los Saduceos se s
 
 **Entrega 50.1.** Relitree 1.8.145. E50.1 completa Ritos prehistóricos de Asia oriental (10.985 palabras de cuerpo, 17 esquemas originales y 29 referencias numeradas). Xiamabei, Shiyu, Zhoukoudian, Shuidonggou, Tianyuan, Sakitari, Shiraho-Saonetabaru, comparación con Denisova y Yana y transición al Holoceno. Se distinguen evidencias arqueológicas, prácticas funerarias e hipótesis religiosas; se retira la derivación no documentada desde sasia-pre. Revisión acumulativa de E01 (04–10). Las reproducciones documentales se enlazan mediante sus fichas institucionales y artículos científicos, sin descarga local. E50: una de doce fichas completas. Siguiente: Bon (E50.2, bon).
 
+**Entrega 50.2.** Relitree 1.8.146. E50.2 completa Bon (10.725 palabras de cuerpo, 16 esquemas originales y 36 referencias numeradas). Identidad de Yungdrung Bon, Zhangzhung, Tönpa Shenrab, Dodu, Zermik y Ziji, Kangyur y Katen, historia medieval, nueve vehículos, Dzogchen, cuatro señores trascendentes, protectores, yungdrung, ritos y calendario, Menri, Triten Norbutse y diáspora. Nepal 2021: 67.223 personas (0,23 % del censo); sin cifra global. Se retira la derivación no documentada desde siberia, se sitúa convencionalmente el nodo institucional hacia 1000 y se clasifica como sincretismo comparativo sin reducirlo a chamanismo. Revisión acumulativa de E01 (05–10) y enlace recíproco desde Budismo tibetano. Las piezas documentales se enlazan mediante sus fichas de catálogo, sin descarga local. E50: dos de doce fichas completas. Siguiente: Cheondoísmo (E50.3, cheondo).
+
 - [x] [Ritos prehistóricos de Asia oriental](es/religiones/aso-paleo.md) — 10.985 palabras de cuerpo, 17 figuras y 29 fuentes.
-- Bon (`bon`)
+- [x] [Bon](es/religiones/bon.md) — 10.725 palabras de cuerpo, 16 figuras y 36 fuentes.
 - Cheondoísmo (`cheondo`)
 - Cultos neolíticos de China (`china-neo`)
 - Religión tradicional china (`china-pop`)

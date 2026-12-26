@@ -11,7 +11,7 @@ sea-paleo|Arte rupestre de Sondalandia|sea|-50000|-3000|rit|3|sasia-pre||Pintura
 aborigen|El Sueño (religiones aborígenes australianas)|oce|-50000||ani|4|sea-paleo||Tradición continua más antigua del planeta: seres ancestrales que modelaron el territorio, líneas de canto y lazos totémicos con la tierra.
 serpiente|Culto de la Serpiente Arcoíris|oce|-6000||ani|1|aborigen||Gran ser creador ligado al agua, presente en el arte rupestre de la Tierra de Arnhem desde hace miles de años.
 papua|Religiones papúes|oce|-45000||ani|3|sea-paleo||Cientos de tradiciones de Nueva Guinea basadas en espíritus de los antepasados, casas ceremoniales e intercambio ritual.
-aso-paleo|Ritos prehistóricos de Asia oriental|aso|-35000|-7000|rit|4|sasia-pre||Sepulturas con ocre y adornos como las de la Cueva Superior de Zhoukoudian, primeros indicios rituales del Extremo Oriente.
+aso-paleo|Ritos prehistóricos de Asia oriental|aso|-35000|-7000|rit|4|||Evidencias de ornamentación, pigmentos y posibles prácticas funerarias del Pleistoceno tardío de Asia oriental.
 natuf|Natufiense y santuarios del Neolítico precerámico|opr|-12500|-6500|rit|4|levante-paleo||Primeras comunidades sedentarias del Creciente Fértil: cráneos modelados, culto a los antepasados y los recintos monumentales de Göbekli Tepe.
 anat-neo|Neolítico de Anatolia|opr|-7400|-5500|rit|3|natuf||Santuarios domésticos de Çatalhöyük con bucráneos, figuras femeninas y enterramientos bajo el suelo de las casas.
 eur-neo|Megalitismo y Neolítico europeo|eur|-5500|-2000|ant|4|anat-neo|eur-paleo|Agricultores llegados de Anatolia que levantaron dólmenes, alineamientos y recintos como Stonehenge, orientados al sol y dedicados a los antepasados.
@@ -222,7 +222,7 @@ loto-blanco|Sociedades del Loto Blanco|aso|1130|1800|sin|1|tierra-pura|maniqueis
 yiguandao|Yiguandao|aso|1877||sin|1|loto-blanco||Religión salvacionista que venera a la Madre Eterna y une las cinco enseñanzas.
 taiping|Reino Celestial Taiping|aso|1851|1864|sin|1|bautistas|china-pop|Movimiento de Hong Xiuquan, que se creía hermano menor de Jesús y desató una guerra civil.
 falun|Falun Gong|aso|1992||nmr|1|budismo-chino|taoismo|Práctica de qigong y cultivo moral fundada por Li Hongzhi.
-bon|Bon|aso|-500||cha|2|siberia|tibetano|Religión autóctona del Tíbet, con su fundador mítico Tonpa Shenrab; hoy convive con el budismo.
+bon|Bon|aso|1000||sin|2||tibetano|Yungdrung Bon, tradición religiosa tibetana que reconoce a Tönpa Shenrab como fundador sagrado. Se institucionalizó desde los siglos X–XI en diálogo con el budismo tibetano; conserva canon, linajes, nueve vehículos, monasterios y rituales propios.
 tibetano|Budismo tibetano|aso|775||nte|3|vajrayana|bon|Budismo de monasterios, lamas reencarnados y enseñanzas tántricas.
 gelug|Escuela gelug|aso|1409||nte|1|tibetano:reforma||Orden reformada de Tsongkhapa, a la que pertenecen los dalái lamas.
 jomon|Cultos Jōmon|aso|-14000|-300|ani|2|aso-paleo||Figurillas dogū y círculos de piedra de los cazadores-recolectores del Japón prehistórico.

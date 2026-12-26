@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 13073
+palabras: 13126
 fuentes:
   - "https://obnb.uk/p16707532-the-rigveda-the-earliest-religious-poetry-of-india"
   - "https://fid4sa-repository.ub.uni-heidelberg.de/110/1/VedicCanon_1997.pdf"
@@ -737,6 +737,9 @@ fuentes:
   - "https://www.sangiin.go.jp/eng/law/tcoj/index.htm"
   - "https://www.nature.com/articles/s41586-022-04445-2"
   - "https://pubmed.ncbi.nlm.nih.gov/34837740/"
+  - "https://www.iias.asia/sites/iias/files/theNewsletter/2019-06/IIAS_NL28_FULL.pdf"
+  - "https://www.bdrc.io/blog/2019/05/10/rare-bon-texts-from-the-bdrc-archive/"
+  - "https://tibetanlaw.org/article/the-biography-of-tonpa-shenrab-mythical-founder-of-the-yungdrung-bon"
 ---
 
 # Textos sagrados del mundo comparados
@@ -1695,6 +1698,10 @@ En las [[china-pop/fundamentos/persecuciones-religiosas-china|persecuciones reli
 
 Los [[aso-paleo|ritos prehistóricos de Asia oriental]] carecen de textos sagrados contemporáneos. Los adornos trabajados y las huellas de pigmento prueban formas de expresión material, no la existencia de un canon ni de una transmisión oral de contenidos identificables. La lectura de los contextos arqueológicos debe permanecer separada de las tradiciones escritas y etnográficas posteriores. [723, 724]
 
+### Canon de Yungdrung Bon
+
+El [[bon|Bon]] distingue el Kangyur (bka' 'gyur), palabras autorizadas del fundador, y el Katen (bka' brten), enseñanzas basadas en esa palabra. Las biografías Dodu, Zermik y Ziji deben distinguirse por su historia textual. El catálogo, la edición y la fecha religiosa de la revelación no equivalen a la edad histórica del episodio narrado. [725, 726, 727]
+
 ## Fuentes
 
 - UNESCO. [Tradition of Vedic chanting](https://ich.unesco.org/en/RL/vedic-chanting-00062).
@@ -2507,3 +2514,7 @@ Los [[aso-paleo|ritos prehistóricos de Asia oriental]] carecen de textos sagrad
 
 723. [Wang et al. (2022), Innovative ochre processing and tool use in China 40,000 years ago](https://www.nature.com/articles/s41586-022-04445-2).
 724. [d’Errico et al. (2021), Zhoukoudian Upper Cave personal ornaments and ochre: Rediscovery and reevaluation](https://pubmed.ncbi.nlm.nih.gov/34837740/).
+
+725. [Samten G. Karmay, Cataloguing Canonical Texts of the Tibetan Bon Religion](https://www.iias.asia/sites/iias/files/theNewsletter/2019-06/IIAS_NL28_FULL.pdf).
+726. [Buddhist Digital Resource Center (2019), Rare Bön Texts From the BDRC Archive](https://www.bdrc.io/blog/2019/05/10/rare-bon-texts-from-the-bdrc-archive/).
+727. [Tibetan Law, University of Oxford, The Biography of Tönpa Shenrab Miwo](https://tibetanlaw.org/article/the-biography-of-tonpa-shenrab-mythical-founder-of-the-yungdrung-bon).

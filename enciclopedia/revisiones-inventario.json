@@ -100,5 +100,11 @@
     "clave": "relacion:derivacion:sasia-pre:aso-paleo:principal",
     "motivo": "Los paralelos de ornamentación y las evidencias de movilidad y ocupación paleolítica no acreditan una derivación religiosa desde el sur de Asia. La ficha estudia evidencias y cronologías regionales sin postular una tradición matriz.",
     "fuente": "https://www.nature.com/articles/s41559-023-02294-4"
+  },
+  {
+    "base": "982e208a2220cd147b7921767d1be4e8ec1cff93",
+    "clave": "relacion:derivacion:siberia:bon:principal",
+    "motivo": "La comparación de ritos del altiplano y otras regiones no acredita una derivación religiosa de la tradición institucional de Yungdrung Bon desde la rama siberiana. Se distinguen sus antecedentes, la institucionalización medieval y la influencia recíproca documentada con el budismo tibetano.",
+    "fuente": "https://rubinmuseum.org/projecthimalayanart/glossary/bon/"
   }
 ]

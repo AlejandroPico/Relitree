@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 12691
+palabras: 12742
 fuentes:
   - "https://fid4sa-repository.ub.uni-heidelberg.de/110/1/VedicCanon_1997.pdf"
   - "https://ich.unesco.org/en/RL/vedic-chanting-00062"
@@ -859,6 +859,10 @@ fuentes:
   - "https://pubmed.ncbi.nlm.nih.gov/34837740/"
   - "https://www.nature.com/articles/s41586-022-04445-2"
   - "https://www.nature.com/articles/s41586-023-06035-2"
+  - "https://rubinmuseum.org/projecthimalayanart/glossary/bon/"
+  - "https://subjects.kmaps.virginia.edu/features/916/descriptions/309"
+  - "https://www.kingship.indologie.uni-muenchen.de/_assets/articles/dotson2008ritual.pdf"
+  - "https://tibetanlaw.org/article/the-biography-of-tonpa-shenrab-mythical-founder-of-the-yungdrung-bon"
 ---
 
 # Historia del estudio de las religiones
@@ -1792,6 +1796,10 @@ En las [[china-pop/fundamentos/persecuciones-religiosas-china|persecuciones reli
 ### Nuevos métodos en la prehistoria de Asia oriental
 
 La investigación de [[aso-paleo|los ritos prehistóricos de Asia oriental]] incluye la revisión cronológica de Zhoukoudian (2018), la reevaluación de sus adornos y ocre (2021), la documentación de la preparación de pigmentos de Xiamabei (2022) y la recuperación de ADN de un colgante de Denisova (2023). Datación, residuos y datos genéticos responden a preguntas diferentes; no permiten leer directamente el significado religioso de un artefacto. [839, 840, 841, 842]
+
+### Historiografía de Bon
+
+En [[bon|Bon]] la memoria tradicional de Zhangzhung, Tazik y Tönpa Shenrab debe distinguirse de los testimonios de la época imperial y de la institucionalización medieval. Dotson analiza los ritos históricos; la historia textual del Ziji sitúa su revelación o compilación medieval en una cronología distinta de la vida sagrada del fundador. [843, 844, 845, 846]
 
 ## Fuentes
 
@@ -2738,3 +2746,8 @@ La investigación de [[aso-paleo|los ritos prehistóricos de Asia oriental]] inc
 840. [d’Errico et al. (2021), Zhoukoudian Upper Cave personal ornaments and ochre: Rediscovery and reevaluation](https://pubmed.ncbi.nlm.nih.gov/34837740/).
 841. [Wang et al. (2022), Innovative ochre processing and tool use in China 40,000 years ago](https://www.nature.com/articles/s41586-022-04445-2).
 842. [Essel et al. (2023), Ancient human DNA recovered from a Palaeolithic pendant](https://www.nature.com/articles/s41586-023-06035-2).
+
+843. [Rubin Museum (2022), Bon, Project Himalayan Art](https://rubinmuseum.org/projecthimalayanart/glossary/bon/).
+844. [University of Virginia, An Overview of Bön](https://subjects.kmaps.virginia.edu/features/916/descriptions/309).
+845. [Dotson, Brandon, Complementarity and Opposition in Early Tibetan Ritual](https://www.kingship.indologie.uni-muenchen.de/_assets/articles/dotson2008ritual.pdf).
+846. [Tibetan Law, University of Oxford, The Biography of Tönpa Shenrab Miwo](https://tibetanlaw.org/article/the-biography-of-tonpa-shenrab-mythical-founder-of-the-yungdrung-bon).

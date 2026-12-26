@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 11811
+palabras: 11863
 fuentes:
   - "https://books.google.com/books?vid=ISBN0521438780"
   - "https://academic.oup.com/book/36659"
@@ -596,6 +596,7 @@ fuentes:
   - "https://www.sangiin.go.jp/eng/law/tcoj/index.htm"
   - "https://www.jstage.jst.go.jp/article/asj/130/1/130_220414/_article/-char/en"
   - "https://ivpp.cas.cn/sourcedb/zw/lwk/201810/t20181015_5142366.html"
+  - "https://ligmincha.org/events/celebrating-tonpa-shenraps-and-nyame-sherap-gyaltsens-births/"
 ---
 
 # Calendarios y festividades del mundo
@@ -1524,6 +1525,10 @@ La posibilidad de participar voluntariamente o abstenerse del culto importa en c
 
 En [[aso-paleo|los ritos prehistóricos de Asia oriental]] la repetición de una actividad y su eventual estacionalidad arqueológica no prueban una festividad ni una regla calendárica. Los lugares funerarios y pigmentos conservados no permiten fijar el día, la duración o el significado de una ceremonia. Las cronologías de laboratorio tampoco equivalen a los calendarios de los grupos estudiados. [584, 585]
 
+### Conmemoraciones de Bon
+
+En [[bon|Bon]] se celebran conmemoraciones de Tönpa Shenrab y maestros como Nyamme Sherab Gyeltsen, además de observancias del calendario tibetano. Ligmincha anunció una celebración conjunta el 16 de febrero de 2021; la equivalencia corresponde a ese evento y año, no es una regla calendárica universal ni acredita las fechas míticas del fundador. [586]
+
 ## Fuentes
 
 - U.S. Naval Observatory. [Introduction to Calendars](https://aa.usno.navy.mil/faq/calendars).
@@ -2177,3 +2182,5 @@ En [[aso-paleo|los ritos prehistóricos de Asia oriental]] la repetición de una
 
 584. [Anthropological Science (2022), Shiraho-Saonetabaru: distribución de huesos humanos y procesos de deposición](https://www.jstage.jst.go.jp/article/asj/130/1/130_220414/_article/-char/en).
 585. [Li et al. (2018), Re-dating Zhoukoudian Upper Cave](https://ivpp.cas.cn/sourcedb/zw/lwk/201810/t20181015_5142366.html).
+
+586. [Ligmincha International (2021), Celebrating Tonpa Shenrap’s and Nyame Sherap Gyaltsen’s Births](https://ligmincha.org/events/celebrating-tonpa-shenraps-and-nyame-sherap-gyaltsens-births/).

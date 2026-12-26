@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 12372
+palabras: 12420
 fuentes:
   - "https://academic.oup.com/book/50014/chapter-abstract/422709244"
   - "https://gretil.sub.uni-goettingen.de/gretil.htm"
@@ -677,6 +677,9 @@ fuentes:
   - "https://d-museum.kokugakuin.ac.jp/eos/detail/?id=8865"
   - "https://www.sciencedirect.com/science/article/pii/S0278416517300673"
   - "https://pubmed.ncbi.nlm.nih.gov/34837740/"
+  - "https://rubinmuseum.org/projecthimalayanart/wp-content/uploads/sites/2/2023/12/A-MICROCOSM-OF-THE-BON-RELIGION-I-Project-Himalayan-Art.pdf"
+  - "https://www.kingship.indologie.uni-muenchen.de/_assets/articles/dotson2008ritual.pdf"
+  - "https://www.himalayanart.org/search/set.cfm?setID=2363"
 ---
 
 # Simbología religiosa comparada
@@ -1599,6 +1602,10 @@ En China y Japón es imprescindible distinguir los símbolos religiosos de los e
 
 En [[aso-paleo|Asia oriental prehistórica]], las cuentas de cáscara de huevo de avestruz de Shuidonggou conservan pigmentos y huellas de uso; los adornos de Zhoukoudian incluyen dientes y otros soportes con variantes regionales. La comparación de sus materiales, fabricación y montaje permite estudiar convenciones sociales sin identificar dioses ni reproducir un emblema religioso antiguo. [664, 665]
 
+### Yungdrung y los cuatro señores trascendentes
+
+En [[bon|Yungdrung Bon]], el yungdrung de brazos acodados hacia la izquierda expresa un motivo religioso histórico; no se confunde con símbolos políticos posteriores. La circunvalación antihoraria es una convención ritual. Los cuatro señores trascendentes —Satrig Ersang, Shenlha Okar, Sangpo Bumtri y Tönpa Shenrab— forman una agrupación iconográfica propia. [666, 667, 668]
+
 ## Fuentes
 
 - The Metropolitan Museum of Art. [The Art of South and Southeast Asia: A Resource for Educators](https://resources.metmuseum.org/resources/metpublications/pdf/The_Art_of_South_and_Southeast_Asia_A_Resource_for_Educators.pdf). Apartados de iconografía budista.
@@ -2349,3 +2356,7 @@ En [[aso-paleo|Asia oriental prehistórica]], las cuentas de cáscara de huevo d
 
 664. [Pitarch Martí et al. (2017), The earliest evidence of coloured ornaments in China](https://www.sciencedirect.com/science/article/pii/S0278416517300673).
 665. [d’Errico et al. (2021), Zhoukoudian Upper Cave personal ornaments and ochre: Rediscovery and reevaluation](https://pubmed.ncbi.nlm.nih.gov/34837740/).
+
+666. [Ramble, Charles, A Microcosm of the Bon Religion](https://rubinmuseum.org/projecthimalayanart/wp-content/uploads/sites/2/2023/12/A-MICROCOSM-OF-THE-BON-RELIGION-I-Project-Himalayan-Art.pdf).
+667. [Dotson, Brandon, Complementarity and Opposition in Early Tibetan Ritual](https://www.kingship.indologie.uni-muenchen.de/_assets/articles/dotson2008ritual.pdf).
+668. [Himalayan Art Resources, Painting Set: Four Transcendent Lords](https://www.himalayanart.org/search/set.cfm?setID=2363).

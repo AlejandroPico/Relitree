@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 12067
+palabras: 12114
 fuentes:
   - "https://www.pewresearch.org/religion/2025/06/09/hindu-population-change/"
   - "https://pluralism.org/hinduism"
@@ -670,6 +670,8 @@ fuentes:
   - "https://laws.e-gov.go.jp/law/326AC0000000126"
   - "https://pmc.ncbi.nlm.nih.gov/articles/PMC3568306/"
   - "https://www.jstage.jst.go.jp/article/asj/130/1/130_220414/_article/-char/en"
+  - "https://censusnepal.cbs.gov.np/results/files/result-folder/Caste%20Ethnicity_report_NPHC_2021.pdf"
+  - "https://data.un.org/Data.aspx?d=POP&f=tableCode%3A28%3BcountryCode%3A524%3BareaCode%3A0%3BsexCode%3A0"
 ---
 
 # Mapa religioso actual: demografía y tendencias
@@ -1568,6 +1570,10 @@ El sistema de cinco religiones reconocidas de China no abarca toda la religiosid
 
 La ficha [[aso-paleo|Ritos prehistóricos de Asia oriental]] representa contextos arqueológicos del Pleistoceno tardío, no afiliaciones contemporáneas. Las afinidades genéticas del individuo de Tianyuan y el número mínimo de individuos recuperados en Shiraho informan sobre presencia y restos humanos, no sobre censos de fieles. No se asigna ninguna cifra de adeptos. [652, 653]
 
+### Bon: Nepal, censo de 2021
+
+En Nepal, el censo de 2021 tabuló 67.223 personas en la categoría [[bon|Bon]] sobre 29.164.578 habitantes (0,23 %). Se trata de afiliación censal del territorio y año indicados. Las diferentes categorías de identificación en el resto del ámbito tibetano impiden extrapolarla como cifra mundial. [654, 655]
+
 ## Fuentes
 
 - Conrad Hackett y colaboradores. [How the Global Religious Landscape Changed From 2010 to 2020](https://www.pewresearch.org/religion/2025/06/09/how-the-global-religious-landscape-changed-from-2010-to-2020/). Pew Research Center, 2025.
@@ -2284,3 +2290,6 @@ La ficha [[aso-paleo|Ritos prehistóricos de Asia oriental]] representa contexto
 
 652. [Fu et al. (2013), DNA analysis of an early modern human from Tianyuan Cave, China](https://pmc.ncbi.nlm.nih.gov/articles/PMC3568306/).
 653. [Anthropological Science (2022), Shiraho-Saonetabaru: distribución de huesos humanos y procesos de deposición](https://www.jstage.jst.go.jp/article/asj/130/1/130_220414/_article/-char/en).
+
+654. [National Population and Housing Census 2021, Nepal, Caste/Ethnicity Report](https://censusnepal.cbs.gov.np/results/files/result-folder/Caste%20Ethnicity_report_NPHC_2021.pdf).
+655. [UNdata, Nepal, 2021, Population by religion](https://data.un.org/Data.aspx?d=POP&f=tableCode%3A28%3BcountryCode%3A524%3BareaCode%3A0%3BsexCode%3A0).

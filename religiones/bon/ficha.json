@@ -1,16 +1,11 @@
 {
   "id": "bon",
   "region": "aso",
-  "inicio": -500,
+  "inicio": 1000,
   "fin": null,
-  "tipo": "cha",
+  "tipo": "sin",
   "importancia": 2,
-  "padres": [
-    {
-      "id": "siberia",
-      "relacion": "derivacion"
-    }
-  ],
+  "padres": [],
   "influencias": [
     "tibetano"
   ],
