@@ -1702,6 +1702,10 @@ Los [[aso-paleo|ritos prehistóricos de Asia oriental]] carecen de textos sagrad
 
 El [[bon|Bon]] distingue el Kangyur (bka' 'gyur), palabras autorizadas del fundador, y el Katen (bka' brten), enseñanzas basadas en esa palabra. Las biografías Dodu, Zermik y Ziji deben distinguirse por su historia textual. El catálogo, la edición y la fecha religiosa de la revelación no equivalen a la edad histórica del episodio narrado. [725, 726, 727]
 
+### Escrituras de Donghak
+
+En [[cheondo|Cheondoísmo]], Donggyeong Daejeon (en chino clásico) y Yongdam Yusa (en coreano y hangeul) transmiten enseñanzas del fundador Choe Je-u. La fórmula ritual de 21 caracteres se estudia en dos secciones de ocho y trece. No se confunden composición, compilación y traducción. [728, 729]
+
 ## Fuentes
 
 - UNESCO. [Tradition of Vedic chanting](https://ich.unesco.org/en/RL/vedic-chanting-00062).
@@ -2518,3 +2522,6 @@ El [[bon|Bon]] distingue el Kangyur (bka' 'gyur), palabras autorizadas del funda
 725. [Samten G. Karmay, Cataloguing Canonical Texts of the Tibetan Bon Religion](https://www.iias.asia/sites/iias/files/theNewsletter/2019-06/IIAS_NL28_FULL.pdf).
 726. [Buddhist Digital Resource Center (2019), Rare Bön Texts From the BDRC Archive](https://www.bdrc.io/blog/2019/05/10/rare-bon-texts-from-the-bdrc-archive/).
 727. [Tibetan Law, University of Oxford, The Biography of Tönpa Shenrab Miwo](https://tibetanlaw.org/article/the-biography-of-tonpa-shenrab-mythical-founder-of-the-yungdrung-bon).
+
+728. [Humanistic Egalitarianism in Donghak](https://anthony.sogang.ac.kr/transactions/VOL97/Vol.97_9_Choe%20Chong-dae_Humanistic%20Egalitarianism%20in%20Donghak.pdf).
+729. [The Mystic Universality and Ethicality of Donghak](https://www.mdpi.com/2077-1444/11/5/265).

@@ -1881,6 +1881,10 @@ Qigong designa un conjunto diverso de prácticas de movimiento, respiración y a
 
 **Bonpo:** seguidor del Bon; en contextos históricos puede designar especialistas rituales. **Yungdrung Bon:** denominación de la tradición organizada, Bon eterno. **Katen:** colección de textos basados en la palabra del fundador. **Nueve vehículos:** sistema de clasificación de prácticas causales y de realización que culmina en Dzogchen. Véase [[bon|Bon]]. [784, 785, 786]
 
+### Terminología de Donghak y Cheondogyo
+
+**Hanullim:** realidad divina, Cielo; **sicheonju:** servicio al Señor del Cielo; **sainyeocheon:** tratar al ser humano con la reverencia debida al Cielo; **Innaecheon:** identificación de humanidad y Cielo; **ogwan:** las cinco prácticas. Véase [[cheondo|Cheondoísmo]]. [787, 788]
+
 ## Fuentes
 
 - Relitree. [Guía para agentes y colaboradores](https://github.com/AlejandroPico/Relitree/blob/main/agentes.md).
@@ -2766,3 +2770,6 @@ Qigong designa un conjunto diverso de prácticas de movimiento, respiración y a
 784. [Rubin Museum (2022), Bon, Project Himalayan Art](https://rubinmuseum.org/projecthimalayanart/glossary/bon/).
 785. [Samten G. Karmay, Cataloguing Canonical Texts of the Tibetan Bon Religion](https://www.iias.asia/sites/iias/files/theNewsletter/2019-06/IIAS_NL28_FULL.pdf).
 786. [De Gruyter Brill, The Bon Religion: Contested Assertions](https://www.degruyterbrill.com/document/doi/10.1515/9783110758870-003/html).
+
+787. [Cheondogyo, God](https://www.chondogyo.or.kr/bbs/board.php?bo_table=sub13&sca=CHONDOGYO+VIEWED+THROUGH+CHURCH+DOCTRINE&wr_id=12).
+788. [Cheondogyo, Chondogyo Belief and Practice](https://www.chondogyo.or.kr/bbs/board.php?bo_table=sub13&sca=CHONDOGYO+BELIEF+AND+PRACTICE&wr_id=24).

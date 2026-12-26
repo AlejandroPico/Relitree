@@ -1606,6 +1606,10 @@ En [[aso-paleo|Asia oriental prehistórica]], las cuentas de cáscara de huevo d
 
 En [[bon|Yungdrung Bon]], el yungdrung de brazos acodados hacia la izquierda expresa un motivo religioso histórico; no se confunde con símbolos políticos posteriores. La circunvalación antihoraria es una convención ritual. Los cuatro señores trascendentes —Satrig Ersang, Shenlha Okar, Sangpo Bumtri y Tönpa Shenrab— forman una agrupación iconográfica propia. [666, 667, 668]
 
+### Emblema cheondoísta
+
+El símbolo de [[cheondo|Cheondogyo]], que figura en la sala central de culto de Seúl, representa mediante formas circulares el principio Innaecheon. La imagen se distingue de los retratos de los maestros y de los objetos rituales de otras tradiciones coreanas. [669]
+
 ## Fuentes
 
 - The Metropolitan Museum of Art. [The Art of South and Southeast Asia: A Resource for Educators](https://resources.metmuseum.org/resources/metpublications/pdf/The_Art_of_South_and_Southeast_Asia_A_Resource_for_Educators.pdf). Apartados de iconografía budista.
@@ -2360,3 +2364,5 @@ En [[bon|Yungdrung Bon]], el yungdrung de brazos acodados hacia la izquierda exp
 666. [Ramble, Charles, A Microcosm of the Bon Religion](https://rubinmuseum.org/projecthimalayanart/wp-content/uploads/sites/2/2023/12/A-MICROCOSM-OF-THE-BON-RELIGION-I-Project-Himalayan-Art.pdf).
 667. [Dotson, Brandon, Complementarity and Opposition in Early Tibetan Ritual](https://www.kingship.indologie.uni-muenchen.de/_assets/articles/dotson2008ritual.pdf).
 668. [Himalayan Art Resources, Painting Set: Four Transcendent Lords](https://www.himalayanart.org/search/set.cfm?setID=2363).
+
+669. [Academy of Korean Studies, Korean Religious Places](https://www.aks.ac.kr/ikorea/upload/intl/korean/UserFiles/UKS6_Korea_Religious_Places_eng.pdf).

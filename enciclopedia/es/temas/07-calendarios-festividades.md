@@ -1529,6 +1529,10 @@ En [[aso-paleo|los ritos prehistóricos de Asia oriental]] la repetición de una
 
 En [[bon|Bon]] se celebran conmemoraciones de Tönpa Shenrab y maestros como Nyamme Sherab Gyeltsen, además de observancias del calendario tibetano. Ligmincha anunció una celebración conjunta el 16 de febrero de 2021; la equivalencia corresponde a ese evento y año, no es una regla calendárica universal ni acredita las fechas míticas del fundador. [586]
 
+### Siil y memoria fundacional cheondoísta
+
+Las cinco prácticas de [[cheondo|Cheondogyo]] incluyen el servicio semanal (Siil, domingo), la oración especial, la invocación, el agua pura y la ofrenda de arroz. El día fundacional recuerda la experiencia de 1860; la conmemoración nacional del 1 de marzo de 1919 no equivale por sí misma a una fiesta litúrgica. [587, 588]
+
 ## Fuentes
 
 - U.S. Naval Observatory. [Introduction to Calendars](https://aa.usno.navy.mil/faq/calendars).
@@ -2184,3 +2188,6 @@ En [[bon|Bon]] se celebran conmemoraciones de Tönpa Shenrab y maestros como Nya
 585. [Li et al. (2018), Re-dating Zhoukoudian Upper Cave](https://ivpp.cas.cn/sourcedb/zw/lwk/201810/t20181015_5142366.html).
 
 586. [Ligmincha International (2021), Celebrating Tonpa Shenrap’s and Nyame Sherap Gyaltsen’s Births](https://ligmincha.org/events/celebrating-tonpa-shenraps-and-nyame-sherap-gyaltsens-births/).
+
+587. [Cheondogyo, Chondogyo Belief and Practice](https://www.chondogyo.or.kr/bbs/board.php?bo_table=sub13&sca=CHONDOGYO+BELIEF+AND+PRACTICE&wr_id=24).
+588. [Cheondogyo, The Founding Consciousness of Great Master Su-un](https://chondogyo.or.kr/bbs/board.php?bo_table=sub13&sca=TRACING+THE+ORIGINS+OF+CHONDOGYO&wr_id=15).

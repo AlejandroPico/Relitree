@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E51
-palabras: 41
+palabras: 48
 fuentes:
   - "https://folkency.nfm.go.kr/en/topic/detail/11957"
   - "https://folkency.nfm.go.kr/en/topic/detail/1803"
@@ -16,6 +16,7 @@ Tradiciones chamánicas coreanas, conocidas como musok o mugyo, caracterizadas p
 ## Fundamentos
 
 - [[muismo/fundamentos/chamanismo-coreano|Chamanismo coreano]]
+- [[cheondo|Cheondoísmo]] (contexto religioso coreano, no filiación demostrada).
 
 ## Fuentes
 

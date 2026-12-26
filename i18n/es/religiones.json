@@ -351,8 +351,8 @@
  },
  "cheondo": {
   "nombre": "Cheondoísmo",
-  "alias": [],
-  "resumen": "Religión coreana nacida del movimiento Donghak: el Cielo reside en cada persona."
+  "alias": ["Donghak", "Cheondogyo", "Chondogyo"],
+  "resumen": "Religión coreana fundada como Donghak por Choe Je-u en 1860; Cheondogyo desde 1905. Hanullim, dignidad del ser humano (Innaecheon), cultivo y cinco prácticas religiosas."
  },
  "chiismo": {
   "nombre": "Islam chií",

@@ -238,7 +238,7 @@ tenrikyo|Tenrikyō|aso|1838||mon|1|shinto||Religión revelada a Nakayama Miki, q
 omoto|Ōmoto|aso|1892||nmr|1|shinto||Nueva religión japonesa de inspiración profética y universalista.
 muismo|Muismo coreano|aso|-1000||cha|2|siberia||Chamanismo de Corea, con sus rituales gut oficiados por mudang.
 seon|Budismo coreano (seon)|aso|800||nte|2|chan||Tradición meditativa de Corea, hoy dominante en la orden Jogye.
-cheondo|Cheondoísmo|aso|1860||pan|1|muismo|neoconfucianismo|Religión coreana nacida del movimiento Donghak: el Cielo reside en cada persona.
+cheondo|Cheondoísmo|aso|1860||sin|1||neoconfucianismo|Religión coreana fundada como Donghak por Choe Je-u en 1860; Cheondogyo desde 1905. Hanullim, dignidad del ser humano (Innaecheon), cultivo y cinco prácticas religiosas.
 won|Budismo won|aso|1916||nte|1|seon:reforma||Budismo coreano moderno cuyo símbolo es un círculo.
 unificacion|Iglesia de la Unificación|aso|1954||nmr|1|presbiterianismo|muismo|Movimiento del reverendo Moon, conocido por sus bodas multitudinarias.
 # --- SUDESTE ASIÁTICO ---

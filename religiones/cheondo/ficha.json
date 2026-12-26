@@ -3,14 +3,9 @@
   "region": "aso",
   "inicio": 1860,
   "fin": null,
-  "tipo": "pan",
+  "tipo": "sin",
   "importancia": 1,
-  "padres": [
-    {
-      "id": "muismo",
-      "relacion": "derivacion"
-    }
-  ],
+  "padres": [],
   "influencias": [
     "neoconfucianismo"
   ],

@@ -1801,6 +1801,10 @@ La investigación de [[aso-paleo|los ritos prehistóricos de Asia oriental]] inc
 
 En [[bon|Bon]] la memoria tradicional de Zhangzhung, Tazik y Tönpa Shenrab debe distinguirse de los testimonios de la época imperial y de la institucionalización medieval. Dotson analiza los ritos históricos; la historia textual del Ziji sitúa su revelación o compilación medieval en una cronología distinta de la vida sagrada del fundador. [843, 844, 845, 846]
 
+### Donghak, revolución y memoria documental
+
+[[cheondo|Cheondoísmo]] procede del movimiento Donghak fundado en 1860; el nombre Cheondogyo se adopta en 1905. Los archivos de la revolución campesina de 1894 (185 documentos) ingresaron en Memoria del Mundo en 2023. La historia de la religión, la movilización y su memoria posterior son planos diferentes. [847, 848, 849]
+
 ## Fuentes
 
 - Talal Asad. [Genealogies of Religion](https://www.press.jhu.edu/books/title/1644/genealogies-religion). Johns Hopkins University Press, 1993.
@@ -2751,3 +2755,7 @@ En [[bon|Bon]] la memoria tradicional de Zhangzhung, Tazik y Tönpa Shenrab debe
 844. [University of Virginia, An Overview of Bön](https://subjects.kmaps.virginia.edu/features/916/descriptions/309).
 845. [Dotson, Brandon, Complementarity and Opposition in Early Tibetan Ritual](https://www.kingship.indologie.uni-muenchen.de/_assets/articles/dotson2008ritual.pdf).
 846. [Tibetan Law, University of Oxford, The Biography of Tönpa Shenrab Miwo](https://tibetanlaw.org/article/the-biography-of-tonpa-shenrab-mythical-founder-of-the-yungdrung-bon).
+
+847. [UNESCO, Archives of the Donghak Peasant Revolution](https://www.unesco.org/en/memory-world/archives-donghak-peasant-revolution?hub=1081).
+848. [Eastern Bandits or Revolutionary Soldiers? The 1894 Tonghak Uprising in Korean History and Memory](https://compass.onlinelibrary.wiley.com/doi/10.1111/j.1478-0542.2010.00734.x).
+849. [Religions, Ecological Worldview of Donghak and Won Buddhism](https://www.mdpi.com/2077-1444/13/12/1165).

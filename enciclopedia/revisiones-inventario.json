@@ -106,5 +106,11 @@
     "clave": "relacion:derivacion:siberia:bon:principal",
     "motivo": "La comparación de ritos del altiplano y otras regiones no acredita una derivación religiosa de la tradición institucional de Yungdrung Bon desde la rama siberiana. Se distinguen sus antecedentes, la institucionalización medieval y la influencia recíproca documentada con el budismo tibetano.",
     "fuente": "https://rubinmuseum.org/projecthimalayanart/glossary/bon/"
+  },
+  {
+    "base": "c75caa1e70fffa38739121979a70d501db26677d",
+    "clave": "relacion:derivacion:muismo:cheondo:principal",
+    "motivo": "Donghak tiene un origen fundacional documentado en Choe Je-u (1860). Las conexiones con la religiosidad popular coreana y otras tradiciones constituyen un contexto de formación, no acreditan una derivación institucional desde muismo.",
+    "fuente": "https://www.mdpi.com/2077-1444/13/12/1165"
   }
 ]

@@ -1,6 +1,8 @@
 # Relitree
 
-**Versión 1.8.146**
+**Versión 1.8.147**
+
+E50.3 completa Cheondoísmo (10.433 palabras de cuerpo, 21 esquemas originales y 29 referencias numeradas). Donghak (1860), Suun, Haewol y Uiam, Donggyeong Daejeon y Yongdam Yusa, Hanullim, jigi, Innaecheon, cinco prácticas, revolución de 1894 y archivos UNESCO, nombre Cheondogyo (1905), movimiento del 1 de marzo de 1919, Yongdam, templo central de Seúl y movimiento infantil. Corea del Sur 2015: 65.964 personas (0,13 %); sin cifra global. Se retira la derivación no documentada desde muismo y se usa sincretismo como descriptor comparativo, sin reducir su doctrina a panteísmo. Revisión acumulativa de E01 (05–10) y enlaces recíprocos desde Muismo y Neoconfucianismo. Los documentos e imágenes patrimoniales se enlazan mediante sus catálogos, sin descarga local. E50: tres de doce fichas completas. Siguiente: Cultos neolíticos de China (E50.4, china-neo).
 
 E50.2 completa Bon (10.725 palabras de cuerpo, 16 esquemas originales y 36 referencias numeradas). Identidad de Yungdrung Bon, Zhangzhung, Tönpa Shenrab, Dodu, Zermik y Ziji, Kangyur y Katen, historia medieval, nueve vehículos, Dzogchen, cuatro señores trascendentes, protectores, yungdrung, ritos y calendario, Menri, Triten Norbutse y diáspora. Nepal 2021: 67.223 personas (0,23 % del censo); sin cifra global. Se retira la derivación no documentada desde siberia, se sitúa convencionalmente el nodo institucional hacia 1000 y se clasifica como sincretismo comparativo sin reducirlo a chamanismo. Revisión acumulativa de E01 (05–10) y enlace recíproco desde Budismo tibetano. Las piezas documentales se enlazan mediante sus fichas de catálogo, sin descarga local. E50: dos de doce fichas completas. Siguiente: Cheondoísmo (E50.3, cheondo).
 
