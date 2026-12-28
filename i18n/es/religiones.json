@@ -2516,8 +2516,8 @@
  },
  "shinto-estatal": {
   "nombre": "Sintoísmo estatal",
-  "alias": [],
-  "resumen": "Culto oficial al emperador impuesto en el Japón imperial."
+  "alias": ["Kokka Shintō","Kokka Shinto","国家神道","Sintoísmo de Estado"],
+  "resumen": "Sistema histórico de administración ritual y legitimación imperial japonés (1868–1945), que distinguía santuarios oficiales de confesiones religiosas y fue desmantelado tras la derrota; no equivale al sintoísmo como religión."
  },
  "jeungsanismo": {
   "nombre": "Jeungsanismo",

@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 12716
+palabras: 12770
 fuentes:
   - "https://books.google.com/books?vid=ISBN0521438780"
   - "https://academic.oup.com/book/36659"
@@ -615,6 +615,11 @@ fuentes:
   - "https://museum.kokugakuin.ac.jp/en/shinto01/"
   - "https://d-museum.kokugakuin.ac.jp/eos/detail/?id=9119"
   - "https://d-museum.kokugakuin.ac.jp/eos/detail/?id=9341"
+  - "https://d-museum.kokugakuin.ac.jp/eos/detail/?id=8874"
+  - "https://www.persee.fr/doc/befeo_0336-1519_1997_num_84_1_2476"
+  - "https://dl.ndl.go.jp/view/prepareDownload?contentNo=1&itemId=info%3Andljp%2Fpid%2F9602130"
+  - "https://press.princeton.edu/books/paperback/9780691020525/shinto-and-the-state-1868-1988"
+  - "https://d-museum.kokugakuin.ac.jp/eos/detail/?id=8859"
 ---
 
 # Calendarios y festividades del mundo
@@ -1643,6 +1648,10 @@ Los materiales de la [[shangqing|escuela Shangqing]] relacionan la práctica int
 
 En el [[shinto|sintoísmo]] coexisten calendarios locales de matsuri, celebraciones agrícolas, ritos de purificación como Ōharae y ceremonias de los ciclos de vida. No todos se celebran con idéntica periodicidad: el Daijōsai pertenece a la sucesión imperial y no a la rutina anual. [651, 652, 653, 654, 655]
 
+### Ritual público y calendario en el Japón imperial
+
+La reconstrucción del calendario ceremonial del [[shinto-estatal|sintoísmo estatal]] distingue ritos de corte, ceremonias de santuarios reconocidos, actividades escolares y fiestas de las comunidades. Una coincidencia de fechas, lugares o gestos no demuestra que todos los participantes tuvieran la misma interpretación religiosa. La Directiva de 1945 eliminó la vinculación obligatoria al sistema de patrocinio público. [656, 657, 658, 659, 660]
+
 ## Fuentes
 
 - U.S. Naval Observatory. [Introduction to Calendars](https://aa.usno.navy.mil/faq/calendars).
@@ -2391,3 +2400,9 @@ En el [[shinto|sintoísmo]] coexisten calendarios locales de matsuri, celebracio
 653. [Encyclopedia of Shinto, Ōharae](https://d-museum.kokugakuin.ac.jp/eos/detail/?id=9119).
 654. [Encyclopedia of Shinto, Introduction: Rites and Festivals](https://d-museum.kokugakuin.ac.jp/eos/detail/?id=9341).
 655. [Ise Jingū, Rituals and Ceremonies](https://www.isejingu.or.jp/en/ritual/index.html).
+
+656. [Kokugakuin University, Encyclopedia of Shinto: Modern and Contemporary Systems and Institutions](https://d-museum.kokugakuin.ac.jp/eos/detail/?id=8874).
+657. [Helen Hardacre, The Role of the Japanese State in Ritual and Ritualization, 1868–1945](https://www.persee.fr/doc/befeo_0336-1519_1997_num_84_1_2476).
+658. [SCAP, Shinto Directive, 15 de diciembre de 1945, reproducción en National Diet Library](https://dl.ndl.go.jp/view/prepareDownload?contentNo=1&itemId=info%3Andljp%2Fpid%2F9602130).
+659. [Helen Hardacre, Shinto and the State, 1868–1988, Princeton University Press](https://press.princeton.edu/books/paperback/9780691020525/shinto-and-the-state-1868-1988).
+660. [Kokugakuin University, Encyclopedia of Shinto: Jingiin](https://d-museum.kokugakuin.ac.jp/eos/detail/?id=8859).

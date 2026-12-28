@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 13996
+palabras: 14052
 fuentes:
   - "https://obnb.uk/p16707532-the-rigveda-the-earliest-religious-poetry-of-india"
   - "https://fid4sa-repository.ub.uni-heidelberg.de/110/1/VedicCanon_1997.pdf"
@@ -760,6 +760,10 @@ fuentes:
   - "https://louiskomjathy.com/wp-content/uploads/2025/12/DaoistCatalogue_Komjathy.pdf"
   - "https://kojiki.kokugakuin.ac.jp/classics/"
   - "https://d-museum.kokugakuin.ac.jp/eos/detail/id%3D8768"
+  - "https://worldjpn.net/documents/texts/pw/18901030.O1E.html"
+  - "https://cir.nii.ac.jp/crid/1360298764258206720"
+  - "https://d-museum.kokugakuin.ac.jp/eos/detail/?id=8859"
+  - "https://afe.easia.columbia.edu/main_pop/ps/ps_japan-kokutai.htm"
 ---
 
 # Textos sagrados del mundo comparados
@@ -1818,6 +1822,10 @@ La [[shangqing|escuela Shangqing]] conserva una tradición textual ligada a la c
 
 El [[shinto|sintoísmo]] no tiene un canon doctrinal único. Kojiki y Nihon shoki son compilaciones de comienzos del siglo VIII con objetivos políticos y narrativos diferenciados; los norito y las prescripciones rituales del Engishiki pertenecen a otros géneros. [796, 797, 798, 799]
 
+### Textos políticos y educación imperial
+
+El Rescripto sobre Educación de 1890 y Kokutai no hongi de 1937 son fuentes de la ideología pública vinculada al [[shinto-estatal|sintoísmo estatal]] en sentido amplio. Deben distinguirse de compilaciones míticas antiguas, textos rituales de los santuarios y un presunto canon religioso único; documentan actos de formulación estatal y no una doctrina compartida por todos los sintoístas. [800, 801, 802, 803]
+
 ## Fuentes
 
 - UNESCO. [Tradition of Vedic chanting](https://ich.unesco.org/en/RL/vedic-chanting-00062).
@@ -2730,3 +2738,8 @@ El [[shinto|sintoísmo]] no tiene un canon doctrinal único. Kojiki y Nihon shok
 797. [Nihongi, traducción histórica de W. G. Aston (1896)](https://en.wikisource.org/wiki/Nihongi).
 798. [Kokugakuin University, Kojiki Viewer y traducciones](https://kojiki.kokugakuin.ac.jp/classics/).
 799. [Encyclopedia of Shinto, Yuiitsushintō myōbōyōshū](https://d-museum.kokugakuin.ac.jp/eos/detail/id%3D8768).
+
+800. [Ministry of Education, Japan: Imperial Rescript on Education, 30 de octubre de 1890 (traducción histórica en The World and Japan)](https://worldjpn.net/documents/texts/pw/18901030.O1E.html).
+801. [Susumu Shimazono, State Shinto and the Religious Structure of Modern Japan, JAAR 73/4, 2005](https://cir.nii.ac.jp/crid/1360298764258206720).
+802. [Kokugakuin University, Encyclopedia of Shinto: Jingiin](https://d-museum.kokugakuin.ac.jp/eos/detail/?id=8859).
+803. [Columbia University, Asia for Educators: Selections from Kokutai no hongi (1937)](https://afe.easia.columbia.edu/main_pop/ps/ps_japan-kokutai.htm).

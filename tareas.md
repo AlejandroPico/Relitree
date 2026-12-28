@@ -4,6 +4,8 @@ El registro de entregas recoge el trabajo incorporado. Las fases pendientes deta
 
 ## Registro de entregas
 
+- [x] Relitree 1.8.171. E52.3: Sintoísmo estatal — monografía ampliada a 10.415 palabras de cuerpo, 34 diagramas originales y 36 referencias. Distingue los sentidos del concepto, documenta las reformas Meiji, el marco constitucional y educativo, los santuarios coloniales, el Jingiin, el desmantelamiento y la jurisprudencia de posguerra; conserva Fundamentos E49 y actualiza siete dosieres transversales. E52: 3/9.
+
 - [x] Relitree 1.8.170. E52.2: Sintoísmo — monografía ampliada a 11.389 palabras de cuerpo, 33 diagramas originales y 34 referencias. Documenta la historia y los debates historiográficos, cultos, coexistencia budista, escuelas, vida ritual, organización y estadísticas; conserva los cuatro Fundamentos E49 y actualiza siete dosieres transversales. E52: 2/9.
 
 - [x] Relitree 1.8.169. E52.1: Escuela Shangqing — monografía ampliada a 11.508 palabras de cuerpo, 31 diagramas originales y 19 referencias. Documenta el origen de las revelaciones, Wei Huacun, la recopilación de Tao Hongjing, el canon, los mapas simbólicos del cuerpo y el desarrollo Tang-Song; actualiza siete dosieres transversales. E52: 1/9.

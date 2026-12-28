@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 13019
+palabras: 13075
 fuentes:
   - "https://www.pewresearch.org/religion/2025/06/09/hindu-population-change/"
   - "https://pluralism.org/hinduism"
@@ -691,6 +691,9 @@ fuentes:
   - "https://jinjahoncho.or.jp/en/honcho/"
   - "https://www.bunka.go.jp/tokei_hakusho_shuppan/hakusho_nenjihokokusho/shukyo_nenkan/pdf/r07nenkan_gaiyo.pdf"
   - "https://www.pewresearch.org/wp-content/uploads/sites/20/2024/06/PR_2024.06.17_religion-in-east-asia_report.pdf"
+  - "https://dl.ndl.go.jp/view/prepareDownload?contentNo=1&itemId=info%3Andljp%2Fpid%2F9602130"
+  - "https://www.sangiin.go.jp/eng/law/tcoj/index.htm"
+  - "https://d-museum.kokugakuin.ac.jp/eos/detail/?id=8855"
 ---
 
 # Mapa religioso actual: demografía y tendencias
@@ -1689,6 +1692,10 @@ La [[shangqing|escuela Shangqing]] está históricamente vinculada con Jiangnan 
 
 El anuario oficial japonés de Reiwa 7 registra 86.359.612 adhesiones declaradas por organizaciones sintoístas a 31 de diciembre de 2024. No son personas únicas ni una medida equivalente a la autoidentificación. La encuesta de Pew sobre Japón en 2023 distingue entre identificarse como sintoísta, sentir conexión personal y practicar ritos relacionados con los kami. Estas categorías no son aditivas. Véase [[shinto|sintoísmo]]. [721, 722, 723]
 
+### Disolución del régimen de sintoísmo estatal
+
+El [[shinto-estatal|sintoísmo estatal]] (1868–1945) no posee una población de fieles contemporánea equiparable a las cifras de adhesión al sintoísmo. La Directiva de 1945, la Constitución de posguerra y la Ley de Corporaciones Religiosas definen un marco distinto, en el que santuarios y asociaciones pueden continuar como entidades religiosas sin el antiguo estatuto de culto oficial. [724, 725, 726, 727]
+
 ## Fuentes
 
 - Conrad Hackett y colaboradores. [How the Global Religious Landscape Changed From 2010 to 2020](https://www.pewresearch.org/religion/2025/06/09/how-the-global-religious-landscape-changed-from-2010-to-2020/). Pew Research Center, 2025.
@@ -2500,3 +2507,8 @@ El anuario oficial japonés de Reiwa 7 registra 86.359.612 adhesiones declaradas
 721. [Jinja Honcho, estructura y actividades](https://jinjahoncho.or.jp/en/honcho/).
 722. [Agencia de Asuntos Culturales de Japón, principales resultados del Anuario religioso Reiwa 7 (cifras a 31 de diciembre de 2024)](https://www.bunka.go.jp/tokei_hakusho_shuppan/hakusho_nenjihokokusho/shukyo_nenkan/pdf/r07nenkan_gaiyo.pdf).
 723. [Pew Research Center, Religion and Spirituality in East Asian Societies, informe completo (2024)](https://www.pewresearch.org/wp-content/uploads/sites/20/2024/06/PR_2024.06.17_religion-in-east-asia_report.pdf).
+
+724. [SCAP, Shinto Directive, 15 de diciembre de 1945, reproducción en National Diet Library](https://dl.ndl.go.jp/view/prepareDownload?contentNo=1&itemId=info%3Andljp%2Fpid%2F9602130).
+725. [House of Councillors, The Constitution of Japan (1946–1947)](https://www.sangiin.go.jp/eng/law/tcoj/index.htm).
+726. [Japan e-Gov, Religious Corporations Act (Ley n.º 126 de 1951)](https://laws.e-gov.go.jp/law/326AC0000000126).
+727. [Kokugakuin University, Encyclopedia of Shinto: Jinja Honchō](https://d-museum.kokugakuin.ac.jp/eos/detail/?id=8855).

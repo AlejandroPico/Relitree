@@ -1,7 +1,7 @@
 ---
 estado: completo
 fase: E01
-palabras: 6198
+palabras: 6249
 ficha_resumen: {"Objeto": "Evidencias arqueológicas anteriores a los testimonios escritos", "Casos": "África meridional, Asia occidental, meridional, oriental y sudoriental; Europa", "Método": "Contexto, datación e interpretación"}
 fuentes:
   - "https://humanorigins.si.edu/evidence/behavior/burial"
@@ -48,6 +48,10 @@ fuentes:
   - "https://onlinelibrary.wiley.com/book/10.1002/9781444317190"
   - "https://d-museum.kokugakuin.ac.jp/eos/detail/?id=9115"
   - "https://d-museum.kokugakuin.ac.jp/eos/detail/?id=9113"
+  - "https://d-museum.kokugakuin.ac.jp/eos/detail/?id=8865"
+  - "https://d-museum.kokugakuin.ac.jp/eos/detail/?id=8874"
+  - "https://d-museum.kokugakuin.ac.jp/eos/detail/?id=8851"
+  - "https://d-museum.kokugakuin.ac.jp/eos/detail/?id=8843"
 ---
 
 # Los orígenes del pensamiento religioso en la prehistoria
@@ -316,6 +320,10 @@ La [[shangqing|escuela Shangqing]] se formó en Jiangnan a partir de un corpus a
 
 El [[shinto|sintoísmo]] comprende tradiciones históricas plurales; la evidencia arqueológica de prácticas rituales antiguas no establece una institución ni una doctrina idéntica a las posteriores. Las relaciones entre kami, budismo y organizaciones sacerdotales variaron en cada periodo. [90, 91, 92, 93, 94]
 
+### Restauración y construcción del ritual público en Japón
+
+El [[shinto-estatal|sintoísmo estatal]] no nació como religión unificada en la antigüedad. A partir de 1868, los reformadores recuperaron selectivamente ritos y nombres antiguos, diferenciaron instituciones budistas y de culto a los kami y reorganizaron el patrocinio oficial. La antigüedad de prácticas y símbolos no equivale a continuidad de la administración moderna. [95, 96, 97, 98, 99]
+
 ## Fuentes
 
 1. Smithsonian Institution, Human Origins Program. [Burial](https://humanorigins.si.edu/evidence/behavior/burial).
@@ -437,3 +445,9 @@ El [[shinto|sintoísmo]] comprende tradiciones históricas plurales; la evidenci
 92. [John Breen y Mark Teeuwen, A New History of Shinto](https://onlinelibrary.wiley.com/book/10.1002/9781444317190).
 93. [Kokugakuin University, Introduction: The History of Shinto](https://d-museum.kokugakuin.ac.jp/eos/detail/?id=9115).
 94. [Kokugakuin University, Ancient Shinto](https://d-museum.kokugakuin.ac.jp/eos/detail/?id=9113).
+
+95. [Kokugakuin University, Encyclopedia of Shinto: State Shintō](https://d-museum.kokugakuin.ac.jp/eos/detail/?id=8865).
+96. [Kokugakuin University, Encyclopedia of Shinto: Modern and Contemporary Systems and Institutions](https://d-museum.kokugakuin.ac.jp/eos/detail/?id=8874).
+97. [Kokugakuin University, Encyclopedia of Shinto: Shinbutsu bunri](https://d-museum.kokugakuin.ac.jp/eos/detail/?id=8851).
+98. [John Breen y Mark Teeuwen, A New History of Shinto, Wiley-Blackwell](https://onlinelibrary.wiley.com/book/10.1002/9781444317190).
+99. [Kokugakuin University, Encyclopedia of Shinto: The Meiji Jingikan](https://d-museum.kokugakuin.ac.jp/eos/detail/?id=8843).

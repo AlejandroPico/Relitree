@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 13242
+palabras: 13296
 fuentes:
   - "https://fid4sa-repository.ub.uni-heidelberg.de/110/1/VedicCanon_1997.pdf"
   - "https://vedicheritage.gov.in/introduction/"
@@ -826,6 +826,10 @@ fuentes:
   - "https://d-museum.kokugakuin.ac.jp/eos/detail/?id=8723"
   - "https://d-museum.kokugakuin.ac.jp/eos/detail/?id=8664"
   - "https://d-museum.kokugakuin.ac.jp/eos/detail/?id=9341"
+  - "https://d-museum.kokugakuin.ac.jp/eos/detail/?id=8857"
+  - "https://d-museum.kokugakuin.ac.jp/eos/detail/?id=8859"
+  - "https://d-museum.kokugakuin.ac.jp/eos/detail/?id=8855"
+  - "https://afe.easia.columbia.edu/main_pop/ps/ps_japan-kokutai.htm"
 ---
 
 # Glosario general
@@ -1998,6 +2002,10 @@ En la [[shang|religión Shang]], jiǎgǔwén designa la escritura sobre huesos y
 
 En el [[shinto|sintoísmo]], kami designa entidades o presencias veneradas; kegare, una condición de impureza ritual no equiparable al pecado moral; tsumi, transgresiones o condiciones que alteran el orden; harae, purificación; misogi, purificación mediante agua; matsuri, rito o festival dedicado a los kami. El significado debe leerse en su contexto histórico y local. [861, 862, 863, 864, 865]
 
+### Kokka shintō, kokutai y shinbutsu bunri
+
+Kokka shintō designa al [[shinto-estatal|sintoísmo estatal]], con sentidos historiográficos estricto y amplio; kokutai alude a formulaciones cambiantes del orden o esencia nacional; shinbutsu bunri es la separación institucional de kami y budas impulsada desde 1868; Jinjakyoku y Jingiin fueron organismos estatales de administración de santuarios, distintos de Jinja Honchō, asociación religiosa creada en 1946. [866, 867, 868, 869, 870, 871]
+
 ## Fuentes
 
 - Relitree. [Guía para agentes y colaboradores](https://github.com/AlejandroPico/Relitree/blob/main/agentes.md).
@@ -2986,3 +2994,10 @@ En el [[shinto|sintoísmo]], kami designa entidades o presencias veneradas; kega
 863. [Encyclopedia of Shinto, Misogi](https://d-museum.kokugakuin.ac.jp/eos/detail/?id=8723).
 864. [Encyclopedia of Shinto, Kegare](https://d-museum.kokugakuin.ac.jp/eos/detail/?id=8664).
 865. [Encyclopedia of Shinto, Introduction: Rites and Festivals](https://d-museum.kokugakuin.ac.jp/eos/detail/?id=9341).
+
+866. [Kokugakuin University, Encyclopedia of Shinto: State Shintō](https://d-museum.kokugakuin.ac.jp/eos/detail/?id=8865).
+867. [Kokugakuin University, Encyclopedia of Shinto: Shinbutsu bunri](https://d-museum.kokugakuin.ac.jp/eos/detail/?id=8851).
+868. [Kokugakuin University, Encyclopedia of Shinto: Jinjakyoku](https://d-museum.kokugakuin.ac.jp/eos/detail/?id=8857).
+869. [Kokugakuin University, Encyclopedia of Shinto: Jingiin](https://d-museum.kokugakuin.ac.jp/eos/detail/?id=8859).
+870. [Kokugakuin University, Encyclopedia of Shinto: Jinja Honchō](https://d-museum.kokugakuin.ac.jp/eos/detail/?id=8855).
+871. [Columbia University, Asia for Educators: Selections from Kokutai no hongi (1937)](https://afe.easia.columbia.edu/main_pop/ps/ps_japan-kokutai.htm).

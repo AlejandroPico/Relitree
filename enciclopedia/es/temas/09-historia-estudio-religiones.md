@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 13581
+palabras: 13635
 fuentes:
   - "https://fid4sa-repository.ub.uni-heidelberg.de/110/1/VedicCanon_1997.pdf"
   - "https://ich.unesco.org/en/RL/vedic-chanting-00062"
@@ -887,6 +887,9 @@ fuentes:
   - "https://onlinelibrary.wiley.com/book/10.1002/9781444317190"
   - "https://d-museum.kokugakuin.ac.jp/eos/detail/?id=8945"
   - "https://museum.kokugakuin.ac.jp/en/shinto02/"
+  - "https://www.persee.fr/doc/befeo_0336-1519_1997_num_84_1_2476"
+  - "https://cir.nii.ac.jp/crid/1360298764258206720"
+  - "https://press.princeton.edu/books/paperback/9780691020525/shinto-and-the-state-1868-1988"
 ---
 
 # Historia del estudio de las religiones
@@ -1920,6 +1923,10 @@ Los estudios de [[shangqing|Shangqing]] distinguen las revelaciones de Yang Xi, 
 ### La categoría histórica de sintoísmo
 
 El estudio del [[shinto|sintoísmo]] distingue entre la antigüedad de prácticas dedicadas a los kami y la formación posterior de una tradición religiosa identificable. Kuroda cuestionó los relatos de una religión nacional unificada desde la antigüedad; Breen y Teeuwen examinan la diversidad histórica y los procesos de diferenciación institucional. [929, 930, 931, 932]
+
+### Debates sobre la categoría sintoísmo estatal
+
+En sentido estricto, [[shinto-estatal|sintoísmo estatal]] designa los santuarios supervisados por el Estado y distinguidos jurídicamente de las confesiones; en sentido amplio puede comprender también ceremonial imperial, educación y legitimación nacional. Shimazono y Hardacre muestran la utilidad de atender a las instituciones, las comunidades y la construcción de categorías religiosas; su alcance debe definirse expresamente. [933, 934, 935, 936]
 
 ## Fuentes
 
@@ -2981,3 +2988,8 @@ El estudio del [[shinto|sintoísmo]] distingue entre la antigüedad de práctica
 930. [John Breen y Mark Teeuwen, A New History of Shinto](https://onlinelibrary.wiley.com/book/10.1002/9781444317190).
 931. [Kokugakuin University, Shinto and Buddhism](https://d-museum.kokugakuin.ac.jp/eos/detail/?id=8945).
 932. [Kokugakuin University Museum, Development of Shinto Rituals](https://museum.kokugakuin.ac.jp/en/shinto02/).
+
+933. [Kokugakuin University, Encyclopedia of Shinto: State Shintō](https://d-museum.kokugakuin.ac.jp/eos/detail/?id=8865).
+934. [Helen Hardacre, The Role of the Japanese State in Ritual and Ritualization, 1868–1945](https://www.persee.fr/doc/befeo_0336-1519_1997_num_84_1_2476).
+935. [Susumu Shimazono, State Shinto and the Religious Structure of Modern Japan, JAAR 73/4, 2005](https://cir.nii.ac.jp/crid/1360298764258206720).
+936. [Helen Hardacre, Shinto and the State, 1868–1988, Princeton University Press](https://press.princeton.edu/books/paperback/9780691020525/shinto-and-the-state-1868-1988).
