@@ -1614,6 +1614,10 @@ El símbolo de [[cheondo|Cheondogyo]], que figura en la sala central de culto de
 
 Los [[china-neo|cultos neolíticos de China]] incluyen los motivos de rostro y pez de Banpo, los zhulong de Hongshan y los bi y cong de Liangzhu. El contexto arqueológico ofrece evidencia de usos funerarios; la equivalencia cosmológica posterior de círculo y cuadrado no demuestra el significado original neolítico. [670, 671, 672, 673]
 
+### Iconografía y culto popular chino
+
+En [[china-pop|religión tradicional china]], los motivos del Emperador de Jade, Mazu, los dioses de la puerta, Wenchang y Fu-Lu-Shou responden a repertorios diferentes. No existe un emblema oficial universal. [674, 675, 676, 677]
+
 ## Fuentes
 
 - The Metropolitan Museum of Art. [The Art of South and Southeast Asia: A Resource for Educators](https://resources.metmuseum.org/resources/metpublications/pdf/The_Art_of_South_and_Southeast_Asia_A_Resource_for_Educators.pdf). Apartados de iconografía budista.
@@ -2375,3 +2379,8 @@ Los [[china-neo|cultos neolíticos de China]] incluyen los motivos de rostro y p
 671. [UNESCO, Archaeological discovery of the Hongshan culture jade dragons](https://www.unesco.org/en/articles/archaeological-discovery-hongshan-culture-jade-dragons).
 672. [Smithsonian, The Liangzhu Culture](https://asia-archive.si.edu/learn/ancient-chinese-jades/the-liangzhu-culture/).
 673. [Asian Art Museum, Ancient China: From the Neolithic Period to the Han Dynasty](https://education.asianart.org/wp-content/uploads/sites/6/2019/09/Ancient-China-Color-PDF.pdf).
+
+674. [Ashmolean Museum, Chinese New Year Prints](https://blogs.ashmolean.org/easternart/2018/03/16/chinese-new-year-prints/index.html).
+675. [UNESCO, Mazu belief and customs (2009)](https://ich.unesco.org/en/RL/mazu-belief-and-customs-00227).
+676. [Art Institute of Chicago, The Three Star Gods](https://archive.artic.edu/taoism/renaissance/g92.php).
+677. [Metropolitan Museum of Art, Wenchang, Stellar God of Literature (65.86.125)](https://www.metmuseum.org/art/collection/search/39639).

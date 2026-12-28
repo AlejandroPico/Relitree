@@ -1809,6 +1809,10 @@ En [[bon|Bon]] la memoria tradicional de Zhangzhung, Tazik y Tönpa Shenrab debe
 
 En el estudio de los [[china-neo|cultos neolíticos de China]], los instrumentos de Jiahu, las sepulturas de Dawenkou, los monumentos de Hongshan, la ingeniería de Liangzhu y la evolución hacia Erlitou exigen combinar investigación arqueológica y crítica de las inferencias. No existe una sucesión confesional única ni un significado textual demostrado para cada objeto. [850, 851, 852]
 
+### Religiosidad local y autoridad en China
+
+La [[china-pop|religión tradicional china]] se estudia mediante fuentes de culto comunitario, parentesco, asociaciones y política religiosa. Los cambios modernos de reconocimiento y regulación no permiten concluir que toda práctica local haya desaparecido o se mantenga idéntica. [853, 854, 855, 856]
+
 ## Fuentes
 
 - Talal Asad. [Genealogies of Religion](https://www.press.jhu.edu/books/title/1644/genealogies-religion). Johns Hopkins University Press, 1993.
@@ -2767,3 +2771,8 @@ En el estudio de los [[china-neo|cultos neolíticos de China]], los instrumentos
 850. [Nature (1999), Oldest playable musical instruments found at Jiahu](https://www.nature.com/articles/43865).
 851. [PNAS (2017), Earliest hydraulic enterprise in China, 5,100 years ago](https://pubmed.ncbi.nlm.nih.gov/29203672/).
 852. [Journal of Asian Studies, Erlitou and the Formation of Chinese Civilization](https://www.cambridge.org/core/journals/journal-of-asian-studies/article/abs/erlitou-and-the-formation-of-chinese-civilization-toward-a-new-paradigm/B7AFD45C4F40157E1C4FB2E671ED7F1E).
+
+853. [Wai Lun Tam, Communal Worship and Festivals in Chinese Villages, Chinese Religious Life (Oxford, 2011)](https://academic.oup.com/book/6564/chapter-abstract/150521477).
+854. [Religious Festivities, Communal Rivalry, and Restructuring of Authority Relations in Rural Chaozhou, Southeast China, Journal of Asian Studies](https://www.cambridge.org/core/journals/journal-of-asian-studies/article/abs/religious-festivities-communal-rivalry-and-restructuring-of-authority-relations-in-rural-chaozhou-southeast-china/9C155DDFBCECEB84C6710DFCAC2CC56A).
+855. [Vincent Goossaert y David A. Palmer, The Religious Question in Modern China, University of Chicago Press](https://press.uchicago.edu/ucp/books/book/chicago/R/bo10327095.html).
+856. [Pew Research Center, Government Policy Toward Religion in the People's Republic of China: A Brief History (2023)](https://www.pewresearch.org/religion/2023/08/30/government-policy-toward-religion-in-the-peoples-republic-of-china-a-brief-history/).

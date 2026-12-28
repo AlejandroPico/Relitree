@@ -1889,6 +1889,10 @@ Qigong designa un conjunto diverso de prácticas de movimiento, respiración y a
 
 **Cong:** tubo de jade con exterior generalmente cuadrangular y perforación circular; **bi:** disco perforado de jade; **zhulong:** denominación iconográfica del dragón-cerdo enrollado de Hongshan; **mingqi:** bienes funerarios fabricados para el depósito, en contextos como algunos conjuntos tardíos de Dawenkou. Véase [[china-neo|Cultos neolíticos de China]]. [789, 790, 791, 792]
 
+### Vocabulario de religión popular china
+
+**Minjian xinyang:** creencias populares. **Shen:** ser o potencia espiritual; **gui:** espíritu (según contexto); **jiaobei / shengbei:** piezas de consulta ritual en algunos templos; **baojuan:** volúmenes o rollos preciosos. Véase [[china-pop|Religión tradicional china]]. [793, 794, 795, 796]
+
 ## Fuentes
 
 - Relitree. [Guía para agentes y colaboradores](https://github.com/AlejandroPico/Relitree/blob/main/agentes.md).
@@ -2782,3 +2786,8 @@ Qigong designa un conjunto diverso de prácticas de movimiento, respiración y a
 790. [Metropolitan Museum of Art, Annular disk (bi)](https://www.metmuseum.org/art/collection/search/49371).
 791. [National Palace Museum, Jade Pig-dragon](https://theme.npm.edu.tw/selection/Article.aspx?lang=2&sNo=04009160).
 792. [Antiquity, Mortuary ritual and social identities during the late Dawenkou period in China](https://www.cambridge.org/core/journals/antiquity/article/mortuary-ritual-and-social-identities-during-the-late-dawenkou-period-in-china/B18013691670820F4D0004FFC7FF649B).
+
+793. [Pew Research Center, Confucianism, Taoism and Chinese Folk Religions (2023)](https://www.pewresearch.org/religion/2023/08/30/confucianism-taoism-and-chinese-folk-religions/).
+794. [Sincerity, Reverent Offering, and Reciprocity in Chinese Folk Religion: A Case Study of Qinglong Temple in the Chaozhou Region, Religions (2026)](https://www.mdpi.com/2077-1444/17/3/325).
+795. [Precious Volumes: An Introduction to Chinese Sectarian Scriptures from the Sixteenth and Seventeenth Centuries](https://www.jstor.org/stable/j.ctt1dnnbj9).
+796. [A Tale of Wonders in Performance: The Precious Scroll of Wang Hua in the Storytelling Tradition of Changshu, Jiangsu, China, Religions (2023)](https://www.mdpi.com/2077-1444/14/5/670).

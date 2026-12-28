@@ -1,6 +1,8 @@
 # Relitree
 
-**Versión 1.8.148**
+**Versión 1.8.149**
+
+E50.5 completa Religión tradicional china (10.331 palabras de cuerpo, 31 figuras —24 esquemas originales y 7 reproducciones acreditadas reutilizadas— y 35 referencias numeradas). Identificación, antecedentes, cosmología, deidades, templos, especialistas, memoria familiar, baojuan, calendario, fiestas, simbología, política religiosa y medición comparada. Conserva los tres fundamentos E49; se convierte la derivación desde Zhou en antecedente/influencia documentada y se mantiene el intervalo convencional. Revisión acumulativa de E01 (04–10). E50: cinco de doce fichas completas. Siguiente: Confucianismo (E50.6, confucianismo).
 
 E50.4 completa Cultos neolíticos de China (10.185 palabras de cuerpo, 28 esquemas originales y 33 referencias numeradas). Jiahu (flautas, signos y residuos), Yangshao (Banpo y vasija funeraria), Hongshan (Niuheliang y jades), Hemudu, Majiabang y Songze, Liangzhu (ciudad, hidráulica, bi y cong), Dawenkou (Liangwangcheng), Longshan, Taosi, Shimao y transición hacia Erlitou. Se distinguen contextos materiales, hipótesis ceremoniales y continuidades no demostradas; se retira la derivación directa desde aso-paleo y se mantiene el intervalo gráfico 7000–1600 a. e. c. Revisión acumulativa de E01 (04–10), enlaces con Shang y Religión tradicional china; las fotografías de catálogo se enlazan, sin descarga local. E50: cuatro de doce fichas completas. Siguiente: Religión tradicional china (E50.5, china-pop).
 

@@ -1582,6 +1582,10 @@ En Corea del Sur, el censo de 2015 registró 65.964 personas en la categoría [[
 
 Los [[china-neo|cultos neolíticos de China]] corresponden a complejos arqueológicos del río Amarillo, el nordeste, el bajo Yangtsé y la meseta de Loess. No hay un censo religioso de estas sociedades ni datos para estimar fieles contemporáneos. Los yacimientos patrimoniales son registros de prácticas históricas y no categorías de afiliación actual. [659, 660]
 
+### Religión popular china: mediciones no acumulables
+
+En [[china-pop|religión tradicional china]] la visita a tumbas (aproximadamente 75 % de los adultos, CGSS 2018), el uso de incienso (26 %, CFPS 2016) y la atención a fechas propicias (62 %, CGSS 2018) son preguntas distintas, no un censo de fieles. [661, 662, 663]
+
 ## Fuentes
 
 - Conrad Hackett y colaboradores. [How the Global Religious Landscape Changed From 2010 to 2020](https://www.pewresearch.org/religion/2025/06/09/how-the-global-religious-landscape-changed-from-2010-to-2020/). Pew Research Center, 2025.
@@ -2308,3 +2312,7 @@ Los [[china-neo|cultos neolíticos de China]] corresponden a complejos arqueoló
 
 659. [UNESCO, Sites of Hongshan Culture, lista indicativa](https://whc.unesco.org/en/tentativelists/5804/).
 660. [UNESCO, Archaeological Ruins of Liangzhu City](https://whc.unesco.org/en/list/1592).
+
+661. [Pew Research Center, Measuring Religion in China (2023)](https://www.pewresearch.org/religion/2023/08/30/measuring-religion-in-china/).
+662. [Pew Research Center, Confucianism, Taoism and Chinese Folk Religions (2023)](https://www.pewresearch.org/religion/2023/08/30/confucianism-taoism-and-chinese-folk-religions/).
+663. [Pew Research Center, Is China a religious country or not? (2023)](https://www.pewresearch.org/short-reads/2023/08/30/is-china-a-religious-country-or-not-its-a-tricky-question-to-answer/).

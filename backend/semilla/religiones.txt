@@ -210,7 +210,7 @@ zhou|Religión Zhou|aso|-1046|-256|ant|3|shang||Culto al Cielo y doctrina del Ma
 confucianismo|Confucianismo|aso|-500||fil|4|zhou||Enseñanza de Confucio: humanidad, piedad filial y rito como base del orden social.
 mohismo|Mohismo|aso|-450|-200|fil|1|zhou||Escuela de Mozi que predicaba el amor universal y la voluntad del Cielo.
 taoismo|Taoísmo|aso|-400||pan|4|zhou||Tradición del Dao De Jing y el Zhuangzi: seguir el curso natural del Tao; más tarde religión con panteón y alquimia.
-china-pop|Religión tradicional china|aso|-200||pol|4|zhou|taoismo,confucianismo,budismo-chino|Culto a los antepasados, a deidades locales y a los espíritus, tejido con elementos de las tres enseñanzas.
+china-pop|Religión tradicional china|aso|-200||pol|4||zhou,taoismo,confucianismo,budismo-chino|Conjunto abierto de prácticas rituales familiares y comunitarias, cultos locales y deidades; influencias de Zhou, taoísmo, confucianismo y budismo chino; sin una iglesia ni censo únicos.
 maestros-cel|Camino de los Maestros Celestiales|aso|142||pol|2|taoismo||Primera iglesia taoísta organizada, fundada por Zhang Daoling.
 quanzhen|Escuela Quanzhen|aso|1167||pan|1|taoismo|chan|Taoísmo monástico de la Perfección Completa, centrado en la alquimia interior.
 neoconfucianismo|Neoconfucianismo|aso|1000||fil|2|confucianismo|chan,taoismo|Renovación metafísica del confucianismo, sistematizada por Zhu Xi.

@@ -366,8 +366,8 @@
  },
  "china-pop": {
   "nombre": "Religión tradicional china",
-  "alias": [],
-  "resumen": "Culto a los antepasados, a deidades locales y a los espíritus, tejido con elementos de las tres enseñanzas."
+  "alias": ["Minjian xinyang","Religión popular china"],
+  "resumen": "Conjunto abierto de prácticas rituales familiares y comunitarias, cultos locales y deidades; influencias de Zhou, taoísmo, confucianismo y budismo chino; sin una iglesia ni censo únicos."
  },
  "ciencia-cristiana": {
   "nombre": "Ciencia Cristiana",

@@ -207,6 +207,10 @@ Los [[aso-paleo|ritos prehistóricos de Asia oriental]] aportan casos de Xiamabe
 
 Los [[china-neo|cultos neolíticos de China]] abarcan Jiahu, Yangshao, Hongshan, Liangzhu, Dawenkou y otros complejos. Contextos funerarios, jades, cerámica e instalaciones ceremoniales proporcionan evidencias distintas; una continuidad cronológica respecto del Paleolítico no demuestra una filiación religiosa. En Liangzhu, la ingeniería hidráulica y la diferenciación funeraria ilustran la organización social. [24, 25, 26]
 
+### Religión popular china y continuidades
+
+La [[china-pop|religión tradicional china]] conserva prácticas ancestrales y repertorios locales de épocas diferentes; no constituye una única religión institucional derivada linealmente de Zhou. Los modelos del Cielo, la tierra y el mundo subterráneo se estudian en contextos históricos específicos. [27, 28, 29]
+
 ## Fuentes
 
 1. Smithsonian Institution, Human Origins Program. [Burial](https://humanorigins.si.edu/evidence/behavior/burial).
@@ -238,3 +242,7 @@ Los [[china-neo|cultos neolíticos de China]] abarcan Jiahu, Yangshao, Hongshan,
 24. [PNAS, Hongshan chiefly communities in Neolithic northeastern China](https://pmc.ncbi.nlm.nih.gov/articles/PMC2851873/).
 25. [UNESCO, Archaeological Ruins of Liangzhu City](https://whc.unesco.org/en/list/1592).
 26. [Antiquity, Mortuary ritual and social identities during the late Dawenkou period in China](https://www.cambridge.org/core/journals/antiquity/article/mortuary-ritual-and-social-identities-during-the-late-dawenkou-period-in-china/B18013691670820F4D0004FFC7FF649B).
+
+27. [Columbia University, Living in the Chinese Cosmos](https://afe.easia.columbia.edu/cosmos/bgov/intro.htm).
+28. [Columbia University, The Heavenly Domain](https://afe.easia.columbia.edu/cosmos/prb/heavenly.htm).
+29. [Columbia University, The Ten Magistrates of the Underworld Realm](https://afe.easia.columbia.edu/cosmos/prb/underworld.htm).

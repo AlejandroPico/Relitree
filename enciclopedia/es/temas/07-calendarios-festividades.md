@@ -1537,6 +1537,10 @@ Las cinco prácticas de [[cheondo|Cheondogyo]] incluyen el servicio semanal (Sii
 
 En [[china-neo|Taosi]], la interpretación de una plataforma de tierra apisonada como observatorio continúa sometida a debate. No se convierte una posible orientación solar en prueba de un calendario litúrgico neolítico ni se reconstruyen fechas de festividades a partir de ella. [589]
 
+### Calendario popular chino
+
+La [[china-pop|religión tradicional china]] comprende la Fiesta de Primavera (primer día del primer mes lunar), Qingming (término solar), Duanwu (5/5 lunar) y otras celebraciones, con diferencias territoriales. La UNESCO inscribió la Fiesta de Primavera en 2024. [590, 591, 592]
+
 ## Fuentes
 
 - U.S. Naval Observatory. [Introduction to Calendars](https://aa.usno.navy.mil/faq/calendars).
@@ -2197,3 +2201,7 @@ En [[china-neo|Taosi]], la interpretación de una plataforma de tierra apisonada
 588. [Cheondogyo, The Founding Consciousness of Great Master Su-un](https://chondogyo.or.kr/bbs/board.php?bo_table=sub13&sca=TRACING+THE+ORIGINS+OF+CHONDOGYO&wr_id=15).
 
 589. [Huang (2025), A discussion of the astronomical observation relic at the Taosi site](https://www.sciencedirect.com/science/article/pii/S2352226725000273).
+
+590. [UNESCO, The Twenty-Four Solar Terms (2016)](https://ich.unesco.org/en/RL/twenty-four-solar-terms-knowledge-in-china-of-time-and-practices-developed-through-observation-of-the-suns-annual-motion-00647).
+591. [UNESCO, Spring festival, social practices of the Chinese people in celebration of traditional new year (2024)](https://ich.unesco.org/en/RL/spring-festival-social-practices-of-the-chinese-people-in-celebration-of-the-traditional-new-year-02126).
+592. [UNESCO, Dragon Boat festival (2009)](https://ich.unesco.org/en/RL/the-dragon-boat-festival-00225).

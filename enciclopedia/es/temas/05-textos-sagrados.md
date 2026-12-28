@@ -1710,6 +1710,10 @@ En [[cheondo|Cheondoísmo]], Donggyeong Daejeon (en chino clásico) y Yongdam Yu
 
 En [[china-neo|Jiahu]], conchas de tortuga con signos incisos del séptimo milenio a. e. c. ofrecen evidencia de uso simbólico. El estudio de Antiquity considera su posible relación con prácticas rituales, pero no demuestra una escritura establecida ni un canon sagrado. Los testimonios alfabéticos o logográficos de períodos posteriores no pueden retrotraerse automáticamente a ese horizonte. [730]
 
+### Religión popular china: géneros de transmisión
+
+Los [[china-pop|cultos populares chinos]] no poseen un canon unificado. Los baojuan transmiten narraciones, enseñanzas y rituales de distintas comunidades; los clásicos, textos taoístas y budistas conservan tradiciones propias. [731, 732]
+
 ## Fuentes
 
 - UNESCO. [Tradition of Vedic chanting](https://ich.unesco.org/en/RL/vedic-chanting-00062).
@@ -2531,3 +2535,6 @@ En [[china-neo|Jiahu]], conchas de tortuga con signos incisos del séptimo milen
 729. [The Mystic Universality and Ethicality of Donghak](https://www.mdpi.com/2077-1444/11/5/265).
 
 730. [Antiquity, The earliest writing? Sign use in the seventh millennium BC at Jiahu](https://www.cambridge.org/core/journals/antiquity/article/abs/earliest-writing-sign-use-in-the-seventh-millennium-bc-at-jiahu-henan-province-china/6DDB3E0583ACB6896B3DBCAC143FA846).
+
+731. [Precious Volumes: An Introduction to Chinese Sectarian Scriptures from the Sixteenth and Seventeenth Centuries](https://www.jstor.org/stable/j.ctt1dnnbj9).
+732. [A Tale of Wonders in Performance: The Precious Scroll of Wang Hua in the Storytelling Tradition of Changshu, Jiangsu, China, Religions (2023)](https://www.mdpi.com/2077-1444/14/5/670).

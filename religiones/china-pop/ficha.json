@@ -5,13 +5,9 @@
   "fin": null,
   "tipo": "pol",
   "importancia": 4,
-  "padres": [
-    {
-      "id": "zhou",
-      "relacion": "derivacion"
-    }
-  ],
+  "padres": [],
   "influencias": [
+    "zhou",
     "taoismo",
     "confucianismo",
     "budismo-chino"
