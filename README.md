@@ -1,6 +1,8 @@
 # Relitree
 
-**Versión 1.8.158**
+**Versión 1.8.159**
+
+E51.3: monografía del Mohismo (10.314 palabras de cuerpo, 42 figuras originales y 20 fuentes), Mo Di, diez tesis, ética, Cielo y espíritus, cánones, óptica, debate y recuperación textual. La relación con Zhou pasa de derivación a influencia cultural. Siete dossiers transversales actualizados. E51: 3/12.
 
 E51.2: monografía del Culto de Mazu (10.351 palabras de cuerpo, 38 figuras originales y 25 fuentes), biografía tradicional de Lin Moniang, testimonios Song, títulos imperiales, iconografía, liturgia, redes de incienso y peregrinaciones, diásporas y patrimonio vivo. Siete dossiers transversales actualizados. E51: 2/12.
 

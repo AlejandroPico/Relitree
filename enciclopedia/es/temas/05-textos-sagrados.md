@@ -1750,6 +1750,10 @@ El comentario Xiang’er al Daode jing, los documentos de ordenación y el corpu
 
 La colección Tianfei xiansheng lu, las inscripciones de templos y los textos taoístas referidos a Mazu pertenecen a géneros de transmisión diferentes. No forman un canon fundacional redactado por la figura venerada. [758, 759]
 
+### El Mozi y sus estratos
+
+El Mozi conserva 53 de los 71 capítulos registrados antiguamente. Sus tríadas doctrinales, diálogos, cánones y escritos técnicos pertenecen a distintas capas de una antología, no a una única composición del maestro histórico. [760, 761, 762]
+
 ## Fuentes
 
 - UNESCO. [Tradition of Vedic chanting](https://ich.unesco.org/en/RL/vedic-chanting-00062).
@@ -2610,3 +2614,7 @@ La colección Tianfei xiansheng lu, las inscripciones de templos y los textos ta
 
 758. [Y. Zhang, The Local Promotion of Mazu, Religions (2020)](https://www.mdpi.com/2077-1444/11/3/123).
 759. [Zhang Jue, relación entre taoísmo y creencias locales: Mazu](https://ccsndb.ncl.edu.tw/nclccs/pdf/005480881_0167.pdf).
+
+760. [Carine Defoort, Mohism, Oxford Bibliographies](https://doi.org/10.1093/obo/9780199920082-0092).
+761. [Ian Johnston, The Mozi: A Complete Translation, Columbia University Press](https://cup.columbia.edu/book/the-mozi/9780231152402/).
+762. [Chris Fraser, Mohist Canons, Stanford Encyclopedia of Philosophy](https://plato.stanford.edu/entries/mohist-canons/).

@@ -130,7 +130,9 @@ Antes de retomar una fase, consultar el reparto y las casillas de `enciclopedia/
 
 ### Punto de relevo
 
-**Relevo actual (1.8.158).** E48 cerrada (7/7), E49 cerrada (12/12) y E50 cerrada (12/12). E51 iniciada (2/12). Siguiente: Mohismo (E51.3, mohismo).
+**Relevo actual (1.8.159).** E48 cerrada (7/7), E49 cerrada (12/12) y E50 cerrada (12/12). E51 iniciada (3/12). Siguiente: Muismo coreano (E51.4, muismo).
+
+Relitree 1.8.159. E51.3: monografía del Mohismo (10.314 palabras de cuerpo, 42 figuras originales y 20 fuentes), Mo Di, diez tesis, ética, Cielo y espíritus, cánones, óptica, debate y recuperación textual. La relación con Zhou pasa de derivación a influencia cultural. Siete dossiers transversales actualizados. E51: 3/12.
 
 Relitree 1.8.158. E51.2: monografía del Culto de Mazu (10.351 palabras de cuerpo, 38 figuras originales y 25 fuentes), biografía tradicional de Lin Moniang, testimonios Song, títulos imperiales, iconografía, liturgia, redes de incienso y peregrinaciones, diásporas y patrimonio vivo. Siete dossiers transversales actualizados. E51: 2/12.
 

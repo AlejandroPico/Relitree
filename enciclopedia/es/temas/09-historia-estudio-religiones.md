@@ -1849,6 +1849,10 @@ La historiografía del [[maestros-cel|Camino de los Maestros Celestiales]] compa
 
 Los registros, los títulos de Tianfei y Tianhou, las hagiografías y las investigaciones etnográficas permiten contrastar el reconocimiento imperial con la agencia religiosa de los templos y de los fieles. La inscripción UNESCO de 2009 documenta patrimonio vivo, no la historicidad de cada relato. [885, 886, 887, 888]
 
+### Filología y cánones mohistas
+
+Los estudios de los textos mohistas comparan tríadas, diálogos y cánones, afectados por transmisión desigual. Los cánones muestran investigaciones de semántica, percepción, razonamiento y óptica; las reconstrucciones modernas deben distinguirse de los testimonios antiguos. [889, 890, 891, 892]
+
 ## Fuentes
 
 - Talal Asad. [Genealogies of Religion](https://www.press.jhu.edu/books/title/1644/genealogies-religion). Johns Hopkins University Press, 1993.
@@ -2853,3 +2857,8 @@ Los registros, los títulos de Tianfei y Tianhou, las hagiografías y las invest
 886. [Y. Zhang, The State Canonization of Mazu, Religions (2019)](https://www.mdpi.com/2077-1444/10/3/151).
 887. [Y. Zhang, The Local Promotion of Mazu, Religions (2020)](https://www.mdpi.com/2077-1444/11/3/123).
 888. [James L. Watson, Standardizing the Gods (1985)](https://doi.org/10.1525/9780520340121-013).
+
+889. [Chris Fraser, Mohist Canons, Stanford Encyclopedia of Philosophy](https://plato.stanford.edu/entries/mohist-canons/).
+890. [Introduction to the Mohist Canon, Springer](https://link.springer.com/chapter/10.1007/978-3-031-08797-4_1).
+891. [N. Sivin, estudio sobre ciencia china y óptica mohista, University of Pennsylvania](https://ccat.sas.upenn.edu/~nsivin/shen.pdf).
+892. [Mohist Canons: Textual History and Philological Issues, Stanford Encyclopedia of Philosophy](https://plato.stanford.edu/entries/mohist-canons/texts.html).

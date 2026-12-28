@@ -1929,6 +1929,10 @@ Tianshi dao: Camino de los Maestros Celestiales; lu: registro de autoridad ritua
 
 Tianfei: Consorte Celestial; Tianhou: Emperatriz Celestial (Tin Hau en cantonés); ling: eficacia numinosa; fenxiang: división del incienso, práctica vinculada con genealogías de santuarios; jinxiang: peregrinación o presentación ritual de incienso. [822, 823, 824]
 
+### Vocabulario mohista
+
+Jian ai: cuidado inclusivo; fa: estándar o modelo; tian zhi: intención del Cielo; ming gui: esclarecer los espíritus; fei gong: rechazo de la agresión; bian: distinción y argumentación. [825, 826]
+
 ## Fuentes
 
 - Relitree. [Guía para agentes y colaboradores](https://github.com/AlejandroPico/Relitree/blob/main/agentes.md).
@@ -2864,3 +2868,6 @@ Tianfei: Consorte Celestial; Tianhou: Emperatriz Celestial (Tin Hau en cantonés
 822. [Transnational Religious Tourism in Modern China and the Transformation of the Cult of Mazu, Religions (2021)](https://www.mdpi.com/2077-1444/12/3/221).
 823. [Adam Yuet Chau, Modalities of Doing Religion](https://religiouslife.hku.hk/wp-content/uploads/2017/02/Adam-Yuet-Chau.-2011.-Modalites-of-Doing-Religion.pdf).
 824. [Hsun Chang, estudio de peregrinaciones de Mazu](https://doi.org/10.1515/9789048535057-015).
+
+825. [Chris Fraser, Mohism, Stanford Encyclopedia of Philosophy](https://plato.stanford.edu/entries/mohism/).
+826. [Chris Fraser, Mohist Canons, Stanford Encyclopedia of Philosophy](https://plato.stanford.edu/entries/mohist-canons/).

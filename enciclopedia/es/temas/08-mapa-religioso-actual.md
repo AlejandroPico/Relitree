@@ -1622,6 +1622,10 @@ Longhushan ha sido un importante centro histórico de autoridad y linajes, mient
 
 Meizhou, los santuarios taiwaneses, Tin Hau en Hong Kong, A-Ma en Macao y Thian Hock Keng en Singapur ilustran la expansión de una red de templos sin afiliación exclusiva ni administración única. No existe un recuento comparable de todos sus devotos. [681, 682, 683, 684]
 
+### Recepción del Mohismo
+
+La escuela organizada perdió relevancia con las transformaciones imperiales, pero el Mozi se conservó y fue objeto de ediciones críticas. Su recepción intelectual moderna no acredita continuidad institucional ni un censo de adherentes. [685, 686]
+
 ## Fuentes
 
 - Conrad Hackett y colaboradores. [How the Global Religious Landscape Changed From 2010 to 2020](https://www.pewresearch.org/religion/2025/06/09/how-the-global-religious-landscape-changed-from-2010-to-2020/). Pew Research Center, 2025.
@@ -2382,3 +2386,6 @@ Meizhou, los santuarios taiwaneses, Tin Hau en Hong Kong, A-Ma en Macao y Thian 
 682. [Hong Kong Heritage, Tin Hau Temple at Joss House Bay](https://www.heritage.gov.hk/en/publications-press-releases-gallery-and-links/press-releases/index_id_1059.html).
 683. [Macao World Heritage, A-Ma Temple](https://www.wh.gov.mo/en/site/detail/1).
 684. [National Library Board de Singapur, The Singapore Hokkien Huay Kuan Collection](https://biblioasia.nlb.gov.sg/all-sections/vol-20-issue-2-jul-sep-2024-singapore-hokkien-huay-kuan-tian-hock-keng-temple/).
+
+685. [Carine Defoort, Mohism, Oxford Bibliographies](https://doi.org/10.1093/obo/9780199920082-0092).
+686. [Mohist Canons: Textual History and Philological Issues, Stanford Encyclopedia of Philosophy](https://plato.stanford.edu/entries/mohist-canons/texts.html).

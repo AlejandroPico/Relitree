@@ -5,13 +5,10 @@
   "fin": -200,
   "tipo": "fil",
   "importancia": 1,
-  "padres": [
-    {
-      "id": "zhou",
-      "relacion": "derivacion"
-    }
+  "padres": [],
+  "influencias": [
+    "zhou"
   ],
-  "influencias": [],
   "icono": {
     "archivo": "icono.svg",
     "fuente": "propio",

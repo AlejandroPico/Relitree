@@ -985,8 +985,8 @@
  },
  "mohismo": {
   "nombre": "Mohismo",
-  "alias": [],
-  "resumen": "Escuela de Mozi que predicaba el amor universal y la voluntad del Cielo."
+  "alias": ["Mojia","墨家","Moísmo","Escuela de Mo","Mozi"],
+  "resumen": "Escuela filosófica, social y religiosa de Mo Di (Mozi), activa en los Reinos Combatientes. Defendió el cuidado inclusivo, el beneficio común, la voluntad del Cielo y el rechazo de la agresión y el fatalismo; los cánones posteriores desarrollaron lógica y ciencia."
  },
  "mongol": {
   "nombre": "Chamanismo mongol",

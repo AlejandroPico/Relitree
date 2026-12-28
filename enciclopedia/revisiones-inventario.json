@@ -154,5 +154,11 @@
     "motivo": "El corpus Lingbao temprano se desarrolló hacia 400 a partir de recursos religiosos meridionales diversos, integrando modelos rituales de los Maestros Celestiales, textos Shangqing y elementos del budismo chino. Se mantiene la adscripción general al taoísmo y se representa el vínculo con los Maestros Celestiales como influencia, no como escisión o filiación institucional directa.",
     "fuente": "https://www.goldenelixir.com/publications/eot_lingbao.html",
     "base": "9541dd98220aa7002c3156b473e178e7075c00ab"
+  },
+  {
+    "clave": "relacion:derivacion:zhou:mohismo:principal",
+    "motivo": "Los conceptos de Tian y de los espíritus remiten al contexto religioso Zhou, pero la escuela de Mo Di y sus comunidades no constituyen una filiación o escisión institucional de la religión Zhou. Se conserva la relación como influencia cultural.",
+    "fuente": "https://plato.stanford.edu/entries/mohism/",
+    "base": "81fb844ba2625f4cb12d142dc0aa8474250154f3"
   }
 ]

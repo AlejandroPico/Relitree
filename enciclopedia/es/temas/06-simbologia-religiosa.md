@@ -1654,6 +1654,10 @@ Los registros y talismanes de los [[maestros-cel|Maestros Celestiales]] material
 
 Mazu se representa habitualmente como figura femenina revestida de dignidad ceremonial, acompañada por Qianliyan y Shunfeng’er, asistentes asociados con la percepción a distancia. Las imágenes de altar y las procesionales pueden responder a funciones diferentes. [700, 701]
 
+### Estándares y símbolos didácticos del Mohismo
+
+La escuadra, el compás y otras herramientas de medida ilustran la idea de fa, estándar o modelo de juicio. Su uso gráfico moderno en Relitree no supone que fueran un emblema confesional antiguo. [702, 703]
+
 ## Fuentes
 
 - The Metropolitan Museum of Art. [The Art of South and Southeast Asia: A Resource for Educators](https://resources.metmuseum.org/resources/metpublications/pdf/The_Art_of_South_and_Southeast_Asia_A_Resource_for_Educators.pdf). Apartados de iconografía budista.
@@ -2453,3 +2457,6 @@ Mazu se representa habitualmente como figura femenina revestida de dignidad cere
 
 700. [From Historical Memory to Cultural Identity: The Construction of Archetypal Symbols for the Statues and Images of Mazu](https://www.mdpi.com/2077-1444/15/5/548).
 701. [Museo Nacional de Arte Oriental, Los guardianes Qianliyan y Shunfeng’er](https://mnao.cultura.gob.ar/noticia/conoce-mas-sobre-el-origen-de-los-guardianes-del-museo-nacional-de-arte-oriental/).
+
+702. [Chris Fraser, Mohism, Stanford Encyclopedia of Philosophy](https://plato.stanford.edu/entries/mohism/).
+703. [Chris Fraser, Mohist Canons, Stanford Encyclopedia of Philosophy](https://plato.stanford.edu/entries/mohist-canons/).

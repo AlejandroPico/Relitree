@@ -1118,13 +1118,15 @@ Las primeras entregas cubren los movimientos judíos modernos. Los Saduceos se s
 
 ## Fase E51 · China, Japón y Corea · tradiciones (2/3)
 
+**Entrega 51.3.** Relitree 1.8.159. E51.3: monografía del Mohismo (10.314 palabras de cuerpo, 42 figuras originales y 20 fuentes), Mo Di, diez tesis, ética, Cielo y espíritus, cánones, óptica, debate y recuperación textual. La relación con Zhou pasa de derivación a influencia cultural. Siete dossiers transversales actualizados. E51: 3/12.
+
 **Entrega 51.2.** Relitree 1.8.158. E51.2: monografía del Culto de Mazu (10.351 palabras de cuerpo, 38 figuras originales y 25 fuentes), biografía tradicional de Lin Moniang, testimonios Song, títulos imperiales, iconografía, liturgia, redes de incienso y peregrinaciones, diásporas y patrimonio vivo. Siete dossiers transversales actualizados. E51: 2/12.
 
 **Entrega 51.1.** Relitree 1.8.157. E51.1: artículo monográfico del Camino de los Maestros Celestiales (10.617 palabras de cuerpo, 52 figuras originales y 26 fuentes), desde la fecha tradicional de 142 y Hanzhong hasta los registros, el Xiang’er, las reformas del norte y sur y el legado de Longhushan y Zhengyi. Siete dossiers transversales actualizados. E51: 1/12.
 
 - [x] [Camino de los Maestros Celestiales](es/religiones/maestros-cel.md) — 10.617 palabras de cuerpo, 52 figuras y 26 fuentes.
 - [x] [Culto de Mazu](es/religiones/mazu.md) — 10.351 palabras de cuerpo, 38 figuras y 25 fuentes.
-- Mohismo (`mohismo`)
+- [x] [Mohismo](es/religiones/mohismo.md) — 10.314 palabras de cuerpo, 42 figuras y 20 fuentes.
 - Muismo coreano (`muismo`)
 - Neoconfucianismo (`neoconfucianismo`)
 - Nuevo confucianismo (`nuevo-confucianismo`)

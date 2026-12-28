@@ -247,6 +247,10 @@ El [[maestros-cel|Camino de los Maestros Celestiales]] articula desde finales de
 
 El [[mazu|Culto de Mazu]] surgió en el horizonte de las comunidades marítimas de Fujian. La biografía tradicional de Lin Moniang se sitúa en el siglo X; los testimonios escritos conservados permiten seguir el crecimiento de la devoción durante los Song, sin certificar todos los detalles biográficos. [55, 56, 57]
 
+### Mohismo: cuidado inclusivo y normas objetivas
+
+El [[mohismo|Mohismo]] de Mo Di surgió en los Reinos Combatientes como proyecto filosófico, social y religioso. Sus argumentos buscaban criterios comunes de conducta, como el cuidado inclusivo, con la intención del Cielo como referencia moral. No se documenta un cisma de una institución de la religión Zhou. [58, 59, 60]
+
 ## Fuentes
 
 1. Smithsonian Institution, Human Origins Program. [Burial](https://humanorigins.si.edu/evidence/behavior/burial).
@@ -319,3 +323,7 @@ El [[mazu|Culto de Mazu]] surgió en el horizonte de las comunidades marítimas 
 55. [Y. Zhang, The State Canonization of Mazu, Religions (2019)](https://www.mdpi.com/2077-1444/10/3/151).
 56. [Y. Zhang, The Local Promotion of Mazu, Religions (2020)](https://www.mdpi.com/2077-1444/11/3/123).
 57. [James L. Watson, Standardizing the Gods (1985)](https://doi.org/10.1525/9780520340121-013).
+
+58. [Chris Fraser, Mohism, Stanford Encyclopedia of Philosophy](https://plato.stanford.edu/entries/mohism/).
+59. [Carine Defoort, Mohism, Oxford Bibliographies](https://doi.org/10.1093/obo/9780199920082-0092).
+60. [Chris Fraser, The Philosophy of the Mòzĭ: The First Consequentialists, Columbia University Press](https://cup.columbia.edu/book/the-philosophy-of-the-moz/9780231149273/).

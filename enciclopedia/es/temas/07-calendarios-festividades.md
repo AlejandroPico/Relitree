@@ -1577,6 +1577,10 @@ Las Tres Asambleas y los calendarios de presentación de informes muestran cómo
 
 El cumpleaños de Mazu se celebra comúnmente el día 23 del tercer mes lunar; la ascensión se recuerda en el día 9 del noveno mes. Dajia y Baishatun protagonizan formas distintivas de peregrinación en Taiwán. [616, 617, 618]
 
+### Ritual y moderación funeraria en el Mohismo
+
+La crítica a los gastos de los funerales y de la música de la élite no supone negar los espíritus o toda práctica ritual; no se documenta un calendario común propio de los grupos mohistas comparable a los de religiones contemporáneas. [619, 620, 621]
+
 ## Fuentes
 
 - U.S. Naval Observatory. [Introduction to Calendars](https://aa.usno.navy.mil/faq/calendars).
@@ -2276,3 +2280,7 @@ El cumpleaños de Mazu se celebra comúnmente el día 23 del tercer mes lunar; l
 616. [Ministerio del Interior de Taiwán, Mazu Pilgrimage from Zhenlan Temple, Dajia](https://taiwangods.moi.gov.tw/html/Landscape_en/1_0011.aspx?i=39).
 617. [OCAC, peregrinación de Baishatun y renovación del incienso](https://www.ocac.gov.tw/OCAC/SubSites/Pages/Detail.aspx?nodeid=1958&pid=83676552&site=cac08b4d-90f6-42ea-a535-18713f0724a4).
 618. [Ministerio del Interior de Taiwán, Lugang Mazu Temple](https://taiwangods.moi.gov.tw/html/Landscape_en/1_0011.aspx?i=48).
+
+619. [Chris Fraser, Mohism, Stanford Encyclopedia of Philosophy](https://plato.stanford.edu/entries/mohism/).
+620. [What Do the Ghosts Want? Or, Why Did Mozi Think that Belief in Ghosts Would Lead to Societal Order?, Dao](https://link.springer.com/article/10.1007/s11712-025-10012-z).
+621. [Mozi 31: Explaining Ghosts, Again, Brill](https://brill.com/previewpdf/book/edcoll/9789004246201/B9789004246201_005.xml).
