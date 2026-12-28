@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 13075
+palabras: 13126
 fuentes:
   - "https://www.pewresearch.org/religion/2025/06/09/hindu-population-change/"
   - "https://pluralism.org/hinduism"
@@ -694,6 +694,10 @@ fuentes:
   - "https://dl.ndl.go.jp/view/prepareDownload?contentNo=1&itemId=info%3Andljp%2Fpid%2F9602130"
   - "https://www.sangiin.go.jp/eng/law/tcoj/index.htm"
   - "https://d-museum.kokugakuin.ac.jp/eos/detail/?id=8855"
+  - "https://uhpress.hawaii.edu/title/a-path-into-the-mountains-shugendo-and-mount-togakushi/"
+  - "https://www.jstage.jst.go.jp/article/rsjars/92/2/92_131/_article/-char/en"
+  - "https://www.mlit.go.jp/tagengo-db/en/R2-00652.html"
+  - "https://www.japan.travel/national-parks/plan-your-visit/guides-and-stories/spiritual-journeys-in-japans-national-parks/"
 ---
 
 # Mapa religioso actual: demografía y tendencias
@@ -1696,6 +1700,10 @@ El anuario oficial japonés de Reiwa 7 registra 86.359.612 adhesiones declaradas
 
 El [[shinto-estatal|sintoísmo estatal]] (1868–1945) no posee una población de fieles contemporánea equiparable a las cifras de adhesión al sintoísmo. La Directiva de 1945, la Constitución de posguerra y la Ley de Corporaciones Religiosas definen un marco distinto, en el que santuarios y asociaciones pueden continuar como entidades religiosas sin el antiguo estatuto de culto oficial. [724, 725, 726, 727]
 
+### Shugendō en el Japón contemporáneo
+
+Los paisajes históricos de [[shugendo|Shugendō]] incluyen Kii, Dewa Sanzan, Togakushi, Hikosan y otros lugares. Tras la reorganización de posguerra persisten instituciones religiosas de distinto carácter. Los recuentos de visitantes y peregrinos de espacios patrimoniales no constituyen censos de afiliación, por lo que la ficha no consigna una cifra agregada de seguidores. [728, 729, 730, 731, 732]
+
 ## Fuentes
 
 - Conrad Hackett y colaboradores. [How the Global Religious Landscape Changed From 2010 to 2020](https://www.pewresearch.org/religion/2025/06/09/how-the-global-religious-landscape-changed-from-2010-to-2020/). Pew Research Center, 2025.
@@ -2512,3 +2520,9 @@ El [[shinto-estatal|sintoísmo estatal]] (1868–1945) no posee una población d
 725. [House of Councillors, The Constitution of Japan (1946–1947)](https://www.sangiin.go.jp/eng/law/tcoj/index.htm).
 726. [Japan e-Gov, Religious Corporations Act (Ley n.º 126 de 1951)](https://laws.e-gov.go.jp/law/326AC0000000126).
 727. [Kokugakuin University, Encyclopedia of Shinto: Jinja Honchō](https://d-museum.kokugakuin.ac.jp/eos/detail/?id=8855).
+
+728. [Caleb Swift Carter, A Path into the Mountains: Shugendō and Mount Togakushi](https://uhpress.hawaii.edu/title/a-path-into-the-mountains-shugendo-and-mount-togakushi/).
+729. [UNESCO, Sacred Sites and Pilgrimage Routes in the Kii Mountain Range](https://whc.unesco.org/en/list/1142).
+730. [Masataka Suzuki, The Meiji Restoration and Shugendō](https://www.jstage.jst.go.jp/article/rsjars/92/2/92_131/_article/-char/en).
+731. [Japan Tourism Agency, Shugendo Training Workshops](https://www.mlit.go.jp/tagengo-db/en/R2-00652.html).
+732. [Japan National Tourism Organization, Spiritual Journeys in Japan’s National Parks](https://www.japan.travel/national-parks/plan-your-visit/guides-and-stories/spiritual-journeys-in-japans-national-parks/).

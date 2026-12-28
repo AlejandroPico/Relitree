@@ -1360,8 +1360,8 @@
  },
  "shugendo": {
   "nombre": "Shugendō",
-  "alias": [],
-  "resumen": "Ascetismo de montaña que mezcla culto a los kami, budismo esotérico y taoísmo."
+  "alias": ["Shugendo","修験道","Camino de la práctica ascética"],
+  "resumen": "Tradición ascética japonesa de montaña, atribuida a En no Gyōja y formada históricamente por redes de culto a los kami y budismo esotérico; sus linajes practican itinerarios rituales, peregrinación y servicio religioso."
  },
  "siberia": {
   "nombre": "Chamanismo siberiano",

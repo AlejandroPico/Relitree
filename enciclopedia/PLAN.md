@@ -1159,6 +1159,8 @@ Las primeras entregas cubren los movimientos judíos modernos. Los Saduceos se s
 
 ## Fase E52 · China, Japón y Corea · tradiciones (3/3)
 
+**Entrega 52.4.** Relitree 1.8.172. E52.4: Shugendō — monografía ampliada a 10.416 palabras de cuerpo, 37 diagramas originales y 23 referencias. Documenta la formación medieval, En no Gyōja, Honzan-ha y Tōzan-ha, la cosmología, los ritos y centros de montaña, la prohibición de 1872 y la reorganización de posguerra; amplía siete dosieres transversales. E52: 4/9.
+
 **Entrega 52.3.** Relitree 1.8.171. E52.3: Sintoísmo estatal — monografía ampliada a 10.415 palabras de cuerpo, 34 diagramas originales y 36 referencias. Distingue los sentidos del concepto, documenta las reformas Meiji, el marco constitucional y educativo, los santuarios coloniales, el Jingiin, el desmantelamiento y la jurisprudencia de posguerra; conserva Fundamentos E49 y actualiza siete dosieres transversales. E52: 3/9.
 
 **Entrega 52.2.** Relitree 1.8.170. E52.2: Sintoísmo — monografía ampliada a 11.389 palabras de cuerpo, 33 diagramas originales y 34 referencias. Documenta la historia y los debates historiográficos, cultos, coexistencia budista, escuelas, vida ritual, organización y estadísticas; conserva los cuatro Fundamentos E49 y actualiza siete dosieres transversales. E52: 2/9.
@@ -1168,7 +1170,7 @@ Las primeras entregas cubren los movimientos judíos modernos. Los Saduceos se s
 - [x] [Escuela Shangqing](es/religiones/shangqing.md) — 11.508 palabras de cuerpo, 31 figuras y 19 referencias.
 - [x] [Sintoísmo](es/religiones/shinto.md) — 11.389 palabras de cuerpo, 33 figuras y 34 referencias.
 - [x] [Sintoísmo estatal](es/religiones/shinto-estatal.md) — 10.415 palabras de cuerpo, 34 figuras y 36 referencias.
-- Shugendō (`shugendo`)
+- [x] [Shugendō](es/religiones/shugendo.md) — 10.416 palabras de cuerpo, 37 figuras y 23 referencias.
 - Taoísmo (`taoismo`)
 - Tenrikyō (`tenrikyo`)
 - Xuanxue (`xuanxue`)

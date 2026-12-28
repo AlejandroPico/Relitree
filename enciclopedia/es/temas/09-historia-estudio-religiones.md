@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 13635
+palabras: 13693
 fuentes:
   - "https://fid4sa-repository.ub.uni-heidelberg.de/110/1/VedicCanon_1997.pdf"
   - "https://ich.unesco.org/en/RL/vedic-chanting-00062"
@@ -890,6 +890,11 @@ fuentes:
   - "https://www.persee.fr/doc/befeo_0336-1519_1997_num_84_1_2476"
   - "https://cir.nii.ac.jp/crid/1360298764258206720"
   - "https://press.princeton.edu/books/paperback/9780691020525/shinto-and-the-state-1868-1988"
+  - "https://press.umich.edu/Books/S/Shugendo"
+  - "https://uhpress.hawaii.edu/title/a-path-into-the-mountains-shugendo-and-mount-togakushi/"
+  - "https://www.bloomsbury.com/us/defining-shugendo-9781350191587/"
+  - "https://www.jstage.jst.go.jp/article/rsjars/92/2/92_131/_article/-char/en"
+  - "https://www.persee.fr/doc/asie_0766-1177_2023_num_32_1_1624"
 ---
 
 # Historia del estudio de las religiones
@@ -1927,6 +1932,10 @@ El estudio del [[shinto|sintoísmo]] distingue entre la antigüedad de práctica
 ### Debates sobre la categoría sintoísmo estatal
 
 En sentido estricto, [[shinto-estatal|sintoísmo estatal]] designa los santuarios supervisados por el Estado y distinguidos jurídicamente de las confesiones; en sentido amplio puede comprender también ceremonial imperial, educación y legitimación nacional. Shimazono y Hardacre muestran la utilidad de atender a las instituciones, las comunidades y la construcción de categorías religiosas; su alcance debe definirse expresamente. [933, 934, 935, 936]
+
+### Debates sobre la formación de Shugendō
+
+Miyake Hitoshi estudió [[shugendo|Shugendō]] como una tradición de importancia en la religión popular japonesa; estudios históricos recientes como los de Caleb Carter y Castiglioni, Rambelli y Roth distinguen entre cultos antiguos de montaña y la aparición de una identidad religiosa medieval y moderna. La prohibición de 1872 y la revitalización posterior obligan a estudiar cambios y continuidades institucionales. [937, 938, 939, 940, 941]
 
 ## Fuentes
 
@@ -2993,3 +3002,9 @@ En sentido estricto, [[shinto-estatal|sintoísmo estatal]] designa los santuario
 934. [Helen Hardacre, The Role of the Japanese State in Ritual and Ritualization, 1868–1945](https://www.persee.fr/doc/befeo_0336-1519_1997_num_84_1_2476).
 935. [Susumu Shimazono, State Shinto and the Religious Structure of Modern Japan, JAAR 73/4, 2005](https://cir.nii.ac.jp/crid/1360298764258206720).
 936. [Helen Hardacre, Shinto and the State, 1868–1988, Princeton University Press](https://press.princeton.edu/books/paperback/9780691020525/shinto-and-the-state-1868-1988).
+
+937. [Miyake Hitoshi, Shugendo: Essays on the Structure of Japanese Folk Religion](https://press.umich.edu/Books/S/Shugendo).
+938. [Caleb Swift Carter, A Path into the Mountains: Shugendō and Mount Togakushi](https://uhpress.hawaii.edu/title/a-path-into-the-mountains-shugendo-and-mount-togakushi/).
+939. [Andrea Castiglioni, Fabio Rambelli y Carina Roth (eds.), Defining Shugendo: Critical Studies on Japanese Mountain Religion](https://www.bloomsbury.com/us/defining-shugendo-9781350191587/).
+940. [Masataka Suzuki, The Meiji Restoration and Shugendō](https://www.jstage.jst.go.jp/article/rsjars/92/2/92_131/_article/-char/en).
+941. [En no Gyōja in Time: Pivotal Roles of the Founding Figure of Shugendō](https://www.persee.fr/doc/asie_0766-1177_2023_num_32_1_1624).

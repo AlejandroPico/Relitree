@@ -130,7 +130,9 @@ Antes de retomar una fase, consultar el reparto y las casillas de `enciclopedia/
 
 ### Punto de relevo
 
-**Relevo actual (1.8.171).** E48 cerrada (7/7), E49 cerrada (12/12), E50 cerrada (12/12) y E51 cerrada (12/12). E52 iniciada (3/9). Siguiente: Shugendō (E52.4, shugendo).
+**Relevo actual (1.8.172).** E48 cerrada (7/7), E49 cerrada (12/12), E50 cerrada (12/12) y E51 cerrada (12/12). E52 iniciada (4/9). Siguiente: Taoísmo (E52.5, taoismo).
+
+Relitree 1.8.172. E52.4: Shugendō — monografía ampliada a 10.416 palabras de cuerpo, 37 diagramas originales y 23 referencias. Documenta la formación medieval, En no Gyōja, Honzan-ha y Tōzan-ha, la cosmología, los ritos y centros de montaña, la prohibición de 1872 y la reorganización de posguerra; amplía siete dosieres transversales. E52: 4/9.
 
 Relitree 1.8.171. E52.3: Sintoísmo estatal — monografía ampliada a 10.415 palabras de cuerpo, 34 diagramas originales y 36 referencias. Distingue los sentidos del concepto, documenta las reformas Meiji, el marco constitucional y educativo, los santuarios coloniales, el Jingiin, el desmantelamiento y la jurisprudencia de posguerra; conserva Fundamentos E49 y actualiza siete dosieres transversales. E52: 3/9.
 

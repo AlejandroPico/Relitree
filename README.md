@@ -1,6 +1,8 @@
 # Relitree
 
-**Versión 1.8.171**
+**Versión 1.8.172**
+
+E52.4: Shugendō — monografía ampliada a 10.416 palabras de cuerpo, 37 diagramas originales y 23 referencias. Documenta la formación medieval, En no Gyōja, Honzan-ha y Tōzan-ha, la cosmología, los ritos y centros de montaña, la prohibición de 1872 y la reorganización de posguerra; amplía siete dosieres transversales. E52: 4/9.
 
 E52.3: Sintoísmo estatal — monografía ampliada a 10.415 palabras de cuerpo, 34 diagramas originales y 36 referencias. Distingue los sentidos del concepto, documenta las reformas Meiji, el marco constitucional y educativo, los santuarios coloniales, el Jingiin, el desmantelamiento y la jurisprudencia de posguerra; conserva Fundamentos E49 y actualiza siete dosieres transversales. E52: 3/9.
 

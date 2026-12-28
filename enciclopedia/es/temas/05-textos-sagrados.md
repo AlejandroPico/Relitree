@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 14052
+palabras: 14101
 fuentes:
   - "https://obnb.uk/p16707532-the-rigveda-the-earliest-religious-poetry-of-india"
   - "https://fid4sa-repository.ub.uni-heidelberg.de/110/1/VedicCanon_1997.pdf"
@@ -764,6 +764,10 @@ fuentes:
   - "https://cir.nii.ac.jp/crid/1360298764258206720"
   - "https://d-museum.kokugakuin.ac.jp/eos/detail/?id=8859"
   - "https://afe.easia.columbia.edu/main_pop/ps/ps_japan-kokutai.htm"
+  - "https://press.umich.edu/Books/S/Shugendo"
+  - "https://www.bloomsbury.com/us/defining-shugendo-9781350191587/"
+  - "https://www.persee.fr/doc/asie_0766-1177_2023_num_32_1_1624"
+  - "https://www.shin-ibs.edu/documents/pwj4/4/4-4-2-Dahl.pdf"
 ---
 
 # Textos sagrados del mundo comparados
@@ -1826,6 +1830,10 @@ El [[shinto|sintoísmo]] no tiene un canon doctrinal único. Kojiki y Nihon shok
 
 El Rescripto sobre Educación de 1890 y Kokutai no hongi de 1937 son fuentes de la ideología pública vinculada al [[shinto-estatal|sintoísmo estatal]] en sentido amplio. Deben distinguirse de compilaciones míticas antiguas, textos rituales de los santuarios y un presunto canon religioso único; documentan actos de formulación estatal y no una doctrina compartida por todos los sintoístas. [800, 801, 802, 803]
 
+### Textos y transmisión del ascetismo de montaña
+
+El [[shugendo|Shugendō]] no tiene un canon único. Sus especialistas transmiten textos rituales, relatos de apertura de lugares (engi), narraciones fundacionales, escrituras budistas como el Sutra del Corazón y una importante tradición oral vinculada a prácticas locales. Las recitaciones y las narraciones tienen funciones específicas además de su contenido doctrinal. [804, 805, 806, 807]
+
 ## Fuentes
 
 - UNESCO. [Tradition of Vedic chanting](https://ich.unesco.org/en/RL/vedic-chanting-00062).
@@ -2743,3 +2751,8 @@ El Rescripto sobre Educación de 1890 y Kokutai no hongi de 1937 son fuentes de 
 801. [Susumu Shimazono, State Shinto and the Religious Structure of Modern Japan, JAAR 73/4, 2005](https://cir.nii.ac.jp/crid/1360298764258206720).
 802. [Kokugakuin University, Encyclopedia of Shinto: Jingiin](https://d-museum.kokugakuin.ac.jp/eos/detail/?id=8859).
 803. [Columbia University, Asia for Educators: Selections from Kokutai no hongi (1937)](https://afe.easia.columbia.edu/main_pop/ps/ps_japan-kokutai.htm).
+
+804. [Miyake Hitoshi, Shugendo: Essays on the Structure of Japanese Folk Religion](https://press.umich.edu/Books/S/Shugendo).
+805. [Andrea Castiglioni, Fabio Rambelli y Carina Roth (eds.), Defining Shugendo: Critical Studies on Japanese Mountain Religion](https://www.bloomsbury.com/us/defining-shugendo-9781350191587/).
+806. [En no Gyōja in Time: Pivotal Roles of the Founding Figure of Shugendō](https://www.persee.fr/doc/asie_0766-1177_2023_num_32_1_1624).
+807. [Dahl, Sutra as Speech Act: Shugendō Rivalries and the Heart Sutra](https://www.shin-ibs.edu/documents/pwj4/4/4-4-2-Dahl.pdf).

@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 13325
+palabras: 13372
 fuentes:
   - "https://academic.oup.com/book/50014/chapter-abstract/422709244"
   - "https://gretil.sub.uni-goettingen.de/gretil.htm"
@@ -701,6 +701,10 @@ fuentes:
   - "https://www.yasukuni.or.jp/english/about/history.html"
   - "https://apjjf.org/Akiko-TAKENAKA/2443/article"
   - "https://press.princeton.edu/books/paperback/9780691020525/shinto-and-the-state-1868-1988"
+  - "https://www.kinpusen.or.jp/english/index.html"
+  - "https://d-museum.kokugakuin.ac.jp/eos/detail/?id=9985"
+  - "https://www.mlit.go.jp/tagengo-db/common/001563768.pdf"
+  - "https://www.mlit.go.jp/tagengo-db/en/R1-01588.html"
 ---
 
 # Simbología religiosa comparada
@@ -1727,6 +1731,10 @@ Los torii señalan accesos rituales, mientras que los ofuda y omamori tienen fun
 
 En el [[shinto-estatal|sintoísmo estatal]], el ceremonial imperial y la inserción de santuarios en la administración atribuyeron significados políticos específicos a elementos religiosos. Yasukuni ofrece un caso particular de memoria ritual pública y controversia histórica. Estos usos no convierten los símbolos y ritos sintoístas en expresiones necesariamente políticas fuera de aquel contexto. [738, 739, 740, 741]
 
+### Caracola, paisaje y mandalas de montaña
+
+En [[shugendo|Shugendō]], la horagai (caracola) identifica visual y sonoramente a los yamabushi sin constituir un emblema oficial universal; las imágenes de Zaō Gongen y el mandala de peregrinación de Nachi remiten a tradiciones y lugares específicos. La montaña puede interpretarse como una geografía simbólica de la práctica. [742, 743, 744, 745]
+
 ## Fuentes
 
 - The Metropolitan Museum of Art. [The Art of South and Southeast Asia: A Resource for Educators](https://resources.metmuseum.org/resources/metpublications/pdf/The_Art_of_South_and_Southeast_Asia_A_Resource_for_Educators.pdf). Apartados de iconografía budista.
@@ -2579,3 +2587,8 @@ En el [[shinto-estatal|sintoísmo estatal]], el ceremonial imperial y la inserci
 739. [Yasukuni Jinja, History (perspectiva institucional)](https://www.yasukuni.or.jp/english/about/history.html).
 740. [Akiko Takenaka, Enshrinement Politics: War Dead and War Criminals at Yasukuni Shrine, The Asia-Pacific Journal](https://apjjf.org/Akiko-TAKENAKA/2443/article).
 741. [Helen Hardacre, Shinto and the State, 1868–1988, Princeton University Press](https://press.princeton.edu/books/paperback/9780691020525/shinto-and-the-state-1868-1988).
+
+742. [Kinpusenji, presentación institucional del templo y su culto](https://www.kinpusen.or.jp/english/index.html).
+743. [Kokugakuin University, Encyclopedia of Shinto: Zaō Gongen](https://d-museum.kokugakuin.ac.jp/eos/detail/?id=9985).
+744. [Japan Tourism Agency, Nachisan Shrine Mandala](https://www.mlit.go.jp/tagengo-db/common/001563768.pdf).
+745. [Japan Tourism Agency, Mountain High: The Ascetic Practices of Shugendo’s Yamabushi Monks](https://www.mlit.go.jp/tagengo-db/en/R1-01588.html).

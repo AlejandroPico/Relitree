@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 13296
+palabras: 13340
 fuentes:
   - "https://fid4sa-repository.ub.uni-heidelberg.de/110/1/VedicCanon_1997.pdf"
   - "https://vedicheritage.gov.in/introduction/"
@@ -830,6 +830,11 @@ fuentes:
   - "https://d-museum.kokugakuin.ac.jp/eos/detail/?id=8859"
   - "https://d-museum.kokugakuin.ac.jp/eos/detail/?id=8855"
   - "https://afe.easia.columbia.edu/main_pop/ps/ps_japan-kokutai.htm"
+  - "https://d-museum.kokugakuin.ac.jp/eos/detail/?id=9838"
+  - "https://d-museum.kokugakuin.ac.jp/eos/detail/?id=9347"
+  - "https://d-museum.kokugakuin.ac.jp/eos/detail/?id=8945"
+  - "https://d-museum.kokugakuin.ac.jp/eos/detail/?id=9985"
+  - "https://www.mlit.go.jp/tagengo-db/en/R1-01588.html"
 ---
 
 # Glosario general
@@ -2006,6 +2011,10 @@ En el [[shinto|sintoísmo]], kami designa entidades o presencias veneradas; kega
 
 Kokka shintō designa al [[shinto-estatal|sintoísmo estatal]], con sentidos historiográficos estricto y amplio; kokutai alude a formulaciones cambiantes del orden o esencia nacional; shinbutsu bunri es la separación institucional de kami y budas impulsada desde 1868; Jinjakyoku y Jingiin fueron organismos estatales de administración de santuarios, distintos de Jinja Honchō, asociación religiosa creada en 1946. [866, 867, 868, 869, 870, 871]
 
+### Vocabulario de Shugendō
+
+[[shugendo|Shugendō]] es el camino religioso de entrenamiento y eficacia; shugenja o yamabushi, sus practicantes; mineiri, entrada ritual a una montaña; gyōba, lugar de práctica; horagai, caracola; goma, ceremonia esotérica del fuego; gongen, manifestación religiosa de una figura vinculada a tradiciones budistas y cultos locales. [872, 873, 874, 875, 876]
+
 ## Fuentes
 
 - Relitree. [Guía para agentes y colaboradores](https://github.com/AlejandroPico/Relitree/blob/main/agentes.md).
@@ -3001,3 +3010,9 @@ Kokka shintō designa al [[shinto-estatal|sintoísmo estatal]], con sentidos his
 869. [Kokugakuin University, Encyclopedia of Shinto: Jingiin](https://d-museum.kokugakuin.ac.jp/eos/detail/?id=8859).
 870. [Kokugakuin University, Encyclopedia of Shinto: Jinja Honchō](https://d-museum.kokugakuin.ac.jp/eos/detail/?id=8855).
 871. [Columbia University, Asia for Educators: Selections from Kokutai no hongi (1937)](https://afe.easia.columbia.edu/main_pop/ps/ps_japan-kokutai.htm).
+
+872. [Kokugakuin University, Encyclopedia of Shinto: Shugendō](https://d-museum.kokugakuin.ac.jp/eos/detail/?id=9838).
+873. [Kokugakuin University, Encyclopedia of Shinto: Shinto and Shugendō](https://d-museum.kokugakuin.ac.jp/eos/detail/?id=9347).
+874. [Kokugakuin University, Encyclopedia of Shinto: Shinto and Buddhism](https://d-museum.kokugakuin.ac.jp/eos/detail/?id=8945).
+875. [Kokugakuin University, Encyclopedia of Shinto: Zaō Gongen](https://d-museum.kokugakuin.ac.jp/eos/detail/?id=9985).
+876. [Japan Tourism Agency, Mountain High: The Ascetic Practices of Shugendo’s Yamabushi Monks](https://www.mlit.go.jp/tagengo-db/en/R1-01588.html).

@@ -227,7 +227,7 @@ tibetano|Budismo tibetano|aso|775||nte|3|vajrayana|bon|Budismo de monasterios, l
 gelug|Escuela gelug|aso|1409||nte|1|tibetano:reforma||Orden reformada de Tsongkhapa, a la que pertenecen los dalái lamas.
 jomon|Cultos Jōmon|aso|-14000|-300|ani|2|||Horizonte ritual prehistórico de Japón: dogū, depósitos, enterramientos, círculos pétreos y monumentos de tierra; interpretaciones arqueológicas plurales.
 shinto|Sintoísmo|aso|-300||pol|4|jomon|china-pop|Tradición japonesa de veneración de los kami, con santuarios, ritos de purificación, ofrendas y festivales; sus formas históricas y actuales son diversas y no exigen una afiliación exclusiva.
-shugendo|Shugendō|aso|700||sin|1|shinto|shingon|Ascetismo de montaña que mezcla culto a los kami, budismo esotérico y taoísmo.
+shugendo|Shugendō|aso|700||sin|1|shinto|shingon|Tradición ascética japonesa de montaña, atribuida a En no Gyōja y formada históricamente por redes de culto a los kami y budismo esotérico; sus linajes practican itinerarios rituales, peregrinación y servicio religioso.
 tendai|Tendai|aso|806||nte|2|tiantai||Versión japonesa del Tiantai, con sede en el monte Hiei.
 shingon|Shingon|aso|806||nte|2|vajrayana||Budismo esotérico japonés fundado por Kūkai.
 jodo|Jōdo-shū y Jōdo Shinshū|aso|1175||nte|3|tendai|tierra-pura|Escuelas japonesas de la Tierra Pura, de Hōnen y Shinran: confianza total en el buda Amida.

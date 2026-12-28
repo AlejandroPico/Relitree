@@ -1,7 +1,7 @@
 ---
 estado: completo
 fase: E01
-palabras: 6249
+palabras: 6304
 ficha_resumen: {"Objeto": "Evidencias arqueológicas anteriores a los testimonios escritos", "Casos": "África meridional, Asia occidental, meridional, oriental y sudoriental; Europa", "Método": "Contexto, datación e interpretación"}
 fuentes:
   - "https://humanorigins.si.edu/evidence/behavior/burial"
@@ -52,6 +52,11 @@ fuentes:
   - "https://d-museum.kokugakuin.ac.jp/eos/detail/?id=8874"
   - "https://d-museum.kokugakuin.ac.jp/eos/detail/?id=8851"
   - "https://d-museum.kokugakuin.ac.jp/eos/detail/?id=8843"
+  - "https://d-museum.kokugakuin.ac.jp/eos/detail/?id=9838"
+  - "https://d-museum.kokugakuin.ac.jp/eos/detail/?id=9347"
+  - "https://uhpress.hawaii.edu/title/a-path-into-the-mountains-shugendo-and-mount-togakushi/"
+  - "https://www.bloomsbury.com/us/defining-shugendo-9781350191587/"
+  - "https://d-museum.kokugakuin.ac.jp/eos/detail/?id=9582"
 ---
 
 # Los orígenes del pensamiento religioso en la prehistoria
@@ -324,6 +329,10 @@ El [[shinto|sintoísmo]] comprende tradiciones históricas plurales; la evidenci
 
 El [[shinto-estatal|sintoísmo estatal]] no nació como religión unificada en la antigüedad. A partir de 1868, los reformadores recuperaron selectivamente ritos y nombres antiguos, diferenciaron instituciones budistas y de culto a los kami y reorganizaron el patrocinio oficial. La antigüedad de prácticas y símbolos no equivale a continuidad de la administración moderna. [95, 96, 97, 98, 99]
 
+### Formación histórica de Shugendō
+
+El [[shugendo|Shugendō]] se relaciona con cultos japoneses de montaña, prácticas budistas esotéricas y recursos cosmológicos continentales. La memoria fundacional atribuye su origen a En no Gyōja, pero la formación de una identidad institucional reconocible fue gradual, con redes medievales y desarrollos regionales posteriores; la antigüedad de un paisaje no equivale a la de una escuela. [100, 101, 102, 103, 104]
+
 ## Fuentes
 
 1. Smithsonian Institution, Human Origins Program. [Burial](https://humanorigins.si.edu/evidence/behavior/burial).
@@ -451,3 +460,9 @@ El [[shinto-estatal|sintoísmo estatal]] no nació como religión unificada en l
 97. [Kokugakuin University, Encyclopedia of Shinto: Shinbutsu bunri](https://d-museum.kokugakuin.ac.jp/eos/detail/?id=8851).
 98. [John Breen y Mark Teeuwen, A New History of Shinto, Wiley-Blackwell](https://onlinelibrary.wiley.com/book/10.1002/9781444317190).
 99. [Kokugakuin University, Encyclopedia of Shinto: The Meiji Jingikan](https://d-museum.kokugakuin.ac.jp/eos/detail/?id=8843).
+
+100. [Kokugakuin University, Encyclopedia of Shinto: Shugendō](https://d-museum.kokugakuin.ac.jp/eos/detail/?id=9838).
+101. [Kokugakuin University, Encyclopedia of Shinto: Shinto and Shugendō](https://d-museum.kokugakuin.ac.jp/eos/detail/?id=9347).
+102. [Caleb Swift Carter, A Path into the Mountains: Shugendō and Mount Togakushi](https://uhpress.hawaii.edu/title/a-path-into-the-mountains-shugendo-and-mount-togakushi/).
+103. [Andrea Castiglioni, Fabio Rambelli y Carina Roth (eds.), Defining Shugendo: Critical Studies on Japanese Mountain Religion](https://www.bloomsbury.com/us/defining-shugendo-9781350191587/).
+104. [Kokugakuin University, Encyclopedia of Shinto: En no Ozunu](https://d-museum.kokugakuin.ac.jp/eos/detail/?id=9582).

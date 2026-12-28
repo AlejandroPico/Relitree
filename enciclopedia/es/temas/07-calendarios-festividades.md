@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 12770
+palabras: 12819
 fuentes:
   - "https://books.google.com/books?vid=ISBN0521438780"
   - "https://academic.oup.com/book/36659"
@@ -620,6 +620,10 @@ fuentes:
   - "https://dl.ndl.go.jp/view/prepareDownload?contentNo=1&itemId=info%3Andljp%2Fpid%2F9602130"
   - "https://press.princeton.edu/books/paperback/9780691020525/shinto-and-the-state-1868-1988"
   - "https://d-museum.kokugakuin.ac.jp/eos/detail/?id=8859"
+  - "https://d-museum.kokugakuin.ac.jp/eos/detail/?id=9838"
+  - "https://www.mlit.go.jp/tagengo-db/en/R2-00632.html"
+  - "https://www.mlit.go.jp/tagengo-db/en/R2-00643.html"
+  - "https://www.mlit.go.jp/tagengo-db/en/R2-00652.html"
 ---
 
 # Calendarios y festividades del mundo
@@ -1652,6 +1656,10 @@ En el [[shinto|sintoísmo]] coexisten calendarios locales de matsuri, celebracio
 
 La reconstrucción del calendario ceremonial del [[shinto-estatal|sintoísmo estatal]] distingue ritos de corte, ceremonias de santuarios reconocidos, actividades escolares y fiestas de las comunidades. Una coincidencia de fechas, lugares o gestos no demuestra que todos los participantes tuvieran la misma interpretación religiosa. La Directiva de 1945 eliminó la vinculación obligatoria al sistema de patrocinio público. [656, 657, 658, 659, 660]
 
+### Calendario y entradas rituales en montaña
+
+La entrada ritual mineiri es central en numerosos linajes de [[shugendo|Shugendō]]. El calendario varía según las condiciones del paisaje, la historia de cada establecimiento y su tradición ascética. Las peregrinaciones de Dewa Sanzan expresan muerte simbólica y renovación; no existe un único calendario nacional aplicable a todos los centros. [661, 662, 663, 664]
+
 ## Fuentes
 
 - U.S. Naval Observatory. [Introduction to Calendars](https://aa.usno.navy.mil/faq/calendars).
@@ -2406,3 +2414,8 @@ La reconstrucción del calendario ceremonial del [[shinto-estatal|sintoísmo est
 658. [SCAP, Shinto Directive, 15 de diciembre de 1945, reproducción en National Diet Library](https://dl.ndl.go.jp/view/prepareDownload?contentNo=1&itemId=info%3Andljp%2Fpid%2F9602130).
 659. [Helen Hardacre, Shinto and the State, 1868–1988, Princeton University Press](https://press.princeton.edu/books/paperback/9780691020525/shinto-and-the-state-1868-1988).
 660. [Kokugakuin University, Encyclopedia of Shinto: Jingiin](https://d-museum.kokugakuin.ac.jp/eos/detail/?id=8859).
+
+661. [Kokugakuin University, Encyclopedia of Shinto: Shugendō](https://d-museum.kokugakuin.ac.jp/eos/detail/?id=9838).
+662. [Japan Tourism Agency, Mountain Worship on Dewa Sanzan](https://www.mlit.go.jp/tagengo-db/en/R2-00632.html).
+663. [Japan Tourism Agency, Gassan Visitor Center: A Guide to Dewa Sanzan](https://www.mlit.go.jp/tagengo-db/en/R2-00643.html).
+664. [Japan Tourism Agency, Shugendo Training Workshops](https://www.mlit.go.jp/tagengo-db/en/R2-00652.html).
