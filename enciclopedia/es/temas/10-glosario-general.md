@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 12437
+palabras: 13000
 fuentes:
   - "https://fid4sa-repository.ub.uni-heidelberg.de/110/1/VedicCanon_1997.pdf"
   - "https://vedicheritage.gov.in/introduction/"
@@ -805,6 +805,9 @@ fuentes:
   - "https://rubinmuseum.org/projecthimalayanart/glossary/bon/"
   - "https://www.iias.asia/sites/iias/files/theNewsletter/2019-06/IIAS_NL28_FULL.pdf"
   - "https://www.degruyterbrill.com/document/doi/10.1515/9783110758870-003/html"
+  - "https://zhwl.cbpt.cnki.net/portal/journal/portal/client/paper/85206d97d8d975a54f01087d27fe062d"
+  - "https://religion.uga.edu/sites/default/files/inline-files/linchao.pdf"
+  - "https://jories.ntnu.edu.tw/jll/PaperContent.aspx?ItemId=1783&cid=254&loc=tw"
 ---
 
 # Glosario general
@@ -1953,6 +1956,10 @@ Bankyō dōkon expresa la doctrina de Ōmoto de que las religiones comparten una
 
 Quanzhen (Perfección Completa) es una escuela monástica taoísta; Longmen (Puerta del Dragón) es uno de sus linajes; neidan designa la alquimia interior. Qingjing se refiere a claridad y quietud. [839, 840, 841, 842]
 
+### Sanyi jiao y Jiuxu xinfa
+
+Sanyi jiao (三一教) designa el movimiento fundado por Lin Zhao’en y no cualquier concordancia entre las tres enseñanzas. Xia jiao es otra denominación. Jiuxu xinfa (九序心法) identifica su método de nueve etapas; xin-xing remite a mente-corazón y naturaleza. Véase [[sanyi|Sanyi]]. [843, 844, 845]
+
 ## Fuentes
 
 - Relitree. [Guía para agentes y colaboradores](https://github.com/AlejandroPico/Relitree/blob/main/agentes.md).
@@ -2912,3 +2919,7 @@ Quanzhen (Perfección Completa) es una escuela monástica taoísta; Longmen (Pue
 840. [Fabrizio Pregadio (trad.), Fifteen Essays to Establish the Teaching: A Founding Text of Complete Reality Taoism](https://www.goldenelixir.com/press/trl_07_wang_chongyang.html).
 841. [Fabrizio Pregadio, Introduction to Taoist Alchemy: Internal Alchemy (Neidan)](https://goldenelixir.com/jindan/jindan_intro_3.html).
 842. [Vincent Goossaert, Quanzhen (Complete Reality), The Encyclopedia of Taoism](https://www.goldenelixir.com/publications/eot_quanzhen.html).
+
+843. [Li Zhihong, 三一教心性论及其实践, Zhonghua Wenhua Luntan, 2025, 149–159](https://zhwl.cbpt.cnki.net/portal/journal/portal/client/paper/85206d97d8d975a54f01087d27fe062d).
+844. [Russell Kirkland, Lin Zhaoen (1517–1598), entrada para Encyclopedia of Taoism, University of Georgia](https://religion.uga.edu/sites/default/files/inline-files/linchao.pdf).
+845. [Li Zhongda, 林兆恩九序心法對內丹學傳統的承繼, Journal of National Taiwan Normal University 65(2), 2020](https://jories.ntnu.edu.tw/jll/PaperContent.aspx?ItemId=1783&cid=254&loc=tw).

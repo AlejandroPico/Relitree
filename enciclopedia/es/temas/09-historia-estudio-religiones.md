@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 12742
+palabras: 13357
 fuentes:
   - "https://fid4sa-repository.ub.uni-heidelberg.de/110/1/VedicCanon_1997.pdf"
   - "https://ich.unesco.org/en/RL/vedic-chanting-00062"
@@ -863,6 +863,10 @@ fuentes:
   - "https://subjects.kmaps.virginia.edu/features/916/descriptions/309"
   - "https://www.kingship.indologie.uni-muenchen.de/_assets/articles/dotson2008ritual.pdf"
   - "https://tibetanlaw.org/article/the-biography-of-tonpa-shenrab-mythical-founder-of-the-yungdrung-bon"
+  - "https://dlbs.liberal.ntu.edu.tw/DLMBS/en/search/search_detail.jsp?seq=347374"
+  - "https://press.princeton.edu/books/ebook/9780691261218/lord-of-the-three-in-one-0"
+  - "https://brill.com/previewpdf/book/edcoll/9789047428015/Bej.9789004174559.i-499_005.xml"
+  - "https://ari.nus.edu.sg/publications/ritual-alliances-of-the-putian-plain/"
 ---
 
 # Historia del estudio de las religiones
@@ -1872,6 +1876,10 @@ Las represiones de 1921 y 1935, la expansión mediante la prensa y la reorganiza
 ### Evolución institucional de Quanzhen
 
 La misión de Qiu Chuji en 1222, las controversias Yuan y la renovación de Longmen bajo Wang Changyue documentan transformaciones en la orden y sus linajes. [905, 906, 907, 908]
+
+### Evolución y estudio de Sanyi
+
+La distinción entre el pensamiento del fundador, la formación de transmisiones, la expansión del culto y las redes transnacionales resulta fundamental. Los trabajos de Berling, Dean y Lin Guoping ofrecen perspectivas complementarias. Véase [[sanyi|Sanyi]]. [909, 910, 911, 912]
 
 ## Fuentes
 
@@ -2903,3 +2911,8 @@ La misión de Qiu Chuji en 1222, las controversias Yuan y la renovación de Long
 906. [Reburials of Eminent Masters: The Construction of Quanzhen Daoist Lineages in North China under Mongol Rule, Journal of Chinese History](https://www.cambridge.org/core/journals/journal-of-chinese-history/article/reburials-of-eminent-masters-the-construction-of-quanzhen-daoist-lineages-in-north-china-under-mongol-rule/E0938557DAC8FFB9792BD35F1D8CAD3B).
 907. [Ch’ang Ch’un's Travels, Silk Road texts, University of Washington](https://depts.washington.edu/silkroad/texts/changchun.html).
 908. [Monica Esposito, Longmen Taoism in Qing China: Doctrinal Ideal and Local Reality](https://www.tandfonline.com/doi/abs/10.1179/073776901804774604).
+
+909. [Judith A. Berling, The Syncretic Religion of Lin Chao-en (Columbia University Press, 1980), ficha y resumen académico NTU](https://dlbs.liberal.ntu.edu.tw/DLMBS/en/search/search_detail.jsp?seq=347374).
+910. [Kenneth Dean, Lord of the Three in One: The Spread of a Cult in Southeast China (Princeton University Press, 1998)](https://press.princeton.edu/books/ebook/9780691261218/lord-of-the-three-in-one-0).
+911. [Lin Guoping, On the Rise, Decline and Evolution of the Three-in-One Teaching (Sanyi Jiao), Brill](https://brill.com/previewpdf/book/edcoll/9789047428015/Bej.9789004174559.i-499_005.xml).
+912. [Kenneth Dean y Zheng Zhenman, Ritual Alliances of the Putian Plain (Brill, 2010), Asia Research Institute, NUS](https://ari.nus.edu.sg/publications/ritual-alliances-of-the-putian-plain/).

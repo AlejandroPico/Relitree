@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 11863
+palabras: 12486
 fuentes:
   - "https://books.google.com/books?vid=ISBN0521438780"
   - "https://academic.oup.com/book/36659"
@@ -597,6 +597,9 @@ fuentes:
   - "https://www.jstage.jst.go.jp/article/asj/130/1/130_220414/_article/-char/en"
   - "https://ivpp.cas.cn/sourcedb/zw/lwk/201810/t20181015_5142366.html"
   - "https://ligmincha.org/events/celebrating-tonpa-shenraps-and-nyame-sherap-gyaltsens-births/"
+  - "https://crlhd.xmu.edu.cn/virtual_attach_file.vsb?afc=bnNlEbnNQ7M8UsLe7n7MmNDUz74MRTyVozLDo7WknRrkUmN0gihFp2hmCIa0UYyDLYyiU1h7MR7PLmUPoll8M4vYM7CbM7CPLNWknzU4U4MFUzf7ozGYU4AFU4N8Lm7bgjfNQmOeoRl8LzvioICxLDUDLY88CIligIVtMD7xQIU8LD7DoInNQmCDgjfNQmOeCsWOq2U0qIbtpYyPLRLig4UPMz-Jqdhnx&e=.pdf&nid=4152&oid=2097398489&tid=1035"
+  - "https://bookofxianshen.com/resources/downloads2/Dean---Ritual-Alliences-of-the-Putian-Plains-.pdf#page=175"
+  - "https://crlhd.xmu.edu.cn/virtual_attach_file.vsb?afc=bnNlEbnNQ7M8UsLe7n7MmNDUz74MRTyVozLDo7WknRrkUmN0gihFp2hmCIa0UYyDLYyiU1h7MR7PLmUPoll8M4vYM7CbM7CPLNWknzU4U4MFUzf7ozGYU4AFU4N8Lm7bgjfNQmOeoRl8LzvioICxLDUDLY88CIligIVtMD7xQIU8LD7DoInNQmCDgjfNQmOeCsWOq2U0qIbtpYyPLRLig4UPMz-Jqdhnx&e=.pdf&nid=4152&oid=2097398489&tid=1035#page=261"
 ---
 
 # Calendarios y festividades del mundo
@@ -1601,6 +1604,10 @@ Setsubun conmemora las revelaciones de 1892; hay festivales estacionales en Ayab
 
 Las recitaciones matutinas y vespertinas, conmemoraciones de divinidades y maestros y ritos públicos varían de acuerdo con los centros y tradiciones locales. [633, 634, 635]
 
+### Calendario de Sanyi
+
+En los templos estudiados de Putian se conmemora el nacimiento de Lin Zhao’en el día 16 del primer mes lunar y su muerte o elevación el día 16 del séptimo. La relación con celebraciones y peregrinaciones locales no implica un programa idéntico en todas las sedes de [[sanyi|Sanyi]]. [636, 637, 638]
+
 ## Fuentes
 
 - U.S. Naval Observatory. [Introduction to Calendars](https://aa.usno.navy.mil/faq/calendars).
@@ -2323,3 +2330,7 @@ Las recitaciones matutinas y vespertinas, conmemoraciones de divinidades y maest
 633. [Lai Chi Tim (trad.), Daoist Liturgy of the Most High for Daily Recitation, CUHK Press](https://cup.cuhk.edu.hk/CUPBooks/DaoistLiturgyoftheMostHighforDailyRecitation).
 634. [Features of Quanzhen Temples Taoist Ritual Music, Hong Kong Memory](https://www.hkmemory.hk/en/collections-ichhk-taoist_music-features_music.html).
 635. [Historical Background of Quanzhen Temples Taoist Ritual Music, Hong Kong Memory](https://www.hkmemory.hk/en/collections-ichhk-taoist_music-music.html).
+
+636. [Kenneth Dean y Zheng Zhenman, Ritual Alliances of the Putian Plain, capítulo Transnational Networks, pp. 244–245, copia institucional Xiamen University](https://crlhd.xmu.edu.cn/virtual_attach_file.vsb?afc=bnNlEbnNQ7M8UsLe7n7MmNDUz74MRTyVozLDo7WknRrkUmN0gihFp2hmCIa0UYyDLYyiU1h7MR7PLmUPoll8M4vYM7CbM7CPLNWknzU4U4MFUzf7ozGYU4AFU4N8Lm7bgjfNQmOeoRl8LzvioICxLDUDLY88CIligIVtMD7xQIU8LD7DoInNQmCDgjfNQmOeCsWOq2U0qIbtpYyPLRLig4UPMz-Jqdhnx&e=.pdf&nid=4152&oid=2097398489&tid=1035).
+637. [Kenneth Dean y Zheng Zhenman, Ritual Alliances of the Putian Plain, vol. 1, referencias a las liturgias y aniversarios de Sanyi, p. 159](https://bookofxianshen.com/resources/downloads2/Dean---Ritual-Alliences-of-the-Putian-Plains-.pdf#page=175).
+638. [Kenneth Dean y Zheng Zhenman, Ritual Alliances of the Putian Plain, pasaje sobre peregrinaciones a Zongkongtang y Huating, copia institucional](https://crlhd.xmu.edu.cn/virtual_attach_file.vsb?afc=bnNlEbnNQ7M8UsLe7n7MmNDUz74MRTyVozLDo7WknRrkUmN0gihFp2hmCIa0UYyDLYyiU1h7MR7PLmUPoll8M4vYM7CbM7CPLNWknzU4U4MFUzf7ozGYU4AFU4N8Lm7bgjfNQmOeoRl8LzvioICxLDUDLY88CIligIVtMD7xQIU8LD7DoInNQmCDgjfNQmOeCsWOq2U0qIbtpYyPLRLig4UPMz-Jqdhnx&e=.pdf&nid=4152&oid=2097398489&tid=1035#page=261).

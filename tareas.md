@@ -4,6 +4,8 @@ El registro de entregas recoge el trabajo incorporado. Las fases pendientes deta
 
 ## Registro de entregas
 
+- [x] Relitree 1.8.165. E51.9: Enseñanza de las Tres en Una ampliada a 11.595 palabras de cuerpo, 22 diagramas originales y 26 referencias. Estudia a Lin Zhao’en, el contexto Ming, la doctrina de la unidad, las nueve etapas, los textos, la diferenciación de linajes, las liturgias, las conmemoraciones y las redes de Putian y su diáspora; actualiza siete dosieres transversales. E51: 9/12.
+
 - [x] Relitree 1.8.164. E51.8: Escuela Quanzhen ampliada a 10.080 palabras de cuerpo, 48 diagramas originales y 29 fuentes. Documenta el círculo de Wang Chongyang, la expansión de época Jin-Yuan, Longmen y la disciplina, la alquimia interior, la liturgia y la diversidad institucional; actualiza siete dosieres transversales.
 
 - [x] Relitree 1.8.163. E51.7: Ōmoto ampliada a 10.119 palabras de cuerpo, 47 diagramas originales y 31 fuentes. Documenta Nao y Onisaburō, las dos represiones, las escrituras y doctrina, el calendario y el universalismo; actualiza siete dosieres transversales.

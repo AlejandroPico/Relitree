@@ -1,7 +1,7 @@
 ---
 estado: completo
 fase: E01
-palabras: 5263
+palabras: 5955
 ficha_resumen: {"Objeto": "Evidencias arqueológicas anteriores a los testimonios escritos", "Casos": "África meridional, Asia occidental, meridional, oriental y sudoriental; Europa", "Método": "Contexto, datación e interpretación"}
 fuentes:
   - "https://humanorigins.si.edu/evidence/behavior/burial"
@@ -27,6 +27,9 @@ fuentes:
   - "https://pubmed.ncbi.nlm.nih.gov/34837740/"
   - "https://www.sciencedirect.com/science/article/pii/S0278416517300673"
   - "https://www.jstage.jst.go.jp/article/asj/130/1/130_220414/_article/-char/en"
+  - "https://dlbs.liberal.ntu.edu.tw/DLMBS/en/search/search_detail.jsp?seq=347374"
+  - "https://zhwl.cbpt.cnki.net/portal/journal/portal/client/paper/85206d97d8d975a54f01087d27fe062d"
+  - "https://brill.com/previewpdf/book/edcoll/9789047428015/Bej.9789004174559.i-499_005.xml"
 ---
 
 # Los orígenes del pensamiento religioso en la prehistoria
@@ -271,6 +274,10 @@ La corriente moderna, iniciada de forma orientativa en 1921, reelaboró concepto
 
 Originada en el círculo de Wang Chongyang y su misión en Shandong en 1167, Quanzhen evolucionó hacia una amplia orden monástica; sus asociaciones iniciales hacían referencia a las tres enseñanzas. Véase [[quanzhen|Escuela Quanzhen]]. [71, 72, 73]
 
+### Sanyi y la unidad de las tres enseñanzas
+
+El pensador Lin Zhao’en (1517–1598) desarrolló en Putian una vía que daba primacía al horizonte ético confuciano y seleccionaba procedimientos de cultivo taoísta y del budismo Chan. La fecha aproximada de 1560 de [[sanyi|Sanyi]] no corresponde a una fusión institucional ni al origen de la idea china de unidad de las tres enseñanzas. [74, 75, 76]
+
 ## Fuentes
 
 1. Smithsonian Institution, Human Origins Program. [Burial](https://humanorigins.si.edu/evidence/behavior/burial).
@@ -365,3 +372,7 @@ Originada en el círculo de Wang Chongyang y su misión en Shandong en 1167, Qua
 71. [Religious Daoism, Stanford Encyclopedia of Philosophy](https://plato.stanford.edu/entries/daoism-religion/).
 72. [Louis Komjathy, Cultivating Perfection: Mysticism and Self-transformation in Early Quanzhen Daoism, Brill](https://www.degruyterbrill.com/document/isbn/9789047421733/html).
 73. [Xun Liu y Vincent Goossaert (eds.), Quanzhen Daoists in Chinese Society and Culture, 1500–2010, introducción](https://ieas.directfrompublisher.com/sites/ieas.directfrompublisher.com/files/previews/CRM70%20Quanzhen%20Daoists_excerpt.pdf).
+
+74. [Judith A. Berling, The Syncretic Religion of Lin Chao-en (Columbia University Press, 1980), ficha y resumen académico NTU](https://dlbs.liberal.ntu.edu.tw/DLMBS/en/search/search_detail.jsp?seq=347374).
+75. [Li Zhihong, 三一教心性论及其实践, Zhonghua Wenhua Luntan, 2025, 149–159](https://zhwl.cbpt.cnki.net/portal/journal/portal/client/paper/85206d97d8d975a54f01087d27fe062d).
+76. [Lin Guoping, On the Rise, Decline and Evolution of the Three-in-One Teaching (Sanyi Jiao), Brill](https://brill.com/previewpdf/book/edcoll/9789047428015/Bej.9789004174559.i-499_005.xml).

@@ -130,7 +130,9 @@ Antes de retomar una fase, consultar el reparto y las casillas de `enciclopedia/
 
 ### Punto de relevo
 
-**Relevo actual (1.8.164).** E48 cerrada (7/7), E49 cerrada (12/12) y E50 cerrada (12/12). E51 iniciada (8/12). Siguiente: Enseñanza de las Tres en Una (E51.9, sanyi).
+**Relevo actual (1.8.165).** E48 cerrada (7/7), E49 cerrada (12/12) y E50 cerrada (12/12). E51 iniciada (9/12). Siguiente: Seichō-no-Ie (E51.10, seicho).
+
+Relitree 1.8.165. E51.9: Enseñanza de las Tres en Una ampliada a 11.595 palabras de cuerpo, 22 diagramas originales y 26 referencias. Estudia a Lin Zhao’en, el contexto Ming, la doctrina de la unidad, las nueve etapas, los textos, la diferenciación de linajes, las liturgias, las conmemoraciones y las redes de Putian y su diáspora; actualiza siete dosieres transversales. E51: 9/12.
 
 Relitree 1.8.164. E51.8: Escuela Quanzhen ampliada a 10.080 palabras de cuerpo, 48 diagramas originales y 29 fuentes. Documenta el círculo de Wang Chongyang, la expansión de época Jin-Yuan, Longmen y la disciplina, la alquimia interior, la liturgia y la diversidad institucional; actualiza siete dosieres transversales.
 

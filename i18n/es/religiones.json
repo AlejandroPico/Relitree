@@ -2486,8 +2486,8 @@
  },
  "sanyi": {
   "nombre": "Enseñanza de las Tres en Una",
-  "alias": [],
-  "resumen": "Religión de Lin Zhao'en que funde confucianismo, taoísmo y budismo."
+  "alias": ["Sanyi jiao","Sanyijiao","Xia jiao","三一教","夏教"],
+  "resumen": "Movimiento religioso de Lin Zhao’en, surgido en Putian (Fujian) en el siglo XVI. Integra ética confuciana, cultivo taoísta y recursos contemplativos budistas; desarrolló las nueve etapas, linajes, culto al fundador y redes de templos en China y el Sudeste Asiático."
  },
  "budismo-mongol": {
   "nombre": "Budismo mongol",

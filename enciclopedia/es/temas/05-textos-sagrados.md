@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 13126
+palabras: 13756
 fuentes:
   - "https://obnb.uk/p16707532-the-rigveda-the-earliest-religious-poetry-of-india"
   - "https://fid4sa-repository.ub.uni-heidelberg.de/110/1/VedicCanon_1997.pdf"
@@ -740,6 +740,9 @@ fuentes:
   - "https://www.iias.asia/sites/iias/files/theNewsletter/2019-06/IIAS_NL28_FULL.pdf"
   - "https://www.bdrc.io/blog/2019/05/10/rare-bon-texts-from-the-bdrc-archive/"
   - "https://tibetanlaw.org/article/the-biography-of-tonpa-shenrab-mythical-founder-of-the-yungdrung-bon"
+  - "https://press.princeton.edu/books/ebook/9780691261218/lord-of-the-three-in-one-0"
+  - "https://brill.com/previewpdf/book/edcoll/9789047428015/Bej.9789004174559.i-499_005.xml"
+  - "https://jories.ntnu.edu.tw/jll/PaperContent.aspx?ItemId=1783&cid=254&loc=tw"
 ---
 
 # Textos sagrados del mundo comparados
@@ -1774,6 +1777,10 @@ Ofudesaki designa las transcripciones originales de Nao, editadas en el Ōmoto S
 
 Las colecciones poéticas, genealogías, liturgias y los quince discursos atribuidos a Wang Chongyang permiten estudiar el sistema. La autoría de este último texto es discutida; sus escritos forman parte del patrimonio del Daozang. [775, 776, 777]
 
+### Textos de Sanyi
+
+Los escritos de Lin Zhao’en, la biografía Lin zi benxing shilu, el Jiuxu xinfa y los documentos ceremoniales registran aspectos distintos de la transmisión. El estudio de la alquimia interior del siglo XVI distingue las fuentes textuales de los testimonios de transmisión personal. Véase [[sanyi|Enseñanza de las Tres en Una]]. [778, 779, 780]
+
 ## Fuentes
 
 - UNESCO. [Tradition of Vedic chanting](https://ich.unesco.org/en/RL/vedic-chanting-00062).
@@ -2658,3 +2665,7 @@ Las colecciones poéticas, genealogías, liturgias y los quince discursos atribu
 775. [Louis Komjathy, The Way of Complete Perfection: A Quanzhen Daoist Anthology](https://www.jstor.org/stable/jj.18254939).
 776. [Fabrizio Pregadio, Daoist Canon, Oxford Bibliographies](https://academic.oup.com/reference/62338/reference-article-abstract/571462111).
 777. [Louis Komjathy, Catalogue of Daoist Collectanea, Compendia, and Encyclopedias](https://louiskomjathy.com/wp-content/uploads/2022/10/DaoistCatalogue_Komjathy.pdf).
+
+778. [Kenneth Dean, Lord of the Three in One: The Spread of a Cult in Southeast China (Princeton University Press, 1998)](https://press.princeton.edu/books/ebook/9780691261218/lord-of-the-three-in-one-0).
+779. [Lin Guoping, On the Rise, Decline and Evolution of the Three-in-One Teaching (Sanyi Jiao), Brill](https://brill.com/previewpdf/book/edcoll/9789047428015/Bej.9789004174559.i-499_005.xml).
+780. [Li Zhongda, 林兆恩九序心法對內丹學傳統的承繼, Journal of National Taiwan Normal University 65(2), 2020](https://jories.ntnu.edu.tw/jll/PaperContent.aspx?ItemId=1783&cid=254&loc=tw).

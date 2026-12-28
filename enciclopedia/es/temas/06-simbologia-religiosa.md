@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 12420
+palabras: 13052
 fuentes:
   - "https://academic.oup.com/book/50014/chapter-abstract/422709244"
   - "https://gretil.sub.uni-goettingen.de/gretil.htm"
@@ -680,6 +680,9 @@ fuentes:
   - "https://rubinmuseum.org/projecthimalayanart/wp-content/uploads/sites/2/2023/12/A-MICROCOSM-OF-THE-BON-RELIGION-I-Project-Himalayan-Art.pdf"
   - "https://www.kingship.indologie.uni-muenchen.de/_assets/articles/dotson2008ritual.pdf"
   - "https://www.himalayanart.org/search/set.cfm?setID=2363"
+  - "https://press.princeton.edu/books/ebook/9780691261218/lord-of-the-three-in-one-0"
+  - "https://ari.nus.edu.sg/publications/ritual-alliances-of-the-putian-plain/"
+  - "https://crlhd.xmu.edu.cn/virtual_attach_file.vsb?afc=bnNlEbnNQ7M8UsLe7n7MmNDUz74MRTyVozLDo7WknRrkUmN0gihFp2hmCIa0UYyDLYyiU1h7MR7PLmUPoll8M4vYM7CbM7CPLNWknzU4U4MFUzf7ozGYU4AFU4N8Lm7bgjfNQmOeoRl8LzvioICxLDUDLY88CIligIVtMD7xQIU8LD7DoInNQmCDgjfNQmOeCsWOq2U0qIbtpYyPLRLig4UPMz-Jqdhnx&e=.pdf&nid=4152&oid=2097398489&tid=1035"
 ---
 
 # Simbología religiosa comparada
@@ -1678,6 +1681,10 @@ Las artes tradicionales japonesas adquieren un sentido religioso en Ōmoto; sus 
 
 Los Cinco Patriarcas, Siete Perfectos, el elixir dorado y las figuras taoístas del culto expresan genealogías y cultivo. El elixir pertenece a un lenguaje religioso alquímico, no a una sustancia fisiológica demostrada. [715, 716, 717, 718]
 
+### Simbología de Sanyi
+
+El signo conceptual de las tres enseñanzas reunidas en una, las imágenes de Lin Zhao’en y de personajes vinculados a su tradición, y las inscripciones de los templos cumplen funciones diferenciadas. El identificador de Relitree es una representación gráfica original, no un supuesto emblema oficial. Véase [[sanyi|Sanyi]]. [719, 720, 721]
+
 ## Fuentes
 
 - The Metropolitan Museum of Art. [The Art of South and Southeast Asia: A Resource for Educators](https://resources.metmuseum.org/resources/metpublications/pdf/The_Art_of_South_and_Southeast_Asia_A_Resource_for_Educators.pdf). Apartados de iconografía budista.
@@ -2500,3 +2507,7 @@ Los Cinco Patriarcas, Siete Perfectos, el elixir dorado y las figuras taoístas 
 716. [Reburials of Eminent Masters: The Construction of Quanzhen Daoist Lineages in North China under Mongol Rule, Journal of Chinese History](https://www.cambridge.org/core/journals/journal-of-chinese-history/article/reburials-of-eminent-masters-the-construction-of-quanzhen-daoist-lineages-in-north-china-under-mongol-rule/E0938557DAC8FFB9792BD35F1D8CAD3B).
 717. [Fabrizio Pregadio, Introduction to Taoist Alchemy: Internal Alchemy (Neidan)](https://goldenelixir.com/jindan/jindan_intro_3.html).
 718. [White Cloud Temple, distrito Xicheng, Pekín, información patrimonial de la China Daoist Association](https://www.bjxch.gov.cn/xcfw/whfw/xxxq/pnidpv736416.html).
+
+719. [Kenneth Dean, Lord of the Three in One: The Spread of a Cult in Southeast China (Princeton University Press, 1998)](https://press.princeton.edu/books/ebook/9780691261218/lord-of-the-three-in-one-0).
+720. [Kenneth Dean y Zheng Zhenman, Ritual Alliances of the Putian Plain (Brill, 2010), Asia Research Institute, NUS](https://ari.nus.edu.sg/publications/ritual-alliances-of-the-putian-plain/).
+721. [Kenneth Dean y Zheng Zhenman, Ritual Alliances of the Putian Plain, capítulo Transnational Networks, pp. 244–245, copia institucional Xiamen University](https://crlhd.xmu.edu.cn/virtual_attach_file.vsb?afc=bnNlEbnNQ7M8UsLe7n7MmNDUz74MRTyVozLDo7WknRrkUmN0gihFp2hmCIa0UYyDLYyiU1h7MR7PLmUPoll8M4vYM7CbM7CPLNWknzU4U4MFUzf7ozGYU4AFU4N8Lm7bgjfNQmOeoRl8LzvioICxLDUDLY88CIligIVtMD7xQIU8LD7DoInNQmCDgjfNQmOeCsWOq2U0qIbtpYyPLRLig4UPMz-Jqdhnx&e=.pdf&nid=4152&oid=2097398489&tid=1035).
