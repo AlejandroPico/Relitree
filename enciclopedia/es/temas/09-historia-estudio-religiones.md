@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 13357
+palabras: 13390
 fuentes:
   - "https://fid4sa-repository.ub.uni-heidelberg.de/110/1/VedicCanon_1997.pdf"
   - "https://ich.unesco.org/en/RL/vedic-chanting-00062"
@@ -867,6 +867,9 @@ fuentes:
   - "https://press.princeton.edu/books/ebook/9780691261218/lord-of-the-three-in-one-0"
   - "https://brill.com/previewpdf/book/edcoll/9789047428015/Bej.9789004174559.i-499_005.xml"
   - "https://ari.nus.edu.sg/publications/ritual-alliances-of-the-putian-plain/"
+  - "https://d-museum.kokugakuin.ac.jp/eos/detail/id=9796"
+  - "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/4703ACBF2EB8BAE342EF7BE886923C27/S1557466018014717a.pdf/dissecting-the-wave-of-books-on-nippon-kaigi-the-rightwing-mass-movement-that-threatens-japans-future.pdf"
+  - "https://www.jp.seicho-no-ie.org/naturalpower-en/profile"
 ---
 
 # Historia del estudio de las religiones
@@ -1880,6 +1883,10 @@ La misión de Qiu Chuji en 1222, las controversias Yuan y la renovación de Long
 ### Evolución y estudio de Sanyi
 
 La distinción entre el pensamiento del fundador, la formación de transmisiones, la expansión del culto y las redes transnacionales resulta fundamental. Los trabajos de Berling, Dean y Lin Guoping ofrecen perspectivas complementarias. Véase [[sanyi|Sanyi]]. [909, 910, 911, 912]
+
+### Evolución institucional de Seichō-no-Ie
+
+Se distinguen la revista de 1930, sus registros de 1940, 1946 y 1952, las campañas conservadoras, el cese de actividad de su federación política en 1983 y la posterior prioridad ambiental. Véase [[seicho|Seichō-no-Ie]]. [913, 914, 915]
 
 ## Fuentes
 
@@ -2916,3 +2923,7 @@ La distinción entre el pensamiento del fundador, la formación de transmisiones
 910. [Kenneth Dean, Lord of the Three in One: The Spread of a Cult in Southeast China (Princeton University Press, 1998)](https://press.princeton.edu/books/ebook/9780691261218/lord-of-the-three-in-one-0).
 911. [Lin Guoping, On the Rise, Decline and Evolution of the Three-in-One Teaching (Sanyi Jiao), Brill](https://brill.com/previewpdf/book/edcoll/9789047428015/Bej.9789004174559.i-499_005.xml).
 912. [Kenneth Dean y Zheng Zhenman, Ritual Alliances of the Putian Plain (Brill, 2010), Asia Research Institute, NUS](https://ari.nus.edu.sg/publications/ritual-alliances-of-the-putian-plain/).
+
+913. [Seichō no Ie, Encyclopedia of Shinto, Kokugakuin University](https://d-museum.kokugakuin.ac.jp/eos/detail/id=9796).
+914. [Dissecting the Wave of Books on Nippon Kaigi, Asia-Pacific Journal: Japan Focus 16(19), 2018, nota 7](https://www.cambridge.org/core/services/aop-cambridge-core/content/view/4703ACBF2EB8BAE342EF7BE886923C27/S1557466018014717a.pdf/dissecting-the-wave-of-books-on-nippon-kaigi-the-rightwing-mass-movement-that-threatens-japans-future.pdf).
+915. [Seicho-No-Ie for Green Energy Movement, About SNI, documentación de la instalación](https://www.jp.seicho-no-ie.org/naturalpower-en/profile).

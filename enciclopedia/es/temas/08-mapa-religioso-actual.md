@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 12759
+palabras: 12799
 fuentes:
   - "https://www.pewresearch.org/religion/2025/06/09/hindu-population-change/"
   - "https://pluralism.org/hinduism"
@@ -675,6 +675,9 @@ fuentes:
   - "https://press.princeton.edu/books/ebook/9780691261218/lord-of-the-three-in-one-0"
   - "https://crlhd.xmu.edu.cn/virtual_attach_file.vsb?afc=bnNlEbnNQ7M8UsLe7n7MmNDUz74MRTyVozLDo7WknRrkUmN0gihFp2hmCIa0UYyDLYyiU1h7MR7PLmUPoll8M4vYM7CbM7CPLNWknzU4U4MFUzf7ozGYU4AFU4N8Lm7bgjfNQmOeoRl8LzvioICxLDUDLY88CIligIVtMD7xQIU8LD7DoInNQmCDgjfNQmOeCsWOq2U0qIbtpYyPLRLig4UPMz-Jqdhnx&e=.pdf&nid=4152&oid=2097398489&tid=1035"
   - "https://iscs.org.hk/Template/Shared/Books/PeviewFile/LPJ032/LPJ032_10.pdf"
+  - "https://www.seicho-no-ie.org/eng/about/"
+  - "https://sni.org.br/pt-pt/seicho-no-ie-pt/institucional-pt/o-que-e-a-seicho-no-ie-pt/"
+  - "https://repositorio.unb.br/handle/10482/1768?locale=en"
 ---
 
 # Mapa religioso actual: demografía y tendencias
@@ -1653,6 +1656,10 @@ Baiyun Guan en Pekín, Shaanxi y Shandong, Hong Kong y redes de transmisión con
 
 Putian (Fujian) es el origen de la enseñanza; se documentan redes en Malasia, Singapur e Indonesia. Las cifras de templos e iniciados de finales del siglo XX y la estadística regional de 2000 no constituyen censos actuales mundiales de [[sanyi|Sanyi]]. [704, 705, 706]
 
+### Distribución de Seichō-no-Ie
+
+La organización declaró 1.040.503 miembros al 31 de diciembre de 2021: 348.119 en Japón y 692.384 fuera. Los miembros, ministros y centros son unidades distintas. Brasil ocupa un lugar importante en la implantación exterior. Véase [[seicho|Seichō-no-Ie]]. [707, 708, 709]
+
 ## Fuentes
 
 - Conrad Hackett y colaboradores. [How the Global Religious Landscape Changed From 2010 to 2020](https://www.pewresearch.org/religion/2025/06/09/how-the-global-religious-landscape-changed-from-2010-to-2020/). Pew Research Center, 2025.
@@ -2442,3 +2449,7 @@ Putian (Fujian) es el origen de la enseñanza; se documentan redes en Malasia, S
 704. [Kenneth Dean, Lord of the Three in One: The Spread of a Cult in Southeast China (Princeton University Press, 1998)](https://press.princeton.edu/books/ebook/9780691261218/lord-of-the-three-in-one-0).
 705. [Kenneth Dean y Zheng Zhenman, Ritual Alliances of the Putian Plain, capítulo Transnational Networks, pp. 244–245, copia institucional Xiamen University](https://crlhd.xmu.edu.cn/virtual_attach_file.vsb?afc=bnNlEbnNQ7M8UsLe7n7MmNDUz74MRTyVozLDo7WknRrkUmN0gihFp2hmCIa0UYyDLYyiU1h7MR7PLmUPoll8M4vYM7CbM7CPLNWknzU4U4MFUzf7ozGYU4AFU4N8Lm7bgjfNQmOeoRl8LzvioICxLDUDLY88CIligIVtMD7xQIU8LD7DoInNQmCDgjfNQmOeCsWOq2U0qIbtpYyPLRLig4UPMz-Jqdhnx&e=.pdf&nid=4152&oid=2097398489&tid=1035).
 706. [He Shanmeng, 徐光啟與三一教, Institute of Sino-Christian Studies](https://iscs.org.hk/Template/Shared/Books/PeviewFile/LPJ032/LPJ032_10.pdf).
+
+707. [Seicho-No-Ie Overview, datos y objeto de culto institucionales](https://www.seicho-no-ie.org/eng/about/).
+708. [Seicho-No-Ie do Brasil, O que é a Seicho-No-Ie, historia institucional](https://sni.org.br/pt-pt/seicho-no-ie-pt/institucional-pt/o-que-e-a-seicho-no-ie-pt/).
+709. [Japanese religions in and beyond the Japanese diaspora society, Repositório Institucional da Universidade de Brasília](https://repositorio.unb.br/handle/10482/1768?locale=en).

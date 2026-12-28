@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 12486
+palabras: 12519
 fuentes:
   - "https://books.google.com/books?vid=ISBN0521438780"
   - "https://academic.oup.com/book/36659"
@@ -600,6 +600,9 @@ fuentes:
   - "https://crlhd.xmu.edu.cn/virtual_attach_file.vsb?afc=bnNlEbnNQ7M8UsLe7n7MmNDUz74MRTyVozLDo7WknRrkUmN0gihFp2hmCIa0UYyDLYyiU1h7MR7PLmUPoll8M4vYM7CbM7CPLNWknzU4U4MFUzf7ozGYU4AFU4N8Lm7bgjfNQmOeoRl8LzvioICxLDUDLY88CIligIVtMD7xQIU8LD7DoInNQmCDgjfNQmOeCsWOq2U0qIbtpYyPLRLig4UPMz-Jqdhnx&e=.pdf&nid=4152&oid=2097398489&tid=1035"
   - "https://bookofxianshen.com/resources/downloads2/Dean---Ritual-Alliences-of-the-Putian-Plains-.pdf#page=175"
   - "https://crlhd.xmu.edu.cn/virtual_attach_file.vsb?afc=bnNlEbnNQ7M8UsLe7n7MmNDUz74MRTyVozLDo7WknRrkUmN0gihFp2hmCIa0UYyDLYyiU1h7MR7PLmUPoll8M4vYM7CbM7CPLNWknzU4U4MFUzf7ozGYU4AFU4N8Lm7bgjfNQmOeoRl8LzvioICxLDUDLY88CIligIVtMD7xQIU8LD7DoInNQmCDgjfNQmOeCsWOq2U0qIbtpYyPLRLig4UPMz-Jqdhnx&e=.pdf&nid=4152&oid=2097398489&tid=1035#page=261"
+  - "https://www.seicho-no-ie.org/eng/about/"
+  - "https://sni.org.br/es/seicho-no-ie-es/doutrinario-es/practicas-diarias-es/"
+  - "https://sni.org.br/seicho-no-ie/doutrinario/cerimonias-e-praticas/cerimonias-aos-antepassados-e-anjinhos-abortados/"
 ---
 
 # Calendarios y festividades del mundo
@@ -1608,6 +1611,10 @@ Las recitaciones matutinas y vespertinas, conmemoraciones de divinidades y maest
 
 En los templos estudiados de Putian se conmemora el nacimiento de Lin Zhao’en el día 16 del primer mes lunar y su muerte o elevación el día 16 del séptimo. La relación con celebraciones y peregrinaciones locales no implica un programa idéntico en todas las sedes de [[sanyi|Sanyi]]. [636, 637, 638]
 
+### Calendario de Seichō-no-Ie
+
+El 1 de marzo de 1930 constituye la fecha fundacional. La festividad anual del Santuario Hōzō de Ibiúna (Brasil) conmemora a los seres queridos fallecidos. Las prácticas diarias tienen otra periodicidad. Véase [[seicho|Seichō-no-Ie]]. [639, 640, 641]
+
 ## Fuentes
 
 - U.S. Naval Observatory. [Introduction to Calendars](https://aa.usno.navy.mil/faq/calendars).
@@ -2334,3 +2341,7 @@ En los templos estudiados de Putian se conmemora el nacimiento de Lin Zhao’en 
 636. [Kenneth Dean y Zheng Zhenman, Ritual Alliances of the Putian Plain, capítulo Transnational Networks, pp. 244–245, copia institucional Xiamen University](https://crlhd.xmu.edu.cn/virtual_attach_file.vsb?afc=bnNlEbnNQ7M8UsLe7n7MmNDUz74MRTyVozLDo7WknRrkUmN0gihFp2hmCIa0UYyDLYyiU1h7MR7PLmUPoll8M4vYM7CbM7CPLNWknzU4U4MFUzf7ozGYU4AFU4N8Lm7bgjfNQmOeoRl8LzvioICxLDUDLY88CIligIVtMD7xQIU8LD7DoInNQmCDgjfNQmOeCsWOq2U0qIbtpYyPLRLig4UPMz-Jqdhnx&e=.pdf&nid=4152&oid=2097398489&tid=1035).
 637. [Kenneth Dean y Zheng Zhenman, Ritual Alliances of the Putian Plain, vol. 1, referencias a las liturgias y aniversarios de Sanyi, p. 159](https://bookofxianshen.com/resources/downloads2/Dean---Ritual-Alliences-of-the-Putian-Plains-.pdf#page=175).
 638. [Kenneth Dean y Zheng Zhenman, Ritual Alliances of the Putian Plain, pasaje sobre peregrinaciones a Zongkongtang y Huating, copia institucional](https://crlhd.xmu.edu.cn/virtual_attach_file.vsb?afc=bnNlEbnNQ7M8UsLe7n7MmNDUz74MRTyVozLDo7WknRrkUmN0gihFp2hmCIa0UYyDLYyiU1h7MR7PLmUPoll8M4vYM7CbM7CPLNWknzU4U4MFUzf7ozGYU4AFU4N8Lm7bgjfNQmOeoRl8LzvioICxLDUDLY88CIligIVtMD7xQIU8LD7DoInNQmCDgjfNQmOeCsWOq2U0qIbtpYyPLRLig4UPMz-Jqdhnx&e=.pdf&nid=4152&oid=2097398489&tid=1035#page=261).
+
+639. [Seicho-No-Ie Overview, datos y objeto de culto institucionales](https://www.seicho-no-ie.org/eng/about/).
+640. [Seicho-No-Ie do Brasil, Prácticas diarias, edición en español](https://sni.org.br/es/seicho-no-ie-es/doutrinario-es/practicas-diarias-es/).
+641. [Cerimônias aos Antepassados e Anjinhos Abortados, institución brasileña](https://sni.org.br/seicho-no-ie/doutrinario/cerimonias-e-praticas/cerimonias-aos-antepassados-e-anjinhos-abortados/).

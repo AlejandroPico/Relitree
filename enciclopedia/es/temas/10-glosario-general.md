@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 13000
+palabras: 13025
 fuentes:
   - "https://fid4sa-repository.ub.uni-heidelberg.de/110/1/VedicCanon_1997.pdf"
   - "https://vedicheritage.gov.in/introduction/"
@@ -808,6 +808,9 @@ fuentes:
   - "https://zhwl.cbpt.cnki.net/portal/journal/portal/client/paper/85206d97d8d975a54f01087d27fe062d"
   - "https://religion.uga.edu/sites/default/files/inline-files/linchao.pdf"
   - "https://jories.ntnu.edu.tw/jll/PaperContent.aspx?ItemId=1783&cid=254&loc=tw"
+  - "https://www.seicho-no-ie.org/eng/teachings/"
+  - "https://www.seicho-no-ie.org/eng/about/masaharutaniguchi/"
+  - "https://sni.org.br/es/seicho-no-ie-es/doutrinario-es/practicas-diarias-es/"
 ---
 
 # Glosario general
@@ -1960,6 +1963,10 @@ Quanzhen (Perfección Completa) es una escuela monástica taoísta; Longmen (Pue
 
 Sanyi jiao (三一教) designa el movimiento fundado por Lin Zhao’en y no cualquier concordancia entre las tres enseñanzas. Xia jiao es otra denominación. Jiuxu xinfa (九序心法) identifica su método de nueve etapas; xin-xing remite a mente-corazón y naturaleza. Véase [[sanyi|Sanyi]]. [843, 844, 845]
 
+### Seichō-no-Ie, Jissō y Shinsokan
+
+Jissō designa la Imagen Verdadera en la doctrina de [[seicho|Seichō-no-Ie]]. Shinsokan es su meditación característica; Seimei no Jissō es la gran obra de Taniguchi Masaharu. [846, 847, 848]
+
 ## Fuentes
 
 - Relitree. [Guía para agentes y colaboradores](https://github.com/AlejandroPico/Relitree/blob/main/agentes.md).
@@ -2923,3 +2930,7 @@ Sanyi jiao (三一教) designa el movimiento fundado por Lin Zhao’en y no cual
 843. [Li Zhihong, 三一教心性论及其实践, Zhonghua Wenhua Luntan, 2025, 149–159](https://zhwl.cbpt.cnki.net/portal/journal/portal/client/paper/85206d97d8d975a54f01087d27fe062d).
 844. [Russell Kirkland, Lin Zhaoen (1517–1598), entrada para Encyclopedia of Taoism, University of Georgia](https://religion.uga.edu/sites/default/files/inline-files/linchao.pdf).
 845. [Li Zhongda, 林兆恩九序心法對內丹學傳統的承繼, Journal of National Taiwan Normal University 65(2), 2020](https://jories.ntnu.edu.tw/jll/PaperContent.aspx?ItemId=1783&cid=254&loc=tw).
+
+846. [Teachings, presentación institucional de sus tres principios](https://www.seicho-no-ie.org/eng/teachings/).
+847. [Biografía institucional de Masaharu Taniguchi](https://www.seicho-no-ie.org/eng/about/masaharutaniguchi/).
+848. [Seicho-No-Ie do Brasil, Prácticas diarias, edición en español](https://sni.org.br/es/seicho-no-ie-es/doutrinario-es/practicas-diarias-es/).

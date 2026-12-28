@@ -1,7 +1,7 @@
 ---
 estado: completo
 fase: E01
-palabras: 5955
+palabras: 5989
 ficha_resumen: {"Objeto": "Evidencias arqueológicas anteriores a los testimonios escritos", "Casos": "África meridional, Asia occidental, meridional, oriental y sudoriental; Europa", "Método": "Contexto, datación e interpretación"}
 fuentes:
   - "https://humanorigins.si.edu/evidence/behavior/burial"
@@ -30,6 +30,9 @@ fuentes:
   - "https://dlbs.liberal.ntu.edu.tw/DLMBS/en/search/search_detail.jsp?seq=347374"
   - "https://zhwl.cbpt.cnki.net/portal/journal/portal/client/paper/85206d97d8d975a54f01087d27fe062d"
   - "https://brill.com/previewpdf/book/edcoll/9789047428015/Bej.9789004174559.i-499_005.xml"
+  - "https://d-museum.kokugakuin.ac.jp/eos/detail/id=9796"
+  - "https://cswr.hds.harvard.edu/news/2026/08/03/new-thought"
+  - "https://www.seicho-no-ie.org/eng/about/masaharutaniguchi/"
 ---
 
 # Los orígenes del pensamiento religioso en la prehistoria
@@ -278,6 +281,10 @@ Originada en el círculo de Wang Chongyang y su misión en Shandong en 1167, Qua
 
 El pensador Lin Zhao’en (1517–1598) desarrolló en Putian una vía que daba primacía al horizonte ético confuciano y seleccionaba procedimientos de cultivo taoísta y del budismo Chan. La fecha aproximada de 1560 de [[sanyi|Sanyi]] no corresponde a una fusión institucional ni al origen de la idea china de unidad de las tres enseñanzas. [74, 75, 76]
 
+### Seichō-no-Ie y la circulación de ideas
+
+[[seicho|Seichō-no-Ie]] nació en 1930 con la revista de Taniguchi Masaharu, cuya experiencia en Ōmoto y las lecturas de New Thought influyeron en su programa de enseñanza. Diferenciar su vínculo histórico de la identidad institucional. [77, 78, 79]
+
 ## Fuentes
 
 1. Smithsonian Institution, Human Origins Program. [Burial](https://humanorigins.si.edu/evidence/behavior/burial).
@@ -376,3 +383,7 @@ El pensador Lin Zhao’en (1517–1598) desarrolló en Putian una vía que daba 
 74. [Judith A. Berling, The Syncretic Religion of Lin Chao-en (Columbia University Press, 1980), ficha y resumen académico NTU](https://dlbs.liberal.ntu.edu.tw/DLMBS/en/search/search_detail.jsp?seq=347374).
 75. [Li Zhihong, 三一教心性论及其实践, Zhonghua Wenhua Luntan, 2025, 149–159](https://zhwl.cbpt.cnki.net/portal/journal/portal/client/paper/85206d97d8d975a54f01087d27fe062d).
 76. [Lin Guoping, On the Rise, Decline and Evolution of the Three-in-One Teaching (Sanyi Jiao), Brill](https://brill.com/previewpdf/book/edcoll/9789047428015/Bej.9789004174559.i-499_005.xml).
+
+77. [Seichō no Ie, Encyclopedia of Shinto, Kokugakuin University](https://d-museum.kokugakuin.ac.jp/eos/detail/id=9796).
+78. [New Thought, Center for the Study of World Religions, Harvard Divinity School (2026)](https://cswr.hds.harvard.edu/news/2026/08/03/new-thought).
+79. [Biografía institucional de Masaharu Taniguchi](https://www.seicho-no-ie.org/eng/about/masaharutaniguchi/).

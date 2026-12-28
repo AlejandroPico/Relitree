@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 13052
+palabras: 13088
 fuentes:
   - "https://academic.oup.com/book/50014/chapter-abstract/422709244"
   - "https://gretil.sub.uni-goettingen.de/gretil.htm"
@@ -683,6 +683,8 @@ fuentes:
   - "https://press.princeton.edu/books/ebook/9780691261218/lord-of-the-three-in-one-0"
   - "https://ari.nus.edu.sg/publications/ritual-alliances-of-the-putian-plain/"
   - "https://crlhd.xmu.edu.cn/virtual_attach_file.vsb?afc=bnNlEbnNQ7M8UsLe7n7MmNDUz74MRTyVozLDo7WknRrkUmN0gihFp2hmCIa0UYyDLYyiU1h7MR7PLmUPoll8M4vYM7CbM7CPLNWknzU4U4MFUzf7ozGYU4AFU4N8Lm7bgjfNQmOeoRl8LzvioICxLDUDLY88CIligIVtMD7xQIU8LD7DoInNQmCDgjfNQmOeCsWOq2U0qIbtpYyPLRLig4UPMz-Jqdhnx&e=.pdf&nid=4152&oid=2097398489&tid=1035"
+  - "https://www.seicho-no-ie.org/eng/about/"
+  - "https://www.seicho-no-ie.org/eng/teachings/"
 ---
 
 # Simbología religiosa comparada
@@ -1685,6 +1687,10 @@ Los Cinco Patriarcas, Siete Perfectos, el elixir dorado y las figuras taoístas 
 
 El signo conceptual de las tres enseñanzas reunidas en una, las imágenes de Lin Zhao’en y de personajes vinculados a su tradición, y las inscripciones de los templos cumplen funciones diferenciadas. El identificador de Relitree es una representación gráfica original, no un supuesto emblema oficial. Véase [[sanyi|Sanyi]]. [719, 720, 721]
 
+### Simbología de Seichō-no-Ie
+
+La organización reconoce como centro de veneración la caligrafía Jissō (Imagen Verdadera) y no requiere una estatua del Dios absoluto. Los motivos de sus lugares de culto no son idénticos a un emblema oficial. Véase [[seicho|Seichō-no-Ie]]. [722, 723]
+
 ## Fuentes
 
 - The Metropolitan Museum of Art. [The Art of South and Southeast Asia: A Resource for Educators](https://resources.metmuseum.org/resources/metpublications/pdf/The_Art_of_South_and_Southeast_Asia_A_Resource_for_Educators.pdf). Apartados de iconografía budista.
@@ -2511,3 +2517,6 @@ El signo conceptual de las tres enseñanzas reunidas en una, las imágenes de Li
 719. [Kenneth Dean, Lord of the Three in One: The Spread of a Cult in Southeast China (Princeton University Press, 1998)](https://press.princeton.edu/books/ebook/9780691261218/lord-of-the-three-in-one-0).
 720. [Kenneth Dean y Zheng Zhenman, Ritual Alliances of the Putian Plain (Brill, 2010), Asia Research Institute, NUS](https://ari.nus.edu.sg/publications/ritual-alliances-of-the-putian-plain/).
 721. [Kenneth Dean y Zheng Zhenman, Ritual Alliances of the Putian Plain, capítulo Transnational Networks, pp. 244–245, copia institucional Xiamen University](https://crlhd.xmu.edu.cn/virtual_attach_file.vsb?afc=bnNlEbnNQ7M8UsLe7n7MmNDUz74MRTyVozLDo7WknRrkUmN0gihFp2hmCIa0UYyDLYyiU1h7MR7PLmUPoll8M4vYM7CbM7CPLNWknzU4U4MFUzf7ozGYU4AFU4N8Lm7bgjfNQmOeoRl8LzvioICxLDUDLY88CIligIVtMD7xQIU8LD7DoInNQmCDgjfNQmOeCsWOq2U0qIbtpYyPLRLig4UPMz-Jqdhnx&e=.pdf&nid=4152&oid=2097398489&tid=1035).
+
+722. [Seicho-No-Ie Overview, datos y objeto de culto institucionales](https://www.seicho-no-ie.org/eng/about/).
+723. [Teachings, presentación institucional de sus tres principios](https://www.seicho-no-ie.org/eng/teachings/).

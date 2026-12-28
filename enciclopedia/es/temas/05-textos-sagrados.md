@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 13756
+palabras: 13788
 fuentes:
   - "https://obnb.uk/p16707532-the-rigveda-the-earliest-religious-poetry-of-india"
   - "https://fid4sa-repository.ub.uni-heidelberg.de/110/1/VedicCanon_1997.pdf"
@@ -743,6 +743,9 @@ fuentes:
   - "https://press.princeton.edu/books/ebook/9780691261218/lord-of-the-three-in-one-0"
   - "https://brill.com/previewpdf/book/edcoll/9789047428015/Bej.9789004174559.i-499_005.xml"
   - "https://jories.ntnu.edu.tw/jll/PaperContent.aspx?ItemId=1783&cid=254&loc=tw"
+  - "https://d-museum.kokugakuin.ac.jp/eos/detail/id=9796"
+  - "https://www.seicho-no-ie.org/eng/about/masaharutaniguchi/"
+  - "https://www.sniny.com/holysutra"
 ---
 
 # Textos sagrados del mundo comparados
@@ -1781,6 +1784,10 @@ Las colecciones poéticas, genealogías, liturgias y los quince discursos atribu
 
 Los escritos de Lin Zhao’en, la biografía Lin zi benxing shilu, el Jiuxu xinfa y los documentos ceremoniales registran aspectos distintos de la transmisión. El estudio de la alquimia interior del siglo XVI distingue las fuentes textuales de los testimonios de transmisión personal. Véase [[sanyi|Enseñanza de las Tres en Una]]. [778, 779, 780]
 
+### Textos de Seichō-no-Ie
+
+Seimei no Jissō (La Verdad de la Vida) y Kanro no Hō constituyen referencias esenciales. La segunda es una composición religiosa moderna de Masaharu Taniguchi, no un antiguo sutra budista. Véase [[seicho|Seichō-no-Ie]]. [781, 782, 783]
+
 ## Fuentes
 
 - UNESCO. [Tradition of Vedic chanting](https://ich.unesco.org/en/RL/vedic-chanting-00062).
@@ -2669,3 +2676,7 @@ Los escritos de Lin Zhao’en, la biografía Lin zi benxing shilu, el Jiuxu xinf
 778. [Kenneth Dean, Lord of the Three in One: The Spread of a Cult in Southeast China (Princeton University Press, 1998)](https://press.princeton.edu/books/ebook/9780691261218/lord-of-the-three-in-one-0).
 779. [Lin Guoping, On the Rise, Decline and Evolution of the Three-in-One Teaching (Sanyi Jiao), Brill](https://brill.com/previewpdf/book/edcoll/9789047428015/Bej.9789004174559.i-499_005.xml).
 780. [Li Zhongda, 林兆恩九序心法對內丹學傳統的承繼, Journal of National Taiwan Normal University 65(2), 2020](https://jories.ntnu.edu.tw/jll/PaperContent.aspx?ItemId=1783&cid=254&loc=tw).
+
+781. [Seichō no Ie, Encyclopedia of Shinto, Kokugakuin University](https://d-museum.kokugakuin.ac.jp/eos/detail/id=9796).
+782. [Biografía institucional de Masaharu Taniguchi](https://www.seicho-no-ie.org/eng/about/masaharutaniguchi/).
+783. [Nectarean Shower of Holy Doctrines, Seicho-No-Ie New York](https://www.sniny.com/holysutra).

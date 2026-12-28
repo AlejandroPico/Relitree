@@ -1118,6 +1118,8 @@ Las primeras entregas cubren los movimientos judíos modernos. Los Saduceos se s
 
 ## Fase E51 · China, Japón y Corea · tradiciones (2/3)
 
+**Entrega 51.10.** Relitree 1.8.166. E51.10: Seichō-no-Ie ampliada a 11.272 palabras de cuerpo, 29 diagramas originales y 30 referencias. Documenta la trayectoria de Masaharu Taniguchi, Jissō, la ley de la mente, Shinsokan, las escrituras y el culto ancestral, la evolución política, el arraigo brasileño y la orientación ambiental. Distingue la cifra institucional de 2021 de un censo actual y actualiza siete dosieres transversales. E51: 10/12.
+
 **Entrega 51.9.** Relitree 1.8.165. E51.9: Enseñanza de las Tres en Una ampliada a 11.595 palabras de cuerpo, 22 diagramas originales y 26 referencias. Estudia a Lin Zhao’en, el contexto Ming, la doctrina de la unidad, las nueve etapas, los textos, la diferenciación de linajes, las liturgias, las conmemoraciones y las redes de Putian y su diáspora; actualiza siete dosieres transversales. E51: 9/12.
 
 **Entrega 51.8.** Relitree 1.8.164. E51.8: Escuela Quanzhen ampliada a 10.080 palabras de cuerpo, 48 diagramas originales y 29 fuentes. Documenta el círculo de Wang Chongyang, la expansión de época Jin-Yuan, Longmen y la disciplina, la alquimia interior, la liturgia y la diversidad institucional; actualiza siete dosieres transversales.
@@ -1145,7 +1147,7 @@ Las primeras entregas cubren los movimientos judíos modernos. Los Saduceos se s
 - [x] [Ōmoto](es/religiones/omoto.md) — 10.119 palabras de cuerpo, 47 figuras y 31 fuentes.
 - [x] [Escuela Quanzhen](es/religiones/quanzhen.md) — 10.080 palabras de cuerpo, 48 figuras y 29 fuentes.
 - [x] [Enseñanza de las Tres en Una](es/religiones/sanyi.md) — 11.595 palabras de cuerpo, 22 figuras y 26 referencias.
-- Seichō-no-Ie (`seicho`)
+- [x] [Seichō-no-Ie](es/religiones/seicho.md) — 11.272 palabras de cuerpo, 29 figuras y 30 referencias.
 - Iglesia Mesiánica Mundial (`sekai`)
 - Religión Shang (`shang`)
 
