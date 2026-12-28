@@ -4,6 +4,8 @@ El registro de entregas recoge el trabajo incorporado. Las fases pendientes deta
 
 ## Registro de entregas
 
+- [x] Relitree 1.8.168. E51.12: Religión Shang ampliada a 11.515 palabras de cuerpo, 28 diagramas originales y 28 referencias. Documenta Yinxu, los huesos oraculares, el calendario sexagenario, Di y sus interpretaciones, los cultos ancestrales, Fu Hao, la cultura ritual del bronce y la transición Zhou; actualiza siete dosieres transversales. E51: 12/12; fase cerrada.
+
 - [x] Relitree 1.8.167. E51.11: Iglesia Mesiánica Mundial ampliada a 10.919 palabras de cuerpo, 28 diagramas originales y 30 referencias. Documenta la fundación, los escritos, el johrei, los espacios sagrados, las instituciones culturales y agrícolas, la expansión internacional y las divisiones organizativas; actualiza siete dosieres transversales. E51: 11/12.
 
 - [x] Relitree 1.8.166. E51.10: Seichō-no-Ie ampliada a 11.272 palabras de cuerpo, 29 diagramas originales y 30 referencias. Documenta la trayectoria de Masaharu Taniguchi, Jissō, la ley de la mente, Shinsokan, las escrituras y el culto ancestral, la evolución política, el arraigo brasileño y la orientación ambiental. Distingue la cifra institucional de 2021 de un censo actual y actualiza siete dosieres transversales. E51: 10/12.

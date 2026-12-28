@@ -205,7 +205,7 @@ parsis|Zoroastrismo parsi|asm|720||dua|1|zoroastrismo||Comunidad zoroástrica re
 meditacion-t|Meditación Trascendental|asm|1955||nmr|1|advaita||Técnica de meditación con mantra difundida por Maharishi Mahesh Yogi.
 # --- ASIA ORIENTAL ---
 china-neo|Cultos neolíticos de China|aso|-7000|-1600|ant|4|||Complejos neolíticos de Asia oriental (Jiahu, Yangshao, Hongshan, Liangzhu y otros): evidencias funerarias, jades, cerámica, signos y arquitectura ceremonial; creencias específicas no verificables en su totalidad.
-shang|Religión Shang|aso|-1600|-1046|ant|3|china-neo||Adivinación con huesos oraculares, sacrificios a los antepasados reales y al dios supremo Di.
+shang|Religión Shang|aso|-1600|-1046|ant|3|china-neo||Religión de la China de la Edad del Bronce (ca. 1600–1046 a. e. c.), conocida especialmente por huesos oraculares de Anyang, culto ancestral, rituales y bronces; la naturaleza de Di sigue siendo objeto de debate.
 zhou|Religión Zhou|aso|-1046|-256|ant|3|shang||Culto al Cielo y doctrina del Mandato Celestial, que legitima o depone a los gobernantes.
 confucianismo|Confucianismo|aso|-500||fil|4||zhou|Tradición ética, filosófica, ritual y político-cultural formada a partir de Confucio y desarrollada por corrientes diversas en Asia oriental.
 mohismo|Mohismo|aso|-450|-200|fil|1||zhou|Escuela filosófica, social y religiosa de Mo Di (Mozi), activa en los Reinos Combatientes. Defendió el cuidado inclusivo, el beneficio común, la voluntad del Cielo y el rechazo de la agresión y el fatalismo; los cánones posteriores desarrollaron lógica y ciencia.

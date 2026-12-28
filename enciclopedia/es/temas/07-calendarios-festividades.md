@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 12572
+palabras: 12626
 fuentes:
   - "https://books.google.com/books?vid=ISBN0521438780"
   - "https://academic.oup.com/book/36659"
@@ -606,6 +606,9 @@ fuentes:
   - "https://www.messianica.org.br/culto-mensal/2024-06-09/culto-paraiso-terrestre/palestra"
   - "https://www.messianica.org.br/culto-mensal/2021-06-13/culto-paraiso-terrestre/palestra"
   - "https://www.messianica.org.br/comunicacao/culto-paraiso-estimula-o-servir-alegre-e-sincero"
+  - "https://www.cambridge.org/core/books/abs/cambridge-history-of-ancient-china/shang-chinas-first-historical-dynasty/CBBB66E6FE74948F988903AA3E4984C2"
+  - "https://museum.sinica.edu.tw/en/collection/7/item/268/"
+  - "https://www.cambridge.org/core/books/animals-through-chinese-history/shang-sacrificial-animals/59C7BFD49250F99D3001C4682743D925"
 ---
 
 # Calendarios y festividades del mundo
@@ -1622,6 +1625,10 @@ El 1 de marzo de 1930 constituye la fecha fundacional. La festividad anual del S
 
 La [[sekai|Iglesia Mesiánica Mundial]] asocia el 15 de junio con el episodio de Nokogiriyama en 1931 y con la inauguración de la Tierra Divina de Hakone en 1953. Las celebraciones locales, documentadas también en Brasil, pueden organizarse en fechas próximas. La conmemoración distingue el acontecimiento narrado, la historia constructiva y la ceremonia presente. [642, 643, 644]
 
+### Calendario sexagenario y ciclos ancestrales Shang
+
+Los registros de la [[shang|religión Shang]] identificaban días con combinaciones sucesivas de diez troncos y doce ramas, cuyo ciclo completo es de sesenta. Las series de conmemoraciones ancestrales relacionaban esta organización del tiempo con el culto; se debe distinguir la datación relativa inscrita de las conversiones cronológicas modernas y de los sistemas zodiacales posteriores. [645, 646, 647]
+
 ## Fuentes
 
 - U.S. Naval Observatory. [Introduction to Calendars](https://aa.usno.navy.mil/faq/calendars).
@@ -2356,3 +2363,7 @@ La [[sekai|Iglesia Mesiánica Mundial]] asocia el 15 de junio con el episodio de
 642. [Igreja Messiânica Mundial do Brasil, Culto do Paraíso Terrestre (2024)](https://www.messianica.org.br/culto-mensal/2024-06-09/culto-paraiso-terrestre/palestra).
 643. [IMMB, Culto do Paraíso Terrestre (2021)](https://www.messianica.org.br/culto-mensal/2021-06-13/culto-paraiso-terrestre/palestra).
 644. [IMMB, Culto do Paraíso estimula o servir alegre e sincero](https://www.messianica.org.br/comunicacao/culto-paraiso-estimula-o-servir-alegre-e-sincero).
+
+645. [David N. Keightley, The Shang: China’s First Historical Dynasty](https://www.cambridge.org/core/books/abs/cambridge-history-of-ancient-china/shang-chinas-first-historical-dynasty/CBBB66E6FE74948F988903AA3E4984C2).
+646. [Academia Sinica, Oracle Bone Set Ping 0028 and 0030](https://museum.sinica.edu.tw/en/collection/7/item/268/).
+647. [Adam C. Schwartz, Shang Sacrificial Animals](https://www.cambridge.org/core/books/animals-through-chinese-history/shang-sacrificial-animals/59C7BFD49250F99D3001C4682743D925).

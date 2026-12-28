@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 13139
+palabras: 13191
 fuentes:
   - "https://academic.oup.com/book/50014/chapter-abstract/422709244"
   - "https://gretil.sub.uni-goettingen.de/gretil.htm"
@@ -689,6 +689,10 @@ fuentes:
   - "https://www.izunome.jp/en/izunome/object/"
   - "https://www.messianica.org.br/fale-conosco/perguntas-frequentes"
   - "https://www.messianica.org.br/institucional/solos-sagrados"
+  - "https://www.si.edu/spotlight/anyang"
+  - "https://www.metmuseum.org/art/collection/search/662310"
+  - "https://asia.si.edu/explore-art-culture/collections/search/edanmdm%3Afsg_S1987.51/"
+  - "https://www.metmuseum.org/art/collection/search/53947"
 ---
 
 # Simbología religiosa comparada
@@ -1699,6 +1703,10 @@ La organización reconoce como centro de veneración la caligrafía Jissō (Imag
 
 En la [[sekai|Iglesia Mesiánica Mundial]], luz y nubes representan categorías de la cosmología religiosa; el Ohikari está vinculado a la autorización del johrei. Los jardines, la composición floral y el arte permiten expresar el ideal de belleza mediante soportes materiales, sin que estos elementos equivalgan a instrumentos o mecanismos físicos demostrados. [724, 725, 726, 727]
 
+### Los bronces Shang y los motivos taotie
+
+La [[shang|religión Shang]] dejó vasijas rituales de bronce con formas funcionales y decoraciones elaboradas. Taotie es una denominación convencional de motivos faciales simétricos; no permite identificar por sí sola a cada figura con una divinidad. Los gu, gui, li y otros recipientes expresan la relación entre recursos, ofrenda, memoria y cultura visual. [728, 729, 730, 731]
+
 ## Fuentes
 
 - The Metropolitan Museum of Art. [The Art of South and Southeast Asia: A Resource for Educators](https://resources.metmuseum.org/resources/metpublications/pdf/The_Art_of_South_and_Southeast_Asia_A_Resource_for_Educators.pdf). Apartados de iconografía budista.
@@ -2533,3 +2541,8 @@ En la [[sekai|Iglesia Mesiánica Mundial]], luz y nubes representan categorías 
 725. [Izunome, Our Goal](https://www.izunome.jp/en/izunome/object/).
 726. [IMMB, Perguntas frequentes](https://www.messianica.org.br/fale-conosco/perguntas-frequentes).
 727. [IMMB, Solos Sagrados](https://www.messianica.org.br/institucional/solos-sagrados).
+
+728. [Smithsonian, Anyang: China’s Ancient City of Kings](https://www.si.edu/spotlight/anyang).
+729. [The Metropolitan Museum of Art, Wine beaker (Gu)](https://www.metmuseum.org/art/collection/search/662310).
+730. [Smithsonian, Ritual grain server (gui) with dragons](https://asia.si.edu/explore-art-culture/collections/search/edanmdm%3Afsg_S1987.51/).
+731. [The Metropolitan Museum of Art, Lobed Tripod Cauldron (Liding)](https://www.metmuseum.org/art/collection/search/53947).

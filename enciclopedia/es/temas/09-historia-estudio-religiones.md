@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 13435
+palabras: 13489
 fuentes:
   - "https://fid4sa-repository.ub.uni-heidelberg.de/110/1/VedicCanon_1997.pdf"
   - "https://ich.unesco.org/en/RL/vedic-chanting-00062"
@@ -873,6 +873,11 @@ fuentes:
   - "https://cswr.hds.harvard.edu/news/2015/09/17/mokichi-okada-and-nature-farming-brazil"
   - "https://www.cambridge.org/core/books/abs/globalizing-asian-religions/development-of-japanese-new-religions-in-korea-the-case-of-the-church-of-world-messianity/F081F7E12E4A7ED7762AC0F6C2E016A5"
   - "https://pes.hds.harvard.edu/publications/who-master-teachings-question-religious-authority-world-church-messiah"
+  - "https://www.cambridge.org/core/journals/early-china/article/abs/was-there-a-high-god-ti-in-shang-religion/671FA60B1C8E792F58AFBEC98AB3E2BF"
+  - "https://www.cambridge.org/core/journals/early-china/article/abs/on-the-identity-of-shang-di-and-the-origin-of-the-concept-of-a-celestial-mandate-tian-ming/B9069A588671372181D81F80C654AA2F"
+  - "https://www.degruyterbrill.com/document/doi/10.1515/9781501505294/html"
+  - "https://www.sciencedirect.com/science/article/pii/S0278416517300041"
+  - "https://www.si.edu/exhibitions/anyang-chinas-ancient-city-kings%3Aevent-exhib-6646"
 ---
 
 # Historia del estudio de las religiones
@@ -1894,6 +1899,10 @@ Se distinguen la revista de 1930, sus registros de 1940, 1946 y 1952, las campa�
 ### Estudios sobre expansión y autoridad mesiánica
 
 La [[sekai|Iglesia Mesiánica Mundial]] permite comparar la trayectoria transnacional de una religión nueva con la evolución de sus instituciones. Las investigaciones sobre Brasil y Corea estudian condiciones locales diferentes; el análisis de Miura examina el conflicto contemporáneo por la autoridad interpretativa del legado de Okada. [916, 917, 918]
+
+### Investigación de Yinxu y los problemas interpretativos Shang
+
+El reconocimiento moderno de las inscripciones y las excavaciones sistemáticas desde 1928 cambiaron el estudio de la [[shang|religión Shang]]. El archivo de Huayuanzhuang Este y los análisis bioarqueológicos amplían perspectivas; Eno y Allan ofrecen lecturas distintas sobre Di y su relación con conceptos posteriores. No se debe identificar hipótesis historiográficas con testimonios antiguos explícitos. [919, 920, 921, 922, 923]
 
 ## Fuentes
 
@@ -2938,3 +2947,9 @@ La [[sekai|Iglesia Mesiánica Mundial]] permite comparar la trayectoria transnac
 916. [Harvard CSWR, Mokichi Okada and Nature Farming in Brazil](https://cswr.hds.harvard.edu/news/2015/09/17/mokichi-okada-and-nature-farming-brazil).
 917. [Hiroshi Iwai, Development of Japanese New Religions in Korea](https://www.cambridge.org/core/books/abs/globalizing-asian-religions/development-of-japanese-new-religions-in-korea-the-case-of-the-church-of-world-messianity/F081F7E12E4A7ED7762AC0F6C2E016A5).
 918. [Naohito Miura, Who Is the Master of the Teachings?](https://pes.hds.harvard.edu/publications/who-master-teachings-question-religious-authority-world-church-messiah).
+
+919. [Robert Eno, Was There a High God Ti in Shang Religion?](https://www.cambridge.org/core/journals/early-china/article/abs/was-there-a-high-god-ti-in-shang-religion/671FA60B1C8E792F58AFBEC98AB3E2BF).
+920. [Sarah Allan, On the Identity of Shang Di and the Origin of the Concept of a Celestial Mandate](https://www.cambridge.org/core/journals/early-china/article/abs/on-the-identity-of-shang-di-and-the-origin-of-the-concept-of-a-celestial-mandate-tian-ming/B9069A588671372181D81F80C654AA2F).
+921. [Adam C. Schwartz, The Oracle Bone Inscriptions from Huayuanzhuang East](https://www.degruyterbrill.com/document/doi/10.1515/9781501505294/html).
+922. [Cheung et al., Diets, social roles, and geographical origins of sacrificial victims at the royal cemetery at Yinxu, Shang China](https://www.sciencedirect.com/science/article/pii/S0278416517300041).
+923. [Smithsonian, Anyang: China’s Ancient City of Kings (exposición)](https://www.si.edu/exhibitions/anyang-chinas-ancient-city-kings%3Aevent-exhib-6646).

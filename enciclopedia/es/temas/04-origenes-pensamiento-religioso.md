@@ -1,7 +1,7 @@
 ---
 estado: completo
 fase: E01
-palabras: 6048
+palabras: 6109
 ficha_resumen: {"Objeto": "Evidencias arqueológicas anteriores a los testimonios escritos", "Casos": "África meridional, Asia occidental, meridional, oriental y sudoriental; Europa", "Método": "Contexto, datación e interpretación"}
 fuentes:
   - "https://humanorigins.si.edu/evidence/behavior/burial"
@@ -36,6 +36,9 @@ fuentes:
   - "https://d-museum.kokugakuin.ac.jp/eos/detail/?id=9792"
   - "https://www.messianica.org.br/escritos-divinos/2025-03-11/o-espirito-precede-materia"
   - "https://www.izunome.jp/en/izunome/object/"
+  - "https://whc.unesco.org/en/list/1114/"
+  - "https://www.cambridge.org/core/books/abs/cambridge-history-of-ancient-china/shang-chinas-first-historical-dynasty/CBBB66E6FE74948F988903AA3E4984C2"
+  - "https://museum.sinica.edu.tw/en/exhibition/27/item/3/"
 ---
 
 # Los orígenes del pensamiento religioso en la prehistoria
@@ -292,6 +295,10 @@ El pensador Lin Zhao’en (1517–1598) desarrolló en Putian una vía que daba 
 
 La [[sekai|Iglesia Mesiánica Mundial]] surgió de la trayectoria de Mokichi Okada, vinculada inicialmente con Ōmoto. La visión del Paraíso Terrestre, la prioridad religiosa del espíritu y el valor concedido a verdad, bien y belleza articulan un proyecto de transformación social. Las actividades de johrei, promoción artística y agricultura natural no deben confundirse con demostraciones científicas de las afirmaciones espirituales. [80, 81, 82]
 
+### Religión Shang y la relación entre parentesco y poder
+
+La [[shang|religión Shang]] se reconstruye principalmente a partir de las evidencias del último período de la dinastía: los archivos oraculares, los santuarios y los enterramientos de Yinxu. Los antecedentes neolíticos no equivalen a una única confesión. La corte articuló el culto ancestral y las consultas divinas con la autoridad política, sin que esto permita generalizar sus creencias a toda la población. [83, 84, 85]
+
 ## Fuentes
 
 1. Smithsonian Institution, Human Origins Program. [Burial](https://humanorigins.si.edu/evidence/behavior/burial).
@@ -398,3 +405,7 @@ La [[sekai|Iglesia Mesiánica Mundial]] surgió de la trayectoria de Mokichi Oka
 80. [Kokugakuin University, Encyclopedia of Shinto: Sekai Kyūseikyō](https://d-museum.kokugakuin.ac.jp/eos/detail/?id=9792).
 81. [IMMB, O espírito precede a matéria](https://www.messianica.org.br/escritos-divinos/2025-03-11/o-espirito-precede-materia).
 82. [Izunome, Our Goal](https://www.izunome.jp/en/izunome/object/).
+
+83. [UNESCO, Yin Xu](https://whc.unesco.org/en/list/1114/).
+84. [David N. Keightley, The Shang: China’s First Historical Dynasty](https://www.cambridge.org/core/books/abs/cambridge-history-of-ancient-china/shang-chinas-first-historical-dynasty/CBBB66E6FE74948F988903AA3E4984C2).
+85. [Academia Sinica, Oracle Bone (Longshan)](https://museum.sinica.edu.tw/en/exhibition/27/item/3/).

@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 12854
+palabras: 12906
 fuentes:
   - "https://www.pewresearch.org/religion/2025/06/09/hindu-population-change/"
   - "https://pluralism.org/hinduism"
@@ -681,6 +681,10 @@ fuentes:
   - "https://cswr.hds.harvard.edu/news/2015/09/17/mokichi-okada-and-nature-farming-brazil"
   - "https://www.cambridge.org/core/books/abs/globalizing-asian-religions/development-of-japanese-new-religions-in-korea-the-case-of-the-church-of-world-messianity/F081F7E12E4A7ED7762AC0F6C2E016A5"
   - "https://periodicos.ufsc.br/index.php/revistacfh/article/download/17984/16935"
+  - "https://whc.unesco.org/en/list/1114/"
+  - "https://www.cambridge.org/core/books/abs/cambridge-history-of-ancient-china/shang-chinas-first-historical-dynasty/CBBB66E6FE74948F988903AA3E4984C2"
+  - "https://www.si.edu/spotlight/anyang"
+  - "https://www.metmuseum.org/de/essays/shang-and-zhou-dynasties-the-bronze-age-of-china"
 ---
 
 # Mapa religioso actual: demografía y tendencias
@@ -1667,6 +1671,10 @@ La organización declaró 1.040.503 miembros al 31 de diciembre de 2021: 348.119
 
 La [[sekai|Iglesia Mesiánica Mundial]] posee una trayectoria especialmente documentada en Brasil desde 1955 y también ha sido objeto de estudio en Corea del Sur. La historia de implantación de sus ramas y el número de miembros registrados deben documentarse por separado; no hay una serie censal internacional uniforme que permita sumar todas las cifras institucionales. [710, 711, 712, 713]
 
+### Religión Shang como categoría histórica, no demografía actual
+
+La [[shang|religión Shang]] está vinculada históricamente al norte de China y de manera especialmente documentada a Yinxu, en Anyang, Henan. El área arqueológica conservada no equivale a todo el territorio dinástico ni permite establecer un censo religioso. Las continuidades rituales con tradiciones chinas posteriores deben investigarse mediante evidencias de las épocas intermedias. [714, 715, 716, 717]
+
 ## Fuentes
 
 - Conrad Hackett y colaboradores. [How the Global Religious Landscape Changed From 2010 to 2020](https://www.pewresearch.org/religion/2025/06/09/how-the-global-religious-landscape-changed-from-2010-to-2020/). Pew Research Center, 2025.
@@ -2465,3 +2473,8 @@ La [[sekai|Iglesia Mesiánica Mundial]] posee una trayectoria especialmente docu
 711. [Hiroshi Iwai, Development of Japanese New Religions in Korea](https://www.cambridge.org/core/books/abs/globalizing-asian-religions/development-of-japanese-new-religions-in-korea-the-case-of-the-church-of-world-messianity/F081F7E12E4A7ED7762AC0F6C2E016A5).
 712. [Castilho y Godoy, religiones japonesas en Brasil](https://periodicos.ufsc.br/index.php/revistacfh/article/download/17984/16935).
 713. [Universidade de Brasília, religiones japonesas más allá de la diáspora](https://repositorio.unb.br/handle/10482/1768?locale=en).
+
+714. [UNESCO, Yin Xu](https://whc.unesco.org/en/list/1114/).
+715. [David N. Keightley, The Shang: China’s First Historical Dynasty](https://www.cambridge.org/core/books/abs/cambridge-history-of-ancient-china/shang-chinas-first-historical-dynasty/CBBB66E6FE74948F988903AA3E4984C2).
+716. [Smithsonian, Anyang: China’s Ancient City of Kings](https://www.si.edu/spotlight/anyang).
+717. [The Metropolitan Museum of Art, Shang and Zhou Dynasties: The Bronze Age of China](https://www.metmuseum.org/de/essays/shang-and-zhou-dynasties-the-bronze-age-of-china).

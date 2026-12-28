@@ -130,7 +130,9 @@ Antes de retomar una fase, consultar el reparto y las casillas de `enciclopedia/
 
 ### Punto de relevo
 
-**Relevo actual (1.8.167).** E48 cerrada (7/7), E49 cerrada (12/12) y E50 cerrada (12/12). E51 iniciada (11/12). Siguiente: Religión Shang (E51.12, shang).
+**Relevo actual (1.8.168).** E48 cerrada (7/7), E49 cerrada (12/12) y E50 cerrada (12/12). E51 cerrada (12/12). Siguiente: Escuela Shangqing (E52.1, shangqing).
+
+Relitree 1.8.168. E51.12: Religión Shang ampliada a 11.515 palabras de cuerpo, 28 diagramas originales y 28 referencias. Documenta Yinxu, los huesos oraculares, el calendario sexagenario, Di y sus interpretaciones, los cultos ancestrales, Fu Hao, la cultura ritual del bronce y la transición Zhou; actualiza siete dosieres transversales. E51: 12/12; fase cerrada.
 
 Relitree 1.8.167. E51.11: Iglesia Mesiánica Mundial ampliada a 10.919 palabras de cuerpo, 28 diagramas originales y 30 referencias. Documenta la fundación, los escritos, el johrei, los espacios sagrados, las instituciones culturales y agrícolas, la expansión internacional y las divisiones organizativas; actualiza siete dosieres transversales. E51: 11/12.
 

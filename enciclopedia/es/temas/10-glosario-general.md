@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 13086
+palabras: 13145
 fuentes:
   - "https://fid4sa-repository.ub.uni-heidelberg.de/110/1/VedicCanon_1997.pdf"
   - "https://vedicheritage.gov.in/introduction/"
@@ -815,6 +815,11 @@ fuentes:
   - "https://www.izunome.jp/en/action/johrei/"
   - "https://www.messianica.org.br/fale-conosco/perguntas-frequentes"
   - "https://www.messianica.org.br/culto-mensal/ensinamento/2019-06-15/paraiso-terrestre"
+  - "https://www.cambridge.org/core/books/abs/cambridge-history-of-ancient-china/shang-chinas-first-historical-dynasty/CBBB66E6FE74948F988903AA3E4984C2"
+  - "https://museum.sinica.edu.tw/en/exhibitions/13/"
+  - "https://www.cambridge.org/core/journals/early-china/article/abs/was-there-a-high-god-ti-in-shang-religion/671FA60B1C8E792F58AFBEC98AB3E2BF"
+  - "https://www.cambridge.org/core/journals/early-china/article/abs/on-the-identity-of-shang-di-and-the-origin-of-the-concept-of-a-celestial-mandate-tian-ming/B9069A588671372181D81F80C654AA2F"
+  - "https://www.si.edu/spotlight/anyang"
 ---
 
 # Glosario general
@@ -1975,6 +1980,10 @@ Jissō designa la Imagen Verdadera en la doctrina de [[seicho|Seichō-no-Ie]]. S
 
 En la [[sekai|Iglesia Mesiánica Mundial]], johrei es una práctica de transmisión de luz según la doctrina, Ohikari un objeto de significación ritual relacionado con el reconocimiento de quien ejerce esa práctica y Paraíso Terrestre el horizonte de civilización transformada. Sekai Kyūseikyō es el nombre japonés de la tradición. Las acepciones aquí recogidas corresponden al contexto religioso, no a fenómenos físicos demostrados. [849, 850, 851, 852]
 
+### Jiaguwen, Di, taotie y ciclo sexagenario
+
+En la [[shang|religión Shang]], jiǎgǔwén designa la escritura sobre huesos y caparazones; Di (帝) es un poder o término divino de interpretación debatida; taotie identifica convencionalmente ciertos motivos faciales en bronces; el ciclo sexagenario combina dos series calendáricas de diez y doce elementos. La palabra Shang de la dinastía (商) no es el carácter shàng (上) de Shàngdì (上帝). [853, 854, 855, 856, 857]
+
 ## Fuentes
 
 - Relitree. [Guía para agentes y colaboradores](https://github.com/AlejandroPico/Relitree/blob/main/agentes.md).
@@ -2947,3 +2956,9 @@ En la [[sekai|Iglesia Mesiánica Mundial]], johrei es una práctica de transmisi
 850. [Izunome, Johrei](https://www.izunome.jp/en/action/johrei/).
 851. [IMMB, Perguntas frequentes](https://www.messianica.org.br/fale-conosco/perguntas-frequentes).
 852. [IMMB, Paraíso Terrestre](https://www.messianica.org.br/culto-mensal/ensinamento/2019-06-15/paraiso-terrestre).
+
+853. [David N. Keightley, The Shang: China’s First Historical Dynasty](https://www.cambridge.org/core/books/abs/cambridge-history-of-ancient-china/shang-chinas-first-historical-dynasty/CBBB66E6FE74948F988903AA3E4984C2).
+854. [Academia Sinica, The Hidden Messages from the Ancient Chinese Civilization](https://museum.sinica.edu.tw/en/exhibitions/13/).
+855. [Robert Eno, Was There a High God Ti in Shang Religion?](https://www.cambridge.org/core/journals/early-china/article/abs/was-there-a-high-god-ti-in-shang-religion/671FA60B1C8E792F58AFBEC98AB3E2BF).
+856. [Sarah Allan, On the Identity of Shang Di and the Origin of the Concept of a Celestial Mandate](https://www.cambridge.org/core/journals/early-china/article/abs/on-the-identity-of-shang-di-and-the-origin-of-the-concept-of-a-celestial-mandate-tian-ming/B9069A588671372181D81F80C654AA2F).
+857. [Smithsonian, Anyang: China’s Ancient City of Kings](https://www.si.edu/spotlight/anyang).

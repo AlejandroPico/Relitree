@@ -1118,6 +1118,10 @@ Las primeras entregas cubren los movimientos judíos modernos. Los Saduceos se s
 
 ## Fase E51 · China, Japón y Corea · tradiciones (2/3)
 
+**Fase completada (12/12).**
+
+**Entrega 51.12.** Relitree 1.8.168. E51.12: Religión Shang ampliada a 11.515 palabras de cuerpo, 28 diagramas originales y 28 referencias. Documenta Yinxu, los huesos oraculares, el calendario sexagenario, Di y sus interpretaciones, los cultos ancestrales, Fu Hao, la cultura ritual del bronce y la transición Zhou; actualiza siete dosieres transversales. E51: 12/12; fase cerrada.
+
 **Entrega 51.11.** Relitree 1.8.167. E51.11: Iglesia Mesiánica Mundial ampliada a 10.919 palabras de cuerpo, 28 diagramas originales y 30 referencias. Documenta la fundación, los escritos, el johrei, los espacios sagrados, las instituciones culturales y agrícolas, la expansión internacional y las divisiones organizativas; actualiza siete dosieres transversales. E51: 11/12.
 
 **Entrega 51.10.** Relitree 1.8.166. E51.10: Seichō-no-Ie ampliada a 11.272 palabras de cuerpo, 29 diagramas originales y 30 referencias. Documenta la trayectoria de Masaharu Taniguchi, Jissō, la ley de la mente, Shinsokan, las escrituras y el culto ancestral, la evolución política, el arraigo brasileño y la orientación ambiental. Distingue la cifra institucional de 2021 de un censo actual y actualiza siete dosieres transversales. E51: 10/12.
@@ -1151,7 +1155,7 @@ Las primeras entregas cubren los movimientos judíos modernos. Los Saduceos se s
 - [x] [Enseñanza de las Tres en Una](es/religiones/sanyi.md) — 11.595 palabras de cuerpo, 22 figuras y 26 referencias.
 - [x] [Seichō-no-Ie](es/religiones/seicho.md) — 11.272 palabras de cuerpo, 29 figuras y 30 referencias.
 - [x] [Iglesia Mesiánica Mundial](es/religiones/sekai.md) — 10.919 palabras de cuerpo, 28 figuras y 30 referencias.
-- Religión Shang (`shang`)
+- [x] [Religión Shang](es/religiones/shang.md) — 11.515 palabras de cuerpo, 28 figuras y 28 referencias.
 
 ## Fase E52 · China, Japón y Corea · tradiciones (3/3)
 

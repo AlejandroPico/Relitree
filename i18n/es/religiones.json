@@ -1340,8 +1340,8 @@
  },
  "shang": {
   "nombre": "Religión Shang",
-  "alias": [],
-  "resumen": "Adivinación con huesos oraculares, sacrificios a los antepasados reales y al dios supremo Di."
+  "alias": ["Religión de la dinastía Shang","Religión Yin","商"],
+  "resumen": "Religión de la China de la Edad del Bronce (ca. 1600–1046 a. e. c.), conocida especialmente por huesos oraculares de Anyang, culto ancestral, rituales y bronces; la naturaleza de Di sigue siendo objeto de debate."
  },
  "shingon": {
   "nombre": "Shingon",

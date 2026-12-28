@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 13842
+palabras: 13903
 fuentes:
   - "https://obnb.uk/p16707532-the-rigveda-the-earliest-religious-poetry-of-india"
   - "https://fid4sa-repository.ub.uni-heidelberg.de/110/1/VedicCanon_1997.pdf"
@@ -749,6 +749,10 @@ fuentes:
   - "https://www.messianica.org.br/escritos-divinos/2025-03-11/o-espirito-precede-materia"
   - "https://www.messianica.org.br/escritos-divinos/2021-05-28/johrei-e-felicidade"
   - "https://pes.hds.harvard.edu/publications/who-master-teachings-question-religious-authority-world-church-messiah"
+  - "https://afe.easia.columbia.edu/main_pop/ps/ps_china-oracle-bone-general.htm"
+  - "https://www.degruyterbrill.com/document/doi/10.1515/9781501505294/html"
+  - "https://scholars.hkbu.edu.hk/en/projects/the-language-of-the-huayuanzhuang-east-oracle-bone-inscriptions/"
+  - "https://mkern.scholar.princeton.edu/sites/g/files/toruqf2716/files/mkern/files/kern_cambridge_history_of_chinese_literature.pdf"
 ---
 
 # Textos sagrados del mundo comparados
@@ -1795,6 +1799,10 @@ Seimei no Jissō (La Verdad de la Vida) y Kanro no Hō constituyen referencias e
 
 La [[sekai|Iglesia Mesiánica Mundial]] difunde enseñanzas escritas de su fundador mediante selecciones y traducciones. Los discursos posteriores citan e interpretan esos materiales. La fecha digital de edición no indica por sí sola el año de composición; la cuestión de quién posee autoridad para interpretar el legado interviene en la historia de las divisiones institucionales. [784, 785, 786]
 
+### Huesos oraculares del período Shang
+
+Los documentos de la [[shang|religión Shang]] contienen marcas, fechas, formulaciones de consultas, pronósticos y ocasionales verificaciones, no un canon de escrituras organizado como los de ciertas tradiciones posteriores. El corpus de Huayuanzhuang Este, excavado en 1991, proporciona información sobre una casa de la familia real distinta del soberano. La reconstrucción debe conservar la distinción entre el texto y su soporte material. [787, 788, 789, 790]
+
 ## Fuentes
 
 - UNESCO. [Tradition of Vedic chanting](https://ich.unesco.org/en/RL/vedic-chanting-00062).
@@ -2691,3 +2699,8 @@ La [[sekai|Iglesia Mesiánica Mundial]] difunde enseñanzas escritas de su funda
 784. [IMMB, O espírito precede a matéria](https://www.messianica.org.br/escritos-divinos/2025-03-11/o-espirito-precede-materia).
 785. [IMMB, Johrei e felicidade](https://www.messianica.org.br/escritos-divinos/2021-05-28/johrei-e-felicidade).
 786. [Naohito Miura, Who Is the Master of the Teachings?](https://pes.hds.harvard.edu/publications/who-master-teachings-question-religious-authority-world-church-messiah).
+
+787. [Columbia University, Oracle-Bone Inscriptions of the Late Shang Dynasty](https://afe.easia.columbia.edu/main_pop/ps/ps_china-oracle-bone-general.htm).
+788. [Adam C. Schwartz, The Oracle Bone Inscriptions from Huayuanzhuang East](https://www.degruyterbrill.com/document/doi/10.1515/9781501505294/html).
+789. [Hong Kong Baptist University, The Language of the Huayuanzhuang East Oracle Bone Inscriptions](https://scholars.hkbu.edu.hk/en/projects/the-language-of-the-huayuanzhuang-east-oracle-bone-inscriptions/).
+790. [Martin Kern, Early Chinese Literature, Beginnings through Western Han](https://mkern.scholar.princeton.edu/sites/g/files/toruqf2716/files/mkern/files/kern_cambridge_history_of_chinese_literature.pdf).
