@@ -1841,6 +1841,10 @@ El fundador de [[kurozumikyo|Kurozumikyō]] procedía de una familia sacerdotal.
 
 La atribución tradicional a Ge Xuan debe distinguirse de la formación de un corpus hacia 400 vinculada a Ge Chaofu. Lu Xiujing (406–477) sistematizó las escrituras y los rituales de [[lingbao|Lingbao]]. [878, 879, 880, 881]
 
+### Fuentes y reconstrucción histórica de los Maestros Celestiales
+
+La historiografía del [[maestros-cel|Camino de los Maestros Celestiales]] compara crónicas dinásticas, manuscritos, preceptos, fuentes litúrgicas y tradiciones genealógicas. La historia de Zhang Lu y el estudio de Hanzhong no tienen la misma base documental que la narración de la revelación de 142. [882, 883, 884]
+
 ## Fuentes
 
 - Talal Asad. [Genealogies of Religion](https://www.press.jhu.edu/books/title/1644/genealogies-religion). Johns Hopkins University Press, 1993.
@@ -2836,3 +2840,7 @@ La atribución tradicional a Ge Xuan debe distinguirse de la formación de un co
 879. [Yamada Toshiaki, The Lingbao School, Daoism Handbook](https://brill.com/previewpdf/book/edcoll/9789004391840/BP000010.xml).
 880. [What Do the Lingbao Celestial Scripts Tell Us about Some Fundamental Characteristics of Daoism?, Religions](https://www.mdpi.com/2077-1444/14/9/1146).
 881. [Pengzhi Lü, The early Lingbao transmission ritual, Studies in Chinese Religions](https://doi.org/10.1080/23729988.2018.1429141).
+
+882. [Reseña de Celestial Masters de Kleeman, Journal of Chinese History](https://www.cambridge.org/core/journals/journal-of-chinese-history/article/celestial-masters-history-and-ritual-in-early-daoist-communities-by-terry-f-kleeman-cambridge-mass-harvard-university-press-2016-446-pages-4995-3995-cloth/9F4DDD1189BEBA1C38A9E5D5F58A4D6C).
+883. [Terry F. Kleeman, Celestial Masters: History and Ritual in Early Daoist Communities](https://www.jstor.org/stable/j.ctt1dnn954).
+884. [Sanguozhi, libro de Wei 8, testimonio sobre Zhang Lu y anotaciones](https://sanguozhi.app/en/chapter/8).

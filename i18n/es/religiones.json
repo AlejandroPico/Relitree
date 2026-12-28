@@ -837,8 +837,8 @@
  },
  "maestros-cel": {
   "nombre": "Camino de los Maestros Celestiales",
-  "alias": [],
-  "resumen": "Primera iglesia taoísta organizada, fundada por Zhang Daoling."
+  "alias": ["Tianshi dao","Tianshidao","Camino de los Cinco Dou de Arroz","天師道"],
+  "resumen": "Tradición taoísta organizada en torno a Zhang Daoling, con fundación situada tradicionalmente en 142. Los registros, las ordenaciones, las peticiones y las comunidades de Hanzhong conformaron una autoridad religiosa cuyo legado perdura especialmente en Zhengyi."
  },
  "mahayana": {
   "nombre": "Budismo mahayana",

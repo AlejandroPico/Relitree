@@ -1921,6 +1921,10 @@ Dogū: figurilla de arcilla; shakōki dogū: tipo de grandes ojos estilizados; c
 
 **Dongxuan:** Caverna del Misterio de Lingbao. **Zhai:** retiro ritual. **Duren jing:** escritura de salvación. **Shoudu:** transmisión e iniciación ritual. **Huanglu zhai:** Retiro del Registro Amarillo. Se desarrollan en la ficha [[lingbao|Lingbao]]. [815, 816, 817, 818]
 
+### Vocabulario de los Maestros Celestiales
+
+Tianshi dao: Camino de los Maestros Celestiales; lu: registro de autoridad ritual; zhi: centro administrativo de culto; Zhengyi: Unidad Ortodoxa, denominación relacionada con el legado de los Maestros Celestiales pero no sinónimo exacto en todos los periodos. [819, 820, 821]
+
 ## Fuentes
 
 - Relitree. [Guía para agentes y colaboradores](https://github.com/AlejandroPico/Relitree/blob/main/agentes.md).
@@ -2848,3 +2852,7 @@ Dogū: figurilla de arcilla; shakōki dogū: tipo de grandes ojos estilizados; c
 816. [Duren jing, registro de investigación y testimonio manuscrito P. 2606](https://zenodo.org/records/12573344).
 817. [Pengzhi Lü, The early Lingbao transmission ritual, Studies in Chinese Religions](https://doi.org/10.1080/23729988.2018.1429141).
 818. [The Daoist Identity of the Yellow Register Retreat in the Southern Song, Cahiers d’Extrême-Asie](https://www.persee.fr/doc/asie_0766-1177_2011_num_20_1_1370).
+
+819. [Fabrizio Pregadio, Religious Daoism, Stanford Encyclopedia of Philosophy](https://plato.stanford.edu/entries/daoism-religion/).
+820. [Tianshi dao, The Encyclopedia of Taoism](https://www.goldenelixir.com/publications/eot_tianshi_dao.html).
+821. [Vincent Goossaert, Heavenly Masters: Two Thousand Years of the Daoist State](https://uhpress.hawaii.edu/title/heavenly-masters-two-thousand-years-of-the-daoist-state/).

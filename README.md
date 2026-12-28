@@ -1,6 +1,8 @@
 # Relitree
 
-**Versión 1.8.156**
+**Versión 1.8.157**
+
+E51.1: artículo monográfico del Camino de los Maestros Celestiales (10.617 palabras de cuerpo, 52 figuras originales y 26 fuentes), desde la fecha tradicional de 142 y Hanzhong hasta los registros, el Xiang’er, las reformas del norte y sur y el legado de Longhushan y Zhengyi. Siete dossiers transversales actualizados. E51: 1/12.
 
 E50.12: artículo completo de Escuela Lingbao (10.358 palabras, 49 esquemas originales y 25 fuentes numeradas), Ge Chaofu, corpus antiguo, Duren jing, Lu Xiujing, Tres Cavernas, cosmología, salvación universal y legado litúrgico. Se corrige la filiación: derivación del taoísmo e influencias de Maestros Celestiales, Shangqing y budismo chino. E50 cerrada (12/12). Siguiente: Camino de los Maestros Celestiales (E51.1).
 

@@ -1118,7 +1118,9 @@ Las primeras entregas cubren los movimientos judíos modernos. Los Saduceos se s
 
 ## Fase E51 · China, Japón y Corea · tradiciones (2/3)
 
-- Camino de los Maestros Celestiales (`maestros-cel`)
+**Entrega 51.1.** Relitree 1.8.157. E51.1: artículo monográfico del Camino de los Maestros Celestiales (10.617 palabras de cuerpo, 52 figuras originales y 26 fuentes), desde la fecha tradicional de 142 y Hanzhong hasta los registros, el Xiang’er, las reformas del norte y sur y el legado de Longhushan y Zhengyi. Siete dossiers transversales actualizados. E51: 1/12.
+
+- [x] [Camino de los Maestros Celestiales](es/religiones/maestros-cel.md) — 10.617 palabras de cuerpo, 52 figuras y 26 fuentes.
 - Culto de Mazu (`mazu`)
 - Mohismo (`mohismo`)
 - Muismo coreano (`muismo`)

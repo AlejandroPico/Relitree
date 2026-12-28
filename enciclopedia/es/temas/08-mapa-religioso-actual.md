@@ -1614,6 +1614,10 @@ La sede de [[konkokyo|Konkōkyō]] está en Asakuchi, Okayama. Sus redes interna
 
 La [[lingbao|Escuela Lingbao]] surgió en Jiangnan y su repertorio se integró en el taoísmo posterior; estudios contemporáneos documentan escrituras Lingbao en altares Zhengyi y ceremonias jiao de Taiwán. No existe una cifra actual separada de afiliados. [675, 676, 677]
 
+### El legado de Zhengyi y los Maestros Celestiales
+
+Longhushan ha sido un importante centro histórico de autoridad y linajes, mientras que Fujian, Taiwán y otras regiones mantienen tradiciones locales de ordenación y especialistas rituales. No existe un censo global uniforme de los Maestros Celestiales como organización única. [678, 679, 680]
+
 ## Fuentes
 
 - Conrad Hackett y colaboradores. [How the Global Religious Landscape Changed From 2010 to 2020](https://www.pewresearch.org/religion/2025/06/09/how-the-global-religious-landscape-changed-from-2010-to-2020/). Pew Research Center, 2025.
@@ -2365,3 +2369,7 @@ La [[lingbao|Escuela Lingbao]] surgió en Jiangnan y su repertorio se integró e
 675. [Stephen Bokenkamp, Lingbao, The Encyclopedia of Taoism](https://www.goldenelixir.com/publications/eot_lingbao.html).
 676. [Estudio de escrituras de altares Lingbao en rituales jiao de Taiwán, National Taiwan Normal University](https://www.ch.ntnu.edu.tw/BOC/show_paper_detail.php?issue_id=25&locale=en&paper_id=189&periodicalsDir=ASC&periodicalsOrder=Sorter_issue_ch&periodicalsPage=4).
 677. [Ritual Change in a Taoist Tradition: estudio etnográfico del jiao en Taiwán](https://ah.lib.nccu.edu.tw/bitstream/140.119/132840/1/1.pdf).
+
+678. [Vincent Goossaert, Heavenly Masters: Two Thousand Years of the Daoist State](https://uhpress.hawaii.edu/title/heavenly-masters-two-thousand-years-of-the-daoist-state/).
+679. [Vincent Goossaert, estudio de Longhu shan, Academia Sinica](https://www11.ihp.sinica.edu.tw/storage/w2_file/1467nJcfKKT.pdf).
+680. [Daoism: Religion, History and Society, estudio de transmisión ritual en Fujian y Taiwán](https://dao.crs.cuhk.edu.hk/Main/wp-content/uploads/2024/12/DAOJrl5_05.pdf).

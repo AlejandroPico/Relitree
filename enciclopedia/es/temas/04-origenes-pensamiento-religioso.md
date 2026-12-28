@@ -239,6 +239,10 @@ La [[china-pop|religión tradicional china]] conserva prácticas ancestrales y r
 
 La [[lingbao|Escuela Lingbao]] se formó hacia 400 en Jiangnan mediante la elaboración de recursos taoístas antiguos, de los Maestros Celestiales y Shangqing, y de concepciones budistas de salvación universal. No se acredita una separación institucional de los Maestros Celestiales. [49, 50, 51, 52]
 
+### Los Maestros Celestiales y la institucionalización taoísta
+
+El [[maestros-cel|Camino de los Maestros Celestiales]] articula desde finales de los Han una comunidad religiosa con autoridades, obligaciones y registros. La revelación de Zhang Daoling se fecha tradicionalmente en 142; Hanzhong bajo Zhang Lu proporciona un contexto histórico independiente. La continuidad posterior no equivale a conservar intacta la organización original. [53, 54]
+
 ## Fuentes
 
 1. Smithsonian Institution, Human Origins Program. [Burial](https://humanorigins.si.edu/evidence/behavior/burial).
@@ -304,3 +308,6 @@ La [[lingbao|Escuela Lingbao]] se formó hacia 400 en Jiangnan mediante la elabo
 50. [Stephen Bokenkamp, Lingbao, The Encyclopedia of Taoism](https://www.goldenelixir.com/publications/eot_lingbao.html).
 51. [Yamada Toshiaki, The Lingbao School, Daoism Handbook](https://brill.com/previewpdf/book/edcoll/9789004391840/BP000010.xml).
 52. [Relating the Three Teachings in the Period of Division, Academia Sinica](https://www1.ihp.sinica.edu.tw/storage/publish5L/03_Asia%2C_Bender%2C_v36%2C_pt2.pdf).
+
+53. [Fabrizio Pregadio, Religious Daoism, Stanford Encyclopedia of Philosophy](https://plato.stanford.edu/entries/daoism-religion/).
+54. [Terry F. Kleeman, Celestial Masters: History and Ritual in Early Daoist Communities](https://www.jstor.org/stable/j.ctt1dnn954).

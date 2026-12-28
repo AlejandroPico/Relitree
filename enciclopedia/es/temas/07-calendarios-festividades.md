@@ -1569,6 +1569,10 @@ La puesta solar del solsticio observada desde Ōmori Katsuyama permite investiga
 
 Los retiros zhai de [[lingbao|Lingbao]] organizan recitaciones y procedimientos colectivos. El Huanglu zhai o Retiro del Registro Amarillo adquirió especial relevancia durante Tang y Song. No debe proyectarse un calendario universal fijo sobre todo el desarrollo de la tradición. [611, 612, 613]
 
+### Asambleas y calendario comunitario de los Maestros Celestiales
+
+Las Tres Asambleas y los calendarios de presentación de informes muestran cómo se vinculaban las obligaciones rituales y la organización de las comunidades. Las fechas rituales posteriores no deben trasladarse automáticamente a los primeros siglos. [614, 615]
+
 ## Fuentes
 
 - U.S. Naval Observatory. [Introduction to Calendars](https://aa.usno.navy.mil/faq/calendars).
@@ -2261,3 +2265,6 @@ Los retiros zhai de [[lingbao|Lingbao]] organizan recitaciones y procedimientos 
 611. [Lü Pengzhi, A Historical Outline of Daoist Rituals before the Tang Dynasty, reseña del Harvard-Yenching Institute](https://www.harvard-yenching.org/research/historical-outline-daoist-rituals-tang-dynasty/).
 612. [A critical analysis and debate on the origins of the Lingbao fast, Studies in Chinese Religions](https://cscr.swjtu.edu.cn/__local/5/A8/64/C6A91D309023C540114A54A2281_F2425D73_19D59F.pdf).
 613. [The Daoist Identity of the Yellow Register Retreat in the Southern Song, Cahiers d’Extrême-Asie](https://www.persee.fr/doc/asie_0766-1177_2011_num_20_1_1370).
+
+614. [Time and Bureaucracy in the Cosmologies of Early Tianshidao, Universidad Carolina](https://dspace.cuni.cz/bitstream/handle/20.500.11956/111352/140075035.pdf?isAllowed=y&sequence=1).
+615. [The Encyclopedia of Taoism, calendario y Tres Asambleas](https://forum.freemdict.com/uploads/short-url/6lPVeyaC6Fobyu0r2lNDzv6bCW8.pdf#page=172).

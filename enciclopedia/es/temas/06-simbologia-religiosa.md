@@ -1646,6 +1646,10 @@ En [[kurozumikyo|Kurozumikyō]], la luz del amanecer simboliza la relación con 
 
 Los textos y fu de [[lingbao|Lingbao]] se relacionan con autoridades divinas, las cinco direcciones y la eficacia atribuida a la escritura transmitida. Es necesario distinguir el uso temprano de los objetos de su reorganización litúrgica posterior. [695, 696, 697]
 
+### Registros, talismanes y autoridad ritual
+
+Los registros y talismanes de los [[maestros-cel|Maestros Celestiales]] materializan una autoridad delegada dentro de una cosmología administrativa. Sus inscripciones no son simples adornos ni constituyen un sistema gráfico uniforme a lo largo de los siglos. [698, 699]
+
 ## Fuentes
 
 - The Metropolitan Museum of Art. [The Art of South and Southeast Asia: A Resource for Educators](https://resources.metmuseum.org/resources/metpublications/pdf/The_Art_of_South_and_Southeast_Asia_A_Resource_for_Educators.pdf). Apartados de iconografía budista.
@@ -2439,3 +2443,6 @@ Los textos y fu de [[lingbao|Lingbao]] se relacionan con autoridades divinas, la
 695. [Yamada Toshiaki, The Lingbao School, Daoism Handbook](https://brill.com/previewpdf/book/edcoll/9789004391840/BP000010.xml).
 696. [What Do the Lingbao Celestial Scripts Tell Us about Some Fundamental Characteristics of Daoism?, Religions](https://www.mdpi.com/2077-1444/14/9/1146).
 697. [Grégoire Espesset, A case study on the evolution of Chinese religious symbols from talismanic paraphernalia to Taoist liturgy](https://doi.org/10.1017/S0041977X15000439).
+
+698. [Terry F. Kleeman, Celestial Masters: History and Ritual in Early Daoist Communities](https://www.jstor.org/stable/j.ctt1dnn954).
+699. [Livia Kohn, estudio de la ordenación taoísta, Acta Orientalia](https://real.mtak.hu/46611/1/aorient.56.2003.2-4.19.pdf).

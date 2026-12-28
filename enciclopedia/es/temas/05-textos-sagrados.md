@@ -1742,6 +1742,10 @@ Los siete preceptos de [[kurozumikyo|Kurozumikyō]], los waka y la correspondenc
 
 El corpus de [[lingbao|Lingbao]] incorpora materiales relacionados con Wufu xu y una redacción temprana del Duren jing. Lu Xiujing catalogó sus escrituras en 437 y presentó el catálogo de las Tres Cavernas en 471; Dongxuan corresponde a Lingbao. [751, 752, 753, 754]
 
+### Textos de autoridad y registros de los Maestros Celestiales
+
+El comentario Xiang’er al Daode jing, los documentos de ordenación y el corpus Zhengyi fawen permiten estudiar prácticas comunitarias diferentes de los tratados filosóficos. Deben distinguirse las capas de transmisión y las fechas de los manuscritos del origen atribuido a la escuela. [755, 756, 757]
+
 ## Fuentes
 
 - UNESCO. [Tradition of Vedic chanting](https://ich.unesco.org/en/RL/vedic-chanting-00062).
@@ -2595,3 +2599,7 @@ El corpus de [[lingbao|Lingbao]] incorpora materiales relacionados con Wufu xu y
 752. [What Do the Lingbao Celestial Scripts Tell Us about Some Fundamental Characteristics of Daoism?, Religions](https://www.mdpi.com/2077-1444/14/9/1146).
 753. [Duren jing, registro de investigación y testimonio manuscrito P. 2606](https://zenodo.org/records/12573344).
 754. [Fabrizio Pregadio, Daoist Canon, Oxford Bibliographies](https://fabriziopregadio.com/files/PREGADIO_Daoist_Canon_Biblio.pdf).
+
+755. [Stephen Bokenkamp, Early Daoist Scriptures](https://www.ucpress.edu/books/early-daoist-scriptures/paper).
+756. [British Library, International Dunhuang Programme, manuscrito Or.8210/S.6825](https://idp.bl.uk/collection/90F6D11F2D374603BF653F51ED4ABEF7/).
+757. [Kristofer Schipper y Franciscus Verellen, The Taoist Canon](https://press.uchicago.edu/ucp/books/book/chicago/T/bo3533948.html).
