@@ -211,6 +211,10 @@ Los [[china-neo|cultos neolíticos de China]] abarcan Jiahu, Yangshao, Hongshan,
 
 La [[china-pop|religión tradicional china]] conserva prácticas ancestrales y repertorios locales de épocas diferentes; no constituye una única religión institucional derivada linealmente de Zhou. Los modelos del Cielo, la tierra y el mundo subterráneo se estudian en contextos históricos específicos. [27, 28, 29]
 
+### Confucianismo y formación de la tradición ru
+
+[[confucianismo|Confucianismo]] se forma en el horizonte tardío de Zhou; Mencio y Xunzi desarrollan modelos diferentes de formación moral. El estudio y la transmisión ritual no suponen una derivación institucional de la religión Zhou. [30, 31, 32]
+
 ## Fuentes
 
 1. Smithsonian Institution, Human Origins Program. [Burial](https://humanorigins.si.edu/evidence/behavior/burial).
@@ -246,3 +250,7 @@ La [[china-pop|religión tradicional china]] conserva prácticas ancestrales y r
 27. [Columbia University, Living in the Chinese Cosmos](https://afe.easia.columbia.edu/cosmos/bgov/intro.htm).
 28. [Columbia University, The Heavenly Domain](https://afe.easia.columbia.edu/cosmos/prb/heavenly.htm).
 29. [Columbia University, The Ten Magistrates of the Underworld Realm](https://afe.easia.columbia.edu/cosmos/prb/underworld.htm).
+
+30. [Stanford Encyclopedia of Philosophy: Confucius](https://plato.stanford.edu/entries/confucius/).
+31. [Stanford Encyclopedia of Philosophy: Mencius](https://plato.stanford.edu/entries/mencius/).
+32. [Stanford Encyclopedia of Philosophy: Xunzi](https://plato.stanford.edu/entries/xunzi/).

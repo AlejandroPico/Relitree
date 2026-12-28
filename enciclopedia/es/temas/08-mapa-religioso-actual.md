@@ -1586,6 +1586,10 @@ Los [[china-neo|cultos neolíticos de China]] corresponden a complejos arqueoló
 
 En [[china-pop|religión tradicional china]] la visita a tumbas (aproximadamente 75 % de los adultos, CGSS 2018), el uso de incienso (26 %, CFPS 2016) y la atención a fechas propicias (62 %, CGSS 2018) son preguntas distintas, no un censo de fieles. [661, 662, 663]
 
+### Confucianismo e identificación
+
+El alcance cultural de [[confucianismo|Confucianismo]] no equivale al número de personas que declaran una afiliación religiosa; las encuestas distinguen identificación, creencias y prácticas. [664]
+
 ## Fuentes
 
 - Conrad Hackett y colaboradores. [How the Global Religious Landscape Changed From 2010 to 2020](https://www.pewresearch.org/religion/2025/06/09/how-the-global-religious-landscape-changed-from-2010-to-2020/). Pew Research Center, 2025.
@@ -2316,3 +2320,5 @@ En [[china-pop|religión tradicional china]] la visita a tumbas (aproximadamente
 661. [Pew Research Center, Measuring Religion in China (2023)](https://www.pewresearch.org/religion/2023/08/30/measuring-religion-in-china/).
 662. [Pew Research Center, Confucianism, Taoism and Chinese Folk Religions (2023)](https://www.pewresearch.org/religion/2023/08/30/confucianism-taoism-and-chinese-folk-religions/).
 663. [Pew Research Center, Is China a religious country or not? (2023)](https://www.pewresearch.org/short-reads/2023/08/30/is-china-a-religious-country-or-not-its-a-tricky-question-to-answer/).
+
+664. [Pew Research Center: Confucianism, Taoism and Chinese Folk Religions](https://www.pewresearch.org/religion/2023/08/30/confucianism-taoism-and-chinese-folk-religions/).

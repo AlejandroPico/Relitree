@@ -130,7 +130,9 @@ Antes de retomar una fase, consultar el reparto y las casillas de `enciclopedia/
 
 ### Punto de relevo
 
-**Relevo actual (1.8.149).** E48 cerrada (7/7) y E49 cerrada (12/12). E50 iniciada (5/12). Siguiente: Confucianismo (E50.6, confucianismo).
+**Relevo actual (1.8.150).** E48 cerrada (7/7) y E49 cerrada (12/12). E50 iniciada (6/12). Siguiente: Daejongismo (E50.7, daejongismo).
+
+Relitree 1.8.150. E50.6 completa Confucianismo (10.073 palabras de cuerpo, 32 figuras —29 esquemas originales y 3 reproducciones acreditadas reutilizadas— y 21 referencias numeradas). Confucio, Mencio y Xunzi, clásicos, virtudes, autocultivo, ritual familiar y estatal, institucionalización imperial, Zhu Xi, Wang Yangming, Qufu, academias coreanas, Vietnam y otras recepciones, modernidad y medición. Conserva el fundamento E49. Se sustituye la derivación desde Zhou por influencia documentada, conservando el intervalo convencional y la clasificación filosófica comparativa. Revisión acumulativa de E01 (04–10). E50: seis de doce fichas completas. Siguiente: Daejongismo (E50.7, daejongismo).
 
 Relitree 1.8.149. E50.5 completa Religión tradicional china (10.331 palabras de cuerpo, 31 figuras —24 esquemas originales y 7 reproducciones acreditadas reutilizadas— y 35 referencias numeradas). Identificación, antecedentes, cosmología, deidades, templos, especialistas, memoria familiar, baojuan, calendario, fiestas, simbología, política religiosa y medición comparada. Conserva los tres fundamentos E49; se convierte la derivación desde Zhou en antecedente/influencia documentada y se mantiene el intervalo convencional. Revisión acumulativa de E01 (04–10). E50: cinco de doce fichas completas. Siguiente: Confucianismo (E50.6, confucianismo).
 

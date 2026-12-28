@@ -1541,6 +1541,10 @@ En [[china-neo|Taosi]], la interpretación de una plataforma de tierra apisonada
 
 La [[china-pop|religión tradicional china]] comprende la Fiesta de Primavera (primer día del primer mes lunar), Qingming (término solar), Duanwu (5/5 lunar) y otras celebraciones, con diferencias territoriales. La UNESCO inscribió la Fiesta de Primavera en 2024. [590, 591, 592]
 
+### Ritos de memoria y estudio confucianos
+
+Las conmemoraciones de Confucio, los ritos de las academias y las prácticas de memoria familiar presentan variación local e histórica. Véase [[confucianismo|Confucianismo]]. [593, 594, 595]
+
 ## Fuentes
 
 - U.S. Naval Observatory. [Introduction to Calendars](https://aa.usno.navy.mil/faq/calendars).
@@ -2205,3 +2209,7 @@ La [[china-pop|religión tradicional china]] comprende la Fiesta de Primavera (p
 590. [UNESCO, The Twenty-Four Solar Terms (2016)](https://ich.unesco.org/en/RL/twenty-four-solar-terms-knowledge-in-china-of-time-and-practices-developed-through-observation-of-the-suns-annual-motion-00647).
 591. [UNESCO, Spring festival, social practices of the Chinese people in celebration of traditional new year (2024)](https://ich.unesco.org/en/RL/spring-festival-social-practices-of-the-chinese-people-in-celebration-of-the-traditional-new-year-02126).
 592. [UNESCO, Dragon Boat festival (2009)](https://ich.unesco.org/en/RL/the-dragon-boat-festival-00225).
+
+593. [UNESCO Archives: documental sobre Qufu](https://www.unesco.org/archives/multimedia/document-2232).
+594. [Taipei Fine Arts Museum: ritos confucianos](https://english.tfam.gov.taipei/News_Content.aspx?n=C70A8C69F16C23CF&s=8BB095D029D66826&sms=DFFA119D1FD5602C).
+595. [UNESCO: Seowon, academias neoconfucianas coreanas](https://whc.unesco.org/en/list/1498/).

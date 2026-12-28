@@ -1714,6 +1714,10 @@ En [[china-neo|Jiahu]], conchas de tortuga con signos incisos del séptimo milen
 
 Los [[china-pop|cultos populares chinos]] no poseen un canon unificado. Los baojuan transmiten narraciones, enseñanzas y rituales de distintas comunidades; los clásicos, textos taoístas y budistas conservan tradiciones propias. [731, 732]
 
+### Cinco Clásicos y Cuatro Libros
+
+En el confucianismo se distinguen los conjuntos clásicos, las Analectas y el programa de los Cuatro Libros sistematizado por Zhu Xi. Su formación y comentario tienen una historia propia; véase [[confucianismo|Confucianismo]]. [733, 734, 735]
+
 ## Fuentes
 
 - UNESCO. [Tradition of Vedic chanting](https://ich.unesco.org/en/RL/vedic-chanting-00062).
@@ -2538,3 +2542,7 @@ Los [[china-pop|cultos populares chinos]] no poseen un canon unificado. Los baoj
 
 731. [Precious Volumes: An Introduction to Chinese Sectarian Scriptures from the Sixteenth and Seventeenth Centuries](https://www.jstor.org/stable/j.ctt1dnnbj9).
 732. [A Tale of Wonders in Performance: The Precious Scroll of Wang Hua in the Storytelling Tradition of Changshu, Jiangsu, China, Religions (2023)](https://www.mdpi.com/2077-1444/14/5/670).
+
+733. [Analectas (Chinese Text Project)](https://ctext.org/analects).
+734. [Early China: nuevos manuscritos y formación de las Analectas](https://www.cambridge.org/core/journals/early-china/article/new-manuscript-evidence-on-the-formation-of-the-analects-the-warring-states-anhui-university-zhongni-said-and-the-wangjiazui-kongzi-said/08F1860CBCFD361F58B2034439A71526).
+735. [Stanford Encyclopedia of Philosophy: Zhu Xi](https://plato.stanford.edu/entries/zhu-xi/).

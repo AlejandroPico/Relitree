@@ -1893,6 +1893,10 @@ Qigong designa un conjunto diverso de prácticas de movimiento, respiración y a
 
 **Minjian xinyang:** creencias populares. **Shen:** ser o potencia espiritual; **gui:** espíritu (según contexto); **jiaobei / shengbei:** piezas de consulta ritual en algunos templos; **baojuan:** volúmenes o rollos preciosos. Véase [[china-pop|Religión tradicional china]]. [793, 794, 795, 796]
 
+### Conceptos de ética confuciana
+
+Ren (humanidad), yi (rectitud), li (rito), zhi (sabiduría) y xin (fiabilidad) deben leerse en su contexto. Tian, junzi y xiao remiten a debates y prácticas expuestos en [[confucianismo|Confucianismo]]. [797, 798, 799]
+
 ## Fuentes
 
 - Relitree. [Guía para agentes y colaboradores](https://github.com/AlejandroPico/Relitree/blob/main/agentes.md).
@@ -2791,3 +2795,7 @@ Qigong designa un conjunto diverso de prácticas de movimiento, respiración y a
 794. [Sincerity, Reverent Offering, and Reciprocity in Chinese Folk Religion: A Case Study of Qinglong Temple in the Chaozhou Region, Religions (2026)](https://www.mdpi.com/2077-1444/17/3/325).
 795. [Precious Volumes: An Introduction to Chinese Sectarian Scriptures from the Sixteenth and Seventeenth Centuries](https://www.jstor.org/stable/j.ctt1dnnbj9).
 796. [A Tale of Wonders in Performance: The Precious Scroll of Wang Hua in the Storytelling Tradition of Changshu, Jiangsu, China, Religions (2023)](https://www.mdpi.com/2077-1444/14/5/670).
+
+797. [Stanford Encyclopedia of Philosophy: Confucius](https://plato.stanford.edu/entries/confucius/).
+798. [Stanford Encyclopedia of Philosophy: Mencius](https://plato.stanford.edu/entries/mencius/).
+799. [Stanford Encyclopedia of Philosophy: Xunzi](https://plato.stanford.edu/entries/xunzi/).

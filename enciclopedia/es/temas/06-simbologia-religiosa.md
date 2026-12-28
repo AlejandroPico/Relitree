@@ -1618,6 +1618,10 @@ Los [[china-neo|cultos neolíticos de China]] incluyen los motivos de rostro y p
 
 En [[china-pop|religión tradicional china]], los motivos del Emperador de Jade, Mazu, los dioses de la puerta, Wenchang y Fu-Lu-Shou responden a repertorios diferentes. No existe un emblema oficial universal. [674, 675, 676, 677]
 
+### Espacios y objetos confucianos
+
+En [[confucianismo|Confucianismo]] los templos, las tablillas y objetos de ofrenda remiten a contextos ceremoniales específicos; no hay un emblema universal que identifique todas sus expresiones. [678, 679]
+
 ## Fuentes
 
 - The Metropolitan Museum of Art. [The Art of South and Southeast Asia: A Resource for Educators](https://resources.metmuseum.org/resources/metpublications/pdf/The_Art_of_South_and_Southeast_Asia_A_Resource_for_Educators.pdf). Apartados de iconografía budista.
@@ -2384,3 +2388,6 @@ En [[china-pop|religión tradicional china]], los motivos del Emperador de Jade,
 675. [UNESCO, Mazu belief and customs (2009)](https://ich.unesco.org/en/RL/mazu-belief-and-customs-00227).
 676. [Art Institute of Chicago, The Three Star Gods](https://archive.artic.edu/taoism/renaissance/g92.php).
 677. [Metropolitan Museum of Art, Wenchang, Stellar God of Literature (65.86.125)](https://www.metmuseum.org/art/collection/search/39639).
+
+678. [Patricia Ebrey: Chu Hsi's Family Rituals](https://press.princeton.edu/books/paperback/9780691605289/chu-hsis-family-rituals).
+679. [UNESCO: templo, cementerio y residencia de Confucio en Qufu](https://whc.unesco.org/en/list/704).

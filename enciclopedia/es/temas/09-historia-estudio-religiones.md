@@ -1813,6 +1813,10 @@ En el estudio de los [[china-neo|cultos neolíticos de China]], los instrumentos
 
 La [[china-pop|religión tradicional china]] se estudia mediante fuentes de culto comunitario, parentesco, asociaciones y política religiosa. Los cambios modernos de reconocimiento y regulación no permiten concluir que toda práctica local haya desaparecido o se mantenga idéntica. [853, 854, 855, 856]
 
+### Confucianismo como categoría histórica
+
+La institucionalización imperial y los exámenes se distinguen de la formación de una comunidad confesional. Véase [[confucianismo|Confucianismo]] y las variaciones de recepción asiática. [857, 858, 859]
+
 ## Fuentes
 
 - Talal Asad. [Genealogies of Religion](https://www.press.jhu.edu/books/title/1644/genealogies-religion). Johns Hopkins University Press, 1993.
@@ -2776,3 +2780,7 @@ La [[china-pop|religión tradicional china]] se estudia mediante fuentes de cult
 854. [Religious Festivities, Communal Rivalry, and Restructuring of Authority Relations in Rural Chaozhou, Southeast China, Journal of Asian Studies](https://www.cambridge.org/core/journals/journal-of-asian-studies/article/abs/religious-festivities-communal-rivalry-and-restructuring-of-authority-relations-in-rural-chaozhou-southeast-china/9C155DDFBCECEB84C6710DFCAC2CC56A).
 855. [Vincent Goossaert y David A. Palmer, The Religious Question in Modern China, University of Chicago Press](https://press.uchicago.edu/ucp/books/book/chicago/R/bo10327095.html).
 856. [Pew Research Center, Government Policy Toward Religion in the People's Republic of China: A Brief History (2023)](https://www.pewresearch.org/religion/2023/08/30/government-policy-toward-religion-in-the-peoples-republic-of-china-a-brief-history/).
+
+857. [Columbia University: exámenes y clásicos](https://afe.easia.columbia.edu/cosmos/irc/classics.htm).
+858. [UNESCO: Seowon, academias neoconfucianas coreanas](https://whc.unesco.org/en/list/1498/).
+859. [Columbia University: reformas y abolición de exámenes](https://afe.easia.columbia.edu/qing/downloads/ideas.pdf).

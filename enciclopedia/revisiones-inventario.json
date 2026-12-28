@@ -124,5 +124,11 @@
     "motivo": "La religiosidad popular china es un campo plural de prácticas familiares, templos y cultos regionales, no una institución derivada linealmente de Zhou. Se conserva Zhou como antecedente e influencia histórica, junto con las tres enseñanzas.",
     "fuente": "https://afe.easia.columbia.edu/cosmos/bgov/intro.htm",
     "base": "e1222facb33f4dfed65b00e63da0ca86e93bba93"
+  },
+  {
+    "clave": "relacion:derivacion:zhou:confucianismo:principal",
+    "motivo": "Los estudios confucianos se desarrollaron en el horizonte histórico y ritual de Zhou, pero no se documenta una separación institucional de la religión Zhou; se conserva el vínculo como influencia.",
+    "fuente": "https://plato.stanford.edu/entries/confucius/",
+    "base": "69efa72015c85499d0554c74d8f7b02967d5fc06"
   }
 ]

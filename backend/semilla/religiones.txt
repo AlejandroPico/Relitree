@@ -207,7 +207,7 @@ meditacion-t|Meditación Trascendental|asm|1955||nmr|1|advaita||Técnica de medi
 china-neo|Cultos neolíticos de China|aso|-7000|-1600|ant|4|||Complejos neolíticos de Asia oriental (Jiahu, Yangshao, Hongshan, Liangzhu y otros): evidencias funerarias, jades, cerámica, signos y arquitectura ceremonial; creencias específicas no verificables en su totalidad.
 shang|Religión Shang|aso|-1600|-1046|ant|3|china-neo||Adivinación con huesos oraculares, sacrificios a los antepasados reales y al dios supremo Di.
 zhou|Religión Zhou|aso|-1046|-256|ant|3|shang||Culto al Cielo y doctrina del Mandato Celestial, que legitima o depone a los gobernantes.
-confucianismo|Confucianismo|aso|-500||fil|4|zhou||Enseñanza de Confucio: humanidad, piedad filial y rito como base del orden social.
+confucianismo|Confucianismo|aso|-500||fil|4||zhou|Tradición ética, filosófica, ritual y político-cultural formada a partir de Confucio y desarrollada por corrientes diversas en Asia oriental.
 mohismo|Mohismo|aso|-450|-200|fil|1|zhou||Escuela de Mozi que predicaba el amor universal y la voluntad del Cielo.
 taoismo|Taoísmo|aso|-400||pan|4|zhou||Tradición del Dao De Jing y el Zhuangzi: seguir el curso natural del Tao; más tarde religión con panteón y alquimia.
 china-pop|Religión tradicional china|aso|-200||pol|4||zhou,taoismo,confucianismo,budismo-chino|Conjunto abierto de prácticas rituales familiares y comunitarias, cultos locales y deidades; influencias de Zhou, taoísmo, confucianismo y budismo chino; sin una iglesia ni censo únicos.

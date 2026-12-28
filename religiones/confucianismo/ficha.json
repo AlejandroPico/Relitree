@@ -5,13 +5,10 @@
   "fin": null,
   "tipo": "fil",
   "importancia": 4,
-  "padres": [
-    {
-      "id": "zhou",
-      "relacion": "derivacion"
-    }
+  "padres": [],
+  "influencias": [
+    "zhou"
   ],
-  "influencias": [],
   "icono": {
     "archivo": "icono.svg",
     "fuente": "https://commons.wikimedia.org/wiki/File:Old_ru_character_(Confucianism).svg",
