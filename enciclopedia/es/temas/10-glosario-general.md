@@ -1949,6 +1949,10 @@ Renovación filosófica contemporánea de las tradiciones confucianas. No confun
 
 Bankyō dōkon expresa la doctrina de Ōmoto de que las religiones comparten una raíz divina. Tatekae y tatenaoshi se refieren a la transformación y reconstrucción del mundo. [836, 837, 838]
 
+### Quanzhen, Longmen y neidan
+
+Quanzhen (Perfección Completa) es una escuela monástica taoísta; Longmen (Puerta del Dragón) es uno de sus linajes; neidan designa la alquimia interior. Qingjing se refiere a claridad y quietud. [839, 840, 841, 842]
+
 ## Fuentes
 
 - Relitree. [Guía para agentes y colaboradores](https://github.com/AlejandroPico/Relitree/blob/main/agentes.md).
@@ -2903,3 +2907,8 @@ Bankyō dōkon expresa la doctrina de Ōmoto de que las religiones comparten una
 836. [Teachings and Scriptures, Ōmoto](https://oomoto.or.jp/wp/english/teachings-and-scriptures/).
 837. [The Early Years 3, Bankyo Dokon, Ōmoto](https://oomoto.or.jp/wp/english/books/bankyo-dokon/the-early-years-3/).
 838. [Tools of Cooperation: Joint Worship](https://oomoto.or.jp/wp/english/books/bankyo-dokon/tools-of-cooperation-joint-worship/).
+
+839. [Religious Daoism, Stanford Encyclopedia of Philosophy](https://plato.stanford.edu/entries/daoism-religion/).
+840. [Fabrizio Pregadio (trad.), Fifteen Essays to Establish the Teaching: A Founding Text of Complete Reality Taoism](https://www.goldenelixir.com/press/trl_07_wang_chongyang.html).
+841. [Fabrizio Pregadio, Introduction to Taoist Alchemy: Internal Alchemy (Neidan)](https://goldenelixir.com/jindan/jindan_intro_3.html).
+842. [Vincent Goossaert, Quanzhen (Complete Reality), The Encyclopedia of Taoism](https://www.goldenelixir.com/publications/eot_quanzhen.html).

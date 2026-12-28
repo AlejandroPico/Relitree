@@ -1642,6 +1642,10 @@ China continental, Hong Kong, Taiwán y los intercambios internacionales constit
 
 Ayabe y Kameoka son los centros principales en Japón. Existen redes internacionales, especialmente en Brasil; la cifra institucional de 182.613 se refiere a 1997 y no se extrapola. [698, 699]
 
+### Distribución de Quanzhen
+
+Baiyun Guan en Pekín, Shaanxi y Shandong, Hong Kong y redes de transmisión constituyen ámbitos relevantes. No se equiparan los datos de clero, templos y participantes con un censo de fieles. [700, 701, 702, 703]
+
 ## Fuentes
 
 - Conrad Hackett y colaboradores. [How the Global Religious Landscape Changed From 2010 to 2020](https://www.pewresearch.org/religion/2025/06/09/how-the-global-religious-landscape-changed-from-2010-to-2020/). Pew Research Center, 2025.
@@ -2422,3 +2426,8 @@ Ayabe y Kameoka son los centros principales en Japón. Existen redes internacion
 
 698. [Spiritual Centers, Ōmoto](https://oomoto.or.jp/wp/english/spiritual-centers/).
 699. [Organization and Activities, Ōmoto](https://oomoto.or.jp/wp/english/organization-and-activities/).
+
+700. [Xun Liu y Vincent Goossaert (eds.), Quanzhen Daoists in Chinese Society and Culture, 1500–2010, University of California Press](https://www.ucpress.edu/books/quanzhen-daoists-in-chinese-society-and-culture-1500-2010/pdf).
+701. [White Cloud Temple, distrito Xicheng, Pekín, información patrimonial de la China Daoist Association](https://www.bjxch.gov.cn/xcfw/whfw/xxxq/pnidpv736416.html).
+702. [Lai Chi-Tim, Daoism in China Today, 1980–2002, The China Quarterly](https://www.cambridge.org/core/journals/china-quarterly/article/abs/daoism-in-china-today-19802002/D362C9100613EF2D696B280E0E797013).
+703. [Historic Building Appraisal: Fung Ying Seen Koon, Antiquities Advisory Board, Hong Kong](https://www.aab.gov.hk/filemanager/aab/common/historicbuilding/en/1412_Appraisal_En.pdf).

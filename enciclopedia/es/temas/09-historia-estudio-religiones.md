@@ -1869,6 +1869,10 @@ La periodización que lo considera una tercera etapa y la declaración de 1958 a
 
 Las represiones de 1921 y 1935, la expansión mediante la prensa y la reorganización de posguerra ilustran el impacto de la política y los medios sobre el movimiento. [902, 903, 904]
 
+### Evolución institucional de Quanzhen
+
+La misión de Qiu Chuji en 1222, las controversias Yuan y la renovación de Longmen bajo Wang Changyue documentan transformaciones en la orden y sus linajes. [905, 906, 907, 908]
+
 ## Fuentes
 
 - Talal Asad. [Genealogies of Religion](https://www.press.jhu.edu/books/title/1644/genealogies-religion). Johns Hopkins University Press, 1993.
@@ -2894,3 +2898,8 @@ Las represiones de 1921 y 1935, la expansión mediante la prensa y la reorganiza
 902. [Ōmoto, Encyclopedia of Shinto, Kokugakuin University](https://d-museum.kokugakuin.ac.jp/eos/detail/?id=9889).
 903. [Nancy K. Stalker, Prophet Motive: Deguchi Onisaburō, Oomoto, and the Rise of New Religions in Imperial Japan, University of Hawaiʻi Press](https://uhpress.hawaii.edu/title/prophet-motive-deguchi-onisaburo-oomoto-and-the-rise-of-new-religions-in-imperial-japan/).
 904. [The First and Second Oomoto Incidents, historia institucional](https://oomoto.or.jp/wp/english/history-of-oomoto/the-first-and-second-oomoto-incidents/).
+
+905. [Xun Liu y Vincent Goossaert (eds.), Quanzhen Daoists in Chinese Society and Culture, 1500–2010, introducción](https://ieas.directfrompublisher.com/sites/ieas.directfrompublisher.com/files/previews/CRM70%20Quanzhen%20Daoists_excerpt.pdf).
+906. [Reburials of Eminent Masters: The Construction of Quanzhen Daoist Lineages in North China under Mongol Rule, Journal of Chinese History](https://www.cambridge.org/core/journals/journal-of-chinese-history/article/reburials-of-eminent-masters-the-construction-of-quanzhen-daoist-lineages-in-north-china-under-mongol-rule/E0938557DAC8FFB9792BD35F1D8CAD3B).
+907. [Ch’ang Ch’un's Travels, Silk Road texts, University of Washington](https://depts.washington.edu/silkroad/texts/changchun.html).
+908. [Monica Esposito, Longmen Taoism in Qing China: Doctrinal Ideal and Local Reality](https://www.tandfonline.com/doi/abs/10.1179/073776901804774604).

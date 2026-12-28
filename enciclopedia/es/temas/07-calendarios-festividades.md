@@ -1597,6 +1597,10 @@ No tiene un calendario litúrgico unificado. El estudio y la actividad cultural 
 
 Setsubun conmemora las revelaciones de 1892; hay festivales estacionales en Ayabe y Kameoka, ceremonias mensuales y actos de memoria. [630, 631, 632]
 
+### Calendario de Quanzhen
+
+Las recitaciones matutinas y vespertinas, conmemoraciones de divinidades y maestros y ritos públicos varían de acuerdo con los centros y tradiciones locales. [633, 634, 635]
+
 ## Fuentes
 
 - U.S. Naval Observatory. [Introduction to Calendars](https://aa.usno.navy.mil/faq/calendars).
@@ -2315,3 +2319,7 @@ Setsubun conmemora las revelaciones de 1892; hay festivales estacionales en Ayab
 630. [Spiritual Centers, Ōmoto](https://oomoto.or.jp/wp/english/spiritual-centers/).
 631. [Organization and Activities, Ōmoto](https://oomoto.or.jp/wp/english/organization-and-activities/).
 632. [Oomoto's Setsubun Festival, documento institucional](https://www.oomoto.or.jp/English/enArkivo/setubun.html).
+
+633. [Lai Chi Tim (trad.), Daoist Liturgy of the Most High for Daily Recitation, CUHK Press](https://cup.cuhk.edu.hk/CUPBooks/DaoistLiturgyoftheMostHighforDailyRecitation).
+634. [Features of Quanzhen Temples Taoist Ritual Music, Hong Kong Memory](https://www.hkmemory.hk/en/collections-ichhk-taoist_music-features_music.html).
+635. [Historical Background of Quanzhen Temples Taoist Ritual Music, Hong Kong Memory](https://www.hkmemory.hk/en/collections-ichhk-taoist_music-music.html).

@@ -4,6 +4,8 @@ El registro de entregas recoge el trabajo incorporado. Las fases pendientes deta
 
 ## Registro de entregas
 
+- [x] Relitree 1.8.164. E51.8: Escuela Quanzhen ampliada a 10.080 palabras de cuerpo, 48 diagramas originales y 29 fuentes. Documenta el círculo de Wang Chongyang, la expansión de época Jin-Yuan, Longmen y la disciplina, la alquimia interior, la liturgia y la diversidad institucional; actualiza siete dosieres transversales.
+
 - [x] Relitree 1.8.163. E51.7: Ōmoto ampliada a 10.119 palabras de cuerpo, 47 diagramas originales y 31 fuentes. Documenta Nao y Onisaburō, las dos represiones, las escrituras y doctrina, el calendario y el universalismo; actualiza siete dosieres transversales.
 
 - [x] Relitree 1.8.162. E51.6: Nuevo confucianismo ampliado a 10.069 palabras de cuerpo, 44 diagramas originales y 27 fuentes. Distingue la renovación filosófica moderna de la tradición Song-Ming, desarrolla sus autores, manifiesto de 1958 y debates contemporáneos; actualiza los siete dosieres transversales.

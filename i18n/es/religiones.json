@@ -1200,8 +1200,8 @@
  },
  "quanzhen": {
   "nombre": "Escuela Quanzhen",
-  "alias": [],
-  "resumen": "Taoísmo monástico de la Perfección Completa, centrado en la alquimia interior."
+  "alias": ["Quanzhen","Quanzhen dao","Perfección Completa","Realidad Completa","Ch’üan-chen"],
+  "resumen": "Escuela y orden monástica taoísta iniciada por Wang Chongyang en el siglo XII (predicación en Shandong, 1167); destaca por el cultivo de la naturaleza, la alquimia interior, los Siete Perfectos y el linaje Longmen."
  },
  "rabinico": {
   "nombre": "Judaísmo rabínico",

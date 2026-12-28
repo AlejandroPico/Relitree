@@ -130,7 +130,9 @@ Antes de retomar una fase, consultar el reparto y las casillas de `enciclopedia/
 
 ### Punto de relevo
 
-**Relevo actual (1.8.163).** E48 cerrada (7/7), E49 cerrada (12/12) y E50 cerrada (12/12). E51 iniciada (7/12). Siguiente: Escuela Quanzhen (E51.8, quanzhen).
+**Relevo actual (1.8.164).** E48 cerrada (7/7), E49 cerrada (12/12) y E50 cerrada (12/12). E51 iniciada (8/12). Siguiente: Enseñanza de las Tres en Una (E51.9, sanyi).
+
+Relitree 1.8.164. E51.8: Escuela Quanzhen ampliada a 10.080 palabras de cuerpo, 48 diagramas originales y 29 fuentes. Documenta el círculo de Wang Chongyang, la expansión de época Jin-Yuan, Longmen y la disciplina, la alquimia interior, la liturgia y la diversidad institucional; actualiza siete dosieres transversales.
 
 Relitree 1.8.163. E51.7: Ōmoto ampliada a 10.119 palabras de cuerpo, 47 diagramas originales y 31 fuentes. Documenta Nao y Onisaburō, las dos represiones, las escrituras y doctrina, el calendario y el universalismo; actualiza siete dosieres transversales.
 

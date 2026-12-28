@@ -1674,6 +1674,10 @@ La escritura, los clásicos y la actividad educativa evocan la continuidad de la
 
 Las artes tradicionales japonesas adquieren un sentido religioso en Ōmoto; sus cuencos yōwan, caligrafía y poesía documentan la orientación creativa. El vínculo sintoísta no implica identidad con toda la iconografía de los santuarios. [712, 713, 714]
 
+### Simbología de Quanzhen
+
+Los Cinco Patriarcas, Siete Perfectos, el elixir dorado y las figuras taoístas del culto expresan genealogías y cultivo. El elixir pertenece a un lenguaje religioso alquímico, no a una sustancia fisiológica demostrada. [715, 716, 717, 718]
+
 ## Fuentes
 
 - The Metropolitan Museum of Art. [The Art of South and Southeast Asia: A Resource for Educators](https://resources.metmuseum.org/resources/metpublications/pdf/The_Art_of_South_and_Southeast_Asia_A_Resource_for_Educators.pdf). Apartados de iconografía budista.
@@ -2491,3 +2495,8 @@ Las artes tradicionales japonesas adquieren un sentido religioso en Ōmoto; sus 
 712. [Tools of Cooperation: The Arts, Ōmoto](https://oomoto.or.jp/wp/english/books/bankyo-dokon/tools-of-cooperation-the-arts/).
 713. [Frequently Asked Questions About Oomoto, artes y actividades](https://www.oomoto.or.jp/English/enFaq/indexfaq.html).
 714. [Postwar Renaissance, Bankyo Dokon](https://oomoto.or.jp/wp/english/books/bankyo-dokon/postwar-renaissance/).
+
+715. [Fabrizio Pregadio (trad.), Fifteen Essays to Establish the Teaching: A Founding Text of Complete Reality Taoism](https://www.goldenelixir.com/press/trl_07_wang_chongyang.html).
+716. [Reburials of Eminent Masters: The Construction of Quanzhen Daoist Lineages in North China under Mongol Rule, Journal of Chinese History](https://www.cambridge.org/core/journals/journal-of-chinese-history/article/reburials-of-eminent-masters-the-construction-of-quanzhen-daoist-lineages-in-north-china-under-mongol-rule/E0938557DAC8FFB9792BD35F1D8CAD3B).
+717. [Fabrizio Pregadio, Introduction to Taoist Alchemy: Internal Alchemy (Neidan)](https://goldenelixir.com/jindan/jindan_intro_3.html).
+718. [White Cloud Temple, distrito Xicheng, Pekín, información patrimonial de la China Daoist Association](https://www.bjxch.gov.cn/xcfw/whfw/xxxq/pnidpv736416.html).

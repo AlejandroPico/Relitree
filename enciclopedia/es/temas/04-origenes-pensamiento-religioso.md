@@ -267,6 +267,10 @@ La corriente moderna, iniciada de forma orientativa en 1921, reelaboró concepto
 
 Ōmoto surgió de las revelaciones atribuidas a Nao Deguchi en 1892. La colaboración de Onisaburō y los contactos iniciales con Konkōkyō contribuyeron a una identidad propia de contexto sintoísta. Véase [[omoto|Ōmoto]]. [68, 69, 70]
 
+### Quanzhen y el taoísmo medieval
+
+Originada en el círculo de Wang Chongyang y su misión en Shandong en 1167, Quanzhen evolucionó hacia una amplia orden monástica; sus asociaciones iniciales hacían referencia a las tres enseñanzas. Véase [[quanzhen|Escuela Quanzhen]]. [71, 72, 73]
+
 ## Fuentes
 
 1. Smithsonian Institution, Human Origins Program. [Burial](https://humanorigins.si.edu/evidence/behavior/burial).
@@ -357,3 +361,7 @@ La corriente moderna, iniciada de forma orientativa en 1921, reelaboró concepto
 68. [Ōmoto, Encyclopedia of Shinto, Kokugakuin University](https://d-museum.kokugakuin.ac.jp/eos/detail/?id=9889).
 69. [Nancy K. Stalker, Prophet Motive: Deguchi Onisaburō, Oomoto, and the Rise of New Religions in Imperial Japan, University of Hawaiʻi Press](https://uhpress.hawaii.edu/title/prophet-motive-deguchi-onisaburo-oomoto-and-the-rise-of-new-religions-in-imperial-japan/).
 70. [Deguchi Nao, Encyclopedia of Shinto, Kokugakuin University](https://d-museum.kokugakuin.ac.jp/eos/detail/?id=9586).
+
+71. [Religious Daoism, Stanford Encyclopedia of Philosophy](https://plato.stanford.edu/entries/daoism-religion/).
+72. [Louis Komjathy, Cultivating Perfection: Mysticism and Self-transformation in Early Quanzhen Daoism, Brill](https://www.degruyterbrill.com/document/isbn/9789047421733/html).
+73. [Xun Liu y Vincent Goossaert (eds.), Quanzhen Daoists in Chinese Society and Culture, 1500–2010, introducción](https://ieas.directfrompublisher.com/sites/ieas.directfrompublisher.com/files/previews/CRM70%20Quanzhen%20Daoists_excerpt.pdf).

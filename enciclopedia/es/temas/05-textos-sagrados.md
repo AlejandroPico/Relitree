@@ -1770,6 +1770,10 @@ El tratado de Xiong Shili, los trabajos de Mou Zongsan y la declaración conjunt
 
 Ofudesaki designa las transcripciones originales de Nao, editadas en el Ōmoto Shin’yū. El Reikai Monogatari de Onisaburō constituye el otro gran corpus reconocido. [772, 773, 774]
 
+### Textos de Quanzhen
+
+Las colecciones poéticas, genealogías, liturgias y los quince discursos atribuidos a Wang Chongyang permiten estudiar el sistema. La autoría de este último texto es discutida; sus escritos forman parte del patrimonio del Daozang. [775, 776, 777]
+
 ## Fuentes
 
 - UNESCO. [Tradition of Vedic chanting](https://ich.unesco.org/en/RL/vedic-chanting-00062).
@@ -2650,3 +2654,7 @@ Ofudesaki designa las transcripciones originales de Nao, editadas en el Ōmoto S
 772. [Frequently Asked Questions about Oomoto](https://oomoto.or.jp/wp/english/faq/).
 773. [Teachings and Scriptures, Ōmoto](https://oomoto.or.jp/wp/english/teachings-and-scriptures/).
 774. [The Early Years 3, Bankyo Dokon, Ōmoto](https://oomoto.or.jp/wp/english/books/bankyo-dokon/the-early-years-3/).
+
+775. [Louis Komjathy, The Way of Complete Perfection: A Quanzhen Daoist Anthology](https://www.jstor.org/stable/jj.18254939).
+776. [Fabrizio Pregadio, Daoist Canon, Oxford Bibliographies](https://academic.oup.com/reference/62338/reference-article-abstract/571462111).
+777. [Louis Komjathy, Catalogue of Daoist Collectanea, Compendia, and Encyclopedias](https://louiskomjathy.com/wp-content/uploads/2022/10/DaoistCatalogue_Komjathy.pdf).
