@@ -251,6 +251,10 @@ El [[mazu|Culto de Mazu]] surgió en el horizonte de las comunidades marítimas 
 
 El [[mohismo|Mohismo]] de Mo Di surgió en los Reinos Combatientes como proyecto filosófico, social y religioso. Sus argumentos buscaban criterios comunes de conducta, como el cuidado inclusivo, con la intención del Cielo como referencia moral. No se documenta un cisma de una institución de la religión Zhou. [58, 59, 60]
 
+### Muismo coreano: prácticas antiguas y diversidad histórica
+
+El [[muismo|Muismo coreano]] reúne tradiciones de mediación, culto a potencias y ritos locales. El marcador de 1000 a. C. es convencional y no prueba la existencia de una organización antigua. Las semejanzas con los chamanismos siberianos no acreditan derivación directa. [61, 62]
+
 ## Fuentes
 
 1. Smithsonian Institution, Human Origins Program. [Burial](https://humanorigins.si.edu/evidence/behavior/burial).
@@ -327,3 +331,6 @@ El [[mohismo|Mohismo]] de Mo Di surgió en los Reinos Combatientes como proyecto
 58. [Chris Fraser, Mohism, Stanford Encyclopedia of Philosophy](https://plato.stanford.edu/entries/mohism/).
 59. [Carine Defoort, Mohism, Oxford Bibliographies](https://doi.org/10.1093/obo/9780199920082-0092).
 60. [Chris Fraser, The Philosophy of the Mòzĭ: The First Consequentialists, Columbia University Press](https://cup.columbia.edu/book/the-philosophy-of-the-moz/9780231149273/).
+
+61. [What Is the Ancient Korean Religion?, estudio crítico de las fuentes antiguas](https://www.earticle.net/Article/A37802).
+62. [Korean Philosophy, Stanford Encyclopedia of Philosophy](https://plato.stanford.edu/archives/spr2026/entries/korean-philosophy/).

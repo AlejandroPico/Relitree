@@ -1933,6 +1933,10 @@ Tianfei: Consorte Celestial; Tianhou: Emperatriz Celestial (Tin Hau en cantonés
 
 Jian ai: cuidado inclusivo; fa: estándar o modelo; tian zhi: intención del Cielo; ming gui: esclarecer los espíritus; fei gong: rechazo de la agresión; bian: distinción y argumentación. [825, 826]
 
+### Vocabulario del Muismo coreano
+
+Musok o mugyo: tradiciones religiosas coreanas; mudang: especialista ritual; gut: repertorios ceremoniales; gangsinmu y seseummu: tipos de vocación y transmisión; bonpuri: narración de origen; musindo: pintura ritual de divinidad. [827, 828, 829, 830]
+
 ## Fuentes
 
 - Relitree. [Guía para agentes y colaboradores](https://github.com/AlejandroPico/Relitree/blob/main/agentes.md).
@@ -2871,3 +2875,8 @@ Jian ai: cuidado inclusivo; fa: estándar o modelo; tian zhi: intención del Cie
 
 825. [Chris Fraser, Mohism, Stanford Encyclopedia of Philosophy](https://plato.stanford.edu/entries/mohism/).
 826. [Chris Fraser, Mohist Canons, Stanford Encyclopedia of Philosophy](https://plato.stanford.edu/entries/mohist-canons/).
+
+827. [National Folk Museum of Korea, Mudang](https://folkency.nfm.go.kr/en/topic/detail/11957).
+828. [National Folk Museum of Korea, Shamanic Ritual](https://folkency.nfm.go.kr/en/topic/detail/1803).
+829. [National Folk Museum of Korea, Song of Origin (Bonpuri)](https://folkency.nfm.go.kr/en/topic/detail/6053).
+830. [National Folk Museum of Korea, Painting of Shamanic Deity: Guksadang](https://folkency.nfm.go.kr/en/topic/detail/1789).

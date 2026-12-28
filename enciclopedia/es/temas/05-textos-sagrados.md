@@ -1754,6 +1754,10 @@ La colección Tianfei xiansheng lu, las inscripciones de templos y los textos ta
 
 El Mozi conserva 53 de los 71 capítulos registrados antiguamente. Sus tríadas doctrinales, diálogos, cánones y escritos técnicos pertenecen a distintas capas de una antología, no a una única composición del maestro histórico. [760, 761, 762]
 
+### Muga, bonpuri y tradición oral coreana
+
+Las narraciones recitadas en los gut, entre ellas los relatos sobre la princesa Bari y los bonpuri de Jeju, transmiten el origen y las funciones de diversas divinidades. Las recopilaciones no constituyen un canon obligatorio de toda la tradición. [763, 764, 765]
+
 ## Fuentes
 
 - UNESCO. [Tradition of Vedic chanting](https://ich.unesco.org/en/RL/vedic-chanting-00062).
@@ -2618,3 +2622,7 @@ El Mozi conserva 53 de los 71 capítulos registrados antiguamente. Sus tríadas 
 760. [Carine Defoort, Mohism, Oxford Bibliographies](https://doi.org/10.1093/obo/9780199920082-0092).
 761. [Ian Johnston, The Mozi: A Complete Translation, Columbia University Press](https://cup.columbia.edu/book/the-mozi/9780231152402/).
 762. [Chris Fraser, Mohist Canons, Stanford Encyclopedia of Philosophy](https://plato.stanford.edu/entries/mohist-canons/).
+
+763. [National Folk Museum of Korea, Song of Origin (Bonpuri)](https://folkency.nfm.go.kr/en/topic/detail/6053).
+764. [Academy of Korean Studies, Culture Focus: Princess Bari](https://www.aks.ac.kr/cefia/webzine/2207/focus_eng.html).
+765. [National Folk Museum of Korea, Origin of Guardian Deity of Naju Grain Reserve](https://folkency.nfm.go.kr/en/topic/detail/5333).

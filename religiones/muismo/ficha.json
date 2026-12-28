@@ -5,12 +5,7 @@
   "fin": null,
   "tipo": "cha",
   "importancia": 2,
-  "padres": [
-    {
-      "id": "siberia",
-      "relacion": "derivacion"
-    }
-  ],
+  "padres": [],
   "influencias": [],
   "icono": {
     "archivo": "icono.svg",

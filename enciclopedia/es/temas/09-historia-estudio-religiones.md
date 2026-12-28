@@ -1853,6 +1853,10 @@ Los registros, los títulos de Tianfei y Tianhou, las hagiografías y las invest
 
 Los estudios de los textos mohistas comparan tríadas, diálogos y cánones, afectados por transmisión desigual. Los cánones muestran investigaciones de semántica, percepción, razonamiento y óptica; las reconstrucciones modernas deben distinguirse de los testimonios antiguos. [889, 890, 891, 892]
 
+### Fuentes y transformación del Muismo coreano
+
+La investigación de la religión antigua necesita distinguir evidencias arqueológicas, crónicas y etnografías modernas. Durante el siglo XX las prácticas de culto fueron reinterpretadas tanto desde discursos de superstición como de patrimonio cultural; las transformaciones no prueban su desaparición. [893, 894, 895]
+
 ## Fuentes
 
 - Talal Asad. [Genealogies of Religion](https://www.press.jhu.edu/books/title/1644/genealogies-religion). Johns Hopkins University Press, 1993.
@@ -2862,3 +2866,7 @@ Los estudios de los textos mohistas comparan tríadas, diálogos y cánones, afe
 890. [Introduction to the Mohist Canon, Springer](https://link.springer.com/chapter/10.1007/978-3-031-08797-4_1).
 891. [N. Sivin, estudio sobre ciencia china y óptica mohista, University of Pennsylvania](https://ccat.sas.upenn.edu/~nsivin/shen.pdf).
 892. [Mohist Canons: Textual History and Philological Issues, Stanford Encyclopedia of Philosophy](https://plato.stanford.edu/entries/mohist-canons/texts.html).
+
+893. [What Is the Ancient Korean Religion?, estudio crítico de las fuentes antiguas](https://www.earticle.net/Article/A37802).
+894. [The Structure and Development of Discourses on Shamanism in South Korea: Discourses as Culture and Religion](https://www.jstage.jst.go.jp/article/religionandsociety/23/0/23_95/_article/-char/en).
+895. [Laurel Kendall, Shamans, Nostalgias, and the IMF: South Korean Popular Religion in Motion](https://uhpress.hawaii.edu/title/shamans-nostalgias-and-the-imf-south-korean-popular-religion-in-motion/).

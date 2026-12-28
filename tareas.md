@@ -4,6 +4,8 @@ El registro de entregas recoge el trabajo incorporado. Las fases pendientes deta
 
 ## Registro de entregas
 
+- [x] Relitree 1.8.160. E51.4: monografía del Muismo coreano (10.932 palabras de cuerpo, 46 figuras originales y 31 fuentes), orígenes, especialistas, gut, divinidades, rituales funerarios, narraciones, tradiciones regionales, patrimonio y modernidad. Se retira la derivación siberiana no demostrada y se conserva el estudio de Fundamentos E49. Siete dossiers transversales actualizados. E51: 4/12.
+
 - [x] Relitree 1.8.159. E51.3: monografía del Mohismo (10.314 palabras de cuerpo, 42 figuras originales y 20 fuentes), Mo Di, diez tesis, ética, Cielo y espíritus, cánones, óptica, debate y recuperación textual. La relación con Zhou pasa de derivación a influencia cultural. Siete dossiers transversales actualizados. E51: 3/12.
 
 - [x] Relitree 1.8.158. E51.2: monografía del Culto de Mazu (10.351 palabras de cuerpo, 38 figuras originales y 25 fuentes), biografía tradicional de Lin Moniang, testimonios Song, títulos imperiales, iconografía, liturgia, redes de incienso y peregrinaciones, diásporas y patrimonio vivo. Siete dossiers transversales actualizados. E51: 2/12.

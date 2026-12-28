@@ -130,7 +130,9 @@ Antes de retomar una fase, consultar el reparto y las casillas de `enciclopedia/
 
 ### Punto de relevo
 
-**Relevo actual (1.8.159).** E48 cerrada (7/7), E49 cerrada (12/12) y E50 cerrada (12/12). E51 iniciada (3/12). Siguiente: Muismo coreano (E51.4, muismo).
+**Relevo actual (1.8.160).** E48 cerrada (7/7), E49 cerrada (12/12) y E50 cerrada (12/12). E51 iniciada (4/12). Siguiente: Neoconfucianismo (E51.5, neoconfucianismo).
+
+Relitree 1.8.160. E51.4: monografía del Muismo coreano (10.932 palabras de cuerpo, 46 figuras originales y 31 fuentes), orígenes, especialistas, gut, divinidades, rituales funerarios, narraciones, tradiciones regionales, patrimonio y modernidad. Se retira la derivación siberiana no demostrada y se conserva el estudio de Fundamentos E49. Siete dossiers transversales actualizados. E51: 4/12.
 
 Relitree 1.8.159. E51.3: monografía del Mohismo (10.314 palabras de cuerpo, 42 figuras originales y 20 fuentes), Mo Di, diez tesis, ética, Cielo y espíritus, cánones, óptica, debate y recuperación textual. La relación con Zhou pasa de derivación a influencia cultural. Siete dossiers transversales actualizados. E51: 3/12.
 

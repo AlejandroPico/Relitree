@@ -1581,6 +1581,10 @@ El cumpleaños de Mazu se celebra comúnmente el día 23 del tercer mes lunar; l
 
 La crítica a los gastos de los funerales y de la música de la élite no supone negar los espíritus o toda práctica ritual; no se documenta un calendario común propio de los grupos mohistas comparable a los de religiones contemporáneas. [619, 620, 621]
 
+### Celebraciones colectivas del Muismo coreano
+
+Chilmeoridang Yeongdeunggut de Jeju se celebra durante el segundo mes lunar en relación con el viento y el mar; Gangneung Danoje integra ritos chamánicos, confucianos y otras prácticas del entorno de Dano. Donghaean Byeolsingut es una tradición comunitaria de la costa oriental. [622, 623, 624]
+
 ## Fuentes
 
 - U.S. Naval Observatory. [Introduction to Calendars](https://aa.usno.navy.mil/faq/calendars).
@@ -2284,3 +2288,7 @@ La crítica a los gastos de los funerales y de la música de la élite no supone
 619. [Chris Fraser, Mohism, Stanford Encyclopedia of Philosophy](https://plato.stanford.edu/entries/mohism/).
 620. [What Do the Ghosts Want? Or, Why Did Mozi Think that Belief in Ghosts Would Lead to Societal Order?, Dao](https://link.springer.com/article/10.1007/s11712-025-10012-z).
 621. [Mozi 31: Explaining Ghosts, Again, Brill](https://brill.com/previewpdf/book/edcoll/9789004246201/B9789004246201_005.xml).
+
+622. [UNESCO, El rito Yeongdeunggut en Chilmeoridang, isla de Jeju (expediente 00187)](https://ich.unesco.org/es/RL/el-rito-yeongdeunggut-en-chilmeoridang-isla-de-cheju-00187).
+623. [UNESCO, Gangneung Danoje Festival (expediente 00114)](https://ich.unesco.org/en/RL/gangneung-danoje-festival-00114?RL=00114).
+624. [National Folk Museum of Korea, Village Ritual of Eastern Coastal Region](https://folkency.nfm.go.kr/en/topic/detail/3658).

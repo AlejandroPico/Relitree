@@ -1626,6 +1626,10 @@ Meizhou, los santuarios taiwaneses, Tin Hau en Hong Kong, A-Ma en Macao y Thian 
 
 La escuela organizada perdió relevancia con las transformaciones imperiales, pero el Mozi se conservó y fue objeto de ediciones críticas. Su recepción intelectual moderna no acredita continuidad institucional ni un censo de adherentes. [685, 686]
 
+### Muismo coreano contemporáneo
+
+Los repertorios regionales y los linajes de especialistas han cambiado con la movilidad y urbanización de Corea. Los inventarios patrimoniales, registros profesionales y encuestas de pertenencia miden realidades distintas, y no permiten afirmar un censo global uniforme de adeptos. [687, 688, 689]
+
 ## Fuentes
 
 - Conrad Hackett y colaboradores. [How the Global Religious Landscape Changed From 2010 to 2020](https://www.pewresearch.org/religion/2025/06/09/how-the-global-religious-landscape-changed-from-2010-to-2020/). Pew Research Center, 2025.
@@ -2389,3 +2393,7 @@ La escuela organizada perdió relevancia con las transformaciones imperiales, pe
 
 685. [Carine Defoort, Mohism, Oxford Bibliographies](https://doi.org/10.1093/obo/9780199920082-0092).
 686. [Mohist Canons: Textual History and Philological Issues, Stanford Encyclopedia of Philosophy](https://plato.stanford.edu/entries/mohist-canons/texts.html).
+
+687. [Laurel Kendall, Shamans, Nostalgias, and the IMF: South Korean Popular Religion in Motion](https://uhpress.hawaii.edu/title/shamans-nostalgias-and-the-imf-south-korean-popular-religion-in-motion/).
+688. [Liora Sarfati, Contemporary Korean Shamanism: From Ritual to Digital, Indiana University Press](https://iupress.org/9780253057181/contemporary-korean-shamanism/).
+689. [National Pantheon, Regional Deities, Personal Spirits? Mushindo, Sŏngsu, and the Nature of Korean Shamanism, Asian Ethnology](https://dlbs.liberal.ntu.edu.tw/search/search_detail.jsp?seq=374234).
