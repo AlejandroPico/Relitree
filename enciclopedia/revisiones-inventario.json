@@ -148,5 +148,11 @@
     "motivo": "Los restos de Ōdai Yamamoto y otros yacimientos atestiguan transiciones tecnológicas y de modos de vida, pero no permiten reconocer una tradición religiosa paleolítica matriz ni una filiación confesional directa.",
     "fuente": "https://jomon-japan.jp/en/learn/jomon-sites/odai-yamamoto",
     "base": "b758654da705ef7a6a610a59b96ad7b5768cee68"
+  },
+  {
+    "clave": "relacion:derivacion:maestros-cel:lingbao:principal",
+    "motivo": "El corpus Lingbao temprano se desarrolló hacia 400 a partir de recursos religiosos meridionales diversos, integrando modelos rituales de los Maestros Celestiales, textos Shangqing y elementos del budismo chino. Se mantiene la adscripción general al taoísmo y se representa el vínculo con los Maestros Celestiales como influencia, no como escisión o filiación institucional directa.",
+    "fuente": "https://www.goldenelixir.com/publications/eot_lingbao.html",
+    "base": "9541dd98220aa7002c3156b473e178e7075c00ab"
   }
 ]

@@ -235,6 +235,10 @@ La [[china-pop|religión tradicional china]] conserva prácticas ancestrales y r
 
 [[kurozumikyo|Kurozumikyō]] comienza con la experiencia religiosa de Kurozumi Munetada durante el solsticio de invierno de 1814. Amaterasu ocupa la posición de progenitora universal y el concepto bunshin expresa la participación humana en su naturaleza divina. [46, 47, 48]
 
+### Lingbao: formación plural y salvación universal
+
+La [[lingbao|Escuela Lingbao]] se formó hacia 400 en Jiangnan mediante la elaboración de recursos taoístas antiguos, de los Maestros Celestiales y Shangqing, y de concepciones budistas de salvación universal. No se acredita una separación institucional de los Maestros Celestiales. [49, 50, 51, 52]
+
 ## Fuentes
 
 1. Smithsonian Institution, Human Origins Program. [Burial](https://humanorigins.si.edu/evidence/behavior/burial).
@@ -295,3 +299,8 @@ La [[china-pop|religión tradicional china]] conserva prácticas ancestrales y r
 46. [Kokugakuin University, Encyclopedia of Shinto: Kurozumi Munetada](https://d-museum.kokugakuin.ac.jp/eos/detail/?id=9523).
 47. [Kurozumikyō, presentación institucional](https://kurozumikyo.com/about).
 48. [Kurozumikyō, doctrina y preceptos](https://kurozumikyo.com/dogma).
+
+49. [Fabrizio Pregadio, Religious Daoism, Stanford Encyclopedia of Philosophy](https://plato.stanford.edu/entries/daoism-religion/).
+50. [Stephen Bokenkamp, Lingbao, The Encyclopedia of Taoism](https://www.goldenelixir.com/publications/eot_lingbao.html).
+51. [Yamada Toshiaki, The Lingbao School, Daoism Handbook](https://brill.com/previewpdf/book/edcoll/9789004391840/BP000010.xml).
+52. [Relating the Three Teachings in the Period of Division, Academia Sinica](https://www1.ihp.sinica.edu.tw/storage/publish5L/03_Asia%2C_Bender%2C_v36%2C_pt2.pdf).

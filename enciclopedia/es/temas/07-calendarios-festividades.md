@@ -1565,6 +1565,10 @@ La puesta solar del solsticio observada desde Ōmori Katsuyama permite investiga
 
 [[kurozumikyo|Kurozumikyō]] destaca el nippai cotidiano, la memoria del solsticio de 1814, Año Nuevo, Setsubun, purificaciones estacionales y las procesiones del santuario de Ōmoto. [607, 608, 609, 610]
 
+### Lingbao: zhai y retiros de salvación
+
+Los retiros zhai de [[lingbao|Lingbao]] organizan recitaciones y procedimientos colectivos. El Huanglu zhai o Retiro del Registro Amarillo adquirió especial relevancia durante Tang y Song. No debe proyectarse un calendario universal fijo sobre todo el desarrollo de la tradición. [611, 612, 613]
+
 ## Fuentes
 
 - U.S. Naval Observatory. [Introduction to Calendars](https://aa.usno.navy.mil/faq/calendars).
@@ -2253,3 +2257,7 @@ La puesta solar del solsticio observada desde Ōmori Katsuyama permite investiga
 608. [Kurozumikyō, prácticas diarias](https://kurozumikyo.com/about/training).
 609. [Kurozumikyō, agenda de celebraciones](https://kurozumikyo.com/event).
 610. [Kurozumikyō, programa de Año Nuevo 2026](https://kurozumikyo.com/event/2026newyear).
+
+611. [Lü Pengzhi, A Historical Outline of Daoist Rituals before the Tang Dynasty, reseña del Harvard-Yenching Institute](https://www.harvard-yenching.org/research/historical-outline-daoist-rituals-tang-dynasty/).
+612. [A critical analysis and debate on the origins of the Lingbao fast, Studies in Chinese Religions](https://cscr.swjtu.edu.cn/__local/5/A8/64/C6A91D309023C540114A54A2281_F2425D73_19D59F.pdf).
+613. [The Daoist Identity of the Yellow Register Retreat in the Southern Song, Cahiers d’Extrême-Asie](https://www.persee.fr/doc/asie_0766-1177_2011_num_20_1_1370).

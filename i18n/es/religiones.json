@@ -2431,8 +2431,8 @@
  },
  "lingbao": {
   "nombre": "Escuela Lingbao",
-  "alias": [],
-  "resumen": "Taoísmo del Tesoro Numinoso, creador de la gran liturgia taoísta."
+  "alias": ["Lingbao","Tesoro Numinoso","靈寶"],
+  "resumen": "Tradición taoísta del Tesoro Numinoso formada hacia 400 en Jiangnan, vinculada a Ge Chaofu y sistematizada por Lu Xiujing. Síntesis de escrituras, cosmología, salvación universal y liturgia; influencias de Maestros Celestiales, Shangqing y budismo chino."
  },
  "huayan": {
   "nombre": "Huayan",

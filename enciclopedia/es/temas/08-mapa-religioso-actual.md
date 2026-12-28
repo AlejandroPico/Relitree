@@ -1610,6 +1610,10 @@ La sede de [[konkokyo|Konkōkyō]] está en Asakuchi, Okayama. Sus redes interna
 
 [[kurozumikyo|Kurozumikyō]] tiene su sede en Shintōzan, Okayama, con santuarios históricos en Ōmoto y Kaguraoka, Kioto. La implantación occidental comprende Chūgoku y Shikoku; las cifras de los glosarios históricos no equivalen a un censo actual. [672, 673, 674]
 
+### Lingbao: Jiangnan y legado litúrgico en Taiwán
+
+La [[lingbao|Escuela Lingbao]] surgió en Jiangnan y su repertorio se integró en el taoísmo posterior; estudios contemporáneos documentan escrituras Lingbao en altares Zhengyi y ceremonias jiao de Taiwán. No existe una cifra actual separada de afiliados. [675, 676, 677]
+
 ## Fuentes
 
 - Conrad Hackett y colaboradores. [How the Global Religious Landscape Changed From 2010 to 2020](https://www.pewresearch.org/religion/2025/06/09/how-the-global-religious-landscape-changed-from-2010-to-2020/). Pew Research Center, 2025.
@@ -2357,3 +2361,7 @@ La sede de [[konkokyo|Konkōkyō]] está en Asakuchi, Okayama. Sus redes interna
 672. [Kurozumikyō, lugares sagrados](https://kurozumikyo.com/about/sacred).
 673. [Kokugakuin University, Glossary of Shinto Names and Terms](https://www2.kokugakuin.ac.jp/ijcc/wp/glossary/def_K.html).
 674. [Kurozumikyō, directorio de iglesias y sucursales](https://kurozumikyo.com/about/branch).
+
+675. [Stephen Bokenkamp, Lingbao, The Encyclopedia of Taoism](https://www.goldenelixir.com/publications/eot_lingbao.html).
+676. [Estudio de escrituras de altares Lingbao en rituales jiao de Taiwán, National Taiwan Normal University](https://www.ch.ntnu.edu.tw/BOC/show_paper_detail.php?issue_id=25&locale=en&paper_id=189&periodicalsDir=ASC&periodicalsOrder=Sorter_issue_ch&periodicalsPage=4).
+677. [Ritual Change in a Taoist Tradition: estudio etnográfico del jiao en Taiwán](https://ah.lib.nccu.edu.tw/bitstream/140.119/132840/1/1.pdf).

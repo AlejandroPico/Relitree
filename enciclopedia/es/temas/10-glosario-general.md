@@ -1917,6 +1917,10 @@ Dogū: figurilla de arcilla; shakōki dogū: tipo de grandes ojos estilizados; c
 
 **Nippai:** culto del amanecer. **Bunshin:** participación divina. **Makoto:** sinceridad. **Marukoto:** redondez y armonía. **Tenmei jikiju:** recepción divina de la misión de Munetada. Se desarrollan en [[kurozumikyo|Kurozumikyō]]. [811, 812, 813, 814]
 
+### Lingbao: términos litúrgicos y canónicos
+
+**Dongxuan:** Caverna del Misterio de Lingbao. **Zhai:** retiro ritual. **Duren jing:** escritura de salvación. **Shoudu:** transmisión e iniciación ritual. **Huanglu zhai:** Retiro del Registro Amarillo. Se desarrollan en la ficha [[lingbao|Lingbao]]. [815, 816, 817, 818]
+
 ## Fuentes
 
 - Relitree. [Guía para agentes y colaboradores](https://github.com/AlejandroPico/Relitree/blob/main/agentes.md).
@@ -2839,3 +2843,8 @@ Dogū: figurilla de arcilla; shakōki dogū: tipo de grandes ojos estilizados; c
 812. [Kurozumikyō, prácticas diarias](https://kurozumikyo.com/about/training).
 813. [Kurozumikyō, doctrina y preceptos](https://kurozumikyo.com/dogma).
 814. [Kurozumikyō, cinco sinceridades](https://kurozumikyo.com/about/sincere).
+
+815. [Fabrizio Pregadio, Religious Daoism, Stanford Encyclopedia of Philosophy](https://plato.stanford.edu/entries/daoism-religion/).
+816. [Duren jing, registro de investigación y testimonio manuscrito P. 2606](https://zenodo.org/records/12573344).
+817. [Pengzhi Lü, The early Lingbao transmission ritual, Studies in Chinese Religions](https://doi.org/10.1080/23729988.2018.1429141).
+818. [The Daoist Identity of the Yellow Register Retreat in the Southern Song, Cahiers d’Extrême-Asie](https://www.persee.fr/doc/asie_0766-1177_2011_num_20_1_1370).

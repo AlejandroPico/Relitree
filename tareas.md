@@ -4,6 +4,8 @@ El registro de entregas recoge el trabajo incorporado. Las fases pendientes deta
 
 ## Registro de entregas
 
+- [x] Relitree 1.8.156. E50.12: artículo completo de Escuela Lingbao (10.358 palabras, 49 esquemas originales y 25 fuentes numeradas), Ge Chaofu, corpus antiguo, Duren jing, Lu Xiujing, Tres Cavernas, cosmología, salvación universal y legado litúrgico. Se corrige la filiación: derivación del taoísmo e influencias de Maestros Celestiales, Shangqing y budismo chino. E50 cerrada (12/12). Siguiente: Camino de los Maestros Celestiales (E51.1).
+
 - [x] Relitree 1.8.155. E50.11: artículo completo de Kurozumikyō (10.122 palabras, 35 esquemas originales y 27 fuentes numeradas), fundador, Amaterasu, nippai, bunshin, marukoto, makoto, siete artículos, santuarios, calendario y presencia contemporánea. Se aclara la pluralidad de kami dentro de la clasificación comparativa existente.
 
 - [x] Relitree 1.8.154. E50.10: artículo completo de Konkōkyō (10.157 palabras, 26 esquemas originales y 29 fuentes numeradas), con contextualización del sintoísmo de secta, mediación toritsugi, escrituras, calendario y presencia internacional.

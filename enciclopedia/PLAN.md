@@ -1101,6 +1101,8 @@ Las primeras entregas cubren los movimientos judíos modernos. Los Saduceos se s
 
 **Entrega 50.11.** Relitree 1.8.155. E50.11: artículo completo de Kurozumikyō (10.122 palabras, 35 esquemas originales y 27 fuentes numeradas), fundador, Amaterasu, nippai, bunshin, marukoto, makoto, siete artículos, santuarios, calendario y presencia contemporánea. Se aclara la pluralidad de kami dentro de la clasificación comparativa existente.
 
+**Entrega 50.12.** Relitree 1.8.156. E50.12: artículo completo de Escuela Lingbao (10.358 palabras, 49 esquemas originales y 25 fuentes numeradas), Ge Chaofu, corpus antiguo, Duren jing, Lu Xiujing, Tres Cavernas, cosmología, salvación universal y legado litúrgico. Se corrige la filiación: derivación del taoísmo e influencias de Maestros Celestiales, Shangqing y budismo chino. E50 cerrada (12/12). Siguiente: Camino de los Maestros Celestiales (E51.1).
+
 - [x] [Ritos prehistóricos de Asia oriental](es/religiones/aso-paleo.md) — 10.985 palabras de cuerpo, 17 figuras y 29 fuentes.
 - [x] [Bon](es/religiones/bon.md) — 10.725 palabras de cuerpo, 16 figuras y 36 fuentes.
 - [x] [Cheondoísmo](es/religiones/cheondo.md) — 10.433 palabras de cuerpo, 21 figuras y 29 fuentes.
@@ -1112,7 +1114,7 @@ Las primeras entregas cubren los movimientos judíos modernos. Los Saduceos se s
 - [x] [Cultos Jōmon](es/religiones/jomon.md) — 10.000 palabras de cuerpo, 39 figuras y 39 fuentes.
 - [x] [Konkōkyō](es/religiones/konkokyo.md) — 10.157 palabras de cuerpo, 26 figuras y 29 fuentes.
 - [x] [Kurozumikyō](es/religiones/kurozumikyo.md) — 10.122 palabras de cuerpo, 35 figuras y 27 fuentes.
-- Escuela Lingbao (`lingbao`)
+- [x] [Escuela Lingbao](es/religiones/lingbao.md) — 10.358 palabras de cuerpo, 49 figuras y 25 fuentes.
 
 ## Fase E51 · China, Japón y Corea · tradiciones (2/3)
 

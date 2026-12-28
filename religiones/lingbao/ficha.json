@@ -7,11 +7,13 @@
   "importancia": 1,
   "padres": [
     {
-      "id": "maestros-cel",
+      "id": "taoismo",
       "relacion": "derivacion"
     }
   ],
   "influencias": [
+    "maestros-cel",
+    "shangqing",
     "budismo-chino"
   ],
   "icono": null

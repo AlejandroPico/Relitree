@@ -1738,6 +1738,10 @@ El Kyōten de [[konkokyo|Konkōkyō]] consta de dos obras del fundador y tres co
 
 Los siete preceptos de [[kurozumikyo|Kurozumikyō]], los waka y la correspondencia del fundador se reunieron en una colección posterior; la cronología institucional registra una edición en 1909. El museo Marukoto Center conserva manuscritos. [748, 749, 750]
 
+### Lingbao: corpus antiguo y Tres Cavernas
+
+El corpus de [[lingbao|Lingbao]] incorpora materiales relacionados con Wufu xu y una redacción temprana del Duren jing. Lu Xiujing catalogó sus escrituras en 437 y presentó el catálogo de las Tres Cavernas en 471; Dongxuan corresponde a Lingbao. [751, 752, 753, 754]
+
 ## Fuentes
 
 - UNESCO. [Tradition of Vedic chanting](https://ich.unesco.org/en/RL/vedic-chanting-00062).
@@ -2586,3 +2590,8 @@ Los siete preceptos de [[kurozumikyo|Kurozumikyō]], los waka y la correspondenc
 748. [Kokugakuin University, Encyclopedia of Shinto: Kurozumi Munetada](https://d-museum.kokugakuin.ac.jp/eos/detail/?id=9523).
 749. [Kurozumikyō, cronología institucional](https://kurozumikyo.com/about/history).
 750. [Marukoto Center, guía del museo](https://www.kurozumikyo.com/houmotsukan/guide.html).
+
+751. [Stephen Bokenkamp, Lingbao, The Encyclopedia of Taoism](https://www.goldenelixir.com/publications/eot_lingbao.html).
+752. [What Do the Lingbao Celestial Scripts Tell Us about Some Fundamental Characteristics of Daoism?, Religions](https://www.mdpi.com/2077-1444/14/9/1146).
+753. [Duren jing, registro de investigación y testimonio manuscrito P. 2606](https://zenodo.org/records/12573344).
+754. [Fabrizio Pregadio, Daoist Canon, Oxford Bibliographies](https://fabriziopregadio.com/files/PREGADIO_Daoist_Canon_Biblio.pdf).

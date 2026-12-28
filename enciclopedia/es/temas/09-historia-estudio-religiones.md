@@ -1837,6 +1837,10 @@ La llamada religiosa de 1859, el reconocimiento bajo Shintō Konkō Kyōkai en 1
 
 El fundador de [[kurozumikyo|Kurozumikyō]] procedía de una familia sacerdotal. Deben distinguirse 1814 (experiencia), 1846 (constitución normativa), 1872 (reconocimiento del grupo) y 1876 (independencia). [874, 875, 876, 877]
 
+### Lingbao: de Ge Chaofu a Lu Xiujing
+
+La atribución tradicional a Ge Xuan debe distinguirse de la formación de un corpus hacia 400 vinculada a Ge Chaofu. Lu Xiujing (406–477) sistematizó las escrituras y los rituales de [[lingbao|Lingbao]]. [878, 879, 880, 881]
+
 ## Fuentes
 
 - Talal Asad. [Genealogies of Religion](https://www.press.jhu.edu/books/title/1644/genealogies-religion). Johns Hopkins University Press, 1993.
@@ -2827,3 +2831,8 @@ El fundador de [[kurozumikyo|Kurozumikyō]] procedía de una familia sacerdotal.
 875. [Kokugakuin University, Encyclopedia of Shinto: Kurozumikyō](https://d-museum.kokugakuin.ac.jp/eos/detail/id%3D9880).
 876. [Kurozumikyō, cronología institucional](https://kurozumikyo.com/about/history).
 877. [Kokugakuin University, Japanese New Religions, estudios históricos](https://www.kokugakuin.ac.jp/assets/uploads/2017/06/JapaneseNewReligions.pdf).
+
+878. [Stephen Bokenkamp, Lingbao, The Encyclopedia of Taoism](https://www.goldenelixir.com/publications/eot_lingbao.html).
+879. [Yamada Toshiaki, The Lingbao School, Daoism Handbook](https://brill.com/previewpdf/book/edcoll/9789004391840/BP000010.xml).
+880. [What Do the Lingbao Celestial Scripts Tell Us about Some Fundamental Characteristics of Daoism?, Religions](https://www.mdpi.com/2077-1444/14/9/1146).
+881. [Pengzhi Lü, The early Lingbao transmission ritual, Studies in Chinese Religions](https://doi.org/10.1080/23729988.2018.1429141).

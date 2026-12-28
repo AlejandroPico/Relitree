@@ -1642,6 +1642,10 @@ El emblema oficial de [[konkokyo|Konkōkyō]] incluye el carácter 金 rodeado d
 
 En [[kurozumikyo|Kurozumikyō]], la luz del amanecer simboliza la relación con Amaterasu y marukoto expresa una condición de equilibrio y circulación. En el altar de Shintōzan se reconocen asimismo numerosos kami y el fundador. [692, 693, 694]
 
+### Lingbao: escritura celeste y talismanes
+
+Los textos y fu de [[lingbao|Lingbao]] se relacionan con autoridades divinas, las cinco direcciones y la eficacia atribuida a la escritura transmitida. Es necesario distinguir el uso temprano de los objetos de su reorganización litúrgica posterior. [695, 696, 697]
+
 ## Fuentes
 
 - The Metropolitan Museum of Art. [The Art of South and Southeast Asia: A Resource for Educators](https://resources.metmuseum.org/resources/metpublications/pdf/The_Art_of_South_and_Southeast_Asia_A_Resource_for_Educators.pdf). Apartados de iconografía budista.
@@ -2431,3 +2435,7 @@ En [[kurozumikyo|Kurozumikyō]], la luz del amanecer simboliza la relación con 
 692. [Kurozumikyō, prácticas diarias](https://kurozumikyo.com/about/training).
 693. [Kurozumikyō, lugares sagrados](https://kurozumikyo.com/about/sacred).
 694. [Kurozumikyō, doctrina y preceptos](https://kurozumikyo.com/dogma).
+
+695. [Yamada Toshiaki, The Lingbao School, Daoism Handbook](https://brill.com/previewpdf/book/edcoll/9789004391840/BP000010.xml).
+696. [What Do the Lingbao Celestial Scripts Tell Us about Some Fundamental Characteristics of Daoism?, Religions](https://www.mdpi.com/2077-1444/14/9/1146).
+697. [Grégoire Espesset, A case study on the evolution of Chinese religious symbols from talismanic paraphernalia to Taoist liturgy](https://doi.org/10.1017/S0041977X15000439).

@@ -130,7 +130,9 @@ Antes de retomar una fase, consultar el reparto y las casillas de `enciclopedia/
 
 ### Punto de relevo
 
-**Relevo actual (1.8.155).** E48 cerrada (7/7) y E49 cerrada (12/12). E50 iniciada (11/12). Siguiente: Escuela Lingbao (E50.12, lingbao).
+**Relevo actual (1.8.156).** E48 cerrada (7/7) y E49 cerrada (12/12). E50 cerrada (12/12). Siguiente: Camino de los Maestros Celestiales (E51.1, maestros-cel).
+
+Relitree 1.8.156. E50.12: artículo completo de Escuela Lingbao (10.358 palabras, 49 esquemas originales y 25 fuentes numeradas), Ge Chaofu, corpus antiguo, Duren jing, Lu Xiujing, Tres Cavernas, cosmología, salvación universal y legado litúrgico. Se corrige la filiación: derivación del taoísmo e influencias de Maestros Celestiales, Shangqing y budismo chino. E50 cerrada (12/12). Siguiente: Camino de los Maestros Celestiales (E51.1).
 
 Relitree 1.8.155. E50.11: artículo completo de Kurozumikyō (10.122 palabras, 35 esquemas originales y 27 fuentes numeradas), fundador, Amaterasu, nippai, bunshin, marukoto, makoto, siete artículos, santuarios, calendario y presencia contemporánea. Se aclara la pluralidad de kami dentro de la clasificación comparativa existente.
 
