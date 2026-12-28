@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 12956
+palabras: 13019
 fuentes:
   - "https://www.pewresearch.org/religion/2025/06/09/hindu-population-change/"
   - "https://pluralism.org/hinduism"
@@ -688,6 +688,9 @@ fuentes:
   - "https://www.goldenelixir.com/publications/eot_shangqing.html"
   - "https://scholarworks.iu.edu/dspace/items/1f50bce6-08c2-469c-b866-cffba6985cef"
   - "https://www.encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/sima-chengzhen"
+  - "https://jinjahoncho.or.jp/en/honcho/"
+  - "https://www.bunka.go.jp/tokei_hakusho_shuppan/hakusho_nenjihokokusho/shukyo_nenkan/pdf/r07nenkan_gaiyo.pdf"
+  - "https://www.pewresearch.org/wp-content/uploads/sites/20/2024/06/PR_2024.06.17_religion-in-east-asia_report.pdf"
 ---
 
 # Mapa religioso actual: demografía y tendencias
@@ -1682,6 +1685,10 @@ La [[shang|religión Shang]] está vinculada históricamente al norte de China y
 
 La [[shangqing|escuela Shangqing]] está históricamente vinculada con Jiangnan y Maoshan, además de otros centros asociados a maestros de época Tang como Sima Chengzhen. El mantenimiento de textos y lugares no equivale a una cifra moderna de adeptos exclusivos; las fuentes disponibles permiten describir su legado, no reconstruir una demografía uniforme. [718, 719, 720]
 
+### Medir la pertenencia sintoísta
+
+El anuario oficial japonés de Reiwa 7 registra 86.359.612 adhesiones declaradas por organizaciones sintoístas a 31 de diciembre de 2024. No son personas únicas ni una medida equivalente a la autoidentificación. La encuesta de Pew sobre Japón en 2023 distingue entre identificarse como sintoísta, sentir conexión personal y practicar ritos relacionados con los kami. Estas categorías no son aditivas. Véase [[shinto|sintoísmo]]. [721, 722, 723]
+
 ## Fuentes
 
 - Conrad Hackett y colaboradores. [How the Global Religious Landscape Changed From 2010 to 2020](https://www.pewresearch.org/religion/2025/06/09/how-the-global-religious-landscape-changed-from-2010-to-2020/). Pew Research Center, 2025.
@@ -2489,3 +2496,7 @@ La [[shangqing|escuela Shangqing]] está históricamente vinculada con Jiangnan 
 718. [Isabelle Robinet, Shangqing (Highest Clarity), The Encyclopedia of Taoism](https://www.goldenelixir.com/publications/eot_shangqing.html).
 719. [Jonathan E. E. Pettit, Learning from Maoshan: Temple Construction in Early Medieval China](https://scholarworks.iu.edu/dspace/items/1f50bce6-08c2-469c-b866-cffba6985cef).
 720. [Encyclopedia of Religion, Sima Chengzhen](https://www.encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/sima-chengzhen).
+
+721. [Jinja Honcho, estructura y actividades](https://jinjahoncho.or.jp/en/honcho/).
+722. [Agencia de Asuntos Culturales de Japón, principales resultados del Anuario religioso Reiwa 7 (cifras a 31 de diciembre de 2024)](https://www.bunka.go.jp/tokei_hakusho_shuppan/hakusho_nenjihokokusho/shukyo_nenkan/pdf/r07nenkan_gaiyo.pdf).
+723. [Pew Research Center, Religion and Spirituality in East Asian Societies, informe completo (2024)](https://www.pewresearch.org/wp-content/uploads/sites/20/2024/06/PR_2024.06.17_religion-in-east-asia_report.pdf).

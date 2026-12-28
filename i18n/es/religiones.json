@@ -1350,8 +1350,8 @@
  },
  "shinto": {
   "nombre": "Sintoísmo",
-  "alias": [],
-  "resumen": "Vía de los kami, espíritus de la naturaleza y los linajes, venerados en santuarios."
+  "alias": ["Shintō","Shinto","神道","Vía de los kami"],
+  "resumen": "Tradición japonesa de veneración de los kami, con santuarios, ritos de purificación, ofrendas y festivales; sus formas históricas y actuales son diversas y no exigen una afiliación exclusiva."
  },
  "shivaismo": {
   "nombre": "Shaivismo",

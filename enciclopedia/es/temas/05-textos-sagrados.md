@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 13959
+palabras: 13996
 fuentes:
   - "https://obnb.uk/p16707532-the-rigveda-the-earliest-religious-poetry-of-india"
   - "https://fid4sa-repository.ub.uni-heidelberg.de/110/1/VedicCanon_1997.pdf"
@@ -758,6 +758,8 @@ fuentes:
   - "https://www.ucpress.edu/books/a-fourth-century-daoist-family"
   - "https://ctext.org/datawiki.pl?if=en&res=338848"
   - "https://louiskomjathy.com/wp-content/uploads/2025/12/DaoistCatalogue_Komjathy.pdf"
+  - "https://kojiki.kokugakuin.ac.jp/classics/"
+  - "https://d-museum.kokugakuin.ac.jp/eos/detail/id%3D8768"
 ---
 
 # Textos sagrados del mundo comparados
@@ -1812,6 +1814,10 @@ Los documentos de la [[shang|religión Shang]] contienen marcas, fechas, formula
 
 La [[shangqing|escuela Shangqing]] conserva una tradición textual ligada a la compilación Zhengao de Tao Hongjing, el Dadong zhenjing y otros materiales. La dispersión de manuscritos produjo problemas de autenticidad y crítica textual. La clasificación medieval en Tres Cavernas situó Shangqing en Dongzhen; las versiones canónicas posteriores no son necesariamente idénticas a los originales del siglo IV. [791, 792, 793, 794, 795]
 
+### Textos japoneses y ritual
+
+El [[shinto|sintoísmo]] no tiene un canon doctrinal único. Kojiki y Nihon shoki son compilaciones de comienzos del siglo VIII con objetivos políticos y narrativos diferenciados; los norito y las prescripciones rituales del Engishiki pertenecen a otros géneros. [796, 797, 798, 799]
+
 ## Fuentes
 
 - UNESCO. [Tradition of Vedic chanting](https://ich.unesco.org/en/RL/vedic-chanting-00062).
@@ -2719,3 +2725,8 @@ La [[shangqing|escuela Shangqing]] conserva una tradición textual ligada a la c
 793. [Stephen R. Bokenkamp, A Fourth-Century Daoist Family: The Zhen'gao (University of California Press)](https://www.ucpress.edu/books/a-fourth-century-daoist-family).
 794. [Chinese Text Project, Zhen Gao](https://ctext.org/datawiki.pl?if=en&res=338848).
 795. [Louis Komjathy, Daoist Catalogue](https://louiskomjathy.com/wp-content/uploads/2025/12/DaoistCatalogue_Komjathy.pdf).
+
+796. [Kojiki, traducción histórica de B. H. Chamberlain (1882)](https://en.wikisource.org/wiki/Kojiki_(Chamberlain,_1882)).
+797. [Nihongi, traducción histórica de W. G. Aston (1896)](https://en.wikisource.org/wiki/Nihongi).
+798. [Kokugakuin University, Kojiki Viewer y traducciones](https://kojiki.kokugakuin.ac.jp/classics/).
+799. [Encyclopedia of Shinto, Yuiitsushintō myōbōyōshū](https://d-museum.kokugakuin.ac.jp/eos/detail/id%3D8768).

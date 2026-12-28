@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 12674
+palabras: 12716
 fuentes:
   - "https://books.google.com/books?vid=ISBN0521438780"
   - "https://academic.oup.com/book/36659"
@@ -611,6 +611,10 @@ fuentes:
   - "https://www.cambridge.org/core/books/animals-through-chinese-history/shang-sacrificial-animals/59C7BFD49250F99D3001C4682743D925"
   - "https://www.goldenelixir.com/publications/eot_shangqing.html"
   - "https://mitpressbookstore.mit.edu/book/9780791413609"
+  - "https://www.jinjahoncho.or.jp/en/faq/"
+  - "https://museum.kokugakuin.ac.jp/en/shinto01/"
+  - "https://d-museum.kokugakuin.ac.jp/eos/detail/?id=9119"
+  - "https://d-museum.kokugakuin.ac.jp/eos/detail/?id=9341"
 ---
 
 # Calendarios y festividades del mundo
@@ -1635,6 +1639,10 @@ Los registros de la [[shang|religión Shang]] identificaban días con combinacio
 
 Los materiales de la [[shangqing|escuela Shangqing]] relacionan la práctica interior con ritmos celestes, secuencias rituales y ciclos. Se distingue una ocasión prescrita en una escritura concreta de una festividad universal y de la cronología de las revelaciones de 364–370. Los calendarios medievales requieren sus propios criterios documentales. [648, 649, 650]
 
+### Calendarios de los santuarios japoneses
+
+En el [[shinto|sintoísmo]] coexisten calendarios locales de matsuri, celebraciones agrícolas, ritos de purificación como Ōharae y ceremonias de los ciclos de vida. No todos se celebran con idéntica periodicidad: el Daijōsai pertenece a la sucesión imperial y no a la rutina anual. [651, 652, 653, 654, 655]
+
 ## Fuentes
 
 - U.S. Naval Observatory. [Introduction to Calendars](https://aa.usno.navy.mil/faq/calendars).
@@ -2377,3 +2385,9 @@ Los materiales de la [[shangqing|escuela Shangqing]] relacionan la práctica int
 648. [Isabelle Robinet, Shangqing (Highest Clarity), The Encyclopedia of Taoism](https://www.goldenelixir.com/publications/eot_shangqing.html).
 649. [Fabrizio Pregadio, Religious Daoism, Stanford Encyclopedia of Philosophy](https://plato.stanford.edu/entries/daoism-religion/).
 650. [Isabelle Robinet, Taoist Meditation: The Mao-shan Tradition of Great Purity (SUNY Press)](https://mitpressbookstore.mit.edu/book/9780791413609).
+
+651. [Jinja Honcho, Q&A](https://www.jinjahoncho.or.jp/en/faq/).
+652. [Kokugakuin University Museum, The Origin of Shinto Rituals](https://museum.kokugakuin.ac.jp/en/shinto01/).
+653. [Encyclopedia of Shinto, Ōharae](https://d-museum.kokugakuin.ac.jp/eos/detail/?id=9119).
+654. [Encyclopedia of Shinto, Introduction: Rites and Festivals](https://d-museum.kokugakuin.ac.jp/eos/detail/?id=9341).
+655. [Ise Jingū, Rituals and Ceremonies](https://www.isejingu.or.jp/en/ritual/index.html).

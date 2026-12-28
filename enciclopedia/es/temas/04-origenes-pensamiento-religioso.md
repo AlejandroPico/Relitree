@@ -1,7 +1,7 @@
 ---
 estado: completo
 fase: E01
-palabras: 6162
+palabras: 6198
 ficha_resumen: {"Objeto": "Evidencias arqueológicas anteriores a los testimonios escritos", "Casos": "África meridional, Asia occidental, meridional, oriental y sudoriental; Europa", "Método": "Contexto, datación e interpretación"}
 fuentes:
   - "https://humanorigins.si.edu/evidence/behavior/burial"
@@ -43,6 +43,11 @@ fuentes:
   - "https://plato.stanford.edu/entries/daoism-religion/"
   - "https://scholarworks.iu.edu/dspace/items/1f50bce6-08c2-469c-b866-cffba6985cef"
   - "https://cup.cuhk.edu.hk/chinesepress/journal/DAO6/DAO6_247-268.pdf"
+  - "https://d-museum.kokugakuin.ac.jp/eos/detail/?id=9163"
+  - "https://www.jstor.org/stable/132163"
+  - "https://onlinelibrary.wiley.com/book/10.1002/9781444317190"
+  - "https://d-museum.kokugakuin.ac.jp/eos/detail/?id=9115"
+  - "https://d-museum.kokugakuin.ac.jp/eos/detail/?id=9113"
 ---
 
 # Los orígenes del pensamiento religioso en la prehistoria
@@ -307,6 +312,10 @@ La [[shang|religión Shang]] se reconstruye principalmente a partir de las evide
 
 La [[shangqing|escuela Shangqing]] se formó en Jiangnan a partir de un corpus atribuido a revelaciones a Yang Xi entre 364 y 370. Integra tradiciones meridionales, elementos de los Maestros Celestiales y contactos con repertorios budistas. El desarrollo de Maoshan bajo Tao Hongjing muestra el tránsito de un conjunto manuscrito a una tradición institucional. [86, 87, 88, 89]
 
+### Los cultos a los kami y el problema de los orígenes
+
+El [[shinto|sintoísmo]] comprende tradiciones históricas plurales; la evidencia arqueológica de prácticas rituales antiguas no establece una institución ni una doctrina idéntica a las posteriores. Las relaciones entre kami, budismo y organizaciones sacerdotales variaron en cada periodo. [90, 91, 92, 93, 94]
+
 ## Fuentes
 
 1. Smithsonian Institution, Human Origins Program. [Burial](https://humanorigins.si.edu/evidence/behavior/burial).
@@ -422,3 +431,9 @@ La [[shangqing|escuela Shangqing]] se formó en Jiangnan a partir de un corpus a
 87. [Fabrizio Pregadio, Religious Daoism, Stanford Encyclopedia of Philosophy](https://plato.stanford.edu/entries/daoism-religion/).
 88. [Jonathan E. E. Pettit, Learning from Maoshan: Temple Construction in Early Medieval China](https://scholarworks.iu.edu/dspace/items/1f50bce6-08c2-469c-b866-cffba6985cef).
 89. [Stephen R. Bokenkamp, reseña de préstamos budistas en las escrituras Shangqing (Daoism: Religion, History and Society)](https://cup.cuhk.edu.hk/chinesepress/journal/DAO6/DAO6_247-268.pdf).
+
+90. [Encyclopedia of Shinto, Introduction: Kami](https://d-museum.kokugakuin.ac.jp/eos/detail/?id=9163).
+91. [Kuroda Toshio, Shinto in the History of Japanese Religion](https://www.jstor.org/stable/132163).
+92. [John Breen y Mark Teeuwen, A New History of Shinto](https://onlinelibrary.wiley.com/book/10.1002/9781444317190).
+93. [Kokugakuin University, Introduction: The History of Shinto](https://d-museum.kokugakuin.ac.jp/eos/detail/?id=9115).
+94. [Kokugakuin University, Ancient Shinto](https://d-museum.kokugakuin.ac.jp/eos/detail/?id=9113).

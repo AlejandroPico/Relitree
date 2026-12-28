@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 13533
+palabras: 13581
 fuentes:
   - "https://fid4sa-repository.ub.uni-heidelberg.de/110/1/VedicCanon_1997.pdf"
   - "https://ich.unesco.org/en/RL/vedic-chanting-00062"
@@ -883,6 +883,10 @@ fuentes:
   - "https://ctext.org/datawiki.pl?if=en&res=338848"
   - "https://www.tandfonline.com/doi/full/10.1080/23729988.2016.1245979"
   - "https://www.cambridge.org/core/journals/journal-of-asian-studies/article/gender-power-and-talent-the-journey-of-daoist-priestesses-in-tang-china-by-jinhua-jia-new-york-columbia-university-press-2018-xxxvi-324-pp-isbn-9780231184441-cloth-also-available-as-ebook/9EB159A86D980C6427B9105DC1FFE9E1"
+  - "https://www.jstor.org/stable/132163"
+  - "https://onlinelibrary.wiley.com/book/10.1002/9781444317190"
+  - "https://d-museum.kokugakuin.ac.jp/eos/detail/?id=8945"
+  - "https://museum.kokugakuin.ac.jp/en/shinto02/"
 ---
 
 # Historia del estudio de las religiones
@@ -1912,6 +1916,10 @@ El reconocimiento moderno de las inscripciones y las excavaciones sistemáticas 
 ### Crítica textual de la escuela Shangqing
 
 Los estudios de [[shangqing|Shangqing]] distinguen las revelaciones de Yang Xi, los trabajos de recopilación de Tao Hongjing y el establecimiento institucional posterior. Robinet y Bokenkamp examinan su formación y recepción; los trabajos de Jia sobre Zuowang lun ejemplifican la revisión moderna de atribuciones tradicionales. [924, 925, 926, 927, 928]
+
+### La categoría histórica de sintoísmo
+
+El estudio del [[shinto|sintoísmo]] distingue entre la antigüedad de prácticas dedicadas a los kami y la formación posterior de una tradición religiosa identificable. Kuroda cuestionó los relatos de una religión nacional unificada desde la antigüedad; Breen y Teeuwen examinan la diversidad histórica y los procesos de diferenciación institucional. [929, 930, 931, 932]
 
 ## Fuentes
 
@@ -2968,3 +2976,8 @@ Los estudios de [[shangqing|Shangqing]] distinguen las revelaciones de Yang Xi, 
 926. [Chinese Text Project, Zhen Gao](https://ctext.org/datawiki.pl?if=en&res=338848).
 927. [Jinhua Jia, Study on the two Daoist treatises of ‘Sitting in Oblivion’](https://www.tandfonline.com/doi/full/10.1080/23729988.2016.1245979).
 928. [Journal of Asian Studies, reseña de Gender, Power, and Talent](https://www.cambridge.org/core/journals/journal-of-asian-studies/article/gender-power-and-talent-the-journey-of-daoist-priestesses-in-tang-china-by-jinhua-jia-new-york-columbia-university-press-2018-xxxvi-324-pp-isbn-9780231184441-cloth-also-available-as-ebook/9EB159A86D980C6427B9105DC1FFE9E1).
+
+929. [Kuroda Toshio, Shinto in the History of Japanese Religion](https://www.jstor.org/stable/132163).
+930. [John Breen y Mark Teeuwen, A New History of Shinto](https://onlinelibrary.wiley.com/book/10.1002/9781444317190).
+931. [Kokugakuin University, Shinto and Buddhism](https://d-museum.kokugakuin.ac.jp/eos/detail/?id=8945).
+932. [Kokugakuin University Museum, Development of Shinto Rituals](https://museum.kokugakuin.ac.jp/en/shinto02/).

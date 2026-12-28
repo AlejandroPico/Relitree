@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 13239
+palabras: 13274
 fuentes:
   - "https://academic.oup.com/book/50014/chapter-abstract/422709244"
   - "https://gretil.sub.uni-goettingen.de/gretil.htm"
@@ -694,6 +694,9 @@ fuentes:
   - "https://asia.si.edu/explore-art-culture/collections/search/edanmdm%3Afsg_S1987.51/"
   - "https://www.metmuseum.org/art/collection/search/53947"
   - "https://mitpressbookstore.mit.edu/book/9780791413609"
+  - "https://d-museum.kokugakuin.ac.jp/eos/detail/?id=9163"
+  - "https://d-museum.kokugakuin.ac.jp/eos/detail/?id=9665"
+  - "https://www.jinjahoncho.or.jp/omairi/omamori/"
 ---
 
 # Simbología religiosa comparada
@@ -1712,6 +1715,10 @@ La [[shang|religión Shang]] dejó vasijas rituales de bronce con formas funcion
 
 La [[shangqing|escuela Shangqing]] vincula el espacio simbólico de la persona con figuras divinas, astros, direcciones y campos de cinabrio. Las visualizaciones, los colores y los fu deben interpretarse en su contexto religioso; no describen estructuras anatómicas comprobadas. La distinción entre microcosmos y mundo físico evita lecturas médicas anacrónicas. [732, 733]
 
+### Signos, espacios y objetos sintoístas
+
+Los torii señalan accesos rituales, mientras que los ofuda y omamori tienen funciones específicas de protección y devoción. El [[shinto|sintoísmo]] también desarrolló históricamente iconografías complejas en relación con el budismo, entre ellas mandalas de santuarios. [734, 735, 736, 737]
+
 ## Fuentes
 
 - The Metropolitan Museum of Art. [The Art of South and Southeast Asia: A Resource for Educators](https://resources.metmuseum.org/resources/metpublications/pdf/The_Art_of_South_and_Southeast_Asia_A_Resource_for_Educators.pdf). Apartados de iconografía budista.
@@ -2554,3 +2561,8 @@ La [[shangqing|escuela Shangqing]] vincula el espacio simbólico de la persona c
 
 732. [Fabrizio Pregadio, Religious Daoism, Stanford Encyclopedia of Philosophy](https://plato.stanford.edu/entries/daoism-religion/).
 733. [Isabelle Robinet, Taoist Meditation: The Mao-shan Tradition of Great Purity (SUNY Press)](https://mitpressbookstore.mit.edu/book/9780791413609).
+
+734. [Encyclopedia of Shinto, Introduction: Kami](https://d-museum.kokugakuin.ac.jp/eos/detail/?id=9163).
+735. [Encyclopedia of Shinto, Mandara](https://d-museum.kokugakuin.ac.jp/eos/detail/?id=9665).
+736. [Jinja Honcho, Jinja (guía institucional)](https://jinjahoncho.or.jp/en/assets/pdf/pamphlet/jinja_EN.pdf).
+737. [Jinja Honcho, ofuda y omamori](https://www.jinjahoncho.or.jp/omairi/omamori/).

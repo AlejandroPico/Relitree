@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 13190
+palabras: 13242
 fuentes:
   - "https://fid4sa-repository.ub.uni-heidelberg.de/110/1/VedicCanon_1997.pdf"
   - "https://vedicheritage.gov.in/introduction/"
@@ -822,6 +822,10 @@ fuentes:
   - "https://www.si.edu/spotlight/anyang"
   - "https://www.goldenelixir.com/publications/eot_shangqing.html"
   - "https://cup.cuhk.edu.hk/image/data/preview/9789882370999_SampleChapter.pdf"
+  - "https://d-museum.kokugakuin.ac.jp/eos/detail/?id=8732"
+  - "https://d-museum.kokugakuin.ac.jp/eos/detail/?id=8723"
+  - "https://d-museum.kokugakuin.ac.jp/eos/detail/?id=8664"
+  - "https://d-museum.kokugakuin.ac.jp/eos/detail/?id=9341"
 ---
 
 # Glosario general
@@ -1990,6 +1994,10 @@ En la [[shang|religión Shang]], jiǎgǔwén designa la escritura sobre huesos y
 
 [[shangqing|Shangqing]] significa Suprema Claridad y designa un corpus y una tradición; zhenren significa persona perfeccionada o auténtica, y sandong, las Tres Cavernas de la clasificación escritural daoísta. Maoshan es un lugar histórico de transmisión y dantian un locus simbólico en los modelos de cultivo interior. [858, 859, 860]
 
+### Vocabulario sintoísta
+
+En el [[shinto|sintoísmo]], kami designa entidades o presencias veneradas; kegare, una condición de impureza ritual no equiparable al pecado moral; tsumi, transgresiones o condiciones que alteran el orden; harae, purificación; misogi, purificación mediante agua; matsuri, rito o festival dedicado a los kami. El significado debe leerse en su contexto histórico y local. [861, 862, 863, 864, 865]
+
 ## Fuentes
 
 - Relitree. [Guía para agentes y colaboradores](https://github.com/AlejandroPico/Relitree/blob/main/agentes.md).
@@ -2972,3 +2980,9 @@ En la [[shang|religión Shang]], jiǎgǔwén designa la escritura sobre huesos y
 858. [Isabelle Robinet, Shangqing (Highest Clarity), The Encyclopedia of Taoism](https://www.goldenelixir.com/publications/eot_shangqing.html).
 859. [Fabrizio Pregadio, Religious Daoism, Stanford Encyclopedia of Philosophy](https://plato.stanford.edu/entries/daoism-religion/).
 860. [Chinese University of Hong Kong Press, estudio sobre categorización del canon daoísta](https://cup.cuhk.edu.hk/image/data/preview/9789882370999_SampleChapter.pdf).
+
+861. [Encyclopedia of Shinto, Introduction: Kami](https://d-museum.kokugakuin.ac.jp/eos/detail/?id=9163).
+862. [Encyclopedia of Shinto, Harae](https://d-museum.kokugakuin.ac.jp/eos/detail/?id=8732).
+863. [Encyclopedia of Shinto, Misogi](https://d-museum.kokugakuin.ac.jp/eos/detail/?id=8723).
+864. [Encyclopedia of Shinto, Kegare](https://d-museum.kokugakuin.ac.jp/eos/detail/?id=8664).
+865. [Encyclopedia of Shinto, Introduction: Rites and Festivals](https://d-museum.kokugakuin.ac.jp/eos/detail/?id=9341).

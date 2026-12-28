@@ -130,7 +130,9 @@ Antes de retomar una fase, consultar el reparto y las casillas de `enciclopedia/
 
 ### Punto de relevo
 
-**Relevo actual (1.8.169).** E48 cerrada (7/7), E49 cerrada (12/12), E50 cerrada (12/12) y E51 cerrada (12/12). E52 iniciada (1/9). Siguiente: Sintoísmo (E52.2, shinto).
+**Relevo actual (1.8.170).** E48 cerrada (7/7), E49 cerrada (12/12), E50 cerrada (12/12) y E51 cerrada (12/12). E52 iniciada (2/9). Siguiente: Sintoísmo estatal (E52.3, shinto-estatal).
+
+Relitree 1.8.170. E52.2: Sintoísmo — monografía ampliada a 11.389 palabras de cuerpo, 33 diagramas originales y 34 referencias. Documenta la historia y los debates historiográficos, cultos, coexistencia budista, escuelas, vida ritual, organización y estadísticas; conserva los cuatro Fundamentos E49 y actualiza siete dosieres transversales. E52: 2/9.
 
 Relitree 1.8.169. E52.1: Escuela Shangqing — monografía ampliada a 11.508 palabras de cuerpo, 31 diagramas originales y 19 referencias. Documenta el origen de las revelaciones, Wei Huacun, la recopilación de Tao Hongjing, el canon, los mapas simbólicos del cuerpo y el desarrollo Tang-Song; actualiza siete dosieres transversales. E52: 1/9.
 
