@@ -1905,6 +1905,10 @@ Samsin ilche (unidad divina), samjin gwiril (retorno de los tres elementos verda
 
 Cheonji gongsa (reordenación del universo), gaebyeok (apertura), haewon (resolución de agravios), sangsaeng (beneficio recíproco) y Sangje se desarrollan en [[jeungsanismo|Jeungsanismo]]. [803, 804, 805]
 
+### Dogū y concheros Jōmon
+
+Dogū: figurilla de arcilla; shakōki dogū: tipo de grandes ojos estilizados; conchero: depósito de restos de moluscos y materiales asociados. Véase [[jomon|Cultos Jōmon]]. [806, 807, 808]
+
 ## Fuentes
 
 - Relitree. [Guía para agentes y colaboradores](https://github.com/AlejandroPico/Relitree/blob/main/agentes.md).
@@ -2815,3 +2819,7 @@ Cheonji gongsa (reordenación del universo), gaebyeok (apertura), haewon (resolu
 803. [Academy of Korean Studies: Jeungsangyo](https://encykorea.aks.ac.kr/Article/E0054020).
 804. [Academy of Korean Studies: Cheonji gongsa](https://encykorea.aks.ac.kr/Article/E0056041).
 805. [Daesoon Jinrihoe: doctrina](https://eng.idaesoon.or.kr/en/teachings/doctrines).
+
+806. [Tokyo National Museum: JOMON: 10,000 Years of Prehistoric Art in Japan](https://www.tnm.jp/modules/r_free_page/index.php?id=1906&lang=en).
+807. [Metropolitan Museum of Art: cabeza de dogū final procedente de Iwate](https://www.metmuseum.org/art/collection/search/45533).
+808. [World Heritage Jomon Prehistoric Sites: Kitakogane](https://jomon-japan.jp/en/learn/jomon-sites/kitakogane).

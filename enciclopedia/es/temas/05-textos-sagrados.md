@@ -1726,6 +1726,10 @@ Samilsingo (366 caracteres), Cheonbugyeong (81 caracteres; reconocido formalment
 
 Se distinguen Hyeonmugyeong, las recopilaciones de 1926 y 1929, Jeon-gyeong de Daesoon Jinrihoe y Dojeon de Jeungsando. Véase [[jeungsanismo|Jeungsanismo]]. [739, 740, 741, 742, 743]
 
+### Jōmon: ausencia de escrituras
+
+En [[jomon|Cultos Jōmon]] no se conocen escrituras contemporáneas; marcas, figurillas y depósitos son evidencia material, no textos doctrinales descifrados. [744, 745]
+
 ## Fuentes
 
 - UNESCO. [Tradition of Vedic chanting](https://ich.unesco.org/en/RL/vedic-chanting-00062).
@@ -2564,3 +2568,6 @@ Se distinguen Hyeonmugyeong, las recopilaciones de 1926 y 1929, Jeon-gyeong de D
 741. [Academy of Korean Studies: Daesoon jeongyeong](https://encykorea.aks.ac.kr/Article/E0014531).
 742. [Daesoon Jinrihoe: escrituras](https://eng.daesoon.org/en/teachings/scriptures).
 743. [Academy of Korean Studies: Jeungsando](https://encykorea.aks.ac.kr/Article/E0054025).
+
+744. [UNESCO: Jomon Prehistoric Sites in Northern Japan](https://whc.unesco.org/en/list/1632/).
+745. [Tokyo National Museum: JOMON: 10,000 Years of Prehistoric Art in Japan](https://www.tnm.jp/modules/r_free_page/index.php?id=1906&lang=en).

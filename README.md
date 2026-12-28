@@ -1,6 +1,8 @@
 # Relitree
 
-**Versión 1.8.152**
+**Versión 1.8.153**
+
+E50.9 completa Cultos Jōmon (10.000 palabras de cuerpo, 39 esquemas originales y 39 referencias numeradas). Cronología, sedentarismo, cerámica, dogū, hipótesis de fecundidad y fragmentación, enterramientos humanos y caninos, círculos pétreos, monumentos de tierra, concheros y los 17 componentes patrimoniales del norte de Japón. Se distinguen observaciones e interpretaciones, sin extrapolar doctrinas ni continuidad sintoísta; se elimina la derivación directa no documentada desde el Paleolítico de Asia oriental y se conservan cronología, tipo comparativo e icono. Revisión acumulativa de E01 (04–10). E50: nueve de doce fichas completas. Siguiente: Konkōkyō (E50.10, konkokyo).
 
 E50.8 completa Jeungsanismo (10.315 palabras de cuerpo, 42 esquemas originales y 29 referencias numeradas). Gang Il-sun, Cheonji gongsa, gaebyeok, haewon, sangsaeng, Go Ban-rye, Bocheongyo, Mireuk bulgyo, Jeungsan Beopjonggyo, Jo Jeongsan, Taegeukdo, Daesoon Jinrihoe y Jeungsando; escrituras, ritos, calendarios, instituciones y medición. Daesoon Jinrihoe: 41.176 personas censadas en Corea del Sur en 2015 (aprox. 0,084 %), no total jeungsanista. Se retira el cisma desde Cheondoísmo, se conserva su antecedente Donghak como influencia histórica y el trasfondo del muismo; se conserva fecha y tipo, y se sustituye el motivo de estepa por un icono original de los tres ámbitos, no emblema oficial. Revisión acumulativa de E01 (04–10). E50: ocho de doce fichas completas. Siguiente: Cultos Jōmon (E50.9, jomon).
 

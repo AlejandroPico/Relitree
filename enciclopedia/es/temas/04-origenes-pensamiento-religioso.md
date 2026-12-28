@@ -223,6 +223,10 @@ La [[china-pop|religión tradicional china]] conserva prácticas ancestrales y r
 
 [[jeungsanismo|Jeungsanismo]] se forma a partir de Gang Il-sun (1871–1909), con actividad decisiva desde 1901 y múltiples líneas posteriores. Su contexto Donghak constituye influencia histórica, no cisma institucional. [36, 37, 38]
 
+### Cultos Jōmon y evidencia arqueológica
+
+[[jomon|Cultos Jōmon]] comprende prácticas funerarias, ceremoniales y simbólicas inferidas. La diversidad de sedentarismo, cerámica y organización espacial no permite identificar una religión paleolítica matriz. [39, 40, 41]
+
 ## Fuentes
 
 1. Smithsonian Institution, Human Origins Program. [Burial](https://humanorigins.si.edu/evidence/behavior/burial).
@@ -270,3 +274,7 @@ La [[china-pop|religión tradicional china]] conserva prácticas ancestrales y r
 36. [Academy of Korean Studies: Jeungsangyo](https://encykorea.aks.ac.kr/Article/E0054020).
 37. [Academy of Korean Studies: Gang Il-sun](https://encykorea.aks.ac.kr/Article/E0001363).
 38. [Academy of Korean Studies: Cheonji gongsa](https://encykorea.aks.ac.kr/Article/E0056041).
+
+39. [UNESCO: Jomon Prehistoric Sites in Northern Japan](https://whc.unesco.org/en/list/1632/).
+40. [World Heritage Jomon Prehistoric Sites: Ōdai Yamamoto](https://jomon-japan.jp/en/learn/jomon-sites/odai-yamamoto).
+41. [Habu, Antiquity: Growth and decline in complex hunter-gatherer societies](https://www.cambridge.org/core/journals/antiquity/article/abs/growth-and-decline-in-complex-huntergatherer-societies-a-case-study-from-the-jomon-period-sannai-maruyama-site-japan/7CA9E2225E06A80AA274F3F13A210EC1).

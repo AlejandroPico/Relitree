@@ -1553,6 +1553,10 @@ Junggwangjeol, Eocheonjeol, Gagyeongjeol y Gaecheonjeol son conmemoraciones de l
 
 Las fiestas en memoria de Gang y los dirigentes de cada línea difieren según organización y calendario. Hwacheonjeol se documenta en Taegeukdo y Daesoon; Jeungsando conmemora además a Go Ban-rye. Véase [[jeungsanismo|Jeungsanismo]]. [600, 601]
 
+### Jōmon y el horizonte estacional
+
+La puesta solar del solsticio observada desde Ōmori Katsuyama permite investigar una posible relación del monumento con el horizonte; no documenta una fiesta ni un calendario litúrgico. Véase [[jomon|Cultos Jōmon]]. [602, 603]
+
 ## Fuentes
 
 - U.S. Naval Observatory. [Introduction to Calendars](https://aa.usno.navy.mil/faq/calendars).
@@ -2229,3 +2233,6 @@ Las fiestas en memoria de Gang y los dirigentes de cada línea difieren según o
 
 600. [Academy of Korean Studies: Jeungsando](https://encykorea.aks.ac.kr/Article/E0054025).
 601. [Academy of Korean Studies: Hwa cheon jeol](https://encykorea.aks.ac.kr/Article/E0064901).
+
+602. [World Heritage Jomon Prehistoric Sites: Ōyu](https://jomon-japan.jp/en/learn/jomon-sites/oyu).
+603. [World Heritage Jomon Prehistoric Sites: Ōmori Katsuyama](https://jomon-japan.jp/en/learn/jomon-sites/omori-katsuyama).

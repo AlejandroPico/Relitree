@@ -1825,6 +1825,10 @@ El movimiento de Na Cheol participó en redes independentistas, educativas y rel
 
 Se distinguen el discipulado, la revelación reivindicada, el parentesco y la continuidad administrativa de las ramas relacionadas con Gang. Véase [[jeungsanismo|Jeungsanismo]]. [863, 864, 865, 866]
 
+### Interpretación de ritos prehistóricos Jōmon
+
+Los hallazgos de Sannai Maruyama, Takasago, Kiusu y Kamegaoka muestran diferentes contextos de enterramiento y prácticas simbólicas. Véase [[jomon|Cultos Jōmon]]. [867, 868, 869, 870]
+
 ## Fuentes
 
 - Talal Asad. [Genealogies of Religion](https://www.press.jhu.edu/books/title/1644/genealogies-religion). Johns Hopkins University Press, 1993.
@@ -2801,3 +2805,8 @@ Se distinguen el discipulado, la revelación reivindicada, el parentesco y la co
 864. [Academy of Korean Studies: Jeungsan Beopjonggyo](https://encykorea.aks.ac.kr/Article/E0054026).
 865. [Bonbu and Bangmyeon: The Lineage Principle in Daesoon Jinrihoe](https://www.jdaos.org/archive/view_article?pid=jdaos-35-0-427).
 866. [Daesoon Jinrihoe in Perspective: New Religions and their Development over Time](https://www.accesson.kr/jdtrea/v.1/1/61/28182).
+
+867. [Sannai Maruyama Site: área funeraria](https://sannaimaruyama.pref.aomori.jp/english/about/burial-area/).
+868. [Japan Tourism Agency: Takasago Burial Site](https://www.mlit.go.jp/tagengo-db/common/001564049.pdf).
+869. [World Heritage Jomon Prehistoric Sites: Kiusu Earthwork Burial Circles](https://jomon-japan.jp/en/learn/jomon-sites/kiusu).
+870. [World Heritage Jomon Prehistoric Sites: Kamegaoka](https://jomon-japan.jp/en/learn/jomon-sites/kamegaoka).

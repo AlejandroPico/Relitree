@@ -1630,6 +1630,10 @@ Círculo, cuadrado y triángulo representan Cielo, Tierra y ser humano en el sis
 
 Las imágenes cosmológicas y de memoria sagrada remiten a contextos institucionales distintos; no hay un emblema universal documentado. El icono de [[jeungsanismo|Jeungsanismo]] representa didácticamente los tres ámbitos. [682, 683, 684]
 
+### Dogū y otros repertorios Jōmon
+
+Los dogū, incluidas las figuras shakōki de ojos grandes, y las tablillas con huellas tienen interpretaciones diversas y contextos regionales. Véase [[jomon|Cultos Jōmon]]. [685, 686, 687, 688]
+
 ## Fuentes
 
 - The Metropolitan Museum of Art. [The Art of South and Southeast Asia: A Resource for Educators](https://resources.metmuseum.org/resources/metpublications/pdf/The_Art_of_South_and_Southeast_Asia_A_Resource_for_Educators.pdf). Apartados de iconografía budista.
@@ -2406,3 +2410,8 @@ Las imágenes cosmológicas y de memoria sagrada remiten a contextos institucion
 682. [Academy of Korean Studies: Cheonji gongsa](https://encykorea.aks.ac.kr/Article/E0056041).
 683. [Daesoon Jinrihoe: presentación institucional](https://eng.daesoon.org/en/introduction/aboutus).
 684. [Daesoon Jinrihoe: escrituras](https://eng.daesoon.org/en/teachings/scriptures).
+
+685. [Tokyo National Museum: JOMON: 10,000 Years of Prehistoric Art in Japan](https://www.tnm.jp/modules/r_free_page/index.php?id=1906&lang=en).
+686. [Tokyo National Museum: Dogū, Objects of Prayer](https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=8480&lang=en).
+687. [Metropolitan Museum of Art: cabeza de dogū final procedente de Iwate](https://www.metmuseum.org/art/collection/search/45533).
+688. [World Heritage Jomon Prehistoric Sites: Kakinoshima](https://jomon-japan.jp/en/learn/jomon-sites/kakinoshima).

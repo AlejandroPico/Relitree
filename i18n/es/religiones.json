@@ -743,8 +743,8 @@
  },
  "jomon": {
   "nombre": "Cultos Jōmon",
-  "alias": [],
-  "resumen": "Figurillas dogū y círculos de piedra de los cazadores-recolectores del Japón prehistórico."
+  "alias": ["Jōmon","Jomon","縄文"],
+  "resumen": "Horizonte prehistórico japonés de prácticas funerarias, ceremoniales y simbólicas inferidas a partir de dogū, depósitos, círculos de piedra, montículos y tumbas; sin testimonios escritos ni filiación religiosa directa demostrada."
  },
  "judaismo": {
   "nombre": "Judaísmo del Segundo Templo",

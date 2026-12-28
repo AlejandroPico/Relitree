@@ -142,5 +142,11 @@
     "motivo": "La actividad de Gang Il-sun se sitúa desde 1901 en el contexto de Donghak y algunos discípulos habían pertenecido a ese movimiento; no hay un cisma institucional desde Cheondoísmo. Se conserva la relación como influencia histórica.",
     "fuente": "https://encykorea.aks.ac.kr/Article/E0054020",
     "base": "5a471b1ff3a817d94f0099be1199c8d57ac6cd47"
+  },
+  {
+    "clave": "relacion:derivacion:aso-paleo:jomon:principal",
+    "motivo": "Los restos de Ōdai Yamamoto y otros yacimientos atestiguan transiciones tecnológicas y de modos de vida, pero no permiten reconocer una tradición religiosa paleolítica matriz ni una filiación confesional directa.",
+    "fuente": "https://jomon-japan.jp/en/learn/jomon-sites/odai-yamamoto",
+    "base": "b758654da705ef7a6a610a59b96ad7b5768cee68"
   }
 ]
