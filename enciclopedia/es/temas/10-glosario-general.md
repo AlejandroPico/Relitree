@@ -1913,6 +1913,10 @@ Dogū: figurilla de arcilla; shakōki dogū: tipo de grandes ojos estilizados; c
 
 **Toritsugi:** mediación entre personas y Kami. **Ikigami Konkō Daijin:** título del fundador y referencia de mediación. **Tenchi Kakitsuke:** recordatorio divino escrito. **Hiromae:** área de culto de [[konkokyo|Konkōkyō]]. [809, 810]
 
+### Kurozumikyō: vocabulario doctrinal
+
+**Nippai:** culto del amanecer. **Bunshin:** participación divina. **Makoto:** sinceridad. **Marukoto:** redondez y armonía. **Tenmei jikiju:** recepción divina de la misión de Munetada. Se desarrollan en [[kurozumikyo|Kurozumikyō]]. [811, 812, 813, 814]
+
 ## Fuentes
 
 - Relitree. [Guía para agentes y colaboradores](https://github.com/AlejandroPico/Relitree/blob/main/agentes.md).
@@ -2830,3 +2834,8 @@ Dogū: figurilla de arcilla; shakōki dogū: tipo de grandes ojos estilizados; c
 
 809. [Konkōkyō, creencias religiosas](https://konkokyo.jp/eng/our_faith/religious_beliefs.html).
 810. [Konkōkyō, disposición de culto](https://konkokyo.jp/eng/our_faith/how_to_worship.html).
+
+811. [Kurozumikyō, presentación institucional](https://kurozumikyo.com/about).
+812. [Kurozumikyō, prácticas diarias](https://kurozumikyo.com/about/training).
+813. [Kurozumikyō, doctrina y preceptos](https://kurozumikyo.com/dogma).
+814. [Kurozumikyō, cinco sinceridades](https://kurozumikyo.com/about/sincere).

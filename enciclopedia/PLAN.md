@@ -1099,6 +1099,8 @@ Las primeras entregas cubren los movimientos judíos modernos. Los Saduceos se s
 
 **Entrega 50.10.** Relitree 1.8.154. E50.10: artículo completo de Konkōkyō (10.157 palabras, 26 esquemas originales y 29 fuentes numeradas), con contextualización del sintoísmo de secta, mediación toritsugi, escrituras, calendario y presencia internacional.
 
+**Entrega 50.11.** Relitree 1.8.155. E50.11: artículo completo de Kurozumikyō (10.122 palabras, 35 esquemas originales y 27 fuentes numeradas), fundador, Amaterasu, nippai, bunshin, marukoto, makoto, siete artículos, santuarios, calendario y presencia contemporánea. Se aclara la pluralidad de kami dentro de la clasificación comparativa existente.
+
 - [x] [Ritos prehistóricos de Asia oriental](es/religiones/aso-paleo.md) — 10.985 palabras de cuerpo, 17 figuras y 29 fuentes.
 - [x] [Bon](es/religiones/bon.md) — 10.725 palabras de cuerpo, 16 figuras y 36 fuentes.
 - [x] [Cheondoísmo](es/religiones/cheondo.md) — 10.433 palabras de cuerpo, 21 figuras y 29 fuentes.
@@ -1109,7 +1111,7 @@ Las primeras entregas cubren los movimientos judíos modernos. Los Saduceos se s
 - [x] [Jeungsanismo](es/religiones/jeungsanismo.md) — 10.315 palabras de cuerpo, 42 figuras y 29 fuentes.
 - [x] [Cultos Jōmon](es/religiones/jomon.md) — 10.000 palabras de cuerpo, 39 figuras y 39 fuentes.
 - [x] [Konkōkyō](es/religiones/konkokyo.md) — 10.157 palabras de cuerpo, 26 figuras y 29 fuentes.
-- Kurozumikyō (`kurozumikyo`)
+- [x] [Kurozumikyō](es/religiones/kurozumikyo.md) — 10.122 palabras de cuerpo, 35 figuras y 27 fuentes.
 - Escuela Lingbao (`lingbao`)
 
 ## Fase E51 · China, Japón y Corea · tradiciones (2/3)

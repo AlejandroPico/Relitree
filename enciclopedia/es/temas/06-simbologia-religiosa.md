@@ -1638,6 +1638,10 @@ Los dogū, incluidas las figuras shakōki de ojos grandes, y las tablillas con h
 
 El emblema oficial de [[konkokyo|Konkōkyō]] incluye el carácter 金 rodeado de ocho pétalos, mientras que el centro del altar corresponde al recordatorio Tenchi Kakitsuke, no a una imagen antropomorfa de Kami. [689, 690, 691]
 
+### Kurozumikyō: luz y redondez
+
+En [[kurozumikyo|Kurozumikyō]], la luz del amanecer simboliza la relación con Amaterasu y marukoto expresa una condición de equilibrio y circulación. En el altar de Shintōzan se reconocen asimismo numerosos kami y el fundador. [692, 693, 694]
+
 ## Fuentes
 
 - The Metropolitan Museum of Art. [The Art of South and Southeast Asia: A Resource for Educators](https://resources.metmuseum.org/resources/metpublications/pdf/The_Art_of_South_and_Southeast_Asia_A_Resource_for_Educators.pdf). Apartados de iconografía budista.
@@ -2423,3 +2427,7 @@ El emblema oficial de [[konkokyo|Konkōkyō]] incluye el carácter 金 rodeado d
 689. [Konkōkyō, datos generales y emblema](https://konkokyo.jp/eng/come_on_in/facts.html).
 690. [Konkōkyō, principios básicos](https://konkokyo.jp/eng/our_faith/basic_precepts.html).
 691. [Konkōkyō, disposición de culto](https://konkokyo.jp/eng/our_faith/how_to_worship.html).
+
+692. [Kurozumikyō, prácticas diarias](https://kurozumikyo.com/about/training).
+693. [Kurozumikyō, lugares sagrados](https://kurozumikyo.com/about/sacred).
+694. [Kurozumikyō, doctrina y preceptos](https://kurozumikyo.com/dogma).

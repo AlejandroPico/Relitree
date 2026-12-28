@@ -1,6 +1,8 @@
 # Relitree
 
-**Versión 1.8.154**
+**Versión 1.8.155**
+
+E50.11: artículo completo de Kurozumikyō (10.122 palabras, 35 esquemas originales y 27 fuentes numeradas), fundador, Amaterasu, nippai, bunshin, marukoto, makoto, siete artículos, santuarios, calendario y presencia contemporánea. Se aclara la pluralidad de kami dentro de la clasificación comparativa existente.
 
 E50.10: artículo completo de Konkōkyō (10.157 palabras, 26 esquemas originales y 29 fuentes numeradas), con contextualización del sintoísmo de secta, mediación toritsugi, escrituras, calendario y presencia internacional.
 

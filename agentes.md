@@ -130,7 +130,9 @@ Antes de retomar una fase, consultar el reparto y las casillas de `enciclopedia/
 
 ### Punto de relevo
 
-**Relevo actual (1.8.154).** E48 cerrada (7/7) y E49 cerrada (12/12). E50 iniciada (10/12). Siguiente: Kurozumikyō (E50.11, kurozumikyo).
+**Relevo actual (1.8.155).** E48 cerrada (7/7) y E49 cerrada (12/12). E50 iniciada (11/12). Siguiente: Escuela Lingbao (E50.12, lingbao).
+
+Relitree 1.8.155. E50.11: artículo completo de Kurozumikyō (10.122 palabras, 35 esquemas originales y 27 fuentes numeradas), fundador, Amaterasu, nippai, bunshin, marukoto, makoto, siete artículos, santuarios, calendario y presencia contemporánea. Se aclara la pluralidad de kami dentro de la clasificación comparativa existente.
 
 Relitree 1.8.154. E50.10: artículo completo de Konkōkyō (10.157 palabras, 26 esquemas originales y 29 fuentes numeradas), con contextualización del sintoísmo de secta, mediación toritsugi, escrituras, calendario y presencia internacional.
 

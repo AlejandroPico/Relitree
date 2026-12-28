@@ -231,6 +231,10 @@ La [[china-pop|religión tradicional china]] conserva prácticas ancestrales y r
 
 [[konkokyo|Konkōkyō]] surgió en 1859 en Bitchū a partir de la reinterpretación de la figura de Konjin por Konkō Daijin y de su dedicación a la mediación. La centralidad de Tenchi Kane no Kami se acompaña de una concepción de cumplimiento mutuo entre Kami y la humanidad. [42, 43, 44, 45]
 
+### Kurozumikyō: unidad con Amaterasu
+
+[[kurozumikyo|Kurozumikyō]] comienza con la experiencia religiosa de Kurozumi Munetada durante el solsticio de invierno de 1814. Amaterasu ocupa la posición de progenitora universal y el concepto bunshin expresa la participación humana en su naturaleza divina. [46, 47, 48]
+
 ## Fuentes
 
 1. Smithsonian Institution, Human Origins Program. [Burial](https://humanorigins.si.edu/evidence/behavior/burial).
@@ -287,3 +291,7 @@ La [[china-pop|religión tradicional china]] conserva prácticas ancestrales y r
 43. [Kokugakuin University, Encyclopedia of Shinto: Konkōkyō](https://d-museum.kokugakuin.ac.jp/eos/detail/?id=9816).
 44. [Konkōkyō, creencias religiosas](https://konkokyo.jp/eng/our_faith/religious_beliefs.html).
 45. [Konko Churches of North America, biografía del fundador](https://www.konkofaith.org/history-of-the-founder).
+
+46. [Kokugakuin University, Encyclopedia of Shinto: Kurozumi Munetada](https://d-museum.kokugakuin.ac.jp/eos/detail/?id=9523).
+47. [Kurozumikyō, presentación institucional](https://kurozumikyo.com/about).
+48. [Kurozumikyō, doctrina y preceptos](https://kurozumikyo.com/dogma).

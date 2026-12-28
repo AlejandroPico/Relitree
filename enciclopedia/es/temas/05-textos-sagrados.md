@@ -1734,6 +1734,10 @@ En [[jomon|Cultos Jōmon]] no se conocen escrituras contemporáneas; marcas, fig
 
 El Kyōten de [[konkokyo|Konkōkyō]] consta de dos obras del fundador y tres colecciones Gorikai. El Tenchi Kakitsuke, establecido en 1873, es un recordatorio escrito visible en el altar y en los hogares. [746, 747]
 
+### Kurozumikyō: siete artículos, poemas y cartas
+
+Los siete preceptos de [[kurozumikyo|Kurozumikyō]], los waka y la correspondencia del fundador se reunieron en una colección posterior; la cronología institucional registra una edición en 1909. El museo Marukoto Center conserva manuscritos. [748, 749, 750]
+
 ## Fuentes
 
 - UNESCO. [Tradition of Vedic chanting](https://ich.unesco.org/en/RL/vedic-chanting-00062).
@@ -2578,3 +2582,7 @@ El Kyōten de [[konkokyo|Konkōkyō]] consta de dos obras del fundador y tres co
 
 746. [Konkōkyō, creencias religiosas](https://konkokyo.jp/eng/our_faith/religious_beliefs.html).
 747. [Konkōkyō, escrituras sagradas](https://konkokyo.jp/eng/our_faith/sacred_scripture.html).
+
+748. [Kokugakuin University, Encyclopedia of Shinto: Kurozumi Munetada](https://d-museum.kokugakuin.ac.jp/eos/detail/?id=9523).
+749. [Kurozumikyō, cronología institucional](https://kurozumikyo.com/about/history).
+750. [Marukoto Center, guía del museo](https://www.kurozumikyo.com/houmotsukan/guide.html).

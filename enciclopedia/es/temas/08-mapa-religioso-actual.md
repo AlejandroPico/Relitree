@@ -1606,6 +1606,10 @@ Los diecisiete componentes del bien patrimonial del norte japonés son lugares a
 
 La sede de [[konkokyo|Konkōkyō]] está en Asakuchi, Okayama. Sus redes internacionales documentan actividad en Norteamérica desde 1919 y Hawái desde 1926, y presencia en Sudamérica. La organización informó de 1.491 iglesias en diciembre de 2021; no equivale a censo de 2026. [669, 670, 671]
 
+### Kurozumikyō: centros japoneses
+
+[[kurozumikyo|Kurozumikyō]] tiene su sede en Shintōzan, Okayama, con santuarios históricos en Ōmoto y Kaguraoka, Kioto. La implantación occidental comprende Chūgoku y Shikoku; las cifras de los glosarios históricos no equivalen a un censo actual. [672, 673, 674]
+
 ## Fuentes
 
 - Conrad Hackett y colaboradores. [How the Global Religious Landscape Changed From 2010 to 2020](https://www.pewresearch.org/religion/2025/06/09/how-the-global-religious-landscape-changed-from-2010-to-2020/). Pew Research Center, 2025.
@@ -2349,3 +2353,7 @@ La sede de [[konkokyo|Konkōkyō]] está en Asakuchi, Okayama. Sus redes interna
 669. [Konkōkyō, cronología oficial](https://konkokyo.jp/eng/our_foundation/history.html).
 670. [Konkōkyō, datos generales y emblema](https://konkokyo.jp/eng/come_on_in/facts.html).
 671. [Konkōkyō, organizaciones internacionales](https://konkokyo.jp/eng/organizations/overseas.html).
+
+672. [Kurozumikyō, lugares sagrados](https://kurozumikyo.com/about/sacred).
+673. [Kokugakuin University, Glossary of Shinto Names and Terms](https://www2.kokugakuin.ac.jp/ijcc/wp/glossary/def_K.html).
+674. [Kurozumikyō, directorio de iglesias y sucursales](https://kurozumikyo.com/about/branch).

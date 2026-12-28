@@ -1561,6 +1561,10 @@ La puesta solar del solsticio observada desde Ōmori Katsuyama permite investiga
 
 [[konkokyo|Konkōkyō]] distingue oración cotidiana, servicios mensuales, grandes celebraciones de Tenchi Kane no Kami e Ikigami Konkō Daijin, memoriales de primavera y otoño y conmemoración de la independencia. [604, 605, 606]
 
+### Kurozumikyō: amanecer y ciclo anual
+
+[[kurozumikyo|Kurozumikyō]] destaca el nippai cotidiano, la memoria del solsticio de 1814, Año Nuevo, Setsubun, purificaciones estacionales y las procesiones del santuario de Ōmoto. [607, 608, 609, 610]
+
 ## Fuentes
 
 - U.S. Naval Observatory. [Introduction to Calendars](https://aa.usno.navy.mil/faq/calendars).
@@ -2244,3 +2248,8 @@ La puesta solar del solsticio observada desde Ōmori Katsuyama permite investiga
 604. [Konkōkyō, actividades regionales](https://konkokyo.jp/eng/activities/activities_in_each_region.html).
 605. [Konkōkyō, servicios en 2025](https://www.konkokyo.jp/eng/services_and_events/2025_services_and_events_at_headquarters.html).
 606. [Konkōkyō, noticia de celebración de independencia](https://konkokyo.jp/eng/news_and_information/72.html).
+
+607. [Kurozumikyō, cronología institucional](https://kurozumikyo.com/about/history).
+608. [Kurozumikyō, prácticas diarias](https://kurozumikyo.com/about/training).
+609. [Kurozumikyō, agenda de celebraciones](https://kurozumikyo.com/event).
+610. [Kurozumikyō, programa de Año Nuevo 2026](https://kurozumikyo.com/event/2026newyear).

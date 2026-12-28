@@ -1833,6 +1833,10 @@ Los hallazgos de Sannai Maruyama, Takasago, Kiusu y Kamegaoka muestran diferente
 
 La llamada religiosa de 1859, el reconocimiento bajo Shintō Konkō Kyōkai en 1885 y la independencia en 1900 son acontecimientos distintos. La categoría de sintoísmo de secta no implica una ruptura de una iglesia sintoísta históricamente unificada. [871, 872, 873]
 
+### Kurozumikyō: del sacerdocio de Bizen al sintoísmo de secta
+
+El fundador de [[kurozumikyo|Kurozumikyō]] procedía de una familia sacerdotal. Deben distinguirse 1814 (experiencia), 1846 (constitución normativa), 1872 (reconocimiento del grupo) y 1876 (independencia). [874, 875, 876, 877]
+
 ## Fuentes
 
 - Talal Asad. [Genealogies of Religion](https://www.press.jhu.edu/books/title/1644/genealogies-religion). Johns Hopkins University Press, 1993.
@@ -2818,3 +2822,8 @@ La llamada religiosa de 1859, el reconocimiento bajo Shintō Konkō Kyōkai en 1
 871. [Konkōkyō, cronología oficial](https://konkokyo.jp/eng/our_foundation/history.html).
 872. [Kokugakuin University, Encyclopedia of Shinto: Konkōkyō](https://d-museum.kokugakuin.ac.jp/eos/detail/?id=9816).
 873. [Kokugakuin University, Kyōha Shintō](https://d-museum.kokugakuin.ac.jp/bts/detail/?id=3823).
+
+874. [Kokugakuin University, Encyclopedia of Shinto: Kurozumi Munetada](https://d-museum.kokugakuin.ac.jp/eos/detail/?id=9523).
+875. [Kokugakuin University, Encyclopedia of Shinto: Kurozumikyō](https://d-museum.kokugakuin.ac.jp/eos/detail/id%3D9880).
+876. [Kurozumikyō, cronología institucional](https://kurozumikyo.com/about/history).
+877. [Kokugakuin University, Japanese New Religions, estudios históricos](https://www.kokugakuin.ac.jp/assets/uploads/2017/06/JapaneseNewReligions.pdf).
