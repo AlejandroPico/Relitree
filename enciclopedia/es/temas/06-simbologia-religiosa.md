@@ -1670,6 +1670,10 @@ El Taijitu shuo de Zhou Dunyi y su interpretación por Zhu Xi relacionan el Supr
 
 La escritura, los clásicos y la actividad educativa evocan la continuidad de la tradición de los Ru sin constituir un repertorio iconográfico exclusivo de la corriente moderna. [710, 711]
 
+### Arte y símbolos de Ōmoto
+
+Las artes tradicionales japonesas adquieren un sentido religioso en Ōmoto; sus cuencos yōwan, caligrafía y poesía documentan la orientación creativa. El vínculo sintoísta no implica identidad con toda la iconografía de los santuarios. [712, 713, 714]
+
 ## Fuentes
 
 - The Metropolitan Museum of Art. [The Art of South and Southeast Asia: A Resource for Educators](https://resources.metmuseum.org/resources/metpublications/pdf/The_Art_of_South_and_Southeast_Asia_A_Resource_for_Educators.pdf). Apartados de iconografía budista.
@@ -2483,3 +2487,7 @@ La escritura, los clásicos y la actividad educativa evocan la continuidad de la
 
 710. [New Asia College, Farm Road Period, Chinese University of Hong Kong](https://www.na.cuhk.edu.hk/about-new-asia/farm-road-period/).
 711. [Tu Weiming, Internet Encyclopedia of Philosophy](https://iep.utm.edu/tu-weimi/).
+
+712. [Tools of Cooperation: The Arts, Ōmoto](https://oomoto.or.jp/wp/english/books/bankyo-dokon/tools-of-cooperation-the-arts/).
+713. [Frequently Asked Questions About Oomoto, artes y actividades](https://www.oomoto.or.jp/English/enFaq/indexfaq.html).
+714. [Postwar Renaissance, Bankyo Dokon](https://oomoto.or.jp/wp/english/books/bankyo-dokon/postwar-renaissance/).

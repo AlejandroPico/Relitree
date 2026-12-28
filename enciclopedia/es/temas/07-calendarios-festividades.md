@@ -1593,6 +1593,10 @@ Jiali ofrece modelos de bodas, iniciación, funerales y conmemoración ancestral
 
 No tiene un calendario litúrgico unificado. El estudio y la actividad cultural contemporánea pueden relacionarse con ceremonias confucianas de antecedentes diversos, sin que toda actividad filosófica sea ritual. [628, 629]
 
+### Calendario de Ōmoto
+
+Setsubun conmemora las revelaciones de 1892; hay festivales estacionales en Ayabe y Kameoka, ceremonias mensuales y actos de memoria. [630, 631, 632]
+
 ## Fuentes
 
 - U.S. Naval Observatory. [Introduction to Calendars](https://aa.usno.navy.mil/faq/calendars).
@@ -2307,3 +2311,7 @@ No tiene un calendario litúrgico unificado. El estudio y la actividad cultural 
 
 628. [Tu Weiming, Internet Encyclopedia of Philosophy](https://iep.utm.edu/tu-weimi/).
 629. [Sébastien Billioud and Joël Thoraval, The Sage and the People, Oxford University Press](https://academic.oup.com/book/10677).
+
+630. [Spiritual Centers, Ōmoto](https://oomoto.or.jp/wp/english/spiritual-centers/).
+631. [Organization and Activities, Ōmoto](https://oomoto.or.jp/wp/english/organization-and-activities/).
+632. [Oomoto's Setsubun Festival, documento institucional](https://www.oomoto.or.jp/English/enArkivo/setubun.html).

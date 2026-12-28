@@ -1,6 +1,8 @@
 # Relitree
 
-**Versión 1.8.162**
+**Versión 1.8.163**
+
+E51.7: Ōmoto ampliada a 10.119 palabras de cuerpo, 47 diagramas originales y 31 fuentes. Documenta Nao y Onisaburō, las dos represiones, las escrituras y doctrina, el calendario y el universalismo; actualiza siete dosieres transversales.
 
 E51.6: Nuevo confucianismo ampliado a 10.069 palabras de cuerpo, 44 diagramas originales y 27 fuentes. Distingue la renovación filosófica moderna de la tradición Song-Ming, desarrolla sus autores, manifiesto de 1958 y debates contemporáneos; actualiza los siete dosieres transversales.
 

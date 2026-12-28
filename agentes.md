@@ -130,7 +130,9 @@ Antes de retomar una fase, consultar el reparto y las casillas de `enciclopedia/
 
 ### Punto de relevo
 
-**Relevo actual (1.8.162).** E48 cerrada (7/7), E49 cerrada (12/12) y E50 cerrada (12/12). E51 iniciada (6/12). Siguiente: Ōmoto (E51.7, omoto).
+**Relevo actual (1.8.163).** E48 cerrada (7/7), E49 cerrada (12/12) y E50 cerrada (12/12). E51 iniciada (7/12). Siguiente: Escuela Quanzhen (E51.8, quanzhen).
+
+Relitree 1.8.163. E51.7: Ōmoto ampliada a 10.119 palabras de cuerpo, 47 diagramas originales y 31 fuentes. Documenta Nao y Onisaburō, las dos represiones, las escrituras y doctrina, el calendario y el universalismo; actualiza siete dosieres transversales.
 
 Relitree 1.8.162. E51.6: Nuevo confucianismo ampliado a 10.069 palabras de cuerpo, 44 diagramas originales y 27 fuentes. Distingue la renovación filosófica moderna de la tradición Song-Ming, desarrolla sus autores, manifiesto de 1958 y debates contemporáneos; actualiza los siete dosieres transversales.
 

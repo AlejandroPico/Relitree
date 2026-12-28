@@ -1945,6 +1945,10 @@ Daoxue: aprendizaje del Camino; li (理): principio o patrón; qi: fuerza materi
 
 Renovación filosófica contemporánea de las tradiciones confucianas. No confundir con el neoconfucianismo Song-Ming; su genealogía es intelectual. [834, 835]
 
+### Bankyō dōkon y Ōmoto
+
+Bankyō dōkon expresa la doctrina de Ōmoto de que las religiones comparten una raíz divina. Tatekae y tatenaoshi se refieren a la transformación y reconstrucción del mundo. [836, 837, 838]
+
 ## Fuentes
 
 - Relitree. [Guía para agentes y colaboradores](https://github.com/AlejandroPico/Relitree/blob/main/agentes.md).
@@ -2895,3 +2899,7 @@ Renovación filosófica contemporánea de las tradiciones confucianas. No confun
 
 834. [Modern Confucianism, Stanford Encyclopedia of Philosophy](https://plato.stanford.edu/entries/confucianism-modern/).
 835. [John Makeham (ed.), New Confucianism: A Critical Examination, Palgrave Macmillan](https://link.springer.com/book/10.1057/9781403982414).
+
+836. [Teachings and Scriptures, Ōmoto](https://oomoto.or.jp/wp/english/teachings-and-scriptures/).
+837. [The Early Years 3, Bankyo Dokon, Ōmoto](https://oomoto.or.jp/wp/english/books/bankyo-dokon/the-early-years-3/).
+838. [Tools of Cooperation: Joint Worship](https://oomoto.or.jp/wp/english/books/bankyo-dokon/tools-of-cooperation-joint-worship/).

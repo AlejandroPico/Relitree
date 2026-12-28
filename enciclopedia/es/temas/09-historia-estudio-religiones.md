@@ -1865,6 +1865,10 @@ La historiografía combina filosofía, historia educativa, exámenes, academias,
 
 La periodización que lo considera una tercera etapa y la declaración de 1958 ayudan a estudiar sus autores; su delimitación retrospectiva es discutida. [899, 900, 901]
 
+### Ōmoto en la historia religiosa del Japón imperial
+
+Las represiones de 1921 y 1935, la expansión mediante la prensa y la reorganización de posguerra ilustran el impacto de la política y los medios sobre el movimiento. [902, 903, 904]
+
 ## Fuentes
 
 - Talal Asad. [Genealogies of Religion](https://www.press.jhu.edu/books/title/1644/genealogies-religion). Johns Hopkins University Press, 1993.
@@ -2886,3 +2890,7 @@ La periodización que lo considera una tercera etapa y la declaración de 1958 a
 899. [Modern Confucianism, Stanford Encyclopedia of Philosophy](https://plato.stanford.edu/entries/confucianism-modern/).
 900. [John Makeham (ed.), New Confucianism: A Critical Examination, Palgrave Macmillan](https://link.springer.com/book/10.1057/9781403982414).
 901. [A Manifesto for a Re-appraisal of Sinology and Reconstruction of Chinese Culture, Indiana University](https://chinesethought.iu.edu/2018_conference.php).
+
+902. [Ōmoto, Encyclopedia of Shinto, Kokugakuin University](https://d-museum.kokugakuin.ac.jp/eos/detail/?id=9889).
+903. [Nancy K. Stalker, Prophet Motive: Deguchi Onisaburō, Oomoto, and the Rise of New Religions in Imperial Japan, University of Hawaiʻi Press](https://uhpress.hawaii.edu/title/prophet-motive-deguchi-onisaburo-oomoto-and-the-rise-of-new-religions-in-imperial-japan/).
+904. [The First and Second Oomoto Incidents, historia institucional](https://oomoto.or.jp/wp/english/history-of-oomoto/the-first-and-second-oomoto-incidents/).

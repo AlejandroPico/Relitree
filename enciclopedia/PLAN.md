@@ -1118,6 +1118,8 @@ Las primeras entregas cubren los movimientos judíos modernos. Los Saduceos se s
 
 ## Fase E51 · China, Japón y Corea · tradiciones (2/3)
 
+**Entrega 51.7.** Relitree 1.8.163. E51.7: Ōmoto ampliada a 10.119 palabras de cuerpo, 47 diagramas originales y 31 fuentes. Documenta Nao y Onisaburō, las dos represiones, las escrituras y doctrina, el calendario y el universalismo; actualiza siete dosieres transversales.
+
 **Entrega 51.6.** Relitree 1.8.162. E51.6: Nuevo confucianismo ampliado a 10.069 palabras de cuerpo, 44 diagramas originales y 27 fuentes. Distingue la renovación filosófica moderna de la tradición Song-Ming, desarrolla sus autores, manifiesto de 1958 y debates contemporáneos; actualiza los siete dosieres transversales.
 
 **Entrega 51.5.** Relitree 1.8.161. E51.5: monografía del Neoconfucianismo (10.361 palabras de cuerpo, 42 figuras originales y 32 fuentes), renovación Song, Zhu Xi, escuelas del principio y corazón-mente, Qing, Cuatro Libros, academias, ritual y recepción en Corea, Japón y Vietnam. Siete dossiers transversales actualizados. E51: 5/12.
@@ -1136,7 +1138,7 @@ Las primeras entregas cubren los movimientos judíos modernos. Los Saduceos se s
 - [x] [Muismo coreano](es/religiones/muismo.md) — 10.932 palabras de cuerpo, 46 figuras y 31 fuentes.
 - [x] [Neoconfucianismo](es/religiones/neoconfucianismo.md) — 10.361 palabras de cuerpo, 42 figuras y 32 fuentes.
 - [x] [Nuevo confucianismo](es/religiones/nuevo-confucianismo.md) — 10.069 palabras de cuerpo, 44 figuras y 27 fuentes.
-- Ōmoto (`omoto`)
+- [x] [Ōmoto](es/religiones/omoto.md) — 10.119 palabras de cuerpo, 47 figuras y 31 fuentes.
 - Escuela Quanzhen (`quanzhen`)
 - Enseñanza de las Tres en Una (`sanyi`)
 - Seichō-no-Ie (`seicho`)

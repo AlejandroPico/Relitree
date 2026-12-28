@@ -1766,6 +1766,10 @@ Zhu Xi organizó las Analectas, Mencio, Gran aprendizaje y Doctrina del justo me
 
 El tratado de Xiong Shili, los trabajos de Mou Zongsan y la declaración conjunta de 1958 son referencias de un corpus moderno abierto, no de un canon litúrgico exclusivo. [769, 770, 771]
 
+### Escrituras de Ōmoto
+
+Ofudesaki designa las transcripciones originales de Nao, editadas en el Ōmoto Shin’yū. El Reikai Monogatari de Onisaburō constituye el otro gran corpus reconocido. [772, 773, 774]
+
 ## Fuentes
 
 - UNESCO. [Tradition of Vedic chanting](https://ich.unesco.org/en/RL/vedic-chanting-00062).
@@ -2642,3 +2646,7 @@ El tratado de Xiong Shili, los trabajos de Mou Zongsan y la declaración conjunt
 769. [Xiong Shili, New Treatise on the Uniqueness of Consciousness, Yale University Press](https://yalebooks.yale.edu/book/9780300191578/new-treatise-on-the-uniqueness-of-consciousness/).
 770. [Mou Zongsan, Internet Encyclopedia of Philosophy](https://iep.utm.edu/zongsan/).
 771. [Manifesto, East Asia and the West database, University of Zurich](https://www.e-aoi.uzh.ch/apps/china-west/entities/4641).
+
+772. [Frequently Asked Questions about Oomoto](https://oomoto.or.jp/wp/english/faq/).
+773. [Teachings and Scriptures, Ōmoto](https://oomoto.or.jp/wp/english/teachings-and-scriptures/).
+774. [The Early Years 3, Bankyo Dokon, Ōmoto](https://oomoto.or.jp/wp/english/books/bankyo-dokon/the-early-years-3/).

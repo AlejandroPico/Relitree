@@ -1638,6 +1638,10 @@ China, Corea, Japón y Vietnam desarrollaron recepciones propias. Las academias 
 
 China continental, Hong Kong, Taiwán y los intercambios internacionales constituyen ámbitos de actividad intelectual; el número de lectores, participantes y fieles no es un dato intercambiable. [695, 696, 697]
 
+### Distribución de Ōmoto
+
+Ayabe y Kameoka son los centros principales en Japón. Existen redes internacionales, especialmente en Brasil; la cifra institucional de 182.613 se refiere a 1997 y no se extrapola. [698, 699]
+
 ## Fuentes
 
 - Conrad Hackett y colaboradores. [How the Global Religious Landscape Changed From 2010 to 2020](https://www.pewresearch.org/religion/2025/06/09/how-the-global-religious-landscape-changed-from-2010-to-2020/). Pew Research Center, 2025.
@@ -2415,3 +2419,6 @@ China continental, Hong Kong, Taiwán y los intercambios internacionales constit
 695. [John Makeham (ed.), New Confucianism: A Critical Examination, Palgrave Macmillan](https://link.springer.com/book/10.1057/9781403982414).
 696. [New Asia College, Farm Road Period, Chinese University of Hong Kong](https://www.na.cuhk.edu.hk/about-new-asia/farm-road-period/).
 697. [Sébastien Billioud and Joël Thoraval, The Sage and the People, Oxford University Press](https://academic.oup.com/book/10677).
+
+698. [Spiritual Centers, Ōmoto](https://oomoto.or.jp/wp/english/spiritual-centers/).
+699. [Organization and Activities, Ōmoto](https://oomoto.or.jp/wp/english/organization-and-activities/).

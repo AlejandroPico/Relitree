@@ -263,6 +263,10 @@ El [[neoconfucianismo|Neoconfucianismo]] surge de la renovación del confucianis
 
 La corriente moderna, iniciada de forma orientativa en 1921, reelaboró conceptos confucianos en diálogo con tradiciones budistas y filosofías europeas; no equivale a la historia Song-Ming. Véase [[nuevo-confucianismo|Nuevo confucianismo]]. [66, 67]
 
+### Ōmoto y las nuevas religiones japonesas
+
+Ōmoto surgió de las revelaciones atribuidas a Nao Deguchi en 1892. La colaboración de Onisaburō y los contactos iniciales con Konkōkyō contribuyeron a una identidad propia de contexto sintoísta. Véase [[omoto|Ōmoto]]. [68, 69, 70]
+
 ## Fuentes
 
 1. Smithsonian Institution, Human Origins Program. [Burial](https://humanorigins.si.edu/evidence/behavior/burial).
@@ -349,3 +353,7 @@ La corriente moderna, iniciada de forma orientativa en 1921, reelaboró concepto
 
 66. [Modern Confucianism, Stanford Encyclopedia of Philosophy](https://plato.stanford.edu/entries/confucianism-modern/).
 67. [John Makeham (ed.), New Confucianism: A Critical Examination, Palgrave Macmillan](https://link.springer.com/book/10.1057/9781403982414).
+
+68. [Ōmoto, Encyclopedia of Shinto, Kokugakuin University](https://d-museum.kokugakuin.ac.jp/eos/detail/?id=9889).
+69. [Nancy K. Stalker, Prophet Motive: Deguchi Onisaburō, Oomoto, and the Rise of New Religions in Imperial Japan, University of Hawaiʻi Press](https://uhpress.hawaii.edu/title/prophet-motive-deguchi-onisaburo-oomoto-and-the-rise-of-new-religions-in-imperial-japan/).
+70. [Deguchi Nao, Encyclopedia of Shinto, Kokugakuin University](https://d-museum.kokugakuin.ac.jp/eos/detail/?id=9586).
