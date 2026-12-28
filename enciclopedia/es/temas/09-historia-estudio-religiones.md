@@ -1821,6 +1821,10 @@ La institucionalización imperial y los exámenes se distinguen de la formación
 
 El movimiento de Na Cheol participó en redes independentistas, educativas y religiosas entre Corea y Manchuria. Se distingue afiliación institucional de cooperación política. Véase [[daejongismo|Daejongismo]]. [860, 861, 862]
 
+### Linajes de autoridad jeungsanistas
+
+Se distinguen el discipulado, la revelación reivindicada, el parentesco y la continuidad administrativa de las ramas relacionadas con Gang. Véase [[jeungsanismo|Jeungsanismo]]. [863, 864, 865, 866]
+
 ## Fuentes
 
 - Talal Asad. [Genealogies of Religion](https://www.press.jhu.edu/books/title/1644/genealogies-religion). Johns Hopkins University Press, 1993.
@@ -2792,3 +2796,8 @@ El movimiento de Na Cheol participó en redes independentistas, educativas y rel
 860. [David W. Kim: Patriotic Daejonggyo](https://portalcris.vdu.lt/server/api/core/bitstreams/5bae65b7-8094-4386-8cc2-0880ad336df9/content).
 861. [Jeong Young-hun: Hongam Nacheol's Religious Nationalism](https://www.kci.go.kr/kciportal/landing/article.kci?arti_id=ART000978534).
 862. [Academy of Korean Studies: Daejong Hakwon](https://encykorea.aks.ac.kr/Article/E0014797).
+
+863. [Academy of Korean Studies: Seondogyo](https://encykorea.aks.ac.kr/Article/E0028658).
+864. [Academy of Korean Studies: Jeungsan Beopjonggyo](https://encykorea.aks.ac.kr/Article/E0054026).
+865. [Bonbu and Bangmyeon: The Lineage Principle in Daesoon Jinrihoe](https://www.jdaos.org/archive/view_article?pid=jdaos-35-0-427).
+866. [Daesoon Jinrihoe in Perspective: New Religions and their Development over Time](https://www.accesson.kr/jdtrea/v.1/1/61/28182).

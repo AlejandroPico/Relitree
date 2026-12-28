@@ -1549,6 +1549,10 @@ Las conmemoraciones de Confucio, los ritos de las academias y las prácticas de 
 
 Junggwangjeol, Eocheonjeol, Gagyeongjeol y Gaecheonjeol son conmemoraciones de la tradición; se distingue el calendario lunar de la fecha cívica gregoriana del 3 de octubre. Véase [[daejongismo|Daejongismo]]. [596, 597, 598, 599]
 
+### Calendarios de las ramas jeungsanistas
+
+Las fiestas en memoria de Gang y los dirigentes de cada línea difieren según organización y calendario. Hwacheonjeol se documenta en Taegeukdo y Daesoon; Jeungsando conmemora además a Go Ban-rye. Véase [[jeungsanismo|Jeungsanismo]]. [600, 601]
+
 ## Fuentes
 
 - U.S. Naval Observatory. [Introduction to Calendars](https://aa.usno.navy.mil/faq/calendars).
@@ -2222,3 +2226,6 @@ Junggwangjeol, Eocheonjeol, Gagyeongjeol y Gaecheonjeol son conmemoraciones de l
 597. [Academy of Korean Studies: Eocheonjeol](https://encykorea.aks.ac.kr/Article/E0036121).
 598. [Academy of Korean Studies: Gagyeongjeol](https://encykorea.aks.ac.kr/Article/E0000028).
 599. [National Folk Museum of Korea: Gaecheonjeol](https://www.nfm.go.kr/user/month12Bbs/english/81/977/Month12BbsEngList.do?bbsCategoryIdxs=&bbsDataIdx=20605).
+
+600. [Academy of Korean Studies: Jeungsando](https://encykorea.aks.ac.kr/Article/E0054025).
+601. [Academy of Korean Studies: Hwa cheon jeol](https://encykorea.aks.ac.kr/Article/E0064901).

@@ -219,6 +219,10 @@ La [[china-pop|religión tradicional china]] conserva prácticas ancestrales y r
 
 [[daejongismo|Daejongismo]] distingue el relato medieval de Dangun, los cultos a Dangun y la organización de Na Cheol proclamada en 1909. Se trata de una nueva religión con identidad de restauración. [33, 34, 35]
 
+### Jeungsanismo y la formación de una familia religiosa
+
+[[jeungsanismo|Jeungsanismo]] se forma a partir de Gang Il-sun (1871–1909), con actividad decisiva desde 1901 y múltiples líneas posteriores. Su contexto Donghak constituye influencia histórica, no cisma institucional. [36, 37, 38]
+
 ## Fuentes
 
 1. Smithsonian Institution, Human Origins Program. [Burial](https://humanorigins.si.edu/evidence/behavior/burial).
@@ -262,3 +266,7 @@ La [[china-pop|religión tradicional china]] conserva prácticas ancestrales y r
 33. [Academy of Korean Studies: Daejonggyo](https://encykorea.aks.ac.kr/Article/E0014791).
 34. [National Folk Museum of Korea: Myth of Dangun](https://folkency.nfm.go.kr/en/topic/detail/5336).
 35. [Academy of Korean Studies: nuevas religiones](https://encykorea.aks.ac.kr/Article/E0033382).
+
+36. [Academy of Korean Studies: Jeungsangyo](https://encykorea.aks.ac.kr/Article/E0054020).
+37. [Academy of Korean Studies: Gang Il-sun](https://encykorea.aks.ac.kr/Article/E0001363).
+38. [Academy of Korean Studies: Cheonji gongsa](https://encykorea.aks.ac.kr/Article/E0056041).

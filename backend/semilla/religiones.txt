@@ -501,7 +501,7 @@ kurozumikyo|Kurozumikyō|aso|1814||mon|1|shinto||Primera de las nuevas religione
 rime|Movimiento rimé|aso|1850||nte|1|nyingma|kagyu,sakya|Corriente no sectaria que preservó las enseñanzas de todas las escuelas tibetanas.
 konkokyo|Konkōkyō|aso|1859||mon|1|shinto||Nueva religión sintoísta de mediación entre el fiel y la divinidad.
 shinto-estatal|Sintoísmo estatal|aso|1868|1945|pol|2|shinto||Culto oficial al emperador impuesto en el Japón imperial.
-jeungsanismo|Jeungsanismo|aso|1901||sin|1|cheondo:cisma|muismo|Familia de religiones coreanas que veneran a Kang Jeungsan como Dios encarnado.
+jeungsanismo|Jeungsanismo|aso|1901||sin|1||muismo,cheondo|Familia de nuevas religiones coreanas vinculadas a Gang Jeungsan, la reordenación del universo, la resolución de agravios y el beneficio mutuo.
 daejongismo|Daejongismo|aso|1909||neo|1||muismo|Nueva religión coreana proclamada por Na Cheol en 1909 como restauración de la enseñanza de Dangun, centrada en la unidad divina, el cultivo y el beneficio humano.
 nuevo-confucianismo|Nuevo confucianismo|aso|1921||fil|1|neoconfucianismo||Renovación del pensamiento confuciano en diálogo con la filosofía occidental.
 reiyukai|Reiyūkai|aso|1925||nte|1|nichiren||Movimiento laico que une el Sutra del Loto y el culto a los antepasados.

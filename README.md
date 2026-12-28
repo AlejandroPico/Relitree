@@ -1,6 +1,8 @@
 # Relitree
 
-**Versión 1.8.151**
+**Versión 1.8.152**
+
+E50.8 completa Jeungsanismo (10.315 palabras de cuerpo, 42 esquemas originales y 29 referencias numeradas). Gang Il-sun, Cheonji gongsa, gaebyeok, haewon, sangsaeng, Go Ban-rye, Bocheongyo, Mireuk bulgyo, Jeungsan Beopjonggyo, Jo Jeongsan, Taegeukdo, Daesoon Jinrihoe y Jeungsando; escrituras, ritos, calendarios, instituciones y medición. Daesoon Jinrihoe: 41.176 personas censadas en Corea del Sur en 2015 (aprox. 0,084 %), no total jeungsanista. Se retira el cisma desde Cheondoísmo, se conserva su antecedente Donghak como influencia histórica y el trasfondo del muismo; se conserva fecha y tipo, y se sustituye el motivo de estepa por un icono original de los tres ámbitos, no emblema oficial. Revisión acumulativa de E01 (04–10). E50: ocho de doce fichas completas. Siguiente: Cultos Jōmon (E50.9, jomon).
 
 E50.7 completa Daejongismo (10.532 palabras de cuerpo, 31 esquemas originales y 33 referencias numeradas). Dangun y Gojoseon, Na Cheol y restauración en 1909, cambio de nombre (1910), sucesión, Manchuria, educación e independencia, persecución y posguerra, Samilsingo, Cheonbugyeong, Sinsagi, unidad divina, cultivo, cinco principios, organización y cuatro fiestas. Corea del Sur 2015: 3.101 personas (aprox. 0,006 %); sin cifra mundial comparable. Se reemplaza la derivación desde muismo por influencia histórica y se conserva la fecha y el icono. Revisión acumulativa de E01 (04–10). E50: siete de doce fichas completas. Siguiente: Jeungsanismo (E50.8, jeungsanismo).
 

@@ -1626,6 +1626,10 @@ En [[confucianismo|Confucianismo]] los templos, las tablillas y objetos de ofren
 
 Círculo, cuadrado y triángulo representan Cielo, Tierra y ser humano en el sistema ritual y cosmológico de [[daejongismo|Daejongismo]]. El icono de Relitree sintetiza el motivo. [680, 681]
 
+### Tres ámbitos y símbolos jeungsanistas
+
+Las imágenes cosmológicas y de memoria sagrada remiten a contextos institucionales distintos; no hay un emblema universal documentado. El icono de [[jeungsanismo|Jeungsanismo]] representa didácticamente los tres ámbitos. [682, 683, 684]
+
 ## Fuentes
 
 - The Metropolitan Museum of Art. [The Art of South and Southeast Asia: A Resource for Educators](https://resources.metmuseum.org/resources/metpublications/pdf/The_Art_of_South_and_Southeast_Asia_A_Resource_for_Educators.pdf). Apartados de iconografía budista.
@@ -2398,3 +2402,7 @@ Círculo, cuadrado y triángulo representan Cielo, Tierra y ser humano en el sis
 
 680. [Academy of Korean Studies: Daejonggyo](https://encykorea.aks.ac.kr/Article/E0014791).
 681. [Academy of Korean Studies: Cheonbugyeong](https://encykorea.aks.ac.kr/Article/E0055893).
+
+682. [Academy of Korean Studies: Cheonji gongsa](https://encykorea.aks.ac.kr/Article/E0056041).
+683. [Daesoon Jinrihoe: presentación institucional](https://eng.daesoon.org/en/introduction/aboutus).
+684. [Daesoon Jinrihoe: escrituras](https://eng.daesoon.org/en/teachings/scriptures).

@@ -1594,6 +1594,10 @@ El alcance cultural de [[confucianismo|Confucianismo]] no equivale al número de
 
 UNdata registra 3.101 personas en la categoría Taejong-gyo en el censo surcoreano de 2015, no una cifra mundial actual. Véase [[daejongismo|Daejongismo]]. [665]
 
+### Jeungsanismo y afiliación censal
+
+UNdata registra 41.176 personas en Daesoonjillihoi en el censo surcoreano de 2015. No es el total de la familia [[jeungsanismo|Jeungsanismo]] y no se suma a estimaciones institucionales. [666]
+
 ## Fuentes
 
 - Conrad Hackett y colaboradores. [How the Global Religious Landscape Changed From 2010 to 2020](https://www.pewresearch.org/religion/2025/06/09/how-the-global-religious-landscape-changed-from-2010-to-2020/). Pew Research Center, 2025.
@@ -2328,3 +2332,5 @@ UNdata registra 3.101 personas en la categoría Taejong-gyo en el censo surcorea
 664. [Pew Research Center: Confucianism, Taoism and Chinese Folk Religions](https://www.pewresearch.org/religion/2023/08/30/confucianism-taoism-and-chinese-folk-religions/).
 
 665. [UNdata: población por religión, República de Corea, 2015](https://data.un.org/Data.aspx?d=POP&f=tableCode%3A28%3BcountryCode%3A410).
+
+666. [UNdata: población por religión de la República de Corea](https://data.un.org/Data.aspx?d=POP&f=tableCode%3A28%3BcountryCode%3A410).

@@ -1722,6 +1722,10 @@ En el confucianismo se distinguen los conjuntos clásicos, las Analectas y el pr
 
 Samilsingo (366 caracteres), Cheonbugyeong (81 caracteres; reconocido formalmente en 1975) y Sinsagi se distinguen de los tratados de comentario. Véase [[daejongismo|Daejongismo]]. [736, 737, 738]
 
+### Repertorios de las ramas jeungsanistas
+
+Se distinguen Hyeonmugyeong, las recopilaciones de 1926 y 1929, Jeon-gyeong de Daesoon Jinrihoe y Dojeon de Jeungsando. Véase [[jeungsanismo|Jeungsanismo]]. [739, 740, 741, 742, 743]
+
 ## Fuentes
 
 - UNESCO. [Tradition of Vedic chanting](https://ich.unesco.org/en/RL/vedic-chanting-00062).
@@ -2554,3 +2558,9 @@ Samilsingo (366 caracteres), Cheonbugyeong (81 caracteres; reconocido formalment
 736. [Academy of Korean Studies: Samilsingo](https://encykorea.aks.ac.kr/Article/E0026769).
 737. [Academy of Korean Studies: Cheonbugyeong](https://encykorea.aks.ac.kr/Article/E0055893).
 738. [Academy of Korean Studies: Sinsagi](https://encykorea.aks.ac.kr/Article/E0033030).
+
+739. [Academy of Korean Studies: Hyeonmugyeong](https://encykorea.aks.ac.kr/Article/E0063331).
+740. [Academy of Korean Studies: Jeungsan cheonsa gongsa gi](https://encykorea.aks.ac.kr/Article/E0054033).
+741. [Academy of Korean Studies: Daesoon jeongyeong](https://encykorea.aks.ac.kr/Article/E0014531).
+742. [Daesoon Jinrihoe: escrituras](https://eng.daesoon.org/en/teachings/scriptures).
+743. [Academy of Korean Studies: Jeungsando](https://encykorea.aks.ac.kr/Article/E0054025).

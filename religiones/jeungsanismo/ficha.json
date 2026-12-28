@@ -5,19 +5,15 @@
   "fin": null,
   "tipo": "sin",
   "importancia": 1,
-  "padres": [
-    {
-      "id": "cheondo",
-      "relacion": "cisma"
-    }
-  ],
+  "padres": [],
   "influencias": [
-    "muismo"
+    "muismo",
+    "cheondo"
   ],
   "icono": {
     "archivo": "icono.svg",
     "fuente": "propio",
-    "motivo": "sol y luna de la estepa",
+    "motivo": "Tres ámbitos interrelacionados (Cielo, Tierra y humanidad): esquema didáctico de Cheonji gongsa, no emblema confesional",
     "licencia": "Dibujo original de Relitree",
     "autor": "Relitree"
   }

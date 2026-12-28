@@ -1901,6 +1901,10 @@ Ren (humanidad), yi (rectitud), li (rito), zhi (sabiduría) y xin (fiabilidad) d
 
 Samsin ilche (unidad divina), samjin gwiril (retorno de los tres elementos verdaderos a la unidad), hongik ingan (beneficio humano amplio) y sambeop (tres vías de cultivo) se explican en [[daejongismo|Daejongismo]]. [800, 801, 802]
 
+### Conceptos jeungsanistas
+
+Cheonji gongsa (reordenación del universo), gaebyeok (apertura), haewon (resolución de agravios), sangsaeng (beneficio recíproco) y Sangje se desarrollan en [[jeungsanismo|Jeungsanismo]]. [803, 804, 805]
+
 ## Fuentes
 
 - Relitree. [Guía para agentes y colaboradores](https://github.com/AlejandroPico/Relitree/blob/main/agentes.md).
@@ -2807,3 +2811,7 @@ Samsin ilche (unidad divina), samjin gwiril (retorno de los tres elementos verda
 800. [Academy of Korean Studies: Samilsingo](https://encykorea.aks.ac.kr/Article/E0026769).
 801. [Academy of Korean Studies: Jongrigwan](https://encykorea.aks.ac.kr/Article/E0052924).
 802. [Academy of Korean Studies: Sambeop hoetong](https://encykorea.aks.ac.kr/Article/E0026601).
+
+803. [Academy of Korean Studies: Jeungsangyo](https://encykorea.aks.ac.kr/Article/E0054020).
+804. [Academy of Korean Studies: Cheonji gongsa](https://encykorea.aks.ac.kr/Article/E0056041).
+805. [Daesoon Jinrihoe: doctrina](https://eng.idaesoon.or.kr/en/teachings/doctrines).
