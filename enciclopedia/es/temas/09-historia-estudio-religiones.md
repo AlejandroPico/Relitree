@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 13489
+palabras: 13533
 fuentes:
   - "https://fid4sa-repository.ub.uni-heidelberg.de/110/1/VedicCanon_1997.pdf"
   - "https://ich.unesco.org/en/RL/vedic-chanting-00062"
@@ -878,6 +878,11 @@ fuentes:
   - "https://www.degruyterbrill.com/document/doi/10.1515/9781501505294/html"
   - "https://www.sciencedirect.com/science/article/pii/S0278416517300041"
   - "https://www.si.edu/exhibitions/anyang-chinas-ancient-city-kings%3Aevent-exhib-6646"
+  - "https://www.goldenelixir.com/publications/eot_shangqing.html"
+  - "https://www.ucpress.edu/books/a-fourth-century-daoist-family"
+  - "https://ctext.org/datawiki.pl?if=en&res=338848"
+  - "https://www.tandfonline.com/doi/full/10.1080/23729988.2016.1245979"
+  - "https://www.cambridge.org/core/journals/journal-of-asian-studies/article/gender-power-and-talent-the-journey-of-daoist-priestesses-in-tang-china-by-jinhua-jia-new-york-columbia-university-press-2018-xxxvi-324-pp-isbn-9780231184441-cloth-also-available-as-ebook/9EB159A86D980C6427B9105DC1FFE9E1"
 ---
 
 # Historia del estudio de las religiones
@@ -1903,6 +1908,10 @@ La [[sekai|Iglesia Mesiánica Mundial]] permite comparar la trayectoria transnac
 ### Investigación de Yinxu y los problemas interpretativos Shang
 
 El reconocimiento moderno de las inscripciones y las excavaciones sistemáticas desde 1928 cambiaron el estudio de la [[shang|religión Shang]]. El archivo de Huayuanzhuang Este y los análisis bioarqueológicos amplían perspectivas; Eno y Allan ofrecen lecturas distintas sobre Di y su relación con conceptos posteriores. No se debe identificar hipótesis historiográficas con testimonios antiguos explícitos. [919, 920, 921, 922, 923]
+
+### Crítica textual de la escuela Shangqing
+
+Los estudios de [[shangqing|Shangqing]] distinguen las revelaciones de Yang Xi, los trabajos de recopilación de Tao Hongjing y el establecimiento institucional posterior. Robinet y Bokenkamp examinan su formación y recepción; los trabajos de Jia sobre Zuowang lun ejemplifican la revisión moderna de atribuciones tradicionales. [924, 925, 926, 927, 928]
 
 ## Fuentes
 
@@ -2953,3 +2962,9 @@ El reconocimiento moderno de las inscripciones y las excavaciones sistemáticas 
 921. [Adam C. Schwartz, The Oracle Bone Inscriptions from Huayuanzhuang East](https://www.degruyterbrill.com/document/doi/10.1515/9781501505294/html).
 922. [Cheung et al., Diets, social roles, and geographical origins of sacrificial victims at the royal cemetery at Yinxu, Shang China](https://www.sciencedirect.com/science/article/pii/S0278416517300041).
 923. [Smithsonian, Anyang: China’s Ancient City of Kings (exposición)](https://www.si.edu/exhibitions/anyang-chinas-ancient-city-kings%3Aevent-exhib-6646).
+
+924. [Isabelle Robinet, Shangqing (Highest Clarity), The Encyclopedia of Taoism](https://www.goldenelixir.com/publications/eot_shangqing.html).
+925. [Stephen R. Bokenkamp, A Fourth-Century Daoist Family: The Zhen'gao (University of California Press)](https://www.ucpress.edu/books/a-fourth-century-daoist-family).
+926. [Chinese Text Project, Zhen Gao](https://ctext.org/datawiki.pl?if=en&res=338848).
+927. [Jinhua Jia, Study on the two Daoist treatises of ‘Sitting in Oblivion’](https://www.tandfonline.com/doi/full/10.1080/23729988.2016.1245979).
+928. [Journal of Asian Studies, reseña de Gender, Power, and Talent](https://www.cambridge.org/core/journals/journal-of-asian-studies/article/gender-power-and-talent-the-journey-of-daoist-priestesses-in-tang-china-by-jinhua-jia-new-york-columbia-university-press-2018-xxxvi-324-pp-isbn-9780231184441-cloth-also-available-as-ebook/9EB159A86D980C6427B9105DC1FFE9E1).

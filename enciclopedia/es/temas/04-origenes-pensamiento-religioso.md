@@ -1,7 +1,7 @@
 ---
 estado: completo
 fase: E01
-palabras: 6109
+palabras: 6162
 ficha_resumen: {"Objeto": "Evidencias arqueológicas anteriores a los testimonios escritos", "Casos": "África meridional, Asia occidental, meridional, oriental y sudoriental; Europa", "Método": "Contexto, datación e interpretación"}
 fuentes:
   - "https://humanorigins.si.edu/evidence/behavior/burial"
@@ -39,6 +39,10 @@ fuentes:
   - "https://whc.unesco.org/en/list/1114/"
   - "https://www.cambridge.org/core/books/abs/cambridge-history-of-ancient-china/shang-chinas-first-historical-dynasty/CBBB66E6FE74948F988903AA3E4984C2"
   - "https://museum.sinica.edu.tw/en/exhibition/27/item/3/"
+  - "https://www.goldenelixir.com/publications/eot_shangqing.html"
+  - "https://plato.stanford.edu/entries/daoism-religion/"
+  - "https://scholarworks.iu.edu/dspace/items/1f50bce6-08c2-469c-b866-cffba6985cef"
+  - "https://cup.cuhk.edu.hk/chinesepress/journal/DAO6/DAO6_247-268.pdf"
 ---
 
 # Los orígenes del pensamiento religioso en la prehistoria
@@ -299,6 +303,10 @@ La [[sekai|Iglesia Mesiánica Mundial]] surgió de la trayectoria de Mokichi Oka
 
 La [[shang|religión Shang]] se reconstruye principalmente a partir de las evidencias del último período de la dinastía: los archivos oraculares, los santuarios y los enterramientos de Yinxu. Los antecedentes neolíticos no equivalen a una única confesión. La corte articuló el culto ancestral y las consultas divinas con la autoridad política, sin que esto permita generalizar sus creencias a toda la población. [83, 84, 85]
 
+### Shangqing: revelación y reorganización daoísta
+
+La [[shangqing|escuela Shangqing]] se formó en Jiangnan a partir de un corpus atribuido a revelaciones a Yang Xi entre 364 y 370. Integra tradiciones meridionales, elementos de los Maestros Celestiales y contactos con repertorios budistas. El desarrollo de Maoshan bajo Tao Hongjing muestra el tránsito de un conjunto manuscrito a una tradición institucional. [86, 87, 88, 89]
+
 ## Fuentes
 
 1. Smithsonian Institution, Human Origins Program. [Burial](https://humanorigins.si.edu/evidence/behavior/burial).
@@ -409,3 +417,8 @@ La [[shang|religión Shang]] se reconstruye principalmente a partir de las evide
 83. [UNESCO, Yin Xu](https://whc.unesco.org/en/list/1114/).
 84. [David N. Keightley, The Shang: China’s First Historical Dynasty](https://www.cambridge.org/core/books/abs/cambridge-history-of-ancient-china/shang-chinas-first-historical-dynasty/CBBB66E6FE74948F988903AA3E4984C2).
 85. [Academia Sinica, Oracle Bone (Longshan)](https://museum.sinica.edu.tw/en/exhibition/27/item/3/).
+
+86. [Isabelle Robinet, Shangqing (Highest Clarity), The Encyclopedia of Taoism](https://www.goldenelixir.com/publications/eot_shangqing.html).
+87. [Fabrizio Pregadio, Religious Daoism, Stanford Encyclopedia of Philosophy](https://plato.stanford.edu/entries/daoism-religion/).
+88. [Jonathan E. E. Pettit, Learning from Maoshan: Temple Construction in Early Medieval China](https://scholarworks.iu.edu/dspace/items/1f50bce6-08c2-469c-b866-cffba6985cef).
+89. [Stephen R. Bokenkamp, reseña de préstamos budistas en las escrituras Shangqing (Daoism: Religion, History and Society)](https://cup.cuhk.edu.hk/chinesepress/journal/DAO6/DAO6_247-268.pdf).

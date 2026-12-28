@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 12626
+palabras: 12674
 fuentes:
   - "https://books.google.com/books?vid=ISBN0521438780"
   - "https://academic.oup.com/book/36659"
@@ -609,6 +609,8 @@ fuentes:
   - "https://www.cambridge.org/core/books/abs/cambridge-history-of-ancient-china/shang-chinas-first-historical-dynasty/CBBB66E6FE74948F988903AA3E4984C2"
   - "https://museum.sinica.edu.tw/en/collection/7/item/268/"
   - "https://www.cambridge.org/core/books/animals-through-chinese-history/shang-sacrificial-animals/59C7BFD49250F99D3001C4682743D925"
+  - "https://www.goldenelixir.com/publications/eot_shangqing.html"
+  - "https://mitpressbookstore.mit.edu/book/9780791413609"
 ---
 
 # Calendarios y festividades del mundo
@@ -1629,6 +1631,10 @@ La [[sekai|Iglesia Mesiánica Mundial]] asocia el 15 de junio con el episodio de
 
 Los registros de la [[shang|religión Shang]] identificaban días con combinaciones sucesivas de diez troncos y doce ramas, cuyo ciclo completo es de sesenta. Las series de conmemoraciones ancestrales relacionaban esta organización del tiempo con el culto; se debe distinguir la datación relativa inscrita de las conversiones cronológicas modernas y de los sistemas zodiacales posteriores. [645, 646, 647]
 
+### Ritmos del cultivo Shangqing
+
+Los materiales de la [[shangqing|escuela Shangqing]] relacionan la práctica interior con ritmos celestes, secuencias rituales y ciclos. Se distingue una ocasión prescrita en una escritura concreta de una festividad universal y de la cronología de las revelaciones de 364–370. Los calendarios medievales requieren sus propios criterios documentales. [648, 649, 650]
+
 ## Fuentes
 
 - U.S. Naval Observatory. [Introduction to Calendars](https://aa.usno.navy.mil/faq/calendars).
@@ -2367,3 +2373,7 @@ Los registros de la [[shang|religión Shang]] identificaban días con combinacio
 645. [David N. Keightley, The Shang: China’s First Historical Dynasty](https://www.cambridge.org/core/books/abs/cambridge-history-of-ancient-china/shang-chinas-first-historical-dynasty/CBBB66E6FE74948F988903AA3E4984C2).
 646. [Academia Sinica, Oracle Bone Set Ping 0028 and 0030](https://museum.sinica.edu.tw/en/collection/7/item/268/).
 647. [Adam C. Schwartz, Shang Sacrificial Animals](https://www.cambridge.org/core/books/animals-through-chinese-history/shang-sacrificial-animals/59C7BFD49250F99D3001C4682743D925).
+
+648. [Isabelle Robinet, Shangqing (Highest Clarity), The Encyclopedia of Taoism](https://www.goldenelixir.com/publications/eot_shangqing.html).
+649. [Fabrizio Pregadio, Religious Daoism, Stanford Encyclopedia of Philosophy](https://plato.stanford.edu/entries/daoism-religion/).
+650. [Isabelle Robinet, Taoist Meditation: The Mao-shan Tradition of Great Purity (SUNY Press)](https://mitpressbookstore.mit.edu/book/9780791413609).

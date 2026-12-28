@@ -2426,8 +2426,8 @@
  },
  "shangqing": {
   "nombre": "Escuela Shangqing",
-  "alias": [],
-  "resumen": "Taoísmo de la Suprema Claridad, basado en la meditación y la visualización."
+  "alias": ["Shàngqīng","Suprema Claridad","Maoshan","Shang-ch'ing"],
+  "resumen": "Tradición daoísta de la Suprema Claridad, formada a partir de las revelaciones de Yang Xi (364–370) y consolidada por Tao Hongjing en Maoshan; integra escrituras, visualización, cosmología y cultivo personal."
  },
  "lingbao": {
   "nombre": "Escuela Lingbao",

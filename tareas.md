@@ -4,6 +4,8 @@ El registro de entregas recoge el trabajo incorporado. Las fases pendientes deta
 
 ## Registro de entregas
 
+- [x] Relitree 1.8.169. E52.1: Escuela Shangqing — monografía ampliada a 11.508 palabras de cuerpo, 31 diagramas originales y 19 referencias. Documenta el origen de las revelaciones, Wei Huacun, la recopilación de Tao Hongjing, el canon, los mapas simbólicos del cuerpo y el desarrollo Tang-Song; actualiza siete dosieres transversales. E52: 1/9.
+
 - [x] Relitree 1.8.168. E51.12: Religión Shang ampliada a 11.515 palabras de cuerpo, 28 diagramas originales y 28 referencias. Documenta Yinxu, los huesos oraculares, el calendario sexagenario, Di y sus interpretaciones, los cultos ancestrales, Fu Hao, la cultura ritual del bronce y la transición Zhou; actualiza siete dosieres transversales. E51: 12/12; fase cerrada.
 
 - [x] Relitree 1.8.167. E51.11: Iglesia Mesiánica Mundial ampliada a 10.919 palabras de cuerpo, 28 diagramas originales y 30 referencias. Documenta la fundación, los escritos, el johrei, los espacios sagrados, las instituciones culturales y agrícolas, la expansión internacional y las divisiones organizativas; actualiza siete dosieres transversales. E51: 11/12.

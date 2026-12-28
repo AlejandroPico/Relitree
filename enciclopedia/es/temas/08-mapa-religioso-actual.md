@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 12906
+palabras: 12956
 fuentes:
   - "https://www.pewresearch.org/religion/2025/06/09/hindu-population-change/"
   - "https://pluralism.org/hinduism"
@@ -685,6 +685,9 @@ fuentes:
   - "https://www.cambridge.org/core/books/abs/cambridge-history-of-ancient-china/shang-chinas-first-historical-dynasty/CBBB66E6FE74948F988903AA3E4984C2"
   - "https://www.si.edu/spotlight/anyang"
   - "https://www.metmuseum.org/de/essays/shang-and-zhou-dynasties-the-bronze-age-of-china"
+  - "https://www.goldenelixir.com/publications/eot_shangqing.html"
+  - "https://scholarworks.iu.edu/dspace/items/1f50bce6-08c2-469c-b866-cffba6985cef"
+  - "https://www.encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/sima-chengzhen"
 ---
 
 # Mapa religioso actual: demografía y tendencias
@@ -1675,6 +1678,10 @@ La [[sekai|Iglesia Mesiánica Mundial]] posee una trayectoria especialmente docu
 
 La [[shang|religión Shang]] está vinculada históricamente al norte de China y de manera especialmente documentada a Yinxu, en Anyang, Henan. El área arqueológica conservada no equivale a todo el territorio dinástico ni permite establecer un censo religioso. Las continuidades rituales con tradiciones chinas posteriores deben investigarse mediante evidencias de las épocas intermedias. [714, 715, 716, 717]
 
+### Maoshan y presencia histórica Shangqing
+
+La [[shangqing|escuela Shangqing]] está históricamente vinculada con Jiangnan y Maoshan, además de otros centros asociados a maestros de época Tang como Sima Chengzhen. El mantenimiento de textos y lugares no equivale a una cifra moderna de adeptos exclusivos; las fuentes disponibles permiten describir su legado, no reconstruir una demografía uniforme. [718, 719, 720]
+
 ## Fuentes
 
 - Conrad Hackett y colaboradores. [How the Global Religious Landscape Changed From 2010 to 2020](https://www.pewresearch.org/religion/2025/06/09/how-the-global-religious-landscape-changed-from-2010-to-2020/). Pew Research Center, 2025.
@@ -2478,3 +2485,7 @@ La [[shang|religión Shang]] está vinculada históricamente al norte de China y
 715. [David N. Keightley, The Shang: China’s First Historical Dynasty](https://www.cambridge.org/core/books/abs/cambridge-history-of-ancient-china/shang-chinas-first-historical-dynasty/CBBB66E6FE74948F988903AA3E4984C2).
 716. [Smithsonian, Anyang: China’s Ancient City of Kings](https://www.si.edu/spotlight/anyang).
 717. [The Metropolitan Museum of Art, Shang and Zhou Dynasties: The Bronze Age of China](https://www.metmuseum.org/de/essays/shang-and-zhou-dynasties-the-bronze-age-of-china).
+
+718. [Isabelle Robinet, Shangqing (Highest Clarity), The Encyclopedia of Taoism](https://www.goldenelixir.com/publications/eot_shangqing.html).
+719. [Jonathan E. E. Pettit, Learning from Maoshan: Temple Construction in Early Medieval China](https://scholarworks.iu.edu/dspace/items/1f50bce6-08c2-469c-b866-cffba6985cef).
+720. [Encyclopedia of Religion, Sima Chengzhen](https://www.encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/sima-chengzhen).

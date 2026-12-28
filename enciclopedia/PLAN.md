@@ -1159,7 +1159,9 @@ Las primeras entregas cubren los movimientos judíos modernos. Los Saduceos se s
 
 ## Fase E52 · China, Japón y Corea · tradiciones (3/3)
 
-- Escuela Shangqing (`shangqing`)
+**Entrega 52.1.** Relitree 1.8.169. E52.1: Escuela Shangqing — monografía ampliada a 11.508 palabras de cuerpo, 31 diagramas originales y 19 referencias. Documenta el origen de las revelaciones, Wei Huacun, la recopilación de Tao Hongjing, el canon, los mapas simbólicos del cuerpo y el desarrollo Tang-Song; actualiza siete dosieres transversales. E52: 1/9.
+
+- [x] [Escuela Shangqing](es/religiones/shangqing.md) — 11.508 palabras de cuerpo, 31 figuras y 19 referencias.
 - Sintoísmo (`shinto`)
 - Sintoísmo estatal (`shinto-estatal`)
 - Shugendō (`shugendo`)

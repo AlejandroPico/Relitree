@@ -130,7 +130,9 @@ Antes de retomar una fase, consultar el reparto y las casillas de `enciclopedia/
 
 ### Punto de relevo
 
-**Relevo actual (1.8.168).** E48 cerrada (7/7), E49 cerrada (12/12) y E50 cerrada (12/12). E51 cerrada (12/12). Siguiente: Escuela Shangqing (E52.1, shangqing).
+**Relevo actual (1.8.169).** E48 cerrada (7/7), E49 cerrada (12/12), E50 cerrada (12/12) y E51 cerrada (12/12). E52 iniciada (1/9). Siguiente: Sintoísmo (E52.2, shinto).
+
+Relitree 1.8.169. E52.1: Escuela Shangqing — monografía ampliada a 11.508 palabras de cuerpo, 31 diagramas originales y 19 referencias. Documenta el origen de las revelaciones, Wei Huacun, la recopilación de Tao Hongjing, el canon, los mapas simbólicos del cuerpo y el desarrollo Tang-Song; actualiza siete dosieres transversales. E52: 1/9.
 
 Relitree 1.8.168. E51.12: Religión Shang ampliada a 11.515 palabras de cuerpo, 28 diagramas originales y 28 referencias. Documenta Yinxu, los huesos oraculares, el calendario sexagenario, Di y sus interpretaciones, los cultos ancestrales, Fu Hao, la cultura ritual del bronce y la transición Zhou; actualiza siete dosieres transversales. E51: 12/12; fase cerrada.
 

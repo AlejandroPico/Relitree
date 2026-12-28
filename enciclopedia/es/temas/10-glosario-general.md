@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 13145
+palabras: 13190
 fuentes:
   - "https://fid4sa-repository.ub.uni-heidelberg.de/110/1/VedicCanon_1997.pdf"
   - "https://vedicheritage.gov.in/introduction/"
@@ -820,6 +820,8 @@ fuentes:
   - "https://www.cambridge.org/core/journals/early-china/article/abs/was-there-a-high-god-ti-in-shang-religion/671FA60B1C8E792F58AFBEC98AB3E2BF"
   - "https://www.cambridge.org/core/journals/early-china/article/abs/on-the-identity-of-shang-di-and-the-origin-of-the-concept-of-a-celestial-mandate-tian-ming/B9069A588671372181D81F80C654AA2F"
   - "https://www.si.edu/spotlight/anyang"
+  - "https://www.goldenelixir.com/publications/eot_shangqing.html"
+  - "https://cup.cuhk.edu.hk/image/data/preview/9789882370999_SampleChapter.pdf"
 ---
 
 # Glosario general
@@ -1984,6 +1986,10 @@ En la [[sekai|Iglesia Mesiánica Mundial]], johrei es una práctica de transmisi
 
 En la [[shang|religión Shang]], jiǎgǔwén designa la escritura sobre huesos y caparazones; Di (帝) es un poder o término divino de interpretación debatida; taotie identifica convencionalmente ciertos motivos faciales en bronces; el ciclo sexagenario combina dos series calendáricas de diez y doce elementos. La palabra Shang de la dinastía (商) no es el carácter shàng (上) de Shàngdì (上帝). [853, 854, 855, 856, 857]
 
+### Shangqing, zhenren y sandong
+
+[[shangqing|Shangqing]] significa Suprema Claridad y designa un corpus y una tradición; zhenren significa persona perfeccionada o auténtica, y sandong, las Tres Cavernas de la clasificación escritural daoísta. Maoshan es un lugar histórico de transmisión y dantian un locus simbólico en los modelos de cultivo interior. [858, 859, 860]
+
 ## Fuentes
 
 - Relitree. [Guía para agentes y colaboradores](https://github.com/AlejandroPico/Relitree/blob/main/agentes.md).
@@ -2962,3 +2968,7 @@ En la [[shang|religión Shang]], jiǎgǔwén designa la escritura sobre huesos y
 855. [Robert Eno, Was There a High God Ti in Shang Religion?](https://www.cambridge.org/core/journals/early-china/article/abs/was-there-a-high-god-ti-in-shang-religion/671FA60B1C8E792F58AFBEC98AB3E2BF).
 856. [Sarah Allan, On the Identity of Shang Di and the Origin of the Concept of a Celestial Mandate](https://www.cambridge.org/core/journals/early-china/article/abs/on-the-identity-of-shang-di-and-the-origin-of-the-concept-of-a-celestial-mandate-tian-ming/B9069A588671372181D81F80C654AA2F).
 857. [Smithsonian, Anyang: China’s Ancient City of Kings](https://www.si.edu/spotlight/anyang).
+
+858. [Isabelle Robinet, Shangqing (Highest Clarity), The Encyclopedia of Taoism](https://www.goldenelixir.com/publications/eot_shangqing.html).
+859. [Fabrizio Pregadio, Religious Daoism, Stanford Encyclopedia of Philosophy](https://plato.stanford.edu/entries/daoism-religion/).
+860. [Chinese University of Hong Kong Press, estudio sobre categorización del canon daoísta](https://cup.cuhk.edu.hk/image/data/preview/9789882370999_SampleChapter.pdf).

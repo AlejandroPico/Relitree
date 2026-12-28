@@ -1,6 +1,8 @@
 # Relitree
 
-**Versión 1.8.168**
+**Versión 1.8.169**
+
+E52.1: Escuela Shangqing — monografía ampliada a 11.508 palabras de cuerpo, 31 diagramas originales y 19 referencias. Documenta el origen de las revelaciones, Wei Huacun, la recopilación de Tao Hongjing, el canon, los mapas simbólicos del cuerpo y el desarrollo Tang-Song; actualiza siete dosieres transversales. E52: 1/9.
 
 E51.12: Religión Shang ampliada a 11.515 palabras de cuerpo, 28 diagramas originales y 28 referencias. Documenta Yinxu, los huesos oraculares, el calendario sexagenario, Di y sus interpretaciones, los cultos ancestrales, Fu Hao, la cultura ritual del bronce y la transición Zhou; actualiza siete dosieres transversales. E51: 12/12; fase cerrada.
 

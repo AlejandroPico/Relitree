@@ -482,7 +482,7 @@ ravidassia|Ravidassia|asm|2010||mon|1|sant-mat|sijismo|Religión de los seguidor
 # --- Asia central y oriental ---
 gandhara|Budismo de Gandhara|asn|-180|500|nte|1|sarvastivada|griega|Budismo grecoindio que creó las primeras imágenes de Buda.
 xuanxue|Xuanxue|aso|220|420|fil|1|taoismo|confucianismo|«Estudio de lo misterioso»: metafísica taoísta de las Seis Dinastías.
-shangqing|Escuela Shangqing|aso|364||pol|1|maestros-cel||Taoísmo de la Suprema Claridad, basado en la meditación y la visualización.
+shangqing|Escuela Shangqing|aso|364||pol|1|maestros-cel||Tradición daoísta de la Suprema Claridad, formada a partir de las revelaciones de Yang Xi (364–370) y consolidada por Tao Hongjing en Maoshan; integra escrituras, visualización, cosmología y cultivo personal.
 lingbao|Escuela Lingbao|aso|400||pol|1|taoismo|maestros-cel,shangqing,budismo-chino|Tradición taoísta del Tesoro Numinoso formada hacia 400 en Jiangnan, vinculada a Ge Chaofu y sistematizada por Lu Xiujing. Síntesis de escrituras, cosmología, salvación universal y liturgia; influencias de Maestros Celestiales, Shangqing y budismo chino.
 huayan|Huayan|aso|600||nte|1|budismo-chino||Escuela del Sutra de la Guirnalda: todo fenómeno contiene y refleja a los demás.
 zhenyan|Budismo esotérico chino|aso|716|900|nte|1|vajrayana||Tantrismo llevado a la China Tang, de donde pasó a Japón.

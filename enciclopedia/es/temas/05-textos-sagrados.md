@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 13903
+palabras: 13959
 fuentes:
   - "https://obnb.uk/p16707532-the-rigveda-the-earliest-religious-poetry-of-india"
   - "https://fid4sa-repository.ub.uni-heidelberg.de/110/1/VedicCanon_1997.pdf"
@@ -753,6 +753,11 @@ fuentes:
   - "https://www.degruyterbrill.com/document/doi/10.1515/9781501505294/html"
   - "https://scholars.hkbu.edu.hk/en/projects/the-language-of-the-huayuanzhuang-east-oracle-bone-inscriptions/"
   - "https://mkern.scholar.princeton.edu/sites/g/files/toruqf2716/files/mkern/files/kern_cambridge_history_of_chinese_literature.pdf"
+  - "https://www.goldenelixir.com/publications/eot_shangqing.html"
+  - "https://plato.stanford.edu/entries/daoism-religion/"
+  - "https://www.ucpress.edu/books/a-fourth-century-daoist-family"
+  - "https://ctext.org/datawiki.pl?if=en&res=338848"
+  - "https://louiskomjathy.com/wp-content/uploads/2025/12/DaoistCatalogue_Komjathy.pdf"
 ---
 
 # Textos sagrados del mundo comparados
@@ -1803,6 +1808,10 @@ La [[sekai|Iglesia Mesiánica Mundial]] difunde enseñanzas escritas de su funda
 
 Los documentos de la [[shang|religión Shang]] contienen marcas, fechas, formulaciones de consultas, pronósticos y ocasionales verificaciones, no un canon de escrituras organizado como los de ciertas tradiciones posteriores. El corpus de Huayuanzhuang Este, excavado en 1991, proporciona información sobre una casa de la familia real distinta del soberano. La reconstrucción debe conservar la distinción entre el texto y su soporte material. [787, 788, 789, 790]
 
+### Escrituras de la Suprema Claridad
+
+La [[shangqing|escuela Shangqing]] conserva una tradición textual ligada a la compilación Zhengao de Tao Hongjing, el Dadong zhenjing y otros materiales. La dispersión de manuscritos produjo problemas de autenticidad y crítica textual. La clasificación medieval en Tres Cavernas situó Shangqing en Dongzhen; las versiones canónicas posteriores no son necesariamente idénticas a los originales del siglo IV. [791, 792, 793, 794, 795]
+
 ## Fuentes
 
 - UNESCO. [Tradition of Vedic chanting](https://ich.unesco.org/en/RL/vedic-chanting-00062).
@@ -2704,3 +2713,9 @@ Los documentos de la [[shang|religión Shang]] contienen marcas, fechas, formula
 788. [Adam C. Schwartz, The Oracle Bone Inscriptions from Huayuanzhuang East](https://www.degruyterbrill.com/document/doi/10.1515/9781501505294/html).
 789. [Hong Kong Baptist University, The Language of the Huayuanzhuang East Oracle Bone Inscriptions](https://scholars.hkbu.edu.hk/en/projects/the-language-of-the-huayuanzhuang-east-oracle-bone-inscriptions/).
 790. [Martin Kern, Early Chinese Literature, Beginnings through Western Han](https://mkern.scholar.princeton.edu/sites/g/files/toruqf2716/files/mkern/files/kern_cambridge_history_of_chinese_literature.pdf).
+
+791. [Isabelle Robinet, Shangqing (Highest Clarity), The Encyclopedia of Taoism](https://www.goldenelixir.com/publications/eot_shangqing.html).
+792. [Fabrizio Pregadio, Religious Daoism, Stanford Encyclopedia of Philosophy](https://plato.stanford.edu/entries/daoism-religion/).
+793. [Stephen R. Bokenkamp, A Fourth-Century Daoist Family: The Zhen'gao (University of California Press)](https://www.ucpress.edu/books/a-fourth-century-daoist-family).
+794. [Chinese Text Project, Zhen Gao](https://ctext.org/datawiki.pl?if=en&res=338848).
+795. [Louis Komjathy, Daoist Catalogue](https://louiskomjathy.com/wp-content/uploads/2025/12/DaoistCatalogue_Komjathy.pdf).
