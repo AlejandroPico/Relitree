@@ -227,6 +227,10 @@ La [[china-pop|religión tradicional china]] conserva prácticas ancestrales y r
 
 [[jomon|Cultos Jōmon]] comprende prácticas funerarias, ceremoniales y simbólicas inferidas. La diversidad de sedentarismo, cerámica y organización espacial no permite identificar una religión paleolítica matriz. [39, 40, 41]
 
+### Konkōkyō: de Konjin al progenitor universal
+
+[[konkokyo|Konkōkyō]] surgió en 1859 en Bitchū a partir de la reinterpretación de la figura de Konjin por Konkō Daijin y de su dedicación a la mediación. La centralidad de Tenchi Kane no Kami se acompaña de una concepción de cumplimiento mutuo entre Kami y la humanidad. [42, 43, 44, 45]
+
 ## Fuentes
 
 1. Smithsonian Institution, Human Origins Program. [Burial](https://humanorigins.si.edu/evidence/behavior/burial).
@@ -278,3 +282,8 @@ La [[china-pop|religión tradicional china]] conserva prácticas ancestrales y r
 39. [UNESCO: Jomon Prehistoric Sites in Northern Japan](https://whc.unesco.org/en/list/1632/).
 40. [World Heritage Jomon Prehistoric Sites: Ōdai Yamamoto](https://jomon-japan.jp/en/learn/jomon-sites/odai-yamamoto).
 41. [Habu, Antiquity: Growth and decline in complex hunter-gatherer societies](https://www.cambridge.org/core/journals/antiquity/article/abs/growth-and-decline-in-complex-huntergatherer-societies-a-case-study-from-the-jomon-period-sannai-maruyama-site-japan/7CA9E2225E06A80AA274F3F13A210EC1).
+
+42. [Konkōkyō, cronología oficial](https://konkokyo.jp/eng/our_foundation/history.html).
+43. [Kokugakuin University, Encyclopedia of Shinto: Konkōkyō](https://d-museum.kokugakuin.ac.jp/eos/detail/?id=9816).
+44. [Konkōkyō, creencias religiosas](https://konkokyo.jp/eng/our_faith/religious_beliefs.html).
+45. [Konko Churches of North America, biografía del fundador](https://www.konkofaith.org/history-of-the-founder).

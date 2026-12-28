@@ -1634,6 +1634,10 @@ Las imágenes cosmológicas y de memoria sagrada remiten a contextos institucion
 
 Los dogū, incluidas las figuras shakōki de ojos grandes, y las tablillas con huellas tienen interpretaciones diversas y contextos regionales. Véase [[jomon|Cultos Jōmon]]. [685, 686, 687, 688]
 
+### Konkōkyō: símbolo y altar
+
+El emblema oficial de [[konkokyo|Konkōkyō]] incluye el carácter 金 rodeado de ocho pétalos, mientras que el centro del altar corresponde al recordatorio Tenchi Kakitsuke, no a una imagen antropomorfa de Kami. [689, 690, 691]
+
 ## Fuentes
 
 - The Metropolitan Museum of Art. [The Art of South and Southeast Asia: A Resource for Educators](https://resources.metmuseum.org/resources/metpublications/pdf/The_Art_of_South_and_Southeast_Asia_A_Resource_for_Educators.pdf). Apartados de iconografía budista.
@@ -2415,3 +2419,7 @@ Los dogū, incluidas las figuras shakōki de ojos grandes, y las tablillas con h
 686. [Tokyo National Museum: Dogū, Objects of Prayer](https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=8480&lang=en).
 687. [Metropolitan Museum of Art: cabeza de dogū final procedente de Iwate](https://www.metmuseum.org/art/collection/search/45533).
 688. [World Heritage Jomon Prehistoric Sites: Kakinoshima](https://jomon-japan.jp/en/learn/jomon-sites/kakinoshima).
+
+689. [Konkōkyō, datos generales y emblema](https://konkokyo.jp/eng/come_on_in/facts.html).
+690. [Konkōkyō, principios básicos](https://konkokyo.jp/eng/our_faith/basic_precepts.html).
+691. [Konkōkyō, disposición de culto](https://konkokyo.jp/eng/our_faith/how_to_worship.html).

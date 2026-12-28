@@ -1829,6 +1829,10 @@ Se distinguen el discipulado, la revelación reivindicada, el parentesco y la co
 
 Los hallazgos de Sannai Maruyama, Takasago, Kiusu y Kamegaoka muestran diferentes contextos de enterramiento y prácticas simbólicas. Véase [[jomon|Cultos Jōmon]]. [867, 868, 869, 870]
 
+### Konkōkyō: formación y reconocimiento
+
+La llamada religiosa de 1859, el reconocimiento bajo Shintō Konkō Kyōkai en 1885 y la independencia en 1900 son acontecimientos distintos. La categoría de sintoísmo de secta no implica una ruptura de una iglesia sintoísta históricamente unificada. [871, 872, 873]
+
 ## Fuentes
 
 - Talal Asad. [Genealogies of Religion](https://www.press.jhu.edu/books/title/1644/genealogies-religion). Johns Hopkins University Press, 1993.
@@ -2810,3 +2814,7 @@ Los hallazgos de Sannai Maruyama, Takasago, Kiusu y Kamegaoka muestran diferente
 868. [Japan Tourism Agency: Takasago Burial Site](https://www.mlit.go.jp/tagengo-db/common/001564049.pdf).
 869. [World Heritage Jomon Prehistoric Sites: Kiusu Earthwork Burial Circles](https://jomon-japan.jp/en/learn/jomon-sites/kiusu).
 870. [World Heritage Jomon Prehistoric Sites: Kamegaoka](https://jomon-japan.jp/en/learn/jomon-sites/kamegaoka).
+
+871. [Konkōkyō, cronología oficial](https://konkokyo.jp/eng/our_foundation/history.html).
+872. [Kokugakuin University, Encyclopedia of Shinto: Konkōkyō](https://d-museum.kokugakuin.ac.jp/eos/detail/?id=9816).
+873. [Kokugakuin University, Kyōha Shintō](https://d-museum.kokugakuin.ac.jp/bts/detail/?id=3823).

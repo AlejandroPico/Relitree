@@ -130,7 +130,9 @@ Antes de retomar una fase, consultar el reparto y las casillas de `enciclopedia/
 
 ### Punto de relevo
 
-**Relevo actual (1.8.153).** E48 cerrada (7/7) y E49 cerrada (12/12). E50 iniciada (9/12). Siguiente: Konkōkyō (E50.10, konkokyo).
+**Relevo actual (1.8.154).** E48 cerrada (7/7) y E49 cerrada (12/12). E50 iniciada (10/12). Siguiente: Kurozumikyō (E50.11, kurozumikyo).
+
+Relitree 1.8.154. E50.10: artículo completo de Konkōkyō (10.157 palabras, 26 esquemas originales y 29 fuentes numeradas), con contextualización del sintoísmo de secta, mediación toritsugi, escrituras, calendario y presencia internacional.
 
 Relitree 1.8.153. E50.9 completa Cultos Jōmon (10.000 palabras de cuerpo, 39 esquemas originales y 39 referencias numeradas). Cronología, sedentarismo, cerámica, dogū, hipótesis de fecundidad y fragmentación, enterramientos humanos y caninos, círculos pétreos, monumentos de tierra, concheros y los 17 componentes patrimoniales del norte de Japón. Se distinguen observaciones e interpretaciones, sin extrapolar doctrinas ni continuidad sintoísta; se elimina la derivación directa no documentada desde el Paleolítico de Asia oriental y se conservan cronología, tipo comparativo e icono. Revisión acumulativa de E01 (04–10). E50: nueve de doce fichas completas. Siguiente: Konkōkyō (E50.10, konkokyo).
 

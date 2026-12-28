@@ -1097,6 +1097,8 @@ Las primeras entregas cubren los movimientos judíos modernos. Los Saduceos se s
 
 **Entrega 50.9.** Relitree 1.8.153. E50.9 completa Cultos Jōmon (10.000 palabras de cuerpo, 39 esquemas originales y 39 referencias numeradas). Cronología, sedentarismo, cerámica, dogū, hipótesis de fecundidad y fragmentación, enterramientos humanos y caninos, círculos pétreos, monumentos de tierra, concheros y los 17 componentes patrimoniales del norte de Japón. Se distinguen observaciones e interpretaciones, sin extrapolar doctrinas ni continuidad sintoísta; se elimina la derivación directa no documentada desde el Paleolítico de Asia oriental y se conservan cronología, tipo comparativo e icono. Revisión acumulativa de E01 (04–10). E50: nueve de doce fichas completas. Siguiente: Konkōkyō (E50.10, konkokyo).
 
+**Entrega 50.10.** Relitree 1.8.154. E50.10: artículo completo de Konkōkyō (10.157 palabras, 26 esquemas originales y 29 fuentes numeradas), con contextualización del sintoísmo de secta, mediación toritsugi, escrituras, calendario y presencia internacional.
+
 - [x] [Ritos prehistóricos de Asia oriental](es/religiones/aso-paleo.md) — 10.985 palabras de cuerpo, 17 figuras y 29 fuentes.
 - [x] [Bon](es/religiones/bon.md) — 10.725 palabras de cuerpo, 16 figuras y 36 fuentes.
 - [x] [Cheondoísmo](es/religiones/cheondo.md) — 10.433 palabras de cuerpo, 21 figuras y 29 fuentes.
@@ -1106,7 +1108,7 @@ Las primeras entregas cubren los movimientos judíos modernos. Los Saduceos se s
 - [x] [Daejongismo](es/religiones/daejongismo.md) — 10.532 palabras de cuerpo, 31 figuras y 33 fuentes.
 - [x] [Jeungsanismo](es/religiones/jeungsanismo.md) — 10.315 palabras de cuerpo, 42 figuras y 29 fuentes.
 - [x] [Cultos Jōmon](es/religiones/jomon.md) — 10.000 palabras de cuerpo, 39 figuras y 39 fuentes.
-- Konkōkyō (`konkokyo`)
+- [x] [Konkōkyō](es/religiones/konkokyo.md) — 10.157 palabras de cuerpo, 26 figuras y 29 fuentes.
 - Kurozumikyō (`kurozumikyo`)
 - Escuela Lingbao (`lingbao`)
 

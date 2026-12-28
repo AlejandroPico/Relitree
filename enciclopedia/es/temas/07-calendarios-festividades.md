@@ -1557,6 +1557,10 @@ Las fiestas en memoria de Gang y los dirigentes de cada línea difieren según o
 
 La puesta solar del solsticio observada desde Ōmori Katsuyama permite investigar una posible relación del monumento con el horizonte; no documenta una fiesta ni un calendario litúrgico. Véase [[jomon|Cultos Jōmon]]. [602, 603]
 
+### Konkōkyō: grandes servicios y memoriales
+
+[[konkokyo|Konkōkyō]] distingue oración cotidiana, servicios mensuales, grandes celebraciones de Tenchi Kane no Kami e Ikigami Konkō Daijin, memoriales de primavera y otoño y conmemoración de la independencia. [604, 605, 606]
+
 ## Fuentes
 
 - U.S. Naval Observatory. [Introduction to Calendars](https://aa.usno.navy.mil/faq/calendars).
@@ -2236,3 +2240,7 @@ La puesta solar del solsticio observada desde Ōmori Katsuyama permite investiga
 
 602. [World Heritage Jomon Prehistoric Sites: Ōyu](https://jomon-japan.jp/en/learn/jomon-sites/oyu).
 603. [World Heritage Jomon Prehistoric Sites: Ōmori Katsuyama](https://jomon-japan.jp/en/learn/jomon-sites/omori-katsuyama).
+
+604. [Konkōkyō, actividades regionales](https://konkokyo.jp/eng/activities/activities_in_each_region.html).
+605. [Konkōkyō, servicios en 2025](https://www.konkokyo.jp/eng/services_and_events/2025_services_and_events_at_headquarters.html).
+606. [Konkōkyō, noticia de celebración de independencia](https://konkokyo.jp/eng/news_and_information/72.html).

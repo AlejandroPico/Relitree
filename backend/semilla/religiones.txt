@@ -499,7 +499,7 @@ budismo-mongol|Budismo mongol|asn|1578||nte|2|gelug||Budismo tibetano adoptado p
 xiantiandao|Xiantiandao|aso|1650||sin|1|luoismo||«Vía del Cielo Anterior», tronco de las religiones salvacionistas chinas modernas.
 kurozumikyo|Kurozumikyō|aso|1814||mon|1|shinto||Primera de las nuevas religiones sintoístas, devota de la diosa solar.
 rime|Movimiento rimé|aso|1850||nte|1|nyingma|kagyu,sakya|Corriente no sectaria que preservó las enseñanzas de todas las escuelas tibetanas.
-konkokyo|Konkōkyō|aso|1859||mon|1|shinto||Nueva religión sintoísta de mediación entre el fiel y la divinidad.
+konkokyo|Konkōkyō|aso|1859||mon|1|shinto||Religión japonesa fundada por Konkō Daijin en 1859, reconocida en 1900 dentro del sintoísmo de secta histórico. Venera a Tenchi Kane no Kami, progenitor universal, y practica la mediación individual toritsugi.
 shinto-estatal|Sintoísmo estatal|aso|1868|1945|pol|2|shinto||Culto oficial al emperador impuesto en el Japón imperial.
 jeungsanismo|Jeungsanismo|aso|1901||sin|1||muismo,cheondo|Familia de nuevas religiones coreanas vinculadas a Gang Jeungsan, la reordenación del universo, la resolución de agravios y el beneficio mutuo.
 daejongismo|Daejongismo|aso|1909||neo|1||muismo|Nueva religión coreana proclamada por Na Cheol en 1909 como restauración de la enseñanza de Dangun, centrada en la unidad divina, el cultivo y el beneficio humano.

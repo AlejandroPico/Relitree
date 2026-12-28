@@ -1602,6 +1602,10 @@ UNdata registra 41.176 personas en Daesoonjillihoi en el censo surcoreano de 201
 
 Los diecisiete componentes del bien patrimonial del norte japonés son lugares arqueológicos. No existe un total de adherentes reconstruible de [[jomon|Cultos Jōmon]]. [667, 668]
 
+### Konkōkyō: Japón y difusión internacional
+
+La sede de [[konkokyo|Konkōkyō]] está en Asakuchi, Okayama. Sus redes internacionales documentan actividad en Norteamérica desde 1919 y Hawái desde 1926, y presencia en Sudamérica. La organización informó de 1.491 iglesias en diciembre de 2021; no equivale a censo de 2026. [669, 670, 671]
+
 ## Fuentes
 
 - Conrad Hackett y colaboradores. [How the Global Religious Landscape Changed From 2010 to 2020](https://www.pewresearch.org/religion/2025/06/09/how-the-global-religious-landscape-changed-from-2010-to-2020/). Pew Research Center, 2025.
@@ -2341,3 +2345,7 @@ Los diecisiete componentes del bien patrimonial del norte japonés son lugares a
 
 667. [UNESCO: Jomon Prehistoric Sites in Northern Japan](https://whc.unesco.org/en/list/1632/).
 668. [World Heritage Jomon Prehistoric Sites: lista de componentes](https://jomon-japan.jp/en/learn/jomon-sites).
+
+669. [Konkōkyō, cronología oficial](https://konkokyo.jp/eng/our_foundation/history.html).
+670. [Konkōkyō, datos generales y emblema](https://konkokyo.jp/eng/come_on_in/facts.html).
+671. [Konkōkyō, organizaciones internacionales](https://konkokyo.jp/eng/organizations/overseas.html).

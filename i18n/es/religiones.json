@@ -2511,8 +2511,8 @@
  },
  "konkokyo": {
   "nombre": "Konkōkyō",
-  "alias": [],
-  "resumen": "Nueva religión sintoísta de mediación entre el fiel y la divinidad."
+  "alias": ["Konkokyo","Konko Faith","Konko Religion","金光教"],
+  "resumen": "Religión japonesa fundada por Konkō Daijin en 1859, reconocida en 1900 dentro del sintoísmo de secta histórico. Venera a Tenchi Kane no Kami, progenitor universal, y practica la mediación individual toritsugi."
  },
  "shinto-estatal": {
   "nombre": "Sintoísmo estatal",

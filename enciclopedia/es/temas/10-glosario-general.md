@@ -1909,6 +1909,10 @@ Cheonji gongsa (reordenación del universo), gaebyeok (apertura), haewon (resolu
 
 Dogū: figurilla de arcilla; shakōki dogū: tipo de grandes ojos estilizados; conchero: depósito de restos de moluscos y materiales asociados. Véase [[jomon|Cultos Jōmon]]. [806, 807, 808]
 
+### Konkōkyō: términos específicos
+
+**Toritsugi:** mediación entre personas y Kami. **Ikigami Konkō Daijin:** título del fundador y referencia de mediación. **Tenchi Kakitsuke:** recordatorio divino escrito. **Hiromae:** área de culto de [[konkokyo|Konkōkyō]]. [809, 810]
+
 ## Fuentes
 
 - Relitree. [Guía para agentes y colaboradores](https://github.com/AlejandroPico/Relitree/blob/main/agentes.md).
@@ -2823,3 +2827,6 @@ Dogū: figurilla de arcilla; shakōki dogū: tipo de grandes ojos estilizados; c
 806. [Tokyo National Museum: JOMON: 10,000 Years of Prehistoric Art in Japan](https://www.tnm.jp/modules/r_free_page/index.php?id=1906&lang=en).
 807. [Metropolitan Museum of Art: cabeza de dogū final procedente de Iwate](https://www.metmuseum.org/art/collection/search/45533).
 808. [World Heritage Jomon Prehistoric Sites: Kitakogane](https://jomon-japan.jp/en/learn/jomon-sites/kitakogane).
+
+809. [Konkōkyō, creencias religiosas](https://konkokyo.jp/eng/our_faith/religious_beliefs.html).
+810. [Konkōkyō, disposición de culto](https://konkokyo.jp/eng/our_faith/how_to_worship.html).

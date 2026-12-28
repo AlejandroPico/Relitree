@@ -1730,6 +1730,10 @@ Se distinguen Hyeonmugyeong, las recopilaciones de 1926 y 1929, Jeon-gyeong de D
 
 En [[jomon|Cultos Jōmon]] no se conocen escrituras contemporáneas; marcas, figurillas y depósitos son evidencia material, no textos doctrinales descifrados. [744, 745]
 
+### Konkōkyō: Kyōten y Tenchi Kakitsuke
+
+El Kyōten de [[konkokyo|Konkōkyō]] consta de dos obras del fundador y tres colecciones Gorikai. El Tenchi Kakitsuke, establecido en 1873, es un recordatorio escrito visible en el altar y en los hogares. [746, 747]
+
 ## Fuentes
 
 - UNESCO. [Tradition of Vedic chanting](https://ich.unesco.org/en/RL/vedic-chanting-00062).
@@ -2571,3 +2575,6 @@ En [[jomon|Cultos Jōmon]] no se conocen escrituras contemporáneas; marcas, fig
 
 744. [UNESCO: Jomon Prehistoric Sites in Northern Japan](https://whc.unesco.org/en/list/1632/).
 745. [Tokyo National Museum: JOMON: 10,000 Years of Prehistoric Art in Japan](https://www.tnm.jp/modules/r_free_page/index.php?id=1906&lang=en).
+
+746. [Konkōkyō, creencias religiosas](https://konkokyo.jp/eng/our_faith/religious_beliefs.html).
+747. [Konkōkyō, escrituras sagradas](https://konkokyo.jp/eng/our_faith/sacred_scripture.html).
