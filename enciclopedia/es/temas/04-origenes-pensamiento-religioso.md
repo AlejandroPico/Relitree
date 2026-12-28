@@ -243,6 +243,10 @@ La [[lingbao|Escuela Lingbao]] se formó hacia 400 en Jiangnan mediante la elabo
 
 El [[maestros-cel|Camino de los Maestros Celestiales]] articula desde finales de los Han una comunidad religiosa con autoridades, obligaciones y registros. La revelación de Zhang Daoling se fecha tradicionalmente en 142; Hanzhong bajo Zhang Lu proporciona un contexto histórico independiente. La continuidad posterior no equivale a conservar intacta la organización original. [53, 54]
 
+### Mazu y la formación de los cultos marítimos chinos
+
+El [[mazu|Culto de Mazu]] surgió en el horizonte de las comunidades marítimas de Fujian. La biografía tradicional de Lin Moniang se sitúa en el siglo X; los testimonios escritos conservados permiten seguir el crecimiento de la devoción durante los Song, sin certificar todos los detalles biográficos. [55, 56, 57]
+
 ## Fuentes
 
 1. Smithsonian Institution, Human Origins Program. [Burial](https://humanorigins.si.edu/evidence/behavior/burial).
@@ -311,3 +315,7 @@ El [[maestros-cel|Camino de los Maestros Celestiales]] articula desde finales de
 
 53. [Fabrizio Pregadio, Religious Daoism, Stanford Encyclopedia of Philosophy](https://plato.stanford.edu/entries/daoism-religion/).
 54. [Terry F. Kleeman, Celestial Masters: History and Ritual in Early Daoist Communities](https://www.jstor.org/stable/j.ctt1dnn954).
+
+55. [Y. Zhang, The State Canonization of Mazu, Religions (2019)](https://www.mdpi.com/2077-1444/10/3/151).
+56. [Y. Zhang, The Local Promotion of Mazu, Religions (2020)](https://www.mdpi.com/2077-1444/11/3/123).
+57. [James L. Watson, Standardizing the Gods (1985)](https://doi.org/10.1525/9780520340121-013).

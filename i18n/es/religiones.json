@@ -2451,8 +2451,8 @@
  },
  "mazu": {
   "nombre": "Culto de Mazu",
-  "alias": [],
-  "resumen": "Devoción a la diosa del mar, protectora de marineros en toda la costa china."
+  "alias": ["Mazu","媽祖","Tianfei","Tianhou","Tin Hau","A-Ma"],
+  "resumen": "Devoción china a Mazu, protectora de los navegantes vinculada tradicionalmente a Lin Moniang en Fujian. Se expandió desde época Song por redes marítimas, templos y peregrinaciones; también conocida como Tianfei y Tianhou (Tin Hau)."
  },
  "nyingma": {
   "nombre": "Escuela nyingma",

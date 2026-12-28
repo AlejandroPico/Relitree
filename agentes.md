@@ -130,7 +130,9 @@ Antes de retomar una fase, consultar el reparto y las casillas de `enciclopedia/
 
 ### Punto de relevo
 
-**Relevo actual (1.8.157).** E48 cerrada (7/7), E49 cerrada (12/12) y E50 cerrada (12/12). E51 iniciada (1/12). Siguiente: Culto de Mazu (E51.2, mazu).
+**Relevo actual (1.8.158).** E48 cerrada (7/7), E49 cerrada (12/12) y E50 cerrada (12/12). E51 iniciada (2/12). Siguiente: Mohismo (E51.3, mohismo).
+
+Relitree 1.8.158. E51.2: monografía del Culto de Mazu (10.351 palabras de cuerpo, 38 figuras originales y 25 fuentes), biografía tradicional de Lin Moniang, testimonios Song, títulos imperiales, iconografía, liturgia, redes de incienso y peregrinaciones, diásporas y patrimonio vivo. Siete dossiers transversales actualizados. E51: 2/12.
 
 Relitree 1.8.157. E51.1: artículo monográfico del Camino de los Maestros Celestiales (10.617 palabras de cuerpo, 52 figuras originales y 26 fuentes), desde la fecha tradicional de 142 y Hanzhong hasta los registros, el Xiang’er, las reformas del norte y sur y el legado de Longhushan y Zhengyi. Siete dossiers transversales actualizados. E51: 1/12.
 

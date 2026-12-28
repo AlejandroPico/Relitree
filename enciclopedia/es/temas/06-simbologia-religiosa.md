@@ -1650,6 +1650,10 @@ Los textos y fu de [[lingbao|Lingbao]] se relacionan con autoridades divinas, la
 
 Los registros y talismanes de los [[maestros-cel|Maestros Celestiales]] materializan una autoridad delegada dentro de una cosmología administrativa. Sus inscripciones no son simples adornos ni constituyen un sistema gráfico uniforme a lo largo de los siglos. [698, 699]
 
+### Mazu y sus guardianes
+
+Mazu se representa habitualmente como figura femenina revestida de dignidad ceremonial, acompañada por Qianliyan y Shunfeng’er, asistentes asociados con la percepción a distancia. Las imágenes de altar y las procesionales pueden responder a funciones diferentes. [700, 701]
+
 ## Fuentes
 
 - The Metropolitan Museum of Art. [The Art of South and Southeast Asia: A Resource for Educators](https://resources.metmuseum.org/resources/metpublications/pdf/The_Art_of_South_and_Southeast_Asia_A_Resource_for_Educators.pdf). Apartados de iconografía budista.
@@ -2446,3 +2450,6 @@ Los registros y talismanes de los [[maestros-cel|Maestros Celestiales]] material
 
 698. [Terry F. Kleeman, Celestial Masters: History and Ritual in Early Daoist Communities](https://www.jstor.org/stable/j.ctt1dnn954).
 699. [Livia Kohn, estudio de la ordenación taoísta, Acta Orientalia](https://real.mtak.hu/46611/1/aorient.56.2003.2-4.19.pdf).
+
+700. [From Historical Memory to Cultural Identity: The Construction of Archetypal Symbols for the Statues and Images of Mazu](https://www.mdpi.com/2077-1444/15/5/548).
+701. [Museo Nacional de Arte Oriental, Los guardianes Qianliyan y Shunfeng’er](https://mnao.cultura.gob.ar/noticia/conoce-mas-sobre-el-origen-de-los-guardianes-del-museo-nacional-de-arte-oriental/).

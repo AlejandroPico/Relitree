@@ -1746,6 +1746,10 @@ El corpus de [[lingbao|Lingbao]] incorpora materiales relacionados con Wufu xu y
 
 El comentario Xiang’er al Daode jing, los documentos de ordenación y el corpus Zhengyi fawen permiten estudiar prácticas comunitarias diferentes de los tratados filosóficos. Deben distinguirse las capas de transmisión y las fechas de los manuscritos del origen atribuido a la escuela. [755, 756, 757]
 
+### Relatos, inscripciones y textos litúrgicos de Mazu
+
+La colección Tianfei xiansheng lu, las inscripciones de templos y los textos taoístas referidos a Mazu pertenecen a géneros de transmisión diferentes. No forman un canon fundacional redactado por la figura venerada. [758, 759]
+
 ## Fuentes
 
 - UNESCO. [Tradition of Vedic chanting](https://ich.unesco.org/en/RL/vedic-chanting-00062).
@@ -2603,3 +2607,6 @@ El comentario Xiang’er al Daode jing, los documentos de ordenación y el corpu
 755. [Stephen Bokenkamp, Early Daoist Scriptures](https://www.ucpress.edu/books/early-daoist-scriptures/paper).
 756. [British Library, International Dunhuang Programme, manuscrito Or.8210/S.6825](https://idp.bl.uk/collection/90F6D11F2D374603BF653F51ED4ABEF7/).
 757. [Kristofer Schipper y Franciscus Verellen, The Taoist Canon](https://press.uchicago.edu/ucp/books/book/chicago/T/bo3533948.html).
+
+758. [Y. Zhang, The Local Promotion of Mazu, Religions (2020)](https://www.mdpi.com/2077-1444/11/3/123).
+759. [Zhang Jue, relación entre taoísmo y creencias locales: Mazu](https://ccsndb.ncl.edu.tw/nclccs/pdf/005480881_0167.pdf).

@@ -1573,6 +1573,10 @@ Los retiros zhai de [[lingbao|Lingbao]] organizan recitaciones y procedimientos 
 
 Las Tres Asambleas y los calendarios de presentación de informes muestran cómo se vinculaban las obligaciones rituales y la organización de las comunidades. Las fechas rituales posteriores no deben trasladarse automáticamente a los primeros siglos. [614, 615]
 
+### Calendario lunar y peregrinaciones de Mazu
+
+El cumpleaños de Mazu se celebra comúnmente el día 23 del tercer mes lunar; la ascensión se recuerda en el día 9 del noveno mes. Dajia y Baishatun protagonizan formas distintivas de peregrinación en Taiwán. [616, 617, 618]
+
 ## Fuentes
 
 - U.S. Naval Observatory. [Introduction to Calendars](https://aa.usno.navy.mil/faq/calendars).
@@ -2268,3 +2272,7 @@ Las Tres Asambleas y los calendarios de presentación de informes muestran cómo
 
 614. [Time and Bureaucracy in the Cosmologies of Early Tianshidao, Universidad Carolina](https://dspace.cuni.cz/bitstream/handle/20.500.11956/111352/140075035.pdf?isAllowed=y&sequence=1).
 615. [The Encyclopedia of Taoism, calendario y Tres Asambleas](https://forum.freemdict.com/uploads/short-url/6lPVeyaC6Fobyu0r2lNDzv6bCW8.pdf#page=172).
+
+616. [Ministerio del Interior de Taiwán, Mazu Pilgrimage from Zhenlan Temple, Dajia](https://taiwangods.moi.gov.tw/html/Landscape_en/1_0011.aspx?i=39).
+617. [OCAC, peregrinación de Baishatun y renovación del incienso](https://www.ocac.gov.tw/OCAC/SubSites/Pages/Detail.aspx?nodeid=1958&pid=83676552&site=cac08b4d-90f6-42ea-a535-18713f0724a4).
+618. [Ministerio del Interior de Taiwán, Lugang Mazu Temple](https://taiwangods.moi.gov.tw/html/Landscape_en/1_0011.aspx?i=48).

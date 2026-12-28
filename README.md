@@ -1,6 +1,8 @@
 # Relitree
 
-**Versión 1.8.157**
+**Versión 1.8.158**
+
+E51.2: monografía del Culto de Mazu (10.351 palabras de cuerpo, 38 figuras originales y 25 fuentes), biografía tradicional de Lin Moniang, testimonios Song, títulos imperiales, iconografía, liturgia, redes de incienso y peregrinaciones, diásporas y patrimonio vivo. Siete dossiers transversales actualizados. E51: 2/12.
 
 E51.1: artículo monográfico del Camino de los Maestros Celestiales (10.617 palabras de cuerpo, 52 figuras originales y 26 fuentes), desde la fecha tradicional de 142 y Hanzhong hasta los registros, el Xiang’er, las reformas del norte y sur y el legado de Longhushan y Zhengyi. Siete dossiers transversales actualizados. E51: 1/12.
 

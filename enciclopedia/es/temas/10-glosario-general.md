@@ -1925,6 +1925,10 @@ Dogū: figurilla de arcilla; shakōki dogū: tipo de grandes ojos estilizados; c
 
 Tianshi dao: Camino de los Maestros Celestiales; lu: registro de autoridad ritual; zhi: centro administrativo de culto; Zhengyi: Unidad Ortodoxa, denominación relacionada con el legado de los Maestros Celestiales pero no sinónimo exacto en todos los periodos. [819, 820, 821]
 
+### Vocabulario del culto de Mazu
+
+Tianfei: Consorte Celestial; Tianhou: Emperatriz Celestial (Tin Hau en cantonés); ling: eficacia numinosa; fenxiang: división del incienso, práctica vinculada con genealogías de santuarios; jinxiang: peregrinación o presentación ritual de incienso. [822, 823, 824]
+
 ## Fuentes
 
 - Relitree. [Guía para agentes y colaboradores](https://github.com/AlejandroPico/Relitree/blob/main/agentes.md).
@@ -2856,3 +2860,7 @@ Tianshi dao: Camino de los Maestros Celestiales; lu: registro de autoridad ritua
 819. [Fabrizio Pregadio, Religious Daoism, Stanford Encyclopedia of Philosophy](https://plato.stanford.edu/entries/daoism-religion/).
 820. [Tianshi dao, The Encyclopedia of Taoism](https://www.goldenelixir.com/publications/eot_tianshi_dao.html).
 821. [Vincent Goossaert, Heavenly Masters: Two Thousand Years of the Daoist State](https://uhpress.hawaii.edu/title/heavenly-masters-two-thousand-years-of-the-daoist-state/).
+
+822. [Transnational Religious Tourism in Modern China and the Transformation of the Cult of Mazu, Religions (2021)](https://www.mdpi.com/2077-1444/12/3/221).
+823. [Adam Yuet Chau, Modalities of Doing Religion](https://religiouslife.hku.hk/wp-content/uploads/2017/02/Adam-Yuet-Chau.-2011.-Modalites-of-Doing-Religion.pdf).
+824. [Hsun Chang, estudio de peregrinaciones de Mazu](https://doi.org/10.1515/9789048535057-015).

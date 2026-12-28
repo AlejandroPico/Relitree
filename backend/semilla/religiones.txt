@@ -487,7 +487,7 @@ lingbao|Escuela Lingbao|aso|400||pol|1|taoismo|maestros-cel,shangqing,budismo-ch
 huayan|Huayan|aso|600||nte|1|budismo-chino||Escuela del Sutra de la Guirnalda: todo fenómeno contiene y refleja a los demás.
 zhenyan|Budismo esotérico chino|aso|716|900|nte|1|vajrayana||Tantrismo llevado a la China Tang, de donde pasó a Japón.
 kegon|Kegon|aso|740||nte|1|huayan||Versión japonesa del Huayan, con sede en el Tōdai-ji de Nara.
-mazu|Culto de Mazu|aso|980||pol|2|china-pop||Devoción a la diosa del mar, protectora de marineros en toda la costa china.
+mazu|Culto de Mazu|aso|980||pol|2|china-pop||Devoción china a Mazu, protectora de los navegantes vinculada tradicionalmente a Lin Moniang en Fujian. Se expandió desde época Song por redes marítimas, templos y peregrinaciones; también conocida como Tianfei y Tianhou (Tin Hau).
 nyingma|Escuela nyingma|aso|1000||nte|1|tibetano||La escuela «antigua» del budismo tibetano, heredera de Padmasambhava.
 kagyu|Escuela kagyu|aso|1050||nte|1|tibetano||Escuela de la transmisión oral, de Marpa y Milarepa.
 sakya|Escuela sakya|aso|1073||nte|1|tibetano||Escuela que gobernó el Tíbet con el apoyo mongol.

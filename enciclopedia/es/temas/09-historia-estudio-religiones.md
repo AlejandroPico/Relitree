@@ -1845,6 +1845,10 @@ La atribución tradicional a Ge Xuan debe distinguirse de la formación de un co
 
 La historiografía del [[maestros-cel|Camino de los Maestros Celestiales]] compara crónicas dinásticas, manuscritos, preceptos, fuentes litúrgicas y tradiciones genealógicas. La historia de Zhang Lu y el estudio de Hanzhong no tienen la misma base documental que la narración de la revelación de 142. [882, 883, 884]
 
+### El estudio de los títulos y del culto popular de Mazu
+
+Los registros, los títulos de Tianfei y Tianhou, las hagiografías y las investigaciones etnográficas permiten contrastar el reconocimiento imperial con la agencia religiosa de los templos y de los fieles. La inscripción UNESCO de 2009 documenta patrimonio vivo, no la historicidad de cada relato. [885, 886, 887, 888]
+
 ## Fuentes
 
 - Talal Asad. [Genealogies of Religion](https://www.press.jhu.edu/books/title/1644/genealogies-religion). Johns Hopkins University Press, 1993.
@@ -2844,3 +2848,8 @@ La historiografía del [[maestros-cel|Camino de los Maestros Celestiales]] compa
 882. [Reseña de Celestial Masters de Kleeman, Journal of Chinese History](https://www.cambridge.org/core/journals/journal-of-chinese-history/article/celestial-masters-history-and-ritual-in-early-daoist-communities-by-terry-f-kleeman-cambridge-mass-harvard-university-press-2016-446-pages-4995-3995-cloth/9F4DDD1189BEBA1C38A9E5D5F58A4D6C).
 883. [Terry F. Kleeman, Celestial Masters: History and Ritual in Early Daoist Communities](https://www.jstor.org/stable/j.ctt1dnn954).
 884. [Sanguozhi, libro de Wei 8, testimonio sobre Zhang Lu y anotaciones](https://sanguozhi.app/en/chapter/8).
+
+885. [UNESCO, Mazu belief and customs (expediente 00227)](https://ich.unesco.org/en/RL/atlas-of-the-worlds-languages-in-danger-00227).
+886. [Y. Zhang, The State Canonization of Mazu, Religions (2019)](https://www.mdpi.com/2077-1444/10/3/151).
+887. [Y. Zhang, The Local Promotion of Mazu, Religions (2020)](https://www.mdpi.com/2077-1444/11/3/123).
+888. [James L. Watson, Standardizing the Gods (1985)](https://doi.org/10.1525/9780520340121-013).
