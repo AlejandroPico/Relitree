@@ -130,5 +130,11 @@
     "motivo": "Los estudios confucianos se desarrollaron en el horizonte histórico y ritual de Zhou, pero no se documenta una separación institucional de la religión Zhou; se conserva el vínculo como influencia.",
     "fuente": "https://plato.stanford.edu/entries/confucius/",
     "base": "69efa72015c85499d0554c74d8f7b02967d5fc06"
+  },
+  {
+    "clave": "relacion:derivacion:muismo:daejongismo:principal",
+    "motivo": "La veneración tradicional de Dangun constituye un antecedente cultural, pero la organización de Na Cheol se documenta como una nueva religión de 1909, no como separación institucional del muismo.",
+    "fuente": "https://encykorea.aks.ac.kr/Article/E0014791",
+    "base": "feeaa55438687c2ae39c587e94b158693ebb3c77"
   }
 ]

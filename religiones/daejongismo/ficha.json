@@ -5,13 +5,10 @@
   "fin": null,
   "tipo": "neo",
   "importancia": 1,
-  "padres": [
-    {
-      "id": "muismo",
-      "relacion": "derivacion"
-    }
+  "padres": [],
+  "influencias": [
+    "muismo"
   ],
-  "influencias": [],
   "icono": {
     "archivo": "icono.svg",
     "fuente": "propio",

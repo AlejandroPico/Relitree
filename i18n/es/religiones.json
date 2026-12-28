@@ -2526,8 +2526,8 @@
  },
  "daejongismo": {
   "nombre": "Daejongismo",
-  "alias": [],
-  "resumen": "Religión coreana que rinde culto a Dangun, el fundador mítico de Corea."
+  "alias": ["Daejonggyo","Taejonggyo","대종교","大倧敎"],
+  "resumen": "Nueva religión coreana proclamada por Na Cheol en 1909 como restauración de la enseñanza de Dangun, centrada en la unidad divina, el cultivo espiritual y el beneficio de la humanidad."
  },
  "nuevo-confucianismo": {
   "nombre": "Nuevo confucianismo",

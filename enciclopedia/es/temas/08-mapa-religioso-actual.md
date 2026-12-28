@@ -1590,6 +1590,10 @@ En [[china-pop|religión tradicional china]] la visita a tumbas (aproximadamente
 
 El alcance cultural de [[confucianismo|Confucianismo]] no equivale al número de personas que declaran una afiliación religiosa; las encuestas distinguen identificación, creencias y prácticas. [664]
 
+### Daejongismo y las categorías de censo
+
+UNdata registra 3.101 personas en la categoría Taejong-gyo en el censo surcoreano de 2015, no una cifra mundial actual. Véase [[daejongismo|Daejongismo]]. [665]
+
 ## Fuentes
 
 - Conrad Hackett y colaboradores. [How the Global Religious Landscape Changed From 2010 to 2020](https://www.pewresearch.org/religion/2025/06/09/how-the-global-religious-landscape-changed-from-2010-to-2020/). Pew Research Center, 2025.
@@ -2322,3 +2326,5 @@ El alcance cultural de [[confucianismo|Confucianismo]] no equivale al número de
 663. [Pew Research Center, Is China a religious country or not? (2023)](https://www.pewresearch.org/short-reads/2023/08/30/is-china-a-religious-country-or-not-its-a-tricky-question-to-answer/).
 
 664. [Pew Research Center: Confucianism, Taoism and Chinese Folk Religions](https://www.pewresearch.org/religion/2023/08/30/confucianism-taoism-and-chinese-folk-religions/).
+
+665. [UNdata: población por religión, República de Corea, 2015](https://data.un.org/Data.aspx?d=POP&f=tableCode%3A28%3BcountryCode%3A410).

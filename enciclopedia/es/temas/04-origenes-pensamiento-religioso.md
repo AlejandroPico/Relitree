@@ -215,6 +215,10 @@ La [[china-pop|religión tradicional china]] conserva prácticas ancestrales y r
 
 [[confucianismo|Confucianismo]] se forma en el horizonte tardío de Zhou; Mencio y Xunzi desarrollan modelos diferentes de formación moral. El estudio y la transmisión ritual no suponen una derivación institucional de la religión Zhou. [30, 31, 32]
 
+### Dangun y restauración religiosa moderna
+
+[[daejongismo|Daejongismo]] distingue el relato medieval de Dangun, los cultos a Dangun y la organización de Na Cheol proclamada en 1909. Se trata de una nueva religión con identidad de restauración. [33, 34, 35]
+
 ## Fuentes
 
 1. Smithsonian Institution, Human Origins Program. [Burial](https://humanorigins.si.edu/evidence/behavior/burial).
@@ -254,3 +258,7 @@ La [[china-pop|religión tradicional china]] conserva prácticas ancestrales y r
 30. [Stanford Encyclopedia of Philosophy: Confucius](https://plato.stanford.edu/entries/confucius/).
 31. [Stanford Encyclopedia of Philosophy: Mencius](https://plato.stanford.edu/entries/mencius/).
 32. [Stanford Encyclopedia of Philosophy: Xunzi](https://plato.stanford.edu/entries/xunzi/).
+
+33. [Academy of Korean Studies: Daejonggyo](https://encykorea.aks.ac.kr/Article/E0014791).
+34. [National Folk Museum of Korea: Myth of Dangun](https://folkency.nfm.go.kr/en/topic/detail/5336).
+35. [Academy of Korean Studies: nuevas religiones](https://encykorea.aks.ac.kr/Article/E0033382).

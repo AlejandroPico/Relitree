@@ -1622,6 +1622,10 @@ En [[china-pop|religión tradicional china]], los motivos del Emperador de Jade,
 
 En [[confucianismo|Confucianismo]] los templos, las tablillas y objetos de ofrenda remiten a contextos ceremoniales específicos; no hay un emblema universal que identifique todas sus expresiones. [678, 679]
 
+### Cielo, Tierra y persona en Daejonggyo
+
+Círculo, cuadrado y triángulo representan Cielo, Tierra y ser humano en el sistema ritual y cosmológico de [[daejongismo|Daejongismo]]. El icono de Relitree sintetiza el motivo. [680, 681]
+
 ## Fuentes
 
 - The Metropolitan Museum of Art. [The Art of South and Southeast Asia: A Resource for Educators](https://resources.metmuseum.org/resources/metpublications/pdf/The_Art_of_South_and_Southeast_Asia_A_Resource_for_Educators.pdf). Apartados de iconografía budista.
@@ -2391,3 +2395,6 @@ En [[confucianismo|Confucianismo]] los templos, las tablillas y objetos de ofren
 
 678. [Patricia Ebrey: Chu Hsi's Family Rituals](https://press.princeton.edu/books/paperback/9780691605289/chu-hsis-family-rituals).
 679. [UNESCO: templo, cementerio y residencia de Confucio en Qufu](https://whc.unesco.org/en/list/704).
+
+680. [Academy of Korean Studies: Daejonggyo](https://encykorea.aks.ac.kr/Article/E0014791).
+681. [Academy of Korean Studies: Cheonbugyeong](https://encykorea.aks.ac.kr/Article/E0055893).

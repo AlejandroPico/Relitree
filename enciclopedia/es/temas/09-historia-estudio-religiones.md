@@ -1817,6 +1817,10 @@ La [[china-pop|religión tradicional china]] se estudia mediante fuentes de cult
 
 La institucionalización imperial y los exámenes se distinguen de la formación de una comunidad confesional. Véase [[confucianismo|Confucianismo]] y las variaciones de recepción asiática. [857, 858, 859]
 
+### Daejonggyo, identidad e independencia
+
+El movimiento de Na Cheol participó en redes independentistas, educativas y religiosas entre Corea y Manchuria. Se distingue afiliación institucional de cooperación política. Véase [[daejongismo|Daejongismo]]. [860, 861, 862]
+
 ## Fuentes
 
 - Talal Asad. [Genealogies of Religion](https://www.press.jhu.edu/books/title/1644/genealogies-religion). Johns Hopkins University Press, 1993.
@@ -2784,3 +2788,7 @@ La institucionalización imperial y los exámenes se distinguen de la formación
 857. [Columbia University: exámenes y clásicos](https://afe.easia.columbia.edu/cosmos/irc/classics.htm).
 858. [UNESCO: Seowon, academias neoconfucianas coreanas](https://whc.unesco.org/en/list/1498/).
 859. [Columbia University: reformas y abolición de exámenes](https://afe.easia.columbia.edu/qing/downloads/ideas.pdf).
+
+860. [David W. Kim: Patriotic Daejonggyo](https://portalcris.vdu.lt/server/api/core/bitstreams/5bae65b7-8094-4386-8cc2-0880ad336df9/content).
+861. [Jeong Young-hun: Hongam Nacheol's Religious Nationalism](https://www.kci.go.kr/kciportal/landing/article.kci?arti_id=ART000978534).
+862. [Academy of Korean Studies: Daejong Hakwon](https://encykorea.aks.ac.kr/Article/E0014797).

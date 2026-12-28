@@ -1545,6 +1545,10 @@ La [[china-pop|religión tradicional china]] comprende la Fiesta de Primavera (p
 
 Las conmemoraciones de Confucio, los ritos de las academias y las prácticas de memoria familiar presentan variación local e histórica. Véase [[confucianismo|Confucianismo]]. [593, 594, 595]
 
+### Las cuatro grandes fiestas de Daejonggyo
+
+Junggwangjeol, Eocheonjeol, Gagyeongjeol y Gaecheonjeol son conmemoraciones de la tradición; se distingue el calendario lunar de la fecha cívica gregoriana del 3 de octubre. Véase [[daejongismo|Daejongismo]]. [596, 597, 598, 599]
+
 ## Fuentes
 
 - U.S. Naval Observatory. [Introduction to Calendars](https://aa.usno.navy.mil/faq/calendars).
@@ -2213,3 +2217,8 @@ Las conmemoraciones de Confucio, los ritos de las academias y las prácticas de 
 593. [UNESCO Archives: documental sobre Qufu](https://www.unesco.org/archives/multimedia/document-2232).
 594. [Taipei Fine Arts Museum: ritos confucianos](https://english.tfam.gov.taipei/News_Content.aspx?n=C70A8C69F16C23CF&s=8BB095D029D66826&sms=DFFA119D1FD5602C).
 595. [UNESCO: Seowon, academias neoconfucianas coreanas](https://whc.unesco.org/en/list/1498/).
+
+596. [Academy of Korean Studies: Junggwangjeol](https://encykorea.aks.ac.kr/Article/E0053696).
+597. [Academy of Korean Studies: Eocheonjeol](https://encykorea.aks.ac.kr/Article/E0036121).
+598. [Academy of Korean Studies: Gagyeongjeol](https://encykorea.aks.ac.kr/Article/E0000028).
+599. [National Folk Museum of Korea: Gaecheonjeol](https://www.nfm.go.kr/user/month12Bbs/english/81/977/Month12BbsEngList.do?bbsCategoryIdxs=&bbsDataIdx=20605).

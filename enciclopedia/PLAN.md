@@ -1091,13 +1091,15 @@ Las primeras entregas cubren los movimientos judíos modernos. Los Saduceos se s
 
 **Entrega 50.6.** Relitree 1.8.150. E50.6 completa Confucianismo (10.073 palabras de cuerpo, 32 figuras —29 esquemas originales y 3 reproducciones acreditadas reutilizadas— y 21 referencias numeradas). Confucio, Mencio y Xunzi, clásicos, virtudes, autocultivo, ritual familiar y estatal, institucionalización imperial, Zhu Xi, Wang Yangming, Qufu, academias coreanas, Vietnam y otras recepciones, modernidad y medición. Conserva el fundamento E49. Se sustituye la derivación desde Zhou por influencia documentada, conservando el intervalo convencional y la clasificación filosófica comparativa. Revisión acumulativa de E01 (04–10). E50: seis de doce fichas completas. Siguiente: Daejongismo (E50.7, daejongismo).
 
+**Entrega 50.7.** Relitree 1.8.151. E50.7 completa Daejongismo (10.532 palabras de cuerpo, 31 esquemas originales y 33 referencias numeradas). Dangun y Gojoseon, Na Cheol y restauración en 1909, cambio de nombre (1910), sucesión, Manchuria, educación e independencia, persecución y posguerra, Samilsingo, Cheonbugyeong, Sinsagi, unidad divina, cultivo, cinco principios, organización y cuatro fiestas. Corea del Sur 2015: 3.101 personas (aprox. 0,006 %); sin cifra mundial comparable. Se reemplaza la derivación desde muismo por influencia histórica y se conserva la fecha y el icono. Revisión acumulativa de E01 (04–10). E50: siete de doce fichas completas. Siguiente: Jeungsanismo (E50.8, jeungsanismo).
+
 - [x] [Ritos prehistóricos de Asia oriental](es/religiones/aso-paleo.md) — 10.985 palabras de cuerpo, 17 figuras y 29 fuentes.
 - [x] [Bon](es/religiones/bon.md) — 10.725 palabras de cuerpo, 16 figuras y 36 fuentes.
 - [x] [Cheondoísmo](es/religiones/cheondo.md) — 10.433 palabras de cuerpo, 21 figuras y 29 fuentes.
 - [x] [Cultos neolíticos de China](es/religiones/china-neo.md) — 10.185 palabras de cuerpo, 28 figuras y 33 fuentes.
 - [x] [Religión tradicional china](es/religiones/china-pop.md) — 10.331 palabras de cuerpo, 31 figuras y 35 fuentes.
 - [x] [Confucianismo](es/religiones/confucianismo.md) — 10.073 palabras de cuerpo, 32 figuras y 21 fuentes.
-- Daejongismo (`daejongismo`)
+- [x] [Daejongismo](es/religiones/daejongismo.md) — 10.532 palabras de cuerpo, 31 figuras y 33 fuentes.
 - Jeungsanismo (`jeungsanismo`)
 - Cultos Jōmon (`jomon`)
 - Konkōkyō (`konkokyo`)

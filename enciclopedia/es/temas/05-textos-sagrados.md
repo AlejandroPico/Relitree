@@ -1718,6 +1718,10 @@ Los [[china-pop|cultos populares chinos]] no poseen un canon unificado. Los baoj
 
 En el confucianismo se distinguen los conjuntos clásicos, las Analectas y el programa de los Cuatro Libros sistematizado por Zhu Xi. Su formación y comentario tienen una historia propia; véase [[confucianismo|Confucianismo]]. [733, 734, 735]
 
+### Escrituras de Daejonggyo
+
+Samilsingo (366 caracteres), Cheonbugyeong (81 caracteres; reconocido formalmente en 1975) y Sinsagi se distinguen de los tratados de comentario. Véase [[daejongismo|Daejongismo]]. [736, 737, 738]
+
 ## Fuentes
 
 - UNESCO. [Tradition of Vedic chanting](https://ich.unesco.org/en/RL/vedic-chanting-00062).
@@ -2546,3 +2550,7 @@ En el confucianismo se distinguen los conjuntos clásicos, las Analectas y el pr
 733. [Analectas (Chinese Text Project)](https://ctext.org/analects).
 734. [Early China: nuevos manuscritos y formación de las Analectas](https://www.cambridge.org/core/journals/early-china/article/new-manuscript-evidence-on-the-formation-of-the-analects-the-warring-states-anhui-university-zhongni-said-and-the-wangjiazui-kongzi-said/08F1860CBCFD361F58B2034439A71526).
 735. [Stanford Encyclopedia of Philosophy: Zhu Xi](https://plato.stanford.edu/entries/zhu-xi/).
+
+736. [Academy of Korean Studies: Samilsingo](https://encykorea.aks.ac.kr/Article/E0026769).
+737. [Academy of Korean Studies: Cheonbugyeong](https://encykorea.aks.ac.kr/Article/E0055893).
+738. [Academy of Korean Studies: Sinsagi](https://encykorea.aks.ac.kr/Article/E0033030).

@@ -130,7 +130,9 @@ Antes de retomar una fase, consultar el reparto y las casillas de `enciclopedia/
 
 ### Punto de relevo
 
-**Relevo actual (1.8.150).** E48 cerrada (7/7) y E49 cerrada (12/12). E50 iniciada (6/12). Siguiente: Daejongismo (E50.7, daejongismo).
+**Relevo actual (1.8.151).** E48 cerrada (7/7) y E49 cerrada (12/12). E50 iniciada (7/12). Siguiente: Jeungsanismo (E50.8, jeungsanismo).
+
+Relitree 1.8.151. E50.7 completa Daejongismo (10.532 palabras de cuerpo, 31 esquemas originales y 33 referencias numeradas). Dangun y Gojoseon, Na Cheol y restauración en 1909, cambio de nombre (1910), sucesión, Manchuria, educación e independencia, persecución y posguerra, Samilsingo, Cheonbugyeong, Sinsagi, unidad divina, cultivo, cinco principios, organización y cuatro fiestas. Corea del Sur 2015: 3.101 personas (aprox. 0,006 %); sin cifra mundial comparable. Se reemplaza la derivación desde muismo por influencia histórica y se conserva la fecha y el icono. Revisión acumulativa de E01 (04–10). E50: siete de doce fichas completas. Siguiente: Jeungsanismo (E50.8, jeungsanismo).
 
 Relitree 1.8.150. E50.6 completa Confucianismo (10.073 palabras de cuerpo, 32 figuras —29 esquemas originales y 3 reproducciones acreditadas reutilizadas— y 21 referencias numeradas). Confucio, Mencio y Xunzi, clásicos, virtudes, autocultivo, ritual familiar y estatal, institucionalización imperial, Zhu Xi, Wang Yangming, Qufu, academias coreanas, Vietnam y otras recepciones, modernidad y medición. Conserva el fundamento E49. Se sustituye la derivación desde Zhou por influencia documentada, conservando el intervalo convencional y la clasificación filosófica comparativa. Revisión acumulativa de E01 (04–10). E50: seis de doce fichas completas. Siguiente: Daejongismo (E50.7, daejongismo).
 

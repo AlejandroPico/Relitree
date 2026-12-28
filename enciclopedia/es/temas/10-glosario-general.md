@@ -1897,6 +1897,10 @@ Qigong designa un conjunto diverso de prácticas de movimiento, respiración y a
 
 Ren (humanidad), yi (rectitud), li (rito), zhi (sabiduría) y xin (fiabilidad) deben leerse en su contexto. Tian, junzi y xiao remiten a debates y prácticas expuestos en [[confucianismo|Confucianismo]]. [797, 798, 799]
 
+### Daejonggyo: unidad y formación
+
+Samsin ilche (unidad divina), samjin gwiril (retorno de los tres elementos verdaderos a la unidad), hongik ingan (beneficio humano amplio) y sambeop (tres vías de cultivo) se explican en [[daejongismo|Daejongismo]]. [800, 801, 802]
+
 ## Fuentes
 
 - Relitree. [Guía para agentes y colaboradores](https://github.com/AlejandroPico/Relitree/blob/main/agentes.md).
@@ -2799,3 +2803,7 @@ Ren (humanidad), yi (rectitud), li (rito), zhi (sabiduría) y xin (fiabilidad) d
 797. [Stanford Encyclopedia of Philosophy: Confucius](https://plato.stanford.edu/entries/confucius/).
 798. [Stanford Encyclopedia of Philosophy: Mencius](https://plato.stanford.edu/entries/mencius/).
 799. [Stanford Encyclopedia of Philosophy: Xunzi](https://plato.stanford.edu/entries/xunzi/).
+
+800. [Academy of Korean Studies: Samilsingo](https://encykorea.aks.ac.kr/Article/E0026769).
+801. [Academy of Korean Studies: Jongrigwan](https://encykorea.aks.ac.kr/Article/E0052924).
+802. [Academy of Korean Studies: Sambeop hoetong](https://encykorea.aks.ac.kr/Article/E0026601).
