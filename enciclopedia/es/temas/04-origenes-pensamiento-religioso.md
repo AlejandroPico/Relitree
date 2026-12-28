@@ -255,6 +255,10 @@ El [[mohismo|Mohismo]] de Mo Di surgió en los Reinos Combatientes como proyecto
 
 El [[muismo|Muismo coreano]] reúne tradiciones de mediación, culto a potencias y ritos locales. El marcador de 1000 a. C. es convencional y no prueba la existencia de una organización antigua. Las semejanzas con los chamanismos siberianos no acreditan derivación directa. [61, 62]
 
+### Neoconfucianismo y renovación Song
+
+El [[neoconfucianismo|Neoconfucianismo]] surge de la renovación del confucianismo desde los Song; Zhou Dunyi, Zhang Zai, los hermanos Cheng y Zhu Xi reconstruyen las relaciones entre cosmología y cultivo moral. Lu Jiuyuan y Wang Yangming desarrollan alternativas relacionadas con el corazón-mente. [63, 64, 65]
+
 ## Fuentes
 
 1. Smithsonian Institution, Human Origins Program. [Burial](https://humanorigins.si.edu/evidence/behavior/burial).
@@ -334,3 +338,7 @@ El [[muismo|Muismo coreano]] reúne tradiciones de mediación, culto a potencias
 
 61. [What Is the Ancient Korean Religion?, estudio crítico de las fuentes antiguas](https://www.earticle.net/Article/A37802).
 62. [Korean Philosophy, Stanford Encyclopedia of Philosophy](https://plato.stanford.edu/archives/spr2026/entries/korean-philosophy/).
+
+63. [Song-Ming Confucianism, Stanford Encyclopedia of Philosophy](https://plato.stanford.edu/entries/song-ming-confucianism/).
+64. [Neo-Confucian Philosophy, Internet Encyclopedia of Philosophy](https://iep.utm.edu/neo-confucian-philosophy/).
+65. [Zhu Xi, Stanford Encyclopedia of Philosophy](https://plato.stanford.edu/entries/zhu-xi/).

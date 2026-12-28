@@ -1118,6 +1118,8 @@ Las primeras entregas cubren los movimientos judíos modernos. Los Saduceos se s
 
 ## Fase E51 · China, Japón y Corea · tradiciones (2/3)
 
+**Entrega 51.5.** Relitree 1.8.161. E51.5: monografía del Neoconfucianismo (10.361 palabras de cuerpo, 42 figuras originales y 32 fuentes), renovación Song, Zhu Xi, escuelas del principio y corazón-mente, Qing, Cuatro Libros, academias, ritual y recepción en Corea, Japón y Vietnam. Siete dossiers transversales actualizados. E51: 5/12.
+
 **Entrega 51.4.** Relitree 1.8.160. E51.4: monografía del Muismo coreano (10.932 palabras de cuerpo, 46 figuras originales y 31 fuentes), orígenes, especialistas, gut, divinidades, rituales funerarios, narraciones, tradiciones regionales, patrimonio y modernidad. Se retira la derivación siberiana no demostrada y se conserva el estudio de Fundamentos E49. Siete dossiers transversales actualizados. E51: 4/12.
 
 **Entrega 51.3.** Relitree 1.8.159. E51.3: monografía del Mohismo (10.314 palabras de cuerpo, 42 figuras originales y 20 fuentes), Mo Di, diez tesis, ética, Cielo y espíritus, cánones, óptica, debate y recuperación textual. La relación con Zhou pasa de derivación a influencia cultural. Siete dossiers transversales actualizados. E51: 3/12.
@@ -1130,7 +1132,7 @@ Las primeras entregas cubren los movimientos judíos modernos. Los Saduceos se s
 - [x] [Culto de Mazu](es/religiones/mazu.md) — 10.351 palabras de cuerpo, 38 figuras y 25 fuentes.
 - [x] [Mohismo](es/religiones/mohismo.md) — 10.314 palabras de cuerpo, 42 figuras y 20 fuentes.
 - [x] [Muismo coreano](es/religiones/muismo.md) — 10.932 palabras de cuerpo, 46 figuras y 31 fuentes.
-- Neoconfucianismo (`neoconfucianismo`)
+- [x] [Neoconfucianismo](es/religiones/neoconfucianismo.md) — 10.361 palabras de cuerpo, 42 figuras y 32 fuentes.
 - Nuevo confucianismo (`nuevo-confucianismo`)
 - Ōmoto (`omoto`)
 - Escuela Quanzhen (`quanzhen`)

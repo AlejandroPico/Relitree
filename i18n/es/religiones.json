@@ -1055,8 +1055,8 @@
  },
  "neoconfucianismo": {
   "nombre": "Neoconfucianismo",
-  "alias": [],
-  "resumen": "Renovación metafísica del confucianismo, sistematizada por Zhu Xi."
+  "alias": ["Daoxue","Lixue","Xinxue","Escuela Cheng-Zhu","Escuela Lu-Wang","宋明理學"],
+  "resumen": "Renovación filosófica, ética y religiosa del confucianismo desde la época Song. Zhu Xi, Lu Jiuyuan y Wang Yangming desarrollaron distintas concepciones del principio, corazón-mente y cultivo moral; su recepción influyó en China, Corea, Japón y Vietnam."
  },
  "neoplatonismo": {
   "nombre": "Neoplatonismo",

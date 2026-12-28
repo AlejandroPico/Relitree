@@ -1937,6 +1937,10 @@ Jian ai: cuidado inclusivo; fa: estándar o modelo; tian zhi: intención del Cie
 
 Musok o mugyo: tradiciones religiosas coreanas; mudang: especialista ritual; gut: repertorios ceremoniales; gangsinmu y seseummu: tipos de vocación y transmisión; bonpuri: narración de origen; musindo: pintura ritual de divinidad. [827, 828, 829, 830]
 
+### Vocabulario neoconfuciano
+
+Daoxue: aprendizaje del Camino; li (理): principio o patrón; qi: fuerza material; jing: atención reverente; ge wu: examen de las cosas; liangzhi: discernimiento moral innato; zhi xing heyi: unidad de conocimiento y acción. [831, 832, 833]
+
 ## Fuentes
 
 - Relitree. [Guía para agentes y colaboradores](https://github.com/AlejandroPico/Relitree/blob/main/agentes.md).
@@ -2880,3 +2884,7 @@ Musok o mugyo: tradiciones religiosas coreanas; mudang: especialista ritual; gut
 828. [National Folk Museum of Korea, Shamanic Ritual](https://folkency.nfm.go.kr/en/topic/detail/1803).
 829. [National Folk Museum of Korea, Song of Origin (Bonpuri)](https://folkency.nfm.go.kr/en/topic/detail/6053).
 830. [National Folk Museum of Korea, Painting of Shamanic Deity: Guksadang](https://folkency.nfm.go.kr/en/topic/detail/1789).
+
+831. [Song-Ming Confucianism, Stanford Encyclopedia of Philosophy](https://plato.stanford.edu/entries/song-ming-confucianism/).
+832. [Zhu Xi, Stanford Encyclopedia of Philosophy](https://plato.stanford.edu/entries/zhu-xi/).
+833. [Wang Yangming, Internet Encyclopedia of Philosophy](https://iep.utm.edu/wangyang/).

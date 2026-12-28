@@ -1630,6 +1630,10 @@ La escuela organizada perdió relevancia con las transformaciones imperiales, pe
 
 Los repertorios regionales y los linajes de especialistas han cambiado con la movilidad y urbanización de Corea. Los inventarios patrimoniales, registros profesionales y encuestas de pertenencia miden realidades distintas, y no permiten afirmar un censo global uniforme de adeptos. [687, 688, 689]
 
+### Recepciones regionales y legado del neoconfucianismo
+
+China, Corea, Japón y Vietnam desarrollaron recepciones propias. Las academias seowon, templos, textos y prácticas culturales no acreditan un número uniforme de adherentes exclusivos. [690, 691, 692, 693, 694]
+
 ## Fuentes
 
 - Conrad Hackett y colaboradores. [How the Global Religious Landscape Changed From 2010 to 2020](https://www.pewresearch.org/religion/2025/06/09/how-the-global-religious-landscape-changed-from-2010-to-2020/). Pew Research Center, 2025.
@@ -2397,3 +2401,9 @@ Los repertorios regionales y los linajes de especialistas han cambiado con la mo
 687. [Laurel Kendall, Shamans, Nostalgias, and the IMF: South Korean Popular Religion in Motion](https://uhpress.hawaii.edu/title/shamans-nostalgias-and-the-imf-south-korean-popular-religion-in-motion/).
 688. [Liora Sarfati, Contemporary Korean Shamanism: From Ritual to Digital, Indiana University Press](https://iupress.org/9780253057181/contemporary-korean-shamanism/).
 689. [National Pantheon, Regional Deities, Personal Spirits? Mushindo, Sŏngsu, and the Nature of Korean Shamanism, Asian Ethnology](https://dlbs.liberal.ntu.edu.tw/search/search_detail.jsp?seq=374234).
+
+690. [Stephen Angle, Neo-Confucianism, Oxford Bibliographies](https://doi.org/10.1093/obo/9780195396577-0243).
+691. [Korean Confucianism, Stanford Encyclopedia of Philosophy](https://plato.stanford.edu/entries/korean-confucianism/index.html).
+692. [UNESCO, Seowon, Korean Neo-Confucian Academies](https://whc.unesco.org/en/list/1498/).
+693. [Japanese Confucian Philosophy, Stanford Encyclopedia of Philosophy](https://plato.stanford.edu/entries/japanese-confucian/).
+694. [Confucianism in Early Imperial Vietnam, Cambridge History of Confucianism](https://www.cambridge.org/core/books/abs/cambridge-history-of-confucianism/confucianism-in-early-imperial-vietnam/17A90BD275420F520AD1568524CEA775).

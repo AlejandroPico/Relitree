@@ -1662,6 +1662,10 @@ La escuadra, el compás y otras herramientas de medida ilustran la idea de fa, e
 
 Las imágenes musindo de los santuarios coreanos representan potencias y personajes venerados. Su indumentaria, atributos y uso dependen del repertorio local; el taegeuk de Relitree es un icono contextual coreano y no emblema exclusivo del muismo. [704, 705, 706]
 
+### Taiji y diagramas neoconfucianos
+
+El Taijitu shuo de Zhou Dunyi y su interpretación por Zhu Xi relacionan el Supremo Último, yin y yang y los procesos de transformación con la ética. No constituyen un emblema confesional exclusivo ni un modelo físico moderno. [707, 708, 709]
+
 ## Fuentes
 
 - The Metropolitan Museum of Art. [The Art of South and Southeast Asia: A Resource for Educators](https://resources.metmuseum.org/resources/metpublications/pdf/The_Art_of_South_and_Southeast_Asia_A_Resource_for_Educators.pdf). Apartados de iconografía budista.
@@ -2468,3 +2472,7 @@ Las imágenes musindo de los santuarios coreanos representan potencias y persona
 704. [National Folk Museum of Korea, Painting of Shamanic Deity: Guksadang](https://folkency.nfm.go.kr/en/topic/detail/1789).
 705. [National Folk Museum of Korea, Painting of Shamanic Deity: colecciones de Guksadang y Naewat](https://folkency.nfm.go.kr/en/topic/detail/2769).
 706. [Paintings of Korean Shaman Gods, Cambridge University Press](https://www.cambridge.org/core/books/abs/paintings-of-korean-shaman-gods/paintings-of-korean-shaman-gods/B5E34CC18FCC07D32265DC8E543EB5E5).
+
+707. [Joseph A. Adler, Zhou Dunyi](https://www2.kenyon.edu/Depts/Religion/Fac/Adler/Writings/Chou.htm).
+708. [Joseph A. Adler, Reconstructing the Confucian Dao: Zhu Xi's Appropriation of Zhou Dunyi](https://www.jstor.org/stable/jj.18252099).
+709. [Zhou Dunyi, Internet Encyclopedia of Philosophy](https://iep.utm.edu/zhou-dun/).

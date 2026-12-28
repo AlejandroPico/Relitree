@@ -130,7 +130,9 @@ Antes de retomar una fase, consultar el reparto y las casillas de `enciclopedia/
 
 ### Punto de relevo
 
-**Relevo actual (1.8.160).** E48 cerrada (7/7), E49 cerrada (12/12) y E50 cerrada (12/12). E51 iniciada (4/12). Siguiente: Neoconfucianismo (E51.5, neoconfucianismo).
+**Relevo actual (1.8.161).** E48 cerrada (7/7), E49 cerrada (12/12) y E50 cerrada (12/12). E51 iniciada (5/12). Siguiente: Nuevo confucianismo (E51.6, nuevo-confucianismo).
+
+Relitree 1.8.161. E51.5: monografía del Neoconfucianismo (10.361 palabras de cuerpo, 42 figuras originales y 32 fuentes), renovación Song, Zhu Xi, escuelas del principio y corazón-mente, Qing, Cuatro Libros, academias, ritual y recepción en Corea, Japón y Vietnam. Siete dossiers transversales actualizados. E51: 5/12.
 
 Relitree 1.8.160. E51.4: monografía del Muismo coreano (10.932 palabras de cuerpo, 46 figuras originales y 31 fuentes), orígenes, especialistas, gut, divinidades, rituales funerarios, narraciones, tradiciones regionales, patrimonio y modernidad. Se retira la derivación siberiana no demostrada y se conserva el estudio de Fundamentos E49. Siete dossiers transversales actualizados. E51: 4/12.
 

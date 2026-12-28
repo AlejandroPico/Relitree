@@ -1857,6 +1857,10 @@ Los estudios de los textos mohistas comparan tríadas, diálogos y cánones, afe
 
 La investigación de la religión antigua necesita distinguir evidencias arqueológicas, crónicas y etnografías modernas. Durante el siglo XX las prácticas de culto fueron reinterpretadas tanto desde discursos de superstición como de patrimonio cultural; las transformaciones no prueban su desaparición. [893, 894, 895]
 
+### Escuelas, instituciones y recepción neoconfuciana
+
+La historiografía combina filosofía, historia educativa, exámenes, academias, ritual familiar y filología. Las interpretaciones Cheng-Zhu y Lu-Wang no agotan la pluralidad de la renovación Song-Ming y las críticas Qing. [896, 897, 898]
+
 ## Fuentes
 
 - Talal Asad. [Genealogies of Religion](https://www.press.jhu.edu/books/title/1644/genealogies-religion). Johns Hopkins University Press, 1993.
@@ -2870,3 +2874,7 @@ La investigación de la religión antigua necesita distinguir evidencias arqueol
 893. [What Is the Ancient Korean Religion?, estudio crítico de las fuentes antiguas](https://www.earticle.net/Article/A37802).
 894. [The Structure and Development of Discourses on Shamanism in South Korea: Discourses as Culture and Religion](https://www.jstage.jst.go.jp/article/religionandsociety/23/0/23_95/_article/-char/en).
 895. [Laurel Kendall, Shamans, Nostalgias, and the IMF: South Korean Popular Religion in Motion](https://uhpress.hawaii.edu/title/shamans-nostalgias-and-the-imf-south-korean-popular-religion-in-motion/).
+
+896. [Stephen Angle, Neo-Confucianism, Oxford Bibliographies](https://doi.org/10.1093/obo/9780195396577-0243).
+897. [Peter K. Bol, Neo-Confucianism in History, Harvard University Asia Center](https://www.jstor.org/stable/j.ctt1x07w5s).
+898. [Dai Zhen, Stanford Encyclopedia of Philosophy](https://plato.stanford.edu/entries/dai-zhen/).

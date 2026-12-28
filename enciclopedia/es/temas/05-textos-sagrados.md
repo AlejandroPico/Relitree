@@ -1758,6 +1758,10 @@ El Mozi conserva 53 de los 71 capítulos registrados antiguamente. Sus tríadas 
 
 Las narraciones recitadas en los gut, entre ellas los relatos sobre la princesa Bari y los bonpuri de Jeju, transmiten el origen y las funciones de diversas divinidades. Las recopilaciones no constituyen un canon obligatorio de toda la tradición. [763, 764, 765]
 
+### Cuatro Libros y comentarios neoconfucianos
+
+Zhu Xi organizó las Analectas, Mencio, Gran aprendizaje y Doctrina del justo medio en un programa de lectura. Jinsilu, Jiali y las colecciones de diálogos transmiten dimensiones filosóficas, educativas y rituales diferentes. [766, 767, 768]
+
 ## Fuentes
 
 - UNESCO. [Tradition of Vedic chanting](https://ich.unesco.org/en/RL/vedic-chanting-00062).
@@ -2626,3 +2630,7 @@ Las narraciones recitadas en los gut, entre ellas los relatos sobre la princesa 
 763. [National Folk Museum of Korea, Song of Origin (Bonpuri)](https://folkency.nfm.go.kr/en/topic/detail/6053).
 764. [Academy of Korean Studies, Culture Focus: Princess Bari](https://www.aks.ac.kr/cefia/webzine/2207/focus_eng.html).
 765. [National Folk Museum of Korea, Origin of Guardian Deity of Naju Grain Reserve](https://folkency.nfm.go.kr/en/topic/detail/5333).
+
+766. [Zhu Xi, Stanford Encyclopedia of Philosophy](https://plato.stanford.edu/entries/zhu-xi/).
+767. [Chinese philosophy: Neo-Confucianism, Zhu Xi and Wang Yangming, Routledge Encyclopedia of Philosophy](https://www.rep.routledge.com/articles/overview/chinese-philosophy/v-1/sections/neo-confucianism-zhu-xi-and-wang-yangming).
+768. [Chu Hsi's Family Rituals, traducción de Patricia Buckley Ebrey, Princeton University Press](https://press.princeton.edu/books/paperback/9780691605289/chu-hsis-family-rituals).

@@ -213,7 +213,7 @@ taoismo|Taoísmo|aso|-400||pan|4|zhou||Tradición del Dao De Jing y el Zhuangzi:
 china-pop|Religión tradicional china|aso|-200||pol|4||zhou,taoismo,confucianismo,budismo-chino|Conjunto abierto de prácticas rituales familiares y comunitarias, cultos locales y deidades; influencias de Zhou, taoísmo, confucianismo y budismo chino; sin una iglesia ni censo únicos.
 maestros-cel|Camino de los Maestros Celestiales|aso|142||pol|2|taoismo||Tradición taoísta organizada en torno a Zhang Daoling, con fundación situada tradicionalmente en 142. Los registros, las ordenaciones, las peticiones y las comunidades de Hanzhong conformaron una autoridad religiosa cuyo legado perdura especialmente en Zhengyi.
 quanzhen|Escuela Quanzhen|aso|1167||pan|1|taoismo|chan|Taoísmo monástico de la Perfección Completa, centrado en la alquimia interior.
-neoconfucianismo|Neoconfucianismo|aso|1000||fil|2|confucianismo|chan,taoismo|Renovación metafísica del confucianismo, sistematizada por Zhu Xi.
+neoconfucianismo|Neoconfucianismo|aso|1000||fil|2|confucianismo|chan,taoismo|Renovación filosófica, ética y religiosa del confucianismo desde la época Song. Zhu Xi, Lu Jiuyuan y Wang Yangming desarrollaron distintas concepciones del principio, corazón-mente y cultivo moral; su recepción influyó en China, Corea, Japón y Vietnam.
 budismo-chino|Budismo chino|aso|67||nte|4|mahayana||Budismo llegado por la Ruta de la Seda y transformado en escuelas propias.
 tiantai|Tiantai|aso|575||nte|2|budismo-chino||Escuela del Sutra del Loto, que ordenó todas las enseñanzas budistas en un sistema.
 tierra-pura|Budismo de la Tierra Pura|aso|402||nte|3|budismo-chino||Devoción al buda Amitabha para renacer en su paraíso occidental.

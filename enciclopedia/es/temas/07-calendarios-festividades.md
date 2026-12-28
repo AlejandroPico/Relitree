@@ -1585,6 +1585,10 @@ La crítica a los gastos de los funerales y de la música de la élite no supone
 
 Chilmeoridang Yeongdeunggut de Jeju se celebra durante el segundo mes lunar en relación con el viento y el mar; Gangneung Danoje integra ritos chamánicos, confucianos y otras prácticas del entorno de Dano. Donghaean Byeolsingut es una tradición comunitaria de la costa oriental. [622, 623, 624]
 
+### Ritos familiares y de memoria neoconfucianos
+
+Jiali ofrece modelos de bodas, iniciación, funerales y conmemoración ancestral; las ceremonias reales de Jongmyo constituyen una expresión coreana de carácter específico, no un calendario obligatorio neoconfuciano. [625, 626, 627]
+
 ## Fuentes
 
 - U.S. Naval Observatory. [Introduction to Calendars](https://aa.usno.navy.mil/faq/calendars).
@@ -2292,3 +2296,7 @@ Chilmeoridang Yeongdeunggut de Jeju se celebra durante el segundo mes lunar en r
 622. [UNESCO, El rito Yeongdeunggut en Chilmeoridang, isla de Jeju (expediente 00187)](https://ich.unesco.org/es/RL/el-rito-yeongdeunggut-en-chilmeoridang-isla-de-cheju-00187).
 623. [UNESCO, Gangneung Danoje Festival (expediente 00114)](https://ich.unesco.org/en/RL/gangneung-danoje-festival-00114?RL=00114).
 624. [National Folk Museum of Korea, Village Ritual of Eastern Coastal Region](https://folkency.nfm.go.kr/en/topic/detail/3658).
+
+625. [Patricia Buckley Ebrey, Confucianism and Family Rituals in Imperial China, Princeton University Press](https://press.princeton.edu/books/paperback/9780691606644/confucianism-and-family-rituals-in-imperial-china).
+626. [Chu Hsi's Family Rituals, traducción de Patricia Buckley Ebrey, Princeton University Press](https://press.princeton.edu/books/paperback/9780691605289/chu-hsis-family-rituals).
+627. [UNESCO, El rito real ancestral del santuario de Jongmyo y su música](https://ich.unesco.org/es/RL/el-rito-real-ancestral-del-santuario-de-jongmyo-y-su-musica-00016).
