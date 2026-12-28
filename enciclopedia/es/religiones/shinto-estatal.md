@@ -2,7 +2,7 @@
 estado: completo
 fase: E52
 palabras: 10415
-ficha_resumen: "Sistema histórico de relación entre Estado imperial japonés y santuarios, con una categoría no confesional de ceremonial público. Desmantelado mediante la Directiva de 1945 y las reformas de posguerra; distinto del sintoísmo religioso."
+ficha_resumen: {"origen":"Japón imperial; Restauración Meiji de 1868","fundador":"Sin fundador individual; sucesivos gobiernos e instituciones públicas","tradicion":"Sistema histórico de administración ritual y legitimación imperial, distinto del sintoísmo como religión","textos":"Constitución imperial (1889), Rescripto sobre Educación (1890), Kokutai no hongi (1937), Directiva de 1945","practicas":"Ceremonial público, santuarios supervisados, educación imperial y memoria ritual","presencia":"Japón y territorios coloniales del imperio hasta 1945; sistema abolido, sin censo actual de fieles"}
 fuentes:
   - "https://d-museum.kokugakuin.ac.jp/eos/detail/?id=8865"
   - "https://d-museum.kokugakuin.ac.jp/eos/detail/?id=8874"
