@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 13088
+palabras: 13139
 fuentes:
   - "https://academic.oup.com/book/50014/chapter-abstract/422709244"
   - "https://gretil.sub.uni-goettingen.de/gretil.htm"
@@ -685,6 +685,10 @@ fuentes:
   - "https://crlhd.xmu.edu.cn/virtual_attach_file.vsb?afc=bnNlEbnNQ7M8UsLe7n7MmNDUz74MRTyVozLDo7WknRrkUmN0gihFp2hmCIa0UYyDLYyiU1h7MR7PLmUPoll8M4vYM7CbM7CPLNWknzU4U4MFUzf7ozGYU4AFU4N8Lm7bgjfNQmOeoRl8LzvioICxLDUDLY88CIligIVtMD7xQIU8LD7DoInNQmCDgjfNQmOeCsWOq2U0qIbtpYyPLRLig4UPMz-Jqdhnx&e=.pdf&nid=4152&oid=2097398489&tid=1035"
   - "https://www.seicho-no-ie.org/eng/about/"
   - "https://www.seicho-no-ie.org/eng/teachings/"
+  - "https://www.izunome.jp/en/action/johrei/"
+  - "https://www.izunome.jp/en/izunome/object/"
+  - "https://www.messianica.org.br/fale-conosco/perguntas-frequentes"
+  - "https://www.messianica.org.br/institucional/solos-sagrados"
 ---
 
 # Simbología religiosa comparada
@@ -1691,6 +1695,10 @@ El signo conceptual de las tres enseñanzas reunidas en una, las imágenes de Li
 
 La organización reconoce como centro de veneración la caligrafía Jissō (Imagen Verdadera) y no requiere una estatua del Dios absoluto. Los motivos de sus lugares de culto no son idénticos a un emblema oficial. Véase [[seicho|Seichō-no-Ie]]. [722, 723]
 
+### Luz, nubes y belleza mesiánica
+
+En la [[sekai|Iglesia Mesiánica Mundial]], luz y nubes representan categorías de la cosmología religiosa; el Ohikari está vinculado a la autorización del johrei. Los jardines, la composición floral y el arte permiten expresar el ideal de belleza mediante soportes materiales, sin que estos elementos equivalgan a instrumentos o mecanismos físicos demostrados. [724, 725, 726, 727]
+
 ## Fuentes
 
 - The Metropolitan Museum of Art. [The Art of South and Southeast Asia: A Resource for Educators](https://resources.metmuseum.org/resources/metpublications/pdf/The_Art_of_South_and_Southeast_Asia_A_Resource_for_Educators.pdf). Apartados de iconografía budista.
@@ -2520,3 +2528,8 @@ La organización reconoce como centro de veneración la caligrafía Jissō (Imag
 
 722. [Seicho-No-Ie Overview, datos y objeto de culto institucionales](https://www.seicho-no-ie.org/eng/about/).
 723. [Teachings, presentación institucional de sus tres principios](https://www.seicho-no-ie.org/eng/teachings/).
+
+724. [Izunome, Johrei](https://www.izunome.jp/en/action/johrei/).
+725. [Izunome, Our Goal](https://www.izunome.jp/en/izunome/object/).
+726. [IMMB, Perguntas frequentes](https://www.messianica.org.br/fale-conosco/perguntas-frequentes).
+727. [IMMB, Solos Sagrados](https://www.messianica.org.br/institucional/solos-sagrados).

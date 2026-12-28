@@ -506,7 +506,7 @@ daejongismo|Daejongismo|aso|1909||neo|1||muismo|Nueva religión coreana proclama
 nuevo-confucianismo|Nuevo confucianismo|aso|1921||fil|1|neoconfucianismo||Corriente filosófica moderna que desde el siglo XX reelabora las tradiciones confucianas, especialmente Song-Ming, en diálogo con el budismo y la filosofía europea; no constituye una denominación religiosa única.
 reiyukai|Reiyūkai|aso|1925||nte|1|nichiren||Movimiento laico que une el Sutra del Loto y el culto a los antepasados.
 seicho|Seichō-no-Ie|aso|1930||nmr|1|omoto|nuevo-pensamiento|Nueva religión japonesa fundada en 1930 por Taniguchi Masaharu, con antecedentes en Ōmoto e influencia del New Thought. Destaca por la Imagen Verdadera, la ley de la mente, la unidad de las religiones, la meditación Shinsokan y sus redes internacionales.
-sekai|Iglesia Mesiánica Mundial|aso|1935||nmr|1|omoto||Religión de Mokichi Okada, conocida por la imposición de manos johrei.
+sekai|Iglesia Mesiánica Mundial|aso|1935||nmr|1|omoto||Nueva religión japonesa fundada en 1935 por Mokichi Okada; combina johrei, agricultura natural y belleza como vías religiosas hacia el Paraíso Terrestre y desarrolla una importante presencia en Brasil.
 rissho|Risshō Kōsei Kai|aso|1938||nte|1|reiyukai:cisma||Gran movimiento budista laico japonés, activo en el diálogo interreligioso.
 aiyy|Fe aiyy|asn|1990||neo|1|tengri||Renacimiento de la religión tradicional de los yakutos.
 # --- Sudeste Asiático y Oceanía ---

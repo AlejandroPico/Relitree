@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 13025
+palabras: 13086
 fuentes:
   - "https://fid4sa-repository.ub.uni-heidelberg.de/110/1/VedicCanon_1997.pdf"
   - "https://vedicheritage.gov.in/introduction/"
@@ -811,6 +811,10 @@ fuentes:
   - "https://www.seicho-no-ie.org/eng/teachings/"
   - "https://www.seicho-no-ie.org/eng/about/masaharutaniguchi/"
   - "https://sni.org.br/es/seicho-no-ie-es/doutrinario-es/practicas-diarias-es/"
+  - "https://d-museum.kokugakuin.ac.jp/eos/detail/?id=9792"
+  - "https://www.izunome.jp/en/action/johrei/"
+  - "https://www.messianica.org.br/fale-conosco/perguntas-frequentes"
+  - "https://www.messianica.org.br/culto-mensal/ensinamento/2019-06-15/paraiso-terrestre"
 ---
 
 # Glosario general
@@ -1967,6 +1971,10 @@ Sanyi jiao (三一教) designa el movimiento fundado por Lin Zhao’en y no cual
 
 Jissō designa la Imagen Verdadera en la doctrina de [[seicho|Seichō-no-Ie]]. Shinsokan es su meditación característica; Seimei no Jissō es la gran obra de Taniguchi Masaharu. [846, 847, 848]
 
+### Johrei, Ohikari y Paraíso Terrestre
+
+En la [[sekai|Iglesia Mesiánica Mundial]], johrei es una práctica de transmisión de luz según la doctrina, Ohikari un objeto de significación ritual relacionado con el reconocimiento de quien ejerce esa práctica y Paraíso Terrestre el horizonte de civilización transformada. Sekai Kyūseikyō es el nombre japonés de la tradición. Las acepciones aquí recogidas corresponden al contexto religioso, no a fenómenos físicos demostrados. [849, 850, 851, 852]
+
 ## Fuentes
 
 - Relitree. [Guía para agentes y colaboradores](https://github.com/AlejandroPico/Relitree/blob/main/agentes.md).
@@ -2934,3 +2942,8 @@ Jissō designa la Imagen Verdadera en la doctrina de [[seicho|Seichō-no-Ie]]. S
 846. [Teachings, presentación institucional de sus tres principios](https://www.seicho-no-ie.org/eng/teachings/).
 847. [Biografía institucional de Masaharu Taniguchi](https://www.seicho-no-ie.org/eng/about/masaharutaniguchi/).
 848. [Seicho-No-Ie do Brasil, Prácticas diarias, edición en español](https://sni.org.br/es/seicho-no-ie-es/doutrinario-es/practicas-diarias-es/).
+
+849. [Kokugakuin University, Encyclopedia of Shinto: Sekai Kyūseikyō](https://d-museum.kokugakuin.ac.jp/eos/detail/?id=9792).
+850. [Izunome, Johrei](https://www.izunome.jp/en/action/johrei/).
+851. [IMMB, Perguntas frequentes](https://www.messianica.org.br/fale-conosco/perguntas-frequentes).
+852. [IMMB, Paraíso Terrestre](https://www.messianica.org.br/culto-mensal/ensinamento/2019-06-15/paraiso-terrestre).

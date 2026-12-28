@@ -1,7 +1,7 @@
 ---
 estado: completo
 fase: E01
-palabras: 5989
+palabras: 6048
 ficha_resumen: {"Objeto": "Evidencias arqueológicas anteriores a los testimonios escritos", "Casos": "África meridional, Asia occidental, meridional, oriental y sudoriental; Europa", "Método": "Contexto, datación e interpretación"}
 fuentes:
   - "https://humanorigins.si.edu/evidence/behavior/burial"
@@ -33,6 +33,9 @@ fuentes:
   - "https://d-museum.kokugakuin.ac.jp/eos/detail/id=9796"
   - "https://cswr.hds.harvard.edu/news/2026/08/03/new-thought"
   - "https://www.seicho-no-ie.org/eng/about/masaharutaniguchi/"
+  - "https://d-museum.kokugakuin.ac.jp/eos/detail/?id=9792"
+  - "https://www.messianica.org.br/escritos-divinos/2025-03-11/o-espirito-precede-materia"
+  - "https://www.izunome.jp/en/izunome/object/"
 ---
 
 # Los orígenes del pensamiento religioso en la prehistoria
@@ -285,6 +288,10 @@ El pensador Lin Zhao’en (1517–1598) desarrolló en Putian una vía que daba 
 
 [[seicho|Seichō-no-Ie]] nació en 1930 con la revista de Taniguchi Masaharu, cuya experiencia en Ōmoto y las lecturas de New Thought influyeron en su programa de enseñanza. Diferenciar su vínculo histórico de la identidad institucional. [77, 78, 79]
 
+### Iglesia Mesiánica Mundial y transformación de la civilización
+
+La [[sekai|Iglesia Mesiánica Mundial]] surgió de la trayectoria de Mokichi Okada, vinculada inicialmente con Ōmoto. La visión del Paraíso Terrestre, la prioridad religiosa del espíritu y el valor concedido a verdad, bien y belleza articulan un proyecto de transformación social. Las actividades de johrei, promoción artística y agricultura natural no deben confundirse con demostraciones científicas de las afirmaciones espirituales. [80, 81, 82]
+
 ## Fuentes
 
 1. Smithsonian Institution, Human Origins Program. [Burial](https://humanorigins.si.edu/evidence/behavior/burial).
@@ -387,3 +394,7 @@ El pensador Lin Zhao’en (1517–1598) desarrolló en Putian una vía que daba 
 77. [Seichō no Ie, Encyclopedia of Shinto, Kokugakuin University](https://d-museum.kokugakuin.ac.jp/eos/detail/id=9796).
 78. [New Thought, Center for the Study of World Religions, Harvard Divinity School (2026)](https://cswr.hds.harvard.edu/news/2026/08/03/new-thought).
 79. [Biografía institucional de Masaharu Taniguchi](https://www.seicho-no-ie.org/eng/about/masaharutaniguchi/).
+
+80. [Kokugakuin University, Encyclopedia of Shinto: Sekai Kyūseikyō](https://d-museum.kokugakuin.ac.jp/eos/detail/?id=9792).
+81. [IMMB, O espírito precede a matéria](https://www.messianica.org.br/escritos-divinos/2025-03-11/o-espirito-precede-materia).
+82. [Izunome, Our Goal](https://www.izunome.jp/en/izunome/object/).

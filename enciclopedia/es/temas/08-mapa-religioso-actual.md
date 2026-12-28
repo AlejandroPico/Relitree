@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 12799
+palabras: 12854
 fuentes:
   - "https://www.pewresearch.org/religion/2025/06/09/hindu-population-change/"
   - "https://pluralism.org/hinduism"
@@ -678,6 +678,9 @@ fuentes:
   - "https://www.seicho-no-ie.org/eng/about/"
   - "https://sni.org.br/pt-pt/seicho-no-ie-pt/institucional-pt/o-que-e-a-seicho-no-ie-pt/"
   - "https://repositorio.unb.br/handle/10482/1768?locale=en"
+  - "https://cswr.hds.harvard.edu/news/2015/09/17/mokichi-okada-and-nature-farming-brazil"
+  - "https://www.cambridge.org/core/books/abs/globalizing-asian-religions/development-of-japanese-new-religions-in-korea-the-case-of-the-church-of-world-messianity/F081F7E12E4A7ED7762AC0F6C2E016A5"
+  - "https://periodicos.ufsc.br/index.php/revistacfh/article/download/17984/16935"
 ---
 
 # Mapa religioso actual: demografía y tendencias
@@ -1660,6 +1663,10 @@ Putian (Fujian) es el origen de la enseñanza; se documentan redes en Malasia, S
 
 La organización declaró 1.040.503 miembros al 31 de diciembre de 2021: 348.119 en Japón y 692.384 fuera. Los miembros, ministros y centros son unidades distintas. Brasil ocupa un lugar importante en la implantación exterior. Véase [[seicho|Seichō-no-Ie]]. [707, 708, 709]
 
+### Difusión de la tradición mesiánica fuera de Japón
+
+La [[sekai|Iglesia Mesiánica Mundial]] posee una trayectoria especialmente documentada en Brasil desde 1955 y también ha sido objeto de estudio en Corea del Sur. La historia de implantación de sus ramas y el número de miembros registrados deben documentarse por separado; no hay una serie censal internacional uniforme que permita sumar todas las cifras institucionales. [710, 711, 712, 713]
+
 ## Fuentes
 
 - Conrad Hackett y colaboradores. [How the Global Religious Landscape Changed From 2010 to 2020](https://www.pewresearch.org/religion/2025/06/09/how-the-global-religious-landscape-changed-from-2010-to-2020/). Pew Research Center, 2025.
@@ -2453,3 +2460,8 @@ La organización declaró 1.040.503 miembros al 31 de diciembre de 2021: 348.119
 707. [Seicho-No-Ie Overview, datos y objeto de culto institucionales](https://www.seicho-no-ie.org/eng/about/).
 708. [Seicho-No-Ie do Brasil, O que é a Seicho-No-Ie, historia institucional](https://sni.org.br/pt-pt/seicho-no-ie-pt/institucional-pt/o-que-e-a-seicho-no-ie-pt/).
 709. [Japanese religions in and beyond the Japanese diaspora society, Repositório Institucional da Universidade de Brasília](https://repositorio.unb.br/handle/10482/1768?locale=en).
+
+710. [Harvard CSWR, Mokichi Okada and Nature Farming in Brazil](https://cswr.hds.harvard.edu/news/2015/09/17/mokichi-okada-and-nature-farming-brazil).
+711. [Hiroshi Iwai, Development of Japanese New Religions in Korea](https://www.cambridge.org/core/books/abs/globalizing-asian-religions/development-of-japanese-new-religions-in-korea-the-case-of-the-church-of-world-messianity/F081F7E12E4A7ED7762AC0F6C2E016A5).
+712. [Castilho y Godoy, religiones japonesas en Brasil](https://periodicos.ufsc.br/index.php/revistacfh/article/download/17984/16935).
+713. [Universidade de Brasília, religiones japonesas más allá de la diáspora](https://repositorio.unb.br/handle/10482/1768?locale=en).

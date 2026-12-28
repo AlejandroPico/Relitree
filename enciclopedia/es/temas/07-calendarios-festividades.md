@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 12519
+palabras: 12572
 fuentes:
   - "https://books.google.com/books?vid=ISBN0521438780"
   - "https://academic.oup.com/book/36659"
@@ -603,6 +603,9 @@ fuentes:
   - "https://www.seicho-no-ie.org/eng/about/"
   - "https://sni.org.br/es/seicho-no-ie-es/doutrinario-es/practicas-diarias-es/"
   - "https://sni.org.br/seicho-no-ie/doutrinario/cerimonias-e-praticas/cerimonias-aos-antepassados-e-anjinhos-abortados/"
+  - "https://www.messianica.org.br/culto-mensal/2024-06-09/culto-paraiso-terrestre/palestra"
+  - "https://www.messianica.org.br/culto-mensal/2021-06-13/culto-paraiso-terrestre/palestra"
+  - "https://www.messianica.org.br/comunicacao/culto-paraiso-estimula-o-servir-alegre-e-sincero"
 ---
 
 # Calendarios y festividades del mundo
@@ -1615,6 +1618,10 @@ En los templos estudiados de Putian se conmemora el nacimiento de Lin Zhao’en 
 
 El 1 de marzo de 1930 constituye la fecha fundacional. La festividad anual del Santuario Hōzō de Ibiúna (Brasil) conmemora a los seres queridos fallecidos. Las prácticas diarias tienen otra periodicidad. Véase [[seicho|Seichō-no-Ie]]. [639, 640, 641]
 
+### El culto del Paraíso Terrestre
+
+La [[sekai|Iglesia Mesiánica Mundial]] asocia el 15 de junio con el episodio de Nokogiriyama en 1931 y con la inauguración de la Tierra Divina de Hakone en 1953. Las celebraciones locales, documentadas también en Brasil, pueden organizarse en fechas próximas. La conmemoración distingue el acontecimiento narrado, la historia constructiva y la ceremonia presente. [642, 643, 644]
+
 ## Fuentes
 
 - U.S. Naval Observatory. [Introduction to Calendars](https://aa.usno.navy.mil/faq/calendars).
@@ -2345,3 +2352,7 @@ El 1 de marzo de 1930 constituye la fecha fundacional. La festividad anual del S
 639. [Seicho-No-Ie Overview, datos y objeto de culto institucionales](https://www.seicho-no-ie.org/eng/about/).
 640. [Seicho-No-Ie do Brasil, Prácticas diarias, edición en español](https://sni.org.br/es/seicho-no-ie-es/doutrinario-es/practicas-diarias-es/).
 641. [Cerimônias aos Antepassados e Anjinhos Abortados, institución brasileña](https://sni.org.br/seicho-no-ie/doutrinario/cerimonias-e-praticas/cerimonias-aos-antepassados-e-anjinhos-abortados/).
+
+642. [Igreja Messiânica Mundial do Brasil, Culto do Paraíso Terrestre (2024)](https://www.messianica.org.br/culto-mensal/2024-06-09/culto-paraiso-terrestre/palestra).
+643. [IMMB, Culto do Paraíso Terrestre (2021)](https://www.messianica.org.br/culto-mensal/2021-06-13/culto-paraiso-terrestre/palestra).
+644. [IMMB, Culto do Paraíso estimula o servir alegre e sincero](https://www.messianica.org.br/comunicacao/culto-paraiso-estimula-o-servir-alegre-e-sincero).

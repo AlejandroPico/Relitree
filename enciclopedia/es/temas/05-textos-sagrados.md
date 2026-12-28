@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 13788
+palabras: 13842
 fuentes:
   - "https://obnb.uk/p16707532-the-rigveda-the-earliest-religious-poetry-of-india"
   - "https://fid4sa-repository.ub.uni-heidelberg.de/110/1/VedicCanon_1997.pdf"
@@ -746,6 +746,9 @@ fuentes:
   - "https://d-museum.kokugakuin.ac.jp/eos/detail/id=9796"
   - "https://www.seicho-no-ie.org/eng/about/masaharutaniguchi/"
   - "https://www.sniny.com/holysutra"
+  - "https://www.messianica.org.br/escritos-divinos/2025-03-11/o-espirito-precede-materia"
+  - "https://www.messianica.org.br/escritos-divinos/2021-05-28/johrei-e-felicidade"
+  - "https://pes.hds.harvard.edu/publications/who-master-teachings-question-religious-authority-world-church-messiah"
 ---
 
 # Textos sagrados del mundo comparados
@@ -1788,6 +1791,10 @@ Los escritos de Lin Zhao’en, la biografía Lin zi benxing shilu, el Jiuxu xinf
 
 Seimei no Jissō (La Verdad de la Vida) y Kanro no Hō constituyen referencias esenciales. La segunda es una composición religiosa moderna de Masaharu Taniguchi, no un antiguo sutra budista. Véase [[seicho|Seichō-no-Ie]]. [781, 782, 783]
 
+### Escritos de Mokichi Okada y transmisión
+
+La [[sekai|Iglesia Mesiánica Mundial]] difunde enseñanzas escritas de su fundador mediante selecciones y traducciones. Los discursos posteriores citan e interpretan esos materiales. La fecha digital de edición no indica por sí sola el año de composición; la cuestión de quién posee autoridad para interpretar el legado interviene en la historia de las divisiones institucionales. [784, 785, 786]
+
 ## Fuentes
 
 - UNESCO. [Tradition of Vedic chanting](https://ich.unesco.org/en/RL/vedic-chanting-00062).
@@ -2680,3 +2687,7 @@ Seimei no Jissō (La Verdad de la Vida) y Kanro no Hō constituyen referencias e
 781. [Seichō no Ie, Encyclopedia of Shinto, Kokugakuin University](https://d-museum.kokugakuin.ac.jp/eos/detail/id=9796).
 782. [Biografía institucional de Masaharu Taniguchi](https://www.seicho-no-ie.org/eng/about/masaharutaniguchi/).
 783. [Nectarean Shower of Holy Doctrines, Seicho-No-Ie New York](https://www.sniny.com/holysutra).
+
+784. [IMMB, O espírito precede a matéria](https://www.messianica.org.br/escritos-divinos/2025-03-11/o-espirito-precede-materia).
+785. [IMMB, Johrei e felicidade](https://www.messianica.org.br/escritos-divinos/2021-05-28/johrei-e-felicidade).
+786. [Naohito Miura, Who Is the Master of the Teachings?](https://pes.hds.harvard.edu/publications/who-master-teachings-question-religious-authority-world-church-messiah).

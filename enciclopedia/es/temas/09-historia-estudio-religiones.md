@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 13390
+palabras: 13435
 fuentes:
   - "https://fid4sa-repository.ub.uni-heidelberg.de/110/1/VedicCanon_1997.pdf"
   - "https://ich.unesco.org/en/RL/vedic-chanting-00062"
@@ -870,6 +870,9 @@ fuentes:
   - "https://d-museum.kokugakuin.ac.jp/eos/detail/id=9796"
   - "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/4703ACBF2EB8BAE342EF7BE886923C27/S1557466018014717a.pdf/dissecting-the-wave-of-books-on-nippon-kaigi-the-rightwing-mass-movement-that-threatens-japans-future.pdf"
   - "https://www.jp.seicho-no-ie.org/naturalpower-en/profile"
+  - "https://cswr.hds.harvard.edu/news/2015/09/17/mokichi-okada-and-nature-farming-brazil"
+  - "https://www.cambridge.org/core/books/abs/globalizing-asian-religions/development-of-japanese-new-religions-in-korea-the-case-of-the-church-of-world-messianity/F081F7E12E4A7ED7762AC0F6C2E016A5"
+  - "https://pes.hds.harvard.edu/publications/who-master-teachings-question-religious-authority-world-church-messiah"
 ---
 
 # Historia del estudio de las religiones
@@ -1887,6 +1890,10 @@ La distinción entre el pensamiento del fundador, la formación de transmisiones
 ### Evolución institucional de Seichō-no-Ie
 
 Se distinguen la revista de 1930, sus registros de 1940, 1946 y 1952, las campañas conservadoras, el cese de actividad de su federación política en 1983 y la posterior prioridad ambiental. Véase [[seicho|Seichō-no-Ie]]. [913, 914, 915]
+
+### Estudios sobre expansión y autoridad mesiánica
+
+La [[sekai|Iglesia Mesiánica Mundial]] permite comparar la trayectoria transnacional de una religión nueva con la evolución de sus instituciones. Las investigaciones sobre Brasil y Corea estudian condiciones locales diferentes; el análisis de Miura examina el conflicto contemporáneo por la autoridad interpretativa del legado de Okada. [916, 917, 918]
 
 ## Fuentes
 
@@ -2927,3 +2934,7 @@ Se distinguen la revista de 1930, sus registros de 1940, 1946 y 1952, las campa�
 913. [Seichō no Ie, Encyclopedia of Shinto, Kokugakuin University](https://d-museum.kokugakuin.ac.jp/eos/detail/id=9796).
 914. [Dissecting the Wave of Books on Nippon Kaigi, Asia-Pacific Journal: Japan Focus 16(19), 2018, nota 7](https://www.cambridge.org/core/services/aop-cambridge-core/content/view/4703ACBF2EB8BAE342EF7BE886923C27/S1557466018014717a.pdf/dissecting-the-wave-of-books-on-nippon-kaigi-the-rightwing-mass-movement-that-threatens-japans-future.pdf).
 915. [Seicho-No-Ie for Green Energy Movement, About SNI, documentación de la instalación](https://www.jp.seicho-no-ie.org/naturalpower-en/profile).
+
+916. [Harvard CSWR, Mokichi Okada and Nature Farming in Brazil](https://cswr.hds.harvard.edu/news/2015/09/17/mokichi-okada-and-nature-farming-brazil).
+917. [Hiroshi Iwai, Development of Japanese New Religions in Korea](https://www.cambridge.org/core/books/abs/globalizing-asian-religions/development-of-japanese-new-religions-in-korea-the-case-of-the-church-of-world-messianity/F081F7E12E4A7ED7762AC0F6C2E016A5).
+918. [Naohito Miura, Who Is the Master of the Teachings?](https://pes.hds.harvard.edu/publications/who-master-teachings-question-religious-authority-world-church-messiah).
