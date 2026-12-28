@@ -1861,6 +1861,10 @@ La investigación de la religión antigua necesita distinguir evidencias arqueol
 
 La historiografía combina filosofía, historia educativa, exámenes, academias, ritual familiar y filología. Las interpretaciones Cheng-Zhu y Lu-Wang no agotan la pluralidad de la renovación Song-Ming y las críticas Qing. [896, 897, 898]
 
+### Delimitación historiográfica del Nuevo confucianismo
+
+La periodización que lo considera una tercera etapa y la declaración de 1958 ayudan a estudiar sus autores; su delimitación retrospectiva es discutida. [899, 900, 901]
+
 ## Fuentes
 
 - Talal Asad. [Genealogies of Religion](https://www.press.jhu.edu/books/title/1644/genealogies-religion). Johns Hopkins University Press, 1993.
@@ -2878,3 +2882,7 @@ La historiografía combina filosofía, historia educativa, exámenes, academias,
 896. [Stephen Angle, Neo-Confucianism, Oxford Bibliographies](https://doi.org/10.1093/obo/9780195396577-0243).
 897. [Peter K. Bol, Neo-Confucianism in History, Harvard University Asia Center](https://www.jstor.org/stable/j.ctt1x07w5s).
 898. [Dai Zhen, Stanford Encyclopedia of Philosophy](https://plato.stanford.edu/entries/dai-zhen/).
+
+899. [Modern Confucianism, Stanford Encyclopedia of Philosophy](https://plato.stanford.edu/entries/confucianism-modern/).
+900. [John Makeham (ed.), New Confucianism: A Critical Examination, Palgrave Macmillan](https://link.springer.com/book/10.1057/9781403982414).
+901. [A Manifesto for a Re-appraisal of Sinology and Reconstruction of Chinese Culture, Indiana University](https://chinesethought.iu.edu/2018_conference.php).

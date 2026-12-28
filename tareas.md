@@ -4,6 +4,8 @@ El registro de entregas recoge el trabajo incorporado. Las fases pendientes deta
 
 ## Registro de entregas
 
+- [x] Relitree 1.8.162. E51.6: Nuevo confucianismo ampliado a 10.069 palabras de cuerpo, 44 diagramas originales y 27 fuentes. Distingue la renovación filosófica moderna de la tradición Song-Ming, desarrolla sus autores, manifiesto de 1958 y debates contemporáneos; actualiza los siete dosieres transversales.
+
 - [x] Relitree 1.8.161. E51.5: monografía del Neoconfucianismo (10.361 palabras de cuerpo, 42 figuras originales y 32 fuentes), renovación Song, Zhu Xi, escuelas del principio y corazón-mente, Qing, Cuatro Libros, academias, ritual y recepción en Corea, Japón y Vietnam. Siete dossiers transversales actualizados. E51: 5/12.
 
 - [x] Relitree 1.8.160. E51.4: monografía del Muismo coreano (10.932 palabras de cuerpo, 46 figuras originales y 31 fuentes), orígenes, especialistas, gut, divinidades, rituales funerarios, narraciones, tradiciones regionales, patrimonio y modernidad. Se retira la derivación siberiana no demostrada y se conserva el estudio de Fundamentos E49. Siete dossiers transversales actualizados. E51: 4/12.

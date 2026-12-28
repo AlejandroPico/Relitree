@@ -1666,6 +1666,10 @@ Las imágenes musindo de los santuarios coreanos representan potencias y persona
 
 El Taijitu shuo de Zhou Dunyi y su interpretación por Zhu Xi relacionan el Supremo Último, yin y yang y los procesos de transformación con la ética. No constituyen un emblema confesional exclusivo ni un modelo físico moderno. [707, 708, 709]
 
+### Tradición intelectual y símbolos del Nuevo confucianismo
+
+La escritura, los clásicos y la actividad educativa evocan la continuidad de la tradición de los Ru sin constituir un repertorio iconográfico exclusivo de la corriente moderna. [710, 711]
+
 ## Fuentes
 
 - The Metropolitan Museum of Art. [The Art of South and Southeast Asia: A Resource for Educators](https://resources.metmuseum.org/resources/metpublications/pdf/The_Art_of_South_and_Southeast_Asia_A_Resource_for_Educators.pdf). Apartados de iconografía budista.
@@ -2476,3 +2480,6 @@ El Taijitu shuo de Zhou Dunyi y su interpretación por Zhu Xi relacionan el Supr
 707. [Joseph A. Adler, Zhou Dunyi](https://www2.kenyon.edu/Depts/Religion/Fac/Adler/Writings/Chou.htm).
 708. [Joseph A. Adler, Reconstructing the Confucian Dao: Zhu Xi's Appropriation of Zhou Dunyi](https://www.jstor.org/stable/jj.18252099).
 709. [Zhou Dunyi, Internet Encyclopedia of Philosophy](https://iep.utm.edu/zhou-dun/).
+
+710. [New Asia College, Farm Road Period, Chinese University of Hong Kong](https://www.na.cuhk.edu.hk/about-new-asia/farm-road-period/).
+711. [Tu Weiming, Internet Encyclopedia of Philosophy](https://iep.utm.edu/tu-weimi/).

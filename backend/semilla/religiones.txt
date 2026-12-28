@@ -503,7 +503,7 @@ konkokyo|Konkōkyō|aso|1859||mon|1|shinto||Religión japonesa fundada por Konk�
 shinto-estatal|Sintoísmo estatal|aso|1868|1945|pol|2|shinto||Culto oficial al emperador impuesto en el Japón imperial.
 jeungsanismo|Jeungsanismo|aso|1901||sin|1||muismo,cheondo|Familia de nuevas religiones coreanas vinculadas a Gang Jeungsan, la reordenación del universo, la resolución de agravios y el beneficio mutuo.
 daejongismo|Daejongismo|aso|1909||neo|1||muismo|Nueva religión coreana proclamada por Na Cheol en 1909 como restauración de la enseñanza de Dangun, centrada en la unidad divina, el cultivo y el beneficio humano.
-nuevo-confucianismo|Nuevo confucianismo|aso|1921||fil|1|neoconfucianismo||Renovación del pensamiento confuciano en diálogo con la filosofía occidental.
+nuevo-confucianismo|Nuevo confucianismo|aso|1921||fil|1|neoconfucianismo||Corriente filosófica moderna que desde el siglo XX reelabora las tradiciones confucianas, especialmente Song-Ming, en diálogo con el budismo y la filosofía europea; no constituye una denominación religiosa única.
 reiyukai|Reiyūkai|aso|1925||nte|1|nichiren||Movimiento laico que une el Sutra del Loto y el culto a los antepasados.
 seicho|Seichō-no-Ie|aso|1930||nmr|1|omoto|nuevo-pensamiento|Nueva religión japonesa de pensamiento positivo.
 sekai|Iglesia Mesiánica Mundial|aso|1935||nmr|1|omoto||Religión de Mokichi Okada, conocida por la imposición de manos johrei.

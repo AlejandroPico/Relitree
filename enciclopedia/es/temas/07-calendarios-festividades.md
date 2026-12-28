@@ -1589,6 +1589,10 @@ Chilmeoridang Yeongdeunggut de Jeju se celebra durante el segundo mes lunar en r
 
 Jiali ofrece modelos de bodas, iniciación, funerales y conmemoración ancestral; las ceremonias reales de Jongmyo constituyen una expresión coreana de carácter específico, no un calendario obligatorio neoconfuciano. [625, 626, 627]
 
+### Calendario y práctica del Nuevo confucianismo
+
+No tiene un calendario litúrgico unificado. El estudio y la actividad cultural contemporánea pueden relacionarse con ceremonias confucianas de antecedentes diversos, sin que toda actividad filosófica sea ritual. [628, 629]
+
 ## Fuentes
 
 - U.S. Naval Observatory. [Introduction to Calendars](https://aa.usno.navy.mil/faq/calendars).
@@ -2300,3 +2304,6 @@ Jiali ofrece modelos de bodas, iniciación, funerales y conmemoración ancestral
 625. [Patricia Buckley Ebrey, Confucianism and Family Rituals in Imperial China, Princeton University Press](https://press.princeton.edu/books/paperback/9780691606644/confucianism-and-family-rituals-in-imperial-china).
 626. [Chu Hsi's Family Rituals, traducción de Patricia Buckley Ebrey, Princeton University Press](https://press.princeton.edu/books/paperback/9780691605289/chu-hsis-family-rituals).
 627. [UNESCO, El rito real ancestral del santuario de Jongmyo y su música](https://ich.unesco.org/es/RL/el-rito-real-ancestral-del-santuario-de-jongmyo-y-su-musica-00016).
+
+628. [Tu Weiming, Internet Encyclopedia of Philosophy](https://iep.utm.edu/tu-weimi/).
+629. [Sébastien Billioud and Joël Thoraval, The Sage and the People, Oxford University Press](https://academic.oup.com/book/10677).

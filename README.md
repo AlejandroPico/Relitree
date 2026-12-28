@@ -1,6 +1,8 @@
 # Relitree
 
-**Versión 1.8.161**
+**Versión 1.8.162**
+
+E51.6: Nuevo confucianismo ampliado a 10.069 palabras de cuerpo, 44 diagramas originales y 27 fuentes. Distingue la renovación filosófica moderna de la tradición Song-Ming, desarrolla sus autores, manifiesto de 1958 y debates contemporáneos; actualiza los siete dosieres transversales.
 
 E51.5: monografía del Neoconfucianismo (10.361 palabras de cuerpo, 42 figuras originales y 32 fuentes), renovación Song, Zhu Xi, escuelas del principio y corazón-mente, Qing, Cuatro Libros, academias, ritual y recepción en Corea, Japón y Vietnam. Siete dossiers transversales actualizados. E51: 5/12.
 

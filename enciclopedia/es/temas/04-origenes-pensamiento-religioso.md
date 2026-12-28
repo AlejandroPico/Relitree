@@ -259,6 +259,10 @@ El [[muismo|Muismo coreano]] reúne tradiciones de mediación, culto a potencias
 
 El [[neoconfucianismo|Neoconfucianismo]] surge de la renovación del confucianismo desde los Song; Zhou Dunyi, Zhang Zai, los hermanos Cheng y Zhu Xi reconstruyen las relaciones entre cosmología y cultivo moral. Lu Jiuyuan y Wang Yangming desarrollan alternativas relacionadas con el corazón-mente. [63, 64, 65]
 
+### Nuevo confucianismo y modernidad
+
+La corriente moderna, iniciada de forma orientativa en 1921, reelaboró conceptos confucianos en diálogo con tradiciones budistas y filosofías europeas; no equivale a la historia Song-Ming. Véase [[nuevo-confucianismo|Nuevo confucianismo]]. [66, 67]
+
 ## Fuentes
 
 1. Smithsonian Institution, Human Origins Program. [Burial](https://humanorigins.si.edu/evidence/behavior/burial).
@@ -342,3 +346,6 @@ El [[neoconfucianismo|Neoconfucianismo]] surge de la renovación del confucianis
 63. [Song-Ming Confucianism, Stanford Encyclopedia of Philosophy](https://plato.stanford.edu/entries/song-ming-confucianism/).
 64. [Neo-Confucian Philosophy, Internet Encyclopedia of Philosophy](https://iep.utm.edu/neo-confucian-philosophy/).
 65. [Zhu Xi, Stanford Encyclopedia of Philosophy](https://plato.stanford.edu/entries/zhu-xi/).
+
+66. [Modern Confucianism, Stanford Encyclopedia of Philosophy](https://plato.stanford.edu/entries/confucianism-modern/).
+67. [John Makeham (ed.), New Confucianism: A Critical Examination, Palgrave Macmillan](https://link.springer.com/book/10.1057/9781403982414).

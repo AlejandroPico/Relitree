@@ -1634,6 +1634,10 @@ Los repertorios regionales y los linajes de especialistas han cambiado con la mo
 
 China, Corea, Japón y Vietnam desarrollaron recepciones propias. Las academias seowon, templos, textos y prácticas culturales no acreditan un número uniforme de adherentes exclusivos. [690, 691, 692, 693, 694]
 
+### Redes del Nuevo confucianismo
+
+China continental, Hong Kong, Taiwán y los intercambios internacionales constituyen ámbitos de actividad intelectual; el número de lectores, participantes y fieles no es un dato intercambiable. [695, 696, 697]
+
 ## Fuentes
 
 - Conrad Hackett y colaboradores. [How the Global Religious Landscape Changed From 2010 to 2020](https://www.pewresearch.org/religion/2025/06/09/how-the-global-religious-landscape-changed-from-2010-to-2020/). Pew Research Center, 2025.
@@ -2407,3 +2411,7 @@ China, Corea, Japón y Vietnam desarrollaron recepciones propias. Las academias 
 692. [UNESCO, Seowon, Korean Neo-Confucian Academies](https://whc.unesco.org/en/list/1498/).
 693. [Japanese Confucian Philosophy, Stanford Encyclopedia of Philosophy](https://plato.stanford.edu/entries/japanese-confucian/).
 694. [Confucianism in Early Imperial Vietnam, Cambridge History of Confucianism](https://www.cambridge.org/core/books/abs/cambridge-history-of-confucianism/confucianism-in-early-imperial-vietnam/17A90BD275420F520AD1568524CEA775).
+
+695. [John Makeham (ed.), New Confucianism: A Critical Examination, Palgrave Macmillan](https://link.springer.com/book/10.1057/9781403982414).
+696. [New Asia College, Farm Road Period, Chinese University of Hong Kong](https://www.na.cuhk.edu.hk/about-new-asia/farm-road-period/).
+697. [Sébastien Billioud and Joël Thoraval, The Sage and the People, Oxford University Press](https://academic.oup.com/book/10677).

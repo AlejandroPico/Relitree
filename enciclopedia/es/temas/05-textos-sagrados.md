@@ -1762,6 +1762,10 @@ Las narraciones recitadas en los gut, entre ellas los relatos sobre la princesa 
 
 Zhu Xi organizó las Analectas, Mencio, Gran aprendizaje y Doctrina del justo medio en un programa de lectura. Jinsilu, Jiali y las colecciones de diálogos transmiten dimensiones filosóficas, educativas y rituales diferentes. [766, 767, 768]
 
+### Obras filosóficas del Nuevo confucianismo
+
+El tratado de Xiong Shili, los trabajos de Mou Zongsan y la declaración conjunta de 1958 son referencias de un corpus moderno abierto, no de un canon litúrgico exclusivo. [769, 770, 771]
+
 ## Fuentes
 
 - UNESCO. [Tradition of Vedic chanting](https://ich.unesco.org/en/RL/vedic-chanting-00062).
@@ -2634,3 +2638,7 @@ Zhu Xi organizó las Analectas, Mencio, Gran aprendizaje y Doctrina del justo me
 766. [Zhu Xi, Stanford Encyclopedia of Philosophy](https://plato.stanford.edu/entries/zhu-xi/).
 767. [Chinese philosophy: Neo-Confucianism, Zhu Xi and Wang Yangming, Routledge Encyclopedia of Philosophy](https://www.rep.routledge.com/articles/overview/chinese-philosophy/v-1/sections/neo-confucianism-zhu-xi-and-wang-yangming).
 768. [Chu Hsi's Family Rituals, traducción de Patricia Buckley Ebrey, Princeton University Press](https://press.princeton.edu/books/paperback/9780691605289/chu-hsis-family-rituals).
+
+769. [Xiong Shili, New Treatise on the Uniqueness of Consciousness, Yale University Press](https://yalebooks.yale.edu/book/9780300191578/new-treatise-on-the-uniqueness-of-consciousness/).
+770. [Mou Zongsan, Internet Encyclopedia of Philosophy](https://iep.utm.edu/zongsan/).
+771. [Manifesto, East Asia and the West database, University of Zurich](https://www.e-aoi.uzh.ch/apps/china-west/entities/4641).

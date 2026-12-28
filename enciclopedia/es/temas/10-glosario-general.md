@@ -1941,6 +1941,10 @@ Musok o mugyo: tradiciones religiosas coreanas; mudang: especialista ritual; gut
 
 Daoxue: aprendizaje del Camino; li (理): principio o patrón; qi: fuerza material; jing: atención reverente; ge wu: examen de las cosas; liangzhi: discernimiento moral innato; zhi xing heyi: unidad de conocimiento y acción. [831, 832, 833]
 
+### Nuevo confucianismo (xin ruxue)
+
+Renovación filosófica contemporánea de las tradiciones confucianas. No confundir con el neoconfucianismo Song-Ming; su genealogía es intelectual. [834, 835]
+
 ## Fuentes
 
 - Relitree. [Guía para agentes y colaboradores](https://github.com/AlejandroPico/Relitree/blob/main/agentes.md).
@@ -2888,3 +2892,6 @@ Daoxue: aprendizaje del Camino; li (理): principio o patrón; qi: fuerza materi
 831. [Song-Ming Confucianism, Stanford Encyclopedia of Philosophy](https://plato.stanford.edu/entries/song-ming-confucianism/).
 832. [Zhu Xi, Stanford Encyclopedia of Philosophy](https://plato.stanford.edu/entries/zhu-xi/).
 833. [Wang Yangming, Internet Encyclopedia of Philosophy](https://iep.utm.edu/wangyang/).
+
+834. [Modern Confucianism, Stanford Encyclopedia of Philosophy](https://plato.stanford.edu/entries/confucianism-modern/).
+835. [John Makeham (ed.), New Confucianism: A Critical Examination, Palgrave Macmillan](https://link.springer.com/book/10.1057/9781403982414).
