@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 13340
+palabras: 13405
 fuentes:
   - "https://fid4sa-repository.ub.uni-heidelberg.de/110/1/VedicCanon_1997.pdf"
   - "https://vedicheritage.gov.in/introduction/"
@@ -835,6 +835,9 @@ fuentes:
   - "https://d-museum.kokugakuin.ac.jp/eos/detail/?id=8945"
   - "https://d-museum.kokugakuin.ac.jp/eos/detail/?id=9985"
   - "https://www.mlit.go.jp/tagengo-db/en/R1-01588.html"
+  - "https://iep.utm.edu/daoismdaoist-philosophy/"
+  - "https://academic.oup.com/reference/62338/reference-article-abstract/554174330"
+  - "https://www.goldenelixir.com/publications/eot_jindan.html"
 ---
 
 # Glosario general
@@ -2015,6 +2018,10 @@ Kokka shintō designa al [[shinto-estatal|sintoísmo estatal]], con sentidos his
 
 [[shugendo|Shugendō]] es el camino religioso de entrenamiento y eficacia; shugenja o yamabushi, sus practicantes; mineiri, entrada ritual a una montaña; gyōba, lugar de práctica; horagai, caracola; goma, ceremonia esotérica del fuego; gongen, manifestación religiosa de una figura vinculada a tradiciones budistas y cultos locales. [872, 873, 874, 875, 876]
 
+### Conceptos del Dao, la cosmología y la práctica
+
+En el [[taoismo|taoísmo]], Dao designa vía, curso u origen según el contexto; de, virtud o eficacia; wuwei, acción no forzada; ziran, naturalidad o lo que es así por sí mismo; yin y yang, aspectos relacionados; wuxing, cinco fases; jing, qi y shen, esencia, aliento y espíritu; waidan y neidan, alquimia exterior e interior. Estos términos históricos no equivalen a magnitudes físicas o categorías clínicas modernas. [877, 878, 879, 880, 881]
+
 ## Fuentes
 
 - Relitree. [Guía para agentes y colaboradores](https://github.com/AlejandroPico/Relitree/blob/main/agentes.md).
@@ -3016,3 +3023,9 @@ Kokka shintō designa al [[shinto-estatal|sintoísmo estatal]], con sentidos his
 874. [Kokugakuin University, Encyclopedia of Shinto: Shinto and Buddhism](https://d-museum.kokugakuin.ac.jp/eos/detail/?id=8945).
 875. [Kokugakuin University, Encyclopedia of Shinto: Zaō Gongen](https://d-museum.kokugakuin.ac.jp/eos/detail/?id=9985).
 876. [Japan Tourism Agency, Mountain High: The Ascetic Practices of Shugendo’s Yamabushi Monks](https://www.mlit.go.jp/tagengo-db/en/R1-01588.html).
+
+877. [Fabrizio Pregadio, Religious Daoism, Stanford Encyclopedia of Philosophy](https://plato.stanford.edu/entries/daoism-religion/).
+878. [Daoism, Stanford Encyclopedia of Philosophy](https://plato.stanford.edu/entries/daoism/).
+879. [Daoist Philosophy, Internet Encyclopedia of Philosophy](https://iep.utm.edu/daoismdaoist-philosophy/).
+880. [Fabrizio Pregadio, Chinese Alchemy, Oxford Bibliographies](https://academic.oup.com/reference/62338/reference-article-abstract/554174330).
+881. [Fabrizio Pregadio, Encyclopedia of Taoism: Jindan](https://www.goldenelixir.com/publications/eot_jindan.html).

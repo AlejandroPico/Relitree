@@ -1445,8 +1445,8 @@
  },
  "taoismo": {
   "nombre": "Taoísmo",
-  "alias": [],
-  "resumen": "Tradición del Dao De Jing y el Zhuangzi: seguir el curso natural del Tao; más tarde religión con panteón y alquimia."
+  "alias": ["Daoísmo","Daoism","Taoism","道教","道家"],
+  "resumen": "Tradiciones chinas del Dao, relacionadas con Laozi y Zhuangzi y con comunidades religiosas desarrolladas desde los Maestros Celestiales; incluyen cosmología, liturgia, cultivo espiritual, escuelas y culto a divinidades."
  },
  "tendai": {
   "nombre": "Tendai",

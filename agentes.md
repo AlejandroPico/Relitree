@@ -130,7 +130,9 @@ Antes de retomar una fase, consultar el reparto y las casillas de `enciclopedia/
 
 ### Punto de relevo
 
-**Relevo actual (1.8.172).** E48 cerrada (7/7), E49 cerrada (12/12), E50 cerrada (12/12) y E51 cerrada (12/12). E52 iniciada (4/9). Siguiente: Taoísmo (E52.5, taoismo).
+**Relevo actual (1.8.173).** E48 cerrada (7/7), E49 cerrada (12/12), E50 cerrada (12/12) y E51 cerrada (12/12). E52 iniciada (5/9). Siguiente: Tenrikyō (E52.6, tenrikyo).
+
+Relitree 1.8.173. E52.5: Taoísmo — monografía ampliada a 11.633 palabras de cuerpo, 48 diagramas originales y 35 referencias. Documenta los clásicos, las revelaciones y escuelas, el Daozang, panteón, simbología, culto y alquimia, la historia imperial y moderna y la medición demográfica; conserva los tres Fundamentos E49 y amplía siete dosieres transversales. E52: 5/9.
 
 Relitree 1.8.172. E52.4: Shugendō — monografía ampliada a 10.416 palabras de cuerpo, 37 diagramas originales y 23 referencias. Documenta la formación medieval, En no Gyōja, Honzan-ha y Tōzan-ha, la cosmología, los ritos y centros de montaña, la prohibición de 1872 y la reorganización de posguerra; amplía siete dosieres transversales. E52: 4/9.
 

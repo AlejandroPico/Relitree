@@ -4,6 +4,8 @@ El registro de entregas recoge el trabajo incorporado. Las fases pendientes deta
 
 ## Registro de entregas
 
+- [x] Relitree 1.8.173. E52.5: Taoísmo — monografía ampliada a 11.633 palabras de cuerpo, 48 diagramas originales y 35 referencias. Documenta los clásicos, las revelaciones y escuelas, el Daozang, panteón, simbología, culto y alquimia, la historia imperial y moderna y la medición demográfica; conserva los tres Fundamentos E49 y amplía siete dosieres transversales. E52: 5/9.
+
 - [x] Relitree 1.8.172. E52.4: Shugendō — monografía ampliada a 10.416 palabras de cuerpo, 37 diagramas originales y 23 referencias. Documenta la formación medieval, En no Gyōja, Honzan-ha y Tōzan-ha, la cosmología, los ritos y centros de montaña, la prohibición de 1872 y la reorganización de posguerra; amplía siete dosieres transversales. E52: 4/9.
 
 - [x] Relitree 1.8.171. E52.3: Sintoísmo estatal — monografía ampliada a 10.415 palabras de cuerpo, 34 diagramas originales y 36 referencias. Distingue los sentidos del concepto, documenta las reformas Meiji, el marco constitucional y educativo, los santuarios coloniales, el Jingiin, el desmantelamiento y la jurisprudencia de posguerra; conserva Fundamentos E49 y actualiza siete dosieres transversales. E52: 3/9.

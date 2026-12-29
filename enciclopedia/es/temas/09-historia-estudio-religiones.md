@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 13693
+palabras: 13745
 fuentes:
   - "https://fid4sa-repository.ub.uni-heidelberg.de/110/1/VedicCanon_1997.pdf"
   - "https://ich.unesco.org/en/RL/vedic-chanting-00062"
@@ -895,6 +895,12 @@ fuentes:
   - "https://www.bloomsbury.com/us/defining-shugendo-9781350191587/"
   - "https://www.jstage.jst.go.jp/article/rsjars/92/2/92_131/_article/-char/en"
   - "https://www.persee.fr/doc/asie_0766-1177_2023_num_32_1_1624"
+  - "https://iep.utm.edu/daoismdaoist-philosophy/"
+  - "https://academic.oup.com/reference/62338/reference-article-abstract/554176223?login=false"
+  - "https://www.harvard-yenching.org/research/celestial-masters-history-and-ritual-in-early-daoist-communities/"
+  - "https://press.uchicago.edu/ucp/books/book/chicago/T/bo3533948.html"
+  - "https://www.jstor.org/stable/jj.18254939"
+  - "https://press.uchicago.edu/ucp/books/book/chicago/R/bo10327095.html"
 ---
 
 # Historia del estudio de las religiones
@@ -1936,6 +1942,10 @@ En sentido estricto, [[shinto-estatal|sintoísmo estatal]] designa los santuario
 ### Debates sobre la formación de Shugendō
 
 Miyake Hitoshi estudió [[shugendo|Shugendō]] como una tradición de importancia en la religión popular japonesa; estudios históricos recientes como los de Caleb Carter y Castiglioni, Rambelli y Roth distinguen entre cultos antiguos de montaña y la aparición de una identidad religiosa medieval y moderna. La prohibición de 1872 y la revitalización posterior obligan a estudiar cambios y continuidades institucionales. [937, 938, 939, 940, 941]
+
+### Taoísmo: categorías y diferenciación de linajes
+
+El estudio del [[taoismo|taoísmo]] distingue daojia y daojiao como categorías útiles pero no necesariamente como filosofía y religión siempre separadas. Investigar los Maestros Celestiales, Shangqing, Lingbao, Quanzhen y Zhengyi exige atender a su formación histórica, escrituras, organización y relaciones con otras comunidades. Las transformaciones modernas reconfiguraron los conceptos de religión y patrimonio. [942, 943, 944, 945, 946, 947, 948]
 
 ## Fuentes
 
@@ -3008,3 +3018,11 @@ Miyake Hitoshi estudió [[shugendo|Shugendō]] como una tradición de importanci
 939. [Andrea Castiglioni, Fabio Rambelli y Carina Roth (eds.), Defining Shugendo: Critical Studies on Japanese Mountain Religion](https://www.bloomsbury.com/us/defining-shugendo-9781350191587/).
 940. [Masataka Suzuki, The Meiji Restoration and Shugendō](https://www.jstage.jst.go.jp/article/rsjars/92/2/92_131/_article/-char/en).
 941. [En no Gyōja in Time: Pivotal Roles of the Founding Figure of Shugendō](https://www.persee.fr/doc/asie_0766-1177_2023_num_32_1_1624).
+
+942. [Fabrizio Pregadio, Religious Daoism, Stanford Encyclopedia of Philosophy](https://plato.stanford.edu/entries/daoism-religion/).
+943. [Daoist Philosophy, Internet Encyclopedia of Philosophy](https://iep.utm.edu/daoismdaoist-philosophy/).
+944. [Alan K. L. Chan, Daoism, Oxford Bibliographies in Chinese Studies](https://academic.oup.com/reference/62338/reference-article-abstract/554176223?login=false).
+945. [Terry F. Kleeman, Celestial Masters: History and Ritual in Early Daoist Communities, Harvard-Yenching Institute](https://www.harvard-yenching.org/research/celestial-masters-history-and-ritual-in-early-daoist-communities/).
+946. [Kristofer Schipper y Franciscus Verellen (eds.), The Taoist Canon: A Historical Companion to the Daozang, University of Chicago Press](https://press.uchicago.edu/ucp/books/book/chicago/T/bo3533948.html).
+947. [Louis Komjathy, The Way of Complete Perfection: A Quanzhen Daoist Anthology](https://www.jstor.org/stable/jj.18254939).
+948. [Vincent Goossaert y David A. Palmer, The Religious Question in Modern China](https://press.uchicago.edu/ucp/books/book/chicago/R/bo10327095.html).

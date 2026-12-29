@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 12819
+palabras: 12869
 fuentes:
   - "https://books.google.com/books?vid=ISBN0521438780"
   - "https://academic.oup.com/book/36659"
@@ -624,6 +624,9 @@ fuentes:
   - "https://www.mlit.go.jp/tagengo-db/en/R2-00632.html"
   - "https://www.mlit.go.jp/tagengo-db/en/R2-00643.html"
   - "https://www.mlit.go.jp/tagengo-db/en/R2-00652.html"
+  - "https://www.cambridge.org/core/journals/journal-of-asian-studies/article/abs/vernacular-and-classical-ritual-in-taoism/17D2C52CB91924CAFC72EB45F258A208"
+  - "https://ah.lib.nccu.edu.tw/bitstream/140.119/132840/1/1.pdf"
+  - "https://twh.boch.gov.tw/non_material/intro.aspx?id=753"
 ---
 
 # Calendarios y festividades del mundo
@@ -1660,6 +1663,10 @@ La reconstrucción del calendario ceremonial del [[shinto-estatal|sintoísmo est
 
 La entrada ritual mineiri es central en numerosos linajes de [[shugendo|Shugendō]]. El calendario varía según las condiciones del paisaje, la historia de cada establecimiento y su tradición ascética. Las peregrinaciones de Dewa Sanzan expresan muerte simbólica y renovación; no existe un único calendario nacional aplicable a todos los centros. [661, 662, 663, 664]
 
+### Calendarios y ritos comunitarios taoístas
+
+Los calendarios del [[taoismo|taoísmo]] varían por templo y linaje; incluyen el ciclo de los Tres Oficiales, ceremonias jiao y zhai y fiestas de divinidades, como Mazu en redes costeras. Zhongyuan, en el séptimo mes lunar, integra prácticas taoístas, budistas y populares. Las celebraciones locales no constituyen un calendario confesional uniforme. [665, 666, 667, 668, 669]
+
 ## Fuentes
 
 - U.S. Naval Observatory. [Introduction to Calendars](https://aa.usno.navy.mil/faq/calendars).
@@ -2419,3 +2426,9 @@ La entrada ritual mineiri es central en numerosos linajes de [[shugendo|Shugend�
 662. [Japan Tourism Agency, Mountain Worship on Dewa Sanzan](https://www.mlit.go.jp/tagengo-db/en/R2-00632.html).
 663. [Japan Tourism Agency, Gassan Visitor Center: A Guide to Dewa Sanzan](https://www.mlit.go.jp/tagengo-db/en/R2-00643.html).
 664. [Japan Tourism Agency, Shugendo Training Workshops](https://www.mlit.go.jp/tagengo-db/en/R2-00652.html).
+
+665. [Fabrizio Pregadio, Religious Daoism, Stanford Encyclopedia of Philosophy](https://plato.stanford.edu/entries/daoism-religion/).
+666. [UNESCO, Mazu belief and customs](https://ich.unesco.org/en/RL/mazu-belief-and-customs-00227).
+667. [Kristofer Schipper, Vernacular and Classical Ritual in Taoism](https://www.cambridge.org/core/journals/journal-of-asian-studies/article/abs/vernacular-and-classical-ritual-in-taoism/17D2C52CB91924CAFC72EB45F258A208).
+668. [Ritual Change in a Taoist Tradition: estudio etnográfico de jiao en Taiwán](https://ah.lib.nccu.edu.tw/bitstream/140.119/132840/1/1.pdf).
+669. [Bureau of Cultural Heritage, Taiwan: Zhongyuan Purdue](https://twh.boch.gov.tw/non_material/intro.aspx?id=753).

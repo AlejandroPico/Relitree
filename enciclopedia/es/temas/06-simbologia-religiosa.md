@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 13372
+palabras: 13425
 fuentes:
   - "https://academic.oup.com/book/50014/chapter-abstract/422709244"
   - "https://gretil.sub.uni-goettingen.de/gretil.htm"
@@ -705,6 +705,11 @@ fuentes:
   - "https://d-museum.kokugakuin.ac.jp/eos/detail/?id=9985"
   - "https://www.mlit.go.jp/tagengo-db/common/001563768.pdf"
   - "https://www.mlit.go.jp/tagengo-db/en/R1-01588.html"
+  - "https://www.goldenelixir.com/publications/eot_jindan.html"
+  - "https://www.metmuseum.org/es/essays/daoism-and-daoist-art"
+  - "https://www.metmuseum.org/art/collection/search/69856"
+  - "https://www.metmuseum.org/art/collection/search/73222"
+  - "https://www.eastasian.ucsb.edu/wp-content/uploads/2022/02/Steavu.Buddhist.Consecration.and_.Daoism.pdf"
 ---
 
 # Simbología religiosa comparada
@@ -1735,6 +1740,10 @@ En el [[shinto-estatal|sintoísmo estatal]], el ceremonial imperial y la inserci
 
 En [[shugendo|Shugendō]], la horagai (caracola) identifica visual y sonoramente a los yamabushi sin constituir un emblema oficial universal; las imágenes de Zaō Gongen y el mandala de peregrinación de Nachi remiten a tradiciones y lugares específicos. La montaña puede interpretarse como una geografía simbólica de la práctica. [742, 743, 744, 745]
 
+### Taijitu, cosmología y panteón taoísta
+
+El [[taoismo|taoísmo]] representa relaciones de yin y yang, cinco fases y otras correspondencias chinas mediante esquemas cuyo uso rebasa las instituciones taoístas. Los Tres Puros, el Emperador de Jade, los Ocho Inmortales y otras figuras aparecen en distintas configuraciones iconográficas. Los talismanes, sellos y vestiduras rituales poseen funciones específicas de transmisión y liturgia. [746, 747, 748, 749, 750, 751]
+
 ## Fuentes
 
 - The Metropolitan Museum of Art. [The Art of South and Southeast Asia: A Resource for Educators](https://resources.metmuseum.org/resources/metpublications/pdf/The_Art_of_South_and_Southeast_Asia_A_Resource_for_Educators.pdf). Apartados de iconografía budista.
@@ -2592,3 +2601,10 @@ En [[shugendo|Shugendō]], la horagai (caracola) identifica visual y sonoramente
 743. [Kokugakuin University, Encyclopedia of Shinto: Zaō Gongen](https://d-museum.kokugakuin.ac.jp/eos/detail/?id=9985).
 744. [Japan Tourism Agency, Nachisan Shrine Mandala](https://www.mlit.go.jp/tagengo-db/common/001563768.pdf).
 745. [Japan Tourism Agency, Mountain High: The Ascetic Practices of Shugendo’s Yamabushi Monks](https://www.mlit.go.jp/tagengo-db/en/R1-01588.html).
+
+746. [Fabrizio Pregadio, Religious Daoism, Stanford Encyclopedia of Philosophy](https://plato.stanford.edu/entries/daoism-religion/).
+747. [Fabrizio Pregadio, Encyclopedia of Taoism: Jindan](https://www.goldenelixir.com/publications/eot_jindan.html).
+748. [Metropolitan Museum of Art, Daoism and Daoist Art](https://www.metmuseum.org/es/essays/daoism-and-daoist-art).
+749. [Metropolitan Museum of Art, Daoist priest’s ritual robe with deities of the pantheon](https://www.metmuseum.org/art/collection/search/69856).
+750. [Metropolitan Museum of Art, Tray with Daoist figures](https://www.metmuseum.org/art/collection/search/73222).
+751. [Dominic Steavu, Buddhist Consecration and Daoism](https://www.eastasian.ucsb.edu/wp-content/uploads/2022/02/Steavu.Buddhist.Consecration.and_.Daoism.pdf).

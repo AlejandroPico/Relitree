@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 13126
+palabras: 13196
 fuentes:
   - "https://www.pewresearch.org/religion/2025/06/09/hindu-population-change/"
   - "https://pluralism.org/hinduism"
@@ -698,6 +698,8 @@ fuentes:
   - "https://www.jstage.jst.go.jp/article/rsjars/92/2/92_131/_article/-char/en"
   - "https://www.mlit.go.jp/tagengo-db/en/R2-00652.html"
   - "https://www.japan.travel/national-parks/plan-your-visit/guides-and-stories/spiritual-journeys-in-japans-national-parks/"
+  - "https://www.pewresearch.org/religion/2023/08/30/religion-china-methodology/"
+  - "https://ws.moi.gov.tw/Download.ashx?icon=.pdf&n=MTEz5bm05YWn5pS%2F6YOo57Wx6KiI5bm05aCx6Zu75a2Q5pu4LnBkZg%3D%3D&u=LzAwMS9VcGxvYWQvNDAwL3JlbGZpbGUvMC8yMjg5Ni85MWFjMDg2My1mNjM5LTQ1ZmQtODA1ZS1lZmZjNzViYWIxMzcucGRm"
 ---
 
 # Mapa religioso actual: demografía y tendencias
@@ -1704,6 +1706,10 @@ El [[shinto-estatal|sintoísmo estatal]] (1868–1945) no posee una población d
 
 Los paisajes históricos de [[shugendo|Shugendō]] incluyen Kii, Dewa Sanzan, Togakushi, Hikosan y otros lugares. Tras la reorganización de posguerra persisten instituciones religiosas de distinto carácter. Los recuentos de visitantes y peregrinos de espacios patrimoniales no constituyen censos de afiliación, por lo que la ficha no consigna una cifra agregada de seguidores. [728, 729, 730, 731, 732]
 
+### Medir la pertenencia al taoísmo
+
+Pew Research Center advierte que en China continental la identificación formal como [[taoismo|taoísmo]] es escasa frente a prácticas compartidas. El anuario del Ministerio del Interior de Taiwán de 2024 registra 9.794 templos taoístas y 815.146 seguidores declarados en su tabla administrativa de templos: no equivalen a toda la población que participa de cultos taoístas ni a un censo mundial. Por eso se conserva sin cifra agregada la ficha. [733, 734, 735]
+
 ## Fuentes
 
 - Conrad Hackett y colaboradores. [How the Global Religious Landscape Changed From 2010 to 2020](https://www.pewresearch.org/religion/2025/06/09/how-the-global-religious-landscape-changed-from-2010-to-2020/). Pew Research Center, 2025.
@@ -2526,3 +2532,7 @@ Los paisajes históricos de [[shugendo|Shugendō]] incluyen Kii, Dewa Sanzan, To
 730. [Masataka Suzuki, The Meiji Restoration and Shugendō](https://www.jstage.jst.go.jp/article/rsjars/92/2/92_131/_article/-char/en).
 731. [Japan Tourism Agency, Shugendo Training Workshops](https://www.mlit.go.jp/tagengo-db/en/R2-00652.html).
 732. [Japan National Tourism Organization, Spiritual Journeys in Japan’s National Parks](https://www.japan.travel/national-parks/plan-your-visit/guides-and-stories/spiritual-journeys-in-japans-national-parks/).
+
+733. [Pew Research Center, Measuring Religion in China: Confucianism, Taoism and Chinese folk religions (2023)](https://www.pewresearch.org/religion/2023/08/30/confucianism-taoism-and-chinese-folk-religions/).
+734. [Pew Research Center, Measuring Religion in China: Methodology](https://www.pewresearch.org/religion/2023/08/30/religion-china-methodology/).
+735. [Ministerio del Interior de Taiwán, Statistical Yearbook of Interior, 2024, tabla de religiones](https://ws.moi.gov.tw/Download.ashx?icon=.pdf&n=MTEz5bm05YWn5pS%2F6YOo57Wx6KiI5bm05aCx6Zu75a2Q5pu4LnBkZg%3D%3D&u=LzAwMS9VcGxvYWQvNDAwL3JlbGZpbGUvMC8yMjg5Ni85MWFjMDg2My1mNjM5LTQ1ZmQtODA1ZS1lZmZjNzViYWIxMzcucGRm).

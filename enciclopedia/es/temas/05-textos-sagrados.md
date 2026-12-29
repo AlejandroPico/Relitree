@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 14101
+palabras: 14167
 fuentes:
   - "https://obnb.uk/p16707532-the-rigveda-the-earliest-religious-poetry-of-india"
   - "https://fid4sa-repository.ub.uni-heidelberg.de/110/1/VedicCanon_1997.pdf"
@@ -768,6 +768,10 @@ fuentes:
   - "https://www.bloomsbury.com/us/defining-shugendo-9781350191587/"
   - "https://www.persee.fr/doc/asie_0766-1177_2023_num_32_1_1624"
   - "https://www.shin-ibs.edu/documents/pwj4/4/4-4-2-Dahl.pdf"
+  - "https://plato.stanford.edu/entries/zhuangzi/"
+  - "https://academic.oup.com/book/41504"
+  - "https://press.uchicago.edu/ucp/books/book/chicago/T/bo3533948.html"
+  - "https://www.goldenelixir.com/publications/eot_lingbao.html"
 ---
 
 # Textos sagrados del mundo comparados
@@ -1834,6 +1838,10 @@ El Rescripto sobre Educación de 1890 y Kokutai no hongi de 1937 son fuentes de 
 
 El [[shugendo|Shugendō]] no tiene un canon único. Sus especialistas transmiten textos rituales, relatos de apertura de lugares (engi), narraciones fundacionales, escrituras budistas como el Sutra del Corazón y una importante tradición oral vinculada a prácticas locales. Las recitaciones y las narraciones tienen funciones específicas además de su contenido doctrinal. [804, 805, 806, 807]
 
+### Clásicos, escrituras reveladas y canon taoísta
+
+El Dao De Jing y Zhuangzi son centrales en la historia del [[taoismo|taoísmo]], sin agotar su literatura religiosa. Los manuscritos de Guodian y Mawangdui permiten estudiar la transmisión antigua del primero; los 33 capítulos recibidos del segundo se relacionan con Guo Xiang. El Daozang, cuya edición Ming se completó en 1445 y recibió un suplemento en 1607, comprende cerca de 1.500 obras de distintos géneros. [808, 809, 810, 811, 812, 813]
+
 ## Fuentes
 
 - UNESCO. [Tradition of Vedic chanting](https://ich.unesco.org/en/RL/vedic-chanting-00062).
@@ -2756,3 +2764,10 @@ El [[shugendo|Shugendō]] no tiene un canon único. Sus especialistas transmiten
 805. [Andrea Castiglioni, Fabio Rambelli y Carina Roth (eds.), Defining Shugendo: Critical Studies on Japanese Mountain Religion](https://www.bloomsbury.com/us/defining-shugendo-9781350191587/).
 806. [En no Gyōja in Time: Pivotal Roles of the Founding Figure of Shugendō](https://www.persee.fr/doc/asie_0766-1177_2023_num_32_1_1624).
 807. [Dahl, Sutra as Speech Act: Shugendō Rivalries and the Heart Sutra](https://www.shin-ibs.edu/documents/pwj4/4/4-4-2-Dahl.pdf).
+
+808. [Alan K. L. Chan, Laozi, Stanford Encyclopedia of Philosophy](https://plato.stanford.edu/entries/laozi/).
+809. [Zhuangzi, Stanford Encyclopedia of Philosophy](https://plato.stanford.edu/entries/zhuangzi/).
+810. [Livia Kohn, The Daode Jing: A Guide, Oxford University Press](https://academic.oup.com/book/41504).
+811. [Kristofer Schipper y Franciscus Verellen (eds.), The Taoist Canon: A Historical Companion to the Daozang, University of Chicago Press](https://press.uchicago.edu/ucp/books/book/chicago/T/bo3533948.html).
+812. [Isabelle Robinet, Encyclopedia of Taoism: Shangqing](https://www.goldenelixir.com/publications/eot_shangqing.html).
+813. [Stephen R. Bokenkamp, Encyclopedia of Taoism: Lingbao](https://www.goldenelixir.com/publications/eot_lingbao.html).

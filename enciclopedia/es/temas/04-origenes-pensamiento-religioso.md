@@ -1,7 +1,7 @@
 ---
 estado: completo
 fase: E01
-palabras: 6304
+palabras: 6353
 ficha_resumen: {"Objeto": "Evidencias arqueológicas anteriores a los testimonios escritos", "Casos": "África meridional, Asia occidental, meridional, oriental y sudoriental; Europa", "Método": "Contexto, datación e interpretación"}
 fuentes:
   - "https://humanorigins.si.edu/evidence/behavior/burial"
@@ -57,6 +57,10 @@ fuentes:
   - "https://uhpress.hawaii.edu/title/a-path-into-the-mountains-shugendo-and-mount-togakushi/"
   - "https://www.bloomsbury.com/us/defining-shugendo-9781350191587/"
   - "https://d-museum.kokugakuin.ac.jp/eos/detail/?id=9582"
+  - "https://plato.stanford.edu/entries/daoism/"
+  - "https://plato.stanford.edu/entries/laozi/"
+  - "https://iep.utm.edu/daoismdaoist-philosophy/"
+  - "https://www.harvard-yenching.org/research/celestial-masters-history-and-ritual-in-early-daoist-communities/"
 ---
 
 # Los orígenes del pensamiento religioso en la prehistoria
@@ -333,6 +337,10 @@ El [[shinto-estatal|sintoísmo estatal]] no nació como religión unificada en l
 
 El [[shugendo|Shugendō]] se relaciona con cultos japoneses de montaña, prácticas budistas esotéricas y recursos cosmológicos continentales. La memoria fundacional atribuye su origen a En no Gyōja, pero la formación de una identidad institucional reconocible fue gradual, con redes medievales y desarrollos regionales posteriores; la antigüedad de un paisaje no equivale a la de una escuela. [100, 101, 102, 103, 104]
 
+### Orígenes intelectuales e institucionales del taoísmo
+
+El [[taoismo|taoísmo]] distingue entre la formación de los textos clásicos de Laozi y Zhuangzi durante los Reinos Combatientes, su clasificación retrospectiva bajo los Han y la aparición de comunidades organizadas, especialmente los Maestros Celestiales desde la revelación tradicional de 142. Las tradiciones de culto y cultivo aportaron antecedentes diversos. [105, 106, 107, 108, 109]
+
 ## Fuentes
 
 1. Smithsonian Institution, Human Origins Program. [Burial](https://humanorigins.si.edu/evidence/behavior/burial).
@@ -466,3 +474,9 @@ El [[shugendo|Shugendō]] se relaciona con cultos japoneses de montaña, prácti
 102. [Caleb Swift Carter, A Path into the Mountains: Shugendō and Mount Togakushi](https://uhpress.hawaii.edu/title/a-path-into-the-mountains-shugendo-and-mount-togakushi/).
 103. [Andrea Castiglioni, Fabio Rambelli y Carina Roth (eds.), Defining Shugendo: Critical Studies on Japanese Mountain Religion](https://www.bloomsbury.com/us/defining-shugendo-9781350191587/).
 104. [Kokugakuin University, Encyclopedia of Shinto: En no Ozunu](https://d-museum.kokugakuin.ac.jp/eos/detail/?id=9582).
+
+105. [Fabrizio Pregadio, Religious Daoism, Stanford Encyclopedia of Philosophy](https://plato.stanford.edu/entries/daoism-religion/).
+106. [Daoism, Stanford Encyclopedia of Philosophy](https://plato.stanford.edu/entries/daoism/).
+107. [Alan K. L. Chan, Laozi, Stanford Encyclopedia of Philosophy](https://plato.stanford.edu/entries/laozi/).
+108. [Daoist Philosophy, Internet Encyclopedia of Philosophy](https://iep.utm.edu/daoismdaoist-philosophy/).
+109. [Terry F. Kleeman, Celestial Masters: History and Ritual in Early Daoist Communities, Harvard-Yenching Institute](https://www.harvard-yenching.org/research/celestial-masters-history-and-ritual-in-early-daoist-communities/).
