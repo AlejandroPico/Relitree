@@ -1,6 +1,8 @@
 # Relitree
 
-**Versión 1.8.175**
+**Versión 1.8.176**
+
+E52.8: Taoísmo Zhengyi — monografía ampliada a 10.319 palabras de cuerpo, 45 diagramas originales y 27 referencias. Distingue la fecha fundacional tradicional de los Maestros Celestiales del reconocimiento de 1304, los registros y rituales regionales; evita extrapolar estadísticas taoístas generales a Zhengyi. E52: 8/9.
 
 E52.7: Xuanxue — monografía ampliada a 10.889 palabras de cuerpo, 40 diagramas originales y 21 referencias. Documenta los tres clásicos, He Yan, Wang Bi, los siete sabios, Guo Xiang, las divergencias metafísicas y la recepción budista, distinguiendo corriente filosófica de afiliación religiosa; amplía siete dosieres transversales. E52: 7/9.
 

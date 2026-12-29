@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 13000
+palabras: 13060
 fuentes:
   - "https://books.google.com/books?vid=ISBN0521438780"
   - "https://academic.oup.com/book/36659"
@@ -636,6 +636,10 @@ fuentes:
   - "https://www.cambridge.org/core/books/abs/cambridge-history-of-china/qingtan-and-xuanxue/E3438EDC8A6B46E0C42089951965EBF2"
   - "https://researchportalplus.anu.edu.au/en/publications/the-three-kingdoms-and-western-jin-a-history-of-china-in-the-thir/"
   - "https://plato.stanford.edu/entries/chinese-change/"
+  - "https://ah.lib.nccu.edu.tw/item?item_id=151833"
+  - "https://www2.kenyon.edu/Depts/Religion/Fac/Adler/Reln270/jiaorite.htm"
+  - "https://en.daoinfo.org/wiki/Great_Ritual_Offerings_to_the_Overarching_Heaven"
+  - "https://www.icho.hk/en/web/icho/representative_list_zhengyi.html"
 ---
 
 # Calendarios y festividades del mundo
@@ -1684,6 +1688,10 @@ El calendario de [[tenrikyo|Tenrikyō]] reúne el Servicio mensual del día 26, 
 
 Para [[xuanxue|Xuanxue]], 220 (fin de Han), 265–266 (Jin), 317 (Jin oriental) y 420 (fin de Jin) permiten situar fases de circulación de textos y debates; su formalización académica se prolonga en los siglos V–VI. No se conoce un calendario festivo obligatorio de la corriente; su interés en el Yijing no debe confundirse con una liturgia propia. [675, 676, 677, 678]
 
+### Rituales zhai y jiao
+
+En [[zhengyi|Zhengyi]], zhai suele referirse a purificación y disciplina litúrgica, mientras jiao designa celebraciones de ofrenda que pueden renovar vínculos comunitarios. Los repertorios, la duración y las fechas dependen de la ocasión, del linaje y de las comunidades. Los ciclos festivos de Taiwán y Hong Kong aportan ejemplos documentados, pero no constituyen un calendario universal de toda la Unidad Ortodoxa. [679, 680, 681, 682]
+
 ## Fuentes
 
 - U.S. Naval Observatory. [Introduction to Calendars](https://aa.usno.navy.mil/faq/calendars).
@@ -2460,3 +2468,8 @@ Para [[xuanxue|Xuanxue]], 220 (fin de Han), 265–266 (Jin), 317 (Jin oriental) 
 676. [Yuet Keung Lo, Qingtan and Xuanxue, The Cambridge History of China (2019)](https://www.cambridge.org/core/books/abs/cambridge-history-of-china/qingtan-and-xuanxue/E3438EDC8A6B46E0C42089951965EBF2).
 677. [Rafe de Crespigny, The Three Kingdoms and Western Jin: A History of China in the Third Century AD, Australian National University](https://researchportalplus.anu.edu.au/en/publications/the-three-kingdoms-and-western-jin-a-history-of-china-in-the-thir/).
 678. [Chinese Philosophy of Change (Yijing), Stanford Encyclopedia of Philosophy](https://plato.stanford.edu/entries/chinese-change/).
+
+679. [Yves Menheere, Ritual Change in a Taoist Tradition: The Development of the Jiao in Northern Taiwan (2018), NCCU](https://ah.lib.nccu.edu.tw/item?item_id=151833).
+680. [Joseph A. Adler, The Chiao: Chinese Rite of Cosmic Renewal, Kenyon College](https://www2.kenyon.edu/Depts/Religion/Fac/Adler/Reln270/jiaorite.htm).
+681. [Fung Ying Seen Koon, Daoist Culture Centre, Great Ritual Offerings to the Overarching Heaven](https://en.daoinfo.org/wiki/Great_Ritual_Offerings_to_the_Overarching_Heaven).
+682. [Intangible Cultural Heritage Office, Hong Kong, Taoist Ritual Tradition of the Zhengyi School](https://www.icho.hk/en/web/icho/representative_list_zhengyi.html).

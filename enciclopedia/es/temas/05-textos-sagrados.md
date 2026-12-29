@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 14273
+palabras: 14339
 fuentes:
   - "https://obnb.uk/p16707532-the-rigveda-the-earliest-religious-poetry-of-india"
   - "https://fid4sa-repository.ub.uni-heidelberg.de/110/1/VedicCanon_1997.pdf"
@@ -782,6 +782,10 @@ fuentes:
   - "https://cup.columbia.edu/book/the-classic-of-the-way-and-virtue/9780231105811/"
   - "https://iep.utm.edu/guoxiang/"
   - "https://cup.columbia.edu/book/zhuangzi/9780231123860/"
+  - "https://cup.cuhk.edu.hk/chinesepress/journal/DAO5/DAO5_143-189.pdf"
+  - "https://en.daoinfo.org/index.php?title=Registers"
+  - "https://en.daoinfo.org/wiki/Bestowal"
+  - "https://doi.org/10.1093/obo/9780199920082-0164"
 ---
 
 # Textos sagrados del mundo comparados
@@ -1860,6 +1864,10 @@ Las escrituras de [[tenrikyo|Tenrikyō]] distinguen géneros: Ofudesaki (1.711 v
 
 Los tres clásicos que orientan el estudio de [[xuanxue|Xuanxue]] son Yijing, Laozi y Zhuangzi (sanxuan). Wang Bi comentó los dos primeros; Guo Xiang editó y comentó la versión recibida del Zhuangzi, de 33 capítulos. Deben distinguirse los estratos de los textos antiguos, los comentarios filosóficos y las ediciones posteriores; no constituyen una nueva escritura revelada. [818, 819, 820, 821, 822, 823, 824]
 
+### Registros, canon y repertorios de Zhengyi
+
+Los materiales textuales de [[zhengyi|Zhengyi]] comprenden escrituras compartidas del Daozang, registros de ordenación, peticiones, manuales y manuscritos transmitidos regionalmente. El canon no agota el repertorio, ni cada texto canónico pertenece en exclusiva a esta tradición. El examen de los registros y su bestowal o recepción, de las variantes textuales y de la procedencia de los manuscritos permite distinguir autoridad institucional, práctica concreta y memoria de linaje. [825, 826, 827, 828]
+
 ## Fuentes
 
 - UNESCO. [Tradition of Vedic chanting](https://ich.unesco.org/en/RL/vedic-chanting-00062).
@@ -2802,3 +2810,8 @@ Los tres clásicos que orientan el estudio de [[xuanxue|Xuanxue]] son Yijing, La
 822. [Richard John Lynn (trad.), The Classic of the Way and Virtue as Interpreted by Wang Bi, Columbia University Press](https://cup.columbia.edu/book/the-classic-of-the-way-and-virtue/9780231105811/).
 823. [Guo Xiang, Internet Encyclopedia of Philosophy](https://iep.utm.edu/guoxiang/).
 824. [Richard John Lynn (trad.), Zhuangzi, as Interpreted by Guo Xiang, Columbia University Press](https://cup.columbia.edu/book/zhuangzi/9780231123860/).
+
+825. [Hsieh Tsung-hui, A Preliminary Investigation of Zhengyi Daoist Scriptures and Registers in Taiwan and Nan’an (Fujian), Daoism: Religion, History and Society (2013)](https://cup.cuhk.edu.hk/chinesepress/journal/DAO5/DAO5_143-189.pdf).
+826. [Fung Ying Seen Koon, Daoist Culture Centre, Registers](https://en.daoinfo.org/index.php?title=Registers).
+827. [Fung Ying Seen Koon, Daoist Culture Centre, Bestowal](https://en.daoinfo.org/wiki/Bestowal).
+828. [Fabrizio Pregadio, Daoist Canon, Oxford Bibliographies in Chinese Studies](https://doi.org/10.1093/obo/9780199920082-0164).

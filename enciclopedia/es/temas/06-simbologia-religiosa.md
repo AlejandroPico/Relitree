@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 13531
+palabras: 13600
 fuentes:
   - "https://academic.oup.com/book/50014/chapter-abstract/422709244"
   - "https://gretil.sub.uni-goettingen.de/gretil.htm"
@@ -720,6 +720,9 @@ fuentes:
   - "https://cup.columbia.edu/book/the-classic-of-changes/9780231082952/"
   - "https://www.njmuseum.com/en/newsDetails?id=352755"
   - "https://ctext.org/book-of-changes"
+  - "https://fileserver-az.core.ac.uk/download/pdf/48551767.pdf"
+  - "https://en.daoinfo.org/index.php?title=Registers"
+  - "https://en.daoinfo.org/wiki/Bestowal"
 ---
 
 # Simbología religiosa comparada
@@ -1762,6 +1765,10 @@ En [[tenrikyo|Tenrikyō]], el Jiba señala el lugar de origen de la humanidad se
 
 El [[xuanxue|Xuanxue]] reinterpreta las configuraciones del Yijing. La figura de seis líneas y su relación con el sentido no se reducen a un augurio ni a un emblema oficial. Wang Bi explora palabras, imágenes y sentido; el motivo de los siete sabios del bambú pasó a la memoria artística y funeraria de las Seis Dinastías. [757, 758, 759, 760, 761]
 
+### Fu, lu y autoridad ritual
+
+En [[zhengyi|Zhengyi]], los Tres Puros, las autoridades celestes y las divinidades tutelares ofrecen marcos simbólicos que se articulan con cultos regionales. Un fu es un talismán ritual y un lu un registro de adscripción y autoridad; no son sinónimos ni meros adornos. Peticiones, sellos y registros expresan relaciones de competencia y jerarquía en un lenguaje religioso que puede recordar el administrativo, sin identificarse sin más con una burocracia humana. [762, 763, 764, 765]
+
 ## Fuentes
 
 - The Metropolitan Museum of Art. [The Art of South and Southeast Asia: A Resource for Educators](https://resources.metmuseum.org/resources/metpublications/pdf/The_Art_of_South_and_Southeast_Asia_A_Resource_for_Educators.pdf). Apartados de iconografía budista.
@@ -2638,3 +2645,8 @@ El [[xuanxue|Xuanxue]] reinterpreta las configuraciones del Yijing. La figura de
 759. [Richard John Lynn (trad.), The Classic of Changes as Interpreted by Wang Bi, Columbia University Press](https://cup.columbia.edu/book/the-classic-of-changes/9780231082952/).
 760. [Nanjing Museum, exposición de historia: relieves de los siete sabios](https://www.njmuseum.com/en/newsDetails?id=352755).
 761. [Chinese Text Project, Book of Changes](https://ctext.org/book-of-changes).
+
+762. [Fabrizio Pregadio, Religious Daoism, Stanford Encyclopedia of Philosophy](https://plato.stanford.edu/entries/daoism-religion/).
+763. [Liu Jingyu, Warrior Gods and the Song-Yuan Transformation of Daoism, MPhil, Chinese University of Hong Kong (2011)](https://fileserver-az.core.ac.uk/download/pdf/48551767.pdf).
+764. [Fung Ying Seen Koon, Daoist Culture Centre, Registers](https://en.daoinfo.org/index.php?title=Registers).
+765. [Fung Ying Seen Koon, Daoist Culture Centre, Bestowal](https://en.daoinfo.org/wiki/Bestowal).

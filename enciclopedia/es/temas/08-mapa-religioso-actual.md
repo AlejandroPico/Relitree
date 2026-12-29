@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 13305
+palabras: 13380
 fuentes:
   - "https://www.pewresearch.org/religion/2025/06/09/hindu-population-change/"
   - "https://pluralism.org/hinduism"
@@ -709,6 +709,8 @@ fuentes:
   - "https://cup.columbia.edu/book/the-classic-of-changes/9780231082952/"
   - "https://cup.columbia.edu/book/the-classic-of-the-way-and-virtue/9780231105811/"
   - "https://cup.columbia.edu/book/zhuangzi/9780231123860/"
+  - "https://uhpress.hawaii.edu/title/heavenly-masters-two-thousand-years-of-the-daoist-state/"
+  - "https://www.icho.hk/en/web/icho/representative_list_zhengyi.html"
 ---
 
 # Mapa religioso actual: demografía y tendencias
@@ -1727,6 +1729,10 @@ El Anuario de Religión japonés, edición Reiwa 7 (tabla 6, pp. 86–87, a 31-1
 
 [[xuanxue|Xuanxue]] se documenta mediante redes de letrados, transmisión textual y enseñanza, no mediante adscripciones confesionales comparables. Los comentarios medievales se siguen editando y estudiando, pero su lectura no equivale a pertenencia a una religión organizada ni puede sumarse como población del taoísmo. [740, 741, 742, 743, 744, 745]
 
+### Distribución contemporánea de Zhengyi
+
+La presencia de [[zhengyi|Zhengyi]] en China continental, Hong Kong y Taiwán se documenta mediante templos, especialistas y linajes, pero no existe en las fuentes aquí utilizadas un censo mundial comparable de adherentes específicos. La estadística oficial taiwanesa de 2024 registra 9.794 templos taoístas y 815.146 fieles inscritos en dichos templos; son categorías del taoísmo general, no cifras de Zhengyi. Las encuestas continentales de autoadscripción también miden un fenómeno distinto de la participación ritual. [746, 747, 748, 749]
+
 ## Fuentes
 
 - Conrad Hackett y colaboradores. [How the Global Religious Landscape Changed From 2010 to 2020](https://www.pewresearch.org/religion/2025/06/09/how-the-global-religious-landscape-changed-from-2010-to-2020/). Pew Research Center, 2025.
@@ -2565,3 +2571,8 @@ El Anuario de Religión japonés, edición Reiwa 7 (tabla 6, pp. 86–87, a 31-1
 743. [Richard John Lynn (trad.), The Classic of the Way and Virtue as Interpreted by Wang Bi, Columbia University Press](https://cup.columbia.edu/book/the-classic-of-the-way-and-virtue/9780231105811/).
 744. [Richard John Lynn (trad.), Zhuangzi, as Interpreted by Guo Xiang, Columbia University Press](https://cup.columbia.edu/book/zhuangzi/9780231123860/).
 745. [Fabrizio Pregadio, Religious Daoism, Stanford Encyclopedia of Philosophy](https://plato.stanford.edu/entries/daoism-religion/).
+
+746. [Vincent Goossaert, Heavenly Masters: Two Thousand Years of the Daoist State (2022), University of Hawaiʻi Press](https://uhpress.hawaii.edu/title/heavenly-masters-two-thousand-years-of-the-daoist-state/).
+747. [Intangible Cultural Heritage Office, Hong Kong, Taoist Ritual Tradition of the Zhengyi School](https://www.icho.hk/en/web/icho/representative_list_zhengyi.html).
+748. [Pew Research Center, Confucianism, Taoism and Chinese Folk Religions (2023)](https://www.pewresearch.org/religion/2023/08/30/confucianism-taoism-and-chinese-folk-religions/).
+749. [Ministerio del Interior de Taiwán, Statistical Yearbook of Interior 2024, tabla 7-4: General Conditions of Religions](https://ws.moi.gov.tw/Download.ashx?icon=.pdf&n=MTEz5bm05YWn5pS%2F6YOo57Wx6KiI5bm05aCx6Zu75a2Q5pu4LnBkZg%3D%3D&u=LzAwMS9VcGxvYWQvNDAwL3JlbGZpbGUvMC8yMjg5Ni85MWFjMDg2My1mNjM5LTQ1ZmQtODA1ZS1lZmZjNzViYWIxMzcucGRm).

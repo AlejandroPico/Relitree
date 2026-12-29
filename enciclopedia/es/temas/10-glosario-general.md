@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 13499
+palabras: 13557
 fuentes:
   - "https://fid4sa-repository.ub.uni-heidelberg.de/110/1/VedicCanon_1997.pdf"
   - "https://vedicheritage.gov.in/introduction/"
@@ -857,6 +857,12 @@ fuentes:
   - "https://iep.utm.edu/guoxiang/"
   - "https://doi.org/10.1017/S0362502800000675"
   - "https://doi.org/10.3868/s030-006-017-0004-9"
+  - "https://en.daoinfo.org/index.php?title=Commandments_of_the_Orthodox_Oneness_Sect"
+  - "https://cup.cuhk.edu.hk/chinesepress/journal/DAO5/DAO5_143-189.pdf"
+  - "https://en.daoinfo.org/index.php?title=Registers"
+  - "https://en.daoinfo.org/wiki/Bestowal"
+  - "https://ah.lib.nccu.edu.tw/item?item_id=151833"
+  - "https://en.daoinfo.org/index.php?title=Rituals_of_Purification_and_Salvation"
 ---
 
 # Glosario general
@@ -2049,6 +2055,10 @@ En el [[taoismo|taoísmo]], Dao designa vía, curso u origen según el contexto;
 
 [[xuanxue|Xuanxue]] emplea sanxuan (tres clásicos), qingtan (conversación refinada), wu/you (no-presencia/presencia), ben/mo (raíz/ramas), li (pauta), yan/xiang/yi (palabras, imágenes, sentido), xing/cai (naturaleza y capacidad), ziran (espontaneidad), mingjiao (enseñanzas de los nombres), wuwei (acción no artificiosa), duhua (transformación singular) y yangsheng (nutrir la vida). [894, 895, 896, 897, 898, 899, 900]
 
+### Vocabulario de la Unidad Ortodoxa
+
+[[zhengyi|Zhengyi]] significa Unidad Ortodoxa. Tianshi designa al Maestro Celestial; fapai, una transmisión o linaje ritual; fu, un talismán; lu, un registro; shoulu, la recepción de registros; zhai, un ciclo de purificación; jiao, una celebración de ofrenda; y gaogong, un oficiante litúrgico de función destacada. Las equivalencias españolas son aproximadas y sus aplicaciones dependen del contexto histórico y regional. [901, 902, 903, 904, 905, 906]
+
 ## Fuentes
 
 - Relitree. [Guía para agentes y colaboradores](https://github.com/AlejandroPico/Relitree/blob/main/agentes.md).
@@ -3077,3 +3087,10 @@ En el [[taoismo|taoísmo]], Dao designa vía, curso u origen según el contexto;
 898. [Guo Xiang, Internet Encyclopedia of Philosophy](https://iep.utm.edu/guoxiang/).
 899. [Alan K. L. Chan, Zhong Hui’s Laozi Commentary and the Debate on Capacity and Nature in Third-Century China, Early China (2003)](https://doi.org/10.1017/S0362502800000675).
 900. [David Chai, Ji Kang on Nourishing Life, Frontiers of Philosophy in China (2017)](https://doi.org/10.3868/s030-006-017-0004-9).
+
+901. [Fung Ying Seen Koon, Daoist Culture Centre, Commandments of the Orthodox Oneness Sect](https://en.daoinfo.org/index.php?title=Commandments_of_the_Orthodox_Oneness_Sect).
+902. [Hsieh Tsung-hui, A Preliminary Investigation of Zhengyi Daoist Scriptures and Registers in Taiwan and Nan’an (Fujian), Daoism: Religion, History and Society (2013)](https://cup.cuhk.edu.hk/chinesepress/journal/DAO5/DAO5_143-189.pdf).
+903. [Fung Ying Seen Koon, Daoist Culture Centre, Registers](https://en.daoinfo.org/index.php?title=Registers).
+904. [Fung Ying Seen Koon, Daoist Culture Centre, Bestowal](https://en.daoinfo.org/wiki/Bestowal).
+905. [Yves Menheere, Ritual Change in a Taoist Tradition: The Development of the Jiao in Northern Taiwan (2018), NCCU](https://ah.lib.nccu.edu.tw/item?item_id=151833).
+906. [Fung Ying Seen Koon, Daoist Culture Centre, Rituals of Purification and Salvation](https://en.daoinfo.org/index.php?title=Rituals_of_Purification_and_Salvation).

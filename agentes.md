@@ -130,7 +130,9 @@ Antes de retomar una fase, consultar el reparto y las casillas de `enciclopedia/
 
 ### Punto de relevo
 
-**Relevo actual (1.8.175).** E48 cerrada (7/7), E49 cerrada (12/12), E50 cerrada (12/12) y E51 cerrada (12/12). E52 iniciada (7/9). Siguiente: Taoísmo Zhengyi (E52.8, zhengyi).
+**Relevo actual (1.8.176).** E48 cerrada (7/7), E49 cerrada (12/12), E50 cerrada (12/12) y E51 cerrada (12/12). E52 iniciada (8/9). Siguiente: Religión Zhou (E52.9, zhou).
+
+Relitree 1.8.176. E52.8: Taoísmo Zhengyi — monografía ampliada a 10.319 palabras de cuerpo, 45 diagramas originales y 27 referencias. Distingue la fecha fundacional tradicional de los Maestros Celestiales del reconocimiento de 1304, los registros y rituales regionales; evita extrapolar estadísticas taoístas generales a Zhengyi. E52: 8/9.
 
 Relitree 1.8.175. E52.7: Xuanxue — monografía ampliada a 10.889 palabras de cuerpo, 40 diagramas originales y 21 referencias. Documenta los tres clásicos, He Yan, Wang Bi, los siete sabios, Guo Xiang, las divergencias metafísicas y la recepción budista, distinguiendo corriente filosófica de afiliación religiosa; amplía siete dosieres transversales. E52: 7/9.
 

@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 13848
+palabras: 13912
 fuentes:
   - "https://fid4sa-repository.ub.uni-heidelberg.de/110/1/VedicCanon_1997.pdf"
   - "https://ich.unesco.org/en/RL/vedic-chanting-00062"
@@ -912,6 +912,12 @@ fuentes:
   - "https://doi.org/10.1111/phc3.12344"
   - "https://iep.utm.edu/guoxiang/"
   - "https://chinese.ncku.edu.tw/var/file/142/1142/img/1450/2601.pdf"
+  - "https://uhpress.hawaii.edu/title/heavenly-masters-two-thousand-years-of-the-daoist-state/"
+  - "https://www11.ihp.sinica.edu.tw/storage/w2_file/1467nJcfKKT.pdf"
+  - "https://fileserver-az.core.ac.uk/download/pdf/48551767.pdf"
+  - "https://doi.org/10.6210/JNTNU.202109_66(2).0003"
+  - "https://cup.cuhk.edu.hk/chinesepress/journal/DAO5/DAO5_143-189.pdf"
+  - "https://ah.lib.nccu.edu.tw/item?item_id=151833"
 ---
 
 # Historia del estudio de las religiones
@@ -1965,6 +1971,10 @@ La trayectoria de [[tenrikyo|Tenrikyō]] permite distinguir revelación (1838), 
 ### Xuanxue, conversación refinada e historiografía
 
 [[xuanxue|Xuanxue]] no equivale automáticamente a qingtan, y la traducción neotaoísmo puede oscurecer el diálogo confuciano. Se discute la cronología de esas denominaciones, la historia editorial de los clásicos y la interacción posterior con el budismo, procurando distinguir semejanza conceptual de influencia documentada. [955, 956, 957, 958, 959]
+
+### Historia institucional y diversidad de Zhengyi
+
+La investigación de [[zhengyi|Zhengyi]] ha pasado de narrativas lineales de sucesión a análisis que combinan instituciones, ordenación, comunidades y manuscritos. El reconocimiento de 1304 no convierte todas las liturgias anteriores en una organización uniforme; Ming y Qing ofrecen marcos políticos sucesivos, y el siglo XX introduce rupturas, restricciones, reconstrucciones y nuevos contextos. La historia local complementa la historia de la autoridad del Maestro Celestial. [960, 961, 962, 963, 964, 965]
 
 ## Fuentes
 
@@ -3058,3 +3068,10 @@ La trayectoria de [[tenrikyo|Tenrikyō]] permite distinguir revelación (1838), 
 957. [Paul J. D’Ambrosio, Wei-Jin Period Xuanxue ‘Neo-Daoism’: Re-working the Relationship Between Confucian and Daoist Themes, Philosophy Compass (2016)](https://doi.org/10.1111/phc3.12344).
 958. [Guo Xiang, Internet Encyclopedia of Philosophy](https://iep.utm.edu/guoxiang/).
 959. [Tsai Chen-Feng, The Idea of Ziran in Wei-Jin Philosophy, NCKU Journal of Chinese Literature](https://chinese.ncku.edu.tw/var/file/142/1142/img/1450/2601.pdf).
+
+960. [Vincent Goossaert, Heavenly Masters: Two Thousand Years of the Daoist State (2022), University of Hawaiʻi Press](https://uhpress.hawaii.edu/title/heavenly-masters-two-thousand-years-of-the-daoist-state/).
+961. [Vincent Goossaert, estudio sobre la institución de los Maestros Celestiales Zhang y las ordenaciones de Longhushan (2006), Academia Sinica](https://www11.ihp.sinica.edu.tw/storage/w2_file/1467nJcfKKT.pdf).
+962. [Liu Jingyu, Warrior Gods and the Song-Yuan Transformation of Daoism, MPhil, Chinese University of Hong Kong (2011)](https://fileserver-az.core.ac.uk/download/pdf/48551767.pdf).
+963. [Shu-Wei Hsieh, The Cultivation and Hermit Culture in South China Zhengyi Daoism During the 14th Century, Journal of NTNU (2021)](https://doi.org/10.6210/JNTNU.202109_66(2).0003).
+964. [Hsieh Tsung-hui, A Preliminary Investigation of Zhengyi Daoist Scriptures and Registers in Taiwan and Nan’an (Fujian), Daoism: Religion, History and Society (2013)](https://cup.cuhk.edu.hk/chinesepress/journal/DAO5/DAO5_143-189.pdf).
+965. [Yves Menheere, Ritual Change in a Taoist Tradition: The Development of the Jiao in Northern Taiwan (2018), NCCU](https://ah.lib.nccu.edu.tw/item?item_id=151833).

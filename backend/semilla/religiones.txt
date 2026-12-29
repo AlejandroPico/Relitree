@@ -492,7 +492,7 @@ nyingma|Escuela nyingma|aso|1000||nte|1|tibetano||La escuela «antigua» del bud
 kagyu|Escuela kagyu|aso|1050||nte|1|tibetano||Escuela de la transmisión oral, de Marpa y Milarepa.
 sakya|Escuela sakya|aso|1073||nte|1|tibetano||Escuela que gobernó el Tíbet con el apoyo mongol.
 soto|Sōtō|aso|1227||nte|2|zen||La mayor escuela zen de Japón, fundada por Dōgen: simplemente sentarse.
-zhengyi|Taoísmo Zhengyi|aso|1304||pol|2|maestros-cel||Rama de sacerdotes casados que ofician los rituales de la comunidad.
+zhengyi|Taoísmo Zhengyi|aso|1304||pol|2|maestros-cel||Tradición taoísta de la Unidad Ortodoxa, vinculada a los Maestros Celestiales y consolidada institucionalmente bajo Yuan. Sus variados linajes transmiten registros, talismanes, liturgias y servicios religiosos comunitarios.
 luoismo|Luoísmo|aso|1509||sin|1|chan||Enseñanza de Luo Qing, matriz de muchas sectas populares chinas.
 sanyi|Enseñanza de las Tres en Una|aso|1560||sin|1|neoconfucianismo|taoismo,chan|Movimiento religioso de Lin Zhao’en, surgido en Putian (Fujian) en el siglo XVI. Integra ética confuciana, cultivo taoísta y recursos contemplativos budistas; desarrolló las nueve etapas, linajes, culto al fundador y redes de templos en China y el Sudeste Asiático.
 budismo-mongol|Budismo mongol|asn|1578||nte|2|gelug||Budismo tibetano adoptado por los mongoles tras la conversión de Altan Kan.

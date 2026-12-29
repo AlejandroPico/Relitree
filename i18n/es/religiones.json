@@ -2476,8 +2476,8 @@
  },
  "zhengyi": {
   "nombre": "Taoísmo Zhengyi",
-  "alias": [],
-  "resumen": "Rama de sacerdotes casados que ofician los rituales de la comunidad."
+  "alias": ["Zhengyi","Zhengyi dao","Zhèngyī Dào","Unidad Ortodoxa","正一道","正一派"],
+  "resumen": "Tradición taoísta de la Unidad Ortodoxa, vinculada a los Maestros Celestiales y consolidada institucionalmente bajo Yuan. Sus variados linajes transmiten registros, talismanes, liturgias y servicios religiosos comunitarios."
  },
  "luoismo": {
   "nombre": "Luoísmo",

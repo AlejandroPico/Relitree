@@ -1,7 +1,7 @@
 ---
 estado: completo
 fase: E01
-palabras: 6463
+palabras: 6542
 ficha_resumen: {"Objeto": "Evidencias arqueológicas anteriores a los testimonios escritos", "Casos": "África meridional, Asia occidental, meridional, oriental y sudoriental; Europa", "Método": "Contexto, datación e interpretación"}
 fuentes:
   - "https://humanorigins.si.edu/evidence/behavior/burial"
@@ -71,6 +71,9 @@ fuentes:
   - "https://plato.stanford.edu/entries/chinese-metaphysics/"
   - "https://doi.org/10.1111/phc3.12344"
   - "https://researchportalplus.anu.edu.au/en/publications/the-three-kingdoms-and-western-jin-a-history-of-china-in-the-thir/"
+  - "https://uhpress.hawaii.edu/title/heavenly-masters-two-thousand-years-of-the-daoist-state/"
+  - "https://fileserver-az.core.ac.uk/download/pdf/48551767.pdf"
+  - "https://en.daoinfo.org/index.php?title=Commandments_of_the_Orthodox_Oneness_Sect"
 ---
 
 # Los orígenes del pensamiento religioso en la prehistoria
@@ -359,6 +362,10 @@ El [[taoismo|taoísmo]] distingue entre la formación de los textos clásicos de
 
 [[xuanxue|Xuanxue]] se desarrolla en los círculos Wei-Jin tras la transformación política de finales de Han. Los autores examinan la relación entre el Dao y la multiplicidad, la naturalidad y el orden social. No constituyen una escuela exclusivamente daoísta ni una confesión: el diálogo con las Analectas y el Yijing es constitutivo del campo. [115, 116, 117, 118, 119]
 
+### De los Maestros Celestiales a Zhengyi
+
+[[zhengyi|Zhengyi]] vincula su memoria fundacional a la revelación tradicional de 142 y a las comunidades de Hanzhong. No obstante, el reconocimiento imperial de 1304 pertenece a una coyuntura histórica distinta: la institucionalización de una autoridad relacionada con las tradiciones litúrgicas de Longhushan, Maoshan y Gezaoshan. Estas montañas conservaban repertorios y genealogías propias; la coordinación entre ellas no implica su desaparición. Conviene distinguir las narraciones de origen, los procesos de dispersión y la posterior articulación administrativa de la Unidad Ortodoxa. [120, 121, 122, 123, 124]
+
 ## Fuentes
 
 1. Smithsonian Institution, Human Origins Program. [Burial](https://humanorigins.si.edu/evidence/behavior/burial).
@@ -510,3 +517,9 @@ El [[taoismo|taoísmo]] distingue entre la formación de los textos clásicos de
 117. [Metaphysics in Chinese Philosophy, Stanford Encyclopedia of Philosophy](https://plato.stanford.edu/entries/chinese-metaphysics/).
 118. [Paul J. D’Ambrosio, Wei-Jin Period Xuanxue ‘Neo-Daoism’: Re-working the Relationship Between Confucian and Daoist Themes, Philosophy Compass (2016)](https://doi.org/10.1111/phc3.12344).
 119. [Rafe de Crespigny, The Three Kingdoms and Western Jin: A History of China in the Third Century AD, Australian National University](https://researchportalplus.anu.edu.au/en/publications/the-three-kingdoms-and-western-jin-a-history-of-china-in-the-thir/).
+
+120. [Fabrizio Pregadio, Religious Daoism, Stanford Encyclopedia of Philosophy](https://plato.stanford.edu/entries/daoism-religion/).
+121. [Terry F. Kleeman, Celestial Masters: History and Ritual in Early Daoist Communities (2016), Harvard-Yenching Institute](https://www.harvard-yenching.org/research/celestial-masters-history-and-ritual-in-early-daoist-communities/).
+122. [Vincent Goossaert, Heavenly Masters: Two Thousand Years of the Daoist State (2022), University of Hawaiʻi Press](https://uhpress.hawaii.edu/title/heavenly-masters-two-thousand-years-of-the-daoist-state/).
+123. [Liu Jingyu, Warrior Gods and the Song-Yuan Transformation of Daoism, MPhil, Chinese University of Hong Kong (2011)](https://fileserver-az.core.ac.uk/download/pdf/48551767.pdf).
+124. [Fung Ying Seen Koon, Daoist Culture Centre, Commandments of the Orthodox Oneness Sect](https://en.daoinfo.org/index.php?title=Commandments_of_the_Orthodox_Oneness_Sect).
