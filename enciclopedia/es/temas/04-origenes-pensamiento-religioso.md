@@ -1,7 +1,7 @@
 ---
 estado: completo
 fase: E01
-palabras: 6542
+palabras: 6624
 ficha_resumen: {"Objeto": "Evidencias arqueológicas anteriores a los testimonios escritos", "Casos": "África meridional, Asia occidental, meridional, oriental y sudoriental; Europa", "Método": "Contexto, datación e interpretación"}
 fuentes:
   - "https://humanorigins.si.edu/evidence/behavior/burial"
@@ -74,6 +74,11 @@ fuentes:
   - "https://uhpress.hawaii.edu/title/heavenly-masters-two-thousand-years-of-the-daoist-state/"
   - "https://fileserver-az.core.ac.uk/download/pdf/48551767.pdf"
   - "https://en.daoinfo.org/index.php?title=Commandments_of_the_Orthodox_Oneness_Sect"
+  - "https://www.cambridge.org/core/books/abs/early-china/inscribed-history-the-western-zhou-state-and-its-bronze-vessels/32FD86710084EF35156A0698BE7586CF"
+  - "https://www.cambridge.org/core/books/abs/the-cambridge-history-of-ancient-china/western-zhou-history/012640D85C8D802BCF4DFCFFCA32A2B2"
+  - "https://www.cambridge.org/core/journals/early-china/article/beginning-of-cultural-memory-production-in-china-and-the-memory-policy-of-the-zhou-royal-house-during-the-western-zhou-period/F63EFDF78EAE29A923ADA7D597B85F43"
+  - "https://ctext.org/shang-shu"
+  - "https://www.cambridge.org/core/journals/early-china/article/abs/on-the-identity-of-shang-di-and-the-origin-of-the-concept-of-a-celestial-mandate-tian-ming/B9069A588671372181D81F80C654AA2F"
 ---
 
 # Los orígenes del pensamiento religioso en la prehistoria
@@ -366,6 +371,10 @@ El [[taoismo|taoísmo]] distingue entre la formación de los textos clásicos de
 
 [[zhengyi|Zhengyi]] vincula su memoria fundacional a la revelación tradicional de 142 y a las comunidades de Hanzhong. No obstante, el reconocimiento imperial de 1304 pertenece a una coyuntura histórica distinta: la institucionalización de una autoridad relacionada con las tradiciones litúrgicas de Longhushan, Maoshan y Gezaoshan. Estas montañas conservaban repertorios y genealogías propias; la coordinación entre ellas no implica su desaparición. Conviene distinguir las narraciones de origen, los procesos de dispersión y la posterior articulación administrativa de la Unidad Ortodoxa. [120, 121, 122, 123, 124]
 
+### El Mandato del Cielo y la sucesión Shang–Zhou
+
+La [[zhou|religión Zhou]] reúne tradiciones de culto ancestral, ceremonial, consulta y legitimación presentes durante la dinastía (ca. 1046–256 a. e. c.). La conquista de Shang no supuso la desaparición inmediata de su cultura ritual. El Mandato del Cielo permitió formular la legitimidad y la posibilidad de su pérdida; la relación entre Di, Shangdi y Tian no se reduce a una sustitución inequívoca de dos divinidades. Los bronces y los textos recibidos permiten examinar las distintas fases de elaboración de esta memoria. [125, 126, 127, 128, 129]
+
 ## Fuentes
 
 1. Smithsonian Institution, Human Origins Program. [Burial](https://humanorigins.si.edu/evidence/behavior/burial).
@@ -523,3 +532,9 @@ El [[taoismo|taoísmo]] distingue entre la formación de los textos clásicos de
 122. [Vincent Goossaert, Heavenly Masters: Two Thousand Years of the Daoist State (2022), University of Hawaiʻi Press](https://uhpress.hawaii.edu/title/heavenly-masters-two-thousand-years-of-the-daoist-state/).
 123. [Liu Jingyu, Warrior Gods and the Song-Yuan Transformation of Daoism, MPhil, Chinese University of Hong Kong (2011)](https://fileserver-az.core.ac.uk/download/pdf/48551767.pdf).
 124. [Fung Ying Seen Koon, Daoist Culture Centre, Commandments of the Orthodox Oneness Sect](https://en.daoinfo.org/index.php?title=Commandments_of_the_Orthodox_Oneness_Sect).
+
+125. [Li Feng, Early China: The inscribed history: the Western Zhou state and its bronze vessels](https://www.cambridge.org/core/books/abs/early-china/inscribed-history-the-western-zhou-state-and-its-bronze-vessels/32FD86710084EF35156A0698BE7586CF).
+126. [Edward L. Shaughnessy, Western Zhou History, The Cambridge History of Ancient China](https://www.cambridge.org/core/books/abs/the-cambridge-history-of-ancient-china/western-zhou-history/012640D85C8D802BCF4DFCFFCA32A2B2).
+127. [Maria Khayutina, The Beginning of Cultural Memory Production in China and the Memory Policy of the Zhou Royal House during the Western Zhou Period](https://www.cambridge.org/core/journals/early-china/article/beginning-of-cultural-memory-production-in-china-and-the-memory-policy-of-the-zhou-royal-house-during-the-western-zhou-period/F63EFDF78EAE29A923ADA7D597B85F43).
+128. [Chinese Text Project, Shang Shu (texto transmitido)](https://ctext.org/shang-shu).
+129. [Sarah Allan, On the Identity of Shang Di and the Origin of the Concept of a Celestial Mandate (Tian Ming)](https://www.cambridge.org/core/journals/early-china/article/abs/on-the-identity-of-shang-di-and-the-origin-of-the-concept-of-a-celestial-mandate-tian-ming/B9069A588671372181D81F80C654AA2F).

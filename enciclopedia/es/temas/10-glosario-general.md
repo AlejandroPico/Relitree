@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 13557
+palabras: 13625
 fuentes:
   - "https://fid4sa-repository.ub.uni-heidelberg.de/110/1/VedicCanon_1997.pdf"
   - "https://vedicheritage.gov.in/introduction/"
@@ -863,6 +863,11 @@ fuentes:
   - "https://en.daoinfo.org/wiki/Bestowal"
   - "https://ah.lib.nccu.edu.tw/item?item_id=151833"
   - "https://en.daoinfo.org/index.php?title=Rituals_of_Purification_and_Salvation"
+  - "https://www.metmuseum.org/art/collection/search/61040"
+  - "https://www.metmuseum.org/art/collection/search/49385"
+  - "https://fh.pku.edu.cn/docs/2018-11/20181108193419251929.pdf"
+  - "https://plato.stanford.edu/entries/confucius/index.html"
+  - "https://puett.scholars.harvard.edu/sites/g/files/omnuum3361/files/puett/files/puett_divine_kingship.pdf"
 ---
 
 # Glosario general
@@ -2059,6 +2064,10 @@ En el [[taoismo|taoísmo]], Dao designa vía, curso u origen según el contexto;
 
 [[zhengyi|Zhengyi]] significa Unidad Ortodoxa. Tianshi designa al Maestro Celestial; fapai, una transmisión o linaje ritual; fu, un talismán; lu, un registro; shoulu, la recepción de registros; zhai, un ciclo de purificación; jiao, una celebración de ofrenda; y gaogong, un oficiante litúrgico de función destacada. Las equivalencias españolas son aproximadas y sus aplicaciones dependen del contexto histórico y regional. [901, 902, 903, 904, 905, 906]
 
+### Términos rituales y cosmológicos de Zhou
+
+En [[zhou|la religión Zhou]], Tian significa Cielo; Tianming, Mandato del Cielo; Shangdi, Señor de lo Alto; li, rito y corrección ceremonial; yue, música; de, virtud o cualidad eficaz; sheji, tierra y grano en un sentido político-ritual; ding y gui, formas de recipientes; y Zhouyi, el núcleo antiguo de la tradición de los Cambios. Las traducciones son aproximadas y requieren distinguir las épocas y géneros en que se usan. [907, 908, 909, 910, 911, 912, 913]
+
 ## Fuentes
 
 - Relitree. [Guía para agentes y colaboradores](https://github.com/AlejandroPico/Relitree/blob/main/agentes.md).
@@ -3094,3 +3103,11 @@ En el [[taoismo|taoísmo]], Dao designa vía, curso u origen según el contexto;
 904. [Fung Ying Seen Koon, Daoist Culture Centre, Bestowal](https://en.daoinfo.org/wiki/Bestowal).
 905. [Yves Menheere, Ritual Change in a Taoist Tradition: The Development of the Jiao in Northern Taiwan (2018), NCCU](https://ah.lib.nccu.edu.tw/item?item_id=151833).
 906. [Fung Ying Seen Koon, Daoist Culture Centre, Rituals of Purification and Salvation](https://en.daoinfo.org/index.php?title=Rituals_of_Purification_and_Salvation).
+
+907. [Metropolitan Museum of Art, cronología y catálogo de un ding de Zhou Oriental](https://www.metmuseum.org/art/collection/search/61040).
+908. [Metropolitan Museum of Art, Grain serving vessel (Gui), Western Zhou](https://www.metmuseum.org/art/collection/search/49385).
+909. [Stanford Encyclopedia of Philosophy, Chinese Philosophy of Change (Yijing)](https://plato.stanford.edu/entries/chinese-change/).
+910. [Universidad de Pekín, A Summary of Textual Research on the Liji (Rites Records)](https://fh.pku.edu.cn/docs/2018-11/20181108193419251929.pdf).
+911. [Stanford Encyclopedia of Philosophy, Confucius](https://plato.stanford.edu/entries/confucius/index.html).
+912. [Sarah Allan, On the Identity of Shang Di and the Origin of the Concept of a Celestial Mandate (Tian Ming)](https://www.cambridge.org/core/journals/early-china/article/abs/on-the-identity-of-shang-di-and-the-origin-of-the-concept-of-a-celestial-mandate-tian-ming/B9069A588671372181D81F80C654AA2F).
+913. [Michael Puett, Human and Divine Kingship in Early China](https://puett.scholars.harvard.edu/sites/g/files/omnuum3361/files/puett/files/puett_divine_kingship.pdf).

@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 14339
+palabras: 14414
 fuentes:
   - "https://obnb.uk/p16707532-the-rigveda-the-earliest-religious-poetry-of-india"
   - "https://fid4sa-repository.ub.uni-heidelberg.de/110/1/VedicCanon_1997.pdf"
@@ -786,6 +786,11 @@ fuentes:
   - "https://en.daoinfo.org/index.php?title=Registers"
   - "https://en.daoinfo.org/wiki/Bestowal"
   - "https://doi.org/10.1093/obo/9780199920082-0164"
+  - "https://www2.chnmuseum.cn/collections_577/collection_highlights_608/archaeological_discoveries_609/202109/t20210902_251144.html"
+  - "https://produccioncientifica.ucm.es/documentos/615d15f5aa0f4d69e7452c25?lang=es"
+  - "https://ctext.org/shang-shu"
+  - "https://academic.oup.com/reference/62338/reference-article-abstract/554171677"
+  - "https://fh.pku.edu.cn/docs/2018-11/20181108193419251929.pdf"
 ---
 
 # Textos sagrados del mundo comparados
@@ -1868,6 +1873,10 @@ Los tres clásicos que orientan el estudio de [[xuanxue|Xuanxue]] son Yijing, La
 
 Los materiales textuales de [[zhengyi|Zhengyi]] comprenden escrituras compartidas del Daozang, registros de ordenación, peticiones, manuales y manuscritos transmitidos regionalmente. El canon no agota el repertorio, ni cada texto canónico pertenece en exclusiva a esta tradición. El examen de los registros y su bestowal o recepción, de las variantes textuales y de la procedencia de los manuscritos permite distinguir autoridad institucional, práctica concreta y memoria de linaje. [825, 826, 827, 828]
 
+### Textos transmitidos e inscripciones Zhou
+
+En la [[zhou|religión Zhou]], los bronces inscritos, como el Li gui y el He zun, ofrecen testimonios materiales distintos de los clásicos recibidos por transmisión. Shangshu, Shijing y el núcleo antiguo del Zhouyi constituyen repositorios de discursos, poesía y consultas. Zhouli, Yili y Liji expresan perspectivas institucionales, procedimentales y reflexivas sobre la tradición ritual; no describen uniformemente todas las prácticas de Zhou occidental. Los estratos del Yijing y sus comentarios reflejan una prolongada transformación intelectual. [829, 830, 831, 832, 833, 834]
+
 ## Fuentes
 
 - UNESCO. [Tradition of Vedic chanting](https://ich.unesco.org/en/RL/vedic-chanting-00062).
@@ -2815,3 +2824,10 @@ Los materiales textuales de [[zhengyi|Zhengyi]] comprenden escrituras compartida
 826. [Fung Ying Seen Koon, Daoist Culture Centre, Registers](https://en.daoinfo.org/index.php?title=Registers).
 827. [Fung Ying Seen Koon, Daoist Culture Centre, Bestowal](https://en.daoinfo.org/wiki/Bestowal).
 828. [Fabrizio Pregadio, Daoist Canon, Oxford Bibliographies in Chinese Studies](https://doi.org/10.1093/obo/9780199920082-0164).
+
+829. [National Museum of China, Li Bronze Gui](https://www2.chnmuseum.cn/collections_577/collection_highlights_608/archaeological_discoveries_609/202109/t20210902_251144.html).
+830. [Universidad Complutense de Madrid, El primer registro del nombre de China, la inscripción de He Zun](https://produccioncientifica.ucm.es/documentos/615d15f5aa0f4d69e7452c25?lang=es).
+831. [Stanford Encyclopedia of Philosophy, Chinese Philosophy of Change (Yijing)](https://plato.stanford.edu/entries/chinese-change/).
+832. [Chinese Text Project, Shang Shu (texto transmitido)](https://ctext.org/shang-shu).
+833. [Oxford Bibliographies, The Shijing (Classic of Poetry; Book of Odes)](https://academic.oup.com/reference/62338/reference-article-abstract/554171677).
+834. [Universidad de Pekín, A Summary of Textual Research on the Liji (Rites Records)](https://fh.pku.edu.cn/docs/2018-11/20181108193419251929.pdf).

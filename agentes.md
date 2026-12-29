@@ -130,7 +130,9 @@ Antes de retomar una fase, consultar el reparto y las casillas de `enciclopedia/
 
 ### Punto de relevo
 
-**Relevo actual (1.8.176).** E48 cerrada (7/7), E49 cerrada (12/12), E50 cerrada (12/12) y E51 cerrada (12/12). E52 iniciada (8/9). Siguiente: Religión Zhou (E52.9, zhou).
+**Relevo actual (1.8.177).** E48 cerrada (7/7), E49 cerrada (12/12), E50 cerrada (12/12) y E51 cerrada (12/12). E52 cerrada (9/9). Siguiente: Fase E53, Fundamentos de Irán y Oriente Próximo antiguo (Zaratustra).
+
+Relitree 1.8.177. E52.9: Religión Zhou — monografía ampliada a 10.354 palabras de cuerpo, 49 diagramas originales y 38 referencias. Documenta el Mandato del Cielo, el culto ancestral, los bronces e inscripciones, los clásicos y la pluralización de Zhou oriental; conserva el intervalo y la genealogía existentes. Cierra la fase E52 y amplía siete dosieres transversales. E52: 9/9.
 
 Relitree 1.8.176. E52.8: Taoísmo Zhengyi — monografía ampliada a 10.319 palabras de cuerpo, 45 diagramas originales y 27 referencias. Distingue la fecha fundacional tradicional de los Maestros Celestiales del reconocimiento de 1304, los registros y rituales regionales; evita extrapolar estadísticas taoístas generales a Zhengyi. E52: 8/9.
 

@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 13600
+palabras: 13691
 fuentes:
   - "https://academic.oup.com/book/50014/chapter-abstract/422709244"
   - "https://gretil.sub.uni-goettingen.de/gretil.htm"
@@ -723,6 +723,12 @@ fuentes:
   - "https://fileserver-az.core.ac.uk/download/pdf/48551767.pdf"
   - "https://en.daoinfo.org/index.php?title=Registers"
   - "https://en.daoinfo.org/wiki/Bestowal"
+  - "https://www.cambridge.org/core/books/abs/the-cambridge-history-of-ancient-china/western-zhou-archaeology/30D8536A273E98A06E835739655CFF70"
+  - "https://www.metmuseum.org/art/collection/search/61040"
+  - "https://www.sciencedirect.com/science/article/abs/pii/S2352226717300272"
+  - "https://jameelcentre.ashmolean.org/collection/4/901/908/11975"
+  - "https://www.hbww.org.cn/treasureofmuseum/p/11496.html"
+  - "https://www.unesco.org/en/memory-world/suizhou-bianzhong-marquis-yi-zeng?hub=1081"
 ---
 
 # Simbología religiosa comparada
@@ -1769,6 +1775,10 @@ El [[xuanxue|Xuanxue]] reinterpreta las configuraciones del Yijing. La figura de
 
 En [[zhengyi|Zhengyi]], los Tres Puros, las autoridades celestes y las divinidades tutelares ofrecen marcos simbólicos que se articulan con cultos regionales. Un fu es un talismán ritual y un lu un registro de adscripción y autoridad; no son sinónimos ni meros adornos. Peticiones, sellos y registros expresan relaciones de competencia y jerarquía en un lenguaje religioso que puede recordar el administrativo, sin identificarse sin más con una burocracia humana. [762, 763, 764, 765]
 
+### Bronces, antepasados y autoridad en Zhou
+
+El ding y el gui representan familias de vasijas rituales de la [[zhou|religión Zhou]], vinculadas al servicio de alimentos, ofrendas y expresión material del rango. Otros recipientes se relacionaban con bebidas y determinados conjuntos cambiaron durante Zhou occidental. El trípode ding no fue un emblema confesional común a todos los habitantes. Las inscripciones, afiliaciones a linajes y distribución de bienes hacen visible la conexión entre materialidad y memoria ancestral. En el mundo oriental, el conjunto de campanas del marqués Yi de Zeng ofrece un caso singular de cultura ritual y musical. [766, 767, 768, 769, 770, 771]
+
 ## Fuentes
 
 - The Metropolitan Museum of Art. [The Art of South and Southeast Asia: A Resource for Educators](https://resources.metmuseum.org/resources/metpublications/pdf/The_Art_of_South_and_Southeast_Asia_A_Resource_for_Educators.pdf). Apartados de iconografía budista.
@@ -2650,3 +2660,10 @@ En [[zhengyi|Zhengyi]], los Tres Puros, las autoridades celestes y las divinidad
 763. [Liu Jingyu, Warrior Gods and the Song-Yuan Transformation of Daoism, MPhil, Chinese University of Hong Kong (2011)](https://fileserver-az.core.ac.uk/download/pdf/48551767.pdf).
 764. [Fung Ying Seen Koon, Daoist Culture Centre, Registers](https://en.daoinfo.org/index.php?title=Registers).
 765. [Fung Ying Seen Koon, Daoist Culture Centre, Bestowal](https://en.daoinfo.org/wiki/Bestowal).
+
+766. [Jessica Rawson, Western Zhou Archaeology, The Cambridge History of Ancient China](https://www.cambridge.org/core/books/abs/the-cambridge-history-of-ancient-china/western-zhou-archaeology/30D8536A273E98A06E835739655CFF70).
+767. [Metropolitan Museum of Art, cronología y catálogo de un ding de Zhou Oriental](https://www.metmuseum.org/art/collection/search/61040).
+768. [Jessica Rawson, Ordering the material world of the Western Zhou](https://www.sciencedirect.com/science/article/abs/pii/S2352226717300272).
+769. [Ashmolean Museum, Ritual food vessel, or gui, with inscription](https://jameelcentre.ashmolean.org/collection/4/901/908/11975).
+770. [Hubei Provincial Museum, Chime-bells from the Tomb of Marquis Yi of Zeng](https://www.hbww.org.cn/treasureofmuseum/p/11496.html).
+771. [UNESCO, The Suizhou Bianzhong of Marquis Yi of Zeng](https://www.unesco.org/en/memory-world/suizhou-bianzhong-marquis-yi-zeng?hub=1081).

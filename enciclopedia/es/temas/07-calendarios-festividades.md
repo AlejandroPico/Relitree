@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 13060
+palabras: 13140
 fuentes:
   - "https://books.google.com/books?vid=ISBN0521438780"
   - "https://academic.oup.com/book/36659"
@@ -640,6 +640,10 @@ fuentes:
   - "https://www2.kenyon.edu/Depts/Religion/Fac/Adler/Reln270/jiaorite.htm"
   - "https://en.daoinfo.org/wiki/Great_Ritual_Offerings_to_the_Overarching_Heaven"
   - "https://www.icho.hk/en/web/icho/representative_list_zhengyi.html"
+  - "https://www.cambridge.org/core/journals/early-china/article/chronology-of-western-zhou/0D661C3365537C0D15AD896F72F9DF70"
+  - "https://ikgf.uni-erlangen.de/research/research-projects/techniques-and-practices/significance-of-scapulimancy-in-early-china.shtml"
+  - "https://academic.oup.com/reference/62338/reference-article-abstract/554171677"
+  - "https://fh.pku.edu.cn/docs/2018-11/20181108193419251929.pdf"
 ---
 
 # Calendarios y festividades del mundo
@@ -1692,6 +1696,10 @@ Para [[xuanxue|Xuanxue]], 220 (fin de Han), 265–266 (Jin), 317 (Jin oriental) 
 
 En [[zhengyi|Zhengyi]], zhai suele referirse a purificación y disciplina litúrgica, mientras jiao designa celebraciones de ofrenda que pueden renovar vínculos comunitarios. Los repertorios, la duración y las fechas dependen de la ocasión, del linaje y de las comunidades. Los ciclos festivos de Taiwán y Hong Kong aportan ejemplos documentados, pero no constituyen un calendario universal de toda la Unidad Ortodoxa. [679, 680, 681, 682]
 
+### Calendario, ofrendas y consultas Zhou
+
+El registro de fechas de la [[zhou|religión Zhou]] y las designaciones del ciclo sexagenario permiten estudiar la relación entre acontecimientos, meses lunares y años de reinado. Las ceremonias agrícolas, ancestrales y políticas se articulaban con los ciclos naturales y las responsabilidades comunitarias, pero las tradiciones recibidas no proporcionan un calendario festivo universal de toda la época. La adivinación mediante huesos y las tradiciones de los Cambios aportan evidencia de modos históricos de gestionar la incertidumbre, sin demostrar eficacia predictiva sobrenatural. [683, 684, 685, 686, 687]
+
 ## Fuentes
 
 - U.S. Naval Observatory. [Introduction to Calendars](https://aa.usno.navy.mil/faq/calendars).
@@ -2473,3 +2481,9 @@ En [[zhengyi|Zhengyi]], zhai suele referirse a purificación y disciplina litúr
 680. [Joseph A. Adler, The Chiao: Chinese Rite of Cosmic Renewal, Kenyon College](https://www2.kenyon.edu/Depts/Religion/Fac/Adler/Reln270/jiaorite.htm).
 681. [Fung Ying Seen Koon, Daoist Culture Centre, Great Ritual Offerings to the Overarching Heaven](https://en.daoinfo.org/wiki/Great_Ritual_Offerings_to_the_Overarching_Heaven).
 682. [Intangible Cultural Heritage Office, Hong Kong, Taoist Ritual Tradition of the Zhengyi School](https://www.icho.hk/en/web/icho/representative_list_zhengyi.html).
+
+683. [Pengcheng Zhang, The Chronology of Western Zhou, Early China (2023)](https://www.cambridge.org/core/journals/early-china/article/chronology-of-western-zhou/0D661C3365537C0D15AD896F72F9DF70).
+684. [IKGF, Friedrich-Alexander-Universität Erlangen-Nürnberg, The Spread and Social Significance of Scapulimancy in Early China during the Western Zhou period](https://ikgf.uni-erlangen.de/research/research-projects/techniques-and-practices/significance-of-scapulimancy-in-early-china.shtml).
+685. [Stanford Encyclopedia of Philosophy, Chinese Philosophy of Change (Yijing)](https://plato.stanford.edu/entries/chinese-change/).
+686. [Oxford Bibliographies, The Shijing (Classic of Poetry; Book of Odes)](https://academic.oup.com/reference/62338/reference-article-abstract/554171677).
+687. [Universidad de Pekín, A Summary of Textual Research on the Liji (Rites Records)](https://fh.pku.edu.cn/docs/2018-11/20181108193419251929.pdf).

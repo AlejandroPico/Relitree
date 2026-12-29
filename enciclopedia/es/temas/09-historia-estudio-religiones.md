@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 13912
+palabras: 13990
 fuentes:
   - "https://fid4sa-repository.ub.uni-heidelberg.de/110/1/VedicCanon_1997.pdf"
   - "https://ich.unesco.org/en/RL/vedic-chanting-00062"
@@ -918,6 +918,14 @@ fuentes:
   - "https://doi.org/10.6210/JNTNU.202109_66(2).0003"
   - "https://cup.cuhk.edu.hk/chinesepress/journal/DAO5/DAO5_143-189.pdf"
   - "https://ah.lib.nccu.edu.tw/item?item_id=151833"
+  - "https://www.cambridge.org/core/books/abs/the-cambridge-history-of-ancient-china/western-zhou-history/012640D85C8D802BCF4DFCFFCA32A2B2"
+  - "https://www.cambridge.org/core/books/abs/the-cambridge-history-of-ancient-china/western-zhou-archaeology/30D8536A273E98A06E835739655CFF70"
+  - "https://www.cambridge.org/core/books/abs/landscape-and-power-in-early-china/fall-of-the-western-zhou-partisan-struggle-and-spatial-collapse/9ED3767010631C65EBB52B4BAF9E5766"
+  - "https://www.cambridge.org/core/journals/early-china/article/chronology-of-western-zhou/0D661C3365537C0D15AD896F72F9DF70"
+  - "https://www.cambridge.org/core/journals/early-china/article/beginning-of-cultural-memory-production-in-china-and-the-memory-policy-of-the-zhou-royal-house-during-the-western-zhou-period/F63EFDF78EAE29A923ADA7D597B85F43"
+  - "https://www.sciencedirect.com/science/article/abs/pii/S2352226717300272"
+  - "https://www.cambridge.org/core/journals/journal-of-asian-studies/article/abs/spring-and-autumn-period/A14DAC19FEC0E5090039C12568606747"
+  - "https://www.cambridge.org/core/books/abs/cambridge-history-of-ancient-china/warring-states-political-history/1BCAF34A599BA322F3812203EB74F7D8"
 ---
 
 # Historia del estudio de las religiones
@@ -1975,6 +1983,10 @@ La trayectoria de [[tenrikyo|Tenrikyō]] permite distinguir revelación (1838), 
 ### Historia institucional y diversidad de Zhengyi
 
 La investigación de [[zhengyi|Zhengyi]] ha pasado de narrativas lineales de sucesión a análisis que combinan instituciones, ordenación, comunidades y manuscritos. El reconocimiento de 1304 no convierte todas las liturgias anteriores en una organización uniforme; Ming y Qing ofrecen marcos políticos sucesivos, y el siglo XX introduce rupturas, restricciones, reconstrucciones y nuevos contextos. La historia local complementa la historia de la autoridad del Maestro Celestial. [960, 961, 962, 963, 964, 965]
+
+### Investigación de la religión Zhou
+
+El estudio de la [[zhou|religión Zhou]] distingue la cronología dinástica ca. 1046–256 a. e. c., incluida la división entre Zhou occidental y oriental, de la unificación de Qin en 221. Integra inscripciones, arqueología, memoria de los primeros reyes, corpus transmitidos y debates de la etapa oriental. Las interpretaciones del culto ancestral, las reformas del repertorio de bronce y las relaciones de autoridad requieren la comparación de contextos y fuentes, en lugar de proyectar las normas tardías retrospectivamente. [966, 967, 968, 969, 970, 971, 972, 973]
 
 ## Fuentes
 
@@ -3075,3 +3087,12 @@ La investigación de [[zhengyi|Zhengyi]] ha pasado de narrativas lineales de suc
 963. [Shu-Wei Hsieh, The Cultivation and Hermit Culture in South China Zhengyi Daoism During the 14th Century, Journal of NTNU (2021)](https://doi.org/10.6210/JNTNU.202109_66(2).0003).
 964. [Hsieh Tsung-hui, A Preliminary Investigation of Zhengyi Daoist Scriptures and Registers in Taiwan and Nan’an (Fujian), Daoism: Religion, History and Society (2013)](https://cup.cuhk.edu.hk/chinesepress/journal/DAO5/DAO5_143-189.pdf).
 965. [Yves Menheere, Ritual Change in a Taoist Tradition: The Development of the Jiao in Northern Taiwan (2018), NCCU](https://ah.lib.nccu.edu.tw/item?item_id=151833).
+
+966. [Edward L. Shaughnessy, Western Zhou History, The Cambridge History of Ancient China](https://www.cambridge.org/core/books/abs/the-cambridge-history-of-ancient-china/western-zhou-history/012640D85C8D802BCF4DFCFFCA32A2B2).
+967. [Jessica Rawson, Western Zhou Archaeology, The Cambridge History of Ancient China](https://www.cambridge.org/core/books/abs/the-cambridge-history-of-ancient-china/western-zhou-archaeology/30D8536A273E98A06E835739655CFF70).
+968. [Li Feng, The fall of the Western Zhou: partisan struggle and spatial collapse](https://www.cambridge.org/core/books/abs/landscape-and-power-in-early-china/fall-of-the-western-zhou-partisan-struggle-and-spatial-collapse/9ED3767010631C65EBB52B4BAF9E5766).
+969. [Pengcheng Zhang, The Chronology of Western Zhou, Early China (2023)](https://www.cambridge.org/core/journals/early-china/article/chronology-of-western-zhou/0D661C3365537C0D15AD896F72F9DF70).
+970. [Maria Khayutina, The Beginning of Cultural Memory Production in China and the Memory Policy of the Zhou Royal House during the Western Zhou Period](https://www.cambridge.org/core/journals/early-china/article/beginning-of-cultural-memory-production-in-china-and-the-memory-policy-of-the-zhou-royal-house-during-the-western-zhou-period/F63EFDF78EAE29A923ADA7D597B85F43).
+971. [Jessica Rawson, Ordering the material world of the Western Zhou](https://www.sciencedirect.com/science/article/abs/pii/S2352226717300272).
+972. [Constance A. Cook, Spring and Autumn Period, Journal of Asian Studies](https://www.cambridge.org/core/journals/journal-of-asian-studies/article/abs/spring-and-autumn-period/A14DAC19FEC0E5090039C12568606747).
+973. [Cambridge History of Ancient China, Warring States Political History](https://www.cambridge.org/core/books/abs/cambridge-history-of-ancient-china/warring-states-political-history/1BCAF34A599BA322F3812203EB74F7D8).

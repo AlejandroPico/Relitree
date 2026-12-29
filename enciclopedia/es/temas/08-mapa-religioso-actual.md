@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 13380
+palabras: 13450
 fuentes:
   - "https://www.pewresearch.org/religion/2025/06/09/hindu-population-change/"
   - "https://pluralism.org/hinduism"
@@ -711,6 +711,11 @@ fuentes:
   - "https://cup.columbia.edu/book/zhuangzi/9780231123860/"
   - "https://uhpress.hawaii.edu/title/heavenly-masters-two-thousand-years-of-the-daoist-state/"
   - "https://www.icho.hk/en/web/icho/representative_list_zhengyi.html"
+  - "https://www.cambridge.org/core/books/abs/early-china/inscribed-history-the-western-zhou-state-and-its-bronze-vessels/32FD86710084EF35156A0698BE7586CF"
+  - "https://asia.si.edu/education/educator-resources/teaching-china-with-the-smithsonian/explore-by-dynasty/zhou-dynasty/"
+  - "https://www.cambridge.org/core/books/abs/landscape-and-power-in-early-china/fall-of-the-western-zhou-partisan-struggle-and-spatial-collapse/9ED3767010631C65EBB52B4BAF9E5766"
+  - "https://www.cambridge.org/core/books/abs/cambridge-history-of-ancient-china/warring-states-political-history/1BCAF34A599BA322F3812203EB74F7D8"
+  - "https://www.cambridge.org/core/elements/institutions-and-environment-in-ancient-southern-east-asia-3000-bce-to-300-ce/CC39D2BB0C5D015C230983E4DB2E3728"
 ---
 
 # Mapa religioso actual: demografía y tendencias
@@ -1733,6 +1738,10 @@ El Anuario de Religión japonés, edición Reiwa 7 (tabla 6, pp. 86–87, a 31-1
 
 La presencia de [[zhengyi|Zhengyi]] en China continental, Hong Kong y Taiwán se documenta mediante templos, especialistas y linajes, pero no existe en las fuentes aquí utilizadas un censo mundial comparable de adherentes específicos. La estadística oficial taiwanesa de 2024 registra 9.794 templos taoístas y 815.146 fieles inscritos en dichos templos; son categorías del taoísmo general, no cifras de Zhengyi. Las encuestas continentales de autoadscripción también miden un fenómeno distinto de la participación ritual. [746, 747, 748, 749]
 
+### Distribución histórica y límites demográficos de Zhou
+
+La [[zhou|religión Zhou]] corresponde a un horizonte histórico extendido desde los valles occidentales y la red de dominios hasta la corte oriental y los estados regionales. No constituye una confesión contemporánea y las fuentes no permiten estimar un número de adherentes homologable a censos religiosos actuales. El culto ancestral y la recepción de los clásicos perduraron mediante transformaciones posteriores, pero no identifican por sí mismos una población de fieles Zhou. [750, 751, 752, 753, 754]
+
 ## Fuentes
 
 - Conrad Hackett y colaboradores. [How the Global Religious Landscape Changed From 2010 to 2020](https://www.pewresearch.org/religion/2025/06/09/how-the-global-religious-landscape-changed-from-2010-to-2020/). Pew Research Center, 2025.
@@ -2576,3 +2585,9 @@ La presencia de [[zhengyi|Zhengyi]] en China continental, Hong Kong y Taiwán se
 747. [Intangible Cultural Heritage Office, Hong Kong, Taoist Ritual Tradition of the Zhengyi School](https://www.icho.hk/en/web/icho/representative_list_zhengyi.html).
 748. [Pew Research Center, Confucianism, Taoism and Chinese Folk Religions (2023)](https://www.pewresearch.org/religion/2023/08/30/confucianism-taoism-and-chinese-folk-religions/).
 749. [Ministerio del Interior de Taiwán, Statistical Yearbook of Interior 2024, tabla 7-4: General Conditions of Religions](https://ws.moi.gov.tw/Download.ashx?icon=.pdf&n=MTEz5bm05YWn5pS%2F6YOo57Wx6KiI5bm05aCx6Zu75a2Q5pu4LnBkZg%3D%3D&u=LzAwMS9VcGxvYWQvNDAwL3JlbGZpbGUvMC8yMjg5Ni85MWFjMDg2My1mNjM5LTQ1ZmQtODA1ZS1lZmZjNzViYWIxMzcucGRm).
+
+750. [Li Feng, Early China: The inscribed history: the Western Zhou state and its bronze vessels](https://www.cambridge.org/core/books/abs/early-china/inscribed-history-the-western-zhou-state-and-its-bronze-vessels/32FD86710084EF35156A0698BE7586CF).
+751. [National Museum of Asian Art, Smithsonian, Zhou dynasty](https://asia.si.edu/education/educator-resources/teaching-china-with-the-smithsonian/explore-by-dynasty/zhou-dynasty/).
+752. [Li Feng, The fall of the Western Zhou: partisan struggle and spatial collapse](https://www.cambridge.org/core/books/abs/landscape-and-power-in-early-china/fall-of-the-western-zhou-partisan-struggle-and-spatial-collapse/9ED3767010631C65EBB52B4BAF9E5766).
+753. [Cambridge History of Ancient China, Warring States Political History](https://www.cambridge.org/core/books/abs/cambridge-history-of-ancient-china/warring-states-political-history/1BCAF34A599BA322F3812203EB74F7D8).
+754. [Institutions and Environment in Ancient Southern East Asia (3000 BCE to 300 CE), Cambridge Elements](https://www.cambridge.org/core/elements/institutions-and-environment-in-ancient-southern-east-asia-3000-bce-to-300-ce/CC39D2BB0C5D015C230983E4DB2E3728).

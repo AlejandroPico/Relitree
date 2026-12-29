@@ -1,6 +1,8 @@
 # Relitree
 
-**Versión 1.8.176**
+**Versión 1.8.177**
+
+E52.9: Religión Zhou — monografía ampliada a 10.354 palabras de cuerpo, 49 diagramas originales y 38 referencias. Documenta el Mandato del Cielo, el culto ancestral, los bronces e inscripciones, los clásicos y la pluralización de Zhou oriental; conserva el intervalo y la genealogía existentes. Cierra la fase E52 y amplía siete dosieres transversales. E52: 9/9.
 
 E52.8: Taoísmo Zhengyi — monografía ampliada a 10.319 palabras de cuerpo, 45 diagramas originales y 27 referencias. Distingue la fecha fundacional tradicional de los Maestros Celestiales del reconocimiento de 1304, los registros y rituales regionales; evita extrapolar estadísticas taoístas generales a Zhengyi. E52: 8/9.
 
