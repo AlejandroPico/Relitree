@@ -1159,6 +1159,8 @@ Las primeras entregas cubren los movimientos judíos modernos. Los Saduceos se s
 
 ## Fase E52 · China, Japón y Corea · tradiciones (3/3)
 
+**Entrega 52.7.** Relitree 1.8.175. E52.7: Xuanxue — monografía ampliada a 10.889 palabras de cuerpo, 40 diagramas originales y 21 referencias. Documenta los tres clásicos, He Yan, Wang Bi, los siete sabios, Guo Xiang, las divergencias metafísicas y la recepción budista, distinguiendo corriente filosófica de afiliación religiosa; amplía siete dosieres transversales. E52: 7/9.
+
 **Entrega 52.6.** Relitree 1.8.174. E52.6: Tenrikyō — monografía ampliada a 11.675 palabras de cuerpo, 47 diagramas originales y 39 referencias. Documenta la fundación, las tres escrituras, doctrina, liturgia, restauración de posguerra, extensión internacional y estadísticas oficiales; actualiza la cifra institucional japonesa de fieles con fecha y alcance, sin alterar la genealogía, y amplía siete dosieres transversales. E52: 6/9.
 
 **Entrega 52.5.** Relitree 1.8.173. E52.5: Taoísmo — monografía ampliada a 11.633 palabras de cuerpo, 48 diagramas originales y 35 referencias. Documenta los clásicos, las revelaciones y escuelas, el Daozang, panteón, simbología, culto y alquimia, la historia imperial y moderna y la medición demográfica; conserva los tres Fundamentos E49 y amplía siete dosieres transversales. E52: 5/9.
@@ -1177,7 +1179,7 @@ Las primeras entregas cubren los movimientos judíos modernos. Los Saduceos se s
 - [x] [Shugendō](es/religiones/shugendo.md) — 10.416 palabras de cuerpo, 37 figuras y 23 referencias.
 - [x] [Taoísmo](es/religiones/taoismo.md) — 11.633 palabras de cuerpo, 48 figuras y 35 referencias.
 - [x] [Tenrikyō](es/religiones/tenrikyo.md) — 11.675 palabras de cuerpo, 47 figuras y 39 referencias.
-- Xuanxue (`xuanxue`)
+- [x] [Xuanxue](es/religiones/xuanxue.md) — 10.889 palabras de cuerpo, 40 figuras y 21 referencias.
 - Taoísmo Zhengyi (`zhengyi`)
 - Religión Zhou (`zhou`)
 

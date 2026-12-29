@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 13806
+palabras: 13848
 fuentes:
   - "https://fid4sa-repository.ub.uni-heidelberg.de/110/1/VedicCanon_1997.pdf"
   - "https://ich.unesco.org/en/RL/vedic-chanting-00062"
@@ -907,6 +907,11 @@ fuentes:
   - "https://doi.org/10.1080/23311886.2017.1283731"
   - "https://www.bunka.go.jp/tokei_hakusho_shuppan/hakusho_nenjihokokusho/shukyo_nenkan/pdf/r07nenkan.pdf"
   - "https://d-museum.kokugakuin.ac.jp/eos/detail/?id=9919"
+  - "https://plato.stanford.edu/entries/neo-daoism/"
+  - "https://www.cambridge.org/core/books/abs/cambridge-history-of-china/qingtan-and-xuanxue/E3438EDC8A6B46E0C42089951965EBF2"
+  - "https://doi.org/10.1111/phc3.12344"
+  - "https://iep.utm.edu/guoxiang/"
+  - "https://chinese.ncku.edu.tw/var/file/142/1142/img/1450/2601.pdf"
 ---
 
 # Historia del estudio de las religiones
@@ -1956,6 +1961,10 @@ El estudio del [[taoismo|taoísmo]] distingue daojia y daojiao como categorías 
 ### Tenrikyō entre categoría histórica e identidad confesional
 
 La trayectoria de [[tenrikyo|Tenrikyō]] permite distinguir revelación (1838), reconocimiento como iglesia sintoísta en 1888, reconocimiento independiente en 1908 dentro de las sectas sintoístas, recuperación doctrinal de posguerra y salida de la federación en 1970. El anuario actual la clasifica como shokyō. Las investigaciones sobre escisiones, misiones y traducción muestran la importancia de estudiar relaciones verificadas sin deducir genealogías de semejanzas superficiales. [949, 950, 951, 952, 953, 954]
+
+### Xuanxue, conversación refinada e historiografía
+
+[[xuanxue|Xuanxue]] no equivale automáticamente a qingtan, y la traducción neotaoísmo puede oscurecer el diálogo confuciano. Se discute la cronología de esas denominaciones, la historia editorial de los clásicos y la interacción posterior con el budismo, procurando distinguir semejanza conceptual de influencia documentada. [955, 956, 957, 958, 959]
 
 ## Fuentes
 
@@ -3043,3 +3052,9 @@ La trayectoria de [[tenrikyo|Tenrikyō]] permite distinguir revelación (1838), 
 952. [The methods of propagation of a Japanese new religion in the UK—Tenrikyo, Cogent Social Sciences (2017)](https://doi.org/10.1080/23311886.2017.1283731).
 953. [Agencia de Asuntos Culturales de Japón, Shūkyō nenkan, edición Reiwa 7 (2025), tabla 6, pp. 86–87; datos a 31 de diciembre de 2024](https://www.bunka.go.jp/tokei_hakusho_shuppan/hakusho_nenjihokokusho/shukyo_nenkan/pdf/r07nenkan.pdf).
 954. [Kokugakuin University Digital Museum, Encyclopedia of Shinto: Shinto-Derived Religions](https://d-museum.kokugakuin.ac.jp/eos/detail/?id=9919).
+
+955. [Alan K. L. Chan, Neo-Daoism, Stanford Encyclopedia of Philosophy](https://plato.stanford.edu/entries/neo-daoism/).
+956. [Yuet Keung Lo, Qingtan and Xuanxue, The Cambridge History of China (2019)](https://www.cambridge.org/core/books/abs/cambridge-history-of-china/qingtan-and-xuanxue/E3438EDC8A6B46E0C42089951965EBF2).
+957. [Paul J. D’Ambrosio, Wei-Jin Period Xuanxue ‘Neo-Daoism’: Re-working the Relationship Between Confucian and Daoist Themes, Philosophy Compass (2016)](https://doi.org/10.1111/phc3.12344).
+958. [Guo Xiang, Internet Encyclopedia of Philosophy](https://iep.utm.edu/guoxiang/).
+959. [Tsai Chen-Feng, The Idea of Ziran in Wei-Jin Philosophy, NCKU Journal of Chinese Literature](https://chinese.ncku.edu.tw/var/file/142/1142/img/1450/2601.pdf).

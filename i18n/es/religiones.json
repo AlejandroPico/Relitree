@@ -2421,8 +2421,8 @@
  },
  "xuanxue": {
   "nombre": "Xuanxue",
-  "alias": [],
-  "resumen": "«Estudio de lo misterioso»: metafísica taoísta de las Seis Dinastías."
+  "alias": ["Xuánxué","玄學","玄学","Wei-Jin Xuanxue","Neotaoísmo","Neo-Daoism","Estudio de lo profundo"],
+  "resumen": "Corriente filosófica china del estudio de lo profundo, especialmente de los períodos Wei y Jin, que reinterpreta los tres clásicos (Yijing, Laozi y Zhuangzi), dialoga con el confucianismo y debate el Dao, la espontaneidad, el lenguaje y el gobierno."
  },
  "shangqing": {
   "nombre": "Escuela Shangqing",

@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 13476
+palabras: 13531
 fuentes:
   - "https://academic.oup.com/book/50014/chapter-abstract/422709244"
   - "https://gretil.sub.uni-goettingen.de/gretil.htm"
@@ -715,6 +715,11 @@ fuentes:
   - "https://www.tenrikyo.or.jp/eng/word/word3/"
   - "https://www.tenrikyo.or.jp/en/newsletter/html/tt2/service2-1.html"
   - "https://www.tenrikyo.or.jp/en/newsletter/html/tt10/kanrodai.html"
+  - "https://iep.utm.edu/wangbi/"
+  - "https://plato.stanford.edu/entries/chinese-change/"
+  - "https://cup.columbia.edu/book/the-classic-of-changes/9780231082952/"
+  - "https://www.njmuseum.com/en/newsDetails?id=352755"
+  - "https://ctext.org/book-of-changes"
 ---
 
 # Simbología religiosa comparada
@@ -1753,6 +1758,10 @@ El [[taoismo|taoísmo]] representa relaciones de yin y yang, cinco fases y otras
 
 En [[tenrikyo|Tenrikyō]], el Jiba señala el lugar de origen de la humanidad según su teología, y el Kanrodai, soporte hexagonal de trece niveles prescritos, orienta el centro del culto. Los diez papeles del Kagura representan aspectos complementarios de la providencia única de Oyagami, no divinidades rivales. Tsukihi (Luna-Sol) expresa la providencia. [752, 753, 754, 755, 756]
 
+### Hexagramas e imágenes en Xuanxue
+
+El [[xuanxue|Xuanxue]] reinterpreta las configuraciones del Yijing. La figura de seis líneas y su relación con el sentido no se reducen a un augurio ni a un emblema oficial. Wang Bi explora palabras, imágenes y sentido; el motivo de los siete sabios del bambú pasó a la memoria artística y funeraria de las Seis Dinastías. [757, 758, 759, 760, 761]
+
 ## Fuentes
 
 - The Metropolitan Museum of Art. [The Art of South and Southeast Asia: A Resource for Educators](https://resources.metmuseum.org/resources/metpublications/pdf/The_Art_of_South_and_Southeast_Asia_A_Resource_for_Educators.pdf). Apartados de iconografía budista.
@@ -2623,3 +2632,9 @@ En [[tenrikyo|Tenrikyō]], el Jiba señala el lugar de origen de la humanidad se
 754. [Tenrikyo Church Headquarters, Jiba](https://www.tenrikyo.or.jp/eng/word/word3/).
 755. [Tenrikyo Church Headquarters, The Service](https://www.tenrikyo.or.jp/en/newsletter/html/tt2/service2-1.html).
 756. [Tenrikyo Church Headquarters, The Kanrodai (significado y forma de la estructura)](https://www.tenrikyo.or.jp/en/newsletter/html/tt10/kanrodai.html).
+
+757. [Wang Bi, Internet Encyclopedia of Philosophy](https://iep.utm.edu/wangbi/).
+758. [Chinese Philosophy of Change (Yijing), Stanford Encyclopedia of Philosophy](https://plato.stanford.edu/entries/chinese-change/).
+759. [Richard John Lynn (trad.), The Classic of Changes as Interpreted by Wang Bi, Columbia University Press](https://cup.columbia.edu/book/the-classic-of-changes/9780231082952/).
+760. [Nanjing Museum, exposición de historia: relieves de los siete sabios](https://www.njmuseum.com/en/newsDetails?id=352755).
+761. [Chinese Text Project, Book of Changes](https://ctext.org/book-of-changes).

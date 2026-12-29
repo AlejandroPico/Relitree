@@ -1,7 +1,7 @@
 ---
 estado: completo
 fase: E01
-palabras: 6410
+palabras: 6463
 ficha_resumen: {"Objeto": "Evidencias arqueológicas anteriores a los testimonios escritos", "Casos": "África meridional, Asia occidental, meridional, oriental y sudoriental; Europa", "Método": "Contexto, datación e interpretación"}
 fuentes:
   - "https://humanorigins.si.edu/evidence/behavior/burial"
@@ -66,6 +66,11 @@ fuentes:
   - "https://doi.org/10.1017/CBO9780511581038.005"
   - "https://www.tenrikyo.or.jp/spa/word/word1/"
   - "https://www.tenrikyo.or.jp/eng/word/word7/"
+  - "https://plato.stanford.edu/entries/neo-daoism/"
+  - "https://www.cambridge.org/core/books/abs/cambridge-history-of-china/qingtan-and-xuanxue/E3438EDC8A6B46E0C42089951965EBF2"
+  - "https://plato.stanford.edu/entries/chinese-metaphysics/"
+  - "https://doi.org/10.1111/phc3.12344"
+  - "https://researchportalplus.anu.edu.au/en/publications/the-three-kingdoms-and-western-jin-a-history-of-china-in-the-thir/"
 ---
 
 # Los orígenes del pensamiento religioso en la prehistoria
@@ -350,6 +355,10 @@ El [[taoismo|taoísmo]] distingue entre la formación de los textos clásicos de
 
 [[tenrikyo|Tenrikyō]] surge en Yamato en 1838 con Nakayama Miki (Oyasama). La tradición identifica el inicio con la revelación de Oyagami en un contexto donde circulaban prácticas sintoístas, budistas y de especialistas rituales; la nueva comunidad desarrolló una doctrina original del Dios Padre-Madre, la creación universal y el yōkigurashi. Su encuadramiento imperial posterior no equivale a su fundación. [110, 111, 112, 113, 114]
 
+### Xuanxue y la renovación de los clásicos chinos
+
+[[xuanxue|Xuanxue]] se desarrolla en los círculos Wei-Jin tras la transformación política de finales de Han. Los autores examinan la relación entre el Dao y la multiplicidad, la naturalidad y el orden social. No constituyen una escuela exclusivamente daoísta ni una confesión: el diálogo con las Analectas y el Yijing es constitutivo del campo. [115, 116, 117, 118, 119]
+
 ## Fuentes
 
 1. Smithsonian Institution, Human Origins Program. [Burial](https://humanorigins.si.edu/evidence/behavior/burial).
@@ -495,3 +504,9 @@ El [[taoismo|taoísmo]] distingue entre la formación de los textos clásicos de
 112. [Robert Kisala, Schisms in Japanese New Religious Movements, Sacred Schisms, Cambridge University Press (2009)](https://doi.org/10.1017/CBO9780511581038.005).
 113. [Tenrikyo Church Headquarters, Dios Oyagami, Tenri-O-no-Mikoto](https://www.tenrikyo.or.jp/spa/word/word1/).
 114. [Tenrikyo Church Headquarters, The Truth of Origin](https://www.tenrikyo.or.jp/eng/word/word7/).
+
+115. [Alan K. L. Chan, Neo-Daoism, Stanford Encyclopedia of Philosophy](https://plato.stanford.edu/entries/neo-daoism/).
+116. [Yuet Keung Lo, Qingtan and Xuanxue, The Cambridge History of China (2019)](https://www.cambridge.org/core/books/abs/cambridge-history-of-china/qingtan-and-xuanxue/E3438EDC8A6B46E0C42089951965EBF2).
+117. [Metaphysics in Chinese Philosophy, Stanford Encyclopedia of Philosophy](https://plato.stanford.edu/entries/chinese-metaphysics/).
+118. [Paul J. D’Ambrosio, Wei-Jin Period Xuanxue ‘Neo-Daoism’: Re-working the Relationship Between Confucian and Daoist Themes, Philosophy Compass (2016)](https://doi.org/10.1111/phc3.12344).
+119. [Rafe de Crespigny, The Three Kingdoms and Western Jin: A History of China in the Third Century AD, Australian National University](https://researchportalplus.anu.edu.au/en/publications/the-three-kingdoms-and-western-jin-a-history-of-china-in-the-thir/).

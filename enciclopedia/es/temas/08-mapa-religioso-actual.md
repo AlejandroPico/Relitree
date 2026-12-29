@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 13263
+palabras: 13305
 fuentes:
   - "https://www.pewresearch.org/religion/2025/06/09/hindu-population-change/"
   - "https://pluralism.org/hinduism"
@@ -704,6 +704,11 @@ fuentes:
   - "https://online.tenrikyo.or.jp/?p=9739"
   - "https://www.tenrikyo.or.jp/eng/"
   - "https://www.bunka.go.jp/tokei_hakusho_shuppan/hakusho_nenjihokokusho/shukyo_nenkan/pdf/r07nenkan.pdf"
+  - "https://plato.stanford.edu/entries/neo-daoism/"
+  - "https://www.cambridge.org/core/books/abs/cambridge-history-of-china/qingtan-and-xuanxue/E3438EDC8A6B46E0C42089951965EBF2"
+  - "https://cup.columbia.edu/book/the-classic-of-changes/9780231082952/"
+  - "https://cup.columbia.edu/book/the-classic-of-the-way-and-virtue/9780231105811/"
+  - "https://cup.columbia.edu/book/zhuangzi/9780231123860/"
 ---
 
 # Mapa religioso actual: demografía y tendencias
@@ -1718,6 +1723,10 @@ Pew Research Center advierte que en China continental la identificación formal 
 
 El Anuario de Religión japonés, edición Reiwa 7 (tabla 6, pp. 86–87, a 31-12-2024), registra [[tenrikyo|Tenrikyō]] en religiones diversas (shokyō): 1.121.541 fieles declarados, 27.215 entidades dependientes y 12.193 iglesias con personalidad jurídica. No es un censo mundial ni necesariamente una afiliación exclusiva. El directorio oficial documenta centros internacionales y la peregrinación infantil de 2024 registró asistencia a un evento, no filiación individual. [736, 737, 738, 739]
 
+### Xuanxue: circulación de ideas sin censo de fieles
+
+[[xuanxue|Xuanxue]] se documenta mediante redes de letrados, transmisión textual y enseñanza, no mediante adscripciones confesionales comparables. Los comentarios medievales se siguen editando y estudiando, pero su lectura no equivale a pertenencia a una religión organizada ni puede sumarse como población del taoísmo. [740, 741, 742, 743, 744, 745]
+
 ## Fuentes
 
 - Conrad Hackett y colaboradores. [How the Global Religious Landscape Changed From 2010 to 2020](https://www.pewresearch.org/religion/2025/06/09/how-the-global-religious-landscape-changed-from-2010-to-2020/). Pew Research Center, 2025.
@@ -2549,3 +2558,10 @@ El Anuario de Religión japonés, edición Reiwa 7 (tabla 6, pp. 86–87, a 31-1
 737. [Tenrikyo Online, 2024 Children’s Pilgrimage to Jiba](https://online.tenrikyo.or.jp/?p=9739).
 738. [Tenrikyo Church Headquarters, Web oficial: actividades y centros internacionales](https://www.tenrikyo.or.jp/eng/).
 739. [Agencia de Asuntos Culturales de Japón, Shūkyō nenkan, edición Reiwa 7 (2025), tabla 6, pp. 86–87; datos a 31 de diciembre de 2024](https://www.bunka.go.jp/tokei_hakusho_shuppan/hakusho_nenjihokokusho/shukyo_nenkan/pdf/r07nenkan.pdf).
+
+740. [Alan K. L. Chan, Neo-Daoism, Stanford Encyclopedia of Philosophy](https://plato.stanford.edu/entries/neo-daoism/).
+741. [Yuet Keung Lo, Qingtan and Xuanxue, The Cambridge History of China (2019)](https://www.cambridge.org/core/books/abs/cambridge-history-of-china/qingtan-and-xuanxue/E3438EDC8A6B46E0C42089951965EBF2).
+742. [Richard John Lynn (trad.), The Classic of Changes as Interpreted by Wang Bi, Columbia University Press](https://cup.columbia.edu/book/the-classic-of-changes/9780231082952/).
+743. [Richard John Lynn (trad.), The Classic of the Way and Virtue as Interpreted by Wang Bi, Columbia University Press](https://cup.columbia.edu/book/the-classic-of-the-way-and-virtue/9780231105811/).
+744. [Richard John Lynn (trad.), Zhuangzi, as Interpreted by Guo Xiang, Columbia University Press](https://cup.columbia.edu/book/zhuangzi/9780231123860/).
+745. [Fabrizio Pregadio, Religious Daoism, Stanford Encyclopedia of Philosophy](https://plato.stanford.edu/entries/daoism-religion/).

@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 13451
+palabras: 13499
 fuentes:
   - "https://fid4sa-repository.ub.uni-heidelberg.de/110/1/VedicCanon_1997.pdf"
   - "https://vedicheritage.gov.in/introduction/"
@@ -850,6 +850,13 @@ fuentes:
   - "https://www.tenrikyo.or.jp/spa/word/word6/"
   - "https://www.tenrikyo.or.jp/en/newsletter/html/tt7/besseki.html"
   - "https://www.tenrikyo.or.jp/en/newsletter/html/tt1/yoboku.html"
+  - "https://plato.stanford.edu/entries/neo-daoism/"
+  - "https://plato.stanford.edu/entries/chinese-metaphysics/"
+  - "https://iep.utm.edu/wangbi/"
+  - "https://plato.stanford.edu/entries/chinese-change/"
+  - "https://iep.utm.edu/guoxiang/"
+  - "https://doi.org/10.1017/S0362502800000675"
+  - "https://doi.org/10.3868/s030-006-017-0004-9"
 ---
 
 # Glosario general
@@ -2038,6 +2045,10 @@ En el [[taoismo|taoísmo]], Dao designa vía, curso u origen según el contexto;
 
 [[tenrikyo|Tenrikyō]] aporta Oyagami (Dios Padre-Madre), Oyasama (fundadora), Jiba (origen), yōkigurashi (vida gozosa), kashimono-karimono (cuerpo prestado), hokori (polvo del corazón), innen (causalidad), denaoshi (partida para renacer), tanno (satisfacción sincera), Tsutome (Servicio), Sazuke (Don Divino), Besseki (nueve conferencias), Yoboku (persona que recibe el Sazuke) e hinokishin (contribución desinteresada). [882, 883, 884, 885, 886, 887, 888, 889, 890, 891, 892, 893]
 
+### Conceptos de Xuanxue
+
+[[xuanxue|Xuanxue]] emplea sanxuan (tres clásicos), qingtan (conversación refinada), wu/you (no-presencia/presencia), ben/mo (raíz/ramas), li (pauta), yan/xiang/yi (palabras, imágenes, sentido), xing/cai (naturaleza y capacidad), ziran (espontaneidad), mingjiao (enseñanzas de los nombres), wuwei (acción no artificiosa), duhua (transformación singular) y yangsheng (nutrir la vida). [894, 895, 896, 897, 898, 899, 900]
+
 ## Fuentes
 
 - Relitree. [Guía para agentes y colaboradores](https://github.com/AlejandroPico/Relitree/blob/main/agentes.md).
@@ -3058,3 +3069,11 @@ En el [[taoismo|taoísmo]], Dao designa vía, curso u origen según el contexto;
 891. [Tenrikyo Church Headquarters, Tsutome, Servicio Sagrado, y Sazuke, Don Divino](https://www.tenrikyo.or.jp/spa/word/word6/).
 892. [Tenrikyo Church Headquarters, The Besseki Lectures](https://www.tenrikyo.or.jp/en/newsletter/html/tt7/besseki.html).
 893. [Tenrikyo Church Headquarters, The Yoboku](https://www.tenrikyo.or.jp/en/newsletter/html/tt1/yoboku.html).
+
+894. [Alan K. L. Chan, Neo-Daoism, Stanford Encyclopedia of Philosophy](https://plato.stanford.edu/entries/neo-daoism/).
+895. [Metaphysics in Chinese Philosophy, Stanford Encyclopedia of Philosophy](https://plato.stanford.edu/entries/chinese-metaphysics/).
+896. [Wang Bi, Internet Encyclopedia of Philosophy](https://iep.utm.edu/wangbi/).
+897. [Chinese Philosophy of Change (Yijing), Stanford Encyclopedia of Philosophy](https://plato.stanford.edu/entries/chinese-change/).
+898. [Guo Xiang, Internet Encyclopedia of Philosophy](https://iep.utm.edu/guoxiang/).
+899. [Alan K. L. Chan, Zhong Hui’s Laozi Commentary and the Debate on Capacity and Nature in Third-Century China, Early China (2003)](https://doi.org/10.1017/S0362502800000675).
+900. [David Chai, Ji Kang on Nourishing Life, Frontiers of Philosophy in China (2017)](https://doi.org/10.3868/s030-006-017-0004-9).

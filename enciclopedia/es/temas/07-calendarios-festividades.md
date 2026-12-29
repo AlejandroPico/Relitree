@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 12942
+palabras: 13000
 fuentes:
   - "https://books.google.com/books?vid=ISBN0521438780"
   - "https://academic.oup.com/book/36659"
@@ -632,6 +632,10 @@ fuentes:
   - "https://online.tenrikyo.or.jp/?p=10136"
   - "https://online.tenrikyo.or.jp/?p=10202"
   - "https://online.tenrikyo.or.jp/?p=9739"
+  - "https://plato.stanford.edu/entries/neo-daoism/"
+  - "https://www.cambridge.org/core/books/abs/cambridge-history-of-china/qingtan-and-xuanxue/E3438EDC8A6B46E0C42089951965EBF2"
+  - "https://researchportalplus.anu.edu.au/en/publications/the-three-kingdoms-and-western-jin-a-history-of-china-in-the-thir/"
+  - "https://plato.stanford.edu/entries/chinese-change/"
 ---
 
 # Calendarios y festividades del mundo
@@ -1676,6 +1680,10 @@ Los calendarios del [[taoismo|taoísmo]] varían por templo y linaje; incluyen e
 
 El calendario de [[tenrikyo|Tenrikyō]] reúne el Servicio mensual del día 26, el Gran Servicio de Primavera del 26 de enero (retirada física de Oyasama), el nacimiento de Oyasama el 18 de abril y el Gran Servicio de Otoño del 26 de octubre (fundación). Los números tradicionales proceden del calendario lunar; su celebración moderna no debe confundirse con la conversión histórica a fechas gregorianas. La peregrinación infantil se realiza en verano con fechas variables. [670, 671, 672, 673, 674]
 
+### Cronología intelectual de Xuanxue, no calendario cultual
+
+Para [[xuanxue|Xuanxue]], 220 (fin de Han), 265–266 (Jin), 317 (Jin oriental) y 420 (fin de Jin) permiten situar fases de circulación de textos y debates; su formalización académica se prolonga en los siglos V–VI. No se conoce un calendario festivo obligatorio de la corriente; su interés en el Yijing no debe confundirse con una liturgia propia. [675, 676, 677, 678]
+
 ## Fuentes
 
 - U.S. Naval Observatory. [Introduction to Calendars](https://aa.usno.navy.mil/faq/calendars).
@@ -2447,3 +2455,8 @@ El calendario de [[tenrikyo|Tenrikyō]] reúne el Servicio mensual del día 26, 
 672. [Tenrikyo Online, The 140th Anniversary of Oyasama Solemnly Observed (2026)](https://online.tenrikyo.or.jp/?p=10136).
 673. [Tenrikyo Online, Oyasama Birth Celebration Service Marking Her 228th Birthday (2026)](https://online.tenrikyo.or.jp/?p=10202).
 674. [Tenrikyo Online, 2024 Children’s Pilgrimage to Jiba](https://online.tenrikyo.or.jp/?p=9739).
+
+675. [Alan K. L. Chan, Neo-Daoism, Stanford Encyclopedia of Philosophy](https://plato.stanford.edu/entries/neo-daoism/).
+676. [Yuet Keung Lo, Qingtan and Xuanxue, The Cambridge History of China (2019)](https://www.cambridge.org/core/books/abs/cambridge-history-of-china/qingtan-and-xuanxue/E3438EDC8A6B46E0C42089951965EBF2).
+677. [Rafe de Crespigny, The Three Kingdoms and Western Jin: A History of China in the Third Century AD, Australian National University](https://researchportalplus.anu.edu.au/en/publications/the-three-kingdoms-and-western-jin-a-history-of-china-in-the-thir/).
+678. [Chinese Philosophy of Change (Yijing), Stanford Encyclopedia of Philosophy](https://plato.stanford.edu/entries/chinese-change/).

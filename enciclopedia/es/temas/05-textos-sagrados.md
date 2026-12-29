@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 14218
+palabras: 14273
 fuentes:
   - "https://obnb.uk/p16707532-the-rigveda-the-earliest-religious-poetry-of-india"
   - "https://fid4sa-repository.ub.uni-heidelberg.de/110/1/VedicCanon_1997.pdf"
@@ -776,6 +776,12 @@ fuentes:
   - "https://www.tenrikyo.or.jp/en/newsletter/html/tt10/genten_kyoten.html"
   - "https://www.tenrikyo.or.jp/en/newsletter/html/tt5/osashizu.html"
   - "https://online.tenrikyo.or.jp/?p=6106"
+  - "https://iep.utm.edu/wangbi/"
+  - "https://plato.stanford.edu/entries/chinese-change/"
+  - "https://cup.columbia.edu/book/the-classic-of-changes/9780231082952/"
+  - "https://cup.columbia.edu/book/the-classic-of-the-way-and-virtue/9780231105811/"
+  - "https://iep.utm.edu/guoxiang/"
+  - "https://cup.columbia.edu/book/zhuangzi/9780231123860/"
 ---
 
 # Textos sagrados del mundo comparados
@@ -1850,6 +1856,10 @@ El Dao De Jing y Zhuangzi son centrales en la historia del [[taoismo|taoísmo]],
 
 Las escrituras de [[tenrikyo|Tenrikyō]] distinguen géneros: Ofudesaki (1.711 versos waka, 17 partes, 1869–1882), Mikagura-uta (cantos del Servicio, cinco secciones) y Osashizu (registros de Indicaciones Divinas, principalmente 1887–1907, con intervención del Honseki Iburi Izō). La Doctrina de Tenrikyo de 1949 sistematiza el corpus sin constituir una cuarta escritura revelada. [814, 815, 816, 817]
 
+### Sanxuan y los comentarios medievales
+
+Los tres clásicos que orientan el estudio de [[xuanxue|Xuanxue]] son Yijing, Laozi y Zhuangzi (sanxuan). Wang Bi comentó los dos primeros; Guo Xiang editó y comentó la versión recibida del Zhuangzi, de 33 capítulos. Deben distinguirse los estratos de los textos antiguos, los comentarios filosóficos y las ediciones posteriores; no constituyen una nueva escritura revelada. [818, 819, 820, 821, 822, 823, 824]
+
 ## Fuentes
 
 - UNESCO. [Tradition of Vedic chanting](https://ich.unesco.org/en/RL/vedic-chanting-00062).
@@ -2784,3 +2794,11 @@ Las escrituras de [[tenrikyo|Tenrikyō]] distinguen géneros: Ofudesaki (1.711 v
 815. [Tenrikyo Church Headquarters, The Scriptures & The Doctrine of Tenrikyo](https://www.tenrikyo.or.jp/en/newsletter/html/tt10/genten_kyoten.html).
 816. [Tenrikyo Church Headquarters, The Osashizu (historia editorial)](https://www.tenrikyo.or.jp/en/newsletter/html/tt5/osashizu.html).
 817. [Tenrikyo Online, Scriptures, the Standard for Our Faith (2018)](https://online.tenrikyo.or.jp/?p=6106).
+
+818. [Wang Bi, Internet Encyclopedia of Philosophy](https://iep.utm.edu/wangbi/).
+819. [Alan K. L. Chan, Laozi, Stanford Encyclopedia of Philosophy](https://plato.stanford.edu/entries/laozi/).
+820. [Chinese Philosophy of Change (Yijing), Stanford Encyclopedia of Philosophy](https://plato.stanford.edu/entries/chinese-change/).
+821. [Richard John Lynn (trad.), The Classic of Changes as Interpreted by Wang Bi, Columbia University Press](https://cup.columbia.edu/book/the-classic-of-changes/9780231082952/).
+822. [Richard John Lynn (trad.), The Classic of the Way and Virtue as Interpreted by Wang Bi, Columbia University Press](https://cup.columbia.edu/book/the-classic-of-the-way-and-virtue/9780231105811/).
+823. [Guo Xiang, Internet Encyclopedia of Philosophy](https://iep.utm.edu/guoxiang/).
+824. [Richard John Lynn (trad.), Zhuangzi, as Interpreted by Guo Xiang, Columbia University Press](https://cup.columbia.edu/book/zhuangzi/9780231123860/).

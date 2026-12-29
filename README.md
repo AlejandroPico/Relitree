@@ -1,6 +1,8 @@
 # Relitree
 
-**Versión 1.8.174**
+**Versión 1.8.175**
+
+E52.7: Xuanxue — monografía ampliada a 10.889 palabras de cuerpo, 40 diagramas originales y 21 referencias. Documenta los tres clásicos, He Yan, Wang Bi, los siete sabios, Guo Xiang, las divergencias metafísicas y la recepción budista, distinguiendo corriente filosófica de afiliación religiosa; amplía siete dosieres transversales. E52: 7/9.
 
 E52.6: Tenrikyō — monografía ampliada a 11.675 palabras de cuerpo, 47 diagramas originales y 39 referencias. Documenta la fundación, las tres escrituras, doctrina, liturgia, restauración de posguerra, extensión internacional y estadísticas oficiales; actualiza la cifra institucional japonesa de fieles con fecha y alcance, sin alterar la genealogía, y amplía siete dosieres transversales. E52: 6/9.
 
