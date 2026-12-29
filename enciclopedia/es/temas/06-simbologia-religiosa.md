@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 13425
+palabras: 13476
 fuentes:
   - "https://academic.oup.com/book/50014/chapter-abstract/422709244"
   - "https://gretil.sub.uni-goettingen.de/gretil.htm"
@@ -710,6 +710,11 @@ fuentes:
   - "https://www.metmuseum.org/art/collection/search/69856"
   - "https://www.metmuseum.org/art/collection/search/73222"
   - "https://www.eastasian.ucsb.edu/wp-content/uploads/2022/02/Steavu.Buddhist.Consecration.and_.Daoism.pdf"
+  - "https://www.tenrikyo.or.jp/spa/word/word1/"
+  - "https://www.tenrikyo.or.jp/en/newsletter/html/tt7/10shugo.html"
+  - "https://www.tenrikyo.or.jp/eng/word/word3/"
+  - "https://www.tenrikyo.or.jp/en/newsletter/html/tt2/service2-1.html"
+  - "https://www.tenrikyo.or.jp/en/newsletter/html/tt10/kanrodai.html"
 ---
 
 # Simbología religiosa comparada
@@ -1744,6 +1749,10 @@ En [[shugendo|Shugendō]], la horagai (caracola) identifica visual y sonoramente
 
 El [[taoismo|taoísmo]] representa relaciones de yin y yang, cinco fases y otras correspondencias chinas mediante esquemas cuyo uso rebasa las instituciones taoístas. Los Tres Puros, el Emperador de Jade, los Ocho Inmortales y otras figuras aparecen en distintas configuraciones iconográficas. Los talismanes, sellos y vestiduras rituales poseen funciones específicas de transmisión y liturgia. [746, 747, 748, 749, 750, 751]
 
+### Jiba, Kanrodai y providencia en Tenrikyō
+
+En [[tenrikyo|Tenrikyō]], el Jiba señala el lugar de origen de la humanidad según su teología, y el Kanrodai, soporte hexagonal de trece niveles prescritos, orienta el centro del culto. Los diez papeles del Kagura representan aspectos complementarios de la providencia única de Oyagami, no divinidades rivales. Tsukihi (Luna-Sol) expresa la providencia. [752, 753, 754, 755, 756]
+
 ## Fuentes
 
 - The Metropolitan Museum of Art. [The Art of South and Southeast Asia: A Resource for Educators](https://resources.metmuseum.org/resources/metpublications/pdf/The_Art_of_South_and_Southeast_Asia_A_Resource_for_Educators.pdf). Apartados de iconografía budista.
@@ -2608,3 +2617,9 @@ El [[taoismo|taoísmo]] representa relaciones de yin y yang, cinco fases y otras
 749. [Metropolitan Museum of Art, Daoist priest’s ritual robe with deities of the pantheon](https://www.metmuseum.org/art/collection/search/69856).
 750. [Metropolitan Museum of Art, Tray with Daoist figures](https://www.metmuseum.org/art/collection/search/73222).
 751. [Dominic Steavu, Buddhist Consecration and Daoism](https://www.eastasian.ucsb.edu/wp-content/uploads/2022/02/Steavu.Buddhist.Consecration.and_.Daoism.pdf).
+
+752. [Tenrikyo Church Headquarters, Dios Oyagami, Tenri-O-no-Mikoto](https://www.tenrikyo.or.jp/spa/word/word1/).
+753. [Tenrikyo Church Headquarters, The Ten Aspects of the Complete Providence](https://www.tenrikyo.or.jp/en/newsletter/html/tt7/10shugo.html).
+754. [Tenrikyo Church Headquarters, Jiba](https://www.tenrikyo.or.jp/eng/word/word3/).
+755. [Tenrikyo Church Headquarters, The Service](https://www.tenrikyo.or.jp/en/newsletter/html/tt2/service2-1.html).
+756. [Tenrikyo Church Headquarters, The Kanrodai (significado y forma de la estructura)](https://www.tenrikyo.or.jp/en/newsletter/html/tt10/kanrodai.html).

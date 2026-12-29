@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 13745
+palabras: 13806
 fuentes:
   - "https://fid4sa-repository.ub.uni-heidelberg.de/110/1/VedicCanon_1997.pdf"
   - "https://ich.unesco.org/en/RL/vedic-chanting-00062"
@@ -901,6 +901,12 @@ fuentes:
   - "https://press.uchicago.edu/ucp/books/book/chicago/T/bo3533948.html"
   - "https://www.jstor.org/stable/jj.18254939"
   - "https://press.uchicago.edu/ucp/books/book/chicago/R/bo10327095.html"
+  - "https://d-museum.kokugakuin.ac.jp/eos/detail/?id=9753"
+  - "https://doi.org/10.1017/CBO9780511581038.005"
+  - "https://doi.org/10.1111/rec3.12487"
+  - "https://doi.org/10.1080/23311886.2017.1283731"
+  - "https://www.bunka.go.jp/tokei_hakusho_shuppan/hakusho_nenjihokokusho/shukyo_nenkan/pdf/r07nenkan.pdf"
+  - "https://d-museum.kokugakuin.ac.jp/eos/detail/?id=9919"
 ---
 
 # Historia del estudio de las religiones
@@ -1946,6 +1952,10 @@ Miyake Hitoshi estudió [[shugendo|Shugendō]] como una tradición de importanci
 ### Taoísmo: categorías y diferenciación de linajes
 
 El estudio del [[taoismo|taoísmo]] distingue daojia y daojiao como categorías útiles pero no necesariamente como filosofía y religión siempre separadas. Investigar los Maestros Celestiales, Shangqing, Lingbao, Quanzhen y Zhengyi exige atender a su formación histórica, escrituras, organización y relaciones con otras comunidades. Las transformaciones modernas reconfiguraron los conceptos de religión y patrimonio. [942, 943, 944, 945, 946, 947, 948]
+
+### Tenrikyō entre categoría histórica e identidad confesional
+
+La trayectoria de [[tenrikyo|Tenrikyō]] permite distinguir revelación (1838), reconocimiento como iglesia sintoísta en 1888, reconocimiento independiente en 1908 dentro de las sectas sintoístas, recuperación doctrinal de posguerra y salida de la federación en 1970. El anuario actual la clasifica como shokyō. Las investigaciones sobre escisiones, misiones y traducción muestran la importancia de estudiar relaciones verificadas sin deducir genealogías de semejanzas superficiales. [949, 950, 951, 952, 953, 954]
 
 ## Fuentes
 
@@ -3026,3 +3036,10 @@ El estudio del [[taoismo|taoísmo]] distingue daojia y daojiao como categorías 
 946. [Kristofer Schipper y Franciscus Verellen (eds.), The Taoist Canon: A Historical Companion to the Daozang, University of Chicago Press](https://press.uchicago.edu/ucp/books/book/chicago/T/bo3533948.html).
 947. [Louis Komjathy, The Way of Complete Perfection: A Quanzhen Daoist Anthology](https://www.jstor.org/stable/jj.18254939).
 948. [Vincent Goossaert y David A. Palmer, The Religious Question in Modern China](https://press.uchicago.edu/ucp/books/book/chicago/R/bo10327095.html).
+
+949. [Kokugakuin University Digital Museum, Encyclopedia of Shinto: Tenrikyō](https://d-museum.kokugakuin.ac.jp/eos/detail/?id=9753).
+950. [Robert Kisala, Schisms in Japanese New Religious Movements, Sacred Schisms, Cambridge University Press (2009)](https://doi.org/10.1017/CBO9780511581038.005).
+951. [Perspectives on the Japanese new religion Tenrikyō: From global expansion to the development of a distinct ‘Tenri culture’, Religion Compass](https://doi.org/10.1111/rec3.12487).
+952. [The methods of propagation of a Japanese new religion in the UK—Tenrikyo, Cogent Social Sciences (2017)](https://doi.org/10.1080/23311886.2017.1283731).
+953. [Agencia de Asuntos Culturales de Japón, Shūkyō nenkan, edición Reiwa 7 (2025), tabla 6, pp. 86–87; datos a 31 de diciembre de 2024](https://www.bunka.go.jp/tokei_hakusho_shuppan/hakusho_nenjihokokusho/shukyo_nenkan/pdf/r07nenkan.pdf).
+954. [Kokugakuin University Digital Museum, Encyclopedia of Shinto: Shinto-Derived Religions](https://d-museum.kokugakuin.ac.jp/eos/detail/?id=9919).

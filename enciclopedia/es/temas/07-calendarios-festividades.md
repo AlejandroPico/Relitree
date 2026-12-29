@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 12869
+palabras: 12942
 fuentes:
   - "https://books.google.com/books?vid=ISBN0521438780"
   - "https://academic.oup.com/book/36659"
@@ -627,6 +627,11 @@ fuentes:
   - "https://www.cambridge.org/core/journals/journal-of-asian-studies/article/abs/vernacular-and-classical-ritual-in-taoism/17D2C52CB91924CAFC72EB45F258A208"
   - "https://ah.lib.nccu.edu.tw/bitstream/140.119/132840/1/1.pdf"
   - "https://twh.boch.gov.tw/non_material/intro.aspx?id=753"
+  - "https://www.tenrikyo.or.jp/eng/history/"
+  - "https://www.tenrikyo.or.jp/ind/?page_id=122"
+  - "https://online.tenrikyo.or.jp/?p=10136"
+  - "https://online.tenrikyo.or.jp/?p=10202"
+  - "https://online.tenrikyo.or.jp/?p=9739"
 ---
 
 # Calendarios y festividades del mundo
@@ -1667,6 +1672,10 @@ La entrada ritual mineiri es central en numerosos linajes de [[shugendo|Shugend�
 
 Los calendarios del [[taoismo|taoísmo]] varían por templo y linaje; incluyen el ciclo de los Tres Oficiales, ceremonias jiao y zhai y fiestas de divinidades, como Mazu en redes costeras. Zhongyuan, en el séptimo mes lunar, integra prácticas taoístas, budistas y populares. Las celebraciones locales no constituyen un calendario confesional uniforme. [665, 666, 667, 668, 669]
 
+### Calendario de Tenrikyō y retorno al Jiba
+
+El calendario de [[tenrikyo|Tenrikyō]] reúne el Servicio mensual del día 26, el Gran Servicio de Primavera del 26 de enero (retirada física de Oyasama), el nacimiento de Oyasama el 18 de abril y el Gran Servicio de Otoño del 26 de octubre (fundación). Los números tradicionales proceden del calendario lunar; su celebración moderna no debe confundirse con la conversión histórica a fechas gregorianas. La peregrinación infantil se realiza en verano con fechas variables. [670, 671, 672, 673, 674]
+
 ## Fuentes
 
 - U.S. Naval Observatory. [Introduction to Calendars](https://aa.usno.navy.mil/faq/calendars).
@@ -2432,3 +2441,9 @@ Los calendarios del [[taoismo|taoísmo]] varían por templo y linaje; incluyen e
 667. [Kristofer Schipper, Vernacular and Classical Ritual in Taoism](https://www.cambridge.org/core/journals/journal-of-asian-studies/article/abs/vernacular-and-classical-ritual-in-taoism/17D2C52CB91924CAFC72EB45F258A208).
 668. [Ritual Change in a Taoist Tradition: estudio etnográfico de jiao en Taiwán](https://ah.lib.nccu.edu.tw/bitstream/140.119/132840/1/1.pdf).
 669. [Bureau of Cultural Heritage, Taiwan: Zhongyuan Purdue](https://twh.boch.gov.tw/non_material/intro.aspx?id=753).
+
+670. [Tenrikyo Church Headquarters, Historia de Tenrikyō y su misión internacional](https://www.tenrikyo.or.jp/eng/history/).
+671. [Tenrikyo Church Headquarters, Main Sanctuary](https://www.tenrikyo.or.jp/ind/?page_id=122).
+672. [Tenrikyo Online, The 140th Anniversary of Oyasama Solemnly Observed (2026)](https://online.tenrikyo.or.jp/?p=10136).
+673. [Tenrikyo Online, Oyasama Birth Celebration Service Marking Her 228th Birthday (2026)](https://online.tenrikyo.or.jp/?p=10202).
+674. [Tenrikyo Online, 2024 Children’s Pilgrimage to Jiba](https://online.tenrikyo.or.jp/?p=9739).

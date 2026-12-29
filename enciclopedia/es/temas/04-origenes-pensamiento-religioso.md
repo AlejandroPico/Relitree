@@ -1,7 +1,7 @@
 ---
 estado: completo
 fase: E01
-palabras: 6353
+palabras: 6410
 ficha_resumen: {"Objeto": "Evidencias arqueológicas anteriores a los testimonios escritos", "Casos": "África meridional, Asia occidental, meridional, oriental y sudoriental; Europa", "Método": "Contexto, datación e interpretación"}
 fuentes:
   - "https://humanorigins.si.edu/evidence/behavior/burial"
@@ -61,6 +61,11 @@ fuentes:
   - "https://plato.stanford.edu/entries/laozi/"
   - "https://iep.utm.edu/daoismdaoist-philosophy/"
   - "https://www.harvard-yenching.org/research/celestial-masters-history-and-ritual-in-early-daoist-communities/"
+  - "https://www.tenrikyo.or.jp/eng/history/"
+  - "https://d-museum.kokugakuin.ac.jp/eos/detail/?id=9753"
+  - "https://doi.org/10.1017/CBO9780511581038.005"
+  - "https://www.tenrikyo.or.jp/spa/word/word1/"
+  - "https://www.tenrikyo.or.jp/eng/word/word7/"
 ---
 
 # Los orígenes del pensamiento religioso en la prehistoria
@@ -341,6 +346,10 @@ El [[shugendo|Shugendō]] se relaciona con cultos japoneses de montaña, prácti
 
 El [[taoismo|taoísmo]] distingue entre la formación de los textos clásicos de Laozi y Zhuangzi durante los Reinos Combatientes, su clasificación retrospectiva bajo los Han y la aparición de comunidades organizadas, especialmente los Maestros Celestiales desde la revelación tradicional de 142. Las tradiciones de culto y cultivo aportaron antecedentes diversos. [105, 106, 107, 108, 109]
 
+### Tenrikyō: revelación y nueva religiosidad japonesa
+
+[[tenrikyo|Tenrikyō]] surge en Yamato en 1838 con Nakayama Miki (Oyasama). La tradición identifica el inicio con la revelación de Oyagami en un contexto donde circulaban prácticas sintoístas, budistas y de especialistas rituales; la nueva comunidad desarrolló una doctrina original del Dios Padre-Madre, la creación universal y el yōkigurashi. Su encuadramiento imperial posterior no equivale a su fundación. [110, 111, 112, 113, 114]
+
 ## Fuentes
 
 1. Smithsonian Institution, Human Origins Program. [Burial](https://humanorigins.si.edu/evidence/behavior/burial).
@@ -480,3 +489,9 @@ El [[taoismo|taoísmo]] distingue entre la formación de los textos clásicos de
 107. [Alan K. L. Chan, Laozi, Stanford Encyclopedia of Philosophy](https://plato.stanford.edu/entries/laozi/).
 108. [Daoist Philosophy, Internet Encyclopedia of Philosophy](https://iep.utm.edu/daoismdaoist-philosophy/).
 109. [Terry F. Kleeman, Celestial Masters: History and Ritual in Early Daoist Communities, Harvard-Yenching Institute](https://www.harvard-yenching.org/research/celestial-masters-history-and-ritual-in-early-daoist-communities/).
+
+110. [Tenrikyo Church Headquarters, Historia de Tenrikyō y su misión internacional](https://www.tenrikyo.or.jp/eng/history/).
+111. [Kokugakuin University Digital Museum, Encyclopedia of Shinto: Tenrikyō](https://d-museum.kokugakuin.ac.jp/eos/detail/?id=9753).
+112. [Robert Kisala, Schisms in Japanese New Religious Movements, Sacred Schisms, Cambridge University Press (2009)](https://doi.org/10.1017/CBO9780511581038.005).
+113. [Tenrikyo Church Headquarters, Dios Oyagami, Tenri-O-no-Mikoto](https://www.tenrikyo.or.jp/spa/word/word1/).
+114. [Tenrikyo Church Headquarters, The Truth of Origin](https://www.tenrikyo.or.jp/eng/word/word7/).

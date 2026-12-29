@@ -234,7 +234,7 @@ jodo|Jōdo-shū y Jōdo Shinshū|aso|1175||nte|3|tendai|tierra-pura|Escuelas jap
 zen|Zen|aso|1191||nte|3|chan||Forma japonesa del chan, con las escuelas rinzai y sōtō.
 nichiren|Budismo nichiren|aso|1253||nte|2|tendai:reforma||Escuela que proclama la fe exclusiva en el Sutra del Loto.
 soka|Soka Gakkai|aso|1930||nte|1|nichiren||Movimiento laico nichiren, de gran difusión internacional.
-tenrikyo|Tenrikyō|aso|1838||mon|1|shinto||Religión revelada a Nakayama Miki, que invita a una «vida gozosa».
+tenrikyo|Tenrikyō|aso|1838||mon|1|shinto||Religión japonesa revelada a Nakayama Miki en 1838, centrada en Oyagami, la vida gozosa (yōkigurashi), el Jiba, las tres escrituras, el Servicio sagrado y la ayuda mutua; históricamente encuadrada en el sintoísmo de sectas.
 omoto|Ōmoto|aso|1892||nmr|1|shinto||Nuevo movimiento religioso japonés surgido en Ayabe en 1892 de las revelaciones de Nao Deguchi, desarrollado por Onisaburō Deguchi; destaca por la renovación del mundo, sus escrituras, las artes y el diálogo interreligioso.
 muismo|Muismo coreano|aso|-1000||cha|2|||Tradiciones religiosas coreanas plurales (musok o mugyo), con especialistas mudang, ritos gut, divinidades tutelares y domésticas, antepasados y transmisión oral. Poseen repertorios regionales diversos y continuidad viva, sin un origen institucional único demostrado.
 seon|Budismo coreano (seon)|aso|800||nte|2|chan||Tradición meditativa de Corea, hoy dominante en la orden Jogye.

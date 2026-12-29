@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 14167
+palabras: 14218
 fuentes:
   - "https://obnb.uk/p16707532-the-rigveda-the-earliest-religious-poetry-of-india"
   - "https://fid4sa-repository.ub.uni-heidelberg.de/110/1/VedicCanon_1997.pdf"
@@ -772,6 +772,10 @@ fuentes:
   - "https://academic.oup.com/book/41504"
   - "https://press.uchicago.edu/ucp/books/book/chicago/T/bo3533948.html"
   - "https://www.goldenelixir.com/publications/eot_lingbao.html"
+  - "https://www.tenrikyo.or.jp/fre/old/?page_id=140"
+  - "https://www.tenrikyo.or.jp/en/newsletter/html/tt10/genten_kyoten.html"
+  - "https://www.tenrikyo.or.jp/en/newsletter/html/tt5/osashizu.html"
+  - "https://online.tenrikyo.or.jp/?p=6106"
 ---
 
 # Textos sagrados del mundo comparados
@@ -1842,6 +1846,10 @@ El [[shugendo|Shugendō]] no tiene un canon único. Sus especialistas transmiten
 
 El Dao De Jing y Zhuangzi son centrales en la historia del [[taoismo|taoísmo]], sin agotar su literatura religiosa. Los manuscritos de Guodian y Mawangdui permiten estudiar la transmisión antigua del primero; los 33 capítulos recibidos del segundo se relacionan con Guo Xiang. El Daozang, cuya edición Ming se completó en 1445 y recibió un suplemento en 1607, comprende cerca de 1.500 obras de distintos géneros. [808, 809, 810, 811, 812, 813]
 
+### Las tres escrituras de Tenrikyō
+
+Las escrituras de [[tenrikyo|Tenrikyō]] distinguen géneros: Ofudesaki (1.711 versos waka, 17 partes, 1869–1882), Mikagura-uta (cantos del Servicio, cinco secciones) y Osashizu (registros de Indicaciones Divinas, principalmente 1887–1907, con intervención del Honseki Iburi Izō). La Doctrina de Tenrikyo de 1949 sistematiza el corpus sin constituir una cuarta escritura revelada. [814, 815, 816, 817]
+
 ## Fuentes
 
 - UNESCO. [Tradition of Vedic chanting](https://ich.unesco.org/en/RL/vedic-chanting-00062).
@@ -2771,3 +2779,8 @@ El Dao De Jing y Zhuangzi son centrales en la historia del [[taoismo|taoísmo]],
 811. [Kristofer Schipper y Franciscus Verellen (eds.), The Taoist Canon: A Historical Companion to the Daozang, University of Chicago Press](https://press.uchicago.edu/ucp/books/book/chicago/T/bo3533948.html).
 812. [Isabelle Robinet, Encyclopedia of Taoism: Shangqing](https://www.goldenelixir.com/publications/eot_shangqing.html).
 813. [Stephen R. Bokenkamp, Encyclopedia of Taoism: Lingbao](https://www.goldenelixir.com/publications/eot_lingbao.html).
+
+814. [Tenrikyo Church Headquarters, Scriptures](https://www.tenrikyo.or.jp/fre/old/?page_id=140).
+815. [Tenrikyo Church Headquarters, The Scriptures & The Doctrine of Tenrikyo](https://www.tenrikyo.or.jp/en/newsletter/html/tt10/genten_kyoten.html).
+816. [Tenrikyo Church Headquarters, The Osashizu (historia editorial)](https://www.tenrikyo.or.jp/en/newsletter/html/tt5/osashizu.html).
+817. [Tenrikyo Online, Scriptures, the Standard for Our Faith (2018)](https://online.tenrikyo.or.jp/?p=6106).

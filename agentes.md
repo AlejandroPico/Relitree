@@ -130,7 +130,9 @@ Antes de retomar una fase, consultar el reparto y las casillas de `enciclopedia/
 
 ### Punto de relevo
 
-**Relevo actual (1.8.173).** E48 cerrada (7/7), E49 cerrada (12/12), E50 cerrada (12/12) y E51 cerrada (12/12). E52 iniciada (5/9). Siguiente: Tenrikyō (E52.6, tenrikyo).
+**Relevo actual (1.8.174).** E48 cerrada (7/7), E49 cerrada (12/12), E50 cerrada (12/12) y E51 cerrada (12/12). E52 iniciada (6/9). Siguiente: Xuanxue (E52.7, xuanxue).
+
+Relitree 1.8.174. E52.6: Tenrikyō — monografía ampliada a 11.675 palabras de cuerpo, 47 diagramas originales y 39 referencias. Documenta la fundación, las tres escrituras, doctrina, liturgia, restauración de posguerra, extensión internacional y estadísticas oficiales; actualiza la cifra institucional japonesa de fieles con fecha y alcance, sin alterar la genealogía, y amplía siete dosieres transversales. E52: 6/9.
 
 Relitree 1.8.173. E52.5: Taoísmo — monografía ampliada a 11.633 palabras de cuerpo, 48 diagramas originales y 35 referencias. Documenta los clásicos, las revelaciones y escuelas, el Daozang, panteón, simbología, culto y alquimia, la historia imperial y moderna y la medición demográfica; conserva los tres Fundamentos E49 y amplía siete dosieres transversales. E52: 5/9.
 

@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 13196
+palabras: 13263
 fuentes:
   - "https://www.pewresearch.org/religion/2025/06/09/hindu-population-change/"
   - "https://pluralism.org/hinduism"
@@ -700,6 +700,10 @@ fuentes:
   - "https://www.japan.travel/national-parks/plan-your-visit/guides-and-stories/spiritual-journeys-in-japans-national-parks/"
   - "https://www.pewresearch.org/religion/2023/08/30/religion-china-methodology/"
   - "https://ws.moi.gov.tw/Download.ashx?icon=.pdf&n=MTEz5bm05YWn5pS%2F6YOo57Wx6KiI5bm05aCx6Zu75a2Q5pu4LnBkZg%3D%3D&u=LzAwMS9VcGxvYWQvNDAwL3JlbGZpbGUvMC8yMjg5Ni85MWFjMDg2My1mNjM5LTQ1ZmQtODA1ZS1lZmZjNzViYWIxMzcucGRm"
+  - "https://doi.org/10.1111/rec3.12487"
+  - "https://online.tenrikyo.or.jp/?p=9739"
+  - "https://www.tenrikyo.or.jp/eng/"
+  - "https://www.bunka.go.jp/tokei_hakusho_shuppan/hakusho_nenjihokokusho/shukyo_nenkan/pdf/r07nenkan.pdf"
 ---
 
 # Mapa religioso actual: demografía y tendencias
@@ -1710,6 +1714,10 @@ Los paisajes históricos de [[shugendo|Shugendō]] incluyen Kii, Dewa Sanzan, To
 
 Pew Research Center advierte que en China continental la identificación formal como [[taoismo|taoísmo]] es escasa frente a prácticas compartidas. El anuario del Ministerio del Interior de Taiwán de 2024 registra 9.794 templos taoístas y 815.146 seguidores declarados en su tabla administrativa de templos: no equivalen a toda la población que participa de cultos taoístas ni a un censo mundial. Por eso se conserva sin cifra agregada la ficha. [733, 734, 735]
 
+### Tenrikyō: registro y extensión transnacional
+
+El Anuario de Religión japonés, edición Reiwa 7 (tabla 6, pp. 86–87, a 31-12-2024), registra [[tenrikyo|Tenrikyō]] en religiones diversas (shokyō): 1.121.541 fieles declarados, 27.215 entidades dependientes y 12.193 iglesias con personalidad jurídica. No es un censo mundial ni necesariamente una afiliación exclusiva. El directorio oficial documenta centros internacionales y la peregrinación infantil de 2024 registró asistencia a un evento, no filiación individual. [736, 737, 738, 739]
+
 ## Fuentes
 
 - Conrad Hackett y colaboradores. [How the Global Religious Landscape Changed From 2010 to 2020](https://www.pewresearch.org/religion/2025/06/09/how-the-global-religious-landscape-changed-from-2010-to-2020/). Pew Research Center, 2025.
@@ -2536,3 +2544,8 @@ Pew Research Center advierte que en China continental la identificación formal 
 733. [Pew Research Center, Measuring Religion in China: Confucianism, Taoism and Chinese folk religions (2023)](https://www.pewresearch.org/religion/2023/08/30/confucianism-taoism-and-chinese-folk-religions/).
 734. [Pew Research Center, Measuring Religion in China: Methodology](https://www.pewresearch.org/religion/2023/08/30/religion-china-methodology/).
 735. [Ministerio del Interior de Taiwán, Statistical Yearbook of Interior, 2024, tabla de religiones](https://ws.moi.gov.tw/Download.ashx?icon=.pdf&n=MTEz5bm05YWn5pS%2F6YOo57Wx6KiI5bm05aCx6Zu75a2Q5pu4LnBkZg%3D%3D&u=LzAwMS9VcGxvYWQvNDAwL3JlbGZpbGUvMC8yMjg5Ni85MWFjMDg2My1mNjM5LTQ1ZmQtODA1ZS1lZmZjNzViYWIxMzcucGRm).
+
+736. [Perspectives on the Japanese new religion Tenrikyō: From global expansion to the development of a distinct ‘Tenri culture’, Religion Compass](https://doi.org/10.1111/rec3.12487).
+737. [Tenrikyo Online, 2024 Children’s Pilgrimage to Jiba](https://online.tenrikyo.or.jp/?p=9739).
+738. [Tenrikyo Church Headquarters, Web oficial: actividades y centros internacionales](https://www.tenrikyo.or.jp/eng/).
+739. [Agencia de Asuntos Culturales de Japón, Shūkyō nenkan, edición Reiwa 7 (2025), tabla 6, pp. 86–87; datos a 31 de diciembre de 2024](https://www.bunka.go.jp/tokei_hakusho_shuppan/hakusho_nenjihokokusho/shukyo_nenkan/pdf/r07nenkan.pdf).

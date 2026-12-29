@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 13405
+palabras: 13451
 fuentes:
   - "https://fid4sa-repository.ub.uni-heidelberg.de/110/1/VedicCanon_1997.pdf"
   - "https://vedicheritage.gov.in/introduction/"
@@ -838,6 +838,18 @@ fuentes:
   - "https://iep.utm.edu/daoismdaoist-philosophy/"
   - "https://academic.oup.com/reference/62338/reference-article-abstract/554174330"
   - "https://www.goldenelixir.com/publications/eot_jindan.html"
+  - "https://www.tenrikyo.or.jp/spa/word/"
+  - "https://www.tenrikyo.or.jp/eng/word/word3/"
+  - "https://www.tenrikyo.or.jp/spa/word/word5/"
+  - "https://www.tenrikyo.or.jp/eng/word/word8/"
+  - "https://www.tenrikyo.or.jp/eng/word/word12/"
+  - "https://www.tenrikyo.or.jp/spa/word/word13/"
+  - "https://www.tenrikyo.or.jp/eng/word/word10/"
+  - "https://www.tenrikyo.or.jp/spa/word/word11/"
+  - "https://www.tenrikyo.or.jp/eng/word/word9/"
+  - "https://www.tenrikyo.or.jp/spa/word/word6/"
+  - "https://www.tenrikyo.or.jp/en/newsletter/html/tt7/besseki.html"
+  - "https://www.tenrikyo.or.jp/en/newsletter/html/tt1/yoboku.html"
 ---
 
 # Glosario general
@@ -2022,6 +2034,10 @@ Kokka shintō designa al [[shinto-estatal|sintoísmo estatal]], con sentidos his
 
 En el [[taoismo|taoísmo]], Dao designa vía, curso u origen según el contexto; de, virtud o eficacia; wuwei, acción no forzada; ziran, naturalidad o lo que es así por sí mismo; yin y yang, aspectos relacionados; wuxing, cinco fases; jing, qi y shen, esencia, aliento y espíritu; waidan y neidan, alquimia exterior e interior. Estos términos históricos no equivalen a magnitudes físicas o categorías clínicas modernas. [877, 878, 879, 880, 881]
 
+### Vocabulario de Tenrikyō
+
+[[tenrikyo|Tenrikyō]] aporta Oyagami (Dios Padre-Madre), Oyasama (fundadora), Jiba (origen), yōkigurashi (vida gozosa), kashimono-karimono (cuerpo prestado), hokori (polvo del corazón), innen (causalidad), denaoshi (partida para renacer), tanno (satisfacción sincera), Tsutome (Servicio), Sazuke (Don Divino), Besseki (nueve conferencias), Yoboku (persona que recibe el Sazuke) e hinokishin (contribución desinteresada). [882, 883, 884, 885, 886, 887, 888, 889, 890, 891, 892, 893]
+
 ## Fuentes
 
 - Relitree. [Guía para agentes y colaboradores](https://github.com/AlejandroPico/Relitree/blob/main/agentes.md).
@@ -3029,3 +3045,16 @@ En el [[taoismo|taoísmo]], Dao designa vía, curso u origen según el contexto;
 879. [Daoist Philosophy, Internet Encyclopedia of Philosophy](https://iep.utm.edu/daoismdaoist-philosophy/).
 880. [Fabrizio Pregadio, Chinese Alchemy, Oxford Bibliographies](https://academic.oup.com/reference/62338/reference-article-abstract/554174330).
 881. [Fabrizio Pregadio, Encyclopedia of Taoism: Jindan](https://www.goldenelixir.com/publications/eot_jindan.html).
+
+882. [Tenrikyo Church Headquarters, Enseñanza de Tenrikyo (versión oficial en español)](https://www.tenrikyo.or.jp/spa/word/).
+883. [Tenrikyo Church Headquarters, Jiba](https://www.tenrikyo.or.jp/eng/word/word3/).
+884. [Tenrikyo Church Headquarters, Yokigurashi, Vida Plena de Alegría y Felicidad](https://www.tenrikyo.or.jp/spa/word/word5/).
+885. [Tenrikyo Church Headquarters, A Thing Lent, A Thing Borrowed](https://www.tenrikyo.or.jp/eng/word/word8/).
+886. [Tenrikyo Church Headquarters, Dusts of the Mind](https://www.tenrikyo.or.jp/eng/word/word12/).
+887. [Tenrikyo Church Headquarters, Innen, Causalidad](https://www.tenrikyo.or.jp/spa/word/word13/).
+888. [Tenrikyo Church Headquarters, Passing Away for Rebirth](https://www.tenrikyo.or.jp/eng/word/word10/).
+889. [Tenrikyo Church Headquarters, Tanno, sincera satisfacción](https://www.tenrikyo.or.jp/spa/word/word11/).
+890. [Tenrikyo Church Headquarters, Hinokishin](https://www.tenrikyo.or.jp/eng/word/word9/).
+891. [Tenrikyo Church Headquarters, Tsutome, Servicio Sagrado, y Sazuke, Don Divino](https://www.tenrikyo.or.jp/spa/word/word6/).
+892. [Tenrikyo Church Headquarters, The Besseki Lectures](https://www.tenrikyo.or.jp/en/newsletter/html/tt7/besseki.html).
+893. [Tenrikyo Church Headquarters, The Yoboku](https://www.tenrikyo.or.jp/en/newsletter/html/tt1/yoboku.html).
