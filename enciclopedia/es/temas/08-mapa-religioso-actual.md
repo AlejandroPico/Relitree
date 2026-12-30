@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 13929
+palabras: 14069
 fuentes:
   - "https://www.pewresearch.org/religion/2025/06/09/hindu-population-change/"
   - "https://pluralism.org/hinduism"
@@ -748,6 +748,10 @@ fuentes:
   - "https://www.iranicaonline.org/articles/zurvanism/"
   - "https://www.iranicaonline.org/articles/kawad-i/"
   - "https://albert.ias.edu/entities/publication/0960b080-a007-487e-b6cf-635ffec41478"
+  - "https://www.pib.gov.in/Pressreleaseshare.aspx?PRID=1807702&lang=2&reg=48"
+  - "https://sansad.in/getFile/annex/256/AU2038.pdf?source=pqars"
+  - "https://armstat.am/file/article/demog_2024_8.pdf"
+  - "https://www.nsw.gov.au/departments-and-agencies/transcultural-mental-health-centre/research-planning-evidence/community-population-mental-health-profiles/yazidi-community"
 ---
 
 # Mapa religioso actual: demografía y tendencias
@@ -1810,6 +1814,14 @@ El [[zoroastrismo|Zoroastrismo]] se practica en Irán, India y sus diásporas. I
 
 La [[irania|Religión irania antigua]], el [[zurvanismo|Zurvanismo]] y el [[mazdakismo|Mazdakismo]] se sitúan mediante testimonios históricos y geográficos. No hay un censo antiguo de seguidores de los cultos aqueménidas, ni un registro de afiliación de una secta zurvanita delimitada, ni un recuento verificable de mazdakitas. Las fechas del árbol son aproximaciones editoriales, no censos de inicio o extinción. [784, 785, 786, 787]
 
+### Censos diferenciados y estimaciones de comunidades minoritarias
+
+India contabilizó 69.601 parsis en 2001 y 57.264 en 2011. La diferencia intercensal no permite atribuir todas las pérdidas a una causa ni estimar toda la diáspora; la población parsi no se agrega como una religión independiente al total del zoroastrismo. Véase [[parsis]]. [788, 789]
+
+En Armenia el censo de 2022 registró 2.132 personas en la categoría religiosa Pagan (0,07 %), no un censo de miembros del [[hetanismo]]. Se distinguen asimismo 31.079 personas de identidad étnica yezidi y 14.349 en la categoría religiosa sharfadiniana. Ambas cifras miden variables distintas. [790]
+
+En [[yazidismo]], la referencia mundial de 400.000–800.000 personas se toma del perfil del Gobierno de Nueva Gales del Sur consultado en diciembre de 2026. Es una estimación amplia, no un censo mundial; los desplazamientos y las categorías de identidad limitan las comparaciones de cifras nacionales. [791, 205, 790]
+
 ## Fuentes
 
 - Conrad Hackett y colaboradores. [How the Global Religious Landscape Changed From 2010 to 2020](https://www.pewresearch.org/religion/2025/06/09/how-the-global-religious-landscape-changed-from-2010-to-2020/). Pew Research Center, 2025.
@@ -2698,3 +2710,8 @@ La [[irania|Religión irania antigua]], el [[zurvanismo|Zurvanismo]] y el [[mazd
 785. [Albert de Jong, Zurvanism, Encyclopaedia Iranica](https://www.iranicaonline.org/articles/zurvanism/).
 786. [Encyclopaedia Iranica, Kawād I](https://www.iranicaonline.org/articles/kawad-i/).
 787. [Patricia Crone, Kavād’s Heresy and Mazdak’s Revolt (1991)](https://albert.ias.edu/entities/publication/0960b080-a007-487e-b6cf-635ffec41478).
+
+788. [Press Information Bureau, Gobierno de India, datos de población parsi y programa Jiyo Parsi](https://www.pib.gov.in/Pressreleaseshare.aspx?PRID=1807702&lang=2&reg=48).
+789. [Parlamento de India, Rajya Sabha, respuesta 2038 sobre Jiyo Parsi](https://sansad.in/getFile/annex/256/AU2038.pdf?source=pqars).
+790. [Comité Estadístico de la República de Armenia, Demographic Handbook 2024, tabla 8.10: censo de 2022](https://armstat.am/file/article/demog_2024_8.pdf).
+791. [Gobierno de Nueva Gales del Sur, Yazidi community mental health profile, demografía mundial estimada (consulta diciembre 2026)](https://www.nsw.gov.au/departments-and-agencies/transcultural-mental-health-centre/research-planning-evidence/community-population-mental-health-profiles/yazidi-community).

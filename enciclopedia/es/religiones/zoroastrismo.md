@@ -1,7 +1,7 @@
 ---
 estado: completo
 fase: E54
-palabras: 10397
+palabras: 10393
 ficha_resumen: {"Origen": "Mundo iranio; datación de Zaratustra debatida", "Centro": "Ahura Mazdā; verdad (aša), elección moral y renovación final", "Textos": "Avesta y literatura pahlaví; transmisión litúrgica", "Prácticas": "Oración, Yasna, fuego consagrado, iniciación y conmemoración", "Presencia": "Irán, India y diásporas; estimación mundial ca. 130.000 (Hintze, 2016), no censo actual"}
 fuentes:
   - "https://onlinelibrary.wiley.com/book/10.1002/9781118785539"
@@ -292,7 +292,7 @@ Durante el desarrollo de Bombay como ciudad mercantil, los parsis participaron d
 
 <figure class="figura-contexto"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Maneckji_Seth_Agiary%2C_Mumbai.jpg/960px-Maneckji_Seth_Agiary%2C_Mumbai.jpg" alt="Agiary de Maneckji Seth en Bombay (Mumbai): arquitectura religiosa parsi." width="960" height="1440" loading="lazy" decoding="async" referrerpolicy="no-referrer"><figcaption>Agiary de Maneckji Seth en Bombay (Mumbai): arquitectura religiosa parsi. Crédito: WL from Shanghai, China. <a href="https://commons.wikimedia.org/wiki/File:Maneckji_Seth_Agiary,_Mumbai.jpg">Ficha de Wikimedia Commons</a>. <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a>. [41]</figcaption></figure>
 
-La expansión de instituciones parroquiales, de fideicomisos y de asociaciones de laicos favoreció la participación en el gobierno de la vida comunitaria. Las reglas de acceso a templos y bienes colectivos, las condiciones de pertenencia y la interpretación de matrimonios mixtos dieron lugar a debates internos. El estudio [[parsis|Zoroastrismo parsi]] desarrolla de manera monográfica esta trayectoria; por ahora es una entrada diferenciada en el atlas, no una comunidad que se sume automáticamente a un total demográfico doble.
+La expansión de instituciones parroquiales, de fideicomisos y de asociaciones de laicos favoreció la participación en el gobierno de la vida comunitaria. Las reglas de acceso a templos y bienes colectivos, las condiciones de pertenencia y la interpretación de matrimonios mixtos dieron lugar a debates internos. La monografía [[parsis|Zoroastrismo parsi]] desarrolla esta trayectoria como ficha diferenciada en el atlas, sin sumar automáticamente la población parsi a un total demográfico que ya la incluye.
 
 ## Irán moderno, derechos y transformación de la práctica
 

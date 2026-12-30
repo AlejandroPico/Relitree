@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 14913
+palabras: 15045
 fuentes:
   - "https://obnb.uk/p16707532-the-rigveda-the-earliest-religious-poetry-of-india"
   - "https://fid4sa-repository.ub.uni-heidelberg.de/110/1/VedicCanon_1997.pdf"
@@ -821,6 +821,14 @@ fuentes:
   - "https://www.iranicaonline.org/articles/zurvan-deity/"
   - "https://albert.ias.edu/entities/publication/0960b080-a007-487e-b6cf-635ffec41478"
   - "https://www.iranicaonline.org/articles/cosmogony-iv/"
+  - "https://www.iranicaonline.org/articles/parsi-communities-i-early-history/"
+  - "https://www.avesta.org/other/qsanjan.htm"
+  - "https://krcama.org/product/the-persian-rivayats-of-hormazyar-framarz-and-others-by-er-bamanji-nusserwanji-dhabhar-657-pages-1932-1999/"
+  - "https://www.cambridge.org/core/books/abs/modern-pagan-and-native-faith-movements-in-central-and-eastern-europe/neopagan-movement-in-armenia-the-children-of-ara/7E1F48114BB2E25CA1201D4CC036568B"
+  - "https://soclabo.org/index.php/laboratorium/article/download/172/341"
+  - "https://www.iranicaonline.org/articles/agathangelos/"
+  - "https://www.iranicaonline.org/articles/yazidis/yazidis-i-general-1/"
+  - "https://www.uni-goettingen.de/de/document/download/7aa23de7edf74949749e706f404d2d4e.pdf/Omarkhali_Yezidi_Religious_Textual_Tradition_2017.pdf"
 ---
 
 # Textos sagrados del mundo comparados
@@ -1945,6 +1953,14 @@ En el [[zurvanismo|Zurvanismo]] no se dispone de un canon exclusivo de una comun
 
 En el [[mazdakismo|Mazdakismo]], las noticias próximas sobre el reinado de Kavād y las descripciones posteriores de doctrinas y creencias deben fecharse por separado. La cosmología conservada por al-Šahrastānī puede contener reelaboraciones de época islámica; no es una obra autógrafa de Mazdak. [864, 865]
 
+### Literatura escrita, transmisión oral y recuperación religiosa
+
+En el [[parsis|Zoroastrismo parsi]], la Qeṣṣa-ye Sanjān conserva una memoria versificada del asentamiento en India; las rivāyats persas testimonian consultas religiosas entre India e Irán. Ninguna de las dos fuentes constituye una segunda escritura revelada que sustituya al Avesta. [866, 867, 868]
+
+En el [[hetanismo]], el Ukhtagirk se sitúa en la formación contemporánea de la orden de los hijos de Ara. No es un manuscrito litúrgico recuperado del [[armenia-pagana|paganismo armenio]] de la Antigüedad. Para la tradición precristiana se leen críticamente Agatángelo, las crónicas y fuentes clásicas. [869, 870, 871]
+
+Los qewls yazidíes se transmiten principalmente por la memoria y la recitación; los mishur son documentos vinculados a determinados linajes. La publicación moderna del Libro Negro y del Libro de la Revelación no certifica que constituyan un canon antiguo universal. Véanse [[yazidismo]] y [[yazidismo/fundamentos/melek-taus-pensamiento-yazidi|Melek Taus y el pensamiento yazidí]]. [872, 859, 873]
+
 ## Fuentes
 
 - UNESCO. [Tradition of Vedic chanting](https://ich.unesco.org/en/RL/vedic-chanting-00062).
@@ -2936,3 +2952,12 @@ En el [[mazdakismo|Mazdakismo]], las noticias próximas sobre el reinado de Kav�
 863. [Albert de Jong, Zurvan, Encyclopaedia Iranica](https://www.iranicaonline.org/articles/zurvan-deity/).
 864. [Patricia Crone, Kavād’s Heresy and Mazdak’s Revolt (1991)](https://albert.ias.edu/entities/publication/0960b080-a007-487e-b6cf-635ffec41478).
 865. [Encyclopaedia Iranica, Cosmogony and Cosmology iv](https://www.iranicaonline.org/articles/cosmogony-iv/).
+
+866. [Encyclopaedia Iranica, Parsi Communities i. Early History](https://www.iranicaonline.org/articles/parsi-communities-i-early-history/).
+867. [Qeṣṣa-ye Sanjān, traducción de S. H. Hodivala, 1920](https://www.avesta.org/other/qsanjan.htm).
+868. [Bamanji Nusserwanji Dhabhar, The Persian Rivayats of Hormazyar Framarz and Others, edición de 1932, K. R. Cama Oriental Institute](https://krcama.org/product/the-persian-rivayats-of-hormazyar-framarz-and-others-by-er-bamanji-nusserwanji-dhabhar-657-pages-1932-1999/).
+869. [Yulia Antonyan y Konrad Siekierski, A Neopagan Movement in Armenia: The Children of Ara](https://www.cambridge.org/core/books/abs/modern-pagan-and-native-faith-movements-in-central-and-eastern-europe/neopagan-movement-in-armenia-the-children-of-ara/7E1F48114BB2E25CA1201D4CC036568B).
+870. [Yulia Antonyan, “Reconstituting” Religion: Neo-Paganism in Armenia, Laboratorium](https://soclabo.org/index.php/laboratorium/article/download/172/341).
+871. [Encyclopaedia Iranica, Agathangelos](https://www.iranicaonline.org/articles/agathangelos/).
+872. [Christine Allison, Yazidis i. General, Encyclopaedia Iranica](https://www.iranicaonline.org/articles/yazidis/yazidis-i-general-1/).
+873. [Khanna Omarkhali, The Yezidi Religious Textual Tradition: From Oral to Written, 2017](https://www.uni-goettingen.de/de/document/download/7aa23de7edf74949749e706f404d2d4e.pdf/Omarkhali_Yezidi_Religious_Textual_Tradition_2017.pdf).

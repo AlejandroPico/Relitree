@@ -1,7 +1,7 @@
 ---
 estado: completo
 fase: E54
-palabras: 10590
+palabras: 10591
 ficha_resumen: {"Ámbito": "Tradiciones de poblaciones de lengua irania antigua; meseta, Asia central y territorios vecinos", "Periodo": "Intervalo editorial ca. 1500–500 a. e. c.; cultos y testimonios posteriores", "Fuentes": "Avesta, Rigveda comparado, epigrafía aqueménida, archivos, arqueología, fuentes clásicas", "Potencias": "Ahura Mazdā, Miθra, Anāhitā, Ātar, Haoma y otros seres", "Organización": "Pluralidad territorial; no una sola Iglesia ni un canon premazdeísta recuperado"}
 fuentes:
   - "https://onlinelibrary.wiley.com/book/10.1002/9781118785539"
@@ -397,7 +397,7 @@ Los principales problemas abiertos afectan a la datación de Zaratustra, la reli
 
 En el árbol se mantiene la categoría histórica, no una afiliación religiosa moderna. Los intervalos son convenciones aproximadas que permiten relacionar desarrollos a lo largo del tiempo; la posición antigua del nodo no equivale a certificar una divinidad o una institución en todo su intervalo. En particular, el final de la línea en torno a 500 a. e. c. no puede entenderse como una erradicación completa del antiguo panteón, sino como una separación editorial entre el trasfondo y los desarrollos que otros artículos abordan.
 
-La comparación puede continuarse mediante [[indo-irania|Religión indoirania]], [[zoroastrismo|Zoroastrismo]], [[zurvanismo|Zurvanismo]], [[mazdakismo|Mazdakismo]] y [[armenia-pagana|Paganismo armenio]]. La relación con la religión irania no se establece sobre una identidad imaginaria de todos estos movimientos: cada artículo estudia la fecha, los agentes y las condiciones precisas de su formación. Los dos estudios de Fundamentos dedicados a Zaratustra y el Avesta permiten profundizar en el corpus que sostiene buena parte del análisis comparativo. El dossier [[tema:simbologia-religiosa|Simbología religiosa]] reúne los problemas de atribución del emblema alado, el fuego y otras formas de expresión.
+La comparación puede continuarse mediante [[indo-irania|Religión indoirania]], [[zoroastrismo|Zoroastrismo]], [[zurvanismo|Zurvanismo]], [[mazdakismo|Mazdakismo]], [[armenia-pagana|Paganismo armenio]] y [[yazidismo|Yazidismo]]. La relación con la religión irania no se establece sobre una identidad imaginaria de todos estos movimientos: cada artículo estudia la fecha, los agentes y las condiciones precisas de su formación. Los dos estudios de Fundamentos dedicados a Zaratustra y el Avesta permiten profundizar en el corpus que sostiene buena parte del análisis comparativo. El dossier [[tema:simbologia-religiosa|Simbología religiosa]] reúne los problemas de atribución del emblema alado, el fuego y otras formas de expresión.
 
 En la documentación visual de esta ficha se utilizan fotografías de lugares, monumentos y objetos o reproducciones que permiten examinar testimonios de época. El uso de una pieza de época posterior se justifica mediante su función comparativa y la fecha indicada en el texto. Las imágenes no constituyen una reconstrucción de personas arcaicas para las que se desconoce su aspecto. El lector puede seguir los enlaces a las fichas de procedencia y distinguir la fecha de fabricación del objeto de la fecha de captura o reproducción de la fotografía.
 

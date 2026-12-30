@@ -2,7 +2,7 @@
 estado: completo
 fase: E53
 orden: 1
-palabras: 6645
+palabras: 6637
 ficha_resumen: {"Tradición":"Yazidismo, religión viva de origen y desarrollo en el norte de Mesopotamia","Figura central":"Tawûsî Melek (Melek Taus), Ángel Pavo Real, al frente de los siete seres santos","Centro sagrado":"Lalish, santuario del jeque Adi ibn Musafir, norte de Irak","Transmisión":"Himnos qewl, plegarias, especialistas religiosos, memoria de linajes, peregrinaciones y manuscritos","Identidad":"Dios creador, seres santos, relación con lo sagrado, obligaciones comunitarias y respeto de la diversidad de tradiciones regionales"}
 fuentes:
   - "https://www.iranicaonline.org/articles/yazidis/yazidis-i-general-1/"
@@ -27,7 +27,7 @@ El yazidismo es una tradición religiosa viva cuya historia está profundamente 
 
 Una de las dificultades históricas para estudiar esta religión consiste en que durante siglos la describieron personas ajenas a ella con categorías que no compartía. La atribución de un culto demoníaco ha sido particularmente perjudicial y carece de fundamento como descripción del significado de Tawûsî Melek para quienes profesan la religión. Los propios yazidíes lo reconocen como un poder santo, relacionado con el gobierno y cuidado del mundo por disposición divina. Identificarlo con una figura maligna de otra tradición desfigura el sentido de sus creencias y repite un prejuicio que ha contribuido a la marginalización de la comunidad. [1]
 
-Este artículo no pretende sustituir a la [[yazidismo|ficha general de Yazidismo]], cuyo desarrollo monográfico está previsto en la etapa E54. Centra la atención en la cosmología, la figura del Ángel Pavo Real, la ética de pertenencia y las vías mediante las cuales se aprende una religión cuyo núcleo textual se transmitió durante generaciones principalmente de forma oral. Estudiar una tradición oral implica reconocer que una variante no es una copia defectuosa de un supuesto original escrito: puede conservar una lectura local, expresar el conocimiento de un especialista o responder a necesidades rituales diferentes.
+Este artículo no pretende sustituir a la [[yazidismo|ficha general de Yazidismo]], desarrollada como monografía en la etapa E54, que estudia la historia, instituciones, vida ritual y situación contemporánea. Este estudio centra la atención en la cosmología, la figura del Ángel Pavo Real, la ética de pertenencia y las vías mediante las cuales se aprende una religión cuyo núcleo textual se transmitió durante generaciones principalmente de forma oral. Estudiar una tradición oral implica reconocer que una variante no es una copia defectuosa de un supuesto original escrito: puede conservar una lectura local, expresar el conocimiento de un especialista o responder a necesidades rituales diferentes.
 
 En la lengua de numerosas comunidades el nombre de la religión aparece con formas como Êzdî o Êzîdî y denominaciones relacionadas. Las designaciones de uso internacional Yazidi y Yezidi responden a diferentes sistemas de transliteración. El nombre Tawûsî Melek suele transcribirse también como Tawusi Melek, Melek Tawus o Malak Taus. La traducción Ángel Pavo Real resulta útil para un lector hispanohablante, pero no agota el sentido que la figura posee en los himnos y en la práctica. La identidad cultural no debe confundirse con la afiliación religiosa ni con una adscripción nacional elegida por todas las personas. Existe diversidad de autoidentificación entre las comunidades yazidíes, que requiere respeto. [1]
 
@@ -259,7 +259,7 @@ En Armenia y Georgia existen comunidades originadas y desarrolladas en diferente
   <figcaption>Templo yazidí Quba Mêrê Dîwanê, Aknalich, Armenia. Crédito: Dor Shabashewitz. <a href="https://commons.wikimedia.org/wiki/File:Quba_M%C3%AAr%C3%AA_D%C3%AEwan%C3%AA.jpg">Ficha de Wikimedia Commons</a>. <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. [12]</figcaption>
 </figure>
 
-La medición de la población yazidí es compleja por el desplazamiento, la diversidad de categorías de censos y las diferencias entre autoidentificación étnica, afiliación religiosa y residencia. Una estimación del número de personas de una región en un año determinado no se puede sumar sin más a otra de diáspora, pues podrían existir duplicados, fechas distintas o definiciones no equivalentes. En esta ficha no se adopta una cifra mundial como dato censal ni se modifica el recuento del nodo del atlas. La futura monografía E54 podrá contrastar las estadísticas nacionales y distinguirlas de estimaciones comunitarias e informes humanitarios.
+La medición de la población yazidí es compleja por el desplazamiento, la diversidad de categorías de censos y las diferencias entre autoidentificación étnica, afiliación religiosa y residencia. Una estimación del número de personas de una región en un año determinado no se puede sumar sin más a otra de diáspora, pues podrían existir duplicados, fechas distintas o definiciones no equivalentes. La [[yazidismo|monografía E54]] contrasta las estadísticas nacionales y distingue la estimación mundial adoptada por el atlas de un recuento censal.
 
 ## Cómo comparar sin borrar la identidad yazidí
 

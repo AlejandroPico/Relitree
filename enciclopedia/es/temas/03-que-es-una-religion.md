@@ -1,7 +1,7 @@
 ---
 estado: completo
 fase: E01
-palabras: 5458
+palabras: 5598
 ficha_resumen: {"Objeto": "Historia y usos de la categoría de religión", "Enfoques": "Definiciones sustantivas, funcionales e históricas", "Lectura de datos": "Afiliación, práctica y creencias"}
 fuentes:
   - "https://plato.stanford.edu/entries/concept-religion/"
@@ -17,6 +17,16 @@ fuentes:
   - "https://www.iranicaonline.org/articles/zurvan-deity/"
   - "https://www.cambridge.org/core/books/abs/cambridge-history-of-iran/mazdakism/CF40A9E145A27FE808775FE161085F6F"
   - "https://albert.ias.edu/entities/publication/0960b080-a007-487e-b6cf-635ffec41478"
+  - "https://www.iranicaonline.org/articles/parsi-communities-i-early-history/"
+  - "https://www.iranicaonline.org/articles/bombay-parsi-panchayat-the-largest-zoroastrian-institution-in-modern-history/"
+  - "https://bombayhighcourt.gov.in/bhc/libweb/historicalcases/cases/Parsi_Panchayat_Case_-1909.html"
+  - "https://www.indiacode.nic.in/bitstream/123456789/2476/1/a1936_____3.pdf"
+  - "https://www.iranicaonline.org/articles/armenia-iii/"
+  - "https://www.cambridge.org/core/books/abs/modern-pagan-and-native-faith-movements-in-central-and-eastern-europe/neopagan-movement-in-armenia-the-children-of-ara/7E1F48114BB2E25CA1201D4CC036568B"
+  - "https://soclabo.org/index.php/laboratorium/article/download/172/341"
+  - "https://www.iranicaonline.org/articles/yazidis/yazidis-i-general-1/"
+  - "https://www.uni-goettingen.de/de/document/download/7aa23de7edf74949749e706f404d2d4e.pdf/Omarkhali_Yezidi_Religious_Textual_Tradition_2017.pdf"
+  - "https://www.geschkult.fu-berlin.de/e/iranistik/mitarbeiter/wimis/usoyan/A_-Monographs/Kreyenbroek_2009_Yezidism_in_Europe.pdf"
 ---
 
 # Qué es una religión: definiciones y debates
@@ -211,6 +221,14 @@ El caso del [[zurvanismo|Zurvanismo]] distingue tres realidades: una potencia de
 
 En el [[mazdakismo|Mazdakismo]], en cambio, las controversias sociales y religiosas del reinado de Kavād están documentadas, aunque la identificación del papel de Mazdak y el programa de los seguidores sea disputada. El contenido atribuido a un movimiento, sus efectos públicos y su estructura interna necesitan pruebas de distinta clase. [12, 13]
 
+### Religión, pertenencia hereditaria y reconstrucción
+
+Los [[parsis|parsis]] son una comunidad histórica del zoroastrismo, no toda la población mundial de esa religión. Se distinguen la profesión de fe, la ascendencia, la iniciación navjote y la consideración jurídica de beneficiario de una institución comunitaria. Las normas de cada fideicomiso no equivalen sin más a una definición teológica universal. [14, 15, 16, 17]
+
+El [[armenia-pagana|paganismo armenio]] antiguo se conoce por fuentes fragmentarias; el [[hetanismo]] es una tradición moderna de reconstrucción, con instituciones y literatura contemporáneas. La relación de renacimiento en el árbol señala su voluntad de recuperar elementos de la herencia antigua, no una continuidad sacerdotal probada. [18, 19, 20]
+
+El [[yazidismo]] distingue grupos hereditarios de murids, sheikhs y pirs. La pertenencia religiosa y las identidades étnica, lingüística y civil no son equivalentes; ni la comparación irania ni las influencias de la Adawiyya medieval convierten a la religión en una rama administrada por otra tradición. [21, 22, 23]
+
 ## Fuentes
 
 1. Kevin Schilbrack. [The Concept of Religion](https://plato.stanford.edu/entries/concept-religion/). Stanford Encyclopedia of Philosophy.
@@ -227,3 +245,14 @@ En el [[mazdakismo|Mazdakismo]], en cambio, las controversias sociales y religio
 11. [Albert de Jong, Zurvan, Encyclopaedia Iranica](https://www.iranicaonline.org/articles/zurvan-deity/).
 12. [Ehsan Yarshater, Mazdakism, The Cambridge History of Iran](https://www.cambridge.org/core/books/abs/cambridge-history-of-iran/mazdakism/CF40A9E145A27FE808775FE161085F6F).
 13. [Patricia Crone, Kavād’s Heresy and Mazdak’s Revolt (1991)](https://albert.ias.edu/entities/publication/0960b080-a007-487e-b6cf-635ffec41478).
+
+14. [Encyclopaedia Iranica, Parsi Communities i. Early History](https://www.iranicaonline.org/articles/parsi-communities-i-early-history/).
+15. [Encyclopaedia Iranica, Bombay Parsi Panchayat](https://www.iranicaonline.org/articles/bombay-parsi-panchayat-the-largest-zoroastrian-institution-in-modern-history/).
+16. [Bombay High Court, Parsi Panchayat Case, 1909](https://bombayhighcourt.gov.in/bhc/libweb/historicalcases/cases/Parsi_Panchayat_Case_-1909.html).
+17. [India Code, Parsi Marriage and Divorce Act, 1936](https://www.indiacode.nic.in/bitstream/123456789/2476/1/a1936_____3.pdf).
+18. [James R. Russell, Armenia iii. Armenian Religion, Encyclopaedia Iranica](https://www.iranicaonline.org/articles/armenia-iii/).
+19. [Yulia Antonyan y Konrad Siekierski, A Neopagan Movement in Armenia: The Children of Ara](https://www.cambridge.org/core/books/abs/modern-pagan-and-native-faith-movements-in-central-and-eastern-europe/neopagan-movement-in-armenia-the-children-of-ara/7E1F48114BB2E25CA1201D4CC036568B).
+20. [Yulia Antonyan, “Reconstituting” Religion: Neo-Paganism in Armenia, Laboratorium](https://soclabo.org/index.php/laboratorium/article/download/172/341).
+21. [Christine Allison, Yazidis i. General, Encyclopaedia Iranica](https://www.iranicaonline.org/articles/yazidis/yazidis-i-general-1/).
+22. [Khanna Omarkhali, The Yezidi Religious Textual Tradition: From Oral to Written, 2017](https://www.uni-goettingen.de/de/document/download/7aa23de7edf74949749e706f404d2d4e.pdf/Omarkhali_Yezidi_Religious_Textual_Tradition_2017.pdf).
+23. [Philip G. Kreyenbroek y otros, Yezidism in Europe: Different Generations Speak about Their Religion, 2009](https://www.geschkult.fu-berlin.de/e/iranistik/mitarbeiter/wimis/usoyan/A_-Monographs/Kreyenbroek_2009_Yezidism_in_Europe.pdf).

@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 14199
+palabras: 14359
 fuentes:
   - "https://academic.oup.com/book/50014/chapter-abstract/422709244"
   - "https://gretil.sub.uni-goettingen.de/gretil.htm"
@@ -759,6 +759,13 @@ fuentes:
   - "https://www.iranicaonline.org/articles/kustig/"
   - "https://www.iranicaonline.org/articles/zurvanism/"
   - "https://www.iranicaonline.org/articles/mithraism/"
+  - "https://www.iranicaonline.org/articles/zoroastrian-rituals/"
+  - "https://www.ztfe.com/iranshah---a-legacy-restored.html"
+  - "https://artsandculture.google.com/asset/bronze-head-of-a-goddess-probably-aphrodite/nQFiN_HgwxQc2A"
+  - "https://discovery.ucl.ac.uk/id/eprint/10125964/"
+  - "https://www.livius.org/articles/place/gorneae-garni/garni-temple"
+  - "https://chaikhana.media/en/stories/1069/armenian-pagans-return-to-their-roots"
+  - "https://www.cambridge.org/core/journals/bulletin-of-the-school-of-oriental-and-african-studies/article/abs/sanctuary-of-shaykh-adi-at-lalish-centre-of-pilgrimage-of-the-yezidis1/B25A55EF571C29DF5ECDE1D1C0EED46E"
 ---
 
 # Simbología religiosa comparada
@@ -1847,6 +1854,14 @@ En el [[zoroastrismo|Zoroastrismo]] se distingue el faravahar moderno de la icon
 
 El [[zurvanismo|Zurvanismo]] no cuenta con un emblema inequívocamente documentado: la identificación de figuras leontocéfalas del mitraísmo romano con Zurvan es discutida. En el [[mazdakismo|Mazdakismo]] las monedas de Kavād y Ḵosrow documentan a los soberanos y sus programas de representación, no una insignia del movimiento. [800, 801, 798]
 
+### Imágenes, objetos de culto y emblemas contemporáneos
+
+En el [[parsis|Zoroastrismo parsi]], la vestimenta y el cordón de iniciación, las lámparas y los edificios de los templos documentan actos y lugares distintos. La imagen de la fachada no se confunde con el fuego consagrado que custodia. El Iranshah de Udvada es un centro religioso concreto. [802, 803, 799]
+
+La cabeza de bronce de Satala, conservada en el British Museum, se ha relacionado con Afrodita y Anahit; contexto y atribución se explican con cautela. El templo de Garni, reconstruido en época soviética, no demuestra por su arquitectura que todas las atribuciones a Mihr sean seguras. Las fotografías del [[hetanismo]] son documentos de culto contemporáneo, no evidencia directa del [[armenia-pagana|paganismo armenio]] antiguo. [804, 805, 806, 807]
+
+El pavo real se relaciona con Melek Taus dentro del [[yazidismo]]. El valor religioso de un sanjak, la imagen de un pavo real, las lámparas y las cubiertas cónicas de Lalish no es intercambiable. La atribución de un culto al mal no corresponde a la propia definición religiosa de la comunidad. [794, 808]
+
 ## Fuentes
 
 - The Metropolitan Museum of Art. [The Art of South and Southeast Asia: A Resource for Educators](https://resources.metmuseum.org/resources/metpublications/pdf/The_Art_of_South_and_Southeast_Asia_A_Resource_for_Educators.pdf). Apartados de iconografía budista.
@@ -2771,3 +2786,11 @@ El [[zurvanismo|Zurvanismo]] no cuenta con un emblema inequívocamente documenta
 799. [Encyclopaedia Iranica, Kustīg](https://www.iranicaonline.org/articles/kustig/).
 800. [Albert de Jong, Zurvanism, Encyclopaedia Iranica](https://www.iranicaonline.org/articles/zurvanism/).
 801. [Encyclopaedia Iranica, Mithraism](https://www.iranicaonline.org/articles/mithraism/).
+
+802. [Michael Stausberg, Zoroastrian Rituals, Encyclopaedia Iranica](https://www.iranicaonline.org/articles/zoroastrian-rituals/).
+803. [Zoroastrian Trust Funds of Europe, Iranshah – A Legacy Restored](https://www.ztfe.com/iranshah---a-legacy-restored.html).
+804. [British Museum, Bronze head of a goddess, probably Aphrodite (Google Arts & Culture)](https://artsandculture.google.com/asset/bronze-head-of-a-goddess-probably-aphrodite/nQFiN_HgwxQc2A).
+805. [University College London, estudio de procedencia de la cabeza de bronce de Satala](https://discovery.ucl.ac.uk/id/eprint/10125964/).
+806. [Livius, Garni: Temple](https://www.livius.org/articles/place/gorneae-garni/garni-temple).
+807. [Hakob Margaryan, Armenian Pagans Return to Their Roots, Chai Khana](https://chaikhana.media/en/stories/1069/armenian-pagans-return-to-their-roots).
+808. [Birgül Açıkyıldız, The Sanctuary of Shaykh Adi at Lalish: Centre of Pilgrimage of the Yezidis, Bulletin of the School of Oriental and African Studies](https://www.cambridge.org/core/journals/bulletin-of-the-school-of-oriental-and-african-studies/article/abs/sanctuary-of-shaykh-adi-at-lalish-centre-of-pilgrimage-of-the-yezidis1/B25A55EF571C29DF5ECDE1D1C0EED46E).

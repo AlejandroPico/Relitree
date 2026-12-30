@@ -1141,7 +1141,7 @@
  "parsis": {
   "nombre": "Zoroastrismo parsi",
   "alias": [],
-  "resumen": "Comunidad zoroástrica refugiada en la India tras la conquista islámica de Persia."
+  "resumen": "Comunidad histórica zoroastriana de origen iranio asentada en Gujarat y Mumbai, con diáspora propia; Iranshah de Udvada, navjote y tradición del Avesta."
  },
  "paulicianos": {
   "nombre": "Paulicianos",
@@ -1654,7 +1654,7 @@
  "yazidismo": {
   "nombre": "Yazidismo",
   "alias": [],
-  "resumen": "Religión kurda que venera a siete ángeles encabezados por Melek Taus, el Ángel Pavo Real."
+  "resumen": "Religión monoteísta del norte de Mesopotamia, con Dios creador, siete seres santos encabezados por Melek Taus, tradición oral y santuario de Lalish; comunidades en Iraq, Cáucaso y diáspora."
  },
  "yiguandao": {
   "nombre": "Yiguandao",
@@ -2137,7 +2137,7 @@
  "armenia-pagana": {
   "nombre": "Paganismo armenio",
   "alias": [],
-  "resumen": "Religión de la Armenia antigua, con Aramazd, Anahit y Vahagn."
+  "resumen": "Cultos de la Armenia precristiana, con Aramazd, Anahit y Vahagn, vinculados a tradiciones locales, iranias y helenísticas."
  },
  "sabeos-harran": {
   "nombre": "Sabeos de Harrán",
@@ -2247,7 +2247,7 @@
  "hetanismo": {
   "nombre": "Hetanismo",
   "alias": [],
-  "resumen": "Neopaganismo armenio."
+  "resumen": "Movimiento armenio moderno de reconstrucción de tradiciones precristianas, vinculado a los hijos de Ara, el Ukhtagirk y las ceremonias contemporáneas de Garni."
  },
  "suomenusko": {
   "nombre": "Suomenusko",

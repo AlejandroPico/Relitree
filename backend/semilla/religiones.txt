@@ -151,7 +151,7 @@ irania|Religión irania antigua|opr|-1500|-500|pol|3|indo-irania||Conjunto de cu
 zoroastrismo|Zoroastrismo|opr|-1000||dua|4|irania:reforma||Tradición viva de origen iranio vinculada a Zaratustra: Ahura Mazdā, la verdad y la elección moral, el cuidado de la buena creación y su renovación final.
 zurvanismo|Zurvanismo|opr|-400|900|dua|1|zoroastrismo:derivacion||Categoría historiográfica para la especulación mazdeísta sobre Zurvan, el Tiempo, y el origen de Ohrmazd y Ahriman; no se demuestra una secta independiente.
 mazdakismo|Mazdakismo|opr|490|800|dua|1|zoroastrismo:reforma|maniqueismo|Movimiento religioso y social sasánida asociado a Mazdak y al reinado de Kavād I; crítica de los privilegios y de la codicia. Sus doctrinas y cronología exactas se debaten.
-yazidismo|Yazidismo|opr|1100||mon|1|irania|sufismo|Religión kurda que venera a siete ángeles encabezados por Melek Taus, el Ángel Pavo Real.
+yazidismo|Yazidismo|opr|1100||mon|1|irania|sufismo|Religión monoteísta del norte de Mesopotamia, con Dios creador, siete seres santos encabezados por Melek Taus, tradición oral y santuario de Lalish; comunidades en Iraq, Cáucaso y diáspora.
 yarsanismo|Yarsanismo|opr|1400||sin|1|irania|chiismo|Tradición kurda de la «gente de la verdad», con manifestaciones sucesivas de lo divino.
 # --- ASIA CENTRAL Y SEPTENTRIONAL ---
 siberia|Chamanismo siberiano|asn|-8000||cha|4|asn-paleo||Tradiciones de la taiga y la tundra en las que el chamán viaja entre mundos con ayuda de espíritus auxiliares.
@@ -201,7 +201,7 @@ ramakrishna|Misión Ramakrishna|asm|1897||pan|1|advaita||Orden fundada por Vivek
 radhasoami|Radha Soami|asm|1861||mon|1|sant-mat||Movimiento de meditación en el sonido interior bajo la guía de un maestro vivo.
 ayyavazhi|Ayyavazhi|asm|1840||mon|1|visnuismo:cisma||Tradición del sur de la India nacida de las enseñanzas de Ayya Vaikundar.
 ahmadia|Ahmadía|asm|1889||mon|1|sunismo:cisma||Movimiento del Panyab cuyo fundador, Mirza Ghulam Ahmad, se proclamó mesías.
-parsis|Zoroastrismo parsi|asm|720||dua|1|zoroastrismo||Comunidad zoroástrica refugiada en la India tras la conquista islámica de Persia.
+parsis|Zoroastrismo parsi|asm|720||dua|1|zoroastrismo||Comunidad histórica zoroastriana de origen iranio asentada en Gujarat y Mumbai, con diáspora propia; Iranshah de Udvada, navjote y tradición del Avesta.
 meditacion-t|Meditación Trascendental|asm|1955||nmr|1|advaita||Técnica de meditación con mantra difundida por Maharishi Mahesh Yogi.
 # --- ASIA ORIENTAL ---
 china-neo|Cultos neolíticos de China|aso|-7000|-1600|ant|4|||Complejos neolíticos de Asia oriental (Jiahu, Yangshao, Hongshan, Liangzhu y otros): evidencias funerarias, jades, cerámica, signos y arquitectura ceremonial; creencias específicas no verificables en su totalidad.
@@ -420,7 +420,7 @@ moorish|Templo de la Ciencia Morisca|nam|1913||sin|1|sunismo||Movimiento afroame
 # --- Próximo Oriente antiguo y Mediterráneo ---
 hurrita|Religión hurrita|opr|-2300|-1200|pol|1|sumeria||Panteón del reino de Mitanni, encabezado por Teshub, dios de la tormenta.
 cibeles|Culto de Cibeles|opr|-700|400|mis|1|hitita||Culto frigio de la Gran Madre y de Atis, llevado a Roma en el 204 a. C.
-armenia-pagana|Paganismo armenio|opr|-600|301|pol|1|irania||Religión de la Armenia antigua, con Aramazd, Anahit y Vahagn.
+armenia-pagana|Paganismo armenio|opr|-600|301|pol|1|irania||Cultos de la Armenia precristiana, con Aramazd, Anahit y Vahagn, vinculados a tradiciones locales, iranias y helenísticas.
 sabeos-harran|Sabeos de Harrán|opr|-600|1100|pol|1|babilonica|hermetismo|Tradiciones de Harrán, desde el culto antiguo a Sîn hasta las comunidades llamadas sabeas en fuentes islámicas medievales.
 nabatea|Religión nabatea|opr|-300|400|pol|1|arabia-pre||Cultos de Petra, Hegra y otras regiones nabateas, conocidos por templos, betilos e inscripciones. Incluyen devociones a Dusares, Allat, al-‘Uzzá y Manat.
 vasca|Mitología vasca|eur|-2000|1200|ani|1|eur-neo||Creencias precristianas del País Vasco, con Mari, Sugaar y los genios del bosque.
@@ -443,7 +443,7 @@ stregheria|Stregheria|nam|1975||neo|1|wicca||Brujería moderna de inspiración i
 neochamanismo|Neochamanismo|nam|1980||neo|1|new-age|amazonia,siberia|Adaptación occidental de técnicas chamánicas de trance y sanación.
 celta-reconstr|Reconstruccionismo celta|nam|1985||neo|1|celta:renacimiento||Recuperación rigurosa del paganismo celta a partir de fuentes históricas.
 uatsdin|Uatsdin (fe oseta)|asn|1980||neo|1|escita:renacimiento||Renacimiento de la religión tradicional de los osetios, herederos de escitas y alanos.
-hetanismo|Hetanismo|opr|1991||neo|1|armenia-pagana:renacimiento||Neopaganismo armenio.
+hetanismo|Hetanismo|opr|1991||neo|1|armenia-pagana:renacimiento||Movimiento armenio moderno de reconstrucción de tradiciones precristianas, vinculado a los hijos de Ara, el Ukhtagirk y las ceremonias contemporáneas de Garni.
 suomenusko|Suomenusko|eur|1995||neo|1|finesa:renacimiento||Reconstrucción moderna del paganismo finés.
 nova-roma|Cultus deorum moderno|eur|1998||neo|1|romana:renacimiento||Reconstrucción contemporánea de la religión romana.
 # --- África ---

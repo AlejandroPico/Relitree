@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 14075
+palabras: 14208
 fuentes:
   - "https://fid4sa-repository.ub.uni-heidelberg.de/110/1/VedicCanon_1997.pdf"
   - "https://vedicheritage.gov.in/introduction/"
@@ -907,6 +907,19 @@ fuentes:
   - "https://www.iranicaonline.org/articles/az-iranian-demon/"
   - "https://www.cambridge.org/core/books/abs/cambridge-history-of-iran/mazdakism/CF40A9E145A27FE808775FE161085F6F"
   - "https://albert.ias.edu/entities/publication/0960b080-a007-487e-b6cf-635ffec41478"
+  - "https://www.iranicaonline.org/articles/parsi-communities-i-early-history/"
+  - "https://www.iranicaonline.org/articles/bhagarias-the-name-of-a-group-panth-of-parsi-zoroastrian-priests/"
+  - "https://krcama.org/product/the-persian-rivayats-of-hormazyar-framarz-and-others-by-er-bamanji-nusserwanji-dhabhar-657-pages-1932-1999/"
+  - "https://www.iranicaonline.org/articles/zoroastrian-rituals/"
+  - "https://www.ztfe.com/iranshah---a-legacy-restored.html"
+  - "https://www.iranicaonline.org/articles/burial-iii/"
+  - "https://whc.unesco.org/en/tentativelists/6702"
+  - "https://www.cambridge.org/core/books/abs/modern-pagan-and-native-faith-movements-in-central-and-eastern-europe/neopagan-movement-in-armenia-the-children-of-ara/7E1F48114BB2E25CA1201D4CC036568B"
+  - "https://soclabo.org/index.php/laboratorium/article/download/172/341"
+  - "https://www.uni-goettingen.de/de/document/download/7aa23de7edf74949749e706f404d2d4e.pdf/Omarkhali_Yezidi_Religious_Textual_Tradition_2017.pdf"
+  - "https://www.iranicaonline.org/articles/yazidis/ii-initiation-in-yazidism/"
+  - "https://www.cambridge.org/core/journals/bulletin-of-the-school-of-oriental-and-african-studies/article/abs/sanctuary-of-shaykh-adi-at-lalish-centre-of-pilgrimage-of-the-yezidis1/B25A55EF571C29DF5ECDE1D1C0EED46E"
+  - "https://www.iranicaonline.org/articles/jazn-a-jamaiya/"
 ---
 
 # Glosario general
@@ -2149,6 +2162,18 @@ Una recensión es una forma textual identificable dentro de la transmisión de u
 
 **Āz / mazdakismo.** Avidez personificada en la literatura religiosa irania; problemática de la discordia y de la acumulación de bienes en las doctrinas atribuidas a Mazdak. Véase [[mazdakismo|Mazdakismo]]. [950, 951, 952]
 
+### Vocabulario parsi, armenio y yazidí
+
+**Navjote / panthak / rivāyat.** Iniciación zoroastriana parsi; circunscripción o ámbito de servicio sacerdotal; respuesta o colección de respuestas religiosas entre Irán e India. Véase [[parsis]]. [953, 954, 955, 947]
+
+**Atash Behram / dakhma.** Fuego de la categoría de máxima consagración y su templo; estructura de exposición funeraria en los usos tradicionales zoroastrianos. No son el mismo tipo de recinto. [956, 957, 958]
+
+**Vishap / Ukhtagirk / arordiner.** Piedra monumental llamada dragón en Armenia, de atribución antigua estudiada arqueológicamente; libro de la orden moderna hetana; hijos de Ara. Véanse [[armenia-pagana]] y [[hetanismo]]. [959, 960, 961]
+
+**Qewl / mishur / kirîv.** Composición religiosa oral; documento relacionado con linajes religiosos de pirs; vínculo de parentesco ceremonial, particularmente asociado a la circuncisión. Véase [[yazidismo]]. [942, 962, 963]
+
+**Melek Taus / Lalish / Cejna Cemaiya.** Ser santo conocido como Ángel Pavo Real; principal valle sagrado yazidí; Fiesta de la Asamblea con peregrinación. Véanse [[yazidismo]] y su [[yazidismo/fundamentos/melek-taus-pensamiento-yazidi|estudio de Fundamentos]]. [941, 964, 965]
+
 ## Fuentes
 
 - Relitree. [Guía para agentes y colaboradores](https://github.com/AlejandroPico/Relitree/blob/main/agentes.md).
@@ -3237,3 +3262,17 @@ Una recensión es una forma textual identificable dentro de la transmisión de u
 950. [Encyclopaedia Iranica, Āz](https://www.iranicaonline.org/articles/az-iranian-demon/).
 951. [Ehsan Yarshater, Mazdakism, The Cambridge History of Iran](https://www.cambridge.org/core/books/abs/cambridge-history-of-iran/mazdakism/CF40A9E145A27FE808775FE161085F6F).
 952. [Patricia Crone, Kavād’s Heresy and Mazdak’s Revolt (1991)](https://albert.ias.edu/entities/publication/0960b080-a007-487e-b6cf-635ffec41478).
+
+953. [Encyclopaedia Iranica, Parsi Communities i. Early History](https://www.iranicaonline.org/articles/parsi-communities-i-early-history/).
+954. [Firoze M. P. Kotwal y Mary Boyce, Bhagarias, Encyclopaedia Iranica](https://www.iranicaonline.org/articles/bhagarias-the-name-of-a-group-panth-of-parsi-zoroastrian-priests/).
+955. [Bamanji Nusserwanji Dhabhar, The Persian Rivayats of Hormazyar Framarz and Others, edición de 1932, K. R. Cama Oriental Institute](https://krcama.org/product/the-persian-rivayats-of-hormazyar-framarz-and-others-by-er-bamanji-nusserwanji-dhabhar-657-pages-1932-1999/).
+956. [Michael Stausberg, Zoroastrian Rituals, Encyclopaedia Iranica](https://www.iranicaonline.org/articles/zoroastrian-rituals/).
+957. [Zoroastrian Trust Funds of Europe, Iranshah – A Legacy Restored](https://www.ztfe.com/iranshah---a-legacy-restored.html).
+958. [Encyclopaedia Iranica, Burial iii. In Zoroastrianism](https://www.iranicaonline.org/articles/burial-iii/).
+959. [UNESCO, The Vishaps (dragon stones) and their Cultural Landscape, lista indicativa](https://whc.unesco.org/en/tentativelists/6702).
+960. [Yulia Antonyan y Konrad Siekierski, A Neopagan Movement in Armenia: The Children of Ara](https://www.cambridge.org/core/books/abs/modern-pagan-and-native-faith-movements-in-central-and-eastern-europe/neopagan-movement-in-armenia-the-children-of-ara/7E1F48114BB2E25CA1201D4CC036568B).
+961. [Yulia Antonyan, “Reconstituting” Religion: Neo-Paganism in Armenia, Laboratorium](https://soclabo.org/index.php/laboratorium/article/download/172/341).
+962. [Khanna Omarkhali, The Yezidi Religious Textual Tradition: From Oral to Written, 2017](https://www.uni-goettingen.de/de/document/download/7aa23de7edf74949749e706f404d2d4e.pdf/Omarkhali_Yezidi_Religious_Textual_Tradition_2017.pdf).
+963. [Encyclopaedia Iranica, Yazidis ii. Initiation in Yazidism](https://www.iranicaonline.org/articles/yazidis/ii-initiation-in-yazidism/).
+964. [Birgül Açıkyıldız, The Sanctuary of Shaykh Adi at Lalish: Centre of Pilgrimage of the Yezidis, Bulletin of the School of Oriental and African Studies](https://www.cambridge.org/core/journals/bulletin-of-the-school-of-oriental-and-african-studies/article/abs/sanctuary-of-shaykh-adi-at-lalish-centre-of-pilgrimage-of-the-yezidis1/B25A55EF571C29DF5ECDE1D1C0EED46E).
+965. [Encyclopaedia Iranica, Jašn-a Jamāʿiya](https://www.iranicaonline.org/articles/jazn-a-jamaiya/).

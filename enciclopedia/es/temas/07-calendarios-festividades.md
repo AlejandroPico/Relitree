@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 13602
+palabras: 13737
 fuentes:
   - "https://books.google.com/books?vid=ISBN0521438780"
   - "https://academic.oup.com/book/36659"
@@ -666,6 +666,12 @@ fuentes:
   - "https://www.iranicaonline.org/articles/zoroastrian-rituals/"
   - "https://www.iranicaonline.org/articles/zurvan-deity/"
   - "https://www.iranicaonline.org/articles/cosmogony-iv/"
+  - "https://onlinelibrary.wiley.com/book/10.1002/9781118785539"
+  - "https://www.cambridge.org/core/books/abs/modern-pagan-and-native-faith-movements-in-central-and-eastern-europe/neopagan-movement-in-armenia-the-children-of-ara/7E1F48114BB2E25CA1201D4CC036568B"
+  - "https://chaikhana.media/en/stories/1069/armenian-pagans-return-to-their-roots"
+  - "https://jam-news.net/New-Year-in-spring/"
+  - "https://www.iranicaonline.org/articles/jazn-a-jamaiya/"
+  - "https://www.iranicaonline.org/articles/festivals-index/festivals-iv-yasidi-and-ahl-e-haqq/"
 ---
 
 # Calendarios y festividades del mundo
@@ -1758,6 +1764,14 @@ En el [[zoroastrismo|Zoroastrismo]], los doce meses de treinta días y cinco dí
 
 La presencia de Zurvan como potencia del tiempo en el Yasna no prueba un calendario específico del [[zurvanismo|Zurvanismo]]. Tampoco se conoce una lista verificable de festividades exclusivas del [[mazdakismo|Mazdakismo]]. No se reconstruyen fechas ni liturgias mazdakitas a partir de sus cosmologías tardías. [709, 710]
 
+### Calendarios de las comunidades parsis, armenias y yazidíes
+
+En el [[parsis|Zoroastrismo parsi]], los calendarios Shāhanšāhī, Qadīmī y Faṣlī no coinciden necesariamente en fechas civiles. Nowruz y Pateti no son nombres estrictamente intercambiables, y los periodos conmemorativos deben situarse en el cómputo utilizado por cada comunidad. [711, 707]
+
+Los nombres de meses antiguos de Armenia testimonian relaciones iranias; no todos los usos festivos de la Antigüedad se reconstruyen con precisión. El [[hetanismo]] celebra festividades como su Año Nuevo de primavera y recepciones modernas de Vardavar y Navasard. No se confunden con todos los usos cristianos y populares ni con una liturgia antigua conservada. [693, 712, 713, 714]
+
+En el [[yazidismo]], Çarşema Sor corresponde al primer miércoles de abril según el cómputo juliano; la fecha gregoriana varía. Cejna Cemaiya, la Fiesta de la Asamblea en Lalish, y el periodo de ayuno de diciembre forman parte de un calendario con variaciones locales. [715, 716, 705]
+
 ## Fuentes
 
 - U.S. Naval Observatory. [Introduction to Calendars](https://aa.usno.navy.mil/faq/calendars).
@@ -2574,3 +2588,10 @@ La presencia de Zurvan como potencia del tiempo en el Yasna no prueba un calenda
 708. [Michael Stausberg, Zoroastrian Rituals](https://www.iranicaonline.org/articles/zoroastrian-rituals/).
 709. [Albert de Jong, Zurvan, Encyclopaedia Iranica](https://www.iranicaonline.org/articles/zurvan-deity/).
 710. [Encyclopaedia Iranica, Cosmogony and Cosmology iv](https://www.iranicaonline.org/articles/cosmogony-iv/).
+
+711. [Michael Stausberg y Yuhan Sohrab-Dinshaw Vevaina (eds.), The Wiley Blackwell Companion to Zoroastrianism](https://onlinelibrary.wiley.com/book/10.1002/9781118785539).
+712. [Yulia Antonyan y Konrad Siekierski, A Neopagan Movement in Armenia: The Children of Ara](https://www.cambridge.org/core/books/abs/modern-pagan-and-native-faith-movements-in-central-and-eastern-europe/neopagan-movement-in-armenia-the-children-of-ara/7E1F48114BB2E25CA1201D4CC036568B).
+713. [Hakob Margaryan, Armenian Pagans Return to Their Roots, Chai Khana](https://chaikhana.media/en/stories/1069/armenian-pagans-return-to-their-roots).
+714. [JAMnews, New Year in Spring, reportaje de 2016 (documentación de la celebración de Garni)](https://jam-news.net/New-Year-in-spring/).
+715. [Encyclopaedia Iranica, Jašn-a Jamāʿiya](https://www.iranicaonline.org/articles/jazn-a-jamaiya/).
+716. [Encyclopaedia Iranica, Festivals iv. Yasidi and Ahl-e Haqq](https://www.iranicaonline.org/articles/festivals-index/festivals-iv-yasidi-and-ahl-e-haqq/).

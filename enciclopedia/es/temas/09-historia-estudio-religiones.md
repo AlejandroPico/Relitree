@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 14495
+palabras: 14620
 fuentes:
   - "https://fid4sa-repository.ub.uni-heidelberg.de/110/1/VedicCanon_1997.pdf"
   - "https://ich.unesco.org/en/RL/vedic-chanting-00062"
@@ -966,6 +966,15 @@ fuentes:
   - "https://www.cambridge.org/core/books/abs/cambridge-history-of-iran/mazdakism/CF40A9E145A27FE808775FE161085F6F"
   - "https://albert.ias.edu/entities/publication/0960b080-a007-487e-b6cf-635ffec41478"
   - "https://www.iranicaonline.org/articles/cosmogony-iv/"
+  - "https://www.iranicaonline.org/articles/parsi-communities-i-early-history/"
+  - "https://www.avesta.org/other/qsanjan.htm"
+  - "https://krcama.org/product/the-persian-rivayats-of-hormazyar-framarz-and-others-by-er-bamanji-nusserwanji-dhabhar-657-pages-1932-1999/"
+  - "https://www.iranicaonline.org/articles/armenia-iii/"
+  - "https://arar.sci.am/Content/428540/2015.pdf"
+  - "https://www.cambridge.org/core/books/abs/modern-pagan-and-native-faith-movements-in-central-and-eastern-europe/neopagan-movement-in-armenia-the-children-of-ara/7E1F48114BB2E25CA1201D4CC036568B"
+  - "https://www.iranicaonline.org/articles/yazidis/yazidis-i-general-1/"
+  - "https://www.uni-goettingen.de/de/document/download/7aa23de7edf74949749e706f404d2d4e.pdf/Omarkhali_Yezidi_Religious_Textual_Tradition_2017.pdf"
+  - "https://iraq.un.org/en/278383-unitad-publishes-detailed-findings-international-crimes-including-genocide-committed-isil-da"
 ---
 
 # Historia del estudio de las religiones
@@ -2065,6 +2074,14 @@ Para la [[irania|Religión irania antigua]], las lecturas mazdeístas de los mon
 En el [[zurvanismo|Zurvanismo]], Rezania (2010) estudia tiempo y eternidad en los textos zoroastrianos; de Jong (2014) distingue la documentación de Zurvan y del mito del Tiempo de las clasificaciones sectarias tardías. La relación antes denominada cisma en el atlas pasa a representar una derivación doctrinal, no una Iglesia independiente demostrada. [1008, 1009]
 
 En el [[mazdakismo|Mazdakismo]], Yarshater y Crone (1991) reconstruyen la crisis desde enfoques diferentes. Crone examina la ausencia de Mazdak en testimonios contemporáneos de la primera etapa de Kavād; diferencia ese reinado de la fase posterior en la que puede encuadrarse el movimiento. Las exposiciones cosmológicas medievales no son transcripciones contemporáneas de su fundador. [1010, 1011, 1012]
+
+### Crítica historiográfica: reconstrucciones y minorías vivas
+
+La historia de [[parsis|los parsis]] debe contrastar la Qeṣṣa-ye Sanjān, una memoria versificada redactada siglos después de los hechos, con los testimonios de cada asentamiento. Los repertorios de correspondencia entre sacerdotes documentan relaciones y controversias posteriores de modo diferente. [1013, 1014, 1015]
+
+Para el [[armenia-pagana|paganismo armenio]] se distinguen noticias de autores cristianos, fuentes clásicas, epigrafía y arqueología. Los trabajos de Russell y Petrosyan estudian la dimensión religiosa antigua, mientras Antonyan y Siekierski investigan la reinterpretación de esa herencia por el [[hetanismo]]. [1016, 1017, 1018]
+
+El [[yazidismo]] requiere contrastar las categorías de fuentes exteriores con la interpretación religiosa de sus comunidades; los trabajos de Allison, Kreyenbroek y Omarkhali son fundamentales. Los documentos sobre derechos contemporáneos, como UNITAD y las iniciativas de patrimonio oral, tienen un propósito diferente de una edición de himnos. [1019, 1003, 1020, 1005, 1021]
 
 ## Fuentes
 
@@ -3219,3 +3236,13 @@ En el [[mazdakismo|Mazdakismo]], Yarshater y Crone (1991) reconstruyen la crisis
 1010. [Ehsan Yarshater, Mazdakism, The Cambridge History of Iran](https://www.cambridge.org/core/books/abs/cambridge-history-of-iran/mazdakism/CF40A9E145A27FE808775FE161085F6F).
 1011. [Patricia Crone, Kavād’s Heresy and Mazdak’s Revolt (1991)](https://albert.ias.edu/entities/publication/0960b080-a007-487e-b6cf-635ffec41478).
 1012. [Encyclopaedia Iranica, Cosmogony and Cosmology iv](https://www.iranicaonline.org/articles/cosmogony-iv/).
+
+1013. [Encyclopaedia Iranica, Parsi Communities i. Early History](https://www.iranicaonline.org/articles/parsi-communities-i-early-history/).
+1014. [Qeṣṣa-ye Sanjān, traducción de S. H. Hodivala, 1920](https://www.avesta.org/other/qsanjan.htm).
+1015. [Bamanji Nusserwanji Dhabhar, The Persian Rivayats of Hormazyar Framarz and Others, edición de 1932, K. R. Cama Oriental Institute](https://krcama.org/product/the-persian-rivayats-of-hormazyar-framarz-and-others-by-er-bamanji-nusserwanji-dhabhar-657-pages-1932-1999/).
+1016. [James R. Russell, Armenia iii. Armenian Religion, Encyclopaedia Iranica](https://www.iranicaonline.org/articles/armenia-iii/).
+1017. [Armen Petrosyan, Problems of Armenian Prehistory: Myth, Language and History](https://arar.sci.am/Content/428540/2015.pdf).
+1018. [Yulia Antonyan y Konrad Siekierski, A Neopagan Movement in Armenia: The Children of Ara](https://www.cambridge.org/core/books/abs/modern-pagan-and-native-faith-movements-in-central-and-eastern-europe/neopagan-movement-in-armenia-the-children-of-ara/7E1F48114BB2E25CA1201D4CC036568B).
+1019. [Christine Allison, Yazidis i. General, Encyclopaedia Iranica](https://www.iranicaonline.org/articles/yazidis/yazidis-i-general-1/).
+1020. [Khanna Omarkhali, The Yezidi Religious Textual Tradition: From Oral to Written, 2017](https://www.uni-goettingen.de/de/document/download/7aa23de7edf74949749e706f404d2d4e.pdf/Omarkhali_Yezidi_Religious_Textual_Tradition_2017.pdf).
+1021. [Naciones Unidas en Iraq, UNITAD Publishes Detailed Findings on International Crimes Including Genocide Committed by ISIL, 2024](https://iraq.un.org/en/278383-unitad-publishes-detailed-findings-international-crimes-including-genocide-committed-isil-da).

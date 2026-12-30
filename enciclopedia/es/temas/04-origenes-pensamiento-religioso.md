@@ -1,7 +1,7 @@
 ---
 estado: completo
 fase: E01
-palabras: 7105
+palabras: 7197
 ficha_resumen: {"Objeto": "Evidencias arqueológicas anteriores a los testimonios escritos", "Casos": "África meridional, Asia occidental, meridional, oriental y sudoriental; Europa", "Método": "Contexto, datación e interpretación"}
 fuentes:
   - "https://humanorigins.si.edu/evidence/behavior/burial"
@@ -102,6 +102,13 @@ fuentes:
   - "https://www.iranicaonline.org/articles/ahura-1-type-of-deity/"
   - "https://www.cambridge.org/core/books/abs/cambridge-history-of-iran/evidence-of-the-persepolis-tablets/64B1E8D7D93F367BF56D5061004A5A34"
   - "https://www.iranicaonline.org/articles/achaemenid-religion/"
+  - "https://whc.unesco.org/en/tentativelists/6702"
+  - "https://www.fu-berlin.de/en/presse/informationen/fup/2024/fup_24_111-tirinkatar-armenien-unesco/index.html"
+  - "https://www.nature.com/articles/s40494-025-01998-z"
+  - "https://iris.unive.it/handle/10278/3686316"
+  - "https://www.metmuseum.org/en/essays/urartu"
+  - "https://www.cambridge.org/core/journals/bulletin-of-the-school-of-oriental-and-african-studies/article/abs/sanctuary-of-shaykh-adi-at-lalish-centre-of-pilgrimage-of-the-yezidis1/B25A55EF571C29DF5ECDE1D1C0EED46E"
+  - "https://whc.unesco.org/en/tentativelists/6467"
 ---
 
 # Los orígenes del pensamiento religioso en la prehistoria
@@ -432,6 +439,12 @@ La [[irania|Religión irania antigua]] combina cognados del Rigveda y el Avesta 
 
 El culto al fuego se distingue de la identificación arqueológica de un altar y de la institucionalización posterior de templos. El corpus de las fortificaciones de Persépolis aporta evidencia de distribuciones destinadas a cultos diversos; su cobertura administrativa no representa todas las prácticas domésticas. Véanse [[irania|Religión irania antigua]] y [[zoroastrismo|Zoroastrismo]]. [152, 151]
 
+### Paisajes sagrados y religiones históricas del Cáucaso
+
+Los vishaps de [[armenia-pagana|Armenia]] son monumentos líticos de altura cuya cronología, contexto arqueológico y asociaciones con agua y pastoreo requieren análisis contextual. No son imágenes inequívocas de una divinidad del panteón documentado muchos siglos después. La iconografía urartia y la religión armenia histórica se distinguen, aunque sus geografías se superponen. [153, 154, 155, 156, 157]
+
+La monumentalidad medieval de Lalish y su condición de paisaje sagrado vivo documentan la historia del [[yazidismo]]. La tumba, las fuentes y los recintos de celebración pueden tener historias constructivas y usos diferentes; no todos los elementos actuales datan de Sheikh Adi. [158, 159]
+
 ## Fuentes
 
 1. Smithsonian Institution, Human Origins Program. [Burial](https://humanorigins.si.edu/evidence/behavior/burial).
@@ -624,3 +637,11 @@ El culto al fuego se distingue de la identificación arqueológica de un altar y
 150. [F. B. J. Kuiper, Ahura, Encyclopaedia Iranica](https://www.iranicaonline.org/articles/ahura-1-type-of-deity/).
 151. [Richard T. Hallock, The Evidence of the Persepolis Tablets](https://www.cambridge.org/core/books/abs/cambridge-history-of-iran/evidence-of-the-persepolis-tablets/64B1E8D7D93F367BF56D5061004A5A34).
 152. [Mary Boyce, Achaemenid Religion, Encyclopaedia Iranica](https://www.iranicaonline.org/articles/achaemenid-religion/).
+
+153. [UNESCO, The Vishaps (dragon stones) and their Cultural Landscape, lista indicativa](https://whc.unesco.org/en/tentativelists/6702).
+154. [Freie Universität Berlin, investigación arqueológica de Tirinkatar, 2024](https://www.fu-berlin.de/en/presse/informationen/fup/2024/fup_24_111-tirinkatar-armenien-unesco/index.html).
+155. [npj Heritage Science, estudio de los vishaps de Armenia](https://www.nature.com/articles/s40494-025-01998-z).
+156. [Università Ca’ Foscari Venezia, investigaciones en Karmir Sar](https://iris.unive.it/handle/10278/3686316).
+157. [Metropolitan Museum of Art, Urartu](https://www.metmuseum.org/en/essays/urartu).
+158. [Birgül Açıkyıldız, The Sanctuary of Shaykh Adi at Lalish: Centre of Pilgrimage of the Yezidis, Bulletin of the School of Oriental and African Studies](https://www.cambridge.org/core/journals/bulletin-of-the-school-of-oriental-and-african-studies/article/abs/sanctuary-of-shaykh-adi-at-lalish-centre-of-pilgrimage-of-the-yezidis1/B25A55EF571C29DF5ECDE1D1C0EED46E).
+159. [UNESCO, Lalish, lista indicativa de Iraq](https://whc.unesco.org/en/tentativelists/6467).
