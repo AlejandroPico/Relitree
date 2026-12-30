@@ -1,6 +1,8 @@
 # Relitree
 
-**Versión 1.8.178**
+**Versión 1.8.179**
+
+E53.2: El Avesta — estudio de Fundamentos de 5156 palabras de cuerpo, 25 figuras originales y 22 referencias numeradas. Desarrolla la formación oral y escrita, los nasks, familias manuscritas, Yasna, Visperad, Vendidad, los 21 Yashts, Khordeh Avesta, traducciones y proyectos filológicos; amplía siete dosieres transversales. E53: 2/8.
 
 E53.1: Zaratustra — estudio de Fundamentos de 5280 palabras de cuerpo, 22 figuras originales y 21 referencias numeradas. Distingue el profeta avéstico, la biografía sagrada, la cronología debatida y las recepciones clásicas y modernas; enlaza desde Zoroastrismo y actualiza siete dosieres transversales sin completar su ficha principal. E53: 1/8.
 

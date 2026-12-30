@@ -7,3 +7,4 @@ Religión de Zaratustra: Ahura Mazda, la elección entre verdad y mentira, y el 
 ## Fundamentos
 
 - [[zoroastrismo/fundamentos/zaratustra|Zaratustra]]
+- [[zoroastrismo/fundamentos/avesta|El Avesta]]

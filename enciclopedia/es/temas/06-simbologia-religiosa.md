@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 14283
+palabras: 14331
 fuentes:
   - "https://academic.oup.com/book/50014/chapter-abstract/422709244"
   - "https://gretil.sub.uni-goettingen.de/gretil.htm"
@@ -732,6 +732,9 @@ fuentes:
   - "https://www.iranicaonline.org/articles/zoroaster-vi-as-perceived-by-later-zoroastrians/"
   - "https://www.thebritishacademy.ac.uk/publishing/review/28/who-are-zoroastrians/"
   - "https://smarthistory.org/introduction-to-zoroastrianism/"
+  - "https://www.soas.ac.uk/research/multimedia-yasna-muya"
+  - "https://muya.soas.ac.uk/about/"
+  - "https://www.iranicaonline.org/articles/yasna/"
 ---
 
 # Simbología religiosa comparada
@@ -1787,6 +1790,11 @@ El ding y el gui representan familias de vasijas rituales de la [[zhou|religión
 
 La iconografía moderna de [[zoroastrismo/fundamentos/zaratustra|Zaratustra]] expresa la veneración de la comunidad, pero no conserva un retrato autenticado de su fisonomía. El fuego ritual y el motivo alado popularmente llamado faravahar deben distinguirse de un retrato del profeta y contextualizarse históricamente. [772, 773, 774]
 
+
+### Palabra, culto y objetos en el Avesta
+
+Las escrituras de [[zoroastrismo/fundamentos/avesta|El Avesta]] articulan palabras y acciones en contextos rituales. Fuego, agua, haoma y objetos litúrgicos se relacionan con el orden sagrado; no deben reducirse a un catálogo de símbolos independientes de los actos. La práctica y el soporte manuscrito proporcionan evidencias distintas. [775, 776, 777, 778]
+
 ## Fuentes
 
 - The Metropolitan Museum of Art. [The Art of South and Southeast Asia: A Resource for Educators](https://resources.metmuseum.org/resources/metpublications/pdf/The_Art_of_South_and_Southeast_Asia_A_Resource_for_Educators.pdf). Apartados de iconografía budista.
@@ -2679,3 +2687,8 @@ La iconografía moderna de [[zoroastrismo/fundamentos/zaratustra|Zaratustra]] ex
 772. [Encyclopaedia Iranica, Zoroaster vii: As Perceived by Later Zoroastrians](https://www.iranicaonline.org/articles/zoroaster-vi-as-perceived-by-later-zoroastrians/).
 773. [British Academy, Who are the Zoroastrians?](https://www.thebritishacademy.ac.uk/publishing/review/28/who-are-zoroastrians/).
 774. [Smarthistory, Zoroastrianism, an introduction](https://smarthistory.org/introduction-to-zoroastrianism/).
+
+775. [SOAS, The Multimedia Yasna (MUYA)](https://www.soas.ac.uk/research/multimedia-yasna-muya).
+776. [MUYA, About](https://muya.soas.ac.uk/about/).
+777. [Encyclopaedia Iranica, Yasna](https://www.iranicaonline.org/articles/yasna/).
+778. [The British Academy, Who are the Zoroastrians?](https://www.thebritishacademy.ac.uk/publishing/review/28/who-are-zoroastrians/).

@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 14626
+palabras: 14674
 fuentes:
   - "https://fid4sa-repository.ub.uni-heidelberg.de/110/1/VedicCanon_1997.pdf"
   - "https://ich.unesco.org/en/RL/vedic-chanting-00062"
@@ -932,6 +932,12 @@ fuentes:
   - "https://www.iranicaonline.org/articles/zoroaster-iv-as-perceived-by-the-greeks/"
   - "https://www.iranicaonline.org/articles/zoroaster-perceived-in-europe/"
   - "https://www.cambridge.org/core/books/abs/invention-of-sacred-tradition/name-for-all-and-no-one-zoroaster-as-a-figure-of-authorization-and-a-screen-of-ascription/A2D2B9324C2A3A3ACB03E198D79E9866"
+  - "https://www.iranicaonline.org/articles/avesta-holy-book/"
+  - "https://www.iranicaonline.org/articles/avestan-language/avestan-language-i-the-avestan-script/"
+  - "https://www.soas.ac.uk/research/multimedia-yasna-muya"
+  - "https://ada.geschkult.fu-berlin.de/exist/apps/ada/pages/about/sigla.html"
+  - "https://www.geschkult.fu-berlin.de/e/iranistik/forschung/CAB/index.html"
+  - "https://cab.geschkult.fu-berlin.de/exist/apps/cab/pages/tools/static_liturgical_corpus.html"
 ---
 
 # Historia del estudio de las religiones
@@ -1998,6 +2004,11 @@ El estudio de la [[zhou|religión Zhou]] distingue la cronología dinástica ca.
 ### Fuentes y recepciones de Zaratustra
 
 El estudio de [[zoroastrismo/fundamentos/zaratustra|Zaratustra]] distingue la voz de la poesía gáthica, las tradiciones avésticas recientes, las biografías pahlavíes, las representaciones griegas y el personaje literario de Nietzsche. La cronología tradicional basada en listas dinásticas no equivale a una datación independiente. [974, 975, 976, 977, 978, 979]
+
+
+### Edición y documentación del Avesta
+
+Los estudios de [[zoroastrismo/fundamentos/avesta|El Avesta]] integran manuscritos, fonología y uso ritual. Desde las traducciones de Anquetil-Duperron y ediciones decimonónicas hasta MUYA, el Avestan Digital Archive y CAB, la investigación reconoce el valor de editar los textos en sus contextos de recitación y de registrar variantes. [980, 981, 982, 983, 984, 985]
 
 ## Fuentes
 
@@ -3114,3 +3125,10 @@ El estudio de [[zoroastrismo/fundamentos/zaratustra|Zaratustra]] distingue la vo
 977. [Encyclopaedia Iranica, Zoroaster v: As Perceived by the Greeks](https://www.iranicaonline.org/articles/zoroaster-iv-as-perceived-by-the-greeks/).
 978. [Encyclopaedia Iranica, Zoroaster vi: As Perceived in Western Europe](https://www.iranicaonline.org/articles/zoroaster-perceived-in-europe/).
 979. [Cambridge, A name for all and no one: Zoroaster as a figure of authorization and a screen of ascription](https://www.cambridge.org/core/books/abs/invention-of-sacred-tradition/name-for-all-and-no-one-zoroaster-as-a-figure-of-authorization-and-a-screen-of-ascription/A2D2B9324C2A3A3ACB03E198D79E9866).
+
+980. [Encyclopaedia Iranica, Avesta i: Survey of the history and contents](https://www.iranicaonline.org/articles/avesta-holy-book/).
+981. [Encyclopaedia Iranica, Avestan language i: The Avestan script](https://www.iranicaonline.org/articles/avestan-language/avestan-language-i-the-avestan-script/).
+982. [SOAS, The Multimedia Yasna (MUYA)](https://www.soas.ac.uk/research/multimedia-yasna-muya).
+983. [Freie Universität Berlin, Avestan Digital Archive: sigla](https://ada.geschkult.fu-berlin.de/exist/apps/ada/pages/about/sigla.html).
+984. [Freie Universität Berlin, Corpus Avesticum Berolinense](https://www.geschkult.fu-berlin.de/e/iranistik/forschung/CAB/index.html).
+985. [Corpus Avesticum Berolinense, Static Liturgical Corpus](https://cab.geschkult.fu-berlin.de/exist/apps/cab/pages/tools/static_liturgical_corpus.html).

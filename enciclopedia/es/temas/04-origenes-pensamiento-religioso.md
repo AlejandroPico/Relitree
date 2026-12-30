@@ -1,7 +1,7 @@
 ---
 estado: completo
 fase: E01
-palabras: 6770
+palabras: 6814
 ficha_resumen: {"Objeto": "Evidencias arqueológicas anteriores a los testimonios escritos", "Casos": "África meridional, Asia occidental, meridional, oriental y sudoriental; Europa", "Método": "Contexto, datación e interpretación"}
 fuentes:
   - "https://humanorigins.si.edu/evidence/behavior/burial"
@@ -83,6 +83,10 @@ fuentes:
   - "https://www.iranicaonline.org/articles/zoroaster-iii-zoroaster-in-the-avesta/"
   - "https://www.iranicaonline.org/articles/zoroastrianism-i-historical-review/"
   - "https://www.cambridge.org/core/books/abs/cambridge-history-of-religions-in-the-ancient-world/zoroastrianism/54D7C391B47109D34ACACC72B7DCB070"
+  - "https://www.iranicaonline.org/articles/avesta-holy-book/"
+  - "https://www.cambridge.org/core/books/abs/ancient-languages-of-asia-and-the-americas/avestan/1B9D388AD35A9943F8B711E2AA2D3E3E"
+  - "https://muya.soas.ac.uk/about/"
+  - "https://www.iranicaonline.org/articles/gathas-i-texts/"
 ---
 
 # Los orígenes del pensamiento religioso en la prehistoria
@@ -384,6 +388,11 @@ La [[zhou|religión Zhou]] reúne tradiciones de culto ancestral, ceremonial, co
 
 [[zoroastrismo/fundamentos/zaratustra|Zaratustra]] es el profeta al que la tradición mazdayasna atribuye las Gathas. Su datación y localización precisas son debatidas; la antigüedad del avéstico y las correspondencias indoiranias no establecen por sí solas su año de nacimiento. La reforma de sus enseñanzas debe comprenderse desde el culto y la ética del ambiente iranio antiguo. [130, 131, 132, 133]
 
+
+### Formación y estratos del Avesta
+
+[[zoroastrismo/fundamentos/avesta|El Avesta]] reúne testimonios lingüísticos y religiosos iranios de diferentes épocas. La antigüedad relativa del avéstico gáthico no fija una fecha absoluta para la totalidad del corpus; la puesta por escrito sasánida pertenece a una etapa posterior a la formación oral. [134, 135, 136, 137]
+
 ## Fuentes
 
 1. Smithsonian Institution, Human Origins Program. [Burial](https://humanorigins.si.edu/evidence/behavior/burial).
@@ -552,3 +561,8 @@ La [[zhou|religión Zhou]] reúne tradiciones de culto ancestral, ceremonial, co
 131. [Encyclopaedia Iranica, Zoroaster iii: Zoroaster in the Avesta](https://www.iranicaonline.org/articles/zoroaster-iii-zoroaster-in-the-avesta/).
 132. [Encyclopaedia Iranica, Zoroastrianism i: Historical Review](https://www.iranicaonline.org/articles/zoroastrianism-i-historical-review/).
 133. [Cambridge History of Religions in the Ancient World, Zoroastrianism](https://www.cambridge.org/core/books/abs/cambridge-history-of-religions-in-the-ancient-world/zoroastrianism/54D7C391B47109D34ACACC72B7DCB070).
+
+134. [Encyclopaedia Iranica, Avesta i: Survey of the history and contents](https://www.iranicaonline.org/articles/avesta-holy-book/).
+135. [Cambridge, Avestan, The Ancient Languages of Asia and the Americas](https://www.cambridge.org/core/books/abs/ancient-languages-of-asia-and-the-americas/avestan/1B9D388AD35A9943F8B711E2AA2D3E3E).
+136. [MUYA, About](https://muya.soas.ac.uk/about/).
+137. [Encyclopaedia Iranica, Gathas i: Texts](https://www.iranicaonline.org/articles/gathas-i-texts/).

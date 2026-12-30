@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 13706
+palabras: 13756
 fuentes:
   - "https://books.google.com/books?vid=ISBN0521438780"
   - "https://academic.oup.com/book/36659"
@@ -647,6 +647,8 @@ fuentes:
   - "https://www.iranicaonline.org/articles/zoroaster-vi-as-perceived-by-later-zoroastrians/"
   - "https://www.thebritishacademy.ac.uk/publishing/review/28/who-are-zoroastrians/"
   - "https://www.iranicaonline.org/articles/calendars/calendars-i-pre-islamic-calendars/"
+  - "https://www.iranicaonline.org/articles/yashts/"
+  - "https://www.iranicaonline.org/articles/khordeh-avesta-2/"
 ---
 
 # Calendarios y festividades del mundo
@@ -1708,6 +1710,11 @@ El registro de fechas de la [[zhou|religión Zhou]] y las designaciones del cicl
 
 Los zoroastrianos conmemoran a [[zoroastrismo/fundamentos/zaratustra|Zaratustra]] mediante celebraciones como Khordad Sal, entendida religiosamente como recuerdo de su nacimiento. Las diferencias entre calendarios impiden convertir esta celebración en una fecha gregoriana universal o una prueba de su cronología biográfica. [688, 689, 690]
 
+
+### Avesta, Yashts y ciclos de devoción
+
+Las plegarias del [[zoroastrismo/fundamentos/avesta|Khordeh Avesta]], los Gāhs y el Sīh Rōzag conectan la devoción con períodos del día y nombres de los treinta días del mes. Los Yashts se relacionan parcialmente con esos días; las diferencias de calendario y de repertorio impiden asignar una fecha gregoriana universal. [691, 692, 693]
+
 ## Fuentes
 
 - U.S. Naval Observatory. [Introduction to Calendars](https://aa.usno.navy.mil/faq/calendars).
@@ -2499,3 +2506,7 @@ Los zoroastrianos conmemoran a [[zoroastrismo/fundamentos/zaratustra|Zaratustra]
 688. [Encyclopaedia Iranica, Zoroaster vii: As Perceived by Later Zoroastrians](https://www.iranicaonline.org/articles/zoroaster-vi-as-perceived-by-later-zoroastrians/).
 689. [British Academy, Who are the Zoroastrians?](https://www.thebritishacademy.ac.uk/publishing/review/28/who-are-zoroastrians/).
 690. [Encyclopaedia Iranica, Calendars i: Pre-Islamic Calendars](https://www.iranicaonline.org/articles/calendars/calendars-i-pre-islamic-calendars/).
+
+691. [Encyclopaedia Iranica, Yašts](https://www.iranicaonline.org/articles/yashts/).
+692. [Encyclopaedia Iranica, Khordeh Avesta](https://www.iranicaonline.org/articles/khordeh-avesta-2/).
+693. [Encyclopaedia Iranica, Calendars i: Pre-Islamic calendars](https://www.iranicaonline.org/articles/calendars/calendars-i-pre-islamic-calendars/).

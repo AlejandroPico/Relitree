@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 15058
+palabras: 15107
 fuentes:
   - "https://obnb.uk/p16707532-the-rigveda-the-earliest-religious-poetry-of-india"
   - "https://fid4sa-repository.ub.uni-heidelberg.de/110/1/VedicCanon_1997.pdf"
@@ -794,6 +794,12 @@ fuentes:
   - "https://www.iranicaonline.org/articles/zoroaster-iii-zoroaster-in-the-avesta/"
   - "https://www.iranicaonline.org/articles/gathas-i-texts/"
   - "https://www.thebritishacademy.ac.uk/publishing/review/28/who-are-zoroastrians/"
+  - "https://www.iranicaonline.org/articles/avesta-02-middle-persian-translations/"
+  - "https://www.iranicaonline.org/articles/yasna/"
+  - "https://www.iranicaonline.org/articles/visperad/"
+  - "https://www.iranicaonline.org/articles/vendidad/"
+  - "https://www.iranicaonline.org/articles/yashts/"
+  - "https://www.iranicaonline.org/articles/khordeh-avesta-2/"
 ---
 
 # Textos sagrados del mundo comparados
@@ -1885,6 +1891,11 @@ En la [[zhou|religión Zhou]], los bronces inscritos, como el Li gui y el He zun
 
 Las diecisiete composiciones agrupadas en cinco Gathas constituyen el núcleo de los testimonios vinculados a [[zoroastrismo/fundamentos/zaratustra|Zaratustra]]. El avéstico antiguo, la poesía ritual y el problema de la voz poética exigen distinguir atribución tradicional, composición y transmisión litúrgica del Yasna. [835, 836, 837]
 
+
+### Organización y transmisión del Avesta
+
+[[zoroastrismo/fundamentos/avesta|El Avesta]] comprende el Yasna y su núcleo antiguo, Visperad, Vendidad, Yashts, Khordeh Avesta y otros materiales. La organización sasánida en 21 nasks no equivale a las colecciones conservadas. Se distinguen los manuscritos sāde y pahlavíes, el Zand interpretativo y el contexto litúrgico de los textos. [838, 839, 840, 841, 842, 843, 844]
+
 ## Fuentes
 
 - UNESCO. [Tradition of Vedic chanting](https://ich.unesco.org/en/RL/vedic-chanting-00062).
@@ -2843,3 +2854,11 @@ Las diecisiete composiciones agrupadas en cinco Gathas constituyen el núcleo de
 835. [Encyclopaedia Iranica, Zoroaster iii: Zoroaster in the Avesta](https://www.iranicaonline.org/articles/zoroaster-iii-zoroaster-in-the-avesta/).
 836. [Encyclopaedia Iranica, Gathas i: Texts](https://www.iranicaonline.org/articles/gathas-i-texts/).
 837. [British Academy, Who are the Zoroastrians?](https://www.thebritishacademy.ac.uk/publishing/review/28/who-are-zoroastrians/).
+
+838. [Encyclopaedia Iranica, Avesta i: Survey of the history and contents](https://www.iranicaonline.org/articles/avesta-holy-book/).
+839. [Encyclopaedia Iranica, Avesta ii: Middle Persian Translations](https://www.iranicaonline.org/articles/avesta-02-middle-persian-translations/).
+840. [Encyclopaedia Iranica, Yasna](https://www.iranicaonline.org/articles/yasna/).
+841. [Encyclopaedia Iranica, Visperad](https://www.iranicaonline.org/articles/visperad/).
+842. [Encyclopaedia Iranica, Vendidad i](https://www.iranicaonline.org/articles/vendidad/).
+843. [Encyclopaedia Iranica, Yašts](https://www.iranicaonline.org/articles/yashts/).
+844. [Encyclopaedia Iranica, Khordeh Avesta](https://www.iranicaonline.org/articles/khordeh-avesta-2/).

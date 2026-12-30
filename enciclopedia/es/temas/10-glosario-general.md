@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 14335
+palabras: 14378
 fuentes:
   - "https://fid4sa-repository.ub.uni-heidelberg.de/110/1/VedicCanon_1997.pdf"
   - "https://vedicheritage.gov.in/introduction/"
@@ -873,6 +873,13 @@ fuentes:
   - "https://www.iranicaonline.org/articles/gathas-i-texts/"
   - "https://www.iranicaonline.org/articles/ahura-mazda/"
   - "https://www.iranicaonline.org/articles/behdin-the-good-religion/"
+  - "https://www.iranicaonline.org/articles/avesta-holy-book/"
+  - "https://www.iranicaonline.org/articles/avesta-02-middle-persian-translations/"
+  - "https://www.iranicaonline.org/articles/yasna/"
+  - "https://www.iranicaonline.org/articles/visperad/"
+  - "https://www.iranicaonline.org/articles/vendidad/"
+  - "https://www.iranicaonline.org/articles/yashts/"
+  - "https://www.iranicaonline.org/articles/khordeh-avesta-2/"
 ---
 
 # Glosario general
@@ -2078,6 +2085,11 @@ En [[zhou|la religión Zhou]], Tian significa Cielo; Tianming, Mandato del Cielo
 
 [[zoroastrismo/fundamentos/zaratustra|Zaratustra]] (Zaraθuštra, Zoroastro): fundador o profeta reconocido por la tradición mazdayasna; aša, verdad y orden; druj, falsedad; Vohu Manah, Buen Pensamiento; Ahura Mazda, Señor Sabio; Gathas, cantos avésticos de atribución tradicional al profeta. [914, 915, 916, 917, 918]
 
+
+### Vocabulario de la colección avéstica
+
+[[zoroastrismo/fundamentos/avesta|Avesta]]: escrituras zoroastrianas; Zand: tradición interpretativa; nask: división del corpus; sāde: manuscrito que transmite el texto sin traducción pahlaví; Yasna: veneración y liturgia; Visperad: fórmulas de ampliación; Vendidad: ley contra los daēvas; Yasht: himno; Khordeh Avesta: colección de devoción cotidiana. [919, 920, 921, 922, 923, 924, 925]
+
 ## Fuentes
 
 - Relitree. [Guía para agentes y colaboradores](https://github.com/AlejandroPico/Relitree/blob/main/agentes.md).
@@ -3127,3 +3139,11 @@ En [[zhou|la religión Zhou]], Tian significa Cielo; Tianming, Mandato del Cielo
 916. [Encyclopaedia Iranica, Gathas i: Texts](https://www.iranicaonline.org/articles/gathas-i-texts/).
 917. [Encyclopaedia Iranica, Ahura Mazdā](https://www.iranicaonline.org/articles/ahura-mazda/).
 918. [Encyclopaedia Iranica, Behdīn](https://www.iranicaonline.org/articles/behdin-the-good-religion/).
+
+919. [Encyclopaedia Iranica, Avesta i: Survey of the history and contents](https://www.iranicaonline.org/articles/avesta-holy-book/).
+920. [Encyclopaedia Iranica, Avesta ii: Middle Persian Translations](https://www.iranicaonline.org/articles/avesta-02-middle-persian-translations/).
+921. [Encyclopaedia Iranica, Yasna](https://www.iranicaonline.org/articles/yasna/).
+922. [Encyclopaedia Iranica, Visperad](https://www.iranicaonline.org/articles/visperad/).
+923. [Encyclopaedia Iranica, Vendidad i](https://www.iranicaonline.org/articles/vendidad/).
+924. [Encyclopaedia Iranica, Yašts](https://www.iranicaonline.org/articles/yashts/).
+925. [Encyclopaedia Iranica, Khordeh Avesta](https://www.iranicaonline.org/articles/khordeh-avesta-2/).

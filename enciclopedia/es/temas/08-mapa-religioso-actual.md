@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 13990
+palabras: 14033
 fuentes:
   - "https://www.pewresearch.org/religion/2025/06/09/hindu-population-change/"
   - "https://pluralism.org/hinduism"
@@ -719,6 +719,10 @@ fuentes:
   - "https://www.iranicaonline.org/articles/zoroastrianism-i-historical-review/"
   - "https://www.iranicaonline.org/articles/zoroastrianism-02-arab-conquest-to-modern/"
   - "https://www.thebritishacademy.ac.uk/publishing/review/28/who-are-zoroastrians/"
+  - "https://www.iranicaonline.org/articles/avesta-02-middle-persian-translations/"
+  - "https://muya.soas.ac.uk/about/"
+  - "https://ada.geschkult.fu-berlin.de/exist/apps/ada/pages/about/sigla.html"
+  - "https://www.iranicaonline.org/articles/purdawud-ebrahim/"
 ---
 
 # Mapa religioso actual: demografía y tendencias
@@ -1750,6 +1754,11 @@ La [[zhou|religión Zhou]] corresponde a un horizonte histórico extendido desde
 
 Las comunidades zoroastrianas de Irán, la India y sus diásporas reconocen la autoridad de [[zoroastrismo/fundamentos/zaratustra|Zaratustra]]. La atribución religiosa de la enseñanza no implica que exista un emplazamiento natal históricamente confirmado ni una población diferenciada de seguidores del profeta al margen del zoroastrismo. [755, 756, 757]
 
+
+### Conservación del Avesta en las comunidades
+
+Los manuscritos iranios e indios de [[zoroastrismo/fundamentos/avesta|El Avesta]] y la continuidad de recitación en comunidades zoroastrianas documentan transmisión, no un censo. Las traducciones y los archivos digitales amplían el acceso a materiales cuya práctica no se distribuye de forma homogénea. [758, 759, 760, 761, 762]
+
 ## Fuentes
 
 - Conrad Hackett y colaboradores. [How the Global Religious Landscape Changed From 2010 to 2020](https://www.pewresearch.org/religion/2025/06/09/how-the-global-religious-landscape-changed-from-2010-to-2020/). Pew Research Center, 2025.
@@ -2603,3 +2612,9 @@ Las comunidades zoroastrianas de Irán, la India y sus diásporas reconocen la a
 755. [Encyclopaedia Iranica, Zoroastrianism i: Historical Review](https://www.iranicaonline.org/articles/zoroastrianism-i-historical-review/).
 756. [Encyclopaedia Iranica, Zoroastrianism ii: from the Arab Conquest to Modern Times](https://www.iranicaonline.org/articles/zoroastrianism-02-arab-conquest-to-modern/).
 757. [British Academy, Who are the Zoroastrians?](https://www.thebritishacademy.ac.uk/publishing/review/28/who-are-zoroastrians/).
+
+758. [Encyclopaedia Iranica, Avesta ii: Middle Persian Translations](https://www.iranicaonline.org/articles/avesta-02-middle-persian-translations/).
+759. [MUYA, About](https://muya.soas.ac.uk/about/).
+760. [Freie Universität Berlin, Avestan Digital Archive: sigla](https://ada.geschkult.fu-berlin.de/exist/apps/ada/pages/about/sigla.html).
+761. [Encyclopaedia Iranica, Purdāwud, Ebrāhim](https://www.iranicaonline.org/articles/purdawud-ebrahim/).
+762. [The British Academy, Who are the Zoroastrians?](https://www.thebritishacademy.ac.uk/publishing/review/28/who-are-zoroastrians/).
