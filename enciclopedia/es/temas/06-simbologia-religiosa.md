@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 14384
+palabras: 14456
 fuentes:
   - "https://academic.oup.com/book/50014/chapter-abstract/422709244"
   - "https://gretil.sub.uni-goettingen.de/gretil.htm"
@@ -741,6 +741,9 @@ fuentes:
   - "https://oracc.museum.upenn.edu/amgg/listofdeities/marduk/"
   - "https://oracc.museum.upenn.edu/amgg/listofdeities/nabu/"
   - "https://books.google.com/books?id=05LXAAAAMAAJ"
+  - "https://www.metmuseum.org/es/essays/uruk-the-first-city"
+  - "https://www.jstor.org/stable/10.5325/j.ctv18r6rfr"
+  - "https://oracc.museum.upenn.edu/amgg/listofdeities/tiamat/"
 ---
 
 # Simbología religiosa comparada
@@ -1806,6 +1809,11 @@ Las escrituras de [[zoroastrismo/fundamentos/avesta|El Avesta]] articulan palabr
 
 Las [[sumeria/fundamentos/dioses-mesopotamia|deidades mesopotámicas]] comparten símbolos generales de divinidad y poseen atributos documentados como la creciente de Sin, la cuña de Nabu, la pala de Marduk, la estrella y el león de Ishtar. Una imagen sin inscripción requiere interpretación contextual; no toda figura de aspecto híbrido representa a una deidad determinada. [779, 780, 781, 782, 783, 784]
 
+
+### Murallas, agua primordial y tablilla de los destinos
+
+Las murallas de Uruk enmarcan la búsqueda y el retorno de Gilgamesh. Las aguas de Tiamat y Apsu y la transferencia de la tablilla de los destinos a Marduk pertenecen a la representación de la formación de un orden cósmico. Estos motivos son funciones literarias concretas: su similitud con un relieve arqueológico no basta para identificar la escena ni la divinidad representadas. Véase [[babilonica/fundamentos/mitos-mesopotamicos|Mitos mesopotámicos: Gilgamesh y Enuma Elish]]. [785, 786, 787]
+
 ## Fuentes
 
 - The Metropolitan Museum of Art. [The Art of South and Southeast Asia: A Resource for Educators](https://resources.metmuseum.org/resources/metpublications/pdf/The_Art_of_South_and_Southeast_Asia_A_Resource_for_Educators.pdf). Apartados de iconografía budista.
@@ -2710,3 +2718,7 @@ Las [[sumeria/fundamentos/dioses-mesopotamia|deidades mesopotámicas]] comparten
 782. [ORACC, Marduk](https://oracc.museum.upenn.edu/amgg/listofdeities/marduk/).
 783. [ORACC, Nabu](https://oracc.museum.upenn.edu/amgg/listofdeities/nabu/).
 784. [Jeremy Black y Anthony Green, Gods, Demons and Symbols of Ancient Mesopotamia](https://books.google.com/books?id=05LXAAAAMAAJ).
+
+785. [Metropolitan Museum of Art, Uruk: The First City](https://www.metmuseum.org/es/essays/uruk-the-first-city).
+786. [W. G. Lambert, Babylonian Creation Myths (Eisenbrauns, 2013)](https://www.jstor.org/stable/10.5325/j.ctv18r6rfr).
+787. [ORACC, Tiamat](https://oracc.museum.upenn.edu/amgg/listofdeities/tiamat/).

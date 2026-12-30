@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 14720
+palabras: 14795
 fuentes:
   - "https://fid4sa-repository.ub.uni-heidelberg.de/110/1/VedicCanon_1997.pdf"
   - "https://ich.unesco.org/en/RL/vedic-chanting-00062"
@@ -944,6 +944,10 @@ fuentes:
   - "https://www.mathieu-colas.fr/michel/Classes/Divinites_du_Proche-Orient.pdf"
   - "https://www.mohrsiebeck.com/en/book/an-anum-and-related-lists-9783161613821/"
   - "https://books.google.com/books?id=05LXAAAAMAAJ"
+  - "https://www.ebl.lmu.de/corpus/L/1/4"
+  - "https://soas-repository.worktribe.com/output/446272/the-epic-of-gilgamesh-the-babylonian-epic-poem-and-other-texts-in-akkadian-and-sumerian"
+  - "https://artsandculture.google.com/asset/the-flood-tablet-relating-part-of-the-epic-of-gilgamesh/wQGL1dmyVmXRYA"
+  - "https://www.jstor.org/stable/10.5325/j.ctv18r6rfr"
 ---
 
 # Historia del estudio de las religiones
@@ -2020,6 +2024,11 @@ Los estudios de [[zoroastrismo/fundamentos/avesta|El Avesta]] integran manuscrit
 ### Estudio del panteón de Mesopotamia
 
 La investigación de los [[sumeria/fundamentos/dioses-mesopotamia|dioses mesopotámicos]] distingue nombres equivalentes, potencias locales posteriormente asimiladas, colectivos y personajes mitológicos. Las listas de escribas, el análisis histórico de la iconografía y los proyectos lexicográficos e históricos permiten documentar figuras menores sin inventar sus atributos o festividades. [986, 987, 988, 989, 990, 991]
+
+
+### La investigación de la literatura mítica cuneiforme
+
+El descubrimiento y lectura de la tablilla K.3375 del diluvio, conservada en el British Museum, fue un punto decisivo para la comparación de relatos del Próximo Oriente. Hoy la edición de los manuscritos de Gilgamesh y Enūma eliš se apoya en repertorios como eBL y en estudios filológicos como los de George y Lambert. Las semejanzas no demuestran por sí solas dependencias textuales directas. Véase [[babilonica/fundamentos/mitos-mesopotamicos|Mitos mesopotámicos: Gilgamesh y Enuma Elish]]. [992, 993, 994, 995]
 
 ## Fuentes
 
@@ -3150,3 +3159,8 @@ La investigación de los [[sumeria/fundamentos/dioses-mesopotamia|dioses mesopot
 989. [Michel Mathieu-Colas, Divinités du Proche-Orient ancien](https://www.mathieu-colas.fr/michel/Classes/Divinites_du_Proche-Orient.pdf).
 990. [An = Anum and Related Lists, Mohr Siebeck](https://www.mohrsiebeck.com/en/book/an-anum-and-related-lists-9783161613821/).
 991. [Jeremy Black y Anthony Green, Gods, Demons and Symbols of Ancient Mesopotamia](https://books.google.com/books?id=05LXAAAAMAAJ).
+
+992. [Electronic Babylonian Library (LMU), Poem of Gilgameš, edición digital y testimonios](https://www.ebl.lmu.de/corpus/L/1/4).
+993. [Andrew R. George, The Epic of Gilgamesh: The Babylonian Epic Poem and Other Texts in Akkadian and Sumerian, SOAS](https://soas-repository.worktribe.com/output/446272/the-epic-of-gilgamesh-the-babylonian-epic-poem-and-other-texts-in-akkadian-and-sumerian).
+994. [British Museum, The Flood Tablet, inventario K.3375, ficha en Google Arts & Culture](https://artsandculture.google.com/asset/the-flood-tablet-relating-part-of-the-epic-of-gilgamesh/wQGL1dmyVmXRYA).
+995. [W. G. Lambert, Babylonian Creation Myths (Eisenbrauns, 2013)](https://www.jstor.org/stable/10.5325/j.ctv18r6rfr).

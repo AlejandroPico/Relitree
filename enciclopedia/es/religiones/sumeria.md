@@ -7,3 +7,7 @@ Ciudades-templo consagradas a dioses como An, Enlil, Enki e Inanna; primera mito
 ## Fundamentos
 
 - [[sumeria/fundamentos/dioses-mesopotamia|Dioses de Mesopotamia]]
+
+## Estudios relacionados
+
+- [[babilonica/fundamentos/mitos-mesopotamicos|Mitos mesopotámicos: Gilgamesh y Enuma Elish]]

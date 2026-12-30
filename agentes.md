@@ -130,7 +130,9 @@ Antes de retomar una fase, consultar el reparto y las casillas de `enciclopedia/
 
 ### Punto de relevo
 
-**Relevo actual (1.8.180).** E48 cerrada (7/7), E49 cerrada (12/12), E50 cerrada (12/12), E51 cerrada (12/12), E52 cerrada (9/9). E53 iniciada (3/8). Siguiente: Mitos mesopotámicos: Gilgamesh y Enuma Elish (E53.4).
+**Relevo actual (1.8.181).** E48 cerrada (7/7), E49 cerrada (12/12), E50 cerrada (12/12), E51 cerrada (12/12), E52 cerrada (9/9). E53 iniciada (4/8). Siguiente: Dioses cananeos y fenicios (E53.5).
+
+Relitree 1.8.181. E53.4: Mitos mesopotámicos: Gilgamesh y Enuma Elish — estudio de Fundamentos de 7680 palabras de cuerpo, 22 figuras originales y 26 referencias numeradas. Análisis diferenciado de las doce tablillas de Gilgamesh (XI como cierre narrativo, XII como apéndice), las siete de Enuma Elish, tradiciones sumerias y acadias, cosmogonía, diluvio, realeza y Akitu. E53: 4/8.
 
 Relitree 1.8.180. E53.3: Dioses de Mesopotamia — estudio de Fundamentos de 6750 palabras de cuerpo, 14 figuras originales y 48 referencias numeradas. Reúne 108 perfiles individuales o de equivalencias históricas agrupadas, con dioses cosmogónicos, astrales, tutelares, del inframundo, la salud, el trabajo y cultos regionales; separa colectivos, nombres equivalentes, iconografía y límites documentales. E53: 3/8.
 

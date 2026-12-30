@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 14083
+palabras: 14143
 fuentes:
   - "https://www.pewresearch.org/religion/2025/06/09/hindu-population-change/"
   - "https://pluralism.org/hinduism"
@@ -731,6 +731,9 @@ fuentes:
   - "https://oracc.museum.upenn.edu/amgg/Listofdeities/NannaSuen/index.html"
   - "https://oracc.museum.upenn.edu/amgg/listofdeities/marduk/"
   - "https://oracc.museum.upenn.edu/amgg/listofdeities/nabu/"
+  - "https://www.ebl.lmu.de/corpus/L/1/4"
+  - "https://orias.berkeley.edu/epic-gilgamesh"
+  - "https://www.getty.edu/cona/CONAFullSubject.aspx?subid=700009476"
 ---
 
 # Mapa religioso actual: demografía y tendencias
@@ -1772,6 +1775,11 @@ Los manuscritos iranios e indios de [[zoroastrismo/fundamentos/avesta|El Avesta]
 
 Los [[sumeria/fundamentos/dioses-mesopotamia|cultos mesopotámicos]] se estudian en redes de centros como Uruk, Nippur, Eridu, Ur, Babilonia, Borsippa y Aššur, además de dominios regionales. Las listas de dioses y restos de templos no representan un censo de adherentes modernos ni permiten deducir una población histórica de fieles por deidad. [763, 764, 765, 766, 767, 768, 769, 770]
 
+
+### Recepción de Gilgamesh y Enuma Elish
+
+Las epopeyas de Gilgamesh y Marduk son tradiciones de la antigua Mesopotamia, no por sí mismas religiones actuales con cifras de seguidores verificadas. Su recepción contemporánea discurre a través de museos, ediciones académicas, enseñanza, literatura y posibles reinterpretaciones religiosas; estas deben distinguirse de una continuidad institucional demostrada del culto antiguo. Véase [[babilonica/fundamentos/mitos-mesopotamicos|Mitos mesopotámicos: Gilgamesh y Enuma Elish]]. [771, 772, 773]
+
 ## Fuentes
 
 - Conrad Hackett y colaboradores. [How the Global Religious Landscape Changed From 2010 to 2020](https://www.pewresearch.org/religion/2025/06/09/how-the-global-religious-landscape-changed-from-2010-to-2020/). Pew Research Center, 2025.
@@ -2640,3 +2648,7 @@ Los [[sumeria/fundamentos/dioses-mesopotamia|cultos mesopotámicos]] se estudian
 768. [ORACC, Nanna/Suen/Sin](https://oracc.museum.upenn.edu/amgg/Listofdeities/NannaSuen/index.html).
 769. [ORACC, Marduk](https://oracc.museum.upenn.edu/amgg/listofdeities/marduk/).
 770. [ORACC, Nabu](https://oracc.museum.upenn.edu/amgg/listofdeities/nabu/).
+
+771. [Electronic Babylonian Library (LMU), Poem of Gilgameš, edición digital y testimonios](https://www.ebl.lmu.de/corpus/L/1/4).
+772. [University of California, Berkeley, ORIAS: Epic of Gilgamesh](https://orias.berkeley.edu/epic-gilgamesh).
+773. [Getty Research Institute, The Flood Tablet, CONA](https://www.getty.edu/cona/CONAFullSubject.aspx?subid=700009476).

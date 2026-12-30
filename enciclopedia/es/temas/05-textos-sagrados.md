@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 15154
+palabras: 15229
 fuentes:
   - "https://obnb.uk/p16707532-the-rigveda-the-earliest-religious-poetry-of-india"
   - "https://fid4sa-repository.ub.uni-heidelberg.de/110/1/VedicCanon_1997.pdf"
@@ -804,6 +804,10 @@ fuentes:
   - "https://etcsl.orinst.ox.ac.uk/section4/tr4231.htm"
   - "https://etcsl.orinst.ox.ac.uk/section4/tr4141.htm"
   - "https://etcsl.orinst.ox.ac.uk/section4/tr4281.htm"
+  - "https://www.ebl.lmu.de/corpus/L/1/4"
+  - "https://soas-repository.worktribe.com/output/446272/the-epic-of-gilgamesh-the-babylonian-epic-poem-and-other-texts-in-akkadian-and-sumerian"
+  - "https://www.jstor.org/stable/10.5325/j.ctv18r6rfr"
+  - "https://www.ebl.lmu.de/corpus/"
 ---
 
 # Textos sagrados del mundo comparados
@@ -1905,6 +1909,11 @@ Las diecisiete composiciones agrupadas en cinco Gathas constituyen el núcleo de
 
 El estudio de los [[sumeria/fundamentos/dioses-mesopotamia|dioses mesopotámicos]] integra listas como An = Anum, testimonios literarios, dedicatorias, himnos y documentos de culto. Los poemas dedicados a Ninkasi, Nanshe y Nungal aportan testimonios específicos, que no permiten reconstruir el repertorio íntegro de fiestas y templos de cada entidad. [845, 846, 847, 848]
 
+
+### Gilgamesh y Enuma Elish: literatura cuneiforme y transmisión
+
+Las versiones acadias de Gilgamesh se relacionan con episodios sumerios y presentan una recensión estándar de once tablillas narrativas más la XII, una adaptación temática del mundo inferior. Enūma eliš consta de siete tablillas y fue utilizado en contextos rituales. Las ediciones modernas cotejan fragmentos y testigos divergentes; no son transcripciones de un ejemplar completo ni constituyen un canon uniforme de todas las religiones mesopotámicas. Véase [[babilonica/fundamentos/mitos-mesopotamicos|Mitos mesopotámicos: Gilgamesh y Enuma Elish]]. [849, 850, 851, 852]
+
 ## Fuentes
 
 - UNESCO. [Tradition of Vedic chanting](https://ich.unesco.org/en/RL/vedic-chanting-00062).
@@ -2876,3 +2885,8 @@ El estudio de los [[sumeria/fundamentos/dioses-mesopotamia|dioses mesopotámicos
 846. [ETCSL, A hymn to Ninkasi](https://etcsl.orinst.ox.ac.uk/section4/tr4231.htm).
 847. [ETCSL, A hymn to Nanshe](https://etcsl.orinst.ox.ac.uk/section4/tr4141.htm).
 848. [ETCSL, A hymn to Nungal](https://etcsl.orinst.ox.ac.uk/section4/tr4281.htm).
+
+849. [Electronic Babylonian Library (LMU), Poem of Gilgameš, edición digital y testimonios](https://www.ebl.lmu.de/corpus/L/1/4).
+850. [Andrew R. George, The Epic of Gilgamesh: The Babylonian Epic Poem and Other Texts in Akkadian and Sumerian, SOAS](https://soas-repository.worktribe.com/output/446272/the-epic-of-gilgamesh-the-babylonian-epic-poem-and-other-texts-in-akkadian-and-sumerian).
+851. [W. G. Lambert, Babylonian Creation Myths (Eisenbrauns, 2013)](https://www.jstor.org/stable/10.5325/j.ctv18r6rfr).
+852. [Electronic Babylonian Library, catálogo de literatura cuneiforme](https://www.ebl.lmu.de/corpus/).

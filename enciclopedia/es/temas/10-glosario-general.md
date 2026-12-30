@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 14422
+palabras: 14483
 fuentes:
   - "https://fid4sa-repository.ub.uni-heidelberg.de/110/1/VedicCanon_1997.pdf"
   - "https://vedicheritage.gov.in/introduction/"
@@ -886,6 +886,10 @@ fuentes:
   - "https://oracc.museum.upenn.edu/amgg/Listofdeities/Papsukkal/index.html"
   - "https://oracc.museum.upenn.edu/amgg/listofdeities/anunna/"
   - "https://oracc.museum.upenn.edu/amgg/listofdeities/igigi/index.html"
+  - "https://www.ebl.lmu.de/corpus/L/1/4"
+  - "https://www.jstor.org/stable/10.5325/j.ctv18r6rfr"
+  - "https://oracc.museum.upenn.edu/amgg/listofdeities/igigi/"
+  - "https://etcsl.orinst.ox.ac.uk/cgi-bin/etcsl.cgi?text=t.1.7.4"
 ---
 
 # Glosario general
@@ -2101,6 +2105,11 @@ En [[zhou|la religión Zhou]], Tian significa Cielo; Tianming, Mandato del Cielo
 
 En los [[sumeria/fundamentos/dioses-mesopotamia|dioses de Mesopotamia]], An = Anum designa una lista de equivalencias divinas; abzu, aguas dulces subterráneas; Anunna/Anunnaki e Igigi, colectivos de composición contextual; sukkal, cargo o función de mensajero y asistente; nombre teóforo, nombre que incorpora un elemento divino. [926, 927, 928, 929, 930, 931]
 
+
+### Recensión, cosmogonía, teogonía y diluvio
+
+Una recensión es una forma textual identificable dentro de la transmisión de una obra. Cosmogonía designa la formación del mundo; teogonía, los orígenes y relaciones de las generaciones divinas. Diluvio describe una inundación destructora de alcance mítico; se documenta con distintas funciones en las historias mesopotámicas de Ziusudra, Atrahasis y Utanapishtim. Véase [[babilonica/fundamentos/mitos-mesopotamicos|Mitos mesopotámicos: Gilgamesh y Enuma Elish]]. [932, 933, 934, 935]
+
 ## Fuentes
 
 - Relitree. [Guía para agentes y colaboradores](https://github.com/AlejandroPico/Relitree/blob/main/agentes.md).
@@ -3165,3 +3174,8 @@ En los [[sumeria/fundamentos/dioses-mesopotamia|dioses de Mesopotamia]], An = An
 929. [ORACC, Papsukkal](https://oracc.museum.upenn.edu/amgg/Listofdeities/Papsukkal/index.html).
 930. [ORACC, Anunna](https://oracc.museum.upenn.edu/amgg/listofdeities/anunna/).
 931. [ORACC, Igigi](https://oracc.museum.upenn.edu/amgg/listofdeities/igigi/index.html).
+
+932. [Electronic Babylonian Library (LMU), Poem of Gilgameš, edición digital y testimonios](https://www.ebl.lmu.de/corpus/L/1/4).
+933. [W. G. Lambert, Babylonian Creation Myths (Eisenbrauns, 2013)](https://www.jstor.org/stable/10.5325/j.ctv18r6rfr).
+934. [ORACC, Igigi y Atrahasis](https://oracc.museum.upenn.edu/amgg/listofdeities/igigi/).
+935. [ETCSL (Oxford), The Flood Story](https://etcsl.orinst.ox.ac.uk/cgi-bin/etcsl.cgi?text=t.1.7.4).

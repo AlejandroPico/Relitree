@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 13806
+palabras: 13882
 fuentes:
   - "https://books.google.com/books?vid=ISBN0521438780"
   - "https://academic.oup.com/book/36659"
@@ -652,6 +652,8 @@ fuentes:
   - "https://oracc.museum.upenn.edu/amgg/"
   - "https://www.metmuseum.org/es/essays/mesopotamian-deities"
   - "https://oracc.museum.upenn.edu/amgg/listofdeities/marduk/"
+  - "https://oracc.museum.upenn.edu/amgg/listofdeities/tiamat/"
+  - "https://oracc.museum.upenn.edu/amgg/listofdeities/nabu/"
 ---
 
 # Calendarios y festividades del mundo
@@ -1723,6 +1725,11 @@ Las plegarias del [[zoroastrismo/fundamentos/avesta|Khordeh Avesta]], los Gāhs 
 
 Las celebraciones de los [[sumeria/fundamentos/dioses-mesopotamia|dioses de Mesopotamia]] se organizaron en calendarios urbanos y políticos diferentes. El Akitu babilónico se vincula a Marduk, pero no permite suponer fechas o festividades idénticas para cada figura menor del repertorio. La documentación de templos y ofrendas define el alcance del conocimiento. [694, 695, 696]
 
+
+### Enuma Elish y la fiesta babilónica de Akitu
+
+La recitación de Enūma eliš durante el cuarto día de Akitu en Babilonia asocia el tiempo fundacional del poema con la renovación ritual del orden; la existencia de una escenificación estricta de su combate continúa siendo discutida. Nabu interviene en la fijación de destinos relacionada con el undécimo día. No cabe proyectar sin pruebas el mismo programa ceremonial sobre toda Mesopotamia ni sobre todos sus periodos. Véase [[babilonica/fundamentos/mitos-mesopotamicos|Mitos mesopotámicos: Gilgamesh y Enuma Elish]]. [697, 698]
+
 ## Fuentes
 
 - U.S. Naval Observatory. [Introduction to Calendars](https://aa.usno.navy.mil/faq/calendars).
@@ -2522,3 +2529,6 @@ Las celebraciones de los [[sumeria/fundamentos/dioses-mesopotamia|dioses de Meso
 694. [ORACC, Ancient Mesopotamian Gods and Goddesses](https://oracc.museum.upenn.edu/amgg/).
 695. [Metropolitan Museum of Art, Mesopotamian Deities](https://www.metmuseum.org/es/essays/mesopotamian-deities).
 696. [ORACC, Marduk](https://oracc.museum.upenn.edu/amgg/listofdeities/marduk/).
+
+697. [ORACC, Tiamat](https://oracc.museum.upenn.edu/amgg/listofdeities/tiamat/).
+698. [ORACC, Nabu](https://oracc.museum.upenn.edu/amgg/listofdeities/nabu/).

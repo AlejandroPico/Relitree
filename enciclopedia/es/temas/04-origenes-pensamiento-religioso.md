@@ -1,7 +1,7 @@
 ---
 estado: completo
 fase: E01
-palabras: 6867
+palabras: 6947
 ficha_resumen: {"Objeto": "Evidencias arqueológicas anteriores a los testimonios escritos", "Casos": "África meridional, Asia occidental, meridional, oriental y sudoriental; Europa", "Método": "Contexto, datación e interpretación"}
 fuentes:
   - "https://humanorigins.si.edu/evidence/behavior/burial"
@@ -91,6 +91,8 @@ fuentes:
   - "https://www.eisenbrauns.org/books/titles/978-1-57506-837-4.html"
   - "https://www.mohrsiebeck.com/en/book/an-anum-and-related-lists-9783161613821/"
   - "https://oracc.museum.upenn.edu/amgg/Technicalterms/"
+  - "https://www.ebl.lmu.de/corpus/L/1/4"
+  - "https://www.jstor.org/stable/10.5325/j.ctv18r6rfr"
 ---
 
 # Los orígenes del pensamiento religioso en la prehistoria
@@ -402,6 +404,11 @@ La [[zhou|religión Zhou]] reúne tradiciones de culto ancestral, ceremonial, co
 
 [[sumeria/fundamentos/dioses-mesopotamia|Dioses de Mesopotamia]] distingue los cultos de ciudades sumerias, acadias, babilónicas y asirias, las deidades incorporadas de otras regiones y las sucesivas equivalencias entre figuras. No existe un panteón único de idéntica composición durante tres milenios; las listas antiguas como An = Anum manifiestan los criterios de organización de los escribas. [138, 139, 140, 141]
 
+
+### Mortalidad y orden cósmico en Mesopotamia
+
+La Epopeya de Gilgamesh explora los límites de la condición humana mediante la muerte de Enkidu y el regreso del héroe a Uruk; Enūma eliš vincula la articulación del cosmos con el reconocimiento de la supremacía de Marduk, la creación humana y la ciudad de Babilonia. Son composiciones distintas: una tradición heroica transmitida y revisada durante siglos y un poema cosmogónico que reelabora materiales divinos para justificar una nueva jerarquía. Véase [[babilonica/fundamentos/mitos-mesopotamicos|Mitos mesopotámicos: Gilgamesh y Enuma Elish]]. [142, 143]
+
 ## Fuentes
 
 1. Smithsonian Institution, Human Origins Program. [Burial](https://humanorigins.si.edu/evidence/behavior/burial).
@@ -580,3 +587,6 @@ La [[zhou|religión Zhou]] reúne tradiciones de culto ancestral, ceremonial, co
 139. [Douglas Frayne y Johanna Stuckey, A Handbook of Gods and Goddesses of the Ancient Near East](https://www.eisenbrauns.org/books/titles/978-1-57506-837-4.html).
 140. [An = Anum and Related Lists, Mohr Siebeck](https://www.mohrsiebeck.com/en/book/an-anum-and-related-lists-9783161613821/).
 141. [ORACC, Technical terms](https://oracc.museum.upenn.edu/amgg/Technicalterms/).
+
+142. [Electronic Babylonian Library (LMU), Poem of Gilgameš, edición digital y testimonios](https://www.ebl.lmu.de/corpus/L/1/4).
+143. [W. G. Lambert, Babylonian Creation Myths (Eisenbrauns, 2013)](https://www.jstor.org/stable/10.5325/j.ctv18r6rfr).

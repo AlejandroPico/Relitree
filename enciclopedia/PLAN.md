@@ -1189,6 +1189,8 @@ Las primeras entregas cubren los movimientos judíos modernos. Los Saduceos se s
 
 ## Fase E53 · Irán y Oriente Próximo antiguo · Fundamentos
 
+**Entrega 53.4.** Relitree 1.8.181. E53.4: Mitos mesopotámicos: Gilgamesh y Enuma Elish — estudio de Fundamentos de 7680 palabras de cuerpo, 22 figuras originales y 26 referencias numeradas. Análisis diferenciado de las doce tablillas de Gilgamesh (XI como cierre narrativo, XII como apéndice), las siete de Enuma Elish, tradiciones sumerias y acadias, cosmogonía, diluvio, realeza y Akitu. E53: 4/8.
+
 **Entrega 53.3.** Relitree 1.8.180. E53.3: Dioses de Mesopotamia — estudio de Fundamentos de 6750 palabras de cuerpo, 14 figuras originales y 48 referencias numeradas. Reúne 108 perfiles individuales o de equivalencias históricas agrupadas, con dioses cosmogónicos, astrales, tutelares, del inframundo, la salud, el trabajo y cultos regionales; separa colectivos, nombres equivalentes, iconografía y límites documentales. E53: 3/8.
 
 **Entrega 53.2.** Relitree 1.8.179. E53.2: El Avesta — estudio de Fundamentos de 5156 palabras de cuerpo, 25 figuras originales y 22 referencias numeradas. Desarrolla la formación oral y escrita, los nasks, familias manuscritas, Yasna, Visperad, Vendidad, los 21 Yashts, Khordeh Avesta, traducciones y proyectos filológicos; amplía siete dosieres transversales. E53: 2/8.
@@ -1198,7 +1200,7 @@ Las primeras entregas cubren los movimientos judíos modernos. Los Saduceos se s
 - [x] [Zaratustra](es/religiones/zoroastrismo/fundamentos/zaratustra.md) — 5280 palabras de cuerpo, 22 figuras y 21 fuentes.
 - [x] [El Avesta](es/religiones/zoroastrismo/fundamentos/avesta.md) — 5156 palabras de cuerpo, 25 figuras y 22 fuentes.
 - [x] [Dioses de Mesopotamia](es/religiones/sumeria/fundamentos/dioses-mesopotamia.md) — 6750 palabras de cuerpo, 14 figuras y 48 fuentes.
-- Mitos mesopotámicos: Gilgamesh y Enuma Elish
+- [x] [Mitos mesopotámicos: Gilgamesh y Enuma Elish](es/religiones/babilonica/fundamentos/mitos-mesopotamicos.md) — 7680 palabras de cuerpo, 22 figuras y 26 fuentes.
 - Dioses cananeos y fenicios
 - Religiones del Imperio hitita
 - El maniqueísmo y Mani
