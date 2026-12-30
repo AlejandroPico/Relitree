@@ -1,7 +1,7 @@
 ---
 estado: completo
 fase: E01
-palabras: 5813
+palabras: 5899
 ficha_resumen: {"Objeto": "Historia y usos de la categoría de religión", "Enfoques": "Definiciones sustantivas, funcionales e históricas", "Lectura de datos": "Afiliación, práctica y creencias"}
 fuentes:
   - "https://plato.stanford.edu/entries/concept-religion/"
@@ -33,6 +33,10 @@ fuentes:
   - "https://www.journals.uchicago.edu/doi/10.1086/673880"
   - "https://www.cambridge.org/core/books/abs/quaternary-of-the-levant/natufian-culture/6F12693C5C41F0807986481C45691351"
   - "https://www.sciencedirect.com/science/article/pii/S235222672500008X"
+  - "https://isac.uchicago.edu/publications/beyond-ubaid-late-prehistoric-societies-middle-east"
+  - "https://oracc.museum.upenn.edu/amgg/"
+  - "https://www.iranicaonline.org/articles/elam-vi/"
+  - "https://www.metmuseum.org/essays/the-akkadian-period-ca-2350-2150-b-c"
 ---
 
 # Qué es una religión: definiciones y debates
@@ -243,6 +247,10 @@ Por contraste, los [[levante-paleo|contextos funerarios paleolíticos del Levant
 
 La comparación de ambas clases de nodo exige ajustar las preguntas a las fuentes: se pueden estudiar calendarios y textos yarsanes, mientras que para el Neolítico se investigan contextos de deposición, estacionalidad de ocupaciones y formas visuales. La inclusión de todos ellos en el árbol sirve como marco comparativo, no como prueba de continuidad doctrinal ni como escala de desarrollo cognitivo.
 
+### Cultos urbanos y horizontes arqueológicos
+
+[[ubaid|Ubaid y Uruk]] son categorías arqueológicas: compartir un tipo de cerámica o una planta arquitectónica no prueba pertenencia a una misma religión. En cambio, la documentación escrita de [[sumeria|Sumer]], [[elamita|Elam]] y [[acadia|Agade]] identifica nombres divinos, dedicaciones y cargos. Incluso en estos últimos casos, los centros locales y las lenguas de la documentación se superponen sin constituir confesiones de límites fijos. Una definición operativa de religión debe adaptarse a esa desigualdad de testimonios y evitar convertir el vínculo político con un imperio en una identidad religiosa uniforme. [30,31,32,33]
+
 ## Fuentes
 
 1. Kevin Schilbrack. [The Concept of Religion](https://plato.stanford.edu/entries/concept-religion/). Stanford Encyclopedia of Philosophy.
@@ -276,3 +284,7 @@ La comparación de ambas clases de nodo exige ajustar las preguntas a las fuente
 27. [Hovers, Erella. On Variability and Complexity: Lessons from the Levantine Middle Paleolithic Record](https://www.journals.uchicago.edu/doi/10.1086/673880).
 28. [Grosman y Munro. The Natufian Culture: The Harbinger of Food-Producing Societies, Quaternary of the Levant (2017)](https://www.cambridge.org/core/books/abs/quaternary-of-the-levant/natufian-culture/6F12693C5C41F0807986481C45691351).
 29. [Haddow. Bodies in buildings: Human remains and the life histories of houses at Neolithic Çatalhöyük (2025)](https://www.sciencedirect.com/science/article/pii/S235222672500008X).
+30. [Robert A. Carter y Graham Philip (eds.), Beyond the Ubaid: Transformation and Integration in the Late Prehistoric Societies of the Middle East, ISAC, 2010](https://isac.uchicago.edu/publications/beyond-ubaid-late-prehistoric-societies-middle-east).
+31. [ORACC, Ancient Mesopotamian Gods and Goddesses: repertorio filológico](https://oracc.museum.upenn.edu/amgg/).
+32. [François Vallat, Elam VI. Elamite Religion, Encyclopaedia Iranica](https://www.iranicaonline.org/articles/elam-vi/).
+33. [Metropolitan Museum of Art, The Akkadian Period (ca. 2350–2150 B.C.)](https://www.metmuseum.org/essays/the-akkadian-period-ca-2350-2150-b-c).

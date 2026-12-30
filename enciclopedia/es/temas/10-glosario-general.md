@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 14407
+palabras: 14495
 fuentes:
   - "https://fid4sa-repository.ub.uni-heidelberg.de/110/1/VedicCanon_1997.pdf"
   - "https://vedicheritage.gov.in/introduction/"
@@ -934,6 +934,9 @@ fuentes:
   - "https://pubmed.ncbi.nlm.nih.gov/40570118/"
   - "https://www.cambridge.org/core/journals/evolutionary-human-sciences/article/exploring-matrilocality-in-history-insights-from-ancient-dna/0BB706D43BA41891626D6C02A96FC66D"
   - "https://www.tandfonline.com/doi/abs/10.2752/089279307X245455"
+  - "https://www.metmuseum.org/essays/uruk-the-first-city"
+  - "https://www.metmuseum.org/es/essays/the-origins-of-writing"
+  - "https://www.iranicaonline.org/articles/ziggurat/"
 ---
 
 # Glosario general
@@ -2196,6 +2199,10 @@ Una recensión es una forma textual identificable dentro de la transmisión de u
 
 **Natufiense.** Cultura arqueológica del Epipaleolítico levantino. **PPNA y PPNB.** Neolítico precerámico A y B, categorías cronológicas y materiales de aplicación regional. **Bucráneo.** Representación o instalación de cabeza bovina, a menudo con cuernos; no identifica automáticamente a un dios toro. **Casa con historia.** En el estudio de [[anat-neo|Çatalhöyük]], edificio o secuencia con memoria material acumulada. **Matrilinealidad.** Pertenencia o descendencia preferentemente por vía materna, diferente de matrilocalidad residencial y de matriarcado político. [974, 975, 976, 977, 978, 979]
 
+### Términos para la Mesopotamia antigua y Elam
+
+**Horizonte arqueológico:** conjunto de materiales y prácticas identificables sin que ello pruebe una identidad religiosa. **Zigurat:** plataforma monumental escalonada asociada a complejos de culto mesopotámicos y elamitas; no una pirámide funeraria. **Nombre teóforo:** nombre personal que incorpora un elemento divino. **Sello cilíndrico:** objeto que produce una impronta continua al rodar sobre arcilla blanda. **Determinativo divino:** recurso gráfico que clasifica nombres divinos sin que deba leerse siempre fonéticamente. **Culto local:** práctica vinculada a un lugar o comunidad, compatible con otras devociones. Véanse [[ubaid|Ubaid y Uruk]], [[sumeria|Sumeria]], [[elamita|Elam]] y [[acadia|Acadia]]. [926,980,981,982]
+
 ## Fuentes
 
 - Relitree. [Guía para agentes y colaboradores](https://github.com/AlejandroPico/Relitree/blob/main/agentes.md).
@@ -3312,3 +3319,6 @@ Una recensión es una forma textual identificable dentro de la transmisión de u
 977. [Yüncü et al. Female lineages and changing kinship patterns in Neolithic Çatalhöyük, Science (2025)](https://pubmed.ncbi.nlm.nih.gov/40570118/).
 978. [Exploring matrilocality in history: insights from ancient DNA, Evolutionary Human Sciences](https://www.cambridge.org/core/journals/evolutionary-human-sciences/article/exploring-matrilocality-in-history-insights-from-ancient-dna/0BB706D43BA41891626D6C02A96FC66D).
 979. [Anthrozoös. Estudio de instalaciones animales y bucráneos en Çatalhöyük](https://www.tandfonline.com/doi/abs/10.2752/089279307X245455).
+980. [Metropolitan Museum of Art, Uruk: The First City](https://www.metmuseum.org/essays/uruk-the-first-city).
+981. [Metropolitan Museum of Art, The Origins of Writing](https://www.metmuseum.org/es/essays/the-origins-of-writing).
+982. [Encyclopaedia Iranica, Ziggurat](https://www.iranicaonline.org/articles/ziggurat/).

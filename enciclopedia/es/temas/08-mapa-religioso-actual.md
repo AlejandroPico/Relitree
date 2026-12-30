@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 14206
+palabras: 14267
 fuentes:
   - "https://www.pewresearch.org/religion/2025/06/09/hindu-population-change/"
   - "https://pluralism.org/hinduism"
@@ -756,6 +756,9 @@ fuentes:
   - "https://minorityrights.org/communities/kakai/"
   - "https://coi.euaa.europa.eu/administration/easo/PLib/2024_10_EUAA_COI_Query_Response_Q72_Iran_Human_Rights_Situation.pdf"
   - "https://www.dfat.gov.au/sites/default/files/country-information-report-iran.pdf"
+  - "https://isac.uchicago.edu/publications/beyond-ubaid-late-prehistoric-societies-middle-east"
+  - "https://www.iranicaonline.org/articles/elam-i/"
+  - "https://www.metmuseum.org/essays/the-akkadian-period-ca-2350-2150-b-c"
 ---
 
 # Mapa religioso actual: demografía y tendencias
@@ -1832,6 +1835,10 @@ La demografía del [[yarsanismo]] requiere separar ámbito mundial, estimaciones
 
 No se asignan seguidores a las categorías [[levante-paleo|Paleolítico levantino]], [[natuf|Natufiense y Neolítico precerámico]] o [[anat-neo|Neolítico de Anatolia]]. La población estimada de un asentamiento antiguo, con incertidumbres de duración y densidad, no demuestra el número de miembros de una confesión ni puede compararse con un censo religioso contemporáneo.
 
+### Religiones históricas y límites de la cuantificación
+
+Los nodos [[ubaid|Ubaid y Uruk]], [[sumeria|Sumeria]], [[elamita|Elam]] y [[acadia|Acadia]] representan tradiciones históricas y arqueológicas, no categorías censales contemporáneas. El número de habitantes de una ciudad antigua no es una cifra de fieles a una religión exclusiva: los objetos y textos reflejan cultos locales y relaciones que pueden coexistir. Tampoco una recuperación contemporánea de símbolos antiguos implica una continuidad comunitaria demográfica demostrada. [796,797,798]
+
 ## Fuentes
 
 - Conrad Hackett y colaboradores. [How the Global Religious Landscape Changed From 2010 to 2020](https://www.pewresearch.org/religion/2025/06/09/how-the-global-religious-landscape-changed-from-2010-to-2020/). Pew Research Center, 2025.
@@ -2729,3 +2736,6 @@ No se asignan seguidores a las categorías [[levante-paleo|Paleolítico levantin
 793. [Minority Rights Group. Kaka'i: Iraq](https://minorityrights.org/communities/kakai/).
 794. [EUAA. Iran: Human Rights Situation, COI Query Response (2024)](https://coi.euaa.europa.eu/administration/easo/PLib/2024_10_EUAA_COI_Query_Response_Q72_Iran_Human_Rights_Situation.pdf).
 795. [Australian DFAT. Country Information Report: Iran](https://www.dfat.gov.au/sites/default/files/country-information-report-iran.pdf).
+796. [Robert A. Carter y Graham Philip (eds.), Beyond the Ubaid: Transformation and Integration in the Late Prehistoric Societies of the Middle East, ISAC, 2010](https://isac.uchicago.edu/publications/beyond-ubaid-late-prehistoric-societies-middle-east).
+797. [Encyclopaedia Iranica, Elam I. The History of Elam](https://www.iranicaonline.org/articles/elam-i/).
+798. [Metropolitan Museum of Art, The Akkadian Period (ca. 2350–2150 B.C.)](https://www.metmuseum.org/essays/the-akkadian-period-ca-2350-2150-b-c).

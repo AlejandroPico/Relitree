@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 15174
+palabras: 15262
 fuentes:
   - "https://obnb.uk/p16707532-the-rigveda-the-earliest-religious-poetry-of-india"
   - "https://fid4sa-repository.ub.uni-heidelberg.de/110/1/VedicCanon_1997.pdf"
@@ -835,6 +835,11 @@ fuentes:
   - "https://www.catalhoyuk.com/sites/default/files/Catalhoyuk-Guidebook-ENGLISH.pdf?t=1"
   - "https://www.cambridge.org/core/journals/cambridge-archaeological-journal/article/abs/figured-lifeworlds-and-depositional-practices-at-catalhoyuk/2DA9E1CD4C7FC8A37BD7934C3D6A25F2"
   - "https://www.openaccess.hacettepe.edu.tr/items/0d009a67-599d-4580-ad12-918e84d5be07"
+  - "https://www.themorgan.org/exhibitions/online/she-who-wrote/disk-enheduanna"
+  - "https://oracc.museum.upenn.edu/etcsri/Q000835/"
+  - "https://www.themorgan.org/exhibitions/online/she-who-wrote/tablet-exaltation-inanna"
+  - "https://etcsl.orinst.ox.ac.uk/"
+  - "https://www.iranicaonline.org/articles/elam-vi/"
 ---
 
 # Textos sagrados del mundo comparados
@@ -1973,6 +1978,10 @@ En el [[yarsanismo]], los kalāms constituyen composiciones cuyo aprendizaje, tr
 
 El [[levante-paleo|Paleolítico del Levante]], el [[natuf|Natufiense]] y el [[anat-neo|Neolítico anatolio]] no han dejado escrituras que identifiquen los nombres o doctrinas de sus entidades sobrenaturales. Las pinturas y motivos geométricos requieren análisis de soporte, técnica, composición y contexto; no se pueden leer como si fueran un texto traducible. El contraste con los kalāms demuestra cómo el tipo de transmisión recuperable limita el alcance de la historia de una tradición. [877, 878, 879]
 
+### Inscripciones, literatura y transmisión en Oriente Próximo
+
+El disco de [[acadia|Enheduanna]] es un testimonio contemporáneo de su posición como sacerdotisa en Ur; los manuscritos conservados de los himnos que se le atribuyen son en su mayoría posteriores. La diferencia entre la fecha de copia y la de composición importa también para los relatos sumerios sobre reyes y dioses. En [[elamita|Elam]] las inscripciones conservadas, entre ellas las funerarias, no proporcionan un corpus mitológico comparable en extensión. No toda tablilla administrativa es un texto sagrado ni toda narración transmitida por una escuela forma parte de un canon. [880,881,882,883,884]
+
 ## Fuentes
 
 - UNESCO. [Tradition of Vedic chanting](https://ich.unesco.org/en/RL/vedic-chanting-00062).
@@ -2979,3 +2988,8 @@ El [[levante-paleo|Paleolítico del Levante]], el [[natuf|Natufiense]] y el [[an
 877. [Çatalhöyük Research Project. Site Guide Book](https://www.catalhoyuk.com/sites/default/files/Catalhoyuk-Guidebook-ENGLISH.pdf?t=1).
 878. [Meskell, Nakamura, King y Farid. Figured Lifeworlds and Depositional Practices at Çatalhöyük, Cambridge Archaeological Journal (2008)](https://www.cambridge.org/core/journals/cambridge-archaeological-journal/article/abs/figured-lifeworlds-and-depositional-practices-at-catalhoyuk/2DA9E1CD4C7FC8A37BD7934C3D6A25F2).
 879. [Schmitt et al. Identifying the Volcanic Eruption Depicted in a Neolithic Painting at Çatalhöyük, Central Anatolia, Turkey (2014)](https://www.openaccess.hacettepe.edu.tr/items/0d009a67-599d-4580-ad12-918e84d5be07).
+880. [Morgan Library & Museum, Disk of Enheduanna](https://www.themorgan.org/exhibitions/online/she-who-wrote/disk-enheduanna).
+881. [ORACC, Electronic Text Corpus of Sumerian Royal Inscriptions, Q000835: inscripción del disco](https://oracc.museum.upenn.edu/etcsri/Q000835/).
+882. [Morgan Library & Museum, Tablet of the Exaltation of Inanna](https://www.themorgan.org/exhibitions/online/she-who-wrote/tablet-exaltation-inanna).
+883. [Electronic Text Corpus of Sumerian Literature, University of Oxford: corpus de composiciones y traducciones](https://etcsl.orinst.ox.ac.uk/).
+884. [François Vallat, Elam VI. Elamite Religion, Encyclopaedia Iranica](https://www.iranicaonline.org/articles/elam-vi/).

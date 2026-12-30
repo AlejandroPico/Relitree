@@ -1,7 +1,7 @@
 ---
 estado: completo
 fase: E01
-palabras: 7368
+palabras: 7442
 ficha_resumen: {"Objeto": "Evidencias arqueológicas anteriores a los testimonios escritos", "Casos": "África meridional, Asia occidental, meridional, oriental y sudoriental; Europa", "Método": "Contexto, datación e interpretación"}
 fuentes:
   - "https://humanorigins.si.edu/evidence/behavior/burial"
@@ -119,6 +119,10 @@ fuentes:
   - "https://www.sciencedirect.com/science/article/pii/S235222672500008X"
   - "https://pmc.ncbi.nlm.nih.gov/articles/PMC8210650/"
   - "https://pubmed.ncbi.nlm.nih.gov/40570118/"
+  - "https://isac.uchicago.edu/publications/beyond-ubaid-late-prehistoric-societies-middle-east"
+  - "https://www.metmuseum.org/essays/uruk-the-first-city"
+  - "https://www.metmuseum.org/es/essays/the-origins-of-writing"
+  - "https://etcsl.orinst.ox.ac.uk/"
 ---
 
 # Los orígenes del pensamiento religioso en la prehistoria
@@ -463,6 +467,10 @@ La documentación del [[natuf|Natufiense]] amplía la comparación mediante ceme
 
 En [[anat-neo|Çatalhöyük]], la incorporación de numerosos individuos a los suelos de casas en uso permite investigar vínculos entre muertos, renovaciones y memoria arquitectónica. Los resultados paleogenómicos recientes indican cambios a lo largo del tiempo y una importancia especial de vínculos maternos; no establecen que todos los residentes de cada casa fueran parientes ni que existiera un culto matriarcal. [168, 169, 170]
 
+### De la arquitectura ceremonial al registro escrito
+
+La secuencia de edificios de Eridu, la arquitectura monumental de Uruk y las ofrendas e imágenes del cuarto milenio aportan una perspectiva material sobre la formación urbana. Los edificios tripartitos también aparecen en contextos domésticos: su carácter ritual no se deduce únicamente de la planta. Las primeras tablillas protocuneiformes conservan sobre todo información administrativa y léxica, mientras las composiciones literarias posteriores permiten observar ideas religiosas por escrito. Véase [[ubaid|Ubaid y Uruk]] y [[sumeria|Religión sumeria]]. [171,172,173,174]
+
 ## Fuentes
 
 1. Smithsonian Institution, Human Origins Program. [Burial](https://humanorigins.si.edu/evidence/behavior/burial).
@@ -674,3 +682,7 @@ En [[anat-neo|Çatalhöyük]], la incorporación de numerosos individuos a los s
 168. [Haddow. Bodies in buildings: Human remains and the life histories of houses at Neolithic Çatalhöyük (2025)](https://www.sciencedirect.com/science/article/pii/S235222672500008X).
 169. [Yaka et al. Variable kinship patterns in Neolithic Anatolia revealed by ancient genomes, Current Biology (2021)](https://pmc.ncbi.nlm.nih.gov/articles/PMC8210650/).
 170. [Yüncü et al. Female lineages and changing kinship patterns in Neolithic Çatalhöyük, Science (2025)](https://pubmed.ncbi.nlm.nih.gov/40570118/).
+171. [Robert A. Carter y Graham Philip (eds.), Beyond the Ubaid: Transformation and Integration in the Late Prehistoric Societies of the Middle East, ISAC, 2010](https://isac.uchicago.edu/publications/beyond-ubaid-late-prehistoric-societies-middle-east).
+172. [Metropolitan Museum of Art, Uruk: The First City](https://www.metmuseum.org/essays/uruk-the-first-city).
+173. [Metropolitan Museum of Art, The Origins of Writing](https://www.metmuseum.org/es/essays/the-origins-of-writing).
+174. [Electronic Text Corpus of Sumerian Literature, University of Oxford: corpus de composiciones y traducciones](https://etcsl.orinst.ox.ac.uk/).

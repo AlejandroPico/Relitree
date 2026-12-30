@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 14785
+palabras: 14867
 fuentes:
   - "https://fid4sa-repository.ub.uni-heidelberg.de/110/1/VedicCanon_1997.pdf"
   - "https://ich.unesco.org/en/RL/vedic-chanting-00062"
@@ -983,6 +983,10 @@ fuentes:
   - "https://www.cambridge.org/core/journals/cambridge-archaeological-journal/article/abs/figured-lifeworlds-and-depositional-practices-at-catalhoyuk/2DA9E1CD4C7FC8A37BD7934C3D6A25F2"
   - "https://pubmed.ncbi.nlm.nih.gov/40570118/"
   - "https://www.catalhoyuk.com/node/736"
+  - "https://www.metmuseum.org/es/essays/the-origins-of-writing"
+  - "https://unora.unior.it/retrieve/c9aab82f-58c7-4351-8e3c-204708d88cb4/basello2023introduction-elamite.pdf"
+  - "https://ashmolean.org/sumerian-king-list"
+  - "https://cdli.earth/inscriptions/2194716"
 ---
 
 # Historia del estudio de las religiones
@@ -2098,6 +2102,10 @@ En Tinshemet la investigación publicada en 2025 y el análisis microestratigrá
 El programa del Instituto Arqueológico Alemán ha revisado la interpretación de Göbekli Tepe como santuario apartado de los lugares de habitación, al reconocer un asentamiento con un componente ritual especialmente destacado. No se abandona el estudio de los edificios monumentales, sino la explicación exclusiva de todo el conjunto como templo. [1024, 1025, 1026]
 
 En [[anat-neo|Çatalhöyük]], los estudios de depósitos de figurillas han cuestionado la inferencia de un culto único a la diosa madre. Los análisis de ADN antiguo de 2025 han aportado nueva información acerca de relaciones maternas y prácticas de deposición. Estos resultados no equivalen a una confirmación iconográfica ni política de un matriarcado. La revisión de hipótesis es una parte constitutiva de la investigación, no una pérdida del valor de los yacimientos. [1027, 1028, 1029]
+
+### La escritura descifrada y la crítica de las cronologías
+
+Los textos tempranos de Uruk, las inscripciones elamitas y el repertorio bilingüe mesopotámico exigen métodos diferentes de lectura y datación. La escritura protoelamita no debe confundirse con el elamita lineal ni este con la escritura cuneiforme elamita. La Lista Real Sumeria conserva una interpretación del gobierno de las ciudades que incluye reinados de escala legendaria. El relato literario posterior acerca de Naram-Sin no sustituye a sus inscripciones de época acadia. La comparación crítica entre tipos de fuentes permite reconocer continuidad y reelaboración. [1030,1031,1032,1033]
 
 ## Fuentes
 
@@ -3270,3 +3278,7 @@ En [[anat-neo|Çatalhöyük]], los estudios de depósitos de figurillas han cues
 1027. [Meskell, Nakamura, King y Farid. Figured Lifeworlds and Depositional Practices at Çatalhöyük, Cambridge Archaeological Journal (2008)](https://www.cambridge.org/core/journals/cambridge-archaeological-journal/article/abs/figured-lifeworlds-and-depositional-practices-at-catalhoyuk/2DA9E1CD4C7FC8A37BD7934C3D6A25F2).
 1028. [Yüncü et al. Female lineages and changing kinship patterns in Neolithic Çatalhöyük, Science (2025)](https://pubmed.ncbi.nlm.nih.gov/40570118/).
 1029. [Çatalhöyük Research Project. Was there a belief in the Mother Goddess at Çatalhöyük?](https://www.catalhoyuk.com/node/736).
+1030. [Metropolitan Museum of Art, The Origins of Writing](https://www.metmuseum.org/es/essays/the-origins-of-writing).
+1031. [Gian Pietro Basello, Introduction to Elamite, 2023](https://unora.unior.it/retrieve/c9aab82f-58c7-4351-8e3c-204708d88cb4/basello2023introduction-elamite.pdf).
+1032. [Ashmolean Museum, Sumerian King List](https://ashmolean.org/sumerian-king-list).
+1033. [Cuneiform Digital Library Initiative, inscripción de Bassetki](https://cdli.earth/inscriptions/2194716).

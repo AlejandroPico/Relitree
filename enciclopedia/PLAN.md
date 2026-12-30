@@ -1231,10 +1231,10 @@ Las primeras entregas cubren los movimientos judíos modernos. Los Saduceos se s
 
 ## Fase E55 · Irán y Oriente Próximo antiguo · tradiciones (2/2)
 
-- Culturas de Ubaid y Uruk (`ubaid`)
-- Religión sumeria (`sumeria`)
-- Religión elamita (`elamita`)
-- Religión acadia (`acadia`)
+- [ ] [Culturas de Ubaid y Uruk](es/religiones/ubaid.md) — borrador ampliado: 3154 palabras de cuerpo, 11 figuras y 22 fuentes; pendiente alcanzar 10.000 palabras.
+- [ ] [Religión sumeria](es/religiones/sumeria.md) — borrador ampliado: 3068 palabras de cuerpo, 11 figuras y 23 fuentes; pendiente alcanzar 10.000 palabras.
+- [ ] [Religión elamita](es/religiones/elamita.md) — borrador ampliado: 2723 palabras de cuerpo, 10 figuras y 19 fuentes; pendiente alcanzar 10.000 palabras.
+- [ ] [Religión acadia](es/religiones/acadia.md) — borrador ampliado: 2978 palabras de cuerpo, 10 figuras y 23 fuentes; pendiente alcanzar 10.000 palabras.
 - Religión hurrita (`hurrita`)
 - Religión asiria (`asiria`)
 - Religión babilónica (`babilonica`)

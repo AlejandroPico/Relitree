@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 14507
+palabras: 14587
 fuentes:
   - "https://academic.oup.com/book/50014/chapter-abstract/422709244"
   - "https://gretil.sub.uni-goettingen.de/gretil.htm"
@@ -776,6 +776,10 @@ fuentes:
   - "https://www.tandfonline.com/doi/abs/10.2752/089279307X245455"
   - "https://www.catalhoyuk.com/sites/default/files/media/pdf/Archive_Report_2005.pdf"
   - "https://www.catalhoyuk.com/node/736"
+  - "https://www.metmuseum.org/essays/uruk-the-first-city"
+  - "https://www.metmuseum.org/essays/early-dynastic-sculpture-2900-2350-b-c"
+  - "https://www.iranicaonline.org/articles/elam-vi/"
+  - "https://www.metmuseum.org/essays/the-akkadian-period-ca-2350-2150-b-c"
 ---
 
 # Simbología religiosa comparada
@@ -1880,6 +1884,10 @@ Para el [[natuf|Neolítico precerámico]], los pilares con brazos y figuras anim
 
 El empleo de figuras acreditadas y fotografías de piezas, réplicas y yacimientos permite mostrar soportes reales del conocimiento. Una reconstrucción museográfica no es una imagen directa de una ceremonia prehistórica y se identifica según su naturaleza.
 
+### Atributos e imágenes mesopotámicas y elamitas
+
+La corona con cuernos distingue con frecuencia a figuras divinas en el arte mesopotámico; su uso por Naram-Sin expresa una forma específica de realeza sagrada. Las figuras de ojos destacados de Tell Brak no deben equipararse con el mal de ojo moderno; tampoco todas las serpientes en Elam identifican necesariamente a un único dios. El contexto de hallazgo, la inscripción, la técnica y la cronología complementan el reconocimiento iconográfico. Así se estudian los motivos de [[ubaid|Uruk]], [[sumeria|Sumer]], [[elamita|Elam]] y [[acadia|Agade]]. [819,820,821,822]
+
 ## Fuentes
 
 - The Metropolitan Museum of Art. [The Art of South and Southeast Asia: A Resource for Educators](https://resources.metmuseum.org/resources/metpublications/pdf/The_Art_of_South_and_Southeast_Asia_A_Resource_for_Educators.pdf). Apartados de iconografía budista.
@@ -2822,3 +2830,7 @@ El empleo de figuras acreditadas y fotografías de piezas, réplicas y yacimient
 816. [Anthrozoös. Estudio de instalaciones animales y bucráneos en Çatalhöyük](https://www.tandfonline.com/doi/abs/10.2752/089279307X245455).
 817. [Çatalhöyük Research Project. Archive Report 2005: sellos y reinterpretación de relieves](https://www.catalhoyuk.com/sites/default/files/media/pdf/Archive_Report_2005.pdf).
 818. [Çatalhöyük Research Project. Was there a belief in the Mother Goddess at Çatalhöyük?](https://www.catalhoyuk.com/node/736).
+819. [Metropolitan Museum of Art, Uruk: The First City](https://www.metmuseum.org/essays/uruk-the-first-city).
+820. [Metropolitan Museum of Art, Early Dynastic Sculpture (2900–2350 B.C.)](https://www.metmuseum.org/essays/early-dynastic-sculpture-2900-2350-b-c).
+821. [François Vallat, Elam VI. Elamite Religion, Encyclopaedia Iranica](https://www.iranicaonline.org/articles/elam-vi/).
+822. [Metropolitan Museum of Art, The Akkadian Period (ca. 2350–2150 B.C.)](https://www.metmuseum.org/essays/the-akkadian-period-ca-2350-2150-b-c).
