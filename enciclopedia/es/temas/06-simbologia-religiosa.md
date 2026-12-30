@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 14456
+palabras: 19099
 fuentes:
   - "https://academic.oup.com/book/50014/chapter-abstract/422709244"
   - "https://gretil.sub.uni-goettingen.de/gretil.htm"
@@ -120,7 +120,16 @@ fuentes:
   - "https://www.cambridge.org/core/journals/comparative-studies-in-society-and-history/article/second-formation-of-islamic-law-the-postmongol-context-of-the-ottoman-adoption-of-a-school-of-law/0EF5DA8A84DB77EBE18684EADDE9E4FE"
   - "https://www.iranicaonline.org/articles/iraq-x-shiites-of-iraq/"
   - "https://whc.unesco.org/en/list/499/"
-  - "https://www.indonesia.travel/gb/en/destination/java/jakarta/dki-jakarta---the-grand-istiqlal-mosque"
+  - "https://www.indonesia.travel/gb/en/destination/java/jakarta/dki-jakarta
+  - "https://www.metmuseum.org/essays/the-gods-and-goddesses-of-canaan"
+  - "https://livres.louvre.fr/steles-puniques-carthage/prints/essai-etude-epigraphique/index.html"
+  - "https://whc.unesco.org/en/list/377/"
+  - "https://cart.sbl-site.org/books/061502E"
+  - "https://www.iranicaonline.org/articles/manichean-art/"
+  - "https://staatsbibliothek-berlin.de/die-staatsbibliothek/abteilungen/orient/aufgaben-profil/veroeffentlichungen/berlin-turfan-collection"
+  - "https://www.iranicaonline.org/articles/yazidis/yazidis-i-general-1/"
+  - "https://core.unesco.org/en/project/537IRQ4000"
+---the-grand-istiqlal-mosque"
   - "https://commons.wikimedia.org/wiki/File:Masjid_Istiqlal_Jakarta.jpg"
   - "https://www.metmuseum.org/art/collection/search/451725"
   - "https://www.iis.ac.uk/publications-listing/attar-and-the-persian-sufi-tradition/"
@@ -1814,6 +1823,16 @@ Las [[sumeria/fundamentos/dioses-mesopotamia|deidades mesopotámicas]] comparten
 
 Las murallas de Uruk enmarcan la búsqueda y el retorno de Gilgamesh. Las aguas de Tiamat y Apsu y la transferencia de la tablilla de los destinos a Marduk pertenecen a la representación de la formación de un orden cósmico. Estos motivos son funciones literarias concretas: su similitud con un relieve arqueológico no basta para identificar la escena ni la divinidad representadas. Véase [[babilonica/fundamentos/mitos-mesopotamicos|Mitos mesopotámicos: Gilgamesh y Enuma Elish]]. [785, 786, 787]
 
+### Atributos e imágenes documentales del Levante, Anatolia y las tradiciones de la Luz
+
+[[cananea/fundamentos/dioses-cananeos-fenicios|Dioses cananeos y fenicios]] compara la estela de Baal, las representaciones entronizadas, las dedicaciones de Melqart, las imágenes de Eshmún y el signo de Tanit. Los atributos compartidos no garantizan una identidad nominal: se contrastan con inscripciones y procedencia. [788, 789]
+
+[[hitita/fundamentos/religiones-imperio-hitita|Religiones del Imperio hitita]] explica los cortejos de Yazılıkaya, la pareja Teššub y Ḫebat, la tutela regia y los seres protectores de los accesos. La escala, el tocado o el soporte ayudan a interpretar una figura, y las atribuciones se apoyan en datos epigráficos y contextuales. [790, 791]
+
+[[maniqueismo/fundamentos/mani-maniqueismo|El maniqueísmo y Mani]] diferencia los manuscritos iluminados y las pinturas históricas de Turfan y China de un emblema moderno único: las luminarias y las figuras de la Luz deben interpretarse dentro de cada composición. [792, 793]
+
+[[yazidismo/fundamentos/melek-taus-pensamiento-yazidi|Melek Taus y el pensamiento yazidí]] describe el pavo real como representación de una potencia santa y los sanjaq como objetos religiosos reconocidos por la comunidad. La serpiente del umbral de Lalish no debe interpretarse mediante valoraciones de otras tradiciones; los lugares de culto de la diáspora pueden reutilizar la arquitectura tradicional. [794, 795]
+
 ## Fuentes
 
 - The Metropolitan Museum of Art. [The Art of South and Southeast Asia: A Resource for Educators](https://resources.metmuseum.org/resources/metpublications/pdf/The_Art_of_South_and_Southeast_Asia_A_Resource_for_Educators.pdf). Apartados de iconografía budista.
@@ -2722,3 +2741,12 @@ Las murallas de Uruk enmarcan la búsqueda y el retorno de Gilgamesh. Las aguas 
 785. [Metropolitan Museum of Art, Uruk: The First City](https://www.metmuseum.org/es/essays/uruk-the-first-city).
 786. [W. G. Lambert, Babylonian Creation Myths (Eisenbrauns, 2013)](https://www.jstor.org/stable/10.5325/j.ctv18r6rfr).
 787. [ORACC, Tiamat](https://oracc.museum.upenn.edu/amgg/listofdeities/tiamat/).
+
+788. [Metropolitan Museum of Art, The Gods and Goddesses of Canaan](https://www.metmuseum.org/essays/the-gods-and-goddesses-of-canaan).
+789. [Louvre, estelas púnicas de Cartago, estudio epigráfico](https://livres.louvre.fr/steles-puniques-carthage/prints/essai-etude-epigraphique/index.html).
+790. [UNESCO, Hattusha: the Hittite Capital](https://whc.unesco.org/en/list/377/).
+791. [Harry A. Hoffner Jr., Hittite Myths, segunda edición](https://cart.sbl-site.org/books/061502E).
+792. [Zsuzsanna Gulácsi, Manichean Art, Encyclopaedia Iranica](https://www.iranicaonline.org/articles/manichean-art/).
+793. [Staatsbibliothek zu Berlin, Berlin Turfan Collection](https://staatsbibliothek-berlin.de/die-staatsbibliothek/abteilungen/orient/aufgaben-profil/veroeffentlichungen/berlin-turfan-collection).
+794. [Christine Allison, Yazidis i: General, Encyclopaedia Iranica](https://www.iranicaonline.org/articles/yazidis/yazidis-i-general-1/).
+795. [UNESCO, salvaguardia del patrimonio inmaterial yazidí](https://core.unesco.org/en/project/537IRQ4000).

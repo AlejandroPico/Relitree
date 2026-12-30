@@ -1,7 +1,7 @@
 ---
 estado: completo
 fase: E26
-palabras: 10133
+palabras: 10147
 ficha_resumen: {"Ámbitos": "Cartago, Sicilia, Cerdeña, Malta, Ibiza y la península ibérica", "Figuras divinas": "Tanit, Baal Hammon, Melqart, Astarté y otras potencias locales", "Fuentes": "Estelas votivas, santuarios, necrópolis, inscripciones bilingües y monedas", "Ritos": "Dedicaciones, ofrendas, actos funerarios y otros cultos locales", "Símbolo": "Signo de Tanit"}
 fuentes:
   - "https://academic.oup.com/edited-volume/61673/chapter-abstract/548067389"
@@ -380,6 +380,10 @@ La arqueología de un recinto y la lectura de un objeto proporcionan informació
 El recorrido tiene un alcance mediterráneo cuando se toma el mismo cuidado con Mozia, los contextos sardos, Malta, Ibiza o Cádiz. Una ciudad permite investigar la relación del culto con las instalaciones portuarias. Otra reúne evidencia detallada de arquitectura funeraria. Las estelas púnicas y las dedicatorias bilingües permiten ver cómo se expresaban las pertenencias y los contactos. La pluralidad de estos testimonios sustenta la interpretación de tradiciones occidentales que conservaron nombres levantinos y desarrollaron formas propias de atención a los dioses y a los muertos. [1, 2, 3, 17, 18, 19, 20, 21, 23, 27].
 
 Los registros de época romana muestran que la historia posterior tuvo otros agentes y lenguas. Conservar su ubicación en el relato permite volver a la pregunta por la duración de las tradiciones sin confundir la historia del Estado y la historia local de un culto. Allí donde se conoce una dedicación datada se puede comparar la fórmula con otras inscripciones de la región. Esta escala permite integrar un lugar excavado, una referencia de catálogo y una cuestión histórica en el mismo recorrido por la enciclopedia. [1, 2, 3, 26, 30, 31].
+
+## Estudio relacionado
+
+- [[cananea/fundamentos/dioses-cananeos-fenicios|Dioses cananeos y fenicios]] — perfiles y formas de culto del Levante y de Occidente.
 
 ## Fuentes
 

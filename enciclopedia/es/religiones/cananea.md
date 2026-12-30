@@ -1,7 +1,7 @@
 ---
 estado: completo
 fase: E26
-palabras: 10062
+palabras: 10066
 ficha_resumen: {"Ámbito": "Ciudades y territorios del Levante, con documentación de lugares y épocas distintos", "Fuentes": "Tablillas de Ugarit, iconografía, inscripciones, templos y objetos excavados", "Figuras divinas": "El, Athirat, Baal, Anat, Astarté, Shapash y otras potencias locales", "Culto": "Ofrendas, santuarios, prácticas domésticas y ceremonias de memoria", "Símbolo del atlas": "Motivo vegetal inspirado en las artes levantinas"}
 fuentes:
   - "https://www.metmuseum.org/essays/the-gods-and-goddesses-of-canaan"
@@ -365,6 +365,10 @@ Una misma persona que recorre esta región en la documentación puede aparecer l
 La abundancia excepcional de Ugarit influye en la forma de explicar los cultos. Sus archivos ofrecen nombres, poemas, listas y calendarios sobre preguntas que otros lugares documentan sobre todo en objetos. Una síntesis puede combinar ambos niveles si se deja claro de dónde parte cada detalle. Los atributos de una figura se discuten mejor con sus imágenes de comparación. La asignación de alimentos y otros bienes se comprende mediante documentos de gestión y contextos de consumo. Las familias también aparecen en registros que no fueron creados para describir la teología. La diversidad de soportes es una oportunidad para recuperar ámbitos de la práctica que un relato centrado en dioses y gobernantes deja en segundo plano. [1, 2, 6, 10, 16, 21, 23].
 
 Un lector puede conservar esa distinción al navegar hacia los cultos fenicios del Hierro y las tradiciones israelitas. Los enlaces siguen puntos de contacto que los testimonios permiten formular, como usos de un título, continuidad de un motivo o transformación de un lugar. Cada paso añade una fecha, un documento y una escala. El resultado es una historia de relaciones cuya reconstrucción se puede contrastar en el archivo, la excavación y el catálogo. [1, 4, 8, 13, 25, 26].
+
+## Fundamentos
+
+- [[cananea/fundamentos/dioses-cananeos-fenicios|Dioses cananeos y fenicios]]
 
 ## Fuentes
 

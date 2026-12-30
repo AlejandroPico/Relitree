@@ -1,6 +1,8 @@
 # Relitree
 
-**Versión 1.8.181**
+**Versión 1.8.182**
+
+Relitree 1.8.182. E53.5–E53.8: 24242 palabras de cuerpo, 40 figuras documentales acreditadas (fotografías y reproducciones de obras, sin esquemas modernos) y 111 referencias numeradas acumuladas. Dioses cananeos y fenicios: 6953 palabras, 18 figuras y 44 fuentes. Poderes de Ugarit, los cultos cívicos de Fenicia, Cartago y las traducciones mediterráneas; perfiles individuales, iconografía y límites de identificación. Religiones del Imperio hitita: 5368 palabras, 10 figuras y 25 fuentes. Diversidad hatiana, hitita, luvita y hurrita, Tarḫunna, Arinna, mitos, culto, festividades, plegarias y documentación monumental de Hattuša y Yazılıkaya. El maniqueísmo y Mani: 5276 palabras, 6 figuras y 30 fuentes. Biografía crítica de Mani, corpus multilingüe, cosmología, Iglesia de elegidos y oyentes, Bema, arte y recepción desde Mesopotamia hasta China. Melek Taus y el pensamiento yazidí: 6645 palabras, 6 figuras y 12 fuentes. Tawûsî Melek, creación, siete seres santos, tradición oral, Lalish, calendario, simbología, organización y preservación de la comunidad; rechazo explícito de atribuciones demonizantes. Revisión acumulativa de E01 (04–10), enlaces desde fichas matrices y las tradiciones relacionadas. Se mantienen pendientes las monografías hitita y yazidí, no se cambian datos del árbol ni se extrapolan cifras demográficas. Las imágenes se enlazan a Wikimedia Commons, con autoría, ficha, licencia y texto alternativo. E53 cerrada: 8/8. Siguiente: Religión irania antigua (E54.1, irania).
 
 E53.4: Mitos mesopotámicos: Gilgamesh y Enuma Elish — estudio de Fundamentos de 7680 palabras de cuerpo, 22 figuras originales y 26 referencias numeradas. Análisis diferenciado de las doce tablillas de Gilgamesh (XI como cierre narrativo, XII como apéndice), las siete de Enuma Elish, tradiciones sumerias y acadias, cosmogonía, diluvio, realeza y Akitu. E53: 4/8.
 

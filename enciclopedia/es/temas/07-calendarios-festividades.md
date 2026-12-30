@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 13882
+palabras: 13998
 fuentes:
   - "https://books.google.com/books?vid=ISBN0521438780"
   - "https://academic.oup.com/book/36659"
@@ -598,7 +598,15 @@ fuentes:
   - "https://ivpp.cas.cn/sourcedb/zw/lwk/201810/t20181015_5142366.html"
   - "https://ligmincha.org/events/celebrating-tonpa-shenraps-and-nyame-sherap-gyaltsens-births/"
   - "https://crlhd.xmu.edu.cn/virtual_attach_file.vsb?afc=bnNlEbnNQ7M8UsLe7n7MmNDUz74MRTyVozLDo7WknRrkUmN0gihFp2hmCIa0UYyDLYyiU1h7MR7PLmUPoll8M4vYM7CbM7CPLNWknzU4U4MFUzf7ozGYU4AFU4N8Lm7bgjfNQmOeoRl8LzvioICxLDUDLY88CIligIVtMD7xQIU8LD7DoInNQmCDgjfNQmOeCsWOq2U0qIbtpYyPLRLig4UPMz-Jqdhnx&e=.pdf&nid=4152&oid=2097398489&tid=1035"
-  - "https://bookofxianshen.com/resources/downloads2/Dean---Ritual-Alliences-of-the-Putian-Plains-.pdf#page=175"
+  - "https://bookofxianshen.com/resources/downloads2/Dean
+  - "https://www.metmuseum.org/essays/the-gods-and-goddesses-of-canaan"
+  - "https://livres.louvre.fr/steles-puniques-carthage/prints/essai-etude-epigraphique/index.html"
+  - "https://www.jstor.org/stable/j.ctv6gqxkm"
+  - "https://hethport.net/txhet_festrit/intro.php?lang=EN&xst=CTH+626.Tg06.6"
+  - "https://www.iranicaonline.org/articles/mani-founder-manicheism/"
+  - "https://www.cambridge.org/core/journals/iranian-studies/article/abs/yezidi-wednesday-and-the-music-of-the-spheres/EFA16C6D6A2585CF3F1F3A318B32E60B"
+  - "https://www.iranicaonline.org/articles/yazidis/yazidis-i-general-1/"
+---Ritual-Alliences-of-the-Putian-Plains-.pdf#page=175"
   - "https://crlhd.xmu.edu.cn/virtual_attach_file.vsb?afc=bnNlEbnNQ7M8UsLe7n7MmNDUz74MRTyVozLDo7WknRrkUmN0gihFp2hmCIa0UYyDLYyiU1h7MR7PLmUPoll8M4vYM7CbM7CPLNWknzU4U4MFUzf7ozGYU4AFU4N8Lm7bgjfNQmOeoRl8LzvioICxLDUDLY88CIligIVtMD7xQIU8LD7DoInNQmCDgjfNQmOeCsWOq2U0qIbtpYyPLRLig4UPMz-Jqdhnx&e=.pdf&nid=4152&oid=2097398489&tid=1035#page=261"
   - "https://www.seicho-no-ie.org/eng/about/"
   - "https://sni.org.br/es/seicho-no-ie-es/doutrinario-es/practicas-diarias-es/"
@@ -1730,6 +1738,16 @@ Las celebraciones de los [[sumeria/fundamentos/dioses-mesopotamia|dioses de Meso
 
 La recitación de Enūma eliš durante el cuarto día de Akitu en Babilonia asocia el tiempo fundacional del poema con la renovación ritual del orden; la existencia de una escenificación estricta de su combate continúa siendo discutida. Nabu interviene en la fijación de destinos relacionada con el undécimo día. No cabe proyectar sin pruebas el mismo programa ceremonial sobre toda Mesopotamia ni sobre todos sus periodos. Véase [[babilonica/fundamentos/mitos-mesopotamicos|Mitos mesopotámicos: Gilgamesh y Enuma Elish]]. [697, 698]
 
+### Fiestas, memoria y calendarios en Oriente Próximo
+
+[[cananea/fundamentos/dioses-cananeos-fenicios|Dioses cananeos y fenicios]] distingue las listas rituales ugaríticas de las dedicatorias de época fenicia y las noticias clásicas sobre Melqart. Una lectura estacional del mito de Baal no establece el día de una fiesta ni demuestra una representación anual de toda la narración. [699, 700]
+
+[[hitita/fundamentos/religiones-imperio-hitita|Religiones del Imperio hitita]] estudia AN.TAḪ.ŠUM, nuntarriyašḫa y purulli como conjuntos festivos, con testimonios fragmentarios y diversidad de cultos locales. La movilidad regia y el servicio diario, mensual y anual se articulaban mediante obligaciones institucionales. [701, 702]
+
+[[maniqueismo/fundamentos/mani-maniqueismo|El maniqueísmo y Mani]] sitúa el Bema como conmemoración de la memoria de Mani y de la continuidad de su enseñanza. El calendario de una comunidad copta no se extrapola sin evidencia a todos los centros de Asia central y China. [703, 704]
+
+[[yazidismo/fundamentos/melek-taus-pensamiento-yazidi|Melek Taus y el pensamiento yazidí]] aborda Çarşema Sor, el Año Nuevo yazidí, y la fiesta de la Asamblea en Lalish. Una equivalencia gregoriana requiere año y ámbito; las fotografías de abril de 2017 ilustran esa celebración concreta y no fijan una fecha universal. [705, 706]
+
 ## Fuentes
 
 - U.S. Naval Observatory. [Introduction to Calendars](https://aa.usno.navy.mil/faq/calendars).
@@ -2532,3 +2550,12 @@ La recitación de Enūma eliš durante el cuarto día de Akitu en Babilonia asoc
 
 697. [ORACC, Tiamat](https://oracc.museum.upenn.edu/amgg/listofdeities/tiamat/).
 698. [ORACC, Nabu](https://oracc.museum.upenn.edu/amgg/listofdeities/nabu/).
+
+699. [Metropolitan Museum of Art, The Gods and Goddesses of Canaan](https://www.metmuseum.org/essays/the-gods-and-goddesses-of-canaan).
+700. [Louvre, estelas púnicas de Cartago, estudio epigráfico](https://livres.louvre.fr/steles-puniques-carthage/prints/essai-etude-epigraphique/index.html).
+701. [Michele Cammarosano, Hittite Local Cults](https://www.jstor.org/stable/j.ctv6gqxkm).
+702. [Hethitologie Portal, Corpus of Hittite Festival Rituals, CTH 626](https://hethport.net/txhet_festrit/intro.php?lang=EN&xst=CTH+626.Tg06.6).
+703. [Encyclopaedia Iranica, fiesta del Bema](https://www.iranicaonline.org/articles/bema-festival-manicheans/).
+704. [Encyclopaedia Iranica, Mani, fundador del maniqueísmo](https://www.iranicaonline.org/articles/mani-founder-manicheism/).
+705. [Iranian Studies, The Yezidi Wednesday and the Music of the Spheres](https://www.cambridge.org/core/journals/iranian-studies/article/abs/yezidi-wednesday-and-the-music-of-the-spheres/EFA16C6D6A2585CF3F1F3A318B32E60B).
+706. [Christine Allison, Yazidis i: General, Encyclopaedia Iranica](https://www.iranicaonline.org/articles/yazidis/yazidis-i-general-1/).

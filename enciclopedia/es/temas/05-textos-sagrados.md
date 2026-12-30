@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 15229
+palabras: 14793
 fuentes:
   - "https://obnb.uk/p16707532-the-rigveda-the-earliest-religious-poetry-of-india"
   - "https://fid4sa-repository.ub.uni-heidelberg.de/110/1/VedicCanon_1997.pdf"
@@ -808,6 +808,14 @@ fuentes:
   - "https://soas-repository.worktribe.com/output/446272/the-epic-of-gilgamesh-the-babylonian-epic-poem-and-other-texts-in-akkadian-and-sumerian"
   - "https://www.jstor.org/stable/10.5325/j.ctv18r6rfr"
   - "https://www.ebl.lmu.de/corpus/"
+  - "https://www.metmuseum.org/essays/the-gods-and-goddesses-of-canaan"
+  - "https://livres.louvre.fr/steles-puniques-carthage/prints/essai-etude-epigraphique/index.html"
+  - "https://www.jstor.org/stable/j.ctv6gqxkm"
+  - "https://hethport.net/txhet_festrit/intro.php?lang=EN&xst=CTH+626.Tg06.6"
+  - "https://www.iranicaonline.org/articles/cologne-mani-codex-parchment/"
+  - "https://staatsbibliothek-berlin.de/die-staatsbibliothek/abteilungen/orient/aufgaben-profil/veroeffentlichungen/berlin-turfan-collection"
+  - "https://www.iranicaonline.org/articles/qawl/"
+  - "https://www.marquette.edu/maqom/ars321.pdf"
 ---
 
 # Textos sagrados del mundo comparados
@@ -1914,6 +1922,16 @@ El estudio de los [[sumeria/fundamentos/dioses-mesopotamia|dioses mesopotámicos
 
 Las versiones acadias de Gilgamesh se relacionan con episodios sumerios y presentan una recensión estándar de once tablillas narrativas más la XII, una adaptación temática del mundo inferior. Enūma eliš consta de siete tablillas y fue utilizado en contextos rituales. Las ediciones modernas cotejan fragmentos y testigos divergentes; no son transcripciones de un ejemplar completo ni constituyen un canon uniforme de todas las religiones mesopotámicas. Véase [[babilonica/fundamentos/mitos-mesopotamicos|Mitos mesopotámicos: Gilgamesh y Enuma Elish]]. [849, 850, 851, 852]
 
+### Escritura, ritual y tradición oral: cuatro casos del Próximo Oriente
+
+[[cananea/fundamentos/dioses-cananeos-fenicios|Dioses cananeos y fenicios]] distingue las tablillas alfabético-cuneiformes de Ugarit, listas rituales, archivos administrativos y las dedicatorias fenicias y púnicas de épocas posteriores. Una fórmula de voto no contiene un canon ni una biografía íntegra de su destinatario. [853, 854]
+
+[[hitita/fundamentos/religiones-imperio-hitita|Religiones del Imperio hitita]] incorpora el catálogo CTH, las ediciones de inventarios y los corpus de fiesta. Un número CTH identifica una composición o grupo textual, no necesariamente una única tablilla intacta. Las lenguas de la escritura y del culto requieren análisis separados. [855, 856]
+
+[[maniqueismo/fundamentos/mani-maniqueismo|El maniqueísmo y Mani]] presenta la transmisión del corpus a través de testimonios siríacos, iranios, coptos, griegos, túrquicos y chinos. El pequeño Códice de Colonia conserva una memoria interna de Mani; los fragmentos de Turfan revelan la transmisión multilingüe y el papel didáctico del libro. [857, 858]
+
+[[yazidismo/fundamentos/melek-taus-pensamiento-yazidi|Melek Taus y el pensamiento yazidí]] muestra la autoridad de los qewl en kurmanji, sus variantes, los beyt y otros géneros, además de manuscritos de linaje. Las versiones publicadas bajo los nombres Jilwa y Libro Negro tienen una historia de autenticidad discutida y no definen por sí solas un canon escrito único. [859, 860]
+
 ## Fuentes
 
 - UNESCO. [Tradition of Vedic chanting](https://ich.unesco.org/en/RL/vedic-chanting-00062).
@@ -2890,3 +2908,12 @@ Las versiones acadias de Gilgamesh se relacionan con episodios sumerios y presen
 850. [Andrew R. George, The Epic of Gilgamesh: The Babylonian Epic Poem and Other Texts in Akkadian and Sumerian, SOAS](https://soas-repository.worktribe.com/output/446272/the-epic-of-gilgamesh-the-babylonian-epic-poem-and-other-texts-in-akkadian-and-sumerian).
 851. [W. G. Lambert, Babylonian Creation Myths (Eisenbrauns, 2013)](https://www.jstor.org/stable/10.5325/j.ctv18r6rfr).
 852. [Electronic Babylonian Library, catálogo de literatura cuneiforme](https://www.ebl.lmu.de/corpus/).
+
+853. [Metropolitan Museum of Art, The Gods and Goddesses of Canaan](https://www.metmuseum.org/essays/the-gods-and-goddesses-of-canaan).
+854. [Louvre, estelas púnicas de Cartago, estudio epigráfico](https://livres.louvre.fr/steles-puniques-carthage/prints/essai-etude-epigraphique/index.html).
+855. [Michele Cammarosano, Hittite Local Cults](https://www.jstor.org/stable/j.ctv6gqxkm).
+856. [Hethitologie Portal, Corpus of Hittite Festival Rituals, CTH 626](https://hethport.net/txhet_festrit/intro.php?lang=EN&xst=CTH+626.Tg06.6).
+857. [Encyclopaedia Iranica, Cologne Mani Codex](https://www.iranicaonline.org/articles/cologne-mani-codex-parchment/).
+858. [Staatsbibliothek zu Berlin, Berlin Turfan Collection](https://staatsbibliothek-berlin.de/die-staatsbibliothek/abteilungen/orient/aufgaben-profil/veroeffentlichungen/berlin-turfan-collection).
+859. [Philip Kreyenbroek, Qawl, Encyclopaedia Iranica](https://www.iranicaonline.org/articles/qawl/).
+860. [Khanna Omarkhali, estudio de la tradición textual yazidí](https://www.marquette.edu/maqom/ars321.pdf).

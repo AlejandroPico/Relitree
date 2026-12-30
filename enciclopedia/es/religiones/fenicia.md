@@ -1,7 +1,7 @@
 ---
 estado: completo
 fase: E26
-palabras: 10056
+palabras: 10070
 ficha_resumen: {"Ciudades": "Byblos, Sidón, Tiro, Arwad y otros núcleos del Levante costero", "Figuras divinas": "Baalat Gebal, Melqart, Astarté, Eshmún y otras divinidades locales", "Fuentes": "Santuarios, inscripciones, monedas, monumentos funerarios y textos de otras comunidades", "Contactos": "Chipre, Egipto, Cilicia y el Mediterráneo occidental", "Símbolo del atlas": "Clava de Melqart inspirada en la moneda de Tiro"}
 fuentes:
   - "https://academic.oup.com/edited-volume/61673/chapter-abstract/548067389"
@@ -383,6 +383,10 @@ El repertorio bilingüe abre otra pregunta, relativa al significado público de 
 El archivo material puede conservar una decisión de movilidad. Un objeto pudo depositarse en un santuario lejos del lugar donde alguien lo produjo. Si se conservan tanto los datos sobre su manufactura como el contexto de recuperación, se puede plantear el trayecto con una certeza mayor. Los estudios históricos distinguen además la movilidad de recursos y la de artesanos, oferentes o grupos de culto. Un repertorio de formas que reaparece en varios lugares aporta una razón para buscar esos contactos. La identificación de una relación concreta necesita los indicios que permiten explicar cuándo ocurrió y qué cambió al llegar a la comunidad que lo recibió. [1, 2, 3, 5, 29].
 
 La información que da una imagen de puerto actual también se puede poner en relación con esa historia. El contorno de la ciudad y la posición de un área de acceso permiten orientarse. Las excavaciones y los estudios del litoral restituyen etapas que estuvieron organizadas con otras estructuras. Seguir ese trabajo evita confundir la distancia visual entre dos lugares con la manera en que se recorría el entorno antiguo. Dejar unidas la fotografía moderna, la descripción del yacimiento y la cronología de los testimonios facilita entender por qué el mar podía relacionar a instituciones de culto que conservaban gobiernos y calendarios propios. [2, 3, 5, 21, 23, 29].
+
+## Estudio relacionado
+
+- [[cananea/fundamentos/dioses-cananeos-fenicios|Dioses cananeos y fenicios]] — perfiles y formas de culto del Levante y de Occidente.
 
 ## Fuentes
 

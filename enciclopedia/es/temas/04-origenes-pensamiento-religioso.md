@@ -1,7 +1,7 @@
 ---
 estado: completo
 fase: E01
-palabras: 6947
+palabras: 7003
 ficha_resumen: {"Objeto": "Evidencias arqueológicas anteriores a los testimonios escritos", "Casos": "África meridional, Asia occidental, meridional, oriental y sudoriental; Europa", "Método": "Contexto, datación e interpretación"}
 fuentes:
   - "https://humanorigins.si.edu/evidence/behavior/burial"
@@ -93,6 +93,12 @@ fuentes:
   - "https://oracc.museum.upenn.edu/amgg/Technicalterms/"
   - "https://www.ebl.lmu.de/corpus/L/1/4"
   - "https://www.jstor.org/stable/10.5325/j.ctv18r6rfr"
+  - "https://www.metmuseum.org/essays/the-gods-and-goddesses-of-canaan"
+  - "https://archeologie.culture.gouv.fr/proche-orient/en/ugarit-ras-shamra"
+  - "https://cart.sbl-site.org/books/061502E"
+  - "https://whc.unesco.org/en/list/377/"
+  - "https://www.iranicaonline.org/articles/mani-founder-manicheism/"
+  - "https://www.iranicaonline.org/articles/yazidis/yazidis-i-general-1/"
 ---
 
 # Los orígenes del pensamiento religioso en la prehistoria
@@ -409,6 +415,14 @@ La [[zhou|religión Zhou]] reúne tradiciones de culto ancestral, ceremonial, co
 
 La Epopeya de Gilgamesh explora los límites de la condición humana mediante la muerte de Enkidu y el regreso del héroe a Uruk; Enūma eliš vincula la articulación del cosmos con el reconocimiento de la supremacía de Marduk, la creación humana y la ciudad de Babilonia. Son composiciones distintas: una tradición heroica transmitida y revisada durante siglos y un poema cosmogónico que reelabora materiales divinos para justificar una nueva jerarquía. Véase [[babilonica/fundamentos/mitos-mesopotamicos|Mitos mesopotámicos: Gilgamesh y Enuma Elish]]. [142, 143]
 
+### Orígenes, creación y circulación de relatos del Próximo Oriente
+
+En [[cananea/fundamentos/dioses-cananeos-fenicios|Dioses cananeos y fenicios]], los textos ugaríticos del Bronce reciente narran disputas por el gobierno divino y relaciones entre poderes atmosféricos y acuáticos. La asociación con sucesos estacionales no autoriza a reconstruir una liturgia anual completa ni a atribuir esos poemas a todas las ciudades fenicias. El registro de edificios, estelas y contextos rituales permite contrastar interpretaciones. [144, 145]
+
+[[hitita/fundamentos/religiones-imperio-hitita|Religiones del Imperio hitita]] conserva motivos de desaparición divina, conflicto con criaturas serpentinas y sucesiones de autoridad de tradición hurrita. Las similitudes con Ugarit y el mundo egeo son preguntas de transmisión histórica, no pruebas independientes de una única mitología originaria. [146, 147]
+
+[[maniqueismo/fundamentos/mani-maniqueismo|El maniqueísmo y Mani]] y [[yazidismo/fundamentos/melek-taus-pensamiento-yazidi|Melek Taus y el pensamiento yazidí]] expresan problemas cosmológicos de maneras distintas: separación y mezcla de dos principios en la doctrina maniquea; creación divina y siete seres santos en la tradición yazidí. No debe inferirse una filiación por imágenes compartidas de luz ni trasladarse cosmologías de sociedades históricas a la prehistoria sin evidencias intermedias. [148, 149]
+
 ## Fuentes
 
 1. Smithsonian Institution, Human Origins Program. [Burial](https://humanorigins.si.edu/evidence/behavior/burial).
@@ -590,3 +604,10 @@ La Epopeya de Gilgamesh explora los límites de la condición humana mediante la
 
 142. [Electronic Babylonian Library (LMU), Poem of Gilgameš, edición digital y testimonios](https://www.ebl.lmu.de/corpus/L/1/4).
 143. [W. G. Lambert, Babylonian Creation Myths (Eisenbrauns, 2013)](https://www.jstor.org/stable/10.5325/j.ctv18r6rfr).
+
+144. [Metropolitan Museum of Art, The Gods and Goddesses of Canaan](https://www.metmuseum.org/essays/the-gods-and-goddesses-of-canaan).
+145. [Ministerio de Cultura de Francia, Ugarit/Ras Shamra](https://archeologie.culture.gouv.fr/proche-orient/en/ugarit-ras-shamra).
+146. [Harry A. Hoffner Jr., Hittite Myths, segunda edición](https://cart.sbl-site.org/books/061502E).
+147. [UNESCO, Hattusha: the Hittite Capital](https://whc.unesco.org/en/list/377/).
+148. [Encyclopaedia Iranica, Mani, fundador del maniqueísmo](https://www.iranicaonline.org/articles/mani-founder-manicheism/).
+149. [Christine Allison, Yazidis i: General, Encyclopaedia Iranica](https://www.iranicaonline.org/articles/yazidis/yazidis-i-general-1/).

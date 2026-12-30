@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 14483
+palabras: 13944
 fuentes:
   - "https://fid4sa-repository.ub.uni-heidelberg.de/110/1/VedicCanon_1997.pdf"
   - "https://vedicheritage.gov.in/introduction/"
@@ -890,6 +890,14 @@ fuentes:
   - "https://www.jstor.org/stable/10.5325/j.ctv18r6rfr"
   - "https://oracc.museum.upenn.edu/amgg/listofdeities/igigi/"
   - "https://etcsl.orinst.ox.ac.uk/cgi-bin/etcsl.cgi?text=t.1.7.4"
+  - "https://livres.louvre.fr/steles-puniques-carthage/prints/essai-etude-epigraphique/index.html"
+  - "https://cart.sbl-site.org/books/061502E"
+  - "https://hethport.net/txhet_festrit/intro.php?lang=EN&xst=CTH+626.Tg06.6"
+  - "https://www.iranicaonline.org/articles/mani-founder-manicheism/"
+  - "https://www.iranicaonline.org/articles/bema-festival-manicheans/"
+  - "https://www.iranicaonline.org/articles/yazidis/yazidis-i-general-1/"
+  - "https://www.iranicaonline.org/articles/qawl/"
+  - "https://www.cambridge.org/core/journals/iranian-studies/article/abs/yezidi-wednesday-and-the-music-of-the-spheres/EFA16C6D6A2585CF3F1F3A318B32E60B"
 ---
 
 # Glosario general
@@ -2110,6 +2118,16 @@ En los [[sumeria/fundamentos/dioses-mesopotamia|dioses de Mesopotamia]], An = An
 
 Una recensión es una forma textual identificable dentro de la transmisión de una obra. Cosmogonía designa la formación del mundo; teogonía, los orígenes y relaciones de las generaciones divinas. Diluvio describe una inundación destructora de alcance mítico; se documenta con distintas funciones en las historias mesopotámicas de Ziusudra, Atrahasis y Utanapishtim. Véase [[babilonica/fundamentos/mitos-mesopotamicos|Mitos mesopotámicos: Gilgamesh y Enuma Elish]]. [932, 933, 934, 935]
 
+### Vocabulario cananeo, fenicio, hitita, maniqueo y yazidí
+
+**Baal / Melqart / Tanit.** Baal es un título de señorío que también designa al protagonista ugarítico de la tormenta; Melqart es el patrono de Tiro; Tanit se documenta destacadamente junto a Baal Hammon en Cartago. Véase [[cananea/fundamentos/dioses-cananeos-fenicios|Dioses cananeos y fenicios]]. [213, 936]
+
+**CTH / Tarḫunna / purulli.** Catálogo de composiciones hititas; nombre hitita de un dios de la tormenta; fiesta vinculada a tradiciones de restauración del bienestar. No equivalen, respectivamente, a una tablilla física, una divinidad local indiferenciada o una fecha gregoriana. Véase [[hitita/fundamentos/religiones-imperio-hitita|Religiones del Imperio hitita]]. [937, 938]
+
+**Šābuhragān / elegidos / oyentes / Bema.** Exposición de Mani en persa medio; miembros sujetos a disciplina ascética; participantes que sostienen la Iglesia; conmemoración del fundador. Véase [[maniqueismo/fundamentos/mani-maniqueismo|El maniqueísmo y Mani]]. [939, 940]
+
+**Tawûsî Melek / qewl / sanjaq / Çarşema Sor.** Ángel Pavo Real, al frente de los siete seres santos; himno religioso; estándar de culto; Año Nuevo yazidí. Los usos y variantes se sitúan en [[yazidismo/fundamentos/melek-taus-pensamiento-yazidi|Melek Taus y el pensamiento yazidí]]. [941, 942, 943]
+
 ## Fuentes
 
 - Relitree. [Guía para agentes y colaboradores](https://github.com/AlejandroPico/Relitree/blob/main/agentes.md).
@@ -3179,3 +3197,12 @@ Una recensión es una forma textual identificable dentro de la transmisión de u
 933. [W. G. Lambert, Babylonian Creation Myths (Eisenbrauns, 2013)](https://www.jstor.org/stable/10.5325/j.ctv18r6rfr).
 934. [ORACC, Igigi y Atrahasis](https://oracc.museum.upenn.edu/amgg/listofdeities/igigi/).
 935. [ETCSL (Oxford), The Flood Story](https://etcsl.orinst.ox.ac.uk/cgi-bin/etcsl.cgi?text=t.1.7.4).
+
+936. [Louvre, estelas púnicas de Cartago, estudio epigráfico](https://livres.louvre.fr/steles-puniques-carthage/prints/essai-etude-epigraphique/index.html).
+937. [Harry A. Hoffner Jr., Hittite Myths, segunda edición](https://cart.sbl-site.org/books/061502E).
+938. [Hethitologie Portal, Corpus of Hittite Festival Rituals, CTH 626](https://hethport.net/txhet_festrit/intro.php?lang=EN&xst=CTH+626.Tg06.6).
+939. [Encyclopaedia Iranica, Mani, fundador del maniqueísmo](https://www.iranicaonline.org/articles/mani-founder-manicheism/).
+940. [Encyclopaedia Iranica, fiesta del Bema](https://www.iranicaonline.org/articles/bema-festival-manicheans/).
+941. [Christine Allison, Yazidis i: General, Encyclopaedia Iranica](https://www.iranicaonline.org/articles/yazidis/yazidis-i-general-1/).
+942. [Philip Kreyenbroek, Qawl, Encyclopaedia Iranica](https://www.iranicaonline.org/articles/qawl/).
+943. [Iranian Studies, The Yezidi Wednesday and the Music of the Spheres](https://www.cambridge.org/core/journals/iranian-studies/article/abs/yezidi-wednesday-and-the-music-of-the-spheres/EFA16C6D6A2585CF3F1F3A318B32E60B).

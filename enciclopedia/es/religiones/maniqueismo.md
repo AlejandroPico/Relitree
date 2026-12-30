@@ -1,7 +1,7 @@
 ---
 estado: completo
 fase: E14
-palabras: 10096
+palabras: 10100
 ficha_resumen: {"Fundador": "Mani, siglo III", "Origen": "Mesopotamia sasánida", "Enseñanza": "Separación originaria, mezcla y separación final de Luz y Tinieblas", "Organización": "Elegidos y oyentes", "Documentación": "Fuentes propias y externas desde el Mediterráneo hasta China"}
 fuentes:
   - "https://www.iranicaonline.org/articles/mani-founder-manicheism/"
@@ -370,6 +370,10 @@ Un catálogo de fragmentos incluye además la historia de las instituciones que 
 El lugar de las élites en algunos documentos de Asia central se puede contrastar con la organización que se observa en cartas egipcias o con la figura del oyente que Agustín utiliza al contar su vida. Se trata de distintas entradas a las redes que hicieron posible la difusión. Un texto de presentación al gobernante ilumina la decisión de traducir y explicar enseñanzas en un nivel específico de autoridad. Una carta familiar ayuda a reconocer el trabajo y los vínculos que sostienen grupos locales. Un retrato retrospectivo describe el efecto de la enseñanza sobre una persona y qué cuestiones considera relevantes al mirar atrás. [5, 11, 15, 20, 24, 29]
 
 No es necesario que todas las regiones tengan el mismo tipo de documento para escribir una historia de conjunto. Sí hace falta decir qué clase de evidencia sostiene cada relación propuesta y evitar que el testimonio de una corte sustituya a las acciones de quienes vivían en un poblado. La combinación de fuentes permite explicar una religión que se organizó en más de un medio lingüístico y cuya continuidad dependió de conjuntos distintos de personas. Allí donde aparecen sin suficiente contexto, las denominaciones pueden investigarse primero como parte de un repertorio geográfico o historiográfico. Una atribución más precisa se incorpora cuando las referencias se pueden cotejar. [3, 5, 7–12, 20, 24–29]
+
+## Fundamentos
+
+- [[maniqueismo/fundamentos/mani-maniqueismo|El maniqueísmo y Mani]]
 
 ## Fuentes
 

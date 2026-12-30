@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 14795
+palabras: 19523
 fuentes:
   - "https://fid4sa-repository.ub.uni-heidelberg.de/110/1/VedicCanon_1997.pdf"
   - "https://ich.unesco.org/en/RL/vedic-chanting-00062"
@@ -344,7 +344,18 @@ fuentes:
   - "https://www.osservatoreromano.va/en/news/2026-07/ing-007/decree-and-note-from-dicastery-for-the-doctrine-of-the-faith.html"
   - "https://sspx.org/en/news/a-timeline-of-the-society-of-saint-pius-x-s-july-1-2026-episcopal-consecrations"
   - "https://www.diva-portal.org/smash/get/diva2%3A1441386/FULLTEXT01.pdf"
-  - "https://www.christianunity.va/content/unitacristiani/en/dialoghi/sezione-orientale/chiese-ortodosse-di-tradizione-bizantina/commissione-mista-internazionale-per-il-dialogo-teologico-tra-la/documenti-di-dialogo/document-d-alexandrie---synodalite-et-primaute-au-deuxieme-mille.html"
+  - "https://www.christianunity.va/content/unitacristiani/en/dialoghi/sezione-orientale/chiese-ortodosse-di-tradizione-bizantina/commissione-mista-internazionale-per-il-dialogo-teologico-tra-la/documenti-di-dialogo/document-d-alexandrie
+  - "https://archeologie.culture.gouv.fr/proche-orient/en/ugarit-ras-shamra"
+  - "https://livres.louvre.fr/steles-puniques-carthage/prints/essai-etude-epigraphique/index.html"
+  - "https://www.jstor.org/stable/j.ctv6gqxkm"
+  - "https://whc.unesco.org/en/list/377/"
+  - "https://www.iranicaonline.org/articles/cologne-mani-codex-parchment/"
+  - "https://staatsbibliothek-berlin.de/die-staatsbibliothek/abteilungen/orient/aufgaben-profil/veroeffentlichungen/berlin-turfan-collection"
+  - "https://www.iranicaonline.org/articles/manichean-art/"
+  - "https://www.iranicaonline.org/articles/qawl/"
+  - "https://www.marquette.edu/maqom/ars321.pdf"
+  - "https://core.unesco.org/en/project/537IRQ4000"
+---synodalite-et-primaute-au-deuxieme-mille.html"
   - "https://www.oikoumene.org/es/member-churches/serbian-orthodox-church"
   - "https://www.encyclopediaofukraine.com/display.asp?linkpath=pages%5CR%5CU%5CRussianOrthodoxchurch.htm"
   - "https://www.encyclopediaofukraine.com/display.asp?linkpath=pages%5CH%5CI%5CHistoryoftheUkrainianchurch.htm"
@@ -2030,6 +2041,16 @@ La investigación de los [[sumeria/fundamentos/dioses-mesopotamia|dioses mesopot
 
 El descubrimiento y lectura de la tablilla K.3375 del diluvio, conservada en el British Museum, fue un punto decisivo para la comparación de relatos del Próximo Oriente. Hoy la edición de los manuscritos de Gilgamesh y Enūma eliš se apoya en repertorios como eBL y en estudios filológicos como los de George y Lambert. Las semejanzas no demuestran por sí solas dependencias textuales directas. Véase [[babilonica/fundamentos/mitos-mesopotamicos|Mitos mesopotámicos: Gilgamesh y Enuma Elish]]. [992, 993, 994, 995]
 
+### Filología, arqueología, arte y voces de las comunidades
+
+[[cananea/fundamentos/dioses-cananeos-fenicios|Dioses cananeos y fenicios]] muestra el impacto de los descubrimientos de Ugarit en la reconstrucción de las religiones levantinas. Los textos del Bronce reciente, la epigrafía fenicio-púnica y sus repertorios de imágenes se interpretan con sus respectivas cronologías. [996, 997]
+
+[[hitita/fundamentos/religiones-imperio-hitita|Religiones del Imperio hitita]] combina las ediciones del catálogo CTH, los inventarios estudiados por Michele Cammarosano y el conjunto patrimonial de Hattuša. Se diferencia prescripción de ejecución ritual e identificación monumental de hipótesis cosmográfica. [998, 999]
+
+[[maniqueismo/fundamentos/mani-maniqueismo|El maniqueísmo y Mani]] permite contrastar las descripciones polémicas de autores externos con testimonios internos: Códice de Colonia, colecciones de Turfan y el estudio de arte maniqueo de Zsuzsanna Gulácsi. La fecha física de una copia no equivale a la de la escena narrada. [1000, 1001, 1002]
+
+[[yazidismo/fundamentos/melek-taus-pensamiento-yazidi|Melek Taus y el pensamiento yazidí]] incorpora la investigación del qewl y de la tradición textual de Kreyenbroek y Omarkhali. Se distingue el testimonio de quienes transmiten los himnos de las atribuciones externas demonizantes; la protección del patrimonio requiere la participación de las comunidades. [1003, 1004, 1005]
+
 ## Fuentes
 
 - Talal Asad. [Genealogies of Religion](https://www.press.jhu.edu/books/title/1644/genealogies-religion). Johns Hopkins University Press, 1993.
@@ -3164,3 +3185,14 @@ El descubrimiento y lectura de la tablilla K.3375 del diluvio, conservada en el 
 993. [Andrew R. George, The Epic of Gilgamesh: The Babylonian Epic Poem and Other Texts in Akkadian and Sumerian, SOAS](https://soas-repository.worktribe.com/output/446272/the-epic-of-gilgamesh-the-babylonian-epic-poem-and-other-texts-in-akkadian-and-sumerian).
 994. [British Museum, The Flood Tablet, inventario K.3375, ficha en Google Arts & Culture](https://artsandculture.google.com/asset/the-flood-tablet-relating-part-of-the-epic-of-gilgamesh/wQGL1dmyVmXRYA).
 995. [W. G. Lambert, Babylonian Creation Myths (Eisenbrauns, 2013)](https://www.jstor.org/stable/10.5325/j.ctv18r6rfr).
+
+996. [Ministerio de Cultura de Francia, Ugarit/Ras Shamra](https://archeologie.culture.gouv.fr/proche-orient/en/ugarit-ras-shamra).
+997. [Louvre, estelas púnicas de Cartago, estudio epigráfico](https://livres.louvre.fr/steles-puniques-carthage/prints/essai-etude-epigraphique/index.html).
+998. [Michele Cammarosano, Hittite Local Cults](https://www.jstor.org/stable/j.ctv6gqxkm).
+999. [UNESCO, Hattusha: the Hittite Capital](https://whc.unesco.org/en/list/377/).
+1000. [Encyclopaedia Iranica, Cologne Mani Codex](https://www.iranicaonline.org/articles/cologne-mani-codex-parchment/).
+1001. [Staatsbibliothek zu Berlin, Berlin Turfan Collection](https://staatsbibliothek-berlin.de/die-staatsbibliothek/abteilungen/orient/aufgaben-profil/veroeffentlichungen/berlin-turfan-collection).
+1002. [Zsuzsanna Gulácsi, Manichean Art, Encyclopaedia Iranica](https://www.iranicaonline.org/articles/manichean-art/).
+1003. [Philip Kreyenbroek, Qawl, Encyclopaedia Iranica](https://www.iranicaonline.org/articles/qawl/).
+1004. [Khanna Omarkhali, estudio de la tradición textual yazidí](https://www.marquette.edu/maqom/ars321.pdf).
+1005. [UNESCO, salvaguardia del patrimonio inmaterial yazidí](https://core.unesco.org/en/project/537IRQ4000).

@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 14143
+palabras: 13797
 fuentes:
   - "https://www.pewresearch.org/religion/2025/06/09/hindu-population-change/"
   - "https://pluralism.org/hinduism"
@@ -734,6 +734,14 @@ fuentes:
   - "https://www.ebl.lmu.de/corpus/L/1/4"
   - "https://orias.berkeley.edu/epic-gilgamesh"
   - "https://www.getty.edu/cona/CONAFullSubject.aspx?subid=700009476"
+  - "https://www.metmuseum.org/essays/the-gods-and-goddesses-of-canaan"
+  - "https://livres.louvre.fr/steles-puniques-carthage/prints/essai-etude-epigraphique/index.html"
+  - "https://whc.unesco.org/en/list/377/"
+  - "https://www.jstor.org/stable/j.ctv6gqxkm"
+  - "https://www.iranicaonline.org/articles/mani-founder-manicheism/"
+  - "https://www.iranicaonline.org/articles/manichean-art/"
+  - "https://www.iranicaonline.org/articles/yazidis/yazidis-i-general-1/"
+  - "https://iraq.un.org/en/278383-unitad-publishes-detailed-findings-international-crimes-including-genocide-committed-isil-da"
 ---
 
 # Mapa religioso actual: demografía y tendencias
@@ -1780,6 +1788,16 @@ Los [[sumeria/fundamentos/dioses-mesopotamia|cultos mesopotámicos]] se estudian
 
 Las epopeyas de Gilgamesh y Marduk son tradiciones de la antigua Mesopotamia, no por sí mismas religiones actuales con cifras de seguidores verificadas. Su recepción contemporánea discurre a través de museos, ediciones académicas, enseñanza, literatura y posibles reinterpretaciones religiosas; estas deben distinguirse de una continuidad institucional demostrada del culto antiguo. Véase [[babilonica/fundamentos/mitos-mesopotamicos|Mitos mesopotámicos: Gilgamesh y Enuma Elish]]. [771, 772, 773]
 
+### Presencia histórica y comunidades vivas: límites demográficos
+
+[[cananea/fundamentos/dioses-cananeos-fenicios|Dioses cananeos y fenicios]] distingue el horizonte del Bronce reciente de Ugarit de las inscripciones de ciudades fenicias y púnicas. Estas fuentes no son censos de afiliación y no permiten cuantificar una población de devotos por divinidad. [774, 775]
+
+[[hitita/fundamentos/religiones-imperio-hitita|Religiones del Imperio hitita]] reconoce a Hattuša y los cultos de las provincias del segundo milenio a. e. c. El tamaño de un templo o número de fragmentos no es un recuento de creyentes; la desaparición del imperio tampoco marca el fin instantáneo de toda tradición anatolia. [776, 777]
+
+[[maniqueismo/fundamentos/mani-maniqueismo|El maniqueísmo y Mani]] documenta ámbitos históricos desde Mesopotamia hasta China a través de manuscritos y restos artísticos. La figura de Mani en Cao’an es testimonio patrimonial, no un censo actual de afiliación religiosa. [778, 779]
+
+[[yazidismo/fundamentos/melek-taus-pensamiento-yazidi|Melek Taus y el pensamiento yazidí]] distingue el norte de Irak, las comunidades del Cáucaso y las diásporas europeas. La violencia genocida y los desplazamientos afectan las mediciones de residencia y pertenencia. No se asigna un total mundial sin fuentes y denominadores compatibles. [780, 781]
+
 ## Fuentes
 
 - Conrad Hackett y colaboradores. [How the Global Religious Landscape Changed From 2010 to 2020](https://www.pewresearch.org/religion/2025/06/09/how-the-global-religious-landscape-changed-from-2010-to-2020/). Pew Research Center, 2025.
@@ -2652,3 +2670,12 @@ Las epopeyas de Gilgamesh y Marduk son tradiciones de la antigua Mesopotamia, no
 771. [Electronic Babylonian Library (LMU), Poem of Gilgameš, edición digital y testimonios](https://www.ebl.lmu.de/corpus/L/1/4).
 772. [University of California, Berkeley, ORIAS: Epic of Gilgamesh](https://orias.berkeley.edu/epic-gilgamesh).
 773. [Getty Research Institute, The Flood Tablet, CONA](https://www.getty.edu/cona/CONAFullSubject.aspx?subid=700009476).
+
+774. [Metropolitan Museum of Art, The Gods and Goddesses of Canaan](https://www.metmuseum.org/essays/the-gods-and-goddesses-of-canaan).
+775. [Louvre, estelas púnicas de Cartago, estudio epigráfico](https://livres.louvre.fr/steles-puniques-carthage/prints/essai-etude-epigraphique/index.html).
+776. [UNESCO, Hattusha: the Hittite Capital](https://whc.unesco.org/en/list/377/).
+777. [Michele Cammarosano, Hittite Local Cults](https://www.jstor.org/stable/j.ctv6gqxkm).
+778. [Encyclopaedia Iranica, Mani, fundador del maniqueísmo](https://www.iranicaonline.org/articles/mani-founder-manicheism/).
+779. [Zsuzsanna Gulácsi, Manichean Art, Encyclopaedia Iranica](https://www.iranicaonline.org/articles/manichean-art/).
+780. [Christine Allison, Yazidis i: General, Encyclopaedia Iranica](https://www.iranicaonline.org/articles/yazidis/yazidis-i-general-1/).
+781. [Naciones Unidas en Irak, resultados de UNITAD sobre los crímenes contra los yazidíes](https://iraq.un.org/en/278383-unitad-publishes-detailed-findings-international-crimes-including-genocide-committed-isil-da).

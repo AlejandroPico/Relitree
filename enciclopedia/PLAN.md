@@ -1189,6 +1189,8 @@ Las primeras entregas cubren los movimientos judíos modernos. Los Saduceos se s
 
 ## Fase E53 · Irán y Oriente Próximo antiguo · Fundamentos
 
+**Entregas 53.5–53.8.** Relitree 1.8.182. E53.5–E53.8: 24242 palabras de cuerpo, 40 figuras documentales acreditadas (fotografías y reproducciones de obras, sin esquemas modernos) y 111 referencias numeradas acumuladas. Dioses cananeos y fenicios: 6953 palabras, 18 figuras y 44 fuentes. Poderes de Ugarit, los cultos cívicos de Fenicia, Cartago y las traducciones mediterráneas; perfiles individuales, iconografía y límites de identificación. Religiones del Imperio hitita: 5368 palabras, 10 figuras y 25 fuentes. Diversidad hatiana, hitita, luvita y hurrita, Tarḫunna, Arinna, mitos, culto, festividades, plegarias y documentación monumental de Hattuša y Yazılıkaya. El maniqueísmo y Mani: 5276 palabras, 6 figuras y 30 fuentes. Biografía crítica de Mani, corpus multilingüe, cosmología, Iglesia de elegidos y oyentes, Bema, arte y recepción desde Mesopotamia hasta China. Melek Taus y el pensamiento yazidí: 6645 palabras, 6 figuras y 12 fuentes. Tawûsî Melek, creación, siete seres santos, tradición oral, Lalish, calendario, simbología, organización y preservación de la comunidad; rechazo explícito de atribuciones demonizantes. Revisión acumulativa de E01 (04–10), enlaces desde fichas matrices y las tradiciones relacionadas. Se mantienen pendientes las monografías hitita y yazidí, no se cambian datos del árbol ni se extrapolan cifras demográficas. Las imágenes se enlazan a Wikimedia Commons, con autoría, ficha, licencia y texto alternativo. E53 cerrada: 8/8. Siguiente: Religión irania antigua (E54.1, irania).
+
 **Entrega 53.4.** Relitree 1.8.181. E53.4: Mitos mesopotámicos: Gilgamesh y Enuma Elish — estudio de Fundamentos de 7680 palabras de cuerpo, 22 figuras originales y 26 referencias numeradas. Análisis diferenciado de las doce tablillas de Gilgamesh (XI como cierre narrativo, XII como apéndice), las siete de Enuma Elish, tradiciones sumerias y acadias, cosmogonía, diluvio, realeza y Akitu. E53: 4/8.
 
 **Entrega 53.3.** Relitree 1.8.180. E53.3: Dioses de Mesopotamia — estudio de Fundamentos de 6750 palabras de cuerpo, 14 figuras originales y 48 referencias numeradas. Reúne 108 perfiles individuales o de equivalencias históricas agrupadas, con dioses cosmogónicos, astrales, tutelares, del inframundo, la salud, el trabajo y cultos regionales; separa colectivos, nombres equivalentes, iconografía y límites documentales. E53: 3/8.
@@ -1201,10 +1203,10 @@ Las primeras entregas cubren los movimientos judíos modernos. Los Saduceos se s
 - [x] [El Avesta](es/religiones/zoroastrismo/fundamentos/avesta.md) — 5156 palabras de cuerpo, 25 figuras y 22 fuentes.
 - [x] [Dioses de Mesopotamia](es/religiones/sumeria/fundamentos/dioses-mesopotamia.md) — 6750 palabras de cuerpo, 14 figuras y 48 fuentes.
 - [x] [Mitos mesopotámicos: Gilgamesh y Enuma Elish](es/religiones/babilonica/fundamentos/mitos-mesopotamicos.md) — 7680 palabras de cuerpo, 22 figuras y 26 fuentes.
-- Dioses cananeos y fenicios
-- Religiones del Imperio hitita
-- El maniqueísmo y Mani
-- Melek Taus y el pensamiento yazidí
+- [x] [Dioses cananeos y fenicios](es/religiones/cananea/fundamentos/dioses-cananeos-fenicios.md) — 6953 palabras de cuerpo, 18 figuras documentales y 44 fuentes.
+- [x] [Religiones del Imperio hitita](es/religiones/hitita/fundamentos/religiones-imperio-hitita.md) — 5368 palabras de cuerpo, 10 figuras documentales y 25 fuentes.
+- [x] [El maniqueísmo y Mani](es/religiones/maniqueismo/fundamentos/mani-maniqueismo.md) — 5276 palabras de cuerpo, 6 figuras documentales y 30 fuentes.
+- [x] [Melek Taus y el pensamiento yazidí](es/religiones/yazidismo/fundamentos/melek-taus-pensamiento-yazidi.md) — 6645 palabras de cuerpo, 6 figuras documentales y 12 fuentes.
 
 ## Fase E54 · Irán y Oriente Próximo antiguo · tradiciones (1/2)
 
