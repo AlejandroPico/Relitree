@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="579" viewBox="0 0 1000 579" role="img" aria-labelledby="heading desc">
+<title id="heading">De un hallazgo a una interpretación religiosa</title>
+<desc id="desc">De un hallazgo a una interpretación religiosa. Objeto: Dato material. Forma, material, desgaste y procedencia.; Depósito: Contexto de excavación. Vivienda, tumba, relleno, plataforma o recinto colectivo.; Comparación: Hipótesis. Ofrenda, reunión, dedicación, almacenamiento u otra función.; Límite: Afirmación comprobable. Sin inscripciones legibles no se conocen nombres divinos ni liturgias completas.. Esquema metodológico: no presupone que todo objeto o edificio tuvo una función cultual.</desc>
+<rect width="100%" height="100%" fill="#121d28"/>
+<g font-family="system-ui, sans-serif">
+<text x="38" y="46" font-size="29" font-weight="650" fill="#f3f5f7">De un hallazgo a una interpretación religiosa</text>
+<path d="M38 66H962" fill="none" stroke="#40586a" stroke-width="2"/>
+<rect x="38" y="85" width="924" height="90" fill="#1b2b38"/>
+<text x="53" y="110" font-size="19" font-weight="650" fill="#84dcca">Objeto</text>
+<text x="275" y="110" font-size="22" font-weight="650" fill="#f3f5f7">Dato material</text>
+<text x="275" y="136" font-size="18" fill="#cfdae2">Forma, material, desgaste y procedencia.</text>
+<rect x="38" y="183" width="924" height="90" fill="#192632"/>
+<text x="53" y="208" font-size="19" font-weight="650" fill="#84dcca">Depósito</text>
+<text x="275" y="208" font-size="22" font-weight="650" fill="#f3f5f7">Contexto de excavación</text>
+<text x="275" y="234" font-size="18" fill="#cfdae2">Vivienda, tumba, relleno, plataforma o recinto colectivo.</text>
+<rect x="38" y="281" width="924" height="90" fill="#1b2b38"/>
+<text x="53" y="306" font-size="19" font-weight="650" fill="#84dcca">Comparación</text>
+<text x="275" y="306" font-size="22" font-weight="650" fill="#f3f5f7">Hipótesis</text>
+<text x="275" y="332" font-size="18" fill="#cfdae2">Ofrenda, reunión, dedicación, almacenamiento u otra función.</text>
+<rect x="38" y="379" width="924" height="90" fill="#192632"/>
+<text x="53" y="404" font-size="19" font-weight="650" fill="#84dcca">Límite</text>
+<text x="275" y="404" font-size="22" font-weight="650" fill="#f3f5f7">Afirmación comprobable</text>
+<text x="275" y="430" font-size="18" fill="#cfdae2">Sin inscripciones legibles no se conocen nombres divinos ni</text>
+<text x="275" y="451" font-size="18" fill="#cfdae2">liturgias completas.</text>
+<text x="38" y="487" font-size="16" fill="#b9c9d5">Esquema metodológico: no presupone que todo objeto o edificio tuvo una función cultual.</text>
+</g>
+</svg>

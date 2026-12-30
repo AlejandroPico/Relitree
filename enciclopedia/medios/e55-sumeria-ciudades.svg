@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="677" viewBox="0 0 1000 677" role="img" aria-labelledby="heading desc">
+<title id="heading">Centros de culto de la Baja Mesopotamia</title>
+<desc id="desc">Centros de culto de la Baja Mesopotamia. Uruk: Inanna / An. Eanna y el recinto de An; prestigio de la ciudad y tradiciones literarias.; Nippur: Enlil. Ekur; legitimación de gobernantes de distintos centros.; Eridu: Enki. Abzu, aguas profundas, saber y organización del mundo.; Ur: Nanna / Ningal. Culto lunar, zigurat y Gipar.; Girsu / Lagash: Ningirsu / Baba. E-ninnu; patrocinio de Gudea y otros gobernantes.. Asociaciones principales, no exclusivas. (ETCSL y ORACC)</desc>
+<rect width="100%" height="100%" fill="#121d28"/>
+<g font-family="system-ui, sans-serif">
+<text x="38" y="46" font-size="29" font-weight="650" fill="#f3f5f7">Centros de culto de la Baja Mesopotamia</text>
+<path d="M38 66H962" fill="none" stroke="#40586a" stroke-width="2"/>
+<rect x="38" y="85" width="924" height="90" fill="#1b2b38"/>
+<text x="53" y="110" font-size="19" font-weight="650" fill="#84dcca">Uruk</text>
+<text x="275" y="110" font-size="22" font-weight="650" fill="#f3f5f7">Inanna / An</text>
+<text x="275" y="136" font-size="18" fill="#cfdae2">Eanna y el recinto de An; prestigio de la ciudad y tradiciones</text>
+<text x="275" y="157" font-size="18" fill="#cfdae2">literarias.</text>
+<rect x="38" y="183" width="924" height="90" fill="#192632"/>
+<text x="53" y="208" font-size="19" font-weight="650" fill="#84dcca">Nippur</text>
+<text x="275" y="208" font-size="22" font-weight="650" fill="#f3f5f7">Enlil</text>
+<text x="275" y="234" font-size="18" fill="#cfdae2">Ekur; legitimación de gobernantes de distintos centros.</text>
+<rect x="38" y="281" width="924" height="90" fill="#1b2b38"/>
+<text x="53" y="306" font-size="19" font-weight="650" fill="#84dcca">Eridu</text>
+<text x="275" y="306" font-size="22" font-weight="650" fill="#f3f5f7">Enki</text>
+<text x="275" y="332" font-size="18" fill="#cfdae2">Abzu, aguas profundas, saber y organización del mundo.</text>
+<rect x="38" y="379" width="924" height="90" fill="#192632"/>
+<text x="53" y="404" font-size="19" font-weight="650" fill="#84dcca">Ur</text>
+<text x="275" y="404" font-size="22" font-weight="650" fill="#f3f5f7">Nanna / Ningal</text>
+<text x="275" y="430" font-size="18" fill="#cfdae2">Culto lunar, zigurat y Gipar.</text>
+<rect x="38" y="477" width="924" height="90" fill="#1b2b38"/>
+<text x="53" y="502" font-size="19" font-weight="650" fill="#84dcca">Girsu / Lagash</text>
+<text x="275" y="502" font-size="22" font-weight="650" fill="#f3f5f7">Ningirsu / Baba</text>
+<text x="275" y="528" font-size="18" fill="#cfdae2">E-ninnu; patrocinio de Gudea y otros gobernantes.</text>
+<text x="38" y="585" font-size="16" fill="#b9c9d5">Asociaciones principales, no exclusivas. (ETCSL y ORACC)</text>
+</g>
+</svg>

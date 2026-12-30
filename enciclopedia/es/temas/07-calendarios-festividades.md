@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 13934
+palabras: 13959
 fuentes:
   - "https://books.google.com/books?vid=ISBN0521438780"
   - "https://academic.oup.com/book/36659"
@@ -679,6 +679,7 @@ fuentes:
   - "https://www.cambridge.org/core/journals/antiquity-project-gallery/article/casting-a-shadow-on-neolithic-jericho/CFB2B503980F9799B47B1154AA58932D"
   - "https://etcsl.orinst.ox.ac.uk/"
   - "https://www.iranicaonline.org/articles/elam-vi/"
+  - "https://cdli.earth/articles/cdlb/2024-4"
 ---
 
 # Calendarios y festividades del mundo
@@ -1787,7 +1788,7 @@ En el [[natuf|Natufiense]], el registro de plantas y fauna permite estudiar esta
 
 ### Fiestas y calendarios de las ciudades antiguas
 
-En [[sumeria|las ciudades sumerias]], los nombres de los meses y las celebraciones variaban de un centro a otro. La administración de Ur III documenta suministros ligados a instituciones y festividades, no un calendario uniforme de toda Mesopotamia. El modelo elamita de Sit Šamši representa una ceremonia relacionada con el amanecer, pero no especifica todas las fechas ni todas las acciones de un culto. No es posible reconstruir las fiestas de Ubaid proyectando retrospectivamente calendarios con escritura de milenios posteriores. [694,722,723]
+En [[sumeria|las ciudades sumerias]], los nombres de los meses y las celebraciones variaban de un centro a otro. La administración de Ur III documenta suministros ligados a instituciones y festividades, no un calendario uniforme de toda Mesopotamia. El modelo elamita de Sit Šamši representa una ceremonia relacionada con el amanecer, pero no especifica todas las fechas ni todas las acciones de un culto. No es posible reconstruir las fiestas de Ubaid proyectando retrospectivamente calendarios con escritura de milenios posteriores. [694,722,723] Los registros neo-sumerios de distribución de bienes ofrecen otra vía de investigación: distinguen destinatarios y suministros, pero no constituyen una descripción completa de cada liturgia. [724]
 
 ## Fuentes
 
@@ -2619,3 +2620,4 @@ En [[sumeria|las ciudades sumerias]], los nombres de los meses y las celebracion
 721. [Casting a shadow on Neolithic Jericho, Antiquity Project Gallery](https://www.cambridge.org/core/journals/antiquity-project-gallery/article/casting-a-shadow-on-neolithic-jericho/CFB2B503980F9799B47B1154AA58932D).
 722. [Electronic Text Corpus of Sumerian Literature, University of Oxford: corpus de composiciones y traducciones](https://etcsl.orinst.ox.ac.uk/).
 723. [François Vallat, Elam VI. Elamite Religion, Encyclopaedia Iranica](https://www.iranicaonline.org/articles/elam-vi/).
+724. [Feeding Gods and Dogs: New Ur III and Old Babylonian Texts in the Ashmolean Museum, CDLI Bulletin 2024](https://cdli.earth/articles/cdlb/2024-4).

@@ -1,7 +1,7 @@
 ---
 estado: completo
 fase: E01
-palabras: 7442
+palabras: 7474
 ficha_resumen: {"Objeto": "Evidencias arqueológicas anteriores a los testimonios escritos", "Casos": "África meridional, Asia occidental, meridional, oriental y sudoriental; Europa", "Método": "Contexto, datación e interpretación"}
 fuentes:
   - "https://humanorigins.si.edu/evidence/behavior/burial"
@@ -123,6 +123,7 @@ fuentes:
   - "https://www.metmuseum.org/essays/uruk-the-first-city"
   - "https://www.metmuseum.org/es/essays/the-origins-of-writing"
   - "https://etcsl.orinst.ox.ac.uk/"
+  - "https://bop.unibe.ch/baf/article/view/3655"
 ---
 
 # Los orígenes del pensamiento religioso en la prehistoria
@@ -469,7 +470,7 @@ En [[anat-neo|Çatalhöyük]], la incorporación de numerosos individuos a los s
 
 ### De la arquitectura ceremonial al registro escrito
 
-La secuencia de edificios de Eridu, la arquitectura monumental de Uruk y las ofrendas e imágenes del cuarto milenio aportan una perspectiva material sobre la formación urbana. Los edificios tripartitos también aparecen en contextos domésticos: su carácter ritual no se deduce únicamente de la planta. Las primeras tablillas protocuneiformes conservan sobre todo información administrativa y léxica, mientras las composiciones literarias posteriores permiten observar ideas religiosas por escrito. Véase [[ubaid|Ubaid y Uruk]] y [[sumeria|Religión sumeria]]. [171,172,173,174]
+La secuencia de edificios de Eridu, la arquitectura monumental de Uruk y las ofrendas e imágenes del cuarto milenio aportan una perspectiva material sobre la formación urbana. Los edificios tripartitos también aparecen en contextos domésticos: su carácter ritual no se deduce únicamente de la planta. Las primeras tablillas protocuneiformes conservan sobre todo información administrativa y léxica, mientras las composiciones literarias posteriores permiten observar ideas religiosas por escrito. Véase [[ubaid|Ubaid y Uruk]] y [[sumeria|Religión sumeria]]. [171,172,173,174] El estudio del templo pintado de Tell Uqair aporta también información sobre la decoración mural del cuarto milenio: pigmentos, soportes y contexto deben estudiarse antes de atribuir significados doctrinales a una imagen. [175]
 
 ## Fuentes
 
@@ -686,3 +687,4 @@ La secuencia de edificios de Eridu, la arquitectura monumental de Uruk y las ofr
 172. [Metropolitan Museum of Art, Uruk: The First City](https://www.metmuseum.org/essays/uruk-the-first-city).
 173. [Metropolitan Museum of Art, The Origins of Writing](https://www.metmuseum.org/es/essays/the-origins-of-writing).
 174. [Electronic Text Corpus of Sumerian Literature, University of Oxford: corpus de composiciones y traducciones](https://etcsl.orinst.ox.ac.uk/).
+175. [The Tell Uqair temple (4th mill. BC): colours and iconography](https://bop.unibe.ch/baf/article/view/3655).

@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 14267
+palabras: 14301
 fuentes:
   - "https://www.pewresearch.org/religion/2025/06/09/hindu-population-change/"
   - "https://pluralism.org/hinduism"
@@ -759,6 +759,7 @@ fuentes:
   - "https://isac.uchicago.edu/publications/beyond-ubaid-late-prehistoric-societies-middle-east"
   - "https://www.iranicaonline.org/articles/elam-i/"
   - "https://www.metmuseum.org/essays/the-akkadian-period-ca-2350-2150-b-c"
+  - "https://www.nino-leiden.nl/publication/the-other-gods-who-are"
 ---
 
 # Mapa religioso actual: demografía y tendencias
@@ -1837,7 +1838,7 @@ No se asignan seguidores a las categorías [[levante-paleo|Paleolítico levantin
 
 ### Religiones históricas y límites de la cuantificación
 
-Los nodos [[ubaid|Ubaid y Uruk]], [[sumeria|Sumeria]], [[elamita|Elam]] y [[acadia|Acadia]] representan tradiciones históricas y arqueológicas, no categorías censales contemporáneas. El número de habitantes de una ciudad antigua no es una cifra de fieles a una religión exclusiva: los objetos y textos reflejan cultos locales y relaciones que pueden coexistir. Tampoco una recuperación contemporánea de símbolos antiguos implica una continuidad comunitaria demográfica demostrada. [796,797,798]
+Los nodos [[ubaid|Ubaid y Uruk]], [[sumeria|Sumeria]], [[elamita|Elam]] y [[acadia|Acadia]] representan tradiciones históricas y arqueológicas, no categorías censales contemporáneas. El número de habitantes de una ciudad antigua no es una cifra de fieles a una religión exclusiva: los objetos y textos reflejan cultos locales y relaciones que pueden coexistir. Tampoco una recuperación contemporánea de símbolos antiguos implica una continuidad comunitaria demográfica demostrada. [796,797,798] Las tablillas de fortificación de Persépolis muestran continuidades lingüísticas y referencias cultuales elamitas bajo una configuración imperial nueva, de modo que tampoco debe equipararse un cambio político a la desaparición inmediata de una tradición. [799]
 
 ## Fuentes
 
@@ -2739,3 +2740,4 @@ Los nodos [[ubaid|Ubaid y Uruk]], [[sumeria|Sumeria]], [[elamita|Elam]] y [[acad
 796. [Robert A. Carter y Graham Philip (eds.), Beyond the Ubaid: Transformation and Integration in the Late Prehistoric Societies of the Middle East, ISAC, 2010](https://isac.uchicago.edu/publications/beyond-ubaid-late-prehistoric-societies-middle-east).
 797. [Encyclopaedia Iranica, Elam I. The History of Elam](https://www.iranicaonline.org/articles/elam-i/).
 798. [Metropolitan Museum of Art, The Akkadian Period (ca. 2350–2150 B.C.)](https://www.metmuseum.org/essays/the-akkadian-period-ca-2350-2150-b-c).
+799. [W. F. M. Henkelman, The Other Gods Who Are, NINO](https://www.nino-leiden.nl/publication/the-other-gods-who-are).

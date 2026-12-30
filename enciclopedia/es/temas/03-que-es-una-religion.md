@@ -1,7 +1,7 @@
 ---
 estado: completo
 fase: E01
-palabras: 5899
+palabras: 5936
 ficha_resumen: {"Objeto": "Historia y usos de la categoría de religión", "Enfoques": "Definiciones sustantivas, funcionales e históricas", "Lectura de datos": "Afiliación, práctica y creencias"}
 fuentes:
   - "https://plato.stanford.edu/entries/concept-religion/"
@@ -37,6 +37,7 @@ fuentes:
   - "https://oracc.museum.upenn.edu/amgg/"
   - "https://www.iranicaonline.org/articles/elam-vi/"
   - "https://www.metmuseum.org/essays/the-akkadian-period-ca-2350-2150-b-c"
+  - "https://www.cambridge.org/core/journals/antiquity/article/abs/early-mesopotamian-urbanism-a-new-view-from-the-north/54C97BC63333E3416D5A096FD70883A6"
 ---
 
 # Qué es una religión: definiciones y debates
@@ -249,7 +250,7 @@ La comparación de ambas clases de nodo exige ajustar las preguntas a las fuente
 
 ### Cultos urbanos y horizontes arqueológicos
 
-[[ubaid|Ubaid y Uruk]] son categorías arqueológicas: compartir un tipo de cerámica o una planta arquitectónica no prueba pertenencia a una misma religión. En cambio, la documentación escrita de [[sumeria|Sumer]], [[elamita|Elam]] y [[acadia|Agade]] identifica nombres divinos, dedicaciones y cargos. Incluso en estos últimos casos, los centros locales y las lenguas de la documentación se superponen sin constituir confesiones de límites fijos. Una definición operativa de religión debe adaptarse a esa desigualdad de testimonios y evitar convertir el vínculo político con un imperio en una identidad religiosa uniforme. [30,31,32,33]
+[[ubaid|Ubaid y Uruk]] son categorías arqueológicas: compartir un tipo de cerámica o una planta arquitectónica no prueba pertenencia a una misma religión. En cambio, la documentación escrita de [[sumeria|Sumer]], [[elamita|Elam]] y [[acadia|Agade]] identifica nombres divinos, dedicaciones y cargos. Incluso en estos últimos casos, los centros locales y las lenguas de la documentación se superponen sin constituir confesiones de límites fijos. Una definición operativa de religión debe adaptarse a esa desigualdad de testimonios y evitar convertir el vínculo político con un imperio en una identidad religiosa uniforme. [30,31,32,33] La comparación entre la temprana urbanización de Tell Brak y la meridional de Uruk obliga además a evitar el modelo de un origen urbano único; la urbanización y la creación de instituciones rituales fueron procesos regionalmente diferenciados. [34]
 
 ## Fuentes
 
@@ -288,3 +289,4 @@ La comparación de ambas clases de nodo exige ajustar las preguntas a las fuente
 31. [ORACC, Ancient Mesopotamian Gods and Goddesses: repertorio filológico](https://oracc.museum.upenn.edu/amgg/).
 32. [François Vallat, Elam VI. Elamite Religion, Encyclopaedia Iranica](https://www.iranicaonline.org/articles/elam-vi/).
 33. [Metropolitan Museum of Art, The Akkadian Period (ca. 2350–2150 B.C.)](https://www.metmuseum.org/essays/the-akkadian-period-ca-2350-2150-b-c).
+34. [Oates et al., Early Mesopotamian urbanism: a new view from the north, Antiquity](https://www.cambridge.org/core/journals/antiquity/article/abs/early-mesopotamian-urbanism-a-new-view-from-the-north/54C97BC63333E3416D5A096FD70883A6).

@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="579" viewBox="0 0 1000 579" role="img" aria-labelledby="heading desc">
+<title id="heading">Horizontes arqueológicos y fuentes</title>
+<desc id="desc">Horizontes arqueológicos y fuentes. VII–VI milenios a. C.: Ubaid temprano. Asentamientos, adobe, almacenamiento, cerámica pintada.; V milenio a. C.: Ubaid tardío. Interacciones regionales, edificios colectivos, figurillas y entierros.; IV milenio a. C.: Uruk. Crecimiento de centros urbanos, monumentalidad, sellos y administración.; ca. 3300–2900 a. C.: Uruk tardío y transición. Tablillas protocuneiformes; Uruk III/Jemdet Nasr; paso a la escritura histórica.. Las fases son aproximadas y presentan solapamientos regionales. (Met, ISAC, CDLI)</desc>
+<rect width="100%" height="100%" fill="#121d28"/>
+<g font-family="system-ui, sans-serif">
+<text x="38" y="46" font-size="29" font-weight="650" fill="#f3f5f7">Horizontes arqueológicos y fuentes</text>
+<path d="M38 66H962" fill="none" stroke="#40586a" stroke-width="2"/>
+<rect x="38" y="85" width="924" height="90" fill="#1b2b38"/>
+<text x="53" y="110" font-size="19" font-weight="650" fill="#84dcca">VII–VI milenios a.</text>
+<text x="53" y="132" font-size="19" font-weight="650" fill="#84dcca">C.</text>
+<text x="275" y="110" font-size="22" font-weight="650" fill="#f3f5f7">Ubaid temprano</text>
+<text x="275" y="136" font-size="18" fill="#cfdae2">Asentamientos, adobe, almacenamiento, cerámica pintada.</text>
+<rect x="38" y="183" width="924" height="90" fill="#192632"/>
+<text x="53" y="208" font-size="19" font-weight="650" fill="#84dcca">V milenio a. C.</text>
+<text x="275" y="208" font-size="22" font-weight="650" fill="#f3f5f7">Ubaid tardío</text>
+<text x="275" y="234" font-size="18" fill="#cfdae2">Interacciones regionales, edificios colectivos, figurillas y</text>
+<text x="275" y="255" font-size="18" fill="#cfdae2">entierros.</text>
+<rect x="38" y="281" width="924" height="90" fill="#1b2b38"/>
+<text x="53" y="306" font-size="19" font-weight="650" fill="#84dcca">IV milenio a. C.</text>
+<text x="275" y="306" font-size="22" font-weight="650" fill="#f3f5f7">Uruk</text>
+<text x="275" y="332" font-size="18" fill="#cfdae2">Crecimiento de centros urbanos, monumentalidad, sellos y</text>
+<text x="275" y="353" font-size="18" fill="#cfdae2">administración.</text>
+<rect x="38" y="379" width="924" height="90" fill="#192632"/>
+<text x="53" y="404" font-size="19" font-weight="650" fill="#84dcca">ca. 3300–2900 a. C.</text>
+<text x="275" y="404" font-size="22" font-weight="650" fill="#f3f5f7">Uruk tardío y transición</text>
+<text x="275" y="430" font-size="18" fill="#cfdae2">Tablillas protocuneiformes; Uruk III/Jemdet Nasr; paso a la</text>
+<text x="275" y="451" font-size="18" fill="#cfdae2">escritura histórica.</text>
+<text x="38" y="487" font-size="16" fill="#b9c9d5">Las fases son aproximadas y presentan solapamientos regionales. (Met, ISAC, CDLI)</text>
+</g>
+</svg>

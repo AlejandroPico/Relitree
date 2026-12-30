@@ -1,7 +1,7 @@
 ---
-estado: borrador
+estado: completo
 fase: E55
-palabras: 3154
+palabras: 10516
 ficha_resumen: {"Horizontes": "Ubaid y Uruk, aproximadamente séptimo a cuarto milenio a. C.", "Ámbito": "Baja Mesopotamia y redes de contacto regionales", "Evidencias": "Estratigrafía, arquitectura, cerámica, figurillas, sellos y registros protocuneiformes", "Lugares": "Eridu, Warka (Uruk), Tell Brak y otros asentamientos", "Cautela": "No se conoce un credo único ni los nombres de la mayoría de los destinatarios prehistóricos"}
 fuentes:
   - "https://www.metmuseum.org/de/essays/the-ubaid-period-5500-4000-b-c"
@@ -26,13 +26,24 @@ fuentes:
   - "https://commons.wikimedia.org/wiki/File:Cylinder_seal_AN1962.65.jpg"
   - "https://commons.wikimedia.org/wiki/File:Proto_cuneiform_tablet_OIM_A12259.jpg"
   - "https://commons.wikimedia.org/wiki/File:Eye_idols_-_Tell_Brak_BM.jpg"
+  - "https://www.cambridge.org/core/journals/antiquity/article/abs/early-mesopotamian-urbanism-a-new-view-from-the-north/54C97BC63333E3416D5A096FD70883A6"
+  - "https://pubmed.ncbi.nlm.nih.gov/17761874/"
+  - "https://cdli.earth/publications/1139"
+  - "https://smarthistory.org/white-temple-and-ziggurat-uruk/"
+  - "https://bop.unibe.ch/baf/article/view/3655"
+  - "https://cdli.earth/artifacts/523"
+  - "https://commons.wikimedia.org/wiki/File:Ubaid_III_pottery_jar_5300-4700_BC_Louvre_Museum.jpg"
+  - "https://commons.wikimedia.org/wiki/File:Pottery_bowl_from_Telul_eth-Thalathat,_Iraq._Ubaid_period,_c._5000_BCE._Iraq_Museum.jpg"
+  - "https://commons.wikimedia.org/wiki/File:White_Temple_ziggurat_in_Uruk.jpg"
+  - "https://commons.wikimedia.org/wiki/File:Proto_cuneiform_tablet_OIM_A02516.jpg"
+  - "https://commons.wikimedia.org/wiki/File:Handmade_pottery_jar_painted_with_geometric_designs._From_Iraq._Ubaid-Eridu_period,_5500-4000_BCE._Sulaymaniyah_Museum,_Iraq.jpg"
 ---
 
 # Culturas de Ubaid y Uruk
 
-> Bloque en desarrollo · E55.1. Esta entrega desarrolla el contexto arqueológico, las prácticas rituales y su documentación visual. Queda pendiente la ampliación monográfica hasta la extensión reglamentaria.
+## Panorama general
 
-## Dos horizontes arqueológicos, no dos Iglesias
+### Dos horizontes arqueológicos, no dos Iglesias
 
 En el bajo Tigris y el Éufrates se formaron, durante milenios, comunidades agrícolas que remodelaron su entorno, construyeron edificios colectivos y desarrollaron instrumentos de administración. La cerámica pintada de Ubaid, los edificios de adobe excavados en Eridu y los registros numéricos de Uruk permiten seguir una transformación desde aldeas relativamente pequeñas hasta asentamientos con una población y una escala institucional nuevas. Esta secuencia interesa a la historia de las religiones porque en ella aparecen formas de organización del espacio ceremonial que perdurarán, con cambios profundos, en ciudades mesopotámicas de época histórica. [1–5]
 
@@ -40,9 +51,9 @@ Los nombres Ubaid y Uruk pertenecen al vocabulario de la arqueología. El primer
 
 El árbol de Relitree reúne ambos horizontes en una entrada para expresar su relevancia en la formación de las religiones mesopotámicas escritas. El intervalo del nodo es una convención de visualización que no delimita exhaustivamente las fechas de todas las fases de Ubaid y Uruk. Tampoco convierte a las poblaciones natufienses en antepasados religiosos directos y exclusivos. La agricultura, el urbanismo, la gestión de recursos y las prácticas ceremoniales se desarrollaron en partes distintas de Oriente Próximo, a veces conectadas y a veces según recorridos locales. Para el Neolítico levantino puede consultarse [[natuf|Natufiense y santuarios del Neolítico precerámico]]; las tradiciones escritas de la Baja Mesopotamia se tratan en [[sumeria|Religión sumeria]].
 
-## Cronología y paisaje de la Baja Mesopotamia
+### Cronología y paisaje de la Baja Mesopotamia
 
-### El horizonte de Ubaid
+#### El horizonte de Ubaid
 
 Los niveles tempranos del horizonte Ubaid se reconocen en sitios como Tell el-Oueili. Según yacimiento y sistema de clasificación, se sitúan en el séptimo y sexto milenio a. C.; en el sur la tradición llega aproximadamente hasta el comienzo del cuarto milenio. El término Ubaid 0 se acuñó después de establecerse las fases clásicas de Eridu, Hajji Muhammad y Ubaid temprano y tardío. No se debe convertir las subdivisiones en una sucesión uniforme para todas las regiones. Una datación obtenida en un lugar no fecha automáticamente una vasija semejante encontrada cientos de kilómetros más al norte. [1,2]
 
@@ -52,7 +63,7 @@ La irrigación, incluso relativamente modesta, puede hacer productivos suelos cu
 
 <figure class="figura-contexto"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Bowl_MET_DP104228_%28cropped%29.jpg/960px-Bowl_MET_DP104228_%28cropped%29.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail" alt="Cuenco pintado de Ubaid procedente de la necrópolis de Eridu. La decoración geométrica se identifica en piezas de contextos diferentes; no constituye un alfabeto ritual descifrado." width="960" height="509" loading="lazy" decoding="async" referrerpolicy="no-referrer"><figcaption>Cuenco pintado de Ubaid procedente de la necrópolis de Eridu. La decoración geométrica se identifica en piezas de contextos diferentes; no constituye un alfabeto ritual descifrado. Crédito: This file was donated to Wikimedia Commons as part of a project by the Metropolitan Museum of Art . See the Image and Data Resources Open Access Policy · <a href="https://commons.wikimedia.org/wiki/File:Bowl_MET_DP104228_(cropped).jpg">Ficha de Wikimedia Commons</a> · <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en">CC0</a>. [12]</figcaption></figure>
 
-### El cuarto milenio y la ciudad de Uruk
+#### El cuarto milenio y la ciudad de Uruk
 
 Hacia el cuarto milenio aumentaron la densidad de asentamientos y el tamaño de determinados núcleos del sur. Uruk destaca por la escala de sus monumentos, la fabricación especializada de objetos y los documentos administrativos. Sus periodos temprano, medio y tardío no tienen fronteras idénticas en toda la red de excavaciones. Para la fase tardía suelen emplearse fechas aproximadas de la segunda mitad del cuarto milenio; la escritura protocuneiforme y la administración urbana continuaron en el tránsito hacia el tercero. [4,5]
 
@@ -60,7 +71,7 @@ La designación Jemdet Nasr identifica conjuntos de finales del cuarto y princip
 
 Tampoco existe una oposición simple entre una aldea igualitaria y una ciudad gobernada por un rey sacerdote. Las diferencias entre viviendas, entierros y productos artesanales pueden preceder a una burocracia monumental; la urbanización no suprime necesariamente la autonomía doméstica ni la diversidad de prácticas rituales. Uruk desarrolló instituciones de gran capacidad organizativa, mientras otros núcleos elaboraron respuestas propias a los contactos con ellas. [2,6,9]
 
-## Eridu: arquitectura, estratos y ofrendas
+### Eridu: arquitectura, estratos y ofrendas
 
 Eridu, Tell Abu Shahrain, fue una de las ciudades cuyo prestigio religioso se mantiene en textos del tercer y segundo milenio. Los himnos posteriores la asocian al dios Enki y a su morada. En su secuencia prehistórica aparecen edificios con instalaciones y equipamiento que los excavadores interpretaron como lugares de culto. Se han señalado, entre otros elementos, la reiteración de la ubicación, plataformas, nichos y posibles depósitos de ofrendas.
 
@@ -68,13 +79,13 @@ Una secuencia de edificios superpuestos es una fuente excepcional, pero no permi
 
 La reiteración de una planta y la inversión de trabajo colectivo sugieren la importancia social del emplazamiento. Remodelar un edificio supone preparar suelo, fabricar ladrillos, transportar materiales y acordar su distribución interior. En algunos templos mesopotámicos históricamente documentados, la construcción y la renovación de la morada divina se convierten en actos de devoción y legitimación. Para el periodo Ubaid, esa asociación es una comparación útil, no el testimonio de un texto contemporáneo.
 
-### La planta tripartita y el espacio doméstico
+#### La planta tripartita y el espacio doméstico
 
 Los edificios tripartitos tienen una sala longitudinal central flanqueada por dependencias menores. La forma aparece en contextos domésticos y monumentales. Por ello, no se puede clasificar un edificio como templo simplemente contando habitaciones. Su posición respecto al asentamiento, el acceso, la continuidad de las instalaciones, los depósitos asociados y la inversión arquitectónica aportan criterios complementarios. Los usos pueden variar con el tiempo: un lugar doméstico puede asumir tareas comunales y viceversa. [2,6]
 
 En los edificios cuya interpretación religiosa está mejor sustentada, las instalaciones bajas invitan a considerar acciones como depositar productos, celebrar comidas o mantener objetos en un lugar reconocido. No sabemos si quienes accedían al recinto lo hacían todos juntos, si había restricciones de sexo o edad, ni cuál era el orden de una ceremonia. El adobe conserva el límite de un espacio, no la identidad de todos los cuerpos y sonidos que lo ocuparon.
 
-## Cerámica, figurillas y entierros
+### Cerámica, figurillas y entierros
 
 La cerámica pintada de Ubaid incluye recipientes con decoraciones oscuras sobre una superficie clara. Su distribución ayudó a identificar relaciones entre regiones, pero la adopción de formas cerámicas no requiere la adopción de un dios común. El intercambio de objetos y conocimientos de alfarería puede acompañar visitas, matrimonios, movilidad artesanal y redes económicas. El análisis petrográfico y químico, cuando está disponible, permite distinguir una pieza importada de una copia local.
 
@@ -82,13 +93,13 @@ El análisis de la posición de recipientes en un entierro permite distinguir co
 
 <figure class="figura-contexto"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Fragment_of_a_lizard-headed_clay_figurine._From_Uruk_%28Warka%29%2C_Iraq._Ubaid_period%2C_5800-4000_BCE._Sulaymaniyah_Museum%2C_Iraq.jpg/960px-Fragment_of_a_lizard-headed_clay_figurine._From_Uruk_%28Warka%29%2C_Iraq._Ubaid_period%2C_5800-4000_BCE._Sulaymaniyah_Museum%2C_Iraq.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail" alt="Fragmento de figurilla de arcilla con cabeza de rasgos alargados. Su forma no identifica una especie sobrenatural ni una divinidad conocida por textos." width="960" height="886" loading="lazy" decoding="async" referrerpolicy="no-referrer"><figcaption>Fragmento de figurilla de arcilla con cabeza de rasgos alargados. Su forma no identifica una especie sobrenatural ni una divinidad conocida por textos. Crédito: Osama Shukir Muhammed Amin FRCP(Glasg) · <a href="https://commons.wikimedia.org/wiki/File:Fragment_of_a_lizard-headed_clay_figurine._From_Uruk_(Warka),_Iraq._Ubaid_period,_5800-4000_BCE._Sulaymaniyah_Museum,_Iraq.jpg">Ficha de Wikimedia Commons</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a>. [13]</figcaption></figure>
 
-### Las llamadas figurillas de cabeza de lagarto
+#### Las llamadas figurillas de cabeza de lagarto
 
 Ciertas figurillas del sur mesopotámico tienen ojos marcados y un perfil de cabeza estilizado que recuerda a un reptil. Algunas representan figuras femeninas, incluso con un niño. La denominación descriptiva no significa que las personas de Ubaid imaginaran necesariamente dioses reptilianos. Es frecuente que un estilo figurativo seleccione pocos rasgos, exagere otros y represente los cuerpos de manera no naturalista. Su contexto de hallazgo es más útil para estudiar su función que una semejanza anatómica superficial.
 
 Las identificaciones de todas las figuras femeninas como una diosa madre han sido muy discutidas en el estudio de la prehistoria del Oriente Próximo. Una figura que parece amamantar puede materializar relaciones familiares, maternidad, cuidado, narraciones o prácticas rituales; estas posibilidades no son mutuamente excluyentes. La falta de escritura impide adjudicar a cada pieza un nombre. La frecuencia relativa de representaciones femeninas y masculinas tampoco establece por sí sola la estructura política ni el lugar de las mujeres reales en la sociedad.
 
-## El paso a las instituciones urbanas
+### El paso a las instituciones urbanas
 
 La extensión de Uruk y la aparición de arquitectura monumental requirieron procedimientos capaces de coordinar personas, materias primas y productos. No se trató exclusivamente de una cuestión de cantidad de habitantes: algunos trabajos necesitaron especialistas; ciertas materias, como piedra apta para esculturas y cilindros, debían llegar de lugares donde podían obtenerse; mantener almacenes y actividades recurrentes planteó necesidades de registro. La contabilidad moderna no debe proyectarse íntegramente sobre aquellos sistemas, pero los documentos más antiguos permiten observar el esfuerzo por hacer comparables cantidades y categorías.
 
@@ -98,9 +109,9 @@ Una institución monumental pudo depender de campos, rebaños, talleres, hogares
 
 Los cuencos de borde biselado aparecen en numerosos lugares del cuarto milenio. Se fabricaban con relativa rapidez y su forma poco elaborada contrasta con otras clases de cerámica. Se han interpretado como medidas o recipientes de raciones entregadas por instituciones, como moldes de pan y como recipientes con funciones múltiples. Si se emplearon para proporcionar comida a trabajadores, conectan la administración con actividades cotidianas. Su abundancia cerca de un edificio monumental no convierte cada porción de alimento en una ofrenda a un dios. [4,9]
 
-## Los complejos monumentales de Uruk
+### Los complejos monumentales de Uruk
 
-### Eanna y el recinto asociado posteriormente con An
+#### Eanna y el recinto asociado posteriormente con An
 
 Los sectores monumentales de Uruk se designan convencionalmente Eanna y Anu a partir de su historia posterior. Las excavaciones muestran edificios a escalas y con técnicas muy distintas, entre ellas muros decorados con pequeños conos, grandes plataformas y salas organizadas mediante ejes de circulación. La relación entre los edificios y las instituciones históricas es una cuestión más compleja que identificar dos templos dedicados desde el principio a Inanna y An. Los nombres se utilizan para identificar sectores topográficos; no todos son nombres contemporáneos de las construcciones del cuarto milenio. [4]
 
@@ -110,13 +121,15 @@ La técnica de insertar conos coloreados o de materiales contrastantes en un mur
 
 <figure class="figura-contexto"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Pergamon_Museum_Cone_mosaics_from_temple_district_facade_of_Eanna_in_Uruk_8330.jpg/960px-Pergamon_Museum_Cone_mosaics_from_temple_district_facade_of_Eanna_in_Uruk_8330.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail" alt="Conos y presentación museográfica de una fachada del distrito monumental de Eanna. La exposición permite apreciar una técnica de revestimiento, no la totalidad del alzado original." width="960" height="640" loading="lazy" decoding="async" referrerpolicy="no-referrer"><figcaption>Conos y presentación museográfica de una fachada del distrito monumental de Eanna. La exposición permite apreciar una técnica de revestimiento, no la totalidad del alzado original. Crédito: Dosseman · <a href="https://commons.wikimedia.org/wiki/File:Pergamon_Museum_Cone_mosaics_from_temple_district_facade_of_Eanna_in_Uruk_8330.jpg">Ficha de Wikimedia Commons</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a>. [16]</figcaption></figure>
 
-### La plataforma y el llamado Templo Blanco
+#### La plataforma y el llamado Templo Blanco
 
 En el sector conocido como Anu se levantó un edificio sobre una gran terraza artificial, denominado Templo Blanco por el tratamiento de sus superficies. El ascenso al recinto modifica la relación visual entre quien participa y el paisaje. La elevación permite distinguir el volumen en la llanura y controlar la circulación. No debe imaginarse como una versión idéntica de los zigurats escalonados construidos después en el tercer y segundo milenios: existen afinidades arquitectónicas y funciones interpretadas como ceremoniales, pero también diferencias en técnica, escala y contexto histórico.
 
+<figure class="figura-contexto"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/White_Temple_ziggurat_in_Uruk.jpg/960px-White_Temple_ziggurat_in_Uruk.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail" alt="Restos de la plataforma del Templo Blanco de Uruk; se distingue el sitio arqueológico conservado de una reconstrucción del alzado." width="960" height="570" loading="lazy" decoding="async" referrerpolicy="no-referrer"><figcaption>Restos de la plataforma del Templo Blanco de Uruk; se distingue el sitio arqueológico conservado de una reconstrucción del alzado. Crédito: tobeytravels · <a href="https://commons.wikimedia.org/wiki/File:White_Temple_ziggurat_in_Uruk.jpg">Ficha de Wikimedia Commons</a> · <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a>. [31]</figcaption></figure>
+
 La altura es un recurso espacial, no una prueba automática de una cosmología de niveles celestes. Un edificio elevado puede expresar prestancia y continuidad, reducir inconvenientes del terreno e introducir accesos diferenciados. Interpretar su sentido religioso requiere combinar la arquitectura con otros datos. Como la documentación escrita del periodo es sobre todo administrativa, no contamos con una descripción de lo que se pensaba que sucedía cuando se ascendía a él.
 
-## La imagen ritual: el vaso y la máscara de Warka
+### La imagen ritual: el vaso y la máscara de Warka
 
 <figure class="figura-contexto"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Warka_Vase_at_the_Sumerian_Gallery_of_the_Iraq_Museum.jpg/960px-Warka_Vase_at_the_Sumerian_Gallery_of_the_Iraq_Museum.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail" alt="Vaso de Warka conservado en el Museo de Irak. Sus registros esculpidos coordinan vegetación, animales, portadores de productos y una escena de entrega ante una figura femenina." width="960" height="1973" loading="lazy" decoding="async" referrerpolicy="no-referrer"><figcaption>Vaso de Warka conservado en el Museo de Irak. Sus registros esculpidos coordinan vegetación, animales, portadores de productos y una escena de entrega ante una figura femenina. Crédito: Osama Shukir Muhammed Amin FRCP(Glasg) · <a href="https://commons.wikimedia.org/wiki/File:Warka_Vase_at_the_Sumerian_Gallery_of_the_Iraq_Museum.jpg">Ficha de Wikimedia Commons</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a>. [17]</figcaption></figure>
 
@@ -128,7 +141,7 @@ Se suele identificar a la figura femenina superior con Inanna o con una represen
 
 La llamada máscara de Warka es un rostro femenino tallado en piedra, concebido probablemente como parte de una figura compuesta. Su superficie conserva cavidades y zonas de inserción. En una imagen que combinaba materiales, los componentes de distinta procedencia podían tener valores propios y producir efectos visuales que se pierden al contemplar solo la cara conservada. La pieza se asocia tradicionalmente con una representación de Inanna; no porta una inscripción que cierre el debate. La forma humana del rostro demuestra capacidad de representación, no por sí misma una creencia definida sobre la apariencia corporal de lo divino.
 
-## Sellos, signos y administración
+### Sellos, signos y administración
 
 <figure class="figura-contexto"><img src="https://upload.wikimedia.org/wikipedia/commons/d/db/Cilindro_sello_Uruk.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail_unscaled" alt="Sello cilíndrico atribuido al horizonte de Uruk y reproducción de su impronta. El cilindro se rodaba sobre arcilla blanda para obtener una escena continua." width="960" height="640" loading="lazy" decoding="async" referrerpolicy="no-referrer"><figcaption>Sello cilíndrico atribuido al horizonte de Uruk y reproducción de su impronta. El cilindro se rodaba sobre arcilla blanda para obtener una escena continua. Crédito: Pablo Ibarra Alfonso · <a href="https://commons.wikimedia.org/wiki/File:Cilindro_sello_Uruk.jpg">Ficha de Wikimedia Commons</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a>. [19]</figcaption></figure>
 
@@ -142,15 +155,15 @@ Los primeros sistemas de registro emplearon fichas, marcas y dispositivos de arc
 
 La concentración administrativa no obliga a suponer que toda la escritura naciera de una sola necesidad ni que todas las ofrendas fueran registrados de la misma manera. La capacidad de anotar cantidades crea una nueva dimensión del control económico, incluido el suministro de instituciones vinculadas con el culto. Mientras tanto, los gestos de devoción, las narraciones orales y las prácticas domésticas dejaron huellas mucho menos directas que los registros conservados.
 
-## Contactos regionales
+### Contactos regionales
 
-### El Ubaid fuera del sur
+#### El Ubaid fuera del sur
 
 Las semejanzas entre cerámica y arquitectura encontradas en la Mesopotamia septentrional y el golfo Pérsico suscitaron distintas explicaciones sobre la expansión de Ubaid. La movilidad de alfareros, grupos familiares, comerciantes y conocimientos forma parte de modelos propuestos. Los conjuntos híbridos recuerdan que las comunidades receptoras seleccionaban y adaptaban características externas. El repertorio común era compatible con tradiciones locales. [2,7]
 
 Las investigaciones en lugares costeros de Kuwait estudian el contacto entre comunidades neolíticas de Arabia y la esfera Ubaid. Los restos de embarcaciones y materiales bituminosos ilustran la importancia del transporte marítimo temprano. Aun aceptando una red de intercambios, no disponemos de suficientes testimonios para afirmar que los navegantes propagaron una cosmogonía única a lo largo de toda la costa. [7,8]
 
-### La expansión de Uruk y sus límites
+#### La expansión de Uruk y sus límites
 
 En el norte y en el alto Éufrates aparecen ciertos asentamientos y materiales con estrecha relación con la cultura urbana meridional. Ha habido debate sobre si constituyen enclaves coloniales, estaciones de intercambio, migraciones de grupos o adaptaciones locales. En la región de Sirwan/alto Diyala, el análisis de Shakhi Kora indica cambios institucionales y una evolución que incluye el abandono de determinadas formas de centralización. Las relaciones entre valle y tierras altas no fueron una marcha inevitable hacia el estado. [9]
 
@@ -158,23 +171,299 @@ En el norte y en el alto Éufrates aparecen ciertos asentamientos y materiales c
 
 Tell Brak, en la actual Siria, incluye un contexto monumental conocido como Templo de los Ojos por la abundancia de pequeñas figuras con rasgos oculares destacados. Sus contextos y formas han sido interpretados en relación con dedicaciones votivas. La prominencia del ojo puede expresar presencia, atención o una identidad visual, pero no equivale automáticamente al posterior mal de ojo ni a un amuleto islámico moderno. Su estudio permite comparar distintos lenguajes visuales de comunidades conectadas sin borrar sus diferencias.
 
-## Simbología y prácticas religiosas: límites de la reconstrucción
+### Simbología y prácticas religiosas: límites de la reconstrucción
 
 En ausencia de himnos contemporáneos legibles, las interpretaciones de los símbolos se construyen comparativamente. El motivo de haces de juncos en la iconografía de Uruk, relacionado con Inanna en contextos históricos, es uno de los indicios que permiten discutir continuidad. Otros motivos, como animales, rosetas, ojos y figuras humanas, son menos específicos. El significado de un signo puede cambiar cuando pasa de una escena ceremonial a una impronta administrativa, una decoración arquitectónica o una inscripción.
 
 La repetición de productos agrícolas, rebaños y escenas de entrega sugiere que las ceremonias podían integrar la producción de alimentos y la redistribución social. El mismo cereal podía cultivarse en un campo familiar, entregarse en un almacén y aparecer en una imagen ritual. Estas situaciones no son equivalentes, aunque muestran conexiones entre economía y culto. No se puede determinar la fórmula de una oración, la duración de un festival ni el nombre de quien la pronunció ante una representación anónima.
 
-### Calendario, vida cotidiana y muerte
+#### Calendario, vida cotidiana y muerte
 
 Las poblaciones agrícolas necesitaban observar ciclos de inundación, siembra, maduración, recolección y almacenamiento. Los cambios estacionales podían facilitar reuniones y trabajos colectivos. Sin calendario inscrito con dedicaciones inequívocas, no conocemos los nombres ni las fechas de las fiestas de Ubaid. El posterior calendario lunar de ciudades sumerias ofrece una comparación histórica, no una plantilla aplicable automáticamente al sexto milenio.
 
 Los entierros, las figurillas y los depósitos asociados a viviendas son testimonios de prácticas que no se reducen a un edificio monumental. Las personas podían recordar a los muertos, cuidar de niños, participar en reuniones y negociar su posición social mediante objetos. La arqueología permite observar dónde se depositaron algunos de esos objetos, pero las palabras y relatos que dieron sentido a las acciones se perdieron.
 
-## Herencia en Mesopotamia y en Susiana
+### Herencia en Mesopotamia y en Susiana
 
 Los habitantes de ciudades sumerias posteriores hicieron de la construcción de templos, el cuidado de las imágenes divinas y las ofrendas actividades centrales registradas por escrito. Los lugares de Eridu y Uruk adquirieron una historia religiosa documentable con nombres como Enki e Inanna. Las tradiciones de lengua acadia incorporaron igualmente esas ciudades y numerosas deidades a sus propios repertorios. La continuidad del espacio, la arquitectura y determinadas prácticas administrativas no obliga a que todas las creencias permanecieran intactas.
 
 En Susiana, Susa y otros sitios muestran conexiones con sistemas materiales y administrativos mesopotámicos, pero desarrollaron trayectorias propias. El mundo elamita no puede deducirse como una simple rama de una religión Ubaid identificable. La relación gráfica en Relitree indica antecedentes culturales y contactos regionales; el artículo [[elamita|Religión elamita]] aborda la documentación posterior. El objetivo de esta ficha es leer la transición hacia la religión históricamente documentada sin atribuir a los indicios prehistóricos más precisión de la que permiten.
+
+## La escala temporal: cómo se construye la historia de Ubaid
+
+### El problema de las fechas anteriores a la historia escrita
+
+<figure><img src="datos/medios/e55-ubaid-secuencia.svg" alt="Horizontes arqueológicos y fuentes. VII–VI milenios a. C.: Ubaid temprano. Asentamientos, adobe, almacenamiento, cerámica pintada.; V milenio a. C.: Ubaid tardío. Interacciones regionales, edificios colectivos, figurillas y entierros.; IV milenio a. C.: Uruk. Crecimiento de centros urbanos, monumentalidad, sellos y administración.; ca. 3300–2900 a. C.: Uruk tardío y transición. Tablillas protocuneiformes; Uruk III/Jemdet Nasr; paso a la escritura histórica.. Las fases son aproximadas y presentan solapamientos regionales. (Met, ISAC, CDLI)" width="1000" height="579" loading="lazy" decoding="async"><figcaption>Horizontes arqueológicos y fuentes. Las fases son aproximadas y presentan solapamientos regionales. (Met, ISAC, CDLI) Esquema original de Relitree.</figcaption></figure>
+
+Una fecha arqueológica corresponde a un objeto o a una muestra situada en un contexto. La datación de una semilla carbonizada, por ejemplo, puede aproximar el momento en que una planta fue cosechada, quemada y depositada; un fragmento de madera puede haber pertenecido a una rama reciente o a un elemento estructural utilizado durante generaciones. A ello se añade la diferencia entre años radiocarbónicos y fechas calibradas, y la necesidad de expresar incertidumbre estadística. Las secuencias cerámicas comparan la aparición y modificación de tipos de recipientes; permiten ordenar capas y relacionarlas con otras excavaciones, pero no aportan por sí mismas un año de calendario. Una cronología regional integra estas líneas de evidencia. [2]
+
+En el clima de la Baja Mesopotamia, el material orgánico no se conserva de manera uniforme. Muchos lugares antiguos quedaron enterrados bajo sedimentos fluviales y después bajo ocupaciones mucho más recientes. Esto afecta a las posibilidades de descubrir las viviendas de las primeras comunidades instaladas en la llanura. No sabemos si las zonas sin yacimientos conocidos carecían de habitantes: puede ocurrir que sus restos estén a una profundidad difícil de alcanzar. Por eso las distribuciones arqueológicas dependen también de la geología, de las zonas prospectadas y de la historia de la investigación.
+
+El conocimiento de Ubaid se formó inicialmente al comparar estratos en el sur de Irak. La excavación de nuevos sitios, como Tell el-Oueili, permitió reconocer repertorios anteriores a las fases que se habían definido en Eridu. La división en fases responde al cambio de formas, superficies, pigmentos y decoraciones, no a nombres de dinastías ni a reformas religiosas. Una vasija pintada puede sobrevivir a la introducción de un nuevo estilo y ser utilizada en un enterramiento mucho después de su fabricación. En consecuencia, incluso una pieza característica debe interpretarse junto a los demás materiales de su depósito. [1, 2]
+
+### El asentamiento de Tell el-Oueili
+
+Tell el-Oueili permite discutir las primeras estrategias de adaptación a un paisaje donde más adelante se establecerían grandes ciudades. En las fases tempranas, la arquitectura habitacional y las instalaciones destinadas al almacenamiento indican actividades de planificación que no se explican únicamente por la presencia de una población residente. Construir en adobe exige conocimiento del comportamiento de la mezcla de barro y materia vegetal; mantener lugares para almacenar excedentes requiere protegerlos de humedad, animales, desgaste y acceso no autorizado.
+
+<figure class="figura-contexto"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Ubaid_III_pottery_jar_5300-4700_BC_Louvre_Museum.jpg/960px-Ubaid_III_pottery_jar_5300-4700_BC_Louvre_Museum.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail" alt="Vasija de cerámica de Ubaid III, conservada en el Louvre. Su cronología y forma ayudan a comparar repertorios materiales." width="960" height="720" loading="lazy" decoding="async" referrerpolicy="no-referrer"><figcaption>Vasija de cerámica de Ubaid III, conservada en el Louvre. Su cronología y forma ayudan a comparar repertorios materiales. Crédito: ALFGRN · <a href="https://commons.wikimedia.org/wiki/File:Ubaid_III_pottery_jar_5300-4700_BC_Louvre_Museum.jpg">Ficha de Wikimedia Commons</a> · <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a>. [29]</figcaption></figure>
+
+La disposición de estructuras que se interpretan como relacionadas con el almacenamiento ayuda a formular preguntas sobre la propiedad y gestión de los recursos. Pudo haber habitaciones de una familia, depósitos compartidos o espacios administrados por grupos más amplios. Antes de conocer el nombre de una institución, lo prudente es describir la relación física entre instalaciones y viviendas. Decidir quién podía entrar en un almacén y cómo se distribuían los productos es una cuestión histórica importante, pero no se resuelve simplemente con su superficie. En el caso de las aldeas tempranas, estas cuestiones permiten considerar mecanismos de cooperación y diferenciación social anteriores a los estados. [2, 6]
+
+Una relación entre almacenamiento y religión es posible en sociedades agrícolas donde las reuniones ceremoniales y el trabajo colectivo se vinculan. Incluso si una comunidad almacenara parte de su producción para una celebración, distinguir esa reserva de la destinada a la siembra o a intercambios sería difícil sin otro indicio. La comparación con registros mesopotámicos posteriores orienta preguntas sobre la relación entre instituciones y producción de alimentos. No autoriza a asignar al edificio una función de templo si los datos de su excavación no la sustentan.
+
+### Tell al-Ubaid y los problemas de los yacimientos pluriperiodo
+
+Tell al-Ubaid se encuentra en la región de Ur. Su nombre se convirtió en el de un horizonte arqueológico más amplio tras el reconocimiento de materiales prehistóricos distintivos, pero el sitio también es célebre por testimonios de ocupaciones posteriores. En particular, el santuario de Ninhursag de época dinástica y sus piezas de decoración pertenecen a una sociedad que ya disponía de escritura e inscripciones regias. La coincidencia del lugar de hallazgo no convierte esos relieves e inscripciones en testimonios neolíticos.
+
+La decoración de un friso monumental con animales o figuras asociadas a la diosa Ninhursag es evocadora para comprender el desarrollo de los templos del tercer milenio. La cerámica Ubaid, en cambio, constituye una clase de evidencia anterior. Una colección de museo puede incluir piezas del mismo yacimiento separadas por milenios; por ello, el número de registro y la identificación del periodo son tan importantes como el nombre del tell. El visitante que busca imágenes de Ubaid debe distinguir el nombre del sitio arqueológico del periodo al que se atribuye el objeto.
+
+Otro error consiste en reunir en una misma categoría religiosa las piezas halladas en Ur, Eridu y Uruk porque pertenecen a museos o excavaciones vinculados a Mesopotamia meridional. Los nombres de las ciudades se usan convencionalmente para describir sitios que existían antes de que su nombre histórico esté documentado. La continuidad del asentamiento establece un vínculo espacial importante; la continuidad de sus habitantes, instituciones y tradiciones debe demostrarse caso por caso.
+
+### Hajji Muhammad y las fases de decoración pintada
+
+El repertorio de Hajji Muhammad, conocido por un yacimiento de la región meridional y por depósitos de otros lugares, destaca dentro de la clasificación Ubaid por la manera en que se organizan los campos de decoración. La pintura oscura sobre una superficie clara puede cubrir zonas extensas y producir contrastes muy marcados. Las formas de las vasijas y los motivos ofrecen a los arqueólogos un conjunto de indicadores para estudiar contactos y cambios.
+
+<figure class="figura-contexto"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Handmade_pottery_jar_painted_with_geometric_designs._From_Iraq._Ubaid-Eridu_period%2C_5500-4000_BCE._Sulaymaniyah_Museum%2C_Iraq.jpg/960px-Handmade_pottery_jar_painted_with_geometric_designs._From_Iraq._Ubaid-Eridu_period%2C_5500-4000_BCE._Sulaymaniyah_Museum%2C_Iraq.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail" alt="Recipiente pintado del horizonte Ubaid-Eridu; fotografía de su decoración geométrica." width="960" height="693" loading="lazy" decoding="async" referrerpolicy="no-referrer"><figcaption>Recipiente pintado del horizonte Ubaid-Eridu; fotografía de su decoración geométrica. Crédito: Osama Shukir Muhammed Amin FRCP(Glasg) · <a href="https://commons.wikimedia.org/wiki/File:Handmade_pottery_jar_painted_with_geometric_designs._From_Iraq._Ubaid-Eridu_period,_5500-4000_BCE._Sulaymaniyah_Museum,_Iraq.jpg">Ficha de Wikimedia Commons</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a>. [33]</figcaption></figure>
+
+Para estudiar el significado de un motivo geométrico se necesita comparar su soporte y situación. Una misma trama puede aparecer sobre diferentes formas de recipiente, modificarse para adaptarse a un borde o ocupar el interior de un cuenco visible durante su uso. Esa adaptación muestra una relación entre superficie y diseño, pero no proporciona una traducción de los signos. Dos vasijas que presentan zigzags no representan necesariamente el agua, del mismo modo que unas bandas de triángulos no tienen por fuerza una interpretación montañosa.
+
+Las técnicas de pintura revelan decisiones de producción: preparación de pigmentos, tratamientos de la superficie, tiempos de cocción y aprendizaje de patrones. Es posible que en determinadas comunidades la identificación social se expresara por el estilo de los recipientes. Una tradición artesanal compartida puede participar en celebraciones y en la presentación de productos, y variar al entrar en contacto con otras comunidades. Las diferencias de estilo sirven para reconocer esas relaciones sin necesidad de inventar una clave religiosa para todos los patrones.
+
+## Anatomía de la excavación y arquitectura ceremonial
+
+### Leer un edificio de adobe
+
+<figure><img src="datos/medios/e55-ubaid-evidencia.svg" alt="De un hallazgo a una interpretación religiosa. Objeto: Dato material. Forma, material, desgaste y procedencia.; Depósito: Contexto de excavación. Vivienda, tumba, relleno, plataforma o recinto colectivo.; Comparación: Hipótesis. Ofrenda, reunión, dedicación, almacenamiento u otra función.; Límite: Afirmación comprobable. Sin inscripciones legibles no se conocen nombres divinos ni liturgias completas.. Esquema metodológico: no presupone que todo objeto o edificio tuvo una función cultual." width="1000" height="579" loading="lazy" decoding="async"><figcaption>De un hallazgo a una interpretación religiosa. Esquema metodológico: no presupone que todo objeto o edificio tuvo una función cultual. Esquema original de Relitree.</figcaption></figure>
+
+El adobe permite crear muros relativamente gruesos con recursos locales, pero exige cimentación, mantenimiento y protección de zonas expuestas al agua. En una excavación, diferenciar el ladrillo de los estratos de relleno requiere observar colores, texturas, impresiones, juntas y relaciones espaciales. La parte de una pared que sobresalía por encima del suelo original puede haber desaparecido casi enteramente. Por ello, es habitual que una planta excavada se conserve con claridad mientras la elevación permanece incierta.
+
+La situación de puertas, ventanas, techos y recorridos se reconstruye de manera desigual. Una interrupción del muro con un umbral conservado indica un paso con más seguridad que una abertura deducida para completar un plano simétrico. Las vigas y cubiertas vegetales suelen perderse. La proporción entre una sala central y espacios laterales permite estudiar la organización de actividades, pero para estimar la capacidad del edificio habría que conocer su altura, mobiliario, accesos, ocupación efectiva y uso de cada habitación.
+
+En niveles superpuestos pueden encontrarse rellenos consolidando la estructura previa, superficies de uso de diferentes épocas y muros que no existieron al mismo tiempo. Si se dibujan todos juntos sin distinguir fases, aparece una planta que jamás estuvo en pie como un único edificio. El análisis estratigráfico busca precisamente reconstruir esos episodios de construcción y abandono. En Eridu, las sucesivas fases de los edificios de culto ofrecen una perspectiva sobre el mantenimiento de un emplazamiento durante un tiempo considerable.
+
+### La interpretación de Eridu en la historia de la arqueología
+
+La asociación de Eridu con el dios Enki ocupa una posición importante en las tradiciones escritas de Sumer. Cuando los primeros excavadores reconocieron debajo del área de culto histórica los restos de estructuras mucho más antiguas, surgió una interpretación de larga continuidad ritual. La reiteración del lugar, las instalaciones interiores y los elementos considerados altares o soportes de ofrendas proporcionan motivos para examinarla. La comparación histórica es especialmente atractiva porque permite relacionar un nombre conocido con un paisaje de arquitectura prehistórica.
+
+Los estratos iniciales, sin embargo, pertenecen a comunidades cuya lengua y denominaciones de entidades sobrenaturales no conocemos. Es posible que ciertas prácticas de dedicación se conservaran mientras cambiaban los nombres, relatos o formas institucionales. También pueden haberse superpuesto edificios con usos distintos. La excavación no recupera una serie completa de letreros identificando a la divinidad de cada edificio. Por eso se debe distinguir la persistencia física de una zona ceremonial de la persistencia demostrada de una personalidad divina.
+
+Los depósitos de restos de animales y alimentos atribuidos a la zona de culto se han utilizado al formular interpretaciones de ofrendas, incluida la presencia de peces en el caso de Eridu. La pesca tenía importancia práctica en ambientes húmedos, y el consumo de pescado deja restos semejantes en ámbitos ordinarios. Para diferenciar una ofrenda de un resto de preparación o comida se necesita atender a la concentración, selección y posición de los huesos, su asociación con instalaciones y la historia de formación del depósito. La interpretación ceremonial es más sólida cuando varios tipos de evidencia convergen.
+
+Un altar o banqueta interpretados como soporte de ofrendas no indican qué tipo de producto se ofrecía a diario, qué fórmulas se pronunciaban o cómo se elegía al responsable de realizar la acción. En épocas posteriores, la existencia de registros económicos permite identificar suministros destinados a templos y a dioses concretos. En Eridu prehistórico el instrumento de investigación es distinto. El análisis de su arquitectura debe aprovecharse para comprender qué formas de actividad eran posibles sin llenar con narraciones modernas aquello que no se conserva.
+
+### Casa, comunidad y monumentalidad en el norte
+
+La comparación con otros asentamientos de Mesopotamia ayuda a poner a prueba la interpretación de los edificios tripartitos. En Tell Abada, en la región de Hamrin, se documentaron edificios y conjuntos domésticos vinculados al repertorio Ubaid. La organización por habitaciones y la presencia de objetos de uso cotidiano permiten estudiar hogares cuya arquitectura no se reduce a refugios de una sola estancia. Las variaciones de tamaño y situación hacen posible discutir especialización y desigualdades internas en la comunidad.
+
+<figure class="figura-contexto"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Pottery_bowl_from_Telul_eth-Thalathat%2C_Iraq._Ubaid_period%2C_c._5000_BCE._Iraq_Museum.jpg/960px-Pottery_bowl_from_Telul_eth-Thalathat%2C_Iraq._Ubaid_period%2C_c._5000_BCE._Iraq_Museum.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail" alt="Cuenco de Telul eth-Thalathat, norte de Irak, del horizonte Ubaid; demuestra la amplitud regional del repertorio cerámico." width="960" height="792" loading="lazy" decoding="async" referrerpolicy="no-referrer"><figcaption>Cuenco de Telul eth-Thalathat, norte de Irak, del horizonte Ubaid; demuestra la amplitud regional del repertorio cerámico. Crédito: Osama Shukir Muhammed Amin FRCP(Glasg) · <a href="https://commons.wikimedia.org/wiki/File:Pottery_bowl_from_Telul_eth-Thalathat,_Iraq._Ubaid_period,_c._5000_BCE._Iraq_Museum.jpg">Ficha de Wikimedia Commons</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a>. [30]</figcaption></figure>
+
+Participar en una forma arquitectónica extendida no significa obedecer a un centro político común. Los habitantes pudieron adoptar soluciones constructivas útiles, adaptar plantas a la vida de sus grupos domésticos y expresar al mismo tiempo diferencias regionales. Un mismo diseño básico puede convertirse en una residencia, un espacio de trabajo o un edificio de reunión mediante cambios en las instalaciones, circulaciones y relaciones con otras estructuras. Esas transformaciones ilustran por qué la arquitectura de culto posterior puede guardar afinidades con edificios de uso diferente.
+
+En Tepe Gawra, al norte de la llanura meridional, la secuencia de edificios y objetos ofrece otros datos sobre diferenciación social y espacios colectivos. El análisis de la distribución de bienes, enterramientos e instalaciones permite examinar desigualdades en una trayectoria local. Si se identifica un edificio ceremonial destacado no se sigue de ello que exista ya una red de templos subordinados a un santuario del sur. Para proponer una organización interregional harían falta indicadores de relaciones recurrentes de autoridad y gestión, no únicamente semejanzas de techos o plantas. [2]
+
+La arquitectura de las regiones septentrionales también incluye soluciones relacionadas con disponibilidad de terrenos, lluvias y materias primas diferentes de las meridionales. Un edificio levantado en una llanura con posibilidad de producir grano de secano no depende de la misma manera de la gestión del agua que una vivienda junto a humedales aluviales. Estos contrastes ayudan a entender por qué la adopción de estilos semejantes puede acompañar estrategias económicas distintas.
+
+### Trabajo, especialización y autoridad
+
+En una aldea, la construcción de una casa puede convocar ayuda de vecinos y familiares. Un gran edificio público requiere una escala de coordinación mayor y, en ocasiones, conocimientos especializados. Fabricar cantidades considerables de adobe es una actividad que puede realizarse de manera estacional. Si la construcción se concentra mientras una parte de los trabajadores está disponible, depende de cómo se organizan otros trabajos, como la atención al ganado, la agricultura y preparación de alimentos.
+
+Las instalaciones de un edificio monumental pueden emplear materiales que no son necesarios en una estructura doméstica ordinaria. Si se importan piedras, maderas o determinados pigmentos, alguien debió acordar su traslado y asignación. La existencia de esos trabajos permite considerar formas de autoridad capaces de convocar personas y recursos. No demuestra qué cargo poseía la autoridad ni sus derechos sobre quienes participaban. Puede haber diferencias entre una organización basada en reuniones comunales, una élite doméstica y una autoridad institucional con funcionarios.
+
+La arqueología de la producción encuentra incluso dificultades para identificar cuándo una habilidad se convirtió en oficio a tiempo completo. Un alfarero puede trabajar parte del año para el hogar y otra parte para entregar productos a otros. La uniformidad de recipientes puede resultar de la transmisión de conocimiento entre numerosos productores o de una fabricación concentrada. El estudio de desechos, hornos, herramientas y distribución de piezas permite comparar ambas posibilidades.
+
+Con el surgimiento de instituciones urbanas, la gestión de trabajo y materias primas aparece reflejada en objetos administrativos. Las diferencias de tamaño de los edificios y las huellas de producción revelan una transformación previa a la escritura. Comparar ambos momentos permite observar cómo acciones colectivas antes no registradas por escrito se convirtieron en tareas que una administración podía enumerar. Lo que cambia no es solo el volumen de trabajo, sino la capacidad de clasificar y comunicar operaciones entre una autoridad y sus dependientes.
+
+## Comunidades, recursos y ámbitos donde se desarrolla el ritual
+
+### Paisajes de agua, arcilla y vegetación
+
+La dependencia de agua en el sur mesopotámico adoptó formas diversas. En una región de ríos de pendiente baja, un cambio de cauce puede alterar el acceso a terrenos cultivables y humedales. El acceso a agua permite combinar regadío, pesca, obtención de juncos, cría de animales y transporte fluvial. Las comunidades no se encontraban necesariamente frente a un paisaje uniforme de campos de cereal; en límites de humedales había distintas posibilidades de subsistencia.
+
+La construcción de pequeñas instalaciones de conducción, almacenamiento y distribución expresa conocimiento de los momentos del año en los que cambia la disponibilidad del recurso. Gestionar un canal puede implicar conservarlo libre de sedimentos, reparar sus márgenes y resolver desacuerdos de acceso. Es imaginable que acuerdos sobre esa tarea se incorporaran a reuniones y celebraciones. Los registros de Ubaid no permiten identificar una fiesta concreta dedicada a la limpieza de canales; esta es una cuestión que adquiere documentación explícita en épocas con inscripciones.
+
+Los juncos servían como recurso técnico para esteras, cerramientos, embarcaciones y otros objetos. El barro conserva en ocasiones improntas de fibras vegetales. La presencia de un motivo que recuerda una estructura de haces de juncos puede tener un sentido práctico y a la vez simbólico. En el mundo urbano posterior, ciertos haces y estandartes se asocian a lugares sagrados y a Inanna. El proceso de convertir un elemento del paisaje cotidiano en un signo de una institución es un fenómeno cultural que no necesita presuponer desde el comienzo una forma plenamente definida de culto.
+
+### Agricultura, ganadería y selección de productos
+
+Los restos de plantas y animales permiten saber qué recursos se empleaban en alimentos o actividades artesanales. No todos los cultivos dejan la misma huella: las semillas pueden conservarse carbonizadas, mientras fibras, frutas o preparaciones líquidas desaparecen con mayor frecuencia. Los huesos están sometidos a procesos de fragmentación y alteración que afectan a la proporción de especies observada. Por eso no puede equipararse la frecuencia de restos con la importancia cultural de un producto sin establecer los procesos de conservación.
+
+Los animales domésticos podían aportar carne, leche, piel, fuerza y fibras. En una imagen ceremonial pueden seleccionarse rebaños o ejemplares diferenciados de los que formaban la mayoría de animales utilizados cotidianamente. Un espacio donde se preparan alimentos para una reunión amplia deja residuos distintos de una cocina doméstica, pero la interpretación requiere conocer su capacidad, periodicidad y distribución de herramientas. Los rituales comunitarios podían compartir el uso de instalaciones con otras reuniones.
+
+El cereal, además de alimento, es almacenable y divisible. Esta característica facilita su empleo en formas de medición, reparto y obligaciones. La transformación del grano mediante molienda y cocción implica trabajo repetido, y la cantidad necesaria para una reunión puede requerir una coordinación sensible a la disponibilidad de combustible y agua. Los cuencos de borde biselado del horizonte Uruk han suscitado precisamente discusiones sobre la producción concentrada de alimentos o su distribución. La relación entre ración y ceremonia no debe establecerse sin datos contextuales.
+
+En los registros protocuneiformes, los sistemas numéricos varían según las clases de productos y medidas. Una cantidad de grano no se registra de la misma manera que una cantidad de personas o ciertos animales. La existencia de sistemas adaptados a bienes específicos revela un conocimiento práctico complejo. Si una institución destina parte del producto a la atención de una deidad, esa operación puede aparecer expresada con los mismos instrumentos que otros suministros. La escritura permite estudiar la dimensión económica del culto sin reducir a ella el significado del gesto ritual.
+
+### Infraestructura de la reunión
+
+Una reunión colectiva requiere un espacio, formas de circulación y una estimación de la capacidad para producir alimentos y bebidas. Ciertas habitaciones interiores permiten la participación de un grupo pequeño; una terraza exterior puede servir como lugar visible para muchas personas. Estas diferencias importan al interpretar los edificios identificados como ceremoniales. El hecho de que un recinto sea grande no significa que todas las partes estuviesen disponibles simultáneamente a toda la comunidad.
+
+Puede haber zonas empleadas para preparar productos, otras destinadas a exhibirlos y otras para el acceso privilegiado de figuras de autoridad. Estas funciones se examinan por medio de fogones, almacenamientos, banquetas, desgastes del pavimento y relaciones de paso. En las plantas de los edificios monumentales de Uruk hay espacios cuya función suscita debate. Evitar la descripción de toda estancia como capilla permite comprender que una institución dedicada al culto puede tener al mismo tiempo actividades administrativas y productivas.
+
+En sociedades posteriormente documentadas, ciertos actos del culto ocurrían en presencia de especialistas y no se organizaban como una congregación semanal abierta. Es una comparación que ayuda a matizar la idea moderna de «templo» como salón de una iglesia. Para Ubaid y Uruk no se conocen reglas de acceso escritas. Por ello, es preferible describir cómo la arquitectura hace posible separar participantes, controlar recorridos o producir encuentros entre personas antes de afirmar que conocemos sus privilegios específicos.
+
+## De la tradición al símbolo: una lectura de los objetos
+
+### Material, color y tecnología
+
+La selección de piedra en una región aluvial puede indicar que se obtuvo un material mediante una red externa. En un objeto pequeño pero de alto trabajo artesanal, su costo no se mide únicamente por su masa. Su extracción, transporte, pulido y grabado forman parte de la inversión necesaria. Una vasija de piedra podía mantenerse durante largo tiempo y transmisiones sucesivas, mientras una cerámica ordinaria se reemplazaba con relativa frecuencia.
+
+En el vaso y la máscara de Warka se emplearon materiales que permitían producir superficies y relieves de gran calidad. La imagen adquiría propiedades visuales distintas de las de una figurilla de arcilla. La durabilidad, brillo y textura podían contribuir a hacer visible un objeto reservado a contextos especiales. El arqueólogo debe valorar esos recursos técnicos junto a la iconografía; una imagen importada o de piedra no es necesariamente una divinidad, pero puede haber ocupado un lugar excepcional en su entorno.
+
+Los conos empleados en el revestimiento arquitectónico producían patrones de contraste que dependían del agrupamiento de muchas piezas pequeñas. Su preparación y montaje requirieron destreza y coordinación. La superficie decorada transforma la apariencia de un conjunto espacial, y su mantenimiento pudo ser distinto del de una pared doméstica. No es adecuado representar estos muros como mosaicos modernos de teselas planas: sus detalles de fabricación se entienden por los objetos conservados y sus relaciones con el soporte.
+
+### La figurilla como objeto portable
+
+Las figurillas pueden elaborarse de manera relativamente sencilla y circular entre personas, habitaciones y asentamientos. El estudio de aperturas, marcas de manipulación, fracturas y superficies permite investigar cómo se usaron. Algunas pueden haber tenido componentes añadidos, otras pudieron ser intencionadamente fragmentadas o haberse roto por desgaste y deposición. No se debe interpretar automáticamente toda pieza fragmentada como producto de una ceremonia de destrucción.
+
+El contexto de una figurilla en un entierro presenta preguntas distintas del de una encontrada en un relleno de construcción. El relleno puede contener materiales más antiguos mezclados con residuos de distintas actividades. Una pieza colocada junto al cuerpo tiene una asociación más precisa con un acto funerario, aunque su historia anterior permanece abierta. Un objeto que se encuentra en el interior de una vivienda pudo pertenecer al ámbito doméstico o haber sido trasladado a ese lugar tras otra utilización.
+
+La variedad de posturas y estilizaciones de las figurillas Ubaid no se ajusta siempre a una clasificación moderna de juguetes, ídolos o amuletos. Esas categorías pueden compartir rasgos. Una imagen utilizada por un niño o como signo de cuidado familiar no queda fuera necesariamente del ámbito ritual; las relaciones entre edades, protección y vida cotidiana son parte de la religiosidad de comunidades cuya teología no se conoce por escrito.
+
+### El rostro, la mirada y la presencia
+
+Los rostros de piedra, las figuras oculares y las imágenes humanas de varios lugares del cuarto milenio plantean un problema comparativo fascinante. El interés por determinadas partes del cuerpo puede resultar de una convención de visibilidad: ojos grandes, rasgos frontales y facciones acentuadas permiten reconocer una figura aun a cierta distancia. También puede señalar una forma de atención o presencia. Las interpretaciones deben considerar las dimensiones y la posición original de la pieza.
+
+En Tell Brak las figuras oculares remiten a contextos monumentales muy conocidos del norte. Una escultura que representa un cuerpo simplificado y ojos prominentes no necesita un género claramente reconocible. Las diferentes variantes formales se estudian dentro de conjuntos; una figura aislada fotografiada en un museo no informa por sí sola de cómo se disponían todas las demás. La cantidad de objetos recuperados y su concentración son datos importantes para plantear si hubo una práctica de dedicación repetida.
+
+La máscara de Warka posee un tratamiento diferente del rostro. La posibilidad de materiales añadidos en las cavidades y de una figura compuesta resalta el trabajo necesario para crear una imagen más amplia. Los ojos que vemos hoy como huecos no fueron necesariamente concebidos con ese aspecto. Por ello, una reconstrucción moderna debe señalar lo hipotético, y una fotografía del original conservado ofrece una referencia distinta de una simulación completa.
+
+## Las redes de interacción durante Ubaid
+
+### El golfo: H3, As-Sabiyah y la arqueología del transporte
+
+En el extremo norte del actual golfo Pérsico, las investigaciones de H3, en la zona de As-Sabiyah (Kuwait), ofrecen información sobre contactos de comunidades neolíticas con el universo material Ubaid. La presencia de recipientes o fragmentos de una esfera cerámica meridional no obliga a suponer que la población local fuese sustituida. El lugar conserva además testimonios vinculados a tecnologías de navegación, incluido material bituminoso con improntas, estudiado en relación con el revestimiento de embarcaciones. [7, 8]
+
+El transporte de cerámica por agua puede parecer sencillo desde la logística moderna. Para una comunidad con embarcaciones de fibras y madera, exige considerar la capacidad de carga, la estabilidad, los recursos de mantenimiento y los conocimientos de rutas. El agua salobre y la proximidad de entornos costeros modifican las necesidades frente a una travesía fluvial. Una embarcación capaz de transportar bienes y personas conecta lugares con entornos económicos muy diferentes y favorece la circulación de técnicas.
+
+El bitumen es especialmente interesante porque se presta al sellado e impermeabilización. Sus restos pueden conservar la impronta de una estructura vegetal ya desaparecida. El análisis del material y sus fuentes permite estudiar procedencias e intercambios sin necesidad de recuperar una embarcación completa. Al unir esa información a la presencia de cerámica Ubaid se obtiene un cuadro material de contacto. No hay, en cambio, evidencia suficiente para identificar una organización sacerdotal que dirigiera todas esas expediciones.
+
+Los productos de la pesca, el aprovechamiento de animales y el acceso a materias primas podían formar parte de intercambios en los que se consolidaban relaciones de confianza. Compartir comida y ofrecer regalos son mecanismos conocidos en otras sociedades para establecer vínculos, y pueden adquirir dimensión ceremonial. No sabemos si un recipiente de Ubaid llegado al golfo era valorado por su utilidad, procedencia prestigiosa, decoración, contenido o relación con una persona particular. Es posible que varios factores intervinieran a la vez.
+
+El contacto marítimo pone de relieve que una expansión cultural no necesita corresponder a una serie de conquistas. Los modos de intercambio pueden coexistir: desplazamientos cortos de grupos locales, viajes estacionales, transmisión de objetos entre varias comunidades y movilidad individual. La desigualdad de cantidades de cerámica importada y producida localmente orienta la investigación hacia esas posibilidades. El modelo de una sola población que lleva consigo un corpus de creencias idéntico a cada costa simplifica indebidamente el registro.
+
+### El Zagros, Susiana y Chogha Mish
+
+Susiana se sitúa al este de la Baja Mesopotamia, en una región de transición entre llanuras y sistemas montañosos. Sus recursos y rutas permitían contactos prolongados con comunidades del suroeste iraní y de la llanura de los grandes ríos. Susa alcanzó gran importancia histórica, pero no fue el único centro de la región. Chogha Mish ofrece una larga secuencia arqueológica relevante para examinar actividades productivas, arquitectura y procedimientos de administración anteriores o contemporáneos a la urbanización.
+
+Los conjuntos de cerámica de Susiana poseen sus propias clasificaciones internas. En lugar de imponerles la secuencia completa Ubaid como si cada fase hubiera tenido idéntico desarrollo a ambos lados de la frontera actual, los investigadores comparan repertorios y contextos regionales. Las semejanzas indican contactos o relaciones de producción, mientras diferencias en formas y técnicas apuntan a tradiciones locales. Esa pluralidad importa para entender después la diversidad de la religión elamita.
+
+Susa I, nombre arqueológico convencional para un horizonte temprano del sitio, se caracteriza por una cerámica pintada de elaboración notable. Parte del corpus procede de contextos funerarios, lo que permite observar una práctica de deposición diferente de la recuperación de residuos dispersos de viviendas. Figuras de animales y motivos geométricos pueden ocupar amplias zonas visibles de los recipientes. La existencia de una composición armoniosa no demuestra que sus autores intentasen codificar un relato religioso legible.
+
+Susa II presenta importantes relaciones con el horizonte Uruk, incluidas formas de administración y repertorios de sellos. Pero las formas de escritura y organización de Susiana tienen también una trayectoria propia. Las comparaciones entre sus tablillas y las de Uruk permiten reconocer tecnologías de registro próximas y diferencias gráficas o numéricas. Esto apoya un estudio en términos de interacción, no la narración de una colonización doctrinal única que conduzca inevitablemente al panteón documentado de Elam.
+
+Chogha Mish aportó también escenas de sellos que muestran actividades humanas y objetos en composiciones complejas. Las improntas pueden conservarse en soportes cuyo contexto de utilización dice mucho sobre la administración. Que un motivo incluya mobiliario, participantes o música no permite identificar sin duda una ceremonia dedicada a una deidad conocida posteriormente. A cambio, se pueden estudiar los modos de representar una autoridad, reunión o actividad especializada en los distintos centros.
+
+### El norte y las relaciones entre comunidades
+
+En la Mesopotamia septentrional y las áreas vecinas se encuentran materiales relacionados con Ubaid en comunidades que poseían sus propias tradiciones anteriores, entre ellas repertorios asociados a Halaf. La transformación de esas comunidades debe leerse a través de cambios de cerámica, vivienda, economía y redes de movilidad. La continuidad de algunos tipos materiales junto a la introducción de otros muestra que el contacto no produjo siempre un reemplazo brusco.
+
+En Gawra, las distintas formas de edificios y objetos ayudan a estudiar cómo se expresaba la diferenciación interna de la comunidad. La valoración de materiales exóticos y de productos artesanales especializados puede depender de relaciones sociales más amplias que el simple uso práctico. Los ajuares de enterramientos y los depósitos asociados a edificios permiten explorar la concentración de determinados bienes. No dejan ver automáticamente la existencia de una monarquía con derechos de origen divino.
+
+Se han planteado modelos de interacción Ubaid en los que comunidades de diferentes regiones adoptan repertorios que facilitan relaciones comunes. Un estilo de vasija o de vivienda puede marcar participación en una red con contactos recurrentes. Esa adopción también transforma el significado local de los objetos. Una pieza que en su región de origen era corriente puede tener otro valor si es rara en un lugar distante. El análisis de su función y prestigio debe evitar universalizar interpretaciones hechas en una sola excavación.
+
+## Urbanización: vías diversas durante el cuarto milenio
+
+### Tell Brak y la formación urbana septentrional
+
+Tell Brak, en el noreste de Siria, es un sitio esencial para cuestionar la imagen de una urbanización inventada exclusivamente en Uruk y exportada después. Las investigaciones arqueológicas han identificado un núcleo central y desarrollos de la ocupación circundante que muestran un crecimiento temprano. En sus niveles del cuarto milenio aparecen evidencias de especialización, concentración de población y organización espacial antes o durante los contactos intensificados con el sur. [23, 24]
+
+Los análisis de superficie realizados en torno al montículo principal permiten reconocer distribuciones dispersas y densas de materiales correspondientes a distintos periodos. La interpretación de esas distribuciones debe considerar el movimiento de fragmentos por actividades agrícolas y procesos naturales posteriores. El crecimiento de la zona ocupada indica una reorganización del asentamiento, pero calcular su población exacta exigiría estimar densidades y contemporaneidad de edificios que no se conservan completos.
+
+Tell Brak muestra por qué es importante distinguir monumentalidad de urbanización. Un santuario de gran importancia puede existir en un asentamiento de tamaño moderado, mientras una población urbana puede distribuir sus funciones colectivas entre diversos recintos y barrios. El llamado Templo de los Ojos se asocia a testimonios votivos muy conocidos, pero la historia completa del lugar incluye cambios en asentamiento, trabajo artesanal y relaciones regionales que no se reducen a un templo. La ciudad es el contexto de la práctica religiosa, no una colección de santuarios aislados.
+
+El estudio de la región septentrional a través de los patrones de asentamiento permite comparar diferentes modos de concentración urbana. Algunos núcleos aumentaron por incorporación de asentamientos próximos o crecimiento de barrios exteriores. Otros poseen áreas delimitadas con construcciones concentradas. Las redes de aprovisionamiento y los contactos con sitios menores modificaron sus posibilidades. Considerar urbanización sin una sola causa permite comprender mejor también las posibles transformaciones de las instituciones ceremoniales.
+
+### Uruk y el sistema regional de asentamientos
+
+El crecimiento de Warka durante el cuarto milenio se produjo en relación con otros asentamientos de la llanura. Una gran población requiere suministro de alimentos, agua, combustible y materias para construcción. Si una parte de los habitantes se dedica a tareas artesanales y administrativas, depende de intercambios con quienes producen los bienes necesarios. Los asentamientos próximos pueden desempeñar papeles distintos en la producción y circulación de esos recursos.
+
+En las prospecciones regionales del sur mesopotámico se ha estudiado una jerarquización de tamaños entre centros grandes y pequeños. Es una herramienta para investigar relaciones urbanas, aunque el tamaño no prueba por sí mismo subordinación política. Un núcleo pequeño podría ser un asentamiento especializado, una comunidad independiente o parte de un sistema organizado por una ciudad mayor. Los datos económicos y la cronología de cada lugar permiten afinar esa interpretación.
+
+Las instituciones de una ciudad pueden sostenerse mediante relaciones con tierras situadas fuera de su área de construcción. En los documentos de épocas históricas se identifican campos de instituciones, responsables de ganado y operaciones de reparto. Los registros del cuarto milenio muestran procedimientos tempranos de administración que ayudan a pensar la formación de esas relaciones. La escritura cambia el modo en que se pueden representar obligaciones y cantidades, e introduce una memoria material de ciertas transacciones.
+
+La urbanización supone asimismo que grupos diferentes compartan espacios próximos. En una ciudad grande, muchas personas no conocen a todos los participantes de una actividad colectiva. Los sellos y la escritura permiten identificar obligaciones más allá de encuentros personales directos. Los grandes espacios ceremoniales pueden proporcionar una referencia visible común, en tanto los hogares conservan otros ámbitos de devoción y relación social. El resultado histórico no debe describirse como una simple desaparición de la comunidad local en favor de una autoridad central.
+
+### Habuba Kabira y los asentamientos del Éufrates
+
+Habuba Kabira y Jebel Aruda, en la región del Éufrates sirio, son ejemplos relevantes de asentamientos con materiales y formas de arquitectura estrechamente relacionados con el sur mesopotámico en el horizonte Uruk. Sus restos permiten plantear contactos a través de corredores fluviales que conectaban regiones con recursos y maneras de vida diferentes. La construcción planificada de recintos y viviendas en algunos puntos suscita preguntas sobre la formación de comunidades nuevas.
+
+La noción de colonia puede ayudar a estudiar un asentamiento cuyos habitantes conservan técnicas y hábitos de una región de procedencia, pero incluye presupuestos que deben contrastarse. Una presencia meridional materialmente marcada no implica por sí sola el control político de un territorio extenso por Uruk. Pudo haber enclaves de residencia, comunidades mixtas, espacios de intercambio o diferentes relaciones con pueblos próximos. La evidencia de un edificio tripartito y vasijas características no identifica a una comunidad lingüística o una religión exclusiva.
+
+La comparación de conjuntos domésticos, materiales de fabricación y recipientes muestra qué clases de actividades se realizaron en cada sitio. Un asentamiento que adopta técnicas constructivas de otra región puede transformarlas a lo largo de su ocupación. Los elementos de administración permiten discutir el control local de productos. Si también existen recintos de posible uso ceremonial, su funcionamiento pudo importar para mantener relaciones de identidad entre habitantes, aunque sus ceremonias no hayan sido descritas por textos narrativos.
+
+En Jebel Aruda el emplazamiento elevado contrasta con muchos asentamientos bajos de la llanura aluvial. La relación entre arquitectura y paisaje se modifica al situarse una instalación en una posición topográfica destacada. La elevación natural no es equivalente a una plataforma creada por acumulación de adobe, aunque ambas pueden producir diferencias de visibilidad y acceso. Compararlas permite separar el simbolismo que se ha atribuido a la altura de necesidades técnicas y decisiones relacionadas con emplazamientos distintos.
+
+### Interacción localizada y rechazo de ciertas instituciones
+
+El caso de Shakhi Kora, en el área de Sirwan/alto Diyala, ofrece una perspectiva especialmente importante porque los estudios recientes analizan la secuencia de instituciones de manera local. Se han documentado fases con cambios en el modo de organizar tareas y recursos, contactos con la cultura material Uruk y posterior abandono de ciertas formas de organización. [9]
+
+La existencia de una institución de reparto puede inferirse combinando instalaciones, recipientes y restos de alimentos. Si su configuración cambia y algunas actividades desaparecen, se puede plantear el cambio de la estructura que las sostenía. No siempre es posible reconocer si ese cambio resultó de una decisión política, transformación económica, abandono del lugar o una combinación de procesos. La interpretación de rechazo a la centralización se estudia dentro de los datos de ese asentamiento, y no como regla universal.
+
+El cuarto milenio estuvo marcado por experimentos institucionales, no por una única marcha progresiva hacia las ciudades estatales del tercer milenio. Algunas formas de centralización perduraron, otras se abandonaron o transformaron. Sus diferencias ayudan a estudiar la autoridad religiosa porque las instituciones ceremoniales dependen también de una disposición de personas y recursos. Las comunidades que reorganizaron su economía no tenían necesariamente que abandonar toda práctica ritual que hubiesen desarrollado antes.
+
+## Tell Uqair y el color en la arquitectura monumental
+
+El conjunto del llamado Templo Pintado de Tell Uqair, en el entorno de la Baja Mesopotamia, aporta una comparación de gran interés con los monumentos de Uruk al final del cuarto milenio. La decoración mural recuperada permite estudiar la manera en que el color y los motivos figurativos se distribuían por superficies arquitectónicas. El estudio de sus colores e iconografía distingue los restos excavados, los fragmentos conservados y las propuestas de recomposición. Las imágenes aportan información tanto sobre las técnicas de pintura como sobre el diseño de un recinto de importancia colectiva. [27]
+
+Su comparación con el Templo Blanco permite observar dos aspectos complementarios de la arquitectura monumental: la posición y volumen de un edificio, y el tratamiento visual de sus interiores. La pintura es una evidencia de decisiones estéticas que el aspecto actual de las ruinas de adobe puede no transmitir. La relación entre el color y los actos celebrados dentro del edificio exige mayor evidencia; no se conservan instrucciones que asignen un significado ritual inequívoco a cada pigmento. [26, 27]
+
+## La documentación gráfica entre los sellos y las primeras tablillas
+
+### Sellos e imágenes continuas
+
+El sello cilíndrico se utiliza sobre una superficie de arcilla que permite registrar su paso. El resultado puede contener repeticiones de un motivo, partes incompletas o zonas donde la impresión se superpone. Por eso el análisis de una impronta requiere reconocer los límites de la figura y la relación original entre los elementos. Una fotografía de una impresión moderna completa sirve para identificar el repertorio grabado; una impronta antigua aporta además información sobre el objeto sellado y su utilización.
+
+Muchos sellos de Uruk representan operaciones relativamente estructuradas, con participantes en relación con productos, animales o instalaciones. Se reconocen asimismo escenas de homenaje, encuentro o interacción con emblemas. Un motivo puede ser elegido por su relación con una entidad administrativa, por el prestigio de una autoridad o por su significado ritual. No se conserva una explicación escrita para la elección de cada figura.
+
+En la imagen del personaje a veces descrito como rey sacerdote, el tocado, el vestido y la escala respecto a otras figuras sugieren un rango distintivo. Su identificación con una institución de gobierno es plausible en escenas de actividades monumentales, pero el título exacto que habría empleado esa figura no está establecido simplemente por su iconografía. La etiqueta moderna combina funciones que en sociedades posteriores podían organizarse de diversas maneras. En ausencia de un texto que las describa, debe entenderse como descripción convencional y no como cargo certificado.
+
+### De las fichas a las superficies inscritas
+
+Las fichas y contenedores de arcilla han sido objeto de distintas reconstrucciones del origen de la escritura. Se ha propuesto que determinados objetos representan unidades de productos y que su agrupamiento y sellado permitieron conservar registros. Las marcas sobre superficies exteriores y luego los documentos planos ofrecieron otras formas de registro de datos. El vínculo preciso entre todos los tipos de fichas y los signos gráficos no debe considerarse automático.
+
+<figure class="figura-contexto"><img src="https://upload.wikimedia.org/wikipedia/commons/4/47/Proto_cuneiform_tablet_OIM_A02516.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail_unscaled" alt="Tablilla protocuneiforme OIM A02516; fotografía del documento material conservado." width="960" height="917" loading="lazy" decoding="async" referrerpolicy="no-referrer"><figcaption>Tablilla protocuneiforme OIM A02516; fotografía del documento material conservado. Crédito: Original: Daderot Derivative work : Zunkir · <a href="https://commons.wikimedia.org/wiki/File:Proto_cuneiform_tablet_OIM_A02516.jpg">Ficha de Wikimedia Commons</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a>. [32]</figcaption></figure>
+
+Un sistema de contabilidad necesita convenciones compartidas por quienes escriben y leen. La relación entre cantidad y clase de producto es esencial: un signo numérico no expresa necesariamente la misma unidad si el documento cambia de categoría. Las tablillas protocuneiformes muestran repertorios de signos y modos de disposición organizados en campos. Su interpretación exige conocimientos de sistemas numéricos, léxicos y relaciones entre documentos arqueológicos. [5, 25]
+
+La existencia de listas léxicas antiguas indica que además de registrar bienes se produjo un esfuerzo de clasificación sistemática de vocablos o categorías. Las listas modernas de signos permiten comparar ejemplares de esas composiciones. [28] Un listado no es necesariamente una recitación religiosa, aunque clasifique también signos que puedan tener asociaciones institucionales o divinas. Su importancia radica en la posibilidad de disponer de una memoria de términos organizada por escrito.
+
+Algunas de las primeras tablillas se recuperaron en depósitos secundarios de sectores monumentales. Su procedencia arqueológica no siempre es su lugar de redacción. Por eso no se debe atribuir cada registro a un edificio concreto de Eanna a partir de la sola presencia en un depósito. Es necesario examinar el depósito de hallazgo, la clasificación de signos y cualquier correspondencia entre documentos.
+
+### Lo que hace posible la escritura y lo que no conserva
+
+Registrar compras, entregas o cantidades permite comprobar una obligación más tarde. Una tablilla puede circular entre personas que no estuvieron presentes en la operación original. Sellar el documento añade información sobre responsabilidad o control. Este sistema ofrece ventajas organizativas que adquieren relevancia a medida que se amplían las instituciones y multiplica el número de quienes participan en ellas.
+
+La expansión de esas técnicas tuvo efectos sobre la religión en una ciudad cuya arquitectura monumental y productos ceremoniales dependían de recursos. Aun así, la escritura no sustituyó por completo los acuerdos orales, reconocimientos visuales y prácticas transmitidas de persona a persona. Tampoco hizo que todas las creencias quedaran anotadas desde el primer momento. El contenido conocido de las tablillas arcaicas se encuentra lejos del corpus literario posterior.
+
+Leer un signo protocuneiforme utilizando valores cuneiformes históricos puede proporcionar una hipótesis razonable de su evolución, pero no siempre permite conocer la pronunciación antigua. La lengua de textos contables tempranos presenta desafíos particulares porque se expresan unidades y categorías sin una sintaxis narrativa extensa. La posterior escritura del sumerio ofrece una base de comparación, no prueba que cada escriba del cuarto milenio hablase cierto idioma.
+
+## El paso al tercer milenio y la memoria del pasado remoto
+
+### Jemdet Nasr, Uruk III y nuevas convenciones
+
+Los conjuntos conocidos como Jemdet Nasr y la fase gráfica llamada Uruk III son importantes en el tránsito hacia el tercer milenio. Las cronologías se establecen al comparar las secuencias de sitios y los cambios de repertorios. No todos los centros adoptaron los mismos elementos en las mismas fechas. Parte de las formas de cerámica y administración prolongó convenciones del cuarto milenio mientras otras se modificaban.
+
+Los estudios de tablillas, sellos y conjuntos estratificados permiten seguir cambios en el registro gráfico y en la expresión de autoridades e instituciones. Los especialistas necesitan distinguir los diferentes signos y sistemas gráficos en vez de adivinar significados a partir de su parecido moderno con objetos reconocibles. La capacidad de registrar una categoría no equivale por sí misma a representar una proposición de un relato narrativo.
+
+Durante los primeros siglos del tercer milenio aparecen otros conjuntos documentales e imágenes cuya contextualización permite ampliar las preguntas sobre el poder, las divinidades tutelares y las relaciones entre ciudades. La modificación del registro escrito permite reconocer nombres propios y fórmulas dedicatorias con mayor claridad. El aumento de evidencia religiosa explícita no significa que la religión surgiese entonces por primera vez; cambia la naturaleza de los datos de que disponemos.
+
+### Nombres divinos posteriores en el paisaje arcaico
+
+Los sumerios de épocas históricas relacionaron su pasado con lugares antiguos y tradiciones acerca del origen de instituciones. Las composiciones atribuyen a Eridu, Uruk y otros centros un prestigio particular. En esas tradiciones, los dioses organizan el mundo, confieren atribuciones y promueven la creación de santuarios. Tales textos informan de la manera en que se pensaba la relación entre instituciones y pasado cuando fueron compuestos y transmitidos.
+
+Las tradiciones acerca del lugar de Eridu en la historia de la realeza y de su dios Enki tienen interés para estudiar la formación de memoria religiosa. Sin embargo, los reinados legendarios y los relatos de orígenes no deben transformarse en fechas arqueológicas. La historia de los primeros edificios depende de los estratos excavados y sus dataciones, mientras la imagen del pasado elaborada por los escribas responde a propósitos propios.
+
+La misma precaución se aplica a Inanna en Uruk. Los atributos del culto históricamente conocido proporcionan hipótesis para los contextos arcaicos del sitio. La asociación posible de ciertos emblemas de los registros del vaso de Warka con tradiciones de Inanna fortalece algunas interpretaciones, pero no permite que reconstruyamos un calendario del cuarto milenio extrapolando himnos del segundo. En una historia larga, los motivos pueden conservarse mientras se transforman los relatos, destinatarios y formas de ejecución del culto.
+
+## Observación, inferencia y comparación: conclusiones del registro
+
+La relación entre Ubaid y Uruk se puede expresar mediante varias continuidades materiales: uso del adobe, adaptación a recursos de la llanura, habilidades productivas, edificios colectivos y contactos interregionales. Al mismo tiempo, hay innovaciones importantes en escala de asentamiento, administración y arquitectura monumental. La investigación debe formular explicaciones de cada continuidad y cambio sin adjudicar previamente un tipo de religión a cada fase.
+
+Los enterramientos, figurillas y espacios domésticos ofrecen la posibilidad de estudiar relaciones personales y familiares que no aparecen directamente en los grandes monumentos. Las imágenes de personas de autoridad y escenas de entrega permiten plantear cómo se representaban ciertas relaciones colectivas. Las improntas y tablillas evidencian mecanismos administrativos. La síntesis se obtiene al comparar esos tipos de fuente y no escogiendo un solo objeto como prueba de todo un sistema de creencias.
+
+La arqueología de los siglos XX y XXI ha modificado sus interpretaciones a medida que se amplían las excavaciones y técnicas de análisis. El reconocimiento de centros urbanos en el norte, la revaluación del contexto de figurillas y el estudio de enclaves y asentamientos locales durante la expansión de Uruk han enriquecido el panorama. La comparación debe permanecer abierta a hallazgos que aclaren la función de edificios particulares o la procedencia de un conjunto de objetos.
+
+Una ficha histórica responsable indica sus límites. No se puede ofrecer una lista de fundadores, mandamientos, sacerdotes, mitos y festividades con nombres de Ubaid que las fuentes no han conservado. Sí se puede estudiar la materialidad de las prácticas rituales, las condiciones que permitieron su organización y los cambios en las instituciones de los que formaron parte. Esta es precisamente la información necesaria para comprender los antecedentes de la religión sumeria y las trayectorias regionales que no deben confundirse con ella.
 
 ## Fuentes
 
@@ -200,3 +489,14 @@ En Susiana, Susa y otros sitios muestran conexiones con sistemas materiales y ad
 20. [Wikimedia Commons, Cylinder seal AN1962.65.jpg](https://commons.wikimedia.org/wiki/File:Cylinder_seal_AN1962.65.jpg).
 21. [Wikimedia Commons, Proto cuneiform tablet OIM A12259.jpg](https://commons.wikimedia.org/wiki/File:Proto_cuneiform_tablet_OIM_A12259.jpg).
 22. [Wikimedia Commons, Eye idols - Tell Brak BM.jpg](https://commons.wikimedia.org/wiki/File:Eye_idols_-_Tell_Brak_BM.jpg).
+23. [Oates et al., Early Mesopotamian urbanism: a new view from the north, Antiquity](https://www.cambridge.org/core/journals/antiquity/article/abs/early-mesopotamian-urbanism-a-new-view-from-the-north/54C97BC63333E3416D5A096FD70883A6).
+24. [Ur, Karsgaard y Oates, Early urban development in the Near East, Science 2007](https://pubmed.ncbi.nlm.nih.gov/17761874/).
+25. [CDLI, Archaic administrative texts from Uruk: The early campaigns](https://cdli.earth/publications/1139).
+26. [Smarthistory, White Temple and ziggurat, Uruk](https://smarthistory.org/white-temple-and-ziggurat-uruk/).
+27. [The Tell Uqair temple (4th mill. BC): colours and iconography](https://bop.unibe.ch/baf/article/view/3655).
+28. [CDLI, Lexical 000026, ex. 033, P000523](https://cdli.earth/artifacts/523).
+29. [Wikimedia Commons, Ubaid III pottery jar 5300-4700 BC Louvre Museum.jpg](https://commons.wikimedia.org/wiki/File:Ubaid_III_pottery_jar_5300-4700_BC_Louvre_Museum.jpg).
+30. [Wikimedia Commons, Pottery bowl from Telul eth-Thalathat, Iraq. Ubaid period, c. 5000 BCE. Iraq Museum.jpg](https://commons.wikimedia.org/wiki/File:Pottery_bowl_from_Telul_eth-Thalathat,_Iraq._Ubaid_period,_c._5000_BCE._Iraq_Museum.jpg).
+31. [Wikimedia Commons, White Temple ziggurat in Uruk.jpg](https://commons.wikimedia.org/wiki/File:White_Temple_ziggurat_in_Uruk.jpg).
+32. [Wikimedia Commons, Proto cuneiform tablet OIM A02516.jpg](https://commons.wikimedia.org/wiki/File:Proto_cuneiform_tablet_OIM_A02516.jpg).
+33. [Wikimedia Commons, Handmade pottery jar painted with geometric designs. From Iraq. Ubaid-Eridu period, 5500-4000 BCE. Sulaymaniyah Museum, Iraq.jpg](https://commons.wikimedia.org/wiki/File:Handmade_pottery_jar_painted_with_geometric_designs._From_Iraq._Ubaid-Eridu_period,_5500-4000_BCE._Sulaymaniyah_Museum,_Iraq.jpg).

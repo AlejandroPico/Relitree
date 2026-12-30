@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 15262
+palabras: 15295
 fuentes:
   - "https://obnb.uk/p16707532-the-rigveda-the-earliest-religious-poetry-of-india"
   - "https://fid4sa-repository.ub.uni-heidelberg.de/110/1/VedicCanon_1997.pdf"
@@ -840,6 +840,7 @@ fuentes:
   - "https://www.themorgan.org/exhibitions/online/she-who-wrote/tablet-exaltation-inanna"
   - "https://etcsl.orinst.ox.ac.uk/"
   - "https://www.iranicaonline.org/articles/elam-vi/"
+  - "https://etcsl.orinst.ox.ac.uk/section2/c217.htm"
 ---
 
 # Textos sagrados del mundo comparados
@@ -1980,7 +1981,7 @@ El [[levante-paleo|Paleolítico del Levante]], el [[natuf|Natufiense]] y el [[an
 
 ### Inscripciones, literatura y transmisión en Oriente Próximo
 
-El disco de [[acadia|Enheduanna]] es un testimonio contemporáneo de su posición como sacerdotisa en Ur; los manuscritos conservados de los himnos que se le atribuyen son en su mayoría posteriores. La diferencia entre la fecha de copia y la de composición importa también para los relatos sumerios sobre reyes y dioses. En [[elamita|Elam]] las inscripciones conservadas, entre ellas las funerarias, no proporcionan un corpus mitológico comparable en extensión. No toda tablilla administrativa es un texto sagrado ni toda narración transmitida por una escuela forma parte de un canon. [880,881,882,883,884]
+El disco de [[acadia|Enheduanna]] es un testimonio contemporáneo de su posición como sacerdotisa en Ur; los manuscritos conservados de los himnos que se le atribuyen son en su mayoría posteriores. La diferencia entre la fecha de copia y la de composición importa también para los relatos sumerios sobre reyes y dioses. En [[elamita|Elam]] las inscripciones conservadas, entre ellas las funerarias, no proporcionan un corpus mitológico comparable en extensión. No toda tablilla administrativa es un texto sagrado ni toda narración transmitida por una escuela forma parte de un canon. [880,881,882,883,884] Los cilindros de Gudea, que describen la construcción del E-ninnu, muestran por qué un texto de construcción puede ser también una composición religiosa; la edición filológica identifica los testimonios y las secciones conservadas. [885]
 
 ## Fuentes
 
@@ -2993,3 +2994,4 @@ El disco de [[acadia|Enheduanna]] es un testimonio contemporáneo de su posició
 882. [Morgan Library & Museum, Tablet of the Exaltation of Inanna](https://www.themorgan.org/exhibitions/online/she-who-wrote/tablet-exaltation-inanna).
 883. [Electronic Text Corpus of Sumerian Literature, University of Oxford: corpus de composiciones y traducciones](https://etcsl.orinst.ox.ac.uk/).
 884. [François Vallat, Elam VI. Elamite Religion, Encyclopaedia Iranica](https://www.iranicaonline.org/articles/elam-vi/).
+885. [ETCSL, The building of Ningirsu’s temple, composite text](https://etcsl.orinst.ox.ac.uk/section2/c217.htm).

@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="579" viewBox="0 0 1000 579" role="img" aria-labelledby="heading desc">
+<title id="heading">Fuentes del culto y sus diferentes funciones</title>
+<desc id="desc">Fuentes del culto y sus diferentes funciones. Monumentos: Dedicaciones e imágenes. Destinatario, autor, reconocimiento del favor divino.; Archivos: Distribución de recursos. Animales, cereales, personal y destinos institucionales.; Literatura: Himnos y narraciones. Relaciones divinas, orden del mundo, memoria de ciudades.; Arqueología: Edificios y enterramientos. Arquitectura, depósitos y acciones materiales; no siempre conserva palabras.. Tipos de fuente complementarios; las copias literarias pueden ser posteriores a los hechos.</desc>
+<rect width="100%" height="100%" fill="#121d28"/>
+<g font-family="system-ui, sans-serif">
+<text x="38" y="46" font-size="29" font-weight="650" fill="#f3f5f7">Fuentes del culto y sus diferentes funciones</text>
+<path d="M38 66H962" fill="none" stroke="#40586a" stroke-width="2"/>
+<rect x="38" y="85" width="924" height="90" fill="#1b2b38"/>
+<text x="53" y="110" font-size="19" font-weight="650" fill="#84dcca">Monumentos</text>
+<text x="275" y="110" font-size="22" font-weight="650" fill="#f3f5f7">Dedicaciones e imágenes</text>
+<text x="275" y="136" font-size="18" fill="#cfdae2">Destinatario, autor, reconocimiento del favor divino.</text>
+<rect x="38" y="183" width="924" height="90" fill="#192632"/>
+<text x="53" y="208" font-size="19" font-weight="650" fill="#84dcca">Archivos</text>
+<text x="275" y="208" font-size="22" font-weight="650" fill="#f3f5f7">Distribución de recursos</text>
+<text x="275" y="234" font-size="18" fill="#cfdae2">Animales, cereales, personal y destinos institucionales.</text>
+<rect x="38" y="281" width="924" height="90" fill="#1b2b38"/>
+<text x="53" y="306" font-size="19" font-weight="650" fill="#84dcca">Literatura</text>
+<text x="275" y="306" font-size="22" font-weight="650" fill="#f3f5f7">Himnos y narraciones</text>
+<text x="275" y="332" font-size="18" fill="#cfdae2">Relaciones divinas, orden del mundo, memoria de ciudades.</text>
+<rect x="38" y="379" width="924" height="90" fill="#192632"/>
+<text x="53" y="404" font-size="19" font-weight="650" fill="#84dcca">Arqueología</text>
+<text x="275" y="404" font-size="22" font-weight="650" fill="#f3f5f7">Edificios y enterramientos</text>
+<text x="275" y="430" font-size="18" fill="#cfdae2">Arquitectura, depósitos y acciones materiales; no siempre</text>
+<text x="275" y="451" font-size="18" fill="#cfdae2">conserva palabras.</text>
+<text x="38" y="487" font-size="16" fill="#b9c9d5">Tipos de fuente complementarios; las copias literarias pueden ser posteriores a los hechos.</text>
+</g>
+</svg>
