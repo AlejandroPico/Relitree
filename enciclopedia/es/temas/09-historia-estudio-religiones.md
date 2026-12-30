@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 14674
+palabras: 14720
 fuentes:
   - "https://fid4sa-repository.ub.uni-heidelberg.de/110/1/VedicCanon_1997.pdf"
   - "https://ich.unesco.org/en/RL/vedic-chanting-00062"
@@ -938,6 +938,12 @@ fuentes:
   - "https://ada.geschkult.fu-berlin.de/exist/apps/ada/pages/about/sigla.html"
   - "https://www.geschkult.fu-berlin.de/e/iranistik/forschung/CAB/index.html"
   - "https://cab.geschkult.fu-berlin.de/exist/apps/cab/pages/tools/static_liturgical_corpus.html"
+  - "https://oracc.museum.upenn.edu/amgg/"
+  - "https://www.metmuseum.org/es/essays/mesopotamian-deities"
+  - "https://www.eisenbrauns.org/books/titles/978-1-57506-837-4.html"
+  - "https://www.mathieu-colas.fr/michel/Classes/Divinites_du_Proche-Orient.pdf"
+  - "https://www.mohrsiebeck.com/en/book/an-anum-and-related-lists-9783161613821/"
+  - "https://books.google.com/books?id=05LXAAAAMAAJ"
 ---
 
 # Historia del estudio de las religiones
@@ -2009,6 +2015,11 @@ El estudio de [[zoroastrismo/fundamentos/zaratustra|Zaratustra]] distingue la vo
 ### Edición y documentación del Avesta
 
 Los estudios de [[zoroastrismo/fundamentos/avesta|El Avesta]] integran manuscritos, fonología y uso ritual. Desde las traducciones de Anquetil-Duperron y ediciones decimonónicas hasta MUYA, el Avestan Digital Archive y CAB, la investigación reconoce el valor de editar los textos en sus contextos de recitación y de registrar variantes. [980, 981, 982, 983, 984, 985]
+
+
+### Estudio del panteón de Mesopotamia
+
+La investigación de los [[sumeria/fundamentos/dioses-mesopotamia|dioses mesopotámicos]] distingue nombres equivalentes, potencias locales posteriormente asimiladas, colectivos y personajes mitológicos. Las listas de escribas, el análisis histórico de la iconografía y los proyectos lexicográficos e históricos permiten documentar figuras menores sin inventar sus atributos o festividades. [986, 987, 988, 989, 990, 991]
 
 ## Fuentes
 
@@ -3132,3 +3143,10 @@ Los estudios de [[zoroastrismo/fundamentos/avesta|El Avesta]] integran manuscrit
 983. [Freie Universität Berlin, Avestan Digital Archive: sigla](https://ada.geschkult.fu-berlin.de/exist/apps/ada/pages/about/sigla.html).
 984. [Freie Universität Berlin, Corpus Avesticum Berolinense](https://www.geschkult.fu-berlin.de/e/iranistik/forschung/CAB/index.html).
 985. [Corpus Avesticum Berolinense, Static Liturgical Corpus](https://cab.geschkult.fu-berlin.de/exist/apps/cab/pages/tools/static_liturgical_corpus.html).
+
+986. [ORACC, Ancient Mesopotamian Gods and Goddesses](https://oracc.museum.upenn.edu/amgg/).
+987. [Metropolitan Museum of Art, Mesopotamian Deities](https://www.metmuseum.org/es/essays/mesopotamian-deities).
+988. [Douglas Frayne y Johanna Stuckey, A Handbook of Gods and Goddesses of the Ancient Near East](https://www.eisenbrauns.org/books/titles/978-1-57506-837-4.html).
+989. [Michel Mathieu-Colas, Divinités du Proche-Orient ancien](https://www.mathieu-colas.fr/michel/Classes/Divinites_du_Proche-Orient.pdf).
+990. [An = Anum and Related Lists, Mohr Siebeck](https://www.mohrsiebeck.com/en/book/an-anum-and-related-lists-9783161613821/).
+991. [Jeremy Black y Anthony Green, Gods, Demons and Symbols of Ancient Mesopotamia](https://books.google.com/books?id=05LXAAAAMAAJ).

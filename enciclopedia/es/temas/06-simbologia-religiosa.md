@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 14331
+palabras: 14384
 fuentes:
   - "https://academic.oup.com/book/50014/chapter-abstract/422709244"
   - "https://gretil.sub.uni-goettingen.de/gretil.htm"
@@ -735,6 +735,12 @@ fuentes:
   - "https://www.soas.ac.uk/research/multimedia-yasna-muya"
   - "https://muya.soas.ac.uk/about/"
   - "https://www.iranicaonline.org/articles/yasna/"
+  - "https://www.metmuseum.org/es/essays/mesopotamian-deities"
+  - "https://oracc.museum.upenn.edu/amgg/listofdeities/inanaitar/index.html"
+  - "https://oracc.museum.upenn.edu/amgg/Listofdeities/NannaSuen/index.html"
+  - "https://oracc.museum.upenn.edu/amgg/listofdeities/marduk/"
+  - "https://oracc.museum.upenn.edu/amgg/listofdeities/nabu/"
+  - "https://books.google.com/books?id=05LXAAAAMAAJ"
 ---
 
 # Simbología religiosa comparada
@@ -1795,6 +1801,11 @@ La iconografía moderna de [[zoroastrismo/fundamentos/zaratustra|Zaratustra]] ex
 
 Las escrituras de [[zoroastrismo/fundamentos/avesta|El Avesta]] articulan palabras y acciones en contextos rituales. Fuego, agua, haoma y objetos litúrgicos se relacionan con el orden sagrado; no deben reducirse a un catálogo de símbolos independientes de los actos. La práctica y el soporte manuscrito proporcionan evidencias distintas. [775, 776, 777, 778]
 
+
+### Atributos de las divinidades mesopotámicas
+
+Las [[sumeria/fundamentos/dioses-mesopotamia|deidades mesopotámicas]] comparten símbolos generales de divinidad y poseen atributos documentados como la creciente de Sin, la cuña de Nabu, la pala de Marduk, la estrella y el león de Ishtar. Una imagen sin inscripción requiere interpretación contextual; no toda figura de aspecto híbrido representa a una deidad determinada. [779, 780, 781, 782, 783, 784]
+
 ## Fuentes
 
 - The Metropolitan Museum of Art. [The Art of South and Southeast Asia: A Resource for Educators](https://resources.metmuseum.org/resources/metpublications/pdf/The_Art_of_South_and_Southeast_Asia_A_Resource_for_Educators.pdf). Apartados de iconografía budista.
@@ -2692,3 +2703,10 @@ Las escrituras de [[zoroastrismo/fundamentos/avesta|El Avesta]] articulan palabr
 776. [MUYA, About](https://muya.soas.ac.uk/about/).
 777. [Encyclopaedia Iranica, Yasna](https://www.iranicaonline.org/articles/yasna/).
 778. [The British Academy, Who are the Zoroastrians?](https://www.thebritishacademy.ac.uk/publishing/review/28/who-are-zoroastrians/).
+
+779. [Metropolitan Museum of Art, Mesopotamian Deities](https://www.metmuseum.org/es/essays/mesopotamian-deities).
+780. [ORACC, Inana/Ištar](https://oracc.museum.upenn.edu/amgg/listofdeities/inanaitar/index.html).
+781. [ORACC, Nanna/Suen/Sin](https://oracc.museum.upenn.edu/amgg/Listofdeities/NannaSuen/index.html).
+782. [ORACC, Marduk](https://oracc.museum.upenn.edu/amgg/listofdeities/marduk/).
+783. [ORACC, Nabu](https://oracc.museum.upenn.edu/amgg/listofdeities/nabu/).
+784. [Jeremy Black y Anthony Green, Gods, Demons and Symbols of Ancient Mesopotamia](https://books.google.com/books?id=05LXAAAAMAAJ).

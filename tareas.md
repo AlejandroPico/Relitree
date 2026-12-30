@@ -4,6 +4,8 @@ El registro de entregas recoge el trabajo incorporado. Las fases pendientes deta
 
 ## Registro de entregas
 
+- [x] Relitree 1.8.180. E53.3: Dioses de Mesopotamia — estudio de Fundamentos de 6750 palabras de cuerpo, 14 figuras originales y 48 referencias numeradas. Reúne 108 perfiles individuales o de equivalencias históricas agrupadas, con dioses cosmogónicos, astrales, tutelares, del inframundo, la salud, el trabajo y cultos regionales; separa colectivos, nombres equivalentes, iconografía y límites documentales. E53: 3/8.
+
 - [x] Relitree 1.8.179. E53.2: El Avesta — estudio de Fundamentos de 5156 palabras de cuerpo, 25 figuras originales y 22 referencias numeradas. Desarrolla la formación oral y escrita, los nasks, familias manuscritas, Yasna, Visperad, Vendidad, los 21 Yashts, Khordeh Avesta, traducciones y proyectos filológicos; amplía siete dosieres transversales. E53: 2/8.
 
 - [x] Relitree 1.8.178. E53.1: Zaratustra — estudio de Fundamentos de 5280 palabras de cuerpo, 22 figuras originales y 21 referencias numeradas. Distingue el profeta avéstico, la biografía sagrada, la cronología debatida y las recepciones clásicas y modernas; enlaza desde Zoroastrismo y actualiza siete dosieres transversales sin completar su ficha principal. E53: 1/8.

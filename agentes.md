@@ -130,7 +130,9 @@ Antes de retomar una fase, consultar el reparto y las casillas de `enciclopedia/
 
 ### Punto de relevo
 
-**Relevo actual (1.8.179).** E48 cerrada (7/7), E49 cerrada (12/12), E50 cerrada (12/12), E51 cerrada (12/12), E52 cerrada (9/9). E53 iniciada (2/8). Siguiente: Dioses de Mesopotamia (E53.3).
+**Relevo actual (1.8.180).** E48 cerrada (7/7), E49 cerrada (12/12), E50 cerrada (12/12), E51 cerrada (12/12), E52 cerrada (9/9). E53 iniciada (3/8). Siguiente: Mitos mesopotámicos: Gilgamesh y Enuma Elish (E53.4).
+
+Relitree 1.8.180. E53.3: Dioses de Mesopotamia — estudio de Fundamentos de 6750 palabras de cuerpo, 14 figuras originales y 48 referencias numeradas. Reúne 108 perfiles individuales o de equivalencias históricas agrupadas, con dioses cosmogónicos, astrales, tutelares, del inframundo, la salud, el trabajo y cultos regionales; separa colectivos, nombres equivalentes, iconografía y límites documentales. E53: 3/8.
 
 Relitree 1.8.179. E53.2: El Avesta — estudio de Fundamentos de 5156 palabras de cuerpo, 25 figuras originales y 22 referencias numeradas. Desarrolla la formación oral y escrita, los nasks, familias manuscritas, Yasna, Visperad, Vendidad, los 21 Yashts, Khordeh Avesta, traducciones y proyectos filológicos; amplía siete dosieres transversales. E53: 2/8.
 

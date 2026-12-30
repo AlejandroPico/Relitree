@@ -1,7 +1,7 @@
 ---
 estado: completo
 fase: E01
-palabras: 6814
+palabras: 6867
 ficha_resumen: {"Objeto": "Evidencias arqueológicas anteriores a los testimonios escritos", "Casos": "África meridional, Asia occidental, meridional, oriental y sudoriental; Europa", "Método": "Contexto, datación e interpretación"}
 fuentes:
   - "https://humanorigins.si.edu/evidence/behavior/burial"
@@ -87,6 +87,10 @@ fuentes:
   - "https://www.cambridge.org/core/books/abs/ancient-languages-of-asia-and-the-americas/avestan/1B9D388AD35A9943F8B711E2AA2D3E3E"
   - "https://muya.soas.ac.uk/about/"
   - "https://www.iranicaonline.org/articles/gathas-i-texts/"
+  - "https://oracc.museum.upenn.edu/amgg/"
+  - "https://www.eisenbrauns.org/books/titles/978-1-57506-837-4.html"
+  - "https://www.mohrsiebeck.com/en/book/an-anum-and-related-lists-9783161613821/"
+  - "https://oracc.museum.upenn.edu/amgg/Technicalterms/"
 ---
 
 # Los orígenes del pensamiento religioso en la prehistoria
@@ -393,6 +397,11 @@ La [[zhou|religión Zhou]] reúne tradiciones de culto ancestral, ceremonial, co
 
 [[zoroastrismo/fundamentos/avesta|El Avesta]] reúne testimonios lingüísticos y religiosos iranios de diferentes épocas. La antigüedad relativa del avéstico gáthico no fija una fecha absoluta para la totalidad del corpus; la puesta por escrito sasánida pertenece a una etapa posterior a la formación oral. [134, 135, 136, 137]
 
+
+### Formación y pluralidad del panteón mesopotámico
+
+[[sumeria/fundamentos/dioses-mesopotamia|Dioses de Mesopotamia]] distingue los cultos de ciudades sumerias, acadias, babilónicas y asirias, las deidades incorporadas de otras regiones y las sucesivas equivalencias entre figuras. No existe un panteón único de idéntica composición durante tres milenios; las listas antiguas como An = Anum manifiestan los criterios de organización de los escribas. [138, 139, 140, 141]
+
 ## Fuentes
 
 1. Smithsonian Institution, Human Origins Program. [Burial](https://humanorigins.si.edu/evidence/behavior/burial).
@@ -566,3 +575,8 @@ La [[zhou|religión Zhou]] reúne tradiciones de culto ancestral, ceremonial, co
 135. [Cambridge, Avestan, The Ancient Languages of Asia and the Americas](https://www.cambridge.org/core/books/abs/ancient-languages-of-asia-and-the-americas/avestan/1B9D388AD35A9943F8B711E2AA2D3E3E).
 136. [MUYA, About](https://muya.soas.ac.uk/about/).
 137. [Encyclopaedia Iranica, Gathas i: Texts](https://www.iranicaonline.org/articles/gathas-i-texts/).
+
+138. [ORACC, Ancient Mesopotamian Gods and Goddesses](https://oracc.museum.upenn.edu/amgg/).
+139. [Douglas Frayne y Johanna Stuckey, A Handbook of Gods and Goddesses of the Ancient Near East](https://www.eisenbrauns.org/books/titles/978-1-57506-837-4.html).
+140. [An = Anum and Related Lists, Mohr Siebeck](https://www.mohrsiebeck.com/en/book/an-anum-and-related-lists-9783161613821/).
+141. [ORACC, Technical terms](https://oracc.museum.upenn.edu/amgg/Technicalterms/).

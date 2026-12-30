@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 15107
+palabras: 15154
 fuentes:
   - "https://obnb.uk/p16707532-the-rigveda-the-earliest-religious-poetry-of-india"
   - "https://fid4sa-repository.ub.uni-heidelberg.de/110/1/VedicCanon_1997.pdf"
@@ -800,6 +800,10 @@ fuentes:
   - "https://www.iranicaonline.org/articles/vendidad/"
   - "https://www.iranicaonline.org/articles/yashts/"
   - "https://www.iranicaonline.org/articles/khordeh-avesta-2/"
+  - "https://www.mohrsiebeck.com/en/book/an-anum-and-related-lists-9783161613821/"
+  - "https://etcsl.orinst.ox.ac.uk/section4/tr4231.htm"
+  - "https://etcsl.orinst.ox.ac.uk/section4/tr4141.htm"
+  - "https://etcsl.orinst.ox.ac.uk/section4/tr4281.htm"
 ---
 
 # Textos sagrados del mundo comparados
@@ -1896,6 +1900,11 @@ Las diecisiete composiciones agrupadas en cinco Gathas constituyen el núcleo de
 
 [[zoroastrismo/fundamentos/avesta|El Avesta]] comprende el Yasna y su núcleo antiguo, Visperad, Vendidad, Yashts, Khordeh Avesta y otros materiales. La organización sasánida en 21 nasks no equivale a las colecciones conservadas. Se distinguen los manuscritos sāde y pahlavíes, el Zand interpretativo y el contexto litúrgico de los textos. [838, 839, 840, 841, 842, 843, 844]
 
+
+### Listas divinas, himnos y mitos mesopotámicos
+
+El estudio de los [[sumeria/fundamentos/dioses-mesopotamia|dioses mesopotámicos]] integra listas como An = Anum, testimonios literarios, dedicatorias, himnos y documentos de culto. Los poemas dedicados a Ninkasi, Nanshe y Nungal aportan testimonios específicos, que no permiten reconstruir el repertorio íntegro de fiestas y templos de cada entidad. [845, 846, 847, 848]
+
 ## Fuentes
 
 - UNESCO. [Tradition of Vedic chanting](https://ich.unesco.org/en/RL/vedic-chanting-00062).
@@ -2862,3 +2871,8 @@ Las diecisiete composiciones agrupadas en cinco Gathas constituyen el núcleo de
 842. [Encyclopaedia Iranica, Vendidad i](https://www.iranicaonline.org/articles/vendidad/).
 843. [Encyclopaedia Iranica, Yašts](https://www.iranicaonline.org/articles/yashts/).
 844. [Encyclopaedia Iranica, Khordeh Avesta](https://www.iranicaonline.org/articles/khordeh-avesta-2/).
+
+845. [An = Anum and Related Lists, Mohr Siebeck](https://www.mohrsiebeck.com/en/book/an-anum-and-related-lists-9783161613821/).
+846. [ETCSL, A hymn to Ninkasi](https://etcsl.orinst.ox.ac.uk/section4/tr4231.htm).
+847. [ETCSL, A hymn to Nanshe](https://etcsl.orinst.ox.ac.uk/section4/tr4141.htm).
+848. [ETCSL, A hymn to Nungal](https://etcsl.orinst.ox.ac.uk/section4/tr4281.htm).

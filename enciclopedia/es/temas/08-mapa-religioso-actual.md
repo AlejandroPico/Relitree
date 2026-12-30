@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 14033
+palabras: 14083
 fuentes:
   - "https://www.pewresearch.org/religion/2025/06/09/hindu-population-change/"
   - "https://pluralism.org/hinduism"
@@ -723,6 +723,14 @@ fuentes:
   - "https://muya.soas.ac.uk/about/"
   - "https://ada.geschkult.fu-berlin.de/exist/apps/ada/pages/about/sigla.html"
   - "https://www.iranicaonline.org/articles/purdawud-ebrahim/"
+  - "https://oracc.museum.upenn.edu/amgg/"
+  - "https://www.eisenbrauns.org/books/titles/978-1-57506-837-4.html"
+  - "https://oracc.museum.upenn.edu/amgg/listofdeities/an/"
+  - "https://oracc.museum.upenn.edu/amgg/listofdeities/enlil/"
+  - "https://oracc.museum.upenn.edu/amgg/listofdeities/enki/"
+  - "https://oracc.museum.upenn.edu/amgg/Listofdeities/NannaSuen/index.html"
+  - "https://oracc.museum.upenn.edu/amgg/listofdeities/marduk/"
+  - "https://oracc.museum.upenn.edu/amgg/listofdeities/nabu/"
 ---
 
 # Mapa religioso actual: demografía y tendencias
@@ -1759,6 +1767,11 @@ Las comunidades zoroastrianas de Irán, la India y sus diásporas reconocen la a
 
 Los manuscritos iranios e indios de [[zoroastrismo/fundamentos/avesta|El Avesta]] y la continuidad de recitación en comunidades zoroastrianas documentan transmisión, no un censo. Las traducciones y los archivos digitales amplían el acceso a materiales cuya práctica no se distribuye de forma homogénea. [758, 759, 760, 761, 762]
 
+
+### Distribución histórica de divinidades mesopotámicas
+
+Los [[sumeria/fundamentos/dioses-mesopotamia|cultos mesopotámicos]] se estudian en redes de centros como Uruk, Nippur, Eridu, Ur, Babilonia, Borsippa y Aššur, además de dominios regionales. Las listas de dioses y restos de templos no representan un censo de adherentes modernos ni permiten deducir una población histórica de fieles por deidad. [763, 764, 765, 766, 767, 768, 769, 770]
+
 ## Fuentes
 
 - Conrad Hackett y colaboradores. [How the Global Religious Landscape Changed From 2010 to 2020](https://www.pewresearch.org/religion/2025/06/09/how-the-global-religious-landscape-changed-from-2010-to-2020/). Pew Research Center, 2025.
@@ -2618,3 +2631,12 @@ Los manuscritos iranios e indios de [[zoroastrismo/fundamentos/avesta|El Avesta]
 760. [Freie Universität Berlin, Avestan Digital Archive: sigla](https://ada.geschkult.fu-berlin.de/exist/apps/ada/pages/about/sigla.html).
 761. [Encyclopaedia Iranica, Purdāwud, Ebrāhim](https://www.iranicaonline.org/articles/purdawud-ebrahim/).
 762. [The British Academy, Who are the Zoroastrians?](https://www.thebritishacademy.ac.uk/publishing/review/28/who-are-zoroastrians/).
+
+763. [ORACC, Ancient Mesopotamian Gods and Goddesses](https://oracc.museum.upenn.edu/amgg/).
+764. [Douglas Frayne y Johanna Stuckey, A Handbook of Gods and Goddesses of the Ancient Near East](https://www.eisenbrauns.org/books/titles/978-1-57506-837-4.html).
+765. [ORACC, An/Anu](https://oracc.museum.upenn.edu/amgg/listofdeities/an/).
+766. [ORACC, Enlil/Ellil](https://oracc.museum.upenn.edu/amgg/listofdeities/enlil/).
+767. [ORACC, Enki/Ea](https://oracc.museum.upenn.edu/amgg/listofdeities/enki/).
+768. [ORACC, Nanna/Suen/Sin](https://oracc.museum.upenn.edu/amgg/Listofdeities/NannaSuen/index.html).
+769. [ORACC, Marduk](https://oracc.museum.upenn.edu/amgg/listofdeities/marduk/).
+770. [ORACC, Nabu](https://oracc.museum.upenn.edu/amgg/listofdeities/nabu/).

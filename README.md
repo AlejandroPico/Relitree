@@ -1,6 +1,8 @@
 # Relitree
 
-**Versión 1.8.179**
+**Versión 1.8.180**
+
+E53.3: Dioses de Mesopotamia — estudio de Fundamentos de 6750 palabras de cuerpo, 14 figuras originales y 48 referencias numeradas. Reúne 108 perfiles individuales o de equivalencias históricas agrupadas, con dioses cosmogónicos, astrales, tutelares, del inframundo, la salud, el trabajo y cultos regionales; separa colectivos, nombres equivalentes, iconografía y límites documentales. E53: 3/8.
 
 E53.2: El Avesta — estudio de Fundamentos de 5156 palabras de cuerpo, 25 figuras originales y 22 referencias numeradas. Desarrolla la formación oral y escrita, los nasks, familias manuscritas, Yasna, Visperad, Vendidad, los 21 Yashts, Khordeh Avesta, traducciones y proyectos filológicos; amplía siete dosieres transversales. E53: 2/8.
 

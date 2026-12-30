@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 14378
+palabras: 14422
 fuentes:
   - "https://fid4sa-repository.ub.uni-heidelberg.de/110/1/VedicCanon_1997.pdf"
   - "https://vedicheritage.gov.in/introduction/"
@@ -880,6 +880,12 @@ fuentes:
   - "https://www.iranicaonline.org/articles/vendidad/"
   - "https://www.iranicaonline.org/articles/yashts/"
   - "https://www.iranicaonline.org/articles/khordeh-avesta-2/"
+  - "https://oracc.museum.upenn.edu/amgg/"
+  - "https://www.mohrsiebeck.com/en/book/an-anum-and-related-lists-9783161613821/"
+  - "https://oracc.museum.upenn.edu/amgg/Technicalterms/"
+  - "https://oracc.museum.upenn.edu/amgg/Listofdeities/Papsukkal/index.html"
+  - "https://oracc.museum.upenn.edu/amgg/listofdeities/anunna/"
+  - "https://oracc.museum.upenn.edu/amgg/listofdeities/igigi/index.html"
 ---
 
 # Glosario general
@@ -2090,6 +2096,11 @@ En [[zhou|la religión Zhou]], Tian significa Cielo; Tianming, Mandato del Cielo
 
 [[zoroastrismo/fundamentos/avesta|Avesta]]: escrituras zoroastrianas; Zand: tradición interpretativa; nask: división del corpus; sāde: manuscrito que transmite el texto sin traducción pahlaví; Yasna: veneración y liturgia; Visperad: fórmulas de ampliación; Vendidad: ley contra los daēvas; Yasht: himno; Khordeh Avesta: colección de devoción cotidiana. [919, 920, 921, 922, 923, 924, 925]
 
+
+### Vocabulario del panteón mesopotámico
+
+En los [[sumeria/fundamentos/dioses-mesopotamia|dioses de Mesopotamia]], An = Anum designa una lista de equivalencias divinas; abzu, aguas dulces subterráneas; Anunna/Anunnaki e Igigi, colectivos de composición contextual; sukkal, cargo o función de mensajero y asistente; nombre teóforo, nombre que incorpora un elemento divino. [926, 927, 928, 929, 930, 931]
+
 ## Fuentes
 
 - Relitree. [Guía para agentes y colaboradores](https://github.com/AlejandroPico/Relitree/blob/main/agentes.md).
@@ -3147,3 +3158,10 @@ En [[zhou|la religión Zhou]], Tian significa Cielo; Tianming, Mandato del Cielo
 923. [Encyclopaedia Iranica, Vendidad i](https://www.iranicaonline.org/articles/vendidad/).
 924. [Encyclopaedia Iranica, Yašts](https://www.iranicaonline.org/articles/yashts/).
 925. [Encyclopaedia Iranica, Khordeh Avesta](https://www.iranicaonline.org/articles/khordeh-avesta-2/).
+
+926. [ORACC, Ancient Mesopotamian Gods and Goddesses](https://oracc.museum.upenn.edu/amgg/).
+927. [An = Anum and Related Lists, Mohr Siebeck](https://www.mohrsiebeck.com/en/book/an-anum-and-related-lists-9783161613821/).
+928. [ORACC, Technical terms](https://oracc.museum.upenn.edu/amgg/Technicalterms/).
+929. [ORACC, Papsukkal](https://oracc.museum.upenn.edu/amgg/Listofdeities/Papsukkal/index.html).
+930. [ORACC, Anunna](https://oracc.museum.upenn.edu/amgg/listofdeities/anunna/).
+931. [ORACC, Igigi](https://oracc.museum.upenn.edu/amgg/listofdeities/igigi/index.html).
