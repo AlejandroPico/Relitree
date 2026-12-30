@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 15045
+palabras: 15174
 fuentes:
   - "https://obnb.uk/p16707532-the-rigveda-the-earliest-religious-poetry-of-india"
   - "https://fid4sa-repository.ub.uni-heidelberg.de/110/1/VedicCanon_1997.pdf"
@@ -829,6 +829,12 @@ fuentes:
   - "https://www.iranicaonline.org/articles/agathangelos/"
   - "https://www.iranicaonline.org/articles/yazidis/yazidis-i-general-1/"
   - "https://www.uni-goettingen.de/de/document/download/7aa23de7edf74949749e706f404d2d4e.pdf/Omarkhali_Yezidi_Religious_Textual_Tradition_2017.pdf"
+  - "https://www.iranicaonline.org/articles/ahl-e-haqq-people/"
+  - "https://oraltradition.org/the-religious-textual-heritage-of-the-yarsan-ahl-e-haqq/"
+  - "https://www.iranicaonline.org/articles/jeyhunabadi/"
+  - "https://www.catalhoyuk.com/sites/default/files/Catalhoyuk-Guidebook-ENGLISH.pdf?t=1"
+  - "https://www.cambridge.org/core/journals/cambridge-archaeological-journal/article/abs/figured-lifeworlds-and-depositional-practices-at-catalhoyuk/2DA9E1CD4C7FC8A37BD7934C3D6A25F2"
+  - "https://www.openaccess.hacettepe.edu.tr/items/0d009a67-599d-4580-ad12-918e84d5be07"
 ---
 
 # Textos sagrados del mundo comparados
@@ -1961,6 +1967,12 @@ En el [[hetanismo]], el Ukhtagirk se sitúa en la formación contemporánea de l
 
 Los qewls yazidíes se transmiten principalmente por la memoria y la recitación; los mishur son documentos vinculados a determinados linajes. La publicación moderna del Libro Negro y del Libro de la Revelación no certifica que constituyan un canon antiguo universal. Véanse [[yazidismo]] y [[yazidismo/fundamentos/melek-taus-pensamiento-yazidi|Melek Taus y el pensamiento yazidí]]. [872, 859, 873]
 
+## Kalāms yarsanes y ausencia de escrituras prehistóricas
+
+En el [[yarsanismo]], los kalāms constituyen composiciones cuyo aprendizaje, transmisión musical y recitación desempeñan un papel decisivo. Los repertorios como Saranjam y las colecciones veneradas en comunidades distintas no deben tratarse automáticamente como una edición universal de un canon idéntico. La lengua gurani de una parte extensa de las composiciones, su paso a manuscritos y la transmisión especializada representan dimensiones complementarias. [874, 875, 876]
+
+El [[levante-paleo|Paleolítico del Levante]], el [[natuf|Natufiense]] y el [[anat-neo|Neolítico anatolio]] no han dejado escrituras que identifiquen los nombres o doctrinas de sus entidades sobrenaturales. Las pinturas y motivos geométricos requieren análisis de soporte, técnica, composición y contexto; no se pueden leer como si fueran un texto traducible. El contraste con los kalāms demuestra cómo el tipo de transmisión recuperable limita el alcance de la historia de una tradición. [877, 878, 879]
+
 ## Fuentes
 
 - UNESCO. [Tradition of Vedic chanting](https://ich.unesco.org/en/RL/vedic-chanting-00062).
@@ -2961,3 +2973,9 @@ Los qewls yazidíes se transmiten principalmente por la memoria y la recitación
 871. [Encyclopaedia Iranica, Agathangelos](https://www.iranicaonline.org/articles/agathangelos/).
 872. [Christine Allison, Yazidis i. General, Encyclopaedia Iranica](https://www.iranicaonline.org/articles/yazidis/yazidis-i-general-1/).
 873. [Khanna Omarkhali, The Yezidi Religious Textual Tradition: From Oral to Written, 2017](https://www.uni-goettingen.de/de/document/download/7aa23de7edf74949749e706f404d2d4e.pdf/Omarkhali_Yezidi_Religious_Textual_Tradition_2017.pdf).
+874. [Halm, Heinz. Ahl-e Ḥaqq: general survey, Encyclopaedia Iranica](https://www.iranicaonline.org/articles/ahl-e-haqq-people/).
+875. [Kreyenbroek, Philip G. The Religious Textual Heritage of the Yarsan (Ahl-e Haqq), Oral Tradition (2022)](https://oraltradition.org/the-religious-textual-heritage-of-the-yarsan-ahl-e-haqq/).
+876. [Encyclopaedia Iranica. Jeyḥunābādi](https://www.iranicaonline.org/articles/jeyhunabadi/).
+877. [Çatalhöyük Research Project. Site Guide Book](https://www.catalhoyuk.com/sites/default/files/Catalhoyuk-Guidebook-ENGLISH.pdf?t=1).
+878. [Meskell, Nakamura, King y Farid. Figured Lifeworlds and Depositional Practices at Çatalhöyük, Cambridge Archaeological Journal (2008)](https://www.cambridge.org/core/journals/cambridge-archaeological-journal/article/abs/figured-lifeworlds-and-depositional-practices-at-catalhoyuk/2DA9E1CD4C7FC8A37BD7934C3D6A25F2).
+879. [Schmitt et al. Identifying the Volcanic Eruption Depicted in a Neolithic Painting at Çatalhöyük, Central Anatolia, Turkey (2014)](https://www.openaccess.hacettepe.edu.tr/items/0d009a67-599d-4580-ad12-918e84d5be07).

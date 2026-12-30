@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 14069
+palabras: 14206
 fuentes:
   - "https://www.pewresearch.org/religion/2025/06/09/hindu-population-change/"
   - "https://pluralism.org/hinduism"
@@ -752,6 +752,10 @@ fuentes:
   - "https://sansad.in/getFile/annex/256/AU2038.pdf?source=pqars"
   - "https://armstat.am/file/article/demog_2024_8.pdf"
   - "https://www.nsw.gov.au/departments-and-agencies/transcultural-mental-health-centre/research-planning-evidence/community-population-mental-health-profiles/yazidi-community"
+  - "https://oraltradition.org/the-religious-textual-heritage-of-the-yarsan-ahl-e-haqq/"
+  - "https://minorityrights.org/communities/kakai/"
+  - "https://coi.euaa.europa.eu/administration/easo/PLib/2024_10_EUAA_COI_Query_Response_Q72_Iran_Human_Rights_Situation.pdf"
+  - "https://www.dfat.gov.au/sites/default/files/country-information-report-iran.pdf"
 ---
 
 # Mapa religioso actual: demografía y tendencias
@@ -1822,6 +1826,12 @@ En Armenia el censo de 2022 registró 2.132 personas en la categoría religiosa 
 
 En [[yazidismo]], la referencia mundial de 400.000–800.000 personas se toma del perfil del Gobierno de Nueva Gales del Sur consultado en diciembre de 2026. Es una estimación amplia, no un censo mundial; los desplazamientos y las categorías de identidad limitan las comparaciones de cifras nacionales. [791, 205, 790]
 
+## Identificación y cifras de comunidades yarsanes
+
+La demografía del [[yarsanismo]] requiere separar ámbito mundial, estimaciones nacionales, datos de localidades y adscripción empleada por organismos oficiales. Las distintas denominaciones de las comunidades y las condiciones de reconocimiento religioso pueden alterar la cobertura de los datos. Kreyenbroek advierte que no existe una cifra mundial fiable; Minority Rights Group ofrece estimaciones para los Kākā'ī de Iraq, no un censo extensible a todos los yarsanes. Las fuentes sobre derechos y reconocimiento (EUAA, DFAT y UK Home Office) aportan contexto, no un recuento universal. Relitree mantiene sin cifra el campo mundial. [792, 793, 794, 795, 205]
+
+No se asignan seguidores a las categorías [[levante-paleo|Paleolítico levantino]], [[natuf|Natufiense y Neolítico precerámico]] o [[anat-neo|Neolítico de Anatolia]]. La población estimada de un asentamiento antiguo, con incertidumbres de duración y densidad, no demuestra el número de miembros de una confesión ni puede compararse con un censo religioso contemporáneo.
+
 ## Fuentes
 
 - Conrad Hackett y colaboradores. [How the Global Religious Landscape Changed From 2010 to 2020](https://www.pewresearch.org/religion/2025/06/09/how-the-global-religious-landscape-changed-from-2010-to-2020/). Pew Research Center, 2025.
@@ -2715,3 +2725,7 @@ En [[yazidismo]], la referencia mundial de 400.000–800.000 personas se toma de
 789. [Parlamento de India, Rajya Sabha, respuesta 2038 sobre Jiyo Parsi](https://sansad.in/getFile/annex/256/AU2038.pdf?source=pqars).
 790. [Comité Estadístico de la República de Armenia, Demographic Handbook 2024, tabla 8.10: censo de 2022](https://armstat.am/file/article/demog_2024_8.pdf).
 791. [Gobierno de Nueva Gales del Sur, Yazidi community mental health profile, demografía mundial estimada (consulta diciembre 2026)](https://www.nsw.gov.au/departments-and-agencies/transcultural-mental-health-centre/research-planning-evidence/community-population-mental-health-profiles/yazidi-community).
+792. [Kreyenbroek, Philip G. The Religious Textual Heritage of the Yarsan (Ahl-e Haqq), Oral Tradition (2022)](https://oraltradition.org/the-religious-textual-heritage-of-the-yarsan-ahl-e-haqq/).
+793. [Minority Rights Group. Kaka'i: Iraq](https://minorityrights.org/communities/kakai/).
+794. [EUAA. Iran: Human Rights Situation, COI Query Response (2024)](https://coi.euaa.europa.eu/administration/easo/PLib/2024_10_EUAA_COI_Query_Response_Q72_Iran_Human_Rights_Situation.pdf).
+795. [Australian DFAT. Country Information Report: Iran](https://www.dfat.gov.au/sites/default/files/country-information-report-iran.pdf).

@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 14620
+palabras: 14785
 fuentes:
   - "https://fid4sa-repository.ub.uni-heidelberg.de/110/1/VedicCanon_1997.pdf"
   - "https://ich.unesco.org/en/RL/vedic-chanting-00062"
@@ -975,6 +975,14 @@ fuentes:
   - "https://www.iranicaonline.org/articles/yazidis/yazidis-i-general-1/"
   - "https://www.uni-goettingen.de/de/document/download/7aa23de7edf74949749e706f404d2d4e.pdf/Omarkhali_Yezidi_Religious_Textual_Tradition_2017.pdf"
   - "https://iraq.un.org/en/278383-unitad-publishes-detailed-findings-international-crimes-including-genocide-committed-isil-da"
+  - "https://www.nature.com/articles/s41562-025-02110-y"
+  - "https://onlinelibrary.wiley.com/doi/10.1002/gea.22023"
+  - "https://whc.unesco.org/en/list/1572/"
+  - "https://www.dainst.org/en/research/projects/noslug/5746"
+  - "https://journals.plos.org/plosone/article?id=10.1371%2Fjournal.pone.0215214"
+  - "https://www.cambridge.org/core/journals/cambridge-archaeological-journal/article/abs/figured-lifeworlds-and-depositional-practices-at-catalhoyuk/2DA9E1CD4C7FC8A37BD7934C3D6A25F2"
+  - "https://pubmed.ncbi.nlm.nih.gov/40570118/"
+  - "https://www.catalhoyuk.com/node/736"
 ---
 
 # Historia del estudio de las religiones
@@ -2082,6 +2090,14 @@ La historia de [[parsis|los parsis]] debe contrastar la Qeṣṣa-ye Sanjān, un
 Para el [[armenia-pagana|paganismo armenio]] se distinguen noticias de autores cristianos, fuentes clásicas, epigrafía y arqueología. Los trabajos de Russell y Petrosyan estudian la dimensión religiosa antigua, mientras Antonyan y Siekierski investigan la reinterpretación de esa herencia por el [[hetanismo]]. [1016, 1017, 1018]
 
 El [[yazidismo]] requiere contrastar las categorías de fuentes exteriores con la interpretación religiosa de sus comunidades; los trabajos de Allison, Kreyenbroek y Omarkhali son fundamentales. Los documentos sobre derechos contemporáneos, como UNITAD y las iniciativas de patrimonio oral, tienen un propósito diferente de una edición de himnos. [1019, 1003, 1020, 1005, 1021]
+
+## La revisión de interpretaciones arqueológicas: Tinshemet, Göbekli y Çatalhöyük
+
+En Tinshemet la investigación publicada en 2025 y el análisis microestratigráfico han ampliado las comparaciones de [[levante-paleo|sepulturas del Paleolítico levantino]], sin resolver de manera absoluta la adscripción taxonómica de todos los individuos. Los contextos de excavación recientes y los archivos antiguos ofrecen resoluciones diferentes. [1022, 1023]
+
+El programa del Instituto Arqueológico Alemán ha revisado la interpretación de Göbekli Tepe como santuario apartado de los lugares de habitación, al reconocer un asentamiento con un componente ritual especialmente destacado. No se abandona el estudio de los edificios monumentales, sino la explicación exclusiva de todo el conjunto como templo. [1024, 1025, 1026]
+
+En [[anat-neo|Çatalhöyük]], los estudios de depósitos de figurillas han cuestionado la inferencia de un culto único a la diosa madre. Los análisis de ADN antiguo de 2025 han aportado nueva información acerca de relaciones maternas y prácticas de deposición. Estos resultados no equivalen a una confirmación iconográfica ni política de un matriarcado. La revisión de hipótesis es una parte constitutiva de la investigación, no una pérdida del valor de los yacimientos. [1027, 1028, 1029]
 
 ## Fuentes
 
@@ -3246,3 +3262,11 @@ El [[yazidismo]] requiere contrastar las categorías de fuentes exteriores con l
 1019. [Christine Allison, Yazidis i. General, Encyclopaedia Iranica](https://www.iranicaonline.org/articles/yazidis/yazidis-i-general-1/).
 1020. [Khanna Omarkhali, The Yezidi Religious Textual Tradition: From Oral to Written, 2017](https://www.uni-goettingen.de/de/document/download/7aa23de7edf74949749e706f404d2d4e.pdf/Omarkhali_Yezidi_Religious_Textual_Tradition_2017.pdf).
 1021. [Naciones Unidas en Iraq, UNITAD Publishes Detailed Findings on International Crimes Including Genocide Committed by ISIL, 2024](https://iraq.un.org/en/278383-unitad-publishes-detailed-findings-international-crimes-including-genocide-committed-isil-da).
+1022. [Zaidner et al. Tinshemet Cave and the Middle Palaeolithic of the Levant, Nature Human Behaviour (2025)](https://www.nature.com/articles/s41562-025-02110-y).
+1023. [Geoarchaeology. Microstratigraphic research at Tinshemet Cave](https://onlinelibrary.wiley.com/doi/10.1002/gea.22023).
+1024. [UNESCO. Göbekli Tepe](https://whc.unesco.org/en/list/1572/).
+1025. [Deutsches Archäologisches Institut. Göbekli Tepe, programa de investigación actual](https://www.dainst.org/en/research/projects/noslug/5746).
+1026. [Dietrich et al. Cereal processing at Early Neolithic Göbekli Tepe, southeastern Turkey, PLOS ONE (2019)](https://journals.plos.org/plosone/article?id=10.1371%2Fjournal.pone.0215214).
+1027. [Meskell, Nakamura, King y Farid. Figured Lifeworlds and Depositional Practices at Çatalhöyük, Cambridge Archaeological Journal (2008)](https://www.cambridge.org/core/journals/cambridge-archaeological-journal/article/abs/figured-lifeworlds-and-depositional-practices-at-catalhoyuk/2DA9E1CD4C7FC8A37BD7934C3D6A25F2).
+1028. [Yüncü et al. Female lineages and changing kinship patterns in Neolithic Çatalhöyük, Science (2025)](https://pubmed.ncbi.nlm.nih.gov/40570118/).
+1029. [Çatalhöyük Research Project. Was there a belief in the Mother Goddess at Çatalhöyük?](https://www.catalhoyuk.com/node/736).

@@ -1,7 +1,7 @@
 ---
 estado: completo
 fase: E01
-palabras: 7197
+palabras: 7368
 ficha_resumen: {"Objeto": "Evidencias arqueológicas anteriores a los testimonios escritos", "Casos": "África meridional, Asia occidental, meridional, oriental y sudoriental; Europa", "Método": "Contexto, datación e interpretación"}
 fuentes:
   - "https://humanorigins.si.edu/evidence/behavior/burial"
@@ -109,6 +109,16 @@ fuentes:
   - "https://www.metmuseum.org/en/essays/urartu"
   - "https://www.cambridge.org/core/journals/bulletin-of-the-school-of-oriental-and-african-studies/article/abs/sanctuary-of-shaykh-adi-at-lalish-centre-of-pilgrimage-of-the-yezidis1/B25A55EF571C29DF5ECDE1D1C0EED46E"
   - "https://whc.unesco.org/en/tentativelists/6467"
+  - "https://www.nature.com/articles/s41562-025-02110-y"
+  - "https://onlinelibrary.wiley.com/doi/10.1002/gea.22023"
+  - "https://pubmed.ncbi.nlm.nih.gov/19285591/"
+  - "https://pmc.ncbi.nlm.nih.gov/articles/PMC3718103/"
+  - "https://pmc.ncbi.nlm.nih.gov/articles/PMC2584673/"
+  - "https://www.sciencedirect.com/science/article/pii/S0305440399905733"
+  - "https://www.cambridge.org/core/books/abs/quaternary-of-the-levant/neolithic-of-southern-jordan/50D63D0D511319EA045106AF6251D4AA"
+  - "https://www.sciencedirect.com/science/article/pii/S235222672500008X"
+  - "https://pmc.ncbi.nlm.nih.gov/articles/PMC8210650/"
+  - "https://pubmed.ncbi.nlm.nih.gov/40570118/"
 ---
 
 # Los orígenes del pensamiento religioso en la prehistoria
@@ -445,6 +455,14 @@ Los vishaps de [[armenia-pagana|Armenia]] son monumentos líticos de altura cuya
 
 La monumentalidad medieval de Lalish y su condición de paisaje sagrado vivo documentan la historia del [[yazidismo]]. La tumba, las fuentes y los recintos de celebración pueden tener historias constructivas y usos diferentes; no todos los elementos actuales datan de Sheikh Adi. [158, 159]
 
+## Enterramientos tempranos y memoria en viviendas
+
+Los [[levante-paleo|entierros del Paleolítico levantino]] incluyen contextos como Skhul, Qafzeh, Kebara y Amud. Los trabajos recientes de Tinshemet permiten contrastar las posturas de los cuerpos, pigmentos y microestratigrafía con los registros históricos. Una inhumación intencional no demuestra una doctrina de ultratumba; la asociación de un objeto y la atribución de significado a ese objeto requieren argumentos distintos. [160, 161, 162, 163]
+
+La documentación del [[natuf|Natufiense]] amplía la comparación mediante cementerios, improntas vegetales en sepulturas de Raqefet y el entierro excepcional de Hilazon Tachtit. La identificación de una especialista ritual en el último caso es una hipótesis antropológica, no un cargo conservado en una inscripción. Los contextos neolíticos de cráneos modelados presentan, además, técnicas compartidas y diferencias regionales. [164, 165, 166, 167]
+
+En [[anat-neo|Çatalhöyük]], la incorporación de numerosos individuos a los suelos de casas en uso permite investigar vínculos entre muertos, renovaciones y memoria arquitectónica. Los resultados paleogenómicos recientes indican cambios a lo largo del tiempo y una importancia especial de vínculos maternos; no establecen que todos los residentes de cada casa fueran parientes ni que existiera un culto matriarcal. [168, 169, 170]
+
 ## Fuentes
 
 1. Smithsonian Institution, Human Origins Program. [Burial](https://humanorigins.si.edu/evidence/behavior/burial).
@@ -645,3 +663,14 @@ La monumentalidad medieval de Lalish y su condición de paisaje sagrado vivo doc
 157. [Metropolitan Museum of Art, Urartu](https://www.metmuseum.org/en/essays/urartu).
 158. [Birgül Açıkyıldız, The Sanctuary of Shaykh Adi at Lalish: Centre of Pilgrimage of the Yezidis, Bulletin of the School of Oriental and African Studies](https://www.cambridge.org/core/journals/bulletin-of-the-school-of-oriental-and-african-studies/article/abs/sanctuary-of-shaykh-adi-at-lalish-centre-of-pilgrimage-of-the-yezidis1/B25A55EF571C29DF5ECDE1D1C0EED46E).
 159. [UNESCO, Lalish, lista indicativa de Iraq](https://whc.unesco.org/en/tentativelists/6467).
+160. [Zaidner et al. Tinshemet Cave and the Middle Palaeolithic of the Levant, Nature Human Behaviour (2025)](https://www.nature.com/articles/s41562-025-02110-y).
+161. [Geoarchaeology. Microstratigraphic research at Tinshemet Cave](https://onlinelibrary.wiley.com/doi/10.1002/gea.22023).
+162. [Bar-Yosef Mayer et al. Shells and ochre in Middle Paleolithic Qafzeh Cave, Journal of Human Evolution (2009)](https://pubmed.ncbi.nlm.nih.gov/19285591/).
+163. [Smithsonian, Human Origins. Qafzeh: intentional burial](https://humanorigins.si.edu/evidence/behavior/burial/qafzeh-oldest-intentional-burial).
+164. [Nadel et al. Earliest floral grave lining from 13,700–11,700-y-old Natufian burials at Raqefet Cave, PNAS (2013)](https://pmc.ncbi.nlm.nih.gov/articles/PMC3718103/).
+165. [Grosman et al. A 12,000-year-old Shaman burial from the southern Levant, PNAS (2008)](https://pmc.ncbi.nlm.nih.gov/articles/PMC2584673/).
+166. [Goren et al. The Technology of Skull Modelling in the Pre-Pottery Neolithic B (PPNB)](https://www.sciencedirect.com/science/article/pii/S0305440399905733).
+167. [The Quaternary of the Levant. The Neolithic of Southern Jordan](https://www.cambridge.org/core/books/abs/quaternary-of-the-levant/neolithic-of-southern-jordan/50D63D0D511319EA045106AF6251D4AA).
+168. [Haddow. Bodies in buildings: Human remains and the life histories of houses at Neolithic Çatalhöyük (2025)](https://www.sciencedirect.com/science/article/pii/S235222672500008X).
+169. [Yaka et al. Variable kinship patterns in Neolithic Anatolia revealed by ancient genomes, Current Biology (2021)](https://pmc.ncbi.nlm.nih.gov/articles/PMC8210650/).
+170. [Yüncü et al. Female lineages and changing kinship patterns in Neolithic Çatalhöyük, Science (2025)](https://pubmed.ncbi.nlm.nih.gov/40570118/).

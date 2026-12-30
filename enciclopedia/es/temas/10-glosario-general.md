@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 14208
+palabras: 14407
 fuentes:
   - "https://fid4sa-repository.ub.uni-heidelberg.de/110/1/VedicCanon_1997.pdf"
   - "https://vedicheritage.gov.in/introduction/"
@@ -920,6 +920,20 @@ fuentes:
   - "https://www.iranicaonline.org/articles/yazidis/ii-initiation-in-yazidism/"
   - "https://www.cambridge.org/core/journals/bulletin-of-the-school-of-oriental-and-african-studies/article/abs/sanctuary-of-shaykh-adi-at-lalish-centre-of-pilgrimage-of-the-yezidis1/B25A55EF571C29DF5ECDE1D1C0EED46E"
   - "https://www.iranicaonline.org/articles/jazn-a-jamaiya/"
+  - "https://www.iranicaonline.org/articles/ahl-e-haqq-people/"
+  - "https://oraltradition.org/the-religious-textual-heritage-of-the-yarsan-ahl-e-haqq/"
+  - "https://www.iranicaonline.org/articles/jam-religious-ceremony/"
+  - "https://www.kurdishstudies.pl/files/Fritillaria_Kurdica_2016_13_14.pdf"
+  - "https://onlinelibrary.wiley.com/doi/10.1002/gea.22023"
+  - "https://www.cambridge.org/core/books/abs/quaternary-of-the-levant/ohalo-ii-a-23000yearold-fisherhuntergatherers-camp-on-the-shore-of-fluctuating-lake-kinneret-sea-of-galilee/C0E3EF4821A0C0E49B53F757D6F0C2EB"
+  - "https://www.cambridge.org/core/journals/antiquity/article/radiocarbon-dating-of-human-burials-from-raqefet-cave-and-contemporaneous-natufian-traditions-at-mount-carmel/24BABEC97480D3CC9CFD157E8ADC7747"
+  - "https://www.nature.com/articles/s41598-025-27181-9"
+  - "https://www.cambridge.org/core/books/abs/quaternary-of-the-levant/natufian-culture/6F12693C5C41F0807986481C45691351"
+  - "https://whc.unesco.org/en/list/1572/"
+  - "https://www.sciencedirect.com/science/article/pii/S235222672500008X"
+  - "https://pubmed.ncbi.nlm.nih.gov/40570118/"
+  - "https://www.cambridge.org/core/journals/evolutionary-human-sciences/article/exploring-matrilocality-in-history-insights-from-ancient-dna/0BB706D43BA41891626D6C02A96FC66D"
+  - "https://www.tandfonline.com/doi/abs/10.2752/089279307X245455"
 ---
 
 # Glosario general
@@ -2174,6 +2188,14 @@ Una recensión es una forma textual identificable dentro de la transmisión de u
 
 **Melek Taus / Lalish / Cejna Cemaiya.** Ser santo conocido como Ángel Pavo Real; principal valle sagrado yazidí; Fiesta de la Asamblea con peregrinación. Véanse [[yazidismo]] y su [[yazidismo/fundamentos/melek-taus-pensamiento-yazidi|estudio de Fundamentos]]. [941, 964, 965]
 
+## Vocabulario del Yarsan y la arqueología neolítica
+
+**Jam.** Reunión ritual de importancia central en el [[yarsanismo]], cuya organización y práctica presentan diferencias comunitarias. **Kalām.** Composición religiosa transmitida y recitada; en contextos yarsanes puede integrar repertorios sagrados vinculados a la música. **Dunādun.** Expresión asociada al tránsito entre existencias o cambio de vestiduras corporales en determinadas formulaciones de la tradición. **Kākā'ī.** Denominación de comunidades yarsanes utilizada especialmente en Iraq; no un sinónimo de todas las religiones kurdas. [966, 967, 968, 969]
+
+**Inhumación primaria y deposición secundaria.** La primera implica la colocación inicial del cadáver; la segunda incorpora restos tras la descomposición o traslado. La reapertura parcial de un enterramiento puede relacionar ambos fenómenos. **Tafonomía.** Estudio de los procesos que transforman los restos y su contexto tras la deposición. **Cal BP.** Años calibrados antes de 1950; no equivalen a años radiocarbónicos sin calibrar. [970, 971, 972, 973]
+
+**Natufiense.** Cultura arqueológica del Epipaleolítico levantino. **PPNA y PPNB.** Neolítico precerámico A y B, categorías cronológicas y materiales de aplicación regional. **Bucráneo.** Representación o instalación de cabeza bovina, a menudo con cuernos; no identifica automáticamente a un dios toro. **Casa con historia.** En el estudio de [[anat-neo|Çatalhöyük]], edificio o secuencia con memoria material acumulada. **Matrilinealidad.** Pertenencia o descendencia preferentemente por vía materna, diferente de matrilocalidad residencial y de matriarcado político. [974, 975, 976, 977, 978, 979]
+
 ## Fuentes
 
 - Relitree. [Guía para agentes y colaboradores](https://github.com/AlejandroPico/Relitree/blob/main/agentes.md).
@@ -3276,3 +3298,17 @@ Una recensión es una forma textual identificable dentro de la transmisión de u
 963. [Encyclopaedia Iranica, Yazidis ii. Initiation in Yazidism](https://www.iranicaonline.org/articles/yazidis/ii-initiation-in-yazidism/).
 964. [Birgül Açıkyıldız, The Sanctuary of Shaykh Adi at Lalish: Centre of Pilgrimage of the Yezidis, Bulletin of the School of Oriental and African Studies](https://www.cambridge.org/core/journals/bulletin-of-the-school-of-oriental-and-african-studies/article/abs/sanctuary-of-shaykh-adi-at-lalish-centre-of-pilgrimage-of-the-yezidis1/B25A55EF571C29DF5ECDE1D1C0EED46E).
 965. [Encyclopaedia Iranica, Jašn-a Jamāʿiya](https://www.iranicaonline.org/articles/jazn-a-jamaiya/).
+966. [Halm, Heinz. Ahl-e Ḥaqq: general survey, Encyclopaedia Iranica](https://www.iranicaonline.org/articles/ahl-e-haqq-people/).
+967. [Kreyenbroek, Philip G. The Religious Textual Heritage of the Yarsan (Ahl-e Haqq), Oral Tradition (2022)](https://oraltradition.org/the-religious-textual-heritage-of-the-yarsan-ahl-e-haqq/).
+968. [Hamzeh'ee. Jam: religious ceremony, Encyclopaedia Iranica](https://www.iranicaonline.org/articles/jam-religious-ceremony/).
+969. [Fritillaria Kurdica, 13–14 (2016): dūnādūn y tradiciones kurdas](https://www.kurdishstudies.pl/files/Fritillaria_Kurdica_2016_13_14.pdf).
+970. [Geoarchaeology. Microstratigraphic research at Tinshemet Cave](https://onlinelibrary.wiley.com/doi/10.1002/gea.22023).
+971. [The Quaternary of the Levant. Ohalo II: a 23,000-year-old fisher-hunter-gatherers camp](https://www.cambridge.org/core/books/abs/quaternary-of-the-levant/ohalo-ii-a-23000yearold-fisherhuntergatherers-camp-on-the-shore-of-fluctuating-lake-kinneret-sea-of-galilee/C0E3EF4821A0C0E49B53F757D6F0C2EB).
+972. [Radiocarbon dating of human burials from Raqefet Cave and contemporaneous Natufian traditions at Mount Carmel, Antiquity](https://www.cambridge.org/core/journals/antiquity/article/radiocarbon-dating-of-human-burials-from-raqefet-cave-and-contemporaneous-natufian-traditions-at-mount-carmel/24BABEC97480D3CC9CFD157E8ADC7747).
+973. [Scientific Reports (2025). Investigación experimental tafonómica de sepulturas natufienses](https://www.nature.com/articles/s41598-025-27181-9).
+974. [Grosman y Munro. The Natufian Culture: The Harbinger of Food-Producing Societies, Quaternary of the Levant (2017)](https://www.cambridge.org/core/books/abs/quaternary-of-the-levant/natufian-culture/6F12693C5C41F0807986481C45691351).
+975. [UNESCO. Göbekli Tepe](https://whc.unesco.org/en/list/1572/).
+976. [Haddow. Bodies in buildings: Human remains and the life histories of houses at Neolithic Çatalhöyük (2025)](https://www.sciencedirect.com/science/article/pii/S235222672500008X).
+977. [Yüncü et al. Female lineages and changing kinship patterns in Neolithic Çatalhöyük, Science (2025)](https://pubmed.ncbi.nlm.nih.gov/40570118/).
+978. [Exploring matrilocality in history: insights from ancient DNA, Evolutionary Human Sciences](https://www.cambridge.org/core/journals/evolutionary-human-sciences/article/exploring-matrilocality-in-history-insights-from-ancient-dna/0BB706D43BA41891626D6C02A96FC66D).
+979. [Anthrozoös. Estudio de instalaciones animales y bucráneos en Çatalhöyük](https://www.tandfonline.com/doi/abs/10.2752/089279307X245455).

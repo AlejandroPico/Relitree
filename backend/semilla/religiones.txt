@@ -3,7 +3,7 @@
 origen|Primeros comportamientos simbólicos|afr|-300000|-100000|rit|5|||Uso de pigmentos, cuidado de los muertos y objetos sin función práctica entre los primeros Homo sapiens africanos: el sustrato más antiguo que la arqueología puede asociar a un pensamiento simbólico.
 afr-msa|Simbolismo de la Edad de Piedra Media|afr|-100000|-25000|rit|4|origen||Ocre grabado, cuentas de concha y enterramientos intencionados en yacimientos como Blombos o Border Cave, indicios de un mundo ritual plenamente moderno.
 san|Tradiciones san|afr|-25000||cha|3|afr-msa||Religión de los cazadores-recolectores del África austral, centrada en la danza de trance, los sanadores y un arte rupestre de miles de años.
-levante-paleo|Ritos funerarios del Paleolítico en el Levante|opr|-100000|-12500|rit|5|origen||Enterramientos con ofrendas de Qafzeh y Skhul: las sepulturas intencionadas más antiguas conocidas, en el corredor de salida de África.
+levante-paleo|Ritos funerarios del Paleolítico en el Levante|opr|-100000|-12500|rit|5|origen||Evidencias tempranas de inhumación en Skhul, Qafzeh y otros yacimientos del Levante, entre humanos modernos y neandertales; sin doctrina reconstruible.
 eur-paleo|Arte y rito del Paleolítico superior europeo|eur|-40000|-9500|rit|4|levante-paleo||Santuarios pintados en cuevas, figuras femeninas y el hombre-león: un universo simbólico de cazadores de la Edad de Hielo.
 asn-paleo|Paleolítico superior de Eurasia septentrional|asn|-35000|-8000|rit|4|levante-paleo||Enterramientos ricamente adornados (Sungir, Mal'tá) y figurillas de marfil de los cazadores de mamut de la estepa fría.
 sasia-pre|Tradiciones prehistóricas del sur de Asia|asm|-65000|-3300|rit|4|levante-paleo||Arte rupestre de Bhimbetka y cultos aldeanos tempranos como Mehrgarh, sustrato de las religiones posteriores del subcontinente.
@@ -12,8 +12,8 @@ aborigen|El Sueño (religiones aborígenes australianas)|oce|-50000||ani|4|sea-p
 serpiente|Culto de la Serpiente Arcoíris|oce|-6000||ani|1|aborigen||Gran ser creador ligado al agua, presente en el arte rupestre de la Tierra de Arnhem desde hace miles de años.
 papua|Religiones papúes|oce|-45000||ani|3|sea-paleo||Cientos de tradiciones de Nueva Guinea basadas en espíritus de los antepasados, casas ceremoniales e intercambio ritual.
 aso-paleo|Ritos prehistóricos de Asia oriental|aso|-35000|-7000|rit|4|||Evidencias de ornamentación, pigmentos y posibles prácticas funerarias del Pleistoceno tardío de Asia oriental.
-natuf|Natufiense y santuarios del Neolítico precerámico|opr|-12500|-6500|rit|4|levante-paleo||Primeras comunidades sedentarias del Creciente Fértil: cráneos modelados, culto a los antepasados y los recintos monumentales de Göbekli Tepe.
-anat-neo|Neolítico de Anatolia|opr|-7400|-5500|rit|3|natuf||Santuarios domésticos de Çatalhöyük con bucráneos, figuras femeninas y enterramientos bajo el suelo de las casas.
+natuf|Natufiense y santuarios del Neolítico precerámico|opr|-12500|-6500|rit|4|levante-paleo||Sociedades natufienses y neolíticas precerámicas distintas: sepulturas, cráneos modelados, esculturas y edificios comunales; interpretaciones rituales debatidas.
+anat-neo|Neolítico de Anatolia|opr|-7400|-5500|rit|3|natuf||Poblaciones neolíticas de Anatolia, especialmente Çatalhöyük: casas con enterramientos, pinturas, bucráneos y figurillas; significados religiosos debatidos.
 eur-neo|Megalitismo y Neolítico europeo|eur|-5500|-2000|ant|4|anat-neo|eur-paleo|Agricultores llegados de Anatolia que levantaron dólmenes, alineamientos y recintos como Stonehenge, orientados al sol y dedicados a los antepasados.
 malta-templos|Templos megalíticos de Malta|eur|-3600|-2500|rit|1|eur-neo||Santuarios de piedra como Ġgantija y Ħaġar Qim, con estatuas corpulentas y un hipogeo excavado en la roca.
 # --- ÁFRICA ---
@@ -152,7 +152,7 @@ zoroastrismo|Zoroastrismo|opr|-1000||dua|4|irania:reforma||Tradición viva de or
 zurvanismo|Zurvanismo|opr|-400|900|dua|1|zoroastrismo:derivacion||Categoría historiográfica para la especulación mazdeísta sobre Zurvan, el Tiempo, y el origen de Ohrmazd y Ahriman; no se demuestra una secta independiente.
 mazdakismo|Mazdakismo|opr|490|800|dua|1|zoroastrismo:reforma|maniqueismo|Movimiento religioso y social sasánida asociado a Mazdak y al reinado de Kavād I; crítica de los privilegios y de la codicia. Sus doctrinas y cronología exactas se debaten.
 yazidismo|Yazidismo|opr|1100||mon|1|irania|sufismo|Religión monoteísta del norte de Mesopotamia, con Dios creador, siete seres santos encabezados por Melek Taus, tradición oral y santuario de Lalish; comunidades en Iraq, Cáucaso y diáspora.
-yarsanismo|Yarsanismo|opr|1400||sin|1|irania|chiismo|Tradición kurda de la «gente de la verdad», con manifestaciones sucesivas de lo divino.
+yarsanismo|Yarsanismo|opr|1400||sin|1|irania|chiismo|Tradición viva del Zagros vinculada a Solṭān Sahāk: manifestaciones de lo divino, kalāms, jam y tanbur, con comunidades en Irán e Iraq.
 # --- ASIA CENTRAL Y SEPTENTRIONAL ---
 siberia|Chamanismo siberiano|asn|-8000||cha|4|asn-paleo||Tradiciones de la taiga y la tundra en las que el chamán viaja entre mundos con ayuda de espíritus auxiliares.
 uralica|Religiones urálicas|asn|-4000||ani|3|siberia||Creencias de los pueblos fino-ugrios y samoyedos: espíritus de la naturaleza, culto al oso y arboledas sagradas.

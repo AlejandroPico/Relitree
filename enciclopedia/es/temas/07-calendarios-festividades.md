@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 13737
+palabras: 13855
 fuentes:
   - "https://books.google.com/books?vid=ISBN0521438780"
   - "https://academic.oup.com/book/36659"
@@ -672,6 +672,11 @@ fuentes:
   - "https://jam-news.net/New-Year-in-spring/"
   - "https://www.iranicaonline.org/articles/jazn-a-jamaiya/"
   - "https://www.iranicaonline.org/articles/festivals-index/festivals-iv-yasidi-and-ahl-e-haqq/"
+  - "https://www.iranicaonline.org/articles/ahl-e-haqq-people/"
+  - "https://www.iranicaonline.org/articles/jam-religious-ceremony/"
+  - "https://pmc.ncbi.nlm.nih.gov/articles/PMC3718103/"
+  - "https://pmc.ncbi.nlm.nih.gov/articles/PMC2932561/"
+  - "https://www.cambridge.org/core/journals/antiquity-project-gallery/article/casting-a-shadow-on-neolithic-jericho/CFB2B503980F9799B47B1154AA58932D"
 ---
 
 # Calendarios y festividades del mundo
@@ -1772,6 +1777,12 @@ Los nombres de meses antiguos de Armenia testimonian relaciones iranias; no todo
 
 En el [[yazidismo]], Çarşema Sor corresponde al primer miércoles de abril según el cómputo juliano; la fecha gregoriana varía. Cejna Cemaiya, la Fiesta de la Asamblea en Lalish, y el periodo de ayuno de diciembre forman parte de un calendario con variaciones locales. [715, 716, 705]
 
+## Ayunos yarsanes y el límite de la estacionalidad arqueológica
+
+Las tradiciones del [[yarsanismo]] incluyen ayunos y celebraciones de invierno, interpretados de maneras diversas en las comunidades. El calendario de las reuniones y visitas a lugares venerados no se reduce a una única tabla universal. La asociación con memorias de Solṭān Sahāk, ciertas denominaciones de festividades y las diferencias en fechas deben contextualizarse. [717, 716, 718]
+
+En el [[natuf|Natufiense]], el registro de plantas y fauna permite estudiar estaciones de recolección y posibles reuniones. Las impresiones vegetales de Raqefet constituyen una prueba de acondicionamiento funerario con plantas, no un calendario de fiestas; las evidencias de banquetes de Hilazon Tachtit tampoco demuestran por sí mismas celebraciones anuales. Las hipótesis solares acerca de la torre de Jericó necesitan distinguir geometría, paisaje y significado cultural. [719, 720, 721]
+
 ## Fuentes
 
 - U.S. Naval Observatory. [Introduction to Calendars](https://aa.usno.navy.mil/faq/calendars).
@@ -2595,3 +2606,8 @@ En el [[yazidismo]], Çarşema Sor corresponde al primer miércoles de abril seg
 714. [JAMnews, New Year in Spring, reportaje de 2016 (documentación de la celebración de Garni)](https://jam-news.net/New-Year-in-spring/).
 715. [Encyclopaedia Iranica, Jašn-a Jamāʿiya](https://www.iranicaonline.org/articles/jazn-a-jamaiya/).
 716. [Encyclopaedia Iranica, Festivals iv. Yasidi and Ahl-e Haqq](https://www.iranicaonline.org/articles/festivals-index/festivals-iv-yasidi-and-ahl-e-haqq/).
+717. [Halm, Heinz. Ahl-e Ḥaqq: general survey, Encyclopaedia Iranica](https://www.iranicaonline.org/articles/ahl-e-haqq-people/).
+718. [Hamzeh'ee. Jam: religious ceremony, Encyclopaedia Iranica](https://www.iranicaonline.org/articles/jam-religious-ceremony/).
+719. [Nadel et al. Earliest floral grave lining from 13,700–11,700-y-old Natufian burials at Raqefet Cave, PNAS (2013)](https://pmc.ncbi.nlm.nih.gov/articles/PMC3718103/).
+720. [Munro y Grosman. Early evidence for feasting at a burial cave in Israel, PNAS (2010)](https://pmc.ncbi.nlm.nih.gov/articles/PMC2932561/).
+721. [Casting a shadow on Neolithic Jericho, Antiquity Project Gallery](https://www.cambridge.org/core/journals/antiquity-project-gallery/article/casting-a-shadow-on-neolithic-jericho/CFB2B503980F9799B47B1154AA58932D).

@@ -1,7 +1,7 @@
 ---
 estado: completo
 fase: E01
-palabras: 5598
+palabras: 5813
 ficha_resumen: {"Objeto": "Historia y usos de la categoría de religión", "Enfoques": "Definiciones sustantivas, funcionales e históricas", "Lectura de datos": "Afiliación, práctica y creencias"}
 fuentes:
   - "https://plato.stanford.edu/entries/concept-religion/"
@@ -27,6 +27,12 @@ fuentes:
   - "https://www.iranicaonline.org/articles/yazidis/yazidis-i-general-1/"
   - "https://www.uni-goettingen.de/de/document/download/7aa23de7edf74949749e706f404d2d4e.pdf/Omarkhali_Yezidi_Religious_Textual_Tradition_2017.pdf"
   - "https://www.geschkult.fu-berlin.de/e/iranistik/mitarbeiter/wimis/usoyan/A_-Monographs/Kreyenbroek_2009_Yezidism_in_Europe.pdf"
+  - "https://oraltradition.org/the-religious-textual-heritage-of-the-yarsan-ahl-e-haqq/"
+  - "https://www.cambridge.org/core/journals/international-journal-of-middle-east-studies/article/abs/inner-truth-and-outer-history-the-two-worlds-of-the-ahli-haqq-of-kurdistan/38DF1CC8BF45493367CB876908D5D479"
+  - "https://www.nature.com/articles/s41562-025-02110-y"
+  - "https://www.journals.uchicago.edu/doi/10.1086/673880"
+  - "https://www.cambridge.org/core/books/abs/quaternary-of-the-levant/natufian-culture/6F12693C5C41F0807986481C45691351"
+  - "https://www.sciencedirect.com/science/article/pii/S235222672500008X"
 ---
 
 # Qué es una religión: definiciones y debates
@@ -229,6 +235,14 @@ El [[armenia-pagana|paganismo armenio]] antiguo se conoce por fuentes fragmentar
 
 El [[yazidismo]] distingue grupos hereditarios de murids, sheikhs y pirs. La pertenencia religiosa y las identidades étnica, lingüística y civil no son equivalentes; ni la comparación irania ni las influencias de la Adawiyya medieval convierten a la religión en una rama administrada por otra tradición. [21, 22, 23]
 
+## Tradiciones vivas y categorías arqueológicas: del Yarsan al Neolítico levantino
+
+La entrada [[yarsanismo|Yarsanismo]] permite examinar una religión viva con nombres propios, transmisión oral y escrita, reunión colectiva y autoridades reconocidas en contextos comunitarios que no son uniformes. Las denominaciones Ahl-e Ḥaqq, Yarsan y Kākā'ī remiten a usos diferentes según región e interlocutor. La identificación como religión independiente o la relación de ciertos grupos con el islam debe describirse mediante evidencias de sus propias interpretaciones, no mediante una clasificación impuesta desde fuera. [24, 25]
+
+Por contraste, los [[levante-paleo|contextos funerarios paleolíticos del Levante]], el [[natuf|Natufiense y el Neolítico precerámico]] y el [[anat-neo|Neolítico de Anatolia]] son agrupaciones de testimonios arqueológicos. La inhumación, la preparación de un espacio o la construcción de una imagen permiten estudiar el comportamiento ritual, pero no identifican una confesión con nombres, autoridades y normas recuperables. El Natufiense no es una adscripción religiosa; una casa de Çatalhöyük no se clasifica como santuario separado de la esfera doméstica por el solo hecho de contener bucráneos o entierros. [26, 27, 28, 29]
+
+La comparación de ambas clases de nodo exige ajustar las preguntas a las fuentes: se pueden estudiar calendarios y textos yarsanes, mientras que para el Neolítico se investigan contextos de deposición, estacionalidad de ocupaciones y formas visuales. La inclusión de todos ellos en el árbol sirve como marco comparativo, no como prueba de continuidad doctrinal ni como escala de desarrollo cognitivo.
+
 ## Fuentes
 
 1. Kevin Schilbrack. [The Concept of Religion](https://plato.stanford.edu/entries/concept-religion/). Stanford Encyclopedia of Philosophy.
@@ -256,3 +270,9 @@ El [[yazidismo]] distingue grupos hereditarios de murids, sheikhs y pirs. La per
 21. [Christine Allison, Yazidis i. General, Encyclopaedia Iranica](https://www.iranicaonline.org/articles/yazidis/yazidis-i-general-1/).
 22. [Khanna Omarkhali, The Yezidi Religious Textual Tradition: From Oral to Written, 2017](https://www.uni-goettingen.de/de/document/download/7aa23de7edf74949749e706f404d2d4e.pdf/Omarkhali_Yezidi_Religious_Textual_Tradition_2017.pdf).
 23. [Philip G. Kreyenbroek y otros, Yezidism in Europe: Different Generations Speak about Their Religion, 2009](https://www.geschkult.fu-berlin.de/e/iranistik/mitarbeiter/wimis/usoyan/A_-Monographs/Kreyenbroek_2009_Yezidism_in_Europe.pdf).
+24. [Kreyenbroek, Philip G. The Religious Textual Heritage of the Yarsan (Ahl-e Haqq), Oral Tradition (2022)](https://oraltradition.org/the-religious-textual-heritage-of-the-yarsan-ahl-e-haqq/).
+25. [Mir-Hosseini, Ziba. Inner Truth and Outer History: The Two Worlds of the Ahl-i Haqq of Kurdistan](https://www.cambridge.org/core/journals/international-journal-of-middle-east-studies/article/abs/inner-truth-and-outer-history-the-two-worlds-of-the-ahli-haqq-of-kurdistan/38DF1CC8BF45493367CB876908D5D479).
+26. [Zaidner et al. Tinshemet Cave and the Middle Palaeolithic of the Levant, Nature Human Behaviour (2025)](https://www.nature.com/articles/s41562-025-02110-y).
+27. [Hovers, Erella. On Variability and Complexity: Lessons from the Levantine Middle Paleolithic Record](https://www.journals.uchicago.edu/doi/10.1086/673880).
+28. [Grosman y Munro. The Natufian Culture: The Harbinger of Food-Producing Societies, Quaternary of the Levant (2017)](https://www.cambridge.org/core/books/abs/quaternary-of-the-levant/natufian-culture/6F12693C5C41F0807986481C45691351).
+29. [Haddow. Bodies in buildings: Human remains and the life histories of houses at Neolithic Çatalhöyük (2025)](https://www.sciencedirect.com/science/article/pii/S235222672500008X).

@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 14359
+palabras: 14507
 fuentes:
   - "https://academic.oup.com/book/50014/chapter-abstract/422709244"
   - "https://gretil.sub.uni-goettingen.de/gretil.htm"
@@ -766,6 +766,16 @@ fuentes:
   - "https://www.livius.org/articles/place/gorneae-garni/garni-temple"
   - "https://chaikhana.media/en/stories/1069/armenian-pagans-return-to-their-roots"
   - "https://www.cambridge.org/core/journals/bulletin-of-the-school-of-oriental-and-african-studies/article/abs/sanctuary-of-shaykh-adi-at-lalish-centre-of-pilgrimage-of-the-yezidis1/B25A55EF571C29DF5ECDE1D1C0EED46E"
+  - "https://www.iranicaonline.org/articles/elahi-iii-music/"
+  - "https://www.iranicaonline.org/articles/jam-religious-ceremony/"
+  - "https://www.metmuseum.org/exhibitions/listings/2014/sacred-lute"
+  - "https://www.journals.uchicago.edu/doi/10.2307/506791"
+  - "https://whc.unesco.org/en/list/1572/"
+  - "https://www.dainst.org/en/research/projects/noslug/5746"
+  - "https://www.cambridge.org/core/journals/cambridge-archaeological-journal/article/abs/figured-lifeworlds-and-depositional-practices-at-catalhoyuk/2DA9E1CD4C7FC8A37BD7934C3D6A25F2"
+  - "https://www.tandfonline.com/doi/abs/10.2752/089279307X245455"
+  - "https://www.catalhoyuk.com/sites/default/files/media/pdf/Archive_Report_2005.pdf"
+  - "https://www.catalhoyuk.com/node/736"
 ---
 
 # Simbología religiosa comparada
@@ -1862,6 +1872,14 @@ La cabeza de bronce de Satala, conservada en el British Museum, se ha relacionad
 
 El pavo real se relaciona con Melek Taus dentro del [[yazidismo]]. El valor religioso de un sanjak, la imagen de un pavo real, las lámparas y las cubiertas cónicas de Lalish no es intercambiable. La atribución de un culto al mal no corresponde a la propia definición religiosa de la comunidad. [794, 808]
 
+## Tanbur, imágenes animales y significados no recuperados
+
+El tanbur del [[yarsanismo]] se estudia como instrumento utilizado en contextos devocionales específicos y como vínculo entre fabricación artesanal, repertorios y transmisión. La historia de Ostad Elahi muestra una recepción musical moderna que no debe confundirse con la totalidad de la práctica ritual de las comunidades. [809, 810, 811]
+
+Para el [[natuf|Neolítico precerámico]], los pilares con brazos y figuras animales de Göbekli Tepe muestran una organización formal del espacio, mientras que las estatuas de 'Ain Ghazal se construyeron mediante soportes orgánicos y cal. En [[anat-neo|Çatalhöyük]], relieves, bucráneos, pinturas y figurillas necesitan contextualización por edificio y fase. Un animal recurrente no certifica una divinidad, ni una pieza femenina identifica por sí sola a una diosa madre. [812, 813, 814, 815, 816, 817, 818]
+
+El empleo de figuras acreditadas y fotografías de piezas, réplicas y yacimientos permite mostrar soportes reales del conocimiento. Una reconstrucción museográfica no es una imagen directa de una ceremonia prehistórica y se identifica según su naturaleza.
+
 ## Fuentes
 
 - The Metropolitan Museum of Art. [The Art of South and Southeast Asia: A Resource for Educators](https://resources.metmuseum.org/resources/metpublications/pdf/The_Art_of_South_and_Southeast_Asia_A_Resource_for_Educators.pdf). Apartados de iconografía budista.
@@ -2794,3 +2812,13 @@ El pavo real se relaciona con Melek Taus dentro del [[yazidismo]]. El valor reli
 806. [Livius, Garni: Temple](https://www.livius.org/articles/place/gorneae-garni/garni-temple).
 807. [Hakob Margaryan, Armenian Pagans Return to Their Roots, Chai Khana](https://chaikhana.media/en/stories/1069/armenian-pagans-return-to-their-roots).
 808. [Birgül Açıkyıldız, The Sanctuary of Shaykh Adi at Lalish: Centre of Pilgrimage of the Yezidis, Bulletin of the School of Oriental and African Studies](https://www.cambridge.org/core/journals/bulletin-of-the-school-of-oriental-and-african-studies/article/abs/sanctuary-of-shaykh-adi-at-lalish-centre-of-pilgrimage-of-the-yezidis1/B25A55EF571C29DF5ECDE1D1C0EED46E).
+809. [Encyclopaedia Iranica. Elahi III: Music](https://www.iranicaonline.org/articles/elahi-iii-music/).
+810. [Hamzeh'ee. Jam: religious ceremony, Encyclopaedia Iranica](https://www.iranicaonline.org/articles/jam-religious-ceremony/).
+811. [Metropolitan Museum of Art. The Sacred Lute: The Art of Ostad Elahi](https://www.metmuseum.org/exhibitions/listings/2014/sacred-lute).
+812. [Grissom. Neolithic Statues from 'Ain Ghazal: Construction and Form, American Journal of Archaeology](https://www.journals.uchicago.edu/doi/10.2307/506791).
+813. [UNESCO. Göbekli Tepe](https://whc.unesco.org/en/list/1572/).
+814. [Deutsches Archäologisches Institut. Göbekli Tepe, programa de investigación actual](https://www.dainst.org/en/research/projects/noslug/5746).
+815. [Meskell, Nakamura, King y Farid. Figured Lifeworlds and Depositional Practices at Çatalhöyük, Cambridge Archaeological Journal (2008)](https://www.cambridge.org/core/journals/cambridge-archaeological-journal/article/abs/figured-lifeworlds-and-depositional-practices-at-catalhoyuk/2DA9E1CD4C7FC8A37BD7934C3D6A25F2).
+816. [Anthrozoös. Estudio de instalaciones animales y bucráneos en Çatalhöyük](https://www.tandfonline.com/doi/abs/10.2752/089279307X245455).
+817. [Çatalhöyük Research Project. Archive Report 2005: sellos y reinterpretación de relieves](https://www.catalhoyuk.com/sites/default/files/media/pdf/Archive_Report_2005.pdf).
+818. [Çatalhöyük Research Project. Was there a belief in the Mother Goddess at Çatalhöyük?](https://www.catalhoyuk.com/node/736).
