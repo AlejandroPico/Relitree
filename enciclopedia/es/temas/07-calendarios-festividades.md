@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 13998
+palabras: 13602
 fuentes:
   - "https://books.google.com/books?vid=ISBN0521438780"
   - "https://academic.oup.com/book/36659"
@@ -662,6 +662,10 @@ fuentes:
   - "https://oracc.museum.upenn.edu/amgg/listofdeities/marduk/"
   - "https://oracc.museum.upenn.edu/amgg/listofdeities/tiamat/"
   - "https://oracc.museum.upenn.edu/amgg/listofdeities/nabu/"
+  - "https://www.iranicaonline.org/articles/festivals-index/festivals-i/"
+  - "https://www.iranicaonline.org/articles/zoroastrian-rituals/"
+  - "https://www.iranicaonline.org/articles/zurvan-deity/"
+  - "https://www.iranicaonline.org/articles/cosmogony-iv/"
 ---
 
 # Calendarios y festividades del mundo
@@ -1748,6 +1752,12 @@ La recitación de Enūma eliš durante el cuarto día de Akitu en Babilonia asoc
 
 [[yazidismo/fundamentos/melek-taus-pensamiento-yazidi|Melek Taus y el pensamiento yazidí]] aborda Çarşema Sor, el Año Nuevo yazidí, y la fiesta de la Asamblea en Lalish. Una equivalencia gregoriana requiere año y ámbito; las fotografías de abril de 2017 ilustran esa celebración concreta y no fijan una fecha universal. [705, 706]
 
+### Calendario mazdeísta y límites de atribución
+
+En el [[zoroastrismo|Zoroastrismo]], los doce meses de treinta días y cinco días adicionales asociados a las Gāthās se combinan con distintas reglas de cómputo. Shāhanšāhī, Qadīmī y Faṣlī no coinciden necesariamente en fechas civiles; Nowruz, los seis gāhānbārs, Mehragān y Frawardīgān han de situarse en el calendario y comunidad correspondientes. [707, 708]
+
+La presencia de Zurvan como potencia del tiempo en el Yasna no prueba un calendario específico del [[zurvanismo|Zurvanismo]]. Tampoco se conoce una lista verificable de festividades exclusivas del [[mazdakismo|Mazdakismo]]. No se reconstruyen fechas ni liturgias mazdakitas a partir de sus cosmologías tardías. [709, 710]
+
 ## Fuentes
 
 - U.S. Naval Observatory. [Introduction to Calendars](https://aa.usno.navy.mil/faq/calendars).
@@ -2559,3 +2569,8 @@ La recitación de Enūma eliš durante el cuarto día de Akitu en Babilonia asoc
 704. [Encyclopaedia Iranica, Mani, fundador del maniqueísmo](https://www.iranicaonline.org/articles/mani-founder-manicheism/).
 705. [Iranian Studies, The Yezidi Wednesday and the Music of the Spheres](https://www.cambridge.org/core/journals/iranian-studies/article/abs/yezidi-wednesday-and-the-music-of-the-spheres/EFA16C6D6A2585CF3F1F3A318B32E60B).
 706. [Christine Allison, Yazidis i: General, Encyclopaedia Iranica](https://www.iranicaonline.org/articles/yazidis/yazidis-i-general-1/).
+
+707. [Mary Boyce, Festivals i: Zoroastrian](https://www.iranicaonline.org/articles/festivals-index/festivals-i/).
+708. [Michael Stausberg, Zoroastrian Rituals](https://www.iranicaonline.org/articles/zoroastrian-rituals/).
+709. [Albert de Jong, Zurvan, Encyclopaedia Iranica](https://www.iranicaonline.org/articles/zurvan-deity/).
+710. [Encyclopaedia Iranica, Cosmogony and Cosmology iv](https://www.iranicaonline.org/articles/cosmogony-iv/).

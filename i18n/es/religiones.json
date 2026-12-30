@@ -672,7 +672,7 @@
  "irania": {
   "nombre": "Religión irania antigua",
   "alias": [],
-  "resumen": "Politeísmo de medos y persas anterior a Zaratustra, con culto al fuego y a Mitra."
+  "resumen": "Conjunto de cultos iranios antiguos, conocido por comparación indoirania, inscripciones y arqueología; raíz histórica del mazdeísmo, sin una confesión previa única."
  },
  "isis": {
   "nombre": "Misterios de Isis",
@@ -908,7 +908,7 @@
  "mazdakismo": {
   "nombre": "Mazdakismo",
   "alias": [],
-  "resumen": "Movimiento igualitario persa que predicaba la comunidad de bienes."
+  "resumen": "Movimiento religioso y social sasánida asociado a Mazdak y al reinado de Kavād I; crítica de los privilegios y de la codicia. Sus doctrinas y cronología exactas se debaten."
  },
  "meditacion-t": {
   "nombre": "Meditación Trascendental",
@@ -1694,7 +1694,7 @@
  "zoroastrismo": {
   "nombre": "Zoroastrismo",
   "alias": [],
-  "resumen": "Religión de Zaratustra: Ahura Mazda, la elección entre verdad y mentira, y el juicio final."
+  "resumen": "Tradición viva de origen iranio vinculada a Zaratustra: Ahura Mazdā, la verdad y la elección moral, el cuidado de la buena creación y su renovación final."
  },
  "zulu": {
   "nombre": "Religión zulú",
@@ -1704,7 +1704,7 @@
  "zurvanismo": {
   "nombre": "Zurvanismo",
   "alias": [],
-  "resumen": "Variante que situaba al Tiempo infinito como origen de los dos espíritus gemelos."
+  "resumen": "Categoría historiográfica para la especulación mazdeísta sobre Zurvan, el Tiempo, y el origen de Ohrmazd y Ahriman; no se demuestra una secta independiente."
  },
  "ebionitas": {
   "nombre": "Ebionitas",

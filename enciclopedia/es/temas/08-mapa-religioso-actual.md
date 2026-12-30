@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 13797
+palabras: 13929
 fuentes:
   - "https://www.pewresearch.org/religion/2025/06/09/hindu-population-change/"
   - "https://pluralism.org/hinduism"
@@ -742,6 +742,12 @@ fuentes:
   - "https://www.iranicaonline.org/articles/manichean-art/"
   - "https://www.iranicaonline.org/articles/yazidis/yazidis-i-general-1/"
   - "https://iraq.un.org/en/278383-unitad-publishes-detailed-findings-international-crimes-including-genocide-committed-isil-da"
+  - "https://sansad.in/getFile/annex/266/AU762_TwfDyn.pdf?source=pqars"
+  - "https://soas-repository.worktribe.com/output/1119952/the-zoroastrian-world"
+  - "https://www.cambridge.org/core/books/abs/cambridge-history-of-iran/evidence-of-the-persepolis-tablets/64B1E8D7D93F367BF56D5061004A5A34"
+  - "https://www.iranicaonline.org/articles/zurvanism/"
+  - "https://www.iranicaonline.org/articles/kawad-i/"
+  - "https://albert.ias.edu/entities/publication/0960b080-a007-487e-b6cf-635ffec41478"
 ---
 
 # Mapa religioso actual: demografía y tendencias
@@ -1798,6 +1804,12 @@ Las epopeyas de Gilgamesh y Marduk son tradiciones de la antigua Mesopotamia, no
 
 [[yazidismo/fundamentos/melek-taus-pensamiento-yazidi|Melek Taus y el pensamiento yazidí]] distingue el norte de Irak, las comunidades del Cáucaso y las diásporas europeas. La violencia genocida y los desplazamientos afectan las mediciones de residencia y pertenencia. No se asigna un total mundial sin fuentes y denominadores compatibles. [780, 781]
 
+### Presencia histórica y afiliación zoroastriana
+
+El [[zoroastrismo|Zoroastrismo]] se practica en Irán, India y sus diásporas. India registró 57.264 parsis en su censo de 2011 (respuesta parlamentaria oficial). Almut Hintze estimó unas 130.000 personas en el mundo en 2016; la obra colectiva de SOAS disponible en 2026 indica menos de 150.000, sin cifra puntual. La referencia de 130.000 del atlas está fechada en 2016: no es un recuento actual y no se suma de nuevo la rama parsi. [782, 762, 783]
+
+La [[irania|Religión irania antigua]], el [[zurvanismo|Zurvanismo]] y el [[mazdakismo|Mazdakismo]] se sitúan mediante testimonios históricos y geográficos. No hay un censo antiguo de seguidores de los cultos aqueménidas, ni un registro de afiliación de una secta zurvanita delimitada, ni un recuento verificable de mazdakitas. Las fechas del árbol son aproximaciones editoriales, no censos de inicio o extinción. [784, 785, 786, 787]
+
 ## Fuentes
 
 - Conrad Hackett y colaboradores. [How the Global Religious Landscape Changed From 2010 to 2020](https://www.pewresearch.org/religion/2025/06/09/how-the-global-religious-landscape-changed-from-2010-to-2020/). Pew Research Center, 2025.
@@ -2679,3 +2691,10 @@ Las epopeyas de Gilgamesh y Marduk son tradiciones de la antigua Mesopotamia, no
 779. [Zsuzsanna Gulácsi, Manichean Art, Encyclopaedia Iranica](https://www.iranicaonline.org/articles/manichean-art/).
 780. [Christine Allison, Yazidis i: General, Encyclopaedia Iranica](https://www.iranicaonline.org/articles/yazidis/yazidis-i-general-1/).
 781. [Naciones Unidas en Irak, resultados de UNITAD sobre los crímenes contra los yazidíes](https://iraq.un.org/en/278383-unitad-publishes-detailed-findings-international-crimes-including-genocide-committed-isil-da).
+
+782. [Gobierno de India, Rajya Sabha, respuesta 762: censo de Parsis 2011](https://sansad.in/getFile/annex/266/AU762_TwfDyn.pdf?source=pqars).
+783. [The Zoroastrian World, SOAS Research Repository, disponible en 2026](https://soas-repository.worktribe.com/output/1119952/the-zoroastrian-world).
+784. [Richard T. Hallock, The Evidence of the Persepolis Tablets](https://www.cambridge.org/core/books/abs/cambridge-history-of-iran/evidence-of-the-persepolis-tablets/64B1E8D7D93F367BF56D5061004A5A34).
+785. [Albert de Jong, Zurvanism, Encyclopaedia Iranica](https://www.iranicaonline.org/articles/zurvanism/).
+786. [Encyclopaedia Iranica, Kawād I](https://www.iranicaonline.org/articles/kawad-i/).
+787. [Patricia Crone, Kavād’s Heresy and Mazdak’s Revolt (1991)](https://albert.ias.edu/entities/publication/0960b080-a007-487e-b6cf-635ffec41478).

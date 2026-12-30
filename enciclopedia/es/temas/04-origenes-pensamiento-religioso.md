@@ -1,7 +1,7 @@
 ---
 estado: completo
 fase: E01
-palabras: 7003
+palabras: 7105
 ficha_resumen: {"Objeto": "Evidencias arqueológicas anteriores a los testimonios escritos", "Casos": "África meridional, Asia occidental, meridional, oriental y sudoriental; Europa", "Método": "Contexto, datación e interpretación"}
 fuentes:
   - "https://humanorigins.si.edu/evidence/behavior/burial"
@@ -99,6 +99,9 @@ fuentes:
   - "https://whc.unesco.org/en/list/377/"
   - "https://www.iranicaonline.org/articles/mani-founder-manicheism/"
   - "https://www.iranicaonline.org/articles/yazidis/yazidis-i-general-1/"
+  - "https://www.iranicaonline.org/articles/ahura-1-type-of-deity/"
+  - "https://www.cambridge.org/core/books/abs/cambridge-history-of-iran/evidence-of-the-persepolis-tablets/64B1E8D7D93F367BF56D5061004A5A34"
+  - "https://www.iranicaonline.org/articles/achaemenid-religion/"
 ---
 
 # Los orígenes del pensamiento religioso en la prehistoria
@@ -423,6 +426,12 @@ En [[cananea/fundamentos/dioses-cananeos-fenicios|Dioses cananeos y fenicios]], 
 
 [[maniqueismo/fundamentos/mani-maniqueismo|El maniqueísmo y Mani]] y [[yazidismo/fundamentos/melek-taus-pensamiento-yazidi|Melek Taus y el pensamiento yazidí]] expresan problemas cosmológicos de maneras distintas: separación y mezcla de dos principios en la doctrina maniquea; creación divina y siete seres santos en la tradición yazidí. No debe inferirse una filiación por imágenes compartidas de luz ni trasladarse cosmologías de sociedades históricas a la prehistoria sin evidencias intermedias. [148, 149]
 
+### Irán antiguo: del indicio comparativo a las fuentes históricas
+
+La [[irania|Religión irania antigua]] combina cognados del Rigveda y el Avesta con fuentes aqueménidas, arqueología e inscripciones administrativas. La existencia de correspondencias como haoma/soma no demuestra la identidad completa de los dos cultos. Una instalación excavada o un nombre iranio no certifican la religión de todos los habitantes de un yacimiento. [150, 134, 151]
+
+El culto al fuego se distingue de la identificación arqueológica de un altar y de la institucionalización posterior de templos. El corpus de las fortificaciones de Persépolis aporta evidencia de distribuciones destinadas a cultos diversos; su cobertura administrativa no representa todas las prácticas domésticas. Véanse [[irania|Religión irania antigua]] y [[zoroastrismo|Zoroastrismo]]. [152, 151]
+
 ## Fuentes
 
 1. Smithsonian Institution, Human Origins Program. [Burial](https://humanorigins.si.edu/evidence/behavior/burial).
@@ -611,3 +620,7 @@ En [[cananea/fundamentos/dioses-cananeos-fenicios|Dioses cananeos y fenicios]], 
 147. [UNESCO, Hattusha: the Hittite Capital](https://whc.unesco.org/en/list/377/).
 148. [Encyclopaedia Iranica, Mani, fundador del maniqueísmo](https://www.iranicaonline.org/articles/mani-founder-manicheism/).
 149. [Christine Allison, Yazidis i: General, Encyclopaedia Iranica](https://www.iranicaonline.org/articles/yazidis/yazidis-i-general-1/).
+
+150. [F. B. J. Kuiper, Ahura, Encyclopaedia Iranica](https://www.iranicaonline.org/articles/ahura-1-type-of-deity/).
+151. [Richard T. Hallock, The Evidence of the Persepolis Tablets](https://www.cambridge.org/core/books/abs/cambridge-history-of-iran/evidence-of-the-persepolis-tablets/64B1E8D7D93F367BF56D5061004A5A34).
+152. [Mary Boyce, Achaemenid Religion, Encyclopaedia Iranica](https://www.iranicaonline.org/articles/achaemenid-religion/).

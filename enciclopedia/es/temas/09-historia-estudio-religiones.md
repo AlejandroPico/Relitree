@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 19523
+palabras: 14495
 fuentes:
   - "https://fid4sa-repository.ub.uni-heidelberg.de/110/1/VedicCanon_1997.pdf"
   - "https://ich.unesco.org/en/RL/vedic-chanting-00062"
@@ -959,6 +959,13 @@ fuentes:
   - "https://soas-repository.worktribe.com/output/446272/the-epic-of-gilgamesh-the-babylonian-epic-poem-and-other-texts-in-akkadian-and-sumerian"
   - "https://artsandculture.google.com/asset/the-flood-tablet-relating-part-of-the-epic-of-gilgamesh/wQGL1dmyVmXRYA"
   - "https://www.jstor.org/stable/10.5325/j.ctv18r6rfr"
+  - "https://www.iranicaonline.org/articles/achaemenid-religion/"
+  - "https://www.cambridge.org/core/books/abs/cambridge-history-of-iran/evidence-of-the-persepolis-tablets/64B1E8D7D93F367BF56D5061004A5A34"
+  - "https://www.harrassowitz-verlag.de/Die_zoroastrische_Zeitvorstellung/titel_3908.ahtml"
+  - "https://www.iranicaonline.org/articles/zurvanism/"
+  - "https://www.cambridge.org/core/books/abs/cambridge-history-of-iran/mazdakism/CF40A9E145A27FE808775FE161085F6F"
+  - "https://albert.ias.edu/entities/publication/0960b080-a007-487e-b6cf-635ffec41478"
+  - "https://www.iranicaonline.org/articles/cosmogony-iv/"
 ---
 
 # Historia del estudio de las religiones
@@ -2050,6 +2057,14 @@ El descubrimiento y lectura de la tablilla K.3375 del diluvio, conservada en el 
 [[maniqueismo/fundamentos/mani-maniqueismo|El maniqueísmo y Mani]] permite contrastar las descripciones polémicas de autores externos con testimonios internos: Códice de Colonia, colecciones de Turfan y el estudio de arte maniqueo de Zsuzsanna Gulácsi. La fecha física de una copia no equivale a la de la escena narrada. [1000, 1001, 1002]
 
 [[yazidismo/fundamentos/melek-taus-pensamiento-yazidi|Melek Taus y el pensamiento yazidí]] incorpora la investigación del qewl y de la tradición textual de Kreyenbroek y Omarkhali. Se distingue el testimonio de quienes transmiten los himnos de las atribuciones externas demonizantes; la protección del patrimonio requiere la participación de las comunidades. [1003, 1004, 1005]
+
+### Debates historiográficos en el ámbito iranio
+
+Para la [[irania|Religión irania antigua]], las lecturas mazdeístas de los monumentos aqueménidas propuestas por Mary Boyce se contrastan con la pluralidad de registros de las tablillas de Persépolis y la ausencia de menciones regias inequívocas de Zaratustra. Son fuentes de distinta finalidad. [1006, 1007]
+
+En el [[zurvanismo|Zurvanismo]], Rezania (2010) estudia tiempo y eternidad en los textos zoroastrianos; de Jong (2014) distingue la documentación de Zurvan y del mito del Tiempo de las clasificaciones sectarias tardías. La relación antes denominada cisma en el atlas pasa a representar una derivación doctrinal, no una Iglesia independiente demostrada. [1008, 1009]
+
+En el [[mazdakismo|Mazdakismo]], Yarshater y Crone (1991) reconstruyen la crisis desde enfoques diferentes. Crone examina la ausencia de Mazdak en testimonios contemporáneos de la primera etapa de Kavād; diferencia ese reinado de la fase posterior en la que puede encuadrarse el movimiento. Las exposiciones cosmológicas medievales no son transcripciones contemporáneas de su fundador. [1010, 1011, 1012]
 
 ## Fuentes
 
@@ -3196,3 +3211,11 @@ El descubrimiento y lectura de la tablilla K.3375 del diluvio, conservada en el 
 1003. [Philip Kreyenbroek, Qawl, Encyclopaedia Iranica](https://www.iranicaonline.org/articles/qawl/).
 1004. [Khanna Omarkhali, estudio de la tradición textual yazidí](https://www.marquette.edu/maqom/ars321.pdf).
 1005. [UNESCO, salvaguardia del patrimonio inmaterial yazidí](https://core.unesco.org/en/project/537IRQ4000).
+
+1006. [Mary Boyce, Achaemenid Religion, Encyclopaedia Iranica](https://www.iranicaonline.org/articles/achaemenid-religion/).
+1007. [Richard T. Hallock, The Evidence of the Persepolis Tablets](https://www.cambridge.org/core/books/abs/cambridge-history-of-iran/evidence-of-the-persepolis-tablets/64B1E8D7D93F367BF56D5061004A5A34).
+1008. [Kianoosh Rezania, Die zoroastrische Zeitvorstellung, 2010](https://www.harrassowitz-verlag.de/Die_zoroastrische_Zeitvorstellung/titel_3908.ahtml).
+1009. [Albert de Jong, Zurvanism, Encyclopaedia Iranica](https://www.iranicaonline.org/articles/zurvanism/).
+1010. [Ehsan Yarshater, Mazdakism, The Cambridge History of Iran](https://www.cambridge.org/core/books/abs/cambridge-history-of-iran/mazdakism/CF40A9E145A27FE808775FE161085F6F).
+1011. [Patricia Crone, Kavād’s Heresy and Mazdak’s Revolt (1991)](https://albert.ias.edu/entities/publication/0960b080-a007-487e-b6cf-635ffec41478).
+1012. [Encyclopaedia Iranica, Cosmogony and Cosmology iv](https://www.iranicaonline.org/articles/cosmogony-iv/).

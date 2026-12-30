@@ -1,7 +1,7 @@
 ---
 estado: completo
 fase: E01
-palabras: 5355
+palabras: 5458
 ficha_resumen: {"Objeto": "Historia y usos de la categoría de religión", "Enfoques": "Definiciones sustantivas, funcionales e históricas", "Lectura de datos": "Afiliación, práctica y creencias"}
 fuentes:
   - "https://plato.stanford.edu/entries/concept-religion/"
@@ -13,6 +13,10 @@ fuentes:
   - "https://openstax.org/books/introduction-anthropology/pages/13-4-rituals-of-transition-and-conformity"
   - "https://www.pewresearch.org/religion/2025/06/09/global-religious-change-methodology/"
   - "https://www.metmuseum.org/art/collection/search/635401"
+  - "https://www.iranicaonline.org/articles/zurvanism/"
+  - "https://www.iranicaonline.org/articles/zurvan-deity/"
+  - "https://www.cambridge.org/core/books/abs/cambridge-history-of-iran/mazdakism/CF40A9E145A27FE808775FE161085F6F"
+  - "https://albert.ias.edu/entities/publication/0960b080-a007-487e-b6cf-635ffec41478"
 ---
 
 # Qué es una religión: definiciones y debates
@@ -201,6 +205,12 @@ Este ejercicio también ayuda a distinguir regularidad de uniformidad. Es posibl
 
 En la enciclopedia, una afirmación sobre toda una tradición puede apoyarse en un texto de referencia de alcance amplio y completarse con ejemplos situados. Cuando la información se refiere a una asociación local es preferible nombrarla e indicar su periodo de actividad. Esto permite comparar otras asociaciones que compartan un nombre general y se organicen de modo distinto. También ayuda a seguir el cambio dentro de la propia tradición. Una reforma puede establecer una regla común al tiempo que conserva adaptaciones de horario o formas de preparación. Las fuentes que documentan la decisión formal y las que muestran su alcance local permiten contar ambas partes de la historia. [2, 6, 7]
 
+### Doctrina, tradición y organización social en el mundo iranio
+
+El caso del [[zurvanismo|Zurvanismo]] distingue tres realidades: una potencia del Tiempo venerada en textos mazdeístas, un relato sobre el origen de los dos espíritus y la hipótesis de una secta autónoma. La evidencia de las dos primeras no demuestra la tercera. Una clasificación comparativa no puede convertir cualquier discrepancia cosmológica en un cisma histórico. [10, 11]
+
+En el [[mazdakismo|Mazdakismo]], en cambio, las controversias sociales y religiosas del reinado de Kavād están documentadas, aunque la identificación del papel de Mazdak y el programa de los seguidores sea disputada. El contenido atribuido a un movimiento, sus efectos públicos y su estructura interna necesitan pruebas de distinta clase. [12, 13]
+
 ## Fuentes
 
 1. Kevin Schilbrack. [The Concept of Religion](https://plato.stanford.edu/entries/concept-religion/). Stanford Encyclopedia of Philosophy.
@@ -212,3 +222,8 @@ En la enciclopedia, una afirmación sobre toda una tradición puede apoyarse en 
 7. OpenStax. [Rituals of Transition and Conformity](https://openstax.org/books/introduction-anthropology/pages/13-4-rituals-of-transition-and-conformity). *Introduction to Anthropology*.
 8. Pew Research Center. [Metodología del estudio comparativo mundial de 2010 y 2020](https://www.pewresearch.org/religion/2025/06/09/global-religious-change-methodology/). 2025.
 9. The Metropolitan Museum of Art. [La Virgen de Guadalupe con las cuatro apariciones](https://www.metmuseum.org/art/collection/search/635401). Ficha de la pieza de Nicolás Enríquez, 1773.
+
+10. [Albert de Jong, Zurvanism, Encyclopaedia Iranica](https://www.iranicaonline.org/articles/zurvanism/).
+11. [Albert de Jong, Zurvan, Encyclopaedia Iranica](https://www.iranicaonline.org/articles/zurvan-deity/).
+12. [Ehsan Yarshater, Mazdakism, The Cambridge History of Iran](https://www.cambridge.org/core/books/abs/cambridge-history-of-iran/mazdakism/CF40A9E145A27FE808775FE161085F6F).
+13. [Patricia Crone, Kavād’s Heresy and Mazdak’s Revolt (1991)](https://albert.ias.edu/entities/publication/0960b080-a007-487e-b6cf-635ffec41478).

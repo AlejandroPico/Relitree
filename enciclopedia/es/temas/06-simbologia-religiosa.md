@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 19099
+palabras: 14199
 fuentes:
   - "https://academic.oup.com/book/50014/chapter-abstract/422709244"
   - "https://gretil.sub.uni-goettingen.de/gretil.htm"
@@ -753,6 +753,12 @@ fuentes:
   - "https://www.metmuseum.org/es/essays/uruk-the-first-city"
   - "https://www.jstor.org/stable/10.5325/j.ctv18r6rfr"
   - "https://oracc.museum.upenn.edu/amgg/listofdeities/tiamat/"
+  - "https://www.iranicaonline.org/articles/achaemenid-religion/"
+  - "https://www.iranicaonline.org/articles/zoroastrians-in-iran-04/"
+  - "https://www.iranicaonline.org/articles/sasanian/iii-sasanian-coinage/"
+  - "https://www.iranicaonline.org/articles/kustig/"
+  - "https://www.iranicaonline.org/articles/zurvanism/"
+  - "https://www.iranicaonline.org/articles/mithraism/"
 ---
 
 # Simbología religiosa comparada
@@ -1833,6 +1839,14 @@ Las murallas de Uruk enmarcan la búsqueda y el retorno de Gilgamesh. Las aguas 
 
 [[yazidismo/fundamentos/melek-taus-pensamiento-yazidi|Melek Taus y el pensamiento yazidí]] describe el pavo real como representación de una potencia santa y los sanjaq como objetos religiosos reconocidos por la comunidad. La serpiente del umbral de Lalish no debe interpretarse mediante valoraciones de otras tradiciones; los lugares de culto de la diáspora pueden reutilizar la arquitectura tradicional. [794, 795]
 
+### El fuego y la iconografía irania: identificación y recepción
+
+La [[irania|Religión irania antigua]] estudia la figura alada y el altar de fuego en inscripciones, tumbas y monumentos aqueménidas. La identificación de la figura alada con la gloria o Ahura Mazdā exige una argumentación contextual; los significados asignados por explicaciones contemporáneas del faravahar no son una glosa aqueménida conservada. [796]
+
+En el [[zoroastrismo|Zoroastrismo]] se distingue el faravahar moderno de la iconografía antigua, y el fuego consagrado de la imagen del altar presente en monedas sasánidas. Las prendas sedra y kusti participan de la práctica personal después de la iniciación. [797, 798, 799]
+
+El [[zurvanismo|Zurvanismo]] no cuenta con un emblema inequívocamente documentado: la identificación de figuras leontocéfalas del mitraísmo romano con Zurvan es discutida. En el [[mazdakismo|Mazdakismo]] las monedas de Kavād y Ḵosrow documentan a los soberanos y sus programas de representación, no una insignia del movimiento. [800, 801, 798]
+
 ## Fuentes
 
 - The Metropolitan Museum of Art. [The Art of South and Southeast Asia: A Resource for Educators](https://resources.metmuseum.org/resources/metpublications/pdf/The_Art_of_South_and_Southeast_Asia_A_Resource_for_Educators.pdf). Apartados de iconografía budista.
@@ -2750,3 +2764,10 @@ Las murallas de Uruk enmarcan la búsqueda y el retorno de Gilgamesh. Las aguas 
 793. [Staatsbibliothek zu Berlin, Berlin Turfan Collection](https://staatsbibliothek-berlin.de/die-staatsbibliothek/abteilungen/orient/aufgaben-profil/veroeffentlichungen/berlin-turfan-collection).
 794. [Christine Allison, Yazidis i: General, Encyclopaedia Iranica](https://www.iranicaonline.org/articles/yazidis/yazidis-i-general-1/).
 795. [UNESCO, salvaguardia del patrimonio inmaterial yazidí](https://core.unesco.org/en/project/537IRQ4000).
+
+796. [Mary Boyce, Achaemenid Religion, Encyclopaedia Iranica](https://www.iranicaonline.org/articles/achaemenid-religion/).
+797. [Encyclopaedia Iranica, Zoroastrians in Iran iv: Between the Constitutional and the Islamic Revolutions](https://www.iranicaonline.org/articles/zoroastrians-in-iran-04/).
+798. [Encyclopaedia Iranica, Sasanian iii: Coinage](https://www.iranicaonline.org/articles/sasanian/iii-sasanian-coinage/).
+799. [Encyclopaedia Iranica, Kustīg](https://www.iranicaonline.org/articles/kustig/).
+800. [Albert de Jong, Zurvanism, Encyclopaedia Iranica](https://www.iranicaonline.org/articles/zurvanism/).
+801. [Encyclopaedia Iranica, Mithraism](https://www.iranicaonline.org/articles/mithraism/).

@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 14793
+palabras: 14913
 fuentes:
   - "https://obnb.uk/p16707532-the-rigveda-the-earliest-religious-poetry-of-india"
   - "https://fid4sa-repository.ub.uni-heidelberg.de/110/1/VedicCanon_1997.pdf"
@@ -816,6 +816,11 @@ fuentes:
   - "https://staatsbibliothek-berlin.de/die-staatsbibliothek/abteilungen/orient/aufgaben-profil/veroeffentlichungen/berlin-turfan-collection"
   - "https://www.iranicaonline.org/articles/qawl/"
   - "https://www.marquette.edu/maqom/ars321.pdf"
+  - "https://www.iranicaonline.org/articles/cosmogony-i/"
+  - "https://www.iranicaonline.org/articles/zurvanism/"
+  - "https://www.iranicaonline.org/articles/zurvan-deity/"
+  - "https://albert.ias.edu/entities/publication/0960b080-a007-487e-b6cf-635ffec41478"
+  - "https://www.iranicaonline.org/articles/cosmogony-iv/"
 ---
 
 # Textos sagrados del mundo comparados
@@ -1932,6 +1937,14 @@ Las versiones acadias de Gilgamesh se relacionan con episodios sumerios y presen
 
 [[yazidismo/fundamentos/melek-taus-pensamiento-yazidi|Melek Taus y el pensamiento yazidí]] muestra la autoridad de los qewl en kurmanji, sus variantes, los beyt y otros géneros, además de manuscritos de linaje. Las versiones publicadas bajo los nombres Jilwa y Libro Negro tienen una historia de autenticidad discutida y no definen por sí solas un canon escrito único. [859, 860]
 
+### Escrituras, comentario y fuentes polémicas iranias
+
+El [[zoroastrismo|Zoroastrismo]] distingue Yasna, Visperad, Vendidad, Yašts y Khordeh Avesta y, en persa medio, las traducciones y comentarios del Zand y compilaciones como Dēnkard y Bundahišn. La fecha física de un manuscrito no equivale a la de la fórmula avéstica que transmite. [838, 861]
+
+En el [[zurvanismo|Zurvanismo]] no se dispone de un canon exclusivo de una comunidad autónoma: las invocaciones avésticas a Zurvan y la cosmogonía de los dos espíritus, transmitida especialmente por autores externos, no son el mismo estrato textual. [862, 863]
+
+En el [[mazdakismo|Mazdakismo]], las noticias próximas sobre el reinado de Kavād y las descripciones posteriores de doctrinas y creencias deben fecharse por separado. La cosmología conservada por al-Šahrastānī puede contener reelaboraciones de época islámica; no es una obra autógrafa de Mazdak. [864, 865]
+
 ## Fuentes
 
 - UNESCO. [Tradition of Vedic chanting](https://ich.unesco.org/en/RL/vedic-chanting-00062).
@@ -2917,3 +2930,9 @@ Las versiones acadias de Gilgamesh se relacionan con episodios sumerios y presen
 858. [Staatsbibliothek zu Berlin, Berlin Turfan Collection](https://staatsbibliothek-berlin.de/die-staatsbibliothek/abteilungen/orient/aufgaben-profil/veroeffentlichungen/berlin-turfan-collection).
 859. [Philip Kreyenbroek, Qawl, Encyclopaedia Iranica](https://www.iranicaonline.org/articles/qawl/).
 860. [Khanna Omarkhali, estudio de la tradición textual yazidí](https://www.marquette.edu/maqom/ars321.pdf).
+
+861. [Encyclopaedia Iranica, Cosmogony and Cosmology i](https://www.iranicaonline.org/articles/cosmogony-i/).
+862. [Albert de Jong, Zurvanism, Encyclopaedia Iranica](https://www.iranicaonline.org/articles/zurvanism/).
+863. [Albert de Jong, Zurvan, Encyclopaedia Iranica](https://www.iranicaonline.org/articles/zurvan-deity/).
+864. [Patricia Crone, Kavād’s Heresy and Mazdak’s Revolt (1991)](https://albert.ias.edu/entities/publication/0960b080-a007-487e-b6cf-635ffec41478).
+865. [Encyclopaedia Iranica, Cosmogony and Cosmology iv](https://www.iranicaonline.org/articles/cosmogony-iv/).

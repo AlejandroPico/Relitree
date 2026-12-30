@@ -147,10 +147,10 @@ mevlevi|Orden mevleví|opr|1273||mon|1|sufismo||Cofradía de los derviches girad
 wahabismo|Wahabismo|opr|1744||mon|2|sunismo:reforma||Reforma puritana de Arabia que rechaza toda práctica considerada innovación.
 babismo|Babismo|opr|1844|1863|mon|1|duodecimano:cisma||Movimiento religioso iniciado en 1844 por el Báb en el Irán kayar. El Bayán y la sucesión del Báb son referencias para su historia y sus desarrollos posteriores.
 bahai|Fe bahá'í|opr|1863||mon|2|babismo||Religión fundada por Bahá’u’lláh en el entorno del Babismo. Enseña la revelación progresiva y la unidad de la humanidad, con instituciones electivas.
-irania|Religión irania antigua|opr|-1500|-500|pol|3|indo-irania||Politeísmo de medos y persas anterior a Zaratustra, con culto al fuego y a Mitra.
-zoroastrismo|Zoroastrismo|opr|-1000||dua|4|irania:reforma||Religión de Zaratustra: Ahura Mazda, la elección entre verdad y mentira, y el juicio final.
-zurvanismo|Zurvanismo|opr|-400|900|dua|1|zoroastrismo:cisma||Variante que situaba al Tiempo infinito como origen de los dos espíritus gemelos.
-mazdakismo|Mazdakismo|opr|490|800|dua|1|zoroastrismo:reforma|maniqueismo|Movimiento igualitario persa que predicaba la comunidad de bienes.
+irania|Religión irania antigua|opr|-1500|-500|pol|3|indo-irania||Conjunto de cultos iranios antiguos, conocido por comparación indoirania, inscripciones y arqueología; raíz histórica del mazdeísmo, sin una confesión previa única.
+zoroastrismo|Zoroastrismo|opr|-1000||dua|4|irania:reforma||Tradición viva de origen iranio vinculada a Zaratustra: Ahura Mazdā, la verdad y la elección moral, el cuidado de la buena creación y su renovación final.
+zurvanismo|Zurvanismo|opr|-400|900|dua|1|zoroastrismo:derivacion||Categoría historiográfica para la especulación mazdeísta sobre Zurvan, el Tiempo, y el origen de Ohrmazd y Ahriman; no se demuestra una secta independiente.
+mazdakismo|Mazdakismo|opr|490|800|dua|1|zoroastrismo:reforma|maniqueismo|Movimiento religioso y social sasánida asociado a Mazdak y al reinado de Kavād I; crítica de los privilegios y de la codicia. Sus doctrinas y cronología exactas se debaten.
 yazidismo|Yazidismo|opr|1100||mon|1|irania|sufismo|Religión kurda que venera a siete ángeles encabezados por Melek Taus, el Ángel Pavo Real.
 yarsanismo|Yarsanismo|opr|1400||sin|1|irania|chiismo|Tradición kurda de la «gente de la verdad», con manifestaciones sucesivas de lo divino.
 # --- ASIA CENTRAL Y SEPTENTRIONAL ---

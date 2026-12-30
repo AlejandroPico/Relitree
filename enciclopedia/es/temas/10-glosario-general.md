@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 13944
+palabras: 14075
 fuentes:
   - "https://fid4sa-repository.ub.uni-heidelberg.de/110/1/VedicCanon_1997.pdf"
   - "https://vedicheritage.gov.in/introduction/"
@@ -898,6 +898,15 @@ fuentes:
   - "https://www.iranicaonline.org/articles/yazidis/yazidis-i-general-1/"
   - "https://www.iranicaonline.org/articles/qawl/"
   - "https://www.cambridge.org/core/journals/iranian-studies/article/abs/yezidi-wednesday-and-the-music-of-the-spheres/EFA16C6D6A2585CF3F1F3A318B32E60B"
+  - "https://www.iranicaonline.org/articles/asavan-avestan/"
+  - "https://www.iranicaonline.org/articles/cosmogony-i/"
+  - "https://www.iranicaonline.org/articles/cinwad-puhl-av/"
+  - "https://www.iranicaonline.org/articles/kustig/"
+  - "https://www.iranicaonline.org/articles/zurvan-deity/"
+  - "https://www.iranicaonline.org/articles/zurvanism/"
+  - "https://www.iranicaonline.org/articles/az-iranian-demon/"
+  - "https://www.cambridge.org/core/books/abs/cambridge-history-of-iran/mazdakism/CF40A9E145A27FE808775FE161085F6F"
+  - "https://albert.ias.edu/entities/publication/0960b080-a007-487e-b6cf-635ffec41478"
 ---
 
 # Glosario general
@@ -2128,6 +2137,18 @@ Una recensión es una forma textual identificable dentro de la transmisión de u
 
 **Tawûsî Melek / qewl / sanjaq / Çarşema Sor.** Ángel Pavo Real, al frente de los siete seres santos; himno religioso; estándar de culto; Año Nuevo yazidí. Los usos y variantes se sitúan en [[yazidismo/fundamentos/melek-taus-pensamiento-yazidi|Melek Taus y el pensamiento yazidí]]. [941, 942, 943]
 
+### Vocabulario religioso iranio y mazdakita
+
+**Aša / druj.** Verdad y rectitud del orden frente a la falsedad y acción destructiva, en el entorno de la [[irania|Religión irania antigua]] y el [[zoroastrismo|Zoroastrismo]]. Los conceptos no se limitan a una diferencia entre proposiciones lógicas. [944, 945]
+
+**Činwad / frašegird.** Puente del discernimiento asociado al destino del alma; renovación final de la buena creación en la tradición mazdeísta. Véase [[zoroastrismo|Zoroastrismo]]. [946, 945]
+
+**Sedra / kusti / navjote.** Vestimenta y cordón religiosos; rito de iniciación parsi, denominado sedra-pušun en los contextos iranios. Véase [[zoroastrismo|Zoroastrismo]]. [947]
+
+**Zurvan / tiempo ilimitado.** Potencia avéstica vinculada a la duración; en testimonios posteriores, progenitor de Ohrmazd y Ahriman. No es una prueba de una organización autónoma. Véase [[zurvanismo|Zurvanismo]]. [948, 949]
+
+**Āz / mazdakismo.** Avidez personificada en la literatura religiosa irania; problemática de la discordia y de la acumulación de bienes en las doctrinas atribuidas a Mazdak. Véase [[mazdakismo|Mazdakismo]]. [950, 951, 952]
+
 ## Fuentes
 
 - Relitree. [Guía para agentes y colaboradores](https://github.com/AlejandroPico/Relitree/blob/main/agentes.md).
@@ -3206,3 +3227,13 @@ Una recensión es una forma textual identificable dentro de la transmisión de u
 941. [Christine Allison, Yazidis i: General, Encyclopaedia Iranica](https://www.iranicaonline.org/articles/yazidis/yazidis-i-general-1/).
 942. [Philip Kreyenbroek, Qawl, Encyclopaedia Iranica](https://www.iranicaonline.org/articles/qawl/).
 943. [Iranian Studies, The Yezidi Wednesday and the Music of the Spheres](https://www.cambridge.org/core/journals/iranian-studies/article/abs/yezidi-wednesday-and-the-music-of-the-spheres/EFA16C6D6A2585CF3F1F3A318B32E60B).
+
+944. [Encyclopaedia Iranica, Ašavan](https://www.iranicaonline.org/articles/asavan-avestan/).
+945. [Encyclopaedia Iranica, Cosmogony and Cosmology i](https://www.iranicaonline.org/articles/cosmogony-i/).
+946. [Encyclopaedia Iranica, Činwad Puhl](https://www.iranicaonline.org/articles/cinwad-puhl-av/).
+947. [Encyclopaedia Iranica, Kustīg](https://www.iranicaonline.org/articles/kustig/).
+948. [Albert de Jong, Zurvan, Encyclopaedia Iranica](https://www.iranicaonline.org/articles/zurvan-deity/).
+949. [Albert de Jong, Zurvanism, Encyclopaedia Iranica](https://www.iranicaonline.org/articles/zurvanism/).
+950. [Encyclopaedia Iranica, Āz](https://www.iranicaonline.org/articles/az-iranian-demon/).
+951. [Ehsan Yarshater, Mazdakism, The Cambridge History of Iran](https://www.cambridge.org/core/books/abs/cambridge-history-of-iran/mazdakism/CF40A9E145A27FE808775FE161085F6F).
+952. [Patricia Crone, Kavād’s Heresy and Mazdak’s Revolt (1991)](https://albert.ias.edu/entities/publication/0960b080-a007-487e-b6cf-635ffec41478).

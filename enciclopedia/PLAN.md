@@ -1210,10 +1210,12 @@ Las primeras entregas cubren los movimientos judíos modernos. Los Saduceos se s
 
 ## Fase E54 · Irán y Oriente Próximo antiguo · tradiciones (1/2)
 
-- Religión irania antigua (`irania`)
-- Zoroastrismo (`zoroastrismo`)
-- Zurvanismo (`zurvanismo`)
-- Mazdakismo (`mazdakismo`)
+**Entregas 54.1–54.4.** Relitree 1.8.183. E54.1–E54.4: 43011 palabras de cuerpo, 48 figuras documentales acreditadas (37 archivos visuales distintos; fotografías de yacimientos, objetos, monedas, templos, manuscritos y una reproducción histórica, sin esquemas modernos) y 159 referencias numeradas acumuladas. Religión irania antigua: 10590 palabras, 11 figuras y 41 fuentes; panteón, comparación indoirania, epigrafía, archivo de Persépolis y debates sobre los aqueménidas. Zoroastrismo: 10397 palabras, 12 figuras y 46 fuentes; teología, escrituras, historia, sacerdocio, rituales, calendarios y comunidades; conserva Fundamentos de Zaratustra y el Avesta. Zurvanismo: 10228 palabras, 13 figuras y 35 fuentes; tiempo ilimitado y limitado, fuentes avésticas y externas, recepción, debate sobre la organización sectaria y contexto sasánida. Mazdakismo: 11796 palabras, 12 figuras y 37 fuentes; reinados de Kavād y Ḵosrow, crítica social, cosmología, historiografía de las fuentes y continuidades debatidas. Actualización de E01 (03–10), resúmenes de los cuatro nodos y semilla. Se corrige el vínculo del zurvanismo de cisma a derivación doctrinal (sin certificar una Iglesia independiente; revisión de inventario registrada). Se sustituye la estimación mundial previa de 205.000 zoroastrianos por la referencia fechada de ca. 130.000 (Hintze, 2016, British Academy); SOAS 2026 indica menos de 150.000, no un censo. No se atribuyen cifras a tradiciones históricas; los intervalos y las restantes relaciones se conservan. E54: 4/12. Siguiente: Zoroastrismo parsi (E54.5, parsis).
+
+- [x] [Religión irania antigua](es/religiones/irania.md) — 10590 palabras de cuerpo, 11 figuras documentales y 41 fuentes.
+- [x] [Zoroastrismo](es/religiones/zoroastrismo.md) — 10397 palabras de cuerpo, 12 figuras documentales y 46 fuentes.
+- [x] [Zurvanismo](es/religiones/zurvanismo.md) — 10228 palabras de cuerpo, 13 figuras documentales y 35 fuentes.
+- [x] [Mazdakismo](es/religiones/mazdakismo.md) — 11796 palabras de cuerpo, 12 figuras documentales y 37 fuentes.
 - Zoroastrismo parsi (`parsis`)
 - Paganismo armenio (`armenia-pagana`)
 - Hetanismo (`hetanismo`)
