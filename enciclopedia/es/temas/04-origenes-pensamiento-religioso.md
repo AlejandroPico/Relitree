@@ -1,7 +1,7 @@
 ---
 estado: completo
 fase: E01
-palabras: 6624
+palabras: 6770
 ficha_resumen: {"Objeto": "Evidencias arqueológicas anteriores a los testimonios escritos", "Casos": "África meridional, Asia occidental, meridional, oriental y sudoriental; Europa", "Método": "Contexto, datación e interpretación"}
 fuentes:
   - "https://humanorigins.si.edu/evidence/behavior/burial"
@@ -79,6 +79,10 @@ fuentes:
   - "https://www.cambridge.org/core/journals/early-china/article/beginning-of-cultural-memory-production-in-china-and-the-memory-policy-of-the-zhou-royal-house-during-the-western-zhou-period/F63EFDF78EAE29A923ADA7D597B85F43"
   - "https://ctext.org/shang-shu"
   - "https://www.cambridge.org/core/journals/early-china/article/abs/on-the-identity-of-shang-di-and-the-origin-of-the-concept-of-a-celestial-mandate-tian-ming/B9069A588671372181D81F80C654AA2F"
+  - "https://www.iranicaonline.org/articles/zoroaster-ii-general-survey/"
+  - "https://www.iranicaonline.org/articles/zoroaster-iii-zoroaster-in-the-avesta/"
+  - "https://www.iranicaonline.org/articles/zoroastrianism-i-historical-review/"
+  - "https://www.cambridge.org/core/books/abs/cambridge-history-of-religions-in-the-ancient-world/zoroastrianism/54D7C391B47109D34ACACC72B7DCB070"
 ---
 
 # Los orígenes del pensamiento religioso en la prehistoria
@@ -375,6 +379,11 @@ El [[taoismo|taoísmo]] distingue entre la formación de los textos clásicos de
 
 La [[zhou|religión Zhou]] reúne tradiciones de culto ancestral, ceremonial, consulta y legitimación presentes durante la dinastía (ca. 1046–256 a. e. c.). La conquista de Shang no supuso la desaparición inmediata de su cultura ritual. El Mandato del Cielo permitió formular la legitimidad y la posibilidad de su pérdida; la relación entre Di, Shangdi y Tian no se reduce a una sustitución inequívoca de dos divinidades. Los bronces y los textos recibidos permiten examinar las distintas fases de elaboración de esta memoria. [125, 126, 127, 128, 129]
 
+
+### Zaratustra en el mundo iranio antiguo
+
+[[zoroastrismo/fundamentos/zaratustra|Zaratustra]] es el profeta al que la tradición mazdayasna atribuye las Gathas. Su datación y localización precisas son debatidas; la antigüedad del avéstico y las correspondencias indoiranias no establecen por sí solas su año de nacimiento. La reforma de sus enseñanzas debe comprenderse desde el culto y la ética del ambiente iranio antiguo. [130, 131, 132, 133]
+
 ## Fuentes
 
 1. Smithsonian Institution, Human Origins Program. [Burial](https://humanorigins.si.edu/evidence/behavior/burial).
@@ -538,3 +547,8 @@ La [[zhou|religión Zhou]] reúne tradiciones de culto ancestral, ceremonial, co
 127. [Maria Khayutina, The Beginning of Cultural Memory Production in China and the Memory Policy of the Zhou Royal House during the Western Zhou Period](https://www.cambridge.org/core/journals/early-china/article/beginning-of-cultural-memory-production-in-china-and-the-memory-policy-of-the-zhou-royal-house-during-the-western-zhou-period/F63EFDF78EAE29A923ADA7D597B85F43).
 128. [Chinese Text Project, Shang Shu (texto transmitido)](https://ctext.org/shang-shu).
 129. [Sarah Allan, On the Identity of Shang Di and the Origin of the Concept of a Celestial Mandate (Tian Ming)](https://www.cambridge.org/core/journals/early-china/article/abs/on-the-identity-of-shang-di-and-the-origin-of-the-concept-of-a-celestial-mandate-tian-ming/B9069A588671372181D81F80C654AA2F).
+
+130. [Encyclopaedia Iranica, Zoroaster ii: General Survey](https://www.iranicaonline.org/articles/zoroaster-ii-general-survey/).
+131. [Encyclopaedia Iranica, Zoroaster iii: Zoroaster in the Avesta](https://www.iranicaonline.org/articles/zoroaster-iii-zoroaster-in-the-avesta/).
+132. [Encyclopaedia Iranica, Zoroastrianism i: Historical Review](https://www.iranicaonline.org/articles/zoroastrianism-i-historical-review/).
+133. [Cambridge History of Religions in the Ancient World, Zoroastrianism](https://www.cambridge.org/core/books/abs/cambridge-history-of-religions-in-the-ancient-world/zoroastrianism/54D7C391B47109D34ACACC72B7DCB070).

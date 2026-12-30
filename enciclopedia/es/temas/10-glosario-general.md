@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 13625
+palabras: 14335
 fuentes:
   - "https://fid4sa-repository.ub.uni-heidelberg.de/110/1/VedicCanon_1997.pdf"
   - "https://vedicheritage.gov.in/introduction/"
@@ -868,6 +868,11 @@ fuentes:
   - "https://fh.pku.edu.cn/docs/2018-11/20181108193419251929.pdf"
   - "https://plato.stanford.edu/entries/confucius/index.html"
   - "https://puett.scholars.harvard.edu/sites/g/files/omnuum3361/files/puett/files/puett_divine_kingship.pdf"
+  - "https://www.iranicaonline.org/articles/zoroaster-i-the-name/"
+  - "https://www.iranicaonline.org/articles/zoroaster-iii-zoroaster-in-the-avesta/"
+  - "https://www.iranicaonline.org/articles/gathas-i-texts/"
+  - "https://www.iranicaonline.org/articles/ahura-mazda/"
+  - "https://www.iranicaonline.org/articles/behdin-the-good-religion/"
 ---
 
 # Glosario general
@@ -2068,6 +2073,11 @@ En el [[taoismo|taoísmo]], Dao designa vía, curso u origen según el contexto;
 
 En [[zhou|la religión Zhou]], Tian significa Cielo; Tianming, Mandato del Cielo; Shangdi, Señor de lo Alto; li, rito y corrección ceremonial; yue, música; de, virtud o cualidad eficaz; sheji, tierra y grano en un sentido político-ritual; ding y gui, formas de recipientes; y Zhouyi, el núcleo antiguo de la tradición de los Cambios. Las traducciones son aproximadas y requieren distinguir las épocas y géneros en que se usan. [907, 908, 909, 910, 911, 912, 913]
 
+
+### Vocabulario de las enseñanzas de Zaratustra
+
+[[zoroastrismo/fundamentos/zaratustra|Zaratustra]] (Zaraθuštra, Zoroastro): fundador o profeta reconocido por la tradición mazdayasna; aša, verdad y orden; druj, falsedad; Vohu Manah, Buen Pensamiento; Ahura Mazda, Señor Sabio; Gathas, cantos avésticos de atribución tradicional al profeta. [914, 915, 916, 917, 918]
+
 ## Fuentes
 
 - Relitree. [Guía para agentes y colaboradores](https://github.com/AlejandroPico/Relitree/blob/main/agentes.md).
@@ -3111,3 +3121,9 @@ En [[zhou|la religión Zhou]], Tian significa Cielo; Tianming, Mandato del Cielo
 911. [Stanford Encyclopedia of Philosophy, Confucius](https://plato.stanford.edu/entries/confucius/index.html).
 912. [Sarah Allan, On the Identity of Shang Di and the Origin of the Concept of a Celestial Mandate (Tian Ming)](https://www.cambridge.org/core/journals/early-china/article/abs/on-the-identity-of-shang-di-and-the-origin-of-the-concept-of-a-celestial-mandate-tian-ming/B9069A588671372181D81F80C654AA2F).
 913. [Michael Puett, Human and Divine Kingship in Early China](https://puett.scholars.harvard.edu/sites/g/files/omnuum3361/files/puett/files/puett_divine_kingship.pdf).
+
+914. [Encyclopaedia Iranica, Zoroaster i: The Name](https://www.iranicaonline.org/articles/zoroaster-i-the-name/).
+915. [Encyclopaedia Iranica, Zoroaster iii: Zoroaster in the Avesta](https://www.iranicaonline.org/articles/zoroaster-iii-zoroaster-in-the-avesta/).
+916. [Encyclopaedia Iranica, Gathas i: Texts](https://www.iranicaonline.org/articles/gathas-i-texts/).
+917. [Encyclopaedia Iranica, Ahura Mazdā](https://www.iranicaonline.org/articles/ahura-mazda/).
+918. [Encyclopaedia Iranica, Behdīn](https://www.iranicaonline.org/articles/behdin-the-good-religion/).

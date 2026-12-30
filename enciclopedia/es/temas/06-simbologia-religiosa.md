@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 13691
+palabras: 14283
 fuentes:
   - "https://academic.oup.com/book/50014/chapter-abstract/422709244"
   - "https://gretil.sub.uni-goettingen.de/gretil.htm"
@@ -729,6 +729,9 @@ fuentes:
   - "https://jameelcentre.ashmolean.org/collection/4/901/908/11975"
   - "https://www.hbww.org.cn/treasureofmuseum/p/11496.html"
   - "https://www.unesco.org/en/memory-world/suizhou-bianzhong-marquis-yi-zeng?hub=1081"
+  - "https://www.iranicaonline.org/articles/zoroaster-vi-as-perceived-by-later-zoroastrians/"
+  - "https://www.thebritishacademy.ac.uk/publishing/review/28/who-are-zoroastrians/"
+  - "https://smarthistory.org/introduction-to-zoroastrianism/"
 ---
 
 # Simbología religiosa comparada
@@ -1779,6 +1782,11 @@ En [[zhengyi|Zhengyi]], los Tres Puros, las autoridades celestes y las divinidad
 
 El ding y el gui representan familias de vasijas rituales de la [[zhou|religión Zhou]], vinculadas al servicio de alimentos, ofrendas y expresión material del rango. Otros recipientes se relacionaban con bebidas y determinados conjuntos cambiaron durante Zhou occidental. El trípode ding no fue un emblema confesional común a todos los habitantes. Las inscripciones, afiliaciones a linajes y distribución de bienes hacen visible la conexión entre materialidad y memoria ancestral. En el mundo oriental, el conjunto de campanas del marqués Yi de Zeng ofrece un caso singular de cultura ritual y musical. [766, 767, 768, 769, 770, 771]
 
+
+### El profeta y su memoria visual
+
+La iconografía moderna de [[zoroastrismo/fundamentos/zaratustra|Zaratustra]] expresa la veneración de la comunidad, pero no conserva un retrato autenticado de su fisonomía. El fuego ritual y el motivo alado popularmente llamado faravahar deben distinguirse de un retrato del profeta y contextualizarse históricamente. [772, 773, 774]
+
 ## Fuentes
 
 - The Metropolitan Museum of Art. [The Art of South and Southeast Asia: A Resource for Educators](https://resources.metmuseum.org/resources/metpublications/pdf/The_Art_of_South_and_Southeast_Asia_A_Resource_for_Educators.pdf). Apartados de iconografía budista.
@@ -2667,3 +2675,7 @@ El ding y el gui representan familias de vasijas rituales de la [[zhou|religión
 769. [Ashmolean Museum, Ritual food vessel, or gui, with inscription](https://jameelcentre.ashmolean.org/collection/4/901/908/11975).
 770. [Hubei Provincial Museum, Chime-bells from the Tomb of Marquis Yi of Zeng](https://www.hbww.org.cn/treasureofmuseum/p/11496.html).
 771. [UNESCO, The Suizhou Bianzhong of Marquis Yi of Zeng](https://www.unesco.org/en/memory-world/suizhou-bianzhong-marquis-yi-zeng?hub=1081).
+
+772. [Encyclopaedia Iranica, Zoroaster vii: As Perceived by Later Zoroastrians](https://www.iranicaonline.org/articles/zoroaster-vi-as-perceived-by-later-zoroastrians/).
+773. [British Academy, Who are the Zoroastrians?](https://www.thebritishacademy.ac.uk/publishing/review/28/who-are-zoroastrians/).
+774. [Smarthistory, Zoroastrianism, an introduction](https://smarthistory.org/introduction-to-zoroastrianism/).

@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 14414
+palabras: 15058
 fuentes:
   - "https://obnb.uk/p16707532-the-rigveda-the-earliest-religious-poetry-of-india"
   - "https://fid4sa-repository.ub.uni-heidelberg.de/110/1/VedicCanon_1997.pdf"
@@ -791,6 +791,9 @@ fuentes:
   - "https://ctext.org/shang-shu"
   - "https://academic.oup.com/reference/62338/reference-article-abstract/554171677"
   - "https://fh.pku.edu.cn/docs/2018-11/20181108193419251929.pdf"
+  - "https://www.iranicaonline.org/articles/zoroaster-iii-zoroaster-in-the-avesta/"
+  - "https://www.iranicaonline.org/articles/gathas-i-texts/"
+  - "https://www.thebritishacademy.ac.uk/publishing/review/28/who-are-zoroastrians/"
 ---
 
 # Textos sagrados del mundo comparados
@@ -1877,6 +1880,11 @@ Los materiales textuales de [[zhengyi|Zhengyi]] comprenden escrituras compartida
 
 En la [[zhou|religión Zhou]], los bronces inscritos, como el Li gui y el He zun, ofrecen testimonios materiales distintos de los clásicos recibidos por transmisión. Shangshu, Shijing y el núcleo antiguo del Zhouyi constituyen repositorios de discursos, poesía y consultas. Zhouli, Yili y Liji expresan perspectivas institucionales, procedimentales y reflexivas sobre la tradición ritual; no describen uniformemente todas las prácticas de Zhou occidental. Los estratos del Yijing y sus comentarios reflejan una prolongada transformación intelectual. [829, 830, 831, 832, 833, 834]
 
+
+### Autoría y transmisión de las Gathas
+
+Las diecisiete composiciones agrupadas en cinco Gathas constituyen el núcleo de los testimonios vinculados a [[zoroastrismo/fundamentos/zaratustra|Zaratustra]]. El avéstico antiguo, la poesía ritual y el problema de la voz poética exigen distinguir atribución tradicional, composición y transmisión litúrgica del Yasna. [835, 836, 837]
+
 ## Fuentes
 
 - UNESCO. [Tradition of Vedic chanting](https://ich.unesco.org/en/RL/vedic-chanting-00062).
@@ -2831,3 +2839,7 @@ En la [[zhou|religión Zhou]], los bronces inscritos, como el Li gui y el He zun
 832. [Chinese Text Project, Shang Shu (texto transmitido)](https://ctext.org/shang-shu).
 833. [Oxford Bibliographies, The Shijing (Classic of Poetry; Book of Odes)](https://academic.oup.com/reference/62338/reference-article-abstract/554171677).
 834. [Universidad de Pekín, A Summary of Textual Research on the Liji (Rites Records)](https://fh.pku.edu.cn/docs/2018-11/20181108193419251929.pdf).
+
+835. [Encyclopaedia Iranica, Zoroaster iii: Zoroaster in the Avesta](https://www.iranicaonline.org/articles/zoroaster-iii-zoroaster-in-the-avesta/).
+836. [Encyclopaedia Iranica, Gathas i: Texts](https://www.iranicaonline.org/articles/gathas-i-texts/).
+837. [British Academy, Who are the Zoroastrians?](https://www.thebritishacademy.ac.uk/publishing/review/28/who-are-zoroastrians/).

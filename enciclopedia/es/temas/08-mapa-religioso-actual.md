@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 13450
+palabras: 13990
 fuentes:
   - "https://www.pewresearch.org/religion/2025/06/09/hindu-population-change/"
   - "https://pluralism.org/hinduism"
@@ -716,6 +716,9 @@ fuentes:
   - "https://www.cambridge.org/core/books/abs/landscape-and-power-in-early-china/fall-of-the-western-zhou-partisan-struggle-and-spatial-collapse/9ED3767010631C65EBB52B4BAF9E5766"
   - "https://www.cambridge.org/core/books/abs/cambridge-history-of-ancient-china/warring-states-political-history/1BCAF34A599BA322F3812203EB74F7D8"
   - "https://www.cambridge.org/core/elements/institutions-and-environment-in-ancient-southern-east-asia-3000-bce-to-300-ce/CC39D2BB0C5D015C230983E4DB2E3728"
+  - "https://www.iranicaonline.org/articles/zoroastrianism-i-historical-review/"
+  - "https://www.iranicaonline.org/articles/zoroastrianism-02-arab-conquest-to-modern/"
+  - "https://www.thebritishacademy.ac.uk/publishing/review/28/who-are-zoroastrians/"
 ---
 
 # Mapa religioso actual: demografía y tendencias
@@ -1742,6 +1745,11 @@ La presencia de [[zhengyi|Zhengyi]] en China continental, Hong Kong y Taiwán se
 
 La [[zhou|religión Zhou]] corresponde a un horizonte histórico extendido desde los valles occidentales y la red de dominios hasta la corte oriental y los estados regionales. No constituye una confesión contemporánea y las fuentes no permiten estimar un número de adherentes homologable a censos religiosos actuales. El culto ancestral y la recepción de los clásicos perduraron mediante transformaciones posteriores, pero no identifican por sí mismos una población de fieles Zhou. [750, 751, 752, 753, 754]
 
+
+### Zaratustra y la memoria de las comunidades
+
+Las comunidades zoroastrianas de Irán, la India y sus diásporas reconocen la autoridad de [[zoroastrismo/fundamentos/zaratustra|Zaratustra]]. La atribución religiosa de la enseñanza no implica que exista un emplazamiento natal históricamente confirmado ni una población diferenciada de seguidores del profeta al margen del zoroastrismo. [755, 756, 757]
+
 ## Fuentes
 
 - Conrad Hackett y colaboradores. [How the Global Religious Landscape Changed From 2010 to 2020](https://www.pewresearch.org/religion/2025/06/09/how-the-global-religious-landscape-changed-from-2010-to-2020/). Pew Research Center, 2025.
@@ -2591,3 +2599,7 @@ La [[zhou|religión Zhou]] corresponde a un horizonte histórico extendido desde
 752. [Li Feng, The fall of the Western Zhou: partisan struggle and spatial collapse](https://www.cambridge.org/core/books/abs/landscape-and-power-in-early-china/fall-of-the-western-zhou-partisan-struggle-and-spatial-collapse/9ED3767010631C65EBB52B4BAF9E5766).
 753. [Cambridge History of Ancient China, Warring States Political History](https://www.cambridge.org/core/books/abs/cambridge-history-of-ancient-china/warring-states-political-history/1BCAF34A599BA322F3812203EB74F7D8).
 754. [Institutions and Environment in Ancient Southern East Asia (3000 BCE to 300 CE), Cambridge Elements](https://www.cambridge.org/core/elements/institutions-and-environment-in-ancient-southern-east-asia-3000-bce-to-300-ce/CC39D2BB0C5D015C230983E4DB2E3728).
+
+755. [Encyclopaedia Iranica, Zoroastrianism i: Historical Review](https://www.iranicaonline.org/articles/zoroastrianism-i-historical-review/).
+756. [Encyclopaedia Iranica, Zoroastrianism ii: from the Arab Conquest to Modern Times](https://www.iranicaonline.org/articles/zoroastrianism-02-arab-conquest-to-modern/).
+757. [British Academy, Who are the Zoroastrians?](https://www.thebritishacademy.ac.uk/publishing/review/28/who-are-zoroastrians/).

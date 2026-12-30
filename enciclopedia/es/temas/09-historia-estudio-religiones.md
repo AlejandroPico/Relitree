@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 13990
+palabras: 14626
 fuentes:
   - "https://fid4sa-repository.ub.uni-heidelberg.de/110/1/VedicCanon_1997.pdf"
   - "https://ich.unesco.org/en/RL/vedic-chanting-00062"
@@ -926,6 +926,12 @@ fuentes:
   - "https://www.sciencedirect.com/science/article/abs/pii/S2352226717300272"
   - "https://www.cambridge.org/core/journals/journal-of-asian-studies/article/abs/spring-and-autumn-period/A14DAC19FEC0E5090039C12568606747"
   - "https://www.cambridge.org/core/books/abs/cambridge-history-of-ancient-china/warring-states-political-history/1BCAF34A599BA322F3812203EB74F7D8"
+  - "https://www.iranicaonline.org/articles/zoroaster-ii-general-survey/"
+  - "https://www.iranicaonline.org/articles/gathas-i-texts/"
+  - "https://www.iranicaonline.org/articles/zoroaster-iv/"
+  - "https://www.iranicaonline.org/articles/zoroaster-iv-as-perceived-by-the-greeks/"
+  - "https://www.iranicaonline.org/articles/zoroaster-perceived-in-europe/"
+  - "https://www.cambridge.org/core/books/abs/invention-of-sacred-tradition/name-for-all-and-no-one-zoroaster-as-a-figure-of-authorization-and-a-screen-of-ascription/A2D2B9324C2A3A3ACB03E198D79E9866"
 ---
 
 # Historia del estudio de las religiones
@@ -1987,6 +1993,11 @@ La investigación de [[zhengyi|Zhengyi]] ha pasado de narrativas lineales de suc
 ### Investigación de la religión Zhou
 
 El estudio de la [[zhou|religión Zhou]] distingue la cronología dinástica ca. 1046–256 a. e. c., incluida la división entre Zhou occidental y oriental, de la unificación de Qin en 221. Integra inscripciones, arqueología, memoria de los primeros reyes, corpus transmitidos y debates de la etapa oriental. Las interpretaciones del culto ancestral, las reformas del repertorio de bronce y las relaciones de autoridad requieren la comparación de contextos y fuentes, en lugar de proyectar las normas tardías retrospectivamente. [966, 967, 968, 969, 970, 971, 972, 973]
+
+
+### Fuentes y recepciones de Zaratustra
+
+El estudio de [[zoroastrismo/fundamentos/zaratustra|Zaratustra]] distingue la voz de la poesía gáthica, las tradiciones avésticas recientes, las biografías pahlavíes, las representaciones griegas y el personaje literario de Nietzsche. La cronología tradicional basada en listas dinásticas no equivale a una datación independiente. [974, 975, 976, 977, 978, 979]
 
 ## Fuentes
 
@@ -3096,3 +3107,10 @@ El estudio de la [[zhou|religión Zhou]] distingue la cronología dinástica ca.
 971. [Jessica Rawson, Ordering the material world of the Western Zhou](https://www.sciencedirect.com/science/article/abs/pii/S2352226717300272).
 972. [Constance A. Cook, Spring and Autumn Period, Journal of Asian Studies](https://www.cambridge.org/core/journals/journal-of-asian-studies/article/abs/spring-and-autumn-period/A14DAC19FEC0E5090039C12568606747).
 973. [Cambridge History of Ancient China, Warring States Political History](https://www.cambridge.org/core/books/abs/cambridge-history-of-ancient-china/warring-states-political-history/1BCAF34A599BA322F3812203EB74F7D8).
+
+974. [Encyclopaedia Iranica, Zoroaster ii: General Survey](https://www.iranicaonline.org/articles/zoroaster-ii-general-survey/).
+975. [Encyclopaedia Iranica, Gathas i: Texts](https://www.iranicaonline.org/articles/gathas-i-texts/).
+976. [Encyclopaedia Iranica, Zoroaster iv: In the Pahlavi Books](https://www.iranicaonline.org/articles/zoroaster-iv/).
+977. [Encyclopaedia Iranica, Zoroaster v: As Perceived by the Greeks](https://www.iranicaonline.org/articles/zoroaster-iv-as-perceived-by-the-greeks/).
+978. [Encyclopaedia Iranica, Zoroaster vi: As Perceived in Western Europe](https://www.iranicaonline.org/articles/zoroaster-perceived-in-europe/).
+979. [Cambridge, A name for all and no one: Zoroaster as a figure of authorization and a screen of ascription](https://www.cambridge.org/core/books/abs/invention-of-sacred-tradition/name-for-all-and-no-one-zoroaster-as-a-figure-of-authorization-and-a-screen-of-ascription/A2D2B9324C2A3A3ACB03E198D79E9866).

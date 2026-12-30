@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 13140
+palabras: 13706
 fuentes:
   - "https://books.google.com/books?vid=ISBN0521438780"
   - "https://academic.oup.com/book/36659"
@@ -644,6 +644,9 @@ fuentes:
   - "https://ikgf.uni-erlangen.de/research/research-projects/techniques-and-practices/significance-of-scapulimancy-in-early-china.shtml"
   - "https://academic.oup.com/reference/62338/reference-article-abstract/554171677"
   - "https://fh.pku.edu.cn/docs/2018-11/20181108193419251929.pdf"
+  - "https://www.iranicaonline.org/articles/zoroaster-vi-as-perceived-by-later-zoroastrians/"
+  - "https://www.thebritishacademy.ac.uk/publishing/review/28/who-are-zoroastrians/"
+  - "https://www.iranicaonline.org/articles/calendars/calendars-i-pre-islamic-calendars/"
 ---
 
 # Calendarios y festividades del mundo
@@ -1700,6 +1703,11 @@ En [[zhengyi|Zhengyi]], zhai suele referirse a purificación y disciplina litúr
 
 El registro de fechas de la [[zhou|religión Zhou]] y las designaciones del ciclo sexagenario permiten estudiar la relación entre acontecimientos, meses lunares y años de reinado. Las ceremonias agrícolas, ancestrales y políticas se articulaban con los ciclos naturales y las responsabilidades comunitarias, pero las tradiciones recibidas no proporcionan un calendario festivo universal de toda la época. La adivinación mediante huesos y las tradiciones de los Cambios aportan evidencia de modos históricos de gestionar la incertidumbre, sin demostrar eficacia predictiva sobrenatural. [683, 684, 685, 686, 687]
 
+
+### Conmemoración de Zaratustra
+
+Los zoroastrianos conmemoran a [[zoroastrismo/fundamentos/zaratustra|Zaratustra]] mediante celebraciones como Khordad Sal, entendida religiosamente como recuerdo de su nacimiento. Las diferencias entre calendarios impiden convertir esta celebración en una fecha gregoriana universal o una prueba de su cronología biográfica. [688, 689, 690]
+
 ## Fuentes
 
 - U.S. Naval Observatory. [Introduction to Calendars](https://aa.usno.navy.mil/faq/calendars).
@@ -2487,3 +2495,7 @@ El registro de fechas de la [[zhou|religión Zhou]] y las designaciones del cicl
 685. [Stanford Encyclopedia of Philosophy, Chinese Philosophy of Change (Yijing)](https://plato.stanford.edu/entries/chinese-change/).
 686. [Oxford Bibliographies, The Shijing (Classic of Poetry; Book of Odes)](https://academic.oup.com/reference/62338/reference-article-abstract/554171677).
 687. [Universidad de Pekín, A Summary of Textual Research on the Liji (Rites Records)](https://fh.pku.edu.cn/docs/2018-11/20181108193419251929.pdf).
+
+688. [Encyclopaedia Iranica, Zoroaster vii: As Perceived by Later Zoroastrians](https://www.iranicaonline.org/articles/zoroaster-vi-as-perceived-by-later-zoroastrians/).
+689. [British Academy, Who are the Zoroastrians?](https://www.thebritishacademy.ac.uk/publishing/review/28/who-are-zoroastrians/).
+690. [Encyclopaedia Iranica, Calendars i: Pre-Islamic Calendars](https://www.iranicaonline.org/articles/calendars/calendars-i-pre-islamic-calendars/).

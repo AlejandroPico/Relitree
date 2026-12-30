@@ -130,7 +130,9 @@ Antes de retomar una fase, consultar el reparto y las casillas de `enciclopedia/
 
 ### Punto de relevo
 
-**Relevo actual (1.8.177).** E48 cerrada (7/7), E49 cerrada (12/12), E50 cerrada (12/12) y E51 cerrada (12/12). E52 cerrada (9/9). Siguiente: Fase E53, Fundamentos de Irán y Oriente Próximo antiguo (Zaratustra).
+**Relevo actual (1.8.178).** E48 cerrada (7/7), E49 cerrada (12/12), E50 cerrada (12/12), E51 cerrada (12/12), E52 cerrada (9/9). E53 iniciada (1/8). Siguiente: El Avesta (E53.2).
+
+Relitree 1.8.178. E53.1: Zaratustra — estudio de Fundamentos de 5280 palabras de cuerpo, 22 figuras originales y 21 referencias numeradas. Distingue el profeta avéstico, la biografía sagrada, la cronología debatida y las recepciones clásicas y modernas; enlaza desde Zoroastrismo y actualiza siete dosieres transversales sin completar su ficha principal. E53: 1/8.
 
 Relitree 1.8.177. E52.9: Religión Zhou — monografía ampliada a 10.354 palabras de cuerpo, 49 diagramas originales y 38 referencias. Documenta el Mandato del Cielo, el culto ancestral, los bronces e inscripciones, los clásicos y la pluralización de Zhou oriental; conserva el intervalo y la genealogía existentes. Cierra la fase E52 y amplía siete dosieres transversales. E52: 9/9.
 
