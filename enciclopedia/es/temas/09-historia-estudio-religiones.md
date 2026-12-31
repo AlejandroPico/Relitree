@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 14900
+palabras: 14955
 fuentes:
   - "https://fid4sa-repository.ub.uni-heidelberg.de/110/1/VedicCanon_1997.pdf"
   - "https://ich.unesco.org/en/RL/vedic-chanting-00062"
@@ -988,6 +988,7 @@ fuentes:
   - "https://ashmolean.org/sumerian-king-list"
   - "https://cdli.earth/inscriptions/2194716"
   - "https://etcsl.orinst.ox.ac.uk/section2/tr215.htm"
+  - "https://urkesh.org/pages/571.htm"
 ---
 
 # Historia del estudio de las religiones
@@ -2107,6 +2108,10 @@ En [[anat-neo|Çatalhöyük]], los estudios de depósitos de figurillas han cues
 ### La escritura descifrada y la crítica de las cronologías
 
 Los textos tempranos de Uruk, las inscripciones elamitas y el repertorio bilingüe mesopotámico exigen métodos diferentes de lectura y datación. La escritura protoelamita no debe confundirse con el elamita lineal ni este con la escritura cuneiforme elamita. La Lista Real Sumeria conserva una interpretación del gobierno de las ciudades que incluye reinados de escala legendaria. El relato literario posterior acerca de Naram-Sin no sustituye a sus inscripciones de época acadia. La comparación crítica entre tipos de fuentes permite reconocer continuidad y reelaboración. [1030,1031,1032,1033] La maldición de Agade es una fuente para la recepción literaria del reino de Naram-Sin y la interpretación religiosa de su crisis, no una crónica contemporánea que reemplace las inscripciones de su reinado. [1034]
+
+### Sellados, epigrafía y contextos regionales
+
+La investigación de la religión hurrita compara los testimonios de Urkeš con los textos conservados en Siria y Ḫattuša. La inscripción de Tiš-atal ofrece evidencia temprana del uso escrito de la lengua y de un acto de fundación. El tipo de documento y su contexto arqueológico condicionan la interpretación del panteón y de sus prácticas. [1035]
 
 ## Fuentes
 
@@ -3284,3 +3289,4 @@ Los textos tempranos de Uruk, las inscripciones elamitas y el repertorio biling�
 1032. [Ashmolean Museum, Sumerian King List](https://ashmolean.org/sumerian-king-list).
 1033. [Cuneiform Digital Library Initiative, inscripción de Bassetki](https://cdli.earth/inscriptions/2194716).
 1034. [ETCSL, The cursing of Agade, translation](https://etcsl.orinst.ox.ac.uk/section2/tr215.htm).
+1035. [Urkesh Global Record, Royal inscriptions](https://urkesh.org/pages/571.htm).

@@ -1,7 +1,7 @@
 ---
 estado: completo
 fase: E01
-palabras: 7474
+palabras: 7520
 ficha_resumen: {"Objeto": "Evidencias arqueológicas anteriores a los testimonios escritos", "Casos": "África meridional, Asia occidental, meridional, oriental y sudoriental; Europa", "Método": "Contexto, datación e interpretación"}
 fuentes:
   - "https://humanorigins.si.edu/evidence/behavior/burial"
@@ -124,6 +124,7 @@ fuentes:
   - "https://www.metmuseum.org/es/essays/the-origins-of-writing"
   - "https://etcsl.orinst.ox.ac.uk/"
   - "https://bop.unibe.ch/baf/article/view/3655"
+  - "https://urkesh.org/abi"
 ---
 
 # Los orígenes del pensamiento religioso en la prehistoria
@@ -472,6 +473,10 @@ En [[anat-neo|Çatalhöyük]], la incorporación de numerosos individuos a los s
 
 La secuencia de edificios de Eridu, la arquitectura monumental de Uruk y las ofrendas e imágenes del cuarto milenio aportan una perspectiva material sobre la formación urbana. Los edificios tripartitos también aparecen en contextos domésticos: su carácter ritual no se deduce únicamente de la planta. Las primeras tablillas protocuneiformes conservan sobre todo información administrativa y léxica, mientras las composiciones literarias posteriores permiten observar ideas religiosas por escrito. Véase [[ubaid|Ubaid y Uruk]] y [[sumeria|Religión sumeria]]. [171,172,173,174] El estudio del templo pintado de Tell Uqair aporta también información sobre la decoración mural del cuarto milenio: pigmentos, soportes y contexto deben estudiarse antes de atribuir significados doctrinales a una imagen. [175]
 
+### Urkeš y la arqueología del subsuelo
+
+El ābi de [[hurrita|Urkeš]] se interpreta en relación con instalaciones rituales de comunicación con poderes inferiores. La construcción y sus estratos constituyen evidencias materiales, mientras que los textos hurrita-hititas posteriores permiten formular una hipótesis de uso; no acreditan una secuencia exacta de actos contemporánea al edificio. [176]
+
 ## Fuentes
 
 1. Smithsonian Institution, Human Origins Program. [Burial](https://humanorigins.si.edu/evidence/behavior/burial).
@@ -688,3 +693,4 @@ La secuencia de edificios de Eridu, la arquitectura monumental de Uruk y las ofr
 173. [Metropolitan Museum of Art, The Origins of Writing](https://www.metmuseum.org/es/essays/the-origins-of-writing).
 174. [Electronic Text Corpus of Sumerian Literature, University of Oxford: corpus de composiciones y traducciones](https://etcsl.orinst.ox.ac.uk/).
 175. [The Tell Uqair temple (4th mill. BC): colours and iconography](https://bop.unibe.ch/baf/article/view/3655).
+176. [Urkesh Global Record, ābi](https://urkesh.org/abi).

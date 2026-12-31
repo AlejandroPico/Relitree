@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 14531
+palabras: 14583
 fuentes:
   - "https://fid4sa-repository.ub.uni-heidelberg.de/110/1/VedicCanon_1997.pdf"
   - "https://vedicheritage.gov.in/introduction/"
@@ -938,6 +938,7 @@ fuentes:
   - "https://www.metmuseum.org/es/essays/the-origins-of-writing"
   - "https://www.iranicaonline.org/articles/ziggurat/"
   - "https://etcsl.orinst.ox.ac.uk/section1/tr113.htm"
+  - "https://hethport.net/CTH/index.php?l=Kizzuwatna&lang=EN"
 ---
 
 # Glosario general
@@ -2204,6 +2205,10 @@ Una recensión es una forma textual identificable dentro de la transmisión de u
 
 **Horizonte arqueológico:** conjunto de materiales y prácticas identificables sin que ello pruebe una identidad religiosa. **Zigurat:** plataforma monumental escalonada asociada a complejos de culto mesopotámicos y elamitas; no una pirámide funeraria. **Nombre teóforo:** nombre personal que incorpora un elemento divino. **Sello cilíndrico:** objeto que produce una impronta continua al rodar sobre arcilla blanda. **Determinativo divino:** recurso gráfico que clasifica nombres divinos sin que deba leerse siempre fonéticamente. **Culto local:** práctica vinculada a un lugar o comunidad, compatible con otras devociones. Véanse [[ubaid|Ubaid y Uruk]], [[sumeria|Sumeria]], [[elamita|Elam]] y [[acadia|Acadia]]. [926,980,981,982] **Gipar:** complejo de Ur vinculado a la alta función sacerdotal y a Ningal, con fases históricas diferentes. **Me:** atribuciones y capacidades del orden divino y social en textos sumerios; no equivalen a un código de mandamientos. [983]
 
+### Términos del mundo hurrita
+
+**Ābi:** instalación ritual de acceso a poderes inferiores, interpretada con fuentes arqueológicas y textuales. **Kaluti:** secuencia de receptores y ofrendas en rituales de tradición hurrita. **Endan:** título de gobernante documentado en Urkeš. **Teššub:** dios de la tormenta hurrita; no idéntico en todos sus cultos locales a Tarḫunna o Adad. Véase [[hurrita|religión hurrita]]. [984]
+
 ## Fuentes
 
 - Relitree. [Guía para agentes y colaboradores](https://github.com/AlejandroPico/Relitree/blob/main/agentes.md).
@@ -3324,3 +3329,4 @@ Una recensión es una forma textual identificable dentro de la transmisión de u
 981. [Metropolitan Museum of Art, The Origins of Writing](https://www.metmuseum.org/es/essays/the-origins-of-writing).
 982. [Encyclopaedia Iranica, Ziggurat](https://www.iranicaonline.org/articles/ziggurat/).
 983. [ETCSL, Enki and the world order, translation](https://etcsl.orinst.ox.ac.uk/section1/tr113.htm).
+984. [Hethitologie Portal Mainz, Catálogo de textos de Kizzuwatna](https://hethport.net/CTH/index.php?l=Kizzuwatna&lang=EN).

@@ -1,6 +1,8 @@
 # Relitree
 
-**Versión 1.8.187**
+**Versión 1.8.188**
+
+Relitree 1.8.188. E55.5: Religión hurrita, 10023 palabras de cuerpo, 17 fotografías documentales acreditadas y verificadas, 2 esquemas originales y 39 referencias numeradas. Urkeš, Tell Brak, Alalaḫ, Nuzi, Kizzuwatna, Mitanni, panteón y mitos, rituales, ābi, listas kaluti, diplomacia y fuentes de Ḫattuša; mantiene los límites cronológicos y las relaciones estructurales del atlas, explicados en la ficha. Actualización acumulativa de E01 (03–10), resumen y semilla. E55: 5/9. Siguiente: Religión asiria (E55.6, asiria).
 
 Relitree 1.8.187. Revisión y cierre E55.1–E55.4: 41888 palabras de cuerpo, 64 fotografías documentales distintas acreditadas y verificadas, 8 esquemas originales y 134 referencias numeradas acumuladas. Culturas de Ubaid y Uruk: 10516 palabras, 16 fotos, 2 esquemas y 33 fuentes; Religión sumeria: 10260 palabras, 16 fotos, 2 esquemas y 34 fuentes; Religión elamita: 10306 palabras, 16 fotos, 2 esquemas y 33 fuentes; Religión acadia: 10806 palabras, 16 fotos, 2 esquemas y 34 fuentes. Sustituye los borradores de 1.8.186 por las cuatro monografías terminadas, todas por encima del mínimo de 10.000 palabras y con 18 recursos visuales. Se amplían arqueología y cronología, regiones y lugares sagrados, panteones y liturgias documentadas, textos y transmisión, realeza, economía cultual, simbolismo, memoria funeraria y recepción posterior, manteniendo las fotografías como recurso principal. Se actualiza acumulativamente E01 (03–10); conserva los resúmenes revisados, enlaces a Fundamentos, relaciones e intervalos del árbol con sus límites explicados. Sin atribuir doctrinas a horizontes arqueológicos carentes de textos religiosos ni inventar calendarios o mitologías elamitas. E55: 4/9. Siguiente: Religión hurrita (E55.5, hurrita).
 

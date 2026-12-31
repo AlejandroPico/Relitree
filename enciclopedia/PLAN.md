@@ -1235,7 +1235,7 @@ Las primeras entregas cubren los movimientos judíos modernos. Los Saduceos se s
 - [x] [Religión sumeria](es/religiones/sumeria.md) — 10260 palabras de cuerpo, 16 fotografías, 2 esquemas originales y 34 fuentes.
 - [x] [Religión elamita](es/religiones/elamita.md) — 10306 palabras de cuerpo, 16 fotografías, 2 esquemas originales y 33 fuentes.
 - [x] [Religión acadia](es/religiones/acadia.md) — 10806 palabras de cuerpo, 16 fotografías, 2 esquemas originales y 34 fuentes.
-- Religión hurrita (`hurrita`)
+- [x] [Religión hurrita](es/religiones/hurrita.md) — 10023 palabras de cuerpo, 17 fotografías, 2 esquemas originales y 39 fuentes.
 - Religión asiria (`asiria`)
 - Religión babilónica (`babilonica`)
 - Religión hitita (`hitita`)

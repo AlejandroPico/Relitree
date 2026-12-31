@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 14619
+palabras: 14669
 fuentes:
   - "https://academic.oup.com/book/50014/chapter-abstract/422709244"
   - "https://gretil.sub.uni-goettingen.de/gretil.htm"
@@ -1889,6 +1889,10 @@ El empleo de figuras acreditadas y fotografías de piezas, réplicas y yacimient
 
 La corona con cuernos distingue con frecuencia a figuras divinas en el arte mesopotámico; su uso por Naram-Sin expresa una forma específica de realeza sagrada. Las figuras de ojos destacados de Tell Brak no deben equipararse con el mal de ojo moderno; tampoco todas las serpientes en Elam identifican necesariamente a un único dios. El contexto de hallazgo, la inscripción, la técnica y la cronología complementan el reconocimiento iconográfico. Así se estudian los motivos de [[ubaid|Uruk]], [[sumeria|Sumer]], [[elamita|Elam]] y [[acadia|Agade]]. [819,820,821,822] El relieve de Kurangun aporta una relación entre iconografía, agua, serpientes y paisaje rupestre; no se puede identificar de forma inequívoca toda figura con una deidad solo por uno de sus atributos. [823]
 
+### Yazılıkaya y los símbolos hurritas
+
+La pareja de Teššub y Ḫebat, Šarruma protegiendo al soberano y las figuras asociadas a otros poderes divinos se documentan en [[hitita|Yazılıkaya]], santuario hitita del segundo milenio. Los relieves atestiguan la integración de tradiciones hurritas, pero no equivalen a una reproducción intacta del panteón de todos los centros de Mitanni. [824]
+
 ## Fuentes
 
 - The Metropolitan Museum of Art. [The Art of South and Southeast Asia: A Resource for Educators](https://resources.metmuseum.org/resources/metpublications/pdf/The_Art_of_South_and_Southeast_Asia_A_Resource_for_Educators.pdf). Apartados de iconografía budista.
@@ -2836,3 +2840,4 @@ La corona con cuernos distingue con frecuencia a figuras divinas en el arte meso
 821. [François Vallat, Elam VI. Elamite Religion, Encyclopaedia Iranica](https://www.iranicaonline.org/articles/elam-vi/).
 822. [Metropolitan Museum of Art, The Akkadian Period (ca. 2350–2150 B.C.)](https://www.metmuseum.org/essays/the-akkadian-period-ca-2350-2150-b-c).
 823. [Encyclopaedia Iranica, Kurangun](https://www.iranicaonline.org/articles/kurangun/).
+824. [UNESCO, Hattusha: the Hittite Capital](https://whc.unesco.org/en/list/377/).

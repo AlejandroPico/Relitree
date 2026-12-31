@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 13959
+palabras: 14002
 fuentes:
   - "https://books.google.com/books?vid=ISBN0521438780"
   - "https://academic.oup.com/book/36659"
@@ -680,6 +680,7 @@ fuentes:
   - "https://etcsl.orinst.ox.ac.uk/"
   - "https://www.iranicaonline.org/articles/elam-vi/"
   - "https://cdli.earth/articles/cdlb/2024-4"
+  - "https://hethport.net/CTH/index.php?l=Kizzuwatna&lang=EN"
 ---
 
 # Calendarios y festividades del mundo
@@ -1790,6 +1791,10 @@ En el [[natuf|Natufiense]], el registro de plantas y fauna permite estudiar esta
 
 En [[sumeria|las ciudades sumerias]], los nombres de los meses y las celebraciones variaban de un centro a otro. La administración de Ur III documenta suministros ligados a instituciones y festividades, no un calendario uniforme de toda Mesopotamia. El modelo elamita de Sit Šamši representa una ceremonia relacionada con el amanecer, pero no especifica todas las fechas ni todas las acciones de un culto. No es posible reconstruir las fiestas de Ubaid proyectando retrospectivamente calendarios con escritura de milenios posteriores. [694,722,723] Los registros neo-sumerios de distribución de bienes ofrecen otra vía de investigación: distinguen destinatarios y suministros, pero no constituyen una descripción completa de cada liturgia. [724]
 
+### Ofrendas y secuencias de tradición hurrita
+
+Las listas kaluti identifican receptores y relaciones cultuales en contextos hurritas conservados por escribas hititas. No permiten recuperar un calendario uniforme de todos los santuarios de Mitanni; la fecha o secuencia de un acto depende del documento, centro y época. Véase [[hurrita|religión hurrita]]. [725]
+
 ## Fuentes
 
 - U.S. Naval Observatory. [Introduction to Calendars](https://aa.usno.navy.mil/faq/calendars).
@@ -2621,3 +2626,4 @@ En [[sumeria|las ciudades sumerias]], los nombres de los meses y las celebracion
 722. [Electronic Text Corpus of Sumerian Literature, University of Oxford: corpus de composiciones y traducciones](https://etcsl.orinst.ox.ac.uk/).
 723. [François Vallat, Elam VI. Elamite Religion, Encyclopaedia Iranica](https://www.iranicaonline.org/articles/elam-vi/).
 724. [Feeding Gods and Dogs: New Ur III and Old Babylonian Texts in the Ashmolean Museum, CDLI Bulletin 2024](https://cdli.earth/articles/cdlb/2024-4).
+725. [Hethitologie Portal Mainz, Catálogo de textos de Kizzuwatna](https://hethport.net/CTH/index.php?l=Kizzuwatna&lang=EN).
