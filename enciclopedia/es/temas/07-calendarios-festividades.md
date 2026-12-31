@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 14369
+palabras: 14458
 fuentes:
   - "https://books.google.com/books?vid=ISBN0521438780"
   - "https://academic.oup.com/book/36659"
@@ -690,6 +690,11 @@ fuentes:
   - "https://ich.unesco.org/en/RL/commemoration-feast-of-the-finding-of-the-true-holy-cross-of-christ-00858"
   - "https://www.ucl.ac.uk/museums-static/digitalegypt/ideology/festivals.html"
   - "https://www.ucl.ac.uk/museums-static/digitalegypt/ideology/festivaldates.html"
+  - "https://ich.unesco.org/en/RL/kankurang-manding-initiatory-rite-00143"
+  - "https://ich.unesco.org/es/RL/xooy-ritual-adivinatorio-del-pueblo-serer-de-senegal-00878"
+  - "https://iris.unipa.it/retrieve/e3ad891e-5bbe-da0e-e053-3705fe0a2b96/1988_Bassi_Current%20Anthropology.pdf"
+  - "https://aujssd.ethernet.edu.et/index.php/jssd/article/view/28"
+  - "https://ich.unesco.org/en/USL/enkipaata-eunoto-and-olngesherr-three-male-rites-of-passage-of-the-maasai-community-01390"
 ---
 
 # Calendarios y festividades del mundo
@@ -1832,6 +1837,10 @@ Los calendarios de fiestas del Egipto antiguo incluían ciclos solares, procesio
 
 No se ha reconstruido un calendario religioso específico de los autores de los primeros signos de [[afr-msa|Simbolismo de la Edad de Piedra Media]]. En [[san|Tradiciones san]] los ritmos de la subsistencia y de los actos comunitarios varían regionalmente. El calendario civil de [[egipto|Religión del antiguo Egipto]] tenía doce meses de treinta días y cinco días adicionales, agrupados en tres estaciones; procesiones como Opet y la Bella Fiesta del Valle se documentan en el ámbito tebano. No cabe asignarles una fecha gregoriana fija para todos los siglos. [733, 734]
 
+### Calendarios, acción de gracias e iniciación
+
+[[afr-oeste|Religiones tradicionales de África occidental]] documenta el Xooy de comunidades serer de Senegal antes de las lluvias y el Kankurang manding de Senegal y Gambia, habitualmente entre agosto y septiembre. [[cusita|Religiones cusitas]] trata Irreecha en los lugares oromo de celebración, la rotación de Gada cada ocho años y el calendario borana documentado por Bassi. [[nilo|Religiones nilóticas]] distingue Enkipaata, Eunoto y Olng’esherr de las comunidades masái. No existe una fecha gregoriana universal de dichos ritos. Para [[bereber|Religión bereber antigua]] no se conserva un calendario completo común de los pueblos antiguos. [735, 736, 737, 738, 739]
+
 ## Fuentes
 
 - U.S. Naval Observatory. [Introduction to Calendars](https://aa.usno.navy.mil/faq/calendars).
@@ -2673,3 +2682,8 @@ No se ha reconstruido un calendario religioso específico de los autores de los 
 732. [UNESCO, conmemoración de Meskel](https://ich.unesco.org/en/RL/commemoration-feast-of-the-finding-of-the-true-holy-cross-of-christ-00858).
 733. [University College London, Festivals in Ancient Egypt](https://www.ucl.ac.uk/museums-static/digitalegypt/ideology/festivals.html).
 734. [University College London, Festivals in the ancient Egyptian calendar](https://www.ucl.ac.uk/museums-static/digitalegypt/ideology/festivaldates.html).
+735. [UNESCO, Kankurang, Manding initiatory rite](https://ich.unesco.org/en/RL/kankurang-manding-initiatory-rite-00143).
+736. [UNESCO, Xooy: ritual adivinatorio del pueblo serer](https://ich.unesco.org/es/RL/xooy-ritual-adivinatorio-del-pueblo-serer-de-senegal-00878).
+737. [Marco Bassi, On the Borana Calendrical System: A Preliminary Field Report, Current Anthropology (1988)](https://iris.unipa.it/retrieve/e3ad891e-5bbe-da0e-e053-3705fe0a2b96/1988_Bassi_Current%20Anthropology.pdf).
+738. [Irreecha Ceremony among Shoa Oromo, Journal of Science and Sustainable Development](https://aujssd.ethernet.edu.et/index.php/jssd/article/view/28).
+739. [UNESCO, Enkipaata, Eunoto and Olng’esherr, three male rites of passage of the Maasai community](https://ich.unesco.org/en/USL/enkipaata-eunoto-and-olngesherr-three-male-rites-of-passage-of-the-maasai-community-01390).

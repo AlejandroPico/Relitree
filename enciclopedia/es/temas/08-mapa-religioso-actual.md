@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 14746
+palabras: 14831
 fuentes:
   - "https://www.pewresearch.org/religion/2025/06/09/hindu-population-change/"
   - "https://pluralism.org/hinduism"
@@ -771,6 +771,8 @@ fuentes:
   - "https://www.slavevoyages.org/"
   - "https://www.ipacc.org.za/southern-africa/"
   - "https://www.iwgia.org/en/news/iw-2025-botswana"
+  - "https://www.pewresearch.org/religion/2010/04/15/traditional-african-religious-beliefs-and-practices-islam-and-christianity-in-sub-saharan-africa/"
+  - "https://pages.uoregon.edu/dlpayne/Nilotic/NiloticFamily.htm"
 ---
 
 # Mapa religioso actual: demografía y tendencias
@@ -1883,6 +1885,10 @@ En [[tema:cristianismo-islam-africa|Cristianismo e islam en África]], las estim
 
 [[san|Tradiciones san]] recoge información contemporánea sobre pueblos san de África austral, cuya adscripción étnica, lingüística o indígena no equivale a una afiliación religiosa uniforme. [[origen|Primeros comportamientos simbólicos]] y [[afr-msa|Simbolismo de la Edad de Piedra Media]] no permiten cuantificar la pertenencia religiosa de poblaciones prehistóricas. [[egipto|Religión del antiguo Egipto]] estudia instituciones históricas que se transformaron, no un porcentaje confesional de la población del Egipto contemporáneo. [809, 810]
 
+### Identidad regional, lenguas y límites de las cifras
+
+[[afr-oeste|Religiones tradicionales de África occidental]], [[cusita|Religiones cusitas]] y [[nilo|Religiones nilóticas]] son agrupaciones comparativas que no tienen un total de afiliación verificable. Se distinguen las cifras de quienes hablan lenguas cusíticas o nilóticas de su pertenencia confesional, las preguntas de práctica religiosa de Pew (2010) y sus estimaciones de afiliación para 2020 publicadas en 2025. En [[bereber|Religión bereber antigua]] la distribución de inscripciones o santuarios no equivale a un censo de fieles antiguos; tampoco se pueden trasladar a los cultos históricos cifras de identidad amazig contemporánea. [811, 812, 813]
+
 ## Fuentes
 
 - Conrad Hackett y colaboradores. [How the Global Religious Landscape Changed From 2010 to 2020](https://www.pewresearch.org/religion/2025/06/09/how-the-global-religious-landscape-changed-from-2010-to-2020/). Pew Research Center, 2025.
@@ -2795,3 +2801,6 @@ En [[tema:cristianismo-islam-africa|Cristianismo e islam en África]], las estim
 808. [SlaveVoyages, base de datos histórica](https://www.slavevoyages.org/).
 809. [Indigenous Peoples of Africa Co-ordinating Committee, Southern Africa](https://www.ipacc.org.za/southern-africa/).
 810. [IWGIA, The Indigenous World 2025: Botswana](https://www.iwgia.org/en/news/iw-2025-botswana).
+811. [Pew Research Center, Traditional African Religious Beliefs and Practices (2010)](https://www.pewresearch.org/religion/2010/04/15/traditional-african-religious-beliefs-and-practices-islam-and-christianity-in-sub-saharan-africa/).
+812. [Pew Research Center, Religion in sub-Saharan Africa (estimaciones 2020 publicadas en 2025)](https://www.pewresearch.org/religion/2025/06/09/religion-in-sub-saharan-africa/).
+813. [Universidad de Oregón, Nilotic Family](https://pages.uoregon.edu/dlpayne/Nilotic/NiloticFamily.htm).

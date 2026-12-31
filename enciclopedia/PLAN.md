@@ -1258,16 +1258,18 @@ Las primeras entregas cubren los movimientos judíos modernos. Los Saduceos se s
 
 ## Fase E57 · África · tradiciones (1/3)
 
+**Entregas 57.5–57.8.** Relitree 1.8.196. E57.5–E57.8: 40722 palabras de cuerpo, 61 figuras documentales acreditadas y verificadas (fotografías y reproducciones identificadas, incluidas las reutilizadas), 4 esquemas originales y 193 referencias numeradas acumuladas. Religiones tradicionales de África occidental: 10110 palabras de cuerpo, 17 figuras documentales, 1 esquema y 51 referencias; Religión bereber antigua: 10082 palabras de cuerpo, 15 figuras documentales, 1 esquema y 46 referencias; Religiones cusitas: 10049 palabras de cuerpo, 15 figuras documentales, 1 esquema y 48 referencias; Religiones nilóticas: 10481 palabras de cuerpo, 14 figuras documentales, 1 esquema y 48 referencias. Actualización acumulativa de E01 (03–10), resúmenes españoles y de semilla. Se distinguen sociedades, cultos locales, documentos arqueológicos y testimonios históricos; las categorías regionales y lingüísticas no se presentan como una confesión ni se asignan demografías comunes. Fechas y conexiones del árbol conservadas como decisiones editoriales, sin afirmar filiación doctrinal demostrada desde MSA. E57: 8/12 monografías. Siguiente: Religiones bantúes (E57.9, bantu).
+
 **Entregas 57.1–57.4.** Relitree 1.8.195. E57.1–E57.4: 41194 palabras de cuerpo, 63 figuras documentales acreditadas y verificadas (fotografías y reproducciones identificadas), 4 esquemas originales y 202 referencias numeradas acumuladas. Primeros comportamientos simbólicos: 10004 palabras de cuerpo, 14 figuras documentales, 1 esquema y 49 referencias; Simbolismo de la Edad de Piedra Media: 10055 palabras de cuerpo, 16 figuras documentales, 1 esquema y 44 referencias; Tradiciones san: 10048 palabras de cuerpo, 17 figuras documentales, 1 esquema y 49 referencias; Religión del antiguo Egipto: 11087 palabras de cuerpo, 16 figuras documentales, 1 esquema y 60 referencias. Actualización acumulativa de E01 (03–10) y enlaces a los tres Fundamentos egipcios. Se revisan los resúmenes españoles y de semilla: los horizontes arqueológicos no son religiones fundadoras; los casos san no constituyen una sola religión. Se conservan las fechas y conexiones del árbol, sin interpretarlas como filiaciones doctrinales demostradas. E57: 4/12 monografías. Siguiente: Religiones tradicionales de África occidental (E57.5, afr-oeste).
 
 - [x] [Primeros comportamientos simbólicos](es/religiones/origen.md) — 10004 palabras de cuerpo, 14 figuras documentales, 1 esquema y 49 fuentes.
 - [x] [Simbolismo de la Edad de Piedra Media](es/religiones/afr-msa.md) — 10055 palabras de cuerpo, 16 figuras documentales, 1 esquema y 44 fuentes.
 - [x] [Tradiciones san](es/religiones/san.md) — 10048 palabras de cuerpo, 17 figuras documentales, 1 esquema y 49 fuentes.
 - [x] [Religión del antiguo Egipto](es/religiones/egipto.md) — 11087 palabras de cuerpo, 16 figuras documentales, 1 esquema y 60 fuentes.
-- Religiones tradicionales de África occidental (`afr-oeste`)
-- Religión bereber antigua (`bereber`)
-- Religiones cusitas (`cusita`)
-- Religiones nilóticas (`nilo`)
+- [x] [Religiones tradicionales de África occidental](es/religiones/afr-oeste.md) — 10110 palabras de cuerpo, 17 figuras documentales, 1 esquema y 51 fuentes.
+- [x] [Religión bereber antigua](es/religiones/bereber.md) — 10082 palabras de cuerpo, 15 figuras documentales, 1 esquema y 46 fuentes.
+- [x] [Religiones cusitas](es/religiones/cusita.md) — 10049 palabras de cuerpo, 15 figuras documentales, 1 esquema y 48 fuentes.
+- [x] [Religiones nilóticas](es/religiones/nilo.md) — 10481 palabras de cuerpo, 14 figuras documentales, 1 esquema y 48 fuentes.
 - Religiones bantúes (`bantu`)
 - Atonismo (`atenismo`)
 - Religión de Kush y Meroe (`kush`)

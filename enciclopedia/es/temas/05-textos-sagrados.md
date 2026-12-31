@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 15706
+palabras: 15770
 fuentes:
   - "https://obnb.uk/p16707532-the-rigveda-the-earliest-religious-poetry-of-india"
   - "https://fid4sa-repository.ub.uni-heidelberg.de/110/1/VedicCanon_1997.pdf"
@@ -850,6 +850,7 @@ fuentes:
   - "https://ich.unesco.org/en/RL/ifa-divination-system-00146"
   - "https://humanities.uct.ac.za/cca/collections/digital-bleek-and-lloyd"
   - "https://www.ucl.ac.uk/museums-static/digitalegypt/literature/religious/index.html"
+  - "https://whc.unesco.org/en/list/794/"
 ---
 
 # Textos sagrados del mundo comparados
@@ -2024,6 +2025,10 @@ En [[egipto/fundamentos/muerte-y-mas-alla|La muerte y el más allá en Egipto]],
 
 Los grabados de [[afr-msa|Simbolismo de la Edad de Piedra Media]] no constituyen una escritura descifrada. El archivo Bleek-Lloyd conserva relatos ǀxam registrados en el siglo XIX y permite investigar transmisiones orales de alcance situado; véase [[san|Tradiciones san]]. En [[egipto|Religión del antiguo Egipto]], los Textos de las Pirámides, los Textos de los Sarcófagos y los repertorios funerarios de la Salida al Día pertenecen a distintas épocas, soportes y condiciones de acceso, sin formar un canon común invariable. [895, 896]
 
+### Inscripciones, testimonios orales y autoridad religiosa regional
+
+En [[bereber|Religión bereber antigua]], textos votivos líbicos, púnicos, griegos y latinos documentan cargos y dedicatorias, pero no un canon común. [[afr-oeste|Religiones tradicionales de África occidental]] describe el repertorio de Ifá, los relatos de linaje y los registros ajami. [[cusita|Religiones cusitas]] y [[nilo|Religiones nilóticas]] distinguen oraciones, memoria generacional, instituciones de aprendizaje y testimonios etnográficos de la tradición escrita islámica y cristiana en sus respectivos ámbitos. [897, 898, 899]
+
 ## Fuentes
 
 - UNESCO. [Tradition of Vedic chanting](https://ich.unesco.org/en/RL/vedic-chanting-00062).
@@ -3047,3 +3052,6 @@ Los grabados de [[afr-msa|Simbolismo de la Edad de Piedra Media]] no constituyen
 894. [Boston University, African Ajami Library](https://www.bu.edu/africa/forstudents/alp/lang-teaching-resources/african-ajami-library-aal/).
 895. [University of Cape Town, The Digital Bleek and Lloyd collection](https://humanities.uct.ac.za/cca/collections/digital-bleek-and-lloyd).
 896. [University College London, Digital Egypt: textos religiosos](https://www.ucl.ac.uk/museums-static/digitalegypt/literature/religious/index.html).
+897. [UNESCO, Dougga / Thugga](https://whc.unesco.org/en/list/794/).
+898. [UNESCO, Ifá Divination System](https://ich.unesco.org/en/RL/ifa-divination-system-00146).
+899. [Boston University, African Ajami Library](https://www.bu.edu/africa/forstudents/alp/lang-teaching-resources/african-ajami-library-aal/).

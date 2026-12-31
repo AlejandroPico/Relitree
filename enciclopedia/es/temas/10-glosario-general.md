@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 14964
+palabras: 15031
 fuentes:
   - "https://fid4sa-repository.ub.uni-heidelberg.de/110/1/VedicCanon_1997.pdf"
   - "https://vedicheritage.gov.in/introduction/"
@@ -947,6 +947,12 @@ fuentes:
   - "https://ich.unesco.org/en/RL/ifa-divination-system-00146"
   - "https://www.simonandschuster.com/books/Healing-Makes-Our-Hearts-Happy/Richard-Katz/9780892815579"
   - "https://www.cambridge.org/core/books/abs/religion-and-ritual-in-ancient-egypt/priests/74687E21603787DE44CEEF7617330DCB"
+  - "https://sk.sagepub.com/ency/edvol/embed/africanreligion/chpt/abosom"
+  - "https://ich.unesco.org/es/RL/xooy-ritual-adivinatorio-del-pueblo-serer-de-senegal-00878"
+  - "https://e-revistas.uc3m.es/index.php/REVHISTO/es/article/download/6549/5110"
+  - "https://ich.unesco.org/en/RL/gadaa-system-01164"
+  - "https://www.persee.fr/doc/ethio_0066-2127_2016_num_31_1_1628"
+  - "https://www.journals.uchicago.edu/doi/10.14318/hau1.1.016"
 ---
 
 # Glosario general
@@ -2245,6 +2251,10 @@ Una recensión es una forma textual identificable dentro de la transmisión de u
 
 **MSA (Middle Stone Age):** categoría arqueológica africana de cronología regional variable; [[afr-msa|Simbolismo de la Edad de Piedra Media]]. **Nǀom:** potencia de curación según determinadas tradiciones juǀ’hoansi; **kia:** estado de transformación asociado a ciertas experiencias de curación; [[san|Tradiciones san]]. **Maat:** en Egipto, orden justo y verdadero del mundo, también personificado como divinidad; **wab:** categoría sacerdotal vinculada a la pureza ritual; [[egipto|Religión del antiguo Egipto]]. Los términos indígenas y egipcios deben conservar su ámbito cultural, sin convertirlos en sinónimos universales. [993, 994]
 
+### Vocabulario de África occidental, Magreb y África oriental
+
+**Abosom:** divinidades de tradiciones akan; **saltigué:** especialista participante en el Xooy serer; [[afr-oeste|Religiones tradicionales de África occidental]]. **Dii Mauri:** denominación colectiva latina de potestades locales documentadas en África romana; [[bereber|Religión bereber antigua]]. **Gada:** sistema sociopolítico oromo con responsabilidades generacionales; **waka:** figuras memoriales konso; [[cusita|Religiones cusitas]]. **Reth:** título de rey shilluk; **oloiboni:** especialista documentado en el ámbito maa; [[nilo|Religiones nilóticas]]. Los términos conservan distinto alcance histórico y social. [995, 996, 997, 998, 999, 1000]
+
 ## Fuentes
 
 - Relitree. [Guía para agentes y colaboradores](https://github.com/AlejandroPico/Relitree/blob/main/agentes.md).
@@ -3376,3 +3386,9 @@ Una recensión es una forma textual identificable dentro de la transmisión de u
 992. [Boston University, African Ajami Library](https://www.bu.edu/africa/forstudents/alp/lang-teaching-resources/african-ajami-library-aal/).
 993. [Richard Katz, Megan Biesele y Verna St. Denis, Healing Makes Our Hearts Happy: Spirituality and Cultural Transformation among the Kalahari Ju/'hoansi](https://www.simonandschuster.com/books/Healing-Makes-Our-Hearts-Happy/Richard-Katz/9780892815579).
 994. [Emily Teeter, Religion and Ritual in Ancient Egypt: Priests, Cambridge University Press](https://www.cambridge.org/core/books/abs/religion-and-ritual-in-ancient-egypt/priests/74687E21603787DE44CEEF7617330DCB).
+995. [SAGE Encyclopedia of African Religion, Abosom](https://sk.sagepub.com/ency/edvol/embed/africanreligion/chpt/abosom).
+996. [UNESCO, Xooy: ritual adivinatorio del pueblo serer](https://ich.unesco.org/es/RL/xooy-ritual-adivinatorio-del-pueblo-serer-de-senegal-00878).
+997. [Les religions locales en Afrique du Nord romaine à la veille du Moyen Âge, Revista de Historiografía](https://e-revistas.uc3m.es/index.php/REVHISTO/es/article/download/6549/5110).
+998. [UNESCO, Gada system, an indigenous democratic socio-political system of the Oromo](https://ich.unesco.org/en/RL/gadaa-system-01164).
+999. [The Memory of Heroes: the Konso Experience](https://www.persee.fr/doc/ethio_0066-2127_2016_num_31_1_1628).
+1000. [The divine kingship of the Shilluk of the Nilotic Sudan, HAU](https://www.journals.uchicago.edu/doi/10.14318/hau1.1.016).

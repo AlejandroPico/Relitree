@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 15039
+palabras: 15120
 fuentes:
   - "https://academic.oup.com/book/50014/chapter-abstract/422709244"
   - "https://gretil.sub.uni-goettingen.de/gretil.htm"
@@ -791,6 +791,10 @@ fuentes:
   - "https://whc.unesco.org/en/list/1231/"
   - "https://www.sahumanities.org/index.php/sah/article/view/453"
   - "https://www.metmuseum.org/de/essays/egyptian-amulets"
+  - "https://www.sfomuseum.org/exhibitions/liberian-helmet-masks-sande-and-poro-societies-collections-phoebe-hearst-museum"
+  - "https://www.cambridge.org/core/journals/libyan-studies/article/beyond-culturehistorical-models-reframing-religious-change-in-secondthird-century-ad-north-africa/742042579D4B62585CDBA7CA8222B322"
+  - "https://www.persee.fr/doc/ethio_0066-2127_2016_num_31_1_1628"
+  - "https://www.cambridge.org/core/books/abs/sudans-blood-memory/priests-politics-and-land/4C67BE0BB0383F100CDE2329EE0E3156"
 ---
 
 # Simbología religiosa comparada
@@ -1931,6 +1935,10 @@ La iconografía grecorromana de la Madre combina frecuentemente trono, leones, t
 
 En [[origen|Primeros comportamientos simbólicos]] y [[afr-msa|Simbolismo de la Edad de Piedra Media]], el significado de los patrones prehistóricos no se conoce de manera directa. El eland en [[san|Tradiciones san]] aparece en relatos, ceremonias y motivos rupestres cuya interpretación cambia según la comunidad y el contexto. En [[egipto|Religión del antiguo Egipto]], los signos ankh (vida) y wedjat (ojo restaurado y protección) están documentados mediante textos, objetos y representaciones; no son equivalentes a motivos geométricos prehistóricos. [833, 834]
 
+### Máscaras, estelas, memoria y objetos de autoridad
+
+[[afr-oeste|Religiones tradicionales de África occidental]] distingue asiento akan, máscaras kanaga, Kòmò y Sande, y recipientes de Ifá, con su procedencia y uso. [[bereber|Religión bereber antigua]] estudia las estelas de Saturno en el contexto provincial romano y los motivos de arte rupestre sin descifrar. En [[cusita|Religiones cusitas]] los waka konso son objetos de memoria situados; en [[nilo|Religiones nilóticas]], la lanza de pesca vinculada a ciertas autoridades dinka y los ornamentos de clases de edad maa documentan otros vínculos de autoridad e identidad. [835, 836, 837, 838]
+
 ## Fuentes
 
 - The Metropolitan Museum of Art. [The Art of South and Southeast Asia: A Resource for Educators](https://resources.metmuseum.org/resources/metpublications/pdf/The_Art_of_South_and_Southeast_Asia_A_Resource_for_Educators.pdf). Apartados de iconografía budista.
@@ -2889,3 +2897,7 @@ En [[origen|Primeros comportamientos simbólicos]] y [[afr-msa|Simbolismo de la 
 832. [UNESCO, bosques sagrados de los mijikenda](https://whc.unesco.org/en/list/1231/).
 833. [Rock paintings which may depict live eland being used in San rites, Southern African Humanities](https://www.sahumanities.org/index.php/sah/article/view/453).
 834. [Metropolitan Museum of Art, Ancient Egyptian Amulets](https://www.metmuseum.org/de/essays/egyptian-amulets).
+835. [SFO Museum, Liberian Helmet Masks of the Sande and Poro Societies](https://www.sfomuseum.org/exhibitions/liberian-helmet-masks-sande-and-poro-societies-collections-phoebe-hearst-museum).
+836. [Beyond Culture-Historical Models: Reframing Religious Change in Second–Third Century AD North Africa, Libyan Studies](https://www.cambridge.org/core/journals/libyan-studies/article/beyond-culturehistorical-models-reframing-religious-change-in-secondthird-century-ad-north-africa/742042579D4B62585CDBA7CA8222B322).
+837. [The Memory of Heroes: the Konso Experience](https://www.persee.fr/doc/ethio_0066-2127_2016_num_31_1_1628).
+838. [Priests, Politics, and Land, Sudan's Blood Memory](https://www.cambridge.org/core/books/abs/sudans-blood-memory/priests-politics-and-land/4C67BE0BB0383F100CDE2329EE0E3156).

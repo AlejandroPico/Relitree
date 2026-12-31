@@ -32,7 +32,7 @@
  "afr-oeste": {
   "nombre": "Religiones tradicionales de África occidental",
   "alias": [],
-  "resumen": "Sustrato común de la región: un dios supremo distante, divinidades intermediarias, antepasados venerados y adivinación."
+  "resumen": "Tradiciones diversas de Senegambia, el Sahel, el delta del Níger y el golfo de Benín: cultos situados, memoria, santuarios y especialistas. No constituyen una sola religión."
  },
  "aglipayana": {
   "nombre": "Iglesia Filipina Independiente",
@@ -232,7 +232,7 @@
  "bereber": {
   "nombre": "Religión bereber antigua",
   "alias": [],
-  "resumen": "Cultos del norte de África a los astros, las rocas y los muertos, con santuarios funerarios y divinidades compartidas con Egipto y Cartago."
+  "resumen": "Cultos antiguos del Magreb y Sáhara documentados por monumentos, inscripciones y fuentes clásicas; transformaciones locales en contextos púnicos, romanos y tardíos, sin panteón común reconstruible."
  },
  "bhakti": {
   "nombre": "Movimiento bhakti",
@@ -1076,7 +1076,7 @@
  "nilo": {
   "nombre": "Religiones nilóticas",
   "alias": [],
-  "resumen": "Creencias de pueblos pastores como dinka, nuer o masáis, con una divinidad celeste ligada a la lluvia y al ganado."
+  "resumen": "Tradiciones de comunidades de lenguas nilóticas, entre ellas dinka, nuer, shilluk, masái, luo y kalenjin: cultos, autoridades y memorias diferenciados; no una sola religión pastoril."
  },
  "nordica": {
   "nombre": "Religión nórdica",
@@ -2262,7 +2262,7 @@
  "cusita": {
   "nombre": "Religiones cusitas",
   "alias": [],
-  "resumen": "Creencias del Cuerno de África en torno a Waaq, dios del cielo."
+  "resumen": "Tradiciones de comunidades de lenguas cusíticas del Cuerno y África oriental: Waaqa y Gada oromo, instituciones konso, rendille e iraqw entre otras; el parentesco lingüístico no implica una religión única."
  },
  "waaqeffanna": {
   "nombre": "Waaqeffanna",

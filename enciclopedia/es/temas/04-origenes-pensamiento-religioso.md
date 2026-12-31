@@ -1,7 +1,7 @@
 ---
 estado: completo
 fase: E01
-palabras: 7893
+palabras: 7963
 ficha_resumen: {"Objeto": "Evidencias arqueológicas anteriores a los testimonios escritos", "Casos": "África meridional, Asia occidental, meridional, oriental y sudoriental; Europa", "Método": "Contexto, datación e interpretación"}
 fuentes:
   - "https://humanorigins.si.edu/evidence/behavior/burial"
@@ -135,6 +135,9 @@ fuentes:
   - "https://pubmed.ncbi.nlm.nih.gov/29545508/"
   - "https://doi.org/10.1126/sciadv.abi8620"
   - "https://www.nature.com/articles/s41586-021-03457-8"
+  - "https://whc.unesco.org/en/list/179/"
+  - "https://archeologie.culture.gouv.fr/en/laas-geel-african-lascaux"
+  - "https://whc.unesco.org/en/list/1226/"
 ---
 
 # Los orígenes del pensamiento religioso en la prehistoria
@@ -515,6 +518,10 @@ En [[yoruba/fundamentos/ifa-y-la-adivinacion|Ifá y la adivinación]], los objet
 
 [[origen|Primeros comportamientos simbólicos]] documenta el transporte de materias primas y la selección de pigmentos en Olorgesailie, desde hace aproximadamente 320.000 años. [[afr-msa|Simbolismo de la Edad de Piedra Media]] reúne el ocre grabado de Blombos, los adornos de Bizmoune (desde hace unos 142.000 años) y el enterramiento infantil de Panga ya Saidi (hace unos 78.000 años). Las interpretaciones sociales de estas evidencias son más precisas cuando se conserva su contexto; ninguna identifica por sí misma una religión fundadora. [185, 186, 187]
 
+### Paisajes y testimonios arqueológicos del norte y este de África
+
+[[bereber|Religión bereber antigua]] compara el arte rupestre de Tassili y Acacus, las tumbas garamantes y las inscripciones líbicopúnicas, sin atribuirles un credo uniforme. [[cusita|Religiones cusitas]] distingue los testimonios de Laas Geel y las estelas de Tiya de los cultos históricamente identificados. En [[afr-oeste|Religiones tradicionales de África occidental]] los círculos de Senegambia, las terracotas Nok y los hallazgos de Igbo-Ukwu documentan prácticas materiales y monumentos, pero no identifican un mismo panteón. [188, 189, 190]
+
 ## Fuentes
 
 1. Smithsonian Institution, Human Origins Program. [Burial](https://humanorigins.si.edu/evidence/behavior/burial).
@@ -743,3 +750,6 @@ En [[yoruba/fundamentos/ifa-y-la-adivinacion|Ifá y la adivinación]], los objet
 185. [Brooks et al., Long-distance stone transport and pigment use in the earliest Middle Stone Age, Science (2018)](https://pubmed.ncbi.nlm.nih.gov/29545508/).
 186. [Sehasseh et al., Early Middle Stone Age personal ornaments from Bizmoune Cave, Essaouira, Morocco, Science Advances (2021)](https://doi.org/10.1126/sciadv.abi8620).
 187. [Martinón-Torres et al., Earliest known human burial in Africa, Nature (2021)](https://www.nature.com/articles/s41586-021-03457-8).
+188. [UNESCO, Tassili n’Ajjer](https://whc.unesco.org/en/list/179/).
+189. [Ministerio de Cultura de Francia, Laas Geel: the African Lascaux](https://archeologie.culture.gouv.fr/en/laas-geel-african-lascaux).
+190. [UNESCO, Stone Circles of Senegambia](https://whc.unesco.org/en/list/1226/).

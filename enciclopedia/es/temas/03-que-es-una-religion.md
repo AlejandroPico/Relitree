@@ -1,7 +1,7 @@
 ---
 estado: completo
 fase: E01
-palabras: 6341
+palabras: 6411
 ficha_resumen: {"Objeto": "Historia y usos de la categoría de religión", "Enfoques": "Definiciones sustantivas, funcionales e históricas", "Lectura de datos": "Afiliación, práctica y creencias"}
 fuentes:
   - "https://plato.stanford.edu/entries/concept-religion/"
@@ -48,6 +48,9 @@ fuentes:
   - "https://www.pewresearch.org/religion/2010/04/15/traditional-african-religious-beliefs-and-practices-islam-and-christianity-in-sub-saharan-africa/"
   - "https://humanorigins.si.edu/human-characteristics/language-symbols"
   - "https://www.ucl.ac.uk/museums-static/digitalegypt/religion/cultindex.html"
+  - "https://academic.oup.com/reference/62328/reference-article-abstract/553796719"
+  - "https://ich.unesco.org/en/RL/gadaa-system-01164"
+  - "https://pages.uoregon.edu/dlpayne/Nilotic/NiloticFamily.htm"
 ---
 
 # Qué es una religión: definiciones y debates
@@ -294,6 +297,10 @@ En [[egipto/fundamentos/dioses-antiguo-egipto|Dioses del antiguo Egipto]] y [[eg
 
 [[origen|Primeros comportamientos simbólicos]] y [[afr-msa|Simbolismo de la Edad de Piedra Media]] distinguen el uso de objetos, convenciones expresivas y sistemas de creencias, sin identificar automáticamente religión en la prehistoria. [[san|Tradiciones san]] documenta tradiciones diversas mediante testimonios situados; [[egipto|Religión del antiguo Egipto]] reúne cultos con inscripciones, prácticas y autoridades históricamente identificables, sin postular una genealogía doctrinal entre estos casos. [43, 44]
 
+### Ámbitos comparativos y afiliación en África occidental, septentrional y oriental
+
+[[afr-oeste|Religiones tradicionales de África occidental]] agrupa casos regionales, no una sola confesión. [[bereber|Religión bereber antigua]] distingue los testimonios de cultos locales, púnicos, romanos y tardíos. En [[cusita|Religiones cusitas]] y [[nilo|Religiones nilóticas]], las familias de lenguas no determinan la afiliación religiosa ni permiten reconstruir una doctrina ancestral única. Gada es un sistema de organización social, política y religiosa oromo; las monarquías y autoridades rituales del alto Nilo corresponden a otros ámbitos. [45, 46, 47]
+
 ## Fuentes
 
 1. Kevin Schilbrack. [The Concept of Religion](https://plato.stanford.edu/entries/concept-religion/). Stanford Encyclopedia of Philosophy.
@@ -342,3 +349,6 @@ En [[egipto/fundamentos/dioses-antiguo-egipto|Dioses del antiguo Egipto]] y [[eg
 42. [Pew, creencias y prácticas religiosas tradicionales](https://www.pewresearch.org/religion/2010/04/15/traditional-african-religious-beliefs-and-practices-islam-and-christianity-in-sub-saharan-africa/).
 43. [Smithsonian Institution, Human Origins Program: Language & Symbols](https://humanorigins.si.edu/human-characteristics/language-symbols).
 44. [University College London, Digital Egypt: Religion on Belief in Ancient Egypt](https://www.ucl.ac.uk/museums-static/digitalegypt/religion/cultindex.html).
+45. [Wyatt MacGaffey y Mariam Goshadze, African Traditional Religion, Oxford Bibliographies](https://academic.oup.com/reference/62328/reference-article-abstract/553796719).
+46. [UNESCO, Gada system, an indigenous democratic socio-political system of the Oromo](https://ich.unesco.org/en/RL/gadaa-system-01164).
+47. [Universidad de Oregón, Nilotic Family](https://pages.uoregon.edu/dlpayne/Nilotic/NiloticFamily.htm).

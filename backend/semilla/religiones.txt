@@ -17,10 +17,10 @@ anat-neo|Neolítico de Anatolia|opr|-7400|-5500|rit|3|natuf||Poblaciones neolít
 eur-neo|Megalitismo y Neolítico europeo|eur|-5500|-2000|ant|4|anat-neo|eur-paleo|Agricultores llegados de Anatolia que levantaron dólmenes, alineamientos y recintos como Stonehenge, orientados al sol y dedicados a los antepasados.
 malta-templos|Templos megalíticos de Malta|eur|-3600|-2500|rit|1|eur-neo||Santuarios de piedra como Ġgantija y Ħaġar Qim, con estatuas corpulentas y un hipogeo excavado en la roca.
 # --- ÁFRICA ---
-afr-oeste|Religiones tradicionales de África occidental|afr|-3000||ani|4|afr-msa||Sustrato común de la región: un dios supremo distante, divinidades intermediarias, antepasados venerados y adivinación.
+afr-oeste|Religiones tradicionales de África occidental|afr|-3000||ani|4|afr-msa||Tradiciones diversas de Senegambia, el Sahel, el delta del Níger y el golfo de Benín: cultos situados, memoria, santuarios y especialistas. No constituyen una sola religión.
 bantu|Religiones bantúes|afr|-1500||ant|4|afr-oeste||Tradiciones difundidas con la expansión bantú por África central y austral: culto a los antepasados, fuerza vital y especialistas rituales.
-nilo|Religiones nilóticas|afr|-3000||mon|2|afr-msa||Creencias de pueblos pastores como dinka, nuer o masáis, con una divinidad celeste ligada a la lluvia y al ganado.
-bereber|Religión bereber antigua|afr|-3000|700|pol|2|afr-msa|egipto,punica|Cultos del norte de África a los astros, las rocas y los muertos, con santuarios funerarios y divinidades compartidas con Egipto y Cartago.
+nilo|Religiones nilóticas|afr|-3000||mon|2|afr-msa||Tradiciones de comunidades de lenguas nilóticas, entre ellas dinka, nuer, shilluk, masái, luo y kalenjin: cultos, autoridades y memorias diferenciados; no una sola religión pastoril.
+bereber|Religión bereber antigua|afr|-3000|700|pol|2|afr-msa|egipto,punica|Cultos antiguos del Magreb y Sáhara documentados por monumentos, inscripciones y fuentes clásicas; transformaciones locales en contextos púnicos, romanos y tardíos, sin panteón común reconstruible.
 egipto|Religión del antiguo Egipto|afr|-3100|540|pol|5|afr-msa||Cultos del valle del Nilo, realeza sagrada, maat, rituales templarios y funerarios, piedad cotidiana y numerosas deidades. Sus antecedentes prehistóricos no establecen una filiación doctrinal directa con la Edad de Piedra Media.
 atenismo|Atonismo|afr|-1350|-1335|mon|1|egipto||Reforma de Akenatón que impuso el culto exclusivo al disco solar Atón; fue abolida tras su muerte.
 kush|Religión de Kush y Meroe|afr|-1000|350|pol|2|egipto||Culto nubio que adoptó a Amón y creó dioses propios como el león Apedemak.
@@ -447,7 +447,7 @@ hetanismo|Hetanismo|opr|1991||neo|1|armenia-pagana:renacimiento||Movimiento arme
 suomenusko|Suomenusko|eur|1995||neo|1|finesa:renacimiento||Reconstrucción moderna del paganismo finés.
 nova-roma|Cultus deorum moderno|eur|1998||neo|1|romana:renacimiento||Reconstrucción contemporánea de la religión romana.
 # --- África ---
-cusita|Religiones cusitas|afr|-3000||mon|2|afr-msa||Creencias del Cuerno de África en torno a Waaq, dios del cielo.
+cusita|Religiones cusitas|afr|-3000||mon|2|afr-msa||Tradiciones de comunidades de lenguas cusíticas del Cuerno y África oriental: Waaqa y Gada oromo, instituciones konso, rendille e iraqw entre otras; el parentesco lingüístico no implica una religión única.
 waaqeffanna|Waaqeffanna|afr|500||mon|1|cusita||Religión tradicional del pueblo oromo, hoy en renacimiento.
 bori|Bori|afr|1000||cha|1|afr-oeste|sunismo|Culto hausa de posesión por espíritus, vivo junto al islam.
 dinka|Religión dinka|afr|1000||mon|1|nilo||Religión del Nilo Blanco: la divinidad Nhialic y los clanes de maestros del arpón.

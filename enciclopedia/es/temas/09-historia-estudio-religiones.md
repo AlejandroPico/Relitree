@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 15325
+palabras: 15407
 fuentes:
   - "https://fid4sa-repository.ub.uni-heidelberg.de/110/1/VedicCanon_1997.pdf"
   - "https://ich.unesco.org/en/RL/vedic-chanting-00062"
@@ -1000,6 +1000,10 @@ fuentes:
   - "https://www.sciencedirect.com/science/article/pii/S0047248400904354"
   - "https://www.cambridge.org/core/journals/antiquity/article/abs/san-rock-art-evidence-and-argument/37004D2E1FAA63502BD86F03E615065C"
   - "https://smarthistory.org/reframing-art-history/ancient-egyptian-religious-life-and-afterlife"
+  - "https://ehrafworldcultures.yale.edu/cultures/fa16/documents/031"
+  - "https://www.cambridge.org/core/books/abs/religion-and-the-making-of-roman-africa/historicizing-stelae-and-sanctuaries/D1C99A9886D91E6B23AE82DB4A6BB74A"
+  - "https://iris.unipa.it/retrieve/e3ad891e-5bbe-da0e-e053-3705fe0a2b96/1988_Bassi_Current%20Anthropology.pdf"
+  - "https://academic.oup.com/book/47843"
 ---
 
 # Historia del estudio de las religiones
@@ -2151,6 +2155,10 @@ En [[egipto/fundamentos/mitos-egipcios-creacion|Mitos egipcios de la creación]]
 ### Historiografía de los signos, la oralidad y el culto
 
 [[origen|Primeros comportamientos simbólicos]] revisa el modelo de aparición abrupta de modernidad conductual frente al registro africano acumulativo descrito por McBrearty y Brooks. En [[san|Tradiciones san]], los testimonios ǀxam y los estudios etnográficos sobre otros pueblos san son fuentes diferenciadas; el debate entre interpretaciones del arte rupestre requiere identificar motivos y contextos. [[egipto|Religión del antiguo Egipto]] contrasta inscripciones templarias y funerarias con testimonios de la vida diaria, para limitar el sesgo hacia los monumentos de las élites. [1044, 1045, 1046]
+
+### Historiografía de cultos regionales, de la Arqueología a la etnografía
+
+[[afr-oeste|Religiones tradicionales de África occidental]] compara las cosmologías dogon de Griaule y la revisión de campo de Walter van Beek (1991). [[bereber|Religión bereber antigua]] contrasta las noticias de Heródoto y Coripo con la epigrafía y el examen de los santuarios de Matthew M. McCarty. En [[cusita|Religiones cusitas]], el estudio de Bassi (1988) sobre el cómputo borana y el de Mire sobre Aw-Barkhadle tienen ámbitos diferentes. [[nilo|Religiones nilóticas]] contextualiza a Lienhardt y Evans-Pritchard, y la historia de la profecía nuer de Douglas Johnson. [1047, 1048, 1049, 1050]
 
 ## Fuentes
 
@@ -3340,3 +3348,7 @@ En [[egipto/fundamentos/mitos-egipcios-creacion|Mitos egipcios de la creación]]
 1044. [McBrearty y Brooks, The revolution that wasn't: a new interpretation of the origin of modern human behavior, Journal of Human Evolution (2000)](https://www.sciencedirect.com/science/article/pii/S0047248400904354).
 1045. [Lewis-Williams y Pearce, San rock art: evidence and argument, Antiquity (2015)](https://www.cambridge.org/core/journals/antiquity/article/abs/san-rock-art-evidence-and-argument/37004D2E1FAA63502BD86F03E615065C).
 1046. [Smarthistory, Ancient Egyptian religious life and afterlife](https://smarthistory.org/reframing-art-history/ancient-egyptian-religious-life-and-afterlife).
+1047. [Walter E. A. van Beek, Dogon Restudied: A Field Evaluation of the Work of Marcel Griaule (1991), eHRAF](https://ehrafworldcultures.yale.edu/cultures/fa16/documents/031).
+1048. [Matthew M. McCarty, Religion and the Making of Roman Africa: Historicizing Stelae and Sanctuaries](https://www.cambridge.org/core/books/abs/religion-and-the-making-of-roman-africa/historicizing-stelae-and-sanctuaries/D1C99A9886D91E6B23AE82DB4A6BB74A).
+1049. [Marco Bassi, On the Borana Calendrical System: A Preliminary Field Report, Current Anthropology (1988)](https://iris.unipa.it/retrieve/e3ad891e-5bbe-da0e-e053-3705fe0a2b96/1988_Bassi_Current%20Anthropology.pdf).
+1050. [Douglas H. Johnson, Nuer Prophets: A History of Prophecy from the Upper Nile in the Nineteenth and Twentieth Centuries](https://academic.oup.com/book/47843).
