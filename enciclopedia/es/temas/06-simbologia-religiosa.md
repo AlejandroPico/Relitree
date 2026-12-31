@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 14836
+palabras: 14906
 fuentes:
   - "https://academic.oup.com/book/50014/chapter-abstract/422709244"
   - "https://gretil.sub.uni-goettingen.de/gretil.htm"
@@ -785,6 +785,8 @@ fuentes:
   - "https://www.metmuseum.org/art/collection/search/327048"
   - "https://www.metmuseum.org/art/collection/search/327399"
   - "https://colosseo.it/en/opere/the-statue-of-the-magna-mater/"
+  - "https://www.ucl.ac.uk/museums-static/digitalegypt/religion/deitiesindex.html"
+  - "https://www.metmuseum.org/art/collection/search/844646"
 ---
 
 # Simbología religiosa comparada
@@ -1913,6 +1915,10 @@ Los toros, ciervos, tocados cornudos y seres híbridos aparecen en las convencio
 
 La iconografía grecorromana de la Madre combina frecuentemente trono, leones, tocado alto o mural y tambor de marco. La atribución de una pieza exige examinar el conjunto, pues esos motivos no son exclusivos de Cibeles. [828]
 
+### La imagen cultual y su identificación: Egipto y pueblos yorubas
+
+[[egipto/fundamentos/dioses-antiguo-egipto|Dioses del antiguo Egipto]] distingue asociaciones, formas híbridas y signos diversos; una figura de cabeza animal no identifica inequívocamente una deidad sin contexto. En [[yoruba/fundamentos/orishas|Los orishas]], el bastón de Òrìṣà Oko, la efigie de Òsanyìn o el doble filo de Ṣàngó hacen visible una relación con la divinidad y sus custodios. Un tocado de Gelede pertenece a otra práctica comunitaria y no debe presentarse como retrato de un orisha individual. [829, 830]
+
 ## Fuentes
 
 - The Metropolitan Museum of Art. [The Art of South and Southeast Asia: A Resource for Educators](https://resources.metmuseum.org/resources/metpublications/pdf/The_Art_of_South_and_Southeast_Asia_A_Resource_for_Educators.pdf). Apartados de iconografía budista.
@@ -2865,3 +2871,5 @@ La iconografía grecorromana de la Madre combina frecuentemente trono, leones, t
 826. [Metropolitan Museum of Art, kudurru fragment with a mušḫuššu](https://www.metmuseum.org/art/collection/search/327048).
 827. [Metropolitan Museum of Art, vaso hitita en forma de ciervo](https://www.metmuseum.org/art/collection/search/327399).
 828. [Parco archeologico del Colosseo, The statue of the Magna Mater](https://colosseo.it/en/opere/the-statue-of-the-magna-mater/).
+829. [Digital Egypt, nombres divinos](https://www.ucl.ac.uk/museums-static/digitalegypt/religion/deitiesindex.html).
+830. [Metropolitan Museum, bastón de Òrìṣà Oko](https://www.metmuseum.org/art/collection/search/844646).

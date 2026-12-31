@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 15114
+palabras: 15189
 fuentes:
   - "https://fid4sa-repository.ub.uni-heidelberg.de/110/1/VedicCanon_1997.pdf"
   - "https://ich.unesco.org/en/RL/vedic-chanting-00062"
@@ -993,6 +993,8 @@ fuentes:
   - "https://oracc.museum.upenn.edu/adsd/adart1/corpus"
   - "https://hethport.net/txhet_kultinv/projekt.php"
   - "https://electronicsandbooks.com/edt/manual/Magazine/P/Phoenix%20CA/1996/McLynn%20-%201996%20-%20The%20Fourth-Century%20taurobolium.pdf"
+  - "https://www.ucl.ac.uk/museums-static/digitalegypt/religion/deitiescreation.html"
+  - "https://nigeriareposit.nln.gov.ng/items/f0b1fddb-f460-43f4-a9b5-e968d6b4449d"
 ---
 
 # Historia del estudio de las religiones
@@ -2132,6 +2134,10 @@ Los inventarios de culto permiten saber qué imágenes, ofrendas, recintos y fie
 ### La historiografía del taurobolio
 
 La inscripción de un altar taurobólico y la narración polémica tardía de Prudencio son testimonios de naturaleza distinta. Las formas del rito y sus significados deben periodizarse; no puede usarse una descripción tardía para reconstruir todos los sacrificios anteriores. [1039]
+
+### Documentación antigua frente a estudio colonial y etnográfico
+
+En [[egipto/fundamentos/mitos-egipcios-creacion|Mitos egipcios de la creación]] y [[egipto/fundamentos/muerte-y-mas-alla|La muerte y el más allá en Egipto]], el orden de datación del testimonio permite distinguir las formulaciones teológicas del Reino Antiguo y las reinterpretaciones posteriores. En [[yoruba/fundamentos/orishas|Los orishas]] se leen críticamente las observaciones de Ellis de 1894 y los inventarios de Ifẹ̀, junto a estudios modernos y testimonios patrimoniales. Se rechazan las traducciones demonizantes de Èṣù y las equiparaciones entre tradiciones sin examen de sus contextos históricos. [1040, 1041]
 
 ## Fuentes
 
@@ -3314,3 +3320,5 @@ La inscripción de un altar taurobólico y la narración polémica tardía de Pr
 1037. [ORACC, Astronomical Diaries Digital, corpus](https://oracc.museum.upenn.edu/adsd/adart1/corpus).
 1038. [Hethitologie Portal Mainz, proyecto de inventarios de culto](https://hethport.net/txhet_kultinv/projekt.php).
 1039. [Neil McLynn, The Fourth-Century Taurobolium](https://electronicsandbooks.com/edt/manual/Magazine/P/Phoenix%20CA/1996/McLynn%20-%201996%20-%20The%20Fourth-Century%20taurobolium.pdf).
+1040. [Digital Egypt, dioses y creación](https://www.ucl.ac.uk/museums-static/digitalegypt/religion/deitiescreation.html).
+1041. [A. B. Ellis, catálogo de la Biblioteca Nacional de Nigeria](https://nigeriareposit.nln.gov.ng/items/f0b1fddb-f460-43f4-a9b5-e968d6b4449d).

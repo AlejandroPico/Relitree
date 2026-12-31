@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 14740
+palabras: 14818
 fuentes:
   - "https://fid4sa-repository.ub.uni-heidelberg.de/110/1/VedicCanon_1997.pdf"
   - "https://vedicheritage.gov.in/introduction/"
@@ -943,6 +943,8 @@ fuentes:
   - "https://oracc.museum.upenn.edu/amgg/listofdeities/marduk/"
   - "https://hethport.net/CTH/index.php?l=%C5%A1alli%C5%A1+wa%C5%A1tai%C5%A1&lang=EN"
   - "https://www.ostia-antica.org/dict/topics/cybele/intro.pdf"
+  - "https://www.ucl.ac.uk/museums-static/digitalegypt/religion/deitiescreation.html"
+  - "https://ich.unesco.org/en/RL/ifa-divination-system-00146"
 ---
 
 # Glosario general
@@ -2229,6 +2231,10 @@ Una recensión es una forma textual identificable dentro de la transmisión de u
 
 **Matar:** nombre frigio de la Madre. **Magna Mater:** título latino del culto incorporado a Roma. **Dendrophori:** asociación vinculada al transporte ceremonial de árboles. **Taurobolio:** rito asociado en inscripciones romanas a la Madre, con formas y significados variables. [988]
 
+### Vocabulario egipcio y yoruba
+
+**Nun:** las aguas primordiales en formulaciones cosmogónicas egipcias. **Ogdóada:** conjunto de ocho potencias primordiales en la tradición hermopolitana; [[egipto/fundamentos/mitos-egipcios-creacion|Mitos egipcios de la creación]]. **Duat:** ámbito del más allá, de tránsito y regeneración; **akh:** modo de existencia eficaz de un difunto transfigurado; [[egipto/fundamentos/muerte-y-mas-alla|La muerte y el más allá en Egipto]]. **Òrìṣà:** potencia divina venerada en tradiciones yorubas. **Àṣẹ:** eficacia y realización sagrada. **Orí:** cabeza y dimensión personal del destino. **Odù:** signo y sección del corpus de Ifá; [[yoruba/fundamentos/orishas|Los orishas]]. [989, 990]
+
 ## Fuentes
 
 - Relitree. [Guía para agentes y colaboradores](https://github.com/AlejandroPico/Relitree/blob/main/agentes.md).
@@ -3354,3 +3360,5 @@ Una recensión es una forma textual identificable dentro de la transmisión de u
 986. [ORACC, Marduk (god)](https://oracc.museum.upenn.edu/amgg/listofdeities/marduk/).
 987. [Hethitologie Portal Mainz, catálogo del ritual funerario](https://hethport.net/CTH/index.php?l=%C5%A1alli%C5%A1+wa%C5%A1tai%C5%A1&lang=EN).
 988. [Alison Cooley, estudio epigráfico sobre la Magna Mater en Ostia](https://www.ostia-antica.org/dict/topics/cybele/intro.pdf).
+989. [Digital Egypt, creación](https://www.ucl.ac.uk/museums-static/digitalegypt/religion/deitiescreation.html).
+990. [UNESCO, Ifá](https://ich.unesco.org/en/RL/ifa-divination-system-00146).

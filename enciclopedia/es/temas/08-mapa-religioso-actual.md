@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 14529
+palabras: 14607
 fuentes:
   - "https://www.pewresearch.org/religion/2025/06/09/hindu-population-change/"
   - "https://pluralism.org/hinduism"
@@ -765,6 +765,8 @@ fuentes:
   - "https://www.iranicaonline.org/articles/cyrus-iv/"
   - "https://www.metmuseum.org/es/essays/the-hittites"
   - "https://patrimonioypaisaje.madrid.es/portales/monumenta/es/Monumentos-y-Edificios-Singulares/Monumentos/Fuente-de-Cibeles/?vgnextchannel=8fac3cb702aa4510VgnVCM1000008a4a900aRCRD&vgnextfmt=default&vgnextoid=8658091d1b9c4510091d1b9c45102e085a0aRCRD"
+  - "https://ich.unesco.org/en/RL/ifa-divination-system-00146"
+  - "https://whc.unesco.org/en/list/1118/"
 ---
 
 # Mapa religioso actual: demografía y tendencias
@@ -1865,6 +1867,10 @@ La desaparición de las instituciones imperiales al comienzo del siglo XII a. C.
 
 Los restos de santuarios, altares y monedas de Cibeles testimonian su difusión histórica, no un número de miembros contemporáneos. Las interpretaciones neopaganas y los monumentos cívicos modernos, como la fuente madrileña, se distinguen de la continuidad institucional antigua. [804]
 
+### Precauciones sobre cifras de pertenencia religiosa
+
+La religión faraónica no cuenta con un censo actual de practicantes; [[egipto/fundamentos/dioses-antiguo-egipto|Dioses del antiguo Egipto]] y [[egipto/fundamentos/muerte-y-mas-alla|La muerte y el más allá en Egipto]] describen tradiciones antiguas y su evidencia histórica. Para [[yoruba/fundamentos/orishas|Los orishas]], la identidad étnica yoruba, el reconocimiento patrimonial de una práctica y la afiliación religiosa de una persona son variables distintas. No se asigna una cifra mundial de fieles basándose en el número de orishas, lugares reconocidos por la UNESCO o población de lengua yoruba. [805, 806]
+
 ## Fuentes
 
 - Conrad Hackett y colaboradores. [How the Global Religious Landscape Changed From 2010 to 2020](https://www.pewresearch.org/religion/2025/06/09/how-the-global-religious-landscape-changed-from-2010-to-2020/). Pew Research Center, 2025.
@@ -2771,3 +2777,5 @@ Los restos de santuarios, altares y monedas de Cibeles testimonian su difusión 
 802. [Encyclopaedia Iranica, Cyrus IV. The Cyrus Cylinder](https://www.iranicaonline.org/articles/cyrus-iv/).
 803. [Metropolitan Museum of Art, Los hititas](https://www.metmuseum.org/es/essays/the-hittites).
 804. [Ayuntamiento de Madrid, Fuente de Cibeles](https://patrimonioypaisaje.madrid.es/portales/monumenta/es/Monumentos-y-Edificios-Singulares/Monumentos/Fuente-de-Cibeles/?vgnextchannel=8fac3cb702aa4510VgnVCM1000008a4a900aRCRD&vgnextfmt=default&vgnextoid=8658091d1b9c4510091d1b9c45102e085a0aRCRD).
+805. [UNESCO, sistema de adivinación de Ifá](https://ich.unesco.org/en/RL/ifa-divination-system-00146).
+806. [UNESCO, bosque sagrado de Òṣun-Òṣogbo](https://whc.unesco.org/en/list/1118/).

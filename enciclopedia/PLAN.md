@@ -1243,10 +1243,12 @@ Las primeras entregas cubren los movimientos judíos modernos. Los Saduceos se s
 
 ## Fase E56 · África · Fundamentos
 
-- Dioses del antiguo Egipto
-- Mitos egipcios de la creación
-- La muerte y el más allá en Egipto
-- Los orishas
+**Entregas 56.1–56.4.** Relitree 1.8.193. E56.1–E56.4: 24147 palabras de cuerpo, 67 figuras documentales acreditadas y verificadas (fotografías y reproducciones identificadas), 4 esquemas originales y 179 referencias numeradas acumuladas. Dioses del antiguo Egipto: 6166 palabras de cuerpo, 18 figuras documentales, 1 esquema y 41 referencias; Mitos egipcios de la creación: 5110 palabras de cuerpo, 14 figuras documentales, 1 esquema y 35 referencias; La muerte y el más allá en Egipto: 5067 palabras de cuerpo, 17 figuras documentales, 1 esquema y 43 referencias; Los orishas: 7804 palabras de cuerpo, 18 figuras documentales, 1 esquema y 60 referencias. La primera ficha reúne 105 perfiles y formas egipcias; la cuarta 103 entradas de orishas, manifestaciones, cultos locales y memoria, sin confundirlas con 103 divinidades independientes. Se distinguen tradiciones egipcias, fuentes funerarias, cultos fluviales y urbanos yorubas y recepciones atlánticas. Actualización acumulativa de E01 (03–10) y enlaces a Fundamentos en fichas matrices, que permanecen pendientes de E57.4 y E58.1. No se cambian datos del árbol ni se extrapolan cifras demográficas. E56: 4/8 estudios. Siguiente: Ifá y la adivinación (E56.5).
+
+- [x] [Dioses del antiguo Egipto](es/religiones/egipto/fundamentos/dioses-antiguo-egipto.md) — 6166 palabras de cuerpo, 18 figuras documentales, 1 esquema y 41 fuentes.
+- [x] [Mitos egipcios de la creación](es/religiones/egipto/fundamentos/mitos-egipcios-creacion.md) — 5110 palabras de cuerpo, 14 figuras documentales, 1 esquema y 35 fuentes.
+- [x] [La muerte y el más allá en Egipto](es/religiones/egipto/fundamentos/muerte-y-mas-alla.md) — 5067 palabras de cuerpo, 17 figuras documentales, 1 esquema y 43 fuentes.
+- [x] [Los orishas](es/religiones/yoruba/fundamentos/orishas.md) — 7804 palabras de cuerpo, 18 figuras documentales, 1 esquema y 60 fuentes.
 - Ifá y la adivinación
 - Religiones africanas: conceptos comunes
 - Tráfico de esclavos y religiones de la diáspora

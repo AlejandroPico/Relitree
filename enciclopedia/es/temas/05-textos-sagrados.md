@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 15493
+palabras: 15574
 fuentes:
   - "https://obnb.uk/p16707532-the-rigveda-the-earliest-religious-poetry-of-india"
   - "https://fid4sa-repository.ub.uni-heidelberg.de/110/1/VedicCanon_1997.pdf"
@@ -846,6 +846,8 @@ fuentes:
   - "https://www.ebl.lmu.de/corpus/L/1/2/SB/I"
   - "https://hethport.net/CTH/index.php?l=Mythologie&lang=EN"
   - "https://beta.perseus.tufts.edu/urn%3Acts%3AGreekLit%3Atlg0525.tlg001.perseus-eng2/section%3A7.17.10/"
+  - "https://www.ucl.ac.uk/museums-static/digitalegypt/literature/religious/pyramid.html"
+  - "https://ich.unesco.org/en/RL/ifa-divination-system-00146"
 ---
 
 # Textos sagrados del mundo comparados
@@ -2008,6 +2010,10 @@ El relato de Telipinu y las variantes de Illuyanka, así como las composiciones 
 
 Pausanias, Catulo, Ovidio, Arnobio y Juliano transmiten versiones y elaboraciones distintas de los relatos de Atis y la Madre. La datación y el género de cada obra son necesarios para no ensamblarlas como una escritura canónica. [890]
 
+### Textos religiosos, soportes materiales y transmisión oral
+
+En [[egipto/fundamentos/muerte-y-mas-alla|La muerte y el más allá en Egipto]], el repertorio de los Textos de las Pirámides, Textos de los Ataúdes y Libro de la Salida al Día se estudia como un conjunto histórico de tradiciones, no como volúmenes sucesivos de una biblia canónica. En [[yoruba/fundamentos/orishas|Los orishas]], el Ifá comprende un corpus de 256 odù, poemas y relatos interpretados por especialistas; la transmisión a través de la memoria y formación ritual es esencial y no se reduce a una edición impresa. [891, 892]
+
 ## Fuentes
 
 - UNESCO. [Tradition of Vedic chanting](https://ich.unesco.org/en/RL/vedic-chanting-00062).
@@ -3025,3 +3031,5 @@ Pausanias, Catulo, Ovidio, Arnobio y Juliano transmiten versiones y elaboracione
 888. [Electronic Babylonian Library, Poem of Creation](https://www.ebl.lmu.de/corpus/L/1/2/SB/I).
 889. [Hethitologie Portal Mainz, catálogo de mitos](https://hethport.net/CTH/index.php?l=Mythologie&lang=EN).
 890. [Pausanias, Descripción de Grecia 7.17.10](https://beta.perseus.tufts.edu/urn%3Acts%3AGreekLit%3Atlg0525.tlg001.perseus-eng2/section%3A7.17.10/).
+891. [Digital Egypt, Textos de las Pirámides](https://www.ucl.ac.uk/museums-static/digitalegypt/literature/religious/pyramid.html).
+892. [UNESCO, Ifá](https://ich.unesco.org/en/RL/ifa-divination-system-00146).

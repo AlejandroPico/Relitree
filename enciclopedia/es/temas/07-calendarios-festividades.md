@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 14158
+palabras: 14227
 fuentes:
   - "https://books.google.com/books?vid=ISBN0521438780"
   - "https://academic.oup.com/book/36659"
@@ -685,6 +685,8 @@ fuentes:
   - "https://www.degruyterbrill.com/document/doi/10.1515/9783110798432-040/html"
   - "https://hethport.net/HFR/bascorp_intro.php?lang=EN"
   - "https://www.ostia-antica.org/fulltext/fishwick/fishwick-1966.pdf"
+  - "https://whc.unesco.org/en/list/1118/"
+  - "https://ich.unesco.org/en/RL/sango-festival-oyo-01974"
 ---
 
 # Calendarios y festividades del mundo
@@ -1815,6 +1817,10 @@ Las celebraciones AN.TAḪ.ŠUM y nuntarriyašḫa incluían obligaciones y reco
 
 Las Megalensia romanas se celebraban en abril. Canna intrat, Arbor intrat, Hilaria y Lavatio pertenecen a la documentación del ciclo de marzo en época imperial tardía: no cabe extrapolar automáticamente las fechas a la Frigia de la Edad del Hierro. [729]
 
+### Renovación cósmica, festividades locales y patrimonio vivo
+
+Los calendarios de fiestas del Egipto antiguo incluían ciclos solares, procesiones y rituales de regeneración que cambiaban según época y santuario; véase [[egipto/fundamentos/mitos-egipcios-creacion|Mitos egipcios de la creación]]. En el mundo yoruba, el festival de Òṣun-Òṣogbo y la conmemoración de Ṣàngó en Oyo se inscriben en calendarios locales, con relevancia especial de agosto, y no fijan una fecha de observancia para todos los devotos de la diáspora; véase [[yoruba/fundamentos/orishas|Los orishas]]. [730, 731]
+
 ## Fuentes
 
 - U.S. Naval Observatory. [Introduction to Calendars](https://aa.usno.navy.mil/faq/calendars).
@@ -2651,3 +2657,5 @@ Las Megalensia romanas se celebraban en abril. Canna intrat, Arbor intrat, Hilar
 727. [Urban Religion in First Millennium BCE Babylonia](https://www.degruyterbrill.com/document/doi/10.1515/9783110798432-040/html).
 728. [Corpus of Hittite Festival Rituals](https://hethport.net/HFR/bascorp_intro.php?lang=EN).
 729. [Duncan Fishwick, The Cannophori and the March Festival of Magna Mater](https://www.ostia-antica.org/fulltext/fishwick/fishwick-1966.pdf).
+730. [UNESCO, bosque sagrado de Òṣun-Òṣogbo](https://whc.unesco.org/en/list/1118/).
+731. [UNESCO, Sango Festival Oyo](https://ich.unesco.org/en/RL/sango-festival-oyo-01974).

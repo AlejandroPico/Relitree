@@ -1,7 +1,7 @@
 ---
 estado: completo
 fase: E01
-palabras: 6152
+palabras: 6234
 ficha_resumen: {"Objeto": "Historia y usos de la categoría de religión", "Enfoques": "Definiciones sustantivas, funcionales e históricas", "Lectura de datos": "Afiliación, práctica y creencias"}
 fuentes:
   - "https://plato.stanford.edu/entries/concept-religion/"
@@ -43,6 +43,8 @@ fuentes:
   - "https://oracc.museum.upenn.edu/amgg/listofdeities/marduk/"
   - "https://www.jstor.org/stable/jj.25577269"
   - "https://www.ucpress.edu/books/in-search-of-god-the-mother/hardcover"
+  - "https://www.ucl.ac.uk/museums-static/digitalegypt/religion/deitiesindex.html"
+  - "https://www.cambridge.org/core/books/abs/an-ethos-of-transdisciplinarity/significance-of-orisa/8B53A1F90469C3E8B8ADE6E2C85A1A20"
 ---
 
 # Qué es una religión: definiciones y debates
@@ -277,6 +279,10 @@ La [[hitita|religión hitita]] articuló numerosos cultos locales y repertorios 
 
 El [[cibeles|culto de Cibeles]] constituye una trayectoria de recepción y reelaboración entre Frigia, el ámbito griego y Roma. Los títulos de la Madre y sus cultos locales no forman una confesión exclusiva ni una institución inmutable. [39]
 
+### Pluralidad de las potencias sagradas: Egipto y el mundo yoruba
+
+En [[egipto/fundamentos/dioses-antiguo-egipto|Dioses del antiguo Egipto]] y [[egipto/fundamentos/mitos-egipcios-creacion|Mitos egipcios de la creación]] se muestra que una religión puede reunir nombres, imágenes, genealogías y discursos sobre lo divino sin un credo único. En [[yoruba/fundamentos/orishas|Los orishas]], los linajes yorubas y sus tradiciones atlánticas construyen un repertorio de cultos que se amplía o reorganiza según el lugar; 201 o 401 nombres expresa multiplicidad, no un censo. Conviene distinguir las divinidades, sus títulos y las manifestaciones locales, además de los ancestros o potencias vinculadas a la persona. [40, 41]
+
 ## Fuentes
 
 1. Kevin Schilbrack. [The Concept of Religion](https://plato.stanford.edu/entries/concept-religion/). Stanford Encyclopedia of Philosophy.
@@ -320,3 +326,5 @@ El [[cibeles|culto de Cibeles]] constituye una trayectoria de recepción y reela
 37. [ORACC, Marduk (god)](https://oracc.museum.upenn.edu/amgg/listofdeities/marduk/).
 38. [Gary Beckman, Hittite Diplomatic Texts](https://www.jstor.org/stable/jj.25577269).
 39. [Lynn E. Roller, In Search of God the Mother](https://www.ucpress.edu/books/in-search-of-god-the-mother/hardcover).
+40. [UCL, Digital Egypt: nombres divinos](https://www.ucl.ac.uk/museums-static/digitalegypt/religion/deitiesindex.html).
+41. [Sanya Osha, The Significance of Orisa](https://www.cambridge.org/core/books/abs/an-ethos-of-transdisciplinarity/significance-of-orisa/8B53A1F90469C3E8B8ADE6E2C85A1A20).
