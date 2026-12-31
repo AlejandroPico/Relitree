@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 14831
+palabras: 14873
 fuentes:
   - "https://www.pewresearch.org/religion/2025/06/09/hindu-population-change/"
   - "https://pluralism.org/hinduism"
@@ -1889,6 +1889,10 @@ En [[tema:cristianismo-islam-africa|Cristianismo e islam en África]], las estim
 
 [[afr-oeste|Religiones tradicionales de África occidental]], [[cusita|Religiones cusitas]] y [[nilo|Religiones nilóticas]] son agrupaciones comparativas que no tienen un total de afiliación verificable. Se distinguen las cifras de quienes hablan lenguas cusíticas o nilóticas de su pertenencia confesional, las preguntas de práctica religiosa de Pew (2010) y sus estimaciones de afiliación para 2020 publicadas en 2025. En [[bereber|Religión bereber antigua]] la distribución de inscripciones o santuarios no equivale a un censo de fieles antiguos; tampoco se pueden trasladar a los cultos históricos cifras de identidad amazig contemporánea. [811, 812, 813]
 
+### No confundir número de hablantes con afiliación bantú
+
+No es posible asignar una cifra agregada de fieles a [[bantu|Religiones bantúes]]: el nodo es una categoría lingüístico-geográfica y las comunidades contienen diversas afiliaciones y prácticas, incluidas las cristianas e islámicas. Las estimaciones regionales subsaharianas de Pew emplean otros denominadores y categorías. [814]
+
 ## Fuentes
 
 - Conrad Hackett y colaboradores. [How the Global Religious Landscape Changed From 2010 to 2020](https://www.pewresearch.org/religion/2025/06/09/how-the-global-religious-landscape-changed-from-2010-to-2020/). Pew Research Center, 2025.
@@ -2804,3 +2808,4 @@ En [[tema:cristianismo-islam-africa|Cristianismo e islam en África]], las estim
 811. [Pew Research Center, Traditional African Religious Beliefs and Practices (2010)](https://www.pewresearch.org/religion/2010/04/15/traditional-african-religious-beliefs-and-practices-islam-and-christianity-in-sub-saharan-africa/).
 812. [Pew Research Center, Religion in sub-Saharan Africa (estimaciones 2020 publicadas en 2025)](https://www.pewresearch.org/religion/2025/06/09/religion-in-sub-saharan-africa/).
 813. [Universidad de Oregón, Nilotic Family](https://pages.uoregon.edu/dlpayne/Nilotic/NiloticFamily.htm).
+814. [How religious groups' sizes changed in sub-Saharan Africa, 2010–2020, Pew Research Center, 2025](https://www.pewresearch.org/religion/2025/06/09/religion-in-sub-saharan-africa/).

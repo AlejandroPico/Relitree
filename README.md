@@ -1,6 +1,8 @@
 # Relitree
 
-**Versión 1.8.196**
+**Versión 1.8.197**
+
+Relitree 1.8.197. E57.9: Religiones bantúes, 10328 palabras de cuerpo, 11 fotografías documentales distintas acreditadas y verificadas, ningún esquema nuevo y 52 referencias numeradas. Comprende la expansión lingüística y sus límites, los casos kongo, luba, songye, luluwa, chokwe, mijikenda, gĩkũyũ, ganda, bemba, tumbuka, chewa, shona y nguni, la memoria ancestral, iniciaciones, especialistas, paisajes sagrados, realeza, objetos de poder, contactos, cristianización y diásporas. Actualización acumulativa de E01 (03–10), resumen, alias y semilla. Se conserva la estructura del árbol como convención comparativa sin atribuir credo o demografía comunes a una familia lingüística. E57: 9/12. Siguiente: Atonismo (E57.10, atenismo).
 
 Relitree 1.8.196. E57.5–E57.8: 40722 palabras de cuerpo, 61 figuras documentales acreditadas y verificadas (fotografías y reproducciones identificadas, incluidas las reutilizadas), 4 esquemas originales y 193 referencias numeradas acumuladas. Religiones tradicionales de África occidental: 10110 palabras de cuerpo, 17 figuras documentales, 1 esquema y 51 referencias; Religión bereber antigua: 10082 palabras de cuerpo, 15 figuras documentales, 1 esquema y 46 referencias; Religiones cusitas: 10049 palabras de cuerpo, 15 figuras documentales, 1 esquema y 48 referencias; Religiones nilóticas: 10481 palabras de cuerpo, 14 figuras documentales, 1 esquema y 48 referencias. Actualización acumulativa de E01 (03–10), resúmenes españoles y de semilla. Se distinguen sociedades, cultos locales, documentos arqueológicos y testimonios históricos; las categorías regionales y lingüísticas no se presentan como una confesión ni se asignan demografías comunes. Fechas y conexiones del árbol conservadas como decisiones editoriales, sin afirmar filiación doctrinal demostrada desde MSA. E57: 8/12 monografías. Siguiente: Religiones bantúes (E57.9, bantu).
 

@@ -1,7 +1,7 @@
 ---
 estado: completo
 fase: E01
-palabras: 6411
+palabras: 6486
 ficha_resumen: {"Objeto": "Historia y usos de la categoría de religión", "Enfoques": "Definiciones sustantivas, funcionales e históricas", "Lectura de datos": "Afiliación, práctica y creencias"}
 fuentes:
   - "https://plato.stanford.edu/entries/concept-religion/"
@@ -51,6 +51,9 @@ fuentes:
   - "https://academic.oup.com/reference/62328/reference-article-abstract/553796719"
   - "https://ich.unesco.org/en/RL/gadaa-system-01164"
   - "https://pages.uoregon.edu/dlpayne/Nilotic/NiloticFamily.htm"
+  - "https://onlinelibrary.wiley.com/doi/10.1002/9781119399919.eahaa00611"
+  - "https://www.metmuseum.org/art/collection/search/320053"
+  - "https://whc.unesco.org/en/list/1231"
 ---
 
 # Qué es una religión: definiciones y debates
@@ -301,6 +304,10 @@ En [[egipto/fundamentos/dioses-antiguo-egipto|Dioses del antiguo Egipto]] y [[eg
 
 [[afr-oeste|Religiones tradicionales de África occidental]] agrupa casos regionales, no una sola confesión. [[bereber|Religión bereber antigua]] distingue los testimonios de cultos locales, púnicos, romanos y tardíos. En [[cusita|Religiones cusitas]] y [[nilo|Religiones nilóticas]], las familias de lenguas no determinan la afiliación religiosa ni permiten reconstruir una doctrina ancestral única. Gada es un sistema de organización social, política y religiosa oromo; las monarquías y autoridades rituales del alto Nilo corresponden a otros ámbitos. [45, 46, 47]
 
+### Tradiciones bantúes: lengua, sociedad y religión
+
+La categoría [[bantu|Religiones bantúes]] identifica un campo comparativo asociado a una familia lingüística, no una confesión. Un nkisi kongo relacionado con compromisos y conflictos, una institución de memoria luba o el cuidado de un bosque kaya mijikenda pertenecen a distintas estructuras de responsabilidad. Las similitudes no convierten sus vocabularios rituales en una teología común. La historia de la propagación de las lenguas bantúes aporta contexto demográfico y geográfico, pero no prueba una transmisión doctrinal única. [48, 49, 50]
+
 ## Fuentes
 
 1. Kevin Schilbrack. [The Concept of Religion](https://plato.stanford.edu/entries/concept-religion/). Stanford Encyclopedia of Philosophy.
@@ -352,3 +359,6 @@ En [[egipto/fundamentos/dioses-antiguo-egipto|Dioses del antiguo Egipto]] y [[eg
 45. [Wyatt MacGaffey y Mariam Goshadze, African Traditional Religion, Oxford Bibliographies](https://academic.oup.com/reference/62328/reference-article-abstract/553796719).
 46. [UNESCO, Gada system, an indigenous democratic socio-political system of the Oromo](https://ich.unesco.org/en/RL/gadaa-system-01164).
 47. [Universidad de Oregón, Nilotic Family](https://pages.uoregon.edu/dlpayne/Nilotic/NiloticFamily.htm).
+48. [Bantu Expansion, Encyclopedia of Ancient History](https://onlinelibrary.wiley.com/doi/10.1002/9781119399919.eahaa00611).
+49. [Mangaaka Power Figure (Nkisi N’Kondi), Metropolitan Museum of Art](https://www.metmuseum.org/art/collection/search/320053).
+50. [Sacred Mijikenda Kaya Forests, Centro del Patrimonio Mundial, UNESCO](https://whc.unesco.org/en/list/1231).

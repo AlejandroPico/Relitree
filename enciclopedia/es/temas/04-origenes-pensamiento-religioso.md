@@ -1,7 +1,7 @@
 ---
 estado: completo
 fase: E01
-palabras: 7963
+palabras: 8019
 ficha_resumen: {"Objeto": "Evidencias arqueológicas anteriores a los testimonios escritos", "Casos": "África meridional, Asia occidental, meridional, oriental y sudoriental; Europa", "Método": "Contexto, datación e interpretación"}
 fuentes:
   - "https://humanorigins.si.edu/evidence/behavior/burial"
@@ -138,6 +138,10 @@ fuentes:
   - "https://whc.unesco.org/en/list/179/"
   - "https://archeologie.culture.gouv.fr/en/laas-geel-african-lascaux"
   - "https://whc.unesco.org/en/list/1226/"
+  - "https://www.nature.com/articles/s41586-023-06770-6"
+  - "https://biblio.ugent.be/publication/8765440"
+  - "https://whc.unesco.org/en/list/1099"
+  - "https://whc.unesco.org/en/list/364"
 ---
 
 # Los orígenes del pensamiento religioso en la prehistoria
@@ -522,6 +526,10 @@ En [[yoruba/fundamentos/ifa-y-la-adivinacion|Ifá y la adivinación]], los objet
 
 [[bereber|Religión bereber antigua]] compara el arte rupestre de Tassili y Acacus, las tumbas garamantes y las inscripciones líbicopúnicas, sin atribuirles un credo uniforme. [[cusita|Religiones cusitas]] distingue los testimonios de Laas Geel y las estelas de Tiya de los cultos históricamente identificados. En [[afr-oeste|Religiones tradicionales de África occidental]] los círculos de Senegambia, las terracotas Nok y los hallazgos de Igbo-Ukwu documentan prácticas materiales y monumentos, pero no identifican un mismo panteón. [188, 189, 190]
 
+### Expansión bantú y arqueología de las formaciones políticas
+
+Estudios de datos lingüísticos, arqueológicos y genómicos sobre la expansión de las lenguas bantúes permiten proponer procesos de dispersión y contacto; no proporcionan fechas de fundación de cultos identificables. Mapungubwe y Gran Zimbabue ofrecen documentación material de instituciones políticas y jerarquías, no un registro inequívoco de cada liturgia o doctrina de sus habitantes. Véase [[bantu|Religiones bantúes]]. [191, 192, 193, 194]
+
 ## Fuentes
 
 1. Smithsonian Institution, Human Origins Program. [Burial](https://humanorigins.si.edu/evidence/behavior/burial).
@@ -753,3 +761,7 @@ En [[yoruba/fundamentos/ifa-y-la-adivinacion|Ifá y la adivinación]], los objet
 188. [UNESCO, Tassili n’Ajjer](https://whc.unesco.org/en/list/179/).
 189. [Ministerio de Cultura de Francia, Laas Geel: the African Lascaux](https://archeologie.culture.gouv.fr/en/laas-geel-african-lascaux).
 190. [UNESCO, Stone Circles of Senegambia](https://whc.unesco.org/en/list/1226/).
+191. [Fortes avances en genética de la expansión bantú: The genetic legacy of the expansion of Bantu-speaking peoples in Africa (Nature, 2023)](https://www.nature.com/articles/s41586-023-06770-6).
+192. [Divergence and contact in Southern Bantu language and population history: a new phylogeny in cross-disciplinary perspective (Universidad de Gante)](https://biblio.ugent.be/publication/8765440).
+193. [Mapungubwe Cultural Landscape, UNESCO](https://whc.unesco.org/en/list/1099).
+194. [Great Zimbabwe National Monument, UNESCO](https://whc.unesco.org/en/list/364).

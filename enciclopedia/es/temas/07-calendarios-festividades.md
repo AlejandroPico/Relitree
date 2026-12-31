@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 14458
+palabras: 14494
 fuentes:
   - "https://books.google.com/books?vid=ISBN0521438780"
   - "https://academic.oup.com/book/36659"
@@ -606,6 +606,8 @@ fuentes:
   - "https://www.iranicaonline.org/articles/mani-founder-manicheism/"
   - "https://www.cambridge.org/core/journals/iranian-studies/article/abs/yezidi-wednesday-and-the-music-of-the-spheres/EFA16C6D6A2585CF3F1F3A318B32E60B"
   - "https://www.iranicaonline.org/articles/yazidis/yazidis-i-general-1/"
+  - "https://ich.unesco.org/en/RL/gule-wamkulu-00142"
+  - "https://ich.unesco.org/es/RL/la-mascarada-makishi-00140"
 ---Ritual-Alliences-of-the-Putian-Plains-.pdf#page=175"
   - "https://crlhd.xmu.edu.cn/virtual_attach_file.vsb?afc=bnNlEbnNQ7M8UsLe7n7MmNDUz74MRTyVozLDo7WknRrkUmN0gihFp2hmCIa0UYyDLYyiU1h7MR7PLmUPoll8M4vYM7CbM7CPLNWknzU4U4MFUzf7ozGYU4AFU4N8Lm7bgjfNQmOeoRl8LzvioICxLDUDLY88CIligIVtMD7xQIU8LD7DoInNQmCDgjfNQmOeCsWOq2U0qIbtpYyPLRLig4UPMz-Jqdhnx&e=.pdf&nid=4152&oid=2097398489&tid=1035#page=261"
   - "https://www.seicho-no-ie.org/eng/about/"
@@ -1841,6 +1843,10 @@ No se ha reconstruido un calendario religioso específico de los autores de los 
 
 [[afr-oeste|Religiones tradicionales de África occidental]] documenta el Xooy de comunidades serer de Senegal antes de las lluvias y el Kankurang manding de Senegal y Gambia, habitualmente entre agosto y septiembre. [[cusita|Religiones cusitas]] trata Irreecha en los lugares oromo de celebración, la rotación de Gada cada ocho años y el calendario borana documentado por Bassi. [[nilo|Religiones nilóticas]] distingue Enkipaata, Eunoto y Olng’esherr de las comunidades masái. No existe una fecha gregoriana universal de dichos ritos. Para [[bereber|Religión bereber antigua]] no se conserva un calendario completo común de los pueblos antiguos. [735, 736, 737, 738, 739]
 
+### Ritos de iniciación y calendarios locales de África austral
+
+La mascarada Makishi se documenta al cierre del mukanda en comunidades de Zambia occidental, mientras Gule Wamkulu acompaña actos ceremoniales chewa en Malawi, Mozambique y Zambia. No forman un calendario religioso bantú único. Véase [[bantu|Religiones bantúes]]. [740, 741]
+
 ## Fuentes
 
 - U.S. Naval Observatory. [Introduction to Calendars](https://aa.usno.navy.mil/faq/calendars).
@@ -2687,3 +2693,5 @@ No se ha reconstruido un calendario religioso específico de los autores de los 
 737. [Marco Bassi, On the Borana Calendrical System: A Preliminary Field Report, Current Anthropology (1988)](https://iris.unipa.it/retrieve/e3ad891e-5bbe-da0e-e053-3705fe0a2b96/1988_Bassi_Current%20Anthropology.pdf).
 738. [Irreecha Ceremony among Shoa Oromo, Journal of Science and Sustainable Development](https://aujssd.ethernet.edu.et/index.php/jssd/article/view/28).
 739. [UNESCO, Enkipaata, Eunoto and Olng’esherr, three male rites of passage of the Maasai community](https://ich.unesco.org/en/USL/enkipaata-eunoto-and-olngesherr-three-male-rites-of-passage-of-the-maasai-community-01390).
+740. [Gule Wamkulu, UNESCO, Patrimonio Cultural Inmaterial](https://ich.unesco.org/en/RL/gule-wamkulu-00142).
+741. [La mascarada Makishi, UNESCO, Patrimonio Cultural Inmaterial](https://ich.unesco.org/es/RL/la-mascarada-makishi-00140).

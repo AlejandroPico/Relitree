@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 15407
+palabras: 15459
 fuentes:
   - "https://fid4sa-repository.ub.uni-heidelberg.de/110/1/VedicCanon_1997.pdf"
   - "https://ich.unesco.org/en/RL/vedic-chanting-00062"
@@ -355,6 +355,9 @@ fuentes:
   - "https://www.iranicaonline.org/articles/qawl/"
   - "https://www.marquette.edu/maqom/ars321.pdf"
   - "https://core.unesco.org/en/project/537IRQ4000"
+  - "https://www.nature.com/articles/s41586-023-06770-6"
+  - "https://www.metmuseum.org/exhibitions/listings/2015/kongo/blog/posts/deconsecration-mangaaka-figures-africa"
+  - "https://www.cambridge.org/core/journals/journal-of-african-history/article/abs/development-of-an-african-catholic-church-in-the-kingdom-of-kongo-149117501/2FB5AD22282AF36704DE49E593623693"
 ---synodalite-et-primaute-au-deuxieme-mille.html"
   - "https://www.oikoumene.org/es/member-churches/serbian-orthodox-church"
   - "https://www.encyclopediaofukraine.com/display.asp?linkpath=pages%5CR%5CU%5CRussianOrthodoxchurch.htm"
@@ -2160,6 +2163,10 @@ En [[egipto/fundamentos/mitos-egipcios-creacion|Mitos egipcios de la creación]]
 
 [[afr-oeste|Religiones tradicionales de África occidental]] compara las cosmologías dogon de Griaule y la revisión de campo de Walter van Beek (1991). [[bereber|Religión bereber antigua]] contrasta las noticias de Heródoto y Coripo con la epigrafía y el examen de los santuarios de Matthew M. McCarty. En [[cusita|Religiones cusitas]], el estudio de Bassi (1988) sobre el cómputo borana y el de Mire sobre Aw-Barkhadle tienen ámbitos diferentes. [[nilo|Religiones nilóticas]] contextualiza a Lienhardt y Evans-Pritchard, y la historia de la profecía nuer de Douglas Johnson. [1047, 1048, 1049, 1050]
 
+### Lenguas, encuentros cristianos y colecciones de África central
+
+La historia genética y lingüística de las expansiones bantúes ha de distinguirse de los testimonios de religiones particulares. El análisis histórico de la Iglesia del Kongo muestra la agencia de autoridades africanas y las investigaciones sobre Mangaaka documentan las modificaciones y pérdidas de componentes de piezas recolectadas para museos. Véase [[bantu|Religiones bantúes]]. [1051, 1052, 1053]
+
 ## Fuentes
 
 - Talal Asad. [Genealogies of Religion](https://www.press.jhu.edu/books/title/1644/genealogies-religion). Johns Hopkins University Press, 1993.
@@ -3352,3 +3359,6 @@ En [[egipto/fundamentos/mitos-egipcios-creacion|Mitos egipcios de la creación]]
 1048. [Matthew M. McCarty, Religion and the Making of Roman Africa: Historicizing Stelae and Sanctuaries](https://www.cambridge.org/core/books/abs/religion-and-the-making-of-roman-africa/historicizing-stelae-and-sanctuaries/D1C99A9886D91E6B23AE82DB4A6BB74A).
 1049. [Marco Bassi, On the Borana Calendrical System: A Preliminary Field Report, Current Anthropology (1988)](https://iris.unipa.it/retrieve/e3ad891e-5bbe-da0e-e053-3705fe0a2b96/1988_Bassi_Current%20Anthropology.pdf).
 1050. [Douglas H. Johnson, Nuer Prophets: A History of Prophecy from the Upper Nile in the Nineteenth and Twentieth Centuries](https://academic.oup.com/book/47843).
+1051. [Fortes avances en genética de la expansión bantú: The genetic legacy of the expansion of Bantu-speaking peoples in Africa (Nature, 2023)](https://www.nature.com/articles/s41586-023-06770-6).
+1052. [Zachary Kingdon, The Deconsecration of Mangaaka Figures in Africa, Metropolitan Museum of Art, 2015](https://www.metmuseum.org/exhibitions/listings/2015/kongo/blog/posts/deconsecration-mangaaka-figures-africa).
+1053. [John Thornton, The Development of an African Catholic Church in the Kingdom of Kongo, 1491–1750, Journal of African History](https://www.cambridge.org/core/journals/journal-of-african-history/article/abs/development-of-an-african-catholic-church-in-the-kingdom-of-kongo-149117501/2FB5AD22282AF36704DE49E593623693).

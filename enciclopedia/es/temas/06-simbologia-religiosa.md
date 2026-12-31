@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 15120
+palabras: 15177
 fuentes:
   - "https://academic.oup.com/book/50014/chapter-abstract/422709244"
   - "https://gretil.sub.uni-goettingen.de/gretil.htm"
@@ -129,6 +129,9 @@ fuentes:
   - "https://staatsbibliothek-berlin.de/die-staatsbibliothek/abteilungen/orient/aufgaben-profil/veroeffentlichungen/berlin-turfan-collection"
   - "https://www.iranicaonline.org/articles/yazidis/yazidis-i-general-1/"
   - "https://core.unesco.org/en/project/537IRQ4000"
+  - "https://www.metmuseum.org/art/collection/search/320053"
+  - "https://www.metmuseum.org/art/collection/search/690570"
+  - "https://www.metmuseum.org/art/collection/search/312177"
 ---the-grand-istiqlal-mosque"
   - "https://commons.wikimedia.org/wiki/File:Masjid_Istiqlal_Jakarta.jpg"
   - "https://www.metmuseum.org/art/collection/search/451725"
@@ -1939,6 +1942,10 @@ En [[origen|Primeros comportamientos simbólicos]] y [[afr-msa|Simbolismo de la 
 
 [[afr-oeste|Religiones tradicionales de África occidental]] distingue asiento akan, máscaras kanaga, Kòmò y Sande, y recipientes de Ifá, con su procedencia y uso. [[bereber|Religión bereber antigua]] estudia las estelas de Saturno en el contexto provincial romano y los motivos de arte rupestre sin descifrar. En [[cusita|Religiones cusitas]] los waka konso son objetos de memoria situados; en [[nilo|Religiones nilóticas]], la lanza de pesca vinculada a ciertas autoridades dinka y los ornamentos de clases de edad maa documentan otros vínculos de autoridad e identidad. [835, 836, 837, 838]
 
+### Objetos de poder, máscaras y memoria en África central
+
+Una figura Mangaaka vinculada a procedimientos kongo, una máscara kifwebe luba o songye y una tabla de memoria lukasa tienen historias y funciones diferentes. El sentido de una pieza no se infiere exclusivamente de su aspecto en una colección museística. El taburete ancestral de [[bantu|Religiones bantúes]] es un motivo editorial de Relitree, no un emblema oficial general. [839, 840, 841]
+
 ## Fuentes
 
 - The Metropolitan Museum of Art. [The Art of South and Southeast Asia: A Resource for Educators](https://resources.metmuseum.org/resources/metpublications/pdf/The_Art_of_South_and_Southeast_Asia_A_Resource_for_Educators.pdf). Apartados de iconografía budista.
@@ -2901,3 +2908,6 @@ En [[origen|Primeros comportamientos simbólicos]] y [[afr-msa|Simbolismo de la 
 836. [Beyond Culture-Historical Models: Reframing Religious Change in Second–Third Century AD North Africa, Libyan Studies](https://www.cambridge.org/core/journals/libyan-studies/article/beyond-culturehistorical-models-reframing-religious-change-in-secondthird-century-ad-north-africa/742042579D4B62585CDBA7CA8222B322).
 837. [The Memory of Heroes: the Konso Experience](https://www.persee.fr/doc/ethio_0066-2127_2016_num_31_1_1628).
 838. [Priests, Politics, and Land, Sudan's Blood Memory](https://www.cambridge.org/core/books/abs/sudans-blood-memory/priests-politics-and-land/4C67BE0BB0383F100CDE2329EE0E3156).
+839. [Mangaaka Power Figure (Nkisi N’Kondi), Metropolitan Museum of Art](https://www.metmuseum.org/art/collection/search/320053).
+840. [Lukasa (memory board), Metropolitan Museum of Art](https://www.metmuseum.org/art/collection/search/690570).
+841. [Kifwebe (mask), Metropolitan Museum of Art](https://www.metmuseum.org/art/collection/search/312177).

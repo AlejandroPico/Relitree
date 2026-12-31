@@ -221,8 +221,8 @@
  },
  "bantu": {
   "nombre": "Religiones bantúes",
-  "alias": [],
-  "resumen": "Tradiciones difundidas con la expansión bantú por África central y austral: culto a los antepasados, fuerza vital y especialistas rituales."
+  "alias": ["religiones bantú", "tradiciones bantu", "religiones bantu"],
+  "resumen": "Tradiciones de comunidades de lenguas bantúes en África central, oriental y austral: cultos, antepasados, memoria, objetos de poder y especialistas propios de cada sociedad; no una sola confesión."
  },
  "bautistas": {
   "nombre": "Iglesias bautistas",

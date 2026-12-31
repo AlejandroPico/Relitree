@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 15770
+palabras: 15832
 fuentes:
   - "https://obnb.uk/p16707532-the-rigveda-the-earliest-religious-poetry-of-india"
   - "https://fid4sa-repository.ub.uni-heidelberg.de/110/1/VedicCanon_1997.pdf"
@@ -851,6 +851,9 @@ fuentes:
   - "https://humanities.uct.ac.za/cca/collections/digital-bleek-and-lloyd"
   - "https://www.ucl.ac.uk/museums-static/digitalegypt/literature/religious/index.html"
   - "https://whc.unesco.org/en/list/794/"
+  - "https://www.metmuseum.org/art/collection/search/690570"
+  - "https://www.cambridge.org/core/journals/journal-of-african-history/article/abs/development-of-an-african-catholic-church-in-the-kingdom-of-kongo-149117501/2FB5AD22282AF36704DE49E593623693"
+  - "https://www.cambridge.org/core/journals/journal-of-african-history/article/abs/afrochristian-syncretism-in-the-kingdom-of-kongo/69EF57CF54E05F1654CE75C7F07FDB99"
 ---
 
 # Textos sagrados del mundo comparados
@@ -2029,6 +2032,10 @@ Los grabados de [[afr-msa|Simbolismo de la Edad de Piedra Media]] no constituyen
 
 En [[bereber|Religión bereber antigua]], textos votivos líbicos, púnicos, griegos y latinos documentan cargos y dedicatorias, pero no un canon común. [[afr-oeste|Religiones tradicionales de África occidental]] describe el repertorio de Ifá, los relatos de linaje y los registros ajami. [[cusita|Religiones cusitas]] y [[nilo|Religiones nilóticas]] distinguen oraciones, memoria generacional, instituciones de aprendizaje y testimonios etnográficos de la tradición escrita islámica y cristiana en sus respectivos ámbitos. [897, 898, 899]
 
+### Vocabularios y transmisión entre comunidades de lenguas bantúes
+
+En la monografía [[bantu|Religiones bantúes]], la memoria transmitida por los miembros de asociaciones que utilizan lukasa luba muestra la diferencia entre un soporte mnemónico y una escritura canónica. La historia de la Iglesia católica del antiguo Kongo permite estudiar procesos de traducción y reformulación local de conceptos cristianos. Los nombres de entidades documentados en distintas lenguas no forman un texto sagrado compartido. [900, 901, 902]
+
 ## Fuentes
 
 - UNESCO. [Tradition of Vedic chanting](https://ich.unesco.org/en/RL/vedic-chanting-00062).
@@ -3055,3 +3062,6 @@ En [[bereber|Religión bereber antigua]], textos votivos líbicos, púnicos, gri
 897. [UNESCO, Dougga / Thugga](https://whc.unesco.org/en/list/794/).
 898. [UNESCO, Ifá Divination System](https://ich.unesco.org/en/RL/ifa-divination-system-00146).
 899. [Boston University, African Ajami Library](https://www.bu.edu/africa/forstudents/alp/lang-teaching-resources/african-ajami-library-aal/).
+900. [Lukasa (memory board), Metropolitan Museum of Art](https://www.metmuseum.org/art/collection/search/690570).
+901. [John Thornton, The Development of an African Catholic Church in the Kingdom of Kongo, 1491–1750, Journal of African History](https://www.cambridge.org/core/journals/journal-of-african-history/article/abs/development-of-an-african-catholic-church-in-the-kingdom-of-kongo-149117501/2FB5AD22282AF36704DE49E593623693).
+902. [John K. Thornton, Afro-Christian Syncretism in the Kingdom of Kongo, Journal of African History](https://www.cambridge.org/core/journals/journal-of-african-history/article/abs/afrochristian-syncretism-in-the-kingdom-of-kongo/69EF57CF54E05F1654CE75C7F07FDB99).

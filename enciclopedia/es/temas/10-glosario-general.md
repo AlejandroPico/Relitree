@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 15031
+palabras: 15094
 fuentes:
   - "https://fid4sa-repository.ub.uni-heidelberg.de/110/1/VedicCanon_1997.pdf"
   - "https://vedicheritage.gov.in/introduction/"
@@ -953,6 +953,11 @@ fuentes:
   - "https://ich.unesco.org/en/RL/gadaa-system-01164"
   - "https://www.persee.fr/doc/ethio_0066-2127_2016_num_31_1_1628"
   - "https://www.journals.uchicago.edu/doi/10.14318/hau1.1.016"
+  - "https://www.metmuseum.org/art/collection/search/320053"
+  - "https://www.metmuseum.org/art/collection/search/690570"
+  - "https://www.metmuseum.org/art/collection/search/312177"
+  - "https://whc.unesco.org/en/list/1231"
+  - "https://ich.unesco.org/es/RL/el-vimbuza-danza-de-la-curacion-00158"
 ---
 
 # Glosario general
@@ -2255,6 +2260,10 @@ Una recensión es una forma textual identificable dentro de la transmisión de u
 
 **Abosom:** divinidades de tradiciones akan; **saltigué:** especialista participante en el Xooy serer; [[afr-oeste|Religiones tradicionales de África occidental]]. **Dii Mauri:** denominación colectiva latina de potestades locales documentadas en África romana; [[bereber|Religión bereber antigua]]. **Gada:** sistema sociopolítico oromo con responsabilidades generacionales; **waka:** figuras memoriales konso; [[cusita|Religiones cusitas]]. **Reth:** título de rey shilluk; **oloiboni:** especialista documentado en el ámbito maa; [[nilo|Religiones nilóticas]]. Los términos conservan distinto alcance histórico y social. [995, 996, 997, 998, 999, 1000]
 
+### Vocabulario de tradiciones bantúes
+
+**Nkisi / minkisi:** singular y plural kongo para un conjunto de objetos de poder y prácticas vinculadas. **Lukasa:** soporte mnemónico luba utilizado por especialistas de la memoria. **Kifwebe:** denominación de máscaras con usos específicos luba y songye. **Kaya:** asentamientos históricos y bosques de especial importancia para los mijikenda. **Vimbuza:** tradición de curación mediante música y danza entre los tumbuka en Malawi. Véase [[bantu|Religiones bantúes]]. [1001, 1002, 1003, 1004, 1005]
+
 ## Fuentes
 
 - Relitree. [Guía para agentes y colaboradores](https://github.com/AlejandroPico/Relitree/blob/main/agentes.md).
@@ -3392,3 +3401,8 @@ Una recensión es una forma textual identificable dentro de la transmisión de u
 998. [UNESCO, Gada system, an indigenous democratic socio-political system of the Oromo](https://ich.unesco.org/en/RL/gadaa-system-01164).
 999. [The Memory of Heroes: the Konso Experience](https://www.persee.fr/doc/ethio_0066-2127_2016_num_31_1_1628).
 1000. [The divine kingship of the Shilluk of the Nilotic Sudan, HAU](https://www.journals.uchicago.edu/doi/10.14318/hau1.1.016).
+1001. [Mangaaka Power Figure (Nkisi N’Kondi), Metropolitan Museum of Art](https://www.metmuseum.org/art/collection/search/320053).
+1002. [Lukasa (memory board), Metropolitan Museum of Art](https://www.metmuseum.org/art/collection/search/690570).
+1003. [Kifwebe (mask), Metropolitan Museum of Art](https://www.metmuseum.org/art/collection/search/312177).
+1004. [Sacred Mijikenda Kaya Forests, Centro del Patrimonio Mundial, UNESCO](https://whc.unesco.org/en/list/1231).
+1005. [El Vimbuza, danza de la curación, UNESCO](https://ich.unesco.org/es/RL/el-vimbuza-danza-de-la-curacion-00158).
