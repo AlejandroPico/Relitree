@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 14818
+palabras: 14886
 fuentes:
   - "https://fid4sa-repository.ub.uni-heidelberg.de/110/1/VedicCanon_1997.pdf"
   - "https://vedicheritage.gov.in/introduction/"
@@ -2235,6 +2235,10 @@ Una recensión es una forma textual identificable dentro de la transmisión de u
 
 **Nun:** las aguas primordiales en formulaciones cosmogónicas egipcias. **Ogdóada:** conjunto de ocho potencias primordiales en la tradición hermopolitana; [[egipto/fundamentos/mitos-egipcios-creacion|Mitos egipcios de la creación]]. **Duat:** ámbito del más allá, de tránsito y regeneración; **akh:** modo de existencia eficaz de un difunto transfigurado; [[egipto/fundamentos/muerte-y-mas-alla|La muerte y el más allá en Egipto]]. **Òrìṣà:** potencia divina venerada en tradiciones yorubas. **Àṣẹ:** eficacia y realización sagrada. **Orí:** cabeza y dimensión personal del destino. **Odù:** signo y sección del corpus de Ifá; [[yoruba/fundamentos/orishas|Los orishas]]. [989, 990]
 
+### Adivinación, transmisión y afiliación en África y la diáspora
+
+**Odù:** signo y categoría del corpus de Ifá, con versos de transmisión oral; [[yoruba/fundamentos/ifa-y-la-adivinacion|Ifá y la adivinación]]. **Ajami:** adaptación de caracteres de origen árabe para escribir otras lenguas; [[tema:cristianismo-islam-africa|Cristianismo e islam en África]]. **Lwa:** entidades del vodou haitiano; [[tema:trafico-esclavos-religiones-diaspora|Tráfico de esclavos y religiones de la diáspora]]. **Nkisi:** en contextos kongo, objetos o configuraciones de poder y cuidado ritual, según su uso y tradición concreta; [[tema:religiones-africanas-conceptos-comunes|Religiones africanas: conceptos comunes]]. [991, 992]
+
 ## Fuentes
 
 - Relitree. [Guía para agentes y colaboradores](https://github.com/AlejandroPico/Relitree/blob/main/agentes.md).
@@ -3362,3 +3366,5 @@ Una recensión es una forma textual identificable dentro de la transmisión de u
 988. [Alison Cooley, estudio epigráfico sobre la Magna Mater en Ostia](https://www.ostia-antica.org/dict/topics/cybele/intro.pdf).
 989. [Digital Egypt, creación](https://www.ucl.ac.uk/museums-static/digitalegypt/religion/deitiescreation.html).
 990. [UNESCO, Ifá](https://ich.unesco.org/en/RL/ifa-divination-system-00146).
+991. [UNESCO, Ifá](https://ich.unesco.org/en/RL/ifa-divination-system-00146).
+992. [Boston University, African Ajami Library](https://www.bu.edu/africa/forstudents/alp/lang-teaching-resources/african-ajami-library-aal/).

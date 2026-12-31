@@ -561,7 +561,7 @@ Otros protagonistas requieren una clasificación diferente. Àjàlá, responsabl
 
 Los egúngún manifiestan la presencia y memoria de los ancestros en contextos ceremoniales. Las indumentarias de tela y la transformación corporal del portador pertenecen al modo de representar relaciones entre generaciones; no se trata de una colección de máscaras para decorar paredes. Las celebraciones de Gelede, por su parte, ponen de relieve el respeto y la negociación con poderes de las madres, las mujeres y la comunidad. Su arte ceremonial posee una larga tradición local y transfronteriza. Incluir fotografías de estas prácticas ayuda a contextualizar los orishas, no a equiparar Gelede con una diosa individual. [10, 15, 16]
 
-El sistema religioso distingue las potencias vinculadas a la persona, los ancestros, los espíritus asociados a acontecimientos desfavorables y los orishas. Dichas distinciones no se trasladan mecánicamente de África a las religiones de la diáspora. Se recomienda leer en continuidad con [[yoruba|Religión yoruba]] y con el estudio siguiente sobre Ifá cuando esté publicado, usando este inventario como guía de comparación, no como catecismo.
+El sistema religioso distingue las potencias vinculadas a la persona, los ancestros, los espíritus asociados a acontecimientos desfavorables y los orishas. Dichas distinciones no se trasladan mecánicamente de África a las religiones de la diáspora. Se recomienda leer en continuidad con [[yoruba|Religión yoruba]] y con [[yoruba/fundamentos/ifa-y-la-adivinacion|el estudio específico sobre Ifá y la adivinación]], usando este inventario como guía de comparación, no como catecismo.
 
 ## La práctica y el patrimonio vivo
 

@@ -7,3 +7,4 @@ Tradición de Ifé y Oyo: el creador Olodumare, los orishas y el sistema adivina
 ## Fundamentos
 
 - [[yoruba/fundamentos/orishas|Los orishas]]
+- [[yoruba/fundamentos/ifa-y-la-adivinacion|Ifá y la adivinación]]

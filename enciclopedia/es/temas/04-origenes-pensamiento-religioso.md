@@ -1,7 +1,7 @@
 ---
 estado: completo
 fase: E01
-palabras: 7756
+palabras: 7813
 ficha_resumen: {"Objeto": "Evidencias arqueológicas anteriores a los testimonios escritos", "Casos": "África meridional, Asia occidental, meridional, oriental y sudoriental; Europa", "Método": "Contexto, datación e interpretación"}
 fuentes:
   - "https://humanorigins.si.edu/evidence/behavior/burial"
@@ -130,6 +130,8 @@ fuentes:
   - "https://www.degruyterbrill.com/document/doi/10.1515/kadmos-2024-0005/html"
   - "https://www.ucl.ac.uk/museums-static/digitalegypt/religion/deitiescreation.html"
   - "https://unhabitat.org/sites/default/files/2020/09/ile-ife_print_final.pdf"
+  - "https://ich.unesco.org/en/RL/ifa-divination-system-00146"
+  - "https://whc.unesco.org/en/list/1231/"
 ---
 
 # Los orígenes del pensamiento religioso en la prehistoria
@@ -502,6 +504,10 @@ El registro de Frigia incluye imágenes e inscripciones de Matar. La semejanza d
 
 El Egipto faraónico ofrece testimonios inscritos y monumentales que requieren interpretación contextual: [[egipto/fundamentos/mitos-egipcios-creacion|Mitos egipcios de la creación]] y [[egipto/fundamentos/muerte-y-mas-alla|La muerte y el más allá en Egipto]] distinguen textos, edificios, cuerpos y objetos. En las tradiciones de Ifẹ̀ no se puede atribuir a los bronces una identidad divina concreta solo por la antigüedad de su estilo. [[yoruba/fundamentos/orishas|Los orishas]] integra documentos de santuarios y observaciones de comunidades sin negar el valor de los relatos orales. [181, 182]
 
+### Documentación de los oráculos y los lugares sagrados
+
+En [[yoruba/fundamentos/ifa-y-la-adivinacion|Ifá y la adivinación]], los objetos de adivinación, los relatos del corpus y el saber de los especialistas constituyen testimonios complementarios. [[tema:religiones-africanas-conceptos-comunes|Religiones africanas: conceptos comunes]] recuerda que el registro arqueológico y las observaciones etnográficas corresponden a épocas concretas; las interpretaciones de pinturas rupestres, recintos y bosques sagrados dependen de su procedencia y del contexto de uso. [183, 184]
+
 ## Fuentes
 
 1. Smithsonian Institution, Human Origins Program. [Burial](https://humanorigins.si.edu/evidence/behavior/burial).
@@ -725,3 +731,5 @@ El Egipto faraónico ofrece testimonios inscritos y monumentales que requieren i
 180. [The Phrygian inscription W-03 on the Arslan Kaya monument, Kadmos](https://www.degruyterbrill.com/document/doi/10.1515/kadmos-2024-0005/html).
 181. [Digital Egypt, dioses y cosmogonías](https://www.ucl.ac.uk/museums-static/digitalegypt/religion/deitiescreation.html).
 182. [UN-Habitat, Structure Plan for Ile-Ife, inventario de santuarios](https://unhabitat.org/sites/default/files/2020/09/ile-ife_print_final.pdf).
+183. [UNESCO, Ifá](https://ich.unesco.org/en/RL/ifa-divination-system-00146).
+184. [UNESCO, bosques sagrados de los mijikenda](https://whc.unesco.org/en/list/1231/).

@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="638" viewBox="0 0 1000 638" role="img" aria-labelledby="heading desc">
+<title id="heading">Estructura formal de los odù</title><desc id="desc">Estructura formal de los odù. Una columna: Cuatro posiciones con dos posibilidades: 2⁴ = 16 tipos.; Dos columnas: 16 × 16 = 256 combinaciones ordenadas.; Dobles: 16 combinaciones en que coinciden ambas columnas.; No dobles: 240 combinaciones de elementos distintos.; Cada odù: Categoría de un corpus abierto de versos, relatos y saberes.. Modelo combinatorio explicativo, no guía ritual. [1, 3, 13–14].</desc>
+<rect width="100%" height="100%" fill="#121d28"/>
+<g font-family="system-ui, sans-serif">
+<text x="38" y="46" font-size="29" font-weight="650" fill="#f3f5f7">Estructura formal de los odù</text>
+<path d="M38 66H962" fill="none" stroke="#40586a" stroke-width="2"/>
+<rect x="38" y="84" width="924" height="96" fill="#1b2b38"/>
+<text x="55" y="114" font-size="20" font-weight="650" fill="#84dcca">Una columna</text>
+<text x="275" y="114" font-size="20" fill="#f3f5f7">Cuatro posiciones con dos posibilidades: 2⁴ = 16 tipos.</text>
+<rect x="38" y="190" width="924" height="96" fill="#192632"/>
+<text x="55" y="220" font-size="20" font-weight="650" fill="#84dcca">Dos columnas</text>
+<text x="275" y="220" font-size="20" fill="#f3f5f7">16 × 16 = 256 combinaciones ordenadas.</text>
+<rect x="38" y="296" width="924" height="96" fill="#1b2b38"/>
+<text x="55" y="326" font-size="20" font-weight="650" fill="#84dcca">Dobles</text>
+<text x="275" y="326" font-size="20" fill="#f3f5f7">16 combinaciones en que coinciden ambas columnas.</text>
+<rect x="38" y="402" width="924" height="96" fill="#192632"/>
+<text x="55" y="432" font-size="20" font-weight="650" fill="#84dcca">No dobles</text>
+<text x="275" y="432" font-size="20" fill="#f3f5f7">240 combinaciones de elementos distintos.</text>
+<rect x="38" y="508" width="924" height="96" fill="#1b2b38"/>
+<text x="55" y="538" font-size="20" font-weight="650" fill="#84dcca">Cada odù</text>
+<text x="275" y="538" font-size="20" fill="#f3f5f7">Categoría de un corpus abierto de versos, relatos y saberes.</text>
+<text x="38" y="626" font-size="16" fill="#b9c9d5">Modelo combinatorio explicativo, no guía ritual. [1, 3, 13–14].</text>
+</g></svg>

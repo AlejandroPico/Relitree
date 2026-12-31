@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 14227
+palabras: 14283
 fuentes:
   - "https://books.google.com/books?vid=ISBN0521438780"
   - "https://academic.oup.com/book/36659"
@@ -687,6 +687,7 @@ fuentes:
   - "https://www.ostia-antica.org/fulltext/fishwick/fishwick-1966.pdf"
   - "https://whc.unesco.org/en/list/1118/"
   - "https://ich.unesco.org/en/RL/sango-festival-oyo-01974"
+  - "https://ich.unesco.org/en/RL/commemoration-feast-of-the-finding-of-the-true-holy-cross-of-christ-00858"
 ---
 
 # Calendarios y festividades del mundo
@@ -1821,6 +1822,10 @@ Las Megalensia romanas se celebraban en abril. Canna intrat, Arbor intrat, Hilar
 
 Los calendarios de fiestas del Egipto antiguo incluían ciclos solares, procesiones y rituales de regeneración que cambiaban según época y santuario; véase [[egipto/fundamentos/mitos-egipcios-creacion|Mitos egipcios de la creación]]. En el mundo yoruba, el festival de Òṣun-Òṣogbo y la conmemoración de Ṣàngó en Oyo se inscriben en calendarios locales, con relevancia especial de agosto, y no fijan una fecha de observancia para todos los devotos de la diáspora; véase [[yoruba/fundamentos/orishas|Los orishas]]. [730, 731]
 
+### Calendarios, peregrinaciones y comunidades de la diáspora
+
+[[tema:cristianismo-islam-africa|Cristianismo e islam en África]] describe ciclos litúrgicos cristianos, el Ramadán y peregrinaciones musulmanas de alcance mundial y regional. [[tema:trafico-esclavos-religiones-diaspora|Tráfico de esclavos y religiones de la diáspora]] diferencia calendarios de casas religiosas, celebraciones públicas y relecturas de fiestas cristianas en contextos afroatlánticos. Las fechas pueden variar según la tradición, localidad, calendario y autoridad que las establece. [732]
+
 ## Fuentes
 
 - U.S. Naval Observatory. [Introduction to Calendars](https://aa.usno.navy.mil/faq/calendars).
@@ -2659,3 +2664,4 @@ Los calendarios de fiestas del Egipto antiguo incluían ciclos solares, procesio
 729. [Duncan Fishwick, The Cannophori and the March Festival of Magna Mater](https://www.ostia-antica.org/fulltext/fishwick/fishwick-1966.pdf).
 730. [UNESCO, bosque sagrado de Òṣun-Òṣogbo](https://whc.unesco.org/en/list/1118/).
 731. [UNESCO, Sango Festival Oyo](https://ich.unesco.org/en/RL/sango-festival-oyo-01974).
+732. [UNESCO, conmemoración de Meskel](https://ich.unesco.org/en/RL/commemoration-feast-of-the-finding-of-the-true-holy-cross-of-christ-00858).

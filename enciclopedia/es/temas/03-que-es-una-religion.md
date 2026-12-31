@@ -1,7 +1,7 @@
 ---
 estado: completo
 fase: E01
-palabras: 6234
+palabras: 6283
 ficha_resumen: {"Objeto": "Historia y usos de la categoría de religión", "Enfoques": "Definiciones sustantivas, funcionales e históricas", "Lectura de datos": "Afiliación, práctica y creencias"}
 fuentes:
   - "https://plato.stanford.edu/entries/concept-religion/"
@@ -45,6 +45,7 @@ fuentes:
   - "https://www.ucpress.edu/books/in-search-of-god-the-mother/hardcover"
   - "https://www.ucl.ac.uk/museums-static/digitalegypt/religion/deitiesindex.html"
   - "https://www.cambridge.org/core/books/abs/an-ethos-of-transdisciplinarity/significance-of-orisa/8B53A1F90469C3E8B8ADE6E2C85A1A20"
+  - "https://www.pewresearch.org/religion/2010/04/15/traditional-african-religious-beliefs-and-practices-islam-and-christianity-in-sub-saharan-africa/"
 ---
 
 # Qué es una religión: definiciones y debates
@@ -283,6 +284,10 @@ El [[cibeles|culto de Cibeles]] constituye una trayectoria de recepción y reela
 
 En [[egipto/fundamentos/dioses-antiguo-egipto|Dioses del antiguo Egipto]] y [[egipto/fundamentos/mitos-egipcios-creacion|Mitos egipcios de la creación]] se muestra que una religión puede reunir nombres, imágenes, genealogías y discursos sobre lo divino sin un credo único. En [[yoruba/fundamentos/orishas|Los orishas]], los linajes yorubas y sus tradiciones atlánticas construyen un repertorio de cultos que se amplía o reorganiza según el lugar; 201 o 401 nombres expresa multiplicidad, no un censo. Conviene distinguir las divinidades, sus títulos y las manifestaciones locales, además de los ancestros o potencias vinculadas a la persona. [40, 41]
 
+### Comparar sin homogeneizar las tradiciones de África
+
+[[tema:religiones-africanas-conceptos-comunes|Religiones africanas: conceptos comunes]] reúne casos localizados de culto, divinidad, parentesco, paisaje, memoria ancestral y consulta. Ninguno de sus rasgos se considera obligatorio para todas las comunidades. [[tema:cristianismo-islam-africa|Cristianismo e islam en África]] examina las afiliaciones cristianas y musulmanas junto a las prácticas locales, evitando equiparar identidad, conducta y lengua. [42]
+
 ## Fuentes
 
 1. Kevin Schilbrack. [The Concept of Religion](https://plato.stanford.edu/entries/concept-religion/). Stanford Encyclopedia of Philosophy.
@@ -328,3 +333,4 @@ En [[egipto/fundamentos/dioses-antiguo-egipto|Dioses del antiguo Egipto]] y [[eg
 39. [Lynn E. Roller, In Search of God the Mother](https://www.ucpress.edu/books/in-search-of-god-the-mother/hardcover).
 40. [UCL, Digital Egypt: nombres divinos](https://www.ucl.ac.uk/museums-static/digitalegypt/religion/deitiesindex.html).
 41. [Sanya Osha, The Significance of Orisa](https://www.cambridge.org/core/books/abs/an-ethos-of-transdisciplinarity/significance-of-orisa/8B53A1F90469C3E8B8ADE6E2C85A1A20).
+42. [Pew, creencias y prácticas religiosas tradicionales](https://www.pewresearch.org/religion/2010/04/15/traditional-african-religious-beliefs-and-practices-islam-and-christianity-in-sub-saharan-africa/).

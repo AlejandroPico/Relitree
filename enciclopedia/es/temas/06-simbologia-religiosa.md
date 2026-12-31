@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 14906
+palabras: 14965
 fuentes:
   - "https://academic.oup.com/book/50014/chapter-abstract/422709244"
   - "https://gretil.sub.uni-goettingen.de/gretil.htm"
@@ -787,6 +787,8 @@ fuentes:
   - "https://colosseo.it/en/opere/the-statue-of-the-magna-mater/"
   - "https://www.ucl.ac.uk/museums-static/digitalegypt/religion/deitiesindex.html"
   - "https://www.metmuseum.org/art/collection/search/844646"
+  - "https://ich.unesco.org/en/RL/ifa-divination-system-00146"
+  - "https://whc.unesco.org/en/list/1231/"
 ---
 
 # Simbología religiosa comparada
@@ -1919,6 +1921,10 @@ La iconografía grecorromana de la Madre combina frecuentemente trono, leones, t
 
 [[egipto/fundamentos/dioses-antiguo-egipto|Dioses del antiguo Egipto]] distingue asociaciones, formas híbridas y signos diversos; una figura de cabeza animal no identifica inequívocamente una deidad sin contexto. En [[yoruba/fundamentos/orishas|Los orishas]], el bastón de Òrìṣà Oko, la efigie de Òsanyìn o el doble filo de Ṣàngó hacen visible una relación con la divinidad y sus custodios. Un tocado de Gelede pertenece a otra práctica comunitaria y no debe presentarse como retrato de un orisha individual. [829, 830]
 
+### Objetos de autoridad y memoria ritual africana
+
+[[yoruba/fundamentos/ifa-y-la-adivinacion|Ifá y la adivinación]] documenta bandejas de consulta, instrumentos y receptáculos, que no son emblemas genéricos de todos los oráculos africanos. [[tema:religiones-africanas-conceptos-comunes|Religiones africanas: conceptos comunes]] distingue los relicarios fang, los objetos kongo y los lugares sagrados de los mijikenda, mientras que [[tema:trafico-esclavos-religiones-diaspora|Tráfico de esclavos y religiones de la diáspora]] explica las transformaciones de signos y objetos producidas en América. [831, 832]
+
 ## Fuentes
 
 - The Metropolitan Museum of Art. [The Art of South and Southeast Asia: A Resource for Educators](https://resources.metmuseum.org/resources/metpublications/pdf/The_Art_of_South_and_Southeast_Asia_A_Resource_for_Educators.pdf). Apartados de iconografía budista.
@@ -2873,3 +2879,5 @@ La iconografía grecorromana de la Madre combina frecuentemente trono, leones, t
 828. [Parco archeologico del Colosseo, The statue of the Magna Mater](https://colosseo.it/en/opere/the-statue-of-the-magna-mater/).
 829. [Digital Egypt, nombres divinos](https://www.ucl.ac.uk/museums-static/digitalegypt/religion/deitiesindex.html).
 830. [Metropolitan Museum, bastón de Òrìṣà Oko](https://www.metmuseum.org/art/collection/search/844646).
+831. [UNESCO, Ifá](https://ich.unesco.org/en/RL/ifa-divination-system-00146).
+832. [UNESCO, bosques sagrados de los mijikenda](https://whc.unesco.org/en/list/1231/).

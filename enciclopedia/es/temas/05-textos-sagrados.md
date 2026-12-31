@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 15574
+palabras: 15630
 fuentes:
   - "https://obnb.uk/p16707532-the-rigveda-the-earliest-religious-poetry-of-india"
   - "https://fid4sa-repository.ub.uni-heidelberg.de/110/1/VedicCanon_1997.pdf"
@@ -2014,6 +2014,10 @@ Pausanias, Catulo, Ovidio, Arnobio y Juliano transmiten versiones y elaboracione
 
 En [[egipto/fundamentos/muerte-y-mas-alla|La muerte y el más allá en Egipto]], el repertorio de los Textos de las Pirámides, Textos de los Ataúdes y Libro de la Salida al Día se estudia como un conjunto histórico de tradiciones, no como volúmenes sucesivos de una biblia canónica. En [[yoruba/fundamentos/orishas|Los orishas]], el Ifá comprende un corpus de 256 odù, poemas y relatos interpretados por especialistas; la transmisión a través de la memoria y formación ritual es esencial y no se reduce a una edición impresa. [891, 892]
 
+### Tradición oral y manuscritos africanos
+
+[[yoruba/fundamentos/ifa-y-la-adivinacion|Ifá y la adivinación]] describe un corpus oral organizado en 256 odù, distinto de un libro cerrado. [[tema:cristianismo-islam-africa|Cristianismo e islam en África]] estudia las tradiciones cristianas en copto y ge’ez y las escrituras ajami, que adaptan caracteres de origen árabe para distintas lenguas africanas. El soporte gráfico no basta para determinar una lengua ni una afiliación. [893, 894]
+
 ## Fuentes
 
 - UNESCO. [Tradition of Vedic chanting](https://ich.unesco.org/en/RL/vedic-chanting-00062).
@@ -3033,3 +3037,5 @@ En [[egipto/fundamentos/muerte-y-mas-alla|La muerte y el más allá en Egipto]],
 890. [Pausanias, Descripción de Grecia 7.17.10](https://beta.perseus.tufts.edu/urn%3Acts%3AGreekLit%3Atlg0525.tlg001.perseus-eng2/section%3A7.17.10/).
 891. [Digital Egypt, Textos de las Pirámides](https://www.ucl.ac.uk/museums-static/digitalegypt/literature/religious/pyramid.html).
 892. [UNESCO, Ifá](https://ich.unesco.org/en/RL/ifa-divination-system-00146).
+893. [UNESCO, Ifá](https://ich.unesco.org/en/RL/ifa-divination-system-00146).
+894. [Boston University, African Ajami Library](https://www.bu.edu/africa/forstudents/alp/lang-teaching-resources/african-ajami-library-aal/).

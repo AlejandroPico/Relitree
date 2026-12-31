@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 15189
+palabras: 15249
 fuentes:
   - "https://fid4sa-repository.ub.uni-heidelberg.de/110/1/VedicCanon_1997.pdf"
   - "https://ich.unesco.org/en/RL/vedic-chanting-00062"
@@ -995,6 +995,8 @@ fuentes:
   - "https://electronicsandbooks.com/edt/manual/Magazine/P/Phoenix%20CA/1996/McLynn%20-%201996%20-%20The%20Fourth-Century%20taurobolium.pdf"
   - "https://www.ucl.ac.uk/museums-static/digitalegypt/religion/deitiescreation.html"
   - "https://nigeriareposit.nln.gov.ng/items/f0b1fddb-f460-43f4-a9b5-e968d6b4449d"
+  - "https://www.slavevoyages.org/"
+  - "https://www.unesco.org/en/general-history-africa"
 ---
 
 # Historia del estudio de las religiones
@@ -2138,6 +2140,10 @@ La inscripción de un altar taurobólico y la narración polémica tardía de Pr
 ### Documentación antigua frente a estudio colonial y etnográfico
 
 En [[egipto/fundamentos/mitos-egipcios-creacion|Mitos egipcios de la creación]] y [[egipto/fundamentos/muerte-y-mas-alla|La muerte y el más allá en Egipto]], el orden de datación del testimonio permite distinguir las formulaciones teológicas del Reino Antiguo y las reinterpretaciones posteriores. En [[yoruba/fundamentos/orishas|Los orishas]] se leen críticamente las observaciones de Ellis de 1894 y los inventarios de Ifẹ̀, junto a estudios modernos y testimonios patrimoniales. Se rechazan las traducciones demonizantes de Èṣù y las equiparaciones entre tradiciones sin examen de sus contextos históricos. [1040, 1041]
+
+### Archivos, testimonios de esclavización y lenguajes coloniales
+
+[[tema:trafico-esclavos-religiones-diaspora|Tráfico de esclavos y religiones de la diáspora]] contrasta archivos comerciales con testimonios de personas esclavizadas y memorias comunitarias. [[tema:religiones-africanas-conceptos-comunes|Religiones africanas: conceptos comunes]] e [[yoruba/fundamentos/ifa-y-la-adivinacion|Ifá y la adivinación]] distinguen las conceptualizaciones de especialistas y comunidades de los vocabularios impuestos por administraciones o investigadores. [[tema:cristianismo-islam-africa|Cristianismo e islam en África]] contextualiza la expansión religiosa en redes africanas anteriores al reparto colonial europeo. [1042, 1043]
 
 ## Fuentes
 
@@ -3322,3 +3328,5 @@ En [[egipto/fundamentos/mitos-egipcios-creacion|Mitos egipcios de la creación]]
 1039. [Neil McLynn, The Fourth-Century Taurobolium](https://electronicsandbooks.com/edt/manual/Magazine/P/Phoenix%20CA/1996/McLynn%20-%201996%20-%20The%20Fourth-Century%20taurobolium.pdf).
 1040. [Digital Egypt, dioses y creación](https://www.ucl.ac.uk/museums-static/digitalegypt/religion/deitiescreation.html).
 1041. [A. B. Ellis, catálogo de la Biblioteca Nacional de Nigeria](https://nigeriareposit.nln.gov.ng/items/f0b1fddb-f460-43f4-a9b5-e968d6b4449d).
+1042. [SlaveVoyages, base de datos histórica](https://www.slavevoyages.org/).
+1043. [UNESCO, Historia general de África](https://www.unesco.org/en/general-history-africa).

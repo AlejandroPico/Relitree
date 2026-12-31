@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 14607
+palabras: 14682
 fuentes:
   - "https://www.pewresearch.org/religion/2025/06/09/hindu-population-change/"
   - "https://pluralism.org/hinduism"
@@ -767,6 +767,8 @@ fuentes:
   - "https://patrimonioypaisaje.madrid.es/portales/monumenta/es/Monumentos-y-Edificios-Singulares/Monumentos/Fuente-de-Cibeles/?vgnextchannel=8fac3cb702aa4510VgnVCM1000008a4a900aRCRD&vgnextfmt=default&vgnextoid=8658091d1b9c4510091d1b9c45102e085a0aRCRD"
   - "https://ich.unesco.org/en/RL/ifa-divination-system-00146"
   - "https://whc.unesco.org/en/list/1118/"
+  - "https://www.pewresearch.org/religion/2025/06/09/religion-in-sub-saharan-africa/"
+  - "https://www.slavevoyages.org/"
 ---
 
 # Mapa religioso actual: demografía y tendencias
@@ -1871,6 +1873,10 @@ Los restos de santuarios, altares y monedas de Cibeles testimonian su difusión 
 
 La religión faraónica no cuenta con un censo actual de practicantes; [[egipto/fundamentos/dioses-antiguo-egipto|Dioses del antiguo Egipto]] y [[egipto/fundamentos/muerte-y-mas-alla|La muerte y el más allá en Egipto]] describen tradiciones antiguas y su evidencia histórica. Para [[yoruba/fundamentos/orishas|Los orishas]], la identidad étnica yoruba, el reconocimiento patrimonial de una práctica y la afiliación religiosa de una persona son variables distintas. No se asigna una cifra mundial de fieles basándose en el número de orishas, lugares reconocidos por la UNESCO o población de lengua yoruba. [805, 806]
 
+### África subsahariana, afiliación y alcance de las estimaciones
+
+En [[tema:cristianismo-islam-africa|Cristianismo e islam en África]], las estimaciones publicadas por Pew en 2025 para 2020 sitúan en torno al 62 % las afiliaciones cristianas y en torno al 33 % las musulmanas de África subsahariana. No son porcentajes de todo el continente ni medidas de exclusividad de prácticas. Los registros de tráfico de personas examinados en [[tema:trafico-esclavos-religiones-diaspora|Tráfico de esclavos y religiones de la diáspora]] son datos históricos de viajes y deportaciones, no censos actuales de una religión. [807, 808]
+
 ## Fuentes
 
 - Conrad Hackett y colaboradores. [How the Global Religious Landscape Changed From 2010 to 2020](https://www.pewresearch.org/religion/2025/06/09/how-the-global-religious-landscape-changed-from-2010-to-2020/). Pew Research Center, 2025.
@@ -2779,3 +2785,5 @@ La religión faraónica no cuenta con un censo actual de practicantes; [[egipto/
 804. [Ayuntamiento de Madrid, Fuente de Cibeles](https://patrimonioypaisaje.madrid.es/portales/monumenta/es/Monumentos-y-Edificios-Singulares/Monumentos/Fuente-de-Cibeles/?vgnextchannel=8fac3cb702aa4510VgnVCM1000008a4a900aRCRD&vgnextfmt=default&vgnextoid=8658091d1b9c4510091d1b9c45102e085a0aRCRD).
 805. [UNESCO, sistema de adivinación de Ifá](https://ich.unesco.org/en/RL/ifa-divination-system-00146).
 806. [UNESCO, bosque sagrado de Òṣun-Òṣogbo](https://whc.unesco.org/en/list/1118/).
+807. [Pew, composición religiosa subsahariana en 2020](https://www.pewresearch.org/religion/2025/06/09/religion-in-sub-saharan-africa/).
+808. [SlaveVoyages, base de datos histórica](https://www.slavevoyages.org/).
