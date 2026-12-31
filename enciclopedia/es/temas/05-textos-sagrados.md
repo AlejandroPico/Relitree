@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 15916
+palabras: 15975
 fuentes:
   - "https://obnb.uk/p16707532-the-rigveda-the-earliest-religious-poetry-of-india"
   - "https://fid4sa-repository.ub.uni-heidelberg.de/110/1/VedicCanon_1997.pdf"
@@ -856,6 +856,8 @@ fuentes:
   - "https://www.cambridge.org/core/journals/journal-of-african-history/article/abs/afrochristian-syncretism-in-the-kingdom-of-kongo/69EF57CF54E05F1654CE75C7F07FDB99"
   - "https://smithsonianassociates.org/ticketing/attachments/262998/pdf/Tell-El-Amarna-Handout-Updated-Date#page=2"
   - "https://academic.oup.com/cairo-scholarship-online/book/13404"
+  - "https://escholarship.org/uc/item/3128r3sw"
+  - "https://onlinelibrary.wiley.com/doi/10.1002/9781119399919.eahaa00443"
 ---
 
 # Textos sagrados del mundo comparados
@@ -2044,6 +2046,12 @@ En la monografía [[bantu|Religiones bantúes]], la memoria transmitida por los 
 El Gran Himno a Atón, conservado en la tumba de Ay, integra los ciclos de luz, sustento y vida en una alabanza regia. Su emplazamiento funerario y su lenguaje cortesano lo distinguen de una escritura normativa de adhesión general: no sabemos que existiera un canon atonista promulgado para todos. Las analogías literarias entre el himno y el salmo 104 requieren valorar la distancia cronológica, las lenguas, las funciones de cada texto y las vías de transmisión; no prueban una filiación del judaísmo desde [[atenismo|Atonismo]]. [903, 904]
 
 
+
+### Inscripciones meroíticas y diferencia entre lectura y traducción
+
+En [[kush|Kush y Meroe]] el paso de inscripciones egipcias a testimonios escritos en meroítico amplía la documentación local. Los valores gráficos de gran parte de los signos se conocen, pero el vocabulario y muchas secuencias siguen siendo insuficientemente comprendidos; las fórmulas funerarias recurrentes no son un canon doctrinal completo. No se inventan traducciones o mitologías para llenar estas lagunas. [905, 906]
+
+
 ## Fuentes
 
 - UNESCO. [Tradition of Vedic chanting](https://ich.unesco.org/en/RL/vedic-chanting-00062).
@@ -3075,3 +3083,5 @@ El Gran Himno a Atón, conservado en la tumba de Ay, integra los ciclos de luz, 
 902. [John K. Thornton, Afro-Christian Syncretism in the Kingdom of Kongo, Journal of African History](https://www.cambridge.org/core/journals/journal-of-african-history/article/abs/afrochristian-syncretism-in-the-kingdom-of-kongo/69EF57CF54E05F1654CE75C7F07FDB99).
 903. [Smithsonian Associates — Traducción del Gran Himno a Atón, material de Tell el-Amarna](https://smithsonianassociates.org/ticketing/attachments/262998/pdf/Tell-El-Amarna-Handout-Updated-Date#page=2).
 904. [Jan Assmann — From Akhenaten to Moses: Ancient Egypt and Religious Change](https://academic.oup.com/cairo-scholarship-online/book/13404).
+905. [Claude Rilly — Meroitic, UCLA Encyclopedia of Egyptology](https://escholarship.org/uc/item/3128r3sw).
+906. [Encyclopedia of Ancient History — Meroitic Language](https://onlinelibrary.wiley.com/doi/10.1002/9781119399919.eahaa00443).

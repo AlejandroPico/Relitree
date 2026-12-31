@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 15532
+palabras: 15594
 fuentes:
   - "https://fid4sa-repository.ub.uni-heidelberg.de/110/1/VedicCanon_1997.pdf"
   - "https://ich.unesco.org/en/RL/vedic-chanting-00062"
@@ -360,6 +360,8 @@ fuentes:
   - "https://www.cambridge.org/core/journals/journal-of-african-history/article/abs/development-of-an-african-catholic-church-in-the-kingdom-of-kongo-149117501/2FB5AD22282AF36704DE49E593623693"
   - "https://academic.oup.com/cairo-scholarship-online/book/13404"
   - "https://www.barpublishing.com/book/private-religion-at-amarna/"
+  - "https://www.mfa.org/exhibitions/nubia"
+  - "https://www.uni-muenster.de/Religion-und-Politik/en/aktuelles/2026/interview_Apedemak_Lohwasser.shtml"
 ---synodalite-et-primaute-au-deuxieme-mille.html"
   - "https://www.oikoumene.org/es/member-churches/serbian-orthodox-church"
   - "https://www.encyclopediaofukraine.com/display.asp?linkpath=pages%5CR%5CU%5CRussianOrthodoxchurch.htm"
@@ -2175,6 +2177,12 @@ La historia genética y lingüística de las expansiones bantúes ha de distingu
 La recuperación de talatat reutilizados, las estelas de fundación y las investigaciones de la ciudad han ampliado las fuentes de estudio del [[atenismo|Atonismo]] más allá de la biografía regia. La interpretación de Jan Assmann del cambio y memoria religiosos puede confrontarse con los objetos domésticos estudiados por Anna Stevens. El exclusivismo monumental, la continuidad de amuletos y la restauración posterior son planos distintos; las analogías con tradiciones abrahámicas no sustituyen evidencias de transmisión. [1054, 1055]
 
 
+
+### Investigación de Kush y revisión del sesgo egiptocéntrico
+
+Las exposiciones del Museum of Fine Arts de Boston y los trabajos sobre realeza meroítica fomentan una interpretación de [[kush|Kush y Meroe]] que reconoce los contactos egipcios sin reducir la creatividad política y religiosa nubia a imitaciones. La relación entre Amón y Apedemak, junto al estudio de necrópolis, inscripciones y grafitos, invita a incorporar fuentes locales y a explicitar sus límites interpretativos. [1056, 1057]
+
+
 ## Fuentes
 
 - Talal Asad. [Genealogies of Religion](https://www.press.jhu.edu/books/title/1644/genealogies-religion). Johns Hopkins University Press, 1993.
@@ -3372,3 +3380,5 @@ La recuperación de talatat reutilizados, las estelas de fundación y las invest
 1053. [John Thornton, The Development of an African Catholic Church in the Kingdom of Kongo, 1491–1750, Journal of African History](https://www.cambridge.org/core/journals/journal-of-african-history/article/abs/development-of-an-african-catholic-church-in-the-kingdom-of-kongo-149117501/2FB5AD22282AF36704DE49E593623693).
 1054. [Jan Assmann — From Akhenaten to Moses: Ancient Egypt and Religious Change](https://academic.oup.com/cairo-scholarship-online/book/13404).
 1055. [Anna Stevens — Private Religion at Amarna, BAR Publishing](https://www.barpublishing.com/book/private-religion-at-amarna/).
+1056. [Museum of Fine Arts Boston — Ancient Nubia Now](https://www.mfa.org/exhibitions/nubia).
+1057. [University of Münster — Angelika Lohwasser, Apedemak and Kushite kingship](https://www.uni-muenster.de/Religion-und-Politik/en/aktuelles/2026/interview_Apedemak_Lohwasser.shtml).

@@ -1,7 +1,7 @@
 ---
 estado: completo
 fase: E01
-palabras: 6573
+palabras: 6635
 ficha_resumen: {"Objeto": "Historia y usos de la categoría de religión", "Enfoques": "Definiciones sustantivas, funcionales e históricas", "Lectura de datos": "Afiliación, práctica y creencias"}
 fuentes:
   - "https://plato.stanford.edu/entries/concept-religion/"
@@ -56,6 +56,8 @@ fuentes:
   - "https://whc.unesco.org/en/list/1231"
   - "https://www.ucl.ac.uk/museums-static/digitalegypt/amarna/belief.html"
   - "https://www.barpublishing.com/book/private-religion-at-amarna/"
+  - "https://www.uni-muenster.de/Religion-und-Politik/en/aktuelles/2026/interview_Apedemak_Lohwasser.shtml"
+  - "https://exhibitions.kelsey.lsa.umich.edu/graffiti-el-kurru/religion.php"
 ---
 
 # Qué es una religión: definiciones y debates
@@ -316,6 +318,12 @@ La categoría [[bantu|Religiones bantúes]] identifica un campo comparativo asoc
 [[atenismo|Atonismo]] plantea un caso de definición histórica de religión que obliga a separar una reforma institucional de una afiliación personal. La concentración del culto estatal en Atón, los cambios de nombres y el papel mediador de la familia real descritos para Ajetatón no permiten medir qué creían todos sus habitantes. La investigación de imágenes protectoras y objetos rituales de los hogares documenta la convivencia de prácticas diversas. Monoteísmo y monolatría son categorías analíticas cuyo alcance ha de justificarse con fuentes, y no equivalen a un censo antiguo. [51, 52]
 
 
+
+### Kush: continuidad, contacto y apropiación
+
+La [[kush|Religión de Kush y Meroe]] permite distinguir contacto histórico de una derivación doctrinal exhaustiva. La presencia de Amón y convenciones funerarias egipcias junto a Apedemak y desarrollos nubios propios demuestra una apropiación activa, no un panteón uniformemente impuesto desde el norte. Los templos de diferentes centros permiten comparar el culto estatal y, mediante objetos y grafitos, algunas prácticas de otros agentes. [53, 54]
+
+
 ## Fuentes
 
 1. Kevin Schilbrack. [The Concept of Religion](https://plato.stanford.edu/entries/concept-religion/). Stanford Encyclopedia of Philosophy.
@@ -372,3 +380,5 @@ La categoría [[bantu|Religiones bantúes]] identifica un campo comparativo asoc
 50. [Sacred Mijikenda Kaya Forests, Centro del Patrimonio Mundial, UNESCO](https://whc.unesco.org/en/list/1231).
 51. [UCL Digital Egypt — Amarna Belief](https://www.ucl.ac.uk/museums-static/digitalegypt/amarna/belief.html).
 52. [Anna Stevens — Private Religion at Amarna, BAR Publishing](https://www.barpublishing.com/book/private-religion-at-amarna/).
+53. [University of Münster — Angelika Lohwasser, Apedemak and Kushite kingship](https://www.uni-muenster.de/Religion-und-Politik/en/aktuelles/2026/interview_Apedemak_Lohwasser.shtml).
+54. [Kelsey Museum of Archaeology, University of Michigan — Religion in Ancient Kush](https://exhibitions.kelsey.lsa.umich.edu/graffiti-el-kurru/religion.php).

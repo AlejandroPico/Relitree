@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 15167
+palabras: 15239
 fuentes:
   - "https://fid4sa-repository.ub.uni-heidelberg.de/110/1/VedicCanon_1997.pdf"
   - "https://vedicheritage.gov.in/introduction/"
@@ -960,6 +960,8 @@ fuentes:
   - "https://ich.unesco.org/es/RL/el-vimbuza-danza-de-la-curacion-00158"
   - "https://www.metmuseum.org/essays/art-architecture-and-the-city-in-the-reign-of-amenhotep-iv-akhenaten-ca-13531336-b-c"
   - "https://www.amarnaproject.com/amarna-the-place/boundary-stelae/"
+  - "https://www.dainst.org/en/research/projects/musawwarat-es-sufra-sudan-musawwarat-project/5815"
+  - "https://escholarship.org/uc/item/3128r3sw"
 ---
 
 # Glosario general
@@ -2272,6 +2274,12 @@ Una recensión es una forma textual identificable dentro de la transmisión de u
 **Atón**: poder solar representado por un disco cuyos rayos concluyen en manos; su culto estatal se concentró durante el reinado de Akenatón. **Ajetatón**: Horizonte de Atón, capital fundada en el actual Amarna. **Talatat**: bloques de piedra de formato relativamente pequeño empleados en los proyectos constructivos del periodo, muchos reutilizados después. **Exclusivismo cultual**: restricción de la legitimidad pública del culto; no equivale automáticamente a una negación ontológica universal de otros seres divinos. Véase [[atenismo|Atonismo]]. [1006, 1007]
 
 
+
+### Vocabulario de Kush y Meroe
+
+**Napata**: centro de poder y culto kushita asociado a Gebel Barkal y a la primera etapa del segundo reino de Kush. **Apedemak**: divinidad leonina de especial importancia meroítica. **Kandake**: título de la realeza femenina, no un nombre propio genérico. **Hafir**: depósito de agua; el de Musawwarat es-Sufra forma parte de su infraestructura. **Meroítico**: lengua antigua de comprensión parcial y sistema gráfico propio derivado de signos egipcios. Véase [[kush|Religión de Kush y Meroe]]. [1008, 1009]
+
+
 ## Fuentes
 
 - Relitree. [Guía para agentes y colaboradores](https://github.com/AlejandroPico/Relitree/blob/main/agentes.md).
@@ -3416,3 +3424,5 @@ Una recensión es una forma textual identificable dentro de la transmisión de u
 1005. [El Vimbuza, danza de la curación, UNESCO](https://ich.unesco.org/es/RL/el-vimbuza-danza-de-la-curacion-00158).
 1006. [Metropolitan Museum of Art — Art, Architecture, and the City in the Reign of Amenhotep IV / Akhenaten](https://www.metmuseum.org/essays/art-architecture-and-the-city-in-the-reign-of-amenhotep-iv-akhenaten-ca-13531336-b-c).
 1007. [Amarna Project — Boundary Stelae](https://www.amarnaproject.com/amarna-the-place/boundary-stelae/).
+1008. [Deutsches Archäologisches Institut — Musawwarat es-Sufra, Sudan](https://www.dainst.org/en/research/projects/musawwarat-es-sufra-sudan-musawwarat-project/5815).
+1009. [Claude Rilly — Meroitic, UCLA Encyclopedia of Egyptology](https://escholarship.org/uc/item/3128r3sw).

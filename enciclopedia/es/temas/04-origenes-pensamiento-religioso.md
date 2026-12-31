@@ -1,7 +1,7 @@
 ---
 estado: completo
 fase: E01
-palabras: 8099
+palabras: 8160
 ficha_resumen: {"Objeto": "Evidencias arqueológicas anteriores a los testimonios escritos", "Casos": "África meridional, Asia occidental, meridional, oriental y sudoriental; Europa", "Método": "Contexto, datación e interpretación"}
 fuentes:
   - "https://humanorigins.si.edu/evidence/behavior/burial"
@@ -144,6 +144,8 @@ fuentes:
   - "https://whc.unesco.org/en/list/364"
   - "https://www.amarnaproject.com/amarna-the-place/boundary-stelae/"
   - "https://www.amarnaproject.com/our-work/excavation-and-survey/great-aten-temple-background/"
+  - "https://www.si.edu/exhibitions/ancient-nubian-city-kerma-2500-1500-bc%3Aevent-exhib-1234"
+  - "https://whc.unesco.org/es/list/1073/"
 ---
 
 # Los orígenes del pensamiento religioso en la prehistoria
@@ -538,6 +540,12 @@ Estudios de datos lingüísticos, arqueológicos y genómicos sobre la expansió
 El caso de [[atenismo|Atonismo]] difiere de una reconstrucción de creencias prehistóricas por la presencia de inscripciones, monumentos fechables y una ciudad de duración relativamente breve. Las estelas fronterizas de Ajetatón vinculan un programa de culto a un territorio, mientras que los restos del Gran Templo de Atón permiten examinar su realización material. La presencia de patios abiertos al disco no implica acceso indiscriminado al recinto. La arqueología puede confrontar el discurso de fundación con edificios, objetos y secuencias de uso. [195, 196]
 
 
+
+### Kerma y los contextos anteriores a Napata
+
+Las estructuras monumentales de Kerma y las necrópolis nubias anteriores al periodo napata muestran una capacidad institucional que impide presentar [[kush|Kush y Meroe]] como iniciados únicamente por la presencia egipcia. La deffufa de adobe, la arquitectura napata de Gebel Barkal y los monumentos meroíticos corresponden a épocas y organizaciones diferentes. Las evidencias materiales deben situarse cronológicamente antes de establecer vínculos doctrinales. [197, 198]
+
+
 ## Fuentes
 
 1. Smithsonian Institution, Human Origins Program. [Burial](https://humanorigins.si.edu/evidence/behavior/burial).
@@ -775,3 +783,5 @@ El caso de [[atenismo|Atonismo]] difiere de una reconstrucción de creencias pre
 194. [Great Zimbabwe National Monument, UNESCO](https://whc.unesco.org/en/list/364).
 195. [Amarna Project — Boundary Stelae](https://www.amarnaproject.com/amarna-the-place/boundary-stelae/).
 196. [Amarna Project — Great Aten Temple](https://www.amarnaproject.com/our-work/excavation-and-survey/great-aten-temple-background/).
+197. [Smithsonian Institution — The Ancient Nubian City of Kerma, 2500–1500 B.C.](https://www.si.edu/exhibitions/ancient-nubian-city-kerma-2500-1500-bc%3Aevent-exhib-1234).
+198. [UNESCO — Gebel Barkal y los sitios de la región de Napata](https://whc.unesco.org/es/list/1073/).

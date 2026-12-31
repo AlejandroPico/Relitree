@@ -797,8 +797,8 @@
  },
  "kush": {
   "nombre": "Religión de Kush y Meroe",
-  "alias": [],
-  "resumen": "Culto nubio que adoptó a Amón y creó dioses propios como el león Apedemak."
+  "alias": ["Religión kushita", "Religión napata", "Religión meroítica"],
+  "resumen": "Tradiciones religiosas de los reinos nubios de Napata y Meroe: Amón, Apedemak, templos, realeza y culto funerario; desarrollos propios en diálogo con Egipto."
  },
  "lapita": {
   "nombre": "Tradición lapita",

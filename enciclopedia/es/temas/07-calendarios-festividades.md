@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 14561
+palabras: 14620
 fuentes:
   - "https://books.google.com/books?vid=ISBN0521438780"
   - "https://academic.oup.com/book/36659"
@@ -610,6 +610,8 @@ fuentes:
   - "https://ich.unesco.org/es/RL/la-mascarada-makishi-00140"
   - "https://www.amarnaproject.com/our-work/excavation-and-survey/great-aten-temple-background/"
   - "https://smithsonianassociates.org/ticketing/attachments/262998/pdf/Tell-El-Amarna-Handout-Updated-Date#page=2"
+  - "https://exhibitions.kelsey.lsa.umich.edu/graffiti-el-kurru/temple.php"
+  - "https://exhibitions.kelsey.lsa.umich.edu/graffiti-el-kurru/musawwarat.php"
 ---Ritual-Alliences-of-the-Putian-Plains-.pdf#page=175"
   - "https://crlhd.xmu.edu.cn/virtual_attach_file.vsb?afc=bnNlEbnNQ7M8UsLe7n7MmNDUz74MRTyVozLDo7WknRrkUmN0gihFp2hmCIa0UYyDLYyiU1h7MR7PLmUPoll8M4vYM7CbM7CPLNWknzU4U4MFUzf7ozGYU4AFU4N8Lm7bgjfNQmOeoRl8LzvioICxLDUDLY88CIligIVtMD7xQIU8LD7DoInNQmCDgjfNQmOeCsWOq2U0qIbtpYyPLRLig4UPMz-Jqdhnx&e=.pdf&nid=4152&oid=2097398489&tid=1035#page=261"
   - "https://www.seicho-no-ie.org/eng/about/"
@@ -1855,6 +1857,12 @@ La mascarada Makishi se documenta al cierre del mukanda en comunidades de Zambia
 El Gran Himno a Atón contrapone el reposo nocturno y la renovación de la actividad al amanecer. En los templos solares, los patios abiertos relacionaban las ofrendas con la luminosidad del día y la organización de recursos materiales. Sin embargo, la presencia de instalaciones y representaciones de ceremonias no permite reconstruir un calendario anual completo de [[atenismo|Atonismo]]; no se asignan festividades o fechas litúrgicas sin documentos específicos. [742, 743]
 
 
+
+### Peregrinación, ofrendas y recintos meroíticos
+
+La evidencia de grafitos devocionales en Musawwarat es-Sufra y de un templo funerario en El Kurru permite contextualizar visitas y actividades ceremoniales de [[kush|Kush y Meroe]]. La instalación hidráulica de Musawwarat hacía posible mantener actividades en el interior, pero ni la existencia de recintos ni las inscripciones fragmentarias permiten asignar fechas de fiesta o reconstruir un calendario anual fijo. [744, 745]
+
+
 ## Fuentes
 
 - U.S. Naval Observatory. [Introduction to Calendars](https://aa.usno.navy.mil/faq/calendars).
@@ -2705,3 +2713,5 @@ El Gran Himno a Atón contrapone el reposo nocturno y la renovación de la activ
 741. [La mascarada Makishi, UNESCO, Patrimonio Cultural Inmaterial](https://ich.unesco.org/es/RL/la-mascarada-makishi-00140).
 742. [Amarna Project — Great Aten Temple](https://www.amarnaproject.com/our-work/excavation-and-survey/great-aten-temple-background/).
 743. [Smithsonian Associates — Traducción del Gran Himno a Atón, material de Tell el-Amarna](https://smithsonianassociates.org/ticketing/attachments/262998/pdf/Tell-El-Amarna-Handout-Updated-Date#page=2).
+744. [Kelsey Museum — El-Kurru funerary temple](https://exhibitions.kelsey.lsa.umich.edu/graffiti-el-kurru/temple.php).
+745. [Kelsey Museum — Musawwarat es-Sufra](https://exhibitions.kelsey.lsa.umich.edu/graffiti-el-kurru/musawwarat.php).

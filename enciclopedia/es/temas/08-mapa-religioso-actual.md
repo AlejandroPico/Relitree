@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 14951
+palabras: 15004
 fuentes:
   - "https://www.pewresearch.org/religion/2025/06/09/hindu-population-change/"
   - "https://pluralism.org/hinduism"
@@ -775,6 +775,8 @@ fuentes:
   - "https://pages.uoregon.edu/dlpayne/Nilotic/NiloticFamily.htm"
   - "https://www.amarnaproject.com/about-amarna/"
   - "https://digitalkarnak.ucsc.edu/restoration-stela-of-tutankhamen/"
+  - "https://whc.unesco.org/es/list/1073/"
+  - "https://whc.unesco.org/en/list/1336/"
 ---
 
 # Mapa religioso actual: demografía y tendencias
@@ -1901,6 +1903,12 @@ No es posible asignar una cifra agregada de fieles a [[bantu|Religiones bantúes
 [[atenismo|Atonismo]] pertenece a la historia del Reino Nuevo egipcio y su programa institucional desapareció con la restauración de los antiguos cultos. No se conoce una continuidad comunitaria antigua autónoma hasta el presente ni puede calcularse un porcentaje de habitantes de Ajetatón adheridos a la reforma. Las fechas convencionales del árbol describen un episodio histórico, no una serie de afiliación. Los datos arqueológicos de vivienda y cementerio caracterizan prácticas o condiciones de vida, no respuestas individuales a una encuesta. [815, 816]
 
 
+
+### Nubia antigua y la cartografía actual
+
+La [[kush|Religión de Kush y Meroe]] se documenta mediante sitios del actual Sudán y sur de Egipto. No se conoce una cifra censal de seguidores antiguos ni una continuidad confesional meroítica autónoma demostrada hasta hoy. El patrimonio de Gebel Barkal, Meroe, Naqa y Musawwarat no constituye una adscripción religiosa de sus visitantes modernos. [817, 818]
+
+
 ## Fuentes
 
 - Conrad Hackett y colaboradores. [How the Global Religious Landscape Changed From 2010 to 2020](https://www.pewresearch.org/religion/2025/06/09/how-the-global-religious-landscape-changed-from-2010-to-2020/). Pew Research Center, 2025.
@@ -2819,3 +2827,5 @@ No es posible asignar una cifra agregada de fieles a [[bantu|Religiones bantúes
 814. [How religious groups' sizes changed in sub-Saharan Africa, 2010–2020, Pew Research Center, 2025](https://www.pewresearch.org/religion/2025/06/09/religion-in-sub-saharan-africa/).
 815. [Amarna Project — About Amarna](https://www.amarnaproject.com/about-amarna/).
 816. [Digital Karnak — Restoration Stela of Tutankhamen](https://digitalkarnak.ucsc.edu/restoration-stela-of-tutankhamen/).
+817. [UNESCO — Gebel Barkal y los sitios de la región de Napata](https://whc.unesco.org/es/list/1073/).
+818. [UNESCO — Archaeological Sites of the Island of Meroe](https://whc.unesco.org/en/list/1336/).

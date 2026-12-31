@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 15258
+palabras: 15339
 fuentes:
   - "https://academic.oup.com/book/50014/chapter-abstract/422709244"
   - "https://gretil.sub.uni-goettingen.de/gretil.htm"
@@ -134,6 +134,8 @@ fuentes:
   - "https://www.metmuseum.org/art/collection/search/312177"
   - "https://www.metmuseum.org/art/collection/search/558139"
   - "https://commons.wikimedia.org/wiki/File:House_Altar_Akhenaten_Nefertiti_Berlin.jpg"
+  - "https://www.uni-muenster.de/Religion-und-Politik/en/aktuelles/2026/interview_Apedemak_Lohwasser.shtml"
+  - "https://www.metmuseum.org/art/collection/search/547771"
 ---the-grand-istiqlal-mosque"
   - "https://commons.wikimedia.org/wiki/File:Masjid_Istiqlal_Jakarta.jpg"
   - "https://www.metmuseum.org/art/collection/search/451725"
@@ -1954,6 +1956,12 @@ Una figura Mangaaka vinculada a procedimientos kongo, una máscara kifwebe luba 
 El [[atenismo|atonismo]] de Amarna introduce una iconografía del disco solar del que descienden rayos rematados por manos. Las manos que acercan el anj a la familia real expresan una donación de vida, no una ilustración astronómica neutral. El contraste con otras imágenes solares egipcias es relevante, pero la persistencia de imágenes protectoras en la vida doméstica desaconseja definir todo el periodo como anicónico. Un talatat, un altar doméstico y una inscripción abierta al paisaje son soportes diferentes de la expresión religiosa. [842, 843]
 
 
+
+### Carnero, león y realeza kushita
+
+En los templos y objetos de [[kush|Kush y Meroe]], la iconografía de Amón y sus manifestaciones relacionadas con el carnero coexiste con la de Apedemak, de carácter leonino. El león se vincula en diversos relieves a protección y poder regio; una forma animal no identifica por sí sola el destinatario de cada culto ni autoriza a colapsar figuras egipcias y nubias en una identidad. El amuleto de cabeza de carnero de procedencia kushita permite comparar la imagen corporal con la monumental. [844, 845]
+
+
 ## Fuentes
 
 - The Metropolitan Museum of Art. [The Art of South and Southeast Asia: A Resource for Educators](https://resources.metmuseum.org/resources/metpublications/pdf/The_Art_of_South_and_Southeast_Asia_A_Resource_for_Educators.pdf). Apartados de iconografía budista.
@@ -2921,3 +2929,5 @@ El [[atenismo|atonismo]] de Amarna introduce una iconografía del disco solar de
 841. [Kifwebe (mask), Metropolitan Museum of Art](https://www.metmuseum.org/art/collection/search/312177).
 842. [Metropolitan Museum of Art — Relief showing the Aten interacting with the queen](https://www.metmuseum.org/art/collection/search/558139).
 843. [Fotografía: House Altar Akhenaten Nefertiti Berlin.jpg — Andreas Praefcke (DP)](https://commons.wikimedia.org/wiki/File:House_Altar_Akhenaten_Nefertiti_Berlin.jpg).
+844. [University of Münster — Angelika Lohwasser, Apedemak and Kushite kingship](https://www.uni-muenster.de/Religion-und-Politik/en/aktuelles/2026/interview_Apedemak_Lohwasser.shtml).
+845. [Metropolitan Museum of Art — Ram's-head Amulet](https://www.metmuseum.org/art/collection/search/547771).

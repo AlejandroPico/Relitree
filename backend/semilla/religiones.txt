@@ -23,7 +23,7 @@ nilo|Religiones nilóticas|afr|-3000||mon|2|afr-msa||Tradiciones de comunidades 
 bereber|Religión bereber antigua|afr|-3000|700|pol|2|afr-msa|egipto,punica|Cultos antiguos del Magreb y Sáhara documentados por monumentos, inscripciones y fuentes clásicas; transformaciones locales en contextos púnicos, romanos y tardíos, sin panteón común reconstruible.
 egipto|Religión del antiguo Egipto|afr|-3100|540|pol|5|afr-msa||Cultos del valle del Nilo, realeza sagrada, maat, rituales templarios y funerarios, piedad cotidiana y numerosas deidades. Sus antecedentes prehistóricos no establecen una filiación doctrinal directa con la Edad de Piedra Media.
 atenismo|Atonismo|afr|-1350|-1335|mon|1|egipto||Reforma solar de Akenatón en el Reino Nuevo: culto estatal exclusivo a Atón y mediación de la familia real; restaurado el culto tradicional tras su reinado. Persistieron prácticas privadas; su clasificación monoteísta es debatida.
-kush|Religión de Kush y Meroe|afr|-1000|350|pol|2|egipto||Culto nubio que adoptó a Amón y creó dioses propios como el león Apedemak.
+kush|Religión de Kush y Meroe|afr|-1000|350|pol|2|egipto||Tradiciones religiosas de los reinos nubios de Napata y Meroe: Amón, Apedemak, templos, realeza y culto funerario; desarrollos propios en diálogo con Egipto.
 punica|Religión púnica|afr|-800|-146|pol|2|fenicia||Religión de Cartago, heredera de la fenicia, presidida por Baal Hammón y Tanit.
 yoruba|Religión yoruba|afr|-500||pol|3|afr-oeste||Tradición de Ifé y Oyo: el creador Olodumare, los orishas y el sistema adivinatorio de Ifá.
 igbo|Odinani (religión igbo)|afr|900||pol|1|afr-oeste||Religión del pueblo igbo: el dios Chukwu, la diosa de la tierra Ala y el espíritu personal o chi.
