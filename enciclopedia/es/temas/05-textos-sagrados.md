@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 15832
+palabras: 15916
 fuentes:
   - "https://obnb.uk/p16707532-the-rigveda-the-earliest-religious-poetry-of-india"
   - "https://fid4sa-repository.ub.uni-heidelberg.de/110/1/VedicCanon_1997.pdf"
@@ -854,6 +854,8 @@ fuentes:
   - "https://www.metmuseum.org/art/collection/search/690570"
   - "https://www.cambridge.org/core/journals/journal-of-african-history/article/abs/development-of-an-african-catholic-church-in-the-kingdom-of-kongo-149117501/2FB5AD22282AF36704DE49E593623693"
   - "https://www.cambridge.org/core/journals/journal-of-african-history/article/abs/afrochristian-syncretism-in-the-kingdom-of-kongo/69EF57CF54E05F1654CE75C7F07FDB99"
+  - "https://smithsonianassociates.org/ticketing/attachments/262998/pdf/Tell-El-Amarna-Handout-Updated-Date#page=2"
+  - "https://academic.oup.com/cairo-scholarship-online/book/13404"
 ---
 
 # Textos sagrados del mundo comparados
@@ -2036,6 +2038,12 @@ En [[bereber|Religión bereber antigua]], textos votivos líbicos, púnicos, gri
 
 En la monografía [[bantu|Religiones bantúes]], la memoria transmitida por los miembros de asociaciones que utilizan lukasa luba muestra la diferencia entre un soporte mnemónico y una escritura canónica. La historia de la Iglesia católica del antiguo Kongo permite estudiar procesos de traducción y reformulación local de conceptos cristianos. Los nombres de entidades documentados en distintas lenguas no forman un texto sagrado compartido. [900, 901, 902]
 
+
+### Himnos de Amarna frente a un canon confesional
+
+El Gran Himno a Atón, conservado en la tumba de Ay, integra los ciclos de luz, sustento y vida en una alabanza regia. Su emplazamiento funerario y su lenguaje cortesano lo distinguen de una escritura normativa de adhesión general: no sabemos que existiera un canon atonista promulgado para todos. Las analogías literarias entre el himno y el salmo 104 requieren valorar la distancia cronológica, las lenguas, las funciones de cada texto y las vías de transmisión; no prueban una filiación del judaísmo desde [[atenismo|Atonismo]]. [903, 904]
+
+
 ## Fuentes
 
 - UNESCO. [Tradition of Vedic chanting](https://ich.unesco.org/en/RL/vedic-chanting-00062).
@@ -3065,3 +3073,5 @@ En la monografía [[bantu|Religiones bantúes]], la memoria transmitida por los 
 900. [Lukasa (memory board), Metropolitan Museum of Art](https://www.metmuseum.org/art/collection/search/690570).
 901. [John Thornton, The Development of an African Catholic Church in the Kingdom of Kongo, 1491–1750, Journal of African History](https://www.cambridge.org/core/journals/journal-of-african-history/article/abs/development-of-an-african-catholic-church-in-the-kingdom-of-kongo-149117501/2FB5AD22282AF36704DE49E593623693).
 902. [John K. Thornton, Afro-Christian Syncretism in the Kingdom of Kongo, Journal of African History](https://www.cambridge.org/core/journals/journal-of-african-history/article/abs/afrochristian-syncretism-in-the-kingdom-of-kongo/69EF57CF54E05F1654CE75C7F07FDB99).
+903. [Smithsonian Associates — Traducción del Gran Himno a Atón, material de Tell el-Amarna](https://smithsonianassociates.org/ticketing/attachments/262998/pdf/Tell-El-Amarna-Handout-Updated-Date#page=2).
+904. [Jan Assmann — From Akhenaten to Moses: Ancient Egypt and Religious Change](https://academic.oup.com/cairo-scholarship-online/book/13404).

@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 15177
+palabras: 15258
 fuentes:
   - "https://academic.oup.com/book/50014/chapter-abstract/422709244"
   - "https://gretil.sub.uni-goettingen.de/gretil.htm"
@@ -132,6 +132,8 @@ fuentes:
   - "https://www.metmuseum.org/art/collection/search/320053"
   - "https://www.metmuseum.org/art/collection/search/690570"
   - "https://www.metmuseum.org/art/collection/search/312177"
+  - "https://www.metmuseum.org/art/collection/search/558139"
+  - "https://commons.wikimedia.org/wiki/File:House_Altar_Akhenaten_Nefertiti_Berlin.jpg"
 ---the-grand-istiqlal-mosque"
   - "https://commons.wikimedia.org/wiki/File:Masjid_Istiqlal_Jakarta.jpg"
   - "https://www.metmuseum.org/art/collection/search/451725"
@@ -1946,6 +1948,12 @@ En [[origen|Primeros comportamientos simbólicos]] y [[afr-msa|Simbolismo de la 
 
 Una figura Mangaaka vinculada a procedimientos kongo, una máscara kifwebe luba o songye y una tabla de memoria lukasa tienen historias y funciones diferentes. El sentido de una pieza no se infiere exclusivamente de su aspecto en una colección museística. El taburete ancestral de [[bantu|Religiones bantúes]] es un motivo editorial de Relitree, no un emblema oficial general. [839, 840, 841]
 
+
+### Disco, rayos y manos: signo de mediación
+
+El [[atenismo|atonismo]] de Amarna introduce una iconografía del disco solar del que descienden rayos rematados por manos. Las manos que acercan el anj a la familia real expresan una donación de vida, no una ilustración astronómica neutral. El contraste con otras imágenes solares egipcias es relevante, pero la persistencia de imágenes protectoras en la vida doméstica desaconseja definir todo el periodo como anicónico. Un talatat, un altar doméstico y una inscripción abierta al paisaje son soportes diferentes de la expresión religiosa. [842, 843]
+
+
 ## Fuentes
 
 - The Metropolitan Museum of Art. [The Art of South and Southeast Asia: A Resource for Educators](https://resources.metmuseum.org/resources/metpublications/pdf/The_Art_of_South_and_Southeast_Asia_A_Resource_for_Educators.pdf). Apartados de iconografía budista.
@@ -2911,3 +2919,5 @@ Una figura Mangaaka vinculada a procedimientos kongo, una máscara kifwebe luba 
 839. [Mangaaka Power Figure (Nkisi N’Kondi), Metropolitan Museum of Art](https://www.metmuseum.org/art/collection/search/320053).
 840. [Lukasa (memory board), Metropolitan Museum of Art](https://www.metmuseum.org/art/collection/search/690570).
 841. [Kifwebe (mask), Metropolitan Museum of Art](https://www.metmuseum.org/art/collection/search/312177).
+842. [Metropolitan Museum of Art — Relief showing the Aten interacting with the queen](https://www.metmuseum.org/art/collection/search/558139).
+843. [Fotografía: House Altar Akhenaten Nefertiti Berlin.jpg — Andreas Praefcke (DP)](https://commons.wikimedia.org/wiki/File:House_Altar_Akhenaten_Nefertiti_Berlin.jpg).

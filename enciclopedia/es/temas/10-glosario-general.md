@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 15094
+palabras: 15167
 fuentes:
   - "https://fid4sa-repository.ub.uni-heidelberg.de/110/1/VedicCanon_1997.pdf"
   - "https://vedicheritage.gov.in/introduction/"
@@ -958,6 +958,8 @@ fuentes:
   - "https://www.metmuseum.org/art/collection/search/312177"
   - "https://whc.unesco.org/en/list/1231"
   - "https://ich.unesco.org/es/RL/el-vimbuza-danza-de-la-curacion-00158"
+  - "https://www.metmuseum.org/essays/art-architecture-and-the-city-in-the-reign-of-amenhotep-iv-akhenaten-ca-13531336-b-c"
+  - "https://www.amarnaproject.com/amarna-the-place/boundary-stelae/"
 ---
 
 # Glosario general
@@ -2264,6 +2266,12 @@ Una recensión es una forma textual identificable dentro de la transmisión de u
 
 **Nkisi / minkisi:** singular y plural kongo para un conjunto de objetos de poder y prácticas vinculadas. **Lukasa:** soporte mnemónico luba utilizado por especialistas de la memoria. **Kifwebe:** denominación de máscaras con usos específicos luba y songye. **Kaya:** asentamientos históricos y bosques de especial importancia para los mijikenda. **Vimbuza:** tradición de curación mediante música y danza entre los tumbuka en Malawi. Véase [[bantu|Religiones bantúes]]. [1001, 1002, 1003, 1004, 1005]
 
+
+### Vocabulario del Atonismo
+
+**Atón**: poder solar representado por un disco cuyos rayos concluyen en manos; su culto estatal se concentró durante el reinado de Akenatón. **Ajetatón**: Horizonte de Atón, capital fundada en el actual Amarna. **Talatat**: bloques de piedra de formato relativamente pequeño empleados en los proyectos constructivos del periodo, muchos reutilizados después. **Exclusivismo cultual**: restricción de la legitimidad pública del culto; no equivale automáticamente a una negación ontológica universal de otros seres divinos. Véase [[atenismo|Atonismo]]. [1006, 1007]
+
+
 ## Fuentes
 
 - Relitree. [Guía para agentes y colaboradores](https://github.com/AlejandroPico/Relitree/blob/main/agentes.md).
@@ -3406,3 +3414,5 @@ Una recensión es una forma textual identificable dentro de la transmisión de u
 1003. [Kifwebe (mask), Metropolitan Museum of Art](https://www.metmuseum.org/art/collection/search/312177).
 1004. [Sacred Mijikenda Kaya Forests, Centro del Patrimonio Mundial, UNESCO](https://whc.unesco.org/en/list/1231).
 1005. [El Vimbuza, danza de la curación, UNESCO](https://ich.unesco.org/es/RL/el-vimbuza-danza-de-la-curacion-00158).
+1006. [Metropolitan Museum of Art — Art, Architecture, and the City in the Reign of Amenhotep IV / Akhenaten](https://www.metmuseum.org/essays/art-architecture-and-the-city-in-the-reign-of-amenhotep-iv-akhenaten-ca-13531336-b-c).
+1007. [Amarna Project — Boundary Stelae](https://www.amarnaproject.com/amarna-the-place/boundary-stelae/).

@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 15459
+palabras: 15532
 fuentes:
   - "https://fid4sa-repository.ub.uni-heidelberg.de/110/1/VedicCanon_1997.pdf"
   - "https://ich.unesco.org/en/RL/vedic-chanting-00062"
@@ -358,6 +358,8 @@ fuentes:
   - "https://www.nature.com/articles/s41586-023-06770-6"
   - "https://www.metmuseum.org/exhibitions/listings/2015/kongo/blog/posts/deconsecration-mangaaka-figures-africa"
   - "https://www.cambridge.org/core/journals/journal-of-african-history/article/abs/development-of-an-african-catholic-church-in-the-kingdom-of-kongo-149117501/2FB5AD22282AF36704DE49E593623693"
+  - "https://academic.oup.com/cairo-scholarship-online/book/13404"
+  - "https://www.barpublishing.com/book/private-religion-at-amarna/"
 ---synodalite-et-primaute-au-deuxieme-mille.html"
   - "https://www.oikoumene.org/es/member-churches/serbian-orthodox-church"
   - "https://www.encyclopediaofukraine.com/display.asp?linkpath=pages%5CR%5CU%5CRussianOrthodoxchurch.htm"
@@ -2167,6 +2169,12 @@ En [[egipto/fundamentos/mitos-egipcios-creacion|Mitos egipcios de la creación]]
 
 La historia genética y lingüística de las expansiones bantúes ha de distinguirse de los testimonios de religiones particulares. El análisis histórico de la Iglesia del Kongo muestra la agencia de autoridades africanas y las investigaciones sobre Mangaaka documentan las modificaciones y pérdidas de componentes de piezas recolectadas para museos. Véase [[bantu|Religiones bantúes]]. [1051, 1052, 1053]
 
+
+### Akenatón, arqueología y debate sobre el monoteísmo
+
+La recuperación de talatat reutilizados, las estelas de fundación y las investigaciones de la ciudad han ampliado las fuentes de estudio del [[atenismo|Atonismo]] más allá de la biografía regia. La interpretación de Jan Assmann del cambio y memoria religiosos puede confrontarse con los objetos domésticos estudiados por Anna Stevens. El exclusivismo monumental, la continuidad de amuletos y la restauración posterior son planos distintos; las analogías con tradiciones abrahámicas no sustituyen evidencias de transmisión. [1054, 1055]
+
+
 ## Fuentes
 
 - Talal Asad. [Genealogies of Religion](https://www.press.jhu.edu/books/title/1644/genealogies-religion). Johns Hopkins University Press, 1993.
@@ -3362,3 +3370,5 @@ La historia genética y lingüística de las expansiones bantúes ha de distingu
 1051. [Fortes avances en genética de la expansión bantú: The genetic legacy of the expansion of Bantu-speaking peoples in Africa (Nature, 2023)](https://www.nature.com/articles/s41586-023-06770-6).
 1052. [Zachary Kingdon, The Deconsecration of Mangaaka Figures in Africa, Metropolitan Museum of Art, 2015](https://www.metmuseum.org/exhibitions/listings/2015/kongo/blog/posts/deconsecration-mangaaka-figures-africa).
 1053. [John Thornton, The Development of an African Catholic Church in the Kingdom of Kongo, 1491–1750, Journal of African History](https://www.cambridge.org/core/journals/journal-of-african-history/article/abs/development-of-an-african-catholic-church-in-the-kingdom-of-kongo-149117501/2FB5AD22282AF36704DE49E593623693).
+1054. [Jan Assmann — From Akhenaten to Moses: Ancient Egypt and Religious Change](https://academic.oup.com/cairo-scholarship-online/book/13404).
+1055. [Anna Stevens — Private Religion at Amarna, BAR Publishing](https://www.barpublishing.com/book/private-religion-at-amarna/).

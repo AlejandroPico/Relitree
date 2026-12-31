@@ -1258,6 +1258,8 @@ Las primeras entregas cubren los movimientos judíos modernos. Los Saduceos se s
 
 ## Fase E57 · África · tradiciones (1/3)
 
+**Entrega 57.10.** Relitree 1.8.198. E57.10: Atonismo, 10577 palabras de cuerpo, 11 fotografías documentales distintas acreditadas y verificadas, ningún esquema nuevo y 49 referencias numeradas. Comprende las raíces solares, Karnak, las estelas y la fundación de Ajetatón, el Gran Himno, templos, iconografía, Nefertiti, corte, religión doméstica, cementerios, diplomacia y restauración. Se distingue el exclusivismo del culto estatal de las prácticas privadas y del debate sobre monoteísmo; sin filiación demostrada con religiones abrahámicas ni demografía inventada. Actualización acumulativa de E01 (03–10), resumen, alias y semilla. E57: 10/12. Siguiente: Religión de Kush y Meroe (E57.11, kush).
+
 **Entrega 57.9.** Relitree 1.8.197. E57.9: Religiones bantúes, 10328 palabras de cuerpo, 11 fotografías documentales distintas acreditadas y verificadas, ningún esquema nuevo y 52 referencias numeradas. Comprende la expansión lingüística y sus límites, los casos kongo, luba, songye, luluwa, chokwe, mijikenda, gĩkũyũ, ganda, bemba, tumbuka, chewa, shona y nguni, la memoria ancestral, iniciaciones, especialistas, paisajes sagrados, realeza, objetos de poder, contactos, cristianización y diásporas. Actualización acumulativa de E01 (03–10), resumen, alias y semilla. Se conserva la estructura del árbol como convención comparativa sin atribuir credo o demografía comunes a una familia lingüística. E57: 9/12. Siguiente: Atonismo (E57.10, atenismo).
 
 **Entregas 57.5–57.8.** Relitree 1.8.196. E57.5–E57.8: 40722 palabras de cuerpo, 61 figuras documentales acreditadas y verificadas (fotografías y reproducciones identificadas, incluidas las reutilizadas), 4 esquemas originales y 193 referencias numeradas acumuladas. Religiones tradicionales de África occidental: 10110 palabras de cuerpo, 17 figuras documentales, 1 esquema y 51 referencias; Religión bereber antigua: 10082 palabras de cuerpo, 15 figuras documentales, 1 esquema y 46 referencias; Religiones cusitas: 10049 palabras de cuerpo, 15 figuras documentales, 1 esquema y 48 referencias; Religiones nilóticas: 10481 palabras de cuerpo, 14 figuras documentales, 1 esquema y 48 referencias. Actualización acumulativa de E01 (03–10), resúmenes españoles y de semilla. Se distinguen sociedades, cultos locales, documentos arqueológicos y testimonios históricos; las categorías regionales y lingüísticas no se presentan como una confesión ni se asignan demografías comunes. Fechas y conexiones del árbol conservadas como decisiones editoriales, sin afirmar filiación doctrinal demostrada desde MSA. E57: 8/12 monografías. Siguiente: Religiones bantúes (E57.9, bantu).
@@ -1273,7 +1275,7 @@ Las primeras entregas cubren los movimientos judíos modernos. Los Saduceos se s
 - [x] [Religiones cusitas](es/religiones/cusita.md) — 10049 palabras de cuerpo, 15 figuras documentales, 1 esquema y 48 fuentes.
 - [x] [Religiones nilóticas](es/religiones/nilo.md) — 10481 palabras de cuerpo, 14 figuras documentales, 1 esquema y 48 fuentes.
 - [x] [Religiones bantúes](es/religiones/bantu.md) — 10328 palabras de cuerpo, 11 fotografías documentales, ningún esquema y 52 fuentes.
-- Atonismo (`atenismo`)
+- [x] [Atonismo](es/religiones/atenismo.md) — 10577 palabras de cuerpo, 11 fotografías documentales y 49 fuentes.
 - Religión de Kush y Meroe (`kush`)
 - Religión guanche (`guanche`)
 

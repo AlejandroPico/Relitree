@@ -1,7 +1,7 @@
 ---
 estado: completo
 fase: E01
-palabras: 6486
+palabras: 6573
 ficha_resumen: {"Objeto": "Historia y usos de la categoría de religión", "Enfoques": "Definiciones sustantivas, funcionales e históricas", "Lectura de datos": "Afiliación, práctica y creencias"}
 fuentes:
   - "https://plato.stanford.edu/entries/concept-religion/"
@@ -54,6 +54,8 @@ fuentes:
   - "https://onlinelibrary.wiley.com/doi/10.1002/9781119399919.eahaa00611"
   - "https://www.metmuseum.org/art/collection/search/320053"
   - "https://whc.unesco.org/en/list/1231"
+  - "https://www.ucl.ac.uk/museums-static/digitalegypt/amarna/belief.html"
+  - "https://www.barpublishing.com/book/private-religion-at-amarna/"
 ---
 
 # Qué es una religión: definiciones y debates
@@ -308,6 +310,12 @@ En [[egipto/fundamentos/dioses-antiguo-egipto|Dioses del antiguo Egipto]] y [[eg
 
 La categoría [[bantu|Religiones bantúes]] identifica un campo comparativo asociado a una familia lingüística, no una confesión. Un nkisi kongo relacionado con compromisos y conflictos, una institución de memoria luba o el cuidado de un bosque kaya mijikenda pertenecen a distintas estructuras de responsabilidad. Las similitudes no convierten sus vocabularios rituales en una teología común. La historia de la propagación de las lenguas bantúes aporta contexto demográfico y geográfico, pero no prueba una transmisión doctrinal única. [48, 49, 50]
 
+
+### Atonismo: exclusividad pública y prácticas privadas
+
+[[atenismo|Atonismo]] plantea un caso de definición histórica de religión que obliga a separar una reforma institucional de una afiliación personal. La concentración del culto estatal en Atón, los cambios de nombres y el papel mediador de la familia real descritos para Ajetatón no permiten medir qué creían todos sus habitantes. La investigación de imágenes protectoras y objetos rituales de los hogares documenta la convivencia de prácticas diversas. Monoteísmo y monolatría son categorías analíticas cuyo alcance ha de justificarse con fuentes, y no equivalen a un censo antiguo. [51, 52]
+
+
 ## Fuentes
 
 1. Kevin Schilbrack. [The Concept of Religion](https://plato.stanford.edu/entries/concept-religion/). Stanford Encyclopedia of Philosophy.
@@ -362,3 +370,5 @@ La categoría [[bantu|Religiones bantúes]] identifica un campo comparativo asoc
 48. [Bantu Expansion, Encyclopedia of Ancient History](https://onlinelibrary.wiley.com/doi/10.1002/9781119399919.eahaa00611).
 49. [Mangaaka Power Figure (Nkisi N’Kondi), Metropolitan Museum of Art](https://www.metmuseum.org/art/collection/search/320053).
 50. [Sacred Mijikenda Kaya Forests, Centro del Patrimonio Mundial, UNESCO](https://whc.unesco.org/en/list/1231).
+51. [UCL Digital Egypt — Amarna Belief](https://www.ucl.ac.uk/museums-static/digitalegypt/amarna/belief.html).
+52. [Anna Stevens — Private Religion at Amarna, BAR Publishing](https://www.barpublishing.com/book/private-religion-at-amarna/).

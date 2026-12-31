@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 14873
+palabras: 14951
 fuentes:
   - "https://www.pewresearch.org/religion/2025/06/09/hindu-population-change/"
   - "https://pluralism.org/hinduism"
@@ -773,6 +773,8 @@ fuentes:
   - "https://www.iwgia.org/en/news/iw-2025-botswana"
   - "https://www.pewresearch.org/religion/2010/04/15/traditional-african-religious-beliefs-and-practices-islam-and-christianity-in-sub-saharan-africa/"
   - "https://pages.uoregon.edu/dlpayne/Nilotic/NiloticFamily.htm"
+  - "https://www.amarnaproject.com/about-amarna/"
+  - "https://digitalkarnak.ucsc.edu/restoration-stela-of-tutankhamen/"
 ---
 
 # Mapa religioso actual: demografía y tendencias
@@ -1893,6 +1895,12 @@ En [[tema:cristianismo-islam-africa|Cristianismo e islam en África]], las estim
 
 No es posible asignar una cifra agregada de fieles a [[bantu|Religiones bantúes]]: el nodo es una categoría lingüístico-geográfica y las comunidades contienen diversas afiliaciones y prácticas, incluidas las cristianas e islámicas. Las estimaciones regionales subsaharianas de Pew emplean otros denominadores y categorías. [814]
 
+
+### Religión histórica sin censo contemporáneo: Atonismo
+
+[[atenismo|Atonismo]] pertenece a la historia del Reino Nuevo egipcio y su programa institucional desapareció con la restauración de los antiguos cultos. No se conoce una continuidad comunitaria antigua autónoma hasta el presente ni puede calcularse un porcentaje de habitantes de Ajetatón adheridos a la reforma. Las fechas convencionales del árbol describen un episodio histórico, no una serie de afiliación. Los datos arqueológicos de vivienda y cementerio caracterizan prácticas o condiciones de vida, no respuestas individuales a una encuesta. [815, 816]
+
+
 ## Fuentes
 
 - Conrad Hackett y colaboradores. [How the Global Religious Landscape Changed From 2010 to 2020](https://www.pewresearch.org/religion/2025/06/09/how-the-global-religious-landscape-changed-from-2010-to-2020/). Pew Research Center, 2025.
@@ -2809,3 +2817,5 @@ No es posible asignar una cifra agregada de fieles a [[bantu|Religiones bantúes
 812. [Pew Research Center, Religion in sub-Saharan Africa (estimaciones 2020 publicadas en 2025)](https://www.pewresearch.org/religion/2025/06/09/religion-in-sub-saharan-africa/).
 813. [Universidad de Oregón, Nilotic Family](https://pages.uoregon.edu/dlpayne/Nilotic/NiloticFamily.htm).
 814. [How religious groups' sizes changed in sub-Saharan Africa, 2010–2020, Pew Research Center, 2025](https://www.pewresearch.org/religion/2025/06/09/religion-in-sub-saharan-africa/).
+815. [Amarna Project — About Amarna](https://www.amarnaproject.com/about-amarna/).
+816. [Digital Karnak — Restoration Stela of Tutankhamen](https://digitalkarnak.ucsc.edu/restoration-stela-of-tutankhamen/).

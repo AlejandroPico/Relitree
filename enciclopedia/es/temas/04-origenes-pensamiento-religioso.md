@@ -1,7 +1,7 @@
 ---
 estado: completo
 fase: E01
-palabras: 8019
+palabras: 8099
 ficha_resumen: {"Objeto": "Evidencias arqueológicas anteriores a los testimonios escritos", "Casos": "África meridional, Asia occidental, meridional, oriental y sudoriental; Europa", "Método": "Contexto, datación e interpretación"}
 fuentes:
   - "https://humanorigins.si.edu/evidence/behavior/burial"
@@ -142,6 +142,8 @@ fuentes:
   - "https://biblio.ugent.be/publication/8765440"
   - "https://whc.unesco.org/en/list/1099"
   - "https://whc.unesco.org/en/list/364"
+  - "https://www.amarnaproject.com/amarna-the-place/boundary-stelae/"
+  - "https://www.amarnaproject.com/our-work/excavation-and-survey/great-aten-temple-background/"
 ---
 
 # Los orígenes del pensamiento religioso en la prehistoria
@@ -530,6 +532,12 @@ En [[yoruba/fundamentos/ifa-y-la-adivinacion|Ifá y la adivinación]], los objet
 
 Estudios de datos lingüísticos, arqueológicos y genómicos sobre la expansión de las lenguas bantúes permiten proponer procesos de dispersión y contacto; no proporcionan fechas de fundación de cultos identificables. Mapungubwe y Gran Zimbabue ofrecen documentación material de instituciones políticas y jerarquías, no un registro inequívoco de cada liturgia o doctrina de sus habitantes. Véase [[bantu|Religiones bantúes]]. [191, 192, 193, 194]
 
+
+### Fundación de Ajetatón y reordenación del paisaje sagrado
+
+El caso de [[atenismo|Atonismo]] difiere de una reconstrucción de creencias prehistóricas por la presencia de inscripciones, monumentos fechables y una ciudad de duración relativamente breve. Las estelas fronterizas de Ajetatón vinculan un programa de culto a un territorio, mientras que los restos del Gran Templo de Atón permiten examinar su realización material. La presencia de patios abiertos al disco no implica acceso indiscriminado al recinto. La arqueología puede confrontar el discurso de fundación con edificios, objetos y secuencias de uso. [195, 196]
+
+
 ## Fuentes
 
 1. Smithsonian Institution, Human Origins Program. [Burial](https://humanorigins.si.edu/evidence/behavior/burial).
@@ -765,3 +773,5 @@ Estudios de datos lingüísticos, arqueológicos y genómicos sobre la expansió
 192. [Divergence and contact in Southern Bantu language and population history: a new phylogeny in cross-disciplinary perspective (Universidad de Gante)](https://biblio.ugent.be/publication/8765440).
 193. [Mapungubwe Cultural Landscape, UNESCO](https://whc.unesco.org/en/list/1099).
 194. [Great Zimbabwe National Monument, UNESCO](https://whc.unesco.org/en/list/364).
+195. [Amarna Project — Boundary Stelae](https://www.amarnaproject.com/amarna-the-place/boundary-stelae/).
+196. [Amarna Project — Great Aten Temple](https://www.amarnaproject.com/our-work/excavation-and-survey/great-aten-temple-background/).

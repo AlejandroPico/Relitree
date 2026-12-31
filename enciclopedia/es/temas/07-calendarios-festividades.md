@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 14494
+palabras: 14561
 fuentes:
   - "https://books.google.com/books?vid=ISBN0521438780"
   - "https://academic.oup.com/book/36659"
@@ -608,6 +608,8 @@ fuentes:
   - "https://www.iranicaonline.org/articles/yazidis/yazidis-i-general-1/"
   - "https://ich.unesco.org/en/RL/gule-wamkulu-00142"
   - "https://ich.unesco.org/es/RL/la-mascarada-makishi-00140"
+  - "https://www.amarnaproject.com/our-work/excavation-and-survey/great-aten-temple-background/"
+  - "https://smithsonianassociates.org/ticketing/attachments/262998/pdf/Tell-El-Amarna-Handout-Updated-Date#page=2"
 ---Ritual-Alliences-of-the-Putian-Plains-.pdf#page=175"
   - "https://crlhd.xmu.edu.cn/virtual_attach_file.vsb?afc=bnNlEbnNQ7M8UsLe7n7MmNDUz74MRTyVozLDo7WknRrkUmN0gihFp2hmCIa0UYyDLYyiU1h7MR7PLmUPoll8M4vYM7CbM7CPLNWknzU4U4MFUzf7ozGYU4AFU4N8Lm7bgjfNQmOeoRl8LzvioICxLDUDLY88CIligIVtMD7xQIU8LD7DoInNQmCDgjfNQmOeCsWOq2U0qIbtpYyPLRLig4UPMz-Jqdhnx&e=.pdf&nid=4152&oid=2097398489&tid=1035#page=261"
   - "https://www.seicho-no-ie.org/eng/about/"
@@ -1847,6 +1849,12 @@ No se ha reconstruido un calendario religioso específico de los autores de los 
 
 La mascarada Makishi se documenta al cierre del mukanda en comunidades de Zambia occidental, mientras Gule Wamkulu acompaña actos ceremoniales chewa en Malawi, Mozambique y Zambia. No forman un calendario religioso bantú único. Véase [[bantu|Religiones bantúes]]. [740, 741]
 
+
+### Luz, ofrenda y organización del tiempo en Amarna
+
+El Gran Himno a Atón contrapone el reposo nocturno y la renovación de la actividad al amanecer. En los templos solares, los patios abiertos relacionaban las ofrendas con la luminosidad del día y la organización de recursos materiales. Sin embargo, la presencia de instalaciones y representaciones de ceremonias no permite reconstruir un calendario anual completo de [[atenismo|Atonismo]]; no se asignan festividades o fechas litúrgicas sin documentos específicos. [742, 743]
+
+
 ## Fuentes
 
 - U.S. Naval Observatory. [Introduction to Calendars](https://aa.usno.navy.mil/faq/calendars).
@@ -2695,3 +2703,5 @@ La mascarada Makishi se documenta al cierre del mukanda en comunidades de Zambia
 739. [UNESCO, Enkipaata, Eunoto and Olng’esherr, three male rites of passage of the Maasai community](https://ich.unesco.org/en/USL/enkipaata-eunoto-and-olngesherr-three-male-rites-of-passage-of-the-maasai-community-01390).
 740. [Gule Wamkulu, UNESCO, Patrimonio Cultural Inmaterial](https://ich.unesco.org/en/RL/gule-wamkulu-00142).
 741. [La mascarada Makishi, UNESCO, Patrimonio Cultural Inmaterial](https://ich.unesco.org/es/RL/la-mascarada-makishi-00140).
+742. [Amarna Project — Great Aten Temple](https://www.amarnaproject.com/our-work/excavation-and-survey/great-aten-temple-background/).
+743. [Smithsonian Associates — Traducción del Gran Himno a Atón, material de Tell el-Amarna](https://smithsonianassociates.org/ticketing/attachments/262998/pdf/Tell-El-Amarna-Handout-Updated-Date#page=2).

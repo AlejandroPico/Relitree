@@ -130,7 +130,9 @@ Antes de retomar una fase, consultar el reparto y las casillas de `enciclopedia/
 
 ### Punto de relevo
 
-**Relevo actual (1.8.197).** E48 cerrada (7/7), E49 cerrada (12/12), E50 cerrada (12/12), E51 cerrada (12/12), E52 cerrada (9/9), E53 cerrada (8/8), E54 cerrada (12/12), E55 cerrada (9/9), E56 cerrada (8/8). E57: 9/12. Siguiente: Atonismo (E57.10, atenismo).
+**Relevo actual (1.8.198).** E48 cerrada (7/7), E49 cerrada (12/12), E50 cerrada (12/12), E51 cerrada (12/12), E52 cerrada (9/9), E53 cerrada (8/8), E54 cerrada (12/12), E55 cerrada (9/9), E56 cerrada (8/8). E57: 10/12. Siguiente: Religión de Kush y Meroe (E57.11, kush).
+
+Relitree 1.8.198. E57.10: Atonismo, 10577 palabras de cuerpo, 11 fotografías documentales distintas acreditadas y verificadas, ningún esquema nuevo y 49 referencias numeradas. Comprende las raíces solares, Karnak, las estelas y la fundación de Ajetatón, el Gran Himno, templos, iconografía, Nefertiti, corte, religión doméstica, cementerios, diplomacia y restauración. Se distingue el exclusivismo del culto estatal de las prácticas privadas y del debate sobre monoteísmo; sin filiación demostrada con religiones abrahámicas ni demografía inventada. Actualización acumulativa de E01 (03–10), resumen, alias y semilla. E57: 10/12. Siguiente: Religión de Kush y Meroe (E57.11, kush).
 
 Relitree 1.8.197. E57.9: Religiones bantúes, 10328 palabras de cuerpo, 11 fotografías documentales distintas acreditadas y verificadas, ningún esquema nuevo y 52 referencias numeradas. Comprende la expansión lingüística y sus límites, los casos kongo, luba, songye, luluwa, chokwe, mijikenda, gĩkũyũ, ganda, bemba, tumbuka, chewa, shona y nguni, la memoria ancestral, iniciaciones, especialistas, paisajes sagrados, realeza, objetos de poder, contactos, cristianización y diásporas. Actualización acumulativa de E01 (03–10), resumen, alias y semilla. Se conserva la estructura del árbol como convención comparativa sin atribuir credo o demografía comunes a una familia lingüística. E57: 9/12. Siguiente: Atonismo (E57.10, atenismo).
 
