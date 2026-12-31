@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 14283
+palabras: 14369
 fuentes:
   - "https://books.google.com/books?vid=ISBN0521438780"
   - "https://academic.oup.com/book/36659"
@@ -688,6 +688,8 @@ fuentes:
   - "https://whc.unesco.org/en/list/1118/"
   - "https://ich.unesco.org/en/RL/sango-festival-oyo-01974"
   - "https://ich.unesco.org/en/RL/commemoration-feast-of-the-finding-of-the-true-holy-cross-of-christ-00858"
+  - "https://www.ucl.ac.uk/museums-static/digitalegypt/ideology/festivals.html"
+  - "https://www.ucl.ac.uk/museums-static/digitalegypt/ideology/festivaldates.html"
 ---
 
 # Calendarios y festividades del mundo
@@ -1826,6 +1828,10 @@ Los calendarios de fiestas del Egipto antiguo incluían ciclos solares, procesio
 
 [[tema:cristianismo-islam-africa|Cristianismo e islam en África]] describe ciclos litúrgicos cristianos, el Ramadán y peregrinaciones musulmanas de alcance mundial y regional. [[tema:trafico-esclavos-religiones-diaspora|Tráfico de esclavos y religiones de la diáspora]] diferencia calendarios de casas religiosas, celebraciones públicas y relecturas de fiestas cristianas en contextos afroatlánticos. Las fechas pueden variar según la tradición, localidad, calendario y autoridad que las establece. [732]
 
+### Ritmos locales y calendario del culto egipcio
+
+No se ha reconstruido un calendario religioso específico de los autores de los primeros signos de [[afr-msa|Simbolismo de la Edad de Piedra Media]]. En [[san|Tradiciones san]] los ritmos de la subsistencia y de los actos comunitarios varían regionalmente. El calendario civil de [[egipto|Religión del antiguo Egipto]] tenía doce meses de treinta días y cinco días adicionales, agrupados en tres estaciones; procesiones como Opet y la Bella Fiesta del Valle se documentan en el ámbito tebano. No cabe asignarles una fecha gregoriana fija para todos los siglos. [733, 734]
+
 ## Fuentes
 
 - U.S. Naval Observatory. [Introduction to Calendars](https://aa.usno.navy.mil/faq/calendars).
@@ -2665,3 +2671,5 @@ Los calendarios de fiestas del Egipto antiguo incluían ciclos solares, procesio
 730. [UNESCO, bosque sagrado de Òṣun-Òṣogbo](https://whc.unesco.org/en/list/1118/).
 731. [UNESCO, Sango Festival Oyo](https://ich.unesco.org/en/RL/sango-festival-oyo-01974).
 732. [UNESCO, conmemoración de Meskel](https://ich.unesco.org/en/RL/commemoration-feast-of-the-finding-of-the-true-holy-cross-of-christ-00858).
+733. [University College London, Festivals in Ancient Egypt](https://www.ucl.ac.uk/museums-static/digitalegypt/ideology/festivals.html).
+734. [University College London, Festivals in the ancient Egyptian calendar](https://www.ucl.ac.uk/museums-static/digitalegypt/ideology/festivaldates.html).

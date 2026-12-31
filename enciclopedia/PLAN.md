@@ -1258,10 +1258,12 @@ Las primeras entregas cubren los movimientos judíos modernos. Los Saduceos se s
 
 ## Fase E57 · África · tradiciones (1/3)
 
-- Primeros comportamientos simbólicos (`origen`)
-- Simbolismo de la Edad de Piedra Media (`afr-msa`)
-- Tradiciones san (`san`)
-- Religión del antiguo Egipto (`egipto`)
+**Entregas 57.1–57.4.** Relitree 1.8.195. E57.1–E57.4: 41194 palabras de cuerpo, 63 figuras documentales acreditadas y verificadas (fotografías y reproducciones identificadas), 4 esquemas originales y 202 referencias numeradas acumuladas. Primeros comportamientos simbólicos: 10004 palabras de cuerpo, 14 figuras documentales, 1 esquema y 49 referencias; Simbolismo de la Edad de Piedra Media: 10055 palabras de cuerpo, 16 figuras documentales, 1 esquema y 44 referencias; Tradiciones san: 10048 palabras de cuerpo, 17 figuras documentales, 1 esquema y 49 referencias; Religión del antiguo Egipto: 11087 palabras de cuerpo, 16 figuras documentales, 1 esquema y 60 referencias. Actualización acumulativa de E01 (03–10) y enlaces a los tres Fundamentos egipcios. Se revisan los resúmenes españoles y de semilla: los horizontes arqueológicos no son religiones fundadoras; los casos san no constituyen una sola religión. Se conservan las fechas y conexiones del árbol, sin interpretarlas como filiaciones doctrinales demostradas. E57: 4/12 monografías. Siguiente: Religiones tradicionales de África occidental (E57.5, afr-oeste).
+
+- [x] [Primeros comportamientos simbólicos](es/religiones/origen.md) — 10004 palabras de cuerpo, 14 figuras documentales, 1 esquema y 49 fuentes.
+- [x] [Simbolismo de la Edad de Piedra Media](es/religiones/afr-msa.md) — 10055 palabras de cuerpo, 16 figuras documentales, 1 esquema y 44 fuentes.
+- [x] [Tradiciones san](es/religiones/san.md) — 10048 palabras de cuerpo, 17 figuras documentales, 1 esquema y 49 fuentes.
+- [x] [Religión del antiguo Egipto](es/religiones/egipto.md) — 11087 palabras de cuerpo, 16 figuras documentales, 1 esquema y 60 fuentes.
 - Religiones tradicionales de África occidental (`afr-oeste`)
 - Religión bereber antigua (`bereber`)
 - Religiones cusitas (`cusita`)

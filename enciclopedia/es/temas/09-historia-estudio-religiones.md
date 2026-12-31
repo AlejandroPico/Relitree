@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 15249
+palabras: 15325
 fuentes:
   - "https://fid4sa-repository.ub.uni-heidelberg.de/110/1/VedicCanon_1997.pdf"
   - "https://ich.unesco.org/en/RL/vedic-chanting-00062"
@@ -997,6 +997,9 @@ fuentes:
   - "https://nigeriareposit.nln.gov.ng/items/f0b1fddb-f460-43f4-a9b5-e968d6b4449d"
   - "https://www.slavevoyages.org/"
   - "https://www.unesco.org/en/general-history-africa"
+  - "https://www.sciencedirect.com/science/article/pii/S0047248400904354"
+  - "https://www.cambridge.org/core/journals/antiquity/article/abs/san-rock-art-evidence-and-argument/37004D2E1FAA63502BD86F03E615065C"
+  - "https://smarthistory.org/reframing-art-history/ancient-egyptian-religious-life-and-afterlife"
 ---
 
 # Historia del estudio de las religiones
@@ -2144,6 +2147,10 @@ En [[egipto/fundamentos/mitos-egipcios-creacion|Mitos egipcios de la creación]]
 ### Archivos, testimonios de esclavización y lenguajes coloniales
 
 [[tema:trafico-esclavos-religiones-diaspora|Tráfico de esclavos y religiones de la diáspora]] contrasta archivos comerciales con testimonios de personas esclavizadas y memorias comunitarias. [[tema:religiones-africanas-conceptos-comunes|Religiones africanas: conceptos comunes]] e [[yoruba/fundamentos/ifa-y-la-adivinacion|Ifá y la adivinación]] distinguen las conceptualizaciones de especialistas y comunidades de los vocabularios impuestos por administraciones o investigadores. [[tema:cristianismo-islam-africa|Cristianismo e islam en África]] contextualiza la expansión religiosa en redes africanas anteriores al reparto colonial europeo. [1042, 1043]
+
+### Historiografía de los signos, la oralidad y el culto
+
+[[origen|Primeros comportamientos simbólicos]] revisa el modelo de aparición abrupta de modernidad conductual frente al registro africano acumulativo descrito por McBrearty y Brooks. En [[san|Tradiciones san]], los testimonios ǀxam y los estudios etnográficos sobre otros pueblos san son fuentes diferenciadas; el debate entre interpretaciones del arte rupestre requiere identificar motivos y contextos. [[egipto|Religión del antiguo Egipto]] contrasta inscripciones templarias y funerarias con testimonios de la vida diaria, para limitar el sesgo hacia los monumentos de las élites. [1044, 1045, 1046]
 
 ## Fuentes
 
@@ -3330,3 +3337,6 @@ En [[egipto/fundamentos/mitos-egipcios-creacion|Mitos egipcios de la creación]]
 1041. [A. B. Ellis, catálogo de la Biblioteca Nacional de Nigeria](https://nigeriareposit.nln.gov.ng/items/f0b1fddb-f460-43f4-a9b5-e968d6b4449d).
 1042. [SlaveVoyages, base de datos histórica](https://www.slavevoyages.org/).
 1043. [UNESCO, Historia general de África](https://www.unesco.org/en/general-history-africa).
+1044. [McBrearty y Brooks, The revolution that wasn't: a new interpretation of the origin of modern human behavior, Journal of Human Evolution (2000)](https://www.sciencedirect.com/science/article/pii/S0047248400904354).
+1045. [Lewis-Williams y Pearce, San rock art: evidence and argument, Antiquity (2015)](https://www.cambridge.org/core/journals/antiquity/article/abs/san-rock-art-evidence-and-argument/37004D2E1FAA63502BD86F03E615065C).
+1046. [Smarthistory, Ancient Egyptian religious life and afterlife](https://smarthistory.org/reframing-art-history/ancient-egyptian-religious-life-and-afterlife).

@@ -1,8 +1,8 @@
 # id|nombre|region|inicio|fin|tipo|importancia|padres|influencias|resumen
 # --- PREHISTORIA ---
-origen|Primeros comportamientos simbólicos|afr|-300000|-100000|rit|5|||Uso de pigmentos, cuidado de los muertos y objetos sin función práctica entre los primeros Homo sapiens africanos: el sustrato más antiguo que la arqueología puede asociar a un pensamiento simbólico.
-afr-msa|Simbolismo de la Edad de Piedra Media|afr|-100000|-25000|rit|4|origen||Ocre grabado, cuentas de concha y enterramientos intencionados en yacimientos como Blombos o Border Cave, indicios de un mundo ritual plenamente moderno.
-san|Tradiciones san|afr|-25000||cha|3|afr-msa||Religión de los cazadores-recolectores del África austral, centrada en la danza de trance, los sanadores y un arte rupestre de miles de años.
+origen|Primeros comportamientos simbólicos|afr|-300000|-100000|rit|5|||Huellas arqueológicas de comportamiento simbólico, como pigmentos y adornos, documentadas en distintos periodos. El horizonte prehistórico del atlas no identifica una religión fundadora.
+afr-msa|Simbolismo de la Edad de Piedra Media|afr|-100000|-25000|rit|4|origen||Pigmentos, grabados, cuentas de concha y algunos enterramientos en contextos africanos de cronología regional variable. No demuestran una religión única ni su continuidad doctrinal.
+san|Tradiciones san|afr|-25000||cha|3|afr-msa||Diversos pueblos indígenas de África austral con tradiciones de curación, relatos y arte rupestre situados histórica y regionalmente. No se demuestra una filiación religiosa directa con la Edad de Piedra Media.
 levante-paleo|Ritos funerarios del Paleolítico en el Levante|opr|-100000|-12500|rit|5|origen||Evidencias tempranas de inhumación en Skhul, Qafzeh y otros yacimientos del Levante, entre humanos modernos y neandertales; sin doctrina reconstruible.
 eur-paleo|Arte y rito del Paleolítico superior europeo|eur|-40000|-9500|rit|4|levante-paleo||Santuarios pintados en cuevas, figuras femeninas y el hombre-león: un universo simbólico de cazadores de la Edad de Hielo.
 asn-paleo|Paleolítico superior de Eurasia septentrional|asn|-35000|-8000|rit|4|levante-paleo||Enterramientos ricamente adornados (Sungir, Mal'tá) y figurillas de marfil de los cazadores de mamut de la estepa fría.
@@ -21,7 +21,7 @@ afr-oeste|Religiones tradicionales de África occidental|afr|-3000||ani|4|afr-ms
 bantu|Religiones bantúes|afr|-1500||ant|4|afr-oeste||Tradiciones difundidas con la expansión bantú por África central y austral: culto a los antepasados, fuerza vital y especialistas rituales.
 nilo|Religiones nilóticas|afr|-3000||mon|2|afr-msa||Creencias de pueblos pastores como dinka, nuer o masáis, con una divinidad celeste ligada a la lluvia y al ganado.
 bereber|Religión bereber antigua|afr|-3000|700|pol|2|afr-msa|egipto,punica|Cultos del norte de África a los astros, las rocas y los muertos, con santuarios funerarios y divinidades compartidas con Egipto y Cartago.
-egipto|Religión del antiguo Egipto|afr|-3100|540|pol|5|afr-msa||Tres milenios de templos, realeza divina, juicio de los muertos y un panteón encabezado por Ra, Osiris, Isis y Amón.
+egipto|Religión del antiguo Egipto|afr|-3100|540|pol|5|afr-msa||Cultos del valle del Nilo, realeza sagrada, maat, rituales templarios y funerarios, piedad cotidiana y numerosas deidades. Sus antecedentes prehistóricos no establecen una filiación doctrinal directa con la Edad de Piedra Media.
 atenismo|Atonismo|afr|-1350|-1335|mon|1|egipto||Reforma de Akenatón que impuso el culto exclusivo al disco solar Atón; fue abolida tras su muerte.
 kush|Religión de Kush y Meroe|afr|-1000|350|pol|2|egipto||Culto nubio que adoptó a Amón y creó dioses propios como el león Apedemak.
 punica|Religión púnica|afr|-800|-146|pol|2|fenicia||Religión de Cartago, heredera de la fenicia, presidida por Baal Hammón y Tanit.

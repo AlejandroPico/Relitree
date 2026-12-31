@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 15630
+palabras: 15706
 fuentes:
   - "https://obnb.uk/p16707532-the-rigveda-the-earliest-religious-poetry-of-india"
   - "https://fid4sa-repository.ub.uni-heidelberg.de/110/1/VedicCanon_1997.pdf"
@@ -848,6 +848,8 @@ fuentes:
   - "https://beta.perseus.tufts.edu/urn%3Acts%3AGreekLit%3Atlg0525.tlg001.perseus-eng2/section%3A7.17.10/"
   - "https://www.ucl.ac.uk/museums-static/digitalegypt/literature/religious/pyramid.html"
   - "https://ich.unesco.org/en/RL/ifa-divination-system-00146"
+  - "https://humanities.uct.ac.za/cca/collections/digital-bleek-and-lloyd"
+  - "https://www.ucl.ac.uk/museums-static/digitalegypt/literature/religious/index.html"
 ---
 
 # Textos sagrados del mundo comparados
@@ -2018,6 +2020,10 @@ En [[egipto/fundamentos/muerte-y-mas-alla|La muerte y el más allá en Egipto]],
 
 [[yoruba/fundamentos/ifa-y-la-adivinacion|Ifá y la adivinación]] describe un corpus oral organizado en 256 odù, distinto de un libro cerrado. [[tema:cristianismo-islam-africa|Cristianismo e islam en África]] estudia las tradiciones cristianas en copto y ge’ez y las escrituras ajami, que adaptan caracteres de origen árabe para distintas lenguas africanas. El soporte gráfico no basta para determinar una lengua ni una afiliación. [893, 894]
 
+### Signos prehistóricos, testimonios orales y textos egipcios
+
+Los grabados de [[afr-msa|Simbolismo de la Edad de Piedra Media]] no constituyen una escritura descifrada. El archivo Bleek-Lloyd conserva relatos ǀxam registrados en el siglo XIX y permite investigar transmisiones orales de alcance situado; véase [[san|Tradiciones san]]. En [[egipto|Religión del antiguo Egipto]], los Textos de las Pirámides, los Textos de los Sarcófagos y los repertorios funerarios de la Salida al Día pertenecen a distintas épocas, soportes y condiciones de acceso, sin formar un canon común invariable. [895, 896]
+
 ## Fuentes
 
 - UNESCO. [Tradition of Vedic chanting](https://ich.unesco.org/en/RL/vedic-chanting-00062).
@@ -3039,3 +3045,5 @@ En [[egipto/fundamentos/muerte-y-mas-alla|La muerte y el más allá en Egipto]],
 892. [UNESCO, Ifá](https://ich.unesco.org/en/RL/ifa-divination-system-00146).
 893. [UNESCO, Ifá](https://ich.unesco.org/en/RL/ifa-divination-system-00146).
 894. [Boston University, African Ajami Library](https://www.bu.edu/africa/forstudents/alp/lang-teaching-resources/african-ajami-library-aal/).
+895. [University of Cape Town, The Digital Bleek and Lloyd collection](https://humanities.uct.ac.za/cca/collections/digital-bleek-and-lloyd).
+896. [University College London, Digital Egypt: textos religiosos](https://www.ucl.ac.uk/museums-static/digitalegypt/literature/religious/index.html).

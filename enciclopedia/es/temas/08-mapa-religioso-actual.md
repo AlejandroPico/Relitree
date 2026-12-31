@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 14682
+palabras: 14746
 fuentes:
   - "https://www.pewresearch.org/religion/2025/06/09/hindu-population-change/"
   - "https://pluralism.org/hinduism"
@@ -769,6 +769,8 @@ fuentes:
   - "https://whc.unesco.org/en/list/1118/"
   - "https://www.pewresearch.org/religion/2025/06/09/religion-in-sub-saharan-africa/"
   - "https://www.slavevoyages.org/"
+  - "https://www.ipacc.org.za/southern-africa/"
+  - "https://www.iwgia.org/en/news/iw-2025-botswana"
 ---
 
 # Mapa religioso actual: demografía y tendencias
@@ -1877,6 +1879,10 @@ La religión faraónica no cuenta con un censo actual de practicantes; [[egipto/
 
 En [[tema:cristianismo-islam-africa|Cristianismo e islam en África]], las estimaciones publicadas por Pew en 2025 para 2020 sitúan en torno al 62 % las afiliaciones cristianas y en torno al 33 % las musulmanas de África subsahariana. No son porcentajes de todo el continente ni medidas de exclusividad de prácticas. Los registros de tráfico de personas examinados en [[tema:trafico-esclavos-religiones-diaspora|Tráfico de esclavos y religiones de la diáspora]] son datos históricos de viajes y deportaciones, no censos actuales de una religión. [807, 808]
 
+### Identidad indígena y límites de la demografía retrospectiva
+
+[[san|Tradiciones san]] recoge información contemporánea sobre pueblos san de África austral, cuya adscripción étnica, lingüística o indígena no equivale a una afiliación religiosa uniforme. [[origen|Primeros comportamientos simbólicos]] y [[afr-msa|Simbolismo de la Edad de Piedra Media]] no permiten cuantificar la pertenencia religiosa de poblaciones prehistóricas. [[egipto|Religión del antiguo Egipto]] estudia instituciones históricas que se transformaron, no un porcentaje confesional de la población del Egipto contemporáneo. [809, 810]
+
 ## Fuentes
 
 - Conrad Hackett y colaboradores. [How the Global Religious Landscape Changed From 2010 to 2020](https://www.pewresearch.org/religion/2025/06/09/how-the-global-religious-landscape-changed-from-2010-to-2020/). Pew Research Center, 2025.
@@ -2787,3 +2793,5 @@ En [[tema:cristianismo-islam-africa|Cristianismo e islam en África]], las estim
 806. [UNESCO, bosque sagrado de Òṣun-Òṣogbo](https://whc.unesco.org/en/list/1118/).
 807. [Pew, composición religiosa subsahariana en 2020](https://www.pewresearch.org/religion/2025/06/09/religion-in-sub-saharan-africa/).
 808. [SlaveVoyages, base de datos histórica](https://www.slavevoyages.org/).
+809. [Indigenous Peoples of Africa Co-ordinating Committee, Southern Africa](https://www.ipacc.org.za/southern-africa/).
+810. [IWGIA, The Indigenous World 2025: Botswana](https://www.iwgia.org/en/news/iw-2025-botswana).

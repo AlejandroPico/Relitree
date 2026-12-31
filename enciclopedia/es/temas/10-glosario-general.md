@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 14886
+palabras: 14964
 fuentes:
   - "https://fid4sa-repository.ub.uni-heidelberg.de/110/1/VedicCanon_1997.pdf"
   - "https://vedicheritage.gov.in/introduction/"
@@ -945,6 +945,8 @@ fuentes:
   - "https://www.ostia-antica.org/dict/topics/cybele/intro.pdf"
   - "https://www.ucl.ac.uk/museums-static/digitalegypt/religion/deitiescreation.html"
   - "https://ich.unesco.org/en/RL/ifa-divination-system-00146"
+  - "https://www.simonandschuster.com/books/Healing-Makes-Our-Hearts-Happy/Richard-Katz/9780892815579"
+  - "https://www.cambridge.org/core/books/abs/religion-and-ritual-in-ancient-egypt/priests/74687E21603787DE44CEEF7617330DCB"
 ---
 
 # Glosario general
@@ -2239,6 +2241,10 @@ Una recensión es una forma textual identificable dentro de la transmisión de u
 
 **Odù:** signo y categoría del corpus de Ifá, con versos de transmisión oral; [[yoruba/fundamentos/ifa-y-la-adivinacion|Ifá y la adivinación]]. **Ajami:** adaptación de caracteres de origen árabe para escribir otras lenguas; [[tema:cristianismo-islam-africa|Cristianismo e islam en África]]. **Lwa:** entidades del vodou haitiano; [[tema:trafico-esclavos-religiones-diaspora|Tráfico de esclavos y religiones de la diáspora]]. **Nkisi:** en contextos kongo, objetos o configuraciones de poder y cuidado ritual, según su uso y tradición concreta; [[tema:religiones-africanas-conceptos-comunes|Religiones africanas: conceptos comunes]]. [991, 992]
 
+### Vocabulario arqueológico y de prácticas africanas
+
+**MSA (Middle Stone Age):** categoría arqueológica africana de cronología regional variable; [[afr-msa|Simbolismo de la Edad de Piedra Media]]. **Nǀom:** potencia de curación según determinadas tradiciones juǀ’hoansi; **kia:** estado de transformación asociado a ciertas experiencias de curación; [[san|Tradiciones san]]. **Maat:** en Egipto, orden justo y verdadero del mundo, también personificado como divinidad; **wab:** categoría sacerdotal vinculada a la pureza ritual; [[egipto|Religión del antiguo Egipto]]. Los términos indígenas y egipcios deben conservar su ámbito cultural, sin convertirlos en sinónimos universales. [993, 994]
+
 ## Fuentes
 
 - Relitree. [Guía para agentes y colaboradores](https://github.com/AlejandroPico/Relitree/blob/main/agentes.md).
@@ -3368,3 +3374,5 @@ Una recensión es una forma textual identificable dentro de la transmisión de u
 990. [UNESCO, Ifá](https://ich.unesco.org/en/RL/ifa-divination-system-00146).
 991. [UNESCO, Ifá](https://ich.unesco.org/en/RL/ifa-divination-system-00146).
 992. [Boston University, African Ajami Library](https://www.bu.edu/africa/forstudents/alp/lang-teaching-resources/african-ajami-library-aal/).
+993. [Richard Katz, Megan Biesele y Verna St. Denis, Healing Makes Our Hearts Happy: Spirituality and Cultural Transformation among the Kalahari Ju/'hoansi](https://www.simonandschuster.com/books/Healing-Makes-Our-Hearts-Happy/Richard-Katz/9780892815579).
+994. [Emily Teeter, Religion and Ritual in Ancient Egypt: Priests, Cambridge University Press](https://www.cambridge.org/core/books/abs/religion-and-ritual-in-ancient-egypt/priests/74687E21603787DE44CEEF7617330DCB).

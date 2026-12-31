@@ -1,7 +1,7 @@
 ---
 estado: completo
 fase: E01
-palabras: 7813
+palabras: 7893
 ficha_resumen: {"Objeto": "Evidencias arqueológicas anteriores a los testimonios escritos", "Casos": "África meridional, Asia occidental, meridional, oriental y sudoriental; Europa", "Método": "Contexto, datación e interpretación"}
 fuentes:
   - "https://humanorigins.si.edu/evidence/behavior/burial"
@@ -132,6 +132,9 @@ fuentes:
   - "https://unhabitat.org/sites/default/files/2020/09/ile-ife_print_final.pdf"
   - "https://ich.unesco.org/en/RL/ifa-divination-system-00146"
   - "https://whc.unesco.org/en/list/1231/"
+  - "https://pubmed.ncbi.nlm.nih.gov/29545508/"
+  - "https://doi.org/10.1126/sciadv.abi8620"
+  - "https://www.nature.com/articles/s41586-021-03457-8"
 ---
 
 # Los orígenes del pensamiento religioso en la prehistoria
@@ -508,6 +511,10 @@ El Egipto faraónico ofrece testimonios inscritos y monumentales que requieren i
 
 En [[yoruba/fundamentos/ifa-y-la-adivinacion|Ifá y la adivinación]], los objetos de adivinación, los relatos del corpus y el saber de los especialistas constituyen testimonios complementarios. [[tema:religiones-africanas-conceptos-comunes|Religiones africanas: conceptos comunes]] recuerda que el registro arqueológico y las observaciones etnográficas corresponden a épocas concretas; las interpretaciones de pinturas rupestres, recintos y bosques sagrados dependen de su procedencia y del contexto de uso. [183, 184]
 
+### Evidencias africanas y cronologías de comportamiento
+
+[[origen|Primeros comportamientos simbólicos]] documenta el transporte de materias primas y la selección de pigmentos en Olorgesailie, desde hace aproximadamente 320.000 años. [[afr-msa|Simbolismo de la Edad de Piedra Media]] reúne el ocre grabado de Blombos, los adornos de Bizmoune (desde hace unos 142.000 años) y el enterramiento infantil de Panga ya Saidi (hace unos 78.000 años). Las interpretaciones sociales de estas evidencias son más precisas cuando se conserva su contexto; ninguna identifica por sí misma una religión fundadora. [185, 186, 187]
+
 ## Fuentes
 
 1. Smithsonian Institution, Human Origins Program. [Burial](https://humanorigins.si.edu/evidence/behavior/burial).
@@ -733,3 +740,6 @@ En [[yoruba/fundamentos/ifa-y-la-adivinacion|Ifá y la adivinación]], los objet
 182. [UN-Habitat, Structure Plan for Ile-Ife, inventario de santuarios](https://unhabitat.org/sites/default/files/2020/09/ile-ife_print_final.pdf).
 183. [UNESCO, Ifá](https://ich.unesco.org/en/RL/ifa-divination-system-00146).
 184. [UNESCO, bosques sagrados de los mijikenda](https://whc.unesco.org/en/list/1231/).
+185. [Brooks et al., Long-distance stone transport and pigment use in the earliest Middle Stone Age, Science (2018)](https://pubmed.ncbi.nlm.nih.gov/29545508/).
+186. [Sehasseh et al., Early Middle Stone Age personal ornaments from Bizmoune Cave, Essaouira, Morocco, Science Advances (2021)](https://doi.org/10.1126/sciadv.abi8620).
+187. [Martinón-Torres et al., Earliest known human burial in Africa, Nature (2021)](https://www.nature.com/articles/s41586-021-03457-8).

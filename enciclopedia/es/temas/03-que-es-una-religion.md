@@ -1,7 +1,7 @@
 ---
 estado: completo
 fase: E01
-palabras: 6283
+palabras: 6341
 ficha_resumen: {"Objeto": "Historia y usos de la categoría de religión", "Enfoques": "Definiciones sustantivas, funcionales e históricas", "Lectura de datos": "Afiliación, práctica y creencias"}
 fuentes:
   - "https://plato.stanford.edu/entries/concept-religion/"
@@ -46,6 +46,8 @@ fuentes:
   - "https://www.ucl.ac.uk/museums-static/digitalegypt/religion/deitiesindex.html"
   - "https://www.cambridge.org/core/books/abs/an-ethos-of-transdisciplinarity/significance-of-orisa/8B53A1F90469C3E8B8ADE6E2C85A1A20"
   - "https://www.pewresearch.org/religion/2010/04/15/traditional-african-religious-beliefs-and-practices-islam-and-christianity-in-sub-saharan-africa/"
+  - "https://humanorigins.si.edu/human-characteristics/language-symbols"
+  - "https://www.ucl.ac.uk/museums-static/digitalegypt/religion/cultindex.html"
 ---
 
 # Qué es una religión: definiciones y debates
@@ -288,6 +290,10 @@ En [[egipto/fundamentos/dioses-antiguo-egipto|Dioses del antiguo Egipto]] y [[eg
 
 [[tema:religiones-africanas-conceptos-comunes|Religiones africanas: conceptos comunes]] reúne casos localizados de culto, divinidad, parentesco, paisaje, memoria ancestral y consulta. Ninguno de sus rasgos se considera obligatorio para todas las comunidades. [[tema:cristianismo-islam-africa|Cristianismo e islam en África]] examina las afiliaciones cristianas y musulmanas junto a las prácticas locales, evitando equiparar identidad, conducta y lengua. [42]
 
+### De la inferencia prehistórica a las religiones documentadas
+
+[[origen|Primeros comportamientos simbólicos]] y [[afr-msa|Simbolismo de la Edad de Piedra Media]] distinguen el uso de objetos, convenciones expresivas y sistemas de creencias, sin identificar automáticamente religión en la prehistoria. [[san|Tradiciones san]] documenta tradiciones diversas mediante testimonios situados; [[egipto|Religión del antiguo Egipto]] reúne cultos con inscripciones, prácticas y autoridades históricamente identificables, sin postular una genealogía doctrinal entre estos casos. [43, 44]
+
 ## Fuentes
 
 1. Kevin Schilbrack. [The Concept of Religion](https://plato.stanford.edu/entries/concept-religion/). Stanford Encyclopedia of Philosophy.
@@ -334,3 +340,5 @@ En [[egipto/fundamentos/dioses-antiguo-egipto|Dioses del antiguo Egipto]] y [[eg
 40. [UCL, Digital Egypt: nombres divinos](https://www.ucl.ac.uk/museums-static/digitalegypt/religion/deitiesindex.html).
 41. [Sanya Osha, The Significance of Orisa](https://www.cambridge.org/core/books/abs/an-ethos-of-transdisciplinarity/significance-of-orisa/8B53A1F90469C3E8B8ADE6E2C85A1A20).
 42. [Pew, creencias y prácticas religiosas tradicionales](https://www.pewresearch.org/religion/2010/04/15/traditional-african-religious-beliefs-and-practices-islam-and-christianity-in-sub-saharan-africa/).
+43. [Smithsonian Institution, Human Origins Program: Language & Symbols](https://humanorigins.si.edu/human-characteristics/language-symbols).
+44. [University College London, Digital Egypt: Religion on Belief in Ancient Egypt](https://www.ucl.ac.uk/museums-static/digitalegypt/religion/cultindex.html).

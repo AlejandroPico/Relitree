@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 14965
+palabras: 15039
 fuentes:
   - "https://academic.oup.com/book/50014/chapter-abstract/422709244"
   - "https://gretil.sub.uni-goettingen.de/gretil.htm"
@@ -789,6 +789,8 @@ fuentes:
   - "https://www.metmuseum.org/art/collection/search/844646"
   - "https://ich.unesco.org/en/RL/ifa-divination-system-00146"
   - "https://whc.unesco.org/en/list/1231/"
+  - "https://www.sahumanities.org/index.php/sah/article/view/453"
+  - "https://www.metmuseum.org/de/essays/egyptian-amulets"
 ---
 
 # Simbología religiosa comparada
@@ -1925,6 +1927,10 @@ La iconografía grecorromana de la Madre combina frecuentemente trono, leones, t
 
 [[yoruba/fundamentos/ifa-y-la-adivinacion|Ifá y la adivinación]] documenta bandejas de consulta, instrumentos y receptáculos, que no son emblemas genéricos de todos los oráculos africanos. [[tema:religiones-africanas-conceptos-comunes|Religiones africanas: conceptos comunes]] distingue los relicarios fang, los objetos kongo y los lugares sagrados de los mijikenda, mientras que [[tema:trafico-esclavos-religiones-diaspora|Tráfico de esclavos y religiones de la diáspora]] explica las transformaciones de signos y objetos producidas en América. [831, 832]
 
+### Motivos gráficos, animales y signos egipcios
+
+En [[origen|Primeros comportamientos simbólicos]] y [[afr-msa|Simbolismo de la Edad de Piedra Media]], el significado de los patrones prehistóricos no se conoce de manera directa. El eland en [[san|Tradiciones san]] aparece en relatos, ceremonias y motivos rupestres cuya interpretación cambia según la comunidad y el contexto. En [[egipto|Religión del antiguo Egipto]], los signos ankh (vida) y wedjat (ojo restaurado y protección) están documentados mediante textos, objetos y representaciones; no son equivalentes a motivos geométricos prehistóricos. [833, 834]
+
 ## Fuentes
 
 - The Metropolitan Museum of Art. [The Art of South and Southeast Asia: A Resource for Educators](https://resources.metmuseum.org/resources/metpublications/pdf/The_Art_of_South_and_Southeast_Asia_A_Resource_for_Educators.pdf). Apartados de iconografía budista.
@@ -2881,3 +2887,5 @@ La iconografía grecorromana de la Madre combina frecuentemente trono, leones, t
 830. [Metropolitan Museum, bastón de Òrìṣà Oko](https://www.metmuseum.org/art/collection/search/844646).
 831. [UNESCO, Ifá](https://ich.unesco.org/en/RL/ifa-divination-system-00146).
 832. [UNESCO, bosques sagrados de los mijikenda](https://whc.unesco.org/en/list/1231/).
+833. [Rock paintings which may depict live eland being used in San rites, Southern African Humanities](https://www.sahumanities.org/index.php/sah/article/view/453).
+834. [Metropolitan Museum of Art, Ancient Egyptian Amulets](https://www.metmuseum.org/de/essays/egyptian-amulets).

@@ -27,7 +27,7 @@
  "afr-msa": {
   "nombre": "Simbolismo de la Edad de Piedra Media",
   "alias": [],
-  "resumen": "Ocre grabado, cuentas de concha y enterramientos intencionados en yacimientos como Blombos o Border Cave, indicios de un mundo ritual plenamente moderno."
+  "resumen": "Pigmentos, grabados, cuentas de concha y algunos enterramientos en contextos africanos de cronología regional variable. No demuestran una religión única ni su continuidad doctrinal."
  },
  "afr-oeste": {
   "nombre": "Religiones tradicionales de África occidental",
@@ -462,7 +462,7 @@
  "egipto": {
   "nombre": "Religión del antiguo Egipto",
   "alias": [],
-  "resumen": "Tres milenios de templos, realeza divina, juicio de los muertos y un panteón encabezado por Ra, Osiris, Isis y Amón."
+  "resumen": "Cultos del valle del Nilo, realeza sagrada, maat, rituales templarios y funerarios, piedad cotidiana y numerosas deidades. Sus antecedentes prehistóricos no establecen una filiación doctrinal directa con la Edad de Piedra Media."
  },
  "ejercito-salvacion": {
   "nombre": "Ejército de Salvación",
@@ -1111,7 +1111,7 @@
  "origen": {
   "nombre": "Primeros comportamientos simbólicos",
   "alias": [],
-  "resumen": "Huellas arqueológicas del comportamiento simbólico, como pigmentos y adornos, documentadas en distintos periodos. El atlas usa este horizonte prehistórico como punto de partida; las evidencias no permiten identificar una religión fundadora."
+  "resumen": "Huellas arqueológicas de comportamiento simbólico, como pigmentos y adornos, documentadas en distintos periodos. El horizonte prehistórico del atlas no identifica una religión fundadora."
  },
  "ortodoxa": {
   "nombre": "Iglesia ortodoxa",
@@ -1281,7 +1281,7 @@
  "san": {
   "nombre": "Tradiciones san",
   "alias": [],
-  "resumen": "Religión de los cazadores-recolectores del África austral, centrada en la danza de trance, los sanadores y un arte rupestre de miles de años."
+  "resumen": "Diversos pueblos indígenas de África austral con tradiciones de curación, relatos y arte rupestre situados histórica y regionalmente. No se demuestra una filiación religiosa directa con la Edad de Piedra Media."
  },
  "sant-mat": {
   "nombre": "Tradición sant",
