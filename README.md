@@ -1,6 +1,8 @@
 # Relitree
 
-**Versión 1.8.190**
+**Versión 1.8.191**
+
+Relitree 1.8.191. E55.8: Religión hitita, 10965 palabras de cuerpo, 19 fotografías documentales acreditadas y verificadas (una de una réplica identificada), 2 esquemas originales y 45 referencias numeradas. Comprende Kaneš, Hattuša, historia hasta el colapso, panteón local y hurrita, mitos de desaparición, Yazılıkaya, templos, fiestas, ritos, plegarias, oráculos, muerte, simbología y patrimonio. Conserva el estudio de Fundamentos y relaciones estructurales. Actualización acumulativa de E01 (03–10), resumen y semilla. E55: 8/9. Siguiente: Culto de Cibeles (E55.9, cibeles).
 
 Relitree 1.8.190. E55.7: Religión babilónica, 10484 palabras de cuerpo, 17 fotografías documentales acreditadas y verificadas, 2 esquemas originales y 41 referencias numeradas. Historia desde Hammurabi y los casitas hasta las pervivencias aqueménidas, helenísticas y partas; Marduk, panteón, Esagila y Etemenanki, mitos, culto, akītu, adivinación, astronomía, vida cotidiana, simbología y patrimonio. Conserva Fundamentos de Mitos mesopotámicos y enlace a Dioses de Mesopotamia. Actualización acumulativa de E01 (03–10), resumen y semilla. E55: 7/9. Siguiente: Religión hitita (E55.8, hitita).
 

@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 15041
+palabras: 15075
 fuentes:
   - "https://fid4sa-repository.ub.uni-heidelberg.de/110/1/VedicCanon_1997.pdf"
   - "https://ich.unesco.org/en/RL/vedic-chanting-00062"
@@ -991,6 +991,7 @@ fuentes:
   - "https://urkesh.org/pages/571.htm"
   - "https://oracc.museum.upenn.edu/nimrud/ancientkalhu/thecity/nabustemple/"
   - "https://oracc.museum.upenn.edu/adsd/adart1/corpus"
+  - "https://hethport.net/txhet_kultinv/projekt.php"
 ---
 
 # Historia del estudio de las religiones
@@ -2122,6 +2123,10 @@ Los archivos palatinos, las tablillas copiadas de tradiciones del sur de Mesopot
 ### Diarios astronómicos y tradición erudita
 
 Los diarios astronómicos babilónicos registran observaciones celestes y otros acontecimientos datados. Su forma documental debe distinguirse de repertorios de presagio y horóscopos natales tardíos; la precisión de algunas observaciones no acredita las predicciones religiosas que se les asociaron. [1037]
+
+### Inventarios de culto de Hatti
+
+Los inventarios de culto permiten saber qué imágenes, ofrendas, recintos y fiestas requerían reparación o atención administrativa. Su estudio distingue la realidad material de comunidades concretas de los ideales de devoción de la monarquía. [1038]
 
 ## Fuentes
 
@@ -3302,3 +3307,4 @@ Los diarios astronómicos babilónicos registran observaciones celestes y otros 
 1035. [Urkesh Global Record, Royal inscriptions](https://urkesh.org/pages/571.htm).
 1036. [ORACC, Ezida, the god Nabu’s temple of scholarship](https://oracc.museum.upenn.edu/nimrud/ancientkalhu/thecity/nabustemple/).
 1037. [ORACC, Astronomical Diaries Digital, corpus](https://oracc.museum.upenn.edu/adsd/adart1/corpus).
+1038. [Hethitologie Portal Mainz, proyecto de inventarios de culto](https://hethport.net/txhet_kultinv/projekt.php).

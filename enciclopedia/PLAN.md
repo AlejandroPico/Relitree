@@ -1238,7 +1238,7 @@ Las primeras entregas cubren los movimientos judíos modernos. Los Saduceos se s
 - [x] [Religión hurrita](es/religiones/hurrita.md) — 10023 palabras de cuerpo, 17 fotografías, 2 esquemas originales y 39 fuentes.
 - [x] [Religión asiria](es/religiones/asiria.md) — 10269 palabras de cuerpo, 17 fotografías, 1 reproducción histórica, 2 esquemas originales y 41 fuentes.
 - [x] [Religión babilónica](es/religiones/babilonica.md) — 10484 palabras de cuerpo, 17 fotografías, 2 esquemas originales y 41 fuentes.
-- Religión hitita (`hitita`)
+- [x] [Religión hitita](es/religiones/hitita.md) — 10965 palabras de cuerpo, 19 fotografías, 2 esquemas originales y 45 fuentes.
 - Culto de Cibeles (`cibeles`)
 
 ## Fase E56 · África · Fundamentos

@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 15427
+palabras: 15457
 fuentes:
   - "https://obnb.uk/p16707532-the-rigveda-the-earliest-religious-poetry-of-india"
   - "https://fid4sa-repository.ub.uni-heidelberg.de/110/1/VedicCanon_1997.pdf"
@@ -844,6 +844,7 @@ fuentes:
   - "https://isaw.nyu.edu/events/archive/2017/hurrian-song-of-liberation"
   - "https://oracc.museum.upenn.edu/saao/saa09/P337153"
   - "https://www.ebl.lmu.de/corpus/L/1/2/SB/I"
+  - "https://hethport.net/CTH/index.php?l=Mythologie&lang=EN"
 ---
 
 # Textos sagrados del mundo comparados
@@ -1998,6 +1999,10 @@ Los informes y colecciones de profecías neoasirias contienen palabras atribuida
 
 Enūma eliš constituye una obra transmitida en diferentes manuscritos que articula creación, autoridad y reconocimiento del dios de Babilonia por otros dioses. La recitación en el akītu se conoce en contextos tardíos y no convierte el poema en un canon universal de todo el politeísmo meridional. [888]
 
+### Mitos hititas y repertorios multilingües
+
+El relato de Telipinu y las variantes de Illuyanka, así como las composiciones de origen hurrita vinculadas a Kumarbi, se conservan en copias fragmentarias. No formaban una escritura canónica única. [889]
+
 ## Fuentes
 
 - UNESCO. [Tradition of Vedic chanting](https://ich.unesco.org/en/RL/vedic-chanting-00062).
@@ -3013,3 +3018,4 @@ Enūma eliš constituye una obra transmitida en diferentes manuscritos que artic
 886. [ISAW, Theology of Liberation in the Second Millennium BCE](https://isaw.nyu.edu/events/archive/2017/hurrian-song-of-liberation).
 887. [ORACC, State Archives of Assyria 9, P337153](https://oracc.museum.upenn.edu/saao/saa09/P337153).
 888. [Electronic Babylonian Library, Poem of Creation](https://www.ebl.lmu.de/corpus/L/1/2/SB/I).
+889. [Hethitologie Portal Mainz, catálogo de mitos](https://hethport.net/CTH/index.php?l=Mythologie&lang=EN).

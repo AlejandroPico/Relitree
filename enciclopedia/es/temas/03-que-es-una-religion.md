@@ -1,7 +1,7 @@
 ---
 estado: completo
 fase: E01
-palabras: 6083
+palabras: 6116
 ficha_resumen: {"Objeto": "Historia y usos de la categoría de religión", "Enfoques": "Definiciones sustantivas, funcionales e históricas", "Lectura de datos": "Afiliación, práctica y creencias"}
 fuentes:
   - "https://plato.stanford.edu/entries/concept-religion/"
@@ -41,6 +41,7 @@ fuentes:
   - "https://www.encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/hurrian-religion"
   - "https://oracc.museum.upenn.edu/nimrud/ancientkalhu/thepeople/ashur/"
   - "https://oracc.museum.upenn.edu/amgg/listofdeities/marduk/"
+  - "https://www.jstor.org/stable/jj.25577269"
 ---
 
 # Qué es una religión: definiciones y debates
@@ -267,6 +268,10 @@ En la [[asiria|religión asiria]], la legitimidad conferida por Aššur se artic
 
 El ascenso de Marduk a una posición de autoridad en la [[babilonica|religión babilónica]] no abolió la pluralidad de santuarios, nombres y tradiciones. Las ciudades conservaron instituciones propias, como Ezida en Borsippa y los cultos de Anu y Antu en Uruk tardío. [37]
 
+### Los mil dioses de Hatti
+
+La [[hitita|religión hitita]] articuló numerosos cultos locales y repertorios lingüísticos. La fórmula diplomática de los mil dioses de Hatti no define un censo literal cerrado: los juramentos podían convocar potestades de territorios distintos. [38]
+
 ## Fuentes
 
 1. Kevin Schilbrack. [The Concept of Religion](https://plato.stanford.edu/entries/concept-religion/). Stanford Encyclopedia of Philosophy.
@@ -308,3 +313,4 @@ El ascenso de Marduk a una posición de autoridad en la [[babilonica|religión b
 35. [Encyclopedia of Religion, Hurrian Religion](https://www.encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/hurrian-religion).
 36. [ORACC, Aššur, divine embodiment of Assyria](https://oracc.museum.upenn.edu/nimrud/ancientkalhu/thepeople/ashur/).
 37. [ORACC, Marduk (god)](https://oracc.museum.upenn.edu/amgg/listofdeities/marduk/).
+38. [Gary Beckman, Hittite Diplomatic Texts](https://www.jstor.org/stable/jj.25577269).

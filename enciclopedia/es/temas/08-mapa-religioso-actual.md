@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 14446
+palabras: 14491
 fuentes:
   - "https://www.pewresearch.org/religion/2025/06/09/hindu-population-change/"
   - "https://pluralism.org/hinduism"
@@ -763,6 +763,7 @@ fuentes:
   - "https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/hittite-and-hurrian-religions"
   - "https://tayinat.artsci.utoronto.ca/the-toronto-expedition/the-esarhaddon-succession-treaty/"
   - "https://www.iranicaonline.org/articles/cyrus-iv/"
+  - "https://www.metmuseum.org/es/essays/the-hittites"
 ---
 
 # Mapa religioso actual: demografía y tendencias
@@ -1855,6 +1856,10 @@ Los territorios del imperio asirio no equivalían a una confesión territorial �
 
 El fin de la independencia neo-babilónica en 539 a. C. no fue una conversión simultánea de los habitantes del sur mesopotámico. La legitimación de Ciro mediante Marduk y las fuentes cuneiformes tardías muestran transformaciones y continuidades parciales; no cabe asignar un censo de fieles mundial a esta tradición histórica. [802]
 
+### Transformaciones después del reino de Hatti
+
+La desaparición de las instituciones imperiales al comienzo del siglo XII a. C. no equivale a la extinción inmediata de todas las prácticas religiosas. Los repertorios de las sociedades luvias y arameas posteriores requieren periodización independiente; no existe un censo fiable de fieles hititas antiguos. [803]
+
 ## Fuentes
 
 - Conrad Hackett y colaboradores. [How the Global Religious Landscape Changed From 2010 to 2020](https://www.pewresearch.org/religion/2025/06/09/how-the-global-religious-landscape-changed-from-2010-to-2020/). Pew Research Center, 2025.
@@ -2759,3 +2764,4 @@ El fin de la independencia neo-babilónica en 539 a. C. no fue una conversión s
 800. [Encyclopedia of Religion, Hittite and Hurrian Religions](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/hittite-and-hurrian-religions).
 801. [Tayinat Archaeological Project, The Esarhaddon Succession Treaty](https://tayinat.artsci.utoronto.ca/the-toronto-expedition/the-esarhaddon-succession-treaty/).
 802. [Encyclopaedia Iranica, Cyrus IV. The Cyrus Cylinder](https://www.iranicaonline.org/articles/cyrus-iv/).
+803. [Metropolitan Museum of Art, Los hititas](https://www.metmuseum.org/es/essays/the-hittites).

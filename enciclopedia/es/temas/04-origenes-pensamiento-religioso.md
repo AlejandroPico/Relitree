@@ -1,7 +1,7 @@
 ---
 estado: completo
 fase: E01
-palabras: 7616
+palabras: 7649
 ficha_resumen: {"Objeto": "Evidencias arqueológicas anteriores a los testimonios escritos", "Casos": "África meridional, Asia occidental, meridional, oriental y sudoriental; Europa", "Método": "Contexto, datación e interpretación"}
 fuentes:
   - "https://humanorigins.si.edu/evidence/behavior/burial"
@@ -487,6 +487,10 @@ La ciudad de Aššur conserva fases de ocupación y construcción diferentes. Lo
 
 Las ruinas de Babilonia, sus puertas, ladrillos inscritos y complejos templarios ofrecen evidencia material de una ciudad que cambió durante siglos. Un zigurat no equivale por sí mismo a un observatorio astronómico ni la conservación de sus cimientos permite conocer con certeza cada nivel superior. [178]
 
+### El paisaje religioso de Anatolia
+
+Hattuša y el santuario de Yazılıkaya muestran cómo la arquitectura, la roca y el paisaje participan de la experiencia cultual. La identificación de poderes concretos exige combinar imágenes, inscripciones y textos de festividades. [179]
+
 ## Fuentes
 
 1. Smithsonian Institution, Human Origins Program. [Burial](https://humanorigins.si.edu/evidence/behavior/burial).
@@ -706,3 +710,4 @@ Las ruinas de Babilonia, sus puertas, ladrillos inscritos y complejos templarios
 176. [Urkesh Global Record, ābi](https://urkesh.org/abi).
 177. [UNESCO, Ashur (Qal’at Sherqat)](https://whc.unesco.org/en/list/1130/).
 178. [UNESCO, Babylon](https://whc.unesco.org/en/list/278/).
+179. [UNESCO, Hattusha: the Hittite Capital](https://whc.unesco.org/en/list/377/).

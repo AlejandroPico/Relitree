@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 14670
+palabras: 14703
 fuentes:
   - "https://fid4sa-repository.ub.uni-heidelberg.de/110/1/VedicCanon_1997.pdf"
   - "https://vedicheritage.gov.in/introduction/"
@@ -941,6 +941,7 @@ fuentes:
   - "https://hethport.net/CTH/index.php?l=Kizzuwatna&lang=EN"
   - "https://oracc.museum.upenn.edu/nimrud/ancientkalhu/thepeople/"
   - "https://oracc.museum.upenn.edu/amgg/listofdeities/marduk/"
+  - "https://hethport.net/CTH/index.php?l=%C5%A1alli%C5%A1+wa%C5%A1tai%C5%A1&lang=EN"
 ---
 
 # Glosario general
@@ -2219,6 +2220,10 @@ Una recensión es una forma textual identificable dentro de la transmisión de u
 
 **Esagila:** templo principal de Marduk en Babilonia. **Etemenanki:** zigurat asociado a ese conjunto. **Mušḫuššu:** ser híbrido asociado en la época babilónica a Marduk. **Akītu:** familia de festividades de renovación, con formas y fechas locales. **Prebenda:** derecho de servicio e ingresos de templo documentado especialmente por archivos tardíos. [986]
 
+### Vocabulario religioso hitita
+
+**Purulli:** festividad asociada en un testimonio con el mito de Illuyanka. **LAMMA:** sumerograma utilizado para diferentes poderes tutelares. **Yazılıkaya:** santuario rupestre próximo a Hattuša. **Šalliš waštaiš:** expresión vinculada al gran ritual funerario regio. [987]
+
 ## Fuentes
 
 - Relitree. [Guía para agentes y colaboradores](https://github.com/AlejandroPico/Relitree/blob/main/agentes.md).
@@ -3342,3 +3347,4 @@ Una recensión es una forma textual identificable dentro de la transmisión de u
 984. [Hethitologie Portal Mainz, Catálogo de textos de Kizzuwatna](https://hethport.net/CTH/index.php?l=Kizzuwatna&lang=EN).
 985. [ORACC, The people involved in producing knowledge in ancient Kalhu](https://oracc.museum.upenn.edu/nimrud/ancientkalhu/thepeople/).
 986. [ORACC, Marduk (god)](https://oracc.museum.upenn.edu/amgg/listofdeities/marduk/).
+987. [Hethitologie Portal Mainz, catálogo del ritual funerario](https://hethport.net/CTH/index.php?l=%C5%A1alli%C5%A1+wa%C5%A1tai%C5%A1&lang=EN).
