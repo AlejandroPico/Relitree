@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 14491
+palabras: 14529
 fuentes:
   - "https://www.pewresearch.org/religion/2025/06/09/hindu-population-change/"
   - "https://pluralism.org/hinduism"
@@ -764,6 +764,7 @@ fuentes:
   - "https://tayinat.artsci.utoronto.ca/the-toronto-expedition/the-esarhaddon-succession-treaty/"
   - "https://www.iranicaonline.org/articles/cyrus-iv/"
   - "https://www.metmuseum.org/es/essays/the-hittites"
+  - "https://patrimonioypaisaje.madrid.es/portales/monumenta/es/Monumentos-y-Edificios-Singulares/Monumentos/Fuente-de-Cibeles/?vgnextchannel=8fac3cb702aa4510VgnVCM1000008a4a900aRCRD&vgnextfmt=default&vgnextoid=8658091d1b9c4510091d1b9c45102e085a0aRCRD"
 ---
 
 # Mapa religioso actual: demografía y tendencias
@@ -1860,6 +1861,10 @@ El fin de la independencia neo-babilónica en 539 a. C. no fue una conversión s
 
 La desaparición de las instituciones imperiales al comienzo del siglo XII a. C. no equivale a la extinción inmediata de todas las prácticas religiosas. Los repertorios de las sociedades luvias y arameas posteriores requieren periodización independiente; no existe un censo fiable de fieles hititas antiguos. [803]
 
+### Patrimonio de la Madre de los Dioses
+
+Los restos de santuarios, altares y monedas de Cibeles testimonian su difusión histórica, no un número de miembros contemporáneos. Las interpretaciones neopaganas y los monumentos cívicos modernos, como la fuente madrileña, se distinguen de la continuidad institucional antigua. [804]
+
 ## Fuentes
 
 - Conrad Hackett y colaboradores. [How the Global Religious Landscape Changed From 2010 to 2020](https://www.pewresearch.org/religion/2025/06/09/how-the-global-religious-landscape-changed-from-2010-to-2020/). Pew Research Center, 2025.
@@ -2765,3 +2770,4 @@ La desaparición de las instituciones imperiales al comienzo del siglo XII a. C.
 801. [Tayinat Archaeological Project, The Esarhaddon Succession Treaty](https://tayinat.artsci.utoronto.ca/the-toronto-expedition/the-esarhaddon-succession-treaty/).
 802. [Encyclopaedia Iranica, Cyrus IV. The Cyrus Cylinder](https://www.iranicaonline.org/articles/cyrus-iv/).
 803. [Metropolitan Museum of Art, Los hititas](https://www.metmuseum.org/es/essays/the-hittites).
+804. [Ayuntamiento de Madrid, Fuente de Cibeles](https://patrimonioypaisaje.madrid.es/portales/monumenta/es/Monumentos-y-Edificios-Singulares/Monumentos/Fuente-de-Cibeles/?vgnextchannel=8fac3cb702aa4510VgnVCM1000008a4a900aRCRD&vgnextfmt=default&vgnextoid=8658091d1b9c4510091d1b9c45102e085a0aRCRD).

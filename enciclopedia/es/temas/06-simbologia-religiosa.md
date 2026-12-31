@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 14801
+palabras: 14836
 fuentes:
   - "https://academic.oup.com/book/50014/chapter-abstract/422709244"
   - "https://gretil.sub.uni-goettingen.de/gretil.htm"
@@ -784,6 +784,7 @@ fuentes:
   - "https://www.metmuseum.org/es/art/collection/search/322609"
   - "https://www.metmuseum.org/art/collection/search/327048"
   - "https://www.metmuseum.org/art/collection/search/327399"
+  - "https://colosseo.it/en/opere/the-statue-of-the-magna-mater/"
 ---
 
 # Simbología religiosa comparada
@@ -1908,6 +1909,10 @@ Los monumentos de concesión llamados kudurru representan emblemas divinos que s
 
 Los toros, ciervos, tocados cornudos y seres híbridos aparecen en las convenciones visuales de los cultos anatolios. Un vaso con forma de ciervo combina motivos de culto y una función material; no todos los animales permiten identificar inequívocamente un dios concreto. [827]
 
+### Leones y tympanon de la Madre
+
+La iconografía grecorromana de la Madre combina frecuentemente trono, leones, tocado alto o mural y tambor de marco. La atribución de una pieza exige examinar el conjunto, pues esos motivos no son exclusivos de Cibeles. [828]
+
 ## Fuentes
 
 - The Metropolitan Museum of Art. [The Art of South and Southeast Asia: A Resource for Educators](https://resources.metmuseum.org/resources/metpublications/pdf/The_Art_of_South_and_Southeast_Asia_A_Resource_for_Educators.pdf). Apartados de iconografía budista.
@@ -2859,3 +2864,4 @@ Los toros, ciervos, tocados cornudos y seres híbridos aparecen en las convencio
 825. [Metropolitan Museum of Art, Human-headed winged lion](https://www.metmuseum.org/es/art/collection/search/322609).
 826. [Metropolitan Museum of Art, kudurru fragment with a mušḫuššu](https://www.metmuseum.org/art/collection/search/327048).
 827. [Metropolitan Museum of Art, vaso hitita en forma de ciervo](https://www.metmuseum.org/art/collection/search/327399).
+828. [Parco archeologico del Colosseo, The statue of the Magna Mater](https://colosseo.it/en/opere/the-statue-of-the-magna-mater/).

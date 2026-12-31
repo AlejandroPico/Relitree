@@ -1,7 +1,7 @@
 ---
 estado: completo
 fase: E01
-palabras: 6116
+palabras: 6152
 ficha_resumen: {"Objeto": "Historia y usos de la categoría de religión", "Enfoques": "Definiciones sustantivas, funcionales e históricas", "Lectura de datos": "Afiliación, práctica y creencias"}
 fuentes:
   - "https://plato.stanford.edu/entries/concept-religion/"
@@ -42,6 +42,7 @@ fuentes:
   - "https://oracc.museum.upenn.edu/nimrud/ancientkalhu/thepeople/ashur/"
   - "https://oracc.museum.upenn.edu/amgg/listofdeities/marduk/"
   - "https://www.jstor.org/stable/jj.25577269"
+  - "https://www.ucpress.edu/books/in-search-of-god-the-mother/hardcover"
 ---
 
 # Qué es una religión: definiciones y debates
@@ -272,6 +273,10 @@ El ascenso de Marduk a una posición de autoridad en la [[babilonica|religión b
 
 La [[hitita|religión hitita]] articuló numerosos cultos locales y repertorios lingüísticos. La fórmula diplomática de los mil dioses de Hatti no define un censo literal cerrado: los juramentos podían convocar potestades de territorios distintos. [38]
 
+### De Matar a Magna Mater
+
+El [[cibeles|culto de Cibeles]] constituye una trayectoria de recepción y reelaboración entre Frigia, el ámbito griego y Roma. Los títulos de la Madre y sus cultos locales no forman una confesión exclusiva ni una institución inmutable. [39]
+
 ## Fuentes
 
 1. Kevin Schilbrack. [The Concept of Religion](https://plato.stanford.edu/entries/concept-religion/). Stanford Encyclopedia of Philosophy.
@@ -314,3 +319,4 @@ La [[hitita|religión hitita]] articuló numerosos cultos locales y repertorios 
 36. [ORACC, Aššur, divine embodiment of Assyria](https://oracc.museum.upenn.edu/nimrud/ancientkalhu/thepeople/ashur/).
 37. [ORACC, Marduk (god)](https://oracc.museum.upenn.edu/amgg/listofdeities/marduk/).
 38. [Gary Beckman, Hittite Diplomatic Texts](https://www.jstor.org/stable/jj.25577269).
+39. [Lynn E. Roller, In Search of God the Mother](https://www.ucpress.edu/books/in-search-of-god-the-mother/hardcover).

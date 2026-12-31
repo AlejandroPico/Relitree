@@ -130,7 +130,9 @@ Antes de retomar una fase, consultar el reparto y las casillas de `enciclopedia/
 
 ### Punto de relevo
 
-**Relevo actual (1.8.191).** E48 cerrada (7/7), E49 cerrada (12/12), E50 cerrada (12/12), E51 cerrada (12/12), E52 cerrada (9/9), E53 cerrada (8/8), E54 cerrada (12/12), E55 en curso (8/9, E55.1–E55.8 terminadas). Siguiente: Culto de Cibeles (E55.9).
+**Relevo actual (1.8.192).** E48 cerrada (7/7), E49 cerrada (12/12), E50 cerrada (12/12), E51 cerrada (12/12), E52 cerrada (9/9), E53 cerrada (8/8), E54 cerrada (12/12), E55 cerrada (9/9). Siguiente: Dioses del antiguo Egipto (E56.1).
+
+Relitree 1.8.192. E55.9: Culto de Cibeles, 10769 palabras de cuerpo, 20 fotografías documentales acreditadas y verificadas, 2 esquemas originales y 54 referencias numeradas. Comprende Matar, Frigia, Gordion, monumentos rupestres, recepción griega, Pessinus, Atis, introducción romana, Megalensia, marzo, sacerdocios, asociaciones, taurobolio, Ostia, simbología, Antigüedad tardía y recepción moderna. Explicita que las conexiones anatolias no prueban continuidad lineal. Actualización acumulativa de E01 (03–10), resumen y semilla. E55 cerrada (9/9). Siguiente: Dioses del antiguo Egipto (E56.1).
 
 Relitree 1.8.191. E55.8: Religión hitita, 10965 palabras de cuerpo, 19 fotografías documentales acreditadas y verificadas (una de una réplica identificada), 2 esquemas originales y 45 referencias numeradas. Comprende Kaneš, Hattuša, historia hasta el colapso, panteón local y hurrita, mitos de desaparición, Yazılıkaya, templos, fiestas, ritos, plegarias, oráculos, muerte, simbología y patrimonio. Conserva el estudio de Fundamentos y relaciones estructurales. Actualización acumulativa de E01 (03–10), resumen y semilla. E55: 8/9. Siguiente: Culto de Cibeles (E55.9, cibeles).
 

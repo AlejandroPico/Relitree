@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 14118
+palabras: 14158
 fuentes:
   - "https://books.google.com/books?vid=ISBN0521438780"
   - "https://academic.oup.com/book/36659"
@@ -684,6 +684,7 @@ fuentes:
   - "https://oracc.museum.upenn.edu/saao/P336314"
   - "https://www.degruyterbrill.com/document/doi/10.1515/9783110798432-040/html"
   - "https://hethport.net/HFR/bascorp_intro.php?lang=EN"
+  - "https://www.ostia-antica.org/fulltext/fishwick/fishwick-1966.pdf"
 ---
 
 # Calendarios y festividades del mundo
@@ -1810,6 +1811,10 @@ El akītu de Babilonia, celebrado en Nisannu, articulaba el culto a Marduk, la l
 
 Las celebraciones AN.TAḪ.ŠUM y nuntarriyašḫa incluían obligaciones y recorridos de la realeza y sus especialistas. Los textos rituales informan sobre días, espacios y prestaciones, pero no constituyen un calendario idéntico para todas las comunidades. [728]
 
+### Megalensia y ciclo de marzo
+
+Las Megalensia romanas se celebraban en abril. Canna intrat, Arbor intrat, Hilaria y Lavatio pertenecen a la documentación del ciclo de marzo en época imperial tardía: no cabe extrapolar automáticamente las fechas a la Frigia de la Edad del Hierro. [729]
+
 ## Fuentes
 
 - U.S. Naval Observatory. [Introduction to Calendars](https://aa.usno.navy.mil/faq/calendars).
@@ -2645,3 +2650,4 @@ Las celebraciones AN.TAḪ.ŠUM y nuntarriyašḫa incluían obligaciones y reco
 726. [ORACC, State Archives of Assyria, P336314](https://oracc.museum.upenn.edu/saao/P336314).
 727. [Urban Religion in First Millennium BCE Babylonia](https://www.degruyterbrill.com/document/doi/10.1515/9783110798432-040/html).
 728. [Corpus of Hittite Festival Rituals](https://hethport.net/HFR/bascorp_intro.php?lang=EN).
+729. [Duncan Fishwick, The Cannophori and the March Festival of Magna Mater](https://www.ostia-antica.org/fulltext/fishwick/fishwick-1966.pdf).

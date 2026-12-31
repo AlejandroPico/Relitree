@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 15075
+palabras: 15114
 fuentes:
   - "https://fid4sa-repository.ub.uni-heidelberg.de/110/1/VedicCanon_1997.pdf"
   - "https://ich.unesco.org/en/RL/vedic-chanting-00062"
@@ -992,6 +992,7 @@ fuentes:
   - "https://oracc.museum.upenn.edu/nimrud/ancientkalhu/thecity/nabustemple/"
   - "https://oracc.museum.upenn.edu/adsd/adart1/corpus"
   - "https://hethport.net/txhet_kultinv/projekt.php"
+  - "https://electronicsandbooks.com/edt/manual/Magazine/P/Phoenix%20CA/1996/McLynn%20-%201996%20-%20The%20Fourth-Century%20taurobolium.pdf"
 ---
 
 # Historia del estudio de las religiones
@@ -2127,6 +2128,10 @@ Los diarios astronómicos babilónicos registran observaciones celestes y otros 
 ### Inventarios de culto de Hatti
 
 Los inventarios de culto permiten saber qué imágenes, ofrendas, recintos y fiestas requerían reparación o atención administrativa. Su estudio distingue la realidad material de comunidades concretas de los ideales de devoción de la monarquía. [1038]
+
+### La historiografía del taurobolio
+
+La inscripción de un altar taurobólico y la narración polémica tardía de Prudencio son testimonios de naturaleza distinta. Las formas del rito y sus significados deben periodizarse; no puede usarse una descripción tardía para reconstruir todos los sacrificios anteriores. [1039]
 
 ## Fuentes
 
@@ -3308,3 +3313,4 @@ Los inventarios de culto permiten saber qué imágenes, ofrendas, recintos y fie
 1036. [ORACC, Ezida, the god Nabu’s temple of scholarship](https://oracc.museum.upenn.edu/nimrud/ancientkalhu/thecity/nabustemple/).
 1037. [ORACC, Astronomical Diaries Digital, corpus](https://oracc.museum.upenn.edu/adsd/adart1/corpus).
 1038. [Hethitologie Portal Mainz, proyecto de inventarios de culto](https://hethport.net/txhet_kultinv/projekt.php).
+1039. [Neil McLynn, The Fourth-Century Taurobolium](https://electronicsandbooks.com/edt/manual/Magazine/P/Phoenix%20CA/1996/McLynn%20-%201996%20-%20The%20Fourth-Century%20taurobolium.pdf).

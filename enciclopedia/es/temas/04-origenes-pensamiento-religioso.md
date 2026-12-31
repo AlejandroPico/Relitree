@@ -1,7 +1,7 @@
 ---
 estado: completo
 fase: E01
-palabras: 7649
+palabras: 7683
 ficha_resumen: {"Objeto": "Evidencias arqueológicas anteriores a los testimonios escritos", "Casos": "África meridional, Asia occidental, meridional, oriental y sudoriental; Europa", "Método": "Contexto, datación e interpretación"}
 fuentes:
   - "https://humanorigins.si.edu/evidence/behavior/burial"
@@ -127,6 +127,7 @@ fuentes:
   - "https://urkesh.org/abi"
   - "https://whc.unesco.org/en/list/1130/"
   - "https://whc.unesco.org/en/list/278/"
+  - "https://www.degruyterbrill.com/document/doi/10.1515/kadmos-2024-0005/html"
 ---
 
 # Los orígenes del pensamiento religioso en la prehistoria
@@ -491,6 +492,10 @@ Las ruinas de Babilonia, sus puertas, ladrillos inscritos y complejos templarios
 
 Hattuša y el santuario de Yazılıkaya muestran cómo la arquitectura, la roca y el paisaje participan de la experiencia cultual. La identificación de poderes concretos exige combinar imágenes, inscripciones y textos de festividades. [179]
 
+### Matar y los límites de las genealogías prehistóricas
+
+El registro de Frigia incluye imágenes e inscripciones de Matar. La semejanza de figuras femeninas del Neolítico o de los repertorios anatolios de otros periodos no basta para demostrar un culto continuo de milenios. [180]
+
 ## Fuentes
 
 1. Smithsonian Institution, Human Origins Program. [Burial](https://humanorigins.si.edu/evidence/behavior/burial).
@@ -711,3 +716,4 @@ Hattuša y el santuario de Yazılıkaya muestran cómo la arquitectura, la roca 
 177. [UNESCO, Ashur (Qal’at Sherqat)](https://whc.unesco.org/en/list/1130/).
 178. [UNESCO, Babylon](https://whc.unesco.org/en/list/278/).
 179. [UNESCO, Hattusha: the Hittite Capital](https://whc.unesco.org/en/list/377/).
+180. [The Phrygian inscription W-03 on the Arslan Kaya monument, Kadmos](https://www.degruyterbrill.com/document/doi/10.1515/kadmos-2024-0005/html).

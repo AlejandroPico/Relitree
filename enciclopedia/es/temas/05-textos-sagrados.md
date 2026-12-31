@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 15457
+palabras: 15493
 fuentes:
   - "https://obnb.uk/p16707532-the-rigveda-the-earliest-religious-poetry-of-india"
   - "https://fid4sa-repository.ub.uni-heidelberg.de/110/1/VedicCanon_1997.pdf"
@@ -845,6 +845,7 @@ fuentes:
   - "https://oracc.museum.upenn.edu/saao/saa09/P337153"
   - "https://www.ebl.lmu.de/corpus/L/1/2/SB/I"
   - "https://hethport.net/CTH/index.php?l=Mythologie&lang=EN"
+  - "https://beta.perseus.tufts.edu/urn%3Acts%3AGreekLit%3Atlg0525.tlg001.perseus-eng2/section%3A7.17.10/"
 ---
 
 # Textos sagrados del mundo comparados
@@ -2003,6 +2004,10 @@ Enūma eliš constituye una obra transmitida en diferentes manuscritos que artic
 
 El relato de Telipinu y las variantes de Illuyanka, así como las composiciones de origen hurrita vinculadas a Kumarbi, se conservan en copias fragmentarias. No formaban una escritura canónica única. [889]
 
+### Atis en fuentes literarias diversas
+
+Pausanias, Catulo, Ovidio, Arnobio y Juliano transmiten versiones y elaboraciones distintas de los relatos de Atis y la Madre. La datación y el género de cada obra son necesarios para no ensamblarlas como una escritura canónica. [890]
+
 ## Fuentes
 
 - UNESCO. [Tradition of Vedic chanting](https://ich.unesco.org/en/RL/vedic-chanting-00062).
@@ -3019,3 +3024,4 @@ El relato de Telipinu y las variantes de Illuyanka, así como las composiciones 
 887. [ORACC, State Archives of Assyria 9, P337153](https://oracc.museum.upenn.edu/saao/saa09/P337153).
 888. [Electronic Babylonian Library, Poem of Creation](https://www.ebl.lmu.de/corpus/L/1/2/SB/I).
 889. [Hethitologie Portal Mainz, catálogo de mitos](https://hethport.net/CTH/index.php?l=Mythologie&lang=EN).
+890. [Pausanias, Descripción de Grecia 7.17.10](https://beta.perseus.tufts.edu/urn%3Acts%3AGreekLit%3Atlg0525.tlg001.perseus-eng2/section%3A7.17.10/).

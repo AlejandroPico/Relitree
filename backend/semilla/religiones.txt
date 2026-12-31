@@ -419,7 +419,7 @@ barelvi|Movimiento barelví|asm|1904||mon|2|hanafi|sufismo|Corriente mayoritaria
 moorish|Templo de la Ciencia Morisca|nam|1913||sin|1|sunismo||Movimiento afroamericano de Noble Drew Ali, precursor de la Nación del Islam.
 # --- Próximo Oriente antiguo y Mediterráneo ---
 hurrita|Religión hurrita|opr|-2300|-1200|pol|1|sumeria||Tradiciones politeístas de lengua hurrita en la Alta Mesopotamia, Siria y Anatolia, con Teššub, Ḫebat y Šauška; vínculos con Mitanni y el culto hitita.
-cibeles|Culto de Cibeles|opr|-700|400|mis|1|hitita||Culto frigio de la Gran Madre y de Atis, llevado a Roma en el 204 a. C.
+cibeles|Culto de Cibeles|opr|-700|400|mis|1|hitita||Cultos de la Madre frigia (Matar), recibida en el mundo griego y en Roma como Magna Mater; tradiciones de Atis, santuarios, asociaciones y fiestas.
 armenia-pagana|Paganismo armenio|opr|-600|301|pol|1|irania||Cultos de la Armenia precristiana, con Aramazd, Anahit y Vahagn, vinculados a tradiciones locales, iranias y helenísticas.
 sabeos-harran|Sabeos de Harrán|opr|-600|1100|pol|1|babilonica|hermetismo|Tradiciones de Harrán, desde el culto antiguo a Sîn hasta las comunidades llamadas sabeas en fuentes islámicas medievales.
 nabatea|Religión nabatea|opr|-300|400|pol|1|arabia-pre||Cultos de Petra, Hegra y otras regiones nabateas, conocidos por templos, betilos e inscripciones. Incluyen devociones a Dusares, Allat, al-‘Uzzá y Manat.
