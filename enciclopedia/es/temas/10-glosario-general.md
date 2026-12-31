@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 14583
+palabras: 14623
 fuentes:
   - "https://fid4sa-repository.ub.uni-heidelberg.de/110/1/VedicCanon_1997.pdf"
   - "https://vedicheritage.gov.in/introduction/"
@@ -939,6 +939,7 @@ fuentes:
   - "https://www.iranicaonline.org/articles/ziggurat/"
   - "https://etcsl.orinst.ox.ac.uk/section1/tr113.htm"
   - "https://hethport.net/CTH/index.php?l=Kizzuwatna&lang=EN"
+  - "https://oracc.museum.upenn.edu/nimrud/ancientkalhu/thepeople/"
 ---
 
 # Glosario general
@@ -2209,6 +2210,10 @@ Una recensión es una forma textual identificable dentro de la transmisión de u
 
 **Ābi:** instalación ritual de acceso a poderes inferiores, interpretada con fuentes arqueológicas y textuales. **Kaluti:** secuencia de receptores y ofrendas en rituales de tradición hurrita. **Endan:** título de gobernante documentado en Urkeš. **Teššub:** dios de la tormenta hurrita; no idéntico en todos sus cultos locales a Tarḫunna o Adad. Véase [[hurrita|religión hurrita]]. [984]
 
+### Vocabulario del culto asirio
+
+**Bārû:** adivino especializado, entre otras funciones, en extispicia. **Āšipu:** especialista de encantamientos y protección ritual. **Kalû:** especialista de lamentaciones cultuales. **Lamassu:** designación habitual de seres protectores en el arte asirio; el léxico antiguo diferencia figuras y funciones. Véase [[asiria|religión asiria]]. [985]
+
 ## Fuentes
 
 - Relitree. [Guía para agentes y colaboradores](https://github.com/AlejandroPico/Relitree/blob/main/agentes.md).
@@ -3330,3 +3335,4 @@ Una recensión es una forma textual identificable dentro de la transmisión de u
 982. [Encyclopaedia Iranica, Ziggurat](https://www.iranicaonline.org/articles/ziggurat/).
 983. [ETCSL, Enki and the world order, translation](https://etcsl.orinst.ox.ac.uk/section1/tr113.htm).
 984. [Hethitologie Portal Mainz, Catálogo de textos de Kizzuwatna](https://hethport.net/CTH/index.php?l=Kizzuwatna&lang=EN).
+985. [ORACC, The people involved in producing knowledge in ancient Kalhu](https://oracc.museum.upenn.edu/nimrud/ancientkalhu/thepeople/).

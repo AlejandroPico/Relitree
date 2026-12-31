@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 15337
+palabras: 15381
 fuentes:
   - "https://obnb.uk/p16707532-the-rigveda-the-earliest-religious-poetry-of-india"
   - "https://fid4sa-repository.ub.uni-heidelberg.de/110/1/VedicCanon_1997.pdf"
@@ -842,6 +842,7 @@ fuentes:
   - "https://www.iranicaonline.org/articles/elam-vi/"
   - "https://etcsl.orinst.ox.ac.uk/section2/c217.htm"
   - "https://isaw.nyu.edu/events/archive/2017/hurrian-song-of-liberation"
+  - "https://oracc.museum.upenn.edu/saao/saa09/P337153"
 ---
 
 # Textos sagrados del mundo comparados
@@ -1988,6 +1989,10 @@ El disco de [[acadia|Enheduanna]] es un testimonio contemporáneo de su posició
 
 Los fragmentos en hurrita e hitita del Canto de la Liberación conservan perspectivas relativas a obligaciones, justicia y autoridad divina. Su forma bilingüe facilita estudiar la traducción entre especialistas, pero no convierte el relato en un texto canónico universal. Véase [[hurrita|religión hurrita]]. [886]
 
+### Oráculos y archivos asirios
+
+Los informes y colecciones de profecías neoasirias contienen palabras atribuidas a dioses, entre ellas Ištar de Arbela, que se transmitían a la corte en situaciones concretas. Su condición de archivo dirigido a una institución política debe distinguirse de un libro profético canónico. Véase [[asiria|Asiria]]. [887]
+
 ## Fuentes
 
 - UNESCO. [Tradition of Vedic chanting](https://ich.unesco.org/en/RL/vedic-chanting-00062).
@@ -3001,3 +3006,4 @@ Los fragmentos en hurrita e hitita del Canto de la Liberación conservan perspec
 884. [François Vallat, Elam VI. Elamite Religion, Encyclopaedia Iranica](https://www.iranicaonline.org/articles/elam-vi/).
 885. [ETCSL, The building of Ningirsu’s temple, composite text](https://etcsl.orinst.ox.ac.uk/section2/c217.htm).
 886. [ISAW, Theology of Liberation in the Second Millennium BCE](https://isaw.nyu.edu/events/archive/2017/hurrian-song-of-liberation).
+887. [ORACC, State Archives of Assyria 9, P337153](https://oracc.museum.upenn.edu/saao/saa09/P337153).

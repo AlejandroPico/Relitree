@@ -102,7 +102,7 @@ ubaid|Culturas de Ubaid y Uruk|opr|-6500|-3500|pol|3|natuf||Horizontes arqueoló
 sumeria|Religión sumeria|opr|-3500|-2000|pol|4|ubaid||Cultos de las ciudades mesopotámicas de lengua sumeria: An, Enlil, Enki, Inanna, Nanna y numerosas deidades locales; templos, literatura ritual, fiestas y continuidad posterior.
 acadia|Religión acadia|opr|-2334|-1900|pol|2|sumeria||Tradiciones de lengua acadia y sumeria bajo el imperio de Agade: Ištar, Suen, dioses locales, patronazgo de santuarios, Enheduanna y realeza sagrada, con continuidad posterior.
 babilonica|Religión babilónica|opr|-1894|-100|pol|3|acadia||Religión de Babilonia, presidida por Marduk, con el Enuma Elish y una refinada astrología.
-asiria|Religión asiria|opr|-2000|-600|pol|2|acadia|babilonica|Culto imperial al dios Asur, vinculado a la realeza y a la guerra.
+asiria|Religión asiria|opr|-2000|-600|pol|2|acadia|babilonica|Cultos locales e imperiales de la antigua Asiria, articulados en torno a Aššur, Ištar de Nínive y Arbela, Nabû y tradiciones mesopotámicas comunes.
 elamita|Religión elamita|opr|-2700|-539|pol|1|ubaid||Cultos de Susiana y las tierras altas del suroeste iraní, con Inšušinak, Napiriša, Kiririša y Humban; santuarios de Susa y Chogha Zanbil, relieves y textos funerarios.
 cananea|Religión cananea|opr|-3000|-500|pol|3|natuf|sumeria|Panteón del Levante encabezado por El, Baal y Asherá, conocido por los textos de Ugarit.
 fenicia|Religión fenicia|opr|-1500|-300|pol|2|cananea||Cultos de Tiro, Sidón y Biblos a Melqart, Astarté y Eshmún, llevados por mar a todo el Mediterráneo.

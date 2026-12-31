@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 14002
+palabras: 14040
 fuentes:
   - "https://books.google.com/books?vid=ISBN0521438780"
   - "https://academic.oup.com/book/36659"
@@ -681,6 +681,7 @@ fuentes:
   - "https://www.iranicaonline.org/articles/elam-vi/"
   - "https://cdli.earth/articles/cdlb/2024-4"
   - "https://hethport.net/CTH/index.php?l=Kizzuwatna&lang=EN"
+  - "https://oracc.museum.upenn.edu/saao/P336314"
 ---
 
 # Calendarios y festividades del mundo
@@ -1795,6 +1796,10 @@ En [[sumeria|las ciudades sumerias]], los nombres de los meses y las celebracion
 
 Las listas kaluti identifican receptores y relaciones cultuales en contextos hurritas conservados por escribas hititas. No permiten recuperar un calendario uniforme de todos los santuarios de Mitanni; la fecha o secuencia de un acto depende del documento, centro y época. Véase [[hurrita|religión hurrita]]. [725]
 
+### Akītu y ritmos del servicio asirio
+
+El akītu de ciertos centros asirios debe estudiarse en sus propios documentos. No basta copiar el calendario del akītu de Babilonia; el servicio diario, los rituales extraordinarios y las ceremonias urbanas no son categorías intercambiables. Véase [[asiria|religión asiria]]. [726]
+
 ## Fuentes
 
 - U.S. Naval Observatory. [Introduction to Calendars](https://aa.usno.navy.mil/faq/calendars).
@@ -2627,3 +2632,4 @@ Las listas kaluti identifican receptores y relaciones cultuales en contextos hur
 723. [François Vallat, Elam VI. Elamite Religion, Encyclopaedia Iranica](https://www.iranicaonline.org/articles/elam-vi/).
 724. [Feeding Gods and Dogs: New Ur III and Old Babylonian Texts in the Ashmolean Museum, CDLI Bulletin 2024](https://cdli.earth/articles/cdlb/2024-4).
 725. [Hethitologie Portal Mainz, Catálogo de textos de Kizzuwatna](https://hethport.net/CTH/index.php?l=Kizzuwatna&lang=EN).
+726. [ORACC, State Archives of Assyria, P336314](https://oracc.museum.upenn.edu/saao/P336314).

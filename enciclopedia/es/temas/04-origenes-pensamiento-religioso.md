@@ -1,7 +1,7 @@
 ---
 estado: completo
 fase: E01
-palabras: 7520
+palabras: 7571
 ficha_resumen: {"Objeto": "Evidencias arqueológicas anteriores a los testimonios escritos", "Casos": "África meridional, Asia occidental, meridional, oriental y sudoriental; Europa", "Método": "Contexto, datación e interpretación"}
 fuentes:
   - "https://humanorigins.si.edu/evidence/behavior/burial"
@@ -125,6 +125,7 @@ fuentes:
   - "https://etcsl.orinst.ox.ac.uk/"
   - "https://bop.unibe.ch/baf/article/view/3655"
   - "https://urkesh.org/abi"
+  - "https://whc.unesco.org/en/list/1130/"
 ---
 
 # Los orígenes del pensamiento religioso en la prehistoria
@@ -477,6 +478,10 @@ La secuencia de edificios de Eridu, la arquitectura monumental de Uruk y las ofr
 
 El ābi de [[hurrita|Urkeš]] se interpreta en relación con instalaciones rituales de comunicación con poderes inferiores. La construcción y sus estratos constituyen evidencias materiales, mientras que los textos hurrita-hititas posteriores permiten formular una hipótesis de uso; no acreditan una secuencia exacta de actos contemporánea al edificio. [176]
 
+### Estratos históricos y espacio ritual asirio
+
+La ciudad de Aššur conserva fases de ocupación y construcción diferentes. Los templos y edificios deben datarse mediante sus contextos, no mediante la proyección del programa neoasirio sobre todos los restos anteriores. Los monumentos de épocas posteriores prueban nuevas ocupaciones y no por sí solos la continuidad intacta de una liturgia. [177]
+
 ## Fuentes
 
 1. Smithsonian Institution, Human Origins Program. [Burial](https://humanorigins.si.edu/evidence/behavior/burial).
@@ -694,3 +699,4 @@ El ābi de [[hurrita|Urkeš]] se interpreta en relación con instalaciones ritua
 174. [Electronic Text Corpus of Sumerian Literature, University of Oxford: corpus de composiciones y traducciones](https://etcsl.orinst.ox.ac.uk/).
 175. [The Tell Uqair temple (4th mill. BC): colours and iconography](https://bop.unibe.ch/baf/article/view/3655).
 176. [Urkesh Global Record, ābi](https://urkesh.org/abi).
+177. [UNESCO, Ashur (Qal’at Sherqat)](https://whc.unesco.org/en/list/1130/).

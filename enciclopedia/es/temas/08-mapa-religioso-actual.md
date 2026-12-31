@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 14353
+palabras: 14397
 fuentes:
   - "https://www.pewresearch.org/religion/2025/06/09/hindu-population-change/"
   - "https://pluralism.org/hinduism"
@@ -761,6 +761,7 @@ fuentes:
   - "https://www.metmuseum.org/essays/the-akkadian-period-ca-2350-2150-b-c"
   - "https://www.nino-leiden.nl/publication/the-other-gods-who-are"
   - "https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/hittite-and-hurrian-religions"
+  - "https://tayinat.artsci.utoronto.ca/the-toronto-expedition/the-esarhaddon-succession-treaty/"
 ---
 
 # Mapa religioso actual: demografía y tendencias
@@ -1845,6 +1846,10 @@ Los nodos [[ubaid|Ubaid y Uruk]], [[sumeria|Sumeria]], [[elamita|Elam]] y [[acad
 
 El ámbito hurrita conecta la Alta Mesopotamia, el norte de Siria y Anatolia sudoriental; ni las fronteras de Mitanni ni la distribución de sellos de estilo mitanio delimitan por sí solas su religión. No existe un censo antiguo de seguidores ni se asigna a una población moderna la pervivencia de aquellos cultos. [800]
 
+### Imperio asirio y pluralidad religiosa
+
+Los territorios del imperio asirio no equivalían a una confesión territorial única; las autoridades podían reconocer dioses de ciudades distintas y sancionar juramentos mediante listas divinas. Las denominaciones de comunidades asirias modernas no implican que conserven como religión viva el politeísmo de época imperial. [801]
+
 ## Fuentes
 
 - Conrad Hackett y colaboradores. [How the Global Religious Landscape Changed From 2010 to 2020](https://www.pewresearch.org/religion/2025/06/09/how-the-global-religious-landscape-changed-from-2010-to-2020/). Pew Research Center, 2025.
@@ -2747,3 +2752,4 @@ El ámbito hurrita conecta la Alta Mesopotamia, el norte de Siria y Anatolia sud
 798. [Metropolitan Museum of Art, The Akkadian Period (ca. 2350–2150 B.C.)](https://www.metmuseum.org/essays/the-akkadian-period-ca-2350-2150-b-c).
 799. [W. F. M. Henkelman, The Other Gods Who Are, NINO](https://www.nino-leiden.nl/publication/the-other-gods-who-are).
 800. [Encyclopedia of Religion, Hittite and Hurrian Religions](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/hittite-and-hurrian-religions).
+801. [Tayinat Archaeological Project, The Esarhaddon Succession Treaty](https://tayinat.artsci.utoronto.ca/the-toronto-expedition/the-esarhaddon-succession-treaty/).

@@ -130,7 +130,9 @@ Antes de retomar una fase, consultar el reparto y las casillas de `enciclopedia/
 
 ### Punto de relevo
 
-**Relevo actual (1.8.188).** E48 cerrada (7/7), E49 cerrada (12/12), E50 cerrada (12/12), E51 cerrada (12/12), E52 cerrada (9/9), E53 cerrada (8/8), E54 cerrada (12/12), E55 en curso (5/9, E55.1–E55.5 terminadas). Siguiente: Religión asiria (E55.6).
+**Relevo actual (1.8.189).** E48 cerrada (7/7), E49 cerrada (12/12), E50 cerrada (12/12), E51 cerrada (12/12), E52 cerrada (9/9), E53 cerrada (8/8), E54 cerrada (12/12), E55 en curso (6/9, E55.1–E55.6 terminadas). Siguiente: Religión babilónica (E55.7).
+
+Relitree 1.8.189. E55.6: Religión asiria, 10269 palabras de cuerpo, 17 fotografías documentales acreditadas y verificadas, una reproducción de transcripción histórica, 2 esquemas originales y 41 referencias numeradas. Comprende Aššur, Nínive, Arbela, Kalḫu, Dūr-Šarrukīn, etapas paleoasiria, medioasiria y neoasiria, panteón, especialistas, templos, oráculos, simbología y memoria funeraria; distingue ideología imperial y prácticas locales. Actualización acumulativa de E01 (03–10), resumen y semilla. E55: 6/9. Siguiente: Religión babilónica (E55.7, babilonica).
 
 Relitree 1.8.188. E55.5: Religión hurrita, 10023 palabras de cuerpo, 17 fotografías documentales acreditadas y verificadas, 2 esquemas originales y 39 referencias numeradas. Urkeš, Tell Brak, Alalaḫ, Nuzi, Kizzuwatna, Mitanni, panteón y mitos, rituales, ābi, listas kaluti, diplomacia y fuentes de Ḫattuša; mantiene los límites cronológicos y las relaciones estructurales del atlas, explicados en la ficha. Actualización acumulativa de E01 (03–10), resumen y semilla. E55: 5/9. Siguiente: Religión asiria (E55.6, asiria).
 

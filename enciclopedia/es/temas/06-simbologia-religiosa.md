@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 14669
+palabras: 14712
 fuentes:
   - "https://academic.oup.com/book/50014/chapter-abstract/422709244"
   - "https://gretil.sub.uni-goettingen.de/gretil.htm"
@@ -781,6 +781,7 @@ fuentes:
   - "https://www.iranicaonline.org/articles/elam-vi/"
   - "https://www.metmuseum.org/essays/the-akkadian-period-ca-2350-2150-b-c"
   - "https://www.iranicaonline.org/articles/kurangun/"
+  - "https://www.metmuseum.org/es/art/collection/search/322609"
 ---
 
 # Simbología religiosa comparada
@@ -1893,6 +1894,10 @@ La corona con cuernos distingue con frecuencia a figuras divinas en el arte meso
 
 La pareja de Teššub y Ḫebat, Šarruma protegiendo al soberano y las figuras asociadas a otros poderes divinos se documentan en [[hitita|Yazılıkaya]], santuario hitita del segundo milenio. Los relieves atestiguan la integración de tradiciones hurritas, pero no equivalen a una reproducción intacta del panteón de todos los centros de Mitanni. [824]
 
+### Umbrales guardianes y motivos arbóreos
+
+Los seres guardianes que se denominan habitualmente lamassu y las figuras aladas de los relieves palatinos participan de un lenguaje asirio de protección. El motivo del árbol estilizado admite interpretaciones diversas; no constituye un signo de significado único certificado para todos los relieves. [825]
+
 ## Fuentes
 
 - The Metropolitan Museum of Art. [The Art of South and Southeast Asia: A Resource for Educators](https://resources.metmuseum.org/resources/metpublications/pdf/The_Art_of_South_and_Southeast_Asia_A_Resource_for_Educators.pdf). Apartados de iconografía budista.
@@ -2841,3 +2846,4 @@ La pareja de Teššub y Ḫebat, Šarruma protegiendo al soberano y las figuras 
 822. [Metropolitan Museum of Art, The Akkadian Period (ca. 2350–2150 B.C.)](https://www.metmuseum.org/essays/the-akkadian-period-ca-2350-2150-b-c).
 823. [Encyclopaedia Iranica, Kurangun](https://www.iranicaonline.org/articles/kurangun/).
 824. [UNESCO, Hattusha: the Hittite Capital](https://whc.unesco.org/en/list/377/).
+825. [Metropolitan Museum of Art, Human-headed winged lion](https://www.metmuseum.org/es/art/collection/search/322609).

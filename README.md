@@ -1,6 +1,8 @@
 # Relitree
 
-**Versión 1.8.188**
+**Versión 1.8.189**
+
+Relitree 1.8.189. E55.6: Religión asiria, 10269 palabras de cuerpo, 17 fotografías documentales acreditadas y verificadas, una reproducción de transcripción histórica, 2 esquemas originales y 41 referencias numeradas. Comprende Aššur, Nínive, Arbela, Kalḫu, Dūr-Šarrukīn, etapas paleoasiria, medioasiria y neoasiria, panteón, especialistas, templos, oráculos, simbología y memoria funeraria; distingue ideología imperial y prácticas locales. Actualización acumulativa de E01 (03–10), resumen y semilla. E55: 6/9. Siguiente: Religión babilónica (E55.7, babilonica).
 
 Relitree 1.8.188. E55.5: Religión hurrita, 10023 palabras de cuerpo, 17 fotografías documentales acreditadas y verificadas, 2 esquemas originales y 39 referencias numeradas. Urkeš, Tell Brak, Alalaḫ, Nuzi, Kizzuwatna, Mitanni, panteón y mitos, rituales, ābi, listas kaluti, diplomacia y fuentes de Ḫattuša; mantiene los límites cronológicos y las relaciones estructurales del atlas, explicados en la ficha. Actualización acumulativa de E01 (03–10), resumen y semilla. E55: 5/9. Siguiente: Religión asiria (E55.6, asiria).
 

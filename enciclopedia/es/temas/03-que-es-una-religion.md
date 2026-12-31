@@ -1,7 +1,7 @@
 ---
 estado: completo
 fase: E01
-palabras: 5996
+palabras: 6042
 ficha_resumen: {"Objeto": "Historia y usos de la categoría de religión", "Enfoques": "Definiciones sustantivas, funcionales e históricas", "Lectura de datos": "Afiliación, práctica y creencias"}
 fuentes:
   - "https://plato.stanford.edu/entries/concept-religion/"
@@ -39,6 +39,7 @@ fuentes:
   - "https://www.metmuseum.org/essays/the-akkadian-period-ca-2350-2150-b-c"
   - "https://www.cambridge.org/core/journals/antiquity/article/abs/early-mesopotamian-urbanism-a-new-view-from-the-north/54C97BC63333E3416D5A096FD70883A6"
   - "https://www.encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/hurrian-religion"
+  - "https://oracc.museum.upenn.edu/nimrud/ancientkalhu/thepeople/ashur/"
 ---
 
 # Qué es una religión: definiciones y debates
@@ -257,6 +258,10 @@ La comparación de ambas clases de nodo exige ajustar las preguntas a las fuente
 
 La [[hurrita|religión hurrita]] abarca comunidades anteriores y posteriores al reino de Mitanni. El uso de nombres equivalentes de dioses en varias lenguas no constituye un canon único ni una conversión colectiva. Sus tratados invocan poderes de diversas procedencias, incluido un grupo de nombres de correspondencia indoaria; la lista de juramento no prueba que toda la población practicase una religión védica. [35]
 
+### Religión y autoridad en Asiria
+
+En la [[asiria|religión asiria]], la legitimidad conferida por Aššur se articuló con una pluralidad de cultos locales, servicios de templo y tradiciones mesopotámicas comunes. El carácter religioso de las inscripciones imperiales no permite identificar la totalidad de la creencia y práctica individual con la ideología regia. [36]
+
 ## Fuentes
 
 1. Kevin Schilbrack. [The Concept of Religion](https://plato.stanford.edu/entries/concept-religion/). Stanford Encyclopedia of Philosophy.
@@ -296,3 +301,4 @@ La [[hurrita|religión hurrita]] abarca comunidades anteriores y posteriores al 
 33. [Metropolitan Museum of Art, The Akkadian Period (ca. 2350–2150 B.C.)](https://www.metmuseum.org/essays/the-akkadian-period-ca-2350-2150-b-c).
 34. [Oates et al., Early Mesopotamian urbanism: a new view from the north, Antiquity](https://www.cambridge.org/core/journals/antiquity/article/abs/early-mesopotamian-urbanism-a-new-view-from-the-north/54C97BC63333E3416D5A096FD70883A6).
 35. [Encyclopedia of Religion, Hurrian Religion](https://www.encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/hurrian-religion).
+36. [ORACC, Aššur, divine embodiment of Assyria](https://oracc.museum.upenn.edu/nimrud/ancientkalhu/thepeople/ashur/).
