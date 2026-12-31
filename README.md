@@ -1,6 +1,8 @@
 # Relitree
 
-**Versión 1.8.189**
+**Versión 1.8.190**
+
+Relitree 1.8.190. E55.7: Religión babilónica, 10484 palabras de cuerpo, 17 fotografías documentales acreditadas y verificadas, 2 esquemas originales y 41 referencias numeradas. Historia desde Hammurabi y los casitas hasta las pervivencias aqueménidas, helenísticas y partas; Marduk, panteón, Esagila y Etemenanki, mitos, culto, akītu, adivinación, astronomía, vida cotidiana, simbología y patrimonio. Conserva Fundamentos de Mitos mesopotámicos y enlace a Dioses de Mesopotamia. Actualización acumulativa de E01 (03–10), resumen y semilla. E55: 7/9. Siguiente: Religión hitita (E55.8, hitita).
 
 Relitree 1.8.189. E55.6: Religión asiria, 10269 palabras de cuerpo, 17 fotografías documentales acreditadas y verificadas, una reproducción de transcripción histórica, 2 esquemas originales y 41 referencias numeradas. Comprende Aššur, Nínive, Arbela, Kalḫu, Dūr-Šarrukīn, etapas paleoasiria, medioasiria y neoasiria, panteón, especialistas, templos, oráculos, simbología y memoria funeraria; distingue ideología imperial y prácticas locales. Actualización acumulativa de E01 (03–10), resumen y semilla. E55: 6/9. Siguiente: Religión babilónica (E55.7, babilonica).
 

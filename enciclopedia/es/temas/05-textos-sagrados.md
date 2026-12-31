@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 15381
+palabras: 15427
 fuentes:
   - "https://obnb.uk/p16707532-the-rigveda-the-earliest-religious-poetry-of-india"
   - "https://fid4sa-repository.ub.uni-heidelberg.de/110/1/VedicCanon_1997.pdf"
@@ -843,6 +843,7 @@ fuentes:
   - "https://etcsl.orinst.ox.ac.uk/section2/c217.htm"
   - "https://isaw.nyu.edu/events/archive/2017/hurrian-song-of-liberation"
   - "https://oracc.museum.upenn.edu/saao/saa09/P337153"
+  - "https://www.ebl.lmu.de/corpus/L/1/2/SB/I"
 ---
 
 # Textos sagrados del mundo comparados
@@ -1993,6 +1994,10 @@ Los fragmentos en hurrita e hitita del Canto de la Liberación conservan perspec
 
 Los informes y colecciones de profecías neoasirias contienen palabras atribuidas a dioses, entre ellas Ištar de Arbela, que se transmitían a la corte en situaciones concretas. Su condición de archivo dirigido a una institución política debe distinguirse de un libro profético canónico. Véase [[asiria|Asiria]]. [887]
 
+### Marduk y Enūma eliš
+
+Enūma eliš constituye una obra transmitida en diferentes manuscritos que articula creación, autoridad y reconocimiento del dios de Babilonia por otros dioses. La recitación en el akītu se conoce en contextos tardíos y no convierte el poema en un canon universal de todo el politeísmo meridional. [888]
+
 ## Fuentes
 
 - UNESCO. [Tradition of Vedic chanting](https://ich.unesco.org/en/RL/vedic-chanting-00062).
@@ -3007,3 +3012,4 @@ Los informes y colecciones de profecías neoasirias contienen palabras atribuida
 885. [ETCSL, The building of Ningirsu’s temple, composite text](https://etcsl.orinst.ox.ac.uk/section2/c217.htm).
 886. [ISAW, Theology of Liberation in the Second Millennium BCE](https://isaw.nyu.edu/events/archive/2017/hurrian-song-of-liberation).
 887. [ORACC, State Archives of Assyria 9, P337153](https://oracc.museum.upenn.edu/saao/saa09/P337153).
+888. [Electronic Babylonian Library, Poem of Creation](https://www.ebl.lmu.de/corpus/L/1/2/SB/I).

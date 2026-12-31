@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 14712
+palabras: 14760
 fuentes:
   - "https://academic.oup.com/book/50014/chapter-abstract/422709244"
   - "https://gretil.sub.uni-goettingen.de/gretil.htm"
@@ -782,6 +782,7 @@ fuentes:
   - "https://www.metmuseum.org/essays/the-akkadian-period-ca-2350-2150-b-c"
   - "https://www.iranicaonline.org/articles/kurangun/"
   - "https://www.metmuseum.org/es/art/collection/search/322609"
+  - "https://www.metmuseum.org/art/collection/search/327048"
 ---
 
 # Simbología religiosa comparada
@@ -1898,6 +1899,10 @@ La pareja de Teššub y Ḫebat, Šarruma protegiendo al soberano y las figuras 
 
 Los seres guardianes que se denominan habitualmente lamassu y las figuras aladas de los relieves palatinos participan de un lenguaje asirio de protección. El motivo del árbol estilizado admite interpretaciones diversas; no constituye un signo de significado único certificado para todos los relieves. [825]
 
+### Emblemas de los dioses babilónicos
+
+Los monumentos de concesión llamados kudurru representan emblemas divinos que se relacionan con las obligaciones del documento. Los dragones mušḫuššu, el creciente lunar y el disco solar no tienen un único significado fuera de sus contextos. La puerta de Ištar integra el simbolismo divino en el espacio ceremonial. [826]
+
 ## Fuentes
 
 - The Metropolitan Museum of Art. [The Art of South and Southeast Asia: A Resource for Educators](https://resources.metmuseum.org/resources/metpublications/pdf/The_Art_of_South_and_Southeast_Asia_A_Resource_for_Educators.pdf). Apartados de iconografía budista.
@@ -2847,3 +2852,4 @@ Los seres guardianes que se denominan habitualmente lamassu y las figuras aladas
 823. [Encyclopaedia Iranica, Kurangun](https://www.iranicaonline.org/articles/kurangun/).
 824. [UNESCO, Hattusha: the Hittite Capital](https://whc.unesco.org/en/list/377/).
 825. [Metropolitan Museum of Art, Human-headed winged lion](https://www.metmuseum.org/es/art/collection/search/322609).
+826. [Metropolitan Museum of Art, kudurru fragment with a mušḫuššu](https://www.metmuseum.org/art/collection/search/327048).

@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 14040
+palabras: 14082
 fuentes:
   - "https://books.google.com/books?vid=ISBN0521438780"
   - "https://academic.oup.com/book/36659"
@@ -682,6 +682,7 @@ fuentes:
   - "https://cdli.earth/articles/cdlb/2024-4"
   - "https://hethport.net/CTH/index.php?l=Kizzuwatna&lang=EN"
   - "https://oracc.museum.upenn.edu/saao/P336314"
+  - "https://www.degruyterbrill.com/document/doi/10.1515/9783110798432-040/html"
 ---
 
 # Calendarios y festividades del mundo
@@ -1800,6 +1801,10 @@ Las listas kaluti identifican receptores y relaciones cultuales en contextos hur
 
 El akītu de ciertos centros asirios debe estudiarse en sus propios documentos. No basta copiar el calendario del akītu de Babilonia; el servicio diario, los rituales extraordinarios y las ceremonias urbanas no son categorías intercambiables. Véase [[asiria|religión asiria]]. [726]
 
+### Akītu de Babilonia y calendarios locales
+
+El akītu de Babilonia, celebrado en Nisannu, articulaba el culto a Marduk, la llegada de Nabû, la autoridad del soberano y el recorrido ceremonial. Las instrucciones y crónicas pertenecen a épocas específicas; no permiten postular una misma celebración anual invariable desde Hammurabi. [727]
+
 ## Fuentes
 
 - U.S. Naval Observatory. [Introduction to Calendars](https://aa.usno.navy.mil/faq/calendars).
@@ -2633,3 +2638,4 @@ El akītu de ciertos centros asirios debe estudiarse en sus propios documentos. 
 724. [Feeding Gods and Dogs: New Ur III and Old Babylonian Texts in the Ashmolean Museum, CDLI Bulletin 2024](https://cdli.earth/articles/cdlb/2024-4).
 725. [Hethitologie Portal Mainz, Catálogo de textos de Kizzuwatna](https://hethport.net/CTH/index.php?l=Kizzuwatna&lang=EN).
 726. [ORACC, State Archives of Assyria, P336314](https://oracc.museum.upenn.edu/saao/P336314).
+727. [Urban Religion in First Millennium BCE Babylonia](https://www.degruyterbrill.com/document/doi/10.1515/9783110798432-040/html).

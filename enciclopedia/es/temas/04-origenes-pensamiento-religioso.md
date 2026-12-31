@@ -1,7 +1,7 @@
 ---
 estado: completo
 fase: E01
-palabras: 7571
+palabras: 7616
 ficha_resumen: {"Objeto": "Evidencias arqueológicas anteriores a los testimonios escritos", "Casos": "África meridional, Asia occidental, meridional, oriental y sudoriental; Europa", "Método": "Contexto, datación e interpretación"}
 fuentes:
   - "https://humanorigins.si.edu/evidence/behavior/burial"
@@ -126,6 +126,7 @@ fuentes:
   - "https://bop.unibe.ch/baf/article/view/3655"
   - "https://urkesh.org/abi"
   - "https://whc.unesco.org/en/list/1130/"
+  - "https://whc.unesco.org/en/list/278/"
 ---
 
 # Los orígenes del pensamiento religioso en la prehistoria
@@ -482,6 +483,10 @@ El ābi de [[hurrita|Urkeš]] se interpreta en relación con instalaciones ritua
 
 La ciudad de Aššur conserva fases de ocupación y construcción diferentes. Los templos y edificios deben datarse mediante sus contextos, no mediante la proyección del programa neoasirio sobre todos los restos anteriores. Los monumentos de épocas posteriores prueban nuevas ocupaciones y no por sí solos la continuidad intacta de una liturgia. [177]
 
+### Babilonia y la interpretación de monumentos
+
+Las ruinas de Babilonia, sus puertas, ladrillos inscritos y complejos templarios ofrecen evidencia material de una ciudad que cambió durante siglos. Un zigurat no equivale por sí mismo a un observatorio astronómico ni la conservación de sus cimientos permite conocer con certeza cada nivel superior. [178]
+
 ## Fuentes
 
 1. Smithsonian Institution, Human Origins Program. [Burial](https://humanorigins.si.edu/evidence/behavior/burial).
@@ -700,3 +705,4 @@ La ciudad de Aššur conserva fases de ocupación y construcción diferentes. Lo
 175. [The Tell Uqair temple (4th mill. BC): colours and iconography](https://bop.unibe.ch/baf/article/view/3655).
 176. [Urkesh Global Record, ābi](https://urkesh.org/abi).
 177. [UNESCO, Ashur (Qal’at Sherqat)](https://whc.unesco.org/en/list/1130/).
+178. [UNESCO, Babylon](https://whc.unesco.org/en/list/278/).

@@ -1,7 +1,7 @@
 ---
 estado: completo
 fase: E01
-palabras: 6042
+palabras: 6083
 ficha_resumen: {"Objeto": "Historia y usos de la categoría de religión", "Enfoques": "Definiciones sustantivas, funcionales e históricas", "Lectura de datos": "Afiliación, práctica y creencias"}
 fuentes:
   - "https://plato.stanford.edu/entries/concept-religion/"
@@ -40,6 +40,7 @@ fuentes:
   - "https://www.cambridge.org/core/journals/antiquity/article/abs/early-mesopotamian-urbanism-a-new-view-from-the-north/54C97BC63333E3416D5A096FD70883A6"
   - "https://www.encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/hurrian-religion"
   - "https://oracc.museum.upenn.edu/nimrud/ancientkalhu/thepeople/ashur/"
+  - "https://oracc.museum.upenn.edu/amgg/listofdeities/marduk/"
 ---
 
 # Qué es una religión: definiciones y debates
@@ -262,6 +263,10 @@ La [[hurrita|religión hurrita]] abarca comunidades anteriores y posteriores al 
 
 En la [[asiria|religión asiria]], la legitimidad conferida por Aššur se articuló con una pluralidad de cultos locales, servicios de templo y tradiciones mesopotámicas comunes. El carácter religioso de las inscripciones imperiales no permite identificar la totalidad de la creencia y práctica individual con la ideología regia. [36]
 
+### Pluralidad de centros religiosos en Babilonia
+
+El ascenso de Marduk a una posición de autoridad en la [[babilonica|religión babilónica]] no abolió la pluralidad de santuarios, nombres y tradiciones. Las ciudades conservaron instituciones propias, como Ezida en Borsippa y los cultos de Anu y Antu en Uruk tardío. [37]
+
 ## Fuentes
 
 1. Kevin Schilbrack. [The Concept of Religion](https://plato.stanford.edu/entries/concept-religion/). Stanford Encyclopedia of Philosophy.
@@ -302,3 +307,4 @@ En la [[asiria|religión asiria]], la legitimidad conferida por Aššur se artic
 34. [Oates et al., Early Mesopotamian urbanism: a new view from the north, Antiquity](https://www.cambridge.org/core/journals/antiquity/article/abs/early-mesopotamian-urbanism-a-new-view-from-the-north/54C97BC63333E3416D5A096FD70883A6).
 35. [Encyclopedia of Religion, Hurrian Religion](https://www.encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/hurrian-religion).
 36. [ORACC, Aššur, divine embodiment of Assyria](https://oracc.museum.upenn.edu/nimrud/ancientkalhu/thepeople/ashur/).
+37. [ORACC, Marduk (god)](https://oracc.museum.upenn.edu/amgg/listofdeities/marduk/).

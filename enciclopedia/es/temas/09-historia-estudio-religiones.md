@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 15003
+palabras: 15041
 fuentes:
   - "https://fid4sa-repository.ub.uni-heidelberg.de/110/1/VedicCanon_1997.pdf"
   - "https://ich.unesco.org/en/RL/vedic-chanting-00062"
@@ -990,6 +990,7 @@ fuentes:
   - "https://etcsl.orinst.ox.ac.uk/section2/tr215.htm"
   - "https://urkesh.org/pages/571.htm"
   - "https://oracc.museum.upenn.edu/nimrud/ancientkalhu/thecity/nabustemple/"
+  - "https://oracc.museum.upenn.edu/adsd/adart1/corpus"
 ---
 
 # Historia del estudio de las religiones
@@ -2117,6 +2118,10 @@ La investigación de la religión hurrita compara los testimonios de Urkeš con 
 ### Archivos eruditos de Kalḫu y Nínive
 
 Los archivos palatinos, las tablillas copiadas de tradiciones del sur de Mesopotamia y los documentos especializados permiten reconstruir diferentes ámbitos del saber neoasirio. Distinguir fecha de copia, lugar de hallazgo y origen de la composición evita atribuir automáticamente a Asiria la invención de cada texto conservado en Nínive. [1036]
+
+### Diarios astronómicos y tradición erudita
+
+Los diarios astronómicos babilónicos registran observaciones celestes y otros acontecimientos datados. Su forma documental debe distinguirse de repertorios de presagio y horóscopos natales tardíos; la precisión de algunas observaciones no acredita las predicciones religiosas que se les asociaron. [1037]
 
 ## Fuentes
 
@@ -3296,3 +3301,4 @@ Los archivos palatinos, las tablillas copiadas de tradiciones del sur de Mesopot
 1034. [ETCSL, The cursing of Agade, translation](https://etcsl.orinst.ox.ac.uk/section2/tr215.htm).
 1035. [Urkesh Global Record, Royal inscriptions](https://urkesh.org/pages/571.htm).
 1036. [ORACC, Ezida, the god Nabu’s temple of scholarship](https://oracc.museum.upenn.edu/nimrud/ancientkalhu/thecity/nabustemple/).
+1037. [ORACC, Astronomical Diaries Digital, corpus](https://oracc.museum.upenn.edu/adsd/adart1/corpus).

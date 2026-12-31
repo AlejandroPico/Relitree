@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 14623
+palabras: 14670
 fuentes:
   - "https://fid4sa-repository.ub.uni-heidelberg.de/110/1/VedicCanon_1997.pdf"
   - "https://vedicheritage.gov.in/introduction/"
@@ -940,6 +940,7 @@ fuentes:
   - "https://etcsl.orinst.ox.ac.uk/section1/tr113.htm"
   - "https://hethport.net/CTH/index.php?l=Kizzuwatna&lang=EN"
   - "https://oracc.museum.upenn.edu/nimrud/ancientkalhu/thepeople/"
+  - "https://oracc.museum.upenn.edu/amgg/listofdeities/marduk/"
 ---
 
 # Glosario general
@@ -2214,6 +2215,10 @@ Una recensión es una forma textual identificable dentro de la transmisión de u
 
 **Bārû:** adivino especializado, entre otras funciones, en extispicia. **Āšipu:** especialista de encantamientos y protección ritual. **Kalû:** especialista de lamentaciones cultuales. **Lamassu:** designación habitual de seres protectores en el arte asirio; el léxico antiguo diferencia figuras y funciones. Véase [[asiria|religión asiria]]. [985]
 
+### Términos del mundo babilónico
+
+**Esagila:** templo principal de Marduk en Babilonia. **Etemenanki:** zigurat asociado a ese conjunto. **Mušḫuššu:** ser híbrido asociado en la época babilónica a Marduk. **Akītu:** familia de festividades de renovación, con formas y fechas locales. **Prebenda:** derecho de servicio e ingresos de templo documentado especialmente por archivos tardíos. [986]
+
 ## Fuentes
 
 - Relitree. [Guía para agentes y colaboradores](https://github.com/AlejandroPico/Relitree/blob/main/agentes.md).
@@ -3336,3 +3341,4 @@ Una recensión es una forma textual identificable dentro de la transmisión de u
 983. [ETCSL, Enki and the world order, translation](https://etcsl.orinst.ox.ac.uk/section1/tr113.htm).
 984. [Hethitologie Portal Mainz, Catálogo de textos de Kizzuwatna](https://hethport.net/CTH/index.php?l=Kizzuwatna&lang=EN).
 985. [ORACC, The people involved in producing knowledge in ancient Kalhu](https://oracc.museum.upenn.edu/nimrud/ancientkalhu/thepeople/).
+986. [ORACC, Marduk (god)](https://oracc.museum.upenn.edu/amgg/listofdeities/marduk/).
