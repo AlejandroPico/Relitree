@@ -1,7 +1,7 @@
 ---
 estado: completo
 fase: E01
-palabras: 6635
+palabras: 6698
 ficha_resumen: {"Objeto": "Historia y usos de la categoría de religión", "Enfoques": "Definiciones sustantivas, funcionales e históricas", "Lectura de datos": "Afiliación, práctica y creencias"}
 fuentes:
   - "https://plato.stanford.edu/entries/concept-religion/"
@@ -58,6 +58,8 @@ fuentes:
   - "https://www.barpublishing.com/book/private-religion-at-amarna/"
   - "https://www.uni-muenster.de/Religion-und-Politik/en/aktuelles/2026/interview_Apedemak_Lohwasser.shtml"
   - "https://exhibitions.kelsey.lsa.umich.edu/graffiti-el-kurru/religion.php"
+  - "https://www.nature.com/articles/s41467-023-40198-w"
+  - "https://dialnet.unirioja.es/servlet/articulo?codigo=1418182"
 ---
 
 # Qué es una religión: definiciones y debates
@@ -324,6 +326,12 @@ La categoría [[bantu|Religiones bantúes]] identifica un campo comparativo asoc
 La [[kush|Religión de Kush y Meroe]] permite distinguir contacto histórico de una derivación doctrinal exhaustiva. La presencia de Amón y convenciones funerarias egipcias junto a Apedemak y desarrollos nubios propios demuestra una apropiación activa, no un panteón uniformemente impuesto desde el norte. Los templos de diferentes centros permiten comparar el culto estatal y, mediante objetos y grafitos, algunas prácticas de otros agentes. [53, 54]
 
 
+
+### Guanches de Tenerife y diversidad insular
+
+La [[guanche|Religión guanche]] ilustra la necesidad de distinguir una unidad cultural insular de una confesión panregional. Las fuentes atribuyen poderes superiores, referencias astrales y prácticas funerarias a Tenerife, pero contienen mediación cristiana y no definen una doctrina común a las siete islas. Las afinidades genéticas con el norte de África prueban relaciones poblacionales, no que todos los cultos se mantuvieran idénticos al continente. [55, 56]
+
+
 ## Fuentes
 
 1. Kevin Schilbrack. [The Concept of Religion](https://plato.stanford.edu/entries/concept-religion/). Stanford Encyclopedia of Philosophy.
@@ -382,3 +390,5 @@ La [[kush|Religión de Kush y Meroe]] permite distinguir contacto histórico de 
 52. [Anna Stevens — Private Religion at Amarna, BAR Publishing](https://www.barpublishing.com/book/private-religion-at-amarna/).
 53. [University of Münster — Angelika Lohwasser, Apedemak and Kushite kingship](https://www.uni-muenster.de/Religion-und-Politik/en/aktuelles/2026/interview_Apedemak_Lohwasser.shtml).
 54. [Kelsey Museum of Archaeology, University of Michigan — Religion in Ancient Kush](https://exhibitions.kelsey.lsa.umich.edu/graffiti-el-kurru/religion.php).
+55. [Serrano et al. — The genomic history of the indigenous people of the Canary Islands, Nature Communications (2023)](https://www.nature.com/articles/s41467-023-40198-w).
+56. [Marian Montesdeoca Montes de Oca — La religión de arena: una revisión de la idolatría guanche, Tabona 13 (2004)](https://dialnet.unirioja.es/servlet/articulo?codigo=1418182).

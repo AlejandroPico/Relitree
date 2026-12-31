@@ -427,7 +427,7 @@ vasca|Mitología vasca|eur|-2000|1200|ani|1|eur-neo||Creencias precristianas del
 tracia|Religión tracia|eur|-1000|400|pol|1|pie||Cultos de tracios y dacios, con el jinete tracio y el dios Zalmoxis.
 ibera|Religión íbera|eur|-600|-50|pol|1|eur-neo|fenicia,griega|Santuarios, exvotos y damas oferentes de los pueblos íberos del Levante y el sur peninsular.
 dionisismo|Misterios dionisíacos|eur|-600|400|mis|1|griega||Culto extático de Dioniso, con vino, música y promesa de vida tras la muerte.
-guanche|Religión guanche|afr|-500|1496|pol|1|bereber||Creencias de los antiguos canarios: Achamán, Magec y momificación de los muertos.
+guanche|Religión guanche|afr|-500|1496|pol|1|bereber||Creencias y prácticas de los indígenas de Tenerife, de raíces norteafricanas: Achamán, Magec y Guayota en testimonios mediados, paisaje sagrado, enterramientos en cuevas y mirlado; no una religión paninsular uniforme.
 culto-imperial|Culto imperial romano|eur|-27|392|pol|2|romana||Veneración del emperador y de Roma como vínculo político del Imperio.
 alquimia|Alquimia|afr|200|1700|eso|1|hermetismo||Arte de transmutar la materia y perfeccionar el alma, de Alejandría al Renacimiento.
 sol-invicto|Culto del Sol Invicto|eur|274|392|hen|1|romana|mitraismo|Culto solar oficial del Imperio tardío; su fiesta caía el 25 de diciembre.

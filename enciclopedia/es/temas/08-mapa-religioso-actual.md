@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 15004
+palabras: 15063
 fuentes:
   - "https://www.pewresearch.org/religion/2025/06/09/hindu-population-change/"
   - "https://pluralism.org/hinduism"
@@ -777,6 +777,8 @@ fuentes:
   - "https://digitalkarnak.ucsc.edu/restoration-stela-of-tutankhamen/"
   - "https://whc.unesco.org/es/list/1073/"
   - "https://whc.unesco.org/en/list/1336/"
+  - "https://www.museosdetenerife.org/muna-museo-de-naturaleza-y-arqueologia/guanches/"
+  - "https://www.museosdetenerife.org/muna-museo-de-naturaleza-y-arqueologia/nuevo-modulo-expositivo-en-el-muna-exodo-y-restitucion-de-las-momias-guanches-a-tenerife/"
 ---
 
 # Mapa religioso actual: demografía y tendencias
@@ -1909,6 +1911,12 @@ No es posible asignar una cifra agregada de fieles a [[bantu|Religiones bantúes
 La [[kush|Religión de Kush y Meroe]] se documenta mediante sitios del actual Sudán y sur de Egipto. No se conoce una cifra censal de seguidores antiguos ni una continuidad confesional meroítica autónoma demostrada hasta hoy. El patrimonio de Gebel Barkal, Meroe, Naqa y Musawwarat no constituye una adscripción religiosa de sus visitantes modernos. [817, 818]
 
 
+
+### Tradiciones extinguidas y memoria cultural de Canarias
+
+[[guanche|Religión guanche]] designa aquí prácticas prehispánicas de Tenerife, sin una cifra de adherentes antigua o actual verificable. La conquista de 1496 transformó su organización social y religiosa; la procedencia genética indígena de personas actuales o la recuperación cultural de símbolos no prueban continuidad de una confesión institucionalizada sin interrupciones. Las exposiciones del MUNA diferencian restos arqueológicos, identidad y memoria. [819, 820]
+
+
 ## Fuentes
 
 - Conrad Hackett y colaboradores. [How the Global Religious Landscape Changed From 2010 to 2020](https://www.pewresearch.org/religion/2025/06/09/how-the-global-religious-landscape-changed-from-2010-to-2020/). Pew Research Center, 2025.
@@ -2829,3 +2837,5 @@ La [[kush|Religión de Kush y Meroe]] se documenta mediante sitios del actual Su
 816. [Digital Karnak — Restoration Stela of Tutankhamen](https://digitalkarnak.ucsc.edu/restoration-stela-of-tutankhamen/).
 817. [UNESCO — Gebel Barkal y los sitios de la región de Napata](https://whc.unesco.org/es/list/1073/).
 818. [UNESCO — Archaeological Sites of the Island of Meroe](https://whc.unesco.org/en/list/1336/).
+819. [Museo de Naturaleza y Arqueología, Tenerife — Los guanches: exposición permanente](https://www.museosdetenerife.org/muna-museo-de-naturaleza-y-arqueologia/guanches/).
+820. [MUNA — Éxodo y restitución de las momias guanches a Tenerife](https://www.museosdetenerife.org/muna-museo-de-naturaleza-y-arqueologia/nuevo-modulo-expositivo-en-el-muna-exodo-y-restitucion-de-las-momias-guanches-a-tenerife/).

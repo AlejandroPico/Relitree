@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 15975
+palabras: 16035
 fuentes:
   - "https://obnb.uk/p16707532-the-rigveda-the-earliest-religious-poetry-of-india"
   - "https://fid4sa-repository.ub.uni-heidelberg.de/110/1/VedicCanon_1997.pdf"
@@ -858,6 +858,8 @@ fuentes:
   - "https://academic.oup.com/cairo-scholarship-online/book/13404"
   - "https://escholarship.org/uc/item/3128r3sw"
   - "https://onlinelibrary.wiley.com/doi/10.1002/9781119399919.eahaa00443"
+  - "https://gredos.usal.es/handle/10366/128534?locale-attribute=es&show=full"
+  - "https://doi.org/10.36707/palaeohispanica.v24i1.600"
 ---
 
 # Textos sagrados del mundo comparados
@@ -2052,6 +2054,12 @@ El Gran Himno a Atón, conservado en la tumba de Ay, integra los ciclos de luz, 
 En [[kush|Kush y Meroe]] el paso de inscripciones egipcias a testimonios escritos en meroítico amplía la documentación local. Los valores gráficos de gran parte de los signos se conocen, pero el vocabulario y muchas secuencias siguen siendo insuficientemente comprendidos; las fórmulas funerarias recurrentes no son un canon doctrinal completo. No se inventan traducciones o mitologías para llenar estas lagunas. [905, 906]
 
 
+
+### Crónicas, inscripciones y ausencia de un canon guanche
+
+Los testimonios de Espinosa y las crónicas de conquista contienen nombres y descripciones de prácticas de [[guanche|religión guanche]], pero se redactaron en entornos europeos y cristianos. Las inscripciones líbico-bereberes de Tenerife ofrecen otra fuente, cuyo desciframiento e interpretación siguen sujetos a investigación. No se conserva una escritura normativa guanche extensa que permita establecer una mitología o un canon sin lagunas. [907, 908]
+
+
 ## Fuentes
 
 - UNESCO. [Tradition of Vedic chanting](https://ich.unesco.org/en/RL/vedic-chanting-00062).
@@ -3085,3 +3093,5 @@ En [[kush|Kush y Meroe]] el paso de inscripciones egipcias a testimonios escrito
 904. [Jan Assmann — From Akhenaten to Moses: Ancient Egypt and Religious Change](https://academic.oup.com/cairo-scholarship-online/book/13404).
 905. [Claude Rilly — Meroitic, UCLA Encyclopedia of Egyptology](https://escholarship.org/uc/item/3128r3sw).
 906. [Encyclopedia of Ancient History — Meroitic Language](https://onlinelibrary.wiley.com/doi/10.1002/9781119399919.eahaa00443).
+907. [Alonso de Espinosa — Del origen y milagros de la Santa Imagen de Nuestra Señora de Candelaria (1594), ejemplar de fondo antiguo](https://gredos.usal.es/handle/10366/128534?locale-attribute=es&show=full).
+908. [Estudio de las inscripciones líbico-bereberes de la isla de Tenerife, Palaeohispanica 24 (2024)](https://doi.org/10.36707/palaeohispanica.v24i1.600).

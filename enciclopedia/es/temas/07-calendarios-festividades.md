@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 14620
+palabras: 14683
 fuentes:
   - "https://books.google.com/books?vid=ISBN0521438780"
   - "https://academic.oup.com/book/36659"
@@ -612,6 +612,8 @@ fuentes:
   - "https://smithsonianassociates.org/ticketing/attachments/262998/pdf/Tell-El-Amarna-Handout-Updated-Date#page=2"
   - "https://exhibitions.kelsey.lsa.umich.edu/graffiti-el-kurru/temple.php"
   - "https://exhibitions.kelsey.lsa.umich.edu/graffiti-el-kurru/musawwarat.php"
+  - "https://www.museosdetenerife.org/muna-museo-de-naturaleza-y-arqueologia/piezas-estelares-%C2%93arqueologia-rupestre-y-etnoastronomia-en-tenerife-tematica-e-interpretacion%C2%94-por-jose-juan-jimenez-gonzalez/"
+  - "https://whc.unesco.org/es/list/1578"
 ---Ritual-Alliences-of-the-Putian-Plains-.pdf#page=175"
   - "https://crlhd.xmu.edu.cn/virtual_attach_file.vsb?afc=bnNlEbnNQ7M8UsLe7n7MmNDUz74MRTyVozLDo7WknRrkUmN0gihFp2hmCIa0UYyDLYyiU1h7MR7PLmUPoll8M4vYM7CbM7CPLNWknzU4U4MFUzf7ozGYU4AFU4N8Lm7bgjfNQmOeoRl8LzvioICxLDUDLY88CIligIVtMD7xQIU8LD7DoInNQmCDgjfNQmOeCsWOq2U0qIbtpYyPLRLig4UPMz-Jqdhnx&e=.pdf&nid=4152&oid=2097398489&tid=1035#page=261"
   - "https://www.seicho-no-ie.org/eng/about/"
@@ -1863,6 +1865,12 @@ El Gran Himno a Atón contrapone el reposo nocturno y la renovación de la activ
 La evidencia de grafitos devocionales en Musawwarat es-Sufra y de un templo funerario en El Kurru permite contextualizar visitas y actividades ceremoniales de [[kush|Kush y Meroe]]. La instalación hidráulica de Musawwarat hacía posible mantener actividades en el interior, pero ni la existencia de recintos ni las inscripciones fragmentarias permiten asignar fechas de fiesta o reconstruir un calendario anual fijo. [744, 745]
 
 
+
+### Estacionalidad y prácticas colectivas de los indígenas canarios
+
+El conocimiento del sol, los ciclos del pastoreo, la disponibilidad de agua y las peticiones de lluvia permiten estudiar la relación entre subsistencia y ritual en Tenerife. Las propuestas arqueoastronómicas del MUNA no constituyen una prueba de un calendario completo de fiestas de [[guanche|Religión guanche]]. Risco Caído y otros almogarenes corresponden a Gran Canaria, cuyos contextos no se trasladan sin evidencia a Tenerife. [746, 747]
+
+
 ## Fuentes
 
 - U.S. Naval Observatory. [Introduction to Calendars](https://aa.usno.navy.mil/faq/calendars).
@@ -2715,3 +2723,5 @@ La evidencia de grafitos devocionales en Musawwarat es-Sufra y de un templo fune
 743. [Smithsonian Associates — Traducción del Gran Himno a Atón, material de Tell el-Amarna](https://smithsonianassociates.org/ticketing/attachments/262998/pdf/Tell-El-Amarna-Handout-Updated-Date#page=2).
 744. [Kelsey Museum — El-Kurru funerary temple](https://exhibitions.kelsey.lsa.umich.edu/graffiti-el-kurru/temple.php).
 745. [Kelsey Museum — Musawwarat es-Sufra](https://exhibitions.kelsey.lsa.umich.edu/graffiti-el-kurru/musawwarat.php).
+746. [José Juan Jiménez González, MUNA — Arqueología rupestre y etnoastronomía en Tenerife: temática e interpretación](https://www.museosdetenerife.org/muna-museo-de-naturaleza-y-arqueologia/piezas-estelares-%C2%93arqueologia-rupestre-y-etnoastronomia-en-tenerife-tematica-e-interpretacion%C2%94-por-jose-juan-jimenez-gonzalez/).
+747. [UNESCO — Paisaje cultural del Risco Caído y montañas sagradas de Gran Canaria](https://whc.unesco.org/es/list/1578).

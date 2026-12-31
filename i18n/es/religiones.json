@@ -2171,8 +2171,8 @@
  },
  "guanche": {
   "nombre": "Religión guanche",
-  "alias": [],
-  "resumen": "Creencias de los antiguos canarios: Achamán, Magec y momificación de los muertos."
+  "alias": ["Religión de los guanches", "Creencias indígenas de Tenerife"],
+  "resumen": "Creencias y prácticas de los indígenas de Tenerife, de raíces norteafricanas: Achamán, Magec y Guayota en testimonios mediados, paisaje sagrado, enterramientos en cuevas y mirlado; no una religión paninsular uniforme."
  },
  "culto-imperial": {
   "nombre": "Culto imperial romano",

@@ -1258,6 +1258,8 @@ Las primeras entregas cubren los movimientos judíos modernos. Los Saduceos se s
 
 ## Fase E57 · África · tradiciones (1/3)
 
+**Entrega 57.12 · cierre de fase (12/12).** Relitree 1.8.200. E57.12: Religión guanche, 10570 palabras de cuerpo, 12 fotografías documentales distintas acreditadas y verificadas, ningún esquema nuevo y 55 referencias numeradas. Comprende poblamiento y cronologías recientes, fuentes coloniales, paisaje, Achamán, Magec, Guayota, Guatimac, grabados, menceyatos, mundo funerario, mirlado, Candelaria y comparación explícitamente diferenciada con las demás islas. Se mantiene la fecha de inicio del árbol como convención editorial, advirtiendo que la estimación radiocarbónica de 2024 para Tenerife sitúa su poblamiento aproximadamente en 155–385 d. C. No se presupone una confesión paninsular uniforme ni se inventan doctrinas, mitos, traducciones o cifras. Actualización acumulativa de E01 (03–10), resumen, alias y semilla. E57 cerrada (12/12). Siguiente: Religión yoruba (E58.1, yoruba).
+
 **Entrega 57.11.** Relitree 1.8.199. E57.11: Religión de Kush y Meroe, 10226 palabras de cuerpo, 12 fotografías documentales distintas acreditadas y verificadas, ningún esquema nuevo y 51 referencias numeradas. Comprende Kerma como antecedente, ocupación egipcia, Napata, Gebel Barkal, dinastía XXV, Amón, Apedemak, Musawwarat, Naqa, El Kurru, Nuri, Meroe, kandakes, escritura meroítica, cultura material y contactos con Roma. Distingue la iniciativa nubia de la influencia egipcia y la lectura de la escritura de su traducción incompleta. Actualización acumulativa de E01 (03–10), resumen, alias y semilla. E57: 11/12. Siguiente: Religión guanche (E57.12, guanche).
 
 **Entrega 57.10.** Relitree 1.8.198. E57.10: Atonismo, 10577 palabras de cuerpo, 11 fotografías documentales distintas acreditadas y verificadas, ningún esquema nuevo y 49 referencias numeradas. Comprende las raíces solares, Karnak, las estelas y la fundación de Ajetatón, el Gran Himno, templos, iconografía, Nefertiti, corte, religión doméstica, cementerios, diplomacia y restauración. Se distingue el exclusivismo del culto estatal de las prácticas privadas y del debate sobre monoteísmo; sin filiación demostrada con religiones abrahámicas ni demografía inventada. Actualización acumulativa de E01 (03–10), resumen, alias y semilla. E57: 10/12. Siguiente: Religión de Kush y Meroe (E57.11, kush).
@@ -1279,7 +1281,7 @@ Las primeras entregas cubren los movimientos judíos modernos. Los Saduceos se s
 - [x] [Religiones bantúes](es/religiones/bantu.md) — 10328 palabras de cuerpo, 11 fotografías documentales, ningún esquema y 52 fuentes.
 - [x] [Atonismo](es/religiones/atenismo.md) — 10577 palabras de cuerpo, 11 fotografías documentales y 49 fuentes.
 - [x] [Religión de Kush y Meroe](es/religiones/kush.md) — 10226 palabras de cuerpo, 12 fotografías documentales y 51 fuentes.
-- Religión guanche (`guanche`)
+- [x] [Religión guanche](es/religiones/guanche.md) — 10570 palabras de cuerpo, 12 fotografías documentales y 55 fuentes.
 
 ## Fase E58 · África · tradiciones (2/3)
 

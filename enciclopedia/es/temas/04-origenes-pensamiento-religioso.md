@@ -1,7 +1,7 @@
 ---
 estado: completo
 fase: E01
-palabras: 8160
+palabras: 8233
 ficha_resumen: {"Objeto": "Evidencias arqueológicas anteriores a los testimonios escritos", "Casos": "África meridional, Asia occidental, meridional, oriental y sudoriental; Europa", "Método": "Contexto, datación e interpretación"}
 fuentes:
   - "https://humanorigins.si.edu/evidence/behavior/burial"
@@ -146,6 +146,8 @@ fuentes:
   - "https://www.amarnaproject.com/our-work/excavation-and-survey/great-aten-temple-background/"
   - "https://www.si.edu/exhibitions/ancient-nubian-city-kerma-2500-1500-bc%3Aevent-exhib-1234"
   - "https://whc.unesco.org/es/list/1073/"
+  - "https://pmc.ncbi.nlm.nih.gov/articles/PMC11252820/"
+  - "https://www.nature.com/articles/s41467-023-40198-w"
 ---
 
 # Los orígenes del pensamiento religioso en la prehistoria
@@ -546,6 +548,12 @@ El caso de [[atenismo|Atonismo]] difiere de una reconstrucción de creencias pre
 Las estructuras monumentales de Kerma y las necrópolis nubias anteriores al periodo napata muestran una capacidad institucional que impide presentar [[kush|Kush y Meroe]] como iniciados únicamente por la presencia egipcia. La deffufa de adobe, la arquitectura napata de Gebel Barkal y los monumentos meroíticos corresponden a épocas y organizaciones diferentes. Las evidencias materiales deben situarse cronológicamente antes de establecer vínculos doctrinales. [197, 198]
 
 
+
+### Poblamiento canario: fechas tradicionales y cronología radiocarbónica
+
+La cronología de [[guanche|Tenerife indígena]] se ha revisado por la evaluación de muestras radiocarbónicas y modelos bayesianos. Un estudio de 2024 estima el inicio de la presencia humana en Tenerife en c. 155–385 d. C. (95 % de máxima densidad posterior), en contraste con fechas anteriores de la Edad del Hierro mantenidas convencionalmente en el árbol. La procedencia norteafricana documentada por ADN antiguo no permite deducir una religión idéntica en las siete islas. [199, 200]
+
+
 ## Fuentes
 
 1. Smithsonian Institution, Human Origins Program. [Burial](https://humanorigins.si.edu/evidence/behavior/burial).
@@ -785,3 +793,5 @@ Las estructuras monumentales de Kerma y las necrópolis nubias anteriores al per
 196. [Amarna Project — Great Aten Temple](https://www.amarnaproject.com/our-work/excavation-and-survey/great-aten-temple-background/).
 197. [Smithsonian Institution — The Ancient Nubian City of Kerma, 2500–1500 B.C.](https://www.si.edu/exhibitions/ancient-nubian-city-kerma-2500-1500-bc%3Aevent-exhib-1234).
 198. [UNESCO — Gebel Barkal y los sitios de la región de Napata](https://whc.unesco.org/es/list/1073/).
+199. [The chronology of the human colonization of the Canary Islands, PNAS (2024)](https://pmc.ncbi.nlm.nih.gov/articles/PMC11252820/).
+200. [Serrano et al. — The genomic history of the indigenous people of the Canary Islands, Nature Communications (2023)](https://www.nature.com/articles/s41467-023-40198-w).

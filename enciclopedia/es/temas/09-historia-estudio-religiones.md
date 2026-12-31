@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 15594
+palabras: 15656
 fuentes:
   - "https://fid4sa-repository.ub.uni-heidelberg.de/110/1/VedicCanon_1997.pdf"
   - "https://ich.unesco.org/en/RL/vedic-chanting-00062"
@@ -362,6 +362,8 @@ fuentes:
   - "https://www.barpublishing.com/book/private-religion-at-amarna/"
   - "https://www.mfa.org/exhibitions/nubia"
   - "https://www.uni-muenster.de/Religion-und-Politik/en/aktuelles/2026/interview_Apedemak_Lohwasser.shtml"
+  - "https://www.ull.es/revistas/index.php/cemyr/es/article/view/4082"
+  - "https://dialnet.unirioja.es/servlet/articulo?codigo=1418182"
 ---synodalite-et-primaute-au-deuxieme-mille.html"
   - "https://www.oikoumene.org/es/member-churches/serbian-orthodox-church"
   - "https://www.encyclopediaofukraine.com/display.asp?linkpath=pages%5CR%5CU%5CRussianOrthodoxchurch.htm"
@@ -2183,6 +2185,12 @@ La recuperación de talatat reutilizados, las estelas de fundación y las invest
 Las exposiciones del Museum of Fine Arts de Boston y los trabajos sobre realeza meroítica fomentan una interpretación de [[kush|Kush y Meroe]] que reconoce los contactos egipcios sin reducir la creatividad política y religiosa nubia a imitaciones. La relación entre Amón y Apedemak, junto al estudio de necrópolis, inscripciones y grafitos, invita a incorporar fuentes locales y a explicitar sus límites interpretativos. [1056, 1057]
 
 
+
+### Etnohistoria, arqueometría y revisión de la religión guanche
+
+El estudio de [[guanche|Religión guanche]] combina crónicas de los contactos y de la época posterior con arqueología, bioantropología y paleogenómica. Le Canarien y Espinosa deben examinarse teniendo en cuenta sus finalidades y traducciones cristianas; las nuevas dataciones radiocarbónicas permiten corregir modelos cronológicos. La revisión de la idolatría por Montesdeoca muestra el límite de inferir una doctrina a partir de una pieza única. [1058, 1059]
+
+
 ## Fuentes
 
 - Talal Asad. [Genealogies of Religion](https://www.press.jhu.edu/books/title/1644/genealogies-religion). Johns Hopkins University Press, 1993.
@@ -3382,3 +3390,5 @@ Las exposiciones del Museum of Fine Arts de Boston y los trabajos sobre realeza 
 1055. [Anna Stevens — Private Religion at Amarna, BAR Publishing](https://www.barpublishing.com/book/private-religion-at-amarna/).
 1056. [Museum of Fine Arts Boston — Ancient Nubia Now](https://www.mfa.org/exhibitions/nubia).
 1057. [University of Münster — Angelika Lohwasser, Apedemak and Kushite kingship](https://www.uni-muenster.de/Religion-und-Politik/en/aktuelles/2026/interview_Apedemak_Lohwasser.shtml).
+1058. [Universidad de La Laguna — Identidad y alteridad en los procesos de expansión ultramarina: Le Canarien](https://www.ull.es/revistas/index.php/cemyr/es/article/view/4082).
+1059. [Marian Montesdeoca Montes de Oca — La religión de arena: una revisión de la idolatría guanche, Tabona 13 (2004)](https://dialnet.unirioja.es/servlet/articulo?codigo=1418182).

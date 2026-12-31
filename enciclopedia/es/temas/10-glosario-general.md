@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 15239
+palabras: 15296
 fuentes:
   - "https://fid4sa-repository.ub.uni-heidelberg.de/110/1/VedicCanon_1997.pdf"
   - "https://vedicheritage.gov.in/introduction/"
@@ -962,6 +962,9 @@ fuentes:
   - "https://www.amarnaproject.com/amarna-the-place/boundary-stelae/"
   - "https://www.dainst.org/en/research/projects/musawwarat-es-sufra-sudan-musawwarat-project/5815"
   - "https://escholarship.org/uc/item/3128r3sw"
+  - "https://dialnet.unirioja.es/servlet/articulo?codigo=1418182"
+  - "https://www.museosdetenerife.org/assets/downloads/publication-156a0d8566.pdf#page=125"
+  - "https://whc.unesco.org/es/list/1578"
 ---
 
 # Glosario general
@@ -2280,6 +2283,12 @@ Una recensión es una forma textual identificable dentro de la transmisión de u
 **Napata**: centro de poder y culto kushita asociado a Gebel Barkal y a la primera etapa del segundo reino de Kush. **Apedemak**: divinidad leonina de especial importancia meroítica. **Kandake**: título de la realeza femenina, no un nombre propio genérico. **Hafir**: depósito de agua; el de Musawwarat es-Sufra forma parte de su infraestructura. **Meroítico**: lengua antigua de comprensión parcial y sistema gráfico propio derivado de signos egipcios. Véase [[kush|Religión de Kush y Meroe]]. [1008, 1009]
 
 
+
+### Vocabulario guanche y comparaciones insulares
+
+**Achamán**: nombre de un poder superior transmitido por testimonios mediados. **Magec**: término asociado al sol. **Guatimac**: figurilla tinerfeña de función debatida. **Mencey**: figura de autoridad de Tenerife. **Mirlado**: procedimiento intencional de conservación de determinados cadáveres. **Almogarén**: término documentado para espacios cultuales, especialmente en Gran Canaria, no categoría aplicable sin prueba a todas las cuevas. Véase [[guanche|Religión guanche]]. [1010, 1011, 1012]
+
+
 ## Fuentes
 
 - Relitree. [Guía para agentes y colaboradores](https://github.com/AlejandroPico/Relitree/blob/main/agentes.md).
@@ -3426,3 +3435,6 @@ Una recensión es una forma textual identificable dentro de la transmisión de u
 1007. [Amarna Project — Boundary Stelae](https://www.amarnaproject.com/amarna-the-place/boundary-stelae/).
 1008. [Deutsches Archäologisches Institut — Musawwarat es-Sufra, Sudan](https://www.dainst.org/en/research/projects/musawwarat-es-sufra-sudan-musawwarat-project/5815).
 1009. [Claude Rilly — Meroitic, UCLA Encyclopedia of Egyptology](https://escholarship.org/uc/item/3128r3sw).
+1010. [Marian Montesdeoca Montes de Oca — La religión de arena: una revisión de la idolatría guanche, Tabona 13 (2004)](https://dialnet.unirioja.es/servlet/articulo?codigo=1418182).
+1011. [Conrado Rodríguez Martín y Rafael González Antón — análisis de la momificación antropogénica, Canarias Arqueológica](https://www.museosdetenerife.org/assets/downloads/publication-156a0d8566.pdf#page=125).
+1012. [UNESCO — Paisaje cultural del Risco Caído y montañas sagradas de Gran Canaria](https://whc.unesco.org/es/list/1578).

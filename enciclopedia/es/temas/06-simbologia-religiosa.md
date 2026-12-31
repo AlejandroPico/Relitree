@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 15339
+palabras: 15398
 fuentes:
   - "https://academic.oup.com/book/50014/chapter-abstract/422709244"
   - "https://gretil.sub.uni-goettingen.de/gretil.htm"
@@ -136,6 +136,8 @@ fuentes:
   - "https://commons.wikimedia.org/wiki/File:House_Altar_Akhenaten_Nefertiti_Berlin.jpg"
   - "https://www.uni-muenster.de/Religion-und-Politik/en/aktuelles/2026/interview_Apedemak_Lohwasser.shtml"
   - "https://www.metmuseum.org/art/collection/search/547771"
+  - "https://dialnet.unirioja.es/servlet/articulo?codigo=1418182"
+  - "https://www.museosdetenerife.org/muna-museo-de-naturaleza-y-arqueologia/arqueologia-y-etnoastronomia-vasijas-guanches-con-decoracion-impresa-y-de-puntillado-en-el-muna-por-jose-juan-jimenez-gonzalez/"
 ---the-grand-istiqlal-mosque"
   - "https://commons.wikimedia.org/wiki/File:Masjid_Istiqlal_Jakarta.jpg"
   - "https://www.metmuseum.org/art/collection/search/451725"
@@ -1962,6 +1964,12 @@ El [[atenismo|atonismo]] de Amarna introduce una iconografía del disco solar de
 En los templos y objetos de [[kush|Kush y Meroe]], la iconografía de Amón y sus manifestaciones relacionadas con el carnero coexiste con la de Apedemak, de carácter leonino. El león se vincula en diversos relieves a protección y poder regio; una forma animal no identifica por sí sola el destinatario de cada culto ni autoriza a colapsar figuras egipcias y nubias en una identidad. El amuleto de cabeza de carnero de procedencia kushita permite comparar la imagen corporal con la monumental. [844, 845]
 
 
+
+### Guatimac y símbolos rupestres canarios
+
+La figurilla del Guatimac de Tenerife es un objeto singular; su significado exacto y la extensión de una supuesta idolatría guanche han sido cuestionados. Los motivos geométricos o esteliformes de cerámica y roca constituyen testimonios materiales, no representaciones de un dios identificado automáticamente. En [[guanche|Religión guanche]] se separan estas evidencias de las figurillas, pintaderas y almogarenes de Gran Canaria. [846, 847]
+
+
 ## Fuentes
 
 - The Metropolitan Museum of Art. [The Art of South and Southeast Asia: A Resource for Educators](https://resources.metmuseum.org/resources/metpublications/pdf/The_Art_of_South_and_Southeast_Asia_A_Resource_for_Educators.pdf). Apartados de iconografía budista.
@@ -2931,3 +2939,5 @@ En los templos y objetos de [[kush|Kush y Meroe]], la iconografía de Amón y su
 843. [Fotografía: House Altar Akhenaten Nefertiti Berlin.jpg — Andreas Praefcke (DP)](https://commons.wikimedia.org/wiki/File:House_Altar_Akhenaten_Nefertiti_Berlin.jpg).
 844. [University of Münster — Angelika Lohwasser, Apedemak and Kushite kingship](https://www.uni-muenster.de/Religion-und-Politik/en/aktuelles/2026/interview_Apedemak_Lohwasser.shtml).
 845. [Metropolitan Museum of Art — Ram's-head Amulet](https://www.metmuseum.org/art/collection/search/547771).
+846. [Marian Montesdeoca Montes de Oca — La religión de arena: una revisión de la idolatría guanche, Tabona 13 (2004)](https://dialnet.unirioja.es/servlet/articulo?codigo=1418182).
+847. [José Juan Jiménez González, MUNA — Vasijas guanches con decoración impresa y de puntillado](https://www.museosdetenerife.org/muna-museo-de-naturaleza-y-arqueologia/arqueologia-y-etnoastronomia-vasijas-guanches-con-decoracion-impresa-y-de-puntillado-en-el-muna-por-jose-juan-jimenez-gonzalez/).

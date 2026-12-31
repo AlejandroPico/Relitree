@@ -1,6 +1,8 @@
 # Relitree
 
-**Versión 1.8.199**
+**Versión 1.8.200**
+
+Relitree 1.8.200. E57.12: Religión guanche, 10570 palabras de cuerpo, 12 fotografías documentales distintas acreditadas y verificadas, ningún esquema nuevo y 55 referencias numeradas. Comprende poblamiento y cronologías recientes, fuentes coloniales, paisaje, Achamán, Magec, Guayota, Guatimac, grabados, menceyatos, mundo funerario, mirlado, Candelaria y comparación explícitamente diferenciada con las demás islas. Se mantiene la fecha de inicio del árbol como convención editorial, advirtiendo que la estimación radiocarbónica de 2024 para Tenerife sitúa su poblamiento aproximadamente en 155–385 d. C. No se presupone una confesión paninsular uniforme ni se inventan doctrinas, mitos, traducciones o cifras. Actualización acumulativa de E01 (03–10), resumen, alias y semilla. E57 cerrada (12/12). Siguiente: Religión yoruba (E58.1, yoruba).
 
 Relitree 1.8.199. E57.11: Religión de Kush y Meroe, 10226 palabras de cuerpo, 12 fotografías documentales distintas acreditadas y verificadas, ningún esquema nuevo y 51 referencias numeradas. Comprende Kerma como antecedente, ocupación egipcia, Napata, Gebel Barkal, dinastía XXV, Amón, Apedemak, Musawwarat, Naqa, El Kurru, Nuri, Meroe, kandakes, escritura meroítica, cultura material y contactos con Roma. Distingue la iniciativa nubia de la influencia egipcia y la lectura de la escritura de su traducción incompleta. Actualización acumulativa de E01 (03–10), resumen, alias y semilla. E57: 11/12. Siguiente: Religión guanche (E57.12, guanche).
 
