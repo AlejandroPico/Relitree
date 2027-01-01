@@ -1,8 +1,11 @@
 ---
 estado: borrador
 fase: E01
-palabras: 15352
+palabras: 15438
 fuentes:
+  - "https://2021-2025.state.gov/reports/2023-report-on-international-religious-freedom/madagascar/"
+  - "https://academic.oup.com/california-scholarship-online/book/28565"
+  - "https://www.cambridge.org/core/books/abs/sacred-species-and-sites/role-of-taboos-and-traditional-beliefs-in-aquatic-conservation-in-madagascar/C629FC6AE555BF8F8E7699A60639323F"
   - "https://academic.oup.com/reference/62357/reference-article-abstract/554515794"
   - "https://digital.sciencehistory.org/works/46k32ki"
   - "https://pubmed.ncbi.nlm.nih.gov/11620328/"
@@ -1937,6 +1940,10 @@ La ficha de [[hermetismo|hermetismo]] corresponde al ámbito grecoegipcio de los
 
 La [[alquimia|alquimia]] grecoegipcia, árabe y latina se documenta mediante textos, talleres y redes de saber. La pertenencia de Boyle o Newton a una red de estudio de materiales no implica una confesión separada de su religión personal. Las prácticas chinas y de la India poseen estructuras y cronologías particulares. No existe base comparable para sumar como fieles de un mismo credo a médicos, metalúrgicos, autores esotéricos y practicantes de neidan. Las categorías de demografía religiosa requieren indicadores de afiliación o práctica definidos y no pueden deducirse de una lista de escritos. [826, 827, 828, 829]
 
+## Madagascar y los límites de las cifras confesionales
+
+Las tradiciones ancestrales de Madagascar se entrecruzan con el cristianismo, el islam y otras identificaciones religiosas. Las fuentes recientes de libertad religiosa distinguen la pertenencia declarada de la combinación de prácticas. Un mapa de afiliaciones exclusivas no mide por sí mismo el respeto a una sepultura familiar, las obligaciones de fady o la veneración de antepasados. Tampoco cabe atribuir a todos los malgaches observancias idénticas. La cartografía debe reconocer esta pluralidad y evitar sumar categorías como si se tratara de conjuntos estadísticos que nunca se superponen. [830, 831, 832]
+
 ## Fuentes
 
 - Conrad Hackett y colaboradores. [How the Global Religious Landscape Changed From 2010 to 2020](https://www.pewresearch.org/religion/2025/06/09/how-the-global-religious-landscape-changed-from-2010-to-2020/). Pew Research Center, 2025.
@@ -2868,3 +2875,6 @@ La [[alquimia|alquimia]] grecoegipcia, árabe y latina se documenta mediante tex
 827. [Science History Institute, Roth Mallor's Work, manuscrito de Newton](https://digital.sciencehistory.org/works/46k32ki).
 828. [Fabrizio Pregadio, Religious Daoism, Stanford Encyclopedia of Philosophy](https://plato.stanford.edu/entries/daoism-religion/).
 829. [Oxford Research Encyclopedia, Rasa and Rasaśāstra](https://academic.oup.com/reference/62357/reference-article-abstract/554515794).
+830. [Andriamarovololona y Jones (2012), The role of taboos and traditional beliefs in aquatic conservation in Madagascar](https://www.cambridge.org/core/books/abs/sacred-species-and-sites/role-of-taboos-and-traditional-beliefs-in-aquatic-conservation-in-madagascar/C629FC6AE555BF8F8E7699A60639323F).
+831. [Sharp (1993), The Possessed and the Dispossessed](https://academic.oup.com/california-scholarship-online/book/28565).
+832. [Departamento de Estado de EE. UU., International Religious Freedom Report 2023: Madagascar](https://2021-2025.state.gov/reports/2023-report-on-international-religious-freedom/madagascar/).

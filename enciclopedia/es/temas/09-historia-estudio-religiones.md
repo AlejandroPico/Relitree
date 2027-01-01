@@ -1,8 +1,13 @@
 ---
 estado: borrador
 fase: E01
-palabras: 15925
+palabras: 16018
 fuentes:
+  - "https://dacb.org/stories/madagascar/ranavalona2/"
+  - "https://www.bulac.fr/lecriture-sorabe-une-tradition-encore-vivante-madagascar/index.html"
+  - "https://museum.toulouse-metropole.fr/les-multiples-vies-des-reliques-de-madagascar/"
+  - "https://academic.oup.com/california-scholarship-online/book/28565"
+  - "https://link.springer.com/book/10.1007/978-1-349-73080-3"
   - "https://press.princeton.edu/books/paperback/9780691018317/collected-works-of-c-g-jung-volume-12"
   - "https://digital.sciencehistory.org/works/46k32ki"
   - "https://dialnet.unirioja.es/descarga/articulo/633475.pdf"
@@ -2214,6 +2219,10 @@ La relectura de Hermes Trismegisto en la Florencia de Ficino se apoyó en una da
 
 William Newman y Lawrence Principe argumentaron que la oposición moderna entre alquimia y química distorsiona el significado de vocablos empleados por autores del siglo XVII. La historia de la [[alquimia|alquimia]] exige estudiar en conjunto actividades experimentales, teorías hoy abandonadas, medicina e imágenes religiosas. El yacimiento de Oberstockstall aporta un registro arqueológico independiente de manuscritos; los documentos de Newton muestran sus lecturas directamente. Reconocer el papel de la técnica histórica no valida la producción química de oro ni convierte las interpretaciones de Jung en el significado originario de los textos. [1067, 1068, 1069, 1070]
 
+## Historiografía malgache y pluralidad de registros
+
+Las investigaciones de Lambek sobre la experiencia de la historia y de Sharp sobre mujeres, migrantes y tromba ofrecen modos de estudiar la relación entre pasado y autoridad sin presuponer tradiciones inmóviles. Las investigaciones de arqueología, la descripción de manuscritos y los registros de ceremonias proporcionan testimonios de escalas diferentes. Los archivos producidos durante la expansión imperial o en tiempos coloniales requieren atención a las posiciones de sus autores; un término misionero como idolatría no define neutralmente los objetos sagrados malgaches. La procedencia de las reliquias de museos también exige análisis y respeto. [1071, 1072, 1073, 1074, 1075]
+
 ## Fuentes
 
 - Talal Asad. [Genealogies of Religion](https://www.press.jhu.edu/books/title/1644/genealogies-religion). Johns Hopkins University Press, 1993.
@@ -3426,3 +3435,8 @@ William Newman y Lawrence Principe argumentaron que la oposición moderna entre 
 1068. [Marcos Martinón-Torres, Chemistry in Archaeology and the Archaeology of Chemistry (2003)](https://dialnet.unirioja.es/descarga/articulo/633475.pdf).
 1069. [Science History Institute, Roth Mallor's Work, manuscrito de Newton](https://digital.sciencehistory.org/works/46k32ki).
 1070. [C. G. Jung, Psychology and Alchemy, Collected Works, vol. 12](https://press.princeton.edu/books/paperback/9780691018317/collected-works-of-c-g-jung-volume-12).
+1071. [Lambek (2002), The Weight of the Past](https://link.springer.com/book/10.1007/978-1-349-73080-3).
+1072. [Sharp (1993), The Possessed and the Dispossessed](https://academic.oup.com/california-scholarship-online/book/28565).
+1073. [Muséum de Toulouse, Les multiples vies des reliques de Madagascar](https://museum.toulouse-metropole.fr/les-multiples-vies-des-reliques-de-madagascar/).
+1074. [BULAC, L’écriture sorabe, une tradition encore vivante à Madagascar](https://www.bulac.fr/lecriture-sorabe-une-tradition-encore-vivante-madagascar/index.html).
+1075. [Dictionary of African Christian Biography, Ranavalona II](https://dacb.org/stories/madagascar/ranavalona2/).

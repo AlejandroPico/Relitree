@@ -1,8 +1,11 @@
 ---
 estado: borrador
 fase: E01
-palabras: 15682
+palabras: 15767
 fuentes:
+  - "https://www.metmuseum.org/art/collection/search/317882"
+  - "https://australian.museum/about/history/exhibitions/death-the-last-taboo/burial-madagascar/"
+  - "https://whc.unesco.org/en/list/950/"
   - "https://press.princeton.edu/books/paperback/9780691018317/collected-works-of-c-g-jung-volume-12"
   - "https://bl.iro.bl.uk/entities/publication/ede78536-305b-45c9-a10b-ff6005107afe"
   - "https://searcharchives.bl.uk/catalog/040-001616146"
@@ -1991,6 +1994,10 @@ El ibis y el babuino de Tot, el caduceo de Hermes, la crátera simbólica y las 
 
 La relación simbólica entre Sol y oro, Luna y plata, imágenes de matrimonio alquímico y etapas de color se desarrolla en repertorios visuales específicos. El Splendor Solis está documentado mediante manuscritos iluminados; sus escenas no son esquemas químicos modernos. El león verde o el uroboros no reciben necesariamente una interpretación material única en todos los documentos. El simbolismo de la [[alquimia|alquimia]] debe cotejarse con el texto, la composición de una secuencia y el contexto histórico en que se produjo; la lectura psicológica moderna no sustituye la identificación documental. [854, 855, 856]
 
+## Tumbas, aloalo y materialidad ancestral
+
+Las tumbas reales de Ambohimanga y las esculturas funerarias aloalo de tradición mahafaly ofrecen dos ejemplos regionalmente diferenciados de la materialización de la memoria. Un lugar de sepultura puede vincular el linaje a un territorio, mientras una talla puede expresar relación con los antepasados sin ser un retrato literal del muerto. La función depende de la historia del objeto y de quienes lo conservan. Es necesario distinguir piezas encargadas para tumbas, ejemplares de colecciones etnográficas y obras posteriores creadas para circular en el mercado artístico. [857, 858, 859]
+
 ## Fuentes
 
 - The Metropolitan Museum of Art. [The Art of South and Southeast Asia: A Resource for Educators](https://resources.metmuseum.org/resources/metpublications/pdf/The_Art_of_South_and_Southeast_Asia_A_Resource_for_Educators.pdf). Apartados de iconografía budista.
@@ -2971,3 +2978,6 @@ La relación simbólica entre Sol y oro, Luna y plata, imágenes de matrimonio a
 854. [British Library, Splendor Solis, Harley MS 3469](https://searcharchives.bl.uk/catalog/040-001616146).
 855. [British Library, Harley MS 3469: Splendor Solis or Splendour of the Sun](https://bl.iro.bl.uk/entities/publication/ede78536-305b-45c9-a10b-ff6005107afe).
 856. [C. G. Jung, Psychology and Alchemy, Collected Works, vol. 12](https://press.princeton.edu/books/paperback/9780691018317/collected-works-of-c-g-jung-volume-12).
+857. [UNESCO, Colina real de Ambohimanga](https://whc.unesco.org/en/list/950/).
+858. [Australian Museum, Burial – Madagascar](https://australian.museum/about/history/exhibitions/death-the-last-taboo/burial-madagascar/).
+859. [Metropolitan Museum of Art, Aloalo (funerary sculpture)](https://www.metmuseum.org/art/collection/search/317882).

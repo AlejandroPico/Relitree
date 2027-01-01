@@ -1,9 +1,12 @@
 ---
 estado: completo
 fase: E01
-palabras: 8508
+palabras: 8594
 ficha_resumen: {"Objeto": "Evidencias arqueológicas anteriores a los testimonios escritos", "Casos": "África meridional, Asia occidental, meridional, oriental y sudoriental; Europa", "Método": "Contexto, datación e interpretación"}
 fuentes:
+  - "https://www.sciencedirect.com/science/article/pii/S0277379119303282"
+  - "https://pmc.ncbi.nlm.nih.gov/articles/PMC5559028/"
+  - "https://www.repository.cam.ac.uk/items/1d5ca8f8-a7f3-43b4-aae1-191350788450"
   - "https://dialnet.unirioja.es/descarga/articulo/633475.pdf"
   - "https://doi.org/10.1017/CBO9781107050846.007"
   - "https://www.metmuseum.org/art/collection/search/546195"
@@ -574,6 +577,10 @@ La religión faraónica ofrece cultos de Tot, dios de la escritura y el conocimi
 
 La [[alquimia|alquimia grecoegipcia]] se desarrolló sobre tradiciones de trabajo de metales, gemas, textiles y pigmentos. Las técnicas metalúrgicas son mucho más antiguas que los testimonios escritos alquímicos. Los papiros de Leiden y Estocolmo documentan prácticas a finales de la Antigüedad, pero no permiten trasladar el concepto de piedra filosofal a cualquier taller prehistórico. El análisis del yacimiento de Oberstockstall demuestra la utilidad de la cultura material para contrastar textos y establecer qué operaciones se realizaban efectivamente, sin atribuir de modo automático una finalidad esotérica a todo crisol. [207, 208]
 
+## Poblamiento de Madagascar y límites de la inferencia religiosa
+
+Las técnicas arqueobotánicas han identificado cultivos relacionados con la expansión austronesia hacia el océano Índico occidental. Estudios radiocarbónicos y genómicos examinan cronologías y procesos complejos de ocupación y ascendencia africana y asiática. Ninguno permite recuperar de manera directa el credo de los primeros pobladores. En [[malgache|Madagascar]] resulta fundamental distinguir el movimiento de las personas y de sus cultivos, la aparición de testimonios materiales y la documentación histórica de ceremonias. La fecha aproximada del árbol es una convención editorial y no prueba de una fundación religiosa. [209, 210, 211]
+
 ## Fuentes
 
 1. Smithsonian Institution, Human Origins Program. [Burial](https://humanorigins.si.edu/evidence/behavior/burial).
@@ -823,3 +830,6 @@ La [[alquimia|alquimia grecoegipcia]] se desarrolló sobre tradiciones de trabaj
 206. [Metropolitan Museum of Art, Ibis (Late Period–Ptolemaic Period)](https://www.metmuseum.org/art/collection/search/546195).
 207. [Stanton J. Linden (ed.), The Alchemy Reader: Leyden Papyrus X and the Stockholm Papyrus](https://doi.org/10.1017/CBO9781107050846.007).
 208. [Marcos Martinón-Torres, Chemistry in Archaeology and the Archaeology of Chemistry (2003)](https://dialnet.unirioja.es/descarga/articulo/633475.pdf).
+209. [Crowther et al. (2016), Ancient crops provide first archaeological signature of the westward Austronesian expansion](https://www.repository.cam.ac.uk/items/1d5ca8f8-a7f3-43b4-aae1-191350788450).
+210. [Pierron et al. (2017), Genomic landscape of human diversity across Madagascar](https://pmc.ncbi.nlm.nih.gov/articles/PMC5559028/).
+211. [Douglass et al. (2019), A critical review of radiocarbon dates clarifies the human settlement of Madagascar](https://www.sciencedirect.com/science/article/pii/S0277379119303282).

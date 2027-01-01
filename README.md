@@ -1,6 +1,8 @@
 # Relitree
 
-**Versión 1.8.203**
+**Versión 1.8.204**
+
+Relitree 1.8.204. E58.4: Religión tradicional malgache, 12079 palabras de cuerpo, 13 fotografías documentales distintas acreditadas y verificadas (12 fotografías de lugares, personas, rituales y patrimonio, más una reproducción fotográfica identificada de un retrato histórico), ningún esquema nuevo y 47 referencias numeradas. Comprende poblamiento y conexiones austronesias y africanas, razana, Zanahary, Andriamanitra, hasina, fady, sepulturas y famadihana, aloalo mahafaly, ganado, reliquias reales sakalava, fitampoha y fanompoambe, tromba, sorabe, sikidy, vintana, Ambohimanga, cristianización, colonialismo y convivencia. Se distingue cada tradición regional y la fecha convencional del atlas de un origen demostrado; no se inventan fundador, credo, calendario o censo. Actualización acumulativa de E01 (03–10), resumen, alias y semilla. E58: 4/12. Siguiente: Waaqeffanna (E58.5, waaqeffanna).
 
 Relitree 1.8.203. E58.3: Alquimia, 10448 palabras de cuerpo, 14 fotografías documentales distintas acreditadas y verificadas (incluidas las reproducciones identificadas y los espacios museográficos), ningún esquema nuevo y 51 referencias numeradas. Comprende papiros de Leiden y Estocolmo, Zósimo, María y Cleopatra, corpus jabiriano y al-Rāzī, transmisión árabe y latina, pseudo-Geber, arqueología de laboratorios, simbología, Paracelso, Boyle, Newton, química moderna y comparación diferenciada con China e India. Se distingue la interpretación religiosa, la práctica histórica y la evidencia científica; no se confunden las transmutaciones nucleares con las químicas ni se incluyen instrucciones de preparación peligrosa. Actualización acumulativa de E01 (03–10), resumen, alias y semilla. E58: 3/12. Siguiente: Religión tradicional malgache (E58.4, malgache).
 

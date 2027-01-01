@@ -1,8 +1,11 @@
 ---
 estado: borrador
 fase: E01
-palabras: 16313
+palabras: 16405
 fuentes:
+  - "https://ehess.modelisationsavoirs.fr/sikidy/"
+  - "https://www.cambridge.org/core/journals/bulletin-of-the-school-of-oriental-and-african-studies/article/abs/la-tradition-ecrite-arabicomalgache-un-apercu-sur-les-manuscrits-existants/D4908D1A777B47A9514BDC9CAB65095D"
+  - "https://www.bulac.fr/lecriture-sorabe-une-tradition-encore-vivante-madagascar/index.html"
   - "https://doi.org/10.1017/CHO9780511974007.018"
   - "https://www.cambridge.org/core/journals/arabic-sciences-and-philosophy/article/abs/arabic-original-of-liber-de-compositione-alchemiae-the-epistle-of-maryanus-the-hermit-and-philosopher-to-prince-khalid-ibn-yazid/BD9E8994AF1B205A13B1498DE548DCA5"
   - "https://doi.org/10.1017/CBO9781107050846.007"
@@ -2079,6 +2082,10 @@ El [[hermetismo|Corpus Hermeticum]] no es un libro de autor histórico comprobad
 
 Los escritos de [[alquimia|alquimia]] incluyen recetarios técnicos, diálogos, textos de medicina, visiones y tratados de teoría de la materia. El nombre de Geber no identifica automáticamente una obra árabe de Jābir: la Summa perfectionis es un texto latino medieval cuya atribución moderna a Pablo de Tarento es una hipótesis erudita. El Liber de compositione alchemiae, traducido en 1144, ofrece un hito de transmisión textual, no una fecha de origen de todas las técnicas. Diferenciar lengua, manuscrito, fecha de traducción y atribución permite estudiar cada testimonio. [914, 915, 916]
 
+## La tradición manuscrita sorabe y la oralidad
+
+En Madagascar, la escritura sorabe de lengua malgache mediante caracteres de origen árabe muestra cómo un sistema gráfico puede adaptarse a conocimientos de genealogía, historia y materia ritual. Su asociación destacada con tradiciones antaimoro no la convierte en un canon de todas las religiones insulares. Los manuscritos deben estudiarse según procedencia, contenido y circulación, y en diálogo con las tradiciones orales y el aprendizaje de los especialistas. La existencia de una tradición de textos no convierte todas las prácticas ancestrales en religiones del libro ni impide el uso de otros sistemas gráficos. [917, 918, 919]
+
 ## Fuentes
 
 - UNESCO. [Tradition of Vedic chanting](https://ich.unesco.org/en/RL/vedic-chanting-00062).
@@ -3122,3 +3129,6 @@ Los escritos de [[alquimia|alquimia]] incluyen recetarios técnicos, diálogos, 
 914. [Stanton J. Linden (ed.), The Alchemy Reader: Leyden Papyrus X and the Stockholm Papyrus](https://doi.org/10.1017/CBO9781107050846.007).
 915. [The Arabic Original of Liber de Compositione Alchemiae: The Epistle of Maryānus to Prince Khālid, Cambridge Core](https://www.cambridge.org/core/journals/arabic-sciences-and-philosophy/article/abs/arabic-original-of-liber-de-compositione-alchemiae-the-epistle-of-maryanus-the-hermit-and-philosopher-to-prince-khalid-ibn-yazid/BD9E8994AF1B205A13B1498DE548DCA5).
 916. [William R. Newman, Medieval Alchemy, The Cambridge History of Science](https://doi.org/10.1017/CHO9780511974007.018).
+917. [BULAC, L’écriture sorabe, une tradition encore vivante à Madagascar](https://www.bulac.fr/lecriture-sorabe-une-tradition-encore-vivante-madagascar/index.html).
+918. [La tradition écrite arabico-malgache: un aperçu sur les manuscrits existants](https://www.cambridge.org/core/journals/bulletin-of-the-school-of-oriental-and-african-studies/article/abs/la-tradition-ecrite-arabicomalgache-un-apercu-sur-les-manuscrits-existants/D4908D1A777B47A9514BDC9CAB65095D).
+919. [EHESS, SIKIDY: recherches sur les savoirs traditionnels](https://ehess.modelisationsavoirs.fr/sikidy/).

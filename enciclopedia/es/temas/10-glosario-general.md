@@ -1,8 +1,13 @@
 ---
 estado: borrador
 fase: E01
-palabras: 15539
+palabras: 15622
 fuentes:
+  - "https://www.sciencedirect.com/science/article/pii/S0315086097921595"
+  - "https://www.bulac.fr/lecriture-sorabe-une-tradition-encore-vivante-madagascar/index.html"
+  - "https://www.persee.fr/doc/outre_0300-9513_1968_num_55_199_1459"
+  - "https://www.metmuseum.org/art/collection/search/317882"
+  - "https://www.cambridge.org/core/books/abs/sacred-species-and-sites/role-of-taboos-and-traditional-beliefs-in-aquatic-conservation-in-madagascar/C629FC6AE555BF8F8E7699A60639323F"
   - "https://doi.org/10.1017/CBO9781107050846.019"
   - "https://pubmed.ncbi.nlm.nih.gov/11620328/"
   - "https://plato.stanford.edu/entries/ficino/"
@@ -2308,6 +2313,10 @@ Una recensión es una forma textual identificable dentro de la transmisión de u
 
 **Crisopoeia**: aspiración a producir oro mediante transformación. **Elixir**: agente al que se atribuye capacidad transformadora o medicinal, según la fuente. **Piedra filosofal**: medio ideal de perfeccionamiento de materia. **Tria prima**: principios paracelsistas llamados sal, azufre y mercurio, no necesariamente sustancias elementales puras. **Chymistry**: denominación empleada en historiografía para estudiar la continuidad entre campos previos a su separación moderna. **Waidan / neidan**: alquimia externa e interna de contextos chinos, no variantes que deriven necesariamente de los tratados grecoegipcios. [1019, 1020, 1021]
 
+## Vocabulario malgache contextualizado
+
+Razana designa antepasados y muertos en contextos de memoria familiar; fady comprende diversas prohibiciones, y hasina remite a dimensiones de autoridad y sacralidad. Famadihana se refiere a prácticas de renovación funeraria; tromba a tradiciones de posesión; aloalo a determinadas esculturas funerarias, dady a reliquias ancestrales dinásticas en contextos sakalava, y sikidy a tradiciones geománticas de consulta. Sorabe identifica la escritura arábigo-malgache. Estas glosas ayudan a orientarse, pero su aplicación requiere precisar región, historia, uso y fuente; no constituyen una lista uniforme de dogmas. [1022, 1023, 1024, 1025, 1026]
+
 ## Fuentes
 
 - Relitree. [Guía para agentes y colaboradores](https://github.com/AlejandroPico/Relitree/blob/main/agentes.md).
@@ -3466,3 +3475,8 @@ Una recensión es una forma textual identificable dentro de la transmisión de u
 1019. [William R. Newman y Lawrence M. Principe, Alchemy vs. Chemistry: The Etymological Origins of a Historiographic Mistake (1998)](https://pubmed.ncbi.nlm.nih.gov/11620328/).
 1020. [Fabrizio Pregadio, Religious Daoism, Stanford Encyclopedia of Philosophy](https://plato.stanford.edu/entries/daoism-religion/).
 1021. [Stanton J. Linden (ed.), Paracelsus: Of the Nature of Things and His Aurora](https://doi.org/10.1017/CBO9781107050846.019).
+1022. [Andriamarovololona y Jones (2012), The role of taboos and traditional beliefs in aquatic conservation in Madagascar](https://www.cambridge.org/core/books/abs/sacred-species-and-sites/role-of-taboos-and-traditional-beliefs-in-aquatic-conservation-in-madagascar/C629FC6AE555BF8F8E7699A60639323F).
+1023. [Metropolitan Museum of Art, Aloalo (funerary sculpture)](https://www.metmuseum.org/art/collection/search/317882).
+1024. [The Sakalava, Origins of the First Malagasy Empire (1968)](https://www.persee.fr/doc/outre_0300-9513_1968_num_55_199_1459).
+1025. [BULAC, L’écriture sorabe, une tradition encore vivante à Madagascar](https://www.bulac.fr/lecriture-sorabe-une-tradition-encore-vivante-madagascar/index.html).
+1026. [Ascher (1997), Malagasy Sikidy: A Case in Ethnomathematics](https://www.sciencedirect.com/science/article/pii/S0315086097921595).

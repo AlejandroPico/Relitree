@@ -1,8 +1,12 @@
 ---
 estado: borrador
 fase: E01
-palabras: 14956
+palabras: 15044
 fuentes:
+  - "https://horizon.documentation.ird.fr/exl-doc/pleins_textes/divers11-04/02056.pdf"
+  - "https://www.3continents.com/en/film/fitampoha/"
+  - "https://www.documentation.ird.fr/hor/fdi%3A010036002"
+  - "https://www.persee.fr/doc/arch_0044-8613_1974_num_7_1_1155"
   - "https://press.uchicago.edu/ucp/books/book/chicago/S/bo12335123.html"
   - "https://www.cambridge.org/core/books/nag-hammadi-codices-and-their-ancient-readers/vowel-constellations-and-secret-language/BEE3737EA9753390531B581901AAE65E"
   - "https://gnosis.org/naghamm/prat.html"
@@ -1888,6 +1892,10 @@ El Discurso de la octava y la novena de Nag Hammadi y la Oración de acción de 
 
 La [[alquimia|alquimia]] histórica relacionó tiempos de calentamiento, cambios observables, ocasiones astrales y preparación del practicante en determinados escritos. No existe calendario universal de festividades de alquimistas. En el taoísmo, la tradición Taiqing de waidan sitúa operaciones dentro de secuencias rituales; los tratados europeos desarrollan otras cronologías. Un periodo operativo llamado nigredo o albedo no corresponde a un mes anual fijo ni a una acción religiosa homogénea. Distinguir duración material, calendario religioso y lenguaje de transformación evita inventar fiestas y ritos generales. [753, 754]
 
+## Calendarios, memoria y ceremonias de Madagascar
+
+Famadihana, fitampoha y fanompoambe designan acontecimientos que no poseen un calendario nacional uniforme. Las celebraciones familiares de las tierras altas y los servicios dinásticos occidentales tienen participantes, objetos y propósitos diferentes. El conocimiento sobre vintana y andro permite comprender que un tiempo considerado apropiado puede combinarse con el desplazamiento de familiares, los ciclos del trabajo y los recursos disponibles. Deben consultarse las fuentes y autoridades locales antes de asignar periodicidad o fecha a una celebración, evitando convertir testimonios precisos de un evento en prescripciones para todo el país. [755, 756, 757, 758]
+
 ## Fuentes
 
 - U.S. Naval Observatory. [Introduction to Calendars](https://aa.usno.navy.mil/faq/calendars).
@@ -2749,3 +2757,7 @@ La [[alquimia|alquimia]] histórica relacionó tiempos de calentamiento, cambios
 752. [Cambridge University Press, Vowel Constellations and Secret Language, Nag Hammadi Codices and Their Ancient Readers](https://www.cambridge.org/core/books/nag-hammadi-codices-and-their-ancient-readers/vowel-constellations-and-secret-language/BEE3737EA9753390531B581901AAE65E).
 753. [Lawrence M. Principe, The Secrets of Alchemy (2012)](https://press.uchicago.edu/ucp/books/book/chicago/S/bo12335123.html).
 754. [Fabrizio Pregadio, Religious Daoism, Stanford Encyclopedia of Philosophy](https://plato.stanford.edu/entries/daoism-religion/).
+755. [Imerina Famadihana as a secondary burial (1974), Archipel](https://www.persee.fr/doc/arch_0044-8613_1974_num_7_1_1155).
+756. [IRD, Le fitampoha de 2004 dans la région nord du Menabe](https://www.documentation.ird.fr/hor/fdi%3A010036002).
+757. [Festival des 3 Continents, Fitampoha (documental)](https://www.3continents.com/en/film/fitampoha/).
+758. [IRD, Vintana-Andro: le destin et les jours](https://horizon.documentation.ird.fr/exl-doc/pleins_textes/divers11-04/02056.pdf).

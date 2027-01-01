@@ -1,9 +1,13 @@
 ---
 estado: completo
 fase: E01
-palabras: 6964
+palabras: 7052
 ficha_resumen: {"Objeto": "Historia y usos de la categoría de religión", "Enfoques": "Definiciones sustantivas, funcionales e históricas", "Lectura de datos": "Afiliación, práctica y creencias"}
 fuentes:
+  - "https://2021-2025.state.gov/reports/2023-report-on-international-religious-freedom/madagascar/"
+  - "https://academic.oup.com/california-scholarship-online/book/28565"
+  - "https://link.springer.com/book/10.1007/978-1-349-73080-3"
+  - "https://www.cambridge.org/core/books/abs/sacred-species-and-sites/role-of-taboos-and-traditional-beliefs-in-aquatic-conservation-in-madagascar/C629FC6AE555BF8F8E7699A60639323F"
   - "https://plato.stanford.edu/entries/daoism-religion/"
   - "https://www.cambridge.org/core/books/abs/alchemy-reader/zosimos-of-panopolis-fl-c-300-ad-of-virtue-lessons-13/0FD98882E6321A144B49317EFDB33647"
   - "https://press.uchicago.edu/ucp/books/book/chicago/S/bo12335123.html"
@@ -351,6 +355,10 @@ El [[hermetismo|hermetismo antiguo]] plantea el problema de aplicar la categorí
 
 La [[alquimia|alquimia]] muestra la dificultad de clasificar como religión un campo de actividades técnicas, filosóficas y médicas en el que algunos actores expresaban objetivos de conocimiento espiritual. Zósimo vincula operaciones y visiones de transformación; otros autores desarrollan técnicas sin formular un credo autónomo. Las corrientes de alquimia interna taoísta poseen historias propias. La categoría de esoterismo puede hacer visible una parte de estos saberes y prácticas, pero no convierte las comunidades de boticarios, metalúrgicos o estudiosos en una confesión universal. [61, 62, 63]
 
+## Madagascar: religión ancestral sin institución única
+
+La categoría [[malgache|religión tradicional malgache]] abarca instituciones domésticas, memorias dinásticas, vínculos con lugares, obligaciones y consultas cuyos significados dependen de la región y de la familia. Los razana no forman un panteón uniforme de dioses, ni todos los habitantes participan en el famadihana. El tromba puede actualizar la memoria del poder real en ciertas localidades, y una persona puede combinar el respeto a los antepasados con la afiliación a una iglesia. El caso previene la identificación automática de religión con credo escrito, sacerdocio centralizado o pertenencia exclusiva. [64, 65, 66, 67]
+
 ## Fuentes
 
 1. Kevin Schilbrack. [The Concept of Religion](https://plato.stanford.edu/entries/concept-religion/). Stanford Encyclopedia of Philosophy.
@@ -418,3 +426,7 @@ La [[alquimia|alquimia]] muestra la dificultad de clasificar como religión un c
 61. [Lawrence M. Principe, The Secrets of Alchemy (2012)](https://press.uchicago.edu/ucp/books/book/chicago/S/bo12335123.html).
 62. [Stanton J. Linden (ed.), Zosimos of Panopolis: Of Virtue, Lessons 1–3](https://www.cambridge.org/core/books/abs/alchemy-reader/zosimos-of-panopolis-fl-c-300-ad-of-virtue-lessons-13/0FD98882E6321A144B49317EFDB33647).
 63. [Fabrizio Pregadio, Religious Daoism, Stanford Encyclopedia of Philosophy](https://plato.stanford.edu/entries/daoism-religion/).
+64. [Andriamarovololona y Jones (2012), The role of taboos and traditional beliefs in aquatic conservation in Madagascar](https://www.cambridge.org/core/books/abs/sacred-species-and-sites/role-of-taboos-and-traditional-beliefs-in-aquatic-conservation-in-madagascar/C629FC6AE555BF8F8E7699A60639323F).
+65. [Lambek (2002), The Weight of the Past](https://link.springer.com/book/10.1007/978-1-349-73080-3).
+66. [Sharp (1993), The Possessed and the Dispossessed](https://academic.oup.com/california-scholarship-online/book/28565).
+67. [Departamento de Estado de EE. UU., International Religious Freedom Report 2023: Madagascar](https://2021-2025.state.gov/reports/2023-report-on-international-religious-freedom/madagascar/).

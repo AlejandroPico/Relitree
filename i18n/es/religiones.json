@@ -2301,8 +2301,8 @@
  },
  "malgache": {
   "nombre": "Religión tradicional malgache",
-  "alias": [],
-  "resumen": "Culto a los antepasados de Madagascar, con la ceremonia de dar la vuelta a los muertos."
+  "alias": ["Religiones tradicionales de Madagascar", "Tradiciones ancestrales malgaches", "Razana", "Fomban-drazana"],
+  "resumen": "Tradiciones plurales de Madagascar centradas en los antepasados (razana), la sacralidad (hasina), las prohibiciones (fady), las sepulturas y, según región, famadihana, tromba, reliquias reales y adivinación sikidy; conviven con el cristianismo y el islam."
  },
  "samkhya": {
   "nombre": "Samkhya",

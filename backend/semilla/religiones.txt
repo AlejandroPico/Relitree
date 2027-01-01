@@ -455,7 +455,7 @@ shona|Religión shona|afr|1200||ant|1|bantu||Culto al dios Mwari y a los espíri
 kongo|Religión kongo|afr|1300||ant|2|bantu||Cosmología del reino del Kongo: Nzambi, los antepasados y los objetos de poder nkisi.
 masai|Religión masái|afr|1500||mon|1|nilo||Culto al dios Enkai y autoridad ritual del laibon.
 zar|Culto zar|afr|1700||cha|1|cusita|sunismo|Culto de posesión y curación de Etiopía, Sudán y Egipto.
-malgache|Religión tradicional malgache|afr|500||ant|1|austronesia|bantu|Culto a los antepasados de Madagascar, con la ceremonia de dar la vuelta a los muertos.
+malgache|Religión tradicional malgache|afr|500||ant|1|austronesia|bantu|Tradiciones plurales de Madagascar centradas en los antepasados (razana), la sacralidad (hasina), las prohibiciones (fady), las sepulturas y, según región, famadihana, tromba, reliquias reales y adivinación sikidy; conviven con el cristianismo y el islam.
 # --- Asia meridional ---
 samkhya|Samkhya|asm|-600||fil|1|brahmanismo||Filosofía dualista de espíritu y materia, base teórica del yoga.
 escuelas-tempranas|Escuelas budistas tempranas|asm|-350|700|nte|2|budismo||Las dieciocho escuelas surgidas tras los primeros concilios budistas.
