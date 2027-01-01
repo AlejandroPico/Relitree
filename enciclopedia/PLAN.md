@@ -1285,7 +1285,9 @@ Las primeras entregas cubren los movimientos judíos modernos. Los Saduceos se s
 
 ## Fase E58 · África · tradiciones (2/3)
 
-- Religión yoruba (`yoruba`)
+**Entrega 58.1.** Relitree 1.8.201. E58.1: Religión yoruba, 10988 palabras de cuerpo, 14 fotografías documentales distintas acreditadas y verificadas (reutilizadas de los estudios de Fundamentos y comprobadas de nuevo), ningún esquema nuevo y 51 referencias numeradas. Comprende Ilé-Ifẹ̀, Oyo, fuentes arqueológicas y orales, cosmología, orí, àṣẹ, orishas, Ifá, ética, culto ancestral, Gẹ̀lẹ̀dẹ́, festividades, simbología, esclavitud, convivencia religiosa y diáspora. Se conservan los estudios específicos de orishas e Ifá y la fecha inicial convencional del árbol; no se presupone una confesión uniforme ni un censo. Actualización acumulativa de E01 (03–10), resumen, alias y semilla. E58: 1/12. Siguiente: Hermetismo (E58.2, hermetismo).
+
+- [x] [Religión yoruba](es/religiones/yoruba.md) — 10988 palabras de cuerpo, 14 fotografías documentales y 51 fuentes.
 - Hermetismo (`hermetismo`)
 - Alquimia (`alquimia`)
 - Religión tradicional malgache (`malgache`)

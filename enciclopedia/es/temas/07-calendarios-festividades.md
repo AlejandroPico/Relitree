@@ -1,8 +1,9 @@
 ---
 estado: borrador
 fase: E01
-palabras: 14683
+palabras: 14780
 fuentes:
+  - "https://whc.unesco.org/en/list/1118"
   - "https://books.google.com/books?vid=ISBN0521438780"
   - "https://academic.oup.com/book/36659"
   - "https://ich.unesco.org/en/RL/kumbh-mela-01258"
@@ -1871,6 +1872,10 @@ La evidencia de grafitos devocionales en Musawwarat es-Sufra y de un templo fune
 El conocimiento del sol, los ciclos del pastoreo, la disponibilidad de agua y las peticiones de lluvia permiten estudiar la relación entre subsistencia y ritual en Tenerife. Las propuestas arqueoastronómicas del MUNA no constituyen una prueba de un calendario completo de fiestas de [[guanche|Religión guanche]]. Risco Caído y otros almogarenes corresponden a Gran Canaria, cuyos contextos no se trasladan sin evidencia a Tenerife. [746, 747]
 
 
+## Òṣogbo y Oyo: calendarios situados
+
+La fiesta de Òṣun en el bosque sagrado de Òṣogbo articula río, santuarios, memoria de la fundación urbana y obligaciones colectivas. La UNESCO inscribió el bosque en la Lista del Patrimonio Mundial en 2005. El festival de Ṣàngó de Oyo, incorporado a la Lista Representativa del Patrimonio Cultural Inmaterial en 2023, se desarrolla en agosto durante diez días según su expediente. Su asociación con el comienzo del año tradicional de Oyo no establece un calendario idéntico para todas las comunidades yoruba. Distinguir aniversarios locales, fiestas públicas y responsabilidades sacerdotales evita generalizar a partir de un solo programa. [748, 749]
+
 ## Fuentes
 
 - U.S. Naval Observatory. [Introduction to Calendars](https://aa.usno.navy.mil/faq/calendars).
@@ -2725,3 +2730,5 @@ El conocimiento del sol, los ciclos del pastoreo, la disponibilidad de agua y la
 745. [Kelsey Museum — Musawwarat es-Sufra](https://exhibitions.kelsey.lsa.umich.edu/graffiti-el-kurru/musawwarat.php).
 746. [José Juan Jiménez González, MUNA — Arqueología rupestre y etnoastronomía en Tenerife: temática e interpretación](https://www.museosdetenerife.org/muna-museo-de-naturaleza-y-arqueologia/piezas-estelares-%C2%93arqueologia-rupestre-y-etnoastronomia-en-tenerife-tematica-e-interpretacion%C2%94-por-jose-juan-jimenez-gonzalez/).
 747. [UNESCO — Paisaje cultural del Risco Caído y montañas sagradas de Gran Canaria](https://whc.unesco.org/es/list/1578).
+748. [UNESCO, Osun-Osogbo Sacred Grove](https://whc.unesco.org/en/list/1118).
+749. [UNESCO, Sango Festival, Oyo](https://ich.unesco.org/en/RL/sango-festival-oyo-01974).

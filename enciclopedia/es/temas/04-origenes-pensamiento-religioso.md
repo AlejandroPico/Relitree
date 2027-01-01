@@ -1,9 +1,12 @@
 ---
 estado: completo
 fase: E01
-palabras: 8233
+palabras: 8329
 ficha_resumen: {"Objeto": "Evidencias arqueológicas anteriores a los testimonios escritos", "Casos": "África meridional, Asia occidental, meridional, oriental y sudoriental; Europa", "Método": "Contexto, datación e interpretación"}
 fuentes:
+  - "https://pages.charlotte.edu/akinwumi-ogundiran/current-research/"
+  - "https://www.metmuseum.org/fr/essays/ife-from-ca-6th-century"
+  - "https://iupress.org/9780253051486/the-yoruba/"
   - "https://humanorigins.si.edu/evidence/behavior/burial"
   - "https://humanorigins.si.edu/evidence/behavior/burial/qafzeh-oldest-intentional-burial"
   - "https://pmc.ncbi.nlm.nih.gov/articles/PMC7060673/"
@@ -554,6 +557,10 @@ Las estructuras monumentales de Kerma y las necrópolis nubias anteriores al per
 La cronología de [[guanche|Tenerife indígena]] se ha revisado por la evaluación de muestras radiocarbónicas y modelos bayesianos. Un estudio de 2024 estima el inicio de la presencia humana en Tenerife en c. 155–385 d. C. (95 % de máxima densidad posterior), en contraste con fechas anteriores de la Edad del Hierro mantenidas convencionalmente en el árbol. La procedencia norteafricana documentada por ADN antiguo no permite deducir una religión idéntica en las siete islas. [199, 200]
 
 
+## Ilé-Ifẹ̀: el comienzo como problema histórico
+
+El estudio de la [[yoruba|religión yoruba]] utiliza la combinación de registro arqueológico, lingüística histórica y memoria oral. Las cronologías de asentamientos y tecnologías no proporcionan fechas exactas de creación para las divinidades. Ilé-Ifẹ̀ constituye tanto un centro urbano medieval como lugar de origen en numerosas narraciones; la función de la ciudad como origen mítico no demuestra que las primeras poblaciones de toda la región se asentaran allí. Las piezas en terracota y aleación de cobre permiten estudiar prácticas materiales y autoridad, si bien la identificación de una figura con una potencia determinada necesita indicios adicionales. [201, 202, 203]
+
 ## Fuentes
 
 1. Smithsonian Institution, Human Origins Program. [Burial](https://humanorigins.si.edu/evidence/behavior/burial).
@@ -795,3 +802,6 @@ La cronología de [[guanche|Tenerife indígena]] se ha revisado por la evaluaci�
 198. [UNESCO — Gebel Barkal y los sitios de la región de Napata](https://whc.unesco.org/es/list/1073/).
 199. [The chronology of the human colonization of the Canary Islands, PNAS (2024)](https://pmc.ncbi.nlm.nih.gov/articles/PMC11252820/).
 200. [Serrano et al. — The genomic history of the indigenous people of the Canary Islands, Nature Communications (2023)](https://www.nature.com/articles/s41467-023-40198-w).
+201. [Akinwumi Ogundiran, The Yorùbá: A New History (2020)](https://iupress.org/9780253051486/the-yoruba/).
+202. [Metropolitan Museum of Art, Ife (from ca. 6th Century)](https://www.metmuseum.org/fr/essays/ife-from-ca-6th-century).
+203. [Akinwumi Ogundiran, estudios arqueológicos de Osun y Oyo](https://pages.charlotte.edu/akinwumi-ogundiran/current-research/).

@@ -1,8 +1,10 @@
 ---
 estado: borrador
 fase: E01
-palabras: 15296
+palabras: 15383
 fuentes:
+  - "https://iucat.iu.edu/catalog/3967770/librarian_view"
+  - "https://www.metmuseum.org/art/collection/search/310459"
   - "https://fid4sa-repository.ub.uni-heidelberg.de/110/1/VedicCanon_1997.pdf"
   - "https://vedicheritage.gov.in/introduction/"
   - "https://books.google.com/books?vid=ISBN0521438780"
@@ -2289,6 +2291,10 @@ Una recensión es una forma textual identificable dentro de la transmisión de u
 **Achamán**: nombre de un poder superior transmitido por testimonios mediados. **Magec**: término asociado al sol. **Guatimac**: figurilla tinerfeña de función debatida. **Mencey**: figura de autoridad de Tenerife. **Mirlado**: procedimiento intencional de conservación de determinados cadáveres. **Almogarén**: término documentado para espacios cultuales, especialmente en Gran Canaria, no categoría aplicable sin prueba a todas las cuevas. Véase [[guanche|Religión guanche]]. [1010, 1011, 1012]
 
 
+## Términos yoruba: orí, àṣẹ, odù y oríkì
+
+**Orí**: cabeza y, en contextos religiosos, dimensión personal vinculada al destino. **Àṣẹ**: capacidad o autoridad eficaz en palabras y actos; no magnitud física. **Odù**: unidad estructural del corpus y de los signos de [[yoruba/fundamentos/ifa-y-la-adivinacion|Ifá]]. **Ẹsẹ̀**: composición o verso asociado a un odù. **Oríkì**: expresión de alabanza que recuerda cualidades, pertenencias y relaciones de personas, grupos, lugares o potencias. **Òrìṣà**: potencia divina o figura de culto, con diversas instituciones históricas. Las formas tonales y variantes de la diáspora no se cuentan automáticamente como seres diferentes. [1013, 1014, 1015]
+
 ## Fuentes
 
 - Relitree. [Guía para agentes y colaboradores](https://github.com/AlejandroPico/Relitree/blob/main/agentes.md).
@@ -3438,3 +3444,6 @@ Una recensión es una forma textual identificable dentro de la transmisión de u
 1010. [Marian Montesdeoca Montes de Oca — La religión de arena: una revisión de la idolatría guanche, Tabona 13 (2004)](https://dialnet.unirioja.es/servlet/articulo?codigo=1418182).
 1011. [Conrado Rodríguez Martín y Rafael González Antón — análisis de la momificación antropogénica, Canarias Arqueológica](https://www.museosdetenerife.org/assets/downloads/publication-156a0d8566.pdf#page=125).
 1012. [UNESCO — Paisaje cultural del Risco Caído y montañas sagradas de Gran Canaria](https://whc.unesco.org/es/list/1578).
+1013. [UNESCO, Ifa divination system](https://ich.unesco.org/en/RL/ifa-divination-system-00146).
+1014. [Metropolitan Museum of Art, Ilé-orí (house for the head) shrine with ìbọrí](https://www.metmuseum.org/art/collection/search/310459).
+1015. [Wande Abimbola, Ifá: An Exposition of Ifá Literary Corpus (1976; catálogo universitario)](https://iucat.iu.edu/catalog/3967770/librarian_view).

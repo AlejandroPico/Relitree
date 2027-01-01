@@ -1,8 +1,11 @@
 ---
 estado: borrador
 fase: E01
-palabras: 15398
+palabras: 15501
 fuentes:
+  - "https://www.metmuseum.org/art/collection/search/310177"
+  - "https://www.metmuseum.org/art/collection/search/318332"
+  - "https://www.metmuseum.org/art/collection/search/310459"
   - "https://academic.oup.com/book/50014/chapter-abstract/422709244"
   - "https://gretil.sub.uni-goettingen.de/gretil.htm"
   - "https://plato.stanford.edu/entries/shankara/"
@@ -1970,6 +1973,10 @@ En los templos y objetos de [[kush|Kush y Meroe]], la iconografía de Amón y su
 La figurilla del Guatimac de Tenerife es un objeto singular; su significado exacto y la extensión de una supuesta idolatría guanche han sido cuestionados. Los motivos geométricos o esteliformes de cerámica y roca constituyen testimonios materiales, no representaciones de un dios identificado automáticamente. En [[guanche|Religión guanche]] se separan estas evidencias de las figurillas, pintaderas y almogarenes de Gran Canaria. [846, 847]
 
 
+## Corona, cabeza e imagen entre los yoruba
+
+En la [[yoruba|religión yoruba]], la imagen interior de la persona expresada por orí y los objetos que se relacionan con ella muestran un régimen simbólico distinto del emblema confesional global. El ilé-orí adquiere significado por los cuidados de su propietario, las intervenciones rituales y su historia. Las coronas con cuentas vinculadas a la realeza expresan otra forma de autoridad y no son insignia de todos los fieles; los objetos de especialistas de Ifá pueden compartir materiales valiosos sin tener la misma función. El hacha doble de Ṣàngó permite identificar contextos particulares, no toda representación de un hacha como un objeto de culto. [848, 849, 850]
+
 ## Fuentes
 
 - The Metropolitan Museum of Art. [The Art of South and Southeast Asia: A Resource for Educators](https://resources.metmuseum.org/resources/metpublications/pdf/The_Art_of_South_and_Southeast_Asia_A_Resource_for_Educators.pdf). Apartados de iconografía budista.
@@ -2941,3 +2948,6 @@ La figurilla del Guatimac de Tenerife es un objeto singular; su significado exac
 845. [Metropolitan Museum of Art — Ram's-head Amulet](https://www.metmuseum.org/art/collection/search/547771).
 846. [Marian Montesdeoca Montes de Oca — La religión de arena: una revisión de la idolatría guanche, Tabona 13 (2004)](https://dialnet.unirioja.es/servlet/articulo?codigo=1418182).
 847. [José Juan Jiménez González, MUNA — Vasijas guanches con decoración impresa y de puntillado](https://www.museosdetenerife.org/muna-museo-de-naturaleza-y-arqueologia/arqueologia-y-etnoastronomia-vasijas-guanches-con-decoracion-impresa-y-de-puntillado-en-el-muna-por-jose-juan-jimenez-gonzalez/).
+848. [Metropolitan Museum of Art, Ilé-orí (house for the head) shrine with ìbọrí](https://www.metmuseum.org/art/collection/search/310459).
+849. [Metropolitan Museum of Art, Diviner’s Bag (Apo Ifa)](https://www.metmuseum.org/art/collection/search/318332).
+850. [Metropolitan Museum of Art, Adéńlá (big crown)](https://www.metmuseum.org/art/collection/search/310177).

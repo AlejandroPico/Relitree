@@ -1,9 +1,11 @@
 ---
 estado: completo
 fase: E01
-palabras: 6698
+palabras: 6790
 ficha_resumen: {"Objeto": "Historia y usos de la categoría de religión", "Enfoques": "Definiciones sustantivas, funcionales e históricas", "Lectura de datos": "Afiliación, práctica y creencias"}
 fuentes:
+  - "https://www.jstor.org/stable/10.1525/j.ctt1ffjng5"
+  - "https://iupress.org/9780253112460/religious-encounter-and-the-making-of-the-yoruba/"
   - "https://plato.stanford.edu/entries/concept-religion/"
   - "https://openstax.org/books/introduction-anthropology/pages/13-1-what-is-religion"
   - "https://www.press.jhu.edu/books/title/1644/genealogies-religion"
@@ -332,6 +334,10 @@ La [[kush|Religión de Kush y Meroe]] permite distinguir contacto histórico de 
 La [[guanche|Religión guanche]] ilustra la necesidad de distinguir una unidad cultural insular de una confesión panregional. Las fuentes atribuyen poderes superiores, referencias astrales y prácticas funerarias a Tenerife, pero contienen mediación cristiana y no definen una doctrina común a las siete islas. Las afinidades genéticas con el norte de África prueban relaciones poblacionales, no que todos los cultos se mantuvieran idénticos al continente. [55, 56]
 
 
+## Religión yoruba: creencia, pertenencia y práctica
+
+La [[yoruba|religión yoruba]] muestra los límites de buscar una institución de pertenencia exclusiva para definir una religión. El reconocimiento de Olódùmarè, las obligaciones hacia òrìṣà de distinta centralidad territorial y la atención al orí personal no implican una jerarquía sacerdotal mundial. La convivencia histórica con cristianismo e islam cambia la manera de identificarse y actuar: una persona puede conservar nombres, prácticas familiares o vínculos patrimoniales sin asumir las mismas afirmaciones de fe que un sacerdote de Ifá. La comparabilidad exige distinguir afiliación, uso de especialistas, observancia de obligaciones y memoria cultural. [57, 58]
+
 ## Fuentes
 
 1. Kevin Schilbrack. [The Concept of Religion](https://plato.stanford.edu/entries/concept-religion/). Stanford Encyclopedia of Philosophy.
@@ -392,3 +398,5 @@ La [[guanche|Religión guanche]] ilustra la necesidad de distinguir una unidad c
 54. [Kelsey Museum of Archaeology, University of Michigan — Religion in Ancient Kush](https://exhibitions.kelsey.lsa.umich.edu/graffiti-el-kurru/religion.php).
 55. [Serrano et al. — The genomic history of the indigenous people of the Canary Islands, Nature Communications (2023)](https://www.nature.com/articles/s41467-023-40198-w).
 56. [Marian Montesdeoca Montes de Oca — La religión de arena: una revisión de la idolatría guanche, Tabona 13 (2004)](https://dialnet.unirioja.es/servlet/articulo?codigo=1418182).
+57. [J. D. Y. Peel, Religious Encounter and the Making of the Yoruba (2000)](https://iupress.org/9780253112460/religious-encounter-and-the-making-of-the-yoruba/).
+58. [J. D. Y. Peel, Christianity, Islam, and Orisa-Religion: Three Traditions in Comparison and Interaction (2016)](https://www.jstor.org/stable/10.1525/j.ctt1ffjng5).

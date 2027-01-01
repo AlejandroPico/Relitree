@@ -1,8 +1,9 @@
 ---
 estado: borrador
 fase: E01
-palabras: 16035
+palabras: 16135
 fuentes:
+  - "https://iucat.iu.edu/catalog/3967770/librarian_view"
   - "https://obnb.uk/p16707532-the-rigveda-the-earliest-religious-poetry-of-india"
   - "https://fid4sa-repository.ub.uni-heidelberg.de/110/1/VedicCanon_1997.pdf"
   - "https://vedicheritage.gov.in/samhitas/samaveda-samhitas/"
@@ -2060,6 +2061,10 @@ En [[kush|Kush y Meroe]] el paso de inscripciones egipcias a testimonios escrito
 Los testimonios de Espinosa y las crónicas de conquista contienen nombres y descripciones de prácticas de [[guanche|religión guanche]], pero se redactaron en entornos europeos y cristianos. Las inscripciones líbico-bereberes de Tenerife ofrecen otra fuente, cuyo desciframiento e interpretación siguen sujetos a investigación. No se conserva una escritura normativa guanche extensa que permita establecer una mitología o un canon sin lagunas. [907, 908]
 
 
+## Ifá: un corpus estructurado y oral
+
+La [[yoruba/fundamentos/ifa-y-la-adivinacion|tradición de Ifá]] organiza un corpus de 256 odù relacionados con composiciones y narraciones llamadas ẹsẹ̀. La estructura combinatoria permite distinguir unidades sin que exista un texto final único con idéntico número de versos para todos los especialistas. La consulta requiere reconocer los signos, recordar composiciones pertinentes, explicar su sentido y dialogar con el consultante. La edición impresa de materiales de Ifá es una forma de documentación de la oralidad, no un sustituto completo de la formación de un especialista. Se distingue asimismo la interpretación religiosa del sistema de una demostración científica de su capacidad predictiva. [909, 910]
+
 ## Fuentes
 
 - UNESCO. [Tradition of Vedic chanting](https://ich.unesco.org/en/RL/vedic-chanting-00062).
@@ -3095,3 +3100,5 @@ Los testimonios de Espinosa y las crónicas de conquista contienen nombres y des
 906. [Encyclopedia of Ancient History — Meroitic Language](https://onlinelibrary.wiley.com/doi/10.1002/9781119399919.eahaa00443).
 907. [Alonso de Espinosa — Del origen y milagros de la Santa Imagen de Nuestra Señora de Candelaria (1594), ejemplar de fondo antiguo](https://gredos.usal.es/handle/10366/128534?locale-attribute=es&show=full).
 908. [Estudio de las inscripciones líbico-bereberes de la isla de Tenerife, Palaeohispanica 24 (2024)](https://doi.org/10.36707/palaeohispanica.v24i1.600).
+909. [UNESCO, Ifa divination system](https://ich.unesco.org/en/RL/ifa-divination-system-00146).
+910. [Wande Abimbola, Ifá: An Exposition of Ifá Literary Corpus (1976; catálogo universitario)](https://iucat.iu.edu/catalog/3967770/librarian_view).

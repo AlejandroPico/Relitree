@@ -1663,8 +1663,8 @@
  },
  "yoruba": {
   "nombre": "Religión yoruba",
-  "alias": [],
-  "resumen": "Tradición de Ifé y Oyo: el creador Olodumare, los orishas y el sistema adivinatorio de Ifá."
+  "alias": ["Religión de los orishas","Religión yorùbá","Ìṣẹ̀ṣe","Isese","Tradición yoruba-nagô"],
+  "resumen": "Tradición viva del mundo yoruba-nagô de África occidental, con centros históricos en Ilé-Ifẹ̀ y Oyo. Olódùmarè, los orishas, orí, àṣẹ, ancestros e Ifá articulan cultos diversos; su diáspora desarrolló la Regla de Ocha-Ifá y formas de candomblé. La fecha inicial del árbol es convencional."
  },
  "zaidismo": {
   "nombre": "Zaidismo",

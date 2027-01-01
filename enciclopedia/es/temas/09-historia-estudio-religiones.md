@@ -1,8 +1,12 @@
 ---
 estado: borrador
 fase: E01
-palabras: 15656
+palabras: 15744
 fuentes:
+  - "https://iupress.org/9780253112460/religious-encounter-and-the-making-of-the-yoruba/"
+  - "https://doi.org/10.2307/3171634"
+  - "https://www.cambridge.org/core/books/the-history-of-the-yorubas/2389E85E75E370E76B6189F44A6A9646"
+  - "https://iupress.org/9780253051486/the-yoruba/"
   - "https://fid4sa-repository.ub.uni-heidelberg.de/110/1/VedicCanon_1997.pdf"
   - "https://ich.unesco.org/en/RL/vedic-chanting-00062"
   - "https://www.unesco.org/en/memory-world/rigveda"
@@ -2191,6 +2195,10 @@ Las exposiciones del Museum of Fine Arts de Boston y los trabajos sobre realeza 
 El estudio de [[guanche|Religión guanche]] combina crónicas de los contactos y de la época posterior con arqueología, bioantropología y paleogenómica. Le Canarien y Espinosa deben examinarse teniendo en cuenta sus finalidades y traducciones cristianas; las nuevas dataciones radiocarbónicas permiten corregir modelos cronológicos. La revisión de la idolatría por Montesdeoca muestra el límite de inferir una doctrina a partir de una pieza única. [1058, 1059]
 
 
+## Johnson, Peel y Ogundiran: leer la historia yoruba
+
+Samuel Johnson reunió relatos orales y registros escritos para su historia, cuyo manuscrito original se perdió y cuyo hermano recompuso antes de la edición de 1921. Robin Law estudió críticamente cómo la selección y reelaboración afectan su valor documental. Peel situó las identificaciones modernas en los encuentros con misiones y las otras religiones; Ogundiran combinó arqueología, historia oral y otros registros para reconstruir procesos de larga duración. Comparar métodos permite valorar los testimonios sin tratar todo relato de origen de [[yoruba|la religión yoruba]] como una crónica literal. [1060, 1061, 1062, 1063]
+
 ## Fuentes
 
 - Talal Asad. [Genealogies of Religion](https://www.press.jhu.edu/books/title/1644/genealogies-religion). Johns Hopkins University Press, 1993.
@@ -3392,3 +3400,7 @@ El estudio de [[guanche|Religión guanche]] combina crónicas de los contactos y
 1057. [University of Münster — Angelika Lohwasser, Apedemak and Kushite kingship](https://www.uni-muenster.de/Religion-und-Politik/en/aktuelles/2026/interview_Apedemak_Lohwasser.shtml).
 1058. [Universidad de La Laguna — Identidad y alteridad en los procesos de expansión ultramarina: Le Canarien](https://www.ull.es/revistas/index.php/cemyr/es/article/view/4082).
 1059. [Marian Montesdeoca Montes de Oca — La religión de arena: una revisión de la idolatría guanche, Tabona 13 (2004)](https://dialnet.unirioja.es/servlet/articulo?codigo=1418182).
+1060. [Akinwumi Ogundiran, The Yorùbá: A New History (2020)](https://iupress.org/9780253051486/the-yoruba/).
+1061. [Samuel Johnson, The History of the Yorubas (1921; edición Cambridge, lectura crítica)](https://www.cambridge.org/core/books/the-history-of-the-yorubas/2389E85E75E370E76B6189F44A6A9646).
+1062. [Robin Law, How Truly Traditional Is Our Traditional History? The Case of Samuel Johnson and the Recording of Yoruba Oral Tradition (1984)](https://doi.org/10.2307/3171634).
+1063. [J. D. Y. Peel, Religious Encounter and the Making of the Yoruba (2000)](https://iupress.org/9780253112460/religious-encounter-and-the-making-of-the-yoruba/).
