@@ -1,8 +1,13 @@
 ---
 estado: borrador
 fase: E01
-palabras: 16047
+palabras: 16091
 fuentes:
+  - "https://associationforiranianstudies.org/content/crossing-spirits-%E2%80%93-z%C4%81r-rituals-gulf"
+  - "https://www.cambridge.org/core/journals/journal-of-the-royal-asiatic-society/article/abs/people-of-the-wind/E5200E53B13287DD27CB0FC074A190B4"
+  - "https://www.iranicaonline.org/articles/zar/"
+  - "https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/zar"
+  - "https://academic.oup.com/cairo-scholarship-online/book/16033"
   - "https://dacb.org/stories/southafrica/shembe-isiah/"
   - "https://www.bu.edu/missiology/2017/08/15/shembe-isaiah-mdliwamafa-1869-1935/"
   - "https://www.encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/zulu-religion"
@@ -2033,6 +2038,10 @@ La [[masai|religión masái]] se relaciona con comunidades de habla maa en Kenia
 
 En KwaZulu-Natal y otras regiones sudafricanas, la identidad zulú y la práctica ancestral no equivalen a una afiliación religiosa uniforme. La [[zulu|tradición zulú]] convive con denominaciones cristianas, entre ellas iBandla lamaNazaretha de Isaiah Shembe; no se transforma la cifra étnica en número de fieles. [870, 871, 872, 873]
 
+## E59.5 · Zar: tradición transregional
+
+El [[zar|zar]] se ha documentado en Etiopía, Sudán, Egipto, áreas del mar Rojo y del golfo, entre ellas Hormozgán. La pertenencia étnica, la afiliación religiosa censal y la participación ritual no son equivalentes. No hay cifra global de adherentes imputable a todos los países. [874, 875, 876, 877, 878]
+
 ## Fuentes
 
 - Conrad Hackett y colaboradores. [How the Global Religious Landscape Changed From 2010 to 2020](https://www.pewresearch.org/religion/2025/06/09/how-the-global-religious-landscape-changed-from-2010-to-2020/). Pew Research Center, 2025.
@@ -3008,3 +3017,8 @@ En KwaZulu-Natal y otras regiones sudafricanas, la identidad zulú y la práctic
 871. [Zulu Religion, Encyclopedia of Religion, edición electrónica](https://www.encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/zulu-religion).
 872. [Boston University, History of Missiology: Shembe, Isaiah Mdliwamafa](https://www.bu.edu/missiology/2017/08/15/shembe-isaiah-mdliwamafa-1869-1935/).
 873. [Dictionary of African Christian Biography, Shembe, Isaiah Mdliwamafa](https://dacb.org/stories/southafrica/shembe-isiah/).
+874. [Hager El Hadidi, Zar: Spirit Possession, Music, and Healing Rituals in Egypt, American University in Cairo Press (2016)](https://academic.oup.com/cairo-scholarship-online/book/16033).
+875. [Zar, Encyclopedia of Religion](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/zar).
+876. [Encyclopaedia Iranica, ZĀR](https://www.iranicaonline.org/articles/zar/).
+877. [People of the Wind, Journal of the Royal Asiatic Society](https://www.cambridge.org/core/journals/journal-of-the-royal-asiatic-society/article/abs/people-of-the-wind/E5200E53B13287DD27CB0FC074A190B4).
+878. [Association for Iranian Studies, Crossing Spirits: Zār Rituals in the Gulf](https://associationforiranianstudies.org/content/crossing-spirits-%E2%80%93-z%C4%81r-rituals-gulf).

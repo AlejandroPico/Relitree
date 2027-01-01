@@ -1,8 +1,15 @@
 ---
 estado: borrador
 fase: E01
-palabras: 16243
+palabras: 16285
 fuentes:
+  - "https://islamicworld.britishmuseum.org/collection/EAF40250"
+  - "https://www.cambridge.org/core/journals/journal-of-the-royal-asiatic-society/article/abs/people-of-the-wind/E5200E53B13287DD27CB0FC074A190B4"
+  - "https://www.iranicaonline.org/articles/zar/"
+  - "https://www.routledge.com/The-Sudanese-Zar-Tumbura-Cult-Slaves-Armies-Spirits-and-History/Makris/p/book/9781032394039"
+  - "https://www.tandfonline.com/doi/abs/10.2752/174322007780095672"
+  - "https://academic.oup.com/cairo-scholarship-online/book/16033/chapter/171005313"
+  - "https://academic.oup.com/cairo-scholarship-online/book/16033"
   - "https://spencerart.ku.edu/art/collections-online/object/41883"
   - "https://dsae.co.za/entry/ukubuyisa/e07437"
   - "https://pubmed.ncbi.nlm.nih.gov/32151201/"
@@ -2428,6 +2435,10 @@ En la [[masai|religión masái]], Enkai, Engai y Ngai son variantes del nombre d
 
 En la [[zulu|religión zulú]], amadlozi y amathongo designan relaciones y presencias ancestrales; isangoma e inyanga son términos de especialistas con funciones diferentes y a veces superpuestas; ukuthwasa es llamada/formación ritual; ukubuyisa alude a la incorporación del difunto al mundo ancestral; umsamo designa un espacio doméstico significativo. [1084, 1085, 1086, 1087, 1088, 1089]
 
+## E59.5 · Zar: terminología regional
+
+En el [[zar|zar]], zār denomina entidades y formas de relación ritual; borē/burei y ṭumbura son familias de prácticas sudanesas; tayfat al-zar alude a comunidades egipcias estudiadas; kissar/tanbura designa en determinados contextos una lira; bād, viento, aparece en las concepciones iraníes. [1090, 1091, 1092, 1093, 1094, 1095, 1096]
+
 ## Fuentes
 
 - Relitree. [Guía para agentes y colaboradores](https://github.com/AlejandroPico/Relitree/blob/main/agentes.md).
@@ -3654,3 +3665,10 @@ En la [[zulu|religión zulú]], amadlozi y amathongo designan relaciones y prese
 1087. [Ancestral calling, traditional health practitioner training and mental illness: An ethnographic study from rural KwaZulu-Natal, South Africa, Transcultural Psychiatry](https://pubmed.ncbi.nlm.nih.gov/32151201/).
 1088. [Dictionary of South African English, ukubuyisa](https://dsae.co.za/entry/ukubuyisa/e07437).
 1089. [Spencer Museum of Art, beer pot: usos de recipientes y umsamo](https://spencerart.ku.edu/art/collections-online/object/41883).
+1090. [Hager El Hadidi, Zar: Spirit Possession, Music, and Healing Rituals in Egypt, American University in Cairo Press (2016)](https://academic.oup.com/cairo-scholarship-online/book/16033).
+1091. [El Hadidi, The Zar Trade: Belonging to Tayfat al-Zar](https://academic.oup.com/cairo-scholarship-online/book/16033/chapter/171005313).
+1092. [Susan M. Kenyon, Movable Feast of Signs: Gender in Zar in Central Sudan](https://www.tandfonline.com/doi/abs/10.2752/174322007780095672).
+1093. [Gerasimos Makris, The Sudanese Zār Ṭumbura Cult: Slaves, Armies, Spirits and History, Routledge](https://www.routledge.com/The-Sudanese-Zar-Tumbura-Cult-Slaves-Armies-Spirits-and-History/Makris/p/book/9781032394039).
+1094. [Encyclopaedia Iranica, ZĀR](https://www.iranicaonline.org/articles/zar/).
+1095. [People of the Wind, Journal of the Royal Asiatic Society](https://www.cambridge.org/core/journals/journal-of-the-royal-asiatic-society/article/abs/people-of-the-wind/E5200E53B13287DD27CB0FC074A190B4).
+1096. [British Museum, Lyre (kissar/tanbura), Islamic Gallery](https://islamicworld.britishmuseum.org/collection/EAF40250).

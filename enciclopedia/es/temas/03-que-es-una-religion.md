@@ -1,9 +1,13 @@
 ---
 estado: completo
 fase: E01
-palabras: 7653
+palabras: 7687
 ficha_resumen: {"Objeto": "Historia y usos de la categoría de religión", "Enfoques": "Definiciones sustantivas, funcionales e históricas", "Lectura de datos": "Afiliación, práctica y creencias"}
 fuentes:
+  - "https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/zar"
+  - "https://www.routledge.com/The-Sudanese-Zar-Tumbura-Cult-Slaves-Armies-Spirits-and-History/Makris/p/book/9781032394039"
+  - "https://www.jstor.org/stable/jj.36105910"
+  - "https://academic.oup.com/cairo-scholarship-online/book/16033"
   - "https://www.encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/zulu-religion"
   - "https://www.cambridge.org/core/journals/africa/article/abs/whose-unkulunkulu/87A9C85612C4B1FF5E44CB380B355D99"
   - "https://iupress.org/9780253212054/zulu-thought-patterns-and-symbolism/"
@@ -448,6 +452,10 @@ La [[masai|religión masái]] muestra por qué la categoría de religión no se 
 
 La [[zulu|religión zulú]] ilustra una tradición sin iglesia ancestral centralizada: las relaciones con amadlozi o amathongo, los ritos de los hogares y la interpretación de la adversidad coexisten con concepciones divinas y afiliaciones cristianas diversas. [105, 106, 107, 108]
 
+## E59.5 · Zar: redes de conciliación y afiliación
+
+El [[zar|culto zar]] no equivale a una confesión universal separada: comunidades de afiliación musulmana o cristiana pueden interpretar experiencias mediante espíritus, reuniones rituales, música y conciliación. La denominación culto es descriptiva, no un juicio. [109, 110, 111, 112]
+
 ## Fuentes
 
 1. Kevin Schilbrack. [The Concept of Religion](https://plato.stanford.edu/entries/concept-religion/). Stanford Encyclopedia of Philosophy.
@@ -560,3 +568,7 @@ La [[zulu|religión zulú]] ilustra una tradición sin iglesia ancestral central
 106. [Axel-Ivar Berglund, Zulu Thought-Patterns and Symbolism, Indiana University Press](https://iupress.org/9780253212054/zulu-thought-patterns-and-symbolism/).
 107. [Whose Unkulunkulu?, Africa, Cambridge University Press](https://www.cambridge.org/core/journals/africa/article/abs/whose-unkulunkulu/87A9C85612C4B1FF5E44CB380B355D99).
 108. [Zulu Religion, Encyclopedia of Religion, edición electrónica](https://www.encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/zulu-religion).
+109. [Hager El Hadidi, Zar: Spirit Possession, Music, and Healing Rituals in Egypt, American University in Cairo Press (2016)](https://academic.oup.com/cairo-scholarship-online/book/16033).
+110. [Janice Boddy, Wombs and Alien Spirits: Women, Men, and the Zar Cult in Northern Sudan (1989)](https://www.jstor.org/stable/jj.36105910).
+111. [Gerasimos Makris, The Sudanese Zār Ṭumbura Cult: Slaves, Armies, Spirits and History, Routledge](https://www.routledge.com/The-Sudanese-Zar-Tumbura-Cult-Slaves-Armies-Spirits-and-History/Makris/p/book/9781032394039).
+112. [Zar, Encyclopedia of Religion](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/zar).

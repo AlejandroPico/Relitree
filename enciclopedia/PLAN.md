@@ -1324,6 +1324,8 @@ Las primeras entregas cubren los movimientos judíos modernos. Los Saduceos se s
 
 ## Fase E59 · África · tradiciones (3/3)
 
+**Entrega 59.5.** Relitree 1.8.217. E59.5: Culto zar, 11709 palabras de cuerpo, 15 fotografías documentales distintas con atribución y licencia, ningún esquema nuevo y 49 referencias numeradas. Antecedentes de África nororiental, circulación por el Nilo, mar Rojo y golfo; Leiris, Boddy, Kenyon, Makris y El Hadidi; posesión interpretada, conciliación, tayfat al-zar, borē/burei y ṭumbura; Mazaher, Asyad El Zar, repertorios y vientos bād de Hormozgán. Distingue ceremonia, espectáculo, afiliación y salud; sin instrucciones de reproducción ritual. Actualización acumulativa de E01 (03–10), resumen, alias y semilla. E59: 5/6. Siguiente: Bwiti (E59.6, bwiti).
+
 **Entrega 59.4.** Relitree 1.8.216. E59.4: Religión zulú, 11316 palabras de cuerpo, 15 fotografías documentales distintas con atribución y licencia, ningún esquema nuevo y 49 referencias numeradas. Amadlozi/amathongo, debate sobre uNkulunkulu, uMvelinqangi y uNomkhubulwane; historia del reino, umuzi y umsamo, ukuThwasa, isangoma e inyanga, ukubuyisa, umemulo, ilobolo y ceremonias reales; cultura material y cristianismo zulú, con atención a Shembe. Actualización acumulativa de E01 (03–10), resumen, alias y semilla. E59: 4/6. Siguiente: Culto zar (E59.5, zar).
 
 **Entrega 59.3.** Relitree 1.8.215. E59.3: Religión masái, 13497 palabras de cuerpo, 15 fotografías documentales distintas con atribución y licencia, ningún esquema nuevo y 47 referencias numeradas. Enkai y la tradición oral; historia territorial; grupos y grados de edad; oloiboni; ritos de paso reconocidos por UNESCO; parentesco, género, cultura material y pluralidad confesional. Actualización acumulativa de E01 (03–10), resumen, alias y semilla. E59: 3/6. Siguiente: Religión zulú (E59.4, zulu).
@@ -1336,7 +1338,7 @@ Las primeras entregas cubren los movimientos judíos modernos. Los Saduceos se s
 - [x] [Religión dogón](es/religiones/dogon.md) — 10498 palabras de cuerpo, 17 fotografías documentales y 56 fuentes.
 - [x] [Religión masái](es/religiones/masai.md) — 13497 palabras de cuerpo, 15 fotografías documentales y 47 fuentes.
 - [x] [Religión zulú](es/religiones/zulu.md) — 11316 palabras de cuerpo, 15 fotografías documentales y 49 fuentes.
-- Culto zar (`zar`)
+- [x] [Culto zar](es/religiones/zar.md) — 11709 palabras de cuerpo, 15 fotografías documentales y 49 fuentes.
 - Bwiti (`bwiti`)
 
 ## Fase E60 · Europa antigua, filosofía y esoterismo · Fundamentos

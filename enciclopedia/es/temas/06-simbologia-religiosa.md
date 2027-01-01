@@ -1,8 +1,11 @@
 ---
 estado: borrador
 fase: E01
-palabras: 16365
+palabras: 16411
 fuentes:
+  - "https://folklife.si.edu/talkstory/the-zar-staging-an-egyptian-exorcism"
+  - "https://www.egyptmusic.org/Makan/public/bands/mazaher"
+  - "https://islamicworld.britishmuseum.org/collection/EAF40250"
   - "https://umma.umich.edu/objects/vessel-for-serving-beer-ukhamba-2019-1-274/"
   - "https://spencerart.ku.edu/art/collections-online/object/41857"
   - "https://spencerart.ku.edu/art/collections-online/object/41883"
@@ -2096,6 +2099,10 @@ En la [[masai|entrada masái]], la montaña Ol Doinyo Lengai, conocida como mont
 
 La [[zulu|religión zulú]] ofrece casos de materialidad religiosa y política: inkatha asociado en ciertas fuentes a la unidad del reino, ukhamba y umsamo en prácticas domésticas. El escudo y la lanza del atlas son identificadores culturales editoriales, no emblema confesional obligatorio. [906, 907, 908, 909]
 
+## E59.5 · Zar: percusión, lira y representación
+
+La percusión y otras formas musicales constituyen ámbitos de expresión del [[zar|zar]]. El British Museum documenta una lira kissar/tanbura del siglo XIX probablemente relacionada con ceremonias; el tambor del atlas es identificador editorial, no emblema confesional obligatorio. La ropa y el movimiento no prueban posesión. [910, 911, 912]
+
 ## Fuentes
 
 - The Metropolitan Museum of Art. [The Art of South and Southeast Asia: A Resource for Educators](https://resources.metmuseum.org/resources/metpublications/pdf/The_Art_of_South_and_Southeast_Asia_A_Resource_for_Educators.pdf). Apartados de iconografía budista.
@@ -3129,3 +3136,6 @@ La [[zulu|religión zulú]] ofrece casos de materialidad religiosa y política: 
 907. [Spencer Museum of Art, beer pot: usos de recipientes y umsamo](https://spencerart.ku.edu/art/collections-online/object/41883).
 908. [Spencer Museum of Art, beer pot: amasumpa y contexto histórico de la clasificación artística](https://spencerart.ku.edu/art/collections-online/object/41857).
 909. [University of Michigan Museum of Art, Vessel for serving beer (Ukhamba)](https://umma.umich.edu/objects/vessel-for-serving-beer-ukhamba-2019-1-274/).
+910. [British Museum, Lyre (kissar/tanbura), Islamic Gallery](https://islamicworld.britishmuseum.org/collection/EAF40250).
+911. [Egyptian Center for Culture and Arts (Makan), Mazaher](https://www.egyptmusic.org/Makan/public/bands/mazaher).
+912. [Smithsonian Center for Folklife and Cultural Heritage, The Zar: Staging an Egyptian Exorcism](https://folklife.si.edu/talkstory/the-zar-staging-an-egyptian-exorcism).

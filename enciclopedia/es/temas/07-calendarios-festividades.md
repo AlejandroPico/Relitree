@@ -1,8 +1,13 @@
 ---
 estado: borrador
 fase: E01
-palabras: 15635
+palabras: 15672
 fuentes:
+  - "https://folklife.si.edu/talkstory/the-zar-staging-an-egyptian-exorcism"
+  - "https://www.egyptmusic.org/Makan/public/bands/mazaher"
+  - "https://academic.oup.com/cairo-scholarship-online/book/16033/chapter/171006615"
+  - "https://academic.oup.com/cairo-scholarship-online/book/16033/chapter/171005313"
+  - "https://academic.oup.com/cairo-scholarship-online/book/16033"
   - "https://www.unizulu.ac.za/royal-reed-dance-umkhosi-womhlanga-provides-educational-info-to-young-women/"
   - "https://www.gov.za/news/media-advisories/royal-reed-dance-celebrates-25-years-07-sep-2009"
   - "https://www.ulwaziprogramme.org/zulu-kings-first-fruit-ceremony-umkhosi-wokweshwama/"
@@ -1985,6 +1990,10 @@ En 2018, UNESCO inscribió tres ritos masculinos de paso masái de Kenia en la l
 
 La [[zulu|tradición zulú]] distingue el ritmo agrícola de las celebraciones reales de primicias, la danza de las cañas recuperada públicamente en el siglo XX y transiciones familiares como umemulo y ukubuyisa, cuyas fechas dependen de sus circunstancias. [796, 797, 798, 799, 800]
 
+## E59.5 · Zar: reuniones y temporalidad biográfica
+
+El [[zar|zar]] no tiene un calendario mundial de celebraciones. Los encuentros varían según las relaciones espirituales interpretadas, compromisos comunitarios y circunstancias familiares. Las actuaciones periódicas de conjuntos como Mazaher son programas culturales, no un calendario religioso obligatorio. [801, 802, 803, 804, 805]
+
 ## Fuentes
 
 - U.S. Naval Observatory. [Introduction to Calendars](https://aa.usno.navy.mil/faq/calendars).
@@ -2892,3 +2901,8 @@ La [[zulu|tradición zulú]] distingue el ritmo agrícola de las celebraciones r
 798. [The Ulwazi Programme, Zulu Kings First Fruits Ceremony (Umkhosi Wokweshwama)](https://www.ulwaziprogramme.org/zulu-kings-first-fruit-ceremony-umkhosi-wokweshwama/).
 799. [Gobierno de Sudáfrica, Royal Reed Dance celebrates 25 years (2009)](https://www.gov.za/news/media-advisories/royal-reed-dance-celebrates-25-years-07-sep-2009).
 800. [University of Zululand, Royal Reed Dance (Umkhosi Womhlanga) provides educational info to Young Women](https://www.unizulu.ac.za/royal-reed-dance-umkhosi-womhlanga-provides-educational-info-to-young-women/).
+801. [Hager El Hadidi, Zar: Spirit Possession, Music, and Healing Rituals in Egypt, American University in Cairo Press (2016)](https://academic.oup.com/cairo-scholarship-online/book/16033).
+802. [El Hadidi, The Zar Trade: Belonging to Tayfat al-Zar](https://academic.oup.com/cairo-scholarship-online/book/16033/chapter/171005313).
+803. [El Hadidi, Localization of Bodies in Space: A Ritual Sampler](https://academic.oup.com/cairo-scholarship-online/book/16033/chapter/171006615).
+804. [Egyptian Center for Culture and Arts (Makan), Mazaher](https://www.egyptmusic.org/Makan/public/bands/mazaher).
+805. [Smithsonian Center for Folklife and Cultural Heritage, The Zar: Staging an Egyptian Exorcism](https://folklife.si.edu/talkstory/the-zar-staging-an-egyptian-exorcism).

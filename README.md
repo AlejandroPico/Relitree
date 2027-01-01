@@ -1,6 +1,8 @@
 # Relitree
 
-**Versión 1.8.216**
+**Versión 1.8.217**
+
+Relitree 1.8.217. E59.5: Culto zar, 11709 palabras de cuerpo, 15 fotografías documentales distintas con atribución y licencia, ningún esquema nuevo y 49 referencias numeradas. Antecedentes de África nororiental, circulación por el Nilo, mar Rojo y golfo; Leiris, Boddy, Kenyon, Makris y El Hadidi; posesión interpretada, conciliación, tayfat al-zar, borē/burei y ṭumbura; Mazaher, Asyad El Zar, repertorios y vientos bād de Hormozgán. Distingue ceremonia, espectáculo, afiliación y salud; sin instrucciones de reproducción ritual. Actualización acumulativa de E01 (03–10), resumen, alias y semilla. E59: 5/6. Siguiente: Bwiti (E59.6, bwiti).
 
 Relitree 1.8.216. E59.4: Religión zulú, 11316 palabras de cuerpo, 15 fotografías documentales distintas con atribución y licencia, ningún esquema nuevo y 49 referencias numeradas. Amadlozi/amathongo, debate sobre uNkulunkulu, uMvelinqangi y uNomkhubulwane; historia del reino, umuzi y umsamo, ukuThwasa, isangoma e inyanga, ukubuyisa, umemulo, ilobolo y ceremonias reales; cultura material y cristianismo zulú, con atención a Shembe. Actualización acumulativa de E01 (03–10), resumen, alias y semilla. E59: 4/6. Siguiente: Culto zar (E59.5, zar).
 

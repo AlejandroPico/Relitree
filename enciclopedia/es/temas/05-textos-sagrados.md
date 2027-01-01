@@ -1,8 +1,12 @@
 ---
 estado: borrador
 fase: E01
-palabras: 16988
+palabras: 17033
 fuentes:
+  - "https://www.cambridge.org/core/journals/africa/article/abs/an-ethiopian-argot-of-people-possessed-by-a-spirit/B61AD14C3053BCE27EB4A08741F0DB4B"
+  - "https://academic.oup.com/cairo-scholarship-online/book/16033/chapter/171007529"
+  - "https://academic.oup.com/cairo-scholarship-online/book/16033/chapter/171006615"
+  - "https://academic.oup.com/cairo-scholarship-online/book/16033"
   - "https://fhya.uct.ac.za/james-stuart"
   - "https://ehrafworldcultures.yale.edu/cultures/fx20/documents/012"
   - "https://original.sacred-texts.com/afr/rsa/index.htm"
@@ -2173,6 +2177,10 @@ La [[masai|religión masái]] transmite relatos, plegarias y conocimientos media
 
 El repertorio oral de la [[zulu|religión zulú]] incluye relatos de origen, memorias de parentesco y poesía de alabanza. Las compilaciones de Callaway y Stuart son fuentes históricas de testimonios y traducciones, no un canon obligatorio. [956, 957, 958]
 
+## E59.5 · Zar: oralidad, canto y referencias religiosas
+
+En las redes del [[zar|zar]], los nombres y los relatos de espíritus, los repertorios musicales y las enseñanzas de especialistas se transmiten principalmente por participación. El Hadidi documenta referencias a la Fātiḥa y cantos de santos en determinados contextos egipcios; no un canon propio uniforme. [959, 960, 961, 962]
+
 ## Fuentes
 
 - UNESCO. [Tradition of Vedic chanting](https://ich.unesco.org/en/RL/vedic-chanting-00062).
@@ -3258,3 +3266,7 @@ El repertorio oral de la [[zulu|religión zulú]] incluye relatos de origen, mem
 956. [Henry Callaway, The Religious System of the Amazulu, edición digital de la obra del siglo XIX](https://original.sacred-texts.com/afr/rsa/index.htm).
 957. [HRAF, The Religious System of the Amazulu: Izinyanga zokubula, descripción bibliográfica](https://ehrafworldcultures.yale.edu/cultures/fx20/documents/012).
 958. [University of Cape Town, Five Hundred Year Archive: James Stuart](https://fhya.uct.ac.za/james-stuart).
+959. [Hager El Hadidi, Zar: Spirit Possession, Music, and Healing Rituals in Egypt, American University in Cairo Press (2016)](https://academic.oup.com/cairo-scholarship-online/book/16033).
+960. [El Hadidi, Localization of Bodies in Space: A Ritual Sampler](https://academic.oup.com/cairo-scholarship-online/book/16033/chapter/171006615).
+961. [El Hadidi, Saints and Spirits: Transformation of Traditions](https://academic.oup.com/cairo-scholarship-online/book/16033/chapter/171007529).
+962. [An Ethiopian Argot of People Possessed by a Spirit, Africa](https://www.cambridge.org/core/journals/africa/article/abs/an-ethiopian-argot-of-people-possessed-by-a-spirit/B61AD14C3053BCE27EB4A08741F0DB4B).

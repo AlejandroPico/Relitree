@@ -2296,8 +2296,8 @@
  },
  "zar": {
   "nombre": "Culto zar",
-  "alias": [],
-  "resumen": "Culto de posesión y curación de Etiopía, Sudán y Egipto."
+  "alias": ["Zar","Zār","Zaar","Culto zār","Posesión zar","Borē","Burei","Ṭumbura","Tumbura","Tombura","Tayfat al-zar"],
+  "resumen": "Complejo transregional de concepciones sobre espíritus y prácticas de posesión, conciliación y sociabilidad ritual en Etiopía, Sudán, Egipto y el golfo Pérsico; variantes locales como borē y ṭumbura, música, percusión y especialistas, en comunidades de afiliaciones religiosas diversas."
  },
  "malgache": {
   "nombre": "Religión tradicional malgache",

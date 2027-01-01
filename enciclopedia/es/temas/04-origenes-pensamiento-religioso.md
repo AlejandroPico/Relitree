@@ -1,9 +1,16 @@
 ---
 estado: completo
 fase: E01
-palabras: 9210
+palabras: 9255
 ficha_resumen: {"Objeto": "Evidencias arqueológicas anteriores a los testimonios escritos", "Casos": "África meridional, Asia occidental, meridional, oriental y sudoriental; Europa", "Método": "Contexto, datación e interpretación"}
 fuentes:
+  - "https://journals.sagepub.com/doi/10.1177/136346159202900405"
+  - "https://associationforiranianstudies.org/content/crossing-spirits-%E2%80%93-z%C4%81r-rituals-gulf"
+  - "https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/zar"
+  - "https://www.classiques.uqam.ca/contemporains/leiris_michel/possession_ethiopiens_gondar/possession_intro.html"
+  - "https://www.routledge.com/The-Sudanese-Zar-Tumbura-Cult-Slaves-Armies-Spirits-and-History/Makris/p/book/9781032394039"
+  - "https://link.springer.com/book/10.1057/9781137027504"
+  - "https://academic.oup.com/cairo-scholarship-online/book/16033/chapter/171004965"
   - "https://www.cambridge.org/core/journals/africa/article/abs/whose-unkulunkulu/87A9C85612C4B1FF5E44CB380B355D99"
   - "https://ehrafworldcultures.yale.edu/cultures/fx20/documents/012"
   - "https://original.sacred-texts.com/afr/rsa/index.htm"
@@ -667,6 +674,10 @@ En la [[masai|tradición masái]], varias narraciones vinculan a Enkai con la ll
 
 En la [[zulu|tradición zulú]], los testimonios de Callaway recogen relatos de origen de la humanidad y de la mortalidad. La interpretación de uNkulunkulu como ser supremo precolonial uniforme es debatida; la traducción misionera del nombre no basta para resolver su significado histórico. [247, 248, 249]
 
+## E59.5 · Zar: contactos históricos y mundo de los espíritus
+
+El [[zar|zar]] se documenta en África nororiental y regiones conectadas por el Nilo, mar Rojo y golfo. Su circulación se vincula en estudios históricos a movilidad y esclavización; no se conoce fundador ni fecha exacta de origen. Sus espíritus no se equiparan automáticamente a antepasados. [250, 251, 252, 253, 254, 255, 256]
+
 ## Fuentes
 
 1. Smithsonian Institution, Human Origins Program. [Burial](https://humanorigins.si.edu/evidence/behavior/burial).
@@ -957,3 +968,10 @@ En la [[zulu|tradición zulú]], los testimonios de Callaway recogen relatos de 
 247. [Henry Callaway, The Religious System of the Amazulu, edición digital de la obra del siglo XIX](https://original.sacred-texts.com/afr/rsa/index.htm).
 248. [HRAF, The Religious System of the Amazulu: Izinyanga zokubula, descripción bibliográfica](https://ehrafworldcultures.yale.edu/cultures/fx20/documents/012).
 249. [Whose Unkulunkulu?, Africa, Cambridge University Press](https://www.cambridge.org/core/journals/africa/article/abs/whose-unkulunkulu/87A9C85612C4B1FF5E44CB380B355D99).
+250. [El Hadidi, From Abyssinia to Cairo: The Zar Ritual Complex](https://academic.oup.com/cairo-scholarship-online/book/16033/chapter/171004965).
+251. [Susan M. Kenyon, Spirits and Slaves in Central Sudan: The Red Wind of Sennar (2012)](https://link.springer.com/book/10.1057/9781137027504).
+252. [Gerasimos Makris, The Sudanese Zār Ṭumbura Cult: Slaves, Armies, Spirits and History, Routledge](https://www.routledge.com/The-Sudanese-Zar-Tumbura-Cult-Slaves-Armies-Spirits-and-History/Makris/p/book/9781032394039).
+253. [Michel Leiris, La possession et ses aspects théâtraux chez les Éthiopiens de Gondar (1958), edición electrónica UQAC](https://www.classiques.uqam.ca/contemporains/leiris_michel/possession_ethiopiens_gondar/possession_intro.html).
+254. [Zar, Encyclopedia of Religion](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/zar).
+255. [Association for Iranian Studies, Crossing Spirits: Zār Rituals in the Gulf](https://associationforiranianstudies.org/content/crossing-spirits-%E2%80%93-z%C4%81r-rituals-gulf).
+256. [Janice Boddy, Comment on the Proposed DSM-IV Criteria for Trance and Possession Disorder](https://journals.sagepub.com/doi/10.1177/136346159202900405).

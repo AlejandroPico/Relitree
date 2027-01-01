@@ -130,7 +130,9 @@ Antes de retomar una fase, consultar el reparto y las casillas de `enciclopedia/
 
 ### Punto de relevo
 
-**Relevo actual (1.8.216).** E48 cerrada (7/7), E49 cerrada (12/12), E50 cerrada (12/12), E51 cerrada (12/12), E52 cerrada (9/9), E53 cerrada (8/8), E54 cerrada (12/12), E55 cerrada (9/9), E56 cerrada (8/8), E57 cerrada (12/12). E58 cerrada (12/12). E59: 4/6. Siguiente: Culto zar (E59.5, zar).
+**Relevo actual (1.8.217).** E48 cerrada (7/7), E49 cerrada (12/12), E50 cerrada (12/12), E51 cerrada (12/12), E52 cerrada (9/9), E53 cerrada (8/8), E54 cerrada (12/12), E55 cerrada (9/9), E56 cerrada (8/8), E57 cerrada (12/12). E58 cerrada (12/12). E59: 5/6. Siguiente: Bwiti (E59.6, bwiti).
+
+Relitree 1.8.217. E59.5: Culto zar, 11709 palabras de cuerpo, 15 fotografías documentales distintas con atribución y licencia, ningún esquema nuevo y 49 referencias numeradas. Antecedentes de África nororiental, circulación por el Nilo, mar Rojo y golfo; Leiris, Boddy, Kenyon, Makris y El Hadidi; posesión interpretada, conciliación, tayfat al-zar, borē/burei y ṭumbura; Mazaher, Asyad El Zar, repertorios y vientos bād de Hormozgán. Distingue ceremonia, espectáculo, afiliación y salud; sin instrucciones de reproducción ritual. Actualización acumulativa de E01 (03–10), resumen, alias y semilla. E59: 5/6. Siguiente: Bwiti (E59.6, bwiti).
 
 Relitree 1.8.216. E59.4: Religión zulú, 11316 palabras de cuerpo, 15 fotografías documentales distintas con atribución y licencia, ningún esquema nuevo y 49 referencias numeradas. Amadlozi/amathongo, debate sobre uNkulunkulu, uMvelinqangi y uNomkhubulwane; historia del reino, umuzi y umsamo, ukuThwasa, isangoma e inyanga, ukubuyisa, umemulo, ilobolo y ceremonias reales; cultura material y cristianismo zulú, con atención a Shembe. Actualización acumulativa de E01 (03–10), resumen, alias y semilla. E59: 4/6. Siguiente: Culto zar (E59.5, zar).
 

@@ -1,8 +1,13 @@
 ---
 estado: borrador
 fase: E01
-palabras: 16648
+palabras: 16689
 fuentes:
+  - "https://www.classiques.uqam.ca/contemporains/leiris_michel/possession_ethiopiens_gondar/possession_intro.html"
+  - "https://www.routledge.com/The-Sudanese-Zar-Tumbura-Cult-Slaves-Armies-Spirits-and-History/Makris/p/book/9781032394039"
+  - "https://link.springer.com/book/10.1057/9781137027504"
+  - "https://www.jstor.org/stable/jj.36105910"
+  - "https://academic.oup.com/cairo-scholarship-online/book/16033"
   - "https://fhya.uct.ac.za/james-stuart"
   - "https://www.cambridge.org/core/journals/africa/article/abs/whose-unkulunkulu/87A9C85612C4B1FF5E44CB380B355D99"
   - "https://original.sacred-texts.com/afr/rsa/index.htm"
@@ -2328,6 +2333,10 @@ El estudio de la [[masai|religión masái]] combina el vocabulario y narraciones
 
 El estudio de la [[zulu|religión zulú]] combina el archivo lingüístico y etnográfico de Henry Callaway, los registros orales de James Stuart y las entrevistas de Axel-Ivar Berglund. La crítica de la traducción de uNkulunkulu muestra la importancia de distinguir testimonios y categorías misioneras. [1128, 1129, 1130, 1131, 1132]
 
+## E59.5 · El zar en la etnografía
+
+El estudio del [[zar|culto zar]] incluye a Michel Leiris en Gondar, Janice Boddy en Sudán septentrional, Susan Kenyon y Gerasimos Makris en comunidades sudanesas y Hager El Hadidi en Egipto. Son estudios situados de representación, género, esclavización, memoria, vecindad y repertorios. [1133, 1134, 1135, 1136, 1137]
+
 ## Fuentes
 
 - Talal Asad. [Genealogies of Religion](https://www.press.jhu.edu/books/title/1644/genealogies-religion). Johns Hopkins University Press, 1993.
@@ -3602,3 +3611,8 @@ El estudio de la [[zulu|religión zulú]] combina el archivo lingüístico y etn
 1130. [Henry Callaway, The Religious System of the Amazulu, edición digital de la obra del siglo XIX](https://original.sacred-texts.com/afr/rsa/index.htm).
 1131. [Whose Unkulunkulu?, Africa, Cambridge University Press](https://www.cambridge.org/core/journals/africa/article/abs/whose-unkulunkulu/87A9C85612C4B1FF5E44CB380B355D99).
 1132. [University of Cape Town, Five Hundred Year Archive: James Stuart](https://fhya.uct.ac.za/james-stuart).
+1133. [Hager El Hadidi, Zar: Spirit Possession, Music, and Healing Rituals in Egypt, American University in Cairo Press (2016)](https://academic.oup.com/cairo-scholarship-online/book/16033).
+1134. [Janice Boddy, Wombs and Alien Spirits: Women, Men, and the Zar Cult in Northern Sudan (1989)](https://www.jstor.org/stable/jj.36105910).
+1135. [Susan M. Kenyon, Spirits and Slaves in Central Sudan: The Red Wind of Sennar (2012)](https://link.springer.com/book/10.1057/9781137027504).
+1136. [Gerasimos Makris, The Sudanese Zār Ṭumbura Cult: Slaves, Armies, Spirits and History, Routledge](https://www.routledge.com/The-Sudanese-Zar-Tumbura-Cult-Slaves-Armies-Spirits-and-History/Makris/p/book/9781032394039).
+1137. [Michel Leiris, La possession et ses aspects théâtraux chez les Éthiopiens de Gondar (1958), edición electrónica UQAC](https://www.classiques.uqam.ca/contemporains/leiris_michel/possession_ethiopiens_gondar/possession_intro.html).
