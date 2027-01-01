@@ -26,7 +26,7 @@ atenismo|Atonismo|afr|-1350|-1335|mon|1|egipto||Reforma solar de Akenatón en el
 kush|Religión de Kush y Meroe|afr|-1000|350|pol|2|egipto||Tradiciones religiosas de los reinos nubios de Napata y Meroe: Amón, Apedemak, templos, realeza y culto funerario; desarrollos propios en diálogo con Egipto.
 punica|Religión púnica|afr|-800|-146|pol|2|fenicia||Religión de Cartago, heredera de la fenicia, presidida por Baal Hammón y Tanit.
 yoruba|Religión yoruba|afr|-500||pol|3|afr-oeste||Tradición viva del mundo yoruba-nagô de África occidental, con centros históricos en Ilé-Ifẹ̀ y Oyo. Olódùmarè, los orishas, orí, àṣẹ, ancestros e Ifá articulan cultos diversos; su diáspora desarrolló la Regla de Ocha-Ifá y formas de candomblé. La fecha inicial del árbol es convencional.
-igbo|Odinani (religión igbo)|afr|900||pol|1|afr-oeste||Religión del pueblo igbo: el dios Chukwu, la diosa de la tierra Ala y el espíritu personal o chi.
+igbo|Odinani (religión igbo)|afr|900||pol|1|afr-oeste||Tradiciones indígenas de comunidades igbo del sudeste de Nigeria: Ala, Chukwu, chi, alusi, autoridades rituales y memoria ancestral. Igbo-Ukwu documenta un importante horizonte arqueológico; el año 900 del atlas es convencional, no una fundación. Variantes locales, cristianización y revitalización.
 akan|Religión akan|afr|1000||pol|2|afr-oeste||Creencias de asantes y fantes: el dios Nyame, los espíritus abosom y los taburetes de los antepasados.
 vodun|Vodún de África occidental|afr|1000||pol|3|afr-oeste||Religión de los pueblos fon y ewé: los vodún son fuerzas de la naturaleza y de los linajes, honradas con posesión ritual.
 serer|Religión serer|afr|1000||mon|1|afr-oeste||Tradición senegambiana en torno a la divinidad Roog y los pangool, espíritus ancestrales.

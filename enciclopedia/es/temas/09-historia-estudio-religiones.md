@@ -1,8 +1,13 @@
 ---
 estado: borrador
 fase: E01
-palabras: 16102
+palabras: 16165
 fuentes:
+  - "https://www.cambridge.org/core/journals/journal-of-african-history/article/abs/colonialism-and-christianity-in-west-africa-the-igbo-case-190019151/A803DBB4AAF24CCEEA20597B37B5E649"
+  - "https://iupress.org/9780253303974/mbari/"
+  - "https://pmc.ncbi.nlm.nih.gov/articles/PMC9640786/"
+  - "https://link.springer.com/article/10.1007/s10437-022-09505-6"
+  - "https://ehrafarchaeology.yale.edu/traditions/fa75/documents/009"
   - "https://hub.institute.min-on.org/publications/singing-as-justice-ateetee-an-arsi-oromo-womens-sung-dispute-resolution-ritual-in-ethiopia"
   - "https://www.cambridge.org/core/books/abs/oromo-and-the-christian-kingdom-of-ethiopia/oromo-peoples-in-the-medieval-christian-kingdom-of-ethiopia-before-1500/A79AF05A84EC266B2E997CB7C2D56CAD"
   - "https://academic.oup.com/afraf/article-abstract/74/297/500/32514"
@@ -2231,6 +2236,10 @@ Las investigaciones de Lambek sobre la experiencia de la historia y de Sharp sob
 
 Bartels estudió relatos y ritos del oeste de Etiopía, Legesse elaboró estudios sobre gadaa, Hassen reinterpretó fuentes sobre la historia oromo y las investigaciones contemporáneas examinan las deliberaciones éticas, el calendario borana y Ateetee arsi. Cada trabajo tiene una escala, método y periodo determinados. La formulación filosófica de Waaqa, uumaa, ayyaana y safuu no debe confundirse con transcripciones literales de una doctrina única. Las investigaciones sobre la religión en una sociedad plural exigen examinar también las transformaciones y el marco político de sus fuentes. [1076, 1077, 1078, 1079]
 
+## E58.6 · Nri, Igbo-Ukwu y el estudio de las religiones igbo
+
+La obra de Thurstan Shaw sobre Igbo-Ukwu y los estudios arqueológicos publicados en 2022 permiten reconsiderar los depósitos en su contexto. Herbert M. Cole estudió el mbari como proceso artístico y religioso entre los igbo de Owerri (1982). La investigación de Felix K. Ekechi relaciona las conversiones de 1900–1915 con los cambios coloniales. Las fuentes documentan preguntas distintas y se reúnen críticamente en [[igbo|Odinani]]. [1080, 1081, 1082, 1083, 1084]
+
 ## Fuentes
 
 - Talal Asad. [Genealogies of Religion](https://www.press.jhu.edu/books/title/1644/genealogies-religion). Johns Hopkins University Press, 1993.
@@ -3452,3 +3461,8 @@ Bartels estudió relatos y ritos del oeste de Etiopía, Legesse elaboró estudio
 1077. [Asmerom Legesse, Gada: Three Approaches to the Study of African Society, reseña en African Affairs](https://academic.oup.com/afraf/article-abstract/74/297/500/32514).
 1078. [Mohammed Hassen, Oromo Peoples in the Medieval Christian Kingdom of Ethiopia before 1500](https://www.cambridge.org/core/books/abs/oromo-and-the-christian-kingdom-of-ethiopia/oromo-peoples-in-the-medieval-christian-kingdom-of-ethiopia-before-1500/A79AF05A84EC266B2E997CB7C2D56CAD).
 1079. [Lejla Qashu, Singing as Justice: Ateetee, an Arsi Oromo Women's Sung Dispute Resolution Ritual in Ethiopia (2019)](https://hub.institute.min-on.org/publications/singing-as-justice-ateetee-an-arsi-oromo-womens-sung-dispute-resolution-ritual-in-ethiopia).
+1080. [Thurstan Shaw, Igbo-Ukwu: an account of archaeological discoveries in eastern Nigeria (registro HRAF)](https://ehrafarchaeology.yale.edu/traditions/fa75/documents/009).
+1081. [A Contextual Reintegration of Shaw’s 1959–1964 Igbo-Ukwu Excavation Sites and Their Material Culture, African Archaeological Review (2022)](https://link.springer.com/article/10.1007/s10437-022-09505-6).
+1082. [Igbo-Ukwu at 50: A Symposium on Recent Archaeological Research and Analysis](https://pmc.ncbi.nlm.nih.gov/articles/PMC9640786/).
+1083. [Herbert M. Cole, Mbari: Art and Life among the Owerri Igbo](https://iupress.org/9780253303974/mbari/).
+1084. [Felix K. Ekechi, Colonialism and Christianity in West Africa: the Igbo case, 1900–1915](https://www.cambridge.org/core/journals/journal-of-african-history/article/abs/colonialism-and-christianity-in-west-africa-the-igbo-case-190019151/A803DBB4AAF24CCEEA20597B37B5E649).

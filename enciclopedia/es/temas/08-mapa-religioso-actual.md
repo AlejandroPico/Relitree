@@ -1,8 +1,11 @@
 ---
 estado: borrador
 fase: E01
-palabras: 15517
+palabras: 15573
 fuentes:
+  - "https://journals.sagepub.com/doi/10.1177/2158244017709322"
+  - "https://www.encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/igbo-religion"
+  - "https://ehrafworldcultures.yale.edu/cultures/ff26/summary"
   - "https://www.tandfonline.com/doi/full/10.1080/09637494.2017.1348016"
   - "https://epub.uni-bayreuth.de/id/eprint/2059/"
   - "https://dergipark.org.tr/en/pub/antropolojidergisi/article/798859"
@@ -1952,6 +1955,10 @@ Las tradiciones ancestrales de Madagascar se entrecruzan con el cristianismo, el
 
 El pueblo oromo incluye comunidades musulmanas, cristianas y practicantes de la religión indígena. La creciente visibilidad pública de Waaqeffannaa e Irreecha no equivale a una conversión de todas las personas que participan en un acto cultural. Las cifras históricas de censos y estudios de adscripción dependen de la forma de preguntar y de la época de la medición. La representación cartográfica debe distinguir el ámbito geográfico y cultural de la tradición de los datos cuantitativos de afiliación religiosa estricta. [833, 834, 835, 836]
 
+## E58.6 · Pertenencia igbo y prácticas actuales
+
+[[igbo|Odinani]] está documentada en el sudeste de Nigeria y en formas de recuperación cultural o religiosa de la diáspora. Las fuentes distinguen la extensa afiliación cristiana y las prácticas indígenas persistentes, sin proporcionar un censo actual y comparable de todas las personas que se identifican con Odinani. No se convierte el total de población igbo en número de fieles. [837, 838, 839]
+
 ## Fuentes
 
 - Conrad Hackett y colaboradores. [How the Global Religious Landscape Changed From 2010 to 2020](https://www.pewresearch.org/religion/2025/06/09/how-the-global-religious-landscape-changed-from-2010-to-2020/). Pew Research Center, 2025.
@@ -2890,3 +2897,6 @@ El pueblo oromo incluye comunidades musulmanas, cristianas y practicantes de la 
 834. [Oromo’s religious conversion in Ethiopia: Historical perspective](https://dergipark.org.tr/en/pub/antropolojidergisi/article/798859).
 835. [Pilgrimages and Syncretism: Religious Transformation Among the Arsi Oromo of Ethiopia](https://epub.uni-bayreuth.de/id/eprint/2059/).
 836. [Religion and politics in post-1991 Ethiopia: making sense of Bryan S. Turner’s Managing Religions](https://www.tandfonline.com/doi/full/10.1080/09637494.2017.1348016).
+837. [eHRAF, Igbo: Summary](https://ehrafworldcultures.yale.edu/cultures/ff26/summary).
+838. [Encyclopedia of Religion, Igbo Religion](https://www.encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/igbo-religion).
+839. [Conflicts Between African Traditional Religion and Christianity in Eastern Nigeria: The Igbo Example](https://journals.sagepub.com/doi/10.1177/2158244017709322).

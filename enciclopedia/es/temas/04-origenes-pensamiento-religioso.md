@@ -1,9 +1,12 @@
 ---
 estado: completo
 fase: E01
-palabras: 8676
+palabras: 8744
 ficha_resumen: {"Objeto": "Evidencias arqueológicas anteriores a los testimonios escritos", "Casos": "África meridional, Asia occidental, meridional, oriental y sudoriental; Europa", "Método": "Contexto, datación e interpretación"}
 fuentes:
+  - "https://pmc.ncbi.nlm.nih.gov/articles/PMC9640786/"
+  - "https://link.springer.com/article/10.1007/s10437-022-09505-6"
+  - "https://smarthistory.org/igbo-ukwu/"
   - "https://www.cambridge.org/core/books/abs/oromo-and-the-christian-kingdom-of-ethiopia/abba-bahreys-zenahu-le-galla-and-its-impact-on-emperor-zadengels-war-against-the-oromo-16031604/D762D16C5E3A11A4CE144C4E947A6673"
   - "https://www.cambridge.org/core/books/abs/oromo-and-the-christian-kingdom-of-ethiopia/early-interactions-among-the-oromo-christian-and-muslim-peoples-traditions-and-institutions/6166C68D71E89E649ACCC0BFE5128E77"
   - "https://www.cambridge.org/core/books/abs/oromo-and-the-christian-kingdom-of-ethiopia/homelands-of-the-pastoral-oromo-before-1500/4B675039C4216B3C53A2FAC298B06AA9"
@@ -589,6 +592,10 @@ Las técnicas arqueobotánicas han identificado cultivos relacionados con la exp
 
 La investigación de Mohammed Hassen cuestiona la idea de que los oromo llegaron de forma súbita al reino cristiano etíope en el siglo XVI, examinando documentación anterior y procesos de interacción con otras comunidades. Las descripciones de cronistas externos tienen que leerse en su propio marco de conflicto. El parentesco lingüístico de nombres de la divinidad celeste no establece una fecha de origen demostrada de [[waaqeffanna|Waaqeffannaa]]. El atlas conserva su cronología convencional como referencia comparativa, sin presentarla como una fundación identificada. [212, 213, 214, 215]
 
+## E58.6 · Igbo-Ukwu y la atribución de significado ritual
+
+Los depósitos de Igbo-Ukwu, analizados en [[igbo|Odinani]], conservan evidencia de objetos ceremoniales, enterramiento de prestigio y acopio de materiales. Su cronología y sus asociaciones permiten investigar la religión material en el primer milenio de nuestra era, pero no determinan por sí solas el nombre de la potestad representada ni identifican con certeza el cargo histórico del individuo principal de Igbo Richard. Las analogías con Nri son hipótesis, no una prueba de fundación fechada. [216, 217, 218]
+
 ## Fuentes
 
 1. Smithsonian Institution, Human Origins Program. [Burial](https://humanorigins.si.edu/evidence/behavior/burial).
@@ -845,3 +852,6 @@ La investigación de Mohammed Hassen cuestiona la idea de que los oromo llegaron
 213. [Hassen, The Homelands of the Pastoral Oromo before 1500](https://www.cambridge.org/core/books/abs/oromo-and-the-christian-kingdom-of-ethiopia/homelands-of-the-pastoral-oromo-before-1500/4B675039C4216B3C53A2FAC298B06AA9).
 214. [Hassen, Early Interactions among the Oromo, Christian and Muslim Peoples](https://www.cambridge.org/core/books/abs/oromo-and-the-christian-kingdom-of-ethiopia/early-interactions-among-the-oromo-christian-and-muslim-peoples-traditions-and-institutions/6166C68D71E89E649ACCC0BFE5128E77).
 215. [Hassen, Abba Bahrey’s Zenahu le Galla and its Impact on Emperor Za-Dengel’s War against the Oromo](https://www.cambridge.org/core/books/abs/oromo-and-the-christian-kingdom-of-ethiopia/abba-bahreys-zenahu-le-galla-and-its-impact-on-emperor-zadengels-war-against-the-oromo-16031604/D762D16C5E3A11A4CE144C4E947A6673).
+216. [Smarthistory, Igbo-Ukwu](https://smarthistory.org/igbo-ukwu/).
+217. [A Contextual Reintegration of Shaw’s 1959–1964 Igbo-Ukwu Excavation Sites and Their Material Culture, African Archaeological Review (2022)](https://link.springer.com/article/10.1007/s10437-022-09505-6).
+218. [Igbo-Ukwu at 50: A Symposium on Recent Archaeological Research and Analysis](https://pmc.ncbi.nlm.nih.gov/articles/PMC9640786/).

@@ -1,8 +1,10 @@
 ---
 estado: borrador
 fase: E01
-palabras: 15132
+palabras: 15201
 fuentes:
+  - "https://igboorganizationny.org/masquerade/"
+  - "https://hrcak.srce.hr/en/file/320912"
   - "https://www.africabib.org/rec.php?DB=p&RID=158357469"
   - "https://iris.unipa.it/handle/10447/323703"
   - "https://ich.unesco.org/es/RL/el-gada-sistema-sociopolitico-democratico-autoctono-del-pueblo-oromo-01164"
@@ -1903,6 +1905,10 @@ Famadihana, fitampoha y fanompoambe designan acontecimientos que no poseen un ca
 
 La sucesión de responsabilidades gadaa en ciclos de ocho años no es el mismo fenómeno que el cómputo lunar y estelar de los expertos borana o las celebraciones estacionales de Irreecha. El calendario borana, estudiado mediante observaciones con especialistas, utiliza ciclos propios de nombres de días y meses. Los festivales de petición y gratitud, por su parte, se relacionan con el cambio de estaciones y contextos regionales. No es adecuado convertir una fecha de la celebración pública de Bishoftu en un calendario único de todas las comunidades oromo. [759, 760, 761, 762]
 
+## E58.6 · Iri Ji e Iwa Ji en el país igbo
+
+La celebración del ñame nuevo en [[igbo|comunidades igbo]] se relaciona con la cosecha, el reconocimiento del trabajo y la pertenencia comunitaria. En Igbo-Ukwu se documentan organizaciones contemporáneas que participan en la preparación de Iwa Ji. Las fechas se deciden según la comunidad y el año: no se asigna un único día gregoriano a toda la tradición ni se confunde el ciclo de cuatro días de mercado con la semana civil. [763, 764]
+
 ## Fuentes
 
 - U.S. Naval Observatory. [Introduction to Calendars](https://aa.usno.navy.mil/faq/calendars).
@@ -2772,3 +2778,5 @@ La sucesión de responsabilidades gadaa en ciclos de ocho años no es el mismo f
 760. [Samuel Leykun, Irreecha Ceremony among Shoa Oromo](https://aujssd.ethernet.edu.et/index.php/jssd/article/view/28).
 761. [On the Borana Calendrical System: A Preliminary Field Report](https://iris.unipa.it/handle/10447/323703).
 762. [The reckoning of time by the Borana Hayyantu](https://www.africabib.org/rec.php?DB=p&RID=158357469).
+763. [Estudio filosófico y etnográfico de Iwa Ji en Igbo-Ukwu, Synthesis Philosophica](https://hrcak.srce.hr/en/file/320912).
+764. [Igbo Organization New York, Masquerade](https://igboorganizationny.org/masquerade/).

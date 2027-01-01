@@ -1,8 +1,11 @@
 ---
 estado: borrador
 fase: E01
-palabras: 16484
+palabras: 16536
 fuentes:
+  - "https://ehrafworldcultures.yale.edu/cultures/ff26/documents/037"
+  - "https://www.encyclopedia.com/social-sciences-and-law/anthropology-and-archaeology/people/igbo"
+  - "https://www.encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/igbo-religion"
   - "https://www.diva-portal.org/smash/get/diva2%3A277262/FULLTEXT01.pdf"
   - "https://www.ajol.info/index.php/ft/article/view/240432"
   - "https://academic.oup.com/afraf/article-abstract/74/297/500/32514"
@@ -2094,6 +2097,10 @@ En Madagascar, la escritura sorabe de lengua malgache mediante caracteres de ori
 
 Los textos de Bartels, Legesse y pensadores posteriores documentan interpretaciones reunidas de distintas comunidades, no un canon único revelado. La tradición de Waaqeffannaa comprende bendiciones, oraciones, genealogías, decisiones colectivas y relatos vinculados a lugares. Los escritos contemporáneos sobre ayyaana, uumaa y safuu ayudan a poner en diálogo esas categorías con la filosofía, sin sustituir el contexto de la transmisión oral. Una fuente académica sobre los oromo occidentales no debe confundirse con un libro sagrado leído por toda la población. [920, 921, 922, 923]
 
+## E58.6 · Transmisión religiosa igbo
+
+[[igbo|Odinani]] carece de un único canon escrito de autoridad universal. La tradición narrada en igbo incluye relatos sobre la tierra, el destino personal (chi) y las relaciones ancestrales, con variantes locales; se aprende también por participación en celebraciones y consultas. Son fuentes diferentes los registros etnográficos, los relatos orales registrados y su posterior reelaboración literaria o cristiana. [924, 925, 926]
+
 ## Fuentes
 
 - UNESCO. [Tradition of Vedic chanting](https://ich.unesco.org/en/RL/vedic-chanting-00062).
@@ -3144,3 +3151,6 @@ Los textos de Bartels, Legesse y pensadores posteriores documentan interpretacio
 921. [Asmerom Legesse, Gada: Three Approaches to the Study of African Society, reseña en African Affairs](https://academic.oup.com/afraf/article-abstract/74/297/500/32514).
 922. [The Oromo Doctrine of God, Filosofia Theoretica 11(4)](https://www.ajol.info/index.php/ft/article/view/240432).
 923. [Being and Becoming Oromo: Historical and Anthropological Enquiries](https://www.diva-portal.org/smash/get/diva2%3A277262/FULLTEXT01.pdf).
+924. [Encyclopedia of Religion, Igbo Religion](https://www.encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/igbo-religion).
+925. [Encyclopedia of World Cultures, Igbo](https://www.encyclopedia.com/social-sciences-and-law/anthropology-and-archaeology/people/igbo).
+926. [The World of the Ogbanje (registro eHRAF)](https://ehrafworldcultures.yale.edu/cultures/ff26/documents/037).

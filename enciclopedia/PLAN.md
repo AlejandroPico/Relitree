@@ -1285,6 +1285,8 @@ Las primeras entregas cubren los movimientos judíos modernos. Los Saduceos se s
 
 ## Fase E58 · África · tradiciones (2/3)
 
+**Entrega 58.6.** Relitree 1.8.206. E58.6: Odinani (religión igbo), 12121 palabras de cuerpo, 14 fotografías documentales distintas con atribución y licencia, ningún esquema nuevo y 42 referencias numeradas. Comprende Igbo-Ukwu, Nri, Ala, Chukwu, chi, alusi, ikenga, consulta, mbari, mmanwu, títulos, Iri Ji, Arochukwu, cristianización, discriminación osu y diásporas. Se distingue la fecha convencional del atlas de un origen comprobado y no se inventa una cifra de fieles. Actualización acumulativa de E01 (03–10), resumen, alias y semilla. E58: 6/12. Siguiente: Religión akan (E58.7, akan).
+
 **Entrega 58.5.** Relitree 1.8.205. E58.5: Waaqeffanna, 10628 palabras de cuerpo, 12 fotografías documentales distintas acreditadas y verificadas, ningún esquema nuevo y 45 referencias numeradas. Comprende historia oromo, Waaqa, ayyaana, uumaa, safuu, gadaa, qaalluu, Irreecha, astronomía borana, siiqqee y Ateetee, pluralismo y revitalización; distingue la tradición religiosa del sistema sociopolítico y los usos culturales compartidos. No se inventan fundador, censo ni calendario universal. Actualización acumulativa de E01 (03–10), resumen, alias y semilla. E58: 5/12. Siguiente: Odinani (religión igbo) (E58.6, igbo).
 
 **Entrega 58.4.** Relitree 1.8.204. E58.4: Religión tradicional malgache, 12079 palabras de cuerpo, 13 fotografías documentales distintas acreditadas y verificadas (12 fotografías de lugares, personas, rituales y patrimonio, más una reproducción fotográfica identificada de un retrato histórico), ningún esquema nuevo y 47 referencias numeradas. Comprende poblamiento y conexiones austronesias y africanas, razana, Zanahary, Andriamanitra, hasina, fady, sepulturas y famadihana, aloalo mahafaly, ganado, reliquias reales sakalava, fitampoha y fanompoambe, tromba, sorabe, sikidy, vintana, Ambohimanga, cristianización, colonialismo y convivencia. Se distingue cada tradición regional y la fecha convencional del atlas de un origen demostrado; no se inventan fundador, credo, calendario o censo. Actualización acumulativa de E01 (03–10), resumen, alias y semilla. E58: 4/12. Siguiente: Waaqeffanna (E58.5, waaqeffanna).
@@ -1300,7 +1302,7 @@ Las primeras entregas cubren los movimientos judíos modernos. Los Saduceos se s
 - [x] [Alquimia](es/religiones/alquimia.md) — 10448 palabras de cuerpo, 14 fotografías documentales y 51 fuentes.
 - [x] [Religión tradicional malgache](es/religiones/malgache.md) — 12079 palabras de cuerpo, 13 fotografías documentales y 47 fuentes.
 - [x] [Waaqeffanna](es/religiones/waaqeffanna.md) — 10628 palabras de cuerpo, 12 fotografías documentales y 45 fuentes.
-- Odinani (religión igbo) (`igbo`)
+- [x] [Odinani (religión igbo)](es/religiones/igbo.md) — 12121 palabras de cuerpo, 14 fotografías documentales y 42 fuentes.
 - Religión akan (`akan`)
 - Bori (`bori`)
 - Religión dinka (`dinka`)

@@ -1,8 +1,12 @@
 ---
 estado: borrador
 fase: E01
-palabras: 15845
+palabras: 15903
 fuentes:
+  - "https://iupress.org/9780253303974/mbari/"
+  - "https://www.metmuseum.org/art/collection/search/311085"
+  - "https://www.metmuseum.org/art/collection/search/314046"
+  - "https://artmuseum.princeton.edu/art/collections/objects/60129"
   - "https://www.tandfonline.com/doi/full/10.1080/09637494.2017.1348016"
   - "https://www.sciencedirect.com/science/article/pii/S2590291123001493"
   - "https://aujssd.ethernet.edu.et/index.php/jssd/article/view/28"
@@ -2006,6 +2010,10 @@ Las tumbas reales de Ambohimanga y las esculturas funerarias aloalo de tradició
 
 Las acciones de gracias de Irreecha incorporan en determinadas celebraciones hierba verde, flores o contacto con el agua en paisajes venerados. Su significado se comprende por las relaciones con Waaqa, la experiencia estacional y la pertenencia comunitaria. Los bienes de uso cotidiano, las prendas y los bastones relacionados con instituciones específicas no constituyen una iconografía universal de seres divinos. Es fundamental distinguir emblemas actuales del gadaa, símbolos de organizaciones contemporáneas y las manifestaciones rituales documentadas a escala local. [860, 861, 862, 863]
 
+## E58.6 · Ikenga, ọfọ y mbari
+
+En [[igbo|Odinani]] los ikenga personales o comunitarios expresan capacidades, logros y autoridad en contextos diferenciados. El ọfọ puede materializar responsabilidades legítimas, y las casas mbari de Owerri incorporan figuras de tierra modelada en un entorno dedicado a Ala u otras potestades. Las máscaras agbogho mmuo son propias de repertorios igbo concretos y no deben confundirse con todos los géneros de mmanwu. [864, 865, 866, 867]
+
 ## Fuentes
 
 - The Metropolitan Museum of Art. [The Art of South and Southeast Asia: A Resource for Educators](https://resources.metmuseum.org/resources/metpublications/pdf/The_Art_of_South_and_Southeast_Asia_A_Resource_for_Educators.pdf). Apartados de iconografía budista.
@@ -2993,3 +3001,7 @@ Las acciones de gracias de Irreecha incorporan en determinadas celebraciones hie
 861. [Samuel Leykun, Irreecha Ceremony among Shoa Oromo](https://aujssd.ethernet.edu.et/index.php/jssd/article/view/28).
 862. [Exploring natural resource conservation mechanisms in Oromo orature: Ecopoetic study of selected Maccaa Oromo agricultural rites](https://www.sciencedirect.com/science/article/pii/S2590291123001493).
 863. [Religion and politics in post-1991 Ethiopia: making sense of Bryan S. Turner’s Managing Religions](https://www.tandfonline.com/doi/full/10.1080/09637494.2017.1348016).
+864. [Princeton University Art Museum, Figure (ikenga)](https://artmuseum.princeton.edu/art/collections/objects/60129).
+865. [Metropolitan Museum, Shrine Figure (Ikenga)](https://www.metmuseum.org/art/collection/search/314046).
+866. [Metropolitan Museum, Agbogho mmuo (maiden spirit) face mask](https://www.metmuseum.org/art/collection/search/311085).
+867. [Herbert M. Cole, Mbari: Art and Life among the Owerri Igbo](https://iupress.org/9780253303974/mbari/).

@@ -1,9 +1,12 @@
 ---
 estado: completo
 fase: E01
-palabras: 7129
+palabras: 7189
 ficha_resumen: {"Objeto": "Historia y usos de la categoría de religión", "Enfoques": "Definiciones sustantivas, funcionales e históricas", "Lectura de datos": "Afiliación, práctica y creencias"}
 fuentes:
+  - "https://journals.sagepub.com/doi/10.1177/2158244017709322"
+  - "https://www.encyclopedia.com/social-sciences-and-law/anthropology-and-archaeology/people/igbo"
+  - "https://ehrafworldcultures.yale.edu/cultures/ff26/summary"
   - "https://www.tandfonline.com/doi/full/10.1080/00020184.2025.2601355"
   - "https://www.ajol.info/index.php/ft/article/view/240432"
   - "https://ejol.aau.edu.et/index.php/EJOSSAH/article/view/6195"
@@ -367,6 +370,10 @@ La categoría [[malgache|religión tradicional malgache]] abarca instituciones d
 
 La [[waaqeffanna|Waaqeffannaa]] oromo afirma la centralidad de Waaqa como potencia creadora. Sus vínculos con safuu, las bendiciones y determinados especialistas permiten examinar cómo una religión se manifiesta en actos de convivencia y en acontecimientos de la naturaleza. El sistema gadaa, reconocido por UNESCO, constituye una organización sociopolítica de responsabilidades generacionales y deliberación; su participación contemporánea no prueba una afiliación religiosa exclusiva. Distinguir ambas instituciones evita confundir la pertenencia étnica, el gobierno tradicional y la práctica religiosa. [68, 69, 70, 71]
 
+## E58.6 · Odinani: tradición, afiliación y costumbre
+
+En [[igbo|Odinani (religión igbo)]] se distinguen la identificación religiosa de las personas y las formas de pertenencia cultural. La tierra Ala, las responsabilidades familiares y las consultas de especialistas tienen significados locales. Una fiesta del ñame o una mascarada contemporánea no permiten por sí mismas determinar la afiliación religiosa de todos sus participantes. Los términos indígenas no siempre coinciden con la categoría moderna de confesión. [72, 73, 74]
+
 ## Fuentes
 
 1. Kevin Schilbrack. [The Concept of Religion](https://plato.stanford.edu/entries/concept-religion/). Stanford Encyclopedia of Philosophy.
@@ -442,3 +449,6 @@ La [[waaqeffanna|Waaqeffannaa]] oromo afirma la centralidad de Waaqa como potenc
 69. [Religious Beliefs among the Oromo: Waaqeffannaa, Christianity and Islam in the Context of Ethnic Identity, Citizenship and Integration](https://ejol.aau.edu.et/index.php/EJOSSAH/article/view/6195).
 70. [The Oromo Doctrine of God, Filosofia Theoretica 11(4)](https://www.ajol.info/index.php/ft/article/view/240432).
 71. [Namummaa: The Indigenous Oromo Relational Philosophy of Conflict Resolution in Ethiopia](https://www.tandfonline.com/doi/full/10.1080/00020184.2025.2601355).
+72. [eHRAF, Igbo: Summary](https://ehrafworldcultures.yale.edu/cultures/ff26/summary).
+73. [Encyclopedia of World Cultures, Igbo](https://www.encyclopedia.com/social-sciences-and-law/anthropology-and-archaeology/people/igbo).
+74. [Conflicts Between African Traditional Religion and Christianity in Eastern Nigeria: The Igbo Example](https://journals.sagepub.com/doi/10.1177/2158244017709322).

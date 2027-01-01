@@ -1,8 +1,13 @@
 ---
 estado: borrador
 fase: E01
-palabras: 15698
+palabras: 15767
 fuentes:
+  - "https://ehrafworldcultures.yale.edu/cultures/ff26/documents/037"
+  - "https://iupress.org/9780253303974/mbari/"
+  - "https://glam.web.ox.ac.uk/outinoxford-prm-maiden-mask"
+  - "https://artmuseum.princeton.edu/art/collections/objects/60129"
+  - "https://www.encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/igbo-religion"
   - "https://www.cardeth.org/wp-content/uploads/2021/03/Gadaa-System-and-Womens-Rights.pdf"
   - "https://hub.institute.min-on.org/publications/singing-as-justice-ateetee-an-arsi-oromo-womens-sung-dispute-resolution-ritual-in-ethiopia"
   - "https://aujssd.ethernet.edu.et/index.php/jssd/article/view/28"
@@ -2326,6 +2331,10 @@ Razana designa antepasados y muertos en contextos de memoria familiar; fady comp
 
 Waaqa es la referencia divina creadora; ayyaana aparece en contextos de mediación o manifestación y uumaa designa lo creado. Safuu remite al orden moral y namummaa a la condición humana en relación. Qaalluu identifica autoridades rituales, mientras Abbaa Gadaa designa un cargo del sistema sociopolítico. Irreecha es una forma de acción de gracias estacional; siiqqee y Ateetee poseen especial relevancia para estudiar las instituciones y prácticas femeninas. Las traducciones dependen de región, género textual y contexto. [1027, 1028, 1029, 1030, 1031]
 
+## E58.6 · Vocabulario igbo
+
+**Chi:** principio personal de interpretación variable, asociado con destino e individualidad; **Ala/Ani/Ana:** tierra y potestad moral en variantes locales; **ikenga:** figura personal o colectiva relacionada con logro y acción; **mbari:** casa ritual y conjunto escultórico del área de Owerri; **mmanwu:** figura o actuación enmascarada; **Ọfọ:** bastón y expresión de autoridad legítima en contextos concretos; **ọgbanje:** categoría religiosa y narrativa relacionada con retornos y pérdidas infantiles, no diagnóstico sanitario. Véase [[igbo|Odinani]]. [1032, 1033, 1034, 1035, 1036]
+
 ## Fuentes
 
 - Relitree. [Guía para agentes y colaboradores](https://github.com/AlejandroPico/Relitree/blob/main/agentes.md).
@@ -3494,3 +3503,8 @@ Waaqa es la referencia divina creadora; ayyaana aparece en contextos de mediaci�
 1029. [Samuel Leykun, Irreecha Ceremony among Shoa Oromo](https://aujssd.ethernet.edu.et/index.php/jssd/article/view/28).
 1030. [Lejla Qashu, Singing as Justice: Ateetee, an Arsi Oromo Women's Sung Dispute Resolution Ritual in Ethiopia (2019)](https://hub.institute.min-on.org/publications/singing-as-justice-ateetee-an-arsi-oromo-womens-sung-dispute-resolution-ritual-in-ethiopia).
 1031. [Gadaa System and Women's Rights](https://www.cardeth.org/wp-content/uploads/2021/03/Gadaa-System-and-Womens-Rights.pdf).
+1032. [Encyclopedia of Religion, Igbo Religion](https://www.encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/igbo-religion).
+1033. [Princeton University Art Museum, Figure (ikenga)](https://artmuseum.princeton.edu/art/collections/objects/60129).
+1034. [University of Oxford, Painted wooden maiden mask](https://glam.web.ox.ac.uk/outinoxford-prm-maiden-mask).
+1035. [Herbert M. Cole, Mbari: Art and Life among the Owerri Igbo](https://iupress.org/9780253303974/mbari/).
+1036. [The World of the Ogbanje (registro eHRAF)](https://ehrafworldcultures.yale.edu/cultures/ff26/documents/037).

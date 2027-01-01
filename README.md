@@ -1,6 +1,8 @@
 # Relitree
 
-**Versión 1.8.205**
+**Versión 1.8.206**
+
+Relitree 1.8.206. E58.6: Odinani (religión igbo), 12121 palabras de cuerpo, 14 fotografías documentales distintas con atribución y licencia, ningún esquema nuevo y 42 referencias numeradas. Comprende Igbo-Ukwu, Nri, Ala, Chukwu, chi, alusi, ikenga, consulta, mbari, mmanwu, títulos, Iri Ji, Arochukwu, cristianización, discriminación osu y diásporas. Se distingue la fecha convencional del atlas de un origen comprobado y no se inventa una cifra de fieles. Actualización acumulativa de E01 (03–10), resumen, alias y semilla. E58: 6/12. Siguiente: Religión akan (E58.7, akan).
 
 Relitree 1.8.205. E58.5: Waaqeffanna, 10628 palabras de cuerpo, 12 fotografías documentales distintas acreditadas y verificadas, ningún esquema nuevo y 45 referencias numeradas. Comprende historia oromo, Waaqa, ayyaana, uumaa, safuu, gadaa, qaalluu, Irreecha, astronomía borana, siiqqee y Ateetee, pluralismo y revitalización; distingue la tradición religiosa del sistema sociopolítico y los usos culturales compartidos. No se inventan fundador, censo ni calendario universal. Actualización acumulativa de E01 (03–10), resumen, alias y semilla. E58: 5/12. Siguiente: Odinani (religión igbo) (E58.6, igbo).
 

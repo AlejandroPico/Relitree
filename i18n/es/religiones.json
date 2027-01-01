@@ -636,8 +636,8 @@
  },
  "igbo": {
   "nombre": "Odinani (religión igbo)",
-  "alias": [],
-  "resumen": "Religión del pueblo igbo: el dios Chukwu, la diosa de la tierra Ala y el espíritu personal o chi."
+  "alias": ["Odinani","Ọdịnanị","Ọdịnala","Omenala igbo","Religión tradicional igbo"],
+  "resumen": "Tradiciones indígenas de comunidades igbo del sudeste de Nigeria: Ala, Chukwu, chi, alusi, autoridades rituales y memoria ancestral. Igbo-Ukwu documenta un importante horizonte arqueológico; el año 900 del atlas es convencional, no una fundación. Variantes locales, cristianización y revitalización."
  },
  "iglesia-oriente": {
   "nombre": "Iglesia del Oriente",
