@@ -1,8 +1,12 @@
 ---
 estado: borrador
 fase: E01
-palabras: 16364
+palabras: 16414
 fuentes:
+  - "https://www.vanderbiltuniversitypress.com/9780826519085/vodun-in-coastal-benin/"
+  - "https://ehrafworldcultures.yale.edu/cultures/fa18/documents/001"
+  - "https://www.cambridge.org/core/books/ouidah/5FA208F6B2D8FF761B269C9A9B2E8500"
+  - "https://www.si.edu/object/siris_sil_472643"
   - "https://www.cambridge.org/core/journals/journal-of-african-history/article/abs/no-kings-no-lords-no-slaves-ethnicity-and-religion-among-the-sereersafen-of-western-bawol-17001914/94F6A342ECA4CD228B80B83844DBA96B"
   - "https://library.africamuseum.be/cgi-bin/koha/opac-ISBDdetail.pl?biblionumber=350197"
   - "https://ucp-press-web10.uchicago.edu/ucp/books/book/chicago/R/bo28179001.html"
@@ -2276,6 +2280,10 @@ La monografía de Lienhardt (1961) sobre la [[dinka|religión dinka]] analiza la
 
 Gravrand publicó Cosaan (1983) y Pangool (1990); Dione estudió el ndut en 1979. Para la historia de la [[serer|religión serer]], Searing analiza a los Safèn y Richard estudia paisajes rurales de Siin; son investigaciones con escalas, evidencias y problemas distintos. [1100, 1101, 1102, 1103, 1104]
 
+## E58.11 · Herskovits, Blier, Rush y Law
+
+La historiografía del [[vodun|vodún]] incluye el estudio de instituciones de Dahomey por Herskovits, la historia material y del poder de Blier (1995), la investigación de Rush sobre los intercambios contemporáneos del litoral y la historia atlántica de Ouidah de Law (2004). Sus tipos de evidencia y periodos no deben confundirse. [1105, 1106, 1107, 1108]
+
 ## Fuentes
 
 - Talal Asad. [Genealogies of Religion](https://www.press.jhu.edu/books/title/1644/genealogies-religion). Johns Hopkins University Press, 1993.
@@ -3522,3 +3530,7 @@ Gravrand publicó Cosaan (1983) y Pangool (1990); Dione estudió el ndut en 1979
 1102. [François Richard, Reluctant Landscapes: Historical Anthropologies of Political Experience in Siin, Senegal, University of Chicago Press](https://ucp-press-web10.uchicago.edu/ucp/books/book/chicago/R/bo28179001.html).
 1103. [Salif Dione, L'appel du ndut ou l'initiation des garçons seereer, AfricaMuseum, ficha bibliográfica](https://library.africamuseum.be/cgi-bin/koha/opac-ISBDdetail.pl?biblionumber=350197).
 1104. [James F. Searing, ‘No Kings, No Lords, No Slaves’: Ethnicity and Religion among the Sereer-Safèn of Western Bawol, 1700–1914 (2003)](https://www.cambridge.org/core/journals/journal-of-african-history/article/abs/no-kings-no-lords-no-slaves-ethnicity-and-religion-among-the-sereersafen-of-western-bawol-17001914/94F6A342ECA4CD228B80B83844DBA96B).
+1105. [Suzanne Preston Blier, African Vodun: Art, Psychology, and Power (1995), ficha Smithsonian](https://www.si.edu/object/siris_sil_472643).
+1106. [Robin Law, Ouidah: The Social History of a West African Slaving Port, 1727–1892 (2004), Cambridge Core](https://www.cambridge.org/core/books/ouidah/5FA208F6B2D8FF761B269C9A9B2E8500).
+1107. [Melville J. Herskovits, Dahomey, an Ancient West African Kingdom, vol. 1, eHRAF](https://ehrafworldcultures.yale.edu/cultures/fa18/documents/001).
+1108. [Dana Rush, Vodun in Coastal Benin: Unfinished, Open-Ended, Global, Vanderbilt University Press](https://www.vanderbiltuniversitypress.com/9780826519085/vodun-in-coastal-benin/).

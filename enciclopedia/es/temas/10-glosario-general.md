@@ -1,8 +1,13 @@
 ---
 estado: borrador
 fase: E01
-palabras: 15965
+palabras: 16006
 fuentes:
+  - "https://www.si.edu/object/introduction-fa-divination-benin%3Aposts_3cef92c37c7aec496ccb3839e6efceb6"
+  - "https://emuseum.cornell.edu/objects/32501/janiform-standing-figure-bocio"
+  - "https://www.metmuseum.org/art/collection/search/312299"
+  - "https://sk.sagepub.com/ency/edvol/embed/africanreligion/chpt/mawulisa"
+  - "https://ehrafworldcultures.yale.edu/cultures/fa18/summary"
   - "https://library.africamuseum.be/cgi-bin/koha/opac-ISBDdetail.pl?biblionumber=350197"
   - "https://horizon.documentation.ird.fr/exl-doc/pleins_textes/pleins_textes_5/pt5/travaux_d/03147.pdf"
   - "https://collections.si.edu/search/detail/edanmdm%3Asiris_sil_431811"
@@ -2368,6 +2373,10 @@ Iskoki: plural de iska aplicado a entidades espirituales en contextos hausa; mag
 
 **Roog:** divinidad superior de la [[serer|tradición serer]]. **Pangool:** potencias espirituales, frecuentemente antepasados sacralizados, vinculadas a personas y lugares. **Saltigue:** especialista de adivinación e intercesión. **Xooy:** consulta pública anterior a las lluvias. **Ndut:** institución de iniciación y transmisión educativa, con formas locales. [1051, 1052, 996, 1053]
 
+## E58.11 · Vodún, bokonon, asen y bocio
+
+**Vodún:** potencia divina y denominación amplia de tradiciones gbe. **Bokonon:** especialista fon de Fa; **asen:** altar memorial, particularmente documentado entre fon; **bocio:** objeto de poder de usos diferenciados. **Mawu-Lisa:** concepción de alcance cosmológico en ámbitos dahomeanos. Véase [[vodun|Vodún de África occidental]]. [1054, 1055, 1056, 1057, 1058]
+
 ## Fuentes
 
 - Relitree. [Guía para agentes y colaboradores](https://github.com/AlejandroPico/Relitree/blob/main/agentes.md).
@@ -3558,3 +3567,8 @@ Iskoki: plural de iska aplicado a entidades espirituales en contextos hausa; mag
 1051. [Henry Gravrand, Pangool : le génie religieux sereer (1990), Smithsonian Institution](https://collections.si.edu/search/detail/edanmdm%3Asiris_sil_431811).
 1052. [B. Delpech, Fait villageois et société serer, IRD](https://horizon.documentation.ird.fr/exl-doc/pleins_textes/pleins_textes_5/pt5/travaux_d/03147.pdf).
 1053. [Salif Dione, L'appel du ndut ou l'initiation des garçons seereer, AfricaMuseum, ficha bibliográfica](https://library.africamuseum.be/cgi-bin/koha/opac-ISBDdetail.pl?biblionumber=350197).
+1054. [eHRAF World Cultures, Fon, síntesis cultural y religión](https://ehrafworldcultures.yale.edu/cultures/fa18/summary).
+1055. [Encyclopedia of African Religion, Mawu-Lisa](https://sk.sagepub.com/ency/edvol/embed/africanreligion/chpt/mawulisa).
+1056. [Metropolitan Museum of Art, Asen (commemorative altar), Fon peoples](https://www.metmuseum.org/art/collection/search/312299).
+1057. [Cornell University, Janiform standing figure (Bocio)](https://emuseum.cornell.edu/objects/32501/janiform-standing-figure-bocio).
+1058. [Smithsonian Folklife, An Introduction to Fa Divination of Benin](https://www.si.edu/object/introduction-fa-divination-benin%3Aposts_3cef92c37c7aec496ccb3839e6efceb6).

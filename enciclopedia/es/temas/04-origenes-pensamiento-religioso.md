@@ -1,9 +1,12 @@
 ---
 estado: completo
 fase: E01
-palabras: 8935
+palabras: 8982
 ficha_resumen: {"Objeto": "Evidencias arqueológicas anteriores a los testimonios escritos", "Casos": "África meridional, Asia occidental, meridional, oriental y sudoriental; Europa", "Método": "Contexto, datación e interpretación"}
 fuentes:
+  - "https://www.metmuseum.org/art/collection/search/312299"
+  - "https://whc.unesco.org/en/list/323/"
+  - "https://www.cambridge.org/core/books/ouidah/5FA208F6B2D8FF761B269C9A9B2E8500"
   - "https://www.rdpc.uevora.pt/bitstream/10174/29726/1/Mestrado-Gestao_e_Valorizacao_do_Patrimonio_Historico_e_Cultural_TPTI_Erasmus_Mundus-Khady_Sarr.pdf"
   - "https://whc.unesco.org/en/list/1359/"
   - "https://web.prm.ox.ac.uk/southernsudan/details/2005.51.435/index.html"
@@ -623,6 +626,10 @@ Los santuarios y postes documentados de los [[dinka|dinka]] ilustran la importan
 
 La evidencia material del delta del Saloum y los círculos de Senegambia documenta ocupaciones humanas y enterramientos de larga duración. El culto contemporáneo de [[serer|pangool]] en algunos lugares de memoria no autoriza a atribuirles la misma religión desde su formación; deben diferenciarse arqueología, tradición oral y uso actual. [228, 229, 190]
 
+## E58.11 · Arqueología y memoria histórica de Dahomey
+
+Los palacios de Abomey permiten situar testimonios materiales de la organización real de Dahomey. Su cronología no fija por sí sola el origen de los [[vodun|cultos vodún]], que cuentan con historias locales anteriores, y los relatos de origen de objetos conmemorativos deben distinguirse de su datación material. [230, 231, 232]
+
 ## Fuentes
 
 1. Smithsonian Institution, Human Origins Program. [Burial](https://humanorigins.si.edu/evidence/behavior/burial).
@@ -893,3 +900,6 @@ La evidencia material del delta del Saloum y los círculos de Senegambia documen
 227. [Pitt Rivers Museum, Dinka shrine-post 2005.51.435](https://web.prm.ox.ac.uk/southernsudan/details/2005.51.435/index.html).
 228. [UNESCO, Delta del Saloum, Patrimonio Mundial](https://whc.unesco.org/en/list/1359/).
 229. [Khady Sarr, trabajo de máster sobre el patrimonio histórico y cultural de las islas del Saloum](https://www.rdpc.uevora.pt/bitstream/10174/29726/1/Mestrado-Gestao_e_Valorizacao_do_Patrimonio_Historico_e_Cultural_TPTI_Erasmus_Mundus-Khady_Sarr.pdf).
+230. [Robin Law, Ouidah: The Social History of a West African Slaving Port, 1727–1892 (2004), Cambridge Core](https://www.cambridge.org/core/books/ouidah/5FA208F6B2D8FF761B269C9A9B2E8500).
+231. [UNESCO, Royal Palaces of Abomey, Patrimonio Mundial](https://whc.unesco.org/en/list/323/).
+232. [Metropolitan Museum of Art, Asen (commemorative altar), Fon peoples](https://www.metmuseum.org/art/collection/search/312299).

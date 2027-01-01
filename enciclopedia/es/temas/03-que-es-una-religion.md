@@ -1,9 +1,12 @@
 ---
 estado: completo
 fase: E01
-palabras: 7375
+palabras: 7420
 ficha_resumen: {"Objeto": "Historia y usos de la categoría de religión", "Enfoques": "Definiciones sustantivas, funcionales e históricas", "Lectura de datos": "Afiliación, práctica y creencias"}
 fuentes:
+  - "https://www.vanderbiltuniversitypress.com/9780826519085/vodun-in-coastal-benin/"
+  - "https://ich.unesco.org/assistances/-02386"
+  - "https://ehrafworldcultures.yale.edu/cultures/fa18/summary"
   - "https://horizon.documentation.ird.fr/exl-doc/pleins_textes/pleins_textes_5/pt5/travaux_d/03147.pdf"
   - "https://mediatheque.ifs.sn/index.php?id=49399&lvl=notice_display"
   - "https://collections.si.edu/search/detail/edanmdm%3Asiris_sil_431811"
@@ -403,6 +406,10 @@ En la [[dinka|religión dinka]], la invocación a Nhialic y las relaciones con p
 
 La [[serer|religión serer]] reconoce a Roog como potencia suprema y diversas mediaciones de los pangool. Los lugares de memoria, especialistas y familias no forman una iglesia uniforme; la identificación cultural serer no define la afiliación individual. [85, 86, 87]
 
+## E58.11 · Vodún, redes de culto y diversas potencias
+
+El [[vodun|vodún de África occidental]] comprende potencias, establecimientos y redes de transmisión fon, aja y ewé, sin autoridad central de alcance universal. Mawu-Lisa y diversos vodún se articulan con memoria familiar, objetos y prácticas locales; no toda producción artística ni participación patrimonial constituye una confesión. [88, 89, 90]
+
 ## Fuentes
 
 1. Kevin Schilbrack. [The Concept of Religion](https://plato.stanford.edu/entries/concept-religion/). Stanford Encyclopedia of Philosophy.
@@ -494,3 +501,6 @@ La [[serer|religión serer]] reconoce a Roog como potencia suprema y diversas me
 85. [Henry Gravrand, Pangool : le génie religieux sereer (1990), Smithsonian Institution](https://collections.si.edu/search/detail/edanmdm%3Asiris_sil_431811).
 86. [Institut français du Sénégal, La civilisation sereer, catálogo y reseña](https://mediatheque.ifs.sn/index.php?id=49399&lvl=notice_display).
 87. [B. Delpech, Fait villageois et société serer, IRD](https://horizon.documentation.ird.fr/exl-doc/pleins_textes/pleins_textes_5/pt5/travaux_d/03147.pdf).
+88. [eHRAF World Cultures, Fon, síntesis cultural y religión](https://ehrafworldcultures.yale.edu/cultures/fa18/summary).
+89. [UNESCO, Vodun, beliefs, social practices and ways of living, expediente de asistencia preparatoria](https://ich.unesco.org/assistances/-02386).
+90. [Dana Rush, Vodun in Coastal Benin: Unfinished, Open-Ended, Global, Vanderbilt University Press](https://www.vanderbiltuniversitypress.com/9780826519085/vodun-in-coastal-benin/).

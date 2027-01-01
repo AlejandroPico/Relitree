@@ -1608,8 +1608,8 @@
  },
  "vodun": {
   "nombre": "Vodún de África occidental",
-  "alias": [],
-  "resumen": "Religión de los pueblos fon y ewé: los vodún son fuerzas de la naturaleza y de los linajes, honradas con posesión ritual."
+  "alias": ["Vodun","Vodoun","Vodu","Vodún fon","Vodún ewé","Vodún beninés"],
+  "resumen": "Tradiciones gbe del golfo de Guinea: Mawu-Lisa, vodún de linaje y naturaleza, especialistas, Fa, asen y bocio, santuarios, iniciación y posesión; historia atlántica diferenciada del Vodou haitiano."
  },
  "vudu": {
   "nombre": "Vudú haitiano",

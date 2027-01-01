@@ -1,8 +1,13 @@
 ---
 estado: borrador
 fase: E01
-palabras: 16087
+palabras: 16141
 fuentes:
+  - "https://collections.carlos.emory.edu/objects/22386/power-figure-bocio"
+  - "https://emuseum.cornell.edu/objects/32501/janiform-standing-figure-bocio"
+  - "https://www.si.edu/exhibitions/asen-iron-altars-ouidah-republic-benin-event-exhib-4329"
+  - "https://www.metmuseum.org/art/collection/search/312299"
+  - "https://africa.si.edu/collection/object/nmafa_2005-6-265"
   - "https://www.editionsmkf.com/presse/telechargement/MagazineLH-DKR-V2.pdf"
   - "https://horizon.documentation.ird.fr/exl-doc/pleins_textes/pleins_textes_5/pt5/travaux_d/03147.pdf"
   - "https://www.rdpc.uevora.pt/bitstream/10174/29726/1/Mestrado-Gestao_e_Valorizacao_do_Patrimonio_Historico_e_Cultural_TPTI_Erasmus_Mundus-Khady_Sarr.pdf"
@@ -2045,6 +2050,10 @@ Entre las comunidades [[dinka|dinka]] se documentan lanzas asociadas a autoridad
 
 En la [[serer|religión serer]], ciertos lugares, árboles y objetos pueden representar relaciones con pangool. No todo baobab, máscara o utensilio serer posee el mismo significado; el uso debe atribuirse según la ficha de procedencia y la práctica concreta. [880, 881, 882]
 
+## E58.11 · Asen, bocio y símbolos de Lisa
+
+Los [[vodun|asen]] fon son altares memoriales cuyo diseño puede remitir a una persona concreta; algunos incorporan elementos de contactos atlánticos. Bocio designa determinados objetos de poder, no necesariamente imágenes de una divinidad. Un altar del Smithsonian identifica el camaleón como símbolo de Lisa en esa pieza: no toda representación del animal tiene esa función. [883, 884, 885, 886, 887]
+
 ## Fuentes
 
 - The Metropolitan Museum of Art. [The Art of South and Southeast Asia: A Resource for Educators](https://resources.metmuseum.org/resources/metpublications/pdf/The_Art_of_South_and_Southeast_Asia_A_Resource_for_Educators.pdf). Apartados de iconografía budista.
@@ -3051,3 +3060,8 @@ En la [[serer|religión serer]], ciertos lugares, árboles y objetos pueden repr
 880. [Khady Sarr, trabajo de máster sobre el patrimonio histórico y cultural de las islas del Saloum](https://www.rdpc.uevora.pt/bitstream/10174/29726/1/Mestrado-Gestao_e_Valorizacao_do_Patrimonio_Historico_e_Cultural_TPTI_Erasmus_Mundus-Khady_Sarr.pdf).
 881. [B. Delpech, Fait villageois et société serer, IRD](https://horizon.documentation.ird.fr/exl-doc/pleins_textes/pleins_textes_5/pt5/travaux_d/03147.pdf).
 882. [Catálogo de exposición de patrimonio senegalés, sección Ndut y colecciones IFAN](https://www.editionsmkf.com/presse/telechargement/MagazineLH-DKR-V2.pdf).
+883. [Smithsonian, National Museum of African Art, altar asen, nmafa 2005-6-265](https://africa.si.edu/collection/object/nmafa_2005-6-265).
+884. [Metropolitan Museum of Art, Asen (commemorative altar), Fon peoples](https://www.metmuseum.org/art/collection/search/312299).
+885. [Smithsonian, Asen: Iron Altars from Ouidah, Republic of Benin](https://www.si.edu/exhibitions/asen-iron-altars-ouidah-republic-benin-event-exhib-4329).
+886. [Cornell University, Janiform standing figure (Bocio)](https://emuseum.cornell.edu/objects/32501/janiform-standing-figure-bocio).
+887. [Michael C. Carlos Museum, Power Figure, Bocio](https://collections.carlos.emory.edu/objects/22386/power-figure-bocio).

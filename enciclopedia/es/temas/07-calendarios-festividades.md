@@ -1,8 +1,12 @@
 ---
 estado: borrador
 fase: E01
-palabras: 15371
+palabras: 15427
 fuentes:
+  - "https://vodundays.bj/es/"
+  - "https://www.gouv.bj/article/3788/vodun-days-2027-semaine-celebration-transmission-rayonnement-patrimoine-vodun-ouidah/"
+  - "https://digitallibrary.un.org/nanna/record/605280/files/E_C.12_BEN_2-EN.pdf?registerDownload=1&version=1&withMetadata=0&withWatermark=0"
+  - "https://culture.gouv.bj/articles/actualite/grande-crmonie-vodun-des-vodun-days-0/actualites"
   - "https://www.vie-publique.sn/docs/387ede62-52ca-4288-9acc-1ba1334d87c8/situation-economique-et-sociale-fatick-2019-ansd.pdf"
   - "https://ich.unesco.org/en/Decisions/8.COM/8.25"
   - "https://riftvalley.net/publication/what-happened-wunlit-oral-history-1999-wunlit-peace-conference/"
@@ -1938,6 +1942,10 @@ En la [[dinka|religión dinka]], las estaciones de crecida y sequía influyen so
 
 El [[serer|xooy]] es una reunión de saltigues celebrada antes de la estación lluviosa, reconocida por UNESCO en 2013. Las fechas concretas dependen de la localidad y edición; no se presenta un día gregoriano fijo universal. [736, 776, 777]
 
+## E58.11 · 10 de enero en Benín y Vodun Days
+
+La Ley 97-031 de 20 de agosto de 1997 estableció el 10 de enero como celebración nacional de las religiones tradicionales en Benín. Los [[vodun|Vodun Days]] tuvieron su primera edición el 9–10 de enero de 2024; la edición 2027 está anunciada para el 2–9 de enero, no constituye una regla universal de los cultos. [778, 779, 780, 781]
+
 ## Fuentes
 
 - U.S. Naval Observatory. [Introduction to Calendars](https://aa.usno.navy.mil/faq/calendars).
@@ -2822,3 +2830,7 @@ El [[serer|xooy]] es una reunión de saltigues celebrada antes de la estación l
 775. [Rift Valley Institute, What Happened at Wunlit? An oral history of the 1999 Wunlit Peace Conference](https://riftvalley.net/publication/what-happened-wunlit-oral-history-1999-wunlit-peace-conference/).
 776. [UNESCO, decisión 8.COM 8.25, inscripción del Xooy](https://ich.unesco.org/en/Decisions/8.COM/8.25).
 777. [ANSD, Situation économique et sociale de la région de Fatick 2019, patrimonio cultural inmaterial](https://www.vie-publique.sn/docs/387ede62-52ca-4288-9acc-1ba1334d87c8/situation-economique-et-sociale-fatick-2019-ansd.pdf).
+778. [Ministerio de Cultura de Benín, Grande cérémonie Vodun des Vodun Days, 2024](https://culture.gouv.bj/articles/actualite/grande-crmonie-vodun-des-vodun-days-0/actualites).
+779. [Naciones Unidas, informe de Benín E/C.12/BEN/2, Ley 97-031 (20 de agosto de 1997)](https://digitallibrary.un.org/nanna/record/605280/files/E_C.12_BEN_2-EN.pdf?registerDownload=1&version=1&withMetadata=0&withWatermark=0).
+780. [Gobierno de Benín, anuncio de los Vodun Days 2027, diciembre 2026](https://www.gouv.bj/article/3788/vodun-days-2027-semaine-celebration-transmission-rayonnement-patrimoine-vodun-ouidah/).
+781. [Vodun Days, web oficial, edición anunciada del 2 al 9 de enero de 2027](https://vodundays.bj/es/).

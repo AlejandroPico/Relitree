@@ -1,8 +1,10 @@
 ---
 estado: borrador
 fase: E01
-palabras: 15769
+palabras: 15821
 fuentes:
+  - "https://documents1.worldbank.org/curated/en/099625112232112423/pdf/1CPRP1PFPEB1Benin0Version1Finale.pdf"
+  - "https://2017-2021.state.gov/reports/2018-report-on-international-religious-freedom/benin/"
   - "https://journals.aua.ke/ajhes/article/download/746/165"
   - "https://journals.sub.uni-hamburg.de/giga/afsp/article/view/1158/"
   - "https://www.tandfonline.com/doi/abs/10.1080/02589001.2018.1492095"
@@ -1986,6 +1988,10 @@ Las comunidades [[dinka|dinka]] viven principalmente en Sudán del Sur y en diá
 
 El origen [[serer|serer]] no determina la religión declarada. Los trabajos sobre expansión del islam, cristianismo y cementerios de Joal y Fadiouth identifican historias locales diferenciadas, sin ofrecer un censo representativo del culto tradicional. El patrimonio del xooy no es una medida de fieles. [848, 849, 850]
 
+## E58.11 · Vodún en el censo de Benín de 2013
+
+El censo de Benín de 2013 registró un 11,6 % de su población en la categoría de [[vodun|vodún]]. El denominador es la población de Benín en aquella fecha, no todos los pueblos gbe ni las diásporas. Afiliación censal, participación ritual y patrimonio cultural no son indicadores equivalentes; no se extrapola a 2027. [851, 852]
+
 ## Fuentes
 
 - Conrad Hackett y colaboradores. [How the Global Religious Landscape Changed From 2010 to 2020](https://www.pewresearch.org/religion/2025/06/09/how-the-global-religious-landscape-changed-from-2010-to-2020/). Pew Research Center, 2025.
@@ -2938,3 +2944,5 @@ El origen [[serer|serer]] no determina la religión declarada. Los trabajos sobr
 848. [Ato Kwamena Onoma, The Faith-Based Segregation of Interments: Insights from a Senegalese Commune, Journal of Contemporary African Studies (2018)](https://www.tandfonline.com/doi/abs/10.1080/02589001.2018.1492095).
 849. [Ato Kwamena Onoma, The Grave Preferences of Mourides in Senegal: Migration, Belonging, and Rootedness, Africa Spectrum](https://journals.sub.uni-hamburg.de/giga/afsp/article/view/1158/).
 850. [La dynamique du peuplement sereer : les Sereer du Sine](https://journals.aua.ke/ajhes/article/download/746/165).
+851. [Departamento de Estado de EE. UU., informe de libertad religiosa 2018, Benín (datos del censo 2013)](https://2017-2021.state.gov/reports/2018-report-on-international-religious-freedom/benin/).
+852. [Banco Mundial, documentación de Benín y cifras de afiliación religiosa del censo 2013](https://documents1.worldbank.org/curated/en/099625112232112423/pdf/1CPRP1PFPEB1Benin0Version1Finale.pdf).

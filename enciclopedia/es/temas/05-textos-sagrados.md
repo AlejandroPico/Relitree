@@ -1,8 +1,10 @@
 ---
 estado: borrador
 fase: E01
-palabras: 16730
+palabras: 16777
 fuentes:
+  - "https://ugspace.ug.edu.gh/items/943d3427-5d9c-4fd2-9af9-e90b7cc524a5"
+  - "https://www.si.edu/object/introduction-fa-divination-benin%3Aposts_3cef92c37c7aec496ccb3839e6efceb6"
   - "https://mediatheque.ifs.sn/index.php?id=1529&lvl=notice_display"
   - "https://library.africamuseum.be/cgi-bin/koha/opac-ISBDdetail.pl?biblionumber=350197"
   - "https://ich.unesco.org/es/RL/xooy-ritual-adivinatorio-del-pueblo-serer-de-senegal-00878"
@@ -2130,6 +2132,10 @@ La [[dinka|tradición dinka]] conserva relatos, nombres de ganado, genealogías,
 
 Los estudios de Salif Dione sobre el ndut y los testimonios de la ceremonia xooy documentan prácticas orales, proverbios y canto de los [[serer|serer]], sin canon único. Una traducción escrita no conserva por sí misma todas las referencias ni la autoridad situada de la voz. [937, 938, 939]
 
+## E58.11 · Fa, enseñanza oral y diferencias con Ifá
+
+En los contextos de [[vodun|vodún]] de Benín, Fa incorpora repertorios de signos y conocimiento oral interpretado por especialistas como el bokonon. Comparte una historia regional con Ifá, pero no se presupone equivalencia completa de repertorios, lengua, cargos ni autoridad. La música y la iniciación transmiten conocimientos situados. [940, 892, 941]
+
 ## Fuentes
 
 - UNESCO. [Tradition of Vedic chanting](https://ich.unesco.org/en/RL/vedic-chanting-00062).
@@ -3196,3 +3202,5 @@ Los estudios de Salif Dione sobre el ndut y los testimonios de la ceremonia xooy
 937. [UNESCO, Xooy: ritual adivinatorio del pueblo serer de Senegal (2013); descripción y documentación audiovisual](https://ich.unesco.org/es/RL/xooy-ritual-adivinatorio-del-pueblo-serer-de-senegal-00878).
 938. [Salif Dione, L'appel du ndut ou l'initiation des garçons seereer, AfricaMuseum, ficha bibliográfica](https://library.africamuseum.be/cgi-bin/koha/opac-ISBDdetail.pl?biblionumber=350197).
 939. [Institut français du Sénégal, L'appel du ndut, catálogo](https://mediatheque.ifs.sn/index.php?id=1529&lvl=notice_display).
+940. [Smithsonian Folklife, An Introduction to Fa Divination of Benin](https://www.si.edu/object/introduction-fa-divination-benin%3Aposts_3cef92c37c7aec496ccb3839e6efceb6).
+941. [University of Ghana, Music, Performance and Hierarchy in Yeve Cult With Special Reference to the Ewe of Ghana](https://ugspace.ug.edu.gh/items/943d3427-5d9c-4fd2-9af9-e90b7cc524a5).
