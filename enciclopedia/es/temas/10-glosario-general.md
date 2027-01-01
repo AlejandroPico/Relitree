@@ -1,8 +1,11 @@
 ---
 estado: borrador
 fase: E01
-palabras: 15383
+palabras: 15463
 fuentes:
+  - "https://plato.stanford.edu/entries/ficino/"
+  - "https://www.cambridge.org/core/books/hermetica-ii/F5187119F7B83D0E2B61A0DEBC56B59F"
+  - "https://www.cambridge.org/core/books/hermetica/A2779DE70B173114CC8669BEB3CF507D"
   - "https://iucat.iu.edu/catalog/3967770/librarian_view"
   - "https://www.metmuseum.org/art/collection/search/310459"
   - "https://fid4sa-repository.ub.uni-heidelberg.de/110/1/VedicCanon_1997.pdf"
@@ -2295,6 +2298,10 @@ Una recensión es una forma textual identificable dentro de la transmisión de u
 
 **Orí**: cabeza y, en contextos religiosos, dimensión personal vinculada al destino. **Àṣẹ**: capacidad o autoridad eficaz en palabras y actos; no magnitud física. **Odù**: unidad estructural del corpus y de los signos de [[yoruba/fundamentos/ifa-y-la-adivinacion|Ifá]]. **Ẹsẹ̀**: composición o verso asociado a un odù. **Oríkì**: expresión de alabanza que recuerda cualidades, pertenencias y relaciones de personas, grupos, lugares o potencias. **Òrìṣà**: potencia divina o figura de culto, con diversas instituciones históricas. Las formas tonales y variantes de la diáspora no se cuentan automáticamente como seres diferentes. [1013, 1014, 1015]
 
+## Hermetismo: nous, logos, gnosis y Corpus Hermeticum
+
+**Nous**: intelecto o mente, cuyo significado debe precisarse según los tratados. **Logos**: discurso, palabra o razón, con usos filosóficos diversos; no necesariamente el Verbo de otra teología. **Gnosis**: conocimiento transformador de lo divino, no un simple dato secreto. **Hermetica**: conjunto diverso de escritos atribuidos a Hermes Trismegisto. **Corpus Hermeticum**: colección de diecisiete tratados griegos conservados. **Asclepius**: discurso preservado de modo extenso en latín y parcialmente atestiguado en copto. **Prisca theologia**: noción renacentista de teología antigua, distinta de la datación moderna. [1016, 1017, 1018]
+
 ## Fuentes
 
 - Relitree. [Guía para agentes y colaboradores](https://github.com/AlejandroPico/Relitree/blob/main/agentes.md).
@@ -3447,3 +3454,6 @@ Una recensión es una forma textual identificable dentro de la transmisión de u
 1013. [UNESCO, Ifa divination system](https://ich.unesco.org/en/RL/ifa-divination-system-00146).
 1014. [Metropolitan Museum of Art, Ilé-orí (house for the head) shrine with ìbọrí](https://www.metmuseum.org/art/collection/search/310459).
 1015. [Wande Abimbola, Ifá: An Exposition of Ifá Literary Corpus (1976; catálogo universitario)](https://iucat.iu.edu/catalog/3967770/librarian_view).
+1016. [Brian P. Copenhaver (ed. y trad.), Hermetica: The Greek Corpus Hermeticum and the Latin Asclepius (1992)](https://www.cambridge.org/core/books/hermetica/A2779DE70B173114CC8669BEB3CF507D).
+1017. [M. David Litwa (ed.), Hermetica II: The Excerpts of Stobaeus, Papyrus Fragments, and Ancient Testimonies (2018)](https://www.cambridge.org/core/books/hermetica-ii/F5187119F7B83D0E2B61A0DEBC56B59F).
+1018. [Stanford Encyclopedia of Philosophy, Marsilio Ficino](https://plato.stanford.edu/entries/ficino/).

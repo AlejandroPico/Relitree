@@ -1285,10 +1285,12 @@ Las primeras entregas cubren los movimientos judíos modernos. Los Saduceos se s
 
 ## Fase E58 · África · tradiciones (2/3)
 
+**Entrega 58.2.** Relitree 1.8.202. E58.2: Hermetismo, 10889 palabras de cuerpo, 13 fotografías documentales distintas acreditadas y verificadas (incluidas las reproducciones identificadas de manuscritos y obras), ningún esquema nuevo y 43 referencias numeradas. Comprende Tot, Hermes Trismegisto, Egipto grecorromano, los 17 tratados del Corpus Hermeticum, Asclepius, Estobeo, Nag Hammadi VI, cosmología, gnosis, organización, simbología, transmisión árabe, Ficino, Bruno, Casaubon y recepción moderna. Se distingue el núcleo antiguo de las recepciones posteriores y no se inventan fundador histórico, calendario ni censo. Actualización acumulativa de E01 (03–10), resumen, alias y semilla. E58: 2/12. Siguiente: Alquimia (E58.3, alquimia).
+
 **Entrega 58.1.** Relitree 1.8.201. E58.1: Religión yoruba, 10988 palabras de cuerpo, 14 fotografías documentales distintas acreditadas y verificadas (reutilizadas de los estudios de Fundamentos y comprobadas de nuevo), ningún esquema nuevo y 51 referencias numeradas. Comprende Ilé-Ifẹ̀, Oyo, fuentes arqueológicas y orales, cosmología, orí, àṣẹ, orishas, Ifá, ética, culto ancestral, Gẹ̀lẹ̀dẹ́, festividades, simbología, esclavitud, convivencia religiosa y diáspora. Se conservan los estudios específicos de orishas e Ifá y la fecha inicial convencional del árbol; no se presupone una confesión uniforme ni un censo. Actualización acumulativa de E01 (03–10), resumen, alias y semilla. E58: 1/12. Siguiente: Hermetismo (E58.2, hermetismo).
 
 - [x] [Religión yoruba](es/religiones/yoruba.md) — 10988 palabras de cuerpo, 14 fotografías documentales y 51 fuentes.
-- Hermetismo (`hermetismo`)
+- [x] [Hermetismo](es/religiones/hermetismo.md) — 10889 palabras de cuerpo, 13 fotografías documentales y 43 fuentes.
 - Alquimia (`alquimia`)
 - Religión tradicional malgache (`malgache`)
 - Waaqeffanna (`waaqeffanna`)

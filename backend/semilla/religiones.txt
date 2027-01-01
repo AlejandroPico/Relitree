@@ -122,7 +122,7 @@ cristianismo|Cristianismo|opr|30||mon|5|judaismo|griega|Nace del judaísmo en to
 gnosticismo|Gnosticismo|opr|100|500|dua|2|cristianismo|platonismo,judaismo|Corrientes que buscaban la salvación por un conocimiento secreto y veían el mundo material como obra de un dios inferior.
 marcionismo|Marcionismo|opr|144|500|dua|1|cristianismo:cisma||Iglesia de Marción, que rechazaba el Antiguo Testamento y distinguía dos dioses.
 montanismo|Montanismo|opr|156|550|mon|1|cristianismo:cisma||Movimiento profético y rigorista surgido en Frigia.
-hermetismo|Hermetismo|afr|100|500|eso|2|egipto|platonismo|Textos atribuidos a Hermes Trismegisto, mezcla de sabiduría egipcia y filosofía griega, base del esoterismo occidental.
+hermetismo|Hermetismo|afr|100|500|eso|2|egipto|platonismo|Tradición filosófico-religiosa y técnica del Egipto grecorromano, atribuida a Hermes Trismegisto, vinculado a Tot y Hermes. Corpus Hermeticum, Asclepius y tratados de Nag Hammadi: mente, gnosis, cosmos y renacimiento. Recepciones árabe, renacentista y moderna diferenciadas del núcleo antiguo.
 mandeismo|Mandeísmo|opr|100||dua|1|judaismo|gnosticismo|Religión gnóstica de Mesopotamia que venera a Juan el Bautista y practica bautismos repetidos en agua corriente.
 maniqueismo|Maniqueísmo|opr|240|1400|dua|3|gnosticismo|zoroastrismo,budismo|Religión universal del profeta Mani: lucha cósmica entre luz y tinieblas; llegó del Mediterráneo hasta China.
 paulicianos|Paulicianos|opr|650|900|dua|1|cristianismo||Comunidades cristianas documentadas en Anatolia oriental y en los Balcanes. Se debate el alcance de su dualismo.

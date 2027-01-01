@@ -1,9 +1,11 @@
 ---
 estado: completo
 fase: E01
-palabras: 6790
+palabras: 6883
 ficha_resumen: {"Objeto": "Historia y usos de la categoría de religión", "Enfoques": "Definiciones sustantivas, funcionales e históricas", "Lectura de datos": "Afiliación, práctica y creencias"}
 fuentes:
+  - "https://www.cambridge.org/core/books/hermetic-spirituality-and-the-historical-imagination/A1C0C421F5E5B4D7A254D2213078F27C"
+  - "https://www.degruyterbrill.com/document/isbn/9789004370845/html"
   - "https://www.jstor.org/stable/10.1525/j.ctt1ffjng5"
   - "https://iupress.org/9780253112460/religious-encounter-and-the-making-of-the-yoruba/"
   - "https://plato.stanford.edu/entries/concept-religion/"
@@ -338,6 +340,10 @@ La [[guanche|Religión guanche]] ilustra la necesidad de distinguir una unidad c
 
 La [[yoruba|religión yoruba]] muestra los límites de buscar una institución de pertenencia exclusiva para definir una religión. El reconocimiento de Olódùmarè, las obligaciones hacia òrìṣà de distinta centralidad territorial y la atención al orí personal no implican una jerarquía sacerdotal mundial. La convivencia histórica con cristianismo e islam cambia la manera de identificarse y actuar: una persona puede conservar nombres, prácticas familiares o vínculos patrimoniales sin asumir las mismas afirmaciones de fe que un sacerdote de Ifá. La comparabilidad exige distinguir afiliación, uso de especialistas, observancia de obligaciones y memoria cultural. [57, 58]
 
+## Hermetismo: religión, filosofía y círculos de formación
+
+El [[hermetismo|hermetismo antiguo]] plantea el problema de aplicar la categoría de religión a textos filosófico-teológicos, oraciones, relatos de renacimiento y obras técnicas. Los tratados atribuidos a Hermes Trismegisto no permiten reconstruir una iglesia centralizada ni una lista común de miembros. Las interpretaciones de Bull y Hanegraaff atienden a posibles círculos de enseñanza y a experiencias de transformación. La existencia de una teología y una práctica espiritual no exige un censo o un sacerdocio universal; inversamente, la atribución de una obra a Hermes no demuestra que su autor pertenezca a una institución concreta. [59, 60]
+
 ## Fuentes
 
 1. Kevin Schilbrack. [The Concept of Religion](https://plato.stanford.edu/entries/concept-religion/). Stanford Encyclopedia of Philosophy.
@@ -400,3 +406,5 @@ La [[yoruba|religión yoruba]] muestra los límites de buscar una institución d
 56. [Marian Montesdeoca Montes de Oca — La religión de arena: una revisión de la idolatría guanche, Tabona 13 (2004)](https://dialnet.unirioja.es/servlet/articulo?codigo=1418182).
 57. [J. D. Y. Peel, Religious Encounter and the Making of the Yoruba (2000)](https://iupress.org/9780253112460/religious-encounter-and-the-making-of-the-yoruba/).
 58. [J. D. Y. Peel, Christianity, Islam, and Orisa-Religion: Three Traditions in Comparison and Interaction (2016)](https://www.jstor.org/stable/10.1525/j.ctt1ffjng5).
+59. [Christian H. Bull, The Tradition of Hermes Trismegistus: The Egyptian Priestly Figure as a Teacher of Hellenized Wisdom (2018)](https://www.degruyterbrill.com/document/isbn/9789004370845/html).
+60. [Wouter J. Hanegraaff, Hermetic Spirituality and the Historical Imagination (2022)](https://www.cambridge.org/core/books/hermetic-spirituality-and-the-historical-imagination/A1C0C421F5E5B4D7A254D2213078F27C).

@@ -1,8 +1,11 @@
 ---
 estado: borrador
 fase: E01
-palabras: 15501
+palabras: 15593
 fuentes:
+  - "https://www.metmuseum.org/art/collection/search/329907"
+  - "https://plato.stanford.edu/entries/ficino/"
+  - "https://www.cambridge.org/core/books/hermetica/A2779DE70B173114CC8669BEB3CF507D"
   - "https://www.metmuseum.org/art/collection/search/310177"
   - "https://www.metmuseum.org/art/collection/search/318332"
   - "https://www.metmuseum.org/art/collection/search/310459"
@@ -1977,6 +1980,10 @@ La figurilla del Guatimac de Tenerife es un objeto singular; su significado exac
 
 En la [[yoruba|religión yoruba]], la imagen interior de la persona expresada por orí y los objetos que se relacionan con ella muestran un régimen simbólico distinto del emblema confesional global. El ilé-orí adquiere significado por los cuidados de su propietario, las intervenciones rituales y su historia. Las coronas con cuentas vinculadas a la realeza expresan otra forma de autoridad y no son insignia de todos los fieles; los objetos de especialistas de Ifá pueden compartir materiales valiosos sin tener la misma función. El hacha doble de Ṣàngó permite identificar contextos particulares, no toda representación de un hacha como un objeto de culto. [848, 849, 850]
 
+## Símbolos herméticos y recepciones de su iconografía
+
+El ibis y el babuino de Tot, el caduceo de Hermes, la crátera simbólica y las imágenes de luz no son un emblema confesional común del [[hermetismo|hermetismo antiguo]]. Los referentes egipcios, la mediación griega y las interpretaciones renacentistas obedecen a contextos distintos. La taracea de la catedral de Siena representa al sabio conforme a una interpretación del siglo XV. No debe identificarse como retrato antiguo de Hermes o signo de una orden que hubiera sobrevivido sin interrupción. Las obras herméticas y alquímicas modernas incorporaron repertorios propios cuya historia requiere estudio separado. [851, 852, 853]
+
 ## Fuentes
 
 - The Metropolitan Museum of Art. [The Art of South and Southeast Asia: A Resource for Educators](https://resources.metmuseum.org/resources/metpublications/pdf/The_Art_of_South_and_Southeast_Asia_A_Resource_for_Educators.pdf). Apartados de iconografía budista.
@@ -2951,3 +2958,6 @@ En la [[yoruba|religión yoruba]], la imagen interior de la persona expresada po
 848. [Metropolitan Museum of Art, Ilé-orí (house for the head) shrine with ìbọrí](https://www.metmuseum.org/art/collection/search/310459).
 849. [Metropolitan Museum of Art, Diviner’s Bag (Apo Ifa)](https://www.metmuseum.org/art/collection/search/318332).
 850. [Metropolitan Museum of Art, Adéńlá (big crown)](https://www.metmuseum.org/art/collection/search/310177).
+851. [Brian P. Copenhaver (ed. y trad.), Hermetica: The Greek Corpus Hermeticum and the Latin Asclepius (1992)](https://www.cambridge.org/core/books/hermetica/A2779DE70B173114CC8669BEB3CF507D).
+852. [Stanford Encyclopedia of Philosophy, Marsilio Ficino](https://plato.stanford.edu/entries/ficino/).
+853. [Metropolitan Museum of Art, Striding Thoth](https://www.metmuseum.org/art/collection/search/329907).

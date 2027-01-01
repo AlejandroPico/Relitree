@@ -596,8 +596,8 @@
  },
  "hermetismo": {
   "nombre": "Hermetismo",
-  "alias": [],
-  "resumen": "Textos atribuidos a Hermes Trismegisto, mezcla de sabiduría egipcia y filosofía griega, base del esoterismo occidental."
+  "alias": ["Hermética","Hermetica","Hermetismo alejandrino","Hermes Trismegisto","Corpus Hermeticum"],
+  "resumen": "Tradición filosófico-religiosa y técnica del Egipto grecorromano, atribuida a Hermes Trismegisto, vinculado a Tot y Hermes. Corpus Hermeticum, Asclepius y tratados de Nag Hammadi: mente, gnosis, cosmos y renacimiento. Recepciones árabe, renacentista y moderna diferenciadas del núcleo antiguo."
  },
  "hindu-sea": {
   "nombre": "Hinduismo del Sudeste Asiático",

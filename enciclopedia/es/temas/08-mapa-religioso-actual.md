@@ -1,8 +1,11 @@
 ---
 estado: borrador
 fase: E01
-palabras: 15165
+palabras: 15260
 fuentes:
+  - "https://www.cambridge.org/core/books/abs/cambridge-handbook-of-western-mysticism-and-esotericism/golden-dawn-and-the-oto/89C65341BF3D3912E35E25A6F3759B07"
+  - "https://www.degruyterbrill.com/document/isbn/9789004370845/html"
+  - "https://press.princeton.edu/books/paperback/9780691024981/the-egyptian-hermes"
   - "https://publish.iupress.indiana.edu/read/global-yoruba-regional-and-diasporic-networks/section/32debc5b-6966-4af5-9e3a-a8856a9f5c8d"
   - "https://www.jstor.org/stable/10.1525/j.ctt1ffjng5"
   - "https://www.pewresearch.org/religion/2025/06/09/hindu-population-change/"
@@ -1923,6 +1926,10 @@ La [[kush|Religión de Kush y Meroe]] se documenta mediante sitios del actual Su
 
 Los centros históricos de la [[yoruba|religión yoruba]] se sitúan en el suroeste nigeriano y comunidades del ámbito yoruba-nagô en Benín y Togo. Sus redes de diáspora transformadas poseen instituciones propias en Cuba, Brasil y otros territorios. No es metodológicamente válido sustituir el número de seguidores por la población de habla yoruba ni sumar todas las personas que participan en una fiesta patrimonial, usan un nombre yoruba o consultan a un practicante de Ifá. La documentación de patrimonio cultural no es un censo. El atlas distingue la región de origen de las redes posteriores sin establecer una cantidad de fieles no contrastada. [821, 822]
 
+## Los herméticos antiguos y las instituciones contemporáneas
+
+La ficha de [[hermetismo|hermetismo]] corresponde al ámbito grecoegipcio de los primeros siglos de nuestra era. Los textos no permiten elaborar un censo de participantes, su distribución urbana o sus tasas de adscripción. Una sociedad moderna que se denomine hermética posee cronología institucional propia y no demuestra una sucesión continua desde la Antigüedad. La Hermetic Order of the Golden Dawn de 1888 es un caso documentado de recepción y reorganización; no se deben sumar sus integrantes a una cifra de adherentes de los siglos II a V ni confundir interés por los textos con afiliación. [823, 824, 825]
+
 ## Fuentes
 
 - Conrad Hackett y colaboradores. [How the Global Religious Landscape Changed From 2010 to 2020](https://www.pewresearch.org/religion/2025/06/09/how-the-global-religious-landscape-changed-from-2010-to-2020/). Pew Research Center, 2025.
@@ -2847,3 +2854,6 @@ Los centros históricos de la [[yoruba|religión yoruba]] se sitúan en el suroe
 820. [MUNA — Éxodo y restitución de las momias guanches a Tenerife](https://www.museosdetenerife.org/muna-museo-de-naturaleza-y-arqueologia/nuevo-modulo-expositivo-en-el-muna-exodo-y-restitucion-de-las-momias-guanches-a-tenerife/).
 821. [J. D. Y. Peel, Christianity, Islam, and Orisa-Religion: Three Traditions in Comparison and Interaction (2016)](https://www.jstor.org/stable/10.1525/j.ctt1ffjng5).
 822. [Indiana University Press, Global Yorùbá: Regional and Diasporic Networks](https://publish.iupress.indiana.edu/read/global-yoruba-regional-and-diasporic-networks/section/32debc5b-6966-4af5-9e3a-a8856a9f5c8d).
+823. [Garth Fowden, The Egyptian Hermes (1986; reed. 1993)](https://press.princeton.edu/books/paperback/9780691024981/the-egyptian-hermes).
+824. [Christian H. Bull, The Tradition of Hermes Trismegistus: The Egyptian Priestly Figure as a Teacher of Hellenized Wisdom (2018)](https://www.degruyterbrill.com/document/isbn/9789004370845/html).
+825. [The Cambridge Handbook of Western Mysticism and Esotericism, The Golden Dawn and the O.T.O.](https://www.cambridge.org/core/books/abs/cambridge-handbook-of-western-mysticism-and-esotericism/golden-dawn-and-the-oto/89C65341BF3D3912E35E25A6F3759B07).

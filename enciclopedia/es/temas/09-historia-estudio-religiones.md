@@ -1,8 +1,11 @@
 ---
 estado: borrador
 fase: E01
-palabras: 15744
+palabras: 15835
 fuentes:
+  - "https://plato.stanford.edu/entries/ficino/"
+  - "https://www.degruyterbrill.com/document/isbn/9789004370845/html"
+  - "https://press.princeton.edu/books/paperback/9780691024981/the-egyptian-hermes"
   - "https://iupress.org/9780253112460/religious-encounter-and-the-making-of-the-yoruba/"
   - "https://doi.org/10.2307/3171634"
   - "https://www.cambridge.org/core/books/the-history-of-the-yorubas/2389E85E75E370E76B6189F44A6A9646"
@@ -2199,6 +2202,10 @@ El estudio de [[guanche|Religión guanche]] combina crónicas de los contactos y
 
 Samuel Johnson reunió relatos orales y registros escritos para su historia, cuyo manuscrito original se perdió y cuyo hermano recompuso antes de la edición de 1921. Robin Law estudió críticamente cómo la selección y reelaboración afectan su valor documental. Peel situó las identificaciones modernas en los encuentros con misiones y las otras religiones; Ogundiran combinó arqueología, historia oral y otros registros para reconstruir procesos de larga duración. Comparar métodos permite valorar los testimonios sin tratar todo relato de origen de [[yoruba|la religión yoruba]] como una crónica literal. [1060, 1061, 1062, 1063]
 
+## Casaubon, la tradición atribuida y la filología
+
+La relectura de Hermes Trismegisto en la Florencia de Ficino se apoyó en una datación antigua que lo relacionaba con Moisés. La crítica de Isaac Casaubon a principios del siglo XVII cambió el modo de situar históricamente esas obras. Garth Fowden y Christian Bull han explorado el medio egipcio y grecoegipcio en el que pudieron surgir; el redescubrimiento de los textos coptos de Nag Hammadi amplió la evidencia. La tradición atribuida, la datación de una composición, la fecha material de un códice y su recepción posterior representan cuatro preguntas históricas diferentes. [1064, 1065, 1066]
+
 ## Fuentes
 
 - Talal Asad. [Genealogies of Religion](https://www.press.jhu.edu/books/title/1644/genealogies-religion). Johns Hopkins University Press, 1993.
@@ -3404,3 +3411,6 @@ Samuel Johnson reunió relatos orales y registros escritos para su historia, cuy
 1061. [Samuel Johnson, The History of the Yorubas (1921; edición Cambridge, lectura crítica)](https://www.cambridge.org/core/books/the-history-of-the-yorubas/2389E85E75E370E76B6189F44A6A9646).
 1062. [Robin Law, How Truly Traditional Is Our Traditional History? The Case of Samuel Johnson and the Recording of Yoruba Oral Tradition (1984)](https://doi.org/10.2307/3171634).
 1063. [J. D. Y. Peel, Religious Encounter and the Making of the Yoruba (2000)](https://iupress.org/9780253112460/religious-encounter-and-the-making-of-the-yoruba/).
+1064. [Garth Fowden, The Egyptian Hermes (1986; reed. 1993)](https://press.princeton.edu/books/paperback/9780691024981/the-egyptian-hermes).
+1065. [Christian H. Bull, The Tradition of Hermes Trismegistus: The Egyptian Priestly Figure as a Teacher of Hellenized Wisdom (2018)](https://www.degruyterbrill.com/document/isbn/9789004370845/html).
+1066. [Stanford Encyclopedia of Philosophy, Marsilio Ficino](https://plato.stanford.edu/entries/ficino/).

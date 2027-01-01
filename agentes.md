@@ -130,7 +130,9 @@ Antes de retomar una fase, consultar el reparto y las casillas de `enciclopedia/
 
 ### Punto de relevo
 
-**Relevo actual (1.8.201).** E48 cerrada (7/7), E49 cerrada (12/12), E50 cerrada (12/12), E51 cerrada (12/12), E52 cerrada (9/9), E53 cerrada (8/8), E54 cerrada (12/12), E55 cerrada (9/9), E56 cerrada (8/8), E57 cerrada (12/12). E58: 1/12. Siguiente: Hermetismo (E58.2, hermetismo).
+**Relevo actual (1.8.202).** E48 cerrada (7/7), E49 cerrada (12/12), E50 cerrada (12/12), E51 cerrada (12/12), E52 cerrada (9/9), E53 cerrada (8/8), E54 cerrada (12/12), E55 cerrada (9/9), E56 cerrada (8/8), E57 cerrada (12/12). E58: 2/12. Siguiente: Alquimia (E58.3, alquimia).
+
+Relitree 1.8.202. E58.2: Hermetismo, 10889 palabras de cuerpo, 13 fotografías documentales distintas acreditadas y verificadas (incluidas las reproducciones identificadas de manuscritos y obras), ningún esquema nuevo y 43 referencias numeradas. Comprende Tot, Hermes Trismegisto, Egipto grecorromano, los 17 tratados del Corpus Hermeticum, Asclepius, Estobeo, Nag Hammadi VI, cosmología, gnosis, organización, simbología, transmisión árabe, Ficino, Bruno, Casaubon y recepción moderna. Se distingue el núcleo antiguo de las recepciones posteriores y no se inventan fundador histórico, calendario ni censo. Actualización acumulativa de E01 (03–10), resumen, alias y semilla. E58: 2/12. Siguiente: Alquimia (E58.3, alquimia).
 
 Relitree 1.8.201. E58.1: Religión yoruba, 10988 palabras de cuerpo, 14 fotografías documentales distintas acreditadas y verificadas (reutilizadas de los estudios de Fundamentos y comprobadas de nuevo), ningún esquema nuevo y 51 referencias numeradas. Comprende Ilé-Ifẹ̀, Oyo, fuentes arqueológicas y orales, cosmología, orí, àṣẹ, orishas, Ifá, ética, culto ancestral, Gẹ̀lẹ̀dẹ́, festividades, simbología, esclavitud, convivencia religiosa y diáspora. Se conservan los estudios específicos de orishas e Ifá y la fecha inicial convencional del árbol; no se presupone una confesión uniforme ni un censo. Actualización acumulativa de E01 (03–10), resumen, alias y semilla. E58: 1/12. Siguiente: Hermetismo (E58.2, hermetismo).
 

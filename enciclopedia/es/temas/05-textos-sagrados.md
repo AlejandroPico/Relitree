@@ -1,8 +1,11 @@
 ---
 estado: borrador
 fase: E01
-palabras: 16135
+palabras: 16227
 fuentes:
+  - "https://academic.oup.com/book/26886"
+  - "https://www.cambridge.org/core/books/hermetica-ii/F5187119F7B83D0E2B61A0DEBC56B59F"
+  - "https://www.cambridge.org/core/books/hermetica/A2779DE70B173114CC8669BEB3CF507D"
   - "https://iucat.iu.edu/catalog/3967770/librarian_view"
   - "https://obnb.uk/p16707532-the-rigveda-the-earliest-religious-poetry-of-india"
   - "https://fid4sa-repository.ub.uni-heidelberg.de/110/1/VedicCanon_1997.pdf"
@@ -2065,6 +2068,10 @@ Los testimonios de Espinosa y las crónicas de conquista contienen nombres y des
 
 La [[yoruba/fundamentos/ifa-y-la-adivinacion|tradición de Ifá]] organiza un corpus de 256 odù relacionados con composiciones y narraciones llamadas ẹsẹ̀. La estructura combinatoria permite distinguir unidades sin que exista un texto final único con idéntico número de versos para todos los especialistas. La consulta requiere reconocer los signos, recordar composiciones pertinentes, explicar su sentido y dialogar con el consultante. La edición impresa de materiales de Ifá es una forma de documentación de la oralidad, no un sustituto completo de la formación de un especialista. Se distingue asimismo la interpretación religiosa del sistema de una demostración científica de su capacidad predictiva. [909, 910]
 
+## Hermetica: compilaciones, fragmentos y traducciones
+
+El [[hermetismo|Corpus Hermeticum]] no es un libro de autor histórico comprobado: sus diecisiete tratados griegos conservados representan una selección, complementada por el Asclepius en latín, extractos de Estobeo, textos del códice VI de Nag Hammadi y fragmentos. El nombre Hermes Trismegisto expresa autoridad atribuida. La edición de Copenhaver y la complementaria de Litwa permiten distinguir textos, traducciones y testimonios. Los procesos de transmisión medieval en árabe y de traducción renacentista latina no garantizan la coincidencia entre todas las versiones ni convierten la Tabla Esmeralda en un capítulo original del Corpus griego. [911, 912, 913]
+
 ## Fuentes
 
 - UNESCO. [Tradition of Vedic chanting](https://ich.unesco.org/en/RL/vedic-chanting-00062).
@@ -3102,3 +3109,6 @@ La [[yoruba/fundamentos/ifa-y-la-adivinacion|tradición de Ifá]] organiza un co
 908. [Estudio de las inscripciones líbico-bereberes de la isla de Tenerife, Palaeohispanica 24 (2024)](https://doi.org/10.36707/palaeohispanica.v24i1.600).
 909. [UNESCO, Ifa divination system](https://ich.unesco.org/en/RL/ifa-divination-system-00146).
 910. [Wande Abimbola, Ifá: An Exposition of Ifá Literary Corpus (1976; catálogo universitario)](https://iucat.iu.edu/catalog/3967770/librarian_view).
+911. [Brian P. Copenhaver (ed. y trad.), Hermetica: The Greek Corpus Hermeticum and the Latin Asclepius (1992)](https://www.cambridge.org/core/books/hermetica/A2779DE70B173114CC8669BEB3CF507D).
+912. [M. David Litwa (ed.), Hermetica II: The Excerpts of Stobaeus, Papyrus Fragments, and Ancient Testimonies (2018)](https://www.cambridge.org/core/books/hermetica-ii/F5187119F7B83D0E2B61A0DEBC56B59F).
+913. [Kevin van Bladel, The Arabic Hermes: From Pagan Sage to Prophet of Science (2009)](https://academic.oup.com/book/26886).

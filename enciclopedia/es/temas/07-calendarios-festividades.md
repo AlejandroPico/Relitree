@@ -1,8 +1,11 @@
 ---
 estado: borrador
 fase: E01
-palabras: 14780
+palabras: 14874
 fuentes:
+  - "https://www.cambridge.org/core/books/nag-hammadi-codices-and-their-ancient-readers/vowel-constellations-and-secret-language/BEE3737EA9753390531B581901AAE65E"
+  - "https://gnosis.org/naghamm/prat.html"
+  - "https://cswr.hds.harvard.edu/publications/transcendence-transformation/archive/eight-reveals-ninth"
   - "https://whc.unesco.org/en/list/1118"
   - "https://books.google.com/books?vid=ISBN0521438780"
   - "https://academic.oup.com/book/36659"
@@ -1876,6 +1879,10 @@ El conocimiento del sol, los ciclos del pastoreo, la disponibilidad de agua y la
 
 La fiesta de Òṣun en el bosque sagrado de Òṣogbo articula río, santuarios, memoria de la fundación urbana y obligaciones colectivas. La UNESCO inscribió el bosque en la Lista del Patrimonio Mundial en 2005. El festival de Ṣàngó de Oyo, incorporado a la Lista Representativa del Patrimonio Cultural Inmaterial en 2023, se desarrolla en agosto durante diez días según su expediente. Su asociación con el comienzo del año tradicional de Oyo no establece un calendario idéntico para todas las comunidades yoruba. Distinguir aniversarios locales, fiestas públicas y responsabilidades sacerdotales evita generalizar a partir de un solo programa. [748, 749]
 
+## El hermetismo y el tiempo ritual
+
+El Discurso de la octava y la novena de Nag Hammadi y la Oración de acción de gracias muestran actos rituales situados y relaciones de enseñanza. No proporcionan un calendario anual universal de los herméticos. La comida sin sangre que describe la oración tampoco permite deducir una regla dietética uniforme para todos los lectores de Hermes. Las correspondencias astrales de otros textos no equivalen a un festival que se pueda fechar en toda la tradición. Conviene distinguir las prácticas documentadas del corpus, los calendarios de templos egipcios y las ceremonias de asociaciones esotéricas modernas. [750, 751, 752]
+
 ## Fuentes
 
 - U.S. Naval Observatory. [Introduction to Calendars](https://aa.usno.navy.mil/faq/calendars).
@@ -2732,3 +2739,6 @@ La fiesta de Òṣun en el bosque sagrado de Òṣogbo articula río, santuarios
 747. [UNESCO — Paisaje cultural del Risco Caído y montañas sagradas de Gran Canaria](https://whc.unesco.org/es/list/1578).
 748. [UNESCO, Osun-Osogbo Sacred Grove](https://whc.unesco.org/en/list/1118).
 749. [UNESCO, Sango Festival, Oyo](https://ich.unesco.org/en/RL/sango-festival-oyo-01974).
+750. [Harvard Divinity School, The Eighth Reveals the Ninth](https://cswr.hds.harvard.edu/publications/transcendence-transformation/archive/eight-reveals-ninth).
+751. [Traducción inglesa de The Prayer of Thanksgiving (referencia textual)](https://gnosis.org/naghamm/prat.html).
+752. [Cambridge University Press, Vowel Constellations and Secret Language, Nag Hammadi Codices and Their Ancient Readers](https://www.cambridge.org/core/books/nag-hammadi-codices-and-their-ancient-readers/vowel-constellations-and-secret-language/BEE3737EA9753390531B581901AAE65E).

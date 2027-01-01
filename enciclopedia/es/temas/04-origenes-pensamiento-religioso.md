@@ -1,9 +1,12 @@
 ---
 estado: completo
 fase: E01
-palabras: 8329
+palabras: 8420
 ficha_resumen: {"Objeto": "Evidencias arqueológicas anteriores a los testimonios escritos", "Casos": "África meridional, Asia occidental, meridional, oriental y sudoriental; Europa", "Método": "Contexto, datación e interpretación"}
 fuentes:
+  - "https://www.metmuseum.org/art/collection/search/546195"
+  - "https://www.metmuseum.org/art/collection/search/329907"
+  - "https://press.princeton.edu/books/paperback/9780691024981/the-egyptian-hermes"
   - "https://pages.charlotte.edu/akinwumi-ogundiran/current-research/"
   - "https://www.metmuseum.org/fr/essays/ife-from-ca-6th-century"
   - "https://iupress.org/9780253051486/the-yoruba/"
@@ -561,6 +564,10 @@ La cronología de [[guanche|Tenerife indígena]] se ha revisado por la evaluaci�
 
 El estudio de la [[yoruba|religión yoruba]] utiliza la combinación de registro arqueológico, lingüística histórica y memoria oral. Las cronologías de asentamientos y tecnologías no proporcionan fechas exactas de creación para las divinidades. Ilé-Ifẹ̀ constituye tanto un centro urbano medieval como lugar de origen en numerosas narraciones; la función de la ciudad como origen mítico no demuestra que las primeras poblaciones de toda la región se asentaran allí. Las piezas en terracota y aleación de cobre permiten estudiar prácticas materiales y autoridad, si bien la identificación de una figura con una potencia determinada necesita indicios adicionales. [201, 202, 203]
 
+## Tot y el riesgo de proyectar textos tardíos sobre objetos antiguos
+
+La religión faraónica ofrece cultos de Tot, dios de la escritura y el conocimiento, atestiguados mediante relieves, amuletos y representaciones de ibis y babuinos. El [[hermetismo|hermetismo]] surgió en condiciones grecoegipcias de época mucho más tardía. Un ibis del Reino Nuevo o del Periodo Tardío no prueba que se conociese entonces el Corpus Hermeticum. El registro material de los cultos y las relaciones iconográficas permite formular hipótesis sobre antecedentes; la crítica filológica y las dataciones de manuscritos establecen otras cronologías. No se debe trasladar hacia atrás el contenido completo del tratado. [204, 205, 206]
+
 ## Fuentes
 
 1. Smithsonian Institution, Human Origins Program. [Burial](https://humanorigins.si.edu/evidence/behavior/burial).
@@ -805,3 +812,6 @@ El estudio de la [[yoruba|religión yoruba]] utiliza la combinación de registro
 201. [Akinwumi Ogundiran, The Yorùbá: A New History (2020)](https://iupress.org/9780253051486/the-yoruba/).
 202. [Metropolitan Museum of Art, Ife (from ca. 6th Century)](https://www.metmuseum.org/fr/essays/ife-from-ca-6th-century).
 203. [Akinwumi Ogundiran, estudios arqueológicos de Osun y Oyo](https://pages.charlotte.edu/akinwumi-ogundiran/current-research/).
+204. [Garth Fowden, The Egyptian Hermes (1986; reed. 1993)](https://press.princeton.edu/books/paperback/9780691024981/the-egyptian-hermes).
+205. [Metropolitan Museum of Art, Striding Thoth](https://www.metmuseum.org/art/collection/search/329907).
+206. [Metropolitan Museum of Art, Ibis (Late Period–Ptolemaic Period)](https://www.metmuseum.org/art/collection/search/546195).
