@@ -1,8 +1,10 @@
 ---
 estado: borrador
 fase: E01
-palabras: 15463
+palabras: 15539
 fuentes:
+  - "https://doi.org/10.1017/CBO9781107050846.019"
+  - "https://pubmed.ncbi.nlm.nih.gov/11620328/"
   - "https://plato.stanford.edu/entries/ficino/"
   - "https://www.cambridge.org/core/books/hermetica-ii/F5187119F7B83D0E2B61A0DEBC56B59F"
   - "https://www.cambridge.org/core/books/hermetica/A2779DE70B173114CC8669BEB3CF507D"
@@ -2302,6 +2304,10 @@ Una recensión es una forma textual identificable dentro de la transmisión de u
 
 **Nous**: intelecto o mente, cuyo significado debe precisarse según los tratados. **Logos**: discurso, palabra o razón, con usos filosóficos diversos; no necesariamente el Verbo de otra teología. **Gnosis**: conocimiento transformador de lo divino, no un simple dato secreto. **Hermetica**: conjunto diverso de escritos atribuidos a Hermes Trismegisto. **Corpus Hermeticum**: colección de diecisiete tratados griegos conservados. **Asclepius**: discurso preservado de modo extenso en latín y parcialmente atestiguado en copto. **Prisca theologia**: noción renacentista de teología antigua, distinta de la datación moderna. [1016, 1017, 1018]
 
+## Términos históricos del arte alquímico
+
+**Crisopoeia**: aspiración a producir oro mediante transformación. **Elixir**: agente al que se atribuye capacidad transformadora o medicinal, según la fuente. **Piedra filosofal**: medio ideal de perfeccionamiento de materia. **Tria prima**: principios paracelsistas llamados sal, azufre y mercurio, no necesariamente sustancias elementales puras. **Chymistry**: denominación empleada en historiografía para estudiar la continuidad entre campos previos a su separación moderna. **Waidan / neidan**: alquimia externa e interna de contextos chinos, no variantes que deriven necesariamente de los tratados grecoegipcios. [1019, 1020, 1021]
+
 ## Fuentes
 
 - Relitree. [Guía para agentes y colaboradores](https://github.com/AlejandroPico/Relitree/blob/main/agentes.md).
@@ -3457,3 +3463,6 @@ Una recensión es una forma textual identificable dentro de la transmisión de u
 1016. [Brian P. Copenhaver (ed. y trad.), Hermetica: The Greek Corpus Hermeticum and the Latin Asclepius (1992)](https://www.cambridge.org/core/books/hermetica/A2779DE70B173114CC8669BEB3CF507D).
 1017. [M. David Litwa (ed.), Hermetica II: The Excerpts of Stobaeus, Papyrus Fragments, and Ancient Testimonies (2018)](https://www.cambridge.org/core/books/hermetica-ii/F5187119F7B83D0E2B61A0DEBC56B59F).
 1018. [Stanford Encyclopedia of Philosophy, Marsilio Ficino](https://plato.stanford.edu/entries/ficino/).
+1019. [William R. Newman y Lawrence M. Principe, Alchemy vs. Chemistry: The Etymological Origins of a Historiographic Mistake (1998)](https://pubmed.ncbi.nlm.nih.gov/11620328/).
+1020. [Fabrizio Pregadio, Religious Daoism, Stanford Encyclopedia of Philosophy](https://plato.stanford.edu/entries/daoism-religion/).
+1021. [Stanton J. Linden (ed.), Paracelsus: Of the Nature of Things and His Aurora](https://doi.org/10.1017/CBO9781107050846.019).

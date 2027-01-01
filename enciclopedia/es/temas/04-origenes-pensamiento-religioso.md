@@ -1,9 +1,11 @@
 ---
 estado: completo
 fase: E01
-palabras: 8420
+palabras: 8508
 ficha_resumen: {"Objeto": "Evidencias arqueológicas anteriores a los testimonios escritos", "Casos": "África meridional, Asia occidental, meridional, oriental y sudoriental; Europa", "Método": "Contexto, datación e interpretación"}
 fuentes:
+  - "https://dialnet.unirioja.es/descarga/articulo/633475.pdf"
+  - "https://doi.org/10.1017/CBO9781107050846.007"
   - "https://www.metmuseum.org/art/collection/search/546195"
   - "https://www.metmuseum.org/art/collection/search/329907"
   - "https://press.princeton.edu/books/paperback/9780691024981/the-egyptian-hermes"
@@ -568,6 +570,10 @@ El estudio de la [[yoruba|religión yoruba]] utiliza la combinación de registro
 
 La religión faraónica ofrece cultos de Tot, dios de la escritura y el conocimiento, atestiguados mediante relieves, amuletos y representaciones de ibis y babuinos. El [[hermetismo|hermetismo]] surgió en condiciones grecoegipcias de época mucho más tardía. Un ibis del Reino Nuevo o del Periodo Tardío no prueba que se conociese entonces el Corpus Hermeticum. El registro material de los cultos y las relaciones iconográficas permite formular hipótesis sobre antecedentes; la crítica filológica y las dataciones de manuscritos establecen otras cronologías. No se debe trasladar hacia atrás el contenido completo del tratado. [204, 205, 206]
 
+## Materialidad y oficios antes de los tratados alquímicos
+
+La [[alquimia|alquimia grecoegipcia]] se desarrolló sobre tradiciones de trabajo de metales, gemas, textiles y pigmentos. Las técnicas metalúrgicas son mucho más antiguas que los testimonios escritos alquímicos. Los papiros de Leiden y Estocolmo documentan prácticas a finales de la Antigüedad, pero no permiten trasladar el concepto de piedra filosofal a cualquier taller prehistórico. El análisis del yacimiento de Oberstockstall demuestra la utilidad de la cultura material para contrastar textos y establecer qué operaciones se realizaban efectivamente, sin atribuir de modo automático una finalidad esotérica a todo crisol. [207, 208]
+
 ## Fuentes
 
 1. Smithsonian Institution, Human Origins Program. [Burial](https://humanorigins.si.edu/evidence/behavior/burial).
@@ -815,3 +821,5 @@ La religión faraónica ofrece cultos de Tot, dios de la escritura y el conocimi
 204. [Garth Fowden, The Egyptian Hermes (1986; reed. 1993)](https://press.princeton.edu/books/paperback/9780691024981/the-egyptian-hermes).
 205. [Metropolitan Museum of Art, Striding Thoth](https://www.metmuseum.org/art/collection/search/329907).
 206. [Metropolitan Museum of Art, Ibis (Late Period–Ptolemaic Period)](https://www.metmuseum.org/art/collection/search/546195).
+207. [Stanton J. Linden (ed.), The Alchemy Reader: Leyden Papyrus X and the Stockholm Papyrus](https://doi.org/10.1017/CBO9781107050846.007).
+208. [Marcos Martinón-Torres, Chemistry in Archaeology and the Archaeology of Chemistry (2003)](https://dialnet.unirioja.es/descarga/articulo/633475.pdf).

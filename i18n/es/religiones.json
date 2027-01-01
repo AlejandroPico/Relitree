@@ -2181,8 +2181,8 @@
  },
  "alquimia": {
   "nombre": "Alquimia",
-  "alias": [],
-  "resumen": "Arte de transmutar la materia y perfeccionar el alma, de Alejandría al Renacimiento."
+  "alias": ["Alchemy","Alchymia","Crisopoeia","Arte alquímico","Chymistry"],
+  "resumen": "Tradiciones históricas de transformación de la materia y, en determinados contextos, perfeccionamiento espiritual. Alquimia grecoegipcia, transmisión árabe y latina, medicina y chymistry moderna temprana; comparación diferenciada con China e India. La transmutación nuclear no valida la crisopoeia química."
  },
  "sol-invicto": {
   "nombre": "Culto del Sol Invicto",

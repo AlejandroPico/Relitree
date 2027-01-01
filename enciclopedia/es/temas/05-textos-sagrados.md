@@ -1,8 +1,11 @@
 ---
 estado: borrador
 fase: E01
-palabras: 16227
+palabras: 16313
 fuentes:
+  - "https://doi.org/10.1017/CHO9780511974007.018"
+  - "https://www.cambridge.org/core/journals/arabic-sciences-and-philosophy/article/abs/arabic-original-of-liber-de-compositione-alchemiae-the-epistle-of-maryanus-the-hermit-and-philosopher-to-prince-khalid-ibn-yazid/BD9E8994AF1B205A13B1498DE548DCA5"
+  - "https://doi.org/10.1017/CBO9781107050846.007"
   - "https://academic.oup.com/book/26886"
   - "https://www.cambridge.org/core/books/hermetica-ii/F5187119F7B83D0E2B61A0DEBC56B59F"
   - "https://www.cambridge.org/core/books/hermetica/A2779DE70B173114CC8669BEB3CF507D"
@@ -2072,6 +2075,10 @@ La [[yoruba/fundamentos/ifa-y-la-adivinacion|tradición de Ifá]] organiza un co
 
 El [[hermetismo|Corpus Hermeticum]] no es un libro de autor histórico comprobado: sus diecisiete tratados griegos conservados representan una selección, complementada por el Asclepius en latín, extractos de Estobeo, textos del códice VI de Nag Hammadi y fragmentos. El nombre Hermes Trismegisto expresa autoridad atribuida. La edición de Copenhaver y la complementaria de Litwa permiten distinguir textos, traducciones y testimonios. Los procesos de transmisión medieval en árabe y de traducción renacentista latina no garantizan la coincidencia entre todas las versiones ni convierten la Tabla Esmeralda en un capítulo original del Corpus griego. [911, 912, 913]
 
+## Recetarios, autoridades pseudónimas y libros de alquimia
+
+Los escritos de [[alquimia|alquimia]] incluyen recetarios técnicos, diálogos, textos de medicina, visiones y tratados de teoría de la materia. El nombre de Geber no identifica automáticamente una obra árabe de Jābir: la Summa perfectionis es un texto latino medieval cuya atribución moderna a Pablo de Tarento es una hipótesis erudita. El Liber de compositione alchemiae, traducido en 1144, ofrece un hito de transmisión textual, no una fecha de origen de todas las técnicas. Diferenciar lengua, manuscrito, fecha de traducción y atribución permite estudiar cada testimonio. [914, 915, 916]
+
 ## Fuentes
 
 - UNESCO. [Tradition of Vedic chanting](https://ich.unesco.org/en/RL/vedic-chanting-00062).
@@ -3112,3 +3119,6 @@ El [[hermetismo|Corpus Hermeticum]] no es un libro de autor histórico comprobad
 911. [Brian P. Copenhaver (ed. y trad.), Hermetica: The Greek Corpus Hermeticum and the Latin Asclepius (1992)](https://www.cambridge.org/core/books/hermetica/A2779DE70B173114CC8669BEB3CF507D).
 912. [M. David Litwa (ed.), Hermetica II: The Excerpts of Stobaeus, Papyrus Fragments, and Ancient Testimonies (2018)](https://www.cambridge.org/core/books/hermetica-ii/F5187119F7B83D0E2B61A0DEBC56B59F).
 913. [Kevin van Bladel, The Arabic Hermes: From Pagan Sage to Prophet of Science (2009)](https://academic.oup.com/book/26886).
+914. [Stanton J. Linden (ed.), The Alchemy Reader: Leyden Papyrus X and the Stockholm Papyrus](https://doi.org/10.1017/CBO9781107050846.007).
+915. [The Arabic Original of Liber de Compositione Alchemiae: The Epistle of Maryānus to Prince Khālid, Cambridge Core](https://www.cambridge.org/core/journals/arabic-sciences-and-philosophy/article/abs/arabic-original-of-liber-de-compositione-alchemiae-the-epistle-of-maryanus-the-hermit-and-philosopher-to-prince-khalid-ibn-yazid/BD9E8994AF1B205A13B1498DE548DCA5).
+916. [William R. Newman, Medieval Alchemy, The Cambridge History of Science](https://doi.org/10.1017/CHO9780511974007.018).

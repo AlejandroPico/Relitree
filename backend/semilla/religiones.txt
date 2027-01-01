@@ -429,7 +429,7 @@ ibera|Religión íbera|eur|-600|-50|pol|1|eur-neo|fenicia,griega|Santuarios, exv
 dionisismo|Misterios dionisíacos|eur|-600|400|mis|1|griega||Culto extático de Dioniso, con vino, música y promesa de vida tras la muerte.
 guanche|Religión guanche|afr|-500|1496|pol|1|bereber||Creencias y prácticas de los indígenas de Tenerife, de raíces norteafricanas: Achamán, Magec y Guayota en testimonios mediados, paisaje sagrado, enterramientos en cuevas y mirlado; no una religión paninsular uniforme.
 culto-imperial|Culto imperial romano|eur|-27|392|pol|2|romana||Veneración del emperador y de Roma como vínculo político del Imperio.
-alquimia|Alquimia|afr|200|1700|eso|1|hermetismo||Arte de transmutar la materia y perfeccionar el alma, de Alejandría al Renacimiento.
+alquimia|Alquimia|afr|200|1700|eso|1|hermetismo||Tradiciones históricas de transformación de la materia y, en determinados contextos, perfeccionamiento espiritual. Alquimia grecoegipcia, transmisión árabe y latina, medicina y chymistry moderna temprana; comparación diferenciada con China e India. La transmutación nuclear no valida la crisopoeia química.
 sol-invicto|Culto del Sol Invicto|eur|274|392|hen|1|romana|mitraismo|Culto solar oficial del Imperio tardío; su fiesta caía el 25 de diciembre.
 # --- Filosofías y corrientes modernas de Occidente ---
 deismo|Deísmo|eur|1650|1850|fil|2|anglicanismo||Religión racional de la Ilustración: un Dios creador que no interviene ni se revela.

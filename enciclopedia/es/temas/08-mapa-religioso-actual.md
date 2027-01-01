@@ -1,8 +1,11 @@
 ---
 estado: borrador
 fase: E01
-palabras: 15260
+palabras: 15352
 fuentes:
+  - "https://academic.oup.com/reference/62357/reference-article-abstract/554515794"
+  - "https://digital.sciencehistory.org/works/46k32ki"
+  - "https://pubmed.ncbi.nlm.nih.gov/11620328/"
   - "https://www.cambridge.org/core/books/abs/cambridge-handbook-of-western-mysticism-and-esotericism/golden-dawn-and-the-oto/89C65341BF3D3912E35E25A6F3759B07"
   - "https://www.degruyterbrill.com/document/isbn/9789004370845/html"
   - "https://press.princeton.edu/books/paperback/9780691024981/the-egyptian-hermes"
@@ -1930,6 +1933,10 @@ Los centros históricos de la [[yoruba|religión yoruba]] se sitúan en el suroe
 
 La ficha de [[hermetismo|hermetismo]] corresponde al ámbito grecoegipcio de los primeros siglos de nuestra era. Los textos no permiten elaborar un censo de participantes, su distribución urbana o sus tasas de adscripción. Una sociedad moderna que se denomine hermética posee cronología institucional propia y no demuestra una sucesión continua desde la Antigüedad. La Hermetic Order of the Golden Dawn de 1888 es un caso documentado de recepción y reorganización; no se deben sumar sus integrantes a una cifra de adherentes de los siglos II a V ni confundir interés por los textos con afiliación. [823, 824, 825]
 
+## Por qué no se censan alquimistas como una confesión
+
+La [[alquimia|alquimia]] grecoegipcia, árabe y latina se documenta mediante textos, talleres y redes de saber. La pertenencia de Boyle o Newton a una red de estudio de materiales no implica una confesión separada de su religión personal. Las prácticas chinas y de la India poseen estructuras y cronologías particulares. No existe base comparable para sumar como fieles de un mismo credo a médicos, metalúrgicos, autores esotéricos y practicantes de neidan. Las categorías de demografía religiosa requieren indicadores de afiliación o práctica definidos y no pueden deducirse de una lista de escritos. [826, 827, 828, 829]
+
 ## Fuentes
 
 - Conrad Hackett y colaboradores. [How the Global Religious Landscape Changed From 2010 to 2020](https://www.pewresearch.org/religion/2025/06/09/how-the-global-religious-landscape-changed-from-2010-to-2020/). Pew Research Center, 2025.
@@ -2857,3 +2864,7 @@ La ficha de [[hermetismo|hermetismo]] corresponde al ámbito grecoegipcio de los
 823. [Garth Fowden, The Egyptian Hermes (1986; reed. 1993)](https://press.princeton.edu/books/paperback/9780691024981/the-egyptian-hermes).
 824. [Christian H. Bull, The Tradition of Hermes Trismegistus: The Egyptian Priestly Figure as a Teacher of Hellenized Wisdom (2018)](https://www.degruyterbrill.com/document/isbn/9789004370845/html).
 825. [The Cambridge Handbook of Western Mysticism and Esotericism, The Golden Dawn and the O.T.O.](https://www.cambridge.org/core/books/abs/cambridge-handbook-of-western-mysticism-and-esotericism/golden-dawn-and-the-oto/89C65341BF3D3912E35E25A6F3759B07).
+826. [William R. Newman y Lawrence M. Principe, Alchemy vs. Chemistry: The Etymological Origins of a Historiographic Mistake (1998)](https://pubmed.ncbi.nlm.nih.gov/11620328/).
+827. [Science History Institute, Roth Mallor's Work, manuscrito de Newton](https://digital.sciencehistory.org/works/46k32ki).
+828. [Fabrizio Pregadio, Religious Daoism, Stanford Encyclopedia of Philosophy](https://plato.stanford.edu/entries/daoism-religion/).
+829. [Oxford Research Encyclopedia, Rasa and Rasaśāstra](https://academic.oup.com/reference/62357/reference-article-abstract/554515794).

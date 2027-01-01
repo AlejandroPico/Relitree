@@ -1,8 +1,11 @@
 ---
 estado: borrador
 fase: E01
-palabras: 15593
+palabras: 15682
 fuentes:
+  - "https://press.princeton.edu/books/paperback/9780691018317/collected-works-of-c-g-jung-volume-12"
+  - "https://bl.iro.bl.uk/entities/publication/ede78536-305b-45c9-a10b-ff6005107afe"
+  - "https://searcharchives.bl.uk/catalog/040-001616146"
   - "https://www.metmuseum.org/art/collection/search/329907"
   - "https://plato.stanford.edu/entries/ficino/"
   - "https://www.cambridge.org/core/books/hermetica/A2779DE70B173114CC8669BEB3CF507D"
@@ -1984,6 +1987,10 @@ En la [[yoruba|religión yoruba]], la imagen interior de la persona expresada po
 
 El ibis y el babuino de Tot, el caduceo de Hermes, la crátera simbólica y las imágenes de luz no son un emblema confesional común del [[hermetismo|hermetismo antiguo]]. Los referentes egipcios, la mediación griega y las interpretaciones renacentistas obedecen a contextos distintos. La taracea de la catedral de Siena representa al sabio conforme a una interpretación del siglo XV. No debe identificarse como retrato antiguo de Hermes o signo de una orden que hubiera sobrevivido sin interrupción. Las obras herméticas y alquímicas modernas incorporaron repertorios propios cuya historia requiere estudio separado. [851, 852, 853]
 
+## Sol, Luna, uroboros y la iconografía alquímica
+
+La relación simbólica entre Sol y oro, Luna y plata, imágenes de matrimonio alquímico y etapas de color se desarrolla en repertorios visuales específicos. El Splendor Solis está documentado mediante manuscritos iluminados; sus escenas no son esquemas químicos modernos. El león verde o el uroboros no reciben necesariamente una interpretación material única en todos los documentos. El simbolismo de la [[alquimia|alquimia]] debe cotejarse con el texto, la composición de una secuencia y el contexto histórico en que se produjo; la lectura psicológica moderna no sustituye la identificación documental. [854, 855, 856]
+
 ## Fuentes
 
 - The Metropolitan Museum of Art. [The Art of South and Southeast Asia: A Resource for Educators](https://resources.metmuseum.org/resources/metpublications/pdf/The_Art_of_South_and_Southeast_Asia_A_Resource_for_Educators.pdf). Apartados de iconografía budista.
@@ -2961,3 +2968,6 @@ El ibis y el babuino de Tot, el caduceo de Hermes, la crátera simbólica y las 
 851. [Brian P. Copenhaver (ed. y trad.), Hermetica: The Greek Corpus Hermeticum and the Latin Asclepius (1992)](https://www.cambridge.org/core/books/hermetica/A2779DE70B173114CC8669BEB3CF507D).
 852. [Stanford Encyclopedia of Philosophy, Marsilio Ficino](https://plato.stanford.edu/entries/ficino/).
 853. [Metropolitan Museum of Art, Striding Thoth](https://www.metmuseum.org/art/collection/search/329907).
+854. [British Library, Splendor Solis, Harley MS 3469](https://searcharchives.bl.uk/catalog/040-001616146).
+855. [British Library, Harley MS 3469: Splendor Solis or Splendour of the Sun](https://bl.iro.bl.uk/entities/publication/ede78536-305b-45c9-a10b-ff6005107afe).
+856. [C. G. Jung, Psychology and Alchemy, Collected Works, vol. 12](https://press.princeton.edu/books/paperback/9780691018317/collected-works-of-c-g-jung-volume-12).

@@ -1,8 +1,12 @@
 ---
 estado: borrador
 fase: E01
-palabras: 15835
+palabras: 15925
 fuentes:
+  - "https://press.princeton.edu/books/paperback/9780691018317/collected-works-of-c-g-jung-volume-12"
+  - "https://digital.sciencehistory.org/works/46k32ki"
+  - "https://dialnet.unirioja.es/descarga/articulo/633475.pdf"
+  - "https://pubmed.ncbi.nlm.nih.gov/11620328/"
   - "https://plato.stanford.edu/entries/ficino/"
   - "https://www.degruyterbrill.com/document/isbn/9789004370845/html"
   - "https://press.princeton.edu/books/paperback/9780691024981/the-egyptian-hermes"
@@ -2206,6 +2210,10 @@ Samuel Johnson reunió relatos orales y registros escritos para su historia, cuy
 
 La relectura de Hermes Trismegisto en la Florencia de Ficino se apoyó en una datación antigua que lo relacionaba con Moisés. La crítica de Isaac Casaubon a principios del siglo XVII cambió el modo de situar históricamente esas obras. Garth Fowden y Christian Bull han explorado el medio egipcio y grecoegipcio en el que pudieron surgir; el redescubrimiento de los textos coptos de Nag Hammadi amplió la evidencia. La tradición atribuida, la datación de una composición, la fecha material de un códice y su recepción posterior representan cuatro preguntas históricas diferentes. [1064, 1065, 1066]
 
+## La historiografía de la alquimia y la distinción chymistry
+
+William Newman y Lawrence Principe argumentaron que la oposición moderna entre alquimia y química distorsiona el significado de vocablos empleados por autores del siglo XVII. La historia de la [[alquimia|alquimia]] exige estudiar en conjunto actividades experimentales, teorías hoy abandonadas, medicina e imágenes religiosas. El yacimiento de Oberstockstall aporta un registro arqueológico independiente de manuscritos; los documentos de Newton muestran sus lecturas directamente. Reconocer el papel de la técnica histórica no valida la producción química de oro ni convierte las interpretaciones de Jung en el significado originario de los textos. [1067, 1068, 1069, 1070]
+
 ## Fuentes
 
 - Talal Asad. [Genealogies of Religion](https://www.press.jhu.edu/books/title/1644/genealogies-religion). Johns Hopkins University Press, 1993.
@@ -3414,3 +3422,7 @@ La relectura de Hermes Trismegisto en la Florencia de Ficino se apoyó en una da
 1064. [Garth Fowden, The Egyptian Hermes (1986; reed. 1993)](https://press.princeton.edu/books/paperback/9780691024981/the-egyptian-hermes).
 1065. [Christian H. Bull, The Tradition of Hermes Trismegistus: The Egyptian Priestly Figure as a Teacher of Hellenized Wisdom (2018)](https://www.degruyterbrill.com/document/isbn/9789004370845/html).
 1066. [Stanford Encyclopedia of Philosophy, Marsilio Ficino](https://plato.stanford.edu/entries/ficino/).
+1067. [William R. Newman y Lawrence M. Principe, Alchemy vs. Chemistry: The Etymological Origins of a Historiographic Mistake (1998)](https://pubmed.ncbi.nlm.nih.gov/11620328/).
+1068. [Marcos Martinón-Torres, Chemistry in Archaeology and the Archaeology of Chemistry (2003)](https://dialnet.unirioja.es/descarga/articulo/633475.pdf).
+1069. [Science History Institute, Roth Mallor's Work, manuscrito de Newton](https://digital.sciencehistory.org/works/46k32ki).
+1070. [C. G. Jung, Psychology and Alchemy, Collected Works, vol. 12](https://press.princeton.edu/books/paperback/9780691018317/collected-works-of-c-g-jung-volume-12).

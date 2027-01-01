@@ -1,8 +1,9 @@
 ---
 estado: borrador
 fase: E01
-palabras: 14874
+palabras: 14956
 fuentes:
+  - "https://press.uchicago.edu/ucp/books/book/chicago/S/bo12335123.html"
   - "https://www.cambridge.org/core/books/nag-hammadi-codices-and-their-ancient-readers/vowel-constellations-and-secret-language/BEE3737EA9753390531B581901AAE65E"
   - "https://gnosis.org/naghamm/prat.html"
   - "https://cswr.hds.harvard.edu/publications/transcendence-transformation/archive/eight-reveals-ninth"
@@ -1883,6 +1884,10 @@ La fiesta de Òṣun en el bosque sagrado de Òṣogbo articula río, santuarios
 
 El Discurso de la octava y la novena de Nag Hammadi y la Oración de acción de gracias muestran actos rituales situados y relaciones de enseñanza. No proporcionan un calendario anual universal de los herméticos. La comida sin sangre que describe la oración tampoco permite deducir una regla dietética uniforme para todos los lectores de Hermes. Las correspondencias astrales de otros textos no equivalen a un festival que se pueda fechar en toda la tradición. Conviene distinguir las prácticas documentadas del corpus, los calendarios de templos egipcios y las ceremonias de asociaciones esotéricas modernas. [750, 751, 752]
 
+## Temporalidad de las operaciones y calendarios rituales
+
+La [[alquimia|alquimia]] histórica relacionó tiempos de calentamiento, cambios observables, ocasiones astrales y preparación del practicante en determinados escritos. No existe calendario universal de festividades de alquimistas. En el taoísmo, la tradición Taiqing de waidan sitúa operaciones dentro de secuencias rituales; los tratados europeos desarrollan otras cronologías. Un periodo operativo llamado nigredo o albedo no corresponde a un mes anual fijo ni a una acción religiosa homogénea. Distinguir duración material, calendario religioso y lenguaje de transformación evita inventar fiestas y ritos generales. [753, 754]
+
 ## Fuentes
 
 - U.S. Naval Observatory. [Introduction to Calendars](https://aa.usno.navy.mil/faq/calendars).
@@ -2742,3 +2747,5 @@ El Discurso de la octava y la novena de Nag Hammadi y la Oración de acción de 
 750. [Harvard Divinity School, The Eighth Reveals the Ninth](https://cswr.hds.harvard.edu/publications/transcendence-transformation/archive/eight-reveals-ninth).
 751. [Traducción inglesa de The Prayer of Thanksgiving (referencia textual)](https://gnosis.org/naghamm/prat.html).
 752. [Cambridge University Press, Vowel Constellations and Secret Language, Nag Hammadi Codices and Their Ancient Readers](https://www.cambridge.org/core/books/nag-hammadi-codices-and-their-ancient-readers/vowel-constellations-and-secret-language/BEE3737EA9753390531B581901AAE65E).
+753. [Lawrence M. Principe, The Secrets of Alchemy (2012)](https://press.uchicago.edu/ucp/books/book/chicago/S/bo12335123.html).
+754. [Fabrizio Pregadio, Religious Daoism, Stanford Encyclopedia of Philosophy](https://plato.stanford.edu/entries/daoism-religion/).

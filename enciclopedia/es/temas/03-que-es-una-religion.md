@@ -1,9 +1,12 @@
 ---
 estado: completo
 fase: E01
-palabras: 6883
+palabras: 6964
 ficha_resumen: {"Objeto": "Historia y usos de la categoría de religión", "Enfoques": "Definiciones sustantivas, funcionales e históricas", "Lectura de datos": "Afiliación, práctica y creencias"}
 fuentes:
+  - "https://plato.stanford.edu/entries/daoism-religion/"
+  - "https://www.cambridge.org/core/books/abs/alchemy-reader/zosimos-of-panopolis-fl-c-300-ad-of-virtue-lessons-13/0FD98882E6321A144B49317EFDB33647"
+  - "https://press.uchicago.edu/ucp/books/book/chicago/S/bo12335123.html"
   - "https://www.cambridge.org/core/books/hermetic-spirituality-and-the-historical-imagination/A1C0C421F5E5B4D7A254D2213078F27C"
   - "https://www.degruyterbrill.com/document/isbn/9789004370845/html"
   - "https://www.jstor.org/stable/10.1525/j.ctt1ffjng5"
@@ -344,6 +347,10 @@ La [[yoruba|religión yoruba]] muestra los límites de buscar una institución d
 
 El [[hermetismo|hermetismo antiguo]] plantea el problema de aplicar la categoría de religión a textos filosófico-teológicos, oraciones, relatos de renacimiento y obras técnicas. Los tratados atribuidos a Hermes Trismegisto no permiten reconstruir una iglesia centralizada ni una lista común de miembros. Las interpretaciones de Bull y Hanegraaff atienden a posibles círculos de enseñanza y a experiencias de transformación. La existencia de una teología y una práctica espiritual no exige un censo o un sacerdocio universal; inversamente, la atribución de una obra a Hermes no demuestra que su autor pertenezca a una institución concreta. [59, 60]
 
+## Alquimia: práctica técnica y transformación religiosa
+
+La [[alquimia|alquimia]] muestra la dificultad de clasificar como religión un campo de actividades técnicas, filosóficas y médicas en el que algunos actores expresaban objetivos de conocimiento espiritual. Zósimo vincula operaciones y visiones de transformación; otros autores desarrollan técnicas sin formular un credo autónomo. Las corrientes de alquimia interna taoísta poseen historias propias. La categoría de esoterismo puede hacer visible una parte de estos saberes y prácticas, pero no convierte las comunidades de boticarios, metalúrgicos o estudiosos en una confesión universal. [61, 62, 63]
+
 ## Fuentes
 
 1. Kevin Schilbrack. [The Concept of Religion](https://plato.stanford.edu/entries/concept-religion/). Stanford Encyclopedia of Philosophy.
@@ -408,3 +415,6 @@ El [[hermetismo|hermetismo antiguo]] plantea el problema de aplicar la categorí
 58. [J. D. Y. Peel, Christianity, Islam, and Orisa-Religion: Three Traditions in Comparison and Interaction (2016)](https://www.jstor.org/stable/10.1525/j.ctt1ffjng5).
 59. [Christian H. Bull, The Tradition of Hermes Trismegistus: The Egyptian Priestly Figure as a Teacher of Hellenized Wisdom (2018)](https://www.degruyterbrill.com/document/isbn/9789004370845/html).
 60. [Wouter J. Hanegraaff, Hermetic Spirituality and the Historical Imagination (2022)](https://www.cambridge.org/core/books/hermetic-spirituality-and-the-historical-imagination/A1C0C421F5E5B4D7A254D2213078F27C).
+61. [Lawrence M. Principe, The Secrets of Alchemy (2012)](https://press.uchicago.edu/ucp/books/book/chicago/S/bo12335123.html).
+62. [Stanton J. Linden (ed.), Zosimos of Panopolis: Of Virtue, Lessons 1–3](https://www.cambridge.org/core/books/abs/alchemy-reader/zosimos-of-panopolis-fl-c-300-ad-of-virtue-lessons-13/0FD98882E6321A144B49317EFDB33647).
+63. [Fabrizio Pregadio, Religious Daoism, Stanford Encyclopedia of Philosophy](https://plato.stanford.edu/entries/daoism-religion/).
