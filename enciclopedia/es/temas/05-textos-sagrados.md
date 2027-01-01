@@ -1,8 +1,11 @@
 ---
 estado: borrador
 fase: E01
-palabras: 16953
+palabras: 16988
 fuentes:
+  - "https://fhya.uct.ac.za/james-stuart"
+  - "https://ehrafworldcultures.yale.edu/cultures/fx20/documents/012"
+  - "https://original.sacred-texts.com/afr/rsa/index.htm"
   - "https://www.sbl-site.org/wp-content/uploads/2025/01/9781628373684_OA.pdf"
   - "https://ehrafworldcultures.yale.edu/cultures/fl12/documents/001"
   - "https://library.si.edu/digital-library/book/masaitheirlangua00holl"
@@ -2166,6 +2169,10 @@ La [[dogon|religión dogón]] transmite conocimientos mediante palabra, memoria,
 
 La [[masai|religión masái]] transmite relatos, plegarias y conocimientos mediante la palabra y la participación ritual. La recopilación de Hollis de 1905 es un testimonio histórico escrito, no un canon obligatorio. Las traducciones bíblicas y la recepción cristiana emplean vocabulario como Enkai, cuya continuidad léxica no presupone identidad completa de doctrinas. [952, 953, 954, 955]
 
+## E59.4 · Religión zulú: oralidad y archivos
+
+El repertorio oral de la [[zulu|religión zulú]] incluye relatos de origen, memorias de parentesco y poesía de alabanza. Las compilaciones de Callaway y Stuart son fuentes históricas de testimonios y traducciones, no un canon obligatorio. [956, 957, 958]
+
 ## Fuentes
 
 - UNESCO. [Tradition of Vedic chanting](https://ich.unesco.org/en/RL/vedic-chanting-00062).
@@ -3248,3 +3255,6 @@ La [[masai|religión masái]] transmite relatos, plegarias y conocimientos media
 953. [A. C. Hollis, The Masai: Their Language and Folklore (1905), Smithsonian Libraries, edición digital](https://library.si.edu/digital-library/book/masaitheirlangua00holl).
 954. [HRAF, The Masai: Their Language and Folklore, nota bibliográfica](https://ehrafworldcultures.yale.edu/cultures/fl12/documents/001).
 955. [Society of Biblical Literature, Context Matters: Old Testament Essays from Africa and Beyond Honoring Knut Holter, ensayos de recepción bíblica](https://www.sbl-site.org/wp-content/uploads/2025/01/9781628373684_OA.pdf).
+956. [Henry Callaway, The Religious System of the Amazulu, edición digital de la obra del siglo XIX](https://original.sacred-texts.com/afr/rsa/index.htm).
+957. [HRAF, The Religious System of the Amazulu: Izinyanga zokubula, descripción bibliográfica](https://ehrafworldcultures.yale.edu/cultures/fx20/documents/012).
+958. [University of Cape Town, Five Hundred Year Archive: James Stuart](https://fhya.uct.ac.za/james-stuart).

@@ -1,8 +1,13 @@
 ---
 estado: borrador
 fase: E01
-palabras: 16605
+palabras: 16648
 fuentes:
+  - "https://fhya.uct.ac.za/james-stuart"
+  - "https://www.cambridge.org/core/journals/africa/article/abs/whose-unkulunkulu/87A9C85612C4B1FF5E44CB380B355D99"
+  - "https://original.sacred-texts.com/afr/rsa/index.htm"
+  - "https://open.uct.ac.za/handle/11427/18188"
+  - "https://iupress.org/9780253212054/zulu-thought-patterns-and-symbolism/"
   - "https://www.tandfonline.com/doi/full/10.1080/17531055.2023.2280932"
   - "https://library.si.edu/digital-library/book/masaitheirlangua00holl"
   - "https://iupress.org/9780253217622/the-church-of-women/"
@@ -2319,6 +2324,10 @@ La [[dogon|religión dogón]] ejemplifica la revisión de grandes síntesis etno
 
 El estudio de la [[masai|religión masái]] combina el vocabulario y narraciones recopilados por Hollis en 1905, el análisis histórico de la formación de identidades masái, la investigación de Spencer sobre los grupos de edad y los estudios de Hodgson sobre género y misiones. Cada fuente tiene ámbito y método propios; la memoria oral no se confunde con un registro administrativo. [1122, 1123, 1124, 1125, 1126, 1127]
 
+## E59.4 · Fuentes y debate sobre la religión zulú
+
+El estudio de la [[zulu|religión zulú]] combina el archivo lingüístico y etnográfico de Henry Callaway, los registros orales de James Stuart y las entrevistas de Axel-Ivar Berglund. La crítica de la traducción de uNkulunkulu muestra la importancia de distinguir testimonios y categorías misioneras. [1128, 1129, 1130, 1131, 1132]
+
 ## Fuentes
 
 - Talal Asad. [Genealogies of Religion](https://www.press.jhu.edu/books/title/1644/genealogies-religion). Johns Hopkins University Press, 1993.
@@ -3588,3 +3597,8 @@ El estudio de la [[masai|religión masái]] combina el vocabulario y narraciones
 1125. [Dorothy L. Hodgson, The Church of Women: Gendered Encounters between Maasai and Missionaries (2005), Indiana University Press](https://iupress.org/9780253217622/the-church-of-women/).
 1126. [A. C. Hollis, The Masai: Their Language and Folklore (1905), Smithsonian Libraries, edición digital](https://library.si.edu/digital-library/book/masaitheirlangua00holl).
 1127. [Making the Maasai: revisiting the history of Rift Valley Maa-speakers c.1800–c.1930, Journal of Eastern African Studies 17 (2023)](https://www.tandfonline.com/doi/full/10.1080/17531055.2023.2280932).
+1128. [Axel-Ivar Berglund, Zulu Thought-Patterns and Symbolism, Indiana University Press](https://iupress.org/9780253212054/zulu-thought-patterns-and-symbolism/).
+1129. [Berglund, Zulus Ideas and Symbolism, University of Cape Town, trabajo original](https://open.uct.ac.za/handle/11427/18188).
+1130. [Henry Callaway, The Religious System of the Amazulu, edición digital de la obra del siglo XIX](https://original.sacred-texts.com/afr/rsa/index.htm).
+1131. [Whose Unkulunkulu?, Africa, Cambridge University Press](https://www.cambridge.org/core/journals/africa/article/abs/whose-unkulunkulu/87A9C85612C4B1FF5E44CB380B355D99).
+1132. [University of Cape Town, Five Hundred Year Archive: James Stuart](https://fhya.uct.ac.za/james-stuart).

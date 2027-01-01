@@ -1,9 +1,12 @@
 ---
 estado: completo
 fase: E01
-palabras: 9168
+palabras: 9210
 ficha_resumen: {"Objeto": "Evidencias arqueológicas anteriores a los testimonios escritos", "Casos": "África meridional, Asia occidental, meridional, oriental y sudoriental; Europa", "Método": "Contexto, datación e interpretación"}
 fuentes:
+  - "https://www.cambridge.org/core/journals/africa/article/abs/whose-unkulunkulu/87A9C85612C4B1FF5E44CB380B355D99"
+  - "https://ehrafworldcultures.yale.edu/cultures/fx20/documents/012"
+  - "https://original.sacred-texts.com/afr/rsa/index.htm"
   - "https://www.tandfonline.com/doi/full/10.1080/17531055.2023.2280932"
   - "https://library.si.edu/digital-library/book/masaitheirlangua00holl"
   - "https://www.philtar.ac.uk/encyclopedia/sub/maasai.html"
@@ -660,6 +663,10 @@ La [[dogon|tradición dogón]] habita un paisaje con vestigios toloy y tellem an
 
 En la [[masai|tradición masái]], varias narraciones vinculan a Enkai con la llegada del ganado desde el cielo; una versión emplea el motivo de la cuerda. Son relatos sobre pertenencia y subsistencia, no dataciones arqueológicas. Las afinidades nilóticas orientales y la historia territorial permiten contextualizarlos sin postular una fundación exacta ni un origen único de todas las religiones pastoriles. [243, 244, 245, 246]
 
+## E59.4 · uNkulunkulu, el origen y la mortalidad
+
+En la [[zulu|tradición zulú]], los testimonios de Callaway recogen relatos de origen de la humanidad y de la mortalidad. La interpretación de uNkulunkulu como ser supremo precolonial uniforme es debatida; la traducción misionera del nombre no basta para resolver su significado histórico. [247, 248, 249]
+
 ## Fuentes
 
 1. Smithsonian Institution, Human Origins Program. [Burial](https://humanorigins.si.edu/evidence/behavior/burial).
@@ -947,3 +954,6 @@ En la [[masai|tradición masái]], varias narraciones vinculan a Enkai con la ll
 244. [PHILTAR, University of Cumbria, Maasai Religion](https://www.philtar.ac.uk/encyclopedia/sub/maasai.html).
 245. [A. C. Hollis, The Masai: Their Language and Folklore (1905), Smithsonian Libraries, edición digital](https://library.si.edu/digital-library/book/masaitheirlangua00holl).
 246. [Making the Maasai: revisiting the history of Rift Valley Maa-speakers c.1800–c.1930, Journal of Eastern African Studies 17 (2023)](https://www.tandfonline.com/doi/full/10.1080/17531055.2023.2280932).
+247. [Henry Callaway, The Religious System of the Amazulu, edición digital de la obra del siglo XIX](https://original.sacred-texts.com/afr/rsa/index.htm).
+248. [HRAF, The Religious System of the Amazulu: Izinyanga zokubula, descripción bibliográfica](https://ehrafworldcultures.yale.edu/cultures/fx20/documents/012).
+249. [Whose Unkulunkulu?, Africa, Cambridge University Press](https://www.cambridge.org/core/journals/africa/article/abs/whose-unkulunkulu/87A9C85612C4B1FF5E44CB380B355D99).

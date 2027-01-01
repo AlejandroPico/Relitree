@@ -1,8 +1,12 @@
 ---
 estado: borrador
 fase: E01
-palabras: 16003
+palabras: 16047
 fuentes:
+  - "https://dacb.org/stories/southafrica/shembe-isiah/"
+  - "https://www.bu.edu/missiology/2017/08/15/shembe-isaiah-mdliwamafa-1869-1935/"
+  - "https://www.encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/zulu-religion"
+  - "https://ehrafworldcultures.yale.edu/cultures/fx20/summary"
   - "https://link.springer.com/article/10.1186/s13570-020-00179-w"
   - "https://iupress.org/9780253217622/the-church-of-women/"
   - "https://www.ohioswallow.com/9780821410455/being-maasai/"
@@ -2025,6 +2029,10 @@ Las [[dogon|tradiciones dogón]] se relacionan con el acantilado de Bandiagara, 
 
 La [[masai|religión masái]] se relaciona con comunidades de habla maa en Kenia y Tanzania, no con la totalidad de la población de habla maa. Las tradiciones de Enkai coexisten con iglesias cristianas y variadas formas de participación familiar. El número de miembros de la etnia no debe transformarse en una cifra de adherentes religiosos. [866, 867, 868, 869]
 
+## E59.4 · Zulú: pluralidad en Sudáfrica
+
+En KwaZulu-Natal y otras regiones sudafricanas, la identidad zulú y la práctica ancestral no equivalen a una afiliación religiosa uniforme. La [[zulu|tradición zulú]] convive con denominaciones cristianas, entre ellas iBandla lamaNazaretha de Isaiah Shembe; no se transforma la cifra étnica en número de fieles. [870, 871, 872, 873]
+
 ## Fuentes
 
 - Conrad Hackett y colaboradores. [How the Global Religious Landscape Changed From 2010 to 2020](https://www.pewresearch.org/religion/2025/06/09/how-the-global-religious-landscape-changed-from-2010-to-2020/). Pew Research Center, 2025.
@@ -2996,3 +3004,7 @@ La [[masai|religión masái]] se relaciona con comunidades de habla maa en Kenia
 867. [Thomas Spear y Richard Waller (eds.), Being Maasai: Ethnicity and Identity in East Africa (1993), Ohio University Press](https://www.ohioswallow.com/9780821410455/being-maasai/).
 868. [Dorothy L. Hodgson, The Church of Women: Gendered Encounters between Maasai and Missionaries (2005), Indiana University Press](https://iupress.org/9780253217622/the-church-of-women/).
 869. [Newly evolving pastoral and post-pastoral rangelands of Eastern Africa, Pastoralism (2020)](https://link.springer.com/article/10.1186/s13570-020-00179-w).
+870. [Human Relations Area Files (Yale), Zulu: culture summary](https://ehrafworldcultures.yale.edu/cultures/fx20/summary).
+871. [Zulu Religion, Encyclopedia of Religion, edición electrónica](https://www.encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/zulu-religion).
+872. [Boston University, History of Missiology: Shembe, Isaiah Mdliwamafa](https://www.bu.edu/missiology/2017/08/15/shembe-isaiah-mdliwamafa-1869-1935/).
+873. [Dictionary of African Christian Biography, Shembe, Isaiah Mdliwamafa](https://dacb.org/stories/southafrica/shembe-isiah/).

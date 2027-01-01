@@ -1,8 +1,13 @@
 ---
 estado: borrador
 fase: E01
-palabras: 15598
+palabras: 15635
 fuentes:
+  - "https://www.unizulu.ac.za/royal-reed-dance-umkhosi-womhlanga-provides-educational-info-to-young-women/"
+  - "https://www.gov.za/news/media-advisories/royal-reed-dance-celebrates-25-years-07-sep-2009"
+  - "https://www.ulwaziprogramme.org/zulu-kings-first-fruit-ceremony-umkhosi-wokweshwama/"
+  - "https://dsae.co.za/entry/ukubuyisa/e07437"
+  - "https://paton.ukzn.ac.za/core-collections/nomkhubulwane/"
   - "https://ich.unesco.org/en/decisions/13.COM/10.A.5"
   - "https://ich.unesco.org/es/asistencias/salvaguardia-de-enkipaata-eunoto-y-olng-esherr-tres-ritos-de-paso-a-la-edad-adulta-del-pueblo-masai-00888"
   - "https://ich.unesco.org/en/RL/enkipaata-eunoto-and-olngesherr-three-male-rites-of-passage-of-the-maasai-community-01390"
@@ -1976,6 +1981,10 @@ La [[dogon|religión dogón]] documenta el Sigui sexagenario e itinerante (ciclo
 
 En 2018, UNESCO inscribió tres ritos masculinos de paso masái de Kenia en la lista de salvaguardia urgente: Enkipaata, Eunoto y Olng’esherr. En la [[masai|religión masái]] forman parte de una progresión de responsabilidades entre etapas y generaciones; no son tres fiestas anuales con fecha universal. La documentación patrimonial subraya transmisión de conocimientos y espacios asociados. [793, 794, 795]
 
+## E59.4 · Religión zulú: primicias, cañas y ciclo vital
+
+La [[zulu|tradición zulú]] distingue el ritmo agrícola de las celebraciones reales de primicias, la danza de las cañas recuperada públicamente en el siglo XX y transiciones familiares como umemulo y ukubuyisa, cuyas fechas dependen de sus circunstancias. [796, 797, 798, 799, 800]
+
 ## Fuentes
 
 - U.S. Naval Observatory. [Introduction to Calendars](https://aa.usno.navy.mil/faq/calendars).
@@ -2878,3 +2887,8 @@ En 2018, UNESCO inscribió tres ritos masculinos de paso masái de Kenia en la l
 793. [UNESCO, Enkipaata, Eunoto and Olng’esherr: tres ritos masculinos de paso](https://ich.unesco.org/en/RL/enkipaata-eunoto-and-olngesherr-three-male-rites-of-passage-of-the-maasai-community-01390).
 794. [UNESCO, Proyecto de salvaguardia de Enkipaata, Eunoto y Olng’esherr](https://ich.unesco.org/es/asistencias/salvaguardia-de-enkipaata-eunoto-y-olng-esherr-tres-ritos-de-paso-a-la-edad-adulta-del-pueblo-masai-00888).
 795. [UNESCO, Decisión 13.COM 10.A.5 (2018)](https://ich.unesco.org/en/decisions/13.COM/10.A.5).
+796. [University of KwaZulu-Natal, Alan Paton Centre, Nomkhubulwane](https://paton.ukzn.ac.za/core-collections/nomkhubulwane/).
+797. [Dictionary of South African English, ukubuyisa](https://dsae.co.za/entry/ukubuyisa/e07437).
+798. [The Ulwazi Programme, Zulu Kings First Fruits Ceremony (Umkhosi Wokweshwama)](https://www.ulwaziprogramme.org/zulu-kings-first-fruit-ceremony-umkhosi-wokweshwama/).
+799. [Gobierno de Sudáfrica, Royal Reed Dance celebrates 25 years (2009)](https://www.gov.za/news/media-advisories/royal-reed-dance-celebrates-25-years-07-sep-2009).
+800. [University of Zululand, Royal Reed Dance (Umkhosi Womhlanga) provides educational info to Young Women](https://www.unizulu.ac.za/royal-reed-dance-umkhosi-womhlanga-provides-educational-info-to-young-women/).

@@ -1,8 +1,12 @@
 ---
 estado: borrador
 fase: E01
-palabras: 16324
+palabras: 16365
 fuentes:
+  - "https://umma.umich.edu/objects/vessel-for-serving-beer-ukhamba-2019-1-274/"
+  - "https://spencerart.ku.edu/art/collections-online/object/41857"
+  - "https://spencerart.ku.edu/art/collections-online/object/41883"
+  - "https://www.dsae.co.za/entry/inkatha/e03290"
   - "https://artsandculture.google.com/story/meet-the-maasai-project-fuel/fwVReALoKkv56A"
   - "https://science.nasa.gov/earth/earth-observatory/ol-doinyo-lengai-148042/"
   - "https://volcano.si.edu/volcano.cfm?vn=222120"
@@ -2088,6 +2092,10 @@ Las kanaga, sirige, satimbe y representaciones de animales de la [[dogon|religi�
 
 En la [[masai|entrada masái]], la montaña Ol Doinyo Lengai, conocida como montaña de Dios, constituye un paisaje significativo; los rebaños evocan la subsistencia y el don. Los escudos y los adornos de cuentas son cultura material de usos diversos, no signos confesionales universales. El escudo del nodo del atlas es identificador editorial, no emblema oficial de Enkai. [902, 903, 904, 905]
 
+## E59.4 · Inkatha y materialidad zulú
+
+La [[zulu|religión zulú]] ofrece casos de materialidad religiosa y política: inkatha asociado en ciertas fuentes a la unidad del reino, ukhamba y umsamo en prácticas domésticas. El escudo y la lanza del atlas son identificadores culturales editoriales, no emblema confesional obligatorio. [906, 907, 908, 909]
+
 ## Fuentes
 
 - The Metropolitan Museum of Art. [The Art of South and Southeast Asia: A Resource for Educators](https://resources.metmuseum.org/resources/metpublications/pdf/The_Art_of_South_and_Southeast_Asia_A_Resource_for_Educators.pdf). Apartados de iconografía budista.
@@ -3117,3 +3125,7 @@ En la [[masai|entrada masái]], la montaña Ol Doinyo Lengai, conocida como mont
 903. [Smithsonian Institution, Global Volcanism Program, Ol Doinyo Lengai](https://volcano.si.edu/volcano.cfm?vn=222120).
 904. [NASA Earth Observatory, Ol Doinyo Lengai](https://science.nasa.gov/earth/earth-observatory/ol-doinyo-lengai-148042/).
 905. [Project FUEL, Meet the Maasai, Google Arts & Culture](https://artsandculture.google.com/story/meet-the-maasai-project-fuel/fwVReALoKkv56A).
+906. [Dictionary of South African English, inkatha](https://www.dsae.co.za/entry/inkatha/e03290).
+907. [Spencer Museum of Art, beer pot: usos de recipientes y umsamo](https://spencerart.ku.edu/art/collections-online/object/41883).
+908. [Spencer Museum of Art, beer pot: amasumpa y contexto histórico de la clasificación artística](https://spencerart.ku.edu/art/collections-online/object/41857).
+909. [University of Michigan Museum of Art, Vessel for serving beer (Ukhamba)](https://umma.umich.edu/objects/vessel-for-serving-beer-ukhamba-2019-1-274/).

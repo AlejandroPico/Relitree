@@ -1,9 +1,13 @@
 ---
 estado: completo
 fase: E01
-palabras: 7618
+palabras: 7653
 ficha_resumen: {"Objeto": "Historia y usos de la categoría de religión", "Enfoques": "Definiciones sustantivas, funcionales e históricas", "Lectura de datos": "Afiliación, práctica y creencias"}
 fuentes:
+  - "https://www.encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/zulu-religion"
+  - "https://www.cambridge.org/core/journals/africa/article/abs/whose-unkulunkulu/87A9C85612C4B1FF5E44CB380B355D99"
+  - "https://iupress.org/9780253212054/zulu-thought-patterns-and-symbolism/"
+  - "https://ehrafworldcultures.yale.edu/cultures/fx20/summary"
   - "https://ich.unesco.org/en/RL/enkipaata-eunoto-and-olngesherr-three-male-rites-of-passage-of-the-maasai-community-01390"
   - "https://www.philtar.ac.uk/encyclopedia/sub/maasai.html"
   - "https://www.ohioswallow.com/9780821410455/being-maasai/"
@@ -440,6 +444,10 @@ La [[dogon|religión dogón]] articula familias, hogon, cultos de tierra y socie
 
 La [[masai|religión masái]] muestra por qué la categoría de religión no se limita a la adhesión a un texto o a una iglesia: Enkai como potencia creadora, la oración, las bendiciones domésticas, el cuidado del ganado y las responsabilidades de los grupos de edad articulan dimensiones religiosas y sociales. La denominación monoteísta es comparativa, no una doctrina uniforme, y la identidad masái no implica necesariamente afiliación religiosa tradicional. [101, 102, 103, 104]
 
+## E59.4 · Zulú: relación ancestral y hogar
+
+La [[zulu|religión zulú]] ilustra una tradición sin iglesia ancestral centralizada: las relaciones con amadlozi o amathongo, los ritos de los hogares y la interpretación de la adversidad coexisten con concepciones divinas y afiliaciones cristianas diversas. [105, 106, 107, 108]
+
 ## Fuentes
 
 1. Kevin Schilbrack. [The Concept of Religion](https://plato.stanford.edu/entries/concept-religion/). Stanford Encyclopedia of Philosophy.
@@ -548,3 +556,7 @@ La [[masai|religión masái]] muestra por qué la categoría de religión no se 
 102. [Thomas Spear y Richard Waller (eds.), Being Maasai: Ethnicity and Identity in East Africa (1993), Ohio University Press](https://www.ohioswallow.com/9780821410455/being-maasai/).
 103. [PHILTAR, University of Cumbria, Maasai Religion](https://www.philtar.ac.uk/encyclopedia/sub/maasai.html).
 104. [UNESCO, Enkipaata, Eunoto and Olng’esherr: tres ritos masculinos de paso](https://ich.unesco.org/en/RL/enkipaata-eunoto-and-olngesherr-three-male-rites-of-passage-of-the-maasai-community-01390).
+105. [Human Relations Area Files (Yale), Zulu: culture summary](https://ehrafworldcultures.yale.edu/cultures/fx20/summary).
+106. [Axel-Ivar Berglund, Zulu Thought-Patterns and Symbolism, Indiana University Press](https://iupress.org/9780253212054/zulu-thought-patterns-and-symbolism/).
+107. [Whose Unkulunkulu?, Africa, Cambridge University Press](https://www.cambridge.org/core/journals/africa/article/abs/whose-unkulunkulu/87A9C85612C4B1FF5E44CB380B355D99).
+108. [Zulu Religion, Encyclopedia of Religion, edición electrónica](https://www.encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/zulu-religion).

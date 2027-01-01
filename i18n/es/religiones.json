@@ -1698,8 +1698,8 @@
  },
  "zulu": {
   "nombre": "Religión zulú",
-  "alias": [],
-  "resumen": "Culto a los amadlozi o antepasados, con el creador Unkulunkulu y los adivinos sangoma."
+  "alias": ["Zulú","Zulu","AmaZulu","Religión ancestral zulú","Religión tradicional zulú","Amadlozi","Amathongo","uNkulunkulu","uMvelinqangi","uNomkhubulwane","Sangoma","Isangoma","Ukuthwasa","Ukubuyisa"],
+  "resumen": "Tradiciones religiosas de comunidades zulúes del sureste de África: relaciones con amadlozi o amathongo, concepciones del origen asociadas a uNkulunkulu y uMvelinqangi, especialistas isangoma e inyanga, ritos domésticos y ciclos agrícolas y de edad. Coexisten con diversas prácticas cristianas."
  },
  "zurvanismo": {
   "nombre": "Zurvanismo",

@@ -1,6 +1,8 @@
 # Relitree
 
-**Versión 1.8.215**
+**Versión 1.8.216**
+
+Relitree 1.8.216. E59.4: Religión zulú, 11316 palabras de cuerpo, 15 fotografías documentales distintas con atribución y licencia, ningún esquema nuevo y 49 referencias numeradas. Amadlozi/amathongo, debate sobre uNkulunkulu, uMvelinqangi y uNomkhubulwane; historia del reino, umuzi y umsamo, ukuThwasa, isangoma e inyanga, ukubuyisa, umemulo, ilobolo y ceremonias reales; cultura material y cristianismo zulú, con atención a Shembe. Actualización acumulativa de E01 (03–10), resumen, alias y semilla. E59: 4/6. Siguiente: Culto zar (E59.5, zar).
 
 Relitree 1.8.215. E59.3: Religión masái, 13497 palabras de cuerpo, 15 fotografías documentales distintas con atribución y licencia, ningún esquema nuevo y 47 referencias numeradas. Enkai y la tradición oral; historia territorial; grupos y grados de edad; oloiboni; ritos de paso reconocidos por UNESCO; parentesco, género, cultura material y pluralidad confesional. Actualización acumulativa de E01 (03–10), resumen, alias y semilla. E59: 3/6. Siguiente: Religión zulú (E59.4, zulu).
 

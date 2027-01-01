@@ -1,8 +1,14 @@
 ---
 estado: borrador
 fase: E01
-palabras: 16196
+palabras: 16243
 fuentes:
+  - "https://spencerart.ku.edu/art/collections-online/object/41883"
+  - "https://dsae.co.za/entry/ukubuyisa/e07437"
+  - "https://pubmed.ncbi.nlm.nih.gov/32151201/"
+  - "https://www.cambridge.org/core/journals/africa/article/abs/uniqueness-of-nguni-mediumistic-divination-in-southern-africa/586B8C7EC525663C9350A988AB9E8CF7"
+  - "https://ehrafworldcultures.yale.edu/cultures/fx20/documents/012"
+  - "https://iupress.org/9780253212054/zulu-thought-patterns-and-symbolism/"
   - "https://acervo.socioambiental.org/sites/default/files/documents/L4D00057.pdf"
   - "https://artsandculture.google.com/story/vAUhgNY8qy2WLA"
   - "https://ich.unesco.org/en/RL/enkipaata-eunoto-and-olngesherr-three-male-rites-of-passage-of-the-maasai-community-01390"
@@ -2418,6 +2424,10 @@ En [[dogon|religión dogón]]: Amma/Ama, creador; Nommo, figuras vinculadas al a
 
 En la [[masai|religión masái]], Enkai, Engai y Ngai son variantes del nombre divino; oloiboni o laibon designa un especialista en interpretación ritual y adivinación; ilmurran o moran se refiere a un grado masculino de edad; Enkipaata, Eunoto y Olng’esherr designan ritos interrelacionados de transición, no fechas de un calendario anual. [1079, 1080, 1081, 1082, 1083]
 
+## E59.4 · Vocabulario ritual zulú
+
+En la [[zulu|religión zulú]], amadlozi y amathongo designan relaciones y presencias ancestrales; isangoma e inyanga son términos de especialistas con funciones diferentes y a veces superpuestas; ukuthwasa es llamada/formación ritual; ukubuyisa alude a la incorporación del difunto al mundo ancestral; umsamo designa un espacio doméstico significativo. [1084, 1085, 1086, 1087, 1088, 1089]
+
 ## Fuentes
 
 - Relitree. [Guía para agentes y colaboradores](https://github.com/AlejandroPico/Relitree/blob/main/agentes.md).
@@ -3638,3 +3648,9 @@ En la [[masai|religión masái]], Enkai, Engai y Ngai son variantes del nombre d
 1081. [UNESCO, Enkipaata, Eunoto and Olng’esherr: tres ritos masculinos de paso](https://ich.unesco.org/en/RL/enkipaata-eunoto-and-olngesherr-three-male-rites-of-passage-of-the-maasai-community-01390).
 1082. [National Museums of Kenya, Lenana: The Story of the Famous Maasai Oloiboni](https://artsandculture.google.com/story/vAUhgNY8qy2WLA).
 1083. [Ethnobotany of the Loita Maasai: towards community management of the Forest of the Lost Child, People and Plants Working Paper 8 (2001)](https://acervo.socioambiental.org/sites/default/files/documents/L4D00057.pdf).
+1084. [Axel-Ivar Berglund, Zulu Thought-Patterns and Symbolism, Indiana University Press](https://iupress.org/9780253212054/zulu-thought-patterns-and-symbolism/).
+1085. [HRAF, The Religious System of the Amazulu: Izinyanga zokubula, descripción bibliográfica](https://ehrafworldcultures.yale.edu/cultures/fx20/documents/012).
+1086. [The Uniqueness of Nguni Mediumistic Divination in Southern Africa, Africa](https://www.cambridge.org/core/journals/africa/article/abs/uniqueness-of-nguni-mediumistic-divination-in-southern-africa/586B8C7EC525663C9350A988AB9E8CF7).
+1087. [Ancestral calling, traditional health practitioner training and mental illness: An ethnographic study from rural KwaZulu-Natal, South Africa, Transcultural Psychiatry](https://pubmed.ncbi.nlm.nih.gov/32151201/).
+1088. [Dictionary of South African English, ukubuyisa](https://dsae.co.za/entry/ukubuyisa/e07437).
+1089. [Spencer Museum of Art, beer pot: usos de recipientes y umsamo](https://spencerart.ku.edu/art/collections-online/object/41883).
