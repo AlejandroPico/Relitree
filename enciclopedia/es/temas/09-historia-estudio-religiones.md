@@ -1,8 +1,12 @@
 ---
 estado: borrador
 fase: E01
-palabras: 16018
+palabras: 16102
 fuentes:
+  - "https://hub.institute.min-on.org/publications/singing-as-justice-ateetee-an-arsi-oromo-womens-sung-dispute-resolution-ritual-in-ethiopia"
+  - "https://www.cambridge.org/core/books/abs/oromo-and-the-christian-kingdom-of-ethiopia/oromo-peoples-in-the-medieval-christian-kingdom-of-ethiopia-before-1500/A79AF05A84EC266B2E997CB7C2D56CAD"
+  - "https://academic.oup.com/afraf/article-abstract/74/297/500/32514"
+  - "https://www.si.edu/object/siris_sil_288195"
   - "https://dacb.org/stories/madagascar/ranavalona2/"
   - "https://www.bulac.fr/lecriture-sorabe-une-tradition-encore-vivante-madagascar/index.html"
   - "https://museum.toulouse-metropole.fr/les-multiples-vies-des-reliques-de-madagascar/"
@@ -2223,6 +2227,10 @@ William Newman y Lawrence Principe argumentaron que la oposición moderna entre 
 
 Las investigaciones de Lambek sobre la experiencia de la historia y de Sharp sobre mujeres, migrantes y tromba ofrecen modos de estudiar la relación entre pasado y autoridad sin presuponer tradiciones inmóviles. Las investigaciones de arqueología, la descripción de manuscritos y los registros de ceremonias proporcionan testimonios de escalas diferentes. Los archivos producidos durante la expansión imperial o en tiempos coloniales requieren atención a las posiciones de sus autores; un término misionero como idolatría no define neutralmente los objetos sagrados malgaches. La procedencia de las reliquias de museos también exige análisis y respeto. [1071, 1072, 1073, 1074, 1075]
 
+## Estudios regionales de Waaqeffannaa
+
+Bartels estudió relatos y ritos del oeste de Etiopía, Legesse elaboró estudios sobre gadaa, Hassen reinterpretó fuentes sobre la historia oromo y las investigaciones contemporáneas examinan las deliberaciones éticas, el calendario borana y Ateetee arsi. Cada trabajo tiene una escala, método y periodo determinados. La formulación filosófica de Waaqa, uumaa, ayyaana y safuu no debe confundirse con transcripciones literales de una doctrina única. Las investigaciones sobre la religión en una sociedad plural exigen examinar también las transformaciones y el marco político de sus fuentes. [1076, 1077, 1078, 1079]
+
 ## Fuentes
 
 - Talal Asad. [Genealogies of Religion](https://www.press.jhu.edu/books/title/1644/genealogies-religion). Johns Hopkins University Press, 1993.
@@ -3440,3 +3448,7 @@ Las investigaciones de Lambek sobre la experiencia de la historia y de Sharp sob
 1073. [Muséum de Toulouse, Les multiples vies des reliques de Madagascar](https://museum.toulouse-metropole.fr/les-multiples-vies-des-reliques-de-madagascar/).
 1074. [BULAC, L’écriture sorabe, une tradition encore vivante à Madagascar](https://www.bulac.fr/lecriture-sorabe-une-tradition-encore-vivante-madagascar/index.html).
 1075. [Dictionary of African Christian Biography, Ranavalona II](https://dacb.org/stories/madagascar/ranavalona2/).
+1076. [Lambert Bartels (1983), Oromo Religion: Myths and Rites of the Western Oromo of Ethiopia](https://www.si.edu/object/siris_sil_288195).
+1077. [Asmerom Legesse, Gada: Three Approaches to the Study of African Society, reseña en African Affairs](https://academic.oup.com/afraf/article-abstract/74/297/500/32514).
+1078. [Mohammed Hassen, Oromo Peoples in the Medieval Christian Kingdom of Ethiopia before 1500](https://www.cambridge.org/core/books/abs/oromo-and-the-christian-kingdom-of-ethiopia/oromo-peoples-in-the-medieval-christian-kingdom-of-ethiopia-before-1500/A79AF05A84EC266B2E997CB7C2D56CAD).
+1079. [Lejla Qashu, Singing as Justice: Ateetee, an Arsi Oromo Women's Sung Dispute Resolution Ritual in Ethiopia (2019)](https://hub.institute.min-on.org/publications/singing-as-justice-ateetee-an-arsi-oromo-womens-sung-dispute-resolution-ritual-in-ethiopia).

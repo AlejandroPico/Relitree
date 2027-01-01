@@ -1,9 +1,13 @@
 ---
 estado: completo
 fase: E01
-palabras: 7052
+palabras: 7129
 ficha_resumen: {"Objeto": "Historia y usos de la categoría de religión", "Enfoques": "Definiciones sustantivas, funcionales e históricas", "Lectura de datos": "Afiliación, práctica y creencias"}
 fuentes:
+  - "https://www.tandfonline.com/doi/full/10.1080/00020184.2025.2601355"
+  - "https://www.ajol.info/index.php/ft/article/view/240432"
+  - "https://ejol.aau.edu.et/index.php/EJOSSAH/article/view/6195"
+  - "https://ich.unesco.org/es/RL/el-gada-sistema-sociopolitico-democratico-autoctono-del-pueblo-oromo-01164"
   - "https://2021-2025.state.gov/reports/2023-report-on-international-religious-freedom/madagascar/"
   - "https://academic.oup.com/california-scholarship-online/book/28565"
   - "https://link.springer.com/book/10.1007/978-1-349-73080-3"
@@ -359,6 +363,10 @@ La [[alquimia|alquimia]] muestra la dificultad de clasificar como religión un c
 
 La categoría [[malgache|religión tradicional malgache]] abarca instituciones domésticas, memorias dinásticas, vínculos con lugares, obligaciones y consultas cuyos significados dependen de la región y de la familia. Los razana no forman un panteón uniforme de dioses, ni todos los habitantes participan en el famadihana. El tromba puede actualizar la memoria del poder real en ciertas localidades, y una persona puede combinar el respeto a los antepasados con la afiliación a una iglesia. El caso previene la identificación automática de religión con credo escrito, sacerdocio centralizado o pertenencia exclusiva. [64, 65, 66, 67]
 
+## Waaqeffannaa, fe y organización generacional
+
+La [[waaqeffanna|Waaqeffannaa]] oromo afirma la centralidad de Waaqa como potencia creadora. Sus vínculos con safuu, las bendiciones y determinados especialistas permiten examinar cómo una religión se manifiesta en actos de convivencia y en acontecimientos de la naturaleza. El sistema gadaa, reconocido por UNESCO, constituye una organización sociopolítica de responsabilidades generacionales y deliberación; su participación contemporánea no prueba una afiliación religiosa exclusiva. Distinguir ambas instituciones evita confundir la pertenencia étnica, el gobierno tradicional y la práctica religiosa. [68, 69, 70, 71]
+
 ## Fuentes
 
 1. Kevin Schilbrack. [The Concept of Religion](https://plato.stanford.edu/entries/concept-religion/). Stanford Encyclopedia of Philosophy.
@@ -430,3 +438,7 @@ La categoría [[malgache|religión tradicional malgache]] abarca instituciones d
 65. [Lambek (2002), The Weight of the Past](https://link.springer.com/book/10.1007/978-1-349-73080-3).
 66. [Sharp (1993), The Possessed and the Dispossessed](https://academic.oup.com/california-scholarship-online/book/28565).
 67. [Departamento de Estado de EE. UU., International Religious Freedom Report 2023: Madagascar](https://2021-2025.state.gov/reports/2023-report-on-international-religious-freedom/madagascar/).
+68. [UNESCO, El gada, sistema sociopolítico democrático autóctono del pueblo oromo (2016)](https://ich.unesco.org/es/RL/el-gada-sistema-sociopolitico-democratico-autoctono-del-pueblo-oromo-01164).
+69. [Religious Beliefs among the Oromo: Waaqeffannaa, Christianity and Islam in the Context of Ethnic Identity, Citizenship and Integration](https://ejol.aau.edu.et/index.php/EJOSSAH/article/view/6195).
+70. [The Oromo Doctrine of God, Filosofia Theoretica 11(4)](https://www.ajol.info/index.php/ft/article/view/240432).
+71. [Namummaa: The Indigenous Oromo Relational Philosophy of Conflict Resolution in Ethiopia](https://www.tandfonline.com/doi/full/10.1080/00020184.2025.2601355).

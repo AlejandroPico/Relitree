@@ -1,9 +1,13 @@
 ---
 estado: completo
 fase: E01
-palabras: 8594
+palabras: 8676
 ficha_resumen: {"Objeto": "Evidencias arqueológicas anteriores a los testimonios escritos", "Casos": "África meridional, Asia occidental, meridional, oriental y sudoriental; Europa", "Método": "Contexto, datación e interpretación"}
 fuentes:
+  - "https://www.cambridge.org/core/books/abs/oromo-and-the-christian-kingdom-of-ethiopia/abba-bahreys-zenahu-le-galla-and-its-impact-on-emperor-zadengels-war-against-the-oromo-16031604/D762D16C5E3A11A4CE144C4E947A6673"
+  - "https://www.cambridge.org/core/books/abs/oromo-and-the-christian-kingdom-of-ethiopia/early-interactions-among-the-oromo-christian-and-muslim-peoples-traditions-and-institutions/6166C68D71E89E649ACCC0BFE5128E77"
+  - "https://www.cambridge.org/core/books/abs/oromo-and-the-christian-kingdom-of-ethiopia/homelands-of-the-pastoral-oromo-before-1500/4B675039C4216B3C53A2FAC298B06AA9"
+  - "https://www.cambridge.org/core/books/abs/oromo-and-the-christian-kingdom-of-ethiopia/oromo-peoples-in-the-medieval-christian-kingdom-of-ethiopia-before-1500/A79AF05A84EC266B2E997CB7C2D56CAD"
   - "https://www.sciencedirect.com/science/article/pii/S0277379119303282"
   - "https://pmc.ncbi.nlm.nih.gov/articles/PMC5559028/"
   - "https://www.repository.cam.ac.uk/items/1d5ca8f8-a7f3-43b4-aae1-191350788450"
@@ -581,6 +585,10 @@ La [[alquimia|alquimia grecoegipcia]] se desarrolló sobre tradiciones de trabaj
 
 Las técnicas arqueobotánicas han identificado cultivos relacionados con la expansión austronesia hacia el océano Índico occidental. Estudios radiocarbónicos y genómicos examinan cronologías y procesos complejos de ocupación y ascendencia africana y asiática. Ninguno permite recuperar de manera directa el credo de los primeros pobladores. En [[malgache|Madagascar]] resulta fundamental distinguir el movimiento de las personas y de sus cultivos, la aparición de testimonios materiales y la documentación histórica de ceremonias. La fecha aproximada del árbol es una convención editorial y no prueba de una fundación religiosa. [209, 210, 211]
 
+## Orígenes oromo y fuentes medievales
+
+La investigación de Mohammed Hassen cuestiona la idea de que los oromo llegaron de forma súbita al reino cristiano etíope en el siglo XVI, examinando documentación anterior y procesos de interacción con otras comunidades. Las descripciones de cronistas externos tienen que leerse en su propio marco de conflicto. El parentesco lingüístico de nombres de la divinidad celeste no establece una fecha de origen demostrada de [[waaqeffanna|Waaqeffannaa]]. El atlas conserva su cronología convencional como referencia comparativa, sin presentarla como una fundación identificada. [212, 213, 214, 215]
+
 ## Fuentes
 
 1. Smithsonian Institution, Human Origins Program. [Burial](https://humanorigins.si.edu/evidence/behavior/burial).
@@ -833,3 +841,7 @@ Las técnicas arqueobotánicas han identificado cultivos relacionados con la exp
 209. [Crowther et al. (2016), Ancient crops provide first archaeological signature of the westward Austronesian expansion](https://www.repository.cam.ac.uk/items/1d5ca8f8-a7f3-43b4-aae1-191350788450).
 210. [Pierron et al. (2017), Genomic landscape of human diversity across Madagascar](https://pmc.ncbi.nlm.nih.gov/articles/PMC5559028/).
 211. [Douglass et al. (2019), A critical review of radiocarbon dates clarifies the human settlement of Madagascar](https://www.sciencedirect.com/science/article/pii/S0277379119303282).
+212. [Mohammed Hassen, Oromo Peoples in the Medieval Christian Kingdom of Ethiopia before 1500](https://www.cambridge.org/core/books/abs/oromo-and-the-christian-kingdom-of-ethiopia/oromo-peoples-in-the-medieval-christian-kingdom-of-ethiopia-before-1500/A79AF05A84EC266B2E997CB7C2D56CAD).
+213. [Hassen, The Homelands of the Pastoral Oromo before 1500](https://www.cambridge.org/core/books/abs/oromo-and-the-christian-kingdom-of-ethiopia/homelands-of-the-pastoral-oromo-before-1500/4B675039C4216B3C53A2FAC298B06AA9).
+214. [Hassen, Early Interactions among the Oromo, Christian and Muslim Peoples](https://www.cambridge.org/core/books/abs/oromo-and-the-christian-kingdom-of-ethiopia/early-interactions-among-the-oromo-christian-and-muslim-peoples-traditions-and-institutions/6166C68D71E89E649ACCC0BFE5128E77).
+215. [Hassen, Abba Bahrey’s Zenahu le Galla and its Impact on Emperor Za-Dengel’s War against the Oromo](https://www.cambridge.org/core/books/abs/oromo-and-the-christian-kingdom-of-ethiopia/abba-bahreys-zenahu-le-galla-and-its-impact-on-emperor-zadengels-war-against-the-oromo-16031604/D762D16C5E3A11A4CE144C4E947A6673).

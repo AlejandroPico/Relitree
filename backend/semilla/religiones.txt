@@ -448,7 +448,7 @@ suomenusko|Suomenusko|eur|1995||neo|1|finesa:renacimiento||Reconstrucción moder
 nova-roma|Cultus deorum moderno|eur|1998||neo|1|romana:renacimiento||Reconstrucción contemporánea de la religión romana.
 # --- África ---
 cusita|Religiones cusitas|afr|-3000||mon|2|afr-msa||Tradiciones de comunidades de lenguas cusíticas del Cuerno y África oriental: Waaqa y Gada oromo, instituciones konso, rendille e iraqw entre otras; el parentesco lingüístico no implica una religión única.
-waaqeffanna|Waaqeffanna|afr|500||mon|1|cusita||Religión tradicional del pueblo oromo, hoy en renacimiento.
+waaqeffanna|Waaqeffanna|afr|500||mon|1|cusita||Religión indígena oromo de Etiopía y Kenia: Waaqa creador, ayyaana y safuu, bendiciones, qaalluu e Irreecha; estrechamente relacionada con el sistema sociopolítico gadaa, con variantes regionales y convivencia con cristianismo e islam.
 bori|Bori|afr|1000||cha|1|afr-oeste|sunismo|Culto hausa de posesión por espíritus, vivo junto al islam.
 dinka|Religión dinka|afr|1000||mon|1|nilo||Religión del Nilo Blanco: la divinidad Nhialic y los clanes de maestros del arpón.
 shona|Religión shona|afr|1200||ant|1|bantu||Culto al dios Mwari y a los espíritus ancestrales, ligado al Gran Zimbabue.

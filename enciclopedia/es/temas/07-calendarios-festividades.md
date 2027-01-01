@@ -1,8 +1,11 @@
 ---
 estado: borrador
 fase: E01
-palabras: 15044
+palabras: 15132
 fuentes:
+  - "https://www.africabib.org/rec.php?DB=p&RID=158357469"
+  - "https://iris.unipa.it/handle/10447/323703"
+  - "https://ich.unesco.org/es/RL/el-gada-sistema-sociopolitico-democratico-autoctono-del-pueblo-oromo-01164"
   - "https://horizon.documentation.ird.fr/exl-doc/pleins_textes/divers11-04/02056.pdf"
   - "https://www.3continents.com/en/film/fitampoha/"
   - "https://www.documentation.ird.fr/hor/fdi%3A010036002"
@@ -1896,6 +1899,10 @@ La [[alquimia|alquimia]] histórica relacionó tiempos de calentamiento, cambios
 
 Famadihana, fitampoha y fanompoambe designan acontecimientos que no poseen un calendario nacional uniforme. Las celebraciones familiares de las tierras altas y los servicios dinásticos occidentales tienen participantes, objetos y propósitos diferentes. El conocimiento sobre vintana y andro permite comprender que un tiempo considerado apropiado puede combinarse con el desplazamiento de familiares, los ciclos del trabajo y los recursos disponibles. Deben consultarse las fuentes y autoridades locales antes de asignar periodicidad o fecha a una celebración, evitando convertir testimonios precisos de un evento en prescripciones para todo el país. [755, 756, 757, 758]
 
+## Calendarios oromo: estación, generación y observación celeste
+
+La sucesión de responsabilidades gadaa en ciclos de ocho años no es el mismo fenómeno que el cómputo lunar y estelar de los expertos borana o las celebraciones estacionales de Irreecha. El calendario borana, estudiado mediante observaciones con especialistas, utiliza ciclos propios de nombres de días y meses. Los festivales de petición y gratitud, por su parte, se relacionan con el cambio de estaciones y contextos regionales. No es adecuado convertir una fecha de la celebración pública de Bishoftu en un calendario único de todas las comunidades oromo. [759, 760, 761, 762]
+
 ## Fuentes
 
 - U.S. Naval Observatory. [Introduction to Calendars](https://aa.usno.navy.mil/faq/calendars).
@@ -2761,3 +2768,7 @@ Famadihana, fitampoha y fanompoambe designan acontecimientos que no poseen un ca
 756. [IRD, Le fitampoha de 2004 dans la région nord du Menabe](https://www.documentation.ird.fr/hor/fdi%3A010036002).
 757. [Festival des 3 Continents, Fitampoha (documental)](https://www.3continents.com/en/film/fitampoha/).
 758. [IRD, Vintana-Andro: le destin et les jours](https://horizon.documentation.ird.fr/exl-doc/pleins_textes/divers11-04/02056.pdf).
+759. [UNESCO, El gada, sistema sociopolítico democrático autóctono del pueblo oromo (2016)](https://ich.unesco.org/es/RL/el-gada-sistema-sociopolitico-democratico-autoctono-del-pueblo-oromo-01164).
+760. [Samuel Leykun, Irreecha Ceremony among Shoa Oromo](https://aujssd.ethernet.edu.et/index.php/jssd/article/view/28).
+761. [On the Borana Calendrical System: A Preliminary Field Report](https://iris.unipa.it/handle/10447/323703).
+762. [The reckoning of time by the Borana Hayyantu](https://www.africabib.org/rec.php?DB=p&RID=158357469).

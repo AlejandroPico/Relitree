@@ -1,8 +1,12 @@
 ---
 estado: borrador
 fase: E01
-palabras: 16405
+palabras: 16484
 fuentes:
+  - "https://www.diva-portal.org/smash/get/diva2%3A277262/FULLTEXT01.pdf"
+  - "https://www.ajol.info/index.php/ft/article/view/240432"
+  - "https://academic.oup.com/afraf/article-abstract/74/297/500/32514"
+  - "https://www.si.edu/object/siris_sil_288195"
   - "https://ehess.modelisationsavoirs.fr/sikidy/"
   - "https://www.cambridge.org/core/journals/bulletin-of-the-school-of-oriental-and-african-studies/article/abs/la-tradition-ecrite-arabicomalgache-un-apercu-sur-les-manuscrits-existants/D4908D1A777B47A9514BDC9CAB65095D"
   - "https://www.bulac.fr/lecriture-sorabe-une-tradition-encore-vivante-madagascar/index.html"
@@ -2086,6 +2090,10 @@ Los escritos de [[alquimia|alquimia]] incluyen recetarios técnicos, diálogos, 
 
 En Madagascar, la escritura sorabe de lengua malgache mediante caracteres de origen árabe muestra cómo un sistema gráfico puede adaptarse a conocimientos de genealogía, historia y materia ritual. Su asociación destacada con tradiciones antaimoro no la convierte en un canon de todas las religiones insulares. Los manuscritos deben estudiarse según procedencia, contenido y circulación, y en diálogo con las tradiciones orales y el aprendizaje de los especialistas. La existencia de una tradición de textos no convierte todas las prácticas ancestrales en religiones del libro ni impide el uso de otros sistemas gráficos. [917, 918, 919]
 
+## Oralidad y formulación de los saberes oromo
+
+Los textos de Bartels, Legesse y pensadores posteriores documentan interpretaciones reunidas de distintas comunidades, no un canon único revelado. La tradición de Waaqeffannaa comprende bendiciones, oraciones, genealogías, decisiones colectivas y relatos vinculados a lugares. Los escritos contemporáneos sobre ayyaana, uumaa y safuu ayudan a poner en diálogo esas categorías con la filosofía, sin sustituir el contexto de la transmisión oral. Una fuente académica sobre los oromo occidentales no debe confundirse con un libro sagrado leído por toda la población. [920, 921, 922, 923]
+
 ## Fuentes
 
 - UNESCO. [Tradition of Vedic chanting](https://ich.unesco.org/en/RL/vedic-chanting-00062).
@@ -3132,3 +3140,7 @@ En Madagascar, la escritura sorabe de lengua malgache mediante caracteres de ori
 917. [BULAC, L’écriture sorabe, une tradition encore vivante à Madagascar](https://www.bulac.fr/lecriture-sorabe-une-tradition-encore-vivante-madagascar/index.html).
 918. [La tradition écrite arabico-malgache: un aperçu sur les manuscrits existants](https://www.cambridge.org/core/journals/bulletin-of-the-school-of-oriental-and-african-studies/article/abs/la-tradition-ecrite-arabicomalgache-un-apercu-sur-les-manuscrits-existants/D4908D1A777B47A9514BDC9CAB65095D).
 919. [EHESS, SIKIDY: recherches sur les savoirs traditionnels](https://ehess.modelisationsavoirs.fr/sikidy/).
+920. [Lambert Bartels (1983), Oromo Religion: Myths and Rites of the Western Oromo of Ethiopia](https://www.si.edu/object/siris_sil_288195).
+921. [Asmerom Legesse, Gada: Three Approaches to the Study of African Society, reseña en African Affairs](https://academic.oup.com/afraf/article-abstract/74/297/500/32514).
+922. [The Oromo Doctrine of God, Filosofia Theoretica 11(4)](https://www.ajol.info/index.php/ft/article/view/240432).
+923. [Being and Becoming Oromo: Historical and Anthropological Enquiries](https://www.diva-portal.org/smash/get/diva2%3A277262/FULLTEXT01.pdf).

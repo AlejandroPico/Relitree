@@ -1,8 +1,12 @@
 ---
 estado: borrador
 fase: E01
-palabras: 15438
+palabras: 15517
 fuentes:
+  - "https://www.tandfonline.com/doi/full/10.1080/09637494.2017.1348016"
+  - "https://epub.uni-bayreuth.de/id/eprint/2059/"
+  - "https://dergipark.org.tr/en/pub/antropolojidergisi/article/798859"
+  - "https://ejol.aau.edu.et/index.php/EJOSSAH/article/view/6195"
   - "https://2021-2025.state.gov/reports/2023-report-on-international-religious-freedom/madagascar/"
   - "https://academic.oup.com/california-scholarship-online/book/28565"
   - "https://www.cambridge.org/core/books/abs/sacred-species-and-sites/role-of-taboos-and-traditional-beliefs-in-aquatic-conservation-in-madagascar/C629FC6AE555BF8F8E7699A60639323F"
@@ -1944,6 +1948,10 @@ La [[alquimia|alquimia]] grecoegipcia, árabe y latina se documenta mediante tex
 
 Las tradiciones ancestrales de Madagascar se entrecruzan con el cristianismo, el islam y otras identificaciones religiosas. Las fuentes recientes de libertad religiosa distinguen la pertenencia declarada de la combinación de prácticas. Un mapa de afiliaciones exclusivas no mide por sí mismo el respeto a una sepultura familiar, las obligaciones de fady o la veneración de antepasados. Tampoco cabe atribuir a todos los malgaches observancias idénticas. La cartografía debe reconocer esta pluralidad y evitar sumar categorías como si se tratara de conjuntos estadísticos que nunca se superponen. [830, 831, 832]
 
+## Diversidad confesional oromo
+
+El pueblo oromo incluye comunidades musulmanas, cristianas y practicantes de la religión indígena. La creciente visibilidad pública de Waaqeffannaa e Irreecha no equivale a una conversión de todas las personas que participan en un acto cultural. Las cifras históricas de censos y estudios de adscripción dependen de la forma de preguntar y de la época de la medición. La representación cartográfica debe distinguir el ámbito geográfico y cultural de la tradición de los datos cuantitativos de afiliación religiosa estricta. [833, 834, 835, 836]
+
 ## Fuentes
 
 - Conrad Hackett y colaboradores. [How the Global Religious Landscape Changed From 2010 to 2020](https://www.pewresearch.org/religion/2025/06/09/how-the-global-religious-landscape-changed-from-2010-to-2020/). Pew Research Center, 2025.
@@ -2878,3 +2886,7 @@ Las tradiciones ancestrales de Madagascar se entrecruzan con el cristianismo, el
 830. [Andriamarovololona y Jones (2012), The role of taboos and traditional beliefs in aquatic conservation in Madagascar](https://www.cambridge.org/core/books/abs/sacred-species-and-sites/role-of-taboos-and-traditional-beliefs-in-aquatic-conservation-in-madagascar/C629FC6AE555BF8F8E7699A60639323F).
 831. [Sharp (1993), The Possessed and the Dispossessed](https://academic.oup.com/california-scholarship-online/book/28565).
 832. [Departamento de Estado de EE. UU., International Religious Freedom Report 2023: Madagascar](https://2021-2025.state.gov/reports/2023-report-on-international-religious-freedom/madagascar/).
+833. [Religious Beliefs among the Oromo: Waaqeffannaa, Christianity and Islam in the Context of Ethnic Identity, Citizenship and Integration](https://ejol.aau.edu.et/index.php/EJOSSAH/article/view/6195).
+834. [Oromo’s religious conversion in Ethiopia: Historical perspective](https://dergipark.org.tr/en/pub/antropolojidergisi/article/798859).
+835. [Pilgrimages and Syncretism: Religious Transformation Among the Arsi Oromo of Ethiopia](https://epub.uni-bayreuth.de/id/eprint/2059/).
+836. [Religion and politics in post-1991 Ethiopia: making sense of Bryan S. Turner’s Managing Religions](https://www.tandfonline.com/doi/full/10.1080/09637494.2017.1348016).

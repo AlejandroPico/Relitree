@@ -1,8 +1,12 @@
 ---
 estado: borrador
 fase: E01
-palabras: 15767
+palabras: 15845
 fuentes:
+  - "https://www.tandfonline.com/doi/full/10.1080/09637494.2017.1348016"
+  - "https://www.sciencedirect.com/science/article/pii/S2590291123001493"
+  - "https://aujssd.ethernet.edu.et/index.php/jssd/article/view/28"
+  - "https://ich.unesco.org/es/RL/el-gada-sistema-sociopolitico-democratico-autoctono-del-pueblo-oromo-01164"
   - "https://www.metmuseum.org/art/collection/search/317882"
   - "https://australian.museum/about/history/exhibitions/death-the-last-taboo/burial-madagascar/"
   - "https://whc.unesco.org/en/list/950/"
@@ -1998,6 +2002,10 @@ La relación simbólica entre Sol y oro, Luna y plata, imágenes de matrimonio a
 
 Las tumbas reales de Ambohimanga y las esculturas funerarias aloalo de tradición mahafaly ofrecen dos ejemplos regionalmente diferenciados de la materialización de la memoria. Un lugar de sepultura puede vincular el linaje a un territorio, mientras una talla puede expresar relación con los antepasados sin ser un retrato literal del muerto. La función depende de la historia del objeto y de quienes lo conservan. Es necesario distinguir piezas encargadas para tumbas, ejemplares de colecciones etnográficas y obras posteriores creadas para circular en el mercado artístico. [857, 858, 859]
 
+## Irreecha: plantas, agua y espacio ritual
+
+Las acciones de gracias de Irreecha incorporan en determinadas celebraciones hierba verde, flores o contacto con el agua en paisajes venerados. Su significado se comprende por las relaciones con Waaqa, la experiencia estacional y la pertenencia comunitaria. Los bienes de uso cotidiano, las prendas y los bastones relacionados con instituciones específicas no constituyen una iconografía universal de seres divinos. Es fundamental distinguir emblemas actuales del gadaa, símbolos de organizaciones contemporáneas y las manifestaciones rituales documentadas a escala local. [860, 861, 862, 863]
+
 ## Fuentes
 
 - The Metropolitan Museum of Art. [The Art of South and Southeast Asia: A Resource for Educators](https://resources.metmuseum.org/resources/metpublications/pdf/The_Art_of_South_and_Southeast_Asia_A_Resource_for_Educators.pdf). Apartados de iconografía budista.
@@ -2981,3 +2989,7 @@ Las tumbas reales de Ambohimanga y las esculturas funerarias aloalo de tradició
 857. [UNESCO, Colina real de Ambohimanga](https://whc.unesco.org/en/list/950/).
 858. [Australian Museum, Burial – Madagascar](https://australian.museum/about/history/exhibitions/death-the-last-taboo/burial-madagascar/).
 859. [Metropolitan Museum of Art, Aloalo (funerary sculpture)](https://www.metmuseum.org/art/collection/search/317882).
+860. [UNESCO, El gada, sistema sociopolítico democrático autóctono del pueblo oromo (2016)](https://ich.unesco.org/es/RL/el-gada-sistema-sociopolitico-democratico-autoctono-del-pueblo-oromo-01164).
+861. [Samuel Leykun, Irreecha Ceremony among Shoa Oromo](https://aujssd.ethernet.edu.et/index.php/jssd/article/view/28).
+862. [Exploring natural resource conservation mechanisms in Oromo orature: Ecopoetic study of selected Maccaa Oromo agricultural rites](https://www.sciencedirect.com/science/article/pii/S2590291123001493).
+863. [Religion and politics in post-1991 Ethiopia: making sense of Bryan S. Turner’s Managing Religions](https://www.tandfonline.com/doi/full/10.1080/09637494.2017.1348016).

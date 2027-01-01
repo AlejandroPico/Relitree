@@ -1,8 +1,13 @@
 ---
 estado: borrador
 fase: E01
-palabras: 15622
+palabras: 15698
 fuentes:
+  - "https://www.cardeth.org/wp-content/uploads/2021/03/Gadaa-System-and-Womens-Rights.pdf"
+  - "https://hub.institute.min-on.org/publications/singing-as-justice-ateetee-an-arsi-oromo-womens-sung-dispute-resolution-ritual-in-ethiopia"
+  - "https://aujssd.ethernet.edu.et/index.php/jssd/article/view/28"
+  - "https://www.tandfonline.com/doi/full/10.1080/00020184.2025.2601355"
+  - "https://www.ajol.info/index.php/ft/article/view/240432"
   - "https://www.sciencedirect.com/science/article/pii/S0315086097921595"
   - "https://www.bulac.fr/lecriture-sorabe-une-tradition-encore-vivante-madagascar/index.html"
   - "https://www.persee.fr/doc/outre_0300-9513_1968_num_55_199_1459"
@@ -2317,6 +2322,10 @@ Una recensión es una forma textual identificable dentro de la transmisión de u
 
 Razana designa antepasados y muertos en contextos de memoria familiar; fady comprende diversas prohibiciones, y hasina remite a dimensiones de autoridad y sacralidad. Famadihana se refiere a prácticas de renovación funeraria; tromba a tradiciones de posesión; aloalo a determinadas esculturas funerarias, dady a reliquias ancestrales dinásticas en contextos sakalava, y sikidy a tradiciones geománticas de consulta. Sorabe identifica la escritura arábigo-malgache. Estas glosas ayudan a orientarse, pero su aplicación requiere precisar región, historia, uso y fuente; no constituyen una lista uniforme de dogmas. [1022, 1023, 1024, 1025, 1026]
 
+## Conceptos oromo: Waaqa, safuu y gadaa
+
+Waaqa es la referencia divina creadora; ayyaana aparece en contextos de mediación o manifestación y uumaa designa lo creado. Safuu remite al orden moral y namummaa a la condición humana en relación. Qaalluu identifica autoridades rituales, mientras Abbaa Gadaa designa un cargo del sistema sociopolítico. Irreecha es una forma de acción de gracias estacional; siiqqee y Ateetee poseen especial relevancia para estudiar las instituciones y prácticas femeninas. Las traducciones dependen de región, género textual y contexto. [1027, 1028, 1029, 1030, 1031]
+
 ## Fuentes
 
 - Relitree. [Guía para agentes y colaboradores](https://github.com/AlejandroPico/Relitree/blob/main/agentes.md).
@@ -3480,3 +3489,8 @@ Razana designa antepasados y muertos en contextos de memoria familiar; fady comp
 1024. [The Sakalava, Origins of the First Malagasy Empire (1968)](https://www.persee.fr/doc/outre_0300-9513_1968_num_55_199_1459).
 1025. [BULAC, L’écriture sorabe, une tradition encore vivante à Madagascar](https://www.bulac.fr/lecriture-sorabe-une-tradition-encore-vivante-madagascar/index.html).
 1026. [Ascher (1997), Malagasy Sikidy: A Case in Ethnomathematics](https://www.sciencedirect.com/science/article/pii/S0315086097921595).
+1027. [The Oromo Doctrine of God, Filosofia Theoretica 11(4)](https://www.ajol.info/index.php/ft/article/view/240432).
+1028. [Namummaa: The Indigenous Oromo Relational Philosophy of Conflict Resolution in Ethiopia](https://www.tandfonline.com/doi/full/10.1080/00020184.2025.2601355).
+1029. [Samuel Leykun, Irreecha Ceremony among Shoa Oromo](https://aujssd.ethernet.edu.et/index.php/jssd/article/view/28).
+1030. [Lejla Qashu, Singing as Justice: Ateetee, an Arsi Oromo Women's Sung Dispute Resolution Ritual in Ethiopia (2019)](https://hub.institute.min-on.org/publications/singing-as-justice-ateetee-an-arsi-oromo-womens-sung-dispute-resolution-ritual-in-ethiopia).
+1031. [Gadaa System and Women's Rights](https://www.cardeth.org/wp-content/uploads/2021/03/Gadaa-System-and-Womens-Rights.pdf).
