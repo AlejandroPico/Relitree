@@ -1,8 +1,11 @@
 ---
 estado: borrador
 fase: E01
-palabras: 15474
+palabras: 15507
 fuentes:
+  - "https://www.cambridge.org/core/journals/journal-of-african-history/article/abs/development-of-an-african-catholic-church-in-the-kingdom-of-kongo-149117501/2FB5AD22282AF36704DE49E593623693"
+  - "https://www.si.edu/object/siris_sil_196520"
+  - "https://iupress.org/9780253208088/death-and-the-invisible-powers/"
   - "https://www.tandfonline.com/doi/full/10.1080/17411912.2021.2008264"
   - "https://journal.ru.ac.za/index.php/africanmusic/article/view/1828"
   - "https://omeka-s.grinnell.edu/s/MusicalInstruments/page/bira"
@@ -1954,6 +1957,10 @@ La Ley 97-031 de 20 de agosto de 1997 estableció el 10 de enero como celebraci�
 
 La [[shona|religión shona]] combina ciclos agrícolas y biográficos. Las peticiones colectivas de lluvia, las reuniones bira y la ceremonia posfuneraria kurova guva se ajustan a condiciones y responsabilidades locales, no a fechas universales. Los estudios sobre Njelele y los ritos zezuru permiten reconocer escalas de tiempo diferentes. [782, 783, 784, 785]
 
+## E59.1 · Kongo: ciclos vitales e instituciones
+
+Los ritos de memoria y las asociaciones de la [[kongo|religión kongo]] se organizan por necesidades familiares y colectivas. La conversión cristiana desde 1491 incorporó ciclos litúrgicos diversos. No hay un calendario pan-kongo demostrado. [786, 787, 788]
+
 ## Fuentes
 
 - U.S. Naval Observatory. [Introduction to Calendars](https://aa.usno.navy.mil/faq/calendars).
@@ -2846,3 +2853,6 @@ La [[shona|religión shona]] combina ciclos agrícolas y biográficos. Las petic
 783. [Grinnell College, Musical Instruments: Bira](https://omeka-s.grinnell.edu/s/MusicalInstruments/page/bira).
 784. [Carrying spirit in song: music and the making of ancestors at Zezuru kurova guva ceremonies](https://journal.ru.ac.za/index.php/africanmusic/article/view/1828).
 785. [Outside the house, there are no laws: musical practice and ritual dynamics at Shona kurova guva ceremonies](https://www.tandfonline.com/doi/full/10.1080/17411912.2021.2008264).
+786. [Simon Bockie, Death and the Invisible Powers (1993), Indiana University Press](https://iupress.org/9780253208088/death-and-the-invisible-powers/).
+787. [John M. Janzen, Lemba, 1650–1930: A Drum of Affliction in Africa and the New World, Smithsonian](https://www.si.edu/object/siris_sil_196520).
+788. [John Thornton, The Development of an African Catholic Church in the Kingdom of Kongo, 1491–1750](https://www.cambridge.org/core/journals/journal-of-african-history/article/abs/development-of-an-african-catholic-church-in-the-kingdom-of-kongo-149117501/2FB5AD22282AF36704DE49E593623693).

@@ -1,8 +1,14 @@
 ---
 estado: borrador
 fase: E01
-palabras: 16056
+palabras: 16099
 fuentes:
+  - "https://www.metmuseum.org/art/collection/search/311034"
+  - "https://africa.si.edu/collection/selected-artwork/2306"
+  - "https://www.metmuseum.org/art/collection/search/312221"
+  - "https://www.metmuseum.org/art/collection/search/844658"
+  - "https://www1.seattleartmuseum.org/Exhibit/Archive/longsteps/f2.htm"
+  - "https://www.si.edu/object/religion-and-society-central-africa-bakongo-lower-zaire-wyatt-macgaffey%3Asiris_sil_299870"
   - "https://ulspace.ul.ac.za/server/api/core/bitstreams/54e5d333-55b4-4d56-bb93-070f45645f50/content"
   - "https://journal.ru.ac.za/index.php/africanmusic/article/view/1828"
   - "https://omeka-s.grinnell.edu/s/MusicalInstruments/item/1828"
@@ -2387,6 +2393,10 @@ Iskoki: plural de iska aplicado a entidades espirituales en contextos hausa; mag
 
 Vocabulario de [[shona|religión shona]]: Mwari, potestad suprema; mudzimu/vadzimu, antepasado/antepasados; mhondoro, potestad ancestral territorial; svikiro/masvikiro, médium/médiums; n’anga, especialista tradicional; mutupo, pertenencia totémica de linaje; bira, reunión ceremonial; mbira dzavadzimu, lamelófono; hosho, sonajas; kurova guva, reconocimiento ritual del difunto como antepasado. Las funciones varían según localidad y época. [1059, 1060, 1061, 1062, 1063, 1064]
 
+## E59.1 · Kongo: vocabulario de mediación
+
+En [[kongo|religión kongo]], Nzambi designa una potencia suprema; kalunga expresa entre otros sentidos un límite acuático/cosmológico; dikenga, cosmograma; nkisi/minkisi, objeto(s) de poder; nganga/banganga, especialista(s); bilongo, materiales rituales; nkondi, categoría de nkisi; tumba/mintadi, figuras funerarias en contextos precisos. [1065, 1066, 1067, 1068, 1069, 1070]
+
 ## Fuentes
 
 - Relitree. [Guía para agentes y colaboradores](https://github.com/AlejandroPico/Relitree/blob/main/agentes.md).
@@ -3588,3 +3598,9 @@ Vocabulario de [[shona|religión shona]]: Mwari, potestad suprema; mudzimu/vadzi
 1062. [Grinnell College, mbira dzavadzimu](https://omeka-s.grinnell.edu/s/MusicalInstruments/item/1828).
 1063. [Carrying spirit in song: music and the making of ancestors at Zezuru kurova guva ceremonies](https://journal.ru.ac.za/index.php/africanmusic/article/view/1828).
 1064. [Making sense of African thought in social work practice in Zimbabwe](https://ulspace.ul.ac.za/server/api/core/bitstreams/54e5d333-55b4-4d56-bb93-070f45645f50/content).
+1065. [Wyatt MacGaffey, Religion and Society in Central Africa: The BaKongo of Lower Zaire (1986), registro Smithsonian](https://www.si.edu/object/religion-and-society-central-africa-bakongo-lower-zaire-wyatt-macgaffey%3Asiris_sil_299870).
+1066. [K. Kia Bunseki Fu-Kiau, interpretación del cosmograma, Seattle Art Museum](https://www1.seattleartmuseum.org/Exhibit/Archive/longsteps/f2.htm).
+1067. [Metropolitan Museum, female nkisi](https://www.metmuseum.org/art/collection/search/844658).
+1068. [Metropolitan Museum, nkisi n’kondi](https://www.metmuseum.org/art/collection/search/312221).
+1069. [Smithsonian, Kongo funerary figures](https://africa.si.edu/collection/selected-artwork/2306).
+1070. [Metropolitan Museum, Seated tumba](https://www.metmuseum.org/art/collection/search/311034).

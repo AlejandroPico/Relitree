@@ -1,8 +1,14 @@
 ---
 estado: borrador
 fase: E01
-palabras: 16464
+palabras: 16501
 fuentes:
+  - "https://www.cdamm.org/articles/simon-kimbangu"
+  - "https://www.cdamm.org/articles/kimpa-vita"
+  - "https://uncpress.org/9781469641249/the-art-of-conversion/"
+  - "https://www.cambridge.org/core/journals/history-in-africa/article/abs/early-kongoportuguese-relations-a-new-interpretation/C95718D26B637EED40EA095DC4A1D69F"
+  - "https://www.cambridge.org/core/books/abs/converting-rulers/miracles-of-kongo-14801530/798F7460C67C473D52D08466AAE3A2D0"
+  - "https://whc.unesco.org/es/list/1511"
   - "https://iupress.org/9780253212887/voices-from-the-rocks/"
   - "https://media.unesco.org/sites/default/files/webform/mow001/zimbabwe_nehanda_kaguvi_en.pdf"
   - "https://www.cambridge.org/core/journals/history-in-africa/article/abs/an-innocent-woman-unjustly-accused-charwe-medium-of-the-nehanda-mhondoro-spirit-and-the-189697-central-shona-rising-in-zimbabwe/466CA1C5269F9CAB07A83F64E45FBAF1"
@@ -2293,6 +2299,10 @@ La historiografía del [[vodun|vodún]] incluye el estudio de instituciones de D
 
 El estudio de la [[shona|religión shona]] combina arqueología de Gran Zimbabue, historia de Matobo, etnografía de médiums y análisis crítico de Charwe, la médium de Nehanda. Una foto colonial exige examinar sus condiciones de producción; tampoco puede proyectarse la memoria nacional posterior sobre el papel histórico preciso de cada persona. [1109, 1110, 1111, 1112, 1113]
 
+## E59.1 · Kongo: conversión, fuentes y profetismo
+
+El estudio de la [[kongo|religión kongo]] combina patrimonio, archivos en kikongo, cartas de Afonso, cultura visual y crítica de fuentes coloniales. La conversión de 1491, el antonianismo de Kimpa Vita y el kimbanguismo moderno son procesos diferenciados. [1114, 1115, 1116, 1117, 1118, 1119]
+
 ## Fuentes
 
 - Talal Asad. [Genealogies of Religion](https://www.press.jhu.edu/books/title/1644/genealogies-religion). Johns Hopkins University Press, 1993.
@@ -3548,3 +3558,9 @@ El estudio de la [[shona|religión shona]] combina arqueología de Gran Zimbabue
 1111. [An Innocent Woman, Unjustly Accused? Charwe, Medium of the Nehanda Mhondoro Spirit, and the 1896–97 Central Shona Rising in Zimbabwe](https://www.cambridge.org/core/journals/history-in-africa/article/abs/an-innocent-woman-unjustly-accused-charwe-medium-of-the-nehanda-mhondoro-spirit-and-the-189697-central-shona-rising-in-zimbabwe/466CA1C5269F9CAB07A83F64E45FBAF1).
 1112. [UNESCO, expediente de candidatura documental Nehanda y Kaguvi](https://media.unesco.org/sites/default/files/webform/mow001/zimbabwe_nehanda_kaguvi_en.pdf).
 1113. [Terence Ranger, Voices from the Rocks: Nature, Culture, and History in the Matopos Hills of Zimbabwe, Indiana University Press (1999)](https://iupress.org/9780253212887/voices-from-the-rocks/).
+1114. [UNESCO, Mbanza Kongo, vestigios de la capital del antiguo reino](https://whc.unesco.org/es/list/1511).
+1115. [Alan Strathern, The Miracles of Kongo, 1480–1530, Cambridge University Press](https://www.cambridge.org/core/books/abs/converting-rulers/miracles-of-kongo-14801530/798F7460C67C473D52D08466AAE3A2D0).
+1116. [John Thornton, Early Kongo-Portuguese Relations: A New Interpretation](https://www.cambridge.org/core/journals/history-in-africa/article/abs/early-kongoportuguese-relations-a-new-interpretation/C95718D26B637EED40EA095DC4A1D69F).
+1117. [Cécile Fromont, The Art of Conversion: Christian Visual Culture in the Kingdom of Kongo, UNC Press](https://uncpress.org/9781469641249/the-art-of-conversion/).
+1118. [Centre for the Critical Study of Apocalyptic and Millenarian Movements, Kimpa Vita](https://www.cdamm.org/articles/kimpa-vita).
+1119. [Centre for the Critical Study of Apocalyptic and Millenarian Movements, Simon Kimbangu](https://www.cdamm.org/articles/simon-kimbangu).

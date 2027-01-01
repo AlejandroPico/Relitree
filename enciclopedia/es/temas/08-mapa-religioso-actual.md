@@ -1,8 +1,12 @@
 ---
 estado: borrador
 fase: E01
-palabras: 15874
+palabras: 15910
 fuentes:
+  - "https://artmuseum.princeton.edu/exhibitions-events/exhibitions/kongo-across-waters"
+  - "https://academic.oup.com/reference/62328/reference-article-abstract/553798775"
+  - "https://www.afrikamuseum.be/en/discover/history_articles/kongo-kingdom"
+  - "https://whc.unesco.org/es/list/1511"
   - "https://2021-2025.state.gov/wp-content/uploads/2024/05/547499_ZIMBABWE-2023-INTERNATIONAL-RELIGIOUS-FREEDOM-REPORT.pdf"
   - "https://www.tandfonline.com/doi/full/10.1080/17411912.2021.2008264"
   - "https://whc.unesco.org/en/list/306/"
@@ -2000,6 +2004,10 @@ El censo de Benín de 2013 registró un 11,6 % de su población en la categoría
 
 La [[shona|tradición shona]] se sitúa principalmente en Zimbabue y áreas vecinas, mientras los santuarios de Matobo forman un paisaje compartido entre varios grupos. Las estadísticas estatales de afiliación cristiana y tradicional exclusiva no miden la participación ancestral dentro de familias, ni permiten calcular una población religiosa shona por equivalencia con una identidad lingüística. [853, 854, 855, 856]
 
+## E59.1 · Kongo: bajo Congo y diáspora
+
+La [[kongo|religión kongo]] se documenta en el bajo Congo, norte angoleño y espacios próximos. Su legado atlántico no equivale a reproducción literal de todas las instituciones. Las estadísticas estatales no constituyen una cifra de practicantes kongo. [857, 858, 859, 860]
+
 ## Fuentes
 
 - Conrad Hackett y colaboradores. [How the Global Religious Landscape Changed From 2010 to 2020](https://www.pewresearch.org/religion/2025/06/09/how-the-global-religious-landscape-changed-from-2010-to-2020/). Pew Research Center, 2025.
@@ -2958,3 +2966,7 @@ La [[shona|tradición shona]] se sitúa principalmente en Zimbabue y áreas veci
 854. [UNESCO, Matobo Hills](https://whc.unesco.org/en/list/306/).
 855. [Outside the house, there are no laws: musical practice and ritual dynamics at Shona kurova guva ceremonies](https://www.tandfonline.com/doi/full/10.1080/17411912.2021.2008264).
 856. [US Department of State, 2023 International Religious Freedom Report: Zimbabwe](https://2021-2025.state.gov/wp-content/uploads/2024/05/547499_ZIMBABWE-2023-INTERNATIONAL-RELIGIOUS-FREEDOM-REPORT.pdf).
+857. [UNESCO, Mbanza Kongo, vestigios de la capital del antiguo reino](https://whc.unesco.org/es/list/1511).
+858. [AfricaMuseum, The Kongo Kingdom](https://www.afrikamuseum.be/en/discover/history_articles/kongo-kingdom).
+859. [John M. Janzen, Kongo Atlantic Diaspora, Oxford Bibliographies](https://academic.oup.com/reference/62328/reference-article-abstract/553798775).
+860. [Princeton University Art Museum, Kongo Across the Waters](https://artmuseum.princeton.edu/exhibitions-events/exhibitions/kongo-across-waters).

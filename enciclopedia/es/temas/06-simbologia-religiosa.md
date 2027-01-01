@@ -1,8 +1,12 @@
 ---
 estado: borrador
 fase: E01
-palabras: 16192
+palabras: 16231
 fuentes:
+  - "https://uncpress.org/9781469641249/the-art-of-conversion/"
+  - "https://www.metmuseum.org/art/collection/search/311034"
+  - "https://www.metmuseum.org/art/collection/search/844658"
+  - "https://www1.seattleartmuseum.org/Exhibit/Archive/longsteps/f2.htm"
   - "https://ulspace.ul.ac.za/server/api/core/bitstreams/54e5d333-55b4-4d56-bb93-070f45645f50/content"
   - "https://journals.co.za/doi/full/10.10520/ejc-atjack_v1_nse1_a13"
   - "https://ich.unesco.org/en/RL/art-of-crafting-and-playing-mbira-sansi-the-finger-plucking-traditional-musical-instrument-in-malawi-and-zimbabwe-01541"
@@ -2063,6 +2067,10 @@ Los [[vodun|asen]] fon son altares memoriales cuyo diseño puede remitir a una p
 
 La simbología [[shona|shona]] comprende nombres totémicos de linaje, relaciones humano-animal y vínculos con lugares. Las aves talladas de Gran Zimbabue son testimonios arqueológicos de significado discutido; su transformación en emblema nacional no demuestra una interpretación religiosa única. La mbira y los lugares de Matobo adquieren significado a través de prácticas situadas. [888, 889, 890, 891, 892]
 
+## E59.1 · Kongo: dikenga, minkisi y cruz
+
+En la [[kongo|religión kongo]], el cosmograma dikenga se interpreta en relación con el ciclo solar y kalunga; no toda cruz es evidencia de tal significado. Los minkisi, mintadi, phemba y crucifijos históricos pertenecen a distintas prácticas y contextos documentados. [893, 894, 839, 895, 896]
+
 ## Fuentes
 
 - The Metropolitan Museum of Art. [The Art of South and Southeast Asia: A Resource for Educators](https://resources.metmuseum.org/resources/metpublications/pdf/The_Art_of_South_and_Southeast_Asia_A_Resource_for_Educators.pdf). Apartados de iconografía budista.
@@ -3079,3 +3087,7 @@ La simbología [[shona|shona]] comprende nombres totémicos de linaje, relacione
 890. [UNESCO, Art of crafting and playing Mbira/Sansi](https://ich.unesco.org/en/RL/art-of-crafting-and-playing-mbira-sansi-the-finger-plucking-traditional-musical-instrument-in-malawi-and-zimbabwe-01541).
 891. [Human–Animal Relationships among the Shona](https://journals.co.za/doi/full/10.10520/ejc-atjack_v1_nse1_a13).
 892. [Making sense of African thought in social work practice in Zimbabwe](https://ulspace.ul.ac.za/server/api/core/bitstreams/54e5d333-55b4-4d56-bb93-070f45645f50/content).
+893. [K. Kia Bunseki Fu-Kiau, interpretación del cosmograma, Seattle Art Museum](https://www1.seattleartmuseum.org/Exhibit/Archive/longsteps/f2.htm).
+894. [Metropolitan Museum, female nkisi](https://www.metmuseum.org/art/collection/search/844658).
+895. [Metropolitan Museum, Seated tumba](https://www.metmuseum.org/art/collection/search/311034).
+896. [Cécile Fromont, The Art of Conversion: Christian Visual Culture in the Kingdom of Kongo, UNC Press](https://uncpress.org/9781469641249/the-art-of-conversion/).

@@ -2286,8 +2286,8 @@
  },
  "kongo": {
   "nombre": "Religión kongo",
-  "alias": [],
-  "resumen": "Cosmología del reino del Kongo: Nzambi, los antepasados y los objetos de poder nkisi."
+  "alias": ["Kongo","Bakongo","Religión tradicional kongo","Nzambi","Dikenga","Minkisi","Nkisi"],
+  "resumen": "Tradiciones de los pueblos de lengua kikongo del bajo Congo y regiones vecinas: Nzambi, antepasados, bisimbi, kalunga, cosmograma dikenga, minkisi y banganga. La historia del reino de Kongo integra desde 1491 formas propias de cristianismo, el profetismo de Kimpa Vita y el legado atlántico; no equivale a todo el Congo moderno ni al kimbanguismo."
  },
  "masai": {
   "nombre": "Religión masái",

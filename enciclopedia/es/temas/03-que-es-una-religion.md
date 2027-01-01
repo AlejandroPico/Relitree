@@ -1,9 +1,12 @@
 ---
 estado: completo
 fase: E01
-palabras: 7475
+palabras: 7515
 ficha_resumen: {"Objeto": "Historia y usos de la categoría de religión", "Enfoques": "Definiciones sustantivas, funcionales e históricas", "Lectura de datos": "Afiliación, práctica y creencias"}
 fuentes:
+  - "https://www.cambridge.org/core/journals/journal-of-african-history/article/abs/development-of-an-african-catholic-church-in-the-kingdom-of-kongo-149117501/2FB5AD22282AF36704DE49E593623693"
+  - "https://iupress.org/9780253208088/death-and-the-invisible-powers/"
+  - "https://www.si.edu/object/religion-and-society-central-africa-bakongo-lower-zaire-wyatt-macgaffey%3Asiris_sil_299870"
   - "https://www.africabib.org/rec.php?RID=190022108"
   - "https://www.cambridge.org/core/books/abs/another-world-is-possible/ritual-and-spirituality-among-the-shona-people/098CDE134507E2D795FB4CEB238CB553"
   - "https://www.encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/shona-religion"
@@ -417,6 +420,10 @@ El [[vodun|vodún de África occidental]] comprende potencias, establecimientos 
 
 La [[shona|religión shona]] muestra cómo una tradición puede organizar la palabra, el parentesco, la mediación ancestral y la responsabilidad territorial sin requerir una iglesia centralizada. Mwari, vadzimu y mhondoro desempeñan funciones distintas, y los cultos familiares no agotan la dimensión regional de Matobo. El vocabulario de la clasificación religiosa debe contrastarse con el uso local. [91, 92, 93]
 
+## E59.1 · Kongo: tradición, institución y poder
+
+La [[kongo|religión kongo]] permite distinguir linajes, mediación espiritual, autoridades territoriales y la formación de una iglesia africana desde 1491. El nombre Nzambi y las categorías de antepasados no obligan a elegir entre monoteísmo y politeísmo por simple recuento de figuras. [94, 95, 96]
+
 ## Fuentes
 
 1. Kevin Schilbrack. [The Concept of Religion](https://plato.stanford.edu/entries/concept-religion/). Stanford Encyclopedia of Philosophy.
@@ -514,3 +521,6 @@ La [[shona|religión shona]] muestra cómo una tradición puede organizar la pal
 91. [Encyclopedia of Religion, Shona religion](https://www.encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/shona-religion).
 92. [Beauty R. Maenzanise, Ritual and Spirituality among the Shona People](https://www.cambridge.org/core/books/abs/another-world-is-possible/ritual-and-spirituality-among-the-shona-people/098CDE134507E2D795FB4CEB238CB553).
 93. [M. F. C. Bourdillon, Spirit mediums in Shona belief and practice, AfricaBib](https://www.africabib.org/rec.php?RID=190022108).
+94. [Wyatt MacGaffey, Religion and Society in Central Africa: The BaKongo of Lower Zaire (1986), registro Smithsonian](https://www.si.edu/object/religion-and-society-central-africa-bakongo-lower-zaire-wyatt-macgaffey%3Asiris_sil_299870).
+95. [Simon Bockie, Death and the Invisible Powers (1993), Indiana University Press](https://iupress.org/9780253208088/death-and-the-invisible-powers/).
+96. [John Thornton, The Development of an African Catholic Church in the Kingdom of Kongo, 1491–1750](https://www.cambridge.org/core/journals/journal-of-african-history/article/abs/development-of-an-african-catholic-church-in-the-kingdom-of-kongo-149117501/2FB5AD22282AF36704DE49E593623693).

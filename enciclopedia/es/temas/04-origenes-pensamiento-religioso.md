@@ -1,9 +1,12 @@
 ---
 estado: completo
 fase: E01
-palabras: 9036
+palabras: 9076
 ficha_resumen: {"Objeto": "Evidencias arqueológicas anteriores a los testimonios escritos", "Casos": "África meridional, Asia occidental, meridional, oriental y sudoriental; Europa", "Método": "Contexto, datación e interpretación"}
 fuentes:
+  - "https://whc.unesco.org/document/159686"
+  - "https://www.afrikamuseum.be/en/discover/history_articles/kongo-kingdom"
+  - "https://whc.unesco.org/es/list/1511"
   - "https://whc.unesco.org/en/list/306/"
   - "https://www.metmuseum.org/essays/great-zimbabwe"
   - "https://whc.unesco.org/en/list/364/"
@@ -637,6 +640,10 @@ Los palacios de Abomey permiten situar testimonios materiales de la organizació
 
 En [[shona|las tradiciones shona]], Gran Zimbabue permite estudiar una historia regional de construcción, poder e intercambio entre los siglos XI y XV. Sus esculturas y edificios no constituyen una prueba de dogmas precisos; el arte rupestre de Matobo tampoco debe atribuirse automáticamente a los shona contemporáneos. Distinguir estratigrafía, testimonios y continuidad cultural evita anacronismos. [233, 234, 235]
 
+## E59.1 · Kongo: origen estatal y tradición anterior
+
+La consolidación del reino y Mbanza Kongo entre los siglos XIV y XV es un marco histórico de la [[kongo|religión kongo]], no una datación del origen de creencias ancestrales. La arqueología de la capital y testimonios posteriores deben mantenerse diferenciados. [236, 237, 238]
+
 ## Fuentes
 
 1. Smithsonian Institution, Human Origins Program. [Burial](https://humanorigins.si.edu/evidence/behavior/burial).
@@ -913,3 +920,6 @@ En [[shona|las tradiciones shona]], Gran Zimbabue permite estudiar una historia 
 233. [UNESCO, Great Zimbabwe National Monument](https://whc.unesco.org/en/list/364/).
 234. [Metropolitan Museum of Art, Great Zimbabwe](https://www.metmuseum.org/essays/great-zimbabwe).
 235. [UNESCO, Matobo Hills](https://whc.unesco.org/en/list/306/).
+236. [UNESCO, Mbanza Kongo, vestigios de la capital del antiguo reino](https://whc.unesco.org/es/list/1511).
+237. [AfricaMuseum, The Kongo Kingdom](https://www.afrikamuseum.be/en/discover/history_articles/kongo-kingdom).
+238. [UNESCO, expediente de candidatura de Mbanza Kongo](https://whc.unesco.org/document/159686).

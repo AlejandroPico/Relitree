@@ -1324,7 +1324,9 @@ Las primeras entregas cubren los movimientos judíos modernos. Los Saduceos se s
 
 ## Fase E59 · África · tradiciones (3/3)
 
-- Religión kongo (`kongo`)
+**Entrega 59.1.** Relitree 1.8.213. E59.1: Religión kongo, 10714 palabras de cuerpo, 14 fotografías documentales distintas con atribución y licencia, ningún esquema nuevo y 52 referencias numeradas. Comprende Nzambi, kalunga, dikenga, bisimbi, antepasados, mintadi, phemba, nganga, minkisi y Mangaaka; Mbanza Kongo, Afonso I, cristianización, Kimpa Vita, Lemba, diáspora atlántica y kimbanguismo. Distingue religión ancestral, cristianismo kongo y movimientos modernos; evita atribuciones iconográficas y cifras demográficas sin evidencia. Actualización acumulativa de E01 (03–10), resumen, alias y semilla. E59: 1/6. Siguiente: Religión dogón (E59.2, dogon).
+
+- [x] [Religión kongo](es/religiones/kongo.md) — 10714 palabras de cuerpo, 14 fotografías documentales y 52 fuentes.
 - Religión dogón (`dogon`)
 - Religión masái (`masai`)
 - Religión zulú (`zulu`)

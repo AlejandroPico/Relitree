@@ -1,6 +1,8 @@
 # Relitree
 
-**Versión 1.8.212**
+**Versión 1.8.213**
+
+Relitree 1.8.213. E59.1: Religión kongo, 10714 palabras de cuerpo, 14 fotografías documentales distintas con atribución y licencia, ningún esquema nuevo y 52 referencias numeradas. Comprende Nzambi, kalunga, dikenga, bisimbi, antepasados, mintadi, phemba, nganga, minkisi y Mangaaka; Mbanza Kongo, Afonso I, cristianización, Kimpa Vita, Lemba, diáspora atlántica y kimbanguismo. Distingue religión ancestral, cristianismo kongo y movimientos modernos; evita atribuciones iconográficas y cifras demográficas sin evidencia. Actualización acumulativa de E01 (03–10), resumen, alias y semilla. E59: 1/6. Siguiente: Religión dogón (E59.2, dogon).
 
 Relitree 1.8.212. E58.12: Religión shona, 10766 palabras de cuerpo, 17 fotografías documentales distintas con atribución y licencia, ningún esquema nuevo y 55 referencias numeradas. Contextualiza Mwari, vadzimu, mhondoro, mutupo, masvikiro y n’anga; diferencia Gran Zimbabue y Matobo, explica bira, mbira, hosho, kurova guva, lluvia, religión y memoria colonial, además de tradición viva y diversidad cristiana. Actualización acumulativa de E01 (03–10), resumen, alias y semilla. E58 cerrada (12/12). Siguiente: Religión kongo (E59.1, kongo).
 

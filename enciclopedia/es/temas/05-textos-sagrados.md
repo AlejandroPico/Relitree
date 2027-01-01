@@ -1,8 +1,10 @@
 ---
 estado: borrador
 fase: E01
-palabras: 16828
+palabras: 16868
 fuentes:
+  - "https://uncpress.org/9781469641249/the-art-of-conversion/"
+  - "https://kuscholarworks.ku.edu/bitstream/handle/1808/31597/Introduction_to_Laman_Collection_and_other_materials_final.pdf"
   - "https://journal.ru.ac.za/index.php/africanmusic/article/view/1828"
   - "https://journal.ru.ac.za/index.php/africanmusic/article/download/1620/756"
   - "https://www.scielo.org.za/j/ote/a/tNtvttVgGHLNBKMQCNCmCfS/?lang=en"
@@ -2144,6 +2146,10 @@ En los contextos de [[vodun|vodún]] de Benín, Fa incorpora repertorios de sign
 
 La transmisión religiosa [[shona|shona]] integra memoria de linajes, relatos de autoridad, oralidad, palabras ceremoniales y competencia musical. La traducción bíblica de conceptos con vocabulario shona, incluido Mwari, muestra cómo una tradición oral convive con corpus escritos y crea nuevas interpretaciones; no debe confundirse un repertorio vivo con un canon textual único. [942, 943, 944, 945]
 
+## E59.1 · Kongo: oralidad, textos kikongo y cartas
+
+La [[kongo|tradición kongo]] transmite memoria a través de aprendizaje familiar, especialistas y testimonios recogidos en kikongo, como la colección Laman. La escritura diplomática y cristiana desde el siglo XV amplía las formas de transmisión sin constituir un canon ancestral único. [946, 901, 947]
+
 ## Fuentes
 
 - UNESCO. [Tradition of Vedic chanting](https://ich.unesco.org/en/RL/vedic-chanting-00062).
@@ -3216,3 +3222,5 @@ La transmisión religiosa [[shona|shona]] integra memoria de linajes, relatos de
 943. [The prophet and divine manifestation: on the translation of the word prophet in the Shona Union Bible](https://www.scielo.org.za/j/ote/a/tNtvttVgGHLNBKMQCNCmCfS/?lang=en).
 944. [Paul Berliner, Music and Spirit Possession at a Shona Bira, African Music](https://journal.ru.ac.za/index.php/africanmusic/article/download/1620/756).
 945. [Carrying spirit in song: music and the making of ancestors at Zezuru kurova guva ceremonies](https://journal.ru.ac.za/index.php/africanmusic/article/view/1828).
+946. [University of Kansas, The Laman Collection of KiKongo Texts](https://kuscholarworks.ku.edu/bitstream/handle/1808/31597/Introduction_to_Laman_Collection_and_other_materials_final.pdf).
+947. [Cécile Fromont, The Art of Conversion: Christian Visual Culture in the Kingdom of Kongo, UNC Press](https://uncpress.org/9781469641249/the-art-of-conversion/).
