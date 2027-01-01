@@ -1,8 +1,13 @@
 ---
 estado: borrador
 fase: E01
-palabras: 16411
+palabras: 16487
 fuentes:
+  - "https://collections.si.edu/search/detail/edanmdm:nmafa_76-10-36?print=yes"
+  - "https://www.metmuseum.org/art/collection/search/503193"
+  - "https://www.metmuseum.org/art/collection/search/502965"
+  - "https://www.metmuseum.org/art/collection/search/312429"
+  - "https://music.si.edu/object-day/ngombi-harp"
   - "https://folklife.si.edu/talkstory/the-zar-staging-an-egyptian-exorcism"
   - "https://www.egyptmusic.org/Makan/public/bands/mazaher"
   - "https://islamicworld.britishmuseum.org/collection/EAF40250"
@@ -2103,6 +2108,10 @@ La [[zulu|religión zulú]] ofrece casos de materialidad religiosa y política: 
 
 La percusión y otras formas musicales constituyen ámbitos de expresión del [[zar|zar]]. El British Museum documenta una lira kissar/tanbura del siglo XIX probablemente relacionada con ceremonias; el tambor del atlas es identificador editorial, no emblema confesional obligatorio. La ropa y el movimiento no prueban posesión. [910, 911, 912]
 
+## E59.6 · Bwiti: arpa ngombi y memoria ancestral
+
+En el [[bwiti|Bwiti]] el ngombi o ngombo es un arpa arqueada asociada a la palabra musical y al mundo ancestral. La ficha de un arpa fang en el Smithsonian relaciona el instrumento con Nyingwan Mbege; el Met documenta ejemplos tsogo y fang o kele. Las piezas de relicario byeri fang y las figuras kota constituyen contexto de tradiciones ancestrales vecinas; no se atribuyen automáticamente al Bwiti. El emblema de Relitree es una representación editorial del arpa. [913, 914, 915, 916, 917]
+
 ## Fuentes
 
 - The Metropolitan Museum of Art. [The Art of South and Southeast Asia: A Resource for Educators](https://resources.metmuseum.org/resources/metpublications/pdf/The_Art_of_South_and_Southeast_Asia_A_Resource_for_Educators.pdf). Apartados de iconografía budista.
@@ -3139,3 +3148,8 @@ La percusión y otras formas musicales constituyen ámbitos de expresión del [[
 910. [British Museum, Lyre (kissar/tanbura), Islamic Gallery](https://islamicworld.britishmuseum.org/collection/EAF40250).
 911. [Egyptian Center for Culture and Arts (Makan), Mazaher](https://www.egyptmusic.org/Makan/public/bands/mazaher).
 912. [Smithsonian Center for Folklife and Cultural Heritage, The Zar: Staging an Egyptian Exorcism](https://folklife.si.edu/talkstory/the-zar-staging-an-egyptian-exorcism).
+913. [Smithsonian National Museum of African Art, Harp, 76-10-36](https://collections.si.edu/search/detail/edanmdm:nmafa_76-10-36?print=yes).
+914. [The Metropolitan Museum of Art, Ngombo, pueblo tsogo, siglo XIX, n.º 503193](https://www.metmuseum.org/art/collection/search/503193).
+915. [The Metropolitan Museum of Art, Ngombi (arched Harp), Fang/Kele, siglo XIX, n.º 502965](https://www.metmuseum.org/art/collection/search/502965).
+916. [The Metropolitan Museum of Art, Nlô byeri (reliquary guardian head), Betsi-Fang, n.º 312429](https://www.metmuseum.org/art/collection/search/312429).
+917. [Smithsonian Music, Ngombi (Harp), ficha y explicación del instrumento fang](https://music.si.edu/object-day/ngombi-harp).

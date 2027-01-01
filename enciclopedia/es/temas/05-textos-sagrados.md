@@ -1,8 +1,13 @@
 ---
 estado: borrador
 fase: E01
-palabras: 17033
+palabras: 17092
 fuentes:
+  - "https://press.princeton.edu/books/paperback/9780691655239/bwiti"
+  - "https://www.editions.ehess.fr/ouvrages/ouvrage/defi-du-syncretisme/index.html"
+  - "https://www.editions-msh.fr/livre/le-miroir-et-le-crane/"
+  - "https://archives.crem-cnrs.fr/archives/items/CNRSMH_E_1959_002_004_002_25/"
+  - "https://archives.crem-cnrs.fr/archives/items/18883/"
   - "https://www.cambridge.org/core/journals/africa/article/abs/an-ethiopian-argot-of-people-possessed-by-a-spirit/B61AD14C3053BCE27EB4A08741F0DB4B"
   - "https://academic.oup.com/cairo-scholarship-online/book/16033/chapter/171007529"
   - "https://academic.oup.com/cairo-scholarship-online/book/16033/chapter/171006615"
@@ -2181,6 +2186,10 @@ El repertorio oral de la [[zulu|religión zulú]] incluye relatos de origen, mem
 
 En las redes del [[zar|zar]], los nombres y los relatos de espíritus, los repertorios musicales y las enseñanzas de especialistas se transmiten principalmente por participación. El Hadidi documenta referencias a la Fātiḥa y cantos de santos en determinados contextos egipcios; no un canon propio uniforme. [959, 960, 961, 962]
 
+## E59.6 · Bwiti: relato iniciático, canto y tradición oral
+
+El [[bwiti|Bwiti]] transmite enseñanzas, narraciones de origen y fórmulas en redes iniciáticas. No existe un canon escrito único para el Disumba, el Misoko y las congregaciones fang; algunas de estas últimas reelaboran personajes y narraciones bíblicos. Las grabaciones de cantos y alabanzas al ngombi documentadas por el CREM son fuentes sonoras contextualizadas, no textos canónicos de todo el Bwiti. [963, 964, 965, 966, 967]
+
 ## Fuentes
 
 - UNESCO. [Tradition of Vedic chanting](https://ich.unesco.org/en/RL/vedic-chanting-00062).
@@ -3270,3 +3279,8 @@ En las redes del [[zar|zar]], los nombres y los relatos de espíritus, los reper
 960. [El Hadidi, Localization of Bodies in Space: A Ritual Sampler](https://academic.oup.com/cairo-scholarship-online/book/16033/chapter/171006615).
 961. [El Hadidi, Saints and Spirits: Transformation of Traditions](https://academic.oup.com/cairo-scholarship-online/book/16033/chapter/171007529).
 962. [An Ethiopian Argot of People Possessed by a Spirit, Africa](https://www.cambridge.org/core/journals/africa/article/abs/an-ethiopian-argot-of-people-possessed-by-a-spirit/B61AD14C3053BCE27EB4A08741F0DB4B).
+963. [James W. Fernandez, Bwiti: An Ethnography of the Religious Imagination in Africa (1982), Princeton University Press](https://press.princeton.edu/books/paperback/9780691655239/bwiti).
+964. [André Mary, Le défi du syncrétisme: le travail symbolique de la religion d'Eboga (Gabon) (1999), Éditions de l’EHESS](https://www.editions.ehess.fr/ouvrages/ouvrage/defi-du-syncretisme/index.html).
+965. [Julien Bonhomme, Le Miroir et le crâne: parcours initiatique du Bwete Misoko (Gabon) (2006), Éditions de la MSH](https://www.editions-msh.fr/livre/le-miroir-et-le-crane/).
+966. [CREM-CNRS, Cérémonie magico-religieuse du BWITI: Louanges à la harpe sacrée NGOMBI, CNRSMH_E_1959_002_004_002_25 (registro sonoro)](https://archives.crem-cnrs.fr/archives/items/CNRSMH_E_1959_002_004_002_25/).
+967. [CREM-CNRS, Chants de Bwiti, misión de Pierre Sallée, 1965, ficha de archivo](https://archives.crem-cnrs.fr/archives/items/18883/).

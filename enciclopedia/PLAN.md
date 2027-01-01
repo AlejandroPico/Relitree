@@ -1324,6 +1324,10 @@ Las primeras entregas cubren los movimientos judíos modernos. Los Saduceos se s
 
 ## Fase E59 · África · tradiciones (3/3)
 
+**Fase completada (6/6).**
+
+**Entrega 59.6.** Relitree 1.8.218. E59.6: Bwiti, 13009 palabras de cuerpo, 13 fotografías documentales distintas con atribución y licencia, ningún esquema nuevo y 52 referencias numeradas. Comprende tradición tsogo, babongo, Nkomi, Disumba, Misoko y congregaciones fang; memoria ancestral, byeri, Nyingwan Mbege, nganga, iniciaciones, ngombi, archivos musicales, misión, pluralismo, turismo, conservación y conocimientos colectivos. Distingue la fecha convencional de 1890, la arqueología de Lopé, las variantes cristianizadas, los objetos de contexto y la ausencia de censo; documenta el riesgo clínico de la ibogaína sin instrucciones de consumo. Actualización acumulativa de E01 (03–10), resumen, alias y semilla. E59 cerrada (6/6). Siguiente: Dioses olímpicos (E60.1).
+
 **Entrega 59.5.** Relitree 1.8.217. E59.5: Culto zar, 11709 palabras de cuerpo, 15 fotografías documentales distintas con atribución y licencia, ningún esquema nuevo y 49 referencias numeradas. Antecedentes de África nororiental, circulación por el Nilo, mar Rojo y golfo; Leiris, Boddy, Kenyon, Makris y El Hadidi; posesión interpretada, conciliación, tayfat al-zar, borē/burei y ṭumbura; Mazaher, Asyad El Zar, repertorios y vientos bād de Hormozgán. Distingue ceremonia, espectáculo, afiliación y salud; sin instrucciones de reproducción ritual. Actualización acumulativa de E01 (03–10), resumen, alias y semilla. E59: 5/6. Siguiente: Bwiti (E59.6, bwiti).
 
 **Entrega 59.4.** Relitree 1.8.216. E59.4: Religión zulú, 11316 palabras de cuerpo, 15 fotografías documentales distintas con atribución y licencia, ningún esquema nuevo y 49 referencias numeradas. Amadlozi/amathongo, debate sobre uNkulunkulu, uMvelinqangi y uNomkhubulwane; historia del reino, umuzi y umsamo, ukuThwasa, isangoma e inyanga, ukubuyisa, umemulo, ilobolo y ceremonias reales; cultura material y cristianismo zulú, con atención a Shembe. Actualización acumulativa de E01 (03–10), resumen, alias y semilla. E59: 4/6. Siguiente: Culto zar (E59.5, zar).
@@ -1339,7 +1343,7 @@ Las primeras entregas cubren los movimientos judíos modernos. Los Saduceos se s
 - [x] [Religión masái](es/religiones/masai.md) — 13497 palabras de cuerpo, 15 fotografías documentales y 47 fuentes.
 - [x] [Religión zulú](es/religiones/zulu.md) — 11316 palabras de cuerpo, 15 fotografías documentales y 49 fuentes.
 - [x] [Culto zar](es/religiones/zar.md) — 11709 palabras de cuerpo, 15 fotografías documentales y 49 fuentes.
-- Bwiti (`bwiti`)
+- [x] [Bwiti](es/religiones/bwiti.md) — 13009 palabras de cuerpo, 13 fotografías documentales y 52 fuentes.
 
 ## Fase E60 · Europa antigua, filosofía y esoterismo · Fundamentos
 

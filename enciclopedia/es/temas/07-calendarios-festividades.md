@@ -1,8 +1,12 @@
 ---
 estado: borrador
 fase: E01
-palabras: 15672
+palabras: 15714
 fuentes:
+  - "https://press.princeton.edu/books/paperback/9780691655239/bwiti"
+  - "https://www.editions.ehess.fr/ouvrages/ouvrage/defi-du-syncretisme/index.html"
+  - "https://www.editions-msh.fr/livre/le-miroir-et-le-crane/"
+  - "https://journals.openedition.org/span/pdf/785"
   - "https://folklife.si.edu/talkstory/the-zar-staging-an-egyptian-exorcism"
   - "https://www.egyptmusic.org/Makan/public/bands/mazaher"
   - "https://academic.oup.com/cairo-scholarship-online/book/16033/chapter/171006615"
@@ -1994,6 +1998,10 @@ La [[zulu|tradición zulú]] distingue el ritmo agrícola de las celebraciones r
 
 El [[zar|zar]] no tiene un calendario mundial de celebraciones. Los encuentros varían según las relaciones espirituales interpretadas, compromisos comunitarios y circunstancias familiares. Las actuaciones periódicas de conjuntos como Mazaher son programas culturales, no un calendario religioso obligatorio. [801, 802, 803, 804, 805]
 
+## E59.6 · Bwiti: ocasiones iniciáticas y vigilias
+
+Diferentes ramas del [[bwiti|Bwiti]] organizan vigilias y reuniones de iniciación, celebración o acompañamiento ritual. Las descripciones de Disumba, Misoko y congregaciones fang no establecen un calendario uniforme. Distinguir las celebraciones cristianas reinterpretadas en ámbitos fang de fechas universales para todo el Bwiti. [806, 807, 808, 809]
+
 ## Fuentes
 
 - U.S. Naval Observatory. [Introduction to Calendars](https://aa.usno.navy.mil/faq/calendars).
@@ -2906,3 +2914,7 @@ El [[zar|zar]] no tiene un calendario mundial de celebraciones. Los encuentros v
 803. [El Hadidi, Localization of Bodies in Space: A Ritual Sampler](https://academic.oup.com/cairo-scholarship-online/book/16033/chapter/171006615).
 804. [Egyptian Center for Culture and Arts (Makan), Mazaher](https://www.egyptmusic.org/Makan/public/bands/mazaher).
 805. [Smithsonian Center for Folklife and Cultural Heritage, The Zar: Staging an Egyptian Exorcism](https://folklife.si.edu/talkstory/the-zar-staging-an-egyptian-exorcism).
+806. [James W. Fernandez, Bwiti: An Ethnography of the Religious Imagination in Africa (1982), Princeton University Press](https://press.princeton.edu/books/paperback/9780691655239/bwiti).
+807. [André Mary, Le défi du syncrétisme: le travail symbolique de la religion d'Eboga (Gabon) (1999), Éditions de l’EHESS](https://www.editions.ehess.fr/ouvrages/ouvrage/defi-du-syncretisme/index.html).
+808. [Julien Bonhomme, Le Miroir et le crâne: parcours initiatique du Bwete Misoko (Gabon) (2006), Éditions de la MSH](https://www.editions-msh.fr/livre/le-miroir-et-le-crane/).
+809. [Julien Bonhomme, Des pleurs ou des coups: affects et relations dans l’initiation au Bwete Misoko (Gabon), Systèmes de pensée en Afrique noire 18, 2008, 133–163](https://journals.openedition.org/span/pdf/785).

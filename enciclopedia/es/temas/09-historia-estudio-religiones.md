@@ -1,8 +1,17 @@
 ---
 estado: borrador
 fase: E01
-palabras: 16689
+palabras: 16757
 fuentes:
+  - "https://library.au.int/rites-et-croyances-des-peuples-du-gabon-essai-sur-les-pratiques-religieuses-dautrefois-et-4"
+  - "https://www.persee.fr/doc/jafr_0399-0346_1979_num_49_2_1984"
+  - "https://press.princeton.edu/books/paperback/9780691655239/bwiti"
+  - "https://www.editions.ehess.fr/ouvrages/ouvrage/defi-du-syncretisme/index.html"
+  - "https://www.editions-msh.fr/livre/le-miroir-et-le-crane/"
+  - "https://www.cambridge.org/core/journals/social-anthropology/article/abs/voir-parderriere-sorcellerie-initiation-et-perception-au-gabon/8FEE503CBB72886269D709F6E594837F"
+  - "https://journals.openedition.org/span/pdf/785"
+  - "https://journals.openedition.org/etudesafricaines/pdf/18752"
+  - "https://www.anthropos.eu/anthropos/journal/abstracts/1072/02-julien-bonhomme.php"
   - "https://www.classiques.uqam.ca/contemporains/leiris_michel/possession_ethiopiens_gondar/possession_intro.html"
   - "https://www.routledge.com/The-Sudanese-Zar-Tumbura-Cult-Slaves-Armies-Spirits-and-History/Makris/p/book/9781032394039"
   - "https://link.springer.com/book/10.1057/9781137027504"
@@ -2337,6 +2346,10 @@ El estudio de la [[zulu|religión zulú]] combina el archivo lingüístico y etn
 
 El estudio del [[zar|culto zar]] incluye a Michel Leiris en Gondar, Janice Boddy en Sudán septentrional, Susan Kenyon y Gerasimos Makris en comunidades sudanesas y Hager El Hadidi en Egipto. Son estudios situados de representación, género, esclavización, memoria, vecindad y repertorios. [1133, 1134, 1135, 1136, 1137]
 
+## E59.6 · Bwiti: historia regional, sincretismo y experiencia iniciática
+
+El estudio de [[bwiti|Bwiti]] comprende aportaciones complementarias: Raponda-Walker y Sillans (1962) documentaron el marco regional; Gaulme (1979) reconstruyó la trayectoria nkomi; Fernandez (1982) examinó la imaginación religiosa fang; Mary (1999) estudió la transformación de símbolos; Bonhomme (2005–2008) analizó la percepción, las emociones y la trayectoria Misoko; Chabloz (2009) investigó el turismo iniciático. Bonhomme, De Ruyter y Moussavou (2012) estudiaron las relaciones de los babongo con sociedades vecinas. [1138, 1139, 1140, 1141, 1142, 1143, 1144, 1145, 1146]
+
 ## Fuentes
 
 - Talal Asad. [Genealogies of Religion](https://www.press.jhu.edu/books/title/1644/genealogies-religion). Johns Hopkins University Press, 1993.
@@ -3616,3 +3629,12 @@ El estudio del [[zar|culto zar]] incluye a Michel Leiris en Gondar, Janice Boddy
 1135. [Susan M. Kenyon, Spirits and Slaves in Central Sudan: The Red Wind of Sennar (2012)](https://link.springer.com/book/10.1057/9781137027504).
 1136. [Gerasimos Makris, The Sudanese Zār Ṭumbura Cult: Slaves, Armies, Spirits and History, Routledge](https://www.routledge.com/The-Sudanese-Zar-Tumbura-Cult-Slaves-Armies-Spirits-and-History/Makris/p/book/9781032394039).
 1137. [Michel Leiris, La possession et ses aspects théâtraux chez les Éthiopiens de Gondar (1958), edición electrónica UQAC](https://www.classiques.uqam.ca/contemporains/leiris_michel/possession_ethiopiens_gondar/possession_intro.html).
+1138. [André Raponda-Walker y Roger Sillans, Rites et croyances des peuples du Gabon (1962), Présence Africaine; ficha bibliográfica AUC](https://library.au.int/rites-et-croyances-des-peuples-du-gabon-essai-sur-les-pratiques-religieuses-dautrefois-et-4).
+1139. [François Gaulme, Le Bwiti chez les Nkomi: associations cultuelles et évolution historique sur le littoral gabonais, Journal des africanistes 49(2), 1979, 37–87](https://www.persee.fr/doc/jafr_0399-0346_1979_num_49_2_1984).
+1140. [James W. Fernandez, Bwiti: An Ethnography of the Religious Imagination in Africa (1982), Princeton University Press](https://press.princeton.edu/books/paperback/9780691655239/bwiti).
+1141. [André Mary, Le défi du syncrétisme: le travail symbolique de la religion d'Eboga (Gabon) (1999), Éditions de l’EHESS](https://www.editions.ehess.fr/ouvrages/ouvrage/defi-du-syncretisme/index.html).
+1142. [Julien Bonhomme, Le Miroir et le crâne: parcours initiatique du Bwete Misoko (Gabon) (2006), Éditions de la MSH](https://www.editions-msh.fr/livre/le-miroir-et-le-crane/).
+1143. [Julien Bonhomme, Voir par-derrière. Sorcellerie, initiation et perception au Gabon, Social Anthropology 13(3), 2005, 259–273](https://www.cambridge.org/core/journals/social-anthropology/article/abs/voir-parderriere-sorcellerie-initiation-et-perception-au-gabon/8FEE503CBB72886269D709F6E594837F).
+1144. [Julien Bonhomme, Des pleurs ou des coups: affects et relations dans l’initiation au Bwete Misoko (Gabon), Systèmes de pensée en Afrique noire 18, 2008, 133–163](https://journals.openedition.org/span/pdf/785).
+1145. [Nadège Chabloz, Tourisme et primitivisme: initiations au bwiti et à l’iboga (Gabon), Cahiers d’études africaines (2009)](https://journals.openedition.org/etudesafricaines/pdf/18752).
+1146. [Julien Bonhomme, Magali De Ruyter y Guy-Max Moussavou, Blurring the Lines: Ritual and Relationships between Babongo Pygmies and Their Neighbours (Gabon), Anthropos 107(2), 2012, 387–406](https://www.anthropos.eu/anthropos/journal/abstracts/1072/02-julien-bonhomme.php).

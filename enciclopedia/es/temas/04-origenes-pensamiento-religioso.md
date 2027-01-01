@@ -1,9 +1,12 @@
 ---
 estado: completo
 fase: E01
-palabras: 9255
+palabras: 9311
 ficha_resumen: {"Objeto": "Evidencias arqueológicas anteriores a los testimonios escritos", "Casos": "África meridional, Asia occidental, meridional, oriental y sudoriental; Europa", "Método": "Contexto, datación e interpretación"}
 fuentes:
+  - "https://www.anthropos.eu/anthropos/journal/abstracts/1072/02-julien-bonhomme.php"
+  - "https://whc.unesco.org/en/list/1147"
+  - "https://www.persee.fr/doc/jafr_0399-0346_1979_num_49_2_1984"
   - "https://journals.sagepub.com/doi/10.1177/136346159202900405"
   - "https://associationforiranianstudies.org/content/crossing-spirits-%E2%80%93-z%C4%81r-rituals-gulf"
   - "https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/zar"
@@ -678,6 +681,10 @@ En la [[zulu|tradición zulú]], los testimonios de Callaway recogen relatos de 
 
 El [[zar|zar]] se documenta en África nororiental y regiones conectadas por el Nilo, mar Rojo y golfo. Su circulación se vincula en estudios históricos a movilidad y esclavización; no se conoce fundador ni fecha exacta de origen. Sus espíritus no se equiparan automáticamente a antepasados. [250, 251, 252, 253, 254, 255, 256]
 
+## E59.6 · Bwiti: antecedentes forestales sin atribución arqueológica automática
+
+En [[bwiti|Bwiti]] los relatos de origen y las relaciones con los pueblos forestales, incluidos los babongo, constituyen fuentes sobre la autoridad religiosa. El paisaje cultural de Lopé-Okanda documenta ocupaciones humanas y grabados en roca; no permite atribuir los testimonios arqueológicos a una institución históricamente identificada como Bwiti. Se distinguen genealogías iniciáticas, cronología documental y registro material. [257, 258, 259]
+
 ## Fuentes
 
 1. Smithsonian Institution, Human Origins Program. [Burial](https://humanorigins.si.edu/evidence/behavior/burial).
@@ -975,3 +982,6 @@ El [[zar|zar]] se documenta en África nororiental y regiones conectadas por el 
 254. [Zar, Encyclopedia of Religion](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/zar).
 255. [Association for Iranian Studies, Crossing Spirits: Zār Rituals in the Gulf](https://associationforiranianstudies.org/content/crossing-spirits-%E2%80%93-z%C4%81r-rituals-gulf).
 256. [Janice Boddy, Comment on the Proposed DSM-IV Criteria for Trance and Possession Disorder](https://journals.sagepub.com/doi/10.1177/136346159202900405).
+257. [Julien Bonhomme, Magali De Ruyter y Guy-Max Moussavou, Blurring the Lines: Ritual and Relationships between Babongo Pygmies and Their Neighbours (Gabon), Anthropos 107(2), 2012, 387–406](https://www.anthropos.eu/anthropos/journal/abstracts/1072/02-julien-bonhomme.php).
+258. [UNESCO, Ecosystem and Relict Cultural Landscape of Lopé-Okanda, inscripción 2007](https://whc.unesco.org/en/list/1147).
+259. [François Gaulme, Le Bwiti chez les Nkomi: associations cultuelles et évolution historique sur le littoral gabonais, Journal des africanistes 49(2), 1979, 37–87](https://www.persee.fr/doc/jafr_0399-0346_1979_num_49_2_1984).

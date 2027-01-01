@@ -1,9 +1,12 @@
 ---
 estado: completo
 fase: E01
-palabras: 7687
+palabras: 7734
 ficha_resumen: {"Objeto": "Historia y usos de la categoría de religión", "Enfoques": "Definiciones sustantivas, funcionales e históricas", "Lectura de datos": "Afiliación, práctica y creencias"}
 fuentes:
+  - "https://press.princeton.edu/books/paperback/9780691655239/bwiti"
+  - "https://www.editions.ehess.fr/ouvrages/ouvrage/defi-du-syncretisme/index.html"
+  - "https://www.editions-msh.fr/livre/le-miroir-et-le-crane/"
   - "https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/zar"
   - "https://www.routledge.com/The-Sudanese-Zar-Tumbura-Cult-Slaves-Armies-Spirits-and-History/Makris/p/book/9781032394039"
   - "https://www.jstor.org/stable/jj.36105910"
@@ -456,6 +459,10 @@ La [[zulu|religión zulú]] ilustra una tradición sin iglesia ancestral central
 
 El [[zar|culto zar]] no equivale a una confesión universal separada: comunidades de afiliación musulmana o cristiana pueden interpretar experiencias mediante espíritus, reuniones rituales, música y conciliación. La denominación culto es descriptiva, no un juicio. [109, 110, 111, 112]
 
+## E59.6 · Bwiti: iniciación, religión y afiliaciones superpuestas
+
+El [[bwiti|Bwiti]] comprende instituciones iniciáticas tsogo y próximas, ramas de adivinación Misoko y congregaciones fang que reelaboran temas cristianos. Su delimitación como religión no es equivalente a la de una confesión mutuamente excluyente. No presupone una autoridad central, un fundador único ni el rechazo de otras afiliaciones. [113, 114, 115]
+
 ## Fuentes
 
 1. Kevin Schilbrack. [The Concept of Religion](https://plato.stanford.edu/entries/concept-religion/). Stanford Encyclopedia of Philosophy.
@@ -572,3 +579,6 @@ El [[zar|culto zar]] no equivale a una confesión universal separada: comunidade
 110. [Janice Boddy, Wombs and Alien Spirits: Women, Men, and the Zar Cult in Northern Sudan (1989)](https://www.jstor.org/stable/jj.36105910).
 111. [Gerasimos Makris, The Sudanese Zār Ṭumbura Cult: Slaves, Armies, Spirits and History, Routledge](https://www.routledge.com/The-Sudanese-Zar-Tumbura-Cult-Slaves-Armies-Spirits-and-History/Makris/p/book/9781032394039).
 112. [Zar, Encyclopedia of Religion](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/zar).
+113. [James W. Fernandez, Bwiti: An Ethnography of the Religious Imagination in Africa (1982), Princeton University Press](https://press.princeton.edu/books/paperback/9780691655239/bwiti).
+114. [André Mary, Le défi du syncrétisme: le travail symbolique de la religion d'Eboga (Gabon) (1999), Éditions de l’EHESS](https://www.editions.ehess.fr/ouvrages/ouvrage/defi-du-syncretisme/index.html).
+115. [Julien Bonhomme, Le Miroir et le crâne: parcours initiatique du Bwete Misoko (Gabon) (2006), Éditions de la MSH](https://www.editions-msh.fr/livre/le-miroir-et-le-crane/).

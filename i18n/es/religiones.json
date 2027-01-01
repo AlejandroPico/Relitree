@@ -276,8 +276,15 @@
  },
  "bwiti": {
   "nombre": "Bwiti",
-  "alias": [],
-  "resumen": "Religión iniciática de Gabón que combina culto a los antepasados, cristianismo y el uso ritual de la iboga."
+  "alias": [
+   "Bwete",
+   "Buete",
+   "Bwete Disumba",
+   "Bwiti Misoko",
+   "Bwiti fang",
+   "Religión de Eboga"
+  ],
+  "resumen": "Familia de tradiciones iniciáticas de Gabón y áreas vecinas, originadas en instituciones del centro gabonés y difundidas por múltiples comunidades. Incluye Bwete Disumba, Misoko y formas fang que reelaboran el culto ancestral y elementos cristianos; destacan la memoria de los antepasados, las vigilias, el ngombi y el significado ritual del eboga. El comienzo hacia 1890 es convencional y no una fundación comprobada."
  },
  "cabala": {
   "nombre": "Cábala",

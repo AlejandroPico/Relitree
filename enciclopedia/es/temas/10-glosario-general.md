@@ -1,8 +1,14 @@
 ---
 estado: borrador
 fase: E01
-palabras: 16285
+palabras: 16367
 fuentes:
+  - "https://www.editions-msh.fr/livre/le-miroir-et-le-crane/"
+  - "https://www.persee.fr/doc/jafr_0399-0346_1979_num_49_2_1984"
+  - "https://horizon.documentation.ird.fr/exl-doc/pleins_textes/divers18-08/23103.pdf"
+  - "https://collections.si.edu/search/detail/edanmdm:nmafa_76-10-36?print=yes"
+  - "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:56090-1/general-information"
+  - "https://www.irt-cenarest.ga/en/pfnl/species/4"
   - "https://islamicworld.britishmuseum.org/collection/EAF40250"
   - "https://www.cambridge.org/core/journals/journal-of-the-royal-asiatic-society/article/abs/people-of-the-wind/E5200E53B13287DD27CB0FC074A190B4"
   - "https://www.iranicaonline.org/articles/zar/"
@@ -2439,6 +2445,10 @@ En la [[zulu|religión zulú]], amadlozi y amathongo designan relaciones y prese
 
 En el [[zar|zar]], zār denomina entidades y formas de relación ritual; borē/burei y ṭumbura son familias de prácticas sudanesas; tayfat al-zar alude a comunidades egipcias estudiadas; kissar/tanbura designa en determinados contextos una lira; bād, viento, aparece en las concepciones iraníes. [1090, 1091, 1092, 1093, 1094, 1095, 1096]
 
+## E59.6 · Bwiti: denominaciones y vocabulario
+
+[[bwiti|Bwiti, Bwete o Buete]]: familia de asociaciones iniciáticas gabonesas. Disumba o Dissumba: rama vinculada al conocimiento ancestral y la integración iniciática; Misoko o Misökö: rama relacionada con la atención ritual y la adivinación. Nganga: además del sentido kongo registrado antes, especialista ritual en el contexto Misoko; banzi: iniciado principiante en determinadas variantes. Ngombi o ngombo: arpa arqueada de significados religiosos según la comunidad. Eboga o iboga: nombre de la planta Tabernanthe iboga y de conocimientos asociados; no equivale químicamente a ibogaína aislada. [1097, 1098, 1099, 1100, 1101, 1102]
+
 ## Fuentes
 
 - Relitree. [Guía para agentes y colaboradores](https://github.com/AlejandroPico/Relitree/blob/main/agentes.md).
@@ -3672,3 +3682,9 @@ En el [[zar|zar]], zār denomina entidades y formas de relación ritual; borē/b
 1094. [Encyclopaedia Iranica, ZĀR](https://www.iranicaonline.org/articles/zar/).
 1095. [People of the Wind, Journal of the Royal Asiatic Society](https://www.cambridge.org/core/journals/journal-of-the-royal-asiatic-society/article/abs/people-of-the-wind/E5200E53B13287DD27CB0FC074A190B4).
 1096. [British Museum, Lyre (kissar/tanbura), Islamic Gallery](https://islamicworld.britishmuseum.org/collection/EAF40250).
+1097. [Julien Bonhomme, Le Miroir et le crâne: parcours initiatique du Bwete Misoko (Gabon) (2006), Éditions de la MSH](https://www.editions-msh.fr/livre/le-miroir-et-le-crane/).
+1098. [François Gaulme, Le Bwiti chez les Nkomi: associations cultuelles et évolution historique sur le littoral gabonais, Journal des africanistes 49(2), 1979, 37–87](https://www.persee.fr/doc/jafr_0399-0346_1979_num_49_2_1984).
+1099. [Ancestral Art of Gabon from the Collections of the Barbier-Mueller Museum, catálogo conservado en IRD](https://horizon.documentation.ird.fr/exl-doc/pleins_textes/divers18-08/23103.pdf).
+1100. [Smithsonian National Museum of African Art, Harp, 76-10-36](https://collections.si.edu/search/detail/edanmdm:nmafa_76-10-36?print=yes).
+1101. [Kew Science, Plants of the World Online: Tabernanthe iboga Baill.](https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:56090-1/general-information).
+1102. [Institut de Recherches Technologiques, Gabon, Tabernanthe iboga, ficha del portal PFNL](https://www.irt-cenarest.ga/en/pfnl/species/4).

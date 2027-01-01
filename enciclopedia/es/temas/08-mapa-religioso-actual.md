@@ -1,8 +1,12 @@
 ---
 estado: borrador
 fase: E01
-palabras: 16091
+palabras: 16161
 fuentes:
+  - "https://www.editions-msh.fr/livre/le-miroir-et-le-crane/"
+  - "https://www.persee.fr/doc/jafr_0399-0346_1979_num_49_2_1984"
+  - "https://journals.openedition.org/etudesafricaines/pdf/18752"
+  - "https://2021-2025.state.gov/reports/2023-report-on-international-religious-freedom/gabon/"
   - "https://associationforiranianstudies.org/content/crossing-spirits-%E2%80%93-z%C4%81r-rituals-gulf"
   - "https://www.cambridge.org/core/journals/journal-of-the-royal-asiatic-society/article/abs/people-of-the-wind/E5200E53B13287DD27CB0FC074A190B4"
   - "https://www.iranicaonline.org/articles/zar/"
@@ -2042,6 +2046,10 @@ En KwaZulu-Natal y otras regiones sudafricanas, la identidad zulú y la práctic
 
 El [[zar|zar]] se ha documentado en Etiopía, Sudán, Egipto, áreas del mar Rojo y del golfo, entre ellas Hormozgán. La pertenencia étnica, la afiliación religiosa censal y la participación ritual no son equivalentes. No hay cifra global de adherentes imputable a todos los países. [874, 875, 876, 877, 878]
 
+## E59.6 · Bwiti: límites de la afiliación contable
+
+El [[bwiti|Bwiti]] es una familia de tradiciones iniciáticas especialmente presente en Gabón, con circulación transfronteriza. El informe estadounidense de libertad religiosa de 2023 estimó 2,4 millones de habitantes en Gabón a mitad de 2023, pero declaró que los estudios demográficos no registraban afiliación religiosa de forma específica; sus estimaciones confesionales no miden participación iniciática. No se asigna un número de fieles ni se deduce por diferencia de otras religiones. [879, 880, 881, 882]
+
 ## Fuentes
 
 - Conrad Hackett y colaboradores. [How the Global Religious Landscape Changed From 2010 to 2020](https://www.pewresearch.org/religion/2025/06/09/how-the-global-religious-landscape-changed-from-2010-to-2020/). Pew Research Center, 2025.
@@ -3022,3 +3030,7 @@ El [[zar|zar]] se ha documentado en Etiopía, Sudán, Egipto, áreas del mar Roj
 876. [Encyclopaedia Iranica, ZĀR](https://www.iranicaonline.org/articles/zar/).
 877. [People of the Wind, Journal of the Royal Asiatic Society](https://www.cambridge.org/core/journals/journal-of-the-royal-asiatic-society/article/abs/people-of-the-wind/E5200E53B13287DD27CB0FC074A190B4).
 878. [Association for Iranian Studies, Crossing Spirits: Zār Rituals in the Gulf](https://associationforiranianstudies.org/content/crossing-spirits-%E2%80%93-z%C4%81r-rituals-gulf).
+879. [Julien Bonhomme, Le Miroir et le crâne: parcours initiatique du Bwete Misoko (Gabon) (2006), Éditions de la MSH](https://www.editions-msh.fr/livre/le-miroir-et-le-crane/).
+880. [François Gaulme, Le Bwiti chez les Nkomi: associations cultuelles et évolution historique sur le littoral gabonais, Journal des africanistes 49(2), 1979, 37–87](https://www.persee.fr/doc/jafr_0399-0346_1979_num_49_2_1984).
+881. [Nadège Chabloz, Tourisme et primitivisme: initiations au bwiti et à l’iboga (Gabon), Cahiers d’études africaines (2009)](https://journals.openedition.org/etudesafricaines/pdf/18752).
+882. [U.S. Department of State, 2023 Report on International Religious Freedom: Gabon (datos y fuentes de 2023)](https://2021-2025.state.gov/reports/2023-report-on-international-religious-freedom/gabon/).
