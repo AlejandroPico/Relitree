@@ -1,8 +1,11 @@
 ---
 estado: borrador
 fase: E01
-palabras: 16536
+palabras: 16590
 fuentes:
+  - "https://africa.si.edu/collection/selected-artwork/1994"
+  - "https://britishartstudies.ac.uk/issues/28/adinkra-from-kumase-to-the-british-museum/"
+  - "https://ehrafworldcultures.yale.edu/cultures/fe12/documents/002"
   - "https://ehrafworldcultures.yale.edu/cultures/ff26/documents/037"
   - "https://www.encyclopedia.com/social-sciences-and-law/anthropology-and-archaeology/people/igbo"
   - "https://www.encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/igbo-religion"
@@ -2101,6 +2104,10 @@ Los textos de Bartels, Legesse y pensadores posteriores documentan interpretacio
 
 [[igbo|Odinani]] carece de un único canon escrito de autoridad universal. La tradición narrada en igbo incluye relatos sobre la tierra, el destino personal (chi) y las relaciones ancestrales, con variantes locales; se aprende también por participación en celebraciones y consultas. Son fuentes diferentes los registros etnográficos, los relatos orales registrados y su posterior reelaboración literaria o cristiana. [924, 925, 926]
 
+## E58.7 · Memoria oral y lenguaje proverbial akan
+
+En la [[akan|religión akan]] las genealogías, las palabras rituales y los proverbios se transmiten por la práctica y la escucha. El adinkra hace visibles determinados conocimientos proverbiales mediante signos impresos, pero no es un alfabeto litúrgico ni sustituye un canon escrito único. La interpretación pide información sobre los hablantes, el lugar y el objeto. [927, 928, 929]
+
 ## Fuentes
 
 - UNESCO. [Tradition of Vedic chanting](https://ich.unesco.org/en/RL/vedic-chanting-00062).
@@ -3154,3 +3161,6 @@ Los textos de Bartels, Legesse y pensadores posteriores documentan interpretacio
 924. [Encyclopedia of Religion, Igbo Religion](https://www.encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/igbo-religion).
 925. [Encyclopedia of World Cultures, Igbo](https://www.encyclopedia.com/social-sciences-and-law/anthropology-and-archaeology/people/igbo).
 926. [The World of the Ogbanje (registro eHRAF)](https://ehrafworldcultures.yale.edu/cultures/ff26/documents/037).
+927. [R. S. Rattray, Religion and Art in Ashanti (1927), registro HRAF](https://ehrafworldcultures.yale.edu/cultures/fe12/documents/002).
+928. [British Art Studies, Woven, Inscribed, Enfolded, Encased](https://britishartstudies.ac.uk/issues/28/adinkra-from-kumase-to-the-british-museum/).
+929. [Smithsonian, Adinkra, National Museum of African Art](https://africa.si.edu/collection/selected-artwork/1994).

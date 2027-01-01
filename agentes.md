@@ -130,7 +130,9 @@ Antes de retomar una fase, consultar el reparto y las casillas de `enciclopedia/
 
 ### Punto de relevo
 
-**Relevo actual (1.8.206).** E48 cerrada (7/7), E49 cerrada (12/12), E50 cerrada (12/12), E51 cerrada (12/12), E52 cerrada (9/9), E53 cerrada (8/8), E54 cerrada (12/12), E55 cerrada (9/9), E56 cerrada (8/8), E57 cerrada (12/12). E58: 6/12. Siguiente: Religión akan (E58.7, akan).
+**Relevo actual (1.8.207).** E48 cerrada (7/7), E49 cerrada (12/12), E50 cerrada (12/12), E51 cerrada (12/12), E52 cerrada (9/9), E53 cerrada (8/8), E54 cerrada (12/12), E55 cerrada (9/9), E56 cerrada (8/8), E57 cerrada (12/12). E58: 7/12. Siguiente: Bori (E58.8, bori).
+
+Relitree 1.8.207. E58.7: Religión akan, 11595 palabras de cuerpo, 14 fotografías y reproducciones fotográficas documentales distintas con atribución y licencia, ningún esquema nuevo y 53 referencias numeradas. Comprende cosmología, Nyame, Asase, abosom, kra, sunsum, santuarios, memoria ancestral, nsodie, akua'ba, Taburete de Oro, adinkra, calendarios locales, comercio atlántico, colonización y pluralismo. Distingue las tradiciones asante, fante y vecinas; no inventa fundación ni censo de fieles. Actualización acumulativa de E01 (03–10), resumen, alias y semilla. E58: 7/12. Siguiente: Bori (E58.8, bori).
 
 Relitree 1.8.206. E58.6: Odinani (religión igbo), 12121 palabras de cuerpo, 14 fotografías documentales distintas con atribución y licencia, ningún esquema nuevo y 42 referencias numeradas. Comprende Igbo-Ukwu, Nri, Ala, Chukwu, chi, alusi, ikenga, consulta, mbari, mmanwu, títulos, Iri Ji, Arochukwu, cristianización, discriminación osu y diásporas. Se distingue la fecha convencional del atlas de un origen comprobado y no se inventa una cifra de fieles. Actualización acumulativa de E01 (03–10), resumen, alias y semilla. E58: 6/12. Siguiente: Religión akan (E58.7, akan).
 

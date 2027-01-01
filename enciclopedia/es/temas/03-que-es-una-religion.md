@@ -1,9 +1,12 @@
 ---
 estado: completo
 fase: E01
-palabras: 7189
+palabras: 7244
 ficha_resumen: {"Objeto": "Historia y usos de la categoría de religión", "Enfoques": "Definiciones sustantivas, funcionales e históricas", "Lectura de datos": "Afiliación, práctica y creencias"}
 fuentes:
+  - "https://plato.stanford.edu/entries/akan-person/"
+  - "https://www.encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/akan-religion"
+  - "https://ehrafworldcultures.yale.edu/cultures/FE12/summary"
   - "https://journals.sagepub.com/doi/10.1177/2158244017709322"
   - "https://www.encyclopedia.com/social-sciences-and-law/anthropology-and-archaeology/people/igbo"
   - "https://ehrafworldcultures.yale.edu/cultures/ff26/summary"
@@ -374,6 +377,10 @@ La [[waaqeffanna|Waaqeffannaa]] oromo afirma la centralidad de Waaqa como potenc
 
 En [[igbo|Odinani (religión igbo)]] se distinguen la identificación religiosa de las personas y las formas de pertenencia cultural. La tierra Ala, las responsabilidades familiares y las consultas de especialistas tienen significados locales. Una fiesta del ñame o una mascarada contemporánea no permiten por sí mismas determinar la afiliación religiosa de todos sus participantes. Los términos indígenas no siempre coinciden con la categoría moderna de confesión. [72, 73, 74]
 
+## E58.7 · Pluralidad religiosa y pertenencia akan
+
+La [[akan|religión akan]] se estudia como un conjunto de tradiciones regionales, no como una confesión de membresía exclusiva. Las obligaciones de linaje, los santuarios de los abosom y la afiliación individual a iglesias pueden coincidir o entrar en conflicto. La pertenencia étnica, la participación en un funeral y la identificación religiosa declarada son variables distintas. [75, 76, 77]
+
 ## Fuentes
 
 1. Kevin Schilbrack. [The Concept of Religion](https://plato.stanford.edu/entries/concept-religion/). Stanford Encyclopedia of Philosophy.
@@ -452,3 +459,6 @@ En [[igbo|Odinani (religión igbo)]] se distinguen la identificación religiosa 
 72. [eHRAF, Igbo: Summary](https://ehrafworldcultures.yale.edu/cultures/ff26/summary).
 73. [Encyclopedia of World Cultures, Igbo](https://www.encyclopedia.com/social-sciences-and-law/anthropology-and-archaeology/people/igbo).
 74. [Conflicts Between African Traditional Religion and Christianity in Eastern Nigeria: The Igbo Example](https://journals.sagepub.com/doi/10.1177/2158244017709322).
+75. [eHRAF, Akan: Summary](https://ehrafworldcultures.yale.edu/cultures/FE12/summary).
+76. [Encyclopedia of Religion, Akan Religion](https://www.encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/akan-religion).
+77. [Stanford Encyclopedia of Philosophy, Akan Philosophy of the Person](https://plato.stanford.edu/entries/akan-person/).

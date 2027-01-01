@@ -1,8 +1,10 @@
 ---
 estado: borrador
 fase: E01
-palabras: 15573
+palabras: 15632
 fuentes:
+  - "https://www.microdata.statsghana.gov.gh/index.php/catalog/110/variable/V1097"
+  - "https://ehrafworldcultures.yale.edu/cultures/FE12/summary"
   - "https://journals.sagepub.com/doi/10.1177/2158244017709322"
   - "https://www.encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/igbo-religion"
   - "https://ehrafworldcultures.yale.edu/cultures/ff26/summary"
@@ -1959,6 +1961,10 @@ El pueblo oromo incluye comunidades musulmanas, cristianas y practicantes de la 
 
 [[igbo|Odinani]] está documentada en el sudeste de Nigeria y en formas de recuperación cultural o religiosa de la diáspora. Las fuentes distinguen la extensa afiliación cristiana y las prácticas indígenas persistentes, sin proporcionar un censo actual y comparable de todas las personas que se identifican con Odinani. No se convierte el total de población igbo en número de fieles. [837, 838, 839]
 
+## E58.7 · Distribución akan y afiliación religiosa
+
+Las poblaciones de habla akan se concentran históricamente en Ghana y Côte d’Ivoire. La ficha de la variable P09 del censo ghanés de 2021 documenta las respuestas de afiliación religiosa, pero no permite convertir frecuencias no ponderadas en una cifra de practicantes akan. Es necesario distinguir el lugar de residencia, la afiliación declarada y el conocimiento de prácticas tradicionales. [840, 841]
+
 ## Fuentes
 
 - Conrad Hackett y colaboradores. [How the Global Religious Landscape Changed From 2010 to 2020](https://www.pewresearch.org/religion/2025/06/09/how-the-global-religious-landscape-changed-from-2010-to-2020/). Pew Research Center, 2025.
@@ -2900,3 +2906,5 @@ El pueblo oromo incluye comunidades musulmanas, cristianas y practicantes de la 
 837. [eHRAF, Igbo: Summary](https://ehrafworldcultures.yale.edu/cultures/ff26/summary).
 838. [Encyclopedia of Religion, Igbo Religion](https://www.encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/igbo-religion).
 839. [Conflicts Between African Traditional Religion and Christianity in Eastern Nigeria: The Igbo Example](https://journals.sagepub.com/doi/10.1177/2158244017709322).
+840. [eHRAF, Akan: Summary](https://ehrafworldcultures.yale.edu/cultures/FE12/summary).
+841. [Ghana Statistical Service, 2021 census, P09 religious affiliation (ficha de variable)](https://www.microdata.statsghana.gov.gh/index.php/catalog/110/variable/V1097).

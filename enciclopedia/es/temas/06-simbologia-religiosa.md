@@ -1,8 +1,12 @@
 ---
 estado: borrador
 fase: E01
-palabras: 15903
+palabras: 15951
 fuentes:
+  - "https://smarthistory.org/memorial-head/"
+  - "https://www.metmuseum.org/art/collection/search/311024"
+  - "https://britishartstudies.ac.uk/issues/28/adinkra-from-kumase-to-the-british-museum/"
+  - "https://encyclopaediaafricana.com/the-golden-stool-of-the-asante-people/"
   - "https://iupress.org/9780253303974/mbari/"
   - "https://www.metmuseum.org/art/collection/search/311085"
   - "https://www.metmuseum.org/art/collection/search/314046"
@@ -2014,6 +2018,10 @@ Las acciones de gracias de Irreecha incorporan en determinadas celebraciones hie
 
 En [[igbo|Odinani]] los ikenga personales o comunitarios expresan capacidades, logros y autoridad en contextos diferenciados. El ọfọ puede materializar responsabilidades legítimas, y las casas mbari de Owerri incorporan figuras de tierra modelada en un entorno dedicado a Ala u otras potestades. Las máscaras agbogho mmuo son propias de repertorios igbo concretos y no deben confundirse con todos los géneros de mmanwu. [864, 865, 866, 867]
 
+## E58.7 · Taburetes, adinkra y memoria material
+
+El Taburete de Oro tiene un lugar específico en la legitimidad política y ritual asante; no todos los taburetes ordinarios o ancestrales tienen esa condición. Las cabezas memoriales nsodie y los signos adinkra aportan otras formas de relación con la memoria, con funciones e historias de producción distintas. [868, 869, 870, 871]
+
 ## Fuentes
 
 - The Metropolitan Museum of Art. [The Art of South and Southeast Asia: A Resource for Educators](https://resources.metmuseum.org/resources/metpublications/pdf/The_Art_of_South_and_Southeast_Asia_A_Resource_for_Educators.pdf). Apartados de iconografía budista.
@@ -3005,3 +3013,7 @@ En [[igbo|Odinani]] los ikenga personales o comunitarios expresan capacidades, l
 865. [Metropolitan Museum, Shrine Figure (Ikenga)](https://www.metmuseum.org/art/collection/search/314046).
 866. [Metropolitan Museum, Agbogho mmuo (maiden spirit) face mask](https://www.metmuseum.org/art/collection/search/311085).
 867. [Herbert M. Cole, Mbari: Art and Life among the Owerri Igbo](https://iupress.org/9780253303974/mbari/).
+868. [Encyclopaedia Africana, The Golden Stool of the Asante People](https://encyclopaediaafricana.com/the-golden-stool-of-the-asante-people/).
+869. [British Art Studies, Woven, Inscribed, Enfolded, Encased](https://britishartstudies.ac.uk/issues/28/adinkra-from-kumase-to-the-british-museum/).
+870. [Metropolitan Museum of Art, Nsodie (memorial head)](https://www.metmuseum.org/art/collection/search/311024).
+871. [Smarthistory, Memorial Head (Akan peoples)](https://smarthistory.org/memorial-head/).

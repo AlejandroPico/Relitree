@@ -1,9 +1,12 @@
 ---
 estado: completo
 fase: E01
-palabras: 8744
+palabras: 8790
 ficha_resumen: {"Objeto": "Evidencias arqueológicas anteriores a los testimonios escritos", "Casos": "África meridional, Asia occidental, meridional, oriental y sudoriental; Europa", "Método": "Contexto, datación e interpretación"}
 fuentes:
+  - "https://www.britishmuseum.org/sites/default/files/2024-04/African_Kingdoms_Timeline.pdf"
+  - "https://britishartstudies.ac.uk/issues/28/adinkra-from-kumase-to-the-british-museum/"
+  - "https://whc.unesco.org/en/list/35"
   - "https://pmc.ncbi.nlm.nih.gov/articles/PMC9640786/"
   - "https://link.springer.com/article/10.1007/s10437-022-09505-6"
   - "https://smarthistory.org/igbo-ukwu/"
@@ -596,6 +599,10 @@ La investigación de Mohammed Hassen cuestiona la idea de que los oromo llegaron
 
 Los depósitos de Igbo-Ukwu, analizados en [[igbo|Odinani]], conservan evidencia de objetos ceremoniales, enterramiento de prestigio y acopio de materiales. Su cronología y sus asociaciones permiten investigar la religión material en el primer milenio de nuestra era, pero no determinan por sí solas el nombre de la potestad representada ni identifican con certeza el cargo histórico del individuo principal de Igbo Richard. Las analogías con Nri son hipótesis, no una prueba de fundación fechada. [216, 217, 218]
 
+## E58.7 · Cronología y límites de la documentación akan
+
+Las construcciones tradicionales asante y las piezas recogidas durante los contactos atlánticos documentan contextos concretos de culto, autoridad y memoria. No establecen el nacimiento de la religión akan: la historia de un edificio, una institución regia y una comunidad lingüística no tiene necesariamente la misma fecha. [219, 220, 221]
+
 ## Fuentes
 
 1. Smithsonian Institution, Human Origins Program. [Burial](https://humanorigins.si.edu/evidence/behavior/burial).
@@ -855,3 +862,6 @@ Los depósitos de Igbo-Ukwu, analizados en [[igbo|Odinani]], conservan evidencia
 216. [Smarthistory, Igbo-Ukwu](https://smarthistory.org/igbo-ukwu/).
 217. [A Contextual Reintegration of Shaw’s 1959–1964 Igbo-Ukwu Excavation Sites and Their Material Culture, African Archaeological Review (2022)](https://link.springer.com/article/10.1007/s10437-022-09505-6).
 218. [Igbo-Ukwu at 50: A Symposium on Recent Archaeological Research and Analysis](https://pmc.ncbi.nlm.nih.gov/articles/PMC9640786/).
+219. [UNESCO, Asante Traditional Buildings](https://whc.unesco.org/en/list/35).
+220. [British Art Studies, Woven, Inscribed, Enfolded, Encased](https://britishartstudies.ac.uk/issues/28/adinkra-from-kumase-to-the-british-museum/).
+221. [British Museum, African Kingdoms Timeline](https://www.britishmuseum.org/sites/default/files/2024-04/African_Kingdoms_Timeline.pdf).

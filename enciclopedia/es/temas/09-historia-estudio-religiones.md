@@ -1,8 +1,12 @@
 ---
 estado: borrador
 fase: E01
-palabras: 16165
+palabras: 16221
 fuentes:
+  - "https://britishartstudies.ac.uk/issues/28/adinkra-from-kumase-to-the-british-museum/"
+  - "https://whc.unesco.org/en/canopy/asante-traditional-buildings"
+  - "https://ehrafworldcultures.yale.edu/cultures/fe12/documents/002"
+  - "https://plato.stanford.edu/entries/akan-person/"
   - "https://www.cambridge.org/core/journals/journal-of-african-history/article/abs/colonialism-and-christianity-in-west-africa-the-igbo-case-190019151/A803DBB4AAF24CCEEA20597B37B5E649"
   - "https://iupress.org/9780253303974/mbari/"
   - "https://pmc.ncbi.nlm.nih.gov/articles/PMC9640786/"
@@ -2240,6 +2244,10 @@ Bartels estudió relatos y ritos del oeste de Etiopía, Legesse elaboró estudio
 
 La obra de Thurstan Shaw sobre Igbo-Ukwu y los estudios arqueológicos publicados en 2022 permiten reconsiderar los depósitos en su contexto. Herbert M. Cole estudió el mbari como proceso artístico y religioso entre los igbo de Owerri (1982). La investigación de Felix K. Ekechi relaciona las conversiones de 1900–1915 con los cambios coloniales. Las fuentes documentan preguntas distintas y se reúnen críticamente en [[igbo|Odinani]]. [1080, 1081, 1082, 1083, 1084]
 
+## E58.7 · Fuentes históricas y filosofía akan
+
+La etnografía de Rattray ofrece un registro histórico situado y debe leerse a la luz de su contexto colonial; la filosofía akan contemporánea discute la persona y la responsabilidad sin reducirlas a inventarios etnográficos. La arquitectura documentada por la UNESCO y las colecciones museísticas añaden evidencias materiales, no un sustituto de las voces de cada comunidad. [1085, 1086, 1087, 1088]
+
 ## Fuentes
 
 - Talal Asad. [Genealogies of Religion](https://www.press.jhu.edu/books/title/1644/genealogies-religion). Johns Hopkins University Press, 1993.
@@ -3466,3 +3474,7 @@ La obra de Thurstan Shaw sobre Igbo-Ukwu y los estudios arqueológicos publicado
 1082. [Igbo-Ukwu at 50: A Symposium on Recent Archaeological Research and Analysis](https://pmc.ncbi.nlm.nih.gov/articles/PMC9640786/).
 1083. [Herbert M. Cole, Mbari: Art and Life among the Owerri Igbo](https://iupress.org/9780253303974/mbari/).
 1084. [Felix K. Ekechi, Colonialism and Christianity in West Africa: the Igbo case, 1900–1915](https://www.cambridge.org/core/journals/journal-of-african-history/article/abs/colonialism-and-christianity-in-west-africa-the-igbo-case-190019151/A803DBB4AAF24CCEEA20597B37B5E649).
+1085. [Stanford Encyclopedia of Philosophy, Akan Philosophy of the Person](https://plato.stanford.edu/entries/akan-person/).
+1086. [R. S. Rattray, Religion and Art in Ashanti (1927), registro HRAF](https://ehrafworldcultures.yale.edu/cultures/fe12/documents/002).
+1087. [UNESCO, Transmitting and documenting the vernacular architecture of the Asante Traditional Buildings](https://whc.unesco.org/en/canopy/asante-traditional-buildings).
+1088. [British Art Studies, Woven, Inscribed, Enfolded, Encased](https://britishartstudies.ac.uk/issues/28/adinkra-from-kumase-to-the-british-museum/).

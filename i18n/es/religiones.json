@@ -56,8 +56,8 @@
  },
  "akan": {
   "nombre": "Religión akan",
-  "alias": [],
-  "resumen": "Creencias de asantes y fantes: el dios Nyame, los espíritus abosom y los taburetes de los antepasados."
+  "alias": ["Religión asante", "Religión fante", "Religiones tradicionales akan"],
+  "resumen": "Tradiciones religiosas locales de comunidades akan (Ghana y Côte d’Ivoire): Nyame, Asase, abosom, antepasados y santuarios; memoria material, taburetes, adinkra y calendarios diversos. La fecha del atlas es convencional, no una fundación."
  },
  "aladura": {
   "nombre": "Iglesias aladura",

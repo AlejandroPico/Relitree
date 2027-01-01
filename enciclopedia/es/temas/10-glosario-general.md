@@ -1,8 +1,13 @@
 ---
 estado: borrador
 fase: E01
-palabras: 15767
+palabras: 15823
 fuentes:
+  - "https://smarthistory.org/memorial-head/"
+  - "https://britishartstudies.ac.uk/issues/28/adinkra-from-kumase-to-the-british-museum/"
+  - "https://www.cambridge.org/core/journals/africa/article/abs/akan-theory-of-conceptionare-the-fante-really-aberrant1/CA6E357E6353942A4611EEA5B862DE20"
+  - "https://plato.stanford.edu/entries/akan-person/"
+  - "https://www.encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/akan-religion"
   - "https://ehrafworldcultures.yale.edu/cultures/ff26/documents/037"
   - "https://iupress.org/9780253303974/mbari/"
   - "https://glam.web.ox.ac.uk/outinoxford-prm-maiden-mask"
@@ -2335,6 +2340,10 @@ Waaqa es la referencia divina creadora; ayyaana aparece en contextos de mediaci�
 
 **Chi:** principio personal de interpretación variable, asociado con destino e individualidad; **Ala/Ani/Ana:** tierra y potestad moral en variantes locales; **ikenga:** figura personal o colectiva relacionada con logro y acción; **mbari:** casa ritual y conjunto escultórico del área de Owerri; **mmanwu:** figura o actuación enmascarada; **Ọfọ:** bastón y expresión de autoridad legítima en contextos concretos; **ọgbanje:** categoría religiosa y narrativa relacionada con retornos y pérdidas infantiles, no diagnóstico sanitario. Véase [[igbo|Odinani]]. [1032, 1033, 1034, 1035, 1036]
 
+## E58.7 · Vocabulario religioso akan
+
+Abosom: potencias objeto de culto en santuarios y contextos diversos; kra: dimensión de la persona cuya interpretación es objeto de debate; sunsum: concepto de carácter o dimensión espiritual, según contexto; abusua: grupo de filiación matrilineal; nsodie: cabezas memoriales de terracota; adinkra: signos asociados a expresiones proverbiales. Véase [[akan|Religión akan]] para las diferencias locales y de traducción. [1037, 1038, 1039, 1040, 1041]
+
 ## Fuentes
 
 - Relitree. [Guía para agentes y colaboradores](https://github.com/AlejandroPico/Relitree/blob/main/agentes.md).
@@ -3508,3 +3517,8 @@ Waaqa es la referencia divina creadora; ayyaana aparece en contextos de mediaci�
 1034. [University of Oxford, Painted wooden maiden mask](https://glam.web.ox.ac.uk/outinoxford-prm-maiden-mask).
 1035. [Herbert M. Cole, Mbari: Art and Life among the Owerri Igbo](https://iupress.org/9780253303974/mbari/).
 1036. [The World of the Ogbanje (registro eHRAF)](https://ehrafworldcultures.yale.edu/cultures/ff26/documents/037).
+1037. [Encyclopedia of Religion, Akan Religion](https://www.encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/akan-religion).
+1038. [Stanford Encyclopedia of Philosophy, Akan Philosophy of the Person](https://plato.stanford.edu/entries/akan-person/).
+1039. [Akan Theory of Conception—Are the Fante Really Aberrant?, Africa](https://www.cambridge.org/core/journals/africa/article/abs/akan-theory-of-conceptionare-the-fante-really-aberrant1/CA6E357E6353942A4611EEA5B862DE20).
+1040. [British Art Studies, Woven, Inscribed, Enfolded, Encased](https://britishartstudies.ac.uk/issues/28/adinkra-from-kumase-to-the-british-museum/).
+1041. [Smarthistory, Memorial Head (Akan peoples)](https://smarthistory.org/memorial-head/).

@@ -1,8 +1,11 @@
 ---
 estado: borrador
 fase: E01
-palabras: 15201
+palabras: 15244
 fuentes:
+  - "https://visitghana.com/fetu-afahye/"
+  - "https://visitghana.com/edina-bakatue-festival/"
+  - "https://ehrafworldcultures.yale.edu/cultures/fe12/documents/002"
   - "https://igboorganizationny.org/masquerade/"
   - "https://hrcak.srce.hr/en/file/320912"
   - "https://www.africabib.org/rec.php?DB=p&RID=158357469"
@@ -1909,6 +1912,10 @@ La sucesión de responsabilidades gadaa en ciclos de ocho años no es el mismo f
 
 La celebración del ñame nuevo en [[igbo|comunidades igbo]] se relaciona con la cosecha, el reconocimiento del trabajo y la pertenencia comunitaria. En Igbo-Ukwu se documentan organizaciones contemporáneas que participan en la preparación de Iwa Ji. Las fechas se deciden según la comunidad y el año: no se asigna un único día gregoriano a toda la tradición ni se confunde el ciclo de cuatro días de mercado con la semana civil. [763, 764]
 
+## E58.7 · Adae y festivales costeros
+
+Akwasidae pertenece a un ciclo ceremonial asante de cuarenta y dos días, mientras que Bakatue en Elmina y Fetu Afahye en Cape Coast se vinculan con calendarios e historias locales. No existe un calendario akan universal aplicable sin modificaciones a todas las poblaciones. [765, 766, 767]
+
 ## Fuentes
 
 - U.S. Naval Observatory. [Introduction to Calendars](https://aa.usno.navy.mil/faq/calendars).
@@ -2780,3 +2787,6 @@ La celebración del ñame nuevo en [[igbo|comunidades igbo]] se relaciona con la
 762. [The reckoning of time by the Borana Hayyantu](https://www.africabib.org/rec.php?DB=p&RID=158357469).
 763. [Estudio filosófico y etnográfico de Iwa Ji en Igbo-Ukwu, Synthesis Philosophica](https://hrcak.srce.hr/en/file/320912).
 764. [Igbo Organization New York, Masquerade](https://igboorganizationny.org/masquerade/).
+765. [R. S. Rattray, Religion and Art in Ashanti (1927), registro HRAF](https://ehrafworldcultures.yale.edu/cultures/fe12/documents/002).
+766. [Visit Ghana, Edina Bakatue Festival](https://visitghana.com/edina-bakatue-festival/).
+767. [Visit Ghana, Fetu Afahye](https://visitghana.com/fetu-afahye/).
