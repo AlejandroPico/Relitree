@@ -1,8 +1,11 @@
 ---
 estado: borrador
 fase: E01
-palabras: 15543
+palabras: 15598
 fuentes:
+  - "https://ich.unesco.org/en/decisions/13.COM/10.A.5"
+  - "https://ich.unesco.org/es/asistencias/salvaguardia-de-enkipaata-eunoto-y-olng-esherr-tres-ritos-de-paso-a-la-edad-adulta-del-pueblo-masai-00888"
+  - "https://ich.unesco.org/en/RL/enkipaata-eunoto-and-olngesherr-three-male-rites-of-passage-of-the-maasai-community-01390"
   - "https://www.journals.uchicago.edu/doi/full/10.1086/685762"
   - "https://www.cambridge.org/core/journals/africa/article/div-classtitleles-ceremonies-soixantenaires-du-sigui-chez-les-dogona-hreffn01-ref-typefnspan-classsup1spana-onzieme-lugard-memorial-lecturediv/297EE740D44C6B25480CDC59BFE19D9A"
   - "https://images.cnrs.fr/video/6573"
@@ -1969,6 +1972,10 @@ Los ritos de memoria y las asociaciones de la [[kongo|religión kongo]] se organ
 
 La [[dogon|religión dogón]] documenta el Sigui sexagenario e itinerante (ciclo registrado 1967–1973), dama como conclusión del duelo y peticiones agrícolas Bulo. No hay un calendario local universal; el ciclo sexagenario no prueba una relación astronómica. [789, 790, 791, 792]
 
+## E59.3 · Enkipaata, Eunoto y Olng’esherr
+
+En 2018, UNESCO inscribió tres ritos masculinos de paso masái de Kenia en la lista de salvaguardia urgente: Enkipaata, Eunoto y Olng’esherr. En la [[masai|religión masái]] forman parte de una progresión de responsabilidades entre etapas y generaciones; no son tres fiestas anuales con fecha universal. La documentación patrimonial subraya transmisión de conocimientos y espacios asociados. [793, 794, 795]
+
 ## Fuentes
 
 - U.S. Naval Observatory. [Introduction to Calendars](https://aa.usno.navy.mil/faq/calendars).
@@ -2868,3 +2875,6 @@ La [[dogon|religión dogón]] documenta el Sigui sexagenario e itinerante (ciclo
 790. [CNRS Images, Sigui 1967–1973: Invention de la parole et de la mort](https://images.cnrs.fr/video/6573).
 791. [Germaine Dieterlen, Les Cérémonies Soixantenaires du Sigui chez les Dogon, Africa](https://www.cambridge.org/core/journals/africa/article/div-classtitleles-ceremonies-soixantenaires-du-sigui-chez-les-dogona-hreffn01-ref-typefnspan-classsup1spana-onzieme-lugard-memorial-lecturediv/297EE740D44C6B25480CDC59BFE19D9A).
 792. [What Explains Patrilineal Cooperation?, Current Anthropology](https://www.journals.uchicago.edu/doi/full/10.1086/685762).
+793. [UNESCO, Enkipaata, Eunoto and Olng’esherr: tres ritos masculinos de paso](https://ich.unesco.org/en/RL/enkipaata-eunoto-and-olngesherr-three-male-rites-of-passage-of-the-maasai-community-01390).
+794. [UNESCO, Proyecto de salvaguardia de Enkipaata, Eunoto y Olng’esherr](https://ich.unesco.org/es/asistencias/salvaguardia-de-enkipaata-eunoto-y-olng-esherr-tres-ritos-de-paso-a-la-edad-adulta-del-pueblo-masai-00888).
+795. [UNESCO, Decisión 13.COM 10.A.5 (2018)](https://ich.unesco.org/en/decisions/13.COM/10.A.5).

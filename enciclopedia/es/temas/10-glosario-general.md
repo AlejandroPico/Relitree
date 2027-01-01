@@ -1,8 +1,13 @@
 ---
 estado: borrador
 fase: E01
-palabras: 16146
+palabras: 16196
 fuentes:
+  - "https://acervo.socioambiental.org/sites/default/files/documents/L4D00057.pdf"
+  - "https://artsandculture.google.com/story/vAUhgNY8qy2WLA"
+  - "https://ich.unesco.org/en/RL/enkipaata-eunoto-and-olngesherr-three-male-rites-of-passage-of-the-maasai-community-01390"
+  - "https://www.philtar.ac.uk/encyclopedia/sub/maasai.html"
+  - "https://ehrafworldcultures.yale.edu/cultures/fl12/summary"
   - "https://www.persee.fr/doc/rhr_0035-1423_1960_num_158_2_9096"
   - "https://www.metmuseum.org/art/collection/search/314146"
   - "https://images.cnrs.fr/video/6573"
@@ -2409,6 +2414,10 @@ En [[kongo|religión kongo]], Nzambi designa una potencia suprema; kalunga expre
 
 En [[dogon|religión dogón]]: Amma/Ama, creador; Nommo, figuras vinculadas al agua y orden en relatos clásicos; Lebé y Binu, cultos situados; hogon, autoridad local; togu na, lugar de reunión; Awa, sociedad de máscaras; dama, final de duelo; Sigui, ciclo ceremonial; kanaga, sirige y satimbe, tipos de máscaras. [1071, 1072, 1073, 1074, 1075, 1076, 1077, 1078]
 
+## E59.3 · Vocabulario masái
+
+En la [[masai|religión masái]], Enkai, Engai y Ngai son variantes del nombre divino; oloiboni o laibon designa un especialista en interpretación ritual y adivinación; ilmurran o moran se refiere a un grado masculino de edad; Enkipaata, Eunoto y Olng’esherr designan ritos interrelacionados de transición, no fechas de un calendario anual. [1079, 1080, 1081, 1082, 1083]
+
 ## Fuentes
 
 - Relitree. [Guía para agentes y colaboradores](https://github.com/AlejandroPico/Relitree/blob/main/agentes.md).
@@ -3624,3 +3633,8 @@ En [[dogon|religión dogón]]: Amma/Ama, creador; Nommo, figuras vinculadas al a
 1076. [CNRS Images, Sigui 1967–1973: Invention de la parole et de la mort](https://images.cnrs.fr/video/6573).
 1077. [Metropolitan Museum, Togu na support post with male and female figures](https://www.metmuseum.org/art/collection/search/314146).
 1078. [Ogo et binukedine: considérations sur les cultes de Lebé-Nommo et de Binu chez les Dogon (1960)](https://www.persee.fr/doc/rhr_0035-1423_1960_num_158_2_9096).
+1079. [Human Relations Area Files (Yale), Maasai: culture summary](https://ehrafworldcultures.yale.edu/cultures/fl12/summary).
+1080. [PHILTAR, University of Cumbria, Maasai Religion](https://www.philtar.ac.uk/encyclopedia/sub/maasai.html).
+1081. [UNESCO, Enkipaata, Eunoto and Olng’esherr: tres ritos masculinos de paso](https://ich.unesco.org/en/RL/enkipaata-eunoto-and-olngesherr-three-male-rites-of-passage-of-the-maasai-community-01390).
+1082. [National Museums of Kenya, Lenana: The Story of the Famous Maasai Oloiboni](https://artsandculture.google.com/story/vAUhgNY8qy2WLA).
+1083. [Ethnobotany of the Loita Maasai: towards community management of the Forest of the Lost Child, People and Plants Working Paper 8 (2001)](https://acervo.socioambiental.org/sites/default/files/documents/L4D00057.pdf).

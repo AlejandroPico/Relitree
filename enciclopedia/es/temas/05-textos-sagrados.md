@@ -1,8 +1,12 @@
 ---
 estado: borrador
 fase: E01
-palabras: 16903
+palabras: 16953
 fuentes:
+  - "https://www.sbl-site.org/wp-content/uploads/2025/01/9781628373684_OA.pdf"
+  - "https://ehrafworldcultures.yale.edu/cultures/fl12/documents/001"
+  - "https://library.si.edu/digital-library/book/masaitheirlangua00holl"
+  - "https://iupress.org/9780253217622/the-church-of-women/"
   - "https://www.cambridge.org/core/journals/africa/article/div-classtitleles-ceremonies-soixantenaires-du-sigui-chez-les-dogona-hreffn01-ref-typefnspan-classsup1spana-onzieme-lugard-memorial-lecturediv/297EE740D44C6B25480CDC59BFE19D9A"
   - "https://images.cnrs.fr/video/6573"
   - "https://ehrafworldcultures.yale.edu/cultures/fa16/documents/031"
@@ -2158,6 +2162,10 @@ La [[kongo|tradición kongo]] transmite memoria a través de aprendizaje familia
 
 La [[dogon|religión dogón]] transmite conocimientos mediante palabra, memoria, aprendizaje ritual y danza. El Sigui recuerda la revelación de la palabra; las conversaciones con Ogotemmêli son una fuente etnográfica situada, no un canon de cada comunidad. [948, 949, 950, 951]
 
+## E59.3 · Relatos orales masái y traducciones
+
+La [[masai|religión masái]] transmite relatos, plegarias y conocimientos mediante la palabra y la participación ritual. La recopilación de Hollis de 1905 es un testimonio histórico escrito, no un canon obligatorio. Las traducciones bíblicas y la recepción cristiana emplean vocabulario como Enkai, cuya continuidad léxica no presupone identidad completa de doctrinas. [952, 953, 954, 955]
+
 ## Fuentes
 
 - UNESCO. [Tradition of Vedic chanting](https://ich.unesco.org/en/RL/vedic-chanting-00062).
@@ -3236,3 +3244,7 @@ La [[dogon|religión dogón]] transmite conocimientos mediante palabra, memoria,
 949. [Walter E. A. van Beek, Dogon Restudied: A Field Evaluation of the Work of Marcel Griaule, Current Anthropology 32 (1991), eHRAF](https://ehrafworldcultures.yale.edu/cultures/fa16/documents/031).
 950. [CNRS Images, Sigui 1967–1973: Invention de la parole et de la mort](https://images.cnrs.fr/video/6573).
 951. [Germaine Dieterlen, Les Cérémonies Soixantenaires du Sigui chez les Dogon, Africa](https://www.cambridge.org/core/journals/africa/article/div-classtitleles-ceremonies-soixantenaires-du-sigui-chez-les-dogona-hreffn01-ref-typefnspan-classsup1spana-onzieme-lugard-memorial-lecturediv/297EE740D44C6B25480CDC59BFE19D9A).
+952. [Dorothy L. Hodgson, The Church of Women: Gendered Encounters between Maasai and Missionaries (2005), Indiana University Press](https://iupress.org/9780253217622/the-church-of-women/).
+953. [A. C. Hollis, The Masai: Their Language and Folklore (1905), Smithsonian Libraries, edición digital](https://library.si.edu/digital-library/book/masaitheirlangua00holl).
+954. [HRAF, The Masai: Their Language and Folklore, nota bibliográfica](https://ehrafworldcultures.yale.edu/cultures/fl12/documents/001).
+955. [Society of Biblical Literature, Context Matters: Old Testament Essays from Africa and Beyond Honoring Knut Holter, ensayos de recepción bíblica](https://www.sbl-site.org/wp-content/uploads/2025/01/9781628373684_OA.pdf).

@@ -1,9 +1,13 @@
 ---
 estado: completo
 fase: E01
-palabras: 9110
+palabras: 9168
 ficha_resumen: {"Objeto": "Evidencias arqueológicas anteriores a los testimonios escritos", "Casos": "África meridional, Asia occidental, meridional, oriental y sudoriental; Europa", "Método": "Contexto, datación e interpretación"}
 fuentes:
+  - "https://www.tandfonline.com/doi/full/10.1080/17531055.2023.2280932"
+  - "https://library.si.edu/digital-library/book/masaitheirlangua00holl"
+  - "https://www.philtar.ac.uk/encyclopedia/sub/maasai.html"
+  - "https://www.ohioswallow.com/9780821410455/being-maasai/"
   - "https://world-heritage-datasheets.unep-wcmc.org/datasheet/output/site/cliff-of-bandiagara-land-of-the-dogons/"
   - "https://openurl.ebsco.com/contentitem/gcd%3A31880357?id=ebsco%3Aplink%3Acrawler"
   - "https://www.metmuseum.org/art/collection/search/318730"
@@ -652,6 +656,10 @@ La consolidación del reino y Mbanza Kongo entre los siglos XIV y XV es un marco
 
 La [[dogon|tradición dogón]] habita un paisaje con vestigios toloy y tellem anteriores. Los textiles de cuevas y restos arquitectónicos ayudan a investigar ocupación y enterramiento, pero no permiten reconstruir la cosmogonía de comunidades medievales. [239, 240, 241, 242]
 
+## E59.3 · Masái: mitos del don del ganado y territorio
+
+En la [[masai|tradición masái]], varias narraciones vinculan a Enkai con la llegada del ganado desde el cielo; una versión emplea el motivo de la cuerda. Son relatos sobre pertenencia y subsistencia, no dataciones arqueológicas. Las afinidades nilóticas orientales y la historia territorial permiten contextualizarlos sin postular una fundación exacta ni un origen único de todas las religiones pastoriles. [243, 244, 245, 246]
+
 ## Fuentes
 
 1. Smithsonian Institution, Human Origins Program. [Burial](https://humanorigins.si.edu/evidence/behavior/burial).
@@ -935,3 +943,7 @@ La [[dogon|tradición dogón]] habita un paisaje con vestigios toloy y tellem an
 240. [Metropolitan Museum, Vessel Lid, Dogon or Tellem peoples (?)](https://www.metmuseum.org/art/collection/search/318730).
 241. [Rogier M. A. Bedaux y Rita Bolland, Medieval Textiles from the Tellem Caves in Central Mali](https://openurl.ebsco.com/contentitem/gcd%3A31880357?id=ebsco%3Aplink%3Acrawler).
 242. [UNEP-WCMC, ficha patrimonial Bandiagara](https://world-heritage-datasheets.unep-wcmc.org/datasheet/output/site/cliff-of-bandiagara-land-of-the-dogons/).
+243. [Thomas Spear y Richard Waller (eds.), Being Maasai: Ethnicity and Identity in East Africa (1993), Ohio University Press](https://www.ohioswallow.com/9780821410455/being-maasai/).
+244. [PHILTAR, University of Cumbria, Maasai Religion](https://www.philtar.ac.uk/encyclopedia/sub/maasai.html).
+245. [A. C. Hollis, The Masai: Their Language and Folklore (1905), Smithsonian Libraries, edición digital](https://library.si.edu/digital-library/book/masaitheirlangua00holl).
+246. [Making the Maasai: revisiting the history of Rift Valley Maa-speakers c.1800–c.1930, Journal of Eastern African Studies 17 (2023)](https://www.tandfonline.com/doi/full/10.1080/17531055.2023.2280932).

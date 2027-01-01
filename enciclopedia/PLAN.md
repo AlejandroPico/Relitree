@@ -1324,13 +1324,15 @@ Las primeras entregas cubren los movimientos judíos modernos. Los Saduceos se s
 
 ## Fase E59 · África · tradiciones (3/3)
 
+**Entrega 59.3.** Relitree 1.8.215. E59.3: Religión masái, 13497 palabras de cuerpo, 15 fotografías documentales distintas con atribución y licencia, ningún esquema nuevo y 47 referencias numeradas. Enkai y la tradición oral; historia territorial; grupos y grados de edad; oloiboni; ritos de paso reconocidos por UNESCO; parentesco, género, cultura material y pluralidad confesional. Actualización acumulativa de E01 (03–10), resumen, alias y semilla. E59: 3/6. Siguiente: Religión zulú (E59.4, zulu).
+
 **Entrega 59.2.** Relitree 1.8.214. E59.2: Religión dogón, 10498 palabras de cuerpo, 17 fotografías documentales distintas con atribución y licencia, ningún esquema nuevo y 56 referencias numeradas. Comprende Bandiagara, tellem, diversidades lingüísticas, Ama/Amma, Nommo, Ogo/Yurugu, Lebé, Binu, hogon, togu na, Awa, dama, kanaga, sirige, satimbe, Sigui, Bulo y adivinación. Contrasta Griaule y Dieterlen con van Beek; separa astronomía verificada de la controvertida atribución de Sirio B; documenta islam, turismo y patrimonio actual. Actualización acumulativa de E01 (03–10), resumen, alias y semilla. E59: 2/6. Siguiente: Religión masái (E59.3, masai).
 
 **Entrega 59.1.** Relitree 1.8.213. E59.1: Religión kongo, 10714 palabras de cuerpo, 14 fotografías documentales distintas con atribución y licencia, ningún esquema nuevo y 52 referencias numeradas. Comprende Nzambi, kalunga, dikenga, bisimbi, antepasados, mintadi, phemba, nganga, minkisi y Mangaaka; Mbanza Kongo, Afonso I, cristianización, Kimpa Vita, Lemba, diáspora atlántica y kimbanguismo. Distingue religión ancestral, cristianismo kongo y movimientos modernos; evita atribuciones iconográficas y cifras demográficas sin evidencia. Actualización acumulativa de E01 (03–10), resumen, alias y semilla. E59: 1/6. Siguiente: Religión dogón (E59.2, dogon).
 
 - [x] [Religión kongo](es/religiones/kongo.md) — 10714 palabras de cuerpo, 14 fotografías documentales y 52 fuentes.
 - [x] [Religión dogón](es/religiones/dogon.md) — 10498 palabras de cuerpo, 17 fotografías documentales y 56 fuentes.
-- Religión masái (`masai`)
+- [x] [Religión masái](es/religiones/masai.md) — 13497 palabras de cuerpo, 15 fotografías documentales y 47 fuentes.
 - Religión zulú (`zulu`)
 - Culto zar (`zar`)
 - Bwiti (`bwiti`)

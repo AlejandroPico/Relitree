@@ -1,8 +1,12 @@
 ---
 estado: borrador
 fase: E01
-palabras: 16267
+palabras: 16324
 fuentes:
+  - "https://artsandculture.google.com/story/meet-the-maasai-project-fuel/fwVReALoKkv56A"
+  - "https://science.nasa.gov/earth/earth-observatory/ol-doinyo-lengai-148042/"
+  - "https://volcano.si.edu/volcano.cfm?vn=222120"
+  - "https://www.philtar.ac.uk/encyclopedia/sub/maasai.html"
   - "https://publications.menil.org/recollecting-dogon/dogon-now/dynamism-of-dogon-masks-polly-richards/index.html"
   - "https://africa.si.edu/collection/object/nmafa_73-7-538"
   - "https://www.metmuseum.org/art/collection/search/309859"
@@ -2080,6 +2084,10 @@ En la [[kongo|religión kongo]], el cosmograma dikenga se interpreta en relació
 
 Las kanaga, sirige, satimbe y representaciones de animales de la [[dogon|religión dogón]] participan en repertorios situados. La máscara es atuendo, movimiento, música y actividad colectiva, no solo el objeto tallado que se conserva en un museo. [897, 898, 899, 900, 901]
 
+## E59.3 · Masái: símbolos materiales y paisaje
+
+En la [[masai|entrada masái]], la montaña Ol Doinyo Lengai, conocida como montaña de Dios, constituye un paisaje significativo; los rebaños evocan la subsistencia y el don. Los escudos y los adornos de cuentas son cultura material de usos diversos, no signos confesionales universales. El escudo del nodo del atlas es identificador editorial, no emblema oficial de Enkai. [902, 903, 904, 905]
+
 ## Fuentes
 
 - The Metropolitan Museum of Art. [The Art of South and Southeast Asia: A Resource for Educators](https://resources.metmuseum.org/resources/metpublications/pdf/The_Art_of_South_and_Southeast_Asia_A_Resource_for_Educators.pdf). Apartados de iconografía budista.
@@ -3105,3 +3113,7 @@ Las kanaga, sirige, satimbe y representaciones de animales de la [[dogon|religi�
 899. [Metropolitan Museum, Imina sirige](https://www.metmuseum.org/art/collection/search/309859).
 900. [Smithsonian, kanaga face mask](https://africa.si.edu/collection/object/nmafa_73-7-538).
 901. [Polly Richards, Dynamism of Dogon Masks, The Menil Collection](https://publications.menil.org/recollecting-dogon/dogon-now/dynamism-of-dogon-masks-polly-richards/index.html).
+902. [PHILTAR, University of Cumbria, Maasai Religion](https://www.philtar.ac.uk/encyclopedia/sub/maasai.html).
+903. [Smithsonian Institution, Global Volcanism Program, Ol Doinyo Lengai](https://volcano.si.edu/volcano.cfm?vn=222120).
+904. [NASA Earth Observatory, Ol Doinyo Lengai](https://science.nasa.gov/earth/earth-observatory/ol-doinyo-lengai-148042/).
+905. [Project FUEL, Meet the Maasai, Google Arts & Culture](https://artsandculture.google.com/story/meet-the-maasai-project-fuel/fwVReALoKkv56A).

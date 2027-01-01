@@ -1,8 +1,12 @@
 ---
 estado: borrador
 fase: E01
-palabras: 15949
+palabras: 16003
 fuentes:
+  - "https://link.springer.com/article/10.1186/s13570-020-00179-w"
+  - "https://iupress.org/9780253217622/the-church-of-women/"
+  - "https://www.ohioswallow.com/9780821410455/being-maasai/"
+  - "https://ehrafworldcultures.yale.edu/cultures/fl12/summary"
   - "https://www.sdmart.org/exhibition/dogon-figure-from-mali-bridge-to-the-spirit-world/"
   - "https://www.unesco.org/en/articles/unesco-and-aliph-support-rehabilitation-built-heritage-cliff-bandiagara?hub=365"
   - "https://dogonlanguages.info/languages.cfm"
@@ -2017,6 +2021,10 @@ La [[kongo|religión kongo]] se documenta en el bajo Congo, norte angoleño y es
 
 Las [[dogon|tradiciones dogón]] se relacionan con el acantilado de Bandiagara, Malí, y regiones vecinas de Burkina Faso. En el paisaje conviven distintas comunidades e identificaciones, incluida la musulmana y cristiana; hablar una lengua dogón no determina la afiliación religiosa. [861, 862, 863, 864, 865]
 
+## E59.3 · Masái: pluralidad religiosa en Kenia y Tanzania
+
+La [[masai|religión masái]] se relaciona con comunidades de habla maa en Kenia y Tanzania, no con la totalidad de la población de habla maa. Las tradiciones de Enkai coexisten con iglesias cristianas y variadas formas de participación familiar. El número de miembros de la etnia no debe transformarse en una cifra de adherentes religiosos. [866, 867, 868, 869]
+
 ## Fuentes
 
 - Conrad Hackett y colaboradores. [How the Global Religious Landscape Changed From 2010 to 2020](https://www.pewresearch.org/religion/2025/06/09/how-the-global-religious-landscape-changed-from-2010-to-2020/). Pew Research Center, 2025.
@@ -2984,3 +2992,7 @@ Las [[dogon|tradiciones dogón]] se relacionan con el acantilado de Bandiagara, 
 863. [Dogon and Bangime Linguistics, Languages](https://dogonlanguages.info/languages.cfm).
 864. [UNESCO y ALIPH, rehabilitación del patrimonio construido de Bandiagara](https://www.unesco.org/en/articles/unesco-and-aliph-support-rehabilitation-built-heritage-cliff-bandiagara?hub=365).
 865. [San Diego Museum of Art, A Dogon Figure from Mali: Bridge to the Spirit World](https://www.sdmart.org/exhibition/dogon-figure-from-mali-bridge-to-the-spirit-world/).
+866. [Human Relations Area Files (Yale), Maasai: culture summary](https://ehrafworldcultures.yale.edu/cultures/fl12/summary).
+867. [Thomas Spear y Richard Waller (eds.), Being Maasai: Ethnicity and Identity in East Africa (1993), Ohio University Press](https://www.ohioswallow.com/9780821410455/being-maasai/).
+868. [Dorothy L. Hodgson, The Church of Women: Gendered Encounters between Maasai and Missionaries (2005), Indiana University Press](https://iupress.org/9780253217622/the-church-of-women/).
+869. [Newly evolving pastoral and post-pastoral rangelands of Eastern Africa, Pastoralism (2020)](https://link.springer.com/article/10.1186/s13570-020-00179-w).

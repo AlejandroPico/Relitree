@@ -1,9 +1,13 @@
 ---
 estado: completo
 fase: E01
-palabras: 7550
+palabras: 7618
 ficha_resumen: {"Objeto": "Historia y usos de la categoría de religión", "Enfoques": "Definiciones sustantivas, funcionales e históricas", "Lectura de datos": "Afiliación, práctica y creencias"}
 fuentes:
+  - "https://ich.unesco.org/en/RL/enkipaata-eunoto-and-olngesherr-three-male-rites-of-passage-of-the-maasai-community-01390"
+  - "https://www.philtar.ac.uk/encyclopedia/sub/maasai.html"
+  - "https://www.ohioswallow.com/9780821410455/being-maasai/"
+  - "https://ehrafworldcultures.yale.edu/cultures/fl12/summary"
   - "https://www.encyclopedia.com/social-sciences-and-law/anthropology-and-archaeology/people/dogon"
   - "https://ehrafworldcultures.yale.edu/cultures/fa16/documents/031"
   - "https://ehrafworldcultures.yale.edu/cultures/fa16/documents/003"
@@ -432,6 +436,10 @@ La [[kongo|religión kongo]] permite distinguir linajes, mediación espiritual, 
 
 La [[dogon|religión dogón]] articula familias, hogon, cultos de tierra y sociedad de máscaras. Las descripciones de Amma y Nommo tienen contextos y versiones distintos; la síntesis clásica de Griaule no equivale a una confesión universal. [97, 98, 99, 100]
 
+## E59.3 · Enkai, vida doméstica y reconocimiento ritual
+
+La [[masai|religión masái]] muestra por qué la categoría de religión no se limita a la adhesión a un texto o a una iglesia: Enkai como potencia creadora, la oración, las bendiciones domésticas, el cuidado del ganado y las responsabilidades de los grupos de edad articulan dimensiones religiosas y sociales. La denominación monoteísta es comparativa, no una doctrina uniforme, y la identidad masái no implica necesariamente afiliación religiosa tradicional. [101, 102, 103, 104]
+
 ## Fuentes
 
 1. Kevin Schilbrack. [The Concept of Religion](https://plato.stanford.edu/entries/concept-religion/). Stanford Encyclopedia of Philosophy.
@@ -536,3 +544,7 @@ La [[dogon|religión dogón]] articula familias, hogon, cultos de tierra y socie
 98. [Marcel Griaule, Conversations with Ogotemmêli, eHRAF](https://ehrafworldcultures.yale.edu/cultures/fa16/documents/003).
 99. [Walter E. A. van Beek, Dogon Restudied: A Field Evaluation of the Work of Marcel Griaule, Current Anthropology 32 (1991), eHRAF](https://ehrafworldcultures.yale.edu/cultures/fa16/documents/031).
 100. [Encyclopedia of World Cultures, Dogon](https://www.encyclopedia.com/social-sciences-and-law/anthropology-and-archaeology/people/dogon).
+101. [Human Relations Area Files (Yale), Maasai: culture summary](https://ehrafworldcultures.yale.edu/cultures/fl12/summary).
+102. [Thomas Spear y Richard Waller (eds.), Being Maasai: Ethnicity and Identity in East Africa (1993), Ohio University Press](https://www.ohioswallow.com/9780821410455/being-maasai/).
+103. [PHILTAR, University of Cumbria, Maasai Religion](https://www.philtar.ac.uk/encyclopedia/sub/maasai.html).
+104. [UNESCO, Enkipaata, Eunoto and Olng’esherr: tres ritos masculinos de paso](https://ich.unesco.org/en/RL/enkipaata-eunoto-and-olngesherr-three-male-rites-of-passage-of-the-maasai-community-01390).

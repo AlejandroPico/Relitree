@@ -1,6 +1,8 @@
 # Relitree
 
-**Versión 1.8.214**
+**Versión 1.8.215**
+
+Relitree 1.8.215. E59.3: Religión masái, 13497 palabras de cuerpo, 15 fotografías documentales distintas con atribución y licencia, ningún esquema nuevo y 47 referencias numeradas. Enkai y la tradición oral; historia territorial; grupos y grados de edad; oloiboni; ritos de paso reconocidos por UNESCO; parentesco, género, cultura material y pluralidad confesional. Actualización acumulativa de E01 (03–10), resumen, alias y semilla. E59: 3/6. Siguiente: Religión zulú (E59.4, zulu).
 
 Relitree 1.8.214. E59.2: Religión dogón, 10498 palabras de cuerpo, 17 fotografías documentales distintas con atribución y licencia, ningún esquema nuevo y 56 referencias numeradas. Comprende Bandiagara, tellem, diversidades lingüísticas, Ama/Amma, Nommo, Ogo/Yurugu, Lebé, Binu, hogon, togu na, Awa, dama, kanaga, sirige, satimbe, Sigui, Bulo y adivinación. Contrasta Griaule y Dieterlen con van Beek; separa astronomía verificada de la controvertida atribución de Sirio B; documenta islam, turismo y patrimonio actual. Actualización acumulativa de E01 (03–10), resumen, alias y semilla. E59: 2/6. Siguiente: Religión masái (E59.3, masai).
 

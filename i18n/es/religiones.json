@@ -2291,8 +2291,8 @@
  },
  "masai": {
   "nombre": "Religión masái",
-  "alias": [],
-  "resumen": "Culto al dios Enkai y autoridad ritual del laibon."
+  "alias": ["Masái","Maasai","Masai","Religión tradicional masái","Enkai","Engai","Ngai","Religión de los masái","Oloiboni","Laibon","Enkipaata","Eunoto","Olng’esherr"],
+  "resumen": "Tradiciones religiosas de las comunidades masái de Kenia y Tanzania, centradas en Enkai (Engai), el don del ganado, la bendición, los grupos de edad, los ritos de paso y especialistas oloiboni; en coexistencia con diversas afiliaciones cristianas."
  },
  "zar": {
   "nombre": "Culto zar",

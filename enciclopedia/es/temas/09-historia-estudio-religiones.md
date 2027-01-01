@@ -1,8 +1,14 @@
 ---
 estado: borrador
 fase: E01
-palabras: 16545
+palabras: 16605
 fuentes:
+  - "https://www.tandfonline.com/doi/full/10.1080/17531055.2023.2280932"
+  - "https://library.si.edu/digital-library/book/masaitheirlangua00holl"
+  - "https://iupress.org/9780253217622/the-church-of-women/"
+  - "https://iupress.org/9780253214515/once-intrepid-warriors/"
+  - "https://www.routledge.com/The-Maasai-of-Matapato-A-Study-of-Rituals-of-Rebellion/Spencer/p/book/9780415317238"
+  - "https://www.ohioswallow.com/9780821410455/being-maasai/"
   - "https://science.nasa.gov/image-article/apod-2000-october-06-x-rays-from-sirius-b/"
   - "https://ehrafworldcultures.yale.edu/cultures/fa16/documents/003"
   - "https://www.cdamm.org/articles/simon-kimbangu"
@@ -2309,6 +2315,10 @@ El estudio de la [[kongo|religión kongo]] combina patrimonio, archivos en kikon
 
 La [[dogon|religión dogón]] ejemplifica la revisión de grandes síntesis etnográficas: van Beek cuestionó en 1991 la corroboración de la cosmología descrita por Griaule. La astronomía reconoce Sirio B, pero no existe evidencia fiable de una institución dogón con conocimientos antiguos demostrados de esa estrella. [1120, 1047, 1121]
 
+## E59.3 · Etnografía masái y revisión histórica
+
+El estudio de la [[masai|religión masái]] combina el vocabulario y narraciones recopilados por Hollis en 1905, el análisis histórico de la formación de identidades masái, la investigación de Spencer sobre los grupos de edad y los estudios de Hodgson sobre género y misiones. Cada fuente tiene ámbito y método propios; la memoria oral no se confunde con un registro administrativo. [1122, 1123, 1124, 1125, 1126, 1127]
+
 ## Fuentes
 
 - Talal Asad. [Genealogies of Religion](https://www.press.jhu.edu/books/title/1644/genealogies-religion). Johns Hopkins University Press, 1993.
@@ -3572,3 +3582,9 @@ La [[dogon|religión dogón]] ejemplifica la revisión de grandes síntesis etno
 1119. [Centre for the Critical Study of Apocalyptic and Millenarian Movements, Simon Kimbangu](https://www.cdamm.org/articles/simon-kimbangu).
 1120. [Marcel Griaule, Conversations with Ogotemmêli, eHRAF](https://ehrafworldcultures.yale.edu/cultures/fa16/documents/003).
 1121. [NASA, X-Rays From Sirius B](https://science.nasa.gov/image-article/apod-2000-october-06-x-rays-from-sirius-b/).
+1122. [Thomas Spear y Richard Waller (eds.), Being Maasai: Ethnicity and Identity in East Africa (1993), Ohio University Press](https://www.ohioswallow.com/9780821410455/being-maasai/).
+1123. [Paul Spencer, The Maasai of Matapato: A Study of Rituals of Rebellion (1988; ed. 2004), Routledge](https://www.routledge.com/The-Maasai-of-Matapato-A-Study-of-Rituals-of-Rebellion/Spencer/p/book/9780415317238).
+1124. [Dorothy L. Hodgson, Once Intrepid Warriors, Indiana University Press](https://iupress.org/9780253214515/once-intrepid-warriors/).
+1125. [Dorothy L. Hodgson, The Church of Women: Gendered Encounters between Maasai and Missionaries (2005), Indiana University Press](https://iupress.org/9780253217622/the-church-of-women/).
+1126. [A. C. Hollis, The Masai: Their Language and Folklore (1905), Smithsonian Libraries, edición digital](https://library.si.edu/digital-library/book/masaitheirlangua00holl).
+1127. [Making the Maasai: revisiting the history of Rift Valley Maa-speakers c.1800–c.1930, Journal of Eastern African Studies 17 (2023)](https://www.tandfonline.com/doi/full/10.1080/17531055.2023.2280932).
