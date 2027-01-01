@@ -1,8 +1,12 @@
 ---
 estado: borrador
 fase: E01
-palabras: 15507
+palabras: 15543
 fuentes:
+  - "https://www.journals.uchicago.edu/doi/full/10.1086/685762"
+  - "https://www.cambridge.org/core/journals/africa/article/div-classtitleles-ceremonies-soixantenaires-du-sigui-chez-les-dogona-hreffn01-ref-typefnspan-classsup1spana-onzieme-lugard-memorial-lecturediv/297EE740D44C6B25480CDC59BFE19D9A"
+  - "https://images.cnrs.fr/video/6573"
+  - "https://www.metmuseum.org/art/collection/search/310802"
   - "https://www.cambridge.org/core/journals/journal-of-african-history/article/abs/development-of-an-african-catholic-church-in-the-kingdom-of-kongo-149117501/2FB5AD22282AF36704DE49E593623693"
   - "https://www.si.edu/object/siris_sil_196520"
   - "https://iupress.org/9780253208088/death-and-the-invisible-powers/"
@@ -1961,6 +1965,10 @@ La [[shona|religión shona]] combina ciclos agrícolas y biográficos. Las petic
 
 Los ritos de memoria y las asociaciones de la [[kongo|religión kongo]] se organizan por necesidades familiares y colectivas. La conversión cristiana desde 1491 incorporó ciclos litúrgicos diversos. No hay un calendario pan-kongo demostrado. [786, 787, 788]
 
+## E59.2 · Dogón: Sigui, dama y Bulo
+
+La [[dogon|religión dogón]] documenta el Sigui sexagenario e itinerante (ciclo registrado 1967–1973), dama como conclusión del duelo y peticiones agrícolas Bulo. No hay un calendario local universal; el ciclo sexagenario no prueba una relación astronómica. [789, 790, 791, 792]
+
 ## Fuentes
 
 - U.S. Naval Observatory. [Introduction to Calendars](https://aa.usno.navy.mil/faq/calendars).
@@ -2856,3 +2864,7 @@ Los ritos de memoria y las asociaciones de la [[kongo|religión kongo]] se organ
 786. [Simon Bockie, Death and the Invisible Powers (1993), Indiana University Press](https://iupress.org/9780253208088/death-and-the-invisible-powers/).
 787. [John M. Janzen, Lemba, 1650–1930: A Drum of Affliction in Africa and the New World, Smithsonian](https://www.si.edu/object/siris_sil_196520).
 788. [John Thornton, The Development of an African Catholic Church in the Kingdom of Kongo, 1491–1750](https://www.cambridge.org/core/journals/journal-of-african-history/article/abs/development-of-an-african-catholic-church-in-the-kingdom-of-kongo-149117501/2FB5AD22282AF36704DE49E593623693).
+789. [Metropolitan Museum, Imina omono](https://www.metmuseum.org/art/collection/search/310802).
+790. [CNRS Images, Sigui 1967–1973: Invention de la parole et de la mort](https://images.cnrs.fr/video/6573).
+791. [Germaine Dieterlen, Les Cérémonies Soixantenaires du Sigui chez les Dogon, Africa](https://www.cambridge.org/core/journals/africa/article/div-classtitleles-ceremonies-soixantenaires-du-sigui-chez-les-dogona-hreffn01-ref-typefnspan-classsup1spana-onzieme-lugard-memorial-lecturediv/297EE740D44C6B25480CDC59BFE19D9A).
+792. [What Explains Patrilineal Cooperation?, Current Anthropology](https://www.journals.uchicago.edu/doi/full/10.1086/685762).

@@ -1,8 +1,10 @@
 ---
 estado: borrador
 fase: E01
-palabras: 16501
+palabras: 16545
 fuentes:
+  - "https://science.nasa.gov/image-article/apod-2000-october-06-x-rays-from-sirius-b/"
+  - "https://ehrafworldcultures.yale.edu/cultures/fa16/documents/003"
   - "https://www.cdamm.org/articles/simon-kimbangu"
   - "https://www.cdamm.org/articles/kimpa-vita"
   - "https://uncpress.org/9781469641249/the-art-of-conversion/"
@@ -2303,6 +2305,10 @@ El estudio de la [[shona|religión shona]] combina arqueología de Gran Zimbabue
 
 El estudio de la [[kongo|religión kongo]] combina patrimonio, archivos en kikongo, cartas de Afonso, cultura visual y crítica de fuentes coloniales. La conversión de 1491, el antonianismo de Kimpa Vita y el kimbanguismo moderno son procesos diferenciados. [1114, 1115, 1116, 1117, 1118, 1119]
 
+## E59.2 · Dogón: debate Griaule–van Beek
+
+La [[dogon|religión dogón]] ejemplifica la revisión de grandes síntesis etnográficas: van Beek cuestionó en 1991 la corroboración de la cosmología descrita por Griaule. La astronomía reconoce Sirio B, pero no existe evidencia fiable de una institución dogón con conocimientos antiguos demostrados de esa estrella. [1120, 1047, 1121]
+
 ## Fuentes
 
 - Talal Asad. [Genealogies of Religion](https://www.press.jhu.edu/books/title/1644/genealogies-religion). Johns Hopkins University Press, 1993.
@@ -3564,3 +3570,5 @@ El estudio de la [[kongo|religión kongo]] combina patrimonio, archivos en kikon
 1117. [Cécile Fromont, The Art of Conversion: Christian Visual Culture in the Kingdom of Kongo, UNC Press](https://uncpress.org/9781469641249/the-art-of-conversion/).
 1118. [Centre for the Critical Study of Apocalyptic and Millenarian Movements, Kimpa Vita](https://www.cdamm.org/articles/kimpa-vita).
 1119. [Centre for the Critical Study of Apocalyptic and Millenarian Movements, Simon Kimbangu](https://www.cdamm.org/articles/simon-kimbangu).
+1120. [Marcel Griaule, Conversations with Ogotemmêli, eHRAF](https://ehrafworldcultures.yale.edu/cultures/fa16/documents/003).
+1121. [NASA, X-Rays From Sirius B](https://science.nasa.gov/image-article/apod-2000-october-06-x-rays-from-sirius-b/).

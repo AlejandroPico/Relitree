@@ -130,7 +130,9 @@ Antes de retomar una fase, consultar el reparto y las casillas de `enciclopedia/
 
 ### Punto de relevo
 
-**Relevo actual (1.8.213).** E48 cerrada (7/7), E49 cerrada (12/12), E50 cerrada (12/12), E51 cerrada (12/12), E52 cerrada (9/9), E53 cerrada (8/8), E54 cerrada (12/12), E55 cerrada (9/9), E56 cerrada (8/8), E57 cerrada (12/12). E58 cerrada (12/12). E59: 1/6. Siguiente: Religión dogón (E59.2, dogon).
+**Relevo actual (1.8.214).** E48 cerrada (7/7), E49 cerrada (12/12), E50 cerrada (12/12), E51 cerrada (12/12), E52 cerrada (9/9), E53 cerrada (8/8), E54 cerrada (12/12), E55 cerrada (9/9), E56 cerrada (8/8), E57 cerrada (12/12). E58 cerrada (12/12). E59: 2/6. Siguiente: Religión masái (E59.3, masai).
+
+Relitree 1.8.214. E59.2: Religión dogón, 10498 palabras de cuerpo, 17 fotografías documentales distintas con atribución y licencia, ningún esquema nuevo y 56 referencias numeradas. Comprende Bandiagara, tellem, diversidades lingüísticas, Ama/Amma, Nommo, Ogo/Yurugu, Lebé, Binu, hogon, togu na, Awa, dama, kanaga, sirige, satimbe, Sigui, Bulo y adivinación. Contrasta Griaule y Dieterlen con van Beek; separa astronomía verificada de la controvertida atribución de Sirio B; documenta islam, turismo y patrimonio actual. Actualización acumulativa de E01 (03–10), resumen, alias y semilla. E59: 2/6. Siguiente: Religión masái (E59.3, masai).
 
 Relitree 1.8.213. E59.1: Religión kongo, 10714 palabras de cuerpo, 14 fotografías documentales distintas con atribución y licencia, ningún esquema nuevo y 52 referencias numeradas. Comprende Nzambi, kalunga, dikenga, bisimbi, antepasados, mintadi, phemba, nganga, minkisi y Mangaaka; Mbanza Kongo, Afonso I, cristianización, Kimpa Vita, Lemba, diáspora atlántica y kimbanguismo. Distingue religión ancestral, cristianismo kongo y movimientos modernos; evita atribuciones iconográficas y cifras demográficas sin evidencia. Actualización acumulativa de E01 (03–10), resumen, alias y semilla. E59: 1/6. Siguiente: Religión dogón (E59.2, dogon).
 

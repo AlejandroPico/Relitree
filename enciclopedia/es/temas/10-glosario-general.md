@@ -1,8 +1,16 @@
 ---
 estado: borrador
 fase: E01
-palabras: 16099
+palabras: 16146
 fuentes:
+  - "https://www.persee.fr/doc/rhr_0035-1423_1960_num_158_2_9096"
+  - "https://www.metmuseum.org/art/collection/search/314146"
+  - "https://images.cnrs.fr/video/6573"
+  - "https://www.metmuseum.org/art/collection/search/309859"
+  - "https://www.metmuseum.org/art/collection/search/310850"
+  - "https://www.metmuseum.org/art/collection/search/315061?searchField=All"
+  - "https://www.encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/dogon-religion"
+  - "https://ehrafworldcultures.yale.edu/cultures/fa16/summary"
   - "https://www.metmuseum.org/art/collection/search/311034"
   - "https://africa.si.edu/collection/selected-artwork/2306"
   - "https://www.metmuseum.org/art/collection/search/312221"
@@ -2397,6 +2405,10 @@ Vocabulario de [[shona|religión shona]]: Mwari, potestad suprema; mudzimu/vadzi
 
 En [[kongo|religión kongo]], Nzambi designa una potencia suprema; kalunga expresa entre otros sentidos un límite acuático/cosmológico; dikenga, cosmograma; nkisi/minkisi, objeto(s) de poder; nganga/banganga, especialista(s); bilongo, materiales rituales; nkondi, categoría de nkisi; tumba/mintadi, figuras funerarias en contextos precisos. [1065, 1066, 1067, 1068, 1069, 1070]
 
+## E59.2 · Dogón: vocabulario de culto y máscaras
+
+En [[dogon|religión dogón]]: Amma/Ama, creador; Nommo, figuras vinculadas al agua y orden en relatos clásicos; Lebé y Binu, cultos situados; hogon, autoridad local; togu na, lugar de reunión; Awa, sociedad de máscaras; dama, final de duelo; Sigui, ciclo ceremonial; kanaga, sirige y satimbe, tipos de máscaras. [1071, 1072, 1073, 1074, 1075, 1076, 1077, 1078]
+
 ## Fuentes
 
 - Relitree. [Guía para agentes y colaboradores](https://github.com/AlejandroPico/Relitree/blob/main/agentes.md).
@@ -3604,3 +3616,11 @@ En [[kongo|religión kongo]], Nzambi designa una potencia suprema; kalunga expre
 1068. [Metropolitan Museum, nkisi n’kondi](https://www.metmuseum.org/art/collection/search/312221).
 1069. [Smithsonian, Kongo funerary figures](https://africa.si.edu/collection/selected-artwork/2306).
 1070. [Metropolitan Museum, Seated tumba](https://www.metmuseum.org/art/collection/search/311034).
+1071. [Yale eHRAF, Dogon: culture summary](https://ehrafworldcultures.yale.edu/cultures/fa16/summary).
+1072. [Encyclopedia of Religion, Dogon Religion (interpretación de la escuela clásica)](https://www.encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/dogon-religion).
+1073. [Metropolitan Museum, Imina kanaga](https://www.metmuseum.org/art/collection/search/315061?searchField=All).
+1074. [Metropolitan Museum, Imina satimbe](https://www.metmuseum.org/art/collection/search/310850).
+1075. [Metropolitan Museum, Imina sirige](https://www.metmuseum.org/art/collection/search/309859).
+1076. [CNRS Images, Sigui 1967–1973: Invention de la parole et de la mort](https://images.cnrs.fr/video/6573).
+1077. [Metropolitan Museum, Togu na support post with male and female figures](https://www.metmuseum.org/art/collection/search/314146).
+1078. [Ogo et binukedine: considérations sur les cultes de Lebé-Nommo et de Binu chez les Dogon (1960)](https://www.persee.fr/doc/rhr_0035-1423_1960_num_158_2_9096).

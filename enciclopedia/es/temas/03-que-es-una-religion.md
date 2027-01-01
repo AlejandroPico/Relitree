@@ -1,9 +1,13 @@
 ---
 estado: completo
 fase: E01
-palabras: 7515
+palabras: 7550
 ficha_resumen: {"Objeto": "Historia y usos de la categoría de religión", "Enfoques": "Definiciones sustantivas, funcionales e históricas", "Lectura de datos": "Afiliación, práctica y creencias"}
 fuentes:
+  - "https://www.encyclopedia.com/social-sciences-and-law/anthropology-and-archaeology/people/dogon"
+  - "https://ehrafworldcultures.yale.edu/cultures/fa16/documents/031"
+  - "https://ehrafworldcultures.yale.edu/cultures/fa16/documents/003"
+  - "https://ehrafworldcultures.yale.edu/cultures/fa16/summary"
   - "https://www.cambridge.org/core/journals/journal-of-african-history/article/abs/development-of-an-african-catholic-church-in-the-kingdom-of-kongo-149117501/2FB5AD22282AF36704DE49E593623693"
   - "https://iupress.org/9780253208088/death-and-the-invisible-powers/"
   - "https://www.si.edu/object/religion-and-society-central-africa-bakongo-lower-zaire-wyatt-macgaffey%3Asiris_sil_299870"
@@ -424,6 +428,10 @@ La [[shona|religión shona]] muestra cómo una tradición puede organizar la pal
 
 La [[kongo|religión kongo]] permite distinguir linajes, mediación espiritual, autoridades territoriales y la formación de una iglesia africana desde 1491. El nombre Nzambi y las categorías de antepasados no obligan a elegir entre monoteísmo y politeísmo por simple recuento de figuras. [94, 95, 96]
 
+## E59.2 · Dogón: religión y diversidad local
+
+La [[dogon|religión dogón]] articula familias, hogon, cultos de tierra y sociedad de máscaras. Las descripciones de Amma y Nommo tienen contextos y versiones distintos; la síntesis clásica de Griaule no equivale a una confesión universal. [97, 98, 99, 100]
+
 ## Fuentes
 
 1. Kevin Schilbrack. [The Concept of Religion](https://plato.stanford.edu/entries/concept-religion/). Stanford Encyclopedia of Philosophy.
@@ -524,3 +532,7 @@ La [[kongo|religión kongo]] permite distinguir linajes, mediación espiritual, 
 94. [Wyatt MacGaffey, Religion and Society in Central Africa: The BaKongo of Lower Zaire (1986), registro Smithsonian](https://www.si.edu/object/religion-and-society-central-africa-bakongo-lower-zaire-wyatt-macgaffey%3Asiris_sil_299870).
 95. [Simon Bockie, Death and the Invisible Powers (1993), Indiana University Press](https://iupress.org/9780253208088/death-and-the-invisible-powers/).
 96. [John Thornton, The Development of an African Catholic Church in the Kingdom of Kongo, 1491–1750](https://www.cambridge.org/core/journals/journal-of-african-history/article/abs/development-of-an-african-catholic-church-in-the-kingdom-of-kongo-149117501/2FB5AD22282AF36704DE49E593623693).
+97. [Yale eHRAF, Dogon: culture summary](https://ehrafworldcultures.yale.edu/cultures/fa16/summary).
+98. [Marcel Griaule, Conversations with Ogotemmêli, eHRAF](https://ehrafworldcultures.yale.edu/cultures/fa16/documents/003).
+99. [Walter E. A. van Beek, Dogon Restudied: A Field Evaluation of the Work of Marcel Griaule, Current Anthropology 32 (1991), eHRAF](https://ehrafworldcultures.yale.edu/cultures/fa16/documents/031).
+100. [Encyclopedia of World Cultures, Dogon](https://www.encyclopedia.com/social-sciences-and-law/anthropology-and-archaeology/people/dogon).

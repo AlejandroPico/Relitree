@@ -1,8 +1,13 @@
 ---
 estado: borrador
 fase: E01
-palabras: 16231
+palabras: 16267
 fuentes:
+  - "https://publications.menil.org/recollecting-dogon/dogon-now/dynamism-of-dogon-masks-polly-richards/index.html"
+  - "https://africa.si.edu/collection/object/nmafa_73-7-538"
+  - "https://www.metmuseum.org/art/collection/search/309859"
+  - "https://www.metmuseum.org/art/collection/search/310850"
+  - "https://www.metmuseum.org/art/collection/search/315061?searchField=All"
   - "https://uncpress.org/9781469641249/the-art-of-conversion/"
   - "https://www.metmuseum.org/art/collection/search/311034"
   - "https://www.metmuseum.org/art/collection/search/844658"
@@ -2071,6 +2076,10 @@ La simbología [[shona|shona]] comprende nombres totémicos de linaje, relacione
 
 En la [[kongo|religión kongo]], el cosmograma dikenga se interpreta en relación con el ciclo solar y kalunga; no toda cruz es evidencia de tal significado. Los minkisi, mintadi, phemba y crucifijos históricos pertenecen a distintas prácticas y contextos documentados. [893, 894, 839, 895, 896]
 
+## E59.2 · Dogón: máscaras en movimiento
+
+Las kanaga, sirige, satimbe y representaciones de animales de la [[dogon|religión dogón]] participan en repertorios situados. La máscara es atuendo, movimiento, música y actividad colectiva, no solo el objeto tallado que se conserva en un museo. [897, 898, 899, 900, 901]
+
 ## Fuentes
 
 - The Metropolitan Museum of Art. [The Art of South and Southeast Asia: A Resource for Educators](https://resources.metmuseum.org/resources/metpublications/pdf/The_Art_of_South_and_Southeast_Asia_A_Resource_for_Educators.pdf). Apartados de iconografía budista.
@@ -3091,3 +3100,8 @@ En la [[kongo|religión kongo]], el cosmograma dikenga se interpreta en relació
 894. [Metropolitan Museum, female nkisi](https://www.metmuseum.org/art/collection/search/844658).
 895. [Metropolitan Museum, Seated tumba](https://www.metmuseum.org/art/collection/search/311034).
 896. [Cécile Fromont, The Art of Conversion: Christian Visual Culture in the Kingdom of Kongo, UNC Press](https://uncpress.org/9781469641249/the-art-of-conversion/).
+897. [Metropolitan Museum, Imina kanaga](https://www.metmuseum.org/art/collection/search/315061?searchField=All).
+898. [Metropolitan Museum, Imina satimbe](https://www.metmuseum.org/art/collection/search/310850).
+899. [Metropolitan Museum, Imina sirige](https://www.metmuseum.org/art/collection/search/309859).
+900. [Smithsonian, kanaga face mask](https://africa.si.edu/collection/object/nmafa_73-7-538).
+901. [Polly Richards, Dynamism of Dogon Masks, The Menil Collection](https://publications.menil.org/recollecting-dogon/dogon-now/dynamism-of-dogon-masks-polly-richards/index.html).

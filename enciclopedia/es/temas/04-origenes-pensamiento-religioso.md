@@ -1,9 +1,13 @@
 ---
 estado: completo
 fase: E01
-palabras: 9076
+palabras: 9110
 ficha_resumen: {"Objeto": "Evidencias arqueológicas anteriores a los testimonios escritos", "Casos": "África meridional, Asia occidental, meridional, oriental y sudoriental; Europa", "Método": "Contexto, datación e interpretación"}
 fuentes:
+  - "https://world-heritage-datasheets.unep-wcmc.org/datasheet/output/site/cliff-of-bandiagara-land-of-the-dogons/"
+  - "https://openurl.ebsco.com/contentitem/gcd%3A31880357?id=ebsco%3Aplink%3Acrawler"
+  - "https://www.metmuseum.org/art/collection/search/318730"
+  - "https://whc.unesco.org/es/list/516"
   - "https://whc.unesco.org/document/159686"
   - "https://www.afrikamuseum.be/en/discover/history_articles/kongo-kingdom"
   - "https://whc.unesco.org/es/list/1511"
@@ -644,6 +648,10 @@ En [[shona|las tradiciones shona]], Gran Zimbabue permite estudiar una historia 
 
 La consolidación del reino y Mbanza Kongo entre los siglos XIV y XV es un marco histórico de la [[kongo|religión kongo]], no una datación del origen de creencias ancestrales. La arqueología de la capital y testimonios posteriores deben mantenerse diferenciados. [236, 237, 238]
 
+## E59.2 · Dogón: estratos de Bandiagara
+
+La [[dogon|tradición dogón]] habita un paisaje con vestigios toloy y tellem anteriores. Los textiles de cuevas y restos arquitectónicos ayudan a investigar ocupación y enterramiento, pero no permiten reconstruir la cosmogonía de comunidades medievales. [239, 240, 241, 242]
+
 ## Fuentes
 
 1. Smithsonian Institution, Human Origins Program. [Burial](https://humanorigins.si.edu/evidence/behavior/burial).
@@ -923,3 +931,7 @@ La consolidación del reino y Mbanza Kongo entre los siglos XIV y XV es un marco
 236. [UNESCO, Mbanza Kongo, vestigios de la capital del antiguo reino](https://whc.unesco.org/es/list/1511).
 237. [AfricaMuseum, The Kongo Kingdom](https://www.afrikamuseum.be/en/discover/history_articles/kongo-kingdom).
 238. [UNESCO, expediente de candidatura de Mbanza Kongo](https://whc.unesco.org/document/159686).
+239. [UNESCO, Acantilado de Bandiagara (País de los Dogones)](https://whc.unesco.org/es/list/516).
+240. [Metropolitan Museum, Vessel Lid, Dogon or Tellem peoples (?)](https://www.metmuseum.org/art/collection/search/318730).
+241. [Rogier M. A. Bedaux y Rita Bolland, Medieval Textiles from the Tellem Caves in Central Mali](https://openurl.ebsco.com/contentitem/gcd%3A31880357?id=ebsco%3Aplink%3Acrawler).
+242. [UNEP-WCMC, ficha patrimonial Bandiagara](https://world-heritage-datasheets.unep-wcmc.org/datasheet/output/site/cliff-of-bandiagara-land-of-the-dogons/).

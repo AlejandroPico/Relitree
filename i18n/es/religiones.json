@@ -431,8 +431,8 @@
  },
  "dogon": {
   "nombre": "Religión dogón",
-  "alias": [],
-  "resumen": "Cosmología de los acantilados de Bandiagara: el creador Amma, los gemelos Nommo y grandes ceremonias de máscaras."
+  "alias": ["Dogón","Dogon","Religión tradicional dogón","Amma","Nommo","Sigui","Dama","Kanaga"],
+  "resumen": "Tradiciones religiosas de comunidades dogón de Bandiagara (Malí) y regiones vecinas. Amma, Nommo, Lebé y Binu aparecen en relatos y cultos diversos; destacan hogon, Awa, máscaras funerarias dama y ciclo generacional del Sigui. La cosmología descrita por Griaule fue objeto de críticas etnográficas; la atribución de conocimientos antiguos de Sirio B no está demostrada."
  },
  "donatismo": {
   "nombre": "Donatismo",

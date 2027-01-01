@@ -1,8 +1,12 @@
 ---
 estado: borrador
 fase: E01
-palabras: 16868
+palabras: 16903
 fuentes:
+  - "https://www.cambridge.org/core/journals/africa/article/div-classtitleles-ceremonies-soixantenaires-du-sigui-chez-les-dogona-hreffn01-ref-typefnspan-classsup1spana-onzieme-lugard-memorial-lecturediv/297EE740D44C6B25480CDC59BFE19D9A"
+  - "https://images.cnrs.fr/video/6573"
+  - "https://ehrafworldcultures.yale.edu/cultures/fa16/documents/031"
+  - "https://ehrafworldcultures.yale.edu/cultures/fa16/documents/003"
   - "https://uncpress.org/9781469641249/the-art-of-conversion/"
   - "https://kuscholarworks.ku.edu/bitstream/handle/1808/31597/Introduction_to_Laman_Collection_and_other_materials_final.pdf"
   - "https://journal.ru.ac.za/index.php/africanmusic/article/view/1828"
@@ -2150,6 +2154,10 @@ La transmisión religiosa [[shona|shona]] integra memoria de linajes, relatos de
 
 La [[kongo|tradición kongo]] transmite memoria a través de aprendizaje familiar, especialistas y testimonios recogidos en kikongo, como la colección Laman. La escritura diplomática y cristiana desde el siglo XV amplía las formas de transmisión sin constituir un canon ancestral único. [946, 901, 947]
 
+## E59.2 · Dogón: palabra, oralidad y etnografía
+
+La [[dogon|religión dogón]] transmite conocimientos mediante palabra, memoria, aprendizaje ritual y danza. El Sigui recuerda la revelación de la palabra; las conversaciones con Ogotemmêli son una fuente etnográfica situada, no un canon de cada comunidad. [948, 949, 950, 951]
+
 ## Fuentes
 
 - UNESCO. [Tradition of Vedic chanting](https://ich.unesco.org/en/RL/vedic-chanting-00062).
@@ -3224,3 +3232,7 @@ La [[kongo|tradición kongo]] transmite memoria a través de aprendizaje familia
 945. [Carrying spirit in song: music and the making of ancestors at Zezuru kurova guva ceremonies](https://journal.ru.ac.za/index.php/africanmusic/article/view/1828).
 946. [University of Kansas, The Laman Collection of KiKongo Texts](https://kuscholarworks.ku.edu/bitstream/handle/1808/31597/Introduction_to_Laman_Collection_and_other_materials_final.pdf).
 947. [Cécile Fromont, The Art of Conversion: Christian Visual Culture in the Kingdom of Kongo, UNC Press](https://uncpress.org/9781469641249/the-art-of-conversion/).
+948. [Marcel Griaule, Conversations with Ogotemmêli, eHRAF](https://ehrafworldcultures.yale.edu/cultures/fa16/documents/003).
+949. [Walter E. A. van Beek, Dogon Restudied: A Field Evaluation of the Work of Marcel Griaule, Current Anthropology 32 (1991), eHRAF](https://ehrafworldcultures.yale.edu/cultures/fa16/documents/031).
+950. [CNRS Images, Sigui 1967–1973: Invention de la parole et de la mort](https://images.cnrs.fr/video/6573).
+951. [Germaine Dieterlen, Les Cérémonies Soixantenaires du Sigui chez les Dogon, Africa](https://www.cambridge.org/core/journals/africa/article/div-classtitleles-ceremonies-soixantenaires-du-sigui-chez-les-dogona-hreffn01-ref-typefnspan-classsup1spana-onzieme-lugard-memorial-lecturediv/297EE740D44C6B25480CDC59BFE19D9A).

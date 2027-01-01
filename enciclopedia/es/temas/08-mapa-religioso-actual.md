@@ -1,8 +1,13 @@
 ---
 estado: borrador
 fase: E01
-palabras: 15910
+palabras: 15949
 fuentes:
+  - "https://www.sdmart.org/exhibition/dogon-figure-from-mali-bridge-to-the-spirit-world/"
+  - "https://www.unesco.org/en/articles/unesco-and-aliph-support-rehabilitation-built-heritage-cliff-bandiagara?hub=365"
+  - "https://dogonlanguages.info/languages.cfm"
+  - "https://ehrafworldcultures.yale.edu/cultures/fa16/description"
+  - "https://whc.unesco.org/es/list/516"
   - "https://artmuseum.princeton.edu/exhibitions-events/exhibitions/kongo-across-waters"
   - "https://academic.oup.com/reference/62328/reference-article-abstract/553798775"
   - "https://www.afrikamuseum.be/en/discover/history_articles/kongo-kingdom"
@@ -2008,6 +2013,10 @@ La [[shona|tradición shona]] se sitúa principalmente en Zimbabue y áreas veci
 
 La [[kongo|religión kongo]] se documenta en el bajo Congo, norte angoleño y espacios próximos. Su legado atlántico no equivale a reproducción literal de todas las instituciones. Las estadísticas estatales no constituyen una cifra de practicantes kongo. [857, 858, 859, 860]
 
+## E59.2 · Dogón: Bandiagara y pluralidad
+
+Las [[dogon|tradiciones dogón]] se relacionan con el acantilado de Bandiagara, Malí, y regiones vecinas de Burkina Faso. En el paisaje conviven distintas comunidades e identificaciones, incluida la musulmana y cristiana; hablar una lengua dogón no determina la afiliación religiosa. [861, 862, 863, 864, 865]
+
 ## Fuentes
 
 - Conrad Hackett y colaboradores. [How the Global Religious Landscape Changed From 2010 to 2020](https://www.pewresearch.org/religion/2025/06/09/how-the-global-religious-landscape-changed-from-2010-to-2020/). Pew Research Center, 2025.
@@ -2970,3 +2979,8 @@ La [[kongo|religión kongo]] se documenta en el bajo Congo, norte angoleño y es
 858. [AfricaMuseum, The Kongo Kingdom](https://www.afrikamuseum.be/en/discover/history_articles/kongo-kingdom).
 859. [John M. Janzen, Kongo Atlantic Diaspora, Oxford Bibliographies](https://academic.oup.com/reference/62328/reference-article-abstract/553798775).
 860. [Princeton University Art Museum, Kongo Across the Waters](https://artmuseum.princeton.edu/exhibitions-events/exhibitions/kongo-across-waters).
+861. [UNESCO, Acantilado de Bandiagara (País de los Dogones)](https://whc.unesco.org/es/list/516).
+862. [Yale eHRAF, Dogon: description](https://ehrafworldcultures.yale.edu/cultures/fa16/description).
+863. [Dogon and Bangime Linguistics, Languages](https://dogonlanguages.info/languages.cfm).
+864. [UNESCO y ALIPH, rehabilitación del patrimonio construido de Bandiagara](https://www.unesco.org/en/articles/unesco-and-aliph-support-rehabilitation-built-heritage-cliff-bandiagara?hub=365).
+865. [San Diego Museum of Art, A Dogon Figure from Mali: Bridge to the Spirit World](https://www.sdmart.org/exhibition/dogon-figure-from-mali-bridge-to-the-spirit-world/).
