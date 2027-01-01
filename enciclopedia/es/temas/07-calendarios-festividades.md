@@ -1,8 +1,12 @@
 ---
 estado: borrador
 fase: E01
-palabras: 15287
+palabras: 15336
 fuentes:
+  - "https://riftvalley.net/publication/what-happened-wunlit-oral-history-1999-wunlit-peace-conference/"
+  - "https://southernsudan.prm.ox.ac.uk/details/1967.26.215/index.html"
+  - "https://southernsudan.prm.ox.ac.uk/details/2005.51.187/index.html"
+  - "https://nilebasin.org/sites/default/files/2023-09/Sudd%2520Management%2520Strategy.pdf"
   - "https://commons.wikimedia.org/wiki/File:IMG_kano.jpg"
   - "https://commons.wikimedia.org/wiki/File:The_Bori_entertainer_in_his_cultural_traditional_outfit_By_Sani_Maikatanga.jpg"
   - "https://www.si.edu/object/girkaa-une-ceremonie-dinitiation-au-culte-de-possession-boorii-des-hausa-de-la-region-de-maradi%3Asiris_sil_389520"
@@ -1924,6 +1928,10 @@ Akwasidae pertenece a un ciclo ceremonial asante de cuarenta y dos días, mientr
 
 La descripción de girkaa en la región de Maradi identifica una iniciación de Bori situada geográficamente. Las reuniones de adeptos, las actuaciones públicas durante Sallah y los durbar no son categorías rituales intercambiables. Las fuentes no establecen un calendario anual único de Bori. [768, 769, 770, 771]
 
+## E58.9 · Ritmos nilóticos y encuentros circunstanciales
+
+En la [[dinka|religión dinka]], las estaciones de crecida y sequía influyen sobre el pastoreo, el trabajo y las reuniones. Las ceremonias familiares y los actos de reconciliación pueden celebrarse en momentos particulares, como Wunlit en 1999. No existe evidencia de un calendario de fiestas uniforme para todas las comunidades. [772, 773, 774, 775]
+
 ## Fuentes
 
 - U.S. Naval Observatory. [Introduction to Calendars](https://aa.usno.navy.mil/faq/calendars).
@@ -2802,3 +2810,7 @@ La descripción de girkaa en la región de Maradi identifica una iniciación de 
 769. [Veit Erlmann y Habou Magagi, Girkaa: une cérémonie d’initiation au culte de possession bòorii des Hausa de la région de Maradi (Niger), Smithsonian Libraries](https://www.si.edu/object/girkaa-une-ceremonie-dinitiation-au-culte-de-possession-boorii-des-hausa-de-la-region-de-maradi%3Asiris_sil_389520).
 770. [Wikimedia Commons, The Bori entertainer in his cultural traditional outfit By Sani Maikatanga.jpg](https://commons.wikimedia.org/wiki/File:The_Bori_entertainer_in_his_cultural_traditional_outfit_By_Sani_Maikatanga.jpg).
 771. [Wikimedia Commons, IMG kano.jpg](https://commons.wikimedia.org/wiki/File:IMG_kano.jpg).
+772. [Nile Basin Initiative, Sudd Management Strategy](https://nilebasin.org/sites/default/files/2023-09/Sudd%2520Management%2520Strategy.pdf).
+773. [Pitt Rivers Museum, Rek Dinka cattle camp, 2005.51.187](https://southernsudan.prm.ox.ac.uk/details/2005.51.187/index.html).
+774. [Pitt Rivers Museum, Dinka dry-season camp 1967.26.215](https://southernsudan.prm.ox.ac.uk/details/1967.26.215/index.html).
+775. [Rift Valley Institute, What Happened at Wunlit? An oral history of the 1999 Wunlit Peace Conference](https://riftvalley.net/publication/what-happened-wunlit-oral-history-1999-wunlit-peace-conference/).

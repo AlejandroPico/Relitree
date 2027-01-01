@@ -1,8 +1,13 @@
 ---
 estado: borrador
 fase: E01
-palabras: 16273
+palabras: 16324
 fuentes:
+  - "https://www.baylorpress.com/9781481308229/christianity-and-catastrophe-in-south-sudan/"
+  - "https://www.cambridge.org/core/books/abs/sudans-blood-memory/grain-cattle-and-economic-power/84796FBE1A7D2F865B89CAEA0060FA45"
+  - "https://www.journals.uchicago.edu/doi/full/10.14318/hau7.2.031"
+  - "https://era.ed.ac.uk/server/api/core/bitstreams/2359c6da-3dd5-4397-9fb8-3ef9e586df55/content"
+  - "https://www.si.edu/object/divinity-and-experience-religion-dinka%3Asiris_sil_18062"
   - "https://commons.wikimedia.org/wiki/File:The_ban_of_the_Bori;_demons_and_demon-dancing_in_West_and_North_Africa_(IA_banofboridemonsd00trem).pdf"
   - "https://anthrosource.onlinelibrary.wiley.com/doi/10.1525/ae.2002.29.4.829"
   - "https://www.africabib.org/rec.php?RID=W00088971"
@@ -2258,6 +2263,10 @@ La etnografía de Rattray ofrece un registro histórico situado y debe leerse a 
 
 Tremearne documentó prácticas y representaciones con las categorías de comienzos del siglo XX. Besmer estudió la organización social y musical de la posesión; Masquelier examinó la memoria y las transformaciones del paisaje en Níger, y O’Brien las relaciones de género y autoridad terapéutica. Cada enfoque tiene una escala, época y método propios. [1089, 1090, 1091, 1092, 1093, 1094]
 
+## E58.9 · Lienhardt, Nikkel y la historia religiosa dinka
+
+La monografía de Lienhardt (1961) sobre la [[dinka|religión dinka]] analiza las relaciones entre divinidad y experiencia, Nikkel (1994) examina cosmología y encuentros con el cristianismo, y Zink estudia cambios religiosos entre refugiados. La historia de Beswick utiliza relatos y relaciones políticas y económicas. Cada investigación responde a periodos y métodos diferentes. [1095, 1096, 1097, 1098, 1099]
+
 ## Fuentes
 
 - Talal Asad. [Genealogies of Religion](https://www.press.jhu.edu/books/title/1644/genealogies-religion). Johns Hopkins University Press, 1993.
@@ -3494,3 +3503,8 @@ Tremearne documentó prácticas y representaciones con las categorías de comien
 1092. [Susan M. O’Brien, Spirit Discipline: Gender, Islam, and Hierarchies of Treatment in Postcolonial Northern Nigeria (2001)](https://www.africabib.org/rec.php?RID=W00088971).
 1093. [Adeline Masquelier, Road Mythographies: Space, Mobility, and the Historical Imagination in Postcolonial Niger (2002)](https://anthrosource.onlinelibrary.wiley.com/doi/10.1525/ae.2002.29.4.829).
 1094. [A. J. N. Tremearne, The Ban of the Bori (1914), ejemplar digitalizado](https://commons.wikimedia.org/wiki/File:The_ban_of_the_Bori;_demons_and_demon-dancing_in_West_and_North_Africa_(IA_banofboridemonsd00trem).pdf).
+1095. [Godfrey Lienhardt, Divinity and Experience: the Religion of the Dinka (1961), ficha bibliográfica](https://www.si.edu/object/divinity-and-experience-religion-dinka%3Asiris_sil_18062).
+1096. [Marc R. Nikkel, tesis doctoral (1994), cosmología y cristianización](https://era.ed.ac.uk/server/api/core/bitstreams/2359c6da-3dd5-4397-9fb8-3ef9e586df55/content).
+1097. [Godfrey Lienhardt as a skeptic; or, Anthropology as conceptual puzzle-solving](https://www.journals.uchicago.edu/doi/full/10.14318/hau7.2.031).
+1098. [Stephanie Beswick, Grain, Cattle, and Economic Power, Sudan's Blood Memory](https://www.cambridge.org/core/books/abs/sudans-blood-memory/grain-cattle-and-economic-power/84796FBE1A7D2F865B89CAEA0060FA45).
+1099. [Jesse A. Zink, Christianity and Catastrophe in South Sudan](https://www.baylorpress.com/9781481308229/christianity-and-catastrophe-in-south-sudan/).

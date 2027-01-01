@@ -1,8 +1,10 @@
 ---
 estado: borrador
 fase: E01
-palabras: 15680
+palabras: 15726
 fuentes:
+  - "https://www.cambridge.org/core/journals/journal-of-ecclesiastical-history/article/abs/lost-boys-found-church-dinka-refugees-and-religious-change-in-sudans-second-civil-war/8968A13785A950018A0B03AB779DE63B"
+  - "https://www.baylorpress.com/9781481308229/christianity-and-catastrophe-in-south-sudan/"
   - "https://africanlanguagematerials.org/the-language-of-african-music-hausa"
   - "https://www.africabib.org/rec.php?DB=i&RID=191813486"
   - "https://www.encyclopedia.com/social-sciences-and-law/anthropology-and-archaeology/people/hausa"
@@ -1973,6 +1975,10 @@ Las poblaciones de habla akan se concentran hist贸ricamente en Ghana y C么te d鈥
 
 [[bori|Bori]] est谩 documentado en el norte de Nigeria y el sur de N铆ger, as铆 como en redes de circulaci贸n m谩s amplias. No hay una cifra independiente de adeptos verificable a partir de afiliaciones censales generales, pues pueden existir diferentes formas de participaci贸n y coexistencia con la identidad musulmana. [842, 843, 844, 845]
 
+## E58.9 路 Dinka: origen cultural y adscripci贸n contempor谩nea
+
+Las comunidades [[dinka|dinka]] viven principalmente en Sud谩n del Sur y en di谩sporas. Zink documenta conversiones cristianas y redes de refugiados durante la segunda guerra civil sudanesa: esto no proporciona una tasa representativa actual de afiliaci贸n tradicional. Lengua, etnia, pr谩ctica y adscripci贸n religiosa no son medidas equivalentes. [846, 847]
+
 ## Fuentes
 
 - Conrad Hackett y colaboradores. [How the Global Religious Landscape Changed From 2010 to 2020](https://www.pewresearch.org/religion/2025/06/09/how-the-global-religious-landscape-changed-from-2010-to-2020/). Pew Research Center, 2025.
@@ -2920,3 +2926,5 @@ Las poblaciones de habla akan se concentran hist贸ricamente en Ghana y C么te d鈥
 843. [Encyclopedia of World Cultures, Hausa](https://www.encyclopedia.com/social-sciences-and-law/anthropology-and-archaeology/people/hausa).
 844. [Susan M. O鈥橞rien, Pilgrimage, Power, and Identity: The Role of the Hajj in the Lives of Nigerian Hausa Bori Adepts (1999)](https://www.africabib.org/rec.php?DB=i&RID=191813486).
 845. [African Language Materials Archive, The Language of African Music: Hausa](https://africanlanguagematerials.org/the-language-of-african-music-hausa).
+846. [Jesse A. Zink, Christianity and Catastrophe in South Sudan](https://www.baylorpress.com/9781481308229/christianity-and-catastrophe-in-south-sudan/).
+847. [Jesse A. Zink, Lost Boys, Found Church: Dinka Refugees and Religious Change in Sudan's Second Civil War](https://www.cambridge.org/core/journals/journal-of-ecclesiastical-history/article/abs/lost-boys-found-church-dinka-refugees-and-religious-change-in-sudans-second-civil-war/8968A13785A950018A0B03AB779DE63B).

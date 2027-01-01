@@ -1,8 +1,12 @@
 ---
 estado: borrador
 fase: E01
-palabras: 15995
+palabras: 16049
 fuentes:
+  - "https://web.prm.ox.ac.uk/southernsudan/details/1967.26.218/index.html"
+  - "https://web.prm.ox.ac.uk/southernsudan/details/1998.203.4.3/index.html"
+  - "https://web.prm.ox.ac.uk/southernsudan/details/2005.51.435/index.html"
+  - "https://southernsudan.prm.ox.ac.uk/details/1967.26.159/"
   - "https://www.metmuseum.org/art/collection/search/505695"
   - "https://folkways.si.edu/alhaji-garbo-leao-and-his-goge-music/world/album/smithsonian"
   - "https://open.nupress.northwestern.edu/books/hausa-music/"
@@ -2030,6 +2034,10 @@ El Taburete de Oro tiene un lugar específico en la legitimidad política y ritu
 
 La metáfora ecuestre del espíritu que monta a un adepto se documenta en Bori. Los instrumentos goje y kalangu intervienen en diversos géneros musicales; su sola presencia no prueba una sesión de posesión. Debe distinguirse la identificación de objetos, repertorios y contexto de ejecución. [872, 873, 874, 875]
 
+## E58.9 · Lanza, poste y ganado dinka
+
+Entre las comunidades [[dinka|dinka]] se documentan lanzas asociadas a autoridades y santuarios con postes ceremoniales. El beny bith designa una posición de autoridad en determinadas comunidades, no la adoración de un arma. Los colores y nombres de los bovinos tienen significados sociales y poéticos que aquí no se convierten en un símbolo religioso universal. [876, 877, 878, 879]
+
 ## Fuentes
 
 - The Metropolitan Museum of Art. [The Art of South and Southeast Asia: A Resource for Educators](https://resources.metmuseum.org/resources/metpublications/pdf/The_Art_of_South_and_Southeast_Asia_A_Resource_for_Educators.pdf). Apartados de iconografía budista.
@@ -3029,3 +3037,7 @@ La metáfora ecuestre del espíritu que monta a un adepto se documenta en Bori. 
 873. [David W. Ames y Anthony V. King, Glossary of Hausa Music and Its Social Contexts (1971), edición abierta](https://open.nupress.northwestern.edu/books/hausa-music/).
 874. [Smithsonian Folkways, Alhaji Garbo Leao and His Goge Music (1976), ficha de grabación](https://folkways.si.edu/alhaji-garbo-leao-and-his-goge-music/world/album/smithsonian).
 875. [Metropolitan Museum of Art, Goje, inv. 46.34.5 (ficha, sin reproducción de fotografía restringida)](https://www.metmuseum.org/art/collection/search/505695).
+876. [Pitt Rivers Museum, Dinka rain-shrine 1967.26.159](https://southernsudan.prm.ox.ac.uk/details/1967.26.159/).
+877. [Pitt Rivers Museum, Dinka shrine-post 2005.51.435](https://web.prm.ox.ac.uk/southernsudan/details/2005.51.435/index.html).
+878. [Pitt Rivers Museum, Dinka spear and sheath, 1998.203.4.3](https://web.prm.ox.ac.uk/southernsudan/details/1998.203.4.3/index.html).
+879. [Pitt Rivers Museum, Dinka majok ox 1967.26.218](https://web.prm.ox.ac.uk/southernsudan/details/1967.26.218/index.html).

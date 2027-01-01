@@ -1,8 +1,12 @@
 ---
 estado: borrador
 fase: E01
-palabras: 16636
+palabras: 16685
 fuentes:
+  - "https://folkways.si.edu/music-of-the-sudan-the-role-of-song-and-dance-in-dinka-society-album-two-womens-dance-songs/islamica-world/album/smithsonian"
+  - "https://www.research.ed.ac.uk/en/datasets/a-collection-of-dinka-songs/"
+  - "https://era.ed.ac.uk/server/api/core/bitstreams/2359c6da-3dd5-4397-9fb8-3ef9e586df55/content"
+  - "https://www.si.edu/object/divinity-and-experience-religion-dinka%3Asiris_sil_18062"
   - "https://open.nupress.northwestern.edu/books/hausa-music/"
   - "https://www.tandfonline.com/doi/abs/10.1080/13696850500448378"
   - "https://ehrafworldcultures.yale.edu/cultures/ms12/documents/021"
@@ -2115,6 +2119,10 @@ En la [[akan|religión akan]] las genealogías, las palabras rituales y los prov
 
 Los estudios de [[bori|Bori]] muestran cómo la palabra cantada, los epítetos y las intervenciones colectivas construyen una narración durante el encuentro ritual. El conocimiento no está organizado en un libro canónico único. Una transcripción conserva palabras, pero requiere contexto para interpretar su realización musical y social. [930, 931, 932]
 
+## E58.9 · Relato y canto dinka
+
+La [[dinka|tradición dinka]] conserva relatos, nombres de ganado, genealogías, invocaciones y poemas transmitidos por prácticas orales, sin un canon común. Las grabaciones y estudios lingüísticos permiten documentar las particularidades de la voz y la interpretación; las traducciones cristianas de Nhialic no equivalen a un canon de la religión tradicional. [933, 934, 935, 936]
+
 ## Fuentes
 
 - UNESCO. [Tradition of Vedic chanting](https://ich.unesco.org/en/RL/vedic-chanting-00062).
@@ -3174,3 +3182,7 @@ Los estudios de [[bori|Bori]] muestran cómo la palabra cantada, los epítetos y
 930. [Fremont E. Besmer, Horses, Musicians & Gods: The Hausa Cult of Possession-Trance (1983), ficha HRAF](https://ehrafworldcultures.yale.edu/cultures/ms12/documents/021).
 931. [Exploring bori as a site of myth in Hausa culture, Journal of African Cultural Studies (2005)](https://www.tandfonline.com/doi/abs/10.1080/13696850500448378).
 932. [David W. Ames y Anthony V. King, Glossary of Hausa Music and Its Social Contexts (1971), edición abierta](https://open.nupress.northwestern.edu/books/hausa-music/).
+933. [Godfrey Lienhardt, Divinity and Experience: the Religion of the Dinka (1961), ficha bibliográfica](https://www.si.edu/object/divinity-and-experience-religion-dinka%3Asiris_sil_18062).
+934. [Marc R. Nikkel, tesis doctoral (1994), cosmología y cristianización](https://era.ed.ac.uk/server/api/core/bitstreams/2359c6da-3dd5-4397-9fb8-3ef9e586df55/content).
+935. [University of Edinburgh, A Collection of Dinka Songs](https://www.research.ed.ac.uk/en/datasets/a-collection-of-dinka-songs/).
+936. [Smithsonian Folkways, Music of the Sudan: The Role of Song and Dance in Dinka Society, Vol. 2](https://folkways.si.edu/music-of-the-sudan-the-role-of-song-and-dance-in-dinka-society-album-two-womens-dance-songs/islamica-world/album/smithsonian).

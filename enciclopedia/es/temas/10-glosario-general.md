@@ -1,8 +1,12 @@
 ---
 estado: borrador
 fase: E01
-palabras: 15870
+palabras: 15924
 fuentes:
+  - "https://www.cambridge.org/core/books/abs/sudans-blood-memory/totemic-religion/A1D12E0074F8556009F1BE585E03C3E7"
+  - "https://www.cambridge.org/core/books/abs/sudans-blood-memory/priests-politics-and-land/4C67BE0BB0383F100CDE2329EE0E3156"
+  - "https://era.ed.ac.uk/server/api/core/bitstreams/2359c6da-3dd5-4397-9fb8-3ef9e586df55/content"
+  - "https://www.si.edu/object/divinity-and-experience-religion-dinka%3Asiris_sil_18062"
   - "https://www.ethnopharmacologia.org/prelude2020/pdf/biblio-ha-00-adam.pdf"
   - "https://www.si.edu/object/girkaa-une-ceremonie-dinitiation-au-culte-de-possession-boorii-des-hausa-de-la-region-de-maradi%3Asiris_sil_389520"
   - "https://open.nupress.northwestern.edu/books/hausa-music/"
@@ -2353,6 +2357,10 @@ Abosom: potencias objeto de culto en santuarios y contextos diversos; kra: dimen
 
 Iskoki: plural de iska aplicado a entidades espirituales en contextos hausa; maguzawa: comunidades históricamente no musulmanas; girkaa: iniciación documentada en Maradi; Jangare: ámbito de los espíritus descrito por Besmer; sarkin bori y sarauniya bori: títulos de especialistas locales; goje: cordófono frotado. Véase [[bori|Bori]] para variantes y contexto. [1042, 1043, 1044, 1045, 1046]
 
+## E58.9 · Nhialic, jok y beny bith
+
+**Nhialic:** término de alcance divino general en la [[dinka|tradición dinka]], usado también en traducciones cristianas. **Jok (pl. jak):** potestad o manifestación espiritual; las traducciones varían. **Yath:** potencia asociada a un linaje en determinados usos. **Beny bith:** maestro de la lanza, autoridad ritual documentada en ciertos grupos dinka, no cargo central de todo el pueblo. [1047, 1048, 1049, 1050]
+
 ## Fuentes
 
 - Relitree. [Guía para agentes y colaboradores](https://github.com/AlejandroPico/Relitree/blob/main/agentes.md).
@@ -3536,3 +3544,7 @@ Iskoki: plural de iska aplicado a entidades espirituales en contextos hausa; mag
 1044. [David W. Ames y Anthony V. King, Glossary of Hausa Music and Its Social Contexts (1971), edición abierta](https://open.nupress.northwestern.edu/books/hausa-music/).
 1045. [Veit Erlmann y Habou Magagi, Girkaa: une cérémonie d’initiation au culte de possession bòorii des Hausa de la région de Maradi (Niger), Smithsonian Libraries](https://www.si.edu/object/girkaa-une-ceremonie-dinitiation-au-culte-de-possession-boorii-des-hausa-de-la-region-de-maradi%3Asiris_sil_389520).
 1046. [A. Adam y N. Echard, investigación etnofarmacológica en medio hausa, 1965–1968](https://www.ethnopharmacologia.org/prelude2020/pdf/biblio-ha-00-adam.pdf).
+1047. [Godfrey Lienhardt, Divinity and Experience: the Religion of the Dinka (1961), ficha bibliográfica](https://www.si.edu/object/divinity-and-experience-religion-dinka%3Asiris_sil_18062).
+1048. [Marc R. Nikkel, tesis doctoral (1994), cosmología y cristianización](https://era.ed.ac.uk/server/api/core/bitstreams/2359c6da-3dd5-4397-9fb8-3ef9e586df55/content).
+1049. [Stephanie Beswick, Priests, Politics, and Land](https://www.cambridge.org/core/books/abs/sudans-blood-memory/priests-politics-and-land/4C67BE0BB0383F100CDE2329EE0E3156).
+1050. [Stephanie Beswick, Totemic Religion](https://www.cambridge.org/core/books/abs/sudans-blood-memory/totemic-religion/A1D12E0074F8556009F1BE585E03C3E7).

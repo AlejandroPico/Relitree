@@ -1,9 +1,12 @@
 ---
 estado: completo
 fase: E01
-palabras: 7288
+palabras: 7339
 ficha_resumen: {"Objeto": "Historia y usos de la categoría de religión", "Enfoques": "Definiciones sustantivas, funcionales e históricas", "Lectura de datos": "Afiliación, práctica y creencias"}
 fuentes:
+  - "https://www.cambridge.org/core/books/abs/sudans-blood-memory/priests-politics-and-land/4C67BE0BB0383F100CDE2329EE0E3156"
+  - "https://era.ed.ac.uk/server/api/core/bitstreams/2359c6da-3dd5-4397-9fb8-3ef9e586df55/content"
+  - "https://www.si.edu/object/divinity-and-experience-religion-dinka%3Asiris_sil_18062"
   - "https://www.africabib.org/rec.php?DB=i&RID=191813486"
   - "https://www.encyclopedia.com/social-sciences-and-law/anthropology-and-archaeology/people/hausa"
   - "https://ehrafworldcultures.yale.edu/cultures/ms12/documents/021"
@@ -389,6 +392,10 @@ La [[akan|religión akan]] se estudia como un conjunto de tradiciones regionales
 
 [[bori|Bori]] pone de manifiesto la diferencia entre afiliación religiosa declarada, conocimiento de entidades espirituales y participación en un grupo especializado. Sus manifestaciones están documentadas entre personas musulmanas y en ámbitos de tradiciones maguzawa. No constituye una confesión que abarque uniformemente todas las sociedades hausa. [78, 79, 80, 81]
 
+## E58.9 · Religión, ganado y autoridad distribuida
+
+En la [[dinka|religión dinka]], la invocación a Nhialic y las relaciones con potestades de linaje se expresan mediante prácticas familiares, ceremonias, movilidad estacional y autoridades de la lanza. La ausencia de una institución central no implica ausencia de tradición religiosa; tampoco todo vínculo cultural con el ganado constituye una afiliación religiosa. [82, 83, 84]
+
 ## Fuentes
 
 1. Kevin Schilbrack. [The Concept of Religion](https://plato.stanford.edu/entries/concept-religion/). Stanford Encyclopedia of Philosophy.
@@ -474,3 +481,6 @@ La [[akan|religión akan]] se estudia como un conjunto de tradiciones regionales
 79. [Fremont E. Besmer, Horses, Musicians & Gods: The Hausa Cult of Possession-Trance (1983), ficha HRAF](https://ehrafworldcultures.yale.edu/cultures/ms12/documents/021).
 80. [Encyclopedia of World Cultures, Hausa](https://www.encyclopedia.com/social-sciences-and-law/anthropology-and-archaeology/people/hausa).
 81. [Susan M. O’Brien, Pilgrimage, Power, and Identity: The Role of the Hajj in the Lives of Nigerian Hausa Bori Adepts (1999)](https://www.africabib.org/rec.php?DB=i&RID=191813486).
+82. [Godfrey Lienhardt, Divinity and Experience: the Religion of the Dinka (1961), ficha bibliográfica](https://www.si.edu/object/divinity-and-experience-religion-dinka%3Asiris_sil_18062).
+83. [Marc R. Nikkel, tesis doctoral (1994), cosmología y cristianización](https://era.ed.ac.uk/server/api/core/bitstreams/2359c6da-3dd5-4397-9fb8-3ef9e586df55/content).
+84. [Stephanie Beswick, Priests, Politics, and Land](https://www.cambridge.org/core/books/abs/sudans-blood-memory/priests-politics-and-land/4C67BE0BB0383F100CDE2329EE0E3156).

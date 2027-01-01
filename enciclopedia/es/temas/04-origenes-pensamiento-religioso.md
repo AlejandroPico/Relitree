@@ -1,9 +1,11 @@
 ---
 estado: completo
 fase: E01
-palabras: 8840
+palabras: 8887
 ficha_resumen: {"Objeto": "Evidencias arqueológicas anteriores a los testimonios escritos", "Casos": "África meridional, Asia occidental, meridional, oriental y sudoriental; Europa", "Método": "Contexto, datación e interpretación"}
 fuentes:
+  - "https://web.prm.ox.ac.uk/southernsudan/details/2005.51.435/index.html"
+  - "https://southernsudan.prm.ox.ac.uk/details/1967.26.159/"
   - "https://www.si.edu/object/ban-bori-demons-and-demon-dancing-west-and-north-africa-j-n-tremearne%3Asiris_sil_2180"
   - "https://tile.loc.gov/storage-services/master/gdc/gdcebookspublic/20/20/71/52/36/2020715236/2020715236.pdf"
   - "https://whc.unesco.org/en/tentativelists/5171/"
@@ -611,6 +613,10 @@ Las construcciones tradicionales asante y las piezas recogidas durante los conta
 
 La historia de las sociedades hausa y sus antecedentes religiosos no establece una fecha de origen demostrada de Bori. Los vestigios de Dala en Kano, las fuentes coloniales de 1914 y las etnografías posteriores ofrecen evidencias de distinto alcance. La ocupación de un lugar no prueba un repertorio espiritual determinado. [222, 223, 224, 225]
 
+## E58.9 · Límites de la retroproyección del caso dinka
+
+Los santuarios y postes documentados de los [[dinka|dinka]] ilustran la importancia que puede tener un espacio religioso construido con materiales perecederos. Estas fotografías y sus registros corresponden a épocas históricas concretas: no permiten atribuir a los restos arqueológicos nilóticos de otros periodos una religión dinka ya constituida. [226, 227]
+
 ## Fuentes
 
 1. Smithsonian Institution, Human Origins Program. [Burial](https://humanorigins.si.edu/evidence/behavior/burial).
@@ -877,3 +883,5 @@ La historia de las sociedades hausa y sus antecedentes religiosos no establece u
 223. [UNESCO, Ancient Kano City Walls and Associated Sites (lista indicativa)](https://whc.unesco.org/en/tentativelists/5171/).
 224. [Religion and the Making of Nigeria, Library of Congress](https://tile.loc.gov/storage-services/master/gdc/gdcebookspublic/20/20/71/52/36/2020715236/2020715236.pdf).
 225. [Smithsonian Institution, The Ban of the Bori, ficha bibliográfica de la edición de 1914](https://www.si.edu/object/ban-bori-demons-and-demon-dancing-west-and-north-africa-j-n-tremearne%3Asiris_sil_2180).
+226. [Pitt Rivers Museum, Dinka rain-shrine 1967.26.159](https://southernsudan.prm.ox.ac.uk/details/1967.26.159/).
+227. [Pitt Rivers Museum, Dinka shrine-post 2005.51.435](https://web.prm.ox.ac.uk/southernsudan/details/2005.51.435/index.html).

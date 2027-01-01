@@ -130,7 +130,9 @@ Antes de retomar una fase, consultar el reparto y las casillas de `enciclopedia/
 
 ### Punto de relevo
 
-**Relevo actual (1.8.208).** E48 cerrada (7/7), E49 cerrada (12/12), E50 cerrada (12/12), E51 cerrada (12/12), E52 cerrada (9/9), E53 cerrada (8/8), E54 cerrada (12/12), E55 cerrada (9/9), E56 cerrada (8/8), E57 cerrada (12/12). E58: 8/12. Siguiente: Religión dinka (E58.9, dinka).
+**Relevo actual (1.8.209).** E48 cerrada (7/7), E49 cerrada (12/12), E50 cerrada (12/12), E51 cerrada (12/12), E52 cerrada (9/9), E53 cerrada (8/8), E54 cerrada (12/12), E55 cerrada (9/9), E56 cerrada (8/8), E57 cerrada (12/12). E58: 9/12. Siguiente: Religión serer (E58.10, serer).
+
+Relitree 1.8.209. E58.9: Religión dinka, 10410 palabras de cuerpo, 13 fotografías documentales distintas con atribución y licencia, ningún esquema nuevo y 51 referencias numeradas. Comprende el Nilo Blanco y Sudd, Nhialic, jak, yath, Deng, Abuk, Garang, ganado, beny bith, oración, sacrificios documentados, santuarios, parentesco, transmisión oral, cristianización, desplazamientos y Wunlit. Diferencia autoridades y paisajes documentados de la adscripción individual, tradiciones dinka y nuer y datos históricos de prácticas actuales. No inventa fundador, calendario fijo ni censo. Actualización acumulativa de E01 (03–10), resumen, alias y semilla. E58: 9/12. Siguiente: Religión serer (E58.10, serer).
 
 Relitree 1.8.208. E58.8: Bori, 10610 palabras de cuerpo, 12 fotografías documentales distintas con atribución y licencia, ningún esquema nuevo y 42 referencias numeradas. Comprende Hausaland, maguzawa, iskoki, Jangare, posesión, girkaa, autoridades rituales, goje, kalangu, actuación, sanación como práctica cultural, género, islam, movilidad y memoria colonial. Distingue fotografías bori, representaciones históricas y contexto musical, artesanal y urbano; enlaza archivos históricos de reproducción no verificada sin incrustarlos. No inventa fecha fundacional, calendario universal ni censo, ni prescribe terapias. Actualización acumulativa de E01 (03–10), resumen, alias y semilla. E58: 8/12. Siguiente: Religión dinka (E58.9, dinka).
 

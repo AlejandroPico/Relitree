@@ -2276,8 +2276,8 @@
  },
  "dinka": {
   "nombre": "Religión dinka",
-  "alias": [],
-  "resumen": "Religión del Nilo Blanco: la divinidad Nhialic y los clanes de maestros del arpón."
+  "alias": ["Dinka","Jieng","Muonyjang","Nhialic"],
+  "resumen": "Tradiciones nilóticas de las comunidades dinka: Nhialic, poderes de linaje, maestros de la lanza, ganado, oración y reconciliación; formas regionales y convivencia con el cristianismo."
  },
  "shona": {
   "nombre": "Religión shona",
