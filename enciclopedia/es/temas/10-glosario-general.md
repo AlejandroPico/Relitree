@@ -1,8 +1,14 @@
 ---
 estado: borrador
 fase: E01
-palabras: 16006
+palabras: 16056
 fuentes:
+  - "https://ulspace.ul.ac.za/server/api/core/bitstreams/54e5d333-55b4-4d56-bb93-070f45645f50/content"
+  - "https://journal.ru.ac.za/index.php/africanmusic/article/view/1828"
+  - "https://omeka-s.grinnell.edu/s/MusicalInstruments/item/1828"
+  - "https://journal.ru.ac.za/index.php/africanmusic/article/download/1620/756"
+  - "https://www.africabib.org/rec.php?RID=190022108"
+  - "https://www.encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/shona-religion"
   - "https://www.si.edu/object/introduction-fa-divination-benin%3Aposts_3cef92c37c7aec496ccb3839e6efceb6"
   - "https://emuseum.cornell.edu/objects/32501/janiform-standing-figure-bocio"
   - "https://www.metmuseum.org/art/collection/search/312299"
@@ -2377,6 +2383,10 @@ Iskoki: plural de iska aplicado a entidades espirituales en contextos hausa; mag
 
 **Vodún:** potencia divina y denominación amplia de tradiciones gbe. **Bokonon:** especialista fon de Fa; **asen:** altar memorial, particularmente documentado entre fon; **bocio:** objeto de poder de usos diferenciados. **Mawu-Lisa:** concepción de alcance cosmológico en ámbitos dahomeanos. Véase [[vodun|Vodún de África occidental]]. [1054, 1055, 1056, 1057, 1058]
 
+## E58.12 · Shona: términos de parentesco, mediación y música
+
+Vocabulario de [[shona|religión shona]]: Mwari, potestad suprema; mudzimu/vadzimu, antepasado/antepasados; mhondoro, potestad ancestral territorial; svikiro/masvikiro, médium/médiums; n’anga, especialista tradicional; mutupo, pertenencia totémica de linaje; bira, reunión ceremonial; mbira dzavadzimu, lamelófono; hosho, sonajas; kurova guva, reconocimiento ritual del difunto como antepasado. Las funciones varían según localidad y época. [1059, 1060, 1061, 1062, 1063, 1064]
+
 ## Fuentes
 
 - Relitree. [Guía para agentes y colaboradores](https://github.com/AlejandroPico/Relitree/blob/main/agentes.md).
@@ -3572,3 +3582,9 @@ Iskoki: plural de iska aplicado a entidades espirituales en contextos hausa; mag
 1056. [Metropolitan Museum of Art, Asen (commemorative altar), Fon peoples](https://www.metmuseum.org/art/collection/search/312299).
 1057. [Cornell University, Janiform standing figure (Bocio)](https://emuseum.cornell.edu/objects/32501/janiform-standing-figure-bocio).
 1058. [Smithsonian Folklife, An Introduction to Fa Divination of Benin](https://www.si.edu/object/introduction-fa-divination-benin%3Aposts_3cef92c37c7aec496ccb3839e6efceb6).
+1059. [Encyclopedia of Religion, Shona religion](https://www.encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/shona-religion).
+1060. [M. F. C. Bourdillon, Spirit mediums in Shona belief and practice, AfricaBib](https://www.africabib.org/rec.php?RID=190022108).
+1061. [Paul Berliner, Music and Spirit Possession at a Shona Bira, African Music](https://journal.ru.ac.za/index.php/africanmusic/article/download/1620/756).
+1062. [Grinnell College, mbira dzavadzimu](https://omeka-s.grinnell.edu/s/MusicalInstruments/item/1828).
+1063. [Carrying spirit in song: music and the making of ancestors at Zezuru kurova guva ceremonies](https://journal.ru.ac.za/index.php/africanmusic/article/view/1828).
+1064. [Making sense of African thought in social work practice in Zimbabwe](https://ulspace.ul.ac.za/server/api/core/bitstreams/54e5d333-55b4-4d56-bb93-070f45645f50/content).

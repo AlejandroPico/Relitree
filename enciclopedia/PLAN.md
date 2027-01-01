@@ -1285,6 +1285,8 @@ Las primeras entregas cubren los movimientos judíos modernos. Los Saduceos se s
 
 ## Fase E58 · África · tradiciones (2/3)
 
+**Entrega 58.12 · cierre de fase (12/12).** Relitree 1.8.212. E58.12: Religión shona, 10766 palabras de cuerpo, 17 fotografías documentales distintas con atribución y licencia, ningún esquema nuevo y 55 referencias numeradas. Contextualiza Mwari, vadzimu, mhondoro, mutupo, masvikiro y n’anga; diferencia Gran Zimbabue y Matobo, explica bira, mbira, hosho, kurova guva, lluvia, religión y memoria colonial, además de tradición viva y diversidad cristiana. Actualización acumulativa de E01 (03–10), resumen, alias y semilla. E58 cerrada (12/12). Siguiente: Religión kongo (E59.1, kongo).
+
 **Entrega 58.11.** Relitree 1.8.211. E58.11: Vodún de África occidental, 10295 palabras de cuerpo, 15 fotografías documentales distintas con atribución y licencia, ningún esquema nuevo y 48 referencias numeradas. Comprende pueblos gbe, Allada, Hueda y Dahomey, Mawu-Lisa, Legba, Sakpata, Hêbiosso, Dan, Dangbé, Gu, Tôhôssou, asen, bocio, Fa, iniciación, música, posesión, Zangbétó, Kpassè, memoria atlántica, pluralismo y Vodun Days. Distingue los cultos fon y ewé de Ifá, Gelede y las tradiciones afroamericanas; el 10 de enero nacional de las fechas particulares de cultos y festivales; el censo beninés de 2013 de una cifra actual. No inventa fundación ni calendario uniforme. Actualización acumulativa de E01 (03–10), resumen, alias y semilla. E58: 11/12. Siguiente: Religión shona (E58.12, shona).
 
 **Entrega 58.10.** Relitree 1.8.210. E58.10: Religión serer, 10311 palabras de cuerpo, 13 fotografías documentales distintas con atribución y licencia, ningún esquema nuevo y 41 referencias numeradas. Comprende cosmogonía de Roog, pangool, lamans, saltigues, xooy, ndut, Sine-Saloum, megalitos de Senegambia, los Safèn, historia agraria, islam y cristianismo, memoria funeraria y Joal-Fadiouth. Distingue restos arqueológicos de atribuciones doctrinales, las fotografías de contexto de los ritos documentados y la inscripción patrimonial de la adscripción religiosa; no inventa fundación ni calendario uniforme. Actualización acumulativa de E01 (03–10), resumen, alias y semilla. E58: 10/12. Siguiente: Vodún de África occidental (E58.11, vodun).
@@ -1318,7 +1320,7 @@ Las primeras entregas cubren los movimientos judíos modernos. Los Saduceos se s
 - [x] [Religión dinka](es/religiones/dinka.md) — 10410 palabras de cuerpo, 13 fotografías documentales y 51 fuentes.
 - [x] [Religión serer](es/religiones/serer.md) — 10311 palabras de cuerpo, 13 fotografías documentales y 41 fuentes.
 - [x] [Vodún de África occidental](es/religiones/vodun.md) — 10295 palabras de cuerpo, 15 fotografías documentales y 48 fuentes.
-- Religión shona (`shona`)
+- [x] [Religión shona](es/religiones/shona.md) — 10766 palabras de cuerpo, 17 fotografías documentales y 55 fuentes.
 
 ## Fase E59 · África · tradiciones (3/3)
 

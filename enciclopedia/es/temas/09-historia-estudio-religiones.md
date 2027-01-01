@@ -1,8 +1,13 @@
 ---
 estado: borrador
 fase: E01
-palabras: 16414
+palabras: 16464
 fuentes:
+  - "https://iupress.org/9780253212887/voices-from-the-rocks/"
+  - "https://media.unesco.org/sites/default/files/webform/mow001/zimbabwe_nehanda_kaguvi_en.pdf"
+  - "https://www.cambridge.org/core/journals/history-in-africa/article/abs/an-innocent-woman-unjustly-accused-charwe-medium-of-the-nehanda-mhondoro-spirit-and-the-189697-central-shona-rising-in-zimbabwe/466CA1C5269F9CAB07A83F64E45FBAF1"
+  - "https://www.africabib.org/rec.php?RID=190022108"
+  - "https://whc.unesco.org/en/list/364/"
   - "https://www.vanderbiltuniversitypress.com/9780826519085/vodun-in-coastal-benin/"
   - "https://ehrafworldcultures.yale.edu/cultures/fa18/documents/001"
   - "https://www.cambridge.org/core/books/ouidah/5FA208F6B2D8FF761B269C9A9B2E8500"
@@ -2284,6 +2289,10 @@ Gravrand publicó Cosaan (1983) y Pangool (1990); Dione estudió el ndut en 1979
 
 La historiografía del [[vodun|vodún]] incluye el estudio de instituciones de Dahomey por Herskovits, la historia material y del poder de Blier (1995), la investigación de Rush sobre los intercambios contemporáneos del litoral y la historia atlántica de Ouidah de Law (2004). Sus tipos de evidencia y periodos no deben confundirse. [1105, 1106, 1107, 1108]
 
+## E58.12 · Shona: historia colonial, arqueología y etnografía
+
+El estudio de la [[shona|religión shona]] combina arqueología de Gran Zimbabue, historia de Matobo, etnografía de médiums y análisis crítico de Charwe, la médium de Nehanda. Una foto colonial exige examinar sus condiciones de producción; tampoco puede proyectarse la memoria nacional posterior sobre el papel histórico preciso de cada persona. [1109, 1110, 1111, 1112, 1113]
+
 ## Fuentes
 
 - Talal Asad. [Genealogies of Religion](https://www.press.jhu.edu/books/title/1644/genealogies-religion). Johns Hopkins University Press, 1993.
@@ -3534,3 +3543,8 @@ La historiografía del [[vodun|vodún]] incluye el estudio de instituciones de D
 1106. [Robin Law, Ouidah: The Social History of a West African Slaving Port, 1727–1892 (2004), Cambridge Core](https://www.cambridge.org/core/books/ouidah/5FA208F6B2D8FF761B269C9A9B2E8500).
 1107. [Melville J. Herskovits, Dahomey, an Ancient West African Kingdom, vol. 1, eHRAF](https://ehrafworldcultures.yale.edu/cultures/fa18/documents/001).
 1108. [Dana Rush, Vodun in Coastal Benin: Unfinished, Open-Ended, Global, Vanderbilt University Press](https://www.vanderbiltuniversitypress.com/9780826519085/vodun-in-coastal-benin/).
+1109. [UNESCO, Great Zimbabwe National Monument](https://whc.unesco.org/en/list/364/).
+1110. [M. F. C. Bourdillon, Spirit mediums in Shona belief and practice, AfricaBib](https://www.africabib.org/rec.php?RID=190022108).
+1111. [An Innocent Woman, Unjustly Accused? Charwe, Medium of the Nehanda Mhondoro Spirit, and the 1896–97 Central Shona Rising in Zimbabwe](https://www.cambridge.org/core/journals/history-in-africa/article/abs/an-innocent-woman-unjustly-accused-charwe-medium-of-the-nehanda-mhondoro-spirit-and-the-189697-central-shona-rising-in-zimbabwe/466CA1C5269F9CAB07A83F64E45FBAF1).
+1112. [UNESCO, expediente de candidatura documental Nehanda y Kaguvi](https://media.unesco.org/sites/default/files/webform/mow001/zimbabwe_nehanda_kaguvi_en.pdf).
+1113. [Terence Ranger, Voices from the Rocks: Nature, Culture, and History in the Matopos Hills of Zimbabwe, Indiana University Press (1999)](https://iupress.org/9780253212887/voices-from-the-rocks/).

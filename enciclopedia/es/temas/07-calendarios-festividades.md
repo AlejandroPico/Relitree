@@ -1,8 +1,12 @@
 ---
 estado: borrador
 fase: E01
-palabras: 15427
+palabras: 15474
 fuentes:
+  - "https://www.tandfonline.com/doi/full/10.1080/17411912.2021.2008264"
+  - "https://journal.ru.ac.za/index.php/africanmusic/article/view/1828"
+  - "https://omeka-s.grinnell.edu/s/MusicalInstruments/page/bira"
+  - "https://journals.co.za/doi/10.25159/2663-6670/4015"
   - "https://vodundays.bj/es/"
   - "https://www.gouv.bj/article/3788/vodun-days-2027-semaine-celebration-transmission-rayonnement-patrimoine-vodun-ouidah/"
   - "https://digitallibrary.un.org/nanna/record/605280/files/E_C.12_BEN_2-EN.pdf?registerDownload=1&version=1&withMetadata=0&withWatermark=0"
@@ -1946,6 +1950,10 @@ El [[serer|xooy]] es una reunión de saltigues celebrada antes de la estación l
 
 La Ley 97-031 de 20 de agosto de 1997 estableció el 10 de enero como celebración nacional de las religiones tradicionales en Benín. Los [[vodun|Vodun Days]] tuvieron su primera edición el 9–10 de enero de 2024; la edición 2027 está anunciada para el 2–9 de enero, no constituye una regla universal de los cultos. [778, 779, 780, 781]
 
+## E58.12 · Shona: lluvia, bira y kurova guva
+
+La [[shona|religión shona]] combina ciclos agrícolas y biográficos. Las peticiones colectivas de lluvia, las reuniones bira y la ceremonia posfuneraria kurova guva se ajustan a condiciones y responsabilidades locales, no a fechas universales. Los estudios sobre Njelele y los ritos zezuru permiten reconocer escalas de tiempo diferentes. [782, 783, 784, 785]
+
 ## Fuentes
 
 - U.S. Naval Observatory. [Introduction to Calendars](https://aa.usno.navy.mil/faq/calendars).
@@ -2834,3 +2842,7 @@ La Ley 97-031 de 20 de agosto de 1997 estableció el 10 de enero como celebraci�
 779. [Naciones Unidas, informe de Benín E/C.12/BEN/2, Ley 97-031 (20 de agosto de 1997)](https://digitallibrary.un.org/nanna/record/605280/files/E_C.12_BEN_2-EN.pdf?registerDownload=1&version=1&withMetadata=0&withWatermark=0).
 780. [Gobierno de Benín, anuncio de los Vodun Days 2027, diciembre 2026](https://www.gouv.bj/article/3788/vodun-days-2027-semaine-celebration-transmission-rayonnement-patrimoine-vodun-ouidah/).
 781. [Vodun Days, web oficial, edición anunciada del 2 al 9 de enero de 2027](https://vodundays.bj/es/).
+782. [Understanding the traditional and contemporary purpose of the Njelele rainmaking shrine through oral testimonies](https://journals.co.za/doi/10.25159/2663-6670/4015).
+783. [Grinnell College, Musical Instruments: Bira](https://omeka-s.grinnell.edu/s/MusicalInstruments/page/bira).
+784. [Carrying spirit in song: music and the making of ancestors at Zezuru kurova guva ceremonies](https://journal.ru.ac.za/index.php/africanmusic/article/view/1828).
+785. [Outside the house, there are no laws: musical practice and ritual dynamics at Shona kurova guva ceremonies](https://www.tandfonline.com/doi/full/10.1080/17411912.2021.2008264).

@@ -1,9 +1,12 @@
 ---
 estado: completo
 fase: E01
-palabras: 8982
+palabras: 9036
 ficha_resumen: {"Objeto": "Evidencias arqueológicas anteriores a los testimonios escritos", "Casos": "África meridional, Asia occidental, meridional, oriental y sudoriental; Europa", "Método": "Contexto, datación e interpretación"}
 fuentes:
+  - "https://whc.unesco.org/en/list/306/"
+  - "https://www.metmuseum.org/essays/great-zimbabwe"
+  - "https://whc.unesco.org/en/list/364/"
   - "https://www.metmuseum.org/art/collection/search/312299"
   - "https://whc.unesco.org/en/list/323/"
   - "https://www.cambridge.org/core/books/ouidah/5FA208F6B2D8FF761B269C9A9B2E8500"
@@ -630,6 +633,10 @@ La evidencia material del delta del Saloum y los círculos de Senegambia documen
 
 Los palacios de Abomey permiten situar testimonios materiales de la organización real de Dahomey. Su cronología no fija por sí sola el origen de los [[vodun|cultos vodún]], que cuentan con historias locales anteriores, y los relatos de origen de objetos conmemorativos deben distinguirse de su datación material. [230, 231, 232]
 
+## E58.12 · Shona: arqueología y memoria histórica
+
+En [[shona|las tradiciones shona]], Gran Zimbabue permite estudiar una historia regional de construcción, poder e intercambio entre los siglos XI y XV. Sus esculturas y edificios no constituyen una prueba de dogmas precisos; el arte rupestre de Matobo tampoco debe atribuirse automáticamente a los shona contemporáneos. Distinguir estratigrafía, testimonios y continuidad cultural evita anacronismos. [233, 234, 235]
+
 ## Fuentes
 
 1. Smithsonian Institution, Human Origins Program. [Burial](https://humanorigins.si.edu/evidence/behavior/burial).
@@ -903,3 +910,6 @@ Los palacios de Abomey permiten situar testimonios materiales de la organizació
 230. [Robin Law, Ouidah: The Social History of a West African Slaving Port, 1727–1892 (2004), Cambridge Core](https://www.cambridge.org/core/books/ouidah/5FA208F6B2D8FF761B269C9A9B2E8500).
 231. [UNESCO, Royal Palaces of Abomey, Patrimonio Mundial](https://whc.unesco.org/en/list/323/).
 232. [Metropolitan Museum of Art, Asen (commemorative altar), Fon peoples](https://www.metmuseum.org/art/collection/search/312299).
+233. [UNESCO, Great Zimbabwe National Monument](https://whc.unesco.org/en/list/364/).
+234. [Metropolitan Museum of Art, Great Zimbabwe](https://www.metmuseum.org/essays/great-zimbabwe).
+235. [UNESCO, Matobo Hills](https://whc.unesco.org/en/list/306/).

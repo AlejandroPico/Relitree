@@ -1,9 +1,12 @@
 ---
 estado: completo
 fase: E01
-palabras: 7420
+palabras: 7475
 ficha_resumen: {"Objeto": "Historia y usos de la categoría de religión", "Enfoques": "Definiciones sustantivas, funcionales e históricas", "Lectura de datos": "Afiliación, práctica y creencias"}
 fuentes:
+  - "https://www.africabib.org/rec.php?RID=190022108"
+  - "https://www.cambridge.org/core/books/abs/another-world-is-possible/ritual-and-spirituality-among-the-shona-people/098CDE134507E2D795FB4CEB238CB553"
+  - "https://www.encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/shona-religion"
   - "https://www.vanderbiltuniversitypress.com/9780826519085/vodun-in-coastal-benin/"
   - "https://ich.unesco.org/assistances/-02386"
   - "https://ehrafworldcultures.yale.edu/cultures/fa18/summary"
@@ -410,6 +413,10 @@ La [[serer|religión serer]] reconoce a Roog como potencia suprema y diversas me
 
 El [[vodun|vodún de África occidental]] comprende potencias, establecimientos y redes de transmisión fon, aja y ewé, sin autoridad central de alcance universal. Mawu-Lisa y diversos vodún se articulan con memoria familiar, objetos y prácticas locales; no toda producción artística ni participación patrimonial constituye una confesión. [88, 89, 90]
 
+## E58.12 · Shona: religión, parentesco y territorio
+
+La [[shona|religión shona]] muestra cómo una tradición puede organizar la palabra, el parentesco, la mediación ancestral y la responsabilidad territorial sin requerir una iglesia centralizada. Mwari, vadzimu y mhondoro desempeñan funciones distintas, y los cultos familiares no agotan la dimensión regional de Matobo. El vocabulario de la clasificación religiosa debe contrastarse con el uso local. [91, 92, 93]
+
 ## Fuentes
 
 1. Kevin Schilbrack. [The Concept of Religion](https://plato.stanford.edu/entries/concept-religion/). Stanford Encyclopedia of Philosophy.
@@ -504,3 +511,6 @@ El [[vodun|vodún de África occidental]] comprende potencias, establecimientos 
 88. [eHRAF World Cultures, Fon, síntesis cultural y religión](https://ehrafworldcultures.yale.edu/cultures/fa18/summary).
 89. [UNESCO, Vodun, beliefs, social practices and ways of living, expediente de asistencia preparatoria](https://ich.unesco.org/assistances/-02386).
 90. [Dana Rush, Vodun in Coastal Benin: Unfinished, Open-Ended, Global, Vanderbilt University Press](https://www.vanderbiltuniversitypress.com/9780826519085/vodun-in-coastal-benin/).
+91. [Encyclopedia of Religion, Shona religion](https://www.encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/shona-religion).
+92. [Beauty R. Maenzanise, Ritual and Spirituality among the Shona People](https://www.cambridge.org/core/books/abs/another-world-is-possible/ritual-and-spirituality-among-the-shona-people/098CDE134507E2D795FB4CEB238CB553).
+93. [M. F. C. Bourdillon, Spirit mediums in Shona belief and practice, AfricaBib](https://www.africabib.org/rec.php?RID=190022108).

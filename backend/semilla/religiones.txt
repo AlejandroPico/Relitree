@@ -451,7 +451,7 @@ cusita|Religiones cusitas|afr|-3000||mon|2|afr-msa||Tradiciones de comunidades d
 waaqeffanna|Waaqeffanna|afr|500||mon|1|cusita||Religión indígena oromo de Etiopía y Kenia: Waaqa creador, ayyaana y safuu, bendiciones, qaalluu e Irreecha; estrechamente relacionada con el sistema sociopolítico gadaa, con variantes regionales y convivencia con cristianismo e islam.
 bori|Bori|afr|1000||cha|1|afr-oeste|sunismo|Tradiciones de posesión por espíritus en sociedades de habla hausa de Nigeria y Níger, relacionadas con iskoki, iniciación, música y búsqueda de ayuda; coexistencia histórica y debates con el islam. Fecha convencional del atlas, no fundación.
 dinka|Religión dinka|afr|1000||mon|1|nilo||Tradiciones nilóticas de las comunidades dinka: Nhialic, poderes de linaje, maestros de la lanza, ganado, oración y reconciliación; formas regionales y convivencia con el cristianismo.
-shona|Religión shona|afr|1200||ant|1|bantu||Culto al dios Mwari y a los espíritus ancestrales, ligado al Gran Zimbabue.
+shona|Religión shona|afr|1200||ant|1|bantu||Tradiciones religiosas de comunidades shona de Zimbabue y áreas vecinas. Articulan Mwari, los espíritus ancestrales vadzimu, potestades territoriales mhondoro, especialistas, linajes y santuarios; destacan la música de mbira y los ritos de memoria y lluvia, con diversidad local y relaciones históricas con el cristianismo.
 kongo|Religión kongo|afr|1300||ant|2|bantu||Cosmología del reino del Kongo: Nzambi, los antepasados y los objetos de poder nkisi.
 masai|Religión masái|afr|1500||mon|1|nilo||Culto al dios Enkai y autoridad ritual del laibon.
 zar|Culto zar|afr|1700||cha|1|cusita|sunismo|Culto de posesión y curación de Etiopía, Sudán y Egipto.

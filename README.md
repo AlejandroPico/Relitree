@@ -1,6 +1,8 @@
 # Relitree
 
-**Versión 1.8.211**
+**Versión 1.8.212**
+
+Relitree 1.8.212. E58.12: Religión shona, 10766 palabras de cuerpo, 17 fotografías documentales distintas con atribución y licencia, ningún esquema nuevo y 55 referencias numeradas. Contextualiza Mwari, vadzimu, mhondoro, mutupo, masvikiro y n’anga; diferencia Gran Zimbabue y Matobo, explica bira, mbira, hosho, kurova guva, lluvia, religión y memoria colonial, además de tradición viva y diversidad cristiana. Actualización acumulativa de E01 (03–10), resumen, alias y semilla. E58 cerrada (12/12). Siguiente: Religión kongo (E59.1, kongo).
 
 Relitree 1.8.211. E58.11: Vodún de África occidental, 10295 palabras de cuerpo, 15 fotografías documentales distintas con atribución y licencia, ningún esquema nuevo y 48 referencias numeradas. Comprende pueblos gbe, Allada, Hueda y Dahomey, Mawu-Lisa, Legba, Sakpata, Hêbiosso, Dan, Dangbé, Gu, Tôhôssou, asen, bocio, Fa, iniciación, música, posesión, Zangbétó, Kpassè, memoria atlántica, pluralismo y Vodun Days. Distingue los cultos fon y ewé de Ifá, Gelede y las tradiciones afroamericanas; el 10 de enero nacional de las fechas particulares de cultos y festivales; el censo beninés de 2013 de una cifra actual. No inventa fundación ni calendario uniforme. Actualización acumulativa de E01 (03–10), resumen, alias y semilla. E58: 11/12. Siguiente: Religión shona (E58.12, shona).
 

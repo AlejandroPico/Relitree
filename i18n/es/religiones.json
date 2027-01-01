@@ -2281,8 +2281,8 @@
  },
  "shona": {
   "nombre": "Religión shona",
-  "alias": [],
-  "resumen": "Culto al dios Mwari y a los espíritus ancestrales, ligado al Gran Zimbabue."
+  "alias": ["Shona","Religión tradicional shona","Mwari","Mwari/Mwali","Vadzimu","Mhondoro","Bira","Mbira dzavadzimu"],
+  "resumen": "Tradiciones religiosas de comunidades shona de Zimbabue y áreas vecinas. Articulan Mwari, los espíritus ancestrales vadzimu, potestades territoriales mhondoro, especialistas, linajes y santuarios; destacan la música de mbira y los ritos de memoria y lluvia, con diversidad local y relaciones históricas con el cristianismo."
  },
  "kongo": {
   "nombre": "Religión kongo",

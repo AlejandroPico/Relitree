@@ -1,8 +1,12 @@
 ---
 estado: borrador
 fase: E01
-palabras: 16777
+palabras: 16828
 fuentes:
+  - "https://journal.ru.ac.za/index.php/africanmusic/article/view/1828"
+  - "https://journal.ru.ac.za/index.php/africanmusic/article/download/1620/756"
+  - "https://www.scielo.org.za/j/ote/a/tNtvttVgGHLNBKMQCNCmCfS/?lang=en"
+  - "https://www.cambridge.org/core/books/abs/another-world-is-possible/ritual-and-spirituality-among-the-shona-people/098CDE134507E2D795FB4CEB238CB553"
   - "https://ugspace.ug.edu.gh/items/943d3427-5d9c-4fd2-9af9-e90b7cc524a5"
   - "https://www.si.edu/object/introduction-fa-divination-benin%3Aposts_3cef92c37c7aec496ccb3839e6efceb6"
   - "https://mediatheque.ifs.sn/index.php?id=1529&lvl=notice_display"
@@ -2136,6 +2140,10 @@ Los estudios de Salif Dione sobre el ndut y los testimonios de la ceremonia xooy
 
 En los contextos de [[vodun|vodún]] de Benín, Fa incorpora repertorios de signos y conocimiento oral interpretado por especialistas como el bokonon. Comparte una historia regional con Ifá, pero no se presupone equivalencia completa de repertorios, lengua, cargos ni autoridad. La música y la iniciación transmiten conocimientos situados. [940, 892, 941]
 
+## E58.12 · Shona: oralidad, canto y traducción
+
+La transmisión religiosa [[shona|shona]] integra memoria de linajes, relatos de autoridad, oralidad, palabras ceremoniales y competencia musical. La traducción bíblica de conceptos con vocabulario shona, incluido Mwari, muestra cómo una tradición oral convive con corpus escritos y crea nuevas interpretaciones; no debe confundirse un repertorio vivo con un canon textual único. [942, 943, 944, 945]
+
 ## Fuentes
 
 - UNESCO. [Tradition of Vedic chanting](https://ich.unesco.org/en/RL/vedic-chanting-00062).
@@ -3204,3 +3212,7 @@ En los contextos de [[vodun|vodún]] de Benín, Fa incorpora repertorios de sign
 939. [Institut français du Sénégal, L'appel du ndut, catálogo](https://mediatheque.ifs.sn/index.php?id=1529&lvl=notice_display).
 940. [Smithsonian Folklife, An Introduction to Fa Divination of Benin](https://www.si.edu/object/introduction-fa-divination-benin%3Aposts_3cef92c37c7aec496ccb3839e6efceb6).
 941. [University of Ghana, Music, Performance and Hierarchy in Yeve Cult With Special Reference to the Ewe of Ghana](https://ugspace.ug.edu.gh/items/943d3427-5d9c-4fd2-9af9-e90b7cc524a5).
+942. [Beauty R. Maenzanise, Ritual and Spirituality among the Shona People](https://www.cambridge.org/core/books/abs/another-world-is-possible/ritual-and-spirituality-among-the-shona-people/098CDE134507E2D795FB4CEB238CB553).
+943. [The prophet and divine manifestation: on the translation of the word prophet in the Shona Union Bible](https://www.scielo.org.za/j/ote/a/tNtvttVgGHLNBKMQCNCmCfS/?lang=en).
+944. [Paul Berliner, Music and Spirit Possession at a Shona Bira, African Music](https://journal.ru.ac.za/index.php/africanmusic/article/download/1620/756).
+945. [Carrying spirit in song: music and the making of ancestors at Zezuru kurova guva ceremonies](https://journal.ru.ac.za/index.php/africanmusic/article/view/1828).
