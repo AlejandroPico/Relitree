@@ -1,8 +1,14 @@
 ---
 estado: borrador
 fase: E01
-palabras: 16221
+palabras: 16273
 fuentes:
+  - "https://commons.wikimedia.org/wiki/File:The_ban_of_the_Bori;_demons_and_demon-dancing_in_West_and_North_Africa_(IA_banofboridemonsd00trem).pdf"
+  - "https://anthrosource.onlinelibrary.wiley.com/doi/10.1525/ae.2002.29.4.829"
+  - "https://www.africabib.org/rec.php?RID=W00088971"
+  - "https://africabib.org/rec.php?DB=i&RID=I00010065"
+  - "https://ehrafworldcultures.yale.edu/cultures/ms12/documents/021"
+  - "https://dukeupress.edu/prayer-has-spoiled-everything"
   - "https://britishartstudies.ac.uk/issues/28/adinkra-from-kumase-to-the-british-museum/"
   - "https://whc.unesco.org/en/canopy/asante-traditional-buildings"
   - "https://ehrafworldcultures.yale.edu/cultures/fe12/documents/002"
@@ -2248,6 +2254,10 @@ La obra de Thurstan Shaw sobre Igbo-Ukwu y los estudios arqueológicos publicado
 
 La etnografía de Rattray ofrece un registro histórico situado y debe leerse a la luz de su contexto colonial; la filosofía akan contemporánea discute la persona y la responsabilidad sin reducirlas a inventarios etnográficos. La arquitectura documentada por la UNESCO y las colecciones museísticas añaden evidencias materiales, no un sustituto de las voces de cada comunidad. [1085, 1086, 1087, 1088]
 
+## E58.8 · Etnografía de Bori, género e historia colonial
+
+Tremearne documentó prácticas y representaciones con las categorías de comienzos del siglo XX. Besmer estudió la organización social y musical de la posesión; Masquelier examinó la memoria y las transformaciones del paisaje en Níger, y O’Brien las relaciones de género y autoridad terapéutica. Cada enfoque tiene una escala, época y método propios. [1089, 1090, 1091, 1092, 1093, 1094]
+
 ## Fuentes
 
 - Talal Asad. [Genealogies of Religion](https://www.press.jhu.edu/books/title/1644/genealogies-religion). Johns Hopkins University Press, 1993.
@@ -3478,3 +3488,9 @@ La etnografía de Rattray ofrece un registro histórico situado y debe leerse a 
 1086. [R. S. Rattray, Religion and Art in Ashanti (1927), registro HRAF](https://ehrafworldcultures.yale.edu/cultures/fe12/documents/002).
 1087. [UNESCO, Transmitting and documenting the vernacular architecture of the Asante Traditional Buildings](https://whc.unesco.org/en/canopy/asante-traditional-buildings).
 1088. [British Art Studies, Woven, Inscribed, Enfolded, Encased](https://britishartstudies.ac.uk/issues/28/adinkra-from-kumase-to-the-british-museum/).
+1089. [Adeline Masquelier, Prayer Has Spoiled Everything: Possession, Power, and Identity in an Islamic Town of Niger (2001)](https://dukeupress.edu/prayer-has-spoiled-everything).
+1090. [Fremont E. Besmer, Horses, Musicians & Gods: The Hausa Cult of Possession-Trance (1983), ficha HRAF](https://ehrafworldcultures.yale.edu/cultures/ms12/documents/021).
+1091. [Susan M. O’Brien, Spirit Possession as Historical Source: Gender, Islam, and Healing in Hausa Bori (1993)](https://africabib.org/rec.php?DB=i&RID=I00010065).
+1092. [Susan M. O’Brien, Spirit Discipline: Gender, Islam, and Hierarchies of Treatment in Postcolonial Northern Nigeria (2001)](https://www.africabib.org/rec.php?RID=W00088971).
+1093. [Adeline Masquelier, Road Mythographies: Space, Mobility, and the Historical Imagination in Postcolonial Niger (2002)](https://anthrosource.onlinelibrary.wiley.com/doi/10.1525/ae.2002.29.4.829).
+1094. [A. J. N. Tremearne, The Ban of the Bori (1914), ejemplar digitalizado](https://commons.wikimedia.org/wiki/File:The_ban_of_the_Bori;_demons_and_demon-dancing_in_West_and_North_Africa_(IA_banofboridemonsd00trem).pdf).

@@ -1,8 +1,12 @@
 ---
 estado: borrador
 fase: E01
-palabras: 15951
+palabras: 15995
 fuentes:
+  - "https://www.metmuseum.org/art/collection/search/505695"
+  - "https://folkways.si.edu/alhaji-garbo-leao-and-his-goge-music/world/album/smithsonian"
+  - "https://open.nupress.northwestern.edu/books/hausa-music/"
+  - "https://ehrafworldcultures.yale.edu/cultures/ms12/documents/021"
   - "https://smarthistory.org/memorial-head/"
   - "https://www.metmuseum.org/art/collection/search/311024"
   - "https://britishartstudies.ac.uk/issues/28/adinkra-from-kumase-to-the-british-museum/"
@@ -2022,6 +2026,10 @@ En [[igbo|Odinani]] los ikenga personales o comunitarios expresan capacidades, l
 
 El Taburete de Oro tiene un lugar específico en la legitimidad política y ritual asante; no todos los taburetes ordinarios o ancestrales tienen esa condición. Las cabezas memoriales nsodie y los signos adinkra aportan otras formas de relación con la memoria, con funciones e historias de producción distintas. [868, 869, 870, 871]
 
+## E58.8 · Metáforas de posesión y patrimonio musical
+
+La metáfora ecuestre del espíritu que monta a un adepto se documenta en Bori. Los instrumentos goje y kalangu intervienen en diversos géneros musicales; su sola presencia no prueba una sesión de posesión. Debe distinguirse la identificación de objetos, repertorios y contexto de ejecución. [872, 873, 874, 875]
+
 ## Fuentes
 
 - The Metropolitan Museum of Art. [The Art of South and Southeast Asia: A Resource for Educators](https://resources.metmuseum.org/resources/metpublications/pdf/The_Art_of_South_and_Southeast_Asia_A_Resource_for_Educators.pdf). Apartados de iconografía budista.
@@ -3017,3 +3025,7 @@ El Taburete de Oro tiene un lugar específico en la legitimidad política y ritu
 869. [British Art Studies, Woven, Inscribed, Enfolded, Encased](https://britishartstudies.ac.uk/issues/28/adinkra-from-kumase-to-the-british-museum/).
 870. [Metropolitan Museum of Art, Nsodie (memorial head)](https://www.metmuseum.org/art/collection/search/311024).
 871. [Smarthistory, Memorial Head (Akan peoples)](https://smarthistory.org/memorial-head/).
+872. [Fremont E. Besmer, Horses, Musicians & Gods: The Hausa Cult of Possession-Trance (1983), ficha HRAF](https://ehrafworldcultures.yale.edu/cultures/ms12/documents/021).
+873. [David W. Ames y Anthony V. King, Glossary of Hausa Music and Its Social Contexts (1971), edición abierta](https://open.nupress.northwestern.edu/books/hausa-music/).
+874. [Smithsonian Folkways, Alhaji Garbo Leao and His Goge Music (1976), ficha de grabación](https://folkways.si.edu/alhaji-garbo-leao-and-his-goge-music/world/album/smithsonian).
+875. [Metropolitan Museum of Art, Goje, inv. 46.34.5 (ficha, sin reproducción de fotografía restringida)](https://www.metmuseum.org/art/collection/search/505695).

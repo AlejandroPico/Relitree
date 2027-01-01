@@ -1,8 +1,13 @@
 ---
 estado: borrador
 fase: E01
-palabras: 15823
+palabras: 15870
 fuentes:
+  - "https://www.ethnopharmacologia.org/prelude2020/pdf/biblio-ha-00-adam.pdf"
+  - "https://www.si.edu/object/girkaa-une-ceremonie-dinitiation-au-culte-de-possession-boorii-des-hausa-de-la-region-de-maradi%3Asiris_sil_389520"
+  - "https://open.nupress.northwestern.edu/books/hausa-music/"
+  - "https://www.encyclopedia.com/social-sciences-and-law/anthropology-and-archaeology/people/hausa"
+  - "https://ehrafworldcultures.yale.edu/cultures/ms12/documents/021"
   - "https://smarthistory.org/memorial-head/"
   - "https://britishartstudies.ac.uk/issues/28/adinkra-from-kumase-to-the-british-museum/"
   - "https://www.cambridge.org/core/journals/africa/article/abs/akan-theory-of-conceptionare-the-fante-really-aberrant1/CA6E357E6353942A4611EEA5B862DE20"
@@ -2344,6 +2349,10 @@ Waaqa es la referencia divina creadora; ayyaana aparece en contextos de mediaci�
 
 Abosom: potencias objeto de culto en santuarios y contextos diversos; kra: dimensión de la persona cuya interpretación es objeto de debate; sunsum: concepto de carácter o dimensión espiritual, según contexto; abusua: grupo de filiación matrilineal; nsodie: cabezas memoriales de terracota; adinkra: signos asociados a expresiones proverbiales. Véase [[akan|Religión akan]] para las diferencias locales y de traducción. [1037, 1038, 1039, 1040, 1041]
 
+## E58.8 · Vocabulario hausa en Bori
+
+Iskoki: plural de iska aplicado a entidades espirituales en contextos hausa; maguzawa: comunidades históricamente no musulmanas; girkaa: iniciación documentada en Maradi; Jangare: ámbito de los espíritus descrito por Besmer; sarkin bori y sarauniya bori: títulos de especialistas locales; goje: cordófono frotado. Véase [[bori|Bori]] para variantes y contexto. [1042, 1043, 1044, 1045, 1046]
+
 ## Fuentes
 
 - Relitree. [Guía para agentes y colaboradores](https://github.com/AlejandroPico/Relitree/blob/main/agentes.md).
@@ -3522,3 +3531,8 @@ Abosom: potencias objeto de culto en santuarios y contextos diversos; kra: dimen
 1039. [Akan Theory of Conception—Are the Fante Really Aberrant?, Africa](https://www.cambridge.org/core/journals/africa/article/abs/akan-theory-of-conceptionare-the-fante-really-aberrant1/CA6E357E6353942A4611EEA5B862DE20).
 1040. [British Art Studies, Woven, Inscribed, Enfolded, Encased](https://britishartstudies.ac.uk/issues/28/adinkra-from-kumase-to-the-british-museum/).
 1041. [Smarthistory, Memorial Head (Akan peoples)](https://smarthistory.org/memorial-head/).
+1042. [Fremont E. Besmer, Horses, Musicians & Gods: The Hausa Cult of Possession-Trance (1983), ficha HRAF](https://ehrafworldcultures.yale.edu/cultures/ms12/documents/021).
+1043. [Encyclopedia of World Cultures, Hausa](https://www.encyclopedia.com/social-sciences-and-law/anthropology-and-archaeology/people/hausa).
+1044. [David W. Ames y Anthony V. King, Glossary of Hausa Music and Its Social Contexts (1971), edición abierta](https://open.nupress.northwestern.edu/books/hausa-music/).
+1045. [Veit Erlmann y Habou Magagi, Girkaa: une cérémonie d’initiation au culte de possession bòorii des Hausa de la région de Maradi (Niger), Smithsonian Libraries](https://www.si.edu/object/girkaa-une-ceremonie-dinitiation-au-culte-de-possession-boorii-des-hausa-de-la-region-de-maradi%3Asiris_sil_389520).
+1046. [A. Adam y N. Echard, investigación etnofarmacológica en medio hausa, 1965–1968](https://www.ethnopharmacologia.org/prelude2020/pdf/biblio-ha-00-adam.pdf).

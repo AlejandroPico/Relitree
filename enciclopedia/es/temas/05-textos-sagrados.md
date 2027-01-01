@@ -1,8 +1,11 @@
 ---
 estado: borrador
 fase: E01
-palabras: 16590
+palabras: 16636
 fuentes:
+  - "https://open.nupress.northwestern.edu/books/hausa-music/"
+  - "https://www.tandfonline.com/doi/abs/10.1080/13696850500448378"
+  - "https://ehrafworldcultures.yale.edu/cultures/ms12/documents/021"
   - "https://africa.si.edu/collection/selected-artwork/1994"
   - "https://britishartstudies.ac.uk/issues/28/adinkra-from-kumase-to-the-british-museum/"
   - "https://ehrafworldcultures.yale.edu/cultures/fe12/documents/002"
@@ -2108,6 +2111,10 @@ Los textos de Bartels, Legesse y pensadores posteriores documentan interpretacio
 
 En la [[akan|religión akan]] las genealogías, las palabras rituales y los proverbios se transmiten por la práctica y la escucha. El adinkra hace visibles determinados conocimientos proverbiales mediante signos impresos, pero no es un alfabeto litúrgico ni sustituye un canon escrito único. La interpretación pide información sobre los hablantes, el lugar y el objeto. [927, 928, 929]
 
+## E58.8 · Relato y mito en la actuación bori
+
+Los estudios de [[bori|Bori]] muestran cómo la palabra cantada, los epítetos y las intervenciones colectivas construyen una narración durante el encuentro ritual. El conocimiento no está organizado en un libro canónico único. Una transcripción conserva palabras, pero requiere contexto para interpretar su realización musical y social. [930, 931, 932]
+
 ## Fuentes
 
 - UNESCO. [Tradition of Vedic chanting](https://ich.unesco.org/en/RL/vedic-chanting-00062).
@@ -3164,3 +3171,6 @@ En la [[akan|religión akan]] las genealogías, las palabras rituales y los prov
 927. [R. S. Rattray, Religion and Art in Ashanti (1927), registro HRAF](https://ehrafworldcultures.yale.edu/cultures/fe12/documents/002).
 928. [British Art Studies, Woven, Inscribed, Enfolded, Encased](https://britishartstudies.ac.uk/issues/28/adinkra-from-kumase-to-the-british-museum/).
 929. [Smithsonian, Adinkra, National Museum of African Art](https://africa.si.edu/collection/selected-artwork/1994).
+930. [Fremont E. Besmer, Horses, Musicians & Gods: The Hausa Cult of Possession-Trance (1983), ficha HRAF](https://ehrafworldcultures.yale.edu/cultures/ms12/documents/021).
+931. [Exploring bori as a site of myth in Hausa culture, Journal of African Cultural Studies (2005)](https://www.tandfonline.com/doi/abs/10.1080/13696850500448378).
+932. [David W. Ames y Anthony V. King, Glossary of Hausa Music and Its Social Contexts (1971), edición abierta](https://open.nupress.northwestern.edu/books/hausa-music/).

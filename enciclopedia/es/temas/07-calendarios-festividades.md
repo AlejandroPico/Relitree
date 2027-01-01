@@ -1,8 +1,12 @@
 ---
 estado: borrador
 fase: E01
-palabras: 15244
+palabras: 15287
 fuentes:
+  - "https://commons.wikimedia.org/wiki/File:IMG_kano.jpg"
+  - "https://commons.wikimedia.org/wiki/File:The_Bori_entertainer_in_his_cultural_traditional_outfit_By_Sani_Maikatanga.jpg"
+  - "https://www.si.edu/object/girkaa-une-ceremonie-dinitiation-au-culte-de-possession-boorii-des-hausa-de-la-region-de-maradi%3Asiris_sil_389520"
+  - "https://ehrafworldcultures.yale.edu/cultures/ms12/documents/021"
   - "https://visitghana.com/fetu-afahye/"
   - "https://visitghana.com/edina-bakatue-festival/"
   - "https://ehrafworldcultures.yale.edu/cultures/fe12/documents/002"
@@ -1916,6 +1920,10 @@ La celebración del ñame nuevo en [[igbo|comunidades igbo]] se relaciona con la
 
 Akwasidae pertenece a un ciclo ceremonial asante de cuarenta y dos días, mientras que Bakatue en Elmina y Fetu Afahye en Cape Coast se vinculan con calendarios e historias locales. No existe un calendario akan universal aplicable sin modificaciones a todas las poblaciones. [765, 766, 767]
 
+## E58.8 · Iniciación y celebraciones en el contexto hausa
+
+La descripción de girkaa en la región de Maradi identifica una iniciación de Bori situada geográficamente. Las reuniones de adeptos, las actuaciones públicas durante Sallah y los durbar no son categorías rituales intercambiables. Las fuentes no establecen un calendario anual único de Bori. [768, 769, 770, 771]
+
 ## Fuentes
 
 - U.S. Naval Observatory. [Introduction to Calendars](https://aa.usno.navy.mil/faq/calendars).
@@ -2790,3 +2798,7 @@ Akwasidae pertenece a un ciclo ceremonial asante de cuarenta y dos días, mientr
 765. [R. S. Rattray, Religion and Art in Ashanti (1927), registro HRAF](https://ehrafworldcultures.yale.edu/cultures/fe12/documents/002).
 766. [Visit Ghana, Edina Bakatue Festival](https://visitghana.com/edina-bakatue-festival/).
 767. [Visit Ghana, Fetu Afahye](https://visitghana.com/fetu-afahye/).
+768. [Fremont E. Besmer, Horses, Musicians & Gods: The Hausa Cult of Possession-Trance (1983), ficha HRAF](https://ehrafworldcultures.yale.edu/cultures/ms12/documents/021).
+769. [Veit Erlmann y Habou Magagi, Girkaa: une cérémonie d’initiation au culte de possession bòorii des Hausa de la région de Maradi (Niger), Smithsonian Libraries](https://www.si.edu/object/girkaa-une-ceremonie-dinitiation-au-culte-de-possession-boorii-des-hausa-de-la-region-de-maradi%3Asiris_sil_389520).
+770. [Wikimedia Commons, The Bori entertainer in his cultural traditional outfit By Sani Maikatanga.jpg](https://commons.wikimedia.org/wiki/File:The_Bori_entertainer_in_his_cultural_traditional_outfit_By_Sani_Maikatanga.jpg).
+771. [Wikimedia Commons, IMG kano.jpg](https://commons.wikimedia.org/wiki/File:IMG_kano.jpg).

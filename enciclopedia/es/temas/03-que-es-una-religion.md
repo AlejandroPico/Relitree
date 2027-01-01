@@ -1,9 +1,13 @@
 ---
 estado: completo
 fase: E01
-palabras: 7244
+palabras: 7288
 ficha_resumen: {"Objeto": "Historia y usos de la categoría de religión", "Enfoques": "Definiciones sustantivas, funcionales e históricas", "Lectura de datos": "Afiliación, práctica y creencias"}
 fuentes:
+  - "https://www.africabib.org/rec.php?DB=i&RID=191813486"
+  - "https://www.encyclopedia.com/social-sciences-and-law/anthropology-and-archaeology/people/hausa"
+  - "https://ehrafworldcultures.yale.edu/cultures/ms12/documents/021"
+  - "https://dukeupress.edu/prayer-has-spoiled-everything"
   - "https://plato.stanford.edu/entries/akan-person/"
   - "https://www.encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/akan-religion"
   - "https://ehrafworldcultures.yale.edu/cultures/FE12/summary"
@@ -381,6 +385,10 @@ En [[igbo|Odinani (religión igbo)]] se distinguen la identificación religiosa 
 
 La [[akan|religión akan]] se estudia como un conjunto de tradiciones regionales, no como una confesión de membresía exclusiva. Las obligaciones de linaje, los santuarios de los abosom y la afiliación individual a iglesias pueden coincidir o entrar en conflicto. La pertenencia étnica, la participación en un funeral y la identificación religiosa declarada son variables distintas. [75, 76, 77]
 
+## E58.8 · Posesión, pertenencia y pluralidad en Bori
+
+[[bori|Bori]] pone de manifiesto la diferencia entre afiliación religiosa declarada, conocimiento de entidades espirituales y participación en un grupo especializado. Sus manifestaciones están documentadas entre personas musulmanas y en ámbitos de tradiciones maguzawa. No constituye una confesión que abarque uniformemente todas las sociedades hausa. [78, 79, 80, 81]
+
 ## Fuentes
 
 1. Kevin Schilbrack. [The Concept of Religion](https://plato.stanford.edu/entries/concept-religion/). Stanford Encyclopedia of Philosophy.
@@ -462,3 +470,7 @@ La [[akan|religión akan]] se estudia como un conjunto de tradiciones regionales
 75. [eHRAF, Akan: Summary](https://ehrafworldcultures.yale.edu/cultures/FE12/summary).
 76. [Encyclopedia of Religion, Akan Religion](https://www.encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/akan-religion).
 77. [Stanford Encyclopedia of Philosophy, Akan Philosophy of the Person](https://plato.stanford.edu/entries/akan-person/).
+78. [Adeline Masquelier, Prayer Has Spoiled Everything: Possession, Power, and Identity in an Islamic Town of Niger (2001)](https://dukeupress.edu/prayer-has-spoiled-everything).
+79. [Fremont E. Besmer, Horses, Musicians & Gods: The Hausa Cult of Possession-Trance (1983), ficha HRAF](https://ehrafworldcultures.yale.edu/cultures/ms12/documents/021).
+80. [Encyclopedia of World Cultures, Hausa](https://www.encyclopedia.com/social-sciences-and-law/anthropology-and-archaeology/people/hausa).
+81. [Susan M. O’Brien, Pilgrimage, Power, and Identity: The Role of the Hajj in the Lives of Nigerian Hausa Bori Adepts (1999)](https://www.africabib.org/rec.php?DB=i&RID=191813486).

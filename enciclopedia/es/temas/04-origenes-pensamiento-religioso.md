@@ -1,9 +1,13 @@
 ---
 estado: completo
 fase: E01
-palabras: 8790
+palabras: 8840
 ficha_resumen: {"Objeto": "Evidencias arqueológicas anteriores a los testimonios escritos", "Casos": "África meridional, Asia occidental, meridional, oriental y sudoriental; Europa", "Método": "Contexto, datación e interpretación"}
 fuentes:
+  - "https://www.si.edu/object/ban-bori-demons-and-demon-dancing-west-and-north-africa-j-n-tremearne%3Asiris_sil_2180"
+  - "https://tile.loc.gov/storage-services/master/gdc/gdcebookspublic/20/20/71/52/36/2020715236/2020715236.pdf"
+  - "https://whc.unesco.org/en/tentativelists/5171/"
+  - "https://commons.wikimedia.org/wiki/File:The_ban_of_the_Bori;_demons_and_demon-dancing_in_West_and_North_Africa_(IA_banofboridemonsd00trem).pdf"
   - "https://www.britishmuseum.org/sites/default/files/2024-04/African_Kingdoms_Timeline.pdf"
   - "https://britishartstudies.ac.uk/issues/28/adinkra-from-kumase-to-the-british-museum/"
   - "https://whc.unesco.org/en/list/35"
@@ -603,6 +607,10 @@ Los depósitos de Igbo-Ukwu, analizados en [[igbo|Odinani]], conservan evidencia
 
 Las construcciones tradicionales asante y las piezas recogidas durante los contactos atlánticos documentan contextos concretos de culto, autoridad y memoria. No establecen el nacimiento de la religión akan: la historia de un edificio, una institución regia y una comunidad lingüística no tiene necesariamente la misma fecha. [219, 220, 221]
 
+## E58.8 · Antigüedad, arqueología y primeras fuentes de Bori
+
+La historia de las sociedades hausa y sus antecedentes religiosos no establece una fecha de origen demostrada de Bori. Los vestigios de Dala en Kano, las fuentes coloniales de 1914 y las etnografías posteriores ofrecen evidencias de distinto alcance. La ocupación de un lugar no prueba un repertorio espiritual determinado. [222, 223, 224, 225]
+
 ## Fuentes
 
 1. Smithsonian Institution, Human Origins Program. [Burial](https://humanorigins.si.edu/evidence/behavior/burial).
@@ -865,3 +873,7 @@ Las construcciones tradicionales asante y las piezas recogidas durante los conta
 219. [UNESCO, Asante Traditional Buildings](https://whc.unesco.org/en/list/35).
 220. [British Art Studies, Woven, Inscribed, Enfolded, Encased](https://britishartstudies.ac.uk/issues/28/adinkra-from-kumase-to-the-british-museum/).
 221. [British Museum, African Kingdoms Timeline](https://www.britishmuseum.org/sites/default/files/2024-04/African_Kingdoms_Timeline.pdf).
+222. [A. J. N. Tremearne, The Ban of the Bori (1914), ejemplar digitalizado](https://commons.wikimedia.org/wiki/File:The_ban_of_the_Bori;_demons_and_demon-dancing_in_West_and_North_Africa_(IA_banofboridemonsd00trem).pdf).
+223. [UNESCO, Ancient Kano City Walls and Associated Sites (lista indicativa)](https://whc.unesco.org/en/tentativelists/5171/).
+224. [Religion and the Making of Nigeria, Library of Congress](https://tile.loc.gov/storage-services/master/gdc/gdcebookspublic/20/20/71/52/36/2020715236/2020715236.pdf).
+225. [Smithsonian Institution, The Ban of the Bori, ficha bibliográfica de la edición de 1914](https://www.si.edu/object/ban-bori-demons-and-demon-dancing-west-and-north-africa-j-n-tremearne%3Asiris_sil_2180).

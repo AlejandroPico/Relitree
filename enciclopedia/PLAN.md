@@ -1285,6 +1285,8 @@ Las primeras entregas cubren los movimientos judíos modernos. Los Saduceos se s
 
 ## Fase E58 · África · tradiciones (2/3)
 
+**Entrega 58.8.** Relitree 1.8.208. E58.8: Bori, 10610 palabras de cuerpo, 12 fotografías documentales distintas con atribución y licencia, ningún esquema nuevo y 42 referencias numeradas. Comprende Hausaland, maguzawa, iskoki, Jangare, posesión, girkaa, autoridades rituales, goje, kalangu, actuación, sanación como práctica cultural, género, islam, movilidad y memoria colonial. Distingue fotografías bori, representaciones históricas y contexto musical, artesanal y urbano; enlaza archivos históricos de reproducción no verificada sin incrustarlos. No inventa fecha fundacional, calendario universal ni censo, ni prescribe terapias. Actualización acumulativa de E01 (03–10), resumen, alias y semilla. E58: 8/12. Siguiente: Religión dinka (E58.9, dinka).
+
 **Entrega 58.7.** Relitree 1.8.207. E58.7: Religión akan, 11595 palabras de cuerpo, 14 fotografías y reproducciones fotográficas documentales distintas con atribución y licencia, ningún esquema nuevo y 53 referencias numeradas. Comprende cosmología, Nyame, Asase, abosom, kra, sunsum, santuarios, memoria ancestral, nsodie, akua'ba, Taburete de Oro, adinkra, calendarios locales, comercio atlántico, colonización y pluralismo. Distingue las tradiciones asante, fante y vecinas; no inventa fundación ni censo de fieles. Actualización acumulativa de E01 (03–10), resumen, alias y semilla. E58: 7/12. Siguiente: Bori (E58.8, bori).
 
 **Entrega 58.6.** Relitree 1.8.206. E58.6: Odinani (religión igbo), 12121 palabras de cuerpo, 14 fotografías documentales distintas con atribución y licencia, ningún esquema nuevo y 42 referencias numeradas. Comprende Igbo-Ukwu, Nri, Ala, Chukwu, chi, alusi, ikenga, consulta, mbari, mmanwu, títulos, Iri Ji, Arochukwu, cristianización, discriminación osu y diásporas. Se distingue la fecha convencional del atlas de un origen comprobado y no se inventa una cifra de fieles. Actualización acumulativa de E01 (03–10), resumen, alias y semilla. E58: 6/12. Siguiente: Religión akan (E58.7, akan).
@@ -1305,8 +1307,8 @@ Las primeras entregas cubren los movimientos judíos modernos. Los Saduceos se s
 - [x] [Religión tradicional malgache](es/religiones/malgache.md) — 12079 palabras de cuerpo, 13 fotografías documentales y 47 fuentes.
 - [x] [Waaqeffanna](es/religiones/waaqeffanna.md) — 10628 palabras de cuerpo, 12 fotografías documentales y 45 fuentes.
 - [x] [Odinani (religión igbo)](es/religiones/igbo.md) — 12121 palabras de cuerpo, 14 fotografías documentales y 42 fuentes.
-- [x] [Religión akan](es/religiones/akan.md) (`akan`) — 11595 palabras; 14 fotografías; 53 referencias.
-- Bori (`bori`)
+- [x] [Religión akan](es/religiones/akan.md) — 11595 palabras de cuerpo, 14 fotografías documentales y 53 fuentes.
+- [x] [Bori](es/religiones/bori.md) — 10610 palabras de cuerpo, 12 fotografías documentales y 42 fuentes.
 - Religión dinka (`dinka`)
 - Religión serer (`serer`)
 - Vodún de África occidental (`vodun`)

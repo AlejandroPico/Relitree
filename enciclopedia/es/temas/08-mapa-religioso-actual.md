@@ -1,8 +1,12 @@
 ---
 estado: borrador
 fase: E01
-palabras: 15632
+palabras: 15680
 fuentes:
+  - "https://africanlanguagematerials.org/the-language-of-african-music-hausa"
+  - "https://www.africabib.org/rec.php?DB=i&RID=191813486"
+  - "https://www.encyclopedia.com/social-sciences-and-law/anthropology-and-archaeology/people/hausa"
+  - "https://dukeupress.edu/prayer-has-spoiled-everything"
   - "https://www.microdata.statsghana.gov.gh/index.php/catalog/110/variable/V1097"
   - "https://ehrafworldcultures.yale.edu/cultures/FE12/summary"
   - "https://journals.sagepub.com/doi/10.1177/2158244017709322"
@@ -1965,6 +1969,10 @@ El pueblo oromo incluye comunidades musulmanas, cristianas y practicantes de la 
 
 Las poblaciones de habla akan se concentran históricamente en Ghana y Côte d’Ivoire. La ficha de la variable P09 del censo ghanés de 2021 documenta las respuestas de afiliación religiosa, pero no permite convertir frecuencias no ponderadas en una cifra de practicantes akan. Es necesario distinguir el lugar de residencia, la afiliación declarada y el conocimiento de prácticas tradicionales. [840, 841]
 
+## E58.8 · Bori y movilidad saheliana
+
+[[bori|Bori]] está documentado en el norte de Nigeria y el sur de Níger, así como en redes de circulación más amplias. No hay una cifra independiente de adeptos verificable a partir de afiliaciones censales generales, pues pueden existir diferentes formas de participación y coexistencia con la identidad musulmana. [842, 843, 844, 845]
+
 ## Fuentes
 
 - Conrad Hackett y colaboradores. [How the Global Religious Landscape Changed From 2010 to 2020](https://www.pewresearch.org/religion/2025/06/09/how-the-global-religious-landscape-changed-from-2010-to-2020/). Pew Research Center, 2025.
@@ -2908,3 +2916,7 @@ Las poblaciones de habla akan se concentran históricamente en Ghana y Côte d�
 839. [Conflicts Between African Traditional Religion and Christianity in Eastern Nigeria: The Igbo Example](https://journals.sagepub.com/doi/10.1177/2158244017709322).
 840. [eHRAF, Akan: Summary](https://ehrafworldcultures.yale.edu/cultures/FE12/summary).
 841. [Ghana Statistical Service, 2021 census, P09 religious affiliation (ficha de variable)](https://www.microdata.statsghana.gov.gh/index.php/catalog/110/variable/V1097).
+842. [Adeline Masquelier, Prayer Has Spoiled Everything: Possession, Power, and Identity in an Islamic Town of Niger (2001)](https://dukeupress.edu/prayer-has-spoiled-everything).
+843. [Encyclopedia of World Cultures, Hausa](https://www.encyclopedia.com/social-sciences-and-law/anthropology-and-archaeology/people/hausa).
+844. [Susan M. O’Brien, Pilgrimage, Power, and Identity: The Role of the Hajj in the Lives of Nigerian Hausa Bori Adepts (1999)](https://www.africabib.org/rec.php?DB=i&RID=191813486).
+845. [African Language Materials Archive, The Language of African Music: Hausa](https://africanlanguagematerials.org/the-language-of-african-music-hausa).

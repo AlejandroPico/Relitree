@@ -2271,8 +2271,8 @@
  },
  "bori": {
   "nombre": "Bori",
-  "alias": [],
-  "resumen": "Culto hausa de posesión por espíritus, vivo junto al islam."
+  "alias": ["Boorii", "Culto bori", "Posesión bori", "Tradición bori hausa"],
+  "resumen": "Tradiciones de posesión por espíritus en sociedades de habla hausa de Nigeria y Níger, relacionadas con iskoki, iniciación, música y búsqueda de ayuda; coexistencia histórica y debates con el islam. Fecha convencional del atlas, no fundación."
  },
  "dinka": {
   "nombre": "Religión dinka",
