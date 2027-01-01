@@ -1,8 +1,11 @@
 ---
 estado: borrador
 fase: E01
-palabras: 15924
+palabras: 15965
 fuentes:
+  - "https://library.africamuseum.be/cgi-bin/koha/opac-ISBDdetail.pl?biblionumber=350197"
+  - "https://horizon.documentation.ird.fr/exl-doc/pleins_textes/pleins_textes_5/pt5/travaux_d/03147.pdf"
+  - "https://collections.si.edu/search/detail/edanmdm%3Asiris_sil_431811"
   - "https://www.cambridge.org/core/books/abs/sudans-blood-memory/totemic-religion/A1D12E0074F8556009F1BE585E03C3E7"
   - "https://www.cambridge.org/core/books/abs/sudans-blood-memory/priests-politics-and-land/4C67BE0BB0383F100CDE2329EE0E3156"
   - "https://era.ed.ac.uk/server/api/core/bitstreams/2359c6da-3dd5-4397-9fb8-3ef9e586df55/content"
@@ -2361,6 +2364,10 @@ Iskoki: plural de iska aplicado a entidades espirituales en contextos hausa; mag
 
 **Nhialic:** término de alcance divino general en la [[dinka|tradición dinka]], usado también en traducciones cristianas. **Jok (pl. jak):** potestad o manifestación espiritual; las traducciones varían. **Yath:** potencia asociada a un linaje en determinados usos. **Beny bith:** maestro de la lanza, autoridad ritual documentada en ciertos grupos dinka, no cargo central de todo el pueblo. [1047, 1048, 1049, 1050]
 
+## E58.10 · Roog, pangool, saltigue, xooy y ndut
+
+**Roog:** divinidad superior de la [[serer|tradición serer]]. **Pangool:** potencias espirituales, frecuentemente antepasados sacralizados, vinculadas a personas y lugares. **Saltigue:** especialista de adivinación e intercesión. **Xooy:** consulta pública anterior a las lluvias. **Ndut:** institución de iniciación y transmisión educativa, con formas locales. [1051, 1052, 996, 1053]
+
 ## Fuentes
 
 - Relitree. [Guía para agentes y colaboradores](https://github.com/AlejandroPico/Relitree/blob/main/agentes.md).
@@ -3548,3 +3555,6 @@ Iskoki: plural de iska aplicado a entidades espirituales en contextos hausa; mag
 1048. [Marc R. Nikkel, tesis doctoral (1994), cosmología y cristianización](https://era.ed.ac.uk/server/api/core/bitstreams/2359c6da-3dd5-4397-9fb8-3ef9e586df55/content).
 1049. [Stephanie Beswick, Priests, Politics, and Land](https://www.cambridge.org/core/books/abs/sudans-blood-memory/priests-politics-and-land/4C67BE0BB0383F100CDE2329EE0E3156).
 1050. [Stephanie Beswick, Totemic Religion](https://www.cambridge.org/core/books/abs/sudans-blood-memory/totemic-religion/A1D12E0074F8556009F1BE585E03C3E7).
+1051. [Henry Gravrand, Pangool : le génie religieux sereer (1990), Smithsonian Institution](https://collections.si.edu/search/detail/edanmdm%3Asiris_sil_431811).
+1052. [B. Delpech, Fait villageois et société serer, IRD](https://horizon.documentation.ird.fr/exl-doc/pleins_textes/pleins_textes_5/pt5/travaux_d/03147.pdf).
+1053. [Salif Dione, L'appel du ndut ou l'initiation des garçons seereer, AfricaMuseum, ficha bibliográfica](https://library.africamuseum.be/cgi-bin/koha/opac-ISBDdetail.pl?biblionumber=350197).

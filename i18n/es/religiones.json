@@ -1325,8 +1325,8 @@
  },
  "serer": {
   "nombre": "Religión serer",
-  "alias": [],
-  "resumen": "Tradición senegambiana en torno a la divinidad Roog y los pangool, espíritus ancestrales."
+  "alias": ["Sereer","Seereer","Sérère","Roog","Pangool","Xooy"],
+  "resumen": "Tradiciones senegambianas de Roog y los pangool, memoria ancestral y lugares de culto; saltigues, xooy antes de las lluvias, iniciación ndut y convivencia religiosa."
  },
  "serpiente": {
   "nombre": "Culto de la Serpiente Arcoíris",

@@ -1,9 +1,12 @@
 ---
 estado: completo
 fase: E01
-palabras: 7339
+palabras: 7375
 ficha_resumen: {"Objeto": "Historia y usos de la categoría de religión", "Enfoques": "Definiciones sustantivas, funcionales e históricas", "Lectura de datos": "Afiliación, práctica y creencias"}
 fuentes:
+  - "https://horizon.documentation.ird.fr/exl-doc/pleins_textes/pleins_textes_5/pt5/travaux_d/03147.pdf"
+  - "https://mediatheque.ifs.sn/index.php?id=49399&lvl=notice_display"
+  - "https://collections.si.edu/search/detail/edanmdm%3Asiris_sil_431811"
   - "https://www.cambridge.org/core/books/abs/sudans-blood-memory/priests-politics-and-land/4C67BE0BB0383F100CDE2329EE0E3156"
   - "https://era.ed.ac.uk/server/api/core/bitstreams/2359c6da-3dd5-4397-9fb8-3ef9e586df55/content"
   - "https://www.si.edu/object/divinity-and-experience-religion-dinka%3Asiris_sil_18062"
@@ -396,6 +399,10 @@ La [[akan|religión akan]] se estudia como un conjunto de tradiciones regionales
 
 En la [[dinka|religión dinka]], la invocación a Nhialic y las relaciones con potestades de linaje se expresan mediante prácticas familiares, ceremonias, movilidad estacional y autoridades de la lanza. La ausencia de una institución central no implica ausencia de tradición religiosa; tampoco todo vínculo cultural con el ganado constituye una afiliación religiosa. [82, 83, 84]
 
+## E58.10 · Divinidad, antepasados y territorio serer
+
+La [[serer|religión serer]] reconoce a Roog como potencia suprema y diversas mediaciones de los pangool. Los lugares de memoria, especialistas y familias no forman una iglesia uniforme; la identificación cultural serer no define la afiliación individual. [85, 86, 87]
+
 ## Fuentes
 
 1. Kevin Schilbrack. [The Concept of Religion](https://plato.stanford.edu/entries/concept-religion/). Stanford Encyclopedia of Philosophy.
@@ -484,3 +491,6 @@ En la [[dinka|religión dinka]], la invocación a Nhialic y las relaciones con p
 82. [Godfrey Lienhardt, Divinity and Experience: the Religion of the Dinka (1961), ficha bibliográfica](https://www.si.edu/object/divinity-and-experience-religion-dinka%3Asiris_sil_18062).
 83. [Marc R. Nikkel, tesis doctoral (1994), cosmología y cristianización](https://era.ed.ac.uk/server/api/core/bitstreams/2359c6da-3dd5-4397-9fb8-3ef9e586df55/content).
 84. [Stephanie Beswick, Priests, Politics, and Land](https://www.cambridge.org/core/books/abs/sudans-blood-memory/priests-politics-and-land/4C67BE0BB0383F100CDE2329EE0E3156).
+85. [Henry Gravrand, Pangool : le génie religieux sereer (1990), Smithsonian Institution](https://collections.si.edu/search/detail/edanmdm%3Asiris_sil_431811).
+86. [Institut français du Sénégal, La civilisation sereer, catálogo y reseña](https://mediatheque.ifs.sn/index.php?id=49399&lvl=notice_display).
+87. [B. Delpech, Fait villageois et société serer, IRD](https://horizon.documentation.ird.fr/exl-doc/pleins_textes/pleins_textes_5/pt5/travaux_d/03147.pdf).

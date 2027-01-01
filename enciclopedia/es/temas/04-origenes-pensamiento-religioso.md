@@ -1,9 +1,11 @@
 ---
 estado: completo
 fase: E01
-palabras: 8887
+palabras: 8935
 ficha_resumen: {"Objeto": "Evidencias arqueológicas anteriores a los testimonios escritos", "Casos": "África meridional, Asia occidental, meridional, oriental y sudoriental; Europa", "Método": "Contexto, datación e interpretación"}
 fuentes:
+  - "https://www.rdpc.uevora.pt/bitstream/10174/29726/1/Mestrado-Gestao_e_Valorizacao_do_Patrimonio_Historico_e_Cultural_TPTI_Erasmus_Mundus-Khady_Sarr.pdf"
+  - "https://whc.unesco.org/en/list/1359/"
   - "https://web.prm.ox.ac.uk/southernsudan/details/2005.51.435/index.html"
   - "https://southernsudan.prm.ox.ac.uk/details/1967.26.159/"
   - "https://www.si.edu/object/ban-bori-demons-and-demon-dancing-west-and-north-africa-j-n-tremearne%3Asiris_sil_2180"
@@ -617,6 +619,10 @@ La historia de las sociedades hausa y sus antecedentes religiosos no establece u
 
 Los santuarios y postes documentados de los [[dinka|dinka]] ilustran la importancia que puede tener un espacio religioso construido con materiales perecederos. Estas fotografías y sus registros corresponden a épocas históricas concretas: no permiten atribuir a los restos arqueológicos nilóticos de otros periodos una religión dinka ya constituida. [226, 227]
 
+## E58.10 · Túmulos del Saloum y círculos senegambianos
+
+La evidencia material del delta del Saloum y los círculos de Senegambia documenta ocupaciones humanas y enterramientos de larga duración. El culto contemporáneo de [[serer|pangool]] en algunos lugares de memoria no autoriza a atribuirles la misma religión desde su formación; deben diferenciarse arqueología, tradición oral y uso actual. [228, 229, 190]
+
 ## Fuentes
 
 1. Smithsonian Institution, Human Origins Program. [Burial](https://humanorigins.si.edu/evidence/behavior/burial).
@@ -885,3 +891,5 @@ Los santuarios y postes documentados de los [[dinka|dinka]] ilustran la importan
 225. [Smithsonian Institution, The Ban of the Bori, ficha bibliográfica de la edición de 1914](https://www.si.edu/object/ban-bori-demons-and-demon-dancing-west-and-north-africa-j-n-tremearne%3Asiris_sil_2180).
 226. [Pitt Rivers Museum, Dinka rain-shrine 1967.26.159](https://southernsudan.prm.ox.ac.uk/details/1967.26.159/).
 227. [Pitt Rivers Museum, Dinka shrine-post 2005.51.435](https://web.prm.ox.ac.uk/southernsudan/details/2005.51.435/index.html).
+228. [UNESCO, Delta del Saloum, Patrimonio Mundial](https://whc.unesco.org/en/list/1359/).
+229. [Khady Sarr, trabajo de máster sobre el patrimonio histórico y cultural de las islas del Saloum](https://www.rdpc.uevora.pt/bitstream/10174/29726/1/Mestrado-Gestao_e_Valorizacao_do_Patrimonio_Historico_e_Cultural_TPTI_Erasmus_Mundus-Khady_Sarr.pdf).

@@ -1,8 +1,10 @@
 ---
 estado: borrador
 fase: E01
-palabras: 15336
+palabras: 15371
 fuentes:
+  - "https://www.vie-publique.sn/docs/387ede62-52ca-4288-9acc-1ba1334d87c8/situation-economique-et-sociale-fatick-2019-ansd.pdf"
+  - "https://ich.unesco.org/en/Decisions/8.COM/8.25"
   - "https://riftvalley.net/publication/what-happened-wunlit-oral-history-1999-wunlit-peace-conference/"
   - "https://southernsudan.prm.ox.ac.uk/details/1967.26.215/index.html"
   - "https://southernsudan.prm.ox.ac.uk/details/2005.51.187/index.html"
@@ -1932,6 +1934,10 @@ La descripción de girkaa en la región de Maradi identifica una iniciación de 
 
 En la [[dinka|religión dinka]], las estaciones de crecida y sequía influyen sobre el pastoreo, el trabajo y las reuniones. Las ceremonias familiares y los actos de reconciliación pueden celebrarse en momentos particulares, como Wunlit en 1999. No existe evidencia de un calendario de fiestas uniforme para todas las comunidades. [772, 773, 774, 775]
 
+## E58.10 · Xooy antes de la estación lluviosa
+
+El [[serer|xooy]] es una reunión de saltigues celebrada antes de la estación lluviosa, reconocida por UNESCO en 2013. Las fechas concretas dependen de la localidad y edición; no se presenta un día gregoriano fijo universal. [736, 776, 777]
+
 ## Fuentes
 
 - U.S. Naval Observatory. [Introduction to Calendars](https://aa.usno.navy.mil/faq/calendars).
@@ -2814,3 +2820,5 @@ En la [[dinka|religión dinka]], las estaciones de crecida y sequía influyen so
 773. [Pitt Rivers Museum, Rek Dinka cattle camp, 2005.51.187](https://southernsudan.prm.ox.ac.uk/details/2005.51.187/index.html).
 774. [Pitt Rivers Museum, Dinka dry-season camp 1967.26.215](https://southernsudan.prm.ox.ac.uk/details/1967.26.215/index.html).
 775. [Rift Valley Institute, What Happened at Wunlit? An oral history of the 1999 Wunlit Peace Conference](https://riftvalley.net/publication/what-happened-wunlit-oral-history-1999-wunlit-peace-conference/).
+776. [UNESCO, decisión 8.COM 8.25, inscripción del Xooy](https://ich.unesco.org/en/Decisions/8.COM/8.25).
+777. [ANSD, Situation économique et sociale de la région de Fatick 2019, patrimonio cultural inmaterial](https://www.vie-publique.sn/docs/387ede62-52ca-4288-9acc-1ba1334d87c8/situation-economique-et-sociale-fatick-2019-ansd.pdf).

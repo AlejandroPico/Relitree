@@ -1,8 +1,11 @@
 ---
 estado: borrador
 fase: E01
-palabras: 16049
+palabras: 16087
 fuentes:
+  - "https://www.editionsmkf.com/presse/telechargement/MagazineLH-DKR-V2.pdf"
+  - "https://horizon.documentation.ird.fr/exl-doc/pleins_textes/pleins_textes_5/pt5/travaux_d/03147.pdf"
+  - "https://www.rdpc.uevora.pt/bitstream/10174/29726/1/Mestrado-Gestao_e_Valorizacao_do_Patrimonio_Historico_e_Cultural_TPTI_Erasmus_Mundus-Khady_Sarr.pdf"
   - "https://web.prm.ox.ac.uk/southernsudan/details/1967.26.218/index.html"
   - "https://web.prm.ox.ac.uk/southernsudan/details/1998.203.4.3/index.html"
   - "https://web.prm.ox.ac.uk/southernsudan/details/2005.51.435/index.html"
@@ -2038,6 +2041,10 @@ La metáfora ecuestre del espíritu que monta a un adepto se documenta en Bori. 
 
 Entre las comunidades [[dinka|dinka]] se documentan lanzas asociadas a autoridades y santuarios con postes ceremoniales. El beny bith designa una posición de autoridad en determinadas comunidades, no la adoración de un arma. Los colores y nombres de los bovinos tienen significados sociales y poéticos que aquí no se convierten en un símbolo religioso universal. [876, 877, 878, 879]
 
+## E58.10 · Pangool, lugares y máscaras serer
+
+En la [[serer|religión serer]], ciertos lugares, árboles y objetos pueden representar relaciones con pangool. No todo baobab, máscara o utensilio serer posee el mismo significado; el uso debe atribuirse según la ficha de procedencia y la práctica concreta. [880, 881, 882]
+
 ## Fuentes
 
 - The Metropolitan Museum of Art. [The Art of South and Southeast Asia: A Resource for Educators](https://resources.metmuseum.org/resources/metpublications/pdf/The_Art_of_South_and_Southeast_Asia_A_Resource_for_Educators.pdf). Apartados de iconografía budista.
@@ -3041,3 +3048,6 @@ Entre las comunidades [[dinka|dinka]] se documentan lanzas asociadas a autoridad
 877. [Pitt Rivers Museum, Dinka shrine-post 2005.51.435](https://web.prm.ox.ac.uk/southernsudan/details/2005.51.435/index.html).
 878. [Pitt Rivers Museum, Dinka spear and sheath, 1998.203.4.3](https://web.prm.ox.ac.uk/southernsudan/details/1998.203.4.3/index.html).
 879. [Pitt Rivers Museum, Dinka majok ox 1967.26.218](https://web.prm.ox.ac.uk/southernsudan/details/1967.26.218/index.html).
+880. [Khady Sarr, trabajo de máster sobre el patrimonio histórico y cultural de las islas del Saloum](https://www.rdpc.uevora.pt/bitstream/10174/29726/1/Mestrado-Gestao_e_Valorizacao_do_Patrimonio_Historico_e_Cultural_TPTI_Erasmus_Mundus-Khady_Sarr.pdf).
+881. [B. Delpech, Fait villageois et société serer, IRD](https://horizon.documentation.ird.fr/exl-doc/pleins_textes/pleins_textes_5/pt5/travaux_d/03147.pdf).
+882. [Catálogo de exposición de patrimonio senegalés, sección Ndut y colecciones IFAN](https://www.editionsmkf.com/presse/telechargement/MagazineLH-DKR-V2.pdf).

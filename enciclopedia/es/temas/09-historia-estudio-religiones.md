@@ -1,8 +1,13 @@
 ---
 estado: borrador
 fase: E01
-palabras: 16324
+palabras: 16364
 fuentes:
+  - "https://www.cambridge.org/core/journals/journal-of-african-history/article/abs/no-kings-no-lords-no-slaves-ethnicity-and-religion-among-the-sereersafen-of-western-bawol-17001914/94F6A342ECA4CD228B80B83844DBA96B"
+  - "https://library.africamuseum.be/cgi-bin/koha/opac-ISBDdetail.pl?biblionumber=350197"
+  - "https://ucp-press-web10.uchicago.edu/ucp/books/book/chicago/R/bo28179001.html"
+  - "https://collections.si.edu/search/detail/edanmdm%3Asiris_sil_431811"
+  - "https://catalogue.bnf.fr/ark%3A/12148/cb34726330r"
   - "https://www.baylorpress.com/9781481308229/christianity-and-catastrophe-in-south-sudan/"
   - "https://www.cambridge.org/core/books/abs/sudans-blood-memory/grain-cattle-and-economic-power/84796FBE1A7D2F865B89CAEA0060FA45"
   - "https://www.journals.uchicago.edu/doi/full/10.14318/hau7.2.031"
@@ -2267,6 +2272,10 @@ Tremearne documentó prácticas y representaciones con las categorías de comien
 
 La monografía de Lienhardt (1961) sobre la [[dinka|religión dinka]] analiza las relaciones entre divinidad y experiencia, Nikkel (1994) examina cosmología y encuentros con el cristianismo, y Zink estudia cambios religiosos entre refugiados. La historia de Beswick utiliza relatos y relaciones políticas y económicas. Cada investigación responde a periodos y métodos diferentes. [1095, 1096, 1097, 1098, 1099]
 
+## E58.10 · De Gravrand a la antropología histórica de Siin
+
+Gravrand publicó Cosaan (1983) y Pangool (1990); Dione estudió el ndut en 1979. Para la historia de la [[serer|religión serer]], Searing analiza a los Safèn y Richard estudia paisajes rurales de Siin; son investigaciones con escalas, evidencias y problemas distintos. [1100, 1101, 1102, 1103, 1104]
+
 ## Fuentes
 
 - Talal Asad. [Genealogies of Religion](https://www.press.jhu.edu/books/title/1644/genealogies-religion). Johns Hopkins University Press, 1993.
@@ -3508,3 +3517,8 @@ La monografía de Lienhardt (1961) sobre la [[dinka|religión dinka]] analiza la
 1097. [Godfrey Lienhardt as a skeptic; or, Anthropology as conceptual puzzle-solving](https://www.journals.uchicago.edu/doi/full/10.14318/hau7.2.031).
 1098. [Stephanie Beswick, Grain, Cattle, and Economic Power, Sudan's Blood Memory](https://www.cambridge.org/core/books/abs/sudans-blood-memory/grain-cattle-and-economic-power/84796FBE1A7D2F865B89CAEA0060FA45).
 1099. [Jesse A. Zink, Christianity and Catastrophe in South Sudan](https://www.baylorpress.com/9781481308229/christianity-and-catastrophe-in-south-sudan/).
+1100. [Henry Gravrand, La civilisation sereer. 1, Cosaan : les origines (1983), BnF](https://catalogue.bnf.fr/ark%3A/12148/cb34726330r).
+1101. [Henry Gravrand, Pangool : le génie religieux sereer (1990), Smithsonian Institution](https://collections.si.edu/search/detail/edanmdm%3Asiris_sil_431811).
+1102. [François Richard, Reluctant Landscapes: Historical Anthropologies of Political Experience in Siin, Senegal, University of Chicago Press](https://ucp-press-web10.uchicago.edu/ucp/books/book/chicago/R/bo28179001.html).
+1103. [Salif Dione, L'appel du ndut ou l'initiation des garçons seereer, AfricaMuseum, ficha bibliográfica](https://library.africamuseum.be/cgi-bin/koha/opac-ISBDdetail.pl?biblionumber=350197).
+1104. [James F. Searing, ‘No Kings, No Lords, No Slaves’: Ethnicity and Religion among the Sereer-Safèn of Western Bawol, 1700–1914 (2003)](https://www.cambridge.org/core/journals/journal-of-african-history/article/abs/no-kings-no-lords-no-slaves-ethnicity-and-religion-among-the-sereersafen-of-western-bawol-17001914/94F6A342ECA4CD228B80B83844DBA96B).

@@ -1,8 +1,11 @@
 ---
 estado: borrador
 fase: E01
-palabras: 16685
+palabras: 16730
 fuentes:
+  - "https://mediatheque.ifs.sn/index.php?id=1529&lvl=notice_display"
+  - "https://library.africamuseum.be/cgi-bin/koha/opac-ISBDdetail.pl?biblionumber=350197"
+  - "https://ich.unesco.org/es/RL/xooy-ritual-adivinatorio-del-pueblo-serer-de-senegal-00878"
   - "https://folkways.si.edu/music-of-the-sudan-the-role-of-song-and-dance-in-dinka-society-album-two-womens-dance-songs/islamica-world/album/smithsonian"
   - "https://www.research.ed.ac.uk/en/datasets/a-collection-of-dinka-songs/"
   - "https://era.ed.ac.uk/server/api/core/bitstreams/2359c6da-3dd5-4397-9fb8-3ef9e586df55/content"
@@ -2123,6 +2126,10 @@ Los estudios de [[bori|Bori]] muestran cómo la palabra cantada, los epítetos y
 
 La [[dinka|tradición dinka]] conserva relatos, nombres de ganado, genealogías, invocaciones y poemas transmitidos por prácticas orales, sin un canon común. Las grabaciones y estudios lingüísticos permiten documentar las particularidades de la voz y la interpretación; las traducciones cristianas de Nhialic no equivalen a un canon de la religión tradicional. [933, 934, 935, 936]
 
+## E58.10 · Transmisión serer, palabra y educación iniciática
+
+Los estudios de Salif Dione sobre el ndut y los testimonios de la ceremonia xooy documentan prácticas orales, proverbios y canto de los [[serer|serer]], sin canon único. Una traducción escrita no conserva por sí misma todas las referencias ni la autoridad situada de la voz. [937, 938, 939]
+
 ## Fuentes
 
 - UNESCO. [Tradition of Vedic chanting](https://ich.unesco.org/en/RL/vedic-chanting-00062).
@@ -3186,3 +3193,6 @@ La [[dinka|tradición dinka]] conserva relatos, nombres de ganado, genealogías,
 934. [Marc R. Nikkel, tesis doctoral (1994), cosmología y cristianización](https://era.ed.ac.uk/server/api/core/bitstreams/2359c6da-3dd5-4397-9fb8-3ef9e586df55/content).
 935. [University of Edinburgh, A Collection of Dinka Songs](https://www.research.ed.ac.uk/en/datasets/a-collection-of-dinka-songs/).
 936. [Smithsonian Folkways, Music of the Sudan: The Role of Song and Dance in Dinka Society, Vol. 2](https://folkways.si.edu/music-of-the-sudan-the-role-of-song-and-dance-in-dinka-society-album-two-womens-dance-songs/islamica-world/album/smithsonian).
+937. [UNESCO, Xooy: ritual adivinatorio del pueblo serer de Senegal (2013); descripción y documentación audiovisual](https://ich.unesco.org/es/RL/xooy-ritual-adivinatorio-del-pueblo-serer-de-senegal-00878).
+938. [Salif Dione, L'appel du ndut ou l'initiation des garçons seereer, AfricaMuseum, ficha bibliográfica](https://library.africamuseum.be/cgi-bin/koha/opac-ISBDdetail.pl?biblionumber=350197).
+939. [Institut français du Sénégal, L'appel du ndut, catálogo](https://mediatheque.ifs.sn/index.php?id=1529&lvl=notice_display).
