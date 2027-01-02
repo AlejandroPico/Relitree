@@ -564,7 +564,7 @@ El significado histórico de estos lugares se comprende mejor mediante estudios 
 
 1. [Olalde et al., The Beaker phenomenon and the genomic transformation of northwest Europe (Nature)](https://www.nature.com/articles/nature25778).
 2. [Lipson et al., Parallel palaeogenomic transects reveal complex genetic history of early European farmers (Nature)](https://www.nature.com/articles/nature24476).
-3. [Sánchez-Quinto et al., Megalithic tombs in western and northern Neolithic Europe were linked to a kindred society (Nature Ecology & Evolution)](https://www.nature.com/articles/s41559-019-0871-9).
+3. [Brace et al., Ancient genomes indicate population replacement in Early Neolithic Britain (Nature Ecology & Evolution, 2019)](https://www.nature.com/articles/s41559-019-0871-9).
 4. [UNESCO, Megaliths of Carnac and of the shores of Morbihan](https://whc.unesco.org/en/list/1725/).
 5. [Natural and artificial colours: the megalithic monuments of Brittany (Antiquity)](https://www.cambridge.org/core/journals/antiquity/article/abs/natural-and-artificial-colours-the-megalithic-monuments-of-brittany/F26C6CF662F2F2E9B2F2941ADEF24383).
 6. [UNESCO, Brú na Bóinne – Archaeological Ensemble of the Bend of the Boyne](https://whc.unesco.org/en/list/659/).
