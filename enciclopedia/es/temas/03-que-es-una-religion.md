@@ -1,7 +1,7 @@
 ---
 estado: completo
 fase: E01
-palabras: 8002
+palabras: 8137
 ficha_resumen: {"Objeto": "Historia y usos de la categoría de religión", "Enfoques": "Definiciones sustantivas, funcionales e históricas", "Lectura de datos": "Afiliación, práctica y creencias"}
 fuentes:
   - "https://www.metmuseum.org/essays/greek-gods-and-religious-practices"
@@ -126,6 +126,10 @@ fuentes:
   - "https://www.cambridge.org/core/books/abs/handbook-of-religions-in-ancient-europe/slavic-religion/A338CEFA62CFED01A38DD023230A69E5"
   - "https://academic.oup.com/book/36185"
   - "https://www.cambridge.org/core/books/esotericism-and-theacademy/4532A70CA2235EED1DD9FD7F5BCAC100"
+  - "https://whc.unesco.org/en/list/1426"
+  - "https://whc.unesco.org/en/list/659/"
+  - "https://academic.oup.com/book/10022"
+  - "https://whc.unesco.org/en/list/132"
 ---
 
 # Qué es una religión: definiciones y debates
@@ -478,6 +482,11 @@ Los estudios [[griega/fundamentos/dioses-olimpicos|Dioses olímpicos]], [[griega
 
 Los estudios [[celta/fundamentos/dioses-celtas|Dioses celtas]] y [[eslava/fundamentos/mitologia-eslava-baltica|Mitología eslava y báltica]] muestran los límites de definir una religión por un panteón cerrado. Las dedicaciones provinciales, los centros de culto y las canciones admiten distintas formas de autoridad y de vínculo con lo sagrado. [[griega/fundamentos/filosofia-griega-religion|Filosofía griega y religión]] permite distinguir crítica de los relatos míticos, participación ritual y elaboración de principios metafísicos: ninguna de esas actividades expresa necesariamente las otras dos. En [[hermetismo/fundamentos/esoterismo-occidental|Esoterismo occidental: historia]], la clasificación es todavía más compleja. Incluye asociaciones iniciáticas, tradiciones filosóficas y nuevas religiones sin constituir una institución única. La existencia de información reservada no permite por sí sola clasificar como esotérica cualquier religión. Para comparar estos casos, conviene identificar instituciones, prácticas, autodenominaciones y vocabularios de la documentación, y diferenciar una categoría historiográfica de la identidad reivindicada por una comunidad. [119, 120, 121, 122]
 
+
+### Religiones prehistóricas, tradiciones arqueológicas y lenguas reconstruidas
+
+En el [[eur-paleo|Paleolítico superior europeo]] podemos documentar imágenes, tratamientos funerarios y otros actos simbólicos, pero carecemos de una autodenominación religiosa y de instituciones descritas por sus participantes. En el [[eur-neo|Neolítico megalítico europeo]], las tumbas, recintos y lugares de reunión hacen visible la inversión colectiva en la memoria y el territorio. Los [[malta-templos|templos malteses]] muestran arquitecturas diferenciadas, esculturas y contextos funerarios; «templo» resume una interpretación arqueológica, no una identidad confesional recuperada. La [[pie|religión protoindoeuropea]] plantea otra cuestión: las correspondencias lingüísticas permiten formular hipótesis acerca de nombres y motivos heredados, pero no identificar la religión de cada persona incluida en un horizonte arqueológico. Estos ejemplos obligan a especificar qué clase de fuente sustenta la categoría utilizada. Una tradición material, una familia de lenguas y un sistema de creencias documentado mediante textos no constituyen objetos equivalentes de estudio. [123, 124, 125, 126]
+
 ## Fuentes
 
 1. Kevin Schilbrack. [The Concept of Religion](https://plato.stanford.edu/entries/concept-religion/). Stanford Encyclopedia of Philosophy.
@@ -606,3 +615,7 @@ Los estudios [[celta/fundamentos/dioses-celtas|Dioses celtas]] y [[eslava/fundam
 120. [Handbook of Religions in Ancient Europe, Slavic Religion (Cambridge University Press)](https://www.cambridge.org/core/books/abs/handbook-of-religions-in-ancient-europe/slavic-religion/A338CEFA62CFED01A38DD023230A69E5).
 121. [Oxford University Press, Greek Popular Religion in Greek Philosophy](https://academic.oup.com/book/36185).
 122. [Wouter J. Hanegraaff, Esotericism and the Academy: Rejected Knowledge in Western Culture](https://www.cambridge.org/core/books/esotericism-and-theacademy/4532A70CA2235EED1DD9FD7F5BCAC100).
+123. [UNESCO, Decorated Cave of Pont d’Arc, known as Grotte Chauvet-Pont d’Arc](https://whc.unesco.org/en/list/1426).
+124. [UNESCO, Brú na Bóinne – Archaeological Ensemble of the Bend of the Boyne](https://whc.unesco.org/en/list/659/).
+125. [M. L. West, Indo-European Poetry and Myth (Oxford University Press)](https://academic.oup.com/book/10022).
+126. [UNESCO, Megalithic Temples of Malta](https://whc.unesco.org/en/list/132).

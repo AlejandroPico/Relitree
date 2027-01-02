@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 16632
+palabras: 16763
 fuentes:
   - "https://www.cambridge.org/core/books/abs/religions-of-the-ancient-greeks/gods-myths-and-festivals/376FA57DB72B4A4D03D45ECF77E15D7A"
   - "https://www.theoi.com/Text/HesiodTheogony.html"
@@ -1062,6 +1062,10 @@ fuentes:
   - "https://www.unesco.org/en/memory-world/dainu-skapis-cabinet-folksongs"
   - "https://plato.stanford.edu/entries/iamblichus/"
   - "https://www.cambridge.org/core/books/magic-science-and-religion-in-early-modern-europe/hermeticism-the-cabala-and-the-search-for-ancient-wisdom/A34EAAD6820340AD3F27F1297127F506"
+  - "https://whc.unesco.org/en/list/1527"
+  - "https://pmc.ncbi.nlm.nih.gov/articles/PMC6397522/"
+  - "https://lrc.la.utexas.edu/lex"
+  - "https://whc.unesco.org/en/list/130"
 ---
 
 # Glosario general
@@ -1155,6 +1159,11 @@ Pegon designa una adaptación de la escritura de base árabe, empleada entre otr
 ## Vocabulario de Sthanakvasi, Terapanth y Ajivika
 
 **Sthānaka:** sala de reunión y estancia de renunciantes; en [[sthanakvasi|Sthanakvasi]], se contrapone al templo de culto icónico. **Śramaṇa-saṅgha:** unión parcial de órdenes sthanakvasis formada en 1952. **Maryādā:** norma de conducta; en [[terapanth|Terapanth]], delimita la disciplina colectiva. **Samaṇa / samaṇī:** en este contexto moderno, categoría específica de renunciantes con autorizaciones de viaje distintas de la renuncia plena; no equivale automáticamente al uso antiguo general de śramaṇa. **Aṇuvrat:** voto menor; además, movimiento ético abierto impulsado por Tulsi en 1949. **Prekṣā dhyāna:** programa meditativo sistematizado en el siglo XX. **Niyati:** necesidad o destino, central en el pensamiento atribuido a [[ajivika|Ajivika]]; no se confunde sin más con el determinismo causal moderno. [630, 631, 632, 633, 634, 635]
+
+
+### Arqueología ritual y reconstrucción comparativa
+
+**Arte parietal:** imágenes producidas sobre superficies rocosas, como las del [[eur-paleo|Paleolítico superior europeo]]. **Arte mobiliar:** imágenes realizadas en objetos transportables. **Megalito:** gran bloque de piedra presente en construcciones del [[eur-neo|Neolítico europeo]], cuya función se establece mediante el contexto. **Ortostato:** losa vertical; **hipogeo:** estructura excavada bajo tierra, ejemplificada por Ħal Saflieni en la tradición de los [[malta-templos|templos megalíticos de Malta]]. **Ábside:** espacio arquitectónico curvo. **Arqueoastronomía:** estudio de las relaciones históricas entre observaciones del cielo y prácticas humanas. **Cognado:** forma relacionada con otra por descendencia lingüística común. **Reconstrucción protoindoeuropea:** formulación mediante comparación de lenguas emparentadas; en la [[pie|religión protoindoeuropea]], los asteriscos indican formas lingüísticas no atestiguadas directamente. **Analogía:** semejanza que orienta hipótesis, pero no demuestra descendencia. **Horizonte arqueológico:** agrupación de materiales y prácticas en coordenadas espaciotemporales, no una identificación étnica o religiosa automática. [1112, 1113, 1114, 1115]
 
 ## Fuentes y población
 
@@ -3716,3 +3725,7 @@ En el [[zar|zar]], zār denomina entidades y formas de relación ritual; borē/b
 1109. [UNESCO, Dainu skapis – Cabinet of Folksongs, Memoria del Mundo](https://www.unesco.org/en/memory-world/dainu-skapis-cabinet-folksongs).
 1110. [Stanford Encyclopedia of Philosophy, Iamblichus](https://plato.stanford.edu/entries/iamblichus/).
 1111. [Magic, Science and Religion in Early Modern Europe, Hermeticism, the Cabala and the Search for Ancient Wisdom (Cambridge University Press)](https://www.cambridge.org/core/books/magic-science-and-religion-in-early-modern-europe/hermeticism-the-cabala-and-the-search-for-ancient-wisdom/A34EAAD6820340AD3F27F1297127F506).
+1112. [UNESCO, Caves and Ice Age Art in the Swabian Jura](https://whc.unesco.org/en/list/1527).
+1113. [Bettina Schulz Paulsson, Radiocarbon dates and Bayesian modeling support maritime diffusion model for megaliths in Europe (PNAS, 2019)](https://pmc.ncbi.nlm.nih.gov/articles/PMC6397522/).
+1114. [Linguistics Research Center, University of Texas at Austin, Indo-European Lexicon](https://lrc.la.utexas.edu/lex).
+1115. [UNESCO, Ħal Saflieni Hypogeum](https://whc.unesco.org/en/list/130).

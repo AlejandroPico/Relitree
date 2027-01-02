@@ -529,12 +529,12 @@
  "eur-neo": {
   "nombre": "Megalitismo y Neolítico europeo",
   "alias": [],
-  "resumen": "Agricultores llegados de Anatolia que levantaron dólmenes, alineamientos y recintos como Stonehenge, orientados al sol y dedicados a los antepasados."
+  "resumen": "Tradiciones regionales de las comunidades neolíticas europeas: dólmenes, alineamientos, recintos y enterramientos colectivos. Sus asociaciones ancestrales y celestes se evalúan caso por caso."
  },
  "eur-paleo": {
   "nombre": "Arte y rito del Paleolítico superior europeo",
   "alias": [],
-  "resumen": "Santuarios pintados en cuevas, figuras femeninas y el hombre-león: un universo simbólico de cazadores de la Edad de Hielo."
+  "resumen": "Arte parietal y mobiliar, ornamentos y enterramientos de cazadores-recolectores de Europa durante la Edad de Hielo. Sus significados rituales se investigan sin textos ni panteón documentado."
  },
  "falun": {
   "nombre": "Falun Gong",
@@ -855,7 +855,7 @@
  "malta-templos": {
   "nombre": "Templos megalíticos de Malta",
   "alias": [],
-  "resumen": "Santuarios de piedra como Ġgantija y Ħaġar Qim, con estatuas corpulentas y un hipogeo excavado en la roca."
+  "resumen": "Tradición monumental prehistórica de Malta y Gozo: Ġgantija, Ħaġar Qim, Mnajdra, otros templos, esculturas y el Hipogeo de Ħal Saflieni. Sus divinidades y ceremonias exactas son desconocidas."
  },
  "mandeismo": {
   "nombre": "Mandeísmo",
@@ -1168,7 +1168,7 @@
  "pie": {
   "nombre": "Religión protoindoeuropea",
   "alias": [],
-  "resumen": "Religión reconstruida de los pastores de la estepa póntica: un padre cielo, gemelos divinos y el sacrificio del caballo."
+  "resumen": "Reconstrucción lingüística y mitológica del posible legado religioso ancestral indoeuropeo: cielo luminoso, amanecer y motivos comparados. No equivale a una religión directamente documentada de la estepa."
  },
  "pitagorismo": {
   "nombre": "Pitagorismo",

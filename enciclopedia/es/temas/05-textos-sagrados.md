@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 17361
+palabras: 17503
 fuentes:
   - "https://www.theoi.com/Text/HesiodTheogony.html"
   - "https://www.theoi.com/Text/HomericHymns1.html"
@@ -927,6 +927,9 @@ fuentes:
   - "https://www.unesco.org/en/memory-world/dainu-skapis-cabinet-folksongs"
   - "https://www.unesco.org/en/memory-world/derveni-papyrus-oldest-book-europe?hub=1081"
   - "https://www.cambridge.org/core/books/magic-science-and-religion-in-early-modern-europe/hermeticism-the-cabala-and-the-search-for-ancient-wisdom/A34EAAD6820340AD3F27F1297127F506"
+  - "https://archeologie.culture.gouv.fr/lascaux/en/dating-figures-lascaux"
+  - "https://www.cambridge.org/core/journals/antiquity/article/abs/natural-and-artificial-colours-the-megalithic-monuments-of-brittany/F26C6CF662F2F2E9B2F2941ADEF24383"
+  - "https://whc.unesco.org/en/list/130"
 ---
 
 # Textos sagrados del mundo comparados
@@ -1270,6 +1273,11 @@ El artículo de *Astounding Science Fiction* y el libro *Dianetics* tuvieron pú
 ## Canon no icónico shvetambara y escrituras ajivikas perdidas
 
 [[sthanakvasi|Sthanakvasi]] y [[terapanth|Terapanth]] reconocen treinta y dos obras del canon shvetambara: once Aṅgas, doce Upāṅgas, cuatro Chedasūtras, cuatro Mūlasūtras y Nandīsūtra. Distinguen canon y comentarios, incluidas ediciones modernas en lenguas vernáculas. Las colecciones de 45 títulos de otras líneas no constituyen su inventario. En [[ajivika|Ajivika]] no subsiste un corpus canónico propio: DN 2, la Bhagavatī jainista y textos tamiles transmiten atribuciones externas; las dedicatorias mauryas son fuentes epigráficas, no escrituras doctrinales. [589, 590, 587, 591, 592]
+
+
+### Prácticas sin escritura y reconstrucción por lenguas históricas
+
+Las pinturas y esculturas del [[eur-paleo|Paleolítico superior europeo]] no forman un sistema de escritura descifrado ni constituyen un canon de relatos conservados. Las inscripciones o signos de ocupaciones posteriores de una cueva deben distinguirse de sus imágenes paleolíticas. En el [[eur-neo|Neolítico megalítico europeo]], los motivos grabados de monumentos funerarios son testimonios visuales, no una transcripción de plegarias. De manera semejante, las figuras y placas decoradas de los [[malta-templos|templos megalíticos de Malta]] no ofrecen un catálogo de divinidades identificadas por escrito. Para la [[pie|religión protoindoeuropea]] se utilizan textos en lenguas descendientes, como el Rigveda y el Avesta, controlando la distancia entre su transmisión histórica y la comunidad lingüística reconstruida. Un manuscrito medieval de un texto antiguo no equivale a una inscripción prehistórica. Estas diferencias explican por qué las fuentes visuales, las tradiciones orales hipotéticas y los textos religiosos históricos deben catalogarse por separado. [977, 978, 979, 529, 980]
 
 ## Fuentes de la religión romana
 
@@ -3312,3 +3320,7 @@ En [[celta/fundamentos/dioses-celtas|la mitología celta]], el Libro de Leinster
 974. [UNESCO, Dainu skapis – Cabinet of Folksongs, Memoria del Mundo](https://www.unesco.org/en/memory-world/dainu-skapis-cabinet-folksongs).
 975. [UNESCO, The Derveni Papyrus: The Oldest Book of Europe](https://www.unesco.org/en/memory-world/derveni-papyrus-oldest-book-europe?hub=1081).
 976. [Magic, Science and Religion in Early Modern Europe, Hermeticism, the Cabala and the Search for Ancient Wisdom (Cambridge University Press)](https://www.cambridge.org/core/books/magic-science-and-religion-in-early-modern-europe/hermeticism-the-cabala-and-the-search-for-ancient-wisdom/A34EAAD6820340AD3F27F1297127F506).
+977. [Ministère de la Culture, Lascaux: Dating the figures of Lascaux](https://archeologie.culture.gouv.fr/lascaux/en/dating-figures-lascaux).
+978. [Natural and artificial colours: the megalithic monuments of Brittany (Antiquity)](https://www.cambridge.org/core/journals/antiquity/article/abs/natural-and-artificial-colours-the-megalithic-monuments-of-brittany/F26C6CF662F2F2E9B2F2941ADEF24383).
+979. [UNESCO Memory of the World, Rigveda](https://www.unesco.org/en/memory-world/rigveda).
+980. [UNESCO, Ħal Saflieni Hypogeum](https://whc.unesco.org/en/list/130).

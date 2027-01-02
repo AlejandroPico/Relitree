@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 15974
+palabras: 16872
 fuentes:
   - "https://www.cambridge.org/core/books/abs/religions-of-the-ancient-greeks/gods-myths-and-festivals/376FA57DB72B4A4D03D45ECF77E15D7A"
   - "https://ftp.theoi.com/Text/OvidFasti1.html"
@@ -677,6 +677,9 @@ fuentes:
   - "https://exhibitions.kelsey.lsa.umich.edu/graffiti-el-kurru/musawwarat.php"
   - "https://www.museosdetenerife.org/muna-museo-de-naturaleza-y-arqueologia/piezas-estelares-%C2%93arqueologia-rupestre-y-etnoastronomia-en-tenerife-tematica-e-interpretacion%C2%94-por-jose-juan-jimenez-gonzalez/"
   - "https://whc.unesco.org/es/list/1578"
+  - "https://heritageireland.ie/visit/newgrange-winter-solstice/"
+  - "https://heritagemalta.mt/app/uploads/2023/06/HQMnajdra-leaflet.pdf"
+  - "https://academic.oup.com/book/10022"
 ---Ritual-Alliences-of-the-Putian-Plains-.pdf#page=175"
   - "https://crlhd.xmu.edu.cn/virtual_attach_file.vsb?afc=bnNlEbnNQ7M8UsLe7n7MmNDUz74MRTyVozLDo7WknRrkUmN0gihFp2hmCIa0UYyDLYyiU1h7MR7PLmUPoll8M4vYM7CbM7CPLNWknzU4U4MFUzf7ozGYU4AFU4N8Lm7bgjfNQmOeoRl8LzvioICxLDUDLY88CIligIVtMD7xQIU8LD7DoInNQmCDgjfNQmOeCsWOq2U0qIbtpYyPLRLig4UPMz-Jqdhnx&e=.pdf&nid=4152&oid=2097398489&tid=1035#page=261"
   - "https://www.seicho-no-ie.org/eng/about/"
@@ -2018,6 +2021,11 @@ Las Panateneas, las Dionisias, las fiestas de Eleusis y las competiciones de Oli
 
 El calendario de Coligny, comentado en [[celta/fundamentos/dioses-celtas|Dioses celtas]], aporta una prueba material del cómputo temporal galo, no una rueda anual de ocho celebraciones universales. Samhain, Beltane y otras fechas insulares requieren estudiar su documentación medieval y moderna. En [[eslava/fundamentos/mitologia-eslava-baltica|Mitología eslava y báltica]], las fiestas de verano como Jāņi, Joninės y las celebraciones relacionadas con Kupala combinan tradiciones locales, calendarios cristianos y reelaboraciones culturales. [[griega/fundamentos/filosofia-griega-religion|Filosofía griega y religión]] recuerda que el calendario cívico de la polis y la teología de un filósofo pertenecen a planos distintos. En [[hermetismo/fundamentos/esoterismo-occidental|el esoterismo occidental]], los calendarios astrológicos y las festividades de sociedades modernas deben situarse dentro de las tradiciones concretas que los utilizaron. La semejanza de fechas solares no demuestra que diferentes comunidades celebrasen la misma fiesta con idéntico ritual o significado. [814, 815, 816, 817]
 
+
+### Ciclos celestes en contextos sin calendario escrito
+
+El calendario del [[eur-paleo|Paleolítico superior europeo]] es desconocido; los desplazamientos, el conocimiento de animales y los cambios estacionales permiten plantear preguntas acerca de la organización del tiempo sin recuperar fechas de festividades concretas. En el [[eur-neo|megalitismo europeo]] existen orientaciones comprobables, entre ellas la iluminación de Newgrange en torno al solsticio de invierno. En los [[malta-templos|templos de Malta]], el edificio meridional de Mnajdra ofrece fenómenos de luz relacionados con equinoccios y solsticios. La observación geométrica es distinta de atribuir una ceremonia, entidad solar o calendario exacto. Los vocabularios comparados de las ramas de la [[pie|religión protoindoeuropea]] aportan datos sobre el sol, la luna y el mes, no un calendario ancestral con fiestas fechadas. Las celebraciones y visitas actuales a los monumentos deben diferenciarse de las prácticas prehistóricas no documentadas. [818, 819, 820]
+
 ## Fuentes
 
 - U.S. Naval Observatory. [Introduction to Calendars](https://aa.usno.navy.mil/faq/calendars).
@@ -2944,3 +2952,6 @@ El calendario de Coligny, comentado en [[celta/fundamentos/dioses-celtas|Dioses 
 815. [Latvia.eu, Dainas](https://www.latvia.eu/arts-culture/traditions/dainas/).
 816. [Oxford University Press, Greek Popular Religion in Greek Philosophy](https://academic.oup.com/book/36185).
 817. [The Cambridge Handbook of Western Mysticism and Esotericism](https://www.cambridge.org/core/books/cambridge-handbook-of-western-mysticism-and-esotericism/3CFAF3E2E8B04327C45BD2F158AD99A5).
+818. [Heritage Ireland, Newgrange Winter Solstice](https://heritageireland.ie/visit/newgrange-winter-solstice/).
+819. [Heritage Malta, The equinox and solstice at Ħaġar Qim and Mnajdra](https://heritagemalta.mt/app/uploads/2023/06/HQMnajdra-leaflet.pdf).
+820. [M. L. West, Indo-European Poetry and Myth (Oxford University Press)](https://academic.oup.com/book/10022).

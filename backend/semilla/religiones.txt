@@ -4,7 +4,7 @@ origen|Primeros comportamientos simbólicos|afr|-300000|-100000|rit|5|||Huellas 
 afr-msa|Simbolismo de la Edad de Piedra Media|afr|-100000|-25000|rit|4|origen||Pigmentos, grabados, cuentas de concha y algunos enterramientos en contextos africanos de cronología regional variable. No demuestran una religión única ni su continuidad doctrinal.
 san|Tradiciones san|afr|-25000||cha|3|afr-msa||Diversos pueblos indígenas de África austral con tradiciones de curación, relatos y arte rupestre situados histórica y regionalmente. No se demuestra una filiación religiosa directa con la Edad de Piedra Media.
 levante-paleo|Ritos funerarios del Paleolítico en el Levante|opr|-100000|-12500|rit|5|origen||Evidencias tempranas de inhumación en Skhul, Qafzeh y otros yacimientos del Levante, entre humanos modernos y neandertales; sin doctrina reconstruible.
-eur-paleo|Arte y rito del Paleolítico superior europeo|eur|-40000|-9500|rit|4|levante-paleo||Santuarios pintados en cuevas, figuras femeninas y el hombre-león: un universo simbólico de cazadores de la Edad de Hielo.
+eur-paleo|Arte y rito del Paleolítico superior europeo|eur|-40000|-9500|rit|4|levante-paleo||Arte parietal y mobiliar, ornamentos y enterramientos de cazadores-recolectores de Europa durante la Edad de Hielo. Sus significados rituales se investigan sin textos ni panteón documentado.
 asn-paleo|Paleolítico superior de Eurasia septentrional|asn|-35000|-8000|rit|4|levante-paleo||Enterramientos ricamente adornados (Sungir, Mal'tá) y figurillas de marfil de los cazadores de mamut de la estepa fría.
 sasia-pre|Tradiciones prehistóricas del sur de Asia|asm|-65000|-3300|rit|4|levante-paleo||Arte rupestre de Bhimbetka y cultos aldeanos tempranos como Mehrgarh, sustrato de las religiones posteriores del subcontinente.
 sea-paleo|Arte rupestre de Sondalandia|sea|-50000|-3000|rit|3|sasia-pre||Pinturas figurativas de Sulawesi y Borneo, entre las más antiguas del mundo, obra de los primeros pobladores del Sudeste Asiático insular.
@@ -14,8 +14,8 @@ papua|Religiones papúes|oce|-45000||ani|3|sea-paleo||Cientos de tradiciones de 
 aso-paleo|Ritos prehistóricos de Asia oriental|aso|-35000|-7000|rit|4|||Evidencias de ornamentación, pigmentos y posibles prácticas funerarias del Pleistoceno tardío de Asia oriental.
 natuf|Natufiense y santuarios del Neolítico precerámico|opr|-12500|-6500|rit|4|levante-paleo||Sociedades natufienses y neolíticas precerámicas distintas: sepulturas, cráneos modelados, esculturas y edificios comunales; interpretaciones rituales debatidas.
 anat-neo|Neolítico de Anatolia|opr|-7400|-5500|rit|3|natuf||Poblaciones neolíticas de Anatolia, especialmente Çatalhöyük: casas con enterramientos, pinturas, bucráneos y figurillas; significados religiosos debatidos.
-eur-neo|Megalitismo y Neolítico europeo|eur|-5500|-2000|ant|4|anat-neo|eur-paleo|Agricultores llegados de Anatolia que levantaron dólmenes, alineamientos y recintos como Stonehenge, orientados al sol y dedicados a los antepasados.
-malta-templos|Templos megalíticos de Malta|eur|-3600|-2500|rit|1|eur-neo||Santuarios de piedra como Ġgantija y Ħaġar Qim, con estatuas corpulentas y un hipogeo excavado en la roca.
+eur-neo|Megalitismo y Neolítico europeo|eur|-5500|-2000|ant|4|anat-neo|eur-paleo|Tradiciones regionales de las comunidades neolíticas europeas: dólmenes, alineamientos, recintos y enterramientos colectivos. Sus asociaciones ancestrales y celestes se evalúan caso por caso.
+malta-templos|Templos megalíticos de Malta|eur|-3600|-2500|rit|1|eur-neo||Tradición monumental prehistórica de Malta y Gozo: Ġgantija, Ħaġar Qim, Mnajdra, otros templos, esculturas y el Hipogeo de Ħal Saflieni. Sus divinidades y ceremonias exactas son desconocidas.
 # --- ÁFRICA ---
 afr-oeste|Religiones tradicionales de África occidental|afr|-3000||ani|4|afr-msa||Tradiciones diversas de Senegambia, el Sahel, el delta del Níger y el golfo de Benín: cultos situados, memoria, santuarios y especialistas. No constituyen una sola religión.
 bantu|Religiones bantúes|afr|-1500||ant|4|afr-oeste||Tradiciones de comunidades de lenguas bantúes en África central, oriental y austral: cultos, antepasados, memoria, objetos de poder y especialistas propios de cada sociedad; no una sola confesión.
@@ -42,7 +42,7 @@ donatismo|Donatismo|afr|311|700|mon|1|cristianismo:cisma||Iglesia rigorista del 
 copta|Iglesia copta|afr|451||mon|3|miafisismo||Iglesia de Egipto, de tradición alejandrina, cuna del monacato cristiano.
 etiope|Iglesia ortodoxa etíope Tewahedo|afr|330||mon|3|cristianismo|miafisismo,judaismo|Cristianismo de Aksum, con canon bíblico propio y prácticas de raíz judía.
 # --- EUROPA ---
-pie|Religión protoindoeuropea|eur|-4500|-2500|pol|5|asn-paleo|eur-neo|Religión reconstruida de los pastores de la estepa póntica: un padre cielo, gemelos divinos y el sacrificio del caballo.
+pie|Religión protoindoeuropea|eur|-4500|-2500|pol|5|asn-paleo|eur-neo|Reconstrucción lingüística y mitológica del posible legado religioso ancestral indoeuropeo: cielo luminoso, amanecer y motivos comparados. No equivale a una religión directamente documentada de la estepa.
 minoica|Religión minoica|eur|-3000|-1100|pol|2|eur-neo||Culto cretense de santuarios en cumbres y cuevas, figuras femeninas, el toro y el hacha doble.
 micenica|Religión micénica|eur|-1600|-1100|pol|2|pie|minoica|Religión de los palacios griegos de la Edad del Bronce; sus tablillas ya nombran a Zeus, Hera y Poseidón.
 griega|Religión griega antigua|eur|-800|400|pol|4|micenica|fenicia|Culto cívico a los dioses olímpicos, con sacrificios, oráculos, festivales y una mitología que marcó a Occidente.

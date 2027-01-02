@@ -1,7 +1,7 @@
 ---
 estado: completo
 fase: E01
-palabras: 9592
+palabras: 9733
 ficha_resumen: {"Objeto": "Evidencias arqueológicas anteriores a los testimonios escritos", "Casos": "África meridional, Asia occidental, meridional, oriental y sudoriental; Europa", "Método": "Contexto, datación e interpretación"}
 fuentes:
   - "https://www.cambridge.org/core/books/abs/cambridge-history-of-religions-in-the-ancient-world/mycenaean-religion/C753870641D148BB4A49DBCBDA1AD919"
@@ -214,6 +214,10 @@ fuentes:
   - "https://melc.lnb.lt/img/cms/E_leidiniai/Velius_Baltu_1t.pdf"
   - "https://plato.stanford.edu/entries/presocratics/"
   - "https://www.cambridge.org/core/books/esotericism-and-theacademy/4532A70CA2235EED1DD9FD7F5BCAC100"
+  - "https://whc.unesco.org/en/list/1527"
+  - "https://pmc.ncbi.nlm.nih.gov/articles/PMC6397522/"
+  - "https://www.nature.com/articles/s41586-024-08531-5"
+  - "https://pure.qub.ac.uk/files/373000629/Temple_Landscapes_Fragsus_Vol1_c_Chapter2.pdf"
 ---
 
 # Los orígenes del pensamiento religioso en la prehistoria
@@ -700,6 +704,11 @@ La identificación de nombres divinos en tablillas micénicas de Lineal B es evi
 
 La religión celta deja conjuntos de inscripciones, depósitos y representaciones figurativas que rara vez conservan una narración completa. El [[celta/fundamentos/dioses-celtas|catálogo céltico]] confronta esa situación con textos insulares medievales. En [[eslava/fundamentos/mitologia-eslava-baltica|las tradiciones eslavas y bálticas]] hay que distinguir crónicas latinas y eslavas, arqueología, literatura oral y recreaciones contemporáneas. Ninguna permite deducir automáticamente una religión panregional primitiva. El estudio [[griega/fundamentos/filosofia-griega-religion|de la filosofía griega]] evidencia el uso de marcos poéticos y religiosos dentro de argumentaciones acerca de la naturaleza. El [[hermetismo/fundamentos/esoterismo-occidental|esoterismo occidental]] ofrece un caso posterior de reinvención de los orígenes mediante traducciones y atribuciones prestigiosas. Las genealogías simbólicas pueden tener gran significado religioso sin ser cronologías verificadas. Para investigar las primeras concepciones religiosas se necesitan materiales datados, contextos de hallazgo, crítica documental y una declaración explícita de la incertidumbre allí donde no se conserva la voz de los practicantes. [263, 264, 265, 266]
 
+
+### De la evidencia prehistórica a las reconstrucciones comparativas
+
+El [[eur-paleo|arte paleolítico europeo]] incluye decoraciones de cuevas y lugares al aire libre, objetos portátiles y enterramientos. Sus largas cronologías impiden reconstruir una doctrina común a todos los productores. Con el [[eur-neo|megalitismo neolítico]] se desarrollaron nuevas arquitecturas de reunión y deposición en regiones muy diversas; su aparición no indica el nacimiento de una religión antes inexistente. Los [[malta-templos|monumentos de Malta y Gozo]] evidencian especialización técnica y coordinación comunitaria, y el hipogeo aporta un contexto funerario específico. En cambio, la [[pie|reconstrucción protoindoeuropea]] parte de comparaciones de lenguas históricas y puede aproximarse a vocabularios heredados. Los datos genómicos y arqueológicos ayudan a contextualizar la dispersión de poblaciones, pero no revelan sus antiguas palabras ni ritos de manera directa. El origen del pensamiento religioso exige valorar la evidencia simbólica en cada escala temporal, distinguir continuidad de analogía y reconocer los límites de las interpretaciones. [267, 268, 269, 270]
+
 ## Fuentes
 
 1. Smithsonian Institution, Human Origins Program. [Burial](https://humanorigins.si.edu/evidence/behavior/burial).
@@ -1009,3 +1018,7 @@ La religión celta deja conjuntos de inscripciones, depósitos y representacione
 264. [Norbertas Vėlius (ed.), Baltų religijos ir mitologijos šaltiniai, vol. I, Biblioteca Nacional de Lituania](https://melc.lnb.lt/img/cms/E_leidiniai/Velius_Baltu_1t.pdf).
 265. [Stanford Encyclopedia of Philosophy, Presocratic Philosophy](https://plato.stanford.edu/entries/presocratics/).
 266. [Wouter J. Hanegraaff, Esotericism and the Academy: Rejected Knowledge in Western Culture](https://www.cambridge.org/core/books/esotericism-and-theacademy/4532A70CA2235EED1DD9FD7F5BCAC100).
+267. [UNESCO, Caves and Ice Age Art in the Swabian Jura](https://whc.unesco.org/en/list/1527).
+268. [Bettina Schulz Paulsson, Radiocarbon dates and Bayesian modeling support maritime diffusion model for megaliths in Europe (PNAS, 2019)](https://pmc.ncbi.nlm.nih.gov/articles/PMC6397522/).
+269. [Nature (2025), The genetic origin of the Indo-Europeans](https://www.nature.com/articles/s41586-024-08531-5).
+270. [FRAGSUS, Chronology and stratigraphy of the valley systems (Temple Landscapes, cap. 2)](https://pure.qub.ac.uk/files/373000629/Temple_Landscapes_Fragsus_Vol1_c_Chapter2.pdf).

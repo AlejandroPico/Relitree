@@ -1364,10 +1364,12 @@ Las primeras entregas cubren los movimientos judíos modernos. Los Saduceos se s
 
 ## Fase E61 · Europa antigua, filosofía y esoterismo · tradiciones (1/4)
 
-- Arte y rito del Paleolítico superior europeo (`eur-paleo`)
-- Megalitismo y Neolítico europeo (`eur-neo`)
-- Religión protoindoeuropea (`pie`)
-- Templos megalíticos de Malta (`malta-templos`)
+**Progreso: 4/12.** Desarrolladas las cuatro primeras tradiciones en 1.8.221 con fotografías, reproducciones documentales, referencias y actualización de E01.
+
+- [x] [Arte y rito del Paleolítico superior europeo](es/religiones/eur-paleo.md) (`eur-paleo`): 11023 palabras, 12 recursos visuales, 27 referencias.
+- [x] [Megalitismo y Neolítico europeo](es/religiones/eur-neo.md) (`eur-neo`): 10832 palabras, 12 recursos visuales, 29 referencias.
+- [x] [Religión protoindoeuropea](es/religiones/pie.md) (`pie`): 11577 palabras, 12 recursos visuales, 26 referencias.
+- [x] [Templos megalíticos de Malta](es/religiones/malta-templos.md) (`malta-templos`): 12980 palabras, 12 recursos visuales, 28 referencias.
 - Religión minoica (`minoica`)
 - Mitología vasca (`vasca`)
 - Religión micénica (`micenica`)

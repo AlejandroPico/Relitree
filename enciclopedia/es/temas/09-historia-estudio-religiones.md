@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 17017
+palabras: 22720
 fuentes:
   - "https://www.cambridge.org/core/books/abs/religions-of-the-ancient-greeks/gods-myths-and-festivals/376FA57DB72B4A4D03D45ECF77E15D7A"
   - "https://www.cambridge.org/core/books/abs/cambridge-history-of-classical-literature/tragedy/45CED75F32638A0390E0F76BF8421A8C"
@@ -456,6 +456,10 @@ fuentes:
   - "https://www.uni-muenster.de/Religion-und-Politik/en/aktuelles/2026/interview_Apedemak_Lohwasser.shtml"
   - "https://www.ull.es/revistas/index.php/cemyr/es/article/view/4082"
   - "https://dialnet.unirioja.es/servlet/articulo?codigo=1418182"
+  - "https://www.cambridge.org/core/journals/cambridge-archaeological-journal/article/abs/altered-states-of-consciousness-and-palaeoart-an-alternative-neurovisual-explanation/288FBB48CC641B24808AD197CD9DD6B"
+  - "https://pmc.ncbi.nlm.nih.gov/articles/PMC6397522/"
+  - "https://www.cambridge.org/core/books/abs/cambridge-handbook-of-language-contact/populations-in-contact-linguistic-archaeological-and-genomic-evidence-for-indoeuropean-diffusion/EB76AA4D5B870BA1318C692936ACCBC5"
+  - "https://www.repository.cam.ac.uk/items/63dedaa3-e0b5-4adb-82a3-cfb1faf55a7a"
 ---synodalite-et-primaute-au-deuxieme-mille.html"
   - "https://www.oikoumene.org/es/member-churches/serbian-orthodox-church"
   - "https://www.encyclopediaofukraine.com/display.asp?linkpath=pages%5CR%5CU%5CRussianOrthodoxchurch.htm"
@@ -1514,6 +1518,11 @@ Laffan estudia cómo se escribió la historia sufí del [[islam-nusantara|Islam 
 ## Reforma jainista y reconstrucción del ajivikismo
 
 Peter Flügel estudia los linajes de [[sthanakvasi|Sthanakvasi]] y su organización de 1952 mediante fuentes históricas y etnográficas; su estudio de las normas del orden samaṇ y los trabajos de Anne Vallely permiten situar [[terapanth|Terapanth]] en relación con la renuncia y la vida cotidiana. Para [[ajivika|Ajivika]], Basham (1951) reunió testimonios dispersos; Balcerowicz (2016) reexaminó la relación de las tradiciones ascéticas, y Bronkhorst advierte sobre los distintos usos de la denominación ājīvika. Los documentos mauryas y las versiones de discursos de rivales no poseen el mismo valor probatorio. [679, 680, 681, 682, 683, 684]
+
+
+### Métodos para estudiar las religiones sin testimonios directos
+
+La investigación del [[eur-paleo|arte paleolítico]] combina excavación, análisis de pigmentos, datación y estudio de soportes; las explicaciones sobre magia de caza, chamanismo y otras concepciones han sido sometidas a crítica. Para el [[eur-neo|megalitismo europeo]], el radiocarbono y los modelos cronológicos permiten contrastar hipótesis de difusión y desarrollo regional. La arqueología del paisaje y los estudios ambientales de Malta ayudan a contextualizar los [[malta-templos|templos malteses]], mientras el registro funerario aporta información independiente. En la [[pie|religión protoindoeuropea]] se aplica el método histórico-comparativo a formas lingüísticas y expresiones narrativas, diferenciando cognados, préstamos y analogías. Una hipótesis sobre dispersión de hablantes no sustituye el análisis filológico, y una correspondencia etimológica no demuestra una institución ritual completa. La comparación interdisciplinaria exige explicitar qué problema responde cada dato, qué grado de inferencia se acepta y qué alternativas permanecen abiertas. [1156, 1157, 1158, 1159]
 
 ## Fuentes e instituciones de procedencia desigual
 
@@ -3666,3 +3675,7 @@ La investigación del [[celta/fundamentos/dioses-celtas|panteón celta]] utiliza
 1153. [Norbertas Vėlius (ed.), Baltų religijos ir mitologijos šaltiniai, vol. I, Biblioteca Nacional de Lituania](https://melc.lnb.lt/img/cms/E_leidiniai/Velius_Baltu_1t.pdf).
 1154. [Stanford Encyclopedia of Philosophy, Presocratic Philosophy](https://plato.stanford.edu/entries/presocratics/).
 1155. [Wouter J. Hanegraaff, Esotericism and the Academy: Rejected Knowledge in Western Culture](https://www.cambridge.org/core/books/esotericism-and-theacademy/4532A70CA2235EED1DD9FD7F5BCAC100).
+1156. [Altered States of Consciousness and Palaeoart: an Alternative Neurovisual Explanation (Cambridge Archaeological Journal)](https://www.cambridge.org/core/journals/cambridge-archaeological-journal/article/abs/altered-states-of-consciousness-and-palaeoart-an-alternative-neurovisual-explanation/288FBB48CC641B24808AD197CD9DD6B).
+1157. [Bettina Schulz Paulsson, Radiocarbon dates and Bayesian modeling support maritime diffusion model for megaliths in Europe (PNAS, 2019)](https://pmc.ncbi.nlm.nih.gov/articles/PMC6397522/).
+1158. [Populations in Contact: Linguistic, Archaeological, and Genomic Evidence for Indo-European Diffusion (Cambridge University Press)](https://www.cambridge.org/core/books/abs/cambridge-handbook-of-language-contact/populations-in-contact-linguistic-archaeological-and-genomic-evidence-for-indoeuropean-diffusion/EB76AA4D5B870BA1318C692936ACCBC5).
+1159. [French et al., Temple landscapes: Fragility, change and resilience of Holocene environments in the Maltese Islands (McDonald Institute, 2020)](https://www.repository.cam.ac.uk/items/63dedaa3-e0b5-4adb-82a3-cfb1faf55a7a).

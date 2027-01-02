@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 16419
+palabras: 16555
 fuentes:
   - "https://www.metmuseum.org/essays/greek-gods-and-religious-practices"
   - "https://www.cambridge.org/core/books/abs/religions-of-rome/roman-religion-and-roman-empire/653991B663D89525A497B5C5135A21D7"
@@ -847,6 +847,10 @@ fuentes:
   - "https://www.cambridge.org/core/books/pagans-in-the-early-modern-baltic/0595C1C4A50B04B335EE98F6B295D5C8"
   - "https://academic.oup.com/book/36185"
   - "https://www.cambridge.org/core/books/cambridge-handbook-of-western-mysticism-and-esotericism/3CFAF3E2E8B04327C45BD2F158AD99A5"
+  - "https://whc.unesco.org/en/list/866"
+  - "https://pmc.ncbi.nlm.nih.gov/articles/PMC6397522/"
+  - "https://www.nature.com/articles/s41586-024-08531-5"
+  - "https://whc.unesco.org/en/list/132"
 ---
 
 # Mapa religioso actual: demografía y tendencias
@@ -2065,6 +2069,11 @@ Los panteones descritos en [[griega/fundamentos/dioses-olimpicos|Dioses olímpic
 
 Los cuatro estudios de la fase E60 permiten distinguir distribución histórica y presencia contemporánea. [[celta/fundamentos/dioses-celtas|Dioses celtas]] agrupa evidencia continental e insular, sin atribuir una población creyente común a todas las lenguas célticas. [[eslava/fundamentos/mitologia-eslava-baltica|Mitología eslava y báltica]] diferencia el pasado precristiano, la cristianización, el folclore y movimientos modernos como Romuva o Dievturība. El [[griega/fundamentos/filosofia-griega-religion|estudio de filosofía griega]] examina escuelas y redes de enseñanza que no equivalen a afiliaciones confesionales actuales. Las corrientes de [[hermetismo/fundamentos/esoterismo-occidental|esoterismo occidental]] incluyen organizaciones, lectores y redes transnacionales de límites diferentes. En estos casos no se deben convertir los hablantes de una lengua en miembros de una religión, ni calcular una población esotérica sumando indiscriminadamente organizaciones de naturaleza distinta. La cartografía histórica de inscripciones, templos, centros educativos o sociedades voluntarias responde a preguntas diferentes de las de un censo. [886, 887, 888, 889]
 
+
+### Mapas arqueológicos, distribución lingüística y población
+
+Los mapas que representan el [[eur-paleo|Paleolítico superior europeo]] muestran ubicaciones y cronologías de yacimientos, con sesgos de conservación y prospección; no delimitan una confesión ni cuantifican fieles. El [[eur-neo|megalitismo europeo]] comprende monumentos y prácticas funerarias de diferentes regiones y momentos. La concentración de edificios en [[malta-templos|Malta y Gozo]] muestra una tradición arquitectónica insular, no una estimación de población religiosa. La [[pie|religión protoindoeuropea]] se reconstruye a partir del parentesco de lenguas y contextos históricos; los movimientos genéticos identificados no son censos de creencia. Las líneas del árbol representan relaciones y fechas convencionales para facilitar la exploración, no territorios confesionales delimitados por fronteras modernas. En mapas de distribución contemporánea de religiones, estas tradiciones carecen de cifras de afiliación verificables. Las prácticas contemporáneas inspiradas por interpretaciones de la Prehistoria constituyen fenómenos diferentes y deben investigarse en sus propios contextos. [890, 891, 892, 893]
+
 ## Fuentes
 
 - Conrad Hackett y colaboradores. [How the Global Religious Landscape Changed From 2010 to 2020](https://www.pewresearch.org/religion/2025/06/09/how-the-global-religious-landscape-changed-from-2010-to-2020/). Pew Research Center, 2025.
@@ -3058,3 +3067,7 @@ Los cuatro estudios de la fase E60 permiten distinguir distribución histórica 
 887. [Pagans in the Early Modern Baltic, Cambridge University Press](https://www.cambridge.org/core/books/pagans-in-the-early-modern-baltic/0595C1C4A50B04B335EE98F6B295D5C8).
 888. [Oxford University Press, Greek Popular Religion in Greek Philosophy](https://academic.oup.com/book/36185).
 889. [The Cambridge Handbook of Western Mysticism and Esotericism](https://www.cambridge.org/core/books/cambridge-handbook-of-western-mysticism-and-esotericism/3CFAF3E2E8B04327C45BD2F158AD99A5).
+890. [UNESCO, Prehistoric Rock Art Sites in the Côa Valley and Siega Verde](https://whc.unesco.org/en/list/866).
+891. [Bettina Schulz Paulsson, Radiocarbon dates and Bayesian modeling support maritime diffusion model for megaliths in Europe (PNAS, 2019)](https://pmc.ncbi.nlm.nih.gov/articles/PMC6397522/).
+892. [Nature (2025), The genetic origin of the Indo-Europeans](https://www.nature.com/articles/s41586-024-08531-5).
+893. [UNESCO, Megalithic Temples of Malta](https://whc.unesco.org/en/list/132).

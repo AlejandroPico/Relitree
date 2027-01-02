@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 16765
+palabras: 22299
 fuentes:
   - "https://www.metmuseum.org/essays/greek-gods-and-religious-practices"
   - "https://www.theoi.com/Text/ApolloniusRhodius4.html"
@@ -211,6 +211,10 @@ fuentes:
   - "https://www.metmuseum.org/art/collection/search/547771"
   - "https://dialnet.unirioja.es/servlet/articulo?codigo=1418182"
   - "https://www.museosdetenerife.org/muna-museo-de-naturaleza-y-arqueologia/arqueologia-y-etnoastronomia-vasijas-guanches-con-decoracion-impresa-y-de-puntillado-en-el-muna-por-jose-juan-jimenez-gonzalez/"
+  - "https://whc.unesco.org/en/list/1527"
+  - "https://www.cambridge.org/core/journals/antiquity/article/abs/natural-and-artificial-colours-the-megalithic-monuments-of-brittany/F26C6CF662F2F2E9B2F2941ADEF24383"
+  - "https://academic.oup.com/book/10022"
+  - "https://heritagemalta.mt/explore/national-museum-of-archaeology/"
 ---the-grand-istiqlal-mosque"
   - "https://commons.wikimedia.org/wiki/File:Masjid_Istiqlal_Jakarta.jpg"
   - "https://www.metmuseum.org/art/collection/search/451725"
@@ -2127,6 +2131,11 @@ Los atributos de los dioses no forman un sistema de emblemas oficiales únicos: 
 
 La figura con astas del caldero de Gundestrup no lleva nombre; su comparación con el Cernunnos inscrito del Pilar de los Nautas, explicada en [[celta/fundamentos/dioses-celtas|Dioses celtas]], debe permanecer como comparación. El ídolo de Zbruch, tratado en [[eslava/fundamentos/mitologia-eslava-baltica|Mitología eslava y báltica]], ilustra incertidumbres acerca de la datación e identificación de una pieza. Una estatua moderna no es una fotografía de un ídolo antiguo. Los bustos de filósofos reproducidos en [[griega/fundamentos/filosofia-griega-religion|Filosofía griega y religión]] suelen pertenecer a épocas posteriores a los personajes representados. En [[hermetismo/fundamentos/esoterismo-occidental|el esoterismo occidental]], las imágenes de laboratorios alquímicos y las cartas de tarot muestran cómo una iconografía adquiere nuevos significados en cada recepción. Estos casos aconsejan separar el soporte material, su fecha, el motivo representado y la interpretación atribuida por un especialista o una comunidad. Una imagen evocadora no proporciona por sí sola una prueba de continuidad religiosa. [921, 922, 923, 924]
 
+
+### Motivos geométricos, animales y figuras sin identificación explícita
+
+En el [[eur-paleo|arte y rito paleolíticos]], las representaciones animales, manos y figuras humanas ofrecen datos sobre la selección de soportes y motivos, sin un diccionario que permita traducirlos. Las espirales y otros trazos del [[eur-neo|megalitismo europeo]] presentan variantes regionales y distintas posiciones arquitectónicas; su semejanza no prueba un código religioso universal. Los [[malta-templos|templos de Malta]] aportan relieves de animales, figuras corporales y modelos de edificios, que deben distinguirse de sus reproducciones modernas. La hipótesis de una diosa madre no se puede presentar como identificación confirmada de toda la iconografía. En la [[pie|religión protoindoeuropea]], las figuras históricas de Zeus, los Dioscuros o Thor ilustran recepciones posteriores de motivos comparables, no imágenes originales del antecedente lingüístico. Un emblema empleado por un árbol digital es una convención de navegación; en estos casos no debe confundirse con un símbolo institucional reconocido por los antiguos participantes. [925, 926, 927, 928]
+
 ## Fuentes
 
 - The Metropolitan Museum of Art. [The Art of South and Southeast Asia: A Resource for Educators](https://resources.metmuseum.org/resources/metpublications/pdf/The_Art_of_South_and_Southeast_Asia_A_Resource_for_Educators.pdf). Apartados de iconografía budista.
@@ -3177,3 +3186,7 @@ La figura con astas del caldero de Gundestrup no lleva nombre; su comparación c
 922. [Norbertas Vėlius (ed.), Baltų religijos ir mitologijos šaltiniai, vol. I, Biblioteca Nacional de Lituania](https://melc.lnb.lt/img/cms/E_leidiniai/Velius_Baltu_1t.pdf).
 923. [UNESCO, The Derveni Papyrus: The Oldest Book of Europe](https://www.unesco.org/en/memory-world/derveni-papyrus-oldest-book-europe?hub=1081).
 924. [Museo Nacional Thyssen-Bornemisza, The Occult in the Thyssen-Bornemisza Collections](https://www.museothyssen.org/en/exhibitions/occult-thyssen-bornemisza-collections).
+925. [UNESCO, Caves and Ice Age Art in the Swabian Jura](https://whc.unesco.org/en/list/1527).
+926. [Natural and artificial colours: the megalithic monuments of Brittany (Antiquity)](https://www.cambridge.org/core/journals/antiquity/article/abs/natural-and-artificial-colours-the-megalithic-monuments-of-brittany/F26C6CF662F2F2E9B2F2941ADEF24383).
+927. [M. L. West, Indo-European Poetry and Myth (Oxford University Press)](https://academic.oup.com/book/10022).
+928. [Heritage Malta, National Museum of Archaeology](https://heritagemalta.mt/explore/national-museum-of-archaeology/).
