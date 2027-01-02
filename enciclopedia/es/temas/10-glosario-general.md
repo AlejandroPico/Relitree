@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 16512
+palabras: 16632
 fuentes:
   - "https://www.cambridge.org/core/books/abs/religions-of-the-ancient-greeks/gods-myths-and-festivals/376FA57DB72B4A4D03D45ECF77E15D7A"
   - "https://www.theoi.com/Text/HesiodTheogony.html"
@@ -1058,6 +1058,10 @@ fuentes:
   - "https://dialnet.unirioja.es/servlet/articulo?codigo=1418182"
   - "https://www.museosdetenerife.org/assets/downloads/publication-156a0d8566.pdf#page=125"
   - "https://whc.unesco.org/es/list/1578"
+  - "https://www.oeaw.ac.at/en/oeai/research/classical-studies/religious-studies/fercan-fontes-epigraphici-religionum-celticarum-antiquarum"
+  - "https://www.unesco.org/en/memory-world/dainu-skapis-cabinet-folksongs"
+  - "https://plato.stanford.edu/entries/iamblichus/"
+  - "https://www.cambridge.org/core/books/magic-science-and-religion-in-early-modern-europe/hermeticism-the-cabala-and-the-search-for-ancient-wisdom/A34EAAD6820340AD3F27F1297127F506"
 ---
 
 # Glosario general
@@ -2458,6 +2462,10 @@ En el [[zar|zar]], zār denomina entidades y formas de relación ritual; borē/b
 
 **Dodekateón (dodekatheon):** conjunto de doce deidades en contextos religiosos griegos, no lista exclusiva de todos sus dioses. **Epíteto cultual:** denominación que sitúa a una divinidad en una relación o lugar concreto; Zeus Xenios expresa protección de la hospitalidad. Véase [[griega/fundamentos/dioses-olimpicos|Dioses olímpicos]]. **Etiología mítica:** relato que proporciona sentido a una institución, lugar, nombre o práctica, como la explicación del gran recipiente de Pandora; no equivale a una demostración histórica de su origen. Véase [[griega/fundamentos/mitologia-griega|Mitología griega]]. **Numen:** poder o voluntad divina en latín; no debe entenderse exclusivamente como un espíritu sin forma. **Interpretatio:** identificación de una deidad de otro ámbito con un nombre familiar, de manera que funciones y cultos regionales pueden persistir. Véase [[romana/fundamentos/dioses-romanos|Dioses romanos]]. **Kenning:** perífrasis poética escáldica basada con frecuencia en conocimientos míticos. **Ragnarök:** destino o crisis final de los poderes divinos en la tradición eddica, con variantes y renovación posterior. Véase [[nordica/fundamentos/mitologia-nordica|Mitología nórdica]]. [1103, 1104, 1105, 1106, 1107]
 
+## Vocabulario comparativo de la Europa antigua y el esoterismo
+
+**Interpretatio romana:** traducción o identificación de deidades locales mediante nombres y categorías romanas; se ejemplifica en [[celta/fundamentos/dioses-celtas|Dioses celtas]]. **Daina:** canción o poema popular letón (con repertorios comparables en ámbitos bálticos), no un libro sagrado unitario; véase [[eslava/fundamentos/mitologia-eslava-baltica|mitología eslava y báltica]]. **Daimon:** voz griega de significado variable, que no equivale automáticamente a demonio en sentido cristiano; **logos:** palabra, discurso, razón u orden, según el contexto filosófico; ambos aparecen en [[griega/fundamentos/filosofia-griega-religion|Filosofía griega y religión]]. **Teúrgia:** categoría de prácticas y teorías rituales especialmente importante en ciertos neoplatonismos tardíos. **Cábala cristiana:** selección y reinterpretación cristiana de textos y conceptos cabalísticos judíos; **prisca theologia:** concepción renacentista de una sabiduría teológica antigua; **ocultismo:** denominación moderna de corrientes heterogéneas que reorganizaron materiales esotéricos. Véase [[hermetismo/fundamentos/esoterismo-occidental|Esoterismo occidental: historia]]. [1108, 1109, 1110, 1111]
+
 ## Fuentes
 
 - Relitree. [Guía para agentes y colaboradores](https://github.com/AlejandroPico/Relitree/blob/main/agentes.md).
@@ -3703,3 +3711,8 @@ En el [[zar|zar]], zār denomina entidades y formas de relación ritual; borē/b
 1105. [Mary Beard, John North y Simon Price, Religions of Rome: The Deities of Rome](https://www.cambridge.org/core/books/abs/religions-of-rome/deities-of-rome/0BC18738CB06E2CAB07012BEB457BEEB).
 1106. [Cambridge University Press, Poetics and Grammatica 2: The Edda of Snorri Sturluson](https://www.cambridge.org/core/books/abs/history-of-old-norse-poetry-and-poetics/poetics-and-grammatica-2-the-edda-of-snorri-sturluson/020EB165A2A856C980DB55F2541F50F4).
 1107. [Snorri Sturluson, Edda prosaica, traducción inglesa antigua disponible en Project Gutenberg](https://www.gutenberg.org/ebooks/18947).
+
+1108. [Academia Austríaca de Ciencias, FERCAN (Fontes epigraphici religionum Celticarum antiquarum)](https://www.oeaw.ac.at/en/oeai/research/classical-studies/religious-studies/fercan-fontes-epigraphici-religionum-celticarum-antiquarum).
+1109. [UNESCO, Dainu skapis – Cabinet of Folksongs, Memoria del Mundo](https://www.unesco.org/en/memory-world/dainu-skapis-cabinet-folksongs).
+1110. [Stanford Encyclopedia of Philosophy, Iamblichus](https://plato.stanford.edu/entries/iamblichus/).
+1111. [Magic, Science and Religion in Early Modern Europe, Hermeticism, the Cabala and the Search for Ancient Wisdom (Cambridge University Press)](https://www.cambridge.org/core/books/magic-science-and-religion-in-early-modern-europe/hermeticism-the-cabala-and-the-search-for-ancient-wisdom/A34EAAD6820340AD3F27F1297127F506).

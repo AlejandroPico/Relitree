@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 16890
+palabras: 17017
 fuentes:
   - "https://www.cambridge.org/core/books/abs/religions-of-the-ancient-greeks/gods-myths-and-festivals/376FA57DB72B4A4D03D45ECF77E15D7A"
   - "https://www.cambridge.org/core/books/abs/cambridge-history-of-classical-literature/tragedy/45CED75F32638A0390E0F76BF8421A8C"
@@ -1105,6 +1105,10 @@ fuentes:
   - "https://www.cambridge.org/core/books/abs/religion-and-the-making-of-roman-africa/historicizing-stelae-and-sanctuaries/D1C99A9886D91E6B23AE82DB4A6BB74A"
   - "https://iris.unipa.it/retrieve/e3ad891e-5bbe-da0e-e053-3705fe0a2b96/1988_Bassi_Current%20Anthropology.pdf"
   - "https://academic.oup.com/book/47843"
+  - "https://www.oeaw.ac.at/en/oeai/research/classical-studies/religious-studies/fercan-fontes-epigraphici-religionum-celticarum-antiquarum"
+  - "https://melc.lnb.lt/img/cms/E_leidiniai/Velius_Baltu_1t.pdf"
+  - "https://plato.stanford.edu/entries/presocratics/"
+  - "https://www.cambridge.org/core/books/esotericism-and-theacademy/4532A70CA2235EED1DD9FD7F5BCAC100"
 ---
 
 # Historia del estudio de las religiones
@@ -2358,6 +2362,10 @@ El estudio de [[bwiti|Bwiti]] comprende aportaciones complementarias: Raponda-Wa
 ## Historia de la investigación: panteones antiguos y fuentes medievales
 
 La reconstrucción de los dioses griegos utiliza en conjunto poesía arcaica, inscripciones, análisis de ofrendas y arqueología de santuarios; la iconografía no puede resolverse por analogía visual aislada ([[griega/fundamentos/dioses-olimpicos|Dioses olímpicos]]). Las variantes de la Teogonía, los himnos, la épica y la tragedia muestran que las reconstrucciones cronológicas totales del mito son productos editoriales modernos ([[griega/fundamentos/mitologia-griega|Mitología griega]]). Beard, North y Price examinan los cultos romanos en sus contextos institucionales, cronológicos y provinciales, en lugar de considerar los nombres latinos como simples traducciones del panteón griego ([[romana/fundamentos/dioses-romanos|Dioses romanos]]). Para las religiones nórdicas, la distinción metodológica entre composiciones poéticas, exposición cristiana medieval de Snorri, latín de Saxo y datos materiales explica las controversias sobre la identificación de escenas, divinidades y regiones cósmicas. Los estudios de la transmisión escáldica complementan, pero no sustituyen, la arqueología ([[nordica/fundamentos/mitologia-nordica|Mitología nórdica]]). [1147, 1148, 1149, 1150, 1151]
+
+## Métodos de comparación entre religión, filosofía y esoterismo
+
+La investigación del [[celta/fundamentos/dioses-celtas|panteón celta]] utiliza corpora epigráficos para distinguir nombres documentados de equivalencias propuestas. En [[eslava/fundamentos/mitologia-eslava-baltica|mitología eslava y báltica]], las fuentes cristianas y recopilaciones orales exigen estudiar el sesgo y la cronología de la transmisión. Estos problemas se relacionan con el análisis filológico de fragmentos presocráticos y diálogos descrito en [[griega/fundamentos/filosofia-griega-religion|Filosofía griega y religión]]. El [[hermetismo/fundamentos/esoterismo-occidental|estudio del esoterismo occidental]] examina clasificaciones históricas como la oposición entre conocimientos legítimos y rechazados. El historiador puede reconstruir los criterios de una época sin adoptar sus juicios normativos. La comparación cambia según se estudien testimonios lingüísticos, distribución de objetos, redes institucionales o recepción literaria. Una conexión históricamente acreditada requiere fuentes que documenten el mecanismo de transmisión; la semejanza de símbolos y términos puede sugerir hipótesis, pero no sustituir ese trabajo. [1152, 1153, 1154, 1155]
 
 ## Fuentes
 
@@ -3653,3 +3661,8 @@ La reconstrucción de los dioses griegos utiliza en conjunto poesía arcaica, in
 1149. [Mary Beard, John North y Simon Price, Religions of Rome: The Deities of Rome](https://www.cambridge.org/core/books/abs/religions-of-rome/deities-of-rome/0BC18738CB06E2CAB07012BEB457BEEB).
 1150. [John McKinnell, Meeting the Other in Norse Myth and Legend: Sources](https://www.cambridge.org/core/books/abs/meeting-the-other-in-norse-myth-and-legend/sources/83764A94337B5B06F35F8741D0ECF147).
 1151. [Cambridge University Press, Poetics and Grammatica 2: The Edda of Snorri Sturluson](https://www.cambridge.org/core/books/abs/history-of-old-norse-poetry-and-poetics/poetics-and-grammatica-2-the-edda-of-snorri-sturluson/020EB165A2A856C980DB55F2541F50F4).
+
+1152. [Academia Austríaca de Ciencias, FERCAN (Fontes epigraphici religionum Celticarum antiquarum)](https://www.oeaw.ac.at/en/oeai/research/classical-studies/religious-studies/fercan-fontes-epigraphici-religionum-celticarum-antiquarum).
+1153. [Norbertas Vėlius (ed.), Baltų religijos ir mitologijos šaltiniai, vol. I, Biblioteca Nacional de Lituania](https://melc.lnb.lt/img/cms/E_leidiniai/Velius_Baltu_1t.pdf).
+1154. [Stanford Encyclopedia of Philosophy, Presocratic Philosophy](https://plato.stanford.edu/entries/presocratics/).
+1155. [Wouter J. Hanegraaff, Esotericism and the Academy: Rejected Knowledge in Western Culture](https://www.cambridge.org/core/books/esotericism-and-theacademy/4532A70CA2235EED1DD9FD7F5BCAC100).

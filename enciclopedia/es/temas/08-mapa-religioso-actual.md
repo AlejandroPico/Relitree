@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 16288
+palabras: 16419
 fuentes:
   - "https://www.metmuseum.org/essays/greek-gods-and-religious-practices"
   - "https://www.cambridge.org/core/books/abs/religions-of-rome/roman-religion-and-roman-empire/653991B663D89525A497B5C5135A21D7"
@@ -843,6 +843,10 @@ fuentes:
   - "https://whc.unesco.org/en/list/1336/"
   - "https://www.museosdetenerife.org/muna-museo-de-naturaleza-y-arqueologia/guanches/"
   - "https://www.museosdetenerife.org/muna-museo-de-naturaleza-y-arqueologia/nuevo-modulo-expositivo-en-el-muna-exodo-y-restitucion-de-las-momias-guanches-a-tenerife/"
+  - "https://www.cambridge.org/core/books/abs/cambridge-history-of-religions-in-the-ancient-world/celtic-religion-in-western-and-central-europe/02590D10A0BB7E647CFC95F25C00261A"
+  - "https://www.cambridge.org/core/books/pagans-in-the-early-modern-baltic/0595C1C4A50B04B335EE98F6B295D5C8"
+  - "https://academic.oup.com/book/36185"
+  - "https://www.cambridge.org/core/books/cambridge-handbook-of-western-mysticism-and-esotericism/3CFAF3E2E8B04327C45BD2F158AD99A5"
 ---
 
 # Mapa religioso actual: demografía y tendencias
@@ -2057,6 +2061,10 @@ El [[bwiti|Bwiti]] es una familia de tradiciones iniciáticas especialmente pres
 
 Los panteones descritos en [[griega/fundamentos/dioses-olimpicos|Dioses olímpicos]], [[griega/fundamentos/mitologia-griega|Mitología griega]], [[romana/fundamentos/dioses-romanos|Dioses romanos]] y [[nordica/fundamentos/mitologia-nordica|Mitología nórdica]] corresponden ante todo a sociedades históricas mediterráneas y septentrionales. La dispersión de objetos e inscripciones demuestra presencia y circulación de cultos en regiones concretas, no un censo. Los inventarios de devotos, peregrinos y asociaciones tampoco ofrecen necesariamente denominadores de población comparables. Los movimientos contemporáneos de reconstrucción helénica, romana o nórdica presentan nuevas organizaciones e interpretaciones, sin que estos estudios proporcionen cifras verificadas de afiliación actual ni una prueba de continuidad institucional ininterrumpida. Las representaciones artísticas modernas, los usos populares de mitos y los símbolos llevados por públicos heterogéneos no permiten inferir automáticamente afiliación religiosa ni orientación política. Por ello no se añade ninguna estimación demográfica sin fuente representativa y especificación de territorio y año. [883, 884, 885]
 
+## Distribución histórica, identidad moderna y límites de las cifras
+
+Los cuatro estudios de la fase E60 permiten distinguir distribución histórica y presencia contemporánea. [[celta/fundamentos/dioses-celtas|Dioses celtas]] agrupa evidencia continental e insular, sin atribuir una población creyente común a todas las lenguas célticas. [[eslava/fundamentos/mitologia-eslava-baltica|Mitología eslava y báltica]] diferencia el pasado precristiano, la cristianización, el folclore y movimientos modernos como Romuva o Dievturība. El [[griega/fundamentos/filosofia-griega-religion|estudio de filosofía griega]] examina escuelas y redes de enseñanza que no equivalen a afiliaciones confesionales actuales. Las corrientes de [[hermetismo/fundamentos/esoterismo-occidental|esoterismo occidental]] incluyen organizaciones, lectores y redes transnacionales de límites diferentes. En estos casos no se deben convertir los hablantes de una lengua en miembros de una religión, ni calcular una población esotérica sumando indiscriminadamente organizaciones de naturaleza distinta. La cartografía histórica de inscripciones, templos, centros educativos o sociedades voluntarias responde a preguntas diferentes de las de un censo. [886, 887, 888, 889]
+
 ## Fuentes
 
 - Conrad Hackett y colaboradores. [How the Global Religious Landscape Changed From 2010 to 2020](https://www.pewresearch.org/religion/2025/06/09/how-the-global-religious-landscape-changed-from-2010-to-2020/). Pew Research Center, 2025.
@@ -3045,3 +3053,8 @@ Los panteones descritos en [[griega/fundamentos/dioses-olimpicos|Dioses olímpic
 883. [Metropolitan Museum of Art, Greek Gods and Religious Practices](https://www.metmuseum.org/essays/greek-gods-and-religious-practices).
 884. [Beard, North y Price, Religions of Rome: Roman Religion and Roman Empire](https://www.cambridge.org/core/books/abs/religions-of-rome/roman-religion-and-roman-empire/653991B663D89525A497B5C5135A21D7).
 885. [Historiska museet, Old Norse Religion](https://historiska.se/en/explore-history/history-hub/old-norse-religion/).
+
+886. [Cambridge History of Religions in the Ancient World, Celtic Religion in Western and Central Europe](https://www.cambridge.org/core/books/abs/cambridge-history-of-religions-in-the-ancient-world/celtic-religion-in-western-and-central-europe/02590D10A0BB7E647CFC95F25C00261A).
+887. [Pagans in the Early Modern Baltic, Cambridge University Press](https://www.cambridge.org/core/books/pagans-in-the-early-modern-baltic/0595C1C4A50B04B335EE98F6B295D5C8).
+888. [Oxford University Press, Greek Popular Religion in Greek Philosophy](https://academic.oup.com/book/36185).
+889. [The Cambridge Handbook of Western Mysticism and Esotericism](https://www.cambridge.org/core/books/cambridge-handbook-of-western-mysticism-and-esotericism/3CFAF3E2E8B04327C45BD2F158AD99A5).

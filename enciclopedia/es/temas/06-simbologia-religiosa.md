@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 16625
+palabras: 16765
 fuentes:
   - "https://www.metmuseum.org/essays/greek-gods-and-religious-practices"
   - "https://www.theoi.com/Text/ApolloniusRhodius4.html"
@@ -877,6 +877,10 @@ fuentes:
   - "https://www.cambridge.org/core/journals/libyan-studies/article/beyond-culturehistorical-models-reframing-religious-change-in-secondthird-century-ad-north-africa/742042579D4B62585CDBA7CA8222B322"
   - "https://www.persee.fr/doc/ethio_0066-2127_2016_num_31_1_1628"
   - "https://www.cambridge.org/core/books/abs/sudans-blood-memory/priests-politics-and-land/4C67BE0BB0383F100CDE2329EE0E3156"
+  - "https://harvardcelts.omeka.fas.harvard.edu/items/show/11"
+  - "https://melc.lnb.lt/img/cms/E_leidiniai/Velius_Baltu_1t.pdf"
+  - "https://www.unesco.org/en/memory-world/derveni-papyrus-oldest-book-europe?hub=1081"
+  - "https://www.museothyssen.org/en/exhibitions/occult-thyssen-bornemisza-collections"
 ---
 
 # Simbología religiosa comparada
@@ -2119,6 +2123,10 @@ En el [[bwiti|Bwiti]] el ngombi o ngombo es un arpa arqueada asociada a la palab
 
 Los atributos de los dioses no forman un sistema de emblemas oficiales únicos: rayo de Zeus, tridente de Poseidón, lechuza de Atenea, tirso de Dioniso y espigas de Deméter se documentan en objetos de funciones distintas. La ausencia del atributo original en el bronce de Artemisio explica las dudas entre Zeus y Poseidón ([[griega/fundamentos/dioses-olimpicos|Dioses olímpicos]]). Un gorgoneion puede tener función apotropaica sin narrar toda la aventura de Perseo ([[griega/fundamentos/mitologia-griega|Mitología griega]]). En Roma la cornucopia no basta para distinguir a Fortuna, Concordia y otras personificaciones; el caduceo aparece también como signo de acuerdo ([[romana/fundamentos/dioses-romanos|Dioses romanos]]). El martillo de Thor está arqueológicamente atestiguado como colgante; el Vegvísir de manuscritos islandeses modernos no debe clasificarse sin más como antiguo símbolo vikingo de navegación. Las identificaciones de figuras en piedras historiadas deben mantenerse como hipótesis si no hay inscripción explicativa ([[nordica/fundamentos/mitologia-nordica|Mitología nórdica]]). [123, 918, 919, 920]
 
+## Iconografía religiosa y recepción de imágenes
+
+La figura con astas del caldero de Gundestrup no lleva nombre; su comparación con el Cernunnos inscrito del Pilar de los Nautas, explicada en [[celta/fundamentos/dioses-celtas|Dioses celtas]], debe permanecer como comparación. El ídolo de Zbruch, tratado en [[eslava/fundamentos/mitologia-eslava-baltica|Mitología eslava y báltica]], ilustra incertidumbres acerca de la datación e identificación de una pieza. Una estatua moderna no es una fotografía de un ídolo antiguo. Los bustos de filósofos reproducidos en [[griega/fundamentos/filosofia-griega-religion|Filosofía griega y religión]] suelen pertenecer a épocas posteriores a los personajes representados. En [[hermetismo/fundamentos/esoterismo-occidental|el esoterismo occidental]], las imágenes de laboratorios alquímicos y las cartas de tarot muestran cómo una iconografía adquiere nuevos significados en cada recepción. Estos casos aconsejan separar el soporte material, su fecha, el motivo representado y la interpretación atribuida por un especialista o una comunidad. Una imagen evocadora no proporciona por sí sola una prueba de continuidad religiosa. [921, 922, 923, 924]
+
 ## Fuentes
 
 - The Metropolitan Museum of Art. [The Art of South and Southeast Asia: A Resource for Educators](https://resources.metmuseum.org/resources/metpublications/pdf/The_Art_of_South_and_Southeast_Asia_A_Resource_for_Educators.pdf). Apartados de iconografía budista.
@@ -3164,3 +3172,8 @@ Los atributos de los dioses no forman un sistema de emblemas oficiales únicos: 
 918. [Metropolitan Museum of Art, Greek Gods and Religious Practices](https://www.metmuseum.org/essays/greek-gods-and-religious-practices).
 919. [Apolonio de Rodas, Argonáutica, libro IV](https://www.theoi.com/Text/ApolloniusRhodius4.html).
 920. [Historiska museet, Sources for Norse Mythology](https://historiska.se/en/explore-history/history-hub/sources-for-norse-mythology/).
+
+921. [Harvard University, The Gundestrup Cauldron](https://harvardcelts.omeka.fas.harvard.edu/items/show/11).
+922. [Norbertas Vėlius (ed.), Baltų religijos ir mitologijos šaltiniai, vol. I, Biblioteca Nacional de Lituania](https://melc.lnb.lt/img/cms/E_leidiniai/Velius_Baltu_1t.pdf).
+923. [UNESCO, The Derveni Papyrus: The Oldest Book of Europe](https://www.unesco.org/en/memory-world/derveni-papyrus-oldest-book-europe?hub=1081).
+924. [Museo Nacional Thyssen-Bornemisza, The Occult in the Thyssen-Bornemisza Collections](https://www.museothyssen.org/en/exhibitions/occult-thyssen-bornemisza-collections).

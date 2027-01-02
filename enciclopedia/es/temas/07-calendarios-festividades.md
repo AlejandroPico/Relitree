@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 15847
+palabras: 15974
 fuentes:
   - "https://www.cambridge.org/core/books/abs/religions-of-the-ancient-greeks/gods-myths-and-festivals/376FA57DB72B4A4D03D45ECF77E15D7A"
   - "https://ftp.theoi.com/Text/OvidFasti1.html"
@@ -766,6 +766,10 @@ fuentes:
   - "https://iris.unipa.it/retrieve/e3ad891e-5bbe-da0e-e053-3705fe0a2b96/1988_Bassi_Current%20Anthropology.pdf"
   - "https://aujssd.ethernet.edu.et/index.php/jssd/article/view/28"
   - "https://ich.unesco.org/en/USL/enkipaata-eunoto-and-olngesherr-three-male-rites-of-passage-of-the-maasai-community-01390"
+  - "https://www.cambridge.org/core/books/abs/cambridge-history-of-religions-in-the-ancient-world/celtic-religion-in-western-and-central-europe/02590D10A0BB7E647CFC95F25C00261A"
+  - "https://www.latvia.eu/arts-culture/traditions/dainas/"
+  - "https://academic.oup.com/book/36185"
+  - "https://www.cambridge.org/core/books/cambridge-handbook-of-western-mysticism-and-esotericism/3CFAF3E2E8B04327C45BD2F158AD99A5"
 ---
 
 # Calendarios y festividades del mundo
@@ -2010,6 +2014,10 @@ Diferentes ramas del [[bwiti|Bwiti]] organizan vigilias y reuniones de iniciaci�
 
 Las Panateneas, las Dionisias, las fiestas de Eleusis y las competiciones de Olimpia pertenecían a calendarios de ciudades o santuarios determinados; no todos los meses griegos coinciden entre sí ni con el calendario gregoriano ([[griega/fundamentos/dioses-olimpicos|Dioses olímpicos]]). El rapto de Perséfone articula interpretaciones agrarias y de separación, sin establecer una regla universal de la duración de cada estación ([[griega/fundamentos/mitologia-griega|Mitología griega]]). Los fastos romanos permiten identificar las Parilia de abril, Vestalia de junio, Saturnales de diciembre y festividades vinculadas a dioses especializados; su duración y contenido cambiaron con el tiempo ([[romana/fundamentos/dioses-romanos|Dioses romanos]]). Las referencias nórdicas a celebraciones como dísablót o álfablót son de procedencias distintas y no permiten construir un calendario pagano escandinavo completo con equivalencias gregorianas fijas ([[nordica/fundamentos/mitologia-nordica|Mitología nórdica]]). El mito cosmológico del Sol y la Luna no basta para asignar fechas rituales históricas. [810, 811, 812, 813]
 
+## Calendarios, fiestas y formas modernas de reconstrucción
+
+El calendario de Coligny, comentado en [[celta/fundamentos/dioses-celtas|Dioses celtas]], aporta una prueba material del cómputo temporal galo, no una rueda anual de ocho celebraciones universales. Samhain, Beltane y otras fechas insulares requieren estudiar su documentación medieval y moderna. En [[eslava/fundamentos/mitologia-eslava-baltica|Mitología eslava y báltica]], las fiestas de verano como Jāņi, Joninės y las celebraciones relacionadas con Kupala combinan tradiciones locales, calendarios cristianos y reelaboraciones culturales. [[griega/fundamentos/filosofia-griega-religion|Filosofía griega y religión]] recuerda que el calendario cívico de la polis y la teología de un filósofo pertenecen a planos distintos. En [[hermetismo/fundamentos/esoterismo-occidental|el esoterismo occidental]], los calendarios astrológicos y las festividades de sociedades modernas deben situarse dentro de las tradiciones concretas que los utilizaron. La semejanza de fechas solares no demuestra que diferentes comunidades celebrasen la misma fiesta con idéntico ritual o significado. [814, 815, 816, 817]
+
 ## Fuentes
 
 - U.S. Naval Observatory. [Introduction to Calendars](https://aa.usno.navy.mil/faq/calendars).
@@ -2931,3 +2939,8 @@ Las Panateneas, las Dionisias, las fiestas de Eleusis y las competiciones de Oli
 811. [Ovidio, Fastos, libro I](https://ftp.theoi.com/Text/OvidFasti1.html).
 812. [LacusCurtius, University of Chicago, Dies (Smith, Dictionary of Greek and Roman Antiquities, 1875; fuente historiográfica antigua)](https://penelope.uchicago.edu/Thayer/E/Roman/Texts/secondary/SMIGRA%2A/Dies.html).
 813. [Historiska museet, Norse Religion in the Viking Age](https://historiska.se/en/explore-history/history-hub/norse-religion-in-the-viking-age/).
+
+814. [Cambridge History of Religions in the Ancient World, Celtic Religion in Western and Central Europe](https://www.cambridge.org/core/books/abs/cambridge-history-of-religions-in-the-ancient-world/celtic-religion-in-western-and-central-europe/02590D10A0BB7E647CFC95F25C00261A).
+815. [Latvia.eu, Dainas](https://www.latvia.eu/arts-culture/traditions/dainas/).
+816. [Oxford University Press, Greek Popular Religion in Greek Philosophy](https://academic.oup.com/book/36185).
+817. [The Cambridge Handbook of Western Mysticism and Esotericism](https://www.cambridge.org/core/books/cambridge-handbook-of-western-mysticism-and-esotericism/3CFAF3E2E8B04327C45BD2F158AD99A5).

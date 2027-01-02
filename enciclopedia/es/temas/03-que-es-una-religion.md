@@ -1,7 +1,7 @@
 ---
 estado: completo
 fase: E01
-palabras: 7870
+palabras: 8002
 ficha_resumen: {"Objeto": "Historia y usos de la categoría de religión", "Enfoques": "Definiciones sustantivas, funcionales e históricas", "Lectura de datos": "Afiliación, práctica y creencias"}
 fuentes:
   - "https://www.metmuseum.org/essays/greek-gods-and-religious-practices"
@@ -122,6 +122,10 @@ fuentes:
   - "https://exhibitions.kelsey.lsa.umich.edu/graffiti-el-kurru/religion.php"
   - "https://www.nature.com/articles/s41467-023-40198-w"
   - "https://dialnet.unirioja.es/servlet/articulo?codigo=1418182"
+  - "https://www.cambridge.org/core/books/abs/cambridge-history-of-religions-in-the-ancient-world/celtic-religion-in-western-and-central-europe/02590D10A0BB7E647CFC95F25C00261A"
+  - "https://www.cambridge.org/core/books/abs/handbook-of-religions-in-ancient-europe/slavic-religion/A338CEFA62CFED01A38DD023230A69E5"
+  - "https://academic.oup.com/book/36185"
+  - "https://www.cambridge.org/core/books/esotericism-and-theacademy/4532A70CA2235EED1DD9FD7F5BCAC100"
 ---
 
 # Qué es una religión: definiciones y debates
@@ -470,6 +474,10 @@ El [[bwiti|Bwiti]] comprende instituciones iniciáticas tsogo y próximas, ramas
 
 Los estudios [[griega/fundamentos/dioses-olimpicos|Dioses olímpicos]], [[griega/fundamentos/mitologia-griega|Mitología griega]], [[romana/fundamentos/dioses-romanos|Dioses romanos]] y [[nordica/fundamentos/mitologia-nordica|Mitología nórdica]] ejemplifican religiones en las que no existe un credo unitario. En Grecia el conjunto de doce olímpicos no excluía deidades locales ni ninfales; en Roma los Lares, Penates y númenes de la casa coexistían con los colegios sacerdotales y las tríadas cívicas. El relato épico grecolatino no equivalía a un calendario de sacrificios. En Escandinavia, la distinción literaria entre Ases y Vanes no prueba una división histórica entre dos iglesias o pueblos. Las fuentes poéticas medievales no son testimonios rituales inmediatos. Es pertinente separar la actividad de narrar mitos, las instituciones que organizan relaciones con poderes sobrenaturales y las prácticas de comunidades concretas. Esta diferenciación permite estudiar cambios de culto sin asumir que una nueva narración implica necesariamente la sustitución de una religión por otra. [116, 117, 118]
 
+## Religiones antiguas y tradiciones de conocimiento reservado
+
+Los estudios [[celta/fundamentos/dioses-celtas|Dioses celtas]] y [[eslava/fundamentos/mitologia-eslava-baltica|Mitología eslava y báltica]] muestran los límites de definir una religión por un panteón cerrado. Las dedicaciones provinciales, los centros de culto y las canciones admiten distintas formas de autoridad y de vínculo con lo sagrado. [[griega/fundamentos/filosofia-griega-religion|Filosofía griega y religión]] permite distinguir crítica de los relatos míticos, participación ritual y elaboración de principios metafísicos: ninguna de esas actividades expresa necesariamente las otras dos. En [[hermetismo/fundamentos/esoterismo-occidental|Esoterismo occidental: historia]], la clasificación es todavía más compleja. Incluye asociaciones iniciáticas, tradiciones filosóficas y nuevas religiones sin constituir una institución única. La existencia de información reservada no permite por sí sola clasificar como esotérica cualquier religión. Para comparar estos casos, conviene identificar instituciones, prácticas, autodenominaciones y vocabularios de la documentación, y diferenciar una categoría historiográfica de la identidad reivindicada por una comunidad. [119, 120, 121, 122]
+
 ## Fuentes
 
 1. Kevin Schilbrack. [The Concept of Religion](https://plato.stanford.edu/entries/concept-religion/). Stanford Encyclopedia of Philosophy.
@@ -593,3 +601,8 @@ Los estudios [[griega/fundamentos/dioses-olimpicos|Dioses olímpicos]], [[griega
 116. [Metropolitan Museum of Art, Greek Gods and Religious Practices](https://www.metmuseum.org/essays/greek-gods-and-religious-practices).
 117. [Mary Beard, John North y Simon Price, Religions of Rome: The Deities of Rome](https://www.cambridge.org/core/books/abs/religions-of-rome/deities-of-rome/0BC18738CB06E2CAB07012BEB457BEEB).
 118. [Historiska museet, Sources for Norse Mythology](https://historiska.se/en/explore-history/history-hub/sources-for-norse-mythology/).
+
+119. [Cambridge History of Religions in the Ancient World, Celtic Religion in Western and Central Europe](https://www.cambridge.org/core/books/abs/cambridge-history-of-religions-in-the-ancient-world/celtic-religion-in-western-and-central-europe/02590D10A0BB7E647CFC95F25C00261A).
+120. [Handbook of Religions in Ancient Europe, Slavic Religion (Cambridge University Press)](https://www.cambridge.org/core/books/abs/handbook-of-religions-in-ancient-europe/slavic-religion/A338CEFA62CFED01A38DD023230A69E5).
+121. [Oxford University Press, Greek Popular Religion in Greek Philosophy](https://academic.oup.com/book/36185).
+122. [Wouter J. Hanegraaff, Esotericism and the Academy: Rejected Knowledge in Western Culture](https://www.cambridge.org/core/books/esotericism-and-theacademy/4532A70CA2235EED1DD9FD7F5BCAC100).

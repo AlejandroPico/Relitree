@@ -4,6 +4,8 @@ El registro de entregas recoge el trabajo incorporado. Las fases pendientes deta
 
 ## Registro de entregas
 
+- [x] Relitree 1.8.220. E60.5–E60.8: Dioses celtas (9407 palabras de cuerpo, 12 recursos visuales documentales y 22 referencias numeradas); Mitología eslava y báltica (7094 palabras de cuerpo, 12 recursos visuales documentales y 21 referencias numeradas); Filosofía griega y religión (6175 palabras de cuerpo, 12 recursos visuales documentales y 28 referencias numeradas); Esoterismo occidental: historia (6259 palabras de cuerpo, 12 recursos visuales documentales y 23 referencias numeradas). Total: 28935 palabras de cuerpo, 48 recursos visuales distintos (fotografías, facsímiles y grabados históricos con crédito, licencia y procedencia) y 94 referencias; ningún esquema nuevo. Catálogo céltico regional con perfiles de dioses y figuras míticas, distinción entre culturas eslavas y bálticas, filosofía griega desde los presocráticos al neoplatonismo y la recepción, y recorrido histórico del esoterismo occidental. Índices de Fundamentos y enlace cruzado desde religión báltica. Actualización acumulativa de E01 (03–10). E60 cerrada (8/8). Siguiente: Arte y rito del Paleolítico superior europeo (E61.1, eur-paleo).
+
 - [x] Relitree 1.8.219. E60.1–E60.4: Dioses olímpicos (8195 palabras de cuerpo, 12 fotografías documentales distintas, 26 referencias numeradas); Mitología griega (6187 palabras de cuerpo, 12 fotografías documentales distintas, 27 referencias numeradas); Dioses romanos (8287 palabras de cuerpo, 13 fotografías documentales distintas, 25 referencias numeradas); Mitología nórdica (8236 palabras de cuerpo, 13 fotografías documentales distintas, 28 referencias numeradas). Total: 30905 palabras de cuerpo y 50 fotografías documentales con autor, licencia y procedencia; ningún esquema nuevo. Catálogos individuales de deidades griegas y romanas, distinción entre mitos y cultos, variantes narrativas, iconografía y fuentes antiguas y académicas; mitología nórdica con límites documentales de las Eddas y de la reconstrucción cosmológica. Actualización acumulativa de E01 (03–10). E60: 4/8. Siguiente: Dioses celtas (E60.5).
 
 - [x] Relitree 1.8.218. E59.6: Bwiti, 13009 palabras de cuerpo, 13 fotografías documentales distintas con atribución y licencia, ningún esquema nuevo y 52 referencias numeradas. Comprende tradición tsogo, babongo, Nkomi, Disumba, Misoko y congregaciones fang; memoria ancestral, byeri, Nyingwan Mbege, nganga, iniciaciones, ngombi, archivos musicales, misión, pluralismo, turismo, conservación y conocimientos colectivos. Distingue la fecha convencional de 1890, la arqueología de Lopé, las variantes cristianizadas, los objetos de contexto y la ausencia de censo; documenta el riesgo clínico de la ibogaína sin instrucciones de consumo. Actualización acumulativa de E01 (03–10), resumen, alias y semilla. E59 cerrada (6/6). Siguiente: Dioses olímpicos (E60.1).
@@ -962,7 +964,7 @@ El registro de entregas recoge el trabajo incorporado. Las fases pendientes deta
 - E49–E52 · China, Japón y Corea
 - E53–E55 · Irán y Oriente Próximo antiguo
 - [x] E56–E59 · África (cerradas; E59 completada en 1.8.218)
-- E60–E64 · Europa antigua, filosofía y esoterismo (E60: 4/8; siguiente E60.5 Dioses celtas)
+- E60–E64 · Europa antigua, filosofía y esoterismo (E60 cerrada, 8/8; siguiente E61.1 Arte y rito del Paleolítico superior europeo)
 - E65–E66 · Asia central, meridional y Sudeste
 - E67–E73 · Américas
 - E74–E76 · Oceanía

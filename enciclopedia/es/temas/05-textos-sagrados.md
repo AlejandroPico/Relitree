@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 17229
+palabras: 17361
 fuentes:
   - "https://www.theoi.com/Text/HesiodTheogony.html"
   - "https://www.theoi.com/Text/HomericHymns1.html"
@@ -923,6 +923,10 @@ fuentes:
   - "https://onlinelibrary.wiley.com/doi/10.1002/9781119399919.eahaa00443"
   - "https://gredos.usal.es/handle/10366/128534?locale-attribute=es&show=full"
   - "https://doi.org/10.36707/palaeohispanica.v24i1.600"
+  - "https://www.library.wales/discover-learn/digital-exhibitions/manuscripts/the-middle-ages/white-book-of-rhydderch"
+  - "https://www.unesco.org/en/memory-world/dainu-skapis-cabinet-folksongs"
+  - "https://www.unesco.org/en/memory-world/derveni-papyrus-oldest-book-europe?hub=1081"
+  - "https://www.cambridge.org/core/books/magic-science-and-religion-in-early-modern-europe/hermeticism-the-cabala-and-the-search-for-ancient-wisdom/A34EAAD6820340AD3F27F1297127F506"
 ---
 
 # Textos sagrados del mundo comparados
@@ -2199,6 +2203,10 @@ El [[bwiti|Bwiti]] transmite enseñanzas, narraciones de origen y fórmulas en r
 
 [[griega/fundamentos/mitologia-griega|Mitología griega]] distingue la épica homérica, la genealogía hesiódica, los himnos de diferentes fechas y la tragedia ateniense. La Biblioteca de Pseudo-Apolodoro reúne versiones, no un canon obligatorio leído por todos los fieles. En [[griega/fundamentos/dioses-olimpicos|Dioses olímpicos]] se compara la literatura de parentescos con las dedicatorias e inscripciones cultuales. En Roma, los fastos y calendarios, la poesía de Ovidio, los testimonios de Varrón conservados por escritores posteriores y las actas de colegios sacerdotales tienen autoridad, usos y perspectivas distintas ([[romana/fundamentos/dioses-romanos|Dioses romanos]]). En [[nordica/fundamentos/mitologia-nordica|Mitología nórdica]], la Edda poética designa un conjunto de textos con transmisión diversa; la Edda de Snorri, del siglo XIII, explica en parte la poética escáldica para un lector medieval. Saxo Gramático ofrece otras versiones en latín, especialmente sobre Baldr. Debe distinguirse la fecha de composición del motivo, la redacción del texto y el manuscrito conservado. [968, 969, 970, 971, 972]
 
+## Manuscritos, canciones y autoridades textuales en Europa
+
+En [[celta/fundamentos/dioses-celtas|la mitología celta]], el Libro de Leinster y el Libro Blanco de Rhydderch transmiten repertorios narrativos medievales; no son escrituras litúrgicas de todo el mundo celta de la Edad del Hierro. [[eslava/fundamentos/mitologia-eslava-baltica|La documentación eslava y báltica]] presenta crónicas de autores cristianos y colecciones de tradiciones orales, entre las que destacan las dainas letonas. No se conserva un canon panbáltico o paneslavo. El papiro de Derveni, tratado en [[griega/fundamentos/filosofia-griega-religion|Filosofía griega y religión]], documenta una antigua práctica de interpretación filosófica de versos religiosos. En [[hermetismo/fundamentos/esoterismo-occidental|el esoterismo occidental]] aparecen tratados atribuidos a autoridades prestigiosas y obras que reivindican transmisiones reservadas. La autenticidad de un manuscrito y la veracidad de su atribución son cuestiones distintas. Los repertorios de narraciones, comentarios y tratados requieren reconocer el género, la fecha y las transformaciones introducidas por los lectores. [973, 974, 975, 976]
+
 ## Fuentes
 
 - UNESCO. [Tradition of Vedic chanting](https://ich.unesco.org/en/RL/vedic-chanting-00062).
@@ -3299,3 +3307,8 @@ El [[bwiti|Bwiti]] transmite enseñanzas, narraciones de origen y fórmulas en r
 970. [Ovidio, Fastos, libro I](https://ftp.theoi.com/Text/OvidFasti1.html).
 971. [Oxford Bibliographies, Snorra Edda](https://academic.oup.com/reference/62384/reference-article-abstract/555068304).
 972. [Cambridge University Press, Poetics and Grammatica 2: The Edda of Snorri Sturluson](https://www.cambridge.org/core/books/abs/history-of-old-norse-poetry-and-poetics/poetics-and-grammatica-2-the-edda-of-snorri-sturluson/020EB165A2A856C980DB55F2541F50F4).
+
+973. [National Library of Wales, The White Book of Rhydderch](https://www.library.wales/discover-learn/digital-exhibitions/manuscripts/the-middle-ages/white-book-of-rhydderch).
+974. [UNESCO, Dainu skapis – Cabinet of Folksongs, Memoria del Mundo](https://www.unesco.org/en/memory-world/dainu-skapis-cabinet-folksongs).
+975. [UNESCO, The Derveni Papyrus: The Oldest Book of Europe](https://www.unesco.org/en/memory-world/derveni-papyrus-oldest-book-europe?hub=1081).
+976. [Magic, Science and Religion in Early Modern Europe, Hermeticism, the Cabala and the Search for Ancient Wisdom (Cambridge University Press)](https://www.cambridge.org/core/books/magic-science-and-religion-in-early-modern-europe/hermeticism-the-cabala-and-the-search-for-ancient-wisdom/A34EAAD6820340AD3F27F1297127F506).

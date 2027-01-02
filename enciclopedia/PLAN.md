@@ -1347,7 +1347,9 @@ Las primeras entregas cubren los movimientos judíos modernos. Los Saduceos se s
 
 ## Fase E60 · Europa antigua, filosofía y esoterismo · Fundamentos
 
-**Progreso: 4/8.**
+**Fase completada (8/8).**
+
+**Entrega 60.5–60.8.** Relitree 1.8.220. E60.5–E60.8: Dioses celtas (9407 palabras de cuerpo, 12 recursos visuales documentales y 22 referencias numeradas); Mitología eslava y báltica (7094 palabras de cuerpo, 12 recursos visuales documentales y 21 referencias numeradas); Filosofía griega y religión (6175 palabras de cuerpo, 12 recursos visuales documentales y 28 referencias numeradas); Esoterismo occidental: historia (6259 palabras de cuerpo, 12 recursos visuales documentales y 23 referencias numeradas). Total: 28935 palabras de cuerpo, 48 recursos visuales distintos (fotografías, facsímiles y grabados históricos con crédito, licencia y procedencia) y 94 referencias; ningún esquema nuevo. Catálogo céltico regional con perfiles de dioses y figuras míticas, distinción entre culturas eslavas y bálticas, filosofía griega desde los presocráticos al neoplatonismo y la recepción, y recorrido histórico del esoterismo occidental. Índices de Fundamentos y enlace cruzado desde religión báltica. Actualización acumulativa de E01 (03–10). E60 cerrada (8/8). Siguiente: Arte y rito del Paleolítico superior europeo (E61.1, eur-paleo).
 
 **Entrega 60.1–60.4.** Relitree 1.8.219. E60.1–E60.4: Dioses olímpicos (8195 palabras de cuerpo, 12 fotografías documentales distintas, 26 referencias numeradas); Mitología griega (6187 palabras de cuerpo, 12 fotografías documentales distintas, 27 referencias numeradas); Dioses romanos (8287 palabras de cuerpo, 13 fotografías documentales distintas, 25 referencias numeradas); Mitología nórdica (8236 palabras de cuerpo, 13 fotografías documentales distintas, 28 referencias numeradas). Total: 30905 palabras de cuerpo y 50 fotografías documentales con autor, licencia y procedencia; ningún esquema nuevo. Catálogos individuales de deidades griegas y romanas, distinción entre mitos y cultos, variantes narrativas, iconografía y fuentes antiguas y académicas; mitología nórdica con límites documentales de las Eddas y de la reconstrucción cosmológica. Actualización acumulativa de E01 (03–10). E60: 4/8. Siguiente: Dioses celtas (E60.5).
 
@@ -1355,10 +1357,10 @@ Las primeras entregas cubren los movimientos judíos modernos. Los Saduceos se s
 - [x] [Mitología griega](es/religiones/griega/fundamentos/mitologia-griega.md) · 6187 palabras, 12 fotografías y 27 referencias (E60.2, 1.8.219).
 - [x] [Dioses romanos](es/religiones/romana/fundamentos/dioses-romanos.md) · 8287 palabras, 13 fotografías y 25 referencias (E60.3, 1.8.219).
 - [x] [Mitología nórdica](es/religiones/nordica/fundamentos/mitologia-nordica.md) · 8236 palabras, 13 fotografías y 28 referencias (E60.4, 1.8.219).
-- Dioses celtas
-- Mitología eslava y báltica
-- Filosofía griega y religión
-- Esoterismo occidental: historia
+- [x] [Dioses celtas](es/religiones/celta/fundamentos/dioses-celtas.md) · 9407 palabras, 12 recursos visuales y 22 referencias (E60.5, 1.8.220).
+- [x] [Mitología eslava y báltica](es/religiones/eslava/fundamentos/mitologia-eslava-baltica.md) · 7094 palabras, 12 recursos visuales y 21 referencias (E60.6, 1.8.220).
+- [x] [Filosofía griega y religión](es/religiones/griega/fundamentos/filosofia-griega-religion.md) · 6175 palabras, 12 recursos visuales y 28 referencias (E60.7, 1.8.220).
+- [x] [Esoterismo occidental: historia](es/religiones/hermetismo/fundamentos/esoterismo-occidental.md) · 6259 palabras, 12 recursos visuales y 23 referencias (E60.8, 1.8.220).
 
 ## Fase E61 · Europa antigua, filosofía y esoterismo · tradiciones (1/4)
 

@@ -1,7 +1,7 @@
 ---
 estado: completo
 fase: E01
-palabras: 9455
+palabras: 9592
 ficha_resumen: {"Objeto": "Evidencias arqueológicas anteriores a los testimonios escritos", "Casos": "África meridional, Asia occidental, meridional, oriental y sudoriental; Europa", "Método": "Contexto, datación e interpretación"}
 fuentes:
   - "https://www.cambridge.org/core/books/abs/cambridge-history-of-religions-in-the-ancient-world/mycenaean-religion/C753870641D148BB4A49DBCBDA1AD919"
@@ -210,6 +210,10 @@ fuentes:
   - "https://whc.unesco.org/es/list/1073/"
   - "https://pmc.ncbi.nlm.nih.gov/articles/PMC11252820/"
   - "https://www.nature.com/articles/s41467-023-40198-w"
+  - "https://www.oeaw.ac.at/en/oeai/research/classical-studies/religious-studies/fercan-fontes-epigraphici-religionum-celticarum-antiquarum"
+  - "https://melc.lnb.lt/img/cms/E_leidiniai/Velius_Baltu_1t.pdf"
+  - "https://plato.stanford.edu/entries/presocratics/"
+  - "https://www.cambridge.org/core/books/esotericism-and-theacademy/4532A70CA2235EED1DD9FD7F5BCAC100"
 ---
 
 # Los orígenes del pensamiento religioso en la prehistoria
@@ -692,6 +696,10 @@ En [[bwiti|Bwiti]] los relatos de origen y las relaciones con los pueblos forest
 
 La identificación de nombres divinos en tablillas micénicas de Lineal B es evidencia de actividad administrativa y cultual; no conserva una Teogonía completa del segundo milenio a. C. Los estudios [[griega/fundamentos/dioses-olimpicos|Dioses olímpicos]] y [[griega/fundamentos/mitologia-griega|Mitología griega]] diferencian estos testimonios de las composiciones monumentales arcaicas y del teatro clásico. Las narraciones romanas de Eneas y Rómulo tampoco documentan por sí solas acontecimientos de la prehistoria del Lacio (véase [[romana/fundamentos/dioses-romanos|Dioses romanos]]). El análisis de amuletos, piedras historiadas y enterramientos escandinavos ofrece un horizonte distinto del de manuscritos islandeses del siglo XIII. La escena de pesca de Altuna es comparable con relatos de Thor y Jörmungandr, pero el conjunto de figuraciones nórdicas no permite reconstruir una cosmología completa para la Edad del Hierro (véase [[nordica/fundamentos/mitologia-nordica|Mitología nórdica]]). En los tres casos son esenciales la datación de cada artefacto, la procedencia y la distinción entre semejanza iconográfica e identificación segura. [260, 261, 262]
 
+## Testimonios materiales y reconstrucción del pasado religioso europeo
+
+La religión celta deja conjuntos de inscripciones, depósitos y representaciones figurativas que rara vez conservan una narración completa. El [[celta/fundamentos/dioses-celtas|catálogo céltico]] confronta esa situación con textos insulares medievales. En [[eslava/fundamentos/mitologia-eslava-baltica|las tradiciones eslavas y bálticas]] hay que distinguir crónicas latinas y eslavas, arqueología, literatura oral y recreaciones contemporáneas. Ninguna permite deducir automáticamente una religión panregional primitiva. El estudio [[griega/fundamentos/filosofia-griega-religion|de la filosofía griega]] evidencia el uso de marcos poéticos y religiosos dentro de argumentaciones acerca de la naturaleza. El [[hermetismo/fundamentos/esoterismo-occidental|esoterismo occidental]] ofrece un caso posterior de reinvención de los orígenes mediante traducciones y atribuciones prestigiosas. Las genealogías simbólicas pueden tener gran significado religioso sin ser cronologías verificadas. Para investigar las primeras concepciones religiosas se necesitan materiales datados, contextos de hallazgo, crítica documental y una declaración explícita de la incertidumbre allí donde no se conserva la voz de los practicantes. [263, 264, 265, 266]
+
 ## Fuentes
 
 1. Smithsonian Institution, Human Origins Program. [Burial](https://humanorigins.si.edu/evidence/behavior/burial).
@@ -996,3 +1004,8 @@ La identificación de nombres divinos en tablillas micénicas de Lineal B es evi
 260. [Cambridge History of Religions in the Ancient World, Mycenaean Religion](https://www.cambridge.org/core/books/abs/cambridge-history-of-religions-in-the-ancient-world/mycenaean-religion/C753870641D148BB4A49DBCBDA1AD919).
 261. [UNESCO, yacimiento arqueológico de Troya](https://whc.unesco.org/en/list/849).
 262. [Historiska museet, Sources for Norse Mythology](https://historiska.se/en/explore-history/history-hub/sources-for-norse-mythology/).
+
+263. [Academia Austríaca de Ciencias, FERCAN (Fontes epigraphici religionum Celticarum antiquarum)](https://www.oeaw.ac.at/en/oeai/research/classical-studies/religious-studies/fercan-fontes-epigraphici-religionum-celticarum-antiquarum).
+264. [Norbertas Vėlius (ed.), Baltų religijos ir mitologijos šaltiniai, vol. I, Biblioteca Nacional de Lituania](https://melc.lnb.lt/img/cms/E_leidiniai/Velius_Baltu_1t.pdf).
+265. [Stanford Encyclopedia of Philosophy, Presocratic Philosophy](https://plato.stanford.edu/entries/presocratics/).
+266. [Wouter J. Hanegraaff, Esotericism and the Academy: Rejected Knowledge in Western Culture](https://www.cambridge.org/core/books/esotericism-and-theacademy/4532A70CA2235EED1DD9FD7F5BCAC100).
