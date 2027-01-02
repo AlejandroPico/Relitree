@@ -1,8 +1,13 @@
 ---
 estado: borrador
 fase: E01
-palabras: 16757
+palabras: 16890
 fuentes:
+  - "https://www.cambridge.org/core/books/abs/religions-of-the-ancient-greeks/gods-myths-and-festivals/376FA57DB72B4A4D03D45ECF77E15D7A"
+  - "https://www.cambridge.org/core/books/abs/cambridge-history-of-classical-literature/tragedy/45CED75F32638A0390E0F76BF8421A8C"
+  - "https://www.cambridge.org/core/books/abs/religions-of-rome/deities-of-rome/0BC18738CB06E2CAB07012BEB457BEEB"
+  - "https://www.cambridge.org/core/books/abs/meeting-the-other-in-norse-myth-and-legend/sources/83764A94337B5B06F35F8741D0ECF147"
+  - "https://www.cambridge.org/core/books/abs/history-of-old-norse-poetry-and-poetics/poetics-and-grammatica-2-the-edda-of-snorri-sturluson/020EB165A2A856C980DB55F2541F50F4"
   - "https://library.au.int/rites-et-croyances-des-peuples-du-gabon-essai-sur-les-pratiques-religieuses-dautrefois-et-4"
   - "https://www.persee.fr/doc/jafr_0399-0346_1979_num_49_2_1984"
   - "https://press.princeton.edu/books/paperback/9780691655239/bwiti"
@@ -2350,6 +2355,10 @@ El estudio del [[zar|culto zar]] incluye a Michel Leiris en Gondar, Janice Boddy
 
 El estudio de [[bwiti|Bwiti]] comprende aportaciones complementarias: Raponda-Walker y Sillans (1962) documentaron el marco regional; Gaulme (1979) reconstruyó la trayectoria nkomi; Fernandez (1982) examinó la imaginación religiosa fang; Mary (1999) estudió la transformación de símbolos; Bonhomme (2005–2008) analizó la percepción, las emociones y la trayectoria Misoko; Chabloz (2009) investigó el turismo iniciático. Bonhomme, De Ruyter y Moussavou (2012) estudiaron las relaciones de los babongo con sociedades vecinas. [1138, 1139, 1140, 1141, 1142, 1143, 1144, 1145, 1146]
 
+## Historia de la investigación: panteones antiguos y fuentes medievales
+
+La reconstrucción de los dioses griegos utiliza en conjunto poesía arcaica, inscripciones, análisis de ofrendas y arqueología de santuarios; la iconografía no puede resolverse por analogía visual aislada ([[griega/fundamentos/dioses-olimpicos|Dioses olímpicos]]). Las variantes de la Teogonía, los himnos, la épica y la tragedia muestran que las reconstrucciones cronológicas totales del mito son productos editoriales modernos ([[griega/fundamentos/mitologia-griega|Mitología griega]]). Beard, North y Price examinan los cultos romanos en sus contextos institucionales, cronológicos y provinciales, en lugar de considerar los nombres latinos como simples traducciones del panteón griego ([[romana/fundamentos/dioses-romanos|Dioses romanos]]). Para las religiones nórdicas, la distinción metodológica entre composiciones poéticas, exposición cristiana medieval de Snorri, latín de Saxo y datos materiales explica las controversias sobre la identificación de escenas, divinidades y regiones cósmicas. Los estudios de la transmisión escáldica complementan, pero no sustituyen, la arqueología ([[nordica/fundamentos/mitologia-nordica|Mitología nórdica]]). [1147, 1148, 1149, 1150, 1151]
+
 ## Fuentes
 
 - Talal Asad. [Genealogies of Religion](https://www.press.jhu.edu/books/title/1644/genealogies-religion). Johns Hopkins University Press, 1993.
@@ -3638,3 +3647,9 @@ El estudio de [[bwiti|Bwiti]] comprende aportaciones complementarias: Raponda-Wa
 1144. [Julien Bonhomme, Des pleurs ou des coups: affects et relations dans l’initiation au Bwete Misoko (Gabon), Systèmes de pensée en Afrique noire 18, 2008, 133–163](https://journals.openedition.org/span/pdf/785).
 1145. [Nadège Chabloz, Tourisme et primitivisme: initiations au bwiti et à l’iboga (Gabon), Cahiers d’études africaines (2009)](https://journals.openedition.org/etudesafricaines/pdf/18752).
 1146. [Julien Bonhomme, Magali De Ruyter y Guy-Max Moussavou, Blurring the Lines: Ritual and Relationships between Babongo Pygmies and Their Neighbours (Gabon), Anthropos 107(2), 2012, 387–406](https://www.anthropos.eu/anthropos/journal/abstracts/1072/02-julien-bonhomme.php).
+
+1147. [Cambridge University Press, Gods, Myths and Festivals, Religions of the Ancient Greeks](https://www.cambridge.org/core/books/abs/religions-of-the-ancient-greeks/gods-myths-and-festivals/376FA57DB72B4A4D03D45ECF77E15D7A).
+1148. [Cambridge History of Classical Literature, Tragedy](https://www.cambridge.org/core/books/abs/cambridge-history-of-classical-literature/tragedy/45CED75F32638A0390E0F76BF8421A8C).
+1149. [Mary Beard, John North y Simon Price, Religions of Rome: The Deities of Rome](https://www.cambridge.org/core/books/abs/religions-of-rome/deities-of-rome/0BC18738CB06E2CAB07012BEB457BEEB).
+1150. [John McKinnell, Meeting the Other in Norse Myth and Legend: Sources](https://www.cambridge.org/core/books/abs/meeting-the-other-in-norse-myth-and-legend/sources/83764A94337B5B06F35F8741D0ECF147).
+1151. [Cambridge University Press, Poetics and Grammatica 2: The Edda of Snorri Sturluson](https://www.cambridge.org/core/books/abs/history-of-old-norse-poetry-and-poetics/poetics-and-grammatica-2-the-edda-of-snorri-sturluson/020EB165A2A856C980DB55F2541F50F4).

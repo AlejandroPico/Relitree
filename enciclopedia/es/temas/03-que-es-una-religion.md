@@ -1,9 +1,12 @@
 ---
 estado: completo
 fase: E01
-palabras: 7734
+palabras: 7870
 ficha_resumen: {"Objeto": "Historia y usos de la categoría de religión", "Enfoques": "Definiciones sustantivas, funcionales e históricas", "Lectura de datos": "Afiliación, práctica y creencias"}
 fuentes:
+  - "https://www.metmuseum.org/essays/greek-gods-and-religious-practices"
+  - "https://www.cambridge.org/core/books/abs/religions-of-rome/deities-of-rome/0BC18738CB06E2CAB07012BEB457BEEB"
+  - "https://historiska.se/en/explore-history/history-hub/sources-for-norse-mythology/"
   - "https://press.princeton.edu/books/paperback/9780691655239/bwiti"
   - "https://www.editions.ehess.fr/ouvrages/ouvrage/defi-du-syncretisme/index.html"
   - "https://www.editions-msh.fr/livre/le-miroir-et-le-crane/"
@@ -463,6 +466,10 @@ El [[zar|culto zar]] no equivale a una confesión universal separada: comunidade
 
 El [[bwiti|Bwiti]] comprende instituciones iniciáticas tsogo y próximas, ramas de adivinación Misoko y congregaciones fang que reelaboran temas cristianos. Su delimitación como religión no es equivalente a la de una confesión mutuamente excluyente. No presupone una autoridad central, un fundador único ni el rechazo de otras afiliaciones. [113, 114, 115]
 
+## Politeísmo mediterráneo y mitología nórdica: comunidades, poder y relato
+
+Los estudios [[griega/fundamentos/dioses-olimpicos|Dioses olímpicos]], [[griega/fundamentos/mitologia-griega|Mitología griega]], [[romana/fundamentos/dioses-romanos|Dioses romanos]] y [[nordica/fundamentos/mitologia-nordica|Mitología nórdica]] ejemplifican religiones en las que no existe un credo unitario. En Grecia el conjunto de doce olímpicos no excluía deidades locales ni ninfales; en Roma los Lares, Penates y númenes de la casa coexistían con los colegios sacerdotales y las tríadas cívicas. El relato épico grecolatino no equivalía a un calendario de sacrificios. En Escandinavia, la distinción literaria entre Ases y Vanes no prueba una división histórica entre dos iglesias o pueblos. Las fuentes poéticas medievales no son testimonios rituales inmediatos. Es pertinente separar la actividad de narrar mitos, las instituciones que organizan relaciones con poderes sobrenaturales y las prácticas de comunidades concretas. Esta diferenciación permite estudiar cambios de culto sin asumir que una nueva narración implica necesariamente la sustitución de una religión por otra. [116, 117, 118]
+
 ## Fuentes
 
 1. Kevin Schilbrack. [The Concept of Religion](https://plato.stanford.edu/entries/concept-religion/). Stanford Encyclopedia of Philosophy.
@@ -582,3 +589,7 @@ El [[bwiti|Bwiti]] comprende instituciones iniciáticas tsogo y próximas, ramas
 113. [James W. Fernandez, Bwiti: An Ethnography of the Religious Imagination in Africa (1982), Princeton University Press](https://press.princeton.edu/books/paperback/9780691655239/bwiti).
 114. [André Mary, Le défi du syncrétisme: le travail symbolique de la religion d'Eboga (Gabon) (1999), Éditions de l’EHESS](https://www.editions.ehess.fr/ouvrages/ouvrage/defi-du-syncretisme/index.html).
 115. [Julien Bonhomme, Le Miroir et le crâne: parcours initiatique du Bwete Misoko (Gabon) (2006), Éditions de la MSH](https://www.editions-msh.fr/livre/le-miroir-et-le-crane/).
+
+116. [Metropolitan Museum of Art, Greek Gods and Religious Practices](https://www.metmuseum.org/essays/greek-gods-and-religious-practices).
+117. [Mary Beard, John North y Simon Price, Religions of Rome: The Deities of Rome](https://www.cambridge.org/core/books/abs/religions-of-rome/deities-of-rome/0BC18738CB06E2CAB07012BEB457BEEB).
+118. [Historiska museet, Sources for Norse Mythology](https://historiska.se/en/explore-history/history-hub/sources-for-norse-mythology/).

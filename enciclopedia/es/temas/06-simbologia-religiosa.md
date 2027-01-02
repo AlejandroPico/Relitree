@@ -1,8 +1,11 @@
 ---
 estado: borrador
 fase: E01
-palabras: 16487
+palabras: 16625
 fuentes:
+  - "https://www.metmuseum.org/essays/greek-gods-and-religious-practices"
+  - "https://www.theoi.com/Text/ApolloniusRhodius4.html"
+  - "https://historiska.se/en/explore-history/history-hub/sources-for-norse-mythology/"
   - "https://collections.si.edu/search/detail/edanmdm:nmafa_76-10-36?print=yes"
   - "https://www.metmuseum.org/art/collection/search/503193"
   - "https://www.metmuseum.org/art/collection/search/502965"
@@ -2112,6 +2115,10 @@ La percusión y otras formas musicales constituyen ámbitos de expresión del [[
 
 En el [[bwiti|Bwiti]] el ngombi o ngombo es un arpa arqueada asociada a la palabra musical y al mundo ancestral. La ficha de un arpa fang en el Smithsonian relaciona el instrumento con Nyingwan Mbege; el Met documenta ejemplos tsogo y fang o kele. Las piezas de relicario byeri fang y las figuras kota constituyen contexto de tradiciones ancestrales vecinas; no se atribuyen automáticamente al Bwiti. El emblema de Relitree es una representación editorial del arpa. [913, 914, 915, 916, 917]
 
+## Atributos clásicos y símbolos del mundo nórdico
+
+Los atributos de los dioses no forman un sistema de emblemas oficiales únicos: rayo de Zeus, tridente de Poseidón, lechuza de Atenea, tirso de Dioniso y espigas de Deméter se documentan en objetos de funciones distintas. La ausencia del atributo original en el bronce de Artemisio explica las dudas entre Zeus y Poseidón ([[griega/fundamentos/dioses-olimpicos|Dioses olímpicos]]). Un gorgoneion puede tener función apotropaica sin narrar toda la aventura de Perseo ([[griega/fundamentos/mitologia-griega|Mitología griega]]). En Roma la cornucopia no basta para distinguir a Fortuna, Concordia y otras personificaciones; el caduceo aparece también como signo de acuerdo ([[romana/fundamentos/dioses-romanos|Dioses romanos]]). El martillo de Thor está arqueológicamente atestiguado como colgante; el Vegvísir de manuscritos islandeses modernos no debe clasificarse sin más como antiguo símbolo vikingo de navegación. Las identificaciones de figuras en piedras historiadas deben mantenerse como hipótesis si no hay inscripción explicativa ([[nordica/fundamentos/mitologia-nordica|Mitología nórdica]]). [123, 918, 919, 920]
+
 ## Fuentes
 
 - The Metropolitan Museum of Art. [The Art of South and Southeast Asia: A Resource for Educators](https://resources.metmuseum.org/resources/metpublications/pdf/The_Art_of_South_and_Southeast_Asia_A_Resource_for_Educators.pdf). Apartados de iconografía budista.
@@ -3153,3 +3160,7 @@ En el [[bwiti|Bwiti]] el ngombi o ngombo es un arpa arqueada asociada a la palab
 915. [The Metropolitan Museum of Art, Ngombi (arched Harp), Fang/Kele, siglo XIX, n.º 502965](https://www.metmuseum.org/art/collection/search/502965).
 916. [The Metropolitan Museum of Art, Nlô byeri (reliquary guardian head), Betsi-Fang, n.º 312429](https://www.metmuseum.org/art/collection/search/312429).
 917. [Smithsonian Music, Ngombi (Harp), ficha y explicación del instrumento fang](https://music.si.edu/object-day/ngombi-harp).
+
+918. [Metropolitan Museum of Art, Greek Gods and Religious Practices](https://www.metmuseum.org/essays/greek-gods-and-religious-practices).
+919. [Apolonio de Rodas, Argonáutica, libro IV](https://www.theoi.com/Text/ApolloniusRhodius4.html).
+920. [Historiska museet, Sources for Norse Mythology](https://historiska.se/en/explore-history/history-hub/sources-for-norse-mythology/).

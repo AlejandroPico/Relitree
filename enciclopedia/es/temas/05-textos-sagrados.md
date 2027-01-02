@@ -1,8 +1,13 @@
 ---
 estado: borrador
 fase: E01
-palabras: 17092
+palabras: 17229
 fuentes:
+  - "https://www.theoi.com/Text/HesiodTheogony.html"
+  - "https://www.theoi.com/Text/HomericHymns1.html"
+  - "https://ftp.theoi.com/Text/OvidFasti1.html"
+  - "https://academic.oup.com/reference/62384/reference-article-abstract/555068304"
+  - "https://www.cambridge.org/core/books/abs/history-of-old-norse-poetry-and-poetics/poetics-and-grammatica-2-the-edda-of-snorri-sturluson/020EB165A2A856C980DB55F2541F50F4"
   - "https://press.princeton.edu/books/paperback/9780691655239/bwiti"
   - "https://www.editions.ehess.fr/ouvrages/ouvrage/defi-du-syncretisme/index.html"
   - "https://www.editions-msh.fr/livre/le-miroir-et-le-crane/"
@@ -2190,6 +2195,10 @@ En las redes del [[zar|zar]], los nombres y los relatos de espíritus, los reper
 
 El [[bwiti|Bwiti]] transmite enseñanzas, narraciones de origen y fórmulas en redes iniciáticas. No existe un canon escrito único para el Disumba, el Misoko y las congregaciones fang; algunas de estas últimas reelaboran personajes y narraciones bíblicos. Las grabaciones de cantos y alabanzas al ngombi documentadas por el CREM son fuentes sonoras contextualizadas, no textos canónicos de todo el Bwiti. [963, 964, 965, 966, 967]
 
+## Poemas griegos, fastos romanos y transmisión de las Eddas
+
+[[griega/fundamentos/mitologia-griega|Mitología griega]] distingue la épica homérica, la genealogía hesiódica, los himnos de diferentes fechas y la tragedia ateniense. La Biblioteca de Pseudo-Apolodoro reúne versiones, no un canon obligatorio leído por todos los fieles. En [[griega/fundamentos/dioses-olimpicos|Dioses olímpicos]] se compara la literatura de parentescos con las dedicatorias e inscripciones cultuales. En Roma, los fastos y calendarios, la poesía de Ovidio, los testimonios de Varrón conservados por escritores posteriores y las actas de colegios sacerdotales tienen autoridad, usos y perspectivas distintas ([[romana/fundamentos/dioses-romanos|Dioses romanos]]). En [[nordica/fundamentos/mitologia-nordica|Mitología nórdica]], la Edda poética designa un conjunto de textos con transmisión diversa; la Edda de Snorri, del siglo XIII, explica en parte la poética escáldica para un lector medieval. Saxo Gramático ofrece otras versiones en latín, especialmente sobre Baldr. Debe distinguirse la fecha de composición del motivo, la redacción del texto y el manuscrito conservado. [968, 969, 970, 971, 972]
+
 ## Fuentes
 
 - UNESCO. [Tradition of Vedic chanting](https://ich.unesco.org/en/RL/vedic-chanting-00062).
@@ -3284,3 +3293,9 @@ El [[bwiti|Bwiti]] transmite enseñanzas, narraciones de origen y fórmulas en r
 965. [Julien Bonhomme, Le Miroir et le crâne: parcours initiatique du Bwete Misoko (Gabon) (2006), Éditions de la MSH](https://www.editions-msh.fr/livre/le-miroir-et-le-crane/).
 966. [CREM-CNRS, Cérémonie magico-religieuse du BWITI: Louanges à la harpe sacrée NGOMBI, CNRSMH_E_1959_002_004_002_25 (registro sonoro)](https://archives.crem-cnrs.fr/archives/items/CNRSMH_E_1959_002_004_002_25/).
 967. [CREM-CNRS, Chants de Bwiti, misión de Pierre Sallée, 1965, ficha de archivo](https://archives.crem-cnrs.fr/archives/items/18883/).
+
+968. [Hesíodo, Teogonía (edición digital de la traducción de H. G. Evelyn-White)](https://www.theoi.com/Text/HesiodTheogony.html).
+969. [Himnos homéricos, traducción de H. G. Evelyn-White (1914)](https://www.theoi.com/Text/HomericHymns1.html).
+970. [Ovidio, Fastos, libro I](https://ftp.theoi.com/Text/OvidFasti1.html).
+971. [Oxford Bibliographies, Snorra Edda](https://academic.oup.com/reference/62384/reference-article-abstract/555068304).
+972. [Cambridge University Press, Poetics and Grammatica 2: The Edda of Snorri Sturluson](https://www.cambridge.org/core/books/abs/history-of-old-norse-poetry-and-poetics/poetics-and-grammatica-2-the-edda-of-snorri-sturluson/020EB165A2A856C980DB55F2541F50F4).

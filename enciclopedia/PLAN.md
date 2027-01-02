@@ -1347,10 +1347,14 @@ Las primeras entregas cubren los movimientos judíos modernos. Los Saduceos se s
 
 ## Fase E60 · Europa antigua, filosofía y esoterismo · Fundamentos
 
-- Dioses olímpicos
-- Mitología griega
-- Dioses romanos
-- Mitología nórdica
+**Progreso: 4/8.**
+
+**Entrega 60.1–60.4.** Relitree 1.8.219. E60.1–E60.4: Dioses olímpicos (8195 palabras de cuerpo, 12 fotografías documentales distintas, 26 referencias numeradas); Mitología griega (6187 palabras de cuerpo, 12 fotografías documentales distintas, 27 referencias numeradas); Dioses romanos (8287 palabras de cuerpo, 13 fotografías documentales distintas, 25 referencias numeradas); Mitología nórdica (8236 palabras de cuerpo, 13 fotografías documentales distintas, 28 referencias numeradas). Total: 30905 palabras de cuerpo y 50 fotografías documentales con autor, licencia y procedencia; ningún esquema nuevo. Catálogos individuales de deidades griegas y romanas, distinción entre mitos y cultos, variantes narrativas, iconografía y fuentes antiguas y académicas; mitología nórdica con límites documentales de las Eddas y de la reconstrucción cosmológica. Actualización acumulativa de E01 (03–10). E60: 4/8. Siguiente: Dioses celtas (E60.5).
+
+- [x] [Dioses olímpicos](es/religiones/griega/fundamentos/dioses-olimpicos.md) · 8195 palabras, 12 fotografías y 26 referencias (E60.1, 1.8.219).
+- [x] [Mitología griega](es/religiones/griega/fundamentos/mitologia-griega.md) · 6187 palabras, 12 fotografías y 27 referencias (E60.2, 1.8.219).
+- [x] [Dioses romanos](es/religiones/romana/fundamentos/dioses-romanos.md) · 8287 palabras, 13 fotografías y 25 referencias (E60.3, 1.8.219).
+- [x] [Mitología nórdica](es/religiones/nordica/fundamentos/mitologia-nordica.md) · 8236 palabras, 13 fotografías y 28 referencias (E60.4, 1.8.219).
 - Dioses celtas
 - Mitología eslava y báltica
 - Filosofía griega y religión

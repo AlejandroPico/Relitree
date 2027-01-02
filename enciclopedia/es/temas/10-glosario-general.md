@@ -1,8 +1,13 @@
 ---
 estado: borrador
 fase: E01
-palabras: 16367
+palabras: 16512
 fuentes:
+  - "https://www.cambridge.org/core/books/abs/religions-of-the-ancient-greeks/gods-myths-and-festivals/376FA57DB72B4A4D03D45ECF77E15D7A"
+  - "https://www.theoi.com/Text/HesiodTheogony.html"
+  - "https://www.cambridge.org/core/books/abs/religions-of-rome/deities-of-rome/0BC18738CB06E2CAB07012BEB457BEEB"
+  - "https://www.cambridge.org/core/books/abs/history-of-old-norse-poetry-and-poetics/poetics-and-grammatica-2-the-edda-of-snorri-sturluson/020EB165A2A856C980DB55F2541F50F4"
+  - "https://www.gutenberg.org/ebooks/18947"
   - "https://www.editions-msh.fr/livre/le-miroir-et-le-crane/"
   - "https://www.persee.fr/doc/jafr_0399-0346_1979_num_49_2_1984"
   - "https://horizon.documentation.ird.fr/exl-doc/pleins_textes/divers18-08/23103.pdf"
@@ -2449,6 +2454,10 @@ En el [[zar|zar]], zār denomina entidades y formas de relación ritual; borē/b
 
 [[bwiti|Bwiti, Bwete o Buete]]: familia de asociaciones iniciáticas gabonesas. Disumba o Dissumba: rama vinculada al conocimiento ancestral y la integración iniciática; Misoko o Misökö: rama relacionada con la atención ritual y la adivinación. Nganga: además del sentido kongo registrado antes, especialista ritual en el contexto Misoko; banzi: iniciado principiante en determinadas variantes. Ngombi o ngombo: arpa arqueada de significados religiosos según la comunidad. Eboga o iboga: nombre de la planta Tabernanthe iboga y de conocimientos asociados; no equivale químicamente a ibogaína aislada. [1097, 1098, 1099, 1100, 1101, 1102]
 
+## Vocabulario complementario: E60.1–E60.4
+
+**Dodekateón (dodekatheon):** conjunto de doce deidades en contextos religiosos griegos, no lista exclusiva de todos sus dioses. **Epíteto cultual:** denominación que sitúa a una divinidad en una relación o lugar concreto; Zeus Xenios expresa protección de la hospitalidad. Véase [[griega/fundamentos/dioses-olimpicos|Dioses olímpicos]]. **Etiología mítica:** relato que proporciona sentido a una institución, lugar, nombre o práctica, como la explicación del gran recipiente de Pandora; no equivale a una demostración histórica de su origen. Véase [[griega/fundamentos/mitologia-griega|Mitología griega]]. **Numen:** poder o voluntad divina en latín; no debe entenderse exclusivamente como un espíritu sin forma. **Interpretatio:** identificación de una deidad de otro ámbito con un nombre familiar, de manera que funciones y cultos regionales pueden persistir. Véase [[romana/fundamentos/dioses-romanos|Dioses romanos]]. **Kenning:** perífrasis poética escáldica basada con frecuencia en conocimientos míticos. **Ragnarök:** destino o crisis final de los poderes divinos en la tradición eddica, con variantes y renovación posterior. Véase [[nordica/fundamentos/mitologia-nordica|Mitología nórdica]]. [1103, 1104, 1105, 1106, 1107]
+
 ## Fuentes
 
 - Relitree. [Guía para agentes y colaboradores](https://github.com/AlejandroPico/Relitree/blob/main/agentes.md).
@@ -3688,3 +3697,9 @@ En el [[zar|zar]], zār denomina entidades y formas de relación ritual; borē/b
 1100. [Smithsonian National Museum of African Art, Harp, 76-10-36](https://collections.si.edu/search/detail/edanmdm:nmafa_76-10-36?print=yes).
 1101. [Kew Science, Plants of the World Online: Tabernanthe iboga Baill.](https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:56090-1/general-information).
 1102. [Institut de Recherches Technologiques, Gabon, Tabernanthe iboga, ficha del portal PFNL](https://www.irt-cenarest.ga/en/pfnl/species/4).
+
+1103. [Cambridge University Press, Gods, Myths and Festivals, Religions of the Ancient Greeks](https://www.cambridge.org/core/books/abs/religions-of-the-ancient-greeks/gods-myths-and-festivals/376FA57DB72B4A4D03D45ECF77E15D7A).
+1104. [Hesíodo, Teogonía](https://www.theoi.com/Text/HesiodTheogony.html).
+1105. [Mary Beard, John North y Simon Price, Religions of Rome: The Deities of Rome](https://www.cambridge.org/core/books/abs/religions-of-rome/deities-of-rome/0BC18738CB06E2CAB07012BEB457BEEB).
+1106. [Cambridge University Press, Poetics and Grammatica 2: The Edda of Snorri Sturluson](https://www.cambridge.org/core/books/abs/history-of-old-norse-poetry-and-poetics/poetics-and-grammatica-2-the-edda-of-snorri-sturluson/020EB165A2A856C980DB55F2541F50F4).
+1107. [Snorri Sturluson, Edda prosaica, traducción inglesa antigua disponible en Project Gutenberg](https://www.gutenberg.org/ebooks/18947).

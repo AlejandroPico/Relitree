@@ -1,6 +1,8 @@
 # Relitree
 
-**Versión 1.8.218**
+**Versión 1.8.219**
+
+Relitree 1.8.219. E60.1–E60.4: Dioses olímpicos (8195 palabras de cuerpo, 12 fotografías documentales distintas, 26 referencias numeradas); Mitología griega (6187 palabras de cuerpo, 12 fotografías documentales distintas, 27 referencias numeradas); Dioses romanos (8287 palabras de cuerpo, 13 fotografías documentales distintas, 25 referencias numeradas); Mitología nórdica (8236 palabras de cuerpo, 13 fotografías documentales distintas, 28 referencias numeradas). Total: 30905 palabras de cuerpo y 50 fotografías documentales con autor, licencia y procedencia; ningún esquema nuevo. Catálogos individuales de deidades griegas y romanas, distinción entre mitos y cultos, variantes narrativas, iconografía y fuentes antiguas y académicas; mitología nórdica con límites documentales de las Eddas y de la reconstrucción cosmológica. Actualización acumulativa de E01 (03–10). E60: 4/8. Siguiente: Dioses celtas (E60.5).
 
 Relitree 1.8.218. E59.6: Bwiti, 13009 palabras de cuerpo, 13 fotografías documentales distintas con atribución y licencia, ningún esquema nuevo y 52 referencias numeradas. Comprende tradición tsogo, babongo, Nkomi, Disumba, Misoko y congregaciones fang; memoria ancestral, byeri, Nyingwan Mbege, nganga, iniciaciones, ngombi, archivos musicales, misión, pluralismo, turismo, conservación y conocimientos colectivos. Distingue la fecha convencional de 1890, la arqueología de Lopé, las variantes cristianizadas, los objetos de contexto y la ausencia de censo; documenta el riesgo clínico de la ibogaína sin instrucciones de consumo. Actualización acumulativa de E01 (03–10), resumen, alias y semilla. E59 cerrada (6/6). Siguiente: Dioses olímpicos (E60.1).
 

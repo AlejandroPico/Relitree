@@ -1,9 +1,12 @@
 ---
 estado: completo
 fase: E01
-palabras: 9311
+palabras: 9455
 ficha_resumen: {"Objeto": "Evidencias arqueológicas anteriores a los testimonios escritos", "Casos": "África meridional, Asia occidental, meridional, oriental y sudoriental; Europa", "Método": "Contexto, datación e interpretación"}
 fuentes:
+  - "https://www.cambridge.org/core/books/abs/cambridge-history-of-religions-in-the-ancient-world/mycenaean-religion/C753870641D148BB4A49DBCBDA1AD919"
+  - "https://whc.unesco.org/en/list/849"
+  - "https://historiska.se/en/explore-history/history-hub/sources-for-norse-mythology/"
   - "https://www.anthropos.eu/anthropos/journal/abstracts/1072/02-julien-bonhomme.php"
   - "https://whc.unesco.org/en/list/1147"
   - "https://www.persee.fr/doc/jafr_0399-0346_1979_num_49_2_1984"
@@ -685,6 +688,10 @@ El [[zar|zar]] se documenta en África nororiental y regiones conectadas por el 
 
 En [[bwiti|Bwiti]] los relatos de origen y las relaciones con los pueblos forestales, incluidos los babongo, constituyen fuentes sobre la autoridad religiosa. El paisaje cultural de Lopé-Okanda documenta ocupaciones humanas y grabados en roca; no permite atribuir los testimonios arqueológicos a una institución históricamente identificada como Bwiti. Se distinguen genealogías iniciáticas, cronología documental y registro material. [257, 258, 259]
 
+## De la Edad del Bronce a la documentación de los mitos
+
+La identificación de nombres divinos en tablillas micénicas de Lineal B es evidencia de actividad administrativa y cultual; no conserva una Teogonía completa del segundo milenio a. C. Los estudios [[griega/fundamentos/dioses-olimpicos|Dioses olímpicos]] y [[griega/fundamentos/mitologia-griega|Mitología griega]] diferencian estos testimonios de las composiciones monumentales arcaicas y del teatro clásico. Las narraciones romanas de Eneas y Rómulo tampoco documentan por sí solas acontecimientos de la prehistoria del Lacio (véase [[romana/fundamentos/dioses-romanos|Dioses romanos]]). El análisis de amuletos, piedras historiadas y enterramientos escandinavos ofrece un horizonte distinto del de manuscritos islandeses del siglo XIII. La escena de pesca de Altuna es comparable con relatos de Thor y Jörmungandr, pero el conjunto de figuraciones nórdicas no permite reconstruir una cosmología completa para la Edad del Hierro (véase [[nordica/fundamentos/mitologia-nordica|Mitología nórdica]]). En los tres casos son esenciales la datación de cada artefacto, la procedencia y la distinción entre semejanza iconográfica e identificación segura. [260, 261, 262]
+
 ## Fuentes
 
 1. Smithsonian Institution, Human Origins Program. [Burial](https://humanorigins.si.edu/evidence/behavior/burial).
@@ -985,3 +992,7 @@ En [[bwiti|Bwiti]] los relatos de origen y las relaciones con los pueblos forest
 257. [Julien Bonhomme, Magali De Ruyter y Guy-Max Moussavou, Blurring the Lines: Ritual and Relationships between Babongo Pygmies and Their Neighbours (Gabon), Anthropos 107(2), 2012, 387–406](https://www.anthropos.eu/anthropos/journal/abstracts/1072/02-julien-bonhomme.php).
 258. [UNESCO, Ecosystem and Relict Cultural Landscape of Lopé-Okanda, inscripción 2007](https://whc.unesco.org/en/list/1147).
 259. [François Gaulme, Le Bwiti chez les Nkomi: associations cultuelles et évolution historique sur le littoral gabonais, Journal des africanistes 49(2), 1979, 37–87](https://www.persee.fr/doc/jafr_0399-0346_1979_num_49_2_1984).
+
+260. [Cambridge History of Religions in the Ancient World, Mycenaean Religion](https://www.cambridge.org/core/books/abs/cambridge-history-of-religions-in-the-ancient-world/mycenaean-religion/C753870641D148BB4A49DBCBDA1AD919).
+261. [UNESCO, yacimiento arqueológico de Troya](https://whc.unesco.org/en/list/849).
+262. [Historiska museet, Sources for Norse Mythology](https://historiska.se/en/explore-history/history-hub/sources-for-norse-mythology/).

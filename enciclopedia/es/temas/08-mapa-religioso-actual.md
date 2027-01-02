@@ -1,8 +1,11 @@
 ---
 estado: borrador
 fase: E01
-palabras: 16161
+palabras: 16288
 fuentes:
+  - "https://www.metmuseum.org/essays/greek-gods-and-religious-practices"
+  - "https://www.cambridge.org/core/books/abs/religions-of-rome/roman-religion-and-roman-empire/653991B663D89525A497B5C5135A21D7"
+  - "https://historiska.se/en/explore-history/history-hub/old-norse-religion/"
   - "https://www.editions-msh.fr/livre/le-miroir-et-le-crane/"
   - "https://www.persee.fr/doc/jafr_0399-0346_1979_num_49_2_1984"
   - "https://journals.openedition.org/etudesafricaines/pdf/18752"
@@ -2050,6 +2053,10 @@ El [[zar|zar]] se ha documentado en Etiopía, Sudán, Egipto, áreas del mar Roj
 
 El [[bwiti|Bwiti]] es una familia de tradiciones iniciáticas especialmente presente en Gabón, con circulación transfronteriza. El informe estadounidense de libertad religiosa de 2023 estimó 2,4 millones de habitantes en Gabón a mitad de 2023, pero declaró que los estudios demográficos no registraban afiliación religiosa de forma específica; sus estimaciones confesionales no miden participación iniciática. No se asigna un número de fieles ni se deduce por diferencia de otras religiones. [879, 880, 881, 882]
 
+## Presencia histórica y reconstrucciones actuales
+
+Los panteones descritos en [[griega/fundamentos/dioses-olimpicos|Dioses olímpicos]], [[griega/fundamentos/mitologia-griega|Mitología griega]], [[romana/fundamentos/dioses-romanos|Dioses romanos]] y [[nordica/fundamentos/mitologia-nordica|Mitología nórdica]] corresponden ante todo a sociedades históricas mediterráneas y septentrionales. La dispersión de objetos e inscripciones demuestra presencia y circulación de cultos en regiones concretas, no un censo. Los inventarios de devotos, peregrinos y asociaciones tampoco ofrecen necesariamente denominadores de población comparables. Los movimientos contemporáneos de reconstrucción helénica, romana o nórdica presentan nuevas organizaciones e interpretaciones, sin que estos estudios proporcionen cifras verificadas de afiliación actual ni una prueba de continuidad institucional ininterrumpida. Las representaciones artísticas modernas, los usos populares de mitos y los símbolos llevados por públicos heterogéneos no permiten inferir automáticamente afiliación religiosa ni orientación política. Por ello no se añade ninguna estimación demográfica sin fuente representativa y especificación de territorio y año. [883, 884, 885]
+
 ## Fuentes
 
 - Conrad Hackett y colaboradores. [How the Global Religious Landscape Changed From 2010 to 2020](https://www.pewresearch.org/religion/2025/06/09/how-the-global-religious-landscape-changed-from-2010-to-2020/). Pew Research Center, 2025.
@@ -3034,3 +3041,7 @@ El [[bwiti|Bwiti]] es una familia de tradiciones iniciáticas especialmente pres
 880. [François Gaulme, Le Bwiti chez les Nkomi: associations cultuelles et évolution historique sur le littoral gabonais, Journal des africanistes 49(2), 1979, 37–87](https://www.persee.fr/doc/jafr_0399-0346_1979_num_49_2_1984).
 881. [Nadège Chabloz, Tourisme et primitivisme: initiations au bwiti et à l’iboga (Gabon), Cahiers d’études africaines (2009)](https://journals.openedition.org/etudesafricaines/pdf/18752).
 882. [U.S. Department of State, 2023 Report on International Religious Freedom: Gabon (datos y fuentes de 2023)](https://2021-2025.state.gov/reports/2023-report-on-international-religious-freedom/gabon/).
+
+883. [Metropolitan Museum of Art, Greek Gods and Religious Practices](https://www.metmuseum.org/essays/greek-gods-and-religious-practices).
+884. [Beard, North y Price, Religions of Rome: Roman Religion and Roman Empire](https://www.cambridge.org/core/books/abs/religions-of-rome/roman-religion-and-roman-empire/653991B663D89525A497B5C5135A21D7).
+885. [Historiska museet, Old Norse Religion](https://historiska.se/en/explore-history/history-hub/old-norse-religion/).

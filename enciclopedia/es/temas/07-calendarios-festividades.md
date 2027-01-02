@@ -1,8 +1,12 @@
 ---
 estado: borrador
 fase: E01
-palabras: 15714
+palabras: 15847
 fuentes:
+  - "https://www.cambridge.org/core/books/abs/religions-of-the-ancient-greeks/gods-myths-and-festivals/376FA57DB72B4A4D03D45ECF77E15D7A"
+  - "https://ftp.theoi.com/Text/OvidFasti1.html"
+  - "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/secondary/SMIGRA%2A/Dies.html"
+  - "https://historiska.se/en/explore-history/history-hub/norse-religion-in-the-viking-age/"
   - "https://press.princeton.edu/books/paperback/9780691655239/bwiti"
   - "https://www.editions.ehess.fr/ouvrages/ouvrage/defi-du-syncretisme/index.html"
   - "https://www.editions-msh.fr/livre/le-miroir-et-le-crane/"
@@ -2002,6 +2006,10 @@ El [[zar|zar]] no tiene un calendario mundial de celebraciones. Los encuentros v
 
 Diferentes ramas del [[bwiti|Bwiti]] organizan vigilias y reuniones de iniciación, celebración o acompañamiento ritual. Las descripciones de Disumba, Misoko y congregaciones fang no establecen un calendario uniforme. Distinguir las celebraciones cristianas reinterpretadas en ámbitos fang de fechas universales para todo el Bwiti. [806, 807, 808, 809]
 
+## Festividades griegas, fastos romanos y límites del calendario nórdico
+
+Las Panateneas, las Dionisias, las fiestas de Eleusis y las competiciones de Olimpia pertenecían a calendarios de ciudades o santuarios determinados; no todos los meses griegos coinciden entre sí ni con el calendario gregoriano ([[griega/fundamentos/dioses-olimpicos|Dioses olímpicos]]). El rapto de Perséfone articula interpretaciones agrarias y de separación, sin establecer una regla universal de la duración de cada estación ([[griega/fundamentos/mitologia-griega|Mitología griega]]). Los fastos romanos permiten identificar las Parilia de abril, Vestalia de junio, Saturnales de diciembre y festividades vinculadas a dioses especializados; su duración y contenido cambiaron con el tiempo ([[romana/fundamentos/dioses-romanos|Dioses romanos]]). Las referencias nórdicas a celebraciones como dísablót o álfablót son de procedencias distintas y no permiten construir un calendario pagano escandinavo completo con equivalencias gregorianas fijas ([[nordica/fundamentos/mitologia-nordica|Mitología nórdica]]). El mito cosmológico del Sol y la Luna no basta para asignar fechas rituales históricas. [810, 811, 812, 813]
+
 ## Fuentes
 
 - U.S. Naval Observatory. [Introduction to Calendars](https://aa.usno.navy.mil/faq/calendars).
@@ -2918,3 +2926,8 @@ Diferentes ramas del [[bwiti|Bwiti]] organizan vigilias y reuniones de iniciaci�
 807. [André Mary, Le défi du syncrétisme: le travail symbolique de la religion d'Eboga (Gabon) (1999), Éditions de l’EHESS](https://www.editions.ehess.fr/ouvrages/ouvrage/defi-du-syncretisme/index.html).
 808. [Julien Bonhomme, Le Miroir et le crâne: parcours initiatique du Bwete Misoko (Gabon) (2006), Éditions de la MSH](https://www.editions-msh.fr/livre/le-miroir-et-le-crane/).
 809. [Julien Bonhomme, Des pleurs ou des coups: affects et relations dans l’initiation au Bwete Misoko (Gabon), Systèmes de pensée en Afrique noire 18, 2008, 133–163](https://journals.openedition.org/span/pdf/785).
+
+810. [Cambridge University Press, Gods, Myths and Festivals, Religions of the Ancient Greeks](https://www.cambridge.org/core/books/abs/religions-of-the-ancient-greeks/gods-myths-and-festivals/376FA57DB72B4A4D03D45ECF77E15D7A).
+811. [Ovidio, Fastos, libro I](https://ftp.theoi.com/Text/OvidFasti1.html).
+812. [LacusCurtius, University of Chicago, Dies (Smith, Dictionary of Greek and Roman Antiquities, 1875; fuente historiográfica antigua)](https://penelope.uchicago.edu/Thayer/E/Roman/Texts/secondary/SMIGRA%2A/Dies.html).
+813. [Historiska museet, Norse Religion in the Viking Age](https://historiska.se/en/explore-history/history-hub/norse-religion-in-the-viking-age/).
