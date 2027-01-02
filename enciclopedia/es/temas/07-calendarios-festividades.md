@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 16872
+palabras: 16231
 fuentes:
   - "https://www.cambridge.org/core/books/abs/religions-of-the-ancient-greeks/gods-myths-and-festivals/376FA57DB72B4A4D03D45ECF77E15D7A"
   - "https://ftp.theoi.com/Text/OvidFasti1.html"
@@ -773,6 +773,10 @@ fuentes:
   - "https://www.latvia.eu/arts-culture/traditions/dainas/"
   - "https://academic.oup.com/book/36185"
   - "https://www.cambridge.org/core/books/cambridge-handbook-of-western-mysticism-and-esotericism/3CFAF3E2E8B04327C45BD2F158AD99A5"
+  - "https://www.cambridge.org/core/books/abs/cambridge-companion-to-the-aegean-bronze-age/minoan-culture-religion-burial-customs-and-administration/96DA7356FC31661F5A6D256946848B85"
+  - "https://ca.heraklionmuseum.gr/ca/pawtucket/index.php/Detail/objects/351"
+  - "https://www.labayru.eus/es/conferencia-de-jabier-kalzakorta-acerca-de-olentzero/"
+  - "https://www.encyclopedia.com/philosophy-and-religion/ancient-religions/ancient-religion/eleusinian-mysteries"
 ---
 
 # Calendarios y festividades del mundo
@@ -2026,6 +2030,10 @@ El calendario de Coligny, comentado en [[celta/fundamentos/dioses-celtas|Dioses 
 
 El calendario del [[eur-paleo|Paleolítico superior europeo]] es desconocido; los desplazamientos, el conocimiento de animales y los cambios estacionales permiten plantear preguntas acerca de la organización del tiempo sin recuperar fechas de festividades concretas. En el [[eur-neo|megalitismo europeo]] existen orientaciones comprobables, entre ellas la iluminación de Newgrange en torno al solsticio de invierno. En los [[malta-templos|templos de Malta]], el edificio meridional de Mnajdra ofrece fenómenos de luz relacionados con equinoccios y solsticios. La observación geométrica es distinta de atribuir una ceremonia, entidad solar o calendario exacto. Los vocabularios comparados de las ramas de la [[pie|religión protoindoeuropea]] aportan datos sobre el sol, la luna y el mes, no un calendario ancestral con fiestas fechadas. Las celebraciones y visitas actuales a los monumentos deben diferenciarse de las prácticas prehistóricas no documentadas. [818, 819, 820]
 
+## Calendarios documentados y ciclos rituales inferidos
+
+En la [[minoica|religión minoica]] son plausibles las relaciones entre culto, estaciones y ciclos agrícolas, pero no poseemos un calendario legible de festividades. Las tablillas de aceite de Cnosos correspondientes a la [[micenica|religión micénica]] contienen nombres de meses, como Deukios, y destinatarios de prestaciones sin proporcionar equivalencias seguras con meses actuales. En la [[vasca|mitología vasca]], celebraciones como Olentzero y el fuego doméstico navideño reflejan variantes locales, transformaciones históricas y relaciones con el calendario cristiano. Los [[eleusis|Misterios de Eleusis]] se situaban en Antesterión y Boedromión según su fase: la equivalencia aproximada con el final del invierno y el otoño no debe convertirse en una fecha gregoriana fija, porque el calendario ático era lunisolar. La distinción entre periodicidad documentada y simbolismo estacional inferido es importante en cualquier atlas cronológico de prácticas religiosas. [821, 822, 823, 824]
+
 ## Fuentes
 
 - U.S. Naval Observatory. [Introduction to Calendars](https://aa.usno.navy.mil/faq/calendars).
@@ -2955,3 +2963,7 @@ El calendario del [[eur-paleo|Paleolítico superior europeo]] es desconocido; lo
 818. [Heritage Ireland, Newgrange Winter Solstice](https://heritageireland.ie/visit/newgrange-winter-solstice/).
 819. [Heritage Malta, The equinox and solstice at Ħaġar Qim and Mnajdra](https://heritagemalta.mt/app/uploads/2023/06/HQMnajdra-leaflet.pdf).
 820. [M. L. West, Indo-European Poetry and Myth (Oxford University Press)](https://academic.oup.com/book/10022).
+821. [Cambridge Companion to the Aegean Bronze Age, Minoan Culture: Religion, Burial Customs, and Administration](https://www.cambridge.org/core/books/abs/cambridge-companion-to-the-aegean-bronze-age/minoan-culture-religion-burial-customs-and-administration/96DA7356FC31661F5A6D256946848B85).
+822. [Museo Arqueológico de Heraclión, tablilla KN Fp(1) 1](https://ca.heraklionmuseum.gr/ca/pawtucket/index.php/Detail/objects/351).
+823. [Labayru Fundazioa, Conferencia de Jabier Kalzakorta acerca de Olentzero](https://www.labayru.eus/es/conferencia-de-jabier-kalzakorta-acerca-de-olentzero/).
+824. [Encyclopedia of Religion, Eleusinian Mysteries](https://www.encyclopedia.com/philosophy-and-religion/ancient-religions/ancient-religion/eleusinian-mysteries).

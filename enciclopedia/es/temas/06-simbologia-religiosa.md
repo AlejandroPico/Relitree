@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 22299
+palabras: 17042
 fuentes:
   - "https://www.metmuseum.org/essays/greek-gods-and-religious-practices"
   - "https://www.theoi.com/Text/ApolloniusRhodius4.html"
@@ -885,6 +885,10 @@ fuentes:
   - "https://melc.lnb.lt/img/cms/E_leidiniai/Velius_Baltu_1t.pdf"
   - "https://www.unesco.org/en/memory-world/derveni-papyrus-oldest-book-europe?hub=1081"
   - "https://www.museothyssen.org/en/exhibitions/occult-thyssen-bornemisza-collections"
+  - "https://www.metmuseum.org/art/collection/search/253597"
+  - "https://whc.unesco.org/en/list/941"
+  - "https://atlasetnografico.labayru.eus/index.php?mobileaction=toggle_view_mobile&title=Eguzki-lorea_flor_de_cardo"
+  - "https://www.metmuseum.org/art/collection/search/248899"
 ---
 
 # Simbología religiosa comparada
@@ -2136,6 +2140,10 @@ La figura con astas del caldero de Gundestrup no lleva nombre; su comparación c
 
 En el [[eur-paleo|arte y rito paleolíticos]], las representaciones animales, manos y figuras humanas ofrecen datos sobre la selección de soportes y motivos, sin un diccionario que permita traducirlos. Las espirales y otros trazos del [[eur-neo|megalitismo europeo]] presentan variantes regionales y distintas posiciones arquitectónicas; su semejanza no prueba un código religioso universal. Los [[malta-templos|templos de Malta]] aportan relieves de animales, figuras corporales y modelos de edificios, que deben distinguirse de sus reproducciones modernas. La hipótesis de una diosa madre no se puede presentar como identificación confirmada de toda la iconografía. En la [[pie|religión protoindoeuropea]], las figuras históricas de Zeus, los Dioscuros o Thor ilustran recepciones posteriores de motivos comparables, no imágenes originales del antecedente lingüístico. Un emblema empleado por un árbol digital es una convención de navegación; en estos casos no debe confundirse con un símbolo institucional reconocido por los antiguos participantes. [925, 926, 927, 928]
 
+## Símbolos arqueológicos, repertorios narrativos y emblemas editoriales
+
+El hacha doble de la [[minoica|religión minoica]] se documenta materialmente en contextos y escalas diferentes; su sentido no se reduce a una única doctrina. La Puerta de los Leones ilustra el poder y el repertorio arquitectónico de la [[micenica|religión micénica]], sin que haya una inscripción identificativa de sus felinos como dioses. El lauburu y el eguzkilore son elementos del repertorio cultural estudiado en la [[vasca|mitología vasca]]; el uso protector de flores secas está documentado etnográficamente, mientras una genealogía prehistórica del lauburu no es un hecho demostrado. En [[eleusis|Eleusis]], la espiga se relaciona con Deméter y la entrega del conocimiento agrícola, y la antorcha con imágenes y actividades procesionales. Los emblemas empleados por Relitree son recursos editoriales para reconocer tradiciones, no necesariamente símbolos oficiales de sus comunidades; se deben distinguir del significado contextual de cada pieza original. [929, 930, 931, 932]
+
 ## Fuentes
 
 - The Metropolitan Museum of Art. [The Art of South and Southeast Asia: A Resource for Educators](https://resources.metmuseum.org/resources/metpublications/pdf/The_Art_of_South_and_Southeast_Asia_A_Resource_for_Educators.pdf). Apartados de iconografía budista.
@@ -3190,3 +3198,7 @@ En el [[eur-paleo|arte y rito paleolíticos]], las representaciones animales, ma
 926. [Natural and artificial colours: the megalithic monuments of Brittany (Antiquity)](https://www.cambridge.org/core/journals/antiquity/article/abs/natural-and-artificial-colours-the-megalithic-monuments-of-brittany/F26C6CF662F2F2E9B2F2941ADEF24383).
 927. [M. L. West, Indo-European Poetry and Myth (Oxford University Press)](https://academic.oup.com/book/10022).
 928. [Heritage Malta, National Museum of Archaeology](https://heritagemalta.mt/explore/national-museum-of-archaeology/).
+929. [Metropolitan Museum of Art, Double Axe](https://www.metmuseum.org/art/collection/search/253597).
+930. [UNESCO, Archaeological Sites of Mycenae and Tiryns](https://whc.unesco.org/en/list/941).
+931. [Atlas Etnográfico de Vasconia, Eguzki-lorea, flor de cardo](https://atlasetnografico.labayru.eus/index.php?mobileaction=toggle_view_mobile&title=Eguzki-lorea_flor_de_cardo).
+932. [Metropolitan Museum of Art, reproducción romana del Gran Relieve eleusino](https://www.metmuseum.org/art/collection/search/248899).

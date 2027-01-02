@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 17503
+palabras: 17640
 fuentes:
   - "https://www.theoi.com/Text/HesiodTheogony.html"
   - "https://www.theoi.com/Text/HomericHymns1.html"
@@ -930,6 +930,10 @@ fuentes:
   - "https://archeologie.culture.gouv.fr/lascaux/en/dating-figures-lascaux"
   - "https://www.cambridge.org/core/journals/antiquity/article/abs/natural-and-artificial-colours-the-megalithic-monuments-of-brittany/F26C6CF662F2F2E9B2F2941ADEF24383"
   - "https://whc.unesco.org/en/list/130"
+  - "https://air.unimi.it/handle/2434/209100"
+  - "https://damos.hf.uio.no/about/database/"
+  - "https://chs.harvard.edu/primary-source/homeric-hymn-to-demeter-sb/"
+  - "https://www.ehu.eus/documents/d/jose-migel-barandiaran-katedra/270_1960_barandiaran_mitologia-vasca-pdf"
 ---
 
 # Textos sagrados del mundo comparados
@@ -2215,6 +2219,10 @@ El [[bwiti|Bwiti]] transmite enseñanzas, narraciones de origen y fórmulas en r
 
 En [[celta/fundamentos/dioses-celtas|la mitología celta]], el Libro de Leinster y el Libro Blanco de Rhydderch transmiten repertorios narrativos medievales; no son escrituras litúrgicas de todo el mundo celta de la Edad del Hierro. [[eslava/fundamentos/mitologia-eslava-baltica|La documentación eslava y báltica]] presenta crónicas de autores cristianos y colecciones de tradiciones orales, entre las que destacan las dainas letonas. No se conserva un canon panbáltico o paneslavo. El papiro de Derveni, tratado en [[griega/fundamentos/filosofia-griega-religion|Filosofía griega y religión]], documenta una antigua práctica de interpretación filosófica de versos religiosos. En [[hermetismo/fundamentos/esoterismo-occidental|el esoterismo occidental]] aparecen tratados atribuidos a autoridades prestigiosas y obras que reivindican transmisiones reservadas. La autenticidad de un manuscrito y la veracidad de su atribución son cuestiones distintas. Los repertorios de narraciones, comentarios y tratados requieren reconocer el género, la fecha y las transformaciones introducidas por los lectores. [973, 974, 975, 976]
 
+## Escritura administrativa, poema de fundación y testimonios orales
+
+En la [[minoica|religión minoica]] existen secuencias de signos en recipientes interpretados como objetos de libación, pero el lineal A sigue sin desciframiento lingüístico seguro. En la [[micenica|religión micénica]] el lineal B registra asignaciones de bienes a deidades, sacerdotisas y lugares: es una fuente textual religiosa por su contenido, no una colección de revelaciones. El Himno homérico a Deméter permite interpretar la tradición de [[eleusis|Eleusis]] como un relato de separación, retorno y fundación, aunque no describe los secretos de la iniciación. Las recopilaciones de la [[vasca|mitología vasca]], incluidas las de Barandiaran, son testimonios escritos por investigadores de narraciones orales transmitidas en contextos históricos diversos, no textos sagrados antiguos. Esta comparación requiere fechar por separado el soporte, la composición o recopilación y la práctica que se pretende estudiar. Ningún vacío documental autoriza a reconstruir palabras, oraciones o libros perdidos. [981, 982, 983, 984]
+
 ## Fuentes
 
 - UNESCO. [Tradition of Vedic chanting](https://ich.unesco.org/en/RL/vedic-chanting-00062).
@@ -3324,3 +3332,7 @@ En [[celta/fundamentos/dioses-celtas|la mitología celta]], el Libro de Leinster
 978. [Natural and artificial colours: the megalithic monuments of Brittany (Antiquity)](https://www.cambridge.org/core/journals/antiquity/article/abs/natural-and-artificial-colours-the-megalithic-monuments-of-brittany/F26C6CF662F2F2E9B2F2941ADEF24383).
 979. [UNESCO Memory of the World, Rigveda](https://www.unesco.org/en/memory-world/rigveda).
 980. [UNESCO, Ħal Saflieni Hypogeum](https://whc.unesco.org/en/list/130).
+981. [Università degli Studi di Milano, investigación sobre la fórmula de libación en lineal A](https://air.unimi.it/handle/2434/209100).
+982. [DĀMOS, Database of Mycenaean at Oslo, presentación de la base de datos](https://damos.hf.uio.no/about/database/).
+983. [Center for Hellenic Studies (Harvard University), Homeric Hymn to Demeter](https://chs.harvard.edu/primary-source/homeric-hymn-to-demeter-sb/).
+984. [José Miguel de Barandiaran, Mitología vasca (1960), Cátedra José Miguel de Barandiaran, UPV/EHU](https://www.ehu.eus/documents/d/jose-migel-barandiaran-katedra/270_1960_barandiaran_mitologia-vasca-pdf).

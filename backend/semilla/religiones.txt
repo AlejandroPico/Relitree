@@ -43,10 +43,10 @@ copta|Iglesia copta|afr|451||mon|3|miafisismo||Iglesia de Egipto, de tradición 
 etiope|Iglesia ortodoxa etíope Tewahedo|afr|330||mon|3|cristianismo|miafisismo,judaismo|Cristianismo de Aksum, con canon bíblico propio y prácticas de raíz judía.
 # --- EUROPA ---
 pie|Religión protoindoeuropea|eur|-4500|-2500|pol|5|asn-paleo|eur-neo|Reconstrucción lingüística y mitológica del posible legado religioso ancestral indoeuropeo: cielo luminoso, amanecer y motivos comparados. No equivale a una religión directamente documentada de la estepa.
-minoica|Religión minoica|eur|-3000|-1100|pol|2|eur-neo||Culto cretense de santuarios en cumbres y cuevas, figuras femeninas, el toro y el hacha doble.
-micenica|Religión micénica|eur|-1600|-1100|pol|2|pie|minoica|Religión de los palacios griegos de la Edad del Bronce; sus tablillas ya nombran a Zeus, Hera y Poseidón.
+minoica|Religión minoica|eur|-3000|-1100|pol|2|eur-neo||Cultos de Creta y el Egeo de la Edad del Bronce: edificios palaciales, cuevas y santuarios de altura, figurillas, libaciones, toro y hacha doble. El lineal A no está descifrado; nombres y doctrinas permanecen en gran parte desconocidos.
+micenica|Religión micénica|eur|-1600|-1100|pol|2|pie|minoica|Cultos del mundo palacial egeo de lengua griega. Las tablillas en lineal B identifican, entre otras divinidades, a Zeus, Poseidón, Hera y Potnia; documentan ofrendas y sacerdocios. Influencias minoicas y continuidades nominales con Grecia histórica, sin una mitología escrita conservada.
 griega|Religión griega antigua|eur|-800|400|pol|4|micenica|fenicia|Culto cívico a los dioses olímpicos, con sacrificios, oráculos, festivales y una mitología que marcó a Occidente.
-eleusis|Misterios de Eleusis|eur|-1500|392|mis|1|micenica||Iniciaciones secretas en honor de Deméter y Perséfone que prometían una suerte mejor tras la muerte.
+eleusis|Misterios de Eleusis|eur|-1500|392|mis|1|micenica||Culto de iniciación a Deméter y Kore en Eleusis: procesión, preparación, experiencia reservada y esperanza ante la muerte. Antecedentes arqueológicos del Bronce debatidos; institución histórica griega y romana hasta la Antigüedad tardía.
 orfismo|Orfismo|eur|-550|300|mis|1|griega||Corriente griega de salvación personal, con pureza de vida y creencia en la transmigración del alma.
 pitagorismo|Pitagorismo|eur|-530|100|fil|1|orfismo||Comunidad filosófico-religiosa que veía en el número el principio del cosmos y practicaba una vida ascética.
 platonismo|Platonismo|eur|-387|100|fil|2|pitagorismo||Filosofía de Platón: un mundo de formas eternas y un alma inmortal, de enorme huella en la teología posterior.
@@ -423,7 +423,7 @@ cibeles|Culto de Cibeles|opr|-700|400|mis|1|hitita||Cultos de la Madre frigia (M
 armenia-pagana|Paganismo armenio|opr|-600|301|pol|1|irania||Cultos de la Armenia precristiana, con Aramazd, Anahit y Vahagn, vinculados a tradiciones locales, iranias y helenísticas.
 sabeos-harran|Sabeos de Harrán|opr|-600|1100|pol|1|babilonica|hermetismo|Tradiciones de Harrán, desde el culto antiguo a Sîn hasta las comunidades llamadas sabeas en fuentes islámicas medievales.
 nabatea|Religión nabatea|opr|-300|400|pol|1|arabia-pre||Cultos de Petra, Hegra y otras regiones nabateas, conocidos por templos, betilos e inscripciones. Incluyen devociones a Dusares, Allat, al-‘Uzzá y Manat.
-vasca|Mitología vasca|eur|-2000|1200|ani|1|eur-neo||Creencias precristianas del País Vasco, con Mari, Sugaar y los genios del bosque.
+vasca|Mitología vasca|eur|-2000|1200|ani|1|eur-neo||Tradiciones míticas y creencias de Vasconia: Mari, Sugaar, lamiak, Basajaun, jentilak y protección del hogar. Conocidas por epigrafía antigua y testimonios históricos y etnográficos, con variantes locales y cristianización; no constituyen una religión prehistórica intacta.
 tracia|Religión tracia|eur|-1000|400|pol|1|pie||Cultos de tracios y dacios, con el jinete tracio y el dios Zalmoxis.
 ibera|Religión íbera|eur|-600|-50|pol|1|eur-neo|fenicia,griega|Santuarios, exvotos y damas oferentes de los pueblos íberos del Levante y el sur peninsular.
 dionisismo|Misterios dionisíacos|eur|-600|400|mis|1|griega||Culto extático de Dioniso, con vino, música y promesa de vida tras la muerte.

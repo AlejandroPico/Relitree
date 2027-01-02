@@ -1,7 +1,7 @@
 ---
 estado: completo
 fase: E01
-palabras: 8137
+palabras: 8267
 ficha_resumen: {"Objeto": "Historia y usos de la categoría de religión", "Enfoques": "Definiciones sustantivas, funcionales e históricas", "Lectura de datos": "Afiliación, práctica y creencias"}
 fuentes:
   - "https://www.metmuseum.org/essays/greek-gods-and-religious-practices"
@@ -130,6 +130,10 @@ fuentes:
   - "https://whc.unesco.org/en/list/659/"
   - "https://academic.oup.com/book/10022"
   - "https://whc.unesco.org/en/list/132"
+  - "https://www.cambridge.org/core/books/abs/cambridge-history-of-religions-in-the-ancient-world/minoan-religion/60054D223C8FD3307EDC72CF316EF4F0"
+  - "https://www.ehu.eus/documents/d/jose-migel-barandiaran-katedra/270_1960_barandiaran_mitologia-vasca-pdf"
+  - "https://www.cambridge.org/core/books/abs/cambridge-history-of-religions-in-the-ancient-world/mycenaean-religion/C753870641D148BB4A49DBCBDA1AD919"
+  - "https://bmcr.brynmawr.edu/2014/2014.12.24/"
 ---
 
 # Qué es una religión: definiciones y debates
@@ -487,6 +491,10 @@ Los estudios [[celta/fundamentos/dioses-celtas|Dioses celtas]] y [[eslava/fundam
 
 En el [[eur-paleo|Paleolítico superior europeo]] podemos documentar imágenes, tratamientos funerarios y otros actos simbólicos, pero carecemos de una autodenominación religiosa y de instituciones descritas por sus participantes. En el [[eur-neo|Neolítico megalítico europeo]], las tumbas, recintos y lugares de reunión hacen visible la inversión colectiva en la memoria y el territorio. Los [[malta-templos|templos malteses]] muestran arquitecturas diferenciadas, esculturas y contextos funerarios; «templo» resume una interpretación arqueológica, no una identidad confesional recuperada. La [[pie|religión protoindoeuropea]] plantea otra cuestión: las correspondencias lingüísticas permiten formular hipótesis acerca de nombres y motivos heredados, pero no identificar la religión de cada persona incluida en un horizonte arqueológico. Estos ejemplos obligan a especificar qué clase de fuente sustenta la categoría utilizada. Una tradición material, una familia de lenguas y un sistema de creencias documentado mediante textos no constituyen objetos equivalentes de estudio. [123, 124, 125, 126]
 
+## Cuatro maneras de documentar lo religioso en Europa antigua
+
+El contraste entre [[minoica|religión minoica]], [[vasca|mitología vasca]], [[micenica|religión micénica]] y [[eleusis|Misterios de Eleusis]] muestra que el reconocimiento de la religión no depende de una sola clase de fuente. Las figuras y santuarios cretenses permiten investigar la actividad ritual sin disponer de una traducción de los textos en lineal A. Los archivos micénicos identifican destinatarios divinos y prestaciones, pero no explican una doctrina completa. La etnografía vasca conserva relatos, acciones protectoras y creencias de cronologías y localidades diversas; no constituye un catecismo pagano del Neolítico. Eleusis reúne una institución cívica, una devoción a las diosas y una experiencia iniciática cuyo núcleo reservado no nos ha llegado íntegro. La definición de religión debe incluir esta pluralidad de relaciones, sin equiparar el grado de organización, la existencia de escritura ni la pertenencia exclusiva. [127, 128, 129, 130]
+
 ## Fuentes
 
 1. Kevin Schilbrack. [The Concept of Religion](https://plato.stanford.edu/entries/concept-religion/). Stanford Encyclopedia of Philosophy.
@@ -619,3 +627,7 @@ En el [[eur-paleo|Paleolítico superior europeo]] podemos documentar imágenes, 
 124. [UNESCO, Brú na Bóinne – Archaeological Ensemble of the Bend of the Boyne](https://whc.unesco.org/en/list/659/).
 125. [M. L. West, Indo-European Poetry and Myth (Oxford University Press)](https://academic.oup.com/book/10022).
 126. [UNESCO, Megalithic Temples of Malta](https://whc.unesco.org/en/list/132).
+127. [Cambridge History of Religions in the Ancient World, Minoan Religion](https://www.cambridge.org/core/books/abs/cambridge-history-of-religions-in-the-ancient-world/minoan-religion/60054D223C8FD3307EDC72CF316EF4F0).
+128. [José Miguel de Barandiaran, Mitología vasca (1960), Cátedra José Miguel de Barandiaran, UPV/EHU](https://www.ehu.eus/documents/d/jose-migel-barandiaran-katedra/270_1960_barandiaran_mitologia-vasca-pdf).
+129. [Cambridge History of Religions in the Ancient World, Mycenaean Religion](https://www.cambridge.org/core/books/abs/cambridge-history-of-religions-in-the-ancient-world/mycenaean-religion/C753870641D148BB4A49DBCBDA1AD919).
+130. [Bryn Mawr Classical Review, reseña de Jan Bremmer, Initiation into the Mysteries of the Ancient World](https://bmcr.brynmawr.edu/2014/2014.12.24/).

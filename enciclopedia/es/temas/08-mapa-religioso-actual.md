@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 16555
+palabras: 16695
 fuentes:
   - "https://www.metmuseum.org/essays/greek-gods-and-religious-practices"
   - "https://www.cambridge.org/core/books/abs/religions-of-rome/roman-religion-and-roman-empire/653991B663D89525A497B5C5135A21D7"
@@ -851,6 +851,10 @@ fuentes:
   - "https://pmc.ncbi.nlm.nih.gov/articles/PMC6397522/"
   - "https://www.nature.com/articles/s41586-024-08531-5"
   - "https://whc.unesco.org/en/list/132"
+  - "https://whc.unesco.org/en/list/1733"
+  - "https://www.ehu.eus/es/web/jose-migel-barandiaran-katedra/bibliografia"
+  - "https://whc.unesco.org/en/list/941"
+  - "https://www.efada.gr/en-us/Archaeological-Sites-Monuments/Eleusis/Archaeological-Site-of-Eleusis"
 ---
 
 # Mapa religioso actual: demografía y tendencias
@@ -2074,6 +2078,10 @@ Los cuatro estudios de la fase E60 permiten distinguir distribución histórica 
 
 Los mapas que representan el [[eur-paleo|Paleolítico superior europeo]] muestran ubicaciones y cronologías de yacimientos, con sesgos de conservación y prospección; no delimitan una confesión ni cuantifican fieles. El [[eur-neo|megalitismo europeo]] comprende monumentos y prácticas funerarias de diferentes regiones y momentos. La concentración de edificios en [[malta-templos|Malta y Gozo]] muestra una tradición arquitectónica insular, no una estimación de población religiosa. La [[pie|religión protoindoeuropea]] se reconstruye a partir del parentesco de lenguas y contextos históricos; los movimientos genéticos identificados no son censos de creencia. Las líneas del árbol representan relaciones y fechas convencionales para facilitar la exploración, no territorios confesionales delimitados por fronteras modernas. En mapas de distribución contemporánea de religiones, estas tradiciones carecen de cifras de afiliación verificables. Las prácticas contemporáneas inspiradas por interpretaciones de la Prehistoria constituyen fenómenos diferentes y deben investigarse en sus propios contextos. [890, 891, 892, 893]
 
+## Distribuciones del pasado, conservación patrimonial y adherentes
+
+Las cuatro fichas [[minoica|religión minoica]], [[vasca|mitología vasca]], [[micenica|religión micénica]] y [[eleusis|Misterios de Eleusis]] presentan problemas diferentes para la cartografía. La primera y la tercera se estudian mediante asentamientos, palacios, santuarios y archivos en Creta y el continente, con redes de contacto egeas cuyos límites no equivalen a fronteras religiosas. La mitología vasca documenta variantes de narraciones y prácticas, particularmente asociadas con lugares y comunidades a ambos lados de los Pirineos; su recepción cultural contemporánea no define por sí sola el número de devotos de un culto precristiano. Eleusis fue un centro de iniciación que atrajo participantes de distintas procedencias sin exigir adhesión exclusiva. El mapa de los lugares, el alcance de las influencias culturales, el reconocimiento patrimonial y el número de creyentes actuales son cuatro magnitudes distintas. Conservar una estimación demográfica desconocida resulta más exacto que introducir cifras sin fuente. [894, 895, 896, 897]
+
 ## Fuentes
 
 - Conrad Hackett y colaboradores. [How the Global Religious Landscape Changed From 2010 to 2020](https://www.pewresearch.org/religion/2025/06/09/how-the-global-religious-landscape-changed-from-2010-to-2020/). Pew Research Center, 2025.
@@ -3071,3 +3079,7 @@ Los mapas que representan el [[eur-paleo|Paleolítico superior europeo]] muestra
 891. [Bettina Schulz Paulsson, Radiocarbon dates and Bayesian modeling support maritime diffusion model for megaliths in Europe (PNAS, 2019)](https://pmc.ncbi.nlm.nih.gov/articles/PMC6397522/).
 892. [Nature (2025), The genetic origin of the Indo-Europeans](https://www.nature.com/articles/s41586-024-08531-5).
 893. [UNESCO, Megalithic Temples of Malta](https://whc.unesco.org/en/list/132).
+894. [UNESCO, Minoan Palatial Centres](https://whc.unesco.org/en/list/1733).
+895. [Universidad del País Vasco, Cátedra José Miguel de Barandiaran, bibliografía](https://www.ehu.eus/es/web/jose-migel-barandiaran-katedra/bibliografia).
+896. [UNESCO, Archaeological Sites of Mycenae and Tiryns](https://whc.unesco.org/en/list/941).
+897. [Eforato de Antigüedades de Ática Occidental, Archaeological Site of Eleusis](https://www.efada.gr/en-us/Archaeological-Sites-Monuments/Eleusis/Archaeological-Site-of-Eleusis).

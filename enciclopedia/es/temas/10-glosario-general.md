@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 16763
+palabras: 16901
 fuentes:
   - "https://www.cambridge.org/core/books/abs/religions-of-the-ancient-greeks/gods-myths-and-festivals/376FA57DB72B4A4D03D45ECF77E15D7A"
   - "https://www.theoi.com/Text/HesiodTheogony.html"
@@ -1066,6 +1066,10 @@ fuentes:
   - "https://pmc.ncbi.nlm.nih.gov/articles/PMC6397522/"
   - "https://lrc.la.utexas.edu/lex"
   - "https://whc.unesco.org/en/list/130"
+  - "https://www.cambridge.org/core/elements/abs/writing-in-bronze-age-crete/5D5094CF9E6B118C94AD0554E3D9762A"
+  - "https://damos.hf.uio.no/about/database/"
+  - "https://atlasetnografico.labayru.eus/index.php?mobileaction=toggle_view_mobile&title=Eguzki-lorea_flor_de_cardo"
+  - "https://www.atticinscriptions.com/inscription/OR/141"
 ---
 
 # Glosario general
@@ -2475,6 +2479,10 @@ En el [[zar|zar]], zār denomina entidades y formas de relación ritual; borē/b
 
 **Interpretatio romana:** traducción o identificación de deidades locales mediante nombres y categorías romanas; se ejemplifica en [[celta/fundamentos/dioses-celtas|Dioses celtas]]. **Daina:** canción o poema popular letón (con repertorios comparables en ámbitos bálticos), no un libro sagrado unitario; véase [[eslava/fundamentos/mitologia-eslava-baltica|mitología eslava y báltica]]. **Daimon:** voz griega de significado variable, que no equivale automáticamente a demonio en sentido cristiano; **logos:** palabra, discurso, razón u orden, según el contexto filosófico; ambos aparecen en [[griega/fundamentos/filosofia-griega-religion|Filosofía griega y religión]]. **Teúrgia:** categoría de prácticas y teorías rituales especialmente importante en ciertos neoplatonismos tardíos. **Cábala cristiana:** selección y reinterpretación cristiana de textos y conceptos cabalísticos judíos; **prisca theologia:** concepción renacentista de una sabiduría teológica antigua; **ocultismo:** denominación moderna de corrientes heterogéneas que reorganizaron materiales esotéricos. Véase [[hermetismo/fundamentos/esoterismo-occidental|Esoterismo occidental: historia]]. [1108, 1109, 1110, 1111]
 
+## Vocabulario del Bronce egeo, la tradición vasca y Eleusis
+
+**Lineal A:** escritura egea cuya lengua no se ha descifrado de manera segura, especialmente relevante en la [[minoica|religión minoica]]. **Lineal B:** escritura de administración que documenta el griego de la [[micenica|religión micénica]]. **Potnia:** título femenino de señorío o autoridad, no un nombre inequívoco de una diosa única. **Eguzkilore:** flor del sol, denominación vasca asociada a usos protectores de flores secas en puertas en la [[vasca|mitología vasca]]. **Lauburu:** motivo de cuatro brazos curvos incorporado al repertorio cultural vasco; su antigüedad y sentidos deben comprobarse en cada contexto. **Mystes:** participante en una iniciación, como las celebradas en [[eleusis|Eleusis]]. **Telesterion:** sala en la que se realizaban ceremonias de los misterios. **Primicias:** parte de productos agrícolas dedicada o entregada a una potencia o institución religiosa. **Continuidad cultual:** permanencia o transmisión de prácticas; no es equivalente a la mera reutilización de un edificio. [1116, 1117, 1118, 1119]
+
 ## Fuentes
 
 - Relitree. [Guía para agentes y colaboradores](https://github.com/AlejandroPico/Relitree/blob/main/agentes.md).
@@ -3729,3 +3737,7 @@ En el [[zar|zar]], zār denomina entidades y formas de relación ritual; borē/b
 1113. [Bettina Schulz Paulsson, Radiocarbon dates and Bayesian modeling support maritime diffusion model for megaliths in Europe (PNAS, 2019)](https://pmc.ncbi.nlm.nih.gov/articles/PMC6397522/).
 1114. [Linguistics Research Center, University of Texas at Austin, Indo-European Lexicon](https://lrc.la.utexas.edu/lex).
 1115. [UNESCO, Ħal Saflieni Hypogeum](https://whc.unesco.org/en/list/130).
+1116. [Cambridge Elements, Writing in Bronze Age Crete](https://www.cambridge.org/core/elements/abs/writing-in-bronze-age-crete/5D5094CF9E6B118C94AD0554E3D9762A).
+1117. [DĀMOS, Database of Mycenaean at Oslo, presentación de la base de datos](https://damos.hf.uio.no/about/database/).
+1118. [Atlas Etnográfico de Vasconia, Eguzki-lorea, flor de cardo](https://atlasetnografico.labayru.eus/index.php?mobileaction=toggle_view_mobile&title=Eguzki-lorea_flor_de_cardo).
+1119. [Attic Inscriptions Online, IEleus 28a / IG I³ 78a: On the first-fruits at Eleusis](https://www.atticinscriptions.com/inscription/OR/141).

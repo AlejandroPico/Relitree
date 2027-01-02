@@ -1364,16 +1364,16 @@ Las primeras entregas cubren los movimientos judíos modernos. Los Saduceos se s
 
 ## Fase E61 · Europa antigua, filosofía y esoterismo · tradiciones (1/4)
 
-**Progreso: 4/12.** Desarrolladas las cuatro primeras tradiciones en 1.8.221 con fotografías, reproducciones documentales, referencias y actualización de E01.
+**Progreso: 8/12.** Desarrolladas las ocho primeras tradiciones en 1.8.221–1.8.222 con fotografías, reproducciones documentales, referencias y actualización de E01.
 
 - [x] [Arte y rito del Paleolítico superior europeo](es/religiones/eur-paleo.md) (`eur-paleo`): 11023 palabras, 12 recursos visuales, 27 referencias.
 - [x] [Megalitismo y Neolítico europeo](es/religiones/eur-neo.md) (`eur-neo`): 10832 palabras, 12 recursos visuales, 29 referencias.
 - [x] [Religión protoindoeuropea](es/religiones/pie.md) (`pie`): 11577 palabras, 12 recursos visuales, 26 referencias.
 - [x] [Templos megalíticos de Malta](es/religiones/malta-templos.md) (`malta-templos`): 12980 palabras, 12 recursos visuales, 28 referencias.
-- Religión minoica (`minoica`)
-- Mitología vasca (`vasca`)
-- Religión micénica (`micenica`)
-- Misterios de Eleusis (`eleusis`)
+- [x] [Religión minoica](es/religiones/minoica.md) (`minoica`): 10820 palabras, 12 recursos visuales, 26 referencias.
+- [x] [Mitología vasca](es/religiones/vasca.md) (`vasca`): 11180 palabras, 12 recursos visuales, 28 referencias.
+- [x] [Religión micénica](es/religiones/micenica.md) (`micenica`): 11695 palabras, 12 recursos visuales, 30 referencias.
+- [x] [Misterios de Eleusis](es/religiones/eleusis.md) (`eleusis`): 11530 palabras, 12 recursos visuales, 29 referencias.
 - Paganismo finés (`finesa`)
 - Religión sami (`sami`)
 - Religión tracia (`tracia`)

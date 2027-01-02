@@ -1,7 +1,7 @@
 ---
 estado: completo
 fase: E01
-palabras: 9733
+palabras: 9870
 ficha_resumen: {"Objeto": "Evidencias arqueológicas anteriores a los testimonios escritos", "Casos": "África meridional, Asia occidental, meridional, oriental y sudoriental; Europa", "Método": "Contexto, datación e interpretación"}
 fuentes:
   - "https://www.cambridge.org/core/books/abs/cambridge-history-of-religions-in-the-ancient-world/mycenaean-religion/C753870641D148BB4A49DBCBDA1AD919"
@@ -218,6 +218,10 @@ fuentes:
   - "https://pmc.ncbi.nlm.nih.gov/articles/PMC6397522/"
   - "https://www.nature.com/articles/s41586-024-08531-5"
   - "https://pure.qub.ac.uk/files/373000629/Temple_Landscapes_Fragsus_Vol1_c_Chapter2.pdf"
+  - "https://www.cambridge.org/core/elements/abs/writing-in-bronze-age-crete/5D5094CF9E6B118C94AD0554E3D9762A"
+  - "https://www.cambridge.org/core/books/abs/language-change-and-linguistic-diversity/relationship-between-aquitanian-and-basque-achievements-and-challenges-of-the-comparative-method-in-a-context-of-poor-documentation/9EB6514ED397F9F107DF53036B83C842"
+  - "https://www.cambridge.org/core/books/abs/local-horizon-of-ancient-greek-religion/mycenaean-greek-worship-in-minoan-territory/2F2598B389D602F29616D08438794A2C"
+  - "https://ajaonline.org/article/1801/"
 ---
 
 # Los orígenes del pensamiento religioso en la prehistoria
@@ -709,6 +713,10 @@ La religión celta deja conjuntos de inscripciones, depósitos y representacione
 
 El [[eur-paleo|arte paleolítico europeo]] incluye decoraciones de cuevas y lugares al aire libre, objetos portátiles y enterramientos. Sus largas cronologías impiden reconstruir una doctrina común a todos los productores. Con el [[eur-neo|megalitismo neolítico]] se desarrollaron nuevas arquitecturas de reunión y deposición en regiones muy diversas; su aparición no indica el nacimiento de una religión antes inexistente. Los [[malta-templos|monumentos de Malta y Gozo]] evidencian especialización técnica y coordinación comunitaria, y el hipogeo aporta un contexto funerario específico. En cambio, la [[pie|reconstrucción protoindoeuropea]] parte de comparaciones de lenguas históricas y puede aproximarse a vocabularios heredados. Los datos genómicos y arqueológicos ayudan a contextualizar la dispersión de poblaciones, pero no revelan sus antiguas palabras ni ritos de manera directa. El origen del pensamiento religioso exige valorar la evidencia simbólica en cada escala temporal, distinguir continuidad de analogía y reconocer los límites de las interpretaciones. [267, 268, 269, 270]
 
+## Orígenes, contactos y continuidad de los lugares de culto
+
+El tránsito entre la [[minoica|religión minoica]] y la [[micenica|religión micénica]] permite estudiar cómo las imágenes, objetos y prácticas pueden difundirse entre sociedades que emplean lenguas diferentes. El parentesco gráfico del lineal A y el lineal B no implica identidad lingüística; el segundo documenta griego. En la [[vasca|mitología vasca]] el parentesco entre el aquitano y el euskera ofrece una dimensión lingüística antigua, pero los testimonios etnográficos pertenecen a momentos muy posteriores y no prueban una transmisión ritual intacta. El debate sobre la ocupación de la Edad del Bronce en [[eleusis|Eleusis]] añade una tercera distinción: un culto posterior puede reelaborar la memoria de un espacio antiguo sin que se haya conservado la liturgia anterior. Origen, transmisión, influencia y reutilización del lugar son categorías diferentes y exigen evidencias independientes. Las flechas del árbol sintetizan relaciones, no sustituyen el estudio histórico. [271, 272, 273, 274]
+
 ## Fuentes
 
 1. Smithsonian Institution, Human Origins Program. [Burial](https://humanorigins.si.edu/evidence/behavior/burial).
@@ -1022,3 +1030,7 @@ El [[eur-paleo|arte paleolítico europeo]] incluye decoraciones de cuevas y luga
 268. [Bettina Schulz Paulsson, Radiocarbon dates and Bayesian modeling support maritime diffusion model for megaliths in Europe (PNAS, 2019)](https://pmc.ncbi.nlm.nih.gov/articles/PMC6397522/).
 269. [Nature (2025), The genetic origin of the Indo-Europeans](https://www.nature.com/articles/s41586-024-08531-5).
 270. [FRAGSUS, Chronology and stratigraphy of the valley systems (Temple Landscapes, cap. 2)](https://pure.qub.ac.uk/files/373000629/Temple_Landscapes_Fragsus_Vol1_c_Chapter2.pdf).
+271. [Cambridge Elements, Writing in Bronze Age Crete](https://www.cambridge.org/core/elements/abs/writing-in-bronze-age-crete/5D5094CF9E6B118C94AD0554E3D9762A).
+272. [Joaquín Gorrochategui, The Relationship between Aquitanian and Basque: Achievements and Challenges of the Comparative Method in a Context of Poor Documentation (Cambridge University Press)](https://www.cambridge.org/core/books/abs/language-change-and-linguistic-diversity/relationship-between-aquitanian-and-basque-achievements-and-challenges-of-the-comparative-method-in-a-context-of-poor-documentation/9EB6514ED397F9F107DF53036B83C842).
+273. [Susan Lupack, Mycenaean Greek Worship in Minoan Territory (Cambridge University Press, 2023)](https://www.cambridge.org/core/books/abs/local-horizon-of-ancient-greek-religion/mycenaean-greek-worship-in-minoan-territory/2F2598B389D602F29616D08438794A2C).
+274. [Michael B. Cosmopoulos, Cult Continuity and Social Memory in Eleusis (American Journal of Archaeology, 2014)](https://ajaonline.org/article/1801/).

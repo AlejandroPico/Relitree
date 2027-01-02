@@ -1,7 +1,7 @@
 ---
 estado: borrador
 fase: E01
-palabras: 22720
+palabras: 17289
 fuentes:
   - "https://www.cambridge.org/core/books/abs/religions-of-the-ancient-greeks/gods-myths-and-festivals/376FA57DB72B4A4D03D45ECF77E15D7A"
   - "https://www.cambridge.org/core/books/abs/cambridge-history-of-classical-literature/tragedy/45CED75F32638A0390E0F76BF8421A8C"
@@ -1113,6 +1113,10 @@ fuentes:
   - "https://melc.lnb.lt/img/cms/E_leidiniai/Velius_Baltu_1t.pdf"
   - "https://plato.stanford.edu/entries/presocratics/"
   - "https://www.cambridge.org/core/books/esotericism-and-theacademy/4532A70CA2235EED1DD9FD7F5BCAC100"
+  - "https://www.cambridge.org/core/journals/annual-of-the-british-school-at-athens/article/abs/topography-of-minoan-peak-sanctuaries/FD85F5C56481A603087B43BEC4623144"
+  - "https://www.ehu.eus/es/web/jose-migel-barandiaran-katedra/bibliografia"
+  - "https://damos.hf.uio.no/about/database/"
+  - "https://ajaonline.org/article/1801/"
 ---
 
 # Historia del estudio de las religiones
@@ -2375,6 +2379,10 @@ La reconstrucción de los dioses griegos utiliza en conjunto poesía arcaica, in
 ## Métodos de comparación entre religión, filosofía y esoterismo
 
 La investigación del [[celta/fundamentos/dioses-celtas|panteón celta]] utiliza corpora epigráficos para distinguir nombres documentados de equivalencias propuestas. En [[eslava/fundamentos/mitologia-eslava-baltica|mitología eslava y báltica]], las fuentes cristianas y recopilaciones orales exigen estudiar el sesgo y la cronología de la transmisión. Estos problemas se relacionan con el análisis filológico de fragmentos presocráticos y diálogos descrito en [[griega/fundamentos/filosofia-griega-religion|Filosofía griega y religión]]. El [[hermetismo/fundamentos/esoterismo-occidental|estudio del esoterismo occidental]] examina clasificaciones históricas como la oposición entre conocimientos legítimos y rechazados. El historiador puede reconstruir los criterios de una época sin adoptar sus juicios normativos. La comparación cambia según se estudien testimonios lingüísticos, distribución de objetos, redes institucionales o recepción literaria. Una conexión históricamente acreditada requiere fuentes que documenten el mecanismo de transmisión; la semejanza de símbolos y términos puede sugerir hipótesis, pero no sustituir ese trabajo. [1152, 1153, 1154, 1155]
+
+## Métodos arqueológicos, filológicos y etnográficos en el Egeo y Vasconia
+
+El examen de la [[minoica|religión minoica]] combina clasificación de objetos, lectura de estratos y análisis de imágenes; las reconstrucciones modernas, especialmente de los palacios, deben distinguirse del material conservado. El desciframiento del lineal B en 1952 proporcionó acceso directo a términos de la [[micenica|religión micénica]], que ahora pueden contrastarse en corpus digitales como DĀMOS. En la [[vasca|mitología vasca]] la labor de recopiladores y lingüistas aporta información sobre relatos, creencias y onomástica antigua, cuyas fechas e informantes se deben respetar. La investigación de los antecedentes de [[eleusis|Eleusis]] ha revisado la continuidad del culto a partir de fases arquitectónicas y memoria social. Estos ejemplos ilustran que una interpretación puede evolucionar gracias a una edición, una excavación o un método nuevo sin que los objetos originales cambien. Un atlas actualizado debe conservar las interpretaciones divergentes allí donde no exista una resolución documentada. [1160, 1161, 1162, 1163]
 
 ## Fuentes
 
@@ -3679,3 +3687,7 @@ La investigación del [[celta/fundamentos/dioses-celtas|panteón celta]] utiliza
 1157. [Bettina Schulz Paulsson, Radiocarbon dates and Bayesian modeling support maritime diffusion model for megaliths in Europe (PNAS, 2019)](https://pmc.ncbi.nlm.nih.gov/articles/PMC6397522/).
 1158. [Populations in Contact: Linguistic, Archaeological, and Genomic Evidence for Indo-European Diffusion (Cambridge University Press)](https://www.cambridge.org/core/books/abs/cambridge-handbook-of-language-contact/populations-in-contact-linguistic-archaeological-and-genomic-evidence-for-indoeuropean-diffusion/EB76AA4D5B870BA1318C692936ACCBC5).
 1159. [French et al., Temple landscapes: Fragility, change and resilience of Holocene environments in the Maltese Islands (McDonald Institute, 2020)](https://www.repository.cam.ac.uk/items/63dedaa3-e0b5-4adb-82a3-cfb1faf55a7a).
+1160. [Annual of the British School at Athens, The Topography of Minoan Peak Sanctuaries](https://www.cambridge.org/core/journals/annual-of-the-british-school-at-athens/article/abs/topography-of-minoan-peak-sanctuaries/FD85F5C56481A603087B43BEC4623144).
+1161. [Universidad del País Vasco, Cátedra José Miguel de Barandiaran, bibliografía](https://www.ehu.eus/es/web/jose-migel-barandiaran-katedra/bibliografia).
+1162. [DĀMOS, Database of Mycenaean at Oslo, presentación de la base de datos](https://damos.hf.uio.no/about/database/).
+1163. [Michael B. Cosmopoulos, Cult Continuity and Social Memory in Eleusis (American Journal of Archaeology, 2014)](https://ajaonline.org/article/1801/).
